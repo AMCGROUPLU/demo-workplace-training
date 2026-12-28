@@ -1773,624 +1773,4240 @@ Un désaccord sur le sens d’un article peut aller devant le tribunal du travai
 
 !retenir Une convention vit dans une fiche de paie, un planning et une habitude.`,"dcg-ue-1-fondamentaux-du-droit":`# Une journée remplie de droit | 1
 
-7 h 10. Nora achète un café : contrat de vente. 7 h 40. Elle prend le bus : contrat de transport. 9 h. Elle reçoit une livraison : exécution d’une obligation. 11 h. Un client glisse : responsabilité. Avant midi, elle a rencontré plus de règles que de clients. Le droit n’est pas dans les livres. Il est partout, et la plupart du temps, il se tait.
+7 h 10. Nora achète un café : contrat de vente. 7 h 40. Elle prend le bus : contrat de transport. 9 h. Son salon de thé reçoit une livraison : exécution d’une obligation. 11 h. Un client glisse sur le carrelage : responsabilité. Avant midi, Nora a rencontré plus de règles que de clients. Le droit n’est pas enfermé dans des livres. Il est partout et, la plupart du temps, il se tait.
 
-!attention [Droit français] Ce livre présente le droit français, vérifié en décembre 2026. Au Luxembourg, plusieurs règles se ressemblent, car les deux codes civils ont la même origine. Mais elles ne sont pas identiques. Pour l’examen, restez sur la règle française.
+!attention [Droit français] Ce manuel présente le droit français, vérifié en décembre 2026, et suit le programme de l’UE 1 du DCG applicable à la session 2027. Au Luxembourg, plusieurs règles se ressemblent, car les deux codes civils ont la même origine. Elles ne sont pas identiques. Pour l’examen, restez sur la règle française.
+
+## Qui vous accompagne dans ce livre ?
+
+- **Nora** tient un salon de thé à Metz, le Tic-Tac Thé. Elle travaille en son nom, sans société.
+- **Sami** est son compagnon, puis son mari. **Lucas** est son frère : il dit oui trop vite.
+- **Mme Lorentz** est expert-comptable. Son cabinet suit Nora et une trentaine d’autres clients.
+- **Inès** y fait son stage. Elle prépare l’UE 1, comme vous. Elle pose les questions que vous n’osez pas poser.
+
+Chaque chapitre part d’un dossier du cabinet. Il donne la règle, explique d’où elle vient, l’applique, puis vous passe le stylo.
 
 ## Un mot, deux sens
 
-« Le droit » désigne l’ensemble des règles : c’est le **droit objectif**. « Un droit » désigne un pouvoir donné à une personne : c’est un **droit subjectif**. Le droit de propriété protège Nora parce que le droit français l’a prévu.
+« Le droit » désigne l’ensemble des règles qui organisent la vie en société : c’est le **droit objectif**. « Un droit » désigne un pouvoir reconnu à une personne précise : c’est un **droit subjectif**.
 
-## Lire un article de code
+Les deux se tiennent la main. Nora peut interdire à un inconnu d’installer sa table dans son salon. Ce pouvoir, son droit de propriété, est un droit subjectif. Il existe parce que l’article 544 du Code civil, une règle de droit objectif, le lui donne. Sans règle, pas de pouvoir protégé.
 
-Un code est un livre de règles rangées par thème. Chaque article a un numéro. Une lettre devant le numéro donne son origine.
+| Question | Droit objectif | Droit subjectif |
+| Qu’est-ce que c’est ? | Un ensemble de règles | Un pouvoir donné à quelqu’un |
+| Qui est visé ? | Tout le monde, sans nom | Une personne déterminée |
+| Exemple | Le droit du travail | Le droit d’un salarié à ses congés |
+| Une phrase pour s’en souvenir | « Le droit dit que… » | « J’ai le droit de… » |
 
-| Écriture | Signification | Exemple |
-| Article 1103 | Code civil, numérotation ancienne sans lettre | Le contrat oblige ceux qui l’ont formé |
-| Article L. 121-1 | Partie **législative**, votée par le Parlement | Définition du commerçant, Code de commerce |
-| Article R. ou D. | Partie **réglementaire**, écrite par le Gouvernement | Un délai, un seuil, un formulaire |
+## À quoi sert une règle de droit ?
 
-Le site officiel **Légifrance** donne la version en vigueur de chaque texte. Regardez toujours la date : une vieille version peut avoir changé.
+Imaginez un carrefour sans feu ni priorité. Les conducteurs prudents n’avancent plus. Les brutaux passent les premiers. Le droit remplit au moins quatre missions.
 
-!exemple [Lire comme un juriste] « Le commerçant est celui qui exerce des actes de commerce et en fait sa profession habituelle. » Trois conditions se cachent dans cette phrase : des actes de commerce, une profession, une habitude. Un article est une liste de conditions déguisée en phrase.
+1. **Organiser.** Il fixe la vitesse, la date de déclaration, la majorité d’une assemblée. Peu importe que l’on roule à droite ou à gauche : il faut choisir.
+2. **Protéger.** Il soutient celui qui a moins de force : l’enfant, le salarié, le consommateur, le malade.
+3. **Trancher.** Quand deux personnes ne s’entendent plus, il donne une réponse et un juge.
+4. **Donner confiance.** On prête, on investit et on embauche plus facilement quand on sait ce qui arrivera demain. Les juristes parlent de **sécurité juridique**.
+
+Ces buts se contredisent parfois. Protéger davantage le locataire peut décourager celui qui voulait louer. La loi cherche un équilibre, et cet équilibre bouge avec la société. Le droit n’est donc pas une science de la vérité. C’est un choix, fait par ceux qui en ont le pouvoir, et que d’autres pourront modifier.
+
+## Les caractères de la règle de droit
+
+Comment reconnaître une règle de droit au milieu de toutes les consignes que nous recevons ? Quatre signes servent de test.
+
+**Elle est générale et impersonnelle.** Elle vise toutes les personnes, ou toutes celles d’une même catégorie, sans donner de nom. « Tout conducteur » est général. « Les pharmaciens » aussi : la catégorie est petite, mais aucun pharmacien n’est montré du doigt. En revanche, le décret qui nomme M. Untel préfet est une **décision individuelle**, pas une règle.
+
+**Elle est obligatoire.** Elle commande, interdit ou permet. Celui qui l’ignore n’est pas excusé : « Nul n’est censé ignorer la loi. » Cette phrase ne dit pas que chacun connaît tous les textes. Elle dit que personne ne peut échapper à une règle en répondant « je ne savais pas ». Sinon, il suffirait de ne rien lire.
+
+**Elle est permanente.** Elle s’applique de son entrée en vigueur jusqu’à son **abrogation**, c’est-à-dire sa suppression pour l’avenir. Permanente ne veut pas dire éternelle. Une vieille règle que personne n’utilise reste valable tant qu’un texte ne l’a pas retirée.
+
+**Elle est sanctionnée par l’autorité publique.** C’est le signe décisif. Derrière la règle de droit, il y a un juge, une administration, parfois la police. La sanction n’est pas toujours une punition.
+
+| Sorte de sanction | Ce qu’elle fait | Exemple |
+| Réparer | Elle compense le tort | Des dommages-intérêts après un accident |
+| Contraindre | Elle force à agir | Une saisie sur un compte en banque |
+| Annuler | Elle efface l’acte | La nullité d’un contrat |
+| Punir | Elle frappe l’auteur | Une amende, une peine de prison |
+
+!exemple [Une règle sans sanction ?] Des textes récents « encouragent », « invitent », « recommandent ». On parle parfois de droit souple. Une charte de bonne conduite signée par une entreprise n’est pas une loi. Mais si l’entreprise l’affiche devant ses clients, puis fait le contraire, un juge peut y voir une tromperie. Même le droit mou peut mordre.
+
+## Droit, morale, politesse, religion
+
+Toutes ces règles disent « tu dois ». Elles ne se ressemblent pourtant ni par leur source, ni par leur but, ni par leur sanction.
+
+| | Règle de droit | Règle morale |
+| Source | Une autorité publique | La conscience, l’éducation, un groupe |
+| But | L’ordre et la justice dans la société | Le progrès de la personne |
+| Ce qu’elle regarde | Les actes, surtout | Les pensées et les intentions |
+| Sanction | Un juge ou l’administration | Le remords, le regard des autres |
+| Exemple | Payer le loyer prévu | Se montrer généreux |
+
+Trois relations sont possibles. Parfois, droit et morale **se rejoignent** : tuer et voler sont interdits des deux côtés. Parfois, la règle de droit est **neutre** : rouler à droite n’est ni bien ni mal. Parfois enfin, ils **s’opposent**. La prescription en est le meilleur exemple : après cinq ans, le débiteur peut refuser de payer une dette ancienne. Un moraliste s’indigne. Le juriste répond que l’on ne peut pas garder ses factures toute sa vie.
+
+La morale entre aussi dans le droit par de petites portes. Le Code civil exige la **bonne foi** dans les contrats. Il interdit d’abuser de son droit. Il demande la solidarité entre parents et enfants. Le juge traduit alors une idée morale en décision.
+
+!scene [Au cabinet] « Madame Klein a prêté 2 000 € à sa nièce, sans papier. La nièce ne rend rien. C’est immoral ! » s’exclame Inès.
+! Mme Lorentz sourit. « Immoral, oui. Mais la question du client est : que peut-on prouver, et devant qui ? Le droit commence là. »
+
+## Règle impérative, règle supplétive
+
+Toutes les règles n’ont pas la même force face à la volonté des personnes.
+
+Une règle **impérative**, ou d’ordre public, s’impose à tous. On ne peut pas l’écarter, même d’un commun accord. L’article 6 du Code civil le dit : on ne peut déroger, par des conventions particulières, aux lois qui intéressent l’ordre public et les bonnes mœurs. Le salaire minimum, l’âge du mariage ou le délai de rétractation du consommateur sont impératifs.
+
+Une règle **supplétive** ne parle que si les personnes se sont tues. Le contrat de vente ne dit rien du lieu de livraison ? La loi donne une réponse par défaut. Le contrat en choisit une autre ? La loi s’efface.
+
+Comment les distinguer dans un texte ? Cherchez les indices.
+
+- « Nul ne peut », « à peine de nullité », « toute clause contraire est réputée non écrite » : la règle est **impérative**.
+- « Sauf convention contraire », « à défaut d’accord » : la règle est **supplétive**.
+- Le texte se tait : on regarde son but. S’il protège l’intérêt général ou une personne faible, il est en général impératif.
+
+?! Lisez ces deux phrases. A : « Sauf clause contraire, les frais de livraison sont à la charge du vendeur. » B : « Est réputée non écrite toute clause qui prive le salarié de son droit au repos. » Quelle est la nature de chacune, et que se passe-t-il si un contrat dit l’inverse ?
+> **Phrase A.** Règle supplétive : les mots « sauf clause contraire » autorisent un autre choix. Un contrat qui met les frais à la charge de l’acheteur est valable.
+> **Phrase B.** Règle impérative : la clause contraire est « réputée non écrite ». On fait comme si elle n’existait pas. Le reste du contrat continue.
+> **Conclusion.** Avant de dire qu’une clause est interdite, vérifiez si la règle qu’elle écarte pouvait l’être.
+
+## Les branches du droit
+
+Le droit est trop vaste pour une seule étagère. On le range en branches, selon les personnes et les intérêts en jeu.
+
+| Branche | Elle s’occupe de… | Exemple de question |
+| Droit civil | Les personnes, la famille, les biens, les contrats | Peut-on annuler cette vente ? |
+| Droit commercial | Les commerçants et leurs affaires | Cette facture se prouve-t-elle librement ? |
+| Droit du travail | Les salariés et les employeurs privés | Ce licenciement est-il justifié ? |
+| Droit constitutionnel | L’organisation de l’État | Qui vote la loi ? |
+| Droit administratif | L’administration et ses relations avec les citoyens | La mairie devait-elle donner ce permis ? |
+| Droit fiscal | Les impôts | Cette dépense est-elle déductible ? |
+| Droit pénal | Les infractions et les peines | Est-ce une escroquerie ? |
+
+Les premières branches appartiennent au **droit privé** : il règle les relations entre personnes privées. Le droit constitutionnel, administratif et fiscal appartiennent au **droit public** : l’État est dans la pièce, avec des pouvoirs que les autres n’ont pas. Le droit pénal est à cheval. Il punit au nom de la société, mais ses procès se tiennent devant les juges judiciaires.
+
+Cette frontière a des effets très concrets : elle décide souvent du tribunal. Le chapitre 7 vous le montrera.
+
+? Parmi ces textes, lequel n’est pas une règle de droit ?
++ L’arrêté qui nomme Mme Weber directrice d’un service
+~ L’arrêté du maire qui interdit le stationnement place Saint-Louis
+~ La loi qui fixe la majorité à 18 ans
+~ Le décret qui fixe le délai d’un recours
+> La nomination vise une personne par son nom. C’est une décision individuelle, sans caractère général.
+
+? Un contrat prévoit que l’acheteur renonce à agir en justice « quoi qu’il arrive ». Que vaut cette clause ?
++ Rien : l’accès au juge touche à l’ordre public
+~ Elle est valable, car l’acheteur a signé
+~ Elle est valable si le prix a été réduit
+> Le droit d’agir en justice ne s’abandonne pas d’avance de façon générale. La règle est impérative.
+
+?! Le règlement intérieur d’un club de tennis impose une tenue blanche. Un membre vient en jaune. Le club peut-il le poursuivre devant un juge « pour violation de la loi » ? Peut-il réagir autrement ?
+> **Qualification.** Le règlement du club n’est pas une loi : il ne vient pas d’une autorité publique et ne vise que des membres.
+> **Règle.** Mais le membre a accepté ce règlement en adhérant. Il a donc une force de **contrat**.
+> **Application.** Le club peut appliquer les sanctions prévues par ses statuts, comme un avertissement, si elles sont proportionnées.
+> **Conclusion.** Pas de violation de la loi, mais un manquement à un engagement. Trouver la bonne source, c’est déjà trouver la bonne réponse.
+
+= Droit objectif : Ensemble des règles qui organisent la vie en société.
+= Droit subjectif : Pouvoir reconnu à une personne par le droit objectif.
+= Abrogation : Suppression d’une règle pour l’avenir.
+= Règle impérative : Règle que personne ne peut écarter, même par contrat.
+= Règle supplétive : Règle qui s’applique seulement si les personnes n’ont rien prévu.
+= Ordre public : Ensemble des règles qui s’imposent à tous dans l’intérêt général.
+= Sécurité juridique : Possibilité de connaître la règle et d’en prévoir les effets.
+
+!retenir Générale, obligatoire, permanente, sanctionnée par l’autorité publique. La morale parle à la conscience, le droit parle devant un juge.
+
+# Lire une règle et l’appliquer dans le temps | 1
+
+Mme Lorentz pose un gros livre rouge sur le bureau d’Inès : le Code civil. « Tu n’as pas à l’apprendre par cœur. Tu dois savoir y entrer sans te perdre. »
+
+## Comment un code est rangé
+
+Un **code** rassemble les règles d’un même thème. Il est découpé en livres, titres, chapitres, sections, puis articles. L’**article** est l’unité de base : c’est lui que l’on cite. Un article peut avoir plusieurs paragraphes, appelés **alinéas**.
+
+| Écriture | Ce que cela veut dire | Exemple |
+| Article 1103 du Code civil | Numérotation du Code civil, sans lettre | La force obligatoire du contrat |
+| Article L. 121-1 du Code de commerce | L pour loi : texte voté par le Parlement | La définition du commerçant |
+| Article R. 212-1 du Code de la consommation | R pour règlement : décret en Conseil d’État | La liste noire des clauses abusives |
+| Article D. suivi d’un numéro | D pour décret simple | Un montant, un formulaire |
+
+La lettre donne un indice utile : une partie R ou D peut être changée par le Gouvernement seul, plus vite qu’une partie L.
+
+**Légifrance**, le site officiel et gratuit, donne chaque article dans sa version du jour. Il garde aussi les anciennes versions. Un réflexe de professionnel : regarder la ligne « version en vigueur depuis le… » avant de citer.
+
+## Lire un article comme une recette
+
+Une règle de droit a presque toujours la même forme : **si** certaines conditions sont réunies, **alors** un effet se produit. Lire un article, c’est découper la phrase.
+
+Prenons l’article L. 121-1 du Code de commerce : « Sont commerçants ceux qui exercent des actes de commerce et en font leur profession habituelle. »
+
+1. **Condition 1 :** accomplir des actes de commerce.
+2. **Condition 2 :** le faire de façon habituelle.
+3. **Condition 3 :** en faire sa profession, c’est-à-dire en vivre.
+4. **Effet :** la personne est commerçante, avec les droits et les devoirs que cela entraîne.
+
+Les conditions peuvent être **cumulatives** : il les faut toutes, comme ici, avec le mot « et ». Elles peuvent être **alternatives** : une seule suffit, avec le mot « ou ». Confondre « et » et « ou » suffit à perdre un cas pratique.
+
+?! Découpez l’article 1240 du Code civil : « Tout fait quelconque de l’homme, qui cause à autrui un dommage, oblige celui par la faute duquel il est arrivé à le réparer. » Donnez les conditions, dites si elles se cumulent, puis l’effet.
+> **Trois conditions.** Une **faute**, un **dommage**, un **lien de causalité** caché dans le mot « cause ».
+> **Elles se cumulent.** S’il en manque une, l’article ne s’applique pas.
+> **L’effet.** L’obligation de réparer. C’est l’un des articles les plus utiles de tout le programme.
 
 ## Des mots à ne pas confondre
 
-| Mot | Ce n’est pas | Parce que |
-| Décret | Arrêté | Le décret vient du Premier ministre ou du Président, l’arrêté d’un ministre, d’un préfet ou d’un maire |
-| Arrêt | Jugement | L’arrêt vient d’une cour, le jugement d’un tribunal |
-| Abroger | Annuler | Abroger vaut pour l’avenir, annuler efface aussi le passé |
-| Caution | Dépôt de garantie | La caution est une personne, le dépôt est une somme |
+| On hésite entre… | La différence |
+| Décret et arrêté | Le décret vient du Président ou du Premier ministre. L’arrêté vient d’un ministre, d’un préfet, d’un maire |
+| Arrêt et jugement | L’arrêt est rendu par une cour, le jugement par un tribunal |
+| Abroger et annuler | Abroger vaut pour l’avenir. Annuler efface aussi le passé |
+| Nullité et caducité | L’acte nul était malade à la naissance. L’acte caduc était valable, puis il a perdu un élément essentiel |
+| Demandeur et défendeur | Le demandeur attaque, le défendeur se défend |
+| Prescription et forclusion | La prescription peut être interrompue ou suspendue. La forclusion est plus stricte |
+| Caution et dépôt de garantie | La caution est une personne. Le dépôt est une somme |
 
-?! Lisez cette règle : « Tout fait quelconque de l’homme, qui cause à autrui un dommage, oblige celui par la faute duquel il est arrivé à le réparer. » Combien de conditions trouvez-vous ?
-> Trois : une **faute**, un **dommage** et un **lien** entre les deux, caché dans le mot « cause ».
-> L’effet de la règle est l’obligation de réparer. C’est l’article 1240 du Code civil, l’un des plus utiles du programme.
+## Quand une loi commence-t-elle à s’appliquer ?
 
-? Un ministre signe un texte. De quoi s’agit-il ?
-+ D’un arrêté
-~ D’une loi
-~ D’un arrêt
-> La loi est votée par le Parlement. L’arrêt est la décision d’une cour.
+Une loi votée ne s’applique pas encore. Il faut deux étapes.
 
-= Code : Recueil de règles rangées par thème et par numéro.
-= Abroger : Supprimer une règle pour l’avenir.
-= Arrêt : Décision rendue par une cour.
+La **promulgation** : le Président de la République signe la loi et ordonne son exécution, en principe dans les quinze jours. La **publication** : le texte paraît au Journal officiel, aujourd’hui en ligne.
 
-!retenir Derrière chaque article, cherchez les conditions, puis l’effet. Le reste est de la décoration.
+L’article 1er du Code civil fixe la suite. La loi entre en vigueur **le lendemain** de sa publication, ou à la date qu’elle indique. Si elle a besoin d’un décret d’application, les dispositions concernées attendent ce décret. En cas d’urgence, l’entrée en vigueur peut être immédiate.
 
-# D’où viennent les règles | 1
+!exemple [Calendrier] Une loi est publiée le 10 mai. Elle ne dit rien : elle s’applique le 11 mai. Elle dit « au 1er janvier prochain » : elle attend. Elle dit « dans des conditions fixées par décret » et le décret paraît le 3 octobre : la partie qui dépend du décret attend octobre.
 
-Une règle a une histoire. Quelqu’un a eu une idée, d’autres l’ont discutée, un journal l’a publiée. Suivons-en une.
+## Et le passé ? La non-rétroactivité
 
-%flux Du projet à la règle : Une idée > Un projet ou une proposition > Des votes > Un contrôle éventuel > La promulgation > Le Journal officiel > L’entrée en vigueur
+L’article 2 du Code civil tient en une phrase : « La loi ne dispose que pour l’avenir ; elle n’a point d’effet rétroactif. » Sans cette règle, personne ne pourrait rien prévoir. Un contrat légal en mars deviendrait illégal en juin… depuis mars.
 
-## Qui fait quoi sous la Ve République ?
+En **droit pénal**, le principe est encore plus fort. L’article 8 de la Déclaration de 1789 interdit de punir quelqu’un sur la base d’une loi postérieure aux faits. Le législateur lui-même ne peut pas y toucher. Une seule exception, favorable à la personne : la loi pénale **plus douce** s’applique aux faits anciens qui ne sont pas encore définitivement jugés. C’est la rétroactivité « in mitius ».
 
-La Constitution partage le travail. L’article 34 liste les sujets de la **loi** : impôts, crimes, droits des personnes, grands principes du travail. Le reste revient au **règlement**. Le Parlement peut aussi autoriser le Gouvernement à agir par **ordonnance**, pour aller plus vite. Beaucoup de grandes réformes récentes sont passées par là : celle des contrats en 2016, celle des sûretés en 2021.
+En **droit civil**, le principe a une valeur de loi. Le Parlement peut donc l’écarter, pour un motif sérieux d’intérêt général. Trois cas sont connus.
 
-## Quand l’Europe écrit la règle
+| Exception | De quoi s’agit-il ? |
+| Loi expressément rétroactive | Le texte dit lui-même qu’il s’applique au passé |
+| Loi interprétative | Elle explique une loi ancienne obscure et fait corps avec elle |
+| Loi de procédure | Elle s’applique aussitôt aux procès en cours, car elle améliore en principe la justice |
 
-Le **règlement** européen entre par la grande porte : il s’applique tout de suite, partout. La **directive** sonne et attend : chaque pays écrit une loi pour atteindre le but. Si un État tarde trop, il peut être condamné, et un particulier peut parfois invoquer la directive contre lui.
+## Les situations en cours
 
-!luxembourg La Cour de justice de l’Union européenne siège au Kirchberg. Un juge de Metz qui doute du sens d’un règlement peut lui poser une question. Il suspend son procès, attend la réponse, puis juge.
+Une loi nouvelle peut trouver des situations nées hier et qui durent encore demain. On distingue.
 
-## La loi peut-elle perdre un procès ?
+- **Les situations déjà terminées** restent soumises à la loi ancienne.
+- **Les situations légales en cours**, comme le statut d’un couple marié, passent à la loi nouvelle pour leurs effets futurs. C’est l’**effet immédiat**.
+- **Les contrats en cours** restent en principe soumis à la loi du jour de leur signature. C’est la **survie de la loi ancienne**. On respecte ainsi les prévisions des parties.
 
-Oui. Une loi peut être contrôlée deux fois au nom de la Constitution : avant la promulgation, ou pendant un procès avec la **QPC**.
+Cette dernière règle a une exception importante : un texte peut se dire applicable aux contrats en cours, ou relever d’un ordre public si fort que le juge l’applique aussitôt.
 
-%flux Le voyage d’une QPC : Une partie pose la question > Le juge vérifie qu’elle est sérieuse > La Cour de cassation ou le Conseil d’État filtre > Le Conseil constitutionnel décide > La loi est gardée ou abrogée
+!exemple [La réforme des contrats] L’ordonnance du 10 février 2016 a réécrit le droit des contrats. Elle s’applique aux contrats conclus depuis le **1er octobre 2016**. Un contrat signé en septembre 2016 suit encore, pour l’essentiel, les anciennes règles. À l’examen, regardez donc la date du contrat avant de citer un article.
 
-## Le juge invente-t-il ?
+%flux Le bon réflexe face à une loi nouvelle : Quelle est la date des faits ? > Quelle est la date d’entrée en vigueur ? > Matière pénale ou civile ? > Contrat en cours ou non ? > Le texte prévoit-il une règle spéciale ?
 
-En théorie, non. En pratique, la loi ne prévoit pas tout. Le juge l’interprète, et ses choix se répètent. Quand la Cour de cassation change d’avis, on parle de **revirement**. Sa nouvelle réponse peut s’appliquer à des faits anciens, ce qui surprend parfois.
+## La loi dans l’espace
 
-| Source | Force | Exemple |
-| Loi | Obligatoire | Le délai de cinq ans pour agir |
-| Jurisprudence | Très écoutée, sans être une loi | Le devoir de conseil d’un vendeur professionnel |
-| Coutume et usages | Obligatoires dans un milieu | Un délai de prévenance dans un métier |
-| Doctrine | Aucune, mais elle inspire | Un article de professeur |
+En principe, les lois de police et de sûreté obligent tous ceux qui habitent le territoire, dit l’article 3 du Code civil. Un touriste belge qui dépasse la vitesse près de Metz paie son amende.
 
-?! Une directive devait être transposée avant le 1er janvier. L’État a oublié. En mars, une administration refuse à une citoyenne un droit prévu par cette directive. A-t-elle un argument ?
-> Oui. Une fois le délai dépassé, une disposition claire, précise et sans condition d’une directive peut être invoquée **contre l’État**.
-> En revanche, elle ne pourrait pas en principe l’utiliser directement contre un voisin ou une entreprise privée.
+Pour les contrats internationaux, les parties peuvent en général **choisir** la loi applicable. Si elles ne disent rien, un règlement européen, appelé Rome I, désigne souvent la loi du pays où habite le vendeur ou le prestataire. Le consommateur garde en principe la protection de son pays quand le professionnel y dirige son activité.
 
-? Le Conseil constitutionnel abroge une loi après une QPC. Quel est l’effet ?
-+ La loi disparaît, à la date fixée par le Conseil
-~ La loi reste en vigueur, mais on ne l’applique plus à cette personne
-~ Le Parlement doit voter pour confirmer
-> La décision vaut pour tous. Le Conseil peut laisser un délai au Parlement pour écrire une nouvelle règle.
+L’Alsace et la Moselle gardent un **droit local**. Metz est concernée. Les associations, le repos du dimanche ou l’artisanat y suivent des règles particulières, héritées de l’histoire. Le programme n’exige pas le détail, mais un professionnel de l’Est doit y penser.
 
-= Ordonnance : Texte pris par le Gouvernement dans le domaine de la loi, avec l’autorisation du Parlement.
+? Une loi pénale du 1er juillet supprime une amende prévue pour une pratique. M. Roth a commis les faits en mai. Son procès a lieu en septembre. Que risque-t-il ?
++ Plus rien au pénal : la loi plus douce lui profite
+~ L’amende, car les faits datent de mai
+~ La moitié de l’amende
+> La loi pénale plus douce s’applique aux faits non définitivement jugés. L’inverse serait interdit.
+
+? Un bail commercial signé en 2019 ne dit rien sur un point que la loi règle autrement depuis 2025. Quelle loi s’applique en principe ?
++ Celle du jour de la signature
+~ Celle du jour du procès
+~ La plus favorable au locataire
+> C’est la survie de la loi ancienne pour les contrats. Il faut pourtant vérifier si le nouveau texte se dit applicable aux baux en cours, ce qui arrive souvent en cette matière.
+
+?! Une loi publiée le 20 mars prévoit : « Les commerçants affichent le coût de réparation des appareils qu’ils vendent. Un décret fixe les modalités de cet affichage. » Le décret paraît le 15 juin et entre en vigueur le 1er septembre. Un contrôle a lieu le 2 avril chez Karim, un autre le 10 septembre. Que peut-on lui reprocher ?
+> **Le 2 avril.** La loi est publiée, mais elle a besoin d’un décret pour fonctionner. L’obligation n’est pas encore applicable. On ne peut rien reprocher à Karim.
+> **Le 10 septembre.** Le décret est en vigueur depuis le 1er septembre. L’obligation s’impose à tous les commerçants visés.
+> **La phrase attendue.** L’entrée en vigueur dépend de la publication, de la date fixée par le texte et, s’il le faut, du décret d’application.
+
+= Alinéa : Paragraphe d’un article, qui commence à la ligne.
+= Promulgation : Acte par lequel le Président de la République signe la loi et la rend exécutoire.
+= Rétroactivité : Application d’une règle à des faits passés avant elle.
+= Survie de la loi ancienne : Maintien de l’ancienne loi pour les contrats déjà signés.
+= Droit local : Règles propres à l’Alsace et à la Moselle.
+
+!retenir Un article se lit en conditions et en effets. Une loi se lit avec une date. Oubliez l’un ou l’autre, et la meilleure règle du monde donne une mauvaise réponse.
+
+# Les règles venues d’ailleurs | 1
+
+Le pot de confiture de Nora respecte une étiquette européenne. Le fichier de ses clients aussi. Son contrat avec un producteur du Japon peut suivre une convention internationale. Un petit salon de Metz vit déjà dans plusieurs étages de droit.
+
+## Les traités
+
+Un **traité** est un accord écrit entre États, ou entre des États et une organisation internationale. Il peut être bilatéral, à deux, ou multilatéral, à plusieurs.
+
+Pour produire ses effets en France, il doit franchir trois portes.
+
+1. **La signature**, puis la **ratification** ou l’approbation. Le Président de la République ratifie les traités. Les plus importants demandent une autorisation du Parlement, donnée par une loi : traités de paix, de commerce, qui engagent les finances de l’État ou modifient des lois.
+2. **La publication** au Journal officiel.
+3. **L’application par l’autre partie**, appelée réciprocité. Elle ne joue pas pour les traités qui protègent les droits de l’homme.
+
+L’article 55 de la Constitution en tire la conséquence : les traités régulièrement ratifiés et publiés ont une autorité **supérieure à celle des lois**.
+
+!exemple [Un traité dans la vie d’un cabinet] La convention fiscale entre la France et le Luxembourg évite qu’un frontalier paie deux fois l’impôt sur le même salaire. Elle passe avant la loi fiscale française. Un conseiller qui lit seulement le Code général des impôts se trompe.
+
+## La Convention européenne des droits de l’homme
+
+Attention à la première confusion de l’année. Le **Conseil de l’Europe** n’est pas l’Union européenne. Il réunit 46 États, siège à Strasbourg et protège les droits de l’homme, la démocratie et l’État de droit.
+
+Son texte principal est la **Convention européenne des droits de l’homme**, signée à Rome en 1950. La France l’a ratifiée en 1974. Elle garantit notamment :
+
+- le droit à un procès équitable (article 6) ;
+- le respect de la vie privée et familiale (article 8) ;
+- la liberté d’expression (article 10) ;
+- le respect des biens (article 1er du premier protocole).
+
+La Cour européenne des droits de l’homme, à Strasbourg, veille à son respect. Le chapitre 10 explique comment la saisir.
+
+## L’Union européenne : le droit primaire
+
+L’Union réunit 27 États. Ses règles se divisent en deux étages.
+
+Le **droit primaire** est formé des traités fondateurs et des textes de même valeur : le traité sur l’Union européenne, le traité sur le fonctionnement de l’Union européenne, et la Charte des droits fondamentaux. Il fixe les institutions, les compétences et les grandes libertés : circulation des personnes, des marchandises, des services et des capitaux.
+
+L’Union n’agit que dans les domaines que les États lui ont confiés. En dehors, chaque pays reste maître chez lui. Quand la compétence est partagée, le principe de **subsidiarité** demande de laisser agir l’État s’il peut faire aussi bien.
+
+## L’Union européenne : le droit dérivé
+
+Le **droit dérivé** est produit par les institutions. La **Commission** propose. Le **Parlement européen**, élu, et le **Conseil**, qui réunit les ministres des États, votent ensemble la plupart des textes.
+
+| Acte | Obligatoire ? | S’applique-t-il directement ? | Exemple |
+| Règlement | Oui, en entier | Oui, partout, sans loi nationale | Le RGPD, sur les données personnelles |
+| Directive | Oui, sur le but à atteindre | Non, il faut la transposer | Les droits des consommateurs |
+| Décision | Oui, pour ceux qu’elle vise | Oui, pour eux | Une amende contre un groupe pour entente |
+| Recommandation, avis | Non | Non | Un conseil adressé aux États |
+
+Le **règlement** entre par la grande porte. Le jour prévu, il vaut dans tous les pays, dans les mêmes termes. La **directive** sonne et attend : elle fixe un résultat et une date limite. Chaque État choisit la forme, loi ou décret, pour écrire ce résultat dans son droit. C’est la **transposition**.
+
+Pourquoi ces deux outils ? Le règlement **uniformise** : une seule règle pour tous. La directive **harmonise** : elle rapproche les droits nationaux en respectant leurs habitudes.
+
+## Quand l’État est en retard
+
+Un État n’a pas transposé la directive à temps. Que devient le citoyen ?
+
+La Cour de justice a répondu par étapes. Après la date limite, une disposition **claire, précise et sans condition** peut être invoquée **contre l’État** ou une administration. Le Conseil d’État l’a pleinement admis dans l’arrêt Perreux de 2009. On parle d’effet direct **vertical** : du citoyen vers l’État.
+
+En revanche, on ne peut pas en principe l’invoquer directement **contre une autre personne privée**, un voisin ou une entreprise. Il n’y a pas d’effet direct **horizontal** pour les directives. Le juge national doit alors lire son propre droit à la lumière de la directive, autant que possible. La victime du retard peut aussi demander réparation à l’État.
+
+!exemple [Un retard bien réel] La directive du 23 octobre 2024 sur les produits défectueux inclut les logiciels et les services d’intelligence artificielle. Les États devaient la transposer au plus tard le 9 décembre 2026. Fin décembre 2026, la France ne l’avait pas encore fait : un projet de loi prévoit une ordonnance. Les anciens articles du Code civil restent donc la règle écrite. Vérifiez ce point l’année de votre examen.
+
+## Deux principes à connaître
+
+**La primauté.** En 1964, la Cour de justice juge, dans l’arrêt Costa contre ENEL, que le droit européen l’emporte sur le droit national contraire, même plus récent. Sinon, chaque pays pourrait effacer la règle commune par une loi à lui.
+
+**L’effet direct.** En 1963, dans l’arrêt Van Gend en Loos, la Cour avait déjà dit que les traités créent des droits pour les personnes, et pas seulement des devoirs entre États. Un transporteur peut donc invoquer un article du traité devant son juge.
+
+!luxembourg La Cour de justice de l’Union européenne siège au Kirchberg. Un juge de Metz qui hésite sur le sens d’un règlement suspend son procès et lui pose une question. La réponse s’impose à tous les juges de l’Union.
+
+? Un règlement européen fixe une nouvelle règle d’étiquetage au 1er février. La France n’a voté aucune loi. Nora doit-elle l’appliquer ?
++ Oui, dès le 1er février
+~ Non, il faut attendre une loi française
+~ Seulement si elle vend à l’étranger
+> Le règlement est directement applicable. La transposition ne concerne que la directive.
+
+? Quelle organisation a créé la Cour européenne des droits de l’homme ?
++ Le Conseil de l’Europe
+~ L’Union européenne
+~ L’Organisation des Nations unies
+> La Cour de Strasbourg appartient au Conseil de l’Europe. La Cour de justice de l’Union européenne siège à Luxembourg.
+
+?! Une directive accorde aux voyageurs un remboursement en sept jours. La date limite de transposition était le 1er janvier. La France n’a rien fait. En mars, M. Faber réclame ce délai : A, à une régie de transport qui appartient à la ville ; B, à une petite compagnie privée. Que lui dites-vous ?
+> **Point commun.** La date limite est dépassée. La règle est claire, précise et sans condition : sept jours.
+> **Dossier A.** La régie dépend d’une autorité publique. M. Faber peut lui opposer la directive : effet direct vertical.
+> **Dossier B.** La compagnie est une personne privée. La directive ne peut pas, à elle seule, lui créer une obligation. Le juge cherchera à interpréter le droit français dans le sens de la directive.
+> **Solution de secours.** Si le droit français ne peut pas être interprété ainsi, M. Faber peut demander à l’État réparation du retard.
+
+= Traité : Accord écrit entre États ou organisations internationales.
+= Ratification : Acte par lequel un État s’engage définitivement par un traité.
+= Droit dérivé : Règles prises par les institutions de l’Union européenne.
+= Transposition : Écriture du contenu d’une directive dans le droit national.
+= Effet direct : Possibilité pour une personne d’invoquer une règle européenne devant son juge.
+= Subsidiarité : Principe selon lequel l’Union n’agit que si elle fait mieux que les États.
+
+!retenir Le règlement s’applique tout seul, la directive attend une transposition. Strasbourg pour les droits de l’homme, Luxembourg pour le droit de l’Union.
+
+# Les règles écrites en France | 1
+
+Inès croyait qu’une règle française venait toujours de l’Assemblée nationale. Mme Lorentz lui montre trois feuilles : une loi, une ordonnance, un arrêté municipal. « Même force ? » Non. Même quantité de papier, mais pas le même étage.
+
+## Le bloc de constitutionnalité
+
+La **Constitution du 4 octobre 1958** organise les pouvoirs publics : le Président, le Gouvernement, le Parlement, les juges. Mais elle ne vient pas seule. Son préambule renvoie à d’autres textes. Le Conseil constitutionnel, dans une décision du 16 juillet 1971 sur la liberté d’association, a jugé que cet ensemble s’impose au législateur. On l’appelle le **bloc de constitutionnalité**.
+
+| Texte | Ce qu’il apporte |
+| Constitution de 1958 | L’organisation de l’État et la répartition des pouvoirs |
+| Déclaration des droits de l’homme et du citoyen de 1789 | Liberté, égalité, propriété, légalité des peines |
+| Préambule de la Constitution de 1946 | Droits sociaux : grève, santé, travail, syndicat |
+| Charte de l’environnement de 2004 | Droit de vivre dans un environnement sain, précaution |
+| Principes fondamentaux reconnus par les lois de la République | Liberté d’association, droits de la défense |
+
+Le Conseil constitutionnel dégage aussi des **principes à valeur constitutionnelle**, comme la continuité du service public ou la dignité de la personne.
+
+Réviser la Constitution est difficile, et c’est voulu. Il faut l’accord des deux assemblées dans les mêmes termes, puis un référendum, ou un vote des trois cinquièmes du Parlement réuni en Congrès à Versailles.
+
+## La loi
+
+La **loi**, au sens strict, est le texte voté par le Parlement. L’article 34 de la Constitution donne la liste de ses matières. Dans certaines, la loi fixe les **règles**, jusque dans le détail : droits civiques, nationalité, crimes et délits, impôts. Dans d’autres, elle fixe les **principes** seulement : enseignement, environnement, propriété, obligations civiles et commerciales, travail.
+
+Tout le reste appartient au Gouvernement. L’article 37 le dit : les matières autres que celles du domaine de la loi ont un caractère réglementaire. Sous la Ve République, la loi est donc reine, mais dans un royaume qui a des frontières.
+
+| Sorte de loi | Particularité |
+| Loi constitutionnelle | Elle modifie la Constitution |
+| Loi organique | Elle complète la Constitution. Le Conseil constitutionnel la contrôle toujours |
+| Loi ordinaire | La loi de tous les jours |
+| Loi de finances | Elle autorise chaque année les recettes et les dépenses de l’État |
+| Loi référendaire | Elle est adoptée directement par le peuple |
+
+## Comment naît une loi ?
+
+Suivons un texte fictif, « pour des salons de thé plus accessibles ».
+
+**1. L’initiative.** Le Premier ministre dépose un **projet** de loi, après avis du Conseil d’État et passage en Conseil des ministres. Un député ou un sénateur dépose une **proposition** de loi. Projet : Gouvernement. Proposition : Parlement. Le jury adore cette différence.
+
+**2. La discussion.** Une commission examine le texte, puis l’assemblée en débat. Députés, sénateurs et Gouvernement peuvent proposer des **amendements**, c’est-à-dire des modifications.
+
+**3. La navette.** Le texte passe d’une assemblée à l’autre, jusqu’à ce que les deux votent les mêmes mots. En cas de désaccord, une **commission mixte paritaire**, sept députés et sept sénateurs, cherche un compromis. Si elle échoue, le Gouvernement peut demander à l’Assemblée nationale de décider seule, en dernière lecture.
+
+**4. Le contrôle éventuel.** Avant la promulgation, le Conseil constitutionnel peut être saisi par le Président de la République, le Premier ministre, le président d’une assemblée, soixante députés ou soixante sénateurs. Il a un mois pour répondre, huit jours en cas d’urgence.
+
+**5. La promulgation**, dans les quinze jours, puis **la publication** au Journal officiel.
+
+!attention [L’article 49, alinéa 3] Le Gouvernement peut engager sa responsabilité sur un texte. Il est alors adopté sans vote, sauf si une motion de censure est votée. Depuis 2008, cet outil est limité : les textes budgétaires et un seul autre texte par session.
+
+## Les ordonnances
+
+Le Parlement manque parfois de temps, surtout pour des réformes techniques. L’article 38 de la Constitution permet au Gouvernement de lui demander l’autorisation de prendre lui-même, pour une durée limitée, des mesures du domaine de la loi : ce sont les **ordonnances**.
+
+%flux Le chemin d’une ordonnance : Loi d’habilitation votée par le Parlement > Ordonnance prise en Conseil des ministres > Publication et entrée en vigueur > Projet de loi de ratification déposé dans le délai > Ratification expresse par le Parlement
+
+Que vaut une ordonnance ? Tant qu’elle n’est pas ratifiée, elle a en principe la valeur d’un règlement et le juge administratif peut l’annuler. Après une ratification **expresse**, elle a valeur de loi. Si le projet de ratification n’est pas déposé à temps, elle devient caduque.
+
+De grandes parties de ce manuel viennent d’ordonnances : la réforme des contrats du 10 février 2016, ratifiée par une loi du 20 avril 2018, et la réforme des sûretés du 15 septembre 2021.
+
+## Les règlements
+
+Le **pouvoir réglementaire** appartient surtout au Premier ministre. Deux sortes de textes.
+
+- Le règlement **d’application** complète une loi : un délai, un formulaire, un montant.
+- Le règlement **autonome** intervient dans les matières qui ne sont pas réservées à la loi, comme la procédure civile.
+
+| Texte | Auteur | Exemple |
+| Décret en Conseil des ministres | Président de la République | Certaines nominations, certaines règles importantes |
+| Décret | Premier ministre | L’application d’une loi |
+| Arrêté ministériel | Un ministre | Le modèle d’une déclaration |
+| Arrêté préfectoral | Le préfet, dans son département | Des mesures en cas de sécheresse |
+| Arrêté municipal | Le maire, dans sa commune | L’heure de fermeture des terrasses |
+
+Une **circulaire** n’est pas en principe une règle nouvelle. Elle explique un texte aux agents. Un comptable la lit avec intérêt, mais il cite la loi. Exception célèbre : en matière fiscale, le contribuable peut se prévaloir de l’interprétation publiée par l’administration.
+
+## Les sources négociées
+
+Des personnes privées peuvent aussi écrire des règles qui dépassent leur seul contrat. Une **convention collective**, négociée entre syndicats de salariés et d’employeurs, s’applique à tous les salariés des entreprises concernées. Le ministre du Travail peut l’**étendre** à toute une branche. L’UE 3 en parle en détail.
+
+? Un député dépose un texte. Comment l’appelle-t-on ?
++ Une proposition de loi
+~ Un projet de loi
+~ Un décret
+> Projet : Gouvernement. Proposition : parlementaire.
+
+? Quelle est la valeur d’une ordonnance publiée mais pas encore ratifiée ?
++ Celle d’un règlement, en principe
+~ Celle de la Constitution
+~ Aucune : elle n’existe pas
+> Elle s’applique déjà, mais le juge administratif peut la contrôler. La ratification expresse lui donne valeur de loi.
+
+?! Le Gouvernement veut : 1. créer un nouveau délit ; 2. modifier le formulaire de déclaration d’une entreprise ; 3. réécrire rapidement tout le droit d’un contrat. Quel instrument choisir à chaque fois ?
+> **1. Une loi.** L’article 34 réserve à la loi les crimes et délits. Le Gouvernement dépose un projet de loi. Les contraventions, elles, relèvent du règlement.
+> **2. Un arrêté ou un décret.** Un formulaire n’est pas dans le domaine de la loi.
+> **3. Une ordonnance.** La matière relève de la loi, mais elle est technique et urgente. Il faut d’abord une loi d’habilitation, puis une ratification.
+
+?! Un maire prend un arrêté : « Les commerces du centre paieront une taxe de 200 € par mois pour embellir la ville. » Mme Lorentz fronce les sourcils. Pourquoi ?
+> **Règle.** L’article 34 de la Constitution réserve à la loi l’assiette, le taux et les modalités de recouvrement des impôts de toute nature.
+> **Application.** Le maire crée seul un impôt nouveau, par simple arrêté.
+> **Conclusion.** L’arrêté est illégal. Les commerçants peuvent demander son annulation au tribunal administratif, en principe dans les deux mois de sa publication.
+
+= Bloc de constitutionnalité : Ensemble des textes et principes de valeur constitutionnelle.
+= Projet de loi : Texte proposé par le Gouvernement.
+= Proposition de loi : Texte proposé par un député ou un sénateur.
+= Amendement : Modification proposée à un texte en discussion.
+= Ordonnance : Texte du Gouvernement dans le domaine de la loi, avec l’autorisation du Parlement.
+= Pouvoir réglementaire : Pouvoir de prendre des décrets et des arrêtés.
+
+!retenir La loi fixe l’essentiel, le règlement complète, l’ordonnance emprunte le domaine de la loi avec une permission. Demandez toujours au texte : qui t’a signé ?
+
+# Le juge, l’usage et le professeur | 1
+
+La loi ne prévoit pas tout. Quand le Code civil est né, en 1804, personne n’avait vu une voiture, un avion ou un robot. Pourtant, des juges ont répondu aux victimes de ces machines. Comment ?
+
+## Le juge doit répondre
+
+L’article 4 du Code civil est sévère : le juge qui refuse de juger, « sous prétexte du silence, de l’obscurité ou de l’insuffisance de la loi », commet un **déni de justice**. Il doit donc répondre, même si le texte est vieux, flou ou absent.
+
+Mais l’article 5 fixe une limite. Le juge ne peut pas prononcer « par voie de disposition générale et réglementaire ». Il tranche le procès qui est devant lui. Il ne fait pas de loi pour tout le monde. Sa décision n’a d’autorité qu’entre les personnes du procès et pour la chose jugée.
+
+Entre ces deux articles, un large espace : **l’interprétation**.
+
+## Comment le juge interprète
+
+| Méthode | Idée | Exemple |
+| Lire les mots | Un texte clair ne s’interprète pas | « Deux ans » veut dire deux ans |
+| Chercher le but | Qu’a voulu protéger la loi ? | Une règle pour les « lettres » s’applique aux courriels |
+| Raisonner par analogie | Même situation, même solution | Étendre une protection à un cas voisin |
+| Raisonner a contrario | Ce que la règle ne dit pas est exclu | Un texte vise les majeurs, donc pas les mineurs |
+| Raisonner a fortiori | Si le moins est interdit, le plus l’est aussi | On interdit les vélos, donc les camions |
+
+Deux vieux adages complètent la boîte à outils. **Les exceptions s’interprètent strictement** : on ne les étend pas. **La règle spéciale déroge à la règle générale** : le droit de la consommation passe avant le droit commun de la vente quand il s’applique.
+
+## La jurisprudence
+
+La **jurisprudence** est l’ensemble des décisions rendues par les juridictions. Dans un sens plus étroit, c’est la solution qu’elles répètent sur une question. Une décision isolée est un indice. Une série constante de décisions de la Cour de cassation est presque une règle.
+
+Pourquoi « presque » ? En droit, les autres juges restent libres. En fait, un tribunal qui s’écarte de la Cour de cassation sait que sa décision sera probablement cassée. Et les avocats, les assureurs, les experts-comptables conseillent leurs clients en suivant cette solution.
+
+La jurisprudence peut changer : c’est le **revirement**. Comme le juge dit ce que la loi signifie, sa nouvelle lecture s’applique en principe aussi aux faits passés. Une entreprise prudente hier peut devenir fautive aujourd’hui. Pour adoucir ce choc, la Cour de cassation accepte parfois de limiter l’effet dans le temps de son revirement.
+
+!exemple [Le juge invente une responsabilité] Au début du XXe siècle, les accidents de machine se multiplient. La victime ne peut pas prouver une faute. En 1930, dans l’arrêt Jand’heur, la Cour de cassation tire d’un vieil article du Code civil une règle nouvelle : le gardien d’une chose répond du dommage qu’elle cause, sans faute à prouver. Le Parlement n’avait pas bougé un mot.
+
+## Lire une décision de la Cour de cassation
+
+Inès ouvre son premier arrêt. Tout y est en une page, dans un ordre fixe.
+
+1. **L’en-tête :** la formation, la date, le numéro de pourvoi. Par exemple « Cass. com., 26 novembre 2003, n° 00-10.243 ».
+2. **Les faits et la procédure :** qui, quoi, ce qu’a décidé la cour d’appel.
+3. **Les moyens :** les arguments de celui qui a formé le pourvoi.
+4. **La réponse de la Cour :** la règle, puis le contrôle.
+5. **Le dispositif :** « casse et annule » ou « rejette le pourvoi ».
+
+Un arrêt de **cassation** commence en général par le texte visé. Il contient souvent un **attendu de principe**, une phrase générale qui énonce la règle. Un arrêt de **rejet** approuve la cour d’appel.
+
+Les formations donnent un indice d’importance : une chambre, puis une chambre mixte, puis l’**assemblée plénière**, la plus solennelle.
+
+%flux Fiche d’arrêt en cinq lignes : Faits qualifiés > Procédure > Problème de droit > Solution > Portée
+
+## La coutume et les usages
+
+La **coutume** naît sans texte. Il faut deux éléments : une pratique **ancienne et répétée**, et la conviction qu’elle est **obligatoire**. La femme mariée peut prendre le nom de son mari : cela vient de la coutume, et vaut aujourd’hui pour chaque époux.
+
+Les **usages professionnels** sont plus modestes. Ils vivent dans un métier ou une région. Entre commerçants du même secteur, ils peuvent compléter un contrat muet : un délai de livraison, une tolérance sur le poids, un pourcentage de commission.
+
+| Position de la coutume | Explication | Exemple |
+| Selon la loi | La loi y renvoie elle-même | L’article 1194 du Code civil cite l’usage parmi les suites du contrat |
+| À côté de la loi | Elle remplit un vide | Un usage du commerce du bois |
+| Contre la loi | En principe refusée | Rare exception : le don manuel, de la main à la main, malgré l’exigence d’un notaire |
+
+## La doctrine
+
+La **doctrine** réunit les écrits des professeurs, magistrats, avocats. Elle n’oblige personne. Mais elle critique, explique, propose. Le législateur et les juges la lisent. La grande réforme des contrats de 2016 a été préparée par des groupes de professeurs. Une idée peut mettre trente ans à devenir un article.
+
+| Source | Oblige-t-elle ? | D’où vient sa force ? |
+| Loi | Oui | Le vote du Parlement |
+| Jurisprudence | Non en théorie, beaucoup en pratique | La hiérarchie des juridictions |
+| Coutume | Oui, si ses conditions sont réunies | Le temps et la conviction |
+| Doctrine | Non | La qualité des arguments |
+
+? Un juge déclare : « La loi est obscure, je ne juge pas. » Que lui reproche-t-on ?
++ Un déni de justice
+~ Un excès de pouvoir réglementaire
+~ Rien, il est honnête
+> L’article 4 du Code civil l’oblige à répondre.
+
+? La Cour de cassation rend un arrêt dans l’affaire Martin contre Lopez. Le tribunal de Lille est-il juridiquement obligé de le suivre dans l’affaire Durand ?
++ Non, mais il s’en écarte rarement
+~ Oui, comme une loi
+~ Oui, sous peine d’amende
+> L’article 5 du Code civil interdit les arrêts de règlement. L’autorité est pratique, pas légale.
+
+?! Un texte punit celui qui « pénètre dans un bus avec un chien ». M. Haas monte avec un lynx apprivoisé. Le conducteur veut le faire condamner « par analogie ». Est-ce possible ? Et si le texte était une règle civile du contrat de transport ?
+> **Au pénal.** Non. La loi pénale est d’interprétation stricte. Personne ne peut être puni pour un fait que le texte ne vise pas, même si l’idée semble la même.
+> **Au civil.** Le juge est plus libre. Il peut chercher le but de la clause, protéger les voyageurs, et refuser le lynx a fortiori.
+> **Leçon.** La méthode d’interprétation dépend de la matière.
+
+?! Dans le commerce du fromage d’une vallée, tout le monde accepte depuis cinquante ans un écart de poids de 2 % à la livraison. Le contrat entre deux négociants ne dit rien. L’acheteur refuse un lot qui pèse 1,5 % de moins. Qui a raison ?
+> **Règle.** L’article 1194 du Code civil : le contrat oblige à ce qui est écrit, mais aussi à toutes les suites que lui donnent l’équité, l’usage ou la loi.
+> **Application.** L’usage est ancien, constant et connu dans la profession. Les deux parties en font partie. L’écart de 1,5 % reste dans la tolérance.
+> **Conclusion.** Le vendeur a de bons arguments. L’acheteur aurait pu écarter l’usage par une clause claire.
+
+= Déni de justice : Refus de juger, interdit au juge.
 = Revirement de jurisprudence : Changement de position d’une haute juridiction.
-= Transposition : Écriture d’une directive dans le droit national.
+= Interprétation : Recherche du sens d’un texte.
+= Coutume : Pratique ancienne que l’on considère comme obligatoire.
+= Usage professionnel : Pratique habituelle d’un métier ou d’un lieu.
+= Doctrine : Opinions écrites des spécialistes du droit.
 
-!retenir Demandez toujours à une règle : qui t’a écrite, quand, et à quel étage habites-tu ?
+!retenir Le juge doit répondre, mais il ne fait pas la loi. Sa réponse, répétée, finit pourtant par compter presque autant qu’elle.
 
-# Les juges et le procès | 1
+# Quand deux règles se contredisent | 1
 
-Un tribunal ressemble à un théâtre. Chacun a son rôle, sa place et parfois son costume. Quand on connaît la distribution, on a déjà moins peur.
+Un arrêté permet, une loi interdit, un règlement européen dit autre chose. Trois feuilles sur la table d’Inès. Laquelle garder ? Pour répondre, il faut un ordre et des gardiens.
+
+## La pyramide
+
+Un juriste autrichien, Hans Kelsen, a proposé une image restée célèbre : les règles forment une pyramide. Chaque étage tire sa force de l’étage supérieur et doit le respecter.
+
+%pyramide La hiérarchie des normes : Constitution > Traités et droit de l’Union européenne > Lois et ordonnances ratifiées > Règlements : décrets, puis arrêtés > Contrats et actes des personnes
+
+Les principes généraux du droit, dégagés par le Conseil d’État, comme l’égalité devant le service public, s’imposent aux règlements. On les place entre la loi et le décret.
+
+Dans l’ordre interne, la Constitution reste au sommet. Le Conseil d’État l’a jugé en 1998, dans l’arrêt Sarran, et la Cour de cassation en 2000, dans l’arrêt Fraisse. La Cour de justice de l’Union européenne voit les choses autrement : pour elle, le droit européen prime sur tout le droit national. Le désaccord est théorique la plupart du temps, car les juges cherchent à éviter le conflit.
+
+## Trois outils pour choisir
+
+Quand deux règles se contredisent, posez ces questions dans l’ordre.
+
+1. **Sont-elles au même étage ?** Si non, la plus haute l’emporte.
+2. **L’une est-elle plus précise ?** À étage égal, la règle spéciale déroge à la règle générale.
+3. **Laquelle est la plus récente ?** À étage égal et à précision égale, la nouvelle remplace l’ancienne. On parle d’abrogation tacite.
+
+!attention [Exception du droit du travail] Entre une loi, une convention collective et un contrat de travail, on applique souvent la règle la **plus favorable au salarié**, sauf dans les matières où la loi en décide autrement. Ne transportez pas ce principe dans les autres branches.
+
+## Contrôler la loi avant sa promulgation
+
+Le **Conseil constitutionnel** compte neuf membres nommés pour neuf ans, sans renouvellement. Les anciens Présidents de la République peuvent aussi y siéger. Il contrôle la loi **avant** la promulgation : c’est le contrôle a priori.
+
+Il est obligatoire pour les lois organiques et les règlements des assemblées. Pour les lois ordinaires, il faut une saisine. Un article jugé contraire à la Constitution ne peut pas être promulgué.
+
+## Contrôler la loi après : la QPC
+
+Jusqu’en 2010, une loi promulguée devenait presque intouchable. La **question prioritaire de constitutionnalité**, créée par la révision de 2008, a changé cela. Toute personne qui est partie à un procès peut soutenir qu’une loi porte atteinte aux droits et libertés garantis par la Constitution.
+
+%flux Le voyage d’une QPC : Une partie pose la question par écrit > Le juge vérifie trois conditions > Le Conseil d’État ou la Cour de cassation filtre en trois mois > Le Conseil constitutionnel décide en trois mois > La loi est gardée ou abrogée
+
+Les **trois conditions** du premier juge :
+
+- la loi s’applique au litige ou à la procédure ;
+- elle n’a pas déjà été déclarée conforme, sauf changement de circonstances ;
+- la question n’est pas dépourvue de caractère sérieux.
+
+Pendant ce temps, le procès attend en principe. Si la loi est contraire à la Constitution, elle est **abrogée** pour tout le monde, à la date fixée par le Conseil. Il peut laisser quelques mois au Parlement pour réécrire le texte.
+
+## Contrôler la loi face aux traités
+
+Qui vérifie que la loi respecte un traité ? Pas le Conseil constitutionnel : il s’est déclaré incompétent en 1975, à propos de la loi sur l’interruption volontaire de grossesse. Cette mission revient à **tous les juges ordinaires**.
+
+La Cour de cassation l’a accepté la première, le 24 mai 1975, dans l’affaire des cafés Jacques Vabre : une taxe douanière française, même plus récente, cède devant le traité européen. Le Conseil d’État a attendu le 20 octobre 1989 et l’arrêt Nicolo.
+
+Le juge n’annule pas la loi. Il l’**écarte** : il refuse de l’appliquer dans ce procès-là. Le texte reste dans le code, mais tout le monde a compris.
+
+| | Contrôle de constitutionnalité | Contrôle de conventionnalité |
+| Question | La loi respecte-t-elle la Constitution ? | La loi respecte-t-elle un traité ? |
+| Qui décide ? | Le Conseil constitutionnel seul | Tous les juges |
+| Quand ? | Avant la promulgation, ou par une QPC | Pendant un procès |
+| Effet | La loi disparaît pour tous | La loi est écartée dans l’affaire |
+
+## Contrôler les règlements
+
+Un décret ou un arrêté doit respecter tout ce qui est au-dessus de lui. Deux chemins existent.
+
+**L’action.** On demande au juge administratif d’annuler le texte : c’est le **recours pour excès de pouvoir**. Le délai est en principe de deux mois à partir de la publication. L’annulation vaut pour tous et efface le texte depuis l’origine, sauf si le juge en décide autrement.
+
+**L’exception.** On découvre l’illégalité plus tard, quand le texte nous est opposé. On demande au juge d’écarter le règlement : c’est l’**exception d’illégalité**. Pour un règlement, elle n’est pas enfermée dans le délai de deux mois. Le juge pénal peut aussi vérifier la légalité d’un arrêté quand la condamnation en dépend.
+
+!exemple [L’écran de la loi] Un arrêté reprend exactement une loi. On l’accuse de violer la Constitution. Le juge administratif refuse de juger, car il jugerait en réalité la loi. On dit que la loi fait **écran**. Depuis 2010, la QPC permet de contourner cet écran.
+
+?! Un décret oblige les cafés à fermer à 22 heures. Une loi fixe la limite à minuit. Un café reçoit une amende pour une fermeture à 23 heures, trois ans après la publication du décret. Le délai de deux mois est passé depuis longtemps. Est-il trop tard ?
+> **Conflit.** Décret contre loi : la loi est plus haute.
+> **Action.** Le recours pour excès de pouvoir est tardif : le délai de deux mois est dépassé.
+> **Exception.** Mais le café peut soulever l’exception d’illégalité devant le juge qui examine l’amende.
+> **Conclusion.** Le juge doit écarter le décret contraire à la loi. L’amende tombe.
+
+?! Une loi interdit toute publicité pour un produit. Une entreprise pense que cette loi viole la liberté d’entreprendre, tirée de la Déclaration de 1789, et un règlement européen. Elle est poursuivie devant un tribunal. Quels arguments, devant qui, et avec quels effets ?
+> **Argument 1, la Constitution.** Elle pose une QPC par écrit distinct. Le tribunal vérifie les trois conditions et transmet. Le Conseil constitutionnel peut abroger la loi pour tous.
+> **Argument 2, le droit européen.** Le tribunal contrôle lui-même. S’il y a contradiction, il écarte la loi dans ce procès. S’il doute du sens du règlement, il interroge la Cour de justice.
+> **Ordre.** La QPC est prioritaire : le juge doit l’examiner d’abord, sans l’empêcher d’interroger aussi la Cour de justice.
+
+? Qui peut écarter une loi française contraire à un traité ?
++ Tout juge, pendant un procès
+~ Le Conseil constitutionnel seulement
+~ Le Président de la République
+> C’est le contrôle de conventionnalité, admis depuis Jacques Vabre en 1975 et Nicolo en 1989.
+
+? Une loi générale de 2020 et une loi spéciale de 2015 se contredisent. Laquelle s’applique en principe dans le domaine de la loi spéciale ?
++ La loi spéciale de 2015
+~ La loi générale de 2020, plus récente
+~ Aucune des deux
+> La règle spéciale déroge à la règle générale, même si la générale est plus récente, sauf volonté contraire claire du législateur.
+
+= Contrôle de constitutionnalité : Vérification qu’une loi respecte la Constitution.
+= Contrôle de conventionnalité : Vérification qu’une loi respecte les traités.
+= QPC : Question posée pendant un procès pour contester une loi au nom des droits garantis par la Constitution.
+= Recours pour excès de pouvoir : Demande d’annulation d’un acte administratif illégal.
+= Exception d’illégalité : Argument qui demande au juge d’écarter un règlement illégal.
+
+!retenir Cherchez l’étage, puis la règle spéciale, puis la date. Constitution : le Conseil constitutionnel abroge. Traité : chaque juge écarte.
+
+# La carte des tribunaux | 1
+
+Trois dossiers arrivent le même matin. Un fournisseur réclame 8 000 € à Nora. Une serveuse conteste son licenciement. La mairie refuse une terrasse. « On les envoie au tribunal », dit Inès. « Lequel ? » demande Mme Lorentz. Se tromper de porte fait perdre des mois.
+
+## Deux ordres, une frontière
+
+Depuis la Révolution, la France sépare les autorités administratives et les juges ordinaires. L’arrêt **Blanco**, rendu par le Tribunal des conflits le 8 février 1873, en a tiré une idée célèbre : la responsabilité de l’État suit ses propres règles, devant son propre juge. Il en est resté deux familles de tribunaux, appelées **ordres de juridiction**.
+
+- L’**ordre judiciaire** juge les conflits entre personnes privées et les infractions. À son sommet : la **Cour de cassation**.
+- L’**ordre administratif** juge les conflits avec l’administration. À son sommet : le **Conseil d’État**.
+
+Quand les deux ordres se disputent un dossier, ou le refusent tous les deux, le **Tribunal des conflits** désigne le bon. Il réunit à parts égales des membres des deux cours suprêmes.
+
+!exemple [Le même camion, deux juges] Un camion privé renverse l’enseigne de Nora : juge judiciaire. Une voiture de la mairie renverse l’enseigne : on pense au juge administratif. Pourtant une loi de 1957 confie au juge judiciaire presque tous les accidents causés par un véhicule, même public. La carte a donc des exceptions, et on vérifie toujours.
+
+## L’ordre judiciaire, côté civil
+
+Les juridictions civiles **tranchent des litiges** entre personnes. Elles ne punissent pas.
+
+| Juridiction | Qui juge ? | Pour quels litiges ? |
+| Tribunal judiciaire | Des magistrats professionnels | Tout ce qui n’est pas confié à un autre : famille, propriété, contrats civils, responsabilité |
+| Chambre de proximité, aussi appelée tribunal de proximité | Un magistrat du tribunal judiciaire | Des litiges du quotidien, en principe jusqu’à 10 000 € |
+| Juge des contentieux de la protection | Un juge spécialisé du tribunal judiciaire | Tutelles, loyers d’habitation, crédits à la consommation, surendettement |
+| Tribunal de commerce | Des commerçants élus par leurs pairs | Litiges entre commerçants, actes de commerce, sociétés commerciales, faillites |
+| Conseil de prud’hommes | Autant de représentants des salariés que des employeurs | Conflits individuels nés d’un contrat de travail |
+| Tribunal paritaire des baux ruraux | Un juge et des représentants des bailleurs et des fermiers | Location de terres agricoles |
+
+Le **tribunal judiciaire** est la juridiction de droit commun. L’expression signifie : s’il n’y a pas de texte spécial, c’est lui. Il a aussi des compétences exclusives, que personne d’autre ne peut prendre : l’état des personnes, la propriété d’un immeuble, les marques, la succession.
+
+Le juge du **tribunal de commerce** s’appelle un juge consulaire. Il n’est pas magistrat de métier. Il exerce bénévolement, à côté de son entreprise. L’idée : un litige d’affaires est mieux compris par quelqu’un du métier.
+
+Le **conseil de prud’hommes** cherche d’abord un accord devant le bureau de conciliation et d’orientation. En cas d’échec, le bureau de jugement tranche. À égalité de voix, un magistrat professionnel vient départager : le juge **départiteur**.
+
+!attention [Le cas de Metz] En Alsace et en Moselle, il n’y a pas de tribunal de commerce. Une **chambre commerciale** du tribunal judiciaire le remplace. Un magistrat professionnel la préside, avec deux juges élus. Pour Nora, commerçante à Metz, c’est donc là que l’on va.
+
+!attention [Un essai en cours] Depuis janvier 2025 et pour quatre ans, douze tribunaux de commerce sont devenus **tribunaux des activités économiques**. Ils s’occupent des entreprises en difficulté de presque toutes les professions, y compris les agriculteurs et les associations. Pour les plus grosses demandes, une contribution financière peut être exigée.
+
+## L’ordre judiciaire, côté pénal
+
+Les juridictions pénales **punissent les infractions** au nom de la société. La gravité du fait choisit la salle.
+
+| Infraction | Peine principale | Juridiction | Exemple |
+| Contravention | Une amende, 1 500 € au plus, 3 000 € en cas de récidive quand un texte le prévoit | Tribunal de police | Un excès de vitesse |
+| Délit | Jusqu’à dix ans de prison, amende | Tribunal correctionnel | Un vol, une escroquerie |
+| Crime puni de quinze ou vingt ans | Réclusion | Cour criminelle départementale, cinq magistrats sans jurés | Un vol à main armée |
+| Autres crimes, récidive, mineurs de 16 ans et plus | Réclusion, jusqu’à la perpétuité | Cour d’assises, ou cour d’assises des mineurs | Un meurtre |
+
+La **cour d’assises** réunit trois magistrats et des jurés tirés au sort : six en première instance, neuf en appel. C’est le seul endroit où un citoyen ordinaire juge un crime.
+
+Avant le procès, le **procureur de la République** reçoit les plaintes et décide de poursuivre ou non. Dans les affaires graves ou complexes, un **juge d’instruction** cherche les preuves, à charge et à décharge.
+
+La victime peut demander réparation devant le juge pénal : elle se constitue **partie civile**. Elle évite ainsi un second procès.
+
+## L’ordre administratif
+
+Trois étages suffisent.
+
+- Le **tribunal administratif** juge en premier la plupart des recours : permis de construire, sanctions, impôts directs, marchés publics.
+- La **cour administrative d’appel** rejuge.
+- Le **Conseil d’État** contrôle le droit. Il juge aussi directement certains recours, contre les décrets par exemple. Il a une seconde casquette : conseiller du Gouvernement sur les projets de loi.
+
+Le délai ordinaire est court : **deux mois** à partir de la décision, de sa notification ou de sa publication. Si l’administration ne répond pas, son silence de deux mois vaut en principe acceptation, mais les exceptions sont si nombreuses que l’on vérifie à chaque fois.
+
+## Première règle : la compétence matérielle
+
+La **compétence d’attribution**, ou matérielle, répond à la question : quel type de tribunal ? On suit un chemin.
+
+%flux Trouver le type de tribunal : Y a-t-il une administration en face ? > Demande-t-on une peine ? > Un contrat de travail est-il en cause ? > Les deux personnes sont-elles commerçantes ? > Sinon, tribunal judiciaire
+
+Le cas délicat est l’**acte mixte** : un commerçant face à un non-commerçant. Le non-commerçant est mieux traité. S’il attaque, il choisit entre le tribunal judiciaire et le tribunal de commerce. S’il est attaqué, il faut l’appeler devant le tribunal judiciaire.
+
+!exemple [Trois situations, trois réponses] 1. Le grossiste de Nora, commerçant, l’attaque pour une facture professionnelle. Deux commerçants : juridiction commerciale. 2. Mme Klein, cliente retraitée, attaque Nora pour un gâteau avarié. Elle choisit. 3. Nora réclame à Mme Klein le prix d’un buffet. Elle doit aller devant le tribunal judiciaire ou sa chambre de proximité.
+
+## Deuxième règle : la compétence territoriale
+
+La **compétence territoriale** répond à la question : dans quelle ville ? Le principe tient dans l’article 42 du Code de procédure civile : le tribunal du lieu où **demeure le défendeur**. Celui qui attaque se déplace. C’est logique : on ne sait pas encore s’il a raison.
+
+Plusieurs options existent.
+
+| Matière | Le demandeur peut choisir aussi… |
+| Contrat | Le lieu de la livraison ou de l’exécution du service |
+| Accident, faute | Le lieu du fait qui cause le dommage, ou celui où le dommage est subi |
+| Consommateur qui attaque un professionnel | Le lieu où il habitait au moment du contrat ou du dommage |
+| Pension alimentaire | Le lieu où habite celui qui la demande |
+
+Pour un **immeuble**, il n’y a pas de choix : seul le tribunal du lieu où il se trouve est compétent. Une société peut être attaquée au lieu de son siège, et souvent aussi au lieu d’une succursale importante concernée par le litige : c’est la jurisprudence dite des gares principales.
+
+Un contrat peut-il choisir la ville d’avance ? L’article 48 du Code de procédure civile est méfiant. Une telle clause est réputée non écrite, sauf si toutes les parties sont **commerçantes** et si elle est écrite de façon **très apparente**.
+
+## Les personnes du procès
+
+- Les **magistrats du siège** jugent. Ils sont indépendants et inamovibles : on ne peut pas les déplacer sans leur accord.
+- Les **magistrats du parquet**, dont le procureur, représentent la société. Ils sont organisés en hiérarchie, sous l’autorité du ministre de la Justice.
+- Les **juges non professionnels** : juges consulaires, conseillers prud’homaux, jurés.
+- Le **greffier** garantit la procédure et conserve les actes.
+- L’**avocat** conseille, assiste et représente.
+- Le **commissaire de justice** a remplacé l’huissier et le commissaire-priseur judiciaire depuis juillet 2022. Il remet les actes, constate des faits, fait exécuter les jugements.
+- L’**expert** éclaire le juge sur une question technique. Un expert-comptable peut être désigné.
+
+? Un salarié attaque son employeur, une société commerciale, pour des heures supplémentaires impayées. Quel tribunal ?
++ Le conseil de prud’hommes
+~ Le tribunal de commerce
+~ Le tribunal correctionnel
+> Le litige est individuel et vient du contrat de travail. La qualité de société commerciale de l’employeur n’y change rien.
+
+? Une clause d’un contrat signé avec un particulier dit : « Seul le tribunal de Paris est compétent. » Le client habite Thionville. Que vaut-elle ?
++ Elle est réputée non écrite
+~ Elle s’applique si elle est en gras
+~ Elle s’applique si le client l’a lue
+> L’article 48 du Code de procédure civile réserve ces clauses aux commerçants entre eux.
+
+?! Pour chaque situation, donnez l’ordre, la juridiction et la ville. 1. Karim, commerçant à Nancy, n’a pas payé un grossiste de Reims pour une livraison faite à Nancy. 2. M. Roth, retraité à Metz, veut l’annulation d’un permis de construire accordé par sa mairie à son voisin. 3. Une cliente de Metz commande sur internet un canapé à une société de Lille. Il n’arrive jamais.
+> **1.** Ordre judiciaire. Deux commerçants, un acte commercial : tribunal de commerce de Nancy. C’est le domicile du défendeur et aussi le lieu de livraison.
+> **2.** Ordre administratif, car le permis est un acte de la mairie. Tribunal administratif de Strasbourg, dans le ressort duquel se trouve Metz. Délai : deux mois à partir de l’affichage sur le terrain.
+> **3.** Ordre judiciaire. La cliente est consommatrice : elle peut saisir le tribunal du lieu où elle habitait lors de la commande, donc Metz. Selon la somme, l’affaire va à la chambre de proximité ou au tribunal judiciaire.
+
+= Ordre de juridiction : Famille de tribunaux placée sous une même cour suprême.
+= Compétence d’attribution : Règle qui désigne le type de tribunal.
+= Compétence territoriale : Règle qui désigne la ville du tribunal.
+= Acte mixte : Acte commercial pour une personne et civil pour l’autre.
+= Partie civile : Victime qui demande réparation devant un juge pénal.
+= Juge consulaire : Commerçant élu pour juger au tribunal de commerce.
+= Ministère public : Magistrats qui défendent les intérêts de la société, appelés aussi le parquet.
+
+!retenir Qui est en face, que demande-t-on, puis dans quelle ville ? Dans cet ordre. La ville du défendeur est la règle, le reste est une option.
+
+# Agir en justice | 1
+
+M. Faber croise Mme Klein, victime d’un escroc. Indigné, il veut l’attaquer à sa place. « J’ai du temps et un bon avocat. » Le tribunal n’écoutera même pas ses arguments. Avant de savoir qui a raison, le juge vérifie **qui a le droit de parler**.
+
+## Les conditions pour agir
+
+L’**action en justice** est le droit d’être entendu par un juge sur le fond de sa demande. Ce droit a des conditions.
+
+**L’intérêt.** « Pas d’intérêt, pas d’action. » Le demandeur doit retirer un avantage du procès. L’article 31 du Code de procédure civile exige un intérêt **légitime**. Les juges ajoutent qu’il doit être **né et actuel**, donc pas une simple crainte, et **personnel**. M. Faber n’a pas perdu un euro : il n’a pas d’intérêt personnel.
+
+**La qualité.** C’est le titre qui permet d’agir. Le plus souvent, elle se confond avec l’intérêt. Parfois la loi réserve une action à certaines personnes. Seul un époux peut demander son divorce, même si toute la famille y a intérêt. À l’inverse, la loi ouvre parfois la porte à un groupe : un syndicat défend l’intérêt de la profession, une association agréée défend les consommateurs.
+
+**La capacité.** Un mineur ou un majeur sous tutelle a des droits, mais il n’agit pas seul. Son représentant agit pour lui. Une société agit par son dirigeant.
+
+**Le délai.** Il ne faut pas arriver trop tard.
+
+| Il manque… | Ce que répond le juge |
+| L’intérêt, la qualité ou le délai | La demande est **irrecevable** : fin de non-recevoir |
+| La capacité ou le pouvoir de représenter | L’acte est nul, mais on peut parfois corriger à temps |
+| La preuve ou la règle | La demande est recevable, mais **mal fondée** : elle est rejetée |
+
+!attention [Irrecevable ou mal fondée ?] Une demande irrecevable reste à la porte : le juge ne regarde pas le fond. Une demande mal fondée est entrée, a été examinée, puis perdue. Les deux mots n’ont pas le même sens. Une copie qui les mélange perd des points.
+
+## La prescription
+
+La **prescription extinctive** éteint un droit que son titulaire n’a pas exercé pendant un certain temps. L’article 2224 du Code civil fixe le délai de droit commun : **cinq ans** à partir du jour où la personne « a connu ou aurait dû connaître » les faits qui lui permettent d’agir.
+
+| Situation | Délai | Texte |
+| Droit commun, actions personnelles ou mobilières | 5 ans | C. civ., art. 2224 |
+| Entre commerçants, ou entre commerçant et non-commerçant, pour le commerce | 5 ans | C. com., art. L. 110-4 |
+| Professionnel qui réclame un prix à un consommateur | 2 ans | C. consom., art. L. 218-2 |
+| Dommage corporel | 10 ans à partir de la consolidation | C. civ., art. 2226 |
+| Propriété d’un immeuble | 30 ans pour les actions réelles immobilières | C. civ., art. 2227 |
+| Paiement d’un salaire | 3 ans | C. trav., art. L. 3245-1 |
+| Contestation d’un licenciement | 12 mois | C. trav., art. L. 1471-1 |
+
+L’action pour défendre la propriété elle-même ne se prescrit pas. Mais un autre peut devenir propriétaire par une longue possession, comme le chapitre 20 l’expliquera.
+
+La **consolidation** est le jour où l’état de la victime n’évolue plus. Avant ce jour, le délai de dix ans ne court pas.
+
+## Le chronomètre peut s’arrêter ou repartir à zéro
+
+**Suspendre**, c’est appuyer sur pause. Le temps déjà passé est gardé. La prescription est suspendue contre un mineur, entre époux, ou quand les parties acceptent une médiation ou une conciliation.
+
+**Interrompre**, c’est remettre à zéro. Un nouveau délai de même durée commence. Trois causes surtout :
+
+- le débiteur **reconnaît** sa dette, par exemple en demandant un délai ou en payant une partie (article 2240) ;
+- le créancier **saisit le juge**, même en référé (article 2241) ;
+- il fait pratiquer une mesure d’exécution forcée, comme une saisie (article 2244).
+
+!attention [La lettre recommandée ne suffit pas] Une mise en demeure envoyée au débiteur n’interrompt pas la prescription de droit commun. Beaucoup d’entreprises l’apprennent trop tard.
+
+Un verrou ferme la porte : le **délai butoir**. En principe, le jeu des reports, des pauses et des remises à zéro ne peut pas repousser la fin au-delà de **vingt ans** après la naissance du droit (article 2232). Certaines actions y échappent, comme la réparation d’un dommage corporel ou les cas d’interruption par une demande en justice.
+
+Un contrat peut-il changer la durée ? Oui, entre **un et dix ans**, si les deux parties l’acceptent (article 2254). Non avec un consommateur.
+
+!exemple [Compter avec un calendrier] Une facture de Nora à un hôtel était exigible le 1er mars 2023. Fin prévue : 1er mars 2028. Le 10 juin 2025, l’hôtel écrit : « Je reconnais devoir cette somme, laissez-moi six mois. » Il y a reconnaissance : un nouveau délai de cinq ans court. Nora peut agir jusqu’au 10 juin 2030.
+
+## Le déroulement d’un procès civil
+
+%flux Un procès civil ordinaire : Tentative amiable si elle est obligatoire > Assignation ou requête > Échange des arguments et des pièces > Audience > Délibéré et jugement > Signification > Exécution ou recours
+
+**L’ouverture.** Le demandeur fait remettre une **assignation** par un commissaire de justice, ou dépose une **requête** au greffe. L’acte dit ce qu’il demande et pourquoi. Pour saisir le tribunal judiciaire ou le conseil de prud’hommes, une contribution de 50 € est en principe due depuis le 1er mars 2026, avec des exceptions, notamment pour les bénéficiaires de l’aide juridictionnelle.
+
+**La tentative amiable.** L’article 750-1 du Code de procédure civile l’impose devant le tribunal judiciaire pour les demandes qui ne dépassent pas 5 000 € et pour certains conflits de voisinage. Sans tentative ni motif légitime, la demande peut être déclarée irrecevable.
+
+**L’avocat.** Il est en principe obligatoire devant le tribunal judiciaire, sauf notamment jusqu’à 10 000 € et devant certains juges spécialisés. Devant le tribunal de commerce, le même seuil de 10 000 € s’applique. Il n’est pas obligatoire aux prud’hommes en première instance.
+
+**La mise en état.** Chacun répond par écrit et montre ses pièces. Un juge veille au calendrier.
+
+**Le jugement.** Il est motivé. Il se termine par le **dispositif**, qui contient la décision : « Condamne la société X à payer… ».
+
+## Les grands principes du procès
+
+- **Le contradictoire.** Chaque partie doit connaître et pouvoir discuter les arguments, les pièces et les témoignages de l’autre. Le juge lui-même ne peut pas retenir un argument sans inviter les parties à s’expliquer (articles 14 à 16 du Code de procédure civile).
+- **L’impartialité.** Un juge qui connaît une partie doit se retirer.
+- **La publicité.** Les audiences sont publiques, sauf pour protéger la vie privée.
+- **Le délai raisonnable.** Une justice trop lente peut engager la responsabilité de l’État.
+- **La maîtrise des parties.** Au civil, le juge répond à ce qui est demandé, tout ce qui est demandé, et rien de plus.
+
+## Trois manières de se défendre
+
+| Moyen de défense | Son message | Exemple |
+| Défense au fond | « Vous avez tort. » | « J’ai déjà payé. » |
+| Exception de procédure | « Votre acte est mal fait » ou « mauvais tribunal ». | Tribunal incompétent |
+| Fin de non-recevoir | « Vous n’avez pas le droit d’agir. » | Prescription |
+
+L’exception de procédure se soulève **au début**, avant toute discussion du fond. La fin de non-recevoir peut en principe être soulevée à tout moment. Cet ordre est un piège classique, dans la vie comme à l’examen.
+
+Le défendeur peut aussi passer à l’attaque : c’est la **demande reconventionnelle**. « Vous me réclamez 3 000 €, mais vous m’avez livré une machine cassée : je demande 5 000 €. »
+
+## Combien coûte un procès ?
+
+Les **dépens** sont les frais fixés par les textes : commissaire de justice, expert désigné, certaines taxes. Le perdant les paie en principe. Les honoraires d’avocat n’en font pas partie. Mais l’article 700 du Code de procédure civile permet au juge de faire payer au perdant une somme pour les frais de l’autre. Cette somme couvre rarement tout.
+
+Celui qui a de petites ressources peut demander l’**aide juridictionnelle** : l’État paie tout ou partie.
+
+? Un voisin veut faire annuler un contrat passé entre deux autres personnes, « par principe ». Il n’en souffre pas. Que répond le juge ?
++ La demande est irrecevable, faute d’intérêt
+~ La demande est mal fondée
+~ Le contrat est annulé si le voisin a raison
+> Sans intérêt personnel, le juge n’examine pas le fond.
+
+? Un débiteur paie 100 € sur une dette de 1 000 €, en écrivant « acompte ». Quel effet sur la prescription ?
++ Elle repart à zéro
+~ Elle est suspendue
+~ Aucun effet
+> Payer un acompte, c’est reconnaître la dette. La reconnaissance interrompt la prescription.
+
+?! Le 5 avril 2024, un traiteur livre un buffet à Mme Klein, qui l’a commandé pour les 80 ans de sa sœur. Prix : 900 €, payable le jour même. Elle ne paie pas. Le traiteur envoie une lettre recommandée le 1er février 2026. Il saisit le juge le 15 juin 2026. Mme Klein refuse de payer. Que décide le juge ?
+> **Les personnes.** Un professionnel réclame un prix à une consommatrice : la fête est privée.
+> **La règle.** L’action se prescrit par deux ans (article L. 218-2 du Code de la consommation). Départ : 5 avril 2024. Fin : 5 avril 2026.
+> **La lettre.** Une lettre recommandée n’interrompt pas la prescription.
+> **Conclusion.** Le 15 juin 2026, l’action est prescrite. Mme Klein oppose une fin de non-recevoir. La demande est irrecevable. Si Mme Klein avait écrit « je paierai en mai » avant le 5 avril 2026, tout aurait changé.
+
+?! Un artisan est assigné devant un tribunal incompétent, sur une créance prescrite, pour une dette qu’il a payée. Dans quel ordre doit-il présenter ses trois arguments ? Pourquoi ?
+> **D’abord l’incompétence.** C’est une exception de procédure. Il doit la soulever avant toute défense au fond, et dire quel tribunal est compétent.
+> **Ensuite la prescription.** C’est une fin de non-recevoir. Elle est possible à tout moment, mais il vaut mieux ne pas attendre.
+> **Enfin le paiement.** C’est une défense au fond.
+> **Conseil.** Il présente tout dans les mêmes écritures, dans cet ordre.
+
+= Action en justice : Droit d’être entendu par un juge sur sa demande.
+= Fin de non-recevoir : Argument qui empêche le juge d’examiner le fond.
+= Prescription extinctive : Perte d’un droit que l’on n’a pas exercé à temps.
+= Interruption : Remise à zéro du délai de prescription.
+= Suspension : Arrêt temporaire du délai, sans effacer le temps passé.
+= Contradictoire : Principe qui permet à chacun de discuter les arguments de l’autre.
+= Dépens : Frais du procès fixés par les textes.
+= Assignation : Acte qui appelle une personne devant un tribunal.
+
+!retenir Intérêt, qualité, capacité, délai : quatre clés avant la porte. Le délai de droit commun est de cinq ans. Une reconnaissance le remet à zéro, une simple lettre du créancier non.
+
+# Après le jugement, et avant l’urgence | 1
+
+Le jugement est tombé. Nora a gagné. Elle regarde la feuille : « Et maintenant, l’argent arrive tout seul ? » Non. Un jugement est une clé. Il faut encore ouvrir la porte, et l’autre peut encore contester.
+
+## Ce que vaut un jugement
+
+Une fois rendu, le jugement a l’**autorité de la chose jugée** : on ne peut pas recommencer le même procès. L’article 1355 du Code civil exige trois identités : mêmes **parties**, même **objet**, même **cause**. Depuis un arrêt d’assemblée plénière du 7 juillet 2006, dit Cesareo, le demandeur doit présenter dès le premier procès tous les arguments juridiques qui soutiennent sa demande. Il ne peut pas en garder un pour la deuxième fois.
+
+Le jugement doit être porté à la connaissance de l’autre partie. C’est la **signification**, faite par un commissaire de justice, ou la **notification** par le greffe selon les matières. Ce jour-là, le délai de recours commence.
+
+## L’appel
+
+L’**appel** permet de rejuger l’affaire, en fait et en droit. C’est le principe du **double degré de juridiction** : deux regards valent mieux qu’un.
+
+| Matière | Délai pour faire appel | Où ? |
+| Civile et commerciale | 1 mois | Cour d’appel |
+| Référé | 15 jours | Cour d’appel |
+| Pénale | 10 jours | Cour d’appel, ou cour d’assises d’appel |
+| Administrative | 2 mois en principe | Cour administrative d’appel |
+
+L’appel n’est pas toujours ouvert. En matière civile, une demande qui ne dépasse pas **5 000 €** est jugée « en premier et dernier ressort ». Il ne reste que le pourvoi en cassation. Un projet de décret, connu sous le nom de Rivage, prévoyait en 2026 de porter ce montant à 10 000 €. Nous n’avons pas trouvé sa publication fin décembre 2026 : vérifiez l’année de votre examen.
+
+La cour d’appel **confirme** le jugement ou l’**infirme**, en tout ou en partie. Sa décision est un **arrêt**.
+
+## Le pourvoi en cassation
+
+La **Cour de cassation** ne rejuge pas l’affaire. Elle vérifie que les juges ont bien appliqué le droit. On dit qu’elle est **juge du droit**, pas des faits. Elle ne se demande pas si le feu était rouge. Elle se demande si, avec un feu rouge constaté, la cour d’appel a tiré la bonne conséquence.
+
+Le délai est en principe de **deux mois** au civil et de cinq jours francs au pénal. Le résultat est simple.
+
+- **Rejet du pourvoi** : l’affaire est terminée.
+- **Cassation** : la décision est annulée. L’affaire repart en général devant une autre cour d’appel, dite de **renvoi**. Celle-ci peut résister. Un second pourvoi monte alors, sur le même point, devant l’**assemblée plénière**, dont la réponse s’impose à la cour de renvoi suivante.
+- **Cassation sans renvoi** : il n’y a plus rien à juger.
+
+%flux Une affaire qui va jusqu’au bout : Tribunal judiciaire > Cour d’appel > Cour de cassation > Cour d’appel de renvoi > Assemblée plénière si la résistance continue
+
+## Les autres recours
+
+**L’opposition** profite à celui qui n’a pas comparu et n’a pas été touché personnellement par la citation. Il demande au même tribunal de rejuger en sa présence.
+
+**La tierce opposition** profite à une personne étrangère au procès, mais touchée par le jugement. Un créancier peut contester une décision obtenue par fraude entre son débiteur et un ami.
+
+**Le recours en révision** est exceptionnel : une fraude ou une pièce fausse est découverte après la décision définitive.
+
+## L’exécution
+
+Depuis le 1er janvier 2020, les jugements civils de première instance sont en principe **exécutoires tout de suite**, même si l’adversaire fait appel. On parle d’exécution provisoire de droit. Le juge peut l’écarter si elle ne convient pas à l’affaire.
+
+Quand le perdant ne paie pas, le gagnant, muni de la version exécutoire de la décision, demande à un commissaire de justice d’agir.
+
+| Mesure | Ce qu’elle prend |
+| Saisie-attribution | L’argent sur un compte en banque |
+| Saisie-vente | Des meubles, vendus aux enchères |
+| Saisie des rémunérations | Une partie du salaire |
+| Saisie immobilière | Un logement, un local |
+| Astreinte | Une somme par jour de retard, pour pousser à agir |
+
+Tout ne se saisit pas. Une somme minimale doit rester sur le compte pour vivre. Les objets indispensables à la vie et au travail sont protégés.
+
+## Aller vite : le référé
+
+Le **référé** est une procédure rapide devant un juge unique, sans attendre le procès complet. Il donne une décision **provisoire**. On l’utilise surtout pour :
+
+- prendre une mesure **urgente** qui n’est pas sérieusement contestée ;
+- **faire cesser** un trouble manifestement illicite ou prévenir un dommage imminent ;
+- obtenir une **provision**, c’est-à-dire une avance, quand la dette n’est pas sérieusement contestable ;
+- faire désigner un **expert** avant que la preuve disparaisse (article 145 du Code de procédure civile).
+
+!exemple [Une fuite d’eau] L’eau coule du plafond de Nora depuis l’appartement du dessus. Le propriétaire ne répond plus. Le juge des référés peut ordonner la réparation sous huit jours, avec une astreinte de 100 € par jour de retard, et désigner un expert. La question des indemnités viendra plus tard.
+
+## Recouvrer une facture : l’injonction de payer
+
+L’**injonction de payer** est faite pour les factures claires. Le créancier dépose une requête avec ses preuves : devis signé, bon de livraison, facture, relances. Le juge décide **sans entendre le débiteur**. Celui-ci pourra se défendre ensuite.
+
+%flux L’injonction de payer depuis le 1er septembre 2026 : Requête avec les pièces > Ordonnance du juge > Signification dans les 3 mois > Opposition possible pendant 1 mois > Sans opposition, exécution > Avec opposition, procès ordinaire
+
+Deux changements datent de 2026, pour les ordonnances rendues depuis le 1er septembre : le créancier doit faire signifier l’ordonnance dans les **trois mois**, contre six auparavant. Sinon, elle ne vaut plus rien. Le débiteur dispose d’**un mois** pour faire opposition. Sans opposition, l’exécution forcée devient possible deux mois après la signification.
+
+Le tribunal compétent est en principe celui du lieu où demeure le débiteur. La procédure est peu coûteuse. Elle ne convient pas quand le client conteste sérieusement la qualité du travail.
+
+!scene [La méthode Lorentz] « Avant l’injonction, on compte sur ses doigts, explique Mme Lorentz. Un : la dette est-elle certaine ? Deux : est-elle arrivée à échéance ? Trois : est-elle prescrite ? Quatre : la relance est-elle partie ? Cinq : le client a-t-il encore de quoi payer ? » Inès note la cinquième question en rouge. Un jugement contre une personne sans argent se range dans un tiroir.
+
+? Quelle question peut-on poser à la Cour de cassation ?
++ La cour d’appel a-t-elle bien appliqué l’article 1240 ?
+~ Le témoin a-t-il menti ?
+~ La vitesse était-elle de 60 km/h ?
+> La Cour de cassation est juge du droit. Les faits sont laissés à l’appréciation souveraine des juges du fond.
+
+? Une demande de 3 200 € est rejetée par le tribunal judiciaire. Quel recours reste ouvert en 2026 ?
++ Le pourvoi en cassation
+~ L’appel
+~ Aucun
+> Jusqu’à 5 000 €, le jugement est rendu en dernier ressort. Le pourvoi reste possible, pour une erreur de droit.
+
+?! Nora obtient le 12 octobre 2026 une ordonnance d’injonction de payer contre un hôtel qui doit 2 400 €. Jusqu’à quand peut-elle la faire signifier ? L’acte est remis le 2 novembre 2026. Jusqu’à quand l’hôtel peut-il faire opposition ? Que se passe-t-il s’il conteste ? Et s’il se tait ?
+> **Signification.** Trois mois : jusqu’au 12 janvier 2027. Après, l’ordonnance est non avenue.
+> **Opposition.** Un mois à partir du 2 novembre : jusqu’au 2 décembre 2026. Ce délai peut démarrer plus tard si l’acte n’a pas été remis à la personne elle-même.
+> **S’il conteste.** L’affaire devient un procès ordinaire, avec un débat contradictoire. Devant la juridiction commerciale, le créancier doit avancer les frais dans le délai prévu.
+> **S’il se tait.** L’ordonnance produit les effets d’un jugement. L’exécution forcée est possible deux mois après la signification, donc à partir du 2 janvier 2027.
+
+?! Un client perd en première instance le 3 mars. Le jugement lui est signifié le 20 mars. Il pense faire appel le 5 mai, car « l’appel suspend tout ». Relevez ses deux erreurs.
+> **Première erreur : le délai.** Il court à partir de la signification, le 20 mars, et dure un mois. Le 5 mai, l’appel est tardif et irrecevable.
+> **Seconde erreur : l’effet.** Le jugement est en principe exécutoire à titre provisoire. Même un appel fait à temps n’empêche pas l’adversaire de le faire exécuter, sauf décision contraire.
+
+= Autorité de la chose jugée : Interdiction de rejuger la même affaire entre les mêmes personnes.
+= Signification : Remise officielle d’un acte par un commissaire de justice.
+= Appel : Recours qui fait rejuger l’affaire en fait et en droit.
+= Pourvoi en cassation : Recours qui fait vérifier l’application du droit.
+= Référé : Procédure rapide qui donne une décision provisoire.
+= Injonction de payer : Procédure simple pour obtenir le paiement d’une dette claire.
+= Astreinte : Somme due par jour de retard pour forcer une exécution.
+= Provision : Avance accordée avant le jugement final.
+
+!retenir L’appel rejuge tout, la cassation contrôle le droit. Un mois, puis deux mois. Et un jugement ne vaut que si quelqu’un peut l’exécuter.
+
+# L’Europe des juges | 1
+
+« Je porterai l’affaire jusqu’en Europe ! » lance un client en colère. Mme Lorentz répond : « Laquelle ? » Deux cours européennes existent. Elles n’ont ni le même texte, ni la même ville, ni les mêmes clients.
+
+| | Cour européenne des droits de l’homme | Cour de justice de l’Union européenne |
+| Ville | Strasbourg | Luxembourg |
+| Organisation | Conseil de l’Europe, 46 États | Union européenne, 27 États |
+| Texte protégé | Convention européenne des droits de l’homme | Traités, règlements et directives de l’Union |
+| Composition | Un juge par État | Un juge par État à la Cour, deux au Tribunal, et des avocats généraux |
+| Qui la saisit surtout ? | Une personne qui se dit victime d’un État | Un juge national, la Commission, un État |
+
+## Strasbourg : la Cour européenne des droits de l’homme
+
+Une personne, une association ou une entreprise peut se plaindre d’un **État** membre. Jamais d’un voisin ou d’un employeur privé : on reproche alors à l’État de ne pas l’avoir protégée.
+
+La requête doit passer plusieurs filtres.
+
+1. **Avoir épuisé les recours internes.** En France, il faut en général être allé jusqu’à la Cour de cassation ou au Conseil d’État.
+2. **Agir dans les quatre mois** qui suivent la décision interne définitive. Le délai était de six mois jusqu’en 2022.
+3. **Être soi-même victime** de la violation d’un droit garanti par la Convention.
+4. **Avoir subi un préjudice important**, sauf exceptions.
+5. Ne pas être anonyme, ni abusive.
+
+La grande majorité des requêtes s’arrête à ce filtre. La procédure est gratuite et écrite.
+
+**L’issue.** La Cour rend un arrêt qui constate, ou non, une violation. Elle peut accorder une somme à la victime : la **satisfaction équitable**. Elle ne casse pas la décision française et n’abroge pas la loi. Mais l’État doit exécuter l’arrêt, et le Comité des ministres du Conseil de l’Europe surveille. En matière pénale, et pour l’état des personnes, la victime peut demander en France le **réexamen** de son affaire.
+
+!exemple [Un enfant comme les autres] Autrefois, l’enfant né d’une relation hors mariage recevait moins que les autres dans la succession. En février 2000, dans l’affaire Mazurek, la Cour condamne la France pour discrimination. En décembre 2001, le Parlement change le Code civil. Une seule requête a modifié la règle pour tout le pays.
+
+Autre influence célèbre : la **garde à vue**. Après des arrêts rendus contre la Turquie puis contre la France, la loi française du 14 avril 2011 a renforcé la présence de l’avocat.
+
+## Luxembourg : la Cour de justice de l’Union européenne
+
+L’institution comprend la **Cour de justice** et le **Tribunal**. Elle veille à ce que le droit de l’Union soit compris et appliqué partout de la même façon.
+
+| Recours | Qui agit ? | Pour quoi faire ? |
+| Renvoi préjudiciel | Un juge national | Demander le sens ou la validité d’une règle de l’Union |
+| Manquement | La Commission, plus rarement un État | Faire constater qu’un État ne respecte pas ses obligations |
+| Annulation | Un État, une institution, parfois une entreprise | Faire disparaître un acte illégal de l’Union, dans les deux mois |
+| Carence | Un État, une institution, parfois une personne | Reprocher à une institution son inaction |
+| Responsabilité | La victime | Obtenir réparation d’un dommage causé par l’Union |
+
+**Le renvoi préjudiciel** est la voie la plus importante pour un citoyen. Celui-ci ne saisit pas la Cour lui-même. Il demande à son juge de le faire. Le juge pose une question, suspend le procès, reçoit la réponse, puis tranche. Une juridiction dont la décision n’est plus susceptible de recours, comme la Cour de cassation, est en principe **obligée** de poser la question quand il existe un vrai doute.
+
+La réponse porte sur le droit européen, pas sur le litige. C’est toujours le juge français qui donne raison à l’un ou à l’autre.
+
+**Le manquement** peut coûter cher. Si l’État condamné ne fait rien, la Cour peut lui imposer une somme forfaitaire et une astreinte. En 2005, la France a ainsi payé vingt millions d’euros, plus une astreinte, pour une pêche mal contrôlée.
+
+## Ce que cela change dans un dossier français
+
+Le juge français travaille avec les deux cours dans la tête.
+
+- Il **écarte** une loi contraire à la Convention ou au droit de l’Union.
+- Il **interprète** la loi française dans un sens compatible.
+- Il suit les solutions déjà données, même quand elles visent un autre pays.
+
+Cette influence se voit partout : clauses abusives, congés payés, données personnelles, égalité entre femmes et hommes, délais de procédure.
+
+!luxembourg Les deux villes sont à moins de deux heures et demie de route l’une de l’autre. Pour ne plus les confondre : **S**trasbourg, comme droits **s**acrés de la personne. **L**uxembourg, comme **l**ois de l’Union.
+
+? Un justiciable perd devant la cour d’appel et veut saisir directement Strasbourg. Est-ce possible ?
++ Non, il doit d’abord épuiser les recours internes utiles
+~ Oui, dans les deux mois
+~ Oui, si son avocat est européen
+> Il faut en principe aller jusqu’à la Cour de cassation, puis agir dans les quatre mois.
+
+? Une consommatrice pense qu’une directive est mal comprise par le tribunal. Qui peut interroger la Cour de justice ?
++ Le tribunal lui-même
+~ La consommatrice, par une simple lettre
+~ Le maire
+> Le renvoi préjudiciel est un dialogue de juge à juge. La partie peut seulement le proposer.
+
+?! Classez ces situations : Strasbourg, Luxembourg, ou aucune des deux. 1. Un détenu dénonce des conditions de détention indignes et a perdu tous ses procès en France. 2. La Commission reproche à un pays de ne pas transposer une directive. 3. M. Roth trouve son jugement de divorce injuste. 4. Une entreprise reçoit de la Commission une amende de 40 millions d’euros pour entente et la conteste.
+> **1. Strasbourg.** L’article 3 de la Convention interdit les traitements inhumains ou dégradants. Les recours internes sont épuisés.
+> **2. Luxembourg.** Recours en manquement devant la Cour de justice.
+> **3. Aucune.** Trouver une décision injuste ne suffit pas. Il reste l’appel et le pourvoi. Strasbourg ne serait possible que pour un droit de la Convention violé.
+> **4. Luxembourg.** Recours en annulation devant le Tribunal, dans les deux mois, puis pourvoi éventuel devant la Cour de justice.
+
+= Requête individuelle : Plainte d’une personne contre un État devant la Cour européenne des droits de l’homme.
+= Satisfaction équitable : Somme accordée à la victime par la Cour de Strasbourg.
+= Renvoi préjudiciel : Question posée par un juge national à la Cour de justice.
+= Recours en manquement : Action contre un État qui ne respecte pas le droit de l’Union.
+= Épuisement des recours internes : Obligation d’utiliser d’abord les juges de son pays.
+
+!retenir On va seul à Strasbourg, après avoir tout essayé chez soi. On va à Luxembourg par l’intermédiaire de son juge.
+
+# Régler un conflit sans jugement | 1
+
+Bois et Compagnie a livré à Nora un comptoir trop court de huit centimètres. Valeur : 4 200 €. Un procès durerait peut-être un an. Nora a besoin d’un comptoir samedi. « On peut aussi se parler », suggère Mme Lorentz. Le droit appelle cela les **modes alternatifs de règlement des conflits**.
+
+## Pourquoi éviter le procès ?
+
+Un jugement désigne un gagnant et un perdant. Il coûte du temps, de l’argent, de l’énergie. Il casse souvent la relation. Un accord peut inventer une solution qu’aucun juge ne donnerait : refaire le comptoir, prêter une table, étaler un paiement.
+
+Depuis le 1er septembre 2025, un décret du 18 juillet 2025 a réorganisé ces règles dans le Code de procédure civile. Le message est net : le juge et les parties cherchent l’accord d’abord, le procès ensuite.
+
+## La négociation
+
+Les parties se parlent, seules ou avec leurs avocats. Aucune forme n’est imposée. C’est rapide et gratuit, mais le plus fort peut écraser l’autre. On prend une précaution : écrire « sous réserve de tous droits » sur les échanges, pour qu’une proposition ne devienne pas un aveu.
+
+## La conciliation
+
+Le **conciliateur de justice** est un auxiliaire bénévole, nommé par le premier président de la cour d’appel. Son aide est **gratuite**. On le trouve souvent en mairie. Il écoute, peut se déplacer, et propose une solution. Il est très utile pour les petits litiges : voisinage, facture, dépôt de garantie, malfaçon.
+
+Le juge peut aussi concilier lui-même, ou envoyer les parties vers un conciliateur.
+
+En cas de succès, on signe un **constat d’accord**. Le juge peut l’**homologuer** : l’accord devient exécutoire comme un jugement.
+
+## La médiation
+
+Le **médiateur** est un tiers indépendant, formé et **rémunéré** par les parties. En principe, il ne propose pas la solution. Il aide chacun à la trouver, par des questions et des entretiens. La médiation peut être **conventionnelle**, décidée par les parties, ou **judiciaire**, décidée par le juge avec leur accord.
+
+Le juge peut enjoindre aux parties de rencontrer un conciliateur ou un médiateur pour une réunion d’information. Celui qui refuse sans motif légitime risque une amende civile pouvant aller jusqu’à 10 000 €. On oblige donc à écouter. On n’oblige jamais à accepter.
+
+En cours de procès, la mission dure en principe cinq mois au plus. Elle peut être prolongée de trois mois.
+
+!attention [Le cas du consommateur] Tout professionnel doit proposer à ses clients consommateurs un **médiateur de la consommation**, gratuit pour eux. Il indique son nom et son adresse sur son site ou ses documents. Le consommateur doit d’abord se plaindre par écrit au professionnel. Il peut ensuite saisir le médiateur, en principe dans l’année. Personne n’est obligé d’accepter la solution.
+
+**La confidentialité** protège conciliation et médiation. Sauf accord des parties, ce qui s’y dit ne peut pas être répété devant le juge. Sans cette règle, personne n’oserait parler franchement.
+
+**La prescription** est suspendue à partir du jour où les parties acceptent la mesure par écrit, ou de la première réunion. Elle repart ensuite pour au moins six mois.
+
+## La procédure participative
+
+Les parties et leurs **avocats** signent une convention. Ils s’engagent, pour une durée fixée, à chercher ensemble un accord, de bonne foi. Ils échangent leurs pièces, consultent un technicien. S’ils réussissent, l’accord peut être homologué. S’ils échouent, le procès est déjà bien préparé.
+
+## La transaction
+
+La **transaction** est un contrat écrit par lequel les parties terminent un conflit né, ou évitent un conflit à venir, grâce à des **concessions réciproques** (article 2044 du Code civil). Chacun abandonne quelque chose. Si une seule partie renonce, ce n’est pas une transaction.
+
+Son effet est puissant : elle empêche d’engager ou de poursuivre un procès sur le même objet (article 2052). Elle ne règle que le conflit qu’elle décrit. Il faut donc la rédiger avec soin.
+
+!exemple [Le comptoir de Nora] « Bois et Compagnie rallongera le comptoir avant le 14 mars et accorde une remise de 400 €. Mme Nora renonce à demander l’annulation de la vente et des indemnités pour ce défaut. » Les deux ont cédé : c’est une transaction. Elle ne couvre pas un tiroir qui casserait l’année suivante.
+
+## L’arbitrage
+
+L’**arbitre** est un juge privé, choisi et payé par les parties. Contrairement au médiateur, il **tranche**. Sa décision est une **sentence arbitrale**.
+
+On y vient par deux portes.
+
+| | Clause compromissoire | Compromis |
+| Quand est-elle signée ? | Avant tout litige, dans le contrat | Après la naissance du litige |
+| Idée | « Si un jour nous nous disputons… » | « Nous nous disputons, choisissons un arbitre. » |
+
+La **clause compromissoire** doit être écrite et acceptée par celui à qui on l’oppose. Quand une partie n’a pas contracté dans le cadre de son activité professionnelle, on ne peut pas la lui imposer (article 2061 du Code civil). Un consommateur n’est donc pas prisonnier d’une telle clause. Elle est aussi écartée, en principe, pour un litige individuel du travail.
+
+On ne peut pas tout faire arbitrer. L’état des personnes, le divorce, la capacité, et en principe les litiges des collectivités publiques sont exclus (article 2060).
+
+La sentence a l’**autorité de la chose jugée** dès qu’elle est rendue. Pour forcer son exécution, il faut un **exequatur**, une autorisation du tribunal judiciaire. En arbitrage interne, l’appel n’est possible que si les parties l’ont prévu. Sinon, il reste un recours en annulation pour des motifs graves : arbitre incompétent, contradiction non respectée, ordre public violé.
+
+## Choisir le bon outil
+
+| Outil | Qui décide ? | Coût | Avantages | Limites |
+| Négociation | Les parties | Nul ou faible | Rapide, libre | Inégalité possible |
+| Conciliation | Les parties, avec une proposition du conciliateur | Gratuit | Proche, simple | Accord non garanti |
+| Médiation | Les parties, aidées | Payant, partagé | Préserve la relation, confidentiel | Pas de solution si l’un bloque |
+| Procédure participative | Les parties et leurs avocats | Honoraires | Sérieux, prépare la suite | Deux avocats nécessaires |
+| Arbitrage | L’arbitre | Souvent élevé | Discret, expert, décision ferme | Coût, recours limités |
+| Procès | Le juge | Variable | Force publique, garanties | Long, public |
+
+%matrice Quel mode choisir ? : Petite somme et voisin = conciliateur, gratuit et proche > Relation à garder = médiateur, confidentiel > Secret d’affaires et grosse somme = arbitre > Mauvaise foi ou urgence = juge, parfois en référé
+
+? Quelle différence entre un médiateur et un arbitre ?
++ L’arbitre décide, le médiateur aide à décider
+~ Le médiateur décide, l’arbitre conseille
+~ Aucune, sauf le prix
+> La sentence arbitrale s’impose aux parties. L’accord de médiation vient d’elles.
+
+? Une société signe avec un particulier un contrat qui prévoit : « Tout litige sera tranché par un arbitre. » Le particulier préfère le tribunal. A-t-il raison ?
++ Oui, la clause ne peut pas lui être opposée
+~ Non, un contrat est un contrat
+~ Oui, mais il doit payer l’arbitre
+> L’article 2061 du Code civil protège celui qui n’a pas contracté pour son activité professionnelle.
+
+?! Un fournisseur doit 30 000 € de pénalités à un industriel. Ils signent : « Le fournisseur paiera 30 000 € sous huit jours. L’industriel n’accorde rien. » Le papier s’intitule « Transaction ». Le fournisseur veut quand même saisir le juge. Peut-il ?
+> **Règle.** La transaction suppose des concessions réciproques (article 2044).
+> **Application.** Une seule partie cède. L’industriel obtient tout et ne renonce à rien. Le titre du document ne suffit pas.
+> **Conclusion.** Ce n’est pas une transaction : l’effet de l’article 2052 ne joue pas. Le papier peut toutefois valoir reconnaissance de dette, donc preuve contre le fournisseur.
+
+?! M. Faber et son voisin se disputent pour une haie. Enjeu : 600 €. M. Faber veut assigner dès demain. Donnez-lui un conseil complet : obligation préalable, choix du mode, effet sur le délai, suite en cas d’accord.
+> **Obligation.** Demande de moins de 5 000 € et conflit de voisinage : l’article 750-1 du Code de procédure civile impose une tentative amiable. Sans elle, l’assignation risque l’irrecevabilité.
+> **Choix.** Le conciliateur de justice : gratuit, proche, adapté à un petit conflit entre voisins.
+> **Délai.** La prescription est suspendue pendant la conciliation.
+> **Accord.** On rédige un constat. Le juge peut l’homologuer pour lui donner force exécutoire. En cas d’échec, M. Faber garde l’attestation du conciliateur et peut saisir le tribunal.
+
+= Conciliateur de justice : Bénévole qui aide gratuitement à trouver un accord.
+= Médiateur : Tiers indépendant qui aide les parties à construire leur accord.
+= Transaction : Contrat qui met fin à un conflit par des concessions réciproques.
+= Clause compromissoire : Clause qui prévoit d’avance un arbitrage.
+= Compromis d’arbitrage : Accord qui confie un litige déjà né à un arbitre.
+= Sentence arbitrale : Décision d’un arbitre.
+= Exequatur : Autorisation du juge pour exécuter une sentence de force.
+= Homologation : Validation d’un accord par le juge, qui le rend exécutoire.
+
+!retenir Le conciliateur propose, le médiateur questionne, l’arbitre tranche. La transaction ferme le dossier, mais seulement si chacun a cédé quelque chose.
+
+# La personne physique | 2
+
+Pour avoir un droit, il faut d’abord être quelqu’un. Mme Lorentz ouvre un nouveau dossier : une succession compliquée. Un père est mort en mars. Sa fille est née en mai. Peut-elle hériter d’un homme qui n’était plus là le jour de sa naissance ?
+
+## Être une personne, c’est quoi ?
+
+Le droit partage le monde en deux : les **personnes**, qui ont des droits et des devoirs, et les **choses**, sur lesquelles on a des droits. L’aptitude à être titulaire de droits s’appelle la **personnalité juridique**.
+
+Tous les êtres humains l’ont, sans condition d’âge, de santé ou de nationalité. Ce n’est pas une évidence historique : l’esclavage traitait des êtres humains comme des choses jusqu’en 1848 en France.
+
+Et les animaux ? Depuis 2015, l’article 515-14 du Code civil les reconnaît comme des « êtres vivants doués de sensibilité ». Ils ne sont pas des personnes. Ils restent soumis au régime des biens, sous réserve des lois qui les protègent.
+
+## Le début
+
+La personnalité commence à la **naissance**, à deux conditions : l’enfant est né **vivant** et **viable**, c’est-à-dire capable de vivre. La déclaration se fait à la mairie du lieu de naissance, dans les cinq jours. L’acte de naissance prouve l’identité.
+
+Une vieille règle protège le bébé à naître : l’enfant simplement conçu est considéré comme né **chaque fois qu’il y va de son intérêt**. Dans notre dossier, la fille était conçue à la mort de son père. Elle est née vivante et viable. Elle hérite.
+
+## La fin
+
+La personnalité s’éteint à la **mort**. Un acte de décès est dressé. La succession s’ouvre et le patrimoine passe aux héritiers. Le corps reste protégé : le respect dû au corps humain ne cesse pas avec la mort, dit l’article 16-1-1 du Code civil.
+
+Deux situations troublent ce schéma.
+
+| | Absence | Disparition |
+| Situation | On n’a plus de nouvelles. La personne est peut-être vivante | Circonstances dangereuses, corps introuvable |
+| Exemple | Un homme part un matin et ne revient jamais | Un marin tombe à la mer dans une tempête |
+| Procédure | Le juge constate la présomption d’absence, puis un second jugement la déclare | Un jugement déclare le décès, sans attendre |
+| Délai | Dix ans après le premier jugement, ou vingt ans sans nouvelles | Aucun délai minimal |
+
+Si la personne revient, elle retrouve ses biens dans l’état où ils se trouvent. Son mariage, lui, reste dissous.
+
+## Ce qui identifie une personne
+
+**Le nom.** Il s’acquiert surtout par la filiation. Les parents choisissent le nom du père, celui de la mère, ou les deux dans l’ordre de leur choix. Il est en principe **immuable**. Mais depuis le 1er juillet 2022, un majeur peut, une fois dans sa vie, demander à la mairie de porter le nom de son autre parent, ou les deux. Pour un autre changement, il faut un motif légitime et une procédure plus longue. Le mariage donne un **nom d’usage** : l’époux qui le prend garde son nom de naissance.
+
+**Le domicile.** L’article 102 du Code civil le place au lieu du **principal établissement**. Il est obligatoire et, en principe, unique. Il se distingue de la **résidence**, où l’on vit en fait, et d’un lieu de passage. Le domicile sert à désigner le tribunal, à envoyer les actes, à voter. L’entrepreneur individuel peut utiliser l’adresse de son local, ou sous conditions celle de son habitation, comme adresse d’entreprise.
+
+**La nationalité.** Elle relie une personne à un État. On est français par **filiation** si un parent est français. On peut l’être par la **naissance et la résidence en France**, sous conditions. On peut le devenir par **mariage**, après un délai, ou par **naturalisation**. Un ressortissant de l’Union européenne s’installe et travaille librement en France. Un ressortissant d’un autre État doit en général posséder un titre qui l’autorise à exercer.
+
+**L’état civil** rassemble tout cela dans des actes : naissance, mariage, décès. Ce sont des actes authentiques.
+
+## Les droits de la personne
+
+Une personne a des droits de deux sortes.
+
+**Les droits patrimoniaux** ont une valeur en argent : une maison, un salaire, une créance. On peut les vendre, les transmettre, les saisir. Ils s’éteignent souvent par la prescription.
+
+**Les droits extrapatrimoniaux** protègent l’être et non l’avoir. Ils n’ont pas de prix, même si leur violation donne droit à une réparation.
+
+| Droit extrapatrimonial | Texte ou idée | Exemple de violation |
+| Respect de la vie privée | C. civ., art. 9 | Publier la maladie d’un client |
+| Droit à l’image | Créé par les juges à partir de l’article 9 | Afficher la photo d’une serveuse sans accord |
+| Intégrité du corps | C. civ., art. 16 et suivants | Acheter un organe |
+| Honneur | Loi sur la presse de 1881 | Diffamer un concurrent |
+| Présomption d’innocence | C. civ., art. 9-1 | Présenter un suspect comme coupable |
+| Droits familiaux | Autorité parentale, droit de vote | Empêcher un parent de voir son enfant |
+
+Ces droits ont quatre caractères : ils sont **hors du commerce**, **intransmissibles** aux héritiers en principe, **insaisissables** et **imprescriptibles**.
+
+!exemple [Une photo dans la vitrine] Nora affiche la photo d’une cliente souriante devant une tarte. La cliente n’a rien demandé. Une photo d’une personne reconnaissable suppose son accord, précis sur l’usage. La cliente peut exiger le retrait et des dommages-intérêts. Nora aurait dû faire signer une autorisation : support, durée, lieu.
+
+## Les données personnelles
+
+Un nom, une adresse, une photo, un numéro de client sont des **données personnelles**. Le règlement européen RGPD, applicable depuis 2018, impose à celui qui les collecte d’avoir une raison valable, d’informer, de ne garder que le nécessaire, de protéger, et de supprimer au bout d’un certain temps. La personne peut accéder à ses données, les corriger, parfois les effacer. En France, la **CNIL** contrôle et sanctionne.
+
+Même un petit commerce est concerné : le fichier de fidélité de Nora est un traitement de données.
+
+? Un enfant naît vivant, mais ne peut pas survivre et meurt deux heures plus tard, non viable. Son père est mort un mois avant. L’enfant a-t-il hérité ?
++ Non, il fallait être né vivant et viable
+~ Oui, deux heures suffisent toujours
+~ Oui, car il était conçu
+> Les deux conditions se cumulent. Avec un enfant viable qui meurt d’un accident deux heures plus tard, la réponse serait oui.
+
+? Lequel de ces droits est extrapatrimonial ?
++ Le droit au respect de la vie privée
+~ Le droit de propriété sur un tableau
+~ Une créance de loyer
+> Il protège la personne, pas une richesse. Il ne se vend pas, même s’il peut être réparé en argent.
+
+?! Un ancien associé de Karim publie sur un réseau social : « Karim est en dépression, voici son ordonnance. » Karim veut réagir. Quels droits invoquer ? Que demander, et à quel juge en urgence ?
+> **Droits.** Le respect de la vie privée (article 9 du Code civil) : la santé en fait partie. L’ordonnance contient aussi des données de santé, protégées par le RGPD.
+> **Demandes.** Le retrait de la publication, des dommages-intérêts, éventuellement la publication de la décision.
+> **Urgence.** L’article 9 permet au juge d’ordonner toute mesure pour faire cesser une atteinte à l’intimité, au besoin en référé, avec une astreinte.
+> **Attention.** Karim peut aussi déposer une plainte : violer l’intimité peut être une infraction.
+
+= Personnalité juridique : Aptitude à avoir des droits et des obligations.
+= Viable : Capable de vivre après la naissance.
+= Absence : Situation d’une personne dont on ignore si elle est vivante.
+= Disparition : Situation d’une personne probablement morte, dont le corps est introuvable.
+= Domicile : Lieu du principal établissement d’une personne.
+= Droit patrimonial : Droit qui a une valeur en argent.
+= Droit extrapatrimonial : Droit attaché à la personne, sans valeur en argent.
+
+!retenir Naître vivant et viable ouvre la porte. Le patrimoine se vend, la personne non.
+
+# La personne morale | 2
+
+Inès téléphone à un client. « Bonjour, je voudrais parler à la société Vélocité, s’il vous plaît. » Silence. On ne parle pas à une société, on parle à quelqu’un qui la représente. Pourtant, cette société possède un immeuble, a des dettes et peut aller au tribunal. Qui est-elle ?
+
+## Une personne sans corps
+
+Une **personne morale** est un groupement auquel le droit donne la personnalité juridique. Elle a son nom, son patrimoine, ses intérêts, distincts de ceux de ses membres.
+
+Deux théories expliquent cette idée étrange. Pour la **théorie de la fiction**, seuls les êtres humains existent vraiment et la loi invente des personnes quand elle le veut. Pour la **théorie de la réalité**, un groupe organisé, qui défend des intérêts légitimes et peut s’exprimer, existe déjà : le droit ne fait que le constater. La Cour de cassation a suivi la seconde le 28 janvier 1954, pour un comité d’établissement. En pratique, la loi fixe aujourd’hui presque toujours les conditions.
+
+## La grande famille
+
+| Catégorie | Exemples | But |
+| Droit public | État, régions, départements, communes, hôpitaux publics | L’intérêt général |
+| Société | SARL, SAS, SA, société civile | Partager un bénéfice ou profiter d’une économie |
+| Association | Club de sport, aide aux devoirs | Tout but licite, **sans partager** de bénéfices |
+| Syndicat | Syndicat de salariés, d’employeurs, de copropriétaires | Défendre des intérêts communs |
+| Fondation | Fondation pour la recherche | Affecter un bien à une œuvre d’intérêt général |
+| Groupement | GIE, comité social et économique | Aider ses membres, représenter des salariés |
+
+Une association peut gagner de l’argent, vendre des gâteaux, avoir des salariés. Elle ne peut pas **distribuer** ce qu’elle gagne à ses membres. C’est la différence centrale avec une société.
+
+## La naissance
+
+**La société** naît en deux temps. Les associés signent les **statuts** : c’est le contrat de société, défini à l’article 1832 du Code civil. Puis la société est **immatriculée**. Ce jour-là, elle acquiert la personnalité morale (article 1842). Entre les deux, elle est « en formation » : les fondateurs agissent en leur nom, et la société pourra reprendre leurs actes. L’UE 2 développe ce point.
+
+**L’association** peut exister sans formalité, mais elle n’a alors aucune personnalité. Pour l’obtenir, elle se **déclare en préfecture** et un avis paraît au Journal officiel. C’est la loi du 1er juillet 1901.
+
+!attention [En Moselle et en Alsace] Les associations suivent le droit local. Il faut au moins sept membres et une inscription au registre tenu par le tribunal. Elles ont en échange une capacité plus large.
+
+## Comment on l’identifie
+
+| Attribut | Personne physique | Personne morale |
+| Nom | Nom et prénoms | Dénomination sociale |
+| Adresse | Domicile | Siège social |
+| Pays | Nationalité | Nationalité, liée en principe au siège |
+| Durée | La vie | Jusqu’à 99 ans pour une société, prorogeables |
+| Numéro | Numéro de sécurité sociale | Numéro SIREN |
+| Patrimoine | Oui | Oui, distinct de celui des membres |
+
+Le **siège social** est l’adresse de la direction. S’il est fictif, une adresse de façade, les tiers peuvent se fonder sur le siège réel.
+
+## Ce qu’elle peut faire
+
+Une personne physique peut tout faire, sauf ce qui est interdit. Une personne morale est créée pour un but. Sa capacité suit les règles propres à sa catégorie (article 1145 du Code civil). C’est l’idée de **spécialité** : l’association des amis du tricot n’achète pas une plateforme pétrolière.
+
+Elle agit par un **représentant** : gérant, président, maire. Quand il signe « pour la société », c’est elle qui est engagée, pas lui.
+
+!exemple [Deux signatures] M. Paul, gérant de la SARL Vélocité, commande cinquante vélos. S’il signe « SARL Vélocité, représentée par son gérant », la dette est celle de la société. S’il signe « Paul » sans rien préciser, le vendeur peut croire qu’il achète pour lui. Une ligne change le débiteur.
+
+## Elle est aussi responsable
+
+Une personne morale répond de ses contrats et des dommages qu’elle cause. Elle peut même être condamnée au pénal. L’article 121-2 du Code pénal exige une infraction commise **pour son compte**, par ses **organes ou représentants**. L’État fait exception. On ne met pas une société en prison : on lui inflige une amende, jusqu’à cinq fois plus forte que pour une personne physique, une interdiction d’exercer, une fermeture, parfois la dissolution. Le dirigeant peut être condamné en même temps.
+
+## La fin
+
+La **dissolution** met fin au groupement : arrivée du terme, décision des membres, jugement, objet réalisé. Puis vient la **liquidation** : on vend, on paie les dettes, on partage le reste s’il y en a.
+
+La personnalité survit pendant la liquidation, juste pour finir le travail. Elle disparaît à la clôture. Pour une association, le reste ne va pas aux membres : il est donné à un autre organisme sans but lucratif, selon les statuts.
+
+%flux La vie d’une société : Statuts signés > Immatriculation et naissance > Activité > Dissolution > Liquidation > Radiation
+
+## L’écran et ses trous
+
+La personnalité morale crée un **écran** entre les associés et les créanciers. Dans une SARL ou une SAS, l’associé perd en principe sa mise, pas sa maison. Mais l’écran a des trous.
+
+- L’associé a donné sa **caution** à la banque. C’est très fréquent.
+- Le dirigeant a commis une **faute de gestion** qui a aggravé la faillite.
+- La société est **fictive** : un simple masque. Le juge peut la traiter comme inexistante.
+- Les patrimoines sont **confondus** : l’associé payait ses vacances avec le compte de la société.
+
+Dans une société en nom collectif, il n’y a presque pas d’écran : les associés répondent des dettes indéfiniment et solidairement.
+
+? Quand une société devient-elle une personne morale ?
++ Le jour de son immatriculation
+~ Le jour de la signature des statuts
+~ Le jour de sa première vente
+> Avant l’immatriculation, la société est en formation. Elle ne peut pas encore avoir de dettes à elle.
+
+? Une association de quartier gagne 6 000 € lors d’une kermesse. Que peut-elle faire ?
++ Acheter du matériel pour ses activités
+~ Partager la somme entre les membres
+~ Rien, une association ne doit pas gagner d’argent
+> Le gain est permis, le partage est interdit.
+
+?! La SAS Lumen, détenue par deux sœurs, doit 90 000 € à un fournisseur et n’a plus que 10 000 €. Le fournisseur veut saisir l’appartement de l’une des sœurs. Donnez la règle, puis citez trois faits qui changeraient la réponse.
+> **Règle.** La SAS est une personne distincte. Son patrimoine répond seul de ses dettes. Les associées perdent leurs apports, pas leur appartement.
+> **Fait 1.** La sœur a signé un cautionnement en faveur du fournisseur.
+> **Fait 2.** Elle dirigeait la société, et ses fautes de gestion ont contribué à l’insuffisance d’actif : un tribunal peut la condamner à en payer une partie dans une liquidation judiciaire.
+> **Fait 3.** Les comptes de la société et ceux de la famille étaient confondus, ou la société était fictive.
+
+= Personne morale : Groupement qui a sa propre personnalité juridique.
+= Statuts : Acte qui fixe les règles d’une société ou d’une association.
+= Immatriculation : Inscription qui donne naissance à la personne morale d’une société.
+= Siège social : Adresse juridique d’une personne morale.
+= Spécialité : Limite de la capacité d’une personne morale à son but.
+= Dissolution : Décision ou événement qui met fin à une personne morale.
+= Liquidation : Opérations de paiement et de partage après la dissolution.
+
+!retenir Une personne morale a un nom, un siège, un patrimoine et une fin. Ses membres sont derrière un écran, sauf quand ils l’ont eux-mêmes percé.
+
+# Capacité et protection | 2
+
+Léo, 16 ans, vend son scooter 900 € à un camarade. Mme Haas, 84 ans, a signé un contrat de 12 000 € pour des panneaux solaires. Elle ne se souvient de rien. Deux ventes, deux signatures. Sont-elles solides ?
+
+## Avoir un droit, et pouvoir s’en servir
+
+La **capacité de jouissance** est l’aptitude à **avoir** des droits. Chacun la possède. Il n’existe que des incapacités spéciales, limitées : un médecin ne peut pas recevoir un legs du patient qu’il a soigné pendant sa dernière maladie. La règle évite les pressions.
+
+La **capacité d’exercice** est l’aptitude à **utiliser soi-même** ses droits. Un bébé peut être propriétaire d’un immeuble. Il ne peut pas signer le bail. L’incapacité d’exercice ne retire pas le droit : elle demande à quelqu’un d’aider ou d’agir.
+
+L’article 1145 du Code civil pose le principe : toute personne physique peut contracter, sauf en cas d’incapacité prévue par la loi. L’article 1146 en nomme deux : les **mineurs non émancipés** et les **majeurs protégés**.
+
+## Trois familles d’actes
+
+Toute la matière repose sur ce tableau.
+
+| Acte | Effet sur le patrimoine | Exemples |
+| Conservatoire | Il sauve un bien ou un droit, sans danger | Réparer un toit, interrompre une prescription |
+| D’administration | Il gère normalement, sans gros risque | Louer un logement, ouvrir un compte courant, assurer |
+| De disposition | Il engage durablement ou transforme le patrimoine | Vendre un immeuble, emprunter, donner, placer une forte somme |
+
+Un décret du 22 décembre 2008 donne des listes. Les circonstances comptent aussi : acheter un costume est banal, en acheter quarante ne l’est pas.
+
+## Le mineur
+
+La majorité est fixée à **18 ans**. Avant, les parents exercent l’**administration légale** : ils représentent l’enfant et gèrent ses biens.
+
+- Chaque parent peut faire seul les actes conservatoires et d’administration.
+- Pour un acte de disposition, il faut l’accord des deux parents.
+- Pour les plus graves, comme vendre un immeuble de l’enfant ou emprunter en son nom, il faut l’autorisation du **juge des tutelles**.
+
+Le mineur n’est pas muet. L’article 1148 du Code civil l’autorise à accomplir seul les **actes courants** permis par la loi ou l’usage, à des conditions normales : acheter un livre, un ticket, des vêtements. Il peut travailler dès 16 ans avec l’accord de ses représentants, et même plus tôt dans quelques cas.
+
+**L’émancipation** donne au mineur de **16 ans révolus** presque la même capacité qu’un majeur. Elle vient d’une décision du juge des tutelles, à la demande des parents, ou du mariage. Le mineur émancipé peut devenir **commerçant** avec l’autorisation du juge des tutelles, au moment de l’émancipation, ou du président du tribunal judiciaire ensuite.
+
+!attention [Émancipé, mais pas partout] Avant 18 ans, l’émancipé ne peut toujours pas voter, ni se marier sans l’accord de ses parents, ni consentir seul à sa propre adoption.
+
+## Le majeur protégé
+
+Un adulte peut perdre ses forces : maladie, handicap, grand âge, accident. Il faut une altération des facultés **médicalement constatée**, par un médecin inscrit sur une liste, qui l’empêche de veiller seul à ses intérêts. Trois principes guident le juge : la mesure doit être **nécessaire**, **subsidiaire** (rien de plus léger ne suffit) et **proportionnée**.
+
+| Mesure | Idée | Durée en principe |
+| Sauvegarde de justice | Protection courte ou temporaire. La personne garde sa capacité, mais ses actes sont plus faciles à contester | 1 an, renouvelable une fois |
+| Curatelle | La personne agit, et le curateur l’**assiste** pour les actes graves | 5 ans au plus, puis renouvelable |
+| Tutelle | Le tuteur **représente** la personne | 5 ans au plus, 10 ans si l’état ne peut pas s’améliorer |
+| Habilitation familiale | Un proche est autorisé par le juge à agir, avec peu de formalités ensuite | 10 ans au plus en principe |
+| Mandat de protection future | La personne désigne d’avance, quand elle va bien, qui s’occupera d’elle | Fixée par le mandat |
+
+Dans la **curatelle simple**, la personne gère son quotidien. Pour vendre un immeuble ou emprunter, il faut deux signatures : la sienne et celle du curateur. Dans la **curatelle renforcée**, le curateur reçoit aussi les revenus et paie les dépenses.
+
+Dans la **tutelle**, le tuteur fait seul les actes d’administration. Pour les actes de disposition, il doit demander l’autorisation du juge ou du conseil de famille. Certains actes restent **strictement personnels** : reconnaître un enfant, par exemple. Personne ne peut les faire à la place de la personne, ni l’y assister.
+
+La mesure est publiée en marge de l’acte de naissance, grâce à une mention au répertoire civil. Elle est opposable aux tiers deux mois après. Un notaire prudent vérifie donc toujours.
+
+## Que devient l’acte irrégulier ?
+
+La sanction est en principe la **nullité relative**. Seule la personne protégée peut la demander, avec son représentant ou, plus tard, ses héritiers. Le camarade de Léo ne peut pas annuler la vente parce qu’il regrette son achat. Le délai est de cinq ans. Il court à partir de la majorité pour le mineur, ou de la fin de la situation pour le majeur protégé.
+
+| Qui a agi ? | Acte | Sanction |
+| Mineur, seul, acte courant | Acheter un vélo d’occasion | Valable, sauf **lésion**, c’est-à-dire un prix déséquilibré |
+| Mineur, seul, acte important | Vendre un scooter, emprunter | Nul de plein droit s’il fallait un représentant |
+| Majeur en curatelle, sans curateur | Vendre un immeuble | Nullité seulement si la personne a subi un **préjudice** |
+| Majeur en tutelle, seul | Acte que le tuteur devait faire | Nul de plein droit, sans prouver un préjudice |
+| Tuteur, sans l’autorisation nécessaire | Vendre un immeuble | Nul de plein droit |
+| Majeur en sauvegarde | Acte lésionnaire ou excessif | Annulation, ou réduction du prix |
+
+Le mineur ne rend, après l’annulation, que ce dont il a **profité** et ce qui lui reste. S’il a dépensé l’argent en glaces, le contractant a tout perdu. S’il a acheté un ordinateur encore présent, il le rend.
+
+!exemple [Le mineur qui ment] Une simple déclaration de majorité ne sauve pas le contrat (article 1149 du Code civil). Celui qui contracte avec une personne très jeune demande une pièce d’identité.
+
+## Et avant toute mesure ?
+
+Mme Haas n’était pas sous tutelle quand elle a signé. Est-elle perdue ? Non. Trois portes existent.
+
+1. **L’insanité d’esprit.** Pour faire un acte valable, il faut être sain d’esprit (article 414-1). Celui qui demande la nullité doit prouver le trouble au moment de l’acte.
+2. **La période suspecte.** Les actes passés moins de **deux ans** avant la publicité du jugement de protection peuvent être réduits ou annulés si l’inaptitude était notoire ou connue de l’autre (article 464).
+3. **L’abus de faiblesse**, sanctionné par le Code de la consommation et par le Code pénal. Le chapitre 31 y revient.
+
+? Un majeur en curatelle simple vend sa maison sans son curateur, au juste prix. Il n’en souffre pas. La vente est-elle automatiquement nulle ?
++ Non, il faut prouver un préjudice
+~ Oui, toujours
+~ Non, la curatelle ne concerne pas les ventes
+> L’article 465 du Code civil exige un préjudice quand la personne a fait seule un acte pour lequel elle devait être assistée.
+
+? Un acte conservatoire est…
++ Un acte urgent ou utile qui protège un bien sans danger
+~ Un acte qui vend un bien inutile
+~ Un acte réservé au juge
+> Interrompre une prescription en est l’exemple parfait.
+
+?! Léo, 16 ans et non émancipé, vend son scooter 900 € à Hugo, 19 ans. La vente n’a pas été autorisée. Valeur réelle : 1 500 €. Un mois plus tard, Hugo trouve le scooter trop lent et veut annuler. Les parents de Léo veulent aussi annuler. Léo a dépensé 300 €. Qui peut agir, et que rend-on ?
+> **Capacité.** Léo est mineur non émancipé. Vendre un scooter dépasse les actes courants d’un garçon de 16 ans, et le prix est déséquilibré.
+> **Titulaire.** La nullité est relative : elle protège Léo. Ses parents peuvent la demander en son nom. Hugo, majeur, ne le peut pas.
+> **Restitutions.** Hugo rend le scooter. Léo rend ce qui lui reste ou ce dont il a profité : 600 €, et la part des 300 € dépensée utilement.
+> **Rédaction.** Citez les articles 1146, 1148, 1149 et 1352-4 du Code civil si vous les avez. Sinon, décrivez la règle avec ses conditions.
+
+?! Pour chaque acte, dites qui doit signer. Personne en tutelle : 1. assurer la maison ; 2. vendre la maison. Personne en curatelle simple : 3. louer un garage pour un an ; 4. donner 20 000 € à un neveu.
+> **1.** Acte d’administration : le tuteur seul.
+> **2.** Acte de disposition : le tuteur, avec l’autorisation du juge ou du conseil de famille. Pour le logement, l’avis d’un médecin est aussi demandé dans certains cas.
+> **3.** Acte d’administration : la personne seule.
+> **4.** Une donation est un acte de disposition : la personne, avec l’assistance de son curateur.
+
+= Capacité de jouissance : Aptitude à être titulaire d’un droit.
+= Capacité d’exercice : Aptitude à utiliser soi-même un droit.
+= Acte conservatoire : Acte qui protège un bien sans danger pour le patrimoine.
+= Acte d’administration : Acte de gestion normale.
+= Acte de disposition : Acte qui engage gravement le patrimoine.
+= Émancipation : Décision qui donne à un mineur de 16 ans presque la capacité d’un majeur.
+= Curatelle : Mesure d’assistance d’un majeur.
+= Tutelle : Mesure de représentation d’un majeur ou d’un mineur.
+= Lésion : Déséquilibre de valeur entre ce que l’on donne et ce que l’on reçoit.
+
+!retenir Curatelle, on assiste. Tutelle, on représente. Pour choisir la sanction, demandez toujours : quel acte, fait par qui, avec quelle aide manquante ?
+
+# Le patrimoine | 2
+
+« Mon patrimoine, c’est ma maison », dit M. Faber. Mme Lorentz prend une feuille et trace deux colonnes. « Votre patrimoine, c’est votre maison **et** votre crédit. »
+
+## Un sac qui contient tout
+
+Le **patrimoine** est l’ensemble des droits et des obligations d’une personne qui ont une valeur en argent. À gauche, l’**actif** : biens et créances. À droite, le **passif** : dettes. Un comptable reconnaît tout de suite un bilan.
+
+C’est une **universalité de droit** : l’actif et le passif sont liés. Le contenu change chaque jour, le sac reste le même. On a donc un patrimoine même si l’on est ruiné, et même si le passif dépasse l’actif.
+
+## La théorie classique
+
+Au XIXe siècle, deux professeurs de Strasbourg, Aubry et Rau, ont construit une théorie simple.
+
+1. **Seules les personnes ont un patrimoine.** Pas de patrimoine sans titulaire.
+2. **Toute personne a un patrimoine.** On ne peut pas le céder de son vivant, seulement les biens qu’il contient. À la mort, il passe aux héritiers.
+3. **Une personne n’a qu’un seul patrimoine.** C’est le principe d’**unité**.
+
+La conséquence est rude. Les dettes du commerce et celles de la famille puisent dans le même sac.
+
+## Le droit de gage général
+
+L’article 2284 du Code civil énonce : celui qui s’est obligé est tenu de remplir son engagement sur tous ses biens, présents et à venir. L’article 2285 ajoute : ces biens sont le gage commun des créanciers.
+
+« Gage » est ici un faux ami. Le créancier n’a rien en main. Il a le pouvoir de saisir n’importe quel bien saisissable du débiteur au moment où il agit. S’il n’y a plus rien, il ne reçoit rien.
+
+Les créanciers se rangent en deux groupes.
+
+| | Créancier chirographaire | Créancier privilégié ou titulaire d’une sûreté |
+| Position | Il n’a que le droit de gage général | Il a un avantage donné par la loi ou par un contrat |
+| Paiement | Après les autres, au prorata | Avant les autres, sur un bien ou sur l’ensemble |
+| Exemple | Un fournisseur sans garantie | Le salarié, le Trésor public, une banque avec hypothèque |
+
+!exemple [Un partage au marc le franc] Il reste 12 000 € après paiement des créanciers prioritaires. Trois fournisseurs chirographaires réclament 10 000 €, 20 000 € et 30 000 €, soit 60 000 € en tout. Chacun reçoit 12 000 ÷ 60 000, donc 20 % : 2 000 €, 4 000 € et 6 000 €. Le premier arrivé au téléphone ne gagne rien.
+
+Le créancier peut aussi réagir quand le débiteur triche ou dort. Par l’**action oblique** (article 1341-1), il exerce à sa place un droit que le débiteur néglige, comme réclamer un loyer. Par l’**action paulienne** (article 1341-2), il fait déclarer inopposable un acte fait en **fraude** de ses droits, comme une donation à un cousin la veille d’une saisie.
+
+## La théorie du patrimoine d’affectation
+
+Des juristes, surtout allemands, ont proposé une autre idée : une masse de biens peut être réservée à un **but**. Une même personne aurait donc plusieurs patrimoines, un par projet.
+
+La France a longtemps résisté, puis a ouvert la porte par étapes.
+
+%flux De l’unité à la séparation : 1985, une société à associé unique, l’EURL > 2007, la fiducie > 2010, l’EIRL, aujourd’hui fermée aux nouveaux > 2015, la résidence principale protégée > 2022, deux patrimoines pour tout entrepreneur individuel
+
+## Les deux patrimoines de l’entrepreneur individuel
+
+Depuis le **15 mai 2022**, la loi du 14 février 2022 sépare de plein droit, sans formalité, les biens de l’entrepreneur individuel. Le texte central est l’article L. 526-22 du Code de commerce.
+
+Le **patrimoine professionnel** réunit les biens, droits, obligations et sûretés dont il est titulaire et qui sont **utiles** à son activité. Le reste forme le **patrimoine personnel**.
+
+| Bien de Nora | Patrimoine | Pourquoi ? |
+| Le four, les tables, le stock | Professionnel | Ils servent au salon |
+| Le fonds de commerce, l’enseigne | Professionnel | Ils sont l’activité elle-même |
+| Le compte bancaire du salon | Professionnel | Il est dédié à l’activité |
+| Sa voiture, utilisée surtout pour livrer | Professionnel | Elle est utile à l’activité |
+| Les bijoux de sa grand-mère | Personnel | Aucun lien |
+| Son livret d’épargne familial | Personnel | Aucun lien |
+
+En cas de doute, la **charge de la preuve** pèse sur l’entrepreneur quand il conteste une saisie. S’il tient une comptabilité, l’inscription d’un bien dans ses comptes fait présumer qu’il est professionnel. Voilà un motif de plus pour tenir de bons comptes.
+
+**Qui peut saisir quoi ?**
+
+- Le créancier **professionnel** saisit en principe le patrimoine professionnel.
+- Le créancier **personnel** saisit en principe le patrimoine personnel. S’il ne suffit pas, il peut atteindre le patrimoine professionnel dans la limite du bénéfice du dernier exercice clos.
+
+La séparation vaut pour les dettes nées après l’entrée en vigueur de la réforme. Les créanciers plus anciens gardent leurs droits sur l’ensemble.
+
+## Les fissures dans le mur
+
+**La renonciation.** Une banque prudente demande à Nora de renoncer à la séparation pour un prêt précis (article L. 526-25). La demande est écrite. Elle indique l’engagement et son montant. Un délai de réflexion de **sept jours** la protège. Il tombe à trois jours si elle recopie à la main une formule prévue. Sans ces précautions, la renonciation est nulle.
+
+**L’impôt et les cotisations.** Le fisc et l’Urssaf ont des droits plus larges, surtout en cas de manœuvres frauduleuses ou de manquements graves et répétés. L’impôt sur le revenu et la contribution sociale portent aussi sur l’ensemble, pour une part.
+
+**La fin d’activité.** Quand l’entrepreneur s’arrête ou meurt, les deux patrimoines sont réunis.
+
+**Le cautionnement par un proche.** La banque peut demander à Lucas de se porter caution. Le mur protège Nora. Il ne protège pas Lucas.
+
+## La résidence principale
+
+L’article L. 526-1 du Code de commerce la déclare **insaisissable de droit** par les créanciers professionnels, pour les dettes nées après la loi du 6 août 2015. Aucune démarche n’est nécessaire. Si une partie du logement sert à l’activité, seule cette partie peut être saisie.
+
+Pour les autres biens fonciers non professionnels, comme un terrain, une **déclaration notariée d’insaisissabilité**, publiée, reste possible. Depuis 2022, la séparation des patrimoines la rend moins utile, mais elle peut survivre à la réunion des patrimoines.
+
+Nora peut renoncer à la protection de son logement, devant notaire. Une banque le lui demandera peut-être. Elle doit savoir ce qu’elle signe.
+
+%matrice Le mur de l’entrepreneur individuel : Dette du salon, bien du salon = saisissable > Dette du salon, bien familial = protégé en principe > Dette familiale, bien familial = saisissable > Dette familiale, bien du salon = protégé, sauf dans la limite du dernier bénéfice
+
+? Quelle affirmation vient de la théorie classique ?
++ Une personne n’a qu’un patrimoine
+~ Un but peut avoir son propre patrimoine
+~ Une société n’a pas de patrimoine
+> Aubry et Rau défendent l’unité. La réforme de 2022 s’en éloigne nettement.
+
+? M. Roth, menacé de saisie, donne sa collection de montres à son frère. Que peut faire son créancier ?
++ Agir par l’action paulienne
+~ Rien, le bien est parti
+~ Faire annuler toutes les donations de la famille
+> La fraude rend l’acte inopposable au créancier. Pour lui, les montres sont encore là.
+
+?! Nora, entrepreneure individuelle depuis 2024, a trois créanciers : le fournisseur de thé (6 000 €), le vendeur de son canapé familial (2 000 €) et la banque (20 000 €) pour les travaux du salon. Elle a : matériel et stock 15 000 €, un appartement qu’elle habite 180 000 €, un livret personnel de 3 000 €. Son dernier bénéfice est de 1 200 €. Qui peut saisir quoi ? Et si elle avait renoncé à la séparation au profit de la banque ?
+> **Fournisseur et banque.** Créanciers professionnels : ils saisissent le matériel et le stock, 15 000 €. Sans sûreté, ils se partagent au prorata de 6 000 et 20 000.
+> **Vendeur du canapé.** Créancier personnel : il saisit le livret. Les 3 000 € suffisent. Il n’a pas besoin d’aller plus loin.
+> **Appartement.** Résidence principale : insaisissable par les créanciers professionnels. Le créancier personnel, lui, n’est pas arrêté par cette règle.
+> **Avec renonciation.** La banque, et elle seule, peut aussi agir sur le patrimoine personnel, comme le livret. Pour l’appartement, il faut en plus une renonciation notariée à l’insaisissabilité.
+
+= Patrimoine : Ensemble des biens et des dettes évaluables en argent d’une personne.
+= Universalité : Ensemble dans lequel l’actif répond du passif.
+= Droit de gage général : Pouvoir du créancier de saisir les biens du débiteur.
+= Créancier chirographaire : Créancier sans garantie particulière.
+= Créancier privilégié : Créancier payé avant les autres grâce à la loi.
+= Action paulienne : Action contre un acte fait en fraude des droits du créancier.
+= Action oblique : Action exercée par un créancier à la place de son débiteur négligent.
+= Insaisissable : Que les créanciers ne peuvent pas saisir.
+
+!retenir Hier, un sac unique. Depuis le 15 mai 2022, deux sacs pour l’entrepreneur individuel. La couture tient, sauf s’il signe pour l’ouvrir.
+
+# Le commerçant | 2
+
+M. Faber revend chaque été trois vieux vélos. Karim en revend trente par mois. Sami, salarié d’un magasin, en vend cinquante. Qui est commerçant ? Ce n’est pas une question de quantité seulement.
+
+## Les actes de commerce
+
+Le Code de commerce donne une liste aux articles L. 110-1 et L. 110-2. Les juristes la rangent en trois groupes.
+
+| Sorte | Explication | Exemples |
+| Par nature | L’activité elle-même est commerciale | Acheter pour revendre, transport, banque, spectacles, location de meubles, fabrication industrielle |
+| Par la forme | Commercial pour toute personne, même non commerçante | La lettre de change, les actes d’une société commerciale |
+| Par accessoire | Civil en soi, mais fait par un commerçant pour son commerce | Nora achète un ordinateur pour ses commandes |
+
+L’acte phare est l’**achat pour revendre**. Il faut l’intention de revendre dès l’achat, et la recherche d’un bénéfice. Vendre la récolte de son jardin n’est pas commercial : on n’a rien acheté.
+
+Restent **civiles** l’agriculture, les professions libérales, l’artisanat dans la plupart de ses aspects, l’enseignement, la création artistique.
+
+L’**acte mixte** est commercial pour l’un, civil pour l’autre. Chaque partie suit alors ses propres règles : le commerçant peut se voir opposer une preuve libre, le particulier garde la protection de la preuve écrite.
+
+## Devenir commerçant : quatre conditions
+
+La définition de l’article L. 121-1 et la jurisprudence donnent quatre éléments.
+
+1. **Des actes de commerce.** L’activité principale doit être commerciale.
+2. **De façon habituelle.** La répétition, avec une organisation.
+3. **À titre de profession.** Pour en tirer des revenus.
+4. **En son nom et pour son compte.** Le commerçant est **indépendant** et supporte les risques. Sami vend cinquante vélos, mais pour son employeur : il est salarié.
+
+Karim remplit tout. M. Faber fait trois ventes par an, sans organisation : la condition d’habitude manque.
+
+L’**immatriculation** ne crée pas la qualité de commerçant. Elle la fait **présumer** pour une personne physique. Celui qui exerce sans s’inscrire est un **commerçant de fait**. Il a les devoirs du commerçant sans pouvoir réclamer les droits, comme le bail commercial.
+
+## Qui n’a pas le droit ?
+
+| Situation | Règle |
+| Mineur non émancipé | Il ne peut pas être commerçant |
+| Mineur émancipé | Possible avec une autorisation du juge |
+| Majeur en tutelle | Interdit |
+| Majeur en curatelle | Possible en théorie avec l’assistance du curateur, mais difficile |
+| Fonctionnaire, notaire, avocat | Incompatibilité : il faut choisir |
+| Personne condamnée à une interdiction de gérer | Interdit pendant la durée fixée |
+| Personne étrangère hors Union européenne | Un titre de séjour qui autorise l’activité |
+
+Violer une **incompatibilité** n’annule pas les actes : les clients ne doivent pas en souffrir. La personne risque une sanction professionnelle.
+
+## Les obligations
+
+**S’immatriculer.** Au registre du commerce et des sociétés (RCS), par le guichet unique. Le chapitre 19 détaille la démarche.
+
+**Tenir une comptabilité.** L’article L. 123-12 du Code de commerce impose trois choses : enregistrer les mouvements chronologiquement, contrôler l’existence et la valeur des biens au moins une fois par an par un **inventaire**, établir des **comptes annuels**. Les documents se conservent **dix ans**. La comptabilité est allégée pour les plus petites entreprises.
+
+**Avoir un compte bancaire** dédié, dans les conditions prévues par la loi. Même quand il n’est pas exigé, il aide à séparer les patrimoines.
+
+**Facturer.** Une facture est obligatoire entre professionnels. Depuis le 1er septembre 2026, toute entreprise assujettie à la TVA en France doit pouvoir recevoir des factures électroniques. L’UE 4 en parle.
+
+**Être loyal.** Prix affichés, concurrence honnête, respect des consommateurs, des données et de l’environnement.
+
+**Payer** impôts et cotisations.
+
+## Les avantages
+
+- **La preuve est libre** contre un commerçant pour ses actes de commerce (article L. 110-3) : courriels, factures, témoins.
+- **Le bail commercial** protège son local. Il dure au moins neuf ans et ouvre en principe droit au renouvellement ou à une indemnité.
+- **Le juge** est issu du métier, et la clause qui choisit une ville est possible entre commerçants.
+- **Il peut créer un fonds de commerce**, le vendre, le louer, le donner en garantie.
+- **En cas de difficulté**, il accède aux procédures de sauvegarde, de redressement et de liquidation.
+
+Un point plus sévère : entre commerçants engagés ensemble dans une même dette commerciale, la **solidarité** est présumée. Le créancier peut réclamer le tout à un seul. Au civil, la solidarité doit être prévue par la loi ou le contrat.
+
+## Le fonds de commerce
+
+Le **fonds de commerce** est l’ensemble des éléments qu’un commerçant réunit pour attirer et garder une **clientèle**. Il ne contient ni les murs, ni en principe les dettes et les créances.
+
+| Éléments incorporels | Éléments corporels |
+| Clientèle et achalandage | Matériel et outillage |
+| Droit au bail | Marchandises |
+| Nom commercial, enseigne | Mobilier |
+| Marques, brevets, licences | Installations |
+
+La clientèle est le cœur. Sans elle, il ne reste que des objets et un bail. L’**achalandage** désigne les clients de passage, attirés par l’emplacement.
+
+!scene [Vendre sans clientèle ?] « Mon ancien local est vide depuis quatre ans, dit un client. Je veux vendre le fonds. » Mme Lorentz hésite. « Quatre ans sans clients ? Vous vendez peut-être un droit au bail et des étagères, mais plus un fonds. »
+
+? Un acteur achète un théâtre et organise des spectacles payants toute l’année. Est-il commerçant ?
++ Oui, l’entreprise de spectacles publics est un acte de commerce
+~ Non, l’art est toujours civil
+~ Seulement s’il joue lui-même
+> L’article L. 110-1 vise l’entreprise de spectacles publics. L’artiste qui joue pour un cachet, lui, n’est pas commerçant.
+
+? Que risque un commerçant de fait ?
++ D’avoir les obligations du commerçant sans pouvoir invoquer ses avantages
+~ Rien, il est libre
+~ D’être traité comme un salarié
+> Il ne peut pas profiter de son oubli.
+
+?! Paola achète des tissus, fabrique des robes sur mesure avec deux couturières, les vend sur les marchés et revend aussi des sacs importés. Les sacs représentent 80 % de ses recettes. Elle ne s’est pas immatriculée. Quelle est sa qualité ? Quelles règles lui appliquer si un fournisseur de sacs non payé l’attaque ?
+> **Qualification.** Coudre sur mesure est une activité artisanale. Revendre des sacs achetés est un acte de commerce par nature. L’activité principale est le commerce.
+> **Conditions.** Habitude, but professionnel, indépendance : réunies. Paola est commerçante, de fait puisqu’elle n’est pas immatriculée.
+> **Conséquences.** Le fournisseur peut prouver sa créance par tous moyens et saisir la juridiction commerciale. Paola ne peut pas se défendre en disant qu’elle n’est pas inscrite.
+> **Conseil.** Régulariser vite : l’absence d’immatriculation peut entraîner des sanctions, y compris pour travail dissimulé.
+
+= Acte de commerce : Acte soumis aux règles du commerce, par nature, par la forme ou par accessoire.
+= Commerçant : Personne qui fait des actes de commerce sa profession habituelle, en son nom et pour son compte.
+= Commerçant de fait : Personne qui exerce le commerce sans être immatriculée.
+= Incompatibilité : Interdiction de cumuler deux professions.
+= Fonds de commerce : Ensemble des éléments réunis pour exploiter une clientèle.
+= Solidarité : Possibilité de réclamer toute la dette à un seul des débiteurs.
+= Achalandage : Clients de passage attirés par l’emplacement.
+
+!retenir Des actes de commerce, l’habitude, la profession, l’indépendance. L’inscription ne fait pas le commerçant : elle le montre.
+
+# Artisans, libéraux, agriculteurs et liberté d’entreprendre | 2
+
+Un boulanger, une avocate et un éleveur attendent chez Mme Lorentz. Tous trois sont indépendants. Tous trois ont des clients. Aucun n’est exactement un commerçant.
+
+## L’artisan
+
+L’artisan exerce à titre **indépendant** une activité de **production, transformation, réparation ou prestation de services** figurant sur une liste officielle. Quatre familles : alimentation, bâtiment, fabrication, services. L’entreprise compte **moins de onze salariés** au moment de son inscription. Elle peut ensuite grandir et, sous conditions, garder sa place.
+
+La clé est le **travail personnel** et le **savoir-faire**. L’artisan ne vit pas surtout de la revente ou de la spéculation sur le travail des autres.
+
+Il s’inscrit au **registre national des entreprises**, avec la mention du secteur des métiers. Beaucoup d’activités exigent une **qualification** : diplôme du métier ou au moins trois ans d’expérience. C’est le cas pour le bâtiment, l’alimentation, la coiffure, la réparation automobile.
+
+Sur le plan juridique, l’artisan pur est un professionnel **civil**. Mais la loi l’a rapproché du commerçant : fonds artisanal, bail commercial, procédures collectives, et tribunal de commerce pour ses litiges avec des artisans ou des commerçants depuis 2022. Beaucoup de boulangers sont à la fois artisans, pour le pain, et commerçants, pour les bonbons et les boissons : ils ont une **double qualité**.
+
+## Le professionnel libéral
+
+Il fournit de façon indépendante des prestations surtout **intellectuelles, techniques ou de soin**, grâce à des **qualifications** professionnelles, dans l’intérêt du client ou du public. Médecin, architecte, traductrice, consultant.
+
+Certaines professions libérales sont **réglementées** : un titre protégé, un diplôme, souvent un **ordre** professionnel, des règles de déontologie. L’avocat, le médecin, le pharmacien, l’expert-comptable en font partie. Celui qui porte le titre d’expert-comptable sans être inscrit à l’ordre commet une infraction.
+
+Ses clients portent d’autres noms : patients, clients au sens d’un cabinet. La relation repose sur la confiance et le **secret professionnel**. L’activité est civile.
+
+## L’agriculteur
+
+L’activité agricole consiste à maîtriser et à exploiter un **cycle biologique**, végétal ou animal : semer, élever, récolter (article L. 311-1 du Code rural et de la pêche maritime). Les activités dans le **prolongement** de l’exploitation sont aussi agricoles : vendre ses fromages, accueillir des touristes à la ferme.
+
+Si le fermier achète le lait de dix voisins pour en faire du fromage, il devient industriel ou commerçant pour cette partie. La question est toujours : d’où vient la matière ?
+
+## Comparer d’un coup d’œil
+
+| | Commerçant | Artisan | Libéral | Agriculteur |
+| Nature | Commerciale | Civile, rapprochée du commerce | Civile | Civile |
+| Cœur du métier | Achat pour revendre, services commerciaux | Savoir-faire manuel, travail personnel | Travail intellectuel ou de soin | Cycle biologique |
+| Inscription | RNE et RCS | RNE | RNE, et ordre s’il existe | RNE |
+| Juge habituel | Tribunal de commerce | Tribunal de commerce entre professionnels | Tribunal judiciaire | Tribunal judiciaire |
+| Fonds | De commerce | Artisanal | Libéral | Agricole |
+
+Quand l’entrepreneur crée une **société commerciale**, comme une SARL ou une SAS, la forme l’emporte : la société est commerciale, même si elle fait du pain ou des plans.
+
+!attention [Micro-entrepreneur n’est pas un métier] La micro-entreprise n’est ni une forme juridique, ni une profession. C’est un régime **fiscal et social** simplifié pour l’entrepreneur individuel dont les recettes restent sous des plafonds. Une graphiste micro-entrepreneure est une professionnelle libérale, avec des formalités simplifiées.
+
+## Et le salarié ?
+
+Le salarié travaille pour une autre personne, contre un salaire, dans un **lien de subordination** : l’employeur donne des ordres, contrôle et sanctionne. L’entrepreneur, lui, organise son travail et supporte le risque.
+
+Le juge regarde la réalité, pas le titre du contrat. Dans l’arrêt Labbane, en 2000, puis pour des livreurs de repas en 2018 et des chauffeurs en 2020, la Cour de cassation a requalifié des travailleurs dits indépendants en salariés, car la plateforme les contrôlait et pouvait les sanctionner.
+
+## La liberté d’entreprendre
+
+Avant la Révolution, il fallait appartenir à une corporation pour ouvrir un atelier. Le **décret d’Allarde**, en mars 1791, l’a changé : toute personne est libre de faire tel négoce ou d’exercer telle profession qu’elle trouvera bon.
+
+Le Conseil constitutionnel a donné à la **liberté d’entreprendre** une valeur constitutionnelle le 16 janvier 1982, à partir de la Déclaration de 1789. Le droit européen ajoute la liberté d’établissement et la libre prestation de services.
+
+Elle a deux faces.
+
+- **Accéder** au métier de son choix : créer, reprendre, s’installer.
+- **Exercer** comme on l’entend : choisir ses clients, ses prix, ses méthodes. La liberté de la **concurrence** en découle.
+
+## Les limites
+
+| Limite | Pourquoi ? | Exemples |
+| Interdiction | Protéger la société | Vente de stupéfiants |
+| Monopole | Service public ou santé | Médicaments vendus par les pharmaciens |
+| Autorisation | Contrôler un risque | Débit d’alcool, transport de personnes, casino |
+| Diplôme | Garantir la compétence | Coiffeur, électricien, avocat |
+| Règles d’exercice | Santé, sécurité, environnement, travail | Hygiène alimentaire, horaires, accessibilité |
+| Règles de concurrence | Garder un marché loyal | Interdiction des ententes et des abus de position dominante |
+| Limite par contrat | Respecter un engagement | Clause de non-concurrence |
+
+Une mesure administrative qui limite cette liberté doit être nécessaire et **proportionnée**. Un maire peut fixer une heure de fermeture dans une rue bruyante. Il ne peut pas interdire tous les cafés de la ville pour toujours.
+
+## La clause de non-concurrence
+
+Celui qui vend son fonds, ou un salarié qui part, peut s’engager à ne pas faire concurrence. La clause est valable si elle protège un **intérêt légitime** et si elle est **limitée**, en activité, dans le temps et dans l’espace, de façon proportionnée. Pour un salarié, il faut en plus une **contrepartie financière** : la Cour de cassation l’exige depuis trois arrêts du 10 juillet 2002.
+
+!exemple [Trop large] « Le vendeur s’interdit toute activité dans l’alimentation, en France, pendant quinze ans. » Pour un salon de thé de quartier, c’est disproportionné. « Pas de salon de thé à moins de trois kilomètres pendant trois ans » a de meilleures chances.
+
+? Un éleveur fabrique du fromage avec le lait de ses propres chèvres et le vend au marché. Son activité est…
++ Agricole, dans le prolongement de l’élevage
+~ Commerciale, car il vend
+~ Libérale
+> Il transforme son propre produit. S’il achetait surtout le lait des autres, la réponse changerait.
+
+? Une graphiste indépendante exerce sous le régime de la micro-entreprise. Quelle phrase est juste ?
++ Elle est entrepreneure individuelle, avec un régime fiscal et social simplifié
+~ Elle a créé une société
+~ Elle est salariée d’elle-même
+> La micro-entreprise n’a pas de personnalité morale distincte.
+
+?! Une ville interdit par arrêté « toute vente de plats à emporter sur l’ensemble du territoire communal, sans limite de durée », à cause de déchets dans deux rues. Karim, qui vend des sandwichs, vous demande conseil.
+> **Liberté en cause.** La liberté d’entreprendre et la liberté du commerce et de l’industrie.
+> **Pouvoir du maire.** Il peut prendre des mesures de police pour la salubrité et la tranquillité.
+> **Contrôle.** La mesure doit être nécessaire, adaptée et proportionnée. Une interdiction générale et absolue, pour un problème limité à deux rues, est presque toujours illégale.
+> **Action.** Recours pour excès de pouvoir au tribunal administratif dans les deux mois, et référé-suspension si l’urgence est réelle. Karim peut d’abord proposer au maire des poubelles et des horaires.
+
+?! Bois et Compagnie, trois menuisiers indépendants regroupés en SARL, fabrique des meubles sur mesure. Un dirigeant affirme : « Nous sommes artisans, donc le tribunal de commerce ne nous concerne pas. » Qu’en pensez-vous ?
+> **La forme.** La SARL est une société commerciale par la forme, quelle que soit son activité.
+> **Le métier.** L’activité reste artisanale : elle peut figurer comme telle au registre national des entreprises, avec les règles de qualification.
+> **Le juge.** Les litiges de la société avec d’autres professionnels vont devant la juridiction commerciale. À Metz, c’est la chambre commerciale du tribunal judiciaire.
+> **Conclusion.** Le dirigeant confond le métier et la forme.
+
+= Artisan : Professionnel indépendant qui vit de son savoir-faire dans un métier de la liste officielle.
+= Profession réglementée : Métier dont l’accès dépend d’un titre ou d’un diplôme.
+= Déontologie : Ensemble des devoirs d’une profession.
+= Lien de subordination : Pouvoir de l’employeur de commander, contrôler et sanctionner.
+= Micro-entreprise : Régime fiscal et social simplifié de l’entreprise individuelle.
+= Liberté d’entreprendre : Droit de créer et d’exercer une activité économique.
+= Clause de non-concurrence : Engagement de ne pas exercer une activité concurrente.
+
+!retenir Demandez d’où vient la valeur : de la revente, de la main, de l’esprit ou de la terre. La forme d’une société commerciale recouvre ensuite le métier.
+
+# L’entrepreneur et son couple | 2
+
+Sami aide Nora chaque samedi. Puis le mercredi. Puis tous les matins. Il n’a ni contrat, ni salaire, ni droits. Un jour, il se brûle la main. « Qui paie ? » demande-t-il. Le droit déteste les situations floues. Lui aussi, maintenant.
+
+## Le conjoint qui travaille doit avoir un statut
+
+L’entrepreneur déclare la situation de la personne avec qui il vit, dès qu’elle travaille **régulièrement** dans l’entreprise. Trois statuts existent.
+
+| | Conjoint collaborateur | Conjoint salarié | Conjoint associé |
+| Qui ? | Marié, pacsé ou concubin | Toute personne | Toute personne |
+| Structure | Entreprise individuelle, gérant associé unique ou majoritaire de SARL | Toute entreprise | Société seulement |
+| Rémunération | Aucune | Un salaire normal, au moins au minimum légal | Des bénéfices, parfois une rémunération |
+| Protection sociale | Retraite, maladie, maternité, par des cotisations | Celle des salariés, chômage sous conditions | Selon sa fonction |
+| Pouvoirs | Il gère le quotidien pour le compte du chef | Ceux de son contrat | Il vote aux assemblées |
+| Limite | **Cinq ans** au plus dans toute la carrière | Coût des cotisations | Il risque son apport |
+
+Le **conjoint collaborateur** est réputé avoir reçu un **mandat** du chef pour les actes d’administration du quotidien. S’il commande de la farine, c’est Nora qui doit payer. Il ne doit pas exercer ailleurs une activité trop importante : une activité salariée d’au moins un mi-temps fait présumer qu’il ne travaille pas régulièrement dans l’entreprise.
+
+La limite de cinq ans date de 2022. Ceux qui avaient déjà ce statut avant cette année-là le perdent en principe au **31 décembre 2026**, avec une exception pour les personnes proches de la retraite. Ensuite, il faut choisir : salarié ou associé. Sans choix, le conjoint devient **salarié**.
+
+La déclaration se fait sur le guichet unique, avec une **attestation sur l’honneur** du conjoint. Un travail régulier non déclaré peut être traité comme du travail dissimulé. Un coup de main rare et gratuit relève de l’entraide familiale.
+
+## Trois façons de vivre à deux
+
+| | Mariage | PACS | Concubinage |
+| Définition | Union célébrée à la mairie | Contrat enregistré à la mairie ou chez un notaire | Vie commune stable, sans acte |
+| Biens, sans contrat | Communauté réduite aux acquêts | Séparation de biens | Chacun ses biens |
+| Dettes du ménage | Solidarité | Solidarité | Pas de solidarité |
+| Succession | L’époux hérite | Rien sans testament | Rien sans testament |
+| Fin | Divorce, avec ou sans juge, ou décès | Déclaration, mariage, décès | Séparation libre |
+
+La **solidarité ménagère** oblige chaque époux ou partenaire pour les dettes utiles à la vie du ménage et à l’éducation des enfants : loyer, nourriture, école (article 220 du Code civil pour les époux, article 515-4 pour les partenaires). Elle cesse pour les dépenses manifestement excessives. Pour les époux, elle ne joue pas non plus, en principe, pour un emprunt ou un achat à crédit fait par un seul, sauf petite somme nécessaire à la vie courante.
+
+## Le régime légal du mariage
+
+Sans contrat de mariage, les époux sont en **communauté réduite aux acquêts**. Trois masses se forment.
+
+- **Les biens propres de l’un.**
+- **Les biens propres de l’autre.**
+- **Les biens communs.**
+
+Sont **propres** : les biens possédés avant le mariage, ceux reçus ensuite par **donation ou succession**, les objets très personnels comme les vêtements, les dommages-intérêts pour un préjudice corporel.
+
+Sont **communs** : les **gains et salaires**, les biens achetés pendant le mariage avec ces revenus, les revenus des biens propres une fois perçus. En cas de doute, un bien est **présumé commun** (article 1402).
+
+!exemple [La règle du calendrier] Nora achète son fonds de commerce en 2024 et se marie en 2026, sans contrat. Le fonds est propre. Les bénéfices gagnés après le mariage sont communs. Si elle achète un second salon en 2028 avec ces bénéfices, il est commun, même si son nom est seul sur la facture.
+
+**La gestion.** Chaque époux gère seul ses biens propres. Pour les biens communs, chacun peut agir seul : c’est la **gestion concurrente** (article 1421). L’époux qui exerce une profession séparée fait seul les actes nécessaires à celle-ci. Mais il faut l’accord **des deux** pour les actes graves : donner un bien commun, vendre un immeuble ou un **fonds de commerce** commun, le mettre en garantie (articles 1422 et 1424).
+
+**Le logement de la famille** a une protection spéciale. Aucun époux ne peut le vendre, ni ses meubles, sans le consentement de l’autre, même s’il en est seul propriétaire (article 215, alinéa 3). La règle vaut dans **tous** les régimes.
+
+## Qui paie les dettes ?
+
+En régime légal, les dettes nées pendant la communauté peuvent être poursuivies sur les **biens communs** et sur les biens propres de celui qui les a contractées (article 1413). Trois freins existent.
+
+1. Les **gains et salaires du conjoint** ne peuvent pas être saisis, sauf pour une dette du ménage (article 1414).
+2. Pour un **cautionnement ou un emprunt** signé par un seul époux, sans l’accord exprès de l’autre, le créancier ne peut saisir que les biens propres et les **revenus** du signataire (article 1415). Les biens communs sont hors d’atteinte.
+3. Pour une dette professionnelle de l’entrepreneur individuel, la séparation des **patrimoines** de 2022 s’ajoute.
+
+!attention [Deux murs qui se croisent] La réforme de 2022 sépare le professionnel du personnel. Le régime matrimonial sépare, ou réunit, les biens des époux. Dans un cas pratique, posez deux questions l’une après l’autre : de quel patrimoine s’agit-il ? À quel époux, ou aux deux, appartient ce bien ?
+
+## Les autres régimes
+
+Un **contrat de mariage**, signé chez le notaire, permet de choisir. On peut aussi changer de régime pendant le mariage, par acte notarié, dans l’intérêt de la famille. Le juge n’intervient plus que dans certains cas, notamment si un créancier ou un enfant majeur s’oppose.
+
+| Régime | Idée | Pour l’entrepreneur |
+| Séparation de biens | Tout est séparé. Un bien acheté à deux est **indivis** | Protection du conjoint, mais pas de partage de la réussite |
+| Participation aux acquêts | Séparé pendant la vie, partagé en valeur à la fin | Bon équilibre, mais des calculs |
+| Communauté universelle | Tout est commun | Risque maximal pour le conjoint |
+
+## PACS et concubinage
+
+Les **partenaires pacsés** sont en séparation de biens, sauf s’ils choisissent l’**indivision** dans leur convention : les biens achetés ensemble ou séparément après le PACS appartiennent alors à chacun pour moitié. Quand on ne peut pas prouver à qui est un bien, il est réputé indivis par moitié. Ils se doivent une vie commune, une aide matérielle et une assistance.
+
+Les **concubins** n’ont presque aucune règle. Chacun garde ce qu’il achète. S’ils achètent ensemble, ils sont en indivision, selon la part de chacun. À la rupture, le juge utilise des outils généraux : créance, enrichissement injustifié, parfois société créée de fait. La preuve est difficile. On garde donc les factures et l’on écrit qui paie quoi.
+
+%flux Analyser une dette dans un couple : Quelle est la nature de la dette ? > Qui l’a signée ? > Quel est le régime du couple ? > Quel patrimoine de l’entrepreneur est concerné ? > Quels biens restent protégés ?
+
+? Nora reçoit un tableau de sa grand-mère, par testament, pendant son mariage sans contrat. À qui est-il ?
++ À Nora seule
+~ Aux deux époux
+~ À la communauté, sauf preuve contraire de Sami
+> Un bien reçu par succession est propre. Nora doit garder la preuve de son origine.
+
+? Karim, marié sans contrat, se porte caution seul pour un ami. Sa femme n’a rien signé. Que peut saisir la banque ?
++ Ses biens propres et ses revenus
+~ Tous les biens communs
+~ Les salaires de sa femme
+> C’est l’article 1415 du Code civil. Voilà pourquoi les banques demandent l’accord du conjoint.
+
+?! Nora s’est mariée avec Sami en 2026, sans contrat. En 2028, elle doit 40 000 € à un fournisseur du salon. Le couple possède : le fonds de commerce, acheté par Nora en 2024 ; une voiture familiale achetée en 2027 avec les économies du couple ; l’appartement où ils vivent, acheté en 2027 ; un compte où arrive seulement le salaire de Sami. Que peut saisir le fournisseur ?
+> **Dette.** Professionnelle, née après le 15 mai 2022, signée par Nora.
+> **Le fonds.** Propre à Nora et utile à l’activité : patrimoine professionnel, saisissable.
+> **La voiture.** Bien commun, mais sans usage professionnel. Elle est dans la partie personnelle : protégée par la séparation des patrimoines.
+> **L’appartement.** Résidence principale : insaisissable de droit par les créanciers professionnels.
+> **Le salaire de Sami.** Gains du conjoint : protégés par l’article 1414, et étrangers au patrimoine professionnel.
+> **Conclusion.** Le fournisseur se paie sur les biens professionnels. Une renonciation signée par Nora aurait changé une partie de la réponse.
+
+?! Un couple de concubins ouvre une crêperie. Lui est inscrit comme entrepreneur individuel. Elle y travaille à plein temps depuis six ans, sans statut. Ils se séparent. Que pouvait-elle être ? Que risque-t-il ? Que peut-elle demander ?
+> **Statut possible.** Conjointe collaboratrice, possible pour les concubins depuis 2022, pour cinq ans au plus, ou salariée. Elle aurait dû choisir.
+> **Risque.** Un travail régulier non déclaré peut être du travail dissimulé : rappel de cotisations, sanctions.
+> **Demandes.** Faire reconnaître un contrat de travail, si elle prouve un lien de subordination. À défaut, demander une indemnité pour enrichissement injustifié ou la reconnaissance d’une société créée de fait, avec apports, partage des résultats et volonté de s’associer.
+> **Leçon.** Un formulaire de dix minutes aurait évité trois procès.
+
+= Conjoint collaborateur : Conjoint qui travaille régulièrement dans l’entreprise, sans salaire, avec une protection sociale.
+= Régime matrimonial : Règles qui organisent les biens et les dettes des époux.
+= Bien propre : Bien qui appartient à un seul époux en régime de communauté.
+= Bien commun : Bien qui appartient aux deux époux en communauté.
+= Acquêts : Biens acquis pendant le mariage grâce au travail et aux économies.
+= PACS : Contrat entre deux personnes majeures pour organiser leur vie commune.
+= Indivision : Propriété d’un même bien par plusieurs personnes, sans parts séparées.
+
+!retenir Un travail régulier mérite un statut. Et pour savoir qui paie, posez deux questions : quel patrimoine, puis quel régime.
+
+# Les formalités de création | 2
+
+« J’ouvre lundi ! » annonce Karim, qui veut lancer une épicerie. Mme Lorentz prend un crayon. « Et vous êtes né quand ? » « Pardon ? » « Votre entreprise. Pour l’administration, elle n’existe pas encore. »
+
+## Avant de remplir un formulaire
+
+Six questions évitent bien des regrets.
+
+1. **Le métier est-il libre ?** Diplôme, autorisation, carte professionnelle.
+2. **Le nom est-il libre ?** Recherche dans la base des marques de l’INPI et parmi les noms d’entreprises.
+3. **L’adresse est-elle permise ?** Bail, règlement de copropriété, règles de la commune. On peut souvent domicilier l’entreprise chez soi, ou dans une société de domiciliation.
+4. **Quel statut ?** Entreprise individuelle ou société.
+5. **Quel régime ?** Micro-entreprise ou régime réel. L’UE 4 explique les différences.
+6. **Quelle assurance ?** Obligatoire pour certains métiers, comme la garantie décennale du bâtiment.
+
+Un **stage** d’installation était autrefois obligatoire pour les artisans. Il ne l’est plus, mais une formation courte reste une bonne idée.
+
+## Un seul guichet
+
+Depuis le **1er janvier 2023**, toutes les formalités passent par le **guichet unique** tenu par l’**INPI**, en ligne : création, modification, cessation. Il a remplacé six réseaux de centres de formalités.
+
+%flux De l’idée au numéro SIREN : Dossier en ligne sur le guichet unique > Pièces jointes et signature électronique > Transmission aux organismes > Contrôle du greffe pour un commerçant > Inscription au RNE et au RCS > Numéro SIREN et extrait
+
+Le guichet envoie les informations à chacun : greffe du tribunal, Insee, impôts, Urssaf, chambre des métiers ou chambre d’agriculture. Le créateur ne raconte son histoire qu’une fois.
+
+L’immatriculation du commerçant se demande dans le **mois qui précède** le début de l’activité, ou au plus tard dans les **quinze jours** qui le suivent.
+
+## Deux registres, à ne pas confondre
+
+| | RNE | RCS |
+| Nom complet | Registre national des entreprises | Registre du commerce et des sociétés |
+| Qui le tient ? | L’INPI | Les greffiers des tribunaux de commerce |
+| Qui y figure ? | Toutes les entreprises : commerciales, artisanales, libérales, agricoles | Les commerçants et les sociétés |
+| Effet | Il rassemble l’information | Il fait présumer la qualité de commerçant et donne la personnalité morale aux sociétés |
+| Document obtenu | Extrait du RNE | Extrait Kbis pour une société, extrait K pour une personne physique |
+
+L’inscription au RCS a une force particulière. Le commerçant ne peut pas opposer aux tiers un fait qu’il devait publier et n’a pas publié. S’il ferme sans demander sa **radiation**, il peut rester tenu des dettes de son successeur envers ceux qui ne savaient pas.
+
+## Les pièces d’un entrepreneur individuel commerçant
+
+La liste dépend du dossier. Le greffe demande en général :
+
+- une copie de la **pièce d’identité**, ou du titre de séjour ;
+- une **déclaration sur l’honneur de non-condamnation**, avec les noms des parents ;
+- un **justificatif de l’adresse** de l’entreprise : bail, facture d’électricité ;
+- le **diplôme** ou l’**autorisation** si le métier est réglementé ;
+- une **attestation d’information du conjoint** si le créateur est marié sous un régime de communauté ;
+- la déclaration du **statut du conjoint** qui travaille dans l’entreprise ;
+- un **pouvoir** si une autre personne accomplit la démarche.
+
+L’inscription a un coût : quelques dizaines d’euros pour un commerçant personne physique, davantage pour une société, à cause de l’annonce légale et des frais liés aux statuts. Elle est gratuite pour les commerçants sous le régime micro. Certaines arnaques envoient ensuite de fausses factures d’« inscription obligatoire » : on ne paie que l’organisme connu.
+
+## Les numéros
+
+| Numéro | Longueur | À quoi sert-il ? |
+| SIREN | 9 chiffres | Il identifie l’entreprise, toujours le même |
+| SIRET | 14 chiffres, SIREN + 5 | Il identifie chaque établissement |
+| Code APE | 4 chiffres et 1 lettre | Il décrit l’activité principale, pour les statistiques |
+| Numéro de TVA | FR + 2 chiffres + SIREN | Il sert aux échanges soumis à la TVA |
+
+!exemple [Lire un numéro] SIRET fictif 123 456 789 00015. Les neuf premiers chiffres désignent l’entreprise. Les cinq derniers désignent la première adresse. Si Nora ouvre un second salon, le début reste le même, la fin change.
+
+## Après l’inscription
+
+- Ouvrir un **compte bancaire** et préparer la comptabilité.
+- Mettre sur ses factures et ses documents son nom, suivi ou précédé de **« Entrepreneur individuel »** ou **« EI »**, l’adresse et le SIREN. Le tiers doit savoir à qui il parle.
+- Déclarer les salariés avant leur premier jour.
+- Afficher les prix, respecter les règles d’accessibilité et de sécurité du local.
+- Désigner un **médiateur de la consommation** si l’on vend à des particuliers.
+- Signaler toute **modification** : adresse, activité, fermeture, en principe dans le mois.
+
+## La fin
+
+L’entrepreneur qui s’arrête déclare la **cessation** sur le guichet unique, dans les trente jours. Il est radié. Les deux patrimoines se réunissent. Il peut aussi **transmettre** son entreprise : vendre le fonds, apporter l’ensemble à une société, le donner. Depuis 2022, il peut transférer d’un seul coup tout son patrimoine professionnel, dettes comprises.
+
+? Une infirmière libérale crée son activité. Où est-elle inscrite ?
++ Au registre national des entreprises
+~ Au registre du commerce et des sociétés
+~ Nulle part
+> Le RNE accueille toutes les entreprises. Le RCS concerne les commerçants et les sociétés. Elle s’inscrit aussi à son ordre.
+
+? Karim a ouvert le 3 mars. Jusqu’à quand peut-il demander son immatriculation sans être en retard ?
++ Le 18 mars
+~ Le 3 avril
+~ Le 31 décembre
+> Dans les quinze jours qui suivent le début de l’activité. Il pouvait aussi la demander dès le mois précédent.
+
+?! Karim veut ouvrir une épicerie avec un coin sandwichs. Il est marié sans contrat. Sa femme tiendra la caisse trois jours par semaine et travaille ailleurs à 80 %. Il veut commencer le 1er avril. Préparez la liste de Mme Lorentz : contrôles, statut, registre, pièces, calendrier.
+> **Contrôles.** Liberté du métier. Règles d’hygiène pour les sandwichs, avec une personne formée. Nom disponible, bail qui permet l’activité.
+> **Statut.** Karim fait des achats pour revendre, de façon habituelle : commerçant. Entreprise individuelle, avec deux patrimoines.
+> **Sa femme.** Avec un emploi salarié d’au moins un mi-temps ailleurs, elle est présumée ne pas travailler régulièrement comme collaboratrice. Le statut de salariée à temps partiel est plus sûr, dans le respect des durées maximales de travail.
+> **Registres.** RNE et RCS, par le guichet unique.
+> **Pièces.** Identité, non-condamnation, adresse, information de son épouse sur les conséquences des dettes, déclaration de l’embauche avant le premier jour.
+> **Calendrier.** Demande possible à partir du 1er mars, et au plus tard le 16 avril. Conseil : début mars.
+
+= Guichet unique : Site de l’INPI où l’on fait toutes les formalités d’entreprise.
+= RNE : Registre national qui rassemble toutes les entreprises.
+= RCS : Registre des commerçants et des sociétés, tenu par les greffiers.
+= SIREN : Numéro à neuf chiffres qui identifie l’entreprise.
+= SIRET : Numéro à quatorze chiffres qui identifie un établissement.
+= Extrait Kbis : Document officiel qui prouve l’existence d’une société.
+= Radiation : Suppression d’une entreprise d’un registre.
+
+!retenir Un guichet, deux registres, un numéro qui ne change jamais. Et une date : un mois avant, quinze jours après.
+
+# Les biens et la propriété | 3
+
+Nora montre fièrement sa facture : « Ce four est à moi. » Mme Lorentz demande : « Depuis quand ? » Depuis la signature, la livraison ou le paiement ? La réponse décide de qui perd 9 000 € si le camion brûle en route.
+
+## Ranger les biens
+
+Un **bien** est une chose utile et appropriable, ou un droit qui a une valeur. L’article 516 du Code civil fait la grande coupure : tous les biens sont **meubles** ou **immeubles**.
+
+| | Immeubles | Meubles |
+| Par nature | Le sol et ce qui y est fixé : maison, arbre | Ce qui se déplace : table, vélo, animal soumis au régime des biens |
+| Par affectation | Meuble au service d’un immeuble du même propriétaire : tracteur de la ferme, glace scellée au mur | Récolte ou coupe de bois vendue d’avance, avant d’être détachée |
+| Par l’objet ou par la loi | Droit sur un immeuble : usufruit, servitude, hypothèque | Créance, part sociale, action, fonds de commerce, marque |
+
+Le tracteur est donc un **immeuble par destination** s’il appartient au propriétaire de la ferme et sert à l’exploiter. Vendre la ferme, c’est vendre le tracteur, sauf clause contraire. Le même tracteur, chez un loueur de matériel, est un simple meuble.
+
+**Pourquoi cette distinction compte-t-elle ?**
+
+| Question | Immeuble | Meuble |
+| Forme de la vente | Acte notarié et publicité foncière | Simple accord, en principe |
+| Preuve de la propriété | Titre publié | Possession |
+| Tribunal | Celui du lieu de l’immeuble | Celui du défendeur en principe |
+| Garantie | Hypothèque | Gage, nantissement |
+| Protection des incapables | Autorisation plus souvent exigée | Selon la valeur |
+
+D’autres classements servent dans des cas précis.
+
+- **Corporels** ou **incorporels** : on touche les premiers, pas les seconds.
+- **Fongibles** ou **non fongibles** : cent kilos de sucre remplacent cent autres kilos. Un tableau unique ne se remplace pas.
+- **Consomptibles** ou non : la farine disparaît au premier usage, le four non.
+- **Fruits** ou **produits** : les pommes reviennent chaque année sans abîmer l’arbre, ce sont des fruits. Les pierres d’une carrière l’épuisent, ce sont des produits.
+
+## Droit réel, droit personnel
+
+Un **droit réel** porte directement sur une chose. Un **droit personnel**, ou droit de créance, permet d’exiger quelque chose d’une personne.
+
+Le propriétaire d’un vélo a un droit réel. Celui qui a loué le vélo a un droit personnel contre le loueur. La différence apparaît quand le vélo change de mains. Le droit réel suit la chose : c’est le **droit de suite**. Il passe avant les simples créanciers : c’est le **droit de préférence**. Le droit personnel, lui, ne s’exerce que contre le débiteur.
+
+Les droits réels **principaux** sont la propriété et ses morceaux : usufruit, servitude. Les droits réels **accessoires** garantissent une dette : hypothèque, gage.
+
+## La propriété : trois pouvoirs
+
+L’article 544 du Code civil définit la propriété comme « le droit de jouir et disposer des choses de la manière la plus absolue, pourvu qu’on n’en fasse pas un usage prohibé par les lois ou par les règlements ».
+
+%matrice Les attributs du propriétaire : Usus = se servir du bien, habiter > Fructus = recueillir les fruits, louer > Abusus = vendre, donner, détruire > Et ne rien faire = c’est aussi son choix
+
+Le propriétaire d’un sol possède en principe le **dessus** et le **dessous** (article 552). Tout ce qui s’unit au bien lui revient : c’est l’**accession**. Celui qui plante un arbre sur le terrain d’un autre ne garde pas l’arbre.
+
+## Trois caractères
+
+- **Absolu.** C’est le droit le plus complet. Absolu ne veut pas dire sans limites : le chapitre suivant en est rempli.
+- **Exclusif.** Le propriétaire peut écarter les autres, même s’ils ne gênent pas. Un empiètement de dix centimètres par le mur du voisin suffit pour agir.
+- **Perpétuel.** Le droit dure autant que la chose. Il ne se perd pas parce qu’on ne s’en sert pas. Il passe aux héritiers.
+
+La propriété a aussi une valeur constitutionnelle. L’article 17 de la Déclaration de 1789 la dit inviolable et sacrée. Personne n’en est privé, sauf nécessité publique constatée par la loi, et avec une **juste et préalable indemnité**.
+
+## Devenir propriétaire par un contrat ou une succession
+
+Le plus souvent, la propriété vient d’un autre : vente, échange, donation, succession. L’acquisition est **à titre onéreux** si l’on donne quelque chose en retour, **à titre gratuit** sinon.
+
+**À quelle date ?** L’article 1196 du Code civil répond : la propriété passe **dès l’échange des consentements**, avant la livraison et avant le paiement. Le four de Nora est à elle dès l’accord.
+
+Et le danger voyage avec la propriété : les **risques** pèsent sur le propriétaire. Si le four brûle sans faute de personne après l’accord, Nora doit payer un four en cendres. Heureusement, des exceptions atténuent cette règle.
+
+| Situation | Moment du transfert de propriété |
+| Règle générale | Accord sur la chose et le prix |
+| Chose de genre, comme 100 kg de farine | Quand la marchandise est individualisée : pesée, comptée, marquée |
+| Chose future | Quand elle est terminée |
+| Clause de **réserve de propriété** | Au paiement complet du prix |
+| Autre clause, par exemple « propriété à la livraison » | À la date choisie |
+| Vendeur en retard après une mise en demeure de livrer | Les risques reviennent sur lui |
+| Vente à un consommateur | Les risques passent quand il reçoit physiquement le bien |
+
+**Deux acheteurs pour un même bien ?** Pour un meuble corporel, celui qui en a pris possession le premier, de bonne foi, l’emporte. Pour un immeuble, c’est celui qui a **publié** le premier son acte notarié, de bonne foi (article 1198).
+
+## Devenir propriétaire par la possession
+
+La **possession** est le fait de se comporter en propriétaire. Elle réunit un élément matériel, les gestes, et un élément d’intention, l’esprit. Le locataire habite la maison, mais il sait qu’elle n’est pas à lui : il est **détenteur**, pas possesseur.
+
+Pour un **immeuble**, la possession prolongée peut créer la propriété : c’est l’**usucapion**, ou prescription acquisitive. Il faut une possession continue, paisible, publique et non équivoque.
+
+- **Trente ans** en principe.
+- **Dix ans** si le possesseur est de bonne foi et possède un **juste titre**, un acte qui l’aurait rendu propriétaire si le vendeur l’avait été vraiment (article 2272).
+
+Pour un **meuble**, l’article 2276 est célèbre : « En fait de meubles, la possession vaut titre. » Celui qui reçoit de bonne foi un meuble corporel en devient propriétaire tout de suite, même si le vendeur n’en était pas le maître. Le commerce en a besoin : personne ne demande l’arbre généalogique d’une chaise.
+
+Mais en cas de **perte ou de vol**, le vrai propriétaire peut réclamer sa chose pendant **trois ans**. Si l’acheteur l’avait achetée dans un marché, une vente publique ou chez un marchand de choses semblables, il faut lui rembourser le prix payé.
+
+!exemple [Le vélo de M. Faber] On vole le vélo de M. Faber le 3 mai 2025. Une étudiante l’achète de bonne foi chez un marchand d’occasion en juin. M. Faber le reconnaît en octobre. Il peut le réclamer jusqu’au 3 mai 2028, mais il doit rembourser à l’étudiante le prix payé au marchand. Contre le voleur, bien sûr, il ne rembourse rien.
+
+## Défendre sa propriété
+
+L’action du propriétaire pour récupérer son bien s’appelle la **revendication**. Pour un immeuble, il prouve par tous moyens : titres, cadastre, impôts payés, bornes. Le cadastre seul n’est qu’un indice. Le **bornage** fixe la limite entre deux terrains : chaque voisin peut l’exiger, à frais partagés en principe.
+
+? Une chaudière est vissée dans une maison par son propriétaire. Qu’est-elle ?
++ Un immeuble par destination
+~ Un meuble par nature, pour toujours
+~ Un bien incorporel
+> Le même propriétaire l’a affectée au service de l’immeuble.
+
+? Nora commande 50 kg de thé en vrac dans le stock d’un grossiste. Le stock brûle avant que ses 50 kg soient mis de côté. Qui supporte la perte ?
++ Le grossiste
+~ Nora
+~ Chacun pour moitié
+> Pour une chose de genre, la propriété et les risques ne passent qu’à l’individualisation.
+
+?! M. Haas confie une montre à un réparateur. Celui-ci la vend 800 € à Mme Klein, qui la croit à lui. M. Haas la voit au poignet de Mme Klein. Peut-il la reprendre ? Et si la montre avait été volée dans la vitrine par un inconnu, puis achetée à cet inconnu dans la rue ?
+> **Premier cas.** Mme Klein possède un meuble corporel, de bonne foi. M. Haas s’était séparé volontairement de la montre : ce n’est ni une perte ni un vol, mais un abus de confiance. L’article 2276 protège Mme Klein. M. Haas agit contre le réparateur.
+> **Second cas.** Il y a vol. M. Haas peut réclamer la montre pendant trois ans. Mme Klein l’a achetée dans la rue, pas chez un marchand : pas de remboursement. Elle se retourne contre le vendeur, si elle le retrouve. Acheter dans la rue à bas prix peut aussi faire douter de sa bonne foi.
+
+= Immeuble par destination : Meuble attaché au service d’un immeuble par le propriétaire des deux.
+= Chose fongible : Chose que l’on peut remplacer par une autre identique.
+= Droit réel : Droit qui porte directement sur une chose.
+= Droit personnel : Droit d’exiger quelque chose d’une personne.
+= Usus : Droit de se servir d’un bien.
+= Fructus : Droit de percevoir les fruits d’un bien.
+= Abusus : Droit de disposer d’un bien.
+= Usucapion : Acquisition de la propriété par une longue possession.
+= Possession : Fait de se comporter en propriétaire d’une chose.
+= Revendication : Action pour récupérer un bien dont on est propriétaire.
+
+!retenir La propriété passe à l’accord, pas à la livraison, et le risque la suit. D’où l’intérêt d’une clause, ou d’une assurance.
+
+# Les limites et les partages de la propriété | 3
+
+Avant la Première Guerre mondiale, dans l’Oise, un propriétaire dresse sur sa clôture de hauts pieux de bois terminés par des pointes de fer. Pourquoi ? Pour crever les ballons dirigeables de son voisin. Il est chez lui. A-t-il tous les droits ? Cette histoire vraie a changé le droit de propriété.
+
+## L’abus de droit
+
+Dans l’affaire **Clément-Bayard**, la Cour de cassation a donné tort, le 3 août 1915, au propriétaire des pieux. Il était chez lui, mais ses constructions n’avaient aucune utilité et ne visaient qu’à **nuire**. L’abus de droit suppose donc un usage du bien sans intérêt sérieux, dans l’intention de nuire. La sanction : détruire l’ouvrage et réparer.
+
+## Le trouble anormal de voisinage
+
+Pas besoin d’intention méchante ici. Une boulangerie qui grille du café toute la nuit ne veut nuire à personne. Pourtant, « nul ne doit causer à autrui un trouble anormal de voisinage », dit la Cour de cassation depuis le 19 novembre 1986. Une loi du 15 avril 2024 a inscrit la règle à l’article **1253** du Code civil.
+
+C’est une responsabilité **sans faute**. On compare le trouble à ce qu’un voisin ordinaire doit supporter à cet endroit : bruit, odeur, fumée, perte de soleil. Le coq d’un village n’est pas celui d’un immeuble parisien.
+
+!attention [Arriver après le bruit] Celui qui s’installe près d’une activité **qui existait déjà**, respecte la loi et continue dans les mêmes conditions ne peut pas s’en plaindre. L’article 1253 le prévoit, avec des précisions pour les activités agricoles.
+
+## Les limites fixées par les textes
+
+- **L’urbanisme.** Permis de construire, hauteur, façades, destination des locaux.
+- **Les distances.** Sauf règle locale, une plantation de plus de deux mètres de haut se place à deux mètres au moins de la limite, une plantation plus basse à cinquante centimètres (article 671).
+- **Les vues.** Une fenêtre qui donne droit chez le voisin doit être à 1,90 m au moins de la limite (article 678).
+- **L’environnement et la santé.** Pollution, amiante, zones protégées.
+- **L’expropriation.** L’administration peut obliger à vendre pour un projet d’utilité publique, contre une indemnité juste et préalable.
+
+## Les servitudes
+
+Une **servitude** est une charge imposée à un terrain, le fonds servant, pour l’utilité d’un autre terrain, le fonds dominant, appartenant à un autre propriétaire. Elle suit les terrains, même vendus.
+
+Elle peut venir de la **loi** : un terrain **enclavé**, sans accès suffisant à la route, a droit à un passage contre indemnité (article 682). De la **nature** : l’eau de pluie coule vers le bas. Ou d’un **contrat** : « Le propriétaire du 12 laisse passer celui du 14. »
+
+## L’usufruit : partager les pouvoirs
+
+La propriété peut être coupée en deux. L’**usufruitier** a l’usage et les fruits. Le **nu-propriétaire** garde le droit de disposer, et attend.
+
+| | Usufruitier | Nu-propriétaire |
+| Pouvoirs | Habiter, louer, percevoir les loyers | Vendre sa nue-propriété |
+| Devoirs | Conserver le bien, faire l’entretien, payer les charges courantes | Faire les grosses réparations : gros murs, voûtes, toiture entière |
+| Limite | Il ne peut pas vendre le bien entier, ni le détruire | Il ne peut pas gêner l’usufruitier |
+
+L’usufruitier peut louer un logement seul. Pour un bail **commercial**, artisanal ou rural, il a besoin de l’accord du nu-propriétaire, ou à défaut du juge (article 595).
+
+L’usufruit s’éteint par la **mort** de l’usufruitier, l’arrivée du terme, ou la réunion des deux qualités sur la même tête. Une personne morale ne peut l’avoir que trente ans au plus. À la fin, la pleine propriété se reconstitue toute seule. Cela arrive souvent en famille : à la mort du père, la mère garde l’usufruit de la maison, les enfants reçoivent la nue-propriété.
+
+## L’indivision : partager le même gâteau sans le couper
+
+Dans l’**indivision**, plusieurs personnes ont ensemble des droits de même nature sur le même bien. Chacune a une **quote-part**, un tiers par exemple, mais aucune ne peut dire « ce mur est à moi ». L’indivision naît d’une succession, d’un achat à plusieurs, d’un divorce.
+
+| Décision | Qui peut la prendre ? |
+| Acte conservatoire : réparer une fuite | Un indivisaire seul |
+| Administration : signer un bail d’habitation, vendre des meubles pour payer une dette commune | Ceux qui ont au moins **deux tiers** des droits |
+| Disposition : vendre la maison, la donner, signer un bail commercial | **Tous**, en principe |
+| Vente bloquée par un désaccord | Avec deux tiers des droits, on peut demander au notaire puis au tribunal de l’autoriser (article 815-5-1) |
+| Mesure urgente dans l’intérêt commun | Le président du tribunal peut l’autoriser (article 815-6) |
+
+La loi du 7 avril 2026 a élargi le rôle du juge : un indivisaire peut être autorisé à **vendre seul** un bien indivis si l’urgence et l’intérêt commun le justifient. Elle a aussi simplifié le partage judiciaire.
+
+**Le principe de sortie** est fort : « Nul ne peut être contraint à demeurer dans l’indivision » (article 815). Chacun peut demander le **partage** à tout moment. Le juge peut le retarder de deux ans au plus dans certains cas. Les indivisaires peuvent signer une **convention d’indivision**, pour cinq ans au plus si elle a une durée fixe, renouvelable.
+
+Celui qui habite seul la maison commune doit en général une **indemnité d’occupation** aux autres. Celui qui veut vendre sa quote-part à un étranger doit prévenir les autres : ils ont un **droit de préemption**, le droit d’acheter en priorité.
+
+## La copropriété
+
+Un immeuble divisé en appartements suit la loi du 10 juillet 1965. Chaque **lot** réunit une partie **privative**, l’appartement, et une quote-part des parties **communes** : toit, escalier, cour. Le **syndicat des copropriétaires** prend les décisions en assemblée générale, et le **syndic** les exécute. Le règlement de copropriété peut interdire certaines activités. Nora l’a lu avant de signer pour son local : il interdisait les restaurants, mais acceptait les salons de thé sans cuisson.
+
+? Un propriétaire construit une cheminée inutile, fausse, juste pour cacher le soleil au voisin. Quel fondement choisir en premier ?
++ L’abus de droit
+~ L’indivision
+~ L’usucapion
+> Absence d’utilité et intention de nuire : c’est l’arrêt Clément-Bayard. Le trouble anormal est possible aussi si la gêne dépasse le normal.
+
+? Trois frères possèdent un immeuble par tiers. Deux veulent signer un bail d’habitation, le troisième refuse. Que se passe-t-il ?
++ Le bail est possible, car deux tiers des droits suffisent
+~ Il faut l’unanimité
+~ Un seul aurait suffi
+> L’article 815-3 vise les baux autres que commerciaux, industriels, artisanaux ou ruraux. Le troisième doit être informé.
+
+?! Mme Roth a l’usufruit d’un petit immeuble, son fils la nue-propriété. Le toit entier doit être refait : 40 000 €. Une fenêtre est cassée : 300 €. Un commerçant propose de louer le rez-de-chaussée pour y ouvrir une boutique. Qui paie, qui signe, et qui encaisse le loyer ?
+> **Toit.** Le rétablissement d’une toiture entière est une grosse réparation : à la charge du nu-propriétaire, donc du fils. En pratique, l’usufruitière ne peut pas toujours l’y forcer pendant l’usufruit. Une convention entre eux est utile.
+> **Fenêtre.** Entretien : à la charge de l’usufruitière.
+> **Bail commercial.** Il faut l’accord des deux. Sans l’accord du fils, Mme Roth peut demander l’autorisation du juge.
+> **Loyer.** C’est un fruit : il revient à l’usufruitière.
+
+?! Un groupe de musique répète chaque soir jusqu’à minuit dans un garage. Les voisins sont arrivés deux ans après lui. Le groupe jouait alors une fois par semaine, à vingt heures. Les voisins peuvent-ils agir ?
+> **Règle.** Article 1253 : responsabilité de plein droit pour un trouble qui dépasse les inconvénients normaux du voisinage.
+> **Anormalité.** Bruit fort, chaque soir, tard : les preuves seront un constat, des mesures, des témoins.
+> **Exception d’antériorité.** L’activité existait avant leur arrivée. Mais elle doit respecter les règles et se poursuivre dans les **mêmes conditions**, ou sans aggravation. Ici, tout a changé : fréquence et horaire.
+> **Conclusion.** L’exception échoue. Les voisins peuvent demander la fin du trouble, une isolation, des dommages-intérêts.
+
+= Abus de droit : Usage d’un droit sans utilité, dans le but de nuire.
+= Trouble anormal de voisinage : Gêne qui dépasse ce que des voisins doivent supporter.
+= Servitude : Charge imposée à un terrain pour l’utilité d’un autre.
+= Usufruit : Droit d’utiliser un bien et d’en percevoir les fruits, sans le vendre.
+= Nue-propriété : Droit de disposer d’un bien dont un autre a l’usufruit.
+= Quote-part : Part de droits de chaque indivisaire.
+= Partage : Opération qui met fin à l’indivision.
+= Droit de préemption : Droit d’acheter en priorité.
+
+!retenir L’abus demande une intention, le trouble anormal n’en demande aucune. Dans l’indivision, comptez : un pour sauver, deux tiers pour gérer, tous pour vendre.
+
+# Brevets, marques et dessins | 3
+
+Nora a inventé une théière qui verse sans goutte. Elle a aussi trouvé un nom, dessiné un logo et écrit une recette. « Je veux déposer tout ça. » Quatre créations, quatre protections, et l’une d’elles n’en aura aucune.
+
+## Pourquoi un monopole ?
+
+Copier coûte peu, inventer coûte cher. Le droit donne donc au créateur un **monopole d’exploitation** : lui seul peut utiliser sa création, ou autoriser un autre. En échange, la société reçoit de la nouveauté, et souvent une information publique.
+
+La propriété intellectuelle a deux branches : la **propriété industrielle**, avec brevets, marques et dessins, qui passe en général par un dépôt à l’**INPI**, et la **propriété littéraire et artistique**, qui naît sans dépôt.
+
+## Le brevet
+
+Le **brevet** protège une **invention** : une solution technique à un problème technique. L’article L. 611-10 du Code de la propriété intellectuelle demande trois qualités.
+
+1. **La nouveauté.** Elle n’a été rendue publique nulle part, par personne, avant le dépôt. Même pas par l’inventeur.
+2. **L’activité inventive.** Elle n’est pas évidente pour une personne du métier.
+3. **L’application industrielle.** On peut la fabriquer ou l’utiliser.
+
+!attention [L’erreur qui tue un brevet] Nora montre sa théière à un salon professionnel en mars et dépose en avril. Trop tard : elle a détruit elle-même la nouveauté. Avant tout dépôt, on fait signer un **accord de confidentialité**.
+
+Ne sont pas des inventions : une découverte, une théorie, une formule mathématique, une méthode commerciale, un programme d’ordinateur en tant que tel. Une recette de tarte n’est en général pas brevetable : l’activité inventive manque le plus souvent.
+
+%flux La vie d’un brevet : Dépôt à l’INPI > Recherche des inventions antérieures > Publication après 18 mois > Examen et délivrance > Redevance chaque année > Fin après 20 ans au plus
+
+**Durée.** Vingt ans à partir du dépôt, **sans renouvellement**, si l’on paie les redevances annuelles. Ensuite, chacun peut utiliser l’invention. Un **certificat d’utilité** donne une protection plus légère, de dix ans.
+
+**Coût en 2026.** Le dépôt coûte 26 €, la recherche 520 €, la délivrance 90 €. Les petites entreprises peuvent avoir une réduction de moitié. Les honoraires d’un conseil coûtent bien davantage.
+
+**Territoire.** Un brevet français protège en France. Le brevet européen permet de viser plusieurs pays. Depuis le 1er juin 2023, un **brevet unitaire** peut couvrir d’un coup les États de l’Union qui participent au système.
+
+**Exploiter.** Le titulaire fabrique lui-même, **cède** son brevet, ou accorde une **licence** contre des redevances. Le contrat est écrit et inscrit au registre pour être opposable aux tiers. Si l’invention n’est pas exploitée pendant trois ans sans excuse, un concurrent peut demander une licence obligatoire.
+
+## L’invention du salarié
+
+| Situation | À qui est l’invention ? | Que reçoit le salarié ? |
+| Invention **de mission** : il est payé pour inventer | À l’employeur | Une rémunération supplémentaire |
+| Hors mission, mais liée à l’entreprise | Au salarié, mais l’employeur peut se la faire attribuer | Un **juste prix** |
+| Hors mission, sans aucun lien | Au salarié | Elle est à lui |
+
+Le salarié doit **déclarer** son invention à l’employeur. En cas de désaccord sur le prix, une commission nationale aide à trouver un accord.
+
+## La marque
+
+La **marque** est un signe qui permet de distinguer les produits ou les services d’une entreprise de ceux des autres : un mot, un logo, une forme, un son. Le signe doit être :
+
+- **distinctif** : « Thé » pour vendre du thé ne distingue rien. « Tic-Tac Thé » a plus de chances ;
+- **licite** : pas trompeur, pas contraire à l’ordre public, pas d’emblème officiel ;
+- **disponible** : personne ne l’utilise déjà pour des produits semblables, et il ne copie ni un nom de société connu, ni une œuvre protégée.
+
+Le dépôt désigne des **classes** de produits et de services. On ne possède pas le mot pour tout. Une marque de chaussures et une marque de crème glacée peuvent porter le même nom, sauf si l’une est très connue : la marque **renommée** est protégée au-delà de ses produits.
+
+**Durée.** Dix ans, **renouvelables sans limite**. Une marque peut vivre deux siècles.
+
+**Coût en 2026.** 190 € pour une classe, 40 € par classe en plus, 290 € pour renouveler.
+
+**Opposition.** Après la publication de la demande, celui qui possède un droit plus ancien a en principe **deux mois** pour s’opposer.
+
+**Perdre sa marque.** Trois dangers.
+
+- L’oubli du renouvellement.
+- La **déchéance** pour non-usage : cinq ans sans exploitation sérieuse.
+- La **dégénérescence** : le nom devient le mot commun pour désigner la chose, sans que le titulaire réagisse.
+
+La marque de l’Union européenne, déposée à l’EUIPO, à Alicante, protège dans toute l’Union avec une seule demande.
+
+!exemple [Marque, enseigne, nom de société] L’**enseigne** signale un lieu. Le **nom commercial** désigne un fonds. La **dénomination sociale** désigne une société. Le **nom de domaine** désigne une adresse internet. Aucun ne vaut dépôt de marque, mais chacun peut empêcher un autre de déposer le même signe, s’il existe un risque de confusion. On vérifie les quatre avant de choisir.
+
+## Les dessins et modèles
+
+L’**apparence** d’un produit, ses lignes, ses couleurs, sa forme, se protège si elle est **nouvelle** et possède un **caractère propre** : l’observateur averti a une impression différente. La protection dure cinq ans, renouvelable jusqu’à **vingt-cinq ans**. La forme dictée uniquement par la fonction est exclue : elle relève du brevet.
+
+La théière de Nora peut donc cumuler : brevet pour le bec sans goutte, dessin pour la silhouette, marque pour le nom.
+
+## Le secret des affaires
+
+Et la recette ? Elle peut rester un **secret**. Depuis 2018, la loi protège une information qui n’est pas facilement connue des gens du métier, qui a une valeur parce qu’elle est secrète, et que son détenteur protège par des **mesures raisonnables** : mot de passe, clause de confidentialité, accès limité (article L. 151-1 du Code de commerce). Le secret ne coûte rien et ne finit jamais… sauf si quelqu’un le découvre honnêtement.
+
+| Création | Protection | Formalité | Durée |
+| Bec verseur | Brevet | Dépôt INPI | 20 ans |
+| Nom et logo | Marque | Dépôt INPI | 10 ans, renouvelables |
+| Forme de la théière | Dessin ou modèle | Dépôt INPI | 5 ans, jusqu’à 25 |
+| Texte du menu, photo | Droit d’auteur | Aucune | Vie de l’auteur + 70 ans |
+| Recette | Secret des affaires | Mesures de protection | Tant que le secret tient |
+
+? Un chercheur découvre une plante inconnue dans une forêt. Peut-il la breveter ?
++ Non, une découverte n’est pas une invention
+~ Oui, elle est nouvelle
+~ Oui, s’il la dessine
+> Il faut une solution technique. Un procédé pour en tirer un médicament pourrait, lui, être breveté.
+
+? Une marque déposée en 2020 n’a jamais été utilisée. En 2027, un concurrent veut le nom. Que peut-il demander ?
++ La déchéance pour défaut d’usage
+~ Rien avant 2030
+~ La nullité du brevet
+> Cinq ans sans usage sérieux suffisent.
+
+?! Un ingénieur de Vélocité, chargé de la comptabilité des stocks, invente chez lui le dimanche un antivol, avec des outils et des informations de l’entreprise. Vélocité dépose un brevet à son propre nom sans rien lui dire. Que peut-il réclamer ?
+> **Qualification.** Il n’a pas de mission inventive. L’invention est hors mission. Mais elle est faite grâce aux moyens de l’entreprise et concerne son domaine : elle est **attribuable**.
+> **Droit de l’employeur.** Il peut demander qu’on lui attribue la propriété, à condition de payer un **juste prix**.
+> **Faute de l’employeur.** Il a déposé sans prévenir. L’ingénieur peut réclamer son prix, être cité comme inventeur, et agir pour faire reconnaître son droit.
+> **Faute du salarié ?** Il devait déclarer son invention sans attendre. Il a intérêt à le faire vite.
+
+= Monopole d’exploitation : Droit d’être le seul à utiliser une création ou à en autoriser l’usage.
+= Brevet : Titre qui protège une invention technique pendant vingt ans au plus.
+= Activité inventive : Qualité de ce qui n’est pas évident pour un spécialiste.
+= Marque : Signe qui distingue les produits ou services d’une entreprise.
+= Licence : Autorisation d’exploiter une création, sans en devenir propriétaire.
+= Déchéance : Perte d’un droit, par exemple d’une marque non utilisée.
+= Secret des affaires : Information de valeur, gardée secrète par des mesures raisonnables.
+
+!retenir Le brevet se tait avant le dépôt, la marque vit de son usage. Vingt ans sans renouvellement pour l’un, dix ans renouvelables pour l’autre.
+
+# Le droit d’auteur et les armes du créateur | 3
+
+Inès a rédigé et illustré le nouveau menu du Tic-Tac Thé. Trois semaines plus tard, un café de Nancy a le même, à la virgule près. « Mais je n’ai rien déposé ! » Bonne nouvelle : elle n’avait pas à le faire.
+
+## Une protection qui naît toute seule
+
+L’article L. 111-1 du Code de la propriété intellectuelle protège l’auteur d’une œuvre de l’esprit **du seul fait de sa création**. Pas de dépôt, pas de taxe, pas de cachet.
+
+Il faut deux éléments.
+
+**Une forme.** Les idées sont libres. L’idée d’un salon de thé avec des horloges appartient à tout le monde. Le dessin précis de ces horloges peut être protégé.
+
+**L’originalité.** L’œuvre porte l’**empreinte de la personnalité** de son auteur, à travers des choix libres et créatifs. Originale ne veut pas dire nouvelle : deux peintres peuvent peindre le même pont. Pour un logiciel, la Cour de cassation cherche depuis 1986 un **apport intellectuel** propre, un effort personnalisé au-delà d’une simple logique automatique.
+
+Peu importent le genre, le mérite ou le but. Un roman, une chanson, une photo, un plan, un logiciel, une notice peuvent être protégés. Une liste d’adresses banale, non.
+
+**La preuve.** Sans dépôt obligatoire, comment prouver sa date ? Avec un dépôt chez un officier public, l’e-Soleau de l’INPI, un courriel envoyé à soi-même et à un tiers, des fichiers datés. La preuve n’est pas la protection : elle aide à la défendre.
+
+!attention [Et l’intelligence artificielle ?] L’auteur est une personne humaine. Une image produite par une machine sur une simple consigne n’a pas, en l’état des textes, d’auteur clairement reconnu. Plus les choix créatifs de la personne sont visibles, plus la protection est défendable. Prudence avant de bâtir une marque entière sur une telle image.
+
+## Le droit moral
+
+Le **droit moral** protège le lien entre l’auteur et son œuvre. Il est **perpétuel**, **inaliénable** et **imprescriptible**. On ne peut pas le vendre, même en signant.
+
+| Prérogative | Ce qu’elle permet |
+| Divulgation | Décider si et quand l’œuvre est montrée |
+| Paternité | Voir son nom cité |
+| Respect de l’œuvre | S’opposer à une modification ou à une mutilation |
+| Retrait ou repentir | Reprendre l’œuvre, en indemnisant celui qui l’exploite |
+
+## Les droits patrimoniaux
+
+Ils permettent de gagner sa vie.
+
+- **La reproduction** : fixer l’œuvre sur un support, imprimer, copier un fichier.
+- **La représentation** : la communiquer au public, concert, diffusion, mise en ligne.
+- **Le droit de suite** : un pourcentage pour l’auteur d’une œuvre d’art lors de certaines reventes par des professionnels.
+
+Ils durent toute la **vie de l’auteur**, puis **soixante-dix ans** après sa mort, au profit des héritiers. Ensuite, l’œuvre entre dans le **domaine public**.
+
+## Ce que chacun peut faire sans demander
+
+L’article L. 122-5 donne des **exceptions** : la représentation gratuite dans le cercle de famille, la copie privée depuis une source licite, la courte citation avec le nom de l’auteur et la source, la revue de presse, la parodie, certains usages pour l’enseignement ou les personnes handicapées. Elles ne doivent pas nuire à l’exploitation normale de l’œuvre.
+
+Nora passe de la musique dans son salon. Son salon n’est pas sa famille. Elle doit une autorisation, donnée contre paiement par un organisme de gestion collective comme la Sacem.
+
+## Céder ses droits
+
+Payer une photo, ce n’est pas acheter les droits sur la photo. L’article L. 131-3 est exigeant : le contrat doit mentionner **chaque droit cédé**, et préciser l’étendue, la destination, le lieu et la durée. Tout ce qui n’est pas cédé reste à l’auteur.
+
+!exemple [Une bonne clause] « L’autrice cède à Nora, pour le monde entier et pour cinq ans, le droit de reproduire l’illustration n° 3 sur ses menus, ses emballages et son site internet, et de la communiquer au public sur ces mêmes supports, pour la somme de 600 €. » Pas de tee-shirts dans la liste ? Pas de tee-shirts.
+
+| Œuvre créée à plusieurs | Explication | Titulaire |
+| De collaboration | Plusieurs auteurs ont travaillé ensemble | Tous, d’un commun accord |
+| Collective | Une personne dirige, publie sous son nom, et les apports se fondent dans l’ensemble : un dictionnaire | Celui qui dirige |
+| Composite | Une œuvre nouvelle intègre une œuvre ancienne sans l’aide de son auteur | Le nouvel auteur, avec l’accord de l’ancien |
+
+**Et le salarié ?** Surprise : en principe, il garde ses droits d’auteur, même s’il est payé pour créer. L’employeur doit obtenir une cession. Une grande exception : le **logiciel** écrit par un salarié dans ses fonctions appartient à l’employeur (article L. 113-9).
+
+## La contrefaçon
+
+Copier, imiter, utiliser sans autorisation une création protégée est une **contrefaçon**. C’est à la fois une faute civile et un **délit**.
+
+Pour la marque, on se demande s’il existe un **risque de confusion** dans l’esprit du public, en comparant les signes et les produits. Pour le droit d’auteur, on regarde les **ressemblances**, pas les différences.
+
+**La preuve** est facilitée par la **saisie-contrefaçon** : avec l’autorisation du juge, un commissaire de justice entre chez le suspect, décrit et saisit des exemplaires.
+
+**Au civil** : arrêt de l’usage, destruction, dommages-intérêts qui tiennent compte des pertes, du préjudice moral et des bénéfices du contrefacteur. Délai : cinq ans. **Au pénal** : en général trois ans de prison et 300 000 € d’amende, davantage dans les cas graves. Les **douanes** peuvent retenir la marchandise.
+
+L’acheteur d’un faux sac prend aussi un risque : détenir une contrefaçon sans raison légitime est puni.
+
+## La concurrence déloyale
+
+Que faire sans marque, sans brevet, sans œuvre ? Il reste le droit commun de la responsabilité, l’article **1240** du Code civil. La concurrence est libre. Elle devient fautive par ses **méthodes**.
+
+| Comportement | Exemple |
+| Confusion | Copier l’enseigne et la vitrine de Nora pour attirer ses clients |
+| Dénigrement | Publier que son thé est coupé avec de l’herbe |
+| Désorganisation | Débaucher ses trois employés le même jour, voler son fichier |
+| Parasitisme | Se placer dans le sillage d’un autre pour profiter, sans payer, de ses efforts et de sa réputation |
+
+Il faut prouver une **faute**, un **préjudice** et un **lien** entre les deux. La Cour de cassation admet qu’un acte déloyal cause nécessairement au moins un préjudice moral. Pour le parasitisme, elle demande depuis le 26 juin 2024, dans une affaire de masque de plongée, d’identifier une **valeur économique individualisée** et la volonté de se placer dans le sillage de l’autre. Une simple idée à la mode ne suffit pas.
+
+!scene [Choisir son arme] Mme Lorentz résume pour Inès. « Le menu copié : texte et dessins originaux. Donc contrefaçon de droit d’auteur. Le nom du salon imité : contrefaçon de marque, si Nora l’a déposé. La vitrine copiée : concurrence déloyale. On peut combiner, à condition de montrer des faits **distincts** pour chaque action. »
+
+? Une entreprise commande et paie une photo à une photographe. Le contrat ne dit rien des droits. Peut-elle l’utiliser pour une campagne d’affichage nationale ?
++ Non, sans cession écrite de ce droit
+~ Oui, elle l’a payée
+~ Oui, pendant 70 ans
+> La propriété du support ou du fichier ne donne pas les droits d’exploitation.
+
+? Un romancier vend « tous ses droits, y compris son droit moral ». La seconde partie de la phrase est…
++ Sans effet, car le droit moral est inaliénable
+~ Valable si le prix est élevé
+~ Valable pour 70 ans
+> L’auteur garde toujours le droit d’être cité et de défendre l’intégrité de son œuvre.
+
+?! Un restaurateur de Nancy : A, copie mot pour mot le menu illustré par Inès ; B, ouvre un « Tic-Tac Thé Lorraine » avec le même logo, marque déposée par Nora en 2024 pour les services de restauration ; C, publie de faux avis disant que Nora a des rats. Indiquez pour chaque fait l’action, le titulaire et la preuve.
+> **A. Contrefaçon de droit d’auteur.** Titulaire : Inès, autrice, sauf si elle a cédé ses droits à Nora par écrit. Preuve : fichiers datés, comparaison, saisie-contrefaçon.
+> **B. Contrefaçon de marque.** Titulaire : Nora. Signe presque identique, même service : risque de confusion. Preuve : certificat d’enregistrement, photos de l’enseigne, constat.
+> **C. Dénigrement.** Concurrence déloyale, article 1240. Preuve : constat en ligne par un commissaire de justice, avant la suppression des avis. Le nom de l’auteur peut être recherché avec une décision du juge.
+> **Demandes.** Arrêt sous astreinte, réparation, publication de la décision. Nora et Inès peuvent agir ensemble.
+
+= Œuvre de l’esprit : Création de forme originale.
+= Originalité : Marque de la personnalité de l’auteur dans l’œuvre.
+= Droit moral : Lien personnel et perpétuel entre l’auteur et son œuvre.
+= Domaine public : Ensemble des œuvres dont les droits patrimoniaux sont terminés.
+= Contrefaçon : Utilisation interdite d’une création protégée.
+= Saisie-contrefaçon : Mesure autorisée par le juge pour prouver une copie.
+= Parasitisme : Fait de profiter sans effort du travail et de la réputation d’un autre.
+= Dénigrement : Fait de discréditer un concurrent ou ses produits.
+
+!retenir L’idée est libre, la forme originale est protégée. Payer une œuvre n’en donne pas les droits. Et sans titre, il reste la faute.
+
+# Le contrat, un petit monde privé | 4
+
+Nora signe un bail. Elle achète une tasse. Elle prête un livre à Inès. Trois contrats. Un seul est sur papier, un seul rapporte de l’argent, un seul durera neuf ans. Le même mot couvre des mondes très différents.
+
+## Acte juridique, fait juridique
+
+Une **obligation** est un lien entre deux personnes : le **créancier** peut exiger quelque chose du **débiteur**. D’où vient ce lien ? L’article 1100 du Code civil cite l’acte juridique, le fait juridique et la loi.
+
+| | Acte juridique | Fait juridique |
+| Idée | On **veut** l’effet juridique | L’événement se produit, et la **loi** attache un effet |
+| Exemple | Signer un bail | Casser la vitrine d’un voisin |
+| Preuve | Écrit en principe au-delà de 1 500 € | Tous moyens |
+| Responsabilité | Contractuelle | Extracontractuelle |
+
+Un acte juridique peut être **unilatéral**, comme un testament, ou naître d’un accord : c’est un contrat.
+
+L’article 1101 le définit : « un accord de volontés entre deux ou plusieurs personnes destiné à créer, modifier, transmettre ou éteindre des obligations ». Un dîner entre amis n’est pas un contrat, même si l’on a dit oui : personne ne voulait créer une obligation juridique.
+
+## Les trois piliers
+
+1. **La liberté contractuelle** (article 1102). Chacun est libre de contracter ou non, de choisir son partenaire, le contenu et la forme. Limite : l’ordre public. Et certains contrats sont imposés, comme l’assurance d’une voiture. On ne peut pas non plus refuser un client pour un motif discriminatoire.
+2. **La force obligatoire** (article 1103). « Les contrats légalement formés tiennent lieu de loi à ceux qui les ont faits. »
+3. **La bonne foi** (article 1104). Elle est exigée pour négocier, former et exécuter le contrat. Cette règle est d’ordre public : aucune clause ne peut l’écarter.
+
+## Les grandes familles
+
+Classer un contrat n’est pas un jeu. Chaque étiquette déclenche des règles.
+
+| Question | Réponse A | Réponse B | Pourquoi cela compte |
+| Qui s’engage ? | **Synallagmatique** : chacun doit quelque chose, comme dans la vente | **Unilatéral** : un seul doit, comme dans la donation ou la promesse unilatérale | Dans le premier, on peut refuser de payer si l’autre n’exécute pas |
+| Y a-t-il une contrepartie ? | **Onéreux** : chacun reçoit un avantage | **Gratuit** : l’un donne sans rien attendre | La responsabilité de celui qui rend service est allégée |
+| Connaît-on l’avantage ? | **Commutatif** : les prestations sont regardées comme équivalentes | **Aléatoire** : le résultat dépend du hasard, comme dans l’assurance | On ne se plaint pas d’avoir perdu un pari accepté |
+| A-t-on discuté ? | **De gré à gré** : clauses négociables | **D’adhésion** : clauses non négociables, fixées d’avance par une partie | Les clauses déséquilibrées sont contrôlées |
+| En combien de fois ? | **Exécution instantanée** : une seule prestation | **Exécution successive** : dans le temps, comme un bail | L’arrêt du contrat n’efface pas le passé de la même façon |
+| Est-il prévu par la loi ? | **Nommé** : vente, bail, mandat | **Innommé** : imaginé par les parties | Un nommé a des règles prêtes à l’emploi |
+
+Un **contrat cadre** fixe les règles générales d’une relation longue. Des **contrats d’application** précisent chaque commande.
+
+## Faut-il un écrit ?
+
+Le principe surprend les débutants : le contrat est **consensuel**. L’accord suffit, quelle que soit sa forme. Un « d’accord » au téléphone crée un contrat. L’écrit sert alors à **prouver**.
+
+Deux exceptions.
+
+- **Le contrat solennel** n’est valable qu’avec une forme : un acte notarié pour une donation, une hypothèque, un contrat de mariage ; un écrit avec des mentions pour un cautionnement donné par une personne physique. Sans la forme, pas de contrat.
+- **Le contrat réel** se forme par la **remise d’une chose** : le dépôt, le prêt entre particuliers.
+
+!attention [Deux questions différentes] « L’écrit est-il nécessaire pour que le contrat **existe** ? » et « L’écrit est-il nécessaire pour le **prouver** ? » ne sont pas la même question. Pour vendre un ordinateur 2 000 €, l’accord suffit à créer la vente. Mais en cas de conflit avec un particulier, il faudra un écrit pour la prouver.
+
+## Le contrat et le temps
+
+**À durée déterminée**, le contrat va jusqu’à son terme. On ne peut pas le quitter avant, sauf accord, clause ou faute grave de l’autre. Personne ne peut exiger qu’il soit renouvelé.
+
+**À durée indéterminée**, chacun peut partir à tout moment, en respectant le **préavis** prévu ou, à défaut, un délai raisonnable (article 1211). Pourquoi ? Parce que les engagements **perpétuels** sont interdits (article 1210).
+
+| À la fin | Ce que cela signifie |
+| Prorogation | On repousse le terme avant qu’il n’arrive : c’est le **même** contrat qui continue |
+| Renouvellement | Un **nouveau** contrat naît, de même contenu, à durée indéterminée en principe |
+| Tacite reconduction | Les parties continuent comme avant sans rien dire : effet d’un renouvellement |
+
+!exemple [Le contrat de nettoyage] Un contrat d’un an se termine le 30 juin. En juillet, l’équipe continue de venir et Nora continue de payer. Il y a tacite reconduction : un contrat à durée indéterminée est né. Nora peut l’arrêter, mais avec un préavis raisonnable.
+
+? Mme Klein promet par écrit à Nora de lui vendre une vitrine ancienne pour 800 €, si Nora dit oui avant décembre. Nora ne s’engage à rien. Ce contrat est…
++ Unilatéral
+~ Synallagmatique
+~ Un acte juridique unilatéral
+> Il y a bien un accord de deux volontés, donc un contrat. Mais une seule partie est obligée. L’acte unilatéral, comme le testament, n’a besoin que d’une volonté.
+
+? Un contrat d’abonnement que le client ne peut pas modifier est un contrat…
++ D’adhésion
+~ Aléatoire
+~ Réel
+> Les clauses sont fixées d’avance par une partie et ne se négocient pas.
+
+?! Classez ces deux contrats selon quatre critères. A : Nora assure son salon contre l’incendie avec un contrat type d’un an, renouvelable. B : Lucas donne 500 € à une association par virement, sans rien attendre.
+> **A.** Synallagmatique : Nora paie, l’assureur couvre. À titre onéreux. Aléatoire : l’incendie est incertain. D’adhésion : contrat type. Exécution successive.
+> **B.** Donation, ici un don manuel. Unilatéral : seul Lucas donne. À titre gratuit. L’exécution est instantanée. En principe solennel, mais le don manuel échappe au notaire par exception.
+
+= Obligation : Lien par lequel une personne peut exiger quelque chose d’une autre.
+= Créancier : Personne à qui l’on doit quelque chose.
+= Débiteur : Personne qui doit quelque chose.
+= Acte juridique : Acte fait pour produire un effet de droit.
+= Fait juridique : Événement auquel la loi attache un effet de droit.
+= Contrat synallagmatique : Contrat où chaque partie s’engage envers l’autre.
+= Contrat consensuel : Contrat formé par le seul accord.
+= Contrat solennel : Contrat qui exige une forme pour être valable.
+= Contrat d’adhésion : Contrat dont les clauses ne se négocient pas.
+
+!retenir L’accord suffit le plus souvent. Libre d’entrer, obligé de tenir, loyal du début à la fin.
+
+# Avant la signature | 4
+
+Nora veut le local voisin. Elle parle, visite, fait des plans pendant quatre mois. L’architecte lui coûte 3 000 €. Le matin de la signature, le propriétaire annonce qu’il a vendu à un autre… depuis six semaines. Avait-il le droit ?
+
+## Négocier librement, mais loyalement
+
+L’article 1112 du Code civil tient en équilibre. L’initiative, le déroulement et la **rupture** des négociations sont **libres**. Mais ils doivent respecter la **bonne foi**.
+
+On peut donc discuter avec plusieurs personnes et changer d’avis. La rupture devient fautive par ses circonstances : elle est **brutale**, tardive, et l’on a laissé l’autre croire à la signature. Dans l’affaire **Manoukian** (Cass. com., 26 novembre 2003), des vendeurs négociaient en secret avec un autre acheteur tout en laissant le premier avancer et dépenser. Ils ont été condamnés.
+
+**Que répare-t-on ?** Les frais engagés pour rien, l’atteinte à la réputation. Pas le bénéfice que le contrat aurait rapporté, ni même la perte de chance de l’obtenir. L’article 1112 le dit clairement. Nora peut donc réclamer les 3 000 € de l’architecte, pas les recettes imaginées du second salon.
+
+La responsabilité est **extracontractuelle** : par définition, il n’y a pas encore de contrat.
+
+## Dire ce qui compte
+
+L’article 1112-1 crée un **devoir d’information**. Une partie doit donner une information à l’autre quand trois conditions sont réunies :
+
+- elle la **connaît** ;
+- elle est d’une **importance déterminante** pour l’accord de l’autre ;
+- l’autre l’**ignore légitimement**, ou lui fait confiance.
+
+Ce devoir est d’ordre public. Il ne porte pas sur l’**estimation de la valeur** : l’acheteur n’a pas à dire « votre tableau vaut dix fois plus ». Celui qui réclame l’information prouve qu’elle lui était due. L’autre doit prouver qu’il l’a donnée. La sanction : des dommages-intérêts, et la nullité si le silence a trompé.
+
+Une information **confidentielle** obtenue pendant la négociation ne peut être ni utilisée ni divulguée (article 1112-2).
+
+## L’offre et l’acceptation
+
+Le contrat naît de la rencontre de deux volontés.
+
+**L’offre**, ou pollicitation, est une proposition **ferme** et **précise**. Elle contient les éléments essentiels : la chose et le prix pour une vente. S’il manque l’un des deux, ou si l’auteur garde une réserve, c’est une simple **invitation à négocier**.
+
+« Je vends mon vélo 200 € » est une offre. « Je vends mon vélo, prix à discuter » est une invitation.
+
+L’auteur peut-il reprendre son offre ? Librement, tant qu’elle n’est pas arrivée. Ensuite, il doit la maintenir pendant le délai fixé, ou un délai **raisonnable**. S’il la retire trop tôt, le contrat ne se forme pas, mais il doit réparer le dommage. L’offre tombe à l’expiration du délai, ou si son auteur meurt ou devient incapable.
+
+**L’acceptation** est un oui pur et simple. Un « oui, mais » est une **contre-proposition** : les rôles s’échangent.
+
+Le **silence** ne vaut pas acceptation, dit l’article 1120, sauf si la loi, les usages, les relations d’affaires ou des circonstances particulières lui donnent ce sens. Un magazine envoyé sans commande avec les mots « sans réponse, vous êtes abonné » n’abonne personne.
+
+**Quand et où ?** Le contrat est formé quand l’acceptation **parvient** à l’auteur de l’offre, au lieu où elle arrive (article 1121).
+
+%flux La rencontre des volontés : Offre ferme et précise > L’offre arrive > Délai de réflexion > Acceptation sans réserve > L’acceptation arrive : contrat formé
+
+!attention [Les conditions générales] Elles n’engagent l’autre que si elles ont été **portées à sa connaissance** et **acceptées** (article 1119). Un lien caché en bas d’une page ne suffit pas. En cas de contradiction, une clause particulière l’emporte sur une clause générale.
+
+**Sur internet**, le client doit pouvoir vérifier sa commande et corriger ses erreurs avant de confirmer : c’est le **double clic**. Le vendeur accuse réception.
+
+## Les avant-contrats
+
+Entre la discussion et la signature, on peut poser une marche solide.
+
+| | Pacte de préférence | Promesse unilatérale | Promesse synallagmatique |
+| Phrase clé | « Si je vends, je te le propose d’abord. » | « Je te vends à ce prix, tu as trois mois pour dire oui. » | « Je te vends, tu m’achètes, on signera devant notaire. » |
+| Le propriétaire doit-il vendre ? | Non, mais il doit proposer en priorité | Oui, si l’autre lève l’option | Oui |
+| Le bénéficiaire doit-il acheter ? | Non | Non, il a une **option** | Oui |
+| Article | 1123 | 1124 | 1589 : elle **vaut vente** |
+
+**Violer un pacte de préférence.** Le bénéficiaire obtient des dommages-intérêts. Si le tiers acheteur connaissait à la fois le pacte **et** l’intention du bénéficiaire de s’en servir, celui-ci peut demander l’annulation de la vente ou prendre la place du tiers. Un tiers prudent peut poser la question par écrit : c’est l’**action interrogatoire**.
+
+**Retirer une promesse unilatérale.** Avant 2016, la Cour de cassation jugeait que le promettant pouvait se rétracter en payant des dommages-intérêts. L’article 1124 a mis fin à cette solution : la rétractation pendant le délai **n’empêche pas** la formation du contrat. Le bénéficiaire lève l’option, et la vente est faite. La Cour de cassation applique désormais la même idée aux promesses anciennes, depuis le 23 juin 2021.
+
+En échange de l’attente, le bénéficiaire verse souvent une **indemnité d’immobilisation**, par exemple 5 à 10 % du prix. Si la promesse porte sur un immeuble ou un fonds de commerce et n’est pas passée devant notaire, elle doit être **enregistrée** aux impôts dans les dix jours de son acceptation, sinon elle est nulle.
+
+!exemple [Lever l’option] Le 2 mars, M. Paul promet à Nora de lui vendre son local 110 000 €, avec une option jusqu’au 2 juin. Le 10 avril, il écrit : « J’ai trouvé mieux, j’annule. » Le 15 mai, Nora répond : « J’achète. » La vente est formée. M. Paul ne peut plus vendre à un autre.
+
+? Quel message est une offre ?
++ « Je vous vends ce comptoir 1 200 €, réponse avant vendredi. »
+~ « J’envisage de vendre mon comptoir. »
+~ « Comptoir à vendre, faites une proposition. »
+> Chose, prix, volonté ferme : tout y est.
+
+? Le bénéficiaire d’un pacte de préférence peut-il obliger le propriétaire à vendre ?
++ Non, il peut seulement exiger d’être servi en premier si le propriétaire vend
+~ Oui, à tout moment
+~ Oui, si le prix est juste
+> Le pacte crée une priorité, pas une obligation de vendre.
+
+?! Une société négocie depuis huit mois la fabrication de 10 000 boîtes pour Nora. Elle a acheté un moule de 7 000 € à la demande de Nora, qui répétait : « On signe la semaine prochaine. » Nora arrête tout par SMS, sans raison. Elle négociait avec un concurrent. La société réclame 7 000 € et 25 000 € de bénéfice perdu. Résolvez le cas en quatre temps.
+> **Qualification.** Pas de contrat : des négociations très avancées, puis une rupture.
+> **Règle.** Article 1112 : la rupture est libre, mais elle doit être faite de bonne foi. Le préjudice réparable ne comprend pas la perte des avantages attendus du contrat, ni la chance de les obtenir. L’arrêt Manoukian va dans ce sens.
+> **Application.** Huit mois, un moule acheté à sa demande, des promesses de signature répétées, une négociation cachée, un SMS brutal : la mauvaise foi est défendable.
+> **Conclusion.** La société peut obtenir les 7 000 €, sous réserve de la valeur du moule qu’elle peut réutiliser. Elle n’obtiendra pas les 25 000 €.
+
+= Pourparlers : Discussions avant la conclusion d’un contrat.
+= Offre : Proposition ferme et précise de contracter.
+= Contre-proposition : Réponse qui modifie l’offre et en devient une nouvelle.
+= Pacte de préférence : Engagement de proposer d’abord le contrat à une personne.
+= Promesse unilatérale : Contrat qui donne une option à son bénéficiaire.
+= Lever l’option : Décider de conclure le contrat promis.
+= Indemnité d’immobilisation : Somme payée en échange de l’option.
+= Devoir d’information : Obligation de révéler une information déterminante.
+
+!retenir Rompre est permis, tromper non. Une offre ferme et un oui net font un contrat, même sans papier.
+
+# Un consentement sain | 4
+
+« J’ai signé, donc c’est fini. » M. Faber baisse la tête. Il a payé 6 000 € un meuble « d’époque Louis XV » fabriqué en 1987. Mme Lorentz répond : « Vous avez signé. Reste à savoir si vous avez **consenti**. »
+
+## Les trois conditions de validité
+
+L’article 1128 du Code civil exige, pour qu’un contrat soit valable :
+
+1. le **consentement** des parties ;
+2. leur **capacité** de contracter ;
+3. un **contenu licite et certain**.
+
+Ce chapitre étudie le consentement. La capacité a été vue au chapitre 14. Le contenu vient ensuite.
+
+Il faut d’abord un consentement qui **existe** : la personne est saine d’esprit et sait qu’elle signe un contrat. Il doit ensuite être **sans vice** : libre et éclairé. L’article 1130 ajoute un filtre commun : le vice doit avoir été **déterminant**. Sans lui, la personne n’aurait pas contracté, ou à des conditions très différentes.
+
+## L’erreur : on se trompe tout seul
+
+L’**erreur** est une fausse idée de la réalité. Elle annule le contrat si elle porte sur les **qualités essentielles** de la prestation ou, dans un contrat conclu en considération de la personne, sur celles du partenaire (articles 1132 à 1134).
+
+Une qualité est essentielle quand elle a été **convenue**, expressément ou non, et que les parties ont contracté en pensant à elle. L’âge d’un meuble annoncé « d’époque » en fait partie.
+
+| Erreur | Nullité ? | Exemple |
+| Sur une qualité essentielle | Oui | Un bronze « de Rodin » qui n’en est pas |
+| Sur sa propre prestation | Oui aussi | Le vendeur ignore qu’il possède un tableau de maître |
+| Sur la **valeur** seule | Non | « Je croyais que cela valait plus cher » |
+| Sur un **motif** personnel | Non, sauf s’il a été inclus dans le contrat | « Je pensais être muté à Metz » |
+| **Inexcusable** | Non | Un architecte ne vérifie pas que le terrain est constructible |
+
+L’affaire du tableau de **Poussin** a duré plus de quinze ans. Des époux vendent un tableau qu’on leur dit d’un élève d’une école italienne. Le musée du Louvre l’achète, puis l’expose comme une œuvre de Poussin. La Cour de cassation admet le 22 février 1978 que le **vendeur** peut se tromper sur ce qu’il vend. Et le doute lui-même peut être une réalité : celui qui achète « attribué à » accepte l’incertitude.
+
+Quand les parties ne parlaient pas de la même chose, l’une croyant vendre des francs anciens et l’autre acheter en euros, il n’y a même pas eu rencontre des volontés. La doctrine parle d’**erreur obstacle**.
+
+## Le dol : l’autre nous trompe
+
+Le **dol** est une tromperie. L’article 1137 vise les **manœuvres**, les **mensonges**, et le silence volontaire sur une information dont on sait le caractère déterminant : la **réticence dolosive**.
+
+Trois éléments à prouver.
+
+- **Matériel** : un acte, un mensonge, un silence.
+- **Intentionnel** : la volonté de tromper.
+- **Un effet** : l’erreur provoquée a été déterminante.
+
+L’auteur doit être le contractant, son représentant, ou un tiers complice. L’exagération commerciale admise par tous, « la meilleure tarte du monde », n’est pas un dol.
+
+Le dol est plus facile à utiliser que l’erreur : l’erreur provoquée est **toujours excusable**, et elle peut porter sur la **valeur** ou sur un simple **motif** (article 1139). Avec une limite : ne pas révéler son **estimation** de la valeur n’est pas un dol. C’est l’héritage de l’arrêt **Baldus** (Cass. 1re civ., 3 mai 2000), où une vendeuse avait cédé à bas prix des photographies d’un artiste célèbre sans que l’acheteur l’avertisse.
+
+La victime du dol peut demander l’annulation, des dommages-intérêts, ou les deux. Elle peut aussi garder le contrat et réclamer seulement une réparation.
+
+## La violence : on a peur
+
+Il y a **violence** quand une personne s’engage sous une pression qui lui fait craindre un mal considérable pour elle, sa fortune ou ses proches (article 1140). La pression est physique ou morale. Elle peut venir d’un **tiers**.
+
+La menace d’un procès n’est pas une violence, sauf si l’on détourne ce droit de son but ou si l’on cherche un avantage manifestement excessif.
+
+L’article 1143 ajoute l’**abus de dépendance** : une partie profite de l’état de dépendance de l’autre, économique, psychologique ou autre, pour obtenir un engagement qu’elle n’aurait pas signé sans cette contrainte, et en tire un avantage **manifestement excessif**.
+
+!exemple [Le fournisseur unique] Un producteur vend 95 % de sa récolte à un seul client. Celui-ci lui dit la veille de la récolte : « Nouveau prix, moitié moins, ou rien. » Dépendance, contrainte, avantage excessif : l’article 1143 peut s’appliquer.
+
+## Choisir le bon vice
+
+| | Erreur | Dol | Violence |
+| Origine | Soi-même | L’autre, volontairement | Une contrainte |
+| Preuve | La qualité essentielle et la fausse idée | La tromperie, l’intention, l’effet | La menace ou l’abus |
+| Erreur sur la valeur | Non | Oui | Sans objet |
+| Sanction | Nullité relative | Nullité relative et dommages-intérêts | Nullité relative et dommages-intérêts |
+| Départ du délai de 5 ans | Découverte de l’erreur | Découverte du dol | Fin de la violence |
+
+%flux Raisonner sur un vice du consentement : Quelle idée fausse ou quelle peur ? > Déterminante ? > Provoquée par l’autre ? > Conditions du vice choisi > Preuve et délai > Nullité, réparation, ou les deux
+
+? Un vendeur ne dit pas à l’acheteur d’un appartement qu’une boîte de nuit va ouvrir au rez-de-chaussée. Il le sait. Quel vice ?
++ La réticence dolosive
+~ La violence
+~ Aucun, l’acheteur devait se renseigner
+> Silence volontaire, information déterminante. L’erreur causée par un dol est toujours excusable.
+
+? Mme Klein vend un vase 50 €. L’acheteur, antiquaire, pense qu’il vaut 5 000 € et ne dit rien de son estimation. Y a-t-il dol ?
++ Non, pour ce seul silence sur la valeur
+~ Oui, toujours
+~ Oui, car il est professionnel
+> L’article 1137 le dit. Mais Mme Klein peut examiner l’erreur sur une qualité essentielle, par exemple si le vase est d’une époque qu’elle ignorait.
+
+?! M. Faber a acheté 6 000 € une commode décrite sur la facture comme « commode d’époque Louis XV ». Un expert la date de 1987. Le vendeur, antiquaire, savait qu’elle était récente. Quels fondements ? Lequel conseiller ? Que peut-il obtenir et jusqu’à quand ?
+> **Erreur.** L’époque a été écrite sur la facture : qualité essentielle convenue. L’erreur est déterminante et excusable, car M. Faber est un particulier. Nullité relative possible.
+> **Dol.** Le vendeur connaissait la vérité et a menti par écrit. Élément matériel, intention, effet déterminant : réunis, sous réserve de prouver ce qu’il savait.
+> **Conseil.** Invoquer le dol à titre principal, car il ouvre aussi droit à des dommages-intérêts, et l’erreur à titre subsidiaire, car elle ne demande pas de prouver l’intention.
+> **Effet et délai.** M. Faber rend la commode et reprend 6 000 €. Cinq ans à partir de la découverte.
+
+?! Un employeur dit à une salariée enceinte, seule et sans ressources : « Tu signes cette reconnaissance de dette de 8 000 € ce soir, ou je raconte ta vie à ta famille. » Elle signe. La dette n’existe pas. Qualifiez, et trouvez deux arguments.
+> **Violence morale.** La menace de révéler sa vie privée lui fait craindre un mal considérable. Elle est illégitime. Article 1140.
+> **Abus de dépendance.** Dépendance économique et psychologique, avantage manifestement excessif : 8 000 € pour rien. Article 1143.
+> **Sanction.** Nullité relative et réparation. Le délai court à partir de la fin de la violence. Les faits peuvent aussi relever du pénal, comme le chantage.
+
+= Vice du consentement : Défaut qui rend l’accord non libre ou non éclairé.
+= Erreur : Fausse idée de la réalité.
+= Qualité essentielle : Qualité convenue, en vue de laquelle on a contracté.
+= Dol : Tromperie volontaire qui pousse à contracter.
+= Réticence dolosive : Silence volontaire sur une information déterminante.
+= Violence : Contrainte qui pousse une personne à s’engager par peur.
+= Déterminant : Sans lequel la personne n’aurait pas contracté, ou à d’autres conditions.
+
+!retenir Erreur, je me trompe. Dol, on me trompe. Violence, on me force. Dans les trois cas, le vice doit avoir été déterminant.
+
+# Le contenu du contrat et la nullité | 4
+
+Karim montre un contrat de deux pages. Il doit acheter à un fournisseur « toutes ses boissons, à vie, au tarif que le fournisseur choisira, pour l’enseigne promise ». L’enseigne n’existe pas. Combien de défauts voyez-vous ?
+
+## Un contenu licite
+
+L’article 1162 interdit au contrat de déroger à l’**ordre public**, par ses **stipulations** ou par son **but**, que ce but ait été connu ou non de tous. Louer un local est légal. Le louer pour y cacher des marchandises volées ne l’est pas.
+
+Certaines choses ne se vendent pas : le corps humain, le droit de vote, les stupéfiants. Une clientèle civile, comme celle d’un médecin, pouvait autrefois poser problème. Elle peut être cédée depuis un arrêt du 7 novembre 2000, si la **liberté de choix** des patients est respectée.
+
+## Un contenu certain
+
+L’obligation a pour objet une prestation présente ou future. Elle doit être **possible** et **déterminée ou déterminable** (article 1163). « Du vin » est trop flou. « 200 bouteilles du même vin que l’année dernière » se détermine sans nouvel accord.
+
+**Le prix** suit des règles variées.
+
+| Contrat | Le prix doit-il être fixé d’avance ? |
+| Vente | Oui, déterminé ou déterminable. Le vendeur ne peut pas le fixer seul ensuite |
+| Prestation de services | Non. À défaut d’accord, le créancier le fixe et doit le **justifier** en cas de contestation (article 1165) |
+| Contrat cadre | Il peut prévoir que l’une des parties le fixera, à charge de le motiver (article 1164) |
+
+En cas d’**abus** dans la fixation du prix, le juge peut accorder des dommages-intérêts et, selon le cas, mettre fin au contrat.
+
+## Un contenu qui a du sens
+
+**Une vraie contrepartie.** Dans un contrat à titre onéreux, une contrepartie **illusoire ou dérisoire** au moment de la formation rend le contrat nul (article 1169). L’enseigne promise à Karim n’existe pas : la contrepartie est illusoire.
+
+**Pas de contrôle de l’équilibre.** Un mauvais prix n’annule pas un contrat, en principe. Le droit français refuse d’annuler pour simple **lésion**. Quelques exceptions protègent : le mineur, et le vendeur d’un immeuble qui a perdu plus des **sept douzièmes** de la valeur (article 1674), avec deux ans pour agir.
+
+**Pas de clause qui vide le contrat.** L’article 1170 répute **non écrite** la clause qui prive de sa substance l’obligation **essentielle**. C’est l’histoire de **Chronopost** (Cass. com., 22 octobre 1996) : un transporteur rapide promettait une livraison le lendemain, puis limitait sa responsabilité au remboursement du port en cas de retard. Promettre la vitesse et ne rien risquer si l’on est lent, c’est ne rien promettre.
+
+**Pas de déséquilibre dans un contrat d’adhésion.** L’article 1171 répute non écrite la clause **non négociable**, déterminée à l’avance par une partie, qui crée un **déséquilibre significatif** entre les droits et obligations. Le contrôle ne porte ni sur le prix, ni sur l’objet principal.
+
+## La nullité
+
+Un contrat qui ne remplit pas ses conditions est **nul**. Il est censé n’avoir **jamais existé** (article 1178). Le juge la prononce, sauf si les parties la constatent d’un commun accord.
+
+| | Nullité relative | Nullité absolue |
+| Règle violée | Elle protège un intérêt **privé** | Elle protège l’intérêt **général** |
+| Exemples | Vice du consentement, incapacité, contrepartie dérisoire | Objet illicite, but contraire à l’ordre public, forme solennelle absente dans certains cas |
+| Qui peut agir ? | Seulement la partie protégée | Toute personne qui a un intérêt, et le ministère public |
+| Peut-on confirmer ? | Oui, en renonçant en connaissance de cause | Non |
+| Délai | 5 ans | 5 ans |
+
+La **confirmation** répare un contrat fragile. Léo, devenu majeur, écrit : « Je sais que je pouvais annuler, je garde la vente. » On peut aussi confirmer par le comportement, en exécutant volontairement après avoir découvert le défaut.
+
+L’article 1183 aide celui qui vit dans l’incertitude : il peut demander par écrit à l’autre de confirmer ou d’agir dans les **six mois**. Après ce délai, l’action est perdue.
+
+**L’exception de nullité.** Celui à qui l’on réclame l’exécution d’un contrat **jamais exécuté** peut opposer la nullité sans limite de temps (article 1185).
+
+## Les effets de la nullité
+
+- **Tout s’efface**, pour le passé et l’avenir.
+- **Les restitutions.** Chacun rend ce qu’il a reçu. Si c’est impossible, il rend la valeur, estimée au jour de la restitution. Un service ne se rend pas : on en paie la valeur (articles 1352 et suivants).
+- **Des dommages-intérêts**, si une partie a commis une faute.
+- **La nullité partielle.** Si une seule clause est illicite et n’était pas déterminante, elle seule disparaît. Quand la loi la répute **non écrite**, le contrat continue sans elle (article 1184).
+
+La **caducité** est une cousine. Le contrat était valable, puis un élément **essentiel** disparaît : un prêt affecté à un achat qui n’a jamais lieu. Il tombe pour l’avenir en principe, et peut donner lieu à restitutions (articles 1186 et 1187).
+
+%matrice Quatre fins, quatre causes : Nullité = défaut à la naissance > Caducité = élément essentiel disparu > Résolution = mauvaise exécution > Résiliation = arrêt pour l’avenir
+
+? Un contrat est signé pour ouvrir un casino clandestin. Un concurrent, lésé, veut le faire annuler. Peut-il ?
++ Oui, la nullité est absolue
+~ Non, seules les parties le peuvent
+~ Non, le contrat a été exécuté
+> Le but est contraire à l’ordre public. Toute personne qui justifie d’un intérêt peut agir.
+
+? Une clause abusive figure dans un contrat d’abonnement. Le juge la répute non écrite. Que devient l’abonnement ?
++ Il continue sans la clause
+~ Il est toujours annulé en entier
+~ Il est suspendu un an
+> On retire l’épine, pas la rose.
+
+?! Reprenons le contrat de Karim : boissons à vie, prix choisi librement par le fournisseur, enseigne promise mais inexistante. Trouvez trois critiques et leurs conséquences.
+> **La durée.** Les engagements perpétuels sont interdits (article 1210). Le contrat devient à durée indéterminée : Karim peut partir avec un préavis. Les exclusivités d’achat ont en plus une limite légale de dix ans.
+> **Le prix.** Si l’on y voit un contrat cadre, le fournisseur peut fixer le prix, mais il doit le motiver. L’abus se répare et peut mener à la fin du contrat. Pour chaque vente, un prix laissé au seul vendeur pose problème.
+> **La contrepartie.** L’enseigne n’existe pas : contrepartie illusoire (article 1169). Karim peut demander la nullité relative dans les cinq ans, et invoquer le dol si le fournisseur le savait.
+> **Meilleur choix.** La nullité : elle efface tout et ouvre des restitutions.
+
+?! Une vente de vélo d’occasion à 300 € est annulée pour erreur au bout d’un an. L’acheteur a utilisé le vélo. Il l’a aussi un peu rayé. Qui rend quoi ?
+> **Le vendeur** rend 300 €, avec les intérêts selon sa bonne ou mauvaise foi.
+> **L’acheteur** rend le vélo. Il répond des dégradations qui ont diminué la valeur, sauf s’il est de bonne foi et sans faute (article 1352-1).
+> **La jouissance.** La restitution inclut la valeur de l’usage, si elle est demandée. Le juge l’évalue au jour où il décide.
+
+= Contenu du contrat : Ce à quoi les parties s’engagent et le but qu’elles poursuivent.
+= Déterminable : Que l’on peut préciser sans nouvel accord.
+= Obligation essentielle : Obligation sans laquelle le contrat n’a plus de sens.
+= Réputé non écrit : Traité comme si la clause n’avait jamais existé.
+= Nullité relative : Nullité qui protège un intérêt privé.
+= Nullité absolue : Nullité qui protège l’intérêt général.
+= Confirmation : Renonciation à demander la nullité.
+= Restitution : Obligation de rendre ce que l’on a reçu.
+= Caducité : Fin d’un contrat valable qui a perdu un élément essentiel.
+
+!retenir Licite, certain, et pas vide. Pour la nullité, demandez qui la règle protège : la réponse dit qui peut agir et si l’on peut confirmer.
+
+# La force du contrat | 4
+
+Le contrat est signé. Le prix du beurre double. Nora n’a plus envie. Le fournisseur non plus. « On peut changer ? » Ensemble, oui. Seul, presque jamais.
+
+## Entre les parties : une loi privée
+
+L’article 1193 complète l’article 1103 : on ne modifie ou ne révoque un contrat que d’un **commun accord**, ou pour les causes que la loi autorise. Un **avenant** constate la modification.
+
+Le contrat oblige à ce qui est écrit et à **toutes les suites** que lui donnent l’équité, l’usage ou la loi (article 1194). Les juges ont ainsi découvert une obligation de **sécurité** chez le transporteur ou l’exploitant de manège, et une obligation de **conseil** chez le professionnel.
+
+**L’interprétation.** Un contrat obscur s’interprète d’après la **commune intention** des parties, plutôt que par le sens littéral des mots. À défaut, on cherche le sens qu’une personne raisonnable lui donnerait. Dans le doute, le contrat négocié s’interprète contre le créancier, et le contrat d’**adhésion** contre celui qui l’a proposé (articles 1188 à 1192). Une clause claire ne s’interprète pas.
+
+## Quand le monde change : l’imprévision
+
+Pendant longtemps, la réponse française était non. Dans l’affaire du **canal de Craponne** (Cass. civ., 6 mars 1876), une redevance fixée en 1567 n’avait plus aucun sens trois siècles plus tard. Le juge a refusé d’y toucher.
+
+L’article **1195**, né en 2016, change cela. Quatre conditions :
+
+- un **changement de circonstances** ;
+- **imprévisible** à la conclusion du contrat ;
+- une exécution devenue **excessivement onéreuse** ;
+- une partie qui n’avait pas **accepté le risque**.
+
+%flux L’imprévision pas à pas : Demander une renégociation, en continuant d’exécuter > Refus ou échec > Accord pour terminer, ou pour demander ensemble au juge d’adapter > À défaut, dans un délai raisonnable, une partie saisit le juge > Le juge révise ou met fin au contrat
+
+L’article n’est pas d’ordre public : beaucoup de contrats professionnels l’écartent par une clause. Une **clause de renégociation** ou d’**indexation** règle souvent mieux le problème.
+
+## À l’égard des tiers : l’effet relatif
+
+Le contrat ne crée d’obligations **qu’entre les parties** (article 1199). Le voisin n’a pas à payer les travaux de Nora. Mais il ne peut pas nier que le contrat existe : il lui est **opposable** (article 1200). Celui qui aide un salarié à violer une clause de non-concurrence engage sa responsabilité.
+
+Quelques passerelles relient le contrat à d’autres personnes.
+
+| Mécanisme | Explication | Exemple |
+| Stipulation pour autrui | Un contrat donne un droit à un tiers | L’assurance-vie : l’assureur paie le bénéficiaire |
+| Porte-fort | On promet qu’un tiers fera quelque chose. S’il refuse, c’est le prometteur qui paie | « Je vous garantis que mon frère signera. » |
+| Cession de contrat | Une partie cède sa place, avec l’accord de l’autre | La reprise d’un abonnement professionnel |
+| Transmission | Les héritiers reçoivent droits et dettes | Le crédit d’un défunt |
+| Action directe | La loi permet d’agir contre le débiteur de son débiteur | Le sous-traitant impayé contre le client final |
+
+**Le tiers victime d’une mauvaise exécution.** Un contrat mal exécuté blesse ou ruine une personne extérieure. Depuis l’assemblée plénière du 6 octobre 2006, confirmée le 13 janvier 2020, ce tiers peut invoquer le manquement contractuel comme une faute, s’il lui a causé un dommage. Une décision de la chambre commerciale du 3 juillet 2024 a précisé qu’on peut alors lui opposer les limites de responsabilité prévues au contrat.
+
+## Moyens ou résultat ?
+
+Le débiteur promet-il d’**essayer** ou de **réussir** ?
+
+| | Obligation de moyens | Obligation de résultat |
+| Promesse | Faire de son mieux, avec prudence et compétence | Atteindre un but précis |
+| Preuve | Le client prouve une **faute** | Le client prouve que le résultat manque |
+| Défense | « J’ai fait ce qu’un bon professionnel aurait fait » | Seulement une **cause étrangère**, comme la force majeure |
+| Exemples | Médecin qui soigne, avocat, formateur | Transporteur, vendeur qui livre, comptable pour la date de dépôt |
+
+Trois indices : le degré d’**incertitude** du résultat, le **rôle** du client, la **volonté** exprimée. Un expert-comptable a une obligation de moyens quand il conseille, et de résultat quand il doit déposer une déclaration à temps avec des pièces complètes.
+
+## Payer
+
+Le **paiement** est l’exécution volontaire de l’obligation, pas seulement en argent (article 1342).
+
+- **Qui ?** Le débiteur, ou même un tiers, sauf refus légitime du créancier.
+- **À qui ?** Au créancier ou à celui qui le représente. Payer un escroc qui a envoyé un faux RIB ne libère pas en principe.
+- **Combien ?** Tout. Le créancier peut refuser un paiement partiel.
+- **Où ?** Pour une somme d’argent, au domicile du créancier, sauf autre règle.
+- **Quand ?** À l’échéance. Sinon, dès que la dette devient exigible.
+- **Preuve ?** Libre : le paiement se prouve par tous moyens (article 1342-8).
+
+Le juge peut accorder un **délai de grâce** de deux ans au plus au débiteur en difficulté (article 1343-5).
+
+**Entre professionnels**, le délai par défaut est de trente jours après la réception des marchandises ou l’exécution. Le contrat peut aller jusqu’à soixante jours après la facture, ou quarante-cinq jours fin de mois sous conditions. Le retard entraîne des pénalités et une indemnité de 40 € pour frais de recouvrement (article L. 441-10 du Code de commerce).
+
+Une dette s’éteint aussi par **compensation** : si Nora et son traiteur se doivent 500 € et 300 €, il ne reste que 200 € à payer. Par **remise de dette** : le créancier renonce. Par **confusion** : créancier et débiteur deviennent la même personne.
+
+## Les clauses utiles
+
+| Clause | Elle dit… | Attention |
+| Limitative de responsabilité | « Pas plus de 5 000 €. » | Écartée en cas de dol ou de faute lourde, ou si elle vide l’obligation essentielle |
+| Exclusive ou exonératoire | « Aucune responsabilité pour… » | Mêmes limites, et interdite face à un consommateur dans de nombreux cas |
+| Pénale | « 100 € par jour de retard. » | Le juge peut la diminuer si elle est manifestement excessive, ou l’augmenter si elle est dérisoire |
+| Résolutoire | « En cas de non-paiement, le contrat prend fin. » | Elle doit préciser les engagements visés. Mise en demeure en principe |
+| Compromissoire | « Un arbitre jugera. » | Pas opposable à un non-professionnel |
+| Attributive de compétence | « Tribunal de commerce de Lyon. » | Entre commerçants, très apparente |
+| Réserve de propriété | « Le bien reste au vendeur jusqu’au paiement complet. » | Acceptée au plus tard à la livraison, par écrit |
+| Indexation | « Le prix suit l’indice X. » | L’indice doit avoir un lien avec l’objet ou l’activité |
+
+? Le prix du beurre augmente de 4 % après la signature. Le boulanger invoque l’article 1195. Que répondre ?
++ L’exécution n’est pas devenue excessivement onéreuse
+~ Le contrat est nul
+~ Le prix est automatiquement révisé
+> L’imprévision vise un bouleversement, pas une gêne ordinaire.
+
+? Un coach sportif promet « un suivi sérieux pour vous aider à progresser ». Son obligation est…
++ De moyens
+~ De résultat
+~ Réelle
+> Le résultat dépend beaucoup du client. S’il promettait « dix kilos perdus ou remboursé », la réponse changerait.
+
+?! Un contrat de maintenance entre deux entreprises prévoit 200 € de pénalité par heure de panne. Prix du contrat : 300 € par mois. Une panne de trente heures ne cause que 400 € de perte. Le client réclame 6 000 €. Que peut faire le juge ?
+> **Qualification.** Clause pénale : elle fixe d’avance, de façon forfaitaire, la somme due en cas d’inexécution (article 1231-5).
+> **Principe.** Elle s’applique sans prouver le montant de la perte.
+> **Pouvoir du juge.** Même d’office, il peut la réduire si elle est **manifestement excessive**. Il compare avec le préjudice réel : 6 000 € contre 400 €.
+> **Conclusion.** Réduction très probable, sans descendre sous le préjudice. Aucune clause ne peut retirer ce pouvoir au juge.
+
+?! Une ville célèbre annule sa fête à cause d’un incendie. Un loueur avait promis cent tables à Nora. Elle ne peut plus les utiliser, mais elle peut les payer. Est-ce une imprévision, une force majeure, ou un risque pour elle ?
+> **Force majeure ?** Elle doit empêcher le débiteur d’exécuter **son** obligation. Nora doit payer : elle le peut. La Cour de cassation refuse en principe au créancier qui ne peut plus profiter de la prestation d’invoquer la force majeure pour ne pas payer.
+> **Imprévision ?** Le changement est imprévisible, mais payer n’est pas devenu plus cher. La condition manque.
+> **Caducité ?** Possible si la fête était un élément essentiel, connu et accepté par les deux.
+> **Conseil.** La prochaine fois, une clause d’annulation.
+
+= Avenant : Accord qui modifie un contrat.
+= Imprévision : Bouleversement imprévisible qui rend l’exécution excessivement onéreuse.
+= Effet relatif : Principe selon lequel le contrat n’oblige que ses parties.
+= Opposabilité : Obligation pour les tiers de respecter la situation créée par le contrat.
+= Obligation de moyens : Obligation de faire de son mieux.
+= Obligation de résultat : Obligation d’atteindre un but précis.
+= Clause pénale : Clause qui fixe d’avance la somme due en cas d’inexécution.
+= Compensation : Extinction de deux dettes réciproques jusqu’à la plus faible.
+= Paiement : Exécution volontaire de l’obligation.
+
+!retenir Ensemble on modifie, seul on exécute. Regardez ensuite la promesse : un effort, ou un résultat ?
+
+# Quand l’autre n’exécute pas | 4
+
+Le four de Nora devait arriver le 1er mars. Nous sommes le 20. Le salon est fermé, le vendeur ne répond plus. Mme Lorentz ouvre un tiroir. « Vous avez cinq outils. Le tout est de prendre le bon, et parfois deux. »
+
+## D’abord, mettre en demeure
+
+La **mise en demeure** est un avertissement clair : « Exécutez avant telle date. » Elle prend la forme d’un acte de commissaire de justice ou d’un courrier qui interpelle suffisamment (article 1344). Elle est utile, et souvent obligatoire. Elle fait courir les intérêts de retard et met les **risques** à la charge du débiteur qui devait livrer.
+
+Elle n’est pas nécessaire si le contrat le prévoit, si l’exécution est devenue impossible, ou si elle n’a plus d’intérêt : le gâteau de mariage livré le lendemain.
+
+## Les cinq sanctions de l’article 1217
+
+| Outil | Ce que l’on obtient | Faut-il un juge ? |
+| Exception d’inexécution | Je suspends ma prestation | Non |
+| Exécution forcée | L’autre fait ce qu’il a promis, ou un autre le fait à ses frais | Oui pour contraindre |
+| Réduction du prix | Je garde, mais je paie moins | Non, en principe |
+| Résolution | Le contrat prend fin | Pas toujours |
+| Dommages-intérêts | Une somme pour la perte et le gain manqué | Oui, sans accord |
+
+Les outils qui ne sont pas incompatibles se **cumulent**. Les dommages-intérêts s’ajoutent à tous les autres.
+
+## 1. L’exception d’inexécution
+
+« Tu ne livres pas, je ne paie pas. » Une partie peut refuser d’exécuter, même si sa dette est exigible, quand l’autre ne fait pas ce qu’elle doit, à condition que ce manquement soit **suffisamment grave** (article 1219). Retenir 9 000 € pour une rayure de deux centimètres serait disproportionné.
+
+L’article 1220 permet même de suspendre **par avance**, quand il est évident que l’autre n’exécutera pas et que les conséquences seront graves. Il faut le prévenir au plus vite.
+
+Le contrat n’est pas terminé. Il est en pause.
+
+## 2. L’exécution forcée en nature
+
+Le créancier peut, après mise en demeure, exiger l’exécution prévue (article 1221). Deux limites :
+
+- elle est **impossible** ;
+- il existe une **disproportion manifeste** entre son coût pour un débiteur de bonne foi et son intérêt pour le créancier. On ne démolit pas une maison entière pour trois centimètres sans conséquence.
+
+Il peut aussi, dans un délai et à un coût raisonnables, **faire exécuter** par un autre aux frais du débiteur (article 1222). Pour faire détruire ce qui a été fait en violation du contrat, il faut une autorisation du juge.
+
+Le juge ajoute souvent une **astreinte** : 100 € par jour de retard donne de l’énergie.
+
+## 3. La réduction du prix
+
+Le client accepte une exécution **imparfaite** et réduit le prix en **proportion** (article 1223). S’il n’a pas encore tout payé, il notifie sa décision après mise en demeure, le plus vite possible. S’il a tout payé et que l’autre refuse, il va devant le juge.
+
+!exemple [Calculer la réduction] Nora commande cent chaises identiques pour 5 000 €. Dix sont inutilisables. Elle garde les autres. Réduction proportionnelle : 10 %, soit 500 €. Elle demandera en plus des dommages-intérêts si elle a dû louer dix chaises.
+
+## 4. La résolution
+
+La **résolution** met fin au contrat pour une inexécution. Trois chemins (article 1224).
+
+| Chemin | Condition | Risque |
+| Clause résolutoire | Le contrat l’a prévue et précise les engagements visés | Il faut une mise en demeure, sauf clause contraire |
+| Notification par le créancier | Inexécution **suffisamment grave**, mise en demeure, délai raisonnable, puis courrier motivé | « À ses risques et périls » : si le juge n’est pas d’accord, c’est lui le fautif |
+| Décision du juge | Inexécution suffisamment grave | Du temps. Le juge peut aussi accorder un délai |
+
+**Les effets.** Si les prestations n’avaient de sens que par l’exécution complète, comme une vente, on **restitue** tout. Si elles ont été utiles au fur et à mesure, comme un abonnement, on ne rend pas le passé : la résolution s’appelle alors **résiliation** (article 1229). Les clauses de règlement des litiges, de confidentialité et de non-concurrence survivent.
+
+## 5. Les dommages-intérêts
+
+Pour obtenir une réparation contractuelle, il faut :
+
+1. un **contrat** valable ;
+2. une **inexécution**, un retard ou une mauvaise exécution ;
+3. un **préjudice** ;
+4. un **lien de causalité** ;
+5. en principe, une **mise en demeure** préalable, sauf inexécution définitive.
+
+On répare la **perte subie** et le **gain manqué** (article 1231-2). Mais seulement ce qui était **prévisible** lors du contrat, sauf faute lourde ou dol (article 1231-3). Le vendeur du four peut prévoir que le salon perdra des ventes. Il ne peut pas prévoir que Nora manquera, ce jour-là, la visite d’un investisseur dont elle ne lui a rien dit.
+
+Pour une somme d’argent, le retard se répare par des **intérêts** au taux légal à partir de la mise en demeure, sans prouver de perte (article 1231-6).
+
+## La force majeure
+
+Le débiteur se libère s’il prouve un cas de **force majeure**. L’article 1218 demande un événement :
+
+- qui **échappe au contrôle** du débiteur ;
+- qui ne pouvait être raisonnablement **prévu** lors du contrat ;
+- dont les effets ne peuvent être **évités** par des mesures appropriées ;
+- et qui **empêche** l’exécution.
+
+Une tempête exceptionnelle peut convenir. Une panne de la vieille camionnette, non : elle est interne et prévisible. Une grève dans sa propre entreprise pour des raisons internes est discutée au cas par cas. Le manque d’argent n’est **jamais** un cas de force majeure.
+
+Si l’empêchement est **temporaire**, le contrat est suspendu, sauf si le retard justifie la résolution. S’il est **définitif**, il est résolu de plein droit et chacun est libéré.
+
+%flux Choisir l’outil : L’autre a-t-il une excuse de force majeure ? > Mise en demeure > Est-ce que je veux encore le contrat ? > Oui : exécution forcée ou réduction > Non : résolution > Dans les deux cas, dommages-intérêts si j’ai une perte
+
+? Un peintre a fini 95 % du travail, bien fait. Il reste une plinthe. Le client refuse de payer un seul euro. A-t-il raison ?
++ Non, la réaction est disproportionnée
+~ Oui, un contrat s’exécute à 100 %
+~ Oui, s’il est consommateur
+> L’exception d’inexécution demande un manquement suffisamment grave. Il peut retenir une somme en rapport avec la plinthe.
+
+? Que risque celui qui résout le contrat par simple courrier ?
++ Que le juge estime l’inexécution trop légère et le condamne
+~ Rien, le courrier suffit toujours
+~ Une peine de prison
+> L’article 1226 parle de ses « risques et périls ».
+
+?! Le vendeur devait livrer le four, payé 9 000 €, le 1er mars. Le 5, Nora met en demeure de livrer avant le 15. Le 16, rien. Elle trouve un four immédiatement disponible à 10 200 €. Elle a perdu 2 500 € de marge en deux semaines et 4 000 € parce qu’un investisseur, dont elle n’avait pas parlé, est reparti. Le vendeur invoque la panne de son camion. Rédigez une réponse complète.
+> **Obligation.** Livrer à une date est une obligation de résultat. Le retard suffit à établir l’inexécution.
+> **Force majeure.** Une panne de camion est prévisible, interne, et l’on peut louer un autre véhicule. L’article 1218 n’est pas rempli.
+> **Résolution.** Mise en demeure faite, délai raisonnable écoulé, manquement grave car le four est vital. Nora peut notifier la résolution avec ses motifs (article 1226) et récupérer 9 000 €.
+> **Dommages-intérêts.** Surcoût : 10 200 − 9 000 = 1 200 €. Marge perdue : 2 500 €, prévisible pour un professionnel qui équipe un salon. Total : **3 700 €**. Les 4 000 € n’étaient pas prévisibles : exclus, sauf dol.
+> **Ou bien.** Elle aurait pu demander l’exécution forcée. Elle ne peut pas avoir à la fois le four et le remboursement.
+
+?! Un abonnement de fleurs, 200 € par mois, dure depuis dix mois. Depuis trois mois, les fleurs arrivent fanées. Nora veut arrêter et récupérer dix mois de prix. Que lui répondez-vous ?
+> **Fin du contrat.** Trois livraisons mauvaises de suite : manquement grave. Mise en demeure, puis résolution par notification.
+> **Restitution.** Le contrat s’exécute successivement et a été utile pendant sept mois. L’article 1229 parle ici de résiliation : pas de restitution pour cette période.
+> **Les trois mois.** Elle peut demander une réduction du prix ou des dommages-intérêts pour les fleurs fanées : jusqu’à 600 € si elles n’avaient aucune utilité.
+
+= Mise en demeure : Avertissement clair d’exécuter une obligation.
+= Exception d’inexécution : Droit de suspendre sa prestation quand l’autre n’exécute pas.
+= Exécution forcée : Exécution obtenue avec l’aide du juge.
+= Résolution : Fin du contrat à cause d’une inexécution grave.
+= Résiliation : Fin du contrat pour l’avenir seulement.
+= Force majeure : Événement incontrôlable, imprévisible et inévitable qui empêche d’exécuter.
+= Dommages-intérêts : Somme qui répare un préjudice.
+= Préjudice prévisible : Dommage que l’on pouvait imaginer au moment du contrat.
+
+!retenir Avertir, choisir, chiffrer. On peut suspendre, forcer, réduire ou rompre. Et réclamer sa perte, si elle était prévisible.
+
+# Vendre un bien, faire un travail | 4
+
+Karim vend des chaussures. Mme Prévost, cordonnière, en répare. Un troisième artisan en fabrique sur mesure, d’après le pied du client. Vente ? Service ? Pour le troisième, même les juges ont hésité.
+
+## Le contrat de vente
+
+La **vente** est le contrat par lequel une personne s’oblige à livrer une chose, et l’autre à la payer (article 1582). Elle est **parfaite** entre les parties dès qu’on est d’accord sur la **chose** et sur le **prix**, même si rien n’a été livré ni payé (article 1583).
+
+Le prix est **déterminé et désigné par les parties**, ou par un tiers qu’elles choisissent. Il doit être réel et sérieux. Vendre une maison un euro pour cacher une donation n’est pas une vente. Vendre un euro une société pleine de dettes peut en être une.
+
+## Les devoirs du vendeur
+
+**1. Délivrer une chose conforme.** Mettre la chose à la disposition de l’acheteur, au lieu et à la date prévus, avec ses accessoires : clés, notice, papiers. Conforme veut dire : exactement ce qui a été commandé. Une moquette verte livrée à la place d’une bleue n’est pas défectueuse, elle n’est **pas conforme**.
+
+L’acheteur professionnel vérifie dès la livraison et écrit ses **réserves**. S’il accepte sans rien dire, il couvre les défauts **apparents**.
+
+**2. Garantir contre l’éviction.** Le vendeur promet une possession tranquille.
+
+- Contre **lui-même** : il ne reprend pas d’une main ce qu’il a vendu de l’autre. Le vendeur d’un fonds n’ouvre pas la même boutique en face. Cette garantie ne peut pas être supprimée.
+- Contre les **tiers** : si un inconnu prouve qu’il est le vrai propriétaire, le vendeur rembourse le prix et répare. Une clause peut l’adoucir.
+
+**3. Garantir contre les vices cachés** (article 1641). Quatre conditions :
+
+- un **défaut** de la chose elle-même ;
+- **caché** : un acheteur attentif ne pouvait pas le voir ;
+- **antérieur** à la vente, au moins en germe ;
+- **grave** : la chose devient impropre à son usage, ou l’acheteur ne l’aurait pas achetée, ou moins cher.
+
+L’acheteur **choisit** : rendre la chose et reprendre le prix, c’est l’action **rédhibitoire** ; ou garder la chose et récupérer une partie du prix, c’est l’action **estimatoire**. Si le vendeur **connaissait** le vice, il doit en plus réparer tous les dommages. Or le vendeur **professionnel** est présumé le connaître, et il ne peut pas prouver le contraire.
+
+Le délai est de **deux ans** à partir de la découverte (article 1648). La Cour de cassation, réunie en chambre mixte le 21 juillet 2023, a précisé que ce délai peut être suspendu, et que l’on ne peut plus agir au-delà de **vingt ans** après la vente.
+
+**Peut-on écarter cette garantie ?** Un vendeur non professionnel et de bonne foi le peut par une clause. Un vendeur professionnel ne le peut pas face à un consommateur. Il le peut face à un professionnel de la **même spécialité**, s’il est de bonne foi, comme la Cour de cassation l’a rappelé le 23 octobre 2025.
+
+| L’acheteur dit… | Fondement | Délai |
+| « Ce n’est pas ce que j’ai commandé. » | Délivrance non conforme | 5 ans |
+| « C’est bien le modèle, mais il a un défaut invisible. » | Vices cachés | 2 ans à partir de la découverte |
+| « Quelqu’un d’autre le réclame. » | Éviction | 5 ans |
+| « On m’a menti. » | Dol | 5 ans à partir de la découverte |
+| « Je suis un particulier, face à un professionnel. » | Garantie légale de conformité | 2 ans à partir de la livraison |
+
+## Les devoirs de l’acheteur
+
+**Payer** au jour et au lieu prévus. **Retirer** la chose. S’il ne paie pas, le vendeur a plusieurs armes : ne pas livrer (droit de **rétention**), demander l’exécution forcée ou la résolution, reprendre le bien avec une **réserve de propriété**.
+
+## Le contrat d’entreprise
+
+Le **contrat d’entreprise**, ou louage d’ouvrage, est celui par lequel un professionnel **indépendant** s’engage à faire un travail pour un client, contre rémunération, sans le représenter (articles 1710 et 1787 et suivants). Il couvre tout : réparer, coiffer, construire, conseiller, tenir une comptabilité.
+
+| | Vente | Entreprise | Travail |
+| Objet | Transférer une chose | Accomplir un travail | Mettre sa force de travail à disposition |
+| Indépendance | Oui | Oui | Non, subordination |
+| Prix à l’avance | Obligatoire | Pas obligatoire | Salaire fixé, avec un minimum |
+| Exemple | Un comptoir de série | Un comptoir dessiné pour Nora | Le menuisier salarié |
+
+**La frontière avec la vente.** Un objet fabriqué selon des caractéristiques décidées d’avance par le fabricant est vendu. Un objet qui répond aux **besoins particuliers** du client, avec un travail spécifique, relève du contrat d’entreprise. Le comptoir sur mesure de Nora est un contrat d’entreprise.
+
+**L’entrepreneur doit** réaliser le travail, dans le délai convenu ou raisonnable, conseiller et informer, prendre soin de la chose confiée. Son obligation est de moyens ou de résultat selon la tâche. Le garagiste qui répare est présumé en faute si la panne revient à cause de la même pièce.
+
+**Le client doit** coopérer, recevoir l’ouvrage et payer. Le **devis** signé engage. S’il est à **forfait**, le prix ne bouge pas, même si le travail coûte plus que prévu. La **réception** marque la fin : le client accepte, avec ou sans réserves.
+
+**Dans la construction**, le constructeur doit après la réception : un an de garantie de **parfait achèvement**, deux ans au moins pour les équipements séparables, **dix ans** pour les dommages qui touchent la solidité ou rendent l’ouvrage inutilisable (article 1792).
+
+**La sous-traitance.** L’entrepreneur confie une partie du travail à un autre. La loi du 31 décembre 1975 impose de faire **accepter** le sous-traitant et ses conditions de paiement par le client. Impayé, le sous-traitant a une **action directe** contre le client, dans la limite de ce que celui-ci doit encore. L’entrepreneur principal reste responsable de tout.
+
+!exemple [Sur mesure et sous-traité] Nora commande un comptoir sur mesure à Bois et Compagnie. Le vernis est confié à une autre artisane, acceptée par Nora. Le vernis s’écaille. Nora se tourne vers Bois et Compagnie : c’est son seul contractant. Elle peut aussi attaquer l’artisane, mais sur le terrain extracontractuel, car aucun contrat ne les lie.
+
+? Un client achète un vélo. Un mois après, le cadre casse à cause d’une soudure mal faite, invisible. Le vendeur, commerçant, jure qu’il ne savait rien. Que vaut l’argument ?
++ Rien, car il est présumé connaître le vice
+~ Il le libère
+~ Il réduit le prix de moitié
+> Le vendeur professionnel est traité comme s’il savait. Il doit aussi les dommages-intérêts.
+
+? Une horloge fabriquée selon le dessin unique du client est commandée 4 000 €. C’est en principe…
++ Un contrat d’entreprise
+~ Une vente
+~ Un contrat de travail
+> Un travail spécifique répond aux besoins particuliers du client.
+
+?! Une entreprise achète 120 casques d’occasion à un reconditionneur. Vingt sont de la mauvaise couleur, constaté à l’ouverture. Dix s’arrêtent au bout de six mois : la batterie avait été mal soudée avant la vente. Le vendeur montre une clause : « Vente sans garantie. » Résolvez.
+> **Les vingt casques.** Défaut de conformité : la couleur n’est pas celle de la commande. L’acheteur devait émettre des réserves à la livraison. S’il l’a fait, il peut exiger l’échange, ou une réduction du prix, ou refuser.
+> **Les dix casques.** Vice caché : défaut interne, invisible, antérieur, grave. Délai de deux ans depuis la découverte. Il choisit entre rendre et garder avec réduction.
+> **La clause.** Vendeur professionnel. Face à un acheteur qui n’est pas de la même spécialité, la clause est inefficace. S’il s’agissait d’un autre reconditionneur de casques, elle pourrait jouer, si le vendeur est de bonne foi.
+> **Dommages-intérêts.** Le professionnel est présumé connaître le vice : il répare aussi le préjudice, comme la location de casques de remplacement.
+
+= Vente : Contrat par lequel on transfère une chose contre un prix.
+= Délivrance : Mise de la chose à la disposition de l’acheteur.
+= Éviction : Trouble de l’acheteur dans sa possession, par le vendeur ou un tiers.
+= Vice caché : Défaut grave, invisible et antérieur à la vente.
+= Action rédhibitoire : Demande de rendre la chose et de reprendre le prix.
+= Action estimatoire : Demande de garder la chose et de réduire le prix.
+= Contrat d’entreprise : Contrat par lequel un indépendant fait un travail pour un client.
+= Sous-traitance : Fait de confier une partie du travail promis à un autre entrepreneur.
+= Réception : Acte par lequel le client accepte l’ouvrage.
+
+!retenir La mauvaise couleur, c’est la conformité. Le défaut invisible, c’est le vice. Et un travail fait pour vous seul n’est plus une simple vente.
+
+# Protéger le consommateur | 4
+
+Un samedi, un homme sonne chez Mme Klein, 79 ans. Trois heures plus tard, elle a signé pour 9 000 € de fenêtres. Le contrat dit : « Aucune annulation possible. » Mme Lorentz lit la phrase et sourit. Elle ne vaut rien.
 
 ## Qui est qui ?
 
-| Personne | Rôle |
-| Magistrat du siège | Il juge, assis. Il est indépendant |
-| Magistrat du parquet, ou procureur | Il demande l’application de la loi, debout |
-| Greffier | Il garde les dossiers et prouve ce qui s’est passé |
-| Avocat | Il conseille et défend |
-| Commissaire de justice | Il remet les actes et fait exécuter les décisions |
-| Notaire | Il écrit des actes authentiques |
+L’article liminaire du Code de la consommation définit les rôles.
 
-## Combien faut-il demander ?
+| Personne | Définition | Exemple |
+| Consommateur | **Personne physique** qui agit à des fins étrangères à son activité professionnelle | Mme Klein achète des fenêtres pour sa maison |
+| Non-professionnel | **Personne morale** qui n’agit pas à des fins professionnelles | Un syndicat de copropriétaires |
+| Professionnel | Personne physique ou morale qui agit dans le cadre de son activité, même par un représentant | Le vendeur de fenêtres, Nora pour son four |
 
-| Montant de la demande civile | Avocat obligatoire au tribunal judiciaire ? | Appel possible ? |
-| 5 000 € ou moins | Non | Non, en principe |
-| De 5 000 € à 10 000 € | Non | Oui |
-| Plus de 10 000 € | Oui, en principe | Oui |
+Le non-professionnel profite de certaines protections, comme les clauses abusives. Un petit professionnel aussi, parfois : un contrat signé **hors établissement**, dont l’objet n’entre pas dans son activité principale, donne droit à la rétractation s’il emploie **cinq salariés au plus** (article L. 221-3). Nora est concernée quand on lui vend une alarme au milieu du service.
 
-!attention [Un seuil en discussion] En 2026, un projet de décret veut relever la limite de l’appel. Vérifiez le chiffre en vigueur au moment de votre examen.
+## Informer avant de vendre
 
-## Aller vite : référé et injonction de payer
+Avant le contrat, le professionnel donne de façon **lisible et compréhensible** : les caractéristiques essentielles, le prix, le délai de livraison, son identité, les garanties, le médiateur (article L. 111-1). C’est à lui de prouver qu’il l’a fait.
 
-Le **référé** est une procédure rapide pour les situations urgentes ou évidentes. Le juge prend une mesure provisoire, par exemple faire cesser un trouble.
+## Changer d’avis : la rétractation
 
-L’**injonction de payer** sert à réclamer une facture claire. Le créancier demande au juge une ordonnance, sans audience. Le débiteur la reçoit et peut contester. Cette procédure a été réformée au 1er septembre 2026.
+Pour un contrat conclu **à distance** ou **hors établissement**, le consommateur a **quatorze jours** pour renoncer, sans motif et sans pénalité (article L. 221-18). Le délai court :
 
-Une loi du 23 avril 2026 ajoute une voie pour les factures **entre commerçants** que personne ne conteste : le débiteur reçoit un commandement de payer, et le titre peut être rendu exécutoire sans procès. Un décret doit en fixer les détails : vérifiez où il en est.
+- à partir de la **réception** du bien, pour une vente ;
+- à partir de la **signature**, pour un service.
 
-!exemple [Le bon outil] Une cliente doit 1 800 € à Nora depuis quatre mois et ne répond plus. Pas de dispute sur le montant : l’injonction de payer convient. Si la cliente disait « la prestation était mauvaise », il faudrait plutôt une conciliation, puis un procès normal.
+Si le professionnel n’a pas informé de ce droit, le délai est prolongé de **douze mois**. Il doit rembourser dans les quatorze jours. Pour une vente, il peut attendre d’avoir récupéré le bien ou la preuve de son envoi. Le client paie en général le retour.
 
-## Ce que coûte un procès
+Depuis le **19 juin 2026**, pour un contrat conclu en ligne, le site doit proposer une **fonction de rétractation** gratuite, visible, disponible pendant tout le délai, et envoyer un accusé de réception.
 
-- La contribution de 50 € pour saisir certains tribunaux, depuis mars 2026.
-- Les honoraires de l’avocat, libres et écrits dans une convention.
-- Les actes, les expertises, les frais d’exécution.
+**Pas de rétractation** pour un bien fabriqué sur mesure, périssable, descellé alors que l’hygiène l’interdit, pour un service entièrement exécuté avec l’accord du client, pour une nuit d’hôtel à date fixe. Et pas de rétractation, en principe, pour un achat **en magasin** : l’échange y est un geste commercial, sauf si l’enseigne l’a promis.
 
-Le perdant paie en général les **dépens**, c’est-à-dire les frais officiels. Le juge peut aussi lui faire payer une partie des honoraires de l’autre. Une personne aux revenus modestes peut demander l’**aide juridictionnelle**.
+!attention [Le démarchage] Chez le client, sauf exceptions, le professionnel ne peut pas prendre de paiement avant **sept jours**. Au téléphone, depuis le 11 août 2026, la prospection commerciale est en principe interdite sans **accord préalable** du consommateur, sauf si l’appel concerne un contrat en cours.
 
-## Choisir la voie amiable
+## Une garantie facile : la conformité
 
-%matrice Quelle solution pour quel conflit ? : Petit montant, on se parle encore = Conciliation, gratuite > Relation à garder, dossier sensible = Médiation > Accord déjà trouvé = Transaction écrite > Entreprises, technique, secret = Arbitrage
+La **garantie légale de conformité** s’applique à la vente d’un bien meuble par un professionnel à un consommateur (articles L. 217-3 et suivants). Le bien doit correspondre au contrat et à ce que l’on peut raisonnablement attendre. Elle vaut aussi pour les contenus numériques.
 
-?! Deux associés se disputent. Leur contrat contient cette phrase : « Tout litige sera tranché par un arbitre. » L’un d’eux saisit quand même le tribunal. Que va dire l’autre ?
-> Il va invoquer la **clause compromissoire**. Le tribunal doit en principe se déclarer incompétent.
-> L’arbitre rendra une sentence, qui a la force d’un jugement après une formalité simple.
+- **Durée :** deux ans à partir de la délivrance.
+- **Preuve :** le défaut qui apparaît est **présumé** exister dès le départ, pendant vingt-quatre mois, ou douze mois pour un bien d’occasion.
+- **Choix :** réparation ou remplacement, sans frais, dans les **trente jours**. Le vendeur peut refuser une solution impossible ou au coût disproportionné.
+- **À défaut :** réduction du prix, ou résolution si le défaut n’est pas mineur.
+- **Bonus :** un bien réparé gagne six mois de garantie.
 
-? Qui demande l’application de la loi au nom de la société dans un procès pénal ?
-+ Le procureur
-~ Le greffier
-~ Le commissaire de justice
-> Le procureur fait partie du parquet. Il ne juge pas : il demande.
+Le consommateur garde le choix d’utiliser les **vices cachés**, plus utiles quand les deux ans depuis la livraison sont passés. La garantie **commerciale**, souvent payante, s’ajoute. Elle ne remplace jamais la garantie légale.
 
-= Référé : Procédure rapide pour obtenir une mesure provisoire.
-= Injonction de payer : Procédure simple pour réclamer une somme qui n’est pas contestée.
-= Dépens : Frais officiels du procès, payés en général par le perdant.
-= Clause compromissoire : Clause qui confie d’avance les litiges à un arbitre.
+## Les clauses abusives
 
-!retenir Un bon juriste gagne souvent son procès avant qu’il commence, autour d’une table.
+Une clause est **abusive** si elle crée, au détriment du consommateur ou du non-professionnel, un **déséquilibre significatif** entre les droits et obligations (article L. 212-1).
 
-# La personne et ses biens | 2
+| Liste | Effet | Exemple |
+| **Noire** (R. 212-1) | Toujours abusive, sans discussion | Supprimer le droit à réparation du consommateur en cas de manquement du professionnel |
+| **Grise** (R. 212-2) | Présumée abusive. Le professionnel peut prouver le contraire | Imposer une indemnité manifestement disproportionnée au client |
+| Aucune liste | Le juge apprécie | Toute autre clause déséquilibrée |
 
-Pour le droit, vous existez depuis votre naissance, à condition d’être né vivant et viable. Vous avez un nom, un domicile, un état civil. Et un patrimoine, même vide. On peut être sans un sou et avoir un patrimoine : un sac vide reste un sac.
+La clause est **réputée non écrite**. Le contrat continue s’il peut vivre sans elle. Le juge doit l’écarter de lui-même quand elle apparaît dans le dossier. Le prix et l’objet principal ne sont pas contrôlés, s’ils sont rédigés clairement.
 
-## Les attributs d’une personne
+« Aucune annulation possible », dans le contrat de Mme Klein, contredit un droit d’ordre public. La clause est sans effet.
 
-| Attribut | Personne physique | Personne morale |
-| Se nommer | Nom et prénom | Dénomination sociale |
-| Se situer | Domicile, le lieu du principal établissement | Siège social |
-| Appartenir | Nationalité | Nationalité, en général celle du siège |
-| Agir | Seule, si elle est capable | Par son représentant légal |
-| Finir | Décès | Dissolution, puis liquidation |
+## Les pratiques interdites
 
-## Protéger un proche
+**La pratique trompeuse** (article L. 121-1 et suivants) repose sur une fausse information ou crée une confusion, et peut pousser le client à acheter : fausse remise, faux avis, faux label. Elle peut aussi naître d’une **omission**. Peine de base : deux ans de prison et 300 000 € d’amende, avec des aggravations.
 
-%pyramide Les protections, de la plus forte à la plus légère : Tutelle, on agit pour la personne > Habilitation familiale > Curatelle, on agit avec elle > Sauvegarde de justice, on surveille
+**La pratique agressive** (article L. 121-6) utilise des sollicitations répétées et insistantes, ou une contrainte. Refuser de quitter la maison avant la signature en est un cas type. Le contrat est **nul**.
 
-Chacun peut préparer l’avenir avec un **mandat de protection future** : on choisit à l’avance la personne qui s’occupera de nos affaires si l’on ne peut plus le faire.
+**L’abus de faiblesse** (article L. 121-8) consiste à profiter de l’état de faiblesse ou d’ignorance d’une personne pour lui faire souscrire un engagement, quand elle n’était pas en mesure d’en comprendre la portée ou qu’elle a subi une contrainte. Peine : trois ans et 375 000 €. Le contrat est nul. Le Code pénal punit aussi l’abus frauduleux de l’état de faiblesse, en dehors de toute relation commerciale.
 
-!exemple [Trois achats, trois réponses] Tom a 15 ans. Il achète un pain : acte courant, valable. Il achète un scooter à 2 500 € : ses parents devaient intervenir, l’achat peut être annulé. Il accepte une donation d’immeuble : ce sont ses représentants qui acceptent pour lui.
+La **DGCCRF** contrôle, avertit et sanctionne.
 
-## Classer les biens
+## Sortir et se défendre
 
-| Question | Réponse oui | Réponse non |
-| Peut-il se déplacer sans dommage ? | Meuble | Immeuble |
-| Peut-on le toucher ? | Corporel | Incorporel |
-| Disparaît-il quand on s’en sert ? | Consomptible, comme du thé | Non consomptible, comme une tasse |
-| Peut-on le remplacer par un pareil ? | Fongible, comme des billets | Non fongible, comme un tableau unique |
+- **La reconduction tacite.** Le professionnel d’un service doit rappeler par écrit, entre trois mois et un mois avant la date limite, que le client peut ne pas renouveler. Sinon, le client part gratuitement à tout moment (article L. 215-1).
+- **La résiliation en ligne.** Un contrat conclu ou proposé en ligne se résilie en ligne.
+- **Le médiateur** est gratuit pour le consommateur.
+- **L’action de groupe.** Une association peut agir pour des personnes placées dans une situation semblable. Une loi du 30 avril 2025 a réuni les anciens régimes et élargi les domaines, avec huit tribunaux spécialisés.
 
-Un objet mobile attaché durablement à un immeuble ou placé là pour son exploitation devient un **immeuble par destination** : les cuves d’un vigneron, par exemple. Elles partent avec le domaine, sauf accord contraire.
+? Un client achète un pull en boutique. Il rentre chez lui et n’aime plus la couleur. Que dit la loi ?
++ Pas de droit de rétractation, sauf promesse du magasin
+~ Quatorze jours pour rendre
+~ Deux ans pour rendre
+> La rétractation vise les contrats à distance et hors établissement.
 
-?! Un hôtelier vend son immeuble. L’acte ne dit rien sur le comptoir scellé au sol et sur les lits. Que garde l’acheteur ?
-> Le comptoir scellé est attaché durablement : il est immeuble par destination et part avec les murs.
-> Les lits demandent réflexion. S’ils étaient placés par le propriétaire pour l’exploitation de l’hôtel, l’acheteur peut soutenir la même idée. D’où l’intérêt d’une **liste** dans l’acte de vente.
+? Un téléphone neuf, vendu par un professionnel à un étudiant, tombe en panne au bout de quinze mois. Qui doit prouver l’origine du défaut ?
++ Le vendeur, s’il veut échapper à la garantie
+~ L’étudiant
+~ Un médiateur
+> Pendant vingt-quatre mois, le défaut est présumé exister depuis la délivrance.
 
-? Une personne sans argent et avec des dettes a-t-elle un patrimoine ?
-+ Oui, avec plus de passif que d’actif
-~ Non, il faut posséder quelque chose
-~ Non, il faut être majeur
-> Toute personne a un patrimoine, même vide ou négatif.
+?! Reprenez le dossier de Mme Klein. Le vendeur est venu sans rendez-vous, est resté trois heures et a refusé de partir. Il a pris un chèque de 3 000 € le jour même. Le contrat ne parle pas de rétractation. Les fenêtres sont fabriquées sur mesure, mais la fabrication n’a pas commencé. Vingt-cinq jours ont passé. Donnez tous les arguments.
+> **Contrat hors établissement.** Mme Klein est consommatrice, le vendeur est professionnel.
+> **Information.** Le droit de rétractation n’est pas mentionné : le contrat encourt la nullité, et le délai est en principe prolongé de douze mois.
+> **L’obstacle du sur-mesure.** Le vendeur dira que la rétractation est exclue pour les biens sur mesure. L’argument est sérieux. Il faut donc d’autres fondements.
+> **Paiement.** Prendre un chèque avant sept jours est interdit.
+> **Pratique agressive.** Refuser de partir malgré la demande : contrat nul.
+> **Abus de faiblesse.** Âge, pression, durée. À prouver par un certificat médical et des témoignages.
+> **Stratégie.** Lettre recommandée, opposition au chèque dans les seuls cas permis par la loi, signalement à la DGCCRF, demande de nullité. Une association de consommateurs peut l’aider.
 
-= Domicile : Lieu où une personne a son principal établissement.
-= Immeuble par destination : Meuble rattaché à un immeuble par son usage ou sa fixation.
-= Bien fongible : Bien que l’on peut remplacer par un autre semblable.
-= Mandat de protection future : Contrat par lequel on choisit d’avance qui nous aidera.
+?! Un site vend un abonnement à une salle de sport. Clauses : 1. « Le club peut modifier seul le prix et la durée. » 2. « Le club n’est pas responsable des blessures causées par ses machines. » 3. « L’abonnement coûte 39 € par mois. » Lesquelles attaquer ?
+> **Clause 1.** Elle réserve au professionnel le droit de modifier seul des éléments essentiels : liste noire. Réputée non écrite.
+> **Clause 2.** Elle supprime le droit à réparation du consommateur en cas de manquement du professionnel : liste noire aussi.
+> **Clause 3.** Elle concerne le prix. Claire et compréhensible, elle échappe au contrôle.
+> **Effet.** L’abonnement continue à 39 €, sans les clauses 1 et 2.
 
-!retenir Une personne a des attributs. Une chose a des caractéristiques. Ne mélangez jamais les deux questions.
+= Consommateur : Personne physique qui agit hors de son activité professionnelle.
+= Non-professionnel : Personne morale qui n’agit pas à des fins professionnelles.
+= Contrat hors établissement : Contrat conclu hors du lieu habituel du professionnel, par exemple au domicile.
+= Droit de rétractation : Droit de changer d’avis sans motif pendant quatorze jours.
+= Garantie légale de conformité : Garantie de deux ans due au consommateur par le vendeur professionnel.
+= Clause abusive : Clause qui crée un déséquilibre significatif au détriment du client.
+= Pratique commerciale trompeuse : Pratique fondée sur une information fausse ou une omission.
+= Abus de faiblesse : Fait de profiter de la vulnérabilité d’une personne pour la faire s’engager.
 
-# Entreprendre en son nom | 2
+!retenir Quatorze jours pour changer d’avis à distance, deux ans pour la conformité. Et contre une clause abusive : une gomme, pas une bombe.
 
-Nora aurait pu créer une société. Elle a choisi l’entreprise individuelle : simple, rapide, sans capital. Ce choix a un prix et une protection. Les deux méritent une page.
+# Les sûretés | 4
 
-## La carte des entrepreneurs
+La banque prête 40 000 € à Nora. « Et si vous ne payez pas ? » demande le banquier. Il ne cherche pas à être méchant. Il cherche une deuxième poche. Cette deuxième poche s’appelle une **sûreté**.
 
-| | Commerçant | Artisan | Libéral |
-| Texte de base | Code de commerce | Liste officielle de métiers | Loi sur les professions libérales |
-| Registre | RNE et RCS | RNE | RNE |
-| Tribunal pour un litige entre pairs | Commerce | Commerce, pour l’activité artisanale | Judiciaire en principe |
-| Preuve entre pairs | Libre | Libre entre commerçants et artisans | Écrit au-dessus de 1 500 € |
+## Pourquoi une sûreté ?
 
-## Les devoirs du commerçant
+Le créancier chirographaire partage ce qui reste. Une **sûreté** lui donne un avantage. Il y en a deux familles.
 
-1. Être inscrit et mettre à jour ses informations.
-2. Tenir une comptabilité et garder les pièces dix ans.
-3. Émettre des factures et respecter les délais de paiement.
-4. Respecter la concurrence et les consommateurs.
-5. Déclarer ses difficultés à temps : quand on ne peut plus payer ses dettes échues, on doit demander l’ouverture d’une procédure dans les 45 jours.
+| | Sûreté personnelle | Sûreté réelle |
+| Idée | Une **personne** de plus répond de la dette | Un **bien** répond en priorité de la dette |
+| Exemples | Cautionnement, garantie autonome | Hypothèque, gage, nantissement, réserve de propriété |
+| Faiblesse | Cette personne peut devenir pauvre | Le bien peut perdre sa valeur |
 
-## Que devient la protection dans la vraie vie ?
+L’ordonnance du **15 septembre 2021** a modernisé la matière. Elle s’applique en principe aux sûretés constituées depuis le **1er janvier 2022**.
 
-La séparation des patrimoines ne demande aucune formalité. Mais ses limites comptent autant que son principe.
+## Le cautionnement
 
-- **Le bien mixte :** une camionnette sert au salon et à la famille. Si elle est utile à l’activité, elle peut être visée. Il faut prouver l’usage réel.
-- **La renonciation :** elle vaut pour un créancier et une dette. Elle doit contenir des mentions précises.
-- **La fin de l’activité :** quand l’entrepreneur arrête, les deux patrimoines se réunissent. Les règles de protection de la résidence continuent pour les dettes nées avant.
+Par le **cautionnement**, une personne, la **caution**, s’engage envers le créancier à payer la dette du débiteur si celui-ci ne le fait pas (article 2288). C’est un contrat **unilatéral** entre la caution et le créancier. Le débiteur peut même l’ignorer.
 
-!scene [Dans le bureau de la banque] Le conseiller tend une feuille : « Une simple formalité. » Nora lit : renonciation à la séparation des patrimoines. Elle répond : « Je prends sept jours, comme la loi me le permet. » Le lendemain, la banque propose un nantissement du matériel à la place. Prendre du temps est aussi une compétence juridique.
+Il est **accessoire** : sans dette valable, pas de cautionnement. La caution ne doit jamais plus que le débiteur. Elle peut opposer au créancier les exceptions du débiteur, comme la prescription ou un paiement.
 
-## La famille : lire avant de signer
+**Simple ou solidaire ?**
 
-| Situation | Qui a gagné quoi ? | Le risque pour l’autre |
-| Mariés sans contrat | Les gains sont communs | Les biens communs professionnels peuvent être visés |
-| Séparation de biens | Chacun garde ses gains | Faible, sauf caution signée |
-| Participation aux acquêts | Chacun gère seul, puis on partage l’enrichissement | Une somme à payer à la fin |
-| Communauté universelle | Presque tout est commun | Élevé |
+| | Caution simple | Caution solidaire |
+| Ordre | Elle peut dire : « Saisissez d’abord le débiteur. » C’est le bénéfice de **discussion** | Le créancier peut l’attaquer tout de suite |
+| Plusieurs cautions | Elle peut demander de diviser : bénéfice de **division** | Chacune peut devoir le tout |
+| En pratique | Rare | La règle des banques |
 
-Un couple peut changer de régime pendant le mariage, avec l’aide d’un notaire, si c’est dans l’intérêt de la famille.
+**La mention.** Une caution **personne physique** doit écrire elle-même qu’elle s’engage à payer au créancier ce que lui doit le débiteur en cas de défaillance, dans la limite d’un **montant en principal et accessoires, exprimé en toutes lettres et en chiffres**. En cas de différence, la somme en lettres l’emporte. Si elle est solidaire, elle reconnaît qu’elle ne peut pas exiger que l’on poursuive d’abord le débiteur. Sans la mention, le cautionnement est **nul** (article 2297). Une mention électronique est possible, si seule la caution a pu l’écrire.
 
-?! Sami travaille tous les jours au salon depuis deux ans, sans déclaration ni salaire. Nora et lui se séparent. Que peut-il demander ?
-> L’activité est régulière et professionnelle. Nora devait déclarer un statut. En l’absence de choix, il est considéré comme **conjoint salarié**.
-> Il peut réclamer un salaire pour la période non prescrite, soit trois ans au plus en matière de salaires, et des droits sociaux.
-> Conseil : le statut se déclare au guichet unique dès le premier jour.
+**Les devoirs du créancier professionnel** envers une caution personne physique :
 
-? Un commerçant ne peut plus payer ses dettes échues. Quel délai a-t-il pour demander l’ouverture d’une procédure ?
-+ 45 jours
-~ 6 mois
-~ 2 ans
-> C’est le délai après la cessation des paiements. Le dépasser peut coûter cher au dirigeant.
+1. **La proportionnalité.** Si l’engagement était manifestement disproportionné aux revenus et au patrimoine de la caution **au jour de la signature**, il est **réduit** à ce qu’elle pouvait assumer ce jour-là (article 2300).
+2. **La mise en garde**, quand le prêt est inadapté aux capacités du débiteur (article 2299). Sinon, il perd son droit à hauteur du préjudice de la caution.
+3. **L’information annuelle**, avant le 31 mars, sur ce qui reste dû. Sinon, il perd les intérêts et pénalités de la période (article 2302).
+4. **L’alerte** au premier incident de paiement non régularisé (article 2303).
 
-= Cessation des paiements : Situation où l’on ne peut plus payer ses dettes échues avec l’argent disponible.
-= RNE : Registre national des entreprises, où toutes les activités sont inscrites.
-= Bien utile à l’activité : Bien qui sert à l’exercice de la profession.
+**Après avoir payé**, la caution se retourne contre le débiteur. Par un recours **personnel** (article 2308), elle réclame tout, avec intérêts et frais. Par un recours **subrogatoire** (article 2309), elle prend la place du créancier avec ses garanties. S’il y a d’autres cautions, elle réclame à chacune sa part.
 
-!retenir La loi protège l’entrepreneur. Sa propre signature est son plus grand danger.
+!exemple [Lucas dit oui trop vite] Lucas gagne 1 600 € par mois, n’a aucune épargne et se porte caution pour 40 000 €. Deux ans plus tard, la banque lui réclame tout. Deux questions : la mention est-elle complète ? L’engagement était-il proportionné ? Si la réponse à la seconde est non, le juge le réduit au montant que Lucas pouvait supporter.
 
-# Les droits sur les biens | 3
+**La garantie autonome** est plus dangereuse. Le garant paie une somme convenue, à la première demande, **sans pouvoir discuter** la dette d’origine (article 2321). On la trouve surtout dans le commerce international. La **lettre d’intention** est plus légère : on s’engage à soutenir le débiteur, sans promettre de payer.
 
-Une maison, trois personnes, trois droits différents : la grand-mère qui y vit, la fille qui en héritera, le voisin qui traverse le jardin pour rejoindre la route. Personne ne ment en disant « j’ai un droit ici ».
+## L’hypothèque
 
-## Découper la propriété
+L’**hypothèque** est un droit réel sur un **immeuble**, sans que le propriétaire en soit privé. Il continue d’y habiter.
 
-| Personne | Droit | Pouvoirs |
-| Grand-mère | Usufruit | Habiter, louer, garder les loyers |
-| Fille | Nue-propriété | Vendre sa nue-propriété, attendre |
-| Voisin | Servitude de passage | Passer, rien de plus |
+Elle est **conventionnelle**, par acte **notarié** ; **légale**, donnée par un texte ; ou **judiciaire**, ordonnée pour protéger un créancier. Elle doit être **publiée** au fichier immobilier. Le rang dépend de la date : le premier inscrit est le premier payé.
 
-L’usufruitier doit **rendre la chose** en bon état. Pour vendre toute la maison, la grand-mère et la fille doivent signer ensemble. Pour un bail commercial, l’usufruitier a besoin de l’accord du nu-propriétaire, car ce bail engage longtemps.
+Elle donne un **droit de préférence** sur le prix, et un **droit de suite** : si l’immeuble est vendu, le créancier peut encore le saisir chez l’acheteur.
 
-## Sortir de l’indivision
+## Le gage et le nantissement
 
-%flux Quand on ne s’entend plus : Discuter > Racheter une part > Vendre ensemble > Demander le partage au juge
+| | Gage | Nantissement |
+| Bien | Meuble **corporel** : stock, machine, voiture | Meuble **incorporel** : créance, fonds de commerce, parts sociales |
+| Forme | Écrit, avec la dette, le bien, sa quantité et sa nature | Écrit, et règles propres à chaque bien |
+| Publicité | Remise du bien au créancier, ou inscription sur un registre | Inscription, ou notification au débiteur pour une créance |
+| Le débiteur garde-t-il l’usage ? | Oui, si le gage est sans dépossession | Oui, en général |
 
-Une **convention d’indivision** peut organiser la vie commune : un gérant, des règles de vote, une durée. Elle dure cinq ans au plus si elle a une durée fixée, et peut être renouvelée.
+Le **nantissement du fonds de commerce** est inscrit au registre des sûretés mobilières, dans les trente jours de l’acte. Il ne couvre pas les marchandises, qui doivent pouvoir être vendues. Nora peut continuer à travailler.
 
-!exemple [Trois héritiers] Immeuble de 300 000 €, trois parts égales. Lina veut garder l’immeuble. Elle verse 100 000 € à chacun des deux autres. Elle devient seule propriétaire. Cette somme s’appelle une **soulte**.
+**En cas de non-paiement**, le créancier a trois voies : faire **vendre** le bien aux enchères, demander au juge de le lui **attribuer**, ou appliquer un **pacte commissoire**, clause qui lui donne le bien automatiquement, à sa valeur fixée par un expert. Si le bien vaut plus que la dette, il rend la différence. Ces clauses sont interdites pour la résidence principale du débiteur et le crédit à la consommation.
 
-## Le voisin, ce mystère
+## La réserve de propriété
 
-| Situation | Que dit la règle ? |
-| Les branches du voisin dépassent chez moi | Je demande qu’il les coupe. Je ne les coupe pas moi-même |
-| Ses racines et ses ronces entrent chez moi | Je peux les couper à la limite du terrain |
-| Son coq chante à l’aube à la campagne | Il faut un trouble anormal. Les bruits habituels de la campagne sont protégés |
-| Il fait des travaux de nuit pendant un mois | Trouble anormal probable |
+Le vendeur garde la propriété jusqu’au **paiement complet** (article 2367). La clause est écrite et acceptée au plus tard à la livraison. Si l’acheteur fait faillite, le vendeur **revendique** la marchandise retrouvée en nature, dans les **trois mois** de la publication du jugement d’ouverture, au lieu d’attendre avec les autres.
 
-Celui qui s’installe près d’une activité déjà existante et légale ne peut pas en principe se plaindre de son bruit normal.
+Le **droit de rétention** permet aussi à un garagiste de garder la voiture jusqu’au paiement de la réparation. Il est simple, gratuit, et souvent très convaincant.
 
-## Quand l’État a besoin du terrain
+## Et les privilèges ?
 
-%flux L’expropriation : Enquête publique > Déclaration d’utilité publique > Recherche d’un accord > Juge de l’expropriation > Indemnité payée > Transfert
+Le **privilège** est une préférence donnée par la **loi** à cause de la qualité de la créance : une partie des salaires, les frais de justice, les impôts. Personne ne le signe. Le salarié impayé passe donc avant la banque, pour certaines sommes.
 
-?! Un propriétaire entre dans un champ depuis 32 ans, le cultive, paie les frais, met une clôture. Le champ appartient, sur le papier, à un cousin parti à l’étranger. Que peut-il faire ?
-> Il peut demander au juge de constater la **prescription acquisitive** de trente ans.
-> Il doit prouver une possession continue, paisible, publique et sans équivoque, comme un vrai propriétaire. Factures, photos et témoins l’aideront.
+%matrice Quelle sûreté pour quel bien ? : Un appartement = hypothèque > Une machine = gage sans dépossession > Un fonds de commerce = nantissement > Des marchandises vendues à crédit = réserve de propriété
 
-? L’usufruitier peut-il vendre toute la maison sans le nu-propriétaire ?
-+ Non
-~ Oui, s’il garde l’argent de côté
-~ Oui, s’il y habite
-> Il ne peut vendre que son usufruit. La maison entière demande les deux signatures.
+? Une caution solidaire reçoit une demande de paiement. Elle répond : « Allez d’abord voir le débiteur. » Que vaut sa réponse ?
++ Rien, elle a renoncé au bénéfice de discussion
+~ Elle bloque la banque un an
+~ Elle annule la dette
+> C’est exactement ce que la solidarité retire.
 
-= Soulte : Somme versée pour compenser un partage inégal.
-= Possession : Fait de se comporter comme le propriétaire d’un bien.
-= Démembrement : Partage de la propriété entre usufruitier et nu-propriétaire.
+? Quel acte crée une hypothèque conventionnelle ?
++ Un acte notarié
+~ Une lettre signée
+~ Un simple accord oral
+> L’hypothèque est un contrat solennel, puis elle est publiée.
 
-!retenir On ne demande pas « à qui est-ce ? », mais « qui a quel pouvoir, et jusqu’à quand ? ».
+?! La banque prête 40 000 € à Nora, avec le cautionnement solidaire de Lucas, rédigé ainsi de sa main : « Je me porte caution de ma sœur pour 40 000 €. » Lucas gagnait 1 600 € par mois. La banque ne lui a jamais écrit. Nora ne paie plus : il reste 28 000 €, dont 2 000 € d’intérêts et pénalités. Construisez la défense de Lucas, dans le meilleur ordre.
+> **1. Nullité.** La mention ne dit pas qu’il paiera en cas de défaillance, n’écrit pas le montant en toutes lettres, ne parle pas des accessoires, ni de la renonciation au bénéfice de discussion. L’article 2297 permet de demander la nullité. Si elle est prononcée, il ne doit rien.
+> **2. Disproportion.** À titre subsidiaire : au jour de la signature, 40 000 € représentent plus de deux ans de revenus, sans épargne. L’engagement est réduit à ce qu’il pouvait supporter (article 2300).
+> **3. Mise en garde.** Si le prêt était inadapté aux capacités de Nora, la banque devait l’avertir.
+> **4. Information.** Aucune lettre annuelle : la banque perd les intérêts et pénalités concernés, jusqu’à 2 000 €.
+> **5. Recours.** S’il paie malgré tout, il se retourne contre Nora.
 
-# Protéger et se défendre | 3
+?! Un grossiste veut vendre à crédit 30 000 € de vaisselle à un restaurant fragile. Il hésite entre une hypothèque sur l’appartement du dirigeant, une caution et une réserve de propriété. Comparez et conseillez.
+> **Hypothèque.** Solide, mais notaire, frais, publicité, et le dirigeant refusera peut-être. Disproportionnée pour cette somme.
+> **Caution du dirigeant.** Rapide, efficace s’il a des biens. Il faut la mention, la proportionnalité et l’information.
+> **Réserve de propriété.** Gratuite, efficace même en cas de faillite, si la vaisselle est encore là et identifiable. Sa limite : la casse et l’usure.
+> **Conseil.** La réserve de propriété, écrite dans les conditions acceptées avant la livraison, plus une caution limitée. Demander aussi un acompte : le meilleur risque est celui que l’on ne prend pas.
 
-Une bonne idée voyage vite. En une soirée, une photo peut faire le tour du monde, et une copie sortir d’une usine. Le droit ne protège pas l’idée. Il protège sa **forme**, son **nom** ou sa **technique**.
+= Sûreté : Garantie qui protège un créancier contre le non-paiement.
+= Caution : Personne qui s’engage à payer si le débiteur ne paie pas.
+= Bénéfice de discussion : Droit de la caution simple de demander que l’on poursuive d’abord le débiteur.
+= Recours subrogatoire : Action de celui qui a payé et prend la place du créancier.
+= Hypothèque : Droit réel sur un immeuble qui garantit une dette.
+= Droit de suite : Pouvoir de saisir le bien, même entre les mains d’un autre.
+= Droit de préférence : Pouvoir d’être payé avant d’autres créanciers.
+= Gage : Garantie sur un meuble corporel.
+= Nantissement : Garantie sur un meuble incorporel.
+= Pacte commissoire : Clause qui attribue le bien au créancier impayé.
 
-## Choisir sa protection
+!retenir Une personne ou un bien. Pour la caution : la mention, la proportion, l’information. Pour le bien : l’écrit, la publicité, le rang.
 
-%matrice Que voulez-vous protéger ? : Une technique nouvelle = Brevet > Un nom ou un logo = Marque > Une apparence = Dessin ou modèle > Une œuvre originale = Droit d’auteur
+# Deux responsabilités, un même accident | 5
 
-!attention [Une idée ne se dépose pas] « Un salon de thé avec des chats » est une idée. N’importe qui peut la reprendre. Le nom, le décor original, les recettes gardées secrètes, eux, peuvent être défendus.
+Un livreur roule trop vite et renverse Mme Klein. Sa jambe est cassée. La société veut qu’il soit puni. Mme Klein veut qu’on l’indemnise. Deux questions, deux responsabilités, parfois un seul procès.
 
-## Déposer une marque, pas à pas
+## Punir ou réparer ?
 
-1. Chercher si le signe est déjà pris, dans les bases de l’INPI et sur internet.
-2. Choisir les **classes** de produits et de services. La protection vaut seulement pour elles.
-3. Déposer en ligne et payer.
-4. Attendre la publication. Un propriétaire plus ancien peut s’opposer.
-5. Surveiller, utiliser, renouveler tous les dix ans.
+| | Responsabilité pénale | Responsabilité civile |
+| But | **Punir** celui qui a troublé la société | **Réparer** le dommage d’une victime |
+| Point de départ | Une **infraction** prévue par un texte | Un **dommage** |
+| Qui agit ? | Le ministère public | La victime |
+| Mesure | La gravité de la faute | L’étendue du dommage |
+| Résultat | Amende, prison, interdiction | Dommages-intérêts |
+| À qui va l’argent ? | À l’État | À la victime |
+| Assurance | Impossible pour la peine | Possible, parfois obligatoire |
 
-Une marque française protège en France. Une marque de l’Union européenne protège dans tous les États membres. Le dépôt se fait alors à l’office européen, à Alicante.
+On peut avoir l’une sans l’autre. Conduire sans ceinture est une infraction sans victime. Casser le vase d’un ami est une faute sans infraction. On peut aussi avoir les **deux** : le livreur a commis un délit de blessures involontaires et doit réparer.
 
-## Le secret, une autre stratégie
+## Les conditions de la responsabilité pénale
 
-Un brevet est **publié** : après vingt ans, tout le monde peut l’utiliser. Une recette gardée secrète ne se périme pas, mais elle n’est protégée que si l’entreprise prend de vraies mesures : accès limité, mots de passe, accords de confidentialité. C’est le **secret des affaires**.
+Une infraction a trois éléments.
 
-| | Brevet | Secret |
-| Durée | 20 ans | Tant que le secret tient |
-| Coût | Dépôt et taxes chaque année | Organisation interne |
-| Risque | La publication | La fuite, ou une découverte par un autre |
+1. **Légal** : un texte la prévoit. « Pas de crime, pas de peine sans loi. »
+2. **Matériel** : un acte, une omission, parfois une simple **tentative**.
+3. **Moral** : l’**intention**, ou dans certains cas l’imprudence.
 
-## Réagir à une copie
+Voler exige de vouloir prendre la chose d’autrui. Prendre par erreur un manteau identique au sien n’est pas un vol.
 
-%flux De la découverte à la réparation : Garder des preuves > Lettre au copieur > Saisie-contrefaçon avec un juge > Action au tribunal > Interdiction et réparation
+L’auteur peut être excusé par un trouble mental qui a supprimé son discernement, la contrainte, la légitime défense, l’état de nécessité. L’âge compte aussi. Le **complice**, qui aide ou provoque, est puni comme l’auteur.
 
-!exemple [La copie parfaite] Un concurrent vend « Tic-Tac Thé Metz ». Nora a déposé sa marque pour du thé. Même nom, mêmes produits : c’est une contrefaçon. Sans dépôt, elle devrait prouver la confusion dans l’esprit du client, avec des preuves plus difficiles à réunir.
+L’action publique se prescrit en principe par **un an** pour une contravention, **six ans** pour un délit, **vingt ans** pour un crime.
 
-?! Un salarié graphiste dessine un logo pendant son temps de travail. L’entreprise l’utilise. Trois ans après son départ, il réclame de l’argent. A-t-il une chance ?
-> Oui. Le salaire ne transfère pas automatiquement les droits d’auteur, sauf pour un logiciel.
-> L’entreprise aurait dû signer une **cession écrite**, avec les droits cédés, le lieu, la durée et l’usage. Elle devra sans doute négocier.
+## Quand les deux se croisent
 
-? Une marque n’a pas été utilisée depuis six ans. Quel est le risque ?
-+ La perdre, si un concurrent le demande
-~ Aucun, elle est payée pour dix ans
-~ Payer une amende
-> Après cinq ans sans usage sérieux, une demande de déchéance est possible.
+La victime peut choisir : demander réparation au juge **civil**, ou se constituer **partie civile** devant le juge **pénal**. Une fois la voie civile choisie, elle ne peut en principe plus passer au pénal pour la même demande.
 
-= Secret des affaires : Information de valeur, tenue secrète et protégée par des mesures sérieuses.
-= Déchéance de marque : Perte d’une marque, par exemple faute d’usage pendant cinq ans.
-= Cession de droits : Contrat écrit qui transfère des droits d’auteur.
+Si les deux juges sont saisis, l’autorité du pénal compte : le juge civil ne peut pas contredire ce que le juge pénal a certainement et nécessairement décidé sur l’existence du fait ou la culpabilité. Mais une relaxe pour une infraction d’imprudence n’empêche pas toujours une faute civile.
 
-!retenir Une idée ne se protège pas. Une forme, un nom, une technique, oui. Et la preuve se prépare le premier jour.
+## Contractuelle ou extracontractuelle ?
 
-# Le contrat, de la première phrase à la signature | 4
+À l’intérieur de la responsabilité civile, une nouvelle question se pose : y avait-il un **contrat** entre l’auteur et la victime, et le dommage vient-il de sa mauvaise exécution ?
 
-Un contrat n’est pas un papier. C’est un accord. Le papier sert de mémoire quand l’accord s’est transformé en dispute.
+| | Contractuelle | Extracontractuelle, ou délictuelle |
+| Situation | Le dommage vient d’un contrat valable, mal exécuté | Il n’y a pas de contrat, ou le dommage lui est étranger |
+| Textes | Articles 1231 et suivants | Articles 1240 et suivants |
+| Réparation | Seulement ce qui était **prévisible**, sauf dol ou faute lourde | **Intégrale** |
+| Clauses qui limitent | Possibles, dans certaines limites | Interdites |
+| Mise en demeure | En principe nécessaire | Jamais |
+| Juge | Aussi au lieu d’exécution | Aussi au lieu du dommage |
+| Prescription | 5 ans, 10 ans pour un dommage corporel | 5 ans, 10 ans pour un dommage corporel |
 
-## Anatomie d’un contrat
+La règle du **non-cumul** interdit de mélanger ou de choisir. Si les conditions du contrat sont réunies, la victime doit utiliser la responsabilité contractuelle, même si l’autre était plus généreuse.
 
-| Clause | À quoi sert-elle ? |
-| Objet | Ce que chacun doit faire |
-| Prix et paiement | Combien, quand, comment |
-| Durée | Fixe, ou sans terme |
-| Condition suspensive | Le contrat attend un événement, comme l’accord d’un prêt |
-| Condition résolutoire | Le contrat s’arrête si un événement arrive |
-| Confidentialité | Ce qu’on n’a pas le droit de répéter |
-| Responsabilité | Ce que l’on paie en cas de problème, et jusqu’où |
-| Loi et tribunal | Quel droit, quel juge |
+Des régimes spéciaux ignorent la frontière : produits défectueux, accidents de la circulation. Ils s’appliquent que la victime ait un contrat ou non.
 
-!exemple [La condition qui sauve] Nora signe l’achat du local « sous condition suspensive d’obtenir un prêt de 90 000 € ». La banque refuse. La vente ne se fait pas, et son dépôt est rendu. Sans cette ligne, elle devrait acheter, ou payer.
+!exemple [Trois victimes, un gâteau] Le gâteau de Nora contient un éclat de verre. Mme Klein, qui l’a acheté, a un contrat. Sa sœur, qui en mange une part, n’en a pas. Un passant glisse sur la crème tombée dans la rue : pas de contrat non plus. Même faute, trois raisonnements. Pour les deux premières, le régime des produits défectueux peut simplifier tout.
 
-## Contrat à durée fixe ou sans terme
+## Les trois piliers communs
 
-Un contrat **sans durée** peut être arrêté par chacun, avec un préavis. Personne n’est lié pour toujours. Un contrat **à durée fixe** va jusqu’au bout, sauf accord ou faute grave de l’autre.
+Toute responsabilité civile repose sur un triangle.
 
-## Signer sur un écran
+%flux Le triangle de la responsabilité : Un fait générateur > Un lien de causalité > Un dommage réparable > Réparation, sauf cause d’exonération
 
-Une signature électronique a la même valeur qu’une signature au stylo si elle **identifie** la personne et **garantit** que le texte n’a pas changé. Un simple nom tapé au bas d’un mail est une preuve plus fragile.
+Le chapitre suivant étudie le premier pilier. Voyons déjà les deux autres.
 
-## Les petites lignes
+## Le dommage réparable
 
-Les **conditions générales** ne lient l’autre partie que si elle les a connues et acceptées. En cas de conflit entre une clause spéciale et une clause générale, la spéciale l’emporte. En cas de doute, un contrat d’adhésion s’interprète contre celui qui l’a proposé.
+Le préjudice doit être :
 
-## Les principes en une image
+- **certain** : déjà réalisé, ou futur mais sûr. Un préjudice seulement possible n’est pas réparé. La **perte d’une chance** réelle l’est, en partie ;
+- **personnel** : la victime directe, ou un proche touché par **ricochet** ;
+- **légitime** : on n’indemnise pas la perte d’un trafic.
 
-%pyramide Trois idées qui portent tout le droit des contrats : Liberté, on choisit de s’engager > Force obligatoire, on tient parole > Bonne foi, on joue franc jeu
+| Sorte de préjudice | Exemple |
+| Matériel | Lunettes cassées, salaire perdu, frais de réparation |
+| Corporel | Blessure, incapacité, souffrance |
+| Moral | Chagrin, honneur, angoisse |
+| Écologique | Rivière polluée |
 
-?! Une société envoie un devis avec ses conditions au dos, écrites en gris clair. Le client signe seulement le recto. Une clause au dos prévoit une pénalité de 30 %. Est-elle valable ?
-> Il faut que le client ait pu connaître la clause et l’ait acceptée. Un texte peu lisible, sans renvoi au recto, est un mauvais départ pour la société.
-> Même connue, la pénalité pourrait être réduite par le juge si elle est clairement excessive.
-> Conseil : une phrase au-dessus de la signature, « j’ai lu et j’accepte les conditions au dos », et un texte lisible.
+!exemple [Chiffrer une chance perdue] À cause d’un retard fautif, une candidate manque un concours. Ses notes montrent qu’elle avait 40 % de chances de réussir. Le poste valait 30 000 €. On ne lui donne pas 30 000 €, mais une somme proche de 12 000 €. La chance vaut moins que le gain.
 
-? Un contrat de maintenance n’a pas de durée. Peut-on l’arrêter ?
-+ Oui, avec un préavis
-~ Non, il dure toujours
-~ Oui, sans prévenir
-> Les engagements perpétuels sont interdits. Mais on respecte un préavis, prévu ou raisonnable.
+Le **préjudice écologique** est réparable depuis 2016 (article 1246) : c’est une atteinte non négligeable à la nature elle-même, pas à une personne. L’État, l’Office français de la biodiversité, les communes et certaines associations peuvent agir. On répare d’abord **en nature** : replanter, dépolluer. L’affaire du pétrolier **Erika**, jugée en cassation le 25 septembre 2012, avait ouvert la voie.
 
-= Condition suspensive : Événement futur et incertain dont dépend le contrat.
-= Préavis : Temps à respecter entre l’annonce et la fin d’un contrat.
-= Conditions générales : Clauses préparées d’avance pour tous les clients.
+## Le lien de causalité
 
-!retenir Écrivez le contrat le jour où tout va bien, en pensant au jour où tout ira mal.
+Le fait doit être la **cause** du dommage. Deux théories s’opposent.
 
-# Quand le contrat déraille | 4
+- **L’équivalence des conditions** : tout fait sans lequel le dommage n’aurait pas eu lieu est une cause.
+- **La causalité adéquate** : seule compte la cause qui, normalement, produit ce genre de dommage.
 
-Retard, défaut, silence, mauvaise foi : les contrats ont leurs maladies. Les remèdes existent. Encore faut-il prendre le bon, dans le bon ordre.
+Les juges choisissent selon les cas, souvent avec générosité pour la victime. Un passant blessé par une voiture est mal soigné à l’hôpital : le conducteur peut répondre de l’ensemble.
 
-%flux Le bon ordre : Relire le contrat > Garder des preuves > Mettre en demeure > Attendre le délai > Choisir la sanction > Saisir le juge si nécessaire
+La causalité se prouve par tous moyens, y compris par des **présomptions** graves, précises et concordantes.
 
-## Choisir la sanction
+## S’exonérer
 
-| Mon but | Sanction adaptée | Je dois prouver |
-| Obtenir ce qui était prévu | Exécution forcée | Que c’est encore possible |
-| Le faire faire par un autre | Remplacement | La mise en demeure et un coût raisonnable |
-| Garder et payer moins | Réduction du prix | Le défaut d’exécution |
-| Arrêter tout | Résolution | Un manquement assez grave |
-| Être indemnisé | Dommages-intérêts | Le dommage et sa cause |
+L’auteur se libère, en tout ou en partie, s’il prouve :
 
-On peut combiner : arrêter le contrat **et** demander une réparation. On ne peut pas demander à la fois l’exécution et la résolution.
+- la **force majeure** : extérieure, imprévisible, irrésistible. Exonération totale ;
+- le fait d’un **tiers** : totale s’il a les traits de la force majeure. Sinon, l’auteur répare tout, puis se retourne contre le tiers ;
+- la **faute de la victime** : exonération **partielle**, ou totale si elle a les traits de la force majeure.
 
-## Compter la réparation
+La victime d’un dommage **corporel** est mieux protégée. L’assemblée plénière a jugé le 29 mai 2026 que l’organisateur professionnel d’une activité sportive ou de loisir qui n’a pas donné les consignes de sécurité ne peut pas demander un partage à cause de l’imprudence de la victime.
 
-La réparation comprend la **perte subie** et le **gain manqué**, dans la limite de ce qui était prévisible.
+? Un chauffeur de taxi freine trop fort. Son client se blesse. Le dommage vient-il d’un contrat ?
++ Oui, d’un contrat de transport, mais la loi sur les accidents de la circulation s’applique avant tout
+~ Non, jamais
+~ Oui, donc seule l’amende est possible
+> Le régime spécial de 1985 l’emporte sur la distinction. Le chapitre 35 l’explique.
 
-!exemple [Le buffet jamais livré] Nora avait payé 600 € au traiteur. Elle achète en urgence un autre buffet à 900 €. Trois clients annulent et elle perd 250 € de bénéfice prévisible. Elle demande : remboursement de 600 €, surcoût de 300 €, gain manqué de 250 €. Total : 1 150 €.
+? Une personne est relaxée d’une accusation de vol, faute d’intention. La victime peut-elle demander réparation au civil ?
++ Oui, si une faute civile distincte existe
+~ Non, jamais
+~ Oui, mais seulement une amende
+> Prendre un objet par négligence peut être une faute civile sans être un vol.
 
-## Pour une dette d’argent
+?! Un salarié d’une entreprise de nettoyage renverse un produit sur l’ordinateur d’un client pendant le service, le 4 mai. L’ordinateur vaut 1 500 €. Il contenait un projet valant 40 000 €, jamais sauvegardé. Le contrat limite la responsabilité à 2 000 €. Le client préfère invoquer l’article 1240 « pour tout obtenir ». Que répondez-vous ?
+> **Non-cumul.** Un contrat de nettoyage lie les parties et le dommage naît de son exécution. L’article 1240 est exclu entre elles.
+> **Régime.** Responsabilité contractuelle : seul le dommage prévisible est réparé. L’ordinateur l’est. Un projet de 40 000 € sans sauvegarde peut être jugé imprévisible, et la négligence du client peut réduire sa réparation.
+> **Clause.** Entre professionnels, une limite de 2 000 € est valable, sauf faute lourde, dol, ou si elle vide l’obligation essentielle.
+> **Conclusion.** 1 500 € pour l’appareil, et au plus 2 000 € en tout si la clause tient.
 
-Un paiement en retard se répare par des **intérêts**. Le taux légal est publié deux fois par an. Entre professionnels, le contrat prévoit un taux de pénalité, et le créancier a droit à 40 € de frais de recouvrement par facture.
+= Infraction : Acte interdit et puni par la loi.
+= Responsabilité civile : Obligation de réparer un dommage.
+= Responsabilité extracontractuelle : Responsabilité née en dehors d’un contrat.
+= Non-cumul : Interdiction de choisir la responsabilité extracontractuelle quand un contrat s’applique.
+= Préjudice par ricochet : Dommage subi par un proche de la victime directe.
+= Perte de chance : Disparition d’une possibilité réelle et sérieuse.
+= Préjudice écologique : Atteinte non négligeable à l’environnement lui-même.
+= Lien de causalité : Rapport de cause à effet entre un fait et un dommage.
 
-## Trois situations sans faute
+!retenir Le pénal regarde l’auteur, le civil regarde la victime. Puis demandez : y avait-il un contrat ? La réponse choisit les articles.
 
-| | Force majeure | Imprévision | Caducité |
-| Que se passe-t-il ? | Impossible d’exécuter | Possible, mais ruineux | Un élément essentiel disparaît |
-| Exemple | Tempête exceptionnelle | Prix de l’énergie multiplié par quatre | La licence indispensable est retirée |
-| Effet | On est libéré | On renégocie, puis le juge | Le contrat s’éteint pour l’avenir |
+# Par ma faute, par une chose, par un autre | 5
 
-?! Un imprimeur doit livrer 5 000 affiches le vendredi pour un festival du samedi. Il livre le lundi. Le contrat limite sa responsabilité à 50 €. Que peut dire le festival ?
-> L’obligation essentielle était de livrer **avant** le festival. Livrées après, les affiches ne servent plus.
-> Une clause qui réduit la réparation à 50 € vide cette obligation de son sens : l’article 1170 du Code civil permet de l’écarter.
-> Le festival peut demander la résolution, le remboursement et la réparation du dommage prévisible.
+Un pot de fleurs tombe d’un balcon. Un enfant casse une vitre. Un serveur brûle un client. Dans aucun de ces cas l’assureur ne demandera seulement « qui l’a voulu ? ». Il demandera « qui en répond ? ».
 
-? Que doit-on faire en premier face à un retard ?
-+ Relire le contrat, puis mettre en demeure
-~ Ne plus jamais répondre
-~ Demander tout de suite la prison
-> Une inexécution civile n’est pas un crime. La mise en demeure fait courir les délais et montre la bonne foi.
+## Le fait personnel
 
-= Gain manqué : Bénéfice que l’on aurait fait si le contrat avait été respecté.
-= Caducité : Fin d’un contrat valable, parce qu’un élément essentiel a disparu.
-= Taux légal : Taux d’intérêt fixé par l’État pour les retards de paiement.
+L’article 1240 du Code civil est le plus célèbre de la matière. Une **faute**, un **dommage**, un **lien**. L’article 1241 ajoute la négligence et l’imprudence.
 
-!retenir Un contrat malade se soigne avec un calendrier, des preuves et une lettre claire.
+La **faute** est un comportement qui s’écarte de celui d’une **personne raisonnable** placée dans la même situation. Violer une règle est une faute. Oublier une précaution élémentaire aussi. S’abstenir peut suffire, quand on devait agir.
 
-# Acheter, garantir, payer | 4
+L’intention n’est pas nécessaire. La conscience non plus : depuis l’assemblée plénière du 9 mai 1984, un très jeune enfant peut commettre une faute civile, et la personne atteinte d’un trouble mental doit réparer (article 414-3).
 
-Dans la vie d’un cabinet comptable, trois questions reviennent chaque semaine : peut-on rendre ce produit ? qui paie si le client coule ? et pourquoi la banque veut-elle encore une signature ?
+La **preuve** pèse sur la victime. C’est la faiblesse de ce régime. D’où l’invention des autres.
 
-## Le consommateur en quatre temps
+## Le fait des choses
 
-| Moment | Protection |
-| Avant d’acheter | Information claire, pratiques trompeuses interdites |
-| En signant | Clauses abusives effacées, prix affiché |
-| Juste après | 14 jours pour se rétracter, à distance ou après un démarchage |
-| Plus tard | Deux ans de garantie de conformité, vice caché |
+L’article 1242, alinéa 1er, dit que l’on répond aussi du dommage causé par les choses que l’on a **sous sa garde**. L’arrêt **Jand’heur** (Cass. ch. réunies, 13 février 1930) en a tiré un régime **sans faute**.
 
-!attention [Téléphone] Depuis le 11 août 2026, le démarchage commercial par téléphone est interdit sans accord préalable du consommateur, sauf pour un contrat en cours.
+Trois conditions.
 
-## Pratiques trompeuses ou agressives
+**Une chose.** N’importe laquelle : machine, chaise, ascenseur, liquide, dangereuse ou non. Les animaux, les bâtiments en ruine et les véhicules ont leurs propres règles.
 
-- **Trompeuse :** « Plus que deux articles » alors que le stock est plein. « Produit écologique » sans preuve.
-- **Agressive :** insister pendant quatre heures chez une personne âgée, menacer, bloquer la porte.
+**Un rôle actif.** Si la chose était en mouvement et a touché la victime, son rôle est **présumé**. Si elle était **immobile**, la victime doit prouver une position **anormale** ou un défaut : une marche invisible, un sol glissant, une baie vitrée sans signal.
 
-## Qui est payé d’abord ?
+**Un gardien.** L’arrêt **Franck** (Cass. ch. réunies, 2 décembre 1941) définit la garde par trois pouvoirs : **usage, direction et contrôle**. Le propriétaire est présumé gardien. Il peut prouver qu’il avait transféré ces pouvoirs, par exemple à un locataire. Le voleur devient gardien.
 
-Quand un débiteur ne peut pas payer tout le monde, l’ordre compte. Imaginons une vente d’immeuble pour 150 000 €.
+Le gardien ne se libère pas en prouvant qu’il a été prudent. Il lui faut la force majeure ou une faute de la victime. Prouver que « la cause est inconnue » ne suffit pas.
 
-| Créancier | Sa créance | Garantie | Il reçoit |
-| Banque A | 100 000 | Hypothèque de premier rang | 100 000 |
-| Banque B | 60 000 | Hypothèque de deuxième rang | 50 000 |
-| Fournisseur | 20 000 | Aucune | 0 |
+!exemple [Le sol mouillé] Un client glisse chez Nora. Le sol est immobile. Il doit montrer qu’il était anormalement glissant, par exemple mouillé sans panneau. Un ticket daté, une photo, un témoin feront la différence. Si le client a payé son thé, on discutera aussi d’une obligation de sécurité née du contrat.
 
-La banque B perd 10 000 €, le fournisseur tout. Voilà pourquoi le **rang** et la **garantie** se négocient.
+**Règles voisines.** Le propriétaire ou l’utilisateur d’un **animal** répond de ses dégâts (article 1243). Le propriétaire d’un **bâtiment** répond de sa ruine due à un défaut d’entretien ou de construction (article 1244).
 
-Certains créanciers passent avant les autres parce que la loi le décide : une partie des salaires, par exemple. On parle de **privilèges**.
+## Le fait d’autrui
 
-## Avant de signer une caution
+On répond parfois d’une autre personne.
 
-1. Lire le montant maximum et la durée.
-2. Vérifier : simple ou solidaire ?
-3. Comparer avec ses revenus et ses biens.
-4. Demander chaque année où en est la dette. La banque doit informer la caution.
-5. Prévenir son conjoint. En communauté, une caution signée seul n’engage pas les biens communs.
+| Qui répond ? | De qui ? | Conditions | S’exonérer |
+| Les **parents** | L’enfant mineur | Autorité parentale, fait dommageable de l’enfant, même sans faute | Force majeure ou faute de la victime |
+| Le **commettant**, l’employeur par exemple | Le **préposé**, comme le salarié | Lien de préposition, faute du préposé, lien avec les fonctions | Abus de fonctions, cause étrangère |
+| L’**artisan** | L’apprenti | Pendant qu’il est sous sa surveillance | Prouver qu’il n’a pas pu empêcher |
+| Celui qui **organise la vie** d’autrui | Personne placée, membre d’un club sportif pendant un match | Pouvoir d’organiser ou de contrôler | Selon le cas |
 
-?! Lucas est caution solidaire d’un prêt de 30 000 €. Nora a déjà remboursé 12 000 €, puis s’arrête. Combien la banque peut-elle demander à Lucas, et que peut-il faire ensuite ?
-> La banque peut lui demander ce qui reste dû : 18 000 €, plus les intérêts et frais prévus dans la limite de son engagement.
-> S’il paie, il peut se retourner contre Nora pour récupérer la somme. Il prend la place de la banque, avec ses garanties.
+**Les parents.** L’arrêt **Bertrand** (Cass. 2e civ., 19 février 1997) a posé une responsabilité de plein droit : prouver une bonne éducation ne sert à rien. L’assemblée plénière a jugé le 28 juin 2024 que les deux parents qui exercent l’autorité parentale répondent, même s’ils sont séparés et que l’enfant vit chez un seul. La loi du **23 juin 2025** a repris cette solution dans l’article 1242 : ils sont responsables de plein droit et **solidairement**, sauf si l’enfant a été confié à un tiers par une décision administrative ou judiciaire.
 
-? Un particulier vend sa voiture à un autre particulier. Un défaut grave et caché apparaît. Quel recours ?
-+ La garantie des vices cachés
-~ La garantie légale de conformité
-~ Le droit de rétractation
-> La garantie de conformité et la rétractation supposent un vendeur professionnel.
+**L’employeur.** Trois conditions : un lien de **préposition**, c’est-à-dire le pouvoir de donner des ordres ; une **faute** du salarié ; un lien avec ses **fonctions**.
 
-= Rang : Ordre dans lequel les créanciers garantis sont payés.
-= Privilège : Avantage donné par la loi à certains créanciers.
-= Pratique commerciale trompeuse : Présentation fausse ou ambiguë qui pousse à acheter.
+L’employeur se libère seulement si le salarié a commis un **abus de fonctions**, avec trois éléments réunis : il a agi **hors de ses fonctions**, **sans autorisation** et à des **fins étrangères** à ses attributions (Cass. ass. plén., 19 mai 1988). C’est très rare.
 
-!retenir Celui qui n’a pas de garantie passe en dernier, et il ne reste souvent que les miettes.
+Et le salarié ? L’arrêt **Costedoat** (Cass. ass. plén., 25 février 2000) le protège : s’il agit sans dépasser les limites de sa mission, il n’engage pas sa responsabilité envers les victimes. Exceptions : l’infraction **intentionnelle**, même commise sur ordre (Cass. ass. plén., 14 décembre 2001, **Cousin**), et l’abus de fonctions.
 
-# Réparer et prouver | 5
+%flux L’employeur doit-il payer ? : Lien de préposition ? > Faute du salarié ? > Pendant ou grâce au travail ? > Abus de fonctions prouvé ? > Non : l’employeur répare
 
-Un dommage est arrivé. Trois personnes s’accusent. Le juriste, lui, pose des questions simples et remplit un tableau.
+## Un tableau pour choisir
 
-## Le tableau qui évite les oublis
+%matrice Qui répond de quoi ? : Ma propre faute = 1240 et 1241, faute à prouver > Une chose que je garde = 1242 alinéa 1, sans faute > Mon enfant mineur = 1242, de plein droit > Mon salarié = 1242, faute du salarié seulement
 
-| Question | Exemple de réponse |
-| Quel dommage ? | Poignet cassé, 900 € de soins, 1 400 € de salaire perdu |
-| Un contrat existait-il ? | Oui : le client venait consommer |
-| Quel fait générateur ? | Sol mouillé, sans panneau |
-| Quel lien ? | La chute vient du sol, un témoin l’a vue |
-| Une cause d’exonération ? | Le client courait : peut-être une faute partielle |
-| Qui paie ? | Nora, puis son assurance |
+? Une rafale ordinaire fait tomber l’enseigne de Karim sur une voiture. Quel fondement est le plus simple pour la victime ?
++ Le fait de la chose
+~ La faute prouvée de Karim
+~ La nullité du contrat
+> Chose, rôle actif, garde : aucune faute à prouver. Une rafale ordinaire n’est pas une force majeure.
 
-## Le régime des choses
+? Un serveur renverse du thé brûlant sur un client, par maladresse, pendant le service. Le client peut-il réclamer directement au serveur ?
++ Non en principe, il s’adresse à l’employeur
+~ Oui, à lui seul
+~ Oui, aux parents du serveur
+> C’est l’arrêt Costedoat : le salarié n’a pas dépassé sa mission.
 
-Le **gardien** est celui qui a l’usage, la direction et le contrôle de la chose. C’est en général le propriétaire, mais pas toujours : un voleur devient gardien de la voiture volée. Une chose **en mouvement** qui touche la victime est présumée avoir causé le dommage. Si elle est **immobile**, la victime doit montrer qu’elle était dangereuse, mal placée ou en mauvais état.
+?! Trois dossiers. 1. Tom, 9 ans, dont les parents sont divorcés et partagent l’autorité parentale, casse une vitrine de 1 800 € un jour où il est chez sa mère. 2. Un vigile vole la montre d’un client dans le vestiaire qu’il surveille. 3. Une cliente se cogne à une chaise bien visible, rangée sous une table.
+> **1.** Les deux parents répondent, de plein droit et solidairement, même si l’enfant était chez sa mère. La victime peut demander 1 800 € à l’un ou à l’autre. Aucune faute de Tom à prouver.
+> **2.** Préposition, faute, faits commis au travail grâce à ses fonctions. Les fins sont personnelles, mais il n’a pas agi « hors de ses fonctions » : il a trouvé dans son travail l’occasion et les moyens. L’employeur répare. Le vigile, auteur d’une infraction intentionnelle, répond aussi, et risque une peine.
+> **3.** Chose immobile, position normale, visible. Le rôle actif n’est pas prouvé. Pas de responsabilité.
 
-## Le produit défectueux
+?! Lucas prête sa tondeuse à un voisin pour l’après-midi. La lame, mal fixée par le fabricant, se détache et blesse une passante. Qui peut-elle attaquer ?
+> **Le voisin, gardien ?** Il avait l’usage, la direction et le contrôle pendant l’après-midi. La garde a pu lui être transférée.
+> **Lucas ?** Propriétaire, présumé gardien, il peut prouver le transfert. Mais les juges distinguent parfois la garde du **comportement** et celle de la **structure** de l’objet.
+> **Le fabricant.** La lame avait un défaut de sécurité : le régime des produits défectueux est le meilleur terrain. Le chapitre suivant le présente.
+> **Conseil.** Agir contre plusieurs, en classant les fondements.
 
-Un produit est défectueux quand il n’offre pas la **sécurité** à laquelle on peut s’attendre. La victime prouve le défaut, le dommage et le lien. Elle a trois ans pour agir après avoir connu ces éléments, et le producteur n’est plus responsable dix ans après la mise en circulation, sauf faute.
-
-!attention [Vice caché ou produit défectueux ?] Le vice caché touche l’**usage** : la bouilloire ne chauffe plus. Le défaut de sécurité touche la **personne** ou ses autres biens : la bouilloire explose.
-
-## La preuve en pratique
-
-| Je veux prouver | Je garde |
-| Une commande | Le devis signé, les mails, le bon |
-| Une livraison | Le bon de livraison daté et signé |
-| Un défaut | Des photos, un rapport de technicien |
-| Un paiement | Le relevé bancaire, le reçu |
-| Une réclamation | Le recommandé et son accusé de réception |
-
-%pyramide La force des écrits : Acte authentique > Acte signé, papier ou électronique > Mail, facture, livre de comptes > Témoignage, photo
-
-?! Un client commande par téléphone 40 repas pour 1 900 €. Il est commerçant. Le jour venu, il nie tout. Nora a un SMS : « Ok pour 40 repas samedi, prix convenu. » Peut-elle prouver ?
-> Les deux sont commerçants et la commande concerne leur activité : la preuve est **libre**, même au-dessus de 1 500 €.
-> Le SMS montre l’accord. Elle peut ajouter les achats faits pour l’occasion et le témoignage de l’équipe.
-> Si le client était un particulier, le SMS serait un commencement de preuve par écrit à compléter.
-
-? Un vélo volé renverse un piéton. Qui est le gardien du vélo au moment de l’accident ?
-+ Le voleur
-~ Le propriétaire volé
-~ Le fabricant
-> Le voleur a l’usage, la direction et le contrôle. Le propriétaire a perdu la garde.
-
+= Faute : Écart avec le comportement d’une personne raisonnable.
 = Gardien : Personne qui a l’usage, la direction et le contrôle d’une chose.
-= Exonération : Cause qui supprime ou réduit la responsabilité.
-= Produit défectueux : Produit qui n’offre pas la sécurité à laquelle on peut s’attendre.
+= Commettant : Personne qui a le pouvoir de donner des ordres, comme l’employeur.
+= Préposé : Personne qui agit sous les ordres d’un commettant.
+= Abus de fonctions : Acte du préposé hors de ses fonctions, sans autorisation et dans un but étranger.
+= Responsabilité de plein droit : Responsabilité sans faute à prouver.
+= Solidairement : Chacun pour le tout envers la victime.
 
-!retenir Celui qui garde ses papiers garde ses droits.
+!retenir Ma faute, il faut la prouver. Ma chose et mon enfant, non. Mon salarié : sa faute, mais c’est moi qui paie.
 
-# Six mini-cas pour s’entraîner | 6
+# Les régimes spéciaux et l’indemnisation | 5
 
-Dix minutes par cas. Écrivez d’abord, lisez ensuite. À chaque fois : faits qualifiés, problème, règle, application, conclusion.
+Certaines victimes n’ont pas le temps de chercher un article. Elles sont renversées par une voiture, brûlées par un chargeur, malades d’un produit. Pour elles, le législateur a bâti des chemins plus courts.
 
-## Cas 1 : la loi du 1er juillet
+## Les accidents de la circulation
+
+La loi du **5 juillet 1985**, dite loi Badinter, s’applique quand un **véhicule terrestre à moteur** est **impliqué** dans un **accident** de la circulation. Le tramway ou le train sur leurs voies propres en sont exclus. Une trottinette électrique y entre.
+
+« Impliqué » est très large : il suffit que le véhicule ait joué un rôle. Un véhicule arrêté peut l’être.
+
+La victime ne prouve pas de faute. Et ses propres fautes ne lui sont presque pas opposées.
+
+| Victime d’un dommage corporel | Que peut-on lui opposer ? |
+| Piéton, cycliste, passager | Seulement une faute **inexcusable**, cause **exclusive** de l’accident |
+| La même, de moins de 16 ans, de plus de 70 ans, ou avec une incapacité d’au moins 80 % | Seulement le fait d’avoir **volontairement** cherché le dommage |
+| Conducteur | Sa faute réduit ou supprime l’indemnisation |
+
+Le conducteur ne peut opposer ni la force majeure, ni le fait d’un tiers. L’**assurance** automobile est obligatoire. Elle doit faire une offre dans des délais stricts. Si l’auteur est inconnu ou non assuré, un **fonds de garantie** intervient.
+
+Mme Klein, 79 ans, renversée par le livreur, sera donc indemnisée de son dommage corporel, même si elle traversait hors du passage.
+
+## Les produits défectueux
+
+Les articles **1245 à 1245-17** du Code civil rendent le **producteur** responsable du dommage causé par un **défaut** de son produit, qu’il y ait un contrat ou non.
+
+**Défectueux** ne veut pas dire « qui marche mal ». Le produit n’offre pas la **sécurité** à laquelle on peut légitimement s’attendre, compte tenu de sa présentation, de son usage et du moment de sa mise en circulation. Un grille-pain qui ne grille pas est décevant : c’est la conformité. Un grille-pain qui prend feu est défectueux.
+
+**Qui répond ?** Le fabricant du produit fini, d’une partie, de la matière première. Celui qui appose sa marque ou importe dans l’Union est assimilé. Le **vendeur** ne répond à ce titre que si le producteur reste inconnu et qu’il ne le désigne pas dans les trois mois.
+
+**Que prouve la victime ?** Le dommage, le défaut, le lien. Pas la faute. Pour un dommage aux **biens**, une franchise de 500 € s’applique, et le produit lui-même n’est pas couvert.
+
+**Délais.** Trois ans à partir du jour où la victime connaît le dommage, le défaut et le producteur. Et l’action s’éteint **dix ans** après la mise en circulation du produit.
+
+**Le producteur s’exonère** notamment s’il prouve qu’il n’a pas mis le produit en circulation, que le défaut est né après, ou que l’état des connaissances ne permettait pas de le découvrir. Cette dernière excuse, le **risque de développement**, est écartée pour les produits du corps humain.
+
+!attention [Une réforme attendue] La directive européenne du 23 octobre 2024 étend le régime aux logiciels, facilite la preuve et couvre la perte de données. Fin décembre 2026, elle n’est pas encore transposée en France. Les articles 1245 et suivants, décrits ici, restent la règle. Vérifiez l’année de votre examen.
+
+## Le trouble de voisinage et l’environnement
+
+Vous connaissez déjà l’article **1253** : trouble anormal, sans faute. Et les articles **1246 à 1252** pour le préjudice écologique. À l’examen, une usine bruyante qui pollue une rivière appelle souvent les deux, l’un pour les voisins, l’autre pour la nature.
+
+## Le professionnel et son client
+
+L’expert-comptable, l’avocat, le notaire répondent de leurs fautes envers leurs clients : retard, erreur, défaut de conseil. La responsabilité est contractuelle pour les premiers. Envers un tiers, comme une banque trompée par de faux comptes, elle est extracontractuelle. L’assurance professionnelle est obligatoire.
+
+!exemple [Une déclaration oubliée] Le cabinet reçoit les pièces complètes le 2 et dépose la déclaration le 28, au lieu du 15. Le client paie 1 000 € de pénalités. Obligation de résultat pour la date, dommage certain, lien direct : le cabinet rembourse les pénalités. Il ne paie pas l’impôt lui-même : le client le devait de toute façon.
+
+## Réparer : tout le dommage, rien que le dommage
+
+Le principe est la **réparation intégrale**. La victime doit retrouver, autant que possible, la situation d’avant. Pas d’appauvrissement, pas d’enrichissement. En droit français, il n’y a pas en principe de dommages-intérêts **punitifs**. La victime n’est pas obligée de limiter son dommage dans l’intérêt du responsable, en matière extracontractuelle.
+
+- **En nature** : réparer, remettre en état, publier un démenti.
+- **Par équivalent** : une somme, en capital ou en rente.
+
+Pour un dommage corporel, les juges et les assureurs suivent une liste de postes, la nomenclature **Dintilhac** : dépenses de santé, pertes de revenus, déficit, souffrances, préjudice esthétique, préjudice d’agrément. La Sécurité sociale, qui a payé des soins, demande le remboursement au responsable.
+
+**Plusieurs responsables.** Ils sont tenus **in solidum** : la victime réclame tout à un seul. Entre eux, la dette se partage ensuite selon les fautes.
+
+!exemple [Un partage chiffré] Dommage : 10 000 €. La victime a commis une faute qui a contribué pour 20 %. Elle reçoit 8 000 €. Deux coauteurs ont des parts de 75 % et 25 % entre eux. Elle peut demander 8 000 € au premier. Il récupère 2 000 € auprès du second.
+
+| Exemple de calcul | Montant |
+| Frais restés à charge | 600 € |
+| Salaires perdus | 2 400 € |
+| Souffrances et préjudice esthétique, fixés par le juge | 4 000 € |
+| Lunettes cassées | 300 € |
+| **Total avant partage** | **7 300 €** |
+| Faute de la victime, 10 % | − 730 € |
+| **Indemnité** | **6 570 €** |
+
+? Un cycliste de 40 ans grille un feu rouge et est blessé par une voiture. Le conducteur respectait tout. Le cycliste est-il indemnisé de ses blessures ?
++ Oui en principe, car une simple faute ne suffit pas
+~ Non, il a brûlé le feu
+~ Pour moitié
+> Il faut une faute inexcusable, d’une exceptionnelle gravité, cause exclusive de l’accident. Les juges l’admettent rarement.
+
+? Le chargeur d’un téléphone explose et brûle un canapé de 900 €. La victime ignore tout de la fabrication. Que doit-elle prouver ?
++ Le dommage, le défaut de sécurité et le lien
+~ La faute du fabricant
+~ L’intention de nuire
+> C’est tout l’intérêt du régime des produits défectueux.
+
+?! Karim vend une bouilloire importée de Chine par la société Imex, installée à Lille. Elle explose. La cliente est brûlée : 3 000 €. Sa table est abîmée : 700 €. La bouilloire valait 45 €. L’accident date du 10 janvier 2026. Qui répond, sur quels fondements, pour combien, jusqu’à quand ?
+> **Producteur.** Le fabricant est hors de l’Union. Imex, importateur, est assimilé au producteur.
+> **Défaut.** Une bouilloire qui explose n’offre pas la sécurité attendue. Pas de faute à prouver.
+> **Montants.** Corps : 3 000 €. Table : 700 € moins la franchise de 500 €, soit 200 €. Total sur ce terrain : 3 200 €. La bouilloire n’est pas couverte.
+> **Karim.** Il est vendeur. Il évite ce régime en désignant Imex dans les trois mois. Mais la cliente peut lui demander le remplacement ou le remboursement des 45 € grâce à la garantie de conformité, ou agir pour vice caché.
+> **Délai.** Trois ans à partir de la connaissance du dommage, du défaut et du producteur : vers janvier 2029. Et pas plus de dix ans après la mise en circulation.
+
+= Véhicule impliqué : Véhicule qui a joué un rôle quelconque dans l’accident.
+= Faute inexcusable : Faute volontaire d’une exceptionnelle gravité, sans raison valable.
+= Produit défectueux : Produit qui n’offre pas la sécurité que l’on peut attendre.
+= Producteur : Fabricant, ou personne que la loi traite comme lui.
+= Réparation intégrale : Réparation de tout le dommage, sans perte ni profit.
+= In solidum : Obligation de plusieurs responsables de payer chacun le tout à la victime.
+= Franchise : Somme qui reste à la charge de la victime.
+
+!retenir Piéton : presque toujours indemnisé. Produit dangereux : on vise le producteur, sans chercher sa faute. Et l’on répare tout le dommage, mais pas un euro de plus.
+
+# Prouver | 5
+
+« Je lui ai prêté 2 000 € devant toute la famille ! » Mme Klein est sûre d’elle. Inès demande : « Vous avez un écrit ? » Silence. Avoir un droit sans pouvoir le prouver, c’est presque ne pas l’avoir. Les juristes latins le disaient déjà : *idem est non esse et non probari*.
+
+## Qui doit prouver ?
+
+L’article 1353 du Code civil répartit le travail.
+
+1. Celui qui **réclame** l’exécution d’une obligation doit la prouver.
+2. Celui qui se dit **libéré** doit prouver le paiement ou le fait qui a éteint l’obligation.
+
+La preuve voyage donc comme une balle. Mme Klein prouve le prêt. Sa nièce prouve le remboursement. Au pénal, la **présomption d’innocence** met la preuve sur l’accusation, et le doute profite à l’accusé.
+
+**La présomption** allège la charge. La loi tire d’un fait connu un fait inconnu.
+
+| Présomption | Peut-on prouver le contraire ? | Exemple |
+| Simple | Oui, par tout moyen | Le propriétaire est présumé gardien de la chose |
+| Mixte | Oui, mais seulement d’une certaine façon | Selon le texte |
+| Irréfragable | Non | Le vendeur professionnel connaît le vice |
+
+Le juge peut aussi raisonner à partir d’indices **graves, précis et concordants**.
+
+## Que faut-il prouver ?
+
+Les **faits**, pas le droit : le juge connaît la loi. Seuls les faits **contestés, utiles et pertinents** doivent être prouvés. La coutume, l’usage et la loi étrangère demandent souvent une aide des parties.
+
+## Comment prouver ?
+
+Deux systèmes.
+
+**La preuve libre.** Tous les moyens sont permis. Elle vaut :
+
+- pour les **faits juridiques** : un accident, une faute ;
+- pour un acte juridique jusqu’à **1 500 €** ;
+- contre un **commerçant**, pour ses actes de commerce (article L. 110-3 du Code de commerce) ;
+- en matière pénale et devant les prud’hommes.
+
+**La preuve légale.** Pour un acte juridique de plus de 1 500 €, l’article 1359 exige un **écrit** : acte sous signature privée ou authentique. Et contre un écrit, on ne prouve que par un autre écrit, même pour une petite somme.
+
+!attention [Le seuil se regarde à l’avance] On compte la valeur de l’acte, pas ce qui reste dû. Un prêt de 2 000 € dont on réclame seulement les derniers 1 000 € demande toujours un écrit.
+
+**Quatre portes de sortie :**
+
+- l’**impossibilité** matérielle ou morale d’obtenir un écrit : une urgence, un lien familial fort ;
+- l’**usage** de ne pas en faire dans certains métiers ;
+- la **perte** de l’écrit par force majeure ;
+- le **commencement de preuve par écrit** : un écrit qui vient de l’adversaire et rend le fait vraisemblable, comme un SMS « je te rends l’argent bientôt ». Il doit être complété par un autre élément.
+
+Mme Klein n’a pas de contrat. Mais elle a l’impossibilité morale, entre une tante et sa nièce, un virement de 2 000 € et un message. Le dossier n’est plus vide.
+
+## Les cinq modes de preuve
+
+| Mode | Force | À savoir |
+| **Écrit** | Forte. Il s’impose au juge selon sa forme | Papier ou électronique, même valeur |
+| **Témoignage** | Libre appréciation du juge | Une attestation manuscrite, avec une copie de la pièce d’identité |
+| **Présomption** du juge | Libre appréciation | Indices graves, précis et concordants |
+| **Aveu** | Judiciaire : il s’impose. Hors du tribunal : apprécié librement | On ne peut pas le diviser en gardant la partie qui arrange |
+| **Serment** | Décisoire : il termine le débat. Déféré par le juge : apprécié librement | Le faux serment est puni |
+
+## Les écrits
+
+**L’acte authentique** est reçu par un officier public compétent : notaire, officier d’état civil, commissaire de justice pour ses constats dans certaines limites. Il fait foi de ce que l’officier a **personnellement accompli ou constaté** jusqu’à l’**inscription de faux**, procédure lourde. Il est exécutoire : pas besoin de procès pour saisir.
+
+**L’acte sous signature privée** est rédigé et signé par les parties. Il fait foi entre elles, tant que la signature n’est pas contestée. Une personne peut **désavouer** sa signature : le juge vérifie. Pour un contrat **synallagmatique**, il faut **autant d’originaux** que de parties ayant un intérêt distinct, sauf remise à un tiers ou forme électronique adaptée (article 1375). Pour une **reconnaissance de dette**, le débiteur écrit lui-même la somme **en toutes lettres et en chiffres** (article 1376). En cas de différence, les lettres l’emportent.
+
+Contre les **tiers**, la date n’est sûre que le jour de l’enregistrement, de la mort d’un signataire, ou de la constatation dans un acte authentique.
+
+**L’acte contresigné par avocat** se situe entre les deux : il fait foi de l’écriture et de la signature des parties.
+
+**L’écrit électronique** a la même force que le papier si l’on peut identifier son **auteur** et si son **intégrité** est garantie (article 1366). La **signature électronique** consiste en un procédé **fiable** d’identification. Une signature dite **qualifiée**, au sens du règlement européen, est présumée fiable. Pour les autres niveaux, celui qui s’en sert prouve la fiabilité. Une signature scannée et collée est très faible.
+
+**La copie.** Une copie **fiable** a la même force que l’original (article 1379). Elle est présumée fiable quand elle résulte d’une reproduction durable à l’identique, selon les conditions techniques fixées par décret. Les cabinets peuvent donc numériser et jeter le papier, s’ils respectent ces règles.
+
+**Les livres de commerce** prouvent **contre** le commerçant qui les tient. Entre commerçants, une comptabilité régulière peut aussi servir en sa faveur.
+
+## La preuve sur le téléphone
+
+Un SMS, un courriel, un message vocal sont des preuves possibles. On les produit de façon claire : date, numéro, conversation entière. Un constat évite les contestations.
+
+**Peut-on enregistrer quelqu’un à son insu ?** La question a changé. Longtemps, le juge civil écartait toute preuve **déloyale**. L’assemblée plénière du **22 décembre 2023** a jugé qu’elle peut être admise si deux conditions sont réunies : elle est **indispensable** à l’exercice du droit à la preuve, et l’atteinte aux droits de l’autre est **strictement proportionnée** au but. Le juge met les deux en balance.
+
+| Preuve | Civil | Pénal |
+| Enregistrement secret par une partie | Seulement si indispensable et proportionné | Souvent admis quand il vient d’un particulier, puis discuté |
+| Même preuve obtenue par la police par une ruse interdite | Sans objet | Écartée |
+| Document volé par un salarié | Admis s’il est nécessaire à sa défense, avec prudence | Discuté selon le cas |
+
+La clause sur la preuve est possible : les parties peuvent choisir un moyen, comme un code de carte bancaire. Elle ne peut pas créer une présomption que l’on ne pourrait jamais combattre au profit d’une partie (article 1356).
+
+## Faire conserver la preuve
+
+L’article 145 du Code de procédure civile permet, **avant tout procès**, de demander une mesure s’il existe un motif légitime : expertise, saisie d’un document. Le **constat** d’un commissaire de justice est l’outil courant : état d’un local, page internet, bruit.
+
+%flux Le réflexe preuve en cinq étapes : Quel fait dois-je prouver ? > Acte ou fait juridique ? > Plus de 1 500 € ? > Contre qui : commerçant ou non ? > Quel document, et avec quelle force ?
+
+? Nora, commerçante, a commandé 3 000 € de thé par téléphone à un grossiste, commerçant. Il veut prouver la commande par des courriels et un témoin. Peut-il ?
++ Oui, la preuve est libre contre une commerçante
+~ Non, il faut un écrit signé
+~ Oui, mais seulement jusqu’à 1 500 €
+> Article L. 110-3 du Code de commerce : acte de commerce, entre commerçants.
+
+? Une reconnaissance de dette indique « deux mille euros » et « 20 000 € ». Quelle somme retient-on ?
++ 2 000 €
+~ 20 000 €
+~ La moyenne
+> En cas de différence, la somme écrite en toutes lettres l’emporte.
+
+?! M. Faber dit avoir prêté 4 000 € à un collègue de travail, en espèces. Il possède : un SMS du collègue, « T’inquiète, je te rembourse les 4 000 en juin » ; un retrait bancaire de 4 000 € la veille ; aucun contrat. Le collègue nie. Le juge peut-il lui donner raison ?
+> **Charge.** M. Faber réclame : il prouve le prêt, c’est-à-dire la remise de l’argent **et** l’obligation de rendre.
+> **Mode.** Acte juridique de plus de 1 500 € entre non-commerçants : écrit exigé (article 1359).
+> **Exception.** Le SMS est un écrit qui vient de l’adversaire et rend le prêt vraisemblable : commencement de preuve par écrit (article 1362). Il faut établir que le numéro est bien le sien.
+> **Complément.** Le retrait de 4 000 € la veille est un indice extérieur. Un témoin renforcerait le tout.
+> **Conclusion.** Oui, le juge peut admettre la preuve. Le collègue devra alors prouver qu’il a remboursé.
+
+?! Une salariée enregistre en secret un entretien où son supérieur l’insulte. Elle n’a aucun témoin. Son employeur dit : « Preuve déloyale, donc irrecevable. » Que répond-on depuis 2023 ?
+> **Règle.** Une preuve déloyale n’est plus automatiquement écartée au civil (Cass. ass. plén., 22 décembre 2023).
+> **Contrôle 1.** Est-elle **indispensable** ? Pas de témoin, pas d’écrit : l’argument est fort.
+> **Contrôle 2.** L’atteinte est-elle **proportionnée** ? Un entretien professionnel, un seul enregistrement, utilisé seulement devant le juge : probablement oui.
+> **Conclusion.** L’enregistrement peut être admis. Mais si elle avait déjà d’autres preuves suffisantes, le juge pourrait le refuser.
+
+= Charge de la preuve : Obligation de prouver ce que l’on affirme.
+= Présomption : Conséquence tirée d’un fait connu pour admettre un fait inconnu.
+= Irréfragable : Que l’on ne peut pas combattre par une preuve contraire.
+= Acte authentique : Acte dressé par un officier public.
+= Acte sous signature privée : Écrit signé par les parties sans officier public.
+= Commencement de preuve par écrit : Écrit de l’adversaire qui rend un fait vraisemblable.
+= Aveu : Reconnaissance d’un fait contre soi-même.
+= Preuve déloyale : Preuve obtenue par une ruse ou à l’insu de l’autre.
+= Copie fiable : Copie qui a la même force que l’original.
+
+!retenir Un fait se prouve librement. Un acte de plus de 1 500 € se prouve par écrit, sauf contre un commerçant. Et l’on garde ses messages : ils parlent quand les gens se taisent.
+
+# Réussir l’épreuve | 6
+
+Le rapport du jury de la session 2026 donne une moyenne de 9,6 sur 20 et un peu plus d’un candidat sur deux au-dessus de la moyenne. Le même reproche revient : trop de copies racontent les faits, trop peu appliquent une règle. Bonne nouvelle, cela s’apprend. C’est même la partie la plus mécanique du métier.
+
+## L’épreuve en bref
+
+| Point | À savoir |
+| Durée | 3 heures |
+| Documents autorisés | Aucun, en principe. Vérifiez votre convocation |
+| Contenu | Plusieurs dossiers indépendants, avec des documents à analyser |
+| Questions possibles | Cas pratiques, analyse d’une décision ou d’un texte, questions de cours |
+| Ce qui est noté | Le raisonnement, la précision de la règle, l’application, la clarté |
+
+## Organiser trois heures
+
+| Temps | Travail | Conseil |
+| 10 min | Lire tout le sujet | Soulignez les dates, les sommes, les qualités des personnes |
+| 10 min | Répartir | Donnez à chaque dossier un temps proportionnel à ses points |
+| 2 h 20 | Rédiger | Commencez par le dossier que vous maîtrisez le mieux |
+| 20 min | Terminer et relire | Chaque réponse a-t-elle une règle et une conclusion ? |
+
+Une réponse moyenne partout rapporte plus qu’une réponse parfaite et trois pages blanches. Si vous bloquez, écrivez la règle générale, laissez de la place, avancez.
+
+## Le raisonnement juridique
+
+On l’appelle le **syllogisme**. La règle d’abord, le cas ensuite, la réponse à la fin.
+
+%flux Le raisonnement en cinq pas : Qualifier les faits > Poser le problème de droit > Énoncer la règle > Appliquer condition par condition > Conclure
+
+**1. Qualifier.** Remplacer les mots de l’histoire par des mots de droit. « Nora achète un four pour son salon » devient « une commerçante conclut une vente pour son activité ». La qualification ouvre ou ferme des portes : ici, celle du Code de la consommation se ferme.
+
+**2. Poser le problème.** Une question **générale**, sans nom propre. Elle doit pouvoir servir à quelqu’un d’autre.
+
+**3. Énoncer la règle.** Le principe, ses **conditions**, ses exceptions, son effet. Le numéro d’article si vous en êtes sûr.
+
+**4. Appliquer.** Une phrase par condition. « La première condition est… Or, en l’espèce… » C’est ici que se gagnent les points.
+
+**5. Conclure.** Répondre à la question posée. Dire qui peut agir, pour obtenir quoi, contre qui, jusqu’à quand.
+
+## Une réponse faible, une réponse solide
+
+La question : « M. Hoffmann a acheté 6 000 € une commode vendue comme ancienne. C’est une copie. L’antiquaire le savait. Peut-il agir ? »
+
+**Copie faible.** « M. Hoffmann est allé chez un antiquaire et a acheté une commode. Elle n’est pas ancienne. L’antiquaire a menti, ce n’est pas bien. M. Hoffmann peut donc aller au tribunal pour vice caché et dol. »
+
+Que lui manque-t-il ? Aucune condition, un fondement jeté au hasard, un jugement moral, pas de délai.
+
+**Copie solide.** « Un vendeur professionnel a vendu à un particulier un meuble récent en le présentant comme ancien. La tromperie du vendeur sur une qualité essentielle permet-elle d’annuler la vente ? Selon l’article 1137 du Code civil, le dol est le fait d’obtenir un consentement par des manœuvres, des mensonges ou un silence intentionnel. Il entraîne la nullité s’il a été déterminant. En l’espèce, l’antiquaire a menti par écrit sur l’époque. Il connaissait la réalité, ce qui établit l’intention. L’âge justifiait le prix : sans ce mensonge, l’acheteur n’aurait pas contracté. M. Hoffmann peut donc demander la nullité relative dans les cinq ans de la découverte, la restitution des 6 000 € contre la commode, et des dommages-intérêts. »
+
+Le second texte est à peine deux fois plus long. Il vaut quatre fois plus de points.
+
+## Répondre à une question de cours
+
+Une question comme « Distinguez la nullité et la caducité » attend une **définition** de chaque notion, deux ou trois **différences** classées, un **exemple** pour chacune. Dix à quinze lignes. Le plan le plus simple : ce qui les rapproche, ce qui les sépare.
+
+Pour une question à développement, deux parties suffisent. Une introduction de trois phrases : définir, situer, annoncer.
+
+## Analyser une décision de justice
+
+1. **La carte d’identité** : juridiction, chambre, date.
+2. **Les faits**, qualifiés, en trois lignes.
+3. **La procédure** : qui a demandé, ce que chaque juge a décidé, qui a formé le pourvoi.
+4. **Les arguments** opposés.
+5. **Le problème de droit**, en une question.
+6. **La solution** : cassation ou rejet, et la règle.
+7. **La portée** : confirme-t-elle, précise-t-elle ou change-t-elle la règle ?
+
+L’erreur la plus fréquente : attribuer à la Cour de cassation l’argument d’une partie. Repérez les formules. « Le demandeur fait grief à l’arrêt de… » annonce un reproche. « En statuant ainsi, la cour d’appel a violé… » annonce la réponse.
+
+## Lire un contrat ou une clause
+
+On vous donne souvent un extrait. Quatre questions suffisent.
+
+- **Qui** signe, et en quelle qualité ? Professionnel, consommateur, représentant ?
+- **Quelle** sorte de clause ? Pénale, limitative, résolutoire, réserve de propriété ?
+- **Est-elle valable** entre ces personnes ?
+- **Que produit-elle** dans le cas présent ?
+
+## Vingt expressions qui font gagner des points
+
+| Au lieu de… | Écrivez… |
+| « Il peut aller au tribunal » | « Il peut saisir la juridiction commerciale » |
+| « Le contrat est cassé » | « Le contrat est résolu » ou « annulé » |
+| « Il a le droit » | « Il est fondé à demander » |
+| « Le juge dit que » | « La Cour de cassation juge que » |
+| « C’est trop tard » | « L’action est prescrite » |
+| « Il doit payer pour les dégâts » | « Il est tenu de réparer le préjudice » |
+| « Il n’a pas fait exprès » | « La faute n’est pas intentionnelle » |
+| « Le papier signé » | « L’acte sous signature privée » |
+| « Il a renoncé à annuler » | « Il a confirmé l’acte » |
+| « La clause ne compte pas » | « La clause est réputée non écrite » |
+
+## Les dix erreurs qui coûtent cher
+
+1. Recopier les faits.
+2. Citer trois fondements sans en développer un.
+3. Confondre nullité et résolution.
+4. Appliquer le droit de la consommation à deux professionnels.
+5. Oublier la mise en demeure.
+6. Oublier la prescription.
+7. Écrire « la loi dit que » sans dire laquelle.
+8. Inventer un numéro d’article.
+9. Conclure avant d’avoir appliqué.
+10. Ne pas répondre à la question, parce que l’on préférait une autre.
+
+## Six semaines de révision
+
+| Semaine | Matières | Exercices |
+| 1 | Chapitres 1 à 6 | Une fiche par source, un cas de conflit de normes |
+| 2 | Chapitres 7 à 11 | Dix situations : quel juge, quelle ville, quel délai ? |
+| 3 | Chapitres 12 à 19 | Trois cas sur le patrimoine et le couple |
+| 4 | Chapitres 20 à 27 | Une fiche par vice du consentement, un cas par jour |
+| 5 | Chapitres 28 à 36 | Contrats, garanties, responsabilité, preuve |
+| 6 | Chapitres 37 à 41 | Deux sujets complets en temps réel, puis la fiche finale |
+
+Les cartes mémo de cette plateforme se révisent dix minutes par jour. La mémoire préfère six petits rendez-vous à une nuit blanche.
+
+? Quel élément manque le plus souvent dans une copie faible ?
++ La vérification des conditions de la règle
+~ La date du jour
+~ Le nom de l’avocat
+> Énoncer une règle ne suffit pas. Il faut montrer que les faits entrent dans ses conditions.
+
+? Quelle phrase pose correctement un problème de droit ?
++ Une caution peut-elle être déchargée si son engagement était disproportionné ?
+~ Lucas va-t-il payer la banque ?
+~ La banque est-elle méchante ?
+> La question est générale, sans nom propre, et contient les notions utiles.
+
+?! Qualifiez en termes juridiques : « Mme Petit, retraitée, a acheté sur internet une couette à la boutique Nuage. Elle ne l’a jamais reçue. Elle a envoyé un mail. »
+> Une **consommatrice** a conclu à **distance** un contrat de **vente** avec un **professionnel**. Celui-ci n’a pas exécuté son **obligation de délivrance**. L’acheteuse lui a adressé un courriel, qui peut valoir **mise en demeure** s’il l’interpelle suffisamment et fixe un délai.
+
+= Syllogisme : Raisonnement qui part d’une règle, l’applique à un cas et conclut.
+= Majeure : Première étape du syllogisme : la règle.
+= Mineure : Deuxième étape : l’application aux faits.
+= Qualification : Traduction des faits en termes de droit.
+= Portée : Importance d’une décision pour les cas futurs.
+
+!retenir Une règle, des conditions, des faits, une réponse. Le jury ne cherche ni un poète, ni un perroquet. Il cherche quelqu’un qui raisonne.
+
+# Dix-huit cas pour s’entraîner | 6
+
+Dix minutes par cas. Écrivez d’abord, lisez ensuite. À chaque fois : faits qualifiés, problème, règle, application, conclusion. Les cas suivent l’ordre du livre.
+
+## Le droit et les juges
+
+### Cas 1 : la loi du 1er juillet
 
 ?! Une loi du 1er juillet interdit une pratique commerciale et la punit d’une amende. Un magasin l’avait utilisée en mai. Le procès a lieu en octobre. Que risque-t-il ?
-> **Problème :** une loi pénale nouvelle et plus sévère s’applique-t-elle à des faits commis avant elle ?
-> **Règle :** non. Le principe de non-rétroactivité est garanti par la Déclaration de 1789 et le Code pénal.
-> **Conclusion :** le magasin ne peut pas être condamné sur la base de cette loi. S’il a causé un dommage, une responsabilité civile reste possible.
+> **Problème.** Une loi pénale nouvelle et plus sévère s’applique-t-elle à des faits commis avant elle ?
+> **Règle.** Non. La non-rétroactivité est garantie par l’article 8 de la Déclaration de 1789 et par le Code pénal. Seule la loi plus douce profite au passé.
+> **Application.** Les faits datent de mai, la loi de juillet, et elle crée une punition.
+> **Conclusion.** Pas de condamnation sur la base de cette loi. S’il a causé un dommage par un comportement déjà fautif, une responsabilité civile reste possible.
 
-## Cas 2 : le tuteur pressé
+### Cas 2 : l’arrêté trop zélé
+
+?! Une loi permet aux salons de coiffure d’ouvrir le lundi. Un arrêté du maire l’interdit dans toute la ville « pour préserver la tradition ». Un coiffeur reçoit une contravention huit mois plus tard. Que peut-il soulever ?
+> **Problème.** Un règlement contraire à une loi peut-il fonder une contravention, après la fin du délai de recours ?
+> **Règle.** Un arrêté doit respecter la loi. Le recours en annulation est limité à deux mois, mais l’exception d’illégalité d’un règlement reste ouverte. Le juge pénal peut apprécier la légalité de l’acte dont dépend la condamnation.
+> **Application.** L’arrêté contredit la loi. De plus, l’interdiction est générale et la tradition n’est pas un motif de police.
+> **Conclusion.** Le tribunal de police écarte l’arrêté. Pas de contravention.
+
+### Cas 3 : le bon tribunal
+
+?! La SARL Vélocité, à Metz, a vendu un vélo à M. Paul, qui habite Nantes et l’a commandé par internet. Il n’a pas payé les 1 900 €. La SARL veut l’assigner à Metz, devant la juridiction commerciale. Corrigez.
+> **Compétence matérielle.** M. Paul est un particulier. Pour lui, l’acte est civil. Le professionnel doit saisir le tribunal judiciaire ou sa chambre de proximité, car la demande ne dépasse pas 10 000 €.
+> **Compétence territoriale.** Le défendeur demeure à Nantes. Le lieu de livraison est aussi Nantes. L’option du domicile du consommateur ne profite qu’à lui. Metz est exclu.
+> **Avant.** Tentative amiable obligatoire, car la demande est inférieure à 5 000 €. Et vérifier le délai de deux ans.
+> **Autre idée.** L’injonction de payer, plus rapide, devant le juge du domicile du débiteur.
+
+## Les personnes et l’entreprise
+
+### Cas 4 : le tuteur pressé
 
 ?! Le tuteur de M. Lang vend seul la maison de M. Lang pour payer sa maison de retraite. Que penser de cette vente ?
-> **Règle :** le tuteur fait seul les actes courants. Un acte de disposition comme la vente du logement demande l’autorisation du juge ou du conseil de famille.
-> **Application :** la vente d’une maison modifie profondément le patrimoine.
-> **Conclusion :** sans autorisation, la vente peut être annulée.
+> **Règle.** Le tuteur fait seul les actes d’administration. Un acte de disposition, et spécialement la vente du logement, demande l’autorisation du juge ou du conseil de famille.
+> **Application.** Vendre une maison modifie profondément le patrimoine.
+> **Conclusion.** L’acte est nul de plein droit, sans prouver un préjudice (article 465). L’action dure cinq ans.
 
-## Cas 3 : l’étagère à prix d’ami
+### Cas 5 : l’épicière et ses dettes
+
+?! Rosa est épicière, en entreprise individuelle depuis 2023. Un fournisseur impayé de 12 000 € veut saisir : la camionnette de livraison ; la moto que Rosa utilise le dimanche ; son appartement, dont une pièce sert de réserve. Répondez pour chaque bien.
+> **Règle.** Depuis le 15 mai 2022, le créancier professionnel saisit les biens utiles à l’activité (article L. 526-22 du Code de commerce). La résidence principale est insaisissable pour ses dettes professionnelles (article L. 526-1), sauf la partie utilisée pour l’activité.
+> **Camionnette.** Utile à l’activité : saisissable.
+> **Moto.** Usage personnel : protégée. Rosa doit pouvoir le prouver.
+> **Appartement.** Insaisissable, sauf la pièce utilisée comme réserve, qui peut être saisie sans qu’il faille diviser d’avance l’immeuble par un acte. En pratique, vendre une seule pièce est presque impossible.
+
+### Cas 6 : l’étudiant et ses baskets
+
+?! Yanis, étudiant, achète chaque semaine dix paires de baskets rares et les revend en ligne avec un gain de 30 %. Il en tire 1 400 € par mois. Il n’est inscrit nulle part et dit : « Je suis étudiant, pas commerçant. » Un acheteur professionnel veut prouver une vente de 2 200 € par des messages.
+> **Qualification.** Achat pour revendre : acte de commerce par nature. Habitude, revenu régulier, indépendance : profession, même si elle n’est pas unique.
+> **Conclusion 1.** Yanis est commerçant de fait. Il a les devoirs du commerçant et risque des sanctions pour défaut d’immatriculation.
+> **Conclusion 2.** La preuve est libre contre un commerçant : les messages sont recevables, même au-delà de 1 500 €.
+> **Conseil.** S’inscrire sur le guichet unique, éventuellement avec le régime de la micro-entreprise.
+
+### Cas 7 : l’atelier commun
+
+?! Paul et Lise, mariés sans contrat, vivent des revenus de Paul, menuisier en entreprise individuelle. Il a créé son fonds pendant le mariage. Il le vend seul pendant les vacances de Lise. Elle apprend la vente deux mois plus tard. Que peut-elle faire ?
+> **Bien.** Le fonds créé pendant le mariage est commun.
+> **Règle.** Pour vendre un fonds de commerce ou une exploitation qui dépend de la communauté, il faut l’accord des deux époux (article 1424).
+> **Sanction.** Lise peut demander l’annulation dans les deux ans à partir du jour où elle a connu l’acte, sans jamais pouvoir agir plus de deux ans après la fin de la communauté (article 1427).
+> **Conclusion.** Elle doit agir vite, et ne surtout pas confirmer la vente, par exemple en dépensant le prix en connaissance de cause.
+
+## Les biens et les créations
+
+### Cas 8 : la haie et le coq
+
+?! M. Gall s’installe à la campagne. Il se plaint du coq de la ferme voisine, présente depuis trente ans, et d’une haie de quatre mètres de haut plantée l’an dernier à un mètre de la limite. A-t-il raison sur les deux points ?
+> **Le coq.** Article 1253 : pas de responsabilité si l’activité existait avant son arrivée, respecte les règles et continue dans les mêmes conditions. Et un coq à la campagne n’est guère anormal. Il perd.
+> **La haie.** Article 671 : à défaut de règle locale, une plantation de plus de deux mètres doit être à deux mètres au moins de la limite. Il peut exiger qu’elle soit arrachée ou ramenée à la hauteur légale. Il gagne.
+> **Avant.** Conflit de voisinage : tentative amiable obligatoire.
+
+### Cas 9 : la photo partagée
+
+?! Une agence de voyage trouve sur internet la photo d’un amateur, prise au coucher du soleil avec un cadrage étudié. Elle l’imprime sur 5 000 brochures. « Pas de signature, pas de dépôt, donc libre. » Que répond le photographe ?
+> **Protection.** Une œuvre originale est protégée du seul fait de sa création. Ni dépôt, ni mention. L’originalité vient du cadrage, de la lumière, du moment choisi : il devra l’expliquer.
+> **Atteintes.** Reproduction sans autorisation : droit patrimonial. Absence du nom : droit moral de paternité.
+> **Demandes.** Arrêt de la diffusion, dommages-intérêts, publication de la décision. Au pénal, la contrefaçon est un délit.
+
+## Le contrat
+
+### Cas 10 : l’étagère à prix d’ami
 
 ?! Un brocanteur vend 90 € un meuble qu’il croit banal. L’acheteur découvre qu’il vaut 9 000 €. Le brocanteur veut annuler. A-t-il raison ?
-> **Problème :** le vendeur peut-il invoquer sa propre erreur sur une qualité essentielle ?
-> **Règle :** l’erreur du vendeur sur les qualités essentielles est admise. La Cour de cassation l’a accepté en 1978 à propos d’un tableau attribué plus tard à Poussin. Mais l’erreur doit être excusable.
-> **Application :** un brocanteur est un professionnel. S’il n’a fait aucune recherche, le juge peut trouver son erreur inexcusable.
-> **Conclusion :** son action est très incertaine. Un particulier aurait de meilleures chances.
+> **Problème.** Le vendeur peut-il invoquer sa propre erreur sur une qualité essentielle ?
+> **Règle.** Oui (affaire du Poussin, 1978, et article 1133). Mais l’erreur doit être excusable (article 1132).
+> **Application.** Un brocanteur est un professionnel. S’il n’a fait aucune recherche, le juge peut trouver son erreur inexcusable. Se tromper seulement sur la valeur ne suffit pas non plus.
+> **Conclusion.** Son action est très incertaine. Un particulier aurait de meilleures chances.
 
-## Cas 4 : la promesse envolée
+### Cas 11 : la promesse envolée
 
-?! Mme Diaz promet par écrit de vendre son terrain à un artisan, avec une option jusqu’au 30 avril. Le 5 avril, elle le vend à un voisin qui connaît la promesse. Que peut faire l’artisan ?
-> **Règle :** l’article 1124 du Code civil dit que le contrat conclu avec un tiers qui connaissait la promesse est **nul**.
-> **Application :** le voisin savait. La vente viole la promesse.
-> **Conclusion :** l’artisan peut faire annuler la vente au voisin, lever l’option et obtenir le terrain. Si le voisin avait ignoré la promesse, il ne pourrait demander que des dommages-intérêts à Mme Diaz.
+?! Mme Diaz promet par acte notarié de vendre son terrain à un artisan, avec une option jusqu’au 30 avril. Le 5 avril, elle le vend à un voisin qui connaît la promesse. Que peut faire l’artisan ?
+> **Règle.** L’article 1124 du Code civil dit que le contrat conclu avec un tiers qui connaissait la promesse est **nul**.
+> **Application.** Le voisin savait. La vente viole la promesse.
+> **Conclusion.** L’artisan peut faire annuler la vente au voisin, lever l’option et obtenir le terrain. Si le voisin avait ignoré la promesse, il ne pourrait demander que des dommages-intérêts à Mme Diaz.
 
-## Cas 5 : le salarié et la nacelle
-
-?! Un salarié d’une entreprise de peinture utilise la nacelle un dimanche, sans autorisation, pour repeindre la maison d’un ami. Il casse la véranda du voisin. Le voisin attaque l’employeur. Va-t-il gagner ?
-> **Règle :** le commettant répond des fautes de ses préposés, sauf abus de fonctions. Il faut alors trois éléments : agir hors de ses fonctions, sans autorisation, pour un but étranger au travail.
-> **Application :** dimanche, sans accord, pour un ami : les trois éléments sont réunis.
-> **Conclusion :** l’employeur échappe à la responsabilité. Le voisin doit agir contre le salarié lui-même.
-
-## Cas 6 : le contrat trop cher
+### Cas 12 : le contrat trop cher
 
 ?! Un boulanger s’est engagé pour trois ans à livrer du pain à un hôtel à prix fixe. Une crise imprévisible multiplie le prix du blé par quatre. Il perd de l’argent sur chaque livraison. Peut-il arrêter ?
-> **Règle :** l’article 1195 du Code civil traite de l’imprévision : changement imprévisible, exécution excessivement chère, risque non accepté.
-> **Application :** la crise était imprévisible, le coût est ruineux, et rien ne dit qu’il avait accepté ce risque.
-> **Conclusion :** il demande une renégociation, mais il **continue** à livrer pendant ce temps. En cas d’échec, le juge peut adapter ou arrêter le contrat.
+> **Règle.** L’article 1195 du Code civil : changement imprévisible, exécution excessivement onéreuse, risque non accepté.
+> **Application.** La crise était imprévisible, le coût est ruineux, et rien ne dit qu’il avait accepté ce risque.
+> **Conclusion.** Il demande une renégociation, mais il **continue** à livrer pendant ce temps. En cas d’échec, le juge peut adapter le contrat ou y mettre fin.
+
+### Cas 13 : le logiciel qui rame
+
+?! Une société paie 24 000 € par an un logiciel de caisse. Le contrat prévoit : « En cas de panne, quelle que soit sa durée, l’éditeur rembourse au plus 10 €. » Le logiciel tombe en panne trois semaines en décembre. Perte : 18 000 €. La clause tient-elle ?
+> **Règle 1.** Une clause qui prive de sa substance l’obligation essentielle est réputée non écrite (article 1170, dans l’esprit de Chronopost).
+> **Application.** Fournir un logiciel qui fonctionne est l’obligation essentielle. Un plafond de 10 € pour un contrat de 24 000 € retire tout risque à l’éditeur.
+> **Règle 2.** Si le contrat était d’adhésion, l’article 1171 permet aussi d’écarter une clause non négociable qui crée un déséquilibre significatif.
+> **Conclusion.** Clause écartée. L’éditeur répare le préjudice prévisible : une perte de ventes en décembre l’est pour un logiciel de caisse. Faute lourde ou dol : même le préjudice imprévisible.
+
+### Cas 14 : le tapis volant
+
+?! Un vendeur à domicile fait signer à M. Pic un tapis de 2 400 €, un mercredi. Le contrat mentionne le droit de rétractation et contient le formulaire. Le tapis arrive dix jours plus tard. Douze jours après la livraison, M. Pic change d’avis. Le vendeur répond : « Vingt-deux jours depuis la signature, trop tard. »
+> **Règle.** Contrat hors établissement entre un professionnel et un consommateur : quatorze jours pour se rétracter. Pour une vente de bien, le délai court à partir de la réception (articles L. 221-18 et suivants).
+> **Application.** Douze jours seulement depuis la réception.
+> **Conclusion.** M. Pic est dans les temps, sans motif à donner. Le vendeur rembourse dans les quatorze jours, et peut attendre le retour du tapis ou la preuve de son envoi.
+
+### Cas 15 : la caution généreuse
+
+?! Une mère, retraitée avec 1 300 € par mois et un appartement de 150 000 € sans crédit, se porte caution solidaire pour 60 000 €, avec une mention régulière. La banque la poursuit. Elle invoque la disproportion.
+> **Règle.** L’engagement d’une personne physique envers un créancier professionnel est réduit s’il était manifestement disproportionné à ses **revenus et à son patrimoine** au jour de la signature (article 2300).
+> **Application.** Les revenus sont faibles, mais le patrimoine compte aussi : 150 000 € d’appartement pour 60 000 € garantis.
+> **Conclusion.** La disproportion manifeste sera difficile à prouver. Elle vérifiera plutôt l’information annuelle et la mise en garde. La résidence principale d’une caution n’est pas protégée comme celle de l’entrepreneur.
+
+## Responsabilité et preuve
+
+### Cas 16 : le salarié et la nacelle
+
+?! Un salarié d’une entreprise de peinture utilise la nacelle un dimanche, sans autorisation, pour repeindre la maison d’un ami. Il casse la véranda du voisin. Le voisin attaque l’employeur. Va-t-il gagner ?
+> **Règle.** Le commettant répond des fautes de ses préposés, sauf abus de fonctions. Il faut alors trois éléments : agir hors de ses fonctions, sans autorisation, à des fins étrangères à ses attributions.
+> **Application.** Dimanche, sans accord, pour un ami : les trois éléments sont réunis.
+> **Conclusion.** L’employeur échappe à la responsabilité. Le voisin agit contre le salarié. Il peut aussi réfléchir à la garde de la nacelle.
+
+### Cas 17 : la balle perdue
+
+?! Pendant un match amateur, une joueuse blesse une adversaire en violant une règle du jeu. Le club dit : « Le sport, c’est le risque. » La blessée peut-elle agir contre le club ?
+> **Règle.** Les associations sportives, qui organisent, dirigent et contrôlent l’activité de leurs membres pendant les compétitions, répondent des dommages qu’ils causent, si une faute caractérisée par une violation des règles du jeu est prouvée.
+> **Application.** Une règle a été violée pendant le match. Reste à montrer une vraie faute, et pas un simple contact normal.
+> **Conclusion.** Oui, sur le fondement de l’article 1242, alinéa 1er. L’assurance du club interviendra.
+
+### Cas 18 : la facture niée
+
+?! Un traiteur, commerçant, réclame 1 900 € à une cliente pour un anniversaire. Pas de contrat signé. Il a un échange de courriels : « C’est parfait pour 1 900 €, à samedi ! » La cliente dit que les courriels ne valent rien.
+> **Charge.** Le traiteur doit prouver le contrat.
+> **Mode.** Acte de plus de 1 500 € contre une non-commerçante : écrit exigé.
+> **L’écrit.** Un courriel peut valoir écrit électronique si l’auteur est identifié et l’intégrité garantie. Sinon, il vaut commencement de preuve par écrit, à compléter : livraison du buffet, photos, témoins.
+> **Conclusion.** La preuve est très probablement apportée. Il doit agir dans les deux ans.
 
 ## Se noter soi-même
 
@@ -2401,62 +6017,315 @@ Dix minutes par cas. Écrivez d’abord, lisez ensuite. À chaque fois : faits q
 | Application | Absente | Rapide | Condition par condition |
 | Conclusion | Absente | Floue | Claire et utile |
 
-En dessous de 6 sur 10, relisez la leçon du thème, puis refaites le cas trois jours plus tard.
-
-? Quel élément manque le plus souvent dans une copie faible ?
-+ La vérification des conditions de la règle
-~ La date du jour
-~ Le nom de l’avocat
-> Énoncer une règle ne suffit pas. Il faut montrer que les faits entrent dans ses conditions.
-
-= Majeure : Première étape du raisonnement : la règle.
-= Mineure : Deuxième étape : l’application aux faits.
+En dessous de 6 sur 10, relisez le chapitre du thème, puis refaites le cas trois jours plus tard.
 
 !retenir Écrire cinq cas courts apprend plus que relire cinquante pages.
 
+# Sujet complet n° 1 : La Barque Bleue | 6
+
+Trois heures, aucun document, vingt points. Coupez votre téléphone. Le corrigé suit chaque dossier, caché derrière son bouton. Ce sujet est inventé pour ce livre.
+
+## La situation
+
+Marion Vasseur loue des canoës et tient une petite buvette au bord d’une rivière, à Rochevive. Elle a créé son activité en 2023, en entreprise individuelle, inscrite au registre du commerce et des sociétés. Elle est mariée depuis 2021 à Éric, sans contrat de mariage. Vous êtes en stage dans le cabinet qui la conseille. Nous sommes en juin 2026.
+
+## Dossier 1 : Marion et la règle (5 points)
+
+**Document 1.** Extrait d’un arrêté du maire du 2 mai 2026, publié le 4 mai : « La navigation de toute embarcation de loisir est interdite sur la rivière, sur le territoire de la commune, à toute heure et sans limitation de durée. » Motif : deux touristes ont fait du bruit un soir d’avril.
+
+**Document 2.** Marion a lu qu’un règlement européen fixe des normes pour ses gilets de sauvetage. Son fournisseur lui répond : « La France n’a pas voté de loi pour l’appliquer. Vous êtes tranquille. »
+
+?! Question 1 (2 points). Quelle liberté l’arrêté limite-t-il ? Cette limite est-elle légale ?
+> **La liberté.** La liberté d’entreprendre, de valeur constitutionnelle (Conseil constitutionnel, 16 janvier 1982), et la liberté du commerce et de l’industrie, issue du décret d’Allarde de 1791.
+> **La règle.** Un maire peut limiter une activité pour protéger l’ordre public : sécurité, tranquillité, salubrité. La mesure doit être nécessaire, adaptée et proportionnée. Une interdiction générale et absolue est presque toujours illégale.
+> **L’application.** Deux touristes bruyants, un seul soir. L’interdiction vise toute embarcation, à toute heure, sans fin. Un horaire ou une amende pour tapage auraient suffi.
+> **La conclusion.** L’arrêté est disproportionné, donc illégal.
+
+?! Question 2 (1,5 point). Quel recours, devant quel juge, jusqu’à quand ? Que faire en urgence ?
+> **Recours.** Un recours pour excès de pouvoir devant le **tribunal administratif**, car l’acte vient d’une commune. Marion a un intérêt direct : son activité s’arrête.
+> **Délai.** Deux mois à partir de la publication du 4 mai. Le délai est franc : il se termine le 5 juillet 2026, un dimanche, et se trouve reporté au premier jour ouvrable, le lundi 6 juillet. Donner « début juillet » avec le raisonnement est accepté.
+> **Urgence.** Un référé-suspension, si l’urgence et un doute sérieux sur la légalité sont montrés. La saison commence : l’urgence est défendable.
+
+?! Question 3 (1,5 point). Le fournisseur a-t-il raison au sujet du règlement européen ?
+> **Règle.** Le règlement est obligatoire dans tous ses éléments et **directement applicable** dans tous les États. Aucune transposition n’est nécessaire. Elle ne concerne que la directive.
+> **Application.** L’absence de loi française n’a aucun effet.
+> **Conclusion.** Il a tort. Marion doit utiliser des gilets conformes dès la date d’application. En cas de conflit avec une loi française, le règlement l’emporte.
+
+## Dossier 2 : L’entreprise, le couple et les dettes (5 points)
+
+Éric travaille tous les jours à la buvette depuis mars 2024, sans salaire et sans déclaration. Il n’a pas d’autre emploi. Marion doit 18 000 € à un fournisseur de canoës. Le couple possède : quinze canoës, inscrits dans les comptes de l’activité ; une maison achetée ensemble en 2022, où il habite ; une voiture familiale commune ; un tableau hérité par Éric.
+
+**Document 3.** Lettre de la banque, 10 juin 2026 : « Pour votre prêt de 25 000 €, merci de signer ce jour, au guichet, la renonciation à la séparation de vos patrimoines. »
+
+?! Question 1 (1,5 point). Quelle est la situation d’Éric ? Que conseiller ?
+> **Constat.** Il participe régulièrement à l’activité, sans statut. Son travail n’est pas une aide occasionnelle.
+> **Règle.** L’entrepreneur doit déclarer un des statuts : collaborateur, salarié, ou associé en société. L’absence de déclaration peut être traitée comme du travail dissimulé. À défaut de choix, il est considéré comme salarié.
+> **Conseil.** Le statut de **collaborateur** est possible : marié, régulier, sans salaire, sans autre emploi. Il ouvre des droits sociaux, mais pour cinq ans au plus dans la carrière. Le statut de **salarié** protège mieux, notamment pour le chômage sous conditions, mais coûte plus cher. La déclaration se fait sur le guichet unique, avec l’attestation d’Éric.
+
+?! Question 2 (2 points). Que peut saisir le fournisseur ?
+> **Règle.** Créancier professionnel : il a pour gage les biens utiles à l’activité (article L. 526-22). La résidence principale est insaisissable de droit (article L. 526-1).
+> **Canoës.** Utiles, et inscrits en comptabilité, ce qui fait présumer leur caractère professionnel : saisissables.
+> **Maison.** Résidence principale : protégée contre ce créancier.
+> **Voiture.** Bien commun, familial, sans lien avec l’activité : patrimoine personnel, protégé.
+> **Tableau.** Bien **propre** d’Éric, reçu par succession. Éric n’est pas débiteur : protégé.
+
+?! Question 3 (1,5 point). Marion doit-elle signer la lettre de la banque aujourd’hui ?
+> **Règle.** La renonciation est possible (article L. 526-25), sur demande **écrite** du créancier, pour un engagement **précis**, avec un montant déterminé. Un délai de réflexion de **sept jours** est obligatoire, réduit à trois jours avec une mention manuscrite.
+> **Application.** « Ce jour, au guichet » ne respecte pas le délai.
+> **Conclusion.** Signée ainsi, la renonciation serait nulle. Marion peut réfléchir, négocier une autre garantie, comme un gage sur les canoës, ou limiter le montant.
+
+## Dossier 3 : Les contrats de la saison (6 points)
+
+**Document 4.** En février 2026, Marion a acheté douze canoës neufs à la société Rivaplast, pour 9 600 €. En mai, trois se sont fendus en eau calme. Un expert écrit : « Défaut de cuisson de la matière, invisible à l’œil, présent dès la fabrication. » Les conditions de vente disent : « Aucune garantie contre les vices cachés. »
+
+**Document 5.** Pendant l’hiver, Marion a négocié avec un hôtel la fourniture de sorties en groupe. L’hôtel lui a demandé un site de réservation spécial, payé 1 800 €. Il répétait par courriel : « C’est bon pour nous, on signe après Pâques. » Le 20 avril, il annonce qu’il a signé avec un concurrent en mars. Marion estime avoir perdu 7 000 € de bénéfice.
+
+**Document 6.** Contrat de location remis à chaque client : « Le loueur n’est responsable d’aucun accident, quelle qu’en soit la cause. »
+
+?! Question 1 (2,5 points). Que peut faire Marion au sujet des canoës ?
+> **Fondement.** Vices cachés (article 1641). Marion est une professionnelle : la garantie légale de conformité du consommateur ne lui profite pas.
+> **Conditions.** Défaut de la chose : la matière. Caché : invisible à l’œil. Antérieur : dès la fabrication. Grave : un canoë fendu ne sert plus. Les quatre sont réunies.
+> **La clause.** Rivaplast est un vendeur professionnel. La clause ne vaut que face à un professionnel de la **même spécialité**. Louer des canoës n’est pas en fabriquer : la clause est très probablement sans effet.
+> **Le choix.** Rendre les trois canoës et reprendre le prix : 9 600 ÷ 12 × 3 = **2 400 €**. Ou les garder avec une réduction.
+> **Dommages-intérêts.** Vendeur professionnel présumé connaître le vice : il répare aussi les locations perdues, si elles sont prouvées.
+> **Délai.** Deux ans à partir de la découverte, en mai 2026.
+
+?! Question 2 (2 points). L’hôtel doit-il indemniser Marion ? Pour combien ?
+> **Problème.** La rupture de négociations avancées engage-t-elle la responsabilité de son auteur ?
+> **Règle.** La rupture est libre, sauf mauvaise foi (article 1112). La responsabilité est extracontractuelle. On répare les frais, pas le gain attendu du contrat, ni la chance de l’obtenir. Voir l’arrêt Manoukian de 2003.
+> **Application.** Il a demandé une dépense, répété son accord, et caché pendant un mois un contrat signé avec un autre. La mauvaise foi est caractérisée.
+> **Conclusion.** Marion peut obtenir les 1 800 €, moins ce que le site lui rapporte encore ailleurs. Pas les 7 000 €.
+
+?! Question 3 (1,5 point). Que vaut la clause du document 6 ?
+> **Entre qui ?** Un professionnel et des consommateurs, dans un contrat d’adhésion.
+> **Règle.** La clause qui supprime ou réduit le droit à réparation du consommateur en cas de manquement du professionnel est toujours abusive : liste noire de l’article R. 212-1 du Code de la consommation.
+> **Conclusion.** Elle est réputée non écrite. Le contrat continue sans elle. Marion doit la retirer, et vérifier son assurance.
+
+## Dossier 4 : L’accident (4 points)
+
+Le 14 juin 2026, un client majeur, M. Royer, renverse son canoë dans un passage agité et se casse le poignet. Personne ne lui a donné de consigne, ni signalé le passage. Il avait retiré son gilet. Marion a enregistré en secret, sur son téléphone, leur conversation du soir : « Je sais, j’ai fait n’importe quoi. »
+
+Le même jour, Jules, 11 ans, lance un caillou depuis la rive et casse la vitre d’une voiture. Ses parents sont séparés et exercent ensemble l’autorité parentale.
+
+?! Question 1 (2 points). Marion est-elle responsable envers M. Royer ? Peut-elle demander un partage à cause de son imprudence ?
+> **Régime.** Un contrat lie les parties : responsabilité contractuelle. L’organisatrice professionnelle doit veiller à la **sécurité** et informer.
+> **Manquement.** Aucune consigne, aucun signalement d’un passage dangereux connu : faute.
+> **Dommage et lien.** Fracture, causée par la chute dans ce passage.
+> **Partage.** L’assemblée plénière a jugé le 29 mai 2026 qu’un organisateur professionnel d’une activité sportive ou de loisir qui n’a pas donné les consignes de sécurité ne peut pas invoquer l’imprudence de la victime d’un dommage corporel pour obtenir un partage.
+> **Conclusion.** Marion, ou son assureur, répare en entier. Une réponse qui discute sérieusement le retrait du gilet, sans connaître cette décision récente, garde l’essentiel des points.
+
+?! Question 2 (1 point). L’enregistrement peut-il servir ?
+> **Règle.** Une preuve déloyale peut être admise au civil si elle est **indispensable** et si l’atteinte est **proportionnée** (Cass. ass. plén., 22 décembre 2023).
+> **Application.** Il existe d’autres moyens : témoins, état du matériel. Et l’aveu d’imprudence ne change pas la solution de la question 1.
+> **Conclusion.** Le caractère indispensable manque probablement. Preuve sans doute écartée.
+
+?! Question 3 (1 point). Qui paie la vitre ?
+> **Règle.** Article 1242 : les parents qui exercent l’autorité parentale répondent de plein droit et solidairement du dommage causé par leur enfant mineur. La séparation ne change rien, comme l’ont confirmé l’assemblée plénière du 28 juin 2024 et la loi du 23 juin 2025.
+> **Application.** Jules a causé un dommage. Aucune faute à prouver, ni de lui, ni d’eux.
+> **Conclusion.** Le propriétaire peut réclamer le tout à l’un ou l’autre parent. Leur assurance habitation couvre en général ce risque.
+
+!retenir Comptez vos points honnêtement. Entre 10 et 12, vous êtes dans la course. Ce qui fait passer à 15, c’est l’application condition par condition.
+
+# Sujet complet n° 2 : L’Atelier des Gants | 6
+
+Second sujet, même durée. Il contient une décision à analyser et des questions de cours. Tout est inventé, y compris la décision : elle imite la forme d’un arrêt, pour l’exercice seulement.
+
+## La situation
+
+Zoé Marchal fabrique des gants en cuir à Millau. Artisane, elle est inscrite au registre national des entreprises. Elle emploie deux personnes. En 2025, elle a déposé la marque « Main de Zoé » pour des gants. Nous sommes en novembre 2026.
+
+## Dossier 1 : Lire une décision (6 points)
+
+**Document 1. Décision fictive.** Chambre civile, 12 mars 2026.
+
+« Attendu que, le 3 mai 2021, M. A. a vendu à Mme B. un atelier pour le prix de 160 000 euros ; que, le 10 juillet 2021, Mme B. a appris que l’administration avait notifié au vendeur, dès le mois de février 2021, un projet de route supprimant l’accès des camions ; qu’elle a demandé la nullité de la vente ;
+
+Attendu que, pour rejeter sa demande, l’arrêt d’appel retient que le projet était consultable en mairie et qu’il appartenait à l’acquéreur de se renseigner ;
+
+Qu’en se déterminant ainsi, sans rechercher si le vendeur, qui connaissait l’importance de cet accès pour l’activité de l’acquéreur, n’avait pas volontairement gardé le silence sur le projet, la cour d’appel n’a pas donné de base légale à sa décision au regard de l’article 1137 du Code civil ;
+
+Par ces motifs : casse et annule. »
+
+?! Question 1 (2 points). Présentez les faits, la procédure et les prétentions.
+> **Faits.** Un vendeur cède un atelier. Il savait depuis trois mois qu’un projet public supprimerait l’accès des camions. Il n’en a rien dit. L’acheteuse le découvre deux mois après.
+> **Procédure.** Elle demande la nullité de la vente. La cour d’appel rejette sa demande. Elle forme un pourvoi. Le jugement de première instance n’est pas précisé : on le signale sans l’inventer.
+> **Prétentions.** L’acheteuse reproche au vendeur son silence. Le vendeur, suivi par la cour d’appel, répond que l’information était publique et que l’acheteuse devait se renseigner.
+
+?! Question 2 (1 point). Quel est le problème de droit ?
+> Le silence volontaire d’un vendeur sur un fait déterminant pour l’acheteur peut-il constituer un dol, alors que l’information était accessible au public ?
+
+?! Question 3 (2 points). Expliquez la solution.
+> **Décision.** La Cour casse pour **défaut de base légale** : la cour d’appel n’a pas fait toutes les recherches nécessaires. Elle ne dit pas encore qu’il y a dol.
+> **Règle.** L’article 1137 assimile au dol la dissimulation intentionnelle d’une information dont on sait le caractère déterminant.
+> **Raison.** Même accessible, l’information devait être révélée si le vendeur savait qu’elle comptait et s’il s’est tu exprès. L’erreur provoquée par un dol est toujours excusable (article 1139) : reprocher à l’acheteuse de ne pas s’être renseignée ne suffit pas.
+> **Suite.** Une cour d’appel de renvoi vérifiera la connaissance, l’intention et le caractère déterminant.
+
+?! Question 4 (1 point). Quel autre fondement l’acheteuse aurait-elle pu invoquer ?
+> **L’erreur** sur une qualité essentielle : l’accès des camions, s’il était entré dans le champ du contrat. Mais elle doit être excusable, et le projet consultable la fragilise. Le manquement au **devoir d’information** de l’article 1112-1 ouvre aussi droit à des dommages-intérêts.
+
+## Dossier 2 : La création copiée (4 points)
+
+Zoé a dessiné un gant avec une couture en spirale, vendu depuis janvier 2025, sans dépôt de dessin. En septembre 2026, la société Gantix, de Lille, vend un gant presque identique sous le nom « Mains de Zoey ». Sur ses affiches : « Enfin des gants français qui ne se décousent pas, contrairement à d’autres, à Millau. » Zoé est la seule fabricante connue à Millau dans cette gamme.
+
+?! Question 1 (2 points). Comment Zoé peut-elle protéger son nom et son dessin ?
+> **Le nom.** Marque déposée. « Mains de Zoey » est très proche à l’œil, à l’oreille et par l’idée, pour des produits identiques : risque de confusion. Action en **contrefaçon de marque**.
+> **Le dessin, sans dépôt.** Droit d’auteur, si la couture en spirale est **originale** : la protection naît sans formalité. Zoé doit montrer ses choix créatifs et sa date, par des croquis et des photos datés.
+> **Autre piste.** L’Union européenne protège certains dessins **non enregistrés** pendant trois ans à partir de leur première divulgation dans l’Union : janvier 2025 plus trois ans, donc encore actif. Cette piste donne un bonus.
+> **Trop tard pour un dépôt ?** Le délai de grâce de douze mois après la première divulgation est passé.
+
+?! Question 2 (2 points). Que penser de l’affiche ?
+> **Qualification.** Dénigrement, une forme de concurrence déloyale : jeter le discrédit sur un concurrent identifiable, même sans le nommer.
+> **Fondement.** Article 1240 : faute, préjudice, lien.
+> **Application.** « D’autres, à Millau » la désigne clairement. L’affirmation n’est pas prouvée. Le préjudice moral, au moins, en résulte.
+> **Demandes.** Retrait sous astreinte, réparation, publication. La demande repose sur des faits distincts de la contrefaçon : elle peut donc s’y ajouter.
+
+## Dossier 3 : Crédit, garantie et impayé (6 points)
+
+**Document 2.** En 2024, la société Peaucier, entreprise individuelle de M. Peaucier, tanneur, a obtenu un prêt de 50 000 €. Le père de M. Peaucier, retraité, a signé un cautionnement solidaire avec une mention complète, pour 50 000 € en principal et accessoires. Ses revenus : 1 500 € par mois, un livret de 6 000 €, pas d’immeuble.
+
+**Document 3.** Zoé a livré à une boutique de Rodez, la SARL Doigts de Fée, 80 paires de gants, le 5 juin 2026, pour 6 400 €. Facture payable à trente jours. Conditions acceptées par écrit avant la livraison : « Le vendeur garde la propriété des marchandises jusqu’au paiement complet du prix. » Rien n’a été payé. Il reste 50 paires en rayon.
+
+?! Question 1 (2 points). Le père peut-il échapper à la banque, en tout ou en partie ?
+> **Validité.** La mention est complète : la nullité est exclue.
+> **Disproportion.** 50 000 € pour 18 000 € de revenus annuels et 6 000 € d’épargne : déséquilibre manifeste au jour de la signature. Son engagement est **réduit** au montant qu’il pouvait assumer (article 2300). Il n’est pas effacé.
+> **Autres moyens.** Information annuelle, alerte au premier incident, mise en garde si le prêt était inadapté.
+> **Remarque.** Le document parle de « société » et d’« entreprise individuelle ». Ce sont deux choses différentes. M. Peaucier est lui-même le débiteur.
+
+?! Question 2 (2 points). Comment Zoé peut-elle obtenir 6 400 € rapidement ?
+> **Dette.** Certaine, liquide, exigible depuis le 5 juillet 2026. Preuves : commande, bon de livraison, facture. Preuve libre contre une société commerciale.
+> **Étape 1.** Mise en demeure, avec pénalités de retard et indemnité de 40 €.
+> **Étape 2.** Injonction de payer devant le tribunal de commerce du siège de la débitrice. Signification de l’ordonnance dans les **trois mois**. Opposition possible pendant **un mois**. À défaut, exécution forcée deux mois après la signification.
+> **Autre voie.** Référé-provision, si la dette n’est pas sérieusement contestable.
+> **Délai de fond.** Cinq ans : elle a le temps, mais un impayé vieillit mal.
+
+?! Question 3 (2 points). La boutique est placée en redressement judiciaire en novembre 2026. Que devient la créance ? Que faire des 50 paires ?
+> **La créance.** Le paiement des dettes nées avant le jugement est interdit et les poursuites sont arrêtées. Zoé doit **déclarer** sa créance, en principe dans les deux mois de la publication du jugement. L’UE 2 traite cette procédure.
+> **Les gants.** Réserve de propriété écrite, acceptée avant la livraison : valable. Les 50 paires existent encore en nature. Zoé les **revendique** dans les trois mois de la publication.
+> **Valeur.** 6 400 ÷ 80 = 80 € la paire. Cinquante paires valent **4 000 €**. Pour les 30 vendues, 2 400 €, elle peut réclamer le prix encore dû par les acheteurs, ou rester créancière ordinaire.
+> **Conclusion.** Une ligne dans les conditions de vente sauve ici près des deux tiers de la créance.
+
+## Dossier 4 : Questions de cours (4 points)
+
+?! Question 1 (2 points). Comparez la curatelle et la tutelle.
+> **Points communs.** Mesures judiciaires pour un majeur dont les facultés sont altérées, constatées par un médecin. Nécessaires, subsidiaires, proportionnées, limitées dans le temps, publiées.
+> **Différence d’intensité.** En curatelle, la personne agit et le curateur **assiste** pour les actes graves. En tutelle, le tuteur **représente** la personne de façon continue.
+> **Actes.** Administration : seule en curatelle simple, par le tuteur en tutelle. Disposition : avec le curateur, ou par le tuteur avec une autorisation.
+> **Sanctions.** L’acte fait seul en curatelle n’est annulé que s’il y a préjudice. En tutelle, il est nul de plein droit quand le tuteur devait agir.
+> **Exemple.** Vendre un appartement : deux signatures dans un cas, le tuteur et le juge dans l’autre.
+
+?! Question 2 (2 points). Médiation et arbitrage : quel mode conseiller à deux entreprises qui veulent continuer à travailler ensemble et garder leur conflit secret ?
+> **Médiation.** Un tiers aide les parties à trouver leur solution. Confidentielle, souple, moins chère. Mais sans accord, pas de solution. L’accord peut être homologué.
+> **Arbitrage.** Un ou plusieurs juges privés **tranchent**. Discret, technique. La sentence a l’autorité de la chose jugée. Mais il coûte cher et désigne un perdant. L’appel n’existe que s’il est prévu.
+> **Conseil.** Commencer par la médiation, qui protège la relation. Prévoir au contrat une clause en deux temps : médiation, puis arbitrage en cas d’échec. Attention à la contribution et aux délais de prescription, suspendus pendant la médiation.
+
+!retenir Dans un arrêt, cherchez d’abord un mot : casse, ou rejette. Dans un dossier, cherchez d’abord une date. Ces deux réflexes évitent la moitié des erreurs.
+
 # La fiche de la veille | 6
 
-Une page à lire la veille au soir, avec une tisane. Pas à minuit.
+À lire la veille au soir, avec une tisane. Pas à minuit.
 
 ## Les délais
 
 | Délai | Pour quoi ? |
-| 15 jours | Le Président promulgue la loi |
-| 1 mois | Appel en matière civile |
-| 2 mois | Pourvoi en cassation, recours contre un acte administratif |
+| 8 jours ou 1 mois | Réponse du Conseil constitutionnel sur une loi avant sa promulgation |
 | 14 jours | Rétractation du consommateur |
+| 15 jours | Promulgation d’une loi, appel d’un référé |
+| 1 mois | Appel civil, opposition à une injonction de payer |
+| 2 mois | Pourvoi en cassation civil, recours contre un acte administratif |
+| 3 mois | Signification d’une injonction de payer, revendication d’un bien vendu avec réserve de propriété, filtre puis décision d’une QPC |
+| 4 mois | Saisir la Cour européenne des droits de l’homme |
+| 12 mois | Contester un licenciement |
 | 2 ans | Conformité, vice caché, dette d’un consommateur envers un professionnel |
+| 3 ans | Reprendre un meuble perdu ou volé, produits défectueux, salaires |
 | 5 ans | Prescription de droit commun, nullité d’un contrat |
-| 10 ans | Dommage corporel, durée d’une marque avant renouvellement |
-| 20 ans | Brevet |
+| 10 ans | Dommage corporel, durée d’une marque avant renouvellement, pièces comptables, garantie du constructeur |
+| 20 ans | Brevet, délai butoir de la prescription |
 | 30 ans | Prescription acquisitive d’un immeuble sans titre |
 | 70 ans | Droit d’auteur après la mort de l’auteur |
+
+## Les sommes
+
+| Montant | Il sert à… |
+| 1 500 € | Exiger un écrit pour prouver un acte juridique |
+| 5 000 € | Fixer la limite sans appel, et la tentative amiable obligatoire |
+| 10 000 € | Fixer la limite sans avocat, et les petits litiges de proximité |
+| 500 € | Franchise sur les biens, pour un produit défectueux |
+| 50 € | Contribution pour saisir le tribunal judiciaire ou les prud’hommes |
+| 40 € | Indemnité de recouvrement entre professionnels |
 
 ## Les articles à connaître
 
 | Article du Code civil | Idée |
+| 2 | La loi ne vaut que pour l’avenir |
+| 4 et 5 | Le juge doit juger, mais pas faire la loi |
+| 9 | Vie privée |
+| 414-1 | Être sain d’esprit pour s’engager |
 | 544 | La propriété |
-| 1103 et 1104 | Force obligatoire et bonne foi |
-| 1112 | Négociations |
+| 815 | Sortir de l’indivision |
+| 1101 à 1104 | Contrat, liberté, force obligatoire, bonne foi |
+| 1112 et 1112-1 | Négociation, information |
+| 1123 et 1124 | Pacte de préférence, promesse unilatérale |
 | 1128 | Conditions de validité du contrat |
 | 1130 à 1143 | Erreur, dol, violence |
+| 1170 et 1171 | Clauses qui vident ou déséquilibrent |
 | 1195 | Imprévision |
-| 1217 | Les sanctions de l’inexécution |
-| 1218 | Force majeure |
+| 1199 | Effet relatif |
+| 1217 et 1218 | Sanctions de l’inexécution, force majeure |
+| 1231-3 et 1231-5 | Préjudice prévisible, clause pénale |
 | 1240 à 1242 | Responsabilité extracontractuelle |
-| 1353 et 1359 | Preuve |
+| 1245 | Produits défectueux |
+| 1253 | Trouble anormal de voisinage |
+| 1353 et 1359 | Charge de la preuve, écrit |
 | 1641 | Vices cachés |
+| 2224 | Prescription de cinq ans |
+| 2276 | Possession des meubles |
+| 2284 et 2285 | Droit de gage général |
+| 2288, 2297, 2300 | Caution : définition, mention, proportion |
+
+| Autre code | Idée |
+| Commerce, L. 110-3 | Preuve libre contre un commerçant |
+| Commerce, L. 121-1 | Définition du commerçant |
+| Commerce, L. 526-1 et L. 526-22 | Résidence protégée, deux patrimoines |
+| Consommation, L. 212-1 | Clauses abusives |
+| Consommation, L. 217-3 | Conformité |
+| Consommation, L. 221-18 | Rétractation |
+| Propriété intellectuelle, L. 111-1 | Droit d’auteur sans dépôt |
 
 Un article mal cité coûte plus cher qu’un article oublié. Si vous doutez du numéro, écrivez la règle sans lui.
 
 ## Les décisions à raconter en une phrase
 
-- **Blanco, 1873 :** la responsabilité de l’État suit ses propres règles.
+- **Blanco, 1873 :** la responsabilité de l’État suit ses propres règles, devant le juge administratif.
+- **Canal de Craponne, 1876 :** le juge ne révise pas le contrat. Depuis 2016, l’article 1195 l’a changé.
 - **Clément-Bayard, 1915 :** on ne peut pas utiliser sa propriété pour nuire.
 - **Jand’heur, 1930 :** le gardien d’une chose répond du dommage, sans faute.
-- **Jacques Vabre, 1975, et Nicolo, 1989 :** le traité l’emporte sur la loi.
+- **Franck, 1941 :** la garde, c’est l’usage, la direction et le contrôle.
+- **Costa contre ENEL, 1964 :** le droit européen l’emporte sur la loi nationale.
+- **Liberté d’association, 1971 :** le préambule de la Constitution s’impose au législateur.
+- **Jacques Vabre, 1975, et Nicolo, 1989 :** le juge écarte la loi contraire à un traité.
 - **Poussin, 1978 :** le vendeur aussi peut invoquer l’erreur.
 - **Chronopost, 1996 :** une clause ne peut pas vider l’obligation essentielle.
+- **Bertrand, 1997 :** les parents répondent de plein droit.
+- **Baldus, 2000 :** l’acheteur n’a pas à révéler la valeur.
+- **Costedoat, 2000 :** le salarié qui reste dans sa mission n’est pas responsable envers les tiers.
+- **Manoukian, 2003 :** la rupture fautive des négociations ne rembourse pas le gain espéré.
+- **Assemblée plénière, 22 décembre 2023 :** une preuve déloyale peut être admise, si elle est indispensable et proportionnée.
+
+## Les couples que l’on confond
+
+| Premier mot | Second mot | La différence en une ligne |
+| Nullité | Résolution | Mal né, ou mal exécuté |
+| Résolution | Résiliation | Efface aussi le passé, ou seulement l’avenir |
+| Erreur | Dol | Je me trompe, ou l’on me trompe |
+| Vice caché | Défaut de conformité | Mauvaise qualité, ou pas la bonne chose |
+| Obligation de moyens | Obligation de résultat | Essayer, ou réussir |
+| Curatelle | Tutelle | Assister, ou représenter |
+| Règlement | Directive | S’applique seul, ou attend une transposition |
+| Règlement européen | Décret français | Au-dessus de la loi, ou au-dessous |
+| Suspension | Interruption | Pause, ou retour à zéro |
+| Irrecevable | Mal fondé | Porte fermée, ou procès perdu |
+| Caution | Dépôt de garantie | Une personne, ou une somme |
+| Médiateur | Arbitre | Aide, ou décide |
 
 ## Les trois minutes avant de rendre la copie
 
@@ -2477,10 +6346,17 @@ Un article mal cité coûte plus cher qu’un article oublié. Si vous doutez du
 ~ 70 ans
 > 10 ans, c’est la marque avant renouvellement. 70 ans, c’est le droit d’auteur après la mort de l’auteur.
 
+? Un contrat valable s’arrête parce qu’une partie n’a pas livré. On parle de…
++ Résolution
+~ Nullité
+~ Confirmation
+> Le contrat était bien né. Il finit à cause de l’inexécution.
+
 = Droit commun : Règle générale, qui s’applique quand aucune règle spéciale n’existe.
 = Fondement : Texte ou principe sur lequel repose une demande.
+= Défaut de base légale : Reproche fait à un juge qui n’a pas vérifié toutes les conditions de la règle.
 
-!retenir Le jury ne cherche pas un poète ni un perroquet. Il cherche quelqu’un qui raisonne.`,"dcg-ue-10-comptabilite-approfondie":`# Un bateau, trois valeurs | 1
+!retenir Une nuit de sommeil vaut mieux qu’un chapitre de plus. Vous savez déjà beaucoup de choses. Demain, il suffira de les appliquer, une condition après l’autre.`,"dcg-ue-10-comptabilite-approfondie":`# Un bateau, trois valeurs | 1
 
 À Lorient, un voilier de douze mètres attend sous la bâche. Il a coûté 310 000 € à fabriquer. Un client en donnerait 420 000. Un ferrailleur, 40 000. « Alors, il vaut combien ? » demande Soizic, la patronne des Chantiers Kerdoran. Gwen, sa directrice financière, répond : « Ça dépend du livre que l’on ouvre. »
 
