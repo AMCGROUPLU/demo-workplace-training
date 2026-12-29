@@ -48101,7 +48101,7540 @@ Une calculatrice et des piles neuves. La convocation, une pièce d’identité. 
 !scene [Dans la cave, un an plus tard]
 ! La cave de la Nive sent le bois neuf. Le découvert est à zéro depuis le 3 février. Sur le mur, Peio a accroché trois choses : un diplôme, celui de Xan ; une courbe de trésorerie, un peu tordue ; et une étiquette de fromage. Dessus, quelqu’un a écrit à la main : « Le bénéfice est une opinion, la patience est un actif. » Personne n’a avoué. Mais Mme Etcheverry sourit dans son tricot.
 
-!retenir Vous savez lire une entreprise, choisir un projet, trouver l’argent et passer le mois de juin. Le reste s’appelle l’expérience. Bonne route.`,"dcg-ue-8-systemes-d-information-de-gestion":`%base
+!retenir Vous savez lire une entreprise, choisir un projet, trouver l’argent et passer le mois de juin. Le reste s’appelle l’expérience. Bonne route.`,"dcg-ue-7-management":`# Un croissant, une mouette, une organisation | 1
+
+Lundi, sept heures. Barnabé arrive à Port-l’Estran avec un sac, un ordinateur et un croissant. Il commence son alternance chez Grand Vent, une fabrique de cerfs-volants et de voiles. Devant la porte, une mouette lui prend le croissant avec une précision de chirurgien. « C’est Colbert, dit une dame en blouse bleue. Tout le monde contribue. » Voilà une première leçon de management : ici, il y a des règles, et elles ne sont pas toutes écrites.
+
+## Ce que la foule ne sait pas faire
+
+Regardez une plage en août. Mille personnes, un même soleil, un même but : se reposer. Personne ne coordonne rien. C’est une **foule**. Maintenant, regardez le club nautique. Dix bénévoles gonflent les bateaux, surveillent, rangent, tiennent la caisse. C’est une **organisation**.
+
+| Question | La plage | Le club nautique |
+| Y a-t-il un but partagé ? | Un but identique, mais chacun pour soi | Oui, faire naviguer les autres |
+| Se partage-t-on le travail ? | Non | Oui |
+| Y a-t-il une coordination ? | Non | Un planning et un responsable |
+| Cela dure-t-il ? | Jusqu’à la pluie | D’une année à l’autre |
+
+Un **but identique** ne suffit pas. Il faut un **but commun**, que l’on ne peut atteindre qu’ensemble.
+
+## L’action collective, une bonne idée fragile
+
+L’**action collective** permet trois choses : faire plus, faire mieux, faire ce que personne ne ferait seul. Mais elle a un défaut de naissance. Chacun peut se dire : « Si les autres travaillent, je peux me reposer. » L’économiste Mancur Olson l’appelle le **passager clandestin**. Il profite du voyage sans payer son billet.
+
+Chester **Barnard**, dirigeant américain, écrit en 1938 qu’une organisation tient grâce à trois éléments.
+
+%flux Les trois piliers de Barnard : Un but commun > La volonté de coopérer > La communication
+
+Retirez un pilier, et tout s’écroule. Sans but, on s’agite. Sans volonté, on traîne. Sans communication, on se cogne.
+
+!exemple [Les trois piliers à l’atelier] L’équipe de nuit cousait des voiles pour des bateaux qu’elle n’avait jamais vus. Les défauts montaient. Azélie Tournemine, la présidente, a organisé une sortie en mer un samedi. Deux heures de vent, trois malades, et un pêcheur qui explique pourquoi une couture qui lâche est dangereuse. Les défauts ont baissé de moitié. Le but était connu. Il n’était pas **senti**.
+
+## Que gagne-t-on à s’organiser ?
+
+- **De la puissance.** Une voile de 40 m² ne se retourne pas à deux mains.
+- **De la compétence.** Chacun approfondit son métier.
+- **De la mémoire.** Une organisation se souvient, même quand quelqu’un part à la retraite.
+- **De la confiance pour les autres.** Le client sait à qui parler.
+
+Le prix à payer existe aussi : des réunions, des règles, des malentendus. Le **management** est l’art de garder les gains en réduisant ce prix.
+
+? Trente voisins nettoient la plage un dimanche, à l’appel d’une affiche. Ils ne se revoient jamais. Que leur manque-t-il pour former une organisation ?
++ La durée et une coordination établie
+~ Un but commun
+~ Des balais
+> C’est une action collective ponctuelle. Si le groupe se donne un nom, des rôles et un rendez-vous chaque mois, il devient une organisation.
+
+?! Une bande de six amis part en randonnée. Aucun n’a rien préparé, chacun pensait que l’autre avait la carte. Analysez la situation avec les trois piliers de Barnard, puis proposez deux remèdes simples.
+> **Le but commun** existe : marcher ensemble. **La volonté de coopérer** aussi, tout le monde est venu. C’est **la communication** qui a manqué : personne n’a dit qui faisait quoi.
+> On retrouve aussi le passager clandestin : chacun a compté sur l’effort des autres.
+> **Remèdes.** Une liste de tâches avec un nom devant chaque tâche, et un message de vérification la veille. Autrement dit : un partage du travail et une coordination. La bande devient une petite organisation.
+
+= Organisation : Groupe durable de personnes qui se partagent le travail et se coordonnent pour un but commun.
+= Action collective : Action menée ensemble pour un résultat impossible à atteindre seul.
+= Passager clandestin : Personne qui profite de l’effort des autres sans y participer.
+
+!retenir Une organisation, c’est un but commun, un partage du travail, une coordination et de la durée. Sans volonté de coopérer, rien ne tient.
+
+# Le but, l’objectif et le bouton rouge | 1
+
+À l’entrée de l’atelier, un panneau dit : « Notre but : donner des ailes aux gens. » Dessous, quelqu’un a collé un papier : « Objectif : 1 200 voiles avant le 30 juin. » Et dessous encore, au feutre : « Objectif réel : partir à 17 h. » Trois phrases, trois niveaux de vérité.
+
+## Du plus large au plus précis
+
+%pyramide Du rêve au lundi matin : Raison d’être > But > Objectif > Action
+
+| Niveau | Question | Exemple |
+| Raison d’être | À quoi servons-nous ? | Rendre le vent utile |
+| But | Vers quoi allons-nous ? | Devenir la référence des voiles pour petits bateaux |
+| Objectif | Quel résultat, pour quand ? | Équiper 60 bateaux avant décembre |
+| Action | Que fait-on lundi ? | Visiter trois ports |
+
+Un bon objectif est **SMART**.
+
+| Lettre | Sens | Faux ami |
+| S | Spécifique | « S’améliorer » |
+| M | Mesurable | « Être meilleur » |
+| A | Accepté, atteignable | Imposé d’en haut, sans discussion |
+| R | Réaliste, relié au but | Doubler les ventes sans machine |
+| T | Limité dans le temps | « Dès que possible » |
+
+## Les buts officiels et les autres
+
+Dans la vie, une organisation poursuit plusieurs buts à la fois. Le sociologue Charles **Perrow** distingue les buts **officiels**, ceux du site internet, et les buts **opérants**, ceux que l’on poursuit vraiment. Pour connaître les seconds, ne lisez pas l’affiche. Regardez où va l’argent, ce que l’on félicite, et ce dont on parle le vendredi soir.
+
+!scene [Le comité des affiches] « Notre valeur première est la sécurité », dit le directeur d’une usine voisine. Barnabé demande quel est le premier chiffre affiché dans l’atelier. Un silence. « Les tonnes produites. » « Et le deuxième ? » « Les tonnes d’hier. » La sécurité est en bas, à droite, derrière la plante verte.
+
+## Quand l’objectif se retourne contre le but
+
+On raconte qu’une usine de clous était jugée au **poids** produit : elle fabriqua d’énormes clous inutiles. On la jugea alors au **nombre** : elle fabriqua des clous minuscules. L’histoire est sans doute une fable, mais le mécanisme est réel. Quand une mesure devient une cible, elle cesse souvent d’être une bonne mesure. C’est la **loi de Goodhart**.
+
+| Objectif seul | Effet possible | Ce que l’on ajoute |
+| Nombre d’appels traités | On raccroche vite | Problème réglé au premier appel |
+| Nombre de voiles cousues | Défauts en hausse | Taux de retour |
+| Baisse des coûts | Formation supprimée | Heures de formation |
+
+!attention Un objectif chiffré n’est pas toute la mission. Il en est un **morceau** mesurable. Gardez toujours un second indicateur qui surveille le premier.
+
+? Le service client est félicité pour la durée moyenne d’appel la plus courte. Les réclamations explosent. Que s’est-il passé ?
++ La mesure a remplacé le but : on écourte au lieu de résoudre
+~ Les clients sont devenus plus nombreux et c’est tout
+~ L’objectif n’était pas mesurable
+> Il était très mesurable. C’est même le problème : on a mesuré ce qui était facile, pas ce qui comptait.
+
+?! Transformez ces trois phrases en objectifs SMART pour Grand Vent : « Vendre plus sur internet », « Réduire les déchets », « Mieux accueillir les nouveaux ».
+> **Internet.** Passer de 14 % à 20 % des ventes de loisir réalisées sur le site avant le 31 décembre, sans baisser la note moyenne des clients.
+> **Déchets.** Ramener les chutes de tissu de 12 % à 9 % de la matière achetée en douze mois, dans l’atelier de coupe.
+> **Accueil.** Donner un parrain et un programme de trois semaines à 100 % des nouveaux salariés dès le 1er mars, et obtenir une note d’accueil d’au moins 4 sur 5 après deux mois.
+> Remarquez que chaque objectif a un chiffre, une date, et souvent un garde-fou.
+
+= But : Direction large et durable que l’organisation veut suivre.
+= Objectif SMART : Résultat spécifique, mesurable, accepté, réaliste et daté.
+= Buts opérants : Buts réellement poursuivis, visibles dans les choix de tous les jours.
+= Loi de Goodhart : Quand une mesure devient une cible, elle perd souvent sa qualité de mesure.
+
+!retenir Le but donne envie, l’objectif permet de vérifier. Méfiez-vous d’un objectif qui oublie son but.
+
+# La performance a plusieurs visages | 1
+
+Fin d’année, réunion des résultats. « Excellente performance », dit la finance. « Trois accidents », dit Rosalie, aux ressources humaines. « Quatre tonnes de tissu à la benne », dit Ysaline, à la recherche. Le mot est le même, les visages ne sourient pas tous. Alors, excellente ou pas ?
+
+## Trois mots, trois rapports
+
+%flux Le triangle de la performance : Objectifs > Moyens > Résultats
+
+| Mot | On compare… | Question |
+| Efficacité | Résultat et objectif | Avons-nous réussi ? |
+| Efficience | Résultat et moyens | À quel prix ? |
+| Pertinence | Objectif et moyens | Avions-nous les moyens de notre ambition ? |
+
+!exemple [Un petit calcul] L’atelier devait coudre 500 voiles avec 1 000 heures. Il en a cousu 500 avec 1 250 heures. **Efficacité** : 500 ÷ 500 = 100 %. **Efficience** : il a fallu 2,5 heures par voile au lieu de 2, soit 25 % de plus. L’objectif est atteint. La performance, elle, est à moitié là.
+
+## La performance globale
+
+John Elkington (1994) propose de regarder trois résultats en même temps : les **personnes**, la **planète**, le **profit**. En français, on parle de **performance globale**.
+
+| Dimension | Question | Indicateurs possibles |
+| Économique | L’activité est-elle viable ? | Marge, trésorerie, ventes |
+| Sociale | Les personnes vont-elles bien ? | Accidents, formation, départs |
+| Environnementale | Que prend-on et que rejette-t-on ? | Énergie, déchets, CO₂ |
+
+Ces trois dimensions ne sont pas trois listes séparées. Elles se tiennent. Un tissu gaspillé coûte de l’argent et pollue. Une couturière épuisée se blesse, coûte un remplacement et emporte trente ans de savoir-faire.
+
+## Performant pour qui ?
+
+La même décision n’est pas jugée de la même façon par tous.
+
+| Décision : fermer l’atelier du samedi | Jugement |
+| Associés | Moins de coûts, à surveiller |
+| Salariés | Enfin des week-ends |
+| Clients pressés | Un jour d’attente en plus |
+| Voisins | Du silence |
+
+Dire « c’est performant » sans dire **pour qui** et **sur quelle durée**, c’est dire « il fait beau » sans préciser où.
+
+!attention Court terme et long terme se disputent souvent. Couper la recherche améliore le résultat de l’année. Cinq ans plus tard, il n’y a plus rien à vendre. Une performance se juge sur plusieurs horizons.
+
+? Une clinique soigne plus de patients avec moins d’infirmières. Les erreurs de dosage augmentent. Que dire ?
++ L’efficience apparente cache une perte de qualité et un risque
+~ Elle est plus performante, sans discussion
+~ Elle est inefficace parce qu’elle a moins d’infirmières
+> Un gain mesuré sur les moyens ne vaut rien si le résultat se dégrade. Ici, le résultat attendu est un patient bien soigné.
+
+?! Grand Vent vend 5 000 cerfs-volants par an à une chaîne de magasins. La marge est de 2 € par pièce, l’atelier fait des heures supplémentaires en mai, et 9 % des produits reviennent. Appréciez la performance de ce contrat.
+> **Sur le plan économique**, le contrat rapporte au plus 5 000 × 2 = 10 000 € avant les retours. Environ 450 produits reviennent, avec un coût de transport, de réparation et d’image. Le gain peut disparaître.
+> **Sur le plan social**, les heures supplémentaires de mai fatiguent l’équipe au moment où il faut préparer l’été.
+> **Sur le plan environnemental**, un produit retourné voyage deux fois et finit parfois à la benne.
+> **Conclusion.** Le contrat est efficace si l’objectif était le volume. Il est peu efficient et faible sur le plan global. Trois pistes : renégocier le prix, traiter la cause des retours, ou arrêter.
+
+= Efficacité : Rapport entre le résultat obtenu et l’objectif fixé.
+= Efficience : Rapport entre le résultat obtenu et les moyens utilisés.
+= Pertinence : Rapport entre les moyens engagés et l’objectif visé.
+= Performance globale : Performance économique, sociale et environnementale, regardée ensemble.
+
+!retenir Efficace : le but est touché. Efficient : sans gaspiller. Performant : pour qui, et pour combien de temps ?
+
+# Trois étages et un escalier | 1
+
+Anselme, directeur financier et tuteur de Barnabé, dessine sur une nappe en papier. Trois étages, un toit, une cave. « La cave, c’est quoi ? » « Les archives. N’y va pas seul. » Le reste du dessin, en revanche, va vous servir jusqu’à la fin de ce livre.
+
+## Le mot « management »
+
+Le mot vient probablement de l’italien « maneggiare », qui veut dire manier, conduire un cheval avec la main. On y trouve une bonne image : tenir les rênes, sans tirer tout le temps. **Manager**, c’est obtenir un résultat avec d’autres personnes et avec des moyens limités.
+
+## Les trois niveaux
+
+| Niveau | Objet | Horizon | Qui surtout ? |
+| Stratégique | La direction, les activités, les ressources | 3 à 10 ans | Dirigeants, conseil |
+| Organisationnel | La structure, les personnes, les décisions, le pouvoir | Quelques mois à 3 ans | Directions, managers |
+| Opérationnel | Les activités de chaque jour | Heures, jours, semaines | Chefs d’équipe, équipes |
+
+Le programme donne 30 heures au premier, 80 au deuxième et 50 au troisième. Ajoutez les 40 heures du **contexte**, le sujet de ce premier module. Le message est clair : le jury aime l’**humain** et l’**organisation**.
+
+%barres Les 200 heures du programme : Contexte 40 h > Stratégique 30 h > Organisationnel 80 h > Opérationnel 50 h
+
+## L’escalier compte autant que les étages
+
+La stratégie **descend** en objectifs, puis en actions. Mais elle **remonte** aussi. Chez Grand Vent, une couturière, Marcelle, a remarqué que des pêcheurs achetaient des voiles de sport pour économiser du carburant. Elle l’a dit à Philibert, son chef d’atelier. Philibert l’a dit à Azélie. Trois ans plus tard, les voiles pour bateaux représentent 18 % des ventes.
+
+| Si l’escalier est cassé… | On observe… |
+| Vers le bas | Une belle stratégie que personne n’applique |
+| Vers le haut | Des dirigeants qui découvrent les problèmes dans le journal |
+| Entre services | Chacun améliore son coin et l’ensemble recule |
+
+!scene [Les trois tailleurs de pierre] Trois ouvriers taillent la même pierre. « Que faites-vous ? » Le premier : « Je gagne ma vie. » Le deuxième : « Je fais le meilleur travail de la région. » Le troisième : « Je construis une cathédrale. » Peter Drucker aimait cette vieille histoire. Il se méfiait surtout du deuxième : fier de son métier, il pourrait tailler une pierre magnifique qui n’entre dans aucun mur.
+
+? Azélie veut « des voiles réparables pendant dix ans ». L’acheteur choisit, pour économiser 3 €, une fixation impossible à démonter. Quel niveau n’a pas entendu l’autre ?
++ Le niveau opérationnel n’a pas reçu, ou pas compris, la stratégie
+~ Le niveau stratégique s’est trompé
+~ L’acheteur est malhonnête
+> Il a bien fait son travail selon son objectif à lui : payer moins. Personne ne lui a dit que la réparation était le cœur de la promesse.
+
+?! Une chaîne de salons de thé décide de « devenir la plus accueillante du pays ». Donnez une décision cohérente à chaque niveau, puis une décision incohérente que l’on pourrait observer.
+> **Stratégique.** Choisir des lieux plus petits et mieux placés, et renoncer aux ventes à emporter de masse.
+> **Organisationnel.** Donner aux équipes le droit d’offrir une boisson en cas d’erreur, former les responsables à l’écoute.
+> **Opérationnel.** Prévoir deux personnes en salle aux heures de pointe, saluer chaque client dans la minute.
+> **Incohérence possible.** Supprimer une personne en salle pour réduire les coûts, ou noter les équipes seulement sur la vitesse d’encaissement. L’accueil resterait alors une affiche.
+
+= Management : Conduite d’une organisation ou d’une équipe pour obtenir un résultat avec des moyens limités.
+= Alignement : Accord entre la stratégie, l’organisation et les activités quotidiennes.
+
+!retenir Trois étages, un seul escalier. On juge une décision à son étage, puis on vérifie qu’elle dit la même chose que les autres.
+
+# Fayol, l’ingénieur qui voulait enseigner le commandement | 1
+
+En 1888, une société minière française est au bord du gouffre. On confie la direction à un ingénieur, Henri Fayol, avec l’idée polie qu’il pourra fermer proprement. Il la redresse. Quand on lui demande son secret, il répond à peu près : « Ce n’est pas de la géologie. C’est de l’administration. Et cela s’apprend. »
+
+## Six fonctions dans l’entreprise
+
+Dans « Administration industrielle et générale » (1916), Fayol range les activités en six familles.
+
+| Fonction | Contenu |
+| Technique | Produire, fabriquer |
+| Commerciale | Acheter, vendre |
+| Financière | Trouver et gérer l’argent |
+| De sécurité | Protéger les biens et les personnes |
+| Comptable | Compter, établir le bilan |
+| Administrative | Diriger l’ensemble |
+
+La sixième est différente. Elle porte sur les **personnes**. Plus on monte, plus elle prend de place. L’ouvrier utilise surtout sa compétence technique, le directeur surtout sa compétence administrative.
+
+## Les cinq verbes
+
+%flux Administrer, selon Fayol : Prévoir > Organiser > Commander > Coordonner > Contrôler
+
+- **Prévoir**, c’est regarder l’avenir et préparer un programme.
+- **Organiser**, c’est réunir les moyens et les personnes.
+- **Commander**, c’est faire fonctionner les équipes.
+- **Coordonner**, c’est relier les efforts.
+- **Contrôler**, c’est vérifier que tout se passe selon les règles et le programme.
+
+## Quatorze principes, dont quelques-uns très vivants
+
+| Principe | En clair | Et aujourd’hui ? |
+| Unité de commandement | Un seul chef par personne | Les structures matricielles y renoncent |
+| Unité de direction | Un seul plan pour un même but | Toujours utile |
+| Équité | Bienveillance et justice | Très actuel |
+| Stabilité du personnel | Laisser le temps d’apprendre | Oublié, puis regretté |
+| Initiative | Laisser proposer | Très actuel |
+| Union du personnel | L’esprit d’équipe | Très actuel |
+
+Fayol imagine aussi la **passerelle** : deux collègues de services différents peuvent se parler directement, au lieu de faire monter et redescendre la question par dix chefs, à condition que leurs chefs soient d’accord.
+
+!attention On présente souvent Fayol comme un homme de chiffres et d’ordres. Relisez sa liste : l’équité, l’initiative et l’union du personnel y figurent. Le citer avec nuance vous distinguera.
+
+## Ce que l’on peut lui reprocher
+
+- Il écrit à partir de **son** expérience, pas d’une enquête comparée.
+- Il pense que ses principes valent **partout**. La contingence dira le contraire.
+- Il décrit un dirigeant idéal, plus calme que les vrais.
+
+? Philibert reçoit deux ordres opposés le même matin : l’un d’Azélie, l’autre de Sidonie. Quel principe de Fayol est blessé ?
++ L’unité de commandement
+~ L’équité
+~ La stabilité du personnel
+> Un salarié, un chef. Philibert ne peut obéir à l’une sans désobéir à l’autre.
+
+?! Le directeur d’une salle de spectacle passe ses soirées à placer les spectateurs et à réparer la sono. La saison prochaine n’est pas programmée et les techniciens ne savent pas quand ils travaillent. Diagnostiquez avec les fonctions et les verbes de Fayol.
+> Le directeur consacre son temps à la fonction **technique**. La fonction **administrative**, qui devrait dominer à son niveau, est vide.
+> **Prévoir** manque : pas de saison. **Organiser** manque : pas de planning. **Coordonner** manque : les techniciens attendent.
+> **Proposition.** Confier la sono et l’accueil à une équipe, bloquer deux matinées par semaine pour la programmation, publier un planning mensuel. Fayol ajouterait : l’initiative des techniciens est une ressource, demandez-leur.
+
+= Fonction administrative : Fonction de direction selon Fayol : prévoir, organiser, commander, coordonner, contrôler.
+= Unité de commandement : Principe selon lequel chaque personne n’a qu’un seul chef.
+= Passerelle : Échange direct entre deux services, sans passer par toute la ligne hiérarchique.
+
+!retenir Diriger est un métier, et ce métier s’apprend. Cinq verbes, dont on oublie souvent le premier et le quatrième.
+
+# Drucker : que devriez-vous faire que vous seul pouvez faire ? | 1
+
+Un conseiller entre dans le bureau d’un grand patron. Le patron parle vingt minutes de ses machines. Le conseiller demande : « Et votre client, qui est-ce ? » Long silence. « Et que veut-il ? » Silence plus long. Peter Drucker facturait surtout ses questions.
+
+## L’entreprise existe pour quelqu’un
+
+Pour Peter **Drucker** (« La pratique du management », 1954), le but d’une entreprise n’est pas le profit. Le profit est une **condition**, comme l’oxygène pour vivre. Personne ne vit **pour** respirer. Le but est de **créer un client**. Deux fonctions y contribuent directement : le marketing et l’innovation.
+
+## Les cinq tâches du manager
+
+| Tâche | Ce que cela demande |
+| Fixer les objectifs | Choisir, et donc renoncer |
+| Organiser | Répartir le travail et choisir les personnes |
+| Motiver et communiquer | Faire une équipe |
+| Mesurer | Avec des repères que chacun comprend |
+| Former les personnes, soi compris | Préparer demain |
+
+## La direction par objectifs
+
+La **direction par objectifs**, DPO, repose sur un échange : on se met d’accord sur les **résultats**, et la personne garde une marge sur les **moyens**. Puis elle peut se contrôler **elle-même**.
+
+%flux Une DPO vivante : Discuter > Fixer ensemble > Laisser faire > Faire le point > Apprendre
+
+| Bien faite | Mal faite |
+| Objectifs discutés | Objectifs tombés du ciel |
+| Trois ou quatre priorités | Trente cases à cocher |
+| Moyens prévus | « Débrouille-toi » |
+| Bilan pour progresser | Bilan pour punir |
+| Quelques mesures d’équipe | Concurrence entre collègues |
+
+On confond parfois **direction par objectifs** et **direction participative par objectifs**, où l’équipe construit aussi les objectifs généraux.
+
+!scene [L’entretien de Sidonie] « Mon objectif est de vendre 10 % de plus », dit Sidonie, directrice commerciale. « Avec quoi ? » demande Azélie. « Avec le même budget, la même équipe et un sourire. » « Alors ce n’est pas un objectif, c’est un souhait. On retire deux salons, on ajoute un vendeur dans les ports, et on se revoit en mars. »
+
+## Limites
+
+- Tout ne se mesure pas. La patience d’un infirmier ne tient pas dans une case.
+- L’objectif individuel peut casser l’**entraide**.
+- Un objectif annuel vieillit vite quand le monde bouge. Beaucoup d’entreprises font donc le point tous les trois mois.
+
+? Quel est le but d’une entreprise pour Drucker ?
++ Créer et garder un client
+~ Faire le plus de profit possible
+~ Donner du travail au patron
+> Le profit est une condition de survie et une preuve de réussite. Il n’explique pas pourquoi l’entreprise existe.
+
+?! Rédigez une mini-DPO pour Anatole, vendeur chargé des ports : deux objectifs, les moyens associés, et un garde-fou.
+> **Objectif 1.** Signer vingt contrats de location de voiles avant le 31 décembre. Moyens : une camionnette de démonstration, deux jours par semaine avec une technicienne.
+> **Objectif 2.** Rencontrer chaque client équipé au moins une fois par trimestre. Moyens : un agenda partagé, une journée par semaine réservée au suivi.
+> **Garde-fou.** Aucun contrat signé sans essai en mer validé par la technicienne, et une satisfaction des clients d’au moins 4 sur 5.
+> **Suivi.** Un point d’une heure en mars, juin et septembre, où Anatole présente lui-même ses résultats et ce qui l’aiderait.
+
+= Direction par objectifs : Accord sur des résultats à atteindre, avec une marge laissée sur les moyens.
+= Autocontrôle : Capacité d’une personne à mesurer et corriger elle-même son travail.
+
+!retenir Drucker demande : pour quel client, avec quels résultats, et que faut-il arrêter de faire ?
+
+# Mintzberg suit les patrons à la trace | 1
+
+Fin des années 1960. Un étudiant suit cinq dirigeants pendant une semaine chacun, avec un carnet et un chronomètre. Il s’attend à voir des penseurs dans de grands bureaux silencieux. Il voit des gens interrompus toutes les neuf minutes, qui adorent le téléphone et mangent debout. Il s’appelle Henry Mintzberg, et il vient d’abîmer un beau mythe.
+
+## La vraie journée
+
+| Le mythe | Ce que Mintzberg observe |
+| Le dirigeant réfléchit longtemps, seul | Beaucoup d’activités courtes, variées, coupées |
+| Il s’appuie sur des rapports | Il préfère la parole, les visites, les bruits de couloir |
+| Il délègue tout le reste | Il a des obligations rituelles : recevoir, représenter |
+| Le management est une science | C’est surtout une pratique, faite de jugement |
+
+La moitié des activités des dirigeants suivis durait **moins de neuf minutes**. Le danger porte un nom : la **superficialité**. On finit par tout effleurer.
+
+## Dix rôles, trois familles
+
+| Famille | Rôle | Azélie le lundi |
+| Interpersonnelle | Symbole | Elle signe le livre d’or de l’école |
+| | Leader | Elle encourage une équipe fatiguée |
+| | Agent de liaison | Elle déjeune avec le maire |
+| Informationnelle | Observateur actif | Elle fait le tour de l’atelier |
+| | Diffuseur | Elle raconte à l’équipe la visite d’un client |
+| | Porte-parole | Elle répond au journal |
+| Décisionnelle | Entrepreneur | Elle lance le projet Bateaux |
+| | Régulateur | Elle gère une panne et une colère |
+| | Répartiteur de ressources | Elle donne 40 000 € à un projet plutôt qu’à un autre |
+| | Négociateur | Elle discute avec la banque |
+
+%flux L’ordre a un sens : L’autorité ouvre des contacts > Les contacts donnent l’information > L’information permet de décider
+
+## À quoi cela sert dans une copie ?
+
+À observer ce qu’un dirigeant **fait** dans un cas. Si le texte dit qu’il court d’une réunion à l’autre et ne voit plus l’atelier, vous pouvez dire : les rôles de négociateur et de porte-parole ont mangé les rôles de leader et d’observateur.
+
+!exemple [Un trou dans les rôles] Le directeur d’un hôtel règle les litiges, signe les achats et répond aux avis en ligne. Il ne parle jamais aux femmes de chambre. Il apprend le départ de quatre d’entre elles par le planning. Le rôle de **leader** et celui d’**observateur** manquent. La solution n’est pas un séminaire. C’est une demi-heure chaque matin, dans les étages.
+
+? La direction change le budget entre deux services. Quel rôle est joué ?
++ Répartiteur de ressources
+~ Agent de liaison
+~ Symbole
+> Qui reçoit l’argent, le temps, les personnes : c’est souvent là que se voit la vraie stratégie.
+
+?! Comparez Fayol et Mintzberg en trois phrases utilisables dans une copie, puis dites comment les réconcilier.
+> **Fayol** décrit ce qu’un dirigeant devrait faire : prévoir, organiser, commander, coordonner, contrôler. Son approche est **normative**.
+> **Mintzberg** décrit ce qu’il fait vraiment : une activité fragmentée, faite de contacts, d’informations et de décisions. Son approche est **descriptive**.
+> On peut les réconcilier : les cinq fonctions existent bien, mais elles se réalisent par petits morceaux, au fil des dix rôles. Un dirigeant prévoit en parlant avec un client, et contrôle en traversant l’atelier.
+
+= Rôles du manager : Dix conduites observées par Mintzberg, en trois familles : interpersonnelle, informationnelle, décisionnelle.
+= Approche normative : Théorie qui dit ce qu’il faudrait faire.
+= Approche descriptive : Théorie qui décrit ce que l’on fait vraiment.
+
+!retenir Un manager agit par morceaux de neuf minutes. Le meilleur sait encore, de temps en temps, prendre une heure.
+
+# L’entrepreneur casse le jouet | 1
+
+En 2009, Azélie Tournemine conçoit des parachutes dans un grand groupe. Elle propose un cerf-volant qui se répare. « Intéressant, dit son directeur, mais les clients rachètent. » Elle vend son bateau, loue un hangar et embauche Philibert et Marcelle. Le premier hiver, ils se chauffent avec les cartons des machines.
+
+## Le portrait de Schumpeter
+
+Pour Joseph **Schumpeter**, l’entrepreneur n’est pas simplement un patron. C’est celui qui réalise de **nouvelles combinaisons**.
+
+| Type d’innovation | Exemple chez Grand Vent |
+| Nouveau produit | Une voile qui aide un moteur de bateau |
+| Nouvelle méthode | Une coupe au laser |
+| Nouveau marché | Les pêcheurs |
+| Nouvelle matière | Un fil qui change de couleur |
+| Nouvelle organisation | Louer au lieu de vendre |
+
+L’innovation crée du neuf et vide l’ancien : c’est la **destruction créatrice**. Les bougies ont eu une longue vie, puis quelqu’un a branché une ampoule. L’entrepreneur gagne pendant un temps un profit de pionnier. Puis les imitateurs arrivent, et tout recommence.
+
+## Qui sont les entrepreneurs ?
+
+| Profil | Moteur |
+| Créateur par conviction | Une idée qui ne le laisse pas dormir |
+| Créateur par nécessité | Retrouver un revenu |
+| Repreneur | Faire revivre une entreprise |
+| Entrepreneur social | Résoudre un problème humain |
+| Intrapreneur | Changer son entreprise de l’intérieur |
+
+## Une autre façon d’avancer : l’effectuation
+
+On imagine l’entrepreneur avec un plan de quarante pages. Saras **Sarasvathy** (2001) a interrogé des entrepreneurs expérimentés. Elle observe autre chose : ils partent de ce qu’ils **ont**, font un petit pas, trouvent un partenaire, corrigent. Elle appelle cela l’**effectuation**.
+
+| Raisonnement classique | Effectuation |
+| Je fixe le but, je cherche les moyens | Je regarde mes moyens, j’imagine des buts |
+| Quel gain puis-je attendre ? | Quelle perte puis-je supporter ? |
+| J’étudie mes concurrents | Je cherche des alliés |
+| L’imprévu est un problème | L’imprévu est une matière première |
+
+!exemple [Azélie sans le savoir] Que possède-t-elle en 2009 ? Une formation, un ami qui coupe, une amie qui coud, un hangar à 300 € par mois. Que peut-elle perdre sans tout perdre ? Son bateau. Le plan de quarante pages est venu cinq ans plus tard, pour la banque.
+
+## Dirigeant, manager, entrepreneur : le même visage ?
+
+Au début, oui. Ensuite, les trois rôles tirent dans des sens différents. L’entrepreneur veut essayer, le manager veut que cela tourne, le dirigeant doit répondre de tout. Beaucoup d’entreprises trébuchent au moment où le fondateur devrait devenir manager, et préfère inventer.
+
+? Un directeur nommé par les associés améliore les horaires, les achats et la qualité, sans rien changer aux produits. Quel rôle domine ?
++ Le manager
+~ L’entrepreneur au sens de Schumpeter
+~ Le mécène
+> Il fait mieux la même chose. C’est précieux. Mais il n’introduit pas de combinaison nouvelle.
+
+?! Une boulangère lance un abonnement : chaque matin, le pain est déposé à la porte, et les invendus du soir partent le lendemain à moitié prix. Est-elle entrepreneure au sens de Schumpeter ? Argumentez.
+> **Oui, en partie.** Le pain n’est pas nouveau. Mais la **façon de vendre** et l’**organisation** le sont pour son marché : un abonnement, une livraison, une seconde vie pour les invendus. Ce sont deux des cinq types d’innovation.
+> **À nuancer.** L’innovation est progressive, pas une rupture mondiale. La destruction créatrice reste locale : les autres boulangeries du quartier devront réagir.
+> **Preuve du risque.** Elle engage de l’argent et du temps sans savoir si les clients suivront. C’est un trait de l’entrepreneur. Le manager, lui, viendra organiser les tournées.
+
+= Innovation (Schumpeter) : Nouvelle combinaison : produit, méthode, marché, matière ou organisation.
+= Destruction créatrice : Mouvement par lequel l’innovation crée du neuf et rend l’ancien inutile.
+= Effectuation : Façon d’entreprendre qui part des moyens disponibles et avance par petits pas.
+
+!retenir L’entrepreneur combine autrement et accepte le risque. Le manager fait durer. Le dirigeant répond des deux.
+
+# Avoir raison dans les deux sens | 1
+
+« Soyez créatifs, mais respectez la procédure. » « Prenez des initiatives, mais demandez avant. » « Pensez à long terme, je veux les chiffres demain. » Barnabé note tout sur la même page. La page commence à lui faire mal à la tête. C’est normal : elle contient des paradoxes.
+
+## Problème, dilemme, paradoxe
+
+| Mot | Ce que c’est | Que fait-on ? |
+| Problème | Un écart à combler | On le résout |
+| Dilemme | Un choix entre deux options | On choisit |
+| Paradoxe | Deux exigences vraies ensemble, opposées, durables | On le gère |
+
+Wendy **Smith** et Marianne **Lewis** (2011) distinguent quatre familles de paradoxes.
+
+%matrice Quatre paradoxes d’organisation : Apprendre = garder ce qui marche, inventer autre chose > Appartenir = être soi, être du groupe > Organiser = contrôler, laisser libre > Performer = gagner de l’argent, être utile
+
+## Trois façons de vivre avec
+
+- **Séparer dans l’espace.** L’atelier suit des règles, le laboratoire a le droit de rater.
+- **Séparer dans le temps.** En hiver, on invente. En été, on livre.
+- **Trouver une solution au-dessus.** Une règle simple qui protège **et** libère : « Jusqu’à 100 €, décidez seuls. »
+
+L’**organisation ambidextre** fait vivre ensemble l’**exploitation** de ce que l’on sait faire et l’**exploration** de ce que l’on ne sait pas encore. James March a montré que chacune mange volontiers l’autre : l’exploitation rassure parce qu’elle rapporte tout de suite.
+
+!exemple [Le budget de Grand Vent] Le sport rapporte aujourd’hui, les bateaux rapporteront peut-être demain. Azélie fixe une règle : 6 % des ventes vont à l’exploration, quoi qu’il arrive dans l’année. Sans règle, chaque mauvais mois mangerait l’avenir.
+
+## Le paradoxe mal traité
+
+Quand on refuse de le voir, le paradoxe devient une **double contrainte** : la personne a tort quoi qu’elle fasse. Dites « soyez autonomes » puis critiquez chaque initiative, et vous fabriquerez des salariés immobiles, ou malades.
+
+? Une directrice annonce : « Une partie de l’équipe garde le service habituel. L’autre teste une nouvelle offre pendant six mois. » Quelle réponse au paradoxe a-t-elle choisie ?
++ Séparer dans l’espace
+~ Supprimer le paradoxe
+~ La double contrainte
+> Deux équipes, deux règles du jeu. Il faudra prévoir comment elles se parlent, sinon elles deviendront étrangères.
+
+?! Un hôpital demande à ses équipes de passer plus de temps avec chaque patient et de recevoir 10 % de patients en plus. S’agit-il d’un problème, d’un dilemme ou d’un paradoxe ? Que proposez-vous ?
+> C’est un **paradoxe** : les deux demandes sont légitimes, qualité humaine et accès aux soins, et elles dureront.
+> **À éviter.** Dire « faites les deux » sans moyens : c’est une double contrainte, qui conduit à l’épuisement.
+> **Pistes.** Séparer : des consultations courtes pour les actes simples, longues pour les annonces difficiles. Libérer du temps : confier la saisie administrative à un assistant ou à un outil vocal, sous contrôle. Dire la vérité : si les moyens n’augmentent pas, fixer une priorité et l’assumer en public.
+
+= Paradoxe : Deux exigences opposées, vraies en même temps et durables.
+= Organisation ambidextre : Organisation qui exploite l’existant et explore le nouveau en même temps.
+= Double contrainte : Deux ordres contradictoires qui mettent la personne en faute dans tous les cas.
+
+!retenir Un problème se résout. Un paradoxe se surveille, comme deux plats sur le feu.
+# Cinq façades sur le port | 1
+
+Samedi, Barnabé fait le tour de Port-l’Estran avec un carnet. Il s’arrête devant une fabrique, une banque, un chantier naval et une épicerie. Quatre entreprises. Pourtant, à la question « à qui appartenez-vous ? », il reçoit quatre réponses, dont un haussement d’épaules.
+
+## L’entreprise, un mot et plusieurs habits
+
+Une **entreprise** produit et vend des biens ou des services. L’Insee la définit comme une unité économique qui a une certaine **autonomie de décision**. Une **société** est un habit juridique. Un artisan en entreprise individuelle dirige une entreprise sans avoir de société.
+
+| Critère | Ce qu’il change pour le management |
+| Taille | Le nombre de règles et d’étages |
+| Propriétaire | Le but et l’horizon |
+| Secteur | Le rythme, la technologie, les normes |
+| Forme juridique | Qui décide, qui risque son argent |
+
+En France, on classe souvent les entreprises en quatre tailles.
+
+| Catégorie | Repère principal |
+| Microentreprise | Moins de 10 personnes |
+| PME | Moins de 250 personnes |
+| ETI | De 250 à 4 999 personnes |
+| Grande entreprise | 5 000 personnes et plus |
+
+Des seuils de chiffre d’affaires et de bilan complètent ces repères. Grand Vent, avec 148 salariés, est une PME.
+
+## Qui possède, et pour quoi ?
+
+| Propriétaire | Horizon | Force | Fragilité |
+| Une famille | La génération suivante | Patience, réputation | Succession, disputes à table |
+| Un fonds | Cinq à sept ans | Argent, méthode | Pression, sortie prévue |
+| Des milliers d’actionnaires | Le trimestre, parfois plus | Capitaux | Distance, volatilité |
+| Les salariés | Leur emploi | Engagement | Peu de capitaux |
+| L’État | Le mandat, la mission | Stabilité | Objectifs parfois contradictoires |
+
+!scene [Trois générations au déjeuner] Chocolaterie Pralin, dimanche midi. Le grand-père veut garder la recette. Le père veut une deuxième usine. La petite-fille veut supprimer l’huile de palme. « On en parle au conseil ? » « On **est** au conseil, dit la grand-mère. Finis tes haricots. »
+
+## Le profit : but, moyen ou résultat ?
+
+Un économiste libéral célèbre, Milton **Friedman**, écrit en 1970 que la responsabilité sociale de l’entreprise est d’accroître ses profits, en respectant les règles du jeu. D’autres répondent que le profit est une condition, et que l’entreprise doit aussi compte de ses effets. Vous retrouverez ce débat plus loin, au chapitre de l’éthique. Pour l’instant, retenez que le profit joue trois rôles.
+
+- Il **récompense** ceux qui ont pris un risque.
+- Il **finance** l’avenir.
+- Il **signale** que des clients trouvent l’offre utile.
+
+? Un fonds entre au capital d’une PME familiale. Qu’est-ce qui change probablement en premier ?
++ Le rythme du contrôle et l’horizon : des comptes plus fréquents, une sortie prévue
+~ Le nom des produits
+~ Le métier de l’entreprise
+> Le fonds veut voir ses résultats et revendre un jour. Cela peut structurer l’entreprise, ou la presser. Souvent les deux.
+
+?! La Chocolaterie Pralin, 60 salariés, appartient à une famille de neuf personnes. Deux veulent vendre leur part, trois veulent investir, quatre s’en moquent. Montrez comment la forme de propriété influence le management.
+> **Sur la stratégie.** L’investissement dépend d’un accord familial, pas seulement de sa rentabilité.
+> **Sur l’argent.** Racheter les parts des deux sortants coûtera de la trésorerie, qui manquera à l’usine.
+> **Sur l’organisation.** Les places de direction risquent d’aller aux noms plutôt qu’aux compétences.
+> **Atouts à ne pas oublier.** La famille accepte un rendement plus lent, protège la réputation et connaît ses salariés.
+> **Pistes.** Un pacte entre associés, un conseil avec deux membres extérieurs, et des critères écrits pour embaucher un cousin.
+
+= Entreprise : Organisation qui produit et vend des biens ou des services et décide de façon autonome.
+= Entreprise familiale : Entreprise dont une famille détient le contrôle et influence la direction.
+= ETI : Entreprise de taille intermédiaire, entre la PME et la grande entreprise.
+
+!retenir Demandez toujours : à qui appartient-elle ? La réponse explique la moitié des décisions.
+
+# Servir tout le monde, sans vendre | 1
+
+À la piscine municipale, l’entrée coûte 3 €. Elle coûte 11 € à la commune. « Quelle mauvaise affaire ! » s’écrie Barnabé. La maître-nageuse montre du doigt vingt-quatre enfants accrochés au bord. « Eux, ils sauront nager. Mets-le dans ton tableau. »
+
+## Le service public
+
+Une **organisation publique** appartient à l’État, à une collectivité ou à la sécurité sociale. Son but est l’**intérêt général**. Son argent vient surtout des impôts et des cotisations. En France, le service public suit trois grands principes.
+
+| Principe | En clair | À la piscine |
+| Continuité | Le service ne s’arrête pas | Une date de vidange annoncée |
+| Égalité | Le même traitement pour tous | Le même tarif pour la même situation |
+| Adaptation | Le service évolue | Un bassin accessible en fauteuil |
+
+## Manager autrement ?
+
+| Question | Entreprise | Organisation publique |
+| Qui juge le résultat ? | Le client, l’associé | L’usager, l’élu, le citoyen |
+| Peut-on choisir ses clients ? | Oui, en partie | Non, tout le monde a droit au service |
+| D’où viennent les moyens ? | Des ventes | D’un budget voté |
+| Qui fixe la stratégie ? | Le conseil | Les élus, la loi |
+
+Depuis les années 1980, le **nouveau management public** a importé des outils privés : objectifs, indicateurs, mise en concurrence, contrats. Les résultats sont discutés. Certains services sont plus rapides. Mais quand on paie à l’acte ce qui demande du temps, on récolte des actes, pas toujours du soin.
+
+!attention « L’usager est un client comme un autre » est une phrase à manier avec prudence. Un client peut partir. Un usager a des droits, il est aussi citoyen, et il finance le service qu’il critique.
+
+## Une troisième voie : le partenariat
+
+La commune peut gérer elle-même, on dit en **régie**. Elle peut confier la gestion à une entreprise, par une **délégation de service public**. Dans les deux cas, elle reste responsable du service.
+
+| | Régie | Délégation |
+| Avantage | Contrôle direct | Expertise, investissement |
+| Risque | Moyens limités | Contrat mal écrit, dépendance |
+
+? La commune délègue sa piscine. Les vestiaires sont sales et les habitants protestent. À qui la mairie peut-elle renvoyer la responsabilité politique ?
++ À personne : elle a délégué la gestion, pas la responsabilité du service
+~ À l’entreprise, totalement
+~ Aux nageurs
+> Elle peut appliquer les pénalités du contrat. Mais devant les habitants, c’est elle qui répond.
+
+?! Proposez quatre indicateurs pour juger la piscine municipale, sans la réduire à un compte de résultat.
+> **Mission.** Part des enfants de CM2 qui savent nager à la fin de l’année.
+> **Accès.** Nombre d’entrées par quartier et part des tarifs réduits : le service touche-t-il tout le monde ?
+> **Qualité et sécurité.** Contrôles de l’eau conformes et note de satisfaction des usagers.
+> **Moyens.** Coût public par entrée et énergie par heure d’ouverture.
+> On combine donc efficacité, égalité, qualité et efficience. Un seul indicateur, le coût, aurait conduit à fermer l’hiver, au moment où les écoles viennent.
+
+= Intérêt général : Ce qui est utile à toute la société, au-delà des intérêts particuliers.
+= Nouveau management public : Usage d’outils de l’entreprise dans les organisations publiques.
+= Délégation de service public : Contrat par lequel une collectivité confie la gestion d’un service à un tiers.
+
+!retenir Le service public ne demande pas « combien cela rapporte ? » mais « à qui cela sert-il, et à quel coût pour tous ? »
+
+# Une personne, une voix | 1
+
+À la menuiserie Belle-Hache, l’assemblée se tient entre deux établis. L’apprenti lève la main, la directrice aussi. Les deux mains pèsent le même poids. « Et si tout le monde se trompe ? » demande Barnabé. « Au moins, dit la directrice, on se trompe ensemble et on sait pourquoi. »
+
+## L’économie sociale et solidaire
+
+La loi du 31 juillet 2014 définit l’**ESS** en France. Elle réunit les associations, les coopératives, les mutuelles, les fondations, et des sociétés commerciales qui acceptent ses principes.
+
+| Principe | Contenu |
+| Un but autre que le seul partage des bénéfices | Emploi, entraide, culture, santé |
+| Une gouvernance démocratique | La voix ne dépend pas seulement de l’argent apporté |
+| Des bénéfices surtout gardés | Pour maintenir et développer l’activité |
+
+%matrice Quatre familles à reconnaître : Association = un projet, pas de partage des bénéfices > Coopérative = les membres sont copropriétaires, une voix chacun > Mutuelle = les adhérents se protègent entre eux > Fondation = un patrimoine donné pour une cause
+
+## Le cas de la Scop
+
+Dans une **société coopérative de production**, Scop, les salariés sont associés majoritaires. Les bénéfices se partagent en trois : une part pour les réserves, une part pour les salariés, une part pour le capital.
+
+| Forces | Fragilités |
+| Engagement fort, départs plus rares | Peu d’argent extérieur |
+| Décisions mieux comprises | Décisions parfois longues |
+| Emploi ancré dans la région | Choix douloureux : réduire son propre emploi ? |
+
+Le groupe de coopératives de salariés le plus connu au monde se trouve au Pays basque espagnol. **Mondragon** a réalisé environ 11,3 milliards d’euros de ventes en 2025 avec plus de 71 000 personnes.
+
+## Duralex, ou quand le cœur ne suffit pas
+
+L’histoire du verrier **Duralex** est devenue un cas d’école.
+
+1. Avril 2024 : l’entreprise est en redressement judiciaire. Les salariés proposent de la reprendre en Scop, avec 228 emplois.
+2. Automne 2025 : un appel au public réunit plus de promesses que le plafond autorisé. Quel élan !
+3. Printemps 2026 : la trésorerie se tend. Le 1er juin, l’entreprise revient devant le tribunal.
+4. 14 octobre 2026 : le tribunal d’Orléans confie la reprise à un investisseur. 155 emplois sur 220 sont conservés.
+
+Que retenir ? L’engagement des salariés et l’amour du public étaient réels. Mais un four, une usine à moderniser et des clients à trouver demandent beaucoup de capital et une stratégie commerciale. Le **statut** ne remplace pas le **modèle économique**. À l’inverse, d’autres Scop prospèrent depuis des décennies : le statut n’est pas non plus la cause de l’échec.
+
+? Un associé extérieur apporte 40 % du capital d’une Scop. Combien de voix a-t-il en principe, face à trente salariés associés ?
++ Une voix, ou un nombre plafonné par la loi et les statuts
+~ 40 % des voix
+~ Aucune voix, jamais
+> La règle est : une personne, une voix. Des aménagements existent pour les associés extérieurs, mais les salariés gardent la majorité.
+
+?! Le festival Bout du Quai, association de 1 200 adhérents, a deux salariés et 180 bénévoles. Une banque propose de l’argent si la programmation devient « plus rentable ». Quels effets sur le management ?
+> **Sur la finalité.** Le but est la culture pour tous. Un critère de rentabilité peut pousser vers des têtes d’affiche et des billets chers.
+> **Sur les personnes.** Les bénévoles ne sont pas payés : leur motivation est le projet. S’ils ne s’y reconnaissent plus, ils partent, et avec eux la moitié des moyens.
+> **Sur la gouvernance.** C’est l’assemblée qui fixe le projet, pas le mécène.
+> **Proposition.** Accepter un partenariat sur un point précis, par exemple une scène ou des places pour les jeunes, avec une convention écrite. Refuser tout droit de regard sur la programmation. Chercher deux autres soutiens pour ne pas dépendre d’un seul.
+
+= Économie sociale et solidaire : Ensemble des organisations à gouvernance démocratique qui ne visent pas seulement le partage des bénéfices.
+= Scop : Coopérative dont les salariés sont les associés majoritaires.
+= Gouvernance démocratique : Règle où les membres votent sans que leur voix dépende seulement du capital.
+
+!retenir Le statut dit qui décide. Il ne garantit ni les clients, ni la trésorerie.
+
+# La carte d’identité | 1
+
+L’école demande à Barnabé de « présenter son entreprise ». Première version : « Grand Vent est une entreprise dynamique qui fait des cerfs-volants. » Note : 6 sur 20. Commentaire : « Mon neveu aussi est dynamique. » Il faut une méthode.
+
+## Neuf lignes et tout est dit
+
+| Rubrique | Question | Grand Vent |
+| Type | De quelle famille ? | Entreprise privée, PME, société par actions simplifiée |
+| Finalité | Pourquoi existe-t-elle ? | Profit et projet |
+| Raison d’être | Que perdrait-on sans elle ? | Rendre le vent utile à tous |
+| Métier | Que sait-elle faire ? | Transformer le vent en traction avec du tissu |
+| Activités | Que vend-elle ? | Loisir, sport, voiles pour bateaux |
+| Ressources | Avec quoi ? | 148 personnes, un atelier, un brevet, une marque |
+| Périmètre | Où, dans quels secteurs ? | Europe, trois secteurs |
+| Gouvernance | Qui décide, qui contrôle ? | Une présidente à 55 %, un fonds à 25 % |
+| Performance | Avec quels résultats ? | 21,6 M€ de ventes, + 9 % sur un an |
+
+%barres Les ventes de Grand Vent en 2026 : Sport 9,1 M€ > Loisir 8,6 M€ > Bateaux 3,9 M€
+
+Une bonne présentation **choisit**. Elle garde ce qui aidera à répondre à la question posée ensuite.
+
+## Finalité, mission, raison d’être
+
+Trois mots proches, que l’on range ainsi.
+
+- La **finalité** est la raison profonde : profit, intérêt général, entraide.
+- La **mission** est ce que l’organisation fait, pour qui.
+- La **raison d’être** est l’utilité qu’elle veut avoir pour la société.
+
+Depuis la loi **Pacte** de 2019, une société française doit être gérée en tenant compte des enjeux sociaux et environnementaux de son activité. Elle peut aller plus loin, en trois marches.
+
+%pyramide Les trois marches de la loi Pacte : Société à mission > Raison d’être dans les statuts > Prise en compte des enjeux
+
+Une **société à mission** écrit sa raison d’être et des objectifs dans ses statuts, crée un comité qui suit la mission, et fait vérifier ses progrès par un organisme indépendant. Fin 2026, on en compte plus de 2 600 en France.
+
+!exemple [Un mot qui engage] Danone est devenue société à mission en 2020. En 2021, son conseil a remplacé le président-directeur général, critiqué notamment sur les résultats. Les deux faits cohabitent : une belle mission ne protège ni le dirigeant, ni l’entreprise, de la pression des actionnaires.
+
+## Le métier, boussole des choix
+
+Un métier trop étroit étouffe : « nous vendons des cerfs-volants rouges ». Un métier trop large perd tout le monde : « nous apportons du bonheur ». Un bon énoncé relie un **savoir-faire** et un **besoin**.
+
+? Une imprimerie annonce : « Notre métier est le papier. » Les commandes de brochures baissent chaque année. Quelle formule ouvrirait de meilleures portes ?
++ « Notre métier est d’aider les entreprises à montrer leurs messages »
+~ « Notre métier est le papier de luxe »
+~ « Notre métier est l’imprimerie depuis 1920 »
+> La première part du besoin. Elle autorise les enseignes, les emballages, l’image numérique. Les autres décorent la porte fermée.
+
+?! Dressez la fiche d’identité d’une organisation que vous connaissez, en neuf lignes. Puis relisez et barrez toute phrase qui conviendrait à n’importe quelle autre.
+> **Test de la phrase passe-partout.** « Elle est à l’écoute de ses clients » : à barrer. « Elle répond aux pêcheurs en mer sept jours sur sept » : à garder.
+> **Points à vérifier.** Le type et la forme juridique sont exacts. Le métier n’est pas une liste de produits. Les ressources ne sont pas seulement des machines. Le périmètre dit les pays et les secteurs. La performance a au moins un chiffre daté.
+> **Bonne longueur.** Une demi-page. Le reste servira dans les réponses.
+
+= Mission : Ce que l’organisation fait, et pour qui.
+= Raison d’être : Utilité que l’organisation veut avoir pour la société.
+= Société à mission : Société dont les statuts contiennent une raison d’être, des objectifs suivis et un contrôle indépendant.
+= Périmètre d’activité : Secteurs et zones géographiques où l’organisation agit.
+
+!retenir Neuf rubriques, aucun adjectif creux. Une présentation sert à préparer l’analyse.
+
+# Le temps qu’il fait dehors | 1
+
+Rosalie lit les nouvelles à voix haute : un port fermé en Asie, une règle européenne sur les teintures, une vidéo de cerf-volant vue deux millions de fois, une tempête. « Et maintenant ? » demande Sidonie. « Maintenant, dit Azélie, on ouvre les volets et on regarde lequel de ces temps est pour nous. »
+
+## Six vents dominants
+
+| Vent | Ce qu’il apporte | Ce qu’il demande au manager |
+| Mondialisation | Clients et fournisseurs lointains | Gérer des cultures, des distances, des ruptures |
+| Digitalisation | Ventes, outils et équipes en ligne | Former, protéger les données |
+| Intelligence artificielle | Automatiser, prévoir, assister | Choisir les usages, garder un contrôle humain |
+| Durabilité | Règles, attentes, nouveaux marchés | Mesurer ses effets, revoir ses produits |
+| Concurrence | Comparaison immédiate | Se distinguer |
+| Attentes au travail | Sens, équilibre, autonomie | Écouter, organiser autrement |
+
+En 2025, 18 % des entreprises françaises de 10 salariés ou plus utilisaient au moins une technologie d’IA, contre 10 % un an plus tôt. L’écart entre petites et grandes est fort.
+
+%barres Usage de l’IA en 2025 selon la taille : 10 à 49 salariés 15 % > 50 à 249 salariés 31 % > 250 salariés ou plus 58 %
+
+Pourquoi certaines entreprises n’en veulent-elles pas ? La première raison donnée est l’absence d’utilité, avant le manque de compétences. Un manager honnête commence donc par la question : « Pour quel problème ? »
+
+## Complexe, incertain, risqué
+
+Trois mots que l’on mélange.
+
+| Mot | Sens | Exemple |
+| Risque | On connaît les possibilités et on peut les estimer | Une machine tombe en panne deux fois par an |
+| Incertitude | On ne connaît pas les probabilités | Que penseront les clients d’une voile connectée ? |
+| Complexité | Beaucoup d’éléments liés, effets surprenants | Un port fermé change le prix d’un cerf-volant |
+
+L’économiste Frank **Knight** a séparé le risque et l’incertitude dès 1921. Un risque s’assure. Une incertitude se prépare : on garde de la souplesse, on essaie petit, on observe.
+
+On rencontre aussi le sigle **VUCA**, en français : volatil, incertain, complexe, ambigu. Il est pratique, mais ne dit rien tout seul. « Nous vivons dans un monde VUCA » n’a jamais rapporté un point.
+
+## Stable ou turbulent ? Simple ou complexe ?
+
+%matrice Quatre environnements : Stable et simple = une scierie locale > Stable et complexe = un hôpital, une université > Instable et simple = une marque de mode > Instable et complexe = l’aéronautique, les jeux vidéo
+
+Cette grille servira au module 4 : une structure ne vit pas de la même façon dans chaque case.
+
+!luxembourg Au Luxembourg, près d’un salarié sur deux habite dans un pays voisin. Une réunion peut commencer en français, continuer en anglais, et se finir en luxembourgeois devant un café. L’environnement social d’une organisation n’est pas un décor. Il entre dans l’équipe, avec ses langues, ses trajets et ses règles fiscales sur le télétravail.
+
+? Une entreprise de parapluies assure ses entrepôts contre l’incendie, mais ne sait pas si la mode du poncho va durer. Quel couple décrit ces deux situations ?
++ Un risque, puis une incertitude
+~ Une incertitude, puis un risque
+~ Deux risques
+> L’incendie a des statistiques. La mode du poncho, non. On assure l’un, on surveille l’autre.
+
+?! Choisissez deux des six vents et montrez leur effet sur le management d’une école de musique privée de 14 professeurs.
+> **La digitalisation.** Des cours gratuits en vidéo attirent des débutants. L’école doit dire ce que la vidéo ne donne pas : une oreille, un groupe, un concert. Elle peut aussi proposer un cours sur deux à distance, ce qui demande de former les professeurs et de revoir les plannings.
+> **Les attentes au travail.** Les professeurs veulent des horaires groupés et un projet commun. La direction peut leur confier la création d’un orchestre d’adultes : de l’autonomie, du sens, et une activité en journée.
+> **Lien entre les deux.** Le temps gagné par les cours à distance libère des salles pour les groupes. L’environnement change l’offre, l’offre change l’organisation.
+
+= Environnement : Ensemble des éléments extérieurs qui influencent l’organisation.
+= Incertitude : Situation où l’on ne peut pas estimer la probabilité des événements.
+= Complexité : Présence de nombreux éléments liés, aux effets difficiles à prévoir.
+
+!retenir Un environnement ne s’énumère pas. On choisit les deux ou trois vents qui poussent vraiment le bateau, et l’on dit dans quel sens.
+
+# Tirez un fil, la toile bouge | 1
+
+Pour gagner deux jours, Sidonie promet la livraison express. L’atelier accélère. Les défauts montent. Les réparations débordent. Les couturières de l’atelier sont prêtées à la réparation. L’atelier ralentit. Les délais s’allongent de quatre jours. « Je voulais juste rendre service », dit Sidonie.
+
+## L’organisation est un système
+
+Un **système** est un ensemble d’éléments en relation, organisés pour un but. L’approche systémique, inspirée par le biologiste Ludwig **von Bertalanffy**, regarde les **liens** autant que les morceaux.
+
+%flux L’organisation, un système ouvert : Entrées, matières et informations > Transformation > Sorties, produits et services > Retour d’information
+
+| Propriété | En clair | Exemple |
+| Ouvert | Il échange avec l’extérieur | Clients, lois, météo |
+| Finalisé | Il a un but | Rendre le vent utile |
+| Régulé | Il se corrige | On ralentit quand les défauts montent |
+| Fait de sous-systèmes | Des systèmes dans le système | L’atelier, le commerce |
+| Plus que la somme | Les liens créent du neuf | Une équipe vaut plus que onze solistes |
+
+## Deux sortes de boucles
+
+- La **boucle d’équilibre** freine : trop de stock, on commande moins.
+- La **boucle d’amplification** accélère : un client content en amène deux, qui en amènent quatre. Cela marche aussi vers le bas.
+
+Le chemin de Sidonie est une boucle d’amplification déguisée en bonne idée.
+
+%flux La boucle de la livraison express : Vitesse > Défauts > Réparations > Moins de bras à l’atelier > Retards
+
+!attention Avant de changer une pièce, demandez : « Qui sera touché, et quel effet reviendra vers nous ? » Le remède d’un service est souvent la maladie de son voisin.
+
+## Ce que cela change pour le manager
+
+- Chercher les **causes** au-delà du service où le problème se montre.
+- Préférer un petit changement bien placé à un grand geste.
+- Accepter le **délai** : l’effet arrive plus tard, parfois ailleurs.
+
+? Un magasin supprime un caissier pour économiser. Les files s’allongent, les clients viennent moins, les ventes baissent, on supprime un autre caissier. Quelle boucle est à l’œuvre ?
++ Une boucle d’amplification vers le bas
+~ Une boucle d’équilibre
+~ Aucune boucle, ce sont des hasards
+> Chaque étape renforce la précédente. Pour en sortir, il faut agir sur l’attente, pas sur la caisse.
+
+?! Dessinez avec des mots la boucle qui relie formation, qualité, clients et argent dans une boulangerie. Où faut-il agir pour qu’elle tourne dans le bon sens ?
+> **Boucle vertueuse.** On forme les apprentis, le pain est meilleur, les clients reviennent, les recettes montent, on peut payer de nouvelles formations.
+> **Boucle inverse.** On coupe la formation, le pain devient irrégulier, les clients partent, l’argent manque, on coupe encore.
+> **Où agir ?** Sur la formation, car c’est le maillon que l’on contrôle directement. Mais l’effet arrive après quelques mois : il faut un peu de trésorerie pour tenir ce délai.
+> **Indicateur utile.** Le nombre de clients qui reviennent dans la semaine, plus rapide à voir que le résultat annuel.
+
+= Système : Ensemble d’éléments liés entre eux et organisés pour un but.
+= Système ouvert : Système qui échange avec son environnement.
+= Boucle de rétroaction : Effet qui revient influencer sa propre cause.
+
+!retenir Dans un système, le problème et sa cause habitent rarement au même étage.
+
+# Ça dépend, et on peut le prouver | 1
+
+« Alors, quelle est la meilleure méthode ? » Le cousin d’Azélie vient d’acheter un livre au titre brillant. Anselme emprunte le livre, le pose sous le pied de la table bancale, et la table ne bouge plus. « Excellente méthode, dit-il. Pour cette table. »
+
+## La contingence
+
+L’école de la **contingence** naît dans les années 1950 et 1960. Des chercheurs vont voir des usines au lieu d’imaginer l’usine parfaite. Résultat : des entreprises très différentes réussissent, à condition que leur organisation **convienne** à leur situation.
+
+| Facteur | Interne ou externe | Influence sur le management |
+| Taille | Interne | Plus de règles, plus d’étages |
+| Métier et technologie | Interne | Rythme, compétences, danger |
+| Finalité et propriétaire | Interne | Objectifs et horizon |
+| Culture et histoire | Interne | Ce qui paraît normal |
+| Concurrence | Externe | Vitesse, prix |
+| Lois et politique | Externe | Obligations |
+| Technologie du moment | Externe | Outils, métiers |
+| Pays | Externe | Rapport au chef, au temps, au conflit |
+
+!attention « Tout dépend » n’est pas une réponse. Il faut dire **de quoi**, et **dans quel sens**. « Comme l’entreprise est passée de 30 à 150 personnes, la supervision directe ne suffit plus » : voilà une réponse.
+
+## Nelson et Winter : l’entreprise a des gènes
+
+Richard **Nelson** et Sidney **Winter** publient en 1982 une **théorie évolutionniste** de l’entreprise. Elle emprunte trois idées à la biologie.
+
+| Biologie | Entreprise |
+| Gènes | Routines : comment on accueille, on coud, on décide |
+| Mutation | Recherche de nouvelles routines, souvent quand cela va mal |
+| Sélection | Le marché garde certaines entreprises et en élimine d’autres |
+
+Une **routine** est un savoir en action. Marcelle ne « pense » pas sa couture. Ses mains savent. Une partie de ce savoir est **tacite** : on ne peut pas l’écrire entièrement. Cela explique trois choses.
+
+- Pourquoi les entreprises d’un même secteur restent **différentes**.
+- Pourquoi le changement est **lent** : on ne remplace pas une routine par un courriel.
+- Pourquoi le passé **pèse** : le chemin déjà suivi limite les chemins possibles. On parle de **dépendance de sentier**.
+
+!exemple [Le clavier] Les lettres de votre clavier suivent un ordre choisi au 19e siècle pour des machines à écrire. D’autres ordres existent. Personne ne veut réapprendre à taper. Une vieille routine peut vivre très longtemps après sa raison.
+
+? Une banque rachète une jeune entreprise pour « prendre son agilité ». Un an plus tard, celle-ci remplit les mêmes formulaires que la banque. Que dirait la théorie évolutionniste ?
++ Les routines de la banque, plus fortes, ont remplacé celles de la jeune entreprise
+~ L’agilité s’achète avec les bureaux
+~ La jeune entreprise manquait de formulaires
+> L’agilité était dans les routines, pas dans les murs. Il aurait fallu protéger un espace à part.
+
+?! Pourquoi la découpeuse laser de Grand Vent est-elle restée trois mois sans servir ? Répondez avec la contingence, puis avec Nelson et Winter. Proposez une façon d’installer la nouvelle routine.
+> **Contingence.** L’outil convient aux grandes séries. Or l’atelier travaille surtout par petites séries variées. La technologie et l’activité s’accordent mal, ou l’on n’a pas dit pour quels produits elle est utile.
+> **Nelson et Winter.** Couper à la main est une routine ancienne, sûre, transmise par Philibert. La nouvelle machine demande une mutation que personne n’a organisée.
+> **Installer la routine.** Choisir un seul modèle adapté. Former deux volontaires, dont un ancien respecté. Accepter un mois plus lent. Écrire la méthode avec eux. Comparer les chutes de tissu. Puis élargir.
+
+= Contingence : Idée que le bon management dépend de la situation.
+= Théorie évolutionniste : Théorie de Nelson et Winter : l’entreprise évolue par ses routines, que l’environnement sélectionne.
+= Routine : Façon de faire apprise et répétée, qui contient un savoir.
+= Savoir tacite : Savoir que l’on possède sans pouvoir l’expliquer entièrement.
+= Dépendance de sentier : Poids des choix passés sur les choix possibles.
+
+!retenir La bonne question n’est pas « quelle est la meilleure méthode ? » mais « qu’est-ce qui convient ici, et que savons-nous déjà faire ? »
+
+# Naître, grandir, craquer, grandir | 1
+
+Sur le mur du couloir, des photos. 2009 : trois personnes et un chien. 2014 : vingt personnes, plus de chien, un comptable. 2020 : quatre-vingts personnes masquées. 2026 : une photo prise par un drone, car tout le monde ne tenait plus dans le cadre. Barnabé remarque un détail : entre deux photos, il y a toujours un trou dans le mur.
+
+## Pourquoi crée-t-on une organisation ?
+
+| Déclencheur | Exemple |
+| Un besoin mal servi | Des cerfs-volants qui cassent au premier vent |
+| Une innovation | Le pilotage automatique |
+| Une cause | Un refuge pour animaux |
+| Une obligation publique | Une caisse de sécurité sociale |
+| Une rupture | Des salariés qui reprennent leur usine |
+
+## Les crises de croissance de Greiner
+
+Larry **Greiner** (1972) décrit une vie en marches d’escalier. Chaque période de croissance calme se termine par une **crise**, et chaque solution prépare la crise suivante.
+
+| Phase | Ce qui fait grandir | La crise qui suit |
+| 1 | La créativité | Crise de direction : qui commande ? |
+| 2 | La direction | Crise d’autonomie : laissez-nous décider ! |
+| 3 | La délégation | Crise de contrôle : chacun fait ce qu’il veut |
+| 4 | La coordination | Crise de paperasse : trop de règles |
+| 5 | La collaboration | Une autre crise, encore à découvrir |
+
+!exemple [Les trous dans le mur] 2014 : Azélie ne suffit plus, on crée des services. Crise de direction résolue. 2019 : les services étouffent, on délègue des budgets. Crise d’autonomie résolue. 2024 : trois logiciels différents pour le même stock. Crise de contrôle. Les trous du mur sont ceux des anciens panneaux d’organisation.
+
+Le modèle est un outil, pas une loi de la nature. Des entreprises sautent une marche, d’autres restent petites et heureuses. Rester à douze personnes peut être une **stratégie**.
+
+## Pourquoi change-t-on, au fond ?
+
+Deux regards s’opposent, et l’épreuve aime les faire dialoguer.
+
+| L’organisation s’adapte | L’organisation est triée |
+| Elle comprend et se transforme | Le milieu garde les unes, élimine les autres |
+| Le dirigeant compte beaucoup | Le dirigeant compte moins qu’il ne le croit |
+| Lewin, Chandler | Nelson et Winter, écologie des populations |
+
+? Une start-up de quarante personnes n’a aucun responsable officiel. Deux clients ont reçu des réponses contraires, et personne ne sait qui paie les factures. Quelle crise de Greiner reconnaissez-vous ?
++ La crise de direction, à la fin de la phase de créativité
+~ La crise de paperasse
+~ La crise de contrôle
+> L’enthousiasme ne suffit plus. Il faut des rôles, sans tuer ce qui a fait naître l’entreprise.
+
+?! Le refuge pour animaux La Patte Douce a commencé avec quatre amies. Il compte aujourd’hui 65 bénévoles, trois salariés et un déficit. Les fondatrices décident de tout par messagerie, la nuit. Situez l’organisation, puis proposez trois changements sans détruire son âme.
+> **Diagnostic.** Fin de la phase de créativité : la bonne volonté a fait grandir le refuge, l’absence de direction le fragilise. La messagerie de nuit est une coordination par ajustement mutuel, adaptée à quatre personnes, pas à 68.
+> **Trois changements.** Un bureau élu avec des rôles écrits : soins, finances, bénévoles, adoptions. Une réunion par semaine avec des décisions notées. Un budget suivi chaque mois, avec un seuil au-delà duquel deux signatures sont nécessaires.
+> **Garder l’âme.** Écrire ensemble la raison d’être, laisser aux équipes la liberté des promenades et des idées, et fêter chaque adoption. Une règle qui protège les animaux sera mieux reçue qu’une règle qui protège le classeur.
+
+= Crise de croissance : Période de tension qui oblige une organisation à changer sa façon de fonctionner.
+= Écologie des populations : Théorie selon laquelle l’environnement sélectionne les organisations les mieux adaptées.
+
+!retenir Chaque solution fonctionne un temps. Un bon manager reconnaît la marche suivante au bruit qu’elle fait.
+# L’oiseau, le maire et la banque | 1
+
+Grand Vent veut agrandir son atelier sur le terrain d’à côté. Le plan est prêt. La banque dit oui. Un matin, trois personnes à jumelles s’installent devant la clôture. Un couple de gravelots, petits oiseaux de sable, a pondu quatre œufs à l’endroit exact du futur quai de livraison. Azélie croyait construire un mur. Elle ouvre une négociation.
+
+## Bien plus que des actionnaires
+
+En 1984, Edward **Freeman** publie un livre qui change les cartes. Une **partie prenante** est un individu ou un groupe qui peut **affecter** la réalisation des objectifs de l’organisation, ou qui est **affecté** par elle. La définition est large. Elle marche dans les deux sens : ceux qui agissent, et ceux qui subissent.
+
+| Partie prenante | Ce qu’elle attend | Ce qu’elle peut faire |
+| Associés | Un rendement, de la clarté | Voter, vendre leurs parts |
+| Salariés | Salaire, santé, considération | S’engager, freiner, partir |
+| Clients | Qualité, prix, confiance | Acheter ailleurs, noter en ligne |
+| Fournisseurs | Commandes, paiement à l’heure | Livrer les autres d’abord |
+| Banque | Être remboursée | Refuser un prêt |
+| Commune | Emplois, tranquillité | Donner ou refuser un permis |
+| Associations | Une cause défendue | Alerter, attaquer en justice |
+| Futurs habitants | Un littoral vivant | Rien, car ils ne sont pas nés |
+
+La dernière ligne est importante. Certaines parties prenantes n’ont pas de voix : la nature, les générations futures, un travailleur au bout de la chaîne. Il faut que quelqu’un parle pour elles.
+
+## Faire une carte en quatre temps
+
+1. **Lister** : qui agit, qui subit ?
+2. **Écouter** : que veulent-ils vraiment ?
+3. **Comparer** : où sont les intérêts communs, où sont les heurts ?
+4. **Choisir** une réponse pour chacun.
+
+%flux Quatre façons de répondre : Informer > Consulter > Négocier > Associer à la décision
+
+!exemple [Intérêts communs, intérêts opposés] Les salariés et les associés veulent que Grand Vent vive longtemps : intérêt commun. Ils ne partagent pas toujours l’idée du bon salaire : intérêt opposé. Une bonne analyse montre les **deux**. Une analyse naïve décrit une guerre, une analyse publicitaire décrit une famille.
+
+## Une théorie, trois lectures
+
+Thomas Donaldson et Lee Preston (1995) remarquent que l’on peut s’intéresser aux parties prenantes pour trois raisons.
+
+| Lecture | Phrase |
+| Descriptive | « C’est ainsi que cela se passe. » |
+| Instrumentale | « C’est bon pour nos résultats. » |
+| Normative | « C’est juste. » |
+
+? Pourquoi le fournisseur de tissu et l’association d’ornithologues sont-ils tous deux des parties prenantes ?
++ Les deux peuvent influencer Grand Vent ou en subir les effets
+~ Les deux ont signé un contrat avec elle
+~ Les deux possèdent des actions
+> Aucun contrat n’est nécessaire. C’est toute la nouveauté de la définition de Freeman.
+
+?! Une chaîne de salles de sport veut ouvrir jour et nuit au rez-de-chaussée d’un immeuble. Listez cinq parties prenantes, un intérêt commun, un intérêt opposé, et proposez une réponse.
+> **Cinq parties prenantes.** Les abonnés, les salariés, les habitants de l’immeuble, la mairie, le propriétaire des murs.
+> **Intérêt commun.** Le propriétaire, la salle et la mairie veulent un local occupé et une rue vivante. Les habitants aussi, en journée.
+> **Intérêt opposé.** L’abonné de 3 h du matin veut soulever des poids. Le voisin du premier étage veut dormir.
+> **Réponse.** Consulter les habitants avant l’ouverture, poser un sol qui amortit, fermer la zone des poids la nuit, donner un numéro joignable, faire le point après trois mois. On passe de l’information à la négociation, car le voisin a un vrai pouvoir de plainte.
+
+= Partie prenante : Individu ou groupe qui peut influencer l’organisation ou être touché par elle.
+= Cartographie des parties prenantes : Document qui présente les attentes et l’influence de chaque partie prenante.
+
+!retenir Qui agit sur nous ? Qui subit nos choix ? Qui n’a pas de voix ? Trois questions, une carte.
+
+# À qui répondre d’abord ? | 1
+
+Ce matin, onze messages. Le préfet, la banque, un client furieux, un enfant qui demande si l’on peut voler avec un cerf-volant, le journal local, un inconnu qui exige « tout, tout de suite ». Azélie répond d’abord à l’enfant, parce que c’est lundi. Puis elle sort une grille.
+
+## Clarkson : vital ou pas ?
+
+Max **Clarkson** (1995) sépare deux groupes.
+
+| Primaires | Secondaires |
+| Sans elles, l’activité s’arrête | L’activité peut continuer sans elles |
+| Associés, salariés, clients, fournisseurs clés, État | Presse, associations, voisins |
+| Lien souvent contractuel | Lien souvent moral ou social |
+
+Attention à la frontière. Un voisin est secondaire, jusqu’au jour où il obtient l’arrêt du chantier.
+
+## Mitchell, Agle et Wood : trois lumières
+
+En 1997, Ronald **Mitchell**, Bradley Agle et Donna Wood proposent de regarder trois attributs.
+
+| Attribut | Question | Preuve à chercher |
+| Pouvoir | Peut-elle nous contraindre ? | Une loi, un contrat, un gros achat |
+| Légitimité | Sa demande est-elle reconnue comme juste ? | Un droit, une norme sociale |
+| Urgence | Est-ce pressé, et important pour elle ? | Une date, un danger |
+
+Le nombre de lumières allumées donne l’attention à accorder.
+
+| Lumières | Nom général | Exemple |
+| Une seule | Latente | Un actionnaire silencieux : du pouvoir, rien d’autre |
+| Deux | En attente | Des riverains : légitimes et pressés, sans pouvoir |
+| Trois | Qui fait autorité | Le préfet qui protège la nidification |
+
+Le plus intéressant : ces attributs **bougent**. Des riverains sans pouvoir rencontrent un journaliste, une association et un avocat. En deux semaines, la troisième lumière s’allume.
+
+!attention Le **pouvoir** sans légitimité peut être dangereux : un chantage, une menace. Il faut y répondre, mais pas comme à un partenaire. On protège les personnes, on prévient les autorités, on ne récompense pas.
+
+!scene [Les gravelots gagnent des alliés] Mars : trois personnes à jumelles, aucune réponse. Avril : une pétition, 4 000 signatures. Mai : le préfet. « Nous aurions dû offrir un café aux jumelles », dit Rosalie. Depuis, Grand Vent a une règle : toute demande légitime reçoit une réponse en cinq jours, même si celui qui la porte n’a aucun pouvoir. Surtout s’il n’en a pas.
+
+? Des salariés d’un sous-traitant lointain travaillent dans des conditions dangereuses. Ils ne peuvent rien imposer à la marque. Quels attributs ont-ils ?
++ Légitimité et urgence, sans pouvoir
+~ Pouvoir et urgence
+~ Aucun
+> C’est justement leur faiblesse. Une loi, une association ou des clients peuvent leur prêter du pouvoir. L’éthique demande de ne pas attendre ce moment.
+
+?! Classez avec la grille de Mitchell ces trois acteurs d’un collège qui veut supprimer sa cantine : les parents d’élèves, le fournisseur de repas, un ancien élève nostalgique.
+> **Les parents.** Légitimité : ils confient leurs enfants. Urgence : la rentrée approche. Pouvoir : ils sont électeurs, ils siègent au conseil. Les trois lumières sont allumées : il faut les associer.
+> **Le fournisseur.** Pouvoir : son contrat prévoit des pénalités. Légitimité : ce contrat est signé. Urgence : modérée. Deux lumières : on négocie la sortie.
+> **L’ancien élève.** Ni pouvoir, ni urgence, une légitimité très faible. On le remercie, et on l’invite à la fête.
+> **Conclusion.** L’ordre de traitement n’est pas l’ordre du bruit.
+
+= Partie prenante primaire : Partie prenante dont dépend directement la survie de l’organisation.
+= Partie prenante secondaire : Partie prenante qui influence ou subit sans être vitale pour l’activité.
+= Attributs de Mitchell, Agle et Wood : Pouvoir, légitimité et urgence, qui déterminent la priorité d’une partie prenante.
+
+!retenir Pouvoir, légitimité, urgence. Les attributs changent : une petite voix juste peut devenir grande en un mois.
+
+# Qui tient les rênes, qui tient le frein ? | 1
+
+Azélie voudrait un bureau en forme de cerf-volant. 40 000 €. Autour de la table du conseil, la représentante du fonds Estran Capital regarde le plan, puis la fenêtre, puis le plan. « Et la toiture de l’atelier, elle fuit toujours ? » Le bureau reste rectangulaire. C’est cela, la gouvernance.
+
+## Définir
+
+La **gouvernance** est l’ensemble des organes et des règles qui répartissent les pouvoirs, orientent les décisions et **contrôlent** ceux qui dirigent. Elle répond à quatre questions.
+
+| Question | Organe habituel |
+| Qui possède ? | L’assemblée des associés |
+| Qui oriente et surveille ? | Le conseil |
+| Qui dirige ? | Le directeur général et son équipe |
+| Qui vérifie ? | Le commissaire aux comptes, les comités |
+
+## Deux modèles dans la société anonyme
+
+%flux Modèle à un étage : Assemblée > Conseil d’administration > Direction générale
+
+%flux Modèle à deux étages : Assemblée > Conseil de surveillance > Directoire
+
+Dans le premier, le conseil peut confier la direction à son président, ou séparer les deux fonctions. Dans le second, la séparation est obligatoire : le directoire dirige, le conseil de surveillance surveille.
+
+En 2024, 89 % des sociétés du SBF 120, les grandes sociétés cotées à Paris, avaient choisi le conseil d’administration. Parmi elles, 69 % avaient **séparé** la présidence et la direction générale.
+
+| Un seul fauteuil | Deux fauteuils |
+| Décision rapide, une seule voix | Contrôle plus fort |
+| Clair pour l’extérieur | Partage du travail |
+| Peu de contre-pouvoir | Risque de rivalité |
+
+## Un bon conseil
+
+- Des **administrateurs indépendants**, sans lien d’intérêt avec l’entreprise.
+- Des **profils variés** : métiers, âges, pays, femmes et hommes.
+- Des **comités** : audit, rémunération, nomination, parfois durabilité.
+- Des **représentants des salariés** dans les grandes sociétés.
+- Une vraie information, envoyée à temps.
+
+En février 2026, une étude de l’école Skema compte **45,9 %** de femmes dans les conseils du CAC 40, mais **28,8 %** dans les comités exécutifs. La loi de 2011 fixait un quota pour les conseils. Celle de 2021, dite Rixain, demande au moins 30 % de chaque sexe dans les instances dirigeantes des grandes entreprises depuis mars 2026, puis 40 % en 2029. Là où la règle est ancienne, le chiffre a bougé.
+
+!attention La gouvernance n’est pas réservée aux géants cotés. Une association a un bureau et une assemblée. Une PME familiale a parfois un conseil autour d’un plat de lentilles. La question reste : qui peut dire **non** au dirigeant ?
+
+? Dans quel modèle la séparation entre diriger et surveiller est-elle toujours obligatoire ?
++ Directoire et conseil de surveillance
+~ Conseil d’administration
+~ Aucun des deux
+> Avec un conseil d’administration, la séparation est possible. Avec un directoire, elle fait partie du modèle.
+
+?! Le président-directeur général d’une société de 900 personnes nomme lui-même « ses » administrateurs : son beau-frère, son avocat, un ami de golf. Les réunions durent vingt minutes. Appréciez cette gouvernance et proposez trois changements.
+> **Appréciation.** Les organes existent sur le papier. Le contre-pouvoir n’existe pas : les administrateurs ne sont pas indépendants, l’avocat a même un intérêt financier. Vingt minutes ne permettent pas de comprendre des comptes.
+> **Risque.** Une erreur du dirigeant ne sera ni vue, ni arrêtée. Les associés minoritaires et les salariés n’ont pas de voix.
+> **Trois changements.** Nommer au moins deux administrateurs indépendants avec des compétences utiles. Créer un comité d’audit qui rencontre le commissaire aux comptes sans le dirigeant. Séparer, au moins pour un temps, la présidence et la direction générale.
+
+= Gouvernance : Organes et règles qui répartissent les pouvoirs, orientent et contrôlent les dirigeants.
+= Administrateur indépendant : Membre du conseil sans lien d’intérêt avec la société ou sa direction.
+= Directoire : Organe collectif qui dirige une société sous le contrôle d’un conseil de surveillance.
+
+!retenir Quatre questions : qui possède, qui surveille, qui dirige, qui vérifie ? Et une cinquième : qui peut dire non ?
+
+# Le garagiste et le conducteur | 1
+
+Votre voiture fait « clong ». Le garagiste dit : « C’est le berceau du triangle. » Vous hochez la tête avec sérieux. Vous ne savez pas s’il dit vrai, s’il exagère, ou si le triangle existe. Vous venez de vivre une relation d’agence.
+
+## Le principal et l’agent
+
+En 1976, Michael **Jensen** et William **Meckling** décrivent une relation où une personne, le **principal**, confie une tâche à une autre, l’**agent**, en lui laissant une partie du pouvoir de décider.
+
+| Principal | Agent | Ce que le principal ne voit pas |
+| Associés | Dirigeant | L’effort réel, les vraies raisons d’un achat |
+| Dirigeant | Commercial | Le temps passé avec chaque client |
+| Conducteur | Garagiste | L’état du triangle |
+| Électeurs | Maire | Le dossier complet |
+
+Deux ingrédients créent le problème : des **intérêts différents** et une **information asymétrique**. Retirez l’un des deux, et le problème disparaît.
+
+## Avant et après la signature
+
+| Moment | Nom | Exemple |
+| Avant | Sélection adverse | Le candidat cache qu’il n’a jamais dirigé d’équipe |
+| Après | Aléa moral | Une fois assuré contre le vol, il ferme moins bien la porte |
+
+## Les coûts d’agence
+
+%flux Trois coûts qui s’ajoutent : Surveillance, payée par le principal > Engagement, payé par l’agent > Perte résiduelle, ce qui échappe malgré tout
+
+!exemple [Le bureau en forme de cerf-volant] Le fonds paie un audit chaque année : **surveillance**. Azélie publie elle-même un tableau de ses dépenses : **engagement**. Elle voyage tout de même un peu plus souvent que nécessaire dans des villes où il y a du vent : **perte résiduelle**. Personne ne peut la ramener à zéro. L’important est que le total des trois soit le plus petit possible.
+
+## Aligner les intérêts
+
+| Outil | Force | Piège |
+| Prime sur le résultat | Oriente l’effort | Court terme, tentation d’embellir |
+| Actions pour le dirigeant | Il devient associé | Il prend trop de risques, ou pas assez |
+| Contrôle du conseil | Freine les abus | Lourdeur, conseil complice |
+| Marché | Un dirigeant faible peut être remplacé | Panique, rachats brutaux |
+
+!attention La théorie de l’agence suppose que chacun suit surtout son intérêt. C’est une **hypothèse**, pas un portrait complet de l’humain. La théorie de l’**intendance**, en anglais stewardship, défend l’idée inverse : beaucoup de dirigeants veulent sincèrement prendre soin de leur entreprise. Trop de contrôle peut décourager ceux-là.
+
+? Une entreprise paie ses commerciaux à chaque contrat signé. Certains font signer des clients qui ne paieront jamais. Comment l’expliquer ?
++ La prime a aligné l’effort sur la signature, pas sur l’intérêt de l’entreprise
+~ Les commerciaux ne comprennent pas les contrats
+~ C’est un coût d’engagement
+> Il faut récompenser le contrat **payé**, et regarder aussi la fidélité. L’agent suit la prime, pas l’intention.
+
+?! La présidente d’une association de 40 salariés découvre que le directeur a signé un bail de neuf ans sans l’en informer. Analysez avec la théorie de l’agence et proposez des règles.
+> **La relation.** Le conseil, au nom des membres, est le principal. Le directeur est l’agent : il a une délégation pour gérer.
+> **Le problème.** L’information est asymétrique, le conseil n’a rien su. Les intérêts divergent peut-être : de beaux locaux facilitent le travail du directeur, mais engagent l’argent de tous pour neuf ans.
+> **Des règles.** Un seuil de signature : au-delà d’un montant ou d’un an d’engagement, deux signatures. Un tableau trimestriel des contrats. Un rendez-vous mensuel entre la présidente et le directeur.
+> **Une nuance.** On vérifie d’abord si une règle existait. Sinon, c’est la gouvernance qui a failli, pas seulement le directeur.
+
+= Relation d’agence : Relation où un principal confie une tâche et un pouvoir de décision à un agent.
+= Asymétrie d’information : Situation où une partie en sait plus que l’autre.
+= Coûts d’agence : Coûts de surveillance, d’engagement et perte résiduelle nés de la relation d’agence.
+= Aléa moral : Changement de comportement d’une partie après la signature, que l’autre ne voit pas.
+
+!retenir Des intérêts différents, une information inégale : voilà le problème. On surveille, on s’engage, et l’on accepte un petit reste.
+
+# Pour les actionnaires ou pour tout le monde ? | 1
+
+Deux amis de fac se retrouvent. L’un dirige une société dont le cours de Bourse s’affiche dans l’ascenseur. L’autre dirige une coopérative de 80 personnes. « Tu crées de la valeur ? » « Oui. » « Pour qui ? » Ils commandent un autre café.
+
+## Deux visions
+
+| | Actionnariale | Partenariale |
+| But | Valeur pour les actionnaires | Valeur pour toutes les parties prenantes |
+| Appui théorique | Agence, Friedman | Freeman et ses successeurs |
+| Contrôle | Marché, conseil, comptes | Dialogue, négociation, représentants |
+| Indicateur vedette | Dividende, cours, rentabilité | Valeur ajoutée et son partage |
+| Critique | Oublie ceux qui ne sont pas à table | Objectifs trop nombreux, donc flous |
+
+La gouvernance partenariale ne nie pas l’actionnaire. Elle dit qu’il n’est pas le **seul** à prendre un risque. Le salarié qui a appris un métier très particulier en prend un aussi : ailleurs, ce savoir vaut moins.
+
+## Le partage de la valeur
+
+%barres Partage de 100 € de valeur ajoutée, exemple fictif : Salariés 66 € > Investissement et réserves 14 € > Impôts et taxes 9 € > Associés 7 € > Prêteurs 4 €
+
+Un tel graphique raconte une gouvernance mieux qu’un discours. Un dividende qui monte pendant que l’investissement fond pose question. Des salaires qui montent plus vite que la valeur créée aussi.
+
+## Cas particuliers
+
+- **L’entreprise familiale.** Les mêmes personnes possèdent et dirigent : moins de coûts d’agence, plus de risques de confusion entre la famille et la caisse.
+- **L’actionnariat salarié.** Il relie, il motive, mais il met deux œufs dans le même panier : l’emploi et l’épargne.
+- **La codétermination.** En Allemagne, les salariés élisent jusqu’à la moitié des membres du conseil de surveillance dans les plus grandes sociétés.
+
+!scene [Le dividende de décembre] « Bonne année, dit Estran Capital, distribuons un million. » « Bonne année, dit Rosalie, l’atelier a besoin d’une ventilation. » « Bonne année, dit la banque, remboursez d’abord. » Azélie propose : 300 000 € pour les associés, la ventilation tout de suite, une prime pour tous. Personne n’est ravi, tout le monde signe. C’est souvent à cela que ressemble une gouvernance partenariale : un accord sans feu d’artifice.
+
+? Une société ferme une usine rentable, parce qu’une autre, ailleurs, rapporte deux points de plus. Quelle vision éclaire ce choix ?
++ La vision actionnariale
+~ La vision partenariale
+~ La théorie des routines
+> Elle compare les rentabilités. Une vision partenariale pèserait aussi l’emploi, la région, le savoir-faire perdu.
+
+?! « La gouvernance partenariale est plus juste, mais moins efficace. » Discutez cette affirmation en quinze lignes, avec deux arguments, deux réponses et une conclusion.
+> **L’affirmation a une part de vérité.** Écouter plusieurs groupes prend du temps. Avec trop d’objectifs, on ne sait plus juger le dirigeant : il trouvera toujours une partie prenante satisfaite.
+> **Mais l’efficacité dépend de l’horizon.** Une décision négociée est mieux appliquée. Un fournisseur bien traité livre pendant la crise. Un salarié associé aux résultats signale les défauts. À long terme, ces effets pèsent dans les comptes.
+> **De plus, la vision actionnariale a aussi ses inefficacités** : recherche sacrifiée, scandales, départs.
+> **Conclusion.** L’opposition est trop simple. La gouvernance partenariale est efficace quand les priorités sont claires, les parties représentées et les résultats mesurés. Sans cela, elle devient une réunion sans fin.
+
+= Gouvernance actionnariale : Gouvernance qui vise d’abord la valeur pour les actionnaires.
+= Gouvernance partenariale : Gouvernance qui cherche la valeur pour l’ensemble des parties prenantes.
+= Valeur partenariale : Valeur créée pour toutes les parties prenantes, et partagée entre elles.
+
+!retenir La question « pour qui ? » suffit à distinguer les deux visions. Regardez le partage de la valeur : il ne ment pas.
+
+# Trois piliers et un escalier | 1
+
+Rosalie propose un plan RSE. « Encore une affiche ? » grogne Philibert. Elle pose sur la table une facture : 41 000 € d’arrêts maladie pour des maux de dos. « Non. Des tables qui montent et qui descendent. » Philibert repose son café. « Là, je t’écoute. »
+
+## La responsabilité sociétale
+
+La Commission européenne la définit comme la responsabilité des entreprises pour leurs **effets sur la société**. La norme internationale **ISO 26000** parle de toutes les organisations, et propose sept grands sujets : gouvernance, droits humains, conditions de travail, environnement, loyauté des pratiques, consommateurs, développement local. Elle donne des conseils. Elle ne permet pas d’obtenir un certificat.
+
+%matrice Le développement durable, trois piliers et leur rencontre : Économique = vivre et investir > Social = santé, égalité, dialogue > Environnemental = climat, eau, vivant > Au centre = des choix qui tiennent dans le temps
+
+## Carroll et sa pyramide
+
+Archie **Carroll** (1991) range les responsabilités en quatre étages.
+
+%pyramide La pyramide de Carroll : Philanthropique, être généreux > Éthique, faire ce qui est juste > Légale, respecter la loi > Économique, être viable
+
+L’image dit une chose utile : la loi n’est pas le toit, c’est presque le sol. « Nous respectons la loi » n’est pas une politique RSE. C’est la moindre des choses.
+
+## Du discours aux actes
+
+| Sujet | Discours | Acte mesuré |
+| Santé | « Nos équipes sont notre richesse » | 40 tables réglables, arrêts en baisse |
+| Matière | « Nous aimons la mer » | 30 % de tissu recyclé, reprise des vieilles voiles |
+| Achats | « Des partenaires de confiance » | Deux visites par an, paiement en 30 jours |
+| Local | « Ancrés sur le territoire » | Six apprentis du lycée voisin |
+
+## Pourquoi s’engager ?
+
+Quatre moteurs, souvent mélangés : la **conviction**, la **loi**, la **pression** des parties prenantes, l’**intérêt** économique. Dans une copie, cherchez lequel tire les autres. Une politique née d’un scandale ne ressemble pas à une politique née d’un fondateur.
+
+? Une entreprise verse 1 % de ses bénéfices à une association et jette ses produits chimiques dans la rivière. Que dirait Carroll ?
++ Elle a décoré le sommet de la pyramide et oublié la marche légale
+~ Elle est exemplaire grâce à son don
+~ La philanthropie remplace la loi
+> On ne compense pas un étage du bas par un étage du haut.
+
+?! Choisissez un hôtel de 60 chambres au bord de la mer. Proposez trois actions RSE, une par pilier, chacune avec un indicateur et un effet possible sur un autre pilier.
+> **Environnement.** Changer les draps à la demande du client et réparer les fuites. Indicateur : litres d’eau par nuit. Effet économique : une facture plus basse. Effet social : moins de charge pour les femmes de chambre, à condition de ne pas supprimer d’heures en échange.
+> **Social.** Des plannings connus trois semaines à l’avance. Indicateur : nombre de changements de dernière minute. Effet économique : moins de départs, donc moins de recrutements.
+> **Économique.** Acheter la moitié des produits à moins de 80 kilomètres. Indicateur : part des achats locaux. Effet environnemental : moins de transport. Effet sur l’image : une carte qui raconte la région.
+> Remarquez que chaque action touche deux piliers au moins. C’est le signe d’une politique sérieuse.
+
+= RSE : Responsabilité d’une organisation pour ses effets sur la société et l’environnement.
+= ISO 26000 : Norme internationale de conseils sur la responsabilité sociétale, sans certification.
+= Philanthropie : Don ou action généreuse, au-delà des obligations.
+
+!retenir La RSE commence là où la loi s’arrête, et se juge à ce que l’on mesure.
+
+# Trier les sujets, puis rendre des comptes | 1
+
+Rosalie a listé 63 sujets de RSE. Philibert propose de les imprimer sur du papier recyclé. Azélie prend un crayon : « Lesquels changent vraiment quelque chose, pour nous et pour les autres ? » Il en reste neuf. Le papier recyclé respire.
+
+## ESG : le vocabulaire des investisseurs
+
+| Lettre | Contenu | Question d’un investisseur |
+| E | Climat, pollution, eau, biodiversité, déchets | Que se passe-t-il si le carbone coûte deux fois plus cher ? |
+| S | Santé, droits, égalité, chaîne d’approvisionnement | Un scandale peut-il éclater chez un fournisseur ? |
+| G | Conseil, rémunérations, corruption | Qui contrôle le dirigeant ? |
+
+La **RSE** est la démarche de l’entreprise. Les **critères ESG** sont la grille de ceux qui la jugent.
+
+## La matrice de matérialité
+
+Un sujet est **matériel** quand il pèse vraiment. La matrice croise deux axes : l’importance pour les **parties prenantes**, et l’importance pour l’**entreprise**.
+
+%matrice Où placer un sujet ? : Fort et fort = priorité, un plan et un budget > Fort pour les autres = écouter, expliquer > Fort pour nous = traiter en interne > Faible et faible = surveiller sans y passer ses nuits
+
+La **double matérialité** ajoute une exigence. On regarde dans les deux sens.
+
+| Sens | Question | Exemple |
+| De l’extérieur vers l’entreprise | Que nous fait le monde ? | Les tempêtes menacent l’atelier |
+| De l’entreprise vers l’extérieur | Que faisons-nous au monde ? | Nos microfibres finissent dans la mer |
+
+## Les grandes règles, fin 2026
+
+Les règles européennes ont été allégées en 2026. Retenez l’état du droit au moment où ce manuel est écrit.
+
+| Texte | Qui ? | Quoi ? |
+| Rapport de durabilité, CSRD | Plus de 1 000 salariés et plus de 450 M€ de ventes | Publier des informations vérifiées, avec double matérialité |
+| Loi française de 2017 sur le devoir de vigilance | Les plus grandes sociétés françaises | Publier et appliquer un plan pour prévenir les atteintes graves, chez soi et chez ses partenaires |
+| Directive européenne sur la vigilance, CS3D | Plus de 5 000 salariés et plus de 1,5 Md€ | Même idée à l’échelle de l’Union, à partir de juillet 2029 |
+
+!exemple [Une carte sans relief] Le 17 juin 2025, la cour d’appel de Paris confirme une décision contre La Poste. Son plan de vigilance citait bien des risques, mais de façon trop générale, sans dire lesquels étaient les plus graves. La leçon dépasse le droit : une liste n’est pas une analyse. **Hiérarchiser**, c’est déjà manager.
+
+!luxembourg Une PME luxembourgeoise de 80 personnes n’entre pas dans ces seuils. Pourtant, son grand client allemand lui demande déjà son empreinte carbone. La règle descend par les contrats, même là où la loi ne va pas.
+
+? Pour Grand Vent, la santé du dos des couturières est importante aux yeux des salariés et coûte cher à l’entreprise. Où la placer ?
++ En priorité : forte sur les deux axes
+~ À surveiller seulement
+~ Hors de la matrice, c’est un sujet interne
+> Les salariés sont une partie prenante. Et l’effet économique est mesuré : 41 000 € d’arrêts.
+
+?! Une brasserie artisanale hésite entre cinq sujets : l’eau utilisée, la couleur des étiquettes, l’alcool et la santé, le salaire des saisonniers, le logo du camion. Placez-les dans la matrice et justifiez.
+> **Priorité.** L’eau : la bière en demande beaucoup, la commune souffre de sécheresses, et sans eau il n’y a pas de brasserie. L’alcool et la santé : sujet majeur pour la société, et risque légal et d’image pour elle.
+> **À traiter.** Le salaire des saisonniers : très important pour eux, assez important pour l’entreprise qui peine à recruter en août. On le place haut.
+> **À surveiller.** La couleur des étiquettes et le logo du camion : ce sont des choix de communication, pas des enjeux de RSE.
+> **Vérification.** Ces places ne se devinent pas depuis un bureau : on interroge la commune, les saisonniers, les bars et les clients.
+
+= Critères ESG : Grille environnementale, sociale et de gouvernance qui sert à juger une organisation.
+= Matérialité : Importance réelle d’un sujet pour l’entreprise et ses parties prenantes.
+= Double matérialité : Analyse des effets du monde sur l’entreprise et de l’entreprise sur le monde.
+= Devoir de vigilance : Obligation, pour de très grandes sociétés, de prévenir les atteintes graves dans leur chaîne d’activité.
+
+!retenir Trier, c’est respecter les sujets importants. Une liste de 63 priorités n’en contient aucune.
+
+# Faut-il être bon, ou faut-il que ça rapporte ? | 1
+
+Un lot de 800 cerfs-volants destinés aux enfants a une attache un peu fragile. Aucune loi n’est violée. Le risque est faible. Rappeler le lot coûte 26 000 €. Autour de la table, quelqu’un calcule. Quelqu’un d’autre demande : « Et si c’était votre fille qui tenait la ficelle ? »
+
+## Deux boussoles
+
+| | Approche éthique, du devoir | Approche utilitariste, des conséquences |
+| Question | Est-ce juste ? | Quel choix donne le plus de bien au total ? |
+| Père connu | Emmanuel Kant | Jeremy Bentham, John Stuart Mill |
+| Force | Protège chaque personne | Oblige à regarder les effets |
+| Danger | Ignorer les conséquences | Sacrifier quelques-uns pour le total |
+
+En management, l’approche **utilitariste** a pris un sens plus étroit : la RSE et le respect des parties prenantes servent **parce qu’ils rapportent**. Image, fidélité, risques évités.
+
+!attention Ne caricaturez pas. L’utilitarisme des philosophes cherche le bien **de tous**, pas celui de l’entreprise. Dans une copie, précisez : « au sens d’un calcul d’intérêt pour l’organisation ».
+
+## Un outil : cinq questions avant de décider
+
+1. Est-ce **légal** ?
+2. Qui y gagne, qui y perd, qui ne peut pas répondre ?
+3. Accepterais-je que cela me soit fait ?
+4. Serais-je à l’aise si la décision était en première page ?
+5. Et si **tout le monde** faisait pareil ?
+
+La quatrième est la plus rapide. Elle évite des procès.
+
+## Le lot de 800
+
+| Option | Raisonnement utilitariste | Raisonnement éthique |
+| Se taire | 0 € aujourd’hui, risque faible | On cache un danger à des familles : inacceptable |
+| Attendre un accident | Pire que tout, si le hasard s’en mêle | Inacceptable |
+| Rappeler | 26 000 €, mais confiance gagnée | C’est ce que l’on doit |
+
+Ici, les deux boussoles finissent par indiquer le même nord, si l’on calcule à long terme. Mais que faire quand elles divergent ? Quand être juste coûte et ne rapportera **jamais** ? C’est là que l’on découvre les valeurs réelles d’une organisation.
+
+!scene [La décision] Azélie signe le rappel. « On va passer pour des amateurs », dit Sidonie. Trois mois plus tard, une cliente écrit : « Vous êtes la première marque qui m’appelle avant l’accident. » Elle achète deux cerfs-volants. Cela ne rembourse pas 26 000 €. Azélie affiche la lettre quand même.
+
+## Éthique, morale, déontologie
+
+- La **morale** : ce qu’une société juge bien ou mal.
+- L’**éthique** : la réflexion pour bien agir dans un cas précis.
+- La **déontologie** : les règles d’une profession. L’expert-comptable a la sienne.
+
+? « Nous formons nos salariés handicapés, car c’est leur droit d’apprendre, même si cela coûte plus que cela ne rapporte. » Quelle approche ?
++ Éthique
+~ Utilitariste au sens de l’intérêt de l’entreprise
+~ Aucune des deux
+> Le motif est le droit de la personne, et la phrase refuse le calcul de rentabilité.
+
+?! Une plateforme de livraison peut réduire ses délais de deux minutes si elle cache aux livreurs la longueur réelle du trajet avant qu’ils acceptent. Analysez la décision avec les deux approches, puis donnez un avis.
+> **Approche utilitariste.** Le client gagne deux minutes, l’entreprise gagne des commandes. Mais les livreurs refuseront plus tard, partiront, ou feront grève. Le total est moins bon qu’il ne paraît.
+> **Approche éthique.** On prive une personne d’une information nécessaire pour consentir. Elle est utilisée comme un simple moyen. La réponse est non, même si le calcul était bon.
+> **Test de la première page.** « Une plateforme cache la distance à ses livreurs » : on imagine la suite.
+> **Avis.** Afficher la distance et la rémunération avant l’acceptation. Gagner les deux minutes ailleurs, dans la préparation des commandes. Le but est légitime, le moyen ne l’est pas.
+
+= Éthique : Réflexion qui guide la décision juste dans une situation précise.
+= Approche utilitariste : Approche qui juge une action à ses effets ; en RSE, à son intérêt pour l’organisation.
+= Déontologie : Ensemble des règles morales d’une profession.
+
+!retenir L’éthique demande « est-ce juste ? », l’utilitarisme « est-ce utile ? ». Une copie solide pose les deux questions avant de conclure.
+
+# La feuille verte sur la boîte noire | 1
+
+Sur la nouvelle étiquette : une feuille, une goutte et le mot « naturel ». « Naturel comment ? » demande Ysaline. « Naturel comme la confiance », répond l’agence. Elle retourne la boîte. C’est du plastique. L’étiquette est collée avec un autre plastique. La feuille, elle, est très jolie.
+
+## Reconnaître le maquillage
+
+L’**écoblanchiment**, en anglais greenwashing, donne une image écologique trompeuse. Le **blanchiment social**, socialwashing, fait la même chose avec les droits humains, l’égalité ou l’inclusion.
+
+| Technique | Exemple | Question à poser |
+| Le mot vague | « Respectueux de la nature » | Par rapport à quoi, prouvé comment ? |
+| L’arbre qui cache la forêt | Une boutique solaire, une usine au charbon | Quelle part de l’activité ? |
+| Le faux label | Un tampon dessiné maison | Qui contrôle ? |
+| La compensation magique | « Neutre en carbone » grâce à des arbres lointains | Qu’avez-vous réduit chez vous ? |
+| La promesse lointaine | « En 2050, nous serons… » | Et en 2027 ? |
+| La journée des droits | Un logo coloré en juin, rien en juillet | Quels salaires, quelles promotions ? |
+
+## Ce que dit le droit
+
+- En France, une publicité environnementale fausse est une **pratique commerciale trompeuse**.
+- Le 23 octobre 2025, le tribunal judiciaire de Paris a jugé ainsi des messages de **TotalEnergies** sur son ambition de neutralité carbone.
+- Depuis le **27 septembre 2026**, une directive européenne vise les promesses vagues sans preuve et les labels sans contrôle. Fin décembre 2026, la France finissait encore de l’adapter dans sa loi.
+
+## Le piège inverse
+
+Par peur, certaines entreprises n’osent plus rien dire, même quand elles agissent bien. On parle de **greenhushing**, le silence vert. Dommage : les bons exemples n’inspirent plus personne.
+
+!exemple [Réécrire une étiquette] Avant : « Cerf-volant écologique. » Après : « Voile : 70 % de polyester recyclé. Réparable pendant dix ans dans nos ateliers. La teinture reste notre point faible : nous testons deux solutions en 2027. » La phrase qui avoue la faiblesse est celle qui rend les autres crédibles.
+
+%flux Une promesse honnête : Un fait précis > Un chiffre > Une preuve accessible > Une limite reconnue
+
+? Une banque peint son logo aux couleurs de l’égalité. Ses femmes gagnent 14 % de moins à poste comparable, et elle n’a aucun plan. De quoi s’agit-il ?
++ De blanchiment social
+~ D’une matrice de matérialité
+~ De silence vert
+> L’image est corrigée, pas la réalité. Un plan daté avec un budget changerait la nature du geste.
+
+?! Notez de 0 à 3 la sincérité de ces trois messages et réécrivez le moins bon : « Nos camions roulent pour la planète » ; « Nous avons baissé de 18 % nos émissions depuis 2022, vérifiées par un organisme, hors transport aérien » ; « Un sac acheté, un arbre planté ».
+> **Premier message : 0.** Aucun fait. Un camion ne roule pas pour la planète.
+> **Deuxième message : 3.** Un chiffre, une date de départ, un vérificateur, et une limite dite clairement.
+> **Troisième message : 1.** Le geste peut être réel, mais il ne dit rien du sac, ni de l’arbre dans dix ans.
+> **Réécriture du premier.** « Douze de nos quarante camions sont électriques. Objectif : vingt-cinq fin 2028. Nos trajets de nuit restent au gazole. »
+
+= Écoblanchiment : Communication écologique trompeuse.
+= Blanchiment social : Communication trompeuse sur les engagements sociaux d’une organisation.
+= Compensation carbone : Financement d’un projet qui évite ou absorbe du carbone ailleurs.
+
+!retenir Une promesse sérieuse a un chiffre, une preuve et une limite. Le reste est de la peinture.
+
+# Trois risques avant le café | 1
+
+Sept heures trente. Rosalie pose une question à Barnabé : « Qu’est-ce qui pourrait mal tourner aujourd’hui ? » Il réfléchit. « Rien ? » Elle attend. Il regarde autour de lui : une rallonge sous une flaque, un mot de passe sur un papier, un fournisseur unique. « Ah », dit Barnabé. « Voilà, dit Rosalie. Tu viens de commencer. »
+
+## Risque, danger, exposition
+
+| Mot | Sens | Exemple |
+| Danger | Ce qui peut faire du mal | Une lame |
+| Exposition | Être en contact avec le danger | Couper sans gant |
+| Risque | La combinaison des deux, avec ses effets | Une coupure grave |
+
+Pour l’organisation, un **risque** est un événement possible qui l’empêcherait d’atteindre ses objectifs. La norme **ISO 31000** le définit d’une façon plus large : l’effet de l’incertitude sur les objectifs. Cet effet peut parfois être une bonne surprise.
+
+## Les familles de risques
+
+| Famille | Exemple |
+| Stratégique | Un concurrent copie le brevet |
+| Opérationnel | Une panne, une erreur, un accident |
+| Financier | Le premier client ne paie pas |
+| Juridique | Une règle n’est pas respectée |
+| Numérique | Un vol de données |
+| Humain | Le seul expert démissionne |
+| Environnemental | La mer entre dans l’atelier |
+| De réputation | Une vidéo fait le tour du pays |
+
+## Calculer la criticité
+
+On note la **probabilité** et la **gravité**, souvent de 1 à 4, puis on multiplie. Certaines organisations ajoutent la **maîtrise** : ce qui est déjà en place.
+
+| Risque | Probabilité | Gravité | Criticité | Rang |
+| Vol de données du site | 3 | 4 | 12 | 1 |
+| Rupture de tissu | 3 | 3 | 9 | 2 |
+| Incendie de la réserve | 2 | 4 | 8 | 3 |
+| Panne de la grande machine | 4 | 2 | 8 | 3 |
+| Vol de sandwich | 4 | 1 | 4 | 5 |
+
+!attention Un produit égal ne veut pas dire un traitement égal. L’incendie et la panne valent 8 tous les deux. Mais l’un peut tuer. Un risque **grave et rare** demande une attention particulière, même avec une petite note.
+
+%matrice La carte des risques : Rare et léger = accepter > Fréquent et léger = simplifier, réduire > Rare et grave = prévoir, assurer, s’entraîner > Fréquent et grave = agir tout de suite
+
+? Deux notes égales à 8 : un incendie (2 × 4) et une panne (4 × 2). Lequel mérite un exercice d’évacuation ?
++ L’incendie, à cause de sa gravité
+~ La panne, car elle est plus fréquente
+~ Aucun, 8 est une note moyenne
+> La note aide à classer. Elle ne remplace pas le jugement, surtout quand des vies sont en jeu.
+
+?! Dressez la carte des risques d’une crèche de trente enfants : cinq risques, une note de probabilité et de gravité, le classement, et un commentaire sur le premier.
+> **Absence d’une professionnelle** : probabilité 4, gravité 2, criticité 8.
+> **Allergie alimentaire grave** : 2 × 4 = 8.
+> **Fuite d’un enfant vers la rue** : 1 × 4 = 4.
+> **Épidémie de gastro-entérite** : 4 × 2 = 8.
+> **Vol de photos des enfants sur un téléphone** : 2 × 3 = 6.
+> **Commentaire.** Trois risques ont la même note. On traite d’abord l’allergie : elle peut tuer en quelques minutes. Double contrôle des plateaux, fiche visible, trousse d’urgence, exercice deux fois par an. Et la fuite d’un enfant, malgré sa note de 4, justifie un double portail : la gravité est maximale.
+
+= Danger : Ce qui a la capacité de faire du mal.
+= Criticité : Produit de la probabilité et de la gravité d’un risque.
+= Cartographie des risques : Représentation classée des risques d’une organisation.
+
+!retenir On cherche, on note, on classe, puis on réfléchit : la multiplication propose, l’humain dispose.
+
+# Quatre portes de sortie, et une culture | 1
+
+Le site de Grand Vent a été attaqué dimanche. Lundi, le service informatique restaure la sauvegarde. Elle date de la veille. Tout le monde respire. « Quelle chance », dit Azélie. « Ce n’est pas de la chance, dit le technicien. C’est jeudi dernier que l’on a vérifié la sauvegarde. »
+
+## Traiter un risque
+
+| Réponse | Idée | Contre l’attaque informatique |
+| Éviter | Renoncer à l’activité | Ne plus garder les numéros de carte |
+| Réduire | Prévenir ou limiter les dégâts | Double authentification, sauvegarde |
+| Transférer | Partager le coût | Assurance, contrat avec l’hébergeur |
+| Accepter | Garder le risque, les yeux ouverts | Une petite panne d’une heure |
+
+**Prévention** et **protection** ne sont pas la même chose. La prévention agit **avant** et réduit la probabilité : la formation. La protection agit **pendant** et réduit la gravité : l’extincteur.
+
+%flux Le tour complet du risque : Repérer > Noter > Traiter > Suivre > Recommencer
+
+## Qui s’en occupe ?
+
+Beaucoup d’organisations parlent de **trois lignes**.
+
+| Ligne | Qui ? | Rôle |
+| Première | Les équipes et leurs managers | Maîtriser le risque chaque jour |
+| Deuxième | Risques, conformité, qualité | Donner des règles, aider, surveiller |
+| Troisième | L’audit interne | Vérifier que l’ensemble marche |
+
+## Le gruyère de Reason
+
+Le psychologue James **Reason** imagine les protections comme des tranches de gruyère. Chacune a des trous. L’accident arrive le jour où tous les trous s’alignent.
+
+!exemple [Les trous alignés] Une voile casse en mer. Le tissu avait un défaut : premier trou. Le contrôleur était absent : deuxième trou. Le remplaçant n’avait pas la fiche : troisième trou. Le client a appelé vendredi soir, sans réponse : quatrième trou. Chercher « le » coupable ne servirait à rien. On bouche les trous.
+
+## Une culture du risque
+
+Un tableau ne protège personne si l’on punit celui qui parle. Une culture du risque utile a quatre signes.
+
+- On signale les **presque accidents**, pas seulement les accidents.
+- Le chef remercie avant de demander des explications.
+- On distingue l’**erreur**, que l’on corrige, et la **faute volontaire**, que l’on sanctionne.
+- On apprend publiquement.
+
+? Grand Vent installe des portes coupe-feu qui ralentissent les flammes. S’agit-il de prévention ou de protection ?
++ De protection : elles réduisent la gravité une fois le feu parti
+~ De prévention : elles empêchent le départ du feu
+~ De transfert
+> Interdire les rallonges abîmées serait de la prévention. Les deux se complètent.
+
+?! Un cabinet comptable de 35 personnes travaille beaucoup à distance. Un collaborateur a envoyé un fichier de paie au mauvais client. Proposez un traitement complet du risque, sans chasse au coupable.
+> **Tout de suite.** Demander la suppression au destinataire, informer le client concerné, vérifier l’obligation de signaler la fuite à l’autorité de protection des données dans les 72 heures.
+> **Comprendre.** L’adresse a été proposée automatiquement par la messagerie. Deux clients ont presque le même nom. Le collaborateur envoyait quarante fichiers ce soir-là. Trois trous alignés.
+> **Éviter.** Ne plus envoyer de paie par courriel : un espace sécurisé par client.
+> **Réduire.** Une alerte avant tout envoi externe, une relecture à deux pour les fichiers sensibles.
+> **Transférer.** Vérifier l’assurance du cabinet.
+> **Culture.** Remercier le collaborateur de l’avoir dit tout de suite. S’il avait eu peur, le cabinet l’aurait appris par le client.
+
+= Prévention : Action menée avant l’événement pour réduire sa probabilité.
+= Protection : Action qui réduit la gravité quand l’événement arrive.
+= Presque accident : Événement qui aurait pu mal finir et qui sert d’alerte.
+= Audit interne : Fonction indépendante qui vérifie la maîtrise des risques et des activités.
+
+!retenir Éviter, réduire, transférer, accepter. Et surtout : laisser parler celui qui a vu la fissure.
+
+# Atelier : la piscine, le fonds et l’ours | 1
+
+Barnabé a rendez-vous avec trois organisations pour son dossier d’école. Il a deux heures, un carnet, et l’interdiction absolue d’écrire le mot « dynamique ». À vous de l’aider. Cachez les corrigés, prenez un crayon.
+
+## Premier cas : Peluches Ourson-Fils
+
+Société familiale fondée en 1954, 84 salariés, 9 M€ de ventes. Trois cousins possèdent chacun 30 %, un fonds en possède 10 %. Les peluches sont cousues en France et vendues dans 600 magasins. En 2025, les ventes en ligne de marques à bas prix ont doublé. Une règle européenne renforce la sécurité des jouets. L’un des cousins veut fabriquer à l’étranger, un autre veut une peluche réparable à vie, le troisième veut vendre ses parts.
+
+?! Question 1. Caractérisez l’organisation et son environnement. (Une demi-page)
+> **L’organisation.** Entreprise privée, familiale, PME de 84 personnes. Finalité économique, avec un attachement au métier : coudre des peluches sûres. Ressources : un savoir-faire de couture, une marque ancienne, un réseau de 600 magasins. Capital partagé en trois blocs égaux et un petit fonds : personne ne décide seul.
+> **L’environnement.** Concurrentiel et numérique : les ventes en ligne à bas prix doublent. Légal : une règle plus stricte sur la sécurité, contrainte mais aussi protection contre les produits douteux. Socioculturel : intérêt pour le durable et le réparable.
+> **Lien.** Une entreprise lente et de qualité affronte un marché rapide et à bas prix. Sa structure de capital rend les choix difficiles.
+
+?! Question 2. Montrez la divergence des intérêts entre les associés et proposez une façon d’en sortir.
+> **Trois intérêts.** Le premier cousin veut réduire les coûts, avec un horizon court. Le deuxième veut une différence durable. Le troisième veut de l’argent disponible. Le fonds, lui, prépare sa sortie.
+> **Effet.** Avec trois fois 30 %, aucune majorité simple. L’entreprise risque l’immobilité, au moment où il faut bouger.
+> **Sortie possible.** Racheter progressivement les parts du troisième cousin, avec l’aide du fonds et de la banque. Écrire un pacte d’associés : qui dirige, comment on tranche, comment on sort. Nommer un président extérieur au conseil.
+
+?! Question 3. « La peluche réparable à vie : conviction ou calcul ? » Répondez avec les notions du module.
+> **Approche éthique.** Un jouet que l’on répare respecte l’enfant, l’ouvrière et la nature. On le ferait même sans gain immédiat.
+> **Approche utilitariste.** La réparation crée un lien, fait parler les familles et distingue la marque des produits jetables. Elle peut rapporter.
+> **Condition de sincérité.** Il faut un atelier, un prix, un délai et des pièces. Sans cela, « à vie » serait une promesse trompeuse, donc un risque juridique et de réputation.
+> **Conclusion.** Les deux motifs peuvent cohabiter. La preuve se trouve dans le budget, pas dans l’étiquette.
+
+## Deuxième cas : la carte des parties prenantes d’un festival
+
+Bout du Quai prépare sa vingtième édition : 30 000 personnes en trois jours, 180 bénévoles, un budget de 900 000 €. Le port se plaint du bruit, les hôteliers se réjouissent, une marque de boissons énergisantes propose 120 000 €, les parents d’élèves protestent.
+
+?! Classez cinq parties prenantes selon Mitchell, Agle et Wood, puis conseillez l’association sur l’offre de la marque.
+> **La préfecture.** Pouvoir, légitimité, urgence : la sécurité conditionne l’autorisation. Priorité absolue.
+> **Les bénévoles.** Légitimité et urgence, et un pouvoir réel : sans eux, pas de festival. Priorité.
+> **Les riverains du port.** Légitimité et urgence. Leur pouvoir peut grandir : pétition, élus. On les rencontre maintenant.
+> **La marque.** Du pouvoir par l’argent, une urgence de calendrier, une légitimité discutable auprès d’un public jeune.
+> **Les hôteliers.** Légitimité, peu d’urgence. Alliés possibles.
+> **Conseil.** L’offre représente 13 % du budget. Refuser la forme proposée, chercher un accord avec les hôteliers et les commerces, et fixer une règle écrite : aucun partenaire contraire au projet de l’association. Ce refus peut devenir un argument auprès des familles.
+
+## Troisième cas : tout est lié
+
+? Le directeur de la piscine est payé en partie selon le nombre d’entrées. Il réduit les cours pour enfants, peu nombreux en entrées payantes. Quelle notion explique le mieux ce choix ?
++ La relation d’agence : l’incitation oriente l’agent loin de la mission
+~ La théorie évolutionniste
+~ L’écoblanchiment
+> La commune, principal, voulait des enfants qui nagent. Elle a payé des entrées.
+
+? Quel est le meilleur premier réflexe devant un cas de ce module ?
++ Identifier l’organisation, sa finalité et ceux qui ont du pouvoir sur elle
+~ Réciter la définition du management
+~ Chercher le coupable
+> Le reste en découle : objectifs, tensions, risques, choix.
+
+!retenir Finalité, propriétaire, environnement, parties prenantes, gouvernance, risques. Six regards, et une organisation cesse d’être une façade.
+# Avant de courir, choisir une direction | 2
+
+Sidonie arrive en réunion avec onze idées. Une par pays, plus une pour les chats. « Un cerf-volant pour chats ? » « Ils adorent la ficelle. » Azélie écrit au tableau : « Qu’allons-nous **ne pas** faire ? » Le silence qui suit est le vrai début de la stratégie.
+
+## Stratégie : un mot militaire devenu civil
+
+Le mot vient du grec : l’art de conduire une armée. En management, la définition la plus citée est celle d’Alfred **Chandler** (1962) : fixer les buts et objectifs à long terme, choisir les actions, **allouer les ressources** nécessaires. Le dernier morceau est le plus sincère. Une stratégie sans budget est un poème.
+
+| Une stratégie… | Une tactique… |
+| Engage longtemps | S’ajuste souvent |
+| Concerne toute l’organisation ou un grand domaine | Concerne une partie |
+| Est difficile à annuler | Se corrige |
+| Choisit la bataille | Gagne un moment de la bataille |
+
+## La démarche
+
+%flux Du cap au contrôle : Cap > Diagnostic externe et interne > Choix > Mise en œuvre > Contrôle
+
+1. **Le cap** : finalité, raison d’être, objectifs.
+2. **Le diagnostic** : que se passe-t-il dehors, que savons-nous faire dedans ?
+3. **Les choix** : dans quelles activités, avec quel avantage, par quel chemin ?
+4. **La mise en œuvre** : structure, équipes, moyens.
+5. **Le contrôle** : on compare, on apprend, on corrige.
+
+L’école de Harvard, avec Learned, Christensen, Andrews et Guth dans les années 1960, a popularisé l’idée de faire correspondre l’intérieur et l’extérieur. C’est l’ancêtre du SWOT.
+
+## Prévue ou surprise ?
+
+Mintzberg et Waters (1985) montrent que la stratégie **réalisée** est un mélange.
+
+| Stratégie | D’où vient-elle ? | Chez Grand Vent |
+| Délibérée | Du plan | Ouvrir quatre boutiques |
+| Émergente | Du terrain, peu à peu | Les voiles pour pêcheurs |
+| Non réalisée | Du plan, abandonnée | Le cerf-volant pour chats |
+
+!exemple [Le potier] Mintzberg compare le stratège à une potière. Elle a une idée en tête, mais la terre lui répond. Ses mains sentent une forme meilleure et la suivent. Elle ne travaille ni au hasard, ni les yeux fixés sur le plan.
+
+Un bon dirigeant tient donc deux rôles : il propose une direction, et il **écoute** ce que le terrain invente sans prévenir.
+
+? Un hôtel avait prévu de viser les touristes. Une panne de train lui amène des équipes de tournage. Il s’adapte, puis en fait sa spécialité. Quelle sorte de stratégie ?
++ Émergente
+~ Délibérée
+~ Non réalisée
+> Elle est née d’un hasard, puis d’une série de choix cohérents. Elle peut devenir délibérée l’année suivante, quand on l’écrit et qu’on la finance.
+
+?! Une commune annonce : « Notre stratégie est d’être attractive. » Dites pourquoi ce n’est pas encore une stratégie, puis complétez-la.
+> **Ce qui manque.** Un public, des choix, des ressources, une durée. « Attractive » pour qui : des familles, des entreprises, des touristes ? Et à quoi renonce-t-on ?
+> **Version complétée.** « D’ici 2032, accueillir 150 familles dans le centre ancien. Nous rénovons 80 logements vides, nous gardons les deux écoles, et nous renonçons à la zone commerciale de la sortie nord. Budget : 11 millions d’euros. »
+> **Preuve.** Il y a maintenant un cap, un renoncement, des moyens et un repère pour vérifier.
+
+= Stratégie : Choix à long terme des buts, des activités et des ressources d’une organisation.
+= Stratégie délibérée : Stratégie voulue et planifiée par la direction.
+= Stratégie émergente : Stratégie qui se forme peu à peu à partir des actions du terrain.
+
+!retenir Choisir, c’est renoncer, puis payer. Sans renoncement ni budget, il n’y a pas de stratégie.
+
+# Six tiroirs et un verbe | 2
+
+Barnabé remplit six tiroirs. Le meuble s’appelle PESTEL. Au bout d’une heure, les tiroirs débordent : le cours du cuivre, les Jeux olympiques, la reine des abeilles. Anselme ouvre le tiroir du haut, prend un papier et demande : « Donc ? » Barnabé ne sait pas. Le papier part à la corbeille.
+
+## Le macro-environnement
+
+Ce sont les grandes forces que l’organisation **subit** et ne commande pas.
+
+| Tiroir | On y range | Question utile |
+| Politique | Stabilité, aides, relations entre pays | Qui peut changer les règles ? |
+| Économique | Croissance, taux, prix, revenus | Nos clients auront-ils de l’argent ? |
+| Socioculturel | Âges, modes de vie, valeurs | Que veulent-ils devenir ? |
+| Technologique | Découvertes, outils, usages | Que saura-t-on faire dans trois ans ? |
+| Écologique | Climat, ressources, vivant | Qu’est-ce qui va manquer, ou monter ? |
+| Légal | Lois, normes, tribunaux | Qu’est-ce qui sera interdit ou obligatoire ? |
+
+Le politique et le légal se ressemblent. Le **politique** parle d’intentions et de rapports de force. Le **légal** parle de textes déjà votés.
+
+## Du fait à l’effet
+
+Un PESTEL utile suit une phrase en trois temps : **un fait, donc un effet, d’où une question**.
+
+| Fait | Donc | Question pour Grand Vent |
+| Le carburant marin reste cher | Les pêcheurs cherchent à en consommer moins | Peut-on livrer 200 voiles par an ? |
+| L’usage de l’IA progresse vite | Le réglage automatique devient attendu | Développer seuls ou avec Nautec ? |
+| Les tempêtes sont plus fréquentes | L’atelier au bord de l’eau est menacé | Faut-il surélever, ou déménager ? |
+| Les familles dépensent moins en jouets | Le loisir recule | Faut-il un modèle à 25 € ? |
+
+## Opportunité pour l’un, menace pour l’autre
+
+Un fait n’est jamais bon ou mauvais en soi. La hausse du carburant menace le pêcheur, et ouvre une porte à celui qui vend du vent. Un été pluvieux ruine un glacier et ravit un cinéma. Précisez toujours **pour qui**.
+
+## Les variables pivots
+
+Parmi trente faits, deux ou trois changent tout. Johnson, Scholes et leurs collègues les appellent les **variables pivots**. On les trouve en croisant l’ampleur de l’effet et son incertitude. Elles servent à construire des **scénarios**.
+
+!exemple [Deux pivots, quatre futurs] Prix du carburant : haut ou bas. Aide publique à la pêche propre : maintenue ou supprimée. Dans le meilleur monde, Grand Vent manque de couturières. Dans le pire, elle a trop de voiles. On ne parie pas sur un seul futur : on choisit des décisions qui tiennent dans trois mondes sur quatre.
+
+? « Une nouvelle norme impose des attaches incassables pour les jouets dès juin. » Quel tiroir, et quelle nature pour Grand Vent, qui les utilise déjà ?
++ Légal, et plutôt une opportunité
+~ Politique, et une menace
+~ Technologique, et une menace
+> Le texte est voté : c’est légal. Les importateurs bon marché devront changer leurs produits. Grand Vent est déjà prête.
+
+?! Rédigez trois lignes de PESTEL, au format « fait, donc, question », pour un centre de formation d’adultes.
+> **Technologique.** Les outils d’IA rédigent et traduisent. Donc les élèves viennent moins pour des contenus que pour des exercices, un formateur et un diplôme. Question : que faisons-nous en salle que la machine ne fait pas ?
+> **Socioculturel.** On change plus souvent de métier au cours d’une vie. Donc la demande de parcours courts augmente. Question : peut-on découper nos formations en blocs ?
+> **Légal.** Les règles de financement et de qualité se durcissent. Donc un dossier incomplet peut couper les ressources. Question : qui, chez nous, tient la preuve de chaque heure ?
+
+= Macro-environnement : Grandes forces extérieures que l’organisation subit sans les commander.
+= PESTEL : Grille de lecture en six familles : politique, économique, socioculturel, technologique, écologique, légal.
+= Variable pivot : Élément du macro-environnement dont l’évolution change fortement l’avenir d’un secteur.
+= Scénario : Récit cohérent d’un futur possible, utile pour préparer des choix.
+
+!retenir Un fait, donc un effet, d’où une question. Tout ce qui n’a pas de « donc » sort du tiroir.
+
+# Du fil au client : le secteur et la filière | 2
+
+« Dans quel secteur sommes-nous ? » demande l’école. Le textile ? Le jouet ? Le sport ? Le nautisme ? Philibert propose « le vent ». Ce n’est pas dans la nomenclature. Pourtant, c’est la meilleure réponse de la journée.
+
+## Trois mots pour découper le monde
+
+| Mot | Ce qu’il regroupe | Exemple |
+| Secteur | Les entreprises qui ont la même activité principale | Fabrication d’articles de sport |
+| Industrie ou marché | Celles qui répondent au même besoin et se font concurrence | Voiles de traction |
+| Filière | Toutes celles qui se suivent, de la matière au client | Du pétrole au fil, du fil à la voile |
+
+%flux La filière d’une voile : Chimiste > Fileur > Tisseur > Teinturier > Grand Vent > Magasin > Sportif
+
+## Pourquoi regarder toute la filière ?
+
+- Pour savoir **où** se trouve l’argent. Parfois un seul maillon garde l’essentiel de la marge.
+- Pour voir **de qui** l’on dépend.
+- Pour repérer où l’on pourrait **avancer** (ouvrir un magasin) ou **reculer** (tisser soi-même). On parle d’intégration vers l’**aval** ou vers l’**amont**.
+
+%barres Qui garde quoi sur une voile vendue 700 € : Fournisseurs de matière 170 € > Fabrication 280 € > Transport 40 € > Vente et marge 210 €
+
+## Micro-environnement : les voisins de palier
+
+Le **macro-environnement** est le climat. Le **micro-environnement** est le palier : clients, fournisseurs, concurrents, banque, partenaires. On peut leur parler, négocier, s’allier. On peut donc agir.
+
+!attention Un secteur statistique et un marché réel ne coïncident pas toujours. Un cinéma ne rivalise pas seulement avec un autre cinéma, mais avec un restaurant, un canapé et une série. Pour étudier la concurrence, partez du **besoin**.
+
+## La taille du terrain de jeu
+
+Un marché local, comme la coiffure, se gagne rue par rue. Un marché mondial, comme les semi-conducteurs, se gagne avec des milliards. Entre les deux, on trouve des marchés **fragmentés**, où personne ne domine, et des marchés **concentrés**, où quelques-uns font presque tout.
+
+? Un tisseur achète une marque de vêtements et ses boutiques. Que fait-il ?
++ Une intégration vers l’aval
+~ Une intégration vers l’amont
+~ Une diversification sans lien
+> Il avance vers le client final. S’il achetait son fournisseur de fil, il irait vers l’amont.
+
+?! Décrivez la filière d’un pain au chocolat en six étapes, puis dites où un boulanger de quartier peut gagner de l’autonomie.
+> **Filière.** Agriculteur (blé, betterave, cacao), meunier et chocolatier, grossiste, boulanger, vitrine, client du matin.
+> **Dépendances.** Le prix du beurre et du cacao se décide très loin. Le boulanger le subit.
+> **Autonomie possible.** Vers l’amont : un contrat annuel avec un moulin de la région, un achat groupé avec quatre boulangers. Vers l’aval : une tournée dans les bureaux, une commande en ligne.
+> **Choix.** Il ne deviendra pas producteur de cacao. Il peut en revanche afficher son origine, et faire de cette contrainte une histoire.
+
+= Filière : Ensemble des étapes et des entreprises, de la matière première au client final.
+= Intégration verticale : Prise en charge d’une étape située avant ou après la sienne dans la filière.
+= Marché fragmenté : Marché où aucun concurrent n’a une grande part.
+
+!retenir Le secteur classe, le marché oppose, la filière relie. Selon la question, on ne regarde pas la même carte.
+
+# Cinq forces autour d’une table | 2
+
+Imaginez un dîner. Au milieu, un gâteau : le profit du secteur. Autour, des invités qui ont faim. Le client tire l’assiette. Le fournisseur aussi. Un inconnu entre par la fenêtre. Un autre propose de la salade de fruits à la place. Et les convives se marchent sur les pieds. Michael Porter a dessiné ce dîner en 1979.
+
+## Le principe
+
+Pour **Porter**, un secteur est plus ou moins **attractif** selon cinq forces. Plus elles sont fortes, plus elles mangent le profit.
+
+| Force | Ce qui la rend forte |
+| Rivalité entre concurrents | Marché qui stagne, produits semblables, coûts fixes lourds, sortie difficile |
+| Nouveaux entrants | Barrières faibles |
+| Produits de substitution | Bon rapport entre utilité et prix, facile d’en changer |
+| Pouvoir des clients | Peu nombreux, gros volumes, produit banal |
+| Pouvoir des fournisseurs | Peu nombreux, produit rare, coûts de changement |
+
+On ajoute souvent une **sixième force**, l’**État** et les autorités : ils autorisent, taxent, aident, achètent.
+
+## Noter, puis comparer
+
+%barres Pression sur le profit : cerf-volant de loisir, sur 5 : Clients 5 > Rivalité 4 > Entrants 4 > Substituts 4 > Fournisseurs 2 > État 2
+
+%barres Pression sur le profit : voiles pour bateaux, sur 5 : Fournisseurs 4 > État 4 > Clients 3 > Substituts 2 > Entrants 2 > Rivalité 1
+
+Les deux métiers se touchent, dans le même atelier. Les deux dîners n’ont rien à voir. Dans le loisir, trois chaînes de magasins dictent leur prix. Dans les bateaux, on manque de concurrents, mais on dépend d’un fournisseur d’électronique et d’une autorisation de sécurité.
+
+## Quatre erreurs fréquentes
+
+1. **Confondre concurrent et substitut.** Une autre marque de voile est un concurrent. Un moteur plus sobre est un substitut.
+2. **Analyser l’entreprise au lieu du secteur.** Le modèle dit si le quartier est accueillant, pas si votre maison est solide.
+3. **Mettre une note sans raison.** Un chiffre sans argument ne prouve rien.
+4. **Oublier le temps.** Une force change. Demandez : dans trois ans ?
+
+!attention Le modèle voit surtout des rapports de force. Il voit mal la **coopération**. Des entreprises concurrentes s’allient parfois pour créer une norme ou une usine. Adam Brandenburger et Barry Nalebuff appellent cela la **coopétition**.
+
+? Un laboratoire possède le seul brevet d’un composant indispensable à toutes les marques du secteur. Quelle force domine ?
++ Le pouvoir des fournisseurs
+~ La menace des substituts
+~ Le pouvoir des clients
+> Produit unique, indispensable, sans solution de rechange : le fournisseur choisit presque son prix.
+
+?! Notez et justifiez les cinq forces du secteur des salles d’escalade dans une grande ville. Concluez sur son attractivité.
+> **Rivalité : 4.** Les ouvertures se multiplient, les tarifs se ressemblent, un local vide coûte le même loyer.
+> **Nouveaux entrants : 3.** Il faut un grand volume et un million d’euros environ, à vérifier dans le cas, mais aucun brevet.
+> **Substituts : 4.** Piscine, salle de sport, vélo, falaise le dimanche. On change facilement.
+> **Clients : 2.** Très nombreux, chacun achète peu. Leur pouvoir vient surtout des avis en ligne.
+> **Fournisseurs : 2.** Plusieurs fabricants de prises. Le propriétaire des murs est plus fort.
+> **Conclusion.** Secteur attirant pour le public, mais moyennement pour l’investisseur. On y gagne par l’emplacement, la communauté et les services, plus que par le prix.
+
+= Forces de Porter : Rivalité, entrants, substituts, clients et fournisseurs, qui déterminent le profit d’un secteur.
+= Coopétition : Relation où des concurrents coopèrent sur certains points.
+= Attractivité d’un secteur : Capacité d’un secteur à permettre des profits durables.
+
+!retenir Le modèle répond à une question : pourquoi est-il facile, ou difficile, de gagner sa vie dans ce secteur ?
+
+# Le fossé, le pont et le club | 2
+
+« Pourquoi n’ouvres-tu pas ta propre banque ? » demande le cousin à Barnabé. Bonne question. Il lui manque un capital énorme, un agrément, des coffres, des clients et une cravate. Le secteur bancaire est entouré d’un fossé. La vente de limonade, non. D’où les limonadiers.
+
+## Les barrières à l’entrée
+
+| Barrière | Pourquoi elle protège | Exemple |
+| Économies d’échelle | Produire peu coûte trop cher | Automobile |
+| Capital | La mise de départ est énorme | Aérien |
+| Différenciation | Les clients aiment déjà une marque | Parfum |
+| Coûts de changement | Partir est pénible | Logiciel de gestion |
+| Accès à la distribution | Les rayons sont pleins | Alimentation |
+| Savoir et brevets | On ne peut pas copier | Médicament |
+| Règles publiques | Il faut une autorisation | Pharmacie, banque |
+
+Il existe aussi des **barrières à la sortie** : usines invendables, contrats, fierté. Elles retiennent des entreprises en difficulté, qui cassent les prix pour survivre. Un secteur facile à rejoindre et difficile à quitter est une souricière.
+
+%matrice Entrer et sortir : Entrée facile, sortie facile = profits faibles et mouvants > Entrée facile, sortie difficile = le pire des cas > Entrée difficile, sortie facile = le meilleur des cas > Entrée difficile, sortie difficile = profits élevés mais risqués
+
+## Le numérique abaisse les ponts
+
+Un site, une usine partenaire, une publicité ciblée : en trois semaines, une marque naît. Les barrières changent de nature. Le capital compte moins, les **données**, la **communauté** et les **effets de réseau** comptent plus. Un effet de réseau existe quand chaque utilisateur nouveau rend le service plus utile aux autres. Une messagerie sans amis n’est qu’un carnet.
+
+## Les groupes stratégiques
+
+Dans un même secteur, tous ne jouent pas le même jeu. Un **groupe stratégique** réunit des entreprises aux choix proches : prix, gamme, distribution, étendue.
+
+| Groupe | Prix | Vente | Exemple dans le cerf-volant |
+| Importateurs | Très bas | Supermarchés | Zéphyrine |
+| Marques de sport | Élevé | Magasins spécialisés | Aeolia |
+| Artisans | Très élevé | Ateliers, salons | Le Fil de Léon |
+| Réparables | Moyen à élevé | Boutiques, site | Grand Vent |
+
+La concurrence la plus dure se trouve **à l’intérieur** du groupe. Entre les groupes, il existe des **barrières à la mobilité**. L’importateur ne devient pas artisan en un hiver.
+
+? Une plateforme de petites annonces a tous les vendeurs de la région, donc tous les acheteurs, donc tous les vendeurs. Quelle barrière la protège ?
++ L’effet de réseau
+~ Les économies d’échelle sur le papier
+~ Une autorisation publique
+> Un nouveau site, même plus joli, est vide le premier jour. C’est là son drame.
+
+?! Un ami veut lancer une marque de chaussettes vendue en ligne. Quelles barrières l’aident à entrer, lesquelles manqueront pour se protéger ensuite ? Que lui conseillez-vous ?
+> **Entrer est facile.** Peu de capital, usines partenaires, publicité accessible, aucune autorisation particulière.
+> **Mais c’est vrai pour tout le monde.** Aucune barrière ne protégera son succès. Dès que cela marche, dix copies arrivent.
+> **Conseil.** Construire ce qui ne se copie pas vite : une niche précise, par exemple les chaussettes pour diabétiques, conçues avec des soignants ; une communauté ; des données sur les pieds réels ; un service de remplacement à l’unité.
+> **Formule.** Ce n’est pas l’entrée qu’il faut soigner, c’est le fossé derrière soi.
+
+= Barrière à l’entrée : Obstacle à l’arrivée de nouveaux concurrents.
+= Barrière à la sortie : Obstacle qui empêche une entreprise de quitter son secteur.
+= Effet de réseau : Situation où un service devient plus utile quand le nombre d’utilisateurs augmente.
+= Groupe stratégique : Ensemble d’entreprises d’un secteur qui font des choix stratégiques proches.
+
+!retenir Entrer est une chose, rester en est une autre. Demandez toujours : qu’est-ce qui empêchera le suivant ?
+
+# Ce que le marché exige | 2
+
+Trois restaurants ferment la même année dans la même rue. Le premier était délicieux mais lent. Le deuxième rapide mais sale. Le troisième propre, rapide, délicieux, et introuvable au fond d’une cour. Chaque marché a ses exigences. Elles ne sont pas négociables.
+
+## Facteurs clés de succès
+
+Un **facteur clé de succès**, FCS, est une ressource ou une compétence **nécessaire** pour réussir dans un secteur donné. On le trouve en posant deux questions.
+
+1. Que veulent les clients, et comment choisissent-ils ?
+2. Que faut-il pour survivre face aux concurrents ?
+
+| Secteur | FCS probables |
+| Restauration rapide de quartier | Emplacement, vitesse, hygiène |
+| Médicament | Recherche, brevets, autorisations |
+| Transport de colis | Réseau, suivi, ponctualité |
+| Voiles pour bateaux | Fiabilité, sécurité prouvée, assistance |
+| Cerf-volant de loisir | Prix, présence en magasin, premier vol réussi |
+
+## FCS, compétence, avantage : ne confondez plus
+
+| Terme | Appartient à… | Question |
+| Facteur clé de succès | Le marché | Que faut-il savoir faire ? |
+| Compétence | L’entreprise | Que savons-nous faire ? |
+| Avantage concurrentiel | La comparaison | Que faisons-nous mieux que les autres ? |
+
+%flux Le bon enchaînement : FCS du marché > Nos compétences > Comparaison > Avantage ou retard
+
+## La grille de comparaison
+
+On note chaque FCS, pour soi et pour ses rivaux.
+
+| FCS des voiles pour bateaux | Poids | Grand Vent | Aeolia |
+| Fiabilité | 4 | 4 | 3 |
+| Sécurité prouvée | 3 | 3 | 4 |
+| Assistance en mer | 2 | 4 | 1 |
+| Prix | 1 | 2 | 3 |
+
+Total de Grand Vent : 4 × 4 + 3 × 3 + 2 × 4 + 1 × 2 = 16 + 9 + 8 + 2 = **35**. Total d’Aeolia : 12 + 12 + 2 + 3 = **29**. Grand Vent est devant, surtout grâce à l’assistance. Mais son point faible est important : la **preuve** de sécurité. Il faut un certificat.
+
+!attention Les poids viennent d’un jugement. Changez-les un peu et regardez si le classement bouge. Si un petit changement renverse tout, votre conclusion est fragile, dites-le.
+
+## Les FCS vieillissent
+
+Dans la téléphonie, il fut un temps où la solidité faisait vendre. Puis vint l’écran, puis les applications, puis l’appareil photo. Celui qui excelle dans les exigences d’hier gagne un musée.
+
+? « Nous avons la plus belle usine du secteur », dit un patron. Les clients choisissent uniquement selon le délai de livraison. Que manque-t-il à sa phrase ?
++ Le lien avec un facteur clé de succès
+~ La couleur de l’usine
+~ Rien, c’est un avantage concurrentiel
+> Une force que le client ne voit pas et ne paie pas n’est pas un avantage. Sauf si la belle usine raccourcit les délais.
+
+?! Trouvez quatre FCS pour une application de garde d’enfants, donnez un poids à chacun et dites lequel est le plus difficile à copier.
+> **Confiance et vérification des gardes** : poids 5. Les parents confient leur enfant.
+> **Nombre de gardes disponibles près de chez soi** : poids 4. Sans choix, l’application est inutile.
+> **Réponse rapide en cas d’imprévu** : poids 3.
+> **Simplicité du paiement** : poids 2.
+> **Le plus difficile à copier.** Le réseau local de gardes notées par des voisins. L’écran se copie en un mois, cinq ans d’avis sincères, non.
+
+= Facteur clé de succès : Ressource ou compétence nécessaire pour réussir dans un secteur.
+= Analyse comparative : Comparaison notée d’une organisation et de ses concurrents sur les mêmes critères.
+
+!retenir Le marché fixe l’examen, l’entreprise présente sa copie, et les concurrents aussi.
+
+# La technologie prend de l’âge | 2
+
+Dans le bureau d’Ysaline, une étagère. Une bobine de coton de 1950, un tissu enduit de 1990, un tissu léger de 2015, et un fil qui change de couleur quand on tire trop fort. « Mon grand-père, mon père, moi, et l’adolescent », dit-elle. L’adolescent a pris feu deux fois.
+
+## La courbe en S
+
+Une technologie progresse lentement au début, vite au milieu, puis lentement à nouveau quand elle approche de ses limites physiques.
+
+%courbes Deux générations de tissu :: indice de performance
+| Année | Ancien tissu | Nouveau tissu |
+| 0 | 40 | 5 |
+| 3 | 58 | 10 |
+| 6 | 70 | 28 |
+| 9 | 76 | 62 |
+| 12 | 79 | 90 |
+| 15 | 80 | 104 |
+! 10 :: le nouveau dépasse l’ancien
+
+Lisez bien la zone de gauche. Pendant neuf ans, le nouveau tissu est **moins bon**. Un ingénieur raisonnable le refuserait. C’est là que les entreprises se trompent, avec d’excellentes raisons.
+
+## Quatre âges
+
+| Âge | Ce que l’on voit | Ce que fait le manager |
+| Naissance | Prototypes, déceptions, peu de clients | Petits essais, partenaires |
+| Croissance | Progrès rapides, concurrents | Investir, protéger, former |
+| Maturité | Tout le monde maîtrise | Baisser les coûts, soigner le service |
+| Déclin | Une autre arrive | Récolter, préparer la sortie |
+
+## Trois familles
+
+Le cabinet Arthur D. Little a popularisé un classement que l’épreuve apprécie.
+
+| Technologie | Diffusion | Rôle | Décision habituelle |
+| De base | Partout | Ticket d’entrée | Entretenir, ne pas surinvestir |
+| Clé | Quelques-uns | Avantage actuel | Investir fort, protéger |
+| Émergente | En test | Pari sur l’avenir | Explorer, limiter la mise |
+
+%matrice Où mettre l’argent d’Ysaline ? : De base = entretenir la couture > Clé = 60 % du budget, le pilotage > Émergente = 25 %, le fil qui prévient > Morte = 0 %, le coton de grand-père
+
+## Le dilemme de l’innovateur
+
+Clayton **Christensen** (1997) observe des leaders renversés par des nouveaux venus. Ils n’étaient ni idiots, ni endormis. Ils écoutaient leurs **meilleurs clients**, qui ne voulaient pas de la nouvelle technologie, trop faible et peu rentable. Pendant ce temps, d’autres clients, plus petits, l’adoptaient.
+
+!exemple [Kodak] En 1975, un ingénieur de Kodak, Steven Sasson, met au point un appareil photo numérique. Mais l’argent vient de la pellicule et du papier. L’entreprise avance à moitié, hésite, revient. En 2012, elle demande la protection de la loi américaine sur les faillites. Fujifilm, son rival japonais, a réemployé sa chimie dans les cosmétiques et les écrans. Même tempête, deux routes.
+
+? Une technologie donne aujourd’hui un net avantage à trois entreprises. Dans cinq ans, tout le monde la maîtrisera. Que va-t-elle devenir ?
++ Une technologie de base
+~ Une technologie émergente
+~ Un brevet éternel
+> C’est le destin des technologies clés. L’ABS des voitures ou le paiement sans contact ont suivi ce chemin.
+
+?! Un fabricant de montres mécaniques voit arriver les montres connectées. Classez ses technologies, puis proposez une répartition de son budget de recherche et un argument contre votre propre choix.
+> **De base.** L’étanchéité, l’assemblage. **Clé.** Le mouvement très fin, qui fait sa réputation. **Émergente pour lui.** Les capteurs et le logiciel.
+> **Répartition proposée.** 15 % pour la base, 60 % pour la clé, 25 % pour l’émergente, avec un partenaire électronique.
+> **Argument contre.** Un quart du budget ne suffira jamais face aux géants du numérique. On risque de disperser l’argent pour un résultat moyen.
+> **Réponse.** Le but n’est pas de battre les géants. C’est d’apprendre assez pour choisir : garder la montre mécanique comme objet de beauté, ou créer un hybride. Si dans deux ans rien n’est appris, on arrête.
+
+= Courbe en S : Représentation des progrès d’une technologie : lents, puis rapides, puis lents.
+= Technologie de base : Technologie maîtrisée par tous les concurrents, indispensable mais sans avantage.
+= Technologie clé : Technologie maîtrisée par quelques-uns, source d’avantage.
+= Technologie émergente : Technologie en développement, prometteuse et incertaine.
+= Dilemme de l’innovateur : Difficulté d’une entreprise forte à soutenir la nouveauté qui menace son activité actuelle.
+
+!retenir Entretenir la base, investir dans la clé, essayer l’émergente. Et surveiller celle que vos meilleurs clients trouvent ridicule.
+
+# Marcelle ne figure pas au bilan | 2
+
+Anselme a chiffré Grand Vent : 4,8 M€ d’actifs. Rosalie ajoute au crayon : « Marcelle répare une voile les yeux fermés. Elle sait, au bruit, quelle machine va lâcher. » « Dans quel compte je la mets ? » « Justement. »
+
+## Ce que l’on a, ce que l’on sait en faire
+
+| Ressources | Exemples | Se voit au bilan ? |
+| Matérielles | Machines, bâtiment, stocks | Oui |
+| Financières | Trésorerie, crédit possible | En partie |
+| Humaines | Savoir-faire, santé, engagement | Non |
+| Immatérielles | Marque, brevet, données, réputation | Rarement |
+
+Les **compétences** combinent ces ressources pour faire quelque chose. Elles existent à plusieurs échelles : la personne, l’équipe, l’organisation entière. La compétence **organisationnelle** survit au départ d’une personne. La compétence **individuelle** part avec le gâteau d’adieu.
+
+## Faire l’inventaire
+
+%flux Un diagnostic interne en quatre questions : Qu’avons-nous ? > Que savons-nous faire ? > Est-ce mieux que les autres ? > Est-ce ce que le marché demande ?
+
+| Fonction | Point fort | Point faible |
+| Production | Qualité de couture | Machines de quinze ans |
+| Commerce | Présence sur les ports | Deux clients font 40 % des ventes Bateaux |
+| Recherche | Brevet du pilotage | Une seule personne maîtrise le code |
+| Ressources humaines | Fidélité | Douze départs à la retraite en trois ans |
+| Finance | Peu de dettes | Trésorerie tendue au printemps |
+
+Un diagnostic honnête a une colonne de droite bien remplie. Si elle est vide, c’est que quelqu’un a eu peur.
+
+## La valeur cachée des données
+
+Grand Vent possède dix ans de mesures de vent et de traction. Personne ne les utilise. C’est une ressource **dormante**. Une ressource ne vaut que par ce que l’on en fait. Edith Penrose le disait dès 1959 : deux entreprises avec les mêmes ressources en tirent des **services** différents.
+
+!scene [Le secret du bruit] Barnabé enregistre les machines pendant deux semaines. Il fait écouter les sons à Marcelle. « Là, elle a soif. Là, elle est mal réglée. Là, sauve-toi. » On en fait une fiche, puis un petit programme. Marcelle est citée comme autrice. Elle a gardé la fiche encadrée, et un secret ou deux.
+
+? Une agence de voyages a 200 000 adresses de clients, mais aucune idée de leurs goûts. De quoi manque-t-elle surtout ?
++ De la compétence pour utiliser sa ressource
+~ De ressources
+~ D’adresses supplémentaires
+> Vingt mille adresses de plus ne serviraient à rien. Il faut savoir écouter ce que l’on possède.
+
+?! Faites le diagnostic interne d’un petit orchestre associatif, avec deux ressources, deux compétences, un trésor endormi et une fragilité.
+> **Ressources.** Une salle prêtée par la commune. Un fonds de 300 partitions.
+> **Compétences.** Savoir faire jouer ensemble des débutants et des confirmés. Savoir remplir une église un dimanche de janvier.
+> **Trésor endormi.** Vingt ans d’enregistrements, jamais diffusés. Ils pourraient aider à trouver des soutiens et des élèves.
+> **Fragilité.** Tout repose sur le chef : planning, contacts, clés de la salle. S’il part, l’organisation s’arrête. Il faut partager ces rôles dès maintenant.
+
+= Ressources : Moyens matériels, financiers, humains et immatériels dont dispose l’organisation.
+= Compétence organisationnelle : Capacité collective à combiner des ressources, qui dure au-delà des personnes.
+= Actif immatériel : Richesse sans forme physique : marque, brevet, données, réputation.
+
+!retenir Le bilan compte les machines. Le diagnostic interne compte aussi les mains, les liens et les secrets.
+
+# Le trésor résiste-t-il au voleur ? | 2
+
+« Notre force, c’est notre site internet. » « Combien de concurrents en ont un ? » « Tous. » « Alors c’est votre égalité. » Anselme aime bien ce genre de phrase. Il en a un carnet entier.
+
+## Le test VRIO
+
+Jay **Barney** (1991, 1995) propose de faire passer un examen à chaque ressource.
+
+| Question | Si la réponse est non |
+| A-t-elle de la **valeur** ? | C’est une faiblesse, ou un souvenir |
+| Est-elle **rare** ? | C’est une simple égalité |
+| Est-elle difficile à **imiter** ? | L’avantage sera court |
+| L’**organisation** sait-elle l’exploiter ? | Le trésor dort |
+
+%flux L’escalier de l’avantage : Valeur : égalité > Rareté : avantage court > Imitation difficile : avantage possible > Organisation : avantage durable
+
+## Pourquoi certaines choses se copient mal
+
+- **L’histoire.** On ne rattrape pas quarante ans de réputation en un trimestre.
+- **Le flou.** Personne ne sait exactement pourquoi cela marche, même ceux qui le font. On parle d’**ambiguïté causale**.
+- **Les liens.** Une confiance entre équipes ne s’achète pas en pièces détachées.
+- **Le droit.** Brevet, marque, contrat.
+
+## Passer Grand Vent au crible
+
+| Ressource | V | R | I | O | Verdict |
+| Quatre boutiques | Oui | Non | Non | Oui | Égalité |
+| Brevet du pilotage | Oui | Oui | Oui | Oui | Avantage durable, jusqu’en 2041 |
+| Dix ans de données de vent | Oui | Oui | Oui | Non | Trésor endormi |
+| Culture du geste juste | Oui | Oui | Oui | Oui | Avantage durable |
+| Vieux stock de coton | Non | Oui | Oui | Non | Souvenir encombrant |
+
+Voyez la dernière ligne. Le coton de 1950 est rare et impossible à imiter. Il ne sert à rien. La rareté sans valeur s’appelle une antiquité.
+
+## Des compétences qui changent
+
+David **Teece**, Gary Pisano et Amy Shuen (1997) ajoutent une idée : quand le monde bouge vite, l’avantage vient des **capacités dynamiques**, c’est-à-dire de l’aptitude à **renouveler** ses compétences. Repérer, saisir, transformer. Ce n’est plus « que savons-nous faire ? » mais « à quelle vitesse apprenons-nous ? »
+
+? Une chaîne d’hôtels copie la décoration d’un concurrent célèbre pour son accueil. La décoration est parfaite, l’accueil toujours froid. Qu’est-ce qui protège le concurrent ?
++ Une compétence ancrée dans sa culture, difficile à imiter
+~ Un brevet sur le sourire
+~ La couleur des rideaux
+> On copie ce qui se voit. La formation, le recrutement, le droit d’offrir une chambre à un client déçu ne se voient pas.
+
+?! Appliquez le test VRIO à trois ressources d’un club de football amateur : son terrain synthétique, son éducateur vedette, sa réputation d’accueil des enfants handicapés.
+> **Le terrain.** Valeur : oui. Rareté : trois clubs voisins en ont un. Verdict : égalité.
+> **L’éducateur.** Valeur : oui. Rareté : oui. Imitation : un club plus riche peut l’embaucher demain. Verdict : avantage fragile. Il faut qu’il forme deux adjoints.
+> **La réputation d’accueil.** Valeur : familles, bénévoles, subventions. Rareté : seul club de la région. Imitation : huit ans de patience et un réseau avec les associations. Organisation : oui, une équipe dédiée. Verdict : avantage durable.
+> **Conclusion.** Le trésor du club n’est pas sur la pelouse.
+
+= Ambiguïté causale : Difficulté de comprendre d’où vient exactement une réussite, ce qui empêche de la copier.
+= Capacités dynamiques : Aptitude à renouveler ses compétences quand l’environnement change.
+= Avantage durable : Avantage que les concurrents ne peuvent pas copier rapidement.
+
+!retenir Utile, rare, difficile à copier, bien exploité. Trois « oui » et un « non » donnent un trésor endormi, pas un avantage.
+
+# Une chaîne, neuf maillons, zéro magie | 2
+
+Un rouleau de tissu entre par la porte de gauche. Il vaut 100 €. Une voile sort à droite. Elle vaut 700 €. Barnabé suit le tissu à pied, avec un chronomètre, pour attraper le moment où l’argent apparaît. Il se fait expulser deux fois de la zone de coupe.
+
+## Le découpage de Porter
+
+En 1985, **Porter** propose de regarder l’entreprise comme une suite d’activités. Certaines sont **principales** : elles fabriquent, vendent, livrent, réparent. D’autres sont de **soutien** : elles rendent les premières possibles.
+
+| Activités principales | Chez Grand Vent |
+| Logistique d’entrée | Réception et contrôle du tissu |
+| Production | Coupe, couture, montage |
+| Logistique de sortie | Emballage, envoi |
+| Commercialisation et vente | Boutiques, ports, site |
+| Services | Réparation, assistance en mer |
+
+| Activités de soutien | Chez Grand Vent |
+| Infrastructure | Direction, finances, droit |
+| Ressources humaines | Embauche, formation |
+| Développement technologique | Labo d’Ysaline |
+| Approvisionnements | Achats de tissu, de fil, de boîtiers |
+
+La **marge** est la différence entre ce que le client accepte de payer et le coût de toutes les activités.
+
+## Deux façons d’augmenter la marge
+
+%barres D’où vient le prix d’une voile de sport à 700 € : Couture 190 € > Tissu et pièces 170 € > Vente et publicité 130 € > Autres frais 90 € > Marge 80 € > Transport 40 €
+
+- **Baisser un coût** sans que le client y perde : moins de chutes, un transport regroupé.
+- **Augmenter la valeur perçue** : une réparation gratuite de deux ans coûte 12 € en moyenne et permet de vendre 40 € plus cher.
+
+Le second calcul est souvent oublié. Une activité n’est pas seulement un coût. Demandez : **le client paierait-il moins si elle disparaissait ?**
+
+## Les liaisons : là où l’on gagne sans dépenser
+
+Porter insiste sur les **liaisons** entre activités.
+
+| Liaison | Gain |
+| L’atelier de réparation raconte les casses à la conception | Les défauts disparaissent à la source |
+| Les ventes partagent leurs prévisions avec les achats | Moins de tissu en stock |
+| La formation prévient les ressources humaines des gestes dangereux | Moins d’arrêts |
+
+!scene [Le mur de verre] Le laboratoire et la réparation étaient séparés par un mur. Ysaline l’a fait remplacer par une vitre avec une porte. Coût : 6 000 €. Deux mois plus tard, une couturière montre une couture qui casse toujours au même endroit. Le dessin est corrigé en une journée. « Nous avons acheté une vitre, dit Ysaline, et gagné un ingénieur. »
+
+? Une entreprise externalise son service après-vente pour économiser. Ses nouveaux produits répètent les défauts des anciens. Qu’a-t-elle perdu ?
++ Une liaison entre le service et la conception
+~ Une activité de soutien
+~ De la marge sur le transport
+> Le coût a baissé d’un côté. L’information, elle, ne circule plus.
+
+?! Construisez la chaîne de valeur simplifiée d’un cabinet d’expertise comptable. Où naît la valeur ? Proposez une liaison à renforcer.
+> **Activités principales.** Collecte des pièces ; saisie et révision ; production des comptes et déclarations ; conseil et présentation au client ; suivi en cours d’année.
+> **Activités de soutien.** Direction, formation des collaborateurs, logiciels, achats.
+> **Où naît la valeur ?** La saisie coûte du temps mais le client la voit à peine, et les outils l’automatisent. Le conseil est ce qu’il paie volontiers et ce dont il se souvient.
+> **Liaison à renforcer.** Entre la révision et le conseil : quand un collaborateur remarque une trésorerie qui baisse, il prévient le conseiller tout de suite, pas en juin de l’année suivante.
+> **Conséquence.** Le temps gagné sur la saisie doit être réinvesti dans l’échange avec le client, sinon la marge n’augmente que sur le papier.
+
+= Chaîne de valeur : Représentation des activités qui créent la valeur payée par le client.
+= Activité principale : Activité qui fabrique, vend, livre ou entretient le produit ou le service.
+= Activité de soutien : Activité qui rend possibles les activités principales.
+= Liaison : Relation entre deux activités qui améliore le résultat de l’ensemble.
+
+!retenir La valeur naît dans les maillons, et souvent dans les joints. Avant de couper un maillon, regardez ce qui passe par lui.
+# Le tour du monde d’une voile | 2
+
+Barnabé colle des punaises sur une carte. Le pétrole vient du Golfe. Le fil est filé en Corée. Le tissu est teint au Portugal. Le boîtier arrive de Bavière avec une puce de Taïwan. La couture se fait ici. « Elle a plus voyagé que moi », dit Philibert.
+
+## La chaîne de valeur globale
+
+Quand les étapes d’un produit se répartissent entre plusieurs entreprises et plusieurs pays, on parle de **chaîne de valeur globale**. Porter parlait déjà de **système de valeur** : la chaîne de l’entreprise n’est qu’un maillon entre celles des fournisseurs, des distributeurs et des clients.
+
+%flux La chaîne d’une voile de bateau : Fil, Corée > Teinture, Portugal > Boîtier, Allemagne > Couture, Port-l’Estran > Ports d’Europe
+
+| Pourquoi disperser ? | Ce que l’on risque |
+| Des coûts plus bas | Des délais longs |
+| Des savoir-faire rares | Une dépendance |
+| La proximité des marchés | Des règles différentes |
+| Des volumes importants | Une image abîmée par un partenaire |
+
+## La courbe du sourire
+
+Stan **Shih**, fondateur d’Acer, a remarqué que la valeur se loge surtout aux **deux bouts** : la conception au début, la marque et les services à la fin. L’assemblage, au milieu, rapporte peu. Dessinée, la courbe sourit. L’atelier du milieu, moins.
+
+%courbes La courbe du sourire :: valeur ajoutée, indice
+| Étape | Valeur |
+| 1 | 90 |
+| 2 | 70 |
+| 3 | 38 |
+| 4 | 30 |
+| 5 | 40 |
+| 6 | 72 |
+| 7 | 92 |
+! 4 :: assemblage
+
+Grand Vent a donc une décision à prendre : rester bon dans la couture ne suffit pas. Il faut tenir la conception d’un côté, le service de l’autre.
+
+## Raccourcir, doubler, stocker
+
+Après des années de crises et de ports bloqués, beaucoup d’entreprises revoient leur carte.
+
+| Réponse | Principe |
+| Doubler | Deux fournisseurs dans deux régions |
+| Rapprocher | Un fournisseur plus cher, mais voisin |
+| Stocker | Quelques semaines de plus pour les pièces critiques |
+| Simplifier | Moins de pièces spéciales dans le produit |
+
+Et la responsabilité suit la chaîne. Le public, et parfois la loi, demandent à l’entreprise visible de répondre des conditions de travail chez l’invisible.
+
+? Selon la courbe du sourire, où une marque de téléphones garde-t-elle en général l’essentiel de la valeur ?
++ Dans la conception, la marque et les services
+~ Dans l’assemblage
+~ Dans le transport
+> L’assemblage peut occuper beaucoup de monde et capter une petite part du prix.
+
+?! Le fournisseur portugais de teinture annonce qu’il fermera dans six mois. Il réalise 80 % des couleurs de Grand Vent. Proposez un plan en trois temps.
+> **Tout de suite, sécuriser.** Commander les couleurs principales pour quatre mois. Demander les recettes de teinture. Proposer au fournisseur un départ ordonné et payé.
+> **Dans les trois mois, remplacer.** Tester deux teinturiers, un en Europe du Sud et un dans la région. Comparer qualité, délai, prix, eau utilisée.
+> **Ensuite, réduire la dépendance.** Passer de 34 couleurs à 14. Fixer une règle : aucun fournisseur au-dessus de 50 % d’un besoin vital.
+> **Leçon.** La dépendance était visible depuis longtemps. Elle manquait à la cartographie des risques.
+
+= Chaîne de valeur globale : Répartition des étapes d’un produit entre des entreprises de plusieurs pays.
+= Système de valeur : Ensemble des chaînes de valeur reliées, du fournisseur au client.
+= Courbe du sourire : Idée que la valeur se concentre dans la conception et dans la marque, moins dans l’assemblage.
+
+!retenir Suivez le produit à la trace. La carte montre qui gagne, qui dépend et qui répond.
+
+# Quatre cases, et le stylo rouge | 2
+
+Barnabé a rempli son SWOT. Forces : « équipe motivée, bonne ambiance, dynamisme ». Faiblesses : « manque de temps ». Opportunités : « internet ». Menaces : « la concurrence ». Anselme pose le stylo rouge. « Tu viens de décrire toutes les entreprises du monde, et aussi une chorale. »
+
+## La synthèse, pas le début
+
+| Case | Origine | On y met… |
+| Forces | Interne | Ce que l’on fait mieux que les autres, avec une preuve |
+| Faiblesses | Interne | Ce qui manque face aux exigences du marché |
+| Opportunités | Externe | Un fait extérieur que l’on pourrait saisir |
+| Menaces | Externe | Un fait extérieur qui peut nuire |
+
+%flux D’où viennent les cases : PESTEL et cinq forces > Opportunités et menaces > Ressources et chaîne de valeur > Forces et faiblesses
+
+## Quatre défauts à corriger
+
+1. **Le vague.** « Bonne image » devient « 4,7 sur 5 sur 2 300 avis ».
+2. **La confusion dedans et dehors.** « Le marché grandit » n’est pas une force.
+3. **La solution déguisée.** « Ouvrir un site en Allemagne » est une décision, pas une opportunité. L’opportunité est : « les ventes en ligne de sport progressent en Allemagne ».
+4. **La liste sans fin.** Trois ou quatre lignes par case. Le reste est du bruit.
+
+## Le SWOT de Grand Vent, corrigé
+
+%matrice Grand Vent, fin 2026 : Forces = brevet du pilotage, culture du geste juste, assistance en mer > Faiblesses = machines de quinze ans, deux clients pour 40 % des ventes Bateaux > Opportunités = carburant cher, aides à la pêche propre > Menaces = importations à 9 €, tempêtes sur l’atelier
+
+## Croiser
+
+| Croisement | Question | Décision possible |
+| Force et opportunité | Où foncer ? | 200 voiles pour bateaux par an |
+| Force et menace | Comment résister ? | Réparation garantie dix ans face au jetable |
+| Faiblesse et opportunité | Qu’apprendre, avec qui ? | Accord avec trois ports pour élargir la clientèle |
+| Faiblesse et menace | Que protéger ou quitter ? | Arrêter l’entrée de gamme, surélever les machines |
+
+Heinz Weihrich a formalisé ce croisement en 1982. C’est lui qui transforme un tableau en décision.
+
+? Laquelle de ces phrases est une vraie force, bien écrite ?
++ « Taux de panne en mer de 0,8 %, contre 3 % en moyenne chez nos concurrents »
+~ « Nous sommes passionnés »
+~ « Le marché de la voile progresse de 12 % »
+> Un chiffre et une comparaison. La deuxième est un sentiment, la troisième une opportunité.
+
+?! Corrigez ce SWOT d’une librairie : Forces : « les gens aiment lire ». Faiblesses : « Amazon ». Opportunités : « faire un café littéraire ». Menaces : « notre loyer est trop élevé pour nos ventes ». Puis proposez un croisement.
+> **« Les gens aiment lire »** est externe : c’est une opportunité, à préciser, par exemple la hausse des ventes de livres jeunesse dans la région.
+> **« Amazon »** est externe : c’est une menace, la vente en ligne avec livraison rapide.
+> **« Faire un café littéraire »** est une décision. L’opportunité derrière : le centre-ville manque de lieux où s’asseoir.
+> **« Notre loyer »** concerne ses propres coûts : c’est une faiblesse.
+> **Force à ajouter.** Deux libraires connus pour leurs conseils, 900 clients dans le fichier.
+> **Croisement.** Force et opportunité : des rendez-vous lecture pour enfants le mercredi, animés par les deux libraires, avec un coin café. Il attire des familles et répond au loyer en utilisant mieux la surface.
+
+= SWOT : Tableau de synthèse des forces, faiblesses, opportunités et menaces.
+= Diagnostic stratégique : Analyse de l’environnement et des capacités de l’organisation avant un choix.
+
+!retenir Une preuve par ligne, quatre lignes par case, un croisement, une décision.
+
+# Couper le gâteau dans le bon sens | 2
+
+« Nous avons 214 produits », dit Sidonie. « Et combien de métiers ? » demande la représentante du fonds. On coupe d’abord par couleur : sept métiers. Puis par taille : quatre. Puis par client : trois. Soudain, tout le monde comprend. Le couteau comptait plus que le gâteau.
+
+## Le domaine d’activité stratégique
+
+Un **domaine d’activité stratégique**, DAS, est une partie de l’organisation que l’on peut gérer avec **sa propre stratégie**. On le reconnaît à trois critères.
+
+| Critère | Question |
+| Clients | Est-ce le même public, le même besoin ? |
+| Concurrents | A-t-on les mêmes rivaux ? |
+| Compétences et technologies | Faut-il les mêmes savoir-faire ? |
+
+Trois fois oui : c’est le même DAS. Un non franc suffit à poser la question. Deux : il faut couper.
+
+| | Loisir | Sport | Bateaux |
+| Clients | Familles | Sportifs, clubs | Pêcheurs, armateurs |
+| Concurrents | Importateurs | Marques mondiales | Un laboratoire, un fabricant norvégien |
+| Compétences | Prix, solidité | Vitesse, légèreté | Sécurité, électronique, service |
+| Ventes 2026 | 8,6 M€ | 9,1 M€ | 3,9 M€ |
+
+L’opération s’appelle la **segmentation stratégique**. À ne pas confondre avec la segmentation **marketing**, qui découpe des **clients** à l’intérieur d’un domaine : les familles avec jeunes enfants, les adolescents, les collectionneurs.
+
+| Segmentation stratégique | Segmentation marketing |
+| Découpe les activités | Découpe les acheteurs |
+| Pour répartir les ressources | Pour adapter l’offre |
+| Horizon long | Horizon court et moyen |
+
+## Le domaine vit
+
+Une activité naît dans un DAS et s’en échappe. En 2023, les voiles pour bateaux étaient « un petit truc du sport ». En 2024, elles ont eu leur budget, leur équipe, leur stratégie. Le découpage suit la vie, pas l’inverse.
+
+!exemple [Un groupe postal] À l’épreuve de 2026, il fallait repérer les domaines d’un grand groupe de services postaux. La lettre, le colis, la banque, les services de proximité : quatre publics, quatre rivaux, quatre métiers. Celui qui répondait « La Poste a un domaine : La Poste » perdait ses points à la première ligne.
+
+? Une clinique vétérinaire ouvre une pension pour chats. Mêmes clients, mais autres concurrents et autres compétences. Que conclure ?
++ C’est probablement un second domaine d’activité stratégique
+~ C’est le même domaine, puisque ce sont des chats
+~ C’est un segment marketing
+> Deux critères sur trois changent. Les chats, eux, ne se sentent pas concernés.
+
+?! Un club de tennis loue ses courts, donne des cours, tient un restaurant et organise des séminaires d’entreprise. Proposez une segmentation stratégique et justifiez.
+> **Domaine 1 : le sport.** Location et cours. Mêmes membres, mêmes rivaux (autres clubs), mêmes compétences (terrains, moniteurs).
+> **Domaine 2 : les séminaires.** Des entreprises comme clients, des hôtels comme rivaux, des compétences d’accueil et d’organisation.
+> **Et le restaurant ?** S’il sert surtout les membres après leur match, c’est un service du domaine 1. S’il attire la ville entière, il devient un domaine 3, avec ses rivaux et ses règles.
+> **Point de méthode.** La réponse dépend des chiffres : on demande la part des clients du restaurant qui ne jouent pas au tennis.
+
+= Domaine d’activité stratégique : Ensemble d’activités qui partagent clients, concurrents et compétences, et peuvent avoir leur propre stratégie.
+= Segmentation stratégique : Découpage des activités d’une organisation en domaines.
+= Segmentation marketing : Découpage des clients d’un marché en groupes semblables.
+
+!retenir Clients, concurrents, compétences. Trois critères pour couper juste, et une stratégie par morceau.
+
+# Une vache, une étoile et un point d’interrogation | 2
+
+Réunion budget. Le loisir rapporte de l’argent et n’en demande presque pas. Les bateaux grandissent et dévorent la caisse. Quelqu’un dit : « Il faut traiter tout le monde pareil. » Rosalie répond : « Tu donnes la même chose à manger à une vache et à un nouveau-né ? »
+
+## Le portefeuille d’activités
+
+Une organisation à plusieurs domaines ressemble à un portefeuille. Chaque domaine a un âge, un besoin d’argent, une promesse. Le cabinet **Boston Consulting Group** a dessiné vers 1970 la grille la plus connue. Elle croise la **croissance** du marché et la **part de marché relative**, c’est-à-dire notre part divisée par celle du premier rival.
+
+%matrice La grille du BCG : Vedette = croissance forte, part forte, investir > Dilemme = croissance forte, part faible, choisir > Vache à lait = croissance faible, part forte, récolter > Poids mort = croissance faible, part faible, réduire ou sortir
+
+| Domaine | Croissance du marché | Notre position | Lecture |
+| Loisir | Faible | Moyenne | Entre vache et poids mort |
+| Sport | Moyenne | Forte | Vache solide |
+| Bateaux | Très forte | Forte sur une niche | Vedette naissante |
+
+L’argent des vaches nourrit les dilemmes et les vedettes. Une entreprise sans vache n’a pas les moyens de ses rêves. Une entreprise sans dilemme n’a pas d’avenir.
+
+## McKinsey : une grille plus riche
+
+La grille de McKinsey croise l’**attractivité** du secteur et la **force** de l’entreprise. Chaque axe combine plusieurs critères notés. Elle est plus fine, et plus discutable : tout dépend des notes.
+
+## Critiques
+
+- **Une étiquette peut tuer.** Appelez une équipe « poids mort » et regardez-la partir.
+- **Les liens disparaissent.** Le loisir perd peut-être de l’argent, mais c’est lui qui apprend la couture aux apprentis et fait connaître la marque.
+- **La part de marché n’explique pas tout.** De petites niches sont très rentables.
+
+!attention Ces grilles ne sont pas citées dans le programme officiel de l’UE 7. Elles peuvent aider à raisonner, mais préférez toujours les outils du programme si une question les demande.
+
+? Un domaine grandit vite, mais l’entreprise y est minuscule face au leader. Comment la grille du BCG le nomme-t-elle ?
++ Un dilemme
+~ Une vache à lait
+~ Une vedette
+> Il faut choisir : investir fort pour rattraper, viser une niche, ou se retirer. Rester entre les deux coûte cher.
+
+?! Le conseil propose d’arrêter le loisir, « domaine sans croissance ». Donnez deux raisons de le garder, une raison de l’arrêter, et une solution intermédiaire.
+> **Le garder.** Il finance une partie de la recherche et fait vivre les quatre boutiques. Il forme les couturières et installe la marque auprès des familles.
+> **L’arrêter.** Il occupe l’atelier au printemps, au moment où les commandes de bateaux arrivent, pour une marge plus faible.
+> **Solution intermédiaire.** Abandonner l’entrée de gamme, garder dix modèles réparables au lieu de 140, et confier une partie de la production simple à un partenaire voisin. On libère du temps sans couper la racine.
+
+= Portefeuille d’activités : Ensemble des domaines d’une organisation, gérés de façon équilibrée.
+= Part de marché relative : Part de marché divisée par celle du principal concurrent.
+
+!retenir Un portefeuille équilibré a de quoi manger aujourd’hui et de quoi grandir demain. La grille aide à parler, pas à décider seule.
+
+# La crêperie du cousin | 2
+
+« J’ai une idée », dit le cousin. Tout le conseil se crispe. « On a du vent, on a des touristes. Il manque les crêpes. Achetons la crêperie du port ! » Un silence. On entend Colbert avaler sa salive. Elle, elle est pour.
+
+## Dans quelles activités voulons-nous être ?
+
+La **stratégie d’ensemble**, dite corporate, répond à cette question. Igor **Ansoff** (1957) propose une grille simple.
+
+%matrice Les quatre routes d’Ansoff : Pénétration = mêmes produits, mêmes marchés, vendre plus > Développement de marchés = mêmes produits, nouveaux marchés > Développement de produits = nouveaux produits, mêmes marchés > Diversification = nouveaux produits, nouveaux marchés
+
+Plus on descend vers la diversification, plus on s’éloigne de ce que l’on connaît.
+
+## Se spécialiser
+
+| Pour | Contre |
+| Expérience, coûts en baisse | Un seul marché, un seul destin |
+| Image claire | Risque de routine |
+| Tout l’argent au même endroit | Moins d’occasions |
+
+## Se diversifier
+
+| Type | Lien avec l’existant | Exemple |
+| Horizontale | Proche : mêmes clients ou mêmes techniques | Des voiles de char à voile |
+| Verticale | Amont ou aval de la filière | Une teinturerie, une boutique |
+| Conglomérale | Aucun | Une crêperie |
+
+La diversification **liée** cherche des **synergies** : 1 + 1 = 3. Elles viennent de ressources partagées, d’un savoir transféré, d’une marque commune. Mais elles se promettent plus facilement qu’elles ne s’obtiennent. Réunir deux équipes coûte aussi : c’est parfois 1 + 1 = 1,5.
+
+Richard Rumelt (1974) a observé de grandes entreprises américaines : celles qui se diversifiaient autour d’un cœur commun réussissaient mieux, en moyenne, que celles qui partaient dans tous les sens.
+
+## Pourquoi se diversifie-t-on vraiment ?
+
+- Pour **répartir** les risques.
+- Pour utiliser une ressource **qui dort** (Penrose).
+- Parce que le marché actuel **s’essouffle**.
+- Et parfois parce que le dirigeant **s’ennuie**, ou veut un empire. La théorie de l’agence vous a prévenus.
+
+!attention Un actionnaire peut répartir ses risques tout seul : il achète des actions de plusieurs sociétés. « Diversifier pour diversifier » ne suffit donc pas à justifier un rachat.
+
+## Recentrage
+
+Le mouvement inverse s’appelle le **recentrage** : vendre des activités pour se concentrer sur ce que l’on fait le mieux. Il libère de l’argent et de l’attention. Attention, on peut aussi vendre par mégarde ce qui nourrissait l’avenir.
+
+? Une marque de vélos lance une assurance vol, vendue à ses acheteurs. Quel type de développement ?
++ Un développement de produits pour ses clients actuels
+~ Une diversification conglomérale
+~ Une pénétration de marché
+> Même client, nouveau service. Il lui faudra un partenaire : l’assurance est un métier réglementé.
+
+?! Évaluez la proposition de la crêperie : lien avec le métier, partage du risque, ressources. Rédigez la réponse polie d’Azélie en cinq lignes.
+> **Lien.** Ni les clients professionnels, ni les compétences, ni les fournisseurs ne sont partagés. Aucune synergie sérieuse.
+> **Risque.** Les deux activités dépendent des mêmes touristes et du même soleil : les mauvais étés s’additionnent.
+> **Ressources.** L’argent manquerait aux voiles pour bateaux, qui grandissent de 60 %.
+> **Réponse.** « Merci pour cette idée gourmande. Notre savoir-faire est de travailler avec le vent, pas avec la pâte. Les deux activités souffriraient ensemble d’un été gris, et chaque euro dépensé ici manquerait à nos pêcheurs. Je propose autre chose : un partenariat pour offrir une crêpe à la fin de nos stages. Tu goûteras le premier. »
+
+= Stratégie d’ensemble : Choix des activités dans lesquelles l’organisation veut être présente.
+= Diversification liée : Diversification qui s’appuie sur des ressources ou des compétences existantes.
+= Diversification conglomérale : Ajout d’activités sans lien entre elles.
+= Synergie : Gain né de la réunion de deux activités.
+= Recentrage : Abandon d’activités pour se concentrer sur les plus fortes.
+
+!retenir Trois questions avant de s’éloigner : quel lien, quel risque, quel argent ?
+
+# Neuf euros ou quarante-neuf | 2
+
+Sur la table, deux cerfs-volants. L’un vaut 9 €, l’autre 49 €. Barnabé les fait voler sur la plage. Le premier décolle bien, puis perd une aile. Le second décolle après trois essais, puis refuse de redescendre. « Alors, lequel est le meilleur ? » « Pour qui ? » répond Sidonie, avant même qu’Anselme ouvre la bouche.
+
+## Les stratégies de domaine
+
+La **stratégie de domaine**, dite business, répond à une question : comment gagner **ici** ? Porter (1980) distingue trois stratégies **génériques**.
+
+| Stratégie | Le client choisit parce que… | L’entreprise doit… |
+| Domination par les coûts | C’est moins cher, et suffisant | Produire au coût le plus bas du secteur |
+| Différenciation | C’est unique et cela compte pour lui | Créer une différence visible, rare, durable |
+| Concentration, ou focalisation | C’est fait pour des gens comme lui | Connaître une niche mieux que personne |
+
+La troisième peut se combiner : une niche servie à bas coût, ou une niche servie de façon unique.
+
+## Dominer par les coûts
+
+Ce n’est pas « vendre au plus bas ». C’est **produire** au plus bas. On peut ensuite vendre au prix du marché et garder la marge.
+
+| Source d’avantage de coût | Mécanisme |
+| Économies d’échelle | Les frais fixes se partagent sur plus d’unités |
+| Effet d’expérience | On va plus vite la millième fois |
+| Conception simple | Moins de pièces, moins d’erreurs |
+| Achats groupés | Le volume donne du pouvoir |
+
+!exemple [L’effet d’expérience en chiffres] Coudre la première voile pour bateau a pris 60 heures. À chaque doublement de la production totale, le temps baisse de 20 %. La deuxième prend 48 heures, la quatrième 38,4 heures, la huitième 30,7 heures. Attention : on n’apprend pas en répétant. On apprend en **corrigeant**.
+
+## Se différencier
+
+Une différence utile remplit trois conditions : le client la **voit**, il l’**apprécie** assez pour payer, le rival ne la **copie** pas vite. Une boîte plus jolie remplit la première. La réparation garantie dix ans remplit les trois.
+
+La différenciation peut aller vers le **haut**, la sophistication, ou vers le **bas**, l’épuration : moins d’options, moins cher, mais mieux pensé pour un public précis.
+
+## Le ventre mou
+
+Porter prévient : qui ne choisit pas s’**enlise dans la voie moyenne**. Trop cher pour les uns, trop banal pour les autres. Son coût n’est pas le plus bas, sa différence n’est pas visible.
+
+? Une chaîne hôtelière supprime la réception, les tapis et le restaurant, garde un très bon lit et une très bonne douche, et vend 25 % moins cher que ses voisins. Quelle stratégie ?
++ Une différenciation vers le bas, proche d’une épuration
+~ L’enlisement
+~ Une diversification
+> Elle choisit ce qui compte pour son client et retire le reste. Ce n’est pas une version pauvre : c’est une version claire.
+
+?! Analysez la stratégie de Zéphyrine, qui importe à 9 €, et celle de Grand Vent dans le loisir. Où est la faiblesse de chacune ? Que doit faire Grand Vent ?
+> **Zéphyrine.** Domination par les coûts : volume, dessin simple, vente en supermarché. Faiblesse : aucune fidélité. Le jour où un autre importe à 8 €, elle perd tout.
+> **Grand Vent.** Différenciation : premier vol réussi, réparation, conseil. Faiblesse : la différence ne se voit pas dans un rayon. À côté d’une boîte à 9 €, la sienne paraît seulement chère.
+> **Que faire ?** Rendre la différence visible là où elle se vend : démonstration sur la plage, étiquette « réparé pendant dix ans », vente en boutique et en ligne plutôt qu’en grande surface.
+> **À ne pas faire.** Baisser à 29 € pour « faire un effort » : trop cher pour les uns, moins crédible pour les autres. C’est le chemin de la voie moyenne.
+
+= Stratégie de domaine : Choix de la façon de gagner face aux concurrents dans une activité.
+= Domination par les coûts : Stratégie fondée sur le coût de production le plus bas du secteur.
+= Différenciation : Stratégie fondée sur une offre unique, reconnue et payée par les clients.
+= Focalisation : Stratégie qui sert un segment étroit mieux que les généralistes.
+= Effet d’expérience : Baisse du coût unitaire quand la production totale augmente et que l’on apprend.
+
+!retenir Le client doit pouvoir finir cette phrase en cinq secondes : « Je le choisis parce que… »
+
+# Peut-on gagner sur les deux tableaux ? | 2
+
+Le cousin a lu un résumé : « Donc, il faut choisir entre moins cher et mieux. » « En principe », dit Azélie. Au même moment, passe dans la rue une camionnette d’une célèbre marque de meubles suédois. Pas chère. Et plutôt jolie. Le cousin sourit. Pour une fois, il a une bonne question.
+
+## Les stratégies hybrides
+
+Certaines entreprises offrent une valeur élevée à un prix bas. Elles n’ont pas supprimé la règle de Porter. Elles ont bâti un **système** où le client fait une partie du travail : il choisit seul, transporte, monte son étagère, et se dispute avec une vis. Copier un élément ne sert à rien. Il faudrait copier l’ensemble.
+
+Cliff **Bowman** propose l’**horloge stratégique** : elle croise le prix et la valeur perçue par le client.
+
+| Zone de l’horloge | Prix | Valeur perçue |
+| Prix bas, valeur basse | Bas | Basse |
+| Prix bas | Bas | Correcte |
+| Hybride | Bas à moyen | Élevée |
+| Sophistication | Moyen à élevé | Élevée |
+| Sophistication ciblée | Très élevé | Très élevée, pour quelques-uns |
+| Zones d’échec | Élevé | Moyenne ou basse |
+
+La dernière ligne devrait être affichée dans tous les bureaux. Vendre plus cher pour une valeur ordinaire ne marche que dans une gare, à minuit.
+
+## Sortir de la mêlée : l’océan bleu
+
+W. Chan **Kim** et Renée **Mauborgne** (2005) comparent les marchés encombrés à un **océan rouge** et les espaces neufs à un **océan bleu**. Pour y aller, quatre questions.
+
+| Question | Chez Grand Vent, pour les bateaux |
+| Que supprimer ? | L’achat : on loue |
+| Que réduire ? | Le nombre de réglages : trois boutons |
+| Qu’augmenter ? | L’assistance, sept jours sur sept |
+| Que créer ? | Un tableau qui montre le carburant économisé |
+
+!attention Un océan bleu attire les poissons. S’il est rentable, il devient rouge. Il faut donc toujours revenir aux questions du chapitre VRIO : qu’est-ce qui nous protégera ?
+
+## Le numérique et les plateformes
+
+Des entreprises ne fabriquent plus : elles **relient**. Une place de marché met en contact vendeurs et acheteurs. Sa stratégie tient à l’effet de réseau, à la confiance, aux données. Sa fragilité aussi : si la confiance casse, tout le monde part en même temps.
+
+? Une salle de cinéma remplace la publicité avant le film par un court débat, installe des fauteuils de salon et vend l’entrée 40 % plus cher. Elle est pleine de retraités ravis. Où la placer sur l’horloge ?
++ Dans la sophistication, avec une valeur perçue élevée
+~ Dans une zone d’échec
+~ Dans le prix bas
+> Le prix monte, mais la valeur monte aussi pour ce public. Le même prix sans rien changer serait une zone d’échec.
+
+?! Utilisez les quatre questions de Kim et Mauborgne pour réinventer une auto-école de village.
+> **Supprimer.** Les heures de code en salle devant un écran : remplacées par une application.
+> **Réduire.** Le délai entre deux leçons de conduite : des semaines intensives.
+> **Augmenter.** La patience et le suivi : un carnet partagé avec l’élève et sa famille.
+> **Créer.** Des trajets utiles : la leçon se fait sur le trajet du travail ou du lycée, et l’élève est déposé. Des stages de remise en confiance pour les plus de 70 ans.
+> **Vérifier la protection.** L’application se copie. Le lien avec le village, les horaires liés au lycée et la réputation de patience, beaucoup moins.
+
+= Stratégie hybride : Stratégie qui offre une valeur élevée à un prix modéré, grâce à un système original.
+= Horloge stratégique : Schéma de Bowman qui croise le prix et la valeur perçue par le client.
+= Océan bleu : Espace de marché nouveau où la concurrence est encore faible.
+
+!retenir Moins cher et mieux, c’est possible, à condition de changer tout le système et d’accepter d’enlever quelque chose.
+
+# Partir de dedans | 2
+
+Deux boulangers reçoivent le même four, la même farine, la même rue. Un an après, l’un a une file d’attente, l’autre a un four à vendre. Porter regarderait la rue. Une autre famille d’auteurs regarderait les mains.
+
+## La RBV, une famille recomposée
+
+L’**approche fondée sur les ressources**, en anglais resource-based view, ou RBV, explique l’avantage par ce que l’entreprise **possède et sait faire**.
+
+| Auteur | Date | Apport |
+| Edith **Penrose** | 1959 | L’entreprise est un ensemble de ressources ; les ressources inutilisées poussent à grandir |
+| Birger **Wernerfelt** | 1984 | Il donne son nom à l’approche et regarde l’entreprise du côté des ressources plutôt que des produits |
+| C. K. **Prahalad** et Gary **Hamel** | 1990 | Le cœur de compétences nourrit des produits variés |
+| Jay **Barney** | 1991 | Quatre conditions pour un avantage durable |
+| Robert **Grant** | 1991 | Une démarche : ressources, capacités, avantage, stratégie |
+
+## L’arbre de Prahalad et Hamel
+
+Les deux auteurs dessinent un arbre. Les fruits sont les produits. Les branches sont les domaines. Le tronc, ce sont les produits clés. Et les racines, invisibles, sont les **compétences centrales**.
+
+%pyramide L’arbre de Grand Vent : Produits : cerfs-volants, ailes, voiles > Domaines : loisir, sport, bateaux > Produit clé : le panneau cousu léger > Racine : faire travailler une surface souple avec le vent
+
+Une compétence centrale remplit trois conditions : elle ouvre l’accès à **plusieurs marchés**, elle compte dans la **valeur** pour le client, elle est **difficile à imiter**.
+
+## La démarche de Grant
+
+%flux De la ressource à la stratégie : Repérer les ressources > Trouver les capacités > Juger l’avantage possible > Choisir la stratégie > Combler les manques
+
+La dernière étape est souvent oubliée. Une stratégie **utilise** des ressources, mais elle doit aussi en **construire**.
+
+## Porter ou la RBV ? Les deux, dans l’ordre que vous voulez
+
+| Porter | RBV |
+| Le secteur explique le profit | L’entreprise explique le profit |
+| S’adapter au marché | S’appuyer sur ses forces, parfois changer le marché |
+| Danger : tout le monde vise la même place | Danger : aimer ses trésors plus que ses clients |
+
+%flux La réconciliation : Ce que le marché demande > Ce que nous savons faire mieux > La zone où les deux se rencontrent
+
+!scene [Deux chemins vers les pêcheurs] « C’est le marché qui nous a appelés, dit Sidonie, le carburant était cher. » « C’est notre savoir-faire qui a répondu, dit Ysaline, personne d’autre ne savait coudre une aile qui se pilote. » Anselme verse le café. « Écrivez les deux phrases dans votre copie, et vous aurez cinq points. »
+
+? Un fabricant de moteurs de tondeuses se met à produire des groupes électrogènes, puis des moteurs de bateaux. Quelle notion éclaire le mieux ce parcours ?
++ Le cœur de compétences
+~ La domination par les coûts
+~ La coopétition
+> Une racine, plusieurs fruits. C’est la même logique que chez Honda, exemple favori de Prahalad et Hamel.
+
+?! Trouvez la compétence centrale d’une école de cirque, vérifiez-la avec les trois conditions, puis imaginez un domaine nouveau.
+> **Compétence centrale.** Apprendre à des débutants à faire en sécurité des gestes qui leur paraissent impossibles.
+> **Plusieurs marchés ?** Oui : enfants, adultes, entreprises, soins.
+> **Valeur pour le client ?** Oui : on repart transformé, et entier.
+> **Difficile à imiter ?** Oui : formateurs rares, méthode construite en vingt ans, réputation de sécurité.
+> **Domaine nouveau.** Des ateliers d’équilibre pour personnes âgées, avec des kinésithérapeutes. Le savoir est le même. Le public, le partenaire et le vocabulaire changent. On évitera le mot « trapèze » dans la brochure.
+
+= Approche fondée sur les ressources : Théorie qui explique l’avantage par des ressources et des compétences internes.
+= Compétence centrale : Savoir-faire racine, utile aux clients, difficile à imiter, qui ouvre plusieurs marchés.
+
+!retenir Porter regarde la place à prendre, la RBV regarde ce que l’on porte en soi. L’avantage se trouve à leur rencontre.
+
+# Pourquoi ne pas tout acheter ? | 2
+
+« Pourquoi avons-nous des salariés ? » demande Barnabé, un soir de fatigue. Rosalie croit à une provocation. C’est en réalité la question qui a valu à Ronald Coase le prix d’économie de la Banque de Suède en 1991. On pourrait tout acheter dehors, chaque matin : une heure de couture, une minute de comptabilité, un sourire. Pourquoi ne le fait-on pas ?
+
+## Coase : le marché n’est pas gratuit
+
+En 1937, **Coase** répond : utiliser le marché **coûte**. Il faut chercher le bon vendeur, négocier, écrire le contrat, vérifier. Ce sont les **coûts de transaction**. L’entreprise existe quand il est moins cher d’organiser en interne que de recommencer chaque matin au marché. Mais diriger coûte aussi. L’entreprise s’arrête donc de grandir quand une tâche de plus coûterait davantage dedans que dehors.
+
+## Williamson : quand le marché devient dangereux
+
+Oliver **Williamson**, prix de la Banque de Suède en 2009, part de deux traits humains.
+
+- La **rationalité limitée** : aucun contrat ne prévoit tout.
+- L’**opportunisme** : certains profiteront de ce trou.
+
+Puis il regarde trois caractères de l’échange.
+
+| Caractère | Faible | Fort |
+| Spécificité des actifs | Des trombones | Un moule qui ne sert qu’à nous |
+| Incertitude | Un prix affiché | Une technologie qui change |
+| Fréquence | Une fois par an | Chaque jour |
+
+| Situation | Forme conseillée |
+| Tout est faible | Le **marché** : on achète |
+| Intermédiaire | Une forme **hybride** : contrat long, alliance, franchise |
+| Tout est fort | La **hiérarchie** : on fait soi-même |
+
+!exemple [Pris en otage] Un petit atelier achète une machine pour fabriquer une pièce qui ne sert qu’à un seul client. Une fois la machine payée, le client demande 15 % de remise. L’atelier accepte : sans ce client, sa machine vaut son poids en ferraille. C’est le **risque de hold-up**. Le même piège existe dans l’autre sens, quand un fournisseur unique tient son client.
+
+## Externaliser : un choix, pas une mode
+
+| Bonnes raisons | Mauvaises raisons |
+| L’activité est banale et d’autres la font mieux | « Tout le monde le fait » |
+| Elle demande des volumes que l’on n’a pas | Se débarrasser d’un problème que l’on ne comprend pas |
+| On garde la compétence pour contrôler | Réduire un effectif sur le papier |
+
+**Externaliser** ne veut pas dire délocaliser. On peut confier son ménage à une entreprise de la même rue. On peut délocaliser une usine qui reste à soi.
+
+? Une chaîne de restaurants confie son nettoyage à une entreprise locale. Elle garde en interne la création des recettes. Est-ce cohérent avec Williamson ?
++ Oui : le nettoyage est peu spécifique, la recette l’est beaucoup
+~ Non : il faut tout garder
+~ Non : la recette change souvent, donc on l’achète
+> L’incertitude élevée et la spécificité de la recette poussent justement à la garder.
+
+?! Grand Vent hésite : fabriquer le boîtier électronique, l’acheter à Nautec, ou créer une filiale commune. Raisonnez avec les trois caractères de Williamson et concluez.
+> **Spécificité : forte.** Le boîtier ne sert qu’aux voiles de Grand Vent, et son logiciel contient une partie du secret.
+> **Incertitude : forte.** Capteurs, normes et batteries changent chaque année.
+> **Fréquence : croissante.** 60 voiles cette année, 200 demain.
+> **Lecture de Williamson.** Tout pousse vers l’interne. Un simple achat exposerait à une hausse de prix ou à une rupture.
+> **Mais** Grand Vent n’a aucune compétence en électronique, et le temps presse. La théorie dit ce qui est risqué, la RBV rappelle ce que l’on ne sait pas faire.
+> **Conclusion.** Une forme hybride : filiale commune ou contrat de cinq ans, avec propriété partagée du logiciel, accès aux plans en cas de défaillance, et deux ingénieurs de Grand Vent dans l’équipe pour apprendre.
+
+= Coûts de transaction : Coûts pour chercher, négocier, écrire et contrôler un échange sur le marché.
+= Spécificité des actifs : Caractère d’un bien ou d’un savoir qui ne sert que dans une relation précise.
+= Externalisation : Choix de confier une activité à un prestataire extérieur.
+= Forme hybride : Organisation entre le marché et l’entreprise : contrat long, alliance, franchise.
+
+!retenir Plus un échange est spécifique, incertain et fréquent, plus il a sa place à la maison.
+
+# Pousser, avaler, se donner la main | 2
+
+Trois plantes sur le bureau d’Azélie. La première a poussé d’une graine, lentement. La deuxième a été greffée. La troisième s’appuie contre sa voisine, et la voisine contre elle. « Mes trois modes de croissance », dit-elle. « Et le cactus ? » « C’est mon banquier. »
+
+## Croissance interne
+
+On construit avec ses propres moyens : embaucher, investir, ouvrir.
+
+| Atouts | Limites |
+| On garde la main et la culture | C’est lent |
+| On apprend en marchant | On peut manquer de compétences |
+| Le risque est étalé | Le rival a peut-être déjà pris la place |
+
+## Croissance externe
+
+On prend le contrôle d’une autre entreprise : **fusion**, **acquisition**, apport d’une activité.
+
+| Atouts | Limites |
+| Rapide | Cher : on paie souvent une prime |
+| Un concurrent de moins, un savoir de plus | Cultures qui se heurtent |
+| Accès immédiat à un marché | Départ des talents |
+
+De nombreuses études montrent qu’une grande part des acquisitions déçoit. On achète des comptes, on hérite d’habitudes. La finance ouvre la porte, le **management** décide si l’on reste.
+
+!scene [Le jour d’après] Une marque nantaise vient d’acheter un petit concurrent. Le lundi, note de service : « Bienvenue ! Vos messageries changent ce soir. » Le mardi, plus personne n’a ses fichiers. Le mercredi, la meilleure technicienne donne sa démission. Le prix d’achat comprenait la marque, les murs et les stocks. Elle, non.
+
+## Croissance conjointe
+
+On avance **ensemble** en restant indépendants.
+
+| Forme | Principe | Exemple |
+| Partenariat, alliance | Un projet commun par contrat | Recherche partagée |
+| Sous-traitance | L’un fait pour l’autre, selon ses plans | Couture de poches |
+| Franchise | On prête une marque et une méthode contre une redevance | Une boutique |
+| Licence | On loue un brevet | Le pilotage, en Australie |
+| Coentreprise | On crée une filiale à deux | Grand Vent et Nautec |
+
+Une alliance solide a quatre pieds : un but clair, des apports équilibrés, une règle de décision, une porte de **sortie**. Les meilleures alliances sont celles où l’on a parlé du divorce à froid.
+
+## Choisir son chemin
+
+| Question | Si la réponse est oui |
+| Le temps presse ? | Externe ou conjointe |
+| La compétence nous manque ? | Externe ou conjointe |
+| L’argent manque ? | Interne ou conjointe |
+| Le secret est vital ? | Interne |
+| L’issue est très incertaine ? | Conjointe, pour partager la mise |
+
+? Une brasserie autorise une société japonaise à fabriquer sa bière là-bas, contre 6 % des ventes. De quoi s’agit-il ?
++ D’une licence, donc d’une croissance conjointe
+~ D’une fusion
+~ D’une croissance interne
+> Chacun reste indépendant. La brasserie prête une recette et une marque, l’autre apporte l’usine et le marché.
+
+?! Un groupe de dentistes de 12 cabinets veut s’étendre à 30 en trois ans. Comparez les trois modes et recommandez une combinaison.
+> **Interne.** Ouvrir des cabinets : qualité maîtrisée, mais il faut trouver des dentistes et des locaux. Trois par an au mieux.
+> **Externe.** Racheter des cabinets de praticiens qui partent à la retraite : patients immédiats, mais prix élevé et risque de départ des équipes.
+> **Conjointe.** Proposer une adhésion à des cabinets indépendants : achats groupés, formation, logiciel commun, marque partagée.
+> **Recommandation.** Commencer par l’adhésion, qui permet de se connaître. Racheter ensuite ceux qui veulent transmettre. Ouvrir seulement là où l’on manque de soins. L’alliance sert de fiançailles à l’acquisition.
+
+= Croissance interne : Développement par ses propres investissements.
+= Croissance externe : Développement par la prise de contrôle d’autres entreprises.
+= Croissance conjointe : Développement en coopération avec des partenaires indépendants.
+= Coentreprise : Filiale créée et contrôlée par au moins deux entreprises.
+= Franchise : Contrat où une entreprise prête sa marque et son savoir-faire contre une redevance.
+
+!retenir Seul, on garde la main. En achetant, on gagne du temps. À deux, on partage la mise, à condition de savoir se quitter.
+
+# Trois juges pour un choix | 2
+
+Le projet « 200 voiles pour bateaux par an » est sur la table. Il coûte 1,9 M€. Tout le monde l’aime. « C’est bien le problème », murmure Anselme. Il propose de le faire passer devant trois juges qui n’aiment personne.
+
+## Pertinence, faisabilité, acceptabilité
+
+Johnson, Scholes et leurs collègues proposent trois critères simples et solides.
+
+| Juge | Question | Preuves à chercher |
+| Pertinence | Le choix répond-il au diagnostic ? | Opportunités saisies, forces utilisées, faiblesses traitées |
+| Faisabilité | A-t-on les moyens ? | Argent, compétences, temps |
+| Acceptabilité | Est-ce acceptable ? | Rendement, risque, réactions des parties prenantes |
+
+%flux Le jugement : Est-ce le bon choix ? > Peut-on le faire ? > Qui l’acceptera ? > Décision
+
+## Les trois juges examinent le projet
+
+| Juge | Pour | Contre |
+| Pertinence | Marché en croissance, brevet, assistance | Dépendance à deux clients |
+| Faisabilité | Banque prête à suivre pour 1,2 M€ | Il manque 8 couturières et un ingénieur |
+| Acceptabilité | Salariés fiers, pêcheurs demandeurs | Le fonds craint la trésorerie, les gravelots nichent |
+
+**Verdict** : projet pertinent, faisable en deux étapes, acceptable à condition d’élargir la clientèle et de déplacer le quai de vingt mètres. Un bon verdict n’est presque jamais « oui » ou « non ». C’est « oui, **si** ».
+
+## La stratégie évolue : expliquer un changement
+
+Le programme demande aussi d’expliquer l’**évolution** d’une stratégie. Cherchez quatre causes.
+
+| Cause | Exemple |
+| L’environnement change | Le carburant monte |
+| Les ressources changent | Le brevet est déposé |
+| Le pouvoir change | Un fonds entre au capital |
+| L’apprentissage | On a échoué avec les supermarchés |
+
+%flux Quinze ans de Grand Vent : Artisan du loisir > Marque de sport > Pionnier des bateaux > Vendeur de services de traction
+
+La dernière étape n’est pas encore écrite. On passe du produit au **service** : on ne vend plus une voile, on vend des litres de carburant économisés. Le modèle économique change, le métier s’élargit.
+
+!attention Dans une copie, « apprécier la pertinence » demande de **relier** le choix au diagnostic. Sans ce lien, vous donnez une opinion. Avec lui, vous donnez une analyse.
+
+? Une mairie veut construire une patinoire. Les études montrent une forte demande. Elle n’a ni l’argent, ni le personnel. Quel juge dit non ?
++ La faisabilité
+~ La pertinence
+~ L’acceptabilité
+> Le projet répond à un besoin. Il manque des moyens. On peut chercher un partenaire ou une version plus petite.
+
+?! Le cousin propose de vendre Grand Vent à un géant du sport pour 14 M€. Faites passer l’offre devant les trois juges et concluez.
+> **Pertinence.** Le géant apporte un réseau mondial au sport. Mais les bateaux, qui portent la croissance, ne l’intéressent pas. L’opportunité principale serait perdue.
+> **Faisabilité.** Techniquement simple : un acheteur, un prix, un notaire et des avocats.
+> **Acceptabilité.** Le fonds serait content de sortir. Azélie perdrait la main. L’atelier craindrait un déménagement, la commune aussi. Les pêcheurs perdraient l’assistance.
+> **Conclusion.** L’offre est faisable, peu pertinente et mal acceptée. On peut proposer autre chose au géant : une licence sur les voiles de sport. Il gagne une gamme, Grand Vent garde son avenir.
+
+= Pertinence d’un choix stratégique : Accord entre le choix et les conclusions du diagnostic.
+= Faisabilité : Existence des moyens nécessaires pour réaliser un choix.
+= Acceptabilité : Capacité d’un choix à satisfaire les attentes en matière de rendement, de risque et de parties prenantes.
+= Servicisation : Passage de la vente d’un produit à la vente d’un service ou d’un résultat.
+
+!retenir Est-ce le bon choix ? Peut-on le faire ? Qui l’acceptera ? Et la réponse la plus utile commence par « oui, si ».
+
+# Atelier : le torréfacteur et la capsule | 2
+
+Un cas complet, comme à l’épreuve. Comptez quarante-cinq minutes. Une seule règle : chaque phrase doit contenir une notion du cours ou un fait du texte. Les deux, c’est mieux.
+
+## Le cas
+
+**Cafés Tamarin**, 95 salariés, torréfie du café depuis 1971 dans une ville moyenne. Elle vend à 700 restaurants, à ses 6 boutiques et, depuis deux ans, sur internet. Ses ventes atteignent 18 M€, dont 68 % avec les restaurants.
+
+Le prix du café vert a fortement augmenté et varie beaucoup. Les capsules individuelles occupent les rayons des supermarchés. Une loi restreint certains emballages. Les clients demandent l’origine et le prix payé aux producteurs. Deux grands groupes proposent aux restaurants une machine gratuite contre un contrat de cinq ans. Tamarin forme elle-même les serveurs, répare les machines sous 24 heures et achète depuis vingt ans à trois coopératives, en direct. Sa torréfaction est lente, reconnue, et son atelier est plein. Une seule personne, 61 ans, compose les mélanges.
+
+La directrice, Mme Kervadec, hésite : fabriquer ses propres capsules compostables, racheter un petit concurrent régional, ou ouvrir une école du café.
+
+## Les questions
+
+?! 1. Réalisez le diagnostic externe de Cafés Tamarin.
+> **Macro-environnement.** Économique : prix du café élevé et instable, une menace sur les marges. Légal : règles sur les emballages, une menace pour les capsules classiques, une opportunité pour qui propose mieux. Socioculturel : envie de transparence, une opportunité pour un acheteur en direct.
+> **Cinq forces.** La rivalité est forte : deux groupes offrent des machines contre un contrat long. Ce contrat crée aussi une barrière à la mobilité, car un restaurant engagé cinq ans est perdu. Les capsules sont un substitut du café moulu à la maison. Le pouvoir des fournisseurs est modéré grâce à des liens de vingt ans, mais le marché mondial fixe les cours.
+> **Synthèse.** Secteur difficile en volume, plus accueillant pour une offre d’origine, de service et de qualité.
+
+?! 2. Réalisez le diagnostic interne et identifiez la compétence distinctive.
+> **Ressources.** Marque ancienne, 6 boutiques, relations directes avec trois coopératives, atelier saturé.
+> **Compétences.** Torréfaction lente, formation des serveurs, dépannage en 24 heures.
+> **Compétence distinctive.** L’accompagnement du restaurant : le bon café, bien servi, par une machine qui marche. Elle a de la valeur, elle est rare face à des groupes lointains, difficile à imiter car elle repose sur des techniciens et des liens. L’organisation l’exploite déjà.
+> **Fragilités.** Dépendance aux restaurants pour 68 % des ventes, atelier plein, savoir des mélanges détenu par une seule personne proche de la retraite.
+
+?! 3. Quelle est la stratégie de domaine actuelle ? Est-elle pertinente ?
+> Tamarin suit une **différenciation** : qualité, origine, service. Elle ne peut pas dominer par les coûts face à deux groupes mondiaux.
+> Ce choix est pertinent. Il s’appuie sur une compétence distinctive et répond à la demande de transparence. Il reste menacé par les contrats de cinq ans avec machine gratuite, qui déplacent la comparaison vers le prix.
+> Condition : rendre la différence visible, par exemple avec une garantie de dépannage écrite et l’affichage du prix payé aux producteurs.
+
+?! 4. Appréciez les trois projets et recommandez un ordre.
+> **Les capsules compostables.** Pertinence moyenne : marché de substitut dominé par des géants, loin du service. Faisabilité faible : atelier plein, machine nouvelle.
+> **Le rachat d’un concurrent.** Il apporterait de la capacité et des restaurants. Pertinence bonne, faisabilité à vérifier : prix, culture, qualité de torréfaction. Il pourrait aussi résoudre la saturation.
+> **L’école du café.** Très pertinente : elle transforme une compétence distinctive en activité, attire des restaurants et diffuse le savoir. Investissement léger. Elle peut aussi former un successeur au maître des mélanges.
+> **Ordre conseillé.** D’abord l’école et la transmission du savoir, dès cette année. Ensuite l’étude du rachat, en commençant par un partenariat de sous-traitance pour se connaître. Les capsules seulement si un partenaire les fabrique.
+
+?! 5. Quelle condition de réussite commune voyez-vous ?
+> La transmission du savoir des mélanges. Sans elle, l’école n’a pas de professeur, le rachat n’a pas de recette, et la différenciation disparaît avec un départ à la retraite. C’est la première décision à prendre, et la moins chère.
+
+!retenir Un cas de stratégie se gagne dans les liens : un fait, une notion, un effet, une décision. Et l’on ne choisit pas sans dire à quelle condition.
+# L’homme au chronomètre | 3
+
+Philadelphie, 1899. Un ingénieur suit un ouvrier qui charge des barres de fonte. Il note tout : le poids, le pas, la pause. L’ouvrier passe de 12 à 47 tonnes par jour. Son salaire, lui, augmente de 60 %. Frederick Taylor vient d’inventer une façon de travailler, et une dispute qui dure encore.
+
+## L’organisation scientifique du travail
+
+**Taylor** publie ses principes en 1911. Il veut résoudre un problème réel : la **flânerie**. Les ouvriers ralentissent, car ils craignent de perdre leur emploi ou de voir baisser le prix payé par pièce.
+
+| Principe | En clair |
+| Étude scientifique du geste | Découper, chronométrer, garder la meilleure méthode |
+| Sélection et formation | La bonne personne au bon poste |
+| Salaire au rendement | Qui produit plus gagne plus |
+| Séparation de la conception et de l’exécution | Les ingénieurs pensent, les ouvriers font |
+
+Taylor rêve d’une entente : plus de production, donc de plus hauts salaires et des prix plus bas. Il croit à **une seule meilleure façon** de faire chaque tâche.
+
+## Ford ajoute le tapis roulant
+
+En 1913, Henry **Ford** installe une chaîne d’assemblage mobile. La voiture vient à l’ouvrier. Le temps de montage d’un châssis passe d’environ douze heures à une heure et demie. En 1914, Ford double presque le salaire, à cinq dollars par jour. Pourquoi ? En partie pour retenir des ouvriers qui fuyaient l’ennui de la chaîne.
+
+## Ce qui a marché, ce qui a cassé
+
+| Gains | Coûts |
+| Productivité, prix en baisse | Gestes répétés, corps abîmés |
+| Méthodes transmises vite | Intelligence des ouvriers ignorée |
+| Salaires parfois plus hauts | Ennui, départs, conflits |
+
+!attention Ne traitez pas Taylor de monstre, ni de génie. Son postulat est clair : l’humain au travail est surtout motivé par l’**argent**, et il faut penser à sa place. C’est ce postulat que tous les auteurs suivants vont discuter.
+
+## Taylor en 2026
+
+Un entrepôt où une voix dans un casque dicte chaque pas. Un centre d’appels où l’écran affiche les mots à dire. Une application qui calcule la minute gagnée. On parle de **taylorisme numérique**. Le chronomètre est devenu invisible.
+
+!scene [La fiche de Philibert] Philibert a écrit la meilleure façon de couper un panneau : douze gestes. « Donc vous êtes taylorien ? » demande Barnabé. « Non. Taylor aurait écrit la fiche **sans** demander à la coupeuse. Nous l’avons écrite à trois, et elle la corrige chaque année. » Une fiche n’est pas une prison. Tout dépend de qui tient le stylo.
+
+? Une chaîne de restaurants impose le nombre de secondes pour chaque geste, décidé au siège par des ingénieurs. Quel principe de Taylor voit-on surtout ?
++ La séparation de la conception et de l’exécution
+~ L’unité de commandement
+~ La direction par objectifs
+> Ceux qui pensent le geste ne le font pas. Ceux qui le font ne peuvent pas le changer.
+
+?! Un entrepôt donne aux préparateurs un casque qui dicte le trajet. La vitesse monte de 15 %. En un an, les départs doublent et les douleurs augmentent. Analysez, puis proposez deux améliorations sans rejeter l’outil.
+> **Analyse.** Le système reprend Taylor : une méthode unique, conçue ailleurs, contrôlée à la seconde. L’efficience immédiate monte. Mais le travail perd toute autonomie et le corps ne choisit plus son rythme.
+> **Coût caché.** Recruter et former remplace le gain de 15 %, les arrêts aussi. La performance globale recule.
+> **Deux améliorations.** Laisser le préparateur choisir l’ordre des commandes, l’outil proposant au lieu d’imposer. Faire tourner les postes toutes les deux heures et mesurer aussi les douleurs, pas seulement la vitesse.
+> **Principe.** Les préparateurs participent au réglage : on répare la séparation entre penser et faire.
+
+= Organisation scientifique du travail : Méthode de Taylor : étude des gestes, sélection, salaire au rendement, séparation entre conception et exécution.
+= Fordisme : Production de masse sur chaîne, avec des produits standard et des salaires plus élevés.
+= Taylorisme numérique : Contrôle détaillé du travail par des outils informatiques.
+
+!retenir Taylor a étudié le geste avec soin et oublié celui qui le fait. Gardez le soin, réparez l’oubli.
+
+# Weber et l’amour du guichet | 3
+
+Barnabé attend au guichet avec un formulaire. Il manque la case 14. « Revenez demain. » Il soupire : « Quelle bureaucratie ! » Au fond, un vieux monsieur en cadre, barbe et sourcils, semble répondre : « Monsieur, si j’avais accepté votre dossier parce que vous êtes sympathique, qu’aurait dit le suivant ? »
+
+## La règle contre le bon plaisir
+
+Max **Weber**, sociologue allemand, étudie la montée d’une organisation nouvelle, qu’il appelle **bureaucratie**. Son ouvrage principal paraît en 1922, après sa mort. Pour lui, ce n’est pas un défaut. C’est la forme la plus **rationnelle** d’administration.
+
+| Trait | Ce qu’il apporte |
+| Des règles écrites | On sait à quoi s’attendre |
+| Des fonctions définies | On sait qui fait quoi |
+| Une hiérarchie claire | On sait à qui s’adresser |
+| Un recrutement sur compétence | Le diplôme plutôt que le cousin |
+| Une impersonnalité | La même règle pour tous |
+| Des dossiers | L’organisation garde la mémoire |
+
+Avant, on obéissait à un seigneur, à une famille, à une humeur. Avec la règle, on obéit à une **fonction**. Le chef lui-même est soumis au règlement.
+
+## Le revers
+
+- Robert **Merton** (1940) : la règle devient un but, on oublie à quoi elle servait.
+- Michel **Crozier** (1963) : les règles se multiplient, les catégories s’isolent, les vrais problèmes remontent trop tard. L’organisation ne change plus que par **crises**. C’est le **cercle vicieux bureaucratique**.
+- Weber lui-même craignait une **cage d’acier**, où l’humain ne serait plus qu’un rouage.
+
+%flux Le cercle vicieux de Crozier : Un problème > Une règle de plus > Moins de liberté et de dialogue > Un nouveau problème
+
+## Quand la bureaucratie est une bonne idée
+
+Un hôpital qui prépare une perfusion, un avion au décollage, un impôt à calculer, un concours à corriger : là, l’égalité et la sécurité passent avant l’invention. La question n’est pas « règle ou liberté ? » mais « **quelle** règle, pour protéger **qui** ? »
+
+!exemple [Une bonne et une mauvaise règle] « Deux personnes vérifient chaque voile de bateau avant l’envoi » : cette règle protège un pêcheur. « Toute demande de ciseaux doit être signée par trois personnes » : cette règle protège un tiroir. Grand Vent a gardé la première et brûlé la seconde un vendredi, avec des brochettes.
+
+? Un concours impose des copies anonymes et une grille unique de correction. Quelle valeur de Weber défend-on ?
++ L’impersonnalité, qui protège l’égalité
+~ Le charisme du correcteur
+~ La tradition
+> Le correcteur ne sait pas s’il note son neveu. C’est froid, et c’est juste.
+
+?! Votre association demande quatre signatures pour tout achat au-dessus de 10 €. Les bénévoles paient de leur poche et ne se font plus rembourser. Montrez l’effet pervers et proposez une règle meilleure.
+> **But de départ.** Éviter les abus. C’est légitime.
+> **Effet pervers.** La règle coûte plus que ce qu’elle protège. On la contourne : l’association ne connaît plus ses vraies dépenses, et les bénévoles les moins riches cessent d’aider. C’est le déplacement des buts décrit par Merton.
+> **Règle meilleure.** Jusqu’à 100 €, chaque responsable d’activité décide, avec une photo du ticket envoyée le jour même. De 100 à 500 €, deux signatures. Au-delà, le bureau. Un point sur les dépenses chaque mois.
+> **Principe.** Le contrôle doit être proportionné au risque.
+
+= Bureaucratie : Organisation fondée sur des règles écrites, une hiérarchie, la compétence et l’impersonnalité, selon Weber.
+= Déplacement des buts : Situation où l’on respecte la règle en oubliant son objectif, selon Merton.
+= Cercle vicieux bureaucratique : Enchaînement où chaque problème appelle une règle qui en crée un autre, selon Crozier.
+
+!retenir Une règle sans raison est une cage. Une raison sans règle est une promesse. Gardez les deux ensemble, et relisez-les chaque année.
+
+# La lampe qui n’expliquait rien | 3
+
+Usine Hawthorne, près de Chicago, années 1920. On augmente la lumière : la production monte. On la baisse : elle monte encore. On la baisse jusqu’à une lueur de lune : elle résiste. Les ingénieurs regardent leur lampe avec méfiance. La réponse n’est pas dans l’ampoule.
+
+## De l’éclairage au regard
+
+L’enquête continue avec une petite équipe de femmes qui assemblent des relais téléphoniques. On change les pauses, les horaires, les repas. La production progresse presque à chaque étape. Elton **Mayo**, Fritz Roethlisberger et William Dickson en tirent une interprétation nouvelle.
+
+| Ce que l’on croyait | Ce que l’on commence à voir |
+| L’ouvrier est un individu isolé | Il vit dans un **groupe** |
+| L’argent suffit | L’attention et l’appartenance comptent |
+| La règle officielle commande | Des **normes informelles** commandent aussi |
+
+Dans un autre atelier, celui des câbles, les hommes limitaient volontairement leur production. Qui allait trop vite était taquiné ou tapoté sur l’épaule. Le groupe protégeait ses membres d’une hausse des cadences. Le même groupe peut donc pousser vers le haut ou freiner.
+
+## L’effet Hawthorne
+
+On appelle ainsi le changement de comportement de personnes qui se savent observées ou considérées. Attention : des relectures ultérieures ont critiqué les expériences, avec leurs petits effectifs et leurs variables mélangées. Des ouvrières ont même été remplacées en cours de route. L’**idée** a mieux vieilli que la **preuve**. Dites-le dans une copie : cela montre que vous savez lire.
+
+## L’école des relations humaines
+
+Mayo ouvre une voie que suivent Lewin, Maslow, McGregor, Herzberg, Likert. Leur point commun : les **besoins** psychologiques et sociaux expliquent une partie de la performance.
+
+%flux L’idée centrale : Attention et relations > Satisfaction > Coopération > Performance
+
+Les critiques n’ont pas tardé. Certains patrons ont retenu qu’un sourire coûte moins cher qu’une augmentation. Une bonne ambiance n’efface ni un salaire injuste, ni un métier dangereux.
+
+!scene [Le café du vendredi] Rosalie a créé un café le vendredi à 10 h. « Vingt minutes perdues ! » dit Anselme, qui les a comptées. Un mois plus tard, il découvre qu’un problème de livraison, bloqué depuis huit semaines, a été réglé entre deux croissants. Il a recompté. Depuis, il apporte la confiture.
+
+? Une équipe observée par des étudiants travaille mieux pendant l’étude, puis reprend son rythme. Comment l’expliquer ?
++ Par l’effet Hawthorne
+~ Par la loi de Goodhart
+~ Par une prime cachée
+> L’attention a un effet, souvent temporaire. Pour qu’il dure, il faut une considération durable, pas un étudiant avec un carnet.
+
+?! « Mayo a prouvé que la bonne ambiance rend productif. » Corrigez cette phrase et donnez une version que l’on peut défendre.
+> **Ce qui est excessif.** « Prouvé » : les expériences étaient mal contrôlées, et d’autres causes, comme le salaire d’équipe ou les pauses, ont pu agir. « La bonne ambiance » : Mayo parlait surtout de groupe, d’attention, de normes.
+> **Version défendable.** « Les enquêtes de Hawthorne ont attiré l’attention sur le rôle du groupe et de la considération. Leurs mesures sont discutées, mais elles ont ouvert l’école des relations humaines et montré les limites du modèle de Taylor. »
+> **Bonus.** Rappeler qu’un groupe soudé peut aussi freiner la production, comme dans l’atelier des câbles.
+
+= École des relations humaines : Courant qui met les besoins sociaux et psychologiques au centre du management.
+= Effet Hawthorne : Changement de comportement dû au fait d’être observé ou considéré.
+= Norme informelle : Règle non écrite que le groupe fait respecter.
+
+!retenir L’éclairage le plus efficace, à Hawthorne, fut peut-être le regard porté sur les personnes. À condition qu’il soit sincère, et qu’il dure.
+
+# X, Y et le tapis de Philibert | 3
+
+Deux chefs arrivent dans le même atelier, à un an d’écart, avec les mêmes personnes. Le premier dit : « Ils sont paresseux. » Le second : « Ils sont formidables. » Tous deux avaient raison à la fin de l’année. C’est troublant. C’est même l’un des faits les plus importants de ce livre.
+
+## McGregor : nos croyances travaillent
+
+Douglas **McGregor** publie en 1960 « La dimension humaine de l’entreprise ». Chaque façon de diriger, dit-il, cache une **croyance** sur l’être humain.
+
+| | Théorie X | Théorie Y |
+| Effort | L’humain l’évite | L’effort est naturel, comme le jeu |
+| Contrôle | Il faut surveiller et punir | On sait se diriger vers un but que l’on partage |
+| Responsabilité | On la fuit | On l’accepte, et même on la cherche |
+| Imagination | Réservée à quelques-uns | Répandue, mais peu utilisée |
+| Conséquence | Ordres, contrôles | Confiance, objectifs partagés |
+
+## La prophétie qui se réalise
+
+%flux Comment X se fabrique : Le chef se méfie > Il contrôle tout > L’équipe fait le minimum > Le chef dit : « Je le savais »
+
+Robert Rosenthal et Lenore Jacobson (1968) ont fait croire à des enseignants que certains élèves, tirés au hasard, allaient progresser. Plusieurs ont progressé davantage. On parle d’**effet Pygmalion**. Là encore, la taille de l’effet a été discutée. Mais la mise en garde demeure : nos attentes changent nos gestes, et nos gestes changent les autres.
+
+## Et Maslow dans tout cela ?
+
+McGregor s’appuie sur Abraham **Maslow** : une fois nourri et protégé, l’humain cherche l’appartenance, l’estime, l’accomplissement. La théorie X répond avec une carotte à quelqu’un qui n’a plus faim.
+
+!attention La théorie Y ne dit pas « laissez faire ». Elle dit : créez des conditions où l’intérêt de la personne et celui de l’organisation se rejoignent. Cela demande plus de travail qu’un pointage.
+
+William Ouchi a ajouté en 1981 une **théorie Z**, inspirée du Japon : emploi durable, décisions collectives, confiance lente et solide.
+
+!scene [Le tapis] Le précédent chef d’atelier avait posé un tapis devant son bureau. On s’y tenait debout pour les reproches. Philibert, à son arrivée, a mis le tapis dans la salle de pause. « On s’essuie les pieds dessus, maintenant. » Le même tapis. Une autre théorie.
+
+? Une directrice exige qu’on la mette en copie de chaque courriel « par sécurité ». Quelle hypothèse sur les salariés cela révèle-t-il ?
++ La théorie X
+~ La théorie Y
+~ La théorie Z
+> Elle ne le dirait pas ainsi. Mais les pratiques parlent mieux que les discours.
+
+?! Transformez ces trois pratiques de théorie X en pratiques de théorie Y, sans perdre le contrôle utile : pointage à la minute, validation de chaque dépense, vérification de chaque courriel.
+> **Pointage.** Des horaires avec une plage commune, un résultat attendu par semaine, et un relevé simple des heures pour respecter la loi et la santé.
+> **Dépenses.** Un budget par équipe et un seuil. Au-dessous, on décide et on note. Au-dessus, on demande.
+> **Courriels.** Une relecture à deux pour les envois sensibles, choisie par l’équipe. Pour le reste, un bilan des réclamations chaque mois.
+> **Principe commun.** On passe du contrôle **de la personne** au contrôle **du résultat**, avec des garde-fous là où le risque est grave.
+
+= Théorie X : Croyance selon laquelle l’humain fuit le travail et doit être contrôlé.
+= Théorie Y : Croyance selon laquelle l’humain peut s’engager et se contrôler si les conditions s’y prêtent.
+= Effet Pygmalion : Influence des attentes d’une personne sur les résultats d’une autre.
+
+!retenir On obtient souvent l’équipe que l’on imagine. Vérifiez votre imagination avant de changer d’équipe.
+
+# Des joueurs, pas des pions | 3
+
+Une manufacture d’État, années 1960. Les machines tombent souvent en panne. Les ouvriers d’entretien refusent d’expliquer les réparations et font disparaître les plans. Les chefs s’énervent, écrivent des notes. Rien ne bouge. Un sociologue, Michel Crozier, s’assoit et regarde. Il ne voit ni fainéants, ni victimes. Il voit des **joueurs**.
+
+## L’analyse stratégique
+
+Michel **Crozier** et Erhard **Friedberg** publient « L’acteur et le système » en 1977. Quatre idées suffisent pour commencer.
+
+| Idée | En clair |
+| L’humain n’est jamais totalement contrôlé | Il garde une marge de liberté |
+| Il poursuit ses propres buts | Pas forcément ceux de l’organigramme |
+| Il est rationnel, mais avec limites | Il joue selon ce qu’il voit |
+| L’organisation est un jeu | Avec des règles, des alliances, des gains |
+
+L’ensemble des jeux réglés entre acteurs s’appelle un **système d’action concret**. Il est différent de l’organigramme, comme la vraie circulation diffère du code de la route.
+
+## Lire une situation en cinq questions
+
+1. Qui sont les **acteurs** ?
+2. Que veulent-ils gagner, que craignent-ils de perdre ?
+3. Quelles **ressources** ont-ils ?
+4. Quelle **incertitude** maîtrisent-ils ?
+5. Quelles **alliances** ?
+
+!exemple [La résistance au nouveau logiciel] Le logiciel de stock est refusé par le magasinier. « Il a peur du changement », dit-on. Posons les cinq questions. Le magasinier est le seul à savoir où tout se trouve. On vient le voir, on lui demande. Le logiciel donnerait cette information à tout le monde. Il ne craint pas le changement. Il craint de devenir **transparent**. La formation ne suffira pas. Il faut lui parler de sa place future.
+
+## Et la régulation ?
+
+Jean-Daniel **Reynaud** (1989) complète l’image. Il distingue la **régulation de contrôle**, les règles qui viennent d’en haut, et la **régulation autonome**, celles que l’équipe se donne. Le vrai travail se fait quand les deux finissent par s’accorder : c’est la **régulation conjointe**.
+
+%flux Trois règles pour un même travail : La règle du chef > La règle de l’équipe > Le compromis qui fonctionne
+
+## Trois écoles, un seul cas
+
+| Question | Classique | Relations humaines | Sociologique |
+| Pourquoi l’atelier ralentit-il ? | Mauvaise méthode | Mauvais climat | Quelqu’un y a intérêt |
+| Que faire ? | Revoir la procédure | Écouter, reconnaître | Changer le jeu, négocier |
+
+Aucune n’a toute la vérité. Les meilleures copies passent de l’une à l’autre.
+
+? « Les salariés résistent parce qu’ils sont irrationnels. » Que répondraient Crozier et Friedberg ?
++ Ils ont probablement de bonnes raisons, de leur point de vue
+~ Oui, il faut les former
+~ Oui, il faut les remplacer
+> L’analyse commence quand on cherche ces raisons au lieu de les juger.
+
+?! Dans un lycée, les professeurs refusent un agenda partagé en ligne, proposé par la direction. Faites une analyse stratégique en cinq points et proposez une issue.
+> **Acteurs.** Direction, professeurs, secrétariat, parents.
+> **Enjeux.** La direction veut de la visibilité. Les professeurs craignent que leurs heures libres deviennent des heures de réunion. Le secrétariat gagne du temps, ou perd son rôle d’intermédiaire.
+> **Ressources.** La direction a la règle et le budget. Les professeurs ont leur nombre et l’appui des parents.
+> **Incertitude.** Aujourd’hui, les professeurs maîtrisent leur disponibilité réelle.
+> **Alliances.** Professeurs et secrétariat peuvent s’entendre.
+> **Issue.** Un agenda limité aux salles et aux rendez-vous de parents, avec une règle écrite : aucune réunion fixée sans l’accord de la personne. On supprime la menace sans renoncer à l’outil.
+
+= Analyse stratégique : Étude des comportements comme des jeux d’acteurs qui poursuivent leurs intérêts, selon Crozier et Friedberg.
+= Système d’action concret : Ensemble réel des relations et des jeux entre les acteurs d’une organisation.
+= Régulation conjointe : Accord entre les règles d’en haut et les règles que l’équipe se donne, selon Reynaud.
+
+!retenir Derrière une résistance, cherchez un intérêt. Derrière un intérêt, cherchez une peur. Puis parlez-en.
+
+# Le même mail, deux lecteurs | 3
+
+Azélie écrit à toute l’équipe : « Il faut qu’on se voie. » Marcelle pense : « Une bonne nouvelle ! » Anatole pense : « Je suis viré. » Rosalie pense : « Il manque un mot de politesse. » Trois cerveaux, sept mots, trois films.
+
+## La personnalité
+
+La **personnalité** est un ensemble de tendances assez stables à penser, ressentir et agir. Le modèle le mieux étudié compte **cinq grands traits**.
+
+| Trait | Plutôt élevé | Plutôt bas |
+| Ouverture | Curieux, imaginatif | Pratique, attaché au connu |
+| Caractère consciencieux | Organisé, fiable | Souple, spontané |
+| Extraversion | Énergie avec les autres | Énergie dans le calme |
+| Agréabilité | Coopératif, conciliant | Direct, compétitif |
+| Stabilité émotionnelle | Calme sous pression | Sensible au stress |
+
+Aucun profil n’est « le bon ». Un contrôleur de sécurité peu consciencieux inquiète. Une créatrice trop consciencieuse peut se bloquer. Tout dépend du poste, et surtout de l’équipe.
+
+!attention Beaucoup de tests vendus aux entreprises rangent les gens en couleurs ou en seize lettres. Ils sont amusants en séminaire. Leur valeur scientifique est faible. En droit français, une méthode de recrutement doit être **pertinente** pour le poste et portée à la connaissance du candidat.
+
+## La perception : un filtre, pas une caméra
+
+%flux Du fait au jugement : Un fait > Ce que j’en remarque > Ce que j’interprète > Ce que je conclus
+
+| Filtre | Effet |
+| Effet de halo | Un trait positif éclaire tout le reste |
+| Stéréotype | On juge la personne d’après son groupe |
+| Première impression | Elle pèse plus que les suivantes |
+| Projection | On prête aux autres nos propres raisons |
+
+## À qui la faute ? L’attribution
+
+Fritz Heider et Harold Kelley ont étudié comment nous expliquons un comportement. Notre erreur préférée porte un nom : l’**erreur fondamentale d’attribution**. Pour les autres, on accuse la personne : « Il est en retard, il est négligent. » Pour soi, on accuse la situation : « Je suis en retard, il y avait du trafic. »
+
+!scene [Le retard d’Anatole] Trois retards en deux semaines. « Il s’en fiche », dit Sidonie. Rosalie pose une question toute simple : « Que se passe-t-il ? » Le bus de 7 h 40 a été supprimé. Il marche quarante minutes. On décale son horaire d’une demi-heure. La négligence a disparu en une phrase.
+
+? Une manager trouve un candidat élégant et en déduit qu’il est rigoureux. Quel filtre est à l’œuvre ?
++ L’effet de halo
+~ La projection
+~ L’erreur d’attribution
+> Un beau costume éclaire des qualités que personne n’a vérifiées.
+
+?! Votre collègue ne répond plus à vos messages depuis trois jours. Écrivez trois interprétations possibles, dites laquelle vient en premier à votre esprit, puis la phrase que vous lui enverriez.
+> **Trois interprétations.** Elle est fâchée. Elle est débordée. Elle n’a pas compris que j’attendais une réponse.
+> **La première qui vient** dépend de votre humeur et de votre histoire avec elle, pas des faits. C’est utile à savoir.
+> **La phrase.** « Je n’ai pas eu ton retour sur le planning, j’en ai besoin jeudi midi pour prévenir l’atelier. Est-ce que tu peux, ou veux-tu que je demande à quelqu’un d’autre ? »
+> Elle dit un fait, un besoin, une date, et laisse une porte ouverte. Elle ne contient aucun procès.
+
+= Personnalité : Tendances assez stables d’une personne à penser, ressentir et agir.
+= Perception : Façon dont une personne sélectionne et interprète les informations.
+= Effet de halo : Influence d’une qualité visible sur le jugement de toutes les autres.
+= Erreur fondamentale d’attribution : Tendance à expliquer la conduite des autres par leur caractère plutôt que par la situation.
+
+!retenir Entre un fait et votre conclusion, il y a deux étages. Remontez-les à pied avant de répondre.
+
+# La colère de Marcelle est une information | 3
+
+Mardi, Marcelle jette un tissu par terre et sort. « Elle est ingérable », dit quelqu’un. Philibert ramasse le tissu. Il est plein de petits trous. Troisième livraison défectueuse du mois. Marcelle n’avait pas un problème de caractère. Elle avait un problème de tissu, et personne ne l’écoutait.
+
+## Émotion, humeur, sentiment
+
+| Mot | Durée | Exemple |
+| Émotion | Courte, avec une cause précise | La peur quand une lame casse |
+| Humeur | Des heures, cause floue | Un mauvais jour |
+| Sentiment | Longtemps, tourné vers quelqu’un | L’attachement à son équipe |
+
+Paul **Ekman** cite six émotions reconnues dans beaucoup de cultures : la joie, la tristesse, la colère, la peur, la surprise, le dégoût. Chacune porte un message.
+
+| Émotion | Message habituel | Réponse utile |
+| Colère | Une limite ou une valeur est touchée | Chercher laquelle |
+| Peur | Un danger est perçu | Donner de l’information, protéger |
+| Tristesse | Une perte | Laisser du temps |
+| Joie | Une réussite, un lien | La partager |
+
+## Le travail des émotions
+
+La sociologue Arlie **Hochschild** (1983) a étudié des hôtesses de l’air. On les payait aussi pour **sourire**. Elle appelle cela le **travail émotionnel** : montrer l’émotion attendue, cacher celle que l’on ressent. Vendeurs, infirmiers, enseignants, accueil : ils finissent leur journée fatigués, sans avoir soulevé une caisse.
+
+| Façon de faire | Effet |
+| Jeu de surface : on plaque un sourire | Épuisant à la longue |
+| Jeu en profondeur : on cherche à comprendre l’autre | Moins coûteux |
+| Une vraie pause après un client difficile | Indispensable |
+
+## L’intelligence émotionnelle
+
+Peter Salovey et John Mayer (1990) la définissent comme la capacité de percevoir, comprendre et utiliser les émotions. Daniel **Goleman** (1995) l’a rendue célèbre.
+
+%flux Quatre pas : Je remarque ce que je ressens > Je me calme > Je perçois ce que l’autre ressent > Je choisis ma réponse
+
+!attention L’intelligence émotionnelle n’est pas une gentillesse permanente. On peut dire non avec beaucoup d’attention. Et un manipulateur sait aussi lire les émotions : l’outil ne fait pas l’éthique.
+
+## Stress et épuisement
+
+Un peu de tension aide à se concentrer. Trop de tension, trop longtemps, abîme. Robert **Karasek** a montré le mélange le plus dangereux : une **forte exigence** avec une **faible marge de manœuvre**. Ajoutez l’isolement, et l’alerte passe au rouge.
+
+%matrice Exigence et autonomie, selon Karasek : Exigence forte, autonomie forte = travail stimulant > Exigence forte, autonomie faible = travail à risque > Exigence faible, autonomie forte = travail détendu > Exigence faible, autonomie faible = travail passif
+
+? Une caissière doit sourire pendant qu’un client l’insulte, sans pause ensuite. De quoi parle-t-on ?
++ D’un travail émotionnel intense, et d’un risque pour sa santé
+~ D’un trait de personnalité
+~ D’une dynamique de groupe
+> La réponse n’est pas « apprenez à sourire mieux ». C’est un droit de se retirer, un relais et un responsable présent.
+
+?! Le service réclamations d’un transporteur perd la moitié de ses salariés chaque année. Appels violents, script obligatoire, trois minutes maximum. Diagnostiquez avec Karasek et Hochschild, proposez trois mesures.
+> **Karasek.** Exigence très forte : rythme, agressivité. Autonomie presque nulle : script et chronomètre. C’est la case du risque.
+> **Hochschild.** Les salariés cachent leur émotion toute la journée. Le script oblige à un jeu de surface permanent.
+> **Trois mesures.** Donner le droit de résoudre : un geste commercial jusqu’à 30 € sans validation. Supprimer la limite de trois minutes, suivre plutôt les problèmes réglés. Autoriser à raccrocher après un avertissement en cas d’insulte, avec cinq minutes de pause et un échange avec le responsable.
+> **Effet attendu.** Moins de départs, donc moins de recrutements, et des clients qui n’appellent plus trois fois.
+
+= Émotion : Réaction courte et intense à un événement.
+= Travail émotionnel : Effort pour montrer les émotions attendues par le métier et cacher les autres.
+= Intelligence émotionnelle : Capacité de percevoir, comprendre et utiliser les émotions, les siennes et celles des autres.
+= Marge de manœuvre : Liberté dont dispose une personne pour organiser son travail.
+
+!retenir Une émotion n’est ni un ordre, ni un défaut. C’est un voyant. On regarde ce qu’il signale avant de taper dessus.
+
+# Trois casquettes pour un vendredi | 3
+
+L’école veut le dossier vendredi. Anselme veut le tableau vendredi. Sidonie veut « trois fois rien » vendredi. Le vendredi de Barnabé contient vingt-quatre heures, comme les autres. Il a vérifié deux fois.
+
+## Le rôle, un costume cousu par les autres
+
+Un **rôle** est l’ensemble des conduites que l’on attend d’une personne parce qu’elle occupe une place. Ralph Linton et Erving Goffman ont montré combien la vie sociale ressemble à un théâtre : une scène, des costumes, des coulisses.
+
+%flux Comment naît un rôle : Ce que les autres attendent > Ce que je comprends > Ce que je fais > Ce qu’ils en pensent
+
+À chaque flèche, un malentendu peut se glisser.
+
+## Quand le costume serre
+
+Robert **Kahn** et ses collègues (1964) distinguent plusieurs tensions.
+
+| Tension | Situation | Exemple |
+| Conflit entre personnes | Deux chefs demandent le contraire | « Vite ! » contre « Vérifie trois fois » |
+| Conflit entre rôles | Deux vies se heurtent | Réunion à 18 h et sortie de crèche |
+| Conflit avec soi | Le rôle heurte mes valeurs | Vendre un produit que je crois mauvais |
+| Ambiguïté | Personne ne dit ce qu’il attend | « Prends le sujet en main » |
+| Surcharge | Trop d’attentes à la fois | Barnabé, vendredi |
+
+Le **chef d’équipe** vit au centre de ces tensions. La direction lui demande des résultats, l’équipe lui demande de la défendre. On a longtemps dit qu’il était « entre le marteau et l’enclume ». Il préférerait être un pont.
+
+## Clarifier : un quart d’heure bien placé
+
+| Question | À poser à… |
+| Qu’attends-tu de moi, précisément ? | Son responsable |
+| Qu’est-ce que je peux décider seul ? | Son responsable |
+| De quoi as-tu besoin, et pour quand ? | Ses collègues |
+| Que faut-il abandonner si l’on ajoute ceci ? | Tous |
+
+La dernière question est magique. Elle rend visible le coût des demandes.
+
+!exemple [Le vendredi sauvé] Barnabé réunit Anselme et Sidonie, dix minutes, debout. Il montre trois tâches et ses heures. « J’en fais deux bien, ou trois mal. » Anselme repousse son tableau à mardi. Sidonie découvre que ses « trois fois rien » représentent six heures. Personne n’était méchant. Personne n’avait la vue d’ensemble.
+
+? Une assistante sociale doit appliquer une règle qu’elle juge injuste pour une famille. Quelle tension vit-elle ?
++ Un conflit entre son rôle et ses valeurs
+~ Une ambiguïté de rôle
+~ Une surcharge
+> La règle est claire, le temps suffit. C’est sa conscience qui proteste. Un collectif où l’on peut en parler est souvent le premier remède.
+
+?! Une infirmière est nommée cadre dans son propre service. Ses anciennes collègues lui demandent de « ne pas changer ». La direction lui demande de réduire les heures supplémentaires. Décrivez ses tensions et rédigez ce qu’elle dit à l’équipe le premier jour.
+> **Tensions.** Conflit entre personnes : l’équipe et la direction attendent des choses opposées. Conflit entre rôles : l’amie et la cadre. Ambiguïté : que peut-elle décider vraiment ?
+> **Avant de parler à l’équipe**, elle demande à la direction ses marges : budget, recrutement, priorités.
+> **Ce qu’elle dit.** « Mon travail change, et je préfère le dire franchement. Je ne serai plus dans toutes les conversations, et je devrai parfois dire non. Je continuerai à venir dans les chambres. Mon premier sujet, ce sont les heures supplémentaires : elles coûtent cher et elles vous épuisent. Je veux comprendre avec vous d’où elles viennent avant de changer un planning. »
+
+= Rôle : Ensemble des conduites attendues d’une personne à une certaine place.
+= Conflit de rôle : Tension entre des attentes incompatibles.
+= Ambiguïté de rôle : Manque de clarté sur ce qui est attendu.
+= Surcharge de rôle : Attentes trop nombreuses pour le temps ou les moyens disponibles.
+
+!retenir Un rôle flou fatigue plus qu’un travail lourd. Demandez, faites dire, et montrez ce qui ne rentre pas dans vendredi.
+# Ce que nous cherchons | 3
+
+Azélie distribue une prime de 150 €. L’atelier sourit. En mai, plus personne n’en parle. En juin, elle affiche la photo d’un chalutier tiré par une voile cousue ici. Marcelle vient la voir trois fois. Elle amène sa sœur. La photo a coûté 11 €.
+
+## Motivation : direction, intensité, durée
+
+La **motivation** est la force qui pousse à agir. On la décrit par trois questions : vers **quoi**, avec quelle **énergie**, pendant **combien de temps** ? Les **théories du contenu** cherchent ce que les personnes veulent.
+
+## Maslow : cinq besoins
+
+%pyramide Les besoins selon Maslow : Accomplissement > Estime > Appartenance > Sécurité > Besoins physiologiques
+
+| Besoin | Au travail |
+| Physiologique | Un salaire correct, des pauses |
+| Sécurité | Un contrat, une machine protégée |
+| Appartenance | Une équipe, un accueil |
+| Estime | Un merci précis, une mission |
+| Accomplissement | Créer, apprendre, transmettre |
+
+Pour Abraham **Maslow** (1943), un besoin devient moteur quand celui d’avant est **à peu près** satisfait. La pyramide, elle, a été dessinée plus tard par d’autres. Critiques : l’ordre varie selon les personnes et les cultures, et des artistes affamés peignent quand même.
+
+## Alderfer : trois besoins, sans escalier
+
+Clayton **Alderfer** (1969) réduit la liste à trois : **existence**, **relations**, **croissance**, d’où le sigle ERG en anglais. Deux nouveautés : ils peuvent agir **ensemble**, et une **frustration** en haut renforce les besoins du bas. Privé de reconnaissance, on se met à compter les tickets de restaurant.
+
+## McClelland : trois envies apprises
+
+David **McClelland** (1961) étudie trois besoins que l’éducation et la vie renforcent : **réussir**, **être relié**, **avoir de l’influence**.
+
+## Herzberg : deux robinets
+
+Frederick **Herzberg** (1959) demande à des ingénieurs et comptables de raconter les meilleurs et les pires moments de leur travail. Surprise : les causes ne sont pas les mêmes.
+
+| Facteurs d’hygiène | Facteurs de motivation |
+| Salaire, sécurité | Réussite, accomplissement |
+| Conditions, horaires | Reconnaissance |
+| Règles de l’entreprise | Travail intéressant |
+| Relations, surveillance | Responsabilité, progression |
+| Absents : on est mécontent | Présents : on a envie |
+| Présents : on n’y pense plus | Absents : on s’ennuie |
+
+Le contraire de l’insatisfaction n’est donc pas la satisfaction. C’est l’**absence** d’insatisfaction. Le chauffage qui marche n’a jamais fait chanter personne. Le chauffage en panne, si, mais pas la bonne chanson.
+
+!attention Herzberg ne dit pas que le salaire est sans importance. Il dit qu’un salaire jugé insuffisant **fâche**, et qu’un salaire correct ne suffit pas à **donner envie**. Ne servez jamais ce chapitre à un salarié mal payé.
+
+? Une entreprise installe un baby-foot dans un service où personne ne sait à quoi sert son travail. Que dirait Herzberg ?
++ Elle agit sur un facteur d’hygiène, alors que le problème touche la motivation
+~ Elle agit sur l’accomplissement
+~ Le baby-foot crée du sens
+> On peut jouer une heure et s’ennuyer sept. Montrer l’effet du travail coûterait moins cher.
+
+?! Analysez la prime de 150 € et la photo du chalutier avec Maslow, puis Herzberg. Que conseillez-vous à Azélie pour l’an prochain ?
+> **Maslow.** La prime répond à la sécurité et aux besoins de base. La photo répond à l’estime et à l’accomplissement : « Voilà à quoi servent mes mains. »
+> **Herzberg.** La prime est un facteur d’hygiène : son effet disparaît vite. La photo donne du sens et de la reconnaissance, des facteurs de motivation.
+> **Attention.** La photo ne remplace pas la prime. Si les salaires passaient sous ceux du voisin, elle deviendrait même irritante.
+> **Conseil.** Garder une rémunération juste et transparente. Organiser deux visites de clients par an. Laisser chaque équipe signer ses voiles. Trois gestes, dont deux presque gratuits.
+
+= Théories du contenu : Théories de la motivation qui étudient les besoins des personnes.
+= Facteurs d’hygiène : Éléments dont l’absence crée du mécontentement, selon Herzberg.
+= Facteurs de motivation : Éléments du travail lui-même qui donnent envie, selon Herzberg.
+= Théorie ERG : Théorie d’Alderfer : besoins d’existence, de relations et de croissance.
+
+!retenir Maslow range les besoins, Alderfer les mélange, Herzberg les sépare en deux robinets. Le premier calme, le second donne soif.
+
+# Le calcul secret avant l’effort | 3
+
+Sidonie annonce un concours : le meilleur vendeur gagnera un saut en parapente. Anatole vend comme jamais… jusqu’au moment où il lit le règlement. Il a le vertige sur un tabouret. Le lendemain, il découvre le charme de la deuxième place.
+
+## Vroom : une multiplication
+
+Les **théories du processus** étudient **comment** on décide de faire un effort. Pour Victor **Vroom** (1964), trois questions se posent, souvent sans qu’on les entende.
+
+| Terme | Question | Ce que peut faire le manager |
+| Expectation | Si j’essaie, puis-je réussir ? | Former, donner du temps, un objectif possible |
+| Instrumentalité | Si je réussis, aurai-je ce qui est promis ? | Tenir parole, règles claires |
+| Valence | Cela compte-t-il **pour moi** ? | Demander, proposer un choix |
+
+**Motivation = E × I × V.** Notons chaque terme sur 10 pour comprendre.
+
+| Personne | E | I | V | Produit |
+| Anatole, face au parapente | 8 | 9 | 0 | 0 |
+| Un débutant, face à un objectif énorme | 1 | 9 | 9 | 81 |
+| Une vendeuse, face à une promesse souvent oubliée | 8 | 2 | 8 | 128 |
+| Une vendeuse, avec un objectif juste et un choix de récompense | 8 | 9 | 8 | 576 |
+
+Les notes sont imaginaires. Le **produit**, lui, dit l’essentiel : le terme le plus faible commande.
+
+## Adams : la balance
+
+Pour John Stacey **Adams** (1963), chacun compare son rapport entre ce qu’il **donne** et ce qu’il **reçoit** avec celui des autres.
+
+Si la balance penche contre moi, je peux :
+
+- réduire mon effort ;
+- demander plus ;
+- changer ma façon de voir : « Il a plus d’expérience » ;
+- choisir un autre point de comparaison ;
+- partir.
+
+Il existe trois sortes de **justice** au travail. La justice **distributive** regarde le résultat : qui reçoit quoi ? La justice **procédurale** regarde la règle : comment a-t-on décidé ? La justice **interactionnelle** regarde la manière : m’a-t-on parlé avec respect ? On accepte mieux une mauvaise nouvelle quand la règle était claire et la parole honnête.
+
+## Locke : viser juste
+
+Edwin **Locke** et Gary **Latham** ont montré qu’un objectif **précis et difficile, mais accepté**, fait mieux avancer que « faites de votre mieux », à condition de savoir où l’on en est.
+
+## Skinner, ou l’art de féliciter
+
+B. F. **Skinner** étudie le **renforcement**. Un comportement suivi d’un effet agréable se répète. Une félicitation précise et rapide a plus d’effet qu’un discours annuel.
+
+? Deux équipes ont la même prime. Dans l’une, on a expliqué le calcul. Dans l’autre, non. La seconde est furieuse. Quelle justice manque ?
++ La justice procédurale
+~ La justice distributive
+~ Aucune, la prime est la même
+> Le montant est égal. C’est la règle invisible qui blesse.
+
+?! Une boutique offre 5 % du bénéfice à tous ses vendeurs, à parts égales. Deux excellents vendeurs s’en vont, trois moyens restent. Expliquez avec Adams et Vroom, puis améliorez le système.
+> **Adams.** Les deux meilleurs donnent plus et reçoivent autant : la balance penche. Ils partent, dernière façon de rétablir l’équité.
+> **Vroom.** Pour eux, l’instrumentalité est faible : l’effort supplémentaire ne change presque pas leur part.
+> **Mais attention.** Une prime entièrement individuelle détruirait l’entraide en magasin.
+> **Amélioration.** Une partie commune pour la réussite de la boutique, une partie individuelle liée à deux critères clairs, et une troisième forme de reconnaissance : former les nouveaux, choisir ses horaires, prendre une responsabilité. On publie la règle avant le début de l’année.
+
+= Théories du processus : Théories qui étudient comment une personne décide de fournir un effort.
+= Expectation : Probabilité que l’on se donne de réussir si l’on essaie, selon Vroom.
+= Instrumentalité : Confiance dans le lien entre la réussite et la récompense, selon Vroom.
+= Justice organisationnelle : Sentiment de justice sur les résultats, les règles et la façon d’être traité.
+
+!retenir Puis-je y arriver ? Tiendra-t-on parole ? Est-ce que j’y tiens ? Un seul non, et le concours de parapente se vide.
+
+# Le travail peut-il motiver tout seul ? | 3
+
+Une école paie ses élèves pour dessiner. Ils dessinent beaucoup. Puis elle cesse de payer. Ils ne dessinent presque plus, moins qu’avant. L’argent n’a pas acheté le goût du dessin. Il l’a remplacé.
+
+## De l’intérieur ou de l’extérieur
+
+Edward **Deci** et Richard **Ryan** distinguent deux sources, dans leur théorie de l’**autodétermination**.
+
+| Motivation intrinsèque | Motivation extrinsèque |
+| J’agis parce que l’activité me plaît ou me grandit | J’agis pour une récompense ou contre une sanction |
+| Durable, créative | Rapide, dépend de la carotte |
+| Fragile si on la contrôle | Utile pour les tâches sans charme |
+
+Une récompense vécue comme un **contrôle** peut affaiblir le plaisir. Une récompense vécue comme une **reconnaissance** l’abîme moins. Trois besoins nourrissent la motivation intérieure.
+
+%matrice Trois besoins et leur contraire : Autonomie = choisir une part de son travail > Compétence = se sentir capable et progresser > Lien = compter pour les autres > Leur contraire = contrôle, échec permanent, solitude
+
+## Hackman et Oldham : dessiner un travail intéressant
+
+Richard **Hackman** et Greg **Oldham** (1976) montrent qu’un poste motive quand il réunit cinq caractères.
+
+| Caractère | Question | Pour une couturière |
+| Variété | Utilise-t-on plusieurs talents ? | Coudre, régler, conseiller |
+| Identité | Voit-on l’ensemble du produit ? | Suivre une voile du début à la fin |
+| Importance | Cela compte-t-il pour quelqu’un ? | Un pêcheur en dépend |
+| Autonomie | Choisit-on comment faire ? | Ordre des commandes |
+| Retour d’information | Sait-on si c’est réussi ? | Voir les essais, parler au client |
+
+Pour agir : **enrichir** les tâches, faire **tourner** les postes, créer des **équipes autonomes**, laisser le salarié redessiner une partie de son travail.
+
+!exemple [La voile entière] Avant, sept personnes se partageaient une voile. Chacune faisait sa couture, toujours la même. Désormais, une équipe de quatre suit **sa** voile, choisit qui fait quoi, et colle son nom à l’intérieur. La première semaine, la production baisse de 12 %. Au bout de trois mois, elle retrouve son niveau. Les défauts, eux, ont diminué d’un tiers. Il a fallu trois mois de patience. Beaucoup de directions n’en ont que deux.
+
+## Une prudence
+
+Enrichir un poste sans augmenter le salaire, la formation et le temps, c’est ajouter une charge avec un joli ruban. Certaines personnes préfèrent aussi un travail simple et une vie pleine ailleurs. C’est leur droit.
+
+? On paie chaque don d’idée 50 €. Les idées deviennent nombreuses, petites et intéressées, et les meilleures disparaissent. Quelle explication ?
++ Une récompense contrôlante a remplacé la motivation intérieure
+~ 50 €, c’est trop peu
+~ Les salariés n’ont plus d’idées
+> Mieux vaut du temps pour réaliser l’idée, et le nom de son auteur sur le résultat.
+
+?! Appliquez les cinq caractères de Hackman et Oldham au poste d’un agent qui saisit des factures toute la journée. Notez de 1 à 5, puis redessinez le poste.
+> **Diagnostic.** Variété 1. Identité 1 : il ne voit qu’un morceau. Importance 2 : elle existe, mais personne ne la lui dit. Autonomie 1. Retour 2 : il n’entend parler que des erreurs.
+> **Nouveau poste.** Un outil lit les factures simples. L’agent traite les cas difficiles, suit dix fournisseurs du début à la fin, les appelle, propose des corrections.
+> **Effets.** La variété et l’identité montent. L’importance devient visible : payer à l’heure, c’est aider une petite entreprise. L’autonomie vient du choix de l’ordre. Le retour vient des fournisseurs.
+> **Conditions.** Une formation au téléphone et au logiciel, une révision du salaire, et une période d’essai réversible.
+
+= Motivation intrinsèque : Motivation qui vient du plaisir ou du sens de l’activité elle-même.
+= Motivation extrinsèque : Motivation qui vient d’une récompense ou d’une sanction extérieure.
+= Autodétermination : Théorie de Deci et Ryan : autonomie, compétence et lien nourrissent la motivation.
+= Enrichissement des tâches : Ajout de responsabilité et d’autonomie dans un poste.
+
+!retenir Avant d’ajouter une prime, regardez le travail lui-même. Est-il varié, entier, utile, libre, et sait-on quand il est réussi ?
+
+# Content, attaché, engagé | 3
+
+« Je suis bien ici », dit un salarié. Bonne nouvelle ? Peut-être. Il est bien parce que le travail lui plaît. Ou parce que la chaise est confortable. Ou parce qu’il habite à deux cents mètres. Trois raisons, trois avenirs.
+
+## Trois mots que l’on mélange
+
+| Mot | Question | On peut l’avoir sans les autres |
+| Satisfaction | Suis-je content de ma situation ? | Content, mais endormi |
+| Motivation | Ai-je de l’énergie pour agir ? | Motivé, mais prêt à partir |
+| Implication | Suis-je lié à cette organisation ? | Attaché, mais fatigué |
+
+La satisfaction rend-elle performant ? Le lien existe, mais il est **modeste**. Et il marche aussi à l’envers : réussir rend satisfait.
+
+## Trois liens d’implication
+
+John **Meyer** et Natalie **Allen** (1991) distinguent trois façons de rester.
+
+| Lien | Phrase | Effet probable |
+| Affectif | « J’ai envie de rester » | Entraide, initiative |
+| Calculé | « J’ai trop à perdre en partant » | Le minimum prévu |
+| Normatif | « Je me sens obligé de rester » | Loyauté, parfois amère |
+
+Une prime de fidélité renforce surtout le deuxième lien. Elle retient les corps.
+
+## Le contrat que personne n’a signé
+
+Denise **Rousseau** parle de **contrat psychologique** : les promesses que chacun **croit** avoir reçues. « On m’avait dit que je pourrais évoluer. » Quand il est rompu, la colère dépasse de loin le montant en jeu.
+
+!scene [La promesse du couloir] « On verra pour ta formation au printemps », avait dit un directeur, en marchant vite. Pour lui, c’était une politesse. Pour la salariée, c’était une date. En juin, elle démissionne. « Je ne comprends pas, dit-il, elle ne s’est jamais plainte. » Elle attendait le printemps.
+
+## Des chiffres à lire avec soin
+
+Selon Gallup, 20 % des salariés du monde se disent **engagés** en 2025, 12 % en Europe, 8 % en France. Chez les managers, la part est tombée de 31 % en 2022 à 22 % en 2025.
+
+%barres Salariés engagés en 2025, selon Gallup : Monde 20 % > Europe 12 % > France 8 %
+
+Prudence : c’est **une** enquête, avec **sa** définition exigeante de l’engagement. On ne dit pas la même chose à un enquêteur à Paris et à Houston. Le chiffre des managers mérite pourtant qu’on s’arrête : qui prend soin de ceux qui prennent soin ?
+
+## Quitter, parler, rester
+
+Albert **Hirschman** (1970) décrit trois réactions au mécontentement : la **défection**, la **prise de parole**, la **loyauté**. On y ajoute souvent l’**apathie** : on reste, en s’éteignant. Un service sans plainte n’est donc pas forcément un service heureux.
+
+? Un salarié déclare : « Je déteste ce poste, mais j’ai un prêt sur vingt ans et rien d’autre dans la région. » Quel lien ?
++ Un lien calculé
+~ Un lien affectif
+~ Un lien normatif
+> Il reste. L’entreprise aurait tort de prendre sa présence pour de l’enthousiasme.
+
+?! Une start-up affiche 0 % de départs et une satisfaction de 9 sur 10. Ses délais s’allongent, plus aucune idée ne remonte. Proposez trois hypothèses et une façon de les vérifier.
+> **Hypothèse 1 : le confort.** Bons salaires, peu d’exigence. On vérifie avec les objectifs et leur difficulté.
+> **Hypothèse 2 : la peur de déplaire.** Le questionnaire n’est pas anonyme, tout le monde met 9. On vérifie avec des entretiens menés par une personne extérieure.
+> **Hypothèse 3 : l’apathie.** Trois idées ont été refusées sans réponse l’an dernier. On vérifie en cherchant ce que sont devenues les dernières propositions.
+> **Leçon.** Un indicateur calme peut cacher un silence. Hirschman nous dit de chercher la voix, pas seulement les départs.
+
+= Satisfaction au travail : État agréable qui résulte du jugement que l’on porte sur son travail.
+= Implication affective : Attachement qui fait rester par envie.
+= Contrat psychologique : Ensemble des promesses que le salarié et l’employeur pensent s’être faites.
+= Prise de parole (Hirschman) : Réaction de celui qui exprime son mécontentement pour améliorer la situation.
+
+!retenir Il reste, il sourit, il ne dit rien : trois faits qui ne prouvent pas l’engagement. Demandez, puis écoutez la réponse jusqu’au bout.
+
+# Le champ de forces | 3
+
+Seconde Guerre mondiale, États-Unis. La bonne viande part au front. Comment convaincre les familles de cuisiner des abats ? Kurt Lewin compare deux méthodes. Une conférence brillante : 3 % des femmes essaient. Une discussion en petit groupe, suivie d’un choix à main levée : 32 %. Même recette. C’est le groupe qui a cuisiné la décision.
+
+## Lewin et la dynamique de groupe
+
+Pour Kurt **Lewin**, un groupe est un **tout** différent de la somme de ses membres. Il vit dans un équilibre de forces : certaines poussent au changement, d’autres le freinent.
+
+| Forces qui poussent | Forces qui freinent |
+| Mal de dos à la coupe manuelle | Habitude, fierté du geste |
+| Commandes en hausse | Peur de mal faire |
+| Jeunes intéressés | Peur de perdre son poste |
+
+Deux chemins : pousser plus fort, ou **enlever un frein**. Lewin préfère le second. Pousser augmente la tension. Enlever un frein laisse le mouvement se faire.
+
+%flux Changer selon Lewin : Dégeler > Déplacer > Regeler
+
+## Pourquoi la décision de groupe marche
+
+- On **parle**, donc on réfléchit.
+- On s’**engage** devant les autres.
+- On voit que l’on n’est **pas seul**.
+
+## Petits groupes, grandes différences
+
+| Type | Caractère | Exemple |
+| Groupe primaire | Petit, relations proches | L’équipe de couture |
+| Groupe secondaire | Grand, relations de fonction | Le service entier |
+| Groupe formel | Créé par l’organisation | Le comité sécurité |
+| Groupe informel | Né des affinités | Les coureurs du mardi midi |
+
+Jacob **Moreno** dessinait les relations sous forme d’un **sociogramme** : qui parle à qui, qui est central, qui est isolé. Essayez avec votre équipe. L’organigramme n’en sortira pas indemne.
+
+## La vie d’une équipe
+
+Bruce **Tuckman** (1965) décrit des étapes.
+
+%flux Quatre âges d’une équipe : Formation > Tensions > Règles communes > Performance
+
+| Étape | On entend | Rôle de l’animateur |
+| Formation | « Bonjour… » | Clarifier le but |
+| Tensions | « Ce n’est pas comme ça qu’on fait ! » | Laisser parler, cadrer |
+| Règles communes | « D’accord, on fait ainsi » | Écrire, garantir |
+| Performance | « Passe-moi le fil » | S’effacer un peu |
+
+Il ajoutera plus tard la **séparation** : on finit un projet, on se dit au revoir. Oublier cette étape laisse un goût bizarre.
+
+? Un comité reste très poli, évite tout désaccord et n’avance pas. À quelle étape est-il probablement bloqué ?
++ La formation : il n’ose pas entrer dans les tensions
+~ La performance
+~ La séparation
+> La politesse protège, puis elle endort. Un désaccord bien animé débloque souvent le groupe.
+
+?! Utilisez le champ de forces de Lewin pour aider un cabinet à passer aux dossiers sans papier. Trois forces de chaque côté, puis le frein que vous enlèveriez en premier.
+> **Poussent.** Les armoires sont pleines. Le télétravail demande un accès à distance. Les clients envoient déjà des fichiers.
+> **Freinent.** Deux associés annotent au crayon. On craint de perdre un document. Le logiciel actuel est lent.
+> **Mauvaise idée.** Imposer une date et confisquer les imprimantes : la tension monterait, et chacun imprimerait en cachette.
+> **Frein à enlever d’abord.** La lenteur du logiciel. C’est concret, tout le monde le vit, et cela prouve que l’on écoute. Ensuite, des tablettes à stylet pour les deux associés : ils gardent leur geste. La peur de perdre un document se traite par une sauvegarde montrée en direct.
+
+= Dynamique de groupe : Forces qui agissent dans un groupe et modifient la conduite de ses membres.
+= Champ de forces : Représentation des forces qui poussent au changement et de celles qui le freinent.
+= Sociogramme : Schéma des relations réelles entre les membres d’un groupe.
+
+!retenir Pour changer un groupe, faites-le décider lui-même, et retirez un frein avant d’ajouter un moteur.
+
+# Neuf personnes et un logo violet | 3
+
+« Le logo violet, tout le monde est d’accord ? » Neuf têtes font oui. À la sortie, neuf personnes disent : « Affreux, ce violet. » Chacune pensait être la seule. On appelle cela, joliment, l’**ignorance collective**. Le violet a coûté 23 000 €.
+
+## Suivre la majorité
+
+En 1951, Solomon **Asch** montre des lignes de longueurs différentes. La réponse est évidente. Mais sept complices donnent, avec aplomb, une mauvaise réponse. Environ **trois personnes sur quatre** se trompent au moins une fois avec eux. Leur raison ? La peur d’être ridicule, ou le doute : « Ils sont si nombreux… »
+
+Un détail change tout : si **un seul** complice donne la bonne réponse, le conformisme s’effondre. Soyez ce complice.
+
+| Ce qui renforce le conformisme | Ce qui le réduit |
+| Réponse à voix haute | Réponse écrite |
+| Unanimité | Un allié |
+| Chef qui parle le premier | Chef qui parle le dernier |
+| Question floue | Critères écrits avant |
+
+## Obéir
+
+Stanley **Milgram** (1963) demande à des volontaires d’envoyer des décharges à un « élève », en réalité un acteur. Un chercheur en blouse dit : « Continuez. » Dans une version célèbre, **65 %** vont jusqu’au bout. Beaucoup tremblent, protestent, et continuent. L’éloignement de la victime, la présence de l’autorité et la progression par petites étapes expliquent l’obéissance. Quand deux autres personnes refusent, la plupart refusent aussi.
+
+## Se cacher dans la foule
+
+- **Paresse sociale.** Max **Ringelmann** fait tirer une corde : à huit, chacun tire bien moins fort qu’à un. Remède : rendre la part de chacun visible.
+- **Dilution de responsabilité.** Tout le monde a vu, personne n’a prévenu. Remède : nommer quelqu’un.
+- **Polarisation.** En discutant entre personnes du même avis, on finit plus extrême qu’au départ.
+
+## La pensée de groupe
+
+Irving **Janis** (1972) étudie des décisions politiques catastrophiques prises par des gens brillants. Le groupe soudé, sûr de lui, isolé, avec un chef directif, préfère l’**accord** à la **vérité**.
+
+| Signe | Remède |
+| Sentiment d’être invincible | Inviter un regard extérieur |
+| Doutes tus | Avis écrits et anonymes |
+| Pression sur le dissident | Nommer un avocat du diable, à tour de rôle |
+| Une seule option étudiée | Exiger au moins trois options |
+
+## Et si la minorité avait raison ?
+
+Serge **Moscovici** (1969) montre qu’une minorité **constante**, **calme** et **cohérente** peut faire réfléchir la majorité. L’effet est plus lent, mais plus profond.
+
+? Vous animez une réunion importante. Quel ordre protège le mieux la qualité de la décision ?
++ Écrire son avis, puis débattre, puis le responsable parle en dernier
+~ Le responsable donne son avis, puis chacun réagit
+~ On vote à main levée au début
+> L’avis du chef est un aimant. Rangez-le dans un tiroir jusqu’à la fin.
+
+?! Le comité d’une banque a validé en vingt minutes un produit qui a ruiné des clients. Deux membres avaient des doutes et ne les ont pas dits. Expliquez avec trois phénomènes et proposez une nouvelle règle de réunion.
+> **Pensée de groupe.** Un comité soudé, pressé, avec un président enthousiaste : l’accord a remplacé l’examen.
+> **Conformisme.** Les deux sceptiques se sont crus seuls. Une phrase de l’un aurait libéré l’autre.
+> **Dilution.** Chacun a pensé qu’un collègue avait vérifié les risques.
+> **Nouvelle règle.** Dossier envoyé cinq jours avant. Avis écrit de chacun, avec un risque obligatoire. Une personne désignée pour défendre le « non ». Un responsable nommé pour la protection des clients, dont l’accord est nécessaire. Et le président parle en dernier.
+
+= Conformisme : Alignement sur la majorité par peur du rejet ou par doute.
+= Paresse sociale : Baisse de l’effort individuel quand le travail est collectif et peu visible.
+= Pensée de groupe : Recherche de l’accord qui fait taire les doutes et appauvrit la décision.
+= Influence minoritaire : Effet d’une minorité constante et cohérente sur la majorité.
+
+!retenir Un groupe unanime en trois minutes n’est pas d’accord. Il est fatigué, poli, ou inquiet.
+
+# L’équipe qui marche mieux que ses champions | 3
+
+Cinq champions, cinq bureaux, zéro voile finie. À côté, quatre personnes ordinaires livrent chaque jeudi, en riant. On les a observées pour trouver leur secret. Aucune potion. L’une d’elles posait souvent la même question : « Quelqu’un voit-il quelque chose que je ne vois pas ? »
+
+## Un groupe n’est pas une équipe
+
+| Groupe | Équipe |
+| Des personnes côte à côte | Des personnes qui dépendent les unes des autres |
+| Un responsable répond de tout | Tous répondent du résultat commun |
+| La somme des efforts | Plus, ou moins, que la somme |
+
+Jon **Katzenbach** et Douglas **Smith** (1993) définissent l’équipe : un petit nombre de personnes, des compétences **complémentaires**, un **but commun**, une **méthode** partagée, une responsabilité **mutuelle**.
+
+## Les rôles de Belbin
+
+Meredith **Belbin** (1981) a observé des équipes de managers en jeu d’entreprise. Celles qui réunissaient les plus brillants perdaient souvent. Trop de débats, personne pour finir. Il a décrit neuf rôles, en trois familles.
+
+| Famille | Rôles | Sans eux |
+| Action | Propulseur, réalisateur, finisseur | On parle, on n’achève pas |
+| Relation | Coordinateur, soutien, explorateur | On se dispute, on s’isole |
+| Réflexion | Créatif, évaluateur, spécialiste | On fonce sans penser |
+
+Une personne peut tenir deux ou trois rôles. L’outil sert à **parler** de l’équipe, pas à coller une étiquette sur un front.
+
+## La sécurité psychologique
+
+Amy **Edmondson** (1999) étudie des équipes d’hôpital. Surprise : les meilleures semblaient faire **plus** d’erreurs. En réalité, elles en **signalaient** plus. Elle nomme **sécurité psychologique** la conviction partagée que l’on peut poser une question, avouer une erreur ou être en désaccord sans être humilié.
+
+%matrice Sécurité et exigence, d’après Edmondson : Exigence forte, sécurité forte = apprentissage > Exigence forte, sécurité faible = anxiété > Exigence faible, sécurité forte = confort > Exigence faible, sécurité faible = apathie
+
+!attention La sécurité psychologique n’est pas la gentillesse. On peut critiquer un travail fermement, parce que la personne, elle, n’est pas menacée.
+
+## Combien de personnes ?
+
+Avec quatre personnes, il y a 6 liens à entretenir. Avec huit, 28. Avec douze, 66. La formule est n × (n − 1) ÷ 2.
+
+%barres Nombre de liens dans une équipe : À 4 personnes 6 > À 8 personnes 28 > À 12 personnes 66
+
+Voilà pourquoi une réunion à dix-huit est un spectacle, pas une conversation.
+
+? Une équipe déclare zéro incident depuis deux ans dans un métier dangereux. Quelle première question poser ?
++ « Que se passe-t-il quand quelqu’un en signale un ? »
+~ « Comment vous récompenser ? »
+~ Aucune, tout va bien
+> Peut-être que tout va bien. Peut-être que l’on a appris à se taire. Edmondson conseille de vérifier.
+
+?! Une équipe projet compte sept experts brillants. Elle a beaucoup d’idées, aucun compte rendu, trois dates manquées. Analysez avec Belbin et Katzenbach et Smith, puis proposez trois actions.
+> **Belbin.** Les rôles de réflexion débordent. Il manque un réalisateur et un finisseur, et sans doute un coordinateur.
+> **Katzenbach et Smith.** Les compétences existent, mais pas de méthode commune ni de responsabilité partagée. C’est encore un groupe d’experts.
+> **Action 1.** Un but unique et daté : « Un prototype essayé par dix clients le 30 mars. »
+> **Action 2.** Des rôles choisis : une personne tient le calendrier, une autre vérifie la fin de chaque tâche. On tourne tous les deux mois.
+> **Action 3.** Un point de quinze minutes deux fois par semaine : ce qui est fini, ce qui bloque, qui aide.
+> **À éviter.** Ajouter trois experts de plus. Les liens passeraient de 21 à 45.
+
+= Équipe : Petit groupe aux compétences complémentaires, uni par un but et une responsabilité commune.
+= Rôles de Belbin : Neuf contributions utiles à une équipe, réparties entre action, relation et réflexion.
+= Sécurité psychologique : Conviction que l’on peut parler, demander ou se tromper sans être humilié, selon Edmondson.
+
+!retenir Une équipe n’est pas une collection de talents. C’est un but, des rôles qui se complètent, et le droit de dire : « Je n’ai pas compris. »
+
+# Quatre façons d’être chef | 3
+
+Philibert est un phare : droit, visible, toujours au même endroit. Ysaline est une marée : on ne la voit pas venir, et tout monte. Sidonie est un orage d’été. Azélie, elle, dépend du jour. Barnabé aimerait un classement. Il en existe plusieurs.
+
+## Lewin d’abord
+
+En 1939, Kurt **Lewin**, Ronald Lippitt et Ralph White observent des enfants qui fabriquent des masques avec trois types d’animateurs.
+
+| Style | Résultat observé |
+| Autoritaire | Beaucoup de masques, de la tension, plus rien quand il sort |
+| Démocratique | Un peu moins de masques, plus d’originalité, on continue sans lui |
+| Laisser-faire | Peu de masques, beaucoup de confusion |
+
+## Likert : quatre systèmes
+
+Rensis **Likert** (1961, 1967) étudie des équipes d’assurance et d’industrie.
+
+| Système | Confiance | Décision | Motivation |
+| Autoritaire exploiteur | Aucune | En haut | La peur |
+| Autoritaire bienveillant | Paternelle | En haut, avec quelques délégations | Récompenses, un peu de peur |
+| Consultatif | Assez grande | En haut, après écoute | Récompenses et participation |
+| Participatif | Complète | Partagée, dans des groupes qui se recoupent | Engagement |
+
+Pour lui, le système participatif obtient les meilleurs résultats durables. Il propose des groupes reliés par des **agents de liaison** : chaque responsable est membre de deux équipes, celle qu’il anime et celle de son propre responsable. L’information passe par lui, comme un maillon.
+
+## Consulter n’est pas partager
+
+| Le chef dit… | Style |
+| « Voilà ce que j’ai décidé » | Autoritaire |
+| « Voilà ce que je pense, qu’en dites-vous ? » | Consultatif |
+| « Voilà le problème, décidons ensemble » | Participatif |
+| « Réglez cela entre vous, voici la limite » | Délégation |
+
+Robert **Tannenbaum** et Warren **Schmidt** (1958) dessinent cela comme un **continuum**. On ne choisit pas une case pour la vie. On glisse, selon soi, selon l’équipe, selon la situation.
+
+!attention Le pire des styles n’est pas l’autoritaire. C’est le **faux participatif** : demander un avis quand la décision est déjà imprimée. La fois suivante, personne ne parlera. Et l’on dira : « Ils n’ont pas d’idées. »
+
+? Une directrice réunit ses équipes, écoute longuement, puis choisit seule et explique pourquoi elle n’a pas suivi la majorité. Quel style ?
++ Consultatif, et honnête
+~ Participatif
+~ Autoritaire exploiteur
+> Elle avait dit qu’elle déciderait. Elle explique. Même ceux qui ont perdu gardent confiance.
+
+?! Philibert annonce : « J’ai changé les horaires, pour votre bien. » L’atelier proteste, alors que les horaires sont meilleurs. Identifiez le style, expliquez la réaction, réécrivez l’annonce dans un style consultatif.
+> **Style.** Autoritaire bienveillant : il décide seul, avec de bonnes intentions.
+> **Réaction.** Le contenu convient, la manière blesse. La justice procédurale manque. Et le mot « pour votre bien » traite des adultes en enfants.
+> **Réécriture.** « Trois personnes m’ont parlé de fatigue le lundi. J’ai imaginé deux horaires possibles, que voici. Dites-moi avant jeudi ce qui coincerait chez vous. Je déciderai vendredi, et je vous dirai pourquoi. »
+> **Effet.** Même décision, probablement. Mais les objections arrivent avant, pas après.
+
+= Style de direction : Manière dont un responsable exerce son autorité.
+= Système participatif : Style où le responsable partage la décision avec le groupe, selon Likert.
+= Agent de liaison : Responsable membre de deux groupes, qui relie les niveaux, selon Likert.
+
+!retenir Dites toujours, avant de commencer, qui décidera à la fin. C’est la politesse du pouvoir.
+
+# Deux aiguilles, puis une boussole | 3
+
+Le tableau de bord d’un chef a deux aiguilles. L’une mesure son souci du **résultat**. L’autre, son souci des **personnes**. Certains roulent avec une aiguille cassée. On les reconnaît : soit ils sont en avance et tout seuls, soit ils sont entourés d’amis et en panne.
+
+## La grille de Blake et Mouton
+
+Robert **Blake** et Jane **Mouton** (1964) croisent les deux, de 1 à 9.
+
+| Position | Nom | Phrase type |
+| 1.1 | Appauvri | « Je transmets. » |
+| 9.1 | Centré sur la tâche | « Je ne veux pas le savoir. » |
+| 1.9 | Social, « country club » | « Tant qu’on s’entend bien… » |
+| 5.5 | Intermédiaire | « Coupons la poire en deux. » |
+| 9.9 | Intégrateur, travail en équipe | « On y arrive, et on y arrive ensemble. » |
+
+Pour Blake et Mouton, le 9.9 est le meilleur. Cette conclusion a été critiquée : est-elle vraie dans un incendie ? Avec des débutants ?
+
+## Les approches situationnelles
+
+%flux Trois questions avant de choisir : Que sait faire la personne ? > Que demande la tâche ? > Combien de temps avons-nous ?
+
+Fred **Fiedler** (1967) pense que le style est assez fixe. Il vaut mieux placer le bon chef dans la bonne **situation** : relations avec l’équipe, clarté de la tâche, pouvoir du poste.
+
+Paul **Hersey** et Ken **Blanchard** (1969) pensent au contraire que l’on peut adapter son style à l’**autonomie** de la personne, c’est-à-dire à sa compétence et à son engagement **pour cette tâche**.
+
+| Autonomie | Style | Ce que l’on fait |
+| Faible | Directif | Montrer, expliquer, vérifier |
+| En progrès | Persuasif | Expliquer pourquoi, encourager |
+| Bonne, mais hésitante | Participatif | Écouter, décider ensemble |
+| Forte | Délégatif | Confier, rester disponible |
+
+!exemple [La même personne, deux styles] Marcelle coud depuis trente ans : on lui délègue. On lui confie aussi une tablette pour noter les défauts. Là, elle débute. Philibert lui montre, une fois, deux fois. Elle n’est pas « une senior » ou « une débutante ». Elle est experte **ici** et débutante **là**.
+
+## Transactionnel ou transformationnel
+
+James MacGregor **Burns** (1978) et Bernard **Bass** (1985) distinguent deux relations.
+
+| Style | Ce qu’il fait |
+| Transactionnel | Échange un effort contre une récompense, corrige les écarts. Suffit pour l’ordinaire |
+| Transformationnel | Donne une vision, inspire, prend soin de chacun. Utile pour changer |
+
+Les deux se complètent. La vision sans planning fait rêver jusqu’au dépôt de bilan.
+
+? Une équipe de pompiers expérimentés prépare un exercice de prévention pour des écoles, un sujet neuf pour elle. Quel style conseillez-vous au début ?
++ Directif ou persuasif sur ce sujet, même avec des experts du feu
+~ Délégatif, car ils sont expérimentés
+~ Laisser-faire
+> L’autonomie se juge tâche par tâche. Éteindre un feu et parler à des enfants de six ans sont deux métiers.
+
+?! Le nouveau directeur d’un centre de loisirs est chaleureux, évite les conflits et laisse filer les horaires. Les parents se plaignent, l’équipe l’adore. Placez-le sur la grille, expliquez le risque, donnez-lui trois conseils.
+> **Position.** Autour de 2.8 : beaucoup d’attention aux personnes, peu à la tâche.
+> **Risque.** Un enfant peut se retrouver sans surveillance. La sécurité est la première tâche. Et l’équipe finira par souffrir : les plus sérieux compenseront les autres et partiront.
+> **Trois conseils.** Dire deux règles non négociables : horaires et présence. Garder son écoute, en l’utilisant pour demander comment y arriver. S’entraîner à une phrase courte, sans excuse ni colère : « À 13 h 30, il manquait deux animateurs dans la cour. Que faut-il changer pour demain ? »
+> **Vers 9.9.** Il ne doit pas perdre sa chaleur. Il doit lui ajouter une colonne vertébrale.
+
+= Grille managériale : Outil de Blake et Mouton qui croise l’intérêt pour la production et pour les personnes.
+= Leadership situationnel : Adaptation du style à l’autonomie de la personne pour une tâche, selon Hersey et Blanchard.
+= Leadership transformationnel : Leadership qui entraîne par une vision, un exemple et une attention à chacun.
+
+!retenir Deux aiguilles à regarder, une situation à lire, une personne à connaître. Le bon style est celui qui la fera grandir aujourd’hui.
+# Ce que l’on fait quand personne ne regarde | 3
+
+Vendredi, 17 h 55. Un client arrive en courant avec un cerf-volant cassé. La boutique ferme à 18 h. Aucune règle ne prévoit le cas. Anatole rouvre l’atelier, allume la lampe, répare. Personne ne le lui a demandé. Personne n’est étonné. Voilà une **culture**.
+
+## L’iceberg de Schein
+
+Edgar **Schein** (1985) décrit la culture d’une organisation comme trois couches.
+
+%pyramide Trois niveaux, du plus visible au plus profond : Ce que l’on voit > Ce que l’on dit > Ce que l’on croit sans y penser
+
+| Couche | Grand Vent | Comment l’étudier |
+| Artefacts : objets, rites, langage | La voile fondatrice à l’entrée, le café du vendredi | Regarder, écouter |
+| Valeurs affichées | « On répare avant de vendre » | Lire, interroger |
+| Croyances profondes | « Une voile porte quelqu’un » | Observer ce qui choque quand on y touche |
+
+Le plus fort est en bas, et c’est ce que les affiches ne montrent pas.
+
+## D’où vient-elle ?
+
+- du **fondateur**, de ses choix et de ses colères ;
+- des **réussites** du passé, transformées en habitudes ;
+- du **métier** : on ne pense pas pareil chez les pilotes et chez les publicitaires ;
+- du **pays** ;
+- des **histoires** que l’on raconte aux nouveaux.
+
+## Les cultures nationales de Hofstede
+
+Geert **Hofstede** étudie, à partir des années 1970, des salariés d’IBM dans des dizaines de pays.
+
+| Dimension | Question |
+| Distance hiérarchique | L’inégalité de pouvoir paraît-elle normale ? |
+| Contrôle de l’incertitude | L’imprévu inquiète-t-il ? |
+| Individualisme | Pense-t-on « je » ou « nous » ? |
+| Réussite ou qualité de vie | Que valorise-t-on ? |
+| Long ou court terme | Quand attend-on les fruits ? |
+| Indulgence ou retenue | S’autorise-t-on le plaisir ? |
+
+La France a une distance hiérarchique plutôt forte pour l’Europe et un grand besoin de règles contre l’incertitude. Philippe **d’Iribarne** (1989) parle d’une **logique de l’honneur** : chacun a des devoirs liés à son métier, et n’aime pas qu’on lui dise comment les remplir.
+
+!attention Ces moyennes décrivent des **pays**, pas votre collègue. Un Danois peut adorer les titres. Une Française peut les fuir. Utiliser Hofstede pour deviner une personne, c’est fabriquer un stéréotype avec un tableau.
+
+!luxembourg Près de la moitié des salariés du pays viennent chaque jour de France, d’Allemagne ou de Belgique. Dans une même réunion, on change parfois trois fois de langue. Le bon réflexe : dire à voix haute les règles que chacun croit évidentes. « Ici, le silence ne veut pas dire oui. »
+
+## Les sous-cultures
+
+Dans une même entreprise, l’atelier dit « solide », la vente dit « rapide », la recherche dit « nouveau ». Ces **sous-cultures** font avancer l’ensemble si elles se parlent. Renaud **Sainsaulieu** a montré que le travail fabrique aussi une **identité** : chacun apprend, au bureau ou à l’atelier, qui il est parmi les autres.
+
+? Une affiche dit « Ici, l’erreur est permise ». Une salariée se trompe et disparaît du projet. Que retiennent les autres ?
++ La croyance réelle : l’erreur est punie
+~ La valeur affichée
+~ Rien, c’est un cas isolé
+> On apprend une culture par les conséquences, pas par les murs.
+
+?! Décrivez la culture d’une organisation que vous connaissez en trois couches, puis dites quel comportement y serait impensable.
+> Exemple avec un club de judo.
+> **Visible.** Le salut, la ceinture, les chaussures rangées en ligne, les mots japonais.
+> **Affiché.** Le respect, l’entraide, l’effort.
+> **Profond.** « La force n’autorise pas tout. » « Le plus ancien protège le plus jeune. »
+> **Impensable.** Rire d’un débutant qui tombe. Personne ne l’a écrit, mais tout le dojo se tairait.
+> **Méthode.** Chercher l’impensable est le chemin le plus rapide vers les croyances profondes.
+
+= Culture organisationnelle : Croyances, valeurs et habitudes partagées par les membres d’une organisation.
+= Artefact culturel : Signe visible d’une culture : objet, rite, langage, histoire.
+= Distance hiérarchique : Degré auquel on accepte l’inégalité de pouvoir, selon Hofstede.
+= Identité au travail : Image de soi construite dans les relations professionnelles, selon Sainsaulieu.
+
+!retenir Pour connaître une culture, ne lisez pas l’affiche. Regardez ce qui arrive à celui qui répare à 17 h 55, et à celui qui se trompe.
+
+# La culture peut-elle changer une entreprise ? | 3
+
+Le jury du DCG 2026 a posé cette question à propos de La Poste. Une entreprise née pour porter des lettres, à une époque où l’on n’en écrit plus guère. Ses facteurs connaissent chaque porte. Est-ce un trésor pour la suite, ou une ancre ? La bonne réponse commence par : « Les deux, et voici quand. »
+
+## La culture qui pousse
+
+| Elle aide quand… | Exemple |
+| Elle donne un sens au changement | « Hier nous reliions par la lettre, demain par la visite » |
+| Elle crée la confiance | On essaie, car on sait que l’on ne sera pas abandonné |
+| Elle réduit le contrôle | Chacun sait quoi faire sans consigne |
+| Elle attire et retient | On vient pour ce que l’entreprise représente |
+
+William **Ouchi** a parlé de contrôle par le **clan** : quand les valeurs sont partagées, elles guident mieux que la règle et moins cher que la surveillance.
+
+## La culture qui retient
+
+| Elle freine quand… | Exemple |
+| Elle dit « on a toujours fait ainsi » | Refus d’un nouveau métier |
+| Elle recrute des copies | Aucune idée différente |
+| Elle devient un décor | Un discours que personne ne croit |
+| Elle protège l’honneur d’un service contre un autre | Guerres de territoires |
+
+## Peut-on « gérer » une culture ?
+
+Les avis se partagent en deux familles.
+
+| La culture est un outil | La culture est ce que l’organisation **est** |
+| Le dirigeant peut la modeler | Personne ne la commande |
+| Peters et Waterman (1982) | Travaux d’inspiration anthropologique |
+| Risque : la manipulation | Risque : le renoncement |
+
+Une position raisonnable : on ne **décrète** pas une culture, mais on influence ce qui la nourrit. Schein cite les leviers les plus puissants : ce à quoi les dirigeants prêtent **attention**, leurs réactions dans une **crise**, ce qu’ils **récompensent**, qui ils **recrutent** et promeuvent, leur propre **exemple**.
+
+%flux Une culture change par les actes : Un acte surprenant du dirigeant > Une histoire que l’on raconte > Une habitude essayée > Un succès > Une nouvelle évidence
+
+!exemple [Un plan de réponse possible] **Question.** Dans quelle mesure la culture est-elle un levier de transformation ? **I. Elle peut porter le changement** : sens, confiance, coordination. **II. Elle peut aussi l’empêcher** : inertie, sous-cultures, décor. **III. Elle n’agit qu’avec d’autres leviers** : structure, compétences, moyens, dialogue social. Chaque partie commence par une idée, s’appuie sur un auteur et revient au cas.
+
+## L’erreur que le jury a vue
+
+Beaucoup de copies ont défini la culture pendant une page, puis raconté l’entreprise pendant deux. Or la question contenait « peut-elle **réellement** ? » et « **levier** ». Il fallait discuter ces deux mots. Ce n’est pas un piège. C’est une porte avec la poignée peinte en rouge.
+
+? Un groupe change son slogan, ses couleurs et ses valeurs, mais garde ses primes individuelles et promeut les mêmes profils. Que va-t-il se passer ?
++ La culture profonde changera peu, car les actes disent le contraire
+~ La culture changera en un an
+~ Les couleurs suffisent si elles sont belles
+> On écoute les affiches d’une oreille et les promotions des deux.
+
+?! Un hôpital et une clinique fusionnent. L’hôpital dit « le soin d’abord », la clinique « le patient attendu à l’heure ». Rédigez un paragraphe qui répond : « La culture est-elle ici un levier ou un obstacle ? »
+> « Dans cette fusion, la culture est d’abord un obstacle probable. Les deux équipes jugent l’autre à travers leurs propres évidences : aux yeux de l’hôpital, la ponctualité semble commerciale ; aux yeux de la clinique, le retard semble négligent. Or Schein rappelle que ces croyances profondes ne se discutent pas facilement, car elles ne se disent pas. Elle peut pourtant devenir un levier si la direction part de ce que les deux cultures partagent, le respect du patient. Des équipes mixtes pourraient écrire ensemble un parcours de soin où l’attente est expliquée et réduite. Le levier n’est donc pas la culture seule, mais le travail commun qui en fait naître une troisième. »
+> **Pourquoi ce paragraphe marche.** Il prend position, explique un mécanisme, cite un auteur utile et finit par une condition.
+
+= Contrôle par le clan : Coordination par des valeurs et une confiance partagées, selon Ouchi.
+= Inertie culturelle : Tendance d’une culture à maintenir les façons de faire du passé.
+
+!retenir La culture est un levier quand les actes la confirment, et une ancre quand elle remplace la question « à quoi cela sert-il aujourd’hui ? »
+
+# Le téléphone arabe de l’atelier | 3
+
+Azélie dit : « Il faudrait accélérer un peu sur les bateaux. » Philibert transmet : « On accélère sur les bateaux. » L’équipe du soir entend : « Fini les cerfs-volants. » À 21 h, Marcelle appelle sa sœur : « Ils ferment. » Il n’a fallu que quatre bouches.
+
+## Le chemin d’un message
+
+Claude **Shannon** et Warren **Weaver** (1948) ont dessiné un schéma pour les télécommunications. Il s’applique aussi au café.
+
+%flux Le schéma de base : Émetteur > Codage > Canal > Décodage > Récepteur > Retour
+
+À chaque passage, du **bruit** peut se glisser : une machine, un mot technique, la fatigue, une vieille rancune.
+
+## Tout parle, même le silence
+
+Pour l’école de **Palo Alto** (Gregory Bateson, Paul **Watzlawick**), « on ne peut pas ne pas communiquer ». Ne pas répondre est un message. Et tout message a deux étages : le **contenu** et la **relation**. « Tu as fini ? » peut dire : « Je m’intéresse » ou « Je te surveille ».
+
+Edward T. **Hall** ajoute la **distance** entre les corps et la part du **contexte** : dans certaines cultures, tout est dit ; dans d’autres, l’essentiel se devine.
+
+## Choisir le canal
+
+Richard **Daft** et Robert **Lengel** (1986) classent les moyens selon leur **richesse** : retour immédiat, voix, visage, message personnel.
+
+| Situation | Canal conseillé | Canal à éviter |
+| Mauvaise nouvelle | Face à face | Courriel |
+| Désaccord | Conversation | Messagerie de groupe |
+| Chiffres à vérifier | Écrit | Couloir |
+| Règle pour tous | Écrit, puis échange | Rumeur |
+| Merci sincère | En personne, vite | Copie à toute la direction |
+
+## Écouter, un vrai travail
+
+Carl **Rogers** nomme **écoute active** l’effort de comprendre avant de répondre. Trois gestes : se taire jusqu’au bout, **reformuler** (« Si je comprends bien… »), poser une question **ouverte** (« Que se passe-t-il quand… ? »).
+
+La méthode **DESC** aide à dire une chose difficile.
+
+| Étape | Phrase |
+| Décrire le fait | « Mardi et jeudi, les voiles sont arrivées après 16 h. » |
+| Exprimer l’effet | « L’équipe est restée jusqu’à 19 h, et je suis inquiète. » |
+| Suggérer | « Pourrait-on fixer l’arrivée à 14 h ? » |
+| Conclure | « Alors je peux annoncer que les soirées sont finies. » |
+
+## Les quatre directions
+
+La communication **descend** (consignes), **remonte** (alertes, idées), circule **entre collègues** et **vers l’extérieur**. La plupart des organisations savent descendre. Remonter est plus rare. Un chef qui n’entend que de bonnes nouvelles a un problème de communication ascendante, pas une équipe parfaite.
+
+!attention Une rumeur remplit un vide. On ne la combat pas avec « Il n’y a rien à dire », mais avec : « Voici ce que nous savons, voici ce que nous ne savons pas encore, voici quand nous reviendrons vers vous. »
+
+? Une directrice annonce une suppression de poste par courriel, un vendredi à 18 h. Quel est le premier problème ?
++ Un canal pauvre pour un message grave, sans retour possible
+~ Une faute de grammaire
+~ L’absence de graphique
+> Le contenu blesse déjà. Le canal ajoute : « Je ne voulais pas voir votre visage. »
+
+?! Corrigez l’annonce d’Azélie (« Il faudrait accélérer un peu sur les bateaux ») en cinq phrases, avec le bon canal et de quoi éviter la rumeur.
+> **Canal.** Une réunion debout de dix minutes avec chaque équipe, celle du soir comprise, puis un écrit affiché.
+> **Message.** « Nous avons 40 commandes de voiles de bateau en attente, et trois clients inquiets. Pendant six semaines, quatre personnes volontaires rejoindront cet atelier, avec une prime prévue. Les cerfs-volants continuent : ils font toujours la plus grande partie de nos ventes. Je ne sais pas encore si nous recruterons, je vous le dirai le 15. Qu’est-ce qui vous inquiète ? »
+> **Pourquoi.** Un fait, une durée, ce qui ne change pas, ce que l’on ignore, une date, et une question ouverte.
+
+= Bruit (communication) : Tout ce qui déforme ou perturbe un message.
+= Richesse d’un canal : Capacité d’un moyen de communication à transmettre des signes et un retour rapide.
+= Écoute active : Écoute qui cherche à comprendre et à reformuler avant de répondre, selon Rogers.
+= Communication ascendante : Information qui remonte du terrain vers la direction.
+
+!retenir On n’a pas communiqué quand on a parlé. On a communiqué quand l’autre peut redire le message, et qu’il a pu répondre.
+
+# Travailler ensemble sans se voir | 3
+
+Ysaline travaille le mardi depuis sa cuisine. Son chat a une opinion sur chaque réunion. Philibert, lui, ne peut pas emporter la table de coupe chez lui. « Donc certains ont un chat, et d’autres un chef », résume une coupeuse. Voilà le sujet, avec sa vraie question : l’**équité**.
+
+## Où en est-on ?
+
+En France, au premier semestre 2024, environ **22 %** des salariés du privé télétravaillent au moins une fois par mois, selon l’Insee. La formule la plus courante est **hybride** : quelques jours à la maison, le reste au bureau.
+
+| Ce que l’on gagne | Ce que l’on risque |
+| Moins de trajets | Isolement |
+| Concentration | Moins d’idées de couloir |
+| Souplesse familiale | Journée sans fin |
+| Recruter plus loin | Deux classes de salariés |
+
+## Manager à distance
+
+%flux Trois déplacements : Du temps passé au résultat > Du couloir au rendez-vous > Du contrôle à la confiance équipée
+
+| Ancien réflexe | Nouveau réflexe |
+| « Je le vois, donc il travaille » | « Voici ce que nous attendons pour jeudi » |
+| Dire les choses au café | Écrire les décisions au même endroit |
+| Réunions pour informer | Réunions pour débattre |
+| L’humeur se devine | On prend des nouvelles, une par une |
+
+Le **droit à la déconnexion** protège les soirées. En France, dans les entreprises de 50 salariés et plus, il est négocié avec les partenaires sociaux ou, à défaut, fixé dans une **charte**.
+
+## La confiance
+
+Roger **Mayer** et ses collègues (1995) expliquent qu’on fait confiance à quelqu’un pour trois raisons : sa **compétence**, sa **bienveillance**, son **intégrité**. Il en manque une, et tout devient plus cher. On vérifie, on met en copie, on imprime.
+
+%barres Prix imaginaire d’une décision simple, en minutes : Avec confiance 5 > Avec trois validations 95
+
+Ces durées sont inventées pour l’image. Mais essayez de les mesurer chez vous.
+
+!exemple [Le mardi de l’atelier] L’atelier ne télétravaille pas. Rosalie n’a pas répondu « C’est comme ça ». Elle a demandé : « Qu’est-ce qui vous ferait le même bien ? » Réponse : choisir ses horaires un jour par semaine, et préparer les fiches techniques dans une pièce calme. L’équité, ce n’est pas donner la même chose. C’est accorder à chacun la même attention.
+
+? Un manager demande une photo de l’écran toutes les heures à ses télétravailleurs. Que peut-on prévoir ?
++ Moins de confiance, moins d’initiative et des écrans bien décorés
+~ Une hausse durable de la qualité
+~ Une culture plus forte
+> En droit, une surveillance permanente et disproportionnée n’est pas acceptable non plus. La confiance et la loi, pour une fois, disent la même chose.
+
+?! Rédigez les six règles d’une équipe hybride de huit personnes, dont deux ne peuvent jamais télétravailler.
+> **1.** Deux jours communs sur place, choisis ensemble, pour débattre et accueillir.
+> **2.** Toute décision est écrite le jour même au même endroit.
+> **3.** Si une personne est à distance, chacun se connecte avec son propre micro : pas de salle bavarde contre un écran muet.
+> **4.** Pas de message attendu avant 8 h 30 ni après 18 h 30.
+> **5.** Les deux personnes sur place choisissent leurs horaires un jour par semaine et ont une pièce calme.
+> **6.** Une conversation individuelle de vingt minutes toutes les deux semaines, qui commence par « Comment vas-tu ? » et attend la réponse.
+> **Et une révision** après trois mois : une règle qui ne sert plus disparaît.
+
+= Travail hybride : Organisation qui alterne présence sur place et travail à distance.
+= Confiance : Fait d’accepter de dépendre d’autrui parce qu’on croit à sa compétence, sa bienveillance et son intégrité.
+= Droit à la déconnexion : Droit de ne pas être joint pour le travail en dehors de ses horaires.
+
+!retenir À distance, on ne perd pas la confiance. On découvre si elle existait. Écrivez les décisions, parlez aux personnes, et pensez à ceux qui n’ont pas de cuisine-bureau.
+
+# L’orange et les deux sœurs | 3
+
+Deux sœurs se disputent une orange. La mère la coupe en deux. L’une presse sa moitié et jette la peau. L’autre râpe la peau pour un gâteau et jette le fruit. Chacune aurait pu avoir **tout**. Il suffisait d’une question : « Pourquoi la veux-tu ? » L’image, inspirée de Mary Parker Follett, a fait le tour du monde.
+
+## Le conflit n’est pas une panne
+
+| Type | Exemple | Que faire ? |
+| D’intérêts | Le même budget pour deux services | Négocier |
+| De tâches, d’idées | Quelle couture choisir ? | Tester, débattre |
+| De personnes | « Il me méprise » | Parler, séparer les faits du ressenti |
+| De valeurs | Vendre ou non à ce client | Chercher un principe commun |
+
+Un conflit d’**idées** bien animé améliore la décision. Un conflit de **personnes** la détruit. Le premier se transforme vite en second quand on rit d’un argument.
+
+## Cinq réactions
+
+Kenneth **Thomas** et Ralph **Kilmann** (1974) croisent deux soucis : ce que je veux, et ce que veut l’autre.
+
+%matrice Quatre coins, et le compromis au milieu : Je tiens à moi seul = rivaliser > Je tiens à nous deux = collaborer > Je ne tiens à rien = éviter > Je tiens à l’autre seul = céder
+
+Aucune n’est toujours mauvaise. On **évite** une dispute sans importance. On **cède** quand on a tort. On **tranche** dans l’urgence.
+
+## Follett : dominer, couper, intégrer
+
+Mary Parker **Follett** (1925) distingue la **domination** (un gagne), le **compromis** (chacun perd un peu) et l’**intégration** (on invente une solution qui répond aux deux besoins).
+
+## La négociation raisonnée
+
+Roger **Fisher** et William **Ury** (1981) donnent quatre règles.
+
+1. Séparer les **personnes** du **problème**.
+2. Chercher les **intérêts** derrière les positions.
+3. Inventer **plusieurs options** avant de choisir.
+4. Décider avec des **critères objectifs**.
+
+Et avant de s’asseoir, préparer sa **meilleure solution de repli** : que ferai-je si l’on n’est pas d’accord ? Qui la connaît négocie calmement.
+
+| Position | Intérêt possible |
+| « Je veux 5 % d’augmentation » | Être reconnu, payer un loyer qui monte |
+| « Livraison mardi ou rien » | Une fête mercredi |
+| « Pas de travail le samedi » | Le match de sa fille |
+
+## Quand on n’y arrive plus
+
+Le **médiateur** aide les personnes à trouver elles-mêmes leur accord. Le **conciliateur** peut proposer une solution. L’**arbitre** tranche.
+
+? « Livraison mardi ou je change de fournisseur ! » Quelle est la meilleure première réponse ?
++ « Que se passe-t-il mardi, pour vous ? »
+~ « Impossible. »
+~ « D’accord », sans vérifier
+> Peut-être que trois voiles sur vingt suffisent mardi. Seule la question le dira.
+
+?! L’atelier veut fermer du 1er au 15 août. Les ventes veulent rester ouvertes tout l’été. Le ton monte. Préparez la négociation avec les quatre règles.
+> **Personnes et problème.** On commence par dire que les deux équipes ont raison d’être inquiètes, et l’on note les faits au tableau.
+> **Intérêts.** L’atelier veut se reposer avec ses enfants et réviser les machines. Les ventes veulent livrer les réparations urgentes et ne pas perdre les vacanciers.
+> **Options.** Un stock préparé en juillet. Une équipe de quatre volontaires avec une prime. Une fermeture décalée par moitié. Un atelier de réparation tenu avec des saisonniers formés.
+> **Critères.** Nombre réel de commandes en août sur les trois dernières années, durée de révision des machines, règles de congés.
+> **Accord probable.** Fermeture de l’atelier du 1er au 15, stock constitué avant, deux volontaires primés pour les réparations de sécurité.
+> **Repli.** Si personne n’est volontaire, un accord avec un réparateur voisin.
+
+= Conflit : Opposition entre des personnes ou des groupes dont les buts, idées ou valeurs se heurtent.
+= Intégration (Follett) : Solution nouvelle qui répond aux besoins des deux parties sans que l’une perde.
+= Négociation raisonnée : Méthode fondée sur les intérêts, les options et des critères objectifs.
+= Solution de repli : Ce que l’on fera si la négociation échoue.
+= Médiation : Aide d’un tiers neutre pour que les parties trouvent elles-mêmes un accord.
+
+!retenir Avant de couper l’orange, demandez ce que chacun compte en faire. La moitié des conflits s’arrête là.
+
+# Le jour où tout bascule | 3
+
+Un samedi de mai, 11 h 20. Une vidéo montre une aile Grand Vent qui se déchire au-dessus d’une plage. Personne n’est blessé. À 13 h, elle compte deux cent mille vues. À 13 h 05, le téléphone d’Azélie devient un animal sauvage.
+
+## Qu’est-ce qu’une crise ?
+
+Une **crise** menace ce qui compte le plus, arrive vite et dépasse les procédures habituelles. Elle n’est pas une grosse difficulté. Une panne de four est un problème. Une panne de four pendant qu’on vous accuse d’empoisonner la ville est une crise.
+
+%flux Les phases d’une crise : Signaux faibles > Choc > Durée > Apaisement > Apprentissage
+
+| Phase | Priorité |
+| Signaux faibles | Écouter ceux qui préviennent |
+| Choc | Protéger les personnes, dire les faits |
+| Durée | Tenir, se relayer, décider avec peu d’informations |
+| Apaisement | Réparer, remercier |
+| Apprentissage | Changer ce qui a permis la crise |
+
+La cinquième est la plus oubliée. On est si fatigué, si soulagé.
+
+## La première heure
+
+1. **Protéger** : suspendre la vente du modèle.
+2. **Réunir** une petite cellule : qui décide, qui vérifie, qui parle.
+3. **Dire** : ce que l’on sait, ce que l’on cherche, quand on reparlera.
+4. **Noter** chaque décision et son heure.
+
+!attention Trois phrases interdites. « Nous n’avons aucune responsabilité » avant d’avoir vérifié. « Le client a mal utilisé le produit » devant une famille qui a eu peur. « Pas de commentaire », que tout le monde traduit par « Nous cachons quelque chose ».
+
+## La résilience
+
+Karl **Weick** a étudié un incendie de forêt aux États-Unis, en 1949. Treize pompiers sont morts à Mann Gulch. Le feu allait contre tout ce qu’ils attendaient. Ils ne comprenaient plus ce qui se passait, l’équipe s’est défaite. Weick appelle **sensemaking** la fabrication commune de **sens** : « Que se passe-t-il ici, et que faisons-nous ensuite ? »
+
+| Sources de résilience, selon Weick | À l’atelier |
+| L’improvisation | Savoir bricoler avec ce que l’on a |
+| Des rôles que l’on peut reprendre | Deux personnes savent arrêter chaque machine |
+| Une sagesse qui doute | « Je sais, mais je peux me tromper » |
+| Des relations de respect | On écoute l’alerte d’un débutant |
+
+Les **organisations à haute fiabilité**, comme les porte-avions ou les salles de contrôle, cultivent une même habitude : elles s’inquiètent des petites erreurs **avant** les grandes, et donnent la parole à celui qui sait, pas à celui qui est le plus gradé.
+
+!scene [La fin du samedi] Azélie a publié à 14 h un message de cinq lignes. Le modèle était retiré. À 18 h, Marcelle a reconnu sur la vidéo un fil qu’on n’utilisait plus depuis 2023 : l’aile avait été réparée ailleurs. Azélie aurait pu le crier. Elle a écrit : « Nous allons apprendre à nos clients à réparer sans danger, et nous le ferons gratuitement pendant un mois. » L’événement s’est transformé en ateliers. Le fil, lui, est encadré dans le couloir.
+
+? Une entreprise surmonte une crise, félicite ses équipes et passe à autre chose. Quelle phase a-t-elle manquée ?
++ L’apprentissage
+~ Le choc
+~ Les signaux faibles
+> Les mêmes causes attendent, sagement, le prochain samedi.
+
+?! Une cantine d’école apprend à 10 h qu’un aliment servi la veille a pu rendre des enfants malades. Décrivez la première heure, puis un paragraphe pour les parents.
+> **Première heure.** Retirer l’aliment et garder un échantillon. Prévenir la direction de l’école, le médecin et l’autorité sanitaire. Lister les enfants présents. Nommer une personne qui décide et une personne qui parle. Noter les heures.
+> **Message.** « Hier midi, un plat servi à la cantine a pu être contaminé. Quatre enfants ont eu mal au ventre cette nuit, ils sont suivis par un médecin et vont mieux. Le plat est retiré et des analyses sont en cours. Si votre enfant a de la fièvre ou vomit, appelez votre médecin et prévenez-nous au numéro indiqué. Nous ne connaissons pas encore la cause. Nous vous écrirons à nouveau ce soir à 18 h, même si nous n’avons rien de nouveau. »
+> **Point clé.** La dernière phrase tient la confiance.
+
+= Crise : Événement brusque qui menace l’essentiel et dépasse les procédures habituelles.
+= Résilience organisationnelle : Capacité à absorber un choc, à continuer et à apprendre.
+= Fabrication de sens (sensemaking) : Effort commun pour comprendre une situation confuse et pouvoir agir, selon Weick.
+= Signal faible : Petit indice d’un problème qui pourrait grandir.
+
+!retenir En crise, protéger d’abord, dire vrai ensuite, apprendre enfin. Et toujours annoncer l’heure de la prochaine nouvelle.
+
+# Changer sans casser | 3
+
+« À partir de lundi, on coupe au laser. » Il y a eu un silence. Puis une question, tout au fond : « Et mes ciseaux ? » Ces ciseaux avaient vingt-deux ans. La machine en avait zéro. Le projet venait de rencontrer son premier client.
+
+## Pourquoi résiste-t-on ?
+
+| Raison | Ce qu’elle dit vraiment |
+| Je ne comprends pas | Manque d’explication |
+| Je ne saurai pas faire | Manque de formation |
+| Je vais y perdre | Un intérêt menacé |
+| On nous a déjà fait le coup | Manque de confiance |
+| Ce n’est pas la bonne solution | Parfois, il a raison |
+
+La dernière ligne est la plus précieuse. La résistance est aussi un **avis d’expert**, livré sans emballage.
+
+## Lewin : trois temps
+
+%flux Le chemin de Lewin : Dégeler les habitudes > Se déplacer > Regeler les nouvelles
+
+## Kotter : huit marches
+
+John **Kotter** (1996) étudie des transformations ratées et en tire huit étapes.
+
+| Étape | Au laser de Grand Vent |
+| 1. Créer l’urgence | « Quatre épaules opérées en deux ans » |
+| 2. Réunir une équipe qui entraîne | Philibert, Marcelle, un jeune coupeur |
+| 3. Donner une vision | « Garder nos mains pour ce qu’elles seules savent faire » |
+| 4. La partager | Avec chaque équipe, plusieurs fois |
+| 5. Lever les obstacles | Formation sur le temps de travail |
+| 6. Obtenir des succès rapides | Un premier modèle, montré à tous |
+| 7. Consolider | Étendre, corriger |
+| 8. Ancrer | Le nouveau geste entre dans la formation des apprentis |
+
+## Accompagner les personnes
+
+On traverse souvent un passage à vide avant d’aller mieux.
+
+%courbes Énergie d’une équipe pendant un changement :: note sur 10
+| Semaine | Équipe accompagnée | Équipe prévenue le lundi |
+| 0 | 7 | 7 |
+| 4 | 5 | 3 |
+| 8 | 5 | 2 |
+| 12 | 6 | 3 |
+| 16 | 8 | 4 |
+| 20 | 8 | 5 |
+! 4 :: Creux
+
+Ces courbes sont un dessin pédagogique, pas une mesure. Elles rappellent deux choses. Le creux existe même quand tout est bien fait. Et il se creuse quand on l’ignore.
+
+## Imposé, négocié, construit
+
+Un changement peut être **prescrit** par la loi ou la direction, **construit** avec les équipes, **adaptatif** quand il vient du terrain, ou subi dans une **crise**. Norbert **Alter** a montré que les innovations réussies sont souvent **détournées** par ceux qui les utilisent. C’est bon signe : on ne détourne que ce que l’on a adopté.
+
+!exemple [Le laser et les ciseaux] Marcelle a demandé que le laser ne coupe jamais les pièces qui portent une couture de sécurité. Les ingénieurs ont souri, puis testé : le bord brûlé fragilisait la couture. Elle avait raison. La machine coupe désormais les grandes formes. Les ciseaux, eux, sont restés sur la table, pour les pièces qui portent quelqu’un.
+
+? Un projet s’essouffle après six mois : aucune amélioration n’a encore été visible. Quelle étape de Kotter manque ?
++ Obtenir et montrer des succès rapides
+~ Créer l’urgence
+~ Ancrer dans la culture
+> On supporte un effort long quand on voit un premier fruit. Même petit.
+
+?! Une mairie veut supprimer les dossiers papier au 1er janvier. Trois agents proches de la retraite sont très inquiets. Construisez un plan en cinq étapes et la première phrase de la réunion.
+> **1. Comprendre.** Passer une journée avec chaque agent. Noter ce que le papier permet, et que le logiciel ne permet pas encore.
+> **2. Donner la raison.** « Trente habitants par semaine reviennent parce qu’un dossier est introuvable. »
+> **3. Une équipe mixte.** Un des trois agents y entre : il connaît tous les cas rares.
+> **4. Un essai visible.** D’abord les actes les plus simples, avec le papier en secours pendant deux mois.
+> **5. Ancrer.** Une fiche écrite par les agents, un référent, une mesure du nombre de retours.
+> **Première phrase.** « Je ne viens pas vous dire que vous travailliez mal, je viens vous demander ce que nous allons perdre si nous le faisons trop vite. »
+
+= Conduite du changement : Ensemble des actions qui aident une organisation et ses membres à passer d’une situation à une autre.
+= Résistance au changement : Opposition, visible ou non, à une transformation, souvent fondée sur des raisons compréhensibles.
+= Changement prescrit : Changement imposé par une règle ou par la direction.
+
+!retenir On ne change pas une équipe. On crée des conditions où elle change elle-même, et l’on garde une place pour les ciseaux.
+
+# Atelier : la crèche qui perdait ses voix | 3
+
+Prenez une feuille et quarante minutes. Vous avez tous les outils de cette partie. Le cas est court, mais il a des tiroirs.
+
+## Le cas
+
+La crèche **Les Petits Sabots** accueille quarante enfants. Elle emploie douze personnes. En janvier, une nouvelle directrice, Mme Fauvel, est arrivée d’un grand groupe. Elle a changé les horaires en une semaine et installé un logiciel. Chaque soin doit être saisi dans les trois minutes. Elle envoie ses consignes par messagerie, parfois à 22 h.
+
+Trois éducatrices sont parties. Les anciennes ne parlent plus en réunion. En avril, les parents trouvent « l’ambiance froide ». Mme Fauvel est étonnée : le logiciel montre que tout est fait à l’heure. « Elles résistent au changement », conclut-elle. Elle prépare une prime de 200 € pour celles qui saisissent le plus vite.
+
+## Vos quatre questions
+
+1. Quels styles et quelles croyances guident Mme Fauvel ?
+2. Pourquoi le silence des anciennes est-il un signal important ?
+3. La prime est-elle une bonne idée ?
+4. Que proposez-vous pour les six prochaines semaines ?
+
+?! Répondez par écrit aux quatre questions, puis comparez avec le corrigé.
+> **1. Styles et croyances.** Mme Fauvel décide seule et contrôle à la minute : position 9.1 sur la grille de Blake et Mouton, théorie X de McGregor. Elle reprend aussi Taylor : la méthode vient d’en haut. Elle n’est pas méchante. Elle applique ce qui marchait ailleurs, sans regarder la contingence : une crèche vit de relations, difficiles à chronométrer.
+> **2. Le silence.** Hirschman distingue prise de parole, départ, loyauté et apathie. Trois personnes sont parties, les autres se taisent. L’information ne remonte plus. Dans un lieu qui garde des enfants, c’est aussi un risque de sécurité. La sécurité psychologique décrite par Edmondson a disparu.
+> **3. La prime.** Mauvaise idée. Vroom : la récompense compte peu pour elles. Deci et Ryan : elle remplace le sens du métier par une course. Goodhart : la vitesse de saisie deviendrait le but, au détriment des enfants. Adams : elle créerait de l’injustice entre celles qui consolent et celles qui tapent.
+> **4. Six semaines.** Semaine 1 : rencontrer chacune, avec une question : « Qu’est-ce que nous avons perdu ? » Arrêter les messages du soir. Semaine 2 : supprimer la règle des trois minutes, garder la saisie des informations de santé. Semaines 3 et 4 : une équipe de trois volontaires redessine les horaires et les écrans. Semaine 5 : essai avec un groupe d’enfants, retour des parents. Semaine 6 : décision, écrite et expliquée. Mesurer les départs, les absences, le temps passé avec les enfants, l’avis des parents.
+> **Une nuance qui rapporte.** Le logiciel n’est pas l’ennemi. Il aide pour les allergies et les médicaments. Le problème est la façon de l’introduire et ce qu’on lui demande de mesurer.
+
+## Ce que cet atelier vous apprend
+
+| Dans l’énoncé | Outil appelé |
+| « en une semaine » | Conduite du changement |
+| « dans les trois minutes » | Taylor, Goodhart |
+| « ne parlent plus » | Hirschman, sécurité psychologique |
+| « elles résistent » | Analyse stratégique, attribution |
+| « prime » | Vroom, Adams, Deci et Ryan |
+
+Chaque mot du cas est une poignée. Le jury ne met pas de décoration.
+
+!retenir Un bon diagnostic relie trois choses : un **mot du cas**, un **mécanisme**, une **conséquence**. Il finit par une action possible lundi matin.
+# Qui fait quoi chez les cerfs-volants ? | 4
+
+En 2009, ils étaient trois. Azélie dessinait, cousait, vendait et faisait le café. Aujourd’hui, ils sont 148, et plus personne ne sait qui commande le café. Trois demandes sont parties au même fournisseur. Il a livré quarante-cinq kilos.
+
+## Diviser, puis recoller
+
+Toute organisation résout deux problèmes opposés. Elle **divise** le travail pour que chacun devienne bon. Elle **coordonne** ensuite les morceaux pour obtenir une voile, et non un tas de tissu.
+
+Adam **Smith** l’a raconté dès 1776 avec une fabrique d’épingles : seul, un ouvrier en faisait très peu par jour ; à dix, chacun sur sa tâche, ils en faisaient des milliers.
+
+## Deux façons de couper
+
+| Division | Question | Exemple |
+| Horizontale | Combien de tâches par personne ? | Coudre seulement les œillets |
+| Verticale | Qui pense, qui exécute ? | Le bureau décide, l’atelier applique |
+
+%matrice Quatre sortes de postes, selon Mintzberg : Spécialisé des deux façons = tâche d’exécution non qualifiée > Spécialisé horizontalement seulement = chirurgienne, professeur > Spécialisé verticalement seulement = chef d’équipe de terrain > Élargi des deux façons = dirigeante, artisan
+
+Une chirurgienne ne soigne que des mains, mais elle décide comment. Un ouvrier de chaîne ne pose qu’une vis, et ne décide pas laquelle.
+
+## Regrouper en unités
+
+| Critère | On réunit… | Avantage | Limite |
+| Fonction | Tous les vendeurs | Expertise | Chacun dans son couloir |
+| Produit | Tout pour les bateaux | Vision d’ensemble | Doublons |
+| Client | Écoles, clubs | Proximité | Coûts |
+| Zone | Nord, Sud | Réactivité locale | Dispersion |
+| Projet | Le temps d’un but | Souplesse | Fin difficile |
+
+Le regroupement n’est jamais neutre. Les personnes réunies parlent ensemble tous les jours. Les autres s’envoient des courriels.
+
+## Combien de personnes par chef ?
+
+L’**étendue de la supervision** est le nombre de personnes suivies directement. Large, elle donne une organisation **plate** et de l’autonomie. Étroite, elle donne une organisation **haute**, un suivi serré et beaucoup d’étages.
+
+!exemple [Un calcul simple] Avec 64 personnes à la base et un chef pour 4, il faut 16 chefs, puis 4, puis 1 : trois étages de chefs, 21 personnes. Avec un chef pour 8, il faut 8 chefs, puis 1 : deux étages, 9 personnes. L’économie est réelle. Mais un chef de huit débutants dans un métier dangereux ne dort plus.
+
+? Une infirmière ne fait que des pansements complexes et choisit elle-même la méthode. Comment qualifier son poste ?
++ Spécialisé horizontalement, élargi verticalement
+~ Spécialisé des deux façons
+~ Élargi des deux façons
+> Peu de tâches différentes, beaucoup de décision : le propre des professionnels qualifiés.
+
+?! Une association d’aide aux devoirs passe de 6 à 60 bénévoles. Tout le monde fait tout, des enfants attendent, deux salles sont ouvertes, une seule clé existe. Proposez une division du travail et un regroupement, puis justifiez.
+> **Division horizontale.** Trois familles de tâches : accompagner les enfants, organiser les salles et le matériel, accueillir les familles et les bénévoles.
+> **Division verticale limitée.** Chaque équipe choisit ses méthodes. Le bureau garde les règles de sécurité.
+> **Regroupement par quartier.** Deux équipes de lieu, car l’enfant a besoin d’un adulte qu’il reconnaît. Chacune a son référent, ses clés, son planning.
+> **Coordination.** Un point commun d’une demi-heure par mois et une fiche d’une page pour les nouveaux.
+> **Pourquoi pas par matière scolaire ?** On gagnerait en expertise, mais l’enfant changerait de visage à chaque exercice.
+
+= Division horizontale du travail : Répartition des tâches entre les personnes d’un même niveau.
+= Division verticale du travail : Séparation entre ceux qui conçoivent ou contrôlent et ceux qui exécutent.
+= Étendue de la supervision : Nombre de personnes suivies directement par un responsable.
+= Structure organisationnelle : Façon dont une organisation divise puis coordonne le travail.
+
+!retenir Une structure répond à deux questions : comment couper le travail, comment recoller les morceaux. L’organigramme ne montre que la première.
+
+# Six façons d’accorder ses violons | 4
+
+Deux personnes portent un canapé dans un escalier. « Attention… à toi… doucement… » Personne n’a écrit de procédure. Maintenant, imaginez deux cents personnes et un avion. Le même « à toi » ne suffit plus.
+
+## Les mécanismes de Mintzberg
+
+Henry **Mintzberg** (1979) distingue cinq mécanismes, puis il en ajoute un.
+
+| Mécanisme | On s’accorde grâce à… | Exemple |
+| Ajustement mutuel | La discussion | Le canapé, une start-up, une équipe de recherche |
+| Supervision directe | Un chef qui donne les consignes | Une petite brigade de cuisine |
+| Standardisation des procédés | Une méthode écrite | La restauration rapide |
+| Standardisation des résultats | Un objectif fixé | « 15 % de marge, faites comme vous voulez » |
+| Standardisation des qualifications | Une formation commune | L’anesthésiste et la chirurgienne |
+| Standardisation des normes | Des valeurs communes | Une ONG, un monastère |
+
+Une anesthésiste et une chirurgienne qui ne se sont jamais vues opèrent ensemble dès le premier matin. Des années de formation parlent pour elles.
+
+## Du simple au complexe, et retour
+
+%flux Le voyage de la coordination : Ajustement mutuel > Supervision directe > Standardisation > Ajustement mutuel
+
+Quand le groupe grandit, on passe de la discussion au chef, puis aux normes. Quand le travail devient très complexe et nouveau, on **revient** à la discussion. Les ingénieurs d’une fusée se parlent comme les porteurs du canapé, avec plus de tableaux.
+
+## Le bon mécanisme pour la bonne tâche
+
+| La tâche est… | On choisit plutôt… |
+| Simple et répétitive | Une méthode écrite |
+| Complexe et connue | Des qualifications |
+| Complexe et nouvelle | La discussion |
+| Loin, dans une autre ville | Un résultat à atteindre |
+| Urgente | Un chef |
+
+## Les outils de liaison
+
+Entre les services, on crée aussi des ponts : un **agent de liaison**, une réunion régulière, un **groupe projet**, un **chef de produit**. Ils coûtent du temps. Leur absence coûte plus cher, mais plus tard, et à quelqu’un d’autre.
+
+!scene [Le café, suite] Anselme a proposé une procédure de quatre pages pour le café. Azélie a nommé une responsable. Marcelle a accroché une ardoise : « Dernier paquet ouvert ? Une croix. Deux croix ? J’appelle. » L’ardoise fonctionne depuis six ans. Pour bien se coordonner, il faut choisir l’outil le plus **simple** qui tienne.
+
+? Une chaîne de coiffeurs laisse chaque salon libre de ses méthodes, mais vérifie le chiffre et la satisfaction. Quel mécanisme ?
++ La standardisation des résultats
+~ La standardisation des procédés
+~ La supervision directe
+> On contrôle l’arrivée, pas le chemin.
+
+?! Pour chaque situation, nommez le mécanisme de coordination, puis le risque s’il est utilisé seul : 1. un orchestre de jazz ; 2. un centre d’appels à script ; 3. un réseau de cliniques jugées sur leur marge.
+> **1. Jazz.** Ajustement mutuel, rendu possible par des qualifications communes. Risque : sans grille d’accords, l’écoute ne suffit pas à quarante musiciens.
+> **2. Centre d’appels.** Standardisation des procédés. Risque : le cas rare n’est pas dans le script, le client appelle cinq fois.
+> **3. Cliniques.** Standardisation des résultats. Risque : la loi de Goodhart, on améliore la marge en évitant les patients difficiles.
+> **Enseignement.** Aucune organisation n’utilise un seul mécanisme. On cherche celui qui **domine**, et l’on regarde si les autres le corrigent.
+
+= Ajustement mutuel : Coordination par la communication informelle entre les personnes.
+= Supervision directe : Coordination par une personne qui donne des consignes et contrôle.
+= Standardisation : Coordination par une norme fixée à l’avance : procédé, résultat, qualification ou valeur.
+
+!retenir Se parler, obéir, suivre une méthode, viser un résultat, partager un métier, partager des valeurs. Six violons, et une partition à choisir.
+
+# Jusqu’où laisser la clé ? | 4
+
+Port-l’Estran, juillet. Un touriste réclame 12 € pour une ficelle cassée. Le vendeur appelle Sidonie, qui appelle Anselme, qui est en réunion. Le touriste attend, puis part. Il reviendra l’été prochain, sur Internet, avec une étoile sur cinq.
+
+## Centraliser ou décentraliser
+
+La **centralisation** garde le pouvoir de décision en haut. La **décentralisation** le distribue.
+
+| Centraliser | Décentraliser |
+| Cohérence, même règle partout | Rapidité, connaissance du terrain |
+| Économies d’échelle | Motivation, apprentissage |
+| Risque : lenteur, sommet noyé | Risque : dispersion, doublons |
+
+Ne confondez pas avec la **déconcentration**, qui déplace des bureaux ou des agents sans leur donner tout le pouvoir, ni avec la **délégation**, qui confie une décision à une **personne**, avec des moyens et un compte à rendre.
+
+| Terme | Ce qui bouge |
+| Délégation | Une mission, d’une personne à une autre |
+| Déconcentration | Le lieu, le pouvoir restant lié au centre |
+| Décentralisation | Le pouvoir de décider |
+
+## La même maison peut faire les deux
+
+Grand Vent **centralise** la sécurité, la trésorerie, la marque. Elle **décentralise** les horaires, les petits gestes commerciaux, l’animation des boutiques. La règle : une décision descend jusqu’au niveau où se trouve **l’information**, sauf si une erreur mettrait tout le monde en danger. On parle de **subsidiarité**.
+
+## Déléguer en cinq phrases
+
+1. « Voici le **but**, et pourquoi il compte. »
+2. « Voici ta **limite** : 50 € par client. »
+3. « Voici tes **moyens**. »
+4. « Voici quand nous en **parlons**. »
+5. « Si cela tourne mal, **je suis là**. »
+
+!attention Une délégation sans moyens est un piège. Une délégation sans limite est un abandon. Et déléguer uniquement les corvées a un nom plus simple.
+
+La responsabilité **pénale** peut aussi être déléguée, dans de grandes entreprises. En droit français, les juges exigent alors que la personne ait la **compétence**, l’**autorité** et les **moyens** nécessaires. Trois mots qui font aussi un très bon conseil de management.
+
+## Le vendeur et ses cinquante euros
+
+Depuis août, chaque vendeur peut offrir jusqu’à 50 € sans appeler. Coût sur l’été : 1 340 €. Appels à Sidonie : divisés par cinq. Avis à une étoile : trois au lieu de onze. Le premier jour, quelqu’un a prévenu : « Ils vont tout donner ! » Le geste moyen a été de 14 €. Ils étaient plus économes que le siège.
+
+? Une banque ferme une direction régionale, mais laisse chaque agence accorder des prêts jusqu’à 80 000 € sans accord du siège. De quoi s’agit-il ?
++ D’une décentralisation
+~ D’une déconcentration
+~ D’une centralisation
+> Le pouvoir de décider descend. Le nombre de bureaux ne change rien à la réponse.
+
+?! Un groupe de 30 piscines municipales hésite : le siège doit-il décider des tarifs, de l’hygiène de l’eau, des horaires, des animations, des travaux ? Classez les cinq décisions et justifiez.
+> **Hygiène de l’eau : centralisée.** Une erreur met des vies en danger. Même règle, mêmes contrôles, avec un droit local d’arrêt immédiat.
+> **Travaux : centralisés** au-dessus d’un montant, pour acheter ensemble et comparer. Les petites réparations restent locales.
+> **Tarifs : cadre commun** pour l’équité entre habitants, avec des réductions locales possibles.
+> **Horaires : décentralisés** dans un volume d’heures fixé. Le terrain connaît les écoles et les clubs.
+> **Animations : décentralisées.** L’information est locale, le risque est faible, la motivation est forte.
+> **Principe.** On centralise le risque et l’échelle, on décentralise la connaissance et l’envie.
+
+= Décentralisation : Répartition du pouvoir de décision vers les niveaux proches du terrain.
+= Déconcentration : Déplacement de moyens ou d’agents sans transfert complet du pouvoir de décision.
+= Délégation : Fait de confier à une personne une mission, avec une limite, des moyens et un compte à rendre.
+= Subsidiarité : Principe qui confie la décision au niveau le plus proche capable de bien la prendre.
+
+!retenir Donnez la clé à celui qui voit la porte. Gardez celle de la chaudière.
+
+# Règles écrites, règles vivantes | 4
+
+Au mur de l’atelier : « Le port du casque est obligatoire. » Dessous, au stylo : « Même pour toi, Philibert. » La première phrase est une règle. La seconde montre qu’elle vit.
+
+## Formaliser
+
+La **formalisation** est le degré auquel le travail est défini par des documents : fiches de poste, procédures, chartes, modèles.
+
+| Peu formalisé | Très formalisé |
+| Souple, rapide au début | Stable, transmissible |
+| Dépend des personnes | Dépend des documents |
+| Flou, injustices possibles | Rigidité, « ce n’est pas ma tâche » |
+
+Un test simple : si la personne la plus ancienne part demain, que perd-on ? Si la réponse est « tout », il manque des écrits. Si la réponse est « rien, tout est dans le manuel de 900 pages », il manque sans doute de l’air.
+
+## Le mécanique et l’organique
+
+Tom **Burns** et George **Stalker** (1961) étudient des entreprises écossaises et anglaises. Deux familles.
+
+| Structure mécanique | Structure organique |
+| Tâches précises | Tâches qui évoluent |
+| Hiérarchie nette | Réseau, conseils |
+| Beaucoup de règles | Peu de règles, beaucoup d’échanges |
+| À l’aise dans un environnement stable | À l’aise dans un environnement changeant |
+
+## Une bonne procédure tient sur une page
+
+1. À **quoi** elle sert, en une phrase.
+2. **Quand** elle s’applique, et quand elle ne s’applique pas.
+3. Les **étapes**, avec un verbe à chaque ligne.
+4. **Qui** peut décider d’une exception.
+5. La **date** de sa prochaine relecture.
+
+!exemple [La procédure qui sauvait du temps] Avant, une réparation passait par sept papiers. Barnabé a demandé à chacun : « Qui lit celui-ci ? » Trois papiers n’étaient lus par personne. L’un d’eux avait été créé pour un audit de 2014. L’auditeur était à la retraite, et faisait très bien les confitures.
+
+## Travail prescrit, travail réel
+
+Les **ergonomes** distinguent la tâche **prescrite** et l’activité **réelle**. Entre les deux, il y a l’intelligence des personnes : la courroie qui chauffe, le client pressé, le collègue absent. Quand des salariés suivent les règles **à la lettre**, plus rien n’avance. Cela s’appelle une **grève du zèle**, et c’est le plus bel hommage au travail réel.
+
+? Un laboratoire de jeux vidéo impose une fiche validée par cinq personnes avant chaque idée. Que diraient Burns et Stalker ?
++ La structure est trop mécanique pour un environnement changeant
+~ Elle est trop organique
+~ Elle est parfaite pour créer
+> On n’attrape pas un papillon avec un formulaire. Mais on range ensuite les papillons avec une étiquette.
+
+?! Réécrivez cette règle en procédure d’une page : « Les retours clients doivent être traités avec diligence par les services compétents dans les meilleurs délais. »
+> **But.** Que chaque client qui renvoie un produit sache, sous deux jours, ce qui va se passer.
+> **Quand.** Tout retour en boutique ou par colis. Pas les achats de professionnels, suivis par leur commercial.
+> **Étapes.** Ouvrir le colis le jour même. Prendre une photo. Appeler ou écrire au client avant le lendemain 17 h. Choisir : réparer, échanger, rembourser. Noter la cause.
+> **Exception.** La responsable de boutique, jusqu’à 100 €.
+> **Relecture.** Le 1er mars, avec les causes notées.
+> **Ce qui a changé.** « Diligence », « compétents » et « meilleurs délais » sont devenus une heure, un nom et un montant.
+
+= Formalisation : Degré auquel le travail est fixé par des règles et des documents écrits.
+= Structure mécanique : Structure précise, hiérarchique et réglée, adaptée à un environnement stable.
+= Structure organique : Structure souple fondée sur les échanges, adaptée à un environnement changeant.
+= Travail réel : Ce que les personnes font vraiment, au-delà de ce qui est prescrit.
+
+!retenir Écrivez ce qui protège et ce qui se transmet. Laissez respirer le reste. Et relisez les murs une fois par an.
+
+# Les cinq morceaux de Mintzberg | 4
+
+Barnabé dessine Grand Vent comme un triangle. Anselme prend le crayon rouge et transforme le triangle en une sorte de champignon avec deux oreilles. « Voilà Mintzberg », dit-il. Barnabé retourne la feuille. « Et là ? » demande-t-il. « Non, là, c’est mon petit-fils. »
+
+## Les parties de toute organisation
+
+| Partie | Ce qu’elle fait | Chez Grand Vent |
+| Centre opérationnel | Produit et vend | Couseuses, vendeurs |
+| Sommet stratégique | Choisit la route | Azélie et son comité |
+| Ligne hiérarchique | Relie les deux | Philibert, responsables de boutique |
+| Technostructure | Écrit les méthodes, planifie, contrôle | Qualité, contrôle de gestion |
+| Fonctions de support | Aident sans être dans le flux | Paie, accueil, cantine |
+
+Une sixième, l’**idéologie**, entoure l’ensemble : ce sont les valeurs et les traditions.
+
+Chaque partie **tire** à elle. Le sommet veut centraliser. La technostructure veut des normes. Les professionnels du terrain veulent leur autonomie. Les responsables d’unité veulent leur royaume. Le support veut des projets communs. La structure est le résultat de ce tir à la corde.
+
+## Les configurations
+
+| Configuration | Partie dominante | Coordination | Exemple |
+| Entrepreneuriale | Sommet | Supervision directe | Un jeune restaurant |
+| Mécaniste | Technostructure | Procédés | Une chaîne de montage |
+| Professionnelle | Centre opérationnel | Qualifications | Un hôpital, une université |
+| Divisionnelle | Ligne hiérarchique | Résultats | Un groupe à plusieurs métiers |
+| Innovatrice (adhocratie) | Support et experts | Ajustement mutuel | Une agence spatiale, un studio |
+| Missionnaire | Idéologie | Normes, valeurs | Une ONG |
+| Politique | Aucune | Aucune stable | Une guerre de succession |
+
+La dernière n’est pas un modèle à viser. C’est une maladie, ou un passage.
+
+## Forces et maladies
+
+| Configuration | Force | Maladie fréquente |
+| Entrepreneuriale | Vitesse | Tout dépend d’une personne |
+| Mécaniste | Régularité, prix | Ennui, rigidité |
+| Professionnelle | Expertise | Chacun chez soi, coordination difficile |
+| Divisionnelle | Responsabilité par métier | Doublons, course au chiffre |
+| Innovatrice | Création | Coût des réunions, flou |
+| Missionnaire | Engagement | Isolement, dogme |
+
+!attention Les configurations sont des **types purs**. Une vraie organisation en mélange deux ou trois. Écrire « Grand Vent est une structure mécaniste » est pauvre. Écrire « Grand Vent quitte une configuration entrepreneuriale, avec un atelier déjà mécaniste et une R&D proche de l’adhocratie » vaut de l’or.
+
+? Un cabinet d’avocats où chaque associé traite ses clients selon son métier, avec un secrétariat important, ressemble à…
++ Une configuration professionnelle
+~ Une configuration mécaniste
+~ Une configuration missionnaire
+> Le pouvoir vient de la qualification. Le support les sert. La technostructure est mince.
+
+?! Analysez cette compagnie de théâtre de vingt personnes avec Mintzberg : un metteur en scène fondateur décide de tout, les comédiens viennent de la même école, deux personnes gèrent les tournées, chacun accepte de petits cachets « pour l’œuvre ». Le fondateur annonce son départ. Quel risque, quelle évolution ?
+> **Configuration.** Entrepreneuriale d’abord : le sommet domine, avec une supervision directe. Des traits **missionnaires** : les valeurs font accepter de petits revenus. Des traits **professionnels** : une formation commune permet de jouer ensemble sans tout expliquer.
+> **Risque.** Sans fondateur, le sommet se vide. Si personne n’est désigné, la compagnie peut devenir **politique** : chacun se réclame de l’œuvre.
+> **Évolution.** S’appuyer sur ce qui restera, les qualifications et les valeurs. Une direction collective de trois personnes, un projet écrit, et une première saison avec un spectacle du fondateur repris par une autre metteuse en scène.
+
+= Centre opérationnel : Partie de l’organisation qui produit et vend directement.
+= Technostructure : Analystes qui conçoivent les méthodes, les plans et les contrôles.
+= Ligne hiérarchique : Ensemble des responsables qui relient le sommet au terrain.
+= Adhocratie : Configuration souple d’experts réunis par projets, coordonnés par la discussion.
+= Configuration structurelle : Assemblage cohérent d’une partie dominante et d’un mécanisme de coordination, selon Mintzberg.
+
+!retenir Cherchez quelle partie domine et comment on s’accorde. Vous aurez trouvé la configuration, puis sa maladie probable.
+
+# Fonction ou division ? | 4
+
+Azélie a deux dessins sur son bureau. Dans le premier, tous les couturiers sont ensemble. Dans le second, chaque produit a ses couturiers, ses vendeurs, ses soucis. La mouette Colbert passe par la fenêtre et choisit : elle vole le croissant posé sur le second.
+
+## La structure fonctionnelle
+
+On regroupe par **métier** : production, vente, finance, ressources humaines.
+
+| Force | Faiblesse |
+| Expertise partagée | Cloisons entre services |
+| Pas de doublon | Le sommet arbitre tout |
+| Claire pour une activité unique | Personne ne répond d’un produit entier |
+
+Elle convient à une entreprise de taille moyenne, avec un seul grand métier.
+
+## La structure divisionnelle
+
+On regroupe par **produit**, **client** ou **zone**. Chaque division a ses fonctions et son résultat. Le siège garde la stratégie, le financement, la marque.
+
+| Force | Faiblesse |
+| Responsabilité claire | Doublons |
+| Rapide sur son marché | Concurrence entre divisions |
+| Permet la diversification | Vision courte si l’on ne juge que le chiffre |
+
+Alfred **Chandler** (1962) a étudié de grandes entreprises américaines, dont DuPont et General Motors. Quand elles se diversifiaient, leur structure fonctionnelle craquait. Elles adoptaient alors des divisions. Sa phrase est devenue célèbre : **la structure suit la stratégie**. D’autres ont répondu que l’inverse existe aussi : une structure en place rend certaines stratégies **impensables**.
+
+%flux Le fil de Chandler : Nouvelle stratégie > Problèmes administratifs > Nouvelle structure > Performance retrouvée
+
+## Grand Vent, dessinée deux fois
+
+| Question | Fonctionnelle | Divisionnelle |
+| Qui répond de la marge des voiles de bateau ? | Tout le monde un peu | Une personne, Ysaline |
+| Marcelle peut-elle aider partout ? | Oui, facilement | Seulement par accord |
+| Combien de responsables de vente ? | 1 | 3 |
+| Vitesse face aux ports | Moyenne | Forte |
+
+Avec 21,6 M€ de ventes, trois divisions complètes coûteraient trop cher. Azélie garde les fonctions communes et crée **une** unité, Bateaux, avec un responsable, un objectif et une petite équipe. Un essai d’un an.
+
+!scene [Le nom sur la porte] « Unité Bateaux, responsable : Ysaline. » Elle a photographié la porte. Puis elle a demandé : « Et si je perds de l’argent ? » Azélie : « Alors tu viendras me dire pourquoi avant que je le lise. » C’est cela, une responsabilité : un nom sur une porte, et quelqu’un à qui parler derrière une autre.
+
+? Une entreprise mono-produit de 60 salariés veut créer quatre divisions par région, chacune avec sa comptabilité. Quel est le principal risque ?
++ Des doublons coûteux pour une taille trop petite
+~ Un manque d’autonomie
+~ Une expertise trop grande
+> La division se paie. Il faut assez de volume pour l’amortir.
+
+?! Une école de langues enseigne l’anglais aux enfants, prépare des examens d’adultes et vend des cours aux entreprises. Trois publics, une seule équipe de vente débordée, des professeurs communs. Conseillez une structure.
+> **Constat.** Trois publics très différents : les parents, les adultes pressés, les directions des ressources humaines. Une même équipe de vente ne peut pas parler les trois langues… c’est un comble.
+> **Choix.** Une structure mixte. Trois responsables de public, chacun avec son offre, ses ventes, son résultat.
+> **Commun.** Les professeurs, les salles, la paie et la comptabilité restent partagés, car ils servent les trois.
+> **Coordination.** Une réunion de planning chaque semaine pour les professeurs, avec une règle de priorité écrite.
+> **Conflit à prévoir.** Deux responsables voudront la même enseignante le mercredi. On décide à l’avance qui tranche.
+
+= Structure fonctionnelle : Structure qui regroupe les personnes par métier.
+= Structure divisionnelle : Structure qui regroupe les activités par produit, client ou zone, avec un résultat propre.
+= La structure suit la stratégie : Idée de Chandler selon laquelle une nouvelle stratégie appelle une nouvelle structure.
+
+!retenir Un seul métier : pensez fonctions. Plusieurs métiers et du volume : pensez divisions. Entre les deux : une unité à l’essai, et un nom sur la porte.
+# Deux chefs, un seul vendredi | 4
+
+Un coupeur travaille pour l’atelier, dirigé par Philibert. Il travaille aussi pour le projet « Aile légère », dirigé par Ysaline. Vendredi, Philibert dit : « Finis la série. » Ysaline dit : « Finis l’essai. » Le coupeur, lui, finit son sandwich.
+
+## La structure matricielle
+
+Elle croise **deux** lignes : souvent les métiers et les projets. Chaque personne a deux responsables.
+
+| | Projet Aile légère | Projet École du vent |
+| Couture | Marcelle | Deux couturières |
+| Coupe | Un coupeur | Le même coupeur |
+| Vente | Anatole | Une vendeuse |
+
+| Force | Faiblesse |
+| Partage des experts | Deux chefs, deux priorités |
+| Attention au métier **et** au client | Beaucoup de réunions |
+| Apprentissages croisés | Conflits de pouvoir |
+
+Elle abandonne l’**unité de commandement** de Fayol. Cela peut marcher, à condition de l’admettre et d’organiser le désaccord.
+
+## Trois réglages qui sauvent
+
+1. **Qui décide quoi** : le métier dit « comment », le projet dit « quoi » et « quand ».
+2. **Une règle d’arbitrage** : au-delà de deux jours de conflit, une personne nommée tranche.
+3. **Une évaluation commune** : les deux responsables parlent ensemble à la personne.
+
+## La structure par projets
+
+Le **projet** a un but, une date, un budget, une fin. L’équipe se forme, travaille, se sépare. C’est naturel dans le bâtiment, le cinéma, le conseil. Le risque arrive **après** : où va le savoir ? où vont les personnes ?
+
+%flux La vie d’un projet : Idée et cadre > Équipe et plan > Réalisation > Livraison > Bilan et retour des personnes
+
+## Le réseau
+
+Dans une structure en **réseau**, une entreprise au centre, le **pivot**, coordonne des partenaires indépendants. Elle garde la marque, la conception, la relation client. D’autres fabriquent, livrent, réparent.
+
+| Avantage | Risque |
+| Légère, souple | Dépendance |
+| Experts partout | Perte de savoir-faire |
+| Investissements partagés | Responsabilité sociale sur toute la chaîne |
+
+Le **Rana Plaza**, un immeuble d’ateliers textiles au Bangladesh, s’est effondré en 2013. Plus de 1 100 personnes sont mortes. De grandes marques ont découvert, ou ont dû reconnaître, qui cousait pour elles. Un réseau allège la structure. Il n’allège pas la responsabilité.
+
+? Un film réunit 200 professionnels pendant neuf mois, puis chacun repart. Quelle structure ?
++ Une structure par projet
+~ Une structure divisionnelle
+~ Une structure fonctionnelle
+> Une fin est prévue dès le début. L’équipe naît avec le projet.
+
+?! Dans une agence de 40 personnes, les graphistes ont un chef de métier et trois chefs de projet. Ils reçoivent quatre priorités par jour. Rédigez une règle du jeu de sept lignes.
+> **1.** Les chefs de projet se réunissent le lundi à 9 h et rendent **une** liste commune.
+> **2.** Le chef graphiste vérifie que la charge est possible. Il peut refuser, avec des chiffres.
+> **3.** Le projet choisit le résultat et la date. Le métier choisit la méthode et la qualité.
+> **4.** Une urgence remplace une tâche. Elle ne s’ajoute pas. Le demandeur prévient lui-même celui qui attendra.
+> **5.** Un désaccord de plus d’une journée va à la directrice de production, qui tranche le jour même.
+> **6.** Pas de message direct au graphiste pour changer une priorité.
+> **7.** L’entretien annuel réunit le chef de métier et l’avis des chefs de projet.
+
+= Structure matricielle : Structure qui croise deux lignes d’autorité, par exemple métiers et projets.
+= Structure par projets : Structure temporaire formée autour d’un but, d’un budget et d’une date.
+= Structure en réseau : Ensemble de partenaires indépendants coordonnés par une entreprise pivot.
+
+!retenir Deux chefs ne sont pas un problème. Deux chefs qui ne se parlent pas en sont un, et il mange un sandwich.
+
+# Pourquoi la fourmi n’a pas la taille de l’éléphant | 4
+
+« Si l’on agrandissait une fourmi à la taille d’un éléphant, dit Ysaline, ses pattes casseraient. » Elle parle de voiles. Azélie pense à son entreprise. Grandir n’est pas devenir la même chose en plus gros.
+
+## Il n’y a pas une meilleure structure
+
+Les auteurs de la **contingence** cherchent de quels facteurs dépend la bonne structure.
+
+| Facteur | Auteur | Idée |
+| Taille | Aston (Pugh et ses collègues) ; Blau | Plus grande, plus spécialisée et formalisée |
+| Technologie | Woodward (1958, 1965) | La façon de produire façonne la structure |
+| Environnement | Burns et Stalker (1961) | Stable : mécanique ; changeant : organique |
+| Environnement varié | Lawrence et Lorsch (1967) | Différencier **et** intégrer |
+| Stratégie | Chandler (1962) | La structure suit la stratégie |
+| Âge | Greiner (1972) ; Stinchcombe | L’histoire et la naissance laissent une marque |
+
+## Woodward et les usines
+
+Joan **Woodward** visite une centaine d’usines du sud de l’Angleterre.
+
+| Production | Exemple | Structure des plus performantes |
+| À l’unité | Un prototype | Souple, peu d’étages |
+| De masse | Des voitures | Mécanique, règles, chefs avec beaucoup de personnes |
+| En continu | Raffinerie | Souple, beaucoup d’experts et d’étages |
+
+Même secteur d’activité, même taille : la **technologie** explique ce que l’argent n’expliquait pas.
+
+## Lawrence et Lorsch : différents, mais ensemble
+
+Paul **Lawrence** et Jay **Lorsch** étudient des entreprises des plastiques, de l’emballage, de l’alimentation. Chaque service affronte un morceau différent du monde. La recherche pense en années, la production en jours, la vente en appels. Il faut donc **différencier** leurs horaires, leurs buts, leur langage. Mais plus on différencie, plus il faut **intégrer** : agents de liaison, équipes communes, débats francs.
+
+%flux Le double effort : Environnement varié > Services différents > Besoin de lien > Équipes et personnes de liaison
+
+!exemple [Les horaires de la recherche] La R&D arrive à 10 h et part à 21 h. L’atelier commence à 7 h. « Des artistes », dit l’atelier. « Des lève-tôt », dit la R&D, qui pense que c’est une insulte. Lawrence et Lorsch diraient : gardez les deux horaires, ils sont utiles, et donnez-leur un rendez-vous à 14 h chaque mardi. C’est ce qu’a fait Azélie, avec une tarte.
+
+## La limite de la contingence
+
+Le dirigeant n’est pas une feuille au vent. John **Child** (1972) parle de **choix stratégique** : entre deux structures possibles, on choisit aussi selon ses valeurs, ses intérêts, son pouvoir. L’environnement ferme des portes. Il n’en ouvre jamais une seule.
+
+? Selon Lawrence et Lorsch, quel est le résultat d’une forte différenciation entre services ?
++ Un besoin plus fort de mécanismes d’intégration
+~ La suppression des services
+~ Une centralisation totale
+> Plus les langages divergent, plus il faut d’interprètes.
+
+?! Une fabrique de yaourts produit en continu. Elle achète une petite chocolaterie qui invente dix recettes par mois. Elle veut lui appliquer « la même organisation, puisqu’elle marche ». Conseillez-la avec trois auteurs.
+> **Woodward.** Les technologies diffèrent : production continue contre petites séries. La même structure n’a pas de raison de convenir.
+> **Burns et Stalker.** Les yaourts vivent dans un marché plutôt stable, donc réglé. Le chocolat créatif vit de nouveautés : une structure organique.
+> **Lawrence et Lorsch.** Il faut accepter des différences de rythme et de règles, puis créer des liens : achats communs, une réunion mensuelle, une personne de liaison.
+> **Conseil.** Mettre en commun l’hygiène, les achats de lait et la paie. Laisser la recette, les horaires et la vitrine aux chocolatiers.
+> **Nuance.** Child rappelle que la direction garde un choix. Si elle uniformise tout, elle doit savoir ce qu’elle détruit.
+
+= Facteurs de contingence : Éléments qui influencent la structure adaptée : taille, technologie, environnement, stratégie, âge.
+= Différenciation (Lawrence et Lorsch) : Différences de buts, de temps et de langage entre services.
+= Intégration (Lawrence et Lorsch) : Qualité de la collaboration entre des services différents.
+
+!retenir Demandez toujours : quelle taille, quelle technique, quel monde autour, quelle route ? Puis souvenez-vous qu’il reste un choix.
+
+# Quand l’équipe tient le volant | 4
+
+Un visiteur cherche le chef d’atelier d’une usine. On lui montre un tableau. Trois ouvriers y déplacent des étiquettes : « Ici, on se dit qui fait quoi. » Il insiste : « Mais qui décide ? » L’un d’eux regarde l’horloge. « Nous. Avant 8 h 10. »
+
+## L’organisation responsabilisante
+
+Elle donne aux équipes une vraie part de décision : planning, qualité, recrutement, amélioration. On dit aussi **autonomie**, **entreprise libérée** (Isaac **Getz**), **organisation opale** (Frederic **Laloux**, 2014).
+
+| Principe | En pratique |
+| Une raison d’être claire | « Garder les gens chez eux, autonomes » |
+| Des équipes de petite taille | Dix à douze personnes |
+| Des informations partagées | Les coûts, visibles par tous |
+| Des règles de décision | On demande conseil avant de trancher |
+| Un responsable au service de l’équipe | Il aide, il ne dicte pas |
+
+## Trois histoires, sans maquillage
+
+| Entreprise | Ce qui est intéressant | À regarder de près |
+| **Buurtzorg**, soins à domicile, Pays-Bas | Des équipes d’infirmières organisent seules leurs soins, avec un siège très petit | Un métier de professionnels qualifiés, un financement particulier |
+| **Haier**, électroménager, Chine | Des milliers de petites unités se comportent comme des entreprises | Une forte concurrence interne |
+| **Michelin**, pneus, France | Une démarche de responsabilisation testée pendant près de dix ans dans ses usines | Le rôle des chefs d’équipe change beaucoup |
+
+## La face cachée
+
+Des chercheurs ont montré plusieurs risques.
+
+- **Pression entre collègues.** James **Barker** (1993) décrit des équipes autonomes plus sévères que l’ancien chef.
+- **Fatigue** : décider est un travail.
+- **Inégalités** : ceux qui parlent bien dirigent sans le dire.
+- **Désarroi des managers**, qui perdent un rôle sans en trouver un autre.
+- **Fragilité** : tout dépend parfois d’un dirigeant convaincu. S’il part, le vent tourne.
+
+!attention « Libérer » une entreprise en supprimant les chefs d’équipe et leurs salaires, sans temps ni formation pour les autres, ce n’est pas de l’autonomie. C’est une économie avec une affiche.
+
+## Une montée en cinq marches
+
+%flux Avancer par degrés : Informer > Consulter > Décider ensemble > Confier > Laisser proposer les règles
+
+Grand Vent a confié à trois équipes leurs horaires. Puis l’achat du petit matériel. Puis la formation des nouveaux. La sécurité reste une règle commune, discutée, mais non négociable.
+
+? Dans une équipe sans chef, deux personnes éloquentes décident de tout. Que faut-il créer ?
++ Une règle de parole et de décision écrite, avec des rôles qui tournent
+~ Rien, c’est naturel
+~ Un chef choisi parmi ces deux personnes
+> L’absence de règles ne supprime pas le pouvoir. Elle le rend invisible.
+
+?! Une entreprise de nettoyage veut rendre ses équipes autonomes. Salariés à temps partiel, travail de nuit, six langues parlées. Proposez une démarche honnête en quatre étapes et une limite.
+> **1. Commencer par le salaire et le temps.** Les échanges d’équipe sont payés. Personne ne « s’autonomise » gratuitement à 5 h du matin.
+> **2. Choisir un premier sujet concret** : la répartition des étages et des machines, avec des images plutôt qu’un long texte.
+> **3. Une règle de décision simple.** On propose, chacun peut poser une objection, on essaie deux semaines. Un animateur change tous les deux mois.
+> **4. Un responsable joignable la nuit** pour les problèmes de sécurité, de violence ou de matériel.
+> **Limite.** L’autonomie ne compense pas une cadence trop forte. Si le contrat vendu au client prévoit trop peu d’heures, c’est là qu’il faut agir.
+
+= Organisation responsabilisante : Organisation qui confie aux équipes une vraie part de décision et de contrôle.
+= Entreprise libérée : Démarche qui réduit le contrôle hiérarchique pour laisser les salariés décider, selon Getz.
+= Contrôle par les pairs : Pression exercée par les collègues pour faire respecter les normes de l’équipe.
+
+!retenir L’autonomie demande plus d’organisation que l’obéissance. Il faut un but, des moyens, une règle, et le droit de ne pas être seul.
+
+# L’idée de Marcelle | 4
+
+Marcelle a imaginé un sac fait de vieilles voiles. Elle l’a montré à trois responsables. « Joli. » « Intéressant. » « On en reparle. » Elle l’a donné à sa sœur. Au marché, onze personnes ont voulu acheter la sœur, enfin, le sac.
+
+## L’intrapreneuriat
+
+Un **intrapreneur** porte un projet nouveau **à l’intérieur** de l’organisation, avec ses moyens et sous sa protection. Le mot a été diffusé par Gifford **Pinchot** dans les années 1980.
+
+| Entrepreneur | Intrapreneur |
+| Risque son argent | Risque surtout sa carrière et son temps |
+| Cherche des moyens | Doit obtenir ceux de la maison |
+| Décide seul | Doit convaincre |
+| Garde le bénéfice | Le partage, si l’accord est clair |
+
+## Pourquoi les bonnes idées meurent
+
+%flux Le couloir des idées perdues : Une idée > « Intéressant » > Une réunion > Un autre sujet > Le silence
+
+L’organisation est bâtie pour **répéter** ce qui marche. L’idée neuve dérange les budgets, les objectifs, les agendas. Personne n’est contre. Personne n’est pour.
+
+## Lui faire de la place
+
+1. **Du temps** : quelques heures protégées par mois.
+2. **Une petite somme** sans grand dossier : 2 000 €.
+3. **Un parrain** qui peut ouvrir des portes.
+4. **Un test réel**, vite, avec de vrais clients.
+5. **Le droit de s’arrêter** sans honte.
+6. **Un accord écrit** : que devient la personne si cela réussit, et si cela échoue ?
+
+Le sixième point est toujours le dernier évoqué. Il devrait être le premier.
+
+## Innovation ouverte
+
+Henry **Chesbrough** (2003) propose de faire entrer les idées de l’extérieur et de laisser sortir celles que l’on n’exploite pas : partenariats avec des écoles, des clients, des jeunes entreprises. Eric **von Hippel** a montré que beaucoup d’innovations viennent des **utilisateurs avancés** eux-mêmes, qui bricolent ce dont ils ont besoin.
+
+!scene [Le premier sac] Marcelle a reçu deux demi-journées par semaine, 1 500 € et Sidonie comme marraine. En trois mois, 210 sacs vendus à 65 €. On lui a demandé si elle voulait diriger une équipe. « Non. Je veux que mon nom soit cousu dedans, et former la suivante. » Elle a obtenu les deux, et une prime. L’intrapreneuriat n’est pas toujours une échelle. C’est parfois une étiquette.
+
+? Un salarié passe ses week-ends sur un projet utile à l’entreprise. Personne ne lui a parlé de ses droits. Quel est le premier risque ?
++ Un sentiment d’injustice si le projet réussit
+~ Trop de reconnaissance
+~ Une culture trop forte
+> Adams nous attend au tournant. Un accord simple au début évite un procès à la fin.
+
+?! Une compagnie d’assurance lance une boîte à idées. En un an : 340 idées, 2 réalisées, une grande lassitude. Expliquez, puis dessinez un nouveau dispositif en cinq règles.
+> **Explication.** L’entreprise a demandé des idées, pas prévu de moyens. Chaque silence est un refus sans politesse. L’an prochain, la boîte recevra des tickets de bus.
+> **1. Une question précise** chaque trimestre : « Comment répondre plus vite après une inondation ? »
+> **2. Une réponse à chacun sous quinze jours**, avec une raison.
+> **3. Cinq projets choisis**, avec 3 000 € et une demi-journée par semaine pour leurs auteurs.
+> **4. Un essai auprès de vrais clients en deux mois**, puis on continue ou on arrête.
+> **5. Une page publique** qui montre les réussites, les abandons et ce que l’on a appris.
+> **Moins d’idées, plus de suite.** Le ratio à suivre n’est pas le nombre d’idées reçues, c’est la part de celles qui ont eu une réponse et un essai.
+
+= Intrapreneuriat : Fait d’entreprendre à l’intérieur d’une organisation existante.
+= Innovation ouverte : Démarche qui fait circuler les idées entre l’entreprise et l’extérieur, selon Chesbrough.
+= Utilisateur avancé : Client en avance sur les autres, qui adapte ou invente ses propres solutions, selon von Hippel.
+
+!retenir Une idée ne meurt pas d’un non. Elle meurt de trois « intéressant ». Donnez-lui du temps, un parrain, un test, et un accord écrit.
+
+# La maison qui grince | 4
+
+La nuit, une vieille maison grince. Ce n’est pas un défaut : le bois travaille. Une organisation grince aussi. Entre l’ordre et l’invention. Entre le siège et le terrain. Entre aujourd’hui et demain. Le silence complet serait plus inquiétant.
+
+## Quatre grincements normaux
+
+| Tension | Trop d’un côté | Trop de l’autre |
+| Autonomie et contrôle | Chacun fait sa loi | Plus personne n’ose |
+| Court terme et long terme | On brûle les meubles pour se chauffer | On rêve, et la banque appelle |
+| Standard et sur mesure | Clients oubliés | Coûts qui explosent |
+| Stabilité et changement | Fossile | Vertige |
+
+On ne **résout** pas ces tensions. On les règle, comme une voile, à chaque changement de vent.
+
+## Reconnaître une structure fatiguée
+
+| Signe | Cause possible |
+| Les décisions remontent toutes | Trop de centralisation, manque de confiance |
+| Deux services font la même chose | Frontières floues |
+| Les réunions préparent d’autres réunions | Trop de liaisons, pas de décideur |
+| Le client raconte trois fois son histoire | Cloisons |
+| Les nouveaux ne savent pas à qui parler | Formalisation trop faible |
+| Tout le monde contourne la procédure | Formalisation inutile |
+
+## Faut-il réorganiser ?
+
+Changer l’organigramme donne une impression d’action. Mais on perd pendant des mois les relations informelles qui faisaient tourner la maison. Avant de déplacer les cloisons, essayez trois réparations plus légères.
+
+1. Dire **qui décide** quoi.
+2. Créer **un rendez-vous** entre deux services qui s’ignorent.
+3. **Supprimer** une règle, un rapport ou une réunion.
+
+Si le bruit continue, dessinez alors une nouvelle structure. Et dites ce qui ne changera pas.
+
+!exemple [La réunion du jeudi] Dix-huit personnes, deux heures, chaque jeudi. Rosalie calcule : 36 heures par semaine, presque un emploi. Elle propose d’arrêter un mois « pour voir ». Résultat : deux sujets manquent, seize personnes sourient. On garde vingt minutes à cinq. Coût de la réforme : zéro. Bénéfice : un emploi.
+
+## La structure et les autres pièces
+
+La structure ne travaille jamais seule. Le cadre **7S**, conçu chez McKinsey, relie sept éléments : la stratégie, la structure, les systèmes, les compétences, le style de direction, les personnes, les valeurs partagées. Changez une pièce, les six autres tirent dessus.
+
+? Une directrice change l’organigramme chaque année. Les résultats ne bougent pas. Que lui conseiller d’abord ?
++ Regarder les règles de décision, les incitations et la culture
+~ Une réorganisation plus fréquente
+~ Un organigramme en couleurs
+> On déplace les meubles, mais le toit fuit toujours au même endroit.
+
+?! Un client d’une salle de sport raconte : « J’ai signalé la douche froide à l’accueil, au coach et par courriel. Trois semaines. Chacun m’a dit que ce n’était pas lui. » Diagnostiquez et réparez sans changer l’organigramme.
+> **Diagnostic.** Frontières claires pour les services, invisibles pour le client. L’information ne circule pas entre l’accueil, les coachs et la technique. Personne n’est propriétaire du problème : dilution de responsabilité.
+> **Réparation.** Une règle : « Celui qui reçoit le problème le garde jusqu’à la réponse. » Un tableau commun, avec une ligne par problème, un nom, une date. Un pouvoir : l’accueil peut appeler un plombier jusqu’à 200 €. Un geste : prévenir le client quand c’est réparé.
+> **Mesure.** Le délai entre le signalement et la réponse au client. Pas le nombre de réunions sur les douches.
+
+= Cadre 7S : Outil qui relie stratégie, structure, systèmes, compétences, style, personnes et valeurs partagées.
+= Tension organisationnelle : Exigence double et durable, que l’on règle sans la faire disparaître.
+
+!retenir Une maison qui grince vit. Écoutez où, réparez léger, et n’abattez un mur qu’après avoir vérifié ce qu’il porte.
+
+# Atelier : la troupe des Lunes Rousses | 4
+
+Quarante-cinq minutes, sans ouvrir les chapitres. Prenez trois couleurs : une pour les mots du cas, une pour les auteurs, une pour vos idées.
+
+## Le cas
+
+**Lunes Rousses** est un cirque contemporain. Créé par deux sœurs, Agathe et Blanche, il compte 90 personnes et trois métiers : le spectacle en tournée, une école de cirque pour enfants, des animations pour entreprises. Tout passe par Agathe, qui signe chaque devis. L’école grandit de 25 % par an et refuse des élèves. Les animations gagnent de l’argent, mais empruntent sans prévenir les artistes de la tournée. En mars, un spectacle a commencé avec quarante minutes de retard : l’acrobate était à un séminaire de comptables.
+
+Un consultant propose trois divisions autonomes, chacune avec ses artistes. Blanche craint « de perdre l’âme de la troupe ». Les artistes disent : « On ne sait plus qui est notre chef. »
+
+## Les questions
+
+1. Décrivez la structure actuelle avec Mintzberg.
+2. Que répondre au consultant ?
+3. Proposez une structure, avec un dessin en mots et trois règles.
+
+?! Rédigez vos réponses, puis lisez le corrigé.
+> **1. Structure actuelle.** Une configuration **entrepreneuriale** : le sommet domine, la supervision est directe. Le centre opérationnel est fait de **professionnels** coordonnés par leurs qualifications, avec des valeurs fortes, donc une touche **missionnaire**. Avec 90 personnes et trois métiers, la supervision directe d’Agathe ne suffit plus. C’est la crise d’autonomie de Greiner.
+> **2. Le consultant.** Il a raison sur un point : trois métiers, trois publics, trois rythmes. Chandler dirait que la stratégie s’est diversifiée et que la structure doit suivre. Mais trois divisions complètes, à cette taille, créeraient des doublons et couperaient ce qui fait la valeur, le vivier commun d’artistes. La crainte de Blanche est aussi un argument **stratégique**, pas seulement une émotion.
+> **3. Proposition.** Trois **responsables d’activité**, chacun avec un budget et un résultat : tournée, école, animations. Un **vivier commun** d’artistes, avec une personne qui tient l’unique planning. Des services partagés : paie, technique, communication. Agathe et Blanche au sommet, sur la route et l’âme.
+> **Trois règles.** Le planning commun est la seule source : aucun artiste n’est réservé par téléphone. La tournée est prioritaire les soirs de spectacle. Au-dessous de 5 000 €, le responsable signe seul.
+> **Risque.** La structure devient en partie matricielle : deux voix pour chaque artiste. D’où la nécessité de la première règle, et d’un entretien commun chaque année.
+
+## Votre grille
+
+| Critère | Points |
+| Configuration nommée **et** justifiée par le cas | 4 |
+| Réponse nuancée au consultant | 4 |
+| Structure proposée, claire | 4 |
+| Règles précises | 4 |
+| Auteurs utiles, sans catalogue | 2 |
+| Français, plan | 2 |
+
+!retenir Dans une question de structure, ne dessinez jamais avant d’avoir dit **ce qui coince**. Une boîte de plus n’a encore jamais trouvé un acrobate.
+# Trois mille décisions avant midi | 5
+
+Azélie choisit une chemise, un café, un fournisseur de carbone. La chemise a pris quatre minutes. Le fournisseur aussi. L’un des deux engage 600 000 €. On ne donne pas toujours à une décision le temps qu’elle mérite.
+
+## Décider, c’est quoi ?
+
+**Décider**, c’est choisir entre plusieurs possibilités, puis **engager** des moyens. Sans moyens, on a un souhait. Sans autre possibilité, on a une obligation.
+
+## Trois étages selon Ansoff
+
+Igor **Ansoff** classe les décisions.
+
+| | Stratégique | Administrative | Opérationnelle |
+| Question | Où allons-nous ? | Comment s’organiser ? | Que fait-on aujourd’hui ? |
+| Exemple | Entrer dans les ports | Créer l’unité Bateaux | Planning de mardi |
+| Durée | Longue | Moyenne | Courte |
+| Fréquence | Rare | Parfois | Tous les jours |
+| Retour en arrière | Difficile | Possible | Facile |
+
+## Programmable ou non ?
+
+Herbert **Simon** distingue les décisions **programmables**, répétées, que l’on peut confier à une règle ou une machine, et les **non programmables**, neuves, qui demandent un jugement.
+
+| Programmable | Non programmable |
+| Recommander du fil sous 200 bobines | Changer de matière première |
+| Accepter un retour avant 30 jours | Répondre à une crise |
+
+L’erreur classique : traiter un cas neuf avec la règle des cas habituels.
+
+## Certain, risqué, incertain
+
+| Situation | On connaît… |
+| Certitude | Le résultat |
+| Risque | Les possibles et leurs probabilités |
+| Incertitude | Les possibles, pas les probabilités |
+| Ignorance | Même pas les possibles |
+
+La distinction entre risque et incertitude vient de Frank **Knight** (1921). Un casino vit dans le risque. Un entrepreneur vit dans l’incertitude, avec moins de moquette.
+
+!exemple [Une porte à un sens ou à deux sens] Avant de décider, demandez : « Peut-on revenir en arrière ? » Si oui, décidez vite, essayez, corrigez. Si non, ralentissez, consultez, écrivez. Vendre un sac au marché : porte à deux sens. Vendre l’atelier : une seule, et elle claque.
+
+? Fixer le prix d’une réparation habituelle à partir d’une grille est une décision…
++ Opérationnelle et programmable
+~ Stratégique et non programmable
+~ Administrative et incertaine
+> Une bonne grille libère du temps pour les décisions qui n’en ont pas.
+
+?! Classez, puis dites combien de temps y consacrer : 1. racheter un concurrent ; 2. remplacer un salarié malade demain ; 3. passer à la semaine de quatre jours dans un service ; 4. répondre à une rumeur dangereuse.
+> **1.** Stratégique, non programmable, presque irréversible. Des semaines, plusieurs avis, une étude contradictoire.
+> **2.** Opérationnelle, programmable si une règle existe. Dix minutes.
+> **3.** Administrative, non programmable la première fois, mais **réversible**. Un essai de trois mois vaut mieux que six mois de débats.
+> **4.** Peut devenir stratégique. Une heure pour les premiers faits et le premier message, puis des nouvelles régulières.
+> **Leçon.** Le temps ne dépend pas de l’émotion du moment. Il dépend de l’enjeu et du retour possible.
+
+= Décision : Choix entre plusieurs possibilités, suivi d’un engagement de moyens.
+= Décision programmable : Décision répétée que l’on peut traiter par une règle, selon Simon.
+= Décision non programmable : Décision nouvelle qui demande un jugement, selon Simon.
+= Décision administrative : Décision sur l’organisation des moyens, entre stratégie et quotidien, selon Ansoff.
+
+!retenir Quel enjeu ? Quelle nouveauté ? Quel retour possible ? Trois questions, avant même de commencer à choisir.
+
+# Le cerveau n’a pas de rayon infini | 5
+
+Vous achetez du dentifrice. Il y en a cinquante-trois. Lisez-vous toutes les compositions ? Non. Vous prenez celui qui « ira bien ». Félicitations : vous venez d’appliquer la théorie d’un prix Nobel.
+
+## Le modèle de la raison parfaite
+
+L’économie classique imagine un décideur qui connaît **toutes** les options, **toutes** leurs conséquences, classe ses préférences et choisit la **meilleure**.
+
+%flux La raison parfaite : Problème clair > Toutes les options > Toutes les conséquences > La meilleure
+
+Utile pour réfléchir. Introuvable au supermarché.
+
+## La rationalité limitée
+
+Herbert **Simon** (1947, 1957) observe de vrais dirigeants. Leur raison est réelle, mais **limitée** par trois choses.
+
+| Limite | Conséquence |
+| Une information incomplète et coûteuse | On choisit avec ce que l’on a |
+| Une attention réduite | On examine deux ou trois options |
+| Des buts parfois flous | On découvre ce que l’on veut en cherchant |
+
+On ne cherche donc pas l’option **optimale**. On s’arrête à la première option **satisfaisante**, qui dépasse un seuil. Simon invente un mot anglais, « satisficing », mélange de « satisfaire » et « suffire ».
+
+## IMC : intelligence, modélisation, choix
+
+| Étape | Question | Piège |
+| Intelligence | Y a-t-il un problème ? Lequel ? | Résoudre le mauvais |
+| Modélisation | Quelles solutions possibles ? | N’en voir qu’une |
+| Choix | Laquelle est satisfaisante ? | Choisir avant de comparer |
+| Bilan | Qu’a-t-elle donné ? | L’oublier |
+
+Les trois premières lettres donnent **IMC**. Simon ajoute lui-même l’évaluation. Et l’on **revient** souvent en arrière : en comparant des solutions, on découvre que la question était mal posée.
+
+!scene [Le problème de l’ascenseur] Dans un immeuble, on se plaint que l’ascenseur est lent. Un devis propose un nouveau moteur, 180 000 €. Une gardienne pose un miroir dans l’entrée. Les plaintes cessent. Le problème n’était pas la lenteur. C’était l’**ennui**. L’histoire est peut-être une légende du métier, mais la leçon ne l’est pas : bien poser le problème vaut parfois un moteur.
+
+? Une entreprise compare trois logiciels, choisit le premier qui remplit ses cinq conditions et arrête de chercher. Comment Simon le dirait-il ?
++ Elle a choisi une solution satisfaisante
+~ Elle a optimisé
+~ Elle n’est pas rationnelle
+> Elle est rationnelle, dans ses limites. Continuer à chercher coûterait aussi quelque chose.
+
+?! Appliquez IMC, avec bilan, à ce cas : « Nos livraisons sont en retard un jour sur trois. Achetons un deuxième camion. »
+> **Intelligence.** « Acheter un camion » est une solution déguisée en problème. On observe dix retards. Sept partent en retard de l’entrepôt, car les colis ne sont pas prêts à 9 h. Le vrai problème est la préparation.
+> **Modélisation.** Trois options : préparer la veille au soir, décaler la tournée à 10 h 30 en prévenant les clients, embaucher une personne le matin. Le camion reste une quatrième option.
+> **Choix.** Conditions : moins de 5 % de retard, moins de 15 000 € par an, pas de nuit. La préparation la veille, avec une prime d’horaire, les remplit.
+> **Bilan.** Après six semaines, mesurer les retards et demander l’avis des préparateurs. Si les retards restent au-dessus de 5 %, reprendre à l’étape I.
+
+= Rationalité limitée : Rationalité réelle mais bornée par l’information, l’attention et le temps, selon Simon.
+= Solution satisfaisante : Première option qui dépasse les conditions fixées, selon Simon.
+= Modèle IMC : Étapes de la décision selon Simon : intelligence, modélisation, choix.
+
+!retenir On ne choisit pas le meilleur dentifrice du monde. On fixe ses conditions, on prend le premier qui les remplit, et l’on va vivre.
+
+# La réunion et la poubelle | 5
+
+Quinze heures. On devait choisir un logiciel. On a parlé du parking, d’un ancien client, de la dépression de l’imprimante. À 16 h 55, quelqu’un a son train. On vote. On a choisi un logiciel. Personne ne saura jamais pourquoi.
+
+## Quand la raison ne suffit plus à expliquer
+
+| Modèle | Auteurs | L’image |
+| Raison limitée | Simon | Un chercheur pressé |
+| Politique interne | Cyert et March (1963) ; Allison (1971) | Une négociation |
+| Petits pas | Lindblom (1959) | Un marcheur dans le brouillard |
+| Poubelle | Cohen, March et Olsen (1972) | Une corbeille à papier |
+| Émergence | Mintzberg | Un potier devant sa terre |
+
+## Cyert et March : une coalition qui marchande
+
+Richard **Cyert** et James **March** décrivent l’entreprise comme une **coalition** de groupes aux buts différents.
+
+- Le conflit n’est jamais vraiment résolu : on traite les buts **l’un après l’autre**.
+- On cherche une solution **près du problème** et près de ce que l’on connaît.
+- On évite l’incertitude par des règles et des accords.
+- Un surplus de moyens, le **slack**, achète la paix : un budget de plus, un bureau de plus.
+
+## Lindblom : l’art de se débrouiller
+
+Charles **Lindblom** observe que l’on change peu à la fois, en comparant avec la situation d’hier. C’est l’**incrémentalisme**. Prudent, réversible, démocratique. Mais avec de petits pas, on ne traverse pas un ravin.
+
+## La poubelle de Cohen, March et Olsen
+
+Dans certaines organisations, les buts sont flous, les méthodes mal connues, et les participants vont et viennent. Quatre courants se croisent alors, un peu au hasard.
+
+%matrice Ce qui flotte dans la poubelle : Des problèmes = qui cherchent une solution > Des solutions = qui cherchent un problème > Des participants = qui ont un train > Des occasions de choisir = réunions, dates, budgets
+
+Une décision naît quand ils se rencontrent. Les auteurs parlaient d’universités. Beaucoup de gens y ont reconnu leur bureau.
+
+!attention Ce modèle ne dit pas « tout est absurde ». Il dit que le **moment** et les **présents** comptent. Conséquence pratique : si votre sujet est important, choisissez l’heure, les personnes et la question. Sinon, le train de 17 h les choisira.
+
+? Un service achète un robot parce que le budget doit être dépensé avant décembre, puis cherche à quoi il pourrait servir. Quel modèle ?
++ La poubelle : une solution cherche son problème
+~ La raison limitée
+~ L’incrémentalisme
+> Le robot a trouvé une occasion : la fin de l’année. Son problème viendra plus tard. Peut-être.
+
+?! Expliquez avec deux modèles différents la même décision : « Le lycée construit un gymnase plutôt qu’une bibliothèque. »
+> **Lecture politique.** Le proviseur veut attirer des élèves, le maire veut une inauguration, les professeurs de sport sont unis, la documentaliste est seule. Le gymnase gagne parce que la coalition est plus forte. En échange, on promet des livres neufs : le surplus achète la paix.
+> **Lecture par la poubelle.** Une subvention régionale pour le sport se termine en juin. Un architecte avait un plan de gymnase dans son tiroir. La réunion sur la bibliothèque est annulée à cause de la neige. Problème, solution, date et personnes se sont croisés.
+> **Comparaison.** La première explique par des **intérêts**, la seconde par des **rencontres**. Une bonne analyse vérifie les faits avant de choisir, et admet souvent un mélange.
+
+= Coalition : Ensemble de groupes aux buts différents qui négocient dans une organisation, selon Cyert et March.
+= Surplus organisationnel (slack) : Moyens en plus du nécessaire, qui amortissent les conflits et les chocs.
+= Incrémentalisme : Décision par petits pas, comparés à la situation actuelle, selon Lindblom.
+= Modèle de la poubelle : Décision née de la rencontre de problèmes, solutions, participants et occasions.
+
+!retenir Avant de dire « c’est irrationnel », demandez : qui négociait, qui marchait à petits pas, et qui avait un train ?
+
+# Les raccourcis qui font tomber | 5
+
+Une étude montre à des juges expérimentés deux dossiers semblables. Avant, on leur fait lancer un dé. Le dé change leur chiffre. Ce sont des juges. Et nous, avec notre horoscope ?
+
+## Deux vitesses
+
+Daniel **Kahneman**, avec Amos **Tversky**, décrit deux façons de penser. Le **système 1** est rapide, automatique, plein d’intuitions. Le **système 2** est lent, attentif, et vite fatigué. Le premier conduit la voiture. Le second est sur le siège passager et croit qu’il conduit.
+
+Un raccourci s’appelle une **heuristique**. Elle est souvent très utile. Quand elle nous trompe toujours du même côté, on parle de **biais**.
+
+## Dix biais utiles au bureau
+
+| Biais | Ce qui se passe | Antidote |
+| Confirmation | On cherche ce qui nous donne raison | Chercher la preuve contraire |
+| Ancrage | Le premier chiffre colle | Écrire son estimation avant |
+| Disponibilité | Le souvenir frappant semble fréquent | Compter |
+| Excès de confiance | « J’en suis sûr à 100 % » | Comparer avec ses anciens paris |
+| Coûts passés | « On a déjà tant dépensé ! » | « Si nous arrivions aujourd’hui ? » |
+| Statu quo | Ne rien changer paraît gratuit | Chiffrer l’inaction |
+| Aversion aux pertes | Perdre 10 fait plus mal que gagner 10 ne plaît | Présenter les deux faces |
+| Cadrage | 90 % de réussite ou 10 % d’échec ? | Reformuler |
+| Récit après coup | « Je le savais ! » | Relire ses notes d’avant |
+| Survivants | On n’écoute que ceux qui ont réussi | Chercher les disparus |
+
+## Les coûts passés, ou l’avion trop beau
+
+%flux L’escalade : On investit > Cela va mal > Arrêter serait avouer > On investit encore
+
+Barry **Staw** a étudié cette **escalade de l’engagement**. Plus on se sent responsable du premier choix, plus on s’y accroche. Remède : la personne qui décide de continuer ne doit pas être celle qui a commencé.
+
+## L’autopsie avant la mort
+
+Gary **Klein** propose un exercice de dix minutes, le **pré-mortem**. On imagine : « Nous sommes dans un an, le projet est un désastre. Pourquoi ? » Chacun écrit. L’esprit devient soudain très inventif. Il voit tout ce qu’il n’osait pas dire.
+
+!exemple [Le désastre imaginaire] Avant d’ouvrir l’unité Bateaux, Azélie fait l’exercice. Onze réponses. Trois se ressemblent : « Ysaline s’est épuisée. » Personne n’en avait parlé. On ajoute une adjointe au projet. Un an plus tard, le désastre reste imaginaire. C’est le meilleur endroit pour lui.
+
+? « Nous avons déjà dépensé 400 000 €, nous ne pouvons pas arrêter ! » Quelle question poser ?
++ « Si nous commencions aujourd’hui, mettrions-nous la suite de l’argent ? »
+~ « Combien avons-nous déjà payé, exactement ? »
+~ « Qui est coupable ? »
+> Les 400 000 € sont partis dans les deux cas. Seul l’avenir se décide.
+
+?! Trouvez au moins quatre biais dans ce récit : « J’ai choisi Lucas pour le poste. Il vient de mon école, comme les deux meilleurs que je connaisse. J’ai senti en dix secondes que c’était lui. Il demandait 48 000 €, j’ai donc été content de l’avoir à 45 000 €. Son dernier projet a échoué, mais c’était sûrement la faute du marché. »
+> **Affinité et stéréotype.** « Mon école » n’est pas une compétence.
+> **Survivants et petit échantillon.** Deux bons anciens élèves. Et les autres ?
+> **Première impression, halo.** Dix secondes ont coloré tout l’entretien.
+> **Ancrage.** Le salaire est jugé par rapport à 48 000 €, pas par rapport à la grille du poste.
+> **Confirmation et attribution.** L’échec est excusé parce qu’il contredit l’intuition.
+> **Antidotes.** Les mêmes questions pour tous, une note par critère avant de discuter, un exercice proche du vrai travail, deux personnes qui notent séparément.
+
+= Heuristique : Raccourci de pensée, rapide et souvent utile.
+= Biais cognitif : Erreur régulière de jugement, dans une direction prévisible.
+= Biais de confirmation : Tendance à chercher et retenir ce qui confirme son avis.
+= Escalade de l’engagement : Poursuite d’un mauvais choix à cause de ce que l’on y a déjà mis, selon Staw.
+= Pré-mortem : Exercice qui imagine l’échec d’un projet avant son lancement pour en trouver les causes.
+
+!retenir Votre intuition a de l’expérience. Remerciez-la, écoutez-la, puis demandez-lui ses preuves.
+
+# La machine a un avis | 5
+
+Un logiciel classe les réparations par urgence. Il donne 12 % à une voile de bateau. Marcelle passe le doigt sur la toile. « Celle-ci, tout de suite. » Le logiciel n’avait pas de doigt. Marcelle, elle, n’avait pas lu les huit mille dossiers. Devinez ce qu’il fallait faire.
+
+## Ce que l’intelligence artificielle change dans la décision
+
+| Étape de Simon | Ce qu’elle apporte | Ce qu’elle n’apporte pas |
+| Intelligence | Repérer un signal dans des milliers de lignes | Savoir ce qui **mérite** d’être un problème |
+| Modélisation | Proposer dix options | Vérifier qu’elles sont vraies et permises |
+| Choix | Calculer un score | Porter la responsabilité |
+| Bilan | Mesurer vite | Entendre ce que l’on n’a pas mesuré |
+
+En 2025, **18 %** des entreprises françaises de dix salariés ou plus utilisaient au moins une technologie d’IA, selon l’Insee. La taille compte beaucoup.
+
+%barres Entreprises utilisant l’IA en France en 2025, selon l’Insee : 10 à 49 salariés 15 % > 50 à 249 salariés 31 % > 250 salariés et plus 58 %
+
+## Trois erreurs humaines face à la machine
+
+1. **La croire trop** : le biais d’automatisation. « C’est l’ordinateur qui le dit. »
+2. **La rejeter trop vite** après une seule erreur, alors qu’on pardonne dix fautes à un collègue.
+3. **S’y habituer** : on ne sait plus faire sans elle. Le jour de la panne, l’atelier est muet.
+
+## Les données ont une mémoire
+
+Un système entraîné sur d’anciennes embauches apprend aussi les anciennes **préférences**. Si l’on recrutait peu de femmes, il apprend à en recruter peu. Très vite. Sans mauvaise intention, et sans remords.
+
+Le **règlement européen** sur l’IA classe les usages selon leur risque. Trier des candidats fait partie des usages à **haut risque**, avec des obligations de contrôle humain, de qualité des données et de documentation, applicables à partir du 2 décembre 2027 après le report décidé en 2026. Le droit des données personnelles limite déjà les décisions entièrement automatiques qui touchent fortement une personne.
+
+!attention Demandez toujours à un outil : d’où viennent tes données, à quoi te trompes-tu, qui te contrôle, qui peut te contredire, qui répond si tu fais du mal ? Une machine ne signe pas. Quelqu’un signe pour elle.
+
+## Un partage du travail
+
+%matrice Qui décide ? : Fréquent et peu grave = la machine, avec contrôles > Fréquent et grave = la machine propose, l’humain décide > Rare et peu grave = une règle simple > Rare et grave = des humains, avec des données
+
+!exemple [Le doigt et les huit mille dossiers] Grand Vent a changé l’écran. Le logiciel classe. La couturière voit le score **et** ses raisons. Elle peut le corriger en deux gestes et dire pourquoi. Chaque mois, on regarde les désaccords : tantôt la machine apprend de Marcelle, tantôt Marcelle découvre une série de fils défectueux. Une équipe curieuse vaut mieux que deux experts vexés.
+
+? Un médecin valide toutes les propositions d’un logiciel en deux secondes chacune. Quel est le problème ?
++ Le contrôle humain existe sur le papier, pas en vrai
+~ Le médecin travaille vite
+~ Le logiciel devrait décider seul
+> Contrôler demande du temps, des informations et le droit de dire non.
+
+?! Une banque veut accorder les petits crédits avec un score automatique. Rédigez cinq règles de décision responsables.
+> **1. Explication.** Tout refus indique ses principales raisons, en mots simples.
+> **2. Recours.** Le client peut demander qu’une personne réexamine son dossier, avec le pouvoir de changer la réponse.
+> **3. Vérification.** On compare chaque trimestre les refus selon l’âge, le lieu, le sexe. Un écart inexpliqué suspend le modèle.
+> **4. Données.** On n’utilise que des informations utiles et permises, connues du client.
+> **5. Responsable.** Une personne nommée répond du système devant la direction et peut l’arrêter.
+> **Mesure de réussite.** Pas seulement la vitesse et les impayés, mais aussi les réclamations et les bonnes personnes refusées par erreur.
+
+= Biais d’automatisation : Tendance à suivre une machine sans vérifier.
+= Biais algorithmique : Injustice reproduite par un système à cause de ses données ou de sa conception.
+= Contrôle humain : Possibilité réelle, pour une personne, de comprendre, corriger ou arrêter un système.
+
+!retenir La machine calcule, l’humain répond. Donnez au second le temps, les raisons et le bouton « non ».
+
+# Décider à plusieurs sans finir à minuit | 5
+
+« On décide ensemble ! » a dit quelqu’un de très aimable à 18 h. À 23 h 40, ils ont décidé de se revoir. Une décision collective n’est pas une décision **sans forme**. C’est même celle qui en a le plus besoin.
+
+## Pourquoi associer du monde ?
+
+| Oui, si… | Non, si… |
+| L’information est dispersée | L’urgence est vitale |
+| On aura besoin de l’adhésion | La réponse est déjà décidée |
+| Le sujet est complexe | Une règle claire existe |
+| Les conséquences touchent le groupe | L’enjeu est minuscule |
+
+## Cinq façons de conclure
+
+| Règle | Comment | Avantage | Limite |
+| Majorité | On vote | Rapide | Des perdants |
+| Unanimité | Tous d’accord | Forte adhésion | Un seul bloque |
+| Consensus | On cherche ce qui convient à presque tous | Riche | Long, flou |
+| Consentement | « Aucune objection grave ? » | Rapide et prudent | Demande de l’habitude |
+| Décision après conseil | Une personne décide, après avoir demandé avis | Claire | Demande de l’honnêteté |
+
+Avec le **consentement**, la question change. Non plus « Est-ce la meilleure idée ? », mais « Est-ce assez **bon** pour essayer, et assez **sûr** pour ne casser personne ? » On retrouve Simon, assis en cercle.
+
+## Quatre-vingts minutes bien utilisées
+
+%flux Une réunion de décision : Question écrite 5 min > Faits 15 min > Idées seul 10 min > Débat 30 min > Choix 10 min > Qui fait quoi 10 min
+
+La phase « seul » paraît bizarre. Elle est la plus utile. Des études montrent que des personnes qui cherchent d’abord **séparément** produisent plus d’idées qu’un groupe qui parle tout de suite.
+
+!scene [Le bol et la cuillère] Rosalie anime les réunions difficiles avec un bol et une cuillère en bois. Celui qui parle tient la cuillère. Quand il a dit la même chose trois fois, quelqu’un tapote le bol. On rit, on avance. Anselme, vexé la première fois, a demandé où l’on pouvait acheter un bol plus grand.
+
+## Débattre comme des adultes
+
+- L’**avocat du diable** : une personne attaque l’idée, à tour de rôle.
+- Les **six chapeaux** d’Edward **de Bono** : on regarde ensemble les faits, puis les émotions, les risques, les avantages, les idées, la méthode.
+- Le **vote pondéré** : chacun répartit dix points.
+
+## Négocier la fin
+
+Une décision se termine par quatre mots : **quoi, qui, quand, comment on saura**. Une décision qui n’en a que trois reviendra vous voir.
+
+? Une équipe veut l’unanimité sur la couleur des murs. Trois mois ont passé. Que lui proposez-vous ?
++ Le consentement, avec un essai sur un seul mur
+~ Un consultant en couleur
+~ Un comité de réflexion
+> Enjeu petit, retour possible : on essaie. La peinture n’est pas un traité.
+
+?! Votre groupe de travail doit choisir un sujet de projet. Cinq personnes, cinq idées, quarante-cinq minutes. Rédigez le déroulé exact.
+> **0 à 5 min.** On écrit la question et les conditions : faisable en huit semaines, utile à quelqu’un, avec des données accessibles.
+> **5 à 10 min.** Chacun écrit deux avantages et un risque de **chaque** idée, en silence.
+> **10 à 20 min.** Deux minutes par idée, présentée par quelqu’un d’autre que son auteur. Cela calme beaucoup de fierté.
+> **20 à 32 min.** Débat sur les deux idées qui remplissent le mieux les conditions.
+> **32 à 38 min.** Tour de consentement sur la première : « Quelqu’un voit-il une objection grave ? » On améliore si besoin.
+> **38 à 45 min.** Quoi, qui, quand, comment on saura. Une photo du tableau à tous.
+
+= Consentement (décision) : Règle selon laquelle une proposition passe si personne n’a d’objection grave.
+= Consensus : Accord large obtenu par la discussion, sans vote.
+= Avocat du diable : Personne chargée de critiquer une proposition pour en révéler les faiblesses.
+
+!retenir Dites la règle du choix **avant** le débat. Pensez seul avant de parler. Finissez avec un nom et une date. Et dormez.
+
+# Atelier : la patinoire de Valrouge | 5
+
+Un cas de décision, quarante minutes. Il a l’air de parler de glace. Il parle surtout de gens.
+
+## Le cas
+
+La petite ville de **Valrouge** a commencé une patinoire en 2023. Budget : 6 millions d’euros. Dépensés : 7,2 millions. Restent 3 millions à trouver. Entre-temps, l’énergie a augmenté. Une étude annonce 400 000 € de perte par an, deux fois plus que prévu.
+
+Le maire a promis la patinoire pendant sa campagne. « Après tout ce qu’on a mis, on ne peut pas s’arrêter. » L’adjoint aux finances a des doutes ; il les a dits à sa femme. Le club de hockey, 90 membres, est au premier rang à chaque réunion. Personne ne connaît l’avis des 11 000 autres habitants. Un cabinet propose un « plan de sauvetage » dont il ferait les travaux.
+
+## Les questions
+
+1. Quels biais et phénomènes de groupe repérez-vous ?
+2. Analysez la décision avec deux modèles.
+3. Conseillez une démarche en trois semaines.
+
+?! Répondez, puis comparez.
+> **1. Biais.** **Coûts passés** : les 7,2 millions servent d’argument, alors qu’ils sont dépensés dans tous les cas. **Escalade** : le maire a promis, arrêter serait avouer. **Disponibilité** : les 90 hockeyeurs sont visibles, les 11 000 autres absents. **Silence** : l’adjoint se tait, premier pas vers la pensée de groupe. Le cabinet a un **conflit d’intérêts** : son plan lui rapporterait les travaux.
+> **2. Deux modèles.** **Simon** : l’étape d’intelligence est ratée. La question « Comment finir ? » a remplacé « De quoi les habitants ont-ils besoin, et à quel prix ? ». Une seule option est étudiée. **Politique** : une coalition formée du maire, du club et du cabinet pousse dans un sens. Les perdants ne sont pas à la table.
+> **3. Trois semaines.** Semaine 1 : un bilan indépendant des coûts **futurs** seulement, publié. Semaine 2 : au moins trois options, par exemple finir en patinoire, transformer en salle de sport sans glace, arrêter et sécuriser. Pour chacune : coût des vingt prochaines années, usagers, énergie, réversibilité. Une consultation où l’on tire aussi au sort des habitants. Semaine 3 : débat public, avocat du diable, vote du conseil, raisons écrites.
+> **Une phrase pour aider le maire.** « Vous aviez promis un lieu où la jeunesse se retrouve. La glace était un moyen. » Cette phrase lui rend une porte de sortie. Sans porte, même un homme raisonnable fonce dans le mur.
+
+## Le petit plus qui rapporte
+
+| Une copie moyenne | Une très bonne copie |
+| Cite cinq biais | Montre **où** dans le texte |
+| Dit : « il faut arrêter » | Compare trois options avec des critères |
+| Oublie les personnes | Trouve une issue digne pour chacun |
+
+!retenir Une bonne analyse de décision regarde trois choses : le **raisonnement**, le **jeu** entre les personnes, et ce que l’on n’a **pas** mis sur la table.
+# Pourquoi obéit-on ? | 5
+
+Un homme en gilet jaune lève la main au milieu de la rue. Quarante voitures s’arrêtent. Il n’est pas policier. Il aide simplement une cane et ses petits. Quarante voitures ont obéi à un tissu fluorescent.
+
+## Pouvoir, autorité
+
+| Mot | Définition simple |
+| **Pouvoir** | Obtenir de quelqu’un ce qu’il n’aurait pas fait de lui-même (Robert **Dahl**) |
+| **Autorité** | Pouvoir reconnu comme juste par ceux qui obéissent |
+| **Influence** | Changer ce que l’autre pense ou veut, sans ordre |
+
+Hannah **Arendt** le résumait ainsi : l’autorité exclut la force. Là où l’on doit forcer, elle a déjà échoué.
+
+## Les trois légitimités de Max Weber
+
+| Autorité | On obéit… | Exemple | Fragilité |
+| Traditionnelle | À la coutume | Le fils du patron, le doyen | Le monde change |
+| Charismatique | À une personne extraordinaire | Un fondateur admiré | Elle s’en va, ou se trompe |
+| Rationnelle et légale | À une règle | Le directeur nommé | La règle devient froide |
+
+Azélie mélange les trois : fondatrice depuis 2009, personne que l’on suit volontiers, présidente selon les statuts. Le jour de son départ, les deux premières partiront avec elle. Il ne restera que les statuts. Weber parlait de **routinisation du charisme** : pour durer, l’élan doit entrer dans des règles et des habitudes.
+
+## Les cinq bases de French et Raven
+
+John **French** et Bertram **Raven** (1959) cherchent d’où vient le pouvoir d’une personne.
+
+| Base | « Je t’écoute parce que… » |
+| Légitimité | …ta fonction te le permet » |
+| Récompense | …tu peux me donner quelque chose » |
+| Contrainte | …tu peux me punir » |
+| Expertise | …tu sais » |
+| Référence | …je t’admire, je veux te ressembler » |
+
+Raven ajoutera l’**information** : « … tu as des faits que je n’ai pas. »
+
+%barres Nombre de personnes qui consultent chacun, une semaine chez Grand Vent : Marcelle 31 > Philibert 24 > Directeur du site 9
+
+Cette mesure imaginaire montre une différence bien réelle : celle entre le **poste** et la **personne**.
+
+? Un stagiaire est le seul à comprendre le nouveau logiciel. Tout le monde l’attend le matin. Quelle base de pouvoir ?
++ L’expertise
+~ La contrainte
+~ La tradition
+> Il a dix-neuf ans, un badge provisoire et un vrai pouvoir. On lui a même gardé un croissant.
+
+?! Une directrice d’école primaire est nommée par l’administration. Une institutrice, là depuis vingt-cinq ans, est écoutée par tous. Décrivez leurs pouvoirs, le risque, et ce que la directrice peut faire le premier mois.
+> **La directrice.** Pouvoir légitime, autorité rationnelle et légale. Un peu de récompense : emploi du temps, budget.
+> **L’institutrice.** Expertise, référence, tradition.
+> **Risque.** Deux centres. Si la directrice combat l’institutrice, elle perdra l’équipe. Si elle l’imite, elle ne dirigera pas.
+> **Premier mois.** Lui demander conseil franchement, devant les autres : « Que dois-je comprendre avant de toucher à quoi que ce soit ? » Lui confier l’accueil des nouveaux enseignants. Garder clairement la décision finale sur le budget et la sécurité. Montrer sa propre compétence sur **un** sujet utile, par exemple régler le toit du préau.
+
+= Pouvoir : Capacité d’obtenir d’une personne ce qu’elle n’aurait pas fait autrement.
+= Autorité rationnelle et légale : Autorité fondée sur des règles et une fonction, selon Weber.
+= Autorité charismatique : Autorité fondée sur les qualités extraordinaires prêtées à une personne, selon Weber.
+= Pouvoir d’expertise : Pouvoir qui vient du savoir reconnu, selon French et Raven.
+= Pouvoir de référence : Pouvoir qui vient de l’admiration ou de l’identification, selon French et Raven.
+
+!retenir Le poste donne une chaise. La compétence, la justice et l’exemple donnent des oreilles. Seule la cane a besoin d’un gilet.
+
+# Celui qui tient la météo | 5
+
+À Port-l’Estran, un vieux marin annonce le temps. Pas de science, pas de badge. Mais aucun bateau ne sort sans passer devant son banc. Un jour, la mairie installe un écran. Il a encore son banc. Plus personne ne s’arrête.
+
+## Le pouvoir est une relation
+
+Pour Michel **Crozier**, le pouvoir n’est pas un objet que l’on possède. C’est une **relation**, déséquilibrée mais jamais à sens unique. Il naît d’une **zone d’incertitude** : quelque chose que les autres ne maîtrisent pas et dont ils ont besoin.
+
+| Source, selon Crozier et Friedberg | Exemple |
+| Un savoir rare | La réparatrice d’une vieille machine |
+| Un lien avec l’extérieur | Celui qui connaît le gros client |
+| L’information et ses canaux | L’assistante du directeur |
+| Les règles et leur usage | Celle qui peut fermer les yeux… ou pas |
+
+%flux Naissance d’un pouvoir : Une incertitude importante > Une personne la maîtrise > Les autres dépendent d’elle > Elle négocie
+
+## Dépendre, c’est donner du pouvoir
+
+Jeffrey **Pfeffer** et Gerald **Salancik** (1978) étendent l’idée aux organisations. C’est la théorie de la **dépendance envers les ressources** : une entreprise se plie à ceux qui contrôlent ce dont elle ne peut se passer. Un client qui fait 60 % des ventes n’a pas besoin de siéger au conseil. Il y est déjà.
+
+| Pour dépendre moins | Exemple |
+| Diversifier | Trois fournisseurs de carbone |
+| Constituer des réserves | Deux mois de fil |
+| Former quelqu’un d’autre | Deux réparateurs par machine |
+| S’allier | Acheter avec un concurrent |
+| Partager l’information | Le carnet du vieux marin, relié et copié |
+
+## Le jeu continue
+
+Quand on supprime une incertitude, le pouvoir **se déplace**. Le logiciel ôte au magasinier son savoir… et donne du pouvoir à qui règle le logiciel. Aucune réforme ne supprime le jeu. Elle change les cartes.
+
+!attention Celui qui garde une information n’est pas forcément méchant. Il a peut-être compris que, sans elle, on l’oublierait. Avant d’exiger le partage, donnez une autre raison d’exister : former, conseiller, signer.
+
+? Une seule personne connaît le mot de passe d’un système vital et refuse de l’écrire. Que faut-il réduire ?
++ La zone d’incertitude, en partageant le savoir et en reconnaissant son rôle
+~ Son salaire
+~ L’importance du système
+> Le risque existe même si elle est honnête : elle peut attraper la grippe.
+
+?! La cantinière d’un collège connaît le régime de chaque enfant allergique. Elle n’a rien noté, « pas le temps ». Elle s’absente demain. Analysez avec Crozier et Pfeffer et Salancik, puis agissez pour demain, puis pour l’année.
+> **Crozier.** Elle maîtrise une incertitude vitale, donc un pouvoir réel, sans doute mal reconnu. « Pas le temps » peut aussi vouloir dire : « Personne ne m’écoute sauf pour cela. »
+> **Pfeffer et Salancik.** Le collège dépend d’une seule ressource. Le risque est énorme.
+> **Demain.** L’appeler ce soir, avec l’infirmière, et écrire la liste ensemble, enfant par enfant, avec les parents. En cas de doute, menu sûr pour tous.
+> **Dans l’année.** Une fiche par enfant, tenue par l’infirmière et la cantinière. Une remplaçante formée par elle, sur du temps payé. Son nom sur le protocole, comme autrice. Elle perd un secret, elle gagne une place.
+
+= Zone d’incertitude : Élément important et mal maîtrisé par les autres, source de pouvoir, selon Crozier.
+= Dépendance envers les ressources : Pouvoir exercé sur une organisation par ceux qui contrôlent ce dont elle a besoin, selon Pfeffer et Salancik.
+
+!retenir Pour trouver le pouvoir, ne cherchez pas le plus grand bureau. Cherchez ce qui s’arrête si une personne est grippée.
+
+# Le jeu de Mintzberg et ses joueurs | 5
+
+Autour de Grand Vent, il y a foule. À l’intérieur : une présidente, des chefs, des experts, des couseuses. À l’extérieur : un fonds, une famille, un syndicat, des clients, la mairie. Chacun tient une ficelle. Curieusement, le cerf-volant vole.
+
+## Deux coalitions
+
+Henry **Mintzberg** (1983) distingue une **coalition interne** et une **coalition externe**.
+
+| Externe | Interne |
+| Propriétaires | Dirigeant |
+| Associés : clients, fournisseurs | Cadres |
+| Syndicats | Analystes |
+| Publics : État, médias, habitants | Opérateurs |
+| Administrateurs | Support |
+| | Idéologie : les croyances communes |
+
+La coalition externe peut être **dominée** par un acteur, **divisée** entre plusieurs, ou **passive**. La coalition interne peut être bureaucratique, personnalisée, idéologique, professionnelle ou politique.
+
+## Six configurations de pouvoir
+
+| Configuration | Qui domine ? | Image |
+| Instrument | Un acteur extérieur | Un outil dans sa main |
+| Système clos | Les managers, pour eux-mêmes | Une boîte fermée |
+| Autocratie | Le chef seul | Un trône |
+| Missionnaire | Les croyances | Un temple |
+| Méritocratie | Les experts | Un laboratoire |
+| Arène politique | Personne | Un ring |
+
+Une même organisation passe de l’une à l’autre. Une jeune entreprise commence souvent en **autocratie**. Elle devient instrument, système clos ou méritocratie. L’arène arrive entre deux saisons.
+
+## Politique : mauvais mot ou outil ?
+
+La **politique interne** désigne les jeux d’influence non officiels. Elle abîme quand elle sert un clan. Elle sert quand elle fait remonter un problème que la hiérarchie refuse d’entendre, ou quand elle prépare un changement utile.
+
+!exemple [La ficelle du fonds] Estran Capital détient 25 %. Il ne commande pas. Mais au conseil, ses deux questions préparent la suite : « Quelle marge en 2028 ? Et si Azélie s’absentait six mois ? » La première inquiète Azélie. La seconde l’empêche de dormir, et la pousse à former une remplaçante. Une bonne coalition externe pose des questions que personne n’ose poser dedans.
+
+? Un club de sport obéit entièrement à son unique sponsor, qui choisit même l’entraîneur. Quelle configuration ?
++ Un instrument
+~ Un système clos
+~ Une arène politique
+> L’acteur extérieur domine. Le club est devenu une partie de sa publicité.
+
+?! Une fondation médicale était dirigée par ses chercheurs. Depuis deux ans, les administrateurs veulent des résultats rapides, la directrice recrute ses proches, les chercheurs publient des lettres ouvertes. Nommez la configuration de départ, celle d’aujourd’hui, et deux sorties possibles.
+> **Départ.** Méritocratie : les experts ont le pouvoir, avec une touche missionnaire.
+> **Aujourd’hui.** Arène politique : coalition externe divisée, dirigeante qui bâtit un clan, experts qui utilisent les médias. Aucun centre stable.
+> **Sortie 1.** Revenir à une méritocratie réglée : un conseil scientifique avec un avis obligatoire, des recrutements sur critères publics.
+> **Sortie 2.** Accepter un pouvoir plus fort des administrateurs, donc un instrument, mais avec une mission écrite et protégée.
+> **Avis.** La première protège mieux ce que l’on vient chercher : une recherche libre. Dans tous les cas, on commence par la confiance : des recrutements transparents, dès lundi.
+
+= Coalition externe : Acteurs hors de l’organisation qui cherchent à l’influencer, selon Mintzberg.
+= Coalition interne : Acteurs dans l’organisation qui agissent sur ses décisions, selon Mintzberg.
+= Configuration de pouvoir : Répartition typique du pouvoir entre coalitions, selon Mintzberg.
+= Arène politique : Configuration où le conflit domine et où personne ne l’emporte durablement.
+
+!retenir Listez les ficelles : dedans, dehors. Regardez laquelle est tendue. C’est elle qui fait tourner le cerf-volant.
+
+# Guide, héros ou jardinier ? | 5
+
+On demande aux salariés de dessiner leur leader. Philibert dessine un phare. Anatole, un capitaine sur un cheval, ce qui pose des problèmes en mer. Marcelle dessine un arrosoir. « On ne tire pas sur les plantes », explique-t-elle.
+
+## Manager et leader
+
+John **Kotter** (1990) les distingue.
+
+| Manager | Leader |
+| Planifie, organise, contrôle | Donne une direction, entraîne |
+| Gère la complexité | Conduit le changement |
+| Fait bien les choses | Cherche les bonnes choses à faire |
+| Nommé | Reconnu |
+
+La même personne peut faire les deux. Une entreprise pleine de visions sans planning s’arrête au premier virage. Une entreprise pleine de plannings sans vision roule très bien, dans la mauvaise direction.
+
+## Un siècle d’idées en un tableau
+
+| Approche | Question | Auteurs | Réponse |
+| Traits | Qui est-il ? | Galton, Stogdill | Quelques traits aident, aucun ne suffit |
+| Comportements | Que fait-il ? | Lewin, Blake et Mouton | Résultat et personnes |
+| Situations | Où est-il ? | Fiedler, Hersey et Blanchard | Cela dépend |
+| Transformation | Que réveille-t-il ? | Burns, Bass | Une envie de se dépasser |
+| Relation | Avec qui ? | Graen (LMX) | Une qualité de lien, variable selon chacun |
+| Service | Pour qui ? | Greenleaf (1970) | Il sert d’abord |
+| Collectif | Et si c’était plusieurs ? | Gronn, Pearce et Conger | Le leadership se partage |
+
+## Le leader serviteur
+
+Robert **Greenleaf** propose un test simple : ceux que l’on sert **grandissent-ils** ? Deviennent-ils plus libres, plus sages, plus autonomes ? L’arrosoir de Marcelle, en somme.
+
+## Attention au charme
+
+Le leader **narcissique** séduit, voit grand et écoute peu. Michael **Maccoby** (2000) rappelle qu’il peut créer de grandes choses et de grands désastres, avec le même sourire. Garde-fous : un conseil qui ose dire non, un proche qui dit la vérité, des règles que le charme ne contourne pas.
+
+!scene [Le phare s’éteint] Un matin, Philibert avait la grippe. On s’attendait au chaos. Il n’est rien arrivé. L’équipe a ouvert, coupé, cousu, fermé. Il est revenu un peu vexé. Azélie lui a servi un café : « C’est la plus belle chose que tu aies construite. » Un bon leader se mesure aussi à ce qui tient **sans** lui.
+
+? Une directrice demande chaque mois à ses équipes : « Qu’est-ce qui vous empêche de bien travailler, et que puis-je enlever ? » Quelle approche ?
++ Le leadership serviteur
+~ L’approche par les traits
+~ Le leadership narcissique
+> Elle utilise son pouvoir pour enlever des pierres du chemin, pas pour monter dessus.
+
+?! « On naît leader, on ne le devient pas. » Rédigez une réponse construite en deux paragraphes, avec trois auteurs.
+> « Certaines dispositions aident, sans doute. L’énergie, l’aisance avec les autres ou la stabilité facilitent la prise de responsabilité, et les premiers travaux ont cherché ces traits. Mais Stogdill a montré dès 1948 que les listes de qualités variaient d’une étude à l’autre et selon les situations. Un même individu entraîne un équipage et ennuie une classe.
+> « Le leadership s’apprend aussi, car il est fait de comportements et de relations. Blake et Mouton décrivent un équilibre, entre résultat et personnes, que l’on peut travailler. Hersey et Blanchard montrent qu’on peut adapter son style à l’autonomie de chacun. Naître avec une voix forte aide à être entendu ; seule l’expérience apprend quand se taire. On ne naît donc pas leader, on naît avec un point de départ. »
+> **Remarque.** La dernière phrase répond à la question. C’est elle que le correcteur emporte.
+
+= Leader : Personne que d’autres suivent parce qu’ils reconnaissent la direction qu’elle propose.
+= Leader serviteur : Leader dont la priorité est de faire grandir ceux qu’il guide, selon Greenleaf.
+= Leadership partagé : Leadership exercé par plusieurs personnes selon les moments et les compétences.
+
+!retenir Le manager tient la route, le leader montre l’horizon, le jardinier fait pousser. Un jour ordinaire demande les trois.
+
+# Quand personne n’ose dire que le roi est nu | 5
+
+Dans une grande entreprise, le président préside le conseil, choisit les administrateurs, qui fixent son salaire, qu’il trouve raisonnable. Une nouvelle administratrice pose une question. On lui propose un petit gâteau.
+
+## L’enracinement
+
+Le **dirigeant enraciné** agit pour devenir difficile à remplacer. Andrei **Shleifer** et Robert **Vishny** (1989) ont analysé ces stratégies.
+
+| Moyen | Comment |
+| Investissements « sur mesure » | Des projets que lui seul comprend |
+| Réseau | Des proches aux postes clés |
+| Information | Des rapports trop longs, trop tard |
+| Contrats | Des indemnités de départ énormes |
+| Popularité | Il devient le visage de la marque |
+
+Ce n’est pas toujours mauvais : un dirigeant protégé peut oser le long terme. Mais sans contre-pouvoir, l’erreur grandit en silence.
+
+## Les contre-pouvoirs
+
+%flux Une chaîne de questions : Salariés et syndicats > Comité social et économique > Conseil et administrateurs indépendants > Commissaire aux comptes > Associés, juges, presse
+
+| Contre-pouvoir | Sa force | Sa condition |
+| Conseil d’administration | Nommer et révoquer | Des membres libres et informés |
+| Dissociation présidence et direction | Deux têtes | De vraies différences de rôle |
+| Comité social et économique | La voix des salariés | Une consultation avant, pas après |
+| Commissaire aux comptes | Un regard sur les chiffres | L’indépendance |
+| Lanceurs d’alerte | Dire l’inconfortable | Une protection réelle |
+
+En France, une loi de 2016, renforcée en **2022**, protège les **lanceurs d’alerte** de bonne foi contre les représailles. Les entreprises de 50 salariés et plus doivent avoir une procédure pour recueillir les signalements.
+
+## Femmes et pouvoir
+
+La loi **Copé-Zimmermann** (2011) a imposé au moins 40 % de chaque sexe dans les conseils des grandes entreprises. La loi **Rixain** (2021) vise les **postes de direction** des entreprises d’au moins 1 000 salariés : 30 % de chaque sexe depuis mars 2026, 40 % en mars 2029. Au-delà de l’égalité, Edmondson et Janis nous donnent une autre raison : des regards différents limitent l’aveuglement.
+
+!attention Diversité sans parole ne change rien. Trois personnes différentes, assises au bout de la table, que l’on n’interroge jamais, font une très jolie photo.
+
+? Un dirigeant exige que lui seul négocie avec le principal client et refuse d’être accompagné. Que faut-il craindre ?
++ Un enracinement par le contrôle de la relation
+~ Une économie de déplacement
+~ Un trop grand partage du pouvoir
+> S’il part, le client part. S’il reste, il le rappelle souvent.
+
+?! Une association de 200 salariés est dirigée depuis 22 ans par son fondateur, charismatique et honnête. Personne ne connaît les comptes. Les administrateurs sont ses amis. Il a 67 ans. Proposez trois mesures, et la manière de les lui dire.
+> **Mesures.** Un calendrier : dans dix-huit mois, une nouvelle direction, avec six mois en binôme. Un conseil renouvelé par tiers, avec deux personnes extérieures et une salariée. Des comptes expliqués chaque trimestre, en deux pages.
+> **La manière.** Commencer par ce qui est vrai : « Vous avez bâti quelque chose qui mérite de vous survivre. » Montrer le risque sans accuser : « Si vous aviez un accident demain, 200 personnes et 900 familles seraient en difficulté. » Lui proposer un rôle : écrire l’histoire, transmettre, présider un comité des anciens, sans signature.
+> **Pourquoi cela marche.** On ne lui demande pas d’avouer une faute. On lui propose une dernière œuvre.
+
+= Enracinement du dirigeant : Stratégie d’un dirigeant pour devenir difficile à remplacer ou à contrôler.
+= Contre-pouvoir : Personne ou institution capable de limiter ou de corriger un pouvoir.
+= Lanceur d’alerte : Personne de bonne foi qui signale une infraction ou une menace pour l’intérêt général.
+
+!retenir Un pouvoir sain garde près de lui quelqu’un qui peut dire non, et qui n’est pas payé en petits gâteaux.
+
+# La ligne à ne pas franchir | 5
+
+Il y a l’autorité qui dit : « Recommence, la couture est fausse. » Il y a celle qui dit, devant tout le monde : « De toute façon, avec toi… » La première parle d’une couture. La seconde parle d’une personne, et la casse un peu chaque jour.
+
+## Autorité, autoritarisme, harcèlement
+
+| | Autorité normale | Abus |
+| Objet | Le travail | La personne |
+| Règle | La même pour tous | Une cible |
+| Lieu | En privé pour un reproche | En public, pour humilier |
+| Effet | On apprend | On a peur |
+
+En droit français, le **harcèlement moral** désigne des agissements **répétés** qui dégradent les conditions de travail et peuvent porter atteinte aux droits, à la dignité, à la santé ou à l’avenir professionnel. L’**intention** n’est pas nécessaire. Un seul acte grave peut suffire pour le **harcèlement sexuel** en cas de pression grave.
+
+La justice a aussi reconnu un harcèlement **institutionnel** : une politique d’entreprise qui dégrade sciemment les conditions de travail, même sans victime visée personnellement. L’affaire **France Télécom** en est l’exemple. La Cour de cassation a confirmé en janvier 2025 les condamnations d’anciens dirigeants.
+
+## Pourquoi les témoins se taisent
+
+%flux Le silence se fabrique : Un premier mot blessant > On rit, gêné > Il recommence > On pense « ce n’est pas si grave » > La victime est seule
+
+Relisez Asch, Milgram, la dilution de responsabilité. Tout est là. Et relisez aussi l’issue : **un seul allié** change la scène.
+
+## Que doit faire une organisation ?
+
+L’employeur a une obligation de **protéger la santé** physique et mentale.
+
+1. **Prévenir** : former, dire les limites, réduire la surcharge.
+2. **Écouter** : plusieurs portes, dont une hors de la hiérarchie.
+3. **Agir vite** : séparer, enquêter avec impartialité.
+4. **Décider** : sanctionner si les faits sont établis.
+5. **Réparer** : accompagner, revoir l’organisation qui a permis cela.
+
+| Une phrase qui aide | Une phrase qui blesse |
+| « Je te crois. Que veux-tu que l’on fasse maintenant ? » | « Tu es sûr de ne pas exagérer ? » |
+| « Tu n’as pas à le gérer seul. » | « Il est comme ça, tu sais. » |
+
+!attention Si vous vivez cette situation, ou si quelqu’un vous la confie : notez les dates et les faits, gardez les messages, parlez-en à une personne de confiance, au médecin du travail, à un élu du personnel, à l’inspection du travail. Ce n’est pas un exercice de cours, et personne ne devrait y faire face seul.
+
+## Et les jeux d’influence honnêtes ?
+
+Robert **Cialdini** (1984) a décrit des ressorts : réciprocité, engagement, preuve par les autres, sympathie, autorité, rareté. Les connaître protège. Test simple pour distinguer influence et manipulation : « Serais-je gêné que l’autre voie **comment** je m’y prends ? »
+
+? Un chef critique publiquement et chaque semaine la même personne, « pour la motiver ». Comment juger ?
++ Des agissements répétés qui dégradent le travail : cela peut constituer un harcèlement, même sans intention de nuire
+~ C’est un style autoritaire, donc permis
+~ Il n’y a rien à dire sans plainte écrite
+> L’intention déclarée ne suffit pas. On regarde les faits, leur répétition et leurs effets.
+
+?! Vous êtes manager. Une salariée vous confie : « Je ne dors plus avant les réunions avec M. K. Ne dites rien. » Que faites-vous dans l’heure, dans la semaine ?
+> **Dans l’heure.** Écouter sans interrompre. Croire ce qu’elle ressent. Lui demander si elle se sent en sécurité ce soir. Lui dire honnêtement : « Je ne peux pas promettre de ne rien faire, parce que je dois protéger ta santé. Je peux promettre de ne rien faire **dans ton dos**. »
+> **Dans la journée.** Prévenir les ressources humaines ou le référent, avec son accord sur les mots. Lui donner les coordonnées du médecin du travail. Éviter tout tête-à-tête entre elle et M. K.
+> **Dans la semaine.** Une enquête impartiale, où M. K. est aussi entendu. Des mesures de protection qui ne la punissent pas : ce n’est pas à elle de changer d’étage.
+> **Après.** Un point régulier avec elle, et une question au service : qui savait, et pourquoi personne n’a-t-il parlé ?
+
+= Harcèlement moral : Agissements répétés qui dégradent les conditions de travail et peuvent atteindre la dignité ou la santé.
+= Harcèlement moral institutionnel : Politique d’entreprise qui dégrade sciemment les conditions de travail des salariés.
+= Manipulation : Influence cachée qui prive l’autre d’un choix éclairé.
+
+!retenir L’autorité corrige une couture, jamais un visage. Si vous êtes témoin, soyez l’allié : c’est la position la plus puissante de la pièce.
+
+# Le grain de sel des gens d’en bas | 5
+
+Le règlement interdit la musique à l’atelier. À 15 h, tout le monde siffle. Le même air. Philibert cherche dans le règlement. Rien sur le sifflet. Il s’assoit et, après un moment, prend la deuxième voix.
+
+## On n’est jamais seulement dominé
+
+Pour Crozier, même la personne la plus surveillée garde une **marge**. James C. **Scott** (1985) a étudié des paysans de Malaisie. Il décrit les « armes des faibles » : lenteur, oubli, humour, fausse naïveté.
+
+| Forme de résistance | Message possible |
+| Lenteur | « Ce rythme n’est pas tenable » |
+| Humour | « Nous ne sommes pas dupes » |
+| Contournement | « La règle ne marche pas » |
+| Silence | « Vous n’écoutez plus » |
+| Départ | « J’ai fini d’essayer » |
+| Parole collective | « Nous voulons négocier » |
+
+Chaque forme est une information. Les plus discrètes sont les plus anciennes.
+
+## Le pouvoir organisé des salariés
+
+| Acteur | Rôle, en France |
+| Syndicats | Défendent les intérêts, négocient des accords |
+| Comité social et économique | Représente le personnel, consulté sur les grands projets (dès 11 salariés, avec des missions élargies à partir de 50) |
+| Salariés actionnaires | Votent, reçoivent des dividendes |
+| Administrateurs salariés | Siègent au conseil des grandes sociétés |
+
+Le **dialogue social** coûte du temps. Son absence coûte la surprise.
+
+## Donner du pouvoir : l’empowerment
+
+Rosabeth Moss **Kanter** (1977) montre que le manque de pouvoir rend petit : celui qui n’a ni moyens, ni information, ni soutien se raccroche aux règles et aux petites interdictions. On lui reproche d’être tatillon. On l’a rendu ainsi. Pour donner du pouvoir, il faut donc : des **informations**, des **moyens**, un **soutien**, des **occasions d’apprendre**.
+
+!exemple [Le gardien et la clé] Un gardien refusait toute demande : « Ce n’est pas prévu. » On le disait borné. Rosalie lui a donné un téléphone, un budget de 80 €, le nom des entreprises à appeler, et la phrase : « Fais au mieux, je te suivrai. » Il est devenu la personne la plus utile du bâtiment. Kanter avait raison : ce n’était pas son caractère. C’était son trousseau.
+
+? Un employé de guichet applique chaque règle à la lettre et refuse toute initiative. Que suggère Kanter ?
++ Chercher d’abord ce qui lui manque : information, moyens, soutien
+~ Le remplacer
+~ Ajouter une règle
+> Les petites interdictions sont souvent le pouvoir de ceux qui n’en ont pas d’autre.
+
+?! La direction d’un entrepôt interdit les pauses non prévues. En deux semaines, les toilettes ne désemplissent plus et trois machines tombent en « panne » chaque soir. Interprétez et proposez une démarche.
+> **Interprétation.** Pas une collection de malades ou de saboteurs, une réponse collective et discrète. Le message : « Le rythme et la manière sont inacceptables. » Les règles autonomes de Reynaud répondent aux règles de contrôle.
+> **À éviter.** Chronométrer les toilettes. Outre l’indignité et le risque juridique, l’imagination du groupe a une longueur d’avance.
+> **Démarche.** Suspendre la règle deux semaines. Inviter les représentants du personnel et des volontaires de chaque équipe à décrire une journée réelle. Mesurer la charge, la chaleur, les temps d’attente. Négocier des pauses fixes **et** une réserve libre. Rédiger ensemble la règle nouvelle, puis la revoir après deux mois.
+> **Régulation conjointe.** La règle la plus respectée est celle que l’on a discutée.
+
+= Empowerment : Fait de donner aux personnes l’information, les moyens et le soutien pour agir et décider.
+= Dialogue social : Échanges et négociations entre l’employeur et les représentants des salariés.
+
+!retenir Quand on siffle ensemble, on ne chante pas seulement. On dit quelque chose. Prenez une chaise, et la deuxième voix.
+
+# Atelier : la troisième voix de Radio Marée | 5
+
+Quarante-cinq minutes. Un cas sur le pouvoir, avec un piège assez gentil : vous allez trouver quelqu’un antipathique. Résistez.
+
+## Le cas
+
+**Radio Marée** est une radio associative. Vingt-quatre salariés, soixante bénévoles, un directeur, Ulysse, nommé il y a un an. Il est jeune, clair, bon gestionnaire. L’antenne dépend d’Hortense, voix du matin depuis dix-neuf ans. Les auditeurs l’adorent. Deux fois, elle a changé le programme à l’antenne, en riant : « Le chef ne m’en voudra pas ! »
+
+Le technicien, Pacôme, est le seul à savoir réparer l’émetteur. Il demande toujours à Hortense avant de répondre à Ulysse. Les financeurs publics exigent un public plus jeune. Ulysse a rédigé une note : « À compter du 1er, Mme H. est affectée à l’archivage. » Il ne l’a pas envoyée. Il vous la montre.
+
+## Les questions
+
+1. Cartographiez les pouvoirs avec trois auteurs.
+2. Que va provoquer la note ?
+3. Que lui conseillez-vous ?
+
+?! Écrivez votre réponse en une page, puis lisez.
+> **1. Les pouvoirs.** **Ulysse** : autorité rationnelle et légale (Weber), pouvoir légitime et un peu de récompense (French et Raven). **Hortense** : charisme et tradition, pouvoir de référence. Elle maîtrise une zone d’incertitude essentielle, la **fidélité des auditeurs** (Crozier). **Pacôme** : expertise unique sur l’émetteur, autre zone d’incertitude. Alliance Hortense et Pacôme. **Financeurs** : dépendance envers les ressources (Pfeffer et Salancik), coalition externe active.
+> **2. La note.** Elle utilise le pouvoir le plus faible d’Ulysse, la contrainte, contre le plus fort de ses interlocuteurs. Probable : une pétition, un départ d’auditeurs, un émetteur soudain fragile. Elle serait aussi une humiliation : une mise à l’écart de ce genre pourrait être contestée en droit. Et elle manquerait le vrai sujet, les jeunes auditeurs.
+> **3. Conseil.** Ne pas envoyer. D’abord, un tête-à-tête franc : « À l’antenne, vous m’avez mis en difficulté. J’ai besoin que cela n’arrive plus. J’ai aussi besoin de vous pour la suite. » Poser une limite claire sur les programmes. Ensuite, un projet : une émission du matin à **deux voix**, Hortense et une jeune animatrice, avec la mission d’en former trois. Pour l’émetteur : Pacôme écrit les procédures et forme une seconde personne, avec une prime. Pour les financeurs : des chiffres trimestriels.
+> **Une limite.** Si Hortense recommence malgré la discussion et le cadre, Ulysse devra sanctionner, calmement et selon les règles. Écouter ne signifie pas s’effacer.
+
+## Le piège
+
+Beaucoup prennent parti : contre la vieille gloire, ou contre le jeune gestionnaire. Le cas ne demande pas **qui a raison**. Il demande **ce qui fait tenir** la radio, et comment continuer ensemble. La troisième voix du titre, c’est la vôtre.
+
+!retenir Dans un cas de pouvoir : qui tient quoi, qui dépend de qui, quelle alliance, quelle issue digne. Et l’on range la note dans le tiroir jusqu’à demain matin.
+# Le voyage d’un cerf-volant | 6
+
+Un cerf-volant bleu, 89 €. Sur la plage, une petite fille le lance. Avant ses mains, il est passé par quarante-deux autres. Barnabé veut les suivre toutes. « Prends un carnet, dit Anselme. Et de bonnes chaussures. »
+
+## Les grandes fonctions
+
+| Fonction | Sa question | Chez Grand Vent |
+| Recherche | Que peut-on inventer ? | Ysaline |
+| Marketing | De quoi les gens ont-ils besoin ? | Sidonie |
+| Achats | Avec quoi, à quelles conditions ? | Deux acheteurs |
+| Production | Comment fabriquer bien ? | Philibert |
+| Logistique | Comment livrer juste et à l’heure ? | Onze personnes |
+| Vente et service | Comment tenir la promesse ? | Boutiques, ports |
+| Finances | Avec quel argent, pour quel résultat ? | Anselme |
+| Ressources humaines | Avec qui ? | Rosalie |
+| Systèmes d’information | Avec quelles données ? | Trois personnes |
+
+Le **management opérationnel** transforme la stratégie en gestes de tous les jours. La stratégie dit : « Des voiles réparables. » L’opérationnel demande : « Quel fil, quelle table, quel délai, quel prix, mardi ? »
+
+%flux De la route aux gestes : Mission > Stratégie > Objectifs par fonction > Plans d’action > Gestes quotidiens > Mesure et retour
+
+## Des couloirs aux processus
+
+Un **processus** est une suite d’activités qui part d’un besoin et aboutit à un résultat pour un client. Il **traverse** les services. Le client se moque de l’organigramme : il a commandé un cerf-volant, pas une réunion.
+
+| Vision par fonctions | Vision par processus |
+| « J’ai fini ma part » | « Le client a reçu ce qu’il attendait » |
+| Verticale | Horizontale |
+| Chacun optimise son service | On optimise le trajet |
+
+On distingue souvent trois familles : les processus **opérationnels** (concevoir, produire, vendre), de **support** (payer, recruter, réparer) et de **pilotage** (décider, mesurer).
+
+!exemple [Les 42 mains] Barnabé a noté deux temps. Temps de travail réel sur le cerf-volant : 1 h 50. Temps entre le premier coup de ciseaux et la petite fille : 23 jours. Le reste ? De l’attente. Sur une étagère, dans un camion, dans une boîte de réception. L’amélioration la plus facile ne se trouvait pas dans les mains rapides de Marcelle, mais sur une étagère.
+
+? « La vente a dépassé ses objectifs, la production livre avec six semaines de retard, les clients annulent. » Que manque-t-il ?
++ Une vision par processus et des objectifs liés entre les fonctions
+~ Des objectifs de vente plus élevés
+~ Un nouveau logo
+> Chaque service gagne sa course, et le client perd la sienne.
+
+?! Décrivez le processus « réparer un cerf-volant » en sept étapes, avec la fonction responsable, puis repérez deux moments d’attente probables et une amélioration.
+> **1. Accueillir et photographier** : boutique. **2. Estimer** : atelier. **3. Obtenir l’accord du client** : boutique. **4. Préparer les pièces** : magasin. **5. Réparer** : atelier. **6. Vérifier** : atelier. **7. Prévenir et rendre** : boutique.
+> **Attentes.** Entre 2 et 3, le client ne répond pas. Entre 4 et 5, on attend une pièce.
+> **Amélioration.** Au comptoir, donner un prix maximum accepté d’avance : « Jusqu’à 40 €, nous réparons sans vous rappeler. » L’étape 3 disparaît dans la plupart des cas.
+> **Idée à retenir.** La meilleure étape est souvent celle que l’on supprime.
+
+= Management opérationnel : Management des activités courantes qui met la stratégie en pratique.
+= Processus : Suite d’activités liées qui transforme une demande en résultat pour un client.
+= Processus de support : Processus qui aide les autres sans créer directement le produit.
+
+!retenir Suivez l’objet, pas l’organigramme. Vous rencontrerez les personnes, les étagères, et l’endroit où tout s’arrête.
+
+# Écouter avant de crier | 6
+
+« Venez acheter ! » crie un vendeur au marché. À côté, une vieille dame demande : « Vous le mettez où, votre poisson ? Four ou poêle ? » Elle a vendu son étal avant 10 h. Le premier vendait du poisson. Elle vendait un dîner.
+
+## Le marketing, en une idée
+
+Le **marketing** cherche à comprendre des besoins, puis à y répondre mieux que d’autres, en créant de la valeur pour le client et pour l’organisation. Peter Drucker en rêvait ainsi : connaître si bien le client que le produit se vende presque seul.
+
+## La démarche
+
+%flux Du besoin à l’offre : Étudier > Segmenter > Cibler > Se positionner > Agir > Mesurer
+
+| Étape | Question | Grand Vent |
+| Segmenter | Quels groupes de clients se ressemblent ? | Familles, passionnés, écoles, ports |
+| Cibler | Lesquels servir ? | Passionnés, écoles, ports |
+| Se positionner | Quelle place dans leur tête ? | « Celle qui se répare » |
+
+On peut servir **tout le monde** pareil, quelques segments avec des offres différentes, ou un seul, très bien.
+
+## Les quatre P, et les autres
+
+E. Jerome **McCarthy** (1960) résume l’action en quatre P.
+
+| P | Question | Décision |
+| Produit | Que propose-t-on ? | Aile à pièces remplaçables |
+| Prix | Combien, et pourquoi ? | 289 €, réparation comprise un an |
+| Place | Où l’acheter ? | Boutiques, clubs, site |
+| Promotion | Comment le faire savoir ? | Essais sur la plage |
+
+Pour les services, on ajoute souvent les **personnes**, le **processus** et les **preuves** visibles.
+
+Les quatre doivent raconter la **même histoire**. Une montre de luxe vendue dans une station-service à moitié prix, avec une jolie publicité, raconte surtout un problème.
+
+## Trois prix à surveiller
+
+- Le **coût** : au-dessous, on perd.
+- Le prix des **concurrents** : la comparaison.
+- La **valeur perçue** : ce que cela vaut pour le client.
+
+!attention Une **persona**, ce client imaginaire à qui l’on donne un prénom, aide à parler concrètement. Elle ne remplace pas trois vraies conversations. « Camille, 34 ans, aime le vent » n’a encore jamais rien acheté.
+
+## Fidéliser
+
+Gagner un client coûte souvent plus cher que d’en garder un. Frederick **Reichheld** a proposé une question célèbre : « Nous recommanderiez-vous à un ami, de 0 à 10 ? » C’est le **NPS** : la part des notes 9 et 10 moins celle des notes 0 à 6. Un indicateur parmi d’autres. La question suivante est la plus utile : « Pourquoi ? »
+
+? Une marque affirme : « Notre cible, c’est tout le monde. » Que lui manque-t-il ?
++ Une segmentation et un ciblage
+~ Un budget plus gros
+~ Une mascotte
+> Parler à tout le monde coûte cher et n’intéresse souvent personne en particulier.
+
+?! Un cinéma de quartier perd ses spectateurs de moins de 25 ans. Proposez une segmentation simple, un positionnement et les quatre P cohérents.
+> **Segments.** Lycéens en groupe, jeunes couples, étudiants passionnés, familles, retraités de l’après-midi.
+> **Cible.** Lycéens en groupe et étudiants passionnés.
+> **Positionnement.** « Le cinéma où l’on discute après. »
+> **Produit.** Le jeudi, un film choisi par un groupe d’élèves, puis vingt minutes d’échange. **Prix.** 4 € le jeudi, une carte de cinq places à partager. **Place.** Réservation par message, près de l’arrêt de bus, avec une fin avant le dernier bus. **Promotion.** Les élèves présentent eux-mêmes le film.
+> **Cohérence.** Le prix, l’horaire et le choix du film disent la même chose : « C’est chez vous. » Le détail du dernier bus vaut mieux qu’une affiche.
+
+= Marketing : Démarche qui comprend des besoins et y répond en créant de la valeur.
+= Segmentation : Découpage d’un marché en groupes de clients aux besoins proches.
+= Positionnement : Place que l’on veut occuper dans l’esprit des clients par rapport aux concurrents.
+= Marketing mix : Ensemble cohérent des décisions de produit, prix, distribution et communication.
+
+!retenir Ne demandez pas « comment vendre mon poisson ? », mais « que cuisinent-ils ce soir ? »
+
+# Vendre sans tordre un bras | 6
+
+Un vendeur a vendu une aile de compétition à un débutant. Belle prime. L’aile l’a traîné sur soixante mètres de sable. Il est revenu, fâché, avec du sable partout. Il a aussi un compte très suivi. Belle leçon.
+
+## La relation avant la transaction
+
+| Vente au coup par coup | Vente de relation |
+| Aujourd’hui | Des années |
+| Convaincre | Comprendre |
+| Mesure : le chiffre du jour | Mesure : le client qui revient |
+
+La **valeur vie client** estime ce qu’un client apporte pendant toute la relation. Une école qui achète 1 200 € par an pendant dix ans vaut bien mieux que trois ventes forcées en juillet.
+
+## Les étapes d’un entretien
+
+On parle peu au début, on parle utile à la fin. Voici l’ordre qui aide vraiment le client.
+
+%flux Une vente qui aide : Accueillir > Poser des questions > Reformuler > Proposer > Répondre aux doutes > Conclure > Suivre
+
+Une bonne question ouverte vaut dix arguments : « Racontez-moi votre dernière sortie en mer. »
+
+## Le parcours, avec tous ses chemins
+
+Le client regarde sur son téléphone, essaie en boutique, commande chez lui, rend dans un autre magasin. On parle d’expérience **omnicanale** quand tous ces points se souviennent de lui.
+
+| Point de contact | Question du client | Pire réponse |
+| Site | « Est-ce le bon modèle ? » | Une page de codes |
+| Boutique | « Puis-je l’essayer ? » | « Il faut l’acheter » |
+| Téléphone | « Où est mon colis ? » | « Ce n’est pas mon service » |
+| Retour | « Il ne convient pas » | « Vous avez ouvert la boîte » |
+
+## Animer des vendeurs
+
+Une prime uniquement sur le **chiffre** pousse à vendre trop, trop vite, au mauvais client. Pensez à Goodhart. On ajoute la marge, la satisfaction, le taux de retour, l’entraide.
+
+La loi interdit d’ailleurs les **pratiques commerciales trompeuses ou agressives** : fausse promotion, faux compte à rebours, faux avis.
+
+!exemple [La nouvelle règle] Chez Grand Vent, la prime dépend pour moitié des ventes, pour un quart des clients revenus dans l’année, pour un quart de la boutique entière. Anatole vend désormais moins de grandes ailes en juillet… et deux fois plus de cours en septembre. Le client ensablé a reçu une aile à sa taille et quatre leçons. Il a publié une vidéo : « Ils ont repris l’autre. » C’est la meilleure publicité de l’année, et elle est gratuite.
+
+? Une salle de sport rend l’abonnement facile en ligne, mais demande une lettre recommandée pour le quitter. Qu’abîme-t-elle surtout ?
++ La confiance et le bouche-à-oreille
+~ Sa trésorerie de demain matin
+~ Son organigramme
+> En France, la loi oblige aussi à proposer la résiliation en ligne quand le contrat pouvait être souscrit en ligne.
+
+?! Rédigez les sept répliques d’un entretien de vente qui aide, avec un père qui veut « le plus grand cerf-volant » pour sa fille de six ans.
+> **Accueillir.** « Bonjour. C’est pour qui, ce bel après-midi ? »
+> **Question.** « Elle a déjà tenu un cerf-volant ? Il y a beaucoup de vent là où vous allez ? »
+> **Reformuler.** « Donc une première fois, sur une plage bien ventée, et elle veut le tenir elle-même. »
+> **Proposer.** « Le grand tire comme un chien heureux. Celui-ci est plus petit, il décolle tout seul, et sa ficelle a une poignée pour ses mains. »
+> **Répondre au doute.** « S’il vous paraît trop petit dans un an, nous le reprenons à moitié prix pour un plus grand. »
+> **Conclure.** « Voulez-vous qu’elle choisisse la couleur ? »
+> **Suivre.** « Passez nous montrer la photo. Et si la ficelle casse, elle est gratuite. »
+> Le vendeur a vendu moins cher aujourd’hui, et trois cerfs-volants d’ici ses douze ans.
+
+= Valeur vie client : Estimation de ce qu’un client apporte pendant toute la relation.
+= Parcours client : Ensemble des étapes et contacts vécus par un client.
+= Omnicanal : Organisation où les canaux de vente et de contact sont reliés et se complètent.
+
+!retenir Vendez ce dont la personne se félicitera dans un an. C’est une excellente technique, et cela ne laisse pas de sable.
+
+# Fabriquer juste, juste à temps | 6
+
+Philibert montre deux tas. À gauche, trois cents voiles coupées « d’avance ». À droite, l’adresse de clients qui attendent une autre couleur. « Tu vois, dit-il, nous avons beaucoup de voiles et aucune. »
+
+## Trois façons de produire
+
+| | À l’unité | Par lots | En continu |
+| Exemple | Voile de compétition | Cerfs-volants d’été | Yaourts, papier |
+| Variété | Très grande | Moyenne | Faible |
+| Coût par pièce | Élevé | Moyen | Faible |
+| Compétence | Artisan | Polyvalente | Surveillance technique |
+
+## Pousser ou tirer
+
+| Flux poussé | Flux tiré |
+| On produit d’après une prévision | On produit d’après une demande |
+| Stock, réponse immédiate | Peu de stock, délai |
+| Risque : invendus | Risque : rupture au moindre choc |
+
+La **production au plus juste** (lean) est née chez Toyota, avec Taiichi **Ohno**. Deux piliers : le **juste-à-temps** et l’arrêt immédiat en cas de défaut. On chasse sept gaspillages : surproduction, attentes, transports, traitements inutiles, stocks, gestes inutiles, défauts. Un huitième a été ajouté : l’**intelligence non utilisée** des personnes. C’est le plus coûteux et le moins visible.
+
+%barres Vingt-trois jours pour un cerf-volant, avant la réforme : Attente 19 jours > Transport 3 jours > Journée de fabrication 1 jour
+
+## Le goulot
+
+Eliyahu **Goldratt** (1984) rappelle qu’une chaîne a la vitesse de son point le plus lent, le **goulot**. Accélérer ailleurs ne fait qu’empiler. Chez Grand Vent, le goulot est la pose des œillets : 40 voiles par jour. La coupe peut en faire 90. Inutile d’acheter une machine de coupe.
+
+%flux Traiter un goulot : Le trouver > Ne jamais le laisser attendre > Régler les autres sur son rythme > L’agrandir > Chercher le suivant
+
+!attention Le lean sans les personnes devient de la pression. Des études ont lié des mises en œuvre brutales au stress et aux douleurs. À l’origine, chacun peut **arrêter la ligne** et propose des améliorations. Garder le chronomètre et jeter ce droit, c’est du Taylor déguisé.
+
+## Produire après la pandémie
+
+Les ruptures de 2020 et 2021 ont rappelé qu’un stock n’est pas toujours un gaspillage. C’est aussi une assurance. On cherche désormais un équilibre entre juste-à-temps et **juste au cas où**.
+
+? L’atelier achète une machine de coupe deux fois plus rapide. Les œillets restent à 40 par jour. Combien de voiles finies par jour ?
++ 40
+~ 80
+~ 90
+> Seule la montagne de voiles coupées grandira. Elle sera très belle.
+
+?! Une boulangerie fabrique 200 sandwichs à 6 h. À 11 h, 60 restent, à 13 h, 45 clients veulent une autre garniture. Analysez avec poussé, tiré et goulot, puis réorganisez.
+> **Aujourd’hui.** Flux entièrement poussé : la prévision décide du goût des clients six heures à l’avance.
+> **Tirer une partie.** 90 sandwichs classiques à 6 h, d’après les ventes des jours semblables. Des pains et des garnitures prêts, assemblés à la demande de 11 h 30 à 13 h 30.
+> **Goulot.** À midi, c’est probablement l’assemblage, ou la caisse. On l’observe un jour avant de changer. Si c’est l’assemblage : deux personnes, garnitures dans l’ordre des gestes. Si c’est la caisse : une commande par message avant 11 h.
+> **Mesure.** Invendus, clients repartis sans manger, temps d’attente. Objectif après un mois : 15 invendus au lieu de 60.
+
+= Flux tiré : Production déclenchée par la demande réelle.
+= Flux poussé : Production déclenchée par une prévision.
+= Production au plus juste (lean) : Organisation qui supprime les gaspillages et s’améliore avec les équipes.
+= Goulot : Étape dont la capacité limite tout le processus.
+
+!retenir Cherchez l’attente avant d’accélérer la main, cherchez le goulot avant d’acheter une machine, et demandez à ceux qui y travaillent.
+
+# Le défaut est un professeur sévère | 6
+
+Un œillet lâche en mer. Deux solutions. Vérifier mille œillets de plus à la fin. Ou demander pourquoi celui-ci a lâché. La première coûte cher tous les jours. La seconde coûte cher un matin.
+
+## Qu’est-ce que la qualité ?
+
+La **qualité** est l’aptitude d’un produit ou d’un service à satisfaire des besoins, exprimés ou non. « Non exprimés » compte beaucoup. Personne ne dit : « Je souhaite que la voile ne se déchire pas. » On le suppose.
+
+| Époque | Idée | Noms |
+| Contrôle | On trie à la fin | Shewhart |
+| Assurance | On prouve que l’on travaille bien | Normes, audits |
+| Management total | Tous améliorent tout le temps | Deming, Juran, Ishikawa, Crosby |
+
+## La roue de Deming
+
+%flux Une roue qui ne s’arrête pas : Prévoir > Faire > Vérifier > Ajuster
+
+En anglais, **PDCA**. William Edwards **Deming** la doit à Walter **Shewhart**. Le mot japonais **kaizen** désigne la même humeur : de petites améliorations, chaque jour, par tous.
+
+## Cinq pourquoi
+
+1. L’œillet a lâché. **Pourquoi ?** Il était mal serti.
+2. **Pourquoi ?** La presse manquait de force.
+3. **Pourquoi ?** Un joint était usé.
+4. **Pourquoi ?** On ne le contrôle pas.
+5. **Pourquoi ?** Personne ne savait qu’il s’usait en huit mois.
+
+On ne finit pas sur une **personne**. On finit sur une cause que l’on peut changer : un contrôle du joint tous les six mois.
+
+Kaoru **Ishikawa** range les causes sur une arête de poisson : matière, matériel, méthode, main-d’œuvre, milieu. Et **Pareto** rappelle que peu de causes expliquent souvent la plupart des effets.
+
+%barres Causes de 100 retours de voiles : Couture 46 > Œillets 27 > Toile 12 > Emballage 9 > Autres 6
+
+Deux causes font ici 73 retours sur 100. On commence par elles.
+
+## Coût de la qualité, coût de son absence
+
+| On paie pour… | Exemple |
+| Prévenir | Former, contrôler le joint |
+| Vérifier | Essai de traction |
+| Réparer avant l’envoi | Recoudre |
+| Réparer après | Remplacer, s’excuser, perdre un client |
+
+Plus le défaut est découvert tard, plus il coûte. La dernière ligne est la seule qui figure rarement dans le budget.
+
+La norme **ISO 9001** certifie une **organisation** de la qualité, pas la beauté du produit. On peut fabriquer un objet médiocre avec beaucoup de régularité.
+
+? Après l’erreur d’une intérimaire, une cheffe conclut : « Cause : inattention. » Pourquoi est-ce insuffisant ?
++ On s’arrête à la personne sans chercher ce qui rend l’erreur possible
+~ L’inattention n’existe pas
+~ Il faut une sanction plus forte
+> Une étiquette illisible attrapera la suivante, même très attentive.
+
+?! Un restaurant reçoit 50 plaintes en un mois : 22 pour l’attente, 13 pour des plats tièdes, 6 pour le bruit, 5 pour l’addition, 4 diverses. Faites un Pareto, choisissez une cause, appliquez cinq pourquoi et un PDCA.
+> **Pareto.** Attente 44 %, plats tièdes 26 %. À elles deux, 70 %.
+> **Cinq pourquoi.** L’attente est longue. Pourquoi ? Les plats sortent par vagues. Pourquoi ? Les commandes arrivent par vagues en cuisine. Pourquoi ? Les serveurs les déposent par quatre. Pourquoi ? La borne est au fond de la salle. Pourquoi ? Elle a été branchée là où il y avait une prise. Voilà le coupable : une prise de courant.
+> **PDCA.** Prévoir : une tablette par serveur pendant deux semaines. Faire : sur une moitié de la salle. Vérifier : temps entre commande et plat, température, plaintes. Ajuster : généraliser, ou chercher le goulot suivant.
+> **Bonus.** Les plats tièdes viennent peut-être des mêmes vagues. Une cause, deux effets.
+
+= Qualité : Aptitude à satisfaire des besoins exprimés ou implicites.
+= Roue de Deming (PDCA) : Cycle prévoir, faire, vérifier, ajuster.
+= Kaizen : Amélioration continue par de petits progrès, avec tous.
+= Cinq pourquoi : Méthode qui remonte à la cause profonde d’un problème.
+= Diagramme d’Ishikawa : Schéma en arête de poisson qui classe les causes d’un problème.
+
+!retenir Le défaut est un professeur : il pose toujours la même question tant qu’on n’y a pas répondu. Pourquoi ?
+
+# Acheter, stocker, livrer | 6
+
+Le meilleur prix du carbone : moins 18 %, chez un seul fournisseur, très loin, délai soixante jours. L’acheteuse sourit. En février, le bateau est bloqué. L’atelier regarde l’horizon. Le carbone le moins cher du monde est au milieu de l’océan.
+
+## Acheter, ce n’est pas seulement payer moins
+
+| Critère | Question |
+| Coût complet | Transport, défauts, stock, retours compris ? |
+| Qualité | Constante ? |
+| Délai | Tenu ? |
+| Risque | Un seul fournisseur ? Quel pays ? |
+| Conditions sociales et écologiques | Qui travaille, comment, avec quoi ? |
+| Innovation | Nous aide-t-il à progresser ? |
+
+Peter **Kraljic** (1983) propose de ne pas acheter tout de la même façon.
+
+%matrice Quatre sortes d’achats, selon Kraljic : Important et risqué = partenariat durable > Important et sans risque = mise en concurrence > Peu important et risqué = sécuriser, stocker > Peu important et sans risque = simplifier
+
+Le carbone : partenariat, deux sources. Le papier : simplifier, une commande par trimestre.
+
+## La logistique
+
+Elle conduit les matières, les produits et les **informations**, du fournisseur au client, puis au retour. La **chaîne logistique** relie plusieurs entreprises.
+
+L’**effet coup de fouet** : une petite variation chez le client devient énorme en amont. Le magasin vend 10 de plus, commande 15 par prudence, le grossiste en demande 25, l’usine en fabrique 40.
+
+%barres L’effet coup de fouet, demande supplémentaire vue par chacun : Client 10 > Magasin 15 > Grossiste 25 > Usine 40
+
+Remède : **partager** les ventes réelles, tout de suite, avec tous.
+
+## Le stock, ami et ennemi
+
+| Il protège | Il coûte |
+| Rupture, saison, panne | Argent immobilisé, place, invendus |
+
+Le **stock de sécurité** se règle selon l’importance de l’article et l’incertitude du délai, pas selon l’habitude.
+
+## Le dernier kilomètre, et le premier du retour
+
+La livraison finale est souvent la plus chère et la plus polluante. Les **retours** ont leur logistique aussi, dite **inverse** : reprendre, trier, réparer, revendre. Pour Grand Vent, qui vit de la réparation, c’est presque un métier.
+
+!luxembourg Au centre de grands axes routiers, avec le fret aérien du Findel et le terminal rail et route de Bettembourg, le pays a fait de la logistique un secteur à part entière. Une bonne question d’analyse : que se passe-t-il pour une entreprise locale quand une seule autoroute est coupée ?
+
+? Une usine dépend d’une puce peu chère, fabriquée par un seul fournisseur au monde. Que conseille Kraljic ?
++ Sécuriser : stock, source de remplacement, conception modifiable
+~ Négocier un centime de moins
+~ L’acheter au dernier moment
+> Le prix est minuscule, l’arrêt serait immense.
+
+?! L’acheteuse compare : A, 100 € la pièce, 60 jours, 4 % de défauts, seul au monde ; B, 112 €, 10 jours, 1 % de défauts, à 300 km. Besoin : 5 000 pièces. Un défaut coûte 90 € de plus. Le stock nécessaire coûte 14 000 € par an avec A, 3 000 € avec B. Transport : 22 000 € avec A, 6 000 € avec B. Que choisir ?
+> **A.** Achat 500 000 €. Défauts : 200 × 90 € = 18 000 €. Stock 14 000 €. Transport 22 000 €. Total : 554 000 €.
+> **B.** Achat 560 000 €. Défauts : 50 × 90 € = 4 500 €. Stock 3 000 €. Transport 6 000 €. Total : 573 500 €.
+> **Écart.** 19 500 €, soit environ 3,5 %, contre 12 % sur le prix affiché.
+> **Conseil.** Acheter 60 % à B et 40 % à A pendant un an. L’écart devient le prix d’une assurance contre l’arrêt de l’atelier. Si un jour d’arrêt coûte 10 000 €, deux jours suffisent à le rembourser.
+> **À vérifier.** Les conditions de travail chez A et chez B : elles ne figurent dans aucun de ces calculs.
+
+= Coût complet d’achat : Prix augmenté de tous les coûts liés : transport, défauts, stock, risques.
+= Matrice de Kraljic : Outil qui classe les achats selon leur importance et leur risque.
+= Chaîne logistique : Ensemble des entreprises et des flux, du premier fournisseur au client.
+= Effet coup de fouet : Amplification des variations de la demande en remontant la chaîne logistique.
+= Logistique inverse : Organisation des retours, de la réparation et du recyclage.
+
+!retenir Le prix est au verso du devis. Le coût est au milieu de l’océan. Lisez les deux faces.
+# Inventer avec un peu de désordre | 6
+
+Dans le bureau d’Ysaline, un prototype pend au plafond. C’est le numéro 31. Les trente premiers sont dans une caisse marquée « Professeurs ». Anselme a proposé de vendre la caisse. Elle a répondu par un silence.
+
+## De l’idée au marché
+
+%flux L’entonnoir de l’innovation : Idées 60 > Essais rapides 20 > Prototypes 6 > Tests clients 3 > Lancement 1
+
+Une **invention** est une idée nouvelle. Une **innovation** est une nouveauté **adoptée**. Entre les deux, beaucoup de cafés.
+
+| Recherche fondamentale | Recherche appliquée | Développement |
+| Comprendre | Résoudre un problème | Rendre fabricable et utilisable |
+| « Pourquoi ce tissu garde-t-il l’air ? » | « Peut-on l’alléger ? » | « Comment le coudre en série ? » |
+
+## Pousser par la technique, tirer par le besoin
+
+Certaines nouveautés viennent d’un **laboratoire** qui cherche un usage. D’autres viennent d’un **besoin** qui cherche une solution. Les plus belles histoires commencent souvent au milieu, dans une conversation entre une ingénieure et une cliente trempée.
+
+## Penser avec les usagers
+
+La **pensée design** suit cinq gestes : observer avec empathie, définir le vrai problème, imaginer, fabriquer un modèle grossier, tester. L’essentiel tient dans l’ordre : on observe **avant** d’imaginer.
+
+L’approche **lean startup** d’Eric **Ries** (2011) propose un **produit minimum viable** : la version la plus simple qui permet d’**apprendre**. Construire, mesurer, apprendre, puis persévérer ou pivoter.
+
+!attention « Minimum viable » ne veut pas dire « dangereux ». Une application moche peut servir de test. Une aile qui casse à dix mètres de haut, jamais.
+
+## Protéger
+
+| Moyen | Protège | Durée en France |
+| Brevet | Une invention technique | 20 ans au plus |
+| Marque | Un nom, un logo | 10 ans, renouvelable |
+| Dessin ou modèle | Une apparence | 5 ans, jusqu’à 25 ans |
+| Droit d’auteur | Une œuvre, un logiciel | Vie de l’auteur, plus 70 ans |
+| Secret | Un savoir-faire | Tant qu’il est gardé |
+
+Le brevet oblige à **publier** l’invention. Le secret oblige à **se taire**. Chacun a un prix.
+
+!exemple [Le numéro 32] Les clients disaient : « Plus légère ! » Ysaline a passé trois samedis sur la plage. Elle a vu autre chose : on se fatiguait surtout à **plier** l’aile, mouillée, avec du vent. Le numéro 32 pèse le même poids. Il se plie en quarante secondes, avec une seule main. L’autre tient l’enfant. Meilleure vente de l’année.
+
+? Une équipe passe deux ans à perfectionner une application avant de la montrer à un utilisateur. Que conseillerait Ries ?
++ Un produit minimum testé en quelques semaines
+~ Une troisième année
+~ Plus de publicité
+> Deux ans de certitudes coûtent plus cher qu’un après-midi de surprises.
+
+?! Une mairie veut créer une application pour « rendre les personnes âgées moins seules ». Appliquez les cinq gestes de la pensée design et concevez un test à 200 €.
+> **Observer.** Passer deux après-midi au marché et au club de cartes. Écouter dix personnes. On découvre que beaucoup ont un téléphone, mais craignent surtout de sortir seules le soir.
+> **Définir.** Le problème n’est pas « elles n’ont pas d’application », mais « elles ne trouvent personne pour les accompagner ».
+> **Imaginer.** Une ligne de téléphone, un covoiturage, des voisins volontaires, un bus du jeudi.
+> **Modèle grossier.** Une affiche au marché, un numéro, trois voisins volontaires, un jeudi soir de loto.
+> **Tester à 200 €.** Impression, café, essence. Mesure : combien viennent, combien reviennent la semaine suivante.
+> **Suite.** L’application viendra peut-être, pour aider les volontaires à s’organiser. Elle n’était pas la solution. Elle est peut-être un outil.
+
+= Innovation : Nouveauté introduite avec succès dans une organisation ou sur un marché.
+= Produit minimum viable : Version la plus simple d’un produit qui permet d’apprendre des utilisateurs, selon Ries.
+= Pensée design : Méthode de conception qui part de l’observation des usagers et avance par essais.
+= Brevet : Titre qui donne pour un temps limité un monopole sur une invention technique publiée.
+
+!retenir Observez la plage avant de dessiner l’aile. Gardez la caisse des professeurs. Et cherchez toujours l’autre main.
+
+# Prendre soin de ceux qui font | 6
+
+Rosalie montre un tableau : coût d’un départ non prévu, 14 000 €. Recrutement, formation, erreurs, fatigue des autres. Onze départs l’an dernier. « Et combien coûte une vraie conversation avant ? » Quelqu’un répond : « Vingt minutes. » On ne sait pas pourquoi, tout le monde a regardé ses chaussures.
+
+## De l’administration au partenariat
+
+| Époque | Vision | Mot |
+| Personnel | Payer, compter, surveiller | Coût |
+| Ressources humaines | Recruter, former, prévoir | Ressource |
+| Capital humain et social | Développer, relier, prendre soin | Richesse |
+
+Dave **Ulrich** (1997) donne quatre rôles à la fonction : **expert** administratif, **champion** des salariés, **agent** de changement, **partenaire** de la stratégie. Oublier l’un d’eux déséquilibre la chaise.
+
+## Le parcours d’une personne
+
+%flux De la rencontre au départ : Attirer > Recruter > Accueillir > Former > Évaluer > Faire évoluer > Bien se séparer
+
+| Étape | Bonne pratique | Erreur fréquente |
+| Recruter | Mêmes questions, exercice réel | « Un bon feeling » |
+| Accueillir | Un parrain, un plan de trente jours | Un badge et bonne chance |
+| Former | Pendant le travail, avec un vrai besoin | Un catalogue |
+| Évaluer | Des faits, toute l’année | Une note surprise en décembre |
+| Se séparer | Dire, transmettre, remercier | Un compte coupé à 9 h |
+
+## Prévoir les emplois et les compétences
+
+La **GEPP** (gestion des emplois et des parcours professionnels) compare les compétences d’aujourd’hui et celles de demain. En France, les entreprises d’au moins **300** salariés doivent en négocier. Une **compétence** réunit savoir, savoir-faire et savoir être **en situation**.
+
+| Compétence | Aujourd’hui | Dans 5 ans | Écart |
+| Couture de sécurité | 24 | 26 | 9 départs à la retraite à prévoir |
+| Coupe laser | 3 | 8 | Former 5 personnes |
+| Vente aux ports | 2 | 5 | Recruter ou former 3 |
+
+## Payer
+
+Une politique de rémunération cherche l’**équité interne**, la **compétitivité** face au marché, le **respect de la loi** et un effet sur la **motivation**. Fixe, primes, participation, intéressement, avantages : chaque élément envoie un message. En Europe, une directive de **2023** sur la **transparence des rémunérations** renforce l’information des candidats et des salariés. Les États devaient l’appliquer au plus tard en juin 2026.
+
+## Santé au travail
+
+Risques physiques, stress, violences, isolement : l’employeur évalue tous les risques et les écrit dans un **document unique**. La **QVCT** (qualité de vie et des conditions de travail) commence par le travail lui-même : charge, autonomie, soutien. Les massages du vendredi viennent après, s’il reste des muscles.
+
+? Une entreprise recrute toujours « des gens qui nous ressemblent ». Quel risque principal ?
++ Moins de diversité de pensée, et des discriminations possibles
+~ Trop de débats
+~ Une mauvaise ambiance immédiate
+> L’ambiance sera excellente. C’est justement le problème : personne ne verra ce que personne ne voit.
+
+?! Construisez le plan d’accueil de trente jours d’un vendeur en boutique, avec quatre moments et deux signaux à surveiller.
+> **Avant le jour 1.** Un message avec l’horaire, le plan, le prénom de son parrain. Le badge et le tee-shirt à sa taille l’attendent.
+> **Semaine 1.** Visiter l’atelier et voir naître un cerf-volant. Écouter des ventes sans vendre. Déjeuner avec quatre personnes différentes.
+> **Semaine 2.** Vendre avec son parrain à côté. Trois retours précis par jour : deux réussites, un progrès.
+> **Semaine 3.** Vendre seul aux heures calmes, passer une matinée aux réparations.
+> **Jour 30.** Quarante minutes avec la responsable : « Qu’as-tu vu que nous ne voyons plus ? » Objectif clair pour les deux mois suivants.
+> **Signaux.** Il ne pose plus aucune question après dix jours. Il déjeune seul trois jours de suite. Les deux méritent un café, pas une note.
+
+= GEPP : Gestion des emplois et des parcours professionnels, qui prépare les compétences de demain.
+= Compétence : Capacité à mobiliser savoir, savoir-faire et savoir être dans une situation réelle.
+= QVCT : Qualité de vie et des conditions de travail, qui part du travail réel.
+= Marque employeur : Image d’une organisation auprès de ses salariés et de ses candidats.
+
+!retenir Les personnes ne sont pas un poste de charges. Ce sont elles qui remplissent toutes les autres lignes du tableau. Vingt minutes, donc.
+
+# Les deux boussoles d’Anselme | 6
+
+Bénéfice de l’année : 860 000 €. Tout le monde applaudit. Anselme lève son stylo rouge. « Et sur le compte en banque, lundi : 41 000 €. » Les applaudissements deviennent plus discrets. Un bénéfice n’est pas un billet.
+
+## La fonction financière
+
+| Question | Domaine |
+| Combien gagnons-nous ? | Comptabilité |
+| Combien avons-nous vraiment, et quand ? | Trésorerie |
+| Où trouver de l’argent ? | Financement |
+| Où le mettre ? | Investissement |
+| Allons-nous dans la bonne direction ? | Contrôle de gestion |
+
+L’entreprise peut être **rentable** et tomber en panne de trésorerie : les clients paient à 60 jours, les salaires partent le 30. Les calculs détaillés sont dans vos cours de finance et de contrôle de gestion. Ici, on cherche ce qu’ils disent au **manager**.
+
+## Contrôler, ce n’est pas surveiller
+
+Robert **Anthony** (1965) définit le contrôle de gestion comme le lien entre la **stratégie** et les **opérations**. Il aide les responsables à se servir de leurs moyens.
+
+%flux La boucle du pilotage : Fixer un but > Prévoir > Agir > Mesurer l’écart > Comprendre > Corriger
+
+| Outil | Il montre |
+| Budget | Ce que l’on prévoit |
+| Écart | La distance avec le réel |
+| Coût | Ce que consomme une activité |
+| Tableau de bord | Quelques indicateurs pour agir |
+
+## Le tableau de bord équilibré
+
+Robert **Kaplan** et David **Norton** (1992) refusent de piloter avec la seule finance, qui parle du **passé**.
+
+%pyramide Quatre regards qui se portent l’un l’autre : Résultats financiers > Clients > Processus internes > Apprentissage et personnes
+
+| Regard | Indicateur de Grand Vent |
+| Finances | Marge des voiles de bateau |
+| Clients | Clients revenus dans l’année |
+| Processus | Jours entre commande et livraison |
+| Personnes | Heures de formation, départs |
+
+On lit de bas en haut : des personnes formées améliorent les processus, qui satisfont les clients, qui font vivre l’entreprise.
+
+!attention Six à dix indicateurs suffisent. Un tableau de bord de soixante lignes n’éclaire plus la route. Il cache le pare-brise. Et souvenez-vous de Goodhart : quand une mesure devient une cible, elle perd vite son sens.
+
+!scene [Mardi, 8 h 30] Chaque mardi, Azélie, Philibert, Sidonie et Anselme restent debout devant une feuille avec huit chiffres. Deux questions seulement : « Lequel nous surprend ? » « Que fait-on avant mardi ? » Douze minutes. Anselme a compté, évidemment.
+
+? Une entreprise doublera ses ventes cette année. Ses clients paient à 90 jours. Quel danger la guette ?
++ Un manque de trésorerie, malgré le succès
+~ Un excès de liquidités
+~ Aucun
+> Grandir coûte avant de rapporter. Des entreprises pleines de commandes ont fermé ainsi.
+
+?! Concevez le tableau de bord d’une école de conduite avec huit indicateurs, deux par regard, et expliquez la chaîne entre eux.
+> **Personnes et apprentissage.** Heures de formation par moniteur ; absences.
+> **Processus.** Délai avant la première leçon ; part des leçons annulées.
+> **Clients.** Réussite à la première présentation ; élèves venus sur recommandation.
+> **Finances.** Marge par heure de conduite ; trésorerie en jours.
+> **Chaîne.** Des moniteurs formés et présents annulent moins de leçons. Des leçons régulières préparent mieux, donc la réussite monte. Des élèves contents envoient leurs amis. Les heures se remplissent, la marge suit.
+> **Garde-fou.** Une cible trop forte sur la réussite pourrait pousser à retarder les élèves fragiles. On surveille aussi leur nombre moyen d’heures.
+
+= Contrôle de gestion : Démarche qui aide les responsables à relier leurs moyens et leurs résultats à la stratégie.
+= Tableau de bord : Petit ensemble d’indicateurs choisis pour décider.
+= Tableau de bord équilibré : Outil de Kaplan et Norton avec quatre regards : finances, clients, processus, apprentissage.
+
+!retenir Le bénéfice dit si l’on gagne. La trésorerie dit si l’on respire. Le tableau de bord dit si l’on ira encore demain.
+
+# Des données, des écrans et des humains | 6
+
+L’atelier note les stocks sur une ardoise, la vente sur un tableur, la comptabilité dans un logiciel. Trois chiffres pour le même fil bleu : 120, 94, 200. Le fil bleu, lui, est dans une boîte. Il y en a 61.
+
+## Le système d’information
+
+C’est l’ensemble des **personnes**, **données**, **procédures** et **matériels** qui collectent, conservent, traitent et partagent l’information. L’informatique n’en est qu’une partie. L’ardoise en fait partie aussi.
+
+| Il sert à… | Exemple |
+| Faire fonctionner | Enregistrer une vente |
+| Se coordonner | Un planning commun |
+| Décider | Voir les retours par cause |
+| Se souvenir | L’historique d’une voile |
+
+## Trois grands outils
+
+| Sigle | Rôle | Question résolue |
+| ERP (progiciel intégré) | Une seule base pour toutes les fonctions | « Combien de fil bleu ? » |
+| CRM (relation client) | L’histoire de chaque client | « Qu’avions-nous promis ? » |
+| SCM (chaîne logistique) | Les flux avec les partenaires | « Où est le camion ? » |
+
+L’ERP impose souvent des façons de faire communes. C’est sa force : une seule vérité. C’est sa difficulté : l’atelier doit parfois changer un geste qui marchait bien. Un projet informatique est d’abord un **changement humain**.
+
+## Pourquoi tant de projets déçoivent
+
+%flux Le mauvais film : On achète un outil > On oublie les utilisateurs > On forme deux heures > Chacun garde son vieux tableur > On dit que l’outil est mauvais
+
+Fred **Davis** (1989) explique l’adoption par deux perceptions simples : est-ce **utile** pour moi ? est-ce **facile** ?
+
+## Données personnelles et sécurité
+
+Le **RGPD** demande un but précis, le minimum de données, une durée limitée, une protection, des droits pour les personnes. En cas de fuite risquée, on prévient l’autorité dans les **72 heures**.
+
+Trois gestes évitent une grande part des ennuis : des mots de passe uniques avec une double vérification, des sauvegardes **testées**, et le droit de dire « J’ai cliqué, je crois que c’est une bêtise » sans se faire gronder.
+
+!exemple [Le clic d’Anatole] Un faux courriel du transporteur. Anatole clique. Il hésite, puis appelle. L’ordinateur est débranché en quatre minutes. Azélie lui offre un café devant tout le monde. « Pourquoi ? » demande quelqu’un. « Parce que le prochain qui cliquera appellera aussi vite. » La sécurité psychologique protège même les ordinateurs.
+
+? Un ERP neuf est installé. Six mois après, chacun tient encore son propre fichier. Première piste, selon Davis ?
++ Comprendre si l’outil est jugé utile et facile par ceux qui s’en servent
+~ Interdire les tableurs dès demain
+~ Acheter un second ERP
+> Le vieux fichier contient souvent la réponse à une question que l’on n’a pas posée.
+
+?! Une clinique dentaire de 15 personnes veut remplacer ses agendas papier par un logiciel. Proposez un calendrier de dix semaines, les rôles, et une façon de savoir si c’est réussi.
+> **Semaines 1 et 2.** Observer une journée de chaque métier. Écrire les six besoins qui comptent : urgences, durée réelle d’un soin, rappels, salles, remplacements, données de santé protégées.
+> **Semaine 3.** Essayer deux logiciels avec une secrétaire et un dentiste aux commandes, pas avec le vendeur.
+> **Semaines 4 et 5.** Choix, réglages, vérification de l’hébergement des données de santé.
+> **Semaine 6.** Un seul dentiste passe au logiciel, avec le papier en secours.
+> **Semaines 7 et 8.** Corrections, formation par petits groupes, sur le temps de travail.
+> **Semaine 9.** Tout le monde passe, avec une personne disponible toute la journée.
+> **Semaine 10.** Bilan.
+> **Rôles.** La secrétaire principale pilote, un dentiste la soutient, le vendeur répond en deux heures.
+> **Réussite.** Moins de rendez-vous oubliés, moins d’attente, et une question : « Voudriez-vous revenir au papier ? » Si oui, écouter pourquoi.
+
+= Système d’information : Personnes, données, procédures et matériels qui collectent, traitent et partagent l’information.
+= ERP (progiciel de gestion intégré) : Logiciel qui relie les fonctions autour d’une base de données commune.
+= CRM : Outil et démarche de gestion de la relation avec les clients.
+= Adoption d’une technologie : Usage réel d’un outil, lié à son utilité et à sa facilité perçues, selon Davis.
+
+!retenir Avant d’acheter un écran, comptez le fil bleu. Et demandez à celle qui ouvre la boîte.
+
+# Le service, cet objet qui n’existe pas | 6
+
+Une coupe de cheveux ne se stocke pas. Une nuit d’hôtel vide ce soir ne se vendra pas demain. Un cours raté ne se renvoie pas à l’usine. Et le client, assis au milieu, fait une partie du travail sans le savoir.
+
+## Ce qui rend un service différent
+
+| Caractère | Conséquence |
+| Immatériel | On juge sur des indices : l’accueil, la propreté |
+| Produit et vécu en même temps | L’erreur se voit tout de suite |
+| Variable | Il dépend de la personne, du moment |
+| Périssable | On ne le stocke pas |
+| Coproduit | Le client participe |
+
+## La servuction
+
+Pierre **Eiglier** et Éric **Langeard** (1987) ont fabriqué ce mot : service et production. Le service naît d’une rencontre entre quatre éléments.
+
+%matrice Le système de servuction : Le client = il participe > Le personnel en contact = il est le visage > Le support physique = lieu, machines, outils > Les autres clients = ils changent l’expérience
+
+Derrière, invisible, l’**organisation interne**. Le voisin qui crie au cinéma fait partie du service. L’hôtel n’y peut rien ? Si : des chambres familiales à l’autre bout du couloir.
+
+## Mesurer l’écart
+
+A. **Parasuraman**, Valarie **Zeithaml** et Leonard **Berry** (1985) cherchent où la qualité se perd, entre ce que le client **attendait** et ce qu’il a **perçu**. Cinq critères : la fiabilité, la réactivité, l’assurance, l’empathie, les éléments visibles.
+
+| Écart | Question |
+| De compréhension | Savons-nous ce qu’il attend ? |
+| De conception | L’avons-nous traduit en règles ? |
+| De réalisation | Le faisons-nous vraiment ? |
+| De communication | Avons-nous promis trop ? |
+
+Le premier critère est presque toujours la **fiabilité** : tenir ce que l’on a promis.
+
+## Rattraper une erreur
+
+Un client bien rattrapé peut devenir très fidèle. Quatre gestes : reconnaître, s’excuser simplement, réparer vite, faire un petit plus. Et corriger la cause, sinon on devient très bon en excuses.
+
+!scene [Le mariage sans vent] Un couple avait commandé un lâcher de cerfs-volants. Pas un souffle. Anatole a proposé aux enfants de **courir**. Trente cerfs-volants ont décollé derrière trente petites jambes. Photo superbe. Aucun manuel ne prévoyait ce geste. Voilà pourquoi on recrute, on forme, puis on fait confiance.
+
+? Une compagnie promet « jamais plus de cinq minutes d’attente ». Le temps réel est de douze minutes, meilleur que ses concurrents. Les clients sont furieux. Quel écart ?
++ L’écart de communication : la promesse est trop haute
+~ L’écart de compréhension
+~ Aucun, douze minutes suffisent
+> Promettre quinze et faire douze aurait donné des sourires. Même durée, autre histoire.
+
+?! Décrivez la servuction d’une laverie automatique, puis proposez trois améliorations, dont une qui agit sur les autres clients.
+> **Client.** Il fait presque tout : trier, doser, attendre, plier.
+> **Personnel.** Absent, sauf un numéro de téléphone. **Support.** Machines, bancs, éclairage, terminal de paiement. **Autres clients.** Ils occupent les machines, oublient leur linge, rassurent ou inquiètent le soir.
+> **Trois améliorations.** Un écran, ou un message, avec le temps restant, pour attendre ailleurs. Une grande table bien éclairée pour plier. Et, pour les autres clients, une règle affichée avec humour : « Votre linge est fini depuis dix minutes ? Votre voisin peut le poser dans le panier bleu. »
+> **Principe.** Quand il n’y a pas de personnel, le **support** et les **règles** doivent sourire à sa place.
+
+= Service : Activité immatérielle, produite et vécue en même temps, avec la participation du client.
+= Servuction : Organisation de la rencontre entre client, personnel, support physique et autres clients, selon Eiglier et Langeard.
+= Coproduction : Participation du client à la réalisation du service.
+
+!retenir Le client ne juge pas ce que vous avez fait. Il juge la différence entre votre promesse et son souvenir.
+
+# Une histoire que l’on peut vérifier | 6
+
+Le service communication propose : « Grand Vent, l’air pur de l’innovation responsable. » Marcelle lit. « C’est nous ? » Elle prend un feutre. « On répare ce que l’on vend. » Cinq mots contre cinq mots. Un seul est vrai.
+
+## À qui parle-t-on ?
+
+| Communication | Public | But |
+| Interne | Salariés | Comprendre, relier |
+| Commerciale | Clients | Faire connaître, donner envie |
+| Institutionnelle | Tous | Dire qui l’on est |
+| Financière | Banques, investisseurs | Donner confiance |
+| De crise | Tous, vite | Protéger, dire vrai |
+
+La **communication globale** cherche la cohérence. Un salarié ne doit pas découvrir la stratégie dans le journal, entre la météo et les mots croisés.
+
+## Un plan en six questions
+
+On les pose dans cet ordre. Beaucoup de messages ratés ont commencé par la quatrième.
+
+%flux Construire un message : Qui écoute ? > Que doit-il comprendre ? > Pourquoi nous croire ? > Par quel canal ? > Quand ? > Comment savoir si cela marche ?
+
+## Image, identité, réputation
+
+| Mot | Définition |
+| Identité | Ce que l’organisation est, et dit d’elle-même |
+| Image | Ce que les gens en perçoivent aujourd’hui |
+| Réputation | Ce qu’ils en pensent, après des années |
+
+La réputation se construit lentement. Elle est faite d’actes, racontés par d’autres.
+
+## Les réseaux sociaux
+
+Ils rendent chacun **média**. Avantages : proximité, écoute, vitesse. Risques : l’emballement, la réponse à chaud, le faux compte. Trois règles : répondre en public avec calme, régler en privé, revenir en public dire que c’est réglé.
+
+!attention Les **allégations écologiques** vagues sont de plus en plus encadrées. En Europe, une directive de 2024, applicable depuis le 27 septembre 2026, vise les promesses générales sans preuve, comme « vert » ou « respectueux de l’environnement ». Écrivez un fait que l’on peut vérifier : « 7 voiles sur 10 rapportées ont été réparées en 2026. »
+
+? Une entreprise annonce à la presse la fermeture d’un site, puis prévient les salariés. Quelle règle a-t-elle brisée ?
++ La communication interne passe avant l’externe
+~ La publicité comparative
+~ Le choix du bon hashtag
+> C’est aussi un problème de droit : les représentants du personnel doivent être consultés avant.
+
+?! Réécrivez cette phrase en trois versions, pour un client, un salarié, une banque : « Nous optimisons notre empreinte grâce à une solution innovante de seconde vie. »
+> **Client.** « Rapportez-nous votre voile usée. Nous la réparons, ou nous en faisons un sac, et vous recevez 15 €. »
+> **Salarié.** « À partir d’avril, quatre d’entre vous rejoignent l’atelier des sacs. Ce travail est payé au même tarif, la formation commence le 12. »
+> **Banque.** « L’activité de reprise a vendu 210 sacs à 65 € en trois mois. Nous prévoyons 1 100 ventes la première année, pour un investissement de 24 000 €. »
+> **Point commun.** Aucun mot flou. Chacun sait **quoi faire** ou **quoi croire** après avoir lu.
+
+= Communication globale : Cohérence de tous les messages internes et externes d’une organisation.
+= Image : Perception actuelle d’une organisation par un public.
+= Réputation : Jugement durable, construit par les actes et par ce que d’autres en racontent.
+
+!retenir Dites une chose vraie, à la bonne personne, dans le bon ordre. Le feutre de Marcelle fera le reste.
+
+# Le vert au milieu de la semaine | 6
+
+Tout le monde aime le rapport sur la planète. Il a une feuille d’arbre en couverture. Puis lundi arrive. L’atelier jette quatre sacs de chutes, comme chaque lundi. Le vert ne vit pas dans un rapport. Il vit, ou il meurt, au milieu de la semaine.
+
+## Faire entrer la durabilité dans chaque fonction
+
+| Fonction | Une décision concrète |
+| R&D | Concevoir pour démonter et réparer |
+| Achats | Une clause sociale, une visite chez le fournisseur |
+| Production | Réutiliser les chutes, suivre l’énergie |
+| Logistique | Moins de trajets à vide, moins d’emballage |
+| Marketing | Vendre la réparation, la location |
+| RH | Former, ouvrir les métiers, protéger la santé |
+| Finances | Compter les coûts futurs, pas seulement ceux de l’année |
+
+## L’économie circulaire
+
+%flux De la ligne au cercle : Concevoir > Fabriquer > Utiliser > Réparer > Reprendre > Transformer > Concevoir
+
+On cherche d’abord à **éviter**, puis réemployer, réparer, recycler. Le recyclage arrive presque en dernier. C’est mieux que la poubelle, moins bien qu’une bonne couture.
+
+L’**économie de la fonctionnalité** vend l’**usage** plutôt que l’objet. Une école ne veut pas posséder vingt voiles. Elle veut des enfants qui volent chaque mardi. Avec une location entretenue, Grand Vent a intérêt à fabriquer du **solide**.
+
+## L’effet rebond
+
+William Stanley **Jevons** l’avait vu dès 1865 avec le charbon : quand une technique devient plus efficace, on l’utilise davantage, et la consommation totale peut **augmenter**. Des lampes qui consomment moins… que l’on n’éteint plus. L’efficience seule ne suffit pas. Il faut regarder le **total**.
+
+## Mesurer les émissions
+
+| Périmètre | Ce que l’on compte | Exemple |
+| 1 | Émissions directes | Chaudière, camions de l’entreprise |
+| 2 | Énergie achetée | Électricité |
+| 3 | Tout le reste de la chaîne | Matières, transport, usage, fin de vie |
+
+Le troisième est souvent le plus grand, et le plus difficile à mesurer. Beaucoup de communiqués s’arrêtent aux deux premiers.
+
+%barres Émissions d’une voile, exemple simplifié : Périmètre 1 6 % > Périmètre 2 9 % > Périmètre 3 85 %
+
+!exemple [Les sacs du lundi] Une couseuse a demandé si l’on pouvait poser les patrons autrement sur la toile. Avec un logiciel et ses yeux, les chutes sont passées de 19 % à 12 %. Économie : 38 000 € par an, et un sac poubelle au lieu de quatre. Aucun arbre en couverture. Juste un lundi différent.
+
+? Une imprimante consomme 30 % de moins par page. On imprime deux fois plus. Que devient la consommation totale ?
++ Elle augmente de 40 %
+~ Elle baisse de 30 %
+~ Elle reste égale
+> 0,7 × 2 = 1,4. L’effet rebond a mangé le progrès, et la forêt.
+
+?! Un loueur de vêtements de bébé veut prouver que son modèle est plus durable que l’achat. Listez les cinq éléments à mesurer et les deux pièges.
+> **À mesurer.** Le nombre réel d’usages de chaque vêtement. Les lavages : eau, énergie, lessive. Les trajets aller et retour, et leur mode. Les emballages. La fin de vie des vêtements usés.
+> **Comparaison juste.** Un body porté dix fois dans une famille contre un body porté par huit bébés, avec tous les lavages et transports.
+> **Piège 1.** L’effet rebond : une famille peut louer **plus** de vêtements qu’elle n’en aurait achetés.
+> **Piège 2.** Oublier le grand rival du loueur : le sac de vêtements prêté par la cousine, presque imbattable.
+> **Conclusion honnête.** Le modèle peut être meilleur, à condition que les vêtements durent, voyagent peu et remplacent vraiment un achat.
+
+= Économie circulaire : Modèle qui évite, réemploie, répare et recycle pour limiter ressources et déchets.
+= Économie de la fonctionnalité : Modèle qui vend l’usage d’un bien plutôt que le bien lui-même.
+= Effet rebond : Hausse de l’usage qui réduit ou annule le gain d’une meilleure efficacité.
+= Périmètre 3 : Émissions indirectes de toute la chaîne, des fournisseurs à la fin de vie du produit.
+
+!retenir Une politique durable se reconnaît le lundi, au nombre de sacs. Regardez le total, toute la chaîne, et la cousine.
+
+# Toute l’entreprise sur une page | 6
+
+La banque demande un dossier. Azélie en a un, de 74 pages. Barnabé propose une feuille A3 avec neuf cases. « Et si tout tenait là ? » Anselme regarde la feuille, puis les 74 pages. Il range discrètement les 74 pages.
+
+## Le modèle économique
+
+Un **modèle économique** explique comment une organisation **crée**, **livre** et **capte** de la valeur. Alexander **Osterwalder** et Yves **Pigneur** (2010) l’ont dessiné en neuf cases.
+
+| Case | Question | L’unité Bateaux |
+| Clients | Pour qui ? | Pêcheurs, petits ports |
+| Proposition de valeur | Quel problème résout-on ? | Moins de carburant, réparable sur place |
+| Canaux | Comment les atteint-on ? | Essais au port, coopératives |
+| Relation | Quel lien ? | Un référent par port |
+| Revenus | Comment gagne-t-on ? | Vente, entretien annuel |
+| Ressources clés | Avec quoi ? | Couture de sécurité, brevet, confiance |
+| Activités clés | Que doit-on très bien faire ? | Régler, réparer en 48 heures |
+| Partenaires | Avec qui ? | Nautec pour l’électronique, chantiers |
+| Coûts | Combien ? | Toile, déplacements, formation |
+
+La partie droite parle au **client**. La partie gauche parle de **faire**. En bas, l’argent.
+
+## Le lire comme une détective
+
+1. Les **revenus** couvrent-ils les **coûts**, et quand ?
+2. Quelle case est une **supposition** ? On la teste d’abord.
+3. Quelle case serait un **désastre** si elle disparaissait ?
+4. Un concurrent peut-il copier **l’ensemble** ?
+
+## Quelques modèles connus
+
+| Modèle | Idée | Question gênante |
+| Abonnement | Payer chaque mois | Qui paie sans utiliser ? |
+| Gratuit et payant | Le gratuit attire vers le payant | Quelle part paie vraiment ? |
+| Plateforme | Relier deux publics | Qui protège les plus faibles ? |
+| Lame et rasoir | L’objet peu cher, la recharge chère | Et les déchets ? |
+| Location entretenue | Payer l’usage | Qui supporte la casse ? |
+
+!exemple [La case oubliée] Première version de Barnabé : tout était rempli, sauf « Relation ». Sidonie a demandé : « Qui répond à un pêcheur, dimanche, 5 h ? » Personne. Or un pêcheur ne vit pas du lundi au vendredi. On a ajouté une astreinte. Coût : 31 000 € par an. Sans elle, la proposition de valeur était un joli mensonge.
+
+? Une plateforme de cours particuliers a 4 000 élèves inscrits et 30 professeurs. Quel est son problème principal ?
++ Un des deux publics manque : la valeur ne se crée pas
+~ Trop de professeurs
+~ Le logo
+> Une plateforme est une fête : il faut des invités des deux côtés, et en même temps.
+
+?! Dessinez le modèle en neuf cases d’un atelier qui répare des vélos dans les cours d’entreprises. Indiquez la supposition la plus risquée et un test.
+> **Clients.** Employeurs qui paient, salariés qui profitent. **Valeur.** « Votre vélo réparé pendant que vous travaillez. » **Canaux.** Responsables RH, affiches dans le garage à vélos. **Relation.** Même réparatrice chaque mois. **Revenus.** Forfait mensuel de l’entreprise, pièces payées par le salarié. **Ressources.** Camionnette, réparatrices, stock de pièces. **Activités.** Diagnostiquer, réparer, planifier. **Partenaires.** Fournisseur de pièces, assureur, ville. **Coûts.** Salaires, camionnette, pièces.
+> **Supposition risquée.** Les employeurs accepteront-ils de payer un forfait ?
+> **Test.** Proposer à cinq entreprises une journée payante à 250 €, avant d’acheter la camionnette. Si deux disent oui et redemandent, on avance.
+> **Piège évité.** Demander « Est-ce une bonne idée ? » Tout le monde dit oui. Demander « Quelle date vous convient, et à qui dois-je envoyer la facture ? »
+
+= Modèle économique : Façon dont une organisation crée, délivre et capte de la valeur.
+= Canevas de modèle économique : Outil en neuf cases d’Osterwalder et Pigneur pour décrire un modèle économique.
+= Proposition de valeur : Ce qu’une offre apporte à un client et pourquoi il la choisit.
+= Plateforme : Organisation qui met en relation plusieurs groupes d’utilisateurs et facilite leurs échanges.
+
+!retenir Une page suffit pour voir si l’histoire tient debout. Cherchez la case trop vite remplie. Elle parle sans doute d’un dimanche à 5 h.
+
+# Atelier : la conserverie qui voulait tout | 6
+
+Une heure, un cas complet. Tous les services y passent. Avant de lire, tracez deux colonnes : « fait » et « lien ». La seconde vaut plus cher.
+
+## Le cas
+
+**Maison Oriel** prépare des conserves de légumes. 70 salariés, 14 M€ de ventes. En janvier, la direction a lancé quatre projets en même temps.
+
+- La **vente** a obtenu une grande enseigne : 40 % de volume en plus dès juin.
+- Les **achats** ont remplacé deux maraîchers voisins par un grossiste, 11 % moins cher.
+- Le **marketing** a imprimé une étiquette : « Le goût du voisin, cueilli hier. »
+- L’**usine** a supprimé les stocks pour « devenir lean ».
+
+En juillet : retards, pénalités de 90 000 €, neuf intérimaires formés en une matinée, onze retours pour bocaux mal fermés. Un journaliste demande de quel voisin il s’agit. La directrice des ressources humaines apprend la nouvelle commande… dans l’atelier.
+
+## Les questions
+
+1. Montrez que chaque décision, seule, pouvait se défendre.
+2. Expliquez pourquoi, ensemble, elles se détruisent.
+3. Proposez un plan : cette semaine, ce trimestre, cette année.
+
+?! Rédigez une page et demie, puis comparez.
+> **1. Seules, elles se défendent.** Un grand client apporte du volume. Un fournisseur moins cher améliore la marge. Une étiquette chaleureuse différencie. Réduire les stocks libère de l’argent. Aucune n’est absurde.
+> **2. Ensemble, elles se contredisent.** Plus de volume **et** moins de stock, pendant une saison agricole : la moindre irrégularité bloque l’usine. Le grossiste lointain **contre** l’étiquette « le voisin » : une promesse fausse, un risque juridique. Une hausse de 40 % **sans** prévenir les ressources humaines : des intérimaires peu formés, donc des bocaux dangereux. L’organisation raisonne par **fonctions**, pas par **processus**. Chaque service a gagné, l’entreprise a perdu. C’est un défaut de **management stratégique** : personne n’a tenu la route commune.
+> **3. Cette semaine.** Bloquer les lots suspects et prévenir l’autorité compétente si la sécurité du produit est en cause. Retirer l’étiquette. Appeler l’enseigne avec un calendrier réaliste. Arrêter les formations d’une matinée : pas de poste de fermeture sans deux jours avec une ancienne.
+> **Ce trimestre.** Un stock de sécurité avant la saison. Retour de l’un des deux maraîchers pour une gamme locale, avec un prix assumé. Un comité de quarante minutes chaque lundi : vente, achats, usine, ressources humaines, qualité. Aucune commande de plus de 5 % du volume sans son avis.
+> **Cette année.** Choisir. Soit le **volume**, avec des achats et une usine conçus pour cela. Soit le **voisin**, avec des volumes modestes et une vraie histoire. Porter vous dirait qu’à vouloir les deux, on risque l’enlisement au milieu.
+
+## La question à poser dans toute entreprise
+
+%flux Le test de cohérence : Que promettons-nous ? > Que faut-il très bien faire pour tenir ? > Chaque service en a-t-il les moyens ? > Se parlent-ils avant ?
+
+!retenir La plupart des échecs ne viennent pas d’une mauvaise décision. Ils viennent de quatre bonnes décisions qui ne se sont jamais rencontrées.
+# Quatre heures, une montre et un stylo | 7
+
+Barnabé pose devant lui une bouteille d’eau, deux stylos, une montre. « Tu pars en expédition ? » demande Marcelle. « En management. » Elle ajoute un croissant. « Alors prends des vivres. »
+
+## Ce que l’on vous donne, ce que l’on attend
+
+| Élément | Précision |
+| Durée | 4 heures |
+| Coefficient et crédits | 1, pour 14 crédits européens |
+| Documents autorisés | Aucun. Pas de calculatrice |
+| Première partie | Analyse managériale d’une ou plusieurs organisations, avec un dossier |
+| Seconde partie | Une question problématisée |
+
+La seconde partie pèse lourd : la moitié dans le sujet zéro, 11 points sur 20 en 2024, plus de la moitié en 2026.
+
+%barres Moyenne nationale de l’épreuve, sur 20 : Session 2024 8,9 > Session 2025 9,1 > Session 2026 8,7
+
+%barres Candidats à 10 ou plus : Session 2024 42,7 % > Session 2025 46,1 % > Session 2026 40,6 %
+
+Moins d’un candidat sur deux atteint la moyenne. Ce n’est pas une montagne. C’est une porte avec un mode d’emploi que beaucoup n’ont pas lu.
+
+## Les reproches du jury 2026, traduits
+
+| Le jury écrit que… | Faites plutôt |
+| Les copies paraphrasent les documents | Citez un fait, puis dites ce qu’il **prouve** |
+| Les notions sont vagues | Une définition en une ligne |
+| La question longue est bâclée | Gardez-lui la moitié du temps |
+| Les exemples viennent seulement du cas | Préparez dix organisations bien connues |
+| Le plan est invisible | Titres, phrases d’annonce, espaces |
+
+## Un emploi du temps qui respire
+
+| De | À | Travail |
+| 0 h 00 | 0 h 20 | Lire les **questions**, puis le dossier, en surlignant |
+| 0 h 20 | 1 h 45 | Rédiger la première partie |
+| 1 h 45 | 2 h 25 | Brouillon de la question longue |
+| 2 h 25 | 3 h 45 | La rédiger |
+| 3 h 45 | 4 h 00 | Relire |
+
+Certains commencent par la question longue, pour l’avoir quand l’esprit est frais. C’est possible, mais lisez d’abord tout le dossier : il nourrit la question.
+
+!attention Écrivez l’heure de fin de chaque partie en haut de votre brouillon. À l’heure dite, on **passe à la suite**. Les cinq dernières minutes sur une question rapportent un demi-point. Les cinq premières sur la suivante en rapportent deux.
+
+? À 1 h 45, il vous reste une question de la première partie, sur 2 points. Que faites-vous ?
++ Quatre lignes avec une notion et un fait, puis je passe à la question longue
+~ Je prends quarante minutes pour bien la finir
+~ Je la laisse blanche
+> Quatre lignes justes prennent souvent la moitié des points. Le blanc n’en a jamais pris aucun.
+
+?! Prenez un vieux sujet. Lisez-le vingt minutes, avec une montre. Ensuite, sans rien écrire d’autre, notez pour chaque question : la notion attendue, deux faits du dossier, le temps que vous lui donnez.
+> **Ce que vous venez de faire** est le meilleur entraînement par minute passée. On rate rarement l’UE 7 faute de style, on la rate faute de **tri**.
+> **À vérifier.** Chaque question a-t-elle une notion **du programme** ? Le total des temps fait-il bien quatre heures ? La question longue a-t-elle la moitié ?
+> **Faites-le cinq fois** avant l’épreuve, sur cinq sujets différents, à deux si possible : on compare, on rit, on retient.
+
+= Sujet zéro : Exemple officiel de sujet publié avec un nouveau programme.
+
+!retenir Une montre, un plan, une règle : à l’heure dite, on avance. Et un croissant, à la deuxième heure.
+
+# Le verbe est votre patron | 7
+
+« Identifiez les parties prenantes. » Barnabé écrit trois pages sur Freeman, sa vie, son œuvre. Il obtient 0,5 sur 3. Le correcteur a noté : « Où sont-elles ? » Le verbe demandait des noms. Barnabé lui a offert une biographie.
+
+## Douze verbes, douze travaux
+
+| Verbe | Travail | Longueur probable |
+| Citer, identifier | Des noms, une preuve chacun | Courte |
+| Définir | Une phrase précise | Très courte |
+| Caractériser | Des critères appliqués au cas | Moyenne |
+| Présenter | Une description ordonnée | Moyenne |
+| Expliquer | Des causes, un mécanisme | Moyenne |
+| Illustrer | Un exemple relié | Courte |
+| Comparer | Des critères, ressemblances, différences | Moyenne |
+| Justifier | Des raisons « pour » | Moyenne |
+| Analyser | Découper, relier, effets | Longue |
+| Apprécier, évaluer | Pour, contre, **avis** | Longue |
+| Diagnostiquer | Forces, faiblesses, enjeu | Longue |
+| Proposer | Une solution, ses conditions, ses limites | Moyenne |
+
+## Les quatre étages
+
+%flux Une réponse qui marque : Notion > Fait > Lien > Conclusion
+
+| Étage | Question « Caractérisez la structure de Grand Vent. » |
+| Notion | Une structure se décrit par la division du travail, la coordination et la répartition du pouvoir. |
+| Fait | L’atelier, la vente et la R&D ont chacun leur responsable ; l’unité Bateaux a son propre objectif. |
+| Lien | Le regroupement est d’abord **fonctionnel**, avec une première unité **divisionnelle**, car ce marché exige de la vitesse. |
+| Conclusion | La structure est donc mixte, en transition. |
+
+Quatre phrases. Trois points. Aucune biographie.
+
+## Cinq phrases à ne plus écrire
+
+| À jeter | Pourquoi | À la place |
+| « De nos jours, le monde bouge » | Vrai depuis les dinosaures | Un fait du dossier |
+| « Le document 2 dit que… » | Paraphrase | « La baisse de 12 % montre que… » |
+| « Il existe plusieurs auteurs » | Vide | **Un** auteur, utile |
+| « C’est une bonne entreprise » | Opinion sans critère | « Efficace, car… » |
+| « Pour conclure, c’est complexe » | Fuite | Une réponse avec condition |
+
+!exemple [Le même fait, deux copies] Dossier : « Les ventes augmentent de 9 %, les départs doublent. » **Copie A** : « On voit que les ventes augmentent et que les départs doublent. » **Copie B** : « L’entreprise est efficace à court terme, mais sa performance sociale recule. Si les départs portent sur les vendeurs qualifiés, la hausse de 9 % est fragile. » Même document. La seconde pense.
+
+? « Appréciez la décision de fermer l’atelier de Lille. » Que ne doit-on surtout pas oublier ?
++ Donner un avis, avec ses conditions
+~ Rappeler l’histoire de Lille
+~ Citer six auteurs
+> « Apprécier » est une balance. Sans aiguille, elle décore.
+
+?! Transformez cette réponse sans intérêt en réponse à quatre étages : « Dans cette clinique, la communication est mauvaise. Il faudrait mieux communiquer. » Fait disponible : « Les infirmières découvrent les nouveaux horaires sur un panneau le dimanche soir. »
+> **Notion.** La communication descendante transmet les décisions ; elle n’est efficace que si le canal permet de comprendre et de répondre.
+> **Fait.** Ici, les horaires sont affichés le dimanche soir, sans échange.
+> **Lien.** Ce canal pauvre, au sens de Daft et Lengel, convient mal à une décision qui touche la vie personnelle. Il crée aussi un sentiment d’injustice procédurale : on connaît le résultat, pas la règle.
+> **Conclusion.** La communication est donc insuffisante moins par sa quantité que par son moment et son absence de retour. Une réunion courte le jeudi, puis un affichage, répondrait au problème.
+
+= Paraphrase : Répétition d’un document avec d’autres mots, sans analyse.
+
+!retenir Lisez le verbe à voix basse. Faites ce qu’il dit, rien de moins, rien de plus. Puis montez les quatre étages.
+
+# Lire un dossier avec trois couleurs | 7
+
+Huit pages, sept documents, un tableau, un article, une interview du président. Barnabé commence au début et surligne tout. Au bout de vingt minutes, le dossier est entièrement jaune. Magnifique. Inutile.
+
+## D’abord les questions
+
+Un dossier se lit avec une **pince**, pas avec un filet. On lit les questions, on note la notion attendue, **puis** on cherche.
+
+| Couleur | Pour… | Exemple |
+| Rouge | Un problème, une tension | « refuse », « retards » |
+| Bleu | Un fait chiffré, une date | « 9 % », « depuis 2021 » |
+| Vert | Une ressource, une réussite | « brevet », « fidélité » |
+
+Et dans la marge, un seul mot : la notion. « Agence. » « Enracinement. » « Goulot. » C’est ce mot qui deviendra une réponse.
+
+## Chaque document a un caractère
+
+| Document | Il est utile pour… | Méfiez-vous de… |
+| Interview du dirigeant | Vision, style, valeurs | La publicité |
+| Tableau de chiffres | Preuves, évolutions | Un pourcentage sans total |
+| Article de presse | Contexte, concurrents | Le titre |
+| Organigramme | Structure | Le pouvoir réel |
+| Texte théorique | La notion attendue | Le recopier |
+| Témoignage de salarié | Culture, tensions | Une seule voix |
+
+Un document peut en **contredire** un autre. C’est rarement un hasard. « Nous écoutons nos équipes », dit le président. « On l’a appris par la presse », dit la caissière. Le point est entre les deux.
+
+## Un tableau de tri, au brouillon
+
+| Question | Notion | Faits | Doc. |
+| 1 | Parties prenantes | Maire, fonds, syndicat | 1, 3 |
+| 2 | Structure | Quatre régions, siège de 300 | 2 |
+| 3 | Conduite du changement | « par la presse » | 5 |
+| Longue | Autonomie et contrôle | 1, 5, + exemples | tous |
+
+La dernière ligne se remplit **pendant** toute l’épreuve. À chaque fait intéressant, on y ajoute un mot. Deux heures plus tard, le brouillon est à moitié écrit.
+
+!attention Les chiffres se **commentent**. Écrivez « Les ventes passent de 40 à 50 M€ (+ 25 %), alors que le marché n’a pris que 5 % : l’entreprise gagne des parts. » Et sans calculatrice, un ordre de grandeur juste vaut mieux qu’une décimale fausse.
+
+? Le président dit : « Notre structure est très décentralisée. » Le document 4 indique que tout achat de plus de 100 € est validé au siège. Que faites-vous ?
++ J’écris que le discours et la pratique se contredisent, et ce que cela produit
+~ Je crois le président, il connaît sa maison
+~ J’ignore le document 4
+> Une contradiction dans un dossier est un cadeau emballé.
+
+?! Voici un extrait. Extrayez trois faits et reliez chacun à une notion. « Fondée par deux amis, la société Taupe et Fils compte 180 personnes. Les deux fondateurs signent encore toutes les factures. Les jeunes ingénieurs partent après 14 mois en moyenne. Une nouvelle associée, un fonds, demande la vente d’une filiale déficitaire que l’un des fondateurs a créée pour son frère. »
+> **Fait 1.** « Signent encore toutes les factures », 180 personnes. **Notion** : centralisation et configuration entrepreneuriale devenue trop petite, crise d’autonomie de Greiner.
+> **Fait 2.** « Partent après 14 mois. » **Notion** : implication faible, défection au sens de Hirschman, sans doute un besoin d’autonomie non satisfait (Deci et Ryan).
+> **Fait 3.** « Une filiale déficitaire créée pour son frère », « un fonds demande la vente ». **Notion** : relation d’agence, conflit entre logique familiale et logique financière, escalade de l’engagement.
+> **Fil commun.** Une croissance qui a dépassé le mode de gouvernement de ses créateurs. Vous venez de trouver l’introduction.
+
+!retenir Une pince, trois couleurs, un mot dans la marge. Si tout est jaune, rien ne brille.
+
+# Construire une réponse qui tient debout | 7
+
+La question longue est un pont. Une rive : la question. L’autre : votre réponse. Entre les deux, trois piliers. Beaucoup de candidats livrent un très joli tas de pierres.
+
+## Étape 1 : démonter
+
+| Dans la question… | Faites… |
+| Les noms | Une définition chacun |
+| Les petits mots : « réellement », « toujours », « seul », « faut-il » | Entourez-les, c’est là qu’est la tension |
+| Le cadre : une entreprise, un secteur, « les organisations » | Respectez-le |
+
+« Le télétravail **suffit-il** à attirer les jeunes ? » Sans « suffit-il », on raconte le télétravail. Avec, on discute.
+
+## Étape 2 : trouver la tension
+
+Une **problématique** met face à face deux idées vraies. « Le télétravail attire, car il donne de l’autonomie ; mais il peut priver un débutant de ce qu’il cherche le plus : apprendre avec d’autres. **À quelles conditions** devient-il un vrai atout ? »
+
+## Étape 3 : choisir un plan
+
+| Forme | Quand ? | Squelette |
+| Discussion | « Peut-on… », « Est-ce que… » | Oui. Mais. Donc, à ces conditions |
+| Leviers | « Comment… » | Obstacles. Leviers. Conditions |
+| Relation | « Quels liens entre A et B ? » | A agit sur B. B agit sur A. Tensions |
+| Évolution | « En quoi… change ? » | Avant. Ce qui change. Limites |
+
+Deux ou trois parties, deux idées dans chacune. Pas sept.
+
+## Étape 4 : écrire un paragraphe
+
+%flux Un paragraphe en cinq temps : Une idée > Un auteur ou une notion > Un fait du cas > Un autre exemple > Une phrase qui répond
+
+!exemple [Un paragraphe complet] « L’autonomie accélère les décisions simples. Quand la personne qui a l’information peut décider, on supprime une attente : c’est le principe de la décentralisation. Chez Grand Vent, le droit d’offrir 50 € a divisé par cinq les appels au siège. De même, les petites équipes d’infirmières de Buurtzorg organisent elles-mêmes leurs tournées. L’autonomie est donc un levier de réactivité, à condition que la limite soit claire. »
+
+## Étape 5 : ouvrir et fermer
+
+| Introduction, en quatre phrases | Conclusion, en trois |
+| Un fait concret | Une réponse nette |
+| Les définitions | Sa condition la plus importante |
+| La problématique | Une ouverture modeste, liée au sujet |
+| L’annonce du plan | |
+
+On rédige l’introduction **après** le plan. Et la conclusion **avant** d’être fatigué : écrivez-en deux lignes sur le brouillon dès 2 h 20.
+
+? Quelle problématique est la meilleure pour « Faut-il supprimer les managers de proximité ? »
++ « Comment garder ce que ces managers apportent, tout en donnant plus d’autonomie aux équipes ? »
+~ « Qu’est-ce qu’un manager de proximité ? »
+~ « Nous verrons les avantages, puis les inconvénients. »
+> La deuxième est une définition, la troisième un sommaire. La première contient un nœud.
+
+?! Démontez ce sujet et proposez un plan avec auteurs et exemples : « La confiance peut-elle remplacer le contrôle dans les organisations ? »
+> **Mots.** Confiance : accepter de dépendre d’autrui en croyant à sa compétence, sa bienveillance, son intégrité (Mayer). Contrôle : vérifier et orienter. Petit mot : **remplacer**.
+> **Tension.** La confiance réduit le coût du contrôle, mais sans aucun contrôle, la confiance devient aveugle, et fragile.
+> **Problématique.** La confiance rend-elle le contrôle inutile, ou en change-t-elle la forme ?
+> **I. La confiance peut remplacer une partie du contrôle.** A. Elle libère la motivation : McGregor, théorie Y, Deci et Ryan. B. Elle coordonne à moindre coût : Ouchi et le clan, Buurtzorg.
+> **II. Elle ne le remplace pas entièrement.** A. Asymétries d’information, aléa moral : Jensen et Meckling. B. Certains risques n’admettent pas l’erreur : sécurité, argent public, organisations à haute fiabilité.
+> **III. Elle le transforme.** A. Du contrôle des gestes à celui des résultats : Drucker, autocontrôle. B. Un contrôle discuté et compris **nourrit** la confiance : règle conjointe de Reynaud, justice procédurale.
+> **Conclusion.** Non, la confiance ne remplace pas le contrôle ; elle en choisit un meilleur.
+
+= Problématique : Question précise qui exprime la tension d’un sujet et guide le plan.
+= Plan dialectique : Plan qui affirme, discute, puis dépasse en posant des conditions.
+
+!retenir Une rive, une tension, deux ou trois piliers, l’autre rive. Si l’on peut lire vos titres et connaître votre réponse, le pont tient.
+# Dix-huit cas éclairs, première moitié | 7
+
+Neuf petits cas. Dix minutes chacun. Cachez le corrigé avec une feuille, ou avec une mouette. Écrivez **quatre étages** : notion, fait, lien, conclusion.
+
+## Contexte et parties prenantes
+
+?! **Cas 1. Le stade.** Une ville veut construire un stade. Un promoteur puissant y tient. Des riverains, sans moyens, craignent le bruit et la fin d’un jardin d’enfants. Un oiseau protégé y niche. Classez les acteurs avec Mitchell, Agle et Wood et conseillez le maire.
+> **Notion.** Trois attributs : pouvoir, légitimité, urgence. Leur nombre indique l’attention à donner.
+> **Classement.** Promoteur : pouvoir, légitimité par le contrat, urgence s’il a des dates ; partie prenante **définitive**. Riverains : légitimité et urgence, peu de pouvoir ; **dépendants**. Oiseau : il ne parle pas, mais des associations et la loi le font ; pouvoir juridique réel.
+> **Conseil.** Ne pas négliger les riverains : alliés à une association et à un juge, ils gagnent le pouvoir qui leur manque. Les consulter **avant** le permis, garder ou déplacer le jardin, étudier un autre terrain.
+> **Conclusion.** Le modèle est une photo. Les alliances en font un film.
+
+?! **Cas 2. Le fondateur qui ne partait pas.** Un groupe familial de 900 personnes. Le président, 74 ans, a nommé deux fois son successeur, puis l’a écarté. Le conseil réunit son épouse, son avocat et deux amis. Un fonds possède 20 %. Quels risques ? Quelles règles ?
+> **Notions.** Relation d’agence, enracinement, gouvernance.
+> **Lien.** Les administrateurs dépendent du président : le contrôle est faible. Le fonds, minoritaire, craint pour sa part. L’absence de succession menace tous les acteurs, salariés compris.
+> **Règles.** Deux administrateurs indépendants. Un comité de succession avec un calendrier. Un pacte familial sur les emplois des proches. Un plan en cas d’accident, relu chaque année.
+> **Nuance.** Un dirigeant familial peut aussi protéger le long terme : on corrige l’absence de contre-pouvoir, pas la famille.
+
+?! **Cas 3. L’eau « neutre ».** Une marque d’eau en bouteille affiche « Neutre en carbone » grâce à des arbres plantés au loin. Ses émissions ont augmenté de 6 %. Analysez.
+> **Notion.** Écoblanchiment : communication qui donne une image écologique trompeuse.
+> **Lien.** La compensation ne réduit pas les émissions, qui montent. Le message général cache le fait principal.
+> **Risques.** Perte de confiance, sanctions pour pratique trompeuse, démobilisation des salariés qui y croyaient. Depuis septembre 2026, une directive européenne vise justement les promesses de neutralité fondées sur la compensation.
+> **Mieux.** Publier le total, viser une baisse datée, travailler sur la bouteille, la consigne et le transport, puis parler des arbres, à part.
+
+## Stratégie
+
+?! **Cas 4. La cabine photo.** Une société possède 2 000 cabines de photo d’identité. Les téléphones font des photos. L’administration accepte les images en ligne. Diagnostiquez avec les cinq forces et proposez une route.
+> **Forces.** Produit de **substitution** très fort. Clients occasionnels, peu fidèles. Pouvoir de l’administration, qui écrit la norme : c’est souvent la sixième force. Concurrents directs peu nombreux. Nouveaux entrants faciles par application.
+> **Ressources.** 2 000 emplacements dans des lieux de passage, une technique fiable, un droit de transmettre des photos conformes.
+> **Route.** S’appuyer sur l’emplacement et la conformité : signatures officielles, documents, petites démarches pour ceux qui n’ont pas d’imprimante. Une diversification **liée**.
+> **Limite.** Tester 20 cabines avant de transformer les 2 000.
+
+?! **Cas 5. Le géant et la boulangerie.** Un groupe de restauration rapide achète une boulangerie artisanale réputée et veut ouvrir 60 magasins en un an. Que disent les ressources et compétences ? Quel mode de croissance ?
+> **Notion.** Une ressource stratégique est utile, rare, difficile à imiter et bien organisée (VRIO, Barney).
+> **Lien.** Ici, la ressource est un savoir **tacite** : la main, le temps, l’équipe. En 60 copies et un an, elle se dilue. Le groupe risque d’acheter un nom et de perdre le pain.
+> **Conseil.** Cinq ouvertures la première année, chacune avec un boulanger formé six mois par les fondateurs. Une part du capital gardée par eux.
+> **Conclusion.** La croissance externe achète vite des actifs. Elle n’achète jamais la patience.
+
+?! **Cas 6. Coincé au milieu.** Une chaîne d’hôtels a des chambres à 95 €, entre le voisin à 55 € et le bel hôtel à 160 €. Taux d’occupation en baisse depuis trois ans. Commentez avec Porter, puis Bowman.
+> **Porter.** Ni les coûts les plus bas, ni une vraie différence : enlisée au milieu. Deux chemins : réduire franchement les coûts, ou offrir une différence que l’on remarque et que l’on paie.
+> **Bowman.** Une stratégie **hybride** peut marcher : un prix moyen avec **une** valeur très forte. Exemple : le meilleur sommeil de la ville, silence garanti, literie superbe, petit déjeuner jusqu’à midi, et rien d’autre.
+> **Avis.** Le milieu n’est pas interdit. Le milieu **sans raison** l’est.
+
+## Comportements
+
+?! **Cas 7. La prime qui divise.** Un service de maintenance de huit personnes entre dans un système de prime individuelle au nombre de pannes réparées. Trois mois après, les pannes simples sont réparées deux fois, les graves attendent, plus personne n’aide le débutant. Expliquez.
+> **Goodhart et Vroom.** La cible récompense le **nombre** : l’effort se porte sur les pannes faciles. L’instrumentalité est forte, mais dans la mauvaise direction.
+> **Équipe.** Le travail était interdépendant. La prime le rend concurrent. Aider un débutant coûte désormais de l’argent.
+> **Motivation intérieure.** Deci et Ryan : la fierté du beau diagnostic est remplacée par un compteur.
+> **Correction.** Un indicateur commun, le temps d’arrêt total des machines, une part liée à la formation du débutant, et un retour mensuel sur les pannes évitées. On récompense enfin ce que l’on veut.
+
+?! **Cas 8. Les deux infirmiers.** Un service refuse un nouveau logiciel. Le directeur organise une formation de trois jours. Rien ne change. Proposez une autre lecture.
+> **Lecture naïve.** Ils ne savent pas, donc on forme.
+> **Lecture stratégique, Crozier et Friedberg.** Que perdent-ils ? Deux infirmiers expérimentés sont consultés par tous. Le logiciel affiche les protocoles à tout le monde. Il supprime leur zone d’incertitude. Il permet aussi de compter les gestes : une crainte de contrôle.
+> **Vérifier.** Ce sont des hypothèses. Des entretiens et une journée d’observation les confirmeront ou non.
+> **Action.** Leur confier la validation des protocoles. Garantir par écrit que les données ne servent pas à noter les personnes. Corriger les deux écrans les plus lents. Puis former.
+
+?! **Cas 9. La fusion des deux bibliothèques.** L’une aime le silence, l’autre les ateliers bruyants. Même ville, même budget, un seul bâtiment en septembre. La directrice dit : « Une bonne fête d’équipe réglera ça. » Réagissez.
+> **Notion.** Culture organisationnelle, trois couches de Schein.
+> **Lien.** Le bruit est un artefact. Dessous, deux croyances : « un livre est un refuge », « un livre est une rencontre ». Une fête agit sur la surface.
+> **Follett.** Ne pas couper en deux, trouver l’intégration : deux espaces, des heures, une signalétique claire, une équipe mixte qui écrit **le métier commun**.
+> **Lewin.** Dégeler avant septembre : faire une semaine chacun chez l’autre.
+> **Et la fête ?** Oui, après la première réussite commune. Elle célébrera quelque chose.
+
+!retenir Dans chaque corrigé, cherchez le **lien**. C’est lui qui fait passer d’une bonne élève à une bonne manager.
+
+# Dix-huit cas éclairs, seconde moitié | 7
+
+Neuf autres. Un conseil : après chaque cas, notez l’auteur que vous avez **oublié**. Votre liste de révision s’écrira toute seule.
+
+## Structure
+
+?! **Cas 10. Soixante-dix filiales.** Un groupe de dépannage achète des plombiers, des serruriers, des électriciens. Soixante-dix petites sociétés, chacune avec son logiciel, sa voiture, son numéro. Le client qui a une porte cassée **et** une fuite appelle deux fois. Conseillez.
+> **Notions.** Décentralisation, structure divisionnelle, différenciation et intégration (Lawrence et Lorsch).
+> **Lien.** La proximité est la force. Mais il manque l’intégration : aucun lien entre métiers, des achats dispersés.
+> **Proposition.** Un numéro commun, un planning partagé par ville, des achats groupés. Le choix des chantiers, des équipes et des devis reste local.
+> **Risque.** À trop unifier, on ferait partir les artisans qui avaient vendu leur entreprise… pour rester un peu chez eux.
+
+?! **Cas 11. Le studio de vingt personnes.** Un studio d’animation passe de vingt à quatre-vingts personnes grâce à un succès. On crée onze procédures et deux étages de chefs. Les meilleurs créateurs partent. Analysez.
+> **Greiner.** La croissance crée une crise : il fallait plus de coordination.
+> **Burns et Stalker.** Mais l’activité reste changeante : la structure devait rester **organique**. On a choisi une réponse mécanique.
+> **Mintzberg.** Une adhocratie se coordonne par ajustement mutuel et équipes de projet, pas par onze procédures.
+> **Conseil.** Des équipes de huit à douze personnes, une productrice par équipe, une réunion ouverte par semaine. Deux procédures seulement : la sauvegarde et les droits d’auteur.
+> **Leçon.** Grandir demande plus d’**organisation**, ce qui ne veut pas dire plus de **papier**.
+
+?! **Cas 12. L’usine « libérée ».** Un directeur supprime les chefs d’équipe le lundi. Le vendredi, trois ouvriers assurent leur travail en plus du leur, sans salaire de plus. Il se dit pionnier. Votre avis ?
+> **Notion.** Organisation responsabilisante : but, moyens, règles de décision, soutien.
+> **Lien.** Ici, ni moyens, ni règles, ni temps. Des tâches ajoutées sans contrepartie : injustice selon Adams, surcharge de rôle selon Kahn.
+> **Risque.** Un pouvoir informel prend la place de l’ancien. La sécurité n’a plus de responsable identifié, ce qui engage le directeur.
+> **Avis.** On peut réussir cette transformation, mais elle prend des années. Rétablir une responsabilité claire dès lundi, puis ouvrir la discussion.
+
+## Décision et pouvoir
+
+?! **Cas 13. L’aéroport des moutons.** Une région a dépensé 40 M€ pour un aéroport. Deux vols par semaine. Il faudrait 12 M€ pour l’agrandir « afin de rentabiliser ». Quels mécanismes ?
+> **Coûts passés et escalade.** Les 40 M€ sont dépensés dans tous les cas. Ils ne sont pas un argument.
+> **Statu quo et réputation.** Arrêter oblige à avouer.
+> **Bonne question.** « Avec 12 M€, quel est le meilleur moyen de relier la région ? » Un train plus fréquent, un car, un meilleur réseau numérique entrent dans la comparaison.
+> **Méthode.** Un décideur différent de celui du début, une étude contradictoire, un pré-mortem. Et une solution digne pour les moutons, qui aiment la piste.
+
+?! **Cas 14. Trois réponses, un robot.** Une entreprise utilise un logiciel pour présélectionner des candidats. Il écarte presque toutes les personnes de plus de 50 ans. La responsable répond : « Il est neutre, c’est une machine. »
+> **Notion.** Biais algorithmique : le système apprend des choix passés.
+> **Lien.** Si l’on embauchait surtout des jeunes, il reproduit cette règle sans la dire. En droit, l’âge est un critère de discrimination interdit, que le tri soit fait à la main ou non.
+> **Biais humain.** La responsable montre un biais d’automatisation.
+> **Actions.** Suspendre. Revoir les dossiers écartés. Mesurer les écarts régulièrement. Ne garder que des critères utiles au poste. Une vraie personne, avec du temps, pour les cas refusés. Informer les candidats.
+
+?! **Cas 15. La nouvelle proviseure.** Une proviseure arrive dans un lycée où trois adjoints se détestent. Chacun vient la voir le premier soir, avec un dossier sur les deux autres. Que fait-elle ?
+> **Mintzberg.** Une petite arène politique : pas de centre.
+> **Piège.** Accepter un dossier, c’est entrer dans un clan. Elle les remercie et ne les lit pas ce soir-là.
+> **Première semaine.** Rencontrer chacun avec la **même** question : « Qu’est-ce que les élèves perdent aujourd’hui ? » Réunir les trois sur **un** problème concret, par exemple les absences. Répartir par écrit qui décide quoi.
+> **Limite.** Annoncer la règle : on parle des absents comme s’ils étaient là. L’appliquer elle-même.
+> **Conclusion.** Elle ne supprime pas la politique. Elle lui donne un sujet utile et un cadre.
+
+## Opérations
+
+?! **Cas 16. Le salon de coiffure plein.** Un salon refuse vingt clients par jour. Trois coiffeurs, deux bacs, un sèche-cheveux en panne une fois sur deux. La patronne veut embaucher un quatrième coiffeur. Bonne idée ?
+> **Goldratt.** Où est le goulot ? On observe : les clients attendent surtout un **bac**. Un quatrième coiffeur attendrait aussi.
+> **D’abord.** Réparer le sèche-cheveux. Laver certains clients avant l’heure de leur coupe. Réserver les colorations aux heures calmes.
+> **Ensuite.** Un troisième bac, sans doute moins cher qu’un salaire annuel.
+> **Enfin.** Si le goulot devient la coupe, alors seulement, embaucher.
+> **Service.** On ne stocke pas une coupe : des prix plus doux le mardi matin peuvent déplacer la demande.
+
+?! **Cas 17. La clinique cinq étoiles.** Accueil superbe, plantes vertes, notes de 4,8. Mais deux infections en trois mois. La direction insiste sur les notes. Commentez.
+> **Qualité.** Les clients jugent ce qu’ils voient. Ils ne voient pas les infections : un besoin **implicite**, essentiel, n’est pas mesuré.
+> **Goodhart.** La note est devenue la cible.
+> **Edmondson.** A-t-on signalé des problèmes avant ? Si personne n’a parlé, il manque une sécurité psychologique.
+> **Actions.** Cinq pourquoi sur les deux infections, avec les équipes. Un indicateur de propreté des mains, visible. Un signalement sans punition pour l’erreur honnête. Informer les patients.
+> **Conclusion.** Garder les plantes. Changer le tableau de bord.
+
+?! **Cas 18. L’application du boucher.** Un boucher de village lance une application de livraison. 4 000 € dépensés, sept commandes. Ses clients l’appellent, comme avant. Il veut faire de la publicité. Conseillez.
+> **Pensée design.** Il a commencé par la solution. Qui sont ses clients, et que cherchent-ils ? Âgés pour beaucoup, ils aiment entendre sa voix et ses conseils.
+> **Davis.** L’application n’est ni utile ni facile **pour eux**.
+> **Modèle économique.** La valeur est la relation, pas l’écran.
+> **Conseil.** Arrêter la publicité et la dépense passée : coûts perdus. Tester la livraison par **téléphone**, deux matins par semaine, avec un jeune du village à vélo. Coût du test : 160 €.
+> **Leçon.** L’innovation, parfois, c’est un vélo.
+
+!retenir Dix-huit cas, une seule méthode. Quand vous hésitez, demandez-vous : quel mot du texte m’a fait tiquer ? Il cache souvent la notion.
+
+# Trente questions pour l’ascenseur | 7
+
+Entre le rez-de-chaussée et le cinquième, Anselme pose une question. Barnabé doit répondre avant que la porte s’ouvre. Il prend parfois l’escalier. Ces trente réponses courtes sont faites pour être dites **à voix haute**.
+
+## Contexte
+
+?! 1. Efficacité ou efficience ? 2. Que veut dire « dualité » de l’organisation pour Barnard ? 3. Que fait un entrepreneur chez Schumpeter ? 4. Qu’est-ce qu’un paradoxe ? 5. Et l’effectuation ?
+> **1.** Atteindre son but ; l’atteindre avec peu de moyens.
+> **2.** Une organisation tient si elle atteint ses buts **et** satisfait assez ses membres pour qu’ils restent.
+> **3.** Il introduit des combinaisons nouvelles, et déclenche une destruction créatrice.
+> **4.** Deux exigences opposées, liées et durables, que l’on règle sans les supprimer.
+> **5.** Partir de ce que l’on est, sait et connaît, plutôt que d’un but fixé et d’un plan (Sarasvathy).
+
+?! 6. Agence en une phrase ? 7. Trois attributs de Mitchell ? 8. Que contient ESG ? 9. Risque ou incertitude ? 10. À quoi sert une société à mission ?
+> **6.** Une personne en charge une autre d’agir pour elle, avec des intérêts et des informations différents.
+> **7.** Pouvoir, légitimité, urgence.
+> **8.** Environnement, social, gouvernance.
+> **9.** Dans le risque, on peut estimer des probabilités ; dans l’incertitude, non (Knight).
+> **10.** À inscrire dans les statuts une raison d’être et des objectifs sociaux et environnementaux, suivis par un comité.
+
+## Stratégie
+
+?! 11. PESTEL ? 12. Les cinq forces ? 13. VRIO ? 14. Trois stratégies de Porter ? 15. Domaine d’activité stratégique ?
+> **11.** Politique, économique, socioculturel, technologique, écologique, légal.
+> **12.** Rivaux, nouveaux entrants, substituts, clients, fournisseurs ; on ajoute souvent l’État.
+> **13.** Valeur, rareté, imitation difficile, organisation.
+> **14.** Domination par les coûts, différenciation, concentration.
+> **15.** Un ensemble d’activités qui partage clients, concurrents et compétences.
+
+?! 16. Coûts de transaction ? 17. Croissance interne, externe, conjointe ? 18. Synergie ? 19. Capacité dynamique ? 20. Stratégie émergente ?
+> **16.** Chercher, négocier, surveiller un contrat : quand ces coûts sont élevés, on fait soi-même (Coase, Williamson).
+> **17.** Grandir par ses moyens, en achetant, ou en s’alliant.
+> **18.** Quand l’ensemble vaut plus que la somme des parties.
+> **19.** Savoir renouveler ses compétences quand le monde change (Teece).
+> **20.** Une route qui apparaît dans l’action, sans avoir été écrite (Mintzberg).
+
+## Organisation et opérations
+
+?! 21. Théorie X et Y ? 22. Hygiène ou motivation ? 23. La formule de Vroom ? 24. Trois étapes de Lewin ? 25. Sécurité psychologique ?
+> **21.** X : l’humain fuit l’effort ; Y : il peut s’engager et se contrôler.
+> **22.** Le salaire et les conditions évitent le mécontentement ; le travail lui-même donne envie (Herzberg).
+> **23.** Expectation × instrumentalité × valence.
+> **24.** Dégeler, déplacer, regeler.
+> **25.** Pouvoir parler ou se tromper sans être humilié (Edmondson).
+
+?! 26. Six coordinations de Mintzberg ? 27. Rationalité limitée ? 28. Zone d’incertitude ? 29. PDCA ? 30. Servuction ?
+> **26.** Ajustement mutuel, supervision directe, standardisation des procédés, des résultats, des qualifications, des normes.
+> **27.** On décide avec une information, une attention et un temps limités ; on choisit une solution satisfaisante (Simon).
+> **28.** Ce que l’un maîtrise et dont les autres dépendent, source de pouvoir (Crozier).
+> **29.** Prévoir, faire, vérifier, ajuster.
+> **30.** La fabrication d’un service, avec le client, le personnel, le support et les autres clients.
+
+## Votre score
+
+| Bonnes réponses | Ce que cela veut dire |
+| 26 à 30 | Vous pouvez travailler les sujets longs |
+| 18 à 25 | Reprenez les chapitres manqués, une carte par notion |
+| Moins de 18 | Relisez les encadrés « À retenir », puis revenez dans trois jours |
+
+!retenir Une définition que l’on sait dire dans un ascenseur se retrouve toute seule dans une copie.
+# Sujet complet n° 1 : Les Trains du Causse | 7
+
+Quatre heures. Pas de téléphone, pas de livre, pas de mouette. Installez-vous comme le jour de l’épreuve. L’entreprise est imaginaire, le stress peut être vrai.
+
+## Document 1 : portrait
+
+Les Trains du Causse exploitent cinq lignes régionales dans un pays de collines. Créée en 1998 par d’anciens cheminots, l’entreprise compte 640 salariés, dont 190 conductrices et conducteurs, 140 agents de maintenance, 160 agents d’accueil et de contrôle, 60 personnes au centre de régulation et 90 au siège. La Région paie le service dans un contrat de dix ans, qui finit en 2028.
+
+| | 2022 | 2024 | 2026 |
+| Voyageurs, en millions | 3,1 | 3,6 | 4,2 |
+| Trains à l’heure | 93 % | 91 % | 86 % |
+| Départs volontaires | 24 | 38 | 71 |
+| Accidents du travail | 31 | 29 | 33 |
+| Notes des voyageurs, sur 10 | 7,8 | 7,6 | 6,9 |
+
+## Document 2 : entretien avec Solveig Astruc, directrice générale depuis 2024
+
+« Mes prédécesseurs dirigeaient un petit train. Je dirige une entreprise de mobilité. Nous avons gagné un million de voyageurs en quatre ans. J’ai demandé à une société de conseil de nous rendre plus performants. Elle a créé 34 indicateurs. Chaque chef de gare en a douze. Je crois beaucoup à l’autonomie : chacun est responsable de ses résultats. »
+
+## Document 3 : témoignages
+
+**Conductrice, 19 ans de métier.** « Avant, j’appelais la maintenance : "La porte 4 fait un drôle de bruit." Ils venaient. Maintenant, je remplis un formulaire, quatre écrans. Je ne le fais plus pour un bruit. »
+
+**Agent de maintenance.** « On nous juge sur le temps passé par train. Alors on fait vite. On n’a plus le temps d’écouter. »
+
+**Cheffe de gare.** « On me dit autonome. Pour offrir un café à trente voyageurs bloqués, j’ai besoin d’un accord du siège. »
+
+**Régulateur.** « En cas de brouillard, nous avions l’habitude de nous parler tous ensemble à 5 h. La réunion a été supprimée : elle n’entrait dans aucun indicateur. »
+
+## Document 4 : extrait du compte rendu du comité social et économique, 3 mars 2026
+
+« Le 11 février, un train est reparti avec une porte mal fermée. Aucun blessé. Le signalement avait été fait oralement deux jours plus tôt. La direction rappelle que seule la procédure écrite fait foi et annonce une sanction. Les élus demandent une étude des causes. »
+
+## Document 5 : la Région
+
+La Région prépare le prochain contrat. Critères annoncés : prix 35 %, ponctualité et sécurité 40 %, qualité de service 15 %, environnement 10 %. Deux grands groupes européens sont candidats.
+
+## Document 6 : un projet
+
+Un logiciel d’intelligence artificielle analyserait les bruits et vibrations pour prévoir les pannes. Coût : 2,4 M€. Selon le fournisseur, il remplacerait « les signalements humains, peu fiables ».
+
+## Première partie : analyse managériale (9 points)
+
+1. Identifiez les principales parties prenantes et leurs attentes. (1,5 point)
+2. Analysez l’évolution de la performance de l’entreprise. (2 points)
+3. Expliquez pourquoi l’autonomie annoncée par la directrice n’est pas vécue comme telle. (2 points)
+4. Analysez l’incident du 11 février et la réaction de la direction. (2 points)
+5. Appréciez le projet d’intelligence artificielle. (1,5 point)
+
+## Seconde partie : question problématisée (11 points)
+
+**L’autonomie des équipes est-elle compatible avec l’exigence de sécurité dans les organisations ?**
+
+Vous répondrez de façon structurée, avec le cas et d’autres organisations.
+
+!attention N’ouvrez pas le chapitre suivant avant quatre heures. Si vous abandonnez au bout de deux, écrivez au moins le plan détaillé. Un plan corrigé apprend plus qu’un corrigé lu.
+
+?! Avant de rédiger, complétez votre tableau de tri : pour chaque question, une notion, deux faits, un temps.
+> **Q1.** Parties prenantes, Mitchell. Région (doc. 5), salariés (3, 4), voyageurs (1). 15 min.
+> **Q2.** Efficacité, performance globale. Voyageurs, ponctualité, départs (1). 20 min.
+> **Q3.** Décentralisation, délégation, standardisation. Café, 12 indicateurs (2, 3). 20 min.
+> **Q4.** Sécurité psychologique, formalisation, cinq pourquoi. Bruit, formulaire, sanction (3, 4). 20 min.
+> **Q5.** IA et décision, contrôle humain. « Peu fiables » (6). 10 min.
+> **Longue.** Tout le dossier et au moins trois autres organisations. 120 min.
+
+!retenir Le temps passé à trier est le mieux payé de l’épreuve.
+
+# Corrigé du sujet n° 1 | 7
+
+Prenez un stylo d’une autre couleur. Un corrigé ne se lit pas, il se **compare**. Notez dans votre marge : ce que j’avais, ce qui manquait, ce que j’avais de mieux.
+
+## Question 1 : les parties prenantes
+
+Freeman les définit comme tout groupe ou individu qui peut influencer l’organisation ou être touché par elle. Mitchell, Agle et Wood les classent selon le pouvoir, la légitimité et l’urgence.
+
+| Acteur | Attente | Attributs |
+| Région | Ponctualité, sécurité, prix | Les trois : elle paie et choisit en 2028 |
+| Voyageurs | Arriver à l’heure, en sécurité | Légitimité, urgence ; pouvoir en changeant de moyen |
+| Salariés et élus | Conditions de travail, être entendus | Légitimité, urgence ; pouvoir par la grève et le comité |
+| Direction | Développement, renouvellement du contrat | Pouvoir, légitimité |
+| Concurrents | Gagner le contrat | Pouvoir de comparaison |
+
+**Conclusion.** La Région est la partie prenante définitive, mais son avis dépendra de ce que vivent les voyageurs et les salariés.
+
+## Question 2 : la performance
+
+La performance globale réunit des dimensions économique, sociale et de service. L’**activité** progresse nettement : 4,2 millions de voyageurs contre 3,1, soit plus d’un tiers en quatre ans. Mais trois signes se dégradent. La ponctualité perd sept points. Les départs volontaires triplent presque. La note des voyageurs passe de 7,8 à 6,9. L’entreprise est donc plus **fréquentée**, mais moins **efficace** au regard de sa mission. Ce recul touche les critères qui pèseront 55 % du prochain contrat : ponctualité, sécurité et qualité de service. Le succès d’aujourd’hui fragilise celui de 2028.
+
+!exemple [Ce qui fait la différence] Beaucoup de copies décrivent le tableau. Celle-ci le relie au **document 5**. Croiser deux documents rapporte presque toujours.
+
+## Question 3 : une autonomie déclarée
+
+L’**autonomie** suppose un pouvoir de décision, des moyens et une limite claire. Dans le document 2, elle signifie « être responsable de ses résultats ». Dans le document 3, la cheffe de gare ne peut pas offrir un café. On a délégué la **responsabilité** sans déléguer le **pouvoir**. S’y ajoute une standardisation double : des **résultats** (34 indicateurs) et des **procédés** (un formulaire de quatre écrans). Les échanges directs, qui permettaient l’ajustement mutuel, comme la réunion de 5 h, ont été supprimés. Selon Deci et Ryan, un contrôle fort réduit la motivation intérieure, ce que suggère la hausse des départs. L’autonomie est donc un mot de la direction, pas une expérience du terrain.
+
+## Question 4 : l’incident
+
+**Le mécanisme.** Quatre causes s’enchaînent.
+
+%flux L’incident du 11 février : Formulaire long > Signalement oral > Maintenance jugée au temps passé > Bruit non traité > Porte mal fermée
+
+La formalisation excessive a découragé l’alerte. L’indicateur de temps a détourné la maintenance de son but : c’est la loi de Goodhart, et ce que Merton nommait le déplacement des buts.
+
+**La réaction.** La direction rappelle la règle et sanctionne. Elle cherche une **personne**, alors que les élus cherchent une **cause**. Le risque est connu : on ne signalera plus rien. Edmondson montre que la sécurité psychologique augmente les signalements et l’apprentissage. Une analyse par les « cinq pourquoi », menée avec les équipes, serait plus utile. Il fallait cependant agir vite : une vérification immédiate de toutes les portes était nécessaire.
+
+## Question 5 : le projet d’IA
+
+**Pour.** Détecter tôt des anomalies, sur beaucoup de trains, améliorer la sécurité et la ponctualité, donc le dossier de 2028. **Limites.** La promesse vient du **fournisseur**, elle doit être testée. Le système apprend des pannes connues ; un bruit nouveau peut lui échapper. Dire que les humains sont « peu fiables » abîmerait encore la confiance, alors que l’incident prouve l’inverse : la conductrice **avait entendu**. **Avis.** Projet intéressant s’il **complète** les signalements : essai sur une ligne, comparaison avec les alertes des équipes, droit de contredire la machine, responsabilité nommée.
+
+## Question longue : un corrigé rédigé
+
+**Introduction.** Le 11 février 2026, un train des Trains du Causse est reparti avec une porte mal fermée ; une conductrice avait pourtant donné l’alerte. L’autonomie des équipes est leur capacité à décider d’une partie de leur travail. L’exigence de sécurité impose, elle, de réduire les risques graves, souvent par des règles communes. L’une demande de la liberté, l’autre semble l’interdire. Comment laisser décider ceux qui voient le danger, sans que chacun invente sa propre règle ? Nous montrerons que la sécurité impose des limites à l’autonomie, qu’elle a pourtant besoin d’elle, et que leur accord dépend d’un cadre construit ensemble.
+
+**I. La sécurité limite l’autonomie.**
+
+A. **Certains risques exigent une règle unique.** Quand une erreur peut tuer, on ne laisse pas chacun choisir. La standardisation des procédés décrite par Mintzberg rend les gestes prévisibles. Au décollage, un équipage suit une liste de contrôle, même après vingt ans de vols. Dans le cas, l’état d’une porte ne peut dépendre de l’humeur d’une gare.
+
+B. **Une autonomie sans cadre crée du danger.** Des équipes livrées à elles-mêmes peuvent subir la pression du groupe. Barker a montré que des collègues peuvent être plus sévères qu’un chef. Le conformisme, étudié par Asch, peut faire taire celui qui doute. L’autonomie peut aussi devenir un abandon : les agents du Causse ont la responsabilité sans les moyens.
+
+**II. La sécurité a pourtant besoin d’autonomie.**
+
+A. **Le terrain voit ce que la règle ne prévoit pas.** La rationalité du siège est limitée, selon Simon. Le bruit de la porte 4 n’était dans aucun indicateur. Les ergonomes distinguent travail prescrit et travail réel : la sécurité se fabrique dans l’écart entre les deux. Weick observe que les organisations à haute fiabilité donnent la parole à celui qui **sait**, pas au plus gradé.
+
+B. **Être autonome, c’est aussi oser arrêter.** Dans la production au plus juste née chez Toyota, chacun peut stopper la ligne quand il voit un défaut. Cette autonomie-là est une sécurité. Elle suppose, pour Edmondson, que l’on puisse parler sans être puni. Au Causse, la sanction annoncée produit l’effet inverse.
+
+**III. Un cadre commun les rend compatibles.**
+
+A. **Séparer ce qui ne se négocie pas de ce qui s’adapte.** La subsidiarité guide : quelques règles vitales pour tous, le reste au plus près du terrain. La cheffe de gare applique sans discuter la règle des portes. Elle décide seule du café. Chez Buurtzorg, de petites équipes d’infirmières organisent leur travail, mais dans un cadre professionnel exigeant, garanti par leur qualification.
+
+B. **Construire les règles ensemble et apprendre des erreurs.** Reynaud appelle régulation conjointe la rencontre entre la règle d’en haut et celle des équipes. Un formulaire de deux lignes, conçu avec les conducteurs, une réunion de 5 h rétablie, un retour sur chaque alerte rendraient la procédure vivante. Cela demande du temps : la démarche de Michelin s’est étendue sur près de dix ans.
+
+**Conclusion.** L’autonomie et la sécurité ne sont pas ennemies. La sécurité fixe quelques limites fermes, et l’autonomie permet de voir, de dire et d’arrêter. Elles se contredisent seulement quand on confond autonomie et abandon, ou sécurité et punition. Pour le Causse, le premier investissement n’est peut-être pas un logiciel de 2,4 millions d’euros, mais une réunion à 5 h.
+
+## Votre grille
+
+| Critère de la question longue | Points |
+| Définitions et problématique avec une tension | 2 |
+| Plan clair qui répond | 2 |
+| Notions et auteurs utiles | 3 |
+| Le cas, analysé et non raconté | 2 |
+| Au moins deux autres organisations | 1 |
+| Conclusion, langue, présentation | 1 |
+
+?! Notez votre copie avec cette grille. Puis écrivez trois lignes : ma plus grande perte de points, sa cause, mon prochain entraînement.
+> **Exemple de réponse utile.** « J’ai perdu 3 points sur les notions. Cause : je connaissais Reynaud, mais je n’y ai pas pensé. Entraînement : avant chaque plan, dix minutes pour écrire tous les auteurs possibles, puis en garder six. »
+> **À éviter.** « Je dois mieux travailler. » Personne n’a jamais su par où commencer une phrase pareille.
+
+!retenir Une bonne question longue se reconnaît à son dernier paragraphe : il répond, et il n’aurait pas pu être écrit avant les trois parties.
+
+# Sujet complet n° 2 : Pâtes Santarel | 7
+
+Deuxième traversée. Cette fois, le vent vient de la stratégie. Toujours quatre heures.
+
+## Document 1 : quatre générations
+
+Pâtes Santarel fabrique des pâtes sèches et fraîches depuis 1921. 310 salariés, une usine, 74 M€ de ventes en 2026. La famille détient 82 % du capital, une banque régionale 18 %. La présidente, Fausta Santarel, 58 ans, a trois neveux dans l’entreprise. L’un dirige la qualité, un autre la vente. Le troisième, Livio, 34 ans, revient d’un grand groupe et dirige le développement.
+
+| | 2022 | 2024 | 2026 |
+| Ventes, en M€ | 70 | 73 | 74 |
+| Part des pâtes sèches | 71 % | 66 % | 61 % |
+| Résultat d’exploitation, en M€ | 5,6 | 4,4 | 3,3 |
+| Heures de formation par salarié | 21 | 18 | 11 |
+
+## Document 2 : le marché
+
+Les pâtes sèches ne progressent plus. Deux groupes mondiaux vendent la moitié des volumes. Les enseignes, regroupées en centrales d’achat, demandent des baisses de prix chaque année et développent leurs propres marques. Les pâtes fraîches et les recettes aux légumineuses gagnent 8 % par an. Le blé dur a varié de 40 % en trois ans. Des clients demandent d’où vient le blé.
+
+## Document 3 : l’atelier
+
+L’usine sèche ses pâtes pendant 22 heures à basse température, contre 4 à 6 heures chez les grands. Le four a 41 ans. Trois personnes savent le régler « à l’oreille et à l’odeur ». L’une part en retraite en juin. Vingt-huit agriculteurs, à moins de 80 km, fournissent un blé sous contrat de cinq ans.
+
+## Document 4 : la proposition de Livio
+
+« Nous sommes trop petits. **Tagliane**, 120 salariés, 38 M€, fait de très bonnes sauces dans la région voisine. Elle est à vendre 29 M€. Nous devenons un groupe de plus de 110 M€. Nous serons plus forts face aux centrales. Je promets 4 M€ de synergies par an : achats, transport, siège. »
+
+## Document 5 : la réponse d’Ombeline, directrice de la qualité et cousine de Livio
+
+« 29 millions, c’est presque neuf années de notre résultat. La synergie de siège, ce sont quarante personnes. Personne n’est allé voir leurs cuisines. Et notre four ? On parle de grandir, et l’on oublie ce qui fait que l’on nous choisit. »
+
+## Document 6 : un repas de famille
+
+Le dimanche 4 octobre, la décision a été évoquée au dessert. L’administrateur nommé par la banque l’a apprise le mardi. La présidente aurait dit : « Livio est brillant. Et puis, il faut lui donner une chance. »
+
+## Première partie : analyse managériale (9 points)
+
+1. Réalisez le diagnostic de l’environnement concurrentiel de Santarel. (2 points)
+2. Identifiez une ressource stratégique et montrez sa fragilité. (2 points)
+3. Caractérisez le projet de Livio, puis appréciez-le. (2,5 points)
+4. Analysez la gouvernance de l’entreprise à travers cette décision. (2,5 points)
+
+## Seconde partie : question problématisée (11 points)
+
+**Grandir est-il toujours une bonne stratégie pour une organisation ?**
+
+?! Avant de rédiger, posez cinq questions à la proposition de Livio.
+> **1.** D’où viennent exactement les 4 M€, et combien coûteront-ils à obtenir ?
+> **2.** Que valent les sauces sans leur équipe ? Resteront-ils ?
+> **3.** Avec quel argent ? Que restera-t-il pour le four et la formation ?
+> **4.** À 110 M€, sommes-nous vraiment forts face à une centrale d’achat mondiale ?
+> **5.** Quelles autres solutions a-t-on étudiées : alliance, contrat, distribution commune ?
+> Si ces questions sont dans votre copie, les points y sont aussi.
+
+!retenir Dans un dossier de stratégie, additionnez : le marché, la ressource, l’argent, les personnes. Le chiffre magique vient en dernier.
+
+# Corrigé du sujet n° 2 | 7
+
+Même règle : une autre couleur, trois colonnes. Et un secret : le jury accepte une **autre conclusion** que la sienne, si elle est démontrée.
+
+## Question 1 : l’environnement concurrentiel
+
+| Force, selon Porter | Dans le cas | Intensité |
+| Rivalité | Deux groupes mondiaux font la moitié des volumes, marché sec sans croissance | Forte |
+| Clients | Centrales d’achat, baisses demandées, marques d’enseigne | Très forte |
+| Fournisseurs | Blé très variable, mais contrats avec 28 agriculteurs | Moyenne, amortie |
+| Nouveaux entrants | Recettes nouvelles, pâtes fraîches | Moyenne |
+| Substituts | Riz, légumineuses, plats préparés | Moyenne |
+| Pouvoirs publics | Règles sanitaires, information sur l’origine | Moyenne |
+
+**Conclusion.** Le segment des pâtes sèches ordinaires est peu attractif : on n’y gagne qu’avec de très grands volumes. Deux espaces sont plus favorables : le frais, en croissance de 8 % par an, et une pâte sèche **différente**, dont l’origine est connue. Les facteurs clés de succès n’y sont pas les mêmes : goût, preuve, régularité.
+
+## Question 2 : la ressource stratégique
+
+La ressource est le **savoir-faire de séchage lent** : 22 heures, un réglage à l’oreille et à l’odeur. Avec la grille VRIO de Barney : il a de la **valeur** pour le goût, il est **rare** car les grands sèchent vite, il est **difficile à imiter** parce que le savoir est tacite, au sens de Polanyi et de Nelson et Winter. Le lien avec 28 agriculteurs renforce l’ensemble.
+
+Mais l’**organisation** le protège mal. Trois personnes le portent, l’une part en juin. Le four a 41 ans. La formation est tombée de 21 à 11 heures. L’entreprise laisse vieillir ce qui la rend unique. **Conclusion :** avant de grandir, transmettre.
+
+## Question 3 : le projet de Livio
+
+**Caractériser.** Une croissance **externe**, par achat total. Une diversification **liée**, horizontale : pâtes et sauces partagent les clients, les rayons, le moment du repas. Objectif annoncé : la taille, et des synergies de coûts.
+
+**Apprécier.** **Points forts :** offre complémentaire, accès à une région voisine, achats et transports à partager. **Points faibles :** le prix de 29 M€ équivaut à presque neuf années du résultat d’exploitation actuel. Les synergies viennent surtout de suppressions de postes, avec un risque social et une perte de savoir. Même à 112 M€ environ, le groupe reste petit devant deux géants. Enfin, l’usine actuelle a elle-même besoin d’argent.
+
+**Avis, avec les trois juges.** La pertinence est réelle mais incomplète ; la faisabilité est douteuse ; l’acceptabilité est faible aujourd’hui. Une **alliance** serait une étape sage : distribution commune, recette partagée, option d’achat dans deux ans. On apprend à se connaître avant de se marier.
+
+## Question 4 : la gouvernance
+
+La famille est propriétaire et dirigeante : la relation d’agence classique, entre actionnaire et dirigeant, est réduite. Mais une autre apparaît, entre la **famille** et l’**actionnaire minoritaire**. La banque détient 18 % et apprend le projet après le dessert. L’asymétrie d’information est nette. La phrase « il faut lui donner une chance » mélange deux logiques : l’affection et la stratégie. Le jugement risque d’être influencé par le biais de confirmation et par l’absence de contradiction.
+
+**Forces à ne pas oublier.** Une vision longue, des contrats de cinq ans avec les agriculteurs, un attachement au métier. Ombeline joue déjà un rôle de **contre-pouvoir**.
+
+**Propositions.** Traiter la décision au conseil, avec un dossier remis dix jours avant. Deux administrateurs indépendants. Un conseil de famille séparé pour les sujets de famille. Une étude contradictoire. **Conclusion :** une décision de 29 M€ mérite une autre table que celle du dessert.
+
+## Question longue : un corrigé rédigé
+
+**Introduction.** « Nous sommes trop petits », affirme Livio Santarel. L’idée paraît évidente : dans la nature comme sur les marchés, qui ne grandit pas semble mourir. La croissance est l’augmentation durable de la taille d’une organisation : ventes, effectif, activités. Une stratégie est un choix de long terme pour atteindre ses buts. Or la taille donne de la force, mais elle coûte de l’argent, de l’attention et parfois l’identité. Dans quels cas grandir sert-il vraiment les buts d’une organisation ? Nous verrons pourquoi la croissance attire, pourquoi elle peut affaiblir, puis comment choisir une taille au service d’un projet.
+
+**I. Grandir peut renforcer une organisation.**
+
+A. **La taille réduit certains coûts et rééquilibre les rapports de force.** Les économies d’échelle étalent les coûts fixes. Porter y voit la base d’une domination par les coûts. Face à des centrales d’achat, un groupe plus grand négocie mieux. La chaîne d’approvisionnement mondiale de Decathlon, plus de 16 milliards d’euros de ventes en 2024, lui donne des moyens hors de portée d’un magasin indépendant.
+
+B. **Elle ouvre des possibilités.** Ansoff montre que l’on peut croître avec de nouveaux produits ou marchés, et répartir ses risques. Penrose observe qu’une entreprise possède souvent des ressources mal utilisées qui la poussent à grandir. Pour Santarel, des sauces partageraient clients et camions. La croissance donne aussi des perspectives aux salariés.
+
+**II. Mais grandir peut l’affaiblir.**
+
+A. **La croissance crée des crises et des coûts cachés.** Greiner décrit des crises à chaque étape : direction, autonomie, contrôle. Il faut plus de coordination, des niveaux, des règles. Au-delà d’une certaine taille, des déséconomies apparaissent : lenteur, démotivation. Et les synergies promises s’effacent quand deux cultures ne se comprennent pas.
+
+B. **Elle peut détruire ce qui faisait la différence.** Selon l’approche par les ressources, l’avantage vient de ce qui est rare et difficile à copier. Le séchage de 22 heures ne se multiplie pas comme une page imprimée. En mettant 29 M€ dans un achat, Santarel pourrait négliger son four et ses trois maîtres. Grandir plus vite que ses compétences, c’est s’éloigner de soi-même. L’histoire récente de Duralex invite aussi à la prudence : l’enthousiasme et la notoriété n’ont pas suffi quand l’outil demandait de lourds investissements.
+
+**III. La bonne taille est celle qui sert le projet.**
+
+A. **Commencer par le but.** Barnard rappelait que l’organisation existe pour des buts, et pour ses membres. Une entreprise peut choisir de rester de taille moyenne et de gagner en valeur plutôt qu’en volume. Une coopérative, une association ou un hôpital se jugeront d’abord à leur utilité. Il existe des croissances sans tonnes : une meilleure marge, un savoir transmis, un territoire vivant.
+
+B. **Choisir la forme et le rythme.** Entre rester seul et tout acheter, il y a l’alliance, la licence, la coopération. Mondragon réunit plus de 71 000 personnes en reliant des coopératives qui gardent leur gouvernement. Buurtzorg a grandi en **multipliant** de petites équipes plutôt qu’en grossissant un siège. La structure doit suivre, selon Chandler, et le terrain doit être prêt. Pour Santarel : transmettre d’abord, s’allier ensuite, acheter peut-être.
+
+**Conclusion.** Non, grandir n’est pas toujours une bonne stratégie. C’est un moyen, excellent quand il protège ou étend ce qui rend l’organisation utile, dangereux quand il en tient lieu. La question du comité ne devrait donc pas être « Sommes-nous trop petits ? », mais « Trop petits pour faire quoi ? ».
+
+## Deux copies, deux destins
+
+| Copie à 8 | Copie à 15 |
+| « La croissance a des avantages et des inconvénients » | « Trop petits pour faire **quoi** ? » |
+| Résume les documents | Relie 29 M€ au résultat de 3,3 M€ |
+| Quatre auteurs dans une phrase | Un auteur par idée, expliqué |
+| Seulement Santarel | Santarel, plus trois organisations |
+| Conclusion : « Tout dépend » | Conclusion : « Non, sauf si… » |
+
+?! Réécrivez cette conclusion trop molle : « Pour conclure, la croissance est complexe et tout dépend de l’entreprise, de son secteur et de son dirigeant. »
+> **Exemple.** « La croissance est donc une bonne stratégie lorsqu’elle renforce ce qui rend l’organisation utile et qu’elle avance au rythme de ses compétences. Quand elle sert seulement à être plus gros, elle prépare la prochaine crise. Le choix le plus courageux est parfois de rester à sa taille, et de le devenir pleinement. »
+> **Ce qui a changé.** « Tout dépend » est devenu « lorsque… », c’est-à-dire **deux conditions** précises. Voilà toute la différence.
+
+!retenir « Tout dépend » n’est pas une réponse. « Oui, lorsque » en est une.
+
+# Le carnet des organisations réelles | 7
+
+Un exemple vaut une page de théorie, s’il est **exact** et **court**. Voici de quoi nourrir vos copies. Pour chacun : le fait, l’idée, le piège. Informations vérifiées fin décembre 2026.
+
+## Les entreprises
+
+| Organisation | Fait à retenir | Utile pour parler de… |
+| **La Poste** | Moins de courrier, un plan vers de nouveaux services | Transformation, culture, diversification |
+| **Michelin** | Des équipes plus autonomes, une démarche de près de dix ans | Responsabilisation, rythme du changement |
+| **Buurtzorg** | Environ 15 000 personnes, petites équipes d’infirmiers sans chef, Pays-Bas | Autonomie, structure |
+| **Haier** | Un réseau de micro-entreprises internes, Chine | Structure en réseau, intrapreneuriat |
+| **Mondragon** | Coopératives basques, 71 415 personnes, 11,3 Md€ de ventes en 2025 | Gouvernance, propriété, valeurs |
+| **Decathlon** | 16,2 Md€ de ventes en 2024, 79 territoires, conçoit et vend | Chaîne de valeur, mondialisation |
+| **Toyota** | Juste-à-temps, amélioration continue, arrêt de la ligne | Qualité, production, apprentissage |
+| **Atelier Tuffery** | Un fabricant de jeans en Lozère, sujet du DCG 2025 | Compétences, territoire, artisanat |
+
+## Duralex, en quatre dates
+
+%flux Une histoire à raconter avec prudence : Juillet 2024, reprise en Scop > Fin 2025, levée de fonds > 1er juin 2026, redressement judiciaire > 14 octobre 2026, cession
+
+En 2024, 228 emplois sont sauvés par une reprise en coopérative. Deux ans plus tard, le tribunal confie l’entreprise à un repreneur, qui garde 155 postes sur 220. L’histoire montre la force de l’engagement, et sa limite devant de lourds investissements. **Piège :** n’écrivez pas « les coopératives échouent ». Mondragon a soixante-dix ans.
+
+## Les affaires et la responsabilité
+
+| Affaire | Ce qui s’est passé | Notion |
+| **Rana Plaza**, 2013 | Effondrement d’ateliers textiles, plus de 1 100 morts | Chaîne mondiale, devoir de vigilance |
+| **France Télécom** | Condamnations confirmées en 2025 | Harcèlement moral institutionnel |
+| **La Poste**, juin 2025 | Cour d’appel de Paris : cartographie des risques insuffisante dans son plan de vigilance de 2021 | Devoir de vigilance |
+| **TotalEnergies**, octobre 2025 | Tribunal de Paris : certaines promesses climatiques jugées trompeuses | Écoblanchiment |
+
+## Des chiffres qui servent
+
+| Chiffre | Source | Sujet |
+| 18 % des entreprises de 10 salariés et plus utilisent l’IA en 2025 | Insee | Numérique |
+| 8 % de salariés engagés en France, 20 % dans le monde, 2025 | Gallup | Motivation |
+| 22 % de télétravailleurs dans le privé, début 2024 | Insee | Organisation du travail |
+| 28,81 % de femmes dans les comités exécutifs du CAC 40, début 2026 | Skema | Pouvoir, diversité |
+| Plus de 2 600 sociétés à mission en France, 2026 | KPMG | Finalité |
+
+!attention Un chiffre sans année est un poisson sans date. Et si vous l’avez oublié, écrivez : « environ un sur cinq, selon l’Insee, en 2025 ». Ne fabriquez jamais une statistique. Un correcteur qui en repère une cesse de croire aux autres.
+
+## Votre propre carnet
+
+Choisissez **trois** organisations proches de vous : un employeur, un club, un hôpital, une boutique. Pour chacune, une fiche de dix lignes. Elles seront plus vivantes que les exemples que tout le monde cite.
+
+?! Rédigez une fiche de dix lignes sur une organisation que vous connaissez personnellement, avec : mission, structure, une réussite, une tension, trois notions possibles.
+> Exemple. **Club de natation Les Dauphins**, association, 420 membres, deux salariés, 35 bénévoles.
+> **Mission.** Apprendre à nager à tous, faire de la compétition avec quelques-uns.
+> **Structure.** Bureau élu, commissions, un entraîneur principal. Coordination par ajustement mutuel et par les qualifications.
+> **Réussite.** Un cours pour adultes qui ont peur de l’eau, complet en deux jours.
+> **Tension.** Les couloirs du mercredi : compétition ou débutants ?
+> **Notions.** Paradoxe entre deux missions. Pouvoir d’expertise de l’entraîneur. Dépendance envers la mairie, qui prête le bassin.
+> **Usage.** Sujets sur l’autonomie, les bénévoles, la performance non financière.
+
+!retenir Dix exemples précis valent mieux que cent noms. Un fait, une date, une idée, une limite.
+
+# Les auteurs, invités à la même table | 7
+
+Imaginez-les à dîner. Taylor chronomètre le service. Mayo demande si chacun va bien. Weber attend que son nom soit appelé. Crozier regarde qui a la salière. Et Follett cherche à qui donner la peau de l’orange.
+
+## Les fondateurs et le contexte
+
+| Auteur | Une idée | Un mot |
+| Smith (1776) | La division rend productif | Épingles |
+| Taylor (1911) | Une meilleure façon par tâche | Chronomètre |
+| Fayol (1916) | Administrer, c’est prévoir, organiser, commander, coordonner, contrôler | Unité de commandement |
+| Weber (1922) | Trois légitimités, la règle | Bureaucratie |
+| Barnard (1938) | Coopérer pour un but, satisfaire les membres | Coopération |
+| Schumpeter (1911, 1942) | Innover détruit et crée | Destruction créatrice |
+| Drucker (1954) | Diriger par objectifs | Autocontrôle |
+| Jensen et Meckling (1976) | Intérêts et informations diffèrent | Agence |
+| Freeman (1984) | Tenir compte de ceux que l’on touche | Parties prenantes |
+
+## La stratégie
+
+| Auteur | Une idée | Un mot |
+| Penrose (1959) | L’entreprise est un ensemble de ressources | Croissance |
+| Ansoff (1965) | Produits et marchés, trois niveaux de décision | Matrice |
+| Porter (1980, 1985) | Forces, choix, chaîne | Avantage |
+| Barney (1991) | Des ressources que l’on copie mal | VRIO |
+| Prahalad et Hamel (1990) | Le cœur de compétences | Racines |
+| Teece (1997) | Se renouveler | Capacités dynamiques |
+| Coase, Williamson | Faire ou acheter | Transaction |
+
+## Les personnes et la structure
+
+| Auteur | Une idée | Un mot |
+| Follett (1925) | Intégrer plutôt que couper | Orange |
+| Mayo (1933) | Le groupe compte | Hawthorne |
+| Maslow (1943) ; Herzberg (1959) | Des besoins ; deux robinets | Motivation |
+| Lewin (1939 à 1947) | Groupe, styles, changement | Dégel |
+| McGregor (1960) | Nos croyances fabriquent l’équipe | X et Y |
+| Vroom (1964) | Trois questions avant l’effort | E × I × V |
+| Crozier et Friedberg (1977) | L’incertitude donne du pouvoir | Jeu |
+| Mintzberg (1973 à 1983) | Rôles, coordination, configurations | Structure |
+| Lawrence et Lorsch (1967) | Différencier et intégrer | Contingence |
+| Schein (1985) | Trois couches | Culture |
+| Edmondson (1999) | Parler sans peur | Sécurité |
+
+## Décider et opérer
+
+| Auteur | Une idée | Un mot |
+| Simon (1947) | Une raison limitée | IMC |
+| Cyert et March (1963) | Une coalition qui négocie | Slack |
+| Cohen, March, Olsen (1972) | Des rencontres | Poubelle |
+| Kahneman et Tversky | Des raccourcis | Biais |
+| Deming, Ohno | Améliorer sans fin | Qualité |
+| Goldratt (1984) | Le plus lent commande | Goulot |
+| Osterwalder et Pigneur (2010) | Une page, neuf cases | Canevas |
+
+## Comment inviter un auteur
+
+!exemple [Trois degrés] **Faible** : « Comme le dit Crozier… », puis rien. **Correct** : « Crozier parle de zone d’incertitude. » **Fort** : « Pacôme est le seul à réparer l’émetteur : il maîtrise ce que Crozier appelle une zone d’incertitude, et chacun doit donc négocier avec lui. » Le troisième explique, applique, et tire une conséquence.
+
+? Vous avez oublié la date d’un auteur. Que faire ?
++ L’écrire sans date, ou avec une période : « dans les années 1960 »
+~ Inventer une date plausible
+~ Ne pas citer l’auteur
+> Une idée juste sans date garde presque toute sa valeur. Une fausse date sème le doute.
+
+?! Associez un auteur à chaque phrase et justifiez : 1. « Il est le seul à avoir la clé du local. » 2. « Ils ont coupé la poire en deux, personne n’est content. » 3. « Elle a pris le premier appartement qui convenait. » 4. « Dès qu’on l’a crue capable, elle l’est devenue. »
+> **1. Crozier.** Une ressource que les autres ne maîtrisent pas : zone d’incertitude, donc pouvoir.
+> **2. Follett.** Un compromis où chacun perd ; elle préférerait l’intégration.
+> **3. Simon.** Solution satisfaisante, rationalité limitée.
+> **4. McGregor, ou Rosenthal et Jacobson.** Des croyances qui se réalisent, effet Pygmalion.
+
+!retenir Un auteur est un invité, pas une décoration. S’il ne dit rien d’utile au cas, laissez-le finir son dessert.
+
+# Dix erreurs, une veille, un bon vent | 7
+
+C’est la veille. Barnabé a rangé ses cartes par couleur, puis par auteur, puis par peur. Anselme ferme le livre à sa place. « Ce que tu sais ce soir, tu le sauras demain. Le reste ne viendra pas cette nuit. Le sommeil, lui, peut venir. »
+
+## Dix erreurs qui reviennent chaque année
+
+| Erreur | Antidote |
+| 1. Réciter un cours | Commencer par le cas |
+| 2. Raconter le dossier | Un fait, puis ce qu’il prouve |
+| 3. Oublier le verbe | L’entourer |
+| 4. Dix auteurs sans explication | Un par idée |
+| 5. Un avis sans raison | Critère, preuve, limite |
+| 6. Un plan « avantages, inconvénients » | Une tension, des conditions |
+| 7. Un seul exemple, celui du cas | Trois organisations préparées |
+| 8. La question longue en quarante minutes | La moitié du temps |
+| 9. Une solution magique | Coût, risque, première étape |
+| 10. Une conclusion « tout dépend » | « Oui, lorsque… » |
+
+## Programme des dix derniers jours
+
+| Jour | Travail | Durée |
+| 10 et 9 | Relire les encadrés « À retenir » | 2 × 2 h |
+| 8 | Sujet n° 1, conditions réelles | 4 h |
+| 7 | Le corriger, réviser trois trous | 2 h |
+| 6 | Neuf cas éclairs | 1 h 30 |
+| 5 | Sujet n° 2, conditions réelles | 4 h |
+| 4 | Le corriger, réécrire la conclusion | 2 h |
+| 3 | Carnet des organisations, à voix haute | 1 h 30 |
+| 2 | Cinq plans détaillés en vingt minutes chacun | 1 h 40 |
+| 1 | Trente questions, puis une promenade | 1 h |
+
+## La fiche du matin
+
+1. **Lire** les questions avant les documents.
+2. **Écrire** les heures en haut du brouillon.
+3. **Notion, fait, lien, conclusion.**
+4. **La moitié du temps** pour la question longue.
+5. **Des espaces, des titres, une écriture lisible.**
+6. **Quinze minutes** pour relire. Vérifier d’abord les verbes, puis les accords.
+7. **Respirer.** Personne n’a jamais trouvé une problématique en apnée.
+
+!attention Si vous paniquez, posez le stylo une minute. Relisez **une** question, la plus simple. Écrivez une phrase vraie sur le cas. Le reste vient souvent par la petite porte.
+
+? À la relecture, il reste six minutes et trois fautes dans l’introduction, plus une réponse sans conclusion. Par où commencer ?
++ Ajouter la phrase de conclusion, puis corriger les fautes
+~ Recopier l’introduction
+~ Souligner les titres en trois couleurs
+> Une conclusion d’une ligne peut valoir un demi-point. La troisième couleur, non.
+
+?! Dernier exercice du livre. Sans regarder, écrivez en dix lignes ce que « manager » veut dire pour vous aujourd’hui. Puis comparez avec ce que vous auriez écrit au premier chapitre.
+> Il n’y a pas de corrigé. Voici seulement la réponse de Barnabé. « Manager, ce n’est pas commander des personnes. C’est tenir ensemble trois choses qui tirent chacune de leur côté : un but, des moyens, des gens. C’est regarder dehors avant de décider, demander à celui qui a les mains dans le tissu, accepter de ne pas tout savoir, dire vrai quand cela va mal, et laisser la place. C’est aussi compter les paquets de café. »
+
+## Au revoir, Grand Vent
+
+Un samedi de juin, l’équipe est sur la plage. L’unité Bateaux a signé son quarantième port. Marcelle a formé Lila, dix-neuf ans, qui coud sans regarder l’horloge. Philibert a pris sa première semaine de vacances en mai depuis onze ans. L’atelier n’a pas brûlé.
+
+Le cousin d’Azélie arrive avec une idée. « Et si on faisait des crêpes ? » Tout le monde se tourne vers Barnabé. Il réfléchit. « Est-ce pertinent ? Faisable ? Acceptable ? » Il lève les yeux vers la mer. « Pour aujourd’hui, oui. »
+
+On fait des crêpes. Colbert en vole deux. Au-dessus, un cerf-volant tire sur sa ficelle. Il paraît libre. Il l’est, **parce que** quelqu’un tient l’autre bout, et sait quand donner du mou.
+
+!retenir Un but, des moyens, des personnes, et assez de ficelle. Bon vent.`,"dcg-ue-8-systemes-d-information-de-gestion":`%base
 CREATE TABLE BOUTIQUE (idBoutique INTEGER PRIMARY KEY, ville TEXT NOT NULL);
 CREATE TABLE FAMILLE (idFamille INTEGER PRIMARY KEY, nom TEXT NOT NULL);
 CREATE TABLE INSTRUMENT (idInstrument INTEGER PRIMARY KEY, libelle TEXT NOT NULL, valeur REAL, loyer REAL, idFamille INTEGER NOT NULL REFERENCES FAMILLE(idFamille), idBoutique INTEGER NOT NULL REFERENCES BOUTIQUE(idBoutique));
