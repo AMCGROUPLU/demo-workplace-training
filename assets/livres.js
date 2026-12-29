@@ -141669,7 +141669,8214 @@ Il est tard. Violette ferme le dépôt, Firmin gare le camion, Biscotte compte s
 
 !scene Minuit. Barnum répond à un dernier message : « Louez-vous des chapiteaux pour chèvres ? » Il cherche. Le carnet dit seulement que Biscotte n’est pas à louer. Il écrit : « Nos règles n’en parlent pas. Violette vous rappelle demain. » Dans le noir, quelqu’un mâche doucement. Le carnet original est toujours dans son coffre. La photocopie, beaucoup moins.
 
-!retenir Vous savez comment un modèle écrit, comment lui parler, comment lui donner de bonnes pages, comment lui prêter des mains sans perdre les vôtres, et comment vérifier. Dormez. Demain, lisez la question deux fois. Et rangez le carnet en hauteur.`,"ia-python-pour-l-analyse-de-donnees":`%base
+!retenir Vous savez comment un modèle écrit, comment lui parler, comment lui donner de bonnes pages, comment lui prêter des mains sans perdre les vôtres, et comment vérifier. Dormez. Demain, lisez la question deux fois. Et rangez le carnet en hauteur.`,"ia-piloter-un-projet-ia":`# Une valise sans nom | 1
+
+Sandweiler, à deux pas de l’aéroport. Il est 6 h 10. Un camion dépose trente-deux valises qui ont perdu leur étiquette. Elles sont noires, presque toutes. L’une d’elles sent le munster. Une autre joue de la musique depuis Lisbonne. Dans le hall, un cactus les regarde passer. Il s’appelle Gérard, c’est l’objet trouvé numéro 1. Personne n’est jamais venu le chercher, depuis 2009.
+
+%base
+# python
+%fichier taches.csv
+repere;tache;bien;probable;mal;apres
+A;Cadrer le projet;1;2;3;
+B;Photographier les valises;4;6;12;A
+C;Nettoyer les déclarations;2;4;9;A
+D;Dessiner l'écran;2;3;4;A
+E;Entraîner Médor;3;4;9;B C
+F;Relier au logiciel;3;5;12;D
+G;Essayer sur 400 valises;1;2;3;E
+H;Préparer le guichet pilote;2;2;4;D
+I;Mener le pilote;8;8;10;F G H
+J;Déployer en deux vagues;3;4;7;I
+%fichier suivi.csv
+semaine;prevu;fait;depense
+2;8000;8000;7500
+4;20000;17000;19000
+6;34000;27000;33500
+8;48000;38000;49000
+10;62000;50000;65500
+12;76000;62000;80600
+%fichier risques.csv
+risque;chance;mini;maxi
+Photos en retard;0.5;6000;24000
+Logiciel difficile à relier;0.4;8000;30000
+Spécialiste qui s'en va;0.15;10000;40000
+Déclarations à retraduire;0.3;3000;12000
+Panne pendant le pilote;0.25;2000;9000
+%prepare
+import csv, datetime as _d, random
+def _medor():
+    g = random.Random(2009); n = g.gauss
+    def E(nom, tete): f = open(nom, "w", encoding="utf-8", newline=""); w = csv.writer(f, delimiter=";", lineterminator="\\n"); w.writerow(tete); return f, w
+    C = {"noire": .41, "bleue": .19, "grise": .15, "rouge": .10, "à motifs": .08, "autre": .07}; T = {"grande": .46, "cabine": .27, "sac": .19, "objet": .08}; L = {"français": .36, "anglais": .31, "allemand": .16, "portugais": .10, "autre": .07}
+    R = {"noire": .62, "bleue": .74, "grise": .70, "rouge": .85, "à motifs": .93, "autre": .82}; M = {"noire": 54, "bleue": 38, "grise": 42, "rouge": 27, "à motifs": 17, "autre": 31}
+    ch = lambda d: g.choices(list(d), list(d.values()))[0]
+    f, w = E("valises.csv", ["numero", "arrivee", "couleur", "type", "langue", "minutes", "rendue", "jours", "cause"]); j = _d.date(2024, 1, 2); i = 0
+    while j <= _d.date(2024, 12, 30):
+        for _ in range(max(3, round((14.6 if j.weekday() < 5 else 11) * (1.45 if j.month in (7, 8) else 1.2 if j.month == 12 else .9) + n(0, 2.5)))):
+            i += 1; c, t, l = ch(C), ch(T), ch(L); m = max(3, g.lognormvariate(0, .55) * M[c] * .86 * (1.35 if l == "autre" else 1.18 if l == "portugais" else 1) * (.45 if t == "objet" else 1)); r = g.random() < R[c] - (.14 if l == "autre" else .06 if l == "portugais" else 0) + (.05 if t == "objet" else 0)
+            w.writerow([i, j, c, t, l, round(m), int(r), max(1, round(g.lognormvariate(1.05, .7) * (1.3 if c == "noire" else 1))) if r else "", g.choices(["étiquette arrachée", "étiquette illisible", "jamais d'étiquette", "étiquette d'un ancien voyage", "colis ouvert"], [46, 27, 14, 9, 4])[0]])
+        j += _d.timedelta(1)
+    f.close(); f, w = E("essai.csv", ["valise", "couleur", "langue", "photo", "rang", "score", "couleur_seule"]); P = {"noire": .78, "bleue": .89, "grise": .87, "rouge": .95, "à motifs": .98, "autre": .92}
+    for k in range(1, 401):
+        c, l, ph = ch(C), ch(L), "bonne" if g.random() < .7 else "sombre"; p = P[c] + (.05 if ph == "bonne" else -.13) - (.16 if l == "autre" else .05 if l == "portugais" else 0); ok = g.random() < p
+        w.writerow([k, c, l, ph, (1 if g.random() < .66 else g.choice([2, 2, 3, 3, 4, 5])) if ok else 0, round(min(.99, max(.05, n(.78 if ok else .47, .13))), 2), int(g.random() < {"noire": .22, "bleue": .41, "grise": .44, "rouge": .62, "à motifs": .81, "autre": .66}[c])])
+    f.close(); f, w = E("pilote.csv", ["semaine", "guichet", "minutes", "rendue", "suivie", "juste"])
+    for s in range(-3, 9):
+        for q in ("Médor", "témoin"):
+            for _ in range(round(58 + n(0, 5))):
+                a = q == "Médor" and s >= 1; ete = .9 if s >= 1 else 1; m = g.lognormvariate(0, .5) * 37.4 * ete * ((1.16, 1.02, .88, .76, .68, .63, .61, .60)[s - 1] if a else 1) * (1.05 if q == "témoin" else 1); su = a and g.random() < (.29, .41, .55, .66, .71, .75, .77, .78)[s - 1]
+                w.writerow([s, q, round(max(2, m)), int(g.random() < (.72 + (.02 if s >= 1 else 0) + (.10 if a and s > 2 else 0))), int(su) if a else "", int(g.random() < .87) if a else ""])
+    f.close(); f, w = E("projets.csv", ["projet", "prevu", "reel"])
+    for k in range(1, 61):
+        p = round(g.choice([60, 80, 90, 120, 150, 180, 220, 300]) * (1 + n(0, .06))); w.writerow([k, p, round(p * (g.uniform(.94, 1.12) if g.random() < .46 else 1 + g.paretovariate(1.75) * .16))])
+    f.close(); f, w = E("derive.csv", ["mois", "essais", "justes", "nouveaux_modeles"]); q = .86
+    for k, (x, v) in enumerate([(.862, .04), (.858, .05), (.866, .05), (.851, .08), (.843, .11), (.829, .15), (.808, .19), (.781, .24), (.752, .28)]):
+        e = round(420 + n(0, 25)); w.writerow([f"2026-{k + 2:02d}", e, round(e * x), v])
+    f.close()
+_medor()
+%fin
+
+## La maison Valises Boomerang
+
+Une valise voyage avec une étiquette. Quand l’étiquette s’arrache, la valise devient **muette**. Les compagnies aériennes, les hôtels et les trains l’envoient alors chez Valises Boomerang. Le métier de la maison tient en une phrase : retrouver à qui elle est.
+
+Soixante-quatre personnes travaillent ici. En voici neuf, que vous suivrez jusqu’à la dernière page.
+
+| Personne | Rôle | Sa phrase préférée |
+| Hermine | Directrice | « Et concrètement ? » |
+| Constance | Cheffe de projet | « Qui s’en occupe ? » |
+| Alphonse | Finances | « Avec ou sans la TVA ? » |
+| Mme Bintz | Guichet, présidente de la délégation du personnel | « On aurait pu nous prévenir. » |
+| Edmond | Informatique | « Avez-vous redémarré ? » |
+| Isaure | Science des données | « Cela dépend des données. » |
+| Boniface | Entrepôt | « Elle est sur l’étagère. » |
+| Lambert | Recherche, dix-neuf ans de maison | « Cela ne marchera pas. » |
+| Wivine | Recherche, arrivée au printemps | « Je peux essayer ? » |
+
+## Comment on retrouve quelqu’un
+
+Le voyageur, lui, a rempli une déclaration : « grande valise noire, un ruban, trois chemises et un livre de cuisine ». Une personne de l’équipe lit les déclarations d’un côté, ouvre la valise de l’autre, et cherche ce qui va ensemble. C’est un jeu de paires géant. Il faut des yeux, de la mémoire et un estomac solide.
+
+%flux Le voyage d’une valise muette : Arrivée au quai > Photo et description > Recherche du propriétaire > Appel au voyageur > Retour à la maison
+
+Chaque valise laisse une ligne dans un fichier. Voici celui de l’année qui précède notre histoire.
+
+\`\`\`python
+import pandas as pd
+
+v = pd.read_csv("valises.csv", sep=";", parse_dates=["arrivee"])
+print(len(v), "valises muettes, du", v["arrivee"].min().date(), "au", v["arrivee"].max().date())
+print(v[["couleur", "type", "langue", "minutes", "rendue"]].head(5).to_string(index=False))
+\`\`\`
+
+\`\`\`resultat
+4988 valises muettes, du 2024-01-02 au 2024-12-30
+couleur   type    langue  minutes  rendue
+  grise  objet   anglais       22       0
+  noire grande  français       56       1
+  autre cabine portugais       14       0
+  noire  objet  français       26       1
+  noire cabine  allemand       53       1
+\`\`\`
+
+La colonne « rendue » vaut 1 quand le propriétaire a été retrouvé, et 0 dans le cas contraire. « Minutes » est le temps passé à chercher. Tout ce manuel sort de ce fichier et de six autres. Vous pourrez relancer chaque calcul en appuyant sur le bouton.
+
+## Une phrase dangereuse
+
+Un mardi, Hermine revient d’un congrès. Elle a vu un film. Dans ce film, une machine regardait une valise et disait un nom. Hermine pose son manteau et prononce la phrase qui ouvre ce livre : « **Il nous faut une IA.** »
+
+Constance s’occupait jusque-là des parapluies. Elle a retrouvé, en quatre ans, onze mille parapluies et trois propriétaires. Hermine se dit qu’une telle patience convient à un projet d’IA. Elle n’a pas tort.
+
+Ce projet s’appellera **Médor**, parce qu’un bon chien rapporte toujours ce que l’on a perdu. Il coûtera de l’argent, du temps et quelques nuits. Il réussira en partie, il échouera en partie, et c’est ce qui le rend utile à étudier. Vous verrez les bonnes décisions, les mauvaises, et celles qui avaient l’air bonnes un lundi matin.
+
+## Ce que vous saurez faire
+
+| Module | Question | À la fin, vous saurez… |
+| 1 | Faut-il le faire ? | Choisir un vrai problème et le chiffrer |
+| 2 | Est-ce que cela marche ? | Construire un essai qui a le droit d’échouer |
+| 3 | Avec qui, quand, combien ? | Bâtir une équipe, un planning, un budget |
+| 4 | Les gens s’en serviront-ils ? | Préparer, former, déployer |
+| 5 | Où en est-on, et qu’a-t-on gagné ? | Suivre, mesurer, arrêter |
+
+Vous n’avez pas besoin de savoir programmer. Quand un calcul apparaît, le texte dit toujours ce qu’il faut en retenir. Le reste, c’est du bon sens, écrit au bon moment.
+
+!retenir Piloter un projet d’IA, ce n’est pas surveiller une machine. C’est aider des gens à prendre une suite de bonnes décisions, avec des informations incomplètes et une date qui approche.
+
+? Que dit la colonne « rendue » quand elle vaut 0 ?
++ Le propriétaire n’a pas été retrouvé
+~ La valise est vide
+~ La valise est arrivée à minuit
+~ La donnée est perdue
+> 1 veut dire oui, 0 veut dire non. Attention : zéro n’est pas une case vide.
+
+?! Avant de lire la suite, écrivez la phrase d’Hermine autrement, sans le mot « IA », en disant ce qui fait mal dans l’entreprise.
+> Par exemple : « Nous passons beaucoup de temps à chercher les propriétaires, et trop de valises ne repartent jamais. » Cette phrase laisse la porte ouverte à plusieurs solutions. Celle d’Hermine en avait déjà choisi une.
+
+!scene Constance passe devant Gérard et lui demande s’il a un conseil. Le cactus ne répond pas. Elle note, sur une page neuve : « Premier avis recueilli : prudent. »
+
+!retenir Un projet commence souvent par une solution. Votre premier travail est de retrouver le problème qui se cache derrière.
+
+= Valise muette : Dans ce manuel, valise qui a perdu son étiquette et dont on cherche le propriétaire.
+= Projet d’IA : Projet dont le résultat contient un système qui apprend à partir d’exemples ou qui produit du texte, des images ou des décisions.
+
+# Pourquoi tant de projets s’arrêtent | 1
+
+Avant de commencer, Constance veut savoir où les autres sont tombés. Elle passe une soirée à lire des enquêtes. À 23 h, elle a trouvé quatre pourcentages différents pour la même question. Elle dort mal, puis elle comprend : ce ne sont pas les mêmes questions.
+
+## Ce que disent les enquêtes
+
+| Source | Ce qui est mesuré | Résultat |
+| Gartner, janvier 2026 | Projets d’IA générative abandonnés après l’essai, à la fin de 2025 | Au moins 50 % |
+| S&P Global, 2025, plus de 1 000 entreprises | Entreprises qui ont abandonné la plupart de leurs projets d’IA | 42 %, contre 17 % un an avant |
+| S&P Global, 2025 | Essais abandonnés avant la mise en service | 46 % |
+| RAND, 2024, 65 entretiens | Les causes, pas un taux | Cinq causes principales |
+
+Les trois premières lignes racontent la même histoire, à peu près : **environ un essai sur deux ne va pas plus loin**. Ce n’est pas forcément un échec. Un essai sert justement à dire non. L’échec, c’est de mettre un an à le dire.
+
+## Deux pourcentages à manier avec des gants
+
+Vous lirez partout que « 80 % des projets d’IA échouent ». La RAND, un grand centre de recherche américain, cite ce nombre. Mais elle ne l’a pas mesuré. Elle reprend une estimation plus ancienne. Le chiffre circule depuis, comme une valise sans étiquette : tout le monde l’a vu, personne ne sait à qui il est.
+
+Vous lirez aussi « 95 % ». Ce nombre vient d’un rapport de 2025, très critiqué pour sa méthode. Il comptait comme échec tout ce qui n’avait pas donné de gain visible en six mois. Avec cette règle, un chêne est un échec.
+
+!attention Avant de citer un pourcentage d’échec, posez trois questions. Qui a compté ? Qu’est-ce qui compte comme échec ? Au bout de combien de temps ? Si vous n’avez pas les réponses, écrivez « une grande partie » et gardez votre crédibilité.
+
+## Les cinq causes
+
+L’étude de la RAND a interrogé soixante-cinq personnes du métier. Cinq causes reviennent. Constance les recopie et imagine ce que chacune donnerait chez Boomerang.
+
+| Cause | Chez Boomerang |
+| Le problème est mal compris | On construit un outil qui trie les valises, alors que l’on voulait les rendre |
+| Les données ne conviennent pas | Des photos prises de dos, dans le noir |
+| On aime la technique plus que le problème | « Et si l’on prenait le tout dernier modèle ? » |
+| Il manque l’installation autour | Le modèle marche, mais personne ne sait le brancher |
+| Le problème est trop difficile | Deviner un nom à partir d’une valise vide |
+
+Regardez bien : **une seule** de ces causes, la dernière, parle des limites de la machine. Les quatre autres parlent de choix, d’organisation et d’écoute. Elles sont entre vos mains.
+
+## La sixième cause
+
+Les enquêtes plus récentes ajoutent une cause que les ingénieurs n’aiment pas : **les gens ne s’en servent pas**. Le cabinet Prosci a interrogé plus de mille professionnels. Près des deux tiers citent les facteurs humains comme première difficulté. L’outil est là. Il fonctionne. Et l’on continue comme avant, parce que personne n’a expliqué, demandé ou aidé.
+
+%barres Où se cachent les causes, dans ce manuel : Choisir le problème 19 chapitres > Prouver 18 chapitres > Organiser 22 chapitres > Faire adopter 19 chapitres > Piloter et conclure 20 chapitres
+
+Voilà pourquoi ce livre est construit ainsi. La partie technique tient dans un module. Les quatre autres s’occupent de tout ce qui fait tomber les projets.
+
+## Est-ce propre à l’IA ?
+
+Pas entièrement. Les projets informatiques avaient déjà de mauvaises habitudes. Une étude portant sur 5 392 projets a montré que la plupart dépassent un peu leur budget, et qu’une minorité le dépasse **énormément**. L’IA ajoute seulement une question : avant d’essayer, on ne sait même pas si la chose est possible.
+
+? Une affiche annonce : « 95 % des projets d’IA échouent. » Que faites-vous ?
++ Vous cherchez qui a compté, et ce qui est compté comme un échec
+~ Vous annulez votre projet
+~ Vous répétez le chiffre en réunion
+~ Vous pensez faire partie des 5 %
+> Un pourcentage sans définition ne dit rien. Et tout le monde pense faire partie des 5 %.
+
+?! Un essai de trois semaines montre que l’idée ne marche pas. Le directeur dit : « Encore un échec. » Que lui répondez-vous, en deux phrases ?
+> « L’essai a fait son travail : il nous a évité un an de dépenses. L’échec aurait été de l’apprendre après avoir tout construit. » On peut ajouter ce que l’essai a appris et qui servira ailleurs.
+
+!scene Lambert lit par-dessus l’épaule de Constance. « La moitié des projets s’arrêtent ? Vous voyez bien, cela ne marchera pas. » Constance sourit : « Alors aidez-moi à être dans l’autre moitié. » Lambert réfléchit. On ne le lui avait jamais proposé.
+
+!retenir Les projets d’IA tombent surtout pour des raisons humaines et ordinaires. C’est une bonne nouvelle : on peut les éviter sans être un génie des mathématiques.
+
+= Taux d’abandon : Part des projets arrêtés avant leur mise en service. Il ne dit pas s’il fallait les arrêter.
+
+# Projet, programme, produit | 1
+
+Constance a un cahier neuf. Sur la couverture, elle écrit « Projet Médor ». Edmond passe et demande : « Un projet, ou un produit ? » Elle répond : « Quelle différence ? » Il s’assoit. C’est mauvais signe : quand Edmond s’assoit, c’est long.
+
+## Un projet a une fin
+
+Un **projet** crée quelque chose de nouveau, avec un début, une fin et des moyens limités. Construire Médor est un projet. Quand Médor marche et que quelqu’un d’autre s’en occupe, le projet est terminé, même si Médor vit encore dix ans.
+
+Une **activité**, au contraire, se répète. Rendre des valises est une activité. Elle n’a pas de fin, sauf si les gens cessent de voyager ou inventent la valise qui rentre seule.
+
+| | Projet | Activité | Produit |
+| Durée | Limitée | Sans fin | Toute sa vie |
+| But | Créer du nouveau | Bien faire, chaque jour | Rester utile |
+| Question clé | Est-ce fini ? | Est-ce régulier ? | Est-ce encore bon ? |
+| Chez Boomerang | Construire Médor | Rendre les valises | Médor, une fois en service |
+
+## Pourquoi parler de produit ?
+
+Une étagère, une fois posée, reste une étagère. Un modèle d’IA **vieillit**. Les valises changent de mode, les compagnies changent d’étiquettes, les voyageurs changent de mots. Si personne ne s’occupe de Médor après le projet, il deviendra mauvais sans prévenir.
+
+C’est pour cela que beaucoup d’équipes parlent de **produit** plutôt que de projet. Le mot rappelle une chose simple : quelqu’un doit rester. Les deux idées vont bien ensemble. On mène un projet pour faire naître un produit, puis une équipe garde le produit en bonne santé.
+
+!attention Le piège classique : un budget pour construire, et rien pour la suite. Le jour où le projet se termine, tout le monde s’en va, et le modèle reste seul, comme un chien attaché devant un supermarché.
+
+## Et le programme ?
+
+Quand plusieurs projets servent le même but, on les réunit dans un **programme**. Chez Boomerang, le but « rendre une valise en deux jours » pourrait contenir trois projets : Médor, un nouveau formulaire de déclaration et un accord avec les transporteurs. Le programme veille à ce qu’ils arrivent dans le bon ordre.
+
+Enfin, le **portefeuille** rassemble tous les projets de la maison, même ceux qui n’ont rien à voir ensemble. Il répond à une autre question : où mettons-nous notre argent et nos gens ?
+
+%pyramide Du plus grand au plus petit : Portefeuille (tous les projets de la maison) > Programme (les projets d’un même but) > Projet (Médor) > Étape (l’essai sur 400 valises)
+
+## Les trois forces
+
+Tout projet est tiré par trois forces : ce que l’on fait, le temps et l’argent. On les dessine souvent en triangle. Si l’une bouge, une autre doit bouger aussi. Le sponsor qui demande plus de choses, plus vite et moins cher ne demande pas un projet. Il demande un miracle, et les miracles n’ont pas de comptabilité analytique.
+
+Au milieu du triangle se trouve la **qualité**. C’est elle qui paie quand on refuse de choisir. Personne ne l’annonce. On découvre trois mois plus tard que « fini » voulait dire « presque ».
+
+| Hermine demande… | Constance répond… |
+| « Ajoutez les sacs à dos » | « D’accord : quatre semaines de plus, ou l’on retire les poussettes » |
+| « Deux mois plus tôt » | « Possible, avec seulement les grandes valises » |
+| « 40 000 € de moins » | « Alors nous achetons un outil tout fait, moins précis » |
+
+La forme est toujours la même : **oui, et voici le prix**. C’est plus utile qu’un non, et moins dangereux qu’un oui.
+
+? Le projet Médor se termine en août. Que se passe-t-il en septembre ?
++ Une équipe désignée fait vivre le produit
+~ Plus rien, c’est fini
+~ Le projet recommence
+~ Le modèle s’entretient tout seul
+> La fin du projet est le début de la vie du produit. Il faut un nom et un budget.
+
+?! Classez en projet, activité ou produit : a) fermer la caisse chaque soir ; b) déménager l’entrepôt avant Noël ; c) l’application que les voyageurs utilisent pour déclarer une perte ; d) organiser la fête des vingt ans.
+> a) Activité : elle revient tous les soirs. b) Projet : une fin et un résultat nouveau. c) Produit : elle doit rester utile, et quelqu’un doit l’entretenir. d) Projet : une date, un budget, et de la musique douteuse vers minuit.
+
+!scene « Donc Médor est un projet qui fait naître un produit, dans un programme, au sein d’un portefeuille », résume Constance. Edmond hoche la tête, ému. Boniface, qui passait avec un chariot, demande si quelqu’un a vu la valise verte.
+
+!retenir Le projet a une fin, le produit a une vie. Prévoyez l’argent et la personne pour les deux.
+
+= Programme : Ensemble de projets qui servent le même but et que l’on conduit ensemble.
+= Produit : Outil ou service qui doit rester utile dans le temps, avec une équipe qui s’en occupe.
+
+# Ce que l’IA change dans un projet | 1
+
+Edmond a déjà mené des projets. Il a changé le logiciel de paie, déplacé un serveur et survécu à une imprimante. Pour Médor, il propose le même plan : on écrit tout ce que l’on veut, on le construit, on le livre. Isaure, la spécialiste des données, demande doucement : « Et si la machine n’y arrive pas ? »
+
+## On ne sait pas d’avance
+
+Dans un logiciel classique, on écrit la règle. « Si la valise est rendue, envoyer un message. » Si le programmeur fait bien son travail, cela marche. Toujours.
+
+Avec l’IA, on ne donne pas la règle. On donne des **exemples**, et la machine cherche la règle. Le résultat est juste huit fois sur dix, ou neuf, ou six. Personne ne peut le garantir avant d’avoir essayé avec les vraies valises.
+
+| | Logiciel classique | Projet d’IA |
+| On part de | Règles écrites | Exemples |
+| Le résultat est | Juste ou faux | Juste, le plus souvent |
+| Avant de commencer | On sait que c’est possible | On espère que c’est possible |
+| La plus longue partie | Programmer | Préparer les données |
+| Après la livraison | Il reste pareil | Il vieillit |
+
+## Cinq conséquences pour vous
+
+**On avance par questions.** Au lieu de promettre « l’outil sera prêt le 12 », on promet : « le 12, nous saurons si la machine reconnaît les valises noires ».
+
+**On prévoit des portes.** À chaque réponse, on décide : continuer, corriger ou arrêter.
+
+**On met l’argent dans les données.** Elles prennent souvent plus de temps que le modèle. Ceux qui l’ignorent le découvrent en mars.
+
+**On prévoit les erreurs.** La machine se trompera. Le projet doit donc construire aussi ce qui se passe **quand elle se trompe**. Un bouton, une personne, une autre façon de faire.
+
+**On garde quelqu’un après.** Un modèle se surveille, comme le lait sur le feu.
+
+!retenir La bonne question n’est pas « est-ce que Médor se trompera ? ». Il se trompera. La bonne question est « que se passera-t-il à ce moment-là ? ».
+
+## Un chemin qui revient sur ses pas
+
+Depuis la fin des années 1990, beaucoup d’équipes suivent un chemin en six étapes, appelé **CRISP-DM**. Son nom ressemble à une marque de biscuits, mais l’idée est très bonne.
+
+%flux Les six étapes : Comprendre le métier > Comprendre les données > Préparer les données > Construire le modèle > Évaluer > Mettre en service
+
+Sur le dessin, on avance tout droit. Dans la vie, on revient souvent en arrière. En regardant les données, on découvre que l’on avait mal compris le métier. En évaluant, on découvre qu’il manque des photos. **C’est normal, et cela doit être dans le planning.** Un plan qui n’a pas de place pour revenir en arrière n’est pas un plan. C’est un vœu avec des flèches.
+
+Remarquez où se trouve la première étape. Elle ne parle ni de données, ni de modèle. Elle parle du métier.
+
+## L’IA qui écrit change encore autre chose
+
+Les assistants qui rédigent des textes sont faciles à essayer. On ouvre une page, on pose une question, et l’on est ébloui. Le danger est là : **l’essai prend un après-midi, et le service prend un an**. Entre les deux, il faut vérifier les réponses, protéger les données, payer chaque question, et décider quoi faire quand l’assistant invente un remboursement.
+
+| | Premier essai | Service réel |
+| Questions | Dix, choisies par vous | Deux cents par jour, choisies par les gens |
+| Données | Inventées | Des noms, des adresses, des passeports |
+| Erreur | On rit | On rembourse |
+| Prix | Presque rien | Une facture chaque mois |
+
+? Quelle promesse est honnête au début d’un projet d’IA ?
++ « Dans trois semaines, nous saurons si c’est possible »
+~ « Dans trois semaines, ce sera prêt »
+~ « Le modèle sera juste à 95 % »
+~ « Il ne se trompera pas »
+> On promet une réponse à une date. On ne promet pas ce que l’on n’a pas encore essayé.
+
+?! Edmond propose ce plan : janvier, écrire les besoins ; février à avril, construire ; mai, livrer. Citez trois choses qui manquent pour un projet d’IA.
+> Il manque au moins : un essai court au début, pour savoir si c’est possible ; du temps pour préparer et vérifier les données ; une porte où l’on peut s’arrêter ; un pilote avec de vrais utilisateurs avant la livraison ; une personne et un budget pour surveiller le modèle après mai. Trois de ces réponses suffisent.
+
+!scene Edmond regarde son vieux plan, puis Isaure. « Donc on commence sans savoir si l’on y arrivera ? » « Oui. » « Et vous dormez bien ? » « Je commence par ce qui m’empêche de dormir. Comme cela, après, je dors. »
+
+!retenir Avec l’IA, le premier résultat d’un projet est une réponse : est-ce possible, avec nos données, assez bien pour être utile ?
+
+= CRISP-DM : Démarche en six étapes pour un projet de données, du métier à la mise en service, avec des retours en arrière.
+= Incertitude : Ce que l’on ne sait pas encore et que seul un essai peut révéler.
+
+# Une matinée sur le quai | 1
+
+Constance pourrait envoyer un questionnaire. À la place, elle met des chaussures solides et passe une matinée avec Wivine et Lambert. Elle a promis de se taire pendant une heure. C’est son record.
+
+## Regarder avant de demander
+
+Quand on demande à quelqu’un comment il travaille, il raconte la **règle**. Quand on le regarde, on voit la **réalité**. Entre les deux, il y a souvent un post-it, une astuce et un chat.
+
+| Ce que dit la procédure | Ce que Constance voit |
+| On photographie chaque valise | On photographie celles qui sont près de la fenêtre |
+| On lit toutes les déclarations | On lit celles d’hier et d’avant-hier |
+| On note la couleur exacte | On note « noire », même quand elle est bleu nuit |
+| On cherche dans le logiciel | Lambert cherche dans un carnet, qu’il cache |
+
+Le carnet de Lambert est un trésor. Il y note depuis dix-neuf ans ce que le logiciel ne demande pas : un ruban, une roue cassée, un autocollant de Biarritz. Personne ne le savait. Lambert craignait que l’on se moque.
+
+!attention Ne dites jamais « donc vous ne suivez pas la procédure ». La personne se fermerait comme une valise à code. Dites : « C’est malin. Pourquoi faites-vous comme cela ? »
+
+## Le travail en couloirs
+
+Pour ne rien oublier, on dessine le chemin d’une valise. Chaque couloir est une personne ou un service.
+
+\`\`\`processus
+titre Le chemin d'une valise muette, aujourd'hui
+couloir Entrepôt
+debut a 1 Valise reçue
+tache b 2 Photographier et décrire
+couloir Recherche
+tache c 3 Comparer aux déclarations
+ou d 4 Trouvé ?
+couloir Guichet
+tache e 5 Appeler le voyageur
+fin f 6 Valise rendue
+couloir Stock
+tache g 5 Garder 21 jours
+fin h 6 Valise orpheline
+a > b
+b > c
+c > d
+d > e : oui
+e > f
+d > g : non
+g > h
+\`\`\`
+
+Le dessin fait apparaître des questions que personne ne posait. Que se passe-t-il si la photo est mauvaise ? Rien : on cherche quand même. Qui relit la valise au quinzième jour, quand la déclaration arrive enfin ? Personne. Voilà déjà deux améliorations, sans une seule ligne d’IA.
+
+## Écouter les petites phrases
+
+À la fin de la matinée, Constance pose quatre questions. Elles marchent dans tous les métiers.
+
+\`\`\`dialogue
+titre Près de la machine à café
+- Constance : Qu'est-ce qui vous fait perdre du temps ?
++ Wivine : Les déclarations en portugais. Je ne parle pas portugais. Alors je devine.
+- Constance : Qu'est-ce qui vous rend fière ?
++ Wivine : Quand la personne pleure au téléphone. De joie, je veux dire.
+- Constance : Qu'est-ce qu'il ne faut surtout pas changer ?
++ Lambert : L'appel. C'est nous qui appelons. Pas un robot.
+- Constance : Et si vous aviez une baguette magique ?
++ Lambert : Qu'on me montre les cinq plus probables. Pas une. Cinq. Je sais choisir.
+\`\`\`
+
+Relisez la dernière réplique. Lambert, qui dit toujours que « cela ne marchera pas », vient de décrire exactement l’outil qu’il faut construire. **Il ne veut pas que la machine décide. Il veut qu’elle réduise le tas.** Aucun questionnaire n’aurait donné cette phrase.
+
+## Ce que l’on rapporte d’une observation
+
+1. Le chemin réel du travail, dessiné avec ceux qui le font.
+2. Trois à cinq pertes de temps, avec un exemple précis pour chacune.
+3. Ce qu’il ne faut pas casser.
+4. Les outils cachés : carnets, tableurs personnels, mémoire d’une seule personne.
+5. Une ou deux phrases exactes, entre guillemets. Elles valent mieux qu’un graphique devant une directrice.
+
+? Pourquoi observer plutôt que demander ?
++ Les gens racontent la règle, mais leurs gestes montrent la réalité
+~ Parce que les gens mentent toujours
+~ Pour les surveiller
+~ Pour éviter de leur parler
+> Personne ne ment. On ne voit simplement plus ses propres habitudes.
+
+?! Vous observez une collègue qui recopie des adresses d’un écran à l’autre, deux heures par jour. Écrivez deux questions à lui poser, et une phrase à ne pas dire.
+> Questions possibles : « D’où viennent ces adresses, et à quoi servent-elles ensuite ? » et « Que se passe-t-il quand vous vous trompez ? ». La première cherche si la copie est utile. La seconde mesure le prix d’une erreur. À ne pas dire : « Une machine ferait cela en une seconde. » C’est peut-être vrai, et cela ferme la conversation.
+
+!scene En partant, Constance demande à voir le carnet. Lambert hésite, puis l’ouvre à une page au hasard : « 2011. Valise beige. Contient neuf réveils. Propriétaire en retard. »
+
+!retenir Une matinée sur place apprend plus que trois réunions. On en revient avec un dessin, des exemples et une ou deux phrases exactes.
+
+= Observation de terrain : Fait de regarder le travail là où il se fait, sans le juger, pour comprendre la réalité.
+
+# Écrire le problème en cinq lignes | 1
+
+De retour à son bureau, Constance a douze pages de notes et une envie de gommer la première : « Il nous faut une IA. » Elle doit maintenant écrire le problème. Pas la solution. Le problème.
+
+## La fiche en cinq lignes
+
+| Ligne | Question | Réponse de Constance |
+| Qui ? | Qui a mal ? | Les voyageurs, et les neuf personnes de la recherche |
+| Quoi ? | Que se passe-t-il ? | On cherche longtemps, et souvent sans succès |
+| Combien ? | Est-ce grave ? | À mesurer : prochain chapitre |
+| Depuis quand ? | Est-ce nouveau ? | Cela empire l’été et à Noël |
+| Et alors ? | Que se passe-t-il si l’on ne fait rien ? | Des pénalités, et deux clients qui menacent de partir |
+
+La dernière ligne est la plus utile. Si la réponse est « rien », vous venez d’économiser un projet.
+
+## Trois faux problèmes
+
+**La solution déguisée.** « Nous n’avons pas de reconnaissance d’images. » C’est vrai. Vous n’avez pas non plus de sous-marin. L’absence d’un outil n’est pas un problème.
+
+**Le problème trop grand.** « Le service aux voyageurs doit devenir excellent. » Par où commence-t-on ? Un bon problème tient dans une seule équipe et se mesure avec un ou deux nombres.
+
+**Le problème de quelqu’un d’autre.** « Nos concurrents ont tous une IA. » C’est peut-être leur problème à eux.
+
+| Phrase entendue | Ce qu’il faut demander | Problème retrouvé |
+| « Il nous faut un robot de conversation » | Que demandent les gens, et combien sont-ils ? | 60 appels par jour pour savoir si une valise est arrivée |
+| « Il faut digitaliser le guichet » | Où est l’attente ? | On remplit trois fois le même nom |
+| « Notre base est vieille » | Qu’est-ce que cela empêche ? | On ne peut pas chercher par ruban ni par autocollant |
+
+La question du milieu est toujours la même, au fond : **« Pour quoi faire ? »** Posez-la gentiment, deux ou trois fois. À la quatrième, on vous évitera à la cantine.
+
+## Une phrase pour les rassembler
+
+Constance finit par écrire ceci, en une phrase que l’on peut dire dans un ascenseur, avec une valise :
+
+« Chaque année, près de cinq mille valises muettes nous occupent chacune une quarantaine de minutes, et trois sur dix ne repartent jamais : les voyageurs attendent, l’équipe s’épuise, et nous payons des pénalités. »
+
+Aucun mot technique. Un voisin la comprend. Et elle contient déjà les nombres qu’il faudra faire bouger.
+
+## Le problème appartient à quelqu’un
+
+Un problème sans propriétaire ne se règle pas. Il change de tiroir. Constance cherche donc **qui en répond** : la personne qui aura de moins bonnes nuits si rien ne change. Ici, c’est Mme Bintz. C’est elle qui annonce au téléphone que la valise de la mariée n’est toujours pas là.
+
+!attention Le propriétaire du problème n’est pas toujours celui qui paie. Hermine paie. Mme Bintz a mal. Il vous faut les deux à la même table. Avec le premier seul, on construit un bel outil que personne n’ouvre. Avec le second seul, on n’a pas d’argent.
+
+? Laquelle de ces phrases est un problème, et non une solution déguisée ?
++ « Trois valises sur dix ne sont jamais rendues »
+~ « Nous n’avons pas d’assistant intelligent »
+~ « Il faut un nouveau logiciel »
+~ « La reconnaissance d’images nous manque »
+> Les trois autres disent ce qui manque dans la vitrine, pas ce qui fait mal.
+
+?! Transformez en problème : « Il nous faut une IA qui résume les réclamations. »
+> On demande d’abord : pour quoi faire ? Réponse possible : « Deux personnes passent leur lundi à lire 180 réclamations, et les plus graves sont lues le mercredi. » Le problème est le **retard sur les cas graves**. Un résumé peut aider. Un simple tri par mots (« enfant », « médicament ») aide peut-être déjà.
+
+!scene Constance lit sa phrase à Hermine. Hermine se tait un moment. « Trois sur dix ? » « Trois sur dix. » « Ce n’était pas dans le film », dit Hermine. Elle prend un stylo. C’est le vrai début du projet.
+
+!retenir Qui, quoi, combien, depuis quand, et alors ? Cinq lignes, sans le mot « IA », avec le nom de la personne qui en souffre.
+
+= Propriétaire du problème : Personne qui subit le problème et qui dira si la solution l’a vraiment réglé.
+
+# Mesurer le point de départ | 1
+
+Alphonse, aux finances, ne croit que les nombres. Il a raison d’une chose : si l’on ne mesure pas **avant**, on ne pourra rien prouver **après**. Constance ouvre le fichier de l’année. Gérard, posé sur le bureau pour l’occasion, supervise.
+
+## Quatre nombres suffisent
+
+\`\`\`python
+import pandas as pd
+
+v = pd.read_csv("valises.csv", sep=";", parse_dates=["arrivee"])
+heures = v["minutes"].sum() / 60
+perdues = (v["rendue"] == 0).sum()
+print("valises :", len(v))
+print("minutes par valise :", round(v["minutes"].mean(), 1))
+print("heures de recherche :", round(heures))
+print("valises rendues :", round(v["rendue"].mean() * 100, 1), "%, soit", perdues, "jamais rendues")
+\`\`\`
+
+\`\`\`resultat
+valises : 4988
+minutes par valise : 41.6
+heures de recherche : 3459
+valises rendues : 70.6 %, soit 1468 jamais rendues
+\`\`\`
+
+Près de **3 500 heures** par an. C’est le travail de deux personnes à temps plein, qui ne feraient que cela, y compris le jour de leur anniversaire. Et 1 468 valises qui ne sont jamais reparties.
+
+## Passer aux euros
+
+Alphonse donne deux prix. Une heure de recherche coûte 36 €, tout compris. Et chaque valise non rendue après trois semaines coûte 90 € de pénalité, versés à la compagnie.
+
+\`\`\`feuille
+titre Le prix du problème, par an
+| Ligne | Quantité | Prix | Total |
+| Heures de recherche | 3459 | 36 € | =B2*C2 {€} |
+| Valises jamais rendues | 1468 | 90 € | =B3*C3 {€} |
+| Total | | | =D2+D3 {€} |
+\`\`\`
+
+Plus de **256 000 € par an**. Voilà le plafond. Aucun projet, même parfait, ne peut rapporter plus que cela sur ce problème. Si quelqu’un propose un outil à 900 000 €, la discussion sera courte.
+
+!retenir Le coût du problème donne le **maximum** que l’on peut gagner. C’est la première chose à calculer, et la première que l’on oublie.
+
+## Où est-ce que cela fait mal ?
+
+Une moyenne cache toujours quelque chose. Regardons par couleur.
+
+\`\`\`python
+t = v.groupby("couleur").agg(valises=("minutes", "size"), minutes=("minutes", "mean"), rendues=("rendue", "mean"))
+t["part des heures"] = v.groupby("couleur")["minutes"].sum() / v["minutes"].sum()
+t["minutes"] = t["minutes"].round()
+for c in ("rendues", "part des heures"):
+    t[c] = (t[c] * 100).round()
+print(t.sort_values("part des heures", ascending=False).to_string())
+\`\`\`
+
+\`\`\`resultat
+          valises  minutes  rendues  part des heures
+couleur
+noire        2028     53.0     61.0             52.0
+bleue         952     39.0     72.0             18.0
+grise         753     42.0     69.0             15.0
+rouge         502     27.0     84.0              7.0
+autre         323     31.0     78.0              5.0
+à motifs      430     17.0     92.0              4.0
+\`\`\`
+
+Les valises **noires** représentent quatre valises sur dix, mais plus de la moitié des heures. Et on les rend le moins souvent. Une valise à motifs, elle, se retrouve en un quart d’heure : personne n’oublie une valise couverte de flamants.
+
+C’est une information de projet. Si Médor réussit partout sauf sur les noires, il ne servira presque à rien. L’essai devra donc contenir **beaucoup** de valises noires. On le note tout de suite, au feutre.
+
+## La langue compte aussi
+
+\`\`\`python
+l = v.groupby("langue")["rendue"].agg(valises="size", rendues="mean")
+l["rendues"] = (l["rendues"] * 100).round()
+print(l.sort_values("rendues"))
+\`\`\`
+
+\`\`\`resultat
+           valises  rendues
+langue
+autre          331     59.0
+portugais      524     66.0
+allemand       799     72.0
+anglais       1544     72.0
+français      1790     72.0
+\`\`\`
+
+Quand la déclaration est écrite dans une langue que l’équipe lit moins bien, on rend moins de valises. Ce n’est pas la faute des voyageurs. C’est un deuxième problème, caché dans le premier. Et il existe peut-être une solution simple, sans Médor : traduire.
+
+## Les règles d’une bonne mesure de départ
+
+| Règle | Pourquoi |
+| Mesurer avant de changer quoi que ce soit | Après, il est trop tard |
+| Prendre une période assez longue | Juillet n’est pas novembre |
+| Écrire la définition | « Rendue » : partie dans les 21 jours, et pas « on a trouvé le nom » |
+| Garder le calcul | On devra refaire **exactement** le même après |
+| Ne pas embellir | On compare deux vérités, pas une vérité et une légende |
+
+La dernière règle a un visage humain. Une équipe peut être tentée de noircir le départ pour rendre l’arrivée plus belle. Cela marche une fois. Ensuite, Alphonse vérifie tout, y compris les tickets de cantine.
+
+? Une entreprise veut mesurer le gain d’un outil installé depuis trois mois. Elle n’a rien mesuré avant. Que peut-elle faire ?
++ Chercher une trace ancienne, ou comparer à une équipe qui n’a pas l’outil
+~ Demander aux gens s’ils sont plus heureux, et l’écrire en euros
+~ Inventer une valeur raisonnable
+~ Dire que le gain est évident
+> Un groupe sans l’outil, ou de vieux fichiers, peuvent sauver la mesure. Pas toujours.
+
+?! Un service reçoit 12 000 demandes par an, passe 9 minutes sur chacune et paie 40 € de l’heure. Quel est le coût du problème ? Un outil promet un gain de 100 000 € par an : qu’en pensez-vous ?
+> 12 000 × 9 ÷ 60 = 1 800 heures. 1 800 × 40 = **72 000 €**. L’outil promet plus que le coût entier du problème. C’est impossible sur ce seul problème : soit il manque une ligne dans le calcul, soit le vendeur a de l’imagination.
+
+!scene Alphonse relit les nombres deux fois, puis une troisième, avec une règle. « C’est propre », dit-il. Dans la maison, c’est l’équivalent d’une ovation. Il ajoute : « Et le munster, on le compte où ? »
+
+!retenir On mesure avant, sur une période assez longue, avec une définition écrite. Le coût total du problème fixe la limite de ce que le projet peut rapporter.
+
+= Mesure de départ : Valeur d’un indicateur avant le projet, calculée avec une règle écrite, que l’on refera après.
+= Coût du problème : Somme de ce que le problème coûte chaque année. C’est le gain maximal d’un projet.
+
+# Chercher la racine | 1
+
+Boniface, de l’entrepôt, écoute parler de Médor depuis dix minutes. Il finit par poser son café. « Et si les valises gardaient leur étiquette ? » Tout le monde se tourne vers lui. C’est une idée si simple que personne n’avait osé l’avoir.
+
+## Pourquoi, pourquoi, pourquoi
+
+Un problème a souvent une cause, qui a une cause, qui a une cause. Pour descendre, on demande **pourquoi**, environ cinq fois. La méthode vient des usines Toyota. Les enfants de quatre ans l’ont inventée avant, mais ils n’ont pas déposé le nom.
+
+| Question | Réponse |
+| Pourquoi cherche-t-on quarante minutes ? | La valise n’a plus de nom |
+| Pourquoi n’a-t-elle plus de nom ? | L’étiquette s’est arrachée |
+| Pourquoi s’arrache-t-elle ? | Elle est en papier, accrochée à la poignée |
+| Pourquoi n’y a-t-il rien d’autre ? | Personne ne met son nom **dans** la valise |
+| Pourquoi ? | Personne ne l’a demandé au voyageur |
+
+La cinquième réponse ne parle ni de machine, ni de données. Elle parle d’une phrase à ajouter sur le formulaire de l’hôtel. Prix : zéro euro.
+
+!attention On s’arrête quand la réponse est une chose que l’on peut changer. Si l’on continue, on arrive vite à « parce que l’humanité voyage », et l’on n’avance plus.
+
+## Quelles causes pèsent le plus ?
+
+Toutes les causes ne se valent pas. On les compte, puis on les range de la plus fréquente à la plus rare. Très souvent, deux ou trois causes expliquent l’essentiel. On appelle cela le principe de **Pareto**.
+
+\`\`\`python
+import pandas as pd
+
+v = pd.read_csv("valises.csv", sep=";", parse_dates=["arrivee"])
+c = v["cause"].value_counts().to_frame("valises")
+c["part"] = (c["valises"] / len(v) * 100).round()
+c["cumul"] = c["part"].cumsum()
+print(c.rename_axis(None).to_string())
+\`\`\`
+
+\`\`\`resultat
+                              valises  part  cumul
+étiquette arrachée               2307  46.0   46.0
+étiquette illisible              1324  27.0   73.0
+jamais d'étiquette                698  14.0   87.0
+étiquette d'un ancien voyage      453   9.0   96.0
+colis ouvert                      206   4.0  100.0
+\`\`\`
+
+\`\`\`python
+import matplotlib.pyplot as plt
+
+fig, ax = plt.subplots(figsize=(6.8, 2.8))
+couleurs = ["#e8141c", "#e8141c", "#b9c0ca", "#b9c0ca", "#b9c0ca"]
+barres = ax.barh(c.index[::-1], c["valises"][::-1], color=couleurs[::-1], height=.65)
+ax.bar_label(barres, [f"{x:.0f} %" for x in c["part"][::-1]], padding=4)
+ax.set_xticks([])
+ax.spines[["top", "right", "bottom"]].set_visible(False)
+ax.tick_params(axis="y", length=0)
+ax.set_title("Deux causes font presque les trois quarts du travail", loc="left")
+plt.show()
+\`\`\`
+
+\`\`\`figure
+ia9/causes_muettes
+Deux causes font presque les trois quarts des valises muettes. Les autres peuvent attendre.
+\`\`\`
+
+**Arrachée** ou **illisible** : ces deux causes font presque les trois quarts. Si l’on veut agir à la source, c’est là qu’il faut frapper. Traiter les colis ouverts serait gentil, mais ne changerait rien au total.
+
+## Agir à la source et agir sur le reste
+
+Constance fait essayer l’idée de Boniface à trois hôtels, pendant un mois : une carte à glisser dans la valise, avec un nom et un téléphone. Sur les valises de ces hôtels, une sur cinq ne passe plus jamais par la recherche : on ouvre, on lit, on appelle.
+
+Faut-il alors abandonner Médor ? Non. Les compagnies aériennes sont nombreuses, et les voyageurs lisent rarement les formulaires. Mais le problème qui reste est **plus petit**. Le dossier de Médor devra en tenir compte. Il est plus honnête de le dire maintenant que de le découvrir après.
+
+| Niveau | Exemple | Effet | Délai |
+| À la source | Une carte dans la valise | Moins de valises muettes | Un mois, puis des années pour convaincre tout le monde |
+| Pendant le travail | Médor propose cinq noms | Moins de minutes par valise | Huit mois |
+| Après | Un message toutes les 48 heures | Moins de colère, pas moins d’attente | Une semaine |
+
+Les trois se complètent. Le premier est le plus noble, le troisième le plus rapide. Le deuxième est celui dont parle ce livre.
+
+## Quand il y a plusieurs causes
+
+Parfois, un problème n’a pas **une** racine, mais tout un jardin. On dessine alors une arête de poisson : une grande ligne, et des branches par famille de causes. Les gens, les outils, la méthode, les données, le lieu. L’intérêt n’est pas le poisson. L’intérêt est que chaque branche oblige à regarder ailleurs que là où l’on regarde d’habitude.
+
+| Branche | Une cause possible de la lenteur |
+| Les gens | Deux personnes seulement lisent le portugais |
+| Les outils | On ne peut pas chercher « ruban » dans le logiciel |
+| La méthode | On ne relit pas les anciennes valises quand une déclaration arrive |
+| Les données | « Noire » veut dire neuf couleurs différentes |
+| Le lieu | Une ampoule sur trois est morte au-dessus du tapis photo |
+
+L’ampoule coûte 4 €. Elle sera changée le jour même. Retenez-la : elle reviendra dans l’histoire, et elle vaudra plus cher que cela.
+
+? Deux causes sur cinq expliquent presque les trois quarts d’un problème. Que fait-on ?
++ On commence par ces deux-là
+~ On traite les cinq en même temps
+~ On commence par la plus rare, c’est plus facile
+~ On attend qu’il en reste une
+> On met l’effort là où il pèse. C’est le principe de Pareto.
+
+?! Un site de vente reçoit beaucoup de retours de chaussures. Posez trois fois « pourquoi », et dites à quel moment vous vous arrêtez.
+> Exemple : « Pourquoi les renvoie-t-on ? » Elles sont trop petites. « Pourquoi prend-on trop petit ? » Le tableau des tailles est celui d’une autre marque. « Pourquoi ? » On l’a copié il y a trois ans et personne ne l’a relu. On s’arrête ici : corriger un tableau, on sait le faire. Aucune IA n’a été blessée pendant cet exercice.
+
+!scene Le soir, Boniface reçoit un message de la directrice : « Bravo pour la carte dans la valise. » Il le montre à sa femme, à son voisin et au cactus.
+
+!retenir Avant de guérir, on cherche la cause. Parfois, on la supprime pour quatre euros. Le projet s’occupe de ce qui reste.
+
+= Cinq pourquoi : Méthode qui remonte d’un problème à sa cause en demandant plusieurs fois pourquoi.
+= Principe de Pareto : Constat que peu de causes expliquent souvent la plus grande partie d’un problème.
+
+# L’escalier des solutions | 1
+
+Hermine a vu trois publicités pour des IA pendant le week-end. Lundi, elle est prête à signer. Constance dessine un escalier sur le tableau. « On monte une marche, dit-elle, seulement si celle d’avant ne suffit pas. » Hermine regarde le haut de l’escalier avec envie. La vue y est superbe, et le loyer aussi.
+
+## Les cinq marches
+
+| Marche | Chez Boomerang | Prix, à peu près | Délai |
+| 1. Supprimer la tâche | Une carte dans la valise | 800 € | 1 mois |
+| 2. Mieux s’organiser | Ranger les noires par marque et par taille | 2 000 € | 3 semaines |
+| 3. Automatiser avec une règle | Trier les déclarations par date et par aéroport | 6 000 € | 2 mois |
+| 4. Acheter une IA toute faite | Traduire les déclarations | 150 € par mois | 1 semaine |
+| 5. Construire avec ses données | Rapprocher photos et déclarations | 180 000 € | 8 mois |
+
+Personne n’a dit qu’il fallait s’arrêter à la première marche qui aide. Boomerang fera la 1, la 2 et la 4 **tout de suite**. La 5 viendra ensuite, sur un problème plus petit et plus propre.
+
+!retenir Les marches du bas ne sont pas des consolations. Elles rapportent vite, elles coûtent peu, et elles rendent la dernière marche plus facile.
+
+## Quand la règle suffit
+
+La troisième marche est la plus mal aimée. Une règle, c’est « si ceci, alors cela ». Ce n’est pas moderne. Mais une règle se lit, se corrige et s’explique. Elle ne vieillit pas en silence.
+
+| Besoin | Règle ou IA ? | Pourquoi |
+| Prévenir après 21 jours | Règle | Un nombre de jours se compte |
+| Reconnaître une marque sur une photo | IA | Personne ne sait écrire la règle |
+| Refuser un dossier sans signature | Règle | On vérifie une case |
+| Comprendre « un truc bleu avec des roulettes bizarres » | IA | Le langage humain déborde des cases |
+| Calculer une pénalité | Règle | Elle est dans le contrat |
+
+Regardez la quatrième ligne. Voilà un bon terrain pour l’IA : les gens savent faire, mais personne ne sait dire **comment**.
+
+## Les six signes d’un bon sujet pour l’IA
+
+1. La tâche revient souvent. Cent fois par jour, pas trois fois par an.
+2. On possède beaucoup d’exemples, avec la bonne réponse.
+3. Une personne sait faire, mais ne sait pas l’écrire sous forme de règle.
+4. Une erreur se voit et se rattrape.
+5. Une réponse un peu moins parfaite, mais plus rapide, est utile.
+6. Quelqu’un attend le résultat.
+
+Médor coche les six cases. Le robot d’accueil, proposé par le cousin d’Edmond, en coche une : les gens savent dire bonjour sans pouvoir l’expliquer.
+
+## Quand il faut dire non tout de suite
+
+Certaines idées ne montent aucune marche. On les arrête avant même l’essai.
+
+| Signal | Exemple |
+| L’usage est interdit | Deviner les émotions des salariés sur leur lieu de travail |
+| L’erreur est grave et personne ne vérifie | Refuser un remboursement sans regard humain |
+| Il n’y a aucun exemple | Prédire les valises du nouvel aéroport, pas encore construit |
+| Le problème disparaît bientôt | Lire des formulaires papier supprimés en mars |
+
+La première ligne n’est pas une image. Le règlement européen sur l’IA **interdit** certaines pratiques, dont la reconnaissance des émotions au travail, sauf pour des raisons médicales ou de sécurité. La matière suivante, « Sécurité, éthique et droit de l’IA », les présente en détail.
+
+? Quel besoin se règle mieux avec une règle simple ?
++ Envoyer un rappel après quatorze jours
+~ Trouver l’objet principal d’une photo
+~ Comprendre une réclamation écrite en colère
+~ Reconnaître une écriture manuscrite
+> Quatorze jours, cela se compte. Les trois autres demandent des exemples.
+
+?! Une boulangerie veut « une IA pour ne plus manquer de monnaie ». Proposez une solution sur chacune des trois premières marches.
+> Marche 1 : supprimer la tâche, en acceptant la carte dès le premier euro. Marche 2 : mieux s’organiser, avec un fond de caisse préparé la veille. Marche 3 : une règle, « s’il reste moins de vingt pièces d’un euro à midi, on va à la banque ». L’IA peut continuer à dormir.
+
+!scene Trois semaines plus tard, les noires sont rangées par marque. La recherche est déjà plus calme. Lambert déclare que « cela ne marchera pas longtemps ». Constance note que, pour la première fois, il a dit « longtemps ».
+
+!retenir Supprimer, organiser, écrire une règle, acheter, construire. On monte quand on en a besoin, et l’on garde ce que l’on a gagné en bas.
+
+= Règle métier : Consigne écrite du type « si ceci, alors cela », que tout le monde peut lire et vérifier.
+
+# La baguette magique | 1
+
+Supposons que Médor existe déjà. Il est parfait. Il répond en une seconde, il ne se trompe jamais, et il sent la lavande. Constance pose alors une question étrange à toute l’équipe : « Et maintenant, qu’est-ce qui change dans votre journée ? » Il y a un long silence. C’est une excellente question.
+
+## Le test
+
+On imagine l’outil **parfait** et l’on regarde si quelque chose change vraiment. Si même la perfection ne sert à rien, inutile de payer pour l’imperfection.
+
+| Étape du travail | Aujourd’hui | Avec un Médor parfait |
+| Photographier et décrire | 6 minutes | 6 minutes |
+| Trouver la déclaration | 42 minutes | 1 seconde |
+| Appeler le voyageur | 8 minutes | 8 minutes |
+| Attendre le transporteur | 2 jours | 2 jours |
+
+La recherche disparaît. Très bien. Mais le voyageur, lui, attend toujours le transporteur pendant deux jours. S’il espérait sa valise le soir même, Médor ne le rendra pas heureux. **Le goulot s’est déplacé.**
+
+!attention Accélérer une étape ne sert à rien si la suivante est bouchée. C’est comme doubler les voitures pour arriver le premier au feu rouge.
+
+## La chaîne de l’espoir
+
+Un gain n’arrive jamais tout seul. Il passe par une chaîne. Constance l’écrit, maillon par maillon.
+
+%flux De la machine à l’argent : Médor propose cinq noms > L’agent regarde et choisit > La recherche dure moins longtemps > L’équipe traite plus de valises > Moins de pénalités
+
+Chaque flèche est une **hypothèse**. Elle peut casser. Et si l’agent ne regarde pas ? Et si le temps gagné part en café ? Et s’il n’y a pas plus de valises à traiter ? Le projet doit vérifier les flèches, pas seulement la première boîte.
+
+| Maillon | Ce qui doit être vrai | Comment on le saura |
+| La machine | Le bon nom est dans les cinq | L’essai sur 400 valises |
+| L’agent | Il ouvre la liste et la lit | Le pilote, semaine après semaine |
+| Le temps | La recherche passe de 42 à 27 minutes | Le chronomètre du logiciel |
+| L’équipe | Le temps libéré sert à autre chose | Une décision d’Hermine, écrite |
+| L’argent | Les pénalités baissent | Le compte d’Alphonse |
+
+La quatrième ligne ne dépend pas de la technique. Elle dépend d’une décision. Si personne ne la prend, le projet aura gagné du temps, et perdu de l’argent.
+
+## Que fera-t-on du temps ?
+
+C’est la question que l’on repousse, car elle fait peur. Constance la pose tout haut. Hermine propose trois usages.
+
+- Rappeler les voyageurs des valises anciennes, que l’on ne relit jamais.
+- Ouvrir le guichet deux heures de plus en été.
+- Ne pas recruter les deux saisonniers prévus en juillet.
+
+Les deux premiers améliorent le service. Le troisième économise de l’argent. Aucun ne supprime un poste. **Elle l’écrit et le signe.** Ce papier-là vaudra cher au module 4.
+
+## Et si l’outil se trompe ?
+
+Le test marche aussi à l’envers. On imagine un Médor **très mauvais** qui se trompe avec assurance. Que se passe-t-il ?
+
+\`\`\`dialogue
+titre Une mauvaise nuit
+- Constance : Médor propose la valise de quelqu'un d'autre. Et ensuite ?
++ Mme Bintz : On appelle la personne. Elle dit que ce n'est pas la sienne. On a perdu cinq minutes.
+- Constance : Et si l'on n'appelle pas, si on l'envoie directement ?
++ Mme Bintz : Alors une dame de Porto reçoit les chaussettes d'un ministre.
+- Constance : Donc on appelle toujours.
++ Mme Bintz : On appelle toujours.
+\`\`\`
+
+Voilà une règle de sécurité trouvée en quatre phrases : **Médor propose, un humain appelle**. Elle sera dans la charte, au chapitre 18.
+
+? Un outil parfait ne change rien à la journée de l’équipe. Que conclure ?
++ Ce n’est pas le bon problème, ou pas le bon outil
+~ Il faut un outil encore meilleur
+~ L’équipe manque d’enthousiasme
+~ On construira quand même, on verra bien
+> Au-dessus de parfait, il n’y a rien.
+
+?! Une clinique veut une IA qui rédige les comptes rendus deux fois plus vite. Écrivez la chaîne de l’espoir en quatre maillons, et entourez le plus fragile.
+> Exemple : l’IA prépare un brouillon ; le médecin le relit ; il gagne dix minutes par patient ; il voit deux patients de plus par jour. Le maillon le plus fragile est souvent le **troisième** : si relire et corriger prend autant de temps qu’écrire, tout s’arrête là. C’est donc lui que l’on teste en premier.
+
+!scene Hermine relit la feuille avec les trois usages du temps gagné. « Vous me faites signer beaucoup de choses. » « Oui, dit Constance. C’est moins cher maintenant. »
+
+!retenir Imaginez l’outil parfait, puis l’outil catastrophique. Le premier dit si le projet est utile. Le second dit quelles protections il lui faut.
+
+= Chaîne de valeur du projet : Suite d’hypothèses qui mène du résultat de la machine au gain réel. Un seul maillon cassé arrête tout.
+= Goulot : Étape la plus lente d’un travail, celle qui fixe la vitesse de l’ensemble.
+
+# Le dossier en trois scénarios | 1
+
+Alphonse n’aime pas les adjectifs. « Rapide », « puissant », « révolutionnaire » : il les barre au crayon rouge. À la fin, il reste souvent trois mots et une date. Constance prépare donc un dossier sans adjectifs. Il s’appelle le **dossier d’affaires**, “business case” en anglais.
+
+## Ce que l’on gagne sur une valise
+
+Le gain a deux parties. La première : des minutes en moins. Quinze minutes à 36 € de l’heure, cela fait **9 €** par valise. La seconde : des valises rendues en plus. Si dix valises de plus sur cent repartent, on évite 10 × 90 € de pénalités pour cent valises, donc encore **9 €** par valise.
+
+%barres Le gain probable, par valise : Temps gagné 9 € > Pénalités évitées 9 €
+
+C’est tout. Deux fois neuf euros. Un dossier que l’on peut refaire de tête dans l’escalier est un dossier solide.
+
+## Trois avenirs
+
+Le dossier ne donne jamais un seul nombre. Il en donne trois : le prudent, le probable et le rêvé. On remplit les mêmes lignes trois fois.
+
+\`\`\`feuille
+titre Le dossier de Médor
+| Ligne | Prudent | Probable | Rêvé |
+| Valises par an | 4 988 | 4 988 | 4 988 |
+| Minutes gagnées par valise | 8 | 15 | 22 |
+| Valises rendues en plus | 4 % | 10 % | 16 % |
+| Gain de temps | =B2*B3/60*36 {€0} | =C2*C3/60*36 {€0} | =D2*D3/60*36 {€0} |
+| Pénalités évitées | =B2*B4*90 {€0} | =C2*C4*90 {€0} | =D2*D4*90 {€0} |
+| Coût de chaque année | 30 000 € | 30 000 € | 30 000 € |
+| Gain net par an | =B5+B6-B7 {€0} | =C5+C6-C7 {€0} | =D5+D6-D7 {€0} |
+| Dépense de départ | 180 000 € | 180 000 € | 180 000 € |
+| Années pour rembourser | =B9/B8 {n1} | =C9/C8 {n1} | =D9/D8 {n1} |
+\`\`\`
+
+Lisez la dernière ligne. Dans le scénario probable, Médor se rembourse en **trois ans**. Dans le rêve, en moins de deux. Dans le scénario prudent, en quinze ans. À ce moment-là, les valises voleront peut-être toutes seules.
+
+Le projet n’est donc ni génial, ni absurde. Il est **sensible**. Changez les minutes gagnées, ou les valises rendues, et regardez tout basculer.
+
+## Qu’est-ce qui pèse le plus ?
+
+On change une hypothèse à la fois, en gardant les autres au milieu. On voit alors laquelle fait trembler le résultat.
+
+| Hypothèse | Si elle est mauvaise | Si elle est bonne | Écart |
+| Minutes gagnées (8 à 22) | 38 800 € | 80 700 € | 41 900 € |
+| Valises rendues en plus (4 à 16 %) | 32 800 € | 86 700 € | 53 900 € |
+| Coût annuel (45 000 à 25 000 €) | 44 800 € | 64 800 € | 20 000 € |
+
+\`\`\`python
+import matplotlib.pyplot as plt
+
+def gain(minutes=15, rendues=.10, cout=30000):
+    return 4988 * (minutes * 36 / 60 + rendues * 90) - cout
+
+bornes = {"coût de chaque année": (gain(cout=45000), gain(cout=25000)),
+          "minutes gagnées": (gain(minutes=8), gain(minutes=22)),
+          "valises rendues en plus": (gain(rendues=.04), gain(rendues=.16))}
+fig, ax = plt.subplots(figsize=(6.8, 2.4))
+for i, (nom, (bas, haut)) in enumerate(bornes.items()):
+    ax.barh(i, haut - bas, left=bas, height=.6, color="#e8141c" if i == 2 else "#9ccbe8")
+ax.axvline(gain(), color="#5b616b", linestyle="--", linewidth=1)
+ax.set_yticks(range(3), bornes)
+ax.tick_params(axis="y", length=0)
+ax.spines[["top", "right", "left"]].set_visible(False)
+ax.set_xlim(30000, 90000)
+ax.set_xticks([40000, 60000, 80000], ["40 000 €", "60 000 €", "80 000 €"])
+ax.set_xlabel("gain net par an")
+ax.set_title("Tout tient aux valises rendues en plus", loc="left")
+plt.show()
+print("gain net probable :", round(gain()), "€ par an")
+\`\`\`
+
+\`\`\`resultat
+gain net probable : 59784 € par an
+\`\`\`
+
+\`\`\`figure
+ia9/hypotheses_en_tornade
+Le gain net tient surtout aux valises rendues en plus. C'est l'hypothèse à vérifier en premier.
+\`\`\`
+
+La plus dangereuse est la deuxième. C’est elle que l’essai et le pilote devront regarder de près. Un dossier d’affaires ne sert pas seulement à dire oui. Il sert à savoir **ce qu’il faut vérifier**.
+
+## Les gains que l’on n’écrit pas en euros
+
+Le sourire d’un voyageur n’a pas de colonne. On peut l’écrire, à part, avec son propre nombre : « moins de plaintes », « meilleure note », « équipe plus calme ». On ne le transforme pas en euros pour remplir un trou.
+
+!attention Méfiez-vous des gains « indirects » qui dépassent les gains directs. Quand la moitié du dossier repose sur « l’amélioration de l’image », la moitié du dossier repose sur du brouillard.
+
+? Pourquoi ne pas présenter seulement le scénario probable ?
++ On cacherait que le projet peut aussi ne jamais se rembourser
+~ Trois colonnes, c’est plus joli
+~ Pour choisir plus tard le meilleur
+~ Pour que le sponsor ne comprenne pas
+> Le sponsor doit voir le risque avant de signer, pas après.
+
+?! Un projet coûte 60 000 € au départ et 12 000 € par an. Il fait gagner 900 heures par an à 40 € de l’heure. En combien d’années se rembourse-t-il ? Et si l’on ne gagne que 500 heures ?
+> Gain : 900 × 40 = 36 000 €. Gain net : 36 000 − 12 000 = 24 000 €. Délai : 60 000 ÷ 24 000 = **2,5 ans**. Avec 500 heures : 20 000 − 12 000 = 8 000 €, donc **7,5 ans**. Les heures ont baissé de moins de moitié, et le délai a triplé : le coût annuel, lui, n’a pas bougé.
+
+!scene Alphonse rend le dossier. Il a barré un seul mot : « environ ». Constance demande si c’est un oui. « C’est un “continuez” », dit-il. Elle l’encadrerait bien.
+
+!retenir Trois scénarios, des hypothèses écrites, et l’on repère celle qui pèse le plus. C’est elle que l’essai devra vérifier en premier.
+
+= Dossier d’affaires : Document court qui compare ce qu’un projet coûte et ce qu’il rapporte, avec ses hypothèses.
+= Analyse de sensibilité : Calcul qui change une hypothèse à la fois pour voir laquelle pèse le plus.
+
+# Un euro dans trois ans | 1
+
+« Trois ans pour rembourser, dit Alphonse, c’est vite dit. L’euro de la troisième année ne vaut pas celui d’aujourd’hui. » Edmond demande s’il rétrécit au lavage. Alphonse ne rit pas. Il prend une feuille.
+
+## Pourquoi l’argent de demain pèse moins
+
+Si l’on vous propose 100 € aujourd’hui ou 100 € dans trois ans, vous prenez les 100 € aujourd’hui. Vous pouvez les placer, ou en avoir besoin, ou ne pas faire confiance à la personne qui promet. Un euro futur vaut donc **un peu moins** qu’un euro présent.
+
+Pour comparer, on ramène chaque euro futur à sa valeur d’aujourd’hui. On choisit pour cela un **taux**. Chez Boomerang, Alphonse prend 6 % par an : c’est ce que l’argent rapporterait ailleurs, avec un peu de prudence.
+
+| Année | 100 € reçus valent aujourd’hui |
+| 1 | 94,34 € |
+| 2 | 89,00 € |
+| 3 | 83,96 € |
+| 4 | 79,21 € |
+| 5 | 74,73 € |
+
+## La valeur nette d’aujourd’hui
+
+On additionne tous les gains futurs, ramenés à aujourd’hui, puis l’on enlève la dépense de départ. C’est la **valeur actuelle nette**, ou VAN. Si elle est positive, le projet rapporte plus que le placement. Si elle est négative, mieux vaut placer l’argent et partir en vacances, avec une valise bien étiquetée.
+
+\`\`\`feuille
+titre Médor sur cinq ans
+| Année | Prudent | Probable | Rêvé |
+| Taux | 6 % | 6 % | 6 % |
+| Départ | -180 000 € | -180 000 € | -180 000 € |
+| 1 | 5 000 € | 30 000 € | 60 000 € |
+| 2 | 11 900 € | 59 800 € | 107 700 € |
+| 3 | 11 900 € | 59 800 € | 107 700 € |
+| 4 | 11 900 € | 59 800 € | 107 700 € |
+| 5 | 11 900 € | 59 800 € | 107 700 € |
+| VAN | =VAN(B2;B4:B8)+B3 {€0} | =VAN(C2;C4:C8)+C3 {€0} | =VAN(D2;D4:D8)+D3 {€0} |
+\`\`\`
+
+La première année ne rapporte que la moitié : l’outil arrive en cours de route, et l’on apprend à s’en servir. Beaucoup de dossiers l’oublient et comptent une année pleine dès le premier janvier.
+
+Le scénario probable donne une petite valeur positive, d’environ 44 000 €. Le prudent perd beaucoup. Le rêvé gagne plus de 220 000 €. Essayez de changer le taux, ou de repousser le début d’un an.
+
+!retenir Un retard coûte deux fois. On dépense plus longtemps, **et** les gains arrivent plus tard. C’est l’argument le plus calme pour réduire un projet au lieu de le grossir.
+
+## Combien d’années compter ?
+
+Cinq ans, est-ce raisonnable ? Pour une étagère, oui. Pour un modèle d’IA, c’est déjà long. Il faudra le réentraîner, changer de fournisseur, ou le remplacer. Alphonse prend donc cinq ans, mais il ajoute au dossier une ligne de rajeunissement la troisième année.
+
+| Élément | Durée de vie prudente |
+| Un modèle d’IA, sans entretien | De quelques mois à deux ans |
+| Un logiciel relié à d’autres logiciels | Trois à sept ans |
+| Des données propres et bien décrites | Très longtemps |
+| L’habitude de bien les remplir | Aussi longtemps que quelqu’un y veille |
+
+La troisième ligne surprend toujours. Le modèle se remplace. Les données restent. **Le vrai trésor du projet est souvent la base de photos et de descriptions**, pas le programme.
+
+## Ne pas adorer la formule
+
+La VAN donne un nombre précis à partir d’hypothèses qui ne le sont pas. Entre 44 000 et 44 312 €, il n’y a aucune différence réelle. On écrit « environ 44 000 € », et l’on discute des hypothèses.
+
+? Un projet a une VAN légèrement négative dans le scénario prudent. Que faut-il en conclure ?
++ Si tout va mal, on perd un peu ; il faut décider si ce risque est acceptable
+~ Le projet est interdit
+~ La formule est fausse
+~ Il faut augmenter le taux
+> Un scénario prudent sert à connaître ce que l’on peut perdre, pas à décider tout seul.
+
+?! Un projet coûte 50 000 € aujourd’hui. Il rapporte 20 000 € à la fin de chacune des trois prochaines années. Au taux de 6 %, est-il intéressant ? Utilisez le tableau du début.
+> 20 000 × (0,9434 + 0,8900 + 0,8396) = 20 000 × 2,673 = 53 460 €. On enlève 50 000 € : la VAN vaut environ **3 460 €**. Le projet rapporte un peu plus que le placement. Sans actualiser, on aurait annoncé 10 000 € de gain.
+
+!scene « Donc, résume Hermine, l’argent rétrécit. » Alphonse ferme les yeux. « On peut le dire comme cela. » Edmond, triomphant, note la phrase.
+
+!retenir Un euro futur vaut moins qu’un euro présent. La VAN permet de comparer, à condition de se rappeler que ses hypothèses sont des paris.
+
+= Actualisation : Calcul qui ramène un montant futur à sa valeur d’aujourd’hui.
+= Valeur actuelle nette : Somme des gains futurs actualisés, moins la dépense de départ. On l’appelle aussi VAN.
+
+# Dix idées sur un mur | 1
+
+Le bruit a couru : « Il y a de l’argent pour l’IA. » En deux jours, le mur de la cantine se couvre d’idées. Dix sont lisibles. Une est tachée de soupe. Une autre propose de remplacer Lambert par Médor, et elle est écrite par Lambert.
+
+## Le carré, d’abord
+
+On pose deux questions à chaque idée. Est-ce que cela vaut le coup ? Est-ce que l’on sait le faire ?
+
+%matrice Le premier tri : Grande valeur, faisable = Médor, traduction des déclarations > Grande valeur, difficile = Prévoir les pertes avant le vol > Petite valeur, faisable = Trier les courriels du matin > Petite valeur, difficile = Robot d’accueil qui parle luxembourgeois
+
+Ce tri se fait en vingt minutes, debout, avec les gens du métier et les gens de la technique **ensemble**. Séparément, les premiers surestiment ce qui est facile, et les seconds surestiment ce qui est utile.
+
+## Une note, ensuite
+
+Pour départager les meilleures, on note. Voici la règle du jeu, à respecter dans l’ordre.
+
+1. On choisit les critères, cinq au plus.
+2. On donne un poids à chacun, **avant** de regarder les idées.
+3. Chaque personne note seule, sur une feuille.
+4. On compare les feuilles et l’on parle des grands écarts.
+5. On calcule en dernier.
+
+\`\`\`feuille
+titre Quatre idées, quatre critères
+| Idée | Valeur ×4 | Données ×3 | Facilité ×2 | Risque faible ×2 | Total |
+| Médor | 5 | 4 | 3 | 4 | =B2*4+C2*3+D2*2+E2*2 |
+| Traduction | 3 | 5 | 5 | 4 | =B3*4+C3*3+D3*2+E3*2 |
+| Prévoir les pertes | 5 | 1 | 1 | 3 | =B4*4+C4*3+D4*2+E4*2 |
+| Tri des courriels | 2 | 4 | 4 | 3 | =B5*4+C5*3+D5*2+E5*2 |
+\`\`\`
+
+La traduction arrive juste derrière Médor. Elle coûte presque rien et peut démarrer lundi. **Les deux premières ne sont pas en concurrence.** On fait la petite tout de suite, et la grande ensuite. Un classement ne sert pas à choisir un seul gagnant. Il sert à voir ce que l’on ferait dans quel ordre.
+
+!attention Si le total ne plaît à personne, n’allez pas changer les poids. Demandez-vous plutôt quel critère manque. Souvent, c’est « qui s’en occupera ? ».
+
+## Les écarts valent plus que les moyennes
+
+Pour la facilité de Médor, Edmond a mis 2 et Isaure a mis 4. La moyenne, 3, ne dit rien. La conversation, elle, dit tout : Edmond pense au vieux logiciel à relier, Isaure pense au modèle. **Tous les deux ont raison.** On vient de trouver un risque : le branchement. Il ira dans le registre.
+
+| Écart entre les notes | Ce que cela veut dire |
+| Faible | On est d’accord, on passe |
+| Fort, entre deux métiers | Chacun voit une partie différente de l’éléphant |
+| Fort, entre deux personnes du même métier | La question est mal posée |
+
+## Dire non avec élégance
+
+Neuf idées ne gagneront pas. Leurs auteurs vous regardent. Une réponse courte et vraie vaut mieux qu’un silence : « Votre idée est cinquième. Il lui manque des données. On la relit en avril. » L’auteur saura quoi faire d’ici là.
+
+? Qui doit participer au premier tri des idées ?
++ Des gens du métier et des gens de la technique, ensemble
+~ La direction seule
+~ Les informaticiens seuls
+~ Un tirage au sort
+> Chacun voit ce que l’autre ne voit pas : l’utile d’un côté, le possible de l’autre.
+
+?! Deux critères : valeur (poids 3) et facilité (poids 2). L’idée A a 4 et 2. L’idée B a 3 et 4. Laquelle est devant ? Et si l’on inverse les poids ?
+> A : 4 × 3 + 2 × 2 = **16**. B : 3 × 3 + 4 × 2 = **17**. B est devant d’un point : c’est presque l’égalité. Avec les poids inversés, A : 4 × 2 + 2 × 3 = 14 et B : 3 × 2 + 4 × 3 = 18. Le choix des poids change l’écart. C’est pour cela qu’on les fixe avant.
+
+!scene Lambert vient chercher son papier, celui qui proposait de le remplacer. « C’était pour voir si vous lisiez vraiment tout », dit-il. Il est cinquième. Il a l’air plutôt fier.
+
+!retenir Le carré élimine, la note classe, la conversation décide. Les poids se fixent avant, et les écarts se discutent.
+
+= Grille de notation : Tableau qui note plusieurs idées sur les mêmes critères, avec un poids pour chacun.
+
+# Le portefeuille, ou l’art de ne pas tout faire | 1
+
+Trois mois plus tôt, Boomerang avait déjà onze projets en cours. Aucun n’était fini. Alphonse les appelle « mes onze enfants qui ne quittent pas la maison ». Avant d’en ajouter un douzième, Constance demande à voir la liste. Elle tient sur deux pages et une serviette en papier.
+
+## Trop de projets, c’est zéro projet
+
+Imaginez que chaque projet demande un mois de travail à Edmond. S’il les fait l’un après l’autre, le premier est fini en un mois, le deuxième en deux. S’il les fait **tous en même temps**, un peu chaque jour, tous finissent… au onzième mois.
+
+| Façon de faire | Premier résultat | Dernier résultat |
+| L’un après l’autre | Mois 1 | Mois 11 |
+| Tous ensemble | Mois 11 | Mois 11, au mieux |
+
+Au mieux seulement, car changer de sujet fatigue. On relit, on se souvient, on cherche le bon dossier. Edmond passe son lundi matin à retrouver où il en était le jeudi.
+
+!retenir Limiter le nombre de projets ouverts, ce n’est pas manquer d’ambition. C’est vouloir en **finir**.
+
+## Mettre les projets dans quatre bacs
+
+Constance découpe la liste et la range dans quatre bacs, en une après-midi.
+
+\`\`\`mur
+titre Le portefeuille de Boomerang
+colonne On fait (3) | Médor : Constance | Traduction des déclarations : Wivine | Carte dans la valise : Boniface
+colonne Ensuite | Nouveau formulaire | Guichet de l'été
+colonne Plus tard | Prévoir les pertes | Accord avec les trains
+colonne On arrête | Robot d'accueil | Application pour montres | Musique du hall
+note Trois projets ouverts au plus. Un nouveau entre quand un autre sort.
+\`\`\`
+
+Le bac « On arrête » est le plus difficile à remplir, et le plus précieux. Le robot d’accueil avait coûté 14 000 €. Il clignotait. Il est parti dans un musée de l’informatique, où il est très heureux.
+
+## Équilibrer
+
+Un bon portefeuille mélange les tailles et les risques. Si tout est petit et sûr, rien ne change jamais. Si tout est grand et incertain, tout le monde retient son souffle, et personne ne reçoit de bonne nouvelle avant deux ans.
+
+| Type | Part de l’effort | Exemple | Rôle |
+| Petit et sûr | Un tiers | Traduction | Aider tout de suite, donner confiance |
+| Moyen, utile, un peu incertain | La moitié | Médor | Changer vraiment le travail |
+| Pari | Le reste | Prévoir les pertes | Apprendre, au risque de ne rien trouver |
+
+Ces parts ne sont pas une loi. Elles servent à ouvrir la discussion : « Avons-nous **un seul** petit projet qui aidera quelqu’un avant Pâques ? »
+
+## Relire tous les trimestres
+
+Le portefeuille se relit quatre fois par an, en une heure. Pour chaque projet, une question : **le lancerait-on aujourd’hui ?** Si la réponse est non, on ne demande pas « combien a-t-on déjà dépensé ? ». On l’arrête, ou on le change.
+
+Hermine trouve cela brutal. Constance répond : « Garder un projet que personne ne lancerait, c’est brutal pour ceux qui travaillent dessus. »
+
+? Une équipe a huit projets ouverts et n’en finit aucun. Quel est le premier geste ?
++ En arrêter ou en suspendre, pour finir les plus utiles
+~ Ouvrir un neuvième projet, pour coordonner les huit
+~ Demander à tout le monde d’aller plus vite
+~ Acheter un logiciel de suivi
+> Le logiciel montrerait très joliment huit projets qui n’avancent pas.
+
+?! Votre équipe peut mener deux projets à la fois. Vous en avez cinq. Écrivez la phrase que vous direz aux trois personnes dont le projet attend.
+> Par exemple : « Ton projet est utile, et il est troisième sur la liste. Il commence quand le premier est fini, vers mai. D’ici là, tu peux préparer les données, ce qui nous fera gagner un mois. » On donne le rang, la date probable et une chose utile à faire.
+
+!scene Le soir, Edmond a trois projets au lieu de onze. Il rentre à l’heure. Sa famille croit qu’il est malade.
+
+!retenir Peu de projets ouverts, beaucoup de projets finis. On relit la liste chaque trimestre, et l’on demande : le lancerait-on aujourd’hui ?
+
+= Travail en cours : Ensemble des projets ou des tâches commencés et pas encore finis. Moins il y en a, plus vite chacun se termine.
+
+# Ceux qui gagnent, ceux qui perdent | 1
+
+Constance présente Médor à la cantine. Elle est contente. Elle a dit « tout le monde y gagne ». Au fond, une voix demande : « Tout le monde ? » C’est Mme Bintz. Elle a la voix calme des gens qui ont déjà vu passer quatre logiciels révolutionnaires.
+
+## Personne n’est neutre
+
+Un projet déplace des choses : du travail, du pouvoir, des habitudes, de la fierté. On appelle **parties prenantes** toutes les personnes qui peuvent aider le projet, le bloquer ou en subir les effets. Il y en a toujours plus que prévu.
+
+| Qui | Ce qu’il gagne | Ce qu’il peut perdre |
+| Hermine | Des clients rassurés | Son crédit, si cela échoue |
+| Lambert | Moins de valises noires | Son titre de meilleur chercheur |
+| Mme Bintz | Moins d’appels difficiles | Le contrôle de son guichet |
+| Edmond | Un beau projet | Ses soirées |
+| Les voyageurs | Leur valise, plus vite | Un peu de vie privée : on photographie leurs affaires |
+| Les compagnies | Moins de plaintes | Rien, donc elles ne répondront pas aux courriels |
+
+La colonne de droite est celle que l’on n’écrit jamais. C’est pourtant elle qui explique ce qui va se passer. Lambert ne craint pas la machine. Il craint de ne plus être **celui que l’on vient voir**.
+
+## Le carré des attentions
+
+On ne peut pas passer autant de temps avec tout le monde. On regarde deux choses : le **pouvoir** de la personne sur le projet, et son **intérêt** pour lui.
+
+%matrice Où mettre son attention : Fort pouvoir, fort intérêt = Hermine et Mme Bintz : on construit avec elles > Fort pouvoir, faible intérêt = Alphonse et les compagnies : on les tient au courant, court et clair > Faible pouvoir, fort intérêt = Lambert et Wivine : on les écoute, on les fait essayer > Faible pouvoir, faible intérêt = Le voisinage : une affiche suffit
+
+!attention « Faible pouvoir » est une illusion. Lambert n’a aucun titre. Mais si Lambert dit à la machine à café que l’outil est nul, l’outil est nul. L’**influence** ne figure pas dans l’organigramme.
+
+## Aller voir avant, un par un
+
+Avant la première grande réunion, Constance rencontre chaque personne importante, seule, vingt minutes. Trois questions.
+
+1. Qu’est-ce qui serait une réussite, pour vous ?
+2. Qu’est-ce qui vous inquiète ?
+3. À qui d’autre devrais-je parler ?
+
+\`\`\`dialogue
+titre Vingt minutes au guichet
+- Constance : Qu'est-ce qui vous inquiète ?
++ Mme Bintz : Que l'on nous dise dans six mois que c'est décidé.
+- Constance : Et si je venais vous voir avant chaque décision ?
++ Mme Bintz : Alors je dirais ce que je pense.
+- Constance : C'est exactement ce que je cherche.
++ Mme Bintz : Vous allez le regretter. Asseyez-vous.
+\`\`\`
+
+La troisième question fait apparaître les personnes oubliées. Ici, Mme Bintz envoie Constance chez la femme de ménage, Rosita. Elle est seule dans l’entrepôt à 5 h du matin. Elle sait quelles ampoules sont mortes, et quelles valises bougent.
+
+## Les absents
+
+Certaines parties prenantes ne seront jamais dans la salle. Les voyageurs, par exemple. Quelqu’un doit parler **pour eux**. Constance désigne une chaise vide à chaque réunion importante. Sur la chaise, une étiquette : « voyageur ». Au début, on sourit. À la troisième réunion, Alphonse demande lui-même : « Et la chaise, qu’est-ce qu’elle en pense ? »
+
+? Lambert n’a aucun titre, mais tout le monde l’écoute. Que fait-on ?
++ On l’associe tôt, et on lui demande son avis
+~ On l’ignore, il n’a pas de pouvoir
+~ On l’exclut des réunions
+~ On attend qu’il change d’avis tout seul
+> Son influence est réelle, même si elle n’est écrite nulle part.
+
+?! Une école veut installer un outil qui aide à corriger les rédactions. Citez cinq parties prenantes et, pour deux d’entre elles, ce qu’elles peuvent perdre.
+> Enseignants, élèves, parents, direction, service informatique, inspection. Les enseignants peuvent perdre du temps au début, et une part de leur jugement. Les élèves peuvent perdre un commentaire humain, et leurs textes peuvent partir chez un fournisseur. On notera que l’élève est rarement dans la salle : c’est la chaise vide.
+
+!scene En sortant du guichet, Constance croise Lambert. « Vous avez parlé à tout le monde sauf à moi », dit-il. Elle regarde sa liste. Il a raison. Elle barre « grande réunion » et écrit « Lambert, d’abord ».
+
+!retenir Pour chaque personne, écrivez ce qu’elle gagne **et** ce qu’elle peut perdre. Voyez-la avant la réunion. Et gardez une chaise pour les absents.
+
+= Partie prenante : Personne ou groupe qui peut aider le projet, le bloquer, ou en subir les effets.
+= Influence : Pouvoir de faire changer d’avis les autres, avec ou sans titre.
+
+# Un but et un garde-fou | 1
+
+Hermine écrit l’objectif au tableau : « Rendre les valises plus vite. » Constance pose le feutre dessous et ne dit rien. Hermine ajoute : « Beaucoup plus vite. » Constance attend toujours. Le cactus aussi.
+
+## Un but que l’on peut rater
+
+Un but utile est un but que l’on peut **rater**. « Plus vite » ne se rate jamais : une minute suffit. Pour écrire un vrai but, il faut quatre morceaux.
+
+| Morceau | Exemple |
+| Ce que l’on mesure | Les minutes de recherche par valise muette |
+| Le départ | 42 minutes, en moyenne, l’an dernier |
+| L’arrivée | 27 minutes |
+| La date | Trois mois après l’ouverture à toute l’équipe |
+
+En une phrase : « **Passer de 42 à 27 minutes de recherche par valise, trois mois après l’ouverture.** » Dans trois ans, un inconnu pourra dire si c’est fait. C’est le test.
+
+On résume parfois ces règles par le mot **SMART** : spécifique, mesurable, atteignable, relié à un vrai besoin, limité dans le temps. Le mot est anglais, vieux de plus de quarante ans, et il fonctionne toujours.
+
+## Le garde-fou
+
+Hermine fixe ce but et ne dit rien d’autre. Que va-t-il se passer ? L’équipe peut l’atteindre en une journée : il suffit d’**arrêter de chercher** au bout de 27 minutes. Le but est atteint. Les valises restent.
+
+À chaque but, on ajoute donc un **garde-fou** : un second nombre qui ne doit pas se dégrader.
+
+| But | Tricherie possible | Garde-fou |
+| Moins de minutes par valise | Abandonner plus tôt | La part de valises rendues ne baisse pas |
+| Plus de valises rendues | Les donner au premier qui la réclame | Moins de 2 erreurs de propriétaire pour mille |
+| Plus de propositions suivies | Forcer l’équipe à cliquer | La part de propositions jugées fausses est notée |
+
+Personne n’est malhonnête. Les gens font ce que l’on mesure. C’est tout le problème.
+
+!retenir Un but sans garde-fou est une invitation à tricher poliment.
+
+## Du grand but au petit travail
+
+Certaines équipes utilisent les **OKR**, de l’anglais “objectives and key results”. L’idée : un objectif que l’on comprend avec le cœur, et trois résultats clés que l’on vérifie avec une calculatrice.
+
+\`\`\`texte
+titre L'objectif du semestre
+Objectif : le voyageur revoit sa valise avant d'avoir racheté des chemises.
+
+Résultat 1 : 27 minutes de recherche par valise, au lieu de 42.
+Résultat 2 : 80 % des valises rendues, au lieu de 71 %.
+Résultat 3 : moins de 2 erreurs de propriétaire pour 1 000 valises.
+\`\`\`
+
+La première phrase donne envie. Les trois suivantes permettent de vérifier. Le troisième résultat est le garde-fou des deux autres.
+
+## Le résultat n’est pas la livraison
+
+Un piège courant : écrire comme but « livrer Médor en août ». C’est une **livraison**. On peut livrer à l’heure un outil dont personne ne se sert. Le vrai but est le **résultat** : ce qui change dans la vie des gens une fois l’outil livré.
+
+| Livraison | Résultat |
+| L’écran est en ligne | L’équipe l’ouvre pour huit valises sur dix |
+| 64 personnes sont formées | Elles repèrent une mauvaise proposition |
+| Le modèle a une note de 83 % | La recherche dure 27 minutes |
+
+On a besoin des deux. La livraison dit si l’on travaille. Le résultat dit si cela sert.
+
+? Quel but est bien écrit ?
++ « Passer de 71 à 80 % de valises rendues avant le 30 novembre »
+~ « Devenir la référence de la valise intelligente »
+~ « Installer Médor »
+~ « Rendre les voyageurs heureux »
+> Un départ, une arrivée, une date. Les autres sont une ambition, une livraison et une belle intention.
+
+?! Un centre d’appels fixe ce but : « durée moyenne d’un appel, de 6 à 4 minutes avant juin ». Quelle tricherie prévoyez-vous ? Proposez un garde-fou.
+> On peut raccrocher plus vite, ou transférer l’appel à quelqu’un d’autre. Garde-fou : la part des clients qui **rappellent pour le même problème** dans les sept jours ne doit pas augmenter. Si l’appel est plus court mais qu’il en faut deux, on a perdu deux minutes et un client.
+
+!scene Hermine efface « beaucoup plus vite ». À la place, elle écrit quatre nombres. Elle recule d’un pas. « C’est moins beau », dit-elle. « C’est vérifiable », répond Alphonse. Pour lui, c’est la même chose.
+
+!retenir Un but dit d’où l’on part, où l’on va et quand. Un garde-fou protège ce que l’on pourrait abîmer en chemin.
+
+= Garde-fou : Indicateur qui ne doit pas se dégrader pendant que l’on cherche à améliorer le but.
+= Résultat : Changement obtenu dans le travail ou chez le client, par opposition à la simple livraison d’un outil.
+= OKR : Méthode qui associe un objectif parlant à quelques résultats clés mesurables.
+
+# La liste des « pas maintenant » | 1
+
+La nouvelle s’est répandue. En une semaine, Constance reçoit quatorze demandes. Pourrait-on ajouter les poussettes ? Les skis ? La langue japonaise ? Une version pour les chiens perdus, puisque le projet s’appelle Médor ? Chacune est raisonnable. Ensemble, elles pèsent trois ans.
+
+## Le périmètre
+
+Le **périmètre** est la clôture du projet. À l’intérieur, on fait. À l’extérieur, on ne fait pas, ou pas maintenant. Une clôture n’est pas un mur : on peut la déplacer. Mais il faut décider de le faire, le jour, devant tout le monde. Si elle bouge toute seule, la nuit, on parle de **dérive du périmètre**.
+
+| Dans Médor | Pas dans Médor, cette fois |
+| Valises, sacs et bagages de cabine | Poussettes, skis, instruments de musique |
+| Cinq propositions, avec les photos | Une décision automatique |
+| Déclarations en quatre langues | Les autres langues, traduites à part |
+| L’équipe de recherche et le guichet | Une application pour les voyageurs |
+| Les valises muettes | Les chiens, même muets |
+
+La colonne de droite est **aussi importante** que celle de gauche. Elle évite dix discussions par semaine.
+
+## Une demande en plus, c’est combien ?
+
+« C’est juste un bouton. » Cette phrase a coulé plus de projets que les tempêtes n’ont coulé de navires. Un bouton, c’est un dessin, un programme, un essai, une page de formation, une question de plus au support, et une chose à entretenir pendant cinq ans.
+
+\`\`\`feuille
+titre Le prix d'un « juste un bouton »
+| Travail | Jours |
+| En discuter | 0,5 |
+| Le dessiner et le programmer | 1,5 |
+| L'essayer | 1 |
+| L'expliquer à l'équipe | 0,5 |
+| L'entretenir pendant trois ans | 3 |
+| Total | =SOMME(B2:B6) |
+| Prix, à 500 € la journée | =B7*500 {€} |
+\`\`\`
+
+Plus de 3 000 € pour un bouton. Il devra être très beau.
+
+## Trois réponses qui marchent
+
+**« Oui, à la place de quoi ? »** On garde la même taille. Si les skis entrent, une autre chose sort. Celui qui demande choisit.
+
+**« Oui, dans la version suivante. »** On l’écrit sur la liste, devant la personne, avec la date de relecture. Une idée écrite cesse de crier.
+
+**« Non, et voici pourquoi. »** Rare, mais honnête. Les chiens ont un propriétaire, un collier et leur propre avis.
+
+!attention La demande la plus dangereuse vient du sponsor, dans le couloir, un vendredi : « Au fait, tant que vous y êtes… » Répondez avec le sourire : « Avec plaisir. Je vous montre lundi ce que cela déplace. » Le lundi, la moitié des envies ont disparu.
+
+## Le plus petit Médor utile
+
+Constance pose une dernière question à l’équipe : quel est le **plus petit** Médor qui aiderait déjà quelqu’un ? Pas le plus beau. Le plus petit.
+
+\`\`\`dialogue
+titre Couper encore
+- Constance : De quoi avez-vous besoin, au minimum ?
++ Lambert : De cinq photos et de cinq noms.
+- Constance : Pas de carte du monde, pas de statistiques ?
++ Lambert : Cinq photos. Cinq noms. Et le numéro de téléphone.
+- Edmond : J'avais prévu une animation avec un petit chien qui court.
++ Lambert : Cinq photos.
+\`\`\`
+
+Beaucoup d’équipes appellent cela un **MVP**, “minimum viable product” : le plus petit produit qui marche vraiment. Le mot important n’est pas « petit ». C’est « marche ». Une voiture sans roues n’est pas une petite voiture.
+
+? Une demande raisonnable arrive au milieu du projet. Quelle est la meilleure première réponse ?
++ « Oui, à la place de quoi ? »
+~ « Oui, bien sûr »
+~ « Non, jamais »
+~ « Demandez à l’informatique »
+> Elle respecte la demande et protège la taille du projet. C’est à celui qui demande de choisir.
+
+?! Un projet a 60 jours de travail. En trois mois, on accepte huit petites demandes de 2 jours et une moyenne de 8 jours. De combien le projet a-t-il grossi, en pourcentage ? Qui l’a décidé ?
+> 8 × 2 + 8 = 24 jours, soit 24 ÷ 60 = **40 %** de plus. Personne ne l’a décidé, et c’est bien le problème. Chaque demande était petite. Une liste, avec le total écrit en bas, aurait rendu l’addition visible.
+
+!scene Edmond supprime l’animation du petit chien. Il la garde dans un dossier secret, nommé « version 2 ». Constance fait semblant de n’avoir rien vu.
+
+!retenir Écrivez ce que vous ne faites pas. Un projet ne coule pas d’un coup : il se remplit, une demande raisonnable après l’autre.
+
+= Dérive du périmètre : Grossissement d’un projet par petites demandes ajoutées sans décision claire.
+= MVP : Plus petite version d’un produit qui rend déjà un vrai service à quelqu’un.
+
+# La charte de Médor | 1
+
+Tout est prêt : le problème, les nombres, le but, la clôture. Constance rassemble le tout sur **une** page. Edmond propose un document de trente pages avec un sommaire. Alphonse demande qui lira la page 23. Personne ne répond, même pas Edmond.
+
+## Une page, et une seule
+
+La **charte de projet** est le contrat moral entre celle qui paie et celle qui dirige. On doit pouvoir la lire debout.
+
+| Rubrique | Médor |
+| Problème | 4 988 valises muettes par an, 42 minutes chacune, trois sur dix jamais rendues : 256 000 € par an |
+| But | 27 minutes et 80 % de valises rendues, trois mois après l’ouverture |
+| Garde-fou | Moins de 2 erreurs de propriétaire pour 1 000 valises |
+| On fait | Cinq propositions avec photos, pour la recherche et le guichet |
+| On ne fait pas | Skis, application, décision automatique |
+| Règle de sécurité | Médor propose, un humain appelle |
+| Sponsor | Hermine |
+| Cheffe de projet | Constance, trois jours par semaine |
+| Budget et durée | 180 000 €, environ 30 semaines |
+| Première porte | Après l’essai sur 400 valises |
+
+Deux lignes méritent un arrêt.
+
+**« Trois jours par semaine. »** Beaucoup de chefs de projet reçoivent un projet **en plus** de leur travail. Le projet se fait alors le soir, donc il ne se fait pas. On écrit le temps, et l’on retire autre chose. Les parapluies sont confiés à Boniface.
+
+**« Médor propose, un humain appelle. »** Une règle de sécurité trouvée au chapitre 10 est maintenant signée. Le jour où quelqu’un voudra aller plus vite en supprimant l’appel, il devra rouvrir la charte. C’est voulu.
+
+## Ce qu’Hermine s’engage à faire
+
+Une charte n’engage pas seulement la cheffe de projet. Constance a ajouté un petit encadré, et Hermine a levé un sourcil.
+
+| Le sponsor s’engage à… | Pourquoi |
+| Donner une réponse en trois jours | Une décision qui attend coûte plus qu’une décision imparfaite |
+| Libérer Lambert et Wivine deux demi-journées par semaine | Sans le métier, on construit à côté |
+| Venir à la démonstration, tous les quinze jours | Ce que la directrice regarde avance |
+| Dire non aux demandes hors charte | C’est plus facile pour elle que pour Constance |
+
+## Signer, pour de vrai
+
+La signature n’est pas un papier de plus. C’est un moment. On réunit les gens autour d’une table, on lit la page à voix haute, et l’on demande : « **Qu’est-ce qui vous gêne ?** » Pas « êtes-vous d’accord ? ». À cette question-là, tout le monde dit oui, puis en reparle dans l’escalier.
+
+Alphonse est gêné par « environ 30 semaines ». Mme Bintz est gênée par l’absence de la délégation dans la page. On ajoute une ligne : « Délégation du personnel : consultée avant la décision, puis chaque mois. » Voilà pourquoi l’on demande ce qui gêne.
+
+!retenir La charte n’est pas gravée dans la pierre. On peut la changer. Mais on la change **ensemble, par écrit, avec une date**. Un but qui bouge en secret n’est plus un but.
+
+## Le jour où l’on s’en sert
+
+On ouvre la charte à quatre moments : quand une nouvelle demande arrive, quand quelqu’un rejoint l’équipe, à chaque porte, et quand deux personnes sont en désaccord. Si elle reste dans un tiroir, c’est qu’elle a été écrite pour faire plaisir au tiroir.
+
+? Quelle question fait vraiment parler avant une signature ?
++ « Qu’est-ce qui vous gêne ? »
+~ « Tout le monde est d’accord ? »
+~ « Des questions ? Non ? Parfait. »
+~ « Avez-vous un stylo ? »
+> Les deux suivantes appellent un silence poli. La première autorise à dire ce qui ne va pas.
+
+?! Écrivez la charte, en six lignes, d’un petit projet : traduire les déclarations avec un service en ligne.
+> **Problème** : quand la déclaration est dans une langue peu lue par l’équipe, on ne rend que 59 % des valises. **But** : 70 % en trois mois. **Garde-fou** : aucun numéro de passeport envoyé au service. **On ne fait pas** : la voix, ni les réponses automatiques. **Qui** : Wivine répond du résultat, Edmond du branchement, Hermine paie. **Moyens et date** : 150 € par mois, prêt en une semaine, bilan dans trois mois.
+
+!scene Hermine signe. Elle rend le stylo, puis se ravise et signe aussi l’encadré qui l’engage. « Comme cela, dit-elle, vous pourrez me le rappeler. » Constance le punaise à côté du cactus.
+
+!retenir Une page : le problème, le but, la clôture, les gens, l’argent, la première porte. Et ce que le sponsor promet, lui aussi.
+
+= Contrat moral : Accord clair entre des personnes, sur ce que chacune apporte et peut attendre de l’autre.
+
+# Faire le point : dix questions avant de dire oui | 1
+
+Avant de tourner la page, Constance relit ses notes. Elle en tire dix questions. Elles servent pour Médor, et pour tout projet futur. Elle les fait plastifier. Alphonse demande combien coûte la plastification.
+
+## Les dix questions
+
+1. Quel est le problème, sans le mot « IA » ?
+2. Qui en souffre, et est-il d’accord avec cette phrase ?
+3. Combien coûte le problème, aujourd’hui, par an ?
+4. A-t-on mesuré le départ, avec une règle écrite ?
+5. Peut-on agir à la source, ou avec une solution plus simple ?
+6. Si l’outil était parfait, qu’est-ce qui changerait vraiment ?
+7. Que fera-t-on du temps gagné, et qui l’a signé ?
+8. Quels sont les trois scénarios, et quelle hypothèse pèse le plus ?
+9. Qui peut y perdre quelque chose, et l’a-t-on rencontré ?
+10. Qu’est-ce que l’on ne fera **pas** ?
+
+Si vous répondez aux dix, vous en savez plus que la plupart des équipes au moment où elles signent un contrat.
+
+## Comment lire les réponses
+
+| Réponses claires | Ce que l’on fait |
+| 9 ou 10 | On prépare l’essai |
+| 6 à 8 | On comble les trous, une semaine, pas plus |
+| 3 à 5 | On retourne sur le quai, avec de bonnes chaussures |
+| 0 à 2 | C’est une envie. On l’encadre et l’on passe à autre chose |
+
+## Médor passe l’examen
+
+| Question | Réponse courte |
+| 1 et 2 | Trois valises sur dix ne repartent pas ; Mme Bintz confirme |
+| 3 et 4 | 256 000 € par an, mesurés sur 4 988 valises |
+| 5 | Carte dans la valise, rangement et traduction : lancés |
+| 6 et 7 | La recherche fond ; trois usages du temps, signés |
+| 8 | De 12 000 à 108 000 € par an ; tout tient aux valises rendues |
+| 9 | Lambert, le guichet, les voyageurs ; deux vus, une chaise vide |
+| 10 | Skis, application, décision automatique |
+
+Neuf réponses claires, et une demie. La demie, c’est la neuvième : personne n’a encore interrogé un seul voyageur. Constance en appelle six le lendemain. Quatre disent la même chose : « Le pire, ce n’est pas d’attendre. C’est de ne rien savoir. » On ajoute aussitôt un message automatique toutes les quarante-huit heures. Une règle simple, prête en deux jours.
+
+!exemple Ce petit message, qui n’a rien d’intelligent, fera baisser les plaintes d’un tiers avant même que Médor existe. Gardez cette histoire pour le jour où quelqu’un vous dira que l’IA est la réponse à tout.
+
+## Les mots du module
+
+| Mot | En une phrase |
+| Problème | Ce qui fait mal, à qui, et combien |
+| Racine | La cause que l’on peut changer |
+| Scénario | Une version possible de l’avenir |
+| Garde-fou | Ce qu’il ne faut pas abîmer en cherchant à gagner |
+| Périmètre | Ce que l’on fait, et surtout ce que l’on ne fait pas |
+| Charte | Tout cela, sur une page, signé |
+
+? Un projet a de bonnes réponses partout, sauf « que fera-t-on du temps gagné ? ». Peut-on commencer ?
++ Oui pour l’essai, mais la réponse doit être signée avant de construire
+~ Non, il faut tout arrêter
+~ Oui, cette question n’a pas d’importance
+~ Oui, on inventera à la fin
+> L’essai coûte peu et n’a pas besoin de cette réponse. La construction, si.
+
+?! Prenez un projet que vous connaissez, terminé ou non. Répondez aux dix questions en une ligne chacune. Combien de réponses claires obtenez-vous ?
+> Il n’y a pas de corrigé unique. Le plus souvent, les questions 3, 7 et 9 restent vides : le coût du problème, l’usage du temps gagné et les personnes qui y perdent. Si c’est aussi votre cas, vous savez où regarder dans votre prochain projet.
+
+!scene Vendredi soir. La charte est au mur, la liste est plastifiée, le cactus a été arrosé. Constance éteint la lumière. Dans l’entrepôt, une valise sonne : quelqu’un, quelque part, essaie d’appeler son téléphone perdu.
+
+!retenir Un bon « oui » s’appuie sur dix réponses. Un bon « non » n’en demande souvent que deux. Maintenant, il faut prouver.
+
+= Question d’arrêt : Question dont une mauvaise réponse suffit à arrêter ou à revoir un projet.
+
+# Possible, utilisable, utile | 2
+
+Lundi, première réunion de l’équipe. Edmond veut commander un serveur. Isaure veut deux semaines et un tournevis. Constance veut savoir ce que l’on essaie de prouver. C’est la moins chère des trois demandes.
+
+## Trois questions, trois essais
+
+On dit « on fait un essai » comme on dit « on fait un tour ». Un tour où ? Un essai répond toujours à **une** question. Il y en a trois, et il ne faut pas les mélanger.
+
+| Essai | Question | Ce que l’on construit | Durée |
+| Preuve de concept | Est-ce possible ? | Un programme laid, de vraies données | 2 à 4 semaines |
+| Prototype | Est-ce utilisable ? | Un écran, même en carton | Quelques jours |
+| Pilote | Est-ce utile, en vrai ? | Un outil simple, dans le vrai travail | 6 à 10 semaines |
+
+On peut réussir le premier et rater le troisième. C’est même très courant. La machine reconnaît la valise, l’écran est clair, et personne ne l’ouvre, car il faut marcher quarante mètres pour l’atteindre.
+
+%flux Du doute à la confiance : Est-ce possible ? > Est-ce utilisable ? > Est-ce utile ? > On ouvre à tous
+
+## La preuve de concept a le droit d’être moche
+
+On l’appelle souvent **POC**, de l’anglais “proof of concept”. Son seul travail est de lever un doute. Elle n’a pas de bouton, pas de logo, pas de mot de passe. Isaure la fait tourner sur son ordinateur, à côté d’un bol de céréales.
+
+Edmond trouve cela gênant. « Et si la directrice la voit ? » Justement : si elle est **trop belle**, la directrice croira que c’est fini. Une preuve de concept laide protège contre la question : « On ouvre lundi ? »
+
+!attention Une preuve de concept se jette. On garde ce qu’elle a **appris**, pas son code. L’équipe qui met en service son essai du mois de mars passe l’année à réparer le mois de mars.
+
+## Ce qu’elle n’est pas
+
+| Ce n’est pas… | Parce que… |
+| Une démonstration | Une démonstration ne peut pas échouer |
+| Une première version | Personne ne s’en servira pour travailler |
+| Un projet de recherche | Elle a une date de fin |
+| Une preuve que l’on aura un gain | Elle ne parle que de possibilité |
+
+La dernière ligne coûte cher à oublier. « Le POC est un succès » veut dire « c’est possible ». Pas « c’est rentable », pas « les gens aimeront ». Il reste deux questions, et ce sont les plus humaines.
+
+## La fiche de l’essai
+
+Avant de commencer, l’équipe remplit une petite fiche. Six lignes.
+
+| Ligne | Pour Médor |
+| Question | Le bon propriétaire est-il dans les cinq propositions ? |
+| Données | 400 valises de l’an dernier, dont on connaît la réponse |
+| Durée | Trois semaines, fin le 24 janvier |
+| Note minimale | Fixée au chapitre 27, avant d’ouvrir les données |
+| Qui décide | Hermine, avec Mme Bintz |
+| Et ensuite | Oui : on construit. Non : on arrête et l’on écrit pourquoi |
+
+La sixième ligne est la plus honnête. Si la réponse est la même quel que soit le résultat, l’essai ne sert à rien. On peut économiser les céréales.
+
+? Un essai montre que la machine reconnaît 83 valises sur 100. Qu’a-t-on prouvé ?
++ Que c’est possible, dans ces conditions
+~ Que l’équipe s’en servira
+~ Que le projet sera rentable
+~ Que l’on peut ouvrir lundi
+> L’usage et le gain demandent deux autres essais : le prototype et le pilote.
+
+?! Une mairie veut un assistant qui répond aux questions sur les déchets. Proposez une preuve de concept, un prototype et un pilote, en une ligne chacun.
+> **Preuve de concept** : poser cent vraies questions d’habitants et compter les réponses justes. **Prototype** : une page dessinée, essayée par cinq habitants, pour voir s’ils trouvent où écrire. **Pilote** : ouvrir l’assistant dans un seul quartier, huit semaines, et regarder si les appels au standard baissent.
+
+!scene Edmond annule la commande du serveur. Il a tout de même acheté le tournevis, « au cas où ».
+
+!retenir Possible, utilisable, utile : trois questions, trois essais, dans cet ordre. Le premier essai est laid, court, et il a le droit de dire non.
+
+= Preuve de concept : Essai court, sur de vraies données, qui répond à une seule question : est-ce possible ? On dit aussi POC.
+= Prototype : Version légère de l’outil, parfois en papier, pour voir si les gens savent s’en servir.
+= Pilote : Essai dans le vrai travail, avec peu de personnes et une date de fin, pour savoir si l’outil est utile.
+
+# Le plus risqué d’abord | 2
+
+Edmond a une liste de vingt tâches. Il propose de commencer par les faciles, « pour prendre de l’élan ». C’est agréable. On coche, on coche, on coche. Et l’on découvre en mai que la dix-neuvième est impossible.
+
+## La carte des doutes
+
+On écrit tout ce qui **doit être vrai** pour que le projet réussisse. Puis on pose deux questions à chaque ligne. En est-on sûr ? Et si c’est faux, est-ce grave ?
+
+| Ce qui doit être vrai | Sûr ? | Grave si c’est faux ? |
+| On retrouve une valise noire parmi des centaines | Non | Oui, le projet s’arrête |
+| Les photos de l’an dernier sont utilisables | Non | Oui |
+| Le vieux logiciel accepte d’être relié | Plutôt non | Assez |
+| L’équipe veut bien regarder cinq photos | Plutôt oui | Oui |
+| On sait dessiner un écran | Oui | Non |
+
+On commence par **le coin le plus inconfortable** : pas sûr, et grave. Ici, les deux premières lignes. L’écran, tout le monde sait le faire. Il attendra. Il a l’habitude.
+
+%matrice Par quoi commence-t-on ? : Grave et incertain = Tout de suite, c’est l’objet de l’essai > Grave et sûr = On vérifie une fois, vite > Pas grave et incertain = Plus tard, en avançant > Pas grave et sûr = On n’en parle plus
+
+## Le plus petit essai qui répond
+
+Pour chaque doute, on cherche l’essai **le moins cher** capable de le lever. Souvent, il ne demande aucune machine.
+
+| Doute | Essai cher | Essai malin |
+| La machine distingue-t-elle les noires ? | Construire l’outil complet | 400 photos et un modèle déjà existant |
+| L’équipe regardera-t-elle cinq photos ? | Attendre le pilote | Wivine glisse cinq photos imprimées dans chaque dossier, pendant une journée |
+| Le logiciel accepte-t-il un lien ? | Écrire tout le branchement | Edmond envoie **une** valise d’un système à l’autre |
+
+L’essai de Wivine coûte une matinée et un paquet de papier. Résultat : Lambert regarde les cinq photos en vingt secondes, puis demande pourquoi il n’y en a pas une sixième. L’une des grandes peurs du projet vient de disparaître.
+
+!retenir Demandez toujours : « Quel est le moyen le plus bête d’apprendre cela cette semaine ? » Le papier, le téléphone et la patience résolvent beaucoup de doutes techniques.
+
+## Échouer tôt, échouer petit
+
+Un projet qui doit échouer échouera. La seule question est **quand**. Plus tard, cela coûte plus cher : on a construit, promis, embauché, imprimé des tasses.
+
+\`\`\`graphe
+titre Le prix d'un non, selon le moment où on l'entend
+consigne Rendez ce graphique lisible
+message Un non entendu après l'ouverture coûte quarante fois plus cher
+unité milliers d'euros déjà dépensés
+types barres colonnes secteurs
+accent Après l'ouverture
+départ type=secteurs couleurs=toutes tri=non
+but type=barres tri=oui couleurs=accent,une titre=message
+bravo Le même non, au même projet. Seule la date change.
+| Moment | Milliers d'euros |
+| Après l'essai | 4,5 |
+| Après les travaux | 95 |
+| Après le pilote | 140 |
+| Après l'ouverture | 180 |
+\`\`\`
+
+Cherchez donc activement la mauvaise nouvelle. L’équipe qui la trouve la troisième semaine mérite un gâteau. Celle qui la trouve la trentième mérite aussi un gâteau, mais pour d’autres raisons.
+
+## Quand tout est risqué
+
+Parfois, cinq lignes sont graves et incertaines. C’est le signe que le projet est trop grand. On le coupe. Un premier morceau avec **un** grand doute, puis un second. Un pari à la fois, cela s’appelle de la méthode. Cinq à la fois, cela s’appelle un casino.
+
+? Par quoi commence-t-on un essai ?
++ Par ce qui est à la fois incertain et grave
+~ Par ce qui est facile et rapide
+~ Par ce qui plaît au sponsor
+~ Par ce que l’on sait déjà faire
+> Si cette partie est impossible, tout le reste est inutile. Autant le savoir vite.
+
+?! Vous voulez une application qui conseille des vins à partir d’une photo du plat. Écrivez trois choses qui doivent être vraies, et l’essai le moins cher pour la plus risquée.
+> 1. On reconnaît le plat sur une photo prise au restaurant. 2. Le conseil plaît aux gens. 3. Ils pensent à sortir leur téléphone avant de manger. La plus risquée est peut-être la troisième. Essai malin : un samedi soir, un ami répond à la main, par message, à vingt clients d’un restaurant. Si personne n’envoie de photo, le meilleur modèle du monde ne changera rien.
+
+!scene Wivine range son paquet de photos. Boniface lui demande si elle a installé l’IA. « Oui, dit-elle. Elle est en papier. Elle ne tombe jamais en panne. »
+
+!retenir On cherche ce qui pourrait tout arrêter, et l’on invente l’essai le plus petit pour le savoir. Les choses faciles attendront.
+
+= Hypothèse critique : Chose qui doit être vraie pour que le projet réussisse, et dont on n’est pas sûr.
+
+# L’inventaire des données | 2
+
+« Les photos ? Bien sûr que nous les avons », dit Edmond. Il ouvre un dossier. Puis un autre. Puis un troisième, nommé « nouveau dossier (2) ». Isaure sort un cahier. Elle sait que cette phrase est le vrai début du projet.
+
+## Une ligne par source
+
+On fait la liste de tout ce que l’on croit posséder, puis l’on va voir. Pas demander : **voir**.
+
+| Source | On croyait | On trouve |
+| Photos des valises | 4 988, une par valise | 3 912, dont 600 floues |
+| Déclarations des voyageurs | Un texte par valise | Un texte, une photo de texte, ou un message vocal |
+| Résultat de la recherche | Rendue ou non | Rendue, non, « voir Lambert » |
+| Contenu de la valise | Une liste | Une liste, souvent très courte : « habits » |
+| Carnet de Lambert | N’existe pas officiellement | 19 ans de détails précieux |
+
+Entre « on croyait » et « on trouve », il y a en général deux mois de travail. Ils n’étaient dans aucun planning.
+
+## Six qualités à vérifier
+
+| Qualité | La question | Chez Boomerang |
+| Complète | Combien de cases vides ? | Une valise sur cinq n’a pas de photo |
+| Juste | Est-ce vrai ? | « Noire » pour une valise bleu nuit |
+| Cohérente | Écrit-on toujours pareil ? | « GRANDE », « Gd », « XL », « énorme » |
+| Fraîche | De quand date-t-elle ? | L’appareil photo a changé en juin |
+| Ressemblante | Est-ce comme dans le vrai travail ? | Les plus belles photos sont celles de la fenêtre |
+| Permise | A-t-on le droit ? | Des noms se voient sur certaines photos |
+
+La cinquième est la plus sournoise. Des données propres, complètes et fraîches peuvent être **différentes** de ce que la machine verra. Si l’on n’essaie Médor que sur les belles photos, il aura une belle note. Puis viendra l’hiver, l’ampoule morte et la valise couchée.
+
+## Une donnée a une histoire
+
+Isaure demande toujours : « Qui a rempli cette case, quand, et **pourquoi** ? » Une case remplie pour faire plaisir à un chef ne dit pas la vérité. Une case obligatoire, mais incompréhensible, contient des points et des « x ».
+
+\`\`\`dialogue
+titre La case « valeur estimée »
+- Isaure : Pourquoi presque toutes les valises valent-elles 100 € ?
++ Wivine : Parce que la case est obligatoire. Et que 100, c'est rapide à taper.
+- Isaure : Même celle avec les neuf réveils ?
++ Wivine : Surtout celle-là. On voulait finir.
+\`\`\`
+
+La colonne est propre. Elle est complète. Elle est cohérente. Et elle ne veut **rien dire**. Aucun programme ne l’aurait deviné : il aurait trouvé une très belle régularité.
+
+!attention Une colonne trop régulière est aussi suspecte qu’une colonne pleine de trous.
+
+## La décision
+
+L’inventaire se termine par une page. Pour chaque source : utilisable tout de suite, utilisable après un travail (combien de jours ?), inutilisable.
+
+| Source | Verdict | Travail |
+| Photos | Après un travail | 6 semaines pour photographier de nouveau 1 700 valises en stock |
+| Déclarations | Après un travail | 4 semaines pour mettre les textes au même format |
+| Résultats | Tout de suite | Une journée pour les « voir Lambert » |
+| Valeur estimée | Inutilisable | Aucun, on l’oublie |
+
+Voilà deux lignes de dix semaines à elles deux. Elles iront droit dans le planning, et l’une d’elles sera sur le chemin critique. Il fallait le savoir **avant** de promettre une date.
+
+? Quelle phrase doit vous inquiéter ?
++ « Les données ? Bien sûr que nous les avons »
+~ « Il manque une photo sur cinq »
+~ « Le format a changé en juin »
+~ « Cette case est remplie n’importe comment »
+> Les trois autres viennent de quelqu’un qui a regardé. La première vient de quelqu’un qui croit.
+
+?! Une école veut prévoir les absences. Citez trois sources de données et, pour chacune, une question à poser sur son histoire.
+> **Cahier d’appel** : qui le remplit quand le professeur est remplacé ? **Billets d’excuse** : écrit-on la vraie raison, ou « malade » pour aller vite ? **Transports** : garde-t-on la trace des trains en retard, et depuis quand ? La question commune : pourquoi cette case a-t-elle été remplie ainsi, ce jour-là ?
+
+!scene Isaure demande à Lambert si elle peut numériser son carnet. Il réfléchit deux jours. Il revient avec le carnet, un élastique et une condition : « Je veux voir ce que vous en faites. » C’est la première fois que Lambert entre dans l’équipe. Personne ne le fait remarquer.
+
+!retenir On ne demande pas si les données existent : on va les voir. On vérifie six qualités, on écoute leur histoire, et l’on écrit le nombre de jours de travail.
+
+= Inventaire des données : Liste des sources, avec ce qu’elles contiennent vraiment, leur qualité et le travail nécessaire.
+= Donnée ressemblante : Donnée prise dans les mêmes conditions que le vrai travail. On dit aussi représentative.
+
+# Cent valises à la main | 2
+
+Isaure pourrait lancer un modèle. Elle prend plutôt cent dossiers au hasard, un thermos et deux chaises. Lambert s’assoit sur l’une. Pendant trois heures, ils regardent. Une valise, une déclaration, une question : « Comment avez-vous su que c’était elle ? »
+
+## Regarder avant de calculer
+
+Cette matinée n’est pas un échauffement. C’est souvent là que se décide le projet. On y découvre **ce qui permet vraiment** de reconnaître une valise, et ce n’est presque jamais ce que l’on croyait.
+
+| Lambert dit | Isaure note |
+| « Personne ne met une roue de cette couleur » | Les roues doivent être sur la photo |
+| « Trois chemises, un livre de cuisine : regardez, il est là » | Le contenu compte plus que la couleur |
+| « Elle écrit « rouge », mais c’est du bordeaux » | Les couleurs des gens débordent |
+| « Le ruban, les gens l’oublient toujours dans la déclaration » | Il faut poser la question du ruban |
+
+%base
+# python
+%fichier taches.csv
+repere;tache;bien;probable;mal;apres
+A;Cadrer le projet;1;2;3;
+B;Photographier les valises;4;6;12;A
+C;Nettoyer les déclarations;2;4;9;A
+D;Dessiner l'écran;2;3;4;A
+E;Entraîner Médor;3;4;9;B C
+F;Relier au logiciel;3;5;12;D
+G;Essayer sur 400 valises;1;2;3;E
+H;Préparer le guichet pilote;2;2;4;D
+I;Mener le pilote;8;8;10;F G H
+J;Déployer en deux vagues;3;4;7;I
+%fichier suivi.csv
+semaine;prevu;fait;depense
+2;8000;8000;7500
+4;20000;17000;19000
+6;34000;27000;33500
+8;48000;38000;49000
+10;62000;50000;65500
+12;76000;62000;80600
+%fichier risques.csv
+risque;chance;mini;maxi
+Photos en retard;0.5;6000;24000
+Logiciel difficile à relier;0.4;8000;30000
+Spécialiste qui s'en va;0.15;10000;40000
+Déclarations à retraduire;0.3;3000;12000
+Panne pendant le pilote;0.25;2000;9000
+%prepare
+import csv, datetime as _d, random
+def _medor():
+    g = random.Random(2009); n = g.gauss
+    def E(nom, tete): f = open(nom, "w", encoding="utf-8", newline=""); w = csv.writer(f, delimiter=";", lineterminator="\\n"); w.writerow(tete); return f, w
+    C = {"noire": .41, "bleue": .19, "grise": .15, "rouge": .10, "à motifs": .08, "autre": .07}; T = {"grande": .46, "cabine": .27, "sac": .19, "objet": .08}; L = {"français": .36, "anglais": .31, "allemand": .16, "portugais": .10, "autre": .07}
+    R = {"noire": .62, "bleue": .74, "grise": .70, "rouge": .85, "à motifs": .93, "autre": .82}; M = {"noire": 54, "bleue": 38, "grise": 42, "rouge": 27, "à motifs": 17, "autre": 31}
+    ch = lambda d: g.choices(list(d), list(d.values()))[0]
+    f, w = E("valises.csv", ["numero", "arrivee", "couleur", "type", "langue", "minutes", "rendue", "jours", "cause"]); j = _d.date(2024, 1, 2); i = 0
+    while j <= _d.date(2024, 12, 30):
+        for _ in range(max(3, round((14.6 if j.weekday() < 5 else 11) * (1.45 if j.month in (7, 8) else 1.2 if j.month == 12 else .9) + n(0, 2.5)))):
+            i += 1; c, t, l = ch(C), ch(T), ch(L); m = max(3, g.lognormvariate(0, .55) * M[c] * .86 * (1.35 if l == "autre" else 1.18 if l == "portugais" else 1) * (.45 if t == "objet" else 1)); r = g.random() < R[c] - (.14 if l == "autre" else .06 if l == "portugais" else 0) + (.05 if t == "objet" else 0)
+            w.writerow([i, j, c, t, l, round(m), int(r), max(1, round(g.lognormvariate(1.05, .7) * (1.3 if c == "noire" else 1))) if r else "", g.choices(["étiquette arrachée", "étiquette illisible", "jamais d'étiquette", "étiquette d'un ancien voyage", "colis ouvert"], [46, 27, 14, 9, 4])[0]])
+        j += _d.timedelta(1)
+    f.close(); f, w = E("essai.csv", ["valise", "couleur", "langue", "photo", "rang", "score", "couleur_seule"]); P = {"noire": .78, "bleue": .89, "grise": .87, "rouge": .95, "à motifs": .98, "autre": .92}
+    for k in range(1, 401):
+        c, l, ph = ch(C), ch(L), "bonne" if g.random() < .7 else "sombre"; p = P[c] + (.05 if ph == "bonne" else -.13) - (.16 if l == "autre" else .05 if l == "portugais" else 0); ok = g.random() < p
+        w.writerow([k, c, l, ph, (1 if g.random() < .66 else g.choice([2, 2, 3, 3, 4, 5])) if ok else 0, round(min(.99, max(.05, n(.78 if ok else .47, .13))), 2), int(g.random() < {"noire": .22, "bleue": .41, "grise": .44, "rouge": .62, "à motifs": .81, "autre": .66}[c])])
+    f.close(); f, w = E("pilote.csv", ["semaine", "guichet", "minutes", "rendue", "suivie", "juste"])
+    for s in range(-3, 9):
+        for q in ("Médor", "témoin"):
+            for _ in range(round(58 + n(0, 5))):
+                a = q == "Médor" and s >= 1; ete = .9 if s >= 1 else 1; m = g.lognormvariate(0, .5) * 37.4 * ete * ((1.16, 1.02, .88, .76, .68, .63, .61, .60)[s - 1] if a else 1) * (1.05 if q == "témoin" else 1); su = a and g.random() < (.29, .41, .55, .66, .71, .75, .77, .78)[s - 1]
+                w.writerow([s, q, round(max(2, m)), int(g.random() < (.72 + (.02 if s >= 1 else 0) + (.10 if a and s > 2 else 0))), int(su) if a else "", int(g.random() < .87) if a else ""])
+    f.close(); f, w = E("projets.csv", ["projet", "prevu", "reel"])
+    for k in range(1, 61):
+        p = round(g.choice([60, 80, 90, 120, 150, 180, 220, 300]) * (1 + n(0, .06))); w.writerow([k, p, round(p * (g.uniform(.94, 1.12) if g.random() < .46 else 1 + g.paretovariate(1.75) * .16))])
+    f.close(); f, w = E("derive.csv", ["mois", "essais", "justes", "nouveaux_modeles"]); q = .86
+    for k, (x, v) in enumerate([(.862, .04), (.858, .05), (.866, .05), (.851, .08), (.843, .11), (.829, .15), (.808, .19), (.781, .24), (.752, .28)]):
+        e = round(420 + n(0, 25)); w.writerow([f"2026-{k + 2:02d}", e, round(e * x), v])
+    f.close()
+_medor()
+%fin
+
+Voyez la dernière ligne. La machine ne pourra pas deviner un ruban que personne n’a déclaré. Mais on peut **ajouter une question au formulaire** : « Votre valise a-t-elle un signe particulier ? » Encore une amélioration sans IA, trouvée avec un thermos.
+
+## Classer les erreurs avant de les avoir
+
+Au passage, Isaure range les cas difficiles dans des familles. Elle leur donne des noms que tout le monde retient.
+
+| Famille | Exemple | Combien sur 100 |
+| Les jumelles | Deux valises identiques, du même magasin | 9 |
+| Les menteuses | La déclaration dit bleu, la valise est verte | 7 |
+| Les muettes totales | Vide, propre, noire, sans rien | 5 |
+| Les bavardes | Un carnet d’adresses est à l’intérieur | 12 |
+| Les étrangères | Déclaration dans une langue que l’on lit mal | 11 |
+
+Les « bavardes » n’ont pas besoin de Médor : il suffit d’ouvrir. Les « muettes totales » ne seront trouvées par personne, ni homme, ni chien. Sur cent valises, il reste donc une bonne moitié de cas ordinaires, et vingt-sept cas difficiles. **On connaît maintenant le terrain.**
+
+!retenir On ne peut pas dépasser le possible. Si cinq valises sur cent ne contiennent aucune information, aucun modèle n’atteindra cent. Le plafond se trouve à la main.
+
+## Mesurer l’humain, sans l’humilier
+
+Isaure demande à Lambert de jouer. On lui montre une valise et l’on chronomètre. Sur cent valises, il retrouve la bonne déclaration 71 fois, sans aide, en une quarantaine de minutes chacune. Wivine, arrivée au printemps, en trouve 58.
+
+\`\`\`dialogue
+titre Le score
+- Lambert : Soixante et onze. C'est tout ?
++ Isaure : C'est énorme. Il y en a cinq d'impossibles et neuf en double.
+- Lambert : Et votre machine ?
++ Isaure : On ne sait pas encore. Mais maintenant, on sait à quoi la comparer.
+- Lambert : Si elle fait mieux, je démissionne.
++ Isaure : Si elle fait mieux, vous aurez du temps pour les réveils.
+\`\`\`
+
+Ce nombre sert de **repère humain**. Sans lui, une note de 80 % ne veut rien dire. Avec lui, elle veut dire : « un peu mieux que le meilleur d’entre nous, en une seconde ».
+
+On ne l’affiche pas sur la porte. On ne compare pas Lambert et Wivine en réunion. Le but est de connaître la **difficulté de la tâche**, pas de noter les gens. Si l’on oublie cette règle, la prochaine matinée se fera sans thermos, et sans Lambert.
+
+## Le hasard, pas les favoris
+
+Les cent dossiers doivent être tirés **au hasard**. Si l’on demande « montrez-moi des exemples », chacun apporte ses préférés : la valise pleine de poupées, celle qui ronflait. Elles sont inoubliables. Elles ne sont pas ordinaires.
+
+\`\`\`python
+import pandas as pd
+
+v = pd.read_csv("valises.csv", sep=";")
+cent = v.sample(100, random_state=12)
+print("noires, dans l'année :", round((v["couleur"] == "noire").mean() * 100), "%")
+print("noires, parmi les cent :", round((cent["couleur"] == "noire").mean() * 100), "%")
+\`\`\`
+
+\`\`\`resultat
+noires, dans l'année : 41 %
+noires, parmi les cent : 37 %
+\`\`\`
+
+Le tirage au sort ressemble à l’année entière, à quelques points près. C’est tout ce qu’on lui demande.
+
+? Pourquoi regarder cent cas à la main avant de construire ?
++ Pour connaître les vrais indices, les pièges et le plafond
+~ Pour occuper Lambert
+~ Parce que l’ordinateur est lent
+~ Pour choisir les plus beaux exemples
+> Les plus beaux exemples, justement, il ne faut pas les choisir.
+
+?! Vous devez construire un outil qui classe des courriels en « urgent » et « pas urgent ». Vous en lisez cinquante. Que notez-vous ? Donnez quatre choses.
+> 1. Les mots qui montrent vraiment l’urgence (« demain », « bloqué ») et ceux qui font semblant (« URGENT » en majuscules, pour une facture de stylos). 2. Les cas où deux personnes ne seraient pas d’accord. 3. Ce qui manque dans le courriel et qu’il faudrait demander. 4. La part de cas impossibles à classer. On peut aussi noter le temps qu’une personne met pour lire et classer.
+
+!scene À midi, Lambert a parlé trois heures. Il est surpris lui-même. « Personne ne m’avait jamais demandé comment je faisais », dit-il. Isaure referme le thermos. Elle a rempli onze pages.
+
+!retenir Cent cas, tirés au hasard, regardés avec quelqu’un du métier. On y gagne les indices, les pièges, le plafond et parfois un allié.
+
+= Repère humain : Résultat qu’obtient une personne du métier sur la même tâche, pour savoir à quoi comparer la machine.
+= Plafond : Meilleur résultat possible, compte tenu des cas où l’information manque.
+
+# D’accord sur quoi ? | 2
+
+Pour apprendre, Médor a besoin d’exemples avec la bonne réponse. Quelqu’un doit donc écrire, pour chaque valise : la couleur, la taille, les signes. Lambert et Wivine se partagent le travail. Le soir, Isaure compare. Sur la même valise, Lambert a écrit « noire ». Wivine a écrit « bleue ». Ils se regardent avec une grande douceur, et chacun plaint les yeux de l’autre.
+
+## Étiqueter, c’est décider
+
+Mettre la bonne réponse sur un exemple s’appelle **étiqueter**, ou annoter. Cela paraît simple. Ce n’est jamais simple, car il faut décider où s’arrête le noir.
+
+Si deux personnes compétentes ne sont pas d’accord, la machine ne peut pas apprendre. Elle recevra une leçon le matin et la leçon contraire l’après-midi. Avant de l’accuser, on mesure donc **l’accord entre les humains**.
+
+## Compter l’accord
+
+Isaure donne les mêmes cent valises foncées aux deux. Elle range les réponses dans un petit tableau.
+
+| | Wivine : noire | Wivine : bleue | Total |
+| Lambert : noire | 52 | 14 | 66 |
+| Lambert : bleue | 6 | 28 | 34 |
+| Total | 58 | 42 | 100 |
+
+Ils sont d’accord sur 52 + 28 = **80 valises**. C’est bien ? Attention. Même en répondant au hasard, deux personnes tombent parfois d’accord. Il faut retirer cette chance.
+
+\`\`\`feuille
+titre L'accord, sans la chance
+| Calcul | Valeur |
+| Accord observé | =(52+28)/100 {%} |
+| Accord par hasard, pour « noire » | =66%*58% {%} |
+| Accord par hasard, pour « bleue » | =34%*42% {%} |
+| Accord par hasard, au total | =B3+B4 {%} |
+| Accord corrigé (kappa de Cohen) | =(B2-B5)/(1-B5) {n2} |
+\`\`\`
+
+Le résultat s’appelle le **kappa**. Il vaut 1 quand l’accord est parfait, et 0 quand il ne vaut pas mieux que le hasard. Ici, 0,58 : c’est moyen. Trop peu pour enseigner la couleur à une machine.
+
+| Kappa | Lecture habituelle |
+| Moins de 0,40 | Faible : la question est mal posée |
+| De 0,40 à 0,60 | Moyen : il faut clarifier |
+| De 0,60 à 0,80 | Bon : on peut travailler |
+| Plus de 0,80 | Très bon |
+
+## Écrire le guide
+
+On ne tranche pas entre Lambert et Wivine. On **change la question**. L’équipe écrit un guide d’une page, avec des photos.
+
+\`\`\`texte
+titre Guide des couleurs, version 2
+1. On regarde la valise sous la lampe blanche, jamais près de la fenêtre.
+2. « Foncée » : on ne voit pas la différence avec la carte noire, à un mètre.
+3. « Bleue » : on voit le bleu sans la carte.
+4. En cas de doute, on écrit « foncée ». Le doute est une réponse.
+5. On ajoute toujours : roues, poignée, signe particulier.
+\`\`\`
+
+La règle 4 change tout. Les gens ont maintenant le droit de **douter**. Une semaine après, ils recommencent avec cent autres valises, et l’accord dépasse 90 sur 100. Personne n’a de meilleurs yeux. Ils ont une meilleure question.
+
+!retenir Quand deux experts ne sont pas d’accord, ce n’est pas une dispute. C’est une découverte : la définition manquait.
+
+## Combien de temps cela prend-il ?
+
+Étiqueter une valise prend deux minutes. Pour 3 000 valises, cela fait cent heures. On les écrit dans le budget, avec un nom. On étiquette **à deux** une partie, environ une sur dix, pour surveiller l’accord. Et l’on fait des pauses : après une heure, toutes les valises se ressemblent. Après trois heures, tout le monde se ressemble.
+
+? Deux experts sont d’accord sur 80 cas sur 100. Pourquoi cela ne suffit-il pas pour conclure ?
++ Une partie de cet accord vient du hasard
+~ Il faut toujours cent sur cent
+~ Les experts se sont peut-être parlé
+~ Le tableau est trop petit
+> Si presque tout est noir, répondre toujours « noir » donne un accord élevé, sans rien voir.
+
+?! Deux personnes classent 100 courriels en « urgent » ou « normal ». Elles disent toutes deux « normal » 85 fois, toutes deux « urgent » 5 fois, et ne sont pas d’accord 10 fois (5 dans chaque sens). Calculez l’accord observé, l’accord par hasard et le kappa.
+> Accord observé : 85 + 5 = **90 %**. Chacune dit « normal » 90 fois et « urgent » 10 fois. Accord par hasard : 0,9 × 0,9 + 0,1 × 0,1 = **82 %**. Kappa : (0,90 − 0,82) ÷ (1 − 0,82) = **0,44**. Neuf fois sur dix d’accord, et pourtant l’accord corrigé est moyen : presque tout est « normal ».
+
+!scene Lambert relit la règle 4. « Le doute est une réponse. » Il demande s’il peut la recopier pour la mettre chez lui, au-dessus de la porte.
+
+!retenir Avant d’accuser la machine, vérifiez que les humains sont d’accord. S’ils ne le sont pas, on améliore la question, pas les gens.
+
+= Étiquetage : Travail qui consiste à écrire la bonne réponse sur chaque exemple. On dit aussi annotation.
+= Kappa de Cohen : Mesure de l’accord entre deux personnes, corrigée de la part due au hasard.
+= Guide d’annotation : Page de règles et d’exemples qui dit comment étiqueter les cas, surtout les douteux.
+
+# A-t-on le droit ? | 2
+
+Une valise ouverte raconte une vie. Des médicaments, des lettres, un test de grossesse, un doudou. Isaure referme la photo. « Avant de continuer, dit-elle, il faut que l’on sache ce que l’on a le droit de regarder. » Le conseiller juridique arrive avec un dossier et un parapluie, qu’il a failli perdre.
+
+## Des données sur des personnes
+
+Le **RGPD** protège les données personnelles, c’est-à-dire tout ce qui permet de reconnaître quelqu’un, directement ou non. Le nom, bien sûr. Mais aussi le téléphone, une ordonnance ou une photo de valise avec une étiquette.
+
+| Question du RGPD | Réponse pour Médor |
+| Pour quel but ? | Rendre sa valise à son propriétaire, et rien d’autre |
+| Avec quelle raison légale ? | Le service demandé par le voyageur ; à faire confirmer |
+| Le strict nécessaire ? | L’extérieur, et une liste d’objets ordinaires |
+| Combien de temps ? | Jusqu’à la restitution, puis effacement |
+| Qui y a accès ? | L’équipe de recherche, pas toute la maison |
+| La personne est-elle informée ? | Oui, sur le formulaire, en phrases courtes |
+
+La troisième ligne change le projet. On avait prévu de photographier tout le contenu. **On ne le fera pas.** On note trois objets ordinaires et visibles : chemises, livre de cuisine, chaussures de sport. Jamais les médicaments, jamais les lettres. La machine en saura moins. C’est le prix, et il est juste.
+
+!attention Certaines données sont encore mieux protégées : la santé, la religion, les opinions, l’origine. Une valise en contient souvent. La règle de Boomerang est donc simple : si l’on voit, on referme, et l’on n’écrit rien.
+
+## L’analyse d’impact
+
+Quand un traitement risque d’être lourd pour les personnes, il faut réaliser une **analyse d’impact** avant de commencer. On y décrit le traitement, les risques pour les gens et les protections. Photographier des affaires personnelles en grand nombre, avec un outil nouveau : le conseiller recommande de la faire, sans attendre que l’on se demande si elle est obligatoire.
+
+C’est un travail de quelques jours. Il a trouvé deux oublis : les photos partaient sur le téléphone personnel de Boniface, et personne n’effaçait les anciennes.
+
+## Où est Médor dans le règlement européen sur l’IA ?
+
+Le règlement classe les usages selon leur risque. On cherche la bonne case **au début du projet**, car certaines cases coûtent cher.
+
+%pyramide Les étages du règlement sur l’IA : Interdit (par exemple, noter les gens pour toute leur vie sociale) > Haut risque (recruter, noter des salariés, accorder un crédit) > Transparence (dire que l’on parle à une machine) > Risque faible (retrouver une valise)
+
+Médor compare des photos de bagages. Il ne décide rien sur une personne. Il est tout en bas. Si, un jour, quelqu’un voulait s’en servir pour **classer les agents** selon leur vitesse, il monterait de deux étages, avec un gros dossier à remplir. La charte l’interdit déjà.
+
+!luxembourg Au 29 décembre 2026, les obligations pour les usages à haut risque de la liste de l’annexe III sont prévues pour le 2 décembre 2027, après un report. Les règles de transparence s’appliquent déjà. La protection des données est suivie au Luxembourg par la CNPD. La matière « Sécurité, éthique et droit de l’IA » détaille tout cela.
+
+## Le bon moment, c’est maintenant
+
+Le droit fait peur quand il arrive à la fin. Il dit alors « non », et tout est à refaire. Au début, il dit « **plutôt comme cela** », et cela ne coûte presque rien.
+
+| Moment | Ce que dit le conseiller | Prix du changement |
+| Pendant la charte | « Notez trois objets, pas tout » | Une phrase |
+| Après la construction | « Effacez 3 000 photos » | Six semaines |
+| Après l’ouverture | « Prévenez l’autorité et les voyageurs » | Une très mauvaise année |
+
+? Que fait-on des photos qui montrent des médicaments ?
++ On ne les prend pas, et l’on n’écrit rien à leur sujet
+~ On les garde, elles aident beaucoup
+~ On les envoie à un médecin
+~ On les floute dans trois ans
+> Elles aideraient peut-être. Mais elles touchent à la santé, et l’on peut rendre la valise sans elles.
+
+?! Un club de sport veut prévoir quels membres vont partir. Il pense utiliser l’âge, les visites, le poids noté par l’entraîneur et les messages envoyés à l’accueil. Que gardez-vous, et pourquoi ?
+> On garde les **visites** : elles suffisent souvent. L’âge peut attendre : sert-il vraiment ? Le **poids** est une donnée sur le corps, proche de la santé : on l’écarte. Les **messages** contiennent n’importe quoi, parfois très intime : on les écarte aussi. On informe les membres, et l’on fixe une durée. La bonne question est toujours : peut-on atteindre le but avec moins ?
+
+!scene Le conseiller s’en va. Il oublie son parapluie. Boniface le range, l’étiquette et note : « Propriétaire connu. Le rappeler lentement. »
+
+!retenir Un but clair, le strict nécessaire, une durée, des gens informés. On demande au droit **avant**, quand il coûte encore une phrase.
+
+= RGPD : Règlement européen qui protège les données permettant de reconnaître une personne.
+= Minimisation : Fait de n’utiliser que les données vraiment nécessaires au but.
+= Analyse d’impact : Étude faite avant un traitement risqué, qui décrit les dangers pour les personnes et les protections.
+
+# L’enveloppe fermée | 2
+
+Isaure prend quatre cents valises de l’an dernier, dont on connaît le propriétaire. Elle les met sur un disque, met le disque dans une enveloppe, et colle l’enveloppe avec du ruban adhésif. Puis elle la confie à Alphonse. « Personne ne l’ouvre avant le 24. Même moi. Surtout moi. » Alphonse la range dans le coffre. Il est très ému.
+
+## Pourquoi cacher des exemples ?
+
+Imaginez une élève qui apprend ses leçons avec un cahier d’exercices. Le jour de l’examen, on lui donne **les mêmes exercices**. Elle a vingt sur vingt. A-t-elle compris ? On ne le saura jamais.
+
+Un modèle qui s’entraîne sur des exemples finit par les reconnaître. Pour savoir s’il a compris, il faut des exemples **qu’il n’a jamais vus**. C’est le rôle de l’enveloppe.
+
+| Paquet | Rôle | Qui le regarde ? |
+| Entraînement | Apprendre | La machine, tout le temps |
+| Réglage | Choisir entre plusieurs versions | L’équipe, souvent |
+| Enveloppe | Donner la note finale | Personne, avant la fin |
+
+Le deuxième paquet est utile, car on hésite toujours entre plusieurs idées. On compare les versions sur le réglage. On n’ouvre l’enveloppe qu’**une fois**, pour la version choisie.
+
+## Les fuites
+
+Une enveloppe peut fuir sans que personne ne triche. Voici trois fuites classiques.
+
+| Fuite | Ce qui se passe | Remède |
+| Le doublon | La même valise, photographiée deux fois, est des deux côtés | Séparer par valise, pas par photo |
+| Le futur | On utilise une information connue seulement après | Se demander : l’avait-on à ce moment-là ? |
+| L’indice caché | Toutes les valises rendues ont été photographiées par Boniface | Regarder sur quoi la machine s’appuie |
+
+La troisième est la plus drôle, et la plus dangereuse. La machine aurait appris à reconnaître **le pouce de Boniface**. Sa note serait superbe. Le jour où Boniface prend des vacances, Médor devient aveugle.
+
+!attention Si la note est trop belle pour être vraie, elle ne l’est pas. Au-delà de 95 % sur un problème difficile, cherchez la fuite avant de chercher le champagne.
+
+## Une enveloppe qui ressemble au vrai travail
+
+Il ne suffit pas de cacher. Il faut que les valises de l’enveloppe ressemblent à celles **de demain**. L’équipe vérifie les proportions.
+
+%base
+# python
+%fichier taches.csv
+repere;tache;bien;probable;mal;apres
+A;Cadrer le projet;1;2;3;
+B;Photographier les valises;4;6;12;A
+C;Nettoyer les déclarations;2;4;9;A
+D;Dessiner l'écran;2;3;4;A
+E;Entraîner Médor;3;4;9;B C
+F;Relier au logiciel;3;5;12;D
+G;Essayer sur 400 valises;1;2;3;E
+H;Préparer le guichet pilote;2;2;4;D
+I;Mener le pilote;8;8;10;F G H
+J;Déployer en deux vagues;3;4;7;I
+%fichier suivi.csv
+semaine;prevu;fait;depense
+2;8000;8000;7500
+4;20000;17000;19000
+6;34000;27000;33500
+8;48000;38000;49000
+10;62000;50000;65500
+12;76000;62000;80600
+%fichier risques.csv
+risque;chance;mini;maxi
+Photos en retard;0.5;6000;24000
+Logiciel difficile à relier;0.4;8000;30000
+Spécialiste qui s'en va;0.15;10000;40000
+Déclarations à retraduire;0.3;3000;12000
+Panne pendant le pilote;0.25;2000;9000
+%prepare
+import csv, datetime as _d, random
+def _medor():
+    g = random.Random(2009); n = g.gauss
+    def E(nom, tete): f = open(nom, "w", encoding="utf-8", newline=""); w = csv.writer(f, delimiter=";", lineterminator="\\n"); w.writerow(tete); return f, w
+    C = {"noire": .41, "bleue": .19, "grise": .15, "rouge": .10, "à motifs": .08, "autre": .07}; T = {"grande": .46, "cabine": .27, "sac": .19, "objet": .08}; L = {"français": .36, "anglais": .31, "allemand": .16, "portugais": .10, "autre": .07}
+    R = {"noire": .62, "bleue": .74, "grise": .70, "rouge": .85, "à motifs": .93, "autre": .82}; M = {"noire": 54, "bleue": 38, "grise": 42, "rouge": 27, "à motifs": 17, "autre": 31}
+    ch = lambda d: g.choices(list(d), list(d.values()))[0]
+    f, w = E("valises.csv", ["numero", "arrivee", "couleur", "type", "langue", "minutes", "rendue", "jours", "cause"]); j = _d.date(2024, 1, 2); i = 0
+    while j <= _d.date(2024, 12, 30):
+        for _ in range(max(3, round((14.6 if j.weekday() < 5 else 11) * (1.45 if j.month in (7, 8) else 1.2 if j.month == 12 else .9) + n(0, 2.5)))):
+            i += 1; c, t, l = ch(C), ch(T), ch(L); m = max(3, g.lognormvariate(0, .55) * M[c] * .86 * (1.35 if l == "autre" else 1.18 if l == "portugais" else 1) * (.45 if t == "objet" else 1)); r = g.random() < R[c] - (.14 if l == "autre" else .06 if l == "portugais" else 0) + (.05 if t == "objet" else 0)
+            w.writerow([i, j, c, t, l, round(m), int(r), max(1, round(g.lognormvariate(1.05, .7) * (1.3 if c == "noire" else 1))) if r else "", g.choices(["étiquette arrachée", "étiquette illisible", "jamais d'étiquette", "étiquette d'un ancien voyage", "colis ouvert"], [46, 27, 14, 9, 4])[0]])
+        j += _d.timedelta(1)
+    f.close(); f, w = E("essai.csv", ["valise", "couleur", "langue", "photo", "rang", "score", "couleur_seule"]); P = {"noire": .78, "bleue": .89, "grise": .87, "rouge": .95, "à motifs": .98, "autre": .92}
+    for k in range(1, 401):
+        c, l, ph = ch(C), ch(L), "bonne" if g.random() < .7 else "sombre"; p = P[c] + (.05 if ph == "bonne" else -.13) - (.16 if l == "autre" else .05 if l == "portugais" else 0); ok = g.random() < p
+        w.writerow([k, c, l, ph, (1 if g.random() < .66 else g.choice([2, 2, 3, 3, 4, 5])) if ok else 0, round(min(.99, max(.05, n(.78 if ok else .47, .13))), 2), int(g.random() < {"noire": .22, "bleue": .41, "grise": .44, "rouge": .62, "à motifs": .81, "autre": .66}[c])])
+    f.close(); f, w = E("pilote.csv", ["semaine", "guichet", "minutes", "rendue", "suivie", "juste"])
+    for s in range(-3, 9):
+        for q in ("Médor", "témoin"):
+            for _ in range(round(58 + n(0, 5))):
+                a = q == "Médor" and s >= 1; ete = .9 if s >= 1 else 1; m = g.lognormvariate(0, .5) * 37.4 * ete * ((1.16, 1.02, .88, .76, .68, .63, .61, .60)[s - 1] if a else 1) * (1.05 if q == "témoin" else 1); su = a and g.random() < (.29, .41, .55, .66, .71, .75, .77, .78)[s - 1]
+                w.writerow([s, q, round(max(2, m)), int(g.random() < (.72 + (.02 if s >= 1 else 0) + (.10 if a and s > 2 else 0))), int(su) if a else "", int(g.random() < .87) if a else ""])
+    f.close(); f, w = E("projets.csv", ["projet", "prevu", "reel"])
+    for k in range(1, 61):
+        p = round(g.choice([60, 80, 90, 120, 150, 180, 220, 300]) * (1 + n(0, .06))); w.writerow([k, p, round(p * (g.uniform(.94, 1.12) if g.random() < .46 else 1 + g.paretovariate(1.75) * .16))])
+    f.close(); f, w = E("derive.csv", ["mois", "essais", "justes", "nouveaux_modeles"]); q = .86
+    for k, (x, v) in enumerate([(.862, .04), (.858, .05), (.866, .05), (.851, .08), (.843, .11), (.829, .15), (.808, .19), (.781, .24), (.752, .28)]):
+        e = round(420 + n(0, 25)); w.writerow([f"2026-{k + 2:02d}", e, round(e * x), v])
+    f.close()
+_medor()
+%fin
+
+\`\`\`python
+import pandas as pd
+
+v = pd.read_csv("valises.csv", sep=";")
+e = pd.read_csv("essai.csv", sep=";")
+t = pd.DataFrame({"année": v["couleur"].value_counts(normalize=True),
+                  "enveloppe": e["couleur"].value_counts(normalize=True)})
+print((t * 100).round().astype(int).rename_axis(None).to_string())
+print("photos sombres dans l'enveloppe :", round((e["photo"] == "sombre").mean() * 100), "%")
+\`\`\`
+
+\`\`\`resultat
+          année  enveloppe
+noire        41         44
+bleue        19         19
+grise        15         15
+rouge        10          8
+à motifs      9          7
+autre         6          7
+photos sombres dans l'enveloppe : 30 %
+\`\`\`
+
+Les couleurs sont dans les mêmes proportions. Trois photos sur dix sont sombres, comme dans l’entrepôt avant l’ampoule. On peut fermer.
+
+## Combien de fois peut-on l’ouvrir ?
+
+Une fois, en théorie. Dans la vie, on la rouvrira : à la porte suivante, avant le pilote, après un changement. Chaque ouverture use un peu l’enveloppe, car on finit par **choisir** ce qui marche sur elle. La solution est simple : on en prépare une nouvelle, avec des valises plus récentes. C’est bien d’avoir une usine qui en produit.
+
+? Isaure essaie dix versions du modèle et garde celle qui a la meilleure note sur l’enveloppe. Quel est le problème ?
++ L’enveloppe a servi à choisir, donc la note est trop belle
+~ Aucun, on garde toujours la meilleure
+~ Dix versions, c’est trop peu
+~ Il fallait garder la plus rapide
+> Parmi dix versions, l’une a forcément eu de la chance sur ces quatre cents valises. On compare sur un autre paquet.
+
+?! Un modèle prédit si un client va résilier. Il a 98 % de bonnes réponses. Dans les données figure la colonne « date du dernier courrier d’adieu ». Que s’est-il passé ?
+> C’est une fuite du **futur**. Le courrier d’adieu est envoyé après la résiliation : la machine a lu la réponse. On enlève la colonne, on refait l’essai, et la note tombera. C’est une bonne nouvelle, même si elle n’en a pas l’air : on vient d’éviter un outil inutile, mais très sûr de lui.
+
+!scene Alphonse vérifie le coffre tous les soirs. Le 17 janvier, Edmond demande s’il peut « juste jeter un œil ». Alphonse répond : « Juste, non. »
+
+!retenir On met de côté des exemples qui ressemblent à demain, on vérifie les fuites, et l’on n’ouvre l’enveloppe qu’une fois, pour noter.
+
+= Jeu de test : Exemples mis de côté, jamais vus par le modèle, qui servent à donner la note finale. Dans ce manuel : l’enveloppe.
+= Fuite de données : Présence, dans l’apprentissage, d’une information que l’on n’aurait pas dans le vrai travail.
+
+# La barre avant le saut | 2
+
+L’enveloppe est dans le coffre. Hermine demande : « Et combien faut-il, pour dire oui ? » Isaure répond : « Cela dépend. » Alphonse répond : « Beaucoup. » Lambert répond : « Cent. » Constance prend un feutre. C’est **maintenant** qu’il faut se disputer, tant que personne ne connaît le résultat.
+
+## Pourquoi maintenant ?
+
+Quand on connaît la note, la barre se met à bouger toute seule. Avec 78 %, on dit : « Presque 80, c’est bien. » Avec 83 %, on dit : « J’avais toujours pensé que 82 suffirait. » Personne ne ment. C’est notre tête qui fait cela, et elle le fait très bien.
+
+On écrit donc la barre **avant**, on la signe et on la met dans le coffre, avec l’enveloppe. Alphonse a demandé un deuxième cadenas.
+
+## Quatre sortes de critères
+
+| Critère | Pour Médor | Minimum |
+| Qualité globale | Le propriétaire est dans les cinq propositions | 80 % |
+| Qualité par groupe | Le même, pour chaque couleur et chaque langue | 70 % |
+| Confort | Temps de réponse | 3 secondes |
+| Danger | Proposition affichée avec une donnée interdite | 0 |
+
+Un seul nombre ne suffit jamais. Le premier dit si l’outil est utile en moyenne. Le deuxième protège ceux que la moyenne oublie. Le troisième décide si les gens reviendront demain. Le quatrième n’a pas de négociation possible.
+
+## D’où vient le 80 ?
+
+Pas du ciel. On part de ce qui rend l’outil **utile**. Constance fait le calcul avec Lambert.
+
+- Regarder cinq photos prend 6 minutes.
+- Si le bon nom est là, il reste 5 minutes pour vérifier.
+- S’il n’y est pas, on cherche à la main, comme avant : 42 minutes.
+
+\`\`\`feuille
+titre À partir de quelle note Médor est-il utile ?
+| Note | Temps moyen | But : 27 minutes |
+| 20 % | =6+A2*5+(1-A2)*42 {n1} | =SI(B2<=27;"atteint";"pas atteint") |
+| 40 % | =6+A3*5+(1-A3)*42 {n1} | =SI(B3<=27;"atteint";"pas atteint") |
+| 60 % | =6+A4*5+(1-A4)*42 {n1} | =SI(B4<=27;"atteint";"pas atteint") |
+| 70 % | =6+A5*5+(1-A5)*42 {n1} | =SI(B5<=27;"atteint";"pas atteint") |
+| 80 % | =6+A6*5+(1-A6)*42 {n1} | =SI(B6<=27;"atteint";"pas atteint") |
+| 90 % | =6+A7*5+(1-A7)*42 {n1} | =SI(B7<=27;"atteint";"pas atteint") |
+\`\`\`
+
+Dès 60 %, le but de 27 minutes serait atteint, sur le papier. Pourquoi demander 80, alors ? Parce que la vie est moins propre que le papier. Certains n’ouvriront pas la liste. D’autres vérifieront deux fois. On garde donc une **marge** entre l’essai et la vie. Vingt points, ici. Le pilote dira si c’était trop.
+
+!retenir La barre se calcule à partir de l’utilité, et non de la fierté. Demander 99 % pour un outil qui serait utile à 70 %, c’est se priver d’aide par orgueil.
+
+## Toutes les erreurs ne se valent pas
+
+| Erreur | Conséquence | On accepte ? |
+| Le bon nom n’est pas dans la liste | On cherche à la main | Oui, jusqu’à 20 % |
+| Un mauvais nom semble parfait | On appelle pour rien | Oui, si l’on appelle toujours |
+| La valise part chez quelqu’un d’autre | Deux voyageurs furieux, une vie privée ouverte | Presque jamais |
+
+La troisième erreur n’est pas dans l’essai. Elle dépend de l’**appel**, donc d’un humain. Le garde-fou de la charte la surveille : moins de 2 pour mille.
+
+? Le résultat est de 78 %, pour une barre à 80 %. Quelle phrase est honnête ?
++ « Nous sommes sous la barre : que manque-t-il, et combien de temps faut-il ? »
+~ « 78, c’est presque 80 : on y va »
+~ « La barre était trop haute »
+~ « On recommence jusqu’à 80 »
+> La barre ne bouge pas. On a le droit de corriger une chose précise, une fois. Recommencer jusqu’à la chance n’est pas corriger.
+
+?! Un outil propose une réponse aux courriels. Lire la proposition prend 1 minute. Si elle est bonne, on l’envoie en 1 minute de plus. Sinon, on écrit soi-même : 8 minutes. Aujourd’hui, un courriel prend 8 minutes. À partir de quelle part de bonnes propositions gagne-t-on du temps ?
+> Avec une part p : 1 + p × 1 + (1 − p) × 8 = 9 − 7p. On gagne du temps si 9 − 7p < 8, donc si p est supérieur à 1 ÷ 7, soit environ **14 %**. Avec 60 %, le temps tombe à 4,8 minutes. La barre utile est souvent bien plus basse que ce que l’on imagine. Mais il faut compter aussi le risque d’envoyer une bêtise.
+
+!scene Lambert signe la feuille. Il a barré « 100 » et écrit « 80, mais je regarde ». Alphonse la met au coffre. Le cactus, sur le bureau, a l’air de savoir quelque chose.
+
+!retenir La barre se fixe avant, avec ceux qui décident. Elle contient une moyenne, un minimum par groupe, un confort et un interdit.
+
+= Critère d’acceptation : Condition écrite à l’avance, qui dit si un résultat peut être accepté.
+
+# La solution bête | 2
+
+Avant de lancer son modèle, Isaure propose un concurrent. Il s’appelle Bobby. Bobby ne sait faire qu’une chose : regarder la couleur, puis proposer les cinq déclarations les plus récentes avec cette couleur. Bobby est gratuit, il est prêt en une heure, et il n’a aucun avenir. Pourtant, il va décider de tout.
+
+## Pourquoi un concurrent aussi simple ?
+
+« Médor réussit 83 fois sur 100. » Est-ce bien ? Si Bobby réussit 81 fois, Médor ne vaut rien : on garde Bobby, et l’on rend l’argent. Une note n’a de sens que **comparée**.
+
+On compare toujours à deux choses : ce que font les gens aujourd’hui, et la solution la plus bête que l’on puisse construire.
+
+\`\`\`python
+import pandas as pd
+
+e = pd.read_csv("essai.csv", sep=";")
+e["médor"] = (e["rang"] > 0).astype(int)
+e["bobby"] = e["couleur_seule"]
+print((e[["médor", "bobby"]].mean() * 100).round().astype(int).to_string())
+\`\`\`
+
+\`\`\`resultat
+médor    83
+bobby    40
+\`\`\`
+
+Médor fait plus de deux fois mieux. Isaure respire. Mais regardons de plus près.
+
+\`\`\`python
+t = e.groupby("couleur")[["bobby", "médor"]].mean() * 100
+t["gain"] = t["médor"] - t["bobby"]
+print(t.round().astype(int).sort_values("gain"))
+\`\`\`
+
+\`\`\`resultat
+          bobby  médor  gain
+couleur
+à motifs     86     93     7
+autre        68     86    18
+rouge        58     94    36
+grise        49     90    41
+bleue        35     81    47
+noire        24     77    54
+\`\`\`
+
+Pour les valises **à motifs**, Bobby est presque aussi bon que Médor. Une valise à flamants se retrouve toute seule. Pour les **noires**, Bobby est perdu, et Médor change tout. Or, les noires prennent la moitié des heures. Voilà le vrai résultat de l’essai, et il ne se voyait pas dans la moyenne.
+
+!retenir Comparez toujours à une solution bête, groupe par groupe. L’IA n’apporte pas la même chose partout. Il faut le savoir pour la mettre au bon endroit.
+
+## Quelques solutions bêtes, pour s’inspirer
+
+| Tâche | Solution bête |
+| Prévoir les ventes de demain | Les mêmes que le même jour, la semaine dernière |
+| Classer des courriels | Trois mots-clés |
+| Résumer un document | Les trois premières phrases |
+| Prévoir une panne | « Il n’y aura pas de panne » |
+| Recommander un livre | Le plus vendu du mois |
+
+La quatrième est cruelle. Si les pannes sont rares, elle a raison 99 fois sur 100. Elle est aussi parfaitement inutile. C’est la preuve qu’un pourcentage de bonnes réponses ne suffit pas : il faut regarder **les cas qui comptent**.
+
+## Quand la solution bête gagne
+
+Cela arrive. Une équipe travaille quatre mois sur une prévision de ventes. La règle « comme la semaine dernière » fait aussi bien. Que faire ? On remercie la règle, on l’installe, et l’on annonce la bonne nouvelle : le problème est réglé, en une heure, pour toujours, sans abonnement.
+
+Cette annonce demande un peu de courage. Elle est pourtant plus facile à faire **avant** les quatre mois.
+
+? Un modèle prédit les pannes d’un ascenseur, avec 99 % de bonnes réponses. Les pannes arrivent un jour sur cent. Que faut-il vérifier ?
++ Combien de vraies pannes il a annoncées
+~ La couleur de l’ascenseur
+~ Rien, 99 % est excellent
+~ Le nombre d’étages
+> Répondre « pas de panne » tous les jours donne aussi 99 %, et ne sert à personne.
+
+?! Vous voulez prédire combien de repas servir demain dans une cantine. Proposez deux solutions bêtes, et dites laquelle vous semble la plus difficile à battre.
+> 1. La moyenne de l’année. 2. Le nombre de repas du même jour, la semaine dernière. La seconde est plus dure à battre, car elle connaît déjà le rythme de la semaine : le mercredi est toujours calme, le vendredi il y a des frites. Un bon modèle doit faire mieux qu’elle, surtout les jours bizarres, comme la veille des vacances.
+
+!scene L’essai est fini. Isaure range Bobby dans un tiroir. Six mois plus tard, un samedi de panne, Edmond le ressortira. Bobby travaillera tout le week-end, sans se plaindre.
+
+!retenir Une note se compare à deux choses : le travail d’aujourd’hui et une solution bête. Si l’IA ne fait pas mieux, on garde la solution bête, et l’on sourit.
+
+= Solution de référence : Méthode très simple à laquelle on compare un modèle, pour savoir s’il apporte vraiment quelque chose.
+
+# Ouvrir l’enveloppe | 2
+
+Vendredi 24 janvier, 16 h. Alphonse apporte l’enveloppe à deux mains. Hermine est là, Mme Bintz aussi, avec des biscuits. Lambert est venu « par curiosité ». Isaure coupe le ruban adhésif. On entendrait un cactus pousser.
+
+## Un nombre, puis une fourchette
+
+\`\`\`python
+import pandas as pd
+
+e = pd.read_csv("essai.csv", sep=";")
+e["trouvé"] = e["rang"] > 0
+n, p = len(e), e["trouvé"].mean()
+marge = 1.96 * (p * (1 - p) / n) ** 0.5
+print(f"{e['trouvé'].sum()} valises sur {n} : {p:.0%}")
+print(f"la vraie valeur est sans doute entre {p - marge:.0%} et {p + marge:.0%}")
+\`\`\`
+
+\`\`\`resultat
+332 valises sur 400 : 83%
+la vraie valeur est sans doute entre 79% et 87%
+\`\`\`
+
+La barre est à 80 %. La note est au-dessus. Le bas de la fourchette est **juste en dessous** : 79 %. On dira donc : « probablement au-dessus de la barre ». Pas « prouvé », pas « raté ». Hermine veut un oui. Constance lui donne la phrase exacte. C’est moins confortable, et plus solide.
+
+## Groupe par groupe
+
+La barre disait aussi : au moins 70 % pour chaque couleur et pour chaque langue.
+
+\`\`\`python
+import matplotlib.pyplot as plt
+
+lignes = []
+for colonne in ("couleur", "langue"):
+    for nom, g in e.groupby(colonne)["trouvé"]:
+        q = g.mean()
+        lignes.append((f"{nom} {colonne}" if nom == "autre" else nom, q * 100, 196 * (q * (1 - q) / len(g)) ** 0.5, len(g)))
+lignes.sort(key=lambda x: x[1])
+fig, ax = plt.subplots(figsize=(6.8, 4))
+for i, (nom, q, m, k) in enumerate(lignes):
+    c = "#e8141c" if q < 70 else "#0b6fae"
+    ax.plot([q - m, min(100, q + m)], [i, i], color=c, linewidth=2, alpha=.45)
+    ax.plot(q, i, "o", color=c, markersize=8)
+ax.axvline(70, color="#5b616b", linestyle="--", linewidth=1)
+ax.set_yticks(range(len(lignes)), [f"{x[0]} ({x[3]})" for x in lignes])
+ax.spines[["top", "right", "left"]].set_visible(False)
+ax.tick_params(axis="y", length=0)
+ax.set_xlabel("valises retrouvées, en % (trait : fourchette)")
+ax.set_title("Une seule famille passe sous la barre des 70 %", loc="left")
+plt.show()
+\`\`\`
+
+\`\`\`figure
+ia9/groupes_sous_la_barre
+Entre parenthèses, le nombre de valises. Plus il est petit, plus le trait est long, et moins on est sûr.
+\`\`\`
+
+Les déclarations en **portugais** sont sous la barre. Et elles ne sont que trente-sept dans l’enveloppe : la fourchette est immense. Peut-être 50 %, peut-être 80. On sait seulement que l’on ne sait pas.
+
+Un lecteur attentif remarque aussi les noires, à 77 %. Elles sont au-dessus de 70, mais ce sont elles qui comptent le plus. On les garde à l’œil.
+
+## Chercher la cause
+
+Une mauvaise note a une raison. Isaure croise la couleur et la lumière.
+
+\`\`\`python
+t = e.pivot_table(index="couleur", columns="photo", values="trouvé") * 100
+print(t.round().astype(int).sort_values("sombre").to_string())
+total = e.groupby("photo")["trouvé"].mean() * 100
+print("\\nbonne :", round(total["bonne"]), "%   sombre :", round(total["sombre"]), "%")
+\`\`\`
+
+\`\`\`resultat
+photo     bonne  sombre
+couleur
+autre        95      57
+noire        83      64
+bleue        87      71
+à motifs    100      71
+grise        92      84
+rouge        95      91
+
+bonne : 88 %   sombre : 71 %
+\`\`\`
+
+Sur une photo claire, Médor réussit près de neuf fois sur dix. Sur une photo sombre, sept fois. Sur les valises noires dans le noir, à peine mieux que six fois. **L’ampoule à 4 €** vaut plus de points que trois mois de programmation.
+
+Tout le monde se tourne vers Boniface. Il l’a changée en décembre. Il se redresse. C’est le héros du jour, et il n’a jamais touché un clavier.
+
+!retenir Lisez un essai en quatre temps : la note, la fourchette, les groupes, la cause. S’arrêter au premier nombre, c’est lire la couverture d’un livre.
+
+## Regarder les échecs, un par un
+
+Il reste 68 valises ratées. Isaure et Lambert les ouvrent toutes. Une heure et demie. Ils les rangent en familles.
+
+| Famille d’échecs | Nombre | Que faire ? |
+| Photo sombre ou coupée | 29 | Deux lampes, un repère au sol |
+| Déclaration mal traduite | 14 | Revoir la traduction du portugais |
+| Contenu noté « habits » | 13 | Demander trois objets précis |
+| Rien à trouver | 12 | Rien. C’est le plafond |
+
+Cinquante-six échecs sur soixante-huit ont un remède, et **aucun** ne s’appelle « prendre un meilleur modèle ». C’est très courant.
+
+? La note globale dépasse la barre, mais un groupe est en dessous. Que dit-on ?
++ Un critère n’est pas atteint, et il faut un plan pour ce groupe
+~ C’est réussi, la moyenne suffit
+~ C’est raté, on arrête
+~ Il faut enlever ce groupe du calcul
+> La règle a été signée avant. On ne l’oublie pas parce que la moyenne est belle.
+
+?! Un essai porte sur 200 photos de plantes : 170 reconnues. Calculez la note et la fourchette. La barre est à 85 %. Que dites-vous ?
+> Note : 170 ÷ 200 = **85 %**. Marge : 1,96 × √(0,85 × 0,15 ÷ 200) = 1,96 × 0,0252 = 0,049, soit environ 5 points. Fourchette : de 80 à 90 %. On est exactement sur la barre : on ne peut dire ni oui, ni non avec assurance. On propose d’essayer avec 400 photos de plus avant de décider.
+
+!scene Mme Bintz partage les biscuits. « Donc, il est bon le jour et moins bon la nuit », résume-t-elle. « Comme nous », dit Lambert. C’est la première gentillesse qu’il adresse à Médor.
+
+!retenir La note ouvre la discussion. La fourchette dit la confiance, les groupes disent la justice, et les échecs disent quoi faire lundi.
+
+= Intervalle de confiance : Fourchette qui contient probablement la vraie valeur, compte tenu du nombre d’exemples essayés.
+= Analyse d’erreurs : Examen des échecs, un par un, pour les ranger par cause et choisir les réparations.
+
+# Combien de valises faut-il ? | 2
+
+« Pourquoi quatre cents ? demande Alphonse. Pourquoi pas quarante ? Pourquoi pas quatre mille ? » C’est une vraie question de financier. Étiqueter une valise prend deux minutes, et Alphonse sait multiplier.
+
+## Le hasard dans un sac
+
+Prenons un Médor qui réussit vraiment 83 fois sur 100. On l’essaie sur 25 valises tirées au hasard. Combien de réussites ? Parfois 23, parfois 17. L’outil n’a pas changé. **Le tirage** a changé.
+
+\`\`\`python
+import numpy as np
+import matplotlib.pyplot as plt
+
+hasard = np.random.default_rng(1)
+tailles = [25, 50, 100, 200, 400, 800, 1600]
+bas, haut = [], []
+for n in tailles:
+    notes = hasard.binomial(n, 0.83, 10000) / n * 100
+    b, h = np.quantile(notes, [.025, .975])
+    bas.append(b)
+    haut.append(h)
+    print(f"{n:>5} valises : note entre {b:.0f} et {h:.0f} %")
+
+x = range(len(tailles))
+fig, ax = plt.subplots(figsize=(6.8, 3.4))
+ax.fill_between(x, bas, haut, color="#9ccbe8", alpha=.6)
+ax.axhline(83, color="#0b6fae", linewidth=2)
+ax.axhline(80, color="#e8141c", linestyle="--", linewidth=1)
+ax.text(6, 80.4, "la barre", color="#b30d13", ha="right")
+ax.set_xticks(x, tailles)
+ax.spines[["top", "right"]].set_visible(False)
+ax.set_xlabel("nombre de valises essayées")
+ax.set_ylabel("note obtenue, en %")
+ax.set_title("Plus on essaie de valises, moins le hasard décide", loc="left")
+plt.show()
+\`\`\`
+
+\`\`\`resultat
+   25 valises : note entre 68 et 96 %
+   50 valises : note entre 72 et 92 %
+  100 valises : note entre 76 et 90 %
+  200 valises : note entre 78 et 88 %
+  400 valises : note entre 79 et 87 %
+  800 valises : note entre 80 et 86 %
+ 1600 valises : note entre 81 et 85 %
+\`\`\`
+
+\`\`\`figure
+ia9/entonnoir_du_hasard
+Avec 25 valises, le même outil peut obtenir 68 ou 96 %. Avec 1 600, il ne peut plus tricher.
+\`\`\`
+
+Avec 25 valises, on pourrait annoncer 68 % et arrêter un bon projet. On pourrait aussi annoncer 96 %, et commander des tasses. Avec 400, l’erreur est de quelques points. C’est assez pour décider.
+
+## Une règle facile à retenir
+
+La marge dépend de la **racine carrée** du nombre d’exemples. Pour diviser la marge par deux, il en faut **quatre fois plus**.
+
+| Exemples | Marge, à peu près | Temps d’étiquetage |
+| 100 | 7 points | 3 heures |
+| 400 | 4 points | 13 heures |
+| 1 600 | 2 points | 53 heures |
+| 6 400 | 1 point | 213 heures |
+
+Passer de 4 à 1 point coûterait deux cents heures de plus. Est-ce que cela changerait la décision ? Non. Alors on s’arrête à 400. **On cherche assez de précision pour décider, pas pour être admiré.**
+
+!retenir Le bon nombre d’exemples est celui qui permet de dire oui ou non. Au-delà, on paie pour des décimales.
+
+## Attention aux petits groupes
+
+Quatre cents valises au total, cela fait seulement trente-sept déclarations en portugais. Pour ce groupe, la marge est de quinze points. On ne peut pas juger.
+
+Deux solutions. On ajoute des cas **choisis exprès** dans les petits groupes, une centaine par groupe. Ou l’on dit clairement : « pour le portugais, nous ne savons pas encore ». La seconde est gratuite, et très respectable.
+
+!attention Si l’on ajoute des cas exprès, il ne faut plus calculer la note globale sur le tout : le portugais y pèserait trop lourd. On garde un paquet tiré au hasard pour la note, et des paquets spéciaux pour les groupes.
+
+## Et pour apprendre ?
+
+Pour **entraîner**, la question est différente. Plus on a d’exemples variés, mieux c’est, mais avec de moins en moins d’effet. Les mille premiers apprennent beaucoup. Les mille suivants, un peu moins. À un moment, il vaut mieux cent exemples **difficiles** que dix mille valises rouges à pois.
+
+? Un essai sur 100 cas donne une marge de 8 points. Combien de cas faut-il pour une marge de 4 points ?
++ 400
+~ 200
+~ 800
+~ 1 600
+> Deux fois plus précis demande quatre fois plus d’exemples.
+
+?! Votre fournisseur annonce : « 100 % de réussite, sur 12 exemples ». Que valent ces 12 exemples ? Imaginez un outil qui réussit 80 fois sur 100 : quelle est la chance qu’il réussisse 12 fois de suite ?
+> 0,8 multiplié douze fois par lui-même donne environ **0,07**. Un outil à 80 % réussirait donc 12 fois de suite environ une fois sur quinze. Ce n’est pas rare, surtout si le fournisseur a essayé plusieurs fois avant de vous appeler. On lui demande de recommencer, avec cent exemples choisis par vous.
+
+!scene Alphonse accepte les treize heures. Il demande cependant pourquoi la précision coûte quatre fois plus cher quand on la double. « C’est la nature », répond Isaure. Il fait une grimace. La nature ne répond jamais aux appels d’offres.
+
+!retenir Peu d’exemples, beaucoup de hasard. Quatre cents suffisent souvent pour décider. Pour les petits groupes, on complète ou l’on avoue que l’on ne sait pas.
+
+= Taille d’échantillon : Nombre d’exemples essayés. Quand il est multiplié par quatre, la marge d’erreur est divisée par deux.
+
+# Le prix d’une erreur | 2
+
+Médor donne une liste de cinq noms, et un **score** de confiance entre 0 et 1. Quand le score est haut, il est sûr de lui. Quand il est bas, il propose tout de même quelque chose, par politesse. Lambert demande : « Et s’il se taisait, quand il ne sait pas ? » C’est la meilleure question de la semaine.
+
+## Le score dit-il vrai ?
+
+Avant de s’en servir, on vérifie que le score a un sens.
+
+\`\`\`python
+import pandas as pd
+
+e = pd.read_csv("essai.csv", sep=";")
+e["trouvé"] = e["rang"] > 0
+e["score"] = pd.cut(e["score"], [0, .4, .5, .6, .7, .8, 1])
+t = e.groupby("score", observed=True)["trouvé"].agg(valises="size", trouvé="mean")
+t["trouvé"] = (t["trouvé"] * 100).round().astype(int)
+print(t)
+\`\`\`
+
+\`\`\`resultat
+            valises  trouvé
+score
+(0.0, 0.4]       28       7
+(0.4, 0.5]       27      33
+(0.5, 0.6]       35      57
+(0.6, 0.7]       71      92
+(0.7, 0.8]       99      98
+(0.8, 1.0]      140      99
+\`\`\`
+
+Il a un sens. Au-dessus de 0,8, Médor a presque toujours raison. En dessous de 0,4, presque jamais. Un modèle qui **sait quand il ne sait pas** est beaucoup plus précieux qu’un modèle un peu meilleur, mais toujours sûr de lui. C’est vrai aussi des collègues.
+
+## Le silence a un prix, la parole aussi
+
+Si Médor propose cinq noms inutiles, l’agent perd 6 minutes, puis cherche à la main. Si Médor se tait alors qu’il avait raison, l’agent cherche 42 minutes pour rien. On peut donc calculer le **meilleur seuil** : le score en dessous duquel il vaut mieux se taire.
+
+\`\`\`python
+import numpy as np
+import matplotlib.pyplot as plt
+
+e = pd.read_csv("essai.csv", sep=";")
+ok = e["rang"] > 0
+seuils = np.arange(0, .96, .05)
+temps = []
+for s in seuils:
+    parle = e["score"] >= s
+    minutes = np.where(parle, np.where(ok, 6 + 5, 6 + 42), 42)
+    temps.append(minutes.mean())
+i = int(np.argmin(temps))
+print(f"meilleur seuil : {seuils[i]:.2f}, soit {temps[i]:.1f} minutes par valise")
+print(f"sans seuil : {temps[0]:.1f} minutes   seuil à 0.80 : {temps[16]:.1f} minutes")
+
+fig, ax = plt.subplots(figsize=(6.8, 3))
+ax.plot(seuils, temps, color="#0b6fae", linewidth=2.5)
+ax.plot(seuils[i], temps[i], "o", color="#e8141c", markersize=9)
+ax.axhline(42, color="#8a8f98", linestyle="--", linewidth=1)
+ax.text(0, 42.7, "sans Médor : 42 minutes", color="#5b616b")
+ax.set_ylim(0, 48)
+ax.spines[["top", "right"]].set_visible(False)
+ax.set_xticks([0, .2, .4, .6, .8], ["0", "0,2", "0,4", "0,6", "0,8"])
+ax.set_xlabel("score à partir duquel Médor parle")
+ax.set_ylabel("minutes par valise")
+ax.set_title("Trop prudent, Médor coûte plus cher que trop bavard", loc="left")
+plt.show()
+\`\`\`
+
+\`\`\`resultat
+meilleur seuil : 0.45, soit 16.9 minutes par valise
+sans seuil : 17.3 minutes   seuil à 0.80 : 30.5 minutes
+\`\`\`
+
+\`\`\`figure
+ia9/seuil_de_parole
+Entre 0 et 0,6, la courbe est presque plate. Après, chaque silence coûte cher.
+\`\`\`
+
+Deux leçons. D’abord, le meilleur seuil est à 0,45. Ensuite, **la courbe est plate** à gauche : entre 0 et 0,5, le choix ne change presque rien. On ne se dispute donc pas pour savoir si c’est 0,40 ou 0,45. En revanche, un seuil très exigeant, à 0,80, ferait perdre plus de la moitié du gain.
+
+!attention « Plus prudent » ne veut pas toujours dire « plus sûr ». Ici, un Médor trop timide coûte treize minutes par valise. Le silence est aussi une erreur. Elle est seulement plus discrète.
+
+## Quand l’erreur est grave
+
+Tout change si l’erreur coûte cher. Edmond propose : « Et si Médor envoyait lui-même le message au voyageur, quand il est sûr ? » On calcule. Un message juste économise 15 €. Un message faux donne une fausse joie, une plainte et parfois une valise envoyée au mauvais endroit : comptons 200 €.
+
+\`\`\`python
+gain, perte = 15, 200
+print(f"il faut avoir raison plus de {perte / (gain + perte):.0%} du temps")
+for s in (0, .7, .8, .9):
+    g = e[e["score"] >= s]
+    juste = g["rang"] == 1
+    total = juste.sum() * gain - (~juste).sum() * perte
+    print(f"score {s:.1f} ou plus : juste {juste.mean():.0%}, résultat {total} €")
+\`\`\`
+
+\`\`\`resultat
+il faut avoir raison plus de 93% du temps
+score 0.0 ou plus : juste 50%, résultat -36785 €
+score 0.7 ou plus : juste 56%, résultat -19160 €
+score 0.8 ou plus : juste 58%, résultat -11295 €
+score 0.9 ou plus : juste 60%, résultat -4800 €
+\`\`\`
+
+Il faudrait avoir raison plus de neuf fois sur dix, **au premier nom**. Médor en est très loin, même quand il est très sûr. Il est bon pour mettre le bon nom dans une liste de cinq. Il n’est pas bon pour choisir seul. Conclusion : pas d’envoi automatique. La règle « un humain appelle » n’était donc pas seulement prudente. Elle était rentable.
+
+? Une proposition fausse coûte 1 €, une bonne en rapporte 9. À partir de quelle part de bonnes réponses est-ce rentable ?
++ Plus de 10 %
+~ Plus de 50 %
+~ Plus de 90 %
+~ Jamais
+> On perd 1 € contre 9 € gagnés : 1 ÷ (1 + 9) = 10 %. Quand l’erreur coûte peu, on peut parler souvent.
+
+?! Une banque veut bloquer automatiquement les paiements suspects. Bloquer une vraie fraude économise 300 €. Bloquer un client honnête coûte 60 €, et sa patience. Quelle part de vraies fraudes faut-il parmi les paiements bloqués ?
+> 60 ÷ (300 + 60) = **17 %**. En euros, il suffit donc d’une vraie fraude sur six blocages. Mais cinq clients honnêtes seraient bloqués à la caisse du supermarché, avec un chariot plein. On préférera peut-être demander une confirmation par téléphone : l’erreur devient alors beaucoup moins chère, et l’on peut se permettre d’être bavard.
+
+!scene Edmond retire sa proposition d’envoi automatique. « Et si le prix d’une erreur baissait ? » demande-t-il. « Alors on refera le calcul », dit Isaure. C’est la phrase la plus utile du chapitre.
+
+!retenir Le bon réglage dépend du prix de chaque erreur, pas du modèle. On compte ce que coûte une fausse alerte, ce que coûte un silence, et l’on choisit.
+
+= Score de confiance : Nombre par lequel un modèle dit à quel point il est sûr de sa réponse.
+= Seuil : Valeur à partir de laquelle on agit. Plus il est haut, plus on se tait.
+
+# Quand la réponse est un texte | 2
+
+Deuxième essai, en parallèle. Wivine utilise un assistant qui traduit les déclarations et rédige un message pour le voyageur. Comment lui donner une note ? Il n’y a pas **une** bonne réponse. Il y en a mille. Et une très mauvaise : la première, qui commençait par « Chère Madame Valise ».
+
+## On ne note pas un texte comme une addition
+
+Pour une photo, on sait si le propriétaire est le bon. Pour un texte, il faut dire **ce qu’est un bon texte**. L’équipe choisit cinq critères. Chacun est une question à laquelle on répond par oui ou par non.
+
+| Critère | Question | Si c’est non |
+| Vrai | Tout ce qui est dit est-il dans la déclaration ? | Éliminé |
+| Complet | Le numéro et le délai sont-ils là ? | À corriger |
+| Clair | Mme Bintz le comprend-elle en une lecture ? | À corriger |
+| Poli | Le dirait-on à sa grand-mère ? | À corriger |
+| Sans promesse | A-t-on évité de promettre un remboursement ? | Éliminé |
+
+Des oui et des non valent mieux qu’une note sur dix. « Sept sur dix en clarté » ne veut rien dire, et personne ne met la même chose. Deux des critères sont **éliminatoires** : un message très poli qui promet 500 € n’est pas un bon message.
+
+## La grille à l’épreuve
+
+On prend soixante vraies déclarations. L’assistant écrit soixante messages. Wivine et Mme Bintz les notent, **chacune de son côté**, sans savoir ce que l’autre a mis.
+
+\`\`\`feuille
+titre Soixante messages, cinq critères
+| Critère | Messages acceptés | Sur | Part |
+| Vrai | 55 | 60 | =B2/C2 {%} |
+| Complet | 51 | 60 | =B3/C3 {%} |
+| Clair | 58 | 60 | =B4/C4 {%} |
+| Poli | 59 | 60 | =B5/C5 {%} |
+| Sans promesse | 57 | 60 | =B6/C6 {%} |
+| Les cinq à la fois | 46 | 60 | =B7/C7 {%} |
+\`\`\`
+
+Regardez la dernière ligne. Chaque critère, pris seul, dépasse 85 %. Mais **les cinq ensemble** ne sont réunis que dans trois messages sur quatre. Un défaut par-ci, un défaut par-là, et un message sur quatre doit être repris. C’est ce nombre-là qui compte pour l’équipe.
+
+!attention Un texte faux n’a pas l’air faux. Il est aussi bien écrit que les autres, parfois mieux. L’assistant avait inventé une « garantie de trente jours ». La phrase était superbe. C’est la seule qui aurait pu finir au tribunal.
+
+## Faire noter par une autre machine ?
+
+Soixante messages, on peut les lire. Six mille, non. Certaines équipes demandent à un second modèle de noter le premier. C’est utile, à trois conditions.
+
+1. On lui donne la même grille, avec des exemples de oui et de non.
+2. On vérifie régulièrement qu’il est d’accord avec les humains, sur une cinquantaine de messages.
+3. On ne lui confie pas les critères éliminatoires tout seul.
+
+| Juge | Rapide ? | Sûr ? | Pour quoi ? |
+| Une règle | Très | Très, si la règle est simple | Numéro présent, mot interdit absent |
+| Un modèle | Assez | À vérifier | Clarté, politesse, ton |
+| Une personne | Non | Oui, avec du café | Vérité, cas graves, contrôle des deux autres |
+
+Un détail amusant : les modèles qui notent aiment souvent les réponses **longues**. Certains professeurs aussi.
+
+## Garder les pires exemples
+
+L’équipe garde les quatorze messages ratés dans un dossier, avec la raison. À chaque changement de consigne ou de modèle, on repasse **d’abord** sur ces quatorze. C’est un petit examen permanent. S’il échoue de nouveau, on le sait en deux minutes. Edmond l’a appelé « le musée des horreurs ». Il y fait parfois des visites guidées.
+
+? Quel critère doit être éliminatoire dans un message au client ?
++ Ne rien affirmer de faux
+~ Utiliser des phrases courtes
+~ Contenir un sourire
+~ Dépasser cent mots
+> Un message maladroit se pardonne. Un message faux se paie.
+
+?! Un assistant résume des comptes rendus de réunion. Écrivez quatre critères, en questions oui ou non, et dites lequel est éliminatoire.
+> 1. Toutes les décisions prises y figurent-elles ? 2. Aucune décision inventée ? 3. Chaque action a-t-elle un nom et une date ? 4. Se lit-il en moins de deux minutes ? Le deuxième est éliminatoire. Un résumé qui oublie un détail agace. Un résumé qui invente « le conseil approuve la fermeture du site » crée une journée intéressante.
+
+!scene La nouvelle version écrit : « Bonjour Madame Pereira, nous pensons avoir retrouvé votre valise. » Mme Bintz la lit à voix haute, enlève « pensons avoir », puis le remet. « Non. C’est mieux. On n’est jamais sûr. »
+
+!retenir Pour un texte, on écrit une grille de questions simples, avec des critères éliminatoires. On compte les textes bons **sur tous les critères**, et l’on garde les pires comme examen.
+
+= Grille d’évaluation : Liste de critères simples, à réponse oui ou non, qui sert à juger des textes de la même manière.
+= Test de non-régression : Petit examen que l’on repasse à chaque changement, pour vérifier qu’une ancienne erreur ne revient pas.
+
+# Le prototype en carton | 2
+
+Isaure sait maintenant que c’est possible. Mais Lambert saura-t-il s’en servir ? Edmond propose trois mois de développement pour le découvrir. Constance propose du carton, des ciseaux et une tarte. Le carton gagne. La tarte aussi.
+
+## Dessiner un écran en une heure
+
+On découpe un cadre dans une boîte. On dessine l’écran au feutre. On imprime de vraies photos de valises. Edmond, caché derrière le carton, joue la machine. Quand Lambert « appuie » sur une photo, Edmond glisse la feuille suivante.
+
+Cette méthode porte un joli nom : le **magicien d’Oz**. Dans l’histoire, le grand magicien n’est qu’un homme derrière un rideau. Ici aussi, avec des ciseaux et une part de tarte.
+
+| Ce que l’on apprend avec du carton | Ce que l’on n’apprend pas |
+| Où les yeux se posent | Si la machine est rapide |
+| Les mots que l’on ne comprend pas | Si le résultat est juste |
+| Ce que l’on cherche et qui manque | Si l’on s’en servira tous les jours |
+
+## Se taire et regarder
+
+La règle est difficile. On donne une tâche : « Voici une valise. Trouvez à qui elle est. » Puis l’on **se tait**. Si la personne hésite, on ne l’aide pas. On note. Dans la vraie vie, vous ne serez pas derrière elle.
+
+\`\`\`dialogue
+titre Lambert et le carton
+- Constance : Voici une valise. À qui est-elle ?
++ Lambert : Il y a cinq photos. Laquelle est la bonne ?
+- Constance : Que feriez-vous ?
++ Lambert : Je regarderais les roues. Je ne vois pas les roues.
+- Constance : Et ce nombre, 0,81 ?
++ Lambert : C'est le prix ?
+\`\`\`
+
+Deux découvertes en une minute. **Les roues** : il faut pouvoir agrandir. **Le score** : personne ne comprend « 0,81 ». On le remplacera par des mots : « très probable », « possible », « à vérifier ».
+
+## Cinq personnes suffisent presque
+
+On répète avec Wivine, Mme Bintz, un saisonnier et Rosita, qui n’a jamais cherché de valise et pose donc les meilleures questions. À la cinquième personne, on n’apprend presque plus rien de neuf. On corrige le carton, et l’on recommence avec trois autres.
+
+| Observation | Combien l’ont eue ? | Décision |
+| Veut agrandir la photo | 5 sur 5 | Oui, tout de suite |
+| Prend le score pour un prix, un âge ou une note | 4 sur 5 | Des mots, pas des nombres |
+| Cherche comment dire « aucune » | 4 sur 5 | Un grand bouton, toujours visible |
+| Voudrait une carte du monde | 1 sur 5 | Pas dans cette version |
+| Aimerait que l’écran dise merci | 1 sur 5 | On y réfléchit |
+
+Le bouton « **aucune des cinq** » n’était dans aucun plan. C’est pourtant le plus important. Sans lui, on oblige les gens à mentir à la machine, et la machine apprend des mensonges.
+
+!retenir Changer un carton prend trente secondes. Changer un programme prend trois semaines. Trompez-vous en carton.
+
+## Ce que l’on montre, et ce que l’on dit
+
+Attention aux compliments. « C’est très joli » n’est pas une information. Les gens sont gentils, surtout quand il y a de la tarte. On regarde **ce qu’ils font**, pas ce qu’ils disent. S’ils réussissent la tâche sans aide, l’écran est bon. S’ils disent que c’est joli en appuyant trois fois au mauvais endroit, il ne l’est pas.
+
+? Pendant l’essai, une personne hésite longtemps. Que faites-vous ?
++ Vous vous taisez, et vous notez où elle regarde
+~ Vous lui montrez le bouton
+~ Vous vous excusez pour l’écran
+~ Vous passez à la suivante
+> L’hésitation est le résultat. Si vous aidez, vous l’effacez.
+
+?! On vous demande un écran pour que les clients d’un garage suivent la réparation de leur voiture. Décrivez un essai en carton : la tâche donnée, les personnes, deux choses à observer.
+> **Tâche** : « Votre voiture est au garage depuis hier. Dites-moi quand vous pourrez la reprendre. » **Personnes** : cinq clients dans la salle d’attente, d’âges différents. **À observer** : trouvent-ils la date en moins de dix secondes ? Comprennent-ils les mots « contrôle final » et « pièce en commande » ? On ne demande pas s’ils aiment les couleurs.
+
+!scene À la fin de la journée, le carton est couvert de ratures, de flèches et de confiture. Edmond, qui a joué la machine pendant quatre heures, déclare qu’il comprend enfin ce que ressent un serveur.
+
+!retenir Un écran en carton, une vraie tâche, cinq personnes et beaucoup de silence. On y découvre les mots incompris et les boutons oubliés.
+
+= Magicien d’Oz : Essai où une personne cachée joue le rôle de la machine, pour observer les utilisateurs avant de construire.
+= Test d’utilisation : Observation d’une personne qui réalise une vraie tâche, sans qu’on l’aide.
+
+# La démonstration du vendeur | 2
+
+M. Flamel, de la société Vision Éclair, arrive avec un écran géant, un costume brillant et un sourire de série télévisée. Il pose une valise jaune sur la table. En une seconde, l’écran affiche un nom, un visage et un petit feu d’artifice. Hermine a les yeux qui brillent. Constance, elle, regarde la valise jaune. Il n’y en a que trois jaunes dans tout l’entrepôt.
+
+## Ce qu’une démonstration montre
+
+Une démonstration n’est pas un mensonge. C’est un **spectacle répété**. Elle montre ce que l’outil fait dans le meilleur cas. Il manque seulement les autres cas : ceux du mardi.
+
+| Dans la démonstration | Dans l’entrepôt |
+| Une valise jaune | Quarante noires |
+| Une belle lumière | Une ampoule neuve, et trois mortes |
+| Une déclaration parfaite | « sac, bleu, urgent » |
+| M. Flamel, qui connaît chaque bouton | Un saisonnier, un 3 août |
+| Une réponse prête | Une réponse à trouver |
+
+## Six questions qui changent l’ambiance
+
+1. « Pouvez-vous essayer avec **ces vingt valises-là** ? » On les a préparées. Elles sont noires.
+2. « Que se passe-t-il quand il se trompe ? Montrez-nous une erreur. »
+3. « Sur combien d’exemples avez-vous mesuré ces 99 % ? Lesquels ? »
+4. « Quel client qui nous ressemble pouvons-nous appeler, sans vous ? »
+5. « Où vont nos photos, et servent-elles à entraîner votre produit ? »
+6. « Quel est le prix pour cinq mille valises, et pour vingt mille ? »
+
+La deuxième est la meilleure. Un bon fournisseur répond tout de suite : il connaît ses erreurs, il vit avec. Un moins bon dit : « Cela n’arrive pas. » Alors on sait.
+
+\`\`\`dialogue
+titre La question numéro deux
+- Constance : Montrez-nous une erreur.
++ M. Flamel : Notre taux d'erreur est négligeable.
+- Constance : Je voudrais en voir une, pour savoir la reconnaître.
++ M. Flamel : Eh bien… le mois dernier, il a pris un chien noir pour un sac de sport.
+- Constance : Merci. C'est la première chose que je crois depuis ce matin.
++ M. Flamel : Le chien allait bien.
+\`\`\`
+
+M. Flamel vient de gagner des points. C’est tout le paradoxe : **montrer une erreur donne confiance**.
+
+## Le même examen pour tous
+
+Constance ne se contente pas des réponses. Elle prête à Vision Éclair une copie de l’essai : cent valises, tirées au hasard, sans les réponses. Une semaine. La même épreuve que pour Isaure.
+
+| Candidat | Bonne valise dans les cinq | Remarque |
+| Bobby, la solution bête | 40 % | Gratuit |
+| Modèle d’Isaure | 83 % | Demande une équipe |
+| Vision Éclair | 79 % | Prêt en deux semaines, 2 400 € par mois |
+
+Surprise : le fournisseur n’est pas ridicule. Il est un peu en dessous, et l’écart est **plus petit que la marge d’erreur** sur cent valises. En revanche, il est prêt tout de suite. La décision entre acheter et construire n’est donc pas une question de fierté. Elle viendra au chapitre 54, avec les coûts.
+
+!attention N’envoyez jamais de vraies données personnelles pour un essai, sans contrat ni accord. Ici, les photos ne montrent aucun nom, les déclarations sont réécrites, et un papier signé promet l’effacement.
+
+? Un vendeur affirme que son outil ne se trompe jamais. Que faut-il en penser ?
++ Il ne connaît pas ses erreurs, ou il ne veut pas en parler
+~ L’outil est excellent
+~ Il faut signer vite
+~ Il ment forcément sur tout
+> Tout outil se trompe. Celui qui connaît ses erreurs peut vous aider à vivre avec.
+
+?! On vous montre un assistant qui résume des contrats. La démonstration utilise un contrat de deux pages, très bien rangé. Préparez trois documents à lui donner.
+> 1. Un contrat **long**, de soixante pages, avec des annexes. 2. Un contrat **scanné de travers**, avec un tampon sur une clause. 3. Un contrat qui se **contredit** : la page 3 dit trente jours, la page 41 dit soixante. On regarde surtout si l’outil signale la contradiction, ou s’il choisit en silence. Le silence est la mauvaise réponse.
+
+!scene En partant, M. Flamel admire Gérard. « C’est un vrai ? » « C’est notre plus ancien client », répond Boniface. M. Flamel lui laisse une carte de visite. Au cactus.
+
+!retenir On ne juge pas un spectacle. On donne ses propres exemples, on demande à voir une erreur, et l’on fait passer le même examen à tous les candidats.
+
+= Preuve sur données propres : Essai d’un fournisseur sur vos exemples, choisis par vous, avec vos critères.
+
+# Le fossé entre l’essai et le service | 2
+
+L’essai a réussi. Hermine demande, très naturellement : « Donc, c’est prêt ? » Isaure montre son ordinateur. Le programme démarre avec quatre commandes, dont une qu’elle seule connaît. Il s’arrête quand elle ferme l’écran pour déjeuner. « Presque », dit-elle.
+
+## Ce qui manque encore
+
+Entre un essai qui marche et un service que l’on utilise chaque jour, il y a un fossé. C’est là que tombent beaucoup de projets. Pas parce que c’est difficile, mais parce que personne ne l’avait **annoncé**.
+
+| Dans l’essai | Dans le service |
+| Isaure lance le programme | Il tourne seul, même la nuit |
+| 400 valises, une fois | 20 par jour, tous les jours |
+| Si cela plante, on relance | Si cela plante, quelqu’un est prévenu |
+| Tout le monde voit tout | Chacun voit ce qu’il a le droit de voir |
+| Une note, une fois | Une note, chaque semaine |
+| Un dossier sur un bureau | Le vieux logiciel, qu’il faut brancher |
+| Isaure est là | Isaure est en vacances |
+
+%barres Où part le travail, pour Médor : Données et photos 35 % > Branchement au logiciel 22 % > Écran et essais avec les gens 18 % > Modèle 10 % > Surveillance et sécurité 10 % > Documentation 5 %
+
+**Le modèle : un dixième.** Montrez cette ligne à la personne qui croit que tout est fini puisque « l’IA marche ».
+
+## Annoncer le fossé avant de le traverser
+
+Le malentendu est toujours le même. L’équipe dit : « L’essai est réussi. » La direction entend : « Le projet est réussi. » Il faut donc le dire **avant** l’essai, puis pendant, puis après, avec une image. Constance utilise celle de la cuisine.
+
+« Nous avons goûté la sauce. Elle est bonne. Maintenant, il faut ouvrir un restaurant. »
+
+| Goûter la sauce | Ouvrir le restaurant |
+| Une casserole | Une cuisine, des normes, un extracteur |
+| Un cuisinier | Une équipe, des horaires, des remplaçants |
+| Un ami qui goûte | Des clients, des allergies, une note en ligne |
+| 3 semaines | 6 mois |
+
+!retenir L’essai prouve que l’idée est bonne. Il ne construit rien. Prévoyez, dès la charte, dix fois le budget de l’essai pour la suite, et dites-le à voix haute.
+
+## Trois façons de rater le passage
+
+**Le musée.** On fait des essais, encore des essais. Tous réussissent, aucun n’ouvre. On les montre aux visiteurs. Cela s’appelle le purgatoire des pilotes. On en sort avec une règle : pas de nouvel essai tant que le précédent n’a pas été ouvert ou arrêté.
+
+**Le bricolage.** On met l’essai en service tel quel, « en attendant ». Deux ans plus tard, toute l’entreprise dépend d’un fichier sur l’ordinateur d’une personne qui a démissionné.
+
+**La cathédrale.** On recommence tout, parfait, immense. On ouvre dans trois ans, si les gens portent encore des valises.
+
+Le bon chemin est entre les trois : on reconstruit **proprement, mais petit**, et l’on ouvre à quelques personnes.
+
+? L’essai est réussi. Que dit Constance à la direction ?
++ « L’idée est bonne ; il reste environ neuf dixièmes du travail »
+~ « C’est terminé »
+~ « On ouvre lundi »
+~ « Il faut refaire dix essais »
+> Goûter la sauce n’est pas ouvrir un restaurant.
+
+?! Un stagiaire a créé, en deux semaines, un assistant qui répond aux questions des ressources humaines. Il marche très bien sur son ordinateur. Il part vendredi. Citez cinq choses à prévoir avant de l’ouvrir à tous.
+> 1. Une personne qui en répond après vendredi. 2. Un endroit où il tourne sans l’ordinateur du stagiaire. 3. Qui a le droit de poser quelles questions, et ce que l’on garde. 4. Une mesure régulière de la qualité, et une alerte. 5. Ce que l’on fait quand il se trompe, sur les congés par exemple. On ajoutera une sixième chose : un café avec le stagiaire, avant vendredi.
+
+!scene Hermine regarde le dessin de la casserole et du restaurant. « Combien, le restaurant ? » « C’est dans la charte », dit Constance. Hermine relit la charte. C’est bien là. Elle avait signé. Elle sourit : « Vous êtes agaçante. »
+
+!retenir Entre l’essai et le service, il reste l’essentiel du travail : brancher, protéger, surveiller, documenter. On l’annonce avant, pour ne pas décevoir après.
+
+= Mise en service : Passage d’un essai à un outil utilisé chaque jour, avec sa surveillance et son support. On dit aussi mise en production.
+= Purgatoire des pilotes : Situation où les essais réussis s’accumulent sans qu’aucun ne soit ouvert.
+
+# La porte | 2
+
+Lundi 27 janvier, 10 h. C’est la première porte. Constance a posé trois cartons sur la table : un vert, un orange, un rouge. Hermine demande s’il faut deviner quelque chose. « Non, dit Constance. Il faut décider. C’est plus rare. »
+
+## Une réunion qui ne sert qu’à cela
+
+Une **porte** est un moment prévu d’avance où l’on choisit : continuer, corriger, arrêter. Elle dure une heure. Elle ne sert pas à raconter le mois. Tout le monde a lu la page **avant**.
+
+| Minute | On fait |
+| 0 à 10 | On relit les critères signés, avant de regarder les résultats |
+| 10 à 25 | On regarde les résultats, critère par critère |
+| 25 à 45 | On parle de ce qui gêne |
+| 45 à 55 | Chacun lève un carton, **en même temps** |
+| 55 à 60 | Hermine décide, et l’on écrit la phrase |
+
+Pourquoi lever les cartons en même temps ? Parce que si Hermine parle en premier, tout le monde sera soudain d’accord avec elle.
+
+## Les résultats de Médor
+
+| Critère | Minimum | Résultat | Atteint ? |
+| Note globale | 80 % | 83 %, entre 79 et 87 | Probablement |
+| Chaque couleur | 70 % | La plus basse : 77 % | Oui |
+| Chaque langue | 70 % | Portugais : 65 % | Non |
+| Temps de réponse | 3 secondes | 1,4 seconde | Oui |
+| Donnée interdite affichée | 0 | 0 | Oui |
+
+Quatre sur cinq. Que faire ? La grille ne décide pas toute seule. Mais elle oblige à regarder la ligne qui dérange.
+
+Les cartons se lèvent : trois verts, deux orange. Un des oranges est à Mme Bintz. Elle a grandi à Differdange avec des voisins portugais. « Si l’outil marche moins bien pour eux, dit-elle, ils attendront plus longtemps que les autres. Vous trouvez cela normal ? »
+
+Personne ne trouve cela normal. La décision est écrite :
+
+« **Oui, à une condition.** On construit. Pour les déclarations en portugais, Médor affiche “à vérifier” et la recherche se fait à la main, jusqu’à un nouvel essai sur cent cas, avant le pilote. »
+
+## Trois réponses, pas quatre
+
+| Réponse | Elle veut dire | Elle contient toujours |
+| Oui | On ouvre le budget de l’étape suivante, **et seulement de celle-là** | La date de la prochaine porte |
+| Pas encore | Il manque une chose précise | Cette chose, et une date |
+| Non | On arrête ici | Ce que l’on a appris |
+
+La quatrième réponse, « on verra », n’existe pas. C’est un « oui » sans argent, ou un « non » sans courage.
+
+!attention « Pas encore » se dit une fois par porte. Deux fois, c’est un doute. Trois fois, c’est un « non » qui n’ose pas entrer.
+
+## L’argent déjà parti
+
+Supposons que l’essai ait échoué. Quelqu’un aurait dit : « On a déjà dépensé 4 500 €, on ne va pas s’arrêter là. » C’est humain. C’est aussi un piège, que l’on appelle le **coût irrécupérable**. L’argent est parti, que l’on continue ou non. Il ne compte plus. On regarde seulement devant.
+
+| Question piège | Bonne question |
+| « Combien a-t-on déjà mis ? » | « Combien faut-il encore mettre ? » |
+| « Que dira-t-on de nous ? » | « Que gagnera-t-on à partir d’aujourd’hui ? » |
+| « On y est presque, non ? » | « Le lancerait-on aujourd’hui, avec ce que l’on sait ? » |
+
+Plus le projet est ancien, plus la première question est forte. C’est pour cela que l’on met des portes **tôt**, quand on n’a encore presque rien à regretter.
+
+## Écrire la phrase
+
+À la fin, Constance lit la décision à voix haute et l’écrit devant tout le monde. Une phrase. Qui décide, quoi, à quelle condition, jusqu’à quand. Sinon, le lendemain, il y aura cinq décisions différentes, une par personne présente.
+
+? Quatre critères sur cinq sont atteints. Que fait-on ?
++ On discute du cinquième, et l’on décide en écrivant une condition
+~ On passe, quatre sur cinq est une bonne note
+~ On arrête, il en manque un
+~ On retire le cinquième critère
+> La grille éclaire la décision. Elle ne la prend pas à votre place.
+
+?! Un projet a coûté 70 000 €. Pour finir, il faut 50 000 € de plus. Il rapporterait ensuite 15 000 € par an pendant quatre ans. Un concurrent propose un outil équivalent pour 25 000 €, avec le même gain. Que faites-vous ?
+> On oublie les 70 000 €. Finir : 60 000 − 50 000 = **+10 000 €**. Acheter : 60 000 − 25 000 = **+35 000 €**. On arrête donc la construction et l’on achète. La phrase à prévoir : « Mais alors, nous avons perdu 70 000 € ! » Oui. Ils étaient perdus dans les deux cas. En continuant, on en perdrait 25 000 de plus.
+
+!scene Constance range les cartons. Hermine garde le rouge. « Je ne m’en suis pas servie », dit-elle. « Mais vous auriez pu, répond Constance. C’est pour cela que le vert vaut quelque chose. »
+
+!retenir Une porte, c’est une heure, des critères relus d’abord, des cartons levés ensemble et une phrase écrite. Le « non » doit être possible, sinon le « oui » ne veut rien dire.
+
+= Porte de décision : Réunion prévue d’avance où l’on choisit de continuer, de corriger ou d’arrêter.
+= Coût irrécupérable : Dépense déjà faite, qui ne revient pas et ne doit plus peser dans la décision.
+
+# Faire le point : le dossier d’essai | 2
+
+Trois semaines, un thermos, un carton plein de confiture et une ampoule. Constance rassemble ce que l’équipe sait. Dans un an, quelqu’un demandera : « Pourquoi avait-on décidé cela ? » Le dossier d’essai répondra. Il tient en deux pages, et le cactus ne figure que dans les annexes.
+
+## Le plan du dossier
+
+| Partie | Ce qu’elle contient | Médor, en bref |
+| 1. La question | Une phrase | Le propriétaire est-il dans les cinq propositions ? |
+| 2. Les critères | Signés avant | 80 %, 70 % par groupe, 3 secondes, 0 interdit |
+| 3. Les données | D’où elles viennent, leurs défauts | 400 valises au hasard, 30 % de photos sombres |
+| 4. Le résultat | Note, fourchette, groupes | 83 %, de 79 à 87, portugais à 65 |
+| 5. La comparaison | L’humain, la solution bête | Lambert 71, Bobby 40 |
+| 6. Les échecs | Rangés par cause | 29 sur 68 : la lumière |
+| 7. La décision | La phrase écrite | Oui, à une condition |
+| 8. Les leçons | Trois au plus | Lumière, guide des couleurs, bouton « aucune » |
+
+La sixième partie est celle que l’on relira. Elle dit où gagner des points. La huitième est celle que les **autres** liront : elle peut leur éviter les mêmes erreurs.
+
+## Dix contrôles avant de montrer un résultat
+
+1. La question tient-elle en une phrase ?
+2. La barre a-t-elle été écrite avant ?
+3. Les exemples ont-ils été tirés au hasard ?
+4. Ressemblent-ils au vrai travail ?
+5. L’enveloppe est-elle restée fermée ?
+6. A-t-on cherché les fuites ?
+7. A-t-on donné une fourchette, et pas seulement une note ?
+8. A-t-on regardé chaque groupe ?
+9. A-t-on comparé à une solution bête et à l’humain ?
+10. Peut-on refaire le calcul dans six mois ?
+
+!retenir Un résultat que l’on ne peut pas refaire est une anecdote. On garde le programme, les données, la date et la version du modèle.
+
+## Relier les mots
+
+\`\`\`schema
+titre Ce qui se passe dans un essai
+ESSAI (_essai, question, debut, fin, barre)
+VERSION (_version, #essai > ESSAI, modele, date)
+EXEMPLE (_exemple, #essai > ESSAI, groupe, bonne_reponse)
+REPONSE (_#version > VERSION, _#exemple > EXEMPLE, proposition, score)
+DECISION (_decision, #essai > ESSAI, reponse, condition, qui)
+\`\`\`
+
+Ce petit dessin se lit ainsi : un essai a plusieurs versions et plusieurs exemples. Chaque version donne **une réponse par exemple**. Et tout finit par une décision, avec un nom. Si l’on range les essais ainsi, on pourra comparer deux modèles un an plus tard, sans retrouver l’ordinateur d’Isaure.
+
+## Trois phrases à ne plus dire
+
+| Phrase | Pourquoi | À la place |
+| « Le modèle est bon à 83 % » | Sur quoi ? | « Sur 400 valises de l’an dernier, il propose le bon nom 83 fois sur 100 » |
+| « Ça marche » | Pour qui ? | « Ça marche, sauf en portugais et dans le noir » |
+| « On a fait un POC » | Et alors ? | « L’essai a répondu oui, à une condition » |
+
+? Que lit-on en premier dans un bon dossier d’essai ?
++ La question à laquelle l’essai répond
+~ Le nom du modèle
+~ La biographie de l’équipe
+~ Le budget de la phase suivante
+> Sans la question, la réponse n’a pas de sens.
+
+?! Voici un résultat : « Notre outil de tri du courrier atteint 91 %. » Écrivez cinq questions à poser avant d’y croire.
+> 1. 91 % de quoi : des courriers bien rangés, ou des services bien servis ? 2. Sur combien de courriers, choisis comment ? 3. La barre était-elle écrite avant ? 4. Que donne la règle la plus simple, comme « tout envoyer à l’accueil » ? 5. Y a-t-il une sorte de courrier où l’outil est très mauvais ? Une sixième, pour finir en beauté : pouvez-vous nous montrer une erreur ?
+
+!scene Constance referme le dossier. Sur la couverture, Lambert a collé une étiquette de bagage. À la ligne « destination », il a écrit : « Module 3 ».
+
+!retenir Une question, une barre, des exemples honnêtes, une fourchette, des groupes, une comparaison, une décision. Maintenant que c’est possible, il faut s’organiser.
+
+= Dossier d’essai : Document court qui garde la question, les critères, les résultats, les échecs et la décision d’un essai.
+= Reproductible : Se dit d’un résultat que l’on peut recalculer plus tard et retrouver identique.
+
+# Six chapeaux, dont un invisible | 3
+
+Constance a fait une liste de tout ce qu’il y a à faire. Elle tient sur le tableau, sur la fenêtre et sur une partie d’Edmond. Il faut maintenant des gens. Hermine demande combien. Constance répond par une autre question : « Quels rôles ? » On compte les chapeaux avant de compter les têtes.
+
+## Les rôles d’un projet d’IA
+
+| Rôle | Ce qu’il fait | Chez Boomerang |
+| Sponsor | Paie, tranche, protège | Hermine |
+| Responsable du produit | Dit ce qui est utile, et dans quel ordre | Mme Bintz |
+| Cheffe de projet | Relie, prévient, fait avancer | Constance |
+| Science des données | Prépare, entraîne, mesure | Isaure |
+| Informatique | Branche, protège, surveille | Edmond |
+| Métier | Essaie, corrige, raconte le vrai travail | Lambert et Wivine |
+
+Il existe un septième rôle, invisible : la personne qui **réfléchit aux gens qui ne sont pas là**. La vie privée, l’accessibilité, les langues oubliées. Le conseiller juridique le porte trois jours en tout. Le reste du temps, c’est la chaise vide.
+
+Une même personne peut porter deux chapeaux. Attention seulement à ceux qui se disputent sur la même tête. Le responsable du produit veut plus de choses. La cheffe de projet veut tenir la date. Quand c’est la même personne, l’une des deux gagne toujours, et l’on ne sait pas laquelle.
+
+## Pourquoi Mme Bintz, et pas Edmond ?
+
+Le chapeau de **responsable du produit** revient presque toujours, par réflexe, à l’informatique. C’est une erreur fréquente. Edmond sait ce qui est **faisable**. Mme Bintz sait ce qui est **utile**. C’est elle qui entend les voyageurs, dix fois par jour, dans quatre langues et trois humeurs.
+
+Elle a demandé une chose avant d’accepter : une demi-journée libérée, chaque mercredi. Sans temps, un rôle est une décoration.
+
+!retenir Donner un rôle sans donner de temps, c’est offrir un chien sans laisse, sans gamelle et sans jardin.
+
+## Combien de temps, vraiment ?
+
+\`\`\`feuille
+titre Le temps de chacun, sur trente semaines
+| Personne | Jours par semaine | Total des jours |
+| Constance | 3 | =B2*30 |
+| Isaure | 4 | =B3*30 |
+| Edmond | 2 | =B4*30 |
+| Mme Bintz | 0,5 | =B5*30 |
+| Lambert | 1 | =B6*30 |
+| Wivine | 1 | =B7*30 |
+| Hermine | 0,2 | =B8*30 |
+| Total | =SOMME(B2:B8) | =SOMME(C2:C8) |
+\`\`\`
+
+Plus de **350 jours** de travail. Aucune facture n’arrivera pour les trois quarts d’entre eux, car ce sont des salariés de la maison. Ils ont pourtant un prix : ce qu’ils ne feront pas pendant ce temps. On l’écrit dans le budget, au chapitre 51.
+
+## Les compétences qui manquent
+
+Personne n’a tout. On regarde ce qui manque, et l’on choisit entre quatre chemins.
+
+| Chemin | Quand | Exemple |
+| Former quelqu’un | On en aura besoin longtemps | Edmond apprend à surveiller un modèle |
+| Recruter | C’est le cœur du métier | Pas pour Médor |
+| Acheter des jours | Besoin fort et court | Un juriste, trois jours |
+| Demander de l’aide | On débute, et d’autres savent | La Luxembourg AI Factory, guichet d’aide aux entreprises |
+
+!attention Si une compétence n’existe que dans une tête, le projet tient à un rhume. Chaque semaine, Isaure explique une chose à Edmond. En échange, il lui montre l’imprimante. C’est un échange inégal, mais utile.
+
+? Qui doit décider de l’ordre des améliorations de l’outil ?
++ La personne qui représente le métier
+~ La personne la plus forte en technique
+~ Celle qui est arrivée en premier
+~ Personne, on vote chaque matin
+> Elle sait ce qui aide vraiment. La technique dit ensuite ce que cela coûte.
+
+?! Une petite entreprise de douze personnes veut un outil qui prévoit les stocks. Elle a un gérant, un magasinier et une comptable à mi-temps. Répartissez les chapeaux.
+> **Sponsor** : le gérant. **Responsable du produit** : le magasinier, qui voit les ruptures. **Cheffe de projet** : la comptable, si on lui retire autre chose. **Données et informatique** : une société extérieure, quelques jours, avec obligation d’expliquer. **Métier** : le magasinier encore. Le gérant ne prend pas le deuxième chapeau : il paierait et choisirait seul, et le magasinier se tairait.
+
+!scene Boniface demande s’il a un chapeau. Constance réfléchit. « Vous êtes responsable de la lumière. » Il rentre chez lui avec un titre.
+
+!retenir Comptez les rôles, puis les gens, puis leurs jours. Un rôle sans personne est un trou. Une personne sans temps aussi.
+
+= Responsable du produit : Personne du métier qui décide de ce qui est utile et de l’ordre des travaux. En anglais, “product owner”.
+= Chef de projet : Personne qui relie les gens, suit le temps et l’argent, et prévient quand quelque chose dérape.
+
+# La grille des quatre lettres | 3
+
+Mercredi, réunion. « Qui prévient les compagnies aériennes ? » demande Constance. Edmond regarde Mme Bintz. Mme Bintz regarde Alphonse. Alphonse regarde le plafond. Chacun était certain que l’autre l’avait fait. Personne n’a menti. Tout le monde a supposé.
+
+## Quatre verbes
+
+Pour chaque travail, on répond à quatre questions. En anglais, leurs initiales donnent **RACI**.
+
+| Lettre | Question | Combien de personnes ? |
+| R | Qui le **réalise** ? | Une ou plusieurs |
+| A | Qui en **répond** à la fin ? | Une seule, toujours |
+| C | Qui **conseille**, avant ? | Peu |
+| I | Qui est **informé**, après ? | Celles qui en ont besoin |
+
+La lettre A vient du mot anglais “accountable”. Traduisez-la par cette phrase : « Si cela n’est pas fait, qui vient m’expliquer pourquoi ? » Il faut **un** nom. Pas un service, pas une équipe, pas « nous ».
+
+## La grille de Médor
+
+| Travail | Réalise | Répond | Conseille | Informé |
+| Photographier les valises | Boniface et l’entrepôt | Boniface | Isaure | Constance |
+| Entraîner le modèle | Isaure | Isaure | Lambert | Edmond |
+| Relier au logiciel | Edmond | Edmond | Isaure | Mme Bintz |
+| Accepter le résultat | Lambert et Wivine | Mme Bintz | Isaure | Toute l’équipe |
+| Prévenir les compagnies | Alphonse | Constance | Le juriste | Hermine |
+| Parler à la délégation | Hermine | Hermine | Constance | Toute la maison |
+
+Lisez-la par **lignes**, pour trouver les trous : une ligne sans réponse, c’est un travail qui ne sera pas fait. Lisez-la ensuite par **colonnes**, pour trouver les noyés : si le même nom répond de tout, il ne répondra de rien.
+
+!attention La grille fait apparaître un détail gênant : c’est Mme Bintz, et non Isaure, qui accepte le résultat. Celui qui construit ne peut pas être celui qui dit « c’est bon ». On ne corrige pas sa propre dictée.
+
+## Les conseillers trop nombreux
+
+La colonne « Conseille » a tendance à grossir. Tout le monde aime conseiller. C’est agréable, et cela n’engage à rien. Chaque nom ajouté coûte une réunion, une attente et une virgule à changer.
+
+| Travail | Conseillers | Durée de la décision |
+| Couleur du bouton | 1 | Une heure |
+| Couleur du bouton | 4 | Deux jours |
+| Couleur du bouton | 11 | On n’a toujours pas de bouton |
+
+La colonne « Informé » a le défaut contraire. On y oublie ceux qui subiront la décision. Ici, les compagnies de transport ont appris le changement d’horaires par un chauffeur, qui l’a appris par un cactus. Enfin, c’est ce qu’il raconte.
+
+## Quand sortir la grille ?
+
+On ne la remplit pas pour chaque petite chose. Elle sert pour dix à quinze travaux importants, au début, puis chaque fois qu’une phrase revient : « Je croyais que c’était toi. » Cette phrase est la sonnette d’alarme du RACI.
+
+? Combien de personnes répondent d’un même travail ?
++ Une
+~ Deux, au cas où l’une serait malade
+~ Autant que nécessaire
+~ L’équipe entière
+> Si l’une est malade, on nomme une remplaçante. Mais à chaque instant, il y a un nom et un seul.
+
+?! Un restaurant change de carte. Remplissez les quatre colonnes pour deux travaux : « choisir les plats » et « imprimer la carte ». Personnages : la cheffe, le patron, la serveuse, l’imprimeur.
+> **Choisir les plats** : la cheffe réalise et répond ; le patron conseille (les prix) ; la serveuse est… plutôt **conseillère** aussi, car elle entend les clients ; l’imprimeur est informé. **Imprimer** : l’imprimeur réalise ; le patron répond, car c’est lui qui paie si le mot « saumon » a deux m ; la serveuse relit ; la cheffe est informée. L’erreur habituelle est d’oublier la serveuse.
+
+!scene La grille est affichée près de la machine à café. Quelqu’un a ajouté une ligne au stylo : « Arroser Gérard ». Réalise : tout le monde. Répond : personne. Constance corrige aussitôt. Un cactus peut tenir longtemps, mais pas une organisation pareille.
+
+!retenir Un travail, un nom qui en répond. On lit la grille en lignes pour trouver les trous, et en colonnes pour trouver les noyés.
+
+= RACI : Grille qui dit, pour chaque travail, qui réalise, qui répond, qui conseille et qui est informé.
+
+# Petite équipe, grandes lois | 3
+
+Le projet a trois semaines de retard. Hermine a une idée généreuse : « Je vous donne quatre personnes de plus. » Edmond sourit déjà. Constance pâlit. Elle vient de lire un livre de 1975, et elle connaît la fin.
+
+## La loi de Brooks
+
+Frederick Brooks dirigeait un énorme projet informatique. Il en a tiré une phrase célèbre : **ajouter des gens à un projet en retard le retarde encore**. Pourquoi ? Les nouveaux ne savent rien. Quelqu’un doit leur expliquer. Ce quelqu’un était justement celui qui avançait.
+
+Il y a une autre raison. Plus on est nombreux, plus il faut se parler.
+
+\`\`\`python
+import matplotlib.pyplot as plt
+
+personnes = list(range(2, 13))
+liens = [n * (n - 1) // 2 for n in personnes]
+fig, ax = plt.subplots(figsize=(6.8, 3))
+barres = ax.bar(personnes, liens, color=["#e8141c" if n > 7 else "#9ccbe8" for n in personnes], width=.7)
+ax.bar_label(barres, padding=2)
+ax.set_xticks(personnes)
+ax.set_yticks([])
+ax.spines[["top", "right", "left"]].set_visible(False)
+ax.set_xlabel("personnes dans l'équipe")
+ax.set_title("Conversations possibles : on double l'équipe, on quadruple le bruit", loc="left")
+plt.show()
+\`\`\`
+
+\`\`\`figure
+ia9/bruit_des_equipes
+À cinq, dix conversations possibles. À dix, quarante-cinq.
+\`\`\`
+
+Une équipe de cinq à neuf personnes est une bonne taille. Au-delà, on coupe en deux équipes, avec un but clair chacune. On dit parfois qu’une équipe doit pouvoir se nourrir avec deux pizzas. Avec Boniface, il en faut trois.
+
+## La loi de Conway
+
+En 1968, Melvin Conway a remarqué une chose étrange : **un logiciel finit par ressembler à l’organisation qui l’a construit**. Si trois services qui ne se parlent pas construisent un outil, l’outil aura trois morceaux qui ne se parlent pas.
+
+| Organisation | Outil obtenu |
+| Le guichet et l’entrepôt se disputent | Deux écrans, qui affichent deux nombres |
+| Un service par langue | Quatre formulaires différents |
+| Une équipe mélangée, dans une seule pièce | Un seul écran, que tout le monde comprend |
+
+Constance en tire une décision très concrète : pour la durée du projet, Isaure, Edmond, Wivine et Lambert s’installent **dans la même pièce**, deux jours par semaine. Le cactus aussi. Le bureau d’Edmond, au sous-sol, retrouve son calme.
+
+## Les quatre saisons d’une équipe
+
+Un psychologue, Bruce Tuckman, a décrit comment un groupe devient une équipe. Il passe par quatre saisons.
+
+%flux Les quatre saisons : On se découvre > On se dispute > On s’organise > On avance
+
+La deuxième saison surprend toujours. Tout allait bien, et soudain Edmond et Lambert ne se parlent plus, à propos d’un bouton. **C’est normal.** Les gens polis cachent leurs désaccords. Les gens qui commencent à se faire confiance les montrent. Il faut en parler, vite et simplement, et l’on passe à la troisième saison.
+
+Quand une personne arrive ou s’en va, l’équipe recule d’une saison. Voilà encore une raison de ne pas la changer toutes les trois semaines.
+
+!retenir Quand un projet est en retard, on n’ajoute pas des gens. On enlève du travail. C’est moins généreux, et beaucoup plus efficace.
+
+## Le droit de dire une bêtise
+
+Qu’est-ce qui rend une équipe bonne ? Pas seulement le talent. Des chercheuses comme Amy Edmondson ont montré l’importance de la **sécurité psychologique** : chacun peut poser une question naïve, avouer une erreur ou contredire la cheffe, sans être ridiculisé.
+
+Cela se construit avec de petits gestes. Le lundi, Constance commence par sa propre erreur de la semaine. Celle-ci : « J’ai promis le portugais pour mars. Je n’avais pas regardé. » Le silence se détend. Isaure avoue alors qu’elle a effacé un dossier. Il y avait une copie. Mais elle l’a dit, et c’est cela qui compte.
+
+? Un projet a deux mois de retard. Quelle décision aide le plus souvent ?
++ Retirer des choses du périmètre
+~ Doubler l’équipe
+~ Ajouter une réunion par jour
+~ Interdire les pauses
+> Moins de travail avec la même équipe. Les nouveaux ralentiraient d’abord tout le monde.
+
+?! Une équipe de six devient une équipe de neuf. Combien de conversations possibles en plus ? Que feriez-vous à la place ?
+> À six : 6 × 5 ÷ 2 = 15. À neuf : 9 × 8 ÷ 2 = 36. Il y en a **21 de plus**, soit plus du double. À la place, on peut créer un second petit groupe de trois avec un but séparé et un seul point de contact, ou garder six personnes et réduire le périmètre.
+
+!scene Hermine garde ses quatre personnes. Elle en prête une seule : une stagiaire qui note tout ce qui n’est écrit nulle part. Au bout d’un mois, c’est elle que l’on vient consulter.
+
+!retenir Une petite équipe, dans la même pièce, qui a le droit de se tromper. Les disputes de la deuxième saison sont un bon signe, si l’on en parle.
+
+= Loi de Brooks : Ajouter des personnes à un projet informatique en retard le retarde encore.
+= Loi de Conway : Un système finit par ressembler à la façon dont communiquent ceux qui l’ont construit.
+= Sécurité psychologique : Certitude, dans une équipe, que l’on peut parler franchement ou se tromper sans être humilié.
+
+# Prévisible, ou pas ? | 3
+
+Edmond aime les plans complets. On écrit tout, on suit la liste, on finit. Isaure préfère avancer et regarder. Ils se disputent depuis trois jours sur « la bonne méthode ». Constance leur demande de quel travail ils parlent. Edmond pense au câblage du guichet. Isaure pense au modèle. Ils ont raison tous les deux, mais pas en même temps.
+
+## Quatre sortes de problèmes
+
+Dave Snowden a proposé une carte pour choisir. Elle s’appelle **Cynefin**, un mot gallois que l’on prononce à peu près « keu-né-vine ». L’idée : la bonne méthode dépend du lien entre ce que l’on fait et ce qui arrive.
+
+| Le problème est… | Exemple | Comment on agit |
+| Clair | Changer une ampoule | On applique la recette |
+| Compliqué | Câbler un guichet | On demande à une experte, on fait un plan |
+| Complexe | Faire adopter Médor | On essaie, on regarde, on ajuste |
+| Chaotique | L’entrepôt est inondé | On agit d’abord, on réfléchit après |
+
+La différence entre **compliqué** et **complexe** est la plus utile du chapitre. Un avion est compliqué : avec assez d’experts, on le comprend entièrement. Un enfant est complexe : ce qui a marché hier ne marchera pas demain, et il vous regarde faire.
+
+## Deux grandes façons d’avancer
+
+| | En cascade | Par boucles |
+| Idée | On décide tout, puis on fait | On fait un peu, on regarde, on décide |
+| Convient à | Ce que l’on connaît bien | Ce que l’on découvre |
+| Montre un résultat | À la fin | Toutes les deux semaines |
+| Accepte un changement | Difficilement | C’est fait pour |
+| Danger | Livrer parfaitement la mauvaise chose | Tourner en rond, joyeusement |
+
+La **cascade** a mauvaise réputation. À tort. Pour déménager l’entrepôt, on veut un plan, une date et un camion. Personne ne veut déménager « par petites boucles ».
+
+## Médor mélange les deux
+
+Un projet d’IA contient presque toujours les deux sortes de travail. On choisit donc **par morceau**.
+
+| Morceau | Nature | Méthode |
+| Photographier 1 700 valises | Clair, long | Une liste et un compteur |
+| Relier au vieux logiciel | Compliqué | Un plan, une experte, un essai |
+| Entraîner le modèle | Complexe | Des boucles courtes, une question par boucle |
+| Dessiner l’écran | Complexe | Du carton, puis des boucles |
+| Installer les postes | Clair | Une date, un tournevis |
+
+On parle de méthode **hybride**. Le mot fait sérieux. Il veut dire : « on n’est pas idiot, on choisit selon le travail ». Le guide des professionnels du projet, le **PMBOK**, a pris le même chemin. Sa huitième édition, parue fin 2025, parle moins de recettes et davantage de principes à adapter.
+
+!retenir Ne demandez pas quelle méthode est la meilleure. Demandez si le morceau de travail est prévisible.
+
+## Les portes et les boucles
+
+Constance garde deux rythmes. Un rythme **court** : toutes les deux semaines, l’équipe montre ce qu’elle a fait. Un rythme **long** : à chaque porte, Hermine ouvre ou ferme le budget. Le premier permet d’apprendre. Le second permet de décider.
+
+%flux Les deux rythmes de Médor : Essai de 3 semaines > Porte 1 > Construction, par boucles > Porte 2 > Pilote de 8 semaines > Porte 3 > Déploiement par vagues
+
+? Quel travail convient le mieux à une méthode par boucles ?
++ Trouver comment les agents utiliseront l’outil
+~ Commander vingt lampes
+~ Payer les salaires
+~ Repeindre le hall
+> On ne le sait pas d’avance, et chaque essai apprend quelque chose. Pour les lampes, une liste suffit.
+
+?! Une école prépare a) la rentrée des classes et b) un nouveau cours avec un tuteur numérique. Quelle méthode pour chacune ? Pourquoi ?
+> **La rentrée** : cascade. La date est connue, la liste aussi, on la fait chaque année. **Le nouveau cours** : par boucles. On ne sait pas comment les élèves réagiront. On commence avec une classe et deux semaines, on regarde, on corrige. On garde tout de même une date de porte, par exemple Noël, pour décider si l’on continue.
+
+!scene Edmond et Isaure signent la paix. Il aura son plan pour le câblage, elle aura ses boucles pour le modèle. Lambert demande dans quelle case se trouve le café. Clair, répondent-ils ensemble.
+
+!retenir Clair : la recette. Compliqué : l’experte et le plan. Complexe : l’essai et la boucle. Chaotique : on ferme d’abord le robinet.
+
+= Cynefin : Carte qui classe les problèmes en clairs, compliqués, complexes ou chaotiques, pour choisir comment agir.
+= Méthode en cascade : Façon de mener un projet où l’on décide tout au début, puis l’on enchaîne les étapes.
+= Méthode hybride : Mélange de plan détaillé et de boucles courtes, choisi selon chaque partie du travail.
+
+# Deux semaines, puis on montre | 3
+
+Vendredi, 15 h. Isaure présente deux semaines de travail à quatre personnes debout dans l’entrepôt. Cela dure douze minutes. La moitié ne marche pas encore. Mme Bintz sort pourtant ravie : elle a **vu** quelque chose. C’est la première fois qu’un projet informatique lui montre autre chose qu’un calendrier.
+
+## Scrum, sans le jargon
+
+**Scrum** est un mot de rugby : la mêlée. C’est la méthode par boucles la plus répandue. Son guide officiel, écrit par Ken Schwaber et Jeff Sutherland, tient en une petite quinzaine de pages dans sa version de 2020. Il contient trois rôles, trois objets et quelques rendez-vous.
+
+| Rôle | En clair | Chez Médor |
+| Product Owner | Choisit l’ordre des travaux | Mme Bintz |
+| Scrum Master | Aide l’équipe à bien travailler, enlève les cailloux | Constance |
+| Developers | Tous ceux qui construisent | Isaure, Edmond, Wivine, Lambert |
+
+Une boucle s’appelle un “sprint”. Le mot est mal choisi : on ne court pas. On marche, d’un pas régulier, sans s’arrêter au milieu pour changer de direction.
+
+## Les quatre rendez-vous
+
+| Rendez-vous | Quand | Durée | Question |
+| Préparer | Lundi matin | 2 heures au plus | Que peut-on finir, et dans quel but ? |
+| Faire le point | Chaque jour | 15 minutes | Avance-t-on vers le but ? Qu’est-ce qui bloque ? |
+| Montrer | Dernier vendredi | 30 minutes | Qu’en pensez-vous ? |
+| S’améliorer | Juste après | 45 minutes | Que change-t-on dans notre façon de travailler ? |
+
+Le point quotidien n’est **pas** un rapport à la cheffe. L’équipe se parle à elle-même. Si tout le monde regarde Constance en parlant, elle va chercher un café. Quand elle revient, ils se parlent entre eux. C’est sa technique préférée, et elle dort très mal.
+
+!attention Une réunion de quinze minutes ne dure pas quarante minutes. Si une discussion commence, on dit : « Vous deux, après. » La formule est simple, et elle rend les gens très heureux.
+
+## Montrer, pas raconter
+
+La démonstration du vendredi suit une règle stricte : **pas de diapositives**. On montre la chose, même laide, sur une vraie valise. Mme Bintz touche l’écran elle-même.
+
+\`\`\`dialogue
+titre Vendredi, 15 h 06
+- Isaure : Voici la valise 212. Médor propose cinq noms.
++ Mme Bintz : Je peux cliquer ?
+- Isaure : Oui. Le troisième bouton ne marche pas encore.
++ Mme Bintz : Pourquoi le nom est-il plus petit que le numéro ? C'est le nom que je lis au téléphone.
+- Isaure : Je n'y avais pas pensé.
++ Mme Bintz : C'est pour cela que je suis là.
+\`\`\`
+
+Cette remarque vaut deux semaines de travail. Elle arrive **maintenant**, et non en août.
+
+## Ce que veut dire « fini »
+
+L’équipe s’est fâchée une fois sur ce mot. Edmond disait « fini » quand son programme tournait. Isaure, quand il était vérifié. Lambert, quand il pouvait s’en servir. Ils ont donc écrit une définition, affichée au mur.
+
+\`\`\`texte
+titre « Fini » veut dire :
+1. Cela marche sur une vraie valise.
+2. Une autre personne l'a essayé.
+3. Aucune donnée interdite n'apparaît.
+4. Une ligne explique comment s'en servir.
+5. On sait revenir en arrière.
+\`\`\`
+
+Si l’une des cinq lignes manque, ce n’est pas fini. C’est commencé. Il n’y a pas de troisième état.
+
+? À quoi sert la démonstration de fin de boucle ?
++ À recevoir l’avis de ceux qui se serviront de l’outil
+~ À prouver que l’on a travaillé
+~ À présenter le calendrier
+~ À répéter pour le salon
+> Un avis reçu après deux semaines coûte deux semaines. Reçu après six mois, il en coûte six.
+
+?! Votre équipe fait un point quotidien de 40 minutes, où chacun parle au chef. Proposez trois changements.
+> 1. On se tient **debout**, devant le mur des travaux, et l’on part des cartes, pas des personnes. 2. Chaque discussion de plus de deux minutes devient un « après », avec seulement ceux qu’elle concerne. 3. Le chef parle en dernier, ou ne vient qu’un jour sur deux. On mesure pendant deux semaines. Une réunion plus courte de 25 minutes, à six personnes, rend douze heures par semaine.
+
+!scene Le lundi suivant, le nom est plus gros que le numéro. Mme Bintz ne dit rien, mais elle le montre à sa collègue. C’est ainsi que les outils commencent à vivre.
+
+!retenir Des boucles de même durée, quelque chose à toucher à la fin, et une définition écrite du mot « fini ». Le reste est du vocabulaire.
+
+= Scrum : Méthode par boucles courtes, avec trois rôles et quelques rendez-vous fixes.
+= Sprint : Boucle de travail de durée fixe, d’un mois au plus, qui finit par quelque chose que l’on peut montrer.
+= Définition de fini : Liste écrite de ce qui doit être vrai pour qu’un travail soit considéré comme terminé.
+
+# Une seule liste, et des petites histoires | 3
+
+Il existe quatre listes de choses à faire. Celle d’Edmond est dans un logiciel. Celle d’Isaure est dans sa tête. Celle de Mme Bintz est au dos d’une facture. La quatrième est inconnue, mais tout le monde en parle. Constance les fusionne. Il en sort cent douze lignes et un numéro de plombier.
+
+## Une liste, un ordre
+
+La liste unique s’appelle le “backlog” : la réserve de travail. Deux règles seulement. Il n’y en a **qu’une**. Elle est rangée **du plus utile au moins utile**, sans ex æquo.
+
+« Sans ex æquo » est la règle qui fait mal. Tout le monde voudrait mettre trente lignes en « priorité 1 ». Mais si tout est prioritaire, rien ne l’est. Mme Bintz doit donc dire : celle-ci d’abord, celle-là ensuite. C’est son métier, et c’est pour cela qu’elle a son mercredi.
+
+## Écrire du point de vue de quelqu’un
+
+Chaque ligne raconte une petite histoire. On l’appelle un **récit utilisateur**.
+
+| Morceau | Exemple |
+| En tant que… | chercheuse, |
+| je veux… | agrandir les roues de la valise |
+| pour… | reconnaître un modèle sans me lever |
+
+La troisième partie est la plus importante. Sans elle, on construit un bouton. Avec elle, on comprend **pourquoi**, et l’on trouve parfois mieux qu’un bouton. Ici, Edmond propose de prendre directement une photo des roues. Plus besoin d’agrandir.
+
+## Comment saura-t-on que c’est bon ?
+
+Chaque récit porte deux ou trois **critères d’acceptation**, écrits avant de commencer.
+
+\`\`\`texte
+titre Récit 14 : dire « aucune des cinq »
+En tant que chercheur, je veux pouvoir dire qu'aucune proposition ne convient,
+pour ne pas être obligé de choisir une mauvaise réponse.
+
+C'est accepté si :
+- le bouton « Aucune des cinq » est visible sans faire défiler l'écran ;
+- un clic ouvre la recherche à la main, avec la valise déjà choisie ;
+- le cas est enregistré, pour qu'Isaure le regarde le vendredi.
+\`\`\`
+
+N’importe qui peut vérifier ces trois lignes, même Boniface, même un vendredi.
+
+## Couper en tranches, comme un gâteau
+
+Un récit trop gros ne se finit pas en deux semaines. On le coupe. Mais il y a deux façons de couper un gâteau.
+
+| Façon | On livre… | On peut goûter ? |
+| Par couches | D’abord la base de données, puis le programme, puis l’écran | Non, pas avant la fin |
+| Par tranches | Une petite recherche complète, pour les valises bleues | Oui, tout de suite |
+
+On coupe **par tranches**. Chaque morceau contient un peu de tout, et quelqu’un peut s’en servir. Livrer seulement la crème, c’est amusant une fois.
+
+## Choisir l’ordre
+
+Pour ranger, Mme Bintz se pose trois questions. Est-ce que cela aide beaucoup ? Est-ce que cela lève un doute ? Est-ce que c’est petit ? Un petit travail très utile passe toujours devant un grand travail très utile.
+
+\`\`\`feuille
+titre Utilité divisée par effort
+| Récit | Utilité | Jours | Rapport |
+| Dire « aucune des cinq » | 9 | 2 | =B2/C2 {n1} |
+| Agrandir les photos | 7 | 1 | =B3/C3 {n1} |
+| Statistiques du mois | 3 | 5 | =B4/C4 {n1} |
+| Traduire en portugais | 8 | 6 | =B5/C5 {n1} |
+| Petit chien animé | 1 | 4 | =B6/C6 {n1} |
+\`\`\`
+
+Le rapport ne décide pas seul : le portugais est une condition signée à la porte. Il passe devant, même avec un rapport moyen. Un calcul propose. Une personne dispose.
+
+? Quelle ligne est un bon récit utilisateur ?
++ « En tant que guichetière, je veux voir le nom en grand, pour le lire au téléphone »
+~ « Améliorer la base de données »
+~ « Refaire l’écran »
+~ « En tant qu’utilisateur, je veux un bon outil »
+> Il y a une personne, une envie précise et une raison. La dernière phrase a la forme, mais pas le fond.
+
+?! Coupez en trois tranches utiles ce gros récit : « En tant que voyageuse, je veux suivre ma valise en ligne. »
+> 1. Je reçois un message quand la valise est retrouvée. 2. Je peux lire l’état de la recherche avec mon numéro de dossier. 3. Je peux modifier ma déclaration et ajouter une photo. Chaque tranche sert déjà à quelqu’un. Une mauvaise coupe serait : « créer la base », « créer l’écran », « relier les deux ».
+
+!scene Le petit chien animé est à la cent douzième place, juste avant le plombier. Edmond vérifie chaque lundi. Il ne perd pas espoir.
+
+!retenir Une seule liste, un seul ordre, des lignes qui disent pour qui et pourquoi. On coupe en tranches que l’on peut goûter.
+
+= Backlog : Liste unique et ordonnée de ce qui reste à faire, tenue par la personne qui représente le métier.
+= Récit utilisateur : Petite phrase qui dit qui a besoin de quoi, et pour quelle raison.
+= Critères d’acceptation : Conditions simples, écrites avant, qui permettent de dire si un travail est bon.
+
+# Le mur, et la vertu de finir | 3
+
+Le mur de la salle est couvert de cartes. Dix-sept sont dans la colonne « En cours ». Quatre personnes travaillent. Constance fait la division, puis s’assoit. Dix-sept choses commencées, et rien de fini depuis neuf jours. L’équipe n’a jamais été aussi occupée.
+
+## Voir le travail
+
+Un mur de cartes s’appelle souvent un **kanban**, un mot japonais qui veut dire « étiquette ». On y voit tout d’un coup d’œil : ce qui attend, ce qui avance, ce qui coince.
+
+\`\`\`mur
+titre Le mur de Médor, un mardi
+colonne À faire | Traduire en portugais : Wivine | Message des 48 heures : Edmond | Statistiques du mois
+colonne En cours (3) | Bouton « aucune » : Edmond | ! Lien avec le logiciel : Edmond | Photos des noires : Isaure
+colonne À vérifier (2) | Agrandir les photos : Mme Bintz
+colonne Fini | Nom en grand | Lampe du tapis
+note Entre parenthèses : le nombre de cartes permises. En rouge : une carte bloquée.
+\`\`\`
+
+La carte rouge est la première que l’on regarde le matin. Le lien avec le logiciel attend un mot de passe depuis six jours. **Personne n’est en retard. Le travail, si.** On s’intéresse aux cartes qui ne bougent pas, et non aux gens qui ne courent pas.
+
+## La limite
+
+Sous le mot « En cours », il y a un trois. C’est la **limite**. Si trois cartes sont là, on n’en commence pas une quatrième. On aide à en finir une.
+
+Au début, c’est insupportable. Edmond a fini sa carte, il est libre, et il n’a pas le droit d’en prendre une autre ? Non. Il va voir qui est bloqué. La phrase affichée au mur dit : « **Arrêtons de commencer, commençons à finir.** »
+
+## Pourquoi cela va plus vite
+
+Il existe une loi toute simple, démontrée par John Little en 1961. Le temps qu’un travail met à traverser le mur dépend du nombre de travaux en cours.
+
+\`\`\`feuille
+titre La loi de Little, sur le mur
+| Situation | Cartes en cours | Cartes finies par semaine | Attente, en semaines |
+| Avant la limite | 17 | 3 | =B2/C2 {n1} |
+| Limite à 9 | 9 | 3 | =B3/C3 {n1} |
+| Limite à 6 | 6 | 3 | =B4/C4 {n1} |
+| Limite à 6, et moins de sauts d'un sujet à l'autre | 6 | 4 | =B5/C5 {n1} |
+\`\`\`
+
+Avec dix-sept cartes ouvertes, chacune met presque **six semaines** à sortir. Avec six, deux semaines. L’équipe ne travaille pas plus vite. Elle attend moins. Et comme elle change moins de sujet, elle finit même un peu plus de cartes.
+
+C’est la caisse du supermarché. Si trente chariots entrent dans la file, la caissière n’y peut rien : tout le monde attend.
+
+!retenir Pour livrer plus tôt, commencez moins de choses à la fois. C’est gratuit, immédiat, et cela demande un courage étonnant.
+
+## Trois nombres à suivre
+
+| Nombre | Il répond à… | Alerte |
+| Temps de traversée | Combien de temps pour finir une carte ? | Il s’allonge depuis trois semaines |
+| Cartes finies par semaine | À quel rythme avance-t-on ? | Il tombe à zéro |
+| Âge de la plus vieille carte | Qu’est-ce qu’on n’ose pas regarder ? | Elle a fêté son anniversaire |
+
+Le deuxième permet aussi de **prévoir**. S’il reste 24 cartes et que l’équipe en finit trois par semaine, il faut environ huit semaines. Aucune estimation compliquée n’a été nécessaire. Le mur a répondu tout seul.
+
+? L’équipe a six cartes en cours, pour une limite de six. Une personne se libère. Que fait-elle ?
++ Elle aide à finir ou à débloquer une carte ouverte
+~ Elle en commence une septième
+~ Elle rentre chez elle
+~ Elle change la limite
+> La limite sert justement à ce moment-là : elle pousse à finir.
+
+?! Une équipe a 30 dossiers ouverts et en termine 5 par semaine. Combien de temps un nouveau dossier attend-il ? Que se passe-t-il si l’on descend à 10 dossiers ouverts, au même rythme ?
+> 30 ÷ 5 = **6 semaines**. Avec 10 dossiers ouverts : 10 ÷ 5 = **2 semaines**. Pendant quelque temps, on n’ouvre pas de nouveaux dossiers, et des gens protesteront : « Le mien n’est pas commencé ! » On leur répond la vérité : « Il attendra moins longtemps, et sur une chaise plus confortable. »
+
+!scene Un mois plus tard, le mur est à moitié vide. Un visiteur demande si l’équipe manque de travail. « Non, dit Lambert. Elle le finit. » Il a l’air de découvrir le mot.
+
+!retenir On montre le travail, on limite ce qui est en cours, on débloque les cartes rouges d’abord. Être occupé n’est pas avancer.
+
+= Kanban : Façon de montrer le travail avec des cartes et des colonnes, en limitant le nombre de cartes en cours.
+= Loi de Little : Temps d’attente moyen = travaux en cours divisés par travaux finis par semaine.
+
+# Découper l’ouvrage | 3
+
+« Faire Médor. » C’est ce que dit le calendrier d’Hermine, sur une bande bleue de huit mois. Constance la regarde longtemps. On ne peut ni confier cette bande à quelqu’un, ni l’estimer, ni la finir un mardi. Elle prend des ciseaux.
+
+## De l’éléphant aux bouchées
+
+On découpe un projet comme une maison : le toit, les murs, la plomberie. Puis chaque morceau en morceaux plus petits. En anglais, ce dessin s’appelle “work breakdown structure”, ou **WBS**. En français, on dit : structure de découpage.
+
+\`\`\`texte
+titre Le découpage de Médor
+MÉDOR
+1. Conduite du projet
+   1.1 Charte et portes
+   1.2 Points avec la délégation
+2. Données
+   2.1 Photos de 1 700 valises
+   2.2 Déclarations relues dans quatre langues
+   2.3 Guide des couleurs
+3. Modèle
+   3.1 Entraînement
+   3.2 Essai sur 400 valises
+   3.3 Essai en portugais, sur 100 cas
+4. Outil
+   4.1 Écran des cinq propositions
+   4.2 Lien avec le vieux logiciel
+   4.3 Message automatique des 48 heures
+5. Guichet et entrepôt
+   5.1 Postes, lampes, places
+   5.2 Formation
+   5.3 Pilote et déploiement
+6. Surveillance
+   6.1 Mesures chaque semaine
+   6.2 Retour en arrière
+\`\`\`
+
+Remarquez les mots. Ce sont des **choses**, et non des actions vagues. « Écran des cinq propositions », et pas « travailler sur l’écran ». Une chose est là, ou elle n’est pas là. Une action peut durer toute une vie.
+
+## Trois règles de découpe
+
+| Règle | Elle évite |
+| Tout y est : la somme des morceaux fait le projet entier | La formation que l’on avait oubliée |
+| Rien n’y est deux fois | Deux personnes qui font le même écran |
+| On s’arrête quand un morceau prend entre un jour et deux semaines | Des lignes de dix minutes, ou de quatre mois |
+
+La première est la plus précieuse. Ce qui n’est pas dans le dessin ne sera ni payé, ni planifié, ni fait. Et quelqu’un demandera, la veille de l’ouverture : « Au fait, qui apporte les prises ? »
+
+!attention Les morceaux oubliés sont toujours les mêmes : la formation, la reprise des anciennes données, la documentation, la surveillance, l’arrêt de l’ancien outil. Aucun n’est amusant. Tous sont obligatoires.
+
+## La fiche d’un morceau
+
+Chaque morceau du dernier étage reçoit une fiche de cinq lignes.
+
+| Ligne | Exemple : le guide des couleurs |
+| Ce que l’on obtient | Deux pages avec vingt photos |
+| Qui en répond | Lambert |
+| C’est fini quand | Deux personnes classent 50 valises et sont d’accord 45 fois |
+| Il faut avant | Les cinquante photos |
+| Durée estimée | 3 jours |
+
+La troisième ligne vous rappelle quelque chose : ce sont les critères d’acceptation du chapitre 43. Le vocabulaire change selon les métiers. L’idée est la même : **on dit « fini » avant de dire « commence »**.
+
+## Découpage ou liste ?
+
+Faut-il choisir entre ce dessin et la liste ordonnée du chapitre 43 ? Non. Ils répondent à deux questions.
+
+| | Le découpage | La liste ordonnée |
+| Question | Qu’est-ce qui fait partie du projet ? | Que fait-on d’abord ? |
+| Change | Rarement, avec l’accord du sponsor | Chaque semaine |
+| Sert à | Estimer, payer, ne rien oublier | Avancer |
+
+On découpe tout, grossièrement. On détaille seulement **ce qui arrive bientôt**. Détailler en janvier l’affiche que l’on collera en septembre, c’est du coloriage.
+
+? Quel morceau est bien écrit ?
++ « Guide des couleurs, deux pages, vingt photos »
+~ « Réfléchir aux couleurs »
+~ « Améliorer la qualité »
+~ « Travailler avec Lambert »
+> On saura dire s’il est là. Les trois autres peuvent durer toujours.
+
+?! Découpez en trois à cinq blocs, puis en petits morceaux, ce projet : « Ouvrir un distributeur automatique de croissants dans une gare. » N’oubliez pas les morceaux ennuyeux.
+> **1. Lieu** : autorisation de la gare, prise électrique, assurance. **2. Machine** : achat, livraison, essai de paiement. **3. Croissants** : boulanger, horaires de livraison, ce que l’on fait des invendus. **4. Usage** : affichage, allergènes, numéro à appeler en cas de panne. **5. Surveillance** : hygiène, relevé des ventes, réparation. Les morceaux ennuyeux sont l’assurance, les allergènes, les invendus et les pannes. Ce sont eux qui font fermer les distributeurs.
+
+!scene La bande bleue d’Hermine est devenue dix-huit petits cartons. Elle en prend un au hasard : « Prises électriques ». « Cela existe vraiment, dans un projet d’intelligence artificielle ? » Edmond rit pendant une minute entière.
+
+!retenir On découpe en choses que l’on peut montrer, sans oubli ni double. Ce qui n’est pas dessiné ne sera pas fait.
+
+= Structure de découpage : Dessin qui partage un projet en morceaux de plus en plus petits, sans rien oublier. En anglais, “WBS”.
+= Livrable : Chose concrète qu’un projet doit remettre, et que l’on peut vérifier.
+
+# Estimer à plusieurs | 3
+
+« Combien de temps pour relier Médor au vieux logiciel ? » Edmond répond : « Trois semaines. » Constance note. Puis elle pose une deuxième question : « Et si cela se passe mal ? » Edmond regarde ses chaussures. « Douze. » Voilà une information que la première réponse cachait très bien.
+
+## Pourquoi nous sommes trop optimistes
+
+Ce n’est pas de la paresse, ni du mensonge. Daniel Kahneman et Amos Tversky ont donné un nom à ce défaut en 1979 : l’**erreur de planification**. Quand nous imaginons un travail, nous voyons le film où tout va bien. Nous ne voyons pas la grippe, la panne et le mot de passe perdu. Pourtant, il se passe **toujours** quelque chose. Seulement, nous ne savons pas quoi.
+
+Le plus étonnant : savoir que l’on a ce défaut ne le guérit pas. Il faut donc une méthode.
+
+## Trois nombres au lieu d’un
+
+On demande trois durées : si tout va **bien**, le plus **probable**, si tout va **mal**. Puis on fait une moyenne où le probable compte quatre fois. C’est la méthode **PERT**, née dans les années 1950 pour un très gros programme militaire. Elle marche aussi pour les valises.
+
+\`\`\`feuille
+titre Trois nombres pour chaque tâche, en semaines
+| Tâche | Bien | Probable | Mal | Moyenne PERT |
+| Photographier les valises | 4 | 6 | 12 | =(B2+4*C2+D2)/6 {n1} |
+| Entraîner Médor | 3 | 4 | 9 | =(B3+4*C3+D3)/6 {n1} |
+| Relier au logiciel | 3 | 5 | 12 | =(B4+4*C4+D4)/6 {n1} |
+| Mener le pilote | 8 | 8 | 10 | =(B5+4*C5+D5)/6 {n1} |
+\`\`\`
+
+Toutes les moyennes sont **au-dessus** du probable. C’est normal : une tâche peut difficilement finir trois semaines plus tôt, mais elle peut très bien finir six semaines plus tard. Le retard a de la place. L’avance n’en a pas.
+
+!retenir La question la plus utile n’est pas « combien de temps ? ». C’est « et si cela se passe mal ? ». Puis : « Qu’est-ce qui le ferait mal se passer ? »
+
+## Le jeu de cartes
+
+Quand on estime à voix haute, le premier qui parle gagne. Tout le monde s’aligne sur lui. Pour l’éviter, on joue avec des cartes. On l’appelle le “planning poker”.
+
+1. On lit la tâche.
+2. Chacun choisit une carte, **cachée** : 1, 2, 3, 5, 8, 13 jours.
+3. On retourne les cartes ensemble.
+4. Le plus petit et le plus grand s’expliquent.
+5. On rejoue, une fois.
+
+Voici le tour sur « Traduire les écrans en portugais ».
+
+| Joueur | Premier tour | Sa raison | Deuxième tour |
+| Isaure | 2 | « Il y a cent mots » | 5 |
+| Edmond | 3 | « Ce sont des fichiers de texte » | 5 |
+| Wivine | 13 | « Les noms des couleurs changent d’une région à l’autre » | 8 |
+| Lambert | 5 | « Il faut quelqu’un pour relire » | 5 |
+
+Le trésor n’est pas le nombre 5. C’est la phrase de Wivine. Sans le jeu, elle se serait tue, et l’on aurait découvert le problème au guichet, devant une dame très polie qui cherche une valise « bordeaux ».
+
+## Quatre pièges
+
+| Piège | On l’entend | Réponse |
+| L’ancre | « Trois semaines, c’est cela ? » | On ne donne jamais un nombre avant de demander |
+| La négociation | « Vous pouvez faire mieux ? » | On change le travail, pas l’estimation |
+| La fausse précision | « 17,4 jours » | « Entre trois et cinq semaines » |
+| La promesse | « Vous aviez dit trois ! » | Une estimation n’est pas un engagement |
+
+Le deuxième piège est le plus grave. Quand la cheffe discute une estimation comme un prix au marché, les gens apprennent vite. La fois suivante, ils gonflent le nombre. Elle rabat. Ils gonflent davantage. À la fin, plus personne ne sait rien.
+
+? Pourquoi retourne-t-on les cartes en même temps ?
++ Pour que personne ne copie le premier qui parle
+~ Pour aller plus vite
+~ Pour garder le secret
+~ Pour désigner un gagnant
+> L’avis du premier devient une ancre. On veut quatre avis, pas un avis et trois échos.
+
+?! Une tâche prend 2 jours si tout va bien, 4 jours normalement, 15 jours si tout va mal. Calculez la moyenne PERT. Que faire, surtout, avant de commencer ?
+> (2 + 4 × 4 + 15) ÷ 6 = 33 ÷ 6 = **5,5 jours**. Mais le vrai signal est l’écart entre 2 et 15. On demande : « Que se passe-t-il, dans les 15 jours ? » Si la réponse est « le fournisseur ne répond pas », on l’appelle **aujourd’hui**. Une grande fourchette n’est pas une mauvaise estimation. C’est une question qui n’a pas été posée.
+
+!scene Hermine essaie le jeu, pour voir. On lui demande combien dure une réunion de direction. Elle pose une heure. Alphonse pose trois. Ils se regardent. Une semaine plus tard, il y a une horloge dans la salle.
+
+!retenir Trois nombres plutôt qu’un, des cartes cachées, et l’on écoute le plus petit et le plus grand. Le désaccord est l’information.
+
+= Erreur de planification : Tendance à croire que le travail ira plus vite qu’il n’ira, même quand on a déjà vu le contraire.
+= Méthode PERT : Façon d’estimer avec trois durées (bien, probable, mal), dont on fait une moyenne qui donne plus de poids à la durée probable.
+= Planning poker : Jeu de cartes où chacun estime en secret, puis explique les écarts.
+
+# Regarder les projets des autres | 3
+
+Constance a fini son planning. Il est beau. Alphonse pose une question vexante : « Et les autres projets, dans le secteur, ils ont mis combien de temps ? » Constance allait répondre que Médor est différent. Elle s’arrête. Tout le monde dit cela. C’est même la seule chose que tous les projets ont en commun.
+
+## Le regard de l’intérieur, le regard de l’extérieur
+
+Il y a deux manières de prévoir. De l’**intérieur**, on additionne ses propres tâches. De l’**extérieur**, on oublie les détails et l’on demande : « Qu’est-il arrivé aux projets **du même genre** ? »
+
+Imaginez un couple devant la mairie. De l’intérieur, leur mariage durera toujours. De l’extérieur, les statistiques sont plus réservées. Les deux regards sont utiles. Mais, pour choisir un appartement, on regarde aussi le second.
+
+Une fédération professionnelle prête à Boomerang une liste de soixante projets de même taille. Pour chacun : les jours prévus et les jours réels.
+
+\`\`\`python
+import pandas as pd
+
+p = pd.read_csv("projets.csv", sep=";")
+p["retard"] = p["reel"] / p["prevu"] - 1
+
+print("À l'heure ou en avance :", (p["retard"] <= 0).sum(), "sur", len(p))
+print("Plus de moitié en retard :", (p["retard"] > .5).sum())
+for q, nom in [(.5, "Un projet sur deux dépasse de"),
+               (.8, "Un sur cinq dépasse de"),
+               (.9, "Un sur dix dépasse de")]:
+    print(f"{nom} {p['retard'].quantile(q):.0%} ou plus")
+pire = p.loc[p["retard"].idxmax()]
+print(f"Le pire : {pire['prevu']:.0f} jours prévus, {pire['reel']:.0f} réels")
+\`\`\`
+
+\`\`\`resultat
+À l'heure ou en avance : 10 sur 60
+Plus de moitié en retard : 7
+Un projet sur deux dépasse de 14% ou plus
+Un sur cinq dépasse de 30% ou plus
+Un sur dix dépasse de 53% ou plus
+Le pire : 121 jours prévus, 324 réels
+\`\`\`
+
+Dix projets sur soixante ont tenu leur date. Les dix chefs de projet étaient sûrement très fiers. Les cinquante autres aussi, au début.
+
+\`\`\`python
+import matplotlib.pyplot as plt
+
+fig, ax = plt.subplots(figsize=(6.8, 3.1))
+x = (p["retard"] * 100).clip(upper=100)
+_, bornes, barres = ax.hist(x, bins=range(-10, 111, 10), color="#9ccbe8", edgecolor="white")
+for b, g in zip(barres, bornes):
+    if g >= 50:
+        b.set_color("#e8141c"); b.set_edgecolor("white")
+ax.axvline(0, color="#5b616b", lw=1)
+ax.annotate("sept projets\\ntrès en retard", (75, 4.4), ha="center", color="#b30d13")
+ax.set_xticks([0, 20, 40, 60, 80, 100], ["à l'heure", "+20 %", "+40 %", "+60 %", "+80 %", "+100 %\\net plus"])
+ax.set_yticks([0, 5, 10, 15])
+ax.set_ylabel("projets")
+ax.spines[["top", "right"]].set_visible(False)
+ax.set_title("Presque personne n'est en avance, et la queue est longue", loc="left")
+plt.show()
+\`\`\`
+
+\`\`\`figure
+ia9/retards_des_autres
+Soixante projets de la même taille. Le retard n'a pas de plafond.
+\`\`\`
+
+Regardez la forme. À gauche, un mur : on n’est presque jamais en avance. À droite, une longue **queue** : quelques projets doublent, ou pire. Bent Flyvbjerg et ses collègues ont étudié plus de cinq mille projets informatiques et trouvé la même forme. Le danger n’est pas le petit dépassement moyen. Ce sont les quelques projets qui explosent.
+
+## S’en servir
+
+La méthode porte un nom un peu lourd : la prévision par **classe de référence**. Elle tient en trois gestes.
+
+| Geste | Pour Médor |
+| Choisir les projets semblables | Soixante projets, même taille, même secteur |
+| Regarder leur dépassement | Un sur cinq dépasse de 30 % ou plus |
+| Corriger son propre plan | 26 semaines × 1,30 = environ 34 semaines |
+
+Constance avait calculé 26 semaines en additionnant ses tâches. Le regard extérieur dit : si vous voulez avoir quatre chances sur cinq de tenir la date, annoncez **34 semaines**. Elle avale son café de travers. Mais elle garde le nombre.
+
+!attention Choisissez la liste **avant** de regarder les résultats. Sinon, on retire un projet, « il était spécial », puis un autre. À la fin, il ne reste que trois projets parfaits, dont un imaginaire.
+
+## Et si l’on n’a pas de liste ?
+
+| Ce que vous avez | Ce que vous pouvez faire |
+| Vos cinq derniers projets | Comparer prévu et réel, même grossièrement |
+| Aucun projet | Appeler trois entreprises qui ont fait la même chose |
+| Un fournisseur | Demander ses dix derniers chantiers, et non ses trois plus beaux |
+| Rien du tout | Ajouter au moins un tiers, et l’écrire en toutes lettres |
+
+Cinq projets suffisent à apprendre quelque chose. Chez Boomerang, Alphonse a retrouvé les trois derniers dans les classeurs. Tous en retard. Le comptoir neuf a mis le double. On l’appelle encore « le nouveau comptoir ». Il a six ans.
+
+? Que veut dire « regard extérieur » ?
++ Partir de ce qui est arrivé à des projets semblables
+~ Demander l’avis d’un passant
+~ Confier le projet à un cabinet
+~ Regarder par la fenêtre
+> On quitte ses détails pour regarder les statistiques des autres. Puis on revient à son plan, et on le corrige.
+
+?! Votre plan dit 40 jours. Vos cinq derniers projets semblables ont dépassé de 10 %, 25 %, 0 %, 60 % et 30 %. Quelle durée annoncer pour avoir environ quatre chances sur cinq de tenir ?
+> On range les dépassements : 0, 10, 25, 30, 60 %. Quatre projets sur cinq ont dépassé de 30 % **au plus**. On annonce donc 40 × 1,30 = **52 jours**. Avec cinq projets, ce n’est pas une science exacte. Mais c’est déjà beaucoup mieux que « 40 jours, si tout va bien ».
+
+!scene « Médor est différent », dit tout de même Constance à voix basse. Alphonse lui tend la liste. Dans la marge, en face du projet le plus en retard, quelqu’un avait écrit la même phrase.
+
+!retenir Votre projet est unique, comme tous les autres. Demandez-leur d’abord combien de temps ils ont mis.
+
+= Classe de référence : Groupe de projets semblables déjà terminés, dont on se sert pour corriger une prévision.
+
+# Le fil qui commande la date | 3
+
+Boniface a trois jours de retard sur les places de l’entrepôt. Constance ne dit rien. Isaure a trois jours de retard sur l’entraînement. Constance accourt. Boniface est vexé : pourquoi son retard à lui n’intéresse-t-il personne ? La réponse tient dans un dessin.
+
+## Qui attend qui ?
+
+Certaines tâches peuvent se faire en même temps. D’autres doivent attendre. On ne peut pas entraîner Médor sans photos. On peut dessiner l’écran pendant que l’on photographie. On écrit donc, pour chaque tâche, **ce qui doit être fini avant**.
+
+\`\`\`planning
+titre Médor, avec les durées probables
+tache a Cadrer le projet | 2 | Constance
+tache b Photographier | 6 | après a | Boniface
+tache c Nettoyer les déclarations | 4 | après a | Wivine
+tache d Dessiner l'écran | 3 | après a | Isaure
+tache e Entraîner Médor | 4 | après b c | Isaure
+tache f Relier au logiciel | 5 | après d | Edmond
+tache g Essayer sur 400 valises | 2 | après e | Lambert
+tache h Préparer guichet et places | 2 | après d | Mme Bintz
+tache i Mener le pilote | 8 | après f g h | Mme Bintz
+tache j Déployer en deux vagues | 4 | après i | Constance
+unité semaines
+\`\`\`
+
+Ce dessin s’appelle un **diagramme de Gantt**, du nom d’Henry Gantt, un ingénieur du début du vingtième siècle. Les barres rouges forment le **chemin critique**. C’est la suite de tâches la plus longue, celle qui commande la date de fin.
+
+## La machine compte aussi
+
+\`\`\`python
+import csv
+
+taches = list(csv.DictReader(open("taches.csv", encoding="utf-8"), delimiter=";"))
+
+def calculer(durees):
+    fin = {}
+    for t in taches:
+        debut = max((fin[x] for x in t["apres"].split()), default=0)
+        fin[t["repere"]] = debut + durees[t["repere"]]
+    return fin
+
+probable = {t["repere"]: float(t["probable"]) for t in taches}
+fin = calculer(probable)
+total = max(fin.values())
+print("Durée du projet :", total, "semaines")
+
+for t in taches:
+    r = t["repere"]
+    test = dict(probable)
+    test[r] += 1
+    decale = max(calculer(test).values()) > total
+    print(r, f"{t['tache']:<28}", "CRITIQUE" if decale else "a de la marge")
+\`\`\`
+
+\`\`\`resultat
+Durée du projet : 26.0 semaines
+A Cadrer le projet             CRITIQUE
+B Photographier les valises    CRITIQUE
+C Nettoyer les déclarations    a de la marge
+D Dessiner l'écran             a de la marge
+E Entraîner Médor              CRITIQUE
+F Relier au logiciel           a de la marge
+G Essayer sur 400 valises      CRITIQUE
+H Préparer le guichet pilote   a de la marge
+I Mener le pilote              CRITIQUE
+J Déployer en deux vagues      CRITIQUE
+\`\`\`
+
+Le programme fait une expérience très simple. Il allonge chaque tâche d’une semaine, une par une, et regarde si la fin bouge. Si elle bouge, la tâche est critique. Six tâches sur dix le sont.
+
+## La marge
+
+Une tâche qui n’est pas critique a de la **marge** : elle peut glisser un peu sans gêner personne.
+
+| Tâche | Marge | Ce que l’on peut se permettre |
+| Nettoyer les déclarations | 2 semaines | Wivine peut prendre ses congés |
+| Relier au logiciel | 4 semaines | Edmond peut attendre son mot de passe, mais pas toujours |
+| Préparer le guichet | 7 semaines | Mme Bintz peut respirer |
+
+Voilà pourquoi Constance court vers Isaure et non vers Boniface et ses étagères. Un jour perdu par Isaure est un jour perdu pour tout le monde. En revanche, quand Boniface photographie les valises, Constance lui apporte elle-même son sandwich.
+
+!attention La marge n’est pas à Edmond. Elle est **au projet**. Si Edmond dépense ses quatre semaines en mars, « puisqu’il y a le temps », il n’en reste plus en avril, quand le vieux logiciel fera des siennes. Et sa tâche deviendra critique à son tour.
+
+## Le chemin change
+
+Le chemin critique n’est pas fixe. Si les photos finissent très vite, mais que les déclarations prennent huit semaines, le fil passe par Wivine. On le recalcule toutes les deux semaines. Et l’on surveille les tâches **presque** critiques, comme on surveille un enfant presque sage.
+
+| Question du lundi | Pourquoi |
+| Quelle tâche critique finit cette semaine ? | Elle passe avant tout |
+| Quelle marge a fondu ? | Un second fil se prépare |
+| Qui attend quelqu’un ? | On peut le débloquer tout de suite |
+
+? Une tâche a deux semaines de marge et prend une semaine de retard. Que se passe-t-il pour la date de fin ?
++ Rien, mais il ne reste qu’une semaine de marge
+~ Elle recule d’une semaine
+~ Elle recule de deux semaines
+~ Elle avance
+> La marge absorbe le retard. Elle fond, et il faut le dire.
+
+?! Un dîner : A, faire les courses (1 h). B, préparer le gratin (1 h, après A). C, cuire le gratin (1 h 30, après B). D, préparer la salade (30 min, après A). E, mettre la table (15 min, quand on veut). Quelle est la durée totale ? Quel est le chemin critique ? Quelle est la marge de la salade ?
+> A + B + C = 1 h + 1 h + 1 h 30 = **3 h 30**. Le chemin critique est A, B, C. La salade commence au plus tôt après 1 h et dure 30 minutes : elle finirait à 1 h 30. Elle peut finir à 3 h 30 : sa marge est de **2 heures**. Le gratin commande, comme souvent dans la vie.
+
+!scene Constance montre le dessin à Boniface. « La barre du guichet et des places est bleue. C’est une bonne nouvelle. » Il réfléchit. « Alors je suis en avance sur mon retard ? » Elle préfère dire oui.
+
+!retenir La date dépend du fil le plus long. On protège les tâches critiques, on garde la marge pour les ennuis, et l’on recalcule souvent.
+
+= Diagramme de Gantt : Dessin où chaque tâche est une barre placée sur le calendrier.
+= Chemin critique : Suite de tâches la plus longue, qui commande la date de fin du projet.
+= Marge : Temps dont une tâche peut glisser sans retarder la fin du projet.
+
+# Jouer le projet dix mille fois | 3
+
+Le planning dit 26 semaines. Hermine le recopie dans son agenda, au stylo. Constance lui retire le stylo. « Ce nombre suppose que chaque tâche prendra sa durée probable. Toutes. En même temps. » Combien de chances cela a-t-il d’arriver ? On peut le savoir. Il suffit de vivre le projet dix mille fois.
+
+## L’idée des dés
+
+Pour chaque tâche, nous avons trois nombres : bien, probable, mal. On lance un dé qui choisit une durée entre les deux bouts, plus souvent près du milieu. On fait cela pour les dix tâches. On calcule la date de fin. Voilà **une vie possible** du projet. On recommence dix mille fois. L’ordinateur met moins d’une seconde. Il ne se plaint pas, et il ne demande pas d’heures supplémentaires.
+
+Cette méthode s’appelle la simulation de **Monte-Carlo**, comme le casino. C’est le seul cas où le casino aide à tenir un budget.
+
+\`\`\`python
+import csv, random
+
+taches = list(csv.DictReader(open("taches.csv", encoding="utf-8"), delimiter=";"))
+de = random.Random(3)
+
+def une_vie():
+    fin = {}
+    for t in taches:
+        bien, mal, probable = (float(t[c]) for c in ("bien", "mal", "probable"))
+        debut = max((fin[x] for x in t["apres"].split()), default=0)
+        fin[t["repere"]] = debut + de.triangular(bien, mal, probable)
+    return max(fin.values())
+
+vies = sorted(une_vie() for _ in range(10_000))
+
+for limite in (26, 28, 30, 32, 34):
+    chance = sum(v <= limite for v in vies) / len(vies)
+    print(f"Finir en {limite} semaines ou moins : {chance:.0%}")
+print(f"Quatre chances sur cinq : {vies[8000]:.0f} semaines")
+\`\`\`
+
+\`\`\`resultat
+Finir en 26 semaines ou moins : 3%
+Finir en 28 semaines ou moins : 18%
+Finir en 30 semaines ou moins : 49%
+Finir en 32 semaines ou moins : 79%
+Finir en 34 semaines ou moins : 94%
+Quatre chances sur cinq : 32 semaines
+\`\`\`
+
+**Trois chances sur cent.** C’est la probabilité de tenir les 26 semaines du planning. Pas parce que Constance calcule mal. Parce que les retards s’additionnent, et que les avances n’arrivent presque jamais.
+
+\`\`\`python
+import matplotlib.pyplot as plt
+
+fig, ax = plt.subplots(figsize=(6.8, 3.1))
+bornes = [20 + k / 2 for k in range(45)]
+_, b, barres = ax.hist(vies, bins=bornes, color="#9ccbe8")
+for r, g in zip(barres, b):
+    if g < 26:
+        r.set_color("#e8141c")
+haut = ax.get_ylim()[1]
+for x, texte in [(26, "le planning"), (vies[8000], "quatre chances\\nsur cinq")]:
+    ax.axvline(x, color="#5b616b", lw=1.2, ls="--")
+    ax.text(x + (.3 if x > 30 else -.3), haut * .97, texte, va="top", ha="left" if x > 30 else "right", color="#5b616b")
+ax.set_yticks([])
+ax.spines[["top", "right", "left"]].set_visible(False)
+ax.set_xlabel("durée du projet, en semaines")
+ax.set_title("Dix mille vies de Médor : presque aucune ne tient en 26 semaines", loc="left")
+plt.show()
+\`\`\`
+
+\`\`\`figure
+ia9/dix_mille_vies
+En rouge, les vies où tout s'est bien passé partout. Il n'y en a presque pas.
+\`\`\`
+
+## Quelle date annoncer ?
+
+| On annonce | Chances de tenir | À qui le dire |
+| 26 semaines | 3 % | À personne |
+| 30 semaines | Une sur deux | À l’équipe, comme but |
+| 32 semaines | Quatre sur cinq | À Hermine, comme engagement |
+| 34 semaines | Neuf sur dix et plus | Aux compagnies, qui préparent leurs affiches |
+
+La charte disait « environ 30 semaines ». C’était une pièce lancée en l’air. Constance le dit franchement à Hermine, avec le dessin. Elles choisissent ensemble : l’équipe vise 30, la maison s’engage sur **32**.
+
+Et le regard extérieur du chapitre 47 ? Il disait 34. Deux méthodes différentes arrivent au même quartier. C’est rassurant.
+
+!retenir N’annoncez pas une date. Annoncez une date **et** ses chances. « Avant mi-septembre, quatre chances sur cinq. » C’est moins confortable, et beaucoup plus honnête.
+
+## Ce que la simulation ne voit pas
+
+Elle ne connaît que ce que vous lui avez donné. Si personne n’a imaginé l’inondation de l’entrepôt, elle n’y est pas. Elle suppose aussi que les tâches sont indépendantes. En réalité, si le vieux logiciel est récalcitrant, tout ce qui le touche sera lent. Les vrais projets ont donc une queue encore plus longue.
+
+| La simulation dit | Elle ne dit pas |
+| Combien de chances, avec ces nombres | Si ces nombres sont bons |
+| Quel fil est souvent critique | Pourquoi Edmond n’a pas de mot de passe |
+| Que 26 semaines est un rêve | Quoi faire pour aller plus vite |
+
+? Pourquoi le planning « probable » a-t-il si peu de chances d’être tenu ?
++ Parce que les retards sont plus grands et plus fréquents que les avances
+~ Parce que l’équipe est lente
+~ Parce que l’ordinateur se trompe
+~ Parce que 26 est un nombre pair
+> Une tâche peut prendre le double du temps prévu, mais jamais zéro. Quand on additionne, on glisse vers la droite.
+
+?! Alphonse dit : « Une simulation avec des durées inventées, c’est de la précision sur du sable. » Que répondez-vous ?
+> Il a raison sur un point : le résultat ne vaut pas mieux que les durées. Mais un planning unique utilise **les mêmes durées inventées**, et cache en plus l’incertitude. La simulation montre au moins la largeur du sable. On peut ensuite l’améliorer : revoir les trois nombres toutes les deux semaines, et comparer avec des projets déjà finis.
+
+!scene Hermine rend le stylo. Dans son agenda, au 15 septembre, elle écrit : « Médor (4 sur 5) ». Son dentiste, à la page suivante, est toujours noté sans aucune probabilité. C’est pourtant lui le plus en retard.
+
+!retenir Un planning est une vie parmi dix mille. On vise le milieu, et l’on promet seulement ce qui a quatre chances sur cinq.
+
+= Simulation de Monte-Carlo : Méthode qui rejoue une situation des milliers de fois avec du hasard, pour voir ce qui peut arriver.
+
+# Raccourcir sans tricher | 3
+
+Hermine a besoin de Médor plus tôt. En été, les valises arrivent par vagues. « Peut-on gagner trois semaines ? » Alphonse propose de raccourcir toutes les barres de dix pour cent, avec la souris. Elles raccourcissent très bien. C’est la magie de la souris.
+
+## Quatre façons d’aller plus vite
+
+| Façon | Exemple | Ce que cela coûte |
+| Faire moins | Commencer par les valises et laisser les sacs | Du périmètre |
+| Payer | Deux saisonniers pour les photos | De l’argent |
+| Faire en même temps | Dessiner l’écran pendant les photos | Du risque |
+| Accepter un doute | Un pilote sur un seul guichet | De la certitude |
+
+Il en existe une cinquième, très répandue : faire semblant. On déplace la date, et l’on ne change rien d’autre. Elle est gratuite pendant quelques semaines.
+
+!attention Le pilote de huit semaines ne se raccourcit pas. Il faut du temps pour que l’effet de nouveauté passe, et pour voir assez de valises. Neuf mères ne font pas un bébé en un mois.
+
+## À vous de jouer
+
+Voici le planning. Quatre tâches peuvent aller plus vite, contre de l’argent. Il faut finir en **23 semaines**, avec 5 500 € au plus. Attention : payer pour raccourcir une tâche qui n’est pas sur le fil rouge ne sert à rien.
+
+\`\`\`planning
+titre Gagner trois semaines
+consigne Finissez en 23 semaines, avec 5 500 € au plus
+tache a Cadrer le projet | 2
+tache b Photographier | 6 | après a
+tache c Nettoyer les déclarations | 4 | après a
+tache d Dessiner l'écran | 3 | après a
+tache e Entraîner Médor | 4 | après b c
+tache f Relier au logiciel | 5 | après d
+tache g Essayer sur 400 valises | 2 | après e
+tache i Mener le pilote | 8 | après f g
+tache j Déployer en deux vagues | 4 | après i
+réglable b 3-6 | 2000
+réglable e 3-4 | 3000
+réglable f 3-5 | 1500
+réglable j 3-4 | 1200
+fin 23 :: Le départ des vacances
+budget 5 500
+unité semaines
+bravo Vous avez payé là où cela compte, et pas ailleurs.
+\`\`\`
+
+Avez-vous essayé de raccourcir « Relier au logiciel » ? C’est l’une des moins chères. Et elle ne change **rien** : elle a de la marge. Beaucoup d’argent se dépense ainsi, dans la vraie vie, sur la tâche qui fait le plus de bruit.
+
+Avez-vous mis les photos à trois semaines ? La troisième semaine gagnée ne sert à rien non plus. Le fil rouge est passé par les déclarations. Quand on tire sur un fil, un autre se tend.
+
+## La règle de l’argent bien placé
+
+1. On regarde le fil rouge, et seulement lui.
+2. On choisit la tâche la moins chère à raccourcir **sur ce fil**.
+3. On la raccourcit d’un cran.
+4. On recalcule, car le fil a peut-être changé.
+5. On s’arrête quand la date est bonne, ou quand cela coûte plus que cela ne rapporte.
+
+Combien rapporte une semaine gagnée ? Boomerang a calculé un gain de 59 800 € par an, soit environ **1 150 € par semaine**. En été, avec moitié plus de valises, peut-être 1 700 €. Raccourcir à 1 200 € la semaine peut donc se discuter. À 3 000 €, non. Sauf si une autre raison existe, comme un contrat ou une promesse.
+
+## Et les risques ?
+
+Un planning plus court a moins de marge. Presque toutes ses tâches deviennent critiques. Il est donc plus **fragile** : le moindre rhume se voit sur la date. Quand on montre un planning raccourci à la direction, on montre aussi cela.
+
+| | Plan normal | Plan raccourci |
+| Durée probable | 26 semaines | 23 semaines |
+| Dépense en plus | 0 € | 5 200 € |
+| Marge des déclarations | 2 semaines | 0 |
+| Un retard de Wivine… | Ne change rien | Décale tout |
+
+? Quelle tâche raccourcit-on en premier ?
++ La moins chère du chemin critique
+~ La moins chère de toutes
+~ La plus longue
+~ Celle du collègue le plus gentil
+> Hors du chemin critique, on paie pour gagner de la marge, et non du temps.
+
+?! Deux chemins : A puis B (4 + 6 = 10 jours), et C (9 jours). On peut raccourcir B de trois jours, à 200 € par jour. Combien de jours gagne-t-on vraiment sur la fin ? Combien dépenser ?
+> Un seul jour. À 5 jours pour B, le premier chemin fait 9 jours, comme C. Raccourcir encore B ne sert à rien : C commande. On dépense donc **200 €** et l’on gagne **un jour**. Pour aller plus loin, il faudrait raccourcir B **et** C en même temps.
+
+!scene Hermine regarde les 23 semaines, puis la marge à zéro. Elle regarde Wivine, qui éternue. « On reste à 32 semaines annoncées, dit-elle. Et l’on prend les deux saisonniers. » Wivine dit « à vos souhaits », puis se rend compte que c’était elle.
+
+!retenir On paie pour raccourcir le fil rouge, et lui seul. Un plan court est un plan fragile : dites-le quand vous le montrez.
+
+= Compression du planning : Fait de raccourcir un projet en ajoutant des moyens ou en faisant des tâches en même temps.
+
+# Le budget complet | 3
+
+« 180 000 €, c’est le prix du logiciel ? » demande un membre du conseil. Alphonse sourit. C’est la question qu’il attendait. Il a préparé une feuille où le mot « logiciel » n’apparaît qu’une fois, à l’avant-dernière ligne.
+
+## L’argent que l’on voit, l’argent que l’on ne voit pas
+
+Les factures se voient. Le temps des collègues ne se voit pas, et c’est pourtant l’essentiel. Un jour de Lambert coûte à la maison 288 € : huit heures à 36 €. S’il aide Médor, il ne cherche pas de valises. Ce n’est pas gratuit. C’est payé **ailleurs**.
+
+\`\`\`feuille
+titre Le budget de Médor
+| Poste | Quantité | Prix de l'unité | Total |
+| Constance, jours | 90 | 380 € | =B2*C2 {€} |
+| Isaure, jours | 120 | 440 € | =B3*C3 {€} |
+| Edmond, jours | 60 | 400 € | =B4*C4 {€} |
+| Mme Bintz, Lambert, Wivine, jours | 75 | 288 € | =B5*C5 {€} |
+| Hermine, jours | 6 | 700 € | =B6*C6 {€} |
+| Photos par des saisonniers | 1700 | 3 € | =B7*C7 {€} |
+| Juriste, jours | 3 | 1 100 € | =B8*C8 {€} |
+| Lampes, appareils, postes | 1 | 6 500 € | =B9*C9 {€} |
+| Formation, heures | 88 | 36 € | =B10*C10 {€} |
+| Machines louées et logiciels | 1 | 7 200 € | =B11*C11 {€} |
+| Total avant la réserve | | | =SOMME(D2:D11) {€} |
+| Réserve | | | =180000-D12 {€} |
+| Budget | | | =D12+D13 {€} |
+\`\`\`
+
+Les gens représentent **plus des trois quarts** de la dépense. C’est vrai de presque tous les projets de ce genre. L’ordinateur est la partie bon marché.
+
+!exemple Un directeur annonçait un assistant « qui n’a coûté que 9 000 € ». Sa comptable a ajouté les réunions, les essais et les corrections du soir : 74 000 €. L’assistant était bon. Mais la phrase avait donné envie d’en faire dix.
+
+## La réserve n’est pas du gras
+
+Près de 18 000 € n’ont pas de nom. Le conseil d’administration les barre toujours en premier : « Si vous ne savez pas à quoi ils servent, retirez-les. » Il faut une réponse prête.
+
+« Nous savons **à quoi** ils servent : aux ennuis. Nous ne savons pas **lesquels**. La liste est au chapitre 57. » Une réserve n’est pas une cachette. Elle est visible, elle a un montant, et l’on dit chaque mois ce qu’il en reste. Est-elle assez grande ? Nous verrons cela au chapitre 58. Un indice : non.
+
+## Quand l’argent part-il ?
+
+Un budget est un total. Il faut aussi savoir **quand** l’argent sort. Alphonse l’étale sur les semaines.
+
+| Semaine | Prévu depuis le début | Pourquoi |
+| 4 | 20 000 € | Peu de monde encore |
+| 8 | 48 000 € | Photos et données |
+| 12 | 76 000 € | Toute l’équipe travaille |
+| 20 | 130 000 € | Pilote |
+| 30 | 180 000 € | Tout est ouvert |
+
+Dessinée, cette suite ressemble à un S couché : lente au début, rapide au milieu, lente à la fin. Gardez-la précieusement. Au module 5, elle servira à savoir si Médor va bien.
+
+## Capital ou charge ?
+
+Une partie de la dépense peut être inscrite au bilan comme un bien, puis répartie sur plusieurs années. C’est l’**amortissement**. Pour un logiciel créé par l’entreprise elle-même, les règles sont strictes : on sépare la recherche du développement, on garde des preuves du temps passé, et l’on demande à son expert-comptable **avant** de commencer. La question change le résultat de l’année. Elle ne change pas l’argent qui sort.
+
+!luxembourg La TVA aussi compte. Une entreprise qui la récupère raisonne hors taxe. Une association, un hôpital ou un cabinet médical qui ne la récupère pas doit l’ajouter : 17 % de plus sur presque toutes les factures. Le budget n’est plus le même.
+
+? Quelle dépense oublie-t-on le plus souvent ?
++ Le temps des collègues qui aident le projet
+~ Le prix des machines
+~ La facture du fournisseur
+~ Le café
+> Aucune facture n’arrive. Pourtant, ce temps est pris sur un autre travail.
+
+?! Un fournisseur propose un outil à 12 000 €. Il faut 20 jours d’informatique à 400 €, 10 jours de métier à 288 €, 40 heures de formation à 36 €, et une réserve de 15 % sur le tout. Quel budget demander ?
+> 12 000 + 8 000 + 2 880 + 1 440 = 24 320 €. Réserve : 24 320 × 15 % = 3 648 €. Total : **27 968 €**, plus du double du prix affiché. On arrondit à 28 000 € et l’on montre les lignes. Le prix du fournisseur n’est que la porte d’entrée.
+
+!scene Le membre du conseil relit la feuille. « Vous comptez même vos propres jours ? » demande-t-il à Hermine. « Six, dit-elle. Et c’est le poste le plus cher à l’heure. Je vais donc être brève. »
+
+!retenir Un budget honnête compte les gens avant les machines, montre sa réserve et dit quand l’argent part.
+
+= Réserve pour aléas : Somme prévue dans le budget pour les ennuis possibles, gérée par la cheffe de projet.
+= Amortissement : Répartition du coût d’un bien sur les années où il sert.
+
+# Le prix d’un chien ne s’arrête pas au refuge | 3
+
+« Et après l’ouverture, c’est fini ? » Alphonse a posé la question en rangeant ses lunettes. Edmond pense à son vieux chien, à la nourriture, au vétérinaire et au canapé. « Non, répond-il. C’est là que cela commence. »
+
+## Un outil vivant
+
+Un pont, une fois construit, demande un peu de peinture. Un outil d’IA demande des soins réguliers. Les modèles de valises changent. Les gens changent. Les prix des machines changent.
+
+\`\`\`feuille
+titre Un an de Médor, après l'ouverture
+| Poste | Quantité | Prix de l'unité | Total |
+| Surveillance et corrections, jours d'Isaure | 30 | 440 € | =B2*C2 {€} |
+| Aide et réparations, jours d'Edmond | 12 | 400 € | =B3*C3 {€} |
+| Machines louées, mois | 12 | 500 € | =B4*C4 {€} |
+| Nouvelles photos classées à la main | 2000 | 2 € | =B5*C5 {€} |
+| Formation des nouveaux, forfait | 1 | 2 000 € | =B6*C6 {€} |
+| Total par an | | | =SOMME(D2:D6) {€} |
+\`\`\`
+
+Les 30 000 € du dossier d’affaires n’étaient donc pas un nombre rond tombé du ciel. Trente jours d’Isaure : un peu plus d’une demi-journée par semaine. Si personne ne les prévoit, ils seront volés au projet suivant. Et le projet suivant sera en retard, sans que l’on sache pourquoi.
+
+## Trois ans, tout compris
+
+On regarde donc l’ensemble de la vie, et non le jour de l’achat. C’est le **coût total de possession**.
+
+\`\`\`feuille
+titre Le vrai prix d'une valise
+| Ligne | Valeur |
+| Dépense de départ | 180 000 € |
+| Trois années à 30 000 € | =3*30000 {€} |
+| Coût sur trois ans | =B2+B3 {€} |
+| Valises muettes sur trois ans | =3*4988 |
+| Coût par valise | =B4/B5 {€} |
+| Gain par valise, scénario probable | 18 € |
+\`\`\`
+
+Le coût et le gain sont **presque égaux** : 18 € et 18 €. Rappelez-vous, le dossier disait « remboursé en trois ans ». C’est la même information, dite autrement. À partir de la quatrième année, chaque valise rapporte. À condition que l’outil soit encore bon.
+
+!retenir On ne demande pas « combien coûte l’outil ? ». On demande « combien coûte l’outil **par valise**, pendant toute sa vie ? ».
+
+## Ce qui fait gonfler la facture
+
+| Cause | Comment elle arrive | Parade |
+| Le succès | Trois fois plus de demandes, trois fois plus de calcul | Un prix par demande, suivi chaque mois |
+| Le modèle loué | Le fournisseur change ses tarifs ou retire une version | Une clause, et un essai prêt avec un autre |
+| Les données | Il faut de nouveaux exemples chaque année | Un petit budget d’étiquetage permanent |
+| Les gens | Isaure s’en va | Deux personnes qui savent, une notice |
+| L’oubli | Un essai qui tourne depuis un an pour rien | Une revue des machines, chaque trimestre |
+
+La première ligne est une surprise pour beaucoup. Avec un outil d’IA loué, on paie souvent **à l’usage**. Plus il plaît, plus il coûte. C’est une excellente nouvelle, qu’il vaut mieux avoir prévue.
+
+## Prévoir la fin dès le début
+
+Un chien, un outil, tout a une fin. On écrit dès maintenant trois choses. **Quand** on se reposera la question : chaque année, en janvier. **À quel signe** on arrêtera : une qualité sous 75 % pendant deux mois, ou un coût par valise au-dessus de 25 €. **Que deviendront** les photos et les noms : effacés, avec une preuve.
+
+Cela semble triste, un jour d’ouverture. C’est l’inverse. Les gens qui écrivent leur testament vivent souvent plus tranquilles.
+
+? Que faut-il compter dans le coût total de possession ?
++ L’achat, plus tout ce que l’outil coûtera pendant sa vie, jusqu’à son arrêt
+~ Seulement le prix d’achat
+~ Seulement les factures de la première année
+~ Le prix de revente
+> Le départ est la partie visible. La suite dure bien plus longtemps.
+
+?! Deux outils pour trois ans. A : 40 000 € au départ, puis 5 000 € par an. B : rien au départ, puis 1 800 € par mois. Lequel est le moins cher sur trois ans ? À partir de quand A devient-il plus intéressant ?
+> A : 40 000 + 15 000 = **55 000 €**. B : 1 800 × 36 = **64 800 €**. A est moins cher sur trois ans. B coûte 21 600 € par an, A 5 000 € : l’écart est de 16 600 € par an. 40 000 ÷ 16 600 = **2,4 ans**, environ deux ans et cinq mois. Si l’on n’est pas sûr de garder l’outil deux ans et demi, B est plus prudent : on peut l’arrêter.
+
+!scene Alphonse ajoute une ligne à la main sous le tableau : « Croquettes ». Hermine lève un sourcil. « C’est pour l’image », dit-il. C’est la première plaisanterie d’Alphonse depuis 2011. Personne n’est prêt.
+
+!retenir L’ouverture n’est pas la fin de la dépense. On compte la vie entière, on la divise par valise, et l’on décide d’avance à quel signe on arrêtera.
+
+= Coût total de possession : Somme de ce qu’un outil coûte pendant toute sa vie : achat, usage, entretien et arrêt.
+
+# Se faire aider au Luxembourg | 3
+
+Alphonse a entendu parler d’une aide « de 70 % ». Il a dormi avec le sourire. Le lendemain, il a lu les conditions. Le sourire est resté, mais il a changé de forme. Une aide n’est pas un chèque. C’est un contrat, avec un calendrier et des pièces jointes.
+
+## Qui aide, et à quoi ?
+
+!luxembourg Voici les principales portes, telles qu’elles étaient ouvertes à la fin de décembre 2026. Les montants et les conditions changent : vérifiez toujours sur Guichet.lu avant de compter dessus.
+
+| Aide | Pour qui, pour quoi | Combien |
+| SME Package AI | Petit projet d’IA dans une PME, de 3 000 à 25 000 € hors taxe | 70 % des coûts admis |
+| Fit 4 AI | Une société de conseil étudie vos usages et prépare un plan | 50 % du devis |
+| Luxembourg AI Factory | Conseils, essais, accès au calcul. L’entrée se fait par Luxinnovation | Selon le service |
+| Cofinancement de la formation | Plan de formation de l’entreprise, avec l’INFPC | 15 % des coûts admis, et 35 % du salaire de certains salariés |
+
+Dans le deuxième cas, le devis va de 10 000 à 50 000 € pour une petite entreprise, et jusqu’à 100 000 € pour une moyenne. La mission dure six mois au plus.
+
+La troisième ligne mérite une visite, même sans projet précis. On y trouve des gens qui ont déjà vu cent entreprises poser les mêmes questions que vous. C’est très reposant.
+
+## Ce que Boomerang peut demander
+
+Médor coûte 180 000 €. Il dépasse largement le petit programme. Constance raisonne donc par morceaux.
+
+| Morceau | Porte possible | Remarque |
+| Traduire les déclarations avec un outil acheté | SME Package AI | Petit, simple, rapide |
+| Étudier la suite, après les valises | Fit 4 AI | Un conseil extérieur, un plan |
+| Tester un modèle plus gros | AI Factory | On demande d’abord un avis |
+| Former le guichet et l’entrepôt | INFPC | Demande à déposer avant le 31 mai qui suit l’année de formation |
+
+!attention On ne coupe pas un projet en petits bouts pour rentrer dans une case. Cela se voit, et cela se rembourse. En revanche, un vrai petit projet séparé peut avoir sa propre aide.
+
+## Quatre règles de prudence
+
+1. **Demander avant de commencer.** Pour beaucoup d’aides, une facture ou une commande signée trop tôt fait tout perdre.
+2. **Garder l’argent pour avancer.** L’aide est souvent versée à la fin. Pendant ce temps, vous payez tout.
+3. **Compter le temps du dossier.** Des feuilles de temps, des devis, des preuves. Dix jours de travail ne sont pas rares.
+4. **Ne pas inscrire l’aide dans le budget avant l’accord écrit.** On la note à part, comme une bonne nouvelle possible.
+
+\`\`\`feuille
+titre Une aide vaut-elle le dossier ?
+| Ligne | Petit projet | Projet moyen |
+| Coût admis | 4 000 € | 20 000 € |
+| Taux | 70 % | 70 % |
+| Aide | =B2*B3 {€} | =C2*C3 {€} |
+| Jours passés sur le dossier | 5 | 6 |
+| Coût de ces jours, à 380 € | =B5*380 {€} | =C5*380 {€} |
+| Aide nette | =B4-B6 {€} | =C4-C6 {€} |
+\`\`\`
+
+Pour le petit projet, il reste 900 €. C’est toujours cela. Mais on peut aussi préférer finir cinq jours plus tôt. Pour le second, la question ne se pose pas.
+
+## Le piège de l’aide
+
+Le plus grand danger n’est pas de se la voir refuser. C’est de **choisir un projet parce qu’il est aidé**. Une réduction de 70 % sur une chose inutile, c’est encore 30 % de trop.
+
+Constance pose donc toujours la même question à Alphonse : « Le ferait-on **sans** l’aide ? » Si oui, on demande l’aide, et l’on va plus loin ou plus vite. Si non, on regarde pourquoi on en avait envie.
+
+? Une aide de 50 % est annoncée pour un projet qui n’intéresse personne. Que fait-on ?
++ On ne le fait pas
+~ On le fait à moitié
+~ On le fait deux fois
+~ On le confie à un stagiaire
+> La moitié d’une dépense inutile reste une dépense inutile.
+
+?! Une entreprise de dix personnes veut acheter un outil qui prépare ses devis, pour 14 000 € hors taxe. Écrivez les cinq étapes, dans l’ordre, pour demander une aide sans se tromper.
+> 1. Vérifier sur Guichet.lu que l’aide existe toujours, et que l’entreprise et la dépense y ont droit. 2. Prendre rendez-vous avec l’organisme d’accompagnement, qui fait l’analyse préalable. 3. Obtenir un devis clair, **sans le signer**. 4. Déposer la demande et attendre l’accord écrit. 5. Signer, faire le projet, garder les factures et les preuves de paiement, puis demander le versement. Avec 70 %, l’aide serait de 9 800 €. L’entreprise doit tout de même pouvoir avancer les 14 000 €.
+
+!scene Alphonse colle un papier sur son écran : « Avant de signer. » Deux jours plus tard, le facteur lui tend un recommandé. Alphonse regarde le stylo, regarde le papier, et demande à réfléchir.
+
+!retenir Une aide se demande avant, se reçoit après et ne remplace jamais une bonne raison. On vérifie les règles du jour sur Guichet.lu.
+
+= Coût admissible : Dépense que l’organisme accepte de compter pour calculer une aide.
+
+# Acheter, construire, assembler | 3
+
+M. Flamel est revenu. Le même costume, le même sourire, une nouvelle valise jaune. Son outil trouve 79 fois sur 100. Il est prêt en deux semaines. Hermine a la question au bord des lèvres : « Pourquoi construire, alors ? » C’est une excellente question. Elle mérite mieux qu’une réponse fière.
+
+## Trois chemins
+
+| Chemin | On fait… | C’est comme… |
+| Acheter | On loue un outil tout fait | Manger au restaurant |
+| Construire | On fabrique tout, modèle compris | Élever la vache |
+| Assembler | On prend un modèle déjà entraîné, et l’on y ajoute ses données et son écran | Cuisiner avec de bons ingrédients |
+
+Aujourd’hui, presque personne n’élève la vache. Les modèles d’images déjà entraînés sont excellents, et souvent gratuits. Ce que Boomerang possède d’unique, ce sont ses **valises**, ses **déclarations** et ses **gens**. C’est là qu’il faut travailler. Le Médor de la charte est donc un assemblage.
+
+## Sur trois ans
+
+Un bon calcul compare la même chose. Même en achetant, il faut brancher l’outil, nettoyer les déclarations, former le guichet et faire un pilote. M. Flamel l’a dit très vite, entre deux feux d’artifice.
+
+\`\`\`feuille
+titre Le coût sur trois ans
+| Ligne | Acheter | Assembler | Tout construire |
+| Choisir, brancher, nettoyer | 52 000 € | 78 000 € | 78 000 € |
+| Modèle et écran | 0 € | 50 000 € | 130 000 € |
+| Pilote, formation, conduite | 52 000 € | 52 000 € | 52 000 € |
+| Départ | =B2+B3+B4 {€} | =C2+C3+C4 {€} | =D2+D3+D4 {€} |
+| Chaque année | =2400*12+9000 {€} | 30 000 € | 45 000 € |
+| Trois ans | =B5+3*B6 {€} | =C5+3*C6 {€} | =D5+3*D6 {€} |
+\`\`\`
+
+Surprise pour Edmond : **acheter est moins cher**, d’environ 53 000 €. Constance écrit le nombre au tableau, bien visible. On n’a pas le droit de cacher un nombre parce qu’il dérange.
+
+Et si l’on garde l’outil plus longtemps ? L’assemblage coûte un peu moins cher **chaque année**. Il finit donc par rattraper son retard. Quand ?
+
+\`\`\`python
+import matplotlib.pyplot as plt
+
+annees = list(range(0, 13))
+chemins = {"tout construire": (260, 45, "#8a8f98"), "assembler": (180, 30, "#e8141c"), "acheter": (104, 37.8, "#0b6fae")}
+fig, ax = plt.subplots(figsize=(6.8, 3.3))
+for nom, (depart, par_an, couleur) in chemins.items():
+    ax.plot(annees, [depart + par_an * a for a in annees], color=couleur, lw=2.4)
+    fin = depart + par_an * 12
+    ax.text(12.15, fin + {"acheter": 24, "assembler": -24}.get(nom, 0), nom, color="#5b616b" if couleur == "#8a8f98" else couleur, va="center")
+x = (180 - 104) / (37.8 - 30)
+ax.plot(x, 180 + 30 * x, "o", color="#5b616b", ms=8)
+ax.annotate("égalité", (x, 180 + 30 * x), (x - 1.2, 545), ha="right", color="#5b616b", arrowprops={"arrowstyle": "-", "color": "#5b616b"})
+ax.set_xlim(0, 15.6); ax.set_ylim(0, 850); ax.set_xticks([0, 3, 6, 9, 12])
+ax.set_xlabel("années d'usage"); ax.set_ylabel("dépense totale, en milliers d'euros")
+ax.spines[["top", "right"]].set_visible(False)
+ax.set_title("L'assemblage ne rattrape l'achat qu'au bout de dix ans", loc="left")
+plt.show()
+\`\`\`
+
+\`\`\`figure
+ia9/trois_additions
+Dépense totale depuis le début, selon le chemin choisi.
+\`\`\`
+
+Dans presque dix ans. Personne ne sait ce que sera cette technique dans dix ans. L’argent, à lui seul, conseille donc d’**acheter**.
+
+## Ce que l’argent ne dit pas
+
+L’équipe remplit une grille, avec des poids décidés **avant** les notes, comme au chapitre 14.
+
+| Critère | Poids | Acheter | Assembler |
+| Coût sur trois ans | 25 | 4 | 3 |
+| Vite prêt | 10 | 5 | 2 |
+| Portugais et autres langues | 20 | 2 | 4 |
+| Photos et noms qui restent chez nous | 20 | 2 | 5 |
+| Pouvoir changer d’avis un jour | 15 | 2 | 4 |
+| Savoir-faire qui reste | 10 | 1 | 5 |
+
+\`\`\`feuille
+titre Le calcul des points, sur 500
+| Critère | Poids | Acheter | Assembler |
+| Coût | 25 | 4 | 3 |
+| Vite prêt | 10 | 5 | 2 |
+| Langues | 20 | 2 | 4 |
+| Données | 20 | 2 | 5 |
+| Changer d'avis | 15 | 2 | 4 |
+| Savoir-faire | 10 | 1 | 5 |
+| Total | =SOMME(B2:B7) | =B2*C2+B3*C3+B4*C4+B5*C5+B6*C6+B7*C7 | =B2*D2+B3*D3+B4*D4+B5*D5+B6*D6+B7*D7 |
+\`\`\`
+
+L’assemblage gagne, avec 385 points contre 270. Hermine choisit donc de payer 53 000 € de plus, **en sachant pourquoi** : les photos des affaires des voyageurs restent dans la maison, et le portugais sera traité sérieusement.
+
+!retenir Sans Isaure, la réponse serait l’inverse. Une entreprise qui n’a personne pour construire ni surveiller doit acheter. Ce n’est pas une défaite, c’est de la lucidité.
+
+## Que disent les études ?
+
+Une étude américaine de 2025, très citée, observait que les outils **achetés** ou construits avec un partenaire arrivaient en service environ deux fois plus souvent que ceux construits seul. Sa méthode est critiquée : peu d’entreprises, des réponses déclarées. Retenons l’idée, pas la décimale. Construire seul est plus difficile que l’on croit.
+
+| Achetez si… | Assemblez si… |
+| Le besoin est le même partout : traduire, transcrire, trier des factures | Le besoin est propre à votre métier |
+| Vous n’avez pas d’équipe technique | Vous avez au moins deux personnes, pour longtemps |
+| Vos données ne sont pas sensibles | Vos données ne doivent pas sortir |
+| Vous devez être prêts le mois prochain | Vous avez six mois |
+
+Et l’on peut mélanger. Boomerang **achète** la traduction des déclarations. Elle **assemble** le rapprochement des photos.
+
+? Quel est le meilleur argument pour acheter ?
++ Le besoin est banal, et beaucoup d’entreprises ont le même
+~ Le vendeur est sympathique
+~ L’outil est joli
+~ Le concurrent l’a fait
+> Un besoin partagé par mille entreprises a déjà été résolu mille fois. Inutile de recommencer.
+
+?! Un cabinet dentaire de six personnes veut un outil qui confirme les rendez-vous par message. Un cousin propose de le construire « gratuitement, en trois week-ends ». Conseillez la dentiste.
+> **Acheter.** Le besoin est banal, et des dizaines d’outils existent. Le cousin est gratuit le premier mois ; ensuite, il a un travail, des vacances et un numéro qui ne répond plus. Les données concernent la **santé** : il faut un contrat, une protection et quelqu’un qui réponde un dimanche. On remercie le cousin, et on lui offre un détartrage.
+
+!scene M. Flamel prend bien la nouvelle. Il laisse sa carte. « Pour le jour où votre spécialiste partira », dit-il en regardant Isaure. Constance trouve la remarque désagréable. Puis elle l’ajoute à la liste des risques.
+
+!retenir On compare les coûts complets, on pose les nombres qui dérangent, puis l’on pèse le reste. On garde pour soi ce qui est unique, et l’on achète ce qui est banal.
+
+= Assembler : Construire un outil à partir d’un modèle déjà entraîné, en y ajoutant ses propres données et son propre écran.
+
+# Choisir un fournisseur les yeux ouverts | 3
+
+Pour la traduction, Boomerang achète. Quatre sociétés répondent. Quatre brochures, quatre poignées de main, quatre fois le mot « révolutionnaire ». Mme Bintz propose de choisir la plus gentille. Constance propose de choisir la plus gentille **parmi celles qui savent traduire « poignée décousue »**.
+
+## Écrire ce que l’on veut, pas comment le faire
+
+Le **cahier des charges** dit le besoin. Le fournisseur propose la solution. Quand on écrit la solution à sa place, on paie un expert pour l’empêcher de penser.
+
+| Partie | Exemple pour la traduction |
+| Qui nous sommes | 64 personnes, des voyageurs du monde entier |
+| Le besoin | Lire en français une déclaration écrite dans une autre langue |
+| Les volumes | Environ 5 000 textes courts par an, deux pointes l’été |
+| Ce qui est obligatoire | Portugais, allemand, anglais, néerlandais, polonais, luxembourgeois. Données gardées en Europe |
+| Ce qui serait bien | Garder les noms de marques sans les traduire |
+| Comment on jugera | La grille, avec ses poids |
+| Le calendrier | Questions le 10, réponse le 20, essai du 24 au 28 |
+
+Trois à cinq pages suffisent. Un cahier de quatre-vingts pages n’attire que ceux qui ont une équipe pour y répondre. Ce ne sont pas toujours les meilleurs.
+
+## Tout le monde passe la même épreuve
+
+Au chapitre 34, M. Flamel avait passé un essai sur nos données. On recommence avec les quatre : cinquante vraies déclarations, sans noms, choisies au hasard, avec dix cas difficiles. Même texte, même délai.
+
+| Société | Justes sur 50 | Prix par an | Remarque |
+| A | 47 | 4 800 € | Garde les textes pour « améliorer le service » |
+| B | 46 | 1 800 € | Répond vite aux questions |
+| C | 49 | 9 600 € | Contrat de cinq ans |
+| D | 38 | 600 € | A traduit « valise cabine » par « placard » |
+
+Entre 46, 47 et 49 sur 50, l’écart ne veut presque rien dire. Rappelez-vous l’entonnoir du hasard, au chapitre 30. La colonne « Remarque » compte donc davantage. B est choisie.
+
+## Les questions qui font bouger les chaises
+
+| Question | Ce que l’on écoute |
+| « Montrez-moi une erreur » | Une réponse concrète, ou un silence |
+| « Que faites-vous de nos textes ? » | « Rien, voici la clause », ou une phrase floue |
+| « Qui répond si cela tombe en panne un dimanche ? » | Un numéro, un délai |
+| « Puis-je appeler un client qui vous a quitté ? » | Le courage |
+| « Comment récupère-t-on nos données en partant ? » | Un format, un délai, un prix |
+| « Quel modèle utilisez-vous, et que se passe-t-il s’il change ? » | La vérité sur ce qu’ils construisent |
+
+La dernière question est propre à l’IA. Beaucoup d’outils sont une jolie boîte autour du modèle d’un autre. Ce n’est pas grave. Mais il faut le **savoir**, car le jour où le modèle change, votre outil change aussi.
+
+!attention Les références données par un vendeur sont ses trois clients les plus heureux. Cherchez-en un quatrième, par vous-même.
+
+## Une société solide ?
+
+Les jeunes sociétés ont souvent les meilleures idées. Elles ont aussi parfois deux mois de trésorerie. On regarde les derniers comptes, publiés au registre de commerce. On demande combien de clients elles ont. On évite d’être le client qui représente la moitié de leur chiffre : le jour où l’on est mécontent, on n’ose plus le dire.
+
+? Deux fournisseurs ont 46 et 47 bonnes réponses sur 50. Comment choisir ?
++ Avec les autres critères, car l’écart est dû au hasard
+~ On prend 47, c’est le meilleur
+~ On prend les deux
+~ On tire au sort et l’on n’en parle plus
+> Une seule bonne réponse d’écart sur cinquante ne prouve rien. Le prix, les données et le contrat pèsent bien plus.
+
+?! Rédigez cinq questions à poser à un vendeur qui propose un « assistant téléphonique intelligent » à un cabinet de médecins.
+> 1. Pouvons-nous l’essayer sur vingt vrais appels, avec des accents d’ici et en luxembourgeois ? 2. Que fait-il quand quelqu’un dit « j’ai très mal à la poitrine » ? 3. L’appelant sait-il qu’il parle à une machine ? 4. Où vont les enregistrements, pour combien de temps, et qui peut les écouter ? 5. Que devient notre numéro de téléphone si nous partons ? La deuxième question vaut à elle seule tout le rendez-vous.
+
+!scene La société D envoie un message d’excuse, écrit dans un luxembourgeois impeccable. « C’est leur outil ? » demande Mme Bintz, impressionnée. « Non, répond Constance. C’est la grand-mère du directeur. » Mme Bintz veut l’embaucher.
+
+!retenir On décrit le besoin, on fait passer la même épreuve à tous, on demande à voir une erreur et la porte de sortie.
+
+= Cahier des charges : Document qui décrit le besoin, les volumes, les obligations et la façon de juger les réponses.
+= Référence client : Entreprise qui utilise déjà l’outil d’un fournisseur et accepte d’en parler.
+
+# Un contrat pour les mauvais jours | 3
+
+Le contrat fait onze pages. Edmond l’a trouvé « normal ». Le juriste l’a rendu couvert de petits drapeaux jaunes. On ne lit pas un contrat pour les jours où tout va bien. On le lit en imaginant un matin de pluie, une panne et un vendeur en vacances.
+
+## Dix questions, et leurs clauses
+
+| Question | Le contrat doit dire |
+| Que fait l’outil ? | Une description, et une qualité mesurable |
+| Et s’il tombe en panne ? | Un délai de réponse, un délai de réparation |
+| À qui sont nos données ? | À nous. Toujours |
+| S’en servent-ils pour entraîner leurs modèles ? | Non, sauf accord écrit |
+| Où sont-elles, et qui les voit ? | Les pays, les sous-traitants, la durée |
+| Que se passe-t-il s’il y a une fuite ? | Ils nous préviennent, et vite |
+| À qui est ce qui a été créé pour nous ? | Les textes, les réglages, les modèles adaptés |
+| Combien, et comment le prix change-t-il ? | Une limite de hausse, un prix par usage |
+| Et si le modèle change ? | On est prévenu, on peut tester avant |
+| Comment part-on ? | Un préavis court, nos données dans un format lisible |
+
+La dernière ligne s’appelle la **réversibilité**. C’est la clause que l’on néglige le plus, et celle que l’on relit le plus vite le jour où l’on veut s’en aller. On la négocie **avant de signer**. Après, on n’a plus rien à échanger.
+
+## La qualité, en nombres
+
+« Un service de qualité » ne veut rien dire. On écrit un **niveau de service** : ce que l’on mesure, la limite, ce qui se passe si elle est franchie.
+
+\`\`\`texte
+titre Extrait, en langage simple
+Disponible : 99,5 % du temps, entre 5 h et 23 h.
+Réponse    : moins de 3 secondes, 95 fois sur 100.
+Qualité    : au moins 90 textes justes sur 100, mesurés chaque
+             trimestre sur nos exemples, par nous.
+Panne      : quelqu'un répond en 30 minutes, la réparation en 4 heures.
+Sinon      : 10 % de la facture du mois sont rendus, et l'on peut
+             partir sans frais après trois mois manqués.
+\`\`\`
+
+Que veut dire 99,5 % ? Entre 5 h et 23 h, il y a 18 heures par jour, donc 540 heures par mois. Une demi-heure sur cent peut manquer : **2 h 42 par mois**. Est-ce acceptable au guichet ? Oui, si l’on sait travailler sans l’outil. Ce sera le chapitre du plan B.
+
+!retenir Dans un contrat d’IA, exigez une ligne de plus que dans les autres : la qualité mesurée **sur vos exemples**, et ce qui arrive si elle baisse.
+
+## Qui est responsable de quoi ?
+
+Pour les données personnelles, Boomerang reste **responsable** devant les voyageurs. Le fournisseur est son **sous-traitant** : il n’agit que sur instruction. Un contrat écrit est obligatoire, avec des points précis fixés par le RGPD, à l’article 28.
+
+Le règlement européen sur l’IA distingue lui aussi des rôles. Le **fournisseur** crée le système et le met sur le marché. Le **déployeur** s’en sert dans son travail. Boomerang est déployeur pour la traduction achetée. Pour Médor, qu’elle fabrique elle-même et utilise sous son nom, elle porte les **deux** chapeaux. Le niveau de ces devoirs dépend du risque. Retrouver des valises n’est pas dans la liste des usages à haut risque. Le cours suivant du parcours est entièrement consacré à ces règles.
+
+!attention Tout ce qui précède vous aide à **poser les questions**. Un contrat important se relit avec un ou une juriste. Trois heures de conseil coûtent moins cher qu’une page mal comprise.
+
+## Les phrases qui doivent vous arrêter
+
+| Phrase du contrat | Ce qu’elle peut cacher |
+| « Le client autorise l’amélioration du service » | Vos textes serviront à entraîner leur modèle |
+| « Les tarifs sont susceptibles d’évoluer » | Sans limite et sans prévenir |
+| « Renouvelé tacitement pour 36 mois » | Un oubli vous coûte trois ans |
+| « Au mieux de nos efforts » | Aucune obligation de résultat |
+| « Résultats fournis à titre indicatif » | Personne ne répond des erreurs |
+
+Aucune n’est interdite. Toutes se discutent. Le renouvellement automatique, par exemple, se note dans l’agenda le jour de la signature, trois mois avant la date.
+
+? Quand négocie-t-on la façon de partir ?
++ Avant de signer
+~ Le jour où l’on est mécontent
+~ Après la première année
+~ Jamais, ce serait impoli
+> Avant la signature, le vendeur veut vous plaire. Après, vous n’avez plus rien à lui offrir.
+
+?! Un service est disponible « 99 % du temps », jour et nuit. Combien d’heures de panne cela autorise-t-il par mois de 30 jours ? Que demanderiez-vous en plus de ce pourcentage, pour un magasin ouvert de 9 h à 18 h ?
+> 30 × 24 = 720 heures. 1 % : **7,2 heures** par mois. Pour le magasin, on demande que la mesure porte sur les **heures d’ouverture**, et que les travaux se fassent la nuit. On demande aussi une durée **maximale d’une seule panne**. Sept heures en une fois, un samedi de décembre, ce n’est pas la même chose que sept fois une heure à trois heures du matin.
+
+!scene Le contrat signé, Alphonse range la chemise. Constance note dans trois agendas la date où l’on peut partir. « Vous êtes romantique », dit Alphonse. « J’ai été mariée », répond-elle.
+
+!retenir Nos données restent à nous, la qualité est un nombre, et la porte de sortie est écrite avant d’entrer.
+
+= Réversibilité : Droit et moyens de quitter un fournisseur en récupérant ses données dans un format utilisable.
+= Niveau de service : Engagement chiffré sur la disponibilité, la rapidité ou la qualité, avec ce qui se passe s’il n’est pas tenu.
+= Sous-traitant : Au sens du RGPD, organisme qui traite des données personnelles pour le compte d’un autre et sur ses instructions.
+
+# Imaginer l’échec avant qu’il arrive | 3
+
+Constance réunit l’équipe et baisse les stores. « Nous sommes dans un an. Médor est un désastre. On en parle encore à la cantine. Vous avez cinq minutes pour écrire **pourquoi**. » Un silence. Puis les stylos se mettent à courir. Même Edmond écrit au dos de sa feuille.
+
+## Le pré-mortem
+
+C’est un exercice du psychologue Gary Klein. On l’appelle **pré-mortem**, l’inverse de l’autopsie : on cherche la cause de la mort pendant que le patient va bien.
+
+Pourquoi est-ce si efficace ? Si l’on demande « quels sont les risques ? », les gens se taisent, par politesse ou par loyauté. Si l’on dit « c’est arrivé, expliquez-le », ils deviennent des détectives. L’imagination se débloque. Et critiquer devient une preuve d’intelligence, au lieu d’être un manque d’enthousiasme.
+
+| Étape | Durée |
+| On annonce l’échec, avec des détails | 2 minutes |
+| Chacun écrit seul ses raisons | 5 minutes |
+| Tour de table : une raison chacun, jusqu’à épuisement | 20 minutes |
+| On vote pour les cinq plus probables ou plus graves | 10 minutes |
+| Pour chacune : qui fait quoi, dès lundi ? | 20 minutes |
+
+## Ce que l’équipe a écrit
+
+| Qui | « Médor a échoué parce que… » |
+| Boniface | « Les photos n’ont pas été finies. L’été est arrivé avant. » |
+| Edmond | « Le vieux logiciel n’a jamais voulu. » |
+| Lambert | « On nous a demandé d’aller plus vite, et l’on a cessé de vérifier. » |
+| Mme Bintz | « Les gens ont cru que c’était pour supprimer des postes. » |
+| Wivine | « Les Portugais ont été servis en dernier. » |
+| Alphonse | « Isaure est partie chez un concurrent. » |
+| Isaure | « Je suis partie chez un concurrent. » |
+
+Il y a eu un long moment après la dernière lecture. Puis Hermine a demandé à Isaure de rester cinq minutes. C’est aussi à cela que sert l’exercice.
+
+## Le registre
+
+On garde le résultat dans un tableau vivant, le **registre des risques**. Un bon risque s’écrit en trois morceaux : **à cause de**…, **il se peut que**…, **donc**…
+
+« À cause de l’été, il se peut que les photos prennent six semaines de retard, donc que le pilote commence en octobre. » Voilà une phrase avec laquelle on peut travailler. « Risque : photos » n’est qu’une étiquette.
+
+| Risque | Chance | Effet | Que fait-on ? | Qui |
+| Photos en retard | Forte | Fort | Deux saisonniers, dès février | Boniface |
+| Logiciel rebelle | Moyenne | Très fort | Un essai de lien la première semaine | Edmond |
+| Isaure s’en va | Faible | Très fort | Notice, binôme, et parler avec elle | Hermine |
+| Déclarations à retraduire | Moyenne | Moyen | L’outil acheté, essayé sur 50 textes | Wivine |
+| Panne pendant le pilote | Moyenne | Faible | L’ancienne méthode reste prête | Mme Bintz |
+
+%matrice Où porter son attention : Rare et peu grave = On note, on passe > Fréquent et peu grave = On simplifie, on automatise > Rare et très grave = On prépare un plan B > Fréquent et très grave = On agit cette semaine
+
+## Quatre réponses possibles
+
+| Réponse | Elle veut dire | Exemple |
+| Éviter | On change le projet pour que cela n’arrive plus | On laisse les skis |
+| Réduire | On rend le risque plus petit | Tester le lien tôt |
+| Transférer | Un autre le porte | Assurance, clause du contrat |
+| Accepter | On vit avec, en le sachant | Une panne courte |
+
+« Accepter » est une vraie réponse, si elle est écrite et signée. Sans signature, ce n’est pas de l’acceptation. C’est de l’oubli.
+
+!attention Un registre que l’on remplit en janvier et que l’on ouvre en septembre est un herbier. On en relit les cinq premières lignes toutes les deux semaines, à voix haute, et l’on barre avec plaisir.
+
+## Les risques propres à l’IA
+
+| Risque | Signe | Réponse |
+| L’outil se trompe davantage pour un groupe | Une note plus basse dans une langue | Mesurer par groupe, règle à part |
+| Les gens le croient trop | On ne regarde plus les photos | Écran qui force à comparer |
+| Le modèle vieillit | La note baisse chaque mois | Mesure et alerte |
+| Une donnée privée s’affiche | Un nom sur le mauvais écran | Droits d’accès, essais réguliers |
+| Le fournisseur change le modèle | Des réponses différentes un lundi | Rejouer les tests avant |
+
+? Quel risque est bien écrit ?
++ « À cause du vieux logiciel, il se peut que le lien prenne douze semaines, donc que le pilote manque l’été »
+~ « Informatique »
+~ « Il pourrait y avoir des problèmes »
+~ « Edmond »
+> Une cause, un événement, un effet. On peut agir sur chacun des trois.
+
+?! Faites le pré-mortem d’un projet simple : une fête surprise pour les 60 ans d’une collègue. Écrivez cinq causes d’échec, puis une action pour chacune.
+> 1. Elle l’a appris : un seul groupe de messages, sans elle, avec un nom ennuyeux comme « Comptabilité 2019 ». 2. Elle n’est pas venue : son conjoint est complice. 3. Il n’y avait rien à manger pour les végétariens : on demande une semaine avant. 4. La salle était fermée : on va chercher la clé la veille. 5. Elle déteste les surprises : on pose la question à sa sœur, **avant tout le reste**. La cinquième est la plus importante, et c’est toujours celle à laquelle on pense en dernier.
+
+!scene Isaure est restée. Elle a demandé deux choses : un binôme, et un bureau avec une fenêtre. Hermine a dit oui aux deux. « Vous auriez pu le dire plus tôt. » « Personne n’avait demandé pourquoi le projet avait échoué », répond Isaure.
+
+!retenir Imaginez l’échec, demandez pourquoi, écrivez cinq risques avec une cause, un effet, une action et un nom. Puis relisez-les.
+
+= Pré-mortem : Exercice où l’on imagine que le projet a échoué, pour en trouver les causes avant qu’elles arrivent.
+= Registre des risques : Tableau vivant des dangers du projet, avec leur chance, leur effet, une action et une personne.
+
+# Combien garder pour les ennuis ? | 3
+
+Le budget contient une réserve de presque 18 000 €. Pourquoi ce nombre ? Constance avoue : c’est ce qui restait. Alphonse retire ses lunettes, ce qu’il ne fait que dans les cas graves. « Une réserve n’est pas un reste », dit-il. Ils vont donc la calculer.
+
+## La moyenne ne suffit pas
+
+Pour chaque risque, l’équipe a donné trois nombres : la chance qu’il arrive, et le coût le plus bas et le plus haut. Un premier calcul multiplie la chance par le coût moyen.
+
+\`\`\`feuille
+titre L'attente de chaque risque
+| Risque | Chance | Coût bas | Coût haut | Attente |
+| Photos en retard | 50 % | 6 000 € | 24 000 € | =B2*(C2+D2)/2 {€} |
+| Logiciel difficile à relier | 40 % | 8 000 € | 30 000 € | =B3*(C3+D3)/2 {€} |
+| Spécialiste qui s'en va | 15 % | 10 000 € | 40 000 € | =B4*(C4+D4)/2 {€} |
+| Déclarations à retraduire | 30 % | 3 000 € | 12 000 € | =B5*(C5+D5)/2 {€} |
+| Panne pendant le pilote | 25 % | 2 000 € | 9 000 € | =B6*(C6+D6)/2 {€} |
+| Total | | | | =SOMME(E2:E6) {€} |
+\`\`\`
+
+Le total est d’environ **22 500 €**. C’est une moyenne. Or, un projet ne vit pas la moyenne. Il vit **une** histoire : soit Isaure part, soit elle reste. Elle ne part pas à 15 %.
+
+## Dix mille malchances
+
+On reprend donc les dés du chapitre 49. Pour chaque vie possible, on tire chaque risque au sort. S’il arrive, on tire son coût. On additionne.
+
+\`\`\`python
+import csv, random
+
+risques = [(r["risque"], float(r["chance"]), float(r["mini"]), float(r["maxi"]))
+           for r in csv.DictReader(open("risques.csv", encoding="utf-8"), delimiter=";")]
+de = random.Random(5)
+
+def ennuis():
+    return sum(de.uniform(bas, haut) for _, chance, bas, haut in risques
+               if de.random() < chance)
+
+vies = sorted(ennuis() for _ in range(10_000))
+print(f"Aucun ennui : {sum(v == 0 for v in vies) / 100:.0f} % des vies")
+for part in (50, 80, 90, 95):
+    print(f"Une réserve de {vies[part * 100]:>6,.0f} € suffit {part} fois sur 100".replace(",", " "))
+suffit = sum(v <= 18000 for v in vies) / 100
+print(f"Les 18 000 € du budget suffisent {suffit:.0f} fois sur 100")
+\`\`\`
+
+\`\`\`resultat
+Aucun ennui : 14 % des vies
+Une réserve de 20 597 € suffit 50 fois sur 100
+Une réserve de 36 394 € suffit 80 fois sur 100
+Une réserve de 45 438 € suffit 90 fois sur 100
+Une réserve de 53 102 € suffit 95 fois sur 100
+Les 18 000 € du budget suffisent 44 fois sur 100
+\`\`\`
+
+Les 18 000 € suffisent **moins d’une fois sur deux**. Voilà ce que valait le « reste ». Pour être tranquille quatre fois sur cinq, il faut environ 36 000 €.
+
+\`\`\`python
+import matplotlib.pyplot as plt
+
+fig, ax = plt.subplots(figsize=(6.8, 3.1))
+seuils = list(range(0, 70001, 500))
+parts = [sum(v <= s for v in vies) / 100 for s in seuils]
+ax.plot([s / 1000 for s in seuils], parts, color="#0b6fae", lw=2.4)
+for euros, couleur, texte in [(18000, "#b30d13", "18 000 € :\\nle reste du budget"), (vies[8000], "#0b6fae", "36 000 € :\\nquatre fois sur cinq")]:
+    part = sum(v <= euros for v in vies) / 100
+    ax.plot([euros / 1000], [part], "o", color=couleur, ms=8)
+    ax.text(euros / 1000 + 1.8, part - 13, texte, color=couleur)
+ax.set_ylim(0, 105); ax.set_xlim(0, 70)
+ax.set_yticks([0, 50, 80, 100], ["0", "50", "80", "100 fois\\nsur 100"])
+ax.set_xlabel("réserve, en milliers d'euros")
+ax.spines[["top", "right"]].set_visible(False)
+ax.set_title("Plus la réserve est grande, plus elle suffit souvent", loc="left")
+plt.show()
+\`\`\`
+
+\`\`\`figure
+ia9/bourse_aux_ennuis
+La courbe part de 14 : c'est la part des vies où rien n'arrive.
+\`\`\`
+
+## Deux tiroirs
+
+Faut-il demander 18 000 € de plus au budget de Médor ? Hermine propose mieux : deux réserves.
+
+| | Réserve du projet | Réserve de la direction |
+| Montant | 18 000 € | 18 000 € |
+| Qui la tient | Constance | Hermine |
+| Pour quoi | Les ennuis de la liste | Le reste, et l’imprévu |
+| Comment l’ouvrir | Constance décide, et l’écrit | Constance demande, Hermine répond en trois jours |
+
+C’est une bonne idée pour une raison humaine. Si toute la réserve est dans la poche du projet, elle sera dépensée. Pas par malhonnêteté. Parce que le travail **s’étale** jusqu’à remplir la place qu’on lui donne. Un tiroir fermé, avec une question avant de l’ouvrir, protège tout le monde.
+
+!retenir La réserve se calcule à partir des risques. Elle est visible, elle a un propriétaire, et l’on dit chaque mois combien il en reste.
+
+## Agir coûte parfois moins que garder
+
+Regardez la première ligne : « Photos en retard » pèse 7 500 € dans l’attente. Deux saisonniers coûtent 5 100 €. S’ils font passer la chance de 50 à 10 %, l’attente tombe à 1 500 €. On économise 6 000 € de malchance pour 5 100 € de salaire. **Réduire un risque peut être un très bon achat.**
+
+| Action | Coût | Attente avant | Attente après | Gain |
+| Deux saisonniers | 5 100 € | 7 500 € | 1 500 € | +900 € |
+| Essai du lien, dès la première semaine | 800 € | 7 600 € | 3 800 € | +3 000 € |
+| Notice et binôme | 2 500 € | 3 750 € | 1 250 € | 0 € |
+
+La troisième action ne « rapporte » rien. L’équipe la fait quand même. Elle protège d’un malheur rare et très lourd, comme un casque.
+
+? Que veut dire une réserve « à 80 % » ?
++ Elle suffit dans quatre projets sur cinq
+~ Elle représente 80 % du budget
+~ Elle est déjà dépensée à 80 %
+~ Il y a 80 % de chances d’en avoir besoin
+> Dans une vie sur cinq, elle ne suffira pas. Il faut donc aussi savoir qui appeler ce jour-là.
+
+?! Trois risques : 20 % de chance de perdre 10 000 €, 50 % de perdre 4 000 €, 10 % de perdre 30 000 €. Calculez l’attente totale. Quelle est la probabilité que rien n’arrive ? Que pensez-vous d’une réserve égale à l’attente ?
+> Attente : 2 000 + 2 000 + 3 000 = **7 000 €**. Rien n’arrive : 0,8 × 0,5 × 0,9 = **36 %**. Avec 7 000 €, on couvre seulement le petit risque de 4 000 €. Dès que l’un des deux autres arrive, la réserve ne suffit plus. L’attente est une moyenne entre des vies très différentes. Ici, on garde plutôt 14 000 € pour les deux premiers risques, et l’on traite le troisième autrement : une assurance, ou une action pour le rendre plus rare.
+
+!scene Alphonse remet ses lunettes. Il ouvre le tiroir de la direction, y pose une enveloppe et la clé à côté. Hermine déplace la clé. On ne met pas la clé à côté, Alphonse. Même au bureau.
+
+!retenir L’attente est une moyenne, la vie est un tirage. On calcule la réserve, on la partage en deux tiroirs, et l’on préfère parfois payer pour réduire le risque.
+
+= Valeur attendue : Chance qu’une chose arrive, multipliée par ce qu’elle coûte. C’est une moyenne sur un très grand nombre de vies.
+= Réserve de direction : Somme gardée par le sponsor pour l’imprévu, hors de la main du projet.
+
+# Faire le point : le plan sur un mur | 3
+
+Le conseil d’administration vient visiter. Il a vingt minutes. Constance n’ouvre pas son ordinateur. Elle emmène tout le monde devant le mur. Tout le projet y est, lisible debout, avec un café. Le plus jeune du conseil le photographie. La plus ancienne lit tout, y compris la ligne « Prises électriques ».
+
+## Neuf feuilles sur le mur
+
+| Feuille | Elle répond à… | Chapitre |
+| La charte | Pourquoi ? Jusqu’où ? | 18 |
+| Les rôles et la grille RACI | Qui ? | 38, 39 |
+| Le découpage | Quoi ? | 45 |
+| La liste et le mur de cartes | Que fait-on cette semaine ? | 43, 44 |
+| Le planning et ses chances | Quand ? | 48, 49 |
+| Le budget et sa courbe | Combien ? | 51, 52 |
+| Le registre des risques | Et si… ? | 57 |
+| Les réserves | Combien reste-t-il ? | 58 |
+| Les prochaines portes | Quand décide-t-on ? | 36, 41 |
+
+Un plan de projet n’est pas un document de cent pages. C’est l’ensemble de ces neuf réponses, **à jour**. Si une feuille a plus de deux semaines, on la refait ou on l’enlève.
+
+## Relier les morceaux
+
+Neuf feuilles séparées ne font pas un plan. Il faut qu’elles se répondent. Si l’on dessinait le plan comme une base de données, on obtiendrait ceci.
+
+\`\`\`schema
+titre Ce qui tient ensemble dans un plan
+MORCEAU (_morceau, nom, fini_quand, #responsable > PERSONNE)
+PERSONNE (_personne, nom, role, jours_par_semaine)
+TACHE (_tache, #morceau > MORCEAU, bien, probable, mal)
+ATTENTE (_#tache > TACHE, _#avant > TACHE)
+RISQUE (_risque, #tache > TACHE, chance, cout, action)
+\`\`\`
+
+Suivez les flèches. Chaque tâche fait partie d’un morceau. Chaque morceau a **un** responsable. Une tâche peut en attendre d’autres. Un risque menace une tâche précise. Si vous trouvez un risque qui ne menace aucune tâche, il est mal écrit. Si vous trouvez une tâche sans morceau, elle n’est pas dans le projet.
+
+## Dix contrôles avant de partir
+
+1. Chaque morceau a-t-il un nom en face, et un seul ?
+2. Cette personne a-t-elle vraiment du temps ?
+3. Les morceaux ennuyeux sont-ils dans le dessin ?
+4. Chaque tâche a-t-elle trois durées ?
+5. Connaît-on le chemin critique ?
+6. La date annoncée a-t-elle quatre chances sur cinq ?
+7. Le budget compte-t-il les gens ?
+8. La réserve vient-elle d’un calcul ?
+9. Le contrat dit-il comment partir ?
+10. La prochaine porte a-t-elle une date ?
+
+!attention Dix « oui » ne garantissent rien. Mais un seul « non » annonce presque toujours le premier ennui.
+
+## Ce que l’on dit en une minute
+
+La plus ancienne du conseil demande un résumé. Constance s’est entraînée devant Gérard.
+
+\`\`\`consigne
+titre Le projet en une minute
+Nous construisons Médor pour rendre les valises muettes à leurs propriétaires.
+L'essai a réussi : 83 bonnes propositions sur 100, sauf en portugais, où l'on continue à la main.
+Une équipe de six y travaille. Mme Bintz décide de ce qui est utile.
+Il coûte 180 000 euros, réserve comprise. 18 000 euros de plus attendent dans le tiroir d'Hermine.
+Il sera ouvert partout avant la mi-septembre, avec quatre chances sur cinq.
+Le plus grand danger est le vieux logiciel. Edmond le teste cette semaine.
+La prochaine décision sera prise avant le pilote.
+Ce que je vous demande : rien aujourd'hui. Et une réponse rapide le jour venu.
+\`\`\`
+
+Huit phrases : pourquoi, preuve, équipe, argent, date, danger, prochaine étape, demande. Vous pouvez recopier ce modèle. Il marche pour une fusée comme pour un potager.
+
+? Que manque-t-il à ce plan : charte, équipe, découpage, planning, budget ?
++ Les risques et la réserve
+~ Un logo
+~ Une application
+~ Rien
+> Sans eux, le plan ne décrit que la vie où tout va bien. Elle arrive trois fois sur cent.
+
+?! Écrivez le résumé en une minute d’un projet que vous connaissez : un déménagement, un voyage, une fête, un outil au travail. Huit phrases, dans l’ordre du modèle.
+> Exemple : « Nous déménageons pour que les enfants aient chacun une chambre. Nous avons visité, mesuré, et le canapé passe. Ma sœur conduit le camion, je fais les cartons. Cela coûte 1 400 €, dont 200 pour les surprises. Nous dormirons là-bas le 14, avec quatre chances sur cinq. Le plus grand danger est l’ascenseur, en panne une semaine sur trois. Je l’appelle demain, si l’on peut appeler un ascenseur. J’ai besoin de toi samedi de 9 h à midi, avec des gants. » La dernière phrase est la plus utile : une demande précise.
+
+!scene « Et le cactus ? » demande la plus ancienne en partant. Il est sur le rebord, juste sous le planning. « C’est notre plus vieux collaborateur, dit Lambert. Il a vu passer onze projets. » « Et combien ont réussi ? » Tout le monde regarde Gérard. Il garde le secret professionnel.
+
+!retenir Neuf réponses à jour sur un mur valent mieux que cent pages dans un tiroir. Le plan est prêt. Il reste le plus difficile : les gens.
+
+# L’outil que personne n’ouvre | 4
+
+Au sous-sol, derrière la chaudière, Edmond garde une étagère qu’il appelle « le cimetière ». Un logiciel de planning, acheté en 2016. Une tablette par bureau, encore sous plastique. Un robot qui devait accueillir les visiteurs. Tous marchaient très bien. Aucun n’a servi. Constance prend une photo de l’étagère. Elle ira sur le mur, à côté du planning.
+
+## Installé n’est pas utilisé
+
+Un outil a trois vies. Il est **installé** : c’est une facture. Il est **utilisé** : c’est une habitude. Il est **utile** : c’est un gain. Le conseil d’administration félicite souvent les équipes pour la première. L’argent n’arrive qu’à la troisième.
+
+%flux Le chemin du gain : Installé > Essayé une fois > Utilisé chaque jour > Bien utilisé > Utile
+
+À chaque flèche, on perd du monde. Une enquête de la société Prosci, menée auprès de plus de mille professionnels et mise à jour fin 2026, donne une idée de l’endroit où cela bloque : 63 % citent d’abord des causes **humaines**. Pas la technique. Les gens, leurs habitudes, leurs peurs et leur manque de temps.
+
+## Deux questions que chacun se pose
+
+Dès 1989, le chercheur Fred Davis a montré que l’usage d’un outil dépend surtout de deux idées dans la tête des gens.
+
+| Question silencieuse | Si la réponse est non |
+| « Est-ce que cela m’aide, **moi** ? » | On l’ouvre quand la cheffe passe |
+| « Est-ce que c’est facile ? » | On l’ouvre, on soupire, on referme |
+
+Le mot important est « moi ». « Cela aide l’entreprise » n’a jamais fait cliquer personne. Lambert veut savoir si Médor lui évitera de se baisser sous les étagères. Son dos a un avis là-dessus.
+
+\`\`\`feuille
+titre Ce que l'usage change au gain
+| Part des valises traitées avec Médor | Gain par an | Coût par an | Reste |
+| 100 % | 89 800 € | 30 000 € | =B2-C2 {€} |
+| 70 % | =B2*0,7 {€} | 30 000 € | =B3-C3 {€} |
+| 40 % | =B2*0,4 {€} | 30 000 € | =B4-C4 {€} |
+| 20 % | =B2*0,2 {€} | 30 000 € | =B5-C5 {€} |
+\`\`\`
+
+Le modèle est le même sur les quatre lignes. Avec 20 % d’usage, l’entreprise **perd** de l’argent chaque année. Un modèle un peu moins bon, que tout le monde utilise, vaut mieux qu’un modèle brillant sous plastique.
+
+!retenir Le gain d’un outil, c’est sa qualité **multipliée** par son usage. Si l’un des deux vaut zéro, le produit aussi.
+
+## Pourquoi les gens n’ouvrent pas
+
+| Ce que l’on voit | Ce qu’il y a dessous | Ce que l’on fait |
+| « Je n’ai pas le temps » | L’outil s’ajoute au travail, il ne remplace rien | On enlève une tâche |
+| « Je n’y pense pas » | Il est dans une autre fenêtre | On le met là où l’on travaille |
+| « Il se trompe » | Une erreur, vue une fois, a tout gâché | On montre les notes, les bonnes et les mauvaises |
+| « Je fais mieux tout seul » | C’est peut-être vrai | On mesure, et l’on apprend de cette personne |
+| Rien du tout, un sourire | Une peur | On écoute, au chapitre suivant |
+
+La deuxième ligne se règle en un après-midi, et c’est la plus fréquente. Un bouton dans l’écran habituel vaut trois heures de formation.
+
+? Un outil juste à 95 % est utilisé par 10 % des gens. Un autre, juste à 85 %, par 80 % des gens. Lequel rapporte le plus ?
++ Le second
+~ Le premier
+~ Les deux, à égalité
+~ Aucun
+> 95 × 10 contre 85 × 80. L’usage pèse beaucoup plus lourd que dix points de qualité.
+
+?! Pensez à un outil que l’on vous a donné et que vous n’utilisez pas : au travail, à la cuisine, dans votre téléphone. Écrivez la vraie raison. Puis ce qu’il aurait fallu faire.
+> Exemple : une machine à pain. Raison donnée : « Pas le temps. » Vraie raison : elle est rangée en haut du placard, derrière la fondue. Il aurait fallu la laisser sur le plan de travail et la remplir le soir. C’est exactement le problème du logiciel « dans une autre fenêtre ». La plupart des outils ne meurent pas d’un défaut. Ils meurent d’un placard.
+
+!scene Edmond a épousseté le robot d’accueil. Il dit encore : « Bonjour, je suis nouveau. » Il est là depuis neuf ans. Mme Bintz trouve cela si triste qu’elle lui serre la pince.
+
+!retenir On ne livre pas un outil, on installe une habitude. Elle vient si l’outil aide la personne elle-même, et s’il est déjà sous sa main.
+
+= Adoption : Fait que les gens utilisent vraiment un nouvel outil, régulièrement et comme prévu.
+= Utilité perçue : Ce qu’une personne pense gagner, elle, en utilisant un outil. C’est ce qui décide de l’usage, plus que l’utilité réelle.
+
+# Écouter un non | 4
+
+Lambert a croisé les bras. « Je n’en veux pas. » Dix-neuf ans de carnets, des milliers de valises. Un consultant dirait : « Résistance au changement. » Constance tire une chaise. « Racontez-moi. » Elle apprend trois choses en dix minutes, dont une que personne n’avait vue.
+
+## Un non est une information
+
+Quand quelqu’un refuse, on a envie de le convaincre. C’est le meilleur moyen de ne rien apprendre. On appelle « résistance » ce que l’on n’a pas encore compris.
+
+Voici ce que Lambert a dit, dans l’ordre.
+
+1. « La photo ne montre pas l’odeur. » Une valise restée près d’un moteur sent le kérosène. Il sait alors par quel avion elle est venue.
+2. « Si la machine propose cinq noms, on ne lira plus la déclaration. » C’est le danger que l’on verra au chapitre 68.
+3. « Et moi, je servirai à quoi ? »
+
+La première est une idée pour l’outil : ajouter une case « odeur ». La deuxième est un vrai risque. La troisième est la vraie raison. Elle est arrivée en dernier, comme toujours.
+
+## Six sortes de non
+
+| Le non dit… | Il veut dire… | Ce qui aide |
+| « Je ne comprends pas » | Manque d’explication | Montrer, sur un cas |
+| « Je ne suis pas d’accord » | Il voit un défaut réel | Écouter, corriger l’outil |
+| « Je n’y arriverai pas » | Peur d’être ridicule | S’entraîner sans public |
+| « J’y perds » | Un pouvoir, une prime, un horaire | En parler clairement, négocier |
+| « Encore ? » | Fatigue des projets | Arrêter autre chose |
+| « Je ne vous crois pas » | Une promesse passée, non tenue | Tenir une petite promesse, puis une autre |
+
+Le remède dépend de la ligne. Former quelqu’un qui y perd ne sert à rien. Rassurer quelqu’un qui a trouvé un défaut est insultant.
+
+!attention La phrase « les gens n’aiment pas le changement » est fausse. Les gens déménagent, se marient, changent de téléphone. Ils n’aiment pas **être changés**.
+
+## Mener la conversation
+
+\`\`\`dialogue
+titre Dix minutes avec Lambert
++ Constance : Qu'est-ce qui vous inquiète le plus ?
+- Lambert : Que ça se trompe.
++ Constance : Et si cela se trompe, que se passe-t-il ?
+- Lambert : On appelle quelqu'un pour rien.
++ Constance : Et ensuite ?
+- Lambert : Ensuite… on dira que c'était mieux avec Lambert. Ou qu'on n'a plus besoin de Lambert.
++ Constance : Laquelle des deux vous fait le plus peur ?
+- Lambert : Les deux, le même jour.
+\`\`\`
+
+Trois règles. On pose des questions **ouvertes**. On laisse un silence après la réponse : la deuxième phrase est toujours meilleure que la première. On ne promet **rien** que l’on ne puisse tenir. À « servirai-je encore ? », Constance n’a pas répondu « bien sûr ! ». Elle a dit : « Je ne sais pas encore à quoi votre poste ressemblera. Je veux que nous le dessinions ensemble, mercredi. » Il est venu mercredi.
+
+## Ce que l’on fait des réponses
+
+Constance note chaque objection dans un tableau **visible de tous**, avec une réponse et une date.
+
+| Objection | Réponse | Pour quand |
+| L’odeur ne se voit pas | Une case « indice » à remplir à la main | Prochaine boucle |
+| On ne lira plus la déclaration | L’écran montre le texte **avant** les noms | Fait |
+| On perd le rangement par marque | On le garde, il aide aussi Médor | Fait |
+| Et si je suis plus lent ? | Aucun temps par personne n’est regardé. Écrit et signé | Avant le pilote |
+
+Une objection sans réponse grandit dans l’ombre. Une objection affichée avec la réponse « non, et voici pourquoi » rétrécit au soleil.
+
+? Une collègue dit : « Encore un nouveau truc ! » Que comprenez-vous d’abord ?
++ Qu’elle est peut-être fatiguée par les projets précédents
+~ Qu’elle est contre le progrès
+~ Qu’elle n’a rien compris
+~ Qu’il faut une formation plus longue
+> On vérifie en demandant : « Lequel était de trop ? » Puis l’on regarde ce que l’on peut arrêter.
+
+?! Une infirmière refuse un outil qui écrit les comptes rendus. Elle dit : « Je tape plus vite. » Que demandez-vous, et quelles raisons pourraient se cacher dessous ?
+> On demande : « Montrez-moi comment vous faites », puis « Qu’est-ce que l’outil raterait ? » Raisons possibles : l’outil oublie ce que le patient n’a pas dit, mais que l’on voit. Écrire est aussi sa façon de **réfléchir**. Elle craint d’être responsable d’une phrase qu’elle n’a pas écrite. Ou elle tape vraiment plus vite, et il faut la laisser faire. Dans tous les cas, le mot « résistance » n’a rien expliqué.
+
+!scene La semaine suivante, la case « indice » apparaît sur le prototype. Lambert la remplit pour la première fois : « Sent le fromage. Vol de Genève. » C’était exact. Il décroise un bras.
+
+!retenir Un non contient une idée, un risque ou une peur, souvent les trois. On écoute jusqu’à la troisième raison, puis l’on répond par écrit.
+
+= Résistance au changement : Nom donné au refus d’un nouveau fonctionnement. C’est un signal à comprendre, et non un défaut de caractère.
+
+# Les cinq pas d’une personne | 4
+
+Rosita, qui fait le ménage, sait se servir de Médor. Elle a regardé Isaure trois soirs de suite. Boniface a suivi la formation de quatre heures. Il ne sait toujours pas pourquoi l’on fait tout cela. L’un a le « pourquoi » qui manque, l’autre a déjà le « comment ». La même formation pour tous serait donc du temps perdu deux fois.
+
+## Personne ne saute un pas
+
+Jeff Hiatt a étudié des centaines de changements. Il a trouvé que chaque personne passe par cinq pas, dans cet ordre. En anglais, leurs initiales forment le mot **ADKAR**.
+
+| Pas | En anglais | La personne pense |
+| 1. Savoir pourquoi | “Awareness” | « Je comprends le problème » |
+| 2. Avoir envie | “Desire” | « Je veux bien essayer » |
+| 3. Savoir comment | “Knowledge” | « On m’a montré » |
+| 4. Savoir faire | “Ability” | « J’y arrive, un jour de pluie, avec une file d’attente » |
+| 5. Tenir | “Reinforcement” | « Je continue, même si personne ne regarde » |
+
+Une entreprise change quand les **personnes** changent, une par une. Un mail à tout le monde n’a jamais fait avancer personne de deux pas.
+
+## Où chacun est-il arrêté ?
+
+La question utile est : quel est le **premier** pas qui manque ? C’est là qu’il faut aider. Travailler sur un pas plus loin ne sert à rien.
+
+| Personne | Déjà fait | Premier pas manquant | On l’aide avec… |
+| Boniface | Rien encore | 1. Savoir pourquoi | Une matinée au guichet |
+| Lambert | Pas 1 | 2. Avoir envie | Une réponse sur son poste |
+| Wivine | Pas 1 à 3 | 4. Savoir faire | Dix essais sans public |
+| Mme Bintz | Pas 1 à 4 | 5. Tenir | Moins de papier, un merci |
+
+Envoyer Lambert en formation, c’est le pas 3. Mais il est arrêté au pas 2. Il écoutera poliment, et rentrera avec un beau classeur.
+
+## Aider à chaque pas
+
+| Pas | Ce qui marche | Ce qui ne marche pas |
+| Pourquoi | Voir le problème de ses yeux. Une matinée au guichet, avec une dame qui pleure | Un discours sur l’innovation |
+| Envie | Une réponse à « et moi ? ». Un collègue respecté qui l’a adopté | Une prime, un ordre |
+| Comment | Une démonstration courte, sur son vrai travail | Une vidéo d’une heure |
+| Faire | S’entraîner dix fois, avec quelqu’un à côté | Un examen |
+| Tenir | Retirer l’ancien outil, montrer les progrès, dire merci | Un poster |
+
+Pour Boniface, Constance ne prépare rien. Elle l’emmène au guichet un lundi matin. Une famille y attend une poussette depuis six jours. Le soir, il demande : « C’est quand, les photos, exactement ? » Il venait de faire le premier pas et le deuxième, d’un seul coup.
+
+!retenir On cherche le premier pas manquant, et l’on travaille là. Former quelqu’un qui n’a pas envie, c’est arroser un parapluie.
+
+## Et le chef ?
+
+On oublie toujours Hermine. A-t-elle fait ses cinq pas ? Elle sait pourquoi, elle a envie. Mais sait-elle **soutenir** un projet ? Venir à la démonstration, poser une question, ne pas demander de nouvelle fonction dans l’ascenseur. Cela s’apprend aussi. Constance lui a préparé une petite carte : trois phrases à dire, deux à éviter. Hermine la garde dans son téléphone, entre la liste des courses et le code de l’alarme.
+
+? Une personne a compris le but et suivi la formation, mais n’utilise pas l’outil devant les clients. Quel pas lui manque ?
++ Le quatrième : savoir faire en vrai
+~ Le premier
+~ Le deuxième
+~ Aucun, elle est paresseuse
+> Savoir et savoir faire sont deux choses. Tout le monde sait comment on fait un gâteau. Il faut maintenant quelques gâteaux ratés, sans public.
+
+?! Vous voulez que votre famille trie enfin ses déchets. Votre conjoint sait trier mais oublie. Votre fils ne voit pas l’intérêt. Votre belle-mère est d’accord, mais met tout dans la poubelle bleue. À quel pas chacun est-il, et que faites-vous ?
+> **Conjoint** : pas 5, tenir. On place la bonne poubelle à la place de l’ancienne. **Fils** : pas 1, pourquoi. Une visite au centre de tri vaut dix discours. **Belle-mère** : pas 3, comment. Une étiquette avec des dessins sur chaque couvercle. Remarquez qu’un seul message à toute la famille (« Il faut trier ! ») n’aurait aidé personne.
+
+!scene Constance remplit la dernière ligne du tableau : elle-même. Pourquoi, oui. Envie, oui. Comment, à peu près. Faire, cela dépend des jours. Tenir… Elle regarde l’heure, il est vingt heures. Elle ferme l’ordinateur. Tenir, c’est aussi rentrer chez soi.
+
+!retenir Savoir pourquoi, avoir envie, savoir comment, savoir faire, tenir. Chacun avance à son rythme, et l’on aide au premier pas qui manque.
+
+= ADKAR : Modèle de changement en cinq pas pour une personne : savoir pourquoi, avoir envie, savoir comment, savoir faire, tenir.
+
+# Une petite victoire, puis une autre | 4
+
+Mars. Il fait gris, Médor n’est pas prêt, et le conseil d’administration s’impatiente. Constance envoie un message de deux lignes : « Le vélo d’enfant est rentré chez lui ce matin. Il attendait depuis octobre. » C’est le nouveau message automatique, celui des 48 heures, qui l’a retrouvé. Le téléphone sonne toute la journée. On veut voir la photo.
+
+## Pourquoi il faut gagner tôt
+
+Un projet dure huit mois. L’enthousiasme dure trois semaines. Entre les deux, il faut du carburant. Une **petite victoire** est un vrai résultat, visible, obtenu vite. Elle prouve que le projet n’est pas qu’un planning.
+
+| Une vraie petite victoire | Une fausse |
+| Le vélo retrouvé grâce au message automatique | « Le comité de pilotage s’est réuni » |
+| Le nom écrit en grand sur l’écran | « L’architecture est validée » |
+| Quarante étiquettes relues par Wivine en une heure | « Le projet a un logo » |
+
+La différence est simple : quelqu’un **hors de l’équipe** peut dire « ah oui, c’est mieux ».
+
+## Les huit étapes de Kotter
+
+John Kotter, professeur à Harvard, a décrit huit étapes pour changer une organisation. ADKAR regardait une personne. Kotter regarde toute la maison.
+
+| Étape | Chez Boomerang |
+| 1. Montrer l’urgence | Le film de la file d’attente, en juillet |
+| 2. Réunir un groupe solide | Hermine, Mme Bintz, Lambert, Edmond |
+| 3. Dire où l’on va | « Une valise retrouvée en une demi-heure » |
+| 4. Le répéter partout | À la cantine, au guichet, sur le mur |
+| 5. Enlever les obstacles | Un mot de passe, une prise, une règle inutile |
+| 6. Gagner vite, un peu | Le vélo |
+| 7. Continuer après la première victoire | Le deuxième guichet |
+| 8. En faire une habitude | Les nouveaux l’apprennent le premier jour |
+
+La plupart des projets s’arrêtent entre la sixième et la septième étape. On gagne une fois, on fait la fête, et l’on passe à autre chose. L’ancien fonctionnement, qui attendait dans le couloir, revient s’asseoir.
+
+!attention « Montrer l’urgence » ne veut pas dire faire peur. « Si nous ne changeons pas, nous fermerons » marche une fois. Ensuite, les gens cherchent un autre travail.
+
+## Choisir ses victoires
+
+On les prévoit, comme le reste. Constance a cherché, dans le découpage du projet, ce qui peut servir **tout seul**, avant Médor.
+
+\`\`\`feuille
+titre Quatre idées de victoires rapides, notées sur 5
+| Idée | Visible | Vite prêt | Utile après | Total |
+| Message toutes les 48 heures | 5 | 5 | 5 | =B2+C2+D2 |
+| Lampe au-dessus du tapis | 3 | 5 | 5 | =B3+C3+D3 |
+| Tableau de statistiques | 2 | 3 | 3 | =B4+C4+D4 |
+| Film de présentation | 5 | 2 | 1 | =B5+C5+D5 |
+\`\`\`
+
+Le film obtient la dernière place, avec le tableau. Il est très visible, mais il ne change la vie de personne.
+
+## Raconter la victoire
+
+Une victoire muette n’existe pas. On la raconte en trois phrases : **avant**, **ce qui a changé**, **qui l’a fait**. On nomme les gens. « Wivine a eu l’idée. Edmond l’a branchée en deux jours. » Constance ne dit jamais « j’ai ». Ce n’est pas de la modestie. C’est ce qui donne envie d’avoir la prochaine idée.
+
+? Qu’est-ce qu’une bonne petite victoire ?
++ Un résultat utile que quelqu’un hors de l’équipe peut voir
+~ Une réunion réussie
+~ Une étape du planning cochée
+~ Un communiqué de presse
+> Si seule l’équipe la voit, ce n’est pas encore une victoire. C’est du travail bien fait.
+
+?! Vous devez installer en un an un nouveau logiciel de caisse dans dix magasins. Proposez trois petites victoires possibles dans les deux premiers mois.
+> 1. Un bouton pour rendre la monnaie d’un article abîmé en dix secondes, dans un magasin, avec l’ancien logiciel si c’est possible. 2. La liste des vingt produits les plus vendus, déjà créée et juste, pour que personne ne la tape. 3. Une caissière qui a testé l’écran et fait changer la place d’un bouton, avec son prénom sur le mur. La troisième coûte dix minutes, et elle vaut de l’or : elle montre que l’on écoute.
+
+!scene La maman du petit cycliste a envoyé un dessin. On y voit un vélo, un soleil et un chien. « Comment sait-il que l’outil s’appelle Médor ? » demande Edmond. « Il ne le sait pas, dit Mme Bintz. Il dessine des chiens partout. »
+
+!retenir On prévoit une victoire utile dans les deux premiers mois, on la raconte avec des prénoms, et l’on continue après la fête.
+
+= Petite victoire : Résultat réel et visible, obtenu tôt, qui prouve que le projet avance.
+= Modèle de Kotter : Huit étapes pour conduire un changement dans une organisation, de l’urgence à l’habitude.
+
+# Parler à la délégation avant la décision | 4
+
+Mme Bintz arrive dans le bureau d’Hermine avec deux casquettes. La première : responsable du produit. La seconde : présidente de la délégation du personnel. Elle pose la première sur la chaise. « Aujourd’hui, je viens avec l’autre. » Hermine comprend qu’il faut du café, et du temps.
+
+## Pourquoi ce n’est pas une formalité
+
+Un outil d’IA change la façon de travailler. Parfois, il change aussi l’emploi. Les salariés ont donc le droit d’en parler **avant** la décision. Pas après, autour d’un gâteau.
+
+!luxembourg Au Luxembourg, une délégation du personnel est élue dès que l’entreprise occupe au moins 15 salariés. Avec 64 salariés, Boomerang a trois délégués titulaires. Le Code du travail prévoit que l’employeur informe et consulte la délégation sur la vie de l’entreprise, et notamment **avant une décision importante** sur les équipements et les méthodes de travail (voir les articles L.414-1 et suivants).
+
+| Mot | Il veut dire |
+| Informer | Donner les éléments, assez tôt pour qu’on puisse les étudier |
+| Consulter | Demander un avis, l’écouter, y répondre |
+| Décider ensemble | Rien ne se fait sans accord |
+
+La troisième ligne existe aussi. À partir de 150 salariés, certaines décisions se prennent **d’un commun accord**, par exemple installer un équipement qui contrôle le comportement ou la performance des salariés, ou fixer les critères généraux d’embauche, de promotion et d’appréciation. Les seuils et les détails se vérifient dans le texte ou auprès de l’Inspection du travail et des mines, l’**ITM**.
+
+!attention En France, en 2025, un tribunal a suspendu le déploiement d’outils d’IA dans une entreprise, parce que la consultation des représentants du personnel n’était pas finie. Les outils marchaient peut-être très bien. Ils sont restés éteints.
+
+## Le dossier que l’on donne
+
+Constance prépare deux pages, en langage simple. Pas de brochure du fournisseur.
+
+| Question | Réponse pour Médor |
+| À quoi sert l’outil ? | Proposer cinq propriétaires possibles pour une valise |
+| Qui s’en servira ? | La recherche et le guichet, onze personnes |
+| Quelles données sur les **salariés** ? | Le nom de qui a confirmé une proposition, gardé trois mois |
+| Pour quoi faire ? | Corriger les erreurs. Jamais pour noter quelqu’un |
+| Quel effet sur les postes ? | Aucun départ. Deux contrats d’été en moins l’an prochain |
+| Quelle formation ? | Quatre heures, sur le temps de travail |
+| Comment arrête-t-on ? | Un bouton, et l’ancienne méthode reste prête |
+
+La cinquième ligne a coûté une nuit à Hermine. Elle aurait pu écrire « à étudier ». Elle a écrit la vérité, y compris la partie désagréable. **Tout le monde l’aurait su de toute façon**, mais autrement.
+
+## La réunion
+
+\`\`\`dialogue
+titre Extrait de la réunion, un jeudi
+- Mme Bintz : Pourquoi garder le nom de la personne qui confirme ?
++ Hermine : Pour lui demander ce qui s'est passé, si l'on a appelé le mauvais voyageur.
+- Mme Bintz : Et dans un an, quelqu'un fera un classement des plus rapides.
++ Hermine : Non.
+- Mme Bintz : Vous, non. La personne qui vous remplacera ?
++ Hermine : Alors on l'écrit. Et l'on efface au bout de trois mois.
+\`\`\`
+
+Deux changements sont sortis de cette heure : une durée de conservation courte, et une phrase signée. L’outil est **meilleur** après la réunion. C’est presque toujours le cas, quand on consulte pour de vrai.
+
+## Quand en parler ?
+
+| Moment | Ce que l’on dit |
+| Dès l’idée | « Nous étudions un problème. Voici lequel » |
+| Avant la charte | « Voici ce que nous voulons essayer, et ce que nous craignons » |
+| Avant chaque porte | « Voici les résultats. Qu’en pensez-vous ? » |
+| Pendant le pilote | Un point par mois, avec les plaintes |
+| Après | Le bilan, et ce qui a changé pour les gens |
+
+!retenir Consulter, c’est demander un avis à un moment où il peut encore changer la décision. Sinon, c’est annoncer.
+
+? Quand faut-il consulter la délégation sur un outil important ?
++ Avant de décider, quand son avis peut encore changer quelque chose
+~ Après l’achat
+~ Le jour de la formation
+~ Seulement en cas de conflit
+> Le Code du travail parle d’une consultation avant la décision. Le bon sens aussi.
+
+?! Vous dirigez une entreprise de 40 salariés. Vous voulez un outil qui prépare les plannings de travail. Écrivez cinq informations à donner à la délégation, et une question à lui poser.
+> 1. Le but : finir les plannings plus tôt et mieux répartir les samedis. 2. Les données utilisées : contrats, congés, souhaits, et **pas** les arrêts maladie. 3. Qui décide : la responsable, pas l’outil. 4. Comment un salarié peut contester un planning, et auprès de qui. 5. Combien de temps on garde les données. La question : « Qu’est-ce qui rendrait un planning **injuste**, selon vous ? » La réponse à cette question devrait entrer dans l’outil.
+
+!scene À la fin, Mme Bintz remet sa première casquette. « En tant que responsable du produit, je trouve la délégation très exigeante. » Hermine lui rend son café. « Il paraît que la présidente est redoutable. »
+
+!retenir Dès quinze salariés, on informe et l’on consulte avant de décider, avec un dossier simple et honnête. Les questions difficiles rendent l’outil meilleur.
+
+= Délégation du personnel : Personnes élues par les salariés pour les représenter auprès de l’employeur, au Luxembourg dès 15 salariés.
+= Consultation : Demande d’avis faite avant une décision, avec les éléments nécessaires et une réponse motivée.
+
+# Aider ou surveiller ? | 4
+
+Isaure montre un nouvel écran. En bas, dans un coin, un petit graphique : « Valises traitées par agent, aujourd’hui ». Elle le trouvait joli. Wivine le voit. Elle ne dit rien. Le lendemain, elle ne prend plus que les valises faciles, celles avec un ruban jaune. Le graphique est magnifique. Le stock des difficiles déborde.
+
+## Le même nombre, deux usages
+
+Un outil d’IA laisse des traces : qui a cliqué, quand, combien de temps. Ces traces peuvent **aider** : trouver un bug, comprendre une erreur. Elles peuvent aussi **surveiller** : classer, reprocher, récompenser. Le nombre est identique. Ce que l’on en fait change tout.
+
+| | Aider | Surveiller |
+| On regarde | Le travail | La personne |
+| Exemple | « Les valises noires prennent deux fois plus de temps » | « Wivine prend deux fois plus de temps » |
+| Question suivante | « Que peut-on améliorer ? » | « Que faut-il lui dire ? » |
+| Effet | On signale les problèmes | On les cache |
+
+La dernière ligne est la plus chère. Un outil d’IA s’améliore grâce aux erreurs que les gens **signalent**. S’ils ont peur, ils ne signalent plus rien. L’outil devient aveugle, et tout le monde sourit.
+
+!retenir Dès qu’une mesure sert à juger les gens, les gens travaillent pour la mesure. Vous perdez la mesure et la confiance, le même jour.
+
+## Ce que dit la loi
+
+!luxembourg Un traitement de données qui sert à surveiller des salariés obéit à des règles particulières, à l’article L.261-1 du Code du travail, en plus du RGPD. La délégation reçoit d’abord une information détaillée : le but, le fonctionnement, la durée de conservation, et l’engagement écrit de ne pas utiliser les données pour autre chose. Dans les quinze jours, la délégation, ou les salariés s’il n’y en a pas, peut demander l’avis de la Commission nationale pour la protection des données, la **CNPD**. Le projet est alors suspendu pendant qu’elle se prononce, dans un délai d’un mois.
+
+Le règlement européen sur l’IA ajoute ses propres limites. Il **interdit** par exemple les systèmes qui prétendent lire les émotions des salariés, sauf raisons médicales ou de sécurité. Il classe à **haut risque** les systèmes d’IA qui servent à répartir le travail selon le comportement des gens, ou à surveiller et à évaluer leur performance.
+
+Médor n’est rien de tout cela. Mais il suffirait d’un petit graphique dans un coin pour s’en approcher.
+
+## Dessiner l’outil pour qu’il ne surveille pas
+
+La bonne volonté ne suffit pas. Un jour, Hermine partira à la retraite. On construit donc des barrières **dans** l’outil.
+
+| Choix | Ce que l’on fait | Pourquoi |
+| Les temps | Par type de valise, jamais par personne | On améliore le travail |
+| Les noms | Visibles seulement pour la valise concernée | On peut corriger une erreur |
+| La durée | Effacés après trois mois | Pas de classement possible dans un an |
+| Les droits | Deux personnes peuvent les voir, et cela se note | On sait qui a regardé |
+| Les petits groupes | Aucun chiffre pour moins de cinq personnes | On ne devine pas qui est qui |
+
+La dernière ligne surprend souvent. « Le temps moyen des agents du dimanche » semble anonyme. Le dimanche, il n’y a que Wivine.
+
+## Le test de la porte ouverte
+
+Pour chaque mesure, on imagine la personne concernée debout derrière vous. Est-ce que vous lui montreriez l’écran, tel qu’il est ? Est-ce que vous seriez à l’aise ? Si vous avez envie de fermer la fenêtre, il ne faut pas ouvrir le tableau.
+
+? Quelle mesure peut-on afficher sans crainte ?
++ Le temps moyen par sorte de valise
+~ Le temps de chaque agent
+~ Le nombre de pauses
+~ Le temps moyen des agents du dimanche, s’il n’y en a qu’un
+> On regarde le travail. Le dernier choix est un piège : un groupe d’une personne, c’est une personne.
+
+?! Un centre d’appels installe une IA qui résume les conversations. Un responsable demande : « Pourrait-elle aussi donner une note de sourire à chaque agent ? » Répondez en quatre points.
+> 1. Lire les émotions des salariés avec une IA est **interdit** dans l’Union européenne, sauf raisons médicales ou de sécurité. 2. Noter les agents automatiquement ferait de l’outil un système à haut risque, avec beaucoup d’obligations, et la délégation doit être informée avant. 3. Les agents apprendraient vite à sourire à la machine et non au client. 4. À la place : demander aux clients si leur problème a été réglé, et regarder les **sujets** qui reviennent. Le nom de l’agent n’apporte rien à cette question.
+
+!scene Isaure retire le petit graphique. À la place, elle met la photo d’une valise retrouvée, chaque matin une nouvelle. Wivine reprend une noire sans étiquette, la retourne, la sent. « Vol de nuit », dit-elle. Lambert est très fier de son élève.
+
+!retenir On mesure le travail, jamais les gens. On l’écrit dans l’outil, pas seulement dans un discours, et l’on informe avant.
+
+= Surveillance des salariés : Utilisation de données pour contrôler le comportement ou la performance de personnes au travail, encadrée par la loi.
+= CNPD : Commission nationale pour la protection des données, l’autorité du Luxembourg qui veille au respect du RGPD.
+
+# Et moi, je servirai à quoi ? | 4
+
+Mercredi, comme promis. Lambert et Constance sont assis devant une grande feuille. À gauche, ses journées d’aujourd’hui. À droite, ses journées dans un an. La colonne de droite est vide. C’est effrayant, une colonne vide. C’est aussi la seule que l’on peut encore écrire.
+
+## Une tâche n’est pas un métier
+
+L’IA ne remplace pas des **métiers**. Elle change des **tâches**. Un métier est un paquet de dix à trente tâches. Certaines sont ennuyeuses, d’autres difficiles, d’autres sont la raison pour laquelle on se lève.
+
+| Tâche de Lambert | Heures par semaine | Avec Médor |
+| Feuilleter les déclarations | 14 | L’outil propose, il compare |
+| Chercher une valise dans l’entrepôt | 8 | Pareil |
+| Appeler un voyageur | 5 | Pareil, et mieux préparé |
+| Résoudre les cas bizarres | 4 | Davantage |
+| Remplir des tableaux | 6 | Presque rien |
+| Former un collègue | 1 | Davantage |
+
+Comptez : 38 heures. Avec Médor, une quinzaine d’heures se libèrent. Que deviennent-elles ? C’est **la** question. Si l’on ne la pose pas, elle se pose toute seule, la nuit, dans la tête de Lambert.
+
+## Quatre façons d’utiliser du temps libéré
+
+| Choix | Conséquence |
+| Faire plus de la même chose | On traite toutes les valises, même les anciennes |
+| Faire mieux | On rappelle les gens que l’on n’avait jamais trouvés |
+| Faire autre chose | On ouvre le guichet deux heures de plus en été |
+| Réduire les heures ou les postes | On fait des économies, une fois |
+
+Au chapitre 15, l’équipe avait choisi : rappeler les anciens, ouvrir plus longtemps l’été, et ne pas reprendre deux saisonniers. Personne ne part. Ce choix a été dit **avant** le projet, par Hermine elle-même, et écrit.
+
+!attention N’annoncez jamais « personne ne perdra son emploi » si vous n’en êtes pas certain. Dites ce que vous savez, ce que vous ne savez pas, et **quand** vous saurez. Une mauvaise nouvelle honnête se pardonne. Une promesse trahie ne se pardonne pas.
+
+## La carte des compétences
+
+Que faut-il savoir demain que l’on ne sait pas aujourd’hui ? On compare.
+
+| Compétence | Aujourd’hui | Demain |
+| Mémoire des modèles de valises | Très utile | Utile pour vérifier Médor |
+| Lire une photo avec doute | Un peu | Indispensable |
+| Dire à une machine qu’elle se trompe | Inconnue | Tous les jours |
+| Parler à un voyageur inquiet | Très utile | Encore plus |
+| Écrire une règle claire | Rare | Utile à l’équipe |
+
+Regardez la première ligne. Dix-neuf ans d’expérience ne deviennent pas inutiles. Ils changent de place. Lambert ne **cherche** plus : il **juge**. C’est lui qui voit que la proposition de Médor est absurde, parce que ce modèle n’existait pas en vert.
+
+!retenir L’IA enlève des tâches et en déplace d’autres. Le savoir des anciens devient ce qui permet de contrôler la machine. Il faut le lui dire, et le payer à sa valeur.
+
+## Le risque de l’oubli
+
+Il y a un piège à long terme. Si personne ne cherche plus jamais sans Médor, plus personne ne saura le faire. Le jour de la panne sera rude. Et qui pourra encore dire que l’outil se trompe ? Chaque mois, l’équipe traite donc vingt valises **à l’ancienne**. Les pilotes d’avion font la même chose : ils coupent parfois l’automatique, pour garder la main.
+
+## Écrire la colonne de droite
+
+Au bout d’une heure, la feuille n’est plus vide. Lambert a proposé trois choses auxquelles Constance n’avait pas pensé : s’occuper des cas de plus de trente jours, tenir le guide des couleurs, et recevoir les nouveaux. Son poste s’appellera « référent recherche ». Il a demandé une chose encore : garder son carnet. Il est en photo dans la notice, page 3.
+
+? L’IA fait gagner quinze heures par semaine à un salarié. Quelle question doit-on poser en premier ?
++ Que fera-t-on de ces heures, et qui en décide ?
+~ Combien d’argent cela fait-il ?
+~ Qui part ?
+~ Peut-on aller à vingt heures ?
+> La réponse change tout le projet : l’envie des gens, le gain et la confiance. On la donne tôt.
+
+?! Prenez votre métier. Listez six tâches avec une durée. Pour chacune, écrivez « l’IA la fait », « l’IA m’aide » ou « moi seul ». Que feriez-vous du temps gagné ?
+> Il n’y a pas de réponse unique. Exemple d’une comptable : saisir des factures (l’IA la fait, je vérifie), relancer des clients (l’IA m’aide à écrire), préparer la TVA (l’IA m’aide), expliquer un bilan à un boulanger (moi seule), repérer qu’une facture est louche (moi, avec son aide), classer des mails (l’IA la fait). Temps gagné : dix heures. Idée : un rendez-vous trimestriel avec chaque client. Le signe d’une bonne réponse est que la colonne « moi seul » contient les tâches **les plus humaines**, et pas les plus pénibles.
+
+!scene Lambert plie la feuille et la met dans son carnet. « Référent recherche », répète-t-il. Il se lève, puis se retourne. « Je peux avoir un badge ? » Il l’aura vendredi. Il le porte aussi le dimanche.
+
+!retenir Un métier est un paquet de tâches. On regarde lesquelles changent, on décide ensemble du temps libéré, et l’on garde la main en travaillant parfois sans l’outil.
+
+= Déplacement des tâches : Changement d’un métier dont certaines tâches passent à la machine, pendant que d’autres prennent plus de place.
+= Perte de savoir-faire : Oubli progressif d’un geste que l’on ne pratique plus depuis qu’une machine le fait.
+
+# Dessiner le travail, pas seulement l’écran | 4
+
+Le nouvel écran est superbe. Wivine l’essaie avec une vraie valise. Elle pose la valise, enlève ses gants, tape le numéro, remet ses gants, tourne la valise, enlève ses gants. Isaure compte : quatre fois les gants pour une seule recherche. L’écran était bien dessiné. Le **travail**, non.
+
+## Partir des mains
+
+On ne demande pas « que doit afficher l’écran ? ». On demande : « Où sont ses mains ? Que regarde-t-elle ? Qui attend ? » On refait ensuite le chemin entier, avec l’outil dedans.
+
+\`\`\`processus
+titre Le chemin d'une valise muette, avec Médor
+couloir Entrepôt
+debut a 1 Valise reçue
+tache b 2 Photo sous la lampe
+couloir Médor
+tache c 3 Proposer cinq noms
+couloir Recherche
+tache d 4 Comparer les photos
+ou e 5 Un bon nom ?
+tache f 6 Chercher à la main
+couloir Guichet
+tache g 6 Appeler et vérifier
+fin h 7 Valise rendue
+a > b
+b > c
+c > d
+d > e
+e > g : oui
+e > f : aucun
+f > g
+g > h
+\`\`\`
+
+Comparez avec le dessin du chapitre 5. Trois choses ont changé. La photo est prise **une seule fois**, à l’arrivée. L’outil a son couloir, comme un collègue. Et la flèche « aucun » existe : l’outil a le droit de ne pas savoir, et quelqu’un prend le relais.
+
+## Qui fait quoi ?
+
+Pour chaque geste, on choisit entre quatre façons de partager.
+
+| Partage | La machine… | L’humain… | Exemple |
+| 1 | Se tait | Fait tout | Annoncer une mauvaise nouvelle |
+| 2 | Propose | Choisit | Trouver le propriétaire |
+| 3 | Fait, sauf refus | Surveille | Envoyer le message des 48 heures |
+| 4 | Fait tout | Regarde le bilan | Ranger les photos par date |
+
+Comment choisir ? On regarde deux choses : **est-ce grave** si l’on se trompe, et **peut-on revenir en arrière** ? Une photo mal rangée se range de nouveau. Une valise donnée à la mauvaise personne est partie à Oslo.
+
+!retenir Plus l’erreur est grave et définitive, plus l’humain doit être **au milieu** du chemin, et pas à la fin avec un tampon.
+
+## Un humain qui décide vraiment
+
+« Il y a un humain dans la boucle » : la phrase rassure. Elle est parfois fausse. Un employé qui valide trois cents propositions par heure n’est pas dans la boucle. Il est dans l’essoreuse.
+
+| Pour décider vraiment, il faut… | Chez Boomerang |
+| Du temps | Deux minutes par valise, écrites dans la notice |
+| Des éléments | Les photos côte à côte, et la déclaration |
+| Le droit de dire non | Le bouton « Aucune des cinq », aussi grand que les autres |
+| De savoir faire | Vingt valises par mois sans l’outil |
+| Aucune punition | Personne ne regarde qui dit non |
+
+Si l’une des cinq lignes manque, l’humain est un décor.
+
+## Cinq détails qui changent la journée
+
+1. Un lecteur de code sur l’étiquette remplace la saisie. Les gants restent en place.
+2. Les photos sont à hauteur des yeux. Personne ne se penche.
+3. Le nom est grand, le score est petit. On lit d’abord le nom.
+4. L’écran attend que l’on ait regardé les photos avant d’activer « Oui, c’est elle ».
+5. Une seule touche annule la dernière action.
+
+Aucun de ces détails n’a demandé d’intelligence artificielle. Ils ont demandé une matinée debout, à côté de Wivine.
+
+? Une proposition fausse peut faire partir la valise de quelqu’un à l’autre bout du monde. Quel partage choisir ?
++ La machine propose, un humain choisit puis vérifie
+~ La machine fait tout, on regarde le bilan
+~ La machine fait, sauf refus
+~ On supprime les valises
+> C’est grave et difficile à réparer. L’humain doit être au milieu, avec du temps.
+
+?! Un restaurant reçoit une IA qui propose les commandes du lendemain. Choisissez le partage (1 à 4) pour : a) la farine, b) le poisson frais, c) les serviettes en papier, d) les huîtres du réveillon. Expliquez.
+> **a)** 3 : elle commande, sauf refus ; la farine se garde. **b)** 2 : elle propose, la cheffe choisit ; le poisson coûte cher et ne se garde pas. **c)** 4 : elle commande tout ; un excès de serviettes n’a jamais fermé un restaurant. **d)** 2, voire 1 : un seul jour par an, aucune habitude à apprendre pour la machine, et une erreur très visible. Le partage se choisit **tâche par tâche**, et non une fois pour toutes.
+
+!scene Les gants de Wivine n’ont pas quitté ses mains de la matinée. Elle demande à Isaure si elle a fait exprès de mettre le bouton « annuler » sous son pouce. Isaure a passé deux jours dessus. « Un hasard », dit-elle.
+
+!retenir On suit les mains, on redessine tout le chemin, et l’on choisit pour chaque geste qui propose et qui décide.
+
+= Partage du travail avec une IA : Choix, pour chaque tâche, de ce que fait la machine et de ce que décide l’humain.
+= Contrôle humain : Pouvoir réel d’une personne de comprendre, de refuser ou d’arrêter ce que propose un système automatique.
+
+# Croire, un peu, mais pas trop | 4
+
+Deux agents, un seul outil. Raymonde clique sur le premier nom sans lire : « La machine sait. » Lambert relit tout trois fois : « La machine ment. » Raymonde fait des erreurs. Lambert perd son temps. Tous les deux ont le même problème : la mauvaise dose de confiance.
+
+## Deux maladies opposées
+
+| | Trop de confiance | Pas assez |
+| On dit | « L’ordinateur a dit… » | « Je préfère faire moi-même » |
+| On fait | On valide sans regarder | On refait tout |
+| Résultat | Les erreurs passent | Le gain disparaît |
+| Cause fréquente | Il avait raison les vingt premières fois | Il s’est trompé une fois, devant tout le monde |
+
+La première s’appelle le **biais d’automatisation**. On la connaît bien dans les avions : plus l’automatique est bon, moins l’on regarde. Un outil juste une fois sur deux ne trompe personne. Un outil juste **neuf fois sur dix**, comme Médor pendant le pilote, est le plus dangereux.
+
+## La preuve par les chiffres
+
+Pendant le pilote, Médor garde deux informations. Le bon propriétaire était-il **dans ses cinq noms** ? L’agent a-t-il **choisi l’un des cinq** ? On les croise.
+
+\`\`\`python
+import pandas as pd
+
+p = pd.read_csv("pilote.csv", sep=";")
+m = p[(p["guichet"] == "Médor") & (p["semaine"] >= 1)]
+
+for juste, nom in [(1, "présent"), (0, "absent")]:
+    cas = m[m["juste"] == juste]
+    choisis = int(cas["suivie"].sum())
+    print(f"Bon nom {nom:<8}: {len(cas):>3} valises, un nom choisi "
+          f"{choisis:>3} fois ({choisis / len(cas):.0%})")
+\`\`\`
+
+\`\`\`resultat
+Bon nom présent : 413 valises, un nom choisi 256 fois (62%)
+Bon nom absent  :  51 valises, un nom choisi  36 fois (71%)
+\`\`\`
+
+Relisez la deuxième ligne. Le bon nom n’est **pas** dans la liste. Il fallait cliquer sur « Aucune des cinq ». Pourtant, sept fois sur dix, l’agent a choisi un nom quand même. Il l’a fait au moins aussi souvent que lorsque le bon nom était là. Isaure est restée muette un moment.
+
+\`\`\`python
+import matplotlib.pyplot as plt
+
+parts = [m.loc[m["juste"] == j, "suivie"].mean() * 100 for j in (1, 0)]
+fig, ax = plt.subplots(figsize=(6.8, 2.5))
+barres = ax.barh(["le bon nom\\nest dans la liste", "le bon nom\\nn'y est pas"], parts, color=["#9ccbe8", "#e8141c"], height=.55)
+ax.bar_label(barres, fmt="%.0f %%", padding=5)
+ax.invert_yaxis(); ax.set_xlim(0, 100); ax.set_xticks([])
+ax.spines[["top", "right", "bottom"]].set_visible(False)
+ax.set_title("On choisit un nom, même quand aucun n'est le bon", loc="left")
+plt.show()
+\`\`\`
+
+\`\`\`figure
+ia9/les_yeux_fermes
+Part des valises où l'agent a choisi l'un des cinq noms, pendant les huit semaines du pilote.
+\`\`\`
+
+Heureusement, la règle signée tenait bon : **un humain appelle**. Au téléphone, trente-six voyageurs ont répondu : « Une valise verte ? Non, la mienne est dans mon salon. » La règle a rattrapé ce que les yeux avaient laissé passer.
+
+!retenir Ne supposez jamais que « l’humain vérifiera ». Mesurez-le. Comptez combien de mauvaises propositions passent.
+
+## Doser
+
+| Moyen | En pratique | Il soigne |
+| Dire où l’outil est faible | « Attention, photo sombre » | L’excès |
+| Montrer sa note par groupe | « 78 sur 100 en portugais, 94 pour les rouges » | Les deux |
+| Forcer à regarder | Les photos d’abord, le nom ensuite | L’excès |
+| Glisser des pièges | Une fausse proposition par jour, connue de l’équipe | L’excès |
+| Fêter les bons choix | « Bien vu, Wivine », « bien suivi, Lambert » | Les deux |
+
+Le piège quotidien est le préféré de l’équipe. Chaque matin, Isaure glisse **une** proposition absurde. Tout le monde le sait. Personne ne sait laquelle. Le premier qui la trouve choisit la musique de l’entrepôt. On n’a jamais aussi bien regardé les photos. Boniface aime l’accordéon.
+
+## Un score qui veut dire quelque chose
+
+L’écran affichait « 87 % ». Raymonde lisait : « Il est sûr. » Lambert lisait : « Il y a un piège. » Isaure a remplacé le nombre par une phrase, vérifiée sur les 400 valises.
+
+| Avant | Après |
+| Score 0,91 | « Il est presque sûrement dans ces cinq noms » |
+| Score 0,51 | « Une chance sur deux. Regardez de près » |
+| Score 0,38 | « Je ne sais pas. Cherchez à la main » |
+
+La dernière phrase est celle qui inspire le plus confiance. On croit davantage quelqu’un qui sait dire « je ne sais pas ».
+
+? Quel outil risque le plus d’endormir les gens qui le contrôlent ?
++ Celui qui a raison 95 fois sur 100
+~ Celui qui a raison une fois sur deux
+~ Celui qui est toujours en panne
+~ Celui qui affiche des couleurs
+> On cesse de regarder quand il a presque toujours raison. L’erreur arrive alors dans une salle vide.
+
+?! Un cabinet comptable utilise une IA qui classe les factures. Elle a raison 97 fois sur 100. En un an, 20 000 factures passent, et le collègue valide tout. Combien d’erreurs entrent dans les comptes ? Proposez trois mesures.
+> 3 % de 20 000 : **600 factures** mal classées. Mesures : 1. on ne demande une validation que pour les factures où l’outil hésite, ou au-dessus de 500 €, afin que chaque validation soit un vrai regard ; 2. on tire chaque semaine trente factures au hasard, que l’on reclasse sans voir la réponse de l’outil ; 3. on glisse deux pièges par semaine. Demander de « bien tout vérifier » n’est pas une mesure. C’est un souhait.
+
+!scene Raymonde trouve le piège trois jours de suite. Lambert l’accuse de tricher. « Non, dit-elle. Je lis. » Elle a l’air la première surprise.
+
+!retenir La bonne confiance change selon le cas. On montre les faiblesses de l’outil, on mesure ce qui passe, et l’on entraîne les yeux avec des pièges.
+
+= Biais d’automatisation : Tendance à suivre la proposition d’une machine sans la vérifier, surtout si elle a souvent raison.
+= Aversion pour les algorithmes : Tendance à rejeter un outil après l’avoir vu se tromper une fois, même s’il fait mieux que nous.
+
+# Former pour de vrai | 4
+
+La première formation a duré deux heures, dans la salle du haut. Cinquante diapositives. À la dixième, Boniface dessinait un canard. À la fin, tout le monde a coché « très satisfait ». Le lendemain, personne n’a su ouvrir l’outil. Le canard, lui, était réussi.
+
+## Ce que l’on retient
+
+On oublie très vite ce que l’on a seulement **entendu**. On garde mieux ce que l’on a **fait**, et encore mieux ce que l’on a refait trois jours plus tard. Une bonne formation ressemble donc plus à un cours de natation qu’à une conférence sur l’eau.
+
+| Au lieu de… | On fait… |
+| Deux heures d’un coup | Quatre fois une heure, sur deux semaines |
+| Des diapositives | De vraies valises |
+| Un formateur qui montre | Un formateur qui se tait |
+| Des cas faciles | Des cas où l’outil se trompe |
+| Un questionnaire de satisfaction | Dix valises à traiter, seul |
+
+## Le programme de quatre heures
+
+| Heure | Ce que l’on apprend | Comment |
+| 1 | À quoi sert Médor, ce qu’il ne sait pas faire | On lui donne une valise peinte à la main, il se trompe, on rit |
+| 2 | Le geste complet, photo, choix, appel | Cinq valises chacun |
+| 3 | Dire non, signaler, revenir en arrière | Des cas pièges |
+| 4 | Le jour de la panne | On éteint tout, on travaille à la main |
+
+La première heure est la plus importante. Voir l’outil **échouer** le premier jour protège des deux maladies du chapitre précédent. On n’est plus naïf, et l’on ne sera plus vexé.
+
+!retenir Commencez la formation par une erreur de l’outil. C’est la seule façon d’apprendre à s’en servir sans l’adorer ni le détester.
+
+## Ce que chacun doit savoir
+
+Tout le monde n’a pas besoin de la même chose.
+
+| Public | Durée | Il doit savoir… |
+| Recherche et guichet | 4 heures | S’en servir, douter, signaler |
+| Entrepôt | 2 heures | Faire une bonne photo, et pourquoi |
+| Chefs d’équipe | 3 heures | Lire les mesures, protéger l’équipe |
+| Direction | 1 heure | Ce que l’outil ne fera jamais, quelles questions poser |
+
+!luxembourg Le règlement européen sur l’IA demande aux entreprises d’agir pour que leur personnel ait une bonne **maîtrise de l’IA**. Depuis l’été 2026, le texte parle d’une obligation de moyens : il faut faire de vrais efforts, adaptés aux personnes et aux usages. On garde donc une trace simple : qui, quand, quoi. Les formations peuvent aussi entrer dans la demande de cofinancement auprès de l’INFPC.
+
+## Vérifier, sans examen
+
+Le questionnaire de satisfaction mesure le café et la gentillesse. On regarde plutôt quatre étages.
+
+%pyramide Quatre étages pour juger une formation : Le service s’est amélioré = moins d’attente > On s’en sert au travail = après un mois > On sait faire = dix valises, seul > On a aimé = le café était bon
+
+Cette échelle vient de Donald Kirkpatrick, dans les années 1950. Le bas est facile à mesurer et ne prouve presque rien. Le haut est difficile à mesurer et compte vraiment. La plupart des entreprises s’arrêtent au café.
+
+## L’aide au bon moment
+
+Même bien formé, on oublie. On met donc de l’aide **là où l’on travaille**.
+
+| Aide | Où | Quand elle sert |
+| Une carte de six gestes, plastifiée | À côté de la lampe | Chaque jour, le premier mois |
+| Une vidéo de 40 secondes | Dans l’écran, sur le bouton « ? » | Un geste rare |
+| Une personne, avec un badge | Dans la pièce | Tout le temps |
+| Un cahier « j’ai trouvé bizarre » | Au guichet | Quand on ne sait pas nommer le problème |
+
+Le cahier est rempli chaque semaine. On y trouve des perles : « Médor confond les étuis de guitare et les jambons. »
+
+? Par quoi commence la formation à un outil d’IA ?
++ Par un cas où il se trompe
+~ Par l’histoire de l’informatique
+~ Par le prix de l’outil
+~ Par un examen
+> On apprend tout de suite à garder les yeux ouverts.
+
+?! Construisez une formation d’une heure pour apprendre à des bénévoles à utiliser un traducteur automatique dans un bureau d’accueil. Quatre parties, avec la durée.
+> 1. **Dix minutes, une erreur** : on traduit « Je suis plein » dans trois langues, on découvre que la dame est peut-être enceinte, ivre ou simplement bien nourrie. 2. **Vingt minutes, à deux** : l’un joue le visiteur, l’autre se sert de l’outil. Phrases courtes, une idée à la fois. 3. **Quinze minutes, quand s’arrêter** : santé, justice, argent. Là, on appelle un vrai interprète. 4. **Quinze minutes, sans l’outil** : des dessins, des gestes, un plan de la ville. Une semaine plus tard, dix minutes au téléphone : « Qu’est-ce qui a coincé ? »
+
+!scene Boniface a passé ses dix valises. Neuf bonnes, et un refus justifié. En sortant, il montre son nouveau dessin à Constance : le canard, avec une laisse et une médaille. Dessus, il est écrit « Médor ».
+
+!retenir Peu, souvent, avec de vraies valises, et une erreur pour commencer. On juge la formation un mois après, à ce que les gens font.
+
+= Maîtrise de l’IA : Connaissances et gestes qui permettent de se servir d’une IA en comprenant ses limites et ses risques.
+= Niveaux de Kirkpatrick : Quatre étages pour juger une formation : on a aimé, on a appris, on l’applique, le résultat s’améliore.
+
+# Des ambassadeurs, pas des haut-parleurs | 4
+
+Isaure explique, tout le monde hoche la tête. Wivine explique la même chose avec d’autres mots, et tout le monde sort un crayon. Qu’a-t-elle de plus ? Elle porte les mêmes gants. On croit les gens qui font notre travail.
+
+## Qui essaie en premier ?
+
+Everett Rogers a étudié comment une nouveauté se répand, des semences de maïs aux téléphones. Il a trouvé que les gens n’adoptent pas tous en même temps.
+
+%barres Qui adopte, et quand : Pionniers 2,5 % > Premiers convaincus 13,5 % > Majorité rapide 34 % > Majorité prudente 34 % > Retardataires 16 %
+
+\`\`\`python
+import matplotlib.pyplot as plt
+import numpy as np
+
+x = np.linspace(-3.2, 3.2, 400); y = np.exp(-x ** 2 / 2)
+groupes = [(-3.2, -2, "pionniers", "#8a8f98"), (-2, -1, "premiers\\nconvaincus", "#e8141c"), (-1, 0, "majorité\\nrapide", "#9ccbe8"),
+           (0, 1, "majorité\\nprudente", "#0b6fae"), (1, 3.2, "retardataires", "#b9c0ca")]
+fig, ax = plt.subplots(figsize=(6.8, 3))
+for bas, haut, nom, couleur in groupes:
+    zone = (x >= bas - .01) & (x <= haut + .01)
+    ax.fill_between(x[zone], y[zone], color=couleur, lw=0)
+    ax.text({"pionniers": -2.6, "retardataires": 1.75}.get(nom, (bas + haut) / 2), -.06, nom, ha="center", va="top", fontsize=9)
+ax.set_ylim(0, 1.05); ax.set_yticks([]); ax.set_xticks([])
+ax.spines[["top", "right", "left"]].set_visible(False)
+ax.set_title("On ne parle pas à tout le monde en même temps", loc="left")
+plt.show()
+\`\`\`
+
+\`\`\`figure
+ia9/vague_des_adoptions
+Le temps va de gauche à droite. En rouge, ceux qu'il faut trouver en premier.
+\`\`\`
+
+Ces parts sont une image, et non une loi. L’idée utile est ailleurs. Les **pionniers** essaient tout. On ne les imite pas : « C’est normal, c’est Kévin. » Les **premiers convaincus** choisissent avec soin, et les autres les regardent. Ce sont eux qu’il faut trouver.
+
+| Une bonne ambassadrice | Un mauvais choix fréquent |
+| Respectée par ses collègues | La plus jeune, « parce qu’elle aime les ordinateurs » |
+| Un peu sceptique au départ | L’enthousiaste, qui aime tout |
+| Bavarde à la pause | Le chef |
+| Volontaire, avec du temps | Désignée le lundi, sans rien enlever |
+
+!retenir Le meilleur ambassadeur est un ancien sceptique. Quand Lambert dit « finalement, c’est pas mal », cela vaut une campagne d’affichage.
+
+## Leur vrai travail
+
+On ne leur demande pas de vendre. On leur demande de **faire remonter** autant que de faire descendre.
+
+| Vers les collègues | Vers le projet |
+| Montrer un geste, à la pause | « Le bouton est trop petit avec des gants » |
+| Répondre à une question bête, qui ne l’est jamais | « L’équipe du soir n’a pas reçu la carte » |
+| Dire quand ils ne savent pas | « On raconte que vous allez tout changer en septembre » |
+
+La dernière ligne est précieuse. Les rumeurs passent par la machine à café, jamais par les réunions.
+
+Boomerang en choisit trois : Wivine pour la recherche, Mme Bintz pour le guichet, Boniface pour l’entrepôt. Chacun reçoit deux heures par semaine, un badge, et le droit d’appeler Isaure directement.
+
+## Ne pas les brûler
+
+Un ambassadeur qui répète des promesses fausses perd l’amitié de ses collègues. On ne lui en demande jamais.
+
+| Ce qui les use | Ce qui les protège |
+| Défendre un défaut connu | Dire franchement « ce sera corrigé le 12 », ou « jamais » |
+| Répondre à 200 questions | Une carte, un cahier, une vidéo de 40 secondes |
+| Apprendre une nouvelle en même temps que tout le monde | La leur donner la veille |
+| Travailler en plus | Deux heures vraiment retirées du planning |
+
+!attention Quand un ambassadeur se tait, ne le remplacez pas. Demandez-lui ce qu’il a entendu. Le silence de Wivine, le jour du petit graphique, valait un rapport.
+
+## La dernière poignée
+
+Restent ceux qui n’en veulent toujours pas, au bout de trois mois. Trois questions, dans l’ordre. Ont-ils raison ? Parfois, ils ont trouvé un cas où l’outil est mauvais. Ont-ils eu de l’aide, au bon pas ? Souvent, non. Peut-on vivre avec ? Une personne sur vingt qui garde sa méthode n’est pas un drame. Mais on ne garde pas **deux systèmes entiers** pour elle. À un moment, on ferme l’ancien, avec une date annoncée, et l’on s’assied à côté d’elle.
+
+? Qui choisir comme ambassadrice ?
++ Une collègue respectée, d’abord sceptique, volontaire
+~ La plus jeune
+~ La cheffe de service
+~ La personne qui a construit l’outil
+> On la croit parce qu’elle fait le même travail, et parce qu’elle a douté.
+
+?! Une école de 40 professeurs installe un cahier de textes numérique. Décrivez votre réseau d’ambassadeurs : combien, qui, avec quel temps et quel travail.
+> Quatre personnes : une par étage, pas forcément les plus à l’aise. Au moins un professeur proche de la retraite, connu pour ses craies. Une heure par semaine, retirée des surveillances. Leur travail : cinq minutes à la salle des professeurs le mardi, et un message le vendredi avec **trois** choses entendues. La direction promet de répondre avant le mardi suivant. Le signal de réussite : quand le collègue aux craies montre un geste à quelqu’un, sans qu’on le lui demande.
+
+!scene À la cantine, quelqu’un dit que Médor est nul. Lambert pose sa fourchette. « Il est nul pour les étuis de guitare », corrige-t-il. Constance, deux tables plus loin, n’a jamais entendu une phrase d’amour aussi belle.
+
+!retenir On croit ses pareils. Trouvez les sceptiques respectés, donnez-leur du temps et la vérité, et écoutez ce qu’ils rapportent.
+
+= Diffusion des innovations : Façon dont une nouveauté se répand peu à peu dans un groupe, des pionniers aux derniers.
+= Ambassadeur : Collègue volontaire qui aide les autres à utiliser un outil et rapporte ce qu’il entend au projet.
+
+# Raconter le projet avant que d’autres le fassent | 4
+
+« Il paraît que la machine va écouter nos conversations. » Mme Bintz a entendu cela trois fois dans la journée. Médor n’a pas de micro. Personne n’avait rien dit sur le projet depuis cinq semaines. Le silence avait donc fait le travail. Il a beaucoup d’imagination.
+
+## Le vide se remplit tout seul
+
+Quand on ne sait pas, on suppose. Quand on suppose, on suppose le pire. Une équipe projet qui ne dit rien « parce que rien n’est encore sûr » laisse la place à l’histoire la plus effrayante.
+
+On peut toujours dire quelque chose : **ce que l’on sait, ce que l’on ne sait pas encore, quand on saura**. La deuxième partie rassure plus que la première.
+
+\`\`\`consigne
+titre Le message du vendredi, en cinq lignes
+Cette semaine : 420 photos de valises prises. Merci à l'équipe de nuit.
+Ce qui marche : Médor reconnaît bien les valises rouges.
+Ce qui coince : les photos prises le soir sont trop sombres. Des lampes arrivent mardi.
+Ce que nous ne savons pas encore : la date exacte du pilote. Réponse le 28.
+Une question ? Wivine est au café à 10 h, chaque jeudi.
+\`\`\`
+
+Cinq lignes, le même jour, la même forme. Au bout d’un mois, les gens l’attendent. La troisième ligne est celle qui fait lire les autres : quelqu’un qui avoue ce qui coince dit sûrement la vérité ailleurs.
+
+## À qui, quoi, comment ?
+
+| Public | Sa question | Le moyen | Rythme |
+| L’équipe de recherche | Que change ma journée ? | Dix minutes debout | Chaque semaine |
+| Toute la maison | Que se passe-t-il ? | Le message du vendredi | Chaque semaine |
+| La délégation | Les droits sont-ils respectés ? | Un point avec des documents | Chaque mois |
+| Le conseil | Où va l’argent ? | Une page | Aux portes |
+| Les voyageurs | Que faites-vous de mes photos ? | Une phrase au guichet, une page en ligne | À l’ouverture |
+| Les compagnies | Que devons-nous changer ? | Un courrier, puis un appel | Un mois avant |
+
+La même nouvelle s’écrit **six fois**. C’est long, et c’est moins long que de corriger six malentendus.
+
+## Une histoire, pas un schéma
+
+Personne ne se souvient d’une architecture. Tout le monde se souvient du vélo. Une bonne histoire de projet a quatre morceaux.
+
+| Morceau | Médor |
+| Quelqu’un | Mme Pereira, 71 ans, et une valise brune |
+| Un problème | Vingt-trois jours d’attente. Ses médicaments étaient dedans |
+| Un changement | Une photo, cinq propositions, un appel |
+| Un résultat | Rendue le lendemain. Elle a apporté des gâteaux |
+
+On demande son accord à Mme Pereira, bien sûr. Elle a dit oui, à condition que l’on précise que les gâteaux étaient faits maison.
+
+!attention Une histoire n’est pas une preuve. Mme Pereira ne dit pas si l’outil marche **en général**. On raconte son histoire, puis l’on donne le nombre. Jamais l’une sans l’autre.
+
+## Les mots à ranger
+
+| On évite | On dit |
+| « L’IA va optimiser vos processus » | « Vous n’aurez plus à recopier le nom trois fois » |
+| « Phase 2 du déploiement » | « Le deuxième guichet commence lundi » |
+| « Montée en compétences » | « Quatre heures de formation, sur votre temps de travail » |
+| « Pas d’inquiétude ! » | « Voici ce qui change, voici ce qui ne change pas » |
+
+La dernière ligne mérite un cadre. « Pas d’inquiétude » est la phrase la plus inquiétante du monde. Demandez à quelqu’un qui vient de l’entendre chez le dentiste.
+
+? L’équipe ne connaît pas encore la date du pilote. Que dit-elle ?
++ « Nous ne savons pas encore. Réponse le 28 »
+~ Rien, pour ne pas inquiéter
+~ « Très bientôt ! »
+~ Une date au hasard
+> Dire ce que l’on ignore, et quand on saura, remplit le vide avec du vrai.
+
+?! Une cantine d’entreprise va remplacer son menu papier par un écran avec des conseils faits par une IA. Écrivez le message du vendredi, en cinq lignes, trois semaines avant l’ouverture.
+> « **Cette semaine** : l’écran est posé, il affiche déjà le menu. **Ce qui marche** : les allergènes sont lisibles de loin, vérifiés par Agnès. **Ce qui coince** : l’IA conseille la soupe à tout le monde. Nous l’aimons aussi, mais pas à ce point. **Ce que nous ne savons pas encore** : si l’on garde aussi le papier. Réponse vendredi prochain. **Une question ?** Agnès est à la caisse 2 de 11 h 30 à midi. L’écran ne sait pas ce que vous mangez, et il ne le saura jamais. » La dernière phrase répond à la rumeur que personne n’a osé dire.
+
+!scene Le vendredi suivant, le message commence ainsi : « Médor n’a pas de micro. » À la cantine, quelqu’un dit : « C’est exactement ce que dirait une machine avec un micro. » On ne peut pas gagner chaque semaine.
+
+!retenir On parle chaque semaine, même sans nouvelle. Ce que l’on sait, ce que l’on ignore, quand on saura. Une personne, puis un nombre.
+
+= Plan de communication : Tableau qui dit à qui l’on parle, de quoi, par quel moyen et à quel rythme.
+
+# Huit semaines pour savoir | 4
+
+Le pilote commence lundi. Un guichet sur deux aura Médor. Mme Bintz s’étonne : « Pourquoi pas les deux ? Nous serions plus vite tranquilles. » Constance répond : « Parce que nous ne saurions jamais si c’est grâce à lui. » Il faut un guichet qui ne change pas, pour voir ce qui change.
+
+## Essai et pilote
+
+| | L’essai | Le pilote |
+| Question | Est-ce que c’est **possible** ? | Est-ce que c’est **utile**, pour de vrai ? |
+| Données | De l’an dernier | D’aujourd’hui, avec la pluie |
+| Utilisateurs | Isaure | Sept agents, fatigués le vendredi |
+| Durée | 3 semaines | 8 semaines |
+| On mesure | La note du modèle | L’attente, les valises rendues, l’usage |
+
+## Un groupe qui ne change pas
+
+Le guichet de gauche reçoit Médor. Le guichet de droite continue comme avant. On l’appelle le **groupe témoin**. Les valises vont à l’un ou à l’autre **au hasard**, par le dernier chiffre de leur numéro : pair à gauche, impair à droite.
+
+Pourquoi le hasard ? Sinon, quelqu’un enverrait gentiment les cas faciles à Médor, « pour l’aider ». Ou les cas difficiles, « pour voir ». Dans les deux cas, on ne comparerait plus rien.
+
+On mesure aussi **quatre semaines avant**. Si le guichet de gauche était déjà plus rapide, il faut le savoir.
+
+## Le protocole, sur une page
+
+| Rubrique | Ce que l’on a écrit |
+| Question | Médor réduit-il le temps de recherche, sans plus d’erreurs ? |
+| Mesure principale | Minutes de recherche par valise |
+| Autres mesures | Part rendue, part des propositions suivies, erreurs de propriétaire |
+| Durée | 4 semaines avant, 8 semaines pendant |
+| Taille | Environ 58 valises par semaine et par guichet |
+| Réussi si | Au moins 10 minutes gagnées, à la fin |
+| Arrêt immédiat si | Une donnée privée s’affiche, ou deux erreurs de propriétaire en une semaine |
+| Plaintes | Un cahier au guichet, relu chaque vendredi |
+
+Tout cela est écrit **avant**. Une seule mesure est la principale. Si l’on en regarde vingt et que l’on choisit la plus jolie après, on trouvera toujours une raison d’être content.
+
+!attention On écrit la règle d’**arrêt** à froid. Le jour où un nom s’affichera sur le mauvais écran, personne n’aura la tête assez froide pour l’inventer.
+
+## Préparer la semaine d’avant
+
+1. Les lampes sont installées, et **essayées la nuit**.
+2. Chaque agent a traité dix valises, seul.
+3. La carte de six gestes est au mur.
+4. On sait qui appeler, avec un numéro et un prénom.
+5. On a éteint Médor une fois, exprès, pour voir.
+6. Les voyageurs trouvent au guichet une phrase d’information.
+7. La délégation a reçu le protocole.
+8. La condition de la porte est remplie : l’essai en portugais a été refait sur cent cas.
+
+Sur ce dernier point, bonne nouvelle : le guide des couleurs et cinquante textes relus par une voisine de Mme Bintz ont suffi. Le portugais passe de 65 à **78 sur 100**. La règle spéciale est levée, et la voisine reçoit un badge.
+
+## Huit semaines, pourquoi pas deux ?
+
+| Semaines | Ce que l’on voit |
+| 1 et 2 | La panique, puis la curiosité. Les mesures sont mauvaises |
+| 3 et 4 | On apprend. Les mesures s’améliorent vite |
+| 5 à 8 | La vraie vie. **C’est cela que l’on compare** |
+
+Un pilote de deux semaines aurait conclu que Médor ralentit tout le monde. Vous le verrez au chapitre suivant, avec les nombres. C’est assez effrayant.
+
+? À quoi sert le guichet qui n’a pas Médor ?
++ À savoir ce qui se serait passé sans lui
+~ À punir ceux qui y travaillent
+~ À faire des économies
+~ À servir de secours
+> Si les deux guichets s’améliorent, une autre cause est à l’œuvre. Sans témoin, on l’aurait attribuée à Médor.
+
+?! Une boulangerie teste une IA qui prévoit le nombre de baguettes. Elle a deux magasins. Écrivez le protocole : question, mesure principale, témoin, durée, réussite, arrêt.
+> **Question** : l’IA réduit-elle les invendus sans créer de ruptures ? **Mesure principale** : baguettes jetées par jour. **Autre mesure** : l’heure de la première rupture. **Témoin** : le second magasin garde sa méthode. On peut aussi échanger les rôles après quatre semaines, car les magasins sont différents. **Durée** : 3 semaines avant, 8 pendant, sans vacances au milieu. **Réussi si** : un quart d’invendus en moins, et aucune rupture avant 18 h plus d’une fois par semaine. **Arrêt** : deux jours de suite sans pain à midi. On ne plaisante pas avec cela.
+
+!scene Dimanche soir, Constance vérifie les lampes une dernière fois. Lambert est là aussi, dans le noir, avec son badge. « Je passais », dit-il. Il habite à onze kilomètres.
+
+!retenir Un guichet avec, un guichet sans, au hasard, quatre semaines avant et huit pendant. Tout est écrit avant de commencer, y compris la raison d’arrêter.
+
+= Groupe témoin : Groupe qui ne reçoit pas la nouveauté, et sert à savoir ce qui se serait passé sans elle.
+= Protocole : Document écrit avant un essai, qui fixe la question, les mesures, la durée et les règles d’arrêt.
+
+# Le creux du début | 4
+
+Fin de la première semaine. Le guichet de gauche, celui de Médor, a une file d’attente jusqu’à la porte. Celui de droite boit un café. Hermine ouvre la bouche. Constance lève la main : « C’était prévu. Page 4. » Elle avait écrit, avant de commencer : « La première semaine sera mauvaise. »
+
+## Pire avant d’être mieux
+
+Presque tous les changements commencent par une baisse. On perd l’ancien geste, on n’a pas encore le nouveau. Pensez à quelqu’un qui passe du vélo à trois roues au vélo à deux roues. Pendant quelques jours, il va moins vite, il pleure, et il a un genou bleu.
+
+\`\`\`python
+import pandas as pd
+
+p = pd.read_csv("pilote.csv", sep=";")
+t = p.pivot_table(index="semaine", columns="guichet", values="minutes", aggfunc="mean")
+print(t.round(0).astype(int).rename_axis(columns=None).T.to_string())
+\`\`\`
+
+\`\`\`resultat
+semaine  -3  -2  -1   0   1   2   3   4   5   6   7   8
+Médor    46  44  45  44  56  42  33  28  28  26  23  21
+témoin   42  40  43  50  45  41  40  42  39  40  41  38
+\`\`\`
+
+La ligne du haut est celle de Médor, en minutes par valise. Semaines −3 à 0 : 45 minutes, comme d’habitude. Semaine 1 : **56 minutes**. Onze de plus. Semaine 2 : à peine mieux qu’avant. Puis cela descend, semaine après semaine.
+
+\`\`\`python
+import matplotlib.pyplot as plt
+
+fig, ax = plt.subplots(figsize=(6.8, 3.3))
+ax.plot(t.index, t["témoin"], color="#8a8f98", lw=2)
+ax.plot(t.index, t["Médor"], color="#e8141c", lw=2.6)
+ax.axvline(.5, color="#5b616b", lw=1, ls="--")
+ax.text(.4, 12, "avant", ha="right", color="#5b616b"); ax.text(.6, 12, "avec Médor", color="#5b616b")
+ax.annotate("le creux", (1, t.loc[1, "Médor"]), (2.2, 58), color="#b30d13",
+            arrowprops={"arrowstyle": "-", "color": "#b30d13"}, va="center")
+ax.text(8.15, t.loc[8, "Médor"], "Médor", color="#b30d13", va="center")
+ax.text(8.15, t.loc[8, "témoin"], "témoin", color="#5b616b", va="center")
+ax.set_xlim(-3.2, 9.4); ax.set_ylim(0, 65)
+ax.set_xticks(range(-3, 9)); ax.set_xlabel("semaine"); ax.set_ylabel("minutes par valise")
+ax.spines[["top", "right"]].set_visible(False)
+ax.set_title("Une semaine de plus et l'on arrêtait un outil qui marche", loc="left")
+plt.show()
+\`\`\`
+
+\`\`\`figure
+ia9/creux_du_debut
+Temps moyen de recherche. Le guichet avec Médor passe par un creux, puis descend.
+\`\`\`
+
+## Le jour où l’on veut arrêter
+
+Le mercredi de la première semaine, trois personnes sur sept ont demandé à revenir en arrière. C’est le moment le plus dangereux du projet. Il est presque toujours **le même jour** : le troisième.
+
+| Ce que l’on fait | Pourquoi |
+| L’avoir annoncé avant, par écrit | Une baisse prévue n’est pas un échec |
+| Mettre deux personnes de plus au guichet | La file ne doit pas payer l’apprentissage |
+| Être là, debout, avec un carnet | On répare un petit défaut dans l’heure |
+| Baisser les objectifs pendant deux semaines | Personne n’apprend avec un chronomètre |
+| Regarder la pente, pas le niveau | Semaine 1 contre semaine 2, et non contre l’an dernier |
+
+!retenir Annoncez le creux avant qu’il arrive. La même mauvaise semaine s’appelle alors « comme prévu », au lieu de « catastrophe ».
+
+## Un creux ou un trou ?
+
+Tous les creux ne remontent pas. Comment les distinguer, sans attendre huit semaines ?
+
+| Un creux | Un trou |
+| Les temps baissent d’une semaine à l’autre | Ils restent plats, ou montent |
+| Les plaintes changent de sujet | Toujours la même plainte |
+| Quelqu’un montre un geste à un autre | Chacun a trouvé un moyen d’éviter l’outil |
+| On rit des erreurs | On ne les raconte plus |
+
+À la fin de la deuxième semaine, les temps avaient perdu quinze minutes, et la plainte n’était plus « c’est lent », mais « on doit s’identifier toutes les dix minutes ». Un défaut précis ! Edmond l’a corrigé le jeudi. La semaine suivante, l’usage a doublé.
+
+? La première semaine d’un pilote est plus mauvaise qu’avant. Que faites-vous ?
++ On aide, on corrige vite, et l’on regarde si la deuxième semaine est meilleure
+~ On arrête tout
+~ On cache les chiffres
+~ On allonge les journées
+> Une baisse au début est normale. Ce qui compte est la pente.
+
+?! Une équipe de six comptables passe à un nouveau logiciel. D’habitude, elle traite 300 factures par semaine. Semaine 1 : 180. Semaine 2 : 210. Semaine 3 : 270. Semaine 4 : 330. Quand le retard sera-t-il rattrapé, si l’on reste à 330 ?
+> Retard des trois premières semaines : 120 + 90 + 30 = 240 factures. À partir de la semaine 4, on en fait 30 de plus qu’avant. 240 ÷ 30 = **8 semaines**, donc à la fin de la semaine **11**. On dira donc à la direction : « Nous serons gagnants dans moins de trois mois. » Et l’on prévoira une aide pendant les trois premières semaines, plutôt que d’installer le logiciel juste avant les bilans.
+
+!scene Vendredi de la troisième semaine, la file est du côté droit. Le guichet de gauche boit un café. Mme Bintz en porte un au guichet de droite, avec un sourire qu’elle essaie de rendre modeste. Elle n’y arrive pas du tout.
+
+!retenir On perd avant de gagner. On le dit d’avance, on ajoute des bras, on répare vite, et l’on juge la pente.
+
+= Creux d’apprentissage : Baisse passagère des résultats au début d’un changement, pendant que les gens apprennent le nouveau geste.
+
+# Qui s’en sert, et pourquoi pas | 4
+
+« Médor est ouvert toute la journée », dit fièrement Edmond. Ouvert, oui. Lambert avait aussi une encyclopédie ouverte sur son bureau. Depuis 2008, à la lettre C. Il faut donc une autre mesure : dans combien de cas l’agent choisit-il un nom proposé par l’outil ?
+
+## Trois mesures, de la plus flatteuse à la plus utile
+
+| Mesure | Ce qu’elle dit | Son défaut |
+| Combien de personnes ont ouvert l’outil | Presque rien | On compte aussi les curieux |
+| Combien l’utilisent chaque semaine | Qui a pris l’habitude | On ne sait pas pour quoi faire |
+| Dans quelle part du travail il sert | Le vrai usage | Il faut savoir ce qu’est « le travail » |
+
+La troisième demande deux nombres : les valises traitées avec Médor, et **toutes** les valises. On oublie souvent le second. « Cent utilisations hier ! » Sur cent dix, ou sur trois mille ?
+
+\`\`\`python
+import pandas as pd
+
+p = pd.read_csv("pilote.csv", sep=";")
+m = p[(p["guichet"] == "Médor") & (p["semaine"] >= 1)]
+u = m.groupby("semaine").agg(valises=("minutes", "size"), usage=("suivie", "mean"))
+for s, l in u.iterrows():
+    print(f"Semaine {s} : {l['valises']:>3.0f} valises, usage {l['usage']:>4.0%} ", "■" * round(l["usage"] * 20))
+\`\`\`
+
+\`\`\`resultat
+Semaine 1 :  60 valises, usage  37%  ■■■■■■■
+Semaine 2 :  57 valises, usage  32%  ■■■■■■
+Semaine 3 :  54 valises, usage  65%  ■■■■■■■■■■■■■
+Semaine 4 :  65 valises, usage  66%  ■■■■■■■■■■■■■
+Semaine 5 :  64 valises, usage  70%  ■■■■■■■■■■■■■■
+Semaine 6 :  63 valises, usage  76%  ■■■■■■■■■■■■■■■
+Semaine 7 :  51 valises, usage  75%  ■■■■■■■■■■■■■■■
+Semaine 8 :  50 valises, usage  86%  ■■■■■■■■■■■■■■■■■
+\`\`\`
+
+L’usage tombe la deuxième semaine : la curiosité est passée, l’identification toutes les dix minutes agace. Il double la troisième semaine, après la correction. À la huitième, il atteint 86 %. C’est l’histoire du chapitre précédent, vue d’une autre fenêtre.
+
+## Quel est le bon niveau ?
+
+Pas 100 %. Souvenez-vous : dans une valise sur dix environ, le bon nom n’est pas dans la liste. Si l’on choisit quand même un nom, c’est que l’on dort. Un usage de 85 à 90 %, **avec des refus justifiés**, est bien plus sain qu’un beau 100.
+
+| On voit | On pense à |
+| Moins de 40 % après un mois | L’outil ne sert pas, ou gêne |
+| Entre 60 et 90 % | Normal. On regarde les refus |
+| 100 % | Quelqu’un clique sans lire, ou l’on a interdit de dire non |
+
+## Demander pourquoi, au bon moment
+
+Quand un agent clique sur « Aucune des cinq », une petite question apparaît. Quatre boutons, une seconde.
+
+| Raison | Fois en huit semaines | Ce que l’on a fait |
+| La bonne valise n’y est pas | 74 | Rangées par cause, pour Isaure |
+| La photo est mauvaise | 41 | Une deuxième lampe |
+| Je l’avais déjà trouvée | 38 | Rien. Bravo |
+| L’outil était trop lent | 19 | Corrigé en semaine 4 |
+
+Ce petit tableau a guidé quatre semaines de travail. Il vaut mieux que cent avis donnés en réunion. On demande **au moment du geste**, pas trois semaines après.
+
+!retenir Un refus est un cadeau, s’il a une raison. Donnez à l’outil un bouton « non », et au bouton quatre raisons.
+
+## Regarder les groupes, pas les gens
+
+L’usage est plus bas la nuit. Faut-il chercher qui travaille la nuit ? Non. On cherche ce que la nuit a de particulier. Réponse : la lampe du fond s’éteint à 22 h pour économiser l’énergie, et les photos sont noires. Edmond a déplacé un interrupteur. L’usage de nuit a rejoint celui du jour.
+
+Si l’on avait affiché les noms, l’équipe de nuit aurait reçu un sermon. Et la lampe s’éteindrait encore.
+
+? Quelle mesure montre le mieux que l’outil est entré dans le travail ?
++ La part des valises traitées avec lui
+~ Le nombre de comptes créés
+~ Le nombre de clics
+~ Le temps où il est ouvert
+> On compare à tout le travail. Le reste compte des mouvements.
+
+?! Une application de covoiturage d’entreprise a 400 inscrits sur 900 salariés. Chaque semaine, 60 personnes l’ouvrent et 18 trajets sont partagés. Quelle phrase écrirait le service communication ? Quelle phrase écririez-vous ? Quelle question poseriez-vous, et à qui ?
+> **Communication** : « Près d’un salarié sur deux a rejoint le covoiturage ! » **Vous** : « 18 trajets partagés par semaine, sur environ 9 000 trajets possibles (900 personnes, 5 jours, 2 trajets) : 0,2 %. » Question, à dix inscrits qui ne l’utilisent plus : « La dernière fois que vous l’avez ouverte, que cherchiez-vous, et que s’est-il passé ? » On entendra sans doute : « Personne ne rentre à la même heure que moi. » Ce n’est pas un problème d’application.
+
+!scene Edmond affiche la courbe d’usage près de la machine à café. Quelqu’un a prolongé la ligne au feutre jusqu’à 140 %, puis dessiné une petite fusée. C’est la première fois qu’une courbe d’Edmond fait rire. Il l’a gardée.
+
+!retenir On compte le travail fait avec l’outil, sur tout le travail. On lit les refus, on cherche des causes et non des coupables.
+
+= Taux d’usage : Part du travail réellement faite avec un outil, parmi tout le travail où il pourrait servir.
+
+# Ouvrir par vagues | 4
+
+Le pilote est réussi. Hermine veut ouvrir partout lundi. C’est tentant. C’est aussi ce qu’avait fait une compagnie voisine, un vendredi, avant un long week-end. On en parle encore, à voix basse. « Par vagues », dit Constance. « Comme les vacanciers. »
+
+## Pourquoi pas tout d’un coup ?
+
+| | Tout d’un coup | Par vagues |
+| Avantage | Une seule fête | Une erreur ne touche qu’un groupe |
+| Danger | Toutes les questions le même matin | On vit quelques semaines avec deux méthodes |
+| Convient à | Un petit outil sans risque | Presque tout le reste |
+
+À chaque vague, on apprend quelque chose. La deuxième se passe mieux que la première, et la troisième ne se remarque pas. C’est le but : **un bon déploiement est ennuyeux**.
+
+## Trois vagues pour Médor
+
+\`\`\`planning
+titre Le déploiement, en semaines
+tache a Corriger ce que le pilote a montré | 1 | Isaure
+tache b Former le guichet de droite | 1 | Wivine
+tache c Vague 1 : guichet de droite | 2 | après a b | Mme Bintz
+jalon p On continue ? | après c
+tache d Former l'équipe de nuit | 1 | après a b | Boniface
+tache e Vague 2 : équipe de nuit | 2 | après p d | Boniface
+jalon q On continue ? | après e
+tache f Vague 3 : service téléphonique | 2 | après q | Lambert
+tache g Fermer l'ancien classeur | 1 | après f | Edmond
+unité semaines
+\`\`\`
+
+Entre deux vagues, un **losange** : une petite porte. On regarde cinq choses avant de continuer.
+
+| Contrôle | Limite |
+| Temps par valise | Pas plus de deux semaines de creux |
+| Usage | Au-dessus de 60 % |
+| Erreurs de propriétaire | Moins de 2 pour 1 000 |
+| Questions au support | Moins de cinq par jour |
+| Plaintes de voyageurs | Aucune plainte grave sans réponse |
+
+## Le bouton pour revenir en arrière
+
+On n’ouvre jamais une porte sans savoir la refermer. Edmond a prévu un interrupteur **par guichet**. En une minute, Médor disparaît de l’écran, et l’ancienne recherche revient. Il l’a essayé trois fois, pour de vrai.
+
+!attention « On pourra toujours revenir en arrière » est une phrase vide, tant que personne ne l’a fait. Essayez le retour **avant** d’ouvrir. La moitié des plans de retour ne marchent pas la première fois.
+
+Qui décide de l’utiliser ? Le nom est écrit : Mme Bintz, seule, sans demander. À 6 h du matin, on ne réunit pas un comité.
+
+## Le bon jour
+
+| À éviter | Pourquoi |
+| Le vendredi | On règle les problèmes seul, le samedi |
+| La veille des vacances | Le monde arrive, les experts partent |
+| La fin du mois, à la comptabilité | Chacun a autre chose en tête |
+| Le même jour qu’un autre changement | On ne saura pas lequel a cassé quoi |
+
+On ouvre un **mardi matin**. Lundi, on répare ce que le week-end a oublié. Mardi, tout le monde est là, et il reste trois jours pour corriger. Ce n’est pas une loi de la physique. C’est l’expérience de beaucoup de gens fatigués.
+
+? Que vérifie-t-on entre deux vagues ?
++ Que les résultats sont bons, avant d’ouvrir au groupe suivant
+~ Que l’affiche est belle
+~ Que tout le monde est inscrit
+~ Rien, le planning continue
+> Chaque vague est un petit test. Une vague qui se passe mal arrête la suivante, et non toute la maison.
+
+?! Un réseau de 24 pharmacies installe une IA qui repère les mélanges dangereux de médicaments. Proposez trois vagues, avec les groupes, la durée, et un contrôle entre chaque.
+> **Vague 1** : deux pharmacies volontaires, dont une petite, trois semaines. L’outil prévient, le pharmacien décide. Contrôle : aucune alerte grave manquée, comparée au système actuel, qui reste allumé. **Vague 2** : six pharmacies, une par région, un mois. Contrôle : nombre d’alertes inutiles par jour ; au-delà de quinze, plus personne ne les lit. **Vague 3** : les seize autres, par groupes de quatre. Le système actuel n’est éteint qu’à la fin. Pour la santé, on va lentement, et l’on garde deux filets.
+
+!scene Mardi, 8 h. Le guichet de droite ouvre Médor pour la première fois. Il ne se passe rien. À 8 h 40, il ne se passe toujours rien. Constance rentre chez elle à une heure normale. Son chat ne la reconnaît pas.
+
+!retenir Un groupe, un contrôle, le groupe suivant. Avec un bouton de retour que l’on a déjà essayé, et jamais un vendredi.
+
+= Déploiement par vagues : Ouverture d’un outil à un groupe après l’autre, avec un contrôle entre chaque.
+= Retour en arrière : Moyen rapide et déjà testé de remettre l’ancien fonctionnement en place.
+
+# Le jour où le chien est malade | 4
+
+Jeudi, 14 h 10. Un écran blanc. Quatorze personnes attendent. Le jeune agent du soir regarde l’écran, puis la file, puis l’écran. Mme Bintz arrive avec une boîte en fer. À l’intérieur : des fiches en papier, trois crayons et une lampe. « On fait comme en 2009 », dit-elle. La file avance.
+
+## Une panne n’est pas une surprise
+
+Elle arrivera. On ne sait pas quand. Le contrat autorisait 2 h 42 de panne par mois, vous vous souvenez ? Un plan sérieux répond à trois questions **avant**.
+
+| Question | Médor |
+| Que fait-on sans lui ? | L’ancienne recherche, avec les fiches et le rangement par marque |
+| Combien de temps peut-on tenir ? | Deux jours. Ensuite, le stock déborde |
+| Comment rattrape-t-on après ? | On photographie les fiches, Médor les traite la nuit |
+
+Les pannes d’un outil d’IA ne ressemblent pas toutes à un écran blanc. La plus vicieuse est celle où tout **a l’air** de marcher.
+
+| Panne | Ce que l’on voit | Qui la remarque |
+| Éteint | Un écran blanc | Tout le monde, en dix secondes |
+| Lent | Un sablier | Tout le monde, en dix minutes |
+| Faux | Des noms, bien présentés, mauvais | Peut-être personne |
+
+Pour la troisième, il faut une alarme : le piège du matin. Si **personne** ne le trouve, ou si Médor se trompe sur dix valises connues, l’alerte part.
+
+## L’exercice
+
+Une fois par trimestre, un jeudi, Edmond éteint Médor pendant une heure. Sans prévenir du jour exact. On note ce qui coince. La première fois, la boîte en fer était introuvable. La deuxième fois, les crayons n’avaient plus de mine. La troisième fois, tout a marché, et une nouvelle a demandé : « C’était un exercice ? »
+
+!retenir Un plan B que l’on n’a jamais essayé est un poème. On l’essaie, on corrige, on remplace les crayons.
+
+## Le support : à qui parle-t-on ?
+
+| Niveau | Qui | Délai | Exemple |
+| 1 | Les ambassadeurs, dans la pièce | Tout de suite | « Où est le bouton ? » |
+| 2 | Edmond, au téléphone | 30 minutes | « L’écran reste blanc » |
+| 3 | Isaure, ou le fournisseur | 4 heures | « Il propose des vélos pour des valises » |
+
+Un seul numéro, affiché. La personne qui appelle ne doit pas savoir **quel** niveau il lui faut. C’est notre problème, pas le sien.
+
+Chaque appel est noté en une ligne. Toutes les deux semaines, on regarde les trois questions les plus fréquentes. On ne répond pas mieux. On fait en sorte qu’elles **disparaissent** : un bouton déplacé, une phrase changée.
+
+## Quand c’est grave
+
+Un incident sérieux, comme le nom d’un voyageur montré à un autre, suit un chemin écrit d’avance.
+
+1. **Arrêter.** Le bouton de retour, sans demander.
+2. **Prévenir** : Mme Bintz, Edmond, la personne chargée des données.
+3. **Noter** ce que l’on sait, avec les heures.
+4. **Décider** s’il faut prévenir la CNPD et les personnes. Le RGPD donne au plus 72 heures pour prévenir l’autorité, si la fuite présente un risque.
+5. **Raconter**, après, sans chercher de coupable : que s’est-il passé, et qu’est-ce qui l’a permis ?
+
+La cinquième étape s’appelle parfois une revue **sans reproche**. On y trouve presque toujours la même chose : une bonne personne, dans un mauvais système, un jour de fatigue.
+
+? Quelle panne d’un outil d’IA est la plus dangereuse ?
++ Celle où il répond normalement, mais faux
+~ L’écran blanc
+~ La lenteur
+~ Le bouton qui clignote
+> On remarque un écran blanc. On ne remarque pas une réponse fausse et bien écrite.
+
+?! Un hôtel utilise un assistant pour répondre aux messages de réservation. Écrivez le plan B en cinq lignes, y compris pour le cas où l’assistant répond « normalement, mais faux ».
+> 1. **Éteint** : les messages arrivent dans la boîte de la réception, avec une réponse type : « Nous vous répondons avant ce soir. » 2. **Durée tenable** : une journée ; ensuite, une personne en renfort. 3. **Faux** : chaque matin, on lui pose trois questions connues, dont le prix d’une chambre ; si une réponse est fausse, on l’éteint. 4. **Rattrapage** : on relit les réponses de la veille, et l’on **honore** le prix annoncé si le client l’a reçu. 5. **Qui décide** : la personne à la réception, à toute heure, sans demander.
+
+!scene Médor revient à 15 h 30. Vingt-deux fiches en papier attendent d’être photographiées. Sur la dernière, le jeune agent a écrit : « Merci à la boîte. » Mme Bintz la glisse dans la boîte, avec des crayons neufs.
+
+!retenir On sait travailler sans l’outil, on s’y entraîne, on a un seul numéro à appeler, et l’on cherche la cause plutôt que le coupable.
+
+= Plan de secours : Façon prévue et déjà essayée de travailler quand l’outil ne marche pas. On dit aussi mode dégradé.
+= Revue sans reproche : Discussion après un incident, qui cherche ce qui l’a permis et non qui l’a causé.
+
+# Éteindre l’ancien | 4
+
+Novembre. Médor est ouvert partout, et tout le monde l’utilise. Presque. Le vieux classeur vert est toujours là, sur l’étagère du milieu. Trois personnes le remplissent encore, « au cas où ». Constance le prend, l’ouvre à la dernière page. Elle est datée d’hier. Soigneusement remplie, deux fois.
+
+## Le coût du « au cas où »
+
+Tant que l’ancien outil vit, on paie deux fois. Pire : on ne sait plus lequel dit la vérité. Une valise est « rendue » dans Médor et « en attente » dans le classeur. Laquelle croire ? On appelle, on cherche, on perd ce que l’on avait gagné.
+
+\`\`\`feuille
+titre Le prix d'un classeur vert
+| Ligne | Valeur |
+| Valises par semaine | 96 |
+| Minutes pour remplir le classeur | 4 |
+| Heures perdues par semaine | =B2*B3/60 {n1} |
+| Coût sur un an, à 36 € l'heure | =B4*36*52 {€0} |
+\`\`\`
+
+Douze mille euros. C’est un classeur très cher. Il est vert, pourtant, et il coûtait 3,90 € en 2009.
+
+!retenir Un projet qui ajoute un outil sans en retirer un n’a pas simplifié le travail. Il l’a doublé.
+
+## Pourquoi on n’ose pas
+
+| Ce que l’on dit | Ce que l’on craint | La réponse |
+| « On ne sait jamais » | Une panne | Le plan B existe, on l’a essayé |
+| « Il y a tout dedans » | Perdre l’histoire | On la copie, ou on la garde en lecture seule |
+| « Le comptable en a besoin » | Une conséquence cachée | On demande au comptable. Souvent, c’est faux depuis 2017 |
+| « C’est mon classeur » | Perdre une part de soi | On remercie, et l’on garde une page encadrée |
+
+La dernière ligne n’est pas une plaisanterie. Ce classeur, c’est l’écriture de Lambert pendant quinze ans. On ne le jette pas dans la benne devant lui.
+
+## La méthode, en cinq gestes
+
+1. **Trouver qui s’en sert.** On demande, et l’on regarde aussi. Il y a toujours quelqu’un que l’on avait oublié.
+2. **Annoncer la date**, un mois avant, puis une semaine avant.
+3. **Copier ce qui doit rester.** On vérifie vingt lignes au hasard.
+4. **Passer en lecture seule.** On peut regarder, on ne peut plus écrire. Deux semaines.
+5. **Éteindre**, puis effacer les données personnelles à la date prévue, avec une preuve.
+
+La quatrième étape est la plus intelligente. Si quelqu’un avait un besoin secret, il crie à ce moment-là, et rien n’est perdu.
+
+!luxembourg Tout ne s’efface pas quand on veut. Les livres et les pièces comptables se gardent en général dix ans. Les données personnelles, au contraire, ne se gardent pas plus longtemps que nécessaire. On fait donc le tri : la facture reste, le contenu de la valise s’en va.
+
+## La marche parallèle a une fin
+
+Faire tourner l’ancien et le nouveau ensemble, quelques semaines, est une bonne sécurité. On compare les résultats, on dort mieux. Mais on écrit la date de fin **le premier jour**. Sans date, le provisoire s’installe. On connaît des bâtiments scolaires provisoires qui ont eu des petits-enfants.
+
+| Durée | Convient à |
+| Aucune | Un outil simple, sans danger |
+| Deux à quatre semaines | La plupart des cas, comme Médor |
+| Un cycle complet (un mois, une clôture) | La paie, la comptabilité |
+
+? Quelle étape permet de découvrir les besoins oubliés sans rien perdre ?
++ Mettre l’ancien outil en lecture seule pendant deux semaines
+~ L’éteindre un dimanche
+~ Envoyer un questionnaire
+~ Le garder pour toujours
+> Celui qui en a besoin se manifeste, et les données sont encore là.
+
+?! Une mairie remplace le registre papier des objets trouvés par un logiciel. Le registre date de 1987. Écrivez le plan pour l’arrêter.
+> 1. Demander à l’accueil, à la police et au service technique qui le consulte. 2. Annoncer : « Dernière écriture le 31 mars. » 3. Copier les objets encore présents dans l’armoire, et seulement ceux-là. Vérifier vingt lignes. 4. Du 1er au 15 avril, on peut le lire, plus y écrire. 5. Ensuite, demander aux archives de la commune si elles le veulent : un registre de 1987 est peut-être de l’histoire. Les noms récents, eux, sont protégés. On ne le jette pas sans avoir posé la question.
+
+!scene Lambert écrit la dernière ligne du classeur, un vendredi à 16 h. Valise 88 412, bleue, rendue. Il referme. Hermine a fait encadrer la première page : 3 mars 2009, une ombrelle. Boniface applaudit. On ne sait pas très bien pourquoi, mais tout le monde applaudit aussi.
+
+!retenir On annonce, on copie, on met en lecture seule, on éteint. Avec une date écrite dès le premier jour, et un merci à ceux qui tenaient l’ancien.
+
+= Marche parallèle : Période où l’ancien et le nouveau fonctionnent ensemble, pour comparer. Elle a une date de fin.
+= Lecture seule : État d’un outil que l’on peut encore consulter, mais plus modifier.
+
+# Faire le point : cinq signes que c’est adopté | 4
+
+Une journaliste vient visiter Boomerang. Elle demande à Wivine : « Alors, l’intelligence artificielle, cela change quoi ? » Wivine cherche. « Quelle intelligence artificielle ? » « Médor », souffle Constance. « Ah, Médor ! » dit Wivine. « Il est bien, Médor. » La journaliste est déçue. Constance est aux anges.
+
+## Quand l’outil disparaît
+
+Un outil est vraiment adopté quand on n’en parle plus. Personne ne dit « j’ai utilisé l’électricité ce matin ». Voici cinq signes, faciles à observer.
+
+| Signe | On l’entend, on le voit |
+| On se plaint quand il est en panne | « Il revient quand ? » |
+| Les nouveaux l’apprennent des collègues | Personne n’a appelé Isaure |
+| On lui invente des usages | « Et si on lui montrait les parapluies ? » |
+| On connaît ses défauts par cœur | « Pas les guitares, il est nul en guitares » |
+| L’ancienne méthode sert à l’exercice, et c’est tout | Le classeur est encadré |
+
+Le quatrième signe vaut plus que les autres. Celui qui connaît les défauts d’un outil a la **bonne dose** de confiance.
+
+## Le module en douze phrases
+
+1. Le gain, c’est la qualité multipliée par l’usage.
+2. Un non contient une idée, un risque ou une peur.
+3. On aide chacun au premier pas qui lui manque.
+4. On prévoit une petite victoire dans les deux premiers mois.
+5. On consulte la délégation avant de décider.
+6. On mesure le travail, jamais les gens.
+7. Un métier est un paquet de tâches, dont certaines changent.
+8. Plus l’erreur est grave, plus l’humain est au milieu.
+9. On mesure les mauvaises propositions acceptées.
+10. On annonce le creux avant qu’il arrive.
+11. On ouvre par vagues, avec un retour déjà essayé.
+12. On éteint l’ancien, à une date écrite.
+
+## Un plan d’adoption sur une page
+
+\`\`\`consigne
+titre À remplir avant votre prochain projet
+Qui utilisera l'outil, et combien de personnes : …
+Ce que chacun y gagne, lui : …
+Ce que chacun y perd : …
+Les trois objections les plus fortes, et nos réponses : …
+Date de la consultation de la délégation : …
+La première petite victoire, avant le : …
+Les ambassadeurs, et leur temps : …
+Formation : combien d'heures, avec quels vrais cas : …
+Ce que nous dirons du creux, et quand : …
+La mesure d'usage, et le niveau attendu : …
+Ce que l'on éteint, à quelle date : …
+\`\`\`
+
+La troisième ligne est celle que les gens laissent vide. Si vous écrivez « rien », retournez voir le guichet. Il y a **toujours** une perte : un geste aimé, une place près de la fenêtre, le plaisir d’être le seul à savoir.
+
+!attention Si le plan d’adoption tient dans une diapositive du planning, sous le mot « formation », le projet finira derrière la chaudière.
+
+## Relier les mots
+
+| Mot | Question à se poser |
+| Adoption | L’utilise-t-on vraiment ? |
+| ADKAR | Où cette personne est-elle arrêtée ? |
+| Kotter | La maison entière avance-t-elle ? |
+| Consultation | A-t-on demandé avant ? |
+| Biais d’automatisation | Regarde-t-on encore ? |
+| Groupe témoin | Que se serait-il passé sans l’outil ? |
+| Plan de secours | Sait-on faire sans ? |
+
+? Quel est le meilleur signe qu’un outil est adopté avec la bonne confiance ?
++ Les gens l’utilisent, et citent ses défauts sans réfléchir
+~ Ils n’en disent que du bien
+~ Ils l’ouvrent chaque matin
+~ Ils ont suivi la formation
+> Ils savent quand le suivre et quand ne pas le suivre.
+
+?! Votre entreprise a installé un assistant qui rédige les comptes rendus de réunion. Trois mois après, 80 % des réunions l’utilisent, mais personne ne corrige les comptes rendus, et deux décisions fausses y ont été trouvées. Que diagnostiquez-vous ? Que faites-vous ?
+> **Diagnostic** : l’usage est bon, la confiance est trop forte. C’est le biais d’automatisation. Et personne ne **répond** du texte. **Actions** : 1. nommer, pour chaque réunion, une personne qui relit et signe ; 2. faire afficher les **décisions** en haut, à part, à confirmer d’un clic en fin de réunion, quand tout le monde est encore là ; 3. montrer les deux erreurs à tous, sans nom ; 4. mesurer chaque mois, sur dix comptes rendus tirés au hasard, combien de décisions sont exactes. On ne supprime pas l’outil. On remet des yeux devant.
+
+!scene L’article paraît le samedi. Le titre : « Chez Boomerang, un chien retrouve vos valises. » Il y a une photo de Gérard. Le journal reçoit quarante lettres. Trente-huit demandent la race.
+
+!retenir Un outil adopté se fait oublier. Il a coûté de l’écoute, de la formation, un creux et un classeur encadré. Il reste à tenir la barre.
+
+# Une heure tous les quinze jours | 5
+
+Neuf personnes, deux heures, un tour de table. Edmond raconte sa quinzaine. Isaure raconte la sienne. Boniface attend son tour pour dire que « ça va ». À la fin, Hermine demande : « Et qu’a-t-on décidé ? » Personne ne sait. Constance a compté : 18 heures de travail pour zéro décision. C’est le record de la maison.
+
+## Une réunion sert à décider
+
+Raconter peut se faire par écrit. On se réunit pour ce qui a besoin de plusieurs têtes : **choisir, débloquer, trancher**. Constance change donc tout. La page est envoyée la veille. La réunion commence à la troisième partie.
+
+| Partie de la page | Longueur | Lue quand ? |
+| 1. Où l’on en est : quatre nombres | 5 lignes | La veille |
+| 2. Ce qui a été fini | 5 lignes | La veille |
+| 3. Ce qui bloque, et ce qu’il faut décider | 3 questions au plus | **En réunion** |
+| 4. Les cinq premiers risques | 5 lignes | En réunion, si l’un a bougé |
+
+Si la partie 3 est vide, il n’y a pas de réunion. La première fois, les gens sont venus quand même, par habitude. Ils ont trouvé une salle vide et un mot : « Rien à décider. Bonne journée. » On en a parlé pendant une semaine.
+
+## Poser une question qui se décide
+
+| Mal posée | Bien posée |
+| « On fait un point sur les photos » | « Photos : on prolonge les saisonniers de deux semaines, 1 700 € ? » |
+| « Il faudrait réfléchir à la nuit » | « Ouvre-t-on à l’équipe de nuit le 9 ou le 23 ? » |
+| « Edmond a un souci » | « Qui obtient le mot de passe, avant jeudi ? » |
+
+Une bonne question contient un choix, un montant et une date. Celle qui la pose donne aussi **son avis**. « Je recommande le 23. » Les autres peuvent être d’accord, ce qui prend quatre secondes.
+
+## Le compte rendu qui sert
+
+On n’écrit pas ce qui a été dit. On écrit ce qui a été **décidé**.
+
+\`\`\`texte
+titre Réunion du mardi 15 avril, 40 minutes
+DÉCIDÉ
+1. Saisonniers prolongés de deux semaines (1 700 €, réserve du projet).
+2. Le tableau de statistiques est repoussé après le pilote.
+À FAIRE
+- Obtenir le mot de passe du vieux logiciel : Hermine, avant jeudi.
+- Refaire l'essai en portugais, cent cas : Isaure, pour le 30.
+PAS DÉCIDÉ
+- Nom affiché sur l'écran des voyageurs. On en reparle le 29.
+\`\`\`
+
+Envoyé dans l’heure. Dix lignes. La troisième rubrique surprend, et elle est très utile : elle empêche chacun de repartir avec sa propre réponse.
+
+!retenir Une action sans prénom ni date est un vœu. On ne la note pas, on la complète.
+
+## Quatre rythmes, quatre questions
+
+| Rythme | Qui | Question |
+| Chaque jour, 10 minutes | L’équipe, devant le mur | Qu’est-ce qui coince ? |
+| Tous les 15 jours, 40 minutes | L’équipe et Hermine | Que faut-il décider ? |
+| Chaque mois, 30 minutes | La délégation | Que vivent les gens ? |
+| À chaque porte, une heure | La direction | Continue-t-on ? |
+
+Un projet a besoin de peu de réunions, mais **toujours aux mêmes heures**. L’habitude économise trente messages pour trouver une date.
+
+? Que fait-on si aucune décision n’est à prendre ?
++ On annule la réunion, et l’on envoie la page
+~ On la tient quand même, par principe
+~ On la prolonge
+~ On cherche une décision à prendre
+> Les nouvelles se lisent. La réunion sert à décider.
+
+?! Une réunion de projet réunit 8 personnes pendant 1 h 30, chaque semaine, à 45 € de l’heure en moyenne. Combien coûte-t-elle sur six mois (26 semaines) ? Proposez un autre rythme, et calculez l’économie.
+> 8 × 1,5 × 45 = 540 € par semaine, donc **14 040 €** sur 26 semaines. Nouveau rythme : 40 minutes tous les quinze jours, avec 6 personnes. 6 × 2/3 × 45 = 180 € par réunion, 13 réunions : 2 340 €. S’y ajoute une page à écrire, deux heures à 45 €, 13 fois : 1 170 €. Total : 3 510 €. Économie : **10 530 €**, et personne ne dort plus à côté de la fenêtre.
+
+!scene La réunion de 40 minutes a duré 31 minutes. Personne n’a osé se lever. On a regardé ses mains. Puis Boniface a dit : « Ça va », et tout le monde est allé travailler.
+
+!retenir On lit la veille, on décide ensemble, on écrit trois rubriques : décidé, à faire, pas décidé.
+
+= Comité de pilotage : Petit groupe, avec le sponsor, qui se réunit à rythme fixe pour décider de ce que l’équipe ne peut pas décider seule.
+= Relevé de décisions : Compte rendu très court qui garde les décisions, les actions avec un nom et une date, et ce qui reste ouvert.
+
+# Est-on en retard, ou en train de dépenser trop ? | 5
+
+Semaine 12. Alphonse ouvre son classeur. « Nous avions prévu 76 000 €. Nous en avons dépensé 80 600. Un peu plus, ce n’est pas dramatique. » Constance secoue la tête. Il manque le troisième nombre. Celui qui dit **ce que l’on a eu** pour cet argent.
+
+## Trois nombres, pas deux
+
+Imaginez un mur de dix mètres, à 100 € le mètre. À midi, on devait en avoir construit cinq. On en a construit quatre, et payé 520 €. Comparer 500 € prévus à 520 € dépensés rassure. Mais il **manque un mètre**.
+
+| Nombre | Question | Le mur | Médor, semaine 12 |
+| Prévu | Combien de travail devait être fait ? | 500 € | 76 000 € |
+| Acquis | Combien de travail **est** fait, au prix prévu ? | 400 € | 62 000 € |
+| Dépensé | Combien a-t-on payé ? | 520 € | 80 600 € |
+
+Le nombre du milieu s’appelle la **valeur acquise**. On prend chaque morceau **fini**, et l’on compte le prix qu’on lui avait donné au départ. Médor n’a donc fait que pour 62 000 € de travail, et il l’a payé 80 600.
+
+## Deux divisions
+
+\`\`\`python
+import pandas as pd
+
+s = pd.read_csv("suivi.csv", sep=";")
+s["coût"] = s["fait"] / s["depense"]
+s["délai"] = s["fait"] / s["prevu"]
+s["fin prévue €"] = (180000 / s["coût"]).round(-3).astype(int)
+print(s[["semaine", "coût", "délai", "fin prévue €"]].round(2).to_string(index=False))
+\`\`\`
+
+\`\`\`resultat
+ semaine  coût  délai  fin prévue €
+       2  1.07   1.00        169000
+       4  0.89   0.85        201000
+       6  0.81   0.79        223000
+       8  0.78   0.79        232000
+      10  0.76   0.81        236000
+      12  0.77   0.82        234000
+\`\`\`
+
+Ces deux divisions ont des noms : l’**indice de coût** et l’**indice de délai**. Au-dessus de 1, tout va bien. En dessous, il y a un souci.
+
+- Indice de coût : 0,77. Chaque euro dépensé achète **77 centimes** de travail.
+- Indice de délai : 0,82. On a fait **82 %** de ce qui était prévu à cette date.
+
+La dernière colonne prolonge la ligne. Si rien ne change, Médor coûtera environ **234 000 €**, et non 180 000.
+
+\`\`\`python
+import matplotlib.pyplot as plt
+
+fig, ax = plt.subplots(figsize=(6.8, 3.3))
+for col, couleur, nom, ep in [("depense", "#e8141c", "dépensé", 2.4), ("prevu", "#8a8f98", "prévu", 2), ("fait", "#0b6fae", "vraiment fait", 2.6)]:
+    ax.plot([0, *s["semaine"]], [0, *(s[col] / 1000)], color=couleur, lw=ep)
+    ax.text(12.2, s[col].iloc[-1] / 1000 + (2 if col == "depense" else -1 if col == "prevu" else 0), nom, color=couleur if col != "prevu" else "#5b616b", va="center")
+ax.set_xlim(0, 14.4); ax.set_ylim(0, 90)
+ax.set_xticks(range(0, 13, 2)); ax.set_xlabel("semaine"); ax.set_ylabel("milliers d'euros")
+ax.spines[["top", "right"]].set_visible(False)
+ax.set_title("On dépense comme prévu, mais on avance moins", loc="left")
+plt.show()
+\`\`\`
+
+\`\`\`figure
+ia9/trois_courbes
+Les deux courbes du haut se ressemblent. Celle du bas raconte la vérité.
+\`\`\`
+
+Alphonse regardait les deux courbes du haut. Elles sont presque collées. Voilà comment un projet dérape en toute tranquillité.
+
+!retenir Comparer le prévu et le dépensé ne dit pas si l’on avance. Il faut le troisième nombre : le travail **fini**, compté à son prix de départ.
+
+## Depuis quand le sait-on ?
+
+Relisez la colonne « coût ». Dès la semaine 6, elle était à 0,81. Dès la semaine 8, à 0,78. Elle n’a presque plus bougé. C’est une leçon connue : un projet qui prend du retard tôt **se rattrape rarement tout seul**. On se dit : « On ira plus vite à la fin. » On va rarement plus vite à la fin. On est fatigué, à la fin.
+
+## Deux pièges
+
+**« C’est fait à 90 %. »** Un morceau peut rester à 90 % pendant six semaines. Chez Boomerang, un morceau compte pour 0 ou pour 100. Il n’y a rien entre les deux. C’est sévère, et l’on voit enfin la vérité.
+
+**L’indice n’explique rien.** Il dit qu’il y a de la fièvre. Il ne dit pas d’où elle vient. Constance cherche : les photos ont pris huit semaines au lieu de six, et le mot de passe du vieux logiciel est arrivé en avril. Deux causes, connues, réparables.
+
+? Prévu : 50 000 €. Travail fait : 50 000 €. Dépensé : 65 000 €. Comment va le projet ?
++ Il est à l’heure, mais il coûte trop cher
+~ Il est en retard
+~ Tout va bien
+~ Il est en avance
+> Indice de délai : 1. Indice de coût : 50 ÷ 65 = 0,77. Chaque euro n’achète que 77 centimes.
+
+?! Budget total : 90 000 €. À la moitié du temps, on devait avoir fait la moitié du travail. On en a fait 40 %, et l’on a dépensé 48 000 €. Calculez les trois nombres, les deux indices et le coût final probable.
+> **Prévu** : 45 000 €. **Acquis** : 40 % de 90 000 = 36 000 €. **Dépensé** : 48 000 €. Indice de coût : 36 ÷ 48 = **0,75**. Indice de délai : 36 ÷ 45 = **0,80**. Coût final si rien ne change : 90 000 ÷ 0,75 = **120 000 €**. Il manque 30 000 €. On ne l’écrit pas en bas d’une annexe. On l’annonce cette semaine : ce sera le chapitre 83.
+
+!scene Alphonse retire ses lunettes, les essuie, les remet. « Pourquoi ne m’a-t-on jamais appris cela ? » Il recalcule le nouveau comptoir de 2019, au crayon. Il ne montre le résultat à personne.
+
+!retenir Prévu, fait, dépensé. Le fait divisé par le dépensé donne le coût, le fait divisé par le prévu donne le délai. Sous 0,9, on parle tout de suite.
+
+= Valeur acquise : Travail réellement fini, compté au prix prévu dans le budget.
+= Indice de coût : Valeur acquise divisée par la dépense réelle. Sous 1, chaque euro achète moins que prévu.
+= Indice de délai : Valeur acquise divisée par la valeur prévue à cette date. Sous 1, le projet avance moins vite que prévu.
+
+# La pastèque | 5
+
+Le tableau de bord est vert. Tout vert, depuis deux mois. Hermine adore. Constance le coupe en deux, comme un fruit. Dedans, c’est rouge. « Voici une pastèque, dit-elle. Verte dehors. Tous les projets en cultivent. »
+
+## Comment pousse une pastèque
+
+Personne ne ment. Isaure dit à Constance : « On a un petit souci, on gère. » Constance écrit : « Sous contrôle. » Hermine lit : « Vert. » Le conseil comprend : « En avance. » À chaque étage, on ajoute un peu de sucre.
+
+| Ce que l’on demande | Ce que l’on obtient |
+| « C’est vert, n’est-ce pas ? » | Une pastèque |
+| « Qu’est-ce qui vous empêche de dormir ? » | La vérité |
+
+La couleur doit donc venir d’une **règle écrite**, et non d’une humeur.
+
+| Couleur | Règle | Ce que cela déclenche |
+| Vert | Indices au-dessus de 0,95, aucun risque fort en hausse | Rien |
+| Orange | Un indice entre 0,85 et 0,95, ou un risque qui monte | Une action, un nom, une date |
+| Rouge | Un indice sous 0,85, ou la date promise menacée | On en parle au sponsor sous deux jours |
+
+Avec cette règle, Médor est rouge depuis la semaine 6. Le tableau vert disait autre chose, parce que sa couleur était choisie à la main.
+
+!retenir Rouge ne veut pas dire « mauvais chef de projet ». Rouge veut dire « j’ai besoin d’aide ». Si le rouge est puni, vous n’aurez que des pastèques.
+
+## Le tableau en quatre nombres
+
+\`\`\`bord
+titre Médor, fin de la semaine 12
+carte Coût (idéal : 1) | 0,77 | depuis 8 semaines | mal | 107 89 81 78 76 77
+carte Délai (idéal : 1) | 0,82 | en légère hausse | mal | 100 85 79 79 81 82
+carte Réserve qui reste | 6 200 € | sur 18 000 € | mal | 18 17 15 12 9 6
+carte Note de Médor, à l'essai | 86 % | au-dessus du minimum | bien | 83 83 84 85 86 86
+note Deux causes connues : photos plus longues, mot de passe arrivé en avril.
+\`\`\`
+
+Quatre nombres suffisent : le coût, le délai, la réserve, la qualité. La phrase du bas compte autant qu’eux. Un nombre rouge sans explication inquiète. Un nombre rouge avec sa cause **et** son remède rassure.
+
+## Des signes avant-coureurs
+
+Les indices arrivent souvent trop tard. Certains petits signes arrivent plus tôt. Constance les note dans son carnet.
+
+| Signe | Ce qu’il annonce souvent |
+| Quelqu’un cesse de poser des questions | Il a décroché |
+| « Presque fini », trois semaines de suite | Un problème qu’il n’ose pas dire |
+| La démonstration est annulée | Il n’y a rien à montrer |
+| Le sponsor envoie un remplaçant | Il pense à autre chose |
+| Plus personne ne plaisante | L’équipe est fatiguée |
+
+Aucun logiciel ne mesure le dernier. C’est pourtant l’un des plus fiables.
+
+## La météo d’équipe
+
+Le vendredi, chacun dessine sa semaine sur un petit papier : soleil, nuage, pluie, orage. Sans nom. On regarde l’ensemble. Trois orages la même semaine valent un indice à 0,7. On demande alors : « Que faut-il **enlever** ? » Pas : « Que faut-il ajouter ? »
+
+? D’où doit venir la couleur d’un projet ?
++ D’une règle écrite, avec des seuils
+~ De l’avis de la cheffe de projet
+~ De l’humeur du sponsor
+~ Du logiciel de dessin
+> Une règle évite les arrangements. On peut expliquer la couleur, et la contester.
+
+?! Voici trois phrases d’un rapport : « Le projet avance bien. Quelques points de vigilance. L’équipe reste mobilisée. » Réécrivez-les pour qu’elles disent quelque chose. Inventez des nombres plausibles.
+> Exemple : « Nous avons fini 14 morceaux sur 20, pour 16 prévus : indice de délai **0,88**, donc orange. Le lien avec la paie bloque deux morceaux : le fournisseur doit répondre avant vendredi, Nadine l’appelle demain. Deux personnes sur cinq ont fait des heures en plus trois semaines de suite. Nous proposons de repousser l’écran de statistiques. » Le premier texte pouvait décrire n’importe quel projet, y compris un naufrage.
+
+!scene Hermine a accroché une vraie pastèque en plastique dans la salle de réunion. Celui qui présente un vert suspect doit la porter jusqu’à la fin. Alphonse l’a portée deux fois. Elle lui va bien.
+
+!retenir Une règle fixe la couleur, quatre nombres disent l’état, et le rouge appelle de l’aide au lieu d’une punition.
+
+= Effet pastèque : Situation d’un projet qui paraît vert dans les rapports, alors qu’il est rouge à l’intérieur.
+= Signe avant-coureur : Petit indice qui annonce un problème avant que les chiffres le montrent.
+
+# « Tant qu’on y est… » | 5
+
+« Tant qu’on y est, dit Alphonse, Médor pourrait aussi reconnaître les parapluies. » Tout le monde aime l’idée. Il n’y a que trois mots dangereux dans cette phrase, et ce sont les quatre premiers. Constance sort une petite carte bleue de sa poche.
+
+## Un changement a toujours un prix
+
+Un projet vivant change. Il **doit** changer : on apprend en chemin. Le danger n’est pas le changement. C’est le changement **gratuit**, celui que l’on accepte dans un couloir. Rappelez-vous la liste des « pas maintenant ». Elle protège au départ. Il faut aussi une règle pour la suite.
+
+La carte bleue contient quatre questions.
+
+| Question | Les parapluies |
+| Qu’est-ce que cela apporte, et à qui ? | 140 parapluies par an, 6 € pièce en moyenne |
+| Combien cela coûte-t-il en jours et en euros ? | 18 jours, environ 7 500 € |
+| Qu’est-ce que cela **retarde** ? | Le pilote, de deux semaines |
+| Qu’enlève-t-on à la place ? | … |
+
+Alphonse regarde la quatrième ligne longtemps. Puis il range la carte dans sa poche. L’idée des parapluies est morte de sa belle mort. Personne n’a dit non. Les nombres l’ont dit.
+
+!retenir Pour chaque chose qui entre, une chose sort. Sinon, c’est le temps, le budget ou les gens qui paient, sans que personne l’ait décidé.
+
+## Qui décide de quoi ?
+
+Toutes les demandes ne méritent pas la directrice.
+
+| Taille | Exemple | Qui décide | En combien de temps |
+| Petite, moins de deux jours | Un bouton plus grand | Mme Bintz | Tout de suite |
+| Moyenne, sans effet sur la date | Une langue de plus | Constance et Mme Bintz | Une semaine |
+| Grande, ou qui touche la charte | Ouvrir aux compagnies | Hermine | À la réunion de quinzaine |
+
+Et dans tous les cas, **on note**. Une demande refusée va dans la liste, avec la raison. Dans six mois, quelqu’un aura la même idée. On gagnera une heure.
+
+## Les bons changements
+
+Tous les refus ne sont pas sages. Certaines demandes sauvent le projet.
+
+| On accepte vite quand… | Exemple |
+| Un utilisateur montre que l’outil gêne | La case « indice » de Lambert |
+| La loi ou la sécurité l’exige | Effacer les noms après trois mois |
+| Cela **simplifie** | Supprimer un écran que personne n’ouvre |
+
+La troisième ligne est la plus rare et la plus belle. Personne ne vient dans votre bureau pour demander **moins** de fonctions. Quand cela arrive, offrez un café.
+
+## Garder la trace
+
+\`\`\`feuille
+titre Le registre des changements
+| Demande | Jours | Prix d'un jour | Coût | Décision |
+| Case « indice » | 2 | 420 € | =B2*C2 {€} | Oui |
+| Parapluies | 18 | 420 € | =B3*C3 {€} | Non |
+| Effacer les noms à trois mois | 3 | 420 € | =B4*C4 {€} | Oui |
+| Statistiques du mois | 5 | 420 € | =B5*C5 {€} | Après le pilote |
+| Petit chien animé | 4 | 420 € | =B6*C6 {€} | Non, désolé Edmond |
+| Accepté | =B2+B4 | 420 € | =B7*C7 {€} | |
+\`\`\`
+
+À la fin d’un projet, on demande toujours : « Pourquoi a-t-il coûté plus cher ? » Ce tableau répond en une minute. Sans lui, on accuse l’équipe.
+
+? On vous demande une nouvelle fonction en plein projet. Quelle est la meilleure réponse ?
++ « Voici ce qu’elle coûte et ce qu’elle retarde. Que retire-t-on ? »
+~ « Non. »
+~ « Oui, bien sûr. »
+~ « On verra. »
+> On ne ferme pas la porte. On montre l’étiquette avec le prix.
+
+?! Un client demande, à un mois de l’ouverture de son site, d’ajouter une version en italien. Estimation : 9 jours à 500 €. L’ouverture reculerait de deux semaines. Écrivez votre réponse en cinq phrases.
+> « C’est une bonne idée : 8 % de vos visiteurs viennent d’Italie. Cela représente neuf jours, soit 4 500 €. Si nous le faisons maintenant, le site ouvre le 15 au lieu du 1er. **Je vous propose** d’ouvrir à la date prévue, et d’ajouter l’italien trois semaines après. Si vous préférez tout le même jour, nous pouvons retirer l’espace photos, qui prend le même temps : que choisissez-vous ? » Aucun « non », deux chemins, une recommandation.
+
+!scene Edmond a redemandé le petit chien animé, avec une carte bleue remplie dans les règles. À « qu’enlève-t-on à la place ? », il a écrit : « Ma pause de midi. » Constance a failli dire oui.
+
+!retenir Tout changement montre son prix, son retard et ce qu’il remplace. On décide au bon étage, et l’on garde la trace.
+
+= Demande de changement : Fiche courte qui dit ce qu’une idée nouvelle apporte, coûte et retarde, avant de l’accepter ou non.
+
+# Dire que cela va mal | 5
+
+L’indice de coût est à 0,77. Constance a relu son calcul quatre fois. Il ne s’améliore pas quand on le relit. Il faut le dire à Hermine. Elle prépare trois phrases, se lève, se rassoit, et décide de d’abord arroser Gérard. On n’arrose pas un cactus deux fois dans la même matinée. Elle y va.
+
+## Le prix du silence
+
+| On annonce… | Ce que l’on peut encore faire |
+| À la semaine 8 | Changer l’ordre, retirer des morceaux, trouver de l’aide |
+| À la semaine 16 | Retirer des morceaux, payer |
+| La veille de l’ouverture | S’excuser |
+
+Une mauvaise nouvelle ressemble au poisson. Elle ne s’améliore pas en attendant. Plus on la dit tôt, plus il reste de **choix** à la personne qui la reçoit. C’est cela, la vraie politesse.
+
+!attention « Je voulais d’abord être certaine » est l’excuse la plus fréquente. Quand on est certain, il est trop tard. On dit : « Je suis inquiète, voici pourquoi, je saurai mieux vendredi. »
+
+## Cinq phrases
+
+\`\`\`dialogue
+titre Le bureau d'Hermine, 9 h 05
++ Constance : J'ai une mauvaise nouvelle. Au rythme actuel, Médor coûtera 234 000 € et ouvrira en novembre.
+- Hermine : Nous avions dit 180 000. Et septembre.
++ Constance : Oui. Il y a deux causes : les photos ont pris huit semaines au lieu de six, et le mot de passe est arrivé en avril.
+- Hermine : Et maintenant ?
++ Constance : J'ai trois chemins à vous proposer. Je recommande le deuxième. J'ai besoin de votre réponse avant mardi.
+- Hermine : Pourquoi ne me l'avez-vous pas dit en mars ?
++ Constance : J'aurais dû. L'indice le montrait déjà.
+\`\`\`
+
+Regardez l’ordre. **Le fait. La conséquence. La cause. Les choix. La demande.** Pas d’introduction, pas de météo, pas de « comme vous le savez ». La mauvaise nouvelle vient dans la première phrase. Si elle est à la page 4, Hermine se demandera ce que cachent les autres pages.
+
+Et la dernière réplique. Constance n’a pas trouvé d’excuse. Elle a dit « j’aurais dû ». C’est la phrase qui a sauvé le reste de la conversation.
+
+## Trois chemins, chiffrés
+
+| Chemin | Coût final | Ouverture partout | Ce que l’on perd |
+| 1. Continuer comme avant | 234 000 € | Novembre | 54 000 € de plus |
+| 2. Retirer les statistiques, les objets et l’écran des voyageurs | 196 000 € | Début novembre | Trois fonctions, repoussées |
+| 3. Arrêter après l’essai | 85 000 € | Jamais | Le gain, et l’élan |
+
+Le deuxième chemin garde ce qui compte : les cinq propositions, pour les valises. Il coûte 16 000 € de plus que la charte. C’est moins que les 18 000 € du tiroir d’Hermine. Mais la date de septembre est perdue. Constance le dit : « Je ne peux pas vous rendre les deux. »
+
+Hermine choisit le deuxième. Elle téléphone elle-même au conseil d’administration, le jour même. **La mauvaise nouvelle voyage vers le haut avec la même franchise.** Sinon, elle repousse en pastèque un étage plus loin.
+
+!retenir Le fait, la conséquence, la cause, les choix, la demande. Cinq phrases, dites tôt, avec une recommandation.
+
+## Recevoir une mauvaise nouvelle
+
+Ce chapitre est aussi pour ceux qui la reçoivent. Leur visage, pendant trois secondes, décide de toutes les nouvelles suivantes.
+
+| Réaction | La prochaine fois |
+| « Qui est responsable ? » | On vous le dira plus tard. Ou jamais |
+| « Merci de me l’avoir dit. De quoi avez-vous besoin ? » | On vous le dira le jour même |
+
+Le PDG d’un constructeur automobile demandait à ses directeurs des couleurs, chaque semaine. Tout était vert, et l’entreprise perdait des milliards. Un jour, l’un d’eux montra du rouge. Silence. Le patron **applaudit**. La semaine suivante, il y avait des couleurs partout. L’histoire est célèbre, et elle est racontée par ceux qui y étaient.
+
+? Par quoi commence l’annonce d’une mauvaise nouvelle ?
++ Par la nouvelle elle-même
+~ Par les efforts de l’équipe
+~ Par l’historique du projet
+~ Par une plaisanterie
+> La personne la sent venir de toute façon. Chaque minute d’introduction ajoute de l’inquiétude.
+
+?! Vous organisez un congrès. Le traiteur vient d’annuler, à dix jours de l’événement. Écrivez votre message à la présidente, en cinq phrases.
+> « Le traiteur a annulé ce matin : nous n’avons plus de repas pour les 180 invités du 14. Sans solution avant vendredi, il faudra prévenir les invités. La cause est un incendie dans sa cuisine, personne n’est blessé. J’ai deux propositions : des camions de restauration dans la cour (même prix, réservés jusqu’à demain midi), ou un autre traiteur à 11 € de plus par personne. Je recommande les camions : **pouvez-vous me répondre avant 18 h ?** » On n’a pas écrit « malheureusement » quatre fois. Une seule suffit, et l’on peut même s’en passer.
+
+!scene En sortant, Constance croise Isaure. « Alors ? » « Elle a dit merci. » Isaure ouvre de grands yeux. « Merci ? » « Oui. Ensuite, elle a dit autre chose, mais elle a commencé par merci. »
+
+!retenir Une mauvaise nouvelle dite tôt est un choix que l’on offre. Dite tard, c’est une facture.
+
+= Escalade : Fait de porter un problème à la personne qui peut décider, assez tôt, avec des choix et une recommandation.
+
+# Est-ce vraiment grâce à lui ? | 5
+
+Le pilote est fini. Le guichet de Médor est passé de 45 à 25 minutes par valise. « Vingt minutes de gagnées ! » annonce Edmond. Il a déjà commandé un gâteau. Isaure pose le doigt sur l’autre ligne. Le guichet **sans** Médor a gagné cinq minutes, lui aussi. Avec un gâteau, on fait des parts justes.
+
+## Avant et après ne suffisent pas
+
+Entre mai et août, beaucoup de choses ont changé. Lambert a rangé les noires par marque. Le message des 48 heures retrouve des valises tout seul. Tout cela aide **les deux** guichets. Si l’on compare seulement avant et après, on offre à Médor le travail de Lambert.
+
+On fait donc deux soustractions. C’est la **différence des différences**.
+
+| | Avant | À la fin | Écart |
+| Guichet avec Médor | 44,9 min | 24,6 min | −20,3 |
+| Guichet témoin | 43,8 min | 39,2 min | −4,6 |
+| **Effet de Médor** | | | **−15,7** |
+
+Le témoin raconte ce qui se serait passé sans l’outil : 4,6 minutes de moins. Médor n’a droit qu’au reste. Presque **seize minutes**. Edmond garde son gâteau. Il en coupe un quart pour Lambert.
+
+\`\`\`python
+import matplotlib.pyplot as plt
+
+fig, ax = plt.subplots(figsize=(6.8, 3.3))
+ax.plot([0, 1], [43.8, 39.2], color="#8a8f98", lw=2.2, marker="o")
+ax.plot([0, 1], [44.9, 40.3], color="#e8141c", lw=1.4, ls="--")
+ax.plot([0, 1], [44.9, 24.6], color="#e8141c", lw=2.6, marker="o")
+ax.plot([1.02, 1.02], [24.9, 40.0], color="#0b6fae", lw=2)
+ax.text(1.04, 32.4, "le vrai effet :\\n15,7 minutes", color="#0b6fae", va="center")
+ax.text(1.04, 24.2, "avec Médor", color="#b30d13", va="center")
+ax.text(1.04, 42.6, "ce qui serait arrivé sans lui", color="#b30d13", va="center")
+ax.text(1.04, 38.8, "témoin", color="#5b616b", va="center")
+ax.set_xlim(-.08, 1.62); ax.set_ylim(15, 50)
+ax.set_xticks([0, 1], ["avant", "à la fin"]); ax.set_ylabel("minutes par valise")
+ax.spines[["top", "right"]].set_visible(False)
+ax.set_title("Médor ne mérite que l'écart avec la ligne pointillée", loc="left")
+plt.show()
+\`\`\`
+
+\`\`\`figure
+ia9/part_du_gateau
+La ligne pointillée descend comme le témoin. Elle montre ce guichet, si Médor n'était pas venu.
+\`\`\`
+
+## Avec une fourchette
+
+Cette différence vient de quelques centaines de valises. Le hasard y joue aussi. On fait comme au chapitre 29 : on tire au sort les mêmes données mille fois, et l’on regarde où tombe le résultat.
+
+\`\`\`python
+import pandas as pd
+
+p = pd.read_csv("pilote.csv", sep=";")
+avant, fin = p[p["semaine"] <= 0], p[p["semaine"] >= 5]
+
+def effet(a, b, mesure):
+    x, y = a.groupby("guichet")[mesure].mean(), b.groupby("guichet")[mesure].mean()
+    return (y["Médor"] - x["Médor"]) - (y["témoin"] - x["témoin"])
+
+for mesure, nom, k in [("minutes", "minutes par valise", 1), ("rendue", "points de valises rendues", 100)]:
+    tirages = sorted(k * effet(avant.sample(frac=1, replace=True, random_state=i),
+                               fin.sample(frac=1, replace=True, random_state=5000 + i), mesure)
+                     for i in range(400))
+    print(f"{k * effet(avant, fin, mesure):+.1f} {nom}")
+    print(f"   fourchette : de {tirages[10]:+.0f} à {tirages[389]:+.0f}")
+\`\`\`
+
+\`\`\`resultat
+-15.7 minutes par valise
+   fourchette : de -21 à -10
++5.3 points de valises rendues
+   fourchette : de -6 à +17
+\`\`\`
+
+Deux résultats, deux conclusions **différentes**.
+
+| Mesure | Effet | La fourchette contient-elle zéro ? | Ce que l’on a le droit de dire |
+| Temps | Environ −16 minutes | Non | Médor fait gagner du temps. C’est établi |
+| Valises rendues | Environ +5 points | **Oui** | C’est encourageant. Ce n’est pas prouvé |
+
+Le second résultat est frustrant. Cinq points de plus, c’est la moitié de ce que l’on espérait. Et avec 230 valises par groupe, le hasard seul pourrait les fabriquer. Constance l’écrit ainsi, dans le rapport. Une directrice de la communication aurait écrit autre chose.
+
+!retenir On compare au témoin, et l’on donne une fourchette. Si elle contient zéro, on dit « peut-être », même si l’on est très content.
+
+## En euros, prudemment
+
+\`\`\`feuille
+titre Le gain annuel de Médor, recalculé
+| Ligne | Établi | Si les 5 points se confirment |
+| Valises par an | 4988 | 4988 |
+| Minutes gagnées | 15,7 | 15,7 |
+| Points de valises rendues | 0 % | 5 % |
+| Temps gagné | =B2*B3/60*36 {€0} | =C2*C3/60*36 {€0} |
+| Pénalités évitées | =B2*B4*90 {€} | =C2*C4*90 {€} |
+| Coût par an | 30 000 € | 30 000 € |
+| Gain net | =B5+B6-B7 {€0} | =C5+C6-C7 {€0} |
+\`\`\`
+
+Le dossier d’affaires annonçait 59 800 €. La réalité se situe pour l’instant entre 17 000 et 39 000 €. Faut-il avoir honte ? Non. Il faut le **dire**, et continuer à mesurer. Si les cinq points se confirment, Médor tiendra les deux tiers de sa promesse. C’est moins que prévu. Beaucoup de projets sont dans ce cas. Presque aucun ne l’écrit.
+
+## Quand il n’y a pas de témoin
+
+| Situation | Solution |
+| On ne peut pas laisser un guichet sans l’outil | On ouvre par vagues : ceux qui attendent servent de témoins |
+| Il n’y a qu’un seul service | On compare à la même période de l’an dernier, et l’on cherche ce qui a changé d’autre |
+| Personne n’a mesuré avant | On mesure trop tard, on l’écrit, et l’on ne crie pas victoire |
+
+? Avec l’outil, les ventes passent de 100 à 130. Sans l’outil, dans un magasin semblable, de 100 à 120. Quel est l’effet de l’outil ?
++ Environ 10
+~ 30
+~ 20
+~ 130
+> 30 de hausse, moins les 20 qui seraient arrivés de toute façon, à cause de la saison ou des fêtes.
+
+?! Une école teste un tuteur numérique. Classe avec tuteur : la moyenne passe de 11,2 à 13,0. Classe sans : de 11,6 à 12,5. Calculez l’effet. Donnez deux raisons de rester prudent.
+> Avec : +1,8. Sans : +0,9. Effet : **+0,9 point**, la moitié de ce qu’annoncera l’affiche. Prudence : 1. une classe compte environ 25 élèves, la fourchette est très large ; 2. les classes ont des professeurs différents, et celui qui a choisi le tuteur est peut-être plus motivé. Une troisième raison : les élèves aiment ce qui est nouveau, au moins jusqu’à la Toussaint. On recommence avec plusieurs classes, tirées au sort.
+
+!scene Le gâteau portait l’inscription « −20 minutes ». Isaure a corrigé au couteau : « −16 ». Il restait assez de crème pour écrire la fourchette. Personne ne l’a laissée faire.
+
+!retenir L’effet d’un outil, c’est son progrès moins celui du témoin. On garde la fourchette, on compte en euros ce qui est établi, et le reste s’appelle un espoir.
+
+= Différence des différences : Progrès du groupe qui a l’outil, moins le progrès du groupe témoin sur la même période.
+
+# Ce qui ne rentre pas dans la feuille | 5
+
+Alphonse a tout additionné. Son tableau est parfait, et quelque chose le gêne. Où met-il Mme Pereira ? Où met-il Wivine, qui ne se baisse plus sous les étagères ? Et l’électricité ? Il ajoute une colonne à droite. Il l’intitule « Autre », puis il efface. « Autre » n’est pas un mot de comptable.
+
+## Quatre poches de valeur
+
+| Poche | Question | Chez Boomerang |
+| L’argent | Combien gagne-t-on, combien évite-t-on ? | 17 000 à 39 000 € par an |
+| Les clients | Leur vie est-elle plus simple ? | Attente au téléphone, plaintes, messages de merci |
+| Les équipes | Le travail est-il meilleur ? | Dos, stress, envie de venir |
+| Le reste du monde | Que laisse-t-on derrière soi ? | Objets jetés, énergie, vie privée |
+
+Seule la première poche est en euros. Les autres ont quand même des **nombres**.
+
+\`\`\`feuille
+titre Avant et après, sans un seul euro
+| Mesure | Avant | Trois mois après l'ouverture partout | Écart |
+| Minutes par valise, toute la maison | 42 | 26 | =C2-B2 |
+| Valises rendues, sur cent | 71 | 81 | =C3-B3 |
+| Appels « où est ma valise ? » par semaine | 210 | 95 | =C4-B4 |
+| Plaintes écrites par mois | 34 | 19 | =C5-B5 |
+| Agents qui ont mal au dos, sur onze | 7 | 4 | =C6-B6 |
+| Objets jetés ou donnés par mois | 122 | 79 | =C7-B7 |
+\`\`\`
+
+Le but de la charte était : 27 minutes et 80 % de valises rendues, trois mois après l’ouverture. Il est **atteint**. Tout n’est pas dû à Médor. La lampe, le rangement, la carte dans la valise et le message des 48 heures ont leur part. Mais pour Mme Pereira, cela ne change rien. Elle a sa valise.
+
+!retenir Un but atteint grâce à cinq petites choses et une grande est un but atteint. On le fête ensemble, et l’on dit honnêtement qui a fait quoi.
+
+## Les effets que personne n’avait demandés
+
+Un outil change toujours plus que prévu. On les cherche activement, trois mois après, avec une question toute simple : « **Qu’est-ce qui est arrivé, que nous n’avions pas prévu ?** »
+
+| Surprise | Bonne ou mauvaise ? | Ce que l’on fait |
+| Les voyageurs déclarent mieux, ils joignent une photo | Bonne | On le leur propose dès le départ |
+| L’équipe se parle moins, chacun devant son écran | Mauvaise | Un café à 10 h, sacré |
+| Les valises sans marque sont traitées en dernier | Mauvaise | Un tirage au sort dans la pile |
+| Les nouveaux apprennent en deux semaines au lieu de six | Bonne | On le dit au recrutement |
+
+La troisième est typique. L’outil est à l’aise avec les valises connues, et les gens commencent par ce qui est facile. Les autres attendent. Leurs propriétaires aussi.
+
+## Et l’électricité ?
+
+L’IA consomme de l’énergie, surtout quand on **entraîne** de très gros modèles. Médor est petit. Isaure a tout de même mesuré, avec un compteur sur la prise de la machine louée, puis avec la facture du centre de calcul.
+
+| Poste | Par an | Pour comparer |
+| Entraîner Médor, 6 fois | 180 kWh | Un lave-linge pendant une année, à peu près |
+| Répondre à 5 000 demandes | 40 kWh | Un réfrigérateur pendant trois ou quatre mois |
+| Lampes de l’entrepôt | 1 900 kWh | Presque neuf fois Médor |
+
+Pour cet outil-là, le vrai progrès est dans les lampes. Edmond les remplace. Pour un outil qui appellerait un très grand modèle mille fois par heure, le calcul serait différent. La bonne attitude n’est ni la panique, ni le haussement d’épaules. C’est de **mesurer**, puis de prendre le plus petit modèle qui suffit.
+
+? Une mesure n’est pas en euros. Que fait-on ?
++ On la mesure quand même, dans sa propre unité
+~ On l’ignore
+~ On invente un prix
+~ On la met dans la colonne « Autre »
+> Des appels, des minutes, des dos : tout cela se compte. Inutile de le forcer en euros.
+
+?! Un hôpital installe une IA qui organise les brancardiers. Elle fait gagner 40 000 € par an. Citez une mesure pour chacune des trois autres poches, et un effet non voulu à surveiller.
+> **Patients** : minutes d’attente dans un couloir, sur un brancard. **Équipes** : kilomètres marchés par jour, et réponse à la question « Avez-vous pu faire une vraie pause ? ». **Reste du monde** : ambulances qui attendent moteur allumé. **Effet non voulu** : le trajet le plus court supprime les deux minutes où le brancardier parlait avec le patient. Le tableau dira « gain de temps ». Le patient dira autre chose. On le lui demande.
+
+!scene Alphonse a trouvé son titre de colonne : « Ce que l’on raconte à table ». Le conseil d’administration a demandé ce que c’était. Il a lu la lettre de Mme Pereira. Puis il a rangé ses lunettes, très lentement.
+
+!retenir Quatre poches : argent, clients, équipes, reste du monde. Chacune a ses nombres. Et trois mois après, on cherche ce que personne n’avait prévu.
+
+= Effet non voulu : Conséquence d’un projet que personne n’avait prévue, bonne ou mauvaise.
+
+# Le chien prend de l’âge | 5
+
+Octobre de l’année suivante. Lambert pose son café. « Il baisse. » « Qui ? » « Médor. » Isaure regarde les nombres du mois. Lambert a raison. Personne ne regardait ces nombres depuis l’été. Personne n’a touché au programme. Rien n’a changé. Sauf le monde.
+
+## Un modèle ne bouge pas, le monde si
+
+Médor a appris avec les valises d’une année donnée. Depuis, une marque a sorti une valise pliante. Une autre a lancé le vert d’eau. Le modèle, lui, a gardé les photos de son enfance. Cette usure s’appelle la **dérive**.
+
+\`\`\`python
+import pandas as pd
+
+d = pd.read_csv("derive.csv", sep=";")
+d["note"] = d["justes"] / d["essais"]
+
+base = d.head(4)
+moyenne = base["justes"].sum() / base["essais"].sum()
+hasard = (moyenne * (1 - moyenne) / d["essais"].mean()) ** .5
+limite = moyenne - 3 * hasard
+print(f"Note normale : {moyenne:.1%}   alerte sous {limite:.1%}")
+
+for _, l in d.iterrows():
+    signe = "ALERTE" if l["note"] < limite else ""
+    print(f"{l['mois']}  note {l['note']:.0%}  nouveaux modèles {l['nouveaux_modeles']:>3.0%}  {signe}")
+\`\`\`
+
+\`\`\`resultat
+Note normale : 85.9%   alerte sous 80.9%
+2026-02  note 86%  nouveaux modèles  4%
+2026-03  note 86%  nouveaux modèles  5%
+2026-04  note 87%  nouveaux modèles  5%
+2026-05  note 85%  nouveaux modèles  8%
+2026-06  note 84%  nouveaux modèles 11%
+2026-07  note 83%  nouveaux modèles 15%
+2026-08  note 81%  nouveaux modèles 19%  ALERTE
+2026-09  note 78%  nouveaux modèles 24%  ALERTE
+2026-10  note 75%  nouveaux modèles 28%  ALERTE
+\`\`\`
+
+La **limite** n’est pas choisie au doigt mouillé. Une note bouge toujours un peu, par hasard. On calcule combien elle bouge d’habitude, et l’on prend trois fois cette distance. Au-dessus, on boit son café. En dessous, on se lève. Si l’équipe avait calculé cette limite dès l’ouverture, l’alarme aurait sonné en **août**, deux mois avant la remarque de Lambert.
+
+\`\`\`python
+import matplotlib.pyplot as plt
+
+fig, ax = plt.subplots(figsize=(6.8, 3.2))
+x = range(len(d))
+ax.axhspan(limite * 100, 100, color="#e3f1fa", lw=0)
+ax.plot(x, d["note"] * 100, color="#0b6fae", lw=2.4, marker="o")
+sous = d["note"] < limite
+ax.plot([i for i in x if sous[i]], d.loc[sous, "note"] * 100, "o", color="#e8141c", ms=9)
+ax.text(.05, limite * 100 - 1.1, "limite d'alerte", color="#5b616b")
+ax.set_xticks(list(x), ["fév.", "mars", "avr.", "mai", "juin", "juil.", "août", "sept.", "oct."])
+ax.set_ylim(70, 92); ax.set_yticks([75, 80, 85, 90], ["75 %", "80 %", "85 %", "90 %"])
+ax.spines[["top", "right"]].set_visible(False)
+ax.set_title("Personne n'a touché à Médor. Sa note a perdu onze points", loc="left")
+plt.show()
+\`\`\`
+
+\`\`\`figure
+ia9/note_qui_glisse
+Part des valises où le bon propriétaire est dans les cinq noms, mois après mois.
+\`\`\`
+
+## D’où vient la baisse ?
+
+La colonne des nouveaux modèles monte pendant que la note descend. Est-ce la cause ? On vérifie. Si les anciennes valises gardent leur note, on peut calculer celle des nouvelles.
+
+\`\`\`python
+import numpy as np
+
+pente, depart = np.polyfit(d["nouveaux_modeles"], d["note"], 1)
+print(f"Valises déjà connues : {depart:.0%}")
+print(f"Nouveaux modèles     : {depart + pente:.0%}")
+\`\`\`
+
+\`\`\`resultat
+Valises déjà connues : 89%
+Nouveaux modèles     : 44%
+\`\`\`
+
+Voilà. Sur ce qu’il connaît, Médor est toujours aussi bon. Sur les nouveautés, il échoue plus d’une fois sur deux. On ne jette donc pas le chien. On lui montre de nouvelles valises.
+
+| Étape | Durée | Qui |
+| Photographier 600 valises des nouveaux modèles | 3 semaines | Boniface |
+| Réentraîner | 4 jours | Isaure |
+| Rejouer **tous** les anciens tests | 1 jour | Isaure |
+| Ouvrir à un guichet, comparer une semaine | 1 semaine | Mme Bintz |
+| Ouvrir partout | 1 jour | Edmond |
+
+La troisième ligne est celle que l’on saute, et que l’on regrette. Un modèle qui apprend du neuf peut **oublier** de l’ancien. On vérifie donc qu’il sait encore reconnaître une bonne vieille noire à roulettes.
+
+!retenir Un outil d’IA se surveille comme une chaudière : une mesure régulière, une limite calculée, un nom à prévenir, une action prévue.
+
+## Le calendrier d’entretien
+
+| Rythme | Ce que l’on fait |
+| Chaque matin | Le piège, et dix valises connues |
+| Chaque semaine | Lire les refus et leurs raisons |
+| Chaque mois | La note, par couleur et par langue |
+| Chaque trimestre | L’exercice sans Médor |
+| Chaque année | La question du chapitre suivant |
+
+Au chapitre 52, on avait prévu trente jours d’Isaure par an. Les voilà.
+
+? La note d’un modèle passe de 86 à 84 % un mois. Que faites-vous ?
++ On regarde si l’écart dépasse le hasard habituel, avant d’agir
+~ On réentraîne tout de suite
+~ On l’éteint
+~ On change le seuil
+> Une petite baisse peut venir de la chance. La limite d’alerte sert à distinguer les deux.
+
+?! Une librairie utilise une IA qui prévoit les ventes. Tout allait bien. Depuis octobre, elle se trompe beaucoup. Donnez trois causes possibles, et la façon de vérifier chacune.
+> 1. **Le monde a changé** : un prix littéraire a fait exploser un titre. On regarde si l’erreur vient de quelques livres seulement. 2. **Les données ont changé** : la caisse a une nouvelle catégorie « bandes dessinées », que l’IA lit comme « inconnu ». On compare le format des données avant et après octobre. 3. **L’usage a changé** : la libraire corrige les commandes à la main, et l’IA apprend sur ses corrections. On lui demande. La deuxième cause est la plus fréquente, et la moins spectaculaire.
+
+!scene Médor a revu 600 valises pliantes. Sa note remonte à 87 %. Lambert vérifie avec une valise vert d’eau. Cinq noms, le bon est le deuxième. Il lui tapote l’écran. « Bon chien. » Il croyait être seul.
+
+!retenir Le modèle reste, le monde bouge. On mesure chaque mois, on calcule la limite, on montre du neuf et l’on vérifie l’ancien.
+
+= Dérive : Baisse progressive de la qualité d’un modèle parce que le monde ne ressemble plus à ses exemples.
+= Limite d’alerte : Valeur calculée à partir des variations normales. En dessous, la baisse n’est sans doute plus due au hasard.
+= Réentraînement : Nouvel apprentissage d’un modèle avec des exemples récents, suivi de tous les anciens tests.
+
+# Continuer, corriger ou dire au revoir | 5
+
+Janvier. Sur l’agenda d’Hermine, une ligne écrite il y a un an : « Médor : le garde-t-on ? » Elle est surprise. Tout va bien, pourquoi se poser la question ? « Justement », répond Constance. On se demande si l’on veut un chien avant Noël. On oublie de se le demander après.
+
+## La question annuelle
+
+Un outil, une fois installé, reste. Pas parce qu’il est utile. Parce que personne n’a la tâche de se demander s’il l’est encore. On met donc un rendez-vous, chaque année, avec cinq questions.
+
+| Question | Médor, première année |
+| Sert-il encore le but ? | Oui : 26 minutes, 81 % |
+| Est-il encore bon ? | Oui, après réentraînement : 87 % |
+| Combien coûte-t-il par valise ? | 6 € de fonctionnement, 19 € avec la dépense de départ |
+| Existe-t-il mieux, ou moins cher ? | Vision Éclair a baissé ses prix de moitié |
+| Le lancerait-on **aujourd’hui**, avec ce que l’on sait ? | Oui, mais on achèterait le modèle d’images |
+
+La cinquième question est la plus forte. Elle oublie l’argent déjà parti. Et la réponse d’Hermine est intéressante : elle garderait l’outil, mais changerait une pièce. Isaure ne le prend pas mal. Presque pas.
+
+## Quatre fins possibles
+
+| Décision | Quand | Ce que l’on fait |
+| Continuer | Il sert, il est bon, il coûte ce qu’il rapporte | Le même rendez-vous dans un an |
+| Corriger | Une pièce est faible | Un petit projet, avec sa charte |
+| Remplacer | Mieux existe, le changement est payé en moins de deux ans | Un pilote, un témoin, des vagues |
+| Arrêter | Le besoin a disparu, ou le mal dépasse le bien | On l’éteint proprement |
+
+Regardez : « remplacer » et « arrêter » demandent un **projet**, avec les mêmes étapes. On n’arrache pas un outil dont onze personnes se servent.
+
+## Les critères écrits à l’avance
+
+Au chapitre 52, l’équipe avait écrit : on arrête si la note passe sous 75 % pendant deux mois, ou si le coût par valise dépasse 25 €. Pourquoi l’avoir écrit si tôt ? Parce qu’aujourd’hui, tout le monde **aime** Médor. Il y a des autocollants. Une décision d’arrêt prise par des gens attachés arrive toujours deux ans trop tard.
+
+!attention Un projet ne meurt presque jamais d’une décision. Il s’éteint par oubli : plus de budget, plus de mesure, plus personne pour répondre. Mais il **tourne** encore. C’est la situation la plus dangereuse de toutes.
+
+## Un arrêt réussi
+
+Tout le monde connaît des lancements réussis. Voici un arrêt réussi. Le petit outil qui traduisait les étiquettes, installé en février, n’a servi que onze fois en un an. Constance a proposé de l’éteindre.
+
+| Étape | Ce qui a été fait |
+| Dire pourquoi | « Onze fois en un an. Le téléphone de Wivine fait la même chose » |
+| Demander qui en a besoin | Une personne, le dimanche. On lui a montré l’autre solution |
+| Dater | 31 janvier |
+| Effacer les données | Fait, avec une preuve |
+| Garder la leçon | « On n’avait pas compté le besoin avant d’acheter » |
+| Dire merci | À celle qui l’avait installé |
+
+Coût de l’arrêt : une journée. Économie : 1 800 € par an et une chose de moins à surveiller. Hermine a félicité l’équipe devant tout le monde. C’est la première fois que l’on applaudissait un arrêt. L’année suivante, trois personnes ont proposé d’en éteindre d’autres.
+
+!retenir Fêtez les arrêts propres autant que les lancements. Une maison qui sait arrêter ose essayer.
+
+? Quelle question aide le mieux à décider de garder un outil ?
++ « Le lancerait-on aujourd’hui, avec ce que l’on sait ? »
+~ « Combien a-t-il coûté ? »
+~ « Qui l’a choisi ? »
+~ « Est-il moderne ? »
+> Elle regarde devant. Les autres regardent le passé, ou la mode.
+
+?! Une ville a payé 300 000 € un assistant qui répond aux habitants. Deux ans après : 40 000 € par an de fonctionnement, 900 conversations par mois, dont une sur deux finit par un appel à la mairie. Un appel coûte 6 €. Faut-il continuer ? Que regardez-vous d’autre ?
+> On oublie les 300 000 €. Appels évités : 450 par mois, 5 400 par an, soit 32 400 €. Coût : 40 000 €. En argent, il **perd** 7 600 € par an. Mais on regarde aussi : répond-il la nuit et le dimanche, quand personne n’est là ? Dans quelles langues ? Que veulent les 450 personnes qui appellent quand même ? Si trois questions expliquent la moitié des échecs, on **corrige** pour 5 000 €, avec un but : deux conversations sur trois réussies d’ici six mois. Sinon, on l’arrête, proprement, à une date écrite.
+
+!scene « Médor : le garde-t-on ? » Hermine barre la ligne et l’écrit de nouveau, dans l’agenda de l’année suivante. À côté, elle dessine un petit os. Constance n’a rien dit, mais elle l’a vu.
+
+!retenir Une fois par an, on repose la question comme si l’outil n’existait pas. Continuer, corriger, remplacer, arrêter : les quatre sont de bonnes réponses.
+
+= Fin de vie : Dernière étape d’un outil : on l’arrête, on garde ce qui doit l’être, on efface le reste.
+= Revue annuelle : Rendez-vous fixe où l’on se demande si un outil mérite encore sa place.
+
+# Finir, remercier, transmettre | 5
+
+La dernière réunion du projet a lieu un mardi, à 17 h. Il y a une tarte. Le planning descend du mur. Dessous, la peinture est plus claire. Quelqu’un propose de laisser le rectangle vide. « Pour le suivant », dit Lambert. Tout le monde le regarde avec horreur.
+
+## Un projet doit finir
+
+Médor, l’outil, continue. Médor, le **projet**, s’arrête. Si l’on ne marque pas la fin, l’équipe reste coincée entre deux chaises : plus vraiment sur le projet, pas encore ailleurs. Et l’outil n’appartient à personne.
+
+| Avant la fin | Après la fin |
+| Une équipe projet, un budget, une date | Une petite équipe de service, un coût par an |
+| Constance décide | Mme Bintz décide |
+| On construit | On entretient, on améliore |
+
+## Le passage de relais
+
+| On transmet | À qui | Preuve que c’est fait |
+| L’outil et ses accès | Edmond | Il l’a éteint et rallumé seul |
+| Le modèle, les données, la recette | Edmond et une jeune collègue | Elle a réentraîné Médor sans Isaure |
+| Les mesures et la limite d’alerte | Mme Bintz | Elle a reçu une fausse alerte, et réagi |
+| La notice | Tout le monde | Un nouveau l’a suivie sans poser de question |
+| Le contrat et ses dates | Alphonse | C’est dans trois agendas |
+
+La colonne de droite fait la différence. « J’ai envoyé le document » n’est pas une transmission. **« Elle l’a fait devant moi, sans mon aide »** en est une.
+
+!retenir On n’a pas transmis tant que l’autre n’a pas fait le geste seul. Un document envoyé est un document envoyé.
+
+## Ce que l’on a appris
+
+On réunit l’équipe une dernière fois, sans la direction, autour de quatre questions.
+
+1. Que referait-on **exactement** pareil ?
+2. Que ne referait-on jamais ?
+3. Qu’est-ce qui nous a surpris ?
+4. Quel conseil donner à la prochaine équipe, en une phrase ?
+
+| Leçon | Venue de |
+| « Demandez le mot de passe la première semaine » | Edmond |
+| « Allez au guichet avant d’ouvrir l’ordinateur » | Isaure |
+| « Écoutez jusqu’à la troisième raison » | Constance |
+| « Achetez une bonne ampoule » | Boniface |
+| « Dites-le en mars, pas en avril » | Constance, encore |
+| « On peut changer à 58 ans » | Lambert |
+
+Six phrases. Un rapport de quarante pages n’aurait été lu par personne. Celles-ci sont affichées dans la salle de réunion, et la prochaine charte devra dire comment elle les a utilisées. Sinon, une leçon n’est pas apprise. Elle est archivée.
+
+## Les nombres de la fin
+
+\`\`\`feuille
+titre Médor, ce qui était prévu et ce qui est arrivé
+| Mesure | Prévu | Réel | Écart |
+| Coût du projet | 180 000 € | 196 000 € | =C2/B2-1 {%} |
+| Durée, en semaines | 30 | 39 | =C3/B3-1 {%} |
+| Minutes par valise | 27 | 26 | =C4-B4 |
+| Valises rendues, sur cent | 80 | 81 | =C5-B5 |
+\`\`\`
+
+Plus cher de 9 %, plus long de 30 %, et le but atteint. Comparé aux soixante projets du chapitre 47, c’est très honorable. Constance envoie ces quatre lignes à la fédération. **La liste des soixante devient une liste de soixante et un.** La prochaine cheffe de projet du pays saura, grâce à Médor, combien de temps annoncer.
+
+## Remercier pour de vrai
+
+« Merci à tous » ne remercie personne. Constance écrit sept lettres. Dans chacune, **un fait précis**.
+
+« Wivine, le jour où vous avez reposé vos gants sans rien dire, j’ai compris que le graphique était une erreur. Vous nous avez évité de construire un mauvais outil. »
+
+Elle a mis quatre heures. C’est l’heure la mieux rentabilisée du projet, multipliée par quatre.
+
+? Comment savoir que l’outil est bien transmis ?
++ La nouvelle équipe a fait seule les gestes importants
+~ Le document a été envoyé
+~ La réunion de transmission a eu lieu
+~ Le planning est terminé
+> Savoir où est la notice et savoir faire sont deux choses.
+
+?! Vous quittez votre poste dans trois semaines. Vous êtes la seule personne à savoir préparer le tableau que la direction lit chaque lundi. Écrivez votre plan de transmission.
+> **Semaine 1** : je fais le tableau, ma remplaçante regarde et **écrit** la notice elle-même, avec ses mots. **Semaine 2** : elle le fait, je suis à côté, les mains dans les poches. **Semaine 3** : elle le fait seule, je suis dans la pièce d’à côté. On glisse une panne exprès : un fichier manquant. On note qui appeler. Puis on pose une dernière question à la direction : « Lisez-vous encore les sept colonnes ? » Il est possible que l’on transmette quatre colonnes.
+
+!scene La tarte est finie. Lambert décroche le dernier papier du mur. C’est « Prises électriques ». Il le donne à Edmond, qui le range dans son portefeuille. On n’a jamais su pourquoi, et personne n’a demandé.
+
+!retenir On marque la fin, on transmet par le geste, on garde six phrases et quatre nombres, et l’on remercie avec des faits.
+
+= Clôture du projet : Fin officielle, où l’on transmet l’outil, compare le prévu et le réel, et libère l’équipe.
+= Retour d’expérience : Discussion après un projet pour garder quelques leçons utiles à la suite.
+
+# Une IA dans la poche de la cheffe | 5
+
+Constance pilote un projet d’IA. L’utilise-t-elle pour elle-même ? Elle a essayé de tout lui confier, un lundi. Le mardi, elle avait un planning magnifique, avec une tâche appelée « Synergie » et trois jours réservés à une réunion qui n’existait pas. Le mercredi, elle a appris à s’en servir.
+
+## Ce qu’elle fait bien, ce qu’elle fait mal
+
+| Travail | L’IA aide ? | Pourquoi |
+| Résumer un long échange | Oui | On relit en deux minutes |
+| Proposer vingt risques | Oui | Elle pense à ce que l’on oublie |
+| Préparer un ordre du jour | Oui | Le modèle est connu |
+| Chercher un trou dans un plan | Oui, beaucoup | Elle n’a pas peur de vexer |
+| Estimer une durée | Peu | Elle ne connaît pas Edmond |
+| Savoir que Wivine s’est tue | Non | Il fallait être dans la pièce |
+| Annoncer une mauvaise nouvelle | Non | Ce n’est pas une question de phrases |
+
+La ligne de partage est simple. L’IA est forte sur ce qui est **écrit**. Un projet dépend surtout de ce qui ne l’est pas.
+
+## Trois demandes qui valent de l’or
+
+\`\`\`consigne
+titre Le contradicteur
+Voici mon plan de projet. Tu es une directrice financière sceptique, polie et très expérimentée.
+Trouve les cinq faiblesses les plus graves.
+Pour chacune : cite la phrase du plan, explique le danger en une phrase, pose une question.
+Ne propose aucune solution. Ne me félicite pas.
+Si une information manque pour juger, dis-le au lieu de la supposer.
+\`\`\`
+
+\`\`\`consigne
+titre Le pré-mortem
+Nous sommes dans un an. Ce projet a échoué. Voici sa description : […]
+Écris quinze causes possibles, très différentes : gens, données, technique, argent, loi, calendrier.
+Une phrase par cause. Range-les de la plus banale à la plus surprenante.
+\`\`\`
+
+\`\`\`consigne
+titre Du brouillon à la page
+Voici mes notes de réunion, en désordre : […]
+Écris un relevé avec trois rubriques : décidé, à faire (avec le nom et la date), pas décidé.
+N'invente rien. Si une action n'a pas de nom ou pas de date, écris « à compléter ».
+\`\`\`
+
+La dernière phrase de la troisième demande change tout. Sans elle, l’IA **complète** gentiment. Avec elle, elle montre les trous.
+
+!attention Ne collez jamais le registre des risques, un salaire, le nom d’un malade ou un contrat dans un outil dont vous ne connaissez pas les règles. « Spécialiste qui s’en va », avec un prénom, n’a rien à faire sur l’ordinateur de quelqu’un d’autre. On utilise l’outil autorisé par la maison, et l’on retire les noms.
+
+## Va-t-on vraiment plus vite ?
+
+On croit souvent gagner beaucoup de temps. Est-ce vrai ? En 2025, l’institut METR a mesuré le travail de développeurs expérimentés, avec et sans IA. Ils **pensaient** aller 20 % plus vite. Ils étaient 19 % plus lents. Une nouvelle mesure, publiée en février 2026, trouve plutôt un gain. Mais sa fourchette contient encore zéro, et les auteurs disent eux-mêmes que les participants n’étaient plus comparables.
+
+La leçon n’est pas « l’IA ralentit ». Elle est : **notre impression n’est pas une mesure**. Constance a donc fait sa petite expérience. Dix comptes rendus à la main, dix avec l’aide de l’outil, au hasard.
+
+| | À la main | Avec l’IA |
+| Écrire | 24 minutes | 6 minutes |
+| Vérifier et corriger | 3 minutes | 9 minutes |
+| Total | 27 minutes | 15 minutes |
+| Erreurs trouvées ensuite, sur dix | 1 | 2 |
+
+Douze minutes gagnées, et une erreur de plus. Elle garde l’outil, et relit les décisions à voix haute. Vous pouvez faire la même mesure en deux semaines, avec une montre.
+
+!retenir Mesurez votre propre gain, vérification comprise. Et ne faites jamais signer par l’IA une chose que vous n’avez pas lue.
+
+## Le vrai risque
+
+Un plan écrit en trente secondes a l’air aussi sérieux qu’un plan réfléchi pendant trois jours. Le lecteur ne voit pas la différence. L’auteur, si. Le travail de la cheffe de projet n’était pas d’**écrire** le plan. Il était d’y penser, avec les autres. Constance a gardé une règle : l’IA arrive **après** la première discussion, jamais avant. D’abord le mur, les cartes et le café. Ensuite, la machine.
+
+? À quel moment utiliser l’IA pour un registre des risques ?
++ Après la discussion de l’équipe, pour trouver ce que l’on a oublié
+~ Avant, pour gagner du temps
+~ À la place de la discussion
+~ Jamais
+> Si sa liste arrive en premier, l’équipe la corrige au lieu de réfléchir. C’est encore une ancre.
+
+?! Écrivez une demande à une IA pour vous aider à préparer une réunion difficile avec un fournisseur en retard. Donnez-lui un rôle, un but, des limites.
+> « Tu joues le directeur commercial d’une société de livraison. Tu as trois semaines de retard, tu es aimable et tu évites les dates. Je suis ta cliente. Nous jouons la réunion : **une réplique chacun**, pas plus de deux phrases. Ton but est de ne rien promettre. Le mien est d’obtenir une date et une pénalité. À la fin, dis-moi à quels moments j’ai laissé passer une réponse floue. N’invente aucun fait sur mon contrat : demande-les-moi. » On s’entraîne trois fois. Le jour venu, le vrai directeur paraît presque facile.
+
+!scene L’IA avait trouvé quinze causes d’échec. La quatorzième : « Le cactus meurt, et l’équipe perd le moral. » Constance avait mentionné Gérard une seule fois. Elle a ajouté la ligne au registre. Action : ne plus l’arroser deux fois. Responsable : elle.
+
+!retenir L’IA écrit, résume et contredit bien. Elle ne sait pas ce qui se passe dans la pièce. On réfléchit d’abord ensemble, on vérifie ensuite.
+
+= Contradicteur : Rôle donné à une personne ou à une IA, chargée de chercher les faiblesses d’un plan sans ménager son auteur.
+
+# Répondre à un sujet | 5
+
+Vous avez un énoncé de quatre pages, un crayon et quatre heures. Première envie : écrire tout ce que vous savez sur la conduite de projet. Résistez. Un sujet est comme Mme Bintz : il pose une question précise, et il voit très bien quand on répond à une autre.
+
+## Les quatre heures
+
+| Temps | Ce que l’on fait |
+| 0 h 00 à 0 h 30 | Lire deux fois. Surligner les nombres, les gens, les verbes des questions |
+| 0 h 30 à 0 h 50 | Écrire en une phrase le vrai problème de l’entreprise |
+| 0 h 50 à 3 h 20 | Répondre, en suivant le nombre de points |
+| 3 h 20 à 3 h 45 | Relire les calculs, compléter les unités |
+| 3 h 45 à 4 h 00 | Écrire la conclusion, vérifier que chaque question a une réponse |
+
+Une question sur deux points ne mérite pas une page. Une question sur six points, si. Divisez : il reste 150 minutes pour 20 points, donc **sept à huit minutes par point**.
+
+## Lire comme un détective
+
+| On cherche | Pourquoi |
+| Un nombre qui ne sert nulle part | Il sert sûrement quelque part |
+| Une personne qui n’est pas d’accord | Elle a une raison, et des points à vous donner |
+| Une date | Il y a un calendrier impossible |
+| Un mot flou : « améliorer », « moderniser » | On vous demande de le rendre précis |
+| Ce qui n’est **pas** dit | Pas de mesure de départ ? Pas de délégation consultée ? Écrivez-le |
+
+## Le bon ordre des idées
+
+Presque tous les sujets suivent le même chemin que ce livre.
+
+%flux Le fil d’un bon devoir : Quel problème ? > Pour qui ? > Est-ce possible ? > Comment s’organiser ? > Comment le faire adopter ? > Comment savoir si c’est réussi ?
+
+Avant de proposer une IA, montrez que vous avez regardé les solutions simples. Un correcteur est rassuré quand il lit : « On commence par changer l’ampoule. »
+
+## Répondre à une question
+
+Quatre phrases suffisent souvent : **la réponse, la raison, la preuve tirée du texte, la limite**.
+
+!exemple « Je recommande un pilote dans un seul entrepôt (réponse), car une erreur toucherait sinon les douze sites le même jour (raison). L’annexe 2 montre que le lien avec le logiciel est tombé en panne trois fois en un mois (preuve). Cela retarde le gain de six semaines environ, ce que l’on accepte (limite). »
+
+| Phrase vide | Phrase pleine |
+| « Il faut accompagner le changement » | « Les trois préparatrices craignent pour leur prime : on en parle avant le pilote » |
+| « Il faut mettre en place des indicateurs » | « On suit les minutes par commande, 41 aujourd’hui, 30 visées » |
+| « La communication est essentielle » | « Chaque vendredi, cinq lignes, signées par la directrice » |
+
+La phrase vide irait dans n’importe quel devoir. Si vous pouvez remplacer le nom de l’entreprise par un autre sans rien changer, recommencez la phrase.
+
+!retenir Répondez à la question posée, avec les nombres du texte, et dites la limite de votre réponse. C’est ce qui distingue un professionnel d’un récitant.
+
+## Les calculs
+
+1. Écrire la formule en mots avant les nombres.
+2. Garder les unités : euros, semaines, minutes.
+3. Arrondir à la fin, une seule fois.
+4. Vérifier l’ordre de grandeur, de tête.
+5. **Conclure** : que veut dire ce nombre pour l’entreprise ?
+
+Le cinquième point rapporte autant que les quatre autres. « 0,77 » n’est pas une réponse. « Chaque euro dépensé n’achète que 77 centimes de travail ; au même rythme, il manquera 54 000 € » en est une.
+
+? Une question vaut 3 points sur 20, l’épreuve dure quatre heures. Combien de temps lui donner ?
++ Un peu plus de vingt minutes
+~ Une heure
+~ Cinq minutes
+~ Le temps qui reste
+> Sept à huit minutes par point, une fois retirées la lecture et la relecture.
+
+?! Transformez ces trois phrases vides en phrases pleines, pour une boulangerie qui veut prévoir ses ventes : « Il faut impliquer les équipes. » « Il convient de définir des objectifs. » « Une phase de test est nécessaire. »
+> 1. « La vendeuse du matin connaît les jours de marché : elle corrige la prévision chaque soir, dix minutes, pendant un mois. » 2. « Nous jetons 34 baguettes par jour ; nous en visons 20 dans trois mois, sans rupture avant 18 h. » 3. « Pendant quatre semaines, on prépare la moitié des pains selon l’IA et l’autre selon l’habitude, puis l’on compare les invendus. » Chaque phrase contient quelqu’un, un nombre ou un geste.
+
+!scene Constance a relu cette page avec un stylo rouge. En face de « La communication est essentielle », elle a écrit : « Je l’ai dit en réunion, en 2016. Pardon. »
+
+!retenir Lire deux fois, nommer le problème, sept à huit minutes par point, des phrases pleines, et une conclusion pour chaque nombre.
+
+# Vingt erreurs, vingt remèdes | 5
+
+Lambert a tenu un second carnet pendant tout le projet. Il ne l’a montré qu’à la fin. Sur la couverture : « Bêtises ». Il y en a vingt. Certaines sont d’Edmond, plusieurs de Constance, une d’Hermine et deux du cactus. Il a accepté qu’on les copie ici.
+
+## Avant de commencer
+
+| Erreur | Remède |
+| 1. Partir de la technologie : « On veut une IA » | Passer une matinée sur le quai |
+| 2. Un problème sans nombre | Mesurer avant, avec un chronomètre et de la patience |
+| 3. Sauter les solutions simples | Monter l’escalier marche par marche |
+| 4. Un gain rêvé, une seule hypothèse | Trois scénarios, et chercher celle qui fait trembler |
+| 5. Un sponsor absent | Une charte signée, et une demi-heure tous les quinze jours |
+
+## Pendant l’essai
+
+| Erreur | Remède |
+| 6. Fixer la barre après avoir vu la note | L’écrire avant, la faire signer |
+| 7. Essayer sur les cas que l’on a déjà vus | Une enveloppe fermée, tirée au hasard |
+| 8. Une seule note pour tout le monde | Regarder chaque groupe, chaque langue |
+| 9. Croire la démonstration du vendeur | Vos données, son outil |
+| 10. Dire « c’est prêt » après l’essai | Goûter la sauce n’est pas ouvrir un restaurant |
+
+## Pendant la construction
+
+| Erreur | Remède |
+| 11. Annoncer la date où tout va bien | Annoncer celle qui a quatre chances sur cinq |
+| 12. Ajouter des gens quand on est en retard | Retirer du travail |
+| 13. Dix-sept choses commencées | Une limite, et finir |
+| 14. Oublier le prix du temps des collègues | Le compter dans la feuille |
+| 15. Signer sans savoir comment partir | La clause de sortie, avant de signer |
+
+## Avec les gens, et après
+
+| Erreur | Remède |
+| 16. Annoncer au lieu de consulter | En parler quand l’avis peut encore changer la décision |
+| 17. Mesurer les personnes | Mesurer le travail |
+| 18. Arrêter la première semaine, à cause du creux | L’annoncer avant |
+| 19. Laisser vivre l’ancien outil | Une date de fin, écrite le premier jour |
+| 20. Croire que c’est fini | Une mesure par mois, une question par an |
+
+!retenir Aucune de ces vingt erreurs n’est technique. Le modèle de Médor n’a jamais été le problème. Il était même, disait Lambert, « le plus sage de l’équipe ».
+
+## Les cinq qui coûtent le plus cher
+
+Constance et Lambert ont essayé de les classer. Voici leur liste. Elle vient de leur expérience, et la vôtre sera peut-être différente.
+
+| Rang | Erreur | Pourquoi elle coûte |
+| 1 | 1, partir de la technologie | Tout le reste est alors bien fait, pour rien |
+| 2 | 16, ne pas consulter | On perd la confiance, qui ne s’achète pas |
+| 3 | 11, promettre la date rêvée | On passe le projet à s’excuser |
+| 4 | 20, croire que c’est fini | L’outil devient faux sans bruit |
+| 5 | 12, ajouter des gens | On paie pour aller moins vite |
+
+? Laquelle de ces erreurs rend toutes les autres réussites inutiles ?
++ Partir de la technologie, sans problème réel
+~ Ouvrir un vendredi
+~ Oublier une prise électrique
+~ Avoir un petit logo
+> Un excellent travail sur le mauvais problème reste du travail perdu.
+
+?! Choisissez un projet raté que vous avez vu de près, au travail ou ailleurs. Retrouvez trois erreurs de la liste, dans l’ordre où elles sont arrivées. Laquelle était la première ? Qu’aurait-il fallu demander ce jour-là ?
+> Exemple, un club de sport qui a changé de logiciel d’inscription : erreur 1 (« il nous faut une application »), puis 19 (l’ancien fichier est resté), puis 18 (retour au papier après dix jours). La première a entraîné les autres. La question à poser : « Qu’est-ce qui fait perdre du temps aux bénévoles, le samedi matin ? » Réponse probable : les chèques, et non les inscriptions. Une boîte et un terminal de paiement auraient suffi.
+
+!scene À la dernière page du carnet, il y a une vingt et unième ligne, au crayon : « Avoir dit non trop longtemps. » Elle est signée. Lambert dit que c’est une bêtise du cactus.
+
+!retenir On reconnaît une erreur à la phrase qui la précède : « Cette fois, c’est différent. » Gardez la liste près du téléphone.
+
+# Dix-huit petits cas, première fournée | 5
+
+Constance reçoit beaucoup de messages depuis l’article sur Gérard. Des gens inconnus lui racontent leur projet et demandent conseil. Elle répond à tous, le jeudi soir, avec une tisane. En voici neuf. Cachez la réponse, écrivez la vôtre, comparez. Dix minutes par cas, pas plus.
+
+## Cas 1. Le fleuriste pressé
+
+Un fleuriste veut « une IA pour les bouquets ». Il ne sait pas dire laquelle. Il perd ses fleurs invendues le samedi soir, et ses trois employés passent une heure par jour à recopier des commandes reçues par téléphone.
+
+?! Quel est le premier problème à étudier ? Quelles deux questions posez-vous avant de parler d’outil ?
+> Il y a **deux** problèmes, et aucun ne s’appelle « bouquet ». Le recopiage est certain, quotidien et mesurable : trois heures par jour. Les invendus sont peut-être plus chers, mais il faut les compter. Questions : « Combien jetez-vous chaque samedi, en euros, sur quatre semaines ? » et « Pourquoi les commandes arrivent-elles par téléphone ? » Un simple formulaire supprime peut-être le recopiage, sans IA. On commence par là.
+
+## Cas 2. La note qui monte toute seule
+
+Une équipe annonce 96 % de réussite sur son outil de tri de mails. L’essai a été fait sur 500 mails. On découvre que 480 d’entre eux avaient servi à régler l’outil.
+
+?! Que vaut le résultat ? Que faire en une semaine pour savoir ?
+> Il ne vaut presque rien : l’outil a revu ses propres exercices. C’est une **fuite de données**. En une semaine : on tire au hasard 200 mails récents, jamais vus, on les fait classer par deux personnes sans montrer la réponse de l’outil, puis on compare. On écrit la barre **avant**, par exemple 85 %. Il faut aussi la note de la solution bête : si 80 % des mails vont au même service, un outil qui répond toujours « service client » obtient déjà 80.
+
+## Cas 3. Le portefeuille trop plein
+
+Une mairie de 90 agents a onze projets d’IA. Aucun n’est fini. La secrétaire générale veut en lancer un douzième, « le plus important ».
+
+?! Que lui répondez-vous ? Quelle règle proposez-vous ?
+> « Volontiers. Lequel arrêtons-nous ? » On pose les onze sur un mur, avec le but, la prochaine décision et la personne qui répond. Ceux qui n’ont pas les trois s’arrêtent aujourd’hui. Puis on fixe une **limite** : trois projets en cours pour 90 personnes. Le nouveau entre quand un autre sort. La loi de Little le confirme : onze projets ouverts et deux finis par an, cela fait cinq ans et demi d’attente pour chacun.
+
+## Cas 4. Le chef qui a déjà choisi
+
+« J’ai acheté l’outil hier soir, dit le directeur d’un garage. Trouvez-lui une utilité. » L’abonnement coûte 400 € par mois et s’arrête quand on veut.
+
+?! Comment réagir sans l’humilier, et sans perdre six mois ?
+> On accepte le fait, on change la question. « Très bien. Donnons-lui **un mois** pour faire ses preuves sur un vrai problème. Lequel vous coûte le plus ? » On choisit une mesure, par exemple le temps pour préparer un devis. On écrit la phrase d’arrêt : « Si les devis ne sont pas prêts vingt minutes plus tôt, on résilie le 30. » On note la date dans l’agenda. Le directeur garde la face, et le pire coûte 400 €.
+
+## Cas 5. Les deux dates
+
+Le planning d’une clinique vétérinaire, additionné avec les durées probables, donne 20 semaines. Une simulation dit : 12 % de chances de tenir 20 semaines, 50 % pour 24, 80 % pour 27.
+
+?! Quelle date annoncez-vous à la directrice ? Quelle date donnez-vous à l’équipe ? Que répondez-vous si elle exige 20 ?
+> À la directrice : « **27 semaines**, quatre chances sur cinq. » À l’équipe : 24, comme but. Si elle exige 20 : « Je peux vous promettre 20 semaines avec **moins de choses**. Voici trois morceaux à retirer. » On ne répond pas « on va essayer ». Cette phrase veut dire « non », prononcé plus tard.
+
+## Cas 6. Le devis moins cher
+
+Fournisseur A : 30 000 € au départ, 6 000 € par an. Fournisseur B : 12 000 € au départ, 15 000 € par an, contrat de trois ans, données rendues « sur demande, selon tarif en vigueur ».
+
+?! Lequel est le moins cher sur trois ans ? Sur cinq ans ? Quelle phrase vous inquiète ?
+> Trois ans : A = 30 000 + 18 000 = **48 000 €** ; B = 12 000 + 45 000 = **57 000 €**. Cinq ans : A = 60 000 €, B = 87 000 €. B paraît moins cher seulement le jour de la signature. La phrase « selon tarif en vigueur » veut dire que l’on ne connaît pas le prix de la porte de sortie. On demande un format, un délai et un montant, **avant** de signer. Si B refuse, la réponse est claire.
+
+## Cas 7. L’équipe qui n’avance plus
+
+Cinq personnes, vingt cartes « en cours », deux cartes finies par semaine. Le chef propose une réunion d’une heure chaque matin.
+
+?! Combien de temps attend une carte ? Que proposez-vous à la place ?
+> 20 ÷ 2 = **10 semaines**. Une heure de réunion par jour à cinq, c’est 25 heures par semaine : encore moins de cartes finies. À la place : une limite de cinq cartes en cours, dix minutes debout devant le mur, et une seule question, « Laquelle peut-on finir aujourd’hui ? ». À deux cartes par semaine, l’attente tombe à deux semaines et demie. Le premier jour, on arrête de commencer. C’est le plus dur.
+
+## Cas 8. La délégation oubliée
+
+Une société de 120 salariés installe lundi un outil qui propose les horaires des équipes. Nous sommes mercredi. Quelqu’un demande : « La délégation est au courant ? » Silence.
+
+?! Que faites-vous d’ici lundi ?
+> On **repousse** l’ouverture. L’outil change les méthodes de travail : la consultation vient avant la décision, et elle ne se fait pas en deux jours. On appelle la présidente de la délégation aujourd’hui, on reconnaît l’erreur, on lui donne un dossier simple : but, données utilisées, qui décide, comment contester. Attention aussi au règlement européen : un système qui répartit le travail d’après le comportement des personnes peut être à **haut risque**. On vérifie ce point avec une juriste avant d’aller plus loin. Trois semaines de retard valent mieux qu’un arrêt par un juge.
+
+## Cas 9. Le pilote sans témoin
+
+Un supermarché teste une IA qui prépare les promotions. Les ventes montent de 11 % en décembre. Le directeur veut l’installer dans ses huit magasins.
+
+?! Que lui demandez-vous ? Comment sauver le pilote ?
+> « Combien les ventes montaient-elles en décembre dernier, **sans** l’outil ? » Et : « Combien ont-elles monté ce mois-ci dans les sept autres magasins ? » Ces sept magasins sont un témoin tout trouvé. S’ils ont gagné 9 %, l’effet est de 2 points, et sa fourchette contient peut-être zéro. Pour sauver le pilote : on continue en janvier et février, dans deux magasins **tirés au sort**, et l’on compare avec les six autres.
+
+!retenir Les neuf cas ont un point commun : la bonne réponse commence presque toujours par une question, et elle coûte moins cher que la première idée.
+
+# Dix-huit petits cas, seconde fournée | 5
+
+La tisane est froide, il reste neuf messages. Celui du dessus vient d’un monsieur qui vend des trampolines. Il précise que ce n’est pas urgent, trois fois. Constance commence par lui. Les gens qui disent trois fois « ce n’est pas urgent » dorment mal.
+
+## Cas 10. Les 99 %
+
+Un outil détecte les pièces fausses parmi celles que l’on lui montre. « Juste à 99 % ! » dit le vendeur. Une pièce sur cent est fausse.
+
+?! Que vaut cette note ? Quels deux nombres demandez-vous ?
+> Un outil qui répond toujours « elle est vraie » obtient aussi 99 %. La note ne dit donc rien. On demande : « **Sur cent pièces fausses, combien en trouvez-vous ?** » et « Quand vous dites “fausse”, combien de fois avez-vous raison ? » On demande ensuite le prix de chaque erreur : laisser passer une fausse, ou vexer un client honnête. Le seuil se règle sur ces prix, et non sur la note.
+
+## Cas 11. L’ambassadeur silencieux
+
+Karl, ambassadeur d’un nouvel outil dans une imprimerie, était très actif. Depuis deux semaines, il ne dit plus rien. L’usage baisse de 74 à 61 %.
+
+?! Que faites-vous en premier ? Que ne faites-vous surtout pas ?
+> On va le voir, seul, avec un café : « Qu’est-ce que vous entendez, en ce moment ? » Puis on se tait. Il sait probablement quelque chose de désagréable : un défaut promis « pour bientôt » depuis un mois, ou une rumeur sur les postes. On ne le remplace pas. On ne lui demande pas de « remotiver les troupes ». S’il s’agit d’une promesse non tenue, on donne une **date**, ou l’on dit « jamais », et l’on s’excuse auprès de l’équipe en son nom.
+
+## Cas 12. Le budget qui « suit »
+
+Budget total 60 000 €, six mois. Fin du troisième mois : 30 000 € prévus, 29 500 € dépensés. Le rapport est vert. Sur dix morceaux de même prix, trois sont finis ; il en fallait cinq.
+
+?! Calculez les deux indices et le coût final probable. De quelle couleur est le rapport ?
+> Valeur acquise : 3 × 6 000 = 18 000 €. Indice de coût : 18 000 ÷ 29 500 = **0,61**. Indice de délai : 18 000 ÷ 30 000 = **0,60**. Coût final : 60 000 ÷ 0,61 ≈ **98 000 €**. Le rapport est rouge vif. C’est une pastèque parfaite : le prévu et le dépensé se touchent, et personne n’a regardé le travail fini.
+
+## Cas 13. La nouvelle fonction du vendredi
+
+À trois semaines de l’ouverture, le directeur commercial demande une version « avec la voix ». Il dit : « Ce n’est qu’un petit bouton. » Estimation : 12 jours, et l’ouverture recule de deux semaines.
+
+?! Écrivez la réponse, en quatre phrases.
+> « Bonne idée : les livreurs ont les mains prises. Elle demande **12 jours** et repousse l’ouverture au 29. Je vous propose d’ouvrir à la date prévue, puis d’ajouter la voix en premier, dans la version suivante. Si elle doit être là le premier jour, quel morceau retirons-nous : les statistiques ou l’export ? » On ne débat pas de la taille du bouton. Les petits boutons ont souvent de longues racines.
+
+## Cas 14. L’humain dans la boucle
+
+Une assurance fait valider par un agent chaque refus proposé par une IA. L’agent en traite 220 par jour et en corrige deux.
+
+?! L’humain décide-t-il vraiment ? Donnez trois preuves à chercher et deux corrections.
+> 220 dossiers en sept heures, cela fait moins de **deux minutes** chacun. Preuves à chercher : combien de temps le dossier reste-t-il ouvert ? L’agent voit-il les raisons, ou seulement « refus conseillé » ? Que se passe-t-il s’il dit non trop souvent ? Corrections : on lui confie 40 dossiers par jour, choisis parmi les hésitants, avec les raisons et les pièces ; et l’on glisse chaque semaine des erreurs connues, pour mesurer combien il en voit. Selon le type d’assurance, un tel outil peut être classé à haut risque : on vérifie.
+
+## Cas 15. Le creux ou le trou
+
+Un centre de tri installe une IA. Colis par heure : 100 avant ; puis 78, 80, 79, 81 pendant quatre semaines. Au témoin, rien n’a bougé.
+
+?! Creux ou trou ? Que faites-vous ?
+> La pente est presque plate : quatre semaines sans progrès, c’est un **trou**. On passe une matinée sur place pour voir ce que font les mains. Peut-être que l’outil demande de scanner deux fois. On corrige, on se donne deux semaines, avec une barre écrite : au moins 95 colis. Si elle n’est pas atteinte, on revient en arrière, dans le calme. Et l’on ne dit pas « les équipes doivent s’adapter ».
+
+## Cas 16. Le projet orphelin
+
+Le sponsor d’un projet change de poste. Son remplaçant dit : « Je regarderai cela plus tard. » L’équipe continue, le budget aussi.
+
+?! Quel est le danger ? Que demandez-vous, et pour quand ?
+> Sans sponsor, personne ne tranche et personne ne protège. Le projet va dériver, puis disparaître à la première coupe. On demande **trente minutes cette semaine**, avec une page : le but, ce qui est fini, ce que cela coûte par mois, et une question simple : « Voulez-vous porter ce projet ? » Trois réponses sont acceptables : oui, non, ou « telle personne le portera ». Sans réponse au bout de deux semaines, on propose soi-même la pause. Ce n’est pas du découragement. C’est de l’honnêteté envers l’argent des autres.
+
+## Cas 17. Le grand oubli
+
+Après l’ouverture d’un assistant dans une banque, la spécialiste des données part sur un autre projet. Huit mois plus tard, un client reçoit une réponse avec un taux de l’an dernier.
+
+?! Quelle étape a manqué ? Que mettez-vous en place dès lundi ?
+> Il manquait la **vie après l’ouverture** : personne ne surveille, personne ne met à jour. Lundi : 1. on retire les taux des réponses de l’assistant, qui renvoie vers la page officielle ; 2. on cherche les autres clients qui ont reçu ce taux, et on les prévient ; 3. on nomme une personne, avec deux jours par mois ; 4. on crée vingt questions types, rejouées chaque matin ; 5. chaque document reçoit une date de fin. On écrit aussi la leçon : trente jours par an, cela se met dans le budget **avant**.
+
+## Cas 18. La victoire de trop
+
+Un pilote a réussi dans une filiale enthousiaste. On ouvre dans neuf autres. L’usage n’y dépasse pas 20 %. Le chef de projet propose une formation supplémentaire.
+
+?! Pourquoi le pilote n’avait-il pas prévu cela ? La formation est-elle la bonne réponse ?
+> Des volontaires enthousiastes ne ressemblent pas aux autres. Leur réussite prouve que l’outil **peut** marcher, et non qu’il marchera partout. Une formation aide ceux qui ont envie et ne savent pas : c’est le troisième pas. Ici, il manque sans doute les deux premiers. On va dans deux filiales qui refusent, on écoute jusqu’à la troisième raison, on choisit avec elles un problème **à elles**. Puis on repart par vagues. Un sujet complet vous attend sur ce thème, deux chapitres plus loin.
+
+!retenir Si vous avez trouvé l’essentiel de douze cas sur dix-huit, vous êtes prêt pour les deux sujets. Sinon, relisez le chapitre cité dans votre tête quand vous avez dit « ah oui ».
+
+# Sujet 1 : le Secrétariat du Père Noël, l’énoncé | 5
+
+Dans un village des Ardennes luxembourgeoises, un bureau reçoit chaque hiver les lettres au Père Noël. Il répond à toutes. Enfin, presque. Mme Flocon dirige le Secrétariat depuis vingt-deux ans. Son problème tient en une ligne : le 24 décembre ne bougera pas. Quatre heures, vingt points.
+
+%base
+# python
+%fichier taches.csv
+repere;tache;bien;probable;mal;apres
+A;Informer et consulter les lutins;1;1;2;
+B;Écrire le guide des réponses;1;2;4;A
+C;Relire 2 000 lettres d'exemple;2;3;5;A
+D;Régler l'outil;1;2;4;B C
+E;Essayer et corriger;1;1;3;D
+F;Préparer l'écran de relecture;1;2;4;A
+G;Former soixante lutins;1;1;2;E F
+H;Brancher le numéro secret des lettres tristes;1;1;3;B
+%prepare
+import csv, random
+def _noel():
+    g = random.Random(24)
+    L = {"français": .38, "allemand": .27, "luxembourgeois": .21, "portugais": .14}; S = {"jouets": .72, "question": .19, "triste": .09}
+    K = {"jouets": .95, "question": .86, "triste": .42}; M = {"français": 0, "allemand": .01, "luxembourgeois": -.17, "portugais": -.03}
+    ch = lambda d: g.choices(list(d), list(d.values()))[0]
+    with open("essai.csv", "w", encoding="utf-8", newline="") as f:
+        W = csv.writer(f, delimiter=";", lineterminator="\\n"); W.writerow(["lettre", "langue", "sorte", "bonne"])
+        for i in range(1, 501):
+            l, s = ch(L), ch(S); W.writerow([i, l, s, int(g.random() < K[s] + M[l])])
+_noel()
+%fin
+
+## La situation
+
+Le Secrétariat attend **62 000 lettres** entre le 3 novembre et le 20 décembre, dans quatre langues : français, allemand, luxembourgeois, portugais. Soixante lutins saisonniers répondent à la main. Une réponse demande **9 minutes** en moyenne. Chaque lutin travaille 20 heures par semaine, pendant 7 semaines.
+
+L’an dernier, environ 6 000 enfants n’ont pas reçu de réponse. Trois parents ont écrit au journal.
+
+Rodolphe, responsable de l’organisation, propose une IA qui **prépare un brouillon** de réponse. Un lutin relit, corrige, signe. Avec un bon brouillon, une lettre prendrait 4 minutes.
+
+Mme Flocon est favorable, avec une crainte. « Certaines lettres ne parlent pas de jouets. Un enfant écrit que son papa est à l’hôpital. Un autre, qu’il a peur de rentrer chez lui. Je ne veux pas qu’une machine réponde à cela. »
+
+Le chef des lutins, Grelot, est plus direct : « Vous voulez nous remplacer. » Personne ne lui a présenté le projet.
+
+Nous sommes le **1er septembre**. Il reste **neuf semaines** avant l’ouverture. Le budget est de 28 000 €. Un lutin coûte 22 € par heure.
+
+## Annexe 1 : l’essai
+
+En août, l’outil a préparé 500 réponses à de vraies lettres de l’an dernier, choisies au hasard, sans les noms. Deux lutins ont dit si chaque brouillon était bon, c’est-à-dire utilisable avec de petites corrections. Le fichier s’appelle \`essai.csv\`.
+
+\`\`\`python
+import pandas as pd
+
+e = pd.read_csv("essai.csv", sep=";")
+print(e.head(4).to_string(index=False))
+print(f"{len(e)} lettres, {e['bonne'].mean():.0%} de bons brouillons")
+\`\`\`
+
+\`\`\`resultat
+ lettre         langue    sorte  bonne
+      1 luxembourgeois question      1
+      2      portugais   jouets      1
+      3       français question      1
+      4 luxembourgeois question      0
+500 lettres, 84% de bons brouillons
+\`\`\`
+
+La colonne \`sorte\` vaut « jouets », « question » (« Quel âge avez-vous ? ») ou « triste ». Rodolphe a écrit dans son rapport : « **84 % de réussite, on peut ouvrir.** » Aucune barre n’avait été fixée avant l’essai.
+
+## Annexe 2 : les tâches
+
+Durées en semaines, estimées par Rodolphe et Grelot. Le fichier s’appelle \`taches.csv\`.
+
+| Tâche | Bien | Probable | Mal | Après |
+| A Informer et consulter les lutins | 1 | 1 | 2 | |
+| B Écrire le guide des réponses | 1 | 2 | 4 | A |
+| C Relire 2 000 lettres d’exemple | 2 | 3 | 5 | A |
+| D Régler l’outil | 1 | 2 | 4 | B, C |
+| E Essayer et corriger | 1 | 1 | 3 | D |
+| F Préparer l’écran de relecture | 1 | 2 | 4 | A |
+| G Former soixante lutins | 1 | 1 | 2 | E, F |
+| H Brancher le circuit des lettres tristes | 1 | 1 | 3 | B |
+
+Rodolphe additionne les durées probables et annonce : « Huit semaines. Nous sommes larges. »
+
+## Les questions
+
+**Question 1, 4 points.** Écrivez la charte du projet, sur une page. Précisez le but, un garde-fou, ce que l’on ne fait pas, et une règle de sécurité.
+
+**Question 2, 5 points.** Rodolphe a-t-il raison de vouloir ouvrir ? Découpez le résultat de l’essai. Dites ce que vous décidez pour chaque sorte de lettre et chaque langue. Rédigez la phrase de décision.
+
+**Question 3, 5 points.** « Huit semaines, nous sommes larges. » Vérifiez avec une simulation. Proposez un plan qui a au moins trois chances sur quatre d’être prêt le 3 novembre.
+
+**Question 4, 3 points.** Combien d’heures faut-il pour répondre à toutes les lettres, sans l’outil, puis avec lui selon vos choix de la question 2 ? Que faites-vous des heures gagnées ?
+
+**Question 5, 3 points.** Écrivez ce que Mme Flocon dira à Grelot et aux lutins, en moins de 120 mots. Puis citez trois précautions pour les données des enfants.
+
+!retenir Trois phrases du sujet sont des pièges : « 84 %, on peut ouvrir », « huit semaines, nous sommes larges », et celle qui n’est pas écrite : personne n’a parlé aux lutins.
+
+?! Avant d’ouvrir le corrigé, écrivez sur une feuille : quel est, en une phrase, le vrai problème de Mme Flocon ?
+> Ce n’est pas « les lettres sont longues à écrire ». C’est : « **Chaque enfant doit recevoir une vraie réponse avant le 24 décembre, et les lettres graves doivent être vues par un humain, vite.** » Si votre phrase parle d’IA, recommencez-la. Si elle oublie les lettres graves, relisez ce que dit Mme Flocon.
+
+# Sujet 1 : le Secrétariat du Père Noël, le corrigé | 5
+
+Mme Flocon corrige avec un crayon rouge, un crayon vert et une tasse de chocolat. Elle ne retire pas de points pour les fautes d’orthographe. Elle a lu un million de lettres d’enfants. Plus rien ne la surprend.
+
+## Question 1 : la charte, 4 points
+
+| Rubrique | Proposition |
+| Problème | 62 000 lettres, 9 minutes chacune, 6 000 enfants sans réponse l’an dernier |
+| But | Une réponse à **toutes** les lettres reçues avant le 18 décembre, postée avant le 22 |
+| Garde-fou | Aucune lettre grave ne reçoit une réponse préparée par la machine. Elle est lue par un humain dans la journée |
+| On fait | Un brouillon pour les lettres simples, relu et signé par un lutin |
+| On ne fait pas | Réponses aux adultes, vidéos, site internet, envoi automatique |
+| Règle de sécurité | Rien ne part sans la signature d’un lutin |
+| Sponsor, chef de projet | Mme Flocon ; Rodolphe, quatre jours par semaine |
+| Budget, date | 28 000 € ; ouverture le 3 novembre |
+| Prochaine porte | Lundi 20 octobre : on ouvre, on réduit ou on reste à la main |
+
+**Barème** : un but avec un nombre et une date (1), un garde-fou qui parle des lettres graves (1), une liste de refus (1), une règle de sécurité et une porte (1). Une charte sans porte perd un demi-point : ici, il faut pouvoir **renoncer** à temps.
+
+## Question 2 : l’essai, 5 points
+
+\`\`\`python
+import pandas as pd
+
+e = pd.read_csv("essai.csv", sep=";")
+for colonne in ("sorte", "langue"):
+    t = e.groupby(colonne)["bonne"].agg(["size", "mean"])
+    t["fourchette"] = 200 * (t["mean"] * (1 - t["mean"]) / t["size"]) ** .5
+    for nom, l in t.iterrows():
+        print(f"{nom:<15}{l['size']:>4.0f} lettres {l['mean']:>5.0%}  à {l['fourchette']:.0f} points près")
+    print()
+simples = e[(e["sorte"] != "triste") & (e["langue"] != "luxembourgeois")]
+print(f"Sans les tristes ni le luxembourgeois : {simples['bonne'].mean():.0%} sur {len(simples)} lettres")
+\`\`\`
+
+\`\`\`resultat
+jouets          348 lettres   91%  à 3 points près
+question         99 lettres   79%  à 8 points près
+triste           53 lettres   43%  à 14 points près
+
+allemand        141 lettres   87%  à 6 points près
+français        182 lettres   87%  à 5 points près
+luxembourgeois   90 lettres   70%  à 10 points près
+portugais        87 lettres   86%  à 7 points près
+
+Sans les tristes ni le luxembourgeois : 92% sur 364 lettres
+\`\`\`
+
+La moyenne de 84 % cachait deux trous. Pour les lettres **tristes**, plus d’un brouillon sur deux est mauvais. Un mauvais brouillon pour un vélo rouge fait sourire. Un mauvais brouillon pour un papa à l’hôpital est inacceptable. Pour le **luxembourgeois**, trois sur dix sont à refaire. **2 points** pour le découpage.
+
+| Lettres | Décision | Pourquoi |
+| Jouets et questions, en français, allemand, portugais | Brouillon, relu par un lutin | 92 %, et l’erreur est réparable |
+| Luxembourgeois | À la main cette année | 70 %. On garde les corrections, pour l’an prochain |
+| Tristes, toutes langues | Un humain formé, tout de suite | 43 %, et surtout : c’est une question de respect |
+
+**1,5 point** pour des décisions différentes selon les groupes. Il faut aussi une remarque : l’outil doit savoir **reconnaître** une lettre triste. S’il en rate une sur dix, elle recevra un brouillon joyeux. On essaie donc cette détection à part, et le lutin qui relit garde un bouton « lettre grave ». **0,5 point.**
+
+La phrase de décision, **1 point** : « Oui, pour les lettres de jouets et de questions en français, allemand et portugais, si la détection des lettres graves en trouve au moins 98 sur 100 le 20 octobre. Sinon, tout reste à la main. »
+
+!attention Fixer la barre après avoir vu la note est un défaut de l’essai. Il fallait l’écrire. Un bon devoir propose des barres **maintenant**, avant le prochain essai.
+
+## Question 3 : huit semaines ? 5 points
+
+Le chemin le plus long, avec les durées probables : A, C, D, E, G. Cela fait 1 + 3 + 2 + 1 + 1 = **8 semaines**. Rodolphe a bien additionné. **1 point.** Mais ce calcul suppose que tout ira normalement, partout.
+
+\`\`\`python
+import csv, random
+
+taches = list(csv.DictReader(open("taches.csv", encoding="utf-8"), delimiter=";"))
+
+def chances(limite, reduire={}, graine=1):
+    de, ok = random.Random(graine), 0
+    for _ in range(10_000):
+        fin = {}
+        for t in taches:
+            bien, mal, probable = (float(t[c]) for c in ("bien", "mal", "probable"))
+            avant = max((fin[x] for x in t["apres"].split()), default=0)
+            fin[t["repere"]] = avant + de.triangular(bien, mal, probable) * reduire.get(t["repere"], 1)
+        ok += max(fin.values()) <= limite
+    return ok / 10_000
+
+plans = {"Tout, comme prévu": {},
+         "1 000 lettres au lieu de 2 000": {"C": .5},
+         "... et un guide pour les lettres simples": {"C": .5, "B": .5},
+         "... et 700 lettres seulement": {"C": .35, "B": .5}}
+for nom, reduire in plans.items():
+    print(f"{nom:<42}{chances(9, reduire):>5.0%}")
+\`\`\`
+
+\`\`\`resultat
+Tout, comme prévu                           16%
+1 000 lettres au lieu de 2 000              49%
+... et un guide pour les lettres simples    75%
+... et 700 lettres seulement                86%
+\`\`\`
+
+**Une chance sur six.** « Nous sommes larges » était un vœu. **1,5 point** pour la simulation et sa lecture.
+
+\`\`\`python
+import matplotlib.pyplot as plt
+
+noms = ["Tout,\\ncomme prévu", "Moitié moins\\nde lettres", "+ guide\\nplus court", "700 lettres\\nseulement"]
+valeurs = [chances(9, r) * 100 for r in plans.values()]
+fig, ax = plt.subplots(figsize=(6.8, 3.1))
+b = ax.bar(noms, valeurs, color=["#e8141c", "#9ccbe8", "#0b6fae", "#0b6fae"], width=.62)
+ax.bar_label(b, fmt="%.0f %%", padding=3)
+ax.axhline(75, color="#5b616b", lw=1, ls="--")
+ax.text(-.42, 78, "trois chances sur quatre", color="#5b616b")
+ax.set_ylim(0, 100); ax.set_yticks([])
+ax.spines[["top", "right", "left"]].set_visible(False)
+ax.set_title("Moins de travail, et le 3 novembre redevient possible", loc="left")
+plt.show()
+\`\`\`
+
+\`\`\`figure
+ia9/neuf_semaines
+Chances d'être prêt en neuf semaines, selon ce que l'on retire.
+\`\`\`
+
+Le bon levier est **le périmètre**. En renonçant aux lettres tristes et au luxembourgeois, on n’a plus besoin de 2 000 exemples ni d’un guide pour tous les cas. On passe à trois chances sur quatre. **1,5 point.** Ajouter des gens n’aide pas : on forme déjà soixante lutins.
+
+Et si l’on n’est pas prêt le 20 octobre ? **1 point** pour le plan B : on ouvre à la main le 3 novembre, comme chaque année, puis on ajoute l’outil le 17, pour le français seulement. La date de Noël ne bouge pas. Le projet, si.
+
+## Question 4 : les heures, 3 points
+
+On garde les parts de l’essai : 10,6 % de lettres tristes, et 18 % de lettres en luxembourgeois parmi les autres.
+
+\`\`\`feuille
+titre Les heures des lutins
+| Ligne | Sans outil | Avec outil |
+| Lettres simples, avec brouillon | 0 | =62000*(1-0,106)*(1-0,186) {n0} |
+| Lettres à la main | 62 000 | =62000-C2 {n0} |
+| Heures avec brouillon, 4 minutes | =B2*4/60 {n0} | =C2*4/60 {n0} |
+| Heures à la main, 9 minutes | =B3*9/60 {n0} | =C3*9/60 {n0} |
+| Heures nécessaires | =B4+B5 {n0} | =C4+C5 {n0} |
+| Heures disponibles | =60*20*7 {n0} | =60*20*7 {n0} |
+| Reste | =B7-B6 {n0} | =C7-C6 {n0} |
+\`\`\`
+
+Sans outil, il **manque 900 heures** : 6 000 lettres sans réponse. On retrouve exactement le problème de l’an dernier. Avec l’outil, il en reste environ 2 850. **2 points.** Un dixième des brouillons est à refaire : il faut encore retirer 400 heures environ. Le dire vaut un bonus.
+
+Que faire de ces heures ? **1 point.** Mme Flocon écrit que les lettres tristes méritent un quart d’heure, et non neuf minutes. Cela prend 650 heures de plus. On garde aussi une réserve pour les malades de décembre. On **n’annonce pas** de réduction du nombre de lutins cette année : on ne sait pas encore si l’outil tiendra.
+
+## Question 5 : parler et protéger, 3 points
+
+« Grelot, j’aurais dû venir vous voir plus tôt. L’an dernier, 6 000 enfants n’ont pas eu de réponse. Je ne le veux plus. Nous essayons un outil qui prépare un brouillon pour les lettres simples. Vous le corrigez, vous signez. **Rien ne part sans vous.** Les lettres tristes restent à vous seuls, avec plus de temps. Personne ne perdra son contrat cet hiver. Pour l’an prochain, je ne sais pas encore, et je vous le dirai avant mars. J’ai besoin de vous pour le guide : quelles phrases une machine ne doit-elle jamais écrire ? Mercredi, 14 heures, avec du chocolat. »
+
+**1,5 point** : l’excuse, la règle, une promesse que l’on peut tenir, une vraie question.
+
+| Précaution | Pourquoi |
+| Retirer nom, adresse et école avant l’outil | Le brouillon n’en a pas besoin. Le lutin les ajoute |
+| Outil hébergé en Europe, contrat qui interdit d’apprendre avec les lettres | Ce sont des enfants |
+| Effacer les lettres numérisées le 31 janvier | Elles ne servent plus |
+| Une procédure pour un enfant en danger, avec un nom et un numéro | Un lutin ne doit pas décider seul |
+
+**1,5 point** pour trois précautions. La quatrième est la plus importante, et ce n’est pas une question de données : si une lettre fait craindre un danger, on prévient **le jour même** le service compétent. Un devoir qui l’écrit mérite un crayon doré.
+
+!retenir L’IA fait gagner 2 850 heures sur les vélos rouges, pour en donner 650 aux lettres qui comptent le plus. Voilà un bon projet.
+
+? Quel est le meilleur moyen d’augmenter les chances d’être prêt à temps, ici ?
++ Retirer du périmètre ce que l’outil fait mal
+~ Embaucher dix lutins de plus en octobre
+~ Sauter la formation
+~ Déplacer Noël
+> Moins d’exemples à relire, un guide plus court, moins de risques. Les rennes ont été consultés pour la dernière option. Ils sont contre.
+
+!scene Le 23 décembre, à 16 h 40, Grelot signe la dernière lettre. Elle vient d’une petite fille de Clervaux : « Cher Père Noël, est-ce que c’est toi qui écris, ou une machine ? » Le brouillon proposait une réponse très habile. Grelot l’a effacé. Il a écrit à la main : « C’est nous, avec un peu d’aide. Joyeux Noël. »
+
+# Sujet 2 : les cantines du Chou Farci, l’énoncé | 5
+
+À Differdange, une société prépare les repas de quatorze cantines scolaires. Gisèle la dirige. Eusèbe est chef de cuisine, et il a un avis sur tout, y compris sur le mot « chou ». Un outil devait prévoir le nombre de repas pour jeter moins. Le pilote était un triomphe. La suite, beaucoup moins. Quatre heures, vingt points.
+
+%base
+# python
+%fichier suivi.csv
+mois;prevu;fait;depense
+1;15000;15000;14000
+2;30000;29000;31000
+3;50000;43000;52000
+4;72000;54000;71000
+5;96000;63000;93000
+%fichier ecoles.csv
+cantine;repas;usage;gaspi_avant;gaspi_apres;chef_consulte
+Les Coquelicots;210;91;118;84;oui
+La Passerelle;160;88;112;83;oui
+Le Verger;240;34;109;106;non
+Les Mésanges;130;22;121;122;non
+Le Lavoir;300;79;104;82;oui
+La Tuilerie;180;18;99;101;non
+Les Bouleaux;150;41;127;117;non
+Le Funiculaire;270;12;95;97;non
+La Marelle;110;73;131;104;oui
+Les Hauts-Fourneaux;340;27;102;99;non
+Le Petit Pont;140;30;116;113;non
+La Colline;190;15;108;109;non
+%prepare
+import csv, random
+def _chou():
+    g = random.Random(12)
+    with open("pilotes.csv", "w", encoding="utf-8", newline="") as f:
+        W = csv.writer(f, delimiter=";", lineterminator="\\n"); W.writerow(["semaine", "cantine", "groupe", "gaspillage"])
+        for s in range(-5, 11):
+            for nom, gr, base in (("Pilote 1", "pilote", 114), ("Pilote 2", "pilote", 108), ("Témoin 1", "témoin", 111), ("Témoin 2", "témoin", 105)):
+                b = base - (9 if s > 0 else 0) - ((24 if s > 2 else 5) if gr == "pilote" and s > 0 else 0); W.writerow([s, nom, gr, round(b + g.gauss(0, 4))])
+_chou()
+%fin
+
+## La situation
+
+Chaque matin, une cuisinière de cantine commande des repas. Par prudence, elle en commande trop. On jette. L’outil **Prévichou**, loué à une société, propose un nombre selon le menu, le jour, la météo et les sorties scolaires. La cuisinière le suit ou non.
+
+En janvier, deux cantines volontaires l’ont essayé pendant dix semaines. Leurs cheffes avaient participé au choix de l’outil. Deux autres cantines servaient de témoins. Gisèle a écrit au conseil communal : « **Le pilote a réduit le gaspillage de 30 %.** »
+
+En septembre, le déploiement dans les **douze** autres cantines a commencé. Budget : 140 000 €, sept mois. Nous sommes fin janvier, cinq mois plus tard. Eusèbe résume : « Ils ont installé l’écran un lundi. Le mardi, il servait à poser le torchon. »
+
+## Annexe 1 : le pilote
+
+Le fichier \`pilotes.csv\` donne les grammes jetés par repas, par semaine. Les semaines négatives sont avant l’outil.
+
+## Annexe 2 : le budget du déploiement
+
+| Mois | Prévu depuis le début | Travail fini, au prix prévu | Dépensé |
+| 1 | 15 000 € | 15 000 € | 14 000 € |
+| 2 | 30 000 € | 29 000 € | 31 000 € |
+| 3 | 50 000 € | 43 000 € | 52 000 € |
+| 4 | 72 000 € | 54 000 € | 71 000 € |
+| 5 | 96 000 € | 63 000 € | 93 000 € |
+
+Le rapport envoyé à Gisèle dit : « Dépenses conformes aux prévisions. **Vert.** »
+
+## Annexe 3 : les douze cantines
+
+Le fichier \`ecoles.csv\` donne, pour chaque cantine : les repas par jour, l’usage de l’outil (part des jours où la cuisinière a suivi la proposition ou l’a corrigée d’elle-même), le gaspillage avant et après, et si la cheffe a été **consultée** avant l’installation.
+
+\`\`\`python
+import pandas as pd
+
+ecoles = pd.read_csv("ecoles.csv", sep=";")
+print(ecoles.drop(columns="chef_consulte").to_string(index=False))
+\`\`\`
+
+\`\`\`resultat
+            cantine  repas  usage  gaspi_avant  gaspi_apres
+    Les Coquelicots    210     91          118           84
+      La Passerelle    160     88          112           83
+          Le Verger    240     34          109          106
+       Les Mésanges    130     22          121          122
+          Le Lavoir    300     79          104           82
+        La Tuilerie    180     18           99          101
+       Les Bouleaux    150     41          127          117
+     Le Funiculaire    270     12           95           97
+         La Marelle    110     73          131          104
+Les Hauts-Fourneaux    340     27          102           99
+      Le Petit Pont    140     30          116          113
+         La Colline    190     15          108          109
+\`\`\`
+
+## Annexe 4 : le contrat
+
+Location : 2 600 € par mois, pour 36 mois. Départ anticipé : six mois de location. Le contrat ne dit rien sur la restitution des données. Un kilo jeté coûte **7 €**, tout compris : achat, énergie, travail, collecte. Il y a 175 jours de cantine par an.
+
+## Les questions
+
+**Question 1, 5 points.** Le pilote a-t-il « réduit le gaspillage de 30 % » ? Calculez son vrai effet. Donnez deux raisons de ne pas s’attendre au même résultat partout.
+
+**Question 2, 4 points.** Le rapport est-il vert ? Calculez les deux indices et le coût final probable. Expliquez à Gisèle, en trois phrases, ce que le rapport ne disait pas.
+
+**Question 3, 4 points.** Pourquoi l’outil marche-t-il dans certaines cantines et pas dans d’autres ? Appuyez-vous sur l’annexe 3. Que feriez-vous dans une cantine où l’usage est de 15 % ?
+
+**Question 4, 4 points.** Comparez trois chemins sur trois ans : continuer comme avant, corriger, arrêter. Recommandez.
+
+**Question 5, 3 points.** Gisèle doit parler au conseil communal, qui croit que tout va bien. Écrivez son annonce, en moins de 130 mots. Citez deux points du contrat à renégocier.
+
+!retenir Rien n’est faux dans les phrases de Gisèle ni dans le rapport. Tout est incomplet. C’est le sujet le plus fréquent dans la vraie vie.
+
+?! Avant d’ouvrir le corrigé : quelle colonne de l’annexe 3 regarderiez-vous en premier, et pourquoi ?
+> « Chef consulté ». Elle est la seule qui raconte quelque chose qui s’est passé **avant** l’installation. L’usage et le gaspillage sont des conséquences. Triez le tableau selon cette colonne, et l’histoire apparaît toute seule. Si vous avez répondu « repas par jour », vérifiez : la taille n’explique presque rien.
+
+# Sujet 2 : les cantines du Chou Farci, le corrigé | 5
+
+Eusèbe a goûté les copies. Pardon, il les a lues. Son barème est simple : une réponse sans nombre manque de sel, une réponse sans personne manque de goût, et une réponse trop longue refroidit.
+
+## Question 1 : le pilote, 5 points
+
+\`\`\`python
+import pandas as pd
+
+p = pd.read_csv("pilotes.csv", sep=";")
+avant = p[p["semaine"] <= 0].groupby("groupe")["gaspillage"].mean()
+fin = p[p["semaine"] >= 3].groupby("groupe")["gaspillage"].mean()
+for g in ("pilote", "témoin"):
+    print(f"{g}  {avant[g]:.0f} g avant, {fin[g]:.0f} g à la fin : {fin[g] - avant[g]:+.0f} g")
+effet = (fin["pilote"] - avant["pilote"]) - (fin["témoin"] - avant["témoin"])
+print(f"Effet de l'outil : {effet:+.0f} g par repas, soit {effet / avant['pilote']:+.0%}")
+\`\`\`
+
+\`\`\`resultat
+pilote  112 g avant, 79 g à la fin : -33 g
+témoin  109 g avant, 98 g à la fin : -11 g
+Effet de l'outil : -22 g par repas, soit -20%
+\`\`\`
+
+Les cantines pilotes ont bien perdu 30 %. Mais les témoins, **sans outil**, ont perdu 10 % aussi. Pourquoi ? Sans doute la saison, ou une campagne dans les écoles : le texte ne le dit pas, et il faut le demander. L’effet de l’outil est donc d’environ **20 %**. C’est très bon. Ce n’est pas 30. **3 points** : le calcul (2), la phrase juste (1).
+
+Deux raisons de rester prudent, **2 points** : les deux cantines étaient **volontaires**, avec des cheffes qui avaient choisi l’outil. Elles ne ressemblent pas aux douze autres. Et deux cantines seulement par groupe, c’est très peu : une seule cuisinière formidable change la moyenne. On acceptait aussi : la nouveauté fait faire attention pendant quelques semaines.
+
+## Question 2 : vert ? 4 points
+
+\`\`\`python
+s = pd.read_csv("suivi.csv", sep=";")
+s["coût"] = (s["fait"] / s["depense"]).round(2)
+s["délai"] = (s["fait"] / s["prevu"]).round(2)
+s["coût final"] = (140000 * s["depense"] / s["fait"]).round(-3).astype(int)
+print(s[["mois", "coût", "délai", "coût final"]].to_string(index=False))
+\`\`\`
+
+\`\`\`resultat
+ mois  coût  délai  coût final
+    1  1.07   1.00      131000
+    2  0.94   0.97      150000
+    3  0.83   0.86      169000
+    4  0.76   0.75      184000
+    5  0.68   0.66      207000
+\`\`\`
+
+Indice de coût : **0,68**. Indice de délai : **0,66**. Au même rythme, le déploiement coûtera environ **207 000 €** au lieu de 140 000. **2,5 points.**
+
+Pour Gisèle, **1,5 point** : « Nous avons dépensé ce qui était prévu, mais nous n’avons fait que les deux tiers du travail. Chaque euro n’achète que 68 centimes. Le signal existait dès le troisième mois, et le rapport ne comparait pas le bon nombre. »
+
+!attention Remarquez que les indices **baissent** chaque mois. Le projet ne va pas mal. Il va de plus en plus mal. C’est une information de plus, et elle vaut un bonus.
+
+## Question 3 : pourquoi ici et pas là ? 4 points
+
+\`\`\`python
+import matplotlib.pyplot as plt
+
+e = pd.read_csv("ecoles.csv", sep=";")
+e["écart"] = 100 * (e["gaspi_apres"] / e["gaspi_avant"] - 1)
+print(e.groupby("chef_consulte")[["usage", "écart"]].mean().round(0).astype(int).to_string())
+
+fig, ax = plt.subplots(figsize=(6.8, 3.4))
+for rep, couleur, texte, x, y in [("oui", "#0b6fae", "cheffe consultée avant", 82, -12), ("non", "#e8141c", "cheffe prévenue le jour même", 27, -15)]:
+    q = e[e["chef_consulte"] == rep]
+    ax.scatter(q["usage"], q["écart"], s=75, color=couleur)
+    ax.text(x, y, texte, ha="center", color="#0b6fae" if rep == "oui" else "#b30d13")
+ax.axhline(0, color="#5b616b", lw=1)
+ax.set_xlim(0, 100); ax.set_ylim(-34, 6)
+ax.set_xticks([0, 25, 50, 75, 100], ["0 %", "25 %", "50 %", "75 %", "100 %"])
+ax.set_yticks([0, -10, -20, -30], ["0", "−10 %", "−20 %", "−30 %"])
+ax.set_xlabel("usage de l'outil"); ax.set_ylabel("gaspillage")
+ax.spines[["top", "right", "bottom"]].set_visible(False)
+ax.set_title("Deux mondes : on a demandé leur avis, ou pas", loc="left")
+plt.show()
+\`\`\`
+
+\`\`\`resultat
+               usage  écart
+chef_consulte
+non               25     -1
+oui               83    -24
+\`\`\`
+
+\`\`\`figure
+ia9/deux_mondes_de_cantines
+Chaque point est une cantine. Là où l'outil est utilisé, le gaspillage baisse.
+\`\`\`
+
+Dans les quatre cantines où la cheffe a été consultée, l’usage dépasse 70 % et le gaspillage baisse d’un quart environ. Dans les huit autres, l’usage est de 25 %, et rien ne bouge. **L’outil n’est pas mauvais. Il est posé sous un torchon.** **2 points.**
+
+Une réserve, qui vaut un bonus : les cheffes consultées étaient peut-être déjà les plus motivées. On ne peut pas **prouver** que la consultation est la cause. Mais l’indice est très fort, et la vérification ne coûte presque rien : aller parler aux huit autres.
+
+À La Colline, 15 % d’usage, **2 points** : on passe une matinée en cuisine, de 6 h 30 à 10 h. On demande ce qui arrive quand il **manque** des repas. C’est sûrement la vraie peur : un enfant sans assiette, un parent au téléphone, une cheffe seule au front. On propose un filet : dix repas de secours surgelés, et une règle signée par Gisèle, « si l’outil se trompe, c’est moi qui réponds ». Puis on commence par le menu qu’elle connaît le moins bien, avec elle. Une formation de plus ne répondrait pas à la peur.
+
+## Question 4 : trois chemins, 4 points
+
+On oublie les 93 000 € déjà dépensés. On regarde devant, sur trois ans.
+
+\`\`\`feuille
+titre Trois chemins, à partir d'aujourd'hui
+| Ligne | Continuer | Corriger | Arrêter |
+| Kilos évités par jour | 21 | 21 puis 63 | 0 |
+| Gain, première année | =21*175*7 {€} | =(21+63)/2*175*7 {€} | 0 € |
+| Gain, deux années suivantes | =2*21*175*7 {€} | =2*63*175*7 {€} | 0 € |
+| Dépense pour finir | 114 000 € | 45 000 € | 5 000 € |
+| Location ou départ | =36*2600 {€} | =36*2600 {€} | =6*2600 {€} |
+| Résultat sur trois ans | =B3+B4-B5-B6 {€} | =C3+C4-C5-C6 {€} | =D3+D4-D5-D6 {€} |
+\`\`\`
+
+D’où viennent les 21 et 63 kilos ? Dans les quatre cantines qui marchent, on évite 27 g par repas, pour 780 repas : 21 kg par jour. Si les douze faisaient presque aussi bien, 26 g sur 2 420 repas, on éviterait 63 kg. **1,5 point.**
+
+| Chemin | Résultat | Ce que l’on en pense |
+| Continuer | Environ −130 000 € | On paie pour finir d’installer des porte-torchons |
+| Corriger | Environ +67 000 € | On arrête d’installer, on va parler dans huit cuisines |
+| Arrêter | Environ −21 000 € | Propre, et l’on perd aussi les quatre qui marchent |
+
+On recommande de **corriger, avec une condition**. **1,5 point.** « Pendant trois mois, aucune nouvelle fonction. Deux jours par cantine, avec la cheffe. Quatre cantines d’abord. Si deux au moins ne dépassent pas 60 % d’usage le 30 avril, on arrête dans les huit et l’on garde les quatre premières. » **1 point** pour la condition : sans elle, « corriger » est seulement une façon polie de continuer.
+
+!attention Le nombre 63 est un espoir. Si les huit cantines n’atteignent que la moitié du résultat des quatre premières, le gain fond. Refaites le calcul avec 42 kilos : il ne reste presque rien. Voilà pourquoi la porte du 30 avril est indispensable.
+
+## Question 5 : le dire, 3 points
+
+« Mesdames, Messieurs, je vous ai écrit que le pilote avait réduit le gaspillage de 30 %. Le vrai chiffre est **20 %** : je n’avais pas retiré la baisse des cantines sans outil. Le déploiement va mal. Nous avons fait les deux tiers du travail prévu, et huit cantines sur douze n’utilisent pas l’outil. La cause est de notre côté : nous l’avons installé sans parler aux cheffes. Dans les quatre cantines où nous l’avions fait, le gaspillage a baissé d’un quart. Je vous propose de ne plus rien installer pendant trois mois, d’aller en cuisine, et de revenir vous voir le 5 mai avec un résultat, et une réponse : continuer ou arrêter. **J’ai besoin de votre accord aujourd’hui.** »
+
+**2 points** : la nouvelle au début, la correction du 30 %, la cause assumée, une date.
+
+Le contrat, **1 point** pour deux points parmi : la restitution des données, dans un format lisible et sans frais ; une location calculée sur les cantines qui **utilisent** l’outil ; un départ moins cher si l’usage reste bas ; une qualité mesurée sur nos menus.
+
+? Pourquoi ne compte-t-on pas les 93 000 € dans la comparaison des trois chemins ?
++ Parce qu’ils sont dépensés dans les trois cas
+~ Parce qu’ils sont trop gros
+~ Parce que le conseil les connaît déjà
+~ Par erreur
+> C’est un coût irrécupérable. Il ne change pas selon le choix, donc il n’aide pas à choisir.
+
+?! Si vous ne deviez garder qu’une seule phrase de ce sujet pour votre prochain projet, laquelle serait-ce ?
+> Celle d’Eusèbe, peut-être : « Ils ont installé l’écran un lundi. Le mardi, il servait à poser le torchon. » Elle contient l’adoption, la consultation, le pilote trop flatteur et la valeur acquise. Si votre phrase est plus courte, envoyez-la-lui. Il cherche un titre pour son livre de recettes.
+
+!scene En mai, dix cantines sur douze utilisent l’outil. À La Colline, la cheffe a renommé Prévichou. Il s’appelle désormais « Marcel ». Eusèbe trouve cela ridicule. Il demande quand même, chaque matin : « Et Marcel, il dit combien ? »
+
+!retenir Un pilote réussi chez des volontaires est une promesse, pas une preuve. On retire la part du témoin, on compte le travail fini, on parle aux gens, et l’on fixe la date où l’on saura dire non.
+
+# La fiche de la veille | 5
+
+Il est tard. Fermez les neuf dixièmes de votre tête. Ce qui reste tient sur ces pages. Lisez-les une fois, debout, avec quelque chose de chaud. Puis allez dormir. Gérard dort depuis longtemps, et il a toujours réussi ses examens.
+
+%base
+# python
+%fichier taches.csv
+repere;tache;bien;probable;mal;apres
+A;Cadrer le projet;1;2;3;
+B;Photographier les valises;4;6;12;A
+C;Nettoyer les déclarations;2;4;9;A
+D;Dessiner l'écran;2;3;4;A
+E;Entraîner Médor;3;4;9;B C
+F;Relier au logiciel;3;5;12;D
+G;Essayer sur 400 valises;1;2;3;E
+H;Préparer le guichet pilote;2;2;4;D
+I;Mener le pilote;8;8;10;F G H
+J;Déployer en deux vagues;3;4;7;I
+%fichier suivi.csv
+semaine;prevu;fait;depense
+2;8000;8000;7500
+4;20000;17000;19000
+6;34000;27000;33500
+8;48000;38000;49000
+10;62000;50000;65500
+12;76000;62000;80600
+%fichier risques.csv
+risque;chance;mini;maxi
+Photos en retard;0.5;6000;24000
+Logiciel difficile à relier;0.4;8000;30000
+Spécialiste qui s'en va;0.15;10000;40000
+Déclarations à retraduire;0.3;3000;12000
+Panne pendant le pilote;0.25;2000;9000
+%prepare
+import csv, datetime as _d, random
+def _medor():
+    g = random.Random(2009); n = g.gauss
+    def E(nom, tete): f = open(nom, "w", encoding="utf-8", newline=""); w = csv.writer(f, delimiter=";", lineterminator="\\n"); w.writerow(tete); return f, w
+    C = {"noire": .41, "bleue": .19, "grise": .15, "rouge": .10, "à motifs": .08, "autre": .07}; T = {"grande": .46, "cabine": .27, "sac": .19, "objet": .08}; L = {"français": .36, "anglais": .31, "allemand": .16, "portugais": .10, "autre": .07}
+    R = {"noire": .62, "bleue": .74, "grise": .70, "rouge": .85, "à motifs": .93, "autre": .82}; M = {"noire": 54, "bleue": 38, "grise": 42, "rouge": 27, "à motifs": 17, "autre": 31}
+    ch = lambda d: g.choices(list(d), list(d.values()))[0]
+    f, w = E("valises.csv", ["numero", "arrivee", "couleur", "type", "langue", "minutes", "rendue", "jours", "cause"]); j = _d.date(2024, 1, 2); i = 0
+    while j <= _d.date(2024, 12, 30):
+        for _ in range(max(3, round((14.6 if j.weekday() < 5 else 11) * (1.45 if j.month in (7, 8) else 1.2 if j.month == 12 else .9) + n(0, 2.5)))):
+            i += 1; c, t, l = ch(C), ch(T), ch(L); m = max(3, g.lognormvariate(0, .55) * M[c] * .86 * (1.35 if l == "autre" else 1.18 if l == "portugais" else 1) * (.45 if t == "objet" else 1)); r = g.random() < R[c] - (.14 if l == "autre" else .06 if l == "portugais" else 0) + (.05 if t == "objet" else 0)
+            w.writerow([i, j, c, t, l, round(m), int(r), max(1, round(g.lognormvariate(1.05, .7) * (1.3 if c == "noire" else 1))) if r else "", g.choices(["étiquette arrachée", "étiquette illisible", "jamais d'étiquette", "étiquette d'un ancien voyage", "colis ouvert"], [46, 27, 14, 9, 4])[0]])
+        j += _d.timedelta(1)
+    f.close(); f, w = E("essai.csv", ["valise", "couleur", "langue", "photo", "rang", "score", "couleur_seule"]); P = {"noire": .78, "bleue": .89, "grise": .87, "rouge": .95, "à motifs": .98, "autre": .92}
+    for k in range(1, 401):
+        c, l, ph = ch(C), ch(L), "bonne" if g.random() < .7 else "sombre"; p = P[c] + (.05 if ph == "bonne" else -.13) - (.16 if l == "autre" else .05 if l == "portugais" else 0); ok = g.random() < p
+        w.writerow([k, c, l, ph, (1 if g.random() < .66 else g.choice([2, 2, 3, 3, 4, 5])) if ok else 0, round(min(.99, max(.05, n(.78 if ok else .47, .13))), 2), int(g.random() < {"noire": .22, "bleue": .41, "grise": .44, "rouge": .62, "à motifs": .81, "autre": .66}[c])])
+    f.close(); f, w = E("pilote.csv", ["semaine", "guichet", "minutes", "rendue", "suivie", "juste"])
+    for s in range(-3, 9):
+        for q in ("Médor", "témoin"):
+            for _ in range(round(58 + n(0, 5))):
+                a = q == "Médor" and s >= 1; ete = .9 if s >= 1 else 1; m = g.lognormvariate(0, .5) * 37.4 * ete * ((1.16, 1.02, .88, .76, .68, .63, .61, .60)[s - 1] if a else 1) * (1.05 if q == "témoin" else 1); su = a and g.random() < (.29, .41, .55, .66, .71, .75, .77, .78)[s - 1]
+                w.writerow([s, q, round(max(2, m)), int(g.random() < (.72 + (.02 if s >= 1 else 0) + (.10 if a and s > 2 else 0))), int(su) if a else "", int(g.random() < .87) if a else ""])
+    f.close(); f, w = E("projets.csv", ["projet", "prevu", "reel"])
+    for k in range(1, 61):
+        p = round(g.choice([60, 80, 90, 120, 150, 180, 220, 300]) * (1 + n(0, .06))); w.writerow([k, p, round(p * (g.uniform(.94, 1.12) if g.random() < .46 else 1 + g.paretovariate(1.75) * .16))])
+    f.close(); f, w = E("derive.csv", ["mois", "essais", "justes", "nouveaux_modeles"]); q = .86
+    for k, (x, v) in enumerate([(.862, .04), (.858, .05), (.866, .05), (.851, .08), (.843, .11), (.829, .15), (.808, .19), (.781, .24), (.752, .28)]):
+        e = round(420 + n(0, 25)); w.writerow([f"2026-{k + 2:02d}", e, round(e * x), v])
+    f.close()
+_medor()
+%fin
+
+## Le chemin, en une ligne
+
+%flux D’un problème à une habitude : Choisir > Prouver > Organiser > Faire adopter > Piloter > Finir
+
+## Douze réflexes
+
+1. Quel est le **problème**, en une phrase, avec un nombre ?
+2. A-t-on essayé les solutions simples ?
+3. Qui paie, qui décide, qui s’en sert, qui y perd ?
+4. La barre est-elle écrite **avant** ?
+5. Que donne la solution bête ? Et l’humain ?
+6. Quelle note pour **chaque groupe** ?
+7. Quelle date a quatre chances sur cinq ?
+8. Combien de choses en cours ?
+9. La délégation est-elle consultée ?
+10. Que ferait le témoin, sans l’outil ?
+11. Que fait-on quand il se trompe, et quand il est éteint ?
+12. Que peut-on **arrêter** ?
+
+## Les formules utiles
+
+| Nom | Calcul |
+| Coût du problème | Cas par an × temps × prix de l’heure |
+| Temps de remboursement | Dépense de départ ÷ gain net par an |
+| Moyenne PERT | (bien + 4 × probable + mal) ÷ 6 |
+| Conversations dans une équipe | n × (n − 1) ÷ 2 |
+| Attente (loi de Little) | En cours ÷ finis par semaine |
+| Indice de coût | Travail fini ÷ dépensé |
+| Indice de délai | Travail fini ÷ prévu |
+| Coût final probable | Budget ÷ indice de coût |
+| Valeur attendue d’un risque | Chance × coût |
+| Vrai effet | Progrès avec l’outil − progrès du témoin |
+
+## Les mots en trois lettres, ou presque
+
+| Mot | En clair |
+| RACI | Qui réalise, répond, conseille, est informé |
+| WBS | Le découpage de l’ouvrage |
+| MVP | La plus petite version utile |
+| ADKAR | Pourquoi, envie, comment, faire, tenir |
+| Scrum | Des boucles courtes, et l’on montre |
+| Kanban | Un mur de cartes, avec une limite |
+| Cynefin | Clair, compliqué, complexe, chaotique |
+
+## Quel outil pour quelle question ?
+
+| Question | Outil |
+| Est-ce rentable ? | Trois scénarios et une analyse de sensibilité |
+| Est-ce possible ? | Un essai sur des cas jamais vus |
+| Quand ? | Chemin critique, puis dix mille vies |
+| Combien pour les ennuis ? | Registre des risques et réserve |
+| Où en est-on ? | Valeur acquise |
+| Est-ce adopté ? | Part du travail faite avec l’outil |
+| Est-ce grâce à lui ? | Groupe témoin |
+| Vieillit-il ? | Une note par mois, une limite calculée |
+
+## Le droit, en cinq lignes
+
+!luxembourg Délégation du personnel dès 15 salariés, consultée avant une décision importante sur les méthodes de travail. Surveillance de salariés : article L.261-1 du Code du travail, information préalable, avis possible de la CNPD. Données personnelles : RGPD, but précis, strict nécessaire, durée limitée. Règlement européen sur l’IA : usages interdits, usages à haut risque, devoir de former. Aides : demander **avant** de signer, règles du jour sur Guichet.lu.
+
+## Le dernier planning
+
+Un dernier réglage, pour s’endormir. La veille d’un examen est un projet comme un autre.
+
+\`\`\`planning
+titre La soirée d'avant
+consigne Finissez en quatre heures, avec 3 € de chocolat au plus
+tache a Dîner | 1
+tache b Relire les douze réflexes | 1 | après a
+tache c Refaire un sujet entier | 3 | après a
+tache d Préparer son sac | 1 | après a
+tache e S'inquiéter | 1 | après b c d
+réglable c 1-3 | 3
+réglable e 0-1 | 1
+réglable b 0-1 | 2
+fin 4 :: 22 heures
+budget 3
+unité heures
+bravo S'inquiéter à zéro : c'était la tâche la moins chère du chemin critique.
+\`\`\`
+
+? Dernière question. On vous confie un projet d’IA demain matin. Que faites-vous en premier ?
++ J’accompagne pendant une matinée ceux qui font le travail
+~ Je choisis un modèle
+~ Je dessine le planning
+~ Je cherche un nom de chien
+> Tout le reste en dépend. Le nom de chien vient en deuxième, il ne faut pas le négliger.
+
+?! Fermez le livre. Écrivez de mémoire les douze réflexes. Combien en trouvez-vous ?
+> Huit ou plus : vous êtes prêt. Moins de huit : relisez-les à voix haute, une seule fois, et recommencez dans dix minutes. Celui que l’on oublie presque toujours est le dernier : que peut-on **arrêter** ? Pour ce soir, la réponse est facile. Ce livre.
+
+!scene Six heures du matin, à Sandweiler. Le tapis démarre. Une valise noire arrive, sans étiquette, entre un vélo et une guitare. Wivine pose une main dessus, l’autre sur l’écran. Cinq noms. Elle regarde les photos, longtemps, comme on lui a appris. « Troisième. » Elle décroche le téléphone. À l’autre bout, quelqu’un dit « oh ! », puis plus rien, puis « merci ». Lambert note l’heure dans son carnet. Gérard a une fleur. La première depuis 2009.
+
+!retenir On ne pilote pas une IA. On pilote un changement, avec des gens, un problème et une date. Le chien, lui, fait ce qu’il peut.`,"ia-python-pour-l-analyse-de-donnees":`%base
 # python
 %fin
 # Un rucher qui envoie des fichiers | 1
