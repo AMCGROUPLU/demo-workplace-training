@@ -35051,7 +35051,5437 @@ Le barème de l’impôt sur le revenu, le plafond des voitures et le taux des c
 ~ Un peu des deux, sans finir
 > Quatre points pour vingt minutes. Même une note courte, avec une règle, une application et un conseil, rapporte plus.
 
-!retenir La fiscalité récompense les gens calmes : une question après l’autre, une règle, un calcul, une phrase. Bonne nuit, et bonne chance.`,"dcg-ue-9-comptabilite":`# Une entreprise racontée en chiffres | 1
+!retenir La fiscalité récompense les gens calmes : une question après l’autre, une règle, un calcul, une phrase. Bonne nuit, et bonne chance.`,"dcg-ue-6-finance-d-entreprise":`# Dix mille fromages et pas un euro | 1
+
+À Saint-Jean-Pied-de-Port, au pied des Pyrénées, la Fromagerie des Trois Cols affine du fromage de brebis. Dans ses caves, dix mille meules dorment en silence. Dehors, les commandes explosent. Et ce lundi matin, le compte en banque affiche − 830 000 €. Maialen, la directrice, pose la question que se posent un jour tous les patrons : « On n’a jamais autant vendu. Alors où est l’argent ? »
+
+!attention [Programme 2027] Ce livre suit le programme du DCG applicable depuis la rentrée 2026. Le bilan financier, les dates de valeur et le risque de portefeuille n’y figurent plus. La durabilité y entre partout. La fromagerie, ses concurrents et leurs chiffres sont inventés.
+
+## Ce que vous allez apprendre
+
+La finance d’entreprise répond à quatre questions. Ce livre les suit dans l’ordre.
+
+%flux Le voyage de ce livre : Lire l’entreprise > Choisir un investissement > Trouver l’argent > Garder la caisse pleine > S’entraîner
+
+Ces quatre questions se tiennent par la main. Une entreprise mal lue investit mal. Un bon investissement mal financé peut la tuer. Et la plus belle stratégie s’arrête le jour où l’on ne peut plus payer les salaires.
+
+## Les personnages
+
+| Qui ? | Quoi ? |
+| **Maialen** | Directrice. Connaît chaque berger par son prénom |
+| **Peio** | Maître affineur. Parle peu, goûte beaucoup |
+| **Xan** | Alternant en comptabilité. Pose les questions que vous n’osez pas poser |
+| **Mme Etcheverry** | Responsable financière, à trois ans de la retraite |
+| **M. Lafitte** | Banquier. Gentil, tant que les ratios le sont aussi |
+
+## Pourquoi un fromage est un excellent professeur
+
+Un fromage de brebis se fabrique entre l’hiver et l’été, quand les brebis ont du lait. Il se vend toute l’année. Entre les deux, il dort en cave, parfois huit mois. Pendant ce temps, il faut payer le lait, l’électricité et les affineurs.
+
+- L’argent sort **avant**.
+- Le fromage mûrit **pendant**.
+- L’argent rentre **après**.
+
+Tout le livre tient dans cette attente. Une fromagerie peut gagner de l’argent et manquer d’argent, le même jour. Ce n’est pas une contradiction. C’est de la finance.
+
+## Trois mots que l’on confond
+
+| Mot | Question | Aux Trois Cols, en 2026 |
+| **Bénéfice** | L’activité a-t-elle créé de la richesse ? | 525 000 € |
+| **Capacité d’autofinancement** | Combien l’activité peut-elle laisser en argent ? | 1 195 000 € |
+| **Trésorerie** | Combien y a-t-il en caisse, ce soir ? | − 830 000 € |
+
+Trois mots, trois chiffres très différents, une seule entreprise. À la fin du premier module, vous saurez passer de l’un à l’autre sans regarder vos notes.
+
+? Une entreprise très bénéficiaire peut-elle ne plus pouvoir payer ses salariés ?
++ Oui, si son argent est bloqué dans les stocks et chez les clients
+~ Non, le bénéfice est forcément en banque
+~ Non, la loi l’interdit
+> Le bénéfice se calcule à la livraison. L’argent arrive au paiement. Entre les deux, il peut se passer des mois.
+
+## Comment travailler avec ce livre
+
+Chaque chapitre suit le même chemin : une scène, une idée, un calcul, une phrase de conclusion. Les exercices cachent leur corrigé. Essayez d’abord, même mal. Une erreur trouvée tout seul se retient mieux que dix corrigés lus dans le bus.
+
+Sauf mention contraire, les montants sont en **milliers d’euros**, notés k€. L’impôt sur les sociétés est de 25 %.
+
+!retenir La finance d’entreprise ne demande pas seulement « combien gagne-t-on ? », mais « quand l’argent arrive-t-il, et suffira-t-il ? ».
+
+# Le diagnostic, une enquête avec une conclusion | 1
+
+Mme Etcheverry tend à Xan les comptes de deux années. « Tu as une semaine. Dis-moi si cette entreprise va bien. » Xan ouvre la calculatrice. Elle la referme doucement. « Non. D’abord, dis-moi ce que tu cherches. »
+
+## Une définition utile
+
+Le **diagnostic financier** est l’examen d’une entreprise, à partir de ses comptes et d’autres informations, pour juger sa santé et préparer une décision.
+
+= Diagnostic financier : Examen de la santé d’une entreprise, suivi d’une conclusion et de conseils.
+
+Le mot vient de la médecine, et la comparaison est bonne. Un médecin ne récite pas une prise de sang. Il écoute, compare, explique et prescrit.
+
+%flux Les cinq gestes du diagnostic : Poser la question > Réunir les documents > Calculer et comparer > Expliquer > Conclure et conseiller
+
+## Qui demande, et pourquoi ?
+
+| Demandeur | Sa vraie question | Ce qu’il regarde d’abord |
+| Banquier | Serai-je remboursé ? | Les dettes et la capacité à les payer |
+| Associé | Mon argent travaille-t-il bien ? | La rentabilité, les dividendes |
+| Dirigeante | Que dois-je changer ? | Les marges, les délais, les coûts |
+| Fournisseur | Ma facture sera-t-elle payée ? | La trésorerie à court terme |
+| Salariés | Mon emploi va-t-il durer ? | L’activité, les investissements |
+| Repreneur | Combien vaut cette entreprise ? | L’avenir, plus que le passé |
+
+Le même chiffre peut rassurer l’un et inquiéter l’autre. Un gros dividende réjouit l’associé et fait froncer les sourcils du banquier.
+
+## Quatre thèmes, toujours dans cet ordre
+
+%pyramide De la base au sommet : La durée, avec les salariés et la nature > La solidité, avec les dettes et la caisse > La rentabilité, avec les capitaux investis > L’activité, avec les ventes et les marges
+
+On commence par l’activité, à la base de tout. Sans ventes, le reste ne tient pas. On finit par la durée : une entreprise peut briller deux ans en épuisant ses équipes et ses sols.
+
+## Un bon diagnostic a une colonne vertébrale
+
+La faute la plus courante est la **liste de courses** : douze ratios, douze lignes, aucune histoire. Un bon diagnostic raconte.
+
+!exemple [Deux versions]
+! **Liste de courses.** « Le chiffre d’affaires augmente. L’EBE augmente. Le BFR augmente. La trésorerie baisse. »
+! **Histoire.** « Les Trois Cols vendent 15 % de plus, avec une marge presque stable. Mais il faut fabriquer aujourd’hui les fromages de l’an prochain. Le stock grossit plus vite que les ventes et vide la caisse. »
+
+La deuxième version contient les mêmes chiffres. Elle a simplement des « mais », des « car » et des « donc ».
+
+? Quel est le meilleur début pour un diagnostic destiné à un banquier ?
++ « L’entreprise est rentable, mais sa trésorerie est tendue : un financement de long terme est nécessaire »
+~ « Nous allons étudier successivement le bilan et le compte de résultat »
+~ « Le ratio de liquidité générale est de 2,09 »
+> Le lecteur cherche une réponse. Donnez-la dès la première phrase, puis prouvez-la.
+
+?! Un ami veut reprendre la boulangerie de son village. Il vous montre un seul chiffre : « 40 000 € de bénéfice l’an dernier ! » Écrivez cinq questions à poser avant de le féliciter.
+> **1.** Combien étaient les bénéfices des deux années précédentes ? On cherche une tendance.
+> **2.** Le propriétaire se verse-t-il un salaire ? Sinon, une partie du bénéfice est en réalité sa paie.
+> **3.** Quel est l’âge du four et de la chambre froide ? Une grosse dépense peut arriver.
+> **4.** Combien l’affaire doit-elle, et à qui ?
+> **5.** Le boulanger part-il avec sa recette, ses clients et son pétrisseur ? Les comptes ne le disent pas.
+
+!retenir Un diagnostic part d’une question et finit par une réponse. Les calculs sont au milieu.
+
+# Les documents et ce qu’ils cachent | 1
+
+Xan étale tout sur la table : bilan, compte de résultat, annexe, rapport. Peio passe, regarde le tas de papiers et secoue la tête. « Dans tout ça, y a-t-il écrit que notre meilleur berger part à la retraite en juin ? » Non. Et c’est bien le problème.
+
+## La boîte à outils
+
+| Document | Ce qu’il montre | Son défaut |
+| Bilan | Ce que l’on possède et ce que l’on doit, un jour précis | C’est une photo |
+| Compte de résultat | Ce que l’on a gagné et dépensé pendant l’année | Il mélange l’argent et les calculs |
+| Annexe | Les explications, les engagements, les méthodes | Peu de gens la lisent, à tort |
+| Tableau de flux | Les mouvements d’argent | Il n’est pas toujours fourni |
+| Rapport de gestion | Le récit des dirigeants | Le récit des dirigeants, justement |
+| Rapport de durabilité | Le climat, les salariés, la conduite des affaires | Obligatoire pour les très grandes entreprises seulement |
+
+L’**annexe** est la mine d’or des bons analystes. On y trouve les locations, les promesses, les procès en cours, les emprunts et leurs dates.
+
+## Quatre limites à citer dans une copie
+
+### La date
+
+Le bilan des Trois Cols est arrêté au 31 décembre. Les caves sont pleines de fromages d’été, mais la grande fabrication n’a pas commencé. En juin, les stocks et les dettes envers les bergers seraient bien plus élevés.
+
+### Les choix
+
+Deux entreprises identiques peuvent montrer des résultats différents. L’une amortit ses cuves en huit ans, l’autre en douze. L’une achète, l’autre loue.
+
+### Les oublis
+
+Le savoir-faire de Peio ne figure nulle part. La réputation non plus. Ni la confiance de quarante bergers.
+
+### Le passé
+
+Les comptes racontent hier. Une décision se prend pour demain. C’est toute la difficulté du métier.
+
+!attention [Des comptes embellis] Un dirigeant peut vouloir plaire : livrer très vite en décembre pour gonfler les ventes, repousser une dépense, oublier de déprécier un vieux stock. Cherchez les changements brusques, juste avant la clôture.
+
+## Compléter avec le terrain
+
+%flux Où trouver le reste ? : Le secteur > Les concurrents > Les clients > Les salariés > Les machines
+
+Une visite d’une heure vaut parfois dix ratios. Une cave propre, des machines entretenues, des salariés qui se parlent : cela ne prouve rien, mais cela oriente les questions.
+
+? Où cherche-t-on le montant des locations en crédit-bail à payer dans les prochaines années ?
++ Dans l’annexe
+~ Dans les stocks
+~ Dans le résultat financier
+> Ces engagements ne sont pas une dette au bilan. L’annexe les indique.
+
+? Quelles informations les comptes ne donnent-ils pas directement ?
++ L’ancienneté moyenne des affineurs
++ La dépendance envers un très gros client
+~ Le total des salaires
+~ Le montant des emprunts
+> Les deux premières changent pourtant beaucoup l’avenir de l’entreprise.
+
+?! Une société de location de skis clôture ses comptes le 30 avril. Son bilan montre une trésorerie de 900 000 €. Le dirigeant en conclut qu’il peut acheter un immeuble. Que lui dites-vous ?
+> Le 30 avril, la saison est terminée. Les clients ont payé et la caisse est au plus haut.
+> De mai à novembre, il faudra payer le loyer, les salaires permanents et l’achat des nouveaux skis, sans presque aucune recette.
+> Il faut un budget de trésorerie mois par mois avant toute décision. La photo du 30 avril est la plus flatteuse de l’année.
+
+!retenir Les comptes sont honnêtes et incomplets. Dites toujours ce qu’ils montrent, puis ce qu’ils ne montrent pas.
+
+# Comparer, ou ne rien savoir | 1
+
+« Notre marge est de 11,7 % », annonce fièrement Xan. « C’est bien ? » demande Maialen. Silence. Xan regarde le plafond. Le plafond n’a pas la réponse. Un chiffre tout seul est un orphelin.
+
+## Trois miroirs
+
+%flux Se comparer à quoi ? : À son propre passé > Aux autres entreprises > À ce que l’on avait prévu
+
+## Le premier miroir : le passé
+
+| En k€ | 2024 | 2025 | 2026 |
+| Chiffre d’affaires | 11 100 | 12 000 | 13 800 |
+| Valeur ajoutée | 4 110 | 4 360 | 4 980 |
+| EBE | 1 330 | 1 420 | 1 620 |
+| Résultat net | 440 | 465 | 525 |
+| Dettes financières | 3 700 | 4 060 | 5 200 |
+
+Le **taux de variation** se calcule toujours de la même façon : (arrivée − départ) ÷ départ.
+
+Entre 2025 et 2026, les ventes montent de (13 800 − 12 000) ÷ 12 000 = 15 %.
+
+Pour suivre plusieurs lignes en même temps, on ramène la première année à **100**.
+
+| Base 100 en 2024 | 2024 | 2025 | 2026 |
+| Chiffre d’affaires | 100 | 108 | 124 |
+| Valeur ajoutée | 100 | 106 | 121 |
+| EBE | 100 | 107 | 122 |
+| Dettes financières | 100 | 110 | 141 |
+
+%courbes Qui court le plus vite ? :: base 100 en 2024
+| Année | Ventes | EBE | Dettes |
+| 2024 | 100 | 100 | 100 |
+| 2025 | 108 | 107 | 110 |
+| 2026 | 124 | 122 | 141 |
+
+En une seconde, l’œil voit l’essentiel : les ventes et la marge avancent ensemble, la dette les double.
+
+## Une croissance moyenne n’est pas une moyenne
+
+Sur deux ans, les ventes ont été multipliées par 13 800 ÷ 11 100 = 1,243. Le taux annuel moyen est le nombre qui, appliqué deux fois, donne ce résultat : 1,243 puissance 1/2, moins 1, soit **11,5 %** par an.
+
+!attention [Le piège] On ne divise pas 24,3 % par deux. La deuxième année pousse sur la première, comme les intérêts composés.
+
+## Le deuxième miroir : les autres
+
+Comparer avec un voisin demande de la prudence. Il faut le même métier, la même taille, le même pays et les mêmes méthodes comptables. On utilise souvent la **médiane** du secteur : la moitié des entreprises fait mieux, l’autre moitié fait moins bien. Elle résiste mieux aux cas extrêmes que la moyenne.
+
+| Ratio de 2026 | Trois Cols | Médiane du secteur |
+| Valeur ajoutée ÷ ventes | 36,1 % | 31 % |
+| EBE ÷ ventes | 11,7 % | 9 % |
+| Personnel ÷ valeur ajoutée | 65,7 % | 68 % |
+| Jours de stock | 95 | 80 |
+
+Les données du secteur sont inventées pour l’exercice, comme elles vous seront données le jour de l’examen.
+
+? Que peut-on dire des Trois Cols face au secteur ?
++ La fromagerie gagne mieux sa vie que ses voisines, mais elle garde plus de stock
+~ Elle est moins rentable, car elle a plus de stock
+~ On ne peut rien dire sans connaître le nom des voisines
+> 11,7 % contre 9 % : la marge est forte. 95 jours contre 80 : le stock est lourd. Un affinage long explique peut-être les deux.
+
+## Le troisième miroir : la prévision
+
+Maialen avait prévu 13 200 k€ de ventes et 900 k€ d’investissement. Elle a vendu 13 800 et investi 1 900. Le premier écart réjouit. Le second explique une bonne partie du découvert.
+
+?! En 2024, une librairie vend 800 000 €. En 2025, 880 000 €. En 2026, 836 000 €. Calculez les deux taux de variation, puis le taux de variation total. Un ami affirme : « + 10 % puis − 5 %, donc + 5 % au total. » A-t-il raison ?
+> **2025.** (880 − 800) ÷ 800 = + 10 %.
+> **2026.** (836 − 880) ÷ 880 = − 5 %.
+> **Au total.** (836 − 800) ÷ 800 = + 4,5 %.
+> L’ami se trompe un peu. Les 5 % de baisse s’appliquent à 880, plus grand que 800. On multiplie les coefficients : 1,10 × 0,95 = 1,045.
+
+!retenir Un chiffre comparé devient une information. Une information expliquée devient un diagnostic.
+
+# Le compte de résultat, version 2025 | 1
+
+Mme Etcheverry a appris la comptabilité avec un vieux plan comptable aux coins mordus par un chien. « Méfie-toi de mes habitudes, dit-elle à Xan. Depuis 2025, on a déplacé des meubles. »
+
+## Trois étages
+
+| Étage | Produits | Charges |
+| **Exploitation** | Ventes, production stockée, subventions, reprises | Achats, salaires, taxes, dotations |
+| **Financier** | Intérêts reçus, dividendes reçus | Intérêts payés |
+| **Exceptionnel** | Ce qui vient d’un événement majeur et inhabituel | Idem |
+
+Sous ces trois étages, on retire la **participation des salariés** et l’**impôt sur les bénéfices**. Il reste le résultat net.
+
+## Ce qui a changé
+
+Le règlement de l’Autorité des normes comptables qui s’applique depuis les exercices ouverts le 1er janvier 2025 a modernisé le plan comptable. Trois changements comptent pour nous.
+
+| Sujet | Avant | Depuis 2025 |
+| Vente d’une machine | Résultat exceptionnel, comptes 775 et 675 | Exploitation, comptes 757 et 657 |
+| Part de subvention d’investissement | Compte 777, exceptionnel | Compte 747, exploitation |
+| Résultat exceptionnel | Large | Réservé aux événements majeurs et inhabituels |
+
+Une vente de vieux camion n’a rien d’exceptionnel : toutes les entreprises en changent. Une inondation qui détruit l’atelier, oui.
+
+? Où classe-t-on, en règle générale, l’indemnité d’assurance reçue après l’incendie total de l’usine ?
++ Dans le résultat exceptionnel, car l’événement est majeur et inhabituel
+~ Dans les ventes
+~ Dans les capitaux propres
+> Deux conditions : majeur **et** inhabituel. Un vol de deux palettes ne suffirait pas.
+
+## Le compte de résultat des Trois Cols
+
+| Produits, en k€ | 2025 | 2026 |
+| Ventes de marchandises | 1 200 | 1 320 |
+| Production vendue | 10 800 | 12 480 |
+| Production stockée | 240 | 720 |
+| Production immobilisée | 0 | 60 |
+| Subventions d’exploitation | 60 | 60 |
+| Part de subventions d’investissement | 20 | 20 |
+| Reprises de dépréciations | 10 | 30 |
+| Produits des cessions | 0 | 90 |
+| Produits financiers | 10 | 10 |
+
+| Charges, en k€ | 2025 | 2026 |
+| Achats de marchandises | 790 | 890 |
+| Variation du stock de marchandises | − 10 | − 20 |
+| Achats de lait et de matières | 5 180 | 6 420 |
+| Variation du stock de matières | − 20 | − 20 |
+| Autres achats et charges externes | 1 940 | 2 330 |
+| Impôts et taxes | 130 | 150 |
+| Salaires et cotisations | 2 870 | 3 270 |
+| Dotations aux amortissements | 620 | 700 |
+| Dotations aux dépréciations | 30 | 50 |
+| Autres charges de gestion | 20 | 20 |
+| Valeur comptable des biens cédés | 0 | 60 |
+| Intérêts | 120 | 170 |
+| Participation des salariés | 50 | 70 |
+| Impôt sur les bénéfices | 155 | 175 |
+
+Le résultat net est de 465 k€ en 2025 et de 525 k€ en 2026. Gardez ces deux tableaux sous la main : ils serviront pendant vingt chapitres.
+
+## Les signes qui font trébucher
+
+La **variation de stock** de marchandises ou de matières est une charge : stock de départ moins stock d’arrivée. Si le stock augmente, la variation est négative et réduit la charge. C’est logique : on n’a pas consommé tout ce que l’on a acheté.
+
+La **production stockée** est un produit : stock d’arrivée moins stock de départ. Si les caves se remplissent, elle est positive.
+
+? Le stock de lait et d’emballages passe de 160 à 180 k€. Comment apparaît cette variation ?
++ En charges, pour − 20
+~ En produits, pour + 20
+~ En charges, pour + 20
+> 160 − 180 = − 20. On a acheté 6 420, on a consommé 6 400.
+
+?! Une entreprise a acheté 500 k€ de farine. Son stock de farine passe de 60 à 45 k€. Son stock de biscuits passe de 80 à 110 k€. Quelle quantité de farine a-t-elle consommée, en euros ? Quelle est la production stockée ?
+> **Farine consommée.** 500 + (60 − 45) = 515 k€. Elle a utilisé ses achats et une partie de sa réserve.
+> **Production stockée.** 110 − 80 = + 30 k€. Des biscuits ont été fabriqués sans être encore vendus.
+
+!retenir Exploitation, financier, exceptionnel : trois étages. Depuis 2025, l’exceptionnel est vraiment exceptionnel.
+
+# La valeur ajoutée, une question de gestes | 1
+
+Peio pose sur la table un seau de lait et un fromage de huit mois. « Voilà mon métier, dit-il. Tout ce qu’il y a entre les deux. » Xan note : valeur ajoutée. Pour une fois, la définition sent bon.
+
+## Trois premiers soldes
+
+Les **soldes intermédiaires de gestion**, ou SIG, découpent le résultat en étapes.
+
+= Marge commerciale : Ventes de marchandises moins leur coût d’achat.
+= Production de l’exercice : Production vendue, stockée et immobilisée.
+
+| Étape | 2025 | 2026 |
+| Ventes de marchandises | 1 200 | 1 320 |
+| Coût d’achat des marchandises vendues | − 780 | − 870 |
+| **Marge commerciale** | 420 | 450 |
+| Production vendue | 10 800 | 12 480 |
+| Production stockée | 240 | 720 |
+| Production immobilisée | 0 | 60 |
+| **Production de l’exercice** | 11 040 | 13 260 |
+| Matières consommées | − 5 160 | − 6 400 |
+| Autres achats et charges externes | − 1 940 | − 2 330 |
+| **Valeur ajoutée** | 4 360 | 4 980 |
+
+La marge commerciale concerne la petite épicerie de la fromagerie : confitures de cerises noires, piment, jambon. On y revend sans transformer. La production concerne le fromage.
+
+## Le coût d’achat, sans se tromper
+
+Coût d’achat des marchandises vendues = achats + variation du stock. En 2026 : 890 − 20 = 870 k€.
+
+Le **taux de marge** commerciale rapporte la marge au coût d’achat : 450 ÷ 870 = 51,7 %. Le **taux de marque** la rapporte au prix de vente : 450 ÷ 1 320 = 34,1 %. Deux mots proches, deux dénominateurs. Le sujet précise souvent lequel il veut.
+
+## La production immobilisée, un cadeau à soi-même
+
+En 2026, l’équipe a construit elle-même des étagères en épicéa pour la nouvelle cave. Coût : 60 k€ de bois et d’heures. Ces charges ont déjà diminué le résultat. On ajoute donc 60 k€ en produits et l’on inscrit les étagères à l’actif. La dépense devient un investissement.
+
+## Ce que mesure la valeur ajoutée
+
+%barres Pour 100 € vendus par les Trois Cols en 2026 : Matières 46 € > Services extérieurs 17 € > Valeur ajoutée 36 €
+
+Le reste de l’addition vient des marchandises et des stocks. Retenez l’idée : sur 100 € vendus, la fromagerie crée 36 € de richesse. Le reste vient des bergers, de l’électricien et des transporteurs.
+
+Le **taux de valeur ajoutée**, valeur ajoutée ÷ chiffre d’affaires, dit combien l’entreprise fait elle-même. Un fabricant qui trait, fabrique, affine et livre a un taux élevé. Un simple négociant a un taux faible.
+
+? Une fromagerie décide de confier sa livraison à un transporteur au lieu d’employer deux chauffeurs. Que devient sa valeur ajoutée ?
++ Elle baisse, car une charge de personnel devient un service extérieur
+~ Elle augmente, car il y a moins de salaires
+~ Elle ne change pas
+> Le travail est maintenant fait par une autre entreprise. La richesse aussi.
+
+## Le commentaire
+
+!exemple [La phrase attendue]
+! La valeur ajoutée augmente de 14,2 %, presque comme les ventes, qui gagnent 15 %. Le lait a coûté plus cher, avec 24 % de matières consommées en plus. Mais une grande partie de ce lait repose en cave : la production stockée a triplé.
+
+?! Une menuiserie revend aussi des poignées de porte. Ventes de poignées : 90 k€. Achats de poignées : 60 k€. Stock de poignées : 12 au début, 10 à la fin. Fenêtres vendues : 700 k€. Stock de fenêtres : 40 au début, 25 à la fin. Bois consommé : 210 k€. Services extérieurs : 130 k€. Calculez la marge commerciale, la production et la valeur ajoutée.
+> **Coût d’achat des poignées vendues.** 60 + (12 − 10) = 62. **Marge commerciale.** 90 − 62 = 28 k€.
+> **Production.** 700 + (25 − 40) = 685 k€. On a vendu plus que l’on a fabriqué.
+> **Valeur ajoutée.** 28 + 685 − 210 − 130 = 373 k€.
+
+!retenir La valeur ajoutée, c’est ce qu’il y a entre le seau de lait et le fromage.
+
+# L’EBE, le moteur sans la carrosserie | 1
+
+M. Lafitte, le banquier, a une manie. Quand on lui parle du résultat net, il hoche la tête poliment. Quand on lui parle de l’EBE, il sort son stylo.
+
+## Le calcul
+
+| En k€ | 2025 | 2026 |
+| Valeur ajoutée | 4 360 | 4 980 |
+| Subventions d’exploitation | 60 | 60 |
+| Impôts et taxes | − 130 | − 150 |
+| Salaires et cotisations | − 2 870 | − 3 270 |
+| **Excédent brut d’exploitation** | 1 420 | 1 620 |
+
+= Excédent brut d’exploitation : Richesse que l’activité dégage avant les amortissements, les intérêts et l’impôt sur les bénéfices.
+
+S’il est négatif, on l’appelle **insuffisance brute d’exploitation**. L’activité ne paie même plus ses salaires. Aucun banquier ne sort son stylo.
+
+## Pourquoi les banquiers l’aiment
+
+L’EBE ne dépend pas de trois choix qui brouillent les comparaisons.
+
+| Choix de l’entreprise | Pourquoi l’EBE s’en moque |
+| La durée d’amortissement | Les dotations viennent après |
+| Emprunter ou non | Les intérêts viennent après |
+| Le régime fiscal | L’impôt vient après |
+
+Il compare donc deux métiers, pas deux façons de tenir les comptes.
+
+!attention [La subvention qui n’entre pas] La part de subvention d’investissement, compte 747, reste **hors** de l’EBE. Elle étale une aide reçue pour une machine. La subvention d’exploitation, elle, aide l’activité de tous les jours : elle entre dans l’EBE.
+
+## Trois ratios qui font parler l’EBE
+
+| Ratio | 2025 | 2026 | Question |
+| EBE ÷ chiffre d’affaires | 11,8 % | 11,7 % | Combien reste-t-il de chaque vente ? |
+| Personnel ÷ valeur ajoutée | 65,8 % | 65,7 % | Combien va aux salariés ? |
+| Intérêts ÷ EBE | 8,5 % | 10,5 % | Combien va aux banques ? |
+
+La marge ne bouge presque pas. Pour une entreprise qui grandit de 15 %, c’est une bonne nouvelle : elle n’a pas acheté ses ventes avec des remises.
+
+Mais la part des intérêts augmente. Le moteur est bon. La remorque devient lourde.
+
+? Une entreprise a un EBE élevé et un résultat net presque nul. Que peut-on soupçonner en premier ?
++ De lourds amortissements ou de lourds intérêts
+~ Des salaires trop élevés
+~ Des ventes trop faibles
+> Les salaires et les ventes sont déjà dans l’EBE. Ce qui sépare les deux soldes, ce sont surtout les machines, les dettes et l’impôt.
+
+## EBE et EBITDA
+
+Vous croiserez dans la presse le mot **EBITDA**. C’est un cousin anglo-saxon, calculé avec d’autres règles et souvent choisi par l’entreprise elle-même. Les deux se ressemblent, sans être identiques. Dans une copie du DCG, on écrit EBE.
+
+?! Deux auberges réalisent chacune 1 000 k€ de ventes. La première est propriétaire de ses murs : EBE 250, dotations 120, intérêts 60. La seconde loue les siens : EBE 130, dotations 20, aucun intérêt. Calculez leur résultat avant impôt. Laquelle est la meilleure ? L’EBE suffit-il ici ?
+> **Première auberge.** 250 − 120 − 60 = 70 k€.
+> **Seconde auberge.** 130 − 20 = 110 k€.
+> L’EBE désigne la première, le résultat désigne la seconde. Le loyer de la seconde a déjà réduit son EBE, alors que les murs de la première coûtent plus bas, en dotations et en intérêts.
+> **Conclusion.** L’EBE compare bien deux entreprises qui ont le même mode d’occupation. Sinon, il faut regarder plus loin, ou ajouter le loyer pour comparer.
+
+!retenir L’EBE juge le métier. Il se calcule avant les machines, les dettes et l’impôt.
+
+# De l’EBE au résultat net | 1
+
+L’EBE sort de l’atelier avec 1 620 k€ dans les poches. Il croise l’usure, le risque, le banquier, les salariés et l’État. Chacun lui serre la main. À l’arrivée, il lui reste 525.
+
+## La descente complète
+
+| En k€ | 2025 | 2026 |
+| **EBE** | 1 420 | 1 620 |
+| Reprises de dépréciations | 10 | 30 |
+| Part de subventions d’investissement | 20 | 20 |
+| Autres charges de gestion | − 20 | − 20 |
+| Produits des cessions | 0 | 90 |
+| Valeur comptable des biens cédés | 0 | − 60 |
+| Dotations aux amortissements | − 620 | − 700 |
+| Dotations aux dépréciations | − 30 | − 50 |
+| **Résultat d’exploitation** | 780 | 930 |
+| Produits financiers | 10 | 10 |
+| Intérêts | − 120 | − 170 |
+| **Résultat courant avant impôt** | 670 | 770 |
+| Participation des salariés | − 50 | − 70 |
+| Impôt sur les bénéfices | − 155 | − 175 |
+| **Résultat net** | 465 | 525 |
+
+## Ce que chaque étape raconte
+
+%flux Quatre questions, quatre soldes : EBE, le métier gagne-t-il ? > Résultat d’exploitation, même après l’usure ? > Résultat courant, même après la dette ? > Résultat net, que reste-t-il ?
+
+- Le **résultat d’exploitation** tient compte des machines et des risques. Il est le même que l’entreprise soit endettée ou non.
+- Le **résultat courant avant impôt** ajoute la politique financière.
+- Le **résultat net** appartient aux associés. Ils décideront de le garder ou de le partager.
+
+## Une cession bien lue
+
+En 2026, la fromagerie vend un camion 90 k€. Il valait encore 60 k€ dans les comptes. Elle gagne 30 k€ sur cette vente. Ce gain améliore le résultat d’exploitation, mais pas le métier. On le signale donc : sans lui, le résultat d’exploitation serait de 900 k€, soit + 15,4 % au lieu de + 19,2 %.
+
+? Le résultat d’exploitation passe de 780 à 930 k€. Quel commentaire est le plus juste ?
++ Il augmente de 19 %, dont une partie vient de la vente d’un camion
+~ Il augmente de 19 % grâce aux intérêts
+~ Il augmente de 19 % grâce à la participation
+> Les intérêts et la participation sont calculés après. La cession, elle, est bien dedans.
+
+## La participation et l’impôt
+
+La **participation** est un droit des salariés à une part du bénéfice. Elle est obligatoire à partir de cinquante salariés, sous conditions. Elle se déduit du bénéfice imposable.
+
+Vérifions 2026 : (770 − 70) × 25 % = 175 k€ d’impôt. Puis 770 − 70 − 175 = 525 k€.
+
+!attention [Dans la vraie vie] L’impôt ne se calcule pas exactement sur le résultat comptable. Il faut réintégrer et déduire certains montants, comme on l’apprend en droit fiscal. Les sujets de finance simplifient presque toujours.
+
+?! Voici les soldes d’une société d’ambulances, en k€ : valeur ajoutée 900, taxes 40, personnel 700, dotations 90, intérêts 30, produits financiers 5. Une ambulance a été vendue 20, sa valeur comptable était de 26. Pas de participation, impôt de 25 %. Descendez jusqu’au résultat net et commentez en une phrase.
+> **EBE.** 900 − 40 − 700 = 160.
+> **Résultat d’exploitation.** 160 − 90 + 20 − 26 = 64.
+> **Résultat courant.** 64 + 5 − 30 = 39.
+> **Impôt.** 9,75. **Résultat net.** 29,25 k€.
+> **Commentaire.** Sur 160 k€ gagnés par le métier, l’usure des véhicules en prend plus de la moitié : le renouvellement du parc est le vrai sujet de cette entreprise.
+
+!retenir Descendez l’escalier marche par marche. À chaque marche, demandez qui vient de se servir.
+
+# Ranger autrement pour mieux comparer | 1
+
+La Coopérative du Baztan, une concurrente, possède toutes ses machines. Les Trois Cols louent leur ligne d’emballage en crédit-bail. Xan compare leurs EBE et s’étonne. Mme Etcheverry range ses lunettes : « Tu compares une armoire rangée et une armoire en désordre. Range d’abord. »
+
+## Pourquoi retraiter ?
+
+Le plan comptable classe les charges selon leur **nature juridique**. L’analyste, lui, regarde leur **rôle économique**. Quand les deux ne disent pas la même chose, il déplace la ligne.
+
+Trois retraitements sont au programme.
+
+| Élément | Rangement comptable | Rangement de l’analyste |
+| Crédit-bail | Service extérieur | Amortissement et intérêts |
+| Personnel intérimaire | Service extérieur | Personnel |
+| Participation | Après le résultat courant | Personnel |
+
+## Le crédit-bail
+
+La ligne d’emballage valait 300 k€ à la signature. La redevance est de 72 k€ par an. Si l’on avait emprunté pour l’acheter, on aurait un amortissement et des intérêts.
+
+- Amortissement : 300 ÷ 5 ans = **60 k€**.
+- Intérêts : 72 − 60 = **12 k€**.
+
+La valeur ajoutée et l’EBE augmentent de 72. Le résultat d’exploitation augmente de 12. Le résultat courant ne bouge pas.
+
+## L’intérim
+
+En 2026, la fromagerie a payé 210 k€ d’intérim, contre 90 un an plus tôt. Ces affineurs d’été travaillent comme les autres. On les ajoute au personnel : la valeur ajoutée monte de 210, l’EBE ne change pas.
+
+## La participation
+
+C’est un revenu du travail. On la remonte dans le personnel. L’EBE, le résultat d’exploitation et le résultat courant baissent de 70.
+
+## Avant et après
+
+| Solde, en k€ | 2025 | 2025 retraité | 2026 | 2026 retraité |
+| Valeur ajoutée | 4 360 | 4 522 | 4 980 | 5 262 |
+| EBE | 1 420 | 1 442 | 1 620 | 1 622 |
+| Résultat d’exploitation | 780 | 742 | 930 | 872 |
+| Résultat net | 465 | 465 | 525 | 525 |
+
+La dernière ligne ne change jamais. C’est votre meilleure vérification.
+
+? L’EBE de 2026 ne change presque pas après retraitement. Pourquoi ?
++ Le crédit-bail l’augmente de 72 et la participation le baisse de 70
+~ Parce qu’il n’y a aucun retraitement
+~ Parce que l’intérim s’annule avec le crédit-bail
+> L’intérim ne joue pas sur l’EBE. Deux corrections contraires se compensent presque.
+
+## Et dans le bilan ?
+
+Un crédit-bail est aussi une dette cachée. On ajoute la valeur du bien aux immobilisations et le capital restant dû aux dettes financières. Le détail est dans l’annexe. Un banquier le fait toujours.
+
+!exemple [La phrase attendue]
+! Après retraitement, la valeur ajoutée des Trois Cols atteint 38,1 % des ventes. Le recours à l’intérim a plus que doublé : la fromagerie a répondu à la demande avec des renforts, sans encore embaucher.
+
+?! Une société de nettoyage industriel a une valeur ajoutée de 2 000 k€, un EBE de 300 et un résultat d’exploitation de 180. Elle paie 50 de crédit-bail, dont 42 d’amortissement, 160 d’intérim et 30 de participation. Calculez les trois soldes retraités.
+> **Valeur ajoutée.** 2 000 + 50 + 160 = 2 210 k€.
+> **EBE.** 300 + 50 − 30 = 320 k€. L’intérim ajoute 160 puis retire 160.
+> **Résultat d’exploitation.** 180 + 50 − 42 − 30 = 158 k€. Les intérêts de 8 partent dans le résultat financier.
+
+!retenir Même entreprise, autres étagères. Seul le résultat net ne change pas de place.
+
+# Qui mange le gâteau ? | 1
+
+Maialen réunit l’équipe sous le grand hêtre. Un affineur demande : « On a créé cinq millions de richesse. Elle est où ? » La question est excellente. Elle mérite un vrai gâteau, avec des parts honnêtes.
+
+## Cinq invités
+
+La valeur ajoutée retraitée de 2026 est de 5 262 k€. Avec les autres produits, elle se partage entre cinq invités.
+
+| Invité | Ce qu’il reçoit | 2026, en k€ |
+| Les salariés | Salaires, cotisations, intérim, participation | 3 550 |
+| L’État et les collectivités | Impôts et taxes, impôt sur les bénéfices | 325 |
+| Les prêteurs | Intérêts, y compris ceux du crédit-bail | 182 |
+| Les associés | Dividendes | 225 |
+| L’entreprise | Ce qui reste pour investir et durer | 980 |
+
+%barres Partage de la valeur ajoutée retraitée en 2026 : Salariés 67,5 % > Entreprise 18,6 % > État 6,2 % > Associés 4,3 % > Prêteurs 3,5 %
+
+La part de l’entreprise est calculée par différence, pour arriver à 5 262.
+
+## Comment lire ce partage
+
+%matrice Quatre situations : Salariés en hausse, activité en hausse = On embauche pour grandir > Salariés en hausse, activité en baisse = Les coûts ne suivent plus > Prêteurs en hausse = La dette prend de la place > Entreprise en baisse = On prépare mal la suite
+
+En 2025, les salariés recevaient 66,6 % de la valeur ajoutée retraitée. En 2026, 67,5 %. La part des prêteurs passe de 2,9 % à 3,5 %. Rien d’alarmant, mais les deux flèches montent.
+
+? Une entreprise distribue 95 % de sa valeur ajoutée à ses salariés. Quel est le premier danger ?
++ Il ne reste presque rien pour renouveler les machines et payer les dettes
+~ Les salariés gagnent trop
+~ L’État reçoit trop
+> Une part élevée est normale dans les services. À 95 %, le renouvellement devient impossible.
+
+## La productivité
+
+Combien de richesse chaque personne crée-t-elle ? On divise la valeur ajoutée par l’effectif. Avec 74 personnes en 2025 et 81 en 2026, intérimaires compris :
+
+| Mesure | 2025 | 2026 |
+| Valeur ajoutée retraitée par personne | 61,1 k€ | 65,0 k€ |
+| Coût moyen par personne | 40,7 k€ | 43,8 k€ |
+
+La richesse par personne augmente de 6,3 %, son coût de 7,7 %. Les deux avancent à peu près ensemble. Il faudra surveiller la suite.
+
+!attention [Un chiffre à manier doucement] La productivité dépend aussi des machines, du lait et de la météo. Elle ne juge jamais une personne.
+
+!luxembourg Au Luxembourg, les cotisations patronales sont plus faibles qu’en France et le salaire suit un indice des prix. Deux entreprises identiques, de chaque côté de la frontière, montrent donc un partage différent. Comparez d’abord les règles, ensuite les ratios.
+
+?! Une agence de graphisme a une valeur ajoutée de 600 k€. Le personnel coûte 450, les taxes 20, les intérêts 10, l’impôt 18, les dividendes 60. Calculez la part de chacun et celle de l’entreprise. Que conseillez-vous si trois ordinateurs sur quatre ont six ans ?
+> **Salariés.** 75 %. **État.** 38 ÷ 600 = 6,3 %. **Prêteurs.** 1,7 %. **Associés.** 10 %.
+> **Entreprise.** 600 − 450 − 38 − 10 − 60 = 42 k€, soit 7 %.
+> **Conseil.** Les associés reçoivent plus que l’entreprise elle-même. Avec un matériel vieillissant, mieux vaut réduire le dividende une année et renouveler les ordinateurs.
+
+!retenir La valeur ajoutée est un gâteau partagé. Une entreprise qui ne garde rien pour elle ne fera pas de gâteau demain.
+
+# La capacité d’autofinancement | 1
+
+« Si nous avons gagné 525 000 €, dit Xan, on peut acheter pour 525 000 € de cuves. » Mme Etcheverry sourit. « Tu oublies que l’usure ne se paie pas. Personne ne m’a jamais envoyé de facture d’amortissement. »
+
+## Deux familles de charges et de produits
+
+| Famille | Charges | Produits |
+| Avec un mouvement d’argent | Lait, salaires, intérêts, impôt | Ventes, subventions d’exploitation |
+| Seulement calculée | Dotations | Reprises, part de subvention d’investissement |
+
+La **capacité d’autofinancement**, ou CAF, garde la première famille. Elle met aussi de côté les ventes de machines, qui appartiennent à l’investissement.
+
+= Capacité d’autofinancement : Argent que l’activité de l’année peut laisser à l’entreprise, une fois tout le monde payé.
+
+## Première méthode : partir du bas
+
+| En k€ | 2025 | 2026 |
+| Résultat net | 465 | 525 |
+| Dotations aux amortissements | + 620 | + 700 |
+| Dotations aux dépréciations | + 30 | + 50 |
+| Reprises | − 10 | − 30 |
+| Part de subventions d’investissement | − 20 | − 20 |
+| Valeur comptable des biens cédés | 0 | + 60 |
+| Produits des cessions | 0 | − 90 |
+| **CAF** | 1 085 | 1 195 |
+
+On **ajoute** ce qui avait diminué le résultat sans sortir d’argent. On **retire** ce qui l’avait augmenté sans en faire entrer.
+
+## Seconde méthode : partir du haut
+
+| En k€ | 2025 | 2026 |
+| EBE | 1 420 | 1 620 |
+| Autres charges de gestion | − 20 | − 20 |
+| Produits financiers | + 10 | + 10 |
+| Intérêts | − 120 | − 170 |
+| Participation | − 50 | − 70 |
+| Impôt sur les bénéfices | − 155 | − 175 |
+| **CAF** | 1 085 | 1 195 |
+
+Même résultat. Si vos deux totaux diffèrent, cherchez d’abord la cession, puis la part de subvention. Ce sont les deux coupables habituels.
+
+? Pourquoi retire-t-on la part de subvention d’investissement de 20 k€ ?
++ L’argent de la subvention a été reçu une seule fois, lors de l’achat de la machine
+~ Parce que l’État va la reprendre
+~ Parce qu’elle appartient aux salariés
+> On étale l’aide sur plusieurs années dans le résultat. Mais la caisse, elle, l’a déjà vue passer.
+
+## Pour quoi faire ?
+
+%flux À quoi sert la CAF ? : Remplacer les machines > Rembourser les emprunts > Verser des dividendes > Grandir > Garder une réserve
+
+Aux Trois Cols, en 2026, la CAF de 1 195 k€ doit payer 640 k€ de remboursements et 225 k€ de dividendes. Il reste 330 k€ pour investir. Or on a investi 1 900 k€. On comprend déjà beaucoup de choses.
+
+## L’autofinancement
+
+**Autofinancement = CAF − dividendes versés** = 1 195 − 225 = 970 k€. C’est l’argent que l’entreprise garde vraiment chez elle.
+
+!attention [Possible n’est pas encaissé] La CAF suppose que tout le monde a payé. Si les clients traînent et si les caves se remplissent, une partie de cette CAF reste coincée. C’est toute l’histoire du besoin en fonds de roulement, quelques chapitres plus loin.
+
+?! Une salle d’escalade a un résultat net de 34 k€. Dotations : 76. Reprise d’une provision pour litige : 9. Vente d’un vieux mur : 14, valeur comptable 5. Part de subvention : 6. Calculez la CAF. Elle doit rembourser 58 k€ d’emprunt et voudrait un mur de 60 k€. Que lui dites-vous ?
+> **CAF.** 34 + 76 − 9 + 5 − 14 − 6 = 86 k€.
+> **Après le remboursement.** 86 − 58 = 28 k€.
+> Le mur coûte 60 k€ : il manque 32 k€, moins les 14 k€ de la vente, soit 18 k€. Un petit emprunt ou une aide locale peut suffire. Sans oublier de garder de quoi payer les salaires d’août, quand les grimpeurs sont en montagne.
+
+!retenir Bénéfice + usure = argent possible. Deux méthodes, un seul total.
+
+# EBE ou CAF ? Le duel préféré du jury | 1
+
+Lors du dernier examen, Xan a écrit : « L’EBE et la CAF, c’est à peu près pareil. » Il a gardé la copie. Elle est encadrée au-dessus de son bureau, avec la note.
+
+## Même famille, autre métier
+
+| Point | EBE | CAF |
+| Ce qu’il mesure | La performance du métier | Les moyens que l’entreprise peut dégager |
+| Avant ou après la dette ? | Avant | Après |
+| Avant ou après l’impôt ? | Avant | Après |
+| Il aide à… | Comparer deux entreprises du même métier | Décider combien investir ou rembourser |
+| Le lecteur type | Un analyste du secteur | Un banquier, un dirigeant |
+
+%flux Du premier au second : EBE de 1 620 > Moins les intérêts > Moins la participation > Moins l’impôt > CAF de 1 195
+
+Le chemin de l’un à l’autre raconte la vie de l’entreprise : 425 k€ partent vers les banques, les salariés et l’État.
+
+## La réponse modèle
+
+Quand un sujet demande « Distinguez l’EBE et la CAF », il attend quatre choses : deux définitions, un lien et une utilité.
+
+!exemple [En six lignes]
+! L’EBE est le résultat que l’activité dégage avant les amortissements, les intérêts et l’impôt. Il juge la performance du métier et permet de comparer des entreprises aux financements différents.
+! La CAF est l’argent potentiel qui reste après les charges payées, y compris les intérêts et l’impôt. Elle mesure ce que l’entreprise peut consacrer à l’investissement, au remboursement et aux dividendes.
+! On passe de l’un à l’autre en retirant de l’EBE les autres charges décaissables. Une entreprise très endettée peut donc avoir un bon EBE et une petite CAF.
+
+## Deux entreprises, un seul EBE
+
+| En k€ | Sans dette | Très endettée |
+| EBE | 1 000 | 1 000 |
+| Dotations | − 400 | − 400 |
+| Intérêts | 0 | − 300 |
+| Impôt, 25 % | − 150 | − 75 |
+| **Résultat net** | 450 | 225 |
+| **CAF** | 850 | 625 |
+
+Le métier est aussi bon chez l’une que chez l’autre. Mais la seconde a 225 k€ de moins pour préparer l’avenir.
+
+? Deux entreprises ont le même EBE. La première a une CAF bien plus faible. Quelle est l’explication la plus probable ?
++ Elle paie plus d’intérêts ou plus d’impôt
+~ Elle a plus d’amortissements
+~ Elle vend moins
+> Les amortissements n’agissent sur la CAF que par l’impôt. Et ils l’améliorent un peu, car ils le réduisent.
+
+## Un détail qui rapporte des points
+
+Les amortissements ne coûtent pas d’argent, mais ils font **économiser de l’impôt**. Avec 100 k€ de dotations en plus, le bénéfice baisse de 100, l’impôt baisse de 25, et la CAF augmente de 25. Étrange ? Non. L’entreprise a payé la machine le premier jour. Elle récupère une partie de cette dépense, chaque année, en impôt.
+
+?! Reprenez l’entreprise sans dette du tableau. Ses dotations passent de 400 à 600 k€, tout le reste est identique. Calculez le nouveau résultat net et la nouvelle CAF, puis expliquez la surprise à un dirigeant.
+> **Résultat avant impôt.** 1 000 − 600 = 400. **Impôt.** 100. **Résultat net.** 300 k€, au lieu de 450.
+> **CAF.** 300 + 600 = 900 k€, au lieu de 850.
+> **Explication.** Le bénéfice baisse de 150 k€, mais l’argent disponible augmente de 50 k€, car l’entreprise paie 50 k€ d’impôt en moins. Un bénéfice plus petit n’est pas toujours une mauvaise nouvelle pour la caisse.
+
+!retenir L’EBE juge le métier. La CAF juge les moyens. Entre les deux se glissent la banque, les salariés et l’État.
+
+# Raconter une activité en dix lignes | 1
+
+« Tes calculs sont justes, dit Mme Etcheverry en rendant la feuille. Mais je m’endors à la troisième ligne. » Xan proteste : il y a pourtant dix-sept ratios. « Justement. »
+
+## Trier avant d’écrire
+
+Sur dix-sept ratios, quatre ou cinq racontent l’histoire. Les autres la confirment. On garde un chiffre s’il répond oui à une de ces questions.
+
+- Bouge-t-il beaucoup ?
+- S’éloigne-t-il du secteur ?
+- Explique-t-il un autre chiffre ?
+- Appelle-t-il une décision ?
+
+## Le plan en trois paragraphes
+
+%flux Dix lignes suffisent : La croissance > La marge et ses causes > La conclusion et la question suivante
+
+| Paragraphe | Contenu | Mots utiles |
+| La croissance | Ventes et valeur ajoutée, avec leur vitesse | « plus vite que », « grâce à » |
+| La marge | EBE, personnel, matières | « car », « malgré », « tandis que » |
+| La suite | Ce que cela annonce | « reste à vérifier », « en revanche » |
+
+## Le commentaire des Trois Cols
+
+!exemple [Un commentaire complet]
+! **Une forte croissance.** En 2026, les ventes atteignent 13,8 M€, soit 15 % de plus en un an. La valeur ajoutée suit à 14 %. La fromagerie garde donc la richesse qu’elle crée, malgré un lait plus cher.
+! **Une marge solide.** L’EBE représente 11,7 % des ventes, contre 9 % dans le secteur. Il progresse au même rythme que l’activité. Les salariés reçoivent environ les deux tiers de la valeur ajoutée, une part stable. En revanche, le recours à l’intérim a plus que doublé.
+! **Un point à surveiller.** Le résultat net augmente de 13 %, un peu moins que les ventes, car les intérêts gagnent 42 %. La dette grandit plus vite que l’activité. L’analyse du bilan devra dire pourquoi.
+
+Comptez les chiffres : moins d’une douzaine. Comptez les « car », « malgré » et « en revanche » : c’est eux qui font le travail.
+
+## Les phrases à bannir
+
+| À éviter | Pourquoi | À écrire |
+| « On constate que l’EBE est de 1 620. » | Le lecteur sait lire | « L’EBE suit les ventes : la marge tient bon. » |
+| « Le ratio est bon. » | Par rapport à quoi ? | « Il dépasse la médiane du secteur de 2,7 points. » |
+| « Il y a une hausse. » | De combien, et pourquoi ? | « La hausse de 24 % des matières vient du lait. » |
+| « L’entreprise doit s’améliorer. » | Comment ? | « Elle peut négocier le prix du lait sur deux ans. » |
+
+? Quelle phrase mérite le plus de points ?
++ « Les intérêts gagnent 42 %, car la fromagerie a emprunté et utilise son découvert »
+~ « Les intérêts passent de 120 à 170 »
+~ « Les intérêts sont élevés »
+> Elle donne un rythme et une cause. Il ne manque qu’une conséquence.
+
+?! Une entreprise de déménagement présente : ventes + 2 %, valeur ajoutée − 4 %, EBE − 30 %, personnel ÷ valeur ajoutée de 78 à 84 %, carburant et sous-traitance + 15 %. Rédigez cinq lignes.
+> L’activité progresse à peine, de 2 %, alors que le carburant et la sous-traitance bondissent de 15 %. La valeur ajoutée recule donc de 4 %.
+> Les salaires, eux, n’ont pas baissé : ils absorbent désormais 84 % de la richesse créée, contre 78 %. L’EBE chute de 30 %.
+> L’entreprise travaille autant et gagne beaucoup moins. Il faut chercher si les prix peuvent suivre le carburant, et si les camions roulent pleins.
+
+!retenir Peu de chiffres, beaucoup de liens. Un commentaire se juge à ses « car ».
+
+# Deux sortes de charges | 1
+
+En février, la neige bloque la route. Pas un camion, pas un client pendant dix jours. Le lait n’est pas ramassé, donc pas payé. Mais l’électricité des caves tourne, et le loyer du magasin tombe. Xan découvre la différence entre une charge **variable** et une charge **fixe**, en après-ski.
+
+## La séparation
+
+= Charge variable : Charge qui augmente ou diminue avec l’activité.
+= Charge fixe : Charge qui reste la même, dans certaines limites, quel que soit le niveau d’activité.
+
+| Plutôt variable | Plutôt fixe |
+| Lait, sel, présure | Loyer du magasin |
+| Emballages, transport | Amortissement des caves |
+| Commissions des vendeurs | Salaires des permanents |
+| Intérim d’été | Assurances, logiciels |
+
+Certaines charges sont **mixtes**, comme l’électricité : un abonnement fixe et une consommation variable.
+
+!attention [Fixe, mais pas éternelle] Les charges fixes ne le sont que jusqu’à un certain volume. Au-delà de quatorze mille meules, il faudra une cave de plus. Les charges fixes sautent alors d’une marche.
+
+## Le compte de résultat différentiel
+
+Il range les charges selon leur comportement, pas selon leur nature.
+
+| En k€ | 2025 | 2026 | En % des ventes de 2026 |
+| Chiffre d’affaires | 12 000 | 13 800 | 100 % |
+| Charges variables | − 7 200 | − 8 280 | 60 % |
+| **Marge sur coût variable** | 4 800 | 5 520 | 40 % |
+| Charges fixes nettes | − 4 020 | − 4 590 | 33,3 % |
+| **Résultat d’exploitation** | 780 | 930 | 6,7 % |
+
+= Marge sur coût variable : Chiffre d’affaires moins charges variables.
+
+Pour simplifier, la production mise en cave et les autres produits sont ici réunis avec les charges, qui deviennent « nettes ». Un sujet d’examen vous donnera toujours la répartition.
+
+## La marge de chaque euro
+
+Le **taux de marge sur coût variable** est de 40 %. Chaque euro vendu laisse 40 centimes pour payer les charges fixes. Une fois ces charges payées, les 40 centimes deviennent du bénéfice.
+
+? Les ventes augmentent de 500 k€, sans nouvelle charge fixe. De combien augmente le résultat d’exploitation ?
++ 200 k€
+~ 500 k€
+~ 33,5 k€
+> 500 × 40 % = 200. Les 6,7 % du tableau tiennent compte des charges fixes, qui sont déjà payées.
+
+## Les charges fixes ont bougé
+
+De 4 020 à 4 590 k€ : + 14 %. Des charges fixes qui montent autant que les ventes, voilà un paradoxe. La fromagerie a ajouté une cave, des machines et deux permanents. Ces charges sont fixes **maintenant**, à leur nouveau niveau.
+
+?! Une laverie automatique encaisse 96 k€ par an. L’eau, la lessive et l’électricité des machines coûtent 24 k€ et suivent les lavages. Le loyer, l’assurance, l’entretien et l’amortissement coûtent 58 k€. Établissez le compte de résultat différentiel. Le propriétaire veut baisser ses prix de 10 % en espérant 10 % de lavages en plus. Qu’en pensez-vous ?
+> **Aujourd’hui.** Marge : 96 − 24 = 72 k€, soit 75 %. Résultat : 72 − 58 = 14 k€.
+> **Après la baisse.** Recettes : 96 × 0,9 × 1,1 = 95,04. Charges variables : 24 × 1,1 = 26,4. Marge : 68,64. Résultat : 10,64 k€.
+> **Avis.** Le résultat baisserait de 3,4 k€. Il faudrait beaucoup plus de lavages pour compenser. Mieux vaut chercher des clients aux heures creuses.
+
+!retenir Les charges variables suivent la vente. Les charges fixes suivent le calendrier.
+
+# Le seuil de rentabilité, ou la ligne de flottaison | 1
+
+Un bateau flotte ou coule. Entre les deux, il y a une ligne peinte sur la coque. Pour une entreprise, cette ligne s’appelle le seuil de rentabilité. Maialen veut savoir à quelle distance se trouve l’eau.
+
+## Le calcul
+
+Au seuil, la marge sur coût variable paie exactement les charges fixes. Le résultat est nul.
+
+**Seuil = charges fixes ÷ taux de marge sur coût variable.**
+
+- En 2025 : 4 020 ÷ 0,40 = 10 050 k€.
+- En 2026 : 4 590 ÷ 0,40 = 11 475 k€.
+
+Pour un seul produit, on divise les charges fixes par la marge **unitaire** : on obtient un nombre de fromages.
+
+%courbes À partir de quand gagne-t-on de l’argent ? :: k€
+| Ventes | Marge sur coût variable | Charges fixes |
+| 0 | 0 | 4 590 |
+| 5000 | 2 000 | 4 590 |
+| 10000 | 4 000 | 4 590 |
+| 11475 | 4 590 | 4 590 |
+| 13800 | 5 520 | 4 590 |
+| 15000 | 6 000 | 4 590 |
+! 11475 :: Seuil : 11 475 k€
+
+## La marge de sécurité
+
+| Mesure | Calcul en 2026 | Résultat |
+| Marge de sécurité | 13 800 − 11 475 | 2 325 k€ |
+| Indice de sécurité | 2 325 ÷ 13 800 | 16,8 % |
+
+Les ventes peuvent baisser de 16,8 % avant que l’exploitation perde de l’argent. En 2025, c’était 16,3 %. La coque s’est légèrement relevée.
+
+## Le point mort, une date
+
+Si les ventes sont **régulières** : 11 475 ÷ 13 800 × 365 = 303,5 jours. Le seuil est atteint le 31 octobre.
+
+Mais les fêtes de fin d’année pèsent lourd. Regardons les trimestres.
+
+| Trimestre | Ventes | Marge de la période | Marge cumulée |
+| 1 | 2 900 | 1 160 | 1 160 |
+| 2 | 3 000 | 1 200 | 2 360 |
+| 3 | 3 500 | 1 400 | 3 760 |
+| 4 | 4 400 | 1 760 | 5 520 |
+
+Il faut 4 590. Fin septembre, il manque 4 590 − 3 760 = 830. Le quatrième trimestre apporte 1 760 en 92 jours. Il faut donc 830 ÷ 1 760 × 92 = 43,4 jours. Le point mort tombe le **13 novembre**, et non le 31 octobre.
+
+!attention [Régulier ou saisonnier ?] La question du calendrier revient souvent à l’examen. Si le sujet donne des ventes par mois ou par trimestre, le calcul simple est faux.
+
+? En 2027, Maialen embauche un commercial : 80 k€ de charges fixes en plus. De combien monte le seuil ?
++ 200 k€
+~ 80 k€
+~ 32 k€
+> 80 ÷ 0,40 = 200. Le commercial doit rapporter au moins 200 k€ de ventes nouvelles pour se payer lui-même.
+
+## Les limites du modèle
+
+- Le taux de marge n’est pas toujours stable : les gros volumes donnent des remises.
+- Les charges fixes sautent par paliers.
+- Avec plusieurs produits, le seuil dépend du mélange des ventes.
+
+?! Un food truck vend des sandwichs 9 €. Pain, garniture et emballage : 3,60 €. Charges fixes : 5 130 € par mois. Il travaille 22 jours par mois. Combien de sandwichs par mois et par jour pour ne rien perdre ? Et pour gagner 2 700 € ?
+> **Marge par sandwich.** 9 − 3,60 = 5,40 €.
+> **Seuil.** 5 130 ÷ 5,40 = 950 sandwichs par mois, soit environ 43 par jour.
+> **Pour 2 700 €.** (5 130 + 2 700) ÷ 5,40 = 1 450 sandwichs, soit environ 66 par jour.
+> **Phrase.** Entre survivre et vivre, il y a 23 sandwichs par jour. Une rue passante fait toute la différence.
+
+!retenir Au-dessous du seuil, chaque vente réduit la perte. Au-dessus, chaque vente fabrique du bénéfice.
+
+# Le risque d’exploitation | 1
+
+Deux fromagers, même résultat. Le premier loue tout et paie ses vendeurs à la commission. Le second possède ses caves, ses camions et son magasin. Arrive une mauvaise année. Le premier fait la grimace. Le second fait faillite.
+
+## La même vague, deux bateaux
+
+| En k€ | Le léger | Le lourd |
+| Chiffre d’affaires | 1 000 | 1 000 |
+| Charges variables | 800 | 300 |
+| **Marge sur coût variable** | 200 | 700 |
+| Charges fixes | 100 | 600 |
+| **Résultat** | 100 | 100 |
+| Résultat si les ventes baissent de 20 % | 60 | − 40 |
+| Résultat si les ventes montent de 20 % | 140 | 240 |
+
+Le lourd gagne plus quand tout va bien, et perd plus quand tout va mal. C’est l’effet des charges fixes.
+
+## Le levier d’exploitation
+
+**Levier = marge sur coût variable ÷ résultat d’exploitation.**
+
+- Le léger : 200 ÷ 100 = 2. Une baisse de 1 % des ventes réduit le résultat de 2 %.
+- Le lourd : 700 ÷ 100 = 7. La même baisse le réduit de 7 %.
+- Les Trois Cols : 5 520 ÷ 930 = 5,9.
+
+= Levier d’exploitation : Variation du résultat d’exploitation, en %, quand les ventes varient de 1 %.
+
+? Les ventes des Trois Cols baissent de 10 %. Que devient environ le résultat d’exploitation ?
++ Il baisse de 59 %, soit environ 378 k€
+~ Il baisse de 10 %, soit 837 k€
+~ Il devient négatif
+> 1 380 × 40 % = 552 k€ de marge en moins. 930 − 552 = 378.
+
+## Un lien à connaître
+
+Le levier est l’**inverse** de l’indice de sécurité : 1 ÷ 16,85 % = 5,9. Plus on est près du seuil, plus le résultat s’agite. À un euro du seuil, une minuscule vente en plus double le bénéfice. C’est spectaculaire, et inutile.
+
+## Réduire le risque
+
+%matrice Quatre moyens d’alléger le bateau : Louer = Un loyer se rend plus vite qu’une cave > Sous-traiter = Une charge fixe devient variable > Varier les produits = Tous ne baissent pas en même temps > Signer des contrats longs = Les ventes deviennent moins incertaines
+
+Chaque moyen a un prix. Le sous-traitant prend sa marge. Le loyer dure toujours. Un contrat long empêche de monter ses prix.
+
+!scene [Dans la cave numéro 3]
+! « On pourrait faire affiner une partie chez un voisin », propose Maialen. Peio caresse une meule. « Et si le voisin affine mal ? » Le risque financier baisse. Le risque de qualité augmente. Un bon diagnostic parle des deux.
+
+?! Un théâtre a 400 k€ de recettes, 80 k€ de charges variables et 290 k€ de charges fixes. Calculez son levier et son indice de sécurité. La ville annonce des travaux devant l’entrée : − 12 % de spectateurs. Que devient le résultat ?
+> **Marge.** 320 k€. **Résultat.** 30 k€. **Levier.** 320 ÷ 30 = 10,7.
+> **Seuil.** 290 ÷ 0,80 = 362,5 k€. **Indice de sécurité.** 37,5 ÷ 400 = 9,4 %.
+> **Avec − 12 %.** 30 − 48 × 0,80 = 30 − 38,4 = − 8,4 k€.
+> **Conclusion.** La baisse dépasse l’indice de sécurité, donc le théâtre passe en perte. Il peut demander une compensation à la ville, ou jouer ailleurs pendant les travaux.
+
+!retenir Les charges fixes sont un ressort : elles renvoient plus loin, dans les deux sens.
+
+# Profitable ou rentable ? | 1
+
+Un bijoutier vend une bague par semaine et gagne 1 000 € dessus. Un épicier vend mille yaourts par semaine et gagne 10 centimes sur chacun. Qui place le mieux son argent ? Impossible de le dire. Il manque un chiffre.
+
+## Deux questions différentes
+
+| | Profitabilité | Rentabilité |
+| Compare le résultat… | Aux ventes | À l’argent investi |
+| Question | Que reste-t-il de 100 € vendus ? | Que rapportent 100 € placés ici ? |
+| Aux Trois Cols, en 2026 | 525 ÷ 13 800 = 3,8 % | 525 ÷ 5 040 = 10,4 % |
+
+= Profitabilité : Résultat comparé au chiffre d’affaires.
+= Rentabilité : Résultat comparé aux capitaux investis.
+
+## Le lien entre les deux : la vitesse
+
+Le bijoutier a 200 000 € de bijoux en vitrine. L’épicier a 4 000 € de yaourts, vendus et rachetés chaque semaine. La marge de l’épicier est minuscule, mais son argent fait cinquante voyages par an.
+
+**Rentabilité économique = marge × rotation.**
+
+- La **marge** : résultat d’exploitation après impôt ÷ chiffre d’affaires.
+- La **rotation** : chiffre d’affaires ÷ capitaux investis.
+
+| Trois Cols | 2025 | 2026 |
+| Marge après impôt | 4,88 % | 5,05 % |
+| Rotation des capitaux | 1,36 | 1,35 |
+| **Rentabilité économique** | 6,6 % | 6,8 % |
+
+Chaque euro investi produit 1,35 € de ventes, et chaque euro vendu laisse 5 centimes.
+
+## Deux stratégies, une rentabilité
+
+%matrice Marge et rotation : Forte marge, rotation lente = La bijouterie > Faible marge, rotation rapide = Le supermarché > Les deux fortes = Le rêve, vite copié > Les deux faibles = Le début des ennuis
+
+Pour améliorer sa rentabilité, une entreprise a donc deux pédales : gagner plus sur chaque vente, ou faire tourner plus vite l’argent investi. On oublie souvent la seconde. Réduire un stock améliore la rentabilité sans vendre un gramme de plus.
+
+? Une chaîne de supermarchés a une marge de 2 % et une rotation de 6. Une joaillerie a une marge de 15 % et une rotation de 0,8. Laquelle a la meilleure rentabilité économique ?
++ Les deux font 12 %
+~ La joaillerie, car 15 est plus grand que 2
+~ Le supermarché, car il tourne plus vite
+> 2 × 6 = 12 et 15 × 0,8 = 12. Deux chemins, une même colline.
+
+?! Les Trois Cols parviennent à réduire leurs capitaux investis de 10 240 à 9 600 k€ en vidant mieux les caves. Le chiffre d’affaires et la marge ne changent pas. Quelle est la nouvelle rentabilité économique ? Que faudrait-il comme marge pour obtenir le même effet sans toucher aux capitaux ?
+> **Nouvelle rotation.** 13 800 ÷ 9 600 = 1,4375. **Rentabilité.** 5,05 % × 1,4375 = 7,3 %.
+> **Marge équivalente.** 7,27 % ÷ 1,348 = 5,39 %. Il faudrait 46 k€ de résultat d’exploitation après impôt en plus.
+> Vider une étagère vaut donc une belle hausse de résultat.
+
+!retenir La profitabilité regarde la vente. La rentabilité regarde l’argent investi. La vitesse relie les deux.
+
+# La rentabilité économique | 1
+
+Imaginez que l’on cache au lecteur qui a payé la fromagerie : Maialen, ses associés, la banque ? Peu importe. On demande seulement : ces dix millions investis travaillent-ils bien ?
+
+## Quels capitaux ?
+
+Les **capitaux investis** réunissent tout l’argent qui attend une récompense.
+
+| En k€ | 2025 | 2026 |
+| Capitaux propres | 4 760 | 5 040 |
+| Dettes financières, découvert compris | 4 060 | 5 200 |
+| **Capitaux investis** | 8 820 | 10 240 |
+
+On peut aussi les compter par l’autre bout : les immobilisations nettes, plus le besoin en fonds de roulement, plus les disponibilités. Les deux façons donnent le même total, à quelques reclassements près.
+
+Les dettes envers les fournisseurs n’y sont pas. Elles ne demandent pas d’intérêts et elles réduisent déjà le besoin en fonds de roulement.
+
+## Quel résultat ?
+
+On prend le résultat **avant** les intérêts, puisque les prêteurs sont dans le calcul. Et on retire l’impôt théorique, pour pouvoir comparer avec le coût de l’argent.
+
+**Rentabilité économique = résultat d’exploitation × (1 − taux d’impôt) ÷ capitaux investis.**
+
+- 2025 : 780 × 0,75 ÷ 8 820 = 6,6 %.
+- 2026 : 930 × 0,75 ÷ 10 240 = 6,8 %.
+
+!attention [Avant ou après impôt ?] Certains sujets demandent une rentabilité économique avant impôt. Lisez la formule donnée. Et surtout, restez cohérent : on compare un taux après impôt avec un coût après impôt.
+
+## Est-ce assez ?
+
+6,8 %, est-ce bien ? On compare avec trois repères.
+
+%flux Trois points de comparaison : La rentabilité de l’année passée > Celle du secteur > Le prix de l’argent
+
+Le troisième est décisif. Si l’argent coûte 7 % et rapporte 6,8 %, l’entreprise fait des bénéfices et **détruit pourtant de la valeur**. Nous calculerons ce prix dans le module sur le financement.
+
+? L’entreprise vend un immeuble inutilisé et rembourse un emprunt avec l’argent. Son résultat d’exploitation ne change pas. Que devient sa rentabilité économique ?
++ Elle augmente, car les capitaux investis diminuent
+~ Elle baisse, car l’entreprise est plus petite
+~ Elle ne change pas
+> Un actif qui dort pèse sur la rentabilité. Le vendre allège le dénominateur.
+
+## Les capitaux qui dorment
+
+Peio garde une vieille cave au bord de la rivière, vide depuis quatre ans. Dans les comptes, elle vaut encore 180 k€. Elle ne produit rien. On distingue donc parfois l’**actif économique**, utile à l’activité, et les biens hors exploitation. Un terrain qui attend, une collection de tableaux, un gros placement : on peut les juger à part.
+
+?! Un club de tennis a 900 k€ de capitaux propres et 600 k€ de dettes financières. Résultat d’exploitation : 80 k€. Il possède un terrain vague de 300 k€, inutile. Calculez la rentabilité économique après impôt, avec et sans le terrain. Que conseillez-vous ?
+> **Avec le terrain.** 80 × 0,75 ÷ 1 500 = 4 %.
+> **Sans le terrain.** 60 ÷ 1 200 = 5 %.
+> **Conseil.** Vendre le terrain et rembourser la moitié de la dette. Les intérêts baisseraient et le club garderait son activité intacte. Sauf si le terrain doit accueillir de nouveaux courts : alors il faut un projet et une date.
+
+!retenir La rentabilité économique juge l’argent au travail, quel que soit son propriétaire.
+
+# La rentabilité des associés et l’effet de levier | 1
+
+Maialen a hérité de 100 000 €. Elle peut acheter une petite cave avec cet argent. Ou emprunter 200 000 € de plus et en acheter trois. Son père aurait dit : « Pas de dettes. » Son banquier dit : « Regardons les chiffres. »
+
+## Le jeu à deux colonnes
+
+Chaque cave coûte 100 et rapporte 8 par an, après impôt. La banque prête à 3 % net d’impôt.
+
+| | Sans dette | Avec 200 de dette |
+| Caves achetées | 1 | 3 |
+| Résultat économique | 8 | 24 |
+| Intérêts nets d’impôt | 0 | − 6 |
+| **Résultat pour Maialen** | 8 | 18 |
+| **Rentabilité de ses 100** | 8 % | 18 % |
+
+La cave rapporte toujours 8 %. Mais Maialen touche 18 %. Chaque euro emprunté gagne 8 centimes, en coûte 3, et lui en laisse 5. Avec deux euros empruntés pour un euro à elle, cela fait 10 points de plus.
+
+## La formule
+
+**Rf = Re + (Re − i) × D ÷ CP**
+
+| Symbole | Sens |
+| Rf | Rentabilité financière, celle des associés |
+| Re | Rentabilité économique, après impôt |
+| i | Coût de la dette, après impôt |
+| D ÷ CP | Dettes financières sur capitaux propres, le **bras de levier** |
+
+Pour Maialen : 8 + (8 − 3) × 2 = 18 %.
+
+= Effet de levier : Augmentation ou baisse de la rentabilité financière causée par l’endettement.
+
+## Aux Trois Cols
+
+En 2026, les intérêts sont de 170 k€. Après impôt : 127,5, pour 5 200 de dettes, soit 2,45 %.
+
+6,81 + (6,81 − 2,45) × 1,03 = **11,3 %**
+
+Le calcul direct donne 525 ÷ 5 040 = 10,4 %. L’écart vient de la participation des salariés et des petits produits financiers, absents de la formule. Signalez-le dans votre copie : c’est un point facile.
+
+| | 2025 | 2026 |
+| Rentabilité économique | 6,6 % | 6,8 % |
+| Coût net de la dette | 2,2 % | 2,5 % |
+| Bras de levier | 0,85 | 1,03 |
+| **Rentabilité financière, par la formule** | 10,4 % | 11,3 % |
+
+? D’où vient surtout la hausse de la rentabilité financière ?
++ De l’endettement, car la rentabilité économique bouge peu
+~ D’une activité bien plus rentable
+~ D’un impôt plus faible
+> L’activité rapporte à peine plus. Les associés gagnent davantage parce qu’il y a plus de dette sous leurs pieds.
+
+## L’effet de massue
+
+La même formule fonctionne à l’envers. Si l’activité rapporte 2 % et que la dette coûte 3 % : 2 + (2 − 3) × 2 = 0 %. Avec une rentabilité économique de 1 %, on tombe à − 3 %.
+
+%courbes La rentabilité des associés selon celle de l’activité :: %
+| Re | Sans dette | Dettes = 2 fois les capitaux |
+| 0 | 0 | − 6 |
+| 2 | 2 | 0 |
+| 3 | 3 | 3 |
+| 5 | 5 | 9 |
+| 8 | 8 | 18 |
+! 3 :: Coût net de la dette : 3 %
+
+Les deux droites se croisent à 3 %, le coût de la dette. À droite, la dette aide. À gauche, elle écrase.
+
+?! Une brasserie a 400 k€ de capitaux propres et 600 k€ de dettes à 6 % avant impôt. Son résultat d’exploitation est de 90 k€. L’impôt est de 25 %. Calculez Re, i, puis Rf par la formule et par le calcul direct. L’an prochain, une nouvelle concurrente pourrait diviser le résultat d’exploitation par trois. Que deviendrait Rf ?
+> **Re.** 90 × 0,75 ÷ 1 000 = 6,75 %. **i.** 4,5 %.
+> **Formule.** 6,75 + (6,75 − 4,5) × 1,5 = 10,125 %.
+> **Calcul direct.** (90 − 36) × 0,75 = 40,5. Puis 40,5 ÷ 400 = 10,125 %. Les deux se rejoignent.
+> **L’an prochain.** Résultat d’exploitation : 30. Re : 2,25 %. Rf : 2,25 + (2,25 − 4,5) × 1,5 = − 1,125 %. Les intérêts de 36 dépassent le résultat de 30 : la brasserie perd de l’argent.
+> **Leçon.** Un résultat divisé par trois fait passer de + 10 % à − 1 %. Le levier ne pardonne pas.
+
+!retenir La dette aide tant que l’activité rapporte plus qu’elle ne coûte. Le croisement se trouve au coût net de la dette.
+
+# Deux risques qui se multiplient | 1
+
+Un funambule marche sur un fil. C’est le risque d’exploitation. On lui met un piano sur le dos. C’est le risque financier. Il peut porter l’un ou l’autre. Les deux ensemble, mieux vaut un filet.
+
+## Deux leviers en série
+
+%flux Des ventes à la poche des associés : Les ventes bougent > Les charges fixes amplifient > Le résultat d’exploitation bouge plus > Les intérêts amplifient encore > Le résultat des associés s’agite
+
+- Le **levier d’exploitation** vient des charges fixes.
+- Le **levier financier** vient des intérêts, qui sont eux aussi une charge fixe.
+
+Pour les Trois Cols, le résultat d’exploitation est de 930 et les intérêts de 170. Le second levier vaut 930 ÷ (930 − 170) = 1,22. Au total : 5,94 × 1,22 = 7,3.
+
+Une baisse de 1 % des ventes réduit donc de 7,3 % ce qui revient aux associés avant impôt.
+
+? Quelle combinaison est la plus dangereuse ?
++ Beaucoup de charges fixes et beaucoup de dettes
+~ Peu de charges fixes et beaucoup de dettes
+~ Beaucoup de charges fixes et aucune dette
+> Une compagnie aérienne qui emprunte pour ses avions connaît bien ce numéro d’équilibriste.
+
+## L’accord entre le métier et la dette
+
+%matrice Combien de dette selon le métier ? : Ventes stables, charges souples = La dette est supportable > Ventes stables, charges fixes = Une dette longue peut convenir > Ventes agitées, charges souples = Une dette modérée > Ventes agitées, charges fixes = Des fonds propres d’abord
+
+Une société d’eau potable peut emprunter beaucoup : on boit tous les jours. Un studio de jeux vidéo, beaucoup moins : un jeu peut plaire, ou pas.
+
+La fromagerie se trouve au milieu. On mange du fromage tous les ans, mais le lait dépend du ciel et les caves coûtent cher. Un bras de levier autour de 1 reste raisonnable. Au-delà, un mauvais printemps ferait mal.
+
+## Le tableau des scénarios
+
+Un bon diagnostic teste l’entreprise. Que se passe-t-il si les ventes baissent ?
+
+| En k€ | Année normale | Ventes − 10 % | Ventes − 20 % |
+| Marge sur coût variable | 5 520 | 4 968 | 4 416 |
+| Charges fixes | − 4 590 | − 4 590 | − 4 590 |
+| **Résultat d’exploitation** | 930 | 378 | − 174 |
+| Intérêts | − 170 | − 170 | − 170 |
+| **Avant impôt** | 760 | 208 | − 344 |
+
+À − 10 %, la fromagerie reste debout, mais elle ne gagne presque plus rien. À − 20 %, elle perd. Ce tableau vaut toutes les définitions du risque.
+
+!exemple [La phrase attendue]
+! Les Trois Cols combinent un levier d’exploitation de 5,9 et un bras de levier financier de 1,03. Une baisse des ventes de 10 % ferait perdre plus de 70 % du résultat avant impôt. L’entreprise est rentable, mais sensible : elle ne doit pas ajouter de dette avant d’avoir reconstitué une réserve.
+
+?! Une entreprise de remontées mécaniques a une marge sur coût variable de 6 000 k€, des charges fixes de 5 000 et 400 d’intérêts. Calculez les deux leviers et leur produit. L’hiver est doux : − 15 % de skieurs. Que devient le résultat avant impôt ?
+> **Résultat d’exploitation.** 1 000. **Levier d’exploitation.** 6. **Levier financier.** 1 000 ÷ 600 = 1,67. **Produit.** 10.
+> **Avec − 15 %.** Le résultat avant impôt baisse de 150 % : 600 − 900 = − 300 k€.
+> **Vérification.** Marge : 6 000 × 0,85 = 5 100. Moins 5 000, moins 400 = − 300. Exact.
+> **Conseil.** Développer l’été, avec des vélos et des randonnées, pour ne pas dépendre de la neige.
+
+!retenir Les charges fixes et les intérêts se multiplient. Avant d’emprunter, demandez combien de mauvais mois l’entreprise peut traverser.
+
+# Une maison à deux étages | 1
+
+Xan regarde le bilan comptable. Tout y est, mais rien ne parle. Mme Etcheverry prend une feuille blanche et dessine une maison. « À l’étage, ce qui reste longtemps. En bas, ce qui passe. Et ici, dans l’entrée, la tirelire. » Xan comprend enfin à quoi sert un bilan.
+
+## Trois cycles, trois rythmes
+
+L’entreprise vit au rythme de trois cycles.
+
+| Cycle | Ce qui s’y passe | Durée |
+| **Investissement** | Acheter des caves, des cuves, des camions | Des années |
+| **Financement** | Réunir de l’argent, le rendre, payer les associés | Des années |
+| **Exploitation** | Acheter du lait, affiner, vendre, encaisser | Des mois |
+
+Le **bilan fonctionnel** range chaque ligne selon son cycle. Il ne demande pas « quand doit-on payer ? » mais « à quoi cela sert-il ? ».
+
+= Bilan fonctionnel : Bilan qui classe les emplois et les ressources selon leur rôle dans l’entreprise.
+
+## Le bilan fonctionnel des Trois Cols
+
+| Emplois, en k€ | 2025 | 2026 |
+| Immobilisations, valeur d’origine | 9 200 | 10 860 |
+| Stocks, valeur d’origine | 2 900 | 3 660 |
+| Clients | 1 580 | 2 100 |
+| Autres créances d’exploitation | 180 | 210 |
+| Créances hors exploitation | 40 | 30 |
+| Placements courts | 300 | 0 |
+| Banque et caisse | 420 | 110 |
+| **Total** | 14 620 | 16 970 |
+
+| Ressources, en k€ | 2025 | 2026 |
+| Capitaux propres | 4 760 | 5 040 |
+| Amortissements | 4 100 | 4 620 |
+| Dépréciations et provisions | 110 | 130 |
+| Emprunts | 4 000 | 4 260 |
+| Fournisseurs | 840 | 1 020 |
+| Dettes fiscales et sociales | 620 | 700 |
+| Dettes sur immobilisations | 90 | 210 |
+| Impôt à payer | 40 | 50 |
+| Découverts bancaires | 60 | 940 |
+| **Total** | 14 620 | 16 970 |
+
+## Deux habitudes surprenantes
+
+**Les biens sont à leur prix d’origine.** Une cuve achetée 100 k€ a bien coûté 100, même si elle n’en vaut plus que 40 dans les comptes. On veut savoir d’où vient l’argent et où il est allé.
+
+**Les amortissements deviennent une ressource.** Chaque année, l’entreprise garde une partie de ses recettes pour compenser l’usure. Cet argent est resté chez elle. Il finance quelque chose.
+
+? Pourquoi une cuve presque usée figure-t-elle pour son prix d’achat ?
++ Parce que l’on suit l’argent dépensé, et non la valeur actuelle du bien
+~ Parce que la comptabilité s’est trompée
+~ Parce que les cuves ne s’usent pas
+> L’usure n’est pas oubliée : elle apparaît en face, dans les ressources.
+
+## Les découverts, un cas à part
+
+Les découverts bancaires sont souvent mêlés aux emprunts dans le bilan comptable. Dans le bilan fonctionnel, on les met à part : ils appartiennent à la **trésorerie**. Un emprunt finance une cave. Un découvert bouche un trou.
+
+!attention [Aujourd’hui à l’examen] Le programme demande de **lire** un bilan fonctionnel, qui vous est fourni. Vous n’aurez pas à le construire ligne par ligne. Mais il faut comprendre pourquoi chaque ligne est à sa place.
+
+?! Classez ces éléments dans le bon bloc : emplois stables, ressources stables, exploitation, hors exploitation ou trésorerie. Un logiciel de 30 k€. Une dette de TVA. Une subvention d’investissement. Un emprunt sur sept ans. Une créance sur la vente d’un vieux tracteur. Un découvert. Des boîtes en carton.
+> **Emplois stables.** Le logiciel.
+> **Ressources stables.** La subvention d’investissement et l’emprunt.
+> **Exploitation.** La dette de TVA et les boîtes en carton.
+> **Hors exploitation.** La créance sur le tracteur : elle ne vient pas de l’activité ordinaire.
+> **Trésorerie.** Le découvert.
+
+!retenir Le bilan fonctionnel ne dit pas ce que valent les choses. Il dit ce que l’on a fait de l’argent.
+
+# Du bilan comptable au bilan fonctionnel | 1
+
+« Et si l’on me donnait seulement le bilan comptable ? » demande Xan. « Tu déplacerais quelques meubles, répond Mme Etcheverry. Cinq, pas plus. »
+
+## Les cinq déménagements
+
+| Élément | Où est-il au départ ? | Où va-t-il ? |
+| Amortissements et dépréciations | En moins de l’actif | En ressources stables |
+| Découverts bancaires | Dans les emprunts | Dans la trésorerie |
+| Intérêts courus sur emprunts | Dans les emprunts | Hors exploitation |
+| Capital souscrit non appelé | À l’actif | En moins des capitaux propres |
+| Crédit-bail, si on le retraite | Hors du bilan | En immobilisations et en dettes |
+
+Si vous savez expliquer ces cinq lignes, vous savez lire tous les bilans fonctionnels des sujets.
+
+## Le crédit-bail en détail
+
+La ligne d’emballage louée par la fromagerie valait 300 k€. Trois années de contrat sont passées. On imagine qu’elle a été achetée avec un emprunt.
+
+- Dans les immobilisations : + 300, sa valeur d’origine.
+- Dans les ressources stables, comme amortissements : 3 × 60 = + 180.
+- Dans les dettes financières, pour le reste : + 120.
+
+Le bilan reste équilibré : 300 = 180 + 120. Le fonds de roulement ne change pas. Mais la dette financière passe de 5 200 à 5 320 k€.
+
+? Pourquoi un banquier ajoute-t-il toujours le crédit-bail à la dette ?
++ Parce qu’il faudra payer les redevances, comme on rembourse un emprunt
+~ Parce que la loi l’interdit
+~ Parce que le bien appartient au client
+> Le bien appartient au loueur. Mais l’engagement de payer est bien là.
+
+## Les écarts de conversion, les charges à étaler et les autres curiosités
+
+Les bilans réels contiennent des lignes étranges. À l’examen, une note explique toujours quoi en faire. Suivez la note. En son absence, posez-vous une seule question : « Cette ligne vient-elle de l’activité de tous les jours ? »
+
+## Exploitation ou hors exploitation ?
+
+| Exploitation | Hors exploitation |
+| Clients, stocks | Créance sur la vente d’une machine |
+| Fournisseurs de lait | Fournisseurs de machines |
+| Salaires, cotisations, TVA | Impôt sur les bénéfices |
+| Avances reçues des clients | Dividendes à payer |
+
+La **TVA** est toujours en exploitation, même celle qui vient d’une machine. C’est une convention. L’**impôt sur les bénéfices**, lui, dépend aussi des intérêts et des cessions : on le classe hors exploitation.
+
+?! Le bilan comptable d’une société indique : immobilisations nettes 800, amortissements cumulés 500, stocks nets 190 et leur dépréciation 10, clients nets 285 et leur dépréciation 15, disponibilités 40. Au passif : capitaux propres 700, emprunts 480 dont 60 de découvert, fournisseurs 105, dettes fiscales et sociales 30. Établissez les masses du bilan fonctionnel et vérifiez l’équilibre.
+> **Emplois.** Immobilisations 1 300, stocks 200, clients 300, disponibilités 40. Total : 1 840.
+> **Ressources stables.** 700 + 500 + 10 + 15 + 420 = 1 645.
+> **Exploitation.** 105 + 30 = 135. **Trésorerie.** Découvert 60.
+> **Total.** 1 645 + 135 + 60 = 1 840. L’équilibre est respecté.
+
+!retenir Cinq déménagements suffisent : les amortissements, le découvert, les intérêts courus, le capital non appelé et le crédit-bail.
+
+# Le coussin | 1
+
+La mère de Maialen gardait toujours une boîte en fer sous l’escalier. « Pour les hivers longs », disait-elle. Les financiers ont la même boîte. Ils l’appellent **fonds de roulement net global**, ce qui ne tient pas sur l’étiquette.
+
+## Le calcul
+
+**FRNG = ressources stables − emplois stables.**
+
+| En k€ | 2025 | 2026 |
+| Capitaux propres | 4 760 | 5 040 |
+| Amortissements | 4 100 | 4 620 |
+| Dépréciations et provisions | 110 | 130 |
+| Emprunts | 4 000 | 4 260 |
+| **Ressources stables** | 12 970 | 14 050 |
+| Immobilisations, valeur d’origine | − 9 200 | − 10 860 |
+| **FRNG** | 3 770 | 3 190 |
+
+= Fonds de roulement net global : Part des ressources durables qui reste après avoir payé les immobilisations.
+
+## L’idée en une phrase
+
+Une règle de bon sens guide la finance depuis toujours : **un bien qui dure se paie avec de l’argent qui dure**. On ne finance pas une cave avec un découvert de trois mois. Un FRNG positif montre que cette règle est respectée, et qu’il reste un coussin pour la vie de tous les jours.
+
+? Le FRNG est négatif. Que peut-on en déduire ?
++ Une partie des immobilisations est payée avec de l’argent à court terme
+~ L’entreprise perd de l’argent
+~ L’entreprise n’a pas de dettes
+> On peut être bénéficiaire et avoir un FRNG négatif. Certains commerces vivent très bien ainsi, car leurs clients paient comptant.
+
+## Pourquoi le coussin a-t-il maigri ?
+
+De 3 770 à 3 190 : − 580 k€. Les ressources stables ont augmenté de 1 080, mais les immobilisations de 1 660. La fromagerie a construit une cave plus vite qu’elle n’a réuni l’argent long pour la payer.
+
+%barres Ce qui a bougé en 2026 : Hausse des immobilisations 1 660 k€ > Hausse des ressources stables 1 080 k€ > Baisse du coussin 580 k€
+
+## Agir sur le coussin
+
+%matrice Quatre moyens de regonfler le FRNG : Garder les bénéfices = Verser moins de dividendes > Faire entrer du capital = De nouveaux associés, ou un effort des anciens > Emprunter long = Plutôt que d’utiliser le découvert > Vendre un bien inutile = La vieille cave au bord de la rivière
+
+Chaque moyen prend du temps. On ne regonfle pas un coussin la veille d’une échéance.
+
+!attention [Un gros FRNG n’est pas toujours une victoire] Si une entreprise garde un coussin énorme et des millions sur son compte, elle a peut-être emprunté trop, ou renoncé à de beaux projets. Un coussin sert à s’asseoir, pas à dormir.
+
+?! Une école de musique a 300 k€ de capitaux propres, 120 d’amortissements, 90 d’emprunt et 460 d’instruments et de locaux à leur valeur d’origine. Calculez son FRNG. Elle veut acheter un piano de concert à 80 k€. Proposez deux façons de le financer et calculez le FRNG obtenu.
+> **FRNG.** 300 + 120 + 90 − 460 = 50 k€.
+> **Sans financement.** 50 − 80 = − 30 k€ : le piano serait payé en partie avec l’argent des cours reçu d’avance.
+> **Avec un emprunt de 60 k€.** 50 + 60 − 80 = 30 k€.
+> **Avec une location longue.** Le FRNG reste à 50 k€, mais une redevance s’ajoute chaque mois.
+> L’emprunt convient : un piano dure trente ans. Il mérite de l’argent qui dure aussi.
+
+!retenir Le FRNG est l’argent durable qui reste quand les murs sont payés.
+
+# L’attente a un prix | 1
+
+Peio retourne une meule. « Celle-ci a été payée en mars. On la vendra en novembre. Le client réglera en janvier. » Xan compte sur ses doigts. Dix mois. Qui a prêté l’argent pendant dix mois ? La fromagerie, à elle-même.
+
+## Le besoin en fonds de roulement
+
+**BFR = stocks et créances − dettes de même nature.**
+
+= Besoin en fonds de roulement : Argent bloqué par l’activité, entre le moment où l’on paie et celui où l’on encaisse.
+
+| Exploitation, en k€ | 2025 | 2026 |
+| Stocks | 2 900 | 3 660 |
+| Clients | 1 580 | 2 100 |
+| Autres créances | 180 | 210 |
+| Fournisseurs | − 840 | − 1 020 |
+| Dettes fiscales et sociales | − 620 | − 700 |
+| **BFR d’exploitation** | 3 200 | 4 250 |
+
+| Hors exploitation, en k€ | 2025 | 2026 |
+| Créances diverses | 40 | 30 |
+| Dettes sur immobilisations et impôt | − 130 | − 260 |
+| **BFR hors exploitation** | − 90 | − 230 |
+
+**BFR total** : 3 110 en 2025, 4 020 en 2026.
+
+Le BFR **hors exploitation** est négatif : la fromagerie n’a pas encore payé une partie de sa cave. C’est un répit, pas une habitude à prendre.
+
+## Pourquoi le BFR est-il si grand ici ?
+
+%flux Dix mois d’attente pour une meule : Mars, on paie le berger > Mars, on fabrique > Huit mois en cave > Novembre, on livre > Janvier, le client paie
+
+%barres Stock moyen selon le métier, en jours de ventes : Fromage affiné 95 jours > Meubles 60 jours > Boulangerie 4 jours > Coiffeur 1 jour
+
+Les durées des autres métiers sont des ordres de grandeur, inventés pour l’image. L’idée, elle, est solide : le BFR dépend d’abord du **métier**, ensuite de la **gestion**.
+
+## Besoin positif, besoin négatif
+
+? Une chaîne de boulangeries est payée tout de suite par ses clients et règle ses fournisseurs à 45 jours. Que vaut sans doute son BFR ?
++ Il est négatif : c’est une source d’argent
+~ Il est nul
+~ Il est très élevé
+> Les fournisseurs avancent l’argent. Plus elle vend, plus sa caisse gonfle. Le jour où les ventes baissent, le mécanisme s’inverse, et vite.
+
+## Attention aux moyennes
+
+Le bilan montre le 31 décembre. Aux Trois Cols, le stock est au plus haut en août, après la fabrication, et au plus bas en février. Un BFR de 4 250 k€ fin décembre peut dépasser 5 000 k€ en été. Un bon financement prévoit le sommet, pas la moyenne.
+
+!exemple [La phrase attendue]
+! Le besoin en fonds de roulement d’exploitation gagne 1 050 k€, soit 33 %, alors que les ventes gagnent 15 %. La fromagerie constitue des stocks pour l’avenir et accorde plus de temps à ses clients.
+
+?! Un fabricant de cidre a 420 k€ de stocks, 260 k€ de clients, 15 k€ de TVA à récupérer, 140 k€ de fournisseurs, 70 k€ de dettes sociales et fiscales, dont 12 k€ d’impôt sur les bénéfices, et 40 k€ de dette pour un nouveau pressoir. Calculez le BFR d’exploitation, hors exploitation et total.
+> **Exploitation.** 420 + 260 + 15 − 140 − 58 = 497 k€. L’impôt de 12 est sorti des 70.
+> **Hors exploitation.** 0 − 12 − 40 = − 52 k€.
+> **Total.** 445 k€.
+> Le cidre attend en cuve, comme le fromage en cave. Le besoin vient surtout du stock.
+
+!retenir Le BFR est le prix de l’attente. Il dépend du métier, puis du soin que l’on met à compter les jours.
+
+# La tirelire | 1
+
+Le coussin, le besoin, la tirelire. Xan pose les trois mots sur la table, comme trois cartes. Mme Etcheverry les aligne : « Il n’y a qu’une seule règle du jeu. Et personne n’a jamais réussi à la contourner. »
+
+## L’égalité qui ne se trompe jamais
+
+**Trésorerie nette = FRNG − BFR.**
+
+| En k€ | 2025 | 2026 |
+| FRNG | 3 770 | 3 190 |
+| BFR | − 3 110 | − 4 020 |
+| **Trésorerie nette** | 660 | − 830 |
+
+On vérifie par le bas du bilan. En 2025 : 300 + 420 − 60 = 660. En 2026 : 110 − 940 = − 830. Si les deux calculs diffèrent, une ligne est mal rangée.
+
+%courbes L’année où tout s’est croisé :: k€
+| Année | FRNG | BFR |
+| 2024 | 3 400 | 2 860 |
+| 2025 | 3 770 | 3 110 |
+| 2026 | 3 190 | 4 020 |
+
+Quand la courbe du BFR passe au-dessus de celle du FRNG, la trésorerie devient négative. C’est arrivé au printemps 2026, au moment où l’on payait à la fois le lait, la cave et les nouveaux affineurs.
+
+## Quatre portraits d’entreprise
+
+%matrice FRNG et BFR : FRNG positif, BFR positif, trésorerie positive = Une industrie en bonne santé > FRNG positif, BFR plus grand encore = Une industrie qui grandit trop vite > FRNG négatif, BFR très négatif = Un commerce payé comptant > FRNG négatif, BFR positif = Le danger : rien n’est financé
+
+Les Trois Cols sont passés de la première case à la deuxième, en un an.
+
+? Une entreprise a un FRNG de − 200 et un BFR de − 500. Quelle est sa trésorerie nette ?
++ + 300
+~ − 700
+~ − 300
+> − 200 − (− 500) = + 300. Les fournisseurs et les clients qui paient d’avance financent tout, même une partie des murs.
+
+## Une trésorerie nette doit-elle être positive ?
+
+Pas à chaque instant. Une entreprise saisonnière est souvent négative avant sa saison et positive après. Ce qui inquiète, c’est :
+
+- une trésorerie négative **toute l’année** ;
+- un découvert qui **grandit** tous les ans ;
+- un découvert qui paie des **machines**.
+
+Les Trois Cols cochent les deux dernières cases.
+
+## Combien garder en caisse ?
+
+Il n’existe pas de règle magique. Beaucoup d’entreprises visent un à deux mois de charges payées. Trop peu, on tremble à chaque échéance. Trop, l’argent dort alors qu’il pourrait rembourser une dette.
+
+?! Trois entreprises, en k€. **A** : FRNG 150, BFR 90. **B** : FRNG 400, BFR 620. **C** : FRNG − 80, BFR − 260. Calculez leur trésorerie nette. L’une est un hypermarché, l’autre un chantier naval en croissance, la dernière un cabinet d’architectes prudent. Rendez à chacune son métier.
+> **A.** + 60. Peu de stock, des clients qui paient à trente jours : le cabinet d’architectes.
+> **B.** − 220. Des bateaux longs à construire et des clients qui paient à la livraison : le chantier naval.
+> **C.** + 180. Des clients payés comptant et des fournisseurs qui attendent : l’hypermarché.
+
+!retenir Coussin moins besoin égale tirelire. L’équation fonctionne pour toutes les entreprises du monde.
+
+# Cinq maladies de la caisse | 1
+
+M. Lafitte a vu passer beaucoup de découverts. « Il y a cinq maladies, dit-il en remuant son café. Elles ont presque la même fièvre. Mais si vous vous trompez de maladie, vous donnez le mauvais sirop. »
+
+## Le tableau des symptômes
+
+| Maladie | Ce qui se passe | Signe principal | Remède |
+| **La croissance trop rapide** | Le BFR grandit avec les ventes | Ventes en forte hausse | Argent long, croissance mieux rythmée |
+| **La mauvaise gestion du BFR** | Les stocks et les clients traînent | Les jours augmentent | Relancer, trier, facturer vite |
+| **L’erreur de financement** | On paie des machines avec du court | Le FRNG chute | Remplacer le découvert par un emprunt |
+| **La perte de rentabilité** | L’activité ne gagne plus assez | L’EBE et la CAF baissent | Prix, coûts, produits |
+| **La chute d’activité** | Les ventes tombent, les charges restent | Les stocks gonflent, seuls | Réduire vite, changer d’offre |
+
+= Effet de ciseaux : Situation où une courbe qui monte croise une courbe qui descend, comme des charges qui dépassent des produits.
+
+## L’effet de ciseaux
+
+Il a plusieurs visages. Les coûts montent plus vite que les prix. Ou le BFR monte plus vite que le FRNG. Le dessin est le même : deux lames qui se croisent, et la trésorerie au milieu.
+
+%courbes Les ciseaux d’un imprimeur :: k€
+| Année | Produits | Charges |
+| 2023 | 900 | 820 |
+| 2024 | 940 | 890 |
+| 2025 | 960 | 960 |
+| 2026 | 965 | 1 030 |
+! 2025 :: Croisement en 2025
+
+## Quelle maladie ont les Trois Cols ?
+
+Procédons comme M. Lafitte, par élimination.
+
+- La rentabilité ? Non, l’EBE suit les ventes.
+- L’activité ? Non, elle grandit de 15 %.
+- La croissance ? Oui : le BFR aurait augmenté de 480 k€, même sans aucun retard.
+- La gestion ? Oui aussi : les jours augmentent, pour 570 k€.
+- Le financement ? Oui : 1 900 k€ d’investissement pour 900 k€ d’emprunt nouveau.
+
+Trois maladies à la fois, mais aucune n’est mortelle. Le métier est sain.
+
+? Une entreprise a une trésorerie négative, un EBE en forte baisse et des ventes stables. Quel est le bon remède ?
++ Agir sur les prix et les coûts, avant de chercher un emprunt
+~ Emprunter à long terme, tout de suite
+~ Relancer les clients
+> Un emprunt donnerait quelques mois. Si l’activité ne gagne plus d’argent, il ne ferait qu’agrandir le trou.
+
+## Le piège de la bonne nouvelle
+
+Gagner un énorme client est une fête. C’est aussi le moment où beaucoup de petites entreprises meurent. Il faut acheter, embaucher, produire et livrer, avant d’être payé. La croissance se finance comme une machine : avant.
+
+!scene [Au téléphone]
+! « Un grand distributeur veut notre fromage dans deux cents magasins ! » crie Maialen. Mme Etcheverry ne crie pas. Elle demande : « À quel prix, à combien de jours, et avec quel lait ? » Trois questions qui valent un diplôme.
+
+?! Deux magasins de vélos ont chacun un découvert de 90 k€. **Le premier** : ventes + 35 %, EBE + 30 %, stock en jours stable. **Le second** : ventes − 12 %, EBE − 60 %, stock en jours + 40 %. Nommez la maladie de chacun et proposez un traitement.
+> **Le premier** grandit vite et bien. Son BFR suit les ventes. Il lui faut un emprunt à moyen terme ou un apport, avec un dossier solide. La banque écoutera.
+> **Le second** souffre d’une chute d’activité. Les vélos ne partent plus et remplissent la réserve. Il doit vendre le vieux stock, réduire les commandes et les charges fixes, puis chercher pourquoi les clients partent. Un emprunt seul serait un pansement sur une jambe cassée.
+
+!retenir Un découvert est une fièvre. Cherchez la maladie avant de choisir le sirop.
+
+# Combien de jours ? | 1
+
+« 3 660 000 € de stock. » Personne ne réagit. « Quatre-vingt-quinze jours de ventes. » Là, tout le monde lève la tête. Un nombre en jours se comprend dans toutes les langues, même en basque.
+
+## La recette des ratios de rotation
+
+On divise un stock d’argent par un mouvement annuel, puis on multiplie par 360.
+
+| Ratio | Formule | Attention |
+| Délai des clients | Clients ÷ ventes TTC × 360 | TTC avec TTC |
+| Délai des fournisseurs | Fournisseurs ÷ achats TTC × 360 | Achats de biens **et** de services |
+| Stock de matières | Stock ÷ matières consommées × 360 | Hors taxes |
+| Stock de produits finis | Stock ÷ coût de production × 360 | Au coût, pas au prix |
+| BFR d’exploitation | BFR ÷ ventes hors taxes × 360 | En jours de ventes |
+
+## La TVA du fromage
+
+En France, la plupart des aliments supportent une TVA de 5,5 %. Les ventes TTC de 2026 sont donc de 13 800 × 1,055 = 14 559 k€, et non 16 560. Le taux de 20 % n’est pas un réflexe : lisez le sujet.
+
+| En jours | 2025 | 2026 | Calcul de 2026 |
+| Clients | 44,9 | 51,9 | 2 100 ÷ 14 559 × 360 |
+| Fournisseurs | 35,1 | 34,9 | 1 020 ÷ 10 508 × 360 |
+| Stocks, en jours de ventes | 87,0 | 95,5 | 3 660 ÷ 13 800 × 360 |
+| **BFR d’exploitation** | 96,0 | 110,9 | 4 250 ÷ 13 800 × 360 |
+
+Les achats TTC valent 8 626 k€ en 2025 et 10 508 k€ en 2026.
+
+? Les clients paient sept jours plus tard qu’en 2025. Combien d’argent cela représente-t-il ?
++ Environ 280 k€
+~ Environ 27 k€
+~ Environ 2 100 k€
+> 14 559 ÷ 360 = 40,4 k€ par jour. Fois 7 = 283 k€.
+
+## En tours plutôt qu’en jours
+
+Le coefficient de rotation dit combien de fois le stock se renouvelle dans l’année : 360 ÷ 95,5 = 3,8 fois. Les deux écritures disent la même chose. Les jours parlent mieux.
+
+## Lire sans se tromper
+
+Un délai qui augmente n’est pas toujours une faute.
+
+| Délai | Bonne raison possible | Mauvaise raison possible |
+| Stock plus long | Un fromage plus vieux, vendu plus cher | Des invendus |
+| Clients plus longs | Une grande enseigne qui paie à 60 jours | Des relances oubliées |
+| Fournisseurs plus longs | Un accord négocié | On ne peut plus payer |
+
+Le ratio pose la question. La visite de la cave donne la réponse.
+
+!attention [Moyenne ou fin d’année ?] Quand on connaît le stock de départ et celui d’arrivée, on peut utiliser le stock **moyen**. Suivez la consigne du sujet. Sinon, dites ce que vous avez choisi.
+
+?! Une papeterie vend 1 440 k€ hors taxes, TVA à 20 %. Achats : 864 k€ hors taxes, TVA à 20 %. Clients : 216. Fournisseurs : 86,4. Stock : 168, tous achetés pour être revendus. Coût d’achat des marchandises vendues : 840. Calculez les trois délais. Les délais du secteur sont de 38, 45 et 60 jours. Commentez.
+> **Clients.** 216 ÷ 1 728 × 360 = 45 jours. **Fournisseurs.** 86,4 ÷ 1 036,8 × 360 = 30 jours. **Stock.** 168 ÷ 840 × 360 = 72 jours.
+> **Commentaire.** Les trois délais sont défavorables. La papeterie encaisse sept jours plus tard, paie quinze jours plus tôt et garde son stock douze jours de plus que ses voisines.
+> **Priorité.** Demander 45 jours aux fournisseurs, dans la limite de la loi : 15 × 2,88 = 43 k€ libérés, sans perdre un client.
+
+!retenir Un ratio en jours met tout le monde d’accord sur la question. Pas encore sur la réponse.
+
+# Le volume ou la durée ? | 1
+
+Le BFR a grandi de 1 050 k€. Maialen se défend : « C’est normal, on vend plus ! » Peio répond : « Pas tout. » Ils ont tous les deux raison. Reste à savoir qui a **combien** raison.
+
+## Séparer les deux effets
+
+On imagine l’année 2026 avec les délais de 2025.
+
+- BFR en jours, en 2025 : 96.
+- Ventes de 2026 par jour : 13 800 ÷ 360 = 38,33 k€.
+- BFR attendu : 96 × 38,33 = **3 680 k€**.
+
+| Effet | Calcul | Montant |
+| Volume | 3 680 − 3 200 | 480 k€ |
+| Durée | 4 250 − 3 680 | 570 k€ |
+| **Total** | 4 250 − 3 200 | 1 050 k€ |
+
+Maialen a raison pour 480 k€. Peio a raison pour 570 k€.
+
+## Aller plus loin, ligne par ligne
+
+| Élément | 2025 | Attendu avec + 15 % | 2026 | Écart de durée |
+| Stocks | 2 900 | 3 335 | 3 660 | 325 |
+| Clients | 1 580 | 1 817 | 2 100 | 283 |
+| Autres créances | 180 | 207 | 210 | 3 |
+| Fournisseurs | − 840 | − 966 | − 1 020 | − 54 |
+| Dettes fiscales et sociales | − 620 | − 713 | − 700 | 13 |
+| **BFR d’exploitation** | 3 200 | 3 680 | 4 250 | 570 |
+
+L’écart se trouve dans les stocks et chez les clients. Les fournisseurs ont un peu aidé.
+
+? Sur quoi faut-il agir en premier ?
++ Sur les stocks et les clients, qui expliquent presque tout l’écart de durée
+~ Sur les fournisseurs
+~ Sur les autres créances
+> 325 + 283 = 608 k€, un peu compensés par les fournisseurs.
+
+## Investir ou négliger ?
+
+Reste une question que la calculatrice ne résout pas. Le stock plus long est-il un choix ou un accident ?
+
+Xan descend à la cave avec un carnet. Il trouve deux choses. D’abord, 2 000 meules d’un affinage de douze mois, plus chères, déjà réservées. C’est un choix. Ensuite, 400 meules oubliées derrière une étagère, trop sèches. C’est un accident.
+
+!exemple [Une conclusion nuancée]
+! L’allongement du stock vient surtout d’un affinage plus long, qui se vendra plus cher. Mais environ 60 k€ de meules ont été oubliées. Un inventaire chaque mois éviterait cette perte. Le délai des clients, lui, ne s’explique par aucun choix : il faut le réduire.
+
+## Le cycle en une image
+
+Le **cycle d’exploitation** mesure le temps entre l’arrivée du lait et l’argent du client : temps de stock plus délai des clients. Si l’on retire le crédit des fournisseurs, on obtient le temps que l’entreprise doit financer seule.
+
+%flux Le temps à financer : Stock, 95 jours de ventes > Plus les clients > Moins les fournisseurs > Reste, 111 jours de ventes
+
+Les durées se pèsent selon leur importance dans une vente, c’est pourquoi on ne les additionne pas directement. Le chapitre sur le besoin normatif montrera la méthode exacte.
+
+?! Un grossiste en jouets avait un BFR de 600 k€ pour 4 000 k€ de ventes. Un an plus tard : 780 k€ pour 4 400 k€. Séparez les deux effets et concluez.
+> **Départ.** 600 ÷ 4 000 × 360 = 54 jours. **Attendu.** 600 × 1,10 = 660 k€.
+> **Volume.** 60 k€. **Durée.** 780 − 660 = 120 k€.
+> **Conclusion.** Les deux tiers de la hausse viennent d’un allongement des délais, soit environ dix jours. Ce n’est pas la croissance qui coûte cher, c’est l’attente.
+
+!retenir Une hausse du BFR a deux parents : le volume et la durée. Un seul se corrige.
+
+# Pourra-t-on payer lundi ? | 1
+
+Le vendredi soir, Mme Etcheverry regarde ce qui tombera lundi. Les salaires. La TVA. Le lait. Elle regarde ensuite ce qui est disponible. Ce petit rituel a un nom savant : l’analyse de la **liquidité**.
+
+= Liquidité : Capacité à payer les dettes proches avec l’argent disponible ou presque.
+
+## Trois ratios, du plus large au plus sévère
+
+| Ratio | Formule | 2025 | 2026 |
+| Liquidité générale | Actif circulant ÷ dettes à court terme | 3,28 | 2,09 |
+| Liquidité réduite | Actif circulant sans stocks ÷ dettes à court terme | 1,53 | 0,84 |
+| Liquidité immédiate | Disponibilités ÷ dettes à court terme | 0,44 | 0,04 |
+
+En 2026, les dettes à court terme sont de 1 020 + 700 + 210 + 50 + 940 = 2 920 k€. L’actif circulant est de 6 110 k€, dont 3 660 de stocks.
+
+## Pourquoi retirer les stocks ?
+
+Parce qu’un fromage de quatre mois ne paie pas une facture demain. Il faut encore l’affiner, le vendre et attendre le client. En liquidité générale, les Trois Cols paraissent tranquilles. En liquidité réduite, le ratio passe sous 1.
+
+? Pourquoi la liquidité générale trompe-t-elle ici ?
++ Elle compte des stocks qui ne deviendront de l’argent que dans plusieurs mois
+~ Elle oublie les fournisseurs
+~ Elle compte les machines
+> 60 % de l’actif circulant dort en cave. Un ratio de 2,09 peut cacher un vrai manque d’argent.
+
+## Quel niveau est bon ?
+
+On lit souvent qu’une liquidité générale doit dépasser 1. C’est un repère, pas une loi. Une chaîne de supermarchés vit très bien avec 0,8, car elle encaisse chaque jour. Une entreprise de travaux publics avec 1,1 peut trembler.
+
+| Situation | Lecture prudente |
+| Ratio en baisse trois ans de suite | Alerte, même s’il reste au-dessus de 1 |
+| Ratio sous 1, mais ventes au comptant | Souvent normal |
+| Ratio élevé avec un vieux stock | Rassurant sur le papier seulement |
+
+## Ce que les ratios ne disent pas
+
+Ils ignorent les **dates** à l’intérieur de l’année. Deux entreprises ont 100 de dettes et 100 de créances. La première paie dans dix jours et encaisse dans soixante. La seconde fait l’inverse. Même ratio, même somme, deux nuits très différentes.
+
+C’est pourquoi le vrai outil de la liquidité est le **budget de trésorerie**. Nous le construirons dans un prochain module.
+
+!attention [Les réserves cachées] Une ligne de découvert accordée mais non utilisée n’apparaît pas au bilan. C’est pourtant un vrai filet. Cherchez-la dans l’annexe, ou demandez-la.
+
+?! Un paysagiste a 30 k€ en banque, 90 k€ de clients, 25 k€ de plantes en stock, 40 k€ de fournisseurs, 35 k€ de dettes sociales et un découvert de 20 k€. Calculez les trois ratios. Nous sommes en novembre. Quelle question posez-vous avant de conclure ?
+> **Générale.** 145 ÷ 95 = 1,53. **Réduite.** 120 ÷ 95 = 1,26. **Immédiate.** 30 ÷ 95 = 0,32.
+> **Question.** Quelles recettes attend-il de décembre à février, quand les jardins dorment ? Les ratios sont corrects aujourd’hui, mais l’hiver est long. Il faut un budget mois par mois.
+
+!retenir La liquidité est une affaire de calendrier. Les ratios donnent une alerte, le budget donne une date.
+
+# Pourra-t-on tout rembourser ? | 1
+
+M. Lafitte ne demande jamais « êtes-vous riches ? ». Il demande : « Si tout s’arrête, qui perd quoi ? Et si tout continue, dans combien d’années serai-je remboursé ? » Deux questions, et la **solvabilité** est expliquée.
+
+= Solvabilité : Capacité à rembourser l’ensemble des dettes, à toutes les dates.
+
+## Les quatre ratios du banquier
+
+| Ratio | Formule | 2025 | 2026 | Repère courant |
+| Endettement | Dettes financières ÷ capitaux propres | 0,85 | 1,03 | Moins de 1 |
+| Autonomie | Capitaux propres ÷ total du bilan net | 45,7 % | 41,2 % | Plus de 25 % |
+| Remboursement | Dettes financières ÷ CAF | 3,7 ans | 4,4 ans | Moins de 4 ans |
+| Poids des intérêts | Intérêts ÷ EBE | 8,5 % | 10,5 % | Moins de 25 à 30 % |
+
+Les repères varient d’une banque et d’un métier à l’autre. Ils orientent la discussion, ils ne la remplacent pas.
+
+%courbes La dette rattrape les capitaux propres :: k€
+| Année | Capitaux propres | Dettes financières |
+| 2024 | 4 500 | 3 700 |
+| 2025 | 4 760 | 4 060 |
+| 2026 | 5 040 | 5 200 |
+
+? Deux repères sont dépassés en 2026. Lesquels ?
++ L’endettement
++ La durée de remboursement
+~ L’autonomie
+~ Le poids des intérêts
+> 1,03 dépasse 1, et 4,4 ans dépassent 4. L’autonomie et les intérêts restent confortables.
+
+## Dette brute, dette nette
+
+On peut retirer de la dette l’argent disponible : c’est la **dette nette**. En 2026 : 5 200 − 110 = 5 090 k€. En 2025 : 4 060 − 720 = 3 340 k€. En dette nette, la dégradation est encore plus visible : + 52 % en un an.
+
+## Les promesses faites à la banque
+
+Un contrat de prêt contient souvent des **clauses** : ne pas dépasser un certain endettement, garder une certaine marge. En anglais, on parle de « covenants ». Si l’entreprise franchit la ligne, la banque peut demander un remboursement anticipé ou un taux plus élevé.
+
+!scene [Dans le contrat des Trois Cols]
+! « Article 9 : le rapport des dettes financières sur la capacité d’autofinancement reste inférieur à 4,5. » Xan relit. Nous sommes à 4,4. Il reste un cheveu. Personne n’avait relu l’article 9 depuis la signature.
+
+## Solvable et pourtant sans argent
+
+%matrice Liquide ou solvable ? : Liquide et solvable = Tout va bien > Solvable, pas liquide = De beaux biens, une caisse vide > Liquide, pas solvable = De l’argent aujourd’hui, trop de dettes demain > Ni l’un ni l’autre = La fin approche
+
+Les Trois Cols sont solvables, mais peu liquides. Une entreprise dans ce cas se soigne : ses biens rassurent les prêteurs.
+
+?! Une compagnie de bateaux-promenade a 1 200 k€ de capitaux propres, 1 500 d’emprunts, 100 de découvert, 60 en banque, une CAF de 400, un EBE de 600 et 90 d’intérêts. Calculez les quatre ratios utiles. Elle veut emprunter 700 k€ pour un bateau électrique qui ajouterait 120 k€ de CAF. Que devient sa durée de remboursement ? Donnez votre avis.
+> **Endettement.** 1 600 ÷ 1 200 = 1,33. **Remboursement.** 1 600 ÷ 400 = 4 ans. **Intérêts.** 15 % de l’EBE. **Dette nette.** 1 540 k€.
+> **Avec le bateau.** 2 300 ÷ 520 = 4,4 ans. Endettement : 1,92.
+> **Avis.** La compagnie est déjà à la limite. Le projet est intéressant, mais il faut des fonds propres ou une aide à la transition. Avec 300 k€ d’apport, la dette serait de 2 000 k€ : 3,8 années de CAF.
+
+!retenir La liquidité regarde lundi. La solvabilité regarde les dix prochaines années.
+
+# L’âge des machines | 1
+
+Une vieille voiture peut rouler longtemps. Mais il vaut mieux savoir laquelle va s’arrêter sur l’autoroute. Les ratios d’investissement regardent sous le capot.
+
+## Le taux de vétusté
+
+**Amortissements cumulés ÷ valeur d’origine des immobilisations.**
+
+- 2025 : 4 100 ÷ 9 200 = 44,6 %.
+- 2026 : 4 620 ÷ 10 860 = 42,5 %.
+
+La fromagerie a rajeuni. Près de 57 % de la valeur de ses équipements n’est pas encore usée, du moins dans les comptes.
+
+= Taux de vétusté : Part de la valeur des immobilisations déjà amortie.
+
+!attention [Dans les comptes, pas dans l’atelier] Une cuve amortie sur dix ans peut en vivre vingt. Une tablette amortie sur trois ans peut mourir dans une cuve, le premier jour. Le ratio donne un indice, la visite donne la vérité.
+
+## L’effort d’investissement
+
+| Ratio | Formule | 2026 |
+| Taux d’investissement | Investissements ÷ valeur ajoutée | 1 900 ÷ 4 980 = 38 % |
+| Renouvellement | Investissements ÷ dotations aux amortissements | 1 900 ÷ 700 = 2,7 |
+
+Au-dessus de 1, l’entreprise fait plus que remplacer : elle grandit. En dessous pendant plusieurs années, elle vieillit en silence.
+
+? Une entreprise a de très bons résultats, un taux de vétusté de 85 % et n’investit plus depuis quatre ans. Que faut-il craindre ?
++ De grosses dépenses à venir, que les bons résultats actuels cachent
+~ Rien, elle est économe
+~ Une baisse de ses capitaux propres
+> Des machines amorties ne coûtent plus rien en dotations. Le résultat s’embellit. Puis tout tombe en panne en même temps.
+
+## Bien financer ce que l’on construit
+
+La CAF de 1 195 k€, après 640 de remboursements et 225 de dividendes, laissait 330 k€. On a investi 1 900. Il fallait donc trouver 1 570 k€. L’emprunt en a apporté 900 et le vieux camion 90. Il a manqué **580 k€** : exactement la baisse du fonds de roulement.
+
+%barres Qui a payé les 1 900 k€ d’investissement ? : Emprunt 900 k€ > Fonds de roulement 580 k€ > Reste de la CAF 330 k€ > Vente du camion 90 k€
+
+Voilà un schéma que Maialen peut montrer à ses associés. Tout le monde comprend où est l’erreur : la barre du milieu.
+
+?! Deux clubs de remise en forme ont le même bénéfice : 50 k€. Le premier a un taux de vétusté de 30 % et investit chaque année l’équivalent de ses dotations. Le second a un taux de 90 % et n’investit plus. Le second vaut-il moins cher ? Argumentez avec un exemple chiffré : il faudrait 200 k€ de machines neuves, à amortir en cinq ans.
+> Remplacer les machines du second coûterait 200 k€ et ajouterait 40 k€ de dotations par an.
+> Son bénéfice avant impôt baisserait de 40 k€, soit 30 k€ après impôt. Il tomberait de 50 à 20 k€.
+> Un acheteur doit donc retirer 200 k€ du prix, ou calculer la valeur avec un bénéfice de 20 k€. Le même chiffre en bas du compte de résultat cache deux entreprises très différentes.
+
+!retenir Un beau résultat avec de vieilles machines est un résultat en sursis.
+
+# Le film des emplois et des ressources | 1
+
+Deux bilans, deux photos. Entre les deux, 365 jours de décisions. Xan voudrait voir le film. Mme Etcheverry lance la projection : « Première bobine, les décisions qui comptent dix ans. »
+
+## Emplois stables, ressources stables
+
+Le **tableau des emplois et des ressources** explique comment le fonds de roulement a changé.
+
+= Tableau des emplois et des ressources : Tableau qui montre ce que l’entreprise a fait de son argent pendant l’année.
+
+| Emplois de 2026 | k€ | Ressources de 2026 | k€ |
+| Achats d’immobilisations | 1 900 | CAF | 1 195 |
+| Remboursements d’emprunts | 640 | Vente d’immobilisations | 90 |
+| Dividendes versés | 225 | Nouvel emprunt | 900 |
+| **Total** | 2 765 | **Total** | 2 185 |
+
+**Variation du FRNG** = 2 185 − 2 765 = **− 580 k€**. On retrouve 3 190 − 3 770.
+
+## D’où viennent ces chiffres ?
+
+| Ligne | Comment on la trouve |
+| Achats d’immobilisations | 10 860 − 9 200 + 240, la valeur d’origine du camion vendu |
+| Remboursements | 4 000 + 900 − 4 260 = 640 |
+| Dividendes | Bénéfice de 2025 moins ce qui a été gardé en réserve |
+| Vente | Le prix de vente, pas la valeur comptable |
+
+À l’examen, le tableau est donné. Mais savoir d’où sort une ligne permet d’expliquer ce qu’elle raconte.
+
+? Pourquoi les dividendes versés en 2026 concernent-ils le bénéfice de 2025 ?
++ Les associés décident du partage après la fin de l’année, donc ils sont payés l’année suivante
+~ C’est une erreur du comptable
+~ Parce que l’État les retient un an
+> Le bénéfice de 2025 est connu au printemps 2026. L’assemblée vote, puis on paie.
+
+## Lire la première partie en quatre phrases
+
+!exemple [Le commentaire]
+! En 2026, les Trois Cols ont consacré 1 900 k€ à l’investissement, soit plus des deux tiers de leurs emplois. La CAF en couvre une partie seulement, car elle sert aussi à rembourser les anciens emprunts et à payer les dividendes. Le nouvel emprunt de 900 k€ ne suffit pas. Il manque 580 k€, pris sur le fonds de roulement.
+
+## La politique qui se cache derrière les chiffres
+
+%matrice Ce que révèle la première partie : Gros investissement, gros emprunt = On prépare l’avenir avec la banque > Gros investissement, peu d’emprunt = On vide le coussin > Peu d’investissement, gros dividende = On récolte > Peu de tout, remboursements lourds = On se désendette
+
+Les Trois Cols sont dans la deuxième case. Ce n’était pas un plan. C’était une addition de bonnes décisions, prises chacune de son côté.
+
+?! Un éditeur de guides de voyage présente : CAF 420, achats d’immobilisations 150, remboursements 200, dividendes 180, vente d’un local 90, aucun emprunt nouveau. Calculez la variation du FRNG et rédigez trois phrases.
+> **Ressources.** 420 + 90 = 510. **Emplois.** 150 + 200 + 180 = 530. **Variation.** − 20 k€.
+> L’éditeur vit sur ses propres moyens : il investit peu et rembourse beaucoup. Les dividendes représentent 43 % de la CAF. Sans la vente du local, qui ne se répétera pas, le fonds de roulement aurait baissé de 110 k€ : le dividende paraît trop généreux.
+
+!retenir La première partie du tableau montre les choix des dirigeants. Lisez-la comme un journal intime.
+
+# La seconde bobine | 1
+
+« On a perdu 580 de coussin, récapitule Xan. Mais la caisse a perdu 1 490. Il manque 910. » Mme Etcheverry change la bobine. « Seconde partie : la vie de tous les jours. »
+
+## Où va la variation ?
+
+Une hausse du stock ou des clients **demande** de l’argent. Une hausse des dettes en **apporte**.
+
+| Variations de 2026, en k€ | Demande | Apport | Solde |
+| Stocks | 760 | | |
+| Clients | 520 | | |
+| Autres créances | 30 | | |
+| Fournisseurs | | 180 | |
+| Dettes fiscales et sociales | | 80 | |
+| **Exploitation** | 1 310 | 260 | − 1 050 |
+| Créances diverses | | 10 | |
+| Dettes sur immobilisations et impôt | | 130 | |
+| **Hors exploitation** | 0 | 140 | + 140 |
+| **Besoin de l’année** | | | − 910 |
+| Placements et banque | | 610 | |
+| Découverts | | 880 | |
+| **Trésorerie** | | 1 490 | + 1 490 |
+
+## La vérification finale
+
+**Variation du FRNG = variation du BFR + variation de la trésorerie nette.**
+
+− 580 = 910 + (− 1 490). L’égalité est respectée.
+
+!attention [Les signes de ce tableau] Le plan comptable écrit la seconde partie avec des signes qui étonnent. Un « besoin » y porte un signe moins, un « dégagement » un signe plus. Ne vous battez pas avec eux. Dites avec des mots : « l’exploitation a demandé 1 050 k€ ».
+
+? Les dettes envers les fournisseurs augmentent de 180 k€. Que fait cette hausse à la trésorerie ?
++ Elle l’améliore, car on garde l’argent plus longtemps
+~ Elle la réduit
+~ Elle ne change rien
+> Ne pas avoir encore payé, c’est disposer d’un crédit gratuit, dans les limites de la loi.
+
+## Le récit complet
+
+%flux L’année 2026 en cinq images : Il manque 580 pour les investissements > L’exploitation demande 1 050 > Les factures de la cave attendent, 140 > On vide 610 de réserves > On emprunte 880 au découvert
+
+La phrase de Maialen, « où est l’argent ? », a enfin sa réponse. Il est dans les caves, sur les étagères en épicéa, et chez les clients.
+
+!exemple [La phrase attendue]
+! L’exploitation absorbe 1 050 k€ en 2026, dont 760 pour le stock. Avec un fonds de roulement en baisse, la fromagerie a utilisé toutes ses réserves, puis son découvert. Sa croissance repose désormais sur la patience de la banque.
+
+?! Voici les variations d’une entreprise de confitures : stocks + 40, clients − 25, fournisseurs − 30, dettes sociales + 5, dettes sur immobilisations + 12. Le FRNG a augmenté de 60. Trouvez la variation du BFR d’exploitation, du BFR hors exploitation et de la trésorerie. Racontez.
+> **Exploitation.** 40 − 25 + 30 − 5 = + 40. **Hors exploitation.** − 12. **BFR total.** + 28.
+> **Trésorerie.** 60 − 28 = + 32 k€.
+> **Récit.** Le stock a grossi et l’entreprise a payé ses fournisseurs plus vite, ce qui demande 70. Les clients, eux, ont payé plus tôt. Grâce à un fonds de roulement renforcé, la trésorerie augmente quand même de 32 k€.
+
+!retenir Une hausse d’actif demande de l’argent. Une hausse de dette en apporte. Tout le reste est de la mise en page.
+
+# Gagné ou encaissé ? L’ETE | 1
+
+Xan a gagné un pari contre Peio : dix euros. « Tu les auras à la fin du mois », dit Peio. Xan est plus riche de dix euros, et il n’a pas de quoi acheter un sandwich. Il vient de découvrir l’**excédent de trésorerie d’exploitation**.
+
+## Le calcul
+
+**ETE = EBE − variation du BFR d’exploitation.**
+
+2026 : 1 620 − 1 050 = **570 k€**.
+
+= Excédent de trésorerie d’exploitation : Argent réellement laissé par l’activité pendant l’année, avant les intérêts et l’impôt.
+
+%barres Que sont devenus les 1 620 k€ d’EBE ? : Restés en stock et chez les clients 1 050 k€ > Arrivés dans la caisse 570 k€
+
+Sur 100 € gagnés par le métier, 35 sont arrivés dans la caisse. Les 65 autres mûrissent en cave.
+
+## L’autre chemin
+
+On peut aussi le calculer directement : argent encaissé des clients et des subventions, moins argent payé aux fournisseurs, aux salariés et à l’État. Les deux méthodes donnent le même résultat, à condition de tout prendre TTC et de compter la TVA versée.
+
+## Un signal en avance
+
+%courbes Quand l’argent annonce la suite :: k€
+| Année | EBE | ETE |
+| 2023 | 400 | 350 |
+| 2024 | 420 | 260 |
+| 2025 | 430 | 90 |
+| 2026 | 410 | − 60 |
+
+Ce graphique raconte une entreprise de meubles, inventée. L’EBE paraît solide pendant trois ans. L’ETE descend dès 2024. Quand l’EBE baisse enfin, il est tard. L’ETE est le canari dans la mine : il s’arrête de chanter le premier.
+
+? L’ETE est négatif et l’EBE positif. Que se passe-t-il ?
++ L’activité gagne de l’argent, mais elle en bloque encore plus dans ses stocks et ses clients
+~ L’activité perd de l’argent
+~ L’entreprise a trop remboursé la banque
+> Les remboursements ne sont pas dans l’ETE. Il ne parle que de l’exploitation.
+
+## Un ratio, si l’on aime
+
+On rapporte parfois l’ETE aux ventes : 570 ÷ 13 800 = 4,1 %. Comparé aux 11,7 % de l’EBE, l’écart saute aux yeux. On parle alors d’**intensité de trésorerie d’exploitation**, ou ITE.
+
+## Une année négative, faut-il paniquer ?
+
+Pas forcément. Une fromagerie qui prépare deux fois plus de meules pour l’an prochain aura un ETE très faible une année, et très beau la suivante. Ce qui compte :
+
+- la **cause** : un choix, ou un accident ?
+- la **durée** : un an, ou trois ?
+- le **financement** : prévu, ou découvert ?
+
+?! Une société de panneaux solaires a un EBE de 900 k€. Son BFR d’exploitation passe de 1 100 à 1 850 k€. Elle doit rembourser 200 k€ d’emprunt et payer 60 k€ d’intérêts et 110 k€ d’impôt. Calculez l’ETE. Peut-elle tout payer avec son activité ?
+> **ETE.** 900 − 750 = 150 k€.
+> **À payer.** 200 + 60 + 110 = 370 k€.
+> **Il manque.** 220 k€, malgré un EBE superbe.
+> **Conclusion.** L’entreprise travaille bien et encaisse mal. Avant tout nouvel emprunt, elle doit demander des acomptes à la commande et facturer dès la pose des panneaux.
+
+!retenir L’EBE est une promesse. L’ETE est l’argent sur la table.
+
+# Trois rivières et un lac | 1
+
+La caisse est un lac. Trois rivières s’y jettent ou en sortent : l’activité, l’investissement, le financement. Le **tableau de flux de trésorerie** mesure chaque rivière. C’est le tableau préféré des banques, et des enfants qui aiment les barrages.
+
+= Tableau de flux de trésorerie : Tableau qui explique la variation de la trésorerie par l’activité, l’investissement et le financement.
+
+## Le tableau des Trois Cols
+
+| Flux de 2026 | k€ |
+| CAF | 1 195 |
+| Hausse du BFR d’exploitation | − 1 050 |
+| Baisse du besoin hors exploitation lié à l’activité | + 20 |
+| **Flux de l’activité** | **165** |
+| Achats d’immobilisations | − 1 900 |
+| Vente du camion | + 90 |
+| Hausse des dettes sur immobilisations | + 120 |
+| **Flux de l’investissement** | **− 1 690** |
+| Nouvel emprunt | + 900 |
+| Remboursements | − 640 |
+| Dividendes | − 225 |
+| **Flux du financement** | **35** |
+| **Variation de la trésorerie** | **− 1 490** |
+| Trésorerie au début | 660 |
+| Trésorerie à la fin | − 830 |
+
+## Lire chaque rivière
+
+**L’activité : 165 k€.** C’est minuscule face à une CAF de 1 195. Presque tout est resté dans le BFR.
+
+**L’investissement : − 1 690 k€.** La cave, les étagères, les machines. Une facture de 120 k€ reste à payer : elle sortira en 2027. Notez-le, c’est une mauvaise surprise déjà connue.
+
+**Le financement : 35 k€.** L’emprunt nouveau a servi à rembourser l’ancien et à payer les dividendes. La banque a donné d’une main et repris de l’autre.
+
+? Quel flux doit, à long terme, payer les autres ?
++ Celui de l’activité
+~ Celui du financement
+~ Celui de l’investissement
+> Emprunter ou vendre ses biens ne peut pas durer. Seule l’activité recommence chaque année.
+
+## Le flux libre
+
+On additionne souvent le flux de l’activité et celui de l’investissement : 165 − 1 690 = − 1 525 k€. C’est le **flux de trésorerie disponible**, ou flux libre. Positif, il permet de rembourser et de verser des dividendes. Négatif, il oblige à trouver de l’argent dehors.
+
+Une année négative n’est pas grave quand on construit. Cinq années négatives, si.
+
+## Comparé au tableau précédent
+
+| Point | Emplois et ressources | Flux de trésorerie |
+| Il explique | La variation du FRNG | La variation de la trésorerie |
+| Il utilise | Des notions de bilan | Des mouvements d’argent |
+| Il plaît | Au plan comptable | Aux banques et aux investisseurs |
+
+!attention [Les intérêts, où sont-ils ?] Dans la présentation habituelle en France, ils sont déjà dans la CAF, donc dans l’activité. D’autres présentations les placent dans le financement. Regardez le tableau donné avant de comparer deux entreprises.
+
+?! Complétez et commentez. Un camping a une CAF de 310. Son BFR a baissé de 25. Il a acheté 480 de chalets et vendu un terrain 60. Il a emprunté 200, remboursé 90 et versé 40 de dividendes. Trésorerie au départ : 75.
+> **Activité.** 310 + 25 = 335. **Investissement.** − 480 + 60 = − 420. **Financement.** 200 − 90 − 40 = 70.
+> **Variation.** 335 − 420 + 70 = − 15. **À la fin.** 60 k€.
+> **Commentaire.** L’activité paie 80 % des investissements nets. L’emprunt complète sans excès. La trésorerie reste positive : le camping grandit en marchant, pas en courant.
+
+!retenir Trois rivières : activité, investissement, financement. Une seule prend sa source dans l’entreprise.
+
+# Reconnaître une entreprise à ses flux | 1
+
+Xan joue avec Mme Etcheverry. Elle donne trois signes, il doit deviner l’entreprise. « Plus, moins, moins. » Facile. « Moins, moins, plus. » Aussi. « Moins, plus, moins. » Xan devient pâle.
+
+## Le jeu des signes
+
+| Activité | Investissement | Financement | Portrait |
+| + | − | − | **Adulte** : elle se paie, rembourse, récompense |
+| + | − | + | **En croissance** : elle gagne, et emprunte pour aller plus vite |
+| − | − | + | **Bébé** : elle dépense avant de gagner |
+| − | + | − | **En détresse** : elle vend ses biens pour rembourser |
+| + | + | − | **En repli** : elle vend, se désendette, se recentre |
+| − | + | + | **Dernier recours** : elle vend et emprunte pour tenir |
+
+Les Trois Cols affichent +, −, +. Une entreprise en croissance. Mais regardez les montants : + 165, − 1 690, + 35. Les signes sont ceux de la croissance, les chiffres ceux d’une croissance sans carburant.
+
+? Une jeune entreprise affiche − 400, − 200, + 900. Est-ce forcément mauvais ?
++ Non, si ses associés ont apporté l’argent en connaissance de cause et si un calendrier existe
+~ Oui, un flux d’activité négatif annonce toujours la fin
+~ Non, car le total est positif
+> Beaucoup de jeunes entreprises commencent ainsi. La question est : combien de mois l’argent tiendra-t-il ? Ici, 900 couvrent un an et demi.
+
+## Suivre trois années
+
+Une seule année peut tromper. Voici trois ans d’une brasserie inventée.
+
+| En k€ | 2024 | 2025 | 2026 |
+| Activité | 220 | 240 | 90 |
+| Investissement | − 60 | − 300 | − 40 |
+| Financement | − 120 | 100 | − 130 |
+| **Variation** | 40 | 40 | − 80 |
+
+En 2024, une adulte tranquille. En 2025, un gros achat financé par la banque. En 2026, l’activité chute alors que les nouveaux remboursements commencent. L’achat de 2025 n’a pas encore tenu ses promesses. Voilà la question à poser à son dirigeant.
+
+## Trois ratios de flux
+
+| Ratio | Formule | Trois Cols |
+| Conversion | Flux de l’activité ÷ CAF | 14 % |
+| Couverture | Flux de l’activité ÷ investissements | 9 % |
+| Remboursement | Flux de l’activité ÷ remboursements | 26 % |
+
+Avec 165 k€, l’activité couvre un quart des remboursements d’emprunt. Le reste a dû venir d’ailleurs. C’est le chiffre le plus inquiétant de tout le dossier.
+
+!exemple [La phrase attendue]
+! Le flux de l’activité, de 165 k€, ne couvre ni les investissements ni même les remboursements d’emprunt. La fromagerie dépend de financements extérieurs. Cette situation peut se comprendre une année de grands travaux, mais elle doit s’inverser dès 2027.
+
+?! Associez chaque ligne à une entreprise et justifiez. Flux en M€ : **1.** + 850, − 300, − 500. **2.** − 45, − 10, + 70. **3.** − 20, + 60, − 45. Entreprises : une marque de vêtements en difficulté qui vend ses boutiques, un géant de l’eau minérale, une société de médicaments qui cherche encore son premier traitement.
+> **1.** Le géant de l’eau : une activité énorme et stable, des investissements modérés, des dividendes et des remboursements.
+> **2.** La société de médicaments : elle dépense pour chercher, et ses associés financent.
+> **3.** La marque de vêtements : l’activité perd de l’argent, elle vend ses murs et la banque se fait rembourser. Il reste peu de murs.
+
+!retenir Les signes donnent le portrait. Les montants donnent la santé. Trois années donnent la direction.
+
+# Les signes avant la chute | 1
+
+Une entreprise ne tombe presque jamais un mardi, sans prévenir. Elle envoie des signaux pendant deux ou trois ans. M. Lafitte garde une liste dans son tiroir. Il la montre rarement, et toujours trop tard.
+
+## Les signaux dans les comptes
+
+| Signal | Pourquoi il inquiète |
+| L’EBE baisse alors que les ventes tiennent | Le métier s’abîme |
+| L’ETE est négatif deux ans de suite | L’argent ne rentre plus |
+| Le délai des fournisseurs s’allonge d’un coup | On ne peut plus payer |
+| Le découvert devient permanent | Il remplace un financement long |
+| Les investissements s’arrêtent | On survit au lieu de construire |
+| Les capitaux propres fondent | Les pertes mangent le socle |
+
+## Les signaux hors des comptes
+
+%flux Dans les couloirs : Le comptable démissionne > Les comptes arrivent en retard > Le dirigeant ne répond plus > Les bons vendeurs partent > Les fournisseurs veulent être payés avant
+
+Un ratio peut se maquiller une année. Une démission en série, beaucoup moins.
+
+? Quel changement est le plus alarmant ?
++ Les fournisseurs, payés à 40 jours, le sont soudain à 85 jours, sans nouvel accord
+~ Le délai des clients passe de 40 à 42 jours
+~ Le résultat net baisse de 3 %
+> L’entreprise fait crédit sur le dos de ses fournisseurs, au-delà de ce que permet la loi. C’est souvent l’avant-dernière étape.
+
+## Les outils de mesure
+
+- La **cotation de la Banque de France** : une note donnée à beaucoup d’entreprises selon leur capacité à tenir leurs engagements. Les banques la consultent.
+- Les **scores** : des formules qui mélangent plusieurs ratios pour estimer un risque de défaillance. Pratiques, mais aveugles aux cas particuliers.
+- Les **retards publics** : dettes envers l’État ou les caisses sociales, parfois inscrites dans un registre.
+
+## Quand l’argent manque vraiment
+
+En droit français, une entreprise est en **cessation des paiements** quand elle ne peut plus payer ce qui est dû avec ce qu’elle a de disponible. Le dirigeant doit la déclarer au tribunal dans les 45 jours, sauf s’il a demandé une conciliation.
+
+= Cessation des paiements : Impossibilité de payer les dettes arrivées à leur date avec l’argent disponible.
+
+Mais on peut agir bien avant : un mandataire, une conciliation, une sauvegarde. Plus on demande tôt, plus il reste de solutions. La honte coûte plus cher que les avocats.
+
+!luxembourg Au Luxembourg aussi, le droit prévoit depuis 2023 des mesures pour aider une entreprise en difficulté avant la faillite, comme un accord avec les créanciers ou un sursis. Le principe est le même : plus tôt on parle, mieux on s’en sort.
+
+?! Une entreprise de menuiserie envoie ces nouvelles : ventes stables, EBE de 9 à 4 % des ventes, délai des fournisseurs de 42 à 71 jours, découvert utilisé 340 jours sur 365, responsable d’atelier parti chez un concurrent. Classez ces signaux par gravité et proposez trois actions pour ce mois-ci.
+> **Le plus grave.** La marge divisée par deux : c’est la cause. Ensuite, les fournisseurs à 71 jours et le découvert permanent : ce sont les conséquences. Le départ du chef d’atelier peut être à la fois une cause et une conséquence.
+> **Cette semaine.** Dresser la liste exacte de ce qui est dû et des encaissements attendus.
+> **Dans quinze jours.** Trouver les chantiers vendus à perte et revoir les devis.
+> **Ce mois-ci.** Parler à la banque et aux fournisseurs avec un plan, et demander conseil au tribunal sur une procédure amiable si le plan ne tient pas.
+
+!retenir Les chiffres chuchotent avant de crier. Écoutez les délais, les départs et les silences.
+
+# Le rapport que personne n’avait demandé | 1
+
+Un grand distributeur écrit à Maialen : « Merci de nous indiquer vos émissions, votre consommation d’eau et la rémunération de vos éleveurs. » Maialen soupire. Puis elle remarque une chose : la lettre est signée par le service des **achats**. Plus de réponses, plus de commandes.
+
+## Trois lettres et une idée
+
+%matrice Les trois piliers, et ce qui les relie : E, environnement = Énergie, eau, sol, climat, animaux > S, social = Santé, salaires, formation, éleveurs > G, gouvernance = Qui décide, qui contrôle, qui peut parler > Finance = L’argent nécessaire pour les trois autres
+
+La **performance globale** regarde les quatre cases ensemble. Une entreprise très rentable qui pollue sa rivière vit à crédit. Le créancier est la rivière.
+
+= Performance globale : Performance financière, sociale et environnementale, regardées ensemble.
+
+## Qui doit publier quoi ?
+
+En Europe, la directive **CSRD** oblige les très grandes entreprises à publier un rapport de durabilité. Après la simplification adoptée en 2026, elle vise celles qui ont plus de 1 000 salariés **et** plus de 450 millions d’euros de chiffre d’affaires. Les États doivent l’inscrire dans leur droit au plus tard en mars 2027.
+
+La fromagerie n’est donc pas concernée. Mais ses clients le sont. Ils lui demandent des chiffres. Une norme simplifiée et volontaire existe pour les petites et moyennes entreprises.
+
+## La double matérialité
+
+%flux Deux questions dans deux sens : Le climat change-t-il nos comptes ? > Nos fromages changent-ils le climat ?
+
+La première est la matérialité **financière** : une sécheresse réduit le lait. La seconde est la matérialité **d’impact** : le petit-lait versé dans la rivière tue les truites. Un sujet important dans un seul des deux sens mérite déjà d’être traité.
+
+? La sécheresse réduit la production de lait et fait monter son prix. De quoi parle-t-on ?
++ De l’effet du monde sur l’entreprise, la matérialité financière
+~ De l’effet de l’entreprise sur le monde
+~ De la taxonomie verte
+> Et si la fromagerie pompe l’eau de la nappe pendant la sécheresse, l’autre sens s’ajoute.
+
+## Où trouver ces informations ?
+
+| Source | Ce qu’on y trouve |
+| Rapport de gestion ou de durabilité | Objectifs, résultats, limites |
+| Bilan carbone | Émissions par poste |
+| Registre des accidents, bilan social | Santé, absences, formation |
+| Factures d’eau et d’énergie | Consommations réelles |
+| Presse et riverains | Ce que le rapport oublie |
+
+!attention [Le vernis vert] « Notre fromage respecte la nature » : aucune unité, aucune date, aucune preuve. Un bon indicateur a un chiffre, un périmètre, une année de comparaison. Et il ne disparaît pas l’année où il devient mauvais.
+
+?! Un fabricant de tee-shirts écrit : « Nous avons réduit nos émissions de 40 %. » Écrivez cinq questions à poser avant d’applaudir.
+> **1.** Par rapport à quelle année ? Une année exceptionnelle fausse tout.
+> **2.** Au total, ou par tee-shirt ? Si les ventes ont triplé, le total a peut-être augmenté.
+> **3.** Sur quel périmètre ? Les bureaux seulement, ou aussi les usines des fournisseurs et le transport ?
+> **4.** Par une vraie baisse, ou par l’achat de crédits de compensation ?
+> **5.** Qui a vérifié ?
+
+!retenir Les informations de durabilité sont devenues des informations d’affaires. On les lit avec la même exigence que les comptes.
+
+# Relier l’argent, les gens et les brebis | 1
+
+Xan prépare un tableau. À gauche, les chiffres de l’année. À droite, ceux que personne n’avait jamais mis à côté. Peio s’approche. « Ah. Voilà ce que je voulais dire depuis six mois. »
+
+## Le tableau de durabilité des Trois Cols
+
+| Indicateur | 2025 | 2026 |
+| Lait ramassé à moins de 60 km | 96 % | 78 % |
+| Prix payé aux bergers, pour 1 000 litres | 1 120 € | 1 240 € |
+| Énergie par tonne de fromage, en kWh | 2 150 | 1 980 |
+| Petit-lait valorisé | 60 % | 85 % |
+| Accidents avec arrêt | 3 | 6 |
+| Absences pour maladie | 4,1 % | 6,3 % |
+| Heures de formation par salarié | 14 | 6 |
+
+## Trois histoires cachées
+
+**Le lait vient de plus loin.** Pour répondre à la demande, la fromagerie achète à de nouveaux éleveurs, plus éloignés. Le transport augmente. L’identité du fromage s’éloigne aussi. Un jour, un client demandera la carte.
+
+**L’équipe fatigue.** Deux fois plus d’accidents, plus d’absences, deux fois moins de formation. L’intérim a doublé. On forme moins au moment où arrivent les nouveaux. Le tableau social confirme le compte de résultat.
+
+**La nouvelle cave est un progrès.** Elle consomme moins par tonne. Le petit-lait, vendu à une usine d’aliments, ne part plus à la rivière. Un déchet est devenu un produit.
+
+? Quelle phrase relie correctement deux mondes ?
++ « Le recours à l’intérim et la baisse de la formation accompagnent le doublement des accidents : la croissance fragilise l’équipe »
+~ « Les accidents doublent. L’énergie baisse. »
+~ « Les accidents doublent, donc le résultat net augmente »
+> La première relie des faits et propose une explication prudente. La dernière inverse la logique.
+
+## Mettre un prix sur ce qui n’en a pas
+
+%matrice Du fait à l’euro : Accidents = Arrêts, remplacements, cotisations plus fortes > Bergers mieux payés = Un coût, mais une fidélité et une qualité > Énergie en baisse = Une charge en moins tous les ans > Lait lointain = Transport, et risque de perdre une appellation
+
+Si chaque accident coûte en moyenne 12 000 € entre l’absence, le remplacement et le temps perdu, six accidents valent 72 000 €. Former tout le monde deux jours de plus coûterait 40 000 €. La prévention est ici une bonne affaire, en plus d’être une évidence. Ces deux montants sont des hypothèses, à vérifier avec les chiffres de l’entreprise.
+
+## La conclusion globale
+
+!exemple [Un diagnostic en quatre dimensions]
+! Les Trois Cols sont une entreprise **rentable** et **appréciée**, dont l’outil devient plus sobre. Mais la croissance a été **mal financée** et a **fatigué l’équipe**. Les deux problèmes ont la même cause : tout est allé trop vite. La priorité est de ralentir un an, de former, et de remplacer le découvert par un financement long.
+
+Voyez comme les chiffres financiers et humains mènent à la même conclusion. C’est exactement ce que le jury appelle une « conclusion globale ».
+
+?! Une entreprise de livraison à vélo présente : ventes + 30 %, EBE + 5 %, kilomètres par livreur + 25 %, accidents de 4 à 13, départs de livreurs de 20 à 55 %, colis cassés de 1 à 4 %. Écrivez une conclusion globale en cinq lignes et une action prioritaire.
+> L’entreprise grandit vite, mais presque toute la croissance repose sur les jambes de ses livreurs. Ils roulent 25 % de plus. Les accidents ont triplé et plus de la moitié de l’équipe est partie dans l’année.
+> Les clients commencent à le sentir : quatre colis sur cent arrivent cassés. L’EBE ne gagne que 5 % : recruter et remplacer coûte cher.
+> **Priorité.** Limiter la distance par jour et embaucher, même si l’EBE baisse quelques mois. Sinon, les départs et la casse détruiront les ventes.
+
+!retenir Quand les chiffres d’argent et les chiffres humains racontent la même histoire, vous tenez votre conclusion.
+
+# Une page pour Maialen | 1
+
+Xan a rempli un cahier. Vingt ratios, six tableaux, trois taches de café. Mme Etcheverry lui prend le cahier des mains et lui rend une feuille. Une seule. « Maintenant, écris. »
+
+## De l’enquête à la page
+
+%flux Quatre tris successifs : Vingt ratios > Six constats > Trois causes > Une conclusion
+
+| Constat | Preuve | Cause |
+| Belle croissance | Ventes + 15 %, marge stable | Demande forte, prix tenus |
+| Le BFR explose | 96 à 111 jours | Affinage plus long, clients plus lents |
+| Le coussin maigrit | FRNG − 580 k€ | Cave payée trop peu par de l’argent long |
+| La caisse est vide | + 660 à − 830 k€ | Les deux lignes précédentes |
+| La dette approche de la limite | 4,4 ans de CAF, plafond de 4,5 | Découvert de 940 k€ |
+| L’équipe fatigue | Accidents doublés, formation divisée par deux | Trop d’intérim, trop vite |
+
+## La note
+
+!exemple [Note de synthèse à Mme la directrice]
+! **Conclusion.** La fromagerie est rentable et solide, mais sa croissance a été financée par le découvert. Il faut, en 2027, remettre de l’argent long, raccourcir les délais et laisser l’équipe souffler.
+! **Une activité en bonne santé.** Les ventes atteignent 13,8 M€, soit 15 % de plus. L’EBE représente 11,7 % des ventes, au-dessus du secteur. La rentabilité économique, de 6,8 %, reste supérieure au coût de la dette.
+! **Un financement déséquilibré.** L’entreprise a investi 1 900 k€ avec 900 k€ d’emprunt seulement. En même temps, le besoin d’exploitation a gagné 1 050 k€. Le fonds de roulement ne suffit plus. La trésorerie perd 1 490 k€ en un an.
+! **Une équipe sous tension.** L’intérim a doublé, les accidents aussi, et la formation a reculé.
+! **Propositions.** 1. Avant fin janvier : transformer 800 k€ de découvert en emprunt sur sept ans. 2. Avant mars : ramener les clients à 45 jours, ce qui libère environ 280 k€. 3. Avant l’été : deux jours de formation pour chacun, et six embauches à la place de l’intérim. 4. Cette année : pas de nouvelle cave, et un dividende réduit de moitié.
+
+La note tient en une page. Chaque proposition a une date et un effet. Le lecteur sait quoi faire lundi matin.
+
+## Vérifier une note avant de l’envoyer
+
+- La conclusion est-elle dans les trois premières lignes ?
+- Chaque chiffre est-il exact et utile ?
+- Les causes sont-elles expliquées, ou seulement les symptômes ?
+- Les actions ont-elles une date ?
+- Le ton est-il respectueux ? On juge une situation, pas une personne.
+
+? Pourquoi proposer de transformer le découvert en emprunt ?
++ La cave durera vingt ans : elle doit être payée avec de l’argent de long terme
+~ Parce que l’emprunt ne coûte rien
+~ Pour cacher la dette
+> La dette totale ne change pas. Mais la banque ne pourra plus la réclamer en quelques semaines, et le fonds de roulement remonte de 800 k€.
+
+?! Réécrivez cette conclusion d’élève : « L’entreprise a un BFR trop élevé et une trésorerie négative, il faut donc augmenter la trésorerie et diminuer le BFR. Elle doit aussi améliorer sa rentabilité. » Dites d’abord ce qui ne va pas.
+> **Ce qui ne va pas.** L’élève répète le problème à l’envers. Dire « il faut augmenter la trésorerie » n’aide personne. Aucune cause, aucun chiffre, aucune date. Et la rentabilité n’est pas en cause.
+> **Une réécriture.** « La trésorerie est négative de 830 k€, car le besoin d’exploitation a grandi de 1 050 k€ pendant que l’entreprise payait une cave avec son découvert. Nous conseillons de relancer dès ce mois les cinq plus gros clients en retard, et de demander un emprunt de 800 k€ sur sept ans. »
+
+!retenir Une bonne note se lit en deux minutes et se met en œuvre lundi.
+
+# Un diagnostic de bout en bout | 1
+
+À vous. Prenez une feuille, une calculatrice et une heure. Voici les Kayaks de l’Ouvèze, un fabricant de bateaux légers dans la Drôme. Son dirigeant demande : « Puis-je continuer comme ça ? »
+
+## Les documents
+
+| En k€ | 2025 | 2026 |
+| Chiffre d’affaires | 5 000 | 5 100 |
+| Valeur ajoutée | 2 000 | 1 950 |
+| Personnel | 1 420 | 1 510 |
+| EBE | 520 | 380 |
+| Résultat d’exploitation | 300 | 130 |
+| Résultat net | 190 | 55 |
+| CAF | 400 | 300 |
+| Capitaux propres | 1 800 | 1 805 |
+| Emprunts | 1 000 | 1 130 |
+| Découvert | 0 | 170 |
+| FRNG | 900 | 860 |
+| BFR d’exploitation | 750 | 1 030 |
+| Trésorerie nette | 150 | − 170 |
+
+Flux de 2026 : investissements 420, emprunt nouveau 230, remboursements 100, dividendes 50. Accidents : 1 puis 5. Retours de clients : 1,5 puis 6 % des bateaux. L’impôt est de 25 %.
+
+?! Calculez pour les deux années : EBE ÷ ventes, personnel ÷ valeur ajoutée, rentabilité économique après impôt, rentabilité financière, BFR en jours de ventes et dettes financières ÷ CAF. Présentez un tableau.
+> | Ratio | 2025 | 2026 |
+> | EBE ÷ ventes | 10,4 % | 7,5 % |
+> | Personnel ÷ valeur ajoutée | 71 % | 77,4 % |
+> | Rentabilité économique | 8,0 % | 3,1 % |
+> | Rentabilité financière | 10,6 % | 3,0 % |
+> | BFR, en jours de ventes | 54 | 72,7 |
+> | Dettes ÷ CAF | 2,5 ans | 4,3 ans |
+> Rentabilité économique de 2026 : 130 × 0,75 ÷ (1 805 + 1 300) = 3,1 %.
+
+?! Établissez le tableau des trois flux de 2026 et calculez l’ETE. Vérifiez avec la variation de la trésorerie.
+> **Activité.** 300 − 280 = 20. **Investissement.** − 420. **Financement.** 230 − 100 − 50 = 80.
+> **Variation.** 20 − 420 + 80 = − 320. De + 150 à − 170 : exact.
+> **ETE.** 380 − 280 = 100 k€.
+
+?! Rédigez la note au dirigeant : conclusion, trois constats reliés entre eux, trois actions datées. Une page au plus.
+> **Conclusion.** Non, l’entreprise ne peut pas continuer ainsi. Le métier gagne de moins en moins, et la qualité explique une grande partie du problème.
+> **Le métier s’abîme.** Les ventes stagnent et la valeur ajoutée recule, alors que les salaires augmentent. L’EBE perd 27 %. La rentabilité économique tombe de 8 à 3,1 %, à peine plus que le prix de la dette.
+> **La qualité recule.** Les retours passent de 1,5 à 6 % des bateaux, et les accidents de un à cinq. Refaire un kayak coûte du temps et de la matière. Cela explique sans doute les heures en plus et le stock plus lourd.
+> **L’argent ne rentre plus.** Le BFR gagne près de dix-neuf jours. L’activité n’apporte que 20 k€, alors que l’entreprise investit 420.
+> **Actions.** 1. Cette semaine : trouver la cause des retours avec l’atelier, et arrêter les modèles défectueux. 2. Ce trimestre : suspendre les investissements non commandés et le dividende. 3. Avant l’été : réparer et vendre les bateaux rendus, pour réduire le stock.
+> **Limite.** Le lien entre qualité et accidents reste à vérifier sur place.
+
+## Comment noter votre copie
+
+| Critère | Points sur 20 |
+| Ratios exacts | 6 |
+| Flux et ETE | 4 |
+| Les constats sont reliés | 5 |
+| Les actions sont précises et datées | 3 |
+| L’aspect humain et la qualité sont traités | 2 |
+
+? Quel élément distingue surtout une très bonne copie ici ?
++ Relier les retours de clients, les accidents et la baisse de l’EBE
+~ Calculer deux ratios de plus
+~ Recopier proprement les tableaux
+> Le tableau financier dit que cela va mal. Les retours disent pourquoi.
+
+!retenir Un diagnostic complet répond à la question posée, relie les chiffres aux gens, et finit par un lundi matin.
+
+# L’argent aussi prend de l’âge | 2
+
+Peio ouvre un fromage de six mois, puis un de douze. Même lait, même cave. Le second vaut plus cher. Xan a une révélation : « L’argent, c’est pareil ! » Peio réfléchit. « Sauf que l’argent sent moins bon. » On peut commencer.
+
+## Pourquoi le temps a un prix
+
+Entre 1 000 € aujourd’hui et 1 000 € dans un an, tout le monde choisit aujourd’hui. Trois raisons :
+
+- **On peut le placer.** Il rapportera quelque chose.
+- **Les prix montent.** Dans un an, il achètera un peu moins.
+- **Rien n’est sûr.** Celui qui promet peut disparaître.
+
+L’**intérêt** est le loyer de l’argent. Celui qui prête s’en prive. Celui qui emprunte en profite tout de suite et paie pour cela.
+
+= Intérêt : Prix payé pour utiliser l’argent d’un autre pendant un certain temps.
+
+## Les intérêts simples
+
+Pour une durée courte, en général moins d’un an, l’intérêt se calcule une seule fois, sur la somme de départ.
+
+**Intérêt = somme × taux × nombre de jours ÷ 360**
+
+!exemple [Un surplus de printemps]
+! La fromagerie place 80 000 € pendant 75 jours à 3,6 % par an.
+! 80 000 × 0,036 × 75 ÷ 360 = 600 €. À la fin, elle retrouve 80 600 €.
+
+Pourquoi 360 et non 365 ? C’est un vieil usage de banquier, du temps où l’on calculait à la plume. Avec 360, tout tombe juste plus souvent.
+
+? Un prêt de 30 000 € pendant 60 jours, à 6 % par an. Quel est l’intérêt ?
++ 300 €
+~ 1 800 €
+~ 180 €
+> 30 000 × 6 % × 60 ÷ 360 = 300 €. Soixante jours, c’est un sixième d’année.
+
+## Compter les jours
+
+On compte les jours réels entre deux dates, en oubliant le premier ou le dernier, mais pas les deux. Du 10 mars au 25 mai : 21 jours en mars, 30 en avril, 25 en mai, soit **76 jours**.
+
+## Intérêts d’avance ou à la fin
+
+Certains placements paient l’intérêt **à la fin**. D’autres le paient **tout de suite**. Emprunter 100 000 € à 6 % pendant un an avec intérêts d’avance, c’est recevoir 94 000 € et rendre 100 000. Le vrai taux est de 6 000 ÷ 94 000 = 6,38 %. La publicité dit 6 %. La calculatrice dit 6,38.
+
+!attention [Le bon réflexe] Avant de comparer deux taux, demandez toujours : quand l’intérêt est-il payé, et sur quelle somme ?
+
+?! Un fournisseur de boîtes propose : « Payez 20 000 € dans 60 jours, ou 19 700 € tout de suite. » La fromagerie peut utiliser son découvert à 7 %. Que choisir ? Calculez aussi le taux annuel de cette remise.
+> **Coût du découvert.** 19 700 × 7 % × 60 ÷ 360 = 229,83 €.
+> **Gain de la remise.** 300 €.
+> Payer tout de suite rapporte environ 70 €. On choisit 19 700 €, si la banque le permet encore.
+> **Taux de la remise.** 300 ÷ 19 700 × 360 ÷ 60 = 9,1 % par an. Il est supérieur aux 7 % du découvert.
+
+!retenir L’intérêt est un loyer. En dessous d’un an : somme, taux, jours, 360.
+
+# Les intérêts qui travaillent | 2
+
+« Si je mets 50 000 € de côté pour la retraite d’un berger, dans huit ans, j’aurai combien ? » demande Maialen. Xan calcule de tête, comme au collège : 3,5 % fois huit, 28 %, donc 64 000. Mme Etcheverry tousse. « Et les intérêts des intérêts, ils sont partis en vacances ? »
+
+## La boule de neige
+
+La première année, 50 000 € rapportent 1 750 €. La deuxième, on touche 3,5 % sur 51 750. L’intérêt a fait un petit. Ce sont les **intérêts composés**.
+
+**Valeur future = somme × (1 + taux) puissance n**
+
+50 000 × 1,035⁸ = **65 840 €**. La boule de neige a ajouté 1 840 € au calcul de Xan.
+
+%courbes Simple ou composé ? 1 000 € à 7 % :: €
+| Années | Intérêts simples | Intérêts composés |
+| 0 | 1 000 | 1 000 |
+| 5 | 1 350 | 1 403 |
+| 10 | 1 700 | 1 967 |
+| 20 | 2 400 | 3 870 |
+| 30 | 3 100 | 7 612 |
+
+Pendant cinq ans, les deux courbes se tiennent la main. Au bout de trente ans, elles n’habitent plus dans la même ville.
+
+!exemple [L’astuce des 70]
+! Pour savoir en combien d’années une somme double, divisez 70 par le taux. À 7 %, elle double en dix ans environ. À 2 %, en trente-cinq ans.
+
+## Le voyage du retour
+
+**Actualiser**, c’est faire le chemin inverse : on part du futur et l’on revient à aujourd’hui.
+
+**Valeur actuelle = somme future ÷ (1 + taux) puissance n**
+
+Un client promet 100 000 € dans dix ans. À 5 %, cette promesse vaut aujourd’hui 100 000 ÷ 1,05¹⁰ = **61 391 €**.
+
+= Valeur actuelle : Ce que vaut aujourd’hui une somme que l’on recevra plus tard.
+= Valeur acquise : Ce que deviendra plus tard une somme placée aujourd’hui.
+
+? Une promesse de 10 000 € dans quatre ans. Le taux monte de 4 à 8 %. Que devient sa valeur actuelle ?
++ Elle baisse, de 8 548 à 7 350 €
+~ Elle monte
+~ Elle reste la même, car la promesse n’a pas changé
+> La promesse n’a pas bougé, mais notre exigence a augmenté.
+
+## Quel taux choisir ?
+
+C’est la question la plus importante, et la moins mathématique. Le taux dit combien on exige pour attendre et pour prendre un risque.
+
+%flux De quoi est fait un taux ? : Un loyer sans risque > Plus la hausse des prix > Plus une prime pour le risque
+
+Pour une somme due par un État solide, on prend un taux faible. Pour un projet incertain, un taux plus fort. Le module sur le financement montrera comment le calculer.
+
+?! Une tante propose à Xan : 5 000 € maintenant, 6 000 € dans trois ans, ou 7 500 € dans huit ans. Xan peut placer son argent à 5 % par an. Que choisit-il ? Et s’il avait une dette à 9 % ?
+> **À 5 %.** 6 000 ÷ 1,05³ = 5 183 €. 7 500 ÷ 1,05⁸ = 5 076 €. Le meilleur choix est 6 000 € dans trois ans.
+> **À 9 %.** 6 000 ÷ 1,09³ = 4 633 €. 7 500 ÷ 1,09⁸ = 3 764 €. Il prend 5 000 € tout de suite et rembourse sa dette.
+> Même tante, même offre, autre réponse. Le taux dépend de celui qui choisit.
+
+!retenir Pour aller vers demain, on multiplie. Pour revenir à aujourd’hui, on divise. Et l’on compare toujours à la même date.
+
+# Des sommes qui reviennent chaque année | 2
+
+La fromagerie veut louer une boutique à Bayonne : 20 000 € par an pendant cinq ans. Le propriétaire propose aussi un paiement unique. Combien vaut, aujourd’hui, cette file de cinq loyers ? On pourrait les actualiser un par un. Il existe un raccourci.
+
+## Une file de sommes égales
+
+Quand on paie ou reçoit la même somme chaque année, on parle d’**annuités constantes**.
+
+| Fin d’année | Loyer | Valeur aujourd’hui, à 4 % |
+| 1 | 20 000 | 19 231 |
+| 2 | 20 000 | 18 491 |
+| 3 | 20 000 | 17 780 |
+| 4 | 20 000 | 17 096 |
+| 5 | 20 000 | 16 439 |
+| **Total** | 100 000 | 89 036 |
+
+Le raccourci donne directement le total.
+
+**Valeur actuelle = annuité × [1 − (1 + t) puissance − n] ÷ t**
+
+[1 − 1,04⁻⁵] ÷ 0,04 = 4,4518. Puis 20 000 × 4,4518 = **89 036 €**. Ce 4,4518 veut dire : cinq euros étalés sur cinq ans valent 4,45 € aujourd’hui.
+
+## Et si l’on épargne chaque année ?
+
+Pour la valeur au bout de la file, on utilise l’autre formule.
+
+**Valeur future = annuité × [(1 + t) puissance n − 1] ÷ t**
+
+Placer 20 000 € par an pendant cinq ans, à 4 %, donne 20 000 × 5,4163 = **108 326 €** le jour du dernier versement.
+
+!exemple [Mettre de côté pour une cuve]
+! Dans six ans, il faudra remplacer la grande cuve : 300 000 €. On peut placer à 3 %. Combien verser chaque année ?
+! 300 000 ÷ [(1,03⁶ − 1) ÷ 0,03] = 300 000 ÷ 6,4684 = **46 379 €** par an.
+
+## Au début ou à la fin ?
+
+Un loyer se paie souvent **au début** de l’année. Chaque somme arrive alors un an plus tôt. Il suffit de multiplier par (1 + t) : 89 036 × 1,04 = 92 598 €.
+
+!attention [La première question à se poser] Le premier versement a-t-il lieu aujourd’hui ou dans un an ? La moitié des erreurs de ce chapitre vient de là. Dessinez une ligne du temps avant de calculer.
+
+? On vous propose 1 000 € par an pendant trois ans, le premier versement dans un an, à 5 %. Quelle est la valeur aujourd’hui ?
++ Environ 2 723 €
+~ 3 000 €
+~ Environ 3 153 €
+> 1 000 × [1 − 1,05⁻³] ÷ 0,05 = 2 723,25. La dernière réponse est la valeur au bout de trois ans.
+
+## Une file sans fin
+
+Certaines sommes ne s’arrêtent jamais, ou presque. Une rente de 12 000 € par an, à 5 %, vaut 12 000 ÷ 0,05 = **240 000 €**. Si elle augmente de 2 % par an : 12 000 ÷ (0,05 − 0,02) = 400 000 €. Cette petite formule servira pour évaluer une action.
+
+## Sur la calculatrice
+
+Une calculatrice financière demande cinq valeurs : n, taux, valeur actuelle, annuité, valeur future. On en donne quatre, elle trouve la cinquième. Mais sur la copie, écrivez toujours la formule et les chiffres. Le correcteur ne voit pas votre écran.
+
+?! Un vieux moulin est à vendre : 150 000 € comptant, ou 40 000 € aujourd’hui et 30 000 € par an pendant quatre ans. Vous pouvez emprunter à 5 %. Quelle offre choisir ? À partir de quel taux changeriez-vous d’avis ?
+> **Valeur de la seconde offre.** 40 000 + 30 000 × 3,546 = 146 379 €. Elle est meilleure de 3 600 €.
+> **Taux d’équilibre.** On cherche t avec 30 000 × facteur = 110 000, soit un facteur de 3,667. À 3,5 %, le facteur vaut 3,673. À 4 %, 3,630. L’équilibre est vers **3,6 %**.
+> Si vous pouvez emprunter à moins de 3,6 %, payez comptant. Sinon, étalez.
+
+!retenir Une file de sommes égales se calcule en une ligne. Avant tout, demandez la date de la première.
+
+# Rembourser un emprunt | 2
+
+M. Lafitte ouvre un dossier rose. « 800 000 € sur cinq ans, à 4,5 %. Comment voulez-vous rembourser ? » Maialen ne savait pas qu’il y avait un choix. Il y en a trois. Le banquier adore cette seconde de silence.
+
+## Trois menus
+
+%flux Trois façons de rendre 800 k€ : Capital constant > Annuités constantes > Tout à la fin
+
+Une règle vaut pour les trois : **l’intérêt de l’année se calcule sur ce que l’on doit encore**.
+
+## Menu 1 : le capital constant
+
+On rembourse 800 ÷ 5 = 160 k€ chaque année.
+
+| Année | Dette au début | Intérêts | Capital | Annuité |
+| 1 | 800 | 36,0 | 160 | 196,0 |
+| 2 | 640 | 28,8 | 160 | 188,8 |
+| 3 | 480 | 21,6 | 160 | 181,6 |
+| 4 | 320 | 14,4 | 160 | 174,4 |
+| 5 | 160 | 7,2 | 160 | 167,2 |
+| **Total** | | 108,0 | 800 | 908,0 |
+
+## Menu 2 : les annuités constantes
+
+Annuité = 800 × 0,045 ÷ (1 − 1,045⁻⁵) = 800 ÷ 4,39 = **182,23 k€**.
+
+| Année | Dette au début | Intérêts | Capital | Annuité |
+| 1 | 800,00 | 36,00 | 146,23 | 182,23 |
+| 2 | 653,77 | 29,42 | 152,81 | 182,23 |
+| 3 | 500,95 | 22,54 | 159,69 | 182,23 |
+| 4 | 341,26 | 15,36 | 166,88 | 182,23 |
+| 5 | 174,39 | 7,85 | 174,39 | 182,23 |
+| **Total** | | 111,17 | 800,00 | 911,17 |
+
+## Menu 3 : tout à la fin
+
+On paie 36 k€ d’intérêts chaque année et l’on rend les 800 d’un coup, la cinquième année. Total des intérêts : 180 k€. On dit aussi « in fine ». C’est le menu des obligations et des projets qui rapportent tard.
+
+%barres Intérêts payés selon le menu : Tout à la fin 180 k€ > Annuités constantes 111 k€ > Capital constant 108 k€
+
+? Pourquoi le remboursement à la fin coûte-t-il plus d’intérêts ?
++ On doit la totalité de la somme pendant cinq ans
+~ Le taux est plus élevé
+~ La banque ajoute des frais
+> L’intérêt suit la dette. Une dette qui ne baisse pas coûte jusqu’au bout.
+
+## Quel menu choisir ?
+
+| Situation | Menu conseillé |
+| Une trésorerie confortable dès le début | Capital constant |
+| Un budget qui aime la régularité | Annuités constantes |
+| Un projet qui ne rapporte qu’à la fin | Tout à la fin, avec prudence |
+
+Le moins d’intérêts n’est pas toujours le meilleur choix. Les 196 k€ de la première année peuvent étrangler une entreprise qui démarre. On peut aussi demander un **différé** : quelques mois sans rembourser le capital.
+
+!attention [Payer moins ou payer mieux ?] Le total des intérêts ne suffit pas pour comparer. 100 € payés dans cinq ans pèsent moins que 100 € payés demain. Les trois menus ont en réalité le même taux : 4,5 %. Seul le rythme change.
+
+?! Un potier emprunte 60 000 € à 5 % sur trois ans. Établissez les deux premiers tableaux. Il aimerait commencer à rembourser le capital seulement la deuxième année. Que paierait-il la première année, et que devient la suite avec un capital constant sur deux ans ?
+> **Capital constant.** Intérêts 3 000, 2 000, 1 000. Annuités 23 000, 22 000, 21 000. Total des intérêts : 6 000 €.
+> **Annuités constantes.** 60 000 × 0,05 ÷ (1 − 1,05⁻³) = 22 032,51 €. Intérêts : 3 000, puis 2 048,37, puis 1 049,17. Total : 6 097,54 €.
+> **Avec un différé d’un an.** Première année : 3 000 € d’intérêts seulement. Deuxième : 30 000 + 3 000 = 33 000. Troisième : 30 000 + 1 500 = 31 500. Total des intérêts : 7 500 €. Le répit se paie 1 500 €.
+
+!retenir L’intérêt court toujours sur ce que l’on doit encore. Le reste est une question de rythme.
+
+# Le vrai taux d’un crédit | 2
+
+La banque de M. Lafitte affiche 4,5 %. Une concurrente affiche 4,3 % « et seulement 25 000 € de frais ». Xan se méfie du mot « seulement ». Il a raison. En finance, « seulement » coûte souvent très cher.
+
+## Le taux de rendement actuariel
+
+La banque prête 800 k€ sur cinq ans, à 4,5 %, en annuités constantes de 182,23 k€. Mais elle retient 12 k€ de frais. L’entreprise reçoit donc 788.
+
+Quel taux relie ces 788 aux cinq annuités ? On cherche **t** tel que :
+
+788 = 182,23 × [1 − (1 + t)⁻⁵] ÷ t
+
+On essaie. À 5 %, le membre de droite vaut 789,0. À 5,1 %, il vaut 786,8. Le bon taux est donc d’environ **5,04 %**.
+
+= Taux de rendement actuariel : Taux qui rend égales la somme reçue et la valeur actuelle de tout ce qui sera payé.
+
+Douze mille euros de frais ont transformé 4,5 % en 5,04 %.
+
+## Trouver un taux par essais
+
+%flux La méthode des essais : Choisir un taux > Calculer la valeur actuelle > Trop grande ? On monte le taux > Trop petite ? On le baisse > Affiner entre les deux
+
+Entre deux essais proches, on fait une **interpolation** : on suppose que la courbe est droite sur ce petit morceau. Entre 5 et 5,1 %, l’écart est de 2,2. Il faut descendre de 1,0. On avance donc de 1,0 ÷ 2,2 = 45 % du chemin : 5,045 %.
+
+? Deux prêts identiques affichent 4 %. Le premier a 1 % de frais et dure deux ans. Le second a 1 % de frais et dure quinze ans. Lequel a le taux actuariel le plus élevé ?
++ Celui de deux ans, car les frais pèsent sur moins d’années
+~ Celui de quinze ans, car il dure plus longtemps
+~ Les deux sont égaux
+> Le même frais, étalé sur quinze ans, se remarque à peine. Sur deux ans, il fait mal.
+
+## Des mois et des années
+
+Un taux de 6 % par an, payé chaque mois : combien par mois ? Deux réponses existent.
+
+| Méthode | Calcul | Taux mensuel |
+| **Proportionnel** | 6 % ÷ 12 | 0,500 % |
+| **Équivalent** | 1,06 puissance 1/12 − 1 | 0,487 % |
+
+Avec 0,5 % chaque mois, les intérêts font des petits toute l’année : le vrai taux annuel est de 1,005¹² − 1 = 6,17 %. Avec le taux équivalent, on retrouve exactement 6 %.
+
+!attention [Lisez l’énoncé] Les banques utilisent souvent le taux proportionnel. Les calculs de valeur utilisent le taux équivalent. Si le sujet précise, obéissez. S’il ne précise pas, annoncez votre choix.
+
+## Du côté de celui qui prête
+
+Le même taux a deux noms. Pour l’emprunteur, c’est un **coût**. Pour le prêteur, un **rendement**. S’il y a des frais payés à un tiers, comme un notaire, les deux ne sont plus égaux : l’emprunteur paie, le prêteur ne reçoit pas.
+
+?! Un magasin propose un canapé à 1 200 € comptant, ou « trois paiements de 420 €, sans intérêts ! », le premier dans un an, les suivants chaque année. Calculez le taux réel de cette offre si généreuse.
+> On cherche t : 1 200 = 420 × facteur sur trois ans, donc facteur = 2,857.
+> À 2,5 %, le facteur vaut 2,856. Le taux est d’environ **2,5 %** par an.
+> L’offre n’est pas « sans intérêts » : on paie 1 260 €, soit 60 € de plus. Le taux reste modéré. Si l’on peut placer son argent à 3 % sans risque, l’offre est même intéressante.
+> La morale : on ne juge pas une offre avec un adjectif, mais avec un taux.
+
+!retenir Tous les frais entrent dans le taux actuariel. C’est la seule étiquette honnête d’un crédit.
+
+# Quand les prix grignotent l’argent | 2
+
+En 2020, Peio achetait un pain à 1 €. Aujourd’hui, il le paie 1,30 €. Son livret a pourtant grandi. « Je suis plus riche ? » demande-t-il. Xan calcule. « En euros, oui. En pains, non. »
+
+## Deux façons de compter
+
+- En **euros courants** : ceux qui figurent sur les billets, l’année du paiement.
+- En **euros constants** : corrigés de la hausse des prix, pour comparer ce que l’on peut acheter.
+
+= Inflation : Hausse générale et durable des prix.
+= Taux nominal : Taux affiché, avant correction de la hausse des prix.
+
+## Le taux réel
+
+**1 + taux réel = (1 + taux nominal) ÷ (1 + inflation)**
+
+Avec un taux de 4,5 % et une inflation de 2 % : 1,045 ÷ 1,02 = 1,0245. Le taux réel est de **2,45 %**.
+
+La soustraction rapide, 4,5 − 2 = 2,5 %, donne une bonne approximation quand les taux sont petits.
+
+%matrice Qui gagne quand les prix montent ? : Taux fixe, inflation forte = L’emprunteur sourit > Taux fixe, inflation faible = Le prêteur sourit > Taux variable, inflation forte = L’emprunteur paie plus > Argent sous le matelas = Le matelas perd toujours
+
+? Un placement rapporte 2 % et les prix montent de 3,5 %. Que devient l’épargnant ?
++ Il perd environ 1,4 % de pouvoir d’achat par an
+~ Il gagne 2 %
+~ Il gagne 5,5 %
+> 1,02 ÷ 1,035 − 1 = − 1,45 %. Son compte grossit, son panier rétrécit.
+
+## La règle d’or des projets
+
+Dans un projet d’investissement, on ne mélange jamais les deux langages.
+
+| Flux | Taux à utiliser |
+| Avec la hausse des prix, en euros courants | Taux nominal |
+| Sans la hausse des prix, en euros constants | Taux réel |
+
+Les deux chemins mènent à la même valeur actuelle. Mais prendre des flux sans inflation avec un taux nominal, c’est punir le projet deux fois.
+
+!exemple [La preuve par un exemple]
+! Un flux de 1 000 € d’aujourd’hui, reçu dans deux ans, avec 2 % d’inflation. En euros courants : 1 040,40 €.
+! Au taux nominal de 7,1 % : 1 040,40 ÷ 1,071² = 907,03 €.
+! Au taux réel de 5 % : 1 000 ÷ 1,05² = 907,03 €. Identique.
+
+## Attention aux prix qui n’obéissent pas
+
+L’inflation est une moyenne. Le lait peut augmenter de 12 % l’année où les emballages baissent. L’énergie fait des bonds. Et l’**amortissement** reste calculé sur le prix d’achat d’origine : il ne suit jamais la hausse des prix. Dans un projet, chaque ligne a sa propre évolution.
+
+?! Une caisse de retraite promet 10 000 € par an dans vingt ans. L’inflation moyenne est de 2 %. Que vaudront ces 10 000 € en pouvoir d’achat d’aujourd’hui ? Quelle somme faudrait-il promettre pour garder le même pouvoir d’achat ?
+> **Pouvoir d’achat.** 10 000 ÷ 1,02²⁰ = 6 730 €.
+> **Pour ne rien perdre.** 10 000 × 1,02²⁰ = 14 859 €.
+> Une petite inflation de 2 % enlève un tiers du pouvoir d’achat en vingt ans. Elle ne fait pas de bruit. C’est ce qui la rend efficace.
+
+!retenir Flux avec inflation, taux avec inflation. Flux sans inflation, taux sans inflation. Jamais de mariage mixte.
+
+# Prévoir l’attente avant de vendre | 2
+
+Maialen imagine une nouvelle cave. Xan additionne le béton, les étagères, le froid. Peio lève un doigt : « Et les fromages ? » Quoi, les fromages ? « Il faudra remplir la cave. Avant de vendre. » Xan ajoute une ligne à sa feuille. Elle change tout.
+
+## Une prévision en jours de ventes
+
+Le **besoin en fonds de roulement normatif** estime l’argent bloqué par une activité future, à partir de ses délais normaux.
+
+Pour chaque poste, deux questions.
+
+| Question | Nom savant | Exemple : les clients |
+| Pendant combien de jours ? | Temps d’écoulement | 48 jours |
+| Pour 1 € de vente, combien d’euros ? | Coefficient de structure | 1,055 €, TVA comprise |
+
+**Jours de ventes = temps d’écoulement × coefficient de structure.**
+
+48 × 1,055 = 50,6 jours. Les clients bloquent l’équivalent de 50,6 jours de ventes hors taxes.
+
+= Temps d’écoulement : Durée moyenne pendant laquelle un montant reste au bilan.
+= Coefficient de structure : Poids d’un poste pour 1 € de vente hors taxes.
+
+## Pourquoi multiplier ?
+
+Le lait reste 12 jours en attente, mais il ne pèse que 45 centimes par euro vendu. Bloquer 45 centimes pendant 12 jours, c’est comme bloquer 1 € pendant 5,4 jours. On ramène tout à la même balance : un euro de vente.
+
+? Des emballages restent 40 jours en stock et coûtent 5 centimes par euro vendu. Combien de jours de ventes cela représente-t-il ?
++ 2 jours
+~ 40 jours
+~ 8 jours
+> 40 × 0,05 = 2. Un long délai sur une petite somme ne pèse presque rien.
+
+## Les temps d’écoulement qui surprennent
+
+### Les clients
+
+Un paiement « à 30 jours » dure 30 jours. Un paiement « 30 jours fin de mois » dure davantage. La vente a lieu en moyenne au milieu du mois : 30 jours, plus 15 jours en moyenne pour atteindre la fin du mois, soit **45 jours**.
+
+### La TVA
+
+Les ventes du mois se déclarent et se paient le mois suivant, vers le 20 par exemple. En moyenne : 15 + 20 = **35 jours**. La TVA collectée finance l’entreprise pendant 35 jours. La TVA payée aux fournisseurs, elle, attend autant pour revenir.
+
+### Les salaires
+
+Payés le dernier jour du mois, ils représentent un travail fait en moyenne quinze jours plus tôt : **15 jours**. Les cotisations, payées le 15 du mois suivant : 15 + 15 = **30 jours**.
+
+### Le crédit partagé
+
+Si 20 % des clients paient comptant et 80 % à 60 jours, le temps moyen est de 0,2 × 0 + 0,8 × 60 = 48 jours. C’est le cas des Trois Cols.
+
+!attention [La moyenne trompe les saisonniers] Cette méthode suppose des ventes régulières toute l’année. Une fromagerie, un camping, un vendeur de chocolats doivent ajouter une marge pour leur haute saison.
+
+?! Calculez le temps d’écoulement moyen dans chaque cas. **A.** Clients : un tiers comptant, un tiers à 30 jours, un tiers à 60 jours fin de mois. **B.** Fournisseurs payés à 30 jours fin de mois, le 10. **C.** Salaires payés le 25 du mois en cours.
+> **A.** (0 + 30 + 75) ÷ 3 = 35 jours. Le « 60 jours fin de mois » vaut 60 + 15 = 75.
+> **B.** 30 + 15 + 10 = 55 jours.
+> **C.** Le travail s’étale sur le mois entier, sa moyenne tombe le 15. Le paiement arrive le 25 : 10 jours seulement.
+
+!retenir Une durée, un poids, un produit. Tout se mesure en jours de ventes.
+
+# Le calcul complet du besoin | 2
+
+Xan accroche une grande feuille au mur. Neuf lignes, quatre colonnes. « Voilà combien coûtera l’attente en 2027 », annonce-t-il. Peio remarque que la feuille est posée sur la carte de la région. « C’est provisoire », dit Xan. Elle y est toujours.
+
+## Les données de 2027
+
+Les ventes prévues sont de 14 400 k€ hors taxes, soit **40 k€ par jour**. Pour 1 € de vente, la fromagerie prévoit :
+
+- 0,45 € de matières, avec une TVA de 5,5 % ;
+- 0,17 € de services taxés à 20 % ;
+- 0,15 € de salaires nets et 0,07 € de cotisations sur la partie concernée ;
+- un coût de production des fromages de 0,70 €.
+
+## Le tableau
+
+| Poste | Jours | Poids | Besoin | Ressource |
+| Stock de matières | 12 | 0,45 | 5,4 | |
+| Fromages en cave | 130 | 0,70 | 91,0 | |
+| Clients | 48 | 1,055 | 50,6 | |
+| TVA à récupérer | 35 | 0,059 | 2,1 | |
+| Bergers et matières | 30 | 0,475 | | 14,2 |
+| Fournisseurs de services | 45 | 0,204 | | 9,2 |
+| TVA à verser | 35 | 0,055 | | 1,9 |
+| Salaires | 15 | 0,15 | | 2,3 |
+| Cotisations | 30 | 0,07 | | 2,1 |
+| **Total** | | | 149,1 | 29,7 |
+
+**Besoin normatif** : 149,1 − 29,7 = **119,4 jours** de ventes. En argent : 119,4 × 40 = **4 776 k€**.
+
+## Lire le tableau
+
+%barres Ce qui pèse dans le besoin : Fromages en cave 91 jours > Clients 51 jours > Matières 5 jours > TVA à récupérer 2 jours
+
+Le fromage en cave fait à lui seul 61 % du besoin. Toutes les réunions du monde sur le délai de la TVA n’y changeront rien. Les vrais leviers sont deux : la durée d’affinage et le délai des clients.
+
+? L’affinage moyen passe de 130 à 115 jours. Combien d’argent libère-t-on ?
++ 420 k€
+~ 600 k€
+~ 105 k€
+> 15 × 0,70 × 40 = 420 k€. Mais un fromage plus jeune se vend moins cher. Peio n’a pas encore donné son accord.
+
+## Besoin fixe et besoin variable
+
+Certaines charges ne suivent pas les ventes. Si les salaires des permanents restent les mêmes, leur crédit de 15 jours ne grandit pas quand les ventes montent. On peut alors écrire le besoin en deux morceaux : une partie variable, en jours de ventes, et une partie fixe, en euros. Les sujets l’indiquent clairement.
+
+!exemple [La phrase attendue]
+! Le besoin normatif de 2027 est de 119 jours de ventes, soit 4,8 M€. Il dépasse de 0,5 M€ celui de 2026. Cette somme doit être financée avant l’arrivée des clients, par des ressources de long terme.
+
+?! Un fabricant de cosmétiques prévoit 1 800 k€ de ventes, TVA à 20 %. Stock de produits : 45 jours, poids 0,60. Clients : 60 jours. Fournisseurs : 45 jours, achats de 0,40 € par euro vendu. TVA : 35 jours, à récupérer sur les achats, à verser sur les ventes. Salaires : 15 jours, poids 0,20. Calculez le besoin en jours et en euros.
+> **Besoins.** Stock 27. Clients 60 × 1,20 = 72. TVA à récupérer 35 × 0,08 = 2,8. Total 101,8.
+> **Ressources.** Fournisseurs 45 × 0,48 = 21,6. TVA à verser 35 × 0,20 = 7. Salaires 3. Total 31,6.
+> **Besoin.** 70,2 jours, soit 70,2 × 5 = 351 k€.
+> Les clients pèsent plus que tout le reste réuni. C’est par eux qu’il faut commencer.
+
+!retenir Le besoin normatif donne un chiffre, mais surtout un classement. Occupez-vous du premier, pas du neuvième.
+
+# Rendre l’attente moins chère | 2
+
+Maialen téléphone à un client en retard. Elle déteste cela. « J’ai l’impression de mendier. » Mme Etcheverry pose la main sur le combiné. « Tu ne demandes pas un cadeau. Tu demandes ton argent. »
+
+## Les clients : le trajet d’une facture
+
+%flux De la commande à l’argent : Vérifier le client > Écrire les délais > Facturer le jour même > Rappeler avant la date > Relancer vite > Agir
+
+| Étape | Erreur fréquente | Bonne habitude |
+| Avant la vente | Croire un beau costume | Regarder les comptes publiés |
+| Facture | L’envoyer en fin de mois | L’envoyer avec le colis |
+| Contenu | Un numéro de commande oublié | Tout ce que le client exige |
+| Relance | Attendre trois semaines | Téléphoner dès le lendemain |
+
+Dans beaucoup d’entreprises, une grande partie des retards vient d’une facture fausse ou incomplète. Le client n’est pas méchant. Il attend le bon papier.
+
+!attention [Ce que dit la loi française] Entre professionnels, le délai prévu au contrat ne peut pas dépasser 60 jours après la date de la facture, ou 45 jours fin de mois si c’est écrit. Pour certains produits, comme les denrées périssables, il est plus court. En cas de retard, des pénalités et une indemnité de 40 € par facture sont dues.
+
+## Les stocks : moins, mais pas trop peu
+
+Quatre idées qui marchent.
+
+- **Trier.** Quelques références font la plus grande partie des ventes. Les autres prennent la poussière.
+- **Compter.** Un inventaire régulier retrouve les 400 meules perdues.
+- **Vendre avant.** Un distributeur qui réserve peut verser un acompte.
+- **Livrer plus souvent.** Le fournisseur de boîtes peut venir deux fois par mois.
+
+## Les fournisseurs : négocier sans abuser
+
+Demander 45 jours au lieu de 30, en échange d’un volume garanti : c’est une négociation. Payer à 90 jours un berger qui n’ose rien dire : c’est une faute, et souvent une infraction.
+
+? Quelle action libère le plus d’argent aux Trois Cols, avec 40 k€ de ventes par jour ?
++ Faire passer les clients de 48 à 40 jours
+~ Faire passer les services de 45 à 50 jours
+~ Faire passer les matières de 12 à 8 jours de stock
+> Clients : 8 × 1,055 × 40 = 338 k€. Services : 5 × 0,204 × 40 = 41 k€. Matières : 4 × 0,45 × 40 = 72 k€.
+
+## La remise pour paiement rapide
+
+« 1 % de remise si vous payez à 10 jours au lieu de 48. » Le client gagne 1 % pour 38 jours d’avance. Coût annuel pour la fromagerie : 1 ÷ 99 × 360 ÷ 38 = **9,6 %**. C’est plus cher qu’un emprunt. On garde cette remise pour les moments de vraie tension.
+
+## La réunion du mardi
+
+Un BFR ne se corrige pas une fois. Il se surveille, comme un affinage. Chaque mardi, une demi-heure : les cinq plus gros retards, les cinq plus vieux stocks, les cinq plus grosses factures à venir. Quinze lignes. Une personne responsable pour chacune.
+
+?! Une société de peinture facture 2 400 k€ TTC par an. Ses clients paient à 75 jours en moyenne. Elle veut descendre à 55. Une personne à mi-temps pour les relances coûterait 22 k€ par an. Le découvert coûte 8 %. L’embauche est-elle rentable ? Quels effets le calcul oublie-t-il ?
+> **Argent libéré.** 20 jours × 2 400 ÷ 360 = 133,3 k€.
+> **Intérêts économisés.** 133,3 × 8 % = 10,7 k€ par an.
+> Le calcul simple dit non : 22 dépasse 10,7.
+> **Les oublis.** Les impayés évités, le temps rendu au patron, la capacité d’accepter un chantier de plus, et le fait que 75 jours dépassent la limite légale. Un seul impayé de 15 k€ évité change la réponse. On peut aussi essayer un logiciel de relance avant d’embaucher.
+
+!retenir Facturer juste, relancer tôt, trier les stocks. La finance commence souvent par un coup de téléphone.
+
+# Pourquoi investir ? | 2
+
+Dans l’entrée de la fromagerie, il y a une photo de 1962 : un homme, une mule, trois fromages. Quelqu’un, un jour, a décidé d’acheter une camionnette. Sans cette décision, il n’y aurait peut-être plus que la photo.
+
+## Une dépense qui attend sa récompense
+
+**Investir**, c’est dépenser aujourd’hui pour gagner pendant plusieurs années.
+
+= Investissement : Dépense faite aujourd’hui pour obtenir des avantages pendant plusieurs années.
+
+| Comptable | Financier |
+| Ce qui entre dans les immobilisations | Tout ce qui coûte maintenant et rapporte plus tard |
+| La cave, la cuve, le camion | La cave, mais aussi la formation, la recherche, la marque |
+| Un montant à amortir | Des flux d’argent à comparer |
+
+Former douze affineurs n’apparaît pas à l’actif. C’est pourtant un investissement, et parfois le meilleur.
+
+## Les familles de projets
+
+%matrice Quatre raisons d’investir : Remplacer = L’ancienne cuve fuit > Moderniser = Faire mieux avec moins > Grandir = Une cave de plus > Respecter = Une règle de sécurité ou d’environnement
+
+La dernière famille est spéciale. Quand une règle oblige à traiter les eaux usées, la question n’est plus « faut-il le faire ? » mais « quelle est la meilleure façon ? ».
+
+## Le parcours d’une décision
+
+%flux Six étapes : Repérer le besoin > Imaginer plusieurs solutions > Estimer les flux > Calculer > Décider avec tous les critères > Vérifier après
+
+La sixième étape est la plus oubliée. Deux ans plus tard, qui vérifie si la machine a rapporté ce que l’on avait promis ? Sans ce regard en arrière, on recommence les mêmes erreurs avec plus d’assurance.
+
+? Une entreprise compare une seule solution à « ne rien faire ». Quel est le risque ?
++ Accepter un projet correct en ratant une solution bien meilleure
+~ Aucun, c’est la méthode
+~ Calculer une VAN trop petite
+> Réparer, louer, sous-traiter, acheter d’occasion : cherchez toujours au moins trois chemins.
+
+## Certain, risqué, incertain
+
+Le programme de cette épreuve se place dans un avenir **certain** : les flux sont connus. C’est faux, et c’est utile. On apprend d’abord à marcher sur un sol plat. Mais rien n’interdit de dire, dans une conclusion : « Ce résultat dépend du volume de ventes prévu. » Le jury aime cette phrase.
+
+!scene [Le tableau blanc]
+! Maialen écrit : « Nouvelle cave ». Peio ajoute : « Agrandir l’ancienne ». Xan : « Louer celle du voisin ». Mme Etcheverry prend le feutre rouge : « Ne rien faire, et combien cela coûte. » Quatre lignes. La réunion peut commencer.
+
+## Le coût de ne rien faire
+
+Ne pas investir a aussi des conséquences : des clients qui partent, une machine qui tombe en panne en août, un accident. Un projet se compare à **ce qui se passera sans lui**, et non à la situation d’aujourd’hui, figée pour toujours.
+
+?! Classez ces projets dans une famille et citez un avantage difficile à chiffrer pour chacun : un système d’alarme incendie, un robot qui retourne les meules, un magasin à Bordeaux, une chaudière neuve identique à l’ancienne.
+> **Alarme.** Respecter. Avantage : des vies protégées, une assurance rassurée.
+> **Robot.** Moderniser. Avantage : moins de maux de dos, donc des affineurs qui restent.
+> **Magasin.** Grandir. Avantage : une marque connue plus loin.
+> **Chaudière.** Remplacer. Avantage : pas d’arrêt en plein hiver. Et une question : pourquoi identique ? C’est peut-être le moment d’en choisir une plus sobre.
+
+!retenir Investir, c’est comparer des avenirs. Y compris celui où l’on ne fait rien.
+
+# La dépense du premier jour | 2
+
+Le devis de l’architecte tient sur une page : 1 500 000 €. « C’est le prix de la cave », dit Maialen. Mme Etcheverry prend un crayon et ajoute des lignes en dessous. Avec un crayon, tout devient plus cher.
+
+## Tout ce qu’il faut payer pour commencer
+
+| Élément | Le projet de la cave de la Nive, en k€ |
+| Travaux, étagères, froid | 1 380 |
+| Transport et installation | 70 |
+| Essais et formation | 50 |
+| **Capital à amortir** | 1 500 |
+| Besoin en fonds de roulement en plus | 270 |
+| **Dépense de départ** | 1 770 |
+
+Pour simplifier, on suppose que tout est amorti en ligne droite sur six ans, sans valeur à la fin : 250 k€ par an.
+
+## Le besoin en plus, année après année
+
+La cave ajoute des ventes, donc des stocks et des clients. La fromagerie estime le besoin à 30 % des ventes nouvelles, soit 108 jours.
+
+| Année | Ventes nouvelles | Besoin total | Hausse à financer |
+| 1 | 900 | 270 | 270, au départ |
+| 2 | 1 300 | 390 | 120, fin de l’année 1 |
+| 3 à 6 | 1 500 | 450 | 60, fin de l’année 2 |
+
+Le besoin se finance **avant** l’année concernée. Il faut acheter le lait avant de vendre le fromage. On note donc la hausse à la fin de l’année précédente.
+
+? Pourquoi seule la **hausse** du besoin entre-t-elle dans les flux ?
++ L’argent bloqué l’année précédente l’est toujours : on n’ajoute que le complément
+~ Parce que l’État paie le reste
+~ Parce que le besoin disparaît chaque année
+> 270 k€ bloqués au départ restent bloqués. La deuxième année, il faut seulement 120 de plus.
+
+## Ce qui n’entre pas
+
+- **Les dépenses déjà faites.** L’étude géologique de 18 k€ a été payée en mars. Projet ou pas, l’argent est parti.
+- **Les charges qui existeraient de toute façon.** Le salaire de Maialen.
+- **Les intérêts de l’emprunt.** On les retrouvera dans le taux.
+
+## Ce qu’on oublie d’ajouter
+
+- **Le coût d’opportunité.** Le terrain appartient déjà à la fromagerie. Mais un voisin en offrait 60 k€. En construisant, on renonce à cette vente.
+- **Les ventes perdues ailleurs.** Si le nouveau fromage prend des clients à l’ancien, on retire ces ventes. On parle de **cannibalisation**, un mot sauvage pour une réalité banale.
+- **Les aides.** Une subvention reçue au départ réduit la dépense.
+
+= Coût d’opportunité : Gain auquel on renonce en choisissant une solution plutôt qu’une autre.
+
+!attention [Dans notre projet] L’offre du voisin a été retirée depuis. Nous n’ajouterons donc pas les 60 k€. Dans une copie, signalez toujours ce genre d’hypothèse en une phrase.
+
+?! Un imprimeur envisage une presse à 240 k€, plus 16 k€ d’installation. Elle remplace une vieille presse revendue 20 k€ après impôt. Le besoin en fonds de roulement augmente de 15 k€. Une étude à 5 k€ a déjà été payée. Pendant l’installation, l’atelier perdra 9 k€ de marge après impôt. Calculez la dépense de départ.
+> 240 + 16 + 15 + 9 − 20 = **260 k€**.
+> L’étude de 5 k€ n’entre pas : elle est déjà payée. La marge perdue entre : elle n’existerait pas sans le projet.
+
+!retenir La dépense de départ, c’est tout ce que l’on paie, tout ce que l’on bloque et tout ce à quoi l’on renonce.
+
+# L’argent de chaque année | 2
+
+« La cave rapportera 420 000 € par an ! » s’enthousiasme Maialen. « Avant ou après l’impôt ? » demande Mme Etcheverry. « Avant. » « Alors tais-toi un moment. » Elles sont amies depuis trente ans.
+
+## Des ventes au flux
+
+Le projet ajoute des ventes. Il ajoute aussi 60 % de charges variables et 180 k€ de charges fixes payées chaque année.
+
+| En k€ | An 1 | An 2 | Ans 3 à 6 |
+| Ventes nouvelles | 900 | 1 300 | 1 500 |
+| Charges variables, 60 % | − 540 | − 780 | − 900 |
+| Charges fixes payées | − 180 | − 180 | − 180 |
+| **EBE en plus** | 180 | 340 | 420 |
+| Amortissement | − 250 | − 250 | − 250 |
+| Résultat avant impôt | − 70 | 90 | 170 |
+| Impôt, 25 % | + 17,5 | − 22,5 | − 42,5 |
+| Résultat après impôt | − 52,5 | 67,5 | 127,5 |
+| Amortissement rajouté | + 250 | + 250 | + 250 |
+| **Flux d’exploitation** | 197,5 | 317,5 | 377,5 |
+
+= Flux net de trésorerie : Argent qui entre moins argent qui sort, à cause du projet, après impôt.
+
+## Une perte qui fait économiser
+
+La première année, le projet perd 70 k€ dans les comptes. Mais la fromagerie gagne de l’argent ailleurs. Cette perte réduit son bénéfice total, donc son impôt : 17,5 k€ économisés. On les compte en plus.
+
+Si l’entreprise n’avait aucun autre bénéfice, l’économie serait reportée à plus tard. Le sujet précise en général que « l’entreprise est bénéficiaire par ailleurs ». Cette petite phrase autorise le signe plus.
+
+## Deux chemins plus courts
+
+**Flux = EBE − impôt.** En année 3 : 420 − 42,5 = 377,5.
+
+**Flux = EBE × (1 − t) + amortissement × t.** En année 3 : 420 × 0,75 + 250 × 0,25 = 315 + 62,5 = 377,5.
+
+Le dernier morceau, 62,5, est l’**économie d’impôt sur amortissement**. L’usure ne coûte rien en caisse et fait baisser l’impôt : c’est un petit cadeau annuel, payé d’avance le jour de l’achat.
+
+? L’EBE annuel est de 100, l’amortissement de 40, l’impôt de 25 %. Quel est le flux ?
++ 85
+~ 45
+~ 75
+> 100 − (100 − 40) × 25 % = 85. Ou 75 + 10.
+
+## Ajouter le besoin en fonds de roulement
+
+On retire la hausse du besoin de l’année suivante.
+
+| En k€ | An 0 | An 1 | An 2 | Ans 3 à 5 |
+| Flux d’exploitation | | 197,5 | 317,5 | 377,5 |
+| Dépense et hausse du besoin | − 1 770 | − 120 | − 60 | |
+| **Flux net** | − 1 770 | 77,5 | 257,5 | 377,5 |
+
+La sixième année mérite son propre chapitre.
+
+!attention [Les intérêts, encore une fois] Si vous avez envie de les ajouter, sortez prendre l’air. Le taux d’actualisation contient déjà le prix de l’argent. Les compter ici reviendrait à payer deux fois le banquier.
+
+?! Un club nautique achète un simulateur de voile à 90 k€, amorti sur trois ans. Il rapportera 70 k€ de cours la première année, 85 ensuite. Charges payées : 25 k€ par an. Impôt : 25 %, club bénéficiaire. Calculez les trois flux d’exploitation par la méthode de votre choix, puis vérifiez avec une autre.
+> **Année 1.** EBE 45. Amortissement 30. Résultat 15. Impôt 3,75. Flux 41,25.
+> **Années 2 et 3.** EBE 60. Résultat 30. Impôt 7,5. Flux 52,5.
+> **Vérification.** 45 × 0,75 + 30 × 0,25 = 33,75 + 7,5 = 41,25. Et 60 × 0,75 + 7,5 = 52,5. Exact.
+
+!retenir L’amortissement entre pour calculer l’impôt, puis ressort. Il traverse le tableau sans laisser d’argent, sauf une économie d’impôt.
+
+# La dernière année réserve des surprises | 2
+
+À la fin d’un spectacle, on range la scène. Certains objets se revendent, les chaises louées se rendent, la caisse se vide. Un projet se termine pareil. Et la dernière année est souvent la plus généreuse.
+
+## Trois éléments de plus
+
+| Dernière année de la cave de la Nive | k€ |
+| Flux d’exploitation habituel | 377,5 |
+| Besoin en fonds de roulement récupéré | + 450 |
+| Revente des équipements, après impôt | + 300 |
+| **Flux net de l’année 6** | 1 127,5 |
+
+## Récupérer le besoin
+
+Tout ce que l’on avait bloqué revient : 270 + 120 + 60 = 450 k€. Les derniers fromages sont vendus, les derniers clients paient, plus rien ne remplace le stock. En réalité, quelques clients ne paieront jamais. Un analyste prudent récupère un peu moins.
+
+## Revendre, et payer l’impôt
+
+Les équipements valent encore 400 k€ sur le marché. Dans les comptes, ils sont totalement amortis : leur valeur est de zéro. Le gain est donc de 400, l’impôt de 100, et il reste **300 k€**.
+
+**Prix net = prix de vente − impôt sur (prix de vente − valeur comptable).**
+
+Si l’on vend en dessous de la valeur comptable, on perd, et l’impôt baisse. Exemple : vente 50, valeur comptable 90. Perte de 40, économie de 10, flux de 60.
+
+? Un camion est revendu 30 k€, sa valeur comptable est de 12 k€, l’impôt est de 25 %. Quel est le flux ?
++ 25,5 k€
+~ 30 k€
+~ 22,5 k€
+> Gain : 18. Impôt : 4,5. Flux : 30 − 4,5 = 25,5.
+
+## Pourquoi s’arrêter à six ans ?
+
+La cave vivra bien plus longtemps. Mais au-delà de quelques années, les prévisions deviennent de la poésie. On choisit un **horizon** raisonnable, et l’on résume la suite dans une valeur de fin. Plus cette valeur est grosse dans le total, plus il faut être prudent.
+
+!attention [Un signal d’alarme] Ici, la dernière année apporte 1 127,5 sur 2 595 de flux totaux, soit 43 %. Le projet dépend beaucoup de sa fin. Il faut le dire dans la conclusion.
+
+## La ligne complète
+
+%courbes Les flux nets de la cave de la Nive :: k€
+| Année | Flux net |
+| 0 | − 1 770 |
+| 1 | 77,5 |
+| 2 | 257,5 |
+| 3 | 377,5 |
+| 4 | 377,5 |
+| 5 | 377,5 |
+| 6 | 1 127,5 |
+
+| Année | 0 | 1 | 2 | 3 à 5 | 6 |
+| **Flux net, k€** | − 1 770 | 77,5 | 257,5 | 377,5 | 1 127,5 |
+
+Recopiez cette ligne au propre. Les cinq chapitres suivants ne feront que la regarder sous différents angles.
+
+## Le cas du remplacement
+
+Quand on remplace une machine, on compare **avec** et **sans**. La nouvelle machine coûte 180 k€ et fait gagner 46 k€ par an après impôt pendant cinq ans, par rapport à l’ancienne. L’ancienne se revend 24 k€ net. Flux : − 156, puis + 46 pendant cinq ans. On n’analyse que la **différence**.
+
+?! Terminez le projet du club nautique. Le simulateur est revendu 20 k€ à la fin de la troisième année. Le besoin en fonds de roulement était négatif, car les élèves paient d’avance : − 8 k€ dès le départ. Écrivez la ligne complète des flux.
+> **Départ.** − 90 + 8 = − 82. Les élèves apportent 8 k€.
+> **Année 1.** 41,25. **Année 2.** 52,5.
+> **Année 3.** 52,5 + 20 − 5 − 8 = 59,5. Il faut rendre les 8 k€ d’avance : le besoin négatif se « récupère » à l’envers.
+> **Ligne.** − 82 ; 41,25 ; 52,5 ; 59,5.
+
+!retenir À la fin, on revend, on paie l’impôt sur le gain et l’on récupère ce que l’on avait bloqué.
+
+# La valeur actuelle nette | 2
+
+Voici la question que Maialen posera au conseil : « Ce projet nous rend-il plus riches ? » Une seule mesure répond en euros, en une fois, et en tenant compte du temps. Elle porte un nom de robot : la VAN.
+
+## Le calcul
+
+La fromagerie exige **7 %** par an. C’est le prix moyen de son argent, que nous calculerons au module suivant.
+
+| Année | Flux net | Divisé par | Valeur aujourd’hui | Cumul |
+| 1 | 77,5 | 1,07 | 72,4 | 72,4 |
+| 2 | 257,5 | 1,07² | 224,9 | 297,3 |
+| 3 | 377,5 | 1,07³ | 308,2 | 605,5 |
+| 4 | 377,5 | 1,07⁴ | 288,0 | 893,5 |
+| 5 | 377,5 | 1,07⁵ | 269,2 | 1 162,6 |
+| 6 | 1 127,5 | 1,07⁶ | 751,3 | 1 913,9 |
+
+**VAN** = 1 913,9 − 1 770 = **143,9 k€**.
+
+= Valeur actuelle nette : Différence entre la valeur actuelle des flux d’un projet et sa dépense de départ.
+
+## Ce que ce chiffre raconte
+
+La VAN est positive. Le projet rembourse la mise, paie 7 % par an à ceux qui ont apporté l’argent, et laisse encore 143,9 k€, comptés en euros d’aujourd’hui.
+
+| VAN | Lecture | Décision |
+| Positive | Le projet crée de la richesse | On accepte |
+| Nulle | Il rapporte juste le taux exigé | Indifférent |
+| Négative | Il rapporte moins que l’argent ne coûte | On refuse |
+
+? Un projet a une VAN de − 5 k€. Perd-il forcément de l’argent ?
++ Non : il peut être bénéficiaire, mais rapporter moins que le taux exigé
+~ Oui, il perd 5 k€ en caisse
+~ Oui, ses flux sont négatifs
+> Un projet qui rapporte 6 % quand on exige 7 % a une VAN négative et un beau sourire. Il faut quand même le refuser.
+
+## Le taux change tout
+
+%courbes La VAN de la cave selon le taux :: k€
+| Taux | VAN |
+| 0 | 825 |
+| 3 | 499 |
+| 5 | 311 |
+| 7 | 144 |
+| 9 | − 6 |
+| 11 | − 140 |
+| 13 | − 260 |
+! 7 :: Taux exigé : 7 %
+
+La courbe descend toujours. Plus on est exigeant, moins le futur pèse. Vers 9 %, le projet bascule.
+
+## Tester les hypothèses
+
+Et si les ventes étaient inférieures de 10 % aux prévisions ? On refait la ligne : la VAN tombe à **− 35 k€**. Le projet est donc fragile. Il ne supporte même pas une petite déception.
+
+Sans le besoin en fonds de roulement, la VAN paraîtrait de 279 k€. Oublier cette ligne aurait presque doublé la beauté du projet.
+
+!exemple [La phrase attendue]
+! Au taux de 7 %, la VAN est de 143,9 k€ : le projet crée de la valeur. Mais 39 % de la valeur des flux vient de la dernière année, et une baisse des ventes de 10 % suffirait à rendre la VAN négative. Il faut sécuriser les ventes avant de signer, par exemple avec un contrat de trois ans.
+
+?! Calculez la VAN du simulateur de voile au taux de 8 %, puis à 25 %. Concluez pour chaque taux.
+> **À 8 %.** 41,25 ÷ 1,08 = 38,19. 52,5 ÷ 1,08² = 45,01. 59,5 ÷ 1,08³ = 47,23. Total 130,44. VAN = 130,44 − 82 = **48,4 k€**. On accepte.
+> **À 25 %.** 33 + 33,6 + 30,46 = 97,06. VAN = **15,1 k€**. On accepte encore.
+> Le projet supporte une très forte exigence. Il faut se demander si les prévisions de ventes ne sont pas trop optimistes.
+
+!retenir La VAN mesure la richesse créée, en euros d’aujourd’hui. Positive, on avance. Négative, on s’abstient.
+
+# Le taux interne de rentabilité | 2
+
+M. Lafitte n’aime pas les VAN. « 144 k€, c’est grand ? C’est petit ? Dites-moi plutôt un pourcentage. » Les pourcentages rassurent les banquiers. Donnons-lui un pourcentage.
+
+## Le taux qui annule tout
+
+Le **TIR** est le taux d’actualisation pour lequel la VAN vaut zéro. C’est le taux que le projet rapporte lui-même.
+
+= Taux interne de rentabilité : Taux d’actualisation qui rend la VAN d’un projet égale à zéro.
+
+On l’a presque vu sur la courbe : elle coupe l’axe juste avant 9 %. Pour le trouver, on encadre.
+
+| Taux | VAN |
+| 8 % | 67,1 |
+| 9 % | − 5,6 |
+
+Entre les deux, on interpole : 8 + 67,1 ÷ (67,1 + 5,6) = **8,92 %**. La calculatrice est d’accord.
+
+## La règle
+
+- TIR supérieur au taux exigé : on accepte.
+- TIR inférieur : on refuse.
+
+Ici, 8,92 % contre 7 %. Le projet passe, avec moins de deux points de marge.
+
+? Le coût de l’argent monte à 9,5 %. Que devient la décision ?
++ On refuse, car 9,5 % dépasse le TIR
+~ On accepte, car le TIR n’a pas changé
+~ On recalcule le TIR
+> Le TIR appartient au projet : il ne bouge pas. C’est le seuil qui est monté au-dessus de lui.
+
+## Ses qualités
+
+Il tient en un nombre. Il se compare au taux d’un emprunt. Il dit jusqu’où l’on peut aller : si l’argent coûte moins que 8,92 %, le projet reste bon. C’est un **taux maximal supportable**.
+
+## Ses défauts
+
+| Défaut | Explication |
+| Il ignore la taille | 50 % de 1 000 € font moins de richesse que 12 % de 1 000 000 € |
+| Il rêve un peu | Il suppose que l’on replace chaque flux au même taux |
+| Il peut se multiplier | Si les flux changent de signe plusieurs fois, il existe plusieurs TIR, ou aucun |
+
+Le troisième défaut arrive dans la vraie vie. Une carrière rapporte pendant dix ans, puis il faut payer pour remettre la montagne en état. Les flux sont négatifs, positifs, puis négatifs. Dans ce cas, on oublie le TIR et l’on garde la VAN.
+
+## Projet simple, raccourci simple
+
+Quand les flux sont égaux, on cherche le facteur d’annuité. Une machine coûte 100 et rapporte 26,38 par an pendant cinq ans. Facteur : 100 ÷ 26,38 = 3,791. Dans une table, 3,791 pour cinq ans correspond à **10 %**. Trouvé.
+
+!attention [La phrase à ne pas écrire] « Le TIR est de 8,92 %, donc le projet est rentable. » Rentable par rapport à quoi ? Écrivez : « Le TIR de 8,92 % dépasse le coût du capital de 7 % : le projet crée de la valeur. »
+
+?! Calculez le TIR d’un projet : dépense de 500, flux de 200, 200 et 200. Encadrez entre deux taux entiers et interpolez. Un concurrent annonce un TIR de 30 % sur un projet de 20. À 6 %, avec un seul flux de 26 au bout d’un an, quelle est sa VAN ? Quel projet choisir ?
+> **Facteur.** 500 ÷ 200 = 2,5. À 9 % : 2,531. À 10 % : 2,487. Interpolation : 9 + 0,031 ÷ 0,044 = **9,7 %**.
+> **VAN du grand projet à 6 %.** 200 × 2,673 − 500 = 34,6.
+> **VAN du petit.** 26 ÷ 1,06 − 20 = 4,5.
+> Le petit a un TIR trois fois plus grand et crée sept fois moins de richesse. Si l’on ne peut en choisir qu’un, c’est le grand.
+
+!retenir Le TIR est un taux limite. Il dit jusqu’où l’on peut aller, pas combien l’on gagnera.
+
+# L’indice et le délai | 2
+
+La banque de Maialen est prudente, son frère est impatient. L’une demande : « Combien pour un euro ? » L’autre : « Quand ? » Il existe un critère pour chacun.
+
+## Un euro investi
+
+**Indice de profitabilité = valeur actuelle des flux ÷ dépense de départ.**
+
+1 913,9 ÷ 1 770 = **1,08**. Chaque euro investi rapporte 1,08 € d’aujourd’hui.
+
+= Indice de profitabilité : Valeur actuelle des flux obtenue pour un euro investi.
+
+L’indice est supérieur à 1 exactement quand la VAN est positive. Les deux critères disent donc toujours oui ou non en même temps. L’indice devient utile quand on doit **classer** plusieurs projets avec un budget limité.
+
+## Combien de temps sans filet ?
+
+Le **délai de récupération** est le temps nécessaire pour retrouver la mise.
+
+| Année | Flux net | Cumul simple | Cumul actualisé |
+| 1 | 77,5 | 77,5 | 72,4 |
+| 2 | 257,5 | 335 | 297,3 |
+| 3 | 377,5 | 712,5 | 605,5 |
+| 4 | 377,5 | 1 090 | 893,5 |
+| 5 | 377,5 | 1 467,5 | 1 162,6 |
+| 6 | 1 127,5 | 2 595 | 1 913,9 |
+
+- **Délai simple** : à la fin de l’année 5, il manque 302,5. Puis 302,5 ÷ 1 127,5 × 12 = 3,2 mois. Soit **5 ans et 3 mois**.
+- **Délai actualisé** : il manque 1 770 − 1 162,6 = 607,4. Puis 607,4 ÷ 751,3 × 12 = 9,7 mois. Soit **5 ans et 10 mois**.
+
+= Délai de récupération : Temps nécessaire pour retrouver l’argent investi.
+
+!attention [Un calcul un peu menteur] On suppose que l’argent de l’année 6 arrive régulièrement. Or la revente et le besoin récupéré arrivent le dernier jour. En réalité, la mise revient tout à la fin. Un bon candidat le signale.
+
+? Quel est le principal défaut du délai de récupération ?
++ Il ignore tout ce qui se passe après la récupération
+~ Il est trop difficile à calculer
+~ Il ne tient jamais compte du temps
+> Un projet qui rembourse en deux ans et s’arrête bat, avec ce critère, un projet qui rapporte pendant vingt ans.
+
+## Quand le délai devient précieux
+
+Il mesure la prudence, pas la richesse. On l’utilise surtout quand :
+
+- la caisse est presque vide ;
+- la technique change vite ;
+- le pays ou le marché est instable.
+
+## Les quatre critères côte à côte
+
+%matrice Quatre lunettes pour la cave : VAN = 143,9 k€, on crée de la richesse > TIR = 8,92 %, au-dessus de 7 % > Indice = 1,08, une petite marge > Délai actualisé = 5 ans et 10 mois, très long
+
+Trois critères disent oui. Le quatrième dit : « Oui, mais accrochez-vous. » C’est exactement ce qu’il faut écrire.
+
+?! Une start-up hésite entre deux logiciels, durée de vie quatre ans, taux de 10 %. **Alpha** : − 100, puis 60, 50, 10, 10. **Oméga** : − 100, puis 20, 30, 50, 70. Calculez la VAN, l’indice et le délai actualisé de chacun. La start-up a de l’argent pour deux ans seulement. Que lui conseillez-vous ?
+> **Alpha.** 54,55 + 41,32 + 7,51 + 6,83 = 110,21. VAN 10,2. Indice 1,10. Après deux ans : 95,87. Il manque 4,13 sur 7,51 : environ 2 ans et 7 mois.
+> **Oméga.** 18,18 + 24,79 + 37,57 + 47,81 = 128,35. VAN 28,4. Indice 1,28. Après trois ans : 80,54. Il manque 19,46 sur 47,81 : environ 3 ans et 5 mois.
+> **Conseil.** Oméga crée presque trois fois plus de richesse. Mais la start-up n’a que deux ans devant elle. Alpha lui rend 110 en deux ans, Oméga seulement 50. Si elle ne peut pas trouver d’argent, Alpha est le choix de la survie.
+
+!retenir L’indice classe, le délai rassure. Aucun des deux ne remplace la VAN.
+
+# Quand la VAN et le TIR se disputent | 2
+
+Deux robots affineurs sont en concurrence. Le premier rapporte vite, le second rapporte longtemps. Xan calcule la VAN et choisit le second. Il calcule le TIR et choisit le premier. Il refait ses calculs trois fois. Ils sont justes. C’est bien pire.
+
+## Les faits
+
+| En k€ | Départ | An 1 | An 2 | An 3 | An 4 |
+| **Presto** | − 600 | 320 | 260 | 160 | 60 |
+| **Lento** | − 600 | 80 | 180 | 290 | 360 |
+
+| Critère | Presto | Lento | Vainqueur |
+| VAN à 7 % | 102,5 | 143,4 | Lento |
+| Indice à 7 % | 1,17 | 1,24 | Lento |
+| TIR | 16,5 % | 15,1 % | Presto |
+| Délai actualisé | Environ 2 ans et 7 mois | Environ 3 ans et 6 mois | Presto |
+
+%courbes Le croisement des deux robots :: k€
+| Taux | Presto | Lento |
+| 0 | 200 | 310 |
+| 5 | 128 | 186 |
+| 7 | 103 | 143 |
+| 10 | 67 | 85 |
+| 12,8 | 37 | 37 |
+| 15 | 14 | 2 |
+| 20 | − 31 | − 67 |
+! 12,8 :: Taux d’indifférence : 12,8 %
+
+## Le taux d’indifférence
+
+Les deux courbes se croisent à **12,8 %**. En dessous, Lento crée plus de richesse. Au-dessus, Presto gagne. On le trouve en cherchant le TIR de la **différence** entre les deux projets : 0, − 240, − 80, + 130, + 300.
+
+= Taux d’indifférence : Taux pour lequel deux projets ont la même VAN.
+
+À 7 %, on est loin sous le croisement. Lento est le bon choix.
+
+? Le coût du capital monte à 14 %. Quel robot choisir selon la VAN ?
++ Presto
+~ Lento
+~ Aucun des deux
+> À 14 %, on a dépassé le croisement. Et 14 % reste sous les deux TIR : les deux VAN sont encore positives.
+
+## La cause de la dispute
+
+Chaque critère cache une hypothèse sur l’argent reçu en route.
+
+- La **VAN** suppose qu’on le replace au taux exigé : 7 %.
+- Le **TIR** suppose qu’on le replace au TIR : 16,5 % pour Presto.
+
+Où placer 320 k€ à 16,5 % sans risque ? Nulle part. L’hypothèse du TIR favorise les projets rapides.
+
+## Les critères globaux
+
+On choisit soi-même un taux de placement crédible, ici 5 %. Et l’on calcule la **valeur acquise** : tous les flux placés jusqu’à la fin de l’année 4.
+
+!exemple [Presto, pas à pas]
+! 320 × 1,05³ + 260 × 1,05² + 160 × 1,05 + 60 = 370,4 + 286,7 + 168 + 60 = **885,1**.
+! **VAN globale** : 885,1 ÷ 1,07⁴ − 600 = **75,2 k€**.
+! **TIR global** : (885,1 ÷ 600) puissance 1/4 − 1 = **10,2 %**.
+
+| Critère global | Presto | Lento |
+| Valeur acquise | 885,1 | 955,6 |
+| VAN globale | 75,2 | 129,0 |
+| TIR global | 10,2 % | 12,3 % |
+
+La dispute est finie. Avec la même hypothèse pour tous, les deux critères désignent Lento.
+
+= TIR global : Taux annuel qui relie la dépense de départ à la valeur acquise de tous les flux.
+
+## La règle à retenir
+
+Entre deux projets **incompatibles**, de même durée et de même taille, suivez la VAN, ou mieux, la VAN globale. Entre deux projets **indépendants**, acceptez tous ceux qui ont une VAN positive.
+
+?! Calculez la VAN globale et le TIR global de la cave de la Nive, en plaçant les flux à 4 %. Comparez avec la VAN et le TIR ordinaires.
+> **Valeur acquise.** 77,5 × 1,04⁵ + 257,5 × 1,04⁴ + 377,5 × (1,04³ + 1,04² + 1,04) + 1 127,5 = 94,3 + 301,2 + 1 225,5 + 1 127,5 = 2 748,6 k€.
+> **VAN globale.** 2 748,6 ÷ 1,07⁶ − 1 770 = 1 831,5 − 1 770 = **61,5 k€**.
+> **TIR global.** (2 748,6 ÷ 1 770) puissance 1/6 − 1 = **7,6 %**.
+> **Comparaison.** 61,5 au lieu de 143,9, et 7,6 au lieu de 8,9 %. Le projet reste acceptable, mais la marge devient très mince.
+
+!retenir Quand la VAN et le TIR se disputent, cherchez l’hypothèse cachée : à quel taux replacent-ils l’argent ?
+
+# Des durées différentes, un budget limité | 2
+
+Maialen a 800 k€ et sept idées. Certaines durent deux ans, d’autres dix. Le directeur des ventes veut tout. Le banquier ne veut rien. Il faut une méthode, et peut-être un gâteau.
+
+## Des durées différentes
+
+Une étiqueteuse simple coûte 120 k€ et rapporte 70 k€ par an pendant deux ans. Une étiqueteuse solide coûte 200 k€ et rapporte 64 k€ par an pendant quatre ans. Le taux est de 7 %.
+
+| | Simple | Solide |
+| VAN | 6,6 | 16,8 |
+
+La solide semble gagner. Mais au bout de deux ans, on peut racheter une simple. Il faut comparer sur la même durée.
+
+### Première méthode : répéter
+
+On achète la simple deux fois. Flux : − 120, 70, − 50, 70, 70. VAN : **12,3 k€**. La solide reste devant, avec un écart plus petit.
+
+### Seconde méthode : l’annuité équivalente
+
+On transforme la VAN en une somme égale par an.
+
+**Annuité équivalente = VAN ÷ facteur d’annuité.**
+
+- Simple : 6,56 ÷ 1,808 = 3,6 k€ par an.
+- Solide : 16,78 ÷ 3,387 = 5,0 k€ par an.
+
+= Annuité équivalente : Somme annuelle constante qui a la même valeur actuelle que la VAN d’un projet.
+
+La solide crée plus de richesse chaque année. Les deux méthodes sont d’accord.
+
+? Un projet de 3 ans a une VAN de 27, un projet de 6 ans une VAN de 38. Facteurs : 2,624 et 4,767. Lequel préférer, si l’on peut les répéter ?
++ Celui de 3 ans : 10,3 par an contre 8,0
+~ Celui de 6 ans, car 38 dépasse 27
+~ On ne peut pas les comparer
+> 27 ÷ 2,624 = 10,3 et 38 ÷ 4,767 = 8,0. Le petit coureur recommence deux fois.
+
+## Un budget limité
+
+Maialen a 800 k€. Voici ses projets, tous indépendants et indivisibles.
+
+| Projet | Dépense | VAN | Indice |
+| A. Robot | 600 | 143 | 1,24 |
+| B. Solaire | 300 | 60 | 1,20 |
+| C. Boutique | 250 | 55 | 1,22 |
+| D. Emballage | 200 | 17 | 1,08 |
+| E. Formation | 200 | 50 | 1,25 |
+
+Si l’on prend les indices dans l’ordre : E, puis A. Total : 800 k€ et **193 k€** de VAN. On vérifie les autres paniers.
+
+| Panier | Dépense | VAN |
+| A + E | 800 | 193 |
+| B + C + E | 750 | 165 |
+| A + D | 800 | 160 |
+
+Le premier gagne. L’indice donne un bon ordre de départ, mais seule la comparaison des paniers donne la réponse, car les projets ne se découpent pas.
+
+!scene [Une remarque de Peio]
+! « Donc le meilleur projet par euro, c’est la formation ? » Xan vérifie. Oui : 1,25. Peio croise les bras. « Trente ans que je le dis. »
+
+## Et si le budget n’était pas une fatalité ?
+
+Un projet avec une VAN positive mérite d’être financé. Refuser 60 k€ de richesse parce que « le budget est fermé » est parfois une erreur. On peut chercher un partenaire, louer, ou attendre un an. La limite est réelle quand la dette est déjà haute, ou quand l’équipe n’a plus de temps pour suivre dix chantiers à la fois.
+
+?! Budget : 500 k€. Projets : F (dépense 300, VAN 66), G (dépense 250, VAN 60), H (dépense 250, VAN 45), I (dépense 200, VAN 30). Trouvez le meilleur panier. G et H utilisent le même local et ne peuvent pas être choisis ensemble. Que change cette contrainte ?
+> **Indices.** F 1,22 ; G 1,24 ; H 1,18 ; I 1,15.
+> **Paniers possibles.** G + H : 500, VAN 105, mais interdit. F + I : 500, VAN 96. G + I : 450, VAN 90. F seul : 66.
+> **Réponse.** F + I, avec 96 k€. Sans la contrainte, on aurait choisi G + H.
+> Pourtant G avait le meilleur indice. Le meilleur joueur n’est pas toujours dans la meilleure équipe.
+
+!retenir Durées différentes : répéter ou annualiser. Budget limité : comparer des paniers, pas des projets.
+
+# Investir pour que cela dure | 2
+
+Le devis de la cave propose deux systèmes de froid. Le classique : 0 € de plus. Le sobre : 150 000 € de plus, un liquide moins polluant et la chaleur récupérée pour chauffer l’eau. Maialen regarde la rivière, puis le devis. « Avant de choisir avec mon cœur, montre-moi les chiffres. »
+
+## Compter tout le projet
+
+Le système sobre économise 34 k€ par an après impôt, pendant dix ans. Au taux de 7 %, le facteur est de 7,0236.
+
+34 × 7,0236 = 238,8 k€. Moins 150 : **VAN de 88,8 k€** pour le choix sobre.
+
+Il est plus cher à l’achat et moins cher à vivre. C’est souvent le cas de l’énergie. Notez l’horizon : dix ans, la vraie durée de vie du matériel. Sur trois ans, le même calcul donnerait un refus.
+
+? Pourquoi le choix de l’horizon est-il décisif pour un projet sobre ?
++ Ses économies arrivent chaque année, longtemps après la dépense
+~ Parce que la loi l’impose
+~ Parce que le taux change avec l’horizon
+> Trois ans d’économies : 89 k€, moins que les 150 dépensés. Dix ans : 239.
+
+## Où la durabilité entre dans le calcul
+
+| Entrée | Exemple | Effet |
+| **Les flux** | Énergie économisée, aide publique, taxe évitée, déchets vendus | On les ajoute année par année |
+| **Le taux** | Prêt moins cher si un objectif est tenu | Le coût du capital baisse un peu |
+| **L’horizon** | Un bâtiment bien isolé dure plus longtemps | La valeur de fin augmente |
+| **Les risques** | Interdiction du liquide polluant dans quelques années | On chiffre un scénario |
+| **Le texte** | Truites, silence, fierté de l’équipe | On l’écrit, sans inventer un chiffre |
+
+Certaines entreprises donnent aussi un **prix interne** à chaque tonne de gaz à effet de serre. Une machine qui émet 100 tonnes de plus, avec un prix de 80 €, porte 8 000 € de charge imaginaire par an. Personne ne paie cette somme. Mais elle change le classement des projets, avant qu’une taxe ne le fasse.
+
+## Les grands repères
+
+- Les **ODD** : dix-sept objectifs des Nations unies, de la fin de la faim à la vie sous l’eau.
+- Les critères **ESG** : environnement, social, gouvernance.
+- La **taxonomie verte** : la liste européenne des activités vraiment durables, avec des seuils précis.
+
+%flux Les trois conditions de la taxonomie : Aider fortement un des six objectifs > Ne nuire à aucun autre > Respecter des garanties sociales
+
+Les six objectifs : ralentir le changement climatique, s’y adapter, protéger l’eau et les mers, aller vers une économie circulaire, réduire la pollution, protéger la nature vivante.
+
+= Taxonomie verte : Classement européen qui définit les activités économiques durables.
+
+!attention [Éligible ou aligné ?] Une activité **éligible** figure dans la liste. Une activité **alignée** respecte en plus toutes les conditions. Construire un bâtiment est éligible. Seul un bâtiment très performant est aligné. Des publicités confondent les deux, pas toujours par distraction.
+
+## Une conclusion à deux voix
+
+!exemple [La phrase attendue]
+! Le système sobre coûte 150 k€ de plus, mais ses économies valent 239 k€ sur dix ans, soit une VAN de 89 k€. Il réduit aussi la dépendance au prix de l’énergie et prépare l’entreprise à des règles plus strictes. Une aide publique améliorerait encore le résultat. Je recommande ce choix, après vérification des économies promises sur une installation existante.
+
+?! Le comité social de la fromagerie propose des monte-charges pour éviter de porter les meules : 80 k€, amortis sur huit ans. Aucun gain de vente. On espère éviter 45 jours d’arrêt de travail par an, à 260 € l’un, et deux remplacements d’affineurs tous les ans, à 3 500 € chacun. Taux de 7 %, impôt de 25 %. Facteur sur huit ans : 5,9713. Calculez la VAN et rédigez deux phrases.
+> **Économies avant impôt.** 45 × 260 + 2 × 3 500 = 18 700 €. **Amortissement.** 10 000 €.
+> **Flux annuel.** 18 700 × 0,75 + 10 000 × 0,25 = 16 525 €.
+> **VAN.** 16 525 × 5,9713 − 80 000 = 98 676 − 80 000 = **18 676 €**.
+> **Phrases.** Le projet protège le dos des affineurs et crée 19 k€ de valeur, même en comptant seulement les arrêts et les départs évités. Même avec une VAN légèrement négative, il aurait mérité d’être défendu : la santé des salariés est aussi une obligation de l’employeur.
+
+!retenir Un projet durable se juge sur sa vraie durée de vie, avec tous ses flux, et avec des mots pour ce qui ne se chiffre pas.
+
+# Le dossier complet de la cave | 2
+
+C’est le soir du conseil. Autour de la table : Maialen, son frère, M. Lafitte, deux associées, Peio en chemise. Xan doit présenter en cinq minutes. Il a trente-deux pages. Mme Etcheverry lui en laisse trois.
+
+## Page 1 : ce que nous proposons
+
+Aménager la cave de la Nive : 1 500 k€ d’équipements, avec un froid classique au départ, et 270 k€ de stocks et de créances à financer. Le projet ajoute jusqu’à 1 500 k€ de ventes par an. Il est jugé sur six ans, au taux de 7 %.
+
+## Page 2 : ce que cela vaut
+
+| Critère | Résultat | Seuil | Avis |
+| VAN | 143,9 k€ | Plus de 0 | Oui |
+| TIR | 8,9 % | 7 % | Oui, de peu |
+| Indice de profitabilité | 1,08 | 1 | Oui, de peu |
+| Délai actualisé | 5 ans et 10 mois | 6 ans | Limite |
+| TIR global, flux placés à 4 % | 7,6 % | 7 % | Oui, de très peu |
+
+## Page 3 : ce qui peut changer
+
+| Scénario | VAN | TIR |
+| Prévisions | 143,9 | 8,9 % |
+| Ventes inférieures de 10 % | − 35,0 | |
+| Aide publique de 150 k€ | 293,9 | 11,2 % |
+| Sans besoin en fonds de roulement, l’erreur classique | 278,6 | |
+
+Une seule ligne passe sous zéro. C’est celle dont le conseil parlera pendant une heure.
+
+## Les questions du conseil
+
+**L’associée :** « Pourquoi ne pas attendre un an ? » Bonne question. La trésorerie est déjà négative. Le projet est bon, mais l’entreprise est essoufflée.
+
+**Le banquier :** « Qui garantit les ventes ? » Un distributeur propose un contrat de trois ans, pour 60 % des volumes.
+
+**Peio :** « Et qui va former les nouveaux ? » Silence. Puis Maialen ajoute 40 k€ dans le budget. Le bon silence peut valoir 40 k€.
+
+? Quelle recommandation est la plus solide ?
++ Accepter, mais après avoir signé le contrat du distributeur, demandé l’aide et refinancé le découvert
+~ Accepter tout de suite, la VAN est positive
+~ Refuser, le délai est trop long
+> La VAN est positive et fragile. Une bonne recommandation transforme les fragilités en conditions.
+
+!exemple [La conclusion lue par Xan]
+! « Le projet crée environ 144 k€ de valeur au taux de 7 %. Mais il ne supporterait pas une baisse des ventes de 10 %, et il ne rend l’argent qu’à la fin. Nous proposons donc de le lancer à trois conditions : un contrat signé pour 60 % des volumes, une aide publique pour un froid plus sobre, et un financement de long terme. Sans ces trois signatures, nous attendons un an. »
+
+Le conseil vote oui, avec les trois conditions. Reste une petite question : où trouver 1 770 k€ ? C’est justement le titre du prochain module.
+
+?! Refaites la VAN avec un surcoût de formation de 40 k€ au départ, avant impôt, déductible tout de suite, et un contrat qui garantit les ventes prévues. Puis ajoutez l’aide de 150 k€, supposée non imposable pour simplifier. Le projet vous paraît-il plus solide ?
+> **Formation.** 40 × 0,75 = 30 k€ après impôt. VAN : 143,9 − 30 = 113,9 k€.
+> **Avec l’aide.** 113,9 + 150 = 263,9 k€.
+> Le chiffre est meilleur, mais surtout le risque a changé : 60 % des ventes sont signées et l’équipe est formée. Une VAN plus petite et plus sûre peut valoir mieux qu’une grande VAN qui tremble.
+
+!retenir Trois pages, quatre critères, trois scénarios, une recommandation avec des conditions.
+
+# À quelle porte frapper ? | 3
+
+1 770 000 €. Maialen écrit le chiffre au tableau et recule d’un pas. Il est toujours aussi grand. « Qui a cette somme ? » demande Xan. « Personne, tout seul, répond Mme Etcheverry. Mais on connaît du monde. »
+
+## Trois sortes d’argent
+
+| Famille | Exemples | En échange |
+| **L’argent de la maison** | Autofinancement, vente d’un bien inutile | Rien à personne, mais il faut l’avoir gagné |
+| **Les fonds propres** | Apports, nouveaux associés, fonds d’investissement | Une part des bénéfices et des décisions |
+| **Les dettes** | Banque, obligations, crédit-bail | Des intérêts et un remboursement à date fixe |
+
+Entre les deux dernières existent des mélanges, appelés **quasi-fonds propres** : un compte courant d’associé bloqué, un prêt participatif, une obligation convertible en actions.
+
+## L’annuaire
+
+| Porte | Pour qui ? | Bon à savoir |
+| Banque | Une entreprise qui sait rembourser | Elle regarde la CAF et les garanties |
+| Business angels | Une idée jeune | Ils apportent aussi des conseils et un carnet d’adresses |
+| Capital-investissement | Une croissance rapide | Il veut revendre sa part dans quelques années |
+| Financement participatif | Un projet que l’on peut raconter | Plafond de 5 millions d’euros en douze mois |
+| Associés, en compte courant | Un besoin rapide | Sans date écrite, ils peuvent réclamer leur argent |
+| Bpifrance | Innovation, croissance, export | Elle garantit et prête à côté des banques |
+| ADEME | Projets de transition écologique | Des aides, sur dossier et avant de commencer |
+| Marchés | Grandes entreprises | Actions, obligations, titres courts |
+
+!attention [Avant, pas après] La plupart des aides publiques exigent une demande **avant** la signature du devis. Commander d’abord et demander ensuite est la façon la plus rapide de perdre une subvention.
+
+## Selon l’âge de l’entreprise
+
+%flux Une vie, plusieurs portes : Naissance, proches et business angels > Enfance, fonds et prêts d’honneur > Croissance, banque et capital-investissement > Âge adulte, autofinancement et marchés
+
+? Une société solide veut un camion de 80 k€. Quelle porte est la plus naturelle ?
++ La banque ou le crédit-bail
+~ Un fonds de capital-investissement
+~ Une émission d’obligations
+> On ne vend pas un morceau de son entreprise pour un camion. Et une émission d’obligations coûterait plus cher que le camion.
+
+## Le financement participatif
+
+Il prend trois formes : le **don**, parfois contre un cadeau ; le **prêt**, avec des intérêts ; l’**investissement**, contre des titres. La plateforme doit être agréée. Pour la fromagerie, un prêt de 100 k€ auprès de ses clients aurait un double effet : de l’argent, et cent personnes qui parlent du fromage.
+
+## Le financement, un mariage
+
+%matrice Quatre questions avant de dire oui : Combien ? = Le coût total, frais compris > Combien de temps ? = Au moins la durée du projet > Quel pouvoir ? = Qui vote, qui peut dire non > Quelle garantie ? = Que perd-on si tout va mal
+
+?! Trois personnes cherchent de l’argent. **Nour** a une idée de batterie au sel, sans client. **Paul** possède un garage rentable et veut un pont élévateur à 35 k€. **La mairie** d’un village veut sauver l’épicerie et a besoin de 60 k€. Proposez une ou deux portes à chacun, et une porte à éviter.
+> **Nour.** Des aides à l’innovation, puis des business angels. À éviter : un emprunt bancaire classique. Sans recettes, elle ne pourrait pas rembourser.
+> **Paul.** La banque ou un crédit-bail. À éviter : un fonds, qui voudrait une part du garage.
+> **L’épicerie.** Un financement participatif auprès des habitants, avec un prêt local. À éviter : le découvert. Une épicerie se sauve en dix ans, pas en trois mois.
+
+!retenir La bonne porte dépend de l’âge de l’entreprise, de la durée du besoin et du pouvoir que l’on accepte de partager.
+
+# Son propre argent, ou celui d’un associé | 3
+
+« Je n’aime ni les banques ni les inconnus », déclare le frère de Maialen. Mme Etcheverry réfléchit. « Alors il reste ton bénéfice. Et ton cochon en porcelaine. »
+
+## L’autofinancement, une liberté qui coûte
+
+C’est la première ressource de presque toutes les entreprises. Personne à convaincre, aucune échéance. Mais il est faux de dire qu’il est **gratuit**. Cet argent appartient aux associés. En le laissant dans l’entreprise, ils renoncent à le placer ailleurs. Ils attendent donc une récompense, même s’ils ne la réclament pas chaque matin.
+
+## Ouvrir le capital
+
+La société crée de nouvelles actions et les vend.
+
+| Les Trois Cols, avant | |
+| Nombre d’actions | 20 000 |
+| Valeur de toute la société | 7 430 k€ |
+| **Valeur d’une action** | 371,50 € |
+
+On émet 5 000 actions à 300 €. La société reçoit 1 500 k€. La valeur nominale est de 100 € : le reste, 200 € par action, s’appelle la **prime d’émission**.
+
+Après l’opération : (7 430 + 1 500) ÷ 25 000 = **357,20 €** par action.
+
+= Augmentation de capital : Création d’actions nouvelles, vendues à des associés anciens ou nouveaux.
+= Prime d’émission : Partie du prix d’une action nouvelle qui dépasse sa valeur nominale.
+
+## Pourquoi vendre à 300 ce qui vaut 371 ?
+
+Pour donner envie. Mais les anciens associés perdent alors 14,30 € par action. Pour les protéger, la loi leur donne un **droit préférentiel de souscription** : ils peuvent acheter les premiers, ou vendre ce droit. Avec une action nouvelle pour quatre anciennes, chaque droit vaut (357,20 − 300) ÷ 4 = 14,30 €. Le compte est bon : ce que l’on perd d’un côté, on peut le récupérer de l’autre.
+
+## Le pouvoir aussi se partage
+
+Maialen possède 12 000 actions sur 20 000, soit 60 %. Si elle ne participe pas : 12 000 ÷ 25 000 = **48 %**. Elle perd la majorité.
+
+? Quelle est la vraie raison pour laquelle beaucoup de familles refusent un nouvel associé ?
++ La peur de perdre le contrôle
+~ Le montant des intérêts
+~ L’obligation de rembourser
+> Une augmentation de capital ne se rembourse pas et n’a pas d’intérêts. Son prix se paie en voix et en dividendes.
+
+!scene [Le conseil de famille]
+! « 48 %, dit Maialen. Deux petits points. » Son frère répond : « C’est comme un bateau qui dépasse l’eau de deux centimètres. Dans un sens ou dans l’autre, cela change beaucoup. » La famille choisit une augmentation de 400 k€, réservée aux associés actuels.
+
+## Les avantages cachés
+
+Des fonds propres plus forts rassurent la banque, améliorent les ratios et protègent d’une mauvaise année. Un euro de capital permet souvent d’emprunter un euro de plus. Le capital est un socle, pas seulement une somme.
+
+?! Une société a 10 000 actions qui valent 50 € chacune. Elle émet 2 500 actions à 40 €. Calculez la somme reçue, la nouvelle valeur d’une action et la valeur du droit. Inès possède 2 000 actions et ne veut pas mettre un euro de plus. Que doit-elle faire, et que devient sa part ?
+> **Somme reçue.** 100 000 €. **Nouvelle valeur.** (500 000 + 100 000) ÷ 12 500 = 48 €. **Droit.** 50 − 48 = 2 €.
+> **Inès.** Elle vend ses 2 000 droits et reçoit 4 000 €. Ses actions valent 96 000 €. Total : 100 000 €, comme avant.
+> **Sa part.** De 20 à 16 %. Son argent est protégé, sa place à table se réduit.
+
+!retenir L’autofinancement n’est pas gratuit, il est silencieux. L’augmentation de capital ne se rembourse pas, elle se partage.
+
+# Ce que coûte vraiment un emprunt | 3
+
+M. Lafitte propose 800 k€ à 4,5 %, avec 12 k€ de frais. « Cela me coûte 4,5 % », pense Maialen. Trop haut, à cause de l’impôt. Trop bas, à cause des frais. Le vrai chiffre se cache entre les deux.
+
+## L’État paie une partie des intérêts
+
+Les intérêts réduisent le bénéfice, donc l’impôt. Avec un taux d’impôt de 25 %, 100 € d’intérêts font économiser 25 €. Ils coûtent 75 €.
+
+**Coût net = taux × (1 − taux d’impôt)** = 4,5 % × 0,75 = **3,375 %**.
+
+!attention [Deux conditions] Il faut payer de l’impôt pour en économiser. Une entreprise en perte paie 4,5 %, pas 3,375. Et pour les grandes entreprises, la loi limite les intérêts que l’on peut déduire.
+
+## Avec les frais
+
+L’entreprise reçoit 800 − 12 = 788. Les frais font eux aussi baisser l’impôt : + 3. Elle reçoit donc 791 net.
+
+| En k€ | Annuité | Intérêts | Économie d’impôt | Sortie nette |
+| An 1 | 182,23 | 36,00 | 9,00 | 173,23 |
+| An 2 | 182,23 | 29,42 | 7,35 | 174,88 |
+| An 3 | 182,23 | 22,54 | 5,64 | 176,60 |
+| An 4 | 182,23 | 15,36 | 3,84 | 178,39 |
+| An 5 | 182,23 | 7,85 | 1,96 | 180,27 |
+
+On cherche le taux qui relie 791 à ces cinq sorties. C’est **3,77 %**.
+
+%barres Un emprunt, quatre taux : Avant impôt, avec frais 5,04 % > Affiché 4,5 % > Après impôt, avec frais 3,77 % > Après impôt, sans frais 3,38 %
+
+= Coût net d’un emprunt : Taux actuariel d’un emprunt, après l’économie d’impôt et avec tous les frais.
+
+? Une entreprise compare deux prêts. Quel taux doit-elle regarder ?
++ Le taux actuariel, frais compris, après impôt pour les deux
+~ Le taux affiché du premier et le taux net du second
+~ Le total des intérêts, sans regarder la durée
+> Comparez toujours deux taux du même type. Avant impôt avec avant impôt, ou après avec après.
+
+## Fixe ou variable ?
+
+Un taux **fixe** protège des mauvaises surprises. Un taux **variable** suit le marché : il peut baisser, ou monter. Pour une cave qui dure vingt ans, une famille prudente choisit souvent le fixe. Elle dort mieux. Dormir a une valeur que la VAN ignore.
+
+## Les garanties
+
+%flux Ce que la banque peut demander : Une hypothèque sur la cave > Un gage sur le stock > La caution de la dirigeante > La garantie d’un organisme public
+
+La **caution personnelle** engage les biens de Maialen elle-même. Elle se négocie : un montant limité, une durée limitée. On ne signe pas une caution entre deux portes, un vendredi soir.
+
+?! Une scierie emprunte 200 k€ à 6 % sur trois ans, capital remboursé à la fin, frais de 4 k€ déductibles tout de suite. Impôt : 25 %. Écrivez les flux nets et trouvez le coût net par essais entre 4,5 et 5,5 %.
+> **Reçu.** 200 − 4 + 1 = 197.
+> **Sorties.** 12 × 0,75 = 9 par an, puis 209 la troisième année.
+> **À 5 %.** 9 ÷ 1,05 + 9 ÷ 1,05² + 209 ÷ 1,05³ = 8,57 + 8,16 + 180,54 = 197,28.
+> **À 5,1 %.** 8,56 + 8,15 + 180,03 = 196,74.
+> **Coût net.** Environ **5,05 %**, contre 4,5 % sans les frais.
+
+!retenir L’impôt baisse le coût, les frais l’augmentent. Calculez les deux avant de signer.
+
+# Louer avant de posséder | 3
+
+Le robot Lento coûte 600 k€. Un loueur le propose en crédit-bail. Le vendeur a une cravate rouge et une phrase magique : « Avec nous, vous ne dépensez rien ! » Xan note le montant du loyer. Il est quand même écrit sur le contrat.
+
+## Le principe
+
+%flux La vie d’un crédit-bail : Le loueur achète le robot > L’entreprise l’utilise et paie une redevance > À la fin, elle choisit > Acheter à petit prix, rendre ou prolonger
+
+= Crédit-bail : Location d’un bien avec une option d’achat à un prix fixé dès le départ.
+
+Le bien appartient au loueur. L’entreprise ne peut donc pas l’amortir. En revanche, toute la redevance réduit son bénéfice.
+
+## Comparer avec un emprunt
+
+**Le crédit-bail** : quatre redevances de 160 k€ en fin d’année, puis une option d’achat de 30 k€.
+
+**L’emprunt** : 600 k€ à 4,5 %, capital remboursé en quatre parts égales. Le robot est amorti sur quatre ans.
+
+| Coût net de l’emprunt | An 1 | An 2 | An 3 | An 4 |
+| Capital | 150 | 150 | 150 | 150 |
+| Intérêts | 27,00 | 20,25 | 13,50 | 6,75 |
+| Économie sur les intérêts | − 6,75 | − 5,06 | − 3,38 | − 1,69 |
+| Économie sur l’amortissement | − 37,50 | − 37,50 | − 37,50 | − 37,50 |
+| **Sortie nette** | 132,75 | 127,69 | 122,63 | 117,56 |
+
+| Coût net du crédit-bail | An 1 | An 2 | An 3 | An 4 |
+| Redevance | 160 | 160 | 160 | 160 |
+| Économie d’impôt | − 40 | − 40 | − 40 | − 40 |
+| Option d’achat | | | | 30 |
+| **Sortie nette** | 120 | 120 | 120 | 150 |
+
+## À quel taux actualiser ?
+
+Au **coût net de la dette** : 4,5 % × 0,75 = 3,375 %. On compare deux façons de devoir de l’argent. Le CMPC servirait à juger le robot, pas son financement.
+
+| | Valeur actuelle des sorties |
+| **Emprunt** | 461,9 k€ |
+| Crédit-bail | 468,4 k€ |
+
+L’emprunt coûte 6,5 k€ de moins. La différence est petite. Le choix se fera ailleurs.
+
+? Pourquoi l’amortissement apparaît-il avec l’emprunt et pas avec le crédit-bail ?
++ Avec l’emprunt, l’entreprise est propriétaire du robot
+~ Parce que le robot loué ne s’use pas
+~ Parce que la loi interdit d’amortir un robot
+> Le loueur, lui, amortit le robot dans ses propres comptes. Et il a pensé à l’inclure dans la redevance.
+
+## Au-delà du calcul
+
+| Critère | Emprunt | Crédit-bail |
+| Argent au départ | Souvent un apport de 10 à 20 % | Peu ou rien |
+| Garanties | Hypothèque, caution | Le bien lui-même |
+| Fin du contrat | On possède | On choisit |
+| Changer d’avis | On peut revendre | Sortir avant la fin coûte cher |
+| Dans les ratios | Une dette visible | Une dette que l’analyste ajoute |
+
+!attention [Les petites lignes] Dépôt de garantie, assurance obligatoire, première redevance plus forte, frais de restitution : tout entre dans les flux. Un contrat se lit avec un crayon.
+
+?! Une auto-école hésite pour une voiture à 24 k€. **Crédit-bail** : trois redevances de 8 k€ en fin d’année, option de 3 k€. **Emprunt** : 24 k€ sur trois ans, à 4 %, capital constant, voiture amortie sur trois ans. Impôt : 25 %. Calculez les flux nets, puis les valeurs actuelles à 3 %. Conseillez.
+> **Emprunt.** An 1 : 8 + 0,96 − 0,24 − 2 = 6,72. An 2 : 8 + 0,64 − 0,16 − 2 = 6,48. An 3 : 8 + 0,32 − 0,08 − 2 = 6,24. Valeur actuelle : 6,524 + 6,108 + 5,711 = **18,34 k€**.
+> **Crédit-bail.** 6, 6, puis 6 + 3 = 9. Valeur actuelle : 5,825 + 5,656 + 8,236 = **19,72 k€**.
+> **Conseil.** L’emprunt coûte 1,4 k€ de moins. Mais si l’auto-école préfère changer de voiture tous les trois ans, elle n’exercera pas l’option : le crédit-bail tombe à 16,97 k€. La bonne question est donc : veut-elle garder la voiture ?
+
+!retenir On compare après impôt, au coût net de la dette, puis on lit les petites lignes.
+
+# Emprunter à mille personnes | 3
+
+Dans le train de Bayonne, Xan lit un journal financier. « Une chaîne de fromageries emprunte 200 millions en obligations. » Il lève la tête. « Pourquoi pas nous ? » Mme Etcheverry continue son tricot. « Parce que les frais seraient plus gros que nos caves. Mais comprendre, cela ne coûte rien. »
+
+## Le vocabulaire
+
+= Obligation : Titre qui représente une part d’un emprunt, vendue à un investisseur.
+= Coupon : Intérêt annuel versé par une obligation.
+
+| Mot | Sens | Exemple |
+| Valeur nominale | Base de calcul du coupon | 1 000 € |
+| Taux facial | Taux appliqué au nominal | 4 %, donc un coupon de 40 € |
+| Prix d’émission | Ce que paie l’investisseur | 990 € |
+| Prix de remboursement | Ce qu’il recevra à la fin | 1 010 € |
+| Durée | Jusqu’au remboursement | 5 ans |
+
+L’investisseur paie moins que le nominal et reçoit plus. Ces deux **primes**, de 10 € chacune, s’ajoutent au coupon. Son rendement actuariel n’est pas de 4 %, mais de **4,41 %**.
+
+## Le prix d’une obligation
+
+C’est la valeur actuelle de tout ce qu’elle rapportera, au taux que le marché demande **aujourd’hui**.
+
+| Taux du marché | Prix d’une obligation à 4 %, remboursée 1 000 € dans 5 ans |
+| 3 % | 1 045,80 € |
+| 4 % | 1 000,00 € |
+| 5 % | 956,71 € |
+
+%courbes Le prix bouge à l’envers du taux :: €
+| Taux du marché | 5 ans | 10 ans |
+| 2 | 1 094 | 1 180 |
+| 3 | 1 046 | 1 085 |
+| 4 | 1 000 | 1 000 |
+| 5 | 957 | 923 |
+| 6 | 916 | 853 |
+
+Deux leçons dans ce dessin. Quand les taux montent, les prix baissent. Et plus l’obligation est **longue**, plus elle bouge.
+
+? Vous possédez une obligation à dix ans et vous craignez une forte hausse des taux. Que faire ?
++ La vendre ou l’échanger contre une plus courte
+~ En acheter d’autres
+~ Rien, le coupon est garanti
+> Le coupon est fixe, c’est justement le problème : les nouvelles obligations rapporteront plus que la vôtre.
+
+## Le risque de l’emprunteur
+
+Une entreprise fragile doit offrir un taux plus élevé qu’un État solide. La différence s’appelle la **prime de risque** de crédit. Des agences donnent des **notes**. Une bonne note baisse le coût, une mauvaise l’augmente. Une note est un avis, pas une garantie.
+
+## Des obligations avec des options
+
+- **Convertible** : on peut l’échanger contre des actions. Le coupon est plus faible, car l’espoir se paie.
+- **À taux variable** : le coupon suit le marché.
+- **Zéro coupon** : aucun intérêt, mais un prix de départ très bas. Pour recevoir 1 000 € dans cinq ans à 4 %, on paie 821,93 €.
+
+?! Une obligation de 1 000 € verse 5 % pendant trois ans et sera remboursée 1 000 €. Le marché demande 4 %, puis 6 %. Calculez les deux prix. Un investisseur l’achète 973,27 € et la garde jusqu’au bout. Quel rendement obtient-il ?
+> **À 4 %.** 50 ÷ 1,04 + 50 ÷ 1,04² + 1 050 ÷ 1,04³ = 1 027,75 €.
+> **À 6 %.** 47,17 + 44,50 + 881,60 = 973,27 €.
+> **Rendement.** 6 %, par définition : le prix de 973,27 est justement la valeur à 6 %. S’il la garde jusqu’au bout, les mouvements du marché ne changent plus rien pour lui.
+
+!retenir Le coupon est gravé, le prix flotte. Il flotte à l’envers du taux.
+
+# L’argent qui pose des conditions | 3
+
+La banque de M. Lafitte a une nouvelle affiche : un arbre, un sourire, un taux. « Prêt lié à la durabilité ». Peio la regarde longtemps. « Et l’arbre, il est compris ? »
+
+## Deux logiques très différentes
+
+| | Financement fléché | Financement à objectifs |
+| Exemples | Obligation verte, prêt vert, obligation sociale | Prêt ou obligation lié à la durabilité |
+| L’argent sert à… | Un projet précis et identifié | Ce que l’on veut |
+| La promesse porte sur… | L’**usage** de l’argent | Un **résultat** : moins d’accidents, moins d’énergie |
+| Si la promesse n’est pas tenue | La réputation souffre, un remboursement peut être demandé | Le taux augmente |
+
+= Obligation verte : Obligation dont l’argent finance uniquement des projets environnementaux identifiés.
+= Prêt lié à la durabilité : Prêt dont le taux dépend d’objectifs sociaux ou environnementaux.
+
+## Le label européen
+
+Depuis la fin de 2024, une obligation peut porter le nom d’« **obligation verte européenne** ». Il faut alors qu’au moins 85 % de l’argent finance des activités alignées sur la taxonomie, avec un contrôle extérieur. D’autres obligations vertes existent, avec des règles volontaires moins strictes. Lisez le label, pas seulement la couleur.
+
+## L’offre faite aux Trois Cols
+
+Un prêt de 1 300 k€ à 4,5 %, avec deux objectifs.
+
+| Objectif | Départ | Cible en 2029 | Effet sur le taux |
+| Accidents avec arrêt | 6 | 2 | − 0,10 point |
+| Énergie par tonne, en kWh | 1 980 | 1 600 | − 0,10 point |
+| Aucun des deux atteint | | | + 0,10 point |
+
+Sur 1 300 k€, 0,20 point vaut 2,6 k€ par an. C’est peu. La vraie valeur est ailleurs : la direction regardera ces deux chiffres chaque trimestre, car la banque les regardera aussi.
+
+? Quel objectif serait le moins sérieux ?
++ « Publier deux articles sur la nature dans le journal interne »
+~ « Diviser par trois les accidents avec arrêt en trois ans »
+~ « Réduire l’énergie par tonne de 19 % »
+> Un bon objectif porte sur un effet important du métier, avec un chiffre, un départ et une date. Un article ne chauffe pas moins la cave.
+
+## Les aides publiques
+
+Elles peuvent prendre trois formes : une **subvention** que l’on ne rend pas, une **avance** que l’on rend si le projet réussit, une **garantie** qui rassure la banque. Pour le froid sobre de la cave, un dossier auprès d’une agence publique pourrait apporter 150 k€. On l’inscrit dans le plan de financement à la date probable du **versement**, qui arrive souvent après les travaux.
+
+!attention [Le risque de la promesse verte] Annoncer un financement vert et financer autre chose s’appelle de l’écoblanchiment. Les autorités de marché surveillent ces annonces, et les clients aussi. Une promesse modeste et tenue vaut mieux qu’une forêt sur une affiche.
+
+?! Une société de transport reçoit deux offres pour 500 k€ sur cinq ans, tout remboursé à la fin. **A** : prêt vert à 4,2 %, réservé à l’achat de camions électriques. **B** : prêt classique à 4,4 %, qui passe à 4,1 % si les émissions baissent de 15 % en deux ans. Comparez le coût des intérêts si l’objectif est atteint à partir de la troisième année, puis s’il ne l’est pas. Quelle question faut-il poser d’abord ?
+> **A.** 500 × 4,2 % × 5 = 105 k€.
+> **B, objectif atteint.** 22 × 2 + 20,5 × 3 = 105,5 k€. **Objectif manqué.** 110 k€.
+> Les coûts se valent presque. **La première question** est donc : à quoi servira l’argent ? Si la société veut des camions électriques, A est naturel. Si elle veut aussi rénover un entrepôt, B laisse la liberté.
+
+!retenir Fléché : on promet l’usage. À objectifs : on promet le résultat. Dans les deux cas, on doit le prouver.
+
+# Combien veulent les associés ? | 3
+
+Un banquier écrit son taux sur un contrat. Un associé, lui, n’écrit rien. Il attend. S’il est déçu, il part, ou il vote contre vous. Combien veut-il ? Pour le savoir, on a inventé un modèle et beaucoup de lettres grecques.
+
+## Pourquoi plus que la banque ?
+
+%flux L’ordre de service quand tout va mal : Les salariés > L’État et les prêteurs garantis > Les autres créanciers > Les associés, s’il reste quelque chose
+
+Les associés sont servis en dernier. Ils prennent donc le plus grand risque. Ils demandent une récompense plus forte. C’est juste.
+
+## Le MEDAF
+
+**Rendement demandé = taux sans risque + bêta × prime de risque du marché**
+
+| Élément | Valeur pour les Trois Cols | D’où vient-il ? |
+| Taux sans risque | 3,2 % | Les emprunts d’un État très solide |
+| Prime de risque | 5,5 % | Ce que la Bourse rapporte en plus, en moyenne longue |
+| Bêta | 1,2 | La sensibilité d’entreprises comparables |
+
+3,2 + 1,2 × 5,5 = **9,8 %**.
+
+= Prime de risque du marché : Supplément de rendement attendu d’un placement en actions par rapport à un placement sans risque.
+
+## Le bêta, un tempérament
+
+%courbes Quand le marché bouge, le titre… :: %
+| Marché | Bêta 0,5 | Bêta 1 | Bêta 1,5 |
+| − 20 | − 10 | − 20 | − 30 |
+| 0 | 0 | 0 | 0 |
+| 20 | 10 | 20 | 30 |
+
+Un bêta de 1,2 : si le marché monte de 10 %, le titre monte en moyenne de 12 %. S’il baisse de 10 %, il baisse de 12 %. Le bêta mesure le risque que l’on ne peut pas supprimer en achetant plusieurs actions différentes.
+
+? Une société de distribution d’eau a un bêta de 0,4. Le taux sans risque est de 3 % et la prime de 5 %. Que demandent ses associés ?
++ 5 %
+~ 8 %
+~ 3,2 %
+> 3 + 0,4 × 5 = 5 %. On boit de l’eau même quand la Bourse pleure.
+
+!attention [Une formule, pas une vérité] À l’examen, on vous donne les trois nombres et vous appliquez. Dans la vie, le bêta d’une fromagerie familiale ne se lit nulle part : elle n’est pas cotée. On prend celui de sociétés comparables, puis on discute pendant deux heures.
+
+## Une autre voie : les dividendes
+
+Si l’on connaît le prix d’une action et ses dividendes, on peut retrouver le taux demandé.
+
+**Taux = prochain dividende ÷ prix de l’action + croissance attendue**
+
+Dividende actuel : 11,25 €, qui augmente de 6 % par an. Prix : 371,50 €. Taux = 11,93 ÷ 371,50 + 6 % = 3,2 + 6 = **9,2 %**. Cette méthode, attribuée à **Gordon et Shapiro**, donne un résultat proche des 9,8 % du MEDAF. Deux chemins différents, un même quartier.
+
+?! Deux entreprises. **Calme** : bêta 0,7. **Nerveuse** : bêta 1,8. Taux sans risque : 3 %. Prime : 6 %. Calculez le rendement demandé pour chacune. Un projet rapporte 10 %. Laquelle doit l’accepter, si elle se finance seulement avec ses associés ? Expliquez ce paradoxe à un enfant.
+> **Calme.** 3 + 0,7 × 6 = 7,2 %. **Nerveuse.** 3 + 1,8 × 6 = 13,8 %.
+> **Calme** accepte, **Nerveuse** refuse, si le projet a le même risque que chacune.
+> **À un enfant.** « Pour traverser un jardin, dix bonbons suffisent. Pour traverser le même chemin sur un fil, à dix mètres de haut, dix bonbons ne suffisent plus. »
+
+!retenir Taux sans risque, plus bêta fois prime. Plus on tremble, plus on demande.
+
+# Le prix moyen de l’argent | 3
+
+Depuis dix chapitres, un nombre se promène : 7 %. Il a servi à accepter la cave, à refuser une machine, à comparer deux robots. Xan demande enfin ses papiers. « Nom, prénom, origine ? » Le 7 % s’appelle CMPC.
+
+## Le mélange
+
+L’entreprise utilise deux sortes d’argent. On fait la moyenne de leurs prix, selon leur place.
+
+| Source | Valeur, en k€ | Part | Coût après impôt | Part × coût |
+| Associés | 7 430 | 58,8 % | 9,8 % | 5,77 % |
+| Prêteurs | 5 200 | 41,2 % | 3,0 % | 1,24 % |
+| **Total** | 12 630 | 100 % | | **7,0 %** |
+
+**CMPC = Kc × CP ÷ (CP + D) + Kd × (1 − t) × D ÷ (CP + D)**
+
+= Coût moyen pondéré du capital : Coût moyen des ressources d’une entreprise, pondéré par leur part dans le financement.
+
+## Trois détails qui comptent
+
+**La valeur de marché.** Les capitaux propres valent 5 040 k€ dans le bilan, mais 7 430 si l’on vendait l’entreprise. Les associés veulent 9,8 % de ce que leur part **vaut**, pas de ce qu’elle a coûté en 1987.
+
+**Le coût actuel de la dette.** Les vieux emprunts coûtent 2,45 % net. Mais aujourd’hui, la banque prête à 4 %, soit 3 % net. Pour un projet nouveau, on prend le prix **d’aujourd’hui**.
+
+**L’impôt, une seule fois.** On l’applique au coût de la dette, jamais au coût des associés. Un dividende ne réduit pas l’impôt de l’entreprise.
+
+? Quelle erreur fait monter artificiellement le CMPC ?
++ Oublier l’économie d’impôt sur les intérêts
+~ Prendre les valeurs de marché
+~ Prendre le taux actuel de la dette
+> On trouverait 0,588 × 9,8 + 0,412 × 4 = 7,4 %. Quelques bons projets seraient refusés à tort.
+
+## Une entreprise crée-t-elle de la valeur ?
+
+La rentabilité économique des Trois Cols est de 6,8 %. Le CMPC est de 7,0 %. La fromagerie est bénéficiaire et, en même temps, elle rapporte un tout petit peu moins que le prix de son argent.
+
+| Comparaison | Lecture |
+| Rentabilité économique supérieure au CMPC | On crée de la valeur |
+| Égale | On paie juste ses apporteurs d’argent |
+| Inférieure | On détruit de la valeur, même avec un bénéfice |
+
+!exemple [La phrase attendue]
+! Avec une rentabilité économique de 6,8 % pour un coût du capital de 7 %, les Trois Cols couvrent à peine la rémunération attendue par les prêteurs et les associés. L’écart est faible, et ces taux sont des estimations. Mais il confirme que l’argent bloqué dans les stocks coûte cher.
+
+## Quand ne pas l’utiliser
+
+Le CMPC convient à un projet qui a le **même risque** que l’entreprise et un financement semblable. Ouvrir une fromagerie au Japon est une autre aventure : on ajoute une prime. Changer une ampoule en est une aussi, mais plus petite.
+
+?! Une entreprise vaut 3 000 k€ en capitaux propres et doit 2 000 k€. Taux sans risque 3 %, prime 6 %, bêta 1,1. Dette au taux de 5 %. Impôt 25 %. Calculez le CMPC. Un projet de même risque a un TIR de 7,2 %. Un second, plus risqué, a un TIR de 9 % et l’on estime qu’il faut exiger 3 points de plus. Décidez.
+> **Associés.** 3 + 1,1 × 6 = 9,6 %. **Dette nette.** 3,75 %.
+> **CMPC.** 0,6 × 9,6 + 0,4 × 3,75 = 5,76 + 1,5 = **7,26 %**.
+> **Premier projet.** 7,2 % est un peu en dessous de 7,26 % : la VAN serait légèrement négative. On refuse, ou l’on cherche à l’améliorer.
+> **Second projet.** Il faut 10,26 %. Il rapporte 9 %. On refuse aussi, malgré un TIR plus élevé.
+
+!retenir Le CMPC est le loyer moyen de l’argent. Tout projet doit payer son loyer avant de se dire riche.
+
+# La bonne dose de dette | 3
+
+En 1958, deux économistes, Franco Modigliani et Merton Miller, écrivent une phrase étrange : dans un monde parfait, la façon de financer une entreprise n’a aucune importance. Une pizza ne grandit pas parce qu’on la coupe en huit. Tout le monde a protesté. Ils ont eu tous les deux le prix Nobel.
+
+## La pizza
+
+Dans leur monde, il n’y a ni impôt, ni faillite, ni frais, ni secret. La valeur vient des projets, pas du partage entre associés et banquiers. Si la dette augmente, les associés prennent plus de risque et demandent plus. Le gain et la peur s’annulent. Le CMPC ne bouge pas.
+
+## La part de l’État
+
+En 1963, ils ajoutent l’impôt. Les intérêts sont déductibles, les dividendes non. Chaque euro de dette fait donc économiser de l’impôt.
+
+**Valeur avec dette = valeur sans dette + taux d’impôt × dette**
+
+Une société vaut 1 000 sans dette. Avec 400 de dette durable et un impôt de 25 % : 1 000 + 100 = 1 100. La pizza n’a pas grandi, mais l’État en prend une plus petite part.
+
+Alors, faut-il s’endetter à 100 % ? Non, bien sûr. Il manque quelque chose à l’histoire.
+
+## Le prix de la peur
+
+Plus la dette est forte, plus la faillite devient possible. Et bien avant la faillite, la peur coûte déjà cher : des clients partent, des fournisseurs demandent à être payés d’avance, les meilleurs salariés cherchent ailleurs.
+
+La théorie du **compromis** met les deux dans la balance.
+
+%courbes Le coût de l’argent selon la part de dette :: %
+| Part de dette | Coût des associés | CMPC |
+| 0 | 8,4 | 8,4 |
+| 20 | 8,9 | 7,7 |
+| 40 | 9,8 | 7,1 |
+| 60 | 12,5 | 7,5 |
+| 75 | 17,5 | 8,9 |
+! 40 :: Zone la plus basse
+
+Les chiffres sont inventés pour montrer la forme. Le CMPC descend, passe par un creux, puis remonte. Dans la vraie vie, le creux est plat et flou : on parle d’une **zone** raisonnable, pas d’un point magique.
+
+= Théorie du compromis : Idée selon laquelle le bon niveau de dette équilibre l’économie d’impôt et le coût du risque de faillite.
+
+? Pourquoi une entreprise en perte profite-t-elle peu de la dette ?
++ Elle ne paie pas d’impôt, donc elle n’en économise pas
+~ Les banques lui prêtent gratuitement
+~ Ses associés ne demandent rien
+> L’avantage fiscal disparaît, mais le risque de faillite, lui, est bien présent.
+
+## Et pour les Trois Cols ?
+
+41 % de dette, en valeur de marché. Ils sont près du creux. Mais trois choses invitent à la prudence : des charges fixes lourdes, un BFR qui gonfle en été et un article 9 qui limite la dette à 4,5 années de CAF. Le prochain projet devra donc venir avec des fonds propres.
+
+?! Deux sociétés valent chacune 2 000 k€ sans dette. La première est une société de parkings, la seconde fabrique des costumes de scène. Le taux d’impôt est de 25 %. Calculez la valeur théorique de chacune avec 800 k€ de dette. Pourquoi conseiller cette dette à l’une et pas à l’autre ?
+> **Valeur théorique.** 2 000 + 0,25 × 800 = 2 200 k€ pour les deux, selon le modèle avec impôt.
+> **Parkings.** Recettes régulières, biens faciles à vendre : la banque prête volontiers, le risque de faillite reste faible.
+> **Costumes.** Une saison annulée, et les recettes s’effondrent. Les biens valent peu une fois usés. Le coût du risque peut dépasser les 200 k€ d’économie.
+> Même formule, conclusions opposées. C’est ce que la théorie du compromis ajoute au modèle.
+
+!retenir La dette économise de l’impôt et achète du risque. La bonne dose dépend du métier.
+
+# Ce que le financement dit de vous | 3
+
+Quand un voisin vend sa voiture, on se demande s’il a gagné au loto ou perdu son emploi. Les investisseurs font pareil. Toute décision de financement est aussi un message. Parfois, on ne savait pas qu’on l’envoyait.
+
+## Le dirigeant en sait plus
+
+Maialen sait que la nouvelle cave est bonne. Un investisseur extérieur, non. Cette différence s’appelle l’**asymétrie d’information**.
+
+= Asymétrie d’information : Situation où une personne en sait plus que l’autre au moment de décider.
+
+Supposons qu’elle vende des actions. L’investisseur se demande : « Pourquoi vend-elle ? Si l’affaire était si belle, elle la garderait. » Il propose donc un prix plus bas. Vendre des actions envoie un signal moyen. Emprunter en envoie un meilleur : « Je suis sûre de pouvoir rembourser. »
+
+## Le financement hiérarchique
+
+**Stewart Myers** et **Nicolas Majluf** en tirent un ordre de préférence, en 1984.
+
+%flux L’ordre naturel : D’abord l’autofinancement > Puis la dette > En dernier, de nouveaux associés
+
+L’idée tient en une ligne : on choisit d’abord l’argent qui oblige le moins à se justifier. Dans cette théorie, il n’y a pas de dose idéale de dette. Le niveau observé est la trace de l’histoire : une entreprise très rentable et peu gourmande a peu de dettes, sans l’avoir décidé.
+
+= Théorie du financement hiérarchique : Idée selon laquelle les entreprises préfèrent l’autofinancement, puis la dette, puis les actions nouvelles.
+
+## Les conflits d’intérêts
+
+**Michael Jensen** et **William Meckling** regardent les personnes. Un dirigeant qui n’est pas propriétaire peut préférer un grand bureau à un bon projet. C’est la théorie de l’**agence**.
+
+| Conflit | Exemple | Un remède |
+| Associés et dirigeant | Un siège social en marbre | Le conseil, les primes liées aux résultats |
+| Associés et prêteurs | Un pari risqué avec l’argent de la banque | Les clauses du contrat de prêt |
+| Majoritaire et minoritaires | Un contrat généreux avec un cousin | La loi et les votes séparés |
+
+La dette a un effet curieux. Elle oblige à payer chaque année. Un dirigeant qui a une échéance en juin commande moins de marbre en mai.
+
+? Une entreprise très rentable n’a presque aucune dette. Quelle théorie l’explique le mieux ?
++ Le financement hiérarchique : elle n’a pas eu besoin d’argent extérieur
+~ Le compromis : elle devrait s’endetter pour économiser de l’impôt
+~ Le modèle avec impôt : la dette est toujours meilleure
+> Selon le compromis, elle devrait au contraire emprunter. L’observation donne ici plutôt raison à l’ordre de Myers et Majluf.
+
+## Comparer dans une copie
+
+| Théorie | Existe-t-il une dose idéale ? | Le mot-clé |
+| Modigliani et Miller, 1958 | Non, tout est égal | Neutralité |
+| Avec l’impôt, 1963 | Le plus de dette possible | Économie d’impôt |
+| Compromis | Oui | Équilibre |
+| Financement hiérarchique, 1984 | Non, un ordre | Information |
+| Agence, 1976 | Oui, celle qui réduit les conflits | Intérêts opposés |
+
+Le jury ne demande pas une récitation. Il demande : « Quelle théorie éclaire le choix de cette entreprise ? »
+
+?! La Fromagerie des Trois Cols choisit, dans l’ordre : réduire le dividende, emprunter à long terme, demander 400 k€ aux associés actuels, et refuser un fonds extérieur. Montrez en six lignes quelles théories expliquent ces choix.
+> L’ordre suivi ressemble au **financement hiérarchique** : la fromagerie commence par ses propres moyens, puis emprunte. Elle évite de vendre des actions à un inconnu, qui connaîtrait mal la valeur de la cave et proposerait un prix bas.
+> Elle ne s’endette pourtant pas sans limite. L’apport de 400 k€ suit la logique du **compromis** : au-delà d’un certain niveau, le risque et le coût de la dette augmentent trop.
+> Enfin, le refus du fonds montre un motif que les modèles expliquent mal : la **volonté de garder le contrôle**. Pour une famille, ce n’est pas un détail.
+
+!retenir Autofinancement, dette, actions : l’ordre raconte ce que l’on sait, ce que l’on craint et ce que l’on veut garder.
+
+# Garder ou partager ? | 3
+
+Le frère de Maialen a trois mots préférés : assemblée, générale, dividende. Le troisième surtout. « On a gagné 525 000 €, non ? » Maialen respire. « Oui. Et la caisse a perdu 1 490 000 €. On partage quoi, exactement ? »
+
+## Ce qu’est un dividende
+
+Après la clôture, les associés décident du bénéfice : une part est gardée en **réserves**, une part est distribuée.
+
+= Dividende : Part du bénéfice que la société verse à ses associés.
+
+| Les Trois Cols | 2025 | 2026 |
+| Bénéfice par action | 23,25 € | 26,25 € |
+| Dividende par action | 11,25 € | À décider |
+| Part distribuée | 48 % | |
+| Rendement, dividende ÷ valeur de l’action | 3,0 % | |
+
+Le bénéfice par action est de 525 000 ÷ 20 000 = 26,25 €. Une action de 371,50 € vaut donc 14,2 fois ce bénéfice. On appelle ce nombre le **PER**.
+
+## Le dividende crée-t-il de la richesse ?
+
+Dans un monde parfait, non. Quand une société verse 10 € par action, elle vaut 10 € de moins. L’associé a déplacé son argent d’une poche à l’autre. Dans le vrai monde, trois choses changent l’histoire.
+
+- **L’impôt** : recevoir un dividende et garder une action qui monte ne sont pas taxés pareil.
+- **Le message** : une hausse rassure, une baisse inquiète.
+- **Le besoin** : une grand-mère associée compte sur ce chèque pour l’hiver.
+
+## Trois politiques
+
+%courbes Le même bénéfice, trois dividendes :: € par action
+| Année | Stable | 50 % du bénéfice | Ce qui reste |
+| 1 | 10 | 10 | 4 |
+| 2 | 10 | 14 | 0 |
+| 3 | 10,5 | 6 | 9 |
+| 4 | 11 | 12 | 15 |
+
+| Politique | Pour | Contre |
+| Dividende stable | Rassure tout le monde | Pèse lourd une mauvaise année |
+| Part fixe du bénéfice | Simple, logique | Des revenus en dents de scie |
+| Résiduelle, ce qui reste | Investir d’abord | Message difficile à lire |
+
+? Une entreprise en forte croissance ne verse aucun dividende depuis dix ans. Est-ce mauvais pour ses associés ?
++ Pas forcément : si ses projets rapportent plus que ce que les associés trouveraient ailleurs, la valeur de l’action monte
+~ Oui, une action sans dividende ne vaut rien
+~ Oui, la loi oblige à verser un dividende
+> Garder l’argent est une bonne idée tant que l’entreprise sait mieux l’utiliser que ses associés.
+
+## Payer autrement
+
+La société peut aussi verser le dividende **en actions**. L’argent reste dans l’entreprise, mais les absents voient leur part diminuer. Elle peut encore **racheter ses propres actions** : il y a moins de parts, donc le bénéfice par action monte. On utilise ces rachats surtout dans les grandes sociétés cotées.
+
+!attention [On ne distribue pas n’importe quoi] On ne verse un dividende que sur un bénéfice ou des réserves disponibles. Une part du bénéfice va d’abord à la **réserve légale**, 5 % par an jusqu’à atteindre un dixième du capital. Distribuer un bénéfice inventé est une infraction grave.
+
+!scene [Le vote]
+! Maialen propose 6,50 € par action, soit 130 k€, avec un graphique : la courbe du découvert. Son frère regarde la courbe. Il regarde sa sœur. « Et l’an prochain ? » « 9 €, si la caisse repasse au-dessus de zéro. » Il lève la main. Adopté.
+
+?! Une société a gagné 800 k€, avec 100 000 actions qui valent 96 € chacune. Elle a un projet de 500 k€ avec une forte VAN et une dette déjà élevée. Calculez le bénéfice par action et le PER. Si elle suit la politique résiduelle et finance tout le projet elle-même, quel dividende verse-t-elle ? L’an dernier, elle avait versé 5 €. Que doit-elle expliquer ?
+> **Bénéfice par action.** 8 €. **PER.** 96 ÷ 8 = 12.
+> **Dividende résiduel.** 300 ÷ 100 = 3 € par action.
+> **À expliquer.** La baisse de 5 à 3 € vient d’un choix : financer un bon projet sans ajouter de dette. Il faut donner la VAN, le calendrier et l’objectif de dividende après le projet. Un silence serait lu comme un aveu de faiblesse.
+
+!retenir Un dividende est un partage, un message et un renoncement. On le décide en regardant le bénéfice **et** la caisse.
+
+# Le plan de financement | 3
+
+Tous les morceaux sont sur la table : la cave, l’emprunt, l’aide, les associés, le dividende réduit. Xan a l’impression de jouer aux dominos. Il reste à vérifier que le dernier domino ne tombe pas dans le vide en 2029.
+
+= Plan de financement : Tableau qui compare, sur plusieurs années, les besoins durables et les ressources durables.
+
+## Premier jet : les besoins tels quels
+
+| En k€ | 2027 | 2028 | 2029 | 2030 | 2031 |
+| La cave de la Nive | 1 500 | | | | |
+| Autres investissements | 250 | 300 | 400 | 400 | 400 |
+| Besoin en fonds de roulement en plus | 90 | 220 | 160 | 100 | 100 |
+| Remboursement des anciens emprunts | 660 | 640 | 600 | 560 | 500 |
+| Dividendes | 130 | 130 | 180 | 220 | 260 |
+| **Emplois** | 2 630 | 1 290 | 1 340 | 1 280 | 1 260 |
+| CAF sans la cave | 1 180 | 1 220 | 1 260 | 1 300 | 1 340 |
+| Flux d’exploitation de la cave | | 198 | 318 | 378 | 378 |
+| **Ressources** | 1 180 | 1 418 | 1 578 | 1 678 | 1 718 |
+| **Écart** | − 1 450 | 128 | 238 | 398 | 458 |
+| Trésorerie à la fin | − 2 280 | − 2 152 | − 1 914 | − 1 516 | − 1 058 |
+
+En 2027, le besoin de 90 réunit trois morceaux : + 270 pour la cave, + 100 pour l’activité habituelle, − 280 grâce aux clients ramenés à 45 jours. La trésorerie de départ est de − 830.
+
+? Que montre ce premier jet ?
++ Il manque environ 2 300 k€ dès la première année, et le trou ne se bouche pas seul en cinq ans
+~ La cave n’est pas rentable
+~ Il suffit d’attendre 2031
+> La VAN a dit « bon projet ». Le plan dit « pas payé ». Les deux ont raison.
+
+## Second jet : les solutions
+
+%flux Quatre signatures : Emprunt de 2 100 k€ sur dix ans > Apport des associés, 400 k€ > Aide pour le froid sobre, 150 k€ > Découvert ramené à zéro
+
+L’emprunt rassemble la cave, pour 1 300, et le remplacement du découvert, pour 800. On suppose un taux de 4,5 %, un premier remboursement en 2028 et un capital constant de 210 par an.
+
+| En k€ | 2027 | 2028 | 2029 | 2030 | 2031 |
+| Trésorerie au début | − 830 | 370 | 217 | 181 | 312 |
+| Écart du premier jet | − 1 450 | 128 | 238 | 398 | 458 |
+| Emprunt, apport et aide | + 2 650 | | | | |
+| Remboursement du nouvel emprunt | | − 210 | − 210 | − 210 | − 210 |
+| Intérêts après impôt | | − 71 | − 64 | − 57 | − 50 |
+| **Trésorerie à la fin** | **370** | **217** | **181** | **312** | **510** |
+
+Tous les soldes sont positifs. Le point bas est en 2029, avec 181 k€. Pour une entreprise de cette taille, c’est environ cinq jours de charges : ce n’est pas beaucoup, mais cela tient.
+
+## Vérifier les ratios
+
+- **Endettement.** Les capitaux propres montent grâce à l’apport et aux bénéfices gardés.
+- **Dettes ÷ CAF.** 4 260 − 660 + 2 100 = 5 700 k€ fin 2027, pour une CAF de 1 180 : 4,8 ans. L’article 9 fixait 4,5. **Il faut demander un accord écrit à la banque avant de signer.**
+
+Voilà l’intérêt de relire les contrats. Le plan était équilibré, et il aurait quand même déclenché une clause.
+
+!attention [Les quatre oublis] Le besoin en fonds de roulement. Le remboursement du **nouvel** emprunt. Les intérêts après impôt. La trésorerie de départ, surtout quand elle est négative.
+
+!exemple [La phrase attendue]
+! Le plan est équilibré chaque année, avec un point bas de 181 k€ en 2029. Il repose sur trois efforts : la banque, les associés et la relance des clients. Il ne laisse aucune place à une mauvaise surprise en 2028 et 2029 : je conseille de garder une ligne de découvert de 300 k€, non utilisée.
+
+?! Et si la banque proposait sept ans au lieu de dix ? Le capital remboursé serait de 300 k€ par an, et les intérêts nets de 71, 61, 51 et 40. Recalculez les soldes de 2027 à 2031. Que concluez-vous ?
+> **2027.** 370. **2028.** 370 + 128 − 300 − 71 = 127. **2029.** 127 + 238 − 300 − 61 = 4. **2030.** 4 + 398 − 300 − 51 = 51. **2031.** 51 + 458 − 300 − 40 = 169.
+> En 2029, il resterait 4 k€. Autant dire rien. Le même projet, avec le même taux, devient dangereux à cause de la durée.
+> **Conclusion.** La durée d’un emprunt compte autant que son taux. Une cave qui dure vingt ans mérite dix ans de remboursement.
+
+!retenir Un plan de financement se juge à son année la plus basse, pas à sa dernière ligne.
+
+# Un financement, du début à la fin | 3
+
+Encore un cas complet, loin des fromages. L’Atelier Hirondelle fabrique des cerfs-volants à Berck. Une grande chaîne de magasins veut lui en acheter beaucoup. Il faut une machine de découpe et de la place. Prenez une heure.
+
+## Les données, en k€
+
+| Élément | Valeur |
+| Machine | 360, amortie sur quatre ans |
+| Besoin en fonds de roulement en plus, dès le départ | 40, récupéré à la fin |
+| EBE supplémentaire | 150 par an |
+| Revente à la fin | Rien |
+| Impôt | 25 % |
+| Valeur de marché des capitaux propres | 900 |
+| Dettes financières | 600, au taux actuel de 4 % |
+| Taux sans risque, prime, bêta | 3 %, 5 %, 1,4 |
+
+?! Calculez le coût du capital, les flux du projet, la VAN et l’indice de profitabilité. Concluez en deux phrases.
+> **Associés.** 3 + 1,4 × 5 = 10 %. **Dette nette.** 3 %. **CMPC.** 0,6 × 10 + 0,4 × 3 = 7,2 %.
+> **Flux.** Amortissement 90. Résultat 60. Impôt 15. Flux annuel 135. Départ : − 400. Année 4 : 175.
+> **VAN.** 135 × 3,3719 + 40 ÷ 1,072⁴ − 400 = 455,2 + 30,3 − 400 = **85,5 k€**. **Indice.** 485,5 ÷ 400 = 1,21.
+> Le projet crée de la valeur : chaque euro investi en rapporte 1,21. Mais tout dépend d’un seul client, la grande chaîne : il faut un contrat écrit.
+
+## Deux offres pour la machine
+
+**Emprunt** : 360 k€ à 4 %, quatre parts de capital égales. **Crédit-bail** : quatre redevances de 96 k€ en fin d’année, option d’achat de 10 k€.
+
+?! Comparez les deux offres après impôt, au taux de 3 %.
+> **Emprunt.** An 1 : 90 + 14,4 − 3,6 − 22,5 = 78,3. An 2 : 90 + 10,8 − 2,7 − 22,5 = 75,6. An 3 : 72,9. An 4 : 70,2. Valeur actuelle : 76,02 + 71,26 + 66,71 + 62,37 = **276,4 k€**.
+> **Crédit-bail.** 72 par an, puis 82. Valeur actuelle : 69,90 + 67,87 + 65,89 + 72,86 = **276,5 k€**.
+> Les deux coûts sont presque égaux. Le choix dépend d’autre chose : les garanties, l’apport et les ratios de la banque.
+
+## Le plan sur trois ans
+
+L’atelier a 30 k€ de trésorerie. Sa CAF sans le projet est de 110 par an. Il rembourse 80 d’anciens emprunts et verse 20 de dividendes chaque année. Le projet démarre début 2027 : la machine et le besoin sont payés en 2027, et le premier flux de 135 arrive la même année.
+
+?! Dressez le plan avec l’emprunt de 360 k€, remboursé 90 par an dès 2027, et des intérêts après impôt de 11, 8 et 5. Le plan tient-il ?
+> | En k€ | 2027 | 2028 | 2029 |
+> | Trésorerie au début | 30 | 34 | 81 |
+> | CAF et flux du projet | 245 | 245 | 245 |
+> | Emprunt | 360 | 0 | 0 |
+> | Machine et besoin | − 400 | 0 | 0 |
+> | Anciens et nouveaux remboursements | − 170 | − 170 | − 170 |
+> | Intérêts nets | − 11 | − 8 | − 5 |
+> | Dividendes | − 20 | − 20 | − 20 |
+> | **Trésorerie à la fin** | 34 | 81 | 131 |
+> Le plan tient, mais 34 k€ en 2027 est très mince. Supprimer le dividende une année donnerait un peu d’air.
+
+!attention [L’erreur de report] La trésorerie du début d’une année est toujours celle de la fin de l’année d’avant. C’est évident, et c’est pourtant l’erreur la plus fréquente de cet exercice. Relisez votre tableau en diagonale : 34 puis 34, 81 puis 81.
+
+? Quel est le plus grand risque de ce projet, celui que ni la VAN ni le plan ne montrent ?
++ Dépendre d’un seul client
+~ Le taux d’intérêt
+~ L’amortissement de la machine
+> Si la chaîne change d’avis, il reste une belle machine et beaucoup de cerfs-volants.
+
+!retenir Coût du capital, flux, VAN, comparaison, plan : cinq étapes, toujours dans cet ordre.
+
+# L’argent a un calendrier | 4
+
+Le 5 mars, Peio reçoit quatorze mille litres de lait. Le 10, il faut payer celui de février. Le 15, les cotisations et l’impôt. Le 31, les salaires. Et les fromages de Noël ne seront payés qu’à la fin du mois de février. Xan colle quatre post-it sur le calendrier. Il n’y a plus de place pour mars.
+
+## Un tableau très simple
+
+Le **budget de trésorerie** prévoit, mois par mois, l’argent qui entre et celui qui sort.
+
+= Budget de trésorerie : Prévision de l’argent reçu et payé, mois par mois.
+
+**Trésorerie de fin = trésorerie de début + argent reçu − argent payé**
+
+Trois règles suffisent.
+
+%flux Les trois règles : La date du paiement > Le montant TTC > Seulement de l’argent réel
+
+## Les ventes deviennent des encaissements
+
+Les ventes prévues, hors taxes, en k€ :
+
+| Nov. | Déc. | Janv. | Févr. | Mars | Avril | Mai | Juin |
+| 1 500 | 1 900 | 900 | 950 | 1 050 | 1 100 | 1 150 | 1 200 |
+
+20 % des clients paient tout de suite. Les autres paient à 60 jours, donc deux mois plus tard. La TVA est de 5,5 %.
+
+Pour janvier : 20 % de janvier, plus 80 % de novembre.
+
+- 0,20 × 900 × 1,055 = 189,9.
+- 0,80 × 1 500 × 1,055 = 1 266,0.
+- **Total : 1 455,9 k€.**
+
+| En k€ | Janv. | Févr. | Mars | Avril | Mai | Juin |
+| Ventes du mois, 20 % | 190 | 200 | 222 | 232 | 243 | 253 |
+| Ventes d’avant, 80 % | 1 266 | 1 604 | 760 | 802 | 886 | 928 |
+| **Encaissements** | 1 456 | 1 804 | 981 | 1 034 | 1 129 | 1 182 |
+
+%courbes Vendre et encaisser, deux courbes décalées :: k€
+| Mois de l’année | Ventes TTC | Encaissements |
+| 1 | 950 | 1 456 |
+| 2 | 1 002 | 1 804 |
+| 3 | 1 108 | 981 |
+| 4 | 1 161 | 1 034 |
+| 5 | 1 213 | 1 129 |
+| 6 | 1 266 | 1 182 |
+
+Janvier et février sont magnifiques : ils touchent l’argent de Noël. Ne vous y habituez pas.
+
+? Quelle vente sera encaissée en grande partie au mois de mars ?
++ Celle de janvier
+~ Celle de mars
+~ Celle de décembre
+> 60 jours, donc deux mois. Janvier est un petit mois : mars sera un petit encaissement.
+
+## Le tableau d’encaissement en escalier
+
+Pour ne rien oublier, dessinez une ligne par mois de **vente** et une colonne par mois de **paiement**. Les montants descendent en escalier. Les cases qui dépassent à droite forment les **créances clients** du bilan prévu à la fin de juin : 80 % de mai et de juin, soit 0,8 × 2 350 × 1,055 = 1 983 k€.
+
+?! Une école de surf vend, hors taxes : mai 20 k€, juin 40, juillet 100, août 110. TVA de 20 %. La moitié est payée tout de suite, 30 % le mois suivant, 20 % deux mois après. Calculez les encaissements de juillet et d’août, et les créances à la fin d’août.
+> **Juillet.** (50 + 12 + 4) × 1,20 = 79,2 k€. On a pris 50 % de juillet, 30 % de juin et 20 % de mai.
+> **Août.** (55 + 30 + 8) × 1,20 = 111,6 k€.
+> **Créances fin août.** 50 % d’août, soit 55, et 20 % de juillet, soit 20. Total : 75 × 1,20 = 90 k€.
+> L’école ferme en septembre avec 90 k€ à recevoir. C’est son chauffage d’hiver.
+
+!retenir On ne note pas ce que l’on vend, mais ce que l’on touche, le jour où on le touche.
+
+# La TVA, cette invitée exigeante | 4
+
+« Cet argent n’est pas à nous », répète Mme Etcheverry chaque fois qu’un client paie la TVA. Xan le sait. Mais il le voit sur le compte, et c’est difficile de ne pas s’y attacher.
+
+## Le mécanisme
+
+%flux La TVA fait le tour : Le client la paie à l’entreprise > L’entreprise l’a déjà payée à ses fournisseurs > Elle verse la différence à l’État, le mois suivant
+
+**TVA à payer en février = TVA des ventes de janvier − TVA des achats de janvier**
+
+## Le cas particulier de l’alimentation
+
+La fromagerie vend à 5,5 %, achète le lait à 5,5 %, mais paie ses services à 20 %. Résultat étonnant : certains mois, elle a payé plus de TVA qu’elle n’en a reçu. Elle a un **crédit de TVA**.
+
+Les services coûtent 200 k€ hors taxes par mois, soit 40 k€ de TVA.
+
+| En k€ | Janv. | Févr. | Mars | Avril | Mai | Juin |
+| TVA des ventes du mois d’avant | 104,5 | 49,5 | 52,3 | 57,8 | 60,5 | 63,3 |
+| TVA du lait du mois d’avant | − 27,5 | − 33,0 | − 41,3 | − 46,8 | − 46,8 | − 41,3 |
+| TVA des services du mois d’avant | − 40,0 | − 40,0 | − 40,0 | − 40,0 | − 40,0 | − 40,0 |
+| **Différence** | 37,0 | − 23,5 | − 29,0 | − 29,0 | − 26,3 | − 18,0 |
+| **TVA à payer** | 37 | 0 | 0 | 0 | 0 | 0 |
+
+Fin mars, le crédit atteint 23,5 + 29 = 52,5 k€. On peut le garder pour les mois suivants, ou demander un **remboursement**, sous conditions. Mme Etcheverry le demande. L’État rembourse en mai.
+
+? Une librairie vend des livres à 5,5 % et achète des services à 20 %. Que risque-t-on d’oublier dans son budget ?
++ Un crédit de TVA, que l’on peut demander à récupérer
+~ Une double TVA sur les livres
+~ La TVA sur les salaires
+> Un crédit de TVA est une somme que l’État nous doit. Autant ne pas l’oublier dans un tiroir.
+
+!attention [Le mois d’une grosse machine] La TVA d’une cuve de 300 k€ est de 60 k€. On la paie au fournisseur, puis on la récupère un ou deux mois plus tard. Entre les deux, il faut l’avancer. Beaucoup de budgets oublient ces 60 k€ voyageurs.
+
+## Les autres sorties
+
+| Ligne | Règle dans notre exemple |
+| Lait | Payé le mois suivant, à 1,055 |
+| Services | Payés le mois suivant, 240 TTC |
+| Salaires nets | Payés le mois même, 190 |
+| Cotisations | Payées le mois suivant, 95 |
+| Emprunts | 160 en mars et en juin |
+| Machines | 100 en février, 120 en avril |
+| Impôt sur les bénéfices | Un acompte de 44 en mars et en juin |
+
+L’impôt sur les sociétés se paie en quatre acomptes, vers le 15 mars, le 15 juin, le 15 septembre et le 15 décembre, puis un solde. Chaque acompte est environ le quart de l’impôt précédent : 175 ÷ 4 = 44.
+
+## Ce qui ne figure jamais ici
+
+- Les **amortissements** : aucun chèque.
+- Les **dépréciations** : une inquiétude, pas un paiement.
+- La **variation de stock** : le lait a déjà été payé.
+- La **valeur comptable** d’une machine vendue : seul le prix de vente compte.
+
+?! Un plombier facture 60 k€ hors taxes en mars, TVA à 10 % sur la moitié des travaux et à 20 % sur l’autre moitié. Il achète 25 k€ de tuyaux à 20 % et une camionnette à 30 k€ hors taxes, TVA à 20 % récupérable. Tout est en mars. Quelle TVA paie-t-il en avril ?
+> **Reçue.** 30 × 10 % + 30 × 20 % = 9 k€. **Récupérable.** 5 + 6 = 11 k€.
+> **Résultat.** Un crédit de 2 k€. Rien à payer en avril.
+> Sans la camionnette, il aurait payé 4 k€. L’achat déplace beaucoup d’argent en quelques semaines.
+
+!retenir La TVA passe par la caisse sans s’y installer. Notez-la à la date du versement, et n’oubliez pas les crédits.
+
+# Le budget complet et sa vallée | 4
+
+Tout est prêt. Xan assemble les lignes. Il tape le dernier chiffre, regarde l’écran, puis Mme Etcheverry. « Je crois que j’ai trouvé un ravin. » « Où ? » « En juin. »
+
+## Le budget de janvier à juin
+
+| En k€ | Janv. | Févr. | Mars | Avril | Mai | Juin |
+| **Trésorerie au début** | − 830 | − 464 | 82 | − 457 | − 965 | − 1 205 |
+| Encaissements des clients | 1 456 | 1 804 | 981 | 1 034 | 1 129 | 1 182 |
+| Remboursement de TVA | | | | | 53 | |
+| **Argent reçu** | 1 456 | 1 804 | 981 | 1 034 | 1 181 | 1 182 |
+| Lait et matières | 528 | 633 | 791 | 897 | 897 | 791 |
+| Services | 240 | 240 | 240 | 240 | 240 | 240 |
+| Salaires et cotisations | 285 | 285 | 285 | 285 | 285 | 285 |
+| TVA | 37 | | | | | |
+| Emprunts | | | 160 | | | 160 |
+| Machines | | 100 | | 120 | | |
+| Impôt | | | 44 | | | 44 |
+| **Argent payé** | 1 090 | 1 258 | 1 520 | 1 542 | 1 422 | 1 520 |
+| **Trésorerie à la fin** | − 464 | 82 | − 457 | − 965 | − 1 205 | − 1 544 |
+
+Les montants sont arrondis : une différence de 1 peut apparaître.
+
+%courbes La trésorerie de janvier à juin :: k€
+| Mois de l’année | Trésorerie |
+| 1 | − 464 |
+| 2 | 82 |
+| 3 | − 457 |
+| 4 | − 965 |
+| 5 | − 1 205 |
+| 6 | − 1 544 |
+
+## Lire le paysage
+
+**La colline de février.** L’argent de Noël est arrivé. Pour la première fois depuis un an, le compte est positif. C’est le moment où l’on risque de dire oui à tout.
+
+**La longue descente.** De mars à juin, on achète chaque mois pour 800 à 900 k€ de lait, qui deviendra des fromages vendus en hiver. Les clients, eux, paient les petites ventes du début d’année.
+
+**Le ravin de juin.** Il manque plus de 1,5 M€. La banque autorise 1 000 k€. Sans action, un virement sera refusé en mai.
+
+? Quand la fromagerie doit-elle agir ?
++ Dès janvier, car le dépassement de mai est déjà visible
+~ En mai, quand la banque appellera
+~ En février, le compte est positif
+> Quatre mois d’avance, c’est assez pour négocier un financement de campagne. Quatre jours, non.
+
+## Mauvaise année ou mauvais mois ?
+
+Cette vallée revient chaque été. Elle n’annonce pas une faillite : elle dessine le métier. La question n’est donc pas « comment l’éviter ? », mais « comment la traverser ? ». Une partie permanente se finance avec de l’argent long. La partie saisonnière, avec un crédit de saison.
+
+%matrice Deux besoins, deux remèdes : Besoin permanent = Emprunt, apport, bénéfices gardés > Besoin saisonnier = Crédit de campagne, escompte > Accident d’un jour = Découvert > Besoin sans fin = Chercher la perte cachée
+
+!attention [Le mois cache les semaines] Fin mars, le budget annonce − 457. Mais le 15 mars, après les cotisations et l’impôt, et avant l’arrivée des clients de la fin du mois, on peut descendre bien plus bas. Pour les mois tendus, on refait le calcul par semaine.
+
+?! Le nouvel emprunt de 800 k€, qui remplace le découvert, arrive en janvier. Recalculez les soldes de janvier à juin, sans autre changement. La limite de découvert de 1 000 k€ est-elle respectée ? Puis décalez la machine d’avril à août et le crédit de TVA à avril. Que devient le point bas ?
+> **Avec 800 en plus.** 336, 882, 343, − 165, − 405, − 744. La limite est respectée, mais juin reste très bas.
+> **Machine décalée.** + 120 dès avril : − 45, − 285, − 624. Le remboursement de TVA avancé en avril ajoute 53 en avril seulement : + 8. Fin mai et juin ne changent pas, car il aurait été reçu de toute façon.
+> **Point bas.** − 624 k€ en juin. Il reste un besoin de saison, que l’on peut négocier calmement dès février.
+
+!retenir Un budget de trésorerie se lit comme un paysage. Cherchez la vallée, sa profondeur et sa date.
+
+# Combler la vallée | 4
+
+M. Lafitte ouvre son catalogue. Découvert, escompte, crédit de campagne, cession de créances. « Je peux vous aider de quatre façons. » Mme Etcheverry sourit. « Et vous préférez laquelle ? » « Celle qui dure le moins longtemps. » C’est une réponse honnête.
+
+## Le découvert
+
+La banque laisse le compte passer sous zéro, jusqu’à une limite. C’est souple et souvent cher. On paie des intérêts sur les jours utilisés, plus des commissions.
+
+Utiliser 500 k€ pendant 45 jours à 7,2 % : 500 000 × 7,2 % × 45 ÷ 360 = **4 500 €**.
+
+La banque peut réduire un découvert, en respectant en général un préavis. Un découvert n’est donc jamais une base solide.
+
+= Découvert : Autorisation de la banque de laisser le compte passer sous zéro.
+
+## L’escompte
+
+Un client a signé une **lettre de change** : « Je paierai 240 000 € le 30 juin. » La banque peut l’acheter dès le 1er mai.
+
+- Intérêts : 240 000 × 5,4 % × 60 ÷ 360 = **2 160 €**.
+- Frais : 120 €.
+- Reçu : **237 720 €**.
+
+= Lettre de change : Document par lequel un fournisseur demande à son client de payer une somme à une date précise.
+
+Le taux réel est un peu plus haut que 5,4 %, car on reçoit moins de 240 000 et il y a des frais : (2 160 + 120) ÷ 237 720 × 6 = **5,75 %**.
+
+Si le client ne paie pas, la banque se retourne vers la fromagerie. L’escompte avance l’argent, il ne supprime pas le risque.
+
+? Quelle différence entre l’escompte et la remise pour paiement rapide ?
++ L’escompte est accordé par la banque, la remise par le vendeur à son client
+~ Aucune, ce sont deux mots pour la même chose
+~ L’escompte est toujours gratuit
+> Le mot « escompte » sert malheureusement pour les deux. Regardez toujours qui paie qui.
+
+## La cession de créances professionnelles
+
+En France, l’entreprise peut céder d’un coup une liste de factures à sa banque, avec un simple bordereau. On parle de cession **Dailly**, du nom du sénateur qui l’a proposée en 1981. La banque avance une partie du total. Pratique quand on a cinquante factures et aucune lettre de change.
+
+## Le crédit de campagne
+
+Il est fait pour les saisons. La banque prête une somme qui monte et descend avec le stock, et se fait rembourser quand la saison est vendue.
+
+%courbes Un crédit qui respire avec les caves :: k€
+| Mois après le 1er mars | Crédit utilisé |
+| 0 | 200 |
+| 2 | 700 |
+| 4 | 1 000 |
+| 6 | 800 |
+| 8 | 400 |
+| 10 | 0 |
+
+Pour l’obtenir, il faut un budget de trésorerie solide et parfois un gage sur les fromages. Oui, une banque peut accepter des meules en garantie. En Italie, certaines gardent même du parmesan dans leurs propres entrepôts.
+
+!attention [Le bon usage] Ces quatre outils financent un besoin **court**. Si le découvert ne revient jamais à zéro, ce n’est plus un pont. C’est une rivière où l’on habite.
+
+?! Une confiserie a besoin de 90 k€ du 15 octobre au 30 novembre, soit 46 jours, avant les fêtes. **Offre 1** : découvert à 8 %, plus 50 € de frais. **Offre 2** : escompte d’une lettre de change de 100 k€, à échéance le 30 novembre, à 5 %, frais de 40 €. **Offre 3** : une remise de 2 % proposée à son plus gros client s’il paie 92 k€ de factures tout de suite au lieu d’attendre 46 jours. Comparez.
+> **Offre 1.** 90 000 × 8 % × 46 ÷ 360 + 50 = 970 €.
+> **Offre 2.** 100 000 × 5 % × 46 ÷ 360 + 40 = 679 €. On reçoit 99 321 €, donc un peu plus que le besoin.
+> **Offre 3.** 92 000 × 2 % = 1 840 €. On reçoit 90 160 €.
+> **Choix.** L’escompte est le moins cher. La remise coûte presque trois fois plus. Mais elle supprime le risque d’impayé : si l’on doute du client, elle peut se défendre.
+
+!retenir Un besoin court se finance avec un outil court. Et l’on calcule toujours le vrai taux.
+
+# Vendre ses factures | 4
+
+« Et si quelqu’un d’autre appelait les clients à ma place ? » demande Maialen, qui n’aime toujours pas cela. Ce quelqu’un existe. Il s’appelle un **affactureur**. Il achète vos factures, vous avance l’argent et téléphone avec une voix douce et ferme.
+
+= Affacturage : Vente de factures à une société spécialisée qui avance l’argent et se charge de l’encaissement.
+
+## Trois services en un
+
+%matrice Ce que l’on achète : Le financement = 80 à 95 % de la facture tout de suite > La gestion = Relances, encaissements, contentieux > La garantie = Le risque d’impayé, si on la choisit > La facture = Une commission et des intérêts
+
+On peut souvent choisir : tout, ou seulement le financement. L’affacturage peut être connu du client, ou discret.
+
+## Combien cela coûte-t-il ?
+
+La fromagerie cède 480 k€ de factures, à 48 jours en moyenne.
+
+| Élément | Calcul | Montant |
+| Avance, 85 % | 480 000 × 85 % | 408 000 € |
+| Commission de gestion | 480 000 × 1,1 % | 5 280 € |
+| Commission de financement | 408 000 × 5,6 % × 48 ÷ 360 | 3 046 € |
+| **Coût total** | | **8 326 €** |
+| Retenue, rendue plus tard | 480 000 × 15 % | 72 000 € |
+
+Ramené à une année et à l’argent reçu tout de suite, 408 000 − 8 326 = 399 674 €, le coût paraît énorme : 8 326 ÷ 399 674 × 360 ÷ 48 = **15,6 %**.
+
+Mais ce chiffre mélange deux choses. L’argent seul coûte 5,6 %. Le reste paie un service : relancer cent clients, et dormir tranquille.
+
+? Que faut-il comparer à la commission de gestion de 5 280 € ?
++ Le salaire du temps passé à relancer, et les impayés évités
+~ Le taux du découvert
+~ Le prix du fromage
+> Un service se compare à ce qu’il remplace. Un financement se compare à un autre financement.
+
+## Quand cela vaut la peine
+
+| Situation | Affacturage ? |
+| Beaucoup de petits clients, peu de personnel | Souvent oui |
+| Forte croissance, banque prudente | Oui, le financement grandit avec les ventes |
+| Trois gros clients très solides | Plutôt une cession de créances |
+| Clients particuliers au comptant | Aucun sens |
+
+Son grand avantage est de suivre l’activité : plus on vend, plus on reçoit. Son grand défaut : quand on arrête, il faut retrouver d’un coup tout l’argent avancé. On sort d’un affacturage lentement, avec un plan.
+
+## Le tableau de comparaison
+
+| Outil | Coût de l’argent, dans nos exemples | Garantie contre l’impayé | Vitesse |
+| Découvert | 7,2 % et commissions | Non | Immédiate |
+| Escompte | 5,75 % | Non | Quelques jours |
+| Affacturage | 5,6 % et 1,1 % de service | Possible | Quelques jours |
+| Crédit de campagne | Négocié | Non | Plusieurs semaines |
+
+Ces taux sont ceux de l’exercice. Ils changent tout le temps : demandez toujours une offre écrite.
+
+?! Une société de nettoyage a 1 200 k€ de ventes TTC par an, avec des clients qui paient à 60 jours. Une offre d’affacturage complet propose : commission de 1,5 % sur toutes les ventes, avance de 90 % à 5 %. Aujourd’hui, elle utilise un découvert à 8 %, emploie une personne deux jours par semaine pour les relances, soit 14 k€ par an, et perd 9 k€ d’impayés. Comparez les coûts annuels.
+> **Créances moyennes.** 1 200 × 60 ÷ 360 = 200 k€. **Avance.** 180 k€.
+> **Affacturage.** 1 200 × 1,5 % + 180 × 5 % = 18 + 9 = 27 k€.
+> **Aujourd’hui, pour la même somme.** 180 × 8 % + 14 + 9 = 14,4 + 23 = 37,4 k€.
+> L’affacturage économise environ 10 k€, si la garantie couvre bien les impayés et si la personne peut faire autre chose. Deux « si » à vérifier avant de signer.
+
+!retenir L’affacturage vend de l’argent et du service. Séparez les deux avant de juger le prix.
+
+# Que faire quand il y en a trop ? | 4
+
+Nous sommes en février 2029. Le plan a fonctionné. Le compte affiche 600 000 €, et le lait n’arrive pas avant trois semaines. Le frère de Maialen a une idée, une application et un ami qui a doublé sa mise. Mme Etcheverry ferme doucement la porte.
+
+## Trois critères, dans cet ordre
+
+%flux Placer la caisse d’une entreprise : La sécurité d’abord > La disponibilité ensuite > Le rendement, s’il en reste
+
+L’argent des salaires n’a pas le droit de disparaître. Il n’a pas non plus le droit d’être bloqué le 28 du mois. Le rendement arrive en troisième, et il est modeste. C’est normal.
+
+## Les placements courants
+
+| Placement | Idée | Disponible ? | Pour qui ? |
+| Compte rémunéré | Quelques intérêts sur le compte | Tout de suite | Toutes |
+| Compte à terme | Une somme bloquée, un taux connu | À la date prévue, ou avec une pénalité | Toutes |
+| Fonds monétaire | Des titres très courts, réunis dans un panier | En un ou deux jours | Toutes |
+| Titres négociables à court terme, NEU CP | Un prêt à une banque ou à une grande entreprise | En revendant le titre | À partir de 150 000 € |
+
+Les **NEU CP** sont des titres émis pour un an au plus. Celui qui les achète prête directement à celui qui les émet. Pour une grande entreprise, c’est donc aussi un moyen de **se financer** à court terme sans passer par un crédit bancaire.
+
+= NEU CP : Titre de dette à court terme émis par une banque ou une entreprise, d’au moins 150 000 €.
+
+## Calculer le gain
+
+600 000 € pendant 20 jours à 2,1 % : 600 000 × 2,1 % × 20 ÷ 360 = **700 €**.
+
+Ce n’est pas beaucoup. C’est mieux que zéro. Et surtout, c’est sans surprise.
+
+? Pourquoi un placement à 9 % est-il suspect quand les titres sûrs rapportent 2 % ?
++ Les sept points de plus paient forcément un risque, même s’il n’est pas écrit
+~ Parce que la loi interdit les taux supérieurs à 5 %
+~ Il n’est pas suspect, il est mieux négocié
+> Personne ne donne 7 % de plus par gentillesse. Cherchez le risque : perte, blocage, ou escroquerie.
+
+## Et si l’on remboursait ?
+
+Le meilleur placement est parfois de réduire une dette. Rembourser 200 k€ d’un prêt à 4,5 % rapporte 4,5 %, sans aucun risque. Il faut vérifier les pénalités de remboursement anticipé, et garder assez pour l’été. Dans une fromagerie, l’argent de février est l’argent du lait de mai.
+
+!attention [La règle de Mme Etcheverry] « On ne place que l’argent dont on connaît la date de départ. » Écrivez cette date avant de choisir le placement, pas après.
+
+## La politique de placement
+
+Une entreprise sérieuse écrit une page : qui peut décider, jusqu’à quel montant, dans quels produits, avec quels partenaires, et qui contrôle. On évite aussi de tout mettre dans une seule banque. Et l’on peut choisir des fonds qui tiennent compte de critères ESG, à condition de lire ce qu’il y a dedans.
+
+?! Une société d’événements reçoit 900 k€ d’acomptes en janvier pour un festival en juillet. Elle doit payer 300 k€ en mars et 600 k€ en juin. Proposez un placement pour chaque morceau et calculez les gains : compte à terme de deux mois à 2,3 %, compte à terme de cinq mois à 2,6 %, fonds monétaire à 2 %. Pourquoi ne pas tout mettre à 2,6 % ?
+> **300 k€, deux mois.** 300 000 × 2,3 % ÷ 6 = 1 150 €.
+> **600 k€, cinq mois.** 600 000 × 2,6 % × 5 ÷ 12 = 6 500 €.
+> **Total.** 7 650 €. On peut garder 50 k€ en fonds monétaire pour les imprévus.
+> **Tout à 2,6 %** bloquerait les 300 k€ dont on a besoin en mars. La pénalité mangerait le gain, et un fournisseur impayé annulerait peut-être le festival.
+
+!retenir Sécurité, disponibilité, rendement. Un trésorier ennuyeux est un bon trésorier.
+
+# Protéger la caisse | 4
+
+Un vendredi, à 17 h 40, Mme Etcheverry reçoit un message de Maialen : « Urgent et confidentiel. Virement de 86 000 € ce soir, voici le compte. N’en parle à personne. » Le ton est étrange. Maialen écrit toujours « merci ». Mme Etcheverry traverse la cour et frappe à la porte. Maialen n’a rien envoyé.
+
+## L’argent se vole aussi avec des mots
+
+| Fraude | Comment elle marche | La parade |
+| Faux président | Un faux dirigeant demande un virement secret | Rappeler sur le numéro habituel |
+| Faux fournisseur | « Notre compte a changé, voici le nouveau » | Vérifier par téléphone avant de modifier |
+| Fausse facture | Un petit montant, presque crédible | Comparer avec la commande |
+| Fraude interne | Un salarié crée un faux fournisseur | Séparer les tâches |
+
+Les voix et les images peuvent maintenant être imitées. L’urgence et le secret restent les deux meilleurs signes d’alerte. Un vrai dirigeant accepte toujours une vérification.
+
+## Séparer pour protéger
+
+%flux Quatre mains pour un paiement : L’une commande > L’autre reçoit et vérifie > La troisième enregistre > La dernière paie
+
+Dans une petite équipe, on ne peut pas toujours être quatre. On garde au moins une règle : **celui qui prépare un virement ne le valide pas seul**. Et une personne différente compare, chaque mois, le relevé de la banque et la comptabilité.
+
+? Quel est le meilleur premier geste devant un changement de compte bancaire d’un fournisseur ?
++ Appeler le fournisseur au numéro déjà connu, et non à celui du message
+~ Répondre au message pour demander une confirmation
+~ Payer un petit montant pour essayer
+> Répondre au message, c’est demander au voleur s’il est bien le voleur.
+
+## Les plafonds et les droits
+
+- Un plafond par virement et par jour.
+- Une liste de comptes autorisés.
+- Des codes personnels, jamais partagés, même « juste pour cette fois ».
+- Un départ de salarié : ses accès sont fermés le jour même.
+
+## La relation avec la banque
+
+Une banque n’aime pas les surprises. Trois habitudes créent la confiance.
+
+| Habitude | Pourquoi |
+| Envoyer le budget de trésorerie chaque trimestre | Elle voit les vallées à l’avance |
+| Annoncer les mauvaises nouvelles en premier | Elle vous croit pour les bonnes |
+| Travailler avec deux banques | On compare, et l’on n’est pas seul si l’une change d’avis |
+
+Relisez aussi l’**échelle d’intérêts** que la banque envoie : dates, taux, commissions. Des erreurs existent, dans les deux sens.
+
+## Le tableau de bord de la trésorerie
+
+Chaque lundi, Xan prépare cinq lignes : le solde de chaque compte, le découvert encore disponible, les encaissements de la semaine, les gros paiements à venir, le point bas prévu et sa date. Cinq lignes, cinq minutes. Depuis, plus aucun virement n’a été refusé.
+
+?! Dans une petite entreprise, la même personne crée les fournisseurs, enregistre les factures, prépare et valide les virements, puis fait le rapprochement avec la banque. Elle est très gentille et travaille ici depuis vingt ans. Quels risques voyez-vous, y compris pour elle ? Proposez trois mesures simples.
+> **Risques.** Une fraude serait invisible. Une simple erreur aussi. Si elle est malade, plus personne ne sait payer. Et en cas de doute, elle ne pourrait pas prouver son honnêteté : l’absence de contrôle la met en danger elle aussi.
+> **Mesures.** La dirigeante valide les virements avec son propre code. Un collègue ou le cabinet comptable fait le rapprochement chaque mois. Tout nouveau compte de fournisseur est vérifié par un appel, noté dans un cahier.
+> Présentez ces mesures comme une protection, pas comme un soupçon.
+
+!retenir Urgent et secret ? Raccrochez, traversez la cour, frappez à la porte.
+
+# Trois heures et quinze questions | 5
+
+Xan passe l’examen demain. Dans la cave, Maialen lui fait réciter la formule du CMPC. Peio l’interrompt. « Et si le résultat est mauvais, tu fais quoi ? » « Je le recalcule. » « Et s’il est toujours mauvais ? » « Alors j’explique pourquoi. » Peio retourne un fromage. « Tu es prêt. »
+
+## Ce qui vous attend
+
+| Fait | Ce qu’il change pour vous |
+| Trois heures, coefficient 1 | Neuf minutes par point, lecture comprise |
+| Calculatrice autorisée | Sachez faire une VAN sans chercher la touche |
+| Trois ou quatre dossiers, souvent indépendants | Commencez par celui que vous aimez |
+| Le programme entier peut tomber | Aucune impasse, même sur la trésorerie |
+
+En 2026, la moyenne nationale était de 7,8 sur 20, et un peu plus d’un candidat sur trois a eu la moyenne. C’est une matière où beaucoup de copies calculent, puis s’arrêtent. Or chaque nombre attend sa phrase.
+
+Le sujet d’exemple publié pour la nouvelle épreuve contenait quatre dossiers et quinze questions.
+
+| Dossier | Points | Le réflexe |
+| Diagnostic | 6 | Comparer deux années, chercher la cause |
+| Investissement | 6 | Des flux après impôt, puis une décision |
+| Financement | 4 | Un coût net, une théorie, un conseil |
+| Trésorerie | 4 | Une date de paiement, une vallée, un remède |
+
+Ce partage peut changer. Le réflexe, non.
+
+## Le découpage du temps
+
+%barres Trois heures bien partagées : Lire et classer les dossiers 15 min > Traiter les dossiers, huit minutes par point 155 min > Relire 10 min
+
+Un dossier de 6 points mérite donc environ 47 minutes. Quand elles sont passées, on laisse un blanc et l’on avance.
+
+## Avant de calculer, quatre regards
+
+1. **L’unité.** Euros ou milliers d’euros ? Une VAN de 85 € pour une usine doit vous faire sourire.
+2. **La date.** Fin d’année, début d’année ? Le premier flux arrive-t-il dans un an ?
+3. **L’impôt.** Avant ou après ? Le taux est-il donné ?
+4. **La consigne.** « Calculer » demande un nombre. « Analyser » demande des causes. « Conseiller » demande une action.
+
+%flux Une question, cinq gestes : Je nomme ce que je cherche > J’écris la formule > Je calcule > Je vérifie l’ordre de grandeur > Je conclus en une phrase
+
+? Il reste vingt minutes. Vous avez une VAN à 1 point, encore longue à calculer, et une analyse à 2 points dont les chiffres sont prêts. Que faites-vous ?
++ L’analyse
+~ La VAN, car un nombre juste ne se discute pas
+~ Les deux à moitié
+> Deux points sont à portée de main. La VAN pourra au moins recevoir sa formule, s’il reste trois minutes.
+
+## Sobre, mais complet
+
+Le jury apprécie une copie sobre. Une formule, un calcul, un résultat souligné, une phrase. Pas de cours recopié. Si un tableau contient quinze lignes, présentez le tableau, puis détaillez **un** calcul en exemple.
+
+!attention [Le nombre qui manque] Un résultat dont la suite dépend refuse de sortir ? Écrivez : « Je retiens une hypothèse de 200 k€ pour continuer. » On note alors votre méthode. Une page blanche ne se note pas.
+
+?! Une copie contient cette phrase : « Le BFR passe de 3 110 à 4 020. Il augmente donc de 910. C’est une augmentation importante. » Réécrivez-la pour gagner des points, avec deux informations : le chiffre d’affaires a augmenté de 15 % et les clients paient à 52 jours au lieu de 45.
+> « Le BFR augmente de 29 %, deux fois plus vite que les ventes (+ 15 %). La croissance n’explique donc qu’une moitié de la hausse. L’autre vient des habitudes : les clients paient une semaine plus tard, à 52 jours au lieu de 45. Une relance plus rapide est la première action à mener, car elle ne coûte presque rien. »
+> **Ce qui a changé.** Une comparaison, un partage entre croissance et dérive, une cause, une action.
+
+!retenir Calculer donne la moitié des points. L’autre moitié se cache dans la phrase qui suit.
+
+# L’art de conclure | 5
+
+« La VAN est de 143,9. » Point final. Le correcteur attend la suite, comme un spectateur à qui l’on vend un film sans la dernière scène. Dans ce chapitre, on n’apprend que des fins.
+
+## Une phrase, trois morceaux
+
+%flux La phrase qui conclut : Le nombre, avec son unité > Ce qu’il signifie ici > Ce que l’on fait
+
+Voici des débuts et leur bonne fin.
+
+| Le nombre | La fin qui rapporte des points |
+| VAN de 143,9 k€ | Le projet rembourse la mise, paie 7 % par an et ajoute 143,9 k€. On peut l’accepter, si les ventes tiennent. |
+| TIR de 8,9 % | Il dépasse de peu le coût du capital de 7 %. La marge de sécurité est mince. |
+| Trésorerie nette de − 830 k€ | Le découvert finance des besoins permanents. Il faut de l’argent long. |
+| Dettes de 4,4 années de CAF | La banque fixe la limite à 4,5. Il ne reste presque plus de place pour emprunter. |
+| Levier d’exploitation de 5,9 | 10 % de ventes en moins feraient chuter le résultat de 59 %. |
+| CMPC de 7 % | Tout projet de même risque doit rapporter plus de 7 %. |
+
+## Quatre ponts pour relier deux idées
+
+Une analyse n’est pas une liste. On relie.
+
+- **La cause** : « … parce que les clients paient plus tard. »
+- **La conséquence** : « … ce qui oblige à utiliser le découvert. »
+- **La nuance** : « … mais cette hausse vient surtout du nouveau contrat. »
+- **La comparaison** : « … alors que le secteur reste à 45 jours. »
+
+!exemple [Le même diagnostic, deux copies]
+! **Copie A.** « L’EBE augmente. Le BFR augmente. La trésorerie diminue. »
+! **Copie B.** « L’activité est plus rentable, puisque l’EBE augmente de 14 %. Mais cet argent reste dans les caves et chez les clients : le BFR absorbe 910 k€. La trésorerie se dégrade donc malgré le bénéfice. »
+! Même contenu. La seconde pense à voix haute.
+
+? Quelle conclusion est la meilleure pour un délai de récupération de 5 ans et 10 mois ?
++ « La mise revient en moins de six ans, pour une cave prévue pour vingt : le risque de durée est limité »
+~ « Le délai est long »
+~ « Le délai est inférieur à la VAN »
+> Un délai se compare à une durée, jamais à une somme d’argent.
+
+## La note au dirigeant
+
+On vous demandera parfois une page : une note, un message, un argumentaire.
+
+| Partie | Longueur | Contenu |
+| L’en-tête | 3 lignes | De, à, objet |
+| La réponse | 1 phrase | « Je conseille d’accepter, à trois conditions. » |
+| Les raisons | 3 petits paragraphes | Un chiffre et une cause dans chacun |
+| Les limites | 2 phrases | Ce que l’on ne sait pas |
+| La suite | 1 phrase | Qui fait quoi, et quand |
+
+La réponse vient **au début**. Un dirigeant lit la première phrase, puis décide s’il lit le reste.
+
+!attention [Vous, dans la copie] On ne signe pas d’un vrai nom. On n’écrit pas la ville de son centre. Une copie d’examen est anonyme : signez « Le collaborateur comptable », ou suivez la consigne du sujet.
+
+## Des mots qui affaiblissent
+
+| À éviter | Pourquoi ? | À la place |
+| « Important » | Vague | « + 29 %, deux fois plus que les ventes » |
+| « On constate que » | Trois mots pour rien | Commencez par le fait |
+| « L’entreprise va mal » | Trop large | « La rentabilité est bonne, la trésorerie est fragile » |
+| « Il faut réduire les coûts » | Tout le monde le sait | « Faire tourner la cave à 85 % au lieu de 70 » |
+
+?! Terminez ces trois phrases avec les données entre parenthèses. **a.** « La rentabilité financière de 10,4 % dépasse la rentabilité économique de 6,8 %… » (dette nette à 2,45 %). **b.** « Le crédit-bail coûte 6,5 k€ de plus que l’emprunt… » (sans apport). **c.** « Le point bas de la trésorerie est de − 744 k€ en juin… » (limite de 1 000).
+> **a.** « … grâce à l’effet de levier : l’activité rapporte plus que le coût net de la dette, 2,45 %. Cet avantage se retournerait si la rentabilité économique passait sous ce taux. »
+> **b.** « … mais il ne demande aucun apport. Si la trésorerie est tendue, cette différence peut être un prix raisonnable. »
+> **c.** « … ce qui respecte la limite de 1 000 k€ avec 256 k€ de réserve. Il faut toutefois refaire le calcul par semaine, car un creux peut se cacher au milieu du mois. »
+
+!retenir Le nombre, le sens, l’action. Une phrase, trois morceaux, tous les points.
+
+# Neuf cas pour s’échauffer | 5
+
+Neuf petites histoires sur le diagnostic et l’investissement. Dix minutes chacune. Cachez les corrigés, prenez une feuille, et écrivez **toujours** la dernière phrase.
+
+?! **Cas 1. Le magasin de jouets.** Ventes 600 k€, coût d’achat des jouets vendus 340, loyer et autres services 90, impôts et taxes 8, salaires et cotisations 110, amortissements 20, intérêts 6, impôt de 25 %. Calculez la marge, la valeur ajoutée, l’EBE, le résultat d’exploitation, le résultat net et la CAF.
+> **Marge.** 260, soit 43 %. **Valeur ajoutée.** 260 − 90 = 170.
+> **EBE.** 170 − 8 − 110 = 52. **Résultat d’exploitation.** 32. **Avant impôt.** 26. **Résultat net.** 19,5.
+> **CAF.** 19,5 + 20 = 39,5 k€.
+> **La phrase.** Sur 100 € de ventes, il reste 8,70 € d’EBE. Une hausse du loyer de 26 k€ suffirait à faire disparaître tout le bénéfice.
+
+?! **Cas 2. La machine vendue.** Un menuisier a un résultat net de 48 k€. Dotations 62, reprises 5, valeur comptable d’une machine vendue 12, prix de vente 20, part de subvention virée au résultat 4. Calculez la CAF. Où se trouvent les 20 k€ de la vente ?
+> **CAF.** 48 + 62 − 5 + 12 − 20 − 4 = 93 k€.
+> **Les 20 k€.** Dans les flux d’investissement du tableau des flux. Les laisser dans la CAF les compterait deux fois.
+> **La phrase.** L’activité dégage 93 k€. La vente de la machine a apporté de l’argent une seule fois : on ne construit pas un avenir là-dessus.
+
+?! **Cas 3. La salle d’énigmes.** Prix 25 € par joueur, charges variables 5 €, charges fixes 84 000 €, 5 000 joueurs. Calculez le seuil, le résultat et le levier d’exploitation. Que se passe-t-il avec 8 % de joueurs en moins ?
+> **Seuil.** 84 000 ÷ 20 = 4 200 joueurs, soit 105 000 €. **Résultat.** 100 000 − 84 000 = 16 000 €.
+> **Levier.** 100 000 ÷ 16 000 = 6,25. Avec 8 % de joueurs en moins : − 50 %, donc 8 000 €.
+> **La phrase.** 400 joueurs de moins, et la moitié du bénéfice disparaît. Un pass de fidélité vaut mieux qu’une grande remise.
+
+?! **Cas 4. Deux sœurs, deux dettes.** Aline et Prune dirigent chacune une laverie. Actif économique 1 000 k€, rentabilité économique après impôt 8 %. Aline n’a aucune dette. Prune a 400 de capitaux propres et 600 de dettes, à 4 % après impôt. Calculez les rentabilités financières. Recommencez avec une rentabilité économique de 3 %.
+> **À 8 %.** Aline : 8 %. Prune : 8 + (8 − 4) × 600 ÷ 400 = 14 %.
+> **À 3 %.** Aline : 3 %. Prune : 3 + (3 − 4) × 1,5 = 1,5 %.
+> **La phrase.** La dette embellit les bonnes années et abîme les mauvaises. Prune gagne plus, et dort moins.
+
+?! **Cas 5. La serre aux orchidées.** En k€ : ressources stables 900, emplois stables 820, stocks 90, clients 130, autres créances hors exploitation 10, fournisseurs 100, dettes fiscales et sociales d’exploitation 30, autres dettes hors exploitation 25, disponibilités 40, découvert 35. Dressez l’équilibre.
+> **FRNG.** 900 − 820 = 80. **BFR d’exploitation.** 90 + 130 − 130 = 90. **Hors exploitation.** 10 − 25 = − 15. **BFR.** 75.
+> **Trésorerie nette.** 80 − 75 = 5. **Vérification.** 40 − 35 = 5.
+> **La phrase.** L’équilibre tient à 5 k€. Le découvert et les disponibilités existent en même temps : une meilleure gestion des comptes éviterait des intérêts inutiles.
+
+?! **Cas 6. L’argent qui dort.** Un magasin de vélos d’occasion : clients 180 k€ pour 1 440 de ventes TTC ; fournisseurs 90 pour 648 d’achats TTC ; stocks 120 pour 540 de coût d’achat. Calculez les trois durées sur 360 jours. Combien rapporteraient dix jours de stock en moins ?
+> **Clients.** 45 jours. **Fournisseurs.** 50 jours. **Stocks.** 80 jours.
+> **Dix jours de stock.** 540 ÷ 360 × 10 = 15 k€.
+> **La phrase.** Le stock est le plus grand réservoir : le ramener à 70 jours libère 15 k€ une fois, sans rien demander à personne.
+
+?! **Cas 7. Le tableau qui parle.** Une société de déménagement. CAF 170 k€, variation du BFR + 50, flux d’investissement − 300, flux de financement + 150. Trésorerie de départ 45 k€. Calculez le flux d’activité et la trésorerie finale. Interprétez.
+> **Flux d’activité.** 170 − 50 = 120. **Variation.** 120 − 300 + 150 = − 30. **Fin.** 15 k€.
+> **La phrase.** L’activité paie 40 % des camions, un emprunt paie la moitié et la trésorerie bouche le reste. C’est normal pour une année de gros achats, mais 15 k€ ne suffisent pas pour une mauvaise surprise.
+
+?! **Cas 8. Le camion à crêpes.** Achat 60 k€, flux nets de 20 k€ par an pendant quatre ans, revente nette 8 k€. Taux : 8 %. Calculez la VAN et le délai de récupération sans actualisation. Quel flux annuel rend la VAN nulle ?
+> **VAN.** 20 × 3,3121 + 8 ÷ 1,08⁴ − 60 = 66,2 + 5,9 − 60 = **12,1 k€**. **Délai.** Trois ans.
+> **Flux nul.** (60 − 5,9) ÷ 3,3121 = 16,3 k€.
+> **La phrase.** Le projet supporte une baisse des flux de 18 %. Un été pluvieux sur quatre reste donc possible.
+
+?! **Cas 9. Deux machines, deux vies.** Machine courte : 100 k€, flux de 45 pendant trois ans. Machine longue : 160 k€, flux de 45 pendant cinq ans. Taux : 7 %. Les deux peuvent être remplacées à l’identique. Laquelle choisir ?
+> **VAN.** Courte : 45 × 2,6243 − 100 = 18,1. Longue : 45 × 4,1002 − 160 = 24,5.
+> **Ramenée à une année.** 18,1 ÷ 2,6243 = 6,9. 24,5 ÷ 4,1002 = 6,0.
+> **La phrase.** La machine longue a la plus grande VAN, mais elle met plus de temps à la gagner. Si l’on peut vraiment recommencer, la courte crée plus de valeur par an.
+
+!retenir Neuf cas, neuf phrases. Si vous avez sauté les phrases, vous avez fait la moitié du chemin.
+
+# Neuf cas pour prendre de la vitesse | 5
+
+Le financement et la trésorerie, maintenant. Huit minutes par cas. Chronométrez-vous, sans vous stresser : un sablier de cuisine fait très bien l’affaire.
+
+?! **Cas 10. Le prêt et ses frais.** 100 k€ sur trois ans, remboursés à la fin, taux 5 %, frais 2 k€ déductibles tout de suite, impôt 25 %. Encadrez le coût net entre 4,2 et 4,4 %.
+> **Reçu.** 100 − 2 + 0,5 = 98,5. **Sorties.** 3,75 ; 3,75 ; 103,75.
+> **À 4,2 %.** 3,60 + 3,45 + 91,70 = 98,75. **À 4,4 %.** 3,59 + 3,44 + 91,18 = 98,21.
+> **Coût net.** Environ 4,3 %.
+> **La phrase.** Les frais ajoutent un demi-point au coût net de 3,75 %. Plus le prêt est court, plus ils pèsent.
+
+?! **Cas 11. Le cabaret.** Capitaux propres, valeur de marché 800 k€. Dettes 200 k€ à 6 %. Taux sans risque 3 %, prime de marché 5 %, bêta 1,5. Impôt 25 %. Calculez le CMPC. Un projet de même risque affiche un TIR de 9 %.
+> **Associés.** 3 + 1,5 × 5 = 10,5 %. **Dette.** 4,5 %.
+> **CMPC.** 0,8 × 10,5 + 0,2 × 4,5 = 9,3 %.
+> **La phrase.** Le projet rapporte 9 %, un peu moins que le prix de l’argent. On le refuse, même si 9 % semble un beau chiffre.
+
+?! **Cas 12. Les anciens et les nouveaux.** 8 000 actions à 90 €. On en crée 2 000 à 65 €. Calculez la valeur d’une action après l’opération et celle du droit. Un ancien associé a 800 actions et ne souscrit pas : que perd-il ?
+> **Après.** (720 000 + 130 000) ÷ 10 000 = 85 €. **Droit.** 5 €, ou (85 − 65) ÷ 4.
+> **L’ancien.** Ses actions passent de 72 000 à 68 000 €, mais il vend 800 droits à 5 €, soit 4 000 €.
+> **La phrase.** Il ne perd pas d’argent, il perd de la place : de 10 à 8 % des voix.
+
+?! **Cas 13. L’auberge s’agrandit.** Trésorerie de départ 15 k€, CAF 90, investissement 200, remboursements 30, dividendes 10, BFR en plus 20. L’aubergiste veut finir l’année avec 20 k€. Quel emprunt demander ?
+> **Sans emprunt.** 15 + 90 − 200 − 30 − 10 − 20 = − 155.
+> **Emprunt.** 155 + 20 = 175 k€.
+> **La phrase.** Un emprunt de 175 k€ équilibre cette année. Il faut ensuite vérifier les suivantes, quand il faudra le rembourser.
+
+?! **Cas 14. Le dividende.** Bénéfice 200 k€, 50 000 actions à 60 €, 40 % du bénéfice distribué. Calculez le bénéfice par action, le dividende, le rendement et le PER.
+> **Bénéfice par action.** 4 €. **Dividende.** 1,60 €. **Rendement.** 2,7 %. **PER.** 15.
+> **La phrase.** L’associé reçoit 1,60 € et laisse 2,40 € dans l’entreprise. Il espère que ce reste travaillera mieux là que chez lui.
+
+?! **Cas 15. La fleuriste.** Ventes hors taxes : mars 40 k€, avril 50, mai 90. TVA de 10 %. 70 % payés tout de suite, 30 % un mois plus tard. Calculez les encaissements d’avril et de mai, et les créances fin mai.
+> **Avril.** (35 + 12) × 1,10 = 51,7. **Mai.** (63 + 15) × 1,10 = 85,8. **Créances.** 27 × 1,10 = 29,7.
+> **La phrase.** La fête des Mères apporte 85,8 k€ en mai, et encore 29,7 en juin. C’est le bon moment pour payer les bulbes d’automne.
+
+?! **Cas 16. La TVA voyageuse.** En mai : ventes 90 k€, achats 50, une machine à 60, tout à 20 %. En juin : TVA des ventes 21 k€, TVA des achats 6. Quelle TVA paie-t-on en juin, puis en juillet ?
+> **Juin, pour mai.** 18 − 10 − 12 = − 4. On ne paie rien, on garde un crédit de 4.
+> **Juillet, pour juin.** 21 − 6 − 4 = 11 k€.
+> **La phrase.** Le crédit de mai réduit la facture de juillet. L’oublier ferait payer 4 k€ de trop.
+
+?! **Cas 17. Deux façons d’attendre.** Besoin de 80 k€ pendant 75 jours. Escompte : 5,4 % et 60 € de frais. Découvert : 7,5 %. Comparez.
+> **Escompte.** 80 000 × 5,4 % × 75 ÷ 360 + 60 = 960 €. **Découvert.** 1 250 €.
+> **La phrase.** L’escompte coûte 290 € de moins. Mais le découvert s’arrête dès que l’argent arrive : pour 57 jours ou moins, il redevient le moins cher.
+
+?! **Cas 18. L’argent de trois mois.** 250 k€ disponibles pendant 90 jours. Compte à terme à 2,4 %. NEU CP à 2,6 % avec 200 € de frais. Placement « garanti » à 11 % trouvé en ligne. Que choisir ?
+> **Compte à terme.** 250 000 × 2,4 % × 90 ÷ 360 = 1 500 €. **NEU CP.** 1 625 − 200 = 1 425 €.
+> **Le troisième.** On ferme la page. Un rendement quatre fois plus élevé et « garanti » est une contradiction.
+> **La phrase.** Le compte à terme gagne de 75 €, et il est plus simple. Il faut juste être certain de ne pas avoir besoin de l’argent avant.
+
+## Mesurez-vous
+
+| Cas réussis, phrase comprise | Et maintenant ? |
+| 0 à 6 | Relisez les modules 1 et 2, puis recommencez |
+| 7 à 12 | Refaites seulement les cas ratés, dans trois jours |
+| 13 à 18 | Passez au sujet complet |
+
+? Vous avez trouvé le bon nombre, mais oublié la phrase. Le cas est-il réussi ?
++ Non, pas complètement
+~ Oui, le calcul suffit
+~ Oui, si le nombre est positif
+> Soyez sévère aujourd’hui. Le correcteur le sera peut-être demain.
+
+!retenir Refaire un cas raté trois jours plus tard vaut mieux que lire trois nouveaux cas.
+
+# Seize questions éclair | 5
+
+Peio aime les questions courtes. Il les pose sans prévenir, entre deux meules, et attend la réponse en regardant ailleurs. Seize questions, trente secondes chacune. On répond d’abord, on ouvre l’explication ensuite.
+
+## Lire
+
+? Une société est bénéficiaire et sa trésorerie baisse. Quelle est la cause la plus fréquente ?
++ Le besoin en fonds de roulement augmente
+~ Les amortissements sont trop élevés
+~ Le bénéfice est forcément faux
+> Les amortissements ne sortent pas de la caisse. Les stocks et les clients, si.
+
+? L’EBE augmente et le résultat d’exploitation baisse. Où regarder ?
++ Les dotations aux amortissements
+~ Les intérêts
+~ Le coût d’achat des marchandises
+> Entre l’EBE et le résultat d’exploitation se trouvent surtout les dotations. Une nouvelle machine en est souvent la raison.
+
+? Une rentabilité financière de 15 % est-elle toujours une bonne nouvelle ?
++ Non, elle peut venir d’une dette très forte
+~ Oui, plus elle est haute, mieux c’est
+~ Non, elle doit être égale à la rentabilité économique
+> Regardez toujours la rentabilité économique juste à côté. Si elle est faible, c’est le levier qui travaille, et il sait aussi tirer vers le bas.
+
+? Un supermarché a un BFR négatif. Que faut-il en penser ?
++ C’est normal : ses clients paient à la caisse, il paie ses fournisseurs plus tard
+~ Il est proche de la faillite
+~ Il a oublié ses stocks
+> Le métier fait le BFR. Un chantier naval aurait le signe contraire.
+
+## Choisir
+
+? Un projet a un TIR de 7 % et le coût du capital est de 7 %. Que vaut sa VAN ?
++ Zéro
+~ 7
+~ On ne peut pas savoir
+> Le TIR est le taux qui annule la VAN. Le projet paie juste son argent, sans rien ajouter.
+
+? Une étude de marché a déjà coûté 15 k€. Faut-il l’inclure dans la mise de départ ?
++ Non, elle est payée quoi que l’on décide
+~ Oui, c’est une dépense du projet
+~ Oui, mais seulement la moitié
+> On ne compte que ce qui change avec la décision. L’argent déjà dépensé ne revient pas si l’on dit non.
+
+? Le taux d’actualisation augmente. Quel projet souffre le plus ?
++ Celui dont les recettes arrivent tard
+~ Celui dont les recettes arrivent tôt
+~ Aucun, le taux touche tous les projets de la même façon
+> Plus un euro est loin, plus le taux le fait maigrir.
+
+? Pourquoi récupère-t-on le besoin en fonds de roulement à la fin d’un projet ?
++ Les stocks se vendent et les clients finissent de payer
+~ L’État le rembourse
+~ Pour équilibrer le tableau
+> Ce n’était pas une dépense, mais une avance. À la fin, elle revient, si tout se passe bien.
+
+## Payer
+
+? Quel financement ne se rembourse pas ?
++ L’augmentation de capital
+~ Le crédit-bail
+~ Le compte courant d’associé
+> L’associé récupère son argent en vendant ses actions, pas en demandant un chèque à la société.
+
+? Le bêta d’une société passe de 1 à 1,4. Que devient le rendement demandé, avec un taux sans risque de 3 % et une prime de 5 % ?
++ Il passe de 8 à 10 %
+~ Il passe de 8 à 11,2 %
+~ Il ne change pas
+> 3 + 1 × 5 = 8, puis 3 + 1,4 × 5 = 10. Le bêta ne multiplie que la prime.
+
+? Une entreprise déficitaire emprunte à 6 %. Quel est son coût net, si elle ne prévoit aucun bénéfice avant longtemps ?
++ 6 %
+~ 4,5 %
+~ 0 %
+> Sans impôt à payer, il n’y a rien à économiser.
+
+? Le plan de financement est équilibré au total sur cinq ans, mais négatif la deuxième année. Est-il acceptable ?
++ Non, il faut trouver une solution pour la deuxième année
+~ Oui, seul le total compte
+~ Oui, si la cinquième année est très bonne
+> On ne paie pas les salaires de la deuxième année avec l’argent de la cinquième.
+
+## Traverser
+
+? Une vente de mars, payée à 45 jours fin de mois, est facturée le 10 mars. Quand l’argent arrive-t-il, si l’on ajoute 45 jours, puis que l’on va à la fin du mois ?
++ Le 30 avril
+~ Le 24 avril
+~ Le 31 mars
+> 10 mars + 45 jours = 24 avril, puis fin du mois : 30 avril. Une autre lecture existe, fin du mois puis 45 jours : le contrat doit préciser.
+
+? Quel paiement oublie-t-on le plus souvent après un gros achat de matériel ?
++ La TVA, à avancer avant de la récupérer
+~ L’amortissement
+~ La variation de stock
+> On paie le prix TTC. La TVA revient plus tard, par la déclaration.
+
+? Un découvert reste identique, à 300 k€, toute l’année. Quel est le bon remède ?
++ Un financement long, ou une baisse durable du BFR
+~ Un autre découvert dans une seconde banque
+~ Une remise pour paiement rapide, une fois
+> Ce qui ne bouge pas est permanent. On soigne un besoin permanent avec une ressource permanente.
+
+? Vous recevez un appel « de la banque » qui demande votre code pour bloquer une fraude. Que faire ?
++ Raccrocher, puis appeler le numéro habituel de la banque
+~ Donner le code, car c’est urgent
+~ Donner seulement les quatre premiers chiffres
+> Une banque ne demande jamais un code par téléphone. Personne ne le demande, d’ailleurs, sauf les voleurs.
+
+## Le jeu du contraire
+
+Voici un exercice que Xan adore : on donne une phrase fausse, et l’on cherche la plus petite correction possible.
+
+?! Corrigez ces six phrases en changeant le moins de mots possible. **a.** « Un amortissement diminue la trésorerie. » **b.** « Une VAN positive signifie que l’entreprise aura de l’argent chaque année. » **c.** « Le CMPC est la moyenne simple des deux coûts. » **d.** « L’effet de levier est toujours favorable. » **e.** « Le BFR est une dépense définitive. » **f.** « Un dividende réduit l’impôt de la société. »
+> **a.** Un amortissement diminue **le résultat**, et même l’impôt : il augmente donc un peu la trésorerie.
+> **b.** Une VAN positive signifie que **le projet crée de la valeur**. Pour chaque année, on regarde le plan de financement.
+> **c.** Le CMPC est la moyenne **pondérée** des deux coûts.
+> **d.** L’effet de levier est favorable **quand l’activité rapporte plus que la dette ne coûte**.
+> **e.** Le BFR est une **avance**, qui revient à la fin.
+> **f.** Un **intérêt** réduit l’impôt de la société. Un dividende, non.
+
+## Votre score
+
+| Bonnes réponses | Ce que dit Peio |
+| 0 à 7 | « Ce fromage a besoin de quelques semaines de cave. » |
+| 8 à 12 | « La croûte est belle. On travaille le cœur. » |
+| 13 à 16 | Rien. Il coupe une tranche et vous la tend. |
+
+!retenir Une réponse en trente secondes prouve que l’idée est à vous. Les autres sont encore dans le livre.
+
+# Le sujet complet : la Compagnie des Bacs, départ | 5
+
+Fermez la porte. Prévoyez trois heures, une calculatrice et un verre d’eau. Ce sujet compte quatre dossiers et 20 points. Les deux premiers sont dans ce chapitre, les deux autres dans le suivant.
+
+!scene [La situation]
+! La Compagnie des Bacs relie La Rochelle aux îles voisines avec trois bateaux. Ses ventes montent, son bénéfice baisse. Sa directrice, Solène, veut acheter un bac électrique. Les habitants applaudissent, la banque hésite. Vous travaillez au service financier. Sauf mention contraire, les montants sont en milliers d’euros et l’impôt est de 25 %.
+
+## Dossier 1. Pourquoi le bénéfice coule-t-il ? 7 points
+
+| | 2025 | 2026 |
+| Chiffre d’affaires | 8 000 | 8 400 |
+| Carburant, entretien et autres achats | 3 360 | 3 740 |
+| dont personnel intérimaire | 0 | 260 |
+| Impôts et taxes | 100 | 110 |
+| Charges de personnel | 3 240 | 3 420 |
+| Dotations aux amortissements | 660 | 720 |
+| Intérêts des emprunts | 150 | 200 |
+| Capitaux propres à la clôture | 5 000 | 4 967,5 |
+| Dettes financières | 3 600 | 4 400 |
+
+?! **Travail à faire.** **1.** Calculez, pour les deux années, la valeur ajoutée, l’EBE, le résultat d’exploitation, le résultat net et la CAF. (2 points) **2.** Calculez la rentabilité économique après impôt et la rentabilité financière, puis expliquez l’effet de levier de chaque année. (2 points) **3.** Rédigez une analyse d’une page : les causes de la baisse, la situation de la dette, deux propositions. (3 points)
+> **1. Les soldes.**
+> | | 2025 | 2026 |
+> | Valeur ajoutée | 4 640 | 4 660 |
+> | EBE | 1 300 | 1 130 |
+> | Résultat d’exploitation | 640 | 410 |
+> | Résultat avant impôt | 490 | 210 |
+> | Résultat net | 367,5 | 157,5 |
+> | CAF | 1 027,5 | 877,5 |
+> **2. Rentabilité économique.** 2025 : 640 × 0,75 ÷ 8 600 = 5,6 %. 2026 : 410 × 0,75 ÷ 9 367,5 = 3,3 %.
+> **Rentabilité financière.** 367,5 ÷ 5 000 = 7,4 %, puis 157,5 ÷ 4 967,5 = 3,2 %.
+> **Effet de levier.** Coût net de la dette : 112,5 ÷ 3 600 = 3,1 % en 2025, puis 150 ÷ 4 400 = 3,4 % en 2026. En 2025, l’activité rapporte plus que la dette ne coûte : le levier ajoute 1,8 point. En 2026, c’est l’inverse : il retire 0,1 point. Le levier s’est retourné.
+> **3. Une analyse possible.** « Les ventes progressent de 5 %, mais l’EBE recule de 13 %. Il ne représente plus que 13,5 € pour 100 € de ventes, contre 16,3 € un an plus tôt.
+> La valeur ajoutée stagne, car les achats augmentent de 11 %, deux fois plus vite que les ventes. Une partie de cette hausse est trompeuse : 260 k€ correspondent à des intérimaires. En les ajoutant aux salaires, le personnel absorbe 74,8 % de la valeur ajoutée corrigée, contre 69,8 % en 2025. La compagnie transporte un peu plus de passagers avec beaucoup plus d’heures payées.
+> La dette a augmenté de 800 k€ pendant que la CAF baissait. Il faut désormais 5,0 années de CAF pour rembourser, contre 3,5. L’avertissement est sérieux, même si l’entreprise reste bénéficiaire.
+> Je propose de revoir les horaires des équipages pour réduire l’intérim, en comparant son coût à deux embauches durables, et de renégocier le carburant avec un prix fixé pour la saison. Il faudrait aussi connaître le nombre de traversées à vide, que ces tableaux ne montrent pas. »
+
+## Dossier 2. Le bac électrique. 6 points
+
+Le bac coûte 2 400, amortis en huit ans sans valeur résiduelle. La région verse une subvention de 300 au moment de l’achat ; pour simplifier, on néglige son effet sur l’impôt. L’EBE augmente de 480 par an : moins de carburant, moins de pannes, plus de vélos à bord. Dans huit ans, le bac serait revendu 200. Le BFR ne change presque pas. Taux d’actualisation : 6 %.
+
+?! **Travail à faire.** **1.** Établissez les flux nets de trésorerie. (2 points) **2.** Calculez la VAN et l’indice de profitabilité. (1,5 point) **3.** Calculez le délai de récupération actualisé. (1 point) **4.** Le projet reste-t-il acceptable sans la subvention ? Donnez aussi deux arguments non financiers. (1,5 point) On donne : somme des facteurs à 6 % sur huit ans = 6,2098 et 1,06⁻⁸ = 0,6274.
+> **1. Les flux.** Amortissement 300. Résultat 480 − 300 = 180. Impôt 45. Flux annuel 435.
+> Revente : 200 − 50 d’impôt = 150. Départ : − 2 400 + 300 = − 2 100. Années 1 à 7 : 435. Année 8 : 585.
+> **2. VAN.** 435 × 6,2098 + 150 × 0,6274 − 2 100 = 2 701,3 + 94,1 − 2 100 = **695,4 k€**. **Indice.** 2 795,4 ÷ 2 100 = 1,33.
+> **3. Délai.** Cumul des flux actualisés : 1 832,4 après cinq ans, 2 139,0 après six ans. Il manque 267,6 au début de la sixième année, qui apporte 306,7 : 267,6 ÷ 306,7 × 12 = 10,5 mois. **Cinq ans et onze mois** environ.
+> **4. Sans subvention.** 695,4 − 300 = **395,4 k€**. Le projet reste bon : l’aide l’améliore, elle ne le sauve pas.
+> **Arguments.** Moins de bruit et de fumée dans le port, donc un meilleur accueil des riverains. Une avance sur les règles futures, si les ports limitent un jour les moteurs thermiques. À vérifier : la batterie, dont le remplacement n’est prévu nulle part dans ces flux.
+
+? Quelle donnée du dossier 2 mérite le plus d’être vérifiée ?
++ L’augmentation de l’EBE de 480 par an
+~ Le taux d’impôt
+~ La durée d’amortissement
+> Toute la VAN repose sur ces 480. Une baisse de 10 %, soit 36 après impôt, enlèverait 224 k€.
+
+!retenir Dossier 1 : une cause cachée dans une ligne. Dossier 2 : un bon projet, et une batterie oubliée.
+
+# La Compagnie des Bacs, arrivée | 5
+
+Il vous reste environ une heure. Buvez une gorgée. Les deux dossiers suivants sont plus courts, mais ils contiennent chacun une petite marche invisible.
+
+## Dossier 3. Les habitants prêtent. 3 points
+
+Solène a trouvé 300 k€ auprès des habitants, grâce à une plateforme agréée de financement participatif. Le prêt dure cinq ans, verse 5 % par an et se rembourse à la fin. La plateforme prend 12 k€ de frais, déductibles tout de suite. La banque prêterait la même somme à 4,5 %, sans frais.
+
+?! **Travail à faire.** **1.** Vérifiez que le coût net du prêt des habitants est proche de 4,4 %. (1,5 point) **2.** Solène préfère pourtant cette solution. Donnez deux raisons et une limite, en une demi-page. (1,5 point) On donne, au taux de 4,43 % : somme des facteurs sur cinq ans = 4,3986 et 1,0443⁻⁵ = 0,8051.
+> **1. Argent reçu.** 300 − 12 + 3 = 291. **Coupon net.** 15 × 0,75 = 11,25.
+> **Valeur actuelle des sorties.** 11,25 × 4,3986 + 300 × 0,8051 = 49,5 + 241,5 = 291,0. Le taux de 4,43 % est donc le bon.
+> **Banque.** 4,5 × 0,75 = 3,4 %. Le prêt des habitants coûte un point de plus, soit environ 3 k€ par an.
+> **2. Une réponse possible.** « Ce prêt coûte un peu plus cher, mais il apporte autre chose. D’abord, il ne demande pas de garantie et laisse de la place pour emprunter à la banque le reste du bac. Ensuite, il transforme des riverains en partenaires : une personne qui a prêté 500 € prend plus volontiers le bac, et en parle.
+> La limite est la date de fin. Les 300 k€ se remboursent d’un seul coup dans cinq ans. La compagnie doit mettre 60 k€ de côté chaque année, ou prévoir comment remplacer ce prêt. Elle doit aussi dire clairement aux habitants que leur argent n’est pas garanti. »
+
+## Dossier 4. Le printemps est long. 4 points
+
+La trésorerie est de 120 le 1er avril. La banque autorise un découvert de 250.
+
+| Hors taxes | Mars | Avril | Mai | Juin |
+| Billets et abonnements | 380 | 500 | 700 | 950 |
+| Carburant et services | 260 | 240 | 260 | 300 |
+
+- TVA de 10 % sur les billets, 20 % sur les achats.
+- 85 % des clients paient tout de suite. 15 %, des écoles et des entreprises, paient un mois plus tard.
+- Les achats sont payés un mois plus tard.
+- Salaires nets : 190 en avril, 210 en mai, 240 en juin.
+- Cotisations payées le mois suivant : 80 en avril, 85 en mai, 95 en juin.
+- Grande révision d’un bateau en avril : 300 hors taxes, 360 TTC, payés tout de suite.
+- Échéance d’emprunt : 150 en juin.
+- Il n’y a pas de crédit de TVA avant mars. Un crédit se reporte sur les mois suivants.
+
+?! **Travail à faire.** **1.** Calculez la TVA de mars, avril et mai. (1 point) **2.** Présentez le budget de trésorerie d’avril à juin. (2 points) **3.** Que conseillez-vous à Solène ? (1 point)
+> **1. TVA de mars.** 38 − 52 = − 14, crédit de 14. **Avril.** 50 − 48 − 60 = − 58, crédit total de 72. **Mai.** 70 − 52 = 18, absorbés par le crédit : il reste 54. **Rien à payer pendant les trois mois.**
+> **2. Le budget.**
+> | | Avril | Mai | Juin |
+> | Trésorerie au début | 120,0 | − 291,8 | − 137,8 |
+> | Ventes du mois, 85 % TTC | 467,5 | 654,5 | 888,3 |
+> | Ventes du mois d’avant, 15 % TTC | 62,7 | 82,5 | 115,5 |
+> | Achats du mois d’avant | − 312,0 | − 288,0 | − 312,0 |
+> | Salaires | − 190,0 | − 210,0 | − 240,0 |
+> | Cotisations | − 80,0 | − 85,0 | − 95,0 |
+> | Révision du bateau | − 360,0 | 0 | 0 |
+> | Emprunt | 0 | 0 | − 150,0 |
+> | **Trésorerie à la fin** | − 291,8 | − 137,8 | 69,0 |
+> **3. Conseil.** « Fin avril, il manque 292 k€, soit 42 k€ de plus que la limite autorisée. Le besoin disparaît seul en juin : il est donc passager. Le plus simple est de payer la révision en deux fois, avril et mai. Fin avril, la trésorerie serait de − 112 k€, et fin mai de − 138 k€. On peut aussi demander le remboursement du crédit de TVA. Un emprunt long serait une erreur : il financerait un simple printemps. »
+
+## Votre note
+
+| Dossier | Points | Le point facile à perdre |
+| 1 | 7 | Les intérimaires cachés dans les achats |
+| 2 | 6 | L’impôt sur la revente |
+| 3 | 3 | L’économie d’impôt sur les frais |
+| 4 | 4 | Le crédit de TVA, reporté et non reçu |
+
+? Dans le dossier 4, pourquoi ne peut-on pas inscrire le crédit de TVA de 58 en recette du mois de mai ?
++ Un crédit reporté réduit la TVA suivante, il n’arrive pas sur le compte
+~ Parce que la TVA ne concerne pas les bateaux
+~ Parce qu’il faut l’inscrire en avril
+> Seul un remboursement demandé et accepté devient une recette, à la date où il arrive.
+
+!retenir Un prêt se juge à son coût net et à sa date de fin. Un creux se juge à sa durée.
+
+# Le second sujet : l’Imprimerie Chardonneret | 5
+
+Attendez quelques jours. Puis reprenez une feuille, trois heures et un autre verre d’eau. Ce second sujet suit le partage du modèle officiel : 6, 6, 4 et 4 points.
+
+!scene [La situation]
+! À Épinal, l’Imprimerie Chardonneret fabrique des étiquettes, des boîtes et de beaux catalogues. Les ventes montent. Pourtant, chaque fin de mois, sa directrice Mathilde appelle la banque. « Je vends plus et je respire moins », dit-elle. Montants en milliers d’euros, année de 360 jours, impôt de 25 %.
+
+## Dossier 1. Où est passé l’argent ? 6 points
+
+| | 2025 | 2026 |
+| Chiffre d’affaires hors taxes | 6 000 | 6 300 |
+| Chiffre d’affaires TTC | 7 200 | 7 560 |
+| Achats TTC | 3 600 | 3 780 |
+| Stocks | 600 | 750 |
+| Créances clients | 900 | 1 134 |
+| Dettes fournisseurs | 480 | 450 |
+| Autres dettes d’exploitation | 240 | 250 |
+| Fonds de roulement | 700 | 720 |
+
+Pour 2026 : EBE 520, CAF 420, investissements 220, remboursements d’emprunts 120, dividendes versés 60. Aucun emprunt nouveau.
+
+?! **Travail à faire.** **1.** Calculez le BFR d’exploitation et la trésorerie nette des deux années. (1 point) **2.** Calculez les délais clients et fournisseurs, et la durée du stock en jours de chiffre d’affaires hors taxes. (1 point) **3.** Calculez l’excédent de trésorerie d’exploitation et dressez le tableau des flux de 2026. (2 points) **4.** Expliquez la situation à Mathilde et chiffrez trois actions. (2 points)
+> **1. BFR.** 2025 : 600 + 900 − 480 − 240 = 780. 2026 : 750 + 1 134 − 450 − 250 = 1 184.
+> **Trésorerie nette.** 700 − 780 = − 80, puis 720 − 1 184 = − 464.
+> **2. Délais.** Clients : 45 puis 54 jours. Fournisseurs : 48 puis 42,9. Stocks : 36 puis 42,9.
+> **3. ETE.** 520 − 404 = 116.
+> | Flux de 2026 | |
+> | CAF | 420 |
+> | Variation du BFR | − 404 |
+> | **Activité** | **16** |
+> | **Investissement** | **− 220** |
+> | Remboursements et dividendes | − 180 |
+> | **Financement** | **− 180** |
+> | **Variation de trésorerie** | **− 384** |
+> **Vérification.** − 80 − 384 = − 464.
+> **4. Une réponse possible.** « Votre activité est rentable : elle dégage 420 k€. Mais 404 k€ sont restés dans l’entrepôt et chez vos clients. Les ventes n’ont augmenté que de 5 %, alors que le BFR a augmenté de 52 % : ce n’est pas la croissance, ce sont les délais. Vos clients paient neuf jours plus tard, et vous payez vos fournisseurs cinq jours plus tôt.
+> Trois actions remettraient les choses en place. Ramener les clients à 45 jours : 21 × 9 = 189 k€. Revenir au délai fournisseurs de 48 jours, si les contrats et la loi le permettent : 54 k€. Ramener le stock à 36 jours : 120 k€. Au total, 363 k€, sans emprunter un euro. La première action peut commencer lundi. »
+
+## Dossier 2. Deux presses, un seul mur. 6 points
+
+L’atelier n’a de place que pour une machine. Les deux coûtent 800. Taux d’actualisation : 8 %.
+
+| Flux nets | An 1 | An 2 | An 3 | An 4 |
+| Presse **Alto**, catalogues en grande série | 380 | 310 | 210 | 110 |
+| Presse **Brio**, petites séries à la demande | 150 | 230 | 320 | 420 |
+
+?! **Travail à faire.** **1.** Calculez la VAN et l’indice de profitabilité de chaque presse. (2 points) **2.** Calculez le délai de récupération actualisé de chacune. (1 point) **3.** Les TIR sont de 12,4 % pour Alto et 12,6 % pour Brio. Les courbes de VAN se croisent vers 13 %. Interprétez. (1 point) **4.** Si le flux de la dernière année de Brio baissait de 30 %, que deviendrait votre choix ? Rédigez votre conseil. (2 points)
+> **1. Alto.** 351,9 + 265,8 + 166,7 + 80,9 = 865,2. VAN **65,2**, indice 1,08.
+> **Brio.** 138,9 + 197,2 + 254,0 + 308,7 = 898,8. VAN **98,8**, indice 1,12.
+> **2. Alto.** 784,3 après trois ans. Il manque 15,7 sur 80,9 : trois ans et deux à trois mois. **Brio.** 590,1 après trois ans. Il manque 209,9 sur 308,7 : trois ans et huit mois.
+> **3. Croisement.** Pour tout taux inférieur à 13 %, Brio a la plus grande VAN. Au-dessus, les deux presses détruisent de la valeur. Il n’y a donc pas de vrai conflit : au taux de 8 %, Brio gagne selon la VAN, l’indice et le TIR. Seul le délai préfère Alto.
+> **4. Baisse de 30 %.** 126 de moins la quatrième année, soit 126 ÷ 1,08⁴ = 92,6. La VAN de Brio tombe à **6,2**. Alto repasse devant.
+> **Conseil.** « Brio crée plus de valeur, mais elle la crée tard : un tiers de ses flux arrive la dernière année. Alto rembourse vite, sur un marché du catalogue qui diminue. Je conseille Brio si Mathilde obtient des engagements de ses clients pour les petites séries, au moins sur trois ans. Sans ces contrats, la prudence plaide pour Alto. Brio imprime aussi seulement ce qui est commandé : moins de papier jeté, et un stock plus léger, ce qui répond au problème du dossier 1. »
+
+? Quel lien le dossier 2 a-t-il avec le dossier 1 ?
++ Imprimer à la demande réduit le stock, donc le besoin en fonds de roulement
+~ Aucun, les dossiers sont indépendants
+~ Une machine augmente toujours la trésorerie
+> Les calculs sont indépendants. Les bonnes copies, elles, voient l’entreprise entière.
+
+!retenir Vendre plus n’est pas être payé plus. Et la plus grande VAN peut dépendre d’une seule année.
+
+# L’Imprimerie Chardonneret, dernière page | 5
+
+Encore deux dossiers. Le premier parle de famille, le second de fin de mois. Dans les deux, un nombre tout seul donnerait un mauvais conseil.
+
+## Dossier 3. Ouvrir la porte du capital ? 4 points
+
+La société a 15 000 actions, qui valent chacune 160 €. Mathilde en possède 9 000. Pour financer la presse, elle hésite entre un emprunt et la création de 5 000 actions à 120 €, réservées à un fonds régional.
+
+Coût du capital : 60 % de capitaux propres, 40 % de dettes. Taux sans risque 3 %, prime de marché 5 %, bêta 1,3. Dette à 4,8 % avant impôt.
+
+?! **Travail à faire.** **1.** Calculez le CMPC. Pourquoi la direction a-t-elle pu retenir 8 % dans le dossier 2 ? (1,5 point) **2.** Calculez la valeur d’une action après l’opération et la nouvelle part de Mathilde. (1 point) **3.** Emprunt ou nouvel associé ? Répondez en une demi-page, avec une théorie du cours. (1,5 point)
+> **1. Associés.** 3 + 1,3 × 5 = 9,5 %. **Dette.** 4,8 × 0,75 = 3,6 %. **CMPC.** 0,6 × 9,5 + 0,4 × 3,6 = **7,1 %**.
+> La direction a ajouté environ un point : le marché des petites séries est nouveau pour elle, donc plus risqué que son activité habituelle.
+> **2. Valeur.** (15 000 × 160 + 5 000 × 120) ÷ 20 000 = **150 €**. **Mathilde.** 9 000 ÷ 20 000 = **45 %**, contre 60 %.
+> Les anciens associés perdent 10 € par action, soit 150 k€ au total. C’est exactement ce que gagne le fonds : 5 000 × 30 €. L’opération étant réservée au fonds, les anciens ont renoncé à leur droit de souscription.
+> **3. Une réponse possible.** « La théorie du financement hiérarchique conseille d’emprunter avant d’ouvrir le capital. Un investisseur connaît mal l’entreprise et demande une remise : ici, 40 € par action. Mathilde paierait cette remise et perdrait la majorité.
+> Mais la théorie du compromis invite à regarder la dette existante. Avec 40 % de dettes et une trésorerie négative, un emprunt de 800 k€ augmenterait nettement le risque.
+> Je conseille donc un chemin en trois temps : récupérer d’abord les 363 k€ du BFR, emprunter ensuite une partie de la presse sur sa durée d’utilisation, et proposer au fonds une part plus petite, à un prix plus proche de 160 €, qui laisse à Mathilde plus de la moitié des voix. »
+
+## Dossier 4. Passer le mois d’avril. 4 points
+
+Voici la trésorerie prévue en fin de mois. La banque autorise 500 de découvert.
+
+| Janv. | Févr. | Mars | Avril | Mai | Juin |
+| − 390 | − 310 | − 450 | − 520 | − 350 | − 280 |
+
+Une société d’affacturage propose de prendre 378 de factures, à 54 jours : commission de 0,9 % sur les factures, avance de 90 %, intérêts de 5,5 %. Le découvert coûte 7,8 %.
+
+?! **Travail à faire.** **1.** Interprétez le budget. (1,5 point) **2.** Comparez le coût de l’affacturage à celui d’un découvert de même montant et de même durée. (1,5 point) **3.** Que conseillez-vous ? (1 point)
+> **1. Lecture.** La limite est dépassée de 20 k€ fin avril. Mais le vrai message est ailleurs : la trésorerie n’est **jamais** positive. Un découvert permanent d’environ 280 k€ finance l’activité toute l’année. Au-dessus, un besoin de saison de 240 k€ culmine en avril.
+> **2. Avance.** 378 × 90 % = 340,2 k€. **Commission.** 3 402 €. **Intérêts.** 340 200 × 5,5 % × 54 ÷ 360 = 2 807 €. **Total.** 6 209 €.
+> **Découvert.** 340 200 × 7,8 % × 54 ÷ 360 = 3 980 €.
+> L’affacturage coûte 2 229 € de plus. Mais il apporte la relance des clients et, si on la choisit, une garantie contre les impayés.
+> **3. Conseil.** « Il y a deux besoins, donc deux réponses. Pour la partie permanente, il faut récupérer les délais du dossier 1 : 363 k€, c’est plus que les 280 nécessaires. Pour avril, on peut céder quelques factures une seule fois, ou obtenir de la banque 50 k€ de plus pendant un mois, demandés dès janvier. L’affacturage permanent ne se justifie que si Mathilde ne peut pas confier les relances à quelqu’un. »
+
+## Que faire de votre note ?
+
+| Note | Ce qu’elle dit |
+| Moins de 8 | Les calculs manquent d’automatismes. Refaites les dix-huit cas. |
+| De 8 à 12 | Vous calculez bien. Travaillez les phrases, une par question. |
+| Plus de 12 | Relisez vos deux points les plus faibles, puis reposez-vous. |
+
+? Dans le dossier 4, quel mot du budget est le plus inquiétant ?
++ « Jamais » : jamais un mois positif
+~ « Avril »
+~ « Affacturage »
+> Un pic se traverse. Un plancher sous zéro se soigne.
+
+!retenir Séparez toujours le permanent du passager. C’est la moitié de la finance.
+
+# Le carnet du financier | 5
+
+Mme Etcheverry a un petit carnet noir. Il a quarante ans et sent un peu le fromage. Toutes les formules y tiennent en quelques pages. Voici le vôtre. Recopiez-le à la main : la main apprend plus vite que les yeux.
+
+## Lire une entreprise
+
+| Ce que l’on cherche | Formule |
+| Valeur ajoutée | Production et marge − achats et services extérieurs |
+| EBE | Valeur ajoutée + subventions d’exploitation − impôts et taxes − personnel |
+| CAF | Résultat net + dotations − reprises + valeur comptable des biens vendus − prix de vente − part de subvention virée au résultat |
+| Seuil de rentabilité | Charges fixes ÷ taux de marge sur coût variable |
+| Levier d’exploitation | Marge sur coût variable ÷ résultat |
+| Rentabilité économique | Résultat d’exploitation × (1 − t) ÷ (capitaux propres + dettes financières) |
+| Rentabilité financière | Résultat net ÷ capitaux propres |
+| Effet de levier | (Rentabilité économique − coût net de la dette) × dettes ÷ capitaux propres |
+
+## L’équilibre et les flux
+
+| Ce que l’on cherche | Formule |
+| Fonds de roulement | Ressources stables − emplois stables |
+| BFR | Stocks + créances − dettes d’exploitation, plus la partie hors exploitation |
+| Trésorerie nette | Fonds de roulement − BFR |
+| Délai clients | Créances ÷ ventes TTC × 360 |
+| Délai fournisseurs | Dettes ÷ achats TTC × 360 |
+| ETE | EBE − variation du BFR d’exploitation |
+| Capacité à rembourser | Dettes financières ÷ CAF |
+
+## Investir
+
+| Ce que l’on cherche | Formule |
+| Flux net | (EBE − amortissement) × (1 − t) + amortissement − variation du BFR |
+| Valeur de revente nette | Prix − impôt sur le gain |
+| VAN | Somme des flux actualisés − mise de départ |
+| Indice de profitabilité | Flux actualisés ÷ mise de départ |
+| TIR | Taux qui rend la VAN nulle |
+| Annuité équivalente | VAN × i ÷ (1 − (1 + i)⁻ⁿ) |
+
+## Financer
+
+| Ce que l’on cherche | Formule |
+| Coût net d’un emprunt, sans frais | Taux × (1 − t) |
+| Coût des associés, MEDAF | Taux sans risque + bêta × prime de marché |
+| Coût des associés, Gordon | Prochain dividende ÷ prix + croissance |
+| CMPC | Coût des associés × leur part + coût net de la dette × sa part |
+| Action après augmentation | (Anciennes × valeur + nouvelles × prix) ÷ nombre total |
+| Droit de souscription | Valeur avant − valeur après |
+
+## Traverser le mois
+
+| Ce que l’on cherche | Formule |
+| Trésorerie de fin | Début + argent reçu − argent payé |
+| TVA à payer | TVA des ventes − TVA des achats − crédit du mois d’avant |
+| Intérêts courts | Montant × taux × jours ÷ 360 |
+| Coût réel d’un escompte | (Intérêts + frais) ÷ argent reçu × 360 ÷ jours |
+
+## De la question à l’outil
+
+| Le sujet demande… | Vous sortez… |
+| « L’entreprise est-elle rentable ? » | Rentabilités et levier |
+| « Peut-elle payer ? » | BFR, trésorerie nette, tableau des flux |
+| « Faut-il acheter ? » | Flux, VAN, TIR |
+| « Quel projet ? » | VAN d’abord, puis risque et durée |
+| « Comment payer ? » | Coûts nets, plan de financement |
+| « Que se passe-t-il en juin ? » | Budget de trésorerie |
+
+? Quelle formule utilise des montants TTC ?
++ Le délai clients
+~ Le seuil de rentabilité
+~ La valeur ajoutée
+> Une créance contient la TVA. On la compare donc à des ventes qui la contiennent aussi.
+
+## Six ordres de grandeur
+
+- Doubler une somme à 7 % prend environ dix ans : 72 ÷ 7.
+- Dix ans d’annuités de 1 €, à 7 %, valent 7 € aujourd’hui.
+- Une dette supérieure à quatre ou cinq années de CAF inquiète une banque.
+- Un jour de clients vaut les ventes TTC divisées par 360.
+- Un TIR inférieur au CMPC va toujours avec une VAN négative, pour un projet classique.
+- L’économie d’impôt réduit d’un quart le coût des intérêts, si le taux d’impôt est de 25 %.
+
+?! Sans regarder les tableaux, écrivez sur une feuille les formules suivantes : CAF, effet de levier, flux net, CMPC, coût réel d’un escompte. Puis vérifiez, et expliquez chacune à voix haute à quelqu’un qui n’a jamais fait de finance.
+> **CAF.** « L’argent que l’activité fabrique vraiment, une fois retirées les charges qui ne se paient pas. »
+> **Effet de levier.** « Si l’argent emprunté rapporte plus qu’il ne coûte, la différence est pour les associés. »
+> **Flux net.** « Ce que le projet laisse chaque année dans la caisse, impôt payé. »
+> **CMPC.** « Le loyer moyen de tout l’argent que l’on utilise. »
+> **Escompte.** « Ce que je paie, divisé par ce que je reçois, ramené à une année. »
+
+!retenir Une formule que l’on sait expliquer revient toute seule. Une formule récitée s’enfuit à neuf heures du matin.
+
+# Dix erreurs et une nuit de sommeil | 5
+
+« J’ai raté mon premier examen de finance, avoue Mme Etcheverry. J’avais oublié l’impôt. Partout. » Xan ouvre de grands yeux. « Et après ? » « Après, je n’ai plus jamais oublié l’impôt. » Les erreurs des autres sont gratuites. Servez-vous.
+
+## Les dix erreurs
+
+| L’erreur | Le remède |
+| Mettre les amortissements dans un budget de trésorerie | « Y a-t-il un chèque ? » Non, donc rien |
+| Oublier l’économie d’impôt sur les amortissements | Écrire toujours la ligne « impôt » avant le flux |
+| Soustraire les intérêts des flux d’un projet | Le taux d’actualisation les contient déjà |
+| Oublier de récupérer le BFR à la fin | Une croix dans la dernière colonne, dès le début |
+| Comparer deux TIR au lieu de deux VAN | En cas de conflit, la VAN décide |
+| Calculer les délais avec des montants hors taxes | Créance TTC, ventes TTC |
+| Prendre les valeurs du bilan dans le CMPC | La valeur de marché, si elle est donnée |
+| Appliquer l’impôt au coût des associés | Seule la dette a une économie d’impôt |
+| Oublier la trésorerie de départ dans un plan | Première ligne, avant tout le reste |
+| Écrire « importante » sans comparer | Un pourcentage et une cause |
+
+?! Voici un petit calcul de flux. « EBE 100. Amortissement 40. Intérêts 10. Résultat 50. Impôt 12,5. Flux = 100 − 10 − 12,5 = 77,5. » Trouvez l’erreur et corrigez.
+> Les intérêts n’ont rien à faire dans les flux d’un projet : le coût de l’argent est déjà dans le taux d’actualisation.
+> **Correction.** Résultat : 100 − 40 = 60. Impôt : 15. Flux : 100 − 15 = **85**.
+> En les comptant deux fois, on refuserait de bons projets.
+
+## Le dernier entraînement
+
+%flux Les sept derniers jours : Jour 7, le sujet des Bacs > Jour 5, les cas ratés > Jour 3, le sujet Chardonneret > Jour 2, le carnet, à la main > La veille, une heure, puis on ferme tout
+
+## La veille
+
+Relisez seulement ces lignes.
+
+1. Résultat n’est pas trésorerie. Le BFR est entre les deux.
+2. Le levier ajoute quand l’activité rapporte plus que la dette ne coûte. Sinon, il retire.
+3. Un flux est encaissé, après impôt, et sans intérêts.
+4. VAN positive : on accepte. Entre deux projets : la plus grande VAN, puis le risque.
+5. Dette : après impôt. Associés : sans économie d’impôt.
+6. Un plan de financement se lit à son année la plus basse.
+7. Un budget de trésorerie se lit à son mois le plus bas.
+8. Besoin long, argent long. Besoin court, argent court.
+9. Chaque nombre a une unité et une phrase.
+
+## Le sac
+
+Une calculatrice et des piles neuves. La convocation, une pièce d’identité. Deux stylos. De l’eau. Un en-cas, pas trop bruyant. Une montre simple, car le téléphone reste éteint. Vérifiez les consignes de votre convocation : elles passent avant ce livre.
+
+? Il est 22 heures, la veille. Il vous reste un chapitre que vous connaissez mal. Que faire ?
++ Dormir
+~ Le lire deux fois
+~ Demander un résumé à un ami
+> Une heure de sommeil apporte plus qu’un chapitre avalé à minuit. Demain, il faudra réfléchir, pas réciter.
+
+!scene [Dans la cave, un an plus tard]
+! La cave de la Nive sent le bois neuf. Le découvert est à zéro depuis le 3 février. Sur le mur, Peio a accroché trois choses : un diplôme, celui de Xan ; une courbe de trésorerie, un peu tordue ; et une étiquette de fromage. Dessus, quelqu’un a écrit à la main : « Le bénéfice est une opinion, la patience est un actif. » Personne n’a avoué. Mais Mme Etcheverry sourit dans son tricot.
+
+!retenir Vous savez lire une entreprise, choisir un projet, trouver l’argent et passer le mois de juin. Le reste s’appelle l’expérience. Bonne route.`,"dcg-ue-9-comptabilite":`# Une entreprise racontée en chiffres | 1
 
 Berck-sur-Mer, un matin de janvier. Le vent se lève sur la plage et, dans un atelier au bout de la digue, une machine à coudre se met en route. Colibri fabrique des cerfs-volants. L’entreprise vend aussi des jouets de plage et organise des ateliers pour les enfants. Garance l’a créée il y a trois ans. Ce matin, sa banquière lui pose une question toute simple : « Est-ce que vous gagnez de l’argent ? » Garance ouvre la bouche, puis la referme. Elle sait qu’elle travaille beaucoup. Gagner, elle n’en est pas sûre.
 
