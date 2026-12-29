@@ -19089,7 +19089,7 @@ L’épreuve dure trois heures. Vous n’avez ni dictionnaire, ni téléphone, n
 
 Les longueurs sont données à 10 % près. Vous écrivez vous-même le nombre de mots à la fin de chaque texte. Depuis la réforme, le texte officiel permet aussi de demander une traduction ou d’autres combinaisons. Lisez donc toujours la consigne comme si vous ne l’aviez jamais vue.
 
-!attention [Le compte est bon, ou il coûte cher] Une copie trop longue ou trop courte perd des points. Un total faux, écrit pour tromper le correcteur, peut être traité comme une fraude. « Can’t » compte pour deux mots.
+!attention [Le compte est bon, ou il coûte cher] Une copie trop longue ou trop courte perd des points. Un total faux, écrit pour tromper le correcteur, peut être traité comme une fraude. “Can’t” compte pour deux mots.
 
 %barres Les points de l’épreuve : Synthèse en français 10 points > Commentaire en anglais 5 points > Document professionnel 5 points
 
@@ -19150,7 +19150,7 @@ Tous les textes anglais de ce livre ont été écrits pour lui. Les journaux cit
 
 # Une visite de l’usine | 1
 
-Il pleut à l’horizontale. Dolly Quint, à l’accueil, tend à Louison un casque et une paire de bottes trop grandes. « Every accountant should see a kettle being born », dit-elle. La visite commence. Ce chapitre vous donne les mots des lieux, des métiers et des gestes : la base de tous les textes d’entreprise.
+Il pleut à l’horizontale. Dolly Quint, à l’accueil, tend à Louison un casque et une paire de bottes trop grandes. “Every accountant should see a kettle being born”, dit-elle. La visite commence. Ce chapitre vous donne les mots des lieux, des métiers et des gestes : la base de tous les textes d’entreprise.
 
 ## Où l’on travaille
 
@@ -19225,7 +19225,7 @@ Regardez les petits mots qui rangent les étapes : **first, then, after that, fi
 ~ a store room car
 > “A workshop” est un atelier. “A store” est un magasin aux États-Unis.
 
-!scene [Le casque] À la sortie, Louison rend ses bottes. « Well? » demande Dolly. Louison cherche ses mots : « It is… very hot, very noisy, and very beautiful. » Dolly hoche la tête. « Subject, verb, adjective. You will do fine. »
+!scene [Le casque] À la sortie, Louison rend ses bottes. “Well?” demande Dolly. Louison cherche ses mots : “It is… very hot, very noisy, and very beautiful.” Dolly hoche la tête. “Subject, verb, adjective. You will do fine.”
 
 = Warehouse : Entrepôt où l’on garde les marchandises.
 = Headquarters : Siège d’une entreprise. Toujours avec un « s ».
@@ -19235,7 +19235,7 @@ Regardez les petits mots qui rangent les étapes : **first, then, after that, fi
 
 # La phrase simple, brique après brique | 1
 
-Louison a un défaut charmant : elle pense en français et traduit en marchant. Résultat, ses phrases arrivent essoufflées. Priya lui donne une règle : « One idea, one sentence. Then a full stop. The full stop is free. » Le point est gratuit. Servez-vous.
+Louison a un défaut charmant : elle pense en français et traduit en marchant. Résultat, ses phrases arrivent essoufflées. Priya lui donne une règle : “One idea, one sentence. Then a full stop. The full stop is free.” Le point est gratuit. Servez-vous.
 
 ## L’ordre des mots
 
@@ -19316,7 +19316,7 @@ Le second texte dit la même chose. Il est plus facile à lire, et surtout plus 
 
 # Questionner et nier sans trembler | 1
 
-« You have the keys? » demande Louison. Gareth cherche dans ses poches, puis comprend. « Oh, it was a question! » Pour un Français, il suffit de lever la voix. En anglais, la question se construit. Elle a même un ouvrier attitré.
+“You have the keys?” demande Louison. Gareth cherche dans ses poches, puis comprend. “Oh, it was a question!” Pour un Français, il suffit de lever la voix. En anglais, la question se construit. Elle a même un ouvrier attitré.
 
 ## L’ouvrier s’appelle do
 
@@ -19379,7 +19379,7 @@ Dans un courriel, la question directe peut sembler brusque. On l’enveloppe, et
 
 !anglais [Three polite questions] Could you tell me how much the delivery costs? I would also like to know when the goods will be shipped. Finally, I was wondering if you offer a discount for large orders.
 
-!exemple [L’erreur à ne pas faire] « Could you tell me where **is** the file? » Deux questions l’une dans l’autre : une de trop. On questionne une seule fois, au début.
+!exemple [L’erreur à ne pas faire] “Could you tell me where **is** the file?” Deux questions l’une dans l’autre : une de trop. On questionne une seule fois, au début.
 
 ## Répondre court
 
@@ -19498,7 +19498,7 @@ Vous l’utiliserez partout, avec une règle très simple.
 
 # Le passé fini : preterite | 1
 
-Au premier étage, une galerie de portraits raconte la famille Pemberton. Sous chaque tableau, une petite plaque au passé. « He was born in 1890. He invented. He argued. He died. » Winifred commente : « In my family, we argued a lot. »
+Au premier étage, une galerie de portraits raconte la famille Pemberton. Sous chaque tableau, une petite plaque au passé. “He was born in 1890. He invented. He argued. He died.” Winifred commente : “In my family, we argued a lot.”
 
 ## Une porte fermée
 
@@ -19692,7 +19692,7 @@ Pour insister sur la durée d’une **activité** qui continue : “We **have be
 
 # Raconter avec du relief | 1
 
-Le comité attend le récit de la panne de mardi. Louison commence : « The machine stopped. We called the technician. The oil leaked. » Tout est au même niveau, plat comme la Beauce. Qui a fui avant qui ? Une histoire a besoin de profondeur. L’anglais a deux temps pour cela.
+Le comité attend le récit de la panne de mardi. Louison commence : “The machine stopped. We called the technician. The oil leaked.” Tout est au même niveau, plat comme la Beauce. Qui a fui avant qui ? Une histoire a besoin de profondeur. L’anglais a deux temps pour cela.
 
 ## Le décor : was / were + -ing
 
@@ -19774,7 +19774,7 @@ Ce modèle peut servir pour n’importe quel incident : **what happened, why, wh
 
 # Parler de demain | 1
 
-« Tomorrow I send the budget », écrit Louison. Rupert répond : « Is it a train? » Car le présent simple, pour l’avenir, sert surtout aux horaires. Les budgets, eux, ne partent jamais à l’heure exacte.
+“Tomorrow I send the budget”, écrit Louison. Rupert répond : “Is it a train?” Car le présent simple, pour l’avenir, sert surtout aux horaires. Les budgets, eux, ne partent jamais à l’heure exacte.
 
 ## Quatre futurs, quatre intentions
 
@@ -19852,7 +19852,7 @@ Personne ne connaît l’avenir. Une copie qui affirme trop perd en crédit. L�
 
 # Devoir, pouvoir, conseiller | 1
 
-Winifred a fait encadrer un panneau trouvé dans un train : “Passengers must not talk to the driver. The driver must not talk to passengers. Lunch may be taken in silence.” « Everything about England, dit-elle, is in the modal verbs. »
+Winifred a fait encadrer un panneau trouvé dans un train : “Passengers must not talk to the driver. The driver must not talk to passengers. Lunch may be taken in silence.” “Everything about England”, dit-elle, “is in the modal verbs.”
 
 ## Une famille à part
 
@@ -19933,7 +19933,7 @@ Ces formes sont parfaites dans une réclamation, ou pour commenter la décision 
 
 # Si, et seulement si | 1
 
-« If I will have time, I will help you », promet Louison. Priya soupire. « Si un jour tu veux être riche, vends les “will” que tu mets en trop. » Le mot **if** ouvre trois portes : le possible, l’imaginaire et le regret.
+“If I will have time, I will help you”, promet Louison. Priya soupire. « Si un jour tu veux être riche, vends les “will” que tu mets en trop. » Le mot **if** ouvre trois portes : le possible, l’imaginaire et le regret.
 
 ## Trois portes
 
@@ -20004,7 +20004,7 @@ Pourquoi le preterite dans “if you **ordered**” ? Parce que c’est plus pol
 
 # Le passif, ou l’art de ne pas accuser | 1
 
-Le vase de Winifred gît en morceaux. « It **was broken** », annonce Louison avec prudence. « By whom? » demande la vieille dame. Et voilà tout le passif : il dit ce qui est arrivé, et laisse la question du coupable en suspens.
+Le vase de Winifred gît en morceaux. “It **was broken**”, annonce Louison avec prudence. “By whom?” demande la vieille dame. Et voilà tout le passif : il dit ce qui est arrivé, et laisse la question du coupable en suspens.
 
 ## Be + participe passé
 
@@ -20077,7 +20077,7 @@ La dernière phrase contient une faute volontaire. “**Found out**” s’emplo
 
 # A, an, the, ou le vide | 1
 
-Le docteur Hart, à la retraite, corrige les menus du pub au stylo rouge. Dimanche, il a barré le “the” de “We love **the** nature”. « Nature needs no article, Miss, dit-il à Louison. And no plastic straws either. »
+Le docteur Hart, à la retraite, corrige les menus du pub au stylo rouge. Dimanche, il a barré le “the” de “We love **the** nature”. “Nature needs no article, Miss”, dit-il à Louison. “And no plastic straws either.”
 
 ## La question à se poser
 
@@ -20103,7 +20103,7 @@ C’est ici que se perdent le plus de points. En français, on met « le » ou �
 | le travail | work |
 | l’éducation | education |
 
-!attention [Le piège du « of »] Dès que vous précisez, “the” revient. “**Competition** is healthy”, mais “**the competition between** the two shops”. “**Education** costs money”, mais “**the education of** my children”.
+!attention [Le piège du “of”] Dès que vous précisez, “the” revient. “**Competition** is healthy”, mais “**the competition between** the two shops”. “**Education** costs money”, mais “**the education of** my children”.
 
 ## Les toujours avec the
 
@@ -20129,13 +20129,13 @@ Les pays simples : “France, Britain, China”. Les langues : “English is eas
 
 ## A ou an ? L’oreille décide
 
-On ne regarde pas la lettre, on écoute le **son**. “**An** hour” (le h est muet), “**an** MBA” (on prononce « em »). “**A** university”, “**a** European company”, “**a** one-year contract” : le premier son est « you » ou « wa ».
+On ne regarde pas la lettre, on écoute le **son**. “**An** hour” (le h est muet), “**an** MBA” (on prononce « em »). “**A** university”, “**a** European company”, “**a** one-year contract” : le premier son est “you” ou « wa ».
 
 A et an disent aussi « par » : “twice **a** week”, “£20 **an** hour”.
 
 !anglais [Spot the articles] Technology changes the way we work. In a small office, an assistant can now answer a hundred emails an hour. The assistant is a machine, of course. It never asks for a coffee break. But people still prefer the voice of a human being, and the French trainee still prefers a real cup of tea.
 
-?! Barrez les « the » inutiles, ajoutez ceux qui manquent. 1. The globalisation has created the winners and the losers. 2. United States is richest country in world. 3. She is accountant in the London. 4. The young people care about the climate change. 5. Government should protect environment.
+?! Barrez les “the” inutiles, ajoutez ceux qui manquent. 1. The globalisation has created the winners and the losers. 2. United States is richest country in world. 3. She is accountant in the London. 4. The young people care about the climate change. 5. Government should protect environment.
 > 1. Globalisation has created winners and losers.
 > 2. The United States is the richest country in the world.
 > 3. She is an accountant in London.
@@ -20158,7 +20158,7 @@ A et an disent aussi « par » : “twice **a** week”, “£20 **an** hour”.
 
 # Les noms : ceux qu’on compte et les autres | 1
 
-Louison demande à Imogen « an advice ». Imogen lui en donne trois, tous gratuits : « Eat breakfast. Learn your nouns. Never lend your umbrella. » Trois conseils, mais un seul mot : **advice**. Il ne se compte pas. Il se partage.
+Louison demande à Imogen “an advice”. Imogen lui en donne trois, tous gratuits : “Eat breakfast. Learn your nouns. Never lend your umbrella.” Trois conseils, mais un seul mot : **advice**. Il ne se compte pas. Il se partage.
 
 ## Le pluriel en général, et les rebelles
 
@@ -20258,7 +20258,7 @@ Le premier nom reste **au singulier**, même s’il y en a beaucoup : “a **sho
 
 # Beaucoup, peu, assez : les quantités | 1
 
-Concours de scones. Dolly en a fait soixante. « Too many? » demande Louison. « There is no such thing, dear. There are only **too few** guests. » Compter, c’est aussi une affaire de grammaire.
+Concours de scones. Dolly en a fait soixante. “Too many?” demande Louison. “There is no such thing, dear. There are only **too few** guests.” Compter, c’est aussi une affaire de grammaire.
 
 ## Many ou much ?
 
@@ -20348,7 +20348,7 @@ Citer “**one in ten**” est souvent plus vivant que “ten per cent”. Dans 
 
 # Comparer sans se tromper | 1
 
-« Our kettle is more good », affirme Louison au téléphone. À l’autre bout, Hank rit si fort que son chapeau tombe. « It’s **better**, kid. And it’s getting better and better. Like your English. »
+“Our kettle is more good”, affirme Louison au téléphone. À l’autre bout, Hank rit si fort que son chapeau tombe. “It’s **better**, kid. And it’s getting better and better. Like your English.”
 
 ## Court ou long ?
 
@@ -20442,7 +20442,7 @@ Pour une copie, il faut surtout savoir opposer proprement.
 
 # Relier deux idées avec who, which, that | 1
 
-« The man works here. The man wears a hat. The man is my boss. » Trois phrases justes, un petit marteau dans la tête. Les **pronoms relatifs** servent à coller les morceaux : “The man **who** wears a hat is my boss.”
+“The man works here. The man wears a hat. The man is my boss.” Trois phrases justes, un petit marteau dans la tête. Les **pronoms relatifs** servent à coller les morceaux : “The man **who** wears a hat is my boss.”
 
 ## Choisir le bon mot
 
@@ -20520,7 +20520,7 @@ Cinq « dont », cinq solutions. Demandez-vous toujours quel verbe se cache derr
 
 # To, -ing, ou rien : ce qui suit le verbe | 1
 
-« I suggest to eat », propose Louison à midi. « I want eating », répond Rupert, qui se moque. Entre deux verbes, l’anglais place parfois “to”, parfois “-ing”, parfois rien. Il y a une logique. Elle est modeste, mais elle existe.
+“I suggest to eat”, propose Louison à midi. “I want eating”, répond Rupert, qui se moque. Entre deux verbes, l’anglais place parfois “to”, parfois “-ing”, parfois rien. Il y a une logique. Elle est modeste, mais elle existe.
 
 ## Trois familles
 
@@ -20533,7 +20533,7 @@ Une idée pour retenir : “**to**” regarde souvent **devant** soi, vers un pr
 
 !attention [Après une préposition, toujours -ing] “**Before** sign**ing**”, “**without** ask**ing**”, “**by** reduc**ing**”, “**instead of** buy**ing**”, “thank you **for** com**ing**”. C’est la règle la plus sûre de tout ce chapitre.
 
-## Le faux « to »
+## Le faux “to”
 
 Dans quelques expressions, “to” est une **préposition**. Il demande donc “-ing” ou un nom.
 
@@ -20612,7 +20612,7 @@ Le but se dit avec “**to**” tout simple : “We closed one shop **to** save 
 
 # Les prépositions, ces petites pestes | 1
 
-« I am in the train, on the station, at a meeting », écrit Louison. Elle n’est nulle part. Les prépositions sont minuscules, illogiques, et partout. Bonne nouvelle : cent expressions suffisent pour l’année. En voici le cœur.
+“I am in the train, on the station, at a meeting”, écrit Louison. Elle n’est nulle part. Les prépositions sont minuscules, illogiques, et partout. Bonne nouvelle : cent expressions suffisent pour l’année. En voici le cœur.
 
 ## Le temps : at, on, in
 
@@ -20728,7 +20728,7 @@ C’est ici que le français vous trahit : il en met une autre, ou pas du tout.
 
 # Les mots de liaison : la colle du raisonnement | 1
 
-Louison a découvert “however”. Elle en met neuf dans un courriel de dix lignes. « It reads like a man who keeps changing his mind at a crossroads », observe Rupert. Un mot de liaison montre un tournant. Neuf tournants, c’est un rond-point.
+Louison a découvert “however”. Elle en met neuf dans un courriel de dix lignes. “It reads like a man who keeps changing his mind at a crossroads”, observe Rupert. Un mot de liaison montre un tournant. Neuf tournants, c’est un rond-point.
 
 ## Un mot, une fonction
 
@@ -20768,7 +20768,7 @@ Louison a découvert “however”. Elle en met neuf dans un courriel de dix lig
 
 “**Thanks to**” est positif, “**because of**” neutre ou négatif, “**due to**” formel. “**Since**” et “**as**” veulent dire « puisque » en tête de phrase.
 
-## Le « so » à double fond
+## Le “so” à double fond
 
 “**So**” conclut : “It was late, **so** we left.” Il est un peu familier. “**Therefore**” et “**as a result**” sont mieux dans un devoir. “**So that**” dit le but : “Speak slowly **so that** everybody can follow.” Et “**so … that**” mesure : “It was **so** cold **that** the tea froze.”
 
@@ -20800,7 +20800,7 @@ Trois liens ont suffi pour transformer six pierres en un mur. Personne n’en de
 
 # Dire ce que l’auteur dit | 1
 
-« The journalist says, he says, he says too, and then he says. » Louison relit son brouillon. Le journaliste semble avoir le hoquet. L’anglais a des dizaines de verbes pour rapporter une idée, et chacun donne votre analyse en un seul mot.
+“The journalist says, he says, he says too, and then he says.” Louison relit son brouillon. Le journaliste semble avoir le hoquet. L’anglais a des dizaines de verbes pour rapporter une idée, et chacun donne votre analyse en un seul mot.
 
 ## Des verbes qui pensent à votre place
 
@@ -20886,7 +20886,7 @@ Dans vos copies, tout est plus simple : vous parlez d’un article **au présent
 
 # Chiffres, dates et courbes | 1
 
-Rupert lit au téléphone : « Our loss is one point five million. » En face, le banquier entend « one hundred and five million ». Long silence. Très long silence. Bien dire un chiffre évite des arrêts du cœur.
+Rupert lit au téléphone : “Our loss is one point five million.” En face, le banquier entend “one hundred and five million”. Long silence. Très long silence. Bien dire un chiffre évite des arrêts du cœur.
 
 ## Lire et écrire un nombre
 
@@ -20972,7 +20972,7 @@ Avec un nombre devant : pas de “s”. “**Three hundred** people”, “**two
 
 # Majuscules, virgules et orthographe | 1
 
-« On monday, the french accountant spoke english », écrit Louison. Le docteur Hart attrape son stylo rouge. Trois minuscules, trois duels. En anglais, les jours, les nationalités et les langues portent toujours un chapeau.
+“On monday, the french accountant spoke english”, écrit Louison. Le docteur Hart attrape son stylo rouge. Trois minuscules, trois duels. En anglais, les jours, les nationalités et les langues portent toujours un chapeau.
 
 ## Les chapeaux
 
@@ -21063,7 +21063,7 @@ Ces mots ressemblent au français, à une lettre près. Ils coûtent un quart de
 
 # Dire les mots que l’on écrit | 1
 
-L’épreuve est écrite. Pourquoi parler de sons ? Parce que la mémoire a des oreilles. Un mot que l’on sait **dire** revient plus vite sous la plume. Et puis, un jour, un client appellera. Louison l’a appris le matin où elle a demandé « a sheet of paper » avec un son trop court.
+L’épreuve est écrite. Pourquoi parler de sons ? Parce que la mémoire a des oreilles. Un mot que l’on sait **dire** revient plus vite sous la plume. Et puis, un jour, un client appellera. Louison l’a appris le matin où elle a demandé “a sheet of paper” avec un son trop court.
 
 ## Long ou court : une affaire de tact
 
@@ -21155,7 +21155,7 @@ Un même mot change parfois de place quand il change de rôle. “An **IN**creas
 
 # Les trente fautes à laisser à la douane | 1
 
-Avant de quitter la grammaire, Louison fait sa valise. Priya l’arrête à la porte : « Anything to declare? » Trente fautes françaises, bien pliées. Elles reviennent dans toutes les copies. On les confisque une par une.
+Avant de quitter la grammaire, Louison fait sa valise. Priya l’arrête à la porte : “Anything to declare?” Trente fautes françaises, bien pliées. Elles reviennent dans toutes les copies. On les confisque une par une.
 
 ## Les fautes de construction
 
@@ -21204,7 +21204,7 @@ Avant de quitter la grammaire, Louison fait sa valise. Priya l’arrête à la p
 | according to me | in my opinion |
 
 ?! Corrigez ce courriel. Il contient douze fautes de la liste ou proches d’elle.
-> Le texte à corriger : « Dear Mrs Cole, I am agree with your proposition. I work in this company since two years and I have never seen a such good offer. Most of people here wants to sign. It allows to save two millions pounds. I have spoken with the CEO yesterday. When he will be back, he will explain you the informations. »
+> Le texte à corriger : “Dear Mrs Cole, I am agree with your proposition. I work in this company since two years and I have never seen a such good offer. Most of people here wants to sign. It allows to save two millions pounds. I have spoken with the CEO yesterday. When he will be back, he will explain you the informations.”
 > **Corrigé.** Dear Mrs Cole, I agree with your proposal. I have worked in this company for two years and I have never seen such a good offer. Most people here want to sign. It allows us to save two million pounds. I spoke to the CEO yesterday. When he is back, he will explain the information to you.
 > **Les douze.** agree, proposal, have worked, for two years, such a, most people, want, allows us, million, spoke, is back, explain… to you. Et “information” sans “s”, en prime.
 
@@ -21233,13 +21233,13 @@ Avant de quitter la grammaire, Louison fait sa valise. Priya l’arrête à la p
 ~ I am working here since two years and I agree to you.
 > “For” avec une durée, “have worked” parce que cela dure, et “agree” est un verbe.
 
-!scene [Rien à déclarer] Priya referme la valise. « Lighter, isn’t it? » Louison la soulève. Elle ne pèse presque plus rien. Au fond, il reste une dernière faute, toute petite, qu’elle a cachée. Tout le monde en garde une.
+!scene [Rien à déclarer] Priya referme la valise. “Lighter, isn’t it?” Louison la soulève. Elle ne pèse presque plus rien. Au fond, il reste une dernière faute, toute petite, qu’elle a cachée. Tout le monde en garde une.
 
 !retenir I agree, I am 23, it depends on, for two years. Have worked, jamais work since. Most people, some advice, good news. Avant chaque remise de copie, cette page se relit en trois minutes.
 
 # Cinq portes d’entrée : les formes britanniques | 2
 
-Le premier matin, Louison photographie la façade : « Pemberton Kettles Ltd ». Elle demande à Dolly si Ltd est le prénom du fils. Dolly rit si fort que Overdraft quitte la pièce. « Limited, dear. If we go bust, nobody can take Winifred’s teapot. »
+Le premier matin, Louison photographie la façade : « Pemberton Kettles Ltd ». Elle demande à Dolly si Ltd est le prénom du fils. Dolly rit si fort que Overdraft quitte la pièce. “Limited, dear. If we go bust, nobody can take Winifred’s teapot.”
 
 Ce chapitre ouvre le thème 1 du programme : l’entreprise et ses parties prenantes. On y apprend à nommer les formes d’entreprise du Royaume-Uni.
 
@@ -21319,7 +21319,7 @@ Près de trois sur quatre n’ont **aucun salarié**. Les petites et moyennes en
 
 # Inc., LLC et le petit Delaware | 2
 
-Dans le catalogue des clients, Louison trouve une adresse américaine : « Brewster & Dunn Inc., a Delaware corporation, Willow Bend, Ohio ». Ohio ou Delaware ? « Both », dit Priya. « They live in Ohio, but their birth certificate is from Delaware. »
+Dans le catalogue des clients, Louison trouve une adresse américaine : “Brewster & Dunn Inc., a Delaware corporation, Willow Bend, Ohio”. Ohio ou Delaware ? “Both”, dit Priya. “They live in Ohio, but their birth certificate is from Delaware.”
 
 ## Cinquante États, cinquante guichets
 
@@ -21334,7 +21334,7 @@ Aux États-Unis, une société naît dans un **État**, pas à Washington. Chaqu
 
 **LLC** veut dire “limited liability company”. Elle protège ses membres et reste simple. Souvent, elle ne paie pas elle-même l’impôt sur les bénéfices : ce sont ses membres qui le paient. On dit “pass-through taxation”. La **corporation** paie son impôt, au taux fédéral de 21 %, puis l’actionnaire paie le sien sur les dividendes. On parle alors de “double taxation”.
 
-? Une société américaine s’appelle « Lakeside Bakery LLC ». Que savez-vous ?
+? Une société américaine s’appelle “Lakeside Bakery LLC”. Que savez-vous ?
 + Ses membres ont une responsabilité limitée
 ~ Elle est cotée à New York
 ~ Elle appartient à l’État
@@ -21396,7 +21396,7 @@ Les journaux américains opposent souvent deux rues. “**Main Street**” : les
 
 # La vie d’une société, de l’acte de naissance aux adieux | 2
 
-Au grenier, Louison trouve une boîte : l’acte de naissance de Pemberton Kettles, 1926. Le papier sent la suie. « Five years after the first kettle », dit Winifred. « My father wanted to be sure it would boil. »
+Au grenier, Louison trouve une boîte : l’acte de naissance de Pemberton Kettles, 1926. Le papier sent la suie. “Five years after the first kettle”, dit Winifred. “My father wanted to be sure it would boil.”
 
 ## Naître
 
@@ -21554,7 +21554,7 @@ La loi de 2006 sur les sociétés, le **Companies Act 2006**, demande à l’adm
 
 # À quoi sert une entreprise ? | 2
 
-« To make kettles », répond Dolly. « To make money », répond Rupert. « To make tea possible », répond Winifred. Trois réponses, trois écoles. Le sujet revient sans cesse à l’examen, sous des habits différents.
+“To make kettles”, répond Dolly. “To make money”, répond Rupert. “To make tea possible”, répond Winifred. Trois réponses, trois écoles. Le sujet revient sans cesse à l’examen, sous des habits différents.
 
 ## Le duel Friedman et Freeman
 
@@ -21611,7 +21611,7 @@ Depuis vingt ans, on parle beaucoup de “**purpose**”. Le “purpose” d’u
 
 Cette recette fonctionne pour les huit thèmes. Écrivez-la sur un marque-page.
 
-?! « Is making a profit the only purpose of a company? » Écrivez 120 à 150 mots.
+?! “Is making a profit the only purpose of a company?” Écrivez 120 à 150 mots.
 > **Modèle.** Making a profit is clearly necessary. Without it, a company cannot pay its employees, repay its loans or invest in new machines. As Milton Friedman argued in 1970, managers work for the owners, who have risked their money. However, profit is not the only thing that matters. A firm that ignores its workers, its customers or its neighbours will sooner or later lose their trust. For example, a clothing brand that uses unsafe factories may earn more this year, but one scandal can destroy its image overnight. Edward Freeman therefore suggests creating value for all stakeholders. To my mind, the two ideas are less opposed than they seem. Profit keeps the company alive, whereas purpose gives people a reason to work for it and to buy from it. A good leader looks after both.
 > Ce modèle fait 134 mots.
 
@@ -21627,7 +21627,7 @@ Cette recette fonctionne pour les huit thèmes. Écrivez-la sur un marque-page.
 
 # Qui tient le volant ? Le conseil et la cloche | 2
 
-Winifred préside le conseil avec une petite cloche en argent. Au bout de trois minutes de discours, elle sonne. Rupert a été coupé onze fois en un matin. « That is corporate governance », souffle Priya. « Checks, balances and a bell. »
+Winifred préside le conseil avec une petite cloche en argent. Au bout de trois minutes de discours, elle sonne. Rupert a été coupé onze fois en un matin. “That is corporate governance”, souffle Priya. “Checks, balances and a bell.”
 
 ## Deux fauteuils à ne pas confondre
 
@@ -21699,7 +21699,7 @@ En 2026, les femmes occupent 43 % des sièges dans les conseils des 350 plus gra
 > 3. He stepped down after the scandal, ou resigned.
 > 4. The shareholders voted against the bonus.
 
-?! « Should employees sit on the board? » Répondez en 100 à 120 mots.
+?! “Should employees sit on the board?” Répondez en 100 à 120 mots.
 > **Modèle.** Having employees on the board offers several advantages. They know the shop floor, they can spot a bad idea early, and their presence helps staff trust difficult decisions. Germany has done this for decades in its large companies, and its industry has not collapsed. However, there are risks. An employee may feel torn between two roles: defending colleagues and defending the company as a whole. Some information must also remain confidential, which can be uncomfortable at lunch. In my opinion, the benefits are greater than the drawbacks, provided that these directors receive proper training. A board that only hears managers is like a driver who never looks in the mirror. The road ahead matters, but so does what is behind.
 > Ce modèle fait 120 mots.
 
@@ -21711,7 +21711,7 @@ En 2026, les femmes occupent 43 % des sièges dans les conseils des 350 plus gra
 
 # Deux scandales pour vos copies | 2
 
-« Never trust a set of accounts that smiles », dit le docteur Hart. Il a collectionné toute sa vie les articles sur les faillites. Louison lui demande si c’est triste. « It is very educational, and other people paid for the lessons. »
+“Never trust a set of accounts that smiles”, dit le docteur Hart. Il a collectionné toute sa vie les articles sur les faillites. Louison lui demande si c’est triste. “It is very educational, and other people paid for the lessons.”
 
 ## Enron, ou l’art de cacher les dettes
 
@@ -21773,7 +21773,7 @@ Une allusion suffit : un nom, une date, une leçon. Trois modèles de phrases.
 | The collapse of Carillion is a reminder that… | illustrer |
 | Rules matter, but culture matters more. | conclure |
 
-?! Écrivez 80 à 100 mots : « Can laws prevent corporate scandals? »
+?! Écrivez 80 à 100 mots : “Can laws prevent corporate scandals?”
 > **Modèle.** Laws can make fraud harder. After the Enron scandal in 2001, the United States passed the Sarbanes-Oxley Act, and chief executives now have to sign their accounts personally. This certainly makes them think twice. However, no law can stop a determined liar. The collapse of Carillion in 2018 is a reminder that problems may stay hidden in spite of strict rules. What companies need, in addition to laws, is a culture where a junior employee can ask an awkward question without fear. Rules catch the careless; culture catches the rest.
 > Ce modèle fait 90 mots.
 
@@ -21790,7 +21790,7 @@ Une allusion suffit : un nom, une date, une leçon. Trois modèles de phrases.
 
 # Le procès-verbal, ou la mémoire du conseil | 2
 
-« Louison, you will take the minutes. » Elle regarde sa montre. Combien de minutes doit-elle prendre, et à qui ? Tobias se penche : « Minutes means the written record of the meeting. Not the clock. » Ouf. Elle prend un stylo, et onze pages de notes.
+“Louison, you will take the minutes.” Elle regarde sa montre. Combien de minutes doit-elle prendre, et à qui ? Tobias se penche : “Minutes means the written record of the meeting. Not the clock.” Ouf. Elle prend un stylo, et onze pages de notes.
 
 ## Un document professionnel possible
 
@@ -21858,7 +21858,7 @@ Le passif, vu en partie 1, trouve ici son royaume. On dit ce qui a été décid�
 > The next meeting will be held on 3 June 2027.
 > Ce modèle fait 102 mots.
 
-?! Transformez ces phrases de réunion en phrases de compte rendu. 1. « OK, let’s buy the van! » 2. « I hate this logo », dit Mr Bell. 3. « We’ll talk about it next time. »
+?! Transformez ces phrases de réunion en phrases de compte rendu. 1. “OK, let’s buy the van!” 2. “I hate this logo”, dit Mr Bell. 3. “We’ll talk about it next time.”
 > 1. It was decided to buy the van.
 > 2. Mr Bell expressed doubts about the logo.
 > 3. The discussion was postponed until the next meeting.
@@ -21871,7 +21871,7 @@ Le passif, vu en partie 1, trouve ici son royaume. On dit ce qui a été décid�
 
 # Emprunter sans y laisser sa chemise | 2
 
-Le vieux four de l’usine a rendu l’âme avec un bruit de tuba. Il en faut un neuf : 400 000 livres. Priya et Louison mettent leur plus belle veste et vont voir la banque. « Never tell a banker you need money », souffle Priya. « Tell them you have a project. »
+Le vieux four de l’usine a rendu l’âme avec un bruit de tuba. Il en faut un neuf : 400 000 livres. Priya et Louison mettent leur plus belle veste et vont voir la banque. “Never tell a banker you need money”, souffle Priya. “Tell them you have a project.”
 
 ## Les mots du prêt
 
@@ -21960,7 +21960,7 @@ Une banque ne partage pas vos rêves. Elle veut être remboursée. Elle préfèr
 
 # Ouvrir la porte à un associé | 2
 
-Le même soir, un certain Mr Bell propose un million à Winifred. En échange, il veut le quart de l’entreprise et une place près de la cloche. Winifred lui sert un thé, puis un deuxième. Au troisième, elle dit : « It is a lovely offer. What will you want on Tuesdays? »
+Le même soir, un certain Mr Bell propose un million à Winifred. En échange, il veut le quart de l’entreprise et une place près de la cloche. Winifred lui sert un thé, puis un deuxième. Au troisième, elle dit : “It is a lovely offer. What will you want on Tuesdays?”
 
 ## L’argent qui ne se rembourse pas
 
@@ -22043,7 +22043,7 @@ Un commentaire compare souvent deux solutions. Voici un kit de phrases.
 
 # La Bourse, ses taureaux et ses ours | 2
 
-Winifred montre à Louison un vieux journal. Un seul mot est entouré : “Crash”. « 1929 », dit-elle. « My father had no shares. He had kettles. Kettles do not crash, unless you drop them. »
+Winifred montre à Louison un vieux journal. Un seul mot est entouré : “Crash”. « 1929 », dit-elle. “My father had no shares. He had kettles. Kettles do not crash, unless you drop them.”
 
 ## Des bancs de café à l’écran
 
@@ -22114,7 +22114,7 @@ Le taureau frappe de bas en haut, avec ses cornes. L’ours frappe de haut en ba
 ~ Les tulipes valent encore une maison
 > “The money was lost, but the tracks remained.” Beaucoup posent aujourd’hui la même question sur l’intelligence artificielle.
 
-?! « Are stock markets good for companies? » Répondez en 80 à 100 mots, avec un avantage, un risque et une conclusion.
+?! “Are stock markets good for companies?” Répondez en 80 à 100 mots, avec un avantage, un risque et une conclusion.
 > **Modèle.** Stock markets allow companies to raise large sums of money without borrowing. A firm that wants to build a factory or develop a new drug may need more than any bank would lend. In addition, listed companies must publish clear accounts, which builds trust. The danger lies in short-termism. If investors judge a firm every three months, its managers may cut training or research just to please them. Stock markets are therefore a powerful tool, but not every company needs one. A family firm that values its independence may sleep better without a share price.
 > Ce modèle fait 95 mots.
 
@@ -22132,7 +22132,7 @@ Le taureau frappe de bas en haut, avec ses cornes. L’ours frappe de haut en ba
 
 # Se jeter à l’eau : l’entrepreneur | 2
 
-Dolly a un secret. Le samedi, elle vend ses scones au marché, sous le nom de “Scone with the Wind”. En trois mois, elle a gagné plus que son salaire. « Am I an entrepreneur? » demande-t-elle, de la farine sur le nez. Louison goûte. « Definitely. »
+Dolly a un secret. Le samedi, elle vend ses scones au marché, sous le nom de “Scone with the Wind”. En trois mois, elle a gagné plus que son salaire. “Am I an entrepreneur?” demande-t-elle, de la farine sur le nez. Louison goûte. “Definitely.”
 
 ## Le mot est français, l’accent ne l’est plus
 
@@ -22190,7 +22190,7 @@ Les Anglais parlent de “**push** and **pull factors**”. Cette paire sert aus
 
 !attention [Risk] “To **take** a risk”, prendre un risque. “To **risk losing**” : risquer de perdre. “**Risky**” : risqué. Un entrepreneur sage prend des “**calculated** risks”, des risques calculés.
 
-?! « Should schools teach children how to start a business? » Écrivez 100 à 120 mots.
+?! “Should schools teach children how to start a business?” Écrivez 100 à 120 mots.
 > **Modèle.** Teaching children about business would have clear benefits. Running a small project, such as a cake stall or a school magazine, teaches them to count, to speak in public and to work as a team. It also shows them that failing is not shameful, provided that you learn from it. However, schools already have a great deal to do. Reading, science and history should not disappear to make room for sales techniques. Besides, not everyone dreams of being their own boss, and society needs nurses as much as founders. The best solution may be a short project every year rather than a new subject. Children would discover the taste of enterprise without swallowing the whole cookbook.
 > Ce modèle fait 116 mots.
 
@@ -22208,7 +22208,7 @@ Les Anglais parlent de “**push** and **pull factors**”. Cette paire sert aus
 
 # Tomber, se relever, recommencer | 2
 
-Avant les bouilloires, Arthur Pemberton a vendu des parapluies en papier. L’affaire a tenu jusqu’à la première averse. Winifred garde encore un exemplaire, sous verre. « He was very proud of that failure », dit-elle. « It was the last time he ignored the weather. »
+Avant les bouilloires, Arthur Pemberton a vendu des parapluies en papier. L’affaire a tenu jusqu’à la première averse. Winifred garde encore un exemplaire, sous verre. “He was very proud of that failure”, dit-elle. “It was the last time he ignored the weather.”
 
 ## Deux pays, deux regards
 
@@ -22265,7 +22265,7 @@ Avec le “**Chapter 11**”, l’entreprise continue de travailler pendant qu�
 | to cut one’s losses | arrêter les frais |
 | Better late than never. | mieux vaut tard que jamais |
 
-?! « We learn more from failure than from success. » Commentez en 120 à 150 mots, avec un exemple.
+?! “We learn more from failure than from success.” Commentez en 120 à 150 mots, avec un exemple.
 > **Modèle.** There is some truth in this idea. Success can make us lazy, because we do not ask ourselves why things went well. Failure, on the other hand, forces us to stop and think. Arthur Pemberton, for instance, lost his savings selling paper umbrellas. This taught him to test a product in real conditions before selling it, and his kettles have never leaked since. However, the statement should be handled with care. Failure only teaches those who can afford the lesson. A founder with rich parents may try again next year, whereas a single mother who has lost her house may never dare. Besides, some people repeat the same mistake for a lifetime. What matters is not failure itself, but the honest conversation that follows it. Governments can help by giving entrepreneurs a real second chance, and by making sure that one mistake does not become a life sentence.
 > Ce modèle fait 148 mots.
 
@@ -22283,7 +22283,7 @@ Avec le “**Chapter 11**”, l’entreprise continue de travailler pendant qu�
 
 # Lire des comptes britanniques | 2
 
-Le docteur Hart pose les comptes 2026 sur la table. Louison cherche le « résultat net ». Elle trouve “profit for the year”. Elle cherche les « stocks ». Elle trouve “stock” dans une note, “inventories” dans une autre, et une photo de Overdraft assis dans un carton. « Assets », dit le docteur. « Mostly. »
+Le docteur Hart pose les comptes 2026 sur la table. Louison cherche le « résultat net ». Elle trouve “profit for the year”. Elle cherche les « stocks ». Elle trouve “stock” dans une note, “inventories” dans une autre, et une photo de Overdraft assis dans un carton. “Assets”, dit le docteur. “Mostly.”
 
 Vous connaissez déjà ces documents en français. Il ne manque que les mots. C’est le chapitre où un futur comptable marque des points faciles.
 
@@ -22372,7 +22372,7 @@ Beaucoup de bilans britanniques se lisent de haut en bas, comme celui-ci. On par
 
 # Comptes américains et ratios qui parlent | 2
 
-Hank Brewster envoie ses comptes. « Our inventory is up and our receivables are down! » Rupert lit la phrase deux fois. « Is he happy? » Priya traduit de l’américain vers l’anglais : « More stock, fewer debtors. I am not sure he should be. »
+Hank Brewster envoie ses comptes. “Our inventory is up and our receivables are down!” Rupert lit la phrase deux fois. “Is he happy?” Priya traduit de l’américain vers l’anglais : “More stock, fewer debtors. I am not sure he should be.”
 
 ## Même métier, autres mots
 
@@ -22456,7 +22456,7 @@ Appliquons-les à Pemberton. Actif circulant : 1,90 + 1,60 + 0,40 = 3,90. Dettes
 
 # Auditeurs et comptables : le métier en anglais | 2
 
-« What do you do, exactly? » demande un voisin à Louison, au pub. Elle réfléchit. « I am an accountant. » Silence poli. « I find missing teapots. » Aussitôt, tout le bar se rapproche. Savoir parler de son métier est un métier.
+“What do you do, exactly?” demande un voisin à Louison, au pub. Elle réfléchit. “I am an accountant.” Silence poli. “I find missing teapots.” Aussitôt, tout le bar se rapproche. Savoir parler de son métier est un métier.
 
 ## Qui fait quoi ?
 
@@ -22534,7 +22534,7 @@ Avec 140 salariés et 9,1 millions de livres d’actif, Pemberton dépasse deux 
 
 # Dossier de presse : la bouilloire ou le dividende ? | 2
 
-« Tomorrow, the board votes », annonce Winifred. « Tonight, you read. » Elle pose trois feuilles devant Louison. Pour la première fois, il faut lire vite, comparer, et résumer en français. C’est la synthèse de l’examen, en version de poche.
+“Tomorrow, the board votes”, annonce Winifred. “Tonight, you read.” Elle pose trois feuilles devant Louison. Pour la première fois, il faut lire vite, comparer, et résumer en français. C’est la synthèse de l’examen, en version de poche.
 
 Ce chapitre termine le thème 1. Il vous entraîne à la première partie de l’épreuve, avec trois textes au lieu de quatre et 150 mots au lieu de 250.
 
@@ -22598,13 +22598,13 @@ Ne résumez pas les textes un par un. **Croisez-les**. Deux idées suffisent ici
 > Winifred Pemberton
 > Ce modèle fait 105 mots.
 
-!scene [Le vote] Le lendemain, le conseil vote. Le toit d’abord, un petit dividende ensuite. Winifred sonne la cloche. « Minutes, please », dit-elle à Louison. Cette fois, Louison ne regarde pas sa montre.
+!scene [Le vote] Le lendemain, le conseil vote. Le toit d’abord, un petit dividende ensuite. Winifred sonne la cloche. “Minutes, please”, dit-elle à Louison. Cette fois, Louison ne regarde pas sa montre.
 
 !retenir Une synthèse croise les documents, reste neutre et cite les numéros. Une ligne par texte, deux parties, 150 mots ici, 250 à l’examen. Money is tight : l’argent manque. It turns out that : il s’avère que.
 
 # RSE : gagner sa vie sans abîmer la planète | 3
 
-Tobias Okafor est responsable du développement durable. Son bureau contient un vélo, trois plantes et une bouilloire de 1958 qui marche encore. « This is my annual report », dit-il en montrant la bouilloire. « Sixty-nine years, no waste. »
+Tobias Okafor est responsable du développement durable. Son bureau contient un vélo, trois plantes et une bouilloire de 1958 qui marche encore. “This is my annual report”, dit-il en montrant la bouilloire. “Sixty-nine years, no waste.”
 
 ## Trois lettres, trois piliers
 
@@ -22669,7 +22669,7 @@ En classe, on distingue la carotte et le bâton : “**carrots and sticks**”. 
 > 2. CSR is not only a matter of image.
 > 3. Young graduates are looking for meaningful work.
 
-?! « Is CSR a cost or an investment? » Écrivez 100 à 120 mots.
+?! “Is CSR a cost or an investment?” Écrivez 100 à 120 mots.
 > **Modèle.** At first sight, CSR looks like a cost. Installing filters, training staff or choosing honest suppliers is rarely free, and shareholders see the bill long before they see the results. In the longer term, however, it often behaves like an investment. Using less energy reduces costs every year. Treating people well lowers staff turnover. Moreover, a company with a good record is less likely to be hit by a scandal, a boycott or a fine. The real question is therefore one of time. A firm that only thinks about the next quarter will call it a cost. A firm that hopes to be here in thirty years will call it common sense.
 > Ce modèle fait 112 mots.
 
@@ -22681,7 +22681,7 @@ En classe, on distingue la carotte et le bâton : “**carrots and sticks**”. 
 
 # Repeint en vert : le greenwashing | 3
 
-Un concurrent vend « the greenest kettle on Earth ». Elle est verte, en effet. Peinte en vert. Tobias la retourne : plastique, trois langues, aucune explication. « It is honest in one respect », dit-il. « It is definitely green. »
+Un concurrent vend “the greenest kettle on Earth”. Elle est verte, en effet. Peinte en vert. Tobias la retourne : plastique, trois langues, aucune explication. “It is honest in one respect”, dit-il. “It is definitely green.”
 
 ## Définir et reconnaître
 
@@ -22748,7 +22748,7 @@ Dans un commentaire, restez entre le premier et le deuxième niveau. Accuser dem
 > 3. We deliver by electric van in Saltmere. We are working on the rest of the country.
 > **La méthode.** Un chiffre, une base de comparaison, une limite avouée.
 
-?! « Are consumers right to be suspicious of green advertising? » Écrivez 120 à 150 mots.
+?! “Are consumers right to be suspicious of green advertising?” Écrivez 120 à 150 mots.
 > **Modèle.** Consumers have good reasons to be suspicious. For years, some brands have used vague words such as “natural” or “eco-friendly” without giving any evidence. A bottle of bleach with a forest on its label does not protect the forest. As a result, many shoppers no longer know what to believe. However, being suspicious of everything would be a mistake. If honest companies are treated like liars, they will stop making efforts, or at least stop talking about them. The solution lies in clear rules and simple proof. Since April 2025, the British authorities have been able to fine a company up to ten per cent of its turnover if it misleads its customers. Shoppers also have a role to play: they can ask one short question, “compared with what?”, and reward the brands that are able to answer it.
 > Ce modèle fait 139 mots.
 
@@ -22760,7 +22760,7 @@ Dans un commentaire, restez entre le premier et le deuxième niveau. Accuser dem
 
 # Se taire de peur : le greenhushing | 3
 
-Pemberton a réduit ses déchets d’un tiers. Tobias veut l’annoncer. Rupert pâlit. « What if someone finds one bag we forgot? » Résultat : silence complet. Louison découvre un mot délicieux pour décrire cette situation.
+Pemberton a réduit ses déchets d’un tiers. Tobias veut l’annoncer. Rupert pâlit. “What if someone finds one bag we forgot?” Résultat : silence complet. Louison découvre un mot délicieux pour décrire cette situation.
 
 ## Le contraire du greenwashing
 
@@ -22815,7 +22815,7 @@ Le silence protège, à court terme. À long terme, il freine tout le monde. “
 > **Modèle.** Over the past two years, Pemberton Kettles has cut its waste by a third. An independent firm has checked the figure, which you can find in full on our website. We are pleased with this result, but we are not finished. Our packaging still contains too much plastic, and we have not yet found a cheap alternative. We aim to remove it completely by 2030. If you have an idea, please write to us. The best one wins a kettle.
 > Ce modèle fait 80 mots.
 
-?! Commentez en 100 mots : « Some companies prefer to hide their good actions. » Expliquez pourquoi, puis dites ce que vous en pensez.
+?! Commentez en 100 mots : “Some companies prefer to hide their good actions.” Expliquez pourquoi, puis dites ce que vous en pensez.
 > **Modèle.** It may sound strange, but some companies keep quiet about their efforts. This is called greenhushing. They fear that journalists or activists will accuse them of not doing enough, or of trying to improve their image. In some countries, they also fear being criticised by politicians who dislike green policies. Although this caution is understandable, I believe that silence has a cost. Competitors cannot learn from good ideas, and customers cannot support them. A modest and precise message, supported by figures, would be a far better answer. Companies should not shout, but they should not whisper either.
 > Ce modèle fait 97 mots.
 
@@ -22826,7 +22826,7 @@ Le silence protège, à court terme. À long terme, il freine tout le monde. “
 
 # Trois lettres qui divisent : ESG | 3
 
-Au téléphone, Hank est rouge. Cela s’entend. « Down here, if I say ESG, half my customers leave. If I don’t say it, the other half leave. » Priya propose un compromis : « Say “less waste, lower bills”. Everybody votes for lower bills. »
+Au téléphone, Hank est rouge. Cela s’entend. “Down here, if I say ESG, half my customers leave. If I don’t say it, the other half leave.” Priya propose un compromis : “Say ‘less waste, lower bills’. Everybody votes for lower bills.”
 
 ## CSR, ESG : ne mélangez pas
 
@@ -22884,7 +22884,7 @@ La **CSR** est une démarche de l’entreprise. L’**ESG** est une grille pour 
 > 2. This policy caused a backlash.
 > 3. The two agencies disagree about the rating.
 
-?! « Should pension funds avoid polluting companies? » Écrivez 120 à 150 mots, en donnant la parole aux deux camps.
+?! “Should pension funds avoid polluting companies?” Écrivez 120 à 150 mots, en donnant la parole aux deux camps.
 > **Modèle.** The question divides both savers and politicians. Supporters argue that polluting companies are a bad bet: new laws, lawsuits and falling demand may reduce their value. They add that a pension is meant for the future, and that it makes little sense to finance the destruction of that future. Opponents reply that a fund has one duty, which is to pay pensions. If it refuses profitable companies, retired people may receive less, and somebody else will buy the shares anyway. The evidence is inconclusive, as results depend on the period studied. In my view, funds should not sell everything overnight. They can use their votes to push polluters to change, and sell only if nothing happens. Above all, they should tell savers clearly what they are doing. It is, after all, their money.
 > Ce modèle fait 133 mots.
 
@@ -22896,7 +22896,7 @@ La **CSR** est une démarche de l’entreprise. L’**ESG** est une grille pour 
 
 # Derrière l’étiquette | 3
 
-L’étiquette du tablier de Dolly dit “Made in England”. Tobias tire un fil. Coton cultivé au Texas, filé en Inde, teint en Turquie, cousu à Leicester. « My apron has travelled more than I have », dit Dolly, un peu jalouse.
+L’étiquette du tablier de Dolly dit “Made in England”. Tobias tire un fil. Coton cultivé au Texas, filé en Inde, teint en Turquie, cousu à Leicester. “My apron has travelled more than I have”, dit Dolly, un peu jalouse.
 
 ## La chaîne, maillon par maillon
 
@@ -22978,7 +22978,7 @@ Un bon devoir remarque que rompre brutalement peut punir les victimes. Voilà un
 
 # Le devoir de regarder : lois et vigilance | 3
 
-« Is it legal not to know? » demande Louison. Le docteur Hart range ses lunettes. « It used to be. These days, not knowing is becoming rather expensive. »
+“Is it legal not to know?” demande Louison. Le docteur Hart range ses lunettes. “It used to be. These days, not knowing is becoming rather expensive.”
 
 ## Des lois qui obligent à regarder
 
@@ -23031,7 +23031,7 @@ La France a voté dès 2017 une loi sur le **devoir de vigilance**. L’Union eu
 ~ Le goût du poivre
 > Elle “agrees with every single principle”. C’est la méthode qui pose problème.
 
-?! « Should companies be responsible for the actions of their suppliers? » Écrivez 130 à 150 mots.
+?! “Should companies be responsible for the actions of their suppliers?” Écrivez 130 à 150 mots.
 > **Modèle.** A company cannot control every workshop in the world. It may have hundreds of suppliers, who themselves work with hundreds of others. Making it responsible for everything would seem unfair, especially for small firms with few employees. Nevertheless, a brand that enjoys low prices should ask why they are so low. After the Rana Plaza disaster in 2013, nobody could claim that the risks were unknown. Laws such as the Modern Slavery Act 2015 therefore ask large companies to say what they are doing. In my opinion, this is a good start, but reporting is not enough. Large firms, which have power over their suppliers, should be required to act when they find a problem, whereas small ones should receive simple rules and practical help. Responsibility, in short, should grow with size. The more power you have, the harder it is to say that you did not know.
 > Ce modèle fait 148 mots.
 
@@ -23048,7 +23048,7 @@ La France a voté dès 2017 une loi sur le **devoir de vigilance**. L’Union eu
 
 # La chemise à cinq livres | 3
 
-Edwin Hart montre fièrement son achat : une chemise à cinq livres. « A bargain! » Tobias regarde la couture. « Somebody paid the rest of the price », dit-il. Edwin cherche le nom de cette personne sur l’étiquette. Il n’y est pas.
+Edwin Hart montre fièrement son achat : une chemise à cinq livres. “A bargain!” Tobias regarde la couture. “Somebody paid the rest of the price”, dit-il. Edwin cherche le nom de cette personne sur l’étiquette. Il n’y est pas.
 
 ## Aller vite, jeter plus vite encore
 
@@ -23106,7 +23106,7 @@ En 2022, le Royaume-Uni a produit environ 1,45 million de tonnes de textiles usa
 | consumers | buy less, repair, swap |
 | influencers | wear the same dress twice |
 
-?! « Who is responsible for fast fashion: brands or consumers? » Écrivez 120 à 150 mots.
+?! “Who is responsible for fast fashion: brands or consumers?” Écrivez 120 à 150 mots.
 > **Modèle.** Brands clearly bear a large part of the responsibility. They launch thousands of new models, use aggressive advertising and sell clothes that fall apart after a few washes. They also know much more than their customers about the way these clothes are made. Yet nobody is forced to buy a £5 shirt every weekend. Consumers have some power, and each purchase sends a signal. Still, it would be unfair to blame a student or a large family with a small income for choosing low prices. This is why public rules matter. A small tax on throwaway clothes, or a duty to repair and recycle, would change the behaviour of brands far more quickly than speeches about good habits. Responsibility is shared, but it is not shared equally: those who design the system can change it, whereas those who shop in it can only choose from the shelf.
 > Ce modèle fait 147 mots.
 
@@ -23123,7 +23123,7 @@ En 2022, le Royaume-Uni a produit environ 1,45 million de tonnes de textiles usa
 
 # Donner, partager, entreprendre pour les autres | 3
 
-Chaque Noël, Winifred offre une bouilloire à la maison de retraite. Rupert suggère de le faire savoir. Winifred lève un sourcil. « My father used to say that a gift with a photographer is an advertisement. »
+Chaque Noël, Winifred offre une bouilloire à la maison de retraite. Rupert suggère de le faire savoir. Winifred lève un sourcil. “My father used to say that a gift with a photographer is an advertisement.”
 
 ## Du chèque à l’entreprise solidaire
 
@@ -23174,7 +23174,7 @@ Une “**social enterprise**” vend des biens ou des services, comme les autres
 ~ Les clients ne paient pas
 > “A charity gives you a coffee. We teach you how to make one.”
 
-?! « Is philanthropy a good way to reduce inequality? » Écrivez 120 à 150 mots.
+?! “Is philanthropy a good way to reduce inequality?” Écrivez 120 à 150 mots.
 > **Modèle.** Philanthropy can achieve remarkable things. In the United States, Andrew Carnegie paid for more than 2,500 libraries, and private foundations have helped to fight several diseases. Donors can act quickly, take risks and support projects that governments forget. However, philanthropy also raises difficult questions. It allows a few very rich people to decide what matters for everybody else, without any vote. A donor may prefer a new opera house to a repaired school. Gifts can also stop overnight, whereas a hospital needs money every single day. In my opinion, philanthropy should complement public services, not replace them. Fair taxes, decided by citizens, remain the best tool against inequality. Generosity can then add what taxes cannot easily buy: speed, imagination and a personal touch. A society should thank its donors, but it should not have to depend on them.
 > Ce modèle fait 138 mots.
 
@@ -23191,7 +23191,7 @@ Une “**social enterprise**” vend des biens ou des services, comme les autres
 
 # « Ici, on fait comme ça » : la culture d’entreprise | 3
 
-Chez Pemberton, personne ne s’assoit sur la chaise près du radiateur. Louison s’y assoit. Silence. « It is Overdraft’s », murmure Dolly. Aucun règlement ne le dit. C’est cela, une culture d’entreprise : ce que tout le monde sait et que personne n’écrit.
+Chez Pemberton, personne ne s’assoit sur la chaise près du radiateur. Louison s’y assoit. Silence. “It is Overdraft’s”, murmure Dolly. Aucun règlement ne le dit. C’est cela, une culture d’entreprise : ce que tout le monde sait et que personne n’écrit.
 
 ## La partie cachée
 
@@ -23244,9 +23244,9 @@ On cite souvent une phrase : “**Culture eats strategy for breakfast**.” La c
 
 | Situation | Royaume-Uni | États-Unis |
 | une critique | très enrobée | plus directe, après un compliment |
-| « not bad » | souvent un vrai compliment | un peu déçu |
-| « with all due respect » | attention, désaccord | attention, désaccord |
-| « quite good » | assez bien, sans plus | très bien |
+| “not bad” | souvent un vrai compliment | un peu déçu |
+| “with all due respect” | attention, désaccord | attention, désaccord |
+| “quite good” | assez bien, sans plus | très bien |
 
 Quand un Anglais dit “**That is an interesting idea**”, l’idée est peut-être enterrée. Quand il dit “I might join you later”, il ne viendra pas.
 
@@ -23255,7 +23255,7 @@ Quand un Anglais dit “**That is an interesting idea**”, l’idée est peut-�
 > 2. Nobody dares to disagree with the boss.
 > 3. A merger fails when the two cultures clash.
 
-?! « What makes a good workplace? » Écrivez 100 à 120 mots.
+?! “What makes a good workplace?” Écrivez 100 à 120 mots.
 > **Modèle.** A good workplace is not necessarily a beautiful one. Of course, natural light, silence and decent coffee help. What matters most, however, is the way people treat each other. In a healthy company, employees can ask a question without looking foolish, and they can admit a mistake without being afraid. Managers say thank you, and they also explain their decisions. Fair pay and predictable hours are essential too, because nobody can be enthusiastic when they are worried about the rent. By contrast, a ping-pong table does not compensate for a boss who shouts. I would choose a small, shabby office with honest colleagues over a glass tower where everybody whispers.
 > Ce modèle fait 110 mots.
 
@@ -23266,7 +23266,7 @@ Quand un Anglais dit “**That is an interesting idea**”, l’idée est peut-�
 
 # Commander, convaincre, faire confiance | 3
 
-Rupert veut savoir pourquoi le rapport est en retard. Il passe toutes les dix minutes. Le rapport prend donc encore plus de retard. « Shall we tell him? » demande Louison. « He asked us to put it in a report », répond Priya.
+Rupert veut savoir pourquoi le rapport est en retard. Il passe toutes les dix minutes. Le rapport prend donc encore plus de retard. “Shall we tell him?” demande Louison. “He asked us to put it in a report”, répond Priya.
 
 ## Quatre façons de diriger
 
@@ -23345,7 +23345,7 @@ On oppose souvent les deux. Le “manager” organise, planifie, contrôle. Le �
 
 # Pourquoi se lever le lundi ? La motivation | 3
 
-Rupert colle une affiche : « Employee of the Month ». Premier gagnant : Overdraft, élu à l’unanimité. « He is always here, never complains, and brings his own lunch », lit Dolly. L’affiche disparaît le lendemain. La question, elle, reste.
+Rupert colle une affiche : “Employee of the Month”. Premier gagnant : Overdraft, élu à l’unanimité. “He is always here, never complains, and brings his own lunch”, lit Dolly. L’affiche disparaît le lendemain. La question, elle, reste.
 
 ## L’argent, et puis ?
 
@@ -23399,7 +23399,7 @@ Dans les grandes enquêtes internationales, seul un salarié sur cinq environ se
 ~ Ils remplaçaient les salaires
 > “One precise sentence.” Un merci précis vaut mieux qu’un bravo général.
 
-?! « Is money the best way to motivate employees? » Écrivez 120 à 150 mots.
+?! “Is money the best way to motivate employees?” Écrivez 120 à 150 mots.
 > **Modèle.** Money obviously matters. People work first of all to pay their rent and feed their families, and an unfair salary quickly destroys goodwill. A company that offers cakes instead of a pay rise will not keep its staff for long. However, once people earn enough to live decently, more money does not always mean more energy. The psychologist Frederick Herzberg noted that a good salary prevents anger rather than creating enthusiasm. What makes people proud is success, learning and recognition. In addition, big bonuses can have harmful effects: they may push salespeople to lie, or colleagues to compete instead of helping each other. I would therefore argue that fair pay is the foundation of motivation, but not the whole house. Employers should pay properly first, and then offer what cannot be printed on a payslip: trust, progress and a sincere thank you.
 > Ce modèle fait 142 mots.
 
@@ -23416,7 +23416,7 @@ Dans les grandes enquêtes internationales, seul un salarié sur cinq environ se
 
 # Horaires : la semaine de quatre jours | 3
 
-Imogen propose un essai : quatre jours de travail, payés cinq. Rupert avale son thé de travers. « And on Friday, who answers the phone? » Tout le monde regarde Overdraft. Il est déjà en semaine de zéro jour.
+Imogen propose un essai : quatre jours de travail, payés cinq. Rupert avale son thé de travers. “And on Friday, who answers the phone?” Tout le monde regarde Overdraft. Il est déjà en semaine de zéro jour.
 
 ## Les mots du temps
 
@@ -23468,7 +23468,7 @@ Une copie prudente ajoute une limite : ces entreprises étaient **volontaires**.
 ~ Les réunions durent plus longtemps
 > “A free Friday is easy to give to people who type.” Un argument de justice sociale, rare dans les copies.
 
-?! « Would you support a four-day week in your company? » Écrivez 120 à 150 mots.
+?! “Would you support a four-day week in your company?” Écrivez 120 à 150 mots.
 > **Modèle.** The four-day week is an attractive idea. When 61 British companies tested it in 2022, most of them decided to continue, and employees said that they felt less exhausted. A shorter week also forces firms to ask a healthy question: which meetings are really useful? However, I would be careful before applying it everywhere. The companies in this trial had volunteered, so their success does not prove that every business can do the same. A nurse, a driver or a factory worker cannot simply work faster on Thursday. Unless more people are hired, somebody has to do the missing hours. If I ran a company, I would start with a six-month trial, measure the results honestly and discuss them with all the staff, including those who do not work at a desk. A free Friday should not become the privilege of those who already have the most comfortable jobs.
 > Ce modèle fait 149 mots.
 
@@ -23486,7 +23486,7 @@ Une copie prudente ajoute une limite : ces entreprises étaient **volontaires**.
 
 # Au bureau, à la maison, entre les deux | 3
 
-Visioconférence du mardi. Rupert parle dix minutes, micro coupé. Personne n’ose le lui dire. « You are on mute », écrit enfin Priya. Il recommence tout. C’est moins bien. Le travail à distance a créé de nouveaux silences.
+Visioconférence du mardi. Rupert parle dix minutes, micro coupé. Personne n’ose le lui dire. “You are on mute”, écrit enfin Priya. Il recommence tout. C’est moins bien. Le travail à distance a créé de nouveaux silences.
 
 ## Trois manières de travailler
 
@@ -23553,7 +23553,7 @@ Depuis 2023, plusieurs grands groupes américains ont exigé un retour au bureau
 > Thank you for your cooperation.
 > Ce modèle fait 118 mots.
 
-?! « Does working from home make us lonely? » Donnez votre avis en 100 à 120 mots.
+?! “Does working from home make us lonely?” Donnez votre avis en 100 à 120 mots.
 > **Modèle.** Working from home saves time and money, and many people concentrate better without colleagues around them. Parents can also have dinner with their children instead of sitting on a train. Nevertheless, there is a hidden price. A video call is useful for sharing information, but it rarely creates friendship. Jokes, advice and small acts of kindness tend to happen between two meetings, near the coffee machine. People who live alone may go a whole day without hearing a real voice. In my view, the answer is balance rather than nostalgia. Two or three days together, with real conversations instead of silent screens, seem enough to keep a team alive and its members sane.
 > Ce modèle fait 113 mots.
 
@@ -23565,7 +23565,7 @@ Depuis 2023, plusieurs grands groupes américains ont exigé un retour au bureau
 
 # Contrats : de la vie entière à l’heure près | 3
 
-Le cousin de Dolly livre des repas à vélo. Il n’a ni patron, ni bureau, ni salaire fixe. « I am my own boss », dit-il. Puis son téléphone sonne : une application lui donne deux minutes pour accepter une course. « Well, almost. »
+Le cousin de Dolly livre des repas à vélo. Il n’a ni patron, ni bureau, ni salaire fixe. “I am my own boss”, dit-il. Puis son téléphone sonne : une application lui donne deux minutes pour accepter une course. “Well, almost.”
 
 ## Du plus stable au plus fragile
 
@@ -23616,7 +23616,7 @@ En février 2021, la **Cour suprême** britannique a jugé que des chauffeurs d�
 ~ Quitter l’application
 > La porte ouverte : l’accès facile au travail. Le toit : la protection sociale. Expliquer une image rapporte des points.
 
-?! « Is the gig economy an opportunity or a trap for young workers? » Écrivez 130 à 150 mots.
+?! “Is the gig economy an opportunity or a trap for young workers?” Écrivez 130 à 150 mots.
 > **Modèle.** For a student, delivering meals can be a real opportunity. There is no interview, no timetable and no boss looking over your shoulder. You can work on Friday night and revise on Saturday morning. The gig economy also helps people who are often rejected elsewhere, such as newcomers who do not speak the language well. However, this freedom has a price. Gig workers usually have no guaranteed income and no sick pay, and an app can stop sending them orders without explanation. What is acceptable for a few months may become a trap after a few years, when you want to rent a flat or start a family. I believe that the solution is not to ban these jobs but to protect the people who do them. In 2021, the UK Supreme Court gave Uber drivers the right to a minimum wage. It was a step in the right direction.
 > Ce modèle fait 150 mots.
 
@@ -23634,7 +23634,7 @@ En février 2021, la **Cour suprême** britannique a jugé que des chauffeurs d�
 
 # Combien vaut une heure ? Salaires et écarts | 3
 
-Deux affiches côte à côte au pub : « Cook wanted, £13 an hour » et « Cook wanted, competitive salary ». Dolly traduit la seconde pour Louison. « Competitive means they would rather not say. »
+Deux affiches côte à côte au pub : “Cook wanted, £13 an hour” et “Cook wanted, competitive salary”. Dolly traduit la seconde pour Louison. “Competitive means they would rather not say.”
 
 ## Le vocabulaire de la paie
 
@@ -23690,7 +23690,7 @@ En avril 2026, l’écart de salaire horaire médian au Royaume-Uni était de **
 ~ Ellen a refusé un poste
 > “No law was broken.” L’écart se construit pas à pas.
 
-?! « How can companies reduce the gender pay gap? » Écrivez 130 à 150 mots.
+?! “How can companies reduce the gender pay gap?” Écrivez 130 à 150 mots.
 > **Modèle.** The first step is to measure the gap honestly. In the United Kingdom, companies with at least 250 employees have had to publish their figures since 2017, and nobody likes to be last in the class. However, publishing is not enough. In April 2026, the gap was still 12.3 per cent for all employees, mainly because many women work part-time in badly paid jobs. Firms should therefore look at the moments when careers separate. They could offer senior positions on a part-time basis, encourage fathers to take longer leave, and check that people who come back after a birth are offered interesting projects. Clear salary scales would also help, as those who dare not negotiate are often the ones who lose. None of these measures is expensive. What they require is attention, year after year, and leaders who are ready to be judged on the results.
 > Ce modèle fait 146 mots.
 
@@ -23708,7 +23708,7 @@ En avril 2026, l’écart de salaire horaire médian au Royaume-Uni était de **
 
 # Recruter : CV, entretien et poignée de main | 3
 
-Imogen reçoit 140 candidatures pour un poste. L’une est écrite au dos d’un menu. Une autre commence par « Dear Sir or Madman ». Louison relit aussitôt sa propre lettre, rangée dans un tiroir, avec une sueur froide.
+Imogen reçoit 140 candidatures pour un poste. L’une est écrite au dos d’un menu. Une autre commence par “Dear Sir or Madman”. Louison relit aussitôt sa propre lettre, rangée dans un tiroir, avec une sueur froide.
 
 ## Du besoin au premier jour
 
@@ -23736,8 +23736,8 @@ Au Royaume-Uni et aux États-Unis, on ne met **ni photo, ni âge, ni situation d
 
 | À faire | À éviter |
 | deux pages au plus, une seule aux États-Unis | une photo souriante |
-| des verbes d’action : led, created, reduced | « I am a perfectionist » |
-| des résultats chiffrés | « good level in English » |
+| des verbes d’action : led, created, reduced | “I am a perfectionist” |
+| des résultats chiffrés | “good level in English” |
 | le nom des diplômes traduit | des sigles français |
 
 ? Quelle ligne de CV est la plus convaincante ?
@@ -23777,7 +23777,7 @@ Au Royaume-Uni et aux États-Unis, on ne met **ni photo, ni âge, ni situation d
 > To apply, please send your CV and a short letter to Imogen Hale by 30 April 2027.
 > Ce modèle fait 104 mots.
 
-?! « Should companies use artificial intelligence to choose candidates? » Écrivez 100 à 120 mots.
+?! “Should companies use artificial intelligence to choose candidates?” Écrivez 100 à 120 mots.
 > **Modèle.** When a firm receives thousands of applications, software can save a great deal of time. It never gets tired, and it treats the first letter and the last in the same way. However, a program learns from the past. If a company has mainly hired men for thirty years, the machine may conclude that men are better, and nobody will notice. Moreover, unusual candidates, who often bring fresh ideas, rarely use the expected keywords. In my opinion, AI can help to sort simple information, such as a required licence, but a human being should always make the final decision and be able to explain it. Being rejected is unpleasant. Being rejected by a machine without any reason is worse.
 > Ce modèle fait 119 mots.
 
@@ -23789,7 +23789,7 @@ Au Royaume-Uni et aux États-Unis, on ne met **ni photo, ni âge, ni situation d
 
 # Tous différents, tous à table : la diversité | 3
 
-Photo de groupe pour le site : huit hommes en costume gris devant une bouilloire. Imogen demande : « Do you notice anything? » Rupert regarde longtemps. « The kettle is crooked? »
+Photo de groupe pour le site : huit hommes en costume gris devant une bouilloire. Imogen demande : “Do you notice anything?” Rupert regarde longtemps. “The kettle is crooked?”
 
 ## Trois mots, trois idées
 
@@ -23842,7 +23842,7 @@ Au Royaume-Uni, l’**Equality Act 2010** reste la base. Dans les conseils des 3
 ~ Il ne sert qu’aux hommes
 > “A person who has been chosen fairly must also be welcomed fairly.”
 
-?! « Are quotas a good way to promote diversity? » Écrivez 130 à 150 mots, en restant nuancé.
+?! “Are quotas a good way to promote diversity?” Écrivez 130 à 150 mots, en restant nuancé.
 > **Modèle.** Quotas have one great advantage: they work quickly. When a country requires a certain share of women on company boards, the figures change within a few years, whereas goodwill alone may take half a century. Quotas also force recruiters to look beyond their usual friends, and they discover talented people who had always been there. However, this solution has drawbacks. Those who are appointed may be suspected of owing their job to a rule rather than to their skills, which is both unfair and unpleasant. Besides, changing the board does not always change the workshop. In Britain, women hold 43 per cent of the seats on the boards of the largest companies, but only 8 per cent of these firms are led by a woman. I would say that quotas can open a door that has been closed for too long. They should remain temporary, and come with proper training.
 > Ce modèle fait 150 mots.
 
@@ -23859,7 +23859,7 @@ Au Royaume-Uni, l’**Equality Act 2010** reste la base. Dans les conseils des 3
 
 # Parler d’une seule voix : les syndicats | 3
 
-Gareth Llewellyn a une voix de basse et un carnet rouge. Il représente les ouvriers depuis vingt-six ans. Rupert et lui se disputent chaque mois, puis regardent le rugby ensemble. « We are on opposite sides of the table », explique Gareth, « but it is the same table. »
+Gareth Llewellyn a une voix de basse et un carnet rouge. Il représente les ouvriers depuis vingt-six ans. Rupert et lui se disputent chaque mois, puis regardent le rugby ensemble. “We are on opposite sides of the table”, explique Gareth, “but it is the same table.”
 
 ## Les mots du dialogue social
 
@@ -23905,7 +23905,7 @@ Au XXe siècle, les syndicats britanniques deviennent très puissants. Dans les 
 ~ Les avocats soutiennent les salariés
 > “Has the tide turned? Not yet.”
 
-?! « Do we still need trade unions in the 21st century? » Écrivez 130 à 150 mots.
+?! “Do we still need trade unions in the 21st century?” Écrivez 130 à 150 mots.
 > **Modèle.** Some think that trade unions belong to the past. Factories have closed, laws protect employees, and many young graduates prefer to negotiate alone. The figures seem to confirm this view: only 22 per cent of British employees and 10 per cent of American workers are union members today. However, new jobs have created new problems. A delivery rider who is managed by an app has nobody to talk to, and a cleaner on a zero-hours contract will rarely dare to complain. For them, speaking with one voice remains the only way to be heard. Unions must nevertheless adapt. They should use modern tools, welcome freelancers and accept that not every disagreement requires a strike. In my opinion, a company also has something to gain, since a clear agreement with an honest representative is better than silent anger. The table is still useful, even if the people around it have changed.
 > Ce modèle fait 150 mots.
 
@@ -23922,7 +23922,7 @@ Au XXe siècle, les syndicats britanniques deviennent très puissants. Dans les 
 
 # La grève, puis la poignée de main | 3
 
-Un matin, un piquet devant l’usine. Il pleut. Winifred sort avec une bouilloire et douze tasses. « You may be on strike », dit-elle à Gareth, « but nobody at my gate goes without tea. » Rupert soupire. On négocie mieux au chaud.
+Un matin, un piquet devant l’usine. Il pleut. Winifred sort avec une bouilloire et douze tasses. “You may be on strike”, dit-elle à Gareth, “but nobody at my gate goes without tea.” Rupert soupire. On négocie mieux au chaud.
 
 ## Quand on ne s’entend plus
 
@@ -24004,7 +24004,7 @@ Une bonne négociation cherche les **intérêts** derrière les **positions**. P
 
 # Quand le travail fait mal : stress et burn-out | 3
 
-Priya répond à un courriel à 23 h 40, puis à 5 h 50. Dolly pose une tasse devant elle, sans un mot, et ferme l’ordinateur. « The e-mails will still be there tomorrow, dear. Will you? »
+Priya répond à un courriel à 23 h 40, puis à 5 h 50. Dolly pose une tasse devant elle, sans un mot, et ferme l’ordinateur. “The e-mails will still be there tomorrow, dear. Will you?”
 
 ## Les mots de la fatigue
 
@@ -24068,7 +24068,7 @@ Un remède qui change le **travail** vaut mieux qu’un remède qui change la **
 > Louison
 > Ce modèle fait 92 mots.
 
-?! « Whose job is it to prevent burnout: the company’s or the employee’s? » Écrivez 110 à 130 mots.
+?! “Whose job is it to prevent burnout: the company’s or the employee’s?” Écrivez 110 à 130 mots.
 > **Modèle.** Employees can obviously do something to protect themselves. They can switch off their phones in the evening, take their holidays and say no from time to time. But this advice is easier to give than to follow. It takes a great deal of courage to refuse a task when your contract ends in June. The main responsibility therefore lies with the employer, who decides on the workload, the staff and the deadlines. A breathing app will not help someone who is doing three jobs. Managers should be trained to spot the first signs, such as unusual mistakes or messages sent at midnight, and they should have the power to remove tasks. Preventing burnout is also good business: replacing an exhausted expert costs far more than listening to one in time.
 > Ce modèle fait 130 mots.
 
@@ -24080,7 +24080,7 @@ Un remède qui change le **travail** vaut mieux qu’un remède qui change la **
 
 # Quatre générations autour d’une bouilloire | 3
 
-Winifred a 81 ans. Le stagiaire en a 17. Elle écrit au stylo-plume, il parle à son téléphone. Ce matin, il lui a appris à envoyer un cœur. Elle lui a appris à lire un bilan. « Fair exchange », dit-elle, en envoyant onze cœurs à la banque.
+Winifred a 81 ans. Le stagiaire en a 17. Elle écrit au stylo-plume, il parle à son téléphone. Ce matin, il lui a appris à envoyer un cœur. Elle lui a appris à lire un bilan. “Fair exchange”, dit-elle, en envoyant onze cœurs à la banque.
 
 ## Des étiquettes à manier avec prudence
 
@@ -24131,7 +24131,7 @@ Au Royaume-Uni, l’âge de la pension d’État passe de 66 à **67 ans** entre
 ~ Les lunettes ne servent à rien
 > “Employers often fear that older recruits will be slow, expensive or stubborn.” Puis les faits le contredisent.
 
-?! « Working with several generations is a strength for a company. » Commentez en 120 à 140 mots.
+?! “Working with several generations is a strength for a company.” Commentez en 120 à 140 mots.
 > **Modèle.** Having several generations under one roof can be a real strength. Older employees know the customers, the machines and the mistakes that should not be repeated. Younger ones often bring new tools and ask questions that nobody dares to ask any more. When they work together, knowledge travels in both directions, as Barry and his young trainer discovered. However, this does not happen by magic. If each group stays in its corner, stereotypes grow quickly: the young are said to be lazy, and the old are said to be slow. Managers therefore need to mix the teams, organise mentoring and offer training at every age. We should also remember that people of the same age can be very different. A company that sees individuals rather than generations will probably get the best out of both.
 > Ce modèle fait 135 mots.
 
@@ -24153,7 +24153,7 @@ Tobias a découpé un dessin dans le journal et l’a collé sur la machine à c
 
 ## Le dessin, décrit
 
-!exemple [Un dessin imaginaire de « The Saltmere Herald », mars 2027] Une immense vague de papiers s’élève au-dessus d’un petit bureau. Un employé, les cheveux en l’air, s’accroche à son clavier. Devant lui, une femme en tailleur, sèche et souriante, tient un ballon de plage. Sur le ballon, on lit “WELL-BEING”. Dans sa bulle : “Good news! You can play with it after 8 p.m.” Au mur, une affiche : “WE CARE”.
+!exemple [Un dessin imaginaire de “The Saltmere Herald”, mars 2027] Une immense vague de papiers s’élève au-dessus d’un petit bureau. Un employé, les cheveux en l’air, s’accroche à son clavier. Devant lui, une femme en tailleur, sèche et souriante, tient un ballon de plage. Sur le ballon, on lit “WELL-BEING”. Dans sa bulle : “Good news! You can play with it after 8 p.m.” Au mur, une affiche : “WE CARE”.
 
 ## Quatre marches pour commenter un dessin
 
@@ -24279,7 +24279,7 @@ Une bonne différence est **visible**, **utile** et **difficile à copier**. Une
 > 3. We have a 12 per cent market share.
 > 4. Their competitive advantage is fast service.
 
-?! « Is it better to be cheaper or to be different? » Écrivez 100 à 120 mots.
+?! “Is it better to be cheaper or to be different?” Écrivez 100 à 120 mots.
 > **Modèle.** Being the cheapest is a simple message, and it attracts many customers, especially when money is tight. However, it is a dangerous race. There will always be a larger competitor who can cut prices further, and small margins leave little room for good wages or new ideas. Being different protects a company better. The barber in Leeds who sells silence charges more than his neighbours, yet people wait three weeks for an appointment. Of course, a difference must be useful, and customers must understand it at once. In my opinion, small firms should therefore avoid price wars. They cannot win by being cheap, but they can win by being the only one of their kind.
 > Ce modèle fait 115 mots.
 
@@ -24292,7 +24292,7 @@ Une bonne différence est **visible**, **utile** et **difficile à copier**. Une
 
 # Fixer un prix, raconter une valeur | 4
 
-Rupert veut vendre l’Aurora 49,99 livres. « Why not fifty? » demande Louison. « Because of the penny », répond-il. « Nobody buys the penny. Everybody buys the forty-nine. »
+Rupert veut vendre l’Aurora 49,99 livres. “Why not fifty?” demande Louison. “Because of the penny”, répond-il. “Nobody buys the penny. Everybody buys the forty-nine.”
 
 ## Les mots du prix
 
@@ -24372,7 +24372,7 @@ Avec le “**dynamic pricing**”, un billet d’avion change de prix dix fois p
 
 # La marque, une promesse avec un visage | 4
 
-Un designer propose à Winifred un nouveau logo : un cercle gris. « It is modern », dit-il. « It is a plate », répond Winifred. L’ancien logo montre une bouilloire qui fume. Il restera jusqu’en 2090.
+Un designer propose à Winifred un nouveau logo : un cercle gris. “It is modern”, dit-il. “It is a plate”, répond Winifred. L’ancien logo montre une bouilloire qui fume. Il restera jusqu’en 2090.
 
 ## Ce qu’est une marque
 
@@ -24427,7 +24427,7 @@ En 2010, une grande chaîne américaine de vêtements, Gap, a changé son logo. 
 | crue ? | Do they trust what it says? |
 | suivie ? | Do they come back? |
 
-?! « Why do people pay more for a famous brand? » Écrivez 100 à 120 mots.
+?! “Why do people pay more for a famous brand?” Écrivez 100 à 120 mots.
 > **Modèle.** Two T-shirts may come from the same factory and yet cost £8 and £80. The first reason is trust: a well-known name reassures buyers, who expect good quality and a real after-sales service. The second reason is social. Wearing a certain logo tells others who we are, or who we would like to be. Brands understand this perfectly and sell stories as much as objects. There is nothing wrong with paying for pleasure. However, the price does not always reflect the quality, and some teenagers feel excluded because they cannot afford the right shoes. In my view, a sensible customer should ask one question before paying: would I still want it if the logo disappeared?
 > Ce modèle fait 115 mots.
 
@@ -24445,7 +24445,7 @@ En 2010, une grande chaîne américaine de vêtements, Gap, a changé son logo. 
 
 # La publicité, ou l’art de se faire remarquer | 4
 
-Hank a loué un panneau géant au bord de l’autoroute : « KETTLES. BIG ONES. » Les ventes doublent. Rupert, qui a payé une agence six mois, étudie la photo en silence.
+Hank a loué un panneau géant au bord de l’autoroute : “KETTLES. BIG ONES.” Les ventes doublent. Rupert, qui a payé une agence six mois, étudie la photo en silence.
 
 ## Les mots du métier
 
@@ -24506,7 +24506,7 @@ Au Royaume-Uni, l’**Advertising Standards Authority** (ASA) vérifie que les a
 > **Modèle.** Does your kettle ever sing to you? Ours does. The new Aurora boils one cup of water in only forty seconds and uses 20 per cent less electricity than our 2020 model. It is made in Saltmere, by people who will also repair it for the next ten years. Imagine Sunday morning, a warm kitchen and a small red friend that hums. Order yours before Friday on our website, and delivery is free.
 > Ce modèle fait 73 mots.
 
-?! « Should advertising to children be banned? » Écrivez 110 à 130 mots.
+?! “Should advertising to children be banned?” Écrivez 110 à 130 mots.
 > **Modèle.** Young children do not always understand that an advert is trying to sell them something. A cartoon tiger on a box of cereal looks like a friend, not like a salesman. Companies know this, and they also know that a tired parent often gives in at the checkout. For these reasons, many people would like to ban all advertising to children. However, a total ban would be difficult to apply, since children now watch videos made for everyone. It might also deprive some good programmes of money. I would suggest a middle way: a strict ban on unhealthy food and on hidden adverts in games, combined with lessons at school. Learning to ask “Who paid for this?” is a skill that lasts a lifetime.
 > Ce modèle fait 124 mots.
 
@@ -24518,7 +24518,7 @@ Au Royaume-Uni, l’**Advertising Standards Authority** (ASA) vérifie que les a
 
 # Le voisin, l’ami et l’influenceuse | 4
 
-Une vidéo d’Overdraft endormi sur une bouilloire atteint deux millions de vues. Rupert convoque une réunion : « Can he do it again on Thursday? » Imogen consulte le chat. Il dort. C’est peut-être un oui.
+Une vidéo d’Overdraft endormi sur une bouilloire atteint deux millions de vues. Rupert convoque une réunion : “Can he do it again on Thursday?” Imogen consulte le chat. Il dort. C’est peut-être un oui.
 
 ## Du bouche-à-oreille au téléphone
 
@@ -24579,7 +24579,7 @@ Depuis avril 2025, le droit britannique interdit expressément de publier ou de 
 | la même date | twenty reviews in one hour |
 | aucun détail vécu | nothing about real use |
 
-?! « Can we trust influencers? » Écrivez 110 à 130 mots.
+?! “Can we trust influencers?” Écrivez 110 à 130 mots.
 > **Modèle.** Influencers often seem closer to us than traditional advertising. They show their kitchens, their mistakes and their children, and we end up thinking of them as friends. A sincere person who really tests products can be very useful, especially for small brands that cannot afford television. However, many influencers live on paid partnerships. Even when the word “ad” appears on the screen, young followers do not always see it, and few creators criticise the company that pays their rent. I would therefore trust some of them, but not all, and never blindly. A good sign is an influencer who sometimes says no. Before buying anything, we should also look at independent reviews, wait one night and ask ourselves whether we needed it yesterday.
 > Ce modèle fait 123 mots.
 
@@ -24593,11 +24593,11 @@ Depuis avril 2025, le droit britannique interdit expressément de publier ou de 
 = Endorsement : soutien public d’une personne connue à un produit.
 = To go viral : se répandre très vite sur les réseaux.
 
-!retenir Word of mouth, influencer, followers, paid partnership. Une critique honnête rend le compliment crédible. Faux avis : interdits au Royaume-Uni depuis avril 2025. Jamais « medias » en anglais.
+!retenir Word of mouth, influencer, followers, paid partnership. Une critique honnête rend le compliment crédible. Faux avis : interdits au Royaume-Uni depuis avril 2025. Jamais “medias” en anglais.
 
 # Connaître ses clients avant de leur parler | 4
 
-Rupert croit savoir qui achète ses bouilloires : « Housewives, aged fifty. » Priya ouvre le fichier. Première catégorie : des étudiants. Deuxième : des musiciens. « Musicians? » « It hums in B flat », lit-elle.
+Rupert croit savoir qui achète ses bouilloires : “Housewives, aged fifty.” Priya ouvre le fichier. Première catégorie : des étudiants. Deuxième : des musiciens. “Musicians?” “It hums in B flat”, lit-elle.
 
 ## Demander, observer, compter
 
@@ -24668,7 +24668,7 @@ Rupert croit savoir qui achète ses bouilloires : « Housewives, aged fifty. » 
 
 # Quand ça brûle : parler dans la tempête | 4
 
-Un lundi, une bouilloire Aurora siffle trop fort et fend une vitrine à Bath. Personne n’est blessé. La vidéo a déjà un titre : « Killer Kettle ». Rupert veut attendre. Winifred enfile son manteau. « We shall say it before they do. »
+Un lundi, une bouilloire Aurora siffle trop fort et fend une vitrine à Bath. Personne n’est blessé. La vidéo a déjà un titre : “Killer Kettle”. Rupert veut attendre. Winifred enfile son manteau. “We shall say it before they do.”
 
 ## Le modèle de 1982
 
@@ -24730,7 +24730,7 @@ Un lundi, une bouilloire Aurora siffle trop fort et fend une vitrine à Bath. Pe
 > Rupert Ashdown
 > Ce modèle fait 105 mots.
 
-?! « Honesty is the best policy in a crisis. » Commentez en 100 à 120 mots.
+?! “Honesty is the best policy in a crisis.” Commentez en 100 à 120 mots.
 > **Modèle.** When something goes wrong, the first instinct of many companies is to keep silent. Lawyers advise caution, and managers hope that the story will disappear. It rarely does. In the age of social media, a customer’s video travels faster than any press release. If a company hides the truth, it will be judged twice: once for the mistake and once for the lie. In 1982, Johnson & Johnson withdrew 31 million bottles of Tylenol, although it was not guilty, and its customers came back. Honesty has a cost, since it may lead to refunds or lawsuits. Yet trust is even more expensive to rebuild. Speaking early, clearly and without excuses remains the wisest choice.
 > Ce modèle fait 114 mots.
 
@@ -24742,7 +24742,7 @@ Un lundi, une bouilloire Aurora siffle trop fort et fend une vitrine à Bath. Pe
 
 # Inventer : de l’étincelle à l’étagère | 4
 
-Hugo, l’ingénieur, a mis au point une bouilloire qui prépare aussi les œufs. Le thé a un goût d’œuf. « Innovation is not an idea », dit Priya en reposant sa tasse. « It is an idea that somebody wants to buy twice. »
+Hugo, l’ingénieur, a mis au point une bouilloire qui prépare aussi les œufs. Le thé a un goût d’œuf. “Innovation is not an idea”, dit Priya en reposant sa tasse. “It is an idea that somebody wants to buy twice.”
 
 ## Invention ou innovation ?
 
@@ -24799,7 +24799,7 @@ L’exemple le plus connu reste **Kodak**. En 1975, un jeune ingénieur de la ma
 
 “**A double-edged sword**” est la formule idéale pour introduire un “however”.
 
-?! « Does innovation always mean progress? » Écrivez 120 à 140 mots.
+?! “Does innovation always mean progress?” Écrivez 120 à 140 mots.
 > **Modèle.** Innovation has changed our lives for the better in countless ways. Vaccines, washing machines and railways have saved lives, time and energy. Without risk-takers, we would still be reading by candlelight. However, new does not automatically mean better. Some innovations only create needs that nobody had, such as a fridge that sends messages. Others are a double-edged sword: social media connects families across the world, but it also spreads lies and anxiety. In addition, as Schumpeter explained in 1942, each innovation destroys old jobs, and the people who lose them are rarely those who get the new ones. I would say that innovation becomes progress when it answers a real need and when society helps those who pay the price. An invention is only a tool. What matters is the hand that holds it.
 > Ce modèle fait 134 mots.
 
@@ -24818,7 +24818,7 @@ L’exemple le plus connu reste **Kodak**. En 1975, un jeune ingénieur de la ma
 
 # Protéger ses idées | 4
 
-Hank découvre au marché de Columbus une “Penderton Kettle”, à neuf dollars. Même forme, même couleur, un « d » en trop. Elle fond au premier usage. « I would sue them », dit-il, « but they seem to be based in a parking lot. »
+Hank découvre au marché de Columbus une “Penderton Kettle”, à neuf dollars. Même forme, même couleur, un « d » en trop. Elle fond au premier usage. “I would sue them”, dit-il, “but they seem to be based in a parking lot.”
 
 ## Quatre protections
 
@@ -24882,7 +24882,7 @@ Hank découvre au marché de Columbus une “Penderton Kettle”, à neuf dollar
 > Finance Director
 > Ce modèle fait 92 mots.
 
-?! « Do patents encourage innovation or slow it down? » Écrivez 100 à 120 mots.
+?! “Do patents encourage innovation or slow it down?” Écrivez 100 à 120 mots.
 > **Modèle.** Patents were invented to reward creators. Without them, a rival could copy a new medicine in a few weeks, and nobody would pay for ten years of research. In exchange for protection, inventors must publish their idea, so that others can learn from it. However, the system has weaknesses. Some large firms file hundreds of patents simply to block their competitors, and small inventors can rarely afford a trial. Meanwhile, patients may wait years for a cheaper generic drug. On balance, I believe that patents encourage innovation, provided that they are granted for real inventions only and that they end on time. A wall should protect the garden, not the whole valley.
 > Ce modèle fait 112 mots.
 
@@ -24895,7 +24895,7 @@ Hank découvre au marché de Columbus une “Penderton Kettle”, à neuf dollar
 
 # Du magasin au clic | 4
 
-La grande rue de Saltmere avait vingt-six boutiques en 2000. Il en reste onze, dont quatre vendent des cigarettes électroniques. Dolly y fait ses courses quand même. « The website never asks about my knee. »
+La grande rue de Saltmere avait vingt-six boutiques en 2000. Il en reste onze, dont quatre vendent des cigarettes électroniques. Dolly y fait ses courses quand même. “The website never asks about my knee.”
 
 ## Acheter sans bouger
 
@@ -24958,7 +24958,7 @@ Fin 2008, la chaîne **Woolworths** a fait faillite au Royaume-Uni. Plus de 800 
 
 “**Showrooming**” : on essaie en magasin, puis on achète en ligne, moins cher. Les libraires connaissent bien.
 
-?! « Is online shopping killing our town centres? » Écrivez 120 à 140 mots.
+?! “Is online shopping killing our town centres?” Écrivez 120 à 140 mots.
 > **Modèle.** Walking through many British towns, one sees empty windows where there used to be butchers, bookshops and shoe shops. Online shopping is partly responsible. It is quick, it is open at midnight, and prices are often lower because a warehouse costs less than a shop in the centre. However, the internet is not the only cause. High rents, expensive parking and large shopping centres had already weakened the High Street long before. Some shops also resist remarkably well: hairdressers, cafés and repair shops offer something that no website can deliver. In my opinion, town centres will survive if they become places to meet rather than simply places to buy. Local councils could help by lowering rents and planting a few trees. As customers, we vote as well, every time we choose between a click and a walk.
 > Ce modèle fait 137 mots.
 
@@ -24976,7 +24976,7 @@ Fin 2008, la chaîne **Woolworths** a fait faillite au Royaume-Uni. Plus de 800 
 
 # L’attention est la monnaie | 4
 
-Rupert pose son téléphone à 20 heures pour « cinq minutes ». Il le repose à 23 h 10. Il a vu quarante recettes, un combat de homards et un ancien collègue déguisé en radis. « I only wanted the weather. »
+Rupert pose son téléphone à 20 heures pour « cinq minutes ». Il le repose à 23 h 10. Il a vu quarante recettes, un combat de homards et un ancien collègue déguisé en radis. “I only wanted the weather.”
 
 ## Le client ou le produit ?
 
@@ -25024,7 +25024,7 @@ Depuis le 10 décembre 2025, l’**Australie** interdit les principaux réseaux 
 ~ Il préfère les cabines
 > “It would be wrong to blame a telephone for every sad teenager.”
 
-?! « Should social media be banned for under-16s? » Écrivez 130 à 150 mots.
+?! “Should social media be banned for under-16s?” Écrivez 130 à 150 mots.
 > **Modèle.** Since December 2025, Australia has banned the main social media for children under 16, and many parents elsewhere would like to follow its example. Their fears are understandable. Some teenagers sleep less, compare themselves with perfect strangers and suffer from bullying that no longer stops at the school gate. A ban gives parents a simple answer: “It is the law.” However, it raises practical problems. How can a website check the age of its users without collecting even more personal data? Clever teenagers will also find ways around the rule, perhaps on more dangerous sites. Moreover, young people who feel isolated sometimes find real support online. In my opinion, a ban for the youngest makes sense, but it cannot replace education. Schools should teach pupils how algorithms work, and platforms should be punished when they design tools that make children unable to stop.
 > Ce modèle fait 143 mots.
 
@@ -25041,7 +25041,7 @@ Depuis le 10 décembre 2025, l’**Australie** interdit les principaux réseaux 
 
 # L’IA au travail : collègue ou concurrente ? | 4
 
-Le nouvel assistant de Pemberton rédige les courriels. Le premier commence ainsi : « Dear valued banana ». Il avait mal lu un bon de commande de fruits. Priya le garde. « It writes faster than Rupert, and makes the same number of mistakes. »
+Le nouvel assistant de Pemberton rédige les courriels. Le premier commence ainsi : “Dear valued banana”. Il avait mal lu un bon de commande de fruits. Priya le garde. “It writes faster than Rupert, and makes the same number of mistakes.”
 
 Ce thème, le numéro 5, est tombé en 2024 et en 2025. Il reviendra sous d’autres formes. Apprenez ce chapitre avec soin.
 
@@ -25098,7 +25098,7 @@ L’IA remplace plus souvent des **tâches** que des **métiers**. “AI replace
 ~ Les factures vont disparaître
 > Les images du petit bain et des barreaux de l’échelle disent la même chose.
 
-?! « Is artificial intelligence a threat to employees? » Écrivez 135 à 165 mots, comme à l’examen.
+?! “Is artificial intelligence a threat to employees?” Écrivez 135 à 165 mots, comme à l’examen.
 > **Modèle.** Every new machine has frightened workers, from the looms broken by the Luddites to the first computers. Artificial intelligence is no exception, and some fears are justified. Software can already write simple letters, answer customers and sort invoices. Employees who only perform repetitive tasks, and beginners who learn by performing them, are therefore at risk. Nevertheless, the picture is more balanced than headlines suggest. In June 2026, about a third of British firms with at least ten employees used AI, and roughly half of the users said that it had not changed the size of their workforce. The technology replaces tasks more often than whole jobs. It also makes mistakes that only an experienced person can spot. The real threat may be inequality. Those who are trained to use these tools will become more valuable, while the others will be left behind. Companies should consequently invest as much in people as in software. A good assistant deserves a good boss.
 > Ce modèle fait 160 mots.
 
@@ -25117,7 +25117,7 @@ L’IA remplace plus souvent des **tâches** que des **métiers**. “AI replace
 
 # Peut-on croire la machine ? | 4
 
-Edwin Hart demande à un robot la biographie de son père. Réponse superbe : il aurait gagné deux courses de chameaux et inventé la moutarde. « It is completely wrong », dit Edwin, songeur. « But Father would have loved it. »
+Edwin Hart demande à un robot la biographie de son père. Réponse superbe : il aurait gagné deux courses de chameaux et inventé la moutarde. “It is completely wrong”, dit Edwin, songeur. “But Father would have loved it.”
 
 ## Se tromper avec aplomb
 
@@ -25178,7 +25178,7 @@ Une règle simple se dégage : la machine propose, **l’humain signe**. Un comp
 > A short training session will be held on 22 March at 10 a.m. If you are unsure about anything, please ask me before you press the button.
 > Ce modèle fait 118 mots.
 
-?! « Should artificial intelligence be regulated? » Écrivez 110 à 130 mots.
+?! “Should artificial intelligence be regulated?” Écrivez 110 à 130 mots.
 > **Modèle.** Every powerful technology has eventually been regulated. Cars need brakes, and medicines are tested before they are sold. Artificial intelligence should not be an exception, because it now influences who gets a loan, a job or a medical appointment. When a machine is wrong, someone must be able to explain and repair the mistake. Critics argue that strict rules will slow down innovation and help foreign rivals. Their concern is reasonable, especially for small firms that cannot employ ten lawyers. That is why the European approach is interesting: it depends on the level of risk. A program that recommends songs does not require the same control as one that reads X-rays. Rules of this kind do not stop progress. They make it possible for people to trust it.
 > Ce modèle fait 128 mots.
 
@@ -25190,7 +25190,7 @@ Une règle simple se dégage : la machine propose, **l’humain signe**. Un comp
 
 # Vos données valent de l’or | 4
 
-Pour recevoir un bon de réduction de 50 pence, Dolly a donné son nom, son adresse, sa date de naissance et la pointure de son mari. « It was a very good biscuit », plaide-t-elle.
+Pour recevoir un bon de réduction de 50 pence, Dolly a donné son nom, son adresse, sa date de naissance et la pointure de son mari. “It was a very good biscuit”, plaide-t-elle.
 
 ## Ce que l’on sème derrière soi
 
@@ -25245,7 +25245,7 @@ Certains logiciels comptent les frappes au clavier, prennent des captures d’é
 ~ Denise chante faux
 > Les Anglais appellent cela “**function creep**”, le glissement d’usage.
 
-?! « If you have nothing to hide, you have nothing to fear. » Discutez en 120 à 140 mots.
+?! “If you have nothing to hide, you have nothing to fear.” Discutez en 120 à 140 mots.
 > **Modèle.** This sentence sounds reasonable. Cameras help to catch thieves, and a phone company needs our address to send a bill. Most of us have never committed a crime. Yet the argument is weaker than it seems. We all close the bathroom door, not because we are guilty, but because privacy is part of a normal life. Moreover, we cannot know how our data will be used tomorrow. A harmless fact, such as a medical appointment, may interest an insurer or an employer in ten years’ time. Those who collect data also make mistakes, and it is hard to correct a file that we have never seen. I would therefore answer that we have nothing to hide, but a great deal to protect. Security matters, provided that it has limits, a clear purpose and someone who guards the guards.
 > Ce modèle fait 138 mots.
 
@@ -25262,7 +25262,7 @@ Certains logiciels comptent les frappes au clavier, prennent des captures d’é
 
 # Le hameçon et le cadenas | 4
 
-Courriel de Rupert à Louison, un vendredi à 17 h 58 : « Buy £2,000 of gift cards at once. Do not ring me. » Louison l’appelle. Il est chez le dentiste, la bouche pleine de coton. « Hon hon », dit-il. Ce n’était pas lui.
+Courriel de Rupert à Louison, un vendredi à 17 h 58 : “Buy £2,000 of gift cards at once. Do not ring me.” Louison l’appelle. Il est chez le dentiste, la bouche pleine de coton. « Hon hon », dit-il. Ce n’était pas lui.
 
 ## Les armes du pirate
 
@@ -25342,7 +25342,7 @@ En avril 2025, la chaîne britannique **Marks & Spencer** a subi une cyberattaqu
 
 # Deux milliards de personnes sans réseau | 4
 
-« Book online », dit la mairie. « Book online », dit le médecin. Agnes, 79 ans, n’a pas d’ordinateur. Elle vient donc chaque mardi à l’accueil de l’usine, où Dolly prend ses rendez-vous. « I am the internet », dit Dolly. « Page one. »
+“Book online”, dit la mairie. “Book online”, dit le médecin. Agnes, 79 ans, n’a pas d’ordinateur. Elle vient donc chaque mardi à l’accueil de l’usine, où Dolly prend ses rendez-vous. “I am the internet”, dit Dolly. “Page one.”
 
 ## La fracture en chiffres
 
@@ -25386,7 +25386,7 @@ En avril 2025, la chaîne britannique **Marks & Spencer** a subi une cyberattaqu
 ~ Les fermiers préfèrent le foin
 > “A machine without a teacher is just a very smooth tray.”
 
-?! « Should all public services be available online only? » Écrivez 110 à 130 mots.
+?! “Should all public services be available online only?” Écrivez 110 à 130 mots.
 > **Modèle.** Online services have obvious advantages. They are open day and night, they save paper, and a busy parent can renew a passport from the kitchen. Governments also save money, which can be used elsewhere. However, going “online only” would exclude those who need help the most. Many older people, families on low incomes and people with disabilities struggle with websites that change every year. A person who cannot fill in a form may lose a benefit or miss a medical appointment. Besides, some situations need a human ear, not a drop-down menu. I believe that services should be digital by choice, not by force. Keeping a telephone line and a desk in every town is expensive, but a democracy should not ask citizens for a password before listening to them.
 > Ce modèle fait 130 mots.
 
@@ -25591,7 +25591,7 @@ Quand les habitants touchent une part des bénéfices ou paient moins cher leur 
 ~ La pluie
 > “It was a table of figures.”
 
-?! « Why do people oppose projects that are good for the environment? » Écrivez 120 à 140 mots.
+?! “Why do people oppose projects that are good for the environment?” Écrivez 120 à 140 mots.
 > **Modèle.** Most people say that they want clean energy, yet many protest when a wind farm is planned near their village. It would be easy to call them selfish. In fact, their reasons deserve attention. They bear the noise, the traffic and the pylons, while the electricity and the profits travel somewhere else. They may also learn about the project when everything has already been decided. This attitude is often called “not in my back yard”, or NIMBY. However, if every village refuses, nothing will ever be built, and everyone will suffer from climate change. I think that the answer lies in fairness. When residents are informed early and receive a share of the income, for example through lower bills or a new school, their opinion often changes. People rarely reject progress itself. They reject progress that forgets them.
 > Ce modèle fait 138 mots.
 
@@ -25609,7 +25609,7 @@ Quand les habitants touchent une part des bénéfices ou paient moins cher leur 
 
 # Le climat, mots et chiffres | 5
 
-Saltmere, février : 17 degrés. Dolly sert le thé glacé. « Lovely weather », dit un client. Tobias regarde par la fenêtre une abeille perdue. « It is lovely », répond-il. « That is what worries me. »
+Saltmere, février : 17 degrés. Dolly sert le thé glacé. “Lovely weather”, dit un client. Tobias regarde par la fenêtre une abeille perdue. “It is lovely”, répond-il. “That is what worries me.”
 
 ## Causes et effets
 
@@ -25665,7 +25665,7 @@ L’**accord de Paris**, signé en 2015, vise à garder le réchauffement nettem
 ~ Une totale indifférence
 > “Sometimes we are” (angry), puis “Thank you for those”.
 
-?! « Who should act first against climate change: governments, companies or individuals? » Écrivez 135 à 165 mots.
+?! “Who should act first against climate change: governments, companies or individuals?” Écrivez 135 à 165 mots.
 > **Modèle.** Individuals are often told that they hold the key. Eating less meat, taking the train or repairing a kettle certainly helps, and millions of small gestures can change a market. Yet nobody can take a train that does not exist. Companies also have a duty to act, as they decide how products are made, packed and transported. Some of them have made real efforts. Others prefer slogans, and many fear that a greener product will simply make them more expensive than their rivals. This is why governments should, in my opinion, move first. They can build railways, tax pollution, help poor families insulate their homes and set the same rules for every firm. Since the Paris Agreement of 2015, however, promises have often been larger than results. Voters must therefore remind their leaders of what they signed. In the end, the three levels depend on each other: citizens push governments, governments guide companies, and companies change what we buy.
 > Ce modèle fait 159 mots.
 
@@ -25683,7 +25683,7 @@ L’**accord de Paris**, signé en 2015, vise à garder le réchauffement nettem
 
 # Autour de la table : les COP et la justice climatique | 5
 
-Tobias explique les COP à la cantine. « Imagine two hundred neighbours who must agree on one recipe. Some have eaten all the cake. Some have never tasted it. And one has just left the kitchen. »
+Tobias explique les COP à la cantine. “Imagine two hundred neighbours who must agree on one recipe. Some have eaten all the cake. Some have never tasted it. And one has just left the kitchen.”
 
 ## Trente ans de réunions
 
@@ -25740,7 +25740,7 @@ Les pays riches ont brûlé le plus de charbon et de pétrole depuis deux siècl
 
 !attention [Shall, should] Dans un traité ou un contrat, “**shall**” oblige : « doit ». “**Should**” conseille : « devrait ». Une nuit entière peut se jouer entre les deux.
 
-?! « Are international climate conferences useful? » Écrivez 120 à 140 mots.
+?! “Are international climate conferences useful?” Écrivez 120 à 140 mots.
 > **Modèle.** Climate conferences are easy to mock. Thousands of delegates fly across the world to discuss emissions, and they often leave with a text that pleases nobody. In November 2026, the meeting in Antalya even failed to adopt its main declaration. Yet it would be a mistake to give up. The Paris Agreement of 2015 was born in one of these conferences, and it still guides laws, investments and court decisions. These meetings are also one of the few places where a small island can speak to a great power on equal terms. The real weakness lies elsewhere: promises are rarely binding, and nobody is punished for breaking them. Conferences should therefore be shorter, more precise and followed by public controls. They will not save the climate alone, but without them each country would simply wait for its neighbour to begin.
 > Ce modèle fait 140 mots.
 
@@ -25758,7 +25758,7 @@ Les pays riches ont brûlé le plus de charbon et de pétrole depuis deux siècl
 
 # Faire payer la fumée | 5
 
-Priya reçoit une facture d’un genre nouveau : une ligne « carbon ». Rupert proteste. « We are paying for smoke! » Priya acquiesce. « We always were. Now it is on the invoice. »
+Priya reçoit une facture d’un genre nouveau : une ligne “carbon”. Rupert proteste. “We are paying for smoke!” Priya acquiesce. “We always were. Now it is on the invoice.”
 
 ## Le prix de ce qui ne coûtait rien
 
@@ -25809,7 +25809,7 @@ Au Royaume-Uni, les voitures électriques ont représenté 34,3 % des ventes neu
 ~ Faire payer les enfants
 > “The money collected should be given back.”
 
-?! « Are green taxes fair? » Écrivez 120 à 140 mots.
+?! “Are green taxes fair?” Écrivez 120 à 140 mots.
 > **Modèle.** The principle of green taxes seems fair: whoever pollutes should pay. For a long time, factories and drivers left the bill to others, in the form of illness, floods and dirty rivers. A tax puts this hidden cost back into the price, and it encourages people to look for alternatives. In practice, however, the burden is not shared equally. A nurse who drives an old car to work at 5 a.m. has no real choice, whereas a wealthy driver can simply buy an electric vehicle. If the poorest feel punished, they will reject the whole transition. Governments should therefore give the money back, for instance by improving buses or helping families to replace old boilers. A green tax is fair when it changes behaviour, not when it merely collects money from people who have no other solution.
 > Ce modèle fait 137 mots.
 
@@ -25887,7 +25887,7 @@ En 1924, les grands fabricants d’ampoules se sont entendus pour limiter la dur
 
 “**Refurbished**” : remis à neuf. Le marché des téléphones “refurbished” grandit chaque année : moins cher pour l’acheteur, rentable pour le vendeur, meilleur pour la mine de cobalt.
 
-?! « Should companies be forced to make products that can be repaired? » Écrivez 120 à 140 mots.
+?! “Should companies be forced to make products that can be repaired?” Écrivez 120 à 140 mots.
 > **Modèle.** Many of us have thrown away a toaster because a tiny piece of plastic was broken and could not be bought anywhere. This waste is expensive for families and harmful to the planet. Forcing companies to sell spare parts and to use ordinary screws would therefore make sense. Products would last longer, and small repair shops would create local jobs. Manufacturers reply that repairable phones would be thicker, less waterproof and more expensive. There is some truth in this, but the same industry has solved far more difficult problems. A law would also be fair, since every competitor would have to follow the same rules. I would support it, with one condition: customers must do their part. A right to repair is useless if we still replace a phone every two years simply because the new one is blue.
 > Ce modèle fait 139 mots.
 
@@ -25979,7 +25979,7 @@ Au Royaume-Uni, le sujet est aussi politique. L’eau d’Angleterre et du pays 
 
 # La boîte qui a rétréci le monde | 5
 
-Dans la cour, un conteneur bleu. Dedans : 9 000 bouilloires pour l’Ohio. Louison en fait le tour. Une simple boîte en acier. « That box », dit Priya, « did more for world trade than any politician. »
+Dans la cour, un conteneur bleu. Dedans : 9 000 bouilloires pour l’Ohio. Louison en fait le tour. Une simple boîte en acier. “That box”, dit Priya, “did more for world trade than any politician.”
 
 Ce chapitre ouvre le thème 7 : la mondialisation et le développement.
 
@@ -26033,7 +26033,7 @@ Depuis 1990, la mondialisation a aidé des centaines de millions de personnes, s
 ~ Un bateau rapide, ou un bateau lent
 > “Just in case” : au cas où. Le stock revient à la mode.
 
-?! « Has globalisation done more good than harm? » Écrivez 135 à 165 mots.
+?! “Has globalisation done more good than harm?” Écrivez 135 à 165 mots.
 > **Modèle.** Globalisation has brought remarkable benefits. Thanks to cheap transport and open markets, hundreds of millions of people, especially in Asia, have escaped extreme poverty since 1990. Consumers in rich countries can buy clothes, phones and fruit at prices that their grandparents could not have imagined. Ideas, music and medicines also travel faster than ever. However, these gains have not been shared equally. In the American Rust Belt or in northern England, whole towns lost their factories and did not find new ones. Low prices sometimes hide unsafe workshops, and goods that cross the planet leave a trail of carbon behind them. Recent shocks, from the blocked Suez Canal to the pandemic, have also shown that a world without stocks is fragile. On balance, I would say that globalisation has done more good than harm, but that it has been badly managed. Those who won should have helped those who lost. It is not too late to start.
 > Ce modèle fait 157 mots.
 
@@ -26051,7 +26051,7 @@ Depuis 1990, la mondialisation a aidé des centaines de millions de personnes, s
 
 # Droits de douane : le mur et la porte | 5
 
-Hank a commandé 12 000 bouilloires avant la hausse des droits. Puis la Cour suprême les a annulés. Puis d’autres sont arrivés. « I have stopped reading the news », dit-il. « I just ring the harbour. »
+Hank a commandé 12 000 bouilloires avant la hausse des droits. Puis la Cour suprême les a annulés. Puis d’autres sont arrivés. “I have stopped reading the news”, dit-il. “I just ring the harbour.”
 
 ## Ouvrir ou fermer
 
@@ -26107,7 +26107,7 @@ Le 20 février 2026, la **Cour suprême** a jugé que le président ne pouvait p
 ~ De la qualité des bouilloires
 > “What I cannot do is print a catalogue.” Sans règle stable, pas de prix.
 
-?! « Do tariffs protect jobs? » Écrivez 120 à 140 mots.
+?! “Do tariffs protect jobs?” Écrivez 120 à 140 mots.
 > **Modèle.** Tariffs can certainly protect some jobs. When foreign steel becomes more expensive, a local steelworks may win new orders and hire again. Governments also argue that a country should be able to make its own medicines or chips in case of a crisis. However, the full picture is less attractive. Factories that buy steel must pay more, and they sometimes employ many more people than those that produce it. Shoppers face higher prices, and trading partners usually retaliate, which hurts farmers and exporters. In addition, constant changes make it impossible to plan. In my view, tariffs may be useful for a limited time and in a few strategic sectors. As a general policy, they protect the jobs that we can see at the expense of many others that we cannot. Training workers would be slower, but far more effective.
 > Ce modèle fait 139 mots.
 
@@ -26126,7 +26126,7 @@ Le 20 février 2026, la **Cour suprême** a jugé que le président ne pouvait p
 
 # Partir : l’usine prend le bateau | 5
 
-En 1999, Rupert, alors jeune consultant, a proposé de fabriquer les bouilloires en Asie. Winifred l’a écouté jusqu’au bout. Puis elle l’a emmené dans l’atelier. « Tell them », a-t-elle dit. Il n’a rien dit. Elle l’a embauché.
+En 1999, Rupert, alors jeune consultant, a proposé de fabriquer les bouilloires en Asie. Winifred l’a écouté jusqu’au bout. Puis elle l’a emmené dans l’atelier. “Tell them”, a-t-elle dit. Il n’a rien dit. Elle l’a embauché.
 
 ## Les mots qui se ressemblent
 
@@ -26203,7 +26203,7 @@ En 1999, Rupert, alors jeune consultant, a proposé de fabriquer les bouilloires
 
 # Revenir : l’usine rentre à la maison | 5
 
-Le concurrent en plastique blanc rapatrie sa production du Vietnam. Titre du journal : « Kettles come home ». Dolly est émue. Puis elle lit la suite : 4 robots, 11 emplois. « Well », dit-elle. « The robots are local. »
+Le concurrent en plastique blanc rapatrie sa production du Vietnam. Titre du journal : “Kettles come home”. Dolly est émue. Puis elle lit la suite : 4 robots, 11 emplois. “Well”, dit-elle. “The robots are local.”
 
 Ce sujet est tombé à l’examen en 2023, avec l’exemple des États-Unis.
 
@@ -26255,7 +26255,7 @@ En 2022, les États-Unis ont adopté le **CHIPS Act** : des dizaines de milliard
 
 “**The factories are coming back; the old jobs are not.**” Apprenez-la, puis construisez votre propre version. Le jury préfère vos mots aux nôtres.
 
-?! « Is reshoring good news for workers? » Écrivez 135 à 165 mots.
+?! “Is reshoring good news for workers?” Écrivez 135 à 165 mots.
 > **Modèle.** When a factory comes home, politicians cut ribbons and newspapers celebrate. There are good reasons to be pleased. New plants bring orders to local suppliers, reduce the distance travelled by goods and make a country less dependent on a single region of the world. The pandemic showed how dangerous it is to import every mask from the other side of the planet. Nevertheless, workers should not expect the past to return. Companies often come back precisely because robots have made wages less important. A plant that used to employ 400 people may now need 65, and most of them must be able to program a machine. Those who lost their jobs twenty years ago rarely have these skills. Reshoring is therefore good news only if it is combined with training. I would even make public aid depend on it: a company that receives money to come home should teach a trade to the people who stayed there. Factories can move. Towns cannot.
 > Ce modèle fait 162 mots.
 
@@ -26274,7 +26274,7 @@ En 2022, les États-Unis ont adopté le **CHIPS Act** : des dizaines de milliard
 
 # Brexit : divorcer et rester voisins | 5
 
-Avant 2021, une bouilloire partait pour Lille avec une facture. Depuis, elle part avec une facture, une déclaration, un code et une prière. Priya a encadré le premier formulaire. « It is modern art », explique-t-elle. « Nobody understands it. »
+Avant 2021, une bouilloire partait pour Lille avec une facture. Depuis, elle part avec une facture, une déclaration, un code et une prière. Priya a encadré le premier formulaire. “It is modern art”, explique-t-elle. “Nobody understands it.”
 
 ## Le film en six images
 
@@ -26326,7 +26326,7 @@ L’Union reste de loin le premier partenaire. Sur un an, à fin juin 2026, elle
 ~ Il demande un nouveau vote
 > Il donne une phrase forte à chacune. Un modèle d’équilibre.
 
-?! « Was Brexit a mistake? » Donnez les deux points de vue, puis le vôtre, en 135 à 165 mots.
+?! “Was Brexit a mistake?” Donnez les deux points de vue, puis le vôtre, en 135 à 165 mots.
 > **Modèle.** For many economists, leaving the European Union has weakened the British economy. Small exporters now have to fill in customs forms, some of them have given up, and companies have hesitated to invest. The Union is nevertheless still the country’s main partner: it buys about 41 per cent of British exports. Those who voted to leave see things differently. For them, the question was not mainly economic. They wanted laws to be made in London, and they felt ignored by leaders who lived far from their towns. These feelings were real, and laughing at them explains nothing. It is also hard to separate the effects of Brexit from those of the pandemic. My own view is that the divorce has cost more than its supporters had promised and less than its opponents had feared. The most useful task today is to rebuild practical links, in trade, science and education, instead of fighting the battle of 2016 all over again.
 > Ce modèle fait 160 mots.
 
@@ -26343,7 +26343,7 @@ L’Union reste de loin le premier partenaire. Sur un an, à fin juin 2026, elle
 
 # Géants sans frontières | 5
 
-Le café du coin de Saltmere a payé 4 200 livres d’impôt sur les bénéfices. La grande chaîne d’en face, douze fois plus grosse, 900. « They must make very bad coffee », dit Dolly. « No », répond Priya. « Very good accountants. »
+Le café du coin de Saltmere a payé 4 200 livres d’impôt sur les bénéfices. La grande chaîne d’en face, douze fois plus grosse, 900. “They must make very bad coffee”, dit Dolly. “No”, répond Priya. “Very good accountants.”
 
 ## Les multinationales
 
@@ -26390,7 +26390,7 @@ Le taux de l’impôt sur les sociétés est de **25 %** au Royaume-Uni pour les
 ~ Les plantes ne sont pas arrosées
 > “It has never been on holiday anywhere” : son salaire, lui, ne voyage pas.
 
-?! « Should multinational companies pay more tax? » Écrivez 135 à 165 mots.
+?! “Should multinational companies pay more tax?” Écrivez 135 à 165 mots.
 > **Modèle.** Large international groups use roads, courts and schools in every country where they operate. It seems normal that they should help to pay for them. Yet some of them manage to pay less than the café across the street, simply by moving their profits to a subsidiary on a sunny island. This is usually legal, but it makes small businesses and employees feel cheated. Companies reply that they create jobs, invest billions and respect the law. If taxes are too high in one place, they may leave. This threat is real, and that is precisely why countries need to act together. The minimum tax of 15 per cent, agreed by more than 130 countries in 2021, was a good beginning, although it has been weakened since then. In my opinion, the priority is not a higher rate but fewer holes. A moderate tax that everybody pays is worth more than a high one that only the baker cannot avoid.
 > Ce modèle fait 159 mots.
 
@@ -26408,7 +26408,7 @@ Le taux de l’impôt sur les sociétés est de **25 %** au Royaume-Uni pour les
 
 # Sortir de la pauvreté | 5
 
-Imogen porte un collier acheté au Kenya. « One pound goes to the woman who made it. » Edwin Hart demande où vont les neuf autres. Bonne question. Tout un chapitre tient dans ces neuf livres.
+Imogen porte un collier acheté au Kenya. “One pound goes to the woman who made it.” Edwin Hart demande où vont les neuf autres. Bonne question. Tout un chapitre tient dans ces neuf livres.
 
 ## Mesurer le manque
 
@@ -26460,7 +26460,7 @@ Le slogan “**trade, not aid**” résume une école : mieux vaut acheter que d
 ~ Les photographes aident peu
 > “It depends on who they are.” L’aide efficace commence par une question.
 
-?! « What is the best way to help poor countries? » Écrivez 130 à 150 mots.
+?! “What is the best way to help poor countries?” Écrivez 130 à 150 mots.
 > **Modèle.** There is no single answer, because poor countries are very different from one another. After an earthquake or a war, aid is essential, and it must arrive quickly. In the longer term, however, people need opportunities rather than gifts. Trade can create thousands of jobs, provided that wages are decent and that rich countries open their markets. Small loans have helped many women to start a business, although they are not a miracle and some of them are too expensive. In my view, education, especially for girls, remains the best investment of all. A woman who can read, count and choose will improve the life of her whole family. Finally, we should ask people what they need instead of deciding for them. As Grace, a fish seller, explains in the text, she did not need a speech; she needed a fridge. Listening is cheap, and it prevents many expensive mistakes.
 > Ce modèle fait 150 mots.
 
@@ -26478,7 +26478,7 @@ Le slogan “**trade, not aid**” résume une école : mieux vaut acheter que d
 
 # Partir travailler ailleurs | 5
 
-À la chaîne d’émaillage, on parle anglais, polonais, ourdou et gallois. Le gallois gagne quand Gareth est en colère. Louison, elle, compte toujours en français. « Everyone counts in the language of their mother », dit Aisha.
+À la chaîne d’émaillage, on parle anglais, polonais, ourdou et gallois. Le gallois gagne quand Gareth est en colère. Louison, elle, compte toujours en français. “Everyone counts in the language of their mother”, dit Aisha.
 
 ## Les mots, avec soin
 
@@ -26528,7 +26528,7 @@ Les uns s’en réjouissent. D’autres, dans les hôpitaux, les champs et les m
 ~ Mr Hopkins veut dormir
 > “Two people are shouting about numbers.” Puis : “Someone is calling.” L’auteur ne commente pas, il montre.
 
-?! « Does immigration benefit the economy of the host country? » Écrivez 135 à 165 mots.
+?! “Does immigration benefit the economy of the host country?” Écrivez 135 à 165 mots.
 > **Modèle.** Many sectors could not work without foreign employees. Hospitals, farms, building sites and care homes all rely on them, and most migrants are of working age, so they pay taxes and help to finance pensions in countries where the population is getting older. Some of them also start companies. However, the benefits are not felt everywhere in the same way. When many people arrive in one area in a short time, housing, schools and doctors may come under pressure, and residents have the right to say so. Employers may also be tempted to hire abroad instead of improving wages. Overall, most studies find a small positive effect on the economy. In my opinion, the debate should be calmer. A country needs clear rules, quick decisions for asylum seekers and serious investment in language and training. It should also remember that behind each number there is a person, who may one day look after us.
 > Ce modèle fait 154 mots.
 
@@ -26547,7 +26547,7 @@ Les uns s’en réjouissent. D’autres, dans les hôpitaux, les champs et les m
 
 # Du berceau à la tombe : la protection sociale britannique | 5
 
-Winifred est née en 1945. Sa mère a payé le médecin avec deux poulets et une théière. Trois ans plus tard, son petit frère est né gratuitement. « He never let us forget it », dit Winifred. « He called himself the first free Pemberton. »
+Winifred est née en 1945. Sa mère a payé le médecin avec deux poulets et une théière. Trois ans plus tard, son petit frère est né gratuitement. “He never let us forget it”, dit Winifred. “He called himself the first free Pemberton.”
 
 Ce chapitre ouvre le thème 8 du programme : les politiques sociales.
 
@@ -26600,7 +26600,7 @@ Le NHS est aimé, et fatigué. Fin octobre 2026, l’Angleterre comptait **7,4 m
 ~ Parce que la clinique était chère
 > Une phrase pour deux émotions. Elle résume l’attachement des Britanniques au NHS.
 
-?! « Should healthcare be free for everyone? » Écrivez 135 à 165 mots, avec l’exemple du NHS.
+?! “Should healthcare be free for everyone?” Écrivez 135 à 165 mots, avec l’exemple du NHS.
 > **Modèle.** When the National Health Service opened in 1948, it was based on a simple idea: illness should not make people poor. Nobody chooses to have cancer, and a child should be treated in the same way whether her parents are bankers or cleaners. A free system also encourages people to see a doctor early, which often costs less in the end. However, free care is never really free, since taxpayers finance it. Demand grows every year as the population gets older, and the money does not always follow. At the end of October 2026, 7.4 million treatments were still waiting in England. Those who can afford it go to private clinics, which creates a two-speed system. I still believe that basic healthcare should be free for all. But a promise that takes more than a year to be kept is only half a promise. Governments must therefore invest in staff as well as in speeches.
 > Ce modèle fait 155 mots.
 
@@ -26619,7 +26619,7 @@ Le NHS est aimé, et fatigué. Fin octobre 2026, l’Angleterre comptait **7,4 m
 
 # Joindre les deux bouts | 5
 
-Au fond de l’église, le samedi, des bénévoles remplissent des sacs : pâtes, soupe, couches. Winifred y vient depuis dix ans. Elle ajoute toujours une boîte de thé. « One can be poor », dit-elle, « but one cannot be without tea. »
+Au fond de l’église, le samedi, des bénévoles remplissent des sacs : pâtes, soupe, couches. Winifred y vient depuis dix ans. Elle ajoute toujours une boîte de thé. “One can be poor”, dit-elle, “but one cannot be without tea.”
 
 ## Pauvreté dans un pays riche
 
@@ -26678,7 +26678,7 @@ Un vieil argument revient souvent : aider trop découragerait de travailler. On 
 > Winifred Pemberton
 > Ce modèle fait 116 mots.
 
-?! « Is it the role of charities or of the state to help the poor? » Écrivez 120 à 140 mots.
+?! “Is it the role of charities or of the state to help the poor?” Écrivez 120 à 140 mots.
 > **Modèle.** Charities do things that no ministry can do. They know people by name, they act within a day, and they offer a smile together with a tin of soup. Volunteers also gain something, as helping others gives meaning to a Saturday. But a charity depends on generosity, which changes with the weather and the news. A family cannot plan its life around donations. Besides, if food banks become permanent, governments may be tempted to do less. In my opinion, the state must guarantee the basics: a decent income, a roof and medical care. These are rights, not gifts. Charities should then add what the state does badly, namely time, attention and imagination. When a country of this wealth needs millions of food parcels, something in the first part of the system has clearly failed.
 > Ce modèle fait 134 mots.
 
@@ -26690,7 +26690,7 @@ Un vieil argument revient souvent : aider trop découragerait de travailler. On 
 
 # Le filet américain : à trous ou à la carte ? | 5
 
-Hank s’est cassé le doigt. Il n’est pas allé aux urgences. Il a d’abord appelé son assurance, puis son comptable, puis sa sœur, qui est vétérinaire. « She did a great job », écrit-il. « I only had to wear the cone for a week. »
+Hank s’est cassé le doigt. Il n’est pas allé aux urgences. Il a d’abord appelé son assurance, puis son comptable, puis sa sœur, qui est vétérinaire. “She did a great job”, écrit-il. “I only had to wear the cone for a week.”
 
 ## Une autre histoire
 
@@ -26761,7 +26761,7 @@ La plupart des Américains sont assurés **par leur employeur**. Perdre son empl
 
 # Vieillir : qui paiera les retraites ? | 5
 
-Edwin Hart a calculé la date exacte de sa retraite. Elle recule d’un an chaque fois qu’il s’en approche. « It is like the horizon », dit-il, « but with more paperwork. »
+Edwin Hart a calculé la date exacte de sa retraite. Elle recule d’un an chaque fois qu’il s’en approche. “It is like the horizon”, dit-il, “but with more paperwork.”
 
 ## Le problème en une image
 
@@ -26817,7 +26817,7 @@ Aux États-Unis, la pension de “Social Security” augmentera de **3,6 %** en 
 ~ Le prix des billets
 > “Perhaps they were not the right sums.” Le débat entre générations dépasse les cotisations.
 
-?! « Should people work longer? » Écrivez 135 à 165 mots.
+?! “Should people work longer?” Écrivez 135 à 165 mots.
 > **Modèle.** People live much longer than they did when state pensions were created. If they stop working at the same age as their grandparents, fewer and fewer workers will have to pay for more and more pensioners. Working a little longer therefore seems logical, and many older people enjoy it: in 2026, more than 13 per cent of Britons over 65 had a job, which was a record. Nevertheless, not all jobs are the same. A lawyer can continue at 68, whereas a roofer’s knees will not agree. Life expectancy also depends on income, so a single age for everyone favours the richest. Finally, those who lose their job at 60 often struggle to find another one. I think that the pension age can rise slowly, provided that hard jobs are treated differently and that companies stop judging applicants by their date of birth. Otherwise, working longer will simply mean being unemployed for longer.
 > Ce modèle fait 154 mots.
 
@@ -26836,7 +26836,7 @@ Aux États-Unis, la pension de “Social Security” augmentera de **3,6 %** en 
 
 # Un toit : le logement | 5
 
-Louison cherche un studio. Première annonce : « Cosy ». Elle visite. Le lit touche les quatre murs. « Cosy means small », traduit Dolly. « Charming means old. Lively means above a pub. »
+Louison cherche un studio. Première annonce : “Cosy”. Elle visite. Le lit touche les quatre murs. “Cosy means small”, traduit Dolly. “Charming means old. Lively means above a pub.”
 
 ## Les mots de la porte d’entrée
 
@@ -26890,7 +26890,7 @@ Une nuit de janvier 2025, on a compté environ **745 600** personnes sans domici
 ~ Vendre des clés
 > “He gave people a key first, without conditions.”
 
-?! « How can governments make housing affordable again? » Écrivez 135 à 165 mots.
+?! “How can governments make housing affordable again?” Écrivez 135 à 165 mots.
 > **Modèle.** In England, an average home now costs almost eight years of full salary, and many people in their thirties still share a kitchen with strangers. The first cause is simple: too few homes are built where people want to live. Governments should therefore make planning permission faster and build more social housing, as they did after the Second World War. Local residents often object, so new projects should come with schools, trees and buses. Secondly, tenants need protection. A family cannot plan its life if it may be evicted at any moment, and unfair rent increases should be limited. However, very strict rules may push landlords to sell, which would reduce the number of flats to rent. Finally, empty buildings should be used. Thousands of offices have been half empty since the pandemic. In my view, no single measure will be enough, but doing nothing already has a price: a generation that cannot get on the ladder.
 > Ce modèle fait 157 mots.
 
@@ -26909,7 +26909,7 @@ Une nuit de janvier 2025, on a compté environ **745 600** personnes sans domici
 
 # Le prix d’un diplôme | 5
 
-Aisha, la formatrice, a fini de rembourser son prêt étudiant ? Non. Elle a 24 ans et doit 47 000 livres. « It is like having an invisible flatmate », dit-elle. « He eats every month and never does the dishes. »
+Aisha, la formatrice, a fini de rembourser son prêt étudiant ? Non. Elle a 24 ans et doit 47 000 livres. “It is like having an invisible flatmate”, dit-elle. “He eats every month and never does the dishes.”
 
 ## Étudier, à quel prix ?
 
@@ -26958,7 +26958,7 @@ En Angleterre, l’université peut demander jusqu’à **9 790 livres** par an 
 ~ La poésie
 > “As if hands and heads belonged to different people.”
 
-?! « Should university be free? » Écrivez 135 à 165 mots.
+?! “Should university be free?” Écrivez 135 à 165 mots.
 > **Modèle.** Free university looks like a fair idea. A young person’s future should depend on talent and work, not on the savings of their parents. The fear of a £50,000 debt may discourage students from modest families, and a country needs doctors, engineers and teachers. In Scotland, students do not pay tuition fees, and nobody finds it shocking. However, free courses are not really free: taxpayers finance them, including those who never went to university and who often earn less than graduates. The English system tries to answer this by asking graduates to repay only when their salary is high enough. In my opinion, the best solution lies between the two. Fees should be low, grants should cover the cost of living for those who need help, and apprenticeships should receive the same attention and money as degrees. After all, society needs plumbers as much as it needs poets, and some people could happily be both.
 > Ce modèle fait 156 mots.
 
@@ -26977,7 +26977,7 @@ En Angleterre, l’université peut demander jusqu’à **9 790 livres** par an 
 
 # Le rêve américain, encore debout ? | 5
 
-Marisol raconte ses débuts : un vol, deux valises, trois emplois. Hank lève sa tasse. « The American dream! » Marisol sourit. « Yes. I was too tired to sleep, so I had it standing up. »
+Marisol raconte ses débuts : un vol, deux valises, trois emplois. Hank lève sa tasse. “The American dream!” Marisol sourit. “Yes. I was too tired to sleep, so I had it standing up.”
 
 ## Une idée, une date
 
@@ -27023,7 +27023,7 @@ En 2025, le ménage américain médian gagnait **87 460 dollars** par an. La pau
 ~ Le nom du photographe
 > L’oncle, la bonne année, le banquier : le travail ne suffit pas toujours.
 
-?! « Is the American dream still alive? » Écrivez 135 à 165 mots.
+?! “Is the American dream still alive?” Écrivez 135 à 165 mots.
 > **Modèle.** The American dream promises that anyone who works hard can succeed, whatever their background. It has inspired millions of immigrants, and it is not only a legend. Many companies in Silicon Valley were founded by people born abroad, and in 2025 the income of the typical American household was higher than ever. However, the ladder is harder to climb than it used to be. University is expensive, an illness can ruin a family, and children of the rich usually stay rich. The heads of the largest companies earned 312 times as much as their employees in 2025. The danger of the dream is that it can turn into a reproach: if success depends only on effort, then the poor must be lazy, which is false and cruel. I would therefore say that the dream is alive, but unevenly distributed. It needs good schools, affordable healthcare and a little luck. A country should not promise everyone the top floor. It should at least repair the lift.
 > Ce modèle fait 165 mots.
 
@@ -27106,7 +27106,7 @@ Un groupe d’électroménager veut rouvrir l’ancienne papeterie Lund, à Salt
 
 # Le document professionnel : ce que l’on attend de vous | 6
 
-« Write it as if I were busy, tired and slightly deaf », conseille Priya. Louison relit son courriel de deux pages. Elle garde trois phrases. Priya répond dans la minute. Miracle, dit Dolly. « No », dit Priya. « Method. »
+“Write it as if I were busy, tired and slightly deaf”, conseille Priya. Louison relit son courriel de deux pages. Elle garde trois phrases. Priya répond dans la minute. Miracle, dit Dolly. “No”, dit Priya. “Method.”
 
 À l’examen, la seconde partie demande un document professionnel de 150 mots environ, sur 5 points. C’est souvent la partie la plus facile à réussir, à condition de respecter les règles du jeu. Cette partie 6 vous les donne une par une.
 
@@ -27172,7 +27172,7 @@ En anglais professionnel, on écrit simplement et poliment. Les phrases font qui
 > 2. We cannot give you a refund at present.
 > 3. Please contact me if you have any questions.
 
-?! Pour ce sujet, répondez aux cinq questions, sans rédiger : « You are Imogen Hale. Staff have complained about the new car park rules. Write a memo to explain them and announce a meeting. »
+?! Pour ce sujet, répondez aux cinq questions, sans rédiger : “You are Imogen Hale. Staff have complained about the new car park rules. Write a memo to explain them and announce a meeting.”
 > **Qui écrit ?** Imogen Hale, responsable des ressources humaines.
 > **Qui lit ?** Tout le personnel.
 > **Pourquoi ?** Expliquer les règles et calmer.
@@ -27186,7 +27186,7 @@ En anglais professionnel, on écrit simplement et poliment. Les phrases font qui
 
 # Le courriel, de l’objet à la signature | 6
 
-Rupert envoie un courriel à toute l’usine. Objet : « Hi ». Contenu : « See attached. » Pièce jointe : oubliée. Il reçoit cent trente-neuf réponses. La plus courte dit simplement : « See what? »
+Rupert envoie un courriel à toute l’usine. Objet : “Hi”. Contenu : “See attached.” Pièce jointe : oubliée. Il reçoit cent trente-neuf réponses. La plus courte dit simplement : “See what?”
 
 ## Sept étages
 
@@ -27258,7 +27258,7 @@ Aux États-Unis : “Sincerely” ou “Sincerely yours”. Juste avant, une phr
 > Accounts Department
 > Ce modèle fait 109 mots.
 
-?! Corrigez les huit fautes de ce courriel : « Dear Mister Peter, i write you for to confirm the meeting of monday. I join the plan. I am looking forward to see you. Best regard. »
+?! Corrigez les huit fautes de ce courriel : “Dear Mister Peter, i write you for to confirm the meeting of monday. I join the plan. I am looking forward to see you. Best regard.”
 > Dear Mr Lund, I am writing to confirm the meeting on Monday. Please find attached the plan. I am looking forward to seeing you. Best regards.
 > **Les huit.** Mr, le nom de famille, I, am writing, to confirm, on Monday, attached, seeing. Et “regards” prend un “s”, en prime.
 
@@ -27269,7 +27269,7 @@ Aux États-Unis : “Sincerely” ou “Sincerely yours”. Juste avant, une phr
 
 # La lettre, en tenue du dimanche | 6
 
-Winifred n’envoie pas de courriels. Elle écrit des lettres, à la plume, et les poste elle-même. La banque répond toujours dans la journée. « A letter », dit-elle, « is an e-mail that has dressed for dinner. »
+Winifred n’envoie pas de courriels. Elle écrit des lettres, à la plume, et les poste elle-même. La banque répond toujours dans la journée. “A letter”, dit-elle, “is an e-mail that has dressed for dinner.”
 
 ## Où placer quoi
 
@@ -27344,7 +27344,7 @@ Winifred n’envoie pas de courriels. Elle écrit des lettres, à la plume, et l
 
 # Le mémo : pour les collègues, sans fioritures | 6
 
-Un mémo est affiché sur le réfrigérateur : « TO: The person who eats my yoghurt. FROM: Barry. SUBJECT: I know. » Le yaourt n’a plus jamais disparu. C’est, de l’avis général, le meilleur mémo de l’année.
+Un mémo est affiché sur le réfrigérateur : “TO: The person who eats my yoghurt. FROM: Barry. SUBJECT: I know.” Le yaourt n’a plus jamais disparu. C’est, de l’avis général, le meilleur mémo de l’année.
 
 ## Quatre lignes, puis droit au but
 
@@ -27420,7 +27420,7 @@ Certains mémos ne donnent pas un ordre, mais un **conseil** à un chef.
 
 # Le ton : dire non en souriant | 6
 
-Courriel de Louison à un fournisseur : « Send the kettles now. You are late. » Réponse : rien, pendant six jours. Priya corrige : « Would it be possible to receive the kettles by Friday? » Réponse : « Of course! » en onze minutes.
+Courriel de Louison à un fournisseur : “Send the kettles now. You are late.” Réponse : rien, pendant six jours. Priya corrige : “Would it be possible to receive the kettles by Friday?” Réponse : “Of course!” en onze minutes.
 
 ## Adoucir sans mollir
 
@@ -27575,7 +27575,7 @@ Dolly a acheté un parapluie « garanti à vie ». Il a vécu onze minutes. Sa p
 
 # Répondre à une plainte et s’excuser | 6
 
-Le fabricant de parapluies a répondu à Dolly. Il s’excuse, il rembourse, il joint un parapluie de golf. Dolly est conquise. Elle en a racheté trois. « A good apology », note Priya, « is the cheapest advertising in the world. »
+Le fabricant de parapluies a répondu à Dolly. Il s’excuse, il rembourse, il joint un parapluie de golf. Dolly est conquise. Elle en a racheté trois. “A good apology”, note Priya, “is the cheapest advertising in the world.”
 
 ## Cinq temps pour retourner une colère
 
@@ -27650,7 +27650,7 @@ L’**explication** tient en une phrase. Au-delà, elle devient une excuse, au m
 
 # Refuser sans fermer la porte | 6
 
-Le cirque de Leeds demande à Pemberton 400 bouilloires gratuites, « pour les éléphants ». Rupert écrit : « No. » Louison ajoute trente mots. Le cirque remercie et invite toute l’usine. Trente mots, cent quarante billets.
+Le cirque de Leeds demande à Pemberton 400 bouilloires gratuites, « pour les éléphants ». Rupert écrit : “No.” Louison ajoute trente mots. Le cirque remercie et invite toute l’usine. Trente mots, cent quarante billets.
 
 ## Le sandwich
 
@@ -27804,7 +27804,7 @@ Un futur comptable écrira ce genre de courriel toute sa vie. En anglais, on par
 
 # Négocier par écrit : devis, offres, contre-offres | 6
 
-Un grand hôtel de Bath veut 800 bouilloires. Son directeur écrit : « Price? » Un mot, un point d’interrogation. Louison inspire. Entre ce mot et un contrat, il faudra quatre courriels et beaucoup de politesse.
+Un grand hôtel de Bath veut 800 bouilloires. Son directeur écrit : “Price?” Un mot, un point d’interrogation. Louison inspire. Entre ce mot et un contrat, il faudra quatre courriels et beaucoup de politesse.
 
 ## Les étapes d’une vente
 
@@ -27881,7 +27881,7 @@ Le conditionnel est ici un bouclier. Il propose sans promettre.
 
 # Se présenter : CV et lettre de motivation | 6
 
-Camille a envoyé trente lettres identiques. Une seule réponse, d’un cabinet de Leeds : « Dear Camille, we are not Barclays. » Le nom de la banque était resté dans la première ligne. La trente et unième lettre commence par une vraie question.
+Camille a envoyé trente lettres identiques. Une seule réponse, d’un cabinet de Leeds : “Dear Camille, we are not Barclays.” Le nom de la banque était resté dans la première ligne. La trente et unième lettre commence par une vraie question.
 
 ## Une lettre qui parle d’eux
 
@@ -27940,7 +27940,7 @@ Une mauvaise lettre dit « moi, moi, moi ». Une bonne lettre dit : « voici ce 
 | created | Created a budget file for the club |
 | checked | Checked 300 invoices a week |
 
-?! Écrivez votre propre lettre de 135 à 165 mots pour l’annonce suivante : « Junior auditor, Hart & Walsh, Bristol. Curious, organised, good French. Start: September 2027. » Voici un modèle pour comparer.
+?! Écrivez votre propre lettre de 135 à 165 mots pour l’annonce suivante : “Junior auditor, Hart & Walsh, Bristol. Curious, organised, good French. Start: September 2027.” Voici un modèle pour comparer.
 > **Modèle.** Dear Ms Walsh,
 > I am writing to apply for the position of junior auditor advertised on your website.
 > I will complete the DCG, a French degree in accounting and management, in June. Audit has attracted me since a teacher asked us to find the missing cow in the accounts of a farm. It took me a week, and I have wanted to do this job ever since.
@@ -27958,7 +27958,7 @@ Une mauvaise lettre dit « moi, moi, moi ». Une bonne lettre dit : « voici ce 
 
 # Le rapport court : éclairer une décision | 6
 
-Tobias remet à Winifred un rapport de quarante pages sur les ampoules. Elle le soupèse. « What does it say? » « Change them. » « Then write that », dit-elle. « On one page. And tell me why on the same page. »
+Tobias remet à Winifred un rapport de quarante pages sur les ampoules. Elle le soupèse. “What does it say?” “Change them.” “Then write that”, dit-elle. “On one page. And tell me why on the same page.”
 
 ## Cinq titres
 
@@ -28029,7 +28029,7 @@ Le rapport est **impersonnel** : “It was found that…”, “The survey shows
 
 # Annoncer, inviter, féliciter | 6
 
-L’affiche de Dolly pour la fête de l’usine : « PARTY!!! Friday!!! Bring something!!! » Trente personnes apportent des œufs durs. L’année suivante, Louison relit l’affiche. Elle précise le lieu, l’heure et le mot « dessert ».
+L’affiche de Dolly pour la fête de l’usine : “PARTY!!! Friday!!! Bring something!!!” Trente personnes apportent des œufs durs. L’année suivante, Louison relit l’affiche. Elle précise le lieu, l’heure et le mot « dessert ».
 
 ## Tout ce qu’une annonce doit dire
 
@@ -28100,7 +28100,7 @@ Les cinq questions du journaliste, “**the five Ws**” : who, what, when, wher
 
 # Les faux amis du comptable | 6
 
-« Our benefits have increased and we have actually realised a good exercise », annonce fièrement un visiteur français. Silence. « He goes to the gym? » murmure Dolly. Voici les mots qui vous trahiront le plus volontiers.
+“Our benefits have increased and we have actually realised a good exercise”, annonce fièrement un visiteur français. Silence. “He goes to the gym?” murmure Dolly. Voici les mots qui vous trahiront le plus volontiers.
 
 ## Au bureau des comptes
 
@@ -28256,7 +28256,7 @@ La “**sales tax**” américaine n’est pas une TVA. Elle se paie une seule f
 > 3. The truck needs gas.
 > 4. I live in an apartment on the first floor.
 
-?! Une cliente de l’Ohio reçoit ce message : « Please pop your cheque in the post, or do a transfer from your current account. Our holidays start on 05/07. » Réécrivez-le pour elle, avec une date sans piège : le 5 juillet.
+?! Une cliente de l’Ohio reçoit ce message : “Please pop your cheque in the post, or do a transfer from your current account. Our holidays start on 05/07.” Réécrivez-le pour elle, avec une date sans piège : le 5 juillet.
 > Please mail us your check, or make a transfer from your checking account. Our vacation starts on July 5.
 > **Le piège.** “05/07” se lit le 7 mai aux États-Unis.
 
@@ -28268,7 +28268,7 @@ La “**sales tax**” américaine n’est pas une TVA. Elle se paie une seule f
 
 # La boîte à phrases | 6
 
-Au-dessus de son bureau, Louison a punaisé quarante phrases. « Isn’t that cheating? » demande le stagiaire. « It is a toolbox », répond Barry. « Nobody makes a new hammer every morning. »
+Au-dessus de son bureau, Louison a punaisé quarante phrases. “Isn’t that cheating?” demande le stagiaire. “It is a toolbox”, répond Barry. “Nobody makes a new hammer every morning.”
 
 Choisissez deux phrases par tableau. Apprenez-les. Elles vous serviront à chaque épreuve et dans toute votre carrière.
 
@@ -28351,7 +28351,7 @@ Choisissez deux phrases par tableau. Apprenez-les. Elles vous serviront à chaqu
 
 # Trois documents contre la montre | 6
 
-Imogen pose un minuteur en forme de bouilloire. « Forty minutes per document. When it whistles, you put down your pen. » Louison demande ce qui se passe en cas de retard. « Nothing. But Overdraft will look at you. »
+Imogen pose un minuteur en forme de bouilloire. “Forty minutes per document. When it whistles, you put down your pen.” Louison demande ce qui se passe en cas de retard. “Nothing. But Overdraft will look at you.”
 
 Voici trois sujets complets, comme à l’examen. Écrivez **avant** de lire le modèle. Puis corrigez-vous avec la grille.
 
@@ -28420,7 +28420,7 @@ Ce barème est le nôtre. L’examen peut répartir les points autrement.
 
 # Trois heures, une théière et un stylo | 7
 
-Veille d’examen blanc à Saltmere. Louison a prévu trois heures d’écriture. Dolly a prévu trois heures de thé. À la fin, l’une a rendu une copie sans conclusion, l’autre une théière sans thé. « You see », dit Dolly, « I planned mine. »
+Veille d’examen blanc à Saltmere. Louison a prévu trois heures d’écriture. Dolly a prévu trois heures de thé. À la fin, l’une a rendu une copie sans conclusion, l’autre une théière sans thé. “You see”, dit Dolly, “I planned mine.”
 
 Beaucoup de candidats connaissent assez d’anglais pour réussir. Ce qui leur manque, c’est du temps au bon endroit. Ce chapitre vous donne un **plan de vol**. Vous le suivrez d’abord avec raideur, puis avec souplesse.
 
@@ -28512,7 +28512,7 @@ Notez vos temps à chaque sujet blanc. En trois essais, vous verrez où fuient v
 
 # Lire quatre documents sans se noyer | 7
 
-Overdraft a mangé la moitié du dossier de presse. Louison doit deviner la fin des articles. Surprise : avec le titre, la première phrase et la dernière, elle y arrive. « The cat has invented fast reading », conclut Barry.
+Overdraft a mangé la moitié du dossier de presse. Louison doit deviner la fin des articles. Surprise : avec le titre, la première phrase et la dernière, elle y arrive. “The cat has invented fast reading”, conclut Barry.
 
 ## Trois lectures valent mieux qu’une
 
@@ -28700,7 +28700,7 @@ Relisez la première phrase : elle annonce l’idée. La dernière mène à la p
 
 # Raccourcir sans blesser | 7
 
-La synthèse de Louison fait 341 mots. Elle supprime la conclusion. Priya la remet en place et retire dix adjectifs, trois exemples et un « il est à noter que ». 262. « You don’t cut the legs », explique Priya. « You cut the hair. »
+La synthèse de Louison fait 341 mots. Elle supprime la conclusion. Priya la remet en place et retire dix adjectifs, trois exemples et un « il est à noter que ». 262. “You don’t cut the legs”, explique Priya. “You cut the hair.”
 
 ## Compter comme le jury
 
@@ -28782,7 +28782,7 @@ Moins fréquent, mais plus inquiétant : 190 mots. Il ne faut pas gonfler, il fa
 
 # Un dessin, un détective, une loupe | 7
 
-Le dessin du jour montre un éléphant en costume, assis sur une chaise minuscule, dans une salle de réunion. Tout le monde parle du temps qu’il fait. Hugo décrit la chaise. Dolly soupire. « Hugo, darling. The elephant. »
+Le dessin du jour montre un éléphant en costume, assis sur une chaise minuscule, dans une salle de réunion. Tout le monde parle du temps qu’il fait. Hugo décrit la chaise. Dolly soupire. “Hugo, darling. The elephant.”
 
 Vous avez rencontré les quatre marches du commentaire dans le dossier du module 3. Cette fois, on apprend à **voir**.
 
@@ -28874,7 +28874,7 @@ Presque tous les dessins de presse utilisent un ou deux de ces procédés.
 
 # Du dessin à l’opinion : le commentaire | 7
 
-« I agree with the cartoonist. The end. » Aisha lit le commentaire de Louison et compte. « Seven words. You have one hundred and forty-three left. What would the cartoonist’s mother say? And his boss? » C’est ainsi que l’on fabrique un paragraphe.
+“I agree with the cartoonist. The end.” Aisha lit le commentaire de Louison et compte. “Seven words. You have one hundred and forty-three left. What would the cartoonist’s mother say? And his boss?” C’est ainsi que l’on fabrique un paragraphe.
 
 ## Un commentaire en trois étages
 
@@ -29074,7 +29074,7 @@ Pour le passage 1, posez le doigt sur chaque verbe et demandez : « Qui ? Quand 
 ~ Most of people agree the news were bad.
 > “Most people” sans “of” ni “the”. “Agree” est un verbe. “News” est singulier.
 
-?! Quinze fautes se cachent dans ce courriel. Trouvez-les toutes. « Dear Miss Reed, I write you about the informations that you have sent me yesterday. I am agree with the most of your remarks, but I look forward to discuss about one point. Our society have grow since three years and we need an advice. It exists many solutions. Could you explain me the more cheap? Cordially, Louison. »
+?! Quinze fautes se cachent dans ce courriel. Trouvez-les toutes. “Dear Miss Reed, I write you about the informations that you have sent me yesterday. I am agree with the most of your remarks, but I look forward to discuss about one point. Our society have grow since three years and we need an advice. It exists many solutions. Could you explain me the more cheap? Cordially, Louison.”
 > **Version corrigée.** Dear Ms Reed, I am writing about the information that you sent me yesterday. I agree with most of your remarks, but I look forward to discussing one point. Our company has been growing for three years and we need some advice. There are many solutions. Could you explain the cheapest one to me? Kind regards, Louison.
 > **Le compte.** 1. Miss. 2. I write you. 3. informations. 4. have sent. 5. am agree. 6. the most of. 7. to discuss. 8. about. 9. society. 10. have grow. 11. since. 12. an advice. 13. it exists. 14. explain me. 15. the more cheap. La formule finale “Cordially” n’est pas une faute, mais “Kind regards” est plus naturel.
 
@@ -29116,7 +29116,7 @@ Pour le passage 1, posez le doigt sur chaque verbe et demandez : « Qui ? Quand 
 
 # Dix-huit cas éclairs, première moitié | 7
 
-Priya a rempli une bouilloire de petits papiers. Sur chacun, une question de dix minutes. « Pick one with your tea », propose-t-elle. Au bout de deux semaines, tout le service pioche, même Barry, qui répond uniquement par des soupirs.
+Priya a rempli une bouilloire de petits papiers. Sur chacun, une question de dix minutes. “Pick one with your tea”, propose-t-elle. Au bout de deux semaines, tout le service pioche, même Barry, qui répond uniquement par des soupirs.
 
 Prenez un cas par jour. Écrivez d’abord, lisez ensuite. Chaque cas tient en dix minutes.
 
@@ -29398,7 +29398,7 @@ Cachez la colonne de droite. Répondez à voix haute. En dessous de 24 sur 30, r
 
 # Sujet complet n° 1 : la facture du nuage | 7
 
-« Where is the cloud? » demande Winifred. « In a building in Slough, mostly », répond Tobias. « And what does it eat? » « Electricity. » « Then it isn’t a cloud », dit Winifred. « It’s a cow. »
+“Where is the cloud?” demande Winifred. “In a building in Slough, mostly”, répond Tobias. “And what does it eat?” “Electricity.” “Then it isn’t a cloud”, dit Winifred. “It’s a cow.”
 
 Installez-vous. Trois heures, un stylo, aucun dictionnaire. Le corrigé attend au chapitre suivant. Il ne s’envolera pas.
 
@@ -29436,7 +29436,7 @@ Les journaux, les villes de Saltmere et de Willow Bend et leurs habitants sont i
 
 ## Document 4
 
-!exemple [Dessin imaginaire de « The City Compass », juin 2027] La nuit. À gauche, une petite maison plongée dans le noir. Par la fenêtre, on voit une grand-mère emmitouflée dans trois écharpes. Elle tricote à la lueur d’une bougie et parle à son téléphone : “How can I use less electricity?” À droite, un bâtiment gigantesque, sans fenêtres, brille de mille lumières. Sur sa façade : “DATA CENTRE”. De ses haut-parleurs sort une bulle immense, si grande qu’elle recouvre la lune : “Great question! Here are 100 tips!”
+!exemple [Dessin imaginaire de “The City Compass”, juin 2027] La nuit. À gauche, une petite maison plongée dans le noir. Par la fenêtre, on voit une grand-mère emmitouflée dans trois écharpes. Elle tricote à la lueur d’une bougie et parle à son téléphone : “How can I use less electricity?” À droite, un bâtiment gigantesque, sans fenêtres, brille de mille lumières. Sur sa façade : “DATA CENTRE”. De ses haut-parleurs sort une bulle immense, si grande qu’elle recouvre la lune : “Great question! Here are 100 tips!”
 
 ## Avant de tourner la page
 
@@ -29463,7 +29463,7 @@ Les journaux, les villes de Saltmere et de Willow Bend et leurs habitants sont i
 
 # Corrigé du sujet n° 1 | 7
 
-Louison pose sa copie sur le bureau de Priya. Overdraft s’assoit dessus. « He always starts with the introduction », dit Priya. Dix minutes plus tard, le chat se lève. Il manque une virgule, et le numéro du document 3.
+Louison pose sa copie sur le bureau de Priya. Overdraft s’assoit dessus. “He always starts with the introduction”, dit Priya. Dix minutes plus tard, le chat se lève. Il manque une virgule, et le numéro du document 3.
 
 ## Étape 1. Le tableau
 
@@ -29561,7 +29561,7 @@ Cette grille est la nôtre. Elle sert à vous entraîner, l’examen peut répar
 
 # Sujet complet n° 2 : encore cinq minutes, monsieur le bourreau | 7
 
-Barry a soixante-cinq ans, deux genoux en désaccord et un cadeau de départ déjà choisi : une canne à pêche. « Two more years », annonce la lettre de l’État. Il relit la lettre. Il regarde la canne. La canne, elle, a tout son temps.
+Barry a soixante-cinq ans, deux genoux en désaccord et un cadeau de départ déjà choisi : une canne à pêche. “Two more years”, annonce la lettre de l’État. Il relit la lettre. Il regarde la canne. La canne, elle, a tout son temps.
 
 Même règle que pour le premier sujet : trois heures, sans aide, puis le corrigé.
 
@@ -29599,7 +29599,7 @@ Les journaux et les personnes sont imaginaires. Les chiffres du document 1 et la
 
 ## Document 4
 
-!exemple [Dessin imaginaire de « The City Compass », mai 2027] Une salle de réunion décorée de ballons et d’une banderole : “HAPPY RETIREMENT, RON!” Un vieil homme en cardigan s’apprête à souffler ses bougies. Il y en a tant que le gâteau ressemble à un incendie. Un jeune patron, tout sourire, lui tend une superbe montre en or : “It’s a gift from all of us. And it has an alarm. See you on Monday at eight!” Derrière eux, un petit homme efface un nombre sur un tableau : 66, 67, 68…
+!exemple [Dessin imaginaire de “The City Compass”, mai 2027] Une salle de réunion décorée de ballons et d’une banderole : “HAPPY RETIREMENT, RON!” Un vieil homme en cardigan s’apprête à souffler ses bougies. Il y en a tant que le gâteau ressemble à un incendie. Un jeune patron, tout sourire, lui tend une superbe montre en or : “It’s a gift from all of us. And it has an alarm. See you on Monday at eight!” Derrière eux, un petit homme efface un nombre sur un tableau : 66, 67, 68…
 
 ## Avant de tourner la page
 
@@ -29624,7 +29624,7 @@ Les journaux et les personnes sont imaginaires. Les chiffres du document 1 et la
 
 # Corrigé du sujet n° 2 | 7
 
-« How did it go? » demande Barry. Louison lui tend sa synthèse. Il ne lit pas le français, mais il hoche la tête au mot « genoux ». « That bit is good », dit-il. Il avait raison, c’était la meilleure phrase.
+“How did it go?” demande Barry. Louison lui tend sa synthèse. Il ne lit pas le français, mais il hoche la tête au mot « genoux ». “That bit is good”, dit-il. Il avait raison, c’était la meilleure phrase.
 
 ## Étape 1. Le tableau
 
@@ -29704,7 +29704,7 @@ Les journaux et les personnes sont imaginaires. Les chiffres du document 1 et la
 
 !attention [Un mémo ne dit pas Dear] To, From, Date, Subject. Pas de “Dear”, pas de “Yours sincerely”. Une copie qui ajoute les deux confond le mémo et la lettre.
 
-!scene [Le lendemain] Barry lit le mémo devant la machine à café. « Three days a week », dit-il. Il compte sur ses doigts, qui sont grands. « That’s four days of fishing. » Aisha, qui lui a appris à souder, lui rappelle qu’il devra former quelqu’un à son tour. « Me? » demande Barry. « With words? »
+!scene [Le lendemain] Barry lit le mémo devant la machine à café. “Three days a week”, dit-il. Il compte sur ses doigts, qui sont grands. “That’s four days of fishing.” Aisha, qui lui a appris à souder, lui rappelle qu’il devra former quelqu’un à son tour. “Me?” demande Barry. “With words?”
 
 = To adjust : adapter, ajuster.
 = Voluntary : volontaire, facultatif. Voluntary work est le bénévolat.
@@ -29912,7 +29912,7 @@ Dans la poche de droite, Louison retrouve “climate change”, un ticket de cai
 
 # Les chiffres dans la manche | 7
 
-Au concours de quiz du pub, l’équipe de Pemberton gagne grâce à une seule réponse : 13,4 %. « How on earth did you know that? » demande l’animateur. « She’s an accountant », répond Dolly. « She collects them, like stamps. »
+Au concours de quiz du pub, l’équipe de Pemberton gagne grâce à une seule réponse : 13,4 %. “How on earth did you know that?” demande l’animateur. “She’s an accountant”, répond Dolly. “She collects them, like stamps.”
 
 Un chiffre juste, cité au bon moment, donne du poids à un commentaire. Trois ou quatre suffisent. Choisissez vos préférés. Tous ont été vérifiés fin décembre 2026, et tous **vieilliront**. Donnez donc toujours l’année.
 
