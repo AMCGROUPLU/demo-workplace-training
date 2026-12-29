@@ -6358,11 +6358,56 @@ Un article mal cité coûte plus cher qu’un article oublié. Si vous doutez du
 
 !retenir Une nuit de sommeil vaut mieux qu’un chapitre de plus. Vous savez déjà beaucoup de choses. Demain, il suffira de les appliquer, une condition après l’autre.`,"dcg-ue-10-comptabilite-approfondie":`# Un bateau, trois valeurs | 1
 
-À Lorient, un voilier de douze mètres attend sous la bâche. Il a coûté 310 000 € à fabriquer. Un client en donnerait 420 000. Un ferrailleur, 40 000. « Alors, il vaut combien ? » demande Soizic, la patronne des Chantiers Kerdoran. Gwen, sa directrice financière, répond : « Ça dépend du livre que l’on ouvre. »
+À Lorient, un voilier de douze mètres attend sous la bâche. Il a coûté 310 000 € à fabriquer. Un client en donnerait 420 000. Un ferrailleur, 40 000. « Alors, il vaut combien ? » demande Soizic, la patronne des Chantiers Kerdoran. Gwen, sa directrice financière, sourit : « Ça dépend du livre que l’on ouvre. »
 
-!attention [Droit français] Ce livre suit les règles comptables françaises vérifiées en décembre 2026, avec les nouveautés des exercices 2027. Au Luxembourg, le plan comptable normalisé porte d’autres numéros. Le jour de l’épreuve, on applique le texte en vigueur au 1er janvier de l’année.
+!attention [Droit français] Ce livre suit les règles comptables françaises vérifiées en décembre 2026, avec les nouveautés des exercices ouverts en 2027. Au Luxembourg, le plan comptable normalisé porte d’autres numéros. Le jour de l’épreuve, on applique le texte en vigueur au 1er janvier de l’année.
 
-## Un langage, pas une photographie
+## Ce que vous savez déjà, ce que vous allez apprendre
+
+En comptabilité de base, on apprend à enregistrer : une facture, une paie, un amortissement. En comptabilité approfondie, on apprend à **choisir** et à **justifier**. Pour quel montant ce bien entre-t-il au bilan ? Ce risque est-il une dette ? Cette vente appartient-elle à cette année ou à la suivante ?
+
+| Comptabilité de base | Comptabilité approfondie |
+| Quel compte ? | Pourquoi ce compte et pas un autre ? |
+| Quel montant ? | Quelle valeur, à quelle date, avec quelle preuve ? |
+| Une réponse | Parfois deux réponses permises, et un choix à expliquer |
+
+Le jury le répète chaque année : l’analyse compte autant que la technique. Une écriture juste sans explication ne vaut que la moitié du chemin.
+
+## Trois valeurs pour un seul voilier
+
+Revenons sous la bâche. Les trois chiffres de Soizic sont vrais tous les trois. Ils répondent à trois questions différentes.
+
+| Valeur | Question | Pour le voilier |
+| **Coût** | Combien avons-nous dépensé pour l’avoir ? | 310 000 € |
+| **Valeur de marché** | Combien nous en donnerait un acheteur aujourd’hui ? | 420 000 € |
+| **Valeur de casse** | Combien resterait-il si tout s’arrêtait ? | 40 000 € |
+
+La règle française choisit le **coût**. On l’appelle le principe du coût historique. Le voilier reste donc dans le stock pour 310 000 €. Le gain de 110 000 € existe dans la tête de Soizic, pas encore dans les livres. Il y entrera le jour où un client prendra la barre.
+
+!exemple [Et si la mer se fâche] Une tempête casse le mât. Le voilier ne se vendrait plus que 290 000 €, frais de vente déduits. Cette fois, on ne se tait pas : la perte probable de 20 000 € entre tout de suite dans les comptes. Une hausse attend. Une baisse n’attend pas. C’est la prudence.
+
+## Le vocabulaire des valeurs
+
+Le mot « valeur » tout seul ne veut rien dire. Dans une copie, il lui faut toujours un prénom.
+
+| Nom complet | Ce que c’est |
+| Valeur d’entrée | Le montant inscrit le premier jour |
+| Valeur brute | Le montant d’entrée, sans rien retirer |
+| Valeur nette comptable | La valeur brute, moins les amortissements et les dépréciations |
+| Valeur vénale | Le prix que l’on tirerait d’une vente normale, frais de vente déduits |
+| Valeur d’usage | Ce que le bien rapportera encore si on le garde |
+| Valeur actuelle | La plus haute des deux précédentes |
+| Valeur nominale | Le montant écrit sur un titre, comme une action de 50 € |
+
+%flux La vie d’une valeur : Entrée au coût > Usure chaque année > Comparaison à la clôture > Dépréciation éventuelle > Sortie
+
+? Une grue vaut 60 000 € nets dans les comptes. Un voisin en offre 52 000 €. Si on la garde, elle rapportera l’équivalent de 58 000 €. Quelle est sa valeur actuelle ?
++ 58 000 €
+~ 52 000 €
+~ 60 000 €
+> La valeur actuelle est la plus haute entre la valeur vénale et la valeur d’usage. Un patron raisonnable choisit la meilleure des deux issues.
+
+## Un langage qui évolue
 
 La comptabilité ressemble à une langue. Elle a un vocabulaire, les comptes. Une grammaire, la partie double. Et des académiciens qui changent les règles de temps en temps, pour le plus grand bonheur des éditeurs de manuels.
 
@@ -6374,84 +6419,563 @@ La comptabilité ressemble à une langue. Elle a un vocabulaire, les comptes. Un
 | 2025 | L’exceptionnel se réduit, les transferts de charges disparaissent |
 | 2027 | De nouvelles règles précisent quand compter une vente |
 
-## Le même bateau, deux grammaires
+Conséquence pratique : un vieux manuel peut contenir des comptes qui n’existent plus. Si vous travaillez sur des annales d’avant 2025, traduisez les numéros. Le dernier chapitre de ce livre donne la table de traduction.
 
-Les groupes cotés parlent IFRS. Kerdoran parle plan comptable général. Voici où les deux langues se séparent vraiment.
+## Les personnages
+
+Nous suivrons les **Chantiers Kerdoran**, une société anonyme de Lorient qui construit et répare des bateaux. Vous croiserez :
+
+- **Soizic**, la patronne, qui décide vite et compte plus tard ;
+- **Gwen**, la directrice financière, qui compte d’abord ;
+- **Yann**, le jeune comptable, qui pose les questions que vous vous posez ;
+- **M. Tanguy**, le commissaire aux comptes, qui arrive toujours avec son propre sandwich ;
+- **Kerdoran Énergie**, une filiale qui naîtra au module 3 ;
+- **les Voiles du Ter**, une école de voile associative, au module 5.
+
+Sauf indication contraire, l’exercice va du 1er janvier au 31 décembre, la TVA est à 20 % et l’impôt sur les sociétés à 25 %.
+
+?! Yann a trouvé trois affirmations dans un forum. Dites si elles sont justes et corrigez-les. A : « Le bilan montre ce que vaut l’entreprise. » B : « Un terrain acheté 80 000 € en 1998 et valant 400 000 € aujourd’hui doit être inscrit pour 400 000 €. » C : « Un bien ne peut jamais apparaître au bilan pour moins que son coût. »
+> **A. Faux.** Le bilan montre surtout ce que les biens ont **coûté**, moins l’usure. Une entreprise peut valoir bien plus, grâce à ses clients ou à son savoir-faire, ou bien moins.
+> **B. Faux en général.** Le terrain reste à 80 000 €. L’entreprise peut choisir une réévaluation de l’ensemble de ses immobilisations corporelles et financières, mais c’est une option rare, étudiée au module 2.
+> **C. Faux.** L’amortissement et la dépréciation font baisser la valeur nette sous le coût. C’est même leur métier.
+
+= Coût historique : Montant payé pour acquérir ou produire un bien, conservé dans les comptes ensuite.
+= Valeur vénale : Prix d’une vente dans des conditions normales de marché, moins les frais de cette vente.
+= Valeur nette comptable : Valeur brute diminuée des amortissements et des dépréciations.
+
+!retenir Le mot « valeur » a besoin d’un prénom. Et avant de chercher un chiffre, cherchez la question à laquelle il répond.
+
+# Ceux qui écrivent les règles | 1
+
+M. Tanguy pose un gros classeur sur la table. Yann le soupèse. « Qui a écrit tout ça ? » Le commissaire compte sur ses doigts : « Des gens à Londres, des gens à Bruxelles, des gens à Paris. Et ils se parlent. Parfois. »
+
+## Pourquoi des règles communes
+
+Imaginez une régate où chaque bateau choisirait son parcours. Le premier arrivé ne prouverait rien. Avec les comptes, c’est pareil : sans règles communes, deux bénéfices ne se comparent pas. **Normaliser**, c’est fixer le parcours.
+
+Ceux qui lisent les comptes en ont tous besoin.
+
+| Lecteur | Sa question |
+| Le banquier | Me rendra-t-on mon argent ? |
+| L’associé | Mon argent travaille-t-il bien ? |
+| L’État | Le bénéfice imposable est-il juste ? |
+| Le salarié | L’entreprise est-elle solide ? |
+| Le fournisseur | Serai-je payé ? |
+
+## L’IASB, à Londres
+
+L’**IASB** est un organisme privé et indépendant. Il écrit les normes comptables **internationales**, les IFRS. Ses membres viennent du monde entier. Il ne dépend d’aucun pays et n’a donc aucun pouvoir de contrainte : ce sont les États qui décident d’appliquer ses textes ou non.
+
+Son point de vue est clair : les comptes servent d’abord à ceux qui **apportent de l’argent**, les investisseurs et les prêteurs. Cela explique beaucoup de choix, comme le goût pour les valeurs de marché.
+
+## L’Europe, au milieu
+
+En 2002, l’Union européenne a pris un règlement décisif. Depuis 2005, les groupes **cotés** en bourse publient leurs comptes **consolidés** en normes IFRS. Mais l’Europe ne signe pas les yeux fermés. Chaque norme passe par une procédure d’**adoption**. Une norme publiée à Londres et pas encore adoptée à Bruxelles ne s’applique pas chez nous.
+
+%flux Le voyage d’une norme internationale : L’IASB publie > L’Europe examine > La Commission adopte > Le Journal officiel la publie > Les groupes cotés l’appliquent
+
+## L’ANC, à Paris
+
+L’**Autorité des normes comptables**, ANC, a été créée en 2009. Elle a trois missions :
+
+- écrire les règles comptables françaises, sous forme de **règlements** ;
+- donner son avis sur les textes qui touchent à la comptabilité ;
+- faire entendre la voix de la France dans les débats internationaux.
+
+Un règlement de l’ANC ne devient obligatoire qu’après une signature : il est **homologué** par un arrêté des ministres, puis publié au Journal officiel. Avant cela, c’est un projet.
+
+Le plus célèbre de ses règlements porte le numéro 2014-03 : c’est le **plan comptable général**, PCG. Chaque réforme vient le modifier. Celle entrée en vigueur en 2025 a redéfini le résultat exceptionnel. Celle qui vaut pour les exercices ouverts dès le 1er janvier 2027 précise la comptabilisation des ventes.
+
+## L’AMF, le gendarme de la bourse
+
+L’**Autorité des marchés financiers**, AMF, n’écrit pas de normes comptables. Elle protège l’épargne placée en bourse. Pour cela, elle vérifie que les sociétés cotées donnent une information **exacte, précise et sincère**. Elle peut demander des corrections, enquêter et sanctionner.
+
+| Organisme | Où ? | Ce qu’il fait | Pour qui ? |
+| IASB | Londres | Écrit les normes IFRS | Le monde entier, si les États le veulent |
+| Commission européenne | Bruxelles | Adopte les IFRS et propose des directives | Les 27 États |
+| ANC | Paris | Écrit le plan comptable général | Toutes les entreprises françaises |
+| AMF | Paris | Contrôle l’information des sociétés cotées | Les épargnants |
+
+!exemple [Une information trop belle] Un fabricant de voiles coté annonce « une année exceptionnelle » et oublie de dire que son plus gros client vient de partir. L’AMF ne discute pas du choix d’un compte. Elle regarde si le public a été trompé.
+
+## La pyramide des textes
+
+Quand deux textes se contredisent, le plus haut gagne.
+
+%pyramide Du plus fort au plus précis : Droit européen > Code de commerce > Décrets du code de commerce > Règlements de l’ANC, dont le PCG > Commentaires et avis
+
+Le **code de commerce** pose les grands principes : tenir des livres, faire un inventaire, donner une image fidèle. Le **PCG** explique comment faire. Les **commentaires** de l’ANC, imprimés sous les articles, aident à comprendre. Ils n’ont pas la même force que l’article lui-même.
+
+Certains secteurs ont en plus leur propre règlement : les associations, les banques, les assurances, l’immobilier, l’agriculture coopérative.
+
+## Quand aucun texte ne répond
+
+Cela arrive. Le PCG prévoit alors une démarche : on cherche une règle qui traite d’un cas **semblable**, puis on revient aux principes. On ne va pas piocher librement dans les IFRS parce qu’elles arrangent.
+
+? Un nouveau règlement de l’ANC est adopté par le collège en mars, homologué en juin et publié en juillet, pour les exercices ouverts dès le 1er janvier suivant. Une entreprise peut-elle l’appliquer dès avril ?
++ Non : il n’a de force qu’après son homologation et sa publication, et à la date qu’il fixe
+~ Oui : le vote du collège suffit
+~ Oui, si le commissaire aux comptes est d’accord
+> Certains règlements permettent une application anticipée. Il faut alors que le texte le dise et qu’il soit publié.
+
+?! Un cousin de Soizic dirige une petite société non cotée. Il écrit : « J’ai lu une norme IFRS très pratique pour mes contrats de location. Je vais l’utiliser dans mes comptes annuels. » Répondez-lui en quatre phrases.
+> **Le principe.** Les comptes annuels d’une société française suivent le plan comptable général, qu’elle soit cotée ou non.
+> **Les IFRS.** Elles concernent les comptes consolidés : elles sont obligatoires pour les groupes cotés et possibles pour les autres groupes.
+> **Le risque.** Mélanger deux référentiels rend les comptes irréguliers.
+> **La solution.** Il peut donner dans l’annexe toutes les informations utiles sur ses locations.
+
+= Normalisation : Fixation de règles communes pour rendre les comptes comparables.
+= Homologation : Approbation d’un règlement de l’ANC par arrêté des ministres, qui le rend obligatoire.
+= Référentiel comptable : Ensemble cohérent de règles, comme le PCG ou les IFRS.
+
+!retenir L’IASB propose, l’Europe adopte, l’ANC écrit pour la France, l’AMF surveille la bourse.
+
+# Les principes à l’épreuve | 1
+
+Lundi matin. Soizic passe la tête par la porte : « J’ai cinq petites idées pour améliorer le résultat. » Gwen pose son café. Dans ce métier, une petite idée se mesure à la taille du principe qu’elle renverse.
+
+## À quoi sert un principe
+
+Une règle répond à un cas prévu. Un principe répond aux cas que personne n’a prévus. Au concours comme au bureau, il sert à **justifier**. Le correcteur attend rarement le nom seul. Il attend le nom, l’idée et le lien avec le cas.
+
+## Le but de tout : l’image fidèle
+
+Les comptes doivent être **réguliers**, c’est-à-dire conformes aux règles, **sincères**, c’est-à-dire de bonne foi, et donner une **image fidèle** du patrimoine, de la situation financière et du résultat.
+
+Si l’application d’une règle ne suffit pas, on ajoute une information dans l’annexe. Dans des cas très rares, on peut même s’écarter d’une règle parce qu’elle donnerait une image fausse. Il faut alors l’expliquer et le chiffrer.
+
+## Les cinq idées de Soizic
+
+**Idée 1. « Le brevet va nous rapporter une fortune. Inscrivons-le pour ce qu’il vaudra. »**
+Le **coût historique** l’interdit. On inscrit ce que le brevet a coûté.
+
+**Idée 2. « Nos titres ont gagné 9 000 € d’un côté et perdu 4 000 € de l’autre. Au total, on gagne. »**
+Deux principes répondent. La **prudence** : on compte la perte probable, pas le gain espéré. La **non-compensation** : on ne mélange pas un actif et un passif, ni un gain et une perte.
+
+**Idée 3. « Cette année, on amortit moins, l’an prochain on verra. »**
+La **permanence des méthodes** l’interdit. On garde les mêmes règles pour pouvoir comparer. Un changement demande une raison sérieuse et une explication.
+
+**Idée 4. « La facture de réparation de décembre, passons-la en janvier. »**
+L’**indépendance des exercices** l’interdit. Chaque année porte ses charges et ses produits, pas ceux de la voisine.
+
+**Idée 5. « L’assemblée a approuvé les comptes de l’an dernier, mais j’ai trouvé une erreur. Rouvrons-les. »**
+L’**intangibilité du bilan d’ouverture** l’interdit. Le bilan du 1er janvier est celui du 31 décembre. L’erreur se corrige dans l’année en cours.
+
+## Le tableau complet
+
+| Principe | En une phrase | Où on le croise dans ce livre |
+| Continuité d’exploitation | On suppose que l’entreprise continue | Amortissements, événements après la clôture |
+| Indépendance des exercices | À chaque année ses charges et ses produits | Ventes, contrats longs |
+| Coûts historiques | On garde le montant d’entrée | Immobilisations, stocks |
+| Prudence | Perte probable : oui. Gain espéré : non | Dépréciations, provisions, titres |
+| Permanence des méthodes | On ne change pas sans raison | Changements de méthode |
+| Non-compensation | Chaque élément séparément | Titres, stocks |
+| Intangibilité du bilan d’ouverture | L’ouverture reprend la clôture | Correction d’erreurs |
+| Importance relative | On soigne ce qui peut changer un avis | Annexe |
+| Bonne information | On dit ce que le lecteur doit savoir | Annexe |
+
+## Quand la continuité s’arrête
+
+Le principe de continuité tient tout l’édifice. On amortit un portique sur douze ans parce que l’on pense être encore là dans douze ans. Si l’entreprise va fermer, tout change :
+
+- les biens se comptent à leur **valeur de vente** ;
+- les dettes nées de la fermeture apparaissent, comme les indemnités de licenciement ;
+- l’annexe l’annonce clairement.
+
+!exemple [Le doute sérieux] Une filiale a perdu son seul client. La banque hésite. Rien n’est décidé, mais la suite est très incertaine. On garde la méthode normale, et l’annexe décrit l’**incertitude**. Le lecteur a le droit de savoir que le plancher craque, même s’il tient encore.
+
+## La réalité avant l’apparence ?
+
+Les IFRS regardent la **réalité économique** avant la forme juridique. Si une entreprise utilise un bien toute sa vie et en supporte tous les risques, il est « à elle », même sans titre de propriété.
+
+En France, le PCG regarde aussi le **contrôle** et pas seulement la propriété. Mais il s’arrête parfois à la forme juridique. L’exemple le plus connu est le **crédit-bail** : le bien n’apparaît pas à l’actif de celui qui l’utilise. Nous y reviendrons au module 2.
+
+? Une entreprise achète des moteurs avec une clause de réserve de propriété : tant qu’ils ne sont pas payés, ils appartiennent au vendeur. Qui les inscrit à son bilan ?
++ L’acheteur, dès la livraison, car il en a le contrôle
+~ Le vendeur, car il est encore propriétaire
+~ Personne, jusqu’au paiement
+> Ici, le droit français suit la réalité. L’acheteur a les risques et les avantages. La clause est signalée.
+
+## Écrire une justification qui rapporte des points
+
+%flux Trois phrases, toujours les mêmes : Je nomme le principe > Je dis ce qu’il impose > Je l’applique au cas
+
+| Réponse faible | Réponse forte |
+| « C’est la prudence. » | « Le principe de prudence impose de comptabiliser une perte probable. L’action vaut 13 € pour un coût de 15 €. On déprécie donc de 2 € par action. » |
+
+?! Un fournisseur a envoyé le 3 janvier une facture de 6 000 € pour des peintures livrées le 20 décembre. Le même jour, Kerdoran gagne un procès engagé deux ans plus tôt : la partie adverse devra 15 000 €, mais elle fait appel. Que fait-on au 31 décembre, et au nom de quels principes ?
+> **La peinture.** Elle a été reçue en décembre. L’indépendance des exercices impose de rattacher la charge à cette année. On inscrit une facture non parvenue de 6 000 € hors taxes.
+> **Le procès.** Le gain est encore incertain, puisqu’un appel est en cours. La prudence interdit d’inscrire un produit. L’annexe peut le mentionner s’il est important.
+> **La leçon.** Le même jour, une bonne et une mauvaise nouvelle ne reçoivent pas le même accueil.
+
+= Image fidèle : But des comptes : montrer honnêtement la situation et le résultat.
+= Incertitude significative : Doute sérieux sur la capacité de l’entreprise à continuer, à signaler dans l’annexe.
+= Importance relative : Attention portée aux informations capables de changer la décision d’un lecteur.
+
+!retenir Un principe cité sans lien avec le cas ne vaut presque rien. Nommez, expliquez, appliquez.
+
+# Une famille d’entreprises | 1
+
+Kerdoran possède 60 % d’une fabrique de mâts, 40 % d’une école de navigation et 10 % d’un chantier de Vannes. Soizic soupire : « J’ai quatre bilans sur mon bureau. Lequel dit la vérité sur nous ? » Gwen répond : « Aucun. Il en faut un cinquième. »
+
+## Une société n’est pas un groupe
+
+Chaque société a ses propres comptes, ses dettes, son impôt. Un **groupe** réunit une société mère et celles qu’elle contrôle. Il n’est pas une personne juridique. Il n’a ni compte en banque ni signature. Pourtant, c’est lui que regarde le banquier.
+
+!exemple [Le grand illusionniste] Une société mère vend un bateau de 100 000 € à sa filiale avec 30 000 € de bénéfice. La filiale le garde au port. Dans ses comptes, la mère a gagné 30 000 €. Dans le monde réel, le groupe n’a rien vendu à personne : il s’est vendu un bateau à lui-même. Les comptes consolidés effacent ce bénéfice imaginaire.
+
+## Trois degrés d’influence
+
+Tout part d’une question : qui décide ?
+
+| Situation | Signe habituel | Nom |
+| La mère décide seule | Plus de 50 % des droits de vote | **Contrôle exclusif** |
+| Elle décide avec un ou deux autres, par un accord | Aucune décision importante sans eux | **Contrôle conjoint** |
+| Elle est écoutée, sans décider | Présumée dès 20 % des droits de vote | **Influence notable** |
+| Elle regarde de loin | Moins de 20 %, sans influence | Simple titre |
+
+On compte les droits de **vote**, pas seulement les actions. Une action à vote double pèse deux fois. Et l’on additionne les votes détenus par les filiales contrôlées.
+
+## Trois façons d’additionner
+
+| Méthode | Pour quel lien ? | Principe |
+| **Intégration globale** | Contrôle exclusif | On prend 100 % des comptes de la filiale, puis on montre la part des autres associés |
+| **Intégration proportionnelle** | Contrôle conjoint, en règles françaises | On prend seulement son pourcentage |
+| **Mise en équivalence** | Influence notable | On remplace le prix des titres par la part dans les capitaux propres |
+
+La méthode des calculs n’est pas au programme de cette unité. Vous la rencontrerez plus tard, au DSCG. Ici, il faut savoir **reconnaître** la situation et le **nom** de la méthode.
+
+## Le cas Kerdoran
+
+| Société | Part | Lien | Méthode |
+| Fabrique de mâts | 60 % | Contrôle exclusif | Intégration globale |
+| École de navigation | 40 % | Influence notable | Mise en équivalence |
+| Chantier de Vannes | 10 % | Aucune influence | Hors du groupe, simple titre |
+
+%barres Le résultat de la fabrique de mâts, 50 000 € : Part de Kerdoran, 30 000 € 60 % > Part des autres associés, 20 000 € 40 %
+
+Dans les comptes consolidés, on lit les ventes de Kerdoran et de la fabrique de mâts comme si elles formaient une seule maison. On retire les ventes entre elles.
+
+## Quelles règles pour ces comptes ?
+
+| Groupe | Référentiel |
+| **Coté** en bourse | IFRS, obligatoirement |
+| Non coté | Le choix : règlement français sur les comptes consolidés, ou IFRS |
+
+Dans les deux cas, les comptes **annuels** de chaque société française restent en plan comptable général. Une société cotée établit donc deux jeux de comptes : les siens, en règles françaises, et ceux du groupe, en IFRS.
+
+## Qui doit consolider ?
+
+Une société commerciale qui contrôle au moins une autre entreprise, ou exerce sur elle une influence notable, établit en principe des comptes consolidés. Une dispense existe pour les groupes qui ne dépassent pas, deux ans de suite, **deux de ces trois seuils** :
+
+| Critère | Seuil |
+| Total des bilans | 30 millions d’euros |
+| Chiffre d’affaires hors taxes | 60 millions d’euros |
+| Salariés | 250 |
+
+Cette dispense ne vaut pas pour une société cotée. Kerdoran, avec 12 millions de chiffre d’affaires et 85 salariés, est dispensée.
+
+? Une société possède 45 % d’une autre. Le reste appartient à trois cents petits actionnaires qui ne viennent jamais aux assemblées. Depuis deux ans, elle fait élire seule tous les administrateurs. Quel est le lien ?
++ Un contrôle exclusif
+~ Une influence notable, puisqu’elle a moins de 50 %
+~ Un contrôle conjoint avec les petits actionnaires
+> Le contrôle peut exister sans majorité. Celui qui nomme les dirigeants deux années de suite, en fait, décide.
+
+?! Un stagiaire additionne les bilans d’une société mère et de sa filiale à 100 %. La mère a prêté 200 000 € à la filiale. Elle détient ses titres pour 500 000 €. La filiale a 500 000 € de capital. Pourquoi son total est-il faux ? Que faut-il retirer ?
+> **Le prêt.** Il figure deux fois : créance chez l’une, dette chez l’autre. Le groupe ne se doit rien à lui-même. On retire 200 000 € de chaque côté.
+> **Les titres.** Ils représentent les biens de la filiale, que l’on vient d’ajouter. On élimine les titres, 500 000 €, avec le capital de la filiale, 500 000 €.
+> **La leçon.** Consolider, ce n’est pas additionner. C’est additionner, puis enlever ce qui n’existe qu’entre cousins.
+
+= Groupe : Ensemble formé par une société mère et les entreprises qu’elle contrôle ou influence.
+= Comptes consolidés : Comptes d’un groupe présentés comme ceux d’une seule entreprise.
+= Contrôle exclusif : Pouvoir de décider seul des politiques d’une entreprise.
+= Influence notable : Pouvoir de participer aux décisions sans les contrôler, présumé dès 20 % des votes.
+
+!retenir Qui décide ? Seul : intégration globale. À plusieurs : proportionnelle. Écouté : équivalence. Et les comptes de chaque société restent en règles françaises.
+
+# Deux langues pour un même bateau | 1
+
+Un concurrent norvégien, coté à Oslo, affiche une marge de 14 %. Kerdoran, 9 %. Soizic est vexée. Gwen ouvre les deux annexes côte à côte. « Avant de jalouser, traduisons. »
+
+## Deux façons de voir le monde
+
+| Question | Plan comptable général | Normes IFRS |
+| Qui lit les comptes ? | Tout le monde : associés, État, banques, salariés | Les investisseurs d’abord |
+| Que regarde-t-on ? | Le patrimoine et le résultat réalisé | L’argent que l’entreprise produira |
+| Quelle valeur ? | Le coût, corrigé des pertes | Le coût ou la **juste valeur** |
+| Quel lien avec l’impôt ? | Fort | Aucun |
+| Comment les règles sont-elles écrites ? | Des règles et une liste de comptes | Des principes, sans plan de comptes |
+
+Le dernier point surprend toujours : les IFRS n’ont **pas** de numéros de comptes. Elles disent ce que les états financiers doivent montrer, pas comment tenir le journal.
+
+## La juste valeur, en chiffres
+
+La **juste valeur** est le prix que l’on recevrait en vendant un bien aujourd’hui, dans une transaction normale entre gens du marché.
+
+Kerdoran a acheté 500 actions Océane à 36 € pour les revendre bientôt. Au 31 décembre, le cours est de 39 €.
+
+| | Plan comptable général | Normes IFRS |
+| Valeur au bilan | 500 × 36 = 18 000 € | 500 × 39 = 19 500 € |
+| Effet sur le résultat | 0 € | + 1 500 € |
+| Information sur la hausse | Dans l’annexe | Dans les comptes |
+
+Si le cours était tombé à 34 €, les deux référentiels montreraient une perte de 1 000 €. La différence joue donc surtout pour les **bonnes** nouvelles.
+
+!exemple [Le pour et le contre] La juste valeur informe vite, mais elle fait danser le résultat au rythme de la bourse. Le coût est stable et facile à prouver, mais il peut cacher une belle ou une triste surprise. Une bonne copie donne les deux côtés, puis conclut.
+
+## La réalité avant l’apparence, en chiffres
+
+Le concurrent norvégien loue un quai pendant cinq ans, 20 000 € par an, payés à la fin de chaque année. Son taux d’intérêt est de 5 %.
+
+En règles françaises, c’est un loyer : 20 000 € de charges chaque année. En IFRS, on raisonne autrement. Il contrôle l’usage du quai pendant cinq ans et doit cinq paiements. On inscrit donc un **droit d’usage** à l’actif et une **dette** au passif.
+
+| Année | Paiement | Division | Valeur aujourd’hui |
+| 1 | 20 000 | 1,05 | 19 048 |
+| 2 | 20 000 | 1,1025 | 18 141 |
+| 3 | 20 000 | 1,157625 | 17 277 |
+| 4 | 20 000 | 1,215506 | 16 454 |
+| 5 | 20 000 | 1,276282 | 15 671 |
+| **Total** | **100 000** | | **86 591** |
+
+| Première année | Règles françaises | IFRS |
+| Loyer | 20 000 | 0 |
+| Amortissement du droit d’usage, 86 591 ÷ 5 | 0 | 17 318 |
+| Intérêt de la dette, 86 591 × 5 % | 0 | 4 330 |
+| **Charge totale** | **20 000** | **21 648** |
+| Effet sur le résultat **d’exploitation** | − 20 000 | − 17 318 |
+
+Le résultat d’exploitation paraît meilleur en IFRS, car une partie du loyer s’est transformée en intérêt. Et la dette de l’entreprise augmente de 86 591 €. Rien n’a changé sur le quai.
+
+## Les grandes différences à connaître
 
 | Sujet | Plan comptable général | Normes IFRS |
-| Frais de développement | À l’actif, méthode conseillée, ou en charge | À l’actif, obligatoirement, si les conditions sont remplies |
+| Frais de développement | À l’actif, méthode de référence, ou en charge | À l’actif obligatoirement, si les conditions sont remplies |
 | Frais de création de la société | Actif possible | Toujours en charge |
-| Location de longue durée | En charge, avec une note en annexe | Un droit d’usage et une dette au bilan |
+| Location et crédit-bail | En charge, avec une note en annexe | Un droit d’usage et une dette au bilan |
 | Provision pour gros entretien | Possible | Interdite |
-| Actions achetées pour les revendre | Le gain latent reste dehors | Le gain latent entre souvent dans le résultat |
+| Démontage futur d’une installation | Coût entier, sans actualiser au programme | Coût ramené à sa valeur d’aujourd’hui |
+| Retraites des salariés | Provision conseillée | Provision obligatoire |
 | Actions de sa propre société | À l’actif, selon le but | En moins des capitaux propres |
+| Amortissements dérogatoires | Possibles, dans les capitaux propres | N’existent pas |
+| Résultat exceptionnel | Une ligne, définie strictement | N’existe pas |
 
-Une même entreprise peut donc afficher deux bénéfices, et dire la vérité deux fois.
+## Pourquoi les amortissements dérogatoires n’existent pas en IFRS
 
-?! Soizic compare sa marge à celle d’un concurrent norvégien coté. Il affiche 14 %, elle 9 %. Donnez trois raisons comptables qui empêchent de conclure tout de suite.
-> **Les locations.** En normes IFRS, le loyer d’un quai disparaît. Il est remplacé par un amortissement et un intérêt. La marge d’exploitation paraît plus haute.
+Ils viennent d’un avantage **fiscal**, pas d’une usure réelle. Les IFRS ne s’intéressent pas à l’impôt pour mesurer un bien. C’est un bon exemple à citer quand on vous demande le lien entre comptabilité et fiscalité.
+
+## Une norme toute neuve
+
+À partir des exercices ouverts en 2027, les groupes qui suivent les IFRS changent la présentation de leur compte de résultat. La norme **IFRS 18** range les charges et les produits en trois grandes familles : exploitation, investissement, financement. Elle impose aussi d’expliquer les indicateurs « maison » que les groupes aiment publier.
+
+? Deux jumeaux achètent chacun la même action à 100 €. Au 31 décembre, elle vaut 130 €. L’un publie en règles françaises, l’autre en IFRS, à la juste valeur par résultat. Le 5 janvier, ils vendent à 130 €. Qui a gagné le plus en tout ?
++ Aucun : 30 € chacun, mais pas la même année
+~ Celui qui publie en IFRS
+~ Celui qui publie en règles françaises
+> Le référentiel change le **moment** du bénéfice, pas son total sur toute la durée.
+
+?! Revenons au voisin norvégien : 14 % de marge contre 9 %. Donnez trois raisons comptables qui empêchent de conclure tout de suite, puis dites quoi demander.
+> **Les locations.** En IFRS, le loyer disparaît du résultat d’exploitation. Il est remplacé par un amortissement et un intérêt. La marge d’exploitation paraît plus haute.
 > **Le développement.** Le concurrent inscrit ses études à l’actif. Kerdoran les a peut-être passées en charge.
-> **Les amortissements.** Les durées et les composants peuvent différer.
-> **Conclusion.** On lit d’abord les notes des deux annexes, puis on compare.
+> **Les amortissements.** Les durées et les composants peuvent différer d’une entreprise à l’autre.
+> **Ce qu’il faut demander.** Les méthodes décrites dans les deux annexes, le montant des loyers et celui des frais de développement. On corrige, puis on compare.
 
-## Une constitution pour les comptes
+= Juste valeur : Prix que l’on recevrait en vendant un actif aujourd’hui, dans une transaction normale.
+= Droit d’usage : Actif inscrit en IFRS par celui qui loue un bien pendant plus d’un an.
 
-Le cadre conceptuel de l’IASB ne règle aucun cas. Il dit à quoi servent les comptes : aider ceux qui prêtent, investissent ou achètent à décider. Deux qualités passent avant tout : une information **utile** et **fidèle**. Quatre autres la rendent meilleure : comparable, vérifiable, disponible à temps, compréhensible.
+!retenir Les IFRS aiment les valeurs de marché et la réalité économique. Le PCG aime le coût, la prudence et la preuve. Le bénéfice total est le même, le calendrier change.
 
-? Un groupe publie des comptes d’une précision parfaite, dix-huit mois après la clôture. Quelle qualité manque ?
-+ La disponibilité à temps
-~ La vérifiabilité
-~ La fidélité
-> Une carte exacte de la tempête d’hier ne sert plus au marin.
+# La méthode du juge | 1
 
-!retenir Avant de chercher la règle, cherchez le livre : comptes de la société, ou comptes d’un groupe coté ?
+Un mercredi, Yann a passé deux heures sur un problème. M. Tanguy l’a réglé en quatre minutes. « Vous connaissez tout par cœur ? » demande Yann, admiratif. « Non. Je connais l’ordre des questions. »
 
-# Les gens du chiffre | 1
+## Cinq questions, toujours dans le même ordre
 
-M. Tanguy, commissaire aux comptes, arrive toujours avec le même sandwich. Il refuse celui de Soizic depuis onze ans. Ce n’est pas de l’impolitesse. C’est de l’indépendance.
+Presque tous les problèmes de ce livre se résolvent avec la même suite de questions.
 
-## Quatre missions, quatre niveaux de confiance
+| Étape | Question | Exemple avec un portique |
+| 1. La date | À quel jour raisonne-t-on ? | Achat le 1er juillet, clôture le 31 décembre |
+| 2. La nature | Qu’est-ce que c’est ? | Une immobilisation corporelle |
+| 3. La règle | Que dit le texte ? | Coût d’acquisition, amortissement par composants |
+| 4. Le calcul | Combien ? | 667 000 €, puis six mois d’usure |
+| 5. L’écriture | Quels comptes ? | Débit 2154, crédit 404 |
 
-| Mission | Ce que l’on fait | Ce que dit la conclusion |
-| Compilation | Mettre les comptes en forme | Rien sur leur qualité |
-| Présentation | Tenir ou revoir, vérifier la cohérence | « Rien ne remet en cause leur vraisemblance » |
-| Examen limité | Questionner et analyser | « Pas d’anomalie importante relevée » |
-| Audit | Tester, confirmer, compter | « Les comptes donnent une image fidèle » |
+Beaucoup de copies commencent par l’étape 5. C’est comme choisir la couleur du bateau avant de savoir s’il flotte.
 
-Plus on monte, plus il y a de travail, et plus la phrase finale engage celui qui la signe.
+## Actif, passif, charge ou produit ?
 
-## La lettre de mission
+L’étape 2 est la plus importante. Quatre définitions suffisent.
 
-Elle tient en quelques pages et évite des années de dispute. On y trouve : qui fait quoi, à quelles dates, avec quels documents, à quel prix, et comment on se quitte. La première question d’un juge, en cas de litige, tient en cinq mots : « Où est votre lettre signée ? »
+| Élément | Définition | Test rapide |
+| **Actif** | Un élément identifiable, que l’entreprise contrôle, et qui lui apportera des avantages dans l’avenir | Est-ce à ma main, et cela me servira-t-il encore l’an prochain ? |
+| **Passif** | Une obligation envers quelqu’un, qui fera probablement sortir de l’argent sans contrepartie équivalente | Est-ce que je dois quelque chose à quelqu’un aujourd’hui ? |
+| **Charge** | Une consommation qui appauvrit | Est-ce déjà consommé ? |
+| **Produit** | Un enrichissement | L’ai-je vraiment gagné ? |
 
-## Quand se taire, quand parler
+%matrice Quatre dépenses, quatre réponses : Un treuil neuf pour dix ans = Actif, il servira longtemps > Une campagne de publicité = Charge, l’avantage est trop incertain > Un chèque de caution rendu en fin de bail = Actif, on récupérera l’argent > Une amende = Charge, elle n’apportera rien
 
-Le secret professionnel couvre presque tout. Trois portes restent ouvertes.
+## L’actif, morceau par morceau
 
-- **Le blanchiment.** Un soupçon sérieux se déclare à Tracfin, le service de l’État qui lutte contre l’argent sale. Et l’on n’en dit rien au client.
-- **Le juge.** Il peut demander des documents.
-- **La révélation.** Le commissaire aux comptes signale au procureur les délits qu’il découvre.
+Pour entrer au bilan, un actif doit cocher quatre cases :
 
-?! Quatre situations arrivent la même semaine. Dites ce que chacun doit faire. 1 : l’épouse de M. Tanguy hérite de 2 % des actions de Kerdoran. 2 : un client dépose 90 000 € en espèces et refuse d’expliquer d’où ils viennent. 3 : une stagiaire du cabinet raconte au restaurant le salaire d’un client connu. 4 : Soizic demande à M. Tanguy de préparer les bulletins de paie « puisqu’il est là ».
-> **1.** L’indépendance est menacée. Il doit faire cesser la situation, ou quitter sa mission.
-> **2.** Le cabinet interroge, garde une trace, puis déclare son soupçon à Tracfin sans prévenir le client.
-> **3.** Violation du secret professionnel. Il couvre aussi les stagiaires. Le cabinet répond de sa collaboratrice.
-> **4.** Impossible. Il devrait ensuite contrôler son propre travail.
+1. il est **identifiable** : on peut le nommer et le séparer du reste ;
+2. il est **contrôlé** par l’entreprise ;
+3. il apportera des **avantages économiques futurs** ;
+4. son coût peut être mesuré avec une **fiabilité** suffisante.
 
-## Quand faut-il un commissaire ?
+!exemple [L’équipe formidable] Soizic voudrait inscrire à l’actif la valeur de ses soudeurs, « les meilleurs de Bretagne ». Ils apportent bien des avantages futurs. Mais Kerdoran ne les **contrôle** pas : ils peuvent démissionner demain. Et le prix est impossible à mesurer. Pas d’actif. Un mot dans le rapport de gestion fera plaisir à tout le monde.
 
-Une société commerciale en nomme un quand elle dépasse **deux seuils sur trois** : 5 millions d’euros de bilan, 10 millions de chiffre d’affaires hors taxes, 50 salariés. Des associés minoritaires peuvent aussi en demander un.
+## Le passif, morceau par morceau
 
-= Tracfin : Service français qui reçoit les déclarations de soupçon de blanchiment.
-= Examen limité : Contrôle plus léger qu’un audit, avec une conclusion plus prudente.
+Pour un passif, trois questions s’enchaînent.
 
-!retenir L’expert-comptable marche à côté du client. Le commissaire aux comptes marche en face.
+%flux Le test du passif : Une obligation existe-t-elle à la clôture ? > Fera-t-elle probablement sortir de l’argent ? > Sans rien recevoir d’équivalent en échange ?
+
+Selon le degré de certitude, le passif change de nom : dette, charge à payer, provision. Si l’obligation est seulement possible, elle quitte le bilan et passe dans l’annexe. Le module 3 y consacre plusieurs chapitres.
+
+## Lire un article sans s’endormir
+
+Les articles du PCG portent des numéros comme 213-8 ou 322-2. On ne vous demandera pas de les réciter. Mais savoir lire une règle est un vrai atout, car un sujet peut fournir un **extrait** du texte. Trois habitudes aident :
+
+- chercher les **verbes** : « doit » impose, « peut » laisse un choix ;
+- chercher les **conditions** : « si », « lorsque », « à condition que » ;
+- chercher la mention « **méthode de référence** » : la règle préfère cette solution, sans interdire l’autre.
+
+| Le texte dit | Vous comprenez |
+| « Les coûts d’emprunt peuvent être incorporés » | C’est une option, à garder ensuite |
+| « Les frais administratifs sont exclus du coût » | Aucun choix |
+| « Constitue une méthode de référence » | La solution conseillée. On ne pourra pas revenir facilement en arrière |
+
+## Un choix se fait une fois
+
+Quand le PCG laisse une option, l’entreprise choisit une fois et l’applique à **tous** les biens semblables. Sinon, elle pourrait choisir chaque année la solution la plus flatteuse. L’annexe annonce le choix.
+
+? Kerdoran a deux chantiers financés par emprunt. Gwen veut mettre les intérêts dans le coût du premier et en charge pour le second. Est-ce possible ?
++ Non : l’option vaut pour tous les biens de même nature
+~ Oui : c’est une option, donc on fait ce que l’on veut
+~ Oui, si l’annexe l’explique
+> Une option se prend pour l’ensemble. L’annexe informe, elle ne répare pas une irrégularité.
+
+## La rédaction, en vrai
+
+Voici une question d’analyse et une réponse qui prend tous les points.
+
+?! Kerdoran a dépensé 45 000 € pour former ses soudeurs à une nouvelle technique. Soizic pense que cette dépense servira pendant dix ans et souhaite l’inscrire à l’actif. Qu’en pensez-vous ?
+> **Règle.** Un actif est un élément identifiable, contrôlé par l’entreprise, porteur d’avantages futurs et mesurable de façon fiable.
+> **Analyse.** La formation apportera sans doute des avantages. Mais l’entreprise ne contrôle pas ce savoir : les salariés peuvent partir avec. La condition de contrôle manque.
+> **Conclusion.** Les 45 000 € sont une charge de l’année. Seule exception : une formation **externe**, indispensable pour mettre une machine en service, peut entrer dans le coût de cette machine si l’entreprise a pris cette option.
+> **Ce que l’on ajoute.** Une information dans le rapport de gestion, si la dépense est importante.
+
+## Vérifier sa réponse en dix secondes
+
+- L’écriture est-elle **équilibrée** ?
+- Le montant a-t-il un sens ? Un amortissement plus grand que le bien doit réveiller.
+- La **TVA** est-elle au bon endroit ? Récupérable : hors du coût.
+- Le **prorata** est-il compté en mois ou en jours, comme le demande le sujet ?
+- Ai-je répondu à la question posée, ou à une autre qui me plaisait davantage ?
+
+= Actif : Élément identifiable et contrôlé, porteur d’avantages économiques futurs.
+= Passif : Obligation envers un tiers qui entraînera probablement une sortie de ressources.
+= Méthode de référence : Solution que le PCG préfère lorsqu’il laisse un choix.
+
+!retenir La date, la nature, la règle, le calcul, l’écriture. L’ordre des questions fait la moitié du travail.
+
+# La frontière du bilan | 2
+
+Sur le bureau de Yann, cinq factures arrivées le même matin : un treuil, une lame de scie, une couche de peinture, un moteur de secours et une perceuse à 380 €. Il les regarde comme un douanier. Lesquelles passent la frontière du bilan ? Lesquelles restent en charge ?
+
+## Une question de durée et de contrôle
+
+Une **immobilisation** est un actif que l’entreprise garde pour s’en servir au-delà de l’année en cours. Elle a trois visages.
+
+| Famille | Ce que c’est | Exemples | Comptes |
+| **Incorporelle** | Rien à toucher | Logiciel, brevet, fonds commercial | 20 |
+| **Corporelle** | Un objet physique, utilisé pour produire, louer ou gérer | Terrain, hangar, grue | 21 |
+| **Financière** | De l’argent placé pour longtemps | Titres de participation, prêt, caution | 26 et 27 |
+
+Pour les immobilisations corporelles, la règle est simple : si le bien sert plus d’une année et répond à la définition d’un actif, il entre au bilan. Le mot « usine » ou « bureau » n’y change rien.
+
+## La tolérance des petits montants
+
+Une agrafeuse sert dix ans. Personne ne l’amortit. L’administration fiscale accepte que les biens de moins de **500 € hors taxes** passent directement en charge, au compte 6063 pour le petit outillage. C’est une tolérance, pas une obligation.
+
+!attention [Le piège du lot] Vingt chaises à 90 € équipent la nouvelle salle de réunion. Chacune vaut moins de 500 €. Mais la tolérance ne vaut pas pour l’équipement de départ d’un local : on regarde l’ensemble. Les 1 800 € vont à l’actif.
+
+## Entretenir ou améliorer ?
+
+Une fois le bien au bilan, il coûte encore : réparations, pièces, travaux. Une seule question tranche.
+
+%matrice Une dépense sur un bien ancien : Elle le remet dans son état normal = Charge, compte 615 > Elle augmente sa capacité ou sa durée = Actif > Elle remplace un composant suivi à part = Actif, et l’ancien sort > Elle respecte une nouvelle règle de sécurité ou d’environnement = Actif, si sans elle le bien devrait s’arrêter
+
+!exemple [Le treuil du remorqueur] Le treuil grince : le mécanicien change un joint à 140 €. Charge. L’année suivante, Kerdoran installe un moteur plus fort qui double la force de levage : 9 000 €. Actif. Le treuil n’est plus le même, il fera un travail nouveau.
+
+## Le casse-tête des pièces de rechange
+
+| Pièce | Traitement |
+| Vis, filtres, joints | **Stock** de fournitures, compte 322, puis charge quand on les pose |
+| Pièce principale, réservée à une machine, posée un jour prévu | **Immobilisation**, amortie à partir de sa pose |
+| Pièce **de sécurité**, gardée pour éviter une longue panne | **Immobilisation**, amortie dès l’achat, sur la durée de la machine |
+
+Le moteur de secours de Yann entre dans la troisième ligne. Il dormira peut-être dix ans dans sa caisse. Pourtant, il « travaille » : il protège le chantier contre un arrêt de trois mois.
+
+## Les cinq factures
+
+| Facture | Montant hors taxes | Réponse |
+| Treuil neuf | 14 000 | Actif, compte 2154 |
+| Lame de scie, usée en deux mois | 120 | Charge, compte 6063 |
+| Peinture d’entretien du bureau | 2 600 | Charge, compte 615 |
+| Moteur de secours | 22 000 | Actif, compte 2154 |
+| Perceuse | 380 | Charge par tolérance, compte 6063 |
+
+%ecriture 12 mars | Facture du treuil et du moteur de secours
+d 2154 Matériel industriel = 36 000
+d 44562 TVA déductible sur immobilisations = 7 200
+c 404 Fournisseurs d’immobilisations = 43 200
+
+Remarquez le compte **404**. Un fournisseur d’immobilisation ne se range pas avec les fournisseurs ordinaires. Le lecteur du bilan voit ainsi ce que coûte l’investissement.
+
+## Le jour qui compte
+
+Quand le bien entre-t-il au bilan ? Quand l’entreprise en obtient le **contrôle** : le plus souvent à la livraison. Pas à la commande, pas au paiement. Un acompte versé à la commande attend au compte **238**.
+
+%ecriture 5 janvier | Acompte versé pour une grue livrée en mai
+d 238 Avances et acomptes sur commandes corporelles = 30 000
+c 512 Banques = 30 000
+
+? Kerdoran loue un hangar et y installe à ses frais une mezzanine pour 40 000 €. Le hangar appartient au bailleur. Où va la mezzanine ?
++ À l’actif de Kerdoran, qui en a le contrôle pendant le bail
+~ En charge, car Kerdoran n’est pas propriétaire
+~ À l’actif du bailleur dès le premier jour
+> L’actif suit le contrôle. La mezzanine s’amortit sur sa durée d’utilisation, limitée en pratique par la durée du bail.
+
+?! Classez et justifiez : a) le remplacement de dix tuiles, 700 € ; b) l’isolation complète du hangar, 48 000 €, qui réduit le chauffage de moitié ; c) un défibrillateur à 1 600 € ; d) des travaux imposés par une nouvelle loi pour traiter les eaux du bassin, 35 000 €, sans lesquels le chantier fermerait.
+> **a) Charge**, compte 615. La toiture retrouve seulement son état normal.
+> **b) Actif.** Le bâtiment apporte un avantage supplémentaire et durable : une facture d’énergie plus basse.
+> **c) Actif.** Il sert plusieurs années et dépasse 500 €.
+> **d) Actif.** Les travaux ne rapportent rien directement. Mais sans eux, le bassin ne pourrait plus fonctionner. Ils permettent d’obtenir les avantages des autres biens.
+
+= Immobilisation : Actif destiné à servir durablement l’activité, au-delà de l’exercice en cours.
+= Pièce de sécurité : Pièce de rechange importante, conservée pour éviter un long arrêt d’une machine.
+
+!retenir Dure-t-il ? Le contrôle-t-on ? Apporte-t-il quelque chose de plus ? Trois oui, et la facture traverse la frontière.
 
 # Un portique tombé du ciel | 2
 
-Pour sortir les bateaux de l’eau, Kerdoran achète un portique de levage : quatre pieds, deux sangles et beaucoup de factures. Yann, le jeune comptable, les étale sur la table comme un puzzle.
+Pour sortir les bateaux de l’eau, Kerdoran achète un portique de levage : quatre pieds, deux sangles et beaucoup de factures. Yann, le jeune comptable, les étale sur la table comme un puzzle. « Le coût, dit Gwen, ce n’est pas le prix. C’est tout ce qu’il a fallu dépenser pour que le premier bateau se lève. »
 
-## Reconstituer le coût
+## La formule du coût d’acquisition
+
+%flux Le coût d’acquisition : Prix d’achat net de remises et d’escompte > Plus droits et taxes non récupérables > Plus coûts directs pour mettre en place et en état > Plus remise en état obligatoire future
+
+| Entre dans le coût | Reste dehors |
+| Prix net des rabais, remises, ristournes et escomptes | Frais administratifs généraux |
+| Droits de douane, TVA **non** récupérable | TVA récupérable |
+| Transport, assurance du transport, manutention | Publicité, inauguration |
+| Préparation du site, installation, montage | Pertes de démarrage |
+| Essais, moins les ventes faites pendant les essais | Formation donnée par l’entreprise elle-même |
+| Honoraires d’architecte ou d’ingénieur | Coûts de déplacement du bien plus tard |
+| Démontage et remise en état obligatoires | Pénalités et gaspillages anormaux |
+
+## Le puzzle du portique
 
 | Élément | Montant | Raisonnement |
 | Prix : 600 000 dollars, à 0,90 € | 540 000 | Cours du jour de l’opération |
@@ -6464,36 +6988,75 @@ Pour sortir les bateaux de l’eau, Kerdoran achète un portique de levage : qua
 
 Restent dehors : 3 000 € de frais administratifs, le cocktail d’inauguration et la photo dans le journal.
 
-!exemple Deux mois plus tard, le dollar a baissé et la facture coûte moins cher à payer. Le coût du portique ne bouge pas. La différence est un gain de change, pas une réduction du prix.
+## Les écritures, dans l’ordre du chantier
 
-## Un prix pour deux
+Tant que le portique n’est pas prêt, son coût s’accumule dans le compte **231**, immobilisations corporelles en cours.
 
-Kerdoran rachète un vieux site 900 000 € : un terrain et un hangar, sans détail du prix. Or le terrain ne s’amortit pas, et le hangar oui. Il faut partager.
+%ecriture 2 mai | Facture américaine : 600 000 $ à 0,90 €
+d 231 Immobilisations corporelles en cours = 540 000
+c 404 Fournisseurs d’immobilisations = 540 000
 
-?! L’expert estime le terrain à 300 000 € et le hangar à 700 000 €. Répartissez les 900 000 €.
-> **Règle.** Un prix global se partage selon la valeur de chaque bien.
-> **Calcul.** Total des valeurs : 1 000 000 €. Terrain : 30 %. Hangar : 70 %.
-> **Résultat.** Terrain : 900 000 × 30 % = 270 000 €. Hangar : 900 000 × 70 % = 630 000 €.
-> **Pourquoi c’est important.** Mettre tout sur le terrain gonflerait le bénéfice. Mettre tout sur le hangar le ferait fondre.
+La TVA à l’importation est déclarée et déduite par Kerdoran dans la même déclaration. Elle ne change donc pas le coût.
 
-## Monsieur Le Goff et son quai
+%ecriture 15 mai | Transport maritime
+d 231 Immobilisations corporelles en cours = 18 000
+d 44562 TVA déductible sur immobilisations = 3 600
+c 404 Fournisseurs d’immobilisations = 21 600
 
-M. Le Goff, 82 ans, vend son quai contre un **bouquet** de 40 000 € et une rente de 12 000 € par an jusqu’à sa mort. Le quai vaut 130 000 €.
+%ecriture 10 juin | Dalle faite par nos équipes et coût des essais
+d 231 Immobilisations corporelles en cours = 51 000
+c 722 Production immobilisée, corporelles = 51 000
 
-| Compte | Débit | Crédit |
-| 2111 et 2138 Terrain et ouvrage | 130 000 | |
-| 512 Banques, pour le bouquet | | 40 000 |
-| 1685 Rentes viagères | | 90 000 |
+La dalle vaut 42 000 € et les essais 9 000 €. Le ciment, les salaires et l’électricité ont déjà été enregistrés en charges. Le compte **722** les neutralise : l’équipe a travaillé pour la maison.
 
-Chaque rente payée réduit la dette. Si M. Le Goff souffle ses 95 bougies et que la dette est épuisée, les rentes suivantes deviennent des charges. Soizic lui apporte quand même des chocolats.
+%ecriture 20 juin | Levage payant réalisé pendant les essais
+d 411 Clients = 2 400
+c 231 Immobilisations corporelles en cours = 2 000
+c 44571 TVA collectée = 400
+
+%ecriture 30 juin | Intérêts de la période de construction
+d 231 Immobilisations corporelles en cours = 10 000
+c 6611 Intérêts des emprunts et dettes = 10 000
+
+Depuis 2025, il n’existe plus de compte de transferts de charges. Si la charge a déjà été enregistrée, on la retire de son compte.
+
+%ecriture 1er juillet | Mise en service du portique
+d 2154 Matériel industriel = 617 000
+c 231 Immobilisations corporelles en cours = 617 000
+
+%ecriture 1er juillet | Obligation de démontage
+d 2154 Matériel industriel = 50 000
+c 1526 Provisions pour remise en état = 50 000
+
+Contrôle : 617 000 + 50 000 = 667 000 €. Le puzzle est complet.
+
+## Le dollar bouge, le coût non
+
+Deux mois plus tard, Kerdoran paie son fournisseur. Le dollar ne vaut plus que 0,88 €.
+
+%ecriture 2 juillet | Paiement : 600 000 $ à 0,88 €
+d 404 Fournisseurs d’immobilisations = 540 000
+c 512 Banques = 528 000
+c 756 Gains de change sur créances et dettes = 12 000
+
+Le portique reste à 540 000 €. Le prix a été fixé le jour de l’achat. Ce qui vient ensuite concerne la **dette**, pas la machine.
+
+## Trois options à choisir une fois
+
+| Dépense | Choix A | Choix B |
+| Frais d’acte : notaire, droits de mutation, commissions | Dans le coût | En charge |
+| Intérêts pendant la construction d’un bien long à préparer | Dans le coût | En charge |
+| Formation **externe** indispensable à la mise en service | Dans le coût | En charge |
+
+L’option vaut pour tous les biens et tous les ans. Elle change le **moment** de la charge, jamais son total.
+
+?! Kerdoran achète un bâtiment 400 000 €, amorti sur 25 ans. Les frais d’acte sont de 28 000 €. Comparez l’effet des deux options la première année, puis sur toute la durée. L’achat a lieu le 1er janvier.
+> **Option coût.** Base : 428 000 €. Dotation : 428 000 ÷ 25 = 17 120 € par an.
+> **Option charge.** Charge immédiate : 28 000 €. Dotation : 400 000 ÷ 25 = 16 000 €. Total de l’année : 44 000 €.
+> **Première année.** L’option charge réduit le résultat de 26 880 € de plus.
+> **Sur 25 ans.** 428 000 € dans les deux cas. L’option déplace la charge, elle ne la supprime pas.
 
 ## Trois questions rapides
-
-? Un fournisseur offre une machine d’une valeur de 8 000 € pour fêter vingt ans de fidélité. Pour combien entre-t-elle à l’actif ?
-+ 8 000 €, sa valeur sur le marché
-~ 0 €, puisqu’elle est gratuite
-~ 1 €, pour mémoire
-> Un bien reçu gratuitement entre à sa valeur vénale.
 
 ? Le grutier livre une semaine en retard et offre 1 000 € de réduction. Qu’en fait-on ?
 + Elle diminue le coût du portique
@@ -6507,21 +7070,475 @@ Chaque rente payée réduit la dette. Si M. Le Goff souffle ses 95 bougies et qu
 ~ Charge exceptionnelle
 > Sans elle, le portique n’a pas le droit de fonctionner.
 
+?! Kerdoran achète une cabine de peinture. Prix catalogue : 80 000 € hors taxes, remise de 5 %, escompte de 2 % pour paiement comptant sur le prix remisé. Transport : 1 500 €. Montage par une société extérieure : 3 000 €. Formation interne : 900 €. Vernis gâché le premier mois : 600 €. Calculez le coût et passez l’écriture d’achat, payée comptant.
+> **Prix net.** 80 000 × 95 % = 76 000 €. Moins 2 % : 76 000 − 1 520 = 74 480 €.
+> **Coût.** 74 480 + 1 500 + 3 000 = 78 980 €.
+> **Exclus.** La formation interne et le vernis gâché restent en charge.
+> %ecriture 4 septembre | Achat de la cabine de peinture
+> d 2154 Matériel industriel = 78 980
+> d 44562 TVA déductible sur immobilisations = 15 796
+> c 512 Banques = 94 776
+
+= Coût d’acquisition : Prix d’achat net, augmenté des coûts nécessaires pour mettre le bien en état de fonctionner.
+= Immobilisation en cours : Bien pas encore terminé ou pas encore prêt à servir, au compte 23.
+= Mise en service : Moment où le bien est prêt à fonctionner comme prévu.
+
 !retenir Demandez pour chaque facture : « Sans elle, le bien pourrait-il fonctionner ? » Si la réponse est non, elle entre dans le coût.
+
+# Un prix pour deux, une rente et un cadeau | 2
+
+Tous les achats ne passent pas par une étiquette et une carte bancaire. On achète parfois deux choses d’un coup. On paie parfois un vieil homme jusqu’à la fin de ses jours. Et il arrive même, rarement, que l’on reçoive un cadeau.
+
+## Un prix global à partager
+
+Kerdoran rachète un vieux site **900 000 €** : un terrain et un hangar, sans détail du prix. Or le terrain ne s’amortit pas, et le hangar oui. Il faut partager.
+
+L’expert estime le terrain à 300 000 € et le hangar à 700 000 €. Total des valeurs : 1 000 000 €. Le prix payé représente donc 90 % de l’estimation. On applique ce rapport à chaque bien.
+
+| Bien | Valeur estimée | Part | Coût inscrit |
+| Terrain | 300 000 | 30 % | 270 000 |
+| Hangar | 700 000 | 70 % | 630 000 |
+| **Total** | **1 000 000** | **100 %** | **900 000** |
+
+%ecriture 15 janvier | Achat du site, acte signé
+d 2115 Terrains bâtis = 270 000
+d 2131 Bâtiments = 630 000
+c 404 Fournisseurs d’immobilisations = 900 000
+
+!exemple [Pourquoi c’est important] Le hangar s’amortit sur 25 ans : 25 200 € par an. Si Yann avait tout mis sur le terrain, il n’y aurait eu aucune charge et le bénéfice aurait gonflé. S’il avait tout mis sur le hangar, la charge serait montée à 36 000 € et le bénéfice aurait fondu. Le partage n’est pas un détail de rangement.
+
+Si un seul des deux biens peut être évalué, on lui donne sa valeur et l’autre reçoit **la différence**.
+
+## Acheter en viager
+
+M. Le Goff, 82 ans, vend son quai contre un **bouquet** de 40 000 € et une rente de 12 000 € par an jusqu’à sa mort. Le quai vaut 130 000 €.
+
+Le coût, c’est le prix prévu au contrat ou, à défaut, la **valeur vénale** du bien. On inscrit donc 130 000 € tout de suite. Ce qui n’est pas payé aujourd’hui devient une dette : la rente **capitalisée**.
+
+%ecriture 1er février | Quai de M. Le Goff, acheté en viager
+d 2138 Autres constructions = 130 000
+c 512 Banques = 40 000
+c 1685 Rentes viagères capitalisées = 90 000
+
+Chaque rente payée réduit la dette.
+
+%ecriture 1er février de l’année suivante | Première rente
+d 1685 Rentes viagères capitalisées = 12 000
+c 512 Banques = 12 000
+
+| Ce qui arrive | Conséquence dans les comptes |
+| M. Le Goff vit encore quand la dette est épuisée | Les rentes suivantes sont des **charges** |
+| Il s’éteint avant la fin de la dette | Le reste de la dette devient un **produit** |
+| La rente est indexée sur les prix | Le supplément payé est une charge |
+
+Le coût du quai, lui, ne change plus jamais : 130 000 €. La dette sera épuisée au bout de sept ans et demi. Soizic apporte quand même des chocolats à M. Le Goff.
+
+## Le cadeau
+
+Un fournisseur offre une machine d’une valeur de 8 000 € pour fêter vingt ans de fidélité. Elle n’a rien coûté. Pourtant, elle a une valeur et elle servira. Un bien reçu **gratuitement** entre à sa valeur vénale.
+
+%ecriture 20 juin | Machine offerte par un fournisseur
+d 2154 Matériel industriel = 8 000
+c 758 Autres produits de gestion courante = 8 000
+
+Elle s’amortira ensuite comme les autres.
+
+## L’échange
+
+Kerdoran donne une vieille grue et ajoute 8 000 € pour obtenir un chariot élévateur.
+
+| La vieille grue | Montant |
+| Coût d’origine | 90 000 |
+| Amortissements | 70 000 |
+| Valeur nette | 20 000 |
+| Valeur vénale au jour de l’échange | 32 000 |
+
+Un échange se lit comme deux opérations collées : on **vend** la grue à sa valeur vénale, puis on **achète** le chariot avec ce prix et un complément, appelé **soulte**.
+
+%ecriture 3 octobre | Entrée du chariot : 32 000 + 8 000
+d 2154 Matériel industriel, chariot = 40 000
+c 757 Produits des cessions d’immobilisations = 32 000
+c 512 Banques = 8 000
+
+%ecriture 3 octobre | Sortie de la grue
+d 28154 Amortissements du matériel industriel = 70 000
+d 657 Valeurs comptables des immobilisations cédées = 20 000
+c 2154 Matériel industriel, grue = 90 000
+
+Gain : 32 000 − 20 000 = 12 000 €. Pour simplifier, la TVA est laissée de côté.
+
+Deux exceptions existent. Si l’échange n’a pas de vraie substance commerciale, par exemple deux grues identiques échangées entre voisins, ou si aucune valeur ne peut être estimée, le bien reçu reprend la **valeur nette** du bien donné. Pas de gain dans ce cas.
+
+## L’apport
+
+Un associé apporte un bateau à la société. Pas de prix, mais un contrat. Le bien entre pour la valeur écrite dans le **contrat d’apport**, souvent contrôlée par un commissaire aux apports. Nous le reverrons au module 3.
+
+## Le tableau des quatre portes
+
+| Porte d’entrée | Valeur retenue |
+| Achat | Coût d’acquisition |
+| Production | Coût de production |
+| Don | Valeur vénale |
+| Échange | Valeur vénale, ou valeur nette du bien cédé dans les cas d’exception |
+| Apport | Valeur du contrat d’apport |
+
+? Une région verse 60 000 € pour aider Kerdoran à acheter une machine de 240 000 €. Pour combien la machine entre-t-elle au bilan ?
++ 240 000 €
+~ 180 000 €
+~ 60 000 €
+> En règles françaises, une subvention ne réduit pas le coût du bien. Elle apparaît à part, dans les capitaux propres.
+
+?! Pour 520 000 €, Kerdoran achète un atelier équipé. Valeurs estimées : terrain 120 000 €, bâtiment 360 000 €, machines 160 000 €. Répartissez le prix. L’entreprise paie aussi 26 000 € de frais d’acte, qu’elle a choisi d’inscrire dans le coût.
+> **Coût total à répartir.** 520 000 + 26 000 = 546 000 €. On répartit les frais comme le prix.
+> **Parts.** Total des valeurs : 640 000 €. Terrain : 18,75 %. Bâtiment : 56,25 %. Machines : 25 %.
+> **Terrain.** 546 000 × 18,75 % = 102 375 €.
+> **Bâtiment.** 546 000 × 56,25 % = 307 125 €.
+> **Machines.** 546 000 × 25 % = 136 500 €.
+> **Contrôle.** 102 375 + 307 125 + 136 500 = 546 000 €.
+
+= Bouquet : Somme payée comptant au vendeur dans un achat en viager.
+= Rente viagère : Somme versée régulièrement à une personne jusqu’à son décès.
+= Soulte : Complément d’argent versé pour équilibrer un échange.
+
+!retenir Pas d’étiquette ? On cherche la valeur : celle du marché, celle du contrat, ou un partage selon l’importance de chaque bien.
+
+# Construire soi-même | 2
+
+Kerdoran a besoin d’un chariot géant pour déplacer les coques. Personne n’en vend. « On va le faire nous-mêmes », dit Soizic. L’atelier applaudit. Yann un peu moins : aucune facture ne dira combien il coûte.
+
+## Le coût de production
+
+Quand l’entreprise fabrique son propre bien, elle additionne ce que la fabrication a consommé.
+
+| Élément | Entre dans le coût ? |
+| Matières et fournitures | Oui |
+| Salaires des personnes qui fabriquent | Oui |
+| Charges indirectes de production, variables | Oui |
+| Charges indirectes de production, fixes | Oui, pour la part qui correspond à une **activité normale** |
+| Intérêts pendant la fabrication | Au choix, si la fabrication est longue |
+| Frais administratifs et commerciaux | Non |
+| Gaspillages et malfaçons anormaux | Non |
+
+## Le chariot géant, chiffre par chiffre
+
+| Élément | Montant | Retenu | Pourquoi ? |
+| Acier et roues | 26 000 | 23 000 | 3 000 € gâchés par une soudure ratée |
+| Salaires des soudeurs | 34 000 | 34 000 | Travail direct |
+| Énergie de l’atelier | 8 000 | 8 000 | Charge variable de production |
+| Loyer et usure des machines de l’atelier | 20 000 | 16 000 | L’atelier tourne à 80 % |
+| Part du salaire de Gwen | 5 000 | 0 | Administration |
+| Intérêts : 60 000 € à 6 %, huit mois | 2 400 | 2 400 | Option prise par Kerdoran |
+| **Total** | **95 400** | **83 400** | |
+
+Les 12 000 € écartés restent en charges. Une soudure ratée ne rend pas un chariot plus précieux.
+
+!exemple [L’atelier à moitié vide] L’atelier pourrait produire 100 heures, il n’en fait que 80. Les 20 % de loyer inutiles ne sont la faute d’aucun chariot. On les laisse en charge. Cette idée, l’**imputation rationnelle**, reviendra pour les stocks.
+
+## Deux exercices, un seul chariot
+
+La fabrication commence le 1er octobre N et se termine le 31 mai N+1. À la clôture de N, 30 000 € ont été dépensés, dont 900 € d’intérêts.
+
+%ecriture 31 décembre N | Chariot en cours de fabrication
+d 231 Immobilisations corporelles en cours = 30 000
+c 722 Production immobilisée, corporelles = 29 100
+c 6611 Intérêts des emprunts et dettes = 900
+
+Le compte 231 ne s’amortit **pas** : le chariot ne sert à rien encore. Mais s’il perdait de la valeur, on le déprécierait, au compte 2931.
+
+%ecriture 31 mai N+1 | Chariot terminé et mis en service
+d 2154 Matériel industriel = 83 400
+c 231 Immobilisations corporelles en cours = 30 000
+c 722 Production immobilisée, corporelles = 51 900
+c 6611 Intérêts des emprunts et dettes = 1 500
+
+Contrôle : 29 100 + 51 900 = 81 000 € de production, plus 900 + 1 500 = 2 400 € d’intérêts. Total : 83 400 €.
+
+## Quand les intérêts entrent-ils dans le coût ?
+
+Quatre conditions vont ensemble :
+
+1. l’entreprise a pris l’option, pour tous ses biens de ce type ;
+2. le bien demande une **longue** préparation avant de pouvoir servir ;
+3. seuls comptent les intérêts de la **période de fabrication** ;
+4. le calcul porte sur l’argent vraiment utilisé pour ce bien.
+
+Dès que le chariot roule, les intérêts redeviennent des charges ordinaires, même si l’emprunt dure encore six ans.
+
+## Et la TVA ?
+
+Depuis 2014, une entreprise qui a le droit de déduire toute sa TVA n’a plus rien à faire quand elle fabrique un bien pour elle-même. Si son droit à déduire est **partiel**, elle déclare une **livraison à soi-même** : elle se facture la TVA et n’en récupère qu’une partie. La différence s’ajoute au coût.
+
+## L’effet sur le résultat
+
+| Sans production immobilisée | Avec production immobilisée |
+| 83 400 € de charges cette année | Charges neutralisées, puis 8 340 € par an pendant dix ans |
+| Un actif invisible | Un chariot au bilan |
+
+Le compte 722 est un **produit**, mais aucun client n’a payé. Un banquier attentif regarde donc toujours si le bénéfice vient des clients ou de l’atelier.
+
+? Une grève de six semaines interrompt la fabrication. Les intérêts courus pendant la grève entrent-ils dans le coût ?
++ Non : pendant une interruption longue, l’incorporation s’arrête
+~ Oui : l’emprunt continue de coûter
+~ Oui, mais pour la moitié
+> On ne compte que les intérêts du temps nécessaire pour fabriquer. Une attente anormale n’ajoute aucune valeur.
+
+?! Kerdoran construit un ponton. Matières : 48 000 €. Main-d’œuvre : 60 000 €. Charges fixes de l’atelier affectées au ponton : 40 000 €, pour une activité de 75 % de la normale. Charges variables de production : 12 000 €. Frais de siège : 7 000 €. Une tempête a emporté pour 5 000 € de planches comprises dans les matières. Calculez le coût et passez l’écriture. Le ponton est commencé et terminé la même année.
+> **Matières utiles.** 48 000 − 5 000 = 43 000 €.
+> **Charges fixes retenues.** 40 000 × 75 % = 30 000 €. Les 10 000 € de sous-activité restent en charge.
+> **Coût.** 43 000 + 60 000 + 30 000 + 12 000 = 145 000 €.
+> %ecriture 30 septembre | Ponton terminé
+> d 2138 Autres constructions = 145 000
+> c 722 Production immobilisée, corporelles = 145 000
+
+= Production immobilisée : Travail fait par l’entreprise pour créer ses propres immobilisations, compte 72.
+= Livraison à soi-même : Opération par laquelle une entreprise soumet à la TVA un bien qu’elle a fabriqué pour son usage.
+
+!retenir On compte ce que la fabrication a vraiment et normalement demandé. Le bureau, le gâchis et l’atelier vide restent en charge.
+
+# Démonter un jour | 2
+
+Le portique est magnifique. Yann lit le permis jusqu’à la dernière page : « Dans douze ans, l’exploitant démonte l’installation et rend le quai propre. » Il pâlit. « On vient de le poser, et on doit déjà l’enlever ? » Gwen hoche la tête. « Oui. Et ça se compte aujourd’hui. »
+
+## Une dette née le premier jour
+
+Kerdoran a une **obligation** : le permis l’impose. Elle est née au moment de l’installation. L’argent sortira un jour, sans rien recevoir en échange. On sait estimer le montant : 50 000 €. Les conditions d’un passif sont réunies.
+
+Mais en face ? Cette dépense future est le prix à payer pour avoir le droit d’utiliser le portique. Elle fait donc partie de son **coût**.
+
+%flux Le démontage dans les comptes : Une obligation dès l’installation > Une provision au passif > Le même montant à l’actif > Un amortissement chaque année
+
+%ecriture 1er juillet | Coût estimé du démontage
+d 2154 Matériel industriel, actif de démantèlement = 50 000
+c 1526 Provisions pour remise en état = 50 000
+
+Le résultat ne bouge pas ce jour-là. La charge viendra petit à petit, avec l’usure.
+
+%ecriture 31 décembre | Amortissement : 50 000 ÷ 12 × 6/12
+d 68112 Dotations aux amortissements des immobilisations corporelles = 2 083,33
+c 28154 Amortissements du matériel industriel = 2 083,33
+
+La provision, elle, reste à 50 000 € pendant douze ans. Au bout de la route, l’actif est à zéro et la provision est prête.
+
+!attention [Avec ou sans calcul d’intérêts ?] Une dépense lointaine pèse moins lourd qu’une dépense immédiate. Dans la vie professionnelle, on peut ramener le montant à sa valeur d’aujourd’hui. Au programme de cette unité, on garde le montant **sans actualisation**.
+
+## D’un coup ou petit à petit ?
+
+Tout dépend du moment où le dommage est causé.
+
+| Dommage | Exemple | Traitement |
+| **Immédiat**, dès l’installation | Le portique posé sur le quai | Provision totale dès le départ, en face d’un actif |
+| **Progressif**, avec l’activité | Un bassin qui s’encrasse chaque année | Provision un peu plus grosse chaque année, en charge |
+
+Le bassin de carénage reçoit chaque année des résidus de peinture. Le nettoyage final coûtera 40 000 € dans dix ans. Chaque année, 4 000 € de saleté s’ajoutent.
+
+%ecriture 31 décembre | Pollution de l’année dans le bassin
+d 6815 Dotations aux provisions d’exploitation = 4 000
+c 1526 Provisions pour remise en état = 4 000
+
+Pas d’actif ici : la saleté de cette année n’aide pas à travailler l’an prochain.
+
+## Quand le devis change
+
+Kerdoran a une aire de levage mise en service le 1er janvier N. Remise en état prévue : 60 000 €, dans dix ans. Amortissement : 6 000 € par an. À la fin de la quatrième année, un nouveau devis annonce 78 000 €.
+
+?! Que faut-il corriger ? Calculez la nouvelle dotation.
+> **La nature du changement.** Un nouveau devis est un changement d’**estimation**. On ne touche pas au passé.
+> **Le supplément.** 78 000 − 60 000 = 18 000 €. On l’ajoute à la provision **et** à l’actif.
+> %ecriture 31 décembre N+3 | Nouvelle estimation de la remise en état
+> d 2154 Matériel industriel, actif de démantèlement = 18 000
+> c 1526 Provisions pour remise en état = 18 000
+> **Valeur nette de l’actif.** 60 000 − 4 × 6 000 = 36 000 €. Plus 18 000 € : 54 000 €.
+> **Nouvelle dotation.** Il reste six ans : 54 000 ÷ 6 = 9 000 € par an.
+
+Si le devis **baisse**, on fait l’inverse : on réduit la provision et l’actif. Si la baisse dépasse la valeur nette de l’actif, le surplus devient un produit.
+
+## Le jour du démontage
+
+Douze ans ont passé. Le démontage coûte 53 000 € hors taxes.
+
+%ecriture 1er juillet, douze ans plus tard | Facture du démontage
+d 615 Entretien et réparations = 53 000
+d 44566 TVA déductible sur autres biens et services = 10 600
+c 401 Fournisseurs = 63 600
+
+%ecriture 1er juillet, douze ans plus tard | La provision a fait son travail
+d 1526 Provisions pour remise en état = 50 000
+c 7815 Reprises sur provisions d’exploitation = 50 000
+
+L’année ne supporte que 3 000 €, l’écart entre la réalité et l’estimation.
+
+## Et si l’on vend le portique avant ?
+
+L’acheteur reprend l’obligation avec le bien. Kerdoran sort alors le portique, l’actif de démantèlement **et** la provision. Le prix de vente tient compte de cette charge transmise.
+
+? Une entreprise pose une citerne. Aucune loi n’oblige à l’enlever, mais son site internet promet depuis des années de « rendre chaque terrain comme elle l’a trouvé », et elle l’a toujours fait. Faut-il une provision ?
++ Oui : sa pratique et sa promesse publique créent une obligation
+~ Non : seule une loi peut obliger
+~ Non : une promesse sur un site ne vaut rien
+> On parle d’obligation **implicite**. Les autres ont de bonnes raisons de croire que l’entreprise tiendra parole.
+
+?! Le 1er avril, la Société des Bouées installe un ponton flottant : 180 000 € hors taxes, durée 15 ans. Enlèvement obligatoire à la fin : 24 000 €. Passez les écritures de l’année.
+> %ecriture 1er avril | Ponton et obligation d’enlèvement
+> d 2138 Autres constructions = 204 000
+> d 44562 TVA déductible sur immobilisations = 36 000
+> c 404 Fournisseurs d’immobilisations = 216 000
+> c 1526 Provisions pour remise en état = 24 000
+> **Dotation.** 204 000 ÷ 15 × 9/12 = 10 200 €.
+> %ecriture 31 décembre | Amortissement du ponton
+> d 68112 Dotations aux amortissements des immobilisations corporelles = 10 200
+> c 28138 Amortissements des autres constructions = 10 200
+
+= Actif de démantèlement : Coût futur de démontage ajouté au coût du bien, en face d’une provision.
+= Obligation implicite : Engagement qui naît d’une pratique ou d’une promesse publique, sans texte.
+
+!retenir Dommage immédiat : provision totale et actif. Dommage progressif : un peu plus chaque année, en charge.
+
+# La TVA revient frapper à la porte | 2
+
+« La TVA, on l’a récupérée, on n’en parle plus », dit Yann en fermant le dossier du hangar. Gwen le rouvre. « Pour un bâtiment, l’État garde un œil dessus pendant vingt ans. Il a une excellente mémoire. »
+
+## Rappel : dedans ou dehors ?
+
+Une TVA que l’on récupère n’est pas un coût. Une TVA que l’on ne récupère **pas** en est un.
+
+| Bien | TVA | Coût inscrit |
+| Camionnette de 20 000 € hors taxes | 4 000 €, récupérable | 20 000 |
+| Voiture de tourisme de 30 000 € hors taxes | 6 000 €, non récupérable | 36 000 |
+
+%ecriture 8 mars | Voiture de Soizic, TVA non récupérable
+d 2182 Matériel de transport = 36 000
+c 404 Fournisseurs d’immobilisations = 36 000
+
+## Une TVA récupérable en partie
+
+Kerdoran ouvre une salle. Elle y vend des sorties en mer, soumises à la TVA, et donne des formations exonérées. Pour les biens communs, l’entreprise ne déduit qu’une part, donnée par son **coefficient de déduction** : 0,60 cette année.
+
+Un simulateur de navigation coûte 50 000 € hors taxes, avec 10 000 € de TVA.
+
+- TVA déductible : 10 000 × 0,60 = 6 000 €.
+- TVA perdue : 4 000 €, ajoutée au coût.
+
+%ecriture 2 avril | Simulateur utilisé par les deux activités
+d 2154 Matériel industriel = 54 000
+d 44562 TVA déductible sur immobilisations = 6 000
+c 404 Fournisseurs d’immobilisations = 60 000
+
+## Pourquoi l’État revient
+
+La TVA d’une immobilisation est déduite d’un coup, le premier jour. Mais le bien sert longtemps. L’État vérifie que l’usage promis a bien lieu, année après année.
+
+| Bien | Durée de surveillance | Part de chaque année |
+| Bien meuble : machine, véhicule | 5 ans | Un cinquième |
+| Immeuble | 20 ans | Un vingtième |
+
+L’année de l’achat et l’année de la vente comptent chacune pour une année entière, même si elles ne durent qu’un jour.
+
+## Vendre un immeuble trop tôt
+
+Kerdoran a acheté un hangar **neuf** en 2020 : 500 000 € hors taxes et 100 000 € de TVA, entièrement déduite. En 2027, il le vend **sans TVA**, car l’immeuble a plus de cinq ans.
+
+L’État dit : « Vous avez déduit la TVA pour vingt ans d’usage. Vous l’avez utilisé huit années civiles, de 2020 à 2027. Rendez-moi la part des douze années restantes. »
+
+Calcul : 100 000 × 12/20 = **60 000 €**.
+
+%ecriture Juin 2027 | Reversement de TVA lié à la vente du hangar
+d 657 Valeurs comptables des immobilisations cédées = 60 000
+c 44571 TVA collectée = 60 000
+
+Cette TVA rendue est comme un supplément de coût. Elle réduit donc le gain de la vente.
+
+!exemple [L’issue de secours] Le vendeur peut choisir de soumettre la vente à la TVA. Il facture alors 20 % à l’acheteur, qui la récupère s’il en a le droit. Il n’y a plus rien à reverser. Sur un prix de 600 000 €, l’option évite ici une perte sèche de 60 000 €. Une ligne dans l’acte de vente peut valoir très cher.
+
+## Quand le coefficient bouge
+
+L’année suivante, la salle donne moins de formations. Le coefficient passe de 0,60 à 0,75. L’écart dépasse 0,10 : une **régularisation** annuelle est nécessaire.
+
+Calcul pour le simulateur : 10 000 × (0,75 − 0,60) ÷ 5 = **300 €** à récupérer en plus.
+
+%ecriture 31 décembre | Complément de TVA déductible
+d 44562 TVA déductible sur immobilisations = 300
+c 758 Autres produits de gestion courante = 300
+
+Si le coefficient avait baissé, l’entreprise aurait reversé la TVA, avec une charge en face. Le coût du simulateur ne change pas : la correction passe par le résultat.
+
+## Vendre un bien d’occasion
+
+| Bien vendu | TVA à la vente ? |
+| Machine dont la TVA avait été déduite | Oui |
+| Voiture de tourisme, TVA jamais déduite | Non |
+| Terrain non constructible | Non |
+| Immeuble de plus de cinq ans | Non, sauf option |
+
+La logique est simple : pas de déduction à l’entrée, pas de taxe à la sortie.
+
+? Kerdoran vend sa voiture de tourisme 9 000 € à un particulier. Quelle TVA facturer ?
++ Aucune
+~ 1 800 €
+~ 1 500 €, comprise dans le prix
+> La TVA de l’achat n’avait pas été récupérée. La revente n’est pas taxée.
+
+?! En 2023, une société achète un atelier neuf : 300 000 € hors taxes, TVA de 60 000 € entièrement déduite. Elle le vend en 2029 sans TVA pour 340 000 €. Valeur nette comptable au jour de la vente : 228 000 €. Calculez la TVA à reverser et le résultat de la vente.
+> **Années utilisées.** 2023 à 2029 : sept années civiles.
+> **Années restantes.** 20 − 7 = 13.
+> **TVA à reverser.** 60 000 × 13/20 = 39 000 €.
+> **Valeur sortie.** 228 000 + 39 000 = 267 000 €.
+> **Résultat.** 340 000 − 267 000 = 73 000 € de gain. Sans la régularisation, on aurait annoncé 112 000 €, à tort.
+
+= Coefficient de déduction : Part de la TVA que l’entreprise a le droit de récupérer sur un bien.
+= Régularisation de TVA : Correction de la TVA déduite quand l’usage du bien change ou s’arrête trop tôt.
+
+!retenir TVA perdue : dans le coût. Immeuble : vingt ans de mémoire. Machine : cinq ans. Et l’année entamée compte pour une année.
 
 # L’usure a plusieurs vitesses | 2
 
-Le remorqueur Kerdoran II vieillit comme tout le monde : la coque tient bon, le moteur fatigue, et l’électronique se démode avant la fin de la semaine.
+Le remorqueur Kerdoran II vieillit comme tout le monde : la coque tient bon, le moteur fatigue, et l’électronique se démode avant la fin de la semaine. Une seule horloge ne peut pas dire l’heure de trois vies.
+
+## Les trois ingrédients
+
+Amortir, c’est répartir le coût d’un bien sur le temps où il servira. Il faut trois ingrédients.
+
+| Ingrédient | Question | Attention |
+| **Base** | Combien répartir ? | Coût moins **valeur résiduelle**, si elle est importante et mesurable |
+| **Durée** | Pendant combien de temps ? | Durée d’utilisation **pour l’entreprise**, pas durée de vie du bien |
+| **Mode** | À quel rythme ? | Régulier, selon l’usage, ou plus rapide au début |
+
+## La valeur résiduelle
+
+Kerdoran garde ses voiliers de démonstration trois ans, puis les vend. Un voilier coûte 90 000 €. Dans trois ans, il se revendra environ 36 000 €, avec 3 000 € de frais.
+
+- Valeur résiduelle : 36 000 − 3 000 = 33 000 €.
+- Base : 90 000 − 33 000 = 57 000 €.
+- Dotation : 57 000 ÷ 3 = 19 000 € par an.
+
+Un loueur qui garderait le même voilier douze ans retiendrait une valeur résiduelle nulle et une durée de douze ans. Le bien est identique, l’usage est différent.
+
+## Le point de départ
+
+L’amortissement commence quand les avantages commencent à être consommés : en général, à la **mise en service**. Un hangar terminé et vide s’use déjà. Une machine encore en caisse, non.
+
+| Mode | Départ | Première année |
+| Régulier, dit linéaire | Date de mise en service | Prorata en jours ou en mois |
+| Selon l’usage | Première utilisation | Les unités réellement consommées |
 
 ## Trois morceaux, trois horloges
 
-| Partie | Coût | Durée | Année de mise en service, 1er juillet |
-| Coque | 300 000 | 20 ans | 300 000 ÷ 20 × 6/12 = 7 500 |
+Quand une partie importante d’un bien doit être remplacée avant le reste, elle devient un **composant**. Elle a son propre plan d’amortissement.
+
+Le remorqueur coûte 480 000 €. Il est mis en service le 1er juillet.
+
+| Partie | Coût | Durée | Première année |
+| Coque, la structure | 300 000 | 20 ans | 300 000 ÷ 20 × 6/12 = 7 500 |
 | Moteur | 120 000 | 10 000 heures | 900 heures × 12 € = 10 800 |
 | Électronique | 60 000 | 5 ans | 60 000 ÷ 5 × 6/12 = 6 000 |
 | **Total** | **480 000** | | **24 300** |
 
+%ecriture 31 décembre | Usure du remorqueur Kerdoran II
+d 68112 Dotations aux amortissements des immobilisations corporelles = 24 300
+c 28182 Amortissements du matériel de transport = 24 300
+
 Remarquez le moteur : pas de demi-année. Quand on compte les heures, le compteur travaille pour nous.
+
+!exemple [Le prix de la paresse] Yann propose de tout amortir sur vingt ans, « c’est plus simple ». La dotation serait de 12 000 € au lieu de 24 300 €. Le bénéfice paraîtrait plus beau. Mais dans cinq ans, l’électronique serait morte et encore au bilan pour 45 000 €. Un composant oublié aujourd’hui est une mauvaise surprise demain.
 
 ## Changer d’avis en route
 
@@ -6533,9 +7550,46 @@ Après 3 000 heures, le mécanicien est formel : le moteur en fera 9 000, pas 10
 > **Nouveau coût.** 84 000 ÷ 6 000 = 14 € par heure.
 > **Et les 3 000 premières heures ?** On n’y touche pas. C’est un changement d’estimation : il regarde devant, jamais derrière.
 
-## Le cadeau du fisc, et son retour
+## Les cas où l’on n’amortit pas
 
-Une machine à couper le composite coûte 90 000 €. Elle servira six ans. Le fisc accepte cinq ans.
+- Un **terrain** ne s’use pas. Exception : une carrière, que l’on vide.
+- Une **œuvre d’art** garde ou augmente sa valeur.
+- Un **fonds commercial** n’a pas de durée limitée, en principe.
+- Une immobilisation **en cours** ne sert pas encore.
+
+Tous ces biens peuvent quand même être **dépréciés** si leur valeur chute.
+
+## Une facilité pour les petites entreprises
+
+Les petites entreprises peuvent garder les durées **admises par le fisc** au lieu de chercher la durée réelle d’utilisation. C’est plus simple. Kerdoran, trop grande, ne peut pas.
+
+? Pour lequel de ces biens faut-il chercher des composants ?
++ Un immeuble : structure, toiture, ascenseur, chauffage
+~ Une table de réunion
+~ Un terrain nu
+> On cherche une partie importante qui sera remplacée avant le reste.
+
+?! Kerdoran achète un camion-grue 210 000 € hors taxes, mis en service le 1er octobre. La grue, 90 000 €, durera 9 ans. Les pneus spéciaux, 12 000 €, trois ans. Le reste sera utilisé six ans, puis revendu 18 000 € nets. Calculez la dotation de l’année.
+> **Structure.** 210 000 − 90 000 − 12 000 = 108 000 €. Base : 108 000 − 18 000 = 90 000 €. 90 000 ÷ 6 × 3/12 = 3 750 €.
+> **Grue.** Le camion sera vendu dans six ans, mais la grue sera gardée neuf ans et remontée sur un autre camion : 90 000 ÷ 9 × 3/12 = 2 500 €.
+> **Pneus.** 12 000 ÷ 3 × 3/12 = 1 000 €.
+> **Total.** 7 250 €.
+> **Le piège.** Si la grue partait avec le camion au bout de six ans, on l’amortirait sur six ans, avec sa propre valeur de revente.
+
+= Base amortissable : Coût d’un bien diminué de sa valeur résiduelle.
+= Valeur résiduelle : Prix espéré à la fin de l’utilisation, moins les frais de vente.
+= Composant : Partie importante d’un bien, dont la durée d’utilisation diffère de celle du reste.
+= Unité d’œuvre : Mesure physique de l’usage : heure, kilomètre, pièce produite.
+
+!retenir Une horloge par composant. La durée est celle de l’entreprise. On corrige l’avenir, jamais le passé.
+
+# Le cadeau du fisc, et son retour | 2
+
+Une machine à découper le composite coûte 90 000 €. Kerdoran l’utilisera six ans. Le fisc, lui, accepte cinq ans. « Prenons cinq ans partout », propose Yann. Gwen refuse. « Le fisc ne sait pas combien de temps nous l’utiliserons. Nous, si. »
+
+## Deux horloges qui ne battent pas ensemble
+
+L’amortissement **comptable** suit l’usure réelle. L’amortissement **fiscal** suit la loi. Quand le fisc va plus vite, l’entreprise peut profiter de l’avantage, à une condition : l’inscrire dans ses comptes. Comme ce supplément ne correspond à aucune usure, on le range à part, dans les **capitaux propres**. C’est l’**amortissement dérogatoire**, compte **145**.
 
 | Année | Usure réelle, 6 ans | Fiscal, 5 ans | Différence | Solde du compte 145 |
 | 1 | 15 000 | 18 000 | + 3 000 | 3 000 |
@@ -6545,32 +7599,208 @@ Une machine à couper le composite coûte 90 000 €. Elle servira six ans. Le f
 | 5 | 15 000 | 18 000 | + 3 000 | 15 000 |
 | 6 | 15 000 | 0 | − 15 000 | 0 |
 
-Le fisc prête, il ne donne pas.
+Le fisc prête, il ne donne pas. Sur six ans, le total est le même : 90 000 €.
 
-?! À la fin de l’année 4, Kerdoran vend la machine 40 000 € hors taxes. Quel est l’effet total sur le résultat de l’année, en plus de la dotation ?
-> **Valeur nette.** 90 000 − 4 × 15 000 = 30 000 €.
+%ecriture 31 décembre, année 1 | Usure réelle de la machine
+d 68112 Dotations aux amortissements des immobilisations corporelles = 15 000
+c 28154 Amortissements du matériel industriel = 15 000
+
+%ecriture 31 décembre, année 1 | Supplément fiscal
+d 68725 Dotations aux amortissements dérogatoires = 3 000
+c 145 Amortissements dérogatoires = 3 000
+
+%ecriture 31 décembre, année 6 | Retour du cadeau
+d 145 Amortissements dérogatoires = 15 000
+c 78725 Reprises sur amortissements dérogatoires = 15 000
+
+## Trois raisons d’avoir un dérogatoire
+
+| Raison | Exemple |
+| La **durée** fiscale est plus courte | Cinq ans contre six |
+| Le **rythme** fiscal est plus rapide | Amortissement dégressif |
+| La **base** fiscale est plus grande | Le fisc ignore la valeur résiduelle |
+
+## Le dégressif, déjà calculé
+
+Une autre machine coûte 60 000 € et servira cinq ans. Le fisc autorise l’amortissement dégressif, au taux de 35 %. Le tableau fiscal est donné : le programme ne demande pas de justifier ces calculs.
+
+| Année | Fiscal | Usure réelle | Dotation au 145 | Reprise du 145 | Solde |
+| 1 | 21 000,00 | 12 000 | 9 000,00 | | 9 000,00 |
+| 2 | 13 650,00 | 12 000 | 1 650,00 | | 10 650,00 |
+| 3 | 8 872,50 | 12 000 | | 3 127,50 | 7 522,50 |
+| 4 | 8 238,75 | 12 000 | | 3 761,25 | 3 761,25 |
+| 5 | 8 238,75 | 12 000 | | 3 761,25 | 0,00 |
+| **Total** | **60 000,00** | **60 000** | **10 650,00** | **10 650,00** | |
+
+Dotations et reprises s’annulent. C’est le meilleur contrôle.
+
+!exemple [La valeur résiduelle] Un voilier de démonstration coûte 90 000 €, avec une base comptable de 57 000 € sur trois ans, soit 19 000 € par an. Le fisc calcule sur 90 000 € et sur cinq ans, soit 18 000 € par an. Il va cette fois **moins** vite que l’usure. Pas de dérogatoire : l’entreprise corrigera seulement sa déclaration d’impôt.
+
+## Vendre avant la fin
+
+À la fin de l’année 4, Kerdoran vend la machine à composite 40 000 € hors taxes.
+
+?! Quel est l’effet total sur le résultat de l’année, en plus de la dotation ?
+> **Valeur nette.** 90 000 − 4 × 15 000 = 30 000 €. Le compte 145 n’entre **pas** dans ce calcul.
 > **Gain de cession.** 40 000 − 30 000 = 10 000 €, comptes 757 et 657.
-> **Amortissement dérogatoire.** Les 12 000 € du compte 145 sont repris : débit 145, crédit 78725.
+> **Amortissement dérogatoire.** Les 12 000 € du compte 145 n’ont plus de raison d’être.
+> %ecriture 31 décembre, année 4 | Fin du dérogatoire
+> d 145 Amortissements dérogatoires = 12 000
+> c 78725 Reprises sur amortissements dérogatoires = 12 000
 > **Total.** 10 000 + 12 000 = 22 000 € de produit net. Beaucoup de copies oublient la deuxième moitié.
 
-## Le tour des composants cachés
+## Où lire le cadeau dans les comptes
 
-? Pour lesquels de ces biens faut-il chercher des composants ?
-+ Un immeuble : structure, toiture, ascenseur, chauffage
-+ Un avion : cellule, moteurs, train d’atterrissage
-~ Une table de réunion
-~ Un terrain nu
-> On cherche une partie importante qui sera remplacée avant le reste. Un terrain nu ne s’use pas.
+| Document | Ce que l’on voit |
+| Actif | La machine et son usure réelle. Rien d’autre |
+| Passif | Le compte 145, dans les capitaux propres |
+| Compte de résultat | La dotation 687, en charge exceptionnelle |
+| Annexe | L’effet des avantages fiscaux sur le résultat |
 
-!retenir Une horloge par composant. On corrige l’avenir. Et au moment de vendre, on vide aussi le compte 145.
+Le dérogatoire réduit le bénéfice sans que l’entreprise soit moins riche. Un analyste l’ajoute donc aux capitaux propres, après avoir retiré l’impôt qui sera payé plus tard.
+
+? Pourquoi place-t-on le dérogatoire dans les capitaux propres, et pas en moins de la machine ?
++ Parce qu’il ne mesure aucune usure : c’est un avantage fiscal
+~ Parce que c’est une dette envers l’État
+~ Parce que la machine est déjà amortie
+> La valeur nette au bilan doit rester celle de l’usage réel.
+
+?! Une grue de 120 000 €, mise en service le 1er janvier, servira huit ans et vaudra alors 24 000 €. Fiscalement, elle s’amortit sur cinq ans, de façon régulière. Calculez la première dotation au compte 145, puis dites à partir de quelle année on commencera à reprendre.
+> **Comptable.** (120 000 − 24 000) ÷ 8 = 12 000 € par an.
+> **Fiscal.** 120 000 ÷ 5 = 24 000 € par an.
+> **Dotation au 145.** 12 000 € par an pendant cinq ans, soit 60 000 €.
+> **Reprises.** Dès l’année 6, le fiscal est à zéro. On reprend 12 000 € par an, pendant trois ans : 36 000 €.
+> **Le reste.** 24 000 € demeurent au compte 145. Ils correspondent à la valeur résiduelle. On les reprendra lors de la vente.
+
+= Amortissement dérogatoire : Supplément d’amortissement permis par la loi fiscale, sans lien avec l’usure réelle.
+= Amortissement dégressif : Mode fiscal qui donne de plus grosses dotations les premières années.
+
+!retenir L’usure va au 28. Le cadeau fiscal va au 145. Et le jour de la vente, on vide les deux.
+
+# Changer une pièce, sortir l’ancienne | 2
+
+Le radar du remorqueur rend l’âme un an trop tôt. On en installe un neuf. Yann enregistre la facture, range son stylo et rentre chez lui. Le lendemain, Gwen lui montre l’actif : « Nous avons deux radars. Où est le deuxième ? »
+
+## La règle des deux gestes
+
+Remplacer un composant, c’est toujours faire **deux** choses :
+
+1. **sortir** l’ancien, avec son usure ;
+2. **entrer** le nouveau, avec un nouveau plan.
+
+%flux Un composant remplacé : Calculer l’usure jusqu’au jour du remplacement > Sortir l’ancien composant > Entrer le nouveau > Commencer un nouveau plan
+
+## Le radar, pas à pas
+
+L’électronique coûtait 60 000 €, en service le 1er juillet N, amortie sur cinq ans, soit 12 000 € par an. Elle est remplacée le 1er avril N+4 par une version à 72 000 €.
+
+| Calcul | Montant |
+| Du 1er juillet N au 1er avril N+4 : 3 ans et 9 mois | |
+| Usure : 12 000 × 3,75 | 45 000 |
+| Valeur nette : 60 000 − 45 000 | 15 000 |
+
+%ecriture 1er avril N+4 | Usure de janvier à mars
+d 68112 Dotations aux amortissements des immobilisations corporelles = 3 000
+c 28182 Amortissements du matériel de transport = 3 000
+
+%ecriture 1er avril N+4 | Sortie de l’ancienne électronique
+d 28182 Amortissements du matériel de transport = 45 000
+d 657 Valeurs comptables des immobilisations cédées = 15 000
+c 2182 Matériel de transport, ancienne électronique = 60 000
+
+%ecriture 1er avril N+4 | Entrée de la nouvelle électronique
+d 2182 Matériel de transport, nouvelle électronique = 72 000
+d 44562 TVA déductible sur immobilisations = 14 400
+c 404 Fournisseurs d’immobilisations = 86 400
+
+Les 15 000 € restants sont une charge : l’ancien radar a coûté plus cher par an que prévu.
+
+## Un composant découvert trop tard
+
+Un immeuble a été inscrit d’un seul bloc. Dix ans plus tard, l’ascenseur doit être changé. Personne ne l’avait isolé. Que faire ?
+
+On estime le coût d’**origine** de l’ascenseur, par exemple à partir du prix du neuf ramené à l’époque. On le sort avec l’usure que le bloc lui a donnée. Puis on entre le neuf. On ne refuse pas de faire entrer un composant sous prétexte qu’on l’avait oublié.
+
+!exemple L’immeuble de 1 000 000 € s’amortit sur 40 ans. Dix ans ont passé. Coût d’origine estimé de l’ascenseur : 60 000 €. Usure déjà comptée : 60 000 × 10/40 = 15 000 €. Valeur nette à sortir : 45 000 €. Une grosse charge d’un coup, qui rappelle pourquoi l’on cherche les composants le premier jour.
+
+## Les grandes révisions
+
+Tous les quatre ans, le remorqueur sort de l’eau pour une révision obligatoire. Aucune pièce importante n’est changée, mais la dépense est lourde : 60 000 €. Deux méthodes existent.
+
+| | Composant de révision | Provision pour gros entretien |
+| Au départ | On isole 60 000 € dans le prix d’achat | Rien |
+| Chaque année | Amortissement de 15 000 € | Dotation de 15 000 € au compte 1525 |
+| L’année de la révision | On entre 60 000 € à l’actif | On passe la dépense en charge et l’on reprend la provision |
+| Au bilan | Un actif qui baisse | Un passif qui monte |
+
+Le résultat est le même chaque année. Le bilan, non. L’entreprise choisit une méthode et la garde. En IFRS, seule la première est permise.
+
+%ecriture 31 décembre | Méthode de la provision : un quart de la révision
+d 6815 Dotations aux provisions d’exploitation = 15 000
+c 1525 Provisions pour gros entretien ou grandes révisions = 15 000
+
+Deux conditions pour provisionner : un **programme** écrit de grandes révisions sur plusieurs années, et une dépense qui ne fait que maintenir le bien en état, sans l’améliorer.
+
+## Remplacer n’est pas réparer
+
+| Travail | Traitement |
+| Changer le radar, composant suivi | Sortie et entrée |
+| Changer une ampoule du radar | Charge, 615 |
+| Révision générale obligatoire tous les quatre ans | Composant ou provision |
+| Repeindre la coque chaque printemps | Charge, 615 : c’est l’entretien courant |
+
+? Une entreprise remplace la toiture d’un entrepôt, suivie comme composant, 80 000 €, entièrement amortie. La nouvelle coûte 110 000 €. Quel est l’effet de la sortie sur le résultat ?
++ Aucun : la valeur nette de l’ancienne toiture est nulle
+~ Une charge de 80 000 €
+~ Un gain de 30 000 €
+> On sort quand même la toiture : débit 28131, crédit 2131, pour 80 000 €. Sinon, le bilan garderait deux toits.
+
+?! Une machine de 200 000 €, mise en service le 1er janvier N, comprend un four de 50 000 €, amorti sur cinq ans. Le reste dure dix ans. Le four est remplacé le 31 décembre N+2 par un modèle à 56 000 €, qui servira cinq ans. Calculez la charge totale de l’année N+2, puis la dotation de l’année N+3.
+> **Dotation de N+2.** Structure : 150 000 ÷ 10 = 15 000 €. Four : 50 000 ÷ 5 = 10 000 €. Total : 25 000 €.
+> **Sortie du four.** Usure sur trois ans : 30 000 €. Valeur nette : 20 000 €, en charge.
+> **Charge totale de N+2.** 25 000 + 20 000 = 45 000 €.
+> **Dotation de N+3.** 15 000 + 56 000 ÷ 5 = 15 000 + 11 200 = 26 200 €.
+
+= Gros entretien : Révision importante, prévue à l’avance sur plusieurs années, qui maintient le bien en état.
+= Structure : Partie principale d’un bien, qui reste quand on a isolé les composants.
+
+!retenir Un neuf entre, un vieux sort. Toujours les deux, même quand le vieux ne vaut plus rien.
 
 # La valeur chute, la valeur remonte | 2
 
-Le moule des grands catamarans dort au fond du hangar. Il vaut 84 000 € dans les comptes. Yann soulève la bâche : « Et dans la vraie vie ? »
+Le moule des grands catamarans dort au fond du hangar. Il vaut 84 000 € dans les comptes. Yann soulève la bâche. Une araignée s’enfuit, vexée. « Et dans la vraie vie, demande-t-il, il vaut combien ? »
+
+## Deux ennemis différents
+
+Un bien perd de la valeur de deux façons. Il ne faut pas les confondre.
+
+| | Amortissement | Dépréciation |
+| La cause | L’usage et le temps | Un événement : panne, concurrence, chute de la demande |
+| Le moment | Chaque année, prévu dès le départ | Quand un signe apparaît |
+| L’avenir | Définitif | Peut revenir en arrière |
+| Le compte | 28 | 29 |
+
+## Les signes qui doivent alerter
+
+On ne calcule pas la valeur de chaque chaise chaque année. On cherche des **indices**.
+
+| Signes venus du dehors | Signes venus du dedans |
+| Le marché du produit s’effondre | Le bien est abîmé ou démodé |
+| Une nouvelle technique apparaît | Il ne tourne plus qu’un jour sur cinq |
+| Les prix d’occasion chutent | Il rapporte moins que prévu |
+| Une loi change | L’entreprise pense l’arrêter |
+
+Pas d’indice, pas de test. Un seul bien échappe à cette règle : le **fonds commercial** qui n’est pas amorti. Lui se teste tous les ans.
+
+## Le test en trois marches
+
+%flux Le test de dépréciation : Un indice de perte ? > Chercher la valeur vénale et la valeur d’usage > Garder la plus haute > La comparer à la valeur nette > Déprécier si elle est plus basse
+
+Pourquoi la plus haute ? Parce qu’un patron raisonnable a le choix : vendre ou garder. Il prendra le meilleur.
 
 ## Compter l’argent qui viendra
 
-La **valeur d’usage** additionne ce que le bien rapportera, ramené à aujourd’hui. Un euro reçu dans trois ans vaut moins qu’un euro en poche.
+La **valeur d’usage** additionne ce que le bien rapportera, ramené à aujourd’hui. Un euro reçu dans trois ans vaut moins qu’un euro en poche. Le sujet donne le taux.
 
 | Année | Argent attendu | Division, à 5 % | Valeur aujourd’hui |
 | 1 | 30 000 | 1,05 | 28 571 |
@@ -6578,7 +7808,17 @@ La **valeur d’usage** additionne ce que le bien rapportera, ramené à aujourd
 | 3, avec la revente | 25 000 | 1,157625 | 21 596 |
 | **Total** | **80 000** | | **72 843** |
 
-Un marchand en offre 60 000 €. On retient la plus haute des deux valeurs : 72 843 €. La dépréciation est de 84 000 − 72 843 = **11 157 €**.
+Un marchand offre 60 000 € du moule. On retient 72 843 €. La dépréciation est de 84 000 − 72 843 = **11 157 €**.
+
+%ecriture 31 décembre | Dépréciation du moule des catamarans
+d 68162 Dotations aux dépréciations des immobilisations corporelles = 11 157
+c 2915 Dépréciations des installations, matériels et outillages = 11 157
+
+Le coût d’origine et les amortissements ne bougent pas. La perte se lit dans une ligne séparée.
+
+## L’année d’après, le plan change
+
+Après une dépréciation, il reste moins à amortir. On repart de la **nouvelle** valeur nette, sur la durée qui reste. Le moule servira encore trois ans : 72 843 ÷ 3 = 24 281 € par an, au lieu de 28 000 €.
 
 ## Remonter, mais pas trop haut
 
@@ -6592,48 +7832,434 @@ Une machine de 100 000 € s’amortit sur dix ans.
 ?! Quel montant peut-on reprendre ?
 > **Le réflexe dangereux.** 55 000 − 35 000 = 20 000 €. C’est trop.
 > **Le plafond.** Sans la dépréciation, la machine vaudrait 100 000 − 5 × 10 000 = 50 000 €. On ne remonte jamais plus haut.
-> **La reprise.** 50 000 − 35 000 = 15 000 €. Débit 2915, crédit 7816.
+> **La reprise.** 50 000 − 35 000 = 15 000 €.
+> %ecriture 31 décembre, année 5 | Reprise d’une partie de la dépréciation
+> d 2915 Dépréciations des installations, matériels et outillages = 15 000
+> c 78162 Reprises sur dépréciations des immobilisations corporelles = 15 000
 > **La suite.** 50 000 ÷ 5 ans = 10 000 € par an, comme au début.
 
-## La nuit de l’incendie
+Il reste 3 000 € au compte 2915. Ce ne sont pas des euros perdus : ils compensent les amortissements plus faibles de l’année 5, 7 000 € au lieu de 10 000 €.
 
-Un chalumeau oublié, une bâche, et le hangar B prend feu. Tout le monde va bien. Les comptes, moins.
+## Ce que l’on écrit dans l’annexe
 
-| Dégât | Perte | Indemnité | Écritures |
-| Ponceuse réparable | Facture de 12 000 | 10 000 | 615 pour la facture, 7587 pour l’indemnité |
-| Résine brûlée | Stock de 25 000 | 22 000 | Rien pour la perte, elle manque dans le stock final. 7587 pour l’indemnité |
-| Machine détruite | Valeur nette de 40 000 | 46 000 | 657 pour la valeur, 757 pour l’indemnité |
+Le lecteur veut savoir : quel bien, pour combien, pourquoi, et selon quelle valeur, vénale ou d’usage. S’il s’agit de la valeur d’usage, on indique comment les prévisions ont été bâties.
 
-? La résine brûlée ne donne lieu à aucune écriture de perte. Pourquoi ?
+? Une machine a une valeur nette de 50 000 €. Valeur vénale : 47 000 €. Valeur d’usage : 53 000 €. Que fait-on ?
++ Rien : la plus haute des deux valeurs dépasse la valeur nette
+~ On déprécie de 3 000 €
+~ On augmente sa valeur de 3 000 €
+> La valeur actuelle est de 53 000 €. Une hausse ne s’inscrit pas, et aucune perte n’existe.
+
+?! Une presse de 240 000 €, mise en service le 1er janvier N, s’amortit sur huit ans. Au 31 décembre N+2, un concurrent bouscule le marché : valeur vénale 105 000 €, valeur d’usage 120 000 €. Au 31 décembre N+3, valeur actuelle : 128 000 €. Calculez les écritures de N+2 et de N+3.
+> **Fin N+2.** Amortissements : 3 × 30 000 = 90 000 €. Valeur nette : 150 000 €. Valeur actuelle : 120 000 €. Dépréciation : 30 000 €.
+> **Dotation N+3.** 120 000 ÷ 5 = 24 000 €. Valeur nette : 96 000 €.
+> **Plafond de fin N+3.** 240 000 − 4 × 30 000 = 120 000 €. La valeur actuelle, 128 000 €, le dépasse.
+> **Reprise.** 120 000 − 96 000 = 24 000 €. Débit 2915, crédit 78162.
+
+= Dépréciation : Baisse de valeur d’un actif, constatée quand un événement le justifie et qui peut disparaître.
+= Indice de perte de valeur : Signe interne ou externe qui oblige à comparer la valeur d’un bien à sa valeur nette.
+= Actualiser : Ramener une somme future à sa valeur d’aujourd’hui.
+
+!retenir On descend jusqu’à la meilleure des deux valeurs. On remonte, au plus, jusqu’au niveau que le bien aurait eu sans l’accident.
+
+# Vendre, jeter, tourner la page | 2
+
+Le vieux chariot élévateur part chez un maraîcher de Ploemeur. L’équipe lui fait une haie d’honneur. Yann essuie une larme, puis ouvre son logiciel. Dire adieu à une machine demande quatre gestes.
+
+## Les quatre gestes
+
+%flux Vendre une immobilisation : Amortir jusqu’au jour de la vente > Enregistrer le prix > Sortir le bien et son usure > Vider les comptes liés
+
+Les « comptes liés » sont ceux que l’on oublie : dépréciation, amortissement dérogatoire, subvention, provision de démontage.
+
+## Le chariot, pas à pas
+
+Coût : 48 000 €. Mis en service le 1er juillet N, amorti sur six ans, soit 8 000 € par an. Vendu le 1er octobre N+3 pour 30 000 € hors taxes.
+
+| Exercice | Mois | Amortissement |
+| N | 6 | 4 000 |
+| N+1 | 12 | 8 000 |
+| N+2 | 12 | 8 000 |
+| N+3 | 9 | 6 000 |
+| **Total** | **39** | **26 000** |
+
+Valeur nette : 48 000 − 26 000 = 22 000 €. Gain : 30 000 − 22 000 = 8 000 €.
+
+%ecriture 1er octobre N+3 | Amortissement des neuf derniers mois
+d 68112 Dotations aux amortissements des immobilisations corporelles = 6 000
+c 28154 Amortissements du matériel industriel = 6 000
+
+%ecriture 1er octobre N+3 | Prix de vente
+d 462 Créances sur cessions d’immobilisations = 36 000
+c 757 Produits des cessions d’immobilisations = 30 000
+c 44571 TVA collectée = 6 000
+
+%ecriture 1er octobre N+3 | Sortie du chariot
+d 28154 Amortissements du matériel industriel = 26 000
+d 657 Valeurs comptables des immobilisations cédées = 22 000
+c 2154 Matériel industriel = 48 000
+
+Le gain n’apparaît sur aucune ligne. Il se lit en comparant 757 et 657.
+
+## Les frais de la vente
+
+Un courtier a trouvé l’acheteur et demande 1 200 € hors taxes. Ces **frais de cession** sont des charges ordinaires.
+
+%ecriture 5 octobre N+3 | Commission du courtier
+d 622 Rémunérations d’intermédiaires et honoraires = 1 200
+d 44566 TVA déductible sur autres biens et services = 240
+c 401 Fournisseurs = 1 440
+
+Le vrai gain, celui que l’on annonce à Soizic, est donc de 8 000 − 1 200 = 6 800 €.
+
+## Vendre un bien déprécié
+
+Une cintreuse a coûté 80 000 €. Amortissements : 50 000 €. Dépréciation : 12 000 €. Elle est vendue 21 000 €.
+
+La sortie se fait d’abord comme si la dépréciation n’existait pas. Puis on reprend cette dépréciation, qui n’a plus d’objet.
+
+%ecriture 15 novembre | Sortie de la cintreuse
+d 28154 Amortissements du matériel industriel = 50 000
+d 657 Valeurs comptables des immobilisations cédées = 30 000
+c 2154 Matériel industriel = 80 000
+
+%ecriture 15 novembre | Dépréciation devenue sans objet
+d 2915 Dépréciations des installations, matériels et outillages = 12 000
+c 78162 Reprises sur dépréciations des immobilisations corporelles = 12 000
+
+| Effet sur le résultat | Montant |
+| Prix de vente | + 21 000 |
+| Valeur nette d’amortissements | − 30 000 |
+| Reprise de la dépréciation | + 12 000 |
+| **Résultat de l’opération** | **+ 3 000** |
+
+## Vider tous les tiroirs
+
+| Le bien avait… | On passe aussi… |
+| Un amortissement dérogatoire | Débit 145, crédit 78725 |
+| Une subvention d’investissement | La part restante au résultat : débit 139, crédit 747 |
+| Une provision de démontage transmise à l’acheteur | Sortie de la provision 1526 |
+| Une TVA déduite et une vente non taxée | Le reversement, s’il reste des années |
+
+## Jeter
+
+Une vieille presse part à la casse. Coût : 40 000 €, amortissements : 34 000 €. Le ferrailleur donne 500 €.
+
+%ecriture 20 décembre | Mise au rebut de la presse
+d 28154 Amortissements du matériel industriel = 34 000
+d 657 Valeurs comptables des immobilisations cédées = 6 000
+c 2154 Matériel industriel = 40 000
+
+Les 500 € du ferrailleur vont au compte 757, avec la TVA. Une machine entièrement amortie que l’on jette sort aussi du bilan, sans effet sur le résultat. Sinon, l’entreprise finit avec un musée imaginaire.
+
+## Exploitation ou exceptionnel ?
+
+Depuis 2025, vendre une machine est une opération **d’exploitation** : comptes 757 et 657. Un chantier remplace ses outils, c’est la vie normale. Le résultat exceptionnel ne reçoit que ce qui est directement lié à un événement **majeur et inhabituel**.
+
+? Une société vend un camion entièrement amorti 5 000 €. Quel est le gain ?
++ 5 000 €
+~ 0 €, puisqu’il ne vaut plus rien
+~ On ne peut pas le savoir sans son coût
+> Valeur nette : zéro. Tout le prix est un gain. Le coût sert seulement à écrire la sortie.
+
+?! Une grue de 150 000 €, mise en service le 1er avril N, s’amortit sur dix ans. Fiscalement, on l’amortit sur cinq ans. Une région l’avait aidée : subvention de 30 000 €, étalée comme l’amortissement comptable. Elle est vendue le 31 décembre N+3 pour 95 000 €. Calculez l’effet total de l’année N+3 sur le résultat, dotations comprises.
+> **Temps écoulé.** 3 ans et 9 mois : 3,75.
+> **Amortissement comptable.** 15 000 par an. Cumul : 56 250 €. Valeur nette : 93 750 €. Dotation de N+3 : 15 000 €.
+> **Fiscal.** 30 000 par an. Cumul fin N+3 : 112 500 €. Le compte 145 vaudrait 56 250 €. Comme le bien sort, on reprend ce qui existait au début de l’année : (30 000 − 15 000) × 2,75 = 41 250 €.
+> **Subvention.** Déjà passée au résultat avant N+3 : 3 000 × 2,75 = 8 250 €. Il reste 21 750 €, à reprendre en entier.
+> **Vente.** 95 000 − 93 750 = 1 250 €.
+> **Total.** − 15 000 + 41 250 + 21 750 + 1 250 = 49 250 €.
+
+= Frais de cession : Dépenses liées à la vente d’un bien : courtier, annonces, démontage.
+= Mise au rebut : Retrait définitif d’un bien que l’on jette ou détruit.
+
+!retenir Amortir, vendre, sortir, vider. Le quatrième geste est celui qui sépare une bonne copie d’une très bonne.
+
+# La nuit de l’incendie | 2
+
+Un chalumeau oublié, une bâche, et le hangar B prend feu. Tout le monde va bien. Les comptes, moins. Au petit matin, Yann marche dans les flaques avec un carnet : « Une ponceuse, réparable. De la résine, brûlée. La machine à mouler, morte. »
+
+## Trois dégâts, trois raisonnements
+
+| Dégât | Perte | Indemnité | Raisonnement |
+| Ponceuse **réparable** | Facture de 12 000 | 10 000 | Une réparation et une indemnité |
+| Résine **brûlée** | Stock de 25 000 | 22 000 | Une sortie de stock et une indemnité |
+| Machine **détruite** | Valeur nette de 40 000 | 46 000 | Une sortie, comme une vente forcée |
+
+## La ponceuse réparée
+
+%ecriture 12 février | Réparation de la ponceuse
+d 615 Entretien et réparations = 12 000
+d 44566 TVA déductible sur autres biens et services = 2 400
+c 401 Fournisseurs = 14 400
+
+%ecriture 20 février | Accord de l’assureur
+d 467 Divers comptes débiteurs, assureur = 10 000
+c 7587 Indemnités d’assurance = 10 000
+
+Les 2 000 € d’écart sont la **franchise** : la part que l’assuré garde pour lui.
+
+## La résine brûlée
+
+L’achat de résine est déjà en charge depuis le premier jour. D’habitude, le stock final neutralise ce qui n’a pas été utilisé. Ici, il n’y a plus rien à compter. La perte apparaît donc toute seule, sans écriture.
+
+%ecriture 20 février | Indemnité pour la résine
+d 467 Divers comptes débiteurs, assureur = 22 000
+c 7587 Indemnités d’assurance = 22 000
+
+Si l’entreprise suit son stock en continu, avec un inventaire permanent, elle passe la sortie : débit 6031, crédit 31, pour 25 000 €.
+
+## La machine détruite
+
+La machine à mouler avait coûté 100 000 €. Elle était amortie de 60 000 €, dotation de l’année comprise.
+
+%ecriture 11 février | Sortie de la machine détruite
+d 28154 Amortissements du matériel industriel = 60 000
+d 657 Valeurs comptables des immobilisations cédées = 40 000
+c 2154 Matériel industriel = 100 000
+
+%ecriture 20 février | Indemnité pour la machine
+d 467 Divers comptes débiteurs, assureur = 46 000
+c 757 Produits des cessions d’immobilisations = 46 000
+
+L’assureur remplace l’acheteur : il paie un bien qui s’en va. Gain : 6 000 €. Il n’y a pas de TVA sur une indemnité. Et la TVA déduite à l’achat n’est pas à rendre, si la destruction est prouvée.
+
+## Quand compter l’indemnité ?
+
+C’est la question d’analyse préférée des examinateurs. Une indemnité est un **produit**. On ne la compte que lorsqu’elle est **acquise** : l’assureur a accepté le principe et le montant peut être calculé.
+
+| Au 31 décembre | Traitement |
+| L’assureur a donné son accord écrit | Produit à recevoir, compte 467 |
+| L’expert doit encore passer | Rien, sauf une information dans l’annexe |
+| L’assureur refuse de payer | Rien, et une information si un procès commence |
+
+La perte, elle, n’attend personne. Elle se compte à la date du sinistre. Une année peut donc porter la perte, et la suivante l’indemnité. C’est désagréable, mais c’est la prudence.
+
+## Et le résultat exceptionnel ?
+
+Si le sinistre est un événement **majeur et inhabituel** pour l’entreprise, ses charges et ses produits directement liés passent en exceptionnel, comptes 67 et 77. Un incendie qui détruit l’usine entre dans cette case. Une vitre cassée, non. Le sujet donne en général l’indice : mesurez l’importance, puis justifiez.
+
+!exemple [Deux sinistres, deux étages] Un chantier naval perd un moteur de 3 000 € par an à cause de l’humidité. Ce n’est ni majeur, ni inhabituel : exploitation. La même année, une tempête arrache le toit et arrête l’activité pendant deux mois. Personne n’avait vu cela depuis quarante ans : exceptionnel.
+
+## Le remplacement est une autre histoire
+
+Kerdoran achète une nouvelle machine à 130 000 €. Elle entre à son coût, 130 000 €. On ne retire pas l’indemnité. L’ancienne page est tournée, une autre s’ouvre.
+
+? Pourquoi la résine brûlée ne donne-t-elle lieu à aucune écriture de perte, avec un inventaire intermittent ?
 + Son achat est déjà en charge, et elle ne figure plus dans le stock final
 ~ L’assurance efface la perte
 ~ Les pertes de stock ne se comptent jamais
-> L’achat est en charge depuis le premier jour. Le stock final le neutralise d’habitude. Ici, il n’y a plus rien à neutraliser.
+> Le stock final neutralise d’habitude les achats non consommés. Ici, il n’y a plus rien à neutraliser.
 
-= Reprise : Écriture qui annule une dépréciation ou une provision devenue inutile.
-= Actualiser : Ramener une somme future à sa valeur d’aujourd’hui.
+?! Le 1er novembre, une crue noie l’atelier d’une menuiserie. Une scie coûtant 60 000 €, mise en service le 1er mai N−2 et amortie sur cinq ans, est détruite. Du bois acheté 8 000 € est perdu. L’assureur accepte le 18 décembre de verser 30 000 € pour la scie. Pour le bois, il demande encore des preuves. Exercice clos le 31 décembre. Que passe-t-on ?
+> **Usure de la scie.** Du 1er mai N−2 au 1er novembre N : 30 mois. 60 000 ÷ 60 × 30 = 30 000 €. Valeur nette : 30 000 €.
+> **Dotation de l’année.** Dix mois : 10 000 €. Débit 68112, crédit 28154.
+> **Sortie.** Débit 28154 pour 30 000 € et 657 pour 30 000 €. Crédit 2154 pour 60 000 €.
+> **Indemnité de la scie.** Acceptée : débit 467, crédit 757, pour 30 000 €. Résultat nul.
+> **Bois.** Il disparaît du stock final. L’indemnité n’est pas acquise : aucun produit. L’annexe signale la demande en cours.
 
-!retenir On descend jusqu’à la meilleure des deux valeurs. On remonte jusqu’au niveau que le bien aurait eu sans l’accident.
+= Sinistre : Événement qui abîme ou détruit un bien : incendie, inondation, vol.
+= Franchise : Part du dommage que l’assuré garde à sa charge.
+= Indemnité acquise : Somme dont le principe est accepté et le montant calculable.
 
-# Ce qui ne pèse rien | 2
+!retenir Réparable : 615 et 7587. Détruit : 657 et 757. Stock : il manque tout seul. Et la perte n’attend pas l’assureur.
 
-Le dernier achat de Soizic tient dans une enveloppe : un nom, « Au Cordage », un fichier de clients et un bail. Prix : 500 000 €. « C’est cher pour du papier », souffle Yann.
+# Réévaluer toute la famille | 2
 
-## Découper une boutique
+Le terrain des Kerdoran a été acheté en 1974, pour le prix d’une voiture d’aujourd’hui. Le banquier regarde le bilan : « Vos capitaux propres sont maigres. » Soizic s’étrangle : « Mon terrain vaut un demi-million ! » Gwen connaît une porte discrète, prévue par la loi.
 
-Kerdoran a racheté un magasin d’accastillage. Que contient le prix ?
+## Une exception au coût historique
 
-| Élément | Valeur |
-| Stock | 120 000 |
-| Matériel et mobilier | 60 000 |
-| Droit au bail | 50 000 |
-| **Fonds commercial, par différence** | **270 000** |
+La **réévaluation libre** permet de remplacer les valeurs du bilan par des valeurs actuelles. C’est un choix, pas une obligation. Et il a un prix.
 
-Le fonds commercial, c’est ce qui reste quand on a nommé tout le reste : les habitudes des clients, la réputation, l’emplacement. On le teste chaque année. S’il baisse, c’est pour toujours.
+| Règle | Conséquence |
+| Elle porte sur **toutes** les immobilisations corporelles et financières | Interdit de choisir seulement celles qui ont monté |
+| Elle ne concerne ni les immobilisations incorporelles, ni les stocks | Le fonds commercial reste à son coût |
+| L’écart va dans les **capitaux propres** | Le résultat ne bouge pas |
+| L’écart est **imposable** | L’impôt est dû sans attendre la vente |
 
-## Fabriquer un logiciel
+## Le cas Kerdoran
 
-L’équipe développe un outil pour suivre les bateaux en construction.
+| Bien | Valeur nette | Valeur actuelle | Écart |
+| Terrain | 200 000 | 500 000 | 300 000 |
+| Bâtiment : coût 600 000, amorti de 240 000 | 360 000 | 540 000 | 180 000 |
+| Titres de participation | 100 000 | 130 000 | 30 000 |
+| **Total** | **660 000** | **1 170 000** | **510 000** |
+
+Pour le bâtiment, on multiplie le coût **et** les amortissements par le même coefficient : 540 000 ÷ 360 000 = 1,5. Nouveau coût : 900 000 €. Nouveaux amortissements : 360 000 €. La valeur nette fait bien 540 000 €.
+
+%ecriture 31 décembre | Réévaluation libre des immobilisations
+d 2111 Terrains nus = 300 000
+d 2131 Bâtiments = 300 000
+d 261 Titres de participation = 30 000
+c 28131 Amortissements des bâtiments = 120 000
+c 105 Écarts de réévaluation = 510 000
+
+## Et ensuite ?
+
+Le bâtiment s’amortissait sur 25 ans, 24 000 € par an. Il reste 15 ans. La nouvelle dotation part de la nouvelle valeur : 540 000 ÷ 15 = **36 000 €** par an. La réévaluation améliore le bilan d’aujourd’hui et alourdit les charges de demain.
+
+| Année | Sans réévaluation | Avec réévaluation |
+| Dotation annuelle | 24 000 | 36 000 |
+| Bénéfice | Plus haut | Plus bas de 12 000 |
+
+Chaque année, 12 000 € de l’écart sont ainsi « consommés ». L’entreprise peut transférer cette part vers une réserve que l’on a le droit de distribuer.
+
+## Ce que l’on peut faire de l’écart
+
+| Usage | Permis ? |
+| Le distribuer tout de suite aux associés | Non |
+| L’incorporer au capital | Oui |
+| Effacer directement des pertes | Non, sauf après l’avoir incorporé au capital |
+| Le transférer en réserve, au rythme des amortissements ou des ventes | Oui |
+
+## Pour ou contre ?
+
+%matrice Réévaluer, bonne ou mauvaise idée ? : Le bilan montre une vraie richesse = Les banques prêtent plus volontiers > Les capitaux propres remontent = On évite parfois une situation interdite > L’impôt tombe tout de suite = Sans qu’aucun euro ne soit entré en caisse > Les amortissements augmentent = Les bénéfices futurs baissent
+
+!exemple [Le bon moment] Une société en perte depuis trois ans a 480 000 € de déficits fiscaux à reporter. L’écart de réévaluation est imposable, mais les déficits l’absorbent en grande partie. L’opération coûte peu. Pour une société bénéficiaire, elle coûterait 25 % de l’écart, payés comptant.
+
+? Une société veut réévaluer son immeuble, qui a doublé, et laisser à son coût un terrain qui a perdu de la valeur. Est-ce possible ?
++ Non : la réévaluation porte sur l’ensemble des immobilisations corporelles et financières
+~ Oui, si l’annexe l’explique
+~ Oui, un bien à la fois
+> Choisir seulement les bonnes nouvelles donnerait une image fausse.
+
+?! Une société possède un terrain de 80 000 €, valeur actuelle 200 000 €, un atelier de 400 000 €, amorti de 100 000 €, valeur actuelle 360 000 €, et un prêt à une filiale de 50 000 €, sans perte. Calculez l’écart, passez l’écriture et donnez la nouvelle dotation de l’atelier, amorti sur 20 ans dont 5 sont écoulés.
+> **Terrain.** + 120 000 €.
+> **Atelier.** Valeur nette : 300 000 €. Coefficient : 360 000 ÷ 300 000 = 1,2. Coût : 480 000 €. Amortissements : 120 000 €. Écart : 60 000 €.
+> **Prêt.** Valeur inchangée : pas d’écart.
+> %ecriture 31 décembre | Réévaluation libre
+> d 2111 Terrains nus = 120 000
+> d 2131 Bâtiments = 80 000
+> c 28131 Amortissements des bâtiments = 20 000
+> c 105 Écarts de réévaluation = 180 000
+> **Dotation.** 360 000 ÷ 15 = 24 000 € par an, au lieu de 20 000 €.
+
+= Réévaluation libre : Remplacement volontaire des valeurs du bilan par des valeurs actuelles, pour toutes les immobilisations corporelles et financières.
+= Écart de réévaluation : Hausse de valeur née d’une réévaluation, inscrite dans les capitaux propres, compte 105.
+
+!retenir Tous ou aucun. L’écart va aux capitaux propres, l’impôt va à l’État, et la charge revient chaque année.
+
+# Chercher, trouver, protéger | 2
+
+Un ingénieur de Kerdoran rêve d’une coque en fibre de lin, légère et recyclable. Pendant un an, il remplit des carnets. Puis, un matin de mars, un petit prototype flotte. « Et maintenant, demande Yann, on dépense toujours, ou on investit ? »
+
+## Recherche ou développement ?
+
+| Phase | Ce que l’on fait | Dans les comptes |
+| **Recherche** | On explore, on essaie, on se trompe | Toujours en **charge** |
+| **Développement** | On transforme une trouvaille en produit | À l’actif **si** six conditions sont remplies |
+
+%flux De l’idée au produit : Recherche, en charge > Les six conditions sont réunies > Développement, à l’actif > Mise en service > Amortissement
+
+## Les six conditions
+
+1. La **faisabilité technique** est prouvée.
+2. L’entreprise a l’**intention** de terminer.
+3. Elle est **capable** d’utiliser ou de vendre le résultat.
+4. Le projet a de vraies chances de **rapporter** de l’argent.
+5. Les **moyens** existent pour aller au bout : argent, équipe, matériel.
+6. Les **dépenses** du projet sont suivies à part.
+
+Quand elles sont réunies, l’inscription à l’actif est la méthode de référence. L’entreprise peut aussi garder tous ses frais de développement en charge, si c’est sa méthode constante. Mais elle ne choisit pas projet par projet.
+
+!attention [Pas de rattrapage] Les conditions sont réunies le 1er mars. Les dépenses de janvier et février restent en charge pour toujours. On n’inscrit à l’actif que ce qui est dépensé **après**.
+
+## La coque en lin
+
+Pendant un an, l’ingénieur a cherché : 60 000 € en charge. Puis le prototype flotte, un client signe, le budget est prêt. À partir de ce jour, Kerdoran dépense encore 210 000 €.
+
+%ecriture 31 décembre N | Développement de la coque en lin
+d 203 Frais de développement = 210 000
+c 721 Production immobilisée, incorporelles = 210 000
+
+Si le projet n’était pas fini à la clôture, on utiliserait le compte 232, immobilisations incorporelles en cours.
+
+## Amortir une idée
+
+On amortit sur la durée d’utilisation du projet. Si on ne sait pas la mesurer, on prend **cinq ans au plus**. Le rythme peut suivre les ventes attendues.
+
+Kerdoran prévoit de vendre cent coques, puis de passer à un autre modèle : 20 en N+1, 50 en N+2, 30 en N+3.
+
+| Année | Coques | Calcul | Dotation |
+| N+1 | 20 | 210 000 × 20/100 | 42 000 |
+| N+2 | 50 | 210 000 × 50/100 | 105 000 |
+| N+3 | 30 | 210 000 × 30/100 | 63 000 |
+| **Total** | **100** | | **210 000** |
+
+%ecriture 31 décembre N+1 | Amortissement du développement
+d 68111 Dotations aux amortissements des immobilisations incorporelles = 42 000
+c 2803 Amortissements des frais de développement = 42 000
+
+## Le brevet
+
+Un **brevet** protège une invention pendant vingt ans au plus. Début N+2, Kerdoran en obtient un pour sa coque. Frais de dépôt : 6 000 €. Le projet change de nature : c’est maintenant un droit protégé par la loi. Sa valeur nette passe du compte 203 au compte **205**.
+
+- Valeur nette : 210 000 − 42 000 = 168 000 €.
+- Avec les frais : 168 000 + 6 000 = 174 000 €.
+
+%ecriture 5 janvier N+2 | Le développement devient un brevet
+d 205 Concessions, brevets, licences, marques = 174 000
+d 2803 Amortissements des frais de développement = 42 000
+c 203 Frais de développement = 210 000
+c 512 Banques = 6 000
+
+On l’amortit ensuite sur la durée où il servira vraiment, souvent bien plus courte que vingt ans.
+
+## Si le projet échoue
+
+La coque se fissure au premier hiver. Le projet est abandonné. Il n’apportera plus rien : sa valeur nette sort en charge. L’échec coûte moins cher quand on l’avoue tôt.
+
+## La marque
+
+| Situation | Traitement |
+| Kerdoran invente un nom, crée un logo, fait de la publicité | **Charges** : on ne sait pas séparer la marque du reste de l’activité |
+| Kerdoran achète la marque « Vent d’Ouest » 40 000 € | **Actif**, compte 205 |
+
+Une marque achetée ne s’amortit pas si elle peut durer sans limite, car on la renouvelle tous les dix ans. On la déprécie si elle passe de mode.
+
+## Un frein aux dividendes
+
+Tant que les frais de développement ne sont pas entièrement amortis, la société ne peut distribuer de bénéfices que si ses **réserves libres** couvrent au moins la partie non amortie. La loi se méfie des idées encore fragiles.
+
+? Une entreprise prend une licence pour utiliser le brevet d’un autre, avec une redevance chaque année, calculée sur ses ventes. Où va la redevance ?
++ En charge, au compte 651
+~ À l’actif, au compte 205
+~ En moins des ventes
+> On paie pour un usage, année après année. Il n’y a pas de prix fixé d’avance à inscrire à l’actif.
+
+?! Un projet de moteur silencieux a coûté : 25 000 € de janvier à avril N, pour chercher des pistes. Le 1er mai, un prototype convaincant est validé et financé. De mai à décembre : 96 000 €, dont 6 000 € de publicité pour le futur moteur. Commercialisation le 1er janvier N+1, pour quatre ans. Quel est l’effet sur le résultat de N, puis sur celui de N+1 ?
+> **De janvier à avril.** Recherche : 25 000 € en charge.
+> **De mai à décembre.** Développement : 96 000 − 6 000 = 90 000 € à l’actif. La publicité reste en charge.
+> **Résultat de N.** Charges : 25 000 + 6 000 = 31 000 €.
+> **Résultat de N+1.** 90 000 ÷ 4 = 22 500 € de dotation.
+
+= Recherche : Travail d’exploration, sans produit ni marché certains, toujours en charge.
+= Frais de développement : Dépenses qui transforment une trouvaille en produit, à l’actif sous six conditions.
+= Brevet : Droit exclusif d’exploiter une invention pendant vingt ans au plus.
+
+!retenir Le rêve est une charge. Le projet prouvé est un actif. Et l’on n’inscrit jamais le passé.
+
+# Le logiciel, morceau par morceau | 2
+
+L’équipe a créé un outil pour suivre chaque bateau, de la quille au dernier coup de vernis. Il s’appelle « Marée ». Le développeur envoie sa facture interne : 132 000 €. Gwen prend un feutre : « Bien. Maintenant, on découpe. »
+
+## Six étapes, deux destinations
+
+Une règle propre aux **solutions informatiques** dit quelles étapes vont à l’actif.
+
+| Étape | Ce que l’on fait | Destination |
+| Étude préalable | Choisir les besoins, comparer les solutions | Charge |
+| Conception détaillée | Dessiner précisément l’outil | **Actif** |
+| Programmation et réglages | Écrire le code, régler les options | **Actif** |
+| Tests | Vérifier que tout fonctionne | **Actif** |
+| Reprise des anciennes données | Déplacer et nettoyer les fichiers | Charge |
+| Formation, organisation, maintenance | Apprendre, réorganiser, réparer | Charge |
+
+L’idée est la même que pour la recherche : avant de savoir ce que l’on construit, on dépense. Pendant la construction, on investit. Après, on entretient.
+
+## Marée, en chiffres
 
 | Étape | Coût | Où ? |
 | Étude préalable, choix des besoins | 20 000 | Charge |
@@ -6643,45 +8269,381 @@ L’équipe développe un outil pour suivre les bateaux en construction.
 | Transfert des anciennes données | 7 000 | Charge |
 | Formation interne | 9 000 | Charge |
 | Maintenance de la première année | 6 000 | Charge |
+| **Total** | **132 000** | |
 
 ?! Le logiciel fonctionne le 1er octobre et servira cinq ans. Quel montant va à l’actif ? Quelle dotation au 31 décembre ?
-> **Actif.** 20 000 + 60 000 + 10 000 = 90 000 €. Débit 205, crédit 721.
+> **Actif.** 20 000 + 60 000 + 10 000 = 90 000 €.
+> %ecriture 1er octobre | Mise en service de Marée
+> d 205 Logiciels = 90 000
+> c 721 Production immobilisée, incorporelles = 90 000
 > **Dotation.** 90 000 ÷ 5 × 3/12 = 4 500 €.
+> %ecriture 31 décembre | Amortissement de Marée
+> d 68111 Dotations aux amortissements des immobilisations incorporelles = 4 500
+> c 2805 Amortissements des concessions, brevets, logiciels = 4 500
 > **Charges de l’année, en plus.** 20 000 + 7 000 + 9 000 + 6 000 = 42 000 €.
 
-!attention [Le logiciel en ligne] Un abonnement à un logiciel hébergé chez l’éditeur est un service. On paie pour y accéder, on le met en charge au fil des mois. Seuls certains travaux de réglage, propres à l’entreprise, peuvent aller à l’actif.
+## Acheté, loué, embarqué
 
-## La coque en lin
+| Situation | Traitement |
+| Licence **achetée** pour plusieurs années, installée chez soi | Actif, compte 205 |
+| Abonnement en ligne : on paie pour **accéder** au logiciel | Charge, au fil des mois |
+| Réglages propres à l’entreprise, dans un logiciel en ligne | Actif si l’entreprise en garde le contrôle, sinon charge |
+| Logiciel **indissociable** d’une machine, comme le programme d’une découpeuse | Compris dans le coût de la machine |
 
-Un ingénieur rêve d’une coque en fibre de lin. Pendant un an, il cherche : 60 000 € en charge. Puis un prototype flotte, un client signe, le budget est prêt. À partir de ce jour, les 210 000 € de **développement** peuvent entrer à l’actif.
+!exemple [L’abonnement payé d’avance] Kerdoran paie 2 400 € le 1er novembre pour douze mois d’accès à un logiciel de paie. Au 31 décembre, deux mois sont consommés : 400 € de charge. Les 2 000 € restants vont en charges constatées d’avance, compte 486.
 
-? Le brevet est déposé l’année suivante. Que devient le développement inscrit au compte 203 ?
-+ Sa valeur nette passe au compte 205, avec les frais de dépôt
-~ On l’efface et l’on passe une charge
-~ Il reste au 203, et le brevet n’est pas inscrit
-> Le projet a changé de nature : c’est maintenant un droit protégé par la loi.
+## Améliorer un logiciel
 
-## Le laser loué
+Une nouvelle version corrige des erreurs : charge. Un nouveau module permet de vendre en ligne, ce que l’ancien ne savait pas faire : actif. C’est toujours la même question : le bien fait-il **plus** qu’avant ?
 
-Une découpeuse laser de 80 000 € est en crédit-bail depuis deux ans : cinq redevances annuelles de 18 000 €, puis une option à 4 000 €. Elle sert huit ans. Le bilan ne la montre pas. L’annexe doit la raconter.
+## Le site internet
 
-| Information de l’annexe | Montant |
-| Valeur d’origine | 80 000 |
-| Amortissements que l’on aurait passés, 2 ans | 20 000 |
-| Redevances déjà payées | 36 000 |
+| Type de site | Traitement |
+| Une simple vitrine : adresse, photos, horaires | Charge |
+| Un site qui vend, réserve ou rend un service | Actif, pour les étapes de conception et de programmation |
+
+Le contenu, comme les textes et les photos renouvelés chaque mois, reste en charge.
+
+## Le logiciel que l’on arrête
+
+« Marée » est remplacé au bout de trois ans par un outil plus moderne. On calcule l’usure jusqu’à l’arrêt, puis on sort le reste en charge. Si l’on sait un an à l’avance qu’il sera arrêté, on **raccourcit** sa durée dès maintenant : c’est un changement d’estimation.
+
+? Pendant le projet, Gwen a passé trente heures à comparer des fournisseurs avant de choisir. Où va ce temps ?
++ En charge : c’est l’étude préalable
+~ À l’actif : sans elle, pas de logiciel
+~ À l’actif, pour la moitié
+> Au moment de la comparaison, l’entreprise ne sait pas encore ce qu’elle construira.
+
+?! Kerdoran achète un logiciel de gestion. Licence définitive : 60 000 €. Réglages par l’éditeur : 45 000 €. Nettoyage des anciens fichiers : 5 000 €. Formation des utilisateurs : 8 000 €. Contrat de maintenance de deux ans, payé d’avance le 1er juillet : 12 000 €. Mise en service le 1er juillet, durée six ans. Calculez l’actif, la dotation et les charges de l’année.
+> **Actif.** 60 000 + 45 000 = 105 000 €.
+> **Dotation.** 105 000 ÷ 6 × 6/12 = 8 750 €.
+> **Maintenance.** 12 000 ÷ 24 × 6 = 3 000 € cette année. Le reste, 9 000 €, attend au compte 486.
+> **Autres charges.** 5 000 + 8 000 = 13 000 €.
+> **Total de l’année.** 8 750 + 3 000 + 13 000 = 24 750 €.
+
+= Solution informatique : Logiciel, site ou ensemble de programmes utilisé par l’entreprise.
+= Étude préalable : Phase où l’on définit les besoins et compare les solutions, toujours en charge.
+
+!retenir Avant de savoir : charge. Pendant que l’on construit : actif. Après la mise en service : charge, sauf si l’outil apprend un nouveau métier.
+
+# Ce qui ne pèse rien | 2
+
+Le dernier achat de Soizic tient dans une enveloppe : un nom, « Au Cordage », un fichier de clients et un bail. Prix : 500 000 €. « C’est cher pour du papier », souffle Yann. Soizic sourit : « Va donc voir la file d’attente devant la porte, un samedi. »
+
+## Découper une boutique
+
+Kerdoran a racheté un magasin d’accastillage, c’est-à-dire d’équipement pour bateaux. Que contient le prix ?
+
+| Élément | Valeur |
+| Stock | 120 000 |
+| Matériel et mobilier | 60 000 |
+| Droit au bail | 50 000 |
+| **Fonds commercial, par différence** | **270 000** |
+| **Total** | **500 000** |
+
+Le **fonds commercial**, c’est ce qui reste quand on a nommé tout le reste : les habitudes des clients, la réputation, l’emplacement. On ne le mesure pas directement. On le trouve par soustraction.
+
+%ecriture 1er mars | Achat du magasin Au Cordage
+d 207 Fonds commercial = 270 000
+d 206 Droit au bail = 50 000
+d 2184 Mobilier = 60 000
+d 607 Achats de marchandises = 120 000
+c 404 Fournisseurs d’immobilisations = 500 000
+
+Quand une affaire entière change de mains entre deux entreprises soumises à la TVA, la vente est dispensée de cette taxe. Les droits d’enregistrement suivent l’option prise pour les frais d’acte.
+
+## Acheté, oui. Créé, jamais
+
+Kerdoran a aussi ses fidèles, depuis cinquante ans. Leur valeur n’apparaît nulle part au bilan. Pourquoi ? Parce que personne ne l’a payée. On ne sait pas séparer ce qui a créé la clientèle de ce qui a fait tourner l’entreprise. Un fonds commercial ne s’inscrit que s’il est **acheté**.
+
+## Combien de temps dure une réputation ?
+
+%flux Le fonds commercial, année après année : Durée supposée illimitée > Pas d’amortissement > Un test chaque année > Une perte se déprécie > Aucune reprise possible
+
+| Situation | Traitement |
+| Durée non limitée, cas général | Ni amortissement, ni durée. Test **annuel** |
+| Durée limitée et connue, comme une concession de dix ans | Amortissement sur cette durée |
+| Durée limitée mais impossible à mesurer | Amortissement sur dix ans |
+| **Petite entreprise** qui le choisit | Amortissement de tous ses fonds sur dix ans |
+
+Kerdoran suit le cas général. Une petite boutique pourrait amortir 27 000 € par an.
+
+## Le test de décembre
+
+En fin d’année N+1, un concurrent ouvre en face. Gwen estime ce que rapportera encore la boutique. Le fonds vaut 230 000 €.
+
+%ecriture 31 décembre N+1 | Le fonds perd de la valeur
+d 68161 Dotations aux dépréciations des immobilisations incorporelles = 40 000
+c 2907 Dépréciations du fonds commercial = 40 000
+
+L’année suivante, le concurrent ferme. Le fonds vaudrait de nouveau 260 000 €. Yann veut reprendre 30 000 €. Gwen l’arrête : la dépréciation d’un fonds commercial est **définitive**. Si les clients reviennent, c’est un nouveau fonds, créé par Kerdoran. Et un fonds créé ne s’inscrit pas.
+
+!exemple [Le verre d’eau] Un verre plein se vide de moitié. Puis on le remplit au robinet. Est-ce la même eau ? Pour les règles comptables, non. L’eau du robinet, c’est votre travail de l’année. Elle ne figure pas au bilan.
+
+## Le droit au bail
+
+C’est la somme payée pour reprendre le contrat de location d’un autre commerçant. Il se range au compte **206**. Il ne s’amortit en général pas, car le bail commercial se renouvelle. Il se déprécie si la rue perd ses passants.
+
+## La vente du fonds
+
+Le jour où Kerdoran revendra la boutique, le fonds commercial sortira avec elle. Prix au 757, valeur nette au 657. Et l’on reprendra la dépréciation, comme pour les autres biens.
+
+## Dans l’annexe
+
+On y indique la méthode choisie, la raison d’une durée limitée, et la façon dont le test a été fait : quelles prévisions, sur combien d’années, à quel taux.
+
+? Une société achète un fonds 200 000 €. Trois ans plus tard, il est déprécié de 50 000 €. L’année suivante, il vaut 240 000 €. Combien affiche le bilan ?
++ 150 000 €
+~ 200 000 €
+~ 240 000 €
+> La dépréciation d’un fonds commercial ne se reprend jamais.
+
+?! Une petite société achète le 1er juillet une boulangerie 180 000 € : four et vitrines 45 000 €, stock 3 000 €, droit au bail 20 000 €, le reste en fonds commercial. Elle a choisi d’amortir ses fonds sur dix ans. Calculez le fonds et la dotation de l’année. Que se passerait-il sans ce choix ?
+> **Fonds.** 180 000 − 45 000 − 3 000 − 20 000 = 112 000 €.
+> **Dotation.** 112 000 ÷ 10 × 6/12 = 5 600 €. Débit 68111, crédit 2807.
+> **Sans ce choix.** Pas d’amortissement, mais un test chaque année, plus long et plus délicat.
+> **La contrepartie.** L’amortissement réduit le bénéfice même si la boulangerie marche très bien.
+
+= Fonds commercial : Part du prix d’une affaire achetée que l’on ne peut rattacher à aucun autre élément.
+= Droit au bail : Somme payée au locataire précédent pour reprendre son bail.
+
+!retenir On paie, on inscrit. On crée, on se tait. Et ce que le fonds a perdu ne revient pas.
+
+# Le laser loué | 2
+
+La découpeuse laser trône au milieu de l’atelier. Yann cherche son compte 2154. Il n’existe pas. « Où est la machine ? » Gwen montre le contrat : « Chez la banque. Nous ne sommes que ses locataires. Pour l’instant. »
+
+## Trois personnes, un contrat
+
+Le **crédit-bail** est une location avec une promesse : à la fin, le locataire peut acheter le bien à un prix fixé dès le départ.
+
+%flux Comment ça marche : L’entreprise choisit la machine > La banque l’achète > L’entreprise la loue > À la fin, elle l’achète, la rend ou continue
+
+| Mot | Sens |
+| **Crédit-bailleur** | La société financière, propriétaire du bien |
+| **Crédit-preneur** | L’entreprise qui utilise le bien |
+| **Redevance** | Le loyer, qui rembourse aussi une partie du prix |
+| **Option d’achat** | Le droit d’acheter à la fin, à un prix connu |
+
+## Le contrat du laser
+
+- Valeur de la machine : 80 000 €.
+- Début : 1er janvier N, pour cinq ans.
+- Redevance : 18 000 € hors taxes, payée chaque 31 décembre.
+- Dépôt de garantie : 4 000 €.
+- Option d’achat : 4 000 €, payée avec le dépôt.
+- La machine sera utilisée huit ans.
+
+## Pendant le contrat
+
+En règles françaises, le locataire n’est pas propriétaire. Il n’inscrit donc **ni la machine, ni la dette**. Seulement le loyer.
+
+%ecriture 1er janvier N | Dépôt de garantie
+d 275 Dépôts et cautionnements versés = 4 000
+c 512 Banques = 4 000
+
+%ecriture 31 décembre N | Redevance de l’année
+d 6122 Crédit-bail mobilier = 18 000
+d 44566 TVA déductible sur autres biens et services = 3 600
+c 401 Fournisseurs = 21 600
+
+## À la fin, l’option
+
+Le 1er janvier N+5, Kerdoran achète la machine 4 000 € hors taxes. Le dépôt sert à payer.
+
+%ecriture 1er janvier N+5 | Levée de l’option d’achat
+d 2154 Matériel industriel = 4 000
+d 44562 TVA déductible sur immobilisations = 800
+c 275 Dépôts et cautionnements versés = 4 000
+c 512 Banques = 800
+
+La machine entre enfin au bilan, pour le prix de l’option. Elle servira encore trois ans : 4 000 ÷ 3 = 1 333,33 € par an.
+
+Si Kerdoran ne lève pas l’option, il rend la machine et récupère son dépôt.
+
+## Ce que raconte l’annexe
+
+Le bilan se tait. L’annexe doit parler. Voici le tableau au 31 décembre N+1, après deux ans.
+
+| Information | Montant |
+| Valeur d’origine du bien | 80 000 |
+| Amortissements que l’on aurait passés : 80 000 ÷ 8 × 2 | 20 000 |
+| Redevances déjà payées, en tout | 36 000 |
+| dont redevances de l’exercice | 18 000 |
 | Redevances restantes, un an au plus | 18 000 |
-| Redevances restantes, au-delà | 36 000 |
+| Redevances restantes, de un à cinq ans | 36 000 |
 | Prix d’achat à la fin | 4 000 |
 
-Un banquier attentif additionne : 18 000 + 36 000 + 4 000 = 58 000 € d’engagement. Il l’ajoute aux dettes dans sa tête.
+Un banquier attentif additionne : 18 000 + 36 000 + 4 000 = **58 000 €** d’engagement. Il l’ajoute aux dettes dans sa tête. Le sujet 2026 demandait justement ce tableau.
 
-!retenir Rien ne pèse, tout se prouve. Acheté ou développé avec des preuves : à l’actif. Rêvé : en charge.
+## La même machine, vue par les IFRS
+
+Les IFRS regardent la réalité. Kerdoran utilisera la machine toute sa vie et paiera son prix avec des intérêts. C’est un achat à crédit déguisé.
+
+| Première année | Règles françaises | IFRS |
+| À l’actif | Rien | Droit d’usage : 80 000, amorti sur 8 ans |
+| Au passif | Rien | Dette : 80 000 au départ |
+| Redevance | 18 000 | 0 |
+| Amortissement | 0 | 10 000 |
+| Intérêt, au taux de 5,47 % | 0 | 4 376 |
+| **Charge totale** | **18 000** | **14 376** |
+
+Sur les 18 000 € payés, 4 376 € sont des intérêts et 13 624 € remboursent la dette. Il restera 66 376 € à payer.
+
+## Attention aux dates
+
+Une redevance paie souvent une période à cheval sur deux années.
+
+!exemple Une fraiseuse est louée le 1er septembre. Redevance : 6 000 € par trimestre, payée **d’avance**, le 1er septembre et le 1er décembre. Le paiement de décembre couvre décembre, janvier et février. Au 31 décembre, deux mois appartiennent à l’année suivante : 6 000 × 2/3 = 4 000 €.
+
+%ecriture 31 décembre | Redevance de janvier et février
+d 486 Charges constatées d’avance = 4 000
+c 6122 Crédit-bail mobilier = 4 000
+
+## Pourquoi choisir le crédit-bail ?
+
+| Avantages | Inconvénients |
+| Pas d’apport au départ | Plus cher qu’un emprunt, en général |
+| Les banques regardent moins le bilan | On n’est pas propriétaire |
+| La machine peut être rendue | Rompre le contrat coûte cher |
+| Le loyer entier est une charge | Pas d’amortissement accéléré possible |
+
+? À la levée de l’option, une machine valant encore 35 000 € sur le marché est achetée 4 000 €. Pour combien entre-t-elle au bilan ?
++ 4 000 €
+~ 35 000 €
+~ 31 000 €
+> Le coût d’acquisition est le prix payé, celui de l’option. La bonne affaire ne se voit pas dans les comptes français.
+
+?! Le 1er avril N, une société prend en crédit-bail un chariot de 36 000 €, pour quatre ans. Dépôt : 1 800 €. Redevance annuelle : 10 200 € hors taxes, payée **d’avance** chaque 1er avril. Option : 1 800 €. Durée d’utilisation : six ans. Passez les écritures de N, puis préparez les informations de l’annexe au 31 décembre N.
+> %ecriture 1er avril N | Dépôt et première redevance
+> d 275 Dépôts et cautionnements versés = 1 800
+> d 6122 Crédit-bail mobilier = 10 200
+> d 44566 TVA déductible sur autres biens et services = 2 040
+> c 512 Banques = 14 040
+> **Prorata.** Janvier à mars appartiennent à N+1 : 10 200 × 3/12 = 2 550 €.
+> %ecriture 31 décembre N | Redevance payée d’avance
+> d 486 Charges constatées d’avance = 2 550
+> c 6122 Crédit-bail mobilier = 2 550
+> **Annexe.** Valeur d’origine : 36 000 €. Amortissement théorique : 36 000 ÷ 6 × 9/12 = 4 500 €. Redevances de l’exercice : 7 650 €. Redevances restant à payer : 30 600 €, dont 10 200 € à un an au plus. Option : 1 800 €.
+
+= Crédit-bail : Location d’un bien avec la possibilité de l’acheter à la fin, à un prix fixé au départ.
+= Redevance de crédit-bail : Loyer versé à la société financière propriétaire du bien.
+= Levée d’option : Décision d’acheter le bien à la fin du contrat.
+
+!retenir Pendant : le loyer en charge et l’annexe qui parle. À la fin : le prix de l’option à l’actif, et un nouveau plan.
+
+# Le hangar en crédit-bail | 2
+
+Pour le hangar Nord, le banquier ouvre un dossier de quatre kilos. « Crédit-bail immobilier, quinze ans. » Soizic compte sur ses doigts : « J’aurai soixante-douze ans. » Gwen : « Et un hangar presque gratuit. »
+
+## Le même principe, en plus long
+
+Le crédit-bail **immobilier** porte sur un terrain et un bâtiment. Il dure souvent de douze à quinze ans. Il est signé chez le notaire et publié.
+
+| | Mobilier | Immobilier |
+| Bien | Machine, véhicule | Terrain et construction |
+| Durée | 3 à 7 ans | 12 à 15 ans |
+| Compte de redevance | 6122 | 6125 |
+| À la fin | Un prix d’option | Un prix d’option, à partager entre terrain et bâtiment |
+
+## Le hangar Nord
+
+- Valeur : 600 000 €, dont terrain 120 000 € et bâtiment 480 000 €.
+- Contrat : quinze ans, à partir du 1er janvier N.
+- Redevance : 52 000 € hors taxes par an, avec TVA.
+- Option : 60 000 €.
+
+%ecriture 31 décembre N | Redevance annuelle du hangar Nord
+d 6125 Crédit-bail immobilier = 52 000
+d 44566 TVA déductible sur autres biens et services = 10 400
+c 401 Fournisseurs = 62 400
+
+Pendant quinze ans, le bilan ignore le hangar. L’annexe, non.
+
+| Annexe au 31 décembre N | Terrain | Bâtiment |
+| Valeur d’origine | 120 000 | 480 000 |
+| Amortissement théorique, sur 30 ans | 0 | 16 000 |
+| Redevances restantes, un an au plus | 52 000 pour l’ensemble | |
+| De un à cinq ans | 208 000 pour l’ensemble | |
+| Plus de cinq ans | 468 000 pour l’ensemble | |
+
+Contrôle : 52 000 + 208 000 + 468 000 = 728 000 €, soit quatorze redevances.
+
+## Quinze ans plus tard
+
+Kerdoran achète le hangar 60 000 €. Il faut partager ce prix entre le terrain, qui ne s’amortit pas, et le bâtiment. Ce jour-là, l’expert estime le terrain à 200 000 € et le bâtiment à 300 000 €.
+
+- Terrain : 60 000 × 200 000 ÷ 500 000 = 24 000 €.
+- Bâtiment : 60 000 × 300 000 ÷ 500 000 = 36 000 €.
+
+%ecriture 1er janvier N+15 | Levée de l’option du hangar Nord
+d 2115 Terrains bâtis = 24 000
+d 2131 Bâtiments = 36 000
+c 512 Banques = 60 000
+
+Le bâtiment servira encore vingt ans : 36 000 ÷ 20 = 1 800 € par an.
+
+!attention [Le fisc a sa propre lecture] Pour un immeuble, une partie des loyers déduits doit parfois être ajoutée au bénéfice imposable le jour de l’achat. Cette correction se fait sur la déclaration fiscale. Elle ne change pas les écritures.
+
+## Les travaux du locataire
+
+Pendant le contrat, Kerdoran installe un pont roulant : 45 000 €, dans la dixième année. Il l’inscrit à son actif, car il le contrôle. Durée : si l’achat final est presque certain, la durée d’utilisation normale du pont roulant. Si Kerdoran pense rendre le hangar, les cinq années qui restent.
+
+## Acheter la place d’un autre
+
+On peut racheter le contrat de crédit-bail d’une autre entreprise. Une menuiserie paie 30 000 € pour reprendre un contrat qui a encore quatre ans à courir. Elle achète un **droit** : payer des loyers faibles et, à la fin, un prix d’option avantageux.
+
+%ecriture 1er mars | Reprise d’un contrat de crédit-bail
+d 208 Autres immobilisations incorporelles = 30 000
+c 512 Banques = 30 000
+
+Ce droit s’amortit sur la durée d’utilisation du bien, comme le serait le bien lui-même. À la levée de l’option, la valeur du droit rejoint celle de l’immeuble.
+
+## Trois façons d’avoir un hangar
+
+| | Achat avec emprunt | Crédit-bail | Location simple |
+| Au bilan français | Hangar et dette | Rien | Rien |
+| En charge | Amortissement et intérêts | Redevance | Loyer |
+| Dans l’annexe | Garanties données | Tableau du crédit-bail | Engagement de loyers |
+| À la fin | Propriétaire | Au choix | On rend les clés |
+| Endettement apparent | Élevé | Faible | Faible |
+
+La dernière ligne explique le métier d’analyste : la dette du crédit-bail existe, elle a seulement changé d’étage.
+
+? Deux entreprises identiques financent le même hangar. L’une emprunte, l’autre signe un crédit-bail. Laquelle paraît la plus endettée en règles françaises ?
++ Celle qui emprunte
+~ Celle qui a signé le crédit-bail
+~ Les deux pareillement
+> L’emprunt figure au passif. Le crédit-bail n’apparaît que dans l’annexe. Avant de comparer, on le réintègre.
+
+?! Inspiré d’une question de fond du sujet 2026. Le directeur d’une société de transport demande : « Mon chariot en crédit-bail tourne tous les jours dans l’entrepôt. Pourquoi n’est-il pas à mon actif, alors que mon entrepôt y est ? » Rédigez la réponse, en règles françaises, puis ajoutez un mot sur les IFRS.
+> **Règle.** Un actif est contrôlé par l’entreprise. Mais, pour le crédit-bail, le PCG prévoit une solution particulière : le bien reste à l’actif du bailleur jusqu’à la levée de l’option.
+> **Application.** L’entrepôt appartient à la société. Elle l’inscrit et l’amortit. Le chariot appartient encore à la société financière. L’entreprise enregistre des redevances au compte 6122.
+> **Information.** L’annexe indique la valeur du chariot, les redevances payées et celles qui restent, et le prix de l’option.
+> **En IFRS.** Le locataire inscrirait un droit d’usage à l’actif et une dette au passif, parce qu’il contrôle l’utilisation du bien.
+
+= Crédit-bail immobilier : Contrat de crédit-bail portant sur un terrain et une construction.
+
+!retenir Le hangar n’est pas au bilan, mais il est dans la vie de l’entreprise. L’annexe fait le lien, et l’analyste additionne.
 
 # Le hangar plein | 2
 
-Inventaire du 31 décembre. Yann compte des bidons de résine avec des gants et un bonnet. La comptabilité approfondie est aussi un sport d’hiver.
+Inventaire du 31 décembre. Yann compte des bidons de résine avec des gants et un bonnet. La comptabilité approfondie est aussi un sport d’hiver. « Trois mille kilos, annonce-t-il. À combien ? » Personne ne répond. Le prix a changé quatre fois dans l’année.
 
-## Le prix du bidon
+## Ce qui est un stock
+
+Un stock, c’est ce que l’entreprise détient pour le **vendre**, pour le **transformer**, ou pour le **consommer** en produisant.
+
+| Type | Exemple | Compte |
+| Matières premières | Résine, bois | 31 |
+| Autres approvisionnements | Vis, gasoil, emballages | 32 |
+| Travaux en cours | Chalutier à moitié construit | 33 et 34 |
+| Produits finis | Barques prêtes à partir | 35 |
+| Marchandises | Gilets achetés pour être revendus | 37 |
+
+Le même objet change de famille selon l’intention. Un voilier destiné à la vente est un stock. Le même, gardé trois ans pour les essais des clients, est une immobilisation.
+
+## Le coût d’achat
 
 | Élément | Montant |
 | 10 000 kg à 4,20 €, remise de 5 % | 39 900 |
@@ -6690,89 +8652,526 @@ Inventaire du 31 décembre. Yann compte des bidons de résine avec des gants et 
 | **Coût d’achat** | **43 000** |
 | **Par kilo** | **4,30** |
 
-?! Le stock de départ était de 2 000 kg à 4,00 €. L’atelier a utilisé 9 000 kg. Valorisez les sorties et le stock final avec les deux méthodes permises.
+| Entre dans le coût | Reste dehors |
+| Prix net de remises | TVA récupérable |
+| Transport et assurance jusqu’au chantier | Stockage dans le hangar |
+| Droits de douane, commissions sur achat | Frais du service achats, s’ils sont administratifs |
+| Manutention à l’arrivée | Pertes anormales |
+
+## Une résine, plusieurs prix
+
+Quand tous les bidons sont identiques, impossible de savoir lequel est sorti. On choisit donc une **convention**.
+
+| Méthode | Idée | Effet quand les prix montent |
+| **Coût moyen pondéré**, CMP | Tous les kilos se valent | Stock et bénéfice intermédiaires |
+| **Premier entré, premier sorti**, PEPS | Les plus vieux partent d’abord | Stock plus haut, bénéfice plus haut |
+| Dernier entré, premier sorti | Les plus récents partent d’abord | **Interdit** |
+
+Un objet unique, comme un moteur numéroté, garde son propre coût.
+
+?! Le stock de départ était de 2 000 kg à 4,00 €. L’atelier a acheté 10 000 kg à 4,30 € et en a utilisé 9 000. Valorisez les sorties et le stock final avec les deux méthodes permises.
 > **Coût moyen.** (8 000 + 43 000) ÷ 12 000 = 4,25 €. Sorties : 9 000 × 4,25 = 38 250 €. Reste : 3 000 × 4,25 = 12 750 €.
 > **Premier entré, premier sorti.** Sorties : 2 000 × 4,00 + 7 000 × 4,30 = 38 100 €. Reste : 3 000 × 4,30 = 12 900 €.
 > **Contrôle.** Sorties + reste = 51 000 € dans les deux cas. Si votre total diffère, cherchez avant de continuer.
 
-## La barque et les heures vides
+Le coût moyen peut se calculer après chaque entrée, ou une seule fois sur une période qui ne dépasse pas la durée moyenne de stockage.
 
-Kerdoran sait produire 40 barques par an. Il en a fait 30. Les charges fixes de l’atelier sont de 240 000 €, le coût variable de 9 000 € par barque.
+## Compter une fois ou tout le temps
+
+| | Inventaire **intermittent** | Inventaire **permanent** |
+| Pendant l’année | On enregistre les achats en charges, sans suivre le stock | Chaque entrée et chaque sortie est notée |
+| À la clôture | On compte, puis on remplace l’ancien stock par le nouveau | On compte, puis on corrige les écarts |
+| Qui ? | Méthode habituelle en comptabilité générale | Souvent dans le logiciel de gestion |
+| Avantage | Simple | On connaît le stock tous les jours |
+
+Dans tous les cas, il faut **compter physiquement** au moins une fois tous les douze mois. Le Code de commerce l’impose. Un ordinateur ne voit ni la rouille, ni le vol.
+
+%ecriture 31 décembre | Annulation du stock de résine au 1er janvier
+d 6031 Variation des stocks de matières premières = 8 000
+c 31 Matières premières = 8 000
+
+%ecriture 31 décembre | Stock de résine compté le 31 décembre
+d 31 Matières premières = 12 750
+c 6031 Variation des stocks de matières premières = 12 750
+
+Achats : 43 000 €. Variation : 8 000 − 12 750 = − 4 750 €. Consommation : 38 250 €. C’est exactement le montant des sorties.
+
+## Qui compte quoi ?
+
+L’inventaire suit le **contrôle**, pas l’adresse.
+
+| Marchandise | Compte-t-on ? |
+| Résine en route, achetée départ usine | Oui : elle est déjà à nous |
+| Résine en route, achetée livrée au chantier | Non : pas encore livrée |
+| Gilets confiés par un fournisseur, payés seulement si on les vend | Non |
+| Barques en dépôt chez un revendeur | Oui |
+| Moteurs livrés avec réserve de propriété, pas payés | Oui |
+
+? Un fournisseur a livré des moteurs le 28 décembre. La facture n’est pas arrivée. Que fait Yann ?
++ Il compte les moteurs dans le stock et inscrit une facture non parvenue
+~ Il compte les moteurs, sans rien d’autre
+~ Il ne compte rien avant la facture
+> Compter le stock sans la dette ferait naître un faux bénéfice.
+
+?! Le chantier change de méthode de comptage et découvre qu’il manque 40 gilets, d’un coût de 60 € chacun, par rapport au logiciel. Le stock initial de gilets valait 9 000 €, les achats 54 000 €, et le stock compté 7 200 €. Faut-il passer une écriture pour les gilets disparus, avec un inventaire intermittent ?
+> **Non.** Les 2 400 € manquent simplement dans le stock final. La consommation les contient déjà.
+> **Calcul.** 9 000 + 54 000 − 7 200 = 55 800 € de coût des marchandises.
+> **Mais.** Une perte de 2 400 € mérite une enquête. La comptabilité intermittente ne la montre pas : c’est sa faiblesse.
+
+= Coût d’achat : Prix net d’une marchandise ou d’une matière, plus les frais pour l’amener jusqu’à l’entreprise.
+= Coût moyen pondéré : Prix moyen des articles en stock, calculé en tenant compte des quantités.
+= Inventaire permanent : Suivi continu des entrées et des sorties de stock.
+= Inventaire intermittent : Méthode où le stock n’est ajusté qu’à la clôture.
+
+!retenir Deux méthodes permises, un comptage obligatoire, et un contrôle : sorties plus reste égalent entrées.
+
+# La barque et les heures vides | 2
+
+L’atelier sait construire quarante barques par an. Cette année, il en a fait trente. Le bois n’a pas augmenté, les salaires non plus. Pourtant, le contrôleur de gestion annonce : « Chaque barque nous coûte 2 000 € de plus. » Gwen lève un sourcil : « Et la barque, elle le sait ? »
+
+## Le coût de production
+
+%flux De quoi est fait le coût d’une barque : Matières consommées > Travail direct > Charges variables de production > Charges fixes, pour la part normale
+
+| Charge de l’atelier | Nature | Dans le stock ? |
+| Bois, vernis, vis | Directe | Oui |
+| Salaires des charpentiers | Directe | Oui |
+| Électricité des machines | Indirecte, variable | Oui |
+| Loyer de l’atelier, usure des machines | Indirecte, **fixe** | Oui, selon l’activité normale |
+| Service commercial, publicité | Hors production | Non |
+| Direction, comptabilité | Hors production | Non |
+| Bois gâché par une fuite d’eau | Anormale | Non |
+
+## L’imputation rationnelle
+
+Charges fixes de l’atelier : 240 000 €. Coût variable : 9 000 € par barque. Capacité normale : 40 barques. Production réelle : 30.
 
 - Part fixe par barque : 240 000 ÷ **40** = 6 000 €. Pas 8 000 €.
 - Coût d’une barque : 9 000 + 6 000 = 15 000 €.
-- Dix barques jamais construites : 60 000 € de sous-activité, en charge.
+- Dix barques jamais construites : 60 000 € de **sous-activité**, qui restent en charge.
 
-Avec 8 000 € de part fixe, le stock aurait gonflé et le bénéfice aussi. L’entreprise aurait gagné de l’argent en travaillant moins. Magique, donc faux.
+%barres Les 240 000 € de charges fixes : Dans le coût des 30 barques, 180 000 € 75 % > Sous-activité, 60 000 € 25 %
 
-## Huit barques sous la pluie
+La capacité normale n’est pas le record du monde. C’est ce que l’atelier produit une année ordinaire, avec ses congés et ses pannes habituelles.
 
-Il reste huit barques à 15 000 €. Cinq ont un acheteur, avec un contrat ferme à 16 000 €. Trois attendent. Le marché les prendrait à 14 500 €, avec 500 € de frais de vente chacune.
+## Pourquoi cette règle ?
+
+| | Coût correct | Coût erroné |
+| Part fixe | 6 000 | 8 000 |
+| Coût d’une barque | 15 000 | 17 000 |
+| Huit barques en stock | 120 000 | 136 000 |
+| Bénéfice de l’année | Juste | Gonflé de 16 000 |
+
+Avec la mauvaise méthode, l’entreprise gagnerait de l’argent en travaillant moins. Magique, donc faux.
+
+!exemple [Et si l’atelier dépasse la normale ?] L’année suivante, il construit 48 barques. La part fixe réelle est de 240 000 ÷ 48 = 5 000 €. On retient 5 000 €, pas 6 000 €. Le stock ne doit jamais dépasser ce que la production a vraiment coûté.
+
+## L’écriture
+
+Trente barques construites, vingt-deux vendues : huit restent.
+
+%ecriture 31 décembre | Huit barques en stock, à 15 000 €
+d 355 Produits finis = 120 000
+c 713 Variation des stocks de produits = 120 000
+
+Les charges de l’année contiennent tout ce que l’atelier a dépensé. Le compte **713** neutralise ce qui dort encore dans le hangar. Au 31 décembre suivant, on fera l’inverse pour l’ancien stock.
+
+## Les barques à moitié finies
+
+Trois barques sont en construction. On compte ce qu’elles ont déjà absorbé.
+
+| Barque en cours | Matières | Travail et atelier | Total |
+| N° 31, finie à 60 % | 5 000 | 4 800 | 9 800 |
+| N° 32, finie à 20 % | 5 000 | 1 600 | 6 600 |
+| N° 33, bois livré seulement | 0 | 0 | 0 |
+| **Total** | **10 000** | **6 400** | **16 400** |
+
+%ecriture 31 décembre | Barques en construction
+d 331 Produits en cours = 16 400
+c 713 Variation des en-cours de production = 16 400
+
+Le bois de la barque n° 33 est encore du bois : il reste dans le stock de matières.
+
+## Les intérêts, encore une option
+
+Un grand yacht met vingt mois à être construit. L’entreprise peut ajouter à son coût les intérêts de l’argent emprunté pour lui. Condition : le bien demande une **longue** période de production. Pour une barque construite en trois semaines, pas question.
+
+## Les chutes qui se vendent
+
+Les chutes de bois se revendent 200 € par barque à un fabricant de jouets. On les retire du coût de la barque : ce sont des **sous-produits**. Coût final : 14 800 €.
+
+? Charges fixes : 90 000 €. Capacité normale : 1 500 pièces. Production : 1 200. Combien de charges fixes restent hors du stock, quel que soit le nombre de pièces vendues ?
++ 18 000 €
+~ 0 €
+~ 22 500 €
+> Sous-activité : 300 pièces sur 1 500, soit 20 %. 90 000 × 20 % = 18 000 €.
+
+?! Un fabricant de rames a produit 8 000 paires, pour une capacité normale de 10 000. Matières : 160 000 €. Main-d’œuvre directe : 120 000 €. Charges indirectes de production : 100 000 €, dont 60 000 € fixes. Frais de vente : 35 000 €. Il reste 1 500 paires. Stock initial : 32 000 €. Calculez le coût d’une paire, la valeur du stock, puis passez les écritures.
+> **Variables.** 160 000 + 120 000 + 40 000 = 320 000 €, soit 40 € par paire.
+> **Fixes.** 60 000 ÷ 10 000 = 6 € par paire.
+> **Coût d’une paire.** 46 €. Les frais de vente n’y entrent pas.
+> **Stock final.** 1 500 × 46 = 69 000 €.
+> **Sous-activité.** 60 000 × 20 % = 12 000 €, en charge.
+> %ecriture 31 décembre | Remplacement du stock de rames
+> d 713 Variation des stocks de produits = 32 000
+> c 355 Produits finis = 32 000
+> d 355 Produits finis = 69 000
+> c 713 Variation des stocks de produits = 69 000
+
+= Activité normale : Production moyenne attendue dans des conditions habituelles.
+= Imputation rationnelle : Répartition des charges fixes selon l’activité normale, et non selon l’activité réelle.
+= Coût de sous-activité : Charges fixes correspondant à la production que l’on n’a pas faite.
+= Sous-produit : Matière ou objet obtenu en plus du produit principal, comme des chutes que l’on revend.
+
+!retenir Le stock porte le coût normal, jamais le coût de la malchance.
+
+# Huit barques sous la pluie | 2
+
+Huit barques attendent sur le quai. L’hiver est long, les clients rares. Soizic est confiante. Gwen, moins. Elle sort une feuille et trace deux colonnes : « Celles qui ont un acheteur. Celles qui attendent un miracle. »
+
+## Au plus bas des deux
+
+À la clôture, un stock vaut le **plus bas** de ces deux montants :
+
+| Son coût | Sa valeur actuelle |
+| Ce qu’il a coûté | Ce qu’il rapportera, moins les frais pour le finir et pour le vendre |
+
+Si la valeur est plus basse, on constate une **dépréciation**. Si elle est plus haute, on se tait.
+
+## Barque par barque
+
+Coût d’une barque : 15 000 €. Cinq ont un acheteur, avec un contrat ferme à 16 000 €. Trois attendent. Le marché les prendrait à 14 500 €, avec 500 € de frais de vente chacune.
 
 ?! Faut-il déprécier ? De combien ?
 > **Les cinq vendues.** Le prix est garanti par contrat et dépasse le coût. Aucune dépréciation.
 > **Les trois autres.** Valeur nette de vente : 14 500 − 500 = 14 000 €. Perte probable : 1 000 € par barque.
-> **Total.** 3 000 €. Débit 6817, crédit 3955.
+> **Total.** 3 000 €.
+> %ecriture 31 décembre | Dépréciation de trois barques
+> d 68173 Dotations aux dépréciations des stocks et en-cours = 3 000
+> c 3955 Dépréciations des produits finis = 3 000
 > **Le piège.** Déprécier les huit barques d’un bloc.
 
-? Un fournisseur a livré des moteurs le 28 décembre, avec réserve de propriété. Ils ne sont pas payés. Que fait Yann avec son carnet ?
-+ Il les compte dans le stock
-~ Il les ignore, ils appartiennent au vendeur
-~ Il en compte la moitié
-> Livrés et contrôlés : ils sont dans le stock, avec une dette en face. L’annexe signale la clause.
+## L’année suivante
 
-!retenir Le stock porte le coût normal, jamais le coût de la malchance. Et l’on juge les produits un par un, selon leur acheteur.
+Le stock du 31 décembre a été vendu ou recompté. La méthode la plus sûre a deux temps : on **reprend** toute l’ancienne dépréciation, puis on **dote** la nouvelle s’il en faut une.
+
+%ecriture 31 décembre suivant | Reprise de l’ancienne dépréciation
+d 3955 Dépréciations des produits finis = 3 000
+c 78173 Reprises sur dépréciations des stocks et en-cours = 3 000
+
+## Les matières premières, un cas à part
+
+Le prix du bois de teck a chuté. Kerdoran en possède 20 000 €, que l’on rachèterait 16 000 €. Faut-il déprécier ?
+
+On regarde d’abord le **produit fini**. Si les barques en teck se vendent au-dessus de leur coût, le bois ne perd rien : il sera récupéré dans le prix. Si les barques se vendent à perte, alors on déprécie.
+
+%flux La question du bois : Le bois a baissé ? > Les barques se vendent-elles encore avec un gain ? > Oui : aucune dépréciation > Non : on déprécie le bois
+
+## Les stocks qui vieillissent
+
+Des peintures ont dépassé leur date, des hublots ne vont sur aucun modèle. L’entreprise peut estimer par **groupes**, avec des statistiques sérieuses.
+
+| Âge des accessoires | Coût | Taux observé | Dépréciation |
+| Moins d’un an | 40 000 | 0 % | 0 |
+| Un à deux ans | 15 000 | 20 % | 3 000 |
+| Plus de deux ans | 6 000 | 70 % | 4 200 |
+| **Total** | **61 000** | | **7 200** |
+
+Ces taux doivent venir de l’expérience de la maison, pas d’une règle de voisinage.
+
+## La clause de réserve de propriété
+
+Le vendeur écrit : « La marchandise reste à moi jusqu’au paiement complet. » Comptablement, rien ne change le premier jour.
+
+| Chez l’acheteur | Chez le vendeur |
+| Les moteurs entrent dans son stock, avec une dette | La vente est enregistrée, avec une créance |
+| L’annexe ou le bilan signale la clause | Le bilan signale les créances garanties par la clause |
+
+Si l’acheteur ne paie pas et que le vendeur **reprend** ses moteurs, celui-ci solde sa créance et remet les moteurs dans son stock, pour leur coût ou pour leur valeur du jour si elle est plus basse. Chez l’acheteur, les moteurs sortent et la dette disparaît.
+
+!exemple [Une clause qui sauve] Un client de Kerdoran tombe en liquidation en devant 26 000 € pour deux moteurs. Sans la clause, Kerdoran attendrait son tour derrière l’État et les salariés. Avec la clause, il envoie une lettre dans les délais, puis un camion.
+
+## Un stock détruit
+
+Rappel du chapitre sur l’incendie : le stock brûlé n’est plus dans le comptage. La charge apparaît toute seule. L’indemnité va au compte 7587 quand elle est acquise.
+
+## Vérifier sans compter chaque vis
+
+| Contrôle | Ce qu’il révèle |
+| Comparer la marge avec celle de l’an dernier | Un stock oublié ou compté deux fois |
+| Calculer la durée moyenne du stock | Des articles qui dorment |
+| Regarder les premières ventes de janvier | Un prix réel plus bas que le coût |
+| Tester quelques lignes au hasard | Des erreurs de quantité ou de prix |
+
+? En janvier, avant l’arrêté des comptes, les trois barques sont vendues 13 800 € chacune, avec 500 € de frais. Que devient la dépréciation du 31 décembre ?
++ Elle passe à 1 700 € par barque
+~ Elle reste à 1 000 € par barque
+~ Elle disparaît, puisque les barques sont vendues
+> Valeur nette : 13 300 €. La vente de janvier éclaire une situation qui existait déjà en décembre. On corrige les comptes : 15 000 − 13 300 = 1 700 €.
+
+?! Un magasin possède au 31 décembre : 100 cirés, coût 55 €, prix de vente 90 €, frais 5 € ; 40 paires de bottes démodées, coût 48 €, prix de solde 38 €, frais 4 € ; une hélice en bronze unique, coût 1 200 €, estimée 900 €, mais commandée ferme par un client à 1 500 €. Dépréciation existante au 1er janvier : 300 €. Passez les écritures.
+> **Cirés.** 85 € net, plus que 55 €. Rien.
+> **Bottes.** Net : 34 €. Perte : 14 € × 40 = 560 €.
+> **Hélice.** Commande ferme à 1 500 € : rien.
+> %ecriture 31 décembre | Ajustement des dépréciations du magasin
+> d 397 Dépréciations des stocks de marchandises = 300
+> c 78173 Reprises sur dépréciations des stocks et en-cours = 300
+> d 68173 Dotations aux dépréciations des stocks et en-cours = 560
+> c 397 Dépréciations des stocks de marchandises = 560
+
+= Valeur nette de réalisation : Prix de vente attendu, moins les frais pour finir et vendre.
+= Réserve de propriété : Clause par laquelle le vendeur reste propriétaire jusqu’au paiement complet.
+
+!retenir On juge les produits un par un, selon leur acheteur. Le bois se juge à travers la barque.
+
+# Le droit de fumer | 2
+
+La Fonderie de Keroman coule les quilles des voiliers. Ses fours rejettent du gaz carbonique, beaucoup. Chaque année, elle rend à l’État un drôle de papier par tonne rejetée. Yann y passe une journée. « Vous avez un stock… d’air ? » Le comptable de la fonderie soupire : « Et il coûte plus cher que l’acier. »
+
+## Un marché pour polluer moins
+
+Pour réduire les gaz à effet de serre, l’Europe a créé un système d’échange. Il concerne les grandes industries, les centrales électriques, l’aviation et une partie du transport maritime.
+
+%flux La vie d’un quota : L’État fixe une limite > L’usine reçoit ou achète des quotas > Elle rejette du gaz > Elle rend un quota par tonne > S’il en manque, elle en achète
+
+Un **quota** donne le droit de rejeter **une tonne** de gaz carbonique. Celui qui pollue moins revend son surplus. Celui qui pollue plus paie. Le gaz invisible prend un prix.
+
+## Quelle famille comptable ?
+
+Un quota ressemble à une matière première : on en consomme pour produire. Le PCG le range donc dans les **stocks**. Mais deux intentions sont possibles.
+
+| Modèle | Pourquoi l’entreprise en a | Traitement |
+| **Production** | Pour couvrir ses propres rejets | Consommé au rythme des tonnes rejetées |
+| **Négoce** | Pour acheter et revendre avec un gain | Comme une marchandise ordinaire |
+
+Une même entreprise peut avoir les deux. Elle sépare alors les deux stocks.
+
+## Combien vaut un quota ?
+
+| Origine | Valeur d’entrée |
+| **Reçu gratuitement** de l’État | **Zéro** |
+| **Acheté** | Son coût d’acquisition |
+
+Zéro ? Oui : c’est une exception à la règle du bien gratuit, inscrit d’habitude à sa valeur vénale. Le texte le dit expressément. On suit le nombre de quotas, mais aucun produit n’apparaît.
+
+## Une année à la fonderie
+
+En année N, la fonderie reçoit 6 000 quotas gratuits. Elle en achète 4 000 à 75 €. Elle rejette 9 000 tonnes.
+
+%ecriture 15 mars N | Achat de 4 000 quotas à 75 €, hors taxes
+d 602 Achats stockés, quotas = 300 000
+c 401 Fournisseurs = 300 000
+
+Coût moyen : (6 000 × 0 + 4 000 × 75) ÷ 10 000 = **30 €** par quota.
+
+- Consommation de l’année : 9 000 × 30 = 270 000 €.
+- Stock final : 1 000 × 30 = 30 000 €.
+
+%ecriture 31 décembre N | Quotas encore disponibles
+d 32 Autres approvisionnements, quotas = 30 000
+c 6032 Variation des stocks des autres approvisionnements = 30 000
+
+La charge de l’année est bien de 300 000 − 30 000 = 270 000 €. Les quotas gratuits ont adouci la note.
+
+## Quand il en manque
+
+En année N+1, la fonderie reçoit encore 6 000 quotas gratuits, n’en achète aucun et rejette 8 200 tonnes. Elle en possède 1 000 + 6 000 = 7 000. Il en manque **1 200**. Le cours est de 80 € au 31 décembre.
+
+Elle a déjà pollué : elle **doit** ces quotas à l’État. C’est un passif, au compte **449**, Quotas d’émission à acquérir.
+
+%ecriture 31 décembre N+1 | Le stock de départ a été consommé
+d 6032 Variation des stocks des autres approvisionnements = 30 000
+c 32 Autres approvisionnements, quotas = 30 000
+
+%ecriture 31 décembre N+1 | 1 200 quotas à acheter, au cours de 80 €
+d 602 Achats stockés, quotas = 96 000
+c 449 Quotas d’émission à acquérir = 96 000
+
+Charge de l’année : 126 000 €. En février, la fonderie achète les 1 200 quotas à 82 €.
+
+%ecriture 10 février N+2 | Achat des quotas manquants à 82 €
+d 449 Quotas d’émission à acquérir = 96 000
+d 602 Achats stockés, quotas = 2 400
+c 512 Banques = 98 400
+
+La remise des quotas à l’État, un peu plus tard, ne donne lieu à aucune écriture de charge : tout a déjà été compté au moment des rejets.
+
+## Vendre son surplus
+
+La fonderie installe un four électrique et n’a plus besoin de 1 000 quotas, inscrits à 30 €. Elle les vend 82 €. Gain : 52 000 €, dans le résultat d’**exploitation**. Une belle récompense pour avoir pollué moins.
+
+!exemple [Le trader et la fonderie] Une société financière achète 10 000 quotas à 75 € pour les revendre. Au 31 décembre, le cours est de 70 €. Modèle négoce : elle déprécie de 50 000 €, comme pour des marchandises. La fonderie, elle, ne déprécie pas les siens s’ils servent à fabriquer des quilles vendues avec un gain.
+
+## Ce que raconte l’annexe
+
+On y décrit le modèle suivi, les quotas reçus et ceux que l’on attend, les tonnes rejetées, les achats, les ventes, et les quotas encore à acheter. Pour les lecteurs, c’est une information sur l’argent **et** sur le climat.
+
+? Une cimenterie reçoit gratuitement 20 000 quotas, dont le cours est de 78 €. Quelle écriture passe-t-elle ?
++ Aucune valeur : elle suit seulement les quantités
+~ Un produit de 1 560 000 €
+~ Une subvention d’investissement de 1 560 000 €
+> Les quotas gratuits entrent pour une valeur nulle.
+
+?! Une papeterie commence l’année avec 500 quotas inscrits pour 20 000 €. Elle en reçoit 3 000 gratuits et en achète 1 500 à 76 €. Ses rejets : 4 600 tonnes. Combien reste-t-il de quotas, et pour quelle valeur au coût moyen ? Quelle est la charge ? Et si elle avait rejeté 5 400 tonnes, avec un cours de 81 € ?
+> **Disponibles.** 500 + 3 000 + 1 500 = 5 000 quotas, pour 20 000 + 0 + 114 000 = 134 000 €. Coût moyen : 26,80 €.
+> **Premier cas.** Reste 400 quotas : 10 720 €. Charge : 134 000 − 10 720 = 123 280 €.
+> **Second cas.** Les 5 000 quotas sont consommés : 134 000 €. Il en manque 400 : 400 × 81 = 32 400 € au compte 449. Charge totale : 166 400 €.
+
+= Quota d’émission : Droit de rejeter une tonne de gaz à effet de serre.
+= Modèle production : Suivi de quotas détenus pour couvrir ses propres rejets.
+= Modèle négoce : Suivi de quotas achetés pour être revendus.
+
+!retenir Reçu : zéro. Acheté : son coût. Consommé avec la fumée. Et s’il en manque, une dette au 449.
 
 # Un coffre plein de titres | 2
 
-Soizic a un faible pour les voiles des autres. Elle a pris une part dans une voilerie, quelques actions en bourse et cent obligations. Suivons le coffre pendant un an.
+Soizic a un faible pour les voiles des autres. Elle a pris une part dans une voilerie, quelques actions en bourse et cent obligations. Tout est dans le même coffre. Mais Yann doit les ranger dans des tiroirs différents. L’étiquette ne dépend pas du papier. Elle dépend de la **raison** de l’achat.
 
-## Le journal d’une année
+## Quatre tiroirs
 
-| Date | Opération |
-| 15 février | Achat de 3 000 actions de la Voilerie du Morbihan, 30 % du capital, à 80 €. Honoraires : 6 000 €, ajoutés au coût |
-| 1er avril | Achat de 100 obligations de 1 000 €, à 4 %, coupon le 1er octobre. Prix : 980 €, plus l’intérêt couru |
-| 8 avril | Achat de 500 actions Océane à 36 €, pour les revendre |
-| 10 septembre | Vente de 200 actions Océane à 41 € |
-| 1er octobre | Encaissement du coupon |
-| 20 novembre | Vente de 3 000 droits de souscription de la voilerie, à 2,50 €. L’action vaut 97,50 € sans le droit |
+| Tiroir | Pourquoi l’a-t-on acheté ? | Comptes |
+| **Titres de participation** | Pour peser sur la société ou l’utiliser dans son activité, longtemps | 261 |
+| **Titres de l’activité de portefeuille** | Pour un bon rendement à long terme, sans diriger | 273 |
+| **Autres titres immobilisés** | On les garde, par choix ou par obligation | 271, 272 |
+| **Valeurs mobilières de placement** | Pour placer de l’argent disponible et le reprendre vite | 503, 506, 508 |
 
-## Pas à pas
+Au-delà de 10 % du capital, on **présume** qu’il s’agit d’une participation. Une présomption se renverse : si l’on veut revendre dans deux mois, c’est un placement.
 
-**La voilerie.** 3 000 × 80 + 6 000 = 246 000 €, soit 82 € par action. Compte 261, car Kerdoran veut peser sur les décisions.
+%matrice Quatre achats de Soizic : 30 % de la voilerie qui fournit ses voiles = Participation, compte 261 > 500 actions en bourse, à revendre au printemps = Placement, compte 503 > 5 % d’une jeune société de drones marins, pour dix ans = Portefeuille, compte 273 > Les parts exigées par sa banque coopérative = Autres titres immobilisés, compte 271
 
-**Les obligations.** Le dernier coupon date du 1er octobre. Le 1er avril, six mois d’intérêts ont couru : 1 000 × 4 % × 6/12 = 20 € par titre. Kerdoran les rend au vendeur.
+## Combien ? Le coût et les frais
 
-| Compte | Débit | Crédit |
-| 506 Obligations | 98 000 | |
-| 5088 Intérêts courus | 2 000 | |
-| 512 Banques | | 100 000 |
+Les titres entrent pour leur **prix d’achat**. Les frais, comme les commissions et les honoraires, peuvent rejoindre le coût ou passer en charge. C’est une option, valable pour toute une catégorie de titres.
 
-Le 1er octobre, le coupon complet arrive : 4 000 €. La moitié était déjà à Kerdoran.
+Le 15 février, Kerdoran achète 3 000 actions de la Voilerie du Morbihan, 30 % du capital, à 80 €. Honoraires : 6 000 €, ajoutés au coût. La TVA est laissée de côté.
 
-| Compte | Débit | Crédit |
-| 512 Banques | 4 000 | |
-| 5088 Intérêts courus | | 2 000 |
-| 764 Revenus des valeurs mobilières | | 2 000 |
+%ecriture 15 février | 3 000 actions à 80 €, frais compris dans le coût
+d 261 Titres de participation = 246 000
+c 512 Banques = 246 000
 
-**Océane.** Vente : 200 × 41 = 8 200 €. Coût : 200 × 36 = 7 200 €. Gain : 1 000 €, compte 7673.
+Coût d’une action : 246 000 ÷ 3 000 = **82 €**. Gardez ce chiffre, il servira toute l’année.
 
-**Les droits.** Leur coût se calcule : 82 × 2,50 ÷ (2,50 + 97,50) = 2,05 €.
+Si l’option était « en charge », on aurait écrit : débit 261 pour 240 000 €, débit 6271 pour 6 000 €.
 
-?! Terminez le calcul : gain sur les droits, et nouveau coût de chaque action de la voilerie.
-> **Prix.** 3 000 × 2,50 = 7 500 €, compte 7671.
-> **Coût.** 3 000 × 2,05 = 6 150 €, compte 6671.
-> **Gain.** 1 350 €.
-> **Nouveau coût.** 246 000 − 6 150 = 239 850 €, soit 79,95 € par action.
+## Payer en plusieurs fois
+
+Une société peut émettre des actions **partiellement libérées** : l’acheteur s’engage pour tout, mais ne verse qu’une partie. Kerdoran souscrit 1 500 actions du Chantier de Vannes à 40 €. La moitié est appelée.
+
+%ecriture 2 mars | 1 500 actions à 40 €, moitié versée
+d 271 Titres immobilisés, droit de propriété = 60 000
+c 279 Versements restant à effectuer sur titres immobilisés = 30 000
+c 512 Banques = 30 000
+
+L’actif montre le prix **entier**. Le compte 279 montre ce que l’on doit encore. À l’appel du solde :
+
+%ecriture 1er septembre | Paiement de la seconde moitié
+d 279 Versements restant à effectuer sur titres immobilisés = 30 000
+c 512 Banques = 30 000
+
+| Titres | Reste à verser |
+| Participation, 261 | 269 |
+| Immobilisés, 271 | 279 |
+| Placement, 503 | 509 |
+
+## Toucher un dividende
+
+Un dividende se compte quand l’assemblée l’a **voté**, pas quand le virement arrive.
+
+| Origine | Compte de produit |
+| Titres de participation | 761 |
+| Autres titres immobilisés | 762 |
+| Valeurs mobilières de placement | 764 |
+
+%ecriture 20 juin | Dividende de la voilerie, 1,50 € par action, voté ce jour
+d 512 Banques = 4 500
+c 761 Produits de participations = 4 500
+
+## Vendre
+
+Kerdoran a acheté 500 actions Océane à 36 € pour les revendre. En septembre, il en vend 200 à 41 €.
+
+%ecriture 10 septembre | Vente de 200 actions Océane à 41 €
+d 465 Créances sur cessions de valeurs mobilières de placement = 8 200
+c 503 Actions = 7 200
+c 7673 Produits nets sur cessions de valeurs mobilières de placement = 1 000
+
+Pour une vente de titres **immobilisés**, on ne montre pas seulement le gain, mais le prix et le coût : 7671 et 6671.
+
+| | Titres immobilisés | Titres de placement |
+| Prix | 7671 | Pas de compte |
+| Coût | 6671 | Pas de compte |
+| Gain ou perte | Se lit en comparant | 7673 ou 6673 |
+
+Quand des titres identiques ont été achetés à des prix différents, on calcule le coût sorti au **coût moyen pondéré** ou selon le **premier entré, premier sorti**.
+
+## Changer de tiroir
+
+L’intention change ? Le titre change de compte, avec une raison sérieuse. Kerdoran achète d’abord des actions Océane pour spéculer, puis décide d’en acheter 25 % pour y nommer un administrateur. Les anciennes actions rejoignent le compte 261, et l’annexe l’explique.
+
+? Une société achète 15 % d’un fournisseur d’hélices pour garantir ses livraisons pendant des années. Le même jour, 15 % d’une chaîne de restaurants, « pour revendre dès que ça monte ». Où vont les titres ?
++ Les hélices au 261, les restaurants au 503
+~ Les deux au 261, car ils dépassent 10 %
+~ Les deux au 503, car ils peuvent être vendus
+> Le pourcentage crée une présomption. L’intention décide.
+
+?! Le 3 mai, une société achète 800 actions Goéland à 25 €, puis 400 à 28 €, le 4 juin, pour les revendre. Commission : 1 %, passée en charge. Le 20 octobre, elle en vend 900 à 30 €. Calculez le gain avec les deux méthodes et passez l’écriture au coût moyen.
+> **Coût moyen.** (20 000 + 11 200) ÷ 1 200 = 26 €. Coût des 900 : 23 400 €. Gain : 27 000 − 23 400 = 3 600 €.
+> **Premier entré, premier sorti.** 800 × 25 + 100 × 28 = 22 800 €. Gain : 4 200 €.
+> %ecriture 20 octobre | Vente de 900 actions Goéland
+> d 465 Créances sur cessions de valeurs mobilières de placement = 27 000
+> c 503 Actions = 23 400
+> c 7673 Produits nets sur cessions de valeurs mobilières de placement = 3 600
+> **Les commissions.** Elles sont au compte 6271 et ne changent pas le coût des titres.
+
+= Titres de participation : Titres gardés durablement parce qu’ils sont utiles à l’activité, souvent pour influencer la société.
+= Titres de l’activité de portefeuille : Titres détenus longtemps pour leur rendement, sans intervenir dans la gestion.
+= Valeurs mobilières de placement : Titres achetés pour réaliser un gain à court terme.
+= Libérer une action : Verser à la société le prix promis lors de la souscription.
+
+!retenir Pourquoi l’a-t-on acheté ? La réponse donne le compte. Le prix entier va à l’actif, même si l’on n’en a payé que la moitié.
+
+# L’obligation et son coupon | 2
+
+Une obligation est un morceau de prêt. Celui qui la possède reçoit un intérêt chaque année, le **coupon**, puis son argent à la fin. Yann en achète cent, un 1er avril. Le vendeur réclame 2 000 € de plus que le cours. « C’est une blague ? » Non. C’est du temps.
+
+## Deux prix dans un prix
+
+Chaque jour, l’obligation fabrique un peu d’intérêt. Si on la vend entre deux coupons, le vendeur veut sa part. C’est le **coupon couru**.
+
+Kerdoran achète 100 obligations de 1 000 €, au taux de 4 %. Le coupon tombe chaque 1er octobre. Le 1er avril, le cours est de 980 €.
+
+- Temps depuis le dernier coupon : six mois.
+- Coupon couru : 1 000 × 4 % × 6/12 = 20 € par titre.
+
+%ecriture 1er avril | 100 obligations à 980 €, plus 20 € de coupon couru
+d 506 Obligations = 98 000
+d 5088 Intérêts courus sur obligations = 2 000
+c 512 Banques = 100 000
+
+Le titre et l’intérêt vivent dans **deux comptes**. Mélanger les deux ferait croire que l’obligation vaut 1 000 €.
+
+!attention [Nominal ou cours ?] L’intérêt se calcule toujours sur la valeur **nominale**, 1 000 €. Jamais sur le cours, 980 €.
+
+## Le jour du coupon
+
+Le 1er octobre, le coupon complet arrive : 100 × 40 = 4 000 €. La moitié avait été avancée au vendeur.
+
+%ecriture 1er octobre | Encaissement du coupon annuel
+d 512 Banques = 4 000
+c 5088 Intérêts courus sur obligations = 2 000
+c 764 Revenus des valeurs mobilières de placement = 2 000
+
+Kerdoran a gardé les titres six mois. Il gagne six mois d’intérêts : 2 000 €. Tout s’explique.
 
 ## Le 31 décembre
 
-| Titre | Coût | Valeur d’inventaire | Conclusion |
-| Voilerie, 3 000 actions | 79,95 | Valeur d’usage : 74,00 | Dépréciation : 17 850 |
-| Océane, 300 actions | 36,00 | Cours moyen de décembre : 39,00 | Gain latent de 900 : rien |
-| 100 obligations | 980 | Cours moyen de décembre : 970 | Dépréciation : 1 000 |
+Depuis le 1er octobre, trois mois ont passé.
 
-Il manque encore une écriture. Depuis le 1er octobre, trois mois d’intérêts ont couru : 100 000 × 4 % × 3/12 = 1 000 €. Débit 5088, crédit 764.
+%ecriture 31 décembre | Coupon couru : 100 000 × 4 % × 3/12
+d 5088 Intérêts courus sur obligations = 1 000
+c 764 Revenus des valeurs mobilières de placement = 1 000
+
+La valeur du titre se contrôle à part : le cours moyen de décembre est de 970 €, sans coupon. Perte probable : 10 € par titre, 1 000 € en tout. Nous passerons l’écriture dans deux chapitres.
 
 ? Quel est l’effet total des obligations sur le résultat de l’année, dépréciation comprise ?
 + + 2 000 €
@@ -6780,128 +9179,1263 @@ Il manque encore une écriture. Depuis le 1er octobre, trois mois d’intérêts
 ~ + 3 000 €
 > Intérêts : 2 000 + 1 000 = 3 000 €. Dépréciation : 1 000 €. Reste 2 000 €.
 
-## Racheter ses propres actions
+## Vendre entre deux coupons
 
-Kerdoran achète 1 000 de ses propres actions. Pour les donner aux salariés : compte **502**. Pour les annuler : compte **2772**. Ces actions ne votent pas et ne touchent pas de dividende. Une société qui voterait à sa propre assemblée, ce serait un vote à main levée devant un miroir.
+Le 1er avril suivant, Kerdoran vend 40 obligations à 985 €, plus six mois de coupon couru : 20 € par titre.
+
+| Calcul | Montant |
+| Prix des titres : 40 × 985 | 39 400 |
+| Coupon couru : 40 × 20 | 800 |
+| **Total à recevoir** | **40 200** |
+| Coût des titres : 40 × 980 | 39 200 |
+| Gain sur les titres | 200 |
+| Coupon déjà compté au 31 décembre : 40 × 10 | 400 |
+| Coupon de janvier à mars | 400 |
+
+%ecriture 1er avril N+1 | Vente de 40 obligations
+d 465 Créances sur cessions de valeurs mobilières de placement = 40 200
+c 506 Obligations = 39 200
+c 7673 Produits nets sur cessions de valeurs mobilières de placement = 200
+c 5088 Intérêts courus sur obligations = 400
+c 764 Revenus des valeurs mobilières de placement = 400
+
+La dépréciation attachée à ces 40 titres, 400 €, est reprise à part : débit 5906, crédit 78665.
+
+## Et si on garde l’obligation dix ans ?
+
+Des obligations achetées pour être gardées longtemps vont au compte **272**. Le raisonnement sur le coupon est le même. Les intérêts courus vont au compte 27682, et les revenus au compte 762.
+
+## Lire une annonce
+
+| Annonce | Traduction |
+| « 4 %, octobre 2032, 98,00 » | Coupon de 4 %, remboursement en octobre 2032, cours de 98 % du nominal |
+| « Coupon couru : 2,00 % » | 2 % du nominal à ajouter au prix |
+
+Pour une obligation de 1 000 € : 980 + 20 = 1 000 € à payer.
+
+? Une obligation de 500 €, à 3 %, coupon au 1er juillet, est achetée le 1er novembre. Quel coupon couru paie-t-on ?
++ 5 €
+~ 10 €
+~ 15 €
+> Quatre mois, de juillet à octobre : 500 × 3 % × 4/12 = 5 €.
+
+?! Le 1er mai, une société achète 200 obligations de 100 €, à 4,5 %, coupon au 1er février. Cours : 101 €. Passez l’achat, puis l’écriture du 31 décembre. Quel sera le produit de l’année ?
+> **Coupon couru à l’achat.** Trois mois : 20 000 × 4,5 % × 3/12 = 225 €.
+> %ecriture 1er mai | Achat de 200 obligations
+> d 506 Obligations = 20 200
+> d 5088 Intérêts courus sur obligations = 225
+> c 512 Banques = 20 425
+> **Au 31 décembre.** Onze mois courus depuis le 1er février : 20 000 × 4,5 % × 11/12 = 825 €. Le compte 5088 contient déjà 225 €. On ajoute 600 €.
+> %ecriture 31 décembre | Coupon couru
+> d 5088 Intérêts courus sur obligations = 600
+> c 764 Revenus des valeurs mobilières de placement = 600
+> **Vérification.** Huit mois de détention : 20 000 × 4,5 % × 8/12 = 600 €.
+
+= Obligation : Titre qui représente une part d’un emprunt et rapporte un intérêt.
+= Coupon couru : Intérêt accumulé depuis le dernier versement.
+= Pied de coupon : Cours d’une obligation sans l’intérêt couru.
+
+!retenir Le titre d’un côté, le coupon de l’autre. Et l’on ne gagne que l’intérêt des mois où l’on a gardé le titre.
+
+# Le droit qui se détache | 2
+
+En novembre, la voilerie augmente son capital. Yann reçoit un avis : « Vous détenez 3 000 droits. » Il vérifie son coffre : rien n’a bougé. Et pourtant, quelque chose de précieux vient de se séparer de ses actions, comme une feuille d’un arbre.
+
+## Deux droits, deux raisons
+
+Quand une société crée de nouvelles actions, les anciennes perdent un peu de valeur. Pour compenser, chaque action ancienne reçoit un **droit**.
+
+| Droit | Quand ? | Ce qu’il permet |
+| **Droit préférentiel de souscription**, DPS | Les nouvelles actions sont **payantes** | Acheter en priorité, à prix réduit |
+| **Droit d’attribution**, DA | Les nouvelles actions sont **gratuites** | Recevoir des actions sans payer |
+
+Le propriétaire d’un droit peut l’**utiliser** ou le **vendre**.
+
+## Vendre ses droits
+
+Kerdoran vend ses 3 000 droits à 2,50 €. L’action vaut maintenant 97,50 € sans le droit. Coût d’une action de la voilerie : 82 €.
+
+Le droit faisait partie de l’action. Son coût est donc une **part** du coût de l’action, en proportion des valeurs :
+
+82 × 2,50 ÷ (2,50 + 97,50) = **2,05 €**.
+
+%ecriture 20 novembre | Prix de vente de 3 000 droits
+d 512 Banques = 7 500
+c 7671 Produits des cessions d’immobilisations financières = 7 500
+
+%ecriture 20 novembre | Coût des droits vendus
+d 6671 Valeurs comptables des immobilisations financières cédées = 6 150
+c 261 Titres de participation = 6 150
+
+- Gain : 7 500 − 6 150 = 1 350 €.
+- Nouveau coût des actions : 246 000 − 6 150 = 239 850 €, soit **79,95 €** par action.
+
+## Utiliser ses droits
+
+Imaginons que Kerdoran préfère souscrire. Il faut cinq droits et 85 € pour une action nouvelle. Avec 3 000 droits, on obtient 600 actions.
+
+%ecriture 20 novembre | Autre choix : 600 actions nouvelles à 85 €
+d 261 Titres de participation = 51 000
+c 512 Banques = 51 000
+
+Aucun gain, aucune perte. Le coût des droits passe simplement des anciennes actions aux nouvelles.
+
+| | Actions | Coût total | Coût moyen |
+| Avant | 3 000 | 246 000 | 82,00 |
+| Souscription | 600 | 51 000 | 85,00 |
+| **Après** | **3 600** | **297 000** | **82,50** |
+
+## Recevoir des actions gratuites
+
+Kerdoran possède encore 300 actions Océane, coût 36 €, soit 10 800 €. Océane distribue une action gratuite pour dix anciennes. Kerdoran en reçoit 30.
+
+Quelle écriture ? **Aucune.** Kerdoran n’a rien payé, et il n’est pas plus riche : le même gâteau est coupé en plus de parts. Seul le coût **moyen** baisse : 10 800 ÷ 330 = 32,73 € par action.
+
+!exemple [La pizza] Une pizza coupée en huit parts nourrit autant que la même coupée en dix. Une action gratuite, c’est un coup de roulette en plus. Personne n’a rajouté de fromage.
+
+## Vendre un droit d’attribution
+
+Une société possède 500 actions, coût 40 €. Des actions gratuites sont distribuées. Elle préfère vendre ses 500 droits à 5 €. L’action vaut 45 € sans le droit.
+
+- Coût d’un droit : 40 × 5 ÷ (5 + 45) = 4 €.
+- Gain : 500 × (5 − 4) = 500 €.
+- Nouveau coût d’une action : 36 €.
+
+Le calcul est le même que pour un droit de souscription. Pour des titres de placement, on n’écrit que le gain : débit 512 pour 2 500 €, crédit 503 pour 2 000 €, crédit 7673 pour 500 €.
+
+## Payer un dividende en actions
+
+Une société propose parfois à ses associés de recevoir leur dividende sous forme d’**actions**. L’associé qui accepte enregistre les nouvelles actions pour le montant du dividende auquel il renonce. Il a bien gagné un produit, compte 761 ou 764.
+
+? Une société reçoit 200 actions gratuites d’une valeur de 30 € chacune. Quel produit compte-t-elle ?
++ Aucun
+~ 6 000 €
+~ 200 €
+> Le nombre d’actions augmente, le coût total reste le même. Il se répartit sur plus d’actions.
+
+?! Une société détient 1 200 titres immobilisés Vega, coût 60 €. Vega crée une action nouvelle à 64 € pour quatre anciennes. L’action valait 74 €, et 72 € après. La société vend 400 droits à leur valeur théorique et utilise les 800 autres. Calculez le droit, le coût des droits vendus, le gain, et le nouveau portefeuille.
+> **Droit.** 74 − 72 = 2 €. Contrôle : 64 + 4 × 2 = 72 €.
+> **Coût d’un droit.** 60 × 2 ÷ (2 + 72) = 1,62 €, arrondi. Pour 400 droits : 648,65 €.
+> **Gain.** 400 × 2 − 648,65 = 151,35 €, comptes 7671 et 6671.
+> **Souscription.** 800 ÷ 4 = 200 actions, pour 12 800 €.
+> **Portefeuille.** 1 400 actions. Coût : 72 000 − 648,65 + 12 800 = 84 151,35 €, soit 60,11 € en moyenne.
+
+= Droit préférentiel de souscription : Droit d’acheter en priorité des actions nouvelles payantes.
+= Droit d’attribution : Droit de recevoir des actions nouvelles gratuites.
+= Valeur ex-droit : Valeur d’une action une fois son droit détaché.
+
+!retenir Droit vendu : une part du coût s’en va avec lui. Droit utilisé : on ajoute ce que l’on paie. Action gratuite : on recompte les parts, c’est tout.
+
+# Les titres au 31 décembre | 2
+
+La bourse a monté, puis baissé, puis remonté. Yann voudrait mettre toutes les valeurs à jour. Gwen l’arrête : « Les bonnes nouvelles, on les garde pour nous. Les mauvaises, on les écrit. »
+
+## À chaque famille sa balance
+
+| Titres | Valeur d’inventaire |
+| De participation | La **valeur d’usage** : ce que l’on accepterait de payer aujourd’hui pour les avoir |
+| De l’activité de portefeuille | La valeur de marché, avec les perspectives de la société |
+| Autres titres immobilisés et placement, **cotés** | Le **cours moyen du dernier mois** |
+| Autres titres immobilisés et placement, **non cotés** | La valeur probable de vente |
+
+## Estimer une valeur d’usage
+
+La voilerie n’est pas cotée. Que vaut-elle pour Kerdoran ? On croise plusieurs indices.
+
+| Indice | Question |
+| Capitaux propres | Que possède-t-elle vraiment ? |
+| Rentabilité | Gagne-t-elle de l’argent ? |
+| Perspectives | A-t-elle des commandes ? |
+| Utilité | Que ferait Kerdoran sans elle ? |
+| Conjoncture | Son marché va-t-il bien ? |
+
+!exemple [Une mauvaise année n’est pas une mauvaise affaire] La voilerie a perdu 20 000 €. Mais elle livre Kerdoran en priorité et son carnet est plein pour deux ans. Sa valeur d’usage baisse un peu, pas à zéro. À l’inverse, une société bénéficiaire dont le seul client vient de partir peut perdre beaucoup.
+
+## L’inventaire du coffre
+
+| Titre | Coût | Valeur d’inventaire | Conclusion |
+| Voilerie, 3 000 actions | 79,95 | Valeur d’usage : 74,00 | Dépréciation : 17 850 |
+| Océane, 300 actions | 36,00 | Cours moyen de décembre : 39,00 | Gain latent de 900 : rien |
+| 100 obligations | 980 | Cours moyen de décembre : 970 | Dépréciation : 1 000 |
+
+%ecriture 31 décembre | Pertes probables sur titres
+d 68662 Dotations aux dépréciations des immobilisations financières = 17 850
+c 2961 Dépréciations des titres de participation = 17 850
+d 68665 Dotations aux dépréciations des valeurs mobilières de placement = 1 000
+c 5906 Dépréciations des obligations = 1 000
+
+Le gain d’Océane ne compense **rien**. Il est seulement cité dans l’annexe.
+
+%barres Trois lignes, trois verdicts : Voilerie, à déprécier 90 % > Obligations, à déprécier 5 % > Océane, gain que l’on tait 5 %
+
+## Une seule exception
+
+Si le cours d’un titre coté chute de façon **anormale et momentanée**, l’entreprise peut ne pas tout déprécier, en compensant avec des gains sur d’autres titres du même genre. Les conditions sont strictes. En pratique, n’utilisez cette porte que si le sujet vous y pousse clairement.
+
+## L’année suivante, titre par titre
+
+Au 31 décembre N+1, la valeur d’usage de la voilerie remonte à 78 €.
+
+- Dépréciation nécessaire : 3 000 × (79,95 − 78) = 5 850 €.
+- Dépréciation existante : 17 850 €.
+- On reprend la différence : 12 000 €.
+
+%ecriture 31 décembre N+1 | La voilerie se redresse
+d 2961 Dépréciations des titres de participation = 12 000
+c 78662 Reprises sur dépréciations des immobilisations financières = 12 000
+
+On ne remonte jamais au-dessus du coût, 79,95 €.
+
+## Vendre un titre déprécié
+
+En N+2, Kerdoran vend 1 000 actions de la voilerie à 80 €.
+
+%ecriture 12 mai N+2 | Prix de vente des 1 000 actions
+d 462 Créances sur cessions d’immobilisations = 80 000
+c 7671 Produits des cessions d’immobilisations financières = 80 000
+
+%ecriture 12 mai N+2 | Coût des actions, sans regarder la dépréciation
+d 6671 Valeurs comptables des immobilisations financières cédées = 79 950
+c 261 Titres de participation = 79 950
+
+%ecriture 12 mai N+2 | Dépréciation devenue sans objet : 5 850 ÷ 3
+d 2961 Dépréciations des titres de participation = 1 950
+c 78662 Reprises sur dépréciations des immobilisations financières = 1 950
+
+Effet total : 50 + 1 950 = 2 000 €.
+
+## Les actions pas encore payées
+
+Kerdoran possède des titres payés à moitié, coût 40 €. Leur valeur tombe à 34 €. La perte est de **6 €** par action, sur le prix entier. Ce que l’on doit encore ne change rien : il faudra le payer.
+
+## La filiale en difficulté
+
+Quand la filiale a des capitaux propres négatifs, déprécier les titres à zéro ne suffit pas toujours. Si la mère lui a prêté de l’argent, elle déprécie aussi la **créance**, compte 2967. Si elle s’est portée caution, elle constitue une **provision**. On suit l’ordre : les titres, les créances, puis les engagements.
+
+?! Kerdoran possède 100 % de « Bouées Services » : titres 50 000 €, prêt 30 000 €, caution de 40 000 € donnée à la banque. La société est presque en faillite. Les titres ne valent plus rien, le prêt sera remboursé à 40 %, et la banque réclamera probablement 25 000 €. Passez les écritures.
+> %ecriture 31 décembre | Difficultés de Bouées Services
+> d 68662 Dotations aux dépréciations des immobilisations financières = 68 000
+> c 2961 Dépréciations des titres de participation = 50 000
+> c 2967 Dépréciations des créances rattachées à des participations = 18 000
+> d 6865 Dotations aux provisions financières = 25 000
+> c 1518 Autres provisions pour risques = 25 000
+> **Lecture.** 93 000 € de charges probables, pour une filiale achetée 50 000 €. Une caution n’est pas une formule de politesse.
+
+? Vega a gagné 4 000 €, Rigel a perdu 1 500 €. Ce sont deux titres de placement cotés. Que constate-t-on ?
++ Une dépréciation de 1 500 €
+~ Rien, car le total monte de 2 500 €
+~ Un produit de 2 500 €
+> Non-compensation et prudence.
+
+= Gain latent : Hausse de valeur d’un titre tant qu’il n’est pas vendu.
+= Valeur d’inventaire : Valeur d’un élément au jour de la clôture, comparée à son coût.
+= Cours moyen du dernier mois : Moyenne des prix de bourse du mois qui précède la clôture.
 
 !retenir Séparez toujours le titre et son intérêt, le titre et son droit, le gain réalisé et le gain rêvé.
 
-# Naître, grandir, maigrir | 3
+# Racheter ses propres actions | 2
 
-Une filiale naît : Kerdoran Énergie, 10 000 actions de 50 €, pour équiper les bateaux de moteurs électriques. Tout est en argent. La moitié est demandée tout de suite.
+M. Tanguy pose son sandwich : « Kerdoran possède 1 000 actions… de Kerdoran ? » Soizic hausse les épaules. Une société qui possède un morceau d’elle-même, c’est comme un serpent qui se mord la queue. C’est permis, mais la loi surveille le serpent.
 
-## Les trop pressés et les absents
+## Pourquoi faire cela ?
 
-Mme Le Bihan, 1 000 actions, paie tout d’un coup : 50 000 € au lieu de 25 000 €. Elle a vingt-cinq mille euros d’avance. On les range au compte **4564**, versements anticipés. C’est une dette envers elle, jusqu’au prochain appel.
+| But | Compte | Durée |
+| Les donner ou les vendre aux **salariés** | 5021 | Courte |
+| Soutenir la régularité du **cours de bourse** | 5022 | Courte |
+| Les **garder** un certain temps | 2771 | Longue |
+| Les **annuler** pour réduire le capital | 2772 | Jusqu’à l’annulation |
 
-| Compte | Débit | Crédit |
-| 512 Banques | 275 000 | |
-| 45615 Apports en numéraire | | 250 000 |
-| 4564 Versements anticipés | | 25 000 |
+Encore une fois, c’est l’intention qui choisit le compte.
 
-M. Riou, 400 actions, ne paie pas la deuxième moitié : 10 000 €. Mises en demeure, silence. La société vend ses actions 42 € chacune.
+## Les garde-fous
 
-?! La société réclame aussi 100 € d’intérêts et 250 € de frais. Combien M. Riou reçoit-il ? Pourquoi le compte 4566 existe-t-il ?
-> **Vente.** 400 × 42 = 16 800 €.
+- En général, une société ne peut pas posséder plus de **10 %** de son propre capital.
+- Elle doit avoir des **réserves** au moins égales au prix de ces actions, en plus de la réserve légale.
+- Les actions propres ne **votent** pas. Une société qui voterait à sa propre assemblée, ce serait un vote à main levée devant un miroir.
+- Elles ne touchent pas de **dividende**.
+
+## Acheter pour les salariés
+
+%ecriture 5 mars | 1 000 actions Kerdoran achetées 44 €
+d 502 Actions propres = 44 000
+c 512 Banques = 44 000
+
+En novembre, Kerdoran les vend à ses salariés 30 € chacune. La société accepte une perte : c’est un avantage donné à l’équipe.
+
+%ecriture 15 novembre | Vente de 1 000 actions aux salariés
+d 512 Banques = 30 000
+d 6683 Mali provenant du rachat d’actions émises par l’entreprise = 14 000
+c 502 Actions propres = 44 000
+
+Si la vente se fait avec un gain, il va au compte 7683. Quand les actions sont promises **gratuitement** aux salariés à une date future, la société étale la charge attendue par une provision pendant la période où ils gagnent ce droit.
+
+## Acheter pour annuler
+
+Le nominal d’une action Kerdoran est de 20 €. La société en rachète 1 000 à 44 € et les annule.
+
+%ecriture 5 mars | Rachat en vue d’une annulation
+d 2772 Actions propres en voie d’annulation = 44 000
+c 512 Banques = 44 000
+
+%ecriture 20 juin | Annulation décidée par l’assemblée
+d 1013 Capital souscrit, appelé, versé = 20 000
+d 1068 Autres réserves = 24 000
+c 2772 Actions propres en voie d’annulation = 44 000
+
+Le capital baisse du **nominal** seulement. Le reste a été payé avec la richesse accumulée : il réduit les réserves ou les primes.
+
+Et si les actions avaient été rachetées moins cher que leur nominal, 18 € par exemple ? Le gain n’est pas un bénéfice : il s’ajoute aux **primes**.
+
+%ecriture 20 juin | Autre cas : annulation d’actions rachetées 18 €
+d 1013 Capital souscrit, appelé, versé = 20 000
+c 2772 Actions propres en voie d’annulation = 18 000
+c 104 Primes liées au capital = 2 000
+
+## Pourquoi annuler ses actions ?
+
+La société a 40 000 actions et 200 000 € de bénéfice : 5 € par action. Après l’annulation de 1 000 actions : 200 000 ÷ 39 000 = 5,13 €. Chaque actionnaire restant possède une part un peu plus grosse.
+
+## À l’inventaire
+
+| Compte | Comparaison | Dépréciation |
+| 5022, cours de bourse | Cours moyen du dernier mois | Oui, compte 5902 |
+| 2771, gardées | Cours moyen du dernier mois | Oui, compte 2977 |
+| 2772, à annuler | Aucune : elles vont disparaître | **Non** |
+
+## Au bilan
+
+Les actions propres figurent à l’**actif** en règles françaises. Pourtant, elles ne valent rien pour un créancier : si la société fait faillite, ses propres actions ne paieront personne. Un analyste les retire donc de l’actif et des capitaux propres. C’est exactement ce que font les IFRS.
+
+?! Une société au capital de 500 000 €, en actions de 10 €, rachète 3 000 actions à 26 € et les annule. Elle possède 120 000 € de réserves facultatives. Passez les écritures. Combien d’actions reste-t-il ? Que penser d’un rachat de 6 000 actions gardées en portefeuille ?
+> %ecriture Rachat et annulation de 3 000 actions
+> d 2772 Actions propres en voie d’annulation = 78 000
+> c 512 Banques = 78 000
+> d 1013 Capital souscrit, appelé, versé = 30 000
+> d 1068 Autres réserves = 48 000
+> c 2772 Actions propres en voie d’annulation = 78 000
+> **Actions restantes.** 50 000 − 3 000 = 47 000. Capital : 470 000 €.
+> **6 000 actions gardées.** C’est 12 % du capital, au-dessus de la limite de 10 %. De plus, 156 000 € dépassent les réserves disponibles. Opération interdite.
+
+? Des actions rachetées 40 € pour être annulées cotent 33 € au 31 décembre. Que fait-on ?
++ Rien
+~ On déprécie de 7 € par action
+~ On les transfère au compte 502
+> Elles ne seront jamais vendues. Leur cours n’a plus d’importance.
+
+= Actions propres : Actions qu’une société possède sur elle-même.
+= Mali de rachat : Perte subie sur des actions ou des obligations émises puis rachetées par la société.
+
+!retenir Pour donner : 502. Pour garder : 2771. Pour annuler : 2772. Et le nominal seul quitte le capital.
+
+# Naître avec un capital | 3
+
+Une filiale naît : **Kerdoran Énergie**, une société anonyme qui équipera les bateaux de moteurs électriques. Capital : 500 000 €, soit 10 000 actions de 50 €. Tout est en argent. La moitié est demandée tout de suite. Yann regarde trois comptes 101 alignés : « Un seul capital, et trois tiroirs ? »
+
+## Ce que promet un associé
+
+Le **capital** est la somme des apports promis par les associés. En échange, ils reçoivent des actions ou des parts. Trois sortes d’apports existent.
+
+| Apport | Exemple | Au capital ? |
+| En **numéraire** | De l’argent | Oui |
+| En **nature** | Un hangar, un brevet, une créance | Oui |
+| En **industrie** | Un savoir-faire, du travail | Non : il donne des parts, sans gonfler le capital |
+
+La loi fixe la part à verser le premier jour.
+
+| Société | Argent à verser à la création | Le reste |
+| SA et SAS | Au moins la **moitié** | Dans les cinq ans |
+| SARL | Au moins un **cinquième** | Dans les cinq ans |
+| Apports en nature | **Tout**, tout de suite | |
+
+## Les trois tiroirs
+
+| Compte | Où en est l’argent ? |
+| **1011** Souscrit, non appelé | Promis, mais pas encore demandé |
+| **1012** Souscrit, appelé, non versé | Demandé, pas encore reçu |
+| **1013** Souscrit, appelé, versé | Reçu |
+
+À l’actif, le compte **109** montre ce que la société pourra encore demander. Il se place tout en haut du bilan.
+
+## Trois écritures pour une naissance
+
+%ecriture 1er juin N | Promesse : 10 000 actions de 50 €, moitié appelée
+d 45615 Associés, apports en numéraire = 250 000
+d 109 Actionnaires, capital souscrit non appelé = 250 000
+c 1011 Capital souscrit, non appelé = 250 000
+c 1012 Capital souscrit, appelé, non versé = 250 000
+
+Mme Le Bihan possède 1 000 actions. Elle paie tout d’un coup : 50 000 € au lieu de 25 000 €. Ses 25 000 € d’avance se rangent au compte **4564**, versements anticipés. C’est une dette envers elle, jusqu’au prochain appel.
+
+%ecriture 5 juin N | Argent reçu à la banque
+d 512 Banques = 275 000
+c 45615 Associés, apports en numéraire = 250 000
+c 4564 Associés, versements anticipés = 25 000
+
+%ecriture 5 juin N | Le capital appelé est maintenant versé
+d 1012 Capital souscrit, appelé, non versé = 250 000
+c 1013 Capital souscrit, appelé, versé = 250 000
+
+Avant l’immatriculation, l’argent dort sur un compte bloqué, chez un notaire ou dans une banque. Il est libéré quand la société existe officiellement.
+
+## Le premier bilan
+
+| Actif | Montant | Passif | Montant |
+| Capital souscrit non appelé | 250 000 | Capital, dont versé 250 000 | 500 000 |
+| Banque | 275 000 | Versements anticipés | 25 000 |
+| **Total** | **525 000** | **Total** | **525 000** |
+
+Le capital affiché est de 500 000 €. L’argent reçu, de 275 000 €. Un lecteur attentif lit les deux lignes.
+
+## Les frais de naissance
+
+Statuts, annonce légale, greffe : 6 000 € hors taxes. Deux choix.
+
+| Choix | Écriture | Conséquence |
+| Charge | Débit 622 ou 623 | Le résultat baisse tout de suite |
+| Actif | Débit **2011**, frais de constitution | Amortissement sur cinq ans au plus |
+
+Tant que ces frais restent à l’actif, la société ne peut distribuer de dividendes que si ses réserves libres couvrent la partie non amortie. En IFRS, cet actif n’existe pas.
+
+!exemple [Un actif qui ne se vend pas] Personne n’achètera jamais vos frais de notaire. C’est pourquoi un analyste retire cette ligne de l’actif quand il juge la solidité d’une jeune société.
+
+?! Une SARL naît le 1er mars avec un capital de 60 000 € : une machine apportée pour 24 000 € et 36 000 € en argent, versés au minimum légal. Passez les écritures.
+> **Argent à verser.** 36 000 ÷ 5 = 7 200 €. Non appelé : 28 800 €.
+> %ecriture 1er mars | Promesse d’apports
+> d 45611 Associés, apports en nature = 24 000
+> d 45615 Associés, apports en numéraire = 7 200
+> d 109 Capital souscrit non appelé = 28 800
+> c 1011 Capital souscrit, non appelé = 28 800
+> c 1012 Capital souscrit, appelé, non versé = 31 200
+> %ecriture 1er mars | Remise des apports
+> d 2154 Matériel industriel = 24 000
+> d 512 Banques = 7 200
+> c 45611 Associés, apports en nature = 24 000
+> c 45615 Associés, apports en numéraire = 7 200
+> **Puis.** Débit 1012, crédit 1013, pour 31 200 €.
+
+? Au bilan d’une SA, le compte 109 affiche 250 000 €. Que cela signifie-t-il ?
++ Les associés ont promis cette somme, et la société ne l’a pas encore demandée
+~ La société a perdu 250 000 €
+~ Des associés refusent de payer
+> Un refus de payer se lirait au compte 4566. Ici, tout est normal.
+
+= Apport en numéraire : Somme d’argent promise à la société en échange de parts ou d’actions.
+= Apport en nature : Bien autre que de l’argent, remis à la société en échange de parts ou d’actions.
+= Capital souscrit : Total des apports promis par les associés.
+= Versement anticipé : Somme payée par un associé avant que la société ne la demande.
+
+!retenir Promis : 1011. Demandé : 1012. Reçu : 1013. L’argent change de tiroir, le total ne bouge pas.
+
+# Les trop pressés et les absents | 3
+
+Vingt mois plus tard, Kerdoran Énergie a besoin de l’autre moitié. Une lettre part vers chaque actionnaire. Mme Le Bihan répond : « J’ai déjà payé. » M. Riou ne répond pas. Il a déménagé, avec son téléphone.
+
+## Demander le reste
+
+Le conseil décide d’appeler la seconde moitié : 25 € par action, soit 250 000 €.
+
+%ecriture 1er février N+2 | Appel de la seconde moitié
+d 45621 Actionnaires, capital appelé non versé = 250 000
+c 109 Actionnaires, capital souscrit non appelé = 250 000
+d 1011 Capital souscrit, non appelé = 250 000
+c 1012 Capital souscrit, appelé, non versé = 250 000
+
+Une seule décision, deux mouvements : une vraie créance naît, et le capital avance d’un tiroir.
+
+## Qui paie quoi ?
+
+| Actionnaire | Dû | Situation |
+| Mme Le Bihan, 1 000 actions | 25 000 | Déjà payé d’avance |
+| M. Riou, 400 actions | 10 000 | Ne paie pas |
+| Les autres, 8 600 actions | 215 000 | Paient à temps |
+| **Total** | **250 000** | |
+
+%ecriture 28 février N+2 | Paiement des actionnaires
+d 512 Banques = 215 000
+d 4564 Associés, versements anticipés = 25 000
+d 4566 Actionnaires défaillants = 10 000
+c 45621 Actionnaires, capital appelé non versé = 250 000
+
+Le compte **4566** isole l’histoire de M. Riou, le temps de la régler. Les autres n’ont pas à en souffrir.
+
+## Le sort d’un actionnaire défaillant
+
+%flux Que risque M. Riou ? : Une lettre de mise en demeure > Un mois sans réponse > Perte du droit de vote et du dividende > Vente de ses actions > Il paie la différence, ou reçoit le reste
+
+La société vend les 400 actions 42 € chacune, soit 16 800 €. Elle réclame aussi 100 € d’intérêts de retard et 250 € de frais.
+
+%ecriture 15 mai N+2 | Vente des 400 actions de M. Riou
+d 512 Banques = 16 800
+c 4566 Actionnaires défaillants = 16 800
+
+%ecriture 15 mai N+2 | Intérêts et frais mis à la charge de M. Riou
+d 4566 Actionnaires défaillants = 350
+c 763 Revenus des autres créances = 100
+c 622 Rémunérations d’intermédiaires et honoraires = 250
+
+?! Combien M. Riou reçoit-il ? Combien perd-il ? Soldez son compte.
 > **La société se sert d’abord.** 10 000 + 100 + 250 = 10 350 €.
-> **Reste pour M. Riou.** 6 450 €. Il avait versé 10 000 € au départ. Il perd 3 550 €.
-> **Le compte 4566**, actionnaires défaillants, isole cette histoire des autres associés, le temps de la régler.
+> **Reste pour M. Riou.** 16 800 − 10 350 = 6 450 €.
+> **Sa perte.** Il avait versé 10 000 € au départ. Il perd 3 550 €.
+> %ecriture 20 mai N+2 | Remboursement du solde à M. Riou
+> d 4566 Actionnaires défaillants = 6 450
+> c 512 Banques = 6 450
+> **Contrôle du compte 4566.** Débits : 10 000 + 350 + 6 450 = 16 800 €. Crédit : 16 800 €. Il est soldé.
 
-## Deux augmentations le même jour
+## La dernière marche
 
-Une société a 10 000 actions, qui valent 90 € chacune. Elle crée 5 000 actions à 54 € payées en argent, et 5 000 actions gratuites par incorporation de réserves. Nominal : 50 €.
+Tout l’argent est là.
 
-| Situation | Actions | Valeur totale |
-| Avant | 10 000 | 900 000 |
-| Actions payées | 5 000 | 270 000 |
-| Actions gratuites | 5 000 | 0 |
-| **Après** | **20 000** | **1 170 000** |
+%ecriture 20 mai N+2 | Capital entièrement versé
+d 1012 Capital souscrit, appelé, non versé = 250 000
+c 1013 Capital souscrit, appelé, versé = 250 000
 
-Chaque action vaut désormais 1 170 000 ÷ 20 000 = **58,50 €**. L’ancien actionnaire perd 31,50 € par action. Deux droits le consolent.
+Le compte 1013 affiche 500 000 €. Les tiroirs 1011 et 1012 sont vides, le compte 109 aussi.
 
-?! Calculez le droit de souscription et le droit d’attribution. Il faut deux anciennes actions pour une nouvelle, dans les deux cas.
-> **Souscription.** Le nouvel associé paie 54 € et deux droits, pour un titre de 58,50 €. Un droit vaut (58,50 − 54) ÷ 2 = 2,25 €.
-> **Attribution.** L’action est gratuite. Deux droits valent 58,50 €. Un droit vaut 29,25 €.
-> **Vérification.** 58,50 + 2,25 + 29,25 = 90 €. Personne n’a perdu.
+## Pourquoi l’acheteur paie-t-il 42 € ?
 
-Les écritures : pour les actions payées, 250 000 € au capital et 20 000 € en prime. Pour les gratuites, 250 000 € passent des réserves au capital.
+L’action vaut 50 € de nominal. Mais son prix dépend de la société, pas de l’étiquette. Kerdoran Énergie débute, ses résultats sont minces. L’acheteur de ces 400 actions les paie 42 € et n’a plus rien à verser. Si le prix de vente n’avait pas suffi, M. Riou serait resté **débiteur** de la différence.
 
-## Maigrir pour repartir
+## Le versement anticipé rapporte-t-il ?
+
+Les statuts ou le conseil peuvent promettre un intérêt à celui qui paie d’avance. Cet intérêt est une charge financière pour la société. Sans promesse, l’associé pressé a seulement la conscience tranquille.
+
+? Au 31 décembre N+1, avant l’appel, où se trouvent les 25 000 € de Mme Le Bihan au bilan ?
++ Au passif, parmi les dettes
+~ Dans le capital versé
+~ À l’actif, en créance
+> Tant que la somme n’a pas été appelée, la société pourrait devoir la rendre. Elle n’est pas encore du capital.
+
+?! Une SA au capital de 240 000 €, soit 8 000 actions de 30 €, a appelé la moitié à la création. Elle appelle un quart de plus. Un actionnaire qui possède 500 actions ne paie pas. Un autre, qui en possède 1 000, avait tout payé dès le départ. Passez l’appel et le règlement.
+> **Appel.** 8 000 × 7,50 = 60 000 €.
+> %ecriture Appel du troisième quart
+> d 45621 Actionnaires, capital appelé non versé = 60 000
+> c 109 Capital souscrit non appelé = 60 000
+> d 1011 Capital souscrit, non appelé = 60 000
+> c 1012 Capital souscrit, appelé, non versé = 60 000
+> **Absent.** 500 × 7,50 = 3 750 €. **Payé d’avance.** 1 000 × 7,50 = 7 500 €. **Autres.** 48 750 €.
+> %ecriture Règlement du troisième quart
+> d 512 Banques = 48 750
+> d 4564 Associés, versements anticipés = 7 500
+> d 4566 Actionnaires défaillants = 3 750
+> c 45621 Actionnaires, capital appelé non versé = 60 000
+> **Reste.** Le second actionnaire garde 7 500 € en avance pour le dernier quart.
+
+= Appel du capital : Demande officielle de verser tout ou partie de ce qui a été promis.
+= Actionnaire défaillant : Actionnaire qui ne paie pas la somme appelée dans les délais.
+
+!retenir Un appel crée une créance et fait avancer le capital. Le pressé attend au 4564, l’absent au 4566.
+
+# Grandir avec de l’argent neuf | 3
+
+Kerdoran Énergie a trouvé ses premiers clients. Il lui faut 162 500 € pour un banc d’essai. Un investisseur propose d’entrer au capital. Soizic calcule : « L’action a coûté 50 €. Aujourd’hui, elle en vaut 80. On ne va quand même pas lui faire le prix d’il y a trois ans ! »
+
+## Entre deux limites
+
+Le **prix d’émission** d’une action nouvelle se trouve entre deux bornes.
+
+| Limite | Pourquoi ? | Ici |
+| Pas moins que le **nominal** | La loi l’interdit | 50 € |
+| Pas plus que la **valeur réelle** | Personne n’achèterait | 80 € |
+
+L’assemblée choisit 65 €, pour attirer du monde. La différence avec le nominal s’appelle la **prime d’émission** : le ticket d’entrée dans une société qui a déjà fait le plus dur.
+
+| Pour 2 500 actions nouvelles | Par action | Total | Compte |
+| Nominal | 50 | 125 000 | 1013 |
+| Prime d’émission | 15 | 37 500 | 1041 |
+| **Prix** | **65** | **162 500** | |
+
+## Les écritures
+
+L’argent arrive avant que l’augmentation soit officielle. Il attend donc au compte **4563**.
+
+%ecriture 10 septembre | Souscriptions reçues
+d 512 Banques = 162 500
+c 4563 Associés, versements reçus sur augmentation de capital = 162 500
+
+%ecriture 25 septembre | Augmentation de capital réalisée
+d 4563 Associés, versements reçus sur augmentation de capital = 162 500
+c 1013 Capital souscrit, appelé, versé = 125 000
+c 1041 Primes d’émission = 37 500
+
+## Le droit des anciens
+
+Avant, il y avait 10 000 actions de 80 €. Après, 12 500. Combien vaut une action ?
+
+| | Actions | Valeur | Total |
+| Anciennes | 10 000 | 80 | 800 000 |
+| Nouvelles | 2 500 | 65 | 162 500 |
+| **Ensemble** | **12 500** | **77** | **962 500** |
+
+Chaque ancien perd 80 − 77 = **3 €** par action. Pour le consoler, chaque action ancienne donne un **droit préférentiel de souscription**, que l’on peut utiliser ou vendre 3 €.
+
+Il faut 10 000 ÷ 2 500 = 4 droits pour une action nouvelle.
+
+- Le nouvel investisseur paie 65 + 4 × 3 = **77 €**. Exactement la valeur d’après.
+- L’ancien possède une action de 77 € et un droit de 3 €. Exactement 80 €.
+
+Personne ne gagne, personne ne perd. C’est la beauté du calcul, et votre meilleur contrôle.
+
+%barres Ce que possède l’ancien actionnaire, après : Son action, 77 € 96 % > Son droit, 3 € 4 %
+
+## Payer en partie
+
+Dans une SA, il faut verser au moins **un quart du nominal** et **toute la prime**. Si l’assemblée choisit ce minimum :
+
+| | Nominal | Prime | Total |
+| Versé | 31 250 | 37 500 | 68 750 |
+| Non appelé | 93 750 | 0 | 93 750 |
+
+%ecriture 25 septembre | Autre choix : un quart du nominal seulement
+d 4563 Associés, versements reçus sur augmentation de capital = 68 750
+d 109 Actionnaires, capital souscrit non appelé = 93 750
+c 1011 Capital souscrit, non appelé = 93 750
+c 1013 Capital souscrit, appelé, versé = 31 250
+c 1041 Primes d’émission = 37 500
+
+Une condition : l’ancien capital doit être **entièrement versé** avant d’en demander à de nouveaux venus.
+
+## Les frais, trois destinations
+
+Avocat, commissaire, publicité légale : 7 500 € hors taxes.
+
+| Destination | Écriture | Effet sur le résultat |
+| En **charges** | Débit 622 | − 7 500 tout de suite |
+| En **frais d’établissement** | Débit 2013, amortis en cinq ans au plus | − 1 500 par an |
+| En moins de la **prime** | Débit 1041 | Aucun |
+
+%ecriture 30 septembre | Frais imputés sur la prime d’émission
+d 1041 Primes d’émission = 7 500
+d 44566 TVA déductible sur autres biens et services = 1 500
+c 401 Fournisseurs = 9 000
+
+La troisième voie est la plus appréciée : l’argent reçu des associés paie le coût de sa propre collecte. On ne peut pas descendre la prime sous zéro.
+
+## Augmenter la valeur, pas le nombre
+
+Au lieu de créer des actions, on peut augmenter le **nominal** de chacune. Il faut l’accord de **tous** les associés, car on les oblige à remettre la main à la poche.
+
+? Une société de 20 000 actions valant 45 € en crée 5 000 à 35 €. Que vaut le droit de souscription ?
++ 2 €
+~ 10 €
+~ 5 €
+> Après : (900 000 + 175 000) ÷ 25 000 = 43 €. Droit : 45 − 43 = 2 €. Contrôle : 35 + 4 × 2 = 43 €.
+
+?! Mme Le Bihan possède 1 000 actions de Kerdoran Énergie avant l’opération. Elle hésite entre trois choix : utiliser tous ses droits, les vendre tous, ou n’investir aucun euro de plus tout en utilisant ses droits autant que possible. Montrez l’effet des deux premiers sur sa richesse et sur sa part du capital.
+> **Avant.** 1 000 actions × 80 = 80 000 €. Part : 1 000 ÷ 10 000 = 10 %.
+> **Tout utiliser.** 1 000 ÷ 4 = 250 actions nouvelles, pour 16 250 €. Elle possède 1 250 × 77 = 96 250 €, moins 16 250 € payés : 80 000 €. Part : 1 250 ÷ 12 500 = 10 %.
+> **Tout vendre.** 1 000 × 3 = 3 000 € encaissés, plus 1 000 × 77 = 77 000 €. Total : 80 000 €. Part : 8 %.
+> **Le troisième choix.** Elle vend une partie des droits pour payer des actions avec l’argent reçu. Sa richesse reste de 80 000 €, sa part tombe entre 8 et 10 %.
+> **Leçon.** Le droit protège la **richesse** dans tous les cas. Il protège le **pouvoir** seulement si on l’utilise.
+
+= Prix d’émission : Prix demandé pour une action nouvelle.
+= Prime d’émission : Différence entre le prix d’une action nouvelle payée en argent et sa valeur nominale.
+= Valeur nominale : Montant fixé dans les statuts pour chaque action, base du capital.
+
+!retenir Avant et après doivent s’égaler : la valeur perdue par l’action se retrouve dans le droit.
+
+# Grandir sans un euro | 3
+
+Un matin, trois personnes attendent devant le bureau de Gwen. La première propose un ponton contre des actions. La deuxième, un fournisseur, propose d’effacer sa facture. La troisième, c’est Soizic : « Et si l’on transformait nos réserves en capital ? » Trois augmentations, pas un centime en banque.
+
+## Un bien contre des actions
+
+M. Kervella apporte un dock flottant évalué à 154 000 €. L’action vaut 77 €. Il reçoit donc 154 000 ÷ 77 = 2 000 actions de 50 € de nominal.
+
+- Capital : 2 000 × 50 = 100 000 €.
+- **Prime d’apport**, compte **1043** : 54 000 €.
+
+%ecriture 2 octobre | Promesse d’apport du dock flottant
+d 45611 Associés, apports en nature = 154 000
+c 1013 Capital souscrit, appelé, versé = 100 000
+c 1043 Primes d’apport = 54 000
+
+%ecriture 2 octobre | Remise du dock
+d 2154 Matériel industriel = 154 000
+c 45611 Associés, apports en nature = 154 000
+
+Un **commissaire aux apports** vérifie que le dock vaut bien ce prix. Sinon, M. Kervella entrerait au rabais et les autres paieraient la différence. Un apport en nature est libéré en totalité, immédiatement.
+
+## Des réserves qui changent de nom
+
+Kerdoran Énergie a maintenant 12 500 + 2 000 = 14 500 actions, à 77 €. L’assemblée transforme 72 500 € de réserves en capital, et distribue 1 450 **actions gratuites** de 50 € : une pour dix anciennes.
+
+%ecriture 15 novembre | Incorporation de réserves
+d 1068 Autres réserves = 72 500
+c 1013 Capital souscrit, appelé, versé = 72 500
+
+| | Actions | Valeur totale | Valeur d’une action |
+| Avant | 14 500 | 1 116 500 | 77 |
+| Actions gratuites | 1 450 | 0 | |
+| **Après** | **15 950** | **1 116 500** | **70** |
+
+Le **droit d’attribution** vaut 77 − 70 = 7 €. Il faut dix droits pour une action gratuite : 10 × 7 = 70 €. Le compte est bon.
+
+Pourquoi faire cela, si personne ne s’enrichit ? Le capital devient plus solide aux yeux des banques, car on ne peut plus le distribuer. Et une action à 70 € se vend plus facilement qu’une action à 77 €.
+
+Au lieu de créer des actions, on peut aussi relever le nominal. Ici, l’unanimité n’est pas nécessaire : aucun associé ne paie.
+
+## Une dette qui devient du capital
+
+Motorex, un ancien fournisseur, attend 90 000 € depuis longtemps. Il croit en la société et propose de devenir associé. On échange sa créance contre des actions émises à 60 € : 90 000 ÷ 60 = 1 500 actions.
+
+%ecriture 10 décembre | Conversion de la créance de Motorex
+d 401 Fournisseurs, Motorex = 90 000
+c 1013 Capital souscrit, appelé, versé = 75 000
+c 1041 Primes d’émission = 15 000
+
+Trois conditions protègent les autres : la créance est **certaine**, son montant est **connu**, et elle est **exigible**, c’est-à-dire arrivée à échéance. Les anciens associés renoncent aussi à leur droit de souscription, puisque ces actions sont réservées à Motorex.
+
+| Avant | Après |
+| Dette de 90 000 € | Plus de dette |
+| Capitaux propres | + 90 000 € |
+| Trésorerie | Inchangée |
+
+!exemple [Tombé à l’examen] Le sujet 2026 présentait exactement cette opération : un fournisseur historique entrait au capital par compensation de sa créance. On demandait l’écriture, puis l’intérêt de l’opération pour les deux parties. Pour la société : moins de dettes, pas d’argent à sortir. Pour le fournisseur : une créance douteuse contre une part des bénéfices futurs, avec le risque de tout perdre.
+
+## Les quatre routes, côte à côte
+
+| Route | Argent en banque | Capitaux propres | Nouveaux associés ? |
+| Argent neuf | + | + | Oui, souvent |
+| Apport en nature | 0 | + | Oui |
+| Compensation de créance | 0 | + | Oui |
+| Incorporation de réserves | 0 | **0** | Non |
+
+La dernière ligne est un piège classique. Les réserves étaient déjà des capitaux propres. Elles changent seulement d’étage.
+
+? Une société au capital de 200 000 € incorpore 50 000 € de réserves. Ses capitaux propres étaient de 340 000 €. Combien valent-ils ensuite ?
++ 340 000 €
+~ 390 000 €
+~ 290 000 €
+> Un compte de réserves baisse, un compte de capital monte. Le total reste le même.
+
+?! Une société a un capital de 300 000 €, en actions de 100 €, dont la valeur réelle est de 160 €. Le même mois, elle convertit le compte courant d’un associé, 48 000 €, en actions émises à 160 €. Puis elle distribue une action gratuite pour cinq, par incorporation de réserves. Passez les écritures et calculez la valeur finale d’une action.
+> **Compte courant.** 48 000 ÷ 160 = 300 actions. Capital : 30 000 €. Prime : 18 000 €.
+> %ecriture Conversion du compte courant
+> d 4551 Associés, comptes courants = 48 000
+> c 1013 Capital souscrit, appelé, versé = 30 000
+> c 1041 Primes d’émission = 18 000
+> **Actions existantes.** 3 000 + 300 = 3 300. Gratuites : 660, soit 66 000 € de réserves.
+> %ecriture Incorporation de réserves
+> d 1068 Autres réserves = 66 000
+> c 1013 Capital souscrit, appelé, versé = 66 000
+> **Valeur totale.** 3 300 × 160 = 528 000 €. Après : 528 000 ÷ 3 960 = 133,33 €.
+
+= Prime d’apport : Différence entre la valeur d’un bien apporté et la valeur nominale des actions reçues.
+= Incorporation de réserves : Transformation de bénéfices gardés en capital, sans argent nouveau.
+= Compensation de créance : Échange d’une dette de la société contre des actions nouvelles.
+= Commissaire aux apports : Professionnel indépendant qui contrôle la valeur des biens apportés.
+
+!retenir Un bien, une dette ou des réserves : le capital grandit, la banque ne bouge pas. Et l’incorporation ne rend personne plus riche.
+
+# Un billet pour plus tard | 3
+
+Un fonds d’investissement croit à la barque à hydrogène, mais pas au point de sortir un gros chèque aujourd’hui. « Vendez-nous un billet, propose-t-il. Dans deux ans, nous déciderons si nous montons à bord. » Soizic cherche le prix du billet. Gwen cherche le compte.
+
+!attention [Un pas de côté] Le programme 2027 s’arrête aux actions ordinaires et aux emprunts non convertibles. Ce chapitre va un peu plus loin. Lisez-le une fois, sans apprendre les comptes : il aide à comprendre la frontière entre dette et capital.
+
+## Le bon de souscription
+
+Un **bon de souscription d’actions**, ou BSA, donne le **droit** d’acheter plus tard une action, à un prix fixé aujourd’hui. Celui qui le détient n’est obligé à rien.
+
+%flux Trois moments dans la vie d’un bon : On vend le bon > L’action monte, on l’utilise > Ou l’action baisse, on le laisse mourir
+
+Kerdoran Énergie vend **1 000 bons** à 4 €. Chaque bon permet d’acheter une action de 50 € de nominal, au prix de **80 €**, pendant deux ans.
+
+%ecriture 1er mars N | Vente de 1 000 bons
+d 512 Banques = 4 000
+c 1045 Bons de souscription d’actions = 4 000
+
+Les 4 000 € sont définitivement gagnés : personne ne pourra les réclamer. Ils entrent donc dans les **capitaux propres**, dans la famille des primes. Ce n’est pas un produit : la société n’a pas gagné une vente, elle a reçu un petit bout d’apport.
+
+## Deux ans plus tard
+
+L’action vaut 95 €. Payer 80 € devient une bonne affaire. Le fonds utilise 800 bons et oublie les 200 autres.
+
+| Calcul | Montant |
+| Argent reçu : 800 × 80 | 64 000 |
+| Bons utilisés : 800 × 4 | 3 200 |
+| **Apport total** | **67 200** |
+| Capital : 800 × 50 | 40 000 |
+| Prime d’émission | 27 200 |
+
+%ecriture 20 février N+2 | 800 bons deviennent des actions
+d 512 Banques = 64 000
+d 1045 Bons de souscription d’actions = 3 200
+c 1013 Capital souscrit, appelé, versé = 40 000
+c 1041 Primes d’émission = 27 200
+
+Et les 200 bons oubliés ? Leurs 800 € **restent** dans les primes. Aucune écriture, aucun produit. L’annexe indique combien de bons vivent encore, ont servi ou sont morts.
+
+## Chez celui qui achète le bon
+
+| Moment | Écriture du fonds |
+| Achat des bons | Débit 5082 Bons de souscription, crédit 512 : 4 000 € |
+| Utilisation de 800 bons | L’action coûte 80 + 4 = **84 €**. Débit du compte de titres : 67 200 € |
+| 200 bons morts | Perte de 800 €, en charge financière |
+
+L’action achetée 84 € en vaut 95. Le fonds gagne 11 € par action… sur le papier. Il ne comptera ce gain qu’à la vente.
+
+? L’action vaut 72 € le dernier jour, et le bon permet d’acheter à 80 €. Que fait un détenteur raisonnable ?
++ Il laisse mourir le bon et perd 4 €
+~ Il utilise le bon et perd 8 €
+~ Il demande à être remboursé
+> Le bon est un droit, pas un devoir. Sa perte est limitée au prix du billet.
+
+## Entre la dette et le capital
+
+Certains financements ne ressemblent ni à une dette, ni à une action. Depuis 2026, le bilan leur réserve une ligne claire : les **autres fonds propres**, entre les capitaux propres et les provisions.
+
+%flux Une seule question, trois étages : Peut-on forcer la société à rendre l’argent ? > Oui : une dette > Non, sauf si le projet réussit : une avance conditionnée > Jamais : un fonds non remboursable
+
+| Financement | Où ? | Compte |
+| Bon de souscription | Capitaux propres | 1045 |
+| **Titre participatif**, remboursé seulement à la fin de la société ou si elle le décide | Autres fonds propres | 1671 |
+| Avance publique, à rendre si le projet réussit | Autres fonds propres | 1673 |
+| Obligation remboursée **uniquement** en actions nouvelles | Autres fonds propres | 1671 |
+| Obligation **convertible**, au choix de celui qui la détient | **Dette**, tant qu’il n’a pas choisi | 161 |
+| Emprunt classique | Dette | 164 |
+
+La différence est subtile. Avec l’obligation convertible, l’investisseur **peut** réclamer son argent. Donc c’est une dette, même s’il promet le contraire en souriant.
+
+?! La société Kerdoran Énergie propose à Loïc, son ingénieur, 600 bons à 2 €. Chacun donne droit à une action de 50 € de nominal, au prix de 70 €. Loïc les achète tous. Il en utilise 500 et laisse mourir les autres. Passez les écritures de la société. Quel est l’effet total sur ses capitaux propres ? Que se passe-t-il pour les 100 derniers bons ?
+> %ecriture Vente des bons
+> d 512 Banques = 1 200
+> c 1045 Bons de souscription d’actions = 1 200
+> %ecriture Utilisation de 500 bons
+> d 512 Banques = 35 000
+> d 1045 Bons de souscription d’actions = 1 000
+> c 1013 Capital souscrit, appelé, versé = 25 000
+> c 1041 Primes d’émission = 11 000
+> **Capitaux propres.** + 1 200 + 35 000 = + 36 200 €. C’est exactement l’argent reçu.
+> **Derniers bons.** Leurs 200 € restent au compte 1045. Ni produit, ni remboursement.
+
+= Bon de souscription d’actions : Droit d’acheter plus tard une action à un prix fixé d’avance.
+= Autres fonds propres : Financements que la société n’est pas obligée de rembourser, sans être du capital.
+= Titre participatif : Titre remboursé seulement à la fin de la société, ou si elle le décide.
+
+!retenir Peut-on m’obliger à rendre l’argent ? Oui : dette. Non : fonds propres ou presque. Et un bon oublié laisse son prix dans la maison.
+
+# Maigrir pour repartir | 3
+
+La Société des Filets de Groix a perdu 300 000 € en quatre ans. Son directeur vient voir Gwen : « On me parle d’un coup d’accordéon. Je dois apprendre la musique ? » Gwen ouvre un cahier : « Presque. On vide l’air, puis on souffle dedans. »
+
+## Pourquoi réduire un capital ?
 
 | Raison | Écriture | Effet |
-| Effacer 300 000 € de pertes | Débit 1013, crédit 119 | Le bilan se nettoie, la caisse ne bouge pas |
-| Rendre de l’argent | Débit 1013, crédit 4567 | La caisse se vide, les créanciers surveillent |
-| Annuler des actions rachetées | Débit 1013 et réserves, crédit 2772 | Moins d’actions, plus de bénéfice pour chacune |
+| **Effacer des pertes** | Débit 1013, crédit 119 ou 129 | Le bilan se nettoie, la caisse ne bouge pas |
+| **Rendre de l’argent** aux associés | Débit 1013, crédit 4567 | La caisse se vide, les créanciers surveillent |
+| **Annuler** des actions rachetées | Débit 1013 et réserves, crédit 2772 | Moins d’actions, plus de bénéfice pour chacune |
 
-Le **coup d’accordéon** enchaîne deux gestes : on réduit pour effacer les pertes, puis on augmente avec de l’argent neuf. L’air sort, l’air rentre, et l’entreprise rejoue.
+## Effacer des pertes
 
-? Une société porte 300 000 € de pertes pour 1 000 000 € de capital, soit 20 000 actions de 50 €. Elle efface tout en baissant le nominal. Combien vaut-il ensuite ?
+Capital : 1 000 000 €, soit 20 000 actions de 50 €. Report à nouveau débiteur : 300 000 €.
+
+%ecriture 30 juin | Réduction de capital motivée par des pertes
+d 1013 Capital souscrit, appelé, versé = 300 000
+c 119 Report à nouveau débiteur = 300 000
+
+| | Avant | Après |
+| Capital | 1 000 000 | 700 000 |
+| Report à nouveau | − 300 000 | 0 |
+| **Capitaux propres** | **700 000** | **700 000** |
+
+La société n’est ni plus riche, ni plus pauvre. Elle a seulement cessé de traîner sa vieille perte. Ses prochains bénéfices pourront être distribués.
+
+Deux façons de faire : baisser le **nominal** ou réduire le **nombre** d’actions.
+
+? Elle efface tout en baissant le nominal. Combien vaut-il ensuite ?
 + 35 €
 ~ 15 €
 ~ 50 €
 > 300 000 ÷ 20 000 = 15 € de moins par action. 50 − 15 = 35 €.
 
-!retenir Avant et après doivent s’égaler : la valeur perdue par l’action se retrouve dans les droits.
+En réduisant le nombre, on échangerait 10 anciennes actions contre 7 nouvelles.
+
+## Le coup d’accordéon
+
+Les pertes sont effacées, mais la caisse est toujours vide. On enchaîne donc avec une augmentation en argent. L’air sort, l’air rentre, et l’entreprise rejoue.
+
+%flux Le coup d’accordéon : Les pertes ont mangé le capital > On réduit le capital pour les effacer > On l’augmente avec de l’argent neuf > L’entreprise repart
+
+Filets de Groix crée 10 000 actions à 40 €, pour un nominal de 35 €.
+
+%ecriture 15 juillet | Augmentation après la réduction
+d 4563 Associés, versements reçus sur augmentation de capital = 400 000
+c 1013 Capital souscrit, appelé, versé = 350 000
+c 1041 Primes d’émission = 50 000
+
+Pourquoi réduire d’abord ? Parce qu’une action d’une société pleine de pertes vaut souvent **moins** que son nominal. Or la loi interdit d’émettre sous le nominal. On baisse donc l’étiquette avant de rouvrir la porte.
+
+## Quand la moitié est perdue
+
+Si les capitaux propres tombent sous la **moitié du capital**, la loi sonne l’alarme. Les dirigeants doivent demander aux associés s’ils veulent continuer ou dissoudre la société. S’ils continuent, ils ont un délai pour **reconstituer** les capitaux propres : bénéfices, argent neuf ou réduction de capital.
+
+!exemple Capital : 100 000 €. Pertes accumulées : 62 000 €. Capitaux propres : 38 000 €, moins que 50 000 €. Il faut consulter les associés. Si l’on réduit le capital à 40 000 €, la moitié devient 20 000 €. Les 40 000 − 2 000 = 38 000 € restants suffisent.
+
+## Rendre de l’argent
+
+Une société riche et sans projet rembourse 10 € par action à ses 5 000 actions.
+
+%ecriture 1er avril | Réduction de capital, somme à rembourser
+d 1013 Capital souscrit, appelé, versé = 50 000
+c 4567 Associés, capital à rembourser = 50 000
+
+%ecriture 15 mai | Paiement aux associés
+d 4567 Associés, capital à rembourser = 50 000
+c 512 Banques = 50 000
+
+Entre les deux dates, les **créanciers** peuvent s’opposer devant le juge. Le capital est leur garantie. On ne rend pas les meubles avant d’avoir payé ses dettes. Quand la réduction efface des pertes, ils n’ont rien à dire : rien ne sort.
+
+## Annuler des actions rachetées
+
+Nous l’avons vu au module 2 : le nominal quitte le capital, le reste quitte les réserves ou les primes. C’est la troisième forme de réduction.
+
+?! Une SA a un capital de 600 000 €, soit 12 000 actions de 50 €, un report à nouveau débiteur de 210 000 € et une perte de l’année de 60 000 €. Elle efface toutes les pertes en baissant le nominal, puis émet 8 000 actions à 32 €. Calculez le nouveau nominal, passez les écritures et donnez les capitaux propres finaux.
+> **Pertes.** 210 000 + 60 000 = 270 000 €, soit 22,50 € par action. Nominal : 27,50 €.
+> %ecriture Réduction motivée par des pertes
+> d 1013 Capital souscrit, appelé, versé = 270 000
+> c 119 Report à nouveau débiteur = 210 000
+> c 129 Résultat de l’exercice, perte = 60 000
+> **Émission.** Capital : 8 000 × 27,50 = 220 000 €. Prime : 8 000 × 4,50 = 36 000 €.
+> %ecriture Augmentation en argent
+> d 4563 Associés, versements reçus sur augmentation de capital = 256 000
+> c 1013 Capital souscrit, appelé, versé = 220 000
+> c 1041 Primes d’émission = 36 000
+> **Capitaux propres.** 330 000 + 220 000 + 36 000 = 586 000 €.
+
+= Réduction de capital : Diminution du capital pour effacer des pertes, rembourser les associés ou annuler des actions.
+= Coup d’accordéon : Réduction de capital suivie aussitôt d’une augmentation.
+= Reconstitution des capitaux propres : Retour des capitaux propres au moins à la moitié du capital.
+
+!retenir Pour des pertes : la caisse ne bouge pas. Pour rendre : elle se vide, et les créanciers regardent.
 
 # La part de chacun | 3
 
 Assemblée générale chez Kerdoran Énergie. Café, brioche, et 140 000 € de bénéfice. Quelqu’un demande : « On partage par tête ? » Non. On partage par règle.
 
+## L’ordre du partage
+
+%flux Du bénéfice au dividende : Effacer les pertes anciennes > Remplir la réserve légale > Servir les réserves des statuts > Verser les dividendes > Garder le reste
+
+| Étape | Règle |
+| Réserve **légale**, 1061 | 5 % du bénéfice, après les pertes anciennes, jusqu’à **10 % du capital** |
+| Réserve **statutaire**, 1063 | Ce que disent les statuts |
+| **Premier dividende** | Un pourcentage du capital versé, si les statuts en prévoient un |
+| **Complément**, ou superdividende | Ce que vote l’assemblée |
+| Réserve **facultative**, 1068 | Ce que l’assemblée choisit de garder |
+| **Report à nouveau**, 110 | Les miettes, remises à l’année suivante |
+
 ## Un partage avec quatre complications
 
-- Capital : 500 000 €, soit 10 000 actions de 50 €, toutes payées.
-- 2 000 actions sont nées le 1er juillet. Elles n’ont droit qu’à six mois de premier dividende.
+- Capital au jour de l’assemblée : 500 000 €, soit 10 000 actions de 50 €, toutes payées.
+- 2 000 de ces actions sont nées le 1er juillet. Elles n’ont droit qu’à six mois de premier dividende.
 - Report à nouveau positif : 4 200 €. Réserve légale : 46 000 €.
 - Un acompte de 10 000 € a été versé en octobre.
-- Statuts : premier dividende de 4 %, puis un complément. L’assemblée vote un complément de 3 € par action et 90 000 € de réserve facultative.
+- Statuts : premier dividende de 4 %. L’assemblée vote un complément de 3 € par action et 90 000 € de réserve facultative.
 
-?! Présentez le tableau et l’écriture.
+Pour cet exercice, on oublie les augmentations de capital des chapitres précédents.
+
+?! Présentez le tableau d’affectation, puis l’écriture.
 > **Réserve légale.** 5 % de 140 000 = 7 000 €. Mais le maximum est de 50 000 €. Il manque seulement 4 000 €.
 > **Distribuable.** 140 000 + 4 200 − 4 000 = 140 200 €.
 > **Premier dividende.** Anciennes : 8 000 × 50 × 4 % = 16 000 €. Nouvelles : 2 000 × 50 × 4 % × 6/12 = 2 000 €. Total : 18 000 €.
 > **Complément.** 10 000 × 3 = 30 000 €.
 > **Report à nouveau.** 140 200 − 18 000 − 30 000 − 90 000 = 2 200 €.
-> **Débit.** 120 pour 140 000 et 110 pour 4 200.
-> **Crédit.** 1061 pour 4 000, 1068 pour 90 000, 457 pour 38 000, 1209 pour 10 000, 110 pour 2 200.
+> %ecriture 20 mai | Affectation du résultat
+> d 120 Résultat de l’exercice, bénéfice = 140 000
+> d 110 Report à nouveau créditeur = 4 200
+> c 1061 Réserve légale = 4 000
+> c 1068 Autres réserves = 90 000
+> c 457 Associés, dividendes à payer = 38 000
+> c 1209 Acomptes sur dividendes = 10 000
+> c 110 Report à nouveau créditeur = 2 200
 > **Contrôle.** 144 200 € de chaque côté. Les dividendes votés sont de 48 000 €, moins l’acompte de 10 000 €.
 
-Une ancienne action reçoit 5 €, une nouvelle 4 €.
+Une ancienne action reçoit 2 + 3 = 5 €. Une nouvelle, 1 + 3 = 4 €.
 
-## Et sans société ?
+## L’acompte sur dividende
 
-Dans une entreprise individuelle, il n’y a ni assemblée ni dividende. Le résultat rejoint le compte **101**, capital individuel. L’argent pris pour la vie privée passe par le compte **108**, compte de l’exploitant. Personne ne vote, mais il faut toujours une ligne.
+Une société peut verser un dividende **avant** la fin de l’année, à une condition : un bilan, certifié par un commissaire aux comptes, montre un bénéfice suffisant.
 
-## Le bénéfice qui n’est pas de l’argent
+%ecriture 15 octobre | Acompte sur le dividende de l’année
+d 1209 Acomptes sur dividendes = 10 000
+c 512 Banques = 10 000
+
+Au bilan du 31 décembre, l’acompte vient en moins du résultat. L’assemblée le déduit quelques mois plus tard. Le dividende doit être payé dans les neuf mois qui suivent la clôture.
+
+## Payer, et retenir
+
+Pour un associé qui est une personne physique résidant en France, la société garde un acompte d’impôt de 12,8 % et les prélèvements sociaux, 18,6 %. Elle les verse à l’État à sa place.
+
+%ecriture 5 juin | Dividende de Mme Le Bihan : 1 000 actions à 5 €
+d 457 Associés, dividendes à payer = 5 000
+c 4423 Retenues et prélèvements sur les distributions = 1 570
+c 512 Banques = 3 430
+
+12,8 % + 18,6 % = 31,4 %. 5 000 × 31,4 % = 1 570 €.
+
+## Payer en actions
+
+Si les statuts le permettent, l’associé peut choisir de recevoir son dividende en **actions nouvelles**. La société garde son argent, l’associé grossit sa part. Des associés qui ont droit à 13 000 € choisissent des actions émises à 65 €, nominal 50 € : ils en reçoivent 200.
+
+%ecriture 20 juin | Dividende payé en 200 actions nouvelles
+d 457 Associés, dividendes à payer = 13 000
+c 1013 Capital souscrit, appelé, versé = 10 000
+c 1041 Primes d’émission = 3 000
+
+## Et si l’année est mauvaise ?
+
+Une perte se place en report à nouveau débiteur, compte 119, ou s’impute sur des réserves.
+
+%ecriture 20 mai | Perte de 35 000 €, dont 20 000 € imputés sur les réserves
+d 1068 Autres réserves = 20 000
+d 119 Report à nouveau débiteur = 15 000
+c 129 Résultat de l’exercice, perte = 35 000
+
+## Ce qu’on ne peut pas distribuer
+
+- La réserve légale et les réserves des statuts.
+- Le capital, sans une réduction en règle.
+- L’écart de réévaluation.
+- Les réserves libres nécessaires pour couvrir des frais d’établissement ou de développement pas encore amortis.
+
+Un dividende versé malgré ces règles est **fictif**. Les dirigeants risquent une sanction pénale.
+
+## Le bénéfice n’est pas de l’argent
 
 ? Kerdoran Énergie a 140 000 € de bénéfice et 9 000 € en banque. Peut-elle verser 48 000 € de dividendes ?
 + Juridiquement oui, mais il faudra trouver l’argent
 ~ Non, le bénéfice est forcément égal à la caisse
 ~ Oui, sans aucune difficulté
-> Le bénéfice peut dormir dans des créances ou des stocks. La société peut proposer un paiement en actions, si ses statuts le permettent.
+> Le bénéfice peut dormir dans des créances ou des stocks. Le paiement en actions est une solution.
 
-= Compte de l’exploitant : Compte 108, qui suit les apports et les prélèvements de l’entrepreneur individuel.
+?! Une SA a un capital de 200 000 €, en 4 000 actions de 50 €. Bénéfice : 84 000 €. Report à nouveau débiteur : 14 000 €. Réserve légale : 12 000 €. Les statuts prévoient une réserve de 10 % du bénéfice après pertes et réserve légale, et un premier dividende de 5 %. L’assemblée vote un complément de 6 € par action. Le reste va en report à nouveau. Faites le tableau.
+> **Base.** 84 000 − 14 000 = 70 000 €.
+> **Réserve légale.** 5 % × 70 000 = 3 500 €. Total : 15 500 €, sous le maximum de 20 000 €.
+> **Réserve statutaire.** 10 % × 66 500 = 6 650 €.
+> **Dividendes.** Premier : 200 000 × 5 % = 10 000 €. Complément : 24 000 €. Total : 34 000 €, soit 8,50 € par action.
+> **Report à nouveau.** 70 000 − 3 500 − 6 650 − 34 000 = 25 850 €.
+> %ecriture Affectation du résultat
+> d 120 Résultat de l’exercice, bénéfice = 84 000
+> c 119 Report à nouveau débiteur = 14 000
+> c 1061 Réserve légale = 3 500
+> c 1063 Réserves statutaires = 6 650
+> c 457 Associés, dividendes à payer = 34 000
+> c 110 Report à nouveau créditeur = 25 850
 
-!retenir L’ordre d’abord, les plafonds ensuite, la caisse enfin.
+= Affectation du résultat : Décision des associés sur l’usage du bénéfice ou de la perte.
+= Réserve légale : Part du bénéfice que la loi oblige à garder, jusqu’à 10 % du capital.
+= Premier dividende : Dividende prévu par les statuts, calculé sur le capital versé.
+= Acompte sur dividende : Dividende versé avant l’approbation des comptes.
+= Dividende fictif : Dividende distribué sans bénéfice ni réserve qui le permette.
 
-# Les soucis bien rangés | 3
+!retenir L’ordre d’abord, les plafonds ensuite, la caisse enfin. Et l’écriture vide toujours le compte 120.
 
-Gwen a une boîte par souci. Certaines contiennent une provision. D’autres, seulement un papier : « À raconter dans l’annexe. »
+# Les provisions qui n’en sont pas | 3
+
+Dans le bilan, Yann trouve deux familles de provisions. Les unes vivent au compte 15, près des dettes. Les autres au compte 14, au milieu des capitaux propres. « Des cousines ? » demande-t-il. « Non, répond Gwen. Elles portent le même nom de famille, mais ne se sont jamais rencontrées. »
+
+## Deux mots semblables, deux mondes
+
+| | Provision pour risques et charges | Provision **réglementée** |
+| Pourquoi ? | Un risque réel menace | La loi fiscale accorde un avantage |
+| Compte | 15 | **14** |
+| Place au bilan | Entre capitaux propres et dettes | **Dans** les capitaux propres |
+| Dotation | 6815 ou 6865 | 687 |
+| En IFRS | Existe, sous conditions | N’existe pas |
+
+Une provision réglementée ne dit pas « nous devons de l’argent ». Elle dit « nous paierons cet impôt plus tard ».
+
+## La famille du compte 14
+
+| Compte | Nom | Idée |
+| 143 | Provision pour **hausse des prix** | Le prix des stocks flambe |
+| 145 | **Amortissements dérogatoires** | Le fisc va plus vite que l’usure |
+| 148 | Autres | Cas particuliers prévus par la loi |
+
+Le compte 145 a eu son chapitre au module 2. Voici le compte 143.
+
+## Quand les prix flambent
+
+Kerdoran garde du bronze pour couler des hélices. Le prix du bronze s’envole. À quantité égale, le stock vaut plus cher, donc le bénéfice monte. Mais il faudra racheter du bronze au nouveau prix : ce gain n’est pas disponible.
+
+La loi permet donc de mettre de côté une partie de cette hausse, **sans impôt immédiat**, si le prix a monté de plus de **10 %** en deux ans au plus. Un plafond existe pour les très grandes entreprises.
+
+%flux Le calcul, étape par étape : Trouver le prix de référence, le plus bas des deux dernières ouvertures > L’augmenter de 10 % > Le comparer au prix de clôture > Multiplier l’écart par la quantité en stock > Retirer ce qui a déjà été mis de côté
+
+| Date | Prix du kilo | Quantité |
+| Ouverture de N−1 | 8,00 | |
+| Ouverture de N | 9,00 | 4 000 kg |
+| Clôture de N | 12,00 | 5 000 kg |
+
+À la clôture de N−1, la société avait déjà mis de côté 800 €.
+
+- Référence : le plus bas entre 8,00 et 9,00, soit 8,00 €.
+- Seuil : 8,00 × 110 % = 8,80 €. Le prix de clôture, 12 €, le dépasse.
+- Montant maximal : 5 000 × (12,00 − 8,80) = 16 000 €.
+- Déjà constitué l’an dernier : 800 €.
+- Dotation de N : **15 200 €**.
+
+%ecriture 31 décembre N | Provision pour hausse des prix du bronze
+d 6873 Dotations aux provisions réglementées sur stocks = 15 200
+c 143 Provisions réglementées pour hausse des prix = 15 200
+
+La provision revient au bénéfice imposable au plus tard à la fin de la **sixième** année.
+
+%ecriture 31 décembre N+6 | Retour de la provision
+d 143 Provisions réglementées pour hausse des prix = 15 200
+c 7873 Reprises sur provisions réglementées sur stocks = 15 200
+
+!attention [Ne pas confondre avec la dépréciation] Une dépréciation de stock répond à une **baisse** de prix. Elle est obligatoire. La provision pour hausse des prix répond à une **hausse**. Elle est facultative et purement fiscale.
+
+## L’effet sur l’impôt
+
+Dotation : 15 200 €. Impôt à 25 % : 3 800 € d’économie cette année. Six ans plus tard, 3 800 € à payer en plus. C’est un prêt sans intérêts de l’État.
+
+## Comment lire les capitaux propres
+
+| Ligne | Montant |
+| Capital | 500 000 |
+| Réserves et report à nouveau | 160 000 |
+| Résultat | 110 000 |
+| Subventions d’investissement | 40 000 |
+| Provisions réglementées | 20 000 |
+| **Total** | **830 000** |
+
+Un analyste prudent se rappelle qu’un impôt dort dans les deux dernières lignes : elles passeront un jour au résultat. À 25 %, 60 000 € cachent 15 000 € d’impôt futur.
+
+? Une entreprise passe 10 000 € en amortissements dérogatoires. Quel effet sur le total des capitaux propres, avant impôt ?
++ Aucun : le résultat baisse de 10 000 €, le compte 145 monte de 10 000 €
+~ Ils baissent de 10 000 €
+~ Ils montent de 10 000 €
+> Le résultat et les provisions réglementées sont dans la même famille du bilan. L’argent passe d’une poche à l’autre.
+
+?! Un stock de cuivre : 2 000 kg à la clôture de N, à 10,50 € le kilo. Prix à l’ouverture de N : 9,80 €. Prix à l’ouverture de N−1 : 9,00 €. Aucune provision existante. Peut-on doter ? Combien ? Et si le prix de clôture était de 9,85 € ?
+> **Référence.** 9,00 €, le plus bas. Seuil : 9,90 €.
+> **Premier cas.** 10,50 > 9,90 : oui. 2 000 × 0,60 = 1 200 €.
+> **Second cas.** 9,85 < 9,90 : la hausse ne dépasse pas 10 %. Aucune provision.
+
+= Provision réglementée : Somme mise de côté par application de la loi fiscale, inscrite dans les capitaux propres.
+= Provision pour hausse des prix : Avantage fiscal permis quand le prix d’un stock monte de plus de 10 % en deux ans.
+
+!retenir Compte 15 : un risque. Compte 14 : un avantage fiscal. Le premier annonce une dépense, le second annonce un impôt retardé.
+
+# Dette, provision ou simple histoire ? | 3
+
+Gwen a une boîte par souci. Un client réclame. Un ancien salarié menace. Le toit vieillit. Certaines boîtes contiennent une provision. D’autres, seulement un papier : « À raconter dans l’annexe. »
 
 ## Le chemin de la décision
 
-%flux Faut-il une provision ? : L’obligation existe-t-elle au 31 décembre ? > La sortie d’argent est-elle probable ? > Peut-on l’estimer ? > Trois oui : on provisionne
+%flux Faut-il une provision ? : Une obligation existe-t-elle au 31 décembre ? > L’argent sortira-t-il probablement, sans contrepartie ? > Peut-on estimer le montant ? > Trois oui : on provisionne
 
 Un « non » en route mène à l’annexe, ou nulle part.
 
+## L’obligation, sous trois formes
+
+| Source | Exemple |
+| **La loi** | Dépolluer un sol |
+| **Un contrat** | Réparer sous garantie |
+| **Une habitude connue de tous** | Reprendre les articles défectueux même hors garantie, comme on l’a toujours fait et annoncé |
+
+L’obligation doit exister **à la clôture**. Une décision prise en secret par la direction n’oblige personne.
+
+## Quatre degrés de certitude
+
+| Nom | Certitude | Compte |
+| **Dette** | Certaine, montant et date connus | 16, 40, 42… |
+| **Charge à payer** | Certaine, montant presque connu | 408, 428, 448, 468 |
+| **Provision** | Probable, montant ou date incertains | 15 |
+| **Passif éventuel** | Possible seulement, ou impossible à chiffrer | Aucun : annexe |
+
+%matrice Quatre soucis de Gwen : La facture d’électricité de décembre n’est pas arrivée = Charge à payer, compte 408 > Un client blessé gagne en première instance = Provision, compte 1511 > Un concurrent menace d’un procès jugé sans espoir par l’avocat = Rien, ou une ligne d’annexe > Le toit devra être refait dans six ans, sans programme écrit = Rien
+
+## Combien provisionner ?
+
+On retient la **meilleure estimation** de la somme à payer. Pour un cas unique, c’est souvent l’hypothèse la plus probable. Pour beaucoup de petits cas, on fait une moyenne pondérée. On ajoute les frais liés, comme l’avocat, et l’on n’enlève pas un remboursement d’assurance espéré : il se traite à part, quand il est acquis.
+
+!exemple [Un procès, plusieurs avis] L’avocate de Kerdoran pense : 60 % de chances de payer 40 000 €, 40 % de ne rien payer. Cas unique : l’hypothèse la plus probable est 40 000 €. On ne provisionne pas 24 000 €, un montant que le tribunal ne prononcera jamais.
+
+## La vie d’une provision
+
+Un ancien client réclame 50 000 €. Au 31 décembre N, l’avocate estime 40 000 €, avec 3 000 € d’honoraires.
+
+%ecriture 31 décembre N | Procès engagé par un client
+d 6815 Dotations aux provisions d’exploitation = 43 000
+c 1511 Provisions pour litiges = 43 000
+
+Au 31 décembre N+1, un expert donne raison au client. L’estimation monte à 48 000 €. On **ajuste** : + 5 000 €.
+
+%ecriture 31 décembre N+1 | Le risque augmente
+d 6815 Dotations aux provisions d’exploitation = 5 000
+c 1511 Provisions pour litiges = 5 000
+
+En mai N+2, le tribunal fixe 44 000 €. L’avocate facture 3 000 € hors taxes.
+
+%ecriture 12 mai N+2 | Condamnation et honoraires
+d 658 Pénalités et autres charges = 44 000
+d 622 Rémunérations d’intermédiaires et honoraires = 3 000
+d 44566 TVA déductible sur autres biens et services = 600
+c 512 Banques = 47 600
+
+%ecriture 12 mai N+2 | La provision n’a plus d’objet
+d 1511 Provisions pour litiges = 48 000
+c 7815 Reprises sur provisions d’exploitation = 48 000
+
+On reprend **toute** la provision, pas seulement la somme payée. L’année gagne 1 000 € : l’écart entre la prévision et la réalité.
+
+## Ni trop, ni trop peu
+
+Une provision n’est pas une tirelire. Doter trop les bonnes années pour reprendre les mauvaises, c’est **lisser** le résultat. C’est interdit. La prudence n’est pas la peur : elle corrige l’optimisme, elle ne fabrique pas de réserves cachées.
+
+? Un ancien salarié menace d’aller au tribunal. Il n’a rien envoyé. L’avocate juge sa demande sans fondement. Que fait Gwen ?
++ Aucune provision
+~ Une provision de la moitié
+~ Une provision complète, par prudence
+> Sans sortie probable, pas de provision. Trop provisionner fausse les comptes autant que pas assez.
+
+?! Au 31 décembre, quatre dossiers. A : l’Urssaf a contrôlé Kerdoran en novembre et annoncé un redressement d’environ 18 000 €. B : la direction a décidé en décembre de moderniser l’accueil pour 25 000 €. C : une amende de 4 000 € a été notifiée le 20 décembre, payable en février. D : une voisine se plaint du bruit et parle d’un procès, sans rien demander de précis. Classez et passez les écritures nécessaires.
+> **A. Provision.** Le contrôle porte sur le passé, le paiement est probable, le montant estimé. Débit 6815, crédit 1518, 18 000 €.
+> **B. Rien.** Une décision interne n’oblige personne. De plus, la dépense aura une contrepartie.
+> **C. Dette.** L’amende est certaine et connue : débit 6582, crédit 4481, 4 000 €. Ce n’est pas une provision.
+> **D. Rien au bilan.** Le risque n’est ni probable, ni mesurable. Si le bruit devient une affaire importante, une ligne dans l’annexe.
+
+= Provision pour risques et charges : Passif probable, dont le montant ou la date reste incertain, compte 15.
+= Charge à payer : Dette certaine dont la facture n’est pas encore arrivée ou dont le montant reste à préciser.
+= Passif éventuel : Obligation seulement possible, ou impossible à estimer, signalée dans l’annexe.
+= Lissage du résultat : Pratique interdite qui déplace des charges ou des produits pour embellir une année.
+
+!retenir Trois oui, une provision. Et quand le risque se réalise ou disparaît, on la reprend en entier.
+
+# La garantie et le grand carénage | 3
+
+Kerdoran vend cent vingt petits bateaux garantis deux ans. Lequel tombera en panne ? Personne ne le sait. Combien tomberont en panne ? Ça, Gwen le sait presque exactement. « Pour un bateau, c’est le hasard. Pour cent vingt, c’est de l’arithmétique. »
+
 ## La garantie : jouer avec les statistiques
 
-Kerdoran a vendu 120 petits bateaux garantis deux ans. L’expérience dit : 70 % ne reviennent jamais, 20 % pour une petite réparation de 1 500 €, 10 % pour une grosse de 12 000 €.
+L’expérience dit :
+
+| Ce qui arrive | Part des bateaux | Coût d’une réparation | Coût moyen |
+| Rien | 70 % | 0 | 0 |
+| Petite panne | 20 % | 1 500 | 300 |
+| Grosse panne | 10 % | 12 000 | 1 200 |
+| **Ensemble** | **100 %** | | **1 500** |
 
 ?! La provision existante est de 150 000 €. Que passe-t-on ?
-> **Besoin.** 120 × (20 % × 1 500 + 10 % × 12 000) = 120 × 1 500 = 180 000 €.
+> **Besoin.** 120 × 1 500 = 180 000 €.
 > **Ajustement.** 180 000 − 150 000 = 30 000 €.
-> **Écriture.** Débit 6815, crédit 1512, pour 30 000 €.
-> **L’idée.** On ne sait pas quel bateau reviendra. Mais pour 120 bateaux, le hasard devient presque sage.
+> %ecriture 31 décembre | Garantie donnée aux clients
+> d 6815 Dotations aux provisions d’exploitation = 30 000
+> c 1512 Provisions pour garanties données aux clients = 30 000
+
+La garantie couvre deux ans. Il faut donc regarder aussi les bateaux vendus l’an dernier, pour la part de garantie qui reste.
+
+| Vente | Bateaux | Garantie restante | Coût moyen à prévoir | Besoin |
+| Cette année | 120 | Presque deux ans | 1 500 | 180 000 |
+| L’an dernier | 100 | Un an | 700 | 70 000 |
+| **Total** | | | | **250 000** |
+
+!exemple [Garantie et service vendu] Kerdoran propose aussi une extension de garantie de trois ans, payée 900 €. Ce n’est plus une provision : le client achète un **service**. Le prix attend au compte 487 et devient une vente au fil des mois. Garantie comprise dans la vente : provision. Garantie vendue à part : produit constaté d’avance.
 
 ## Le grand carénage
 
@@ -6913,96 +10447,760 @@ Tous les quatre ans, le remorqueur sort de l’eau pour une révision obligatoir
 | 3 | 72 000 × 3/4 = 54 000 | 24 000 |
 | 4 | 72 000 × 4/4 = 72 000 | 18 000 |
 
-En année 3, la dotation rattrape le retard. Le jour du carénage, la facture va en charge et la provision est reprise.
+En année 3, la dotation rattrape le retard.
+
+%ecriture 31 décembre, année 3 | Programme de carénage révisé
+d 6815 Dotations aux provisions d’exploitation = 24 000
+c 1525 Provisions pour gros entretien ou grandes révisions = 24 000
+
+Au début de l’année 5, le carénage coûte 74 000 € hors taxes.
+
+%ecriture 10 janvier, année 5 | Facture du carénage
+d 615 Entretien et réparations = 74 000
+d 44566 TVA déductible sur autres biens et services = 14 800
+c 401 Fournisseurs = 88 800
+
+%ecriture 10 janvier, année 5 | Reprise de la provision
+d 1525 Provisions pour gros entretien ou grandes révisions = 72 000
+c 7815 Reprises sur provisions d’exploitation = 72 000
+
+## Les trois conditions du gros entretien
+
+1. Un **programme** écrit, sur plusieurs années.
+2. Des travaux qui **maintiennent** le bien, sans l’améliorer.
+3. Aucun composant de révision déjà inscrit à l’actif pour les mêmes travaux.
+
+Une peinture annuelle ne se provisionne pas : c’est de l’entretien courant. La toiture entière non plus : c’est un composant.
+
+## Un air de contradiction ?
+
+Yann réfléchit : « Personne ne nous oblige à faire ce carénage. On pourrait vendre le remorqueur. Où est l’obligation ? » Bonne question. Les IFRS répondent justement qu’il n’y en a pas, et interdisent cette provision. Le PCG l’accepte comme un cas particulier, à côté de la méthode du composant. Une copie qui sait le dire gagne des points.
+
+? Le remorqueur est vendu à la fin de l’année 2. Que devient la provision de 30 000 € ?
++ Elle est reprise en totalité
+~ Elle reste jusqu’à la quatrième année
+~ Elle est transmise à l’acheteur sans écriture
+> Plus de remorqueur, plus de carénage. La provision n’a plus d’objet.
+
+?! Un fabricant de cannes à pêche garantit ses cannes un an. En N, il en vend 6 000, au prix de 80 €. Statistiques : 4 % reviennent pour une réparation à 12 €, et 1 % pour un échange, qui coûte 35 €. La provision existante est de 6 200 €. En janvier N+1, avant l’arrêté des comptes, il découvre un défaut sur un lot de 300 cannes vendues en novembre : toutes devront être échangées. Calculez la provision au 31 décembre N et l’ajustement.
+> **Cannes normales.** 5 700 × (4 % × 12 + 1 % × 35) = 5 700 × 0,83 = 4 731 €.
+> **Lot défectueux.** 300 × 35 = 10 500 €. Le défaut existait déjà en novembre : on en tient compte.
+> **Besoin.** 15 231 €. **Ajustement.** 15 231 − 6 200 = 9 031 €, débit 6815, crédit 1512.
+
+= Garantie donnée : Engagement du vendeur de réparer ou de remplacer un bien pendant une période.
+= Coût moyen attendu : Somme des coûts possibles, chacun multiplié par sa probabilité.
+
+!retenir Un bateau, c’est du hasard. Cent vingt bateaux, c’est une statistique. Et un entretien ne se provisionne qu’avec un programme écrit.
+
+# Quand les gens partent | 3
+
+Loïc a commencé ici à vingt ans. Il a tout appris à Kerdoran, puis il a tout appris à Kerdoran II. Un jour, il partira à la retraite avec une prime et une montre. « Ça se compte ? » demande Yann. « La prime, oui, répond Gwen. La montre, on verra. »
 
 ## Le jour où Loïc partira
 
-Loïc, 50 ans, vingt ans de maison, partira dans dix ans avec une indemnité de 18 000 €. Il a 60 % de chances d’être encore là.
+La loi ou la convention collective prévoit une **indemnité de fin de carrière**. Loïc a 50 ans, vingt ans de service. Il partira dans dix ans avec 18 000 €. Il a 60 % de chances d’être encore là.
+
+Cette somme se gagne année après année, pendant trente ans de carrière. Vingt sont déjà faites.
 
 %barres Ce que Kerdoran doit déjà à Loïc : Années faites, 20 sur 30 67 % > Années à venir 33 %
 
-18 000 × 60 % × 20/30 = **7 200 €**. En pratique, on ramène aussi cette somme à sa valeur d’aujourd’hui. Kerdoran peut l’inscrire au compte 1521. C’est la méthode conseillée. Sinon, l’annexe donne le montant.
+18 000 × 60 % × 20/30 = **7 200 €**. Dans la réalité, on ajoute les cotisations sociales et l’on ramène la somme à sa valeur d’aujourd’hui.
 
-## Salir d’un coup, ou petit à petit
+| Élément du calcul | Pour Loïc |
+| Indemnité au moment du départ | 18 000 |
+| Chance d’être encore présent | 60 % |
+| Part déjà gagnée | 20/30 |
+| **Engagement** | **7 200** |
 
-| Dommage | Exemple | Provision |
-| Tout de suite | Un portique posé, à démonter un jour | En totalité dès l’installation, en face d’un actif |
-| Petit à petit | Un bassin qui s’encrasse chaque année | Un peu plus chaque année, en charge |
+## Une provision conseillée
 
-? Un ancien salarié menace d’aller au tribunal. Il n’a rien envoyé. L’avocate juge sa demande sans fondement. Que fait Gwen ?
-+ Aucune provision
-~ Une provision de la moitié
-~ Une provision complète, par prudence
-> La prudence n’est pas la peur. Sans sortie probable, pas de provision. Trop provisionner fausse les comptes autant que pas assez.
+| Choix | Conséquence |
+| **Provisionner**, compte 1521 : méthode de référence | L’engagement est dans les comptes |
+| Ne pas provisionner | L’annexe doit donner le montant |
 
-!retenir Une provision n’est pas une tirelire. C’est une dette qui n’a pas fini de dire son nom.
+L’entreprise qui choisit de provisionner le fait pour **tous** les salariés et ne revient pas en arrière.
+
+%ecriture 31 décembre N | Engagement de retraite envers Loïc
+d 6815 Dotations aux provisions d’exploitation = 7 200
+c 1521 Provisions pour pensions et obligations similaires = 7 200
+
+L’année suivante : 21 ans faits, et 62 % de chances de rester. 18 000 × 62 % × 21/30 = 7 812 €. On ajoute 612 €. Le jour du départ, l’indemnité payée va en charge de personnel, et la provision est reprise.
+
+En IFRS, cette provision est **obligatoire**. C’est une différence souvent demandée.
+
+## La restructuration
+
+Le chantier ferme son atelier de menuiserie. Une **restructuration** est un programme décidé par la direction qui change fortement l’activité ou la façon de travailler. Elle coûte cher. À partir de quand la compter ?
+
+%flux Deux conditions, avant la clôture : Un plan détaillé et approuvé > Une annonce aux personnes concernées, ou un début d’exécution > Une obligation naît
+
+Avant l’annonce, la direction peut encore changer d’avis. Après, les salariés **s’attendent** à la fermeture : c’est une obligation implicite.
+
+| Le plan dit | Qui ? Où ? Combien ? Quand ? |
+| Activité concernée | La menuiserie |
+| Site | Lorient, bâtiment C |
+| Personnes | Six menuisiers |
+| Dépenses | Un tableau chiffré |
+| Date | Avant le 30 juin |
+
+## Que met-on dans la provision ?
+
+Seulement les dépenses **nécessaires** à la fermeture, et qui ne serviront plus à rien ensuite.
+
+| Dépense prévue | Montant | Provision ? | Raison |
+| Indemnités de licenciement | 120 000 | Oui | Directement liée |
+| Rupture du bail de l’atelier | 18 000 | Oui | Directement liée |
+| Formation des salariés qui restent | 9 000 | Non | Servira à l’avenir |
+| Déménagement des machines gardées | 15 000 | Non | Servira à l’avenir |
+| Pertes de l’atelier d’ici juin | 40 000 | Non | Une perte future n’est pas une obligation |
+| **Provision** | **138 000** | | |
+
+%ecriture 31 décembre N | Fermeture de la menuiserie, annoncée le 10 décembre
+d 6815 Dotations aux provisions d’exploitation = 138 000
+c 1522 Provisions pour restructurations = 138 000
+
+Attention : si la fermeture est un événement majeur et inhabituel, la dotation peut passer en exceptionnel, compte 6875. On examine aussi les machines de l’atelier : une fermeture est un indice de **dépréciation**.
+
+## Les autres promesses aux salariés
+
+| Promesse | Traitement au 31 décembre |
+| Congés gagnés et pas encore pris | Charge à payer, 4282 : le droit est certain |
+| Prime de l’année, payée en mars | Charge à payer, 4286 |
+| Médaille du travail, prime dans dix ans | Provision, même en cas de choix contraire pour les retraites |
+| Procès aux prud’hommes | Provision 1511, si la perte est probable |
+
+? Le conseil vote le plan de fermeture le 15 décembre. Une réunion informe les salariés le 8 janvier. Provision au 31 décembre ?
++ Non, car l’annonce est arrivée après la clôture
+~ Oui, car le conseil a voté avant
+~ Oui, pour la moitié
+> Au 31 décembre, personne n’attendait encore la fermeture. L’annexe signale l’événement s’il est important.
+
+?! Une société compte trois salariés. Anna : indemnité prévue 24 000 €, 12 ans faits sur 40, 30 % de chances de rester. Bruno : 15 000 €, 25 ans sur 30, 80 %. Chloé : 20 000 €, 5 ans sur 42, 15 %. Calculez l’engagement total. La provision existante est de 11 500 €. Passez l’écriture.
+> **Anna.** 24 000 × 30 % × 12/40 = 2 160 €.
+> **Bruno.** 15 000 × 80 % × 25/30 = 10 000 €.
+> **Chloé.** 20 000 × 15 % × 5/42 = 357,14 €.
+> **Total.** 12 517,14 €. Ajustement : 1 017,14 €.
+> %ecriture 31 décembre | Engagements de retraite
+> d 6815 Dotations aux provisions d’exploitation = 1 017,14
+> c 1521 Provisions pour pensions et obligations similaires = 1 017,14
+> **À remarquer.** Bruno pèse 80 % du total. Plus le départ approche, plus la dette est réelle.
+
+= Indemnité de fin de carrière : Somme versée au salarié qui part à la retraite.
+= Restructuration : Programme qui modifie fortement l’activité d’une entreprise ou sa façon de fonctionner.
+= Engagement de retraite : Part des indemnités futures que les salariés ont déjà gagnée par leur travail.
+
+!retenir Retraite : ce qui est déjà gagné. Restructuration : un plan détaillé et annoncé, sans les dépenses qui serviront demain.
+
+# Le dollar et le contrat qui tourne mal | 3
+
+Le 31 décembre à midi, Yann regarde le cours du dollar comme d’autres regardent la météo. Kerdoran a vendu un bateau à Boston, payé en mars. D’ici là, le dollar peut monter, descendre, ou faire les deux avant le déjeuner.
+
+## Une créance en dollars à la clôture
+
+Vente du 15 octobre : 100 000 $ à 0,92 €. Créance : 92 000 €. Au 31 décembre, le dollar vaut 0,88 €. La créance ne vaut plus que 88 000 €.
+
+On suit toujours **deux** temps : mettre la créance à jour, puis juger le risque.
+
+%ecriture 31 décembre | Mise à jour de la créance en dollars
+d 476 Différences de conversion, actif = 4 000
+c 411 Clients = 4 000
+
+%ecriture 31 décembre | Perte de change probable
+d 6815 Dotations aux provisions d’exploitation = 4 000
+c 1515 Provisions pour pertes de change = 4 000
+
+Le compte 476 n’est ni une charge, ni un vrai actif. C’est une **salle d’attente**.
+
+| Situation | Compte | Provision ? |
+| Créance, la devise baisse | 476, perte probable | Oui |
+| Créance, la devise monte | 477, gain probable | Non |
+| Dette, la devise monte | 476, perte probable | Oui |
+| Dette, la devise baisse | 477, gain probable | Non |
+
+Pour un **emprunt** ou un prêt en devises, la dotation est financière : 6865 au lieu de 6815.
+
+## Au jour du paiement
+
+Au 1er janvier, on **contre-passe** l’écart de conversion : la créance revient à 92 000 €. Le 15 mars, le client paie. Le dollar vaut 0,89 €.
+
+%ecriture 1er janvier | Annulation de l’écart de conversion
+d 411 Clients = 4 000
+c 476 Différences de conversion, actif = 4 000
+
+%ecriture 15 mars | Encaissement de 100 000 $ à 0,89 €
+d 512 Banques = 89 000
+d 656 Pertes de change sur créances et dettes commerciales = 3 000
+c 411 Clients = 92 000
+
+%ecriture 15 mars | La provision a fini son travail
+d 1515 Provisions pour pertes de change = 4 000
+c 7815 Reprises sur provisions d’exploitation = 4 000
+
+## Quand les risques se compensent vraiment
+
+Kerdoran doit aussi 60 000 $ à un fournisseur américain, payables le même mois. Dette inscrite à 0,93 €. Le dollar à 0,88 € fait gagner 60 000 × 0,05 = 3 000 €.
+
+En général, on ne compense pas. Mais ici, les deux opérations sont dans la **même devise**, avec des échéances **proches**. La règle permet de calculer une **position globale de change** : perte 4 000 €, gain 3 000 €. La provision peut être limitée à 1 000 €. Les comptes 476 et 477, eux, montrent toujours les deux montants entiers.
+
+## La couverture
+
+Une entreprise peut acheter à l’avance ses dollars à un prix fixé avec la banque. Si une créance est **couverte** de cette façon, elle ne risque plus rien : pas de provision pour la part couverte.
+
+!exemple [Le parapluie] Se couvrir, c’est acheter un parapluie. Il a un prix. Mais ensuite, on ne provisionne pas la pluie.
+
+## Le contrat qui coûte plus qu’il ne rapporte
+
+Kerdoran a promis de livrer vingt mâts à 3 000 €. Le carbone a flambé : chaque mât coûtera 3 400 €. Le contrat est signé, il faut livrer. La perte est donc certaine ou presque : 20 × 400 = 8 000 €.
+
+%ecriture 31 décembre | Perte sur le contrat des mâts
+d 6815 Dotations aux provisions d’exploitation = 8 000
+c 1516 Provisions pour pertes sur contrats = 8 000
+
+Si des mâts sont déjà en stock, on **déprécie** d’abord ce stock. La provision ne couvre que les mâts qui restent à fabriquer. Et si une pénalité de 5 000 € permet de renoncer au contrat, on retient la solution la moins chère : 5 000 €.
+
+## Tableau des provisions, vue d’ensemble
+
+| Compte | Provision | Dotation |
+| 1511 | Litiges | 6815 |
+| 1512 | Garanties données aux clients | 6815 |
+| 1514 | Amendes et pénalités | 6815 |
+| 1515 | Pertes de change | 6815, ou 6865 pour un prêt ou un emprunt |
+| 1516 | Pertes sur contrats | 6815 |
+| 1521 | Pensions et retraites | 6815 |
+| 1522 | Restructurations | 6815, ou 6875 si exceptionnel |
+| 1525 | Gros entretien | 6815 |
+| 1526 | Remise en état | 6815, ou un actif si le dommage est immédiat |
+
+? Une dette de 50 000 $ est inscrite à 0,90 €. Au 31 décembre, le dollar vaut 0,86 €. Que fait-on ?
++ On inscrit 2 000 € au compte 477, sans produit ni provision
+~ On inscrit un produit de 2 000 €
+~ On inscrit une provision de 2 000 €
+> Gain probable : on le montre au bilan, on ne le met pas dans le résultat.
+
+?! Un importateur a, au 31 décembre, une créance de 80 000 $ inscrite à 0,91 €, une dette de 30 000 $ inscrite à 0,89 €, à échéance proche, et un emprunt de 200 000 $ inscrit à 0,84 €, à rembourser dans quatre ans. Le dollar vaut 0,87 €. Calculez les écarts, puis les provisions. L’entreprise utilise la position globale quand c’est permis.
+> **Créance.** 80 000 × (0,91 − 0,87) = 3 200 € de perte probable.
+> **Dette.** 30 000 × (0,89 − 0,87) = 600 € de gain probable.
+> **Emprunt.** 200 000 × (0,87 − 0,84) = 6 000 € de perte probable.
+> **Provision commerciale.** Échéances proches, même devise : 3 200 − 600 = 2 600 €. Débit 6815, crédit 1515.
+> **Provision financière.** L’emprunt a une échéance lointaine. On ne le mélange pas : 6 000 €. Débit 6865, crédit 1515.
+
+= Différence de conversion : Écart entre la valeur d’une créance ou d’une dette en devises et sa valeur au cours de clôture.
+= Position globale de change : Compensation permise entre gains et pertes d’une même devise, à échéances proches.
+= Couverture de change : Contrat qui fixe à l’avance le cours d’une devise.
+= Contrat déficitaire : Contrat signé dont les coûts dépasseront le prix.
+
+!retenir D’abord on met à jour, ensuite on juge. Perte probable : provision. Gain probable : silence au 477.
+
+# Les engagements qui ne se voient pas | 3
+
+M. Tanguy lit le bilan, hoche la tête, puis pose une question toute simple : « À qui avez-vous promis quelque chose, sans me le dire ? » Soizic regarde le plafond. Gwen sort un dossier rouge.
+
+## Tout ne tient pas dans un bilan
+
+Certaines promesses ne coûtent rien aujourd’hui. Elles pourraient coûter très cher demain. Ce ne sont pas des dettes. On les appelle des **engagements hors bilan**. Ils vont dans l’annexe.
+
+| Engagement **donné** | Engagement **reçu** |
+| Caution pour l’emprunt d’une filiale | Caution d’une banque qui garantit un client |
+| Hypothèque sur le hangar | Crédit accordé, pas encore utilisé |
+| Commande ferme d’une grue | Commande ferme d’un client |
+| Redevances de crédit-bail restantes | Clause de réserve de propriété en sa faveur |
+| Effets escomptés, pas encore échus | |
+
+## Passif éventuel ou engagement ?
+
+| | Passif éventuel | Engagement donné |
+| Origine | Un événement passé, comme un accident | Un contrat signé |
+| Ce qui manque | La certitude ou la mesure | Le fait qui déclenche le paiement |
+| Exemple | Procès à l’issue très incertaine | Caution d’une filiale qui paie bien |
+
+Les deux finissent dans l’annexe. Et les deux peuvent un jour revenir au bilan.
+
+## La caution, en trois saisons
+
+Kerdoran garantit un emprunt de 200 000 € de Bouées Services.
+
+| Saison | Situation de la filiale | Traitement |
+| Beau temps | Elle paie à l’heure | Annexe : engagement donné de 200 000 € |
+| Nuages | Elle risque de ne plus payer 80 000 € | **Provision** de 80 000 €, et le reste en annexe |
+| Tempête | La banque réclame 80 000 € | **Dette** de 80 000 €, et reprise de la provision |
+
+La promesse n’a pas changé. C’est le ciel qui a changé.
+
+## Ce que l’annexe doit dire
+
+| Information | Exemple |
+| Nature | Caution solidaire |
+| Au profit de qui | Banque de Cornouaille |
+| Montant | 200 000 € |
+| Échéance | 30 juin N+4 |
+| Garantie | Aucune |
+
+Pour les passifs éventuels importants, on décrit l’affaire et, si possible, une estimation. Dans de très rares cas, donner des détails nuirait à l’entreprise, par exemple au milieu d’un procès. On peut alors rester discret, en expliquant pourquoi.
+
+## Suivre sans polluer le bilan
+
+Les comptes de la classe **8** permettent de suivre ces engagements au jour le jour. Ils n’entrent ni dans le bilan, ni dans le résultat.
+
+## Classer les dettes par échéance
+
+L’annexe présente aussi un tableau des dettes, coupé en trois.
+
+| Dette | Total | Un an au plus | Un à cinq ans | Plus de cinq ans |
+| Emprunt obligataire | 1 010 000 | 0 | 1 010 000 | 0 |
+| Emprunt bancaire | 400 000 | 50 000 | 200 000 | 150 000 |
+| Fournisseurs | 180 000 | 180 000 | 0 | 0 |
+| Dettes fiscales et sociales | 95 000 | 95 000 | 0 | 0 |
+| **Total** | **1 685 000** | **325 000** | **1 210 000** | **150 000** |
+
+Le lecteur voit d’un coup ce qui presse. Les dettes garanties par une hypothèque sont signalées à part.
+
+?! Un repreneur étudie les comptes d’une menuiserie. Le bilan affiche 120 000 € de dettes. L’annexe signale : une caution de 90 000 € pour une société sœur « en difficulté », 48 000 € de redevances de crédit-bail restantes, un procès de 60 000 € « dont l’issue ne peut être estimée ». Que lui conseillez-vous ?
+> **Dette réelle probable.** 120 000 + 48 000 = 168 000 €, car le crédit-bail devra être payé.
+> **La caution.** La société sœur va mal. Une provision semble nécessaire : pourquoi n’y en a-t-il pas ? Il faut demander les comptes de cette société.
+> **Le procès.** Risque maximal : 60 000 €. Il faut lire le dossier avec un avocat.
+> **Conclusion.** Dans le pire des cas, l’engagement total atteint 318 000 €, presque trois fois le bilan. Il peut demander au vendeur une garantie ou baisser son prix.
+
+? Une société s’engage par contrat à acheter une grue de 90 000 €, livrée en avril. Au 31 décembre, que montre-t-elle ?
++ Une ligne dans l’annexe
+~ Une dette de 90 000 €
+~ Une provision de 90 000 €
+> La grue n’est pas livrée, rien n’est dû. En payant, elle recevra une grue de même valeur : il n’y a pas de perte.
+
+= Engagement hors bilan : Promesse donnée ou reçue qui peut changer la situation financière sans figurer au bilan.
+= Caution : Promesse de payer à la place d’un autre s’il ne paie pas.
+
+!retenir Le bilan compte ce qui est dû. L’annexe raconte ce qui pourrait l’être. Lisez toujours la seconde avant de signer.
 
 # Emprunter à mille personnes | 3
 
-Kerdoran a besoin d’un million. Au lieu d’une banque, il s’adresse à des centaines de prêteurs : 1 000 obligations de 1 000 €, vendues 985 €, remboursées 1 010 €, à 4 %, sur quatre ans. Départ : 1er avril.
+Kerdoran a besoin d’un million. Au lieu d’une seule banque, il s’adresse à des centaines de prêteurs : 1 000 obligations de 1 000 €, vendues 985 €, remboursées 1 010 €, à 4 %. « On donne moins, on rend plus, et on paie un intérêt en plus ? » s’étonne Yann. « C’est la façon polie de dire : prêtez-nous, s’il vous plaît. »
 
-## Le tableau que tout le monde demande
+## Trois prix pour un seul papier
 
-Chaque année, 250 obligations sont remboursées.
+| Prix | Montant | À quoi il sert |
+| **Valeur nominale** | 1 000 | Calculer l’intérêt |
+| **Prix d’émission** | 985 | Ce que le prêteur verse |
+| **Prix de remboursement** | 1 010 | Ce qu’il recevra à la fin |
 
-| Année | Obligations vivantes | Intérêts | Remboursement | Total payé |
-| 1 | 1 000 | 40 000 | 252 500 | 292 500 |
-| 2 | 750 | 30 000 | 252 500 | 282 500 |
-| 3 | 500 | 20 000 | 252 500 | 272 500 |
-| 4 | 250 | 10 000 | 252 500 | 262 500 |
-| **Total** | | **100 000** | **1 010 000** | **1 110 000** |
+La différence entre les deux derniers est la **prime de remboursement** : 1 010 − 985 = 25 € par obligation, 25 000 € en tout. C’est un intérêt déguisé, payé à la fin.
 
-Kerdoran reçoit 985 000 € et rendra 1 110 000 €. Le vrai coût du million est de **125 000 €** : 100 000 d’intérêts et 25 000 de prime.
+L’emprunt démarre le 1er avril N. Il dure quatre ans et se rembourse **en une seule fois**, à la fin. On dit *in fine*. Frais de la banque : 12 000 €.
 
-## Étaler la prime
+## L’émission
 
-Deux méthodes : la même part chaque année, ou une part plus grosse au début, quand la dette est grande.
+La dette s’inscrit pour ce que l’on **devra rendre** : 1 000 × 1 010 = 1 010 000 €.
 
-| Année | Parts égales | Selon les intérêts |
-| 1 | 6 250 | 10 000 |
-| 2 | 6 250 | 7 500 |
-| 3 | 6 250 | 5 000 |
-| 4 | 6 250 | 2 500 |
-| **Total** | **25 000** | **25 000** |
+%ecriture 1er avril N | Émission de 1 000 obligations
+d 467 Obligataires, versements attendus = 985 000
+d 169 Primes de remboursement des emprunts = 25 000
+c 163 Autres emprunts obligataires = 1 010 000
 
-?! Passez les écritures du premier 31 décembre, avec la méthode selon les intérêts.
-> **Durée.** Du 1er avril au 31 décembre : neuf mois.
-> **Intérêts courus.** 40 000 × 9/12 = 30 000 €. Débit 6611, crédit 1638.
-> **Prime.** 10 000 × 9/12 = 7 500 €. Débit 6861, crédit 169.
-> **Au bilan.** La dette reste à 1 010 000 €. La prime restante est de 17 500 €.
+%ecriture 5 avril N | Argent reçu des obligataires
+d 512 Banques = 985 000
+c 467 Obligataires, versements attendus = 985 000
 
-## Racheter sa propre dette
+%ecriture 5 avril N | Frais d’émission, étalés sur la durée de l’emprunt
+d 481 Frais d’émission des emprunts = 12 000
+c 512 Banques = 12 000
 
-En bourse, l’obligation tombe à 990 €. Kerdoran en rachète 100, puis les annule. Il devait 1 010 € par titre. Il s’en tire avec 990 €.
+Pour les frais, c’est un choix : tout en charge l’année de l’émission, ou étalement par le compte **481**.
 
-| Compte | Débit | Crédit |
-| 163 Emprunts obligataires | 101 000 | |
-| 505 Obligations rachetées | | 99 000 |
-| 7683 Bonis provenant du rachat | | 2 000 |
+## Le tableau de l’emprunt
 
-On sort aussi la part de prime attachée à ces 100 titres.
+| Échéance | Intérêts | Remboursement | Total payé |
+| 1er avril N+1 | 40 000 | 0 | 40 000 |
+| 1er avril N+2 | 40 000 | 0 | 40 000 |
+| 1er avril N+3 | 40 000 | 0 | 40 000 |
+| 1er avril N+4 | 40 000 | 1 010 000 | 1 050 000 |
+| **Total** | **160 000** | **1 010 000** | **1 170 000** |
 
-## Le caméléon
+Kerdoran reçoit 985 000 − 12 000 = 973 000 €. Il paiera 1 170 000 €. Le coût réel de l’argent est donc de **197 000 €** : 160 000 d’intérêts, 25 000 de prime et 12 000 de frais.
 
-Une obligation **convertible** peut devenir une action.
+!attention [L’erreur la plus fréquente] L’intérêt se calcule sur le **nominal** : 1 000 000 × 4 % = 40 000 €. Ni sur 985 000 €, ni sur 1 010 000 €.
 
-?! Une société a émis 2 000 obligations convertibles de 100 €, compte 161. Une obligation donne quatre actions de 20 € de nominal. 1 500 obligations sont converties. Passez l’écriture.
-> **Dette éteinte.** 1 500 × 100 = 150 000 €. Débit 161.
-> **Capital.** 1 500 × 4 × 20 = 120 000 €. Crédit 1013.
-> **Prime.** 150 000 − 120 000 = 30 000 €. Crédit au compte des primes, 104.
-> **Effet.** Pas un euro n’a bougé en banque, mais la société a moins de dettes et plus de capitaux propres.
+## Le premier 31 décembre
 
-? Pourquoi une société préfère-t-elle les obligations à de nouvelles actions ?
+Neuf mois ont passé. Trois coûts à compter.
+
+| Coût | Calcul | Montant |
+| Intérêts courus | 40 000 × 9/12 | 30 000,00 |
+| Part de la prime | 25 000 ÷ 4 × 9/12 | 4 687,50 |
+| Part des frais | 12 000 ÷ 4 × 9/12 | 2 250,00 |
+
+%ecriture 31 décembre N | Neuf mois de coûts de l’emprunt
+d 6611 Intérêts des emprunts et dettes = 30 000
+c 1638 Intérêts courus sur autres emprunts obligataires = 30 000
+d 6861 Dotations aux amortissements des primes de remboursement = 4 687,50
+c 169 Primes de remboursement des emprunts = 4 687,50
+d 6862 Dotations aux amortissements des frais d’émission = 2 250
+c 481 Frais d’émission des emprunts = 2 250
+
+La prime s’étale en **parts égales** sur la durée de l’emprunt. C’est la seule méthode au programme.
+
+## Le premier coupon
+
+%ecriture 1er avril N+1 | Paiement du coupon annuel
+d 1638 Intérêts courus sur autres emprunts obligataires = 30 000
+d 6611 Intérêts des emprunts et dettes = 10 000
+c 512 Banques = 40 000
+
+Neuf mois appartenaient à N, trois mois à N+1.
+
+## La dernière année
+
+| Du 1er janvier au 1er avril N+4 | Calcul | Montant |
+| Intérêts | 40 000 × 3/12 | 10 000,00 |
+| Prime | 6 250 × 3/12 | 1 562,50 |
+| Frais | 3 000 × 3/12 | 750,00 |
+
+%ecriture 1er avril N+4 | Dernier coupon et remboursement
+d 1638 Intérêts courus sur autres emprunts obligataires = 30 000
+d 6611 Intérêts des emprunts et dettes = 10 000
+d 163 Autres emprunts obligataires = 1 010 000
+c 512 Banques = 1 050 000
+
+Contrôle de la prime : 4 687,50 + 3 × 6 250 + 1 562,50 = 25 000 €. Le compte 169 est vide.
+
+## Au bilan
+
+| Au 31 décembre N | Montant |
+| Passif : emprunt obligataire, 163 | 1 010 000 |
+| Passif : intérêts courus, 1638 | 30 000 |
+| Actif : prime de remboursement restante, 169 | 20 312,50 |
+| Actif : frais d’émission restants, 481 | 9 750 |
+
+## Pourquoi des obligations ?
+
+? Pourquoi une société préfère-t-elle parfois les obligations à de nouvelles actions ?
 + Les anciens actionnaires gardent le pouvoir, et l’intérêt réduit l’impôt
 ~ L’argent n’est jamais à rembourser
 ~ Les prêteurs votent à l’assemblée générale
 > Le revers : l’intérêt est dû même les mauvaises années.
 
-!retenir Trois prix, une prime, un tableau. Et l’intérêt se calcule toujours sur le nominal qui reste à rembourser.
+?! Le 1er octobre N, une société émet 5 000 obligations de 200 €, vendues 199 €, remboursées 203 €, à 3,6 %, sur cinq ans, en une fois. Frais : 15 000 €, passés en charge. Passez l’émission et les écritures du 31 décembre N.
+> **Prime.** 5 000 × 4 = 20 000 €. **Dette.** 1 015 000 €. **Reçu.** 995 000 €.
+> %ecriture 1er octobre N | Émission
+> d 512 Banques = 995 000
+> d 169 Primes de remboursement des emprunts = 20 000
+> c 163 Autres emprunts obligataires = 1 015 000
+> d 627 Services bancaires, commissions = 15 000
+> c 512 Banques = 15 000
+> **Intérêts courus.** 1 000 000 × 3,6 % × 3/12 = 9 000 €. **Prime.** 20 000 ÷ 5 × 3/12 = 1 000 €.
+> %ecriture 31 décembre N | Intérêts et prime
+> d 6611 Intérêts des emprunts et dettes = 9 000
+> c 1638 Intérêts courus sur autres emprunts obligataires = 9 000
+> d 6861 Dotations aux amortissements des primes de remboursement = 1 000
+> c 169 Primes de remboursement des emprunts = 1 000
+
+= Emprunt obligataire : Emprunt divisé en titres identiques, vendus à de nombreux prêteurs.
+= Prime de remboursement : Différence entre le prix de remboursement et le prix d’émission d’une obligation.
+= Remboursement in fine : Remboursement de tout le capital en une seule fois, à la dernière échéance.
+= Frais d’émission : Commissions et honoraires payés pour lancer un emprunt.
+
+!retenir On doit le prix de remboursement, on paie l’intérêt sur le nominal, on étale la prime en parts égales.
+
+# Racheter sa propre dette | 3
+
+En bourse, les taux ont monté. L’obligation Kerdoran tombe à 990 €. Soizic flaire l’affaire : « On doit 1 010 € par papier. On peut les racheter 990. Où est le piège ? » Il n’y en a pas. Mais il y a trois comptes à ne pas oublier.
+
+## Pourquoi le cours bouge
+
+Une obligation à 4 % attire moins quand les nouvelles rapportent 5 %. Pour la vendre, il faut baisser son prix. C’est mécanique : quand les taux **montent**, le cours des anciennes obligations **baisse**.
+
+## Le rachat
+
+Le 1er juillet N+2, Kerdoran rachète en bourse 100 obligations à 990 €, plus trois mois de coupon couru : 1 000 × 4 % × 3/12 = 10 € par titre.
+
+%ecriture 1er juillet N+2 | Rachat de 100 obligations émises par nous
+d 505 Obligations et bons émis par la société et rachetés par elle = 99 000
+d 6611 Intérêts des emprunts et dettes = 1 000
+c 512 Banques = 100 000
+
+Tant qu’elles ne sont pas annulées, ces obligations restent à l’actif, au compte **505**. On peut les revendre. À la clôture, on les évalue comme des titres de placement.
+
+## L’annulation
+
+Kerdoran décide de les détruire. Une dette de 101 000 € disparaît contre des titres payés 99 000 €. L’écart est un **boni**.
+
+%ecriture 1er juillet N+2 | Annulation des 100 obligations
+d 163 Autres emprunts obligataires = 101 000
+c 505 Obligations et bons émis par la société et rachetés par elle = 99 000
+c 7683 Bonis provenant du rachat d’obligations émises = 2 000
+
+Si le rachat avait coûté plus que la dette, l’écart serait un **mali**, compte 6683.
+
+## Les deux passagers clandestins
+
+La prime et les frais de ces 100 obligations dorment encore à l’actif. Ils n’ont plus rien à y faire.
+
+| | Prime | Frais |
+| Pour 100 obligations, au départ | 2 500,00 | 1 200,00 |
+| Déjà étalé : du 1er avril N au 1er juillet N+2, 27 mois sur 48 | 1 406,25 | 675,00 |
+| **Reste à sortir** | **1 093,75** | **525,00** |
+
+%ecriture 1er juillet N+2 | Prime et frais attachés aux titres annulés
+d 6861 Dotations aux amortissements des primes de remboursement = 1 093,75
+c 169 Primes de remboursement des emprunts = 1 093,75
+d 6862 Dotations aux amortissements des frais d’émission = 525
+c 481 Frais d’émission des emprunts = 525
+
+Le vrai gain de Soizic n’est donc pas de 2 000 €, mais de 2 000 − 1 093,75 − 525 = **381,25 €**. Plus les intérêts économisés jusqu’à la fin : 100 × 40 € par an.
+
+## La suite de l’emprunt
+
+Il reste 900 obligations.
+
+| Élément | Avant | Après |
+| Dette | 1 010 000 | 909 000 |
+| Coupon annuel | 40 000 | 36 000 |
+| Dotation annuelle de prime | 6 250 | 5 625 |
+| Dotation annuelle de frais | 3 000 | 2 700 |
+
+Oublier de changer ces montants est l’erreur classique de la deuxième moitié du dossier.
+
+## Garder ou annuler ?
+
+%matrice Que faire des obligations rachetées ? : On veut réduire la dette = Les annuler, la dette baisse > On pense les revendre plus cher = Les garder au compte 505 > Leur cours baisse encore à la clôture = Déprécier les titres gardés > On les revend au-dessus du prix payé = Un boni, compte 7683
+
+## Pour aller plus loin
+
+Il existe des obligations plus bavardes : **convertibles** en actions, à coupon unique, avec des bons. Elles ne sont plus au programme de cette unité. Retenez seulement l’idée de la plus célèbre : le prêteur accepte un intérêt plus faible, parce qu’il peut échanger sa créance contre des actions si la société réussit. La dette devient alors du capital et une prime, comme dans la compensation de créance.
+
+? Une société rachète et annule 50 obligations remboursables à 105 €, pour 103 € chacune. La prime non étalée est de 1,50 € par titre. Quel est l’effet total sur le résultat ?
++ + 25 €
+~ + 100 €
+~ − 75 €
+> Boni : 50 × 2 = 100 €. Prime à sortir : 75 €. Reste 25 €.
+
+?! Reprenez l’emprunt de la fin du chapitre précédent : 5 000 obligations de 200 €, émises à 199 €, remboursées à 203 €, à 3,6 %, sur cinq ans depuis le 1er octobre N. Le 1er avril N+2, la société rachète 400 titres à 201 €, plus le coupon couru, et les annule. Passez les écritures.
+> **Coupon couru.** Six mois depuis le 1er octobre N+1 : 200 × 3,6 % × 6/12 = 3,60 € par titre, 1 440 € en tout. Dont trois mois déjà comptés au 31 décembre N+1 : 720 €.
+> **Dette éteinte.** 400 × 203 = 81 200 €. **Prix payé.** 80 400 €. **Boni.** 800 €.
+> **Prime.** 400 × 4 = 1 600 € au départ. Écoulé : 18 mois sur 60. Reste : 1 600 × 42/60 = 1 120 €.
+> %ecriture 1er avril N+2 | Rachat et annulation de 400 obligations
+> d 505 Obligations émises et rachetées = 80 400
+> d 1638 Intérêts courus sur autres emprunts obligataires = 720
+> d 6611 Intérêts des emprunts et dettes = 720
+> c 512 Banques = 81 840
+> d 163 Autres emprunts obligataires = 81 200
+> c 505 Obligations émises et rachetées = 80 400
+> c 7683 Bonis provenant du rachat d’obligations émises = 800
+> d 6861 Dotations aux amortissements des primes de remboursement = 1 120
+> c 169 Primes de remboursement des emprunts = 1 120
+> **Effet.** 800 − 1 120 = − 320 €. Le boni était une illusion : la société paie en fait un peu pour se libérer.
+
+= Boni de rachat : Gain réalisé quand une société rachète sa dette ou ses actions moins cher que leur montant inscrit.
+= Obligation convertible : Obligation que son propriétaire peut échanger contre des actions.
+
+!retenir Dette, titre, boni. Puis la prime, puis les frais. Et le tableau de l’emprunt se recalcule pour les titres qui restent.
+
+# Quand une vente devient une vente | 4
+
+Le 28 décembre, Soizic débouche une bouteille : « Cent gilets vendus ! » Gwen demande : « Livrés ? » Non. « Payés ? » Oui. « Alors remets le bouchon. » Une vente ne se compte ni au moment du sourire, ni au moment du chèque.
+
+## Le principe, en une phrase
+
+Un produit entre dans l’année où il est **gagné**. Une règle toute neuve, applicable aux exercices ouverts depuis le **1er janvier 2027**, précise quand.
+
+| Ce que l’on vend | On compte la vente… |
+| Un **bien** | À la **livraison**, quand le client en prend le contrôle |
+| Un **service** en une fois | Quand il est **rendu** |
+| Un service **continu**, comme un abonnement | Au fil du temps, en parts égales |
+| Un service en **étapes** | Au fur et à mesure de la réalisation |
+
+%flux Ce qui ne décide jamais seul : La signature du devis > La commande > La facture > Le paiement > La livraison, voilà le moment
+
+## Quatre décalages à la clôture
+
+| Au 31 décembre | Compte |
+| Facturé, mais **pas livré** | Débit 70, crédit **487** Produits constatés d’avance |
+| Livré, mais **pas facturé** | Débit **4181**, crédit 70 et 44587 |
+| Encaissé avant toute livraison | Crédit **4191**, avance reçue |
+| Remise promise au client, pas encore versée | Débit 709, crédit **4198** |
+
+Les cent gilets, 12 000 € hors taxes, ont été facturés le 28 décembre et partiront le 4 janvier.
+
+%ecriture 31 décembre | Gilets facturés, livrés en janvier
+d 707 Ventes de marchandises = 12 000
+c 487 Produits constatés d’avance = 12 000
+
+%ecriture 1er janvier | La vente rejoint son année
+d 487 Produits constatés d’avance = 12 000
+c 707 Ventes de marchandises = 12 000
+
+Et les gilets eux-mêmes ? Ils sont encore dans le hangar : on les compte dans le **stock** final. Oublier la moitié du raisonnement gonfle ou écrase la marge.
+
+## À qui est le bateau pendant le voyage ?
+
+Le contrat dit à quel moment le client prend le contrôle.
+
+| Le contrat dit | Livraison le | Vente comptée |
+| « Départ chantier » : le client vient chercher | 29 décembre | En décembre |
+| « Rendu à Oslo », arrivée le 6 janvier | 6 janvier | En janvier |
+| « Après essai en mer réussi », essai le 10 janvier | 10 janvier | En janvier |
+
+## Trois situations qui trompent
+
+**La vente à l’essai.** Le client garde un moteur deux semaines avant de décider. Pas de vente avant son accord ou la fin du délai.
+
+**Le dépôt-vente.** Kerdoran confie six barques à un revendeur. Elles ne sont pas vendues. La vente naît quand le revendeur trouve un client.
+
+**L’intermédiaire.** La boutique Au Cordage vend des billets de croisière pour une compagnie. Le client paie 200 €, la boutique garde 20 €. Son chiffre d’affaires est de **20 €**, sa commission. Le reste passe par un compte de tiers.
+
+!exemple [La tentation du chiffre d’affaires] En comptant les billets entiers, la boutique afficherait dix fois plus de ventes pour le même bénéfice. Un banquier pressé serait impressionné. Un commissaire aux comptes, beaucoup moins.
+
+## Les services qui durent
+
+Le 1er octobre, Kerdoran vend un contrat de surveillance de bateaux : 3 600 € pour douze mois. Trois mois sont rendus au 31 décembre.
+
+%ecriture 31 décembre | Neuf mois de surveillance encore à rendre
+d 706 Prestations de services = 2 700
+c 487 Produits constatés d’avance = 2 700
+
+Le rythme régulier est la règle. Une autre répartition est possible si le service se consomme vraiment autrement, par exemple une révision prévue seulement au printemps.
+
+? Une école de voile encaisse le 15 décembre 9 000 € pour des stages de juillet. Quel chiffre d’affaires en décembre ?
++ 0 €
+~ 9 000 €
+~ 750 €
+> Le service sera rendu en juillet. L’argent est une avance reçue ou un produit constaté d’avance.
+
+?! Au 31 décembre, quatre ventes de Kerdoran. A : un treuil de 8 000 €, livré le 30 décembre, facturé le 5 janvier. B : une barque de 16 000 €, facturée et payée le 20 décembre, que le client laisse au chantier « jusqu’au printemps », à sa demande, à l’abri et marquée à son nom. C : un moteur à 5 000 €, envoyé le 27 décembre, à l’essai jusqu’au 15 janvier. D : une ristourne de 3 % promise à un client qui a acheté pour 200 000 € dans l’année. Que faut-il passer ?
+> **A.** Livré : la vente est de décembre.
+> %ecriture 31 décembre | Treuil livré, facture à établir
+> d 4181 Clients, factures à établir = 9 600
+> c 701 Ventes de produits finis = 8 000
+> c 44587 TVA sur factures à établir = 1 600
+> **B.** Le client a demandé à laisser sa barque. Elle est identifiée, prête et il en dispose : la vente est faite. La barque ne compte plus dans le stock de Kerdoran.
+> **C.** Pas de vente. Le moteur reste dans le stock, même s’il est chez le client.
+> **D.** 6 000 € de ristourne : débit 709, crédit 4198, avec la TVA.
+
+= Fait générateur d’une vente : Événement qui permet de compter le produit : livraison du bien ou réalisation du service.
+= Avance reçue : Somme payée par un client avant la livraison.
+= Mandataire : Personne qui vend pour le compte d’un autre et reçoit une commission.
+
+!retenir Le client l’a-t-il entre les mains ? Le service est-il rendu ? Si oui, comptez. Sinon, attendez.
+
+# Un prix, trois promesses | 4
+
+Un client signe pour 126 000 € : un petit bateau, une journée de formation et deux ans d’entretien. Une seule facture, un seul paiement. Yann veut tout compter en octobre. « Tu as déjà donné deux ans d’entretien, toi ? » demande Gwen.
+
+## Séparer les promesses
+
+Quand un prix unique couvre plusieurs choses, on cherche combien de **promesses distinctes** il contient. Une promesse est distincte si le client pourrait en profiter seule.
+
+%flux Le chemin du prix unique : Lister les promesses > Donner à chacune son prix habituel > Répartir la remise > Compter chaque part à son moment
+
+Séparément, le client aurait payé :
+
+| Promesse | Prix séparé | Part de la remise | Prix retenu | Quand ? |
+| Bateau | 120 000 | × 90 % | 108 000 | À la livraison |
+| Formation | 4 000 | × 90 % | 3 600 | Le jour donné |
+| Entretien, 24 mois | 16 000 | × 90 % | 14 400 | Chaque mois |
+| **Total** | **140 000** | | **126 000** | |
+
+126 000 ÷ 140 000 = 90 %. La remise se partage comme le reste.
+
+?! Le bateau et la formation sont livrés le 1er octobre 2027. L’entretien commence le même jour. Quelle vente compter en 2027 ? Passez les écritures.
+> **Livré.** Bateau et formation : 111 600 €.
+> **Au fil du temps.** Entretien : 14 400 × 3/24 = 1 800 €.
+> **Total 2027.** 113 400 €. Le reste, 12 600 €, attend.
+> %ecriture 1er octobre 2027 | Facture globale
+> d 411 Clients = 151 200
+> c 701 Ventes de produits finis = 108 000
+> c 706 Prestations de services = 18 000
+> c 44571 TVA collectée = 25 200
+> %ecriture 31 décembre 2027 | Vingt et un mois d’entretien à rendre
+> d 706 Prestations de services = 12 600
+> c 487 Produits constatés d’avance = 12 600
+
+Quand les promesses sont si mêlées qu’on ne peut pas les séparer, on compte le tout au rythme de la plus importante.
+
+## Les points de fidélité
+
+La boutique Au Cordage donne à chaque client un bon égal à 5 % de son achat, valable l’an prochain. Ventes de l’année : 300 000 €. En général, 60 % des bons sont utilisés.
+
+Un client qui reçoit un bon a payé **deux** choses : sa corde, et une petite réduction future. On retire donc de la vente la valeur probable du bon : 300 000 × 5 % × 60 % = **9 000 €**.
+
+%ecriture 31 décembre | Bons de fidélité donnés et probablement utilisés
+d 707 Ventes de marchandises = 9 000
+c 487 Produits constatés d’avance = 9 000
+
+C’est la méthode de **référence**. L’autre choix est une provision, pour le **coût** de l’avantage. Si l’an prochain les bons utilisés ne valent que 7 500 €, cette somme revient en ventes. Le reste aussi, quand les bons ont expiré.
+
+| | Produit constaté d’avance | Provision |
+| Ce que l’on mesure | Le prix de l’avantage | Son coût |
+| Effet | Vente plus basse | Charge en plus |
+| Compte | 487 | 1518 |
+
+## Le droit de changer d’avis
+
+Un client peut rendre son annexe gonflable pendant trente jours. En décembre, Kerdoran en vend cent : prix 900 €, coût 600 €. D’habitude, trois reviennent, et leur remise en état coûte 50 € chacune.
+
+? Que fait-on des cent ventes ?
++ On compte les cent ventes, et l’on provisionne la perte probable sur trois retours
+~ On ne compte aucune vente avant trente jours
+~ On compte tout et l’on ne prévoit rien
+> Le droit de retour n’empêche pas la vente. Il crée un risque que l’on sait chiffrer.
+
+- Marge perdue par retour : 900 − 600 = 300 €.
+- Remise en état : 50 €.
+- Provision : 3 × 350 = **1 050 €**.
+
+%ecriture 31 décembre | Retours probables en janvier
+d 6815 Dotations aux provisions d’exploitation = 1 050
+c 1518 Autres provisions pour risques = 1 050
+
+Si l’entreprise lance un produit nouveau et n’a aucune idée du nombre de retours, elle attend la fin du délai.
+
+## Les rabais cachés
+
+| Cadeau | Traitement |
+| « Un gilet offert pour un bateau acheté » | Le gilet est vendu avec le bateau. Son coût passe en charge le même jour |
+| « 10 % sur votre prochain achat, valable un mois » | Produit constaté d’avance, si l’usage est probable et l’avantage important |
+| « Remise de 2 % si vous payez en huit jours » | Escompte : charge financière, 665, quand le client l’utilise |
+| « Satisfait ou remboursé pendant un an » | Provision, d’après l’expérience |
+
+?! Un loueur vend 40 vélos à assistance pour 2 000 € chacun, avec un antivol et une révision gratuite au bout d’un an. Vendus seuls : vélo 1 960 €, antivol 60 €, révision 80 €. Toutes les livraisons ont lieu en novembre. Calculez la vente de l’année.
+> **Prix séparés.** 1 960 + 60 + 80 = 2 100 €. Rapport : 2 000 ÷ 2 100 = 95,24 %.
+> **Révision.** 80 × 2 000 ÷ 2 100 = 76,19 € par vélo.
+> **Pour 40 vélos.** 3 047,62 € à reporter.
+> **Vente de l’année.** 80 000 − 3 047,62 = 76 952,38 €. L’antivol, livré avec le vélo, est compté tout de suite.
+
+= Offre multiple : Contrat qui réunit plusieurs biens ou services distincts pour un prix global.
+= Avantage de fidélité : Réduction ou cadeau promis au client pour un achat futur.
+= Droit de retour : Possibilité pour le client de rendre le bien et d’être remboursé.
+
+!retenir Une facture peut cacher plusieurs ventes. Chacune a son prix, et chacune a son jour.
 
 # Trois hivers pour un chalutier | 4
 
 Un armateur commande un chalutier : 2 400 000 €. Trois hivers de travail, une seule signature. Si l’on attend la mise à l’eau pour compter le bénéfice, Soizic mangera des pâtes pendant deux ans.
+
+## Un contrat à long terme
+
+Un **contrat à long terme** porte sur la construction d’un bien ou d’un ensemble de services, souvent complexe et **unique**, dont l’exécution s’étend sur au moins **deux exercices**.
+
+Vendre des barques identiques en série n’en est pas un, même si l’atelier met quatorze mois.
+
+## Deux méthodes
+
+| | À l’**avancement** | À l’**achèvement** |
+| La vente | Chaque année, selon le travail fait | Le dernier jour, en entier |
+| Le bénéfice | Au fur et à mesure | À la fin |
+| Pendant le chantier | Des ventes et des charges | Un stock de travaux en cours |
+| Avantage | L’image de chaque année est juste | Simple et prudent |
+
+L’avancement est la méthode de **référence**. L’entreprise l’applique alors à tous ses contrats longs.
+
+Trois choses doivent être mesurables de façon fiable : le **total des produits**, le **total des coûts** et le **degré d’avancement**. Il faut donc un bon suivi des chantiers.
+
+## Mesurer l’avancement
+
+| Mesure | Exemple |
+| Par les **coûts** | Coûts déjà engagés ÷ coût total estimé |
+| Par une **mesure physique** | Mètres de coque posés et acceptés |
+
+!attention [Du bois dans la cour n’est pas du travail fait] Les matières livrées mais pas encore utilisées ne comptent pas dans les coûts engagés. Sinon, il suffirait d’acheter beaucoup de bois en décembre pour gagner de l’argent.
 
 ## Le chantier qui se passe bien
 
@@ -7015,16 +11213,79 @@ Un armateur commande un chalutier : 2 400 000 €. Trois hivers de travail, une 
 | Coûts de l’année | 500 000 | 970 000 | 660 000 |
 | **Bénéfice** | **100 000** | **110 000** | **60 000** |
 
-Contrôle : 2 400 000 − 2 130 000 = 270 000 €. Et 100 + 110 + 60 = 270.
+La recette tient en deux gestes : calculer le **cumul** avec les estimations du jour, puis retirer ce qui a **déjà été compté**. On ne corrige pas les années passées.
 
-?! En année 1, l’armateur a reçu 700 000 € de factures. À la fin de l’année 2, 1 500 000 € au total. Quels ajustements ?
-> **Fin de l’année 1.** Facturé 700 000, gagné 600 000. Trop facturé : 100 000 € en produits constatés d’avance, compte 487.
-> **Fin de l’année 2.** Facturé 1 500 000, gagné 1 680 000. Il manque 180 000 € : compte 4181, plus la TVA.
-> **L’idée.** Les factures suivent le calendrier du contrat. Le bénéfice suit le travail.
+Contrôle : 2 400 000 − 2 130 000 = 270 000 €. Et 100 000 + 110 000 + 60 000 = 270 000 €.
 
-## Le chantier qui tourne mal
+## Facturé n’est pas gagné
 
-Une vedette est vendue 900 000 €. En année 1, on prévoit 800 000 € de coûts, et 240 000 € sont dépensés. En année 2, le prix du bois explose : le coût total passe à 960 000 €, dont 576 000 € dépensés.
+Les factures suivent le calendrier du contrat. Le bénéfice suit le travail. Il faut donc un ajustement à chaque clôture.
+
+| | Année 1 | Année 2 | Année 3 |
+| Facturé, cumul | 700 000 | 1 500 000 | 2 400 000 |
+| Gagné, cumul | 600 000 | 1 680 000 | 2 400 000 |
+| Écart | 100 000 de trop | 180 000 manquants | 0 |
+
+%ecriture 31 décembre, année 1 | Trop facturé
+d 704 Travaux = 100 000
+c 487 Produits constatés d’avance = 100 000
+
+%ecriture 1er janvier, année 2 | Reprise de l’avance
+d 487 Produits constatés d’avance = 100 000
+c 704 Travaux = 100 000
+
+%ecriture 31 décembre, année 2 | Pas assez facturé
+d 4181 Clients, factures à établir = 216 000
+c 704 Travaux = 180 000
+c 44587 TVA sur factures à établir = 36 000
+
+Contrôle du compte 704 en année 2 : factures 800 000 + reprise 100 000 + complément 180 000 = 1 080 000 €. C’est bien la vente de l’année.
+
+## Quand on ne sait pas mesurer
+
+Au début d’un chantier très nouveau, le résultat final est parfois impossible à estimer. On compte alors une vente **égale aux coûts** de l’année, si l’on pense les récupérer. Bénéfice : zéro. Dès que l’on voit clair, on passe au calcul normal.
+
+## Le même chalutier, à l’achèvement
+
+%ecriture 31 décembre, année 1 | Travaux en cours, méthode à l’achèvement
+d 335 Travaux en cours = 500 000
+c 713 Variation des en-cours de production = 500 000
+
+| | Année 1 | Année 2 | Année 3 |
+| Vente | 0 | 0 | 2 400 000 |
+| Coûts de l’année | 500 000 | 970 000 | 660 000 |
+| Variation des travaux en cours | + 500 000 | + 970 000 | − 1 470 000 |
+| **Bénéfice** | **0** | **0** | **270 000** |
+
+Les factures déjà envoyées attendent au compte 4191 ou 487. Le bénéfice total est le même. Seul le calendrier change.
+
+?! Un chantier est signé à 1 200 000 €. Année 1 : coûts 270 000 €, coût total estimé 900 000 €, facturé 300 000 €. Année 2 : coûts cumulés 736 000 €, coût total estimé 920 000 €, facturé 1 000 000 € en cumul. Calculez la vente et le bénéfice des deux années, puis l’ajustement de fin d’année 2.
+> **Année 1.** Avancement : 270 ÷ 900 = 30 %. Vente : 360 000 €. Bénéfice : 90 000 €.
+> **Année 2.** Avancement : 736 ÷ 920 = 80 %. Cumul : 960 000 €. Vente : 600 000 €. Coûts de l’année : 466 000 €. Bénéfice : 134 000 €.
+> **Ajustement.** Facturé 1 000 000, gagné 960 000 : 40 000 € de trop.
+> %ecriture 31 décembre, année 2 | Trop facturé
+> d 704 Travaux = 40 000
+> c 487 Produits constatés d’avance = 40 000
+> **Ne pas oublier.** Au 1er janvier de l’année 2, on avait contre-passé les 60 000 € à facturer de l’année 1.
+
+= Contrat à long terme : Contrat négocié pour un projet souvent unique, réalisé sur au moins deux exercices.
+= Degré d’avancement : Part du travail déjà réalisée à la clôture.
+= Méthode à l’avancement : Compter la vente et le bénéfice au rythme du travail.
+= Méthode à l’achèvement : Compter la vente et le bénéfice seulement à la fin du contrat.
+
+!retenir Cumul, moins ce qui est déjà compté. Et la facture ne décide jamais de la vente.
+
+# Le chantier qui prend l’eau | 4
+
+La vedette devait être l’affaire de l’année : 900 000 €. Puis le prix du bois a explosé. Le chef de chantier apporte le nouveau calcul en regardant ses chaussures. Soizic : « On attend de voir ? » Gwen : « Non. Le bénéfice voyage à pied. La perte prend l’avion. »
+
+## La règle qui ne discute pas
+
+Quand la perte finale est **probable**, on la compte **en entier**, tout de suite, quelle que soit la méthode et quel que soit l’avancement.
+
+## La vedette
+
+En année 1, on prévoit 800 000 € de coûts, et 240 000 € sont dépensés. En année 2, le coût total passe à 960 000 €, dont 576 000 € dépensés.
 
 | Élément | Année 1 | Année 2 |
 | Avancement | 30 % | 60 % |
@@ -7035,39 +11296,361 @@ Une vedette est vendue 900 000 €. En année 1, on prévoit 800 000 € de coû
 ?! Quelle provision faut-il à la fin de l’année 2 ?
 > **Perte finale.** 900 000 − 960 000 = − 60 000 €.
 > **Déjà visible depuis le début.** 30 000 − 66 000 = − 36 000 €.
-> **Il manque.** 24 000 €. Débit 6815, crédit 1516.
+> **Il manque.** 24 000 €.
+> %ecriture 31 décembre, année 2 | Perte à venir sur la vedette
+> d 6815 Dotations aux provisions d’exploitation = 24 000
+> c 1516 Provisions pour pertes sur contrats = 24 000
 > **Vérification.** − 36 000 − 24 000 = − 60 000 €. Le lecteur sait tout, un an avant la fin.
 
-Et si l’entreprise avait choisi la méthode à l’achèvement ? Aucun bénéfice en année 1, 576 000 € de travaux en cours à la fin de l’année 2, et une dépréciation de 60 000 € sur ces travaux.
+En année 3, le chantier se termine : vente 360 000 €, coûts 384 000 €. Perte visible : 24 000 €. On reprend la provision de 24 000 €. Résultat de l’année 3 : **zéro**. Tout avait déjà été dit.
 
-## Le bateau, la leçon et l’entretien
+%ecriture 31 décembre, année 3 | Provision devenue sans objet
+d 1516 Provisions pour pertes sur contrats = 24 000
+c 7815 Reprises sur provisions d’exploitation = 24 000
 
-Un client achète pour 126 000 € un petit bateau, une journée de formation et deux ans d’entretien. Séparément, il aurait payé 120 000, 4 000 et 16 000 €. Livraison et formation le 1er octobre 2027.
+## La formule courte
 
-?! Quelle vente compter en 2027 ?
-> **Partager la remise.** 126 000 ÷ 140 000 = 90 %. Bateau : 108 000 €. Formation : 3 600 €. Entretien : 14 400 €.
-> **Livré.** Le bateau et la formation : 111 600 €.
-> **Au fil du temps.** Entretien : 14 400 × 3/24 = 1 800 €.
-> **Total 2027.** 113 400 €. Le reste, 12 600 €, attend au compte 487.
+Part de la perte non encore visible = perte totale × (1 − avancement).
 
-? Un client peut rendre son annexe gonflable pendant trente jours. En décembre, Kerdoran en vend cent. D’habitude, trois reviennent. Que fait-on ?
-+ On compte les ventes, et l’on provisionne la perte probable sur trois retours
-~ On ne compte aucune vente avant trente jours
-~ On compte tout et l’on ne prévoit rien
-> Le droit de retour n’empêche pas la vente. Il crée un risque que l’on sait chiffrer.
+Ici : 60 000 × 40 % = 24 000 €. La formule marche parce que la partie faite, 60 %, a déjà montré 36 000 € de perte.
 
-!retenir Cumul, moins ce qui est déjà compté. Et si la fin est mauvaise, on le dit tout de suite.
+## Le même drame, à l’achèvement
 
-# Les trois dernières lignes | 4
+Aucun bénéfice n’a été compté. Au 31 décembre de l’année 2, le bilan montre 576 000 € de travaux en cours.
 
-Le résultat d’exploitation sourit. Il reste trois lignes avant le mot de la fin : les salariés, l’État, et les corrections du passé.
+On déprécie d’abord ces travaux. Si la perte est plus grosse que le stock, le surplus devient une provision.
+
+%ecriture 31 décembre, année 2 | Perte de 60 000 €, méthode à l’achèvement
+d 68173 Dotations aux dépréciations des stocks et en-cours = 60 000
+c 3935 Dépréciations des travaux en cours = 60 000
+
+!exemple [Quand le stock ne suffit pas] Un petit chantier est vendu 300 000 €. Il coûtera 340 000 €. À la clôture, seulement 30 000 € sont dépensés. Perte : 40 000 €. On déprécie les travaux en cours de 30 000 €, jusqu’à zéro, puis on provisionne les 10 000 € restants au compte 1516.
+
+## Ce qui entre dans le calcul de la perte
+
+| À compter | À laisser dehors |
+| Tous les coûts encore nécessaires pour finir | Frais commerciaux d’avant la signature |
+| Pénalités de retard probables | Frais généraux sans lien |
+| Garanties données au client | Bénéfice espéré sur le prochain contrat |
+| Suppléments de prix **acceptés** par le client | Suppléments demandés, pas acceptés |
+
+## Les pénalités et les réclamations
+
+Kerdoran aura trois semaines de retard : 15 000 € de pénalités, prévues au contrat. Elles réduisent la vente. Kerdoran réclame aussi 40 000 € au client pour des changements demandés en route. Tant que le client n’a pas accepté, on ne compte rien. L’espoir ne se facture pas.
+
+? Un contrat de 500 000 € coûtera 540 000 €. Avancement : 25 %. Quelle provision passe-t-on, méthode à l’avancement ?
++ 30 000 €
+~ 40 000 €
+~ 10 000 €
+> Perte totale : 40 000 €. Déjà visible : 10 000 €. Reste 30 000 €.
+
+?! Un contrat est signé à 2 000 000 €. Fin de l’année 1 : 450 000 € dépensés, dont 50 000 € de matières pas encore posées. Coût total estimé : 1 600 000 €. Fin de l’année 2 : 1 260 000 € de coûts cumulés, tout est posé. Coût total : 2 100 000 €. Présentez les deux années avec les deux méthodes.
+> **Avancement, année 1.** (450 − 50) ÷ 1 600 = 25 %. Vente : 500 000 €. Coûts : 400 000 €. Bénéfice : 100 000 €. Les matières non posées restent en stock.
+> **Avancement, année 2.** 1 260 ÷ 2 100 = 60 %. Vente cumulée : 1 200 000 €, soit 700 000 € pour l’année. Coûts : 860 000 €. Résultat : − 160 000 €.
+> **Provision.** Perte finale : 100 000 €. Visible : 100 000 − 160 000 = − 60 000 €. Provision : 40 000 €. Résultat total de l’année 2 : − 200 000 €.
+> **Achèvement, année 1.** Travaux en cours : 400 000 €. Résultat nul.
+> **Achèvement, année 2.** Travaux en cours : 1 260 000 €, dépréciation de 100 000 €. Résultat : − 100 000 €.
+> **Contrôle.** Total des deux années : − 100 000 € dans les deux cas.
+
+= Perte à terminaison : Perte totale prévue à la fin d’un contrat, constatée dès qu’elle est probable.
+= Pénalité de retard : Somme due au client quand le délai promis n’est pas respecté.
+
+!retenir Le bénéfice s’étale. La perte, non. On cherche la perte totale, on retire ce qui se voit déjà, on provisionne le reste.
+
+# Le coup de pouce public | 4
+
+Une lettre de la Région : 60 000 € pour une machine. Yann saute de joie et cherche un compte de vente. Gwen l’attrape au vol : « Ce n’est pas une vente. Et ce n’est pas encore un bénéfice. Lis la page deux. »
+
+## Trois subventions, trois destins
+
+| Subvention | Elle sert à… | Compte | Effet sur le résultat |
+| D’**exploitation** | Couvrir une charge ou un prix trop bas | 741 | Tout de suite |
+| D’**équilibre** | Combler une perte | 742 | Tout de suite |
+| D’**investissement** | Acheter ou créer un bien durable | 131 | Petit à petit |
+
+## Quand la compter ?
+
+Quand elle est **acquise** : la décision est notifiée et les conditions sont remplies.
+
+| Condition | Exemple | Traitement |
+| **Suspensive** : rien n’est dû avant qu’elle se réalise | « Si vous créez dix emplois avant juin » | On attend. Annexe |
+| **Résolutoire** : l’aide est acquise, mais peut être reprise | « Vous rembourserez si vous vendez la machine avant cinq ans » | On compte. Provision si le remboursement devient probable |
+
+## L’aide pour la machine
+
+La machine coûte 240 000 € et s’amortit sur huit ans. L’aide de 60 000 € est notifiée le 1er décembre, la machine démarre le 1er janvier N.
+
+%ecriture 1er décembre N−1 | Subvention accordée
+d 441 État, subventions à recevoir = 60 000
+c 131 Subventions d’investissement octroyées = 60 000
+
+%ecriture 31 décembre N | Un huitième de l’aide passe au résultat
+d 139 Subventions inscrites au compte de résultat = 7 500
+c 747 Quote-part des subventions d’investissement = 7 500
+
+L’amortissement coûte 30 000 € par an. L’aide en compense 7 500 €. Le résultat ne porte que la partie payée par Kerdoran.
+
+| Bien financé | Durée d’étalement |
+| Bien amortissable | Comme son amortissement |
+| Terrain, avec une clause d’inaliénabilité | La durée de la clause |
+| Terrain, sans clause | **Dix ans**, par parts égales |
+
+Inscrire l’aide dans les capitaux propres est un choix. L’entreprise peut aussi la compter directement et entièrement en produit. Presque toutes préfèrent l’étaler.
+
+## La machine part, l’aide aussi
+
+?! Kerdoran vend la machine au bout de cinq ans. Que devient la subvention ?
+> **Déjà passé au résultat.** 60 000 ÷ 8 × 5 = 37 500 €.
+> **Reste.** 22 500 €, à reprendre en une fois.
+> %ecriture 31 décembre N+4 | Reste de l’aide, après la vente de la machine
+> d 139 Subventions inscrites au compte de résultat = 22 500
+> c 747 Quote-part des subventions d’investissement = 22 500
+> **Ménage.** Les comptes 131 et 139 valent alors 60 000 € chacun. On les solde l’un par l’autre.
+> %ecriture 31 décembre N+4 | Subvention entièrement consommée
+> d 131 Subventions d’investissement octroyées = 60 000
+> c 139 Subventions inscrites au compte de résultat = 60 000
+
+## Les aides à l’emploi
+
+L’État aide parfois à embaucher un apprenti ou une personne en difficulté. C’est une subvention d’**exploitation** : elle réduit une charge de personnel. On la compte au rythme du travail.
+
+Kerdoran embauche un apprenti le 1er septembre. L’aide de 5 000 € pour la première année est versée d’un coup en octobre.
+
+%ecriture 10 octobre | Aide à l’embauche d’un apprenti
+d 512 Banques = 5 000
+c 741 Subventions d’exploitation = 5 000
+
+%ecriture 31 décembre | Huit mois appartiennent à l’année suivante
+d 741 Subventions d’exploitation = 3 333,33
+c 487 Produits constatés d’avance = 3 333,33
+
+## L’avance que l’on rembourse si l’on réussit
+
+Pour un moteur à hydrogène, une agence publique prête 80 000 €, à rembourser **seulement si** le projet marche. Ce n’est pas une subvention : c’est une **avance conditionnée**, compte 1673, rangée dans les autres fonds propres, entre les capitaux propres et les dettes. En cas d’échec constaté, elle devient un produit.
+
+## Doit-on rendre l’argent ?
+
+La machine aidée est vendue avant le délai promis. La Région réclame 10 000 €. Si la demande est probable à la clôture, on provisionne. Si elle est certaine, c’est une dette et une charge.
+
+? Une ville verse 15 000 € à une société de bateaux-navettes pour qu’elle garde des billets à 1 €. Quel compte ?
++ 741 Subventions d’exploitation
+~ 131 Subventions d’investissement
+~ 742 Subventions d’équilibre
+> L’aide compense un prix trop bas. Elle complète le chiffre d’affaires sans en faire partie.
+
+?! Le 1er juillet N, une société reçoit trois aides. A : 45 000 € pour un four de 180 000 €, amorti sur neuf ans, mis en service ce jour-là. B : 20 000 € pour acheter un terrain, que la société s’engage à ne pas vendre pendant dix ans. C : 12 000 € pour former des salariés, dont un tiers des heures est fait au 31 décembre. Calculez l’effet de chaque aide sur le résultat de N.
+> **A.** 45 000 ÷ 9 × 6/12 = 2 500 €, compte 747.
+> **B.** Le terrain ne s’use pas. On suit la durée de la clause : 20 000 ÷ 10 × 6/12 = 1 000 €, compte 747.
+> **C.** 12 000 × 1/3 = 4 000 €, compte 741. Le reste, 8 000 €, au compte 487.
+> **Total.** 2 500 + 1 000 + 4 000 = 7 500 €.
+
+= Subvention d’investissement : Aide reçue pour acheter ou créer un bien durable.
+= Subvention d’exploitation : Aide reçue pour couvrir une charge ou compenser un prix insuffisant.
+= Subvention d’équilibre : Aide reçue pour compenser tout ou partie d’une perte.
+= Condition suspensive : Événement qui doit arriver avant que le droit existe.
+= Avance conditionnée : Somme prêtée par un organisme public, remboursable seulement en cas de réussite.
+
+!retenir Pour vivre : 741. Pour survivre : 742. Pour investir : 131, puis un peu chaque année. Et l’on ne compte pas une promesse avec un « si ».
+
+# Effacer la dette d’un ami | 4
+
+La filiale Kerdoran Énergie traverse un hiver difficile. Elle doit 100 000 € à sa mère. Un client fidèle, au bord du gouffre, doit 18 000 €. Soizic propose d’effacer les deux ardoises. « C’est généreux », dit Yann. « C’est surtout deux opérations différentes », répond Gwen.
+
+## Abandonner, ce n’est pas perdre
+
+| | Créance **irrécouvrable** | **Abandon** de créance |
+| Pourquoi ? | Le client ne peut pas payer | On **choisit** de ne pas réclamer |
+| Preuve | Jugement, certificat | Un accord écrit |
+| Compte | 654 | 658 ou 664 |
+| TVA déjà versée | Récupérable, avec une preuve | **Perdue** en général |
+
+## Deux raisons, deux familles
+
+| Abandon | Motif | Chez celui qui renonce | Chez celui qui reçoit |
+| **Commercial** | Garder un client, sauver un débouché | 658, exploitation | 758, exploitation |
+| **Financier** | Aider une filiale | 664, financier | 768, financier |
+
+La question qui tranche : sont-ils liés par un **commerce** ou par un **capital** ?
+
+## Le client fidèle
+
+Le client doit 18 000 € toutes taxes comprises. Kerdoran renonce, car il représente un quart des réparations de l’année.
+
+%ecriture 12 décembre | Abandon commercial, chez Kerdoran
+d 658 Pénalités et autres charges = 18 000
+c 411 Clients = 18 000
+
+%ecriture 12 décembre | Le même abandon, chez le client
+d 401 Fournisseurs = 18 000
+c 758 Autres produits de gestion courante = 18 000
+
+La TVA de 3 000 € reste perdue pour Kerdoran : la vente a bien eu lieu, et le client aurait peut-être pu payer.
+
+## La filiale
+
+%ecriture 20 décembre | Abandon financier, chez la mère
+d 664 Pertes sur créances liées à des participations = 100 000
+c 267 Créances rattachées à des participations = 100 000
+
+%ecriture 20 décembre | Le même abandon, chez Kerdoran Énergie
+d 171 Dettes rattachées à des participations, groupe = 100 000
+c 768 Autres produits financiers = 100 000
+
+Les capitaux propres de la filiale remontent de 100 000 €. La valeur de ses titres, chez la mère, remonte peut-être aussi : il faut revoir leur dépréciation.
+
+## « Tu me rembourseras quand ça ira mieux »
+
+Un abandon peut contenir une clause de **retour à meilleure fortune**. Si la filiale redevient riche, elle remboursera.
+
+| Moment | Chez la mère | Chez la filiale |
+| Le jour de l’abandon | Charge, et engagement **reçu** en annexe | Produit, et engagement **donné** en annexe |
+| Le jour où les bénéfices reviennent | Créance et **produit** | Dette et **charge** |
+
+Entre les deux, pas de dette au bilan de la filiale : elle ne devra quelque chose que si l’avenir est beau.
+
+!exemple [Une clause bien écrite] « La somme sera remboursée si les capitaux propres dépassent 400 000 € avant la fin de l’année N+5. » Un seuil, une date. Une clause qui dit « quand tout ira mieux » finira devant un juge, parce que personne ne va mieux de la même façon.
+
+## Donner autrement
+
+| Aide à la filiale | Effet chez la mère |
+| Prêter plus | Une créance de plus |
+| Augmenter le capital | Des titres de plus |
+| Abandonner une créance | Une charge |
+| Verser une subvention | Une charge |
+
+Prêter ou souscrire ne coûte rien au résultat le premier jour. Abandonner, si. Mais l’abandon nettoie vraiment le bilan de la filiale.
+
+? Une société mère renonce à des factures de marchandises impayées par sa filiale, qui est aussi son premier distributeur en Bretagne. Quel caractère a l’abandon ?
++ Commercial, car il protège un débouché important
+~ Financier, puisqu’il s’agit d’une filiale
+~ Aucun, car on ne peut pas aider une filiale
+> Le lien de capital ne suffit pas. On regarde le motif principal. En cas de doute, on l’explique dans l’annexe.
+
+?! Une société abandonne 60 000 € à sa filiale à 100 %, dont les titres, 200 000 €, étaient dépréciés de 90 000 €. Après l’abandon, la valeur d’usage des titres passe de 110 000 € à 165 000 €. Passez les écritures chez la mère et mesurez l’effet sur son résultat.
+> %ecriture Abandon à caractère financier
+> d 664 Pertes sur créances liées à des participations = 60 000
+> c 267 Créances rattachées à des participations = 60 000
+> **Dépréciation nécessaire.** 200 000 − 165 000 = 35 000 €. Existante : 90 000 €. Reprise : 55 000 €.
+> %ecriture 31 décembre | Remontée de la valeur des titres
+> d 2961 Dépréciations des titres de participation = 55 000
+> c 78662 Reprises sur dépréciations des immobilisations financières = 55 000
+> **Effet total.** − 60 000 + 55 000 = − 5 000 €. La mère a déplacé de la valeur, elle ne l’a pas perdue.
+
+= Abandon de créance : Décision volontaire de ne pas réclamer une somme due.
+= Retour à meilleure fortune : Clause qui fait renaître la dette si la situation du débiteur s’améliore.
+= Créance irrécouvrable : Somme que le débiteur ne pourra plus payer, preuve à l’appui.
+
+!retenir Pour garder un client : exploitation. Pour aider une fille : financier. Et si la fille s’enrichit, elle rembourse.
+
+# La part de l’équipage | 4
+
+Une bonne année se fête. Chez Kerdoran, 85 personnes ont tiré sur les mêmes cordes. La loi dit qu’une part leur revient. Yann sort la formule : une moitié, un cinq pour cent, une fraction. « On dirait une recette de sorcière. » Gwen : « Oui. Et elle est obligatoire. »
+
+## Trois façons de partager
+
+| | **Participation** | **Intéressement** | **Plan d’épargne** |
+| Obligatoire ? | Dès 50 salariés, de façon durable | Non, sauf petite obligation ci-dessous | Non |
+| Dépend de | La formule de la loi | Objectifs choisis : production, sécurité, bénéfice | Versements volontaires, et parfois un coup de pouce de l’employeur |
+| Compte de charge | 691 | 641 | 647 pour l’abondement |
+
+Depuis 2025, une société de 11 à 49 salariés, bénéficiaire trois années de suite, doit aussi mettre en place **un** dispositif de partage, au choix.
+
+## La recette de la participation
+
+Réserve = ½ × (B − 5 % de C) × S ÷ VA
+
+| Lettre | Sens | Chez Kerdoran |
+| B | Bénéfice net fiscal | 480 000 |
+| C | Capitaux propres | 3 000 000 |
+| S | Salaires | 2 100 000 |
+| VA | Valeur ajoutée | 4 200 000 |
+
+- Part des associés : 5 % × 3 000 000 = 150 000 €.
+- Bénéfice à partager : 480 000 − 150 000 = 330 000 €.
+- Poids du travail : 2 100 000 ÷ 4 200 000 = 50 %.
+- Réserve : ½ × 330 000 × 50 % = **82 500 €**.
+
+Lisez la formule comme une phrase : on rémunère d’abord l’argent des associés, puis on partage en deux ce qui reste, selon l’importance du travail dans la richesse créée.
+
+## Les écritures
+
+Au 31 décembre, l’assemblée n’a pas encore voté. Mais la dette est née de l’année.
+
+%ecriture 31 décembre N | Participation de l’année
+d 691 Participation des salariés aux résultats = 82 500
+c 4284 Dettes provisionnées pour participation = 82 500
+
+%ecriture 31 décembre N | Contribution de l’employeur, dite forfait social, 20 %
+d 645 Cotisations de Sécurité sociale et de prévoyance = 16 500
+c 4386 Organismes sociaux, autres charges à payer = 16 500
+
+%ecriture 20 mai N+1 | L’assemblée a approuvé les comptes
+d 4284 Dettes provisionnées pour participation = 82 500
+c 4246 Réserve spéciale de participation = 82 500
+
+Chaque salarié a quinze jours pour choisir : toucher sa part tout de suite, ou la bloquer **cinq ans** pour ne pas payer d’impôt dessus. Ici, 40 % choisissent l’argent immédiat.
+
+%ecriture 31 mai N+1 | Versement et mise en épargne
+d 4246 Réserve spéciale de participation = 82 500
+c 512 Banques = 33 000
+c 1661 Participation des salariés, comptes bloqués = 49 500
+
+Les comptes bloqués restent dans l’entreprise et rapportent un intérêt. Si l’épargne part dans un fonds extérieur, on crédite la banque pour le tout.
+
+## Qui reçoit combien ?
+
+La réserve se partage de façon égale, selon les salaires, selon la présence, ou un mélange. Un plafond limite la part de chacun : 36 045 € pour 2026. Trois mois de présence au plus peuvent être exigés.
+
+%barres La part de l’équipage, 82 500 € : Bloquée cinq ans 60 % > Touchée tout de suite 40 %
+
+## L’intéressement
+
+Kerdoran a aussi signé un accord : 300 € par salarié si le chantier passe l’année sans accident grave. Objectif atteint.
+
+%ecriture 31 décembre N | Intéressement : 85 × 300 €
+d 641 Rémunérations du personnel = 25 500
+c 4286 Personnel, autres charges à payer = 25 500
+
+C’est une charge d’**exploitation**. La participation, elle, se place tout en bas du compte de résultat, après le résultat exceptionnel.
+
+## Le décalage fiscal
+
+La participation de N se déduit du bénéfice imposable de **N+1**, l’année où elle est définitivement attribuée. Dans le calcul de l’impôt de N, on l’ajoute donc. Nous le verrons au chapitre suivant.
+
+? Une entreprise a un bénéfice net fiscal de 90 000 € et des capitaux propres de 2 000 000 €. Quelle est sa réserve de participation ?
++ 0 €
+~ 45 000 €
+~ 10 000 €
+> 5 % × 2 000 000 = 100 000 €. Il ne reste rien à partager. La formule ne donne jamais un nombre négatif.
+
+?! Une société compte 60 salariés. Bénéfice net fiscal : 720 000 €. Capitaux propres : 4 400 000 €. Salaires : 1 800 000 €. Valeur ajoutée : 4 000 000 €. Calculez la réserve, le forfait social et la part d’un salarié si le partage est égal. Passez les écritures de clôture.
+> **Base.** 720 000 − 220 000 = 500 000 €.
+> **Réserve.** ½ × 500 000 × 45 % = 112 500 €. **Forfait social.** 22 500 €.
+> **Par salarié.** 112 500 ÷ 60 = 1 875 €.
+> %ecriture 31 décembre | Participation et forfait social
+> d 691 Participation des salariés aux résultats = 112 500
+> d 645 Cotisations de Sécurité sociale et de prévoyance = 22 500
+> c 4284 Dettes provisionnées pour participation = 112 500
+> c 4386 Organismes sociaux, autres charges à payer = 22 500
+
+= Participation : Part des bénéfices que la loi réserve aux salariés des entreprises d’au moins 50 personnes.
+= Intéressement : Prime collective liée à des objectifs choisis par accord.
+= Plan d’épargne d’entreprise : Système d’épargne bloquée proposé aux salariés, souvent aidé par l’employeur.
+= Abondement : Somme ajoutée par l’employeur à l’épargne d’un salarié.
+= Forfait social : Contribution payée par l’employeur sur certaines sommes versées aux salariés.
+
+!retenir Participation : 691, tout en bas, selon la loi. Intéressement : 641, en exploitation, selon l’accord.
+
+# L’impôt et ses surprises | 4
+
+« Combien avons-nous gagné ? » demande Soizic. « 550 000 € », répond Yann. « Et combien d’impôt ? » Il multiplie par 25 %. Gwen toussote. « Le fisc ne parle pas tout à fait la même langue que nous. Il faut traduire. »
 
 ## Du résultat comptable à l’impôt
 
 | Étape | Montant |
 | Résultat avant participation et impôt | 640 000 |
 | Moins : participation de l’année | − 90 000 |
-| Résultat comptable avant impôt | 550 000 |
+| **Résultat comptable avant impôt** | **550 000** |
 | Plus : participation de l’année, déductible l’an prochain | + 90 000 |
 | Moins : participation de l’an dernier, déductible maintenant | − 70 000 |
 | Plus : amende | + 2 000 |
@@ -7077,81 +11660,1148 @@ Le résultat d’exploitation sourit. Il reste trois lignes avant le mot de la f
 
 Le dernier chiffre part du résultat **comptable** : 550 000 − 143 000. Pas du résultat fiscal. C’est l’erreur la plus chère de cette page.
 
-## Une subvention qui s’arrête en route
+## Le compte 444, au fil des saisons
 
-Une machine de 240 000 € a reçu 60 000 € d’aide. Elle s’amortit sur huit ans. Kerdoran la vend au bout de cinq ans.
+L’entreprise verse quatre **acomptes** dans l’année : mars, juin, septembre, décembre. Le solde arrive au printemps suivant.
 
-?! Que devient la subvention ?
-> **Déjà passé au résultat.** 60 000 ÷ 8 × 5 = 37 500 €.
-> **Reste.** 22 500 €, à reprendre en une fois l’année de la vente : débit 139, crédit 747.
-> **Ménage.** Les comptes 131 et 139 valent alors 60 000 € chacun. On les solde l’un par l’autre.
+%ecriture Acomptes de l’année N, quatre fois 30 000 €
+d 444 État, impôts sur les bénéfices = 120 000
+c 512 Banques = 120 000
 
-## Trois étiquettes à coller
+%ecriture 31 décembre N | Impôt de l’année
+d 695 Impôts sur les bénéfices = 143 000
+c 444 État, impôts sur les bénéfices = 143 000
 
-| Situation | Étiquette | Effet |
-| Kerdoran passe du coût moyen au premier entré, premier sorti | Méthode | Report à nouveau, net d’impôt |
-| Une créance jugée perdue à 50 % l’est à 80 % | Estimation | Résultat de l’année |
-| La prime d’assurance de l’an dernier a été comptée deux fois | Erreur | Résultat de l’année, sur une ligne à part si elle est importante |
+%ecriture 15 mai N+1 | Solde de l’impôt
+d 444 État, impôts sur les bénéfices = 23 000
+c 512 Banques = 23 000
 
-## Relire avant de signer
+Un solde **débiteur** du compte 444 signifie que l’État doit de l’argent à l’entreprise.
 
-M. Tanguy pose quatre documents côte à côte. Il cherche les phrases qui se contredisent.
+## Les suppléments
+
+Les grandes entreprises paient parfois des contributions en plus. La plus connue, la contribution sociale, est de 3,3 % sur la partie de l’impôt qui dépasse 763 000 €, pour les sociétés dont le chiffre d’affaires atteint 7 630 000 €. Elle va aussi au compte 695. Le sujet donne toujours les taux et les montants.
+
+## Les crédits d’impôt
+
+L’État récompense certaines dépenses. Le plus connu est le crédit d’impôt **recherche**. Kerdoran y a droit pour 25 000 €.
+
+%ecriture 31 décembre N | Crédit d’impôt recherche
+d 444 État, impôts sur les bénéfices = 25 000
+c 699 Produits d’impôt = 25 000
+
+Le compte 699 se lit près du 695, en sens inverse. Certains crédits servent seulement à payer l’impôt. D’autres peuvent être remboursés.
+
+## Quand on perd de l’argent
+
+Une perte fiscale n’est pas inutile. Elle peut voyager dans deux directions.
+
+| | Report **en avant** | Report **en arrière** |
+| Direction | Sur les bénéfices futurs | Sur le bénéfice de l’année **précédente** |
+| Limite | 1 million d’euros, plus 50 % de ce qui dépasse, par an | 1 million d’euros |
+| Durée | Sans limite de temps | Une seule année en arrière |
+| Écriture | **Aucune** : une ligne dans l’annexe | Une créance sur l’État |
+| Effet | Moins d’impôt demain | Un produit **aujourd’hui** |
+
+## Le retour en arrière, en chiffres
+
+En N+1, Kerdoran perd 200 000 € fiscalement. En N, il avait été imposé sur 572 000 €, dont une bonne partie n’a pas été distribuée. Il choisit le report **en arrière**, que l’on appelle aussi *carry-back*.
+
+200 000 × 25 % = **50 000 €** : l’impôt payé en trop sur N, si l’on efface 200 000 € de bénéfice.
+
+%ecriture 31 décembre N+1 | Report en arrière du déficit
+d 444 État, impôts sur les bénéfices = 50 000
+c 699 Produits, reports en arrière des déficits = 50 000
+
+L’État ne rembourse pas tout de suite. La créance sert à payer l’impôt des cinq années suivantes. Ce qui reste est remboursé ensuite.
+
+!attention [Seulement le bénéfice encore là] Le bénéfice de N sur lequel on s’appuie ne doit pas avoir été **distribué** en dividendes, ni avoir été payé avec un crédit d’impôt. Le sujet donne en général la somme disponible.
+
+%matrice Avant ou arrière ? : Trésorerie tendue = Le report en arrière crée une créance que la banque accepte > Gros bénéfices attendus = Les deux se valent presque > Avenir très incertain = Le report en arrière est plus sûr > Bénéfice de N entièrement distribué = Le report en arrière est impossible
+
+?! En N, une société paie l’impôt sur un bénéfice de 300 000 €, au taux de 25 %, sans aucun crédit d’impôt. Elle distribue ensuite 225 000 € de dividendes pris sur ce bénéfice. En N+1, son déficit fiscal est de 100 000 €. Quelle créance obtient-elle ? Que devient le reste du déficit ?
+> **Bénéfice encore disponible.** On retire la somme distribuée : 300 000 − 225 000 = 75 000 €.
+> **Part du déficit utilisée.** 75 000 €, car on ne peut pas remonter plus que ce qui reste.
+> **Créance.** 75 000 × 25 % = 18 750 €.
+> %ecriture 31 décembre N+1 | Report en arrière limité
+> d 444 État, impôts sur les bénéfices = 18 750
+> c 699 Produits, reports en arrière des déficits = 18 750
+> **Reste.** 25 000 € de déficit, reportés en avant, sans écriture. L’annexe l’indique.
+
+? Une société a un résultat comptable de − 20 000 € et un impôt à payer de 3 000 €. Est-ce possible ?
++ Oui : des charges non déductibles peuvent donner un résultat fiscal positif
+~ Non : pas de bénéfice, pas d’impôt
+~ Oui, mais seulement pour une société étrangère
+> Avec 32 000 € d’amendes et de dépenses somptuaires, le résultat fiscal serait de 12 000 €, et l’impôt de 3 000 €.
+
+= Résultat fiscal : Résultat comptable corrigé selon les règles de l’impôt.
+= Crédit d’impôt : Somme qui diminue l’impôt et peut parfois être remboursée.
+= Report en avant : Utilisation d’une perte fiscale sur les bénéfices des années suivantes.
+= Report en arrière : Utilisation d’une perte fiscale sur le bénéfice de l’année précédente.
+
+!retenir On traduit pour calculer l’impôt, puis on revient au résultat comptable. Déficit en avant : silence. En arrière : une créance.
+
+# Vraiment exceptionnel ? | 4
+
+Autrefois, le résultat exceptionnel ressemblait à un grenier. On y mettait tout ce que l’on ne savait pas où ranger : une amende, une vieille grue, une facture oubliée. En 2025, quelqu’un a vidé le grenier. Presque.
+
+## La nouvelle porte, plus étroite
+
+Depuis les exercices ouverts en 2025, le résultat exceptionnel contient seulement :
+
+1. les charges et les produits **directement liés** à un événement **majeur et inhabituel** ;
+2. ceux que les textes y placent expressément : les amortissements dérogatoires et les autres provisions réglementées, et certains effets de changements de méthode ou de corrections d’erreurs.
+
+%flux Trois questions avant d’écrire « exceptionnel » : L’événement est-il majeur ? > Est-il inhabituel pour cette entreprise ? > La dépense lui est-elle directement liée ? > Trois oui, comptes 67 et 77
+
+| Mot | Sens |
+| **Majeur** | Il peut changer le jugement d’un lecteur sur les comptes |
+| **Inhabituel** | Il n’est pas lié à l’activité normale, et l’on ne s’attend pas à le revoir régulièrement |
+| **Directement lié** | Sans l’événement, la dépense n’aurait pas existé |
+
+## Ce qui a changé de place
+
+| Opération | Avant 2025 | Depuis 2025 |
+| Vente d’une machine | Exceptionnel | Exploitation, 757 et 657 |
+| Part de subvention d’investissement | Exceptionnel | Exploitation, 747 |
+| Amende de stationnement | Exceptionnel | Exploitation, 6582 |
+| Gain ou perte sur ses propres actions | Exceptionnel | Financier, 7683 et 6683 |
+| Amortissement dérogatoire | Exceptionnel | Exceptionnel, sans changement |
+
+Si vous travaillez sur des annales plus anciennes, corrigez ces lignes à la main. C’est un très bon exercice.
+
+## Le hangar inondé
+
+En février, une crue comme on n’en avait pas vu depuis un siècle noie le hangar principal. L’activité s’arrête cinq semaines.
+
+| Dépense ou produit | Montant | Lien direct ? | Place |
+| Pompage et nettoyage | 38 000 | Oui | Exceptionnel, 678 |
+| Stock détruit | 60 000 | Oui | Exceptionnel |
+| Machine détruite, valeur nette | 90 000 | Oui | Exceptionnel |
+| Indemnité d’assurance | 150 000 | Oui | Exceptionnel, 778 |
+| Salaires des cinq semaines d’arrêt | 70 000 | Non : payés de toute façon | Exploitation |
+| Ventes perdues | Environ 200 000 | On ne compte pas ce qui n’existe pas | Nulle part |
+| Nouvelle digue plus haute | 45 000 | Un investissement | Actif |
+
+Les deux dernières lignes sont les pièges. Un chiffre d’affaires **perdu** n’est pas une charge. Et le travail pour éviter la prochaine crue n’est pas une conséquence de celle-ci.
+
+!exemple [Une question de fréquence] Une société installée dans une vallée inondable connaît une crue tous les trois ans. Majeur, peut-être. Inhabituel, non. Tout reste en exploitation. Le même événement n’a pas la même place chez deux voisins.
+
+## Un peu d’honnêteté
+
+Un dirigeant aime que les mauvaises nouvelles soient « exceptionnelles » : le résultat d’exploitation paraît plus beau. La règle fonctionne dans les **deux sens**. Si la perte est exceptionnelle, l’indemnité l’est aussi. On ne choisit pas l’étage selon l’humeur.
+
+L’annexe décrit l’événement et donne les montants.
+
+? Une société vend son siège historique avec un gain de 2 millions d’euros, pour financer un nouveau siège. Où va le gain ?
++ En exploitation, comptes 757 et 657
+~ En exceptionnel, car il est énorme
+~ Dans les capitaux propres
+> Le montant est important, mais vendre un bien pour le remplacer n’est pas un événement inhabituel au sens du texte. L’annexe signale l’opération.
+
+?! Pour chaque cas, dites exploitation, financier ou exceptionnel. A : une cyberattaque sans précédent paralyse le chantier un mois ; 55 000 € payés à des spécialistes pour rétablir les ordinateurs. B : la même société achète ensuite un abonnement de protection, 8 000 € par an. C : un procès perdu contre un client mécontent, 12 000 €. D : 6 000 € de dotation au compte 145.
+> **A. Exceptionnel.** Majeur, inhabituel et directement lié.
+> **B. Exploitation.** C’est une nouvelle dépense courante, pas une conséquence directe de l’attaque.
+> **C. Exploitation.** Les litiges avec des clients font partie de la vie normale.
+> **D. Exceptionnel.** Le texte le prévoit pour les provisions réglementées.
+
+= Résultat exceptionnel : Charges et produits directement liés à un événement majeur et inhabituel, ou désignés par le texte.
+= Événement majeur : Fait assez important pour changer l’avis d’un lecteur des comptes.
+
+!retenir Majeur, inhabituel, directement lié. S’il manque un mot, restez en exploitation.
+
+# Entre la fermeture et la signature | 4
+
+Le 31 décembre à minuit, l’année s’arrête. Les comptes, eux, seront signés en mars. Entre les deux, le téléphone sonne. Un client fait faillite. Un entrepôt brûle. Une grosse commande arrive. Que fait-on de ces nouvelles qui viennent trop tard, ou peut-être juste à temps ?
+
+## La seule question utile
+
+**Cette situation existait-elle déjà au 31 décembre ?**
+
+%flux Un événement après la clôture : Existait-il déjà au 31 décembre ? > Oui : on corrige les comptes > Non, mais il est important : on l’écrit dans l’annexe > Il menace la survie : tous les comptes changent de base
+
+| Événement | Existait déjà ? | Traitement |
+| 20 janvier : un client en difficulté depuis l’été fait faillite | Oui | On déprécie la créance |
+| 10 février : jugement d’un procès de l’an dernier | Oui | On ajuste la provision |
+| 25 janvier : des barques se vendent sous leur coût | Oui, en général | On déprécie le stock |
+| 15 janvier : un incendie détruit un entrepôt | Non | Annexe |
+| Février : le dollar s’effondre | Non | Annexe si c’est important |
+| Mars : l’assemblée vote un dividende | Non | Annexe ou rapport |
+
+## Trois dates à ne pas mélanger
+
+%flux Le calendrier des comptes : 31 décembre, clôture > Mars, arrêté des comptes par les dirigeants > Avril, contrôle du commissaire > Juin, approbation par l’assemblée
+
+| L’événement survient… | Que faire ? |
+| Entre la clôture et l’**arrêté** | On corrige, ou on informe dans l’annexe |
+| Entre l’arrêté et l’**assemblée** | Les comptes sont faits. On prévient les associés, par exemple dans le rapport. Si l’événement est grave, on arrête de nouveaux comptes |
+| Après l’assemblée | Il appartient à l’année suivante |
+
+## Corriger, en pratique
+
+Au 31 décembre, Kerdoran avait déprécié de 40 % une créance de 24 000 € toutes taxes comprises, soit 20 000 € hors taxes. Le 12 février, le client est placé en liquidation. L’avocat pense récupérer 10 %. La difficulté datait de l’automne.
+
+- Dépréciation déjà passée : 20 000 × 40 % = 8 000 €.
+- Dépréciation nécessaire : 20 000 × 90 % = 18 000 €.
+
+%ecriture 31 décembre | Complément, après la nouvelle du 12 février
+d 68174 Dotations aux dépréciations des créances = 10 000
+c 491 Dépréciations des comptes de clients = 10 000
+
+L’écriture porte la date du **31 décembre**, même si on la passe en février.
+
+## Et les bonnes nouvelles ?
+
+Le 5 février, un tribunal donne raison à Kerdoran dans un procès de l’an dernier. La partie adverse ne fait pas appel et paiera 30 000 €. La situation existait. Mais au 31 décembre, le gain n’était pas **acquis**. La prudence demande d’attendre : le produit appartient à la nouvelle année. L’annexe peut en parler.
+
+En revanche, si le procès faisait courir un risque **à Kerdoran**, et que le jugement l’écarte, on reprend la provision dans les comptes de l’année close.
+
+## Le feu et la survie
+
+Le 25 janvier, un incendie détruit toute l’usine d’un voisin. Il ne reprendra jamais son activité.
+
+L’événement est nouveau. On écrirait normalement une ligne dans l’annexe. Mais ici, la **continuité d’exploitation** est brisée. Les comptes du 31 décembre sont alors établis sur une autre base : les biens à leur valeur de vente, et toutes les dettes liées à l’arrêt.
+
+? Le 3 janvier, un camion de Kerdoran, garé depuis décembre, est volé. Que devient-il dans les comptes au 31 décembre ?
++ Il y figure normalement : il existait et il roulait
+~ Il est sorti du bilan au 31 décembre
+~ Il est déprécié en totalité au 31 décembre
+> Le vol est un fait de janvier. Si le camion est important, l’annexe le signale.
+
+?! Une société arrête ses comptes le 20 mars. Classez et chiffrez : A : le 10 janvier, un contrôle découvre que des machines vendues en novembre ont un défaut ; les réparer coûtera 26 000 €. B : le 2 février, la société rachète un concurrent pour 1 500 000 €. C : le 15 février, un client à qui elle a vendu en janvier pour 9 000 € disparaît. D : le 1er mars, un fournisseur envoie une facture de 3 200 € pour des travaux de décembre, estimés 2 800 € au 31 décembre.
+> **A.** Le défaut existait à la vente. Provision pour garantie de 26 000 € au 31 décembre.
+> **B.** Événement nouveau et important : annexe seulement.
+> **C.** La vente et le problème sont de janvier. Aucun effet sur l’année close.
+> **D.** Le travail est de décembre. On corrige la facture non parvenue : + 400 €.
+
+= Événement postérieur à la clôture : Fait connu entre la clôture et l’arrêté des comptes.
+= Arrêté des comptes : Acte par lequel les dirigeants établissent officiellement les comptes de l’année.
+
+!retenir Déjà là au 31 décembre ? On corrige. Né en janvier ? On raconte. Mortel ? On recommence tout.
+
+# Changer d’avis, corriger une erreur | 4
+
+Trois personnes entrent dans le bureau de Gwen. La première veut changer la méthode des stocks. La deuxième pense que les moules dureront plus longtemps. La troisième a retrouvé une facture derrière le radiateur. « Entrez un par un, dit Gwen. Surtout, ne vous mélangez pas. »
+
+## Trois changements, trois effets
+
+| Changement | Question | Effet | Où ? |
+| De **méthode** | Change-t-on de règle ? | Sur le passé, d’un coup | **Report à nouveau** |
+| D’**estimation** | Juge-t-on autrement une situation ? | Sur l’avenir | **Résultat**, au fil des années |
+| Correction d’**erreur** | Avait-on mal appliqué une règle ? | Sur le passé, corrigé maintenant | **Résultat** de l’année |
+
+| Situation | Étiquette |
+| Kerdoran passe du premier entré, premier sorti au coût moyen | Méthode |
+| Une créance jugée perdue à 50 % l’est à 80 % | Estimation |
+| La prime d’assurance de l’an dernier a été comptée deux fois | Erreur |
+| Une durée d’amortissement passe de cinq à huit ans | Estimation |
+| On décide d’inscrire les frais de développement à l’actif | Méthode |
+| On avait oublié d’amortir un hangar | Erreur |
+
+En cas de doute entre méthode et estimation, on retient l’estimation.
+
+## Changer de méthode : pas pour le plaisir
+
+Deux portes seulement :
+
+- un nouveau **texte** l’impose ;
+- l’entreprise choisit une autre méthode permise, parce qu’elle donne une **meilleure information**.
+
+« Le bénéfice serait plus beau » n’est pas une raison. Et l’on ne revient pas en arrière quand on a adopté une méthode de référence.
+
+## La recette, étape par étape
+
+Au 1er janvier N, Kerdoran abandonne le premier entré, premier sorti pour le coût moyen. Le stock d’ouverture valait 215 000 €. Au coût moyen, il aurait valu 200 000 €. Impôt : 25 %. C’est la situation du sujet 2026.
+
+%flux Calculer l’effet du changement : Recalculer l’ouverture comme si la nouvelle méthode avait toujours existé > Mesurer l’écart > Retirer l’impôt > Inscrire le net en report à nouveau
+
+| Élément | Montant |
+| Écart sur le stock : 200 000 − 215 000 | − 15 000 |
+| Économie d’impôt, 25 % | + 3 750 |
+| **Effet net en report à nouveau** | **− 11 250** |
+
+%ecriture 1er janvier N | Passage au coût moyen pondéré
+d 110 Report à nouveau = 11 250
+d 444 État, impôts sur les bénéfices = 3 750
+c 355 Produits finis = 15 000
+
+Le résultat de N n’est pas touché par ce rattrapage. Pendant l’année, on utilise seulement la nouvelle méthode. Et l’annexe présente les chiffres de l’an dernier **comme si** l’on avait déjà changé, pour que le lecteur puisse comparer.
+
+!attention [Intangibilité et exception] Le bilan d’ouverture reste celui de la clôture. L’écriture se passe **après** l’ouverture, le premier jour. C’est la seule façon de respecter les deux principes.
+
+Si l’effet est impossible à calculer de façon objective, on applique la nouvelle méthode seulement pour l’avenir.
+
+## Changer une estimation
+
+Un moule de 100 000 €, amorti sur cinq ans, a servi deux ans. On pense maintenant qu’il servira encore six ans.
+
+- Reste à amortir : 60 000 €.
+- Nouvelle dotation : 60 000 ÷ 6 = 10 000 € par an.
+- Écriture de rattrapage : **aucune**.
+
+Une estimation change parce que les faits changent : une expérience nouvelle, un marché différent, une information de plus. Pas parce que le résultat déplaît.
+
+## Corriger une erreur
+
+La facture derrière le radiateur : 7 000 € de réparation, datant de l’an dernier.
+
+%ecriture 4 mars N | Facture de l’an dernier, jamais enregistrée
+d 672 Charges sur exercices antérieurs = 7 000
+d 44566 TVA déductible sur autres biens et services = 1 400
+c 401 Fournisseurs = 8 400
+
+Si l’erreur est petite, on utilise simplement le compte de charge normal. Si elle est importante, le compte **672**, ou **772** pour un produit, la met sur une ligne à part et l’annexe l’explique.
+
+Une exception logique : si l’erreur portait sur une opération inscrite directement dans les **capitaux propres**, on la corrige dans les capitaux propres.
+
+## Ce que l’annexe dit de chacun
+
+| | Méthode | Estimation | Erreur |
+| Nature et raison | Oui | Oui, si l’effet est important | Oui |
+| Montant de l’effet | Sur l’ouverture et sur l’an dernier | Sur l’année et les suivantes | Sur l’année concernée |
+| Comptes de l’an dernier recalculés | Oui, pour comparer | Non | Oui, si l’erreur est importante |
+
+?! Une société amortissait un bâtiment de 500 000 € sur 25 ans, d’un seul bloc. Au début de la onzième année, elle s’aperçoit que la toiture, 100 000 € à l’origine, aurait dû être un composant amorti sur 20 ans. La même semaine, elle décide d’inscrire désormais ses frais de développement à l’actif : l’an dernier, 40 000 € passés en charge auraient rempli les conditions, avec une mise en service au 31 décembre. Impôt 25 %. Classez et traitez les deux sujets.
+> **Toiture : une erreur.** Le composant existait dès le départ. Amorti : 100 000 × 10/25 = 40 000 €. Nécessaire : 100 000 × 10/20 = 50 000 €. Il manque 10 000 €, en charge de l’année.
+> **Développement : un changement de méthode**, vers la méthode de référence. Effet à l’ouverture : 40 000 €, moins l’impôt de 10 000 €.
+> %ecriture 1er janvier | Frais de développement inscrits à l’actif
+> d 203 Frais de développement = 40 000
+> c 110 Report à nouveau = 30 000
+> c 444 État, impôts sur les bénéfices = 10 000
+
+? Une société passe de cinq à quatre ans la durée d’amortissement de ses ordinateurs, car ils tombent en panne plus tôt. Quelle est la bonne étiquette ?
++ Changement d’estimation
+~ Changement de méthode
+~ Correction d’erreur
+> La règle, amortir sur la durée d’utilisation, n’a pas changé. Seule la durée estimée a bougé.
+
+= Changement de méthode : Passage d’une règle comptable à une autre pour les mêmes opérations.
+= Changement d’estimation : Nouvelle appréciation d’une situation, d’une durée ou d’un risque.
+= Correction d’erreur : Réparation d’un oubli, d’un calcul faux ou d’une règle mal appliquée.
+
+!retenir Méthode : report à nouveau, net d’impôt. Estimation : avenir. Erreur : résultat de l’année. Et toujours une explication.
+
+# Quatre documents qui se répondent | 4
+
+M. Tanguy a mangé la moitié de son sandwich. Il pose côte à côte le bilan, le compte de résultat, l’annexe et ses lunettes. Il ne vérifie pas les additions. Il cherche les phrases qui se contredisent.
+
+## Les états financiers se parlent
+
+Chaque chiffre important existe à deux endroits. Si les deux copies diffèrent, quelque chose ne va pas.
+
+| Contrôle | Premier endroit | Second endroit |
+| Le résultat | Bas du compte de résultat | Capitaux propres du bilan |
+| Les amortissements | Dotations au compte de résultat | Colonne « plus » du tableau des amortissements |
+| Les stocks | Variation au compte de résultat | Différence entre les deux bilans |
+| Les dépréciations | Dotations et reprises | Tableau des dépréciations |
+| Les provisions | Dotations et reprises | Tableau des provisions |
+| La trésorerie | Banque au bilan | Rapprochement bancaire |
+| Les capitaux propres | Bilan de fin | Bilan de début, plus les mouvements |
+| L’emprunt | Dette au bilan | Tableau de remboursement |
+
+## Le petit jeu des égalités
+
+- Stock final − stock initial = variation, au signe près.
+- Amortissements : fin = début + dotations − sorties.
+- Provisions : fin = début + dotations − reprises.
+- Capitaux propres : fin = début + résultat − dividendes + apports ± subventions et provisions réglementées.
+- Prix de vente d’un bien − valeur nette = gain, et le bien disparaît du tableau des immobilisations.
+
+%flux La méthode de M. Tanguy : Prendre un chiffre > Trouver son jumeau > Comparer > Expliquer l’écart, ou corriger
 
 ?! Trouvez les trois anomalies. A : dotations du compte de résultat, 148 000 €. Tableau des amortissements, colonne « plus » : 142 000 €. B : stock de 90 000 € au début, 104 000 € à la fin. Variation au compte de résultat : 12 000 €. C : capitaux propres au début 700 000 €, bénéfice 80 000 €, dividendes 30 000 €, fin 760 000 €. D : emprunt au début 200 000 €, remboursé 40 000 €, fin 160 000 €.
-> **A.** Il manque 6 000 €. Un bien n’a peut-être pas été suivi dans le tableau, ou la dotation couvre autre chose.
+> **A.** Il manque 6 000 €. Un bien n’a peut-être pas été suivi dans le tableau, ou la dotation couvre autre chose, comme l’étalement de frais d’emprunt.
 > **B.** La variation devrait être de 14 000 €. Il manque 2 000 €.
 > **C.** 700 000 + 80 000 − 30 000 = 750 000 €. Il y a 10 000 € de trop : apport oublié, subvention, ou erreur.
 > **D.** Tout va bien.
 
-!retenir Le bon réflexe du professionnel : deux chemins vers le même chiffre. S’ils se croisent, on signe.
+## Une vente laisse quatre traces
 
-# L’école de voile et le petit port | 5
+Kerdoran a vendu un camion : coût 60 000 €, amortissements 45 000 €, prix 18 000 €. On doit retrouver :
 
-Le samedi, Gwen quitte ses chalutiers pour les comptes des Voiles du Ter, une association qui met des enfants sur l’eau. Moins de zéros, plus de gilets de sauvetage.
+| Document | Trace |
+| Tableau des immobilisations | − 60 000 dans la colonne « moins » |
+| Tableau des amortissements | − 45 000 dans la colonne « moins » |
+| Compte de résultat | 18 000 en 757, 15 000 en 657 |
+| Bilan | Le camion a disparu, la banque ou la créance a monté |
 
-## Trois questions devant chaque euro
+Si l’une manque, la vente n’est enregistrée qu’à moitié.
 
-%flux D’où vient cet argent ? : Rend-on un service en échange ? > Est-il réservé à un projet ? > Devra-t-on le rendre un jour ?
+## Les contrôles de bon sens
+
+| Ce que l’on regarde | Ce qui doit réveiller |
+| Le taux de marge | Une chute de 45 % à 31 % sans explication |
+| Les salaires | Un treizième mois absent |
+| L’assurance | Deux primes la même année |
+| Un compte 471 | Un solde à la clôture |
+| La caisse | Un solde créditeur : impossible |
+| Les intérêts | Rien, alors qu’il existe un emprunt |
+
+!exemple [Le chiffre trop rond] La provision pour garantie vaut exactement 100 000 €, comme l’an dernier et l’année d’avant. Les ventes ont pourtant doublé. Personne ne l’a recalculée. Une provision qui ne bouge jamais est souvent une provision oubliée.
+
+## Vérifier l’écriture avant le bilan
+
+Avant de présenter les comptes : la balance est équilibrée, les comptes d’attente sont vides, chaque compte de tiers est justifié par une liste, et chaque écriture d’inventaire a son dossier. Un bilan peut être parfaitement équilibré et parfaitement faux : il suffit de se tromper des deux côtés.
+
+? Au 31 décembre, on oublie d’enregistrer une dotation aux amortissements de 10 000 €. Le bilan est-il équilibré ?
++ Oui : l’actif et le résultat sont tous deux trop élevés de 10 000 €
+~ Non : il manque 10 000 € à l’actif
+~ Non : il manque 10 000 € au passif
+> L’équilibre prouve que chaque écriture a deux jambes. Il ne prouve pas que toutes les écritures sont là.
+
+?! Voici les chiffres d’une société : capitaux propres au début, 412 000 € ; à la fin, 498 000 €. Bénéfice de l’année : 74 000 €. Dividendes versés sur l’année précédente : 28 000 €. Subvention d’investissement reçue : 36 000 €, dont 6 000 € passés au résultat. Dotation aux amortissements dérogatoires : 4 000 €. Reste-t-il un écart ?
+> **Départ.** 412 000 €.
+> **Mouvements.** + 74 000 − 28 000 + (36 000 − 6 000) + 4 000 = + 80 000 €.
+> **Attendu.** 492 000 €.
+> **Écart.** 498 000 − 492 000 = 6 000 €. C’est justement le montant de la quote-part de subvention : on a sans doute oublié de débiter le compte 139. L’anomalie est trouvée.
+
+= Contrôle de cohérence : Comparaison de deux documents qui doivent donner le même chiffre.
+= Anomalie : Différence ou absence qui demande une explication.
+
+!retenir Deux chemins vers le même chiffre. S’ils se croisent, on signe. Sinon, on cherche.
+
+# L’annexe et ses tableaux | 4
+
+Une banquière lit le bilan de Kerdoran en trois minutes. Puis elle ouvre l’annexe et y reste une heure. « Vous ne regardez pas les chiffres ? » demande Soizic. « Si. Mais c’est ici qu’ils se confessent. »
+
+## À quoi sert l’annexe
+
+Elle **complète** et **commente** le bilan et le compte de résultat. Elle ne répète pas. Elle ne remplace pas non plus : écrire dans l’annexe « nous avons oublié 30 000 € d’amortissements » ne corrige rien.
+
+%pyramide Ce que l’on y trouve : Règles choisies > Faits importants de l’année > Tableaux de détail du bilan > Explications du résultat > Engagements, filiales, dirigeants
+
+## Qui doit en faire une ?
+
+Deux modèles de comptes existent : le modèle **de base** et le modèle **abrégé**.
+
+| Taille | Seuils, deux sur trois | Obligation |
+| **Micro-entreprise** | Bilan 450 000 €, ventes 900 000 €, 10 salariés | Dispensée d’annexe, sauf quelques informations au pied du bilan |
+| **Petite** entreprise | Bilan 7,5 M€, ventes 15 M€, 50 salariés | Modèle abrégé possible |
+| Au-delà | | Modèle de base |
+
+## Le tableau des immobilisations
+
+| | Début | Plus | Moins | Fin |
+| Coût | 800 000 | 430 000 | 60 000 | 1 170 000 |
+| Amortissements | 320 000 | 95 000 | 45 000 | 370 000 |
+| **Valeur nette** | **480 000** | | | **800 000** |
+
+## Le tableau des provisions et des dépréciations
+
+| | Début | Dotations | Reprises utilisées | Reprises sans objet | Fin |
+| Provisions pour litiges | 43 000 | 5 000 | 40 000 | 8 000 | 0 |
+| Provisions pour garanties | 150 000 | 30 000 | 0 | 0 | 180 000 |
+| Dépréciations des stocks | 3 000 | 7 200 | 3 000 | 0 | 7 200 |
+| **Total** | **196 000** | **42 200** | **43 000** | **8 000** | **187 200** |
+
+Une reprise **utilisée** : la dépense est arrivée. Une reprise **sans objet** : elle n’arrivera pas. Une entreprise qui reprend chaque année beaucoup « sans objet » exagère peut-être ses provisions.
+
+## Le tableau de variation des capitaux propres
+
+Voici celui de Kerdoran Énergie. L’année a été chargée : une augmentation de capital, un dividende, une subvention.
+
+| Poste | Début | Affectation | Autres hausses | Baisses | Fin |
+| Capital | 500 000 | | 125 000 | | 625 000 |
+| Primes | 0 | | 37 500 | 7 500 | 30 000 |
+| Réserve légale | 46 000 | 4 000 | | | 50 000 |
+| Autres réserves | 0 | 90 000 | | | 90 000 |
+| Report à nouveau | 4 200 | − 2 000 | | | 2 200 |
+| Résultat de l’an dernier | 140 000 | − 140 000 | | | 0 |
+| Résultat de l’année | | | 96 000 | | 96 000 |
+| Subventions | 0 | | 60 000 | 7 500 | 52 500 |
+| **Total** | **690 200** | **− 48 000** | **318 500** | **15 000** | **945 700** |
+
+La colonne « Affectation » se termine par − 48 000 € : c’est exactement le dividende voté. Contrôle : 690 200 − 48 000 + 318 500 − 15 000 = 945 700 €.
+
+## Le tableau des changements
+
+| Changement | Avant | Après | Raison | Effet |
+| Méthode des stocks | Premier entré, premier sorti | Coût moyen | Prix très variables, meilleure image de la marge | − 11 250 en report à nouveau |
+| Durée des moules | 5 ans | 8 ans | Nouvelle résine plus résistante | Dotation plus faible de 10 000 par an |
+
+## Les autres informations attendues
+
+- Les **engagements** donnés et reçus.
+- Le **crédit-bail** : valeur, redevances payées et restantes, prix d’achat.
+- Les **événements** postérieurs à la clôture.
+- Les **échéances** des créances et des dettes.
+- Les **filiales** et participations : part détenue, capitaux propres, dernier résultat.
+- L’**effectif** moyen, et les sommes données aux dirigeants, si elles ne révèlent pas le salaire d’une personne identifiable.
+
+## La clarté avant la quantité
+
+L’annexe ne doit pas devenir un annuaire. On donne ce qui est **significatif** : ce qui pourrait changer l’avis du lecteur. Une page claire vaut mieux que dix pages prudentes.
+
+? Une société est caution pour 300 000 €, soit la moitié de ses capitaux propres. Le directeur préfère ne pas l’écrire, « pour ne pas inquiéter ». Que répondez-vous ?
++ L’information est significative : la cacher rendrait les comptes trompeurs
+~ C’est son droit, l’annexe est libre
+~ Il suffit d’en parler à la banque
+> Un engagement de cette taille peut changer une décision. L’annexe existe précisément pour cela.
+
+?! Complétez le tableau de variation des capitaux propres, puis vérifiez. Début : capital 300 000 €, réserves 84 000 €, report à nouveau − 9 000 €, résultat 52 000 €. L’assemblée efface le report à nouveau négatif, dote la réserve légale de 2 150 €, distribue 20 000 € et met le reste en autres réserves. Dans l’année : réduction de capital de 30 000 €, remboursée aux associés, et bénéfice de 61 000 €.
+> **Affectation.** 52 000 − 9 000 − 2 150 − 20 000 = 20 850 € en autres réserves.
+> **Capital.** 300 000 − 30 000 = 270 000 €.
+> **Réserves.** 84 000 + 2 150 + 20 850 = 107 000 €.
+> **Report à nouveau.** 0 €. **Résultat.** 61 000 €.
+> **Total de fin.** 438 000 €.
+> **Contrôle.** Début : 427 000 €. − 20 000 − 30 000 + 61 000 = 438 000 €.
+
+= Annexe : Partie des comptes annuels qui complète et explique le bilan et le compte de résultat.
+= Information significative : Information dont l’absence pourrait changer la décision d’un lecteur.
+= Tableau de variation : Tableau qui relie le début et la fin de l’année, mouvement par mouvement.
+
+!retenir Le bilan montre, l’annexe explique. Et chaque tableau a la même grammaire : début, plus, moins, fin.
+
+# Une maison sans propriétaire | 5
+
+Le samedi matin, Gwen range sa calculatrice de chantier et file au bord du Ter. Elle est trésorière des **Voiles du Ter**, une association qui apprend la voile à des enfants. Moins de zéros, plus de gilets de sauvetage. Mais les comptes, eux, sont tout aussi sérieux.
+
+## Ce qu’est une association
+
+Une **association** est un accord entre des personnes qui mettent en commun leurs connaissances ou leur activité pour un but **autre que partager des bénéfices**. La loi date du 1er juillet 1901.
+
+| | Société | Association |
+| But | Gagner de l’argent et le partager | Réaliser un projet |
+| Personnes | Des associés | Des membres, ou adhérents |
+| Ce que l’on détient | Des parts ou des actions | Une carte de membre, sans valeur de vente |
+| Résultat positif | Un **bénéfice** | Un **excédent** |
+| Il va où ? | Dividendes ou réserves | **Toujours** dans l’association |
+| À la fin | Les associés se partagent le reste | Le reste va à une autre œuvre, jamais aux membres |
+
+Une association a donc le droit de gagner de l’argent. Elle n’a pas le droit de le distribuer.
+
+!exemple [L’excédent des glaces] La buvette de la régate rapporte 2 400 € de plus que prévu. Un parent propose : « On se fait un bon restaurant entre bénévoles ? » Gwen répond : « On s’achète deux gilets neufs, et tu apportes le gâteau. »
+
+## Un cadre, plusieurs tailles
+
+%pyramide Du plus simple au plus surveillé : Association non déclarée > Association déclarée à la préfecture > Association agréée par l’État > Association reconnue d’utilité publique
+
+Une association **déclarée** peut ouvrir un compte bancaire, signer un contrat, embaucher. Une association reconnue d’**utilité publique** peut recevoir des dons et des legs plus largement, en échange d’un contrôle plus fort.
+
+## D’où vient l’argent ?
+
+| Source | Exemple aux Voiles du Ter |
+| **Privée** : les membres | Cotisations, 20 € par personne |
+| **Privée** : le public | Dons, legs, mécénat d’entreprise |
+| **Privée** : l’activité | Stages, location de bateaux, buvette |
+| **Publique** | Subventions de la ville, de la région, de l’Europe |
+
+Dépendre d’une seule source est dangereux. Si la ville donne 80 % du budget et change d’avis, les bateaux restent à terre.
+
+## Faut-il tenir une comptabilité complète ?
+
+Une très petite association peut noter ses recettes et ses dépenses dans un cahier. À partir de certains seuils, la loi demande de vrais **comptes annuels** : bilan, compte de résultat, annexe.
+
+| Situation | Conséquence |
+| Plus de **153 000 €** de subventions publiques françaises dans l’année | Comptes annuels, publication, commissaire aux comptes |
+| Plus de **153 000 €** de dons donnant droit à une réduction d’impôt | Comptes annuels, publication, commissaire aux comptes |
+| Activité économique, avec deux seuils sur trois dépassés | Comptes annuels et commissaire aux comptes |
+
+Les trois seuils de la dernière ligne sont : **50** salariés, **3,1 millions** d’euros de ressources, **1,55 million** d’euros de bilan.
+
+Les aides de l’**Union européenne** ne comptent pas dans les 153 000 € de subventions.
+
+La publication se fait au Journal officiel, dans les **trois mois** qui suivent l’approbation des comptes.
+
+?! Dites si chaque association doit nommer un commissaire aux comptes. A : 120 000 € de la ville et 60 000 € de la région. B : 140 000 € de l’État et 90 000 € de l’Union européenne. C : 58 salariés, 2 800 000 € de ressources, 1 700 000 € de bilan. D : 160 000 € de cotisations, aucune aide.
+> **A. Oui.** 180 000 € de subventions publiques. On additionne les aides.
+> **B. Non.** L’aide européenne ne compte pas : reste 140 000 €.
+> **C. Oui, si l’activité est économique.** Deux seuils sur trois sont dépassés : les salariés et le bilan.
+> **D. Non.** Des cotisations ne sont ni des subventions, ni des dons.
+
+## Quel plan de comptes ?
+
+Les associations appliquent le plan comptable général **et** un règlement qui ajoute leurs particularités : fonds propres, fonds dédiés, legs, bénévolat. On y retrouve les mêmes amortissements, les mêmes provisions, la même balance.
+
+? Une association termine l’année avec 9 000 € d’excédent. Que peut-elle faire ?
++ Le garder en réserve pour un futur bateau
+~ Le partager entre les membres fondateurs
+~ Le verser aux bénévoles, selon leurs heures
+> L’excédent sert le projet. Les bénévoles peuvent être remboursés de leurs frais, sur justificatif, mais pas payés.
+
+= Association : Groupe de personnes réunies autour d’un but autre que le partage de bénéfices.
+= Excédent : Résultat positif d’une association.
+= Adhérent : Personne membre d’une association.
+= Mécénat : Soutien donné par une entreprise à une œuvre, sans publicité équivalente en échange.
+
+!retenir Une association peut gagner, jamais partager. Et à 153 000 € d’argent public ou de dons, elle montre ses comptes à tout le monde.
+
+# Des fonds propres sans actionnaires | 5
+
+Aux Voiles du Ter, personne n’a apporté de capital. Pourtant il y a neuf bateaux, un hangar et 40 000 € en banque. À qui est tout cela ? « À personne, répond Gwen. Enfin, si : au projet. »
+
+## Le bilan, en haut à droite
+
+| Dans une société | Dans une association |
+| Capital, 101 | **Fonds propres**, 102 et 103 |
+| Réserves, 106 | Réserves, 106, souvent « pour projet » |
+| Report à nouveau, 110 ou 119 | Le même |
+| Résultat, 120 ou 129 | Excédent, 120, ou déficit, 129 |
+| Subventions d’investissement, 13 | Les mêmes |
+| | Et juste dessous : fonds **reportés** et fonds **dédiés**, 19 |
+
+## Avec ou sans retour possible
+
+La ville donne un ponton flottant de 12 000 € « pour toujours ». La région prête un bateau de sécurité de 25 000 €, qu’elle reprendra si l’école de voile s’arrête.
+
+| Apport | Question | Compte |
+| Le ponton | Personne ne pourra le reprendre | **102**, sans droit de reprise |
+| Le bateau de sécurité | La région le récupère si l’activité cesse | **103**, avec droit de reprise |
+
+%ecriture 5 mars | Ponton donné pour toujours, pour renforcer l’association
+d 215 Installations techniques, matériels et outillage = 12 000
+c 102 Fonds propres sans droit de reprise = 12 000
+
+%ecriture 5 mars | Bateau confié avec droit de reprise
+d 218 Autres immobilisations corporelles = 25 000
+c 103 Fonds propres avec droit de reprise = 25 000
+
+La condition de reprise porte sur l’**arrêt de l’activité** ou la **dissolution** de l’association.
+
+## Quand le bateau vieillit
+
+Le bateau de sécurité s’use comme les autres : on l’amortit, en charge, sur dix ans. Le droit de reprise n’y change rien.
+
+%ecriture 31 décembre | Usure du bateau confié, 25 000 ÷ 10
+d 68112 Dotations aux amortissements des immobilisations corporelles = 2 500
+c 2818 Amortissements des autres immobilisations corporelles = 2 500
+
+La vraie question est écrite dans la **convention** d’apport : dans quel état faudra-t-il rendre le bateau ?
+
+| La convention dit | Conséquence |
+| « Rendu en l’état » | Rien de plus à prévoir |
+| « Rendu en état neuf », ou remplacé | L’association aura une dépense : elle la prépare avec une provision |
+
+## Affecter l’excédent
+
+L’assemblée des Voiles du Ter approuve un excédent de 9 000 €. Elle met 6 000 € de côté pour un bateau et laisse le reste.
+
+%ecriture 12 mai | Affectation de l’excédent
+d 120 Excédent de l’exercice = 9 000
+c 106 Réserves pour projet de l’association = 6 000
+c 110 Report à nouveau = 3 000
+
+Pas de réserve légale, pas de dividende. Le tableau d’affectation tient sur une carte postale.
+
+## Une réserve n’est pas un fonds dédié
+
+| | Réserve pour projet | Fonds dédié |
+| Qui décide ? | L’**association** elle-même | Celui qui **donne** l’argent |
+| Peut-on changer d’avis ? | Oui, par un vote | Non, sans l’accord du donateur |
+| Quand ? | Après la clôture, sur l’excédent | **Avant** de calculer le résultat |
+| Où ? | Dans les fonds propres | Juste en dessous |
+
+!attention [Le même mot « projet »] Beaucoup de candidats confondent les deux. Demandez-vous toujours : qui a choisi le projet ?
+
+? Une personne donne 8 000 € et écrit : « Pour acheter un minibus, rien d’autre. » À la fin de l’année, l’association n’a rien acheté. Où se trouvent les 8 000 € ?
++ En fonds dédiés
+~ En réserve pour projet de l’association
+~ En fonds propres avec droit de reprise
+> Le donateur a fixé l’usage. L’argent attend le minibus.
+
+?! Une association reçoit dans l’année : A : un piano de 7 000 €, donné par un membre sans condition, dans le but écrit de renforcer durablement ses moyens. B : un local de 90 000 €, apporté par une fondation, qui le reprendra en l’état si l’association est dissoute ; durée de 30 ans. Passez les écritures de l’arrivée et du premier amortissement du local, en année pleine.
+> %ecriture Arrivée des deux biens
+> d 218 Autres immobilisations corporelles = 7 000
+> d 213 Constructions = 90 000
+> c 102 Fonds propres sans droit de reprise = 7 000
+> c 103 Fonds propres avec droit de reprise = 90 000
+> %ecriture 31 décembre | Usure du local
+> d 68112 Dotations aux amortissements des immobilisations corporelles = 3 000
+> c 2813 Amortissements des constructions = 3 000
+> **Pas de provision.** Le local sera rendu en l’état.
+
+= Fonds propres sans droit de reprise : Apport donné définitivement à l’association.
+= Fonds propres avec droit de reprise : Apport que le donateur récupère si l’activité ou l’association s’arrête.
+= Réserve pour projet : Part d’excédent que l’association met de côté par sa propre décision.
+
+!retenir Donné pour toujours : 102. Peut repartir : 103. Et l’excédent reste toujours à la maison.
+
+# D’où vient cet euro ? | 5
+
+Sur la table de Gwen, cinq enveloppes. Une adhésion. Un stage. Un don. Un chèque des Chantiers Kerdoran. Une lettre de la ville. Cinq euros identiques, cinq comptes différents. L’euro n’a pas d’odeur, mais il a une histoire.
+
+## Trois questions
+
+%flux Devant chaque recette : Donne-t-on quelque chose en échange ? > L’argent est-il réservé à un projet ? > Devra-t-on peut-être le rendre ?
 
 | Recette | Réponse | Compte |
-| Adhésion de 20 €, pour soutenir | Aucun échange | 7561 |
-| Stage de voile à 180 € | Un service | 706 |
-| Don d’un voisin, 200 € | Aucun échange | 7541 |
-| Mécénat des Chantiers Kerdoran, 5 000 € | Aucun échange | 7542 |
-| Subvention de la ville pour les salaires | L’activité générale | 741 |
-| Bateau apporté par la ville, qui pourra le reprendre dans dix ans | Droit de reprise | 103 |
+| Adhésion de 20 €, pour soutenir | Aucun échange | **7561** Cotisations sans contrepartie |
+| Adhésion de 90 €, avec dix séances | Un échange | **7562** Cotisations avec contrepartie |
+| Stage de voile, 180 € | Un service vendu | **706** |
+| Tee-shirt, 15 € | Un bien vendu | **707** |
+| Don d’un voisin, 200 € | Aucun échange | **7541** Dons manuels |
+| Chèque des Chantiers Kerdoran, 5 000 € | Aucun échange | **7542** Mécénats |
+| Aide de la ville pour les salaires | Aide au fonctionnement | **741** |
+| Aide de la région pour un bateau | Un investissement | **131** |
 
-## Un projet sur deux ans
+## L’adhésion
 
-La région verse 45 000 € pour un bateau accessible aux personnes en fauteuil. Année 1 : 27 000 € dépensés. Année 2 : 14 000 €.
+%ecriture 15 septembre | 120 adhésions de soutien à 20 €
+d 512 Banques = 2 400
+c 7561 Cotisations sans contrepartie = 2 400
 
-?! Suivez les fonds dédiés pendant deux ans.
-> **Année 1.** Reste 45 000 − 27 000 = 18 000 €. Débit 6894, crédit 194.
-> **Année 2.** On utilise 14 000 €. Débit 194, crédit 7894.
-> **Solde.** 4 000 € attendent encore. Si le projet est fini, l’association rend la somme ou demande l’accord de la région pour l’utiliser ailleurs.
-> **Le piège.** Croire à un bel excédent en année 1.
+La cotisation se compte quand elle est **encaissée**. Si l’association lance un appel et peut vraiment réclamer l’argent, elle la compte dès l’appel. Une cotisation de l’année prochaine, encaissée en décembre, attend au compte 487.
 
-## Montrer les heures données
+## Le don manuel
 
-| Contribution | Débit | Crédit |
-| Bénévoles, 500 heures à 15 € | 864 pour 7 500 | 875 pour 7 500 |
-| Local prêté par la ville, valeur 6 000 € | 861 pour 6 000 | 871 pour 6 000 |
+Un **don manuel** se donne de la main à la main : pièces, chèque, virement. On le compte au moment où on le reçoit.
 
-Ces lignes se placent sous le résultat. Elles s’annulent, mais elles racontent la vraie taille de l’association.
+Un don en **nature**, par exemple des cordages neufs, dépend de son usage :
 
-## Quand on fait appel aux passants
+| Usage du don | Traitement |
+| Gardé et utilisé longtemps, comme un moteur | Une immobilisation, face au compte 7541 |
+| Vendu ou consommé tout de suite | On regarde les contributions volontaires, deux chapitres plus loin |
 
-Une association qui demande de l’argent au public doit dire à quoi il a servi. Pour 100 € reçus :
+## Le mécénat, ou le parrainage ?
 
-%barres L’usage de 100 € de dons : Missions sociales 78 % > Recherche de fonds 13 % > Fonctionnement 9 %
+Kerdoran donne 5 000 €. Deux histoires possibles.
 
-## Le budget du petit port
+| | **Mécénat** | **Parrainage** |
+| L’entreprise reçoit | Un remerciement discret | Une vraie publicité, comme un grand logo sur la voile |
+| Pour l’association | 7542, dès la **signature** de la convention | 706, parrainages, quand la publicité est **faite** |
+| Pour l’entreprise | Un don, avec une réduction d’impôt possible | Une dépense de publicité |
 
-La commune prépare 640 000 € de travaux sur les quais.
+!exemple [La taille du logo] « Merci à Kerdoran » en petit, au bas du programme : mécénat. « KERDORAN » sur six mètres de voile pendant tout l’été : parrainage. La règle regarde l’équilibre entre le chèque et la publicité.
+
+## La subvention de la ville
+
+La ville a voté 18 000 € pour l’année civile. L’arrêté est reçu le 20 mars. Le versement arrive en deux fois.
+
+%ecriture 20 mars | Subvention accordée
+d 441 État et autres collectivités, subventions à recevoir = 18 000
+c 741 Subventions d’exploitation = 18 000
+
+%ecriture 30 avril | Premier versement
+d 512 Banques = 12 000
+c 441 État et autres collectivités, subventions à recevoir = 12 000
+
+Une subvention accordée pour **plusieurs années** se partage : la part des années suivantes va en 487.
+
+## L’appel au public
+
+Une association lance une collecte à la télévision, par courrier ou sur Internet : elle fait appel à la **générosité du public**. Elle doit d’abord déclarer sa campagne quand les dons dépassent 153 000 €. Nous verrons les tableaux qu’elle doit publier.
+
+? Un magasin verse 3 000 € à l’école de voile. En échange, son nom couvre la coque de trois bateaux pendant une saison. Quel compte ?
++ 706, c’est une vente de publicité
+~ 7542, c’est du mécénat
+~ 7541, c’est un don manuel
+> L’échange est réel. Le chèque achète une publicité visible.
+
+?! Classez et passez en une seule écriture les recettes de la fête annuelle, toutes versées à la banque : 640 € de crêpes vendues, 310 € de dons dans une boîte, 1 500 € de mécénat d’une boulangerie, 400 € d’adhésions de soutien, dont 100 € pour l’année prochaine.
+> %ecriture Fête annuelle
+> d 512 Banques = 2 850
+> c 707 Ventes de marchandises = 640
+> c 7541 Dons manuels = 310
+> c 7542 Mécénats = 1 500
+> c 7561 Cotisations sans contrepartie = 300
+> c 487 Produits constatés d’avance = 100
+
+= Don manuel : Don remis directement, sans acte devant notaire.
+= Cotisation sans contrepartie : Adhésion versée pour soutenir, sans avantage en échange.
+= Parrainage : Soutien d’une entreprise en échange d’une publicité visible.
+= Générosité du public : Dons, legs et mécénat demandés au public par une campagne.
+
+!retenir Un échange ? C’est une vente. Pas d’échange ? 7541, 7542 ou 7561. Pour investir ? 131.
+
+# L’argent qui attend son projet | 5
+
+La région envoie 45 000 € pour un bateau que l’on peut piloter en fauteuil roulant. Le 31 décembre, 27 000 € sont dépensés. Le compte de résultat montre un superbe excédent. Un parent applaudit. Gwen efface : « Dix-huit mille euros ne sont pas à nous. Ils sont au bateau. »
+
+## Le fonds dédié
+
+Un **fonds dédié** est la part d’une ressource **réservée par le donateur à un projet défini**, et pas encore dépensée à la clôture.
+
+%flux La vie d’un fonds dédié : Une ressource reçue pour un projet précis > Une partie dépensée > Le reste mis au compte 194 > Utilisé l’année suivante, produit 7894
+
+| Origine de la ressource | Compte de fonds dédié |
+| Subvention d’exploitation | **194** |
+| Contributions d’autres organismes | 195 |
+| Générosité du public | 196 |
+
+## Deux années, trois écritures
+
+%ecriture 8 février N | Aide de la région
+d 512 Banques = 45 000
+c 741 Subventions d’exploitation = 45 000
+
+%ecriture 31 décembre N | Reste à dépenser : 45 000 − 27 000
+d 6894 Reports en fonds dédiés sur subventions = 18 000
+c 194 Fonds dédiés sur subventions d’exploitation = 18 000
+
+En N+1, l’association dépense encore 14 000 €.
+
+%ecriture 31 décembre N+1 | Une partie du reste est utilisée
+d 194 Fonds dédiés sur subventions d’exploitation = 14 000
+c 7894 Utilisations de fonds dédiés sur subventions = 14 000
+
+| Effet sur le résultat | N | N+1 |
+| Produit | 45 000 | 14 000 |
+| Dépenses du projet | − 27 000 | − 14 000 |
+| Mise en attente | − 18 000 | |
+| **Résultat du projet** | **0** | **0** |
+
+Un projet financé à 100 % ne rend l’association ni riche, ni pauvre. C’est tout l’intérêt.
+
+## Les 4 000 € qui restent
+
+Le projet est terminé et il reste de l’argent. Trois chemins :
+
+| Décision | Effet |
+| La région accepte un autre usage | Le fonds reste, pour le nouveau projet |
+| La région reprend la somme | Débit 194, crédit d’une dette envers la région |
+| Rien n’est décidé | On garde le fonds et l’on explique dans l’annexe |
+
+Un fonds dédié qui ne bouge pas pendant **deux ans** doit être expliqué dans l’annexe. Le lecteur a le droit de demander si le projet existe encore.
+
+## Quand ce n’est pas un fonds dédié
+
+| Situation | Bon traitement |
+| Une subvention pour le fonctionnement général | Rien : elle se compte en entier |
+| Une subvention donnée pour deux années civiles | Produit constaté d’avance, 487 |
+| Une aide pour acheter un bien durable | Subvention d’investissement, 131 |
+| Une décision de l’association de garder l’argent | Réserve pour projet, 106 |
+
+La différence entre 487 et 194 tient à la **raison** du décalage. L’aide concerne une période future : 487. L’aide concerne un projet pas encore fini : 194.
+
+!exemple [Le tableau à compléter] Le sujet donne souvent un tableau : fonds au début, ressources reçues, dépenses, fonds à la fin. Il se remplit comme une boîte à biscuits : début + reçu − mangé = reste.
+
+| Projet | Début | Reçu | Utilisé | Fin |
+| Bateau accessible | 18 000 | 0 | 14 000 | 4 000 |
+| Classe de mer | 0 | 12 000 | 7 500 | 4 500 |
+| **Total** | **18 000** | **12 000** | **21 500** | **8 500** |
+
+? Une fondation donne 10 000 € pour des ateliers. L’association dépense 12 000 €. Quel fonds dédié ?
++ Aucun : tout l’argent reçu a été utilisé
+~ 2 000 €
+~ 10 000 €
+> Un fonds dédié n’existe que s’il reste de l’argent. Ici, l’association a complété elle-même.
+
+?! Une association reçoit en N : A : 30 000 € d’un département pour un festival ; 21 000 € dépensés. B : 24 000 € d’une ville pour l’année scolaire de septembre à août. C : 6 000 € de dons collectés auprès du public pour offrir des combinaisons ; 2 500 € dépensés. Que fait-on au 31 décembre ?
+> **A.** Projet inachevé : 9 000 € en fonds dédiés, compte 194.
+> **B.** Période future : 8 mois sur 12, soit 16 000 €, en 487.
+> **C.** Projet inachevé, argent du public : 3 500 €, compte 196.
+> %ecriture 31 décembre N
+> d 6894 Reports en fonds dédiés sur subventions = 9 000
+> d 741 Subventions d’exploitation = 16 000
+> d 6896 Reports en fonds dédiés, générosité du public = 3 500
+> c 194 Fonds dédiés sur subventions d’exploitation = 9 000
+> c 487 Produits constatés d’avance = 16 000
+> c 196 Fonds dédiés, générosité du public = 3 500
+
+= Fonds dédié : Part d’une ressource réservée par le donateur à un projet et pas encore dépensée.
+= Projet défini : Action précise, voulue par le donateur, que l’on peut suivre séparément.
+
+!retenir Reçu pour un projet, pas dépensé : 6894 et 194. Dépensé plus tard : 194 et 7894. L’excédent reste honnête.
+
+# La maison de Mme Le Bihan | 5
+
+Mme Le Bihan n’avait jamais navigué. Mais chaque été, de sa fenêtre, elle regardait passer les petites voiles. À sa mort, le notaire appelle Gwen : elle a laissé à l’association sa maison, un peu d’argent, et une facture de plombier.
+
+## Legs et donation
+
+| | **Legs** | **Donation** |
+| Quand ? | À la mort de la personne | De son vivant |
+| Par quel papier ? | Un testament | Un acte chez le notaire |
+| L’association peut refuser ? | Oui | Oui |
+
+On compte le legs à la date où l’association l’**accepte**, sauf si une condition empêche encore le transfert.
+
+## Quatre boîtes à ouvrir
+
+%matrice Que contient un legs ? : Bien que l’on garde = Une immobilisation, au compte 21 > Bien que l’on va vendre = Compte 24, biens destinés à être cédés > Argent en attente = Compte 461, créances reçues par legs > Dettes du défunt = Compte 466, dettes des legs
+
+L’association a accepté le legs le 10 octobre.
+
+| Élément | Valeur | Destin |
+| Maison | 180 000 | À vendre |
+| Comptes bancaires | 26 000 | À recevoir du notaire |
+| Facture du plombier et frais | 6 000 | À payer |
+| **Valeur nette** | **200 000** | |
+
+%ecriture 10 octobre | Legs accepté
+d 24 Biens reçus par legs destinés à être cédés = 180 000
+d 461 Créances reçues par legs ou donations = 26 000
+c 466 Dettes des legs ou donations = 6 000
+c 7543 Legs, donations et assurances-vie = 200 000
+
+Si Mme Le Bihan avait écrit « pour renforcer durablement les fonds propres », le crédit irait au compte 102, sans passer par le résultat.
+
+## L’argent n’est pas encore là
+
+Le produit est énorme, mais la maison n’est pas vendue. L’association ne peut rien acheter avec un toit. On met donc en attente la partie **pas encore encaissée** : ce sont les **fonds reportés**.
+
+Au 31 décembre, le notaire a versé les 26 000 € et payé les 6 000 € de dettes avec cette somme. Reste la maison.
+
+%ecriture 5 décembre | Virement du notaire, dettes déduites
+d 512 Banques = 20 000
+d 466 Dettes des legs ou donations = 6 000
+c 461 Créances reçues par legs ou donations = 26 000
+
+%ecriture 31 décembre | Partie du legs pas encore réalisée
+d 6891 Reports en fonds reportés = 180 000
+c 1911 Fonds reportés liés aux legs ou donations = 180 000
+
+Le résultat de l’année ne garde que 20 000 € : la somme vraiment reçue.
+
+## La maison est vendue
+
+En avril, la maison part à 188 000 €. Le gain de 8 000 € fait partie du legs.
+
+%ecriture 14 avril | Vente de la maison
+d 512 Banques = 188 000
+c 7571 Cessions d’immobilisations reçues par legs = 188 000
+
+%ecriture 14 avril | La maison quitte le bilan
+d 6521 Valeurs comptables, immobilisations reçues par legs = 180 000
+c 24 Biens reçus par legs destinés à être cédés = 180 000
+
+%ecriture 14 avril | Le fonds reporté est libéré
+d 1911 Fonds reportés liés aux legs ou donations = 180 000
+c 7891 Utilisations de fonds reportés = 180 000
+
+Les numéros 7571 et 6521 sont propres aux associations. Au compte de résultat, tout se retrouve dans une seule rubrique, « Legs, donations et assurances-vie » : le prix de vente, la valeur de la maison et le fonds reporté. L’annexe donne le détail.
+
+Effet total de l’année : 188 000 − 180 000 + 180 000 = **188 000 €**, l’argent réellement arrivé.
+
+Entre l’acceptation et la vente, l’assurance et la taxe foncière de la maison sont des charges ordinaires. Un loyer reçu serait un produit.
+
+## Reporté ou dédié ?
+
+| | Fonds **reporté**, 191 | Fonds **dédié**, 194 à 196 |
+| Que manque-t-il ? | L’**argent** : le bien n’est pas encore vendu | Le **projet** : l’argent est là, la dépense non |
+| Quand se vide-t-il ? | À la vente ou à l’encaissement | À la dépense |
+
+Un legs peut vivre les deux étapes. Si Mme Le Bihan voulait « des bateaux pour les enfants du quartier », l’argent de la maison, une fois encaissé, devient un fonds dédié jusqu’à l’achat des bateaux.
+
+## L’assurance-vie
+
+Une personne peut aussi nommer l’association dans son contrat d’assurance-vie. On compte le produit quand l’argent arrive : compte 7543. Rien n’est à vendre, rien n’est à reporter.
+
+? Une association garde la maison reçue par legs pour y loger ses stagiaires. Quel compte utiliser ?
++ 213 Constructions, puis un amortissement
+~ 24 Biens destinés à être cédés
+~ 194 Fonds dédiés
+> Elle va s’en servir longtemps. C’est une immobilisation ordinaire.
+
+?! Une association accepte en juin un legs : appartement de 120 000 € à vendre, titres et livret pour 34 000 €, impôts restant dus par le défunt 4 000 €. Au 31 décembre, seuls les 34 000 € sont encaissés et les 4 000 € payés. Passez l’acceptation et la clôture. Quel est l’effet sur le résultat ?
+> %ecriture Juin | Legs accepté
+> d 24 Biens reçus par legs destinés à être cédés = 120 000
+> d 461 Créances reçues par legs ou donations = 34 000
+> c 466 Dettes des legs ou donations = 4 000
+> c 7543 Legs, donations et assurances-vie = 150 000
+> %ecriture 31 décembre | Appartement pas encore vendu
+> d 6891 Reports en fonds reportés = 120 000
+> c 1911 Fonds reportés liés aux legs ou donations = 120 000
+> **Effet.** 150 000 − 120 000 = 30 000 €, l’argent réellement disponible.
+
+= Legs : Bien ou argent laissé par testament.
+= Donation : Don fait de son vivant, par un acte chez le notaire.
+= Fonds reporté : Part d’un legs ou d’une donation acceptée mais pas encore transformée en argent.
+
+!retenir Le legs entre en 7543 quand on l’accepte. Ce qui n’est pas encaissé patiente en 1911. Et la maison à vendre dort au compte 24.
+
+# Cinq cents heures offertes | 5
+
+Le compte de résultat des Voiles du Ter affiche 95 000 € de dépenses. Un élu fronce les sourcils : « C’est tout ? Pour deux cents enfants ? » Gwen sort un carnet : cinq cents heures données par des parents, un local prêté, trois tonnes de patience. Rien de tout cela n’avait de facture.
+
+## Donner sans argent
+
+Les **contributions volontaires en nature** sont des cadeaux qui ne passent pas par la banque.
+
+| Cadeau | Compte de charge | Compte de produit |
+| Heures des bénévoles | **864** Personnel bénévole | **875** Bénévolat |
+| Local prêté gratuitement | **861** Mises à disposition gratuites | **871** Prestations en nature |
+| Service offert, comme une impression | **862** Prestations | **871** Prestations en nature |
+| Nourriture ou matériel à distribuer | **860** Secours en nature | **870** Dons en nature |
+
+Ces comptes vivent dans la **classe 8**, sous le résultat. Débit et crédit sont toujours égaux. Le résultat ne bouge pas d’un centime.
+
+## Faut-il les compter ?
+
+Oui, si les **deux** conditions sont réunies :
+
+1. elles sont **essentielles** pour comprendre l’activité ;
+2. l’association sait les **recenser** et leur donner une **valeur**.
+
+Sinon, l’annexe explique pourquoi on ne les compte pas, et décrit l’aide avec des mots.
+
+## Combien vaut une heure donnée ?
+
+On prend le salaire que l’on paierait pour le même travail. Un parent qui surveille le parking ne vaut pas le tarif d’un pilote de ligne, même s’il est pilote de ligne le reste de la semaine.
+
+%ecriture 31 décembre | 500 heures de bénévolat à 15 €
+d 864 Personnel bénévole = 7 500
+c 875 Bénévolat = 7 500
+
+%ecriture 31 décembre | Local prêté par la ville, loyer habituel 6 000 €
+d 861 Mises à disposition gratuites de biens = 6 000
+c 871 Prestations en nature = 6 000
+
+Voici le pied du compte de résultat :
+
+| Charges | Montant | Produits | Montant |
+| Total des charges | 95 000 | Total des produits | 97 200 |
+| Excédent | 2 200 | | |
+| **Contributions volontaires** | | **Contributions volontaires** | |
+| Mises à disposition | 6 000 | Prestations en nature | 6 000 |
+| Personnel bénévole | 7 500 | Bénévolat | 7 500 |
+| **Total** | **13 500** | **Total** | **13 500** |
+
+L’élu lit maintenant la vraie taille de l’association : 108 500 € d’activité.
+
+## Le carnet qui prouve tout
+
+Pas de carnet, pas de valeur. On note la date, le nom, la mission et la durée. C’est utile aussi pour une demande de subvention : certaines collectivités acceptent le bénévolat dans le plan de financement.
+
+!attention [Ce qui n’est pas du bénévolat] Les frais remboursés à un bénévole sont de vraies dépenses, compte 625. Et si le bénévole **renonce** au remboursement et le signale par écrit, c’est un don : la charge reste, face au compte 7541.
+
+## Le bénévole qui offre ses kilomètres
+
+Un parent a roulé pour l’association : 240 € de frais. Il renonce au remboursement.
+
+%ecriture 31 décembre | Frais abandonnés par un bénévole
+d 625 Déplacements, missions et réceptions = 240
+c 7541 Dons manuels, abandons de frais par les bénévoles = 240
+
+Selon les règles fiscales, il peut obtenir une réduction d’impôt, comme pour un don d’argent.
+
+? Une banque alimentaire reçoit 40 tonnes de nourriture et la distribue. Ces dons ne figurent nulle part dans ses comptes. Que lui dites-vous ?
++ Ces dons sont essentiels pour comprendre son activité : il faut les compter en classe 8, ou expliquer pourquoi on ne le fait pas
+~ C’est normal, il n’y a pas de facture
+~ Il faut les inscrire en chiffre d’affaires
+> Sans ces 40 tonnes, le lecteur verrait un hangar, deux camions et aucune raison d’exister.
+
+?! Un club de lecture pour enfants hospitalisés utilise dans l’année : 1 200 heures de bénévoles, au tarif de 14 € ; une salle prêtée par l’hôpital, 250 € par mois ; 800 livres neufs offerts par un éditeur et donnés aux enfants, 6 € pièce. Passez les écritures. Quel est l’effet sur l’excédent ?
+> %ecriture 31 décembre | Contributions volontaires de l’année
+> d 864 Personnel bénévole = 16 800
+> d 861 Mises à disposition gratuites de biens = 3 000
+> d 860 Secours en nature = 4 800
+> c 875 Bénévolat = 16 800
+> c 871 Prestations en nature = 3 000
+> c 870 Dons en nature = 4 800
+> **Effet.** Aucun. Les 24 600 € sont présentés sous le résultat, des deux côtés.
+
+= Contribution volontaire en nature : Travail, bien ou service offert sans argent.
+= Bénévole : Personne qui donne son temps sans être payée.
+
+!retenir Le bénévolat ne change pas le résultat. Il change le regard sur le résultat.
+
+# Rendre des comptes à la générosité | 5
+
+Une donatrice écrit : « J’ai donné 50 €. Où sont-ils ? » C’est la meilleure question du monde. Une association qui sait répondre en une page reçoit souvent un deuxième chèque.
+
+## Deux tableaux de plus
+
+Une association qui fait appel à la générosité du public, au-delà de 153 000 € de dons, ajoute deux tableaux à son annexe.
+
+| Tableau | Question |
+| **Compte de résultat par origine et par destination** | D’où vient **tout** l’argent, et à quoi sert-il ? |
+| **Compte d’emploi annuel des ressources** collectées auprès du public | À quoi ont servi les dons **du public** seulement ? |
+
+Le premier regarde toute l’association. Le second ouvre une fenêtre plus petite, celle des dons.
+
+## Changer de lunettes
+
+Le compte de résultat habituel classe les charges par **nature** : achats, salaires, loyers. Le donateur, lui, veut une **destination** : missions, recherche de dons, fonctionnement.
+
+Voici une grande association amie, qui soigne les oiseaux marins. Ses charges : 1 000 000 €.
+
+| Nature | Total | Missions sociales | Recherche de fonds | Fonctionnement |
+| Salaires | 520 000 | 416 000 | 52 000 | 52 000 |
+| Achats, soins | 260 000 | 260 000 | | |
+| Campagnes | 90 000 | | 78 000 | 12 000 |
+| Loyers et divers | 130 000 | 104 000 | | 26 000 |
+| **Total** | **1 000 000** | **780 000** | **130 000** | **90 000** |
+
+%barres Pour 100 € dépensés : Missions sociales 78 % > Recherche de fonds 13 % > Fonctionnement 9 %
+
+Une salariée qui soigne les oiseaux trois jours et fait la comptabilité un jour partage son salaire : trois quarts en missions, un quart en fonctionnement. La **clé** de partage est écrite dans l’annexe et reste la même d’une année sur l’autre.
+
+## Le compte d’emploi
+
+La même association a reçu 700 000 € du public et 300 000 € de subventions et de ventes.
+
+| Emplois des dons du public | Montant | Ressources du public | Montant |
+| Missions sociales | 520 000 | Dons manuels | 480 000 |
+| Recherche de fonds | 110 000 | Legs | 190 000 |
+| Fonctionnement | 40 000 | Mécénat | 30 000 |
+| **Total des emplois** | **670 000** | **Total des ressources** | **700 000** |
+| Reste de l’année | 30 000 | | |
+
+Les 30 000 € restants s’ajoutent aux dons non utilisés des années d’avant. Le tableau suit ce petit trésor année après année. Il tient aussi compte des biens durables achetés avec les dons.
+
+## Lire sans se tromper
+
+Un taux de missions sociales élevé rassure. Mais un taux de 99 % intrigue : qui paie l’électricité ? Une jeune association dépense aussi davantage pour se faire connaître. On compare à deux ou trois années, et à des associations du même métier.
+
+? Une association dépense 100 000 € : 60 000 € pour sa mission, 30 000 € pour ses campagnes, 10 000 € pour son siège. Un journal écrit « 40 % de votre argent disparaît ». Est-ce juste ?
++ Non : l’argent ne disparaît pas, mais 30 % pour les campagnes mérite une explication
+~ Oui, seules les missions comptent
+~ Non, car les campagnes sont des missions
+> Sans recherche de dons, il n’y a pas de dons. Sans siège, il n’y a pas de reçu. Mais l’association doit expliquer ce poids.
+
+?! Une association dépense 400 000 €. Salaires : 240 000 €, répartis selon le temps : 70 % missions, 10 % recherche de fonds, 20 % fonctionnement. Achats pour la mission : 90 000 €. Campagne d’appel aux dons : 30 000 €. Loyer : 40 000 €, dont trois quarts pour les salles d’activité et le reste pour les bureaux. Faites le tableau par destination et donnez les pourcentages.
+> **Missions.** 168 000 + 90 000 + 30 000 = 288 000 €, soit 72 %.
+> **Recherche de fonds.** 24 000 + 30 000 = 54 000 €, soit 13,5 %.
+> **Fonctionnement.** 48 000 + 10 000 = 58 000 €, soit 14,5 %.
+> **Contrôle.** 288 000 + 54 000 + 58 000 = 400 000 €.
+
+## Les comptes complets des Voiles du Ter
+
+Terminons par le résultat de l’année, tel que Gwen le présente aux familles.
+
+| Produits | Montant | Charges | Montant |
+| Stages et locations | 38 000 | Achats et entretien | 21 000 |
+| Cotisations | 4 200 | Assurances et loyers | 9 500 |
+| Subventions d’exploitation | 63 000 | Salaires et cotisations | 48 500 |
+| Dons et mécénat | 8 000 | Amortissements | 14 000 |
+| Quote-part de subventions d’investissement | 2 000 | Reports en fonds dédiés | 18 000 |
+| **Total** | **115 200** | **Total** | **111 000** |
+
+Excédent : **4 200 €**. Sans les fonds dédiés, on aurait annoncé 22 200 €, et quelqu’un aurait commandé un bateau de trop.
+
+= Missions sociales : Actions pour lesquelles l’association existe.
+= Compte d’emploi des ressources : Tableau qui montre l’usage des dons collectés auprès du public.
+= Clé de répartition : Règle choisie pour partager une charge entre plusieurs usages.
+
+!retenir La nature dit ce que l’on a acheté. La destination dit pourquoi. Un donateur lit la seconde.
+
+# Le budget du petit port | 5
+
+À la mairie, on ne parle ni de clients, ni de bénéfice. On parle d’habitants, de crédits et d’équilibre. Gwen y accompagne Yann, qui veut comprendre pourquoi la réparation des quais demande un vote, deux signatures et trois tampons. L’examen parle surtout des associations, mais un comptable croise souvent une commune : c’est un client, un financeur, un voisin.
+
+## Autoriser avant de dépenser
+
+Une entreprise fait un budget pour **prévoir**. Une commune vote un budget pour **autoriser**. Sans ligne au budget, pas de dépense.
+
+| Principe | Sens simple |
+| **Annualité** | Un budget pour une année civile |
+| **Unité** | Tout dans un même document, avec quelques budgets annexes |
+| **Universalité** | Toutes les recettes paient toutes les dépenses, sans compensation |
+| **Spécialité** | Chaque somme est autorisée pour un usage |
+| **Équilibre réel** | On n’emprunte pas pour rembourser ses emprunts |
+
+## Deux personnes, jamais une seule
+
+%flux Payer l’artisan du quai : Le maire commande > Il vérifie le travail > Il ordonne le paiement > Le comptable public contrôle > Le comptable public paie
+
+Le maire est l’**ordonnateur**. Le comptable public, un agent de l’État, tient la caisse. Celui qui décide ne paie pas. Celui qui paie ne décide pas. Et depuis 2023, un juge peut sanctionner un agent public pour une faute grave de gestion.
+
+## Deux sections
+
+| | **Fonctionnement** | **Investissement** |
+| Dépenses | Salaires, énergie, intérêts, fournitures | Travaux, achats durables, **capital** des emprunts |
+| Recettes | Impôts, dotations de l’État, loyers | Subventions, emprunts, remboursement de TVA |
+| Lien | L’excédent de fonctionnement aide à payer l’investissement | |
+
+Les intérêts sont en fonctionnement. Le capital remboursé est en investissement. Cette séparation est un piège classique.
+
+## Les quais à réparer
 
 | Donnée | Montant |
 | Recettes de fonctionnement | 1 900 000 |
 | Dépenses de fonctionnement | 1 650 000 |
+| Travaux des quais | 640 000 |
 | Capital des emprunts à rembourser | 110 000 |
 | Subventions | 220 000 |
 | Fonds de compensation pour la TVA | 80 000 |
@@ -7161,81 +12811,499 @@ La commune prépare 640 000 € de travaux sur les quais.
 > **Besoins d’investissement.** 640 000 + 110 000 = 750 000 €.
 > **Ressources sans emprunt.** 250 000 + 220 000 + 80 000 = 550 000 €.
 > **Emprunt.** 200 000 €.
-> **Équilibre réel.** Le capital à rembourser, 110 000 €, est couvert par l’excédent de 250 000 €. La commune n’emprunte pas pour rembourser ses emprunts. C’est bon.
+> **Équilibre réel.** Le capital à rembourser, 110 000 €, est couvert par l’excédent de 250 000 €. La commune n’emprunte pas pour rembourser. C’est bon.
+
+## Une comptabilité qui ressemble à la nôtre
+
+Les communes utilisent un plan de comptes appelé **M57**. On y retrouve les classes 1 à 7, les amortissements, les provisions, le rattachement des charges. L’idée de fond est la même : montrer une image fidèle.
+
+Chaque année, un document unique, le **compte financier unique**, réunit ce que tenaient autrefois séparément le maire et le comptable public.
+
+## Trois comptabilités côte à côte
+
+| | Entreprise | Association | Commune |
+| But | Un bénéfice | Un projet | Un service aux habitants |
+| Mot pour le gain | Bénéfice | Excédent | Excédent, à réinvestir |
+| Argent principal | Les ventes | Dons, aides, activité | Impôts et dotations |
+| Contrôle | Commissaire aux comptes | Commissaire, au-delà des seuils | Comptable public, préfet, chambre régionale des comptes |
+| Budget | Un outil | Un outil, souvent demandé par les financeurs | Une **loi** pour l’année |
 
 ? Le maire veut payer tout de suite un artisan qui part en vacances. Peut-il prendre l’argent dans la caisse du port ?
 + Non, seul le comptable public paie, ou un régisseur nommé pour cela
 ~ Oui, s’il garde le reçu
 ~ Oui, sous 1 000 €
-> Celui qui décide ne touche pas à l’argent. La règle protège aussi le maire.
+> La règle ne met pas en doute l’honnêteté du maire. Elle la protège.
+
+?! Une commune prévoit : recettes de fonctionnement 820 000 €, dépenses de fonctionnement 790 000 €, capital à rembourser 55 000 €, travaux 200 000 €, subventions 90 000 €. Le maire propose un emprunt de 135 000 €. Le budget est-il équilibré ? Est-il en équilibre réel ?
+> **Équilibre des sommes.** Besoins : 200 000 + 55 000 = 255 000 €. Ressources : 30 000 + 90 000 + 135 000 = 255 000 €. Les totaux sont égaux.
+> **Équilibre réel.** Le capital à rembourser, 55 000 €, doit être couvert par des ressources propres. L’excédent de fonctionnement n’est que de 30 000 €. Il manque 25 000 €, que l’emprunt viendrait payer.
+> **Conclusion.** Le budget n’est pas en équilibre réel. Il faut économiser, augmenter une recette propre ou réduire les travaux.
+
+= Ordonnateur : Personne qui décide une dépense publique et ordonne de la payer.
+= Comptable public : Agent de l’État qui contrôle, encaisse et paie pour la commune.
+= Équilibre réel : Règle qui interdit de rembourser le capital d’un emprunt avec un autre emprunt.
+= Dotation : Somme versée régulièrement par l’État à une commune.
 
 !retenir Une association protège les projets. Une commune protège l’équilibre. Aucune des deux ne partage de bénéfice.
 
-# Le sujet complet : la Corderie du Blavet | 6
+# Trois heures, cinq dossiers | 6
 
-Trois heures, calculatrice posée à droite, montre à gauche. La SA Corderie du Blavet, à Hennebont, clôture le 31 décembre. Capital : 800 000 €, soit 40 000 actions de 20 €. Chaque dossier se fait seul. Essayez avant de lire.
+Yann pose sa trousse sur la table. Dans la salle, on entend la pluie et quarante calculatrices qui s’allument. Il ouvre le sujet : une entreprise inconnue, quinze pages, cinq dossiers. Il ne calcule rien. Il lit, et il sourit : le dossier 4, il l’a déjà vécu un mardi de décembre, avec un chalutier.
 
-## Dossier 1 : la tresseuse, 5 points
+## L’épreuve en bref
 
-Prix : 340 000 €, remise de 5 %. Transport : 9 000 €. Installation : 18 000 €. Formation donnée par un salarié : 4 000 €. Démontage obligatoire dans dix ans : 30 000 €. Les bobines, 80 000 €, se changent tous les quatre ans. Le reste dure dix ans. Mise en service : 1er avril.
+| Point | Ce qu’il faut savoir |
+| Durée | **3 heures** |
+| Coefficient | 1 |
+| Document autorisé | La **liste des comptes** du plan comptable, sans note |
+| Calculatrice | **Autorisée** à partir de la session 2027 : vérifiez votre convocation |
+| Forme | Une entreprise, plusieurs dossiers indépendants |
+| On vous demande de | Calculer, enregistrer, justifier, conseiller |
 
-?! Calculez le coût d’entrée, les dotations de l’année et passez l’écriture liée au démontage.
+Le sujet 2026 parlait d’une société de travaux publics. Le premier dossier, sur les immobilisations, valait **8,5 points**. Venaient ensuite les capitaux propres, 5 points, les stocks, 4 points, et une association, 2,5 points.
+
+## Une matière qui trie
+
+En 2026, la moyenne était de **8,6 sur 20**. Quatre candidats sur dix seulement ont eu la moyenne, et trois sur dix sont descendus sous la note qui élimine. Ce n’est pas une question de talent : beaucoup arrivent avec des **impasses**.
+
+| Ce que le jury regrette | Votre réponse |
+| L’association est laissée en blanc | Cinq chapitres courts, et des points faciles |
+| L’écriture est là, l’explication non | Une phrase de règle à chaque question |
+| Les anciens comptes reviennent | Le carnet, deux chapitres plus loin |
+| Le calcul est juste, mais personne ne sait ce qu’il veut dire | Une phrase de conclusion avec des mots |
+| Les questions de conseil sont évitées | Deux arguments pour, un argument contre |
+
+## Une réponse en quatre temps
+
+%flux Le chemin d’une bonne réponse : La règle, en une phrase > Le calcul, ligne par ligne > L’écriture, numéro et nom > La conclusion, avec des mots simples
+
+!exemple [Copie fragile] « 6816 à 2915 : 16 000. »
+
+!exemple [Copie solide] « Un actif est déprécié quand sa valeur actuelle devient inférieure à sa valeur nette comptable. La valeur actuelle est la plus haute des deux : valeur vénale, 38 000 €, ou valeur d’usage, 44 000 €. La machine vaut 60 000 € en comptabilité. On déprécie donc de 60 000 − 44 000 = 16 000 €. Débit 68162, crédit 2915. Sa valeur au bilan devient 44 000 €. »
+
+Le montant est le même. La seconde copie gagne des points même si le calcul contient une faute.
+
+## Le plan de bataille
+
+| Temps | Action |
+| 0 h 00 à 0 h 10 | Lire tout, entourer les dates, noter la durée de chaque dossier |
+| 0 h 10 à 2 h 45 | Traiter les dossiers, environ sept minutes et demie par point |
+| 2 h 45 à 2 h 55 | Relire : équilibre, dates, numéros de comptes, phrases finales |
+| 2 h 55 à 3 h 00 | Numéroter les copies |
+
+Commencez par le dossier que vous aimez. Un début réussi calme les mains. Et gardez l’association pour le milieu, pas pour la fin : elle mérite mieux que vos trois dernières minutes.
+
+## La calculatrice, une fausse amie
+
+Elle calcule vite, mais elle ne sait pas ce qu’elle calcule. Trois habitudes :
+
+1. Posez le calcul sur la copie **avant** de taper.
+2. Estimez le résultat de tête : 19 000 ÷ 12 donne environ 1 600, pas 160.
+3. N’arrondissez qu’à la fin.
+
+## Huit questions à poser à l’énoncé
+
+1. Quelle est la date de clôture, et l’année de départ ?
+2. Quelle est la date de **mise en service** ?
+3. Le montant est-il hors taxes ? La TVA est-elle récupérable ?
+4. Qu’est-ce qui est **déjà** enregistré ?
+5. L’entreprise a-t-elle choisi la méthode de référence, ou une autre ?
+6. Existe-t-il déjà une dépréciation, une provision, un amortissement dérogatoire ?
+7. L’information arrive-t-elle avant ou après l’**arrêté** des comptes ?
+8. Demande-t-on un calcul, une écriture, un avis, ou les trois ?
+
+## Donner un avis
+
+« Que conseillez-vous au dirigeant ? » Beaucoup de copies s’arrêtent là. Voici un moule :
+
+- Une phrase de **réponse** : « Je conseille le crédit-bail. »
+- Deux **raisons** tirées du dossier : « La trésorerie est faible, et la machine vieillira vite. »
+- Une **limite** : « Le coût total est plus élevé de 9 000 €. »
+- Une **condition** : « Il faut vérifier le prix de l’option. »
+
+?! Rédigez une réponse complète : « La société hésite entre inscrire ses frais de développement, 80 000 €, à l’actif ou en charges. Conseillez-la. » Les conditions sont remplies, le résultat de l’année est faible, et un emprunt sera demandé au printemps.
+> **Règle.** Les frais de développement qui respectent les six conditions du plan comptable peuvent être inscrits à l’actif. C’est la méthode de référence.
+> **Conseil.** L’inscription à l’actif est préférable.
+> **Raisons.** Elle donne une meilleure image d’un projet qui servira plusieurs années. Elle évite aussi de charger une seule année de 80 000 €, ce qui compte au moment de demander un prêt.
+> **Limites.** La charge ne disparaît pas : elle s’étalera par l’amortissement. Les dividendes peuvent être bloqués tant que les réserves libres ne couvrent pas les frais restants. Et la méthode devra être gardée pour les projets suivants.
+> **Conclusion.** Actif au compte 203, amortissement à partir de la mise en service, explication dans l’annexe.
+
+? Vous avez passé 40 minutes sur un dossier de 4 points et une question résiste. Que faites-vous ?
++ J’écris la règle, j’annonce la donnée qui manque et je passe au dossier suivant
+~ Je continue, je suis près du but
+~ Je barre tout le dossier
+> Quatre points valent trente minutes. La règle écrite rapporte déjà une partie des points.
+
+!retenir Lire, choisir, énoncer, calculer, écrire, conclure. Et jamais de page blanche.
+
+# Neuf cas d’actif | 6
+
+Neuf histoires sans lien entre elles. Huit à douze minutes chacune, stylo en main. Sauf indication, la TVA est de 20 %, la clôture est au 31 décembre N, l’impôt est à 25 %. Répondez avant d’ouvrir la correction.
+
+?! **Cas 1. Le terrain qui dort.** Un directeur possède un terrain acheté 200 000 €. Un notaire l’estime à 500 000 €. Il veut l’inscrire à ce prix, « et rien d’autre, pour ne pas compliquer ». Que lui répondez-vous ?
+> **Règle.** On garde le coût historique. Une réévaluation libre est possible, mais elle porte sur **toutes** les immobilisations corporelles et financières, le même jour.
+> **Cas.** Réévaluer le terrain seul est refusé. S’il réévalue tout, la hausse va au compte 105, dans les capitaux propres. Elle ne passe pas en bénéfice et ne se distribue pas.
+> **Conclusion.** Le bilan paraît plus solide, mais la hausse est en principe imposable, et les amortissements futurs augmentent. S’il veut seulement informer sa banque, une ligne dans l’annexe suffit.
+
+?! **Cas 2. La TVA à moitié pardonnée.** Une clinique achète un appareil 50 000 € hors taxes. Son coefficient de déduction est de 60 %. Enregistrez la facture.
+> TVA facturée : 10 000 €. Déductible : 6 000 €. Le reste, 4 000 €, fait partie du coût : 54 000 €.
+> %ecriture 3 mars | Appareil, TVA déductible à 60 %
+> d 2154 Matériel industriel = 54 000
+> d 44562 TVA déductible sur immobilisations = 6 000
+> c 404 Fournisseurs d’immobilisations = 60 000
+> **À noter.** L’amortissement se calcule sur 54 000 €.
+
+?! **Cas 3. La maison de la vieille dame.** Une société achète une maison pour y loger ses apprentis. Elle verse 40 000 € comptant, puis paiera 9 000 € par an à la vendeuse, toute sa vie. Un expert estime l’ensemble à 160 000 €, dont 20 % pour le terrain. Enregistrez l’achat. Que se passe-t-il à chaque paiement ?
+> **Coût.** 160 000 €. Terrain : 32 000 €. Maison : 128 000 €. Dette de rente : 160 000 − 40 000 = 120 000 €.
+> %ecriture Achat contre un bouquet et une rente
+> d 2115 Terrains bâtis = 32 000
+> d 2131 Bâtiments = 128 000
+> c 512 Banques = 40 000
+> c 1685 Rentes viagères capitalisées = 120 000
+> **Ensuite.** Chaque paiement diminue la dette, au compte 1685. Quand elle est à zéro, les paiements suivants deviennent des charges. Si la vendeuse meurt avant, le reste de la dette devient un produit.
+
+?! **Cas 4. Le toit s’envole.** Un bâtiment a coûté 600 000 €, dont 90 000 € de toiture amortie sur 15 ans. Au bout de 12 ans, on la remplace pour 110 000 € hors taxes. Passez les écritures.
+> **Ancienne toiture.** Amortie : 90 000 × 12/15 = 72 000 €. Reste : 18 000 €.
+> %ecriture L’ancienne toiture s’en va
+> d 28131 Amortissements des bâtiments = 72 000
+> d 657 Valeurs comptables des immobilisations cédées = 18 000
+> c 2131 Bâtiments = 90 000
+> %ecriture La nouvelle arrive
+> d 2131 Bâtiments = 110 000
+> d 44562 TVA déductible sur immobilisations = 22 000
+> c 404 Fournisseurs d’immobilisations = 132 000
+> **Piège.** Ce n’est pas une réparation. La nouvelle toiture s’amortit à son tour, seule.
+
+?! **Cas 5. La presse fatiguée, puis guérie.** Une presse de 90 000 € s’amortit sur neuf ans. Fin de l’année 3 : valeur vénale 42 000 €, valeur d’usage 48 000 €. Fin de l’année 4 : la demande repart, la valeur d’usage passe à 55 000 €. Calculez la dépréciation, la dotation de l’année 4 et la reprise.
+> **Année 3.** Valeur nette : 60 000 €. Valeur actuelle : 48 000 €. Dépréciation : 12 000 €.
+> **Année 4, dotation.** 48 000 ÷ 6 = 8 000 €. Valeur nette : 40 000 €.
+> **Reprise.** Sans la dépréciation, la presse vaudrait 90 000 − 40 000 = 50 000 €. On ne dépasse jamais ce plafond. Reprise : 50 000 − 40 000 = 10 000 €.
+> %ecriture 31 décembre, année 4 | La presse retrouve de la valeur
+> d 2915 Dépréciations des installations, matériels et outillages = 10 000
+> c 78162 Reprises sur dépréciations des immobilisations corporelles = 10 000
+
+?! **Cas 6. De l’idée au produit.** Un fabricant de poussettes dépense 20 000 € pour étudier de nouvelles matières, puis 75 000 € pour mettre au point un modèle précis, vendable, financé et bien suivi. Le modèle sort le 1er avril N et se vendra cinq ans. Traitez les deux sommes et calculez l’amortissement.
+> **Recherche.** 20 000 € en charges, sans choix possible.
+> **Développement.** Les conditions sont remplies : 75 000 € au compte 203, face au 721 si le travail est fait en interne.
+> **Amortissement.** 75 000 ÷ 5 × 9/12 = 11 250 €.
+> %ecriture 31 décembre N
+> d 68111 Dotations aux amortissements des immobilisations incorporelles = 11 250
+> c 2803 Amortissements des frais de développement = 11 250
+
+?! **Cas 7. Un feu de cuisine.** Dans une cantine, un four de 80 000 €, amorti de 45 000 €, brûle. L’assureur accepte par écrit, le 20 décembre, de verser 50 000 € moins une franchise de 2 000 €. L’entreprise a déjà connu deux petits feux ces dernières années. Passez les écritures.
+> %ecriture 20 décembre | Le four quitte le bilan
+> d 28154 Amortissements du matériel industriel = 45 000
+> d 657 Valeurs comptables des immobilisations cédées = 35 000
+> c 2154 Matériel industriel = 80 000
+> %ecriture 20 décembre | Indemnité acceptée
+> d 467 Divers comptes débiteurs, assureur = 48 000
+> c 7587 Indemnités d’assurance = 48 000
+> **Pourquoi pas en exceptionnel ?** L’événement n’est pas inhabituel ici. Il reste en exploitation.
+
+?! **Cas 8. La dernière signature du bail.** Une machine était en crédit-bail. Le 1er juillet N, l’entreprise lève l’option pour 5 000 € hors taxes. Elle pense s’en servir encore quatre ans. Que devient la machine en comptabilité ? Quel amortissement en N ?
+> Avant : rien à l’actif, des redevances en 6122 et un engagement en annexe. Maintenant, l’entreprise devient propriétaire.
+> %ecriture 1er juillet N | Levée de l’option
+> d 2154 Matériel industriel = 5 000
+> d 44562 TVA déductible sur immobilisations = 1 000
+> c 512 Banques = 6 000
+> **Amortissement.** 5 000 ÷ 4 × 6/12 = 625 €.
+
+?! **Cas 9. Les chaises manquantes.** Un atelier peut fabriquer 10 000 chaises par an. Cette année : 7 000. Charges fixes : 140 000 €. Coût variable : 30 € par chaise. Il reste 500 chaises. Elles se vendront 48 €, avec 6 € de frais de vente. Évaluez le stock.
+> **Coût normal.** Fixes : 140 000 ÷ 10 000 = 14 €. Total : 44 € par chaise. Stock : 22 000 €.
+> **Heures vides.** 30 % de 140 000 = 42 000 € restent en charges de l’année.
+> **Valeur nette de vente.** 48 − 6 = 42 €. Elle est plus basse que 44 €. Dépréciation : 500 × 2 = 1 000 €.
+> %ecriture 31 décembre | Stock final et dépréciation
+> d 355 Produits finis = 22 000
+> d 68173 Dotations aux dépréciations des stocks et en-cours = 1 000
+> c 713 Variation des stocks de produits = 22 000
+> c 3955 Dépréciations des produits finis = 1 000
+
+!retenir Pour un actif, trois photos : son entrée, sa vie, sa sortie. Si vous savez laquelle on vous montre, vous savez quoi écrire.
+
+# Neuf cas, de l’autre côté du bilan | 6
+
+Le deuxième filet est plein de titres, de capital et de promesses. Même règle : la réponse d’abord, la correction ensuite.
+
+?! **Cas 10. Quatre lignes de titres.** Au 31 décembre, une société détient : A, 1 000 titres de participation achetés 50 €, valeur d’usage 47 € ; B, 400 titres de participation achetés 30 €, valeur d’usage 36 € ; C, 200 actions de placement achetées 25 €, cours moyen de décembre 22 € ; D, 100 actions de placement achetées 40 €, cours moyen 45 €. Que faut-il écrire ?
+> **Règle.** On regarde ligne par ligne. Les pertes possibles se comptent, les gains possibles se taisent.
+> **A.** 1 000 × 3 = 3 000 €. **B.** Rien. **C.** 200 × 3 = 600 €. **D.** Rien.
+> %ecriture 31 décembre | Deux lignes en baisse
+> d 68662 Dotations aux dépréciations des immobilisations financières = 3 000
+> d 68665 Dotations aux dépréciations des valeurs mobilières de placement = 600
+> c 2961 Dépréciations des titres de participation = 3 000
+> c 5903 Dépréciations des actions = 600
+> **Piège.** Pas de compensation entre A et B, ni entre C et D.
+
+?! **Cas 11. Le coupon des autres.** Le 1er août N, une société achète 100 obligations de 1 000 €, à 3,6 %, coupon payé chaque 1er avril. Prix : 101 %, plus le coupon couru. Passez l’achat et l’écriture du 31 décembre.
+> **Coupon couru.** Quatre mois : 100 000 × 3,6 % × 4/12 = 1 200 €.
+> %ecriture 1er août N | Achat de 100 obligations
+> d 506 Obligations = 101 000
+> d 5088 Intérêts courus sur obligations = 1 200
+> c 512 Banques = 102 200
+> **Clôture.** Neuf mois courus depuis le 1er avril : 2 700 €. La société en a gagné 1 500, puisqu’elle en avait acheté 1 200.
+> %ecriture 31 décembre N | Intérêts gagnés depuis l’achat
+> d 5088 Intérêts courus sur obligations = 1 500
+> c 764 Revenus des valeurs mobilières de placement = 1 500
+
+?! **Cas 12. Une place de plus à table.** Capital : 400 000 €, en 8 000 actions de 50 €. Valeur d’une action : 90 €. La société crée 2 000 actions à 70 €, payées en totalité. Calculez le droit de souscription et passez les écritures. Combien paie un nouvel associé, tout compris ?
+> **Valeur après.** (8 000 × 90 + 2 000 × 70) ÷ 10 000 = 86 €. **Droit.** 4 €.
+> **Nouvel associé.** Il faut quatre droits : 70 + 16 = 86 €. Il paie le juste prix.
+> %ecriture Versements des souscripteurs
+> d 512 Banques = 140 000
+> c 4563 Associés, versements reçus sur augmentation de capital = 140 000
+> %ecriture Augmentation réalisée
+> d 4563 Associés, versements reçus sur augmentation de capital = 140 000
+> c 1013 Capital souscrit, appelé, versé = 100 000
+> c 1041 Primes d’émission = 40 000
+
+?! **Cas 13. La réserve presque pleine.** Capital : 500 000 €, en 10 000 actions. Réserve légale : 47 000 €. Bénéfice : 90 000 €. Report à nouveau créditeur : 2 000 €. L’assemblée distribue 6 € par action, garde un report à nouveau de 1 000 € et met le reste en réserves. Passez l’affectation.
+> **Réserve légale.** 5 % de 90 000 = 4 500 €, mais le plafond est de 50 000 €. On met seulement 3 000 €.
+> **Dividendes.** 60 000 €. **Autres réserves.** 92 000 − 3 000 − 60 000 − 1 000 = 28 000 €.
+> %ecriture Affectation du bénéfice
+> d 120 Résultat de l’exercice, bénéfice = 90 000
+> d 110 Report à nouveau créditeur = 1 000
+> c 1061 Réserve légale = 3 000
+> c 1068 Autres réserves = 28 000
+> c 457 Associés, dividendes à payer = 60 000
+> **À noter.** Le report à nouveau passe de 2 000 à 1 000 € : une seule ligne de 1 000 € suffit.
+
+?! **Cas 14. La façade et le moteur.** Tous les cinq ans, une société fait repeindre son immeuble : 40 000 € prévus, programme écrit. On est à la fin de l’année 2. La même société changera aussi le moteur de son ascenseur, 25 000 €, dans quatre ans. Quelle écriture au 31 décembre ?
+> **Façade.** C’est un gros entretien programmé, sans remplacement d’élément. Provision nécessaire : 40 000 × 2/5 = 16 000 €. Déjà passé : 8 000 €. Dotation : 8 000 €.
+> %ecriture 31 décembre, année 2 | Prochain ravalement
+> d 6815 Dotations aux provisions d’exploitation = 8 000
+> c 1525 Provisions pour gros entretien ou grandes révisions = 8 000
+> **Moteur.** On remplacera une pièce : c’est un composant. Jamais de provision. Le moteur actuel s’amortit sur sa propre durée.
+
+?! **Cas 15. Deux mauvaises nouvelles.** A : un ancien salarié réclame 30 000 € ; l’avocat pense que la société paiera 18 000 €. B : le 28 décembre, la direction décide en secret de fermer un atelier, coût 90 000 € ; elle l’annonce le 10 janvier. Que mettre dans les comptes de N ?
+> **A.** Obligation née en N, sortie probable, montant estimé : provision de 18 000 €, débit 6815, crédit 1511.
+> **B.** Au 31 décembre, personne n’était au courant. La société pouvait encore changer d’avis. Pas d’obligation, donc pas de provision. L’annexe en parle, car l’événement est important.
+
+?! **Cas 16. Le pont trop cher.** Un contrat est signé à 800 000 €. Année 1 : coûts 180 000 €, coût total prévu 720 000 €. Année 2 : coûts cumulés 504 000 €, coût total prévu 840 000 €. Méthode à l’avancement. Quel est le résultat de l’année 2 ?
+> **Année 1.** 25 %. Vente 200 000, coûts 180 000 : bénéfice de 20 000 €.
+> **Année 2.** 60 %. Vente cumulée 480 000, vente de l’année 280 000. Coûts de l’année : 324 000 €. Perte visible : 44 000 €.
+> **Perte finale.** 40 000 €. Déjà visible depuis le début : 24 000 €. Provision : 16 000 €.
+> **Résultat de l’année 2.** − 60 000 €.
+> %ecriture 31 décembre, année 2 | Perte à venir sur le pont
+> d 6815 Dotations aux provisions d’exploitation = 16 000
+> c 1516 Provisions pour pertes sur contrats = 16 000
+
+?! **Cas 17. L’impôt dans la bonne langue.** Résultat avant impôt, après participation : 200 000 €. Amende : 3 000 €. Participation de N : 30 000 €. Participation de N−1, payée en N : 22 000 €. Acomptes versés : 40 000 €. Calculez l’impôt, le résultat net et le solde du compte 444.
+> **Résultat fiscal.** 200 000 + 3 000 + 30 000 − 22 000 = 211 000 €.
+> **Impôt.** 52 750 €. **Résultat net.** 200 000 − 52 750 = 147 250 €.
+> %ecriture 31 décembre N | Impôt de l’année
+> d 695 Impôts sur les bénéfices = 52 750
+> c 444 État, impôts sur les bénéfices = 52 750
+> **Solde.** 52 750 − 40 000 = 12 750 € à payer au printemps.
+
+?! **Cas 18. Une association à la campagne.** Une association reçoit 60 000 € du département pour restaurer un moulin ; elle dépense 41 000 €. Elle accepte aussi, en novembre, un legs : un champ de 24 000 €, à vendre. Il n’est pas vendu au 31 décembre. Passez les écritures de clôture.
+> **Moulin.** L’argent attend le projet : 19 000 € en fonds dédiés.
+> **Champ.** Le produit du legs est compté, mais rien n’est encaissé : 24 000 € en fonds reportés.
+> %ecriture 31 décembre
+> d 6894 Reports en fonds dédiés sur subventions = 19 000
+> d 6891 Reports en fonds reportés = 24 000
+> c 194 Fonds dédiés sur subventions d’exploitation = 19 000
+> c 1911 Fonds reportés liés aux legs ou donations = 24 000
+> **Conclusion.** Aucun de ces deux succès ne gonfle l’excédent de l’année.
+
+## Compter ses poissons
+
+| Cas réussis | Conseil |
+| 15 à 18 | Passez aux sujets complets |
+| 10 à 14 | Refaites les cas ratés dans trois jours, sans relire la correction |
+| Moins de 10 | Reprenez d’abord le chapitre de chaque cas raté : un par jour suffit |
+
+!retenir Le passif demande toujours la même chose : est-ce une obligation, et depuis quand ?
+
+# Échauffement : une heure chez Bouées Services | 6
+
+Avant de courir trois heures, on marche une heure. Bouées Services répare et pose des balises en mer. Un petit dossier, quatre questions, soixante minutes. Clôture au 31 décembre N.
+
+## Les informations
+
+- **Grue flottante.** Achetée 190 000 € hors taxes, transport 6 000 €, réglages 4 000 €. Formation d’un conducteur : 2 500 €. Mise en service le 1er avril N. Le câble principal, 24 000 €, se change tous les quatre ans. Le reste durera onze ans.
+- **Ancienne grue.** Achetée 120 000 € le 1er janvier N−7, amortie sur dix ans. Vendue 30 000 € hors taxes le 30 juin N. Aucune écriture passée en N.
+- **Aide de la région.** 44 000 € pour la grue flottante, sauf le câble. Accordée le 1er avril N, pas encore versée.
+- **Procès.** Un pêcheur réclame 15 000 € pour un filet déchiré par une balise. L’avocat estime le risque probable à 9 000 €. Le 5 février N+1, avant l’arrêté des comptes, le tribunal fixe la somme à 11 000 €.
+
+?! **Question 1, 6 points.** Calculez le coût de la grue flottante, enregistrez la facture d’achat complète et calculez la dotation de N.
+> **Coût.** 190 000 + 6 000 + 4 000 = 200 000 €. La formation est une charge.
+> %ecriture Achat de la grue flottante
+> d 2154 Matériel industriel, grue = 200 000
+> d 44562 TVA déductible sur immobilisations = 40 000
+> c 404 Fournisseurs d’immobilisations = 240 000
+> **Câble.** 24 000 ÷ 4 × 9/12 = 4 500 €.
+> **Structure.** 176 000 ÷ 11 × 9/12 = 12 000 €.
+> **Dotation.** 16 500 €, débit 68112, crédit 28154.
+
+?! **Question 2, 6 points.** Passez toutes les écritures liées à la vente de l’ancienne grue. Gain ou perte ?
+> **Amortissements au 1er janvier N.** Sept ans : 84 000 €. **De janvier à juin N.** 6 000 €. **Total.** 90 000 €.
+> **Valeur nette.** 120 000 − 90 000 = 30 000 €.
+> %ecriture 30 juin N | Six derniers mois d’usure
+> d 68112 Dotations aux amortissements des immobilisations corporelles = 6 000
+> c 28154 Amortissements du matériel industriel = 6 000
+> %ecriture 30 juin N | Prix de vente
+> d 462 Créances sur cessions d’immobilisations = 36 000
+> c 757 Produits des cessions d’immobilisations = 30 000
+> c 44571 TVA collectée = 6 000
+> %ecriture 30 juin N | L’ancienne grue quitte le bilan
+> d 28154 Amortissements du matériel industriel = 90 000
+> d 657 Valeurs comptables des immobilisations cédées = 30 000
+> c 2154 Matériel industriel = 120 000
+> **Résultat de la vente.** 30 000 − 30 000 = 0 €. Ni gain, ni perte.
+
+?! **Question 3, 4 points.** Enregistrez l’aide de la région et sa part de N. Que se passerait-il si la grue était vendue dans cinq ans ?
+> %ecriture 1er avril N | Aide accordée
+> d 441 État et autres collectivités, subventions à recevoir = 44 000
+> c 131 Subventions d’investissement octroyées = 44 000
+> **Part de N.** 44 000 ÷ 11 × 9/12 = 3 000 €.
+> %ecriture 31 décembre N | Part de l’année
+> d 139 Subventions inscrites au compte de résultat = 3 000
+> c 747 Quote-part des subventions d’investissement = 3 000
+> **Vente dans cinq ans.** Tout ce qui reste passerait en produit d’un seul coup. Il faudrait aussi vérifier si la région demande un remboursement.
+
+?! **Question 4, 4 points.** Quel montant pour le procès ? Justifiez.
+> **Règle.** Un événement connu avant l’arrêté des comptes, et qui éclaire une situation existant à la clôture, modifie les comptes.
+> **Cas.** Le filet a été déchiré en N. Le jugement ne crée pas le problème, il en donne le prix.
+> **Conclusion.** Provision de 11 000 €, et non 9 000 €. Débit 6815, crédit 1511.
+
+!retenir Une heure, quatre réflexes : coût, sortie, aide, risque. La moitié des sujets commence par là.
+
+# Sujet complet : la Corderie du Blavet | 6
+
+Trois heures, calculatrice posée à droite, montre à gauche. La SA Corderie du Blavet, à Hennebont, clôture le 31 décembre N. Capital : 800 000 €, soit 40 000 actions de 20 €. TVA : 20 %. Impôt : 25 %. Chaque dossier se fait seul.
+
+## Dossier 1 : la tresseuse, 6 points
+
+Prix : 340 000 € hors taxes, remise de 5 %. Transport : 9 000 €. Installation : 18 000 €. Formation donnée par un salarié : 4 000 €. Démontage obligatoire dans dix ans, coût estimé aujourd’hui : 30 000 €. Les bobines, 80 000 €, se changent tous les quatre ans. Le reste dure dix ans. Mise en service : 1er avril N.
+
+Une ancienne machine de 150 000 €, amortie sur dix ans, a six ans. Valeur vénale nette : 38 000 €. Valeur d’usage : 44 000 €.
+
+?! **1.1** Calculez le coût d’entrée de la tresseuse et passez les écritures de l’entrée.
 > **Prix net.** 340 000 − 17 000 = 323 000 €.
-> **Coût.** 323 000 + 9 000 + 18 000 + 30 000 = 380 000 €. La formation interne reste en charge.
-> **Bobines.** 80 000 ÷ 4 × 9/12 = 15 000 €.
-> **Structure.** 300 000 ÷ 10 × 9/12 = 22 500 €.
-> **Dotation.** 37 500 €. Débit 6811, crédit 2815.
-> **Démontage.** Débit 2154, crédit 1526, pour 30 000 €.
+> **Coût facturé.** 323 000 + 9 000 + 18 000 = 350 000 €. La formation reste en charge.
+> **Démontage.** L’obligation existe dès l’installation : 30 000 € de plus.
+> **Coût total.** 380 000 €.
+> %ecriture 1er avril N | Tresseuse livrée et installée
+> d 2154 Matériel industriel = 350 000
+> d 44562 TVA déductible sur immobilisations = 70 000
+> c 404 Fournisseurs d’immobilisations = 420 000
+> %ecriture 1er avril N | Obligation de démontage
+> d 2154 Matériel industriel, actif de démantèlement = 30 000
+> c 1526 Provisions pour remise en état = 30 000
 
-?! Une ancienne machine de 150 000 €, amortie sur dix ans, a six ans. Valeur vénale : 38 000 €. Valeur d’usage : 44 000 €. Quelle dépréciation ? Quelle dotation ensuite ?
+?! **1.2** Calculez et enregistrez les dotations de N.
+> **Bobines.** 80 000 ÷ 4 × 9/12 = 15 000 €.
+> **Structure et démontage.** 300 000 ÷ 10 × 9/12 = 22 500 €.
+> %ecriture 31 décembre N | Amortissement de la tresseuse
+> d 68112 Dotations aux amortissements des immobilisations corporelles = 37 500
+> c 28154 Amortissements du matériel industriel = 37 500
+
+?! **1.3** L’ancienne machine doit-elle être dépréciée ? Quelle sera la dotation de N+1 ?
 > **Valeur nette.** 150 000 − 90 000 = 60 000 €.
-> **Valeur actuelle.** La plus haute : 44 000 €.
-> **Dépréciation.** 16 000 €. Débit 6816, crédit 2915.
-> **Suite.** 44 000 ÷ 4 = 11 000 € par an.
+> **Valeur actuelle.** La plus haute des deux : 44 000 €.
+> %ecriture 31 décembre N | Perte de valeur de l’ancienne machine
+> d 68162 Dotations aux dépréciations des immobilisations corporelles = 16 000
+> c 2915 Dépréciations des installations, matériels et outillages = 16 000
+> **Dotation de N+1.** 44 000 ÷ 4 = 11 000 €, au lieu de 15 000 €.
+
+?! **1.4** Le directeur demande : « Pourquoi compter 30 000 € de démontage maintenant ? Je les paierai dans dix ans. » Répondez en cinq lignes.
+> L’obligation est née le jour où la machine a été posée : la loi ou le contrat impose de l’enlever. La somme n’est pas due à la fin seulement, elle fait partie du prix à payer pour pouvoir utiliser la machine. On l’ajoute donc au coût et on la répartit sur dix ans, comme le reste. Le résultat de l’année ne supporte que sa petite part. Et le lecteur du bilan voit, dès aujourd’hui, la dépense qui viendra.
 
 ## Dossier 2 : les titres, 4 points
 
-2 000 actions Filets d’Armor, 25 % du capital, achetées 45 €, payées à moitié. Valeur d’usage : 41 €. Et 600 actions Atlantis achetées 22 € pour les revendre : 250 vendues à 25 €, cours moyen de décembre 20,50 €.
+La Corderie a acheté en mai 2 000 actions **Filets d’Armor**, soit 25 % du capital, à 45 €, payées à moitié. Valeur d’usage au 31 décembre : 41 €.
 
-?! Passez l’achat de Filets d’Armor, puis calculez le gain et les dépréciations.
-> **Achat.** Débit 261 pour 90 000 €. Crédit 269 pour 45 000 € et 512 pour 45 000 €.
-> **Filets d’Armor.** 2 000 × (45 − 41) = 8 000 € de dépréciation, sur le prix entier, même si la moitié reste à payer.
-> **Atlantis, vente.** 250 × (25 − 22) = 750 € de gain, compte 7673.
-> **Atlantis, reste.** 350 × (22 − 20,50) = 525 € de dépréciation, compte 5903.
+Elle a aussi acheté 600 actions **Atlantis** à 22 €, pour les revendre. En octobre, 250 sont vendues à 25 €. Cours moyen de décembre : 20,50 €.
 
-## Dossier 3 : l’argent frais, 6 points
+?! **2.1** Classez les deux lignes de titres et enregistrez l’achat de Filets d’Armor.
+> **Filets d’Armor.** 25 % du capital et une détention durable : titres de participation.
+> **Atlantis.** Achetés pour revendre : valeurs mobilières de placement.
+> %ecriture Mai N | 2 000 actions Filets d’Armor, à moitié payées
+> d 261 Titres de participation = 90 000
+> c 269 Versements restant à effectuer sur titres de participation = 45 000
+> c 512 Banques = 45 000
 
-**Actions.** 10 000 nouvelles actions à 34 €, payées en totalité. Valeur avant : 44 €. Honoraires : 5 000 € hors taxes, imputés sur la prime.
+?! **2.2** Enregistrez la vente d’octobre et les dépréciations.
+> **Gain.** 250 × (25 − 22) = 750 €.
+> %ecriture Octobre N | Vente de 250 actions Atlantis
+> d 512 Banques = 6 250
+> c 503 Actions = 5 500
+> c 7673 Produits nets sur cessions de valeurs mobilières de placement = 750
+> **Filets d’Armor.** 2 000 × (45 − 41) = 8 000 €. Le calcul porte sur le prix **entier**, même si la moitié reste à payer.
+> **Atlantis.** 350 × (22 − 20,50) = 525 €.
+> %ecriture 31 décembre N | Titres en baisse
+> d 68662 Dotations aux dépréciations des immobilisations financières = 8 000
+> d 68665 Dotations aux dépréciations des valeurs mobilières de placement = 525
+> c 2961 Dépréciations des titres de participation = 8 000
+> c 5903 Dépréciations des actions = 525
 
-?! Calculez le droit de souscription et passez les écritures.
-> **Valeur après.** (40 000 × 44 + 10 000 × 34) ÷ 50 000 = 42 €.
-> **Droit.** 44 − 42 = 2 €. Vérification : 34 + 4 × 2 = 42 €.
-> **Réalisation.** Débit 4563 pour 340 000 €. Crédit 1013 pour 200 000 € et 1041 pour 140 000 €.
-> **Honoraires.** Débit 1041 pour 5 000 € et 44566 pour 1 000 €. Crédit 401 pour 6 000 €.
+## Dossier 3 : l’argent frais, 5 points
 
-**Obligations.** Le 1er octobre : 4 000 titres de 100 €, émis à 97 €, remboursés à 101 €, à 4,5 %, sur huit ans. La prime s’étale en parts égales.
+**Actions.** En juin, 10 000 actions nouvelles à 34 €, payées en totalité. Valeur d’une action avant l’opération : 44 €. Honoraires : 5 000 € hors taxes, imputés sur la prime.
 
-?! Passez l’émission et les écritures du 31 décembre.
-> **Émission.** Débit 467 pour 388 000 € et 169 pour 16 000 €. Crédit 163 pour 404 000 €.
-> **Intérêts courus.** 400 000 × 4,5 % × 3/12 = 4 500 €. Débit 6611, crédit 1638.
-> **Prime.** 16 000 ÷ 8 × 3/12 = 500 €. Débit 6861, crédit 169.
+**Obligations.** Le 1er octobre N, 4 000 titres de 100 €, émis à 97 €, remboursés à 101 €, à 4,5 %, en une fois au bout de huit ans. La prime s’étale en parts égales.
+
+?! **3.1** Calculez le droit de souscription. Un ancien associé possède 80 actions. Que lui rapporte la vente de ses droits ?
+> **Valeur après.** (40 000 × 44 + 10 000 × 34) ÷ 50 000 = 42 €. **Droit.** 2 €.
+> **Vérification.** Quatre droits pour une action : 34 + 8 = 42 €.
+> **L’associé.** 80 × 2 = 160 €. Ses actions perdent aussi 160 € de valeur. Il ne gagne rien, il ne perd rien.
+
+?! **3.2** Enregistrez l’augmentation de capital et les honoraires.
+> %ecriture Juin N | Augmentation réalisée
+> d 512 Banques = 340 000
+> c 1013 Capital souscrit, appelé, versé = 200 000
+> c 1041 Primes d’émission = 140 000
+> %ecriture Juin N | Honoraires imputés sur la prime
+> d 1041 Primes d’émission = 5 000
+> d 44566 TVA déductible sur autres biens et services = 1 000
+> c 401 Fournisseurs = 6 000
+> **À noter.** Si le sujet détaille les étapes, les versements passent d’abord par le compte 4563.
+
+?! **3.3** Enregistrez l’émission des obligations et les écritures du 31 décembre.
+> **Encaissé.** 388 000 €. **À rembourser.** 404 000 €. **Prime.** 16 000 €.
+> %ecriture 1er octobre N | Émission de 4 000 obligations
+> d 512 Banques = 388 000
+> d 169 Primes de remboursement des emprunts = 16 000
+> c 163 Autres emprunts obligataires = 404 000
+> **Intérêts courus.** 400 000 × 4,5 % × 3/12 = 4 500 €, sur la valeur **nominale**.
+> **Prime.** 16 000 ÷ 8 × 3/12 = 500 €.
+> %ecriture 31 décembre N | Trois mois d’emprunt
+> d 6611 Intérêts des emprunts et dettes = 4 500
+> d 6861 Dotations aux amortissements des primes de remboursement = 500
+> c 1638 Intérêts courus sur autres emprunts obligataires = 4 500
+> c 169 Primes de remboursement des emprunts = 500
 
 ## Dossier 4 : un contrat qui coûte, 3 points
 
-Des amarres géantes pour une éolienne en mer : prix 500 000 €, coût prévu 560 000 €, avancement 40 %. Méthode à l’avancement.
+Des amarres géantes pour une éolienne en mer : prix 500 000 €, coût prévu 560 000 €. Le contrat a commencé en N. Coûts déjà engagés et utilisés : 224 000 €. Factures envoyées au client : 150 000 €. Méthode à l’avancement.
 
-?! Quelle perte est visible ? Quelle provision passer ?
-> **Perte finale.** 500 000 − 560 000 = − 60 000 €.
-> **Visible.** 40 % × 500 000 − 40 % × 560 000 = − 24 000 €.
-> **Provision.** 36 000 €. Débit 6815, crédit 1516.
+?! **4.1** Calculez l’avancement, la vente de l’année et l’ajustement des factures.
+> **Avancement.** 224 000 ÷ 560 000 = 40 %. **Vente.** 200 000 €.
+> **Facturé.** 150 000 €. Il manque 50 000 €.
+> %ecriture 31 décembre N | Travaux faits, pas encore facturés
+> d 4181 Clients, factures à établir = 60 000
+> c 704 Travaux = 50 000
+> c 44587 TVA sur factures à établir = 10 000
+
+?! **4.2** Quelle provision faut-il ? Quel est l’effet total sur le résultat de N ?
+> **Perte finale.** − 60 000 €. **Visible.** 200 000 − 224 000 = − 24 000 €. **Provision.** 36 000 €.
+> %ecriture 31 décembre N | Perte à venir sur les amarres
+> d 6815 Dotations aux provisions d’exploitation = 36 000
+> c 1516 Provisions pour pertes sur contrats = 36 000
+> **Effet total.** − 60 000 €, toute la perte, dès cette année.
 
 ## Dossier 5 : l’association du personnel, 2 points
 
-Subvention de 50 000 € pour restaurer un vieux gréement, dont 38 000 € dépensés. Bénévoles : 420 heures à 15 €.
+L’association « Vieux Gréement du Blavet » a reçu 50 000 € de la région pour restaurer un bateau. Dépensé : 38 000 €. Des bénévoles ont donné 420 heures, valeur 15 € l’heure.
 
-?! Passez les deux écritures.
-> **Fonds dédiés.** 12 000 €. Débit 6894, crédit 194.
-> **Bénévolat.** 6 300 €. Débit 864, crédit 875, au pied du compte de résultat.
+?! **5.1** Passez les deux écritures du 31 décembre. Où les bénévoles apparaissent-ils ?
+> %ecriture 31 décembre N | Argent réservé au bateau
+> d 6894 Reports en fonds dédiés sur subventions = 12 000
+> c 194 Fonds dédiés sur subventions d’exploitation = 12 000
+> %ecriture 31 décembre N | Heures offertes
+> d 864 Personnel bénévole = 6 300
+> c 875 Bénévolat = 6 300
+> **Place.** Sous le résultat, au pied du compte de résultat, des deux côtés.
 
 ## Se noter sans tricher
 
@@ -7243,26 +13311,225 @@ Subvention de 50 000 € pour restaurer un vieux gréement, dont 38 000 € dép
 | 16 à 20 | Solide. Entretenez avec un exercice par jour |
 | 10 à 15 | La méthode est là. Reprenez les dossiers perdus |
 | 6 à 9 | Refaites un dossier par jour pendant une semaine, sans regarder |
-| Moins de 6 | Retournez aux leçons du module concerné, puis revenez |
+| Moins de 6 | Retournez aux chapitres du module concerné, puis revenez |
 
 !retenir Cinq dossiers, cinq débuts possibles. Commencez par celui que vous savez faire.
 
+# Second sujet : la Conserverie de Lomener | 6
+
+Laissez passer trois jours avant ce sujet. La SA Conserverie de Lomener met des sardines en boîte depuis 1932. Capital : 600 000 €, soit 12 000 actions de 50 €. Clôture : 31 décembre N. TVA : 20 %. Impôt : 25 %. Trois heures. Bon appétit.
+
+## Dossier 1 : la nouvelle ligne de cuisson, 7 points
+
+**La ligne.** Prix : 420 000 € hors taxes, remise de 2 %. Transport : 8 400 €. Montage : 15 000 €. Publicité pour annoncer la nouvelle ligne : 7 000 €. Démontage obligatoire dans douze ans : 45 000 €. La cuve, 96 000 €, se change tous les six ans. Le reste dure douze ans. Mise en service : 1er juillet N.
+
+**Le chariot.** En crédit-bail depuis le 1er avril N, pour trois ans. Valeur : 36 000 €. Redevance : 3 000 € hors taxes au début de chaque trimestre. Option d’achat : 3 600 €.
+
+**L’étiqueteuse.** Achetée 150 000 € le 1er janvier N−4, amortie sur dix ans. Au 1er janvier N, le compte 145 contient 18 000 € pour cette machine. Elle est vendue 80 000 € hors taxes le 1er juillet N. Rien n’est encore enregistré en N.
+
+?! **1.1** Calculez le coût de la ligne. Passez les écritures d’entrée et la dotation de N.
+> **Facturé.** 411 600 + 8 400 + 15 000 = 435 000 €. La publicité est une charge.
+> **Avec le démontage.** 435 000 + 45 000 = 480 000 €.
+> %ecriture 1er juillet N | Ligne de cuisson
+> d 2154 Matériel industriel = 480 000
+> d 44562 TVA déductible sur immobilisations = 87 000
+> c 404 Fournisseurs d’immobilisations = 522 000
+> c 1526 Provisions pour remise en état = 45 000
+> **Cuve.** 96 000 ÷ 6 × 6/12 = 8 000 €. **Reste.** 384 000 ÷ 12 × 6/12 = 16 000 €.
+> %ecriture 31 décembre N | Six mois d’usure
+> d 68112 Dotations aux amortissements des immobilisations corporelles = 24 000
+> c 28154 Amortissements du matériel industriel = 24 000
+
+?! **1.2** Passez l’écriture de la redevance du 1er octobre. Que faut-il indiquer dans l’annexe au 31 décembre ? Le crédit-bail coûte-t-il plus cher que l’achat ?
+> %ecriture 1er octobre N | Redevance du trimestre
+> d 6122 Crédit-bail mobilier = 3 000
+> d 44566 TVA déductible sur autres biens et services = 600
+> c 512 Banques = 3 600
+> **Annexe.** Valeur du chariot : 36 000 €. Redevances de l’année : 9 000 €. Redevances restantes : neuf trimestres, soit 27 000 €. Option : 3 600 €.
+> **Coût.** 12 × 3 000 + 3 600 = 39 600 €, contre 36 000 € comptant. La différence, 3 600 €, paie le temps et la souplesse.
+
+?! **1.3** Passez toutes les écritures de la vente de l’étiqueteuse. Quel est l’effet total sur le résultat ?
+> **Usure.** Quatre ans : 60 000 €. Puis six mois : 7 500 €. Total : 67 500 €. Valeur nette : 82 500 €.
+> %ecriture 1er juillet N | Six derniers mois d’usure
+> d 68112 Dotations aux amortissements des immobilisations corporelles = 7 500
+> c 28154 Amortissements du matériel industriel = 7 500
+> %ecriture 1er juillet N | Prix de vente
+> d 462 Créances sur cessions d’immobilisations = 96 000
+> c 757 Produits des cessions d’immobilisations = 80 000
+> c 44571 TVA collectée = 16 000
+> %ecriture 1er juillet N | Sortie de la machine
+> d 28154 Amortissements du matériel industriel = 67 500
+> d 657 Valeurs comptables des immobilisations cédées = 82 500
+> c 2154 Matériel industriel = 150 000
+> %ecriture 1er juillet N | Le cadeau fiscal prend fin
+> d 145 Amortissements dérogatoires = 18 000
+> c 78725 Reprises sur amortissements dérogatoires = 18 000
+> **Effet.** − 7 500 + 80 000 − 82 500 + 18 000 = + 8 000 €.
+
+?! **1.4** La ligne fait plus de bruit que prévu. En décembre, on estime sa valeur d’usage à 420 000 € et sa valeur vénale nette à 400 000 €. Faut-il déprécier ?
+> **Valeur nette.** 480 000 − 24 000 = 456 000 €. **Valeur actuelle.** 420 000 €.
+> **Dépréciation.** 36 000 €, débit 68162, crédit 2915. L’indice, le bruit, est interne. Le test était obligatoire dès qu’il est apparu.
+
+## Dossier 2 : les capitaux propres, 5 points
+
+**L’aide.** La région accorde 120 000 € pour la ligne, cuve exclue. Accord : 1er juillet N. Durée retenue : douze ans.
+
+**Le bénéfice de N−1.** 130 000 €. Report à nouveau débiteur : 20 000 €. Réserve légale : 54 000 €. L’assemblée distribue 4 € par action, met 55 000 € en autres réserves et laisse le reste en report à nouveau.
+
+**Le fournisseur.** Étains d’Auray, qui vend les boîtes vides, attend 99 000 €. Sa créance est certaine et échue. Il accepte des actions émises à 66 €.
+
+?! **2.1** Enregistrez l’aide et sa part de N.
+> %ecriture 1er juillet N | Aide de la région
+> d 441 État et autres collectivités, subventions à recevoir = 120 000
+> c 131 Subventions d’investissement octroyées = 120 000
+> **Part.** 120 000 ÷ 12 × 6/12 = 5 000 €.
+> %ecriture 31 décembre N | Six mois sur douze ans
+> d 139 Subventions inscrites au compte de résultat = 5 000
+> c 747 Quote-part des subventions d’investissement = 5 000
+
+?! **2.2** Passez l’affectation du bénéfice.
+> **Base de la réserve légale.** 130 000 − 20 000 = 110 000 €. Cinq pour cent : 5 500 €. Le plafond est de 60 000 € : il reste 6 000 € de place. On met 5 500 €.
+> **Dividendes.** 12 000 × 4 = 48 000 €.
+> **Reste.** 110 000 − 5 500 − 48 000 − 55 000 = 1 500 €.
+> %ecriture Mai N | Affectation du bénéfice
+> d 120 Résultat de l’exercice, bénéfice = 130 000
+> c 119 Report à nouveau débiteur = 20 000
+> c 1061 Réserve légale = 5 500
+> c 1068 Autres réserves = 55 000
+> c 110 Report à nouveau créditeur = 1 500
+> c 457 Associés, dividendes à payer = 48 000
+
+?! **2.3** Enregistrez l’entrée d’Étains d’Auray au capital. Donnez un avantage et un risque pour chaque camp.
+> **Actions.** 99 000 ÷ 66 = 1 500. Capital : 75 000 €. Prime : 24 000 €.
+> %ecriture Compensation avec la créance du fournisseur
+> d 401 Fournisseurs = 99 000
+> c 1013 Capital souscrit, appelé, versé = 75 000
+> c 1041 Primes d’émission = 24 000
+> **La Conserverie.** Elle efface une dette sans sortir d’argent. Mais elle partage ses votes et ses bénéfices avec un fournisseur, qui connaîtra ses secrets.
+> **Étains d’Auray.** Il gagne un lien solide avec un client. Mais il échange une créance contre des titres qui peuvent perdre leur valeur.
+
+## Dossier 3 : les boîtes au sous-sol, 3 points
+
+Production normale : 500 000 boîtes. Production de N : 400 000. Coût variable : 1,10 € par boîte. Charges fixes de production : 300 000 €. Il reste 60 000 boîtes, dont 8 000 d’une série décorée. Cette série se vendra 1,90 €, avec 0,35 € de frais de vente.
+
+Le stock de poisson et d’huile vaut 84 000 € au premier entré, premier sorti. Au coût moyen pondéré, il vaudrait 78 000 €. La société veut passer au coût moyen le 1er janvier N+1.
+
+?! **3.1** Évaluez le stock de boîtes et les dépréciations.
+> **Coût.** 1,10 + 300 000 ÷ 500 000 = 1,70 €. **Stock.** 60 000 × 1,70 = 102 000 €.
+> **Capacité inutilisée.** 20 % de 300 000 = 60 000 €, en charges de l’année.
+> **Série décorée.** Valeur nette de vente : 1,55 €. Perte : 0,15 €. Dépréciation : 8 000 × 0,15 = 1 200 €.
+> %ecriture 31 décembre N | Dépréciation de la série décorée
+> d 68173 Dotations aux dépréciations des stocks et en-cours = 1 200
+> c 3955 Dépréciations des produits finis = 1 200
+
+?! **3.2** Le changement de méthode est-il possible ? Passez l’écriture du 1er janvier N+1.
+> **Règle.** Les deux méthodes sont permises. Le changement doit apporter une meilleure information, ce que l’annexe explique.
+> **Effet.** 78 000 − 84 000 = − 6 000 €. Impôt : 1 500 €. Net : − 4 500 €, en report à nouveau.
+> %ecriture 1er janvier N+1 | Passage au coût moyen
+> d 110 Report à nouveau = 4 500
+> d 444 État, impôts sur les bénéfices = 1 500
+> c 31 Matières premières = 6 000
+
+## Dossier 4 : les derniers jours de l’année, 3 points
+
+- **Dollars.** Un client américain doit 40 000 dollars, enregistrés à 0,90 €. Cours au 31 décembre : 0,87 €.
+- **Procès.** Une provision de 9 000 € existe depuis N−1. Le 18 janvier N+1, la société est condamnée à payer 14 000 €.
+- **Tempête.** Le 25 janvier N+1, le toit d’un entrepôt s’envole. Dégâts : 60 000 €.
+- **Emprunt.** Le 1er octobre N, la société a émis 1 000 obligations de 500 € à 490 €, remboursées 505 € en une fois dans cinq ans, à 4 %. Frais : 6 000 €, étalés.
+
+Les comptes seront arrêtés le 15 mars N+1.
+
+?! **4.1** Traitez les trois premiers points.
+> **Dollars.** 40 000 × 0,03 = 1 200 € de perte possible.
+> %ecriture 31 décembre N | La créance en dollars vaut moins
+> d 476 Différences de conversion, actif = 1 200
+> c 411 Clients = 1 200
+> %ecriture 31 décembre N | Provision pour cette perte
+> d 6815 Dotations aux provisions d’exploitation = 1 200
+> c 1515 Provisions pour pertes de change = 1 200
+> **Procès.** Le litige existait. On complète la provision de 5 000 €.
+> %ecriture 31 décembre N | Complément pour litige
+> d 6815 Dotations aux provisions d’exploitation = 5 000
+> c 1511 Provisions pour litiges = 5 000
+> **Tempête.** Elle est née en janvier. Rien dans les comptes de N, une ligne dans l’annexe.
+
+?! **4.2** Passez les écritures de l’emprunt au 31 décembre.
+> **Intérêts.** 500 000 × 4 % × 3/12 = 5 000 €.
+> **Prime.** (505 − 490) × 1 000 = 15 000 €. Part de N : 15 000 ÷ 5 × 3/12 = 750 €.
+> **Frais.** 6 000 ÷ 5 × 3/12 = 300 €.
+> %ecriture 31 décembre N | Trois mois d’emprunt obligataire
+> d 6611 Intérêts des emprunts et dettes = 5 000
+> d 6861 Dotations aux amortissements des primes de remboursement = 750
+> d 6862 Dotations aux amortissements des frais d’émission = 300
+> c 1638 Intérêts courus sur autres emprunts obligataires = 5 000
+> c 169 Primes de remboursement des emprunts = 750
+> c 481 Frais d’émission des emprunts = 300
+
+## Dossier 5 : les Paniers de la Criée, 2 points
+
+Cette association distribue du poisson invendu. En N : 36 000 € de la ville pour acheter et équiper une cuisine mobile sur deux ans, dont 25 000 € dépensés en petit matériel et en salaires ; 3 000 € de mécénat de la Conserverie ; 45 adhésions de soutien à 20 €, dont cinq pour l’année prochaine ; 300 heures de bénévoles, à 16 €.
+
+?! **5.1** Passez l’écriture des recettes, puis celles du 31 décembre. La ville et le mécène ont payé par virement.
+> %ecriture Recettes de l’année
+> d 512 Banques = 39 900
+> c 741 Subventions d’exploitation = 36 000
+> c 7542 Mécénats = 3 000
+> c 7561 Cotisations sans contrepartie = 800
+> c 487 Produits constatés d’avance = 100
+> %ecriture 31 décembre N | Projet pas encore terminé
+> d 6894 Reports en fonds dédiés sur subventions = 11 000
+> c 194 Fonds dédiés sur subventions d’exploitation = 11 000
+> %ecriture 31 décembre N | Heures offertes
+> d 864 Personnel bénévole = 4 800
+> c 875 Bénévolat = 4 800
+
+## Où sont passés les points ?
+
+| Si vous avez perdu des points en… | Relisez |
+| 1.1 et 1.4 | Les chapitres sur le coût, le démontage et la perte de valeur |
+| 1.3 | Le cadeau du fisc, et son retour |
+| 2.2 | La part de chacun |
+| 3.2 | Changer d’avis, corriger une erreur |
+| 4.1 | Entre la fermeture et la signature |
+| 5.1 | L’argent qui attend son projet |
+
+!retenir Deux sujets, dix dossiers : vous avez croisé presque tout le programme. Le reste est une question de calme.
+
 # Le carnet des comptes | 6
 
-Les vieux manuels ont des numéros qui n’existent plus. Ce carnet met les pendules à l’heure, puis organise votre dernière semaine.
+Gwen garde dans son tiroir un petit carnet taché de café. Pas de théorie : des numéros, des couples, des formules. « Le jour où tu connais les couples, dit-elle à Yann, les écritures s’écrivent presque seules. »
 
 ## Les comptes qui ont changé en 2025
 
 | Avant | Aujourd’hui | Sujet |
-| 675 | 657 | Valeur nette d’une immobilisation vendue |
-| 775 | 757 | Prix de vente d’une immobilisation |
-| 777 | 747 | Part de subvention d’investissement |
-| 667 et 767 | 6673 et 7673 | Perte et gain sur titres de placement |
-| 4816 | 481 | Frais d’émission d’emprunt |
-| 1572 | 1525 | Gros entretien |
+| 675 | **657** | Valeur nette d’une immobilisation vendue |
+| 775 | **757** | Prix de vente d’une immobilisation |
+| 777 | **747** | Part de subvention d’investissement |
+| 667 et 767 | **6673** et **7673** | Perte et gain sur titres de placement |
+| 6756 et 7756 | **6671** et **7671** | Vente d’immobilisations financières |
+| 4816 | **481** | Frais d’émission d’emprunt |
+| 1572 | **1525** | Gros entretien |
+| 6712 | **6582** | Amendes |
 | 791 | Supprimé | Transferts de charges |
 
 Si votre exercice d’annales utilise un compte de la colonne de gauche, traduisez-le. C’est un excellent entraînement.
+
+## Les couples de l’inventaire
+
+| Ce qui arrive | Débit | Crédit |
+| Un bien s’use | 6811 | 28 |
+| Une immobilisation perd de la valeur | 6816 | 29 |
+| Un stock ou une créance perd de la valeur | 6817 | 39 ou 49 |
+| Un risque d’exploitation apparaît | 6815 | 15 |
+| Un titre durable baisse | 68662 | 296 ou 297 |
+| Un placement baisse | 68665 | 590 |
+| Le fisc va plus vite que l’usure | 68725 | 145 |
+| La prime d’un emprunt s’étale | 6861 | 169 |
+| Les frais d’un emprunt s’étalent | 6862 | 481 |
+| Une aide passe au résultat | 139 | 747 |
+| Une vente est faite, pas facturée | 4181 | 70 et 44587 |
+| Une vente est facturée, pas faite | 70 | 487 |
+| L’argent d’un projet attend | 6894 | 194 |
 
 ## Les formules à savoir par cœur
 
@@ -7271,20 +13538,66 @@ Si votre exercice d’annales utilise un compte de la colonne de gauche, traduis
 | Dépréciation | Valeur nette − plus haute valeur, vénale ou d’usage |
 | Coût d’un produit | Coût variable + charges fixes ÷ production normale |
 | Droit de souscription | Valeur avant − valeur après |
+| Prix d’une action gratuite | Zéro : on recompte les parts |
 | Prime de remboursement | (Prix rendu − prix d’émission) × nombre |
 | Vente à l’avancement | Prix × avancement − ventes déjà comptées |
 | Provision sur contrat | Perte finale − perte déjà visible |
 | Participation | ½ × (bénéfice − 5 % des capitaux propres) × salaires ÷ valeur ajoutée |
+| Réserve légale | 5 % de (bénéfice − pertes anciennes), jusqu’à 10 % du capital |
 
-## Les couples qui vont toujours ensemble
+## Les faux jumeaux
 
-- **6816** et **29** : la valeur d’une immobilisation baisse.
-- **6817** et **39** ou **49** : un stock ou une créance perd de la valeur.
-- **6815** et **15** : un risque d’exploitation apparaît.
-- **68725** et **145** : le fisc va plus vite que l’usure.
-- **6861** et **169** : la prime d’un emprunt s’étale.
-- **6894** et **194** : l’argent d’un projet attend.
-- **757** et **657** : un bien s’en va.
+| L’un | L’autre | La différence |
+| Composant | Gros entretien | On remplace une pièce, ou on entretient |
+| Provision | Dette | Le montant ou la date sont incertains, ou connus |
+| Provision | Provision réglementée | Une obligation, ou un cadeau fiscal |
+| Dépréciation | Amortissement | Une perte de valeur, ou une usure prévue |
+| Fonds dédié | Réserve pour projet | Le donateur décide, ou l’association |
+| Fonds dédié | Fonds reporté | Il manque la dépense, ou l’argent |
+| Droit de souscription | Droit d’attribution | On paie l’action, ou elle est gratuite |
+| Méthode | Estimation | La règle change, ou le jugement |
+| Mécénat | Parrainage | Un merci, ou une publicité |
+
+? Un sujet indique : « La société change l’électronique d’un camion tous les cinq ans. » Que cherche-t-on à vous faire dire ?
++ L’électronique est un composant, amorti sur cinq ans
+~ Il faut une provision pour gros entretien
+~ Il faut une dépréciation chaque année
+> Changer une pièce, c’est un composant. La provision est réservée à l’entretien sans remplacement.
+
+?! Sans regarder les tableaux, donnez le débit et le crédit de ces six situations : une machine perd de la valeur ; une prime d’obligations s’étale ; une subvention passe au résultat ; un litige apparaît ; une vente livrée n’est pas facturée ; un fonds dédié est utilisé.
+> Machine : 68162 et 2915. Prime : 6861 et 169. Subvention : 139 et 747. Litige : 6815 et 1511. Vente : 4181, puis 70 et 44587. Fonds dédié : 194 et 7894.
+
+!retenir On n’apprend pas quatre cents comptes. On apprend trente couples.
+
+# La fiche de la veille | 6
+
+La veille de l’épreuve, le port est calme. Yann relit une seule feuille. Gwen lui a interdit d’ouvrir un nouveau chapitre. « Ce soir, tu ne construis plus le bateau. Tu vérifies les nœuds. »
+
+## Votre dernière semaine
+
+| Jour | Une heure et demie |
+| Lundi | Coût d’entrée, amortissement, composants |
+| Mardi | Dépréciations, cessions, sinistres, stocks |
+| Mercredi | Titres : une année complète |
+| Jeudi | Capital, droits, affectation, subventions |
+| Vendredi | Provisions, emprunt obligataire, contrats longs |
+| Samedi | Un sujet entier en trois heures, puis l’association |
+| Dimanche | Cette fiche, puis une promenade |
+
+## Douze phrases à savoir dire
+
+1. Un actif est une ressource que l’entreprise contrôle et qui lui rapportera quelque chose.
+2. Le coût d’entrée comprend tout ce qui permet au bien de fonctionner, et rien de ce qui apprend à s’en servir.
+3. L’amortissement commence à la mise en service.
+4. Un élément qui se remplace à un autre rythme est un composant.
+5. On déprécie jusqu’à la plus haute des deux valeurs, vénale ou d’usage.
+6. Les pertes probables se comptent, les gains possibles se taisent.
+7. Une provision demande une obligation, une sortie probable et un montant estimable, nés avant la clôture.
+8. Une vente se compte à la livraison, un service quand il est rendu.
+9. La perte finale d’un contrat se compte en entier, tout de suite.
+10. Un événement de janvier corrige les comptes s’il éclaire une situation de décembre.
+11. Un changement de méthode va en report à nouveau, net d’impôt.
+12. L’argent donné pour un projet attend en fonds dédiés.
 
 ## Dix erreurs qui coûtent cher
 
@@ -7299,16 +13612,15 @@ Si votre exercice d’annales utilise un compte de la colonne de gauche, traduis
 9. Partir du résultat fiscal pour trouver le résultat net.
 10. Laisser le dossier de l’association en blanc : c’est souvent le plus court.
 
-## Votre dernière semaine
+## Le matin même
 
-| Jour | Une heure et demie |
-| Lundi | Coût d’entrée, amortissement, composants |
-| Mardi | Dépréciations, cessions, sinistres, stocks |
-| Mercredi | Titres : une année complète, comme dans le chapitre 8 |
-| Jeudi | Capital, droits, affectation |
-| Vendredi | Provisions, emprunt obligataire, contrats longs |
-| Samedi | Un sujet entier en trois heures, sans pause |
-| Dimanche | Ce carnet, puis une promenade |
+%flux Du réveil à la dernière minute : Un vrai petit déjeuner > Convocation, pièce d’identité, calculatrice, liste des comptes > Lire tout le sujet > Commencer par le plus sûr > Relire dix minutes
+
+| Si… | Alors… |
+| Le bilan ne s’équilibre pas | Vérifiez une écriture à la fois, pendant cinq minutes au plus |
+| Un compte vous échappe | Écrivez le bon **nom** et cherchez dans la liste |
+| Une donnée semble manquer | Annoncez votre hypothèse, puis continuez |
+| Vous paniquez | Passez à une question de définition, écrivez trois lignes, respirez |
 
 ? Il vous reste dix minutes et deux questions : une difficile à 3 points, une simple à 2 points. Laquelle ?
 + La simple
@@ -7316,7 +13628,12 @@ Si votre exercice d’annales utilise un compte de la colonne de gauche, traduis
 ~ Aucune, on relit
 > Deux points sûrs valent mieux que trois points rêvés. Un comptable prudent ne compte que ce qui est probable.
 
-!retenir Dater, classer, énoncer, calculer, écrire, contrôler. Six verbes, et l’épreuve devient un métier.`,"dcg-ue-11-controle-de-gestion":`# La chambre vide | 1
+?! Dernier exercice, sans calculatrice. En trois phrases, expliquez à quelqu’un qui n’a jamais fait de comptabilité pourquoi un bateau pas encore livré n’est pas une vente.
+> Exemple de réponse. « Tant que le bateau est chez nous, nous devons encore quelque chose au client. S’il coule cette nuit, c’est notre problème, pas le sien. La vente commence le jour où il en prend le contrôle : avant, son argent est une avance. »
+
+Si vous savez dire cela simplement, vous savez aussi l’écrire en débit et en crédit.
+
+!retenir Dater, classer, énoncer, calculer, écrire, contrôler. Six verbes, et l’épreuve devient un métier. Bon vent !`,"dcg-ue-11-controle-de-gestion":`# La chambre vide | 1
 
 Au Grand Hôtel de la Source, à Vichy, une chambre vide ne fait pas de bruit. Elle ne se plaint pas. Elle ne tombe pas en panne. Et pourtant, c’est elle qui coûte le plus cher de la maison. Mila, la nouvelle contrôleuse de gestion, la salue chaque matin.
 
