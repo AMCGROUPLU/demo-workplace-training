@@ -50117,13 +50117,141 @@ Dans une réunion, les mots anglais tombent comme la pluie. Voici un parapluie. 
 
 !scene [Samedi, 5 heures] Il fait encore nuit à Bertrange. La liste du matin sort de l’imprimante : 212 croissants pour Esch. Ana prend son stylo, réfléchit, et écrit 230. « Il y a la course à pied », dit-elle. Hugo note la course dans le tableau. L’an prochain, la machine le saura. Ce matin, c’est Ana qui savait.
 
-!retenir Une question claire vaut mieux qu’un grand modèle. Bonne route : la suite du parcours vous apprend à chiffrer, à interroger et à construire.`,"ia-donnees-et-sql":`# Du carnet de l’épicier à la base de données | 1
+!retenir Une question claire vaut mieux qu’un grand modèle. Bonne route : la suite du parcours vous apprend à chiffrer, à interroger et à construire.`,"ia-donnees-et-sql":`%base
+CREATE TABLE proprietaires (id INTEGER PRIMARY KEY, nom TEXT NOT NULL, commune TEXT, courriel TEXT);
+INSERT INTO proprietaires VALUES
+(1,'Lentz','Mamer','lentz@exemple.lu'),
+(2,'Ferreira','Pétange',NULL),
+(3,'Dubois','Mamer','dubois@exemple.lu'),
+(4,'Schneider','Bertrange','schneider@exemple.lu'),
+(5,'Nowak','Kehlen',NULL);
+CREATE TABLE animaux (id INTEGER PRIMARY KEY, nom TEXT NOT NULL, espece TEXT, ne_le TEXT, proprietaire_id INTEGER REFERENCES proprietaires(id));
+INSERT INTO animaux VALUES
+(1,'Biscuit','chien','2019-04-02',1),
+(2,'Moka','chat','2021-09-15',1),
+(3,'Rex','chien','2016-01-20',2),
+(4,'Plume','perruche','2024-03-05',3),
+(5,'Gribouille','chat','2015-11-30',4),
+(6,'Noisette','lapin','2023-06-11',4),
+(7,'Tango','chien','2022-02-28',5);
+CREATE TABLE equipe (id INTEGER PRIMARY KEY, nom TEXT NOT NULL, metier TEXT, entree TEXT, chef_id INTEGER REFERENCES equipe(id));
+INSERT INTO equipe VALUES
+(1,'Hoffmann','vétérinaire','2014-09-01',NULL),
+(2,'Antunes','vétérinaire','2018-03-15',1),
+(3,'Klein','vétérinaire','2023-01-09',1),
+(4,'Meyer','assistant','2020-06-01',2),
+(5,'Rossi','assistante','2024-02-12',3),
+(6,'Weber','accueil','2016-04-18',1);
+CREATE TABLE visites (id INTEGER PRIMARY KEY, animal_id INTEGER NOT NULL REFERENCES animaux(id), jour TEXT NOT NULL, motif TEXT, montant REAL CHECK (montant >= 0), equipe_id INTEGER REFERENCES equipe(id));
+INSERT INTO visites VALUES
+(1,1,'2026-01-12','vaccin',62,1),
+(2,3,'2026-01-20','boiterie',145,2),
+(3,2,'2026-02-03','vaccin',58,1),
+(4,5,'2026-02-17','détartrage',230,2),
+(5,1,'2026-03-09','oreille',75,3),
+(6,3,'2026-03-16','boiterie',95,2),
+(7,7,'2026-03-23','vaccin',62,3),
+(8,6,'2026-04-14','dents',110,3),
+(9,5,'2026-05-05','bilan',180,1),
+(10,3,'2026-06-02','vaccin',62,1),
+(11,1,'2026-07-08','estomac',130,2),
+(12,5,'2026-09-22','bilan',95,1);
+CREATE TABLE paiements (id INTEGER PRIMARY KEY, visite_id INTEGER NOT NULL REFERENCES visites(id), jour TEXT, montant REAL, moyen TEXT);
+INSERT INTO paiements VALUES
+(1,1,'2026-01-12',62,'carte'),
+(2,2,'2026-01-20',80,'carte'),
+(3,2,'2026-02-20',65,'virement'),
+(4,3,'2026-02-03',58,'espèces'),
+(5,4,'2026-02-17',115,'carte'),
+(6,4,'2026-03-17',115,'virement'),
+(7,5,'2026-03-09',75,'carte'),
+(8,7,'2026-03-23',62,'carte'),
+(9,8,'2026-04-21',110,'virement'),
+(10,9,'2026-05-05',90,'carte'),
+(11,10,'2026-06-02',62,'espèces'),
+(12,11,'2026-07-15',130,'virement');
+CREATE TABLE soins (id INTEGER PRIMARY KEY, libelle TEXT UNIQUE, famille TEXT, prix_actuel REAL);
+INSERT INTO soins VALUES
+(1,'Consultation','examen',45),
+(2,'Vaccin annuel','prévention',22),
+(3,'Radio','examen',60),
+(4,'Bandage','petit soin',35),
+(5,'Détartrage','dents',190),
+(6,'Prise de sang','examen',55),
+(7,'Anesthésie','bloc',75),
+(8,'Taille des dents','dents',68),
+(9,'Vermifuge','prévention',15);
+CREATE TABLE lignes_visite (visite_id INTEGER REFERENCES visites(id), soin_id INTEGER REFERENCES soins(id), prix_facture REAL, PRIMARY KEY (visite_id, soin_id));
+INSERT INTO lignes_visite VALUES
+(1,1,42),(1,2,20),
+(2,1,42),(2,3,58),(2,4,45),
+(3,1,42),(3,2,16),
+(4,1,42),(4,5,188),
+(5,1,42),(5,4,33),
+(6,1,42),(6,4,53),
+(7,1,42),(7,2,20),
+(8,1,42),(8,8,68),
+(9,1,42),(9,3,83),(9,6,55),
+(10,1,42),(10,2,20),
+(11,1,42),(11,3,60),(11,9,28),
+(12,1,42),(12,6,53);
+CREATE TABLE rendez_vous (id INTEGER PRIMARY KEY, animal_id INTEGER REFERENCES animaux(id), pris_le TEXT, debut TEXT, minutes INTEGER, statut TEXT);
+INSERT INTO rendez_vous VALUES
+(1,1,'2026-09-28','2026-10-05 09:00',20,'venu'),
+(2,3,'2026-09-30','2026-10-05 09:30',30,'venu'),
+(3,2,'2026-10-01','2026-10-05 10:00',20,'absent'),
+(4,6,'2026-10-02','2026-10-05 14:00',40,'venu'),
+(5,7,'2026-10-02','2026-10-06 09:00',20,'annulé'),
+(6,5,'2026-10-04','2026-10-06 09:30',30,'venu'),
+(7,1,'2026-10-05','2026-10-06 15:00',20,'venu'),
+(8,3,'2026-10-05','2026-10-07 08:30',30,'absent'),
+(9,2,'2026-10-06','2026-10-07 09:00',20,'venu'),
+(10,7,'2026-10-06','2026-10-07 11:00',20,'venu'),
+(11,5,'2026-10-07','2026-10-08 09:00',45,'venu'),
+(12,3,'2026-10-07','2026-10-08 10:00',30,'venu'),
+(13,6,'2026-10-07','2026-10-08 16:30',20,'absent'),
+(14,1,'2026-10-08','2026-10-09 09:00',20,'venu');
+CREATE TABLE articles (id INTEGER PRIMARY KEY, nom TEXT, famille TEXT, prix REAL, seuil INTEGER);
+INSERT INTO articles VALUES
+(1,'Croquettes chien 10 kg','nourriture',48,6),
+(2,'Croquettes chat 4 kg','nourriture',29,8),
+(3,'Foin 2 kg','nourriture',9,5),
+(4,'Collier antipuces','hygiène',24,10),
+(5,'Shampoing doux','hygiène',14,4),
+(6,'Balle à lancer','jeu',6,5);
+CREATE TABLE mouvements (id INTEGER PRIMARY KEY, article_id INTEGER REFERENCES articles(id), jour TEXT, quantite INTEGER);
+INSERT INTO mouvements VALUES
+(1,1,'2026-09-01',20),(2,2,'2026-09-01',24),(3,3,'2026-09-01',10),(4,4,'2026-09-01',30),(5,5,'2026-09-01',8),
+(6,1,'2026-09-03',-4),(7,4,'2026-09-04',-12),(8,2,'2026-09-07',-6),(9,3,'2026-09-08',-2),(10,4,'2026-09-10',-9),
+(11,1,'2026-09-11',-5),(12,2,'2026-09-14',-7),(13,5,'2026-09-15',-1),(14,1,'2026-09-17',-6),(15,4,'2026-09-18',-4),
+(16,1,'2026-09-21',12),(17,2,'2026-09-22',-5),(18,3,'2026-09-24',-1),(19,1,'2026-09-25',-3),(20,2,'2026-09-29',-4),
+(21,4,'2026-09-30',20),(22,1,'2026-10-02',-6),(23,4,'2026-10-05',-8),(24,2,'2026-10-06',10),(25,5,'2026-10-08',-2),(26,4,'2026-10-09',-9),(27,1,'2026-10-10',-4);
+CREATE TABLE recettes (mois TEXT PRIMARY KEY, montant REAL);
+INSERT INTO recettes VALUES
+('2025-01',9800),('2025-02',9100),('2025-03',11200),('2025-04',12400),('2025-05',13100),('2025-06',12800),
+('2025-07',10200),('2025-08',7900),('2025-09',11900),('2025-10',12700),('2025-11',12100),('2025-12',10400),
+('2026-01',10600),('2026-02',9900),('2026-03',12300),('2026-04',13900),('2026-05',14200),('2026-06',13600),
+('2026-07',11500),('2026-08',8300),('2026-09',13400),('2026-10',14100),('2026-11',13000);
+CREATE TABLE import_clients (ligne INTEGER PRIMARY KEY, nom TEXT, commune TEXT, telephone TEXT, inscrit TEXT);
+INSERT INTO import_clients VALUES
+(1,'Weis','Mersch','621 100 201','2024-03-05'),
+(2,'  weis ','mersch','621100201','05/03/2024'),
+(3,'Thill','Petange','691 200 302','2023-11-18'),
+(4,'Marques','PETANGE','661 300 403','2025-01-09'),
+(5,'Hansen','Pétange',NULL,'2022-07-30'),
+(6,'Hansen','Mersch','621 500 605','2024-02-14'),
+(7,'Braun','Mamer ','691 600 706','14/02/2025'),
+(8,'','Mamer','661 700 807','2025-05-20'),
+(9,'Da Silva','Kehlen','621 800 908','2030-01-01'),
+(10,'Marques','Pétange','661300403','2025-01-09');
+%fin
+# Du carnet de l’épicier à la base de données | 1
 
 Au village, l’épicier tenait un carnet. Une page par client : « Madame Lentz, deux pains, un litre de lait, paiera vendredi. » Tant qu’il était seul, tout allait bien. Le jour où son neveu l’a aidé, il a fallu un deuxième carnet. Le vendredi suivant, Madame Lentz a payé deux fois.
 
 Toute l’histoire des bases de données est là : comment écrire à plusieurs, sans se contredire ?
 
-!attention [Avant de commencer] Les requêtes de ce livre sont écrites en SQL standard, avec quelques fonctions qui changent d’un logiciel à l’autre. Quand c’est le cas, c’est écrit. Règles de protection des données vérifiées en décembre 2026.
+!attention [Avant de commencer] Les requêtes de ce livre fonctionnent dans la page. Sous chaque morceau de SQL, le bouton **Essayer** ouvre une petite base : la requête est déjà écrite, son résultat s’affiche, et vous pouvez tout changer. Vous ne casserez rien. Quand un mot change d’un logiciel à l’autre, c’est écrit. Règles de protection des données vérifiées en décembre 2026.
 
 ## Une idée de 1970
 
@@ -50131,9 +50259,214 @@ Un chercheur d’IBM, Edgar Codd, propose de tout ranger dans des tableaux simpl
 
 C’est toujours la force de SQL. Vous écrivez « les visites de mars ». Vous n’écrivez jamais « ouvre le tiroir 3, puis tourne les pages ».
 
-## Le gardien : le SGBD
+## Votre première requête
 
-Une base n’est pas un fichier. C’est un gardien, un logiciel appelé **système de gestion de base de données**. Il fait quatre métiers en même temps :
+La voici. Elle demande tout le contenu de la table des animaux.
+
+\`\`\`sql
+SELECT * FROM animaux;
+\`\`\`
+
+| id | nom | espece | \`ne_le\` | \`proprietaire_id\` |
+| 1 | Biscuit | chien | 2019-04-02 | 1 |
+| 2 | Moka | chat | 2021-09-15 | 1 |
+| 3 | Rex | chien | 2016-01-20 | 2 |
+| 4 | Plume | perruche | 2024-03-05 | 3 |
+| 5 | Gribouille | chat | 2015-11-30 | 4 |
+| 6 | Noisette | lapin | 2023-06-11 | 4 |
+| 7 | Tango | chien | 2022-02-28 | 5 |
+
+\`SELECT\` veut dire « montre-moi ». L’étoile veut dire « toutes les colonnes ». \`FROM\` veut dire « dans ». Lisez à voix haute : « Montre-moi tout, dans animaux. » Vous savez déjà lire du SQL.
+
+Appuyez sur **Essayer**, remplacez \`animaux\` par \`visites\`, puis lancez. Vous venez d’écrire votre deuxième requête.
+
+## Ce que ce livre vous apprend
+
+%flux Le chemin : Ranger proprement > Poser une question > Croiser plusieurs tables > Garder la base en bonne santé > Mener une vraie enquête
+
+| Partie | À la fin, vous savez… |
+| 1. Comprendre une base | Dessiner des tables et leurs liens, sans rien répéter |
+| 2. Poser des questions | Filtrer, trier, compter, regrouper |
+| 3. Croiser les tables | Réunir, comparer, classer, cumuler |
+| 4. Tenir une base propre | Corriger, accélérer, protéger, sauvegarder |
+| 5. Votre projet | Répondre à une question de direction, et prouver la réponse |
+
+Aucune connaissance n’est demandée. Si vous savez lire un tableau, vous savez commencer. Prenez votre temps, un chapitre par jour suffit.
+
+!exemple [Pourquoi apprendre SQL quand une IA l’écrit ?] Une IA écrit une requête en trois secondes. Elle peut aussi compter deux fois les mêmes factures, avec beaucoup d’élégance. Celui qui sait lire SQL voit l’erreur. Celui qui ne sait pas la présente à son directeur.
+
+?! Sans rien essayer, dites ce que demande cette phrase : \`SELECT * FROM paiements\`. Puis vérifiez avec le bouton Essayer, en la tapant à la place de la requête du livre.
+> « Montre-moi toutes les colonnes de la table des paiements. »
+> On obtient douze lignes : un numéro, la visite payée, le jour, le montant et le moyen de paiement.
+
+? Que dit une requête SQL ?
++ Ce que l’on veut obtenir
+~ Le chemin exact à suivre sur le disque
+~ Le nom du fichier à ouvrir
+> SQL décrit le résultat. La base choisit le chemin.
+
+= SQL : Langue qui sert à interroger et à modifier une base de données. On la prononce « esse-cu-elle ».
+= Requête : Phrase écrite en SQL pour demander ou changer quelque chose.
+
+!retenir On dit ce que l’on veut, pas comment le chercher. « Montre-moi tout, dans animaux » : c’est déjà du SQL.
+
+# Fichier, tableur ou base ? | 1
+
+Weber, à l’accueil de la clinique, adore son tableur. Couleurs, filtres, petites flèches : une œuvre d’art. Un matin, quelqu’un trie la colonne des noms… sans trier celle des téléphones. Biscuit a maintenant le numéro d’une perruche.
+
+Le tableur n’est pas mauvais. On lui demande simplement un métier qui n’est pas le sien.
+
+## Trois outils, trois métiers
+
+| Outil | Il est parfait pour | Il souffre quand |
+| Un fichier texte | Transporter des données | Il faut chercher vite ou corriger |
+| Un tableur | Calculer, essayer, montrer | Plusieurs personnes écrivent, les liens se multiplient |
+| Une base | Garder, relier, partager, contrôler | On veut faire un joli graphique en deux minutes |
+
+Une base et un tableur s’entendent très bien. La base garde la vérité. Le tableur vient chercher un extrait, puis dessine.
+
+## Cinq signes qu’il est temps de changer
+
+1. Il existe un fichier « clients_final_v3_corrigé ».
+2. La même adresse est écrite à quatre endroits, et deux sont fausses.
+3. On s’envoie le fichier par courriel, et l’on attend son tour.
+4. Une ligne effacée par erreur ne se remarque qu’un mois plus tard.
+5. Répondre à une question simple demande une demi-journée de copier-coller.
+
+Un seul signe se soigne. Trois signes ensemble annoncent une base.
+
+## Ce que le tableur laisse passer
+
+Voici quatre lignes d’un vrai fichier d’accueil. Cherchez les problèmes avant de lire la suite.
+
+| Animal | Maître | Né le | Prix |
+| Biscuit | Lentz | 02/04/2019 | 62 |
+| biscuit | M. Lentz | avril 2019 | 62 € |
+| Rex | Ferreira | 20/01/16 | cent quarante-cinq |
+| Moka | Lentz | | 58 |
+
+Biscuit existe deux fois. « 62 € » est un texte, pas un nombre : la somme l’ignorera, sans rien dire. « Cent quarante-cinq » aussi. Et la date de Moka manque : l’a-t-on oubliée, ou est-elle inconnue ?
+
+Une base aurait refusé trois de ces quatre lignes. C’est agaçant le lundi, et merveilleux à la fin de l’année.
+
+!scene [Le tri du matin] Weber répare son fichier à la main. Trois heures. « Et si on oubliait de trier une colonne, dans ta base ? » demande-t-il à Lia, l’analyste. « On ne peut pas. Une ligne est une ligne. Ses morceaux ne se séparent jamais. » Il réfléchit. « Même pour moi ? » « Surtout pour toi. »
+
+!attention [Ne jetez pas le tableur] Pour un budget de vacances, une liste de courses ou un calcul rapide, le tableur gagne toujours. Construire une base pour douze lignes, c’est acheter un camion pour aller chercher le pain.
+
+?! Quel outil pour chaque besoin ? a) comparer trois devis ; b) suivre 4 000 adhérents et leurs inscriptions, à six personnes ; c) envoyer un extrait à un comptable ; d) garder dix ans de factures.
+> a) Un tableur : trois lignes, quelques calculs, et c’est fini.
+> b) Une base : plusieurs personnes écrivent, et les inscriptions sont reliées aux adhérents.
+> c) Un fichier texte ou un tableur, exporté depuis la base.
+> d) Une base, avec des sauvegardes. On cherchera, on reliera, on devra prouver.
+
+? Dans un tableur, « 62 € » tapé avec le signe est souvent…
++ Un texte, ignoré par la somme
+~ Un nombre comme un autre
+~ Une formule
+> Le total est alors trop petit, sans aucun message. Une base demande un nombre et refuse le reste.
+
+= Extrait : Petite partie d’une base, copiée pour être lue ou dessinée ailleurs.
+
+!retenir La base garde la vérité, le tableur la montre. Une ligne de base ne se coupe jamais en morceaux.
+
+# La clinique des Quatre-Pattes | 1
+
+Dans ce livre, tout se passe dans une clinique vétérinaire imaginaire : les Quatre-Pattes. Mme Hoffmann la dirige. Lia analyse les données. Il y a peu de lignes et beaucoup de poils : vous pourrez toujours vérifier un résultat en comptant sur vos doigts. C’est voulu.
+
+## Les maîtres
+
+\`\`\`sql
+SELECT * FROM proprietaires;
+\`\`\`
+
+| id | nom | commune | courriel |
+| 1 | Lentz | Mamer | lentz@exemple.lu |
+| 2 | Ferreira | Pétange | NULL |
+| 3 | Dubois | Mamer | dubois@exemple.lu |
+| 4 | Schneider | Bertrange | schneider@exemple.lu |
+| 5 | Nowak | Kehlen | NULL |
+
+Deux courriels valent \`NULL\`. Ce mot veut dire « rien d’écrit ici ». Il jouera de mauvais tours plus tard. Retenez son visage.
+
+## Les animaux
+
+\`\`\`sql
+SELECT id, nom, espece, ne_le, proprietaire_id
+FROM animaux;
+\`\`\`
+
+| id | nom | espece | \`ne_le\` | \`proprietaire_id\` |
+| 1 | Biscuit | chien | 2019-04-02 | 1 |
+| 2 | Moka | chat | 2021-09-15 | 1 |
+| 3 | Rex | chien | 2016-01-20 | 2 |
+| 4 | Plume | perruche | 2024-03-05 | 3 |
+| 5 | Gribouille | chat | 2015-11-30 | 4 |
+| 6 | Noisette | lapin | 2023-06-11 | 4 |
+| 7 | Tango | chien | 2022-02-28 | 5 |
+
+## Les visites de l’année
+
+Une vraie clinique en reçoit des centaines. Nous en suivons douze, celles de cinq familles, pour tout vérifier à la main.
+
+\`\`\`sql
+SELECT id, animal_id, jour, motif, montant
+FROM visites;
+\`\`\`
+
+| id | \`animal_id\` | jour | motif | montant |
+| 1 | 1 | 2026-01-12 | vaccin | 62 |
+| 2 | 3 | 2026-01-20 | boiterie | 145 |
+| 3 | 2 | 2026-02-03 | vaccin | 58 |
+| 4 | 5 | 2026-02-17 | détartrage | 230 |
+| 5 | 1 | 2026-03-09 | oreille | 75 |
+| 6 | 3 | 2026-03-16 | boiterie | 95 |
+| 7 | 7 | 2026-03-23 | vaccin | 62 |
+| 8 | 6 | 2026-04-14 | dents | 110 |
+| 9 | 5 | 2026-05-05 | bilan | 180 |
+| 10 | 3 | 2026-06-02 | vaccin | 62 |
+| 11 | 1 | 2026-07-08 | estomac | 130 |
+| 12 | 5 | 2026-09-22 | bilan | 95 |
+
+Quatre tables racontent l’essentiel : \`proprietaires\`, \`animaux\`, \`visites\` et \`paiements\`. Certaines factures sont payées en deux fois. D’autres ne sont pas encore payées. Mme Hoffmann ne le sait pas encore, et nous mènerons l’enquête à la fin.
+
+%flux Le fil des clés : proprietaires > animaux > visites > paiements
+
+Chaque flèche se lit « a plusieurs ». Un propriétaire a plusieurs animaux. Un animal a plusieurs visites. Une visite a zéro, un ou plusieurs paiements.
+
+## Les autres tables
+
+| Table | Ce qu’elle contient | Lignes |
+| \`equipe\` | Les six personnes de la clinique | 6 |
+| \`soins\` | Le catalogue, avec les prix actuels | 9 |
+| \`lignes_visite\` | Les soins donnés pendant chaque visite | 27 |
+| \`rendez_vous\` | Une semaine d’agenda, en octobre | 14 |
+| \`articles\` | Les produits en vente à l’accueil | 6 |
+| \`mouvements\` | Les entrées et sorties du stock | 27 |
+| \`recettes\` | Le total de chaque mois, pour toute la clinique | 23 |
+| \`import_clients\` | Un vieux fichier, plein de fautes | 10 |
+
+N’essayez pas de tout retenir. Le bouton **Voir les tables**, dans la fenêtre d’essai, montre le début de chacune.
+
+!exemple [Compter sur ses doigts] Biscuit est l’animal 1. Cherchez son numéro dans la table des visites : lignes 1, 5 et 11. Trois visites, pour 62, 75 et 130 euros. Total : 267 euros. Vous venez de faire à la main ce que SQL fera pour un million de chiens.
+
+?! En regardant seulement les trois tables ci-dessus, trouvez : a) qui est le maître de Rex ; b) combien de visites a eues Gribouille ; c) quel animal n’est jamais venu.
+> a) Rex a le \`proprietaire_id\` 2 : c’est Ferreira, de Pétange.
+> b) Gribouille est l’animal 5 : visites 4, 9 et 12, donc trois.
+> c) On cherche un numéro d’animal absent des visites. Le 4 n’y est pas : c’est Plume, la perruche. Elle se porte très bien.
+
+? Comment trouve-t-on le maître d’un animal ?
++ On prend son \`proprietaire_id\` et l’on cherche ce numéro chez les propriétaires
+~ On regarde la première lettre du nom
+~ On lit les visites
+> Ce numéro est le fil qui relie les deux tables.
+
+!retenir Peu de lignes, beaucoup de liens. Tout résultat de ce livre se vérifie à la main, et vous devriez le faire souvent.
+
+# Le gardien et ses quatre promesses | 1
+
+Une base n’est pas un fichier. C’est un **gardien**. On ne prend jamais une donnée soi-même dans l’armoire. On la demande au guichet, et il décide. Ce gardien s’appelle un système de gestion de base de données, ou SGBD.
+
+## Quatre métiers à la fois
 
 1. Il **range** et retrouve.
 2. Il **vérifie** les règles.
@@ -50147,7 +50480,7 @@ Une base n’est pas un fichier. C’est un gardien, un logiciel appelé **syst�
 | Oracle | Banques et grands groupes | Payant, très puissant |
 | SQLite | Téléphones, petites applications | Un simple fichier, sans serveur |
 
-Quatre-vingts pour cent de ce que vous apprenez ici marche dans les cinq. Le reste est une question d’accent, comme entre Metz et Marseille.
+La fenêtre d’essai de ce livre utilise SQLite. La plus grande partie de ce que vous apprenez marche dans les cinq. Le reste est une question d’accent, comme entre Metz et Marseille. Un chapitre, à la fin, donne les différences utiles.
 
 ## Les quatre promesses
 
@@ -50159,79 +50492,322 @@ Un bon gardien fait quatre promesses, que l’on résume par **ACID**.
 | I, isolation | Chacun travaille comme s’il était seul | Deux retraits simultanés ne voient pas le même solde |
 | D, durabilité | Ce qui est validé reste | Même si le courant saute une seconde après |
 
+Imaginez un virement de 100 euros sans la lettre A. L’ordinateur retire 100 euros à Anna. Panne de courant. Paul n’a rien reçu. Où sont les 100 euros ? Nulle part. Avec un gardien sérieux, au redémarrage, l’opération à moitié faite est annulée. Anna retrouve son argent, et l’on recommence.
+
+## Qui parle au gardien ?
+
+%flux Une demande, de l’écran à l’armoire : Vous cliquez sur « Mes visites » > Le site écrit une requête > Le gardien vérifie vos droits > Il trouve les lignes > Le site les affiche
+
+Vous parlez à des bases toute la journée sans le savoir. Un billet de train, une carte de fidélité, un message : derrière chaque écran, un gardien répond.
+
+!attention [Un gardien obéissant] Le gardien vérifie les règles qu’on lui a **données**. Si personne ne lui a dit qu’un chien ne peut pas naître en 2090, il l’accepte avec le sourire.
+
 ?! Deux caissiers vendent le dernier gâteau au même moment. Quelle promesse évite la catastrophe, et comment ?
-> L’**isolation**. Le premier caissier réserve la ligne « gâteau : 1 » pendant sa transaction. Le second attend une fraction de seconde, puis lit « gâteau : 0 ».
+> L’**isolation**. Le premier caissier réserve la ligne « gâteau : 1 » pendant son opération. Le second attend une fraction de seconde, puis lit « gâteau : 0 ».
 > La **cohérence** aide aussi : une règle \`CHECK (stock >= 0)\` refuserait une seconde vente.
 > Sans ces promesses, deux clients repartiraient avec un ticket et un seul avec un dessert.
 
-? Que dit une requête SQL ?
-+ Ce que l’on veut obtenir
-~ Le chemin exact à suivre sur le disque
-~ Le nom du fichier à ouvrir
-> SQL décrit le résultat. Le gardien choisit le chemin.
+? Le courant saute juste après la validation d’un paiement. Quelle promesse vous rassure ?
++ La durabilité
+~ L’atomicité
+~ L’isolation
+> Ce qui est validé est écrit sur le disque, avec un journal qui permet de reprendre.
 
 = SGBD : Logiciel qui range, vérifie, partage et protège les données d’une base.
 = ACID : Les quatre promesses d’une base sérieuse : atomicité, cohérence, isolation, durabilité.
 
-!retenir Une base, c’est un gardien qui range, vérifie, partage et protège. Vous posez la question, il trouve le chemin.
+!retenir Une base, c’est un gardien qui range, vérifie, partage et protège. Tout ou rien, règles vraies, chacun son tour, et ce qui est dit reste écrit.
 
-# La clinique des Quatre-Pattes | 1
+# La clé primaire, un numéro de casier | 1
 
-Dans ce livre, nous quittons la boulangerie pour une clinique vétérinaire imaginaire. Elle s’appelle les Quatre-Pattes. Elle a quatre tables, et beaucoup de poils.
+À la piscine, on ne vous donne pas « le casier du monsieur brun ». On vous donne le 47. Un seul casier porte ce numéro, et il ne change pas si vous vous rasez la barbe. Voilà une clé primaire.
 
-## Les personnages
+## Trois exigences
 
-| id | nom | espece | \`ne_le\` | \`proprietaire_id\` |
-| 1 | Biscuit | chien | 2019-04-02 | 1 |
-| 2 | Moka | chat | 2021-09-15 | 1 |
-| 3 | Rex | chien | 2016-01-20 | 2 |
-| 4 | Plume | perruche | 2024-03-05 | 3 |
-| 5 | Gribouille | chat | 2015-11-30 | 4 |
-| 6 | Noisette | lapin | 2023-06-11 | 4 |
-| 7 | Tango | chien | 2022-02-28 | 5 |
+Une clé primaire est la colonne qui désigne **une** ligne, sans erreur possible.
 
-Les trois autres tables :
+| Exigence | Pourquoi |
+| Unique | Deux lignes ne peuvent pas avoir la même |
+| Toujours remplie | Une ligne sans numéro est introuvable |
+| Stable | Elle est recopiée dans d’autres tables : la changer casserait les liens |
 
-- \`proprietaires\` : id, nom, commune, courriel. Cinq personnes.
-- \`visites\` : id, \`animal_id\`, jour, motif, montant. Douze visites en 2026.
-- \`paiements\` : id, \`visite_id\`, montant. Douze paiements, car certaines factures sont payées en deux fois, et d’autres pas encore.
+## Le bon et le mauvais candidat
 
-%flux Le fil des clés : proprietaires > animaux > visites > paiements
+| Candidat | Unique ? | Toujours rempli ? | Stable ? |
+| Le nom | Non, il y a beaucoup de Schmit | Oui | Non, on peut se marier |
+| Le courriel | Presque | Non | Non, on change d’adresse |
+| Le numéro de puce d’un chien | Oui | Non, un chaton n’en a pas encore | Presque |
+| Un numéro inventé par la base | Oui | Oui | Oui |
 
-Chaque flèche se lit « un propriétaire a plusieurs animaux », « un animal a plusieurs visites », « une visite a zéro, un ou plusieurs paiements ».
+Le dernier gagne. On l’appelle une **clé inventée**. Elle ne raconte rien, et c’est sa qualité. Un numéro sans signification n’a aucune raison de changer.
 
-## Clé naturelle ou clé inventée ?
+La puce reste utile. On la garde dans une autre colonne, avec une règle « unique ».
 
-Un chien a une puce électronique avec un numéro unique. Pourquoi ne pas en faire la clé ? Parce qu’un chaton de trois semaines n’en a pas encore, qu’une perruche n’en a jamais, et qu’une puce se remplace. On garde donc un numéro **inventé** par la base, et l’on note la puce dans une colonne \`UNIQUE\`.
+## Trouver une ligne avec sa clé
 
-!retenir Une clé ne doit rien raconter. Moins elle a de sens, moins elle a de raisons de changer.
+\`\`\`sql
+SELECT nom, espece, ne_le
+FROM animaux
+WHERE id = 5;
+\`\`\`
 
-## Le NULL et la logique à trois valeurs
+| nom | espece | \`ne_le\` |
+| Gribouille | chat | 2015-11-30 |
 
-Deux propriétaires n’ont pas donné de courriel. Pour la base, « le courriel de Ferreira est-il égal à celui de Nowak ? » n’a pas de réponse. Ni oui, ni non : **inconnu**.
+Une clé, une ligne. Jamais zéro surprise, jamais deux réponses.
 
-| Condition | Vrai et inconnu | Faux et inconnu | Vrai ou inconnu |
-| Résultat | Inconnu | Faux | Vrai |
+## Une clé faite de deux colonnes
 
-« Il pleut **et** je ne sais pas » : on ne sait pas. « Il pleut **ou** je ne sais pas » : vrai de toute façon, puisqu’il pleut. La base raisonne exactement ainsi, et \`WHERE\` ne garde que le **vrai**.
+Regardez la table des soins donnés pendant les visites.
 
-!attention [Le piège de NOT IN] \`WHERE id NOT IN (1, 2, NULL)\` ne renvoie **jamais rien**. Comparer à l’inconnu donne l’inconnu. Avec une sous-requête, préférez \`NOT EXISTS\`, ou retirez les vides.
+\`\`\`sql
+SELECT * FROM lignes_visite
+WHERE visite_id = 2;
+\`\`\`
 
-?! La clinique veut la liste des propriétaires dont le courriel n’est pas « lentz@exemple.lu ». Combien de noms attend-on, et combien en donne \`WHERE courriel <> 'lentz@exemple.lu'\` ?
-> On attend quatre noms : Ferreira, Dubois, Schneider et Nowak.
-> La requête en donne deux : Dubois et Schneider. Ferreira et Nowak ont un courriel vide : la comparaison est « inconnue », la ligne est jetée.
-> Correction : \`WHERE courriel <> 'lentz@exemple.lu' OR courriel IS NULL\`.
+| \`visite_id\` | \`soin_id\` | \`prix_facture\` |
+| 2 | 1 | 42 |
+| 2 | 3 | 58 |
+| 2 | 4 | 45 |
 
-? Pourquoi ne pas utiliser la puce électronique comme clé primaire ?
-+ Certains animaux n’en ont pas, et elle peut changer
-~ Elle est trop longue
-~ C’est interdit
-> Une clé primaire est toujours remplie et ne change pas.
+Le numéro 2 apparaît trois fois. Seul, il ne désigne pas une ligne. Mais le couple « visite 2, soin 3 » est unique. On parle de **clé composée**, comme une place de théâtre : rang G, siège 12.
 
+!exemple [Le numéro qui parlait trop] Un club donne à ses membres des numéros comme « 2019-LUX-F-0042 » : année, commune, genre, rang. Puis une membre déménage à Differdange. Son numéro ment. Faut-il le changer partout ? Un numéro qui parle finit toujours par dire une bêtise.
+
+!attention [Numéro n’est pas quantité] Le dernier animal porte le numéro 7. Cela ne veut pas dire qu’il y a sept animaux : certains ont pu être effacés. Pour compter, on compte.
+
+?! Choisissez la clé primaire de ces tables : a) des livres dans une bibliothèque, avec plusieurs exemplaires du même titre ; b) les communes du pays ; c) les notes des élèves, une par matière et par trimestre.
+> a) Un numéro inventé par exemplaire. Le numéro ISBN est le même pour tous les exemplaires d’une édition : il ne suffit pas.
+> b) Un numéro inventé, ou le code officiel de la commune. Le nom peut changer quand des communes fusionnent.
+> c) Une clé composée : élève, matière et trimestre, avec l’année scolaire. Ou un numéro inventé, plus une règle « unique » sur ces quatre colonnes.
+
+? Pourquoi ne pas utiliser le courriel comme clé primaire ?
++ Il peut manquer et il peut changer
+~ Il contient un signe spécial
+~ Il est trop court
+> Une clé doit être toujours remplie et stable.
+
+= Clé primaire : Colonne, ou groupe de colonnes, qui désigne une seule ligne. Elle est unique, remplie et stable.
 = Clé inventée : Numéro créé par la base, sans signification. On dit aussi clé technique.
-= Logique à trois valeurs : Vrai, faux ou inconnu. L’inconnu vient des cases vides.
+= Clé composée : Clé faite de plusieurs colonnes, comme le rang et le siège au théâtre.
 
-!retenir Les vides ne se comparent pas. Devant chaque \`<>\`, demandez-vous : et les cases vides ?
+!retenir Unique, remplie, stable, et muette. Une bonne clé ne raconte rien.
+
+# La clé étrangère, un fil à tirer | 1
+
+Rex boite. Il faut prévenir son maître. La fiche de Rex dit : \`proprietaire_id\` 2. Vous allez au tiroir des propriétaires, casier 2 : Ferreira. Vous avez tiré un fil.
+
+## Un numéro qui vient d’ailleurs
+
+Une **clé étrangère** est une colonne qui contient la clé primaire d’une **autre** table. Elle ne décrit pas l’animal. Elle dit où aller chercher la suite.
+
+| Table | Clé étrangère | Elle mène à |
+| \`animaux\` | \`proprietaire_id\` | \`proprietaires\` |
+| \`visites\` | \`animal_id\` | \`animaux\` |
+| \`paiements\` | \`visite_id\` | \`visites\` |
+
+Le nom suit une habitude simple : le nom de l’autre table, puis « id ». Votre collègue comprendra sans vous appeler.
+
+## Tirer le fil à la main
+
+Combien Ferreira a-t-il payé pour la boiterie de janvier ? Trois petites requêtes suffisent. D’abord son numéro :
+
+\`\`\`sql
+SELECT id FROM proprietaires WHERE nom = 'Ferreira';
+\`\`\`
+
+| id |
+| 2 |
+
+Ensuite, son animal :
+
+\`\`\`sql
+SELECT id, nom FROM animaux WHERE proprietaire_id = 2;
+\`\`\`
+
+| id | nom |
+| 3 | Rex |
+
+Puis les visites de l’animal 3 :
+
+\`\`\`sql
+SELECT id, jour, motif, montant FROM visites WHERE animal_id = 3;
+\`\`\`
+
+| id | jour | motif | montant |
+| 2 | 2026-01-20 | boiterie | 145 |
+| 6 | 2026-03-16 | boiterie | 95 |
+| 10 | 2026-06-02 | vaccin | 62 |
+
+Enfin, les paiements de la visite 2 :
+
+\`\`\`sql
+SELECT jour, montant, moyen FROM paiements WHERE visite_id = 2;
+\`\`\`
+
+| jour | montant | moyen |
+| 2026-01-20 | 80 | carte |
+| 2026-02-20 | 65 | virement |
+
+Deux paiements, 80 et 65 euros. Le compte y est : 145 euros. Dans la troisième partie, une seule requête fera ces quatre pas à la fois. Mais elle fera exactement cela : tirer des fils.
+
+## L’orphelin
+
+Que se passe-t-il si l’on efface Ferreira ? Rex pointe vers le casier 2, qui est vide. On dit que Rex est **orphelin**. Il n’a plus de maître dans la base, et personne ne reçoit plus la facture.
+
+Le gardien peut l’empêcher, si on le lui demande. Il propose trois attitudes.
+
+| Attitude | Ce qui arrive quand on efface le maître | Quand la choisir |
+| Refuser | « Impossible, il a encore un animal » | Presque toujours |
+| Effacer en cascade | Rex et ses visites disparaissent aussi | Pour des brouillons, jamais pour des factures |
+| Mettre à vide | Rex reste, sans maître | Si le lien n’est pas obligatoire |
+
+!attention [La cascade porte bien son nom] Un clic sur « supprimer ce client », et dix ans de factures partent avec lui. La loi demande de garder les pièces comptables dix ans. Refusez par défaut, et marquez le client comme « inactif ».
+
+!scene [Le fil coupé] Lia montre à Weber une vieille base de la clinique. « Animal 218, propriétaire 94. » Il n’y a pas de propriétaire 94. « C’est qui ? » « Un chat, sans doute. Il a une facture de 300 euros, et nous ne saurons jamais à qui l’envoyer. » Weber regarde la règle « refuser » d’un œil nouveau.
+
+?! À partir de la visite 9, trouvez le nom du maître. Écrivez les numéros rencontrés en chemin.
+> La visite 9 concerne l’animal 5 : Gribouille.
+> Gribouille a le \`proprietaire_id\` 4 : Schneider, à Bertrange.
+> Chemin : visite 9, animal 5, propriétaire 4. Trois casiers, deux fils.
+
+? Une clé étrangère contient…
++ La clé primaire d’une ligne d’une autre table
+~ Un mot de passe
+~ Une copie du nom
+> On ne recopie pas les informations. On garde seulement l’adresse où les trouver.
+
+= Clé étrangère : Colonne qui contient la clé primaire d’une ligne d’une autre table.
+= Orphelin : Ligne qui pointe vers une autre ligne qui n’existe pas, ou plus.
+
+!retenir On ne recopie pas, on pointe. Et un fil ne doit jamais mener à un casier vide.
+
+# Dessiner avant de construire | 1
+
+Un maçon ne commence pas par poser une brique « pour voir ». Il regarde un plan. Une base se dessine aussi, avec un crayon, une gomme et une personne du métier assise à côté.
+
+## Trois questions, trois dessins
+
+| Question | On dessine | Exemple |
+| De quoi parle-t-on ? | Un rectangle par chose | Propriétaire, animal, visite |
+| Que veut-on savoir de chaque chose ? | Une liste dans le rectangle | Nom, espèce, date de naissance |
+| Comment les choses sont-elles liées ? | Un trait, avec un verbe | Un animal **vient** en visite |
+
+Les choses s’appellent des **entités**. Les traits s’appellent des **associations**. Un bon truc : dans une phrase du métier, les noms deviennent des rectangles et les verbes deviennent des traits.
+
+« Un **propriétaire** amène ses **animaux** ; à chaque **visite**, un **vétérinaire** donne des **soins**. » Cinq noms, cinq rectangles. La base est presque dessinée.
+
+## Compter les liens
+
+Sur chaque trait, on pose deux questions : « Combien au minimum ? » et « Combien au maximum ? ». Dans les deux sens.
+
+| Phrase | Minimum | Maximum |
+| Un propriétaire possède… animaux | 0 | Plusieurs |
+| Un animal appartient à… propriétaire | 1 | 1 |
+| Un animal a… visites | 0 | Plusieurs |
+| Une visite concerne… animal | 1 | 1 |
+
+Ces nombres s’appellent des **cardinalités**. Ils ont l’air d’un détail. Ils décident de tout : où va la clé étrangère, ce qui est obligatoire, ce qui peut être vide.
+
+Attention aux réponses trop rapides. « Un animal appartient à un seul propriétaire. » Vraiment ? Et le chien d’un couple séparé ? Le métier répond, pas l’informaticien.
+
+%flux Du carnet au plan : Écouter une journée de travail > Souligner les noms > Dessiner les rectangles > Compter les liens > Raconter le dessin au métier > Corriger
+
+L’avant-dernière étape est la meilleure. Lisez votre dessin à voix haute : « Un animal a zéro ou plusieurs visites. » Si quelqu’un fronce les sourcils, vous venez d’économiser trois mois.
+
+!exemple [Le rectangle oublié] Un hôtel dessine clients et chambres. Un client prend une chambre. Simple ! Puis Mme Reuter demande : « Et les dates ? » Elles ne vont ni chez le client, ni dans la chambre. Il manque un rectangle au milieu : la **réservation**. Quand une information ne trouve pas sa place, cherchez le rectangle oublié.
+
+!attention [Pas trop de rectangles] « Commune » mérite-t-elle son propre rectangle ? Si vous gardez seulement son nom, non. Si vous gardez aussi son code postal, son canton et son bourgmestre, oui. Un rectangle gagne sa place quand il a quelque chose à dire.
+
+?! Dessinez, avec des mots, la base d’une école de musique : des élèves suivent des cours, chaque cours a un professeur et une salle, un élève peut suivre plusieurs cours.
+> Rectangles : élève, cours, professeur, salle, et l’inscription, que l’on oublie souvent.
+> Un professeur donne plusieurs cours ; un cours a un seul professeur.
+> Une salle accueille plusieurs cours ; un cours a une seule salle.
+> Un élève a plusieurs inscriptions ; un cours a plusieurs inscriptions. L’inscription porte la date et l’année.
+> Question à poser au directeur : un cours peut-il changer de salle en cours d’année ? Si oui, il faudra une date.
+
+? Quand une information n’a sa place ni chez A, ni chez B, que faire ?
++ Chercher une troisième chose entre les deux
+~ L’écrire deux fois
+~ L’oublier
+> Une date de réservation appartient à la réservation, pas au client ni à la chambre.
+
+= Entité : Chose dont on veut garder des informations : un client, une visite, une salle.
+= Association : Lien entre deux entités, que l’on peut dire avec un verbe.
+= Cardinalité : Nombre minimum et maximum de liens possibles, dans chaque sens.
+
+!retenir Les noms font des rectangles, les verbes font des traits, et le métier corrige le dessin.
+
+# Un à plusieurs, plusieurs à plusieurs | 1
+
+Vous avez un dessin. Il faut maintenant décider où poser les fils. Il n’existe que trois cas. Apprenez-les, et vous saurez transformer n’importe quel dessin en tables.
+
+## Un à plusieurs : le fil va du côté « plusieurs »
+
+Un propriétaire, plusieurs animaux. Où écrire le lien ? Essayons chez le propriétaire : il faudrait une colonne « animal 1 », une colonne « animal 2 »… et une dame arrive avec dix-sept chats.
+
+Essayons chez l’animal : une seule colonne, \`proprietaire_id\`. Cela marche pour un chat comme pour dix-sept. **La clé étrangère va toujours du côté « plusieurs ».**
+
+\`\`\`sql
+SELECT nom, proprietaire_id
+FROM animaux
+WHERE proprietaire_id = 4;
+\`\`\`
+
+| nom | \`proprietaire_id\` |
+| Gribouille | 4 |
+| Noisette | 4 |
+
+## Plusieurs à plusieurs : une table au milieu
+
+Une visite contient plusieurs soins. Un soin est donné dans beaucoup de visites. Aucune des deux tables ne peut porter le fil. On crée donc une troisième table, avec **deux** fils : une **table de liaison**.
+
+\`\`\`sql
+SELECT visite_id, soin_id, prix_facture
+FROM lignes_visite
+WHERE visite_id IN (1, 9);
+\`\`\`
+
+| \`visite_id\` | \`soin_id\` | \`prix_facture\` |
+| 1 | 1 | 42 |
+| 1 | 2 | 20 |
+| 9 | 1 | 42 |
+| 9 | 3 | 83 |
+| 9 | 6 | 55 |
+
+Une ligne de cette table dit : « Pendant la visite 9, on a donné le soin 3, et on l’a facturé 83 euros. » Le prix a sa place ici, car il appartient au couple, pas à la visite seule, ni au soin seul.
+
+%flux Les soins d’une visite : visites > lignes_visite > soins
+
+## Un à un : souvent une seule table
+
+Un salarié a un contrat en cours, un contrat a un salarié. On met tout dans la même table, sauf bonne raison. Voici trois bonnes raisons : des données plus secrètes, une partie presque toujours vide, ou un fichier très lourd comme une photo.
+
+## Le tableau à recopier
+
+| Lien | Où va la clé étrangère ? | Exemple |
+| Un à plusieurs | Du côté « plusieurs » | \`proprietaire_id\` chez l’animal |
+| Plusieurs à plusieurs | Dans une table de liaison, avec deux clés | \`lignes_visite\` |
+| Un à un | Dans l’une des deux, avec une règle « unique » | Un badge et un salarié |
+
+!attention [La liste dans une case] On voit parfois une colonne « soins » qui contient « 1, 3, 4 ». C’est tentant. Puis on demande : « Combien de radios cette année ? » Il faut découper des textes, et le 13 se cache dans « 1, 3 ». Une liste dans une case est toujours une table de liaison qui n’a pas osé.
+
+!exemple [Le propriétaire du chien, saison 2] La clinique accepte enfin deux maîtres par animal. Le lien « un à plusieurs » devient « plusieurs à plusieurs ». On crée une table \`garde\` avec l’animal, le propriétaire, et une colonne « prévenir en premier ». Rien d’autre ne bouge. Un bon plan supporte les changements de vie.
+
+?! Dites où placer les fils : a) un auteur écrit plusieurs livres, un livre a parfois deux auteurs ; b) une commande a un client, un client a plusieurs commandes ; c) une commune a un bourgmestre, un bourgmestre dirige une commune.
+> a) Plusieurs à plusieurs : une table \`ecrire\`, avec l’auteur et le livre.
+> b) Un à plusieurs : \`client_id\` dans la commande.
+> c) Un à un aujourd’hui. Mais avec le temps, une commune change de bourgmestre ! Si l’on veut l’histoire, c’est un « un à plusieurs », avec une table des mandats et leurs dates. Le mot « aujourd’hui » cache souvent une table.
+
+? Où va la clé étrangère entre un client et ses commandes ?
++ Dans la commande
+~ Chez le client
+~ Dans les deux tables
+> Une commande a un seul client : une seule case suffit.
+
+= Table de liaison : Table qui relie deux autres tables quand chacune peut avoir plusieurs partenaires.
+
+!retenir Le fil va du côté « plusieurs ». Et quand il y a « plusieurs » des deux côtés, on met une table au milieu.
 
 # D’une feuille en désordre à un beau schéma | 1
 
@@ -50243,7 +50819,7 @@ Avant la base, la clinique avait une feuille. La voici, sauvée de la corbeille.
 | 03/02 | Moka | M. Lentz | Mammer | vaccin | 58 |
 | 17/02 | Gribouille (chat) | Schneider | Bertrange | détartrage | 230 |
 
-Jouons au jeu des erreurs, dans l’ordre des trois règles.
+Jouons au jeu des erreurs, dans l’ordre de trois règles. On appelle ce travail la **normalisation**.
 
 ## Première règle : une case, une valeur
 
@@ -50251,28 +50827,48 @@ Jouons au jeu des erreurs, dans l’ordre des trois règles.
 
 ## Deuxième règle : toute la clé
 
-Imaginons une table « soins de la visite » dont la clé est le couple visite et soin. Si l’on y écrit la **date** de la visite, elle dépend de la visite seule, pas du soin. Elle sera répétée. On la range dans « visites ».
+Dans la table \`lignes_visite\`, la clé est le couple visite et soin. Si l’on y écrivait la **date** de la visite, elle dépendrait de la visite seule, pas du soin. Elle serait répétée trois fois pour une visite à trois soins. On la range donc dans \`visites\`.
 
 ## Troisième règle : rien que la clé
 
 La commune dépend du maître, pas de la visite. Écrite sur chaque visite, elle finit en « Mammer ». On la range chez le maître.
 
+Beaucoup d’informaticiens résument ainsi : **chaque colonne dépend de la clé, de toute la clé, et de rien que la clé.**
+
 ## Le résultat
 
 | Table | Colonnes | Clés étrangères |
-| proprietaires | id, nom, commune, courriel | |
-| animaux | id, nom, espece, \`ne_le\` | \`proprietaire_id\` |
-| visites | id, jour, motif | \`animal_id\` |
-| soins | id, libelle, \`prix_actuel\` | |
-| \`lignes_visite\` | \`visite_id\`, \`soin_id\`, \`prix_facture\` | \`visite_id\`, \`soin_id\` |
+| \`proprietaires\` | id, nom, commune, courriel | |
+| \`animaux\` | id, nom, espece, \`ne_le\` | \`proprietaire_id\` |
+| \`visites\` | id, jour, motif, montant | \`animal_id\`, \`equipe_id\` |
+| \`soins\` | id, libelle, famille, \`prix_actuel\` | |
+| \`lignes_visite\` | \`prix_facture\` | \`visite_id\`, \`soin_id\` |
 
-La dernière table est une **table de liaison** : une visite peut contenir plusieurs soins, un soin apparaît dans beaucoup de visites. On y garde le **prix facturé**, car le prix du catalogue changera.
+On garde le **prix facturé** sur chaque ligne, car le prix du catalogue changera. Regardez la radio : elle coûte 60 euros aujourd’hui.
 
-!exemple [Faut-il toujours aller jusqu’au bout ?] Pour les opérations du quotidien, oui. Pour un entrepôt d’analyse, on accepte parfois de répéter une information, exprès, pour aller plus vite. La différence est grande entre répéter par choix et répéter par oubli.
+\`\`\`sql
+SELECT visite_id, prix_facture
+FROM lignes_visite
+WHERE soin_id = 3;
+\`\`\`
+
+| \`visite_id\` | \`prix_facture\` |
+| 2 | 58 |
+| 9 | 83 |
+| 11 | 60 |
+
+Trois radios, trois prix. Une facture raconte le passé. Le catalogue décrit le présent.
+
+## Et si l’on répète exprès ?
+
+La table \`visites\` contient un montant, alors que l’on pourrait additionner les lignes. C’est une répétition volontaire : on **dénormalise**. On y gagne de la vitesse. On y perd une garantie : le total et les lignes peuvent se contredire. Si vous répétez, écrivez aussi la requête qui vérifie. Nous le ferons dans la quatrième partie.
+
+!exemple [Faut-il toujours aller jusqu’au bout ?] Pour les opérations du quotidien, oui. Pour un entrepôt d’analyse, on accepte de répéter une information pour aller plus vite. La différence est grande entre répéter par choix et répéter par oubli.
 
 ?! Un club de sport veut enregistrer ses membres, ses activités et les inscriptions, avec la date d’inscription et la cotisation payée. Un membre pratique plusieurs activités. Écrivez les tables.
 > membres (id, nom, courriel, telephone).
-> activites (id, nom, jour, heure, \`prix_annuel\`, \`animateur_id\`) et animateurs (id, nom).
+> animateurs (id, nom).
+> activites (id, nom, jour, heure, \`prix_annuel\`, \`animateur_id\`).
 > inscriptions (\`membre_id\`, \`activite_id\`, saison, \`date_inscription\`, \`cotisation_payee\`). La clé primaire est le trio membre, activité et saison : la même personne peut revenir l’année suivante.
 > On ne répète ni le nom du membre, ni celui de l’activité. On garde la cotisation **payée**, car le tarif annuel change.
 
@@ -50280,16 +50876,554 @@ La dernière table est une **table de liaison** : une visite peut contenir plusi
 + Parce que le prix du catalogue changera, pas celui de la facture
 ~ Pour avoir deux chances de se tromper
 ~ Parce que SQL l’exige
-> Une facture raconte le passé. Le catalogue décrit le présent.
+> Changer le catalogue ne doit pas réécrire les anciennes factures.
 
 = Normaliser : Répartir les informations dans plusieurs tables pour ne rien répéter.
 = Dénormaliser : Répéter une information exprès, pour lire plus vite.
 
 !retenir Une case, une valeur. Toute la clé. Rien que la clé.
 
+# À chaque colonne son type | 1
+
+On ne range pas la soupe dans un sac en papier. Chaque information a son récipient. En SQL, il s’appelle un **type**, et le choisir prend dix secondes. Le mal choisir prend des années.
+
+## Les types utiles
+
+| Type | Il contient | Exemple |
+| \`INTEGER\` | Un nombre entier | 12 |
+| \`NUMERIC(10,2)\` | Un nombre exact, avec deux décimales | 62,50 |
+| \`TEXT\` ou \`VARCHAR(80)\` | Du texte | Biscuit |
+| \`DATE\` | Un jour | 2026-03-09 |
+| \`TIMESTAMP\` | Un jour et une heure | 2026-03-09 14:30 |
+| \`BOOLEAN\` | Vrai ou faux | vrai |
+
+## Le piège des centimes
+
+Un ordinateur compte avec des zéros et des uns. Certains nombres simples pour nous, comme 0,1, n’ont pas d’écriture exacte pour lui. Essayez.
+
+\`\`\`sql
+SELECT 0.1 + 0.2 = 0.3 AS egal;
+\`\`\`
+
+| egal |
+| 0 |
+
+La base répond \`0\`, c’est-à-dire « faux ». L’écart est minuscule, vers la dix-septième décimale. Pour la température d’un chat, aucune importance. Pour un million de factures, le total finit par être faux d’un centime, et un comptable vous cherche.
+
+La règle : **pour l’argent, un type exact.** \`NUMERIC\` dans PostgreSQL, ou des centimes entiers. Jamais \`FLOAT\`.
+
+## Le numéro qui n’est pas un nombre
+
+Le code postal 0123, le téléphone 0621… Rangés comme nombres, ils perdent leur zéro. Posez-vous une question : « Est-ce que j’additionnerai un jour ces valeurs ? » On n’additionne pas des téléphones. Donc c’est du texte.
+
+## Les dates : une seule écriture
+
+« 03/04/2026 » : le 3 avril ou le 4 mars ? Cela dépend du pays. Une base utilise l’écriture internationale : **année-mois-jour**. \`2026-04-03\` ne laisse aucun doute. Et un cadeau : triée comme un texte, elle reste dans l’ordre du temps.
+
+\`\`\`sql
+SELECT nom, ne_le
+FROM animaux
+ORDER BY ne_le
+LIMIT 3;
+\`\`\`
+
+| nom | \`ne_le\` |
+| Gribouille | 2015-11-30 |
+| Rex | 2016-01-20 |
+| Biscuit | 2019-04-02 |
+
+!attention [SQLite est très gentil] La base de ce livre garde les dates comme du texte, et accepterait même « mardi ». PostgreSQL refuse. Dans la vraie vie, choisissez un vrai type \`DATE\`.
+
+!exemple [L’âge du capitaine] Une base contient une colonne « age ». Biscuit a 7 ans. L’an prochain, il aura toujours 7 ans. On ne garde jamais une valeur qui vieillit toute seule. On garde la date de naissance, et l’on calcule.
+
+?! Choisissez un type : a) un numéro de compte bancaire ; b) le poids d’un animal ; c) « vacciné ou non » ; d) l’heure d’un rendez-vous ; e) le nombre de places d’une salle.
+> a) Texte : il commence par des lettres et on ne l’additionne pas.
+> b) \`NUMERIC(6,2)\` : un poids en kilos, avec deux décimales. Écrivez l’unité dans le nom : \`poids_kg\`.
+> c) \`BOOLEAN\`, ou mieux : la **date** du vaccin. Elle dit oui ou non, et en plus quand.
+> d) \`TIMESTAMP\` : jour et heure ensemble.
+> e) \`INTEGER\`.
+
+? Quel type pour un prix ?
++ Un type exact, comme \`NUMERIC(10,2)\`
+~ Un nombre à virgule flottante
+~ Un texte avec le signe euro
+> Les nombres à virgule flottante arrondissent sans prévenir. Un texte ne s’additionne pas.
+
+= Type : Nature d’une colonne : entier, texte, date, nombre exact. La base refuse ce qui n’entre pas.
+= Virgule flottante : Façon d’écrire les nombres, rapide mais un peu arrondie. À éviter pour l’argent.
+
+!retenir Exact pour l’argent, texte pour les numéros, année-mois-jour pour les dates. Et jamais une valeur qui vieillit.
+
+# Le vide n’est pas zéro | 1
+
+Une boîte aux lettres sans nom. Est-ce que personne n’habite là ? A-t-on oublié l’étiquette ? La porte est-elle neuve ? Vous ne savez pas. En SQL, ce « je ne sais pas » s’écrit \`NULL\`.
+
+## Trois choses différentes
+
+| Dans la case | Cela veut dire |
+| 0 | On a compté, et il y en a zéro |
+| Un texte vide | On a répondu, et la réponse est vide |
+| \`NULL\` | On ne sait pas |
+
+Une visite à 0 euro est gratuite. Une visite à \`NULL\` euro n’a pas encore de prix. Mélanger les deux, c’est annoncer à la directrice une générosité qu’elle n’a pas eue.
+
+## On ne compare pas l’inconnu
+
+Le courriel de Ferreira est inconnu. Celui de Nowak aussi. Sont-ils égaux ? On ne sait pas ! La base répond donc… \`NULL\`.
+
+\`\`\`sql
+SELECT NULL = NULL AS egaux,
+       NULL = 5    AS cinq,
+       NULL + 10   AS somme;
+\`\`\`
+
+| egaux | cinq | somme |
+| NULL | NULL | NULL |
+
+Tout ce qui touche l’inconnu devient inconnu. Pour chercher les cases vides, le signe égal ne sert donc à rien. Il faut écrire \`IS NULL\`.
+
+\`\`\`sql
+SELECT nom, commune
+FROM proprietaires
+WHERE courriel IS NULL;
+\`\`\`
+
+| nom | commune |
+| Ferreira | Pétange |
+| Nowak | Kehlen |
+
+Et \`IS NOT NULL\` pour les autres.
+
+## Vrai, faux, ou je ne sais pas
+
+SQL raisonne avec trois réponses, pas deux.
+
+| Condition | Vrai et inconnu | Faux et inconnu | Vrai ou inconnu |
+| Résultat | Inconnu | Faux | Vrai |
+
+« Il pleut **et** je ne sais pas » : on ne sait pas. « Il pleut **ou** je ne sais pas » : vrai de toute façon, puisqu’il pleut. La base raisonne exactement ainsi, et \`WHERE\` ne garde que le **vrai**.
+
+## Le piège le plus fréquent du livre
+
+Mme Hoffmann veut écrire à tout le monde, sauf aux Lentz.
+
+\`\`\`sql
+SELECT nom
+FROM proprietaires
+WHERE courriel <> 'lentz@exemple.lu';
+\`\`\`
+
+| nom |
+| Dubois |
+| Schneider |
+
+Deux noms, alors que l’on en attendait quatre. Ferreira et Nowak ont disparu. Leur courriel est inconnu ; la comparaison aussi ; et la ligne est jetée, sans un mot. La correction :
+
+\`\`\`sql
+SELECT nom
+FROM proprietaires
+WHERE courriel <> 'lentz@exemple.lu' OR courriel IS NULL;
+\`\`\`
+
+| nom |
+| Ferreira |
+| Dubois |
+| Schneider |
+| Nowak |
+
+!attention [Le piège de NOT IN] \`WHERE id NOT IN (1, 2, NULL)\` ne renvoie **jamais rien**. Être différent de l’inconnu est inconnu. Avec une liste qui peut contenir des vides, préférez \`NOT EXISTS\`, que vous verrez plus loin.
+
+## Remplacer un vide
+
+\`COALESCE\` prend la première valeur qui n’est pas vide.
+
+\`\`\`sql
+SELECT nom, COALESCE(courriel, 'à demander') AS courriel
+FROM proprietaires;
+\`\`\`
+
+| nom | courriel |
+| Lentz | lentz@exemple.lu |
+| Ferreira | à demander |
+| Dubois | dubois@exemple.lu |
+| Schneider | schneider@exemple.lu |
+| Nowak | à demander |
+
+La base n’a pas changé. Seul l’affichage est plus aimable.
+
+?! Une colonne « \`nombre_enfants\` » contient 0 pour Anna, 2 pour Marc et \`NULL\` pour Lucie. Que peut-on dire de chacun ? Et de la moyenne ?
+> Anna n’a pas d’enfant. Marc en a deux. Pour Lucie, on ne sait pas.
+> \`AVG\` ignore les vides : (0 + 2) ÷ 2 = 1. Lucie ne compte pas.
+> Si l’on remplaçait son vide par 0, la moyenne tomberait à 0,67, et l’on aurait inventé une information.
+
+? Comment trouver les propriétaires sans courriel ?
++ \`WHERE courriel IS NULL\`
+~ \`WHERE courriel = NULL\`
+~ \`WHERE courriel = 0\`
+> Comparer à \`NULL\` avec le signe égal donne « inconnu », et aucune ligne ne sort.
+
+= NULL : Absence de valeur dans une case. Elle veut dire « on ne sait pas ».
+= Logique à trois valeurs : Vrai, faux ou inconnu. L’inconnu vient des cases vides.
+= COALESCE : Fonction qui rend la première valeur non vide d’une liste.
+
+!retenir Les vides ne se comparent pas. Devant chaque \`<>\`, demandez-vous : et les cases vides ?
+
+# Des règles que l’on ne peut pas oublier | 1
+
+« N’oublie pas de vérifier que le prix est positif. » On le dit à Weber. Puis à son remplaçant. Puis à la stagiaire, mais elle était en pause. Une règle dite à des humains finit toujours par être oubliée. Une règle donnée au gardien, jamais.
+
+## Cinq règles à connaître
+
+| Règle | Elle dit | Exemple |
+| \`PRIMARY KEY\` | Unique et jamais vide | \`id\` |
+| \`NOT NULL\` | Il faut une valeur | Le nom d’un animal |
+| \`UNIQUE\` | Pas deux fois la même | Le libellé d’un soin |
+| \`CHECK\` | La valeur respecte une condition | \`montant >= 0\` |
+| \`REFERENCES\` | Le numéro existe dans l’autre table | \`animal_id\` |
+
+On les appelle des **contraintes**. Le mot est triste, la chose est reposante.
+
+## Le gardien dit non
+
+La table des visites refuse les montants négatifs. Essayons quand même.
+
+\`\`\`sql
+-- ERREUR attendue : le montant est négatif
+INSERT INTO visites (id, animal_id, jour, motif, montant)
+VALUES (13, 1, '2026-10-05', 'contrôle', -20);
+\`\`\`
+
+La base répond : « CHECK constraint failed ». La règle \`montant >= 0\` n’est pas respectée. Rien n’est écrit. Aucune visite 13 n’existe, même à moitié.
+
+Un autre essai, avec un animal sans nom :
+
+\`\`\`sql
+-- ERREUR attendue : le nom est obligatoire
+INSERT INTO animaux (id, espece) VALUES (8, 'hamster');
+\`\`\`
+
+Réponse : \`NOT NULL constraint failed\`. Un hamster doit avoir un nom. C’est la moindre des choses.
+
+## Une valeur par défaut
+
+\`DEFAULT\` remplit la case quand on ne dit rien.
+
+\`\`\`sql
+CREATE TABLE rappels (
+  id        INTEGER PRIMARY KEY,
+  animal_id INTEGER NOT NULL,
+  envoye_le TEXT    NOT NULL,
+  statut    TEXT    NOT NULL DEFAULT 'prévu'
+            CHECK (statut IN ('prévu', 'envoyé', 'échoué'))
+);
+INSERT INTO rappels (id, animal_id, envoye_le)
+VALUES (1, 3, '2026-11-02');
+SELECT * FROM rappels;
+\`\`\`
+
+| id | \`animal_id\` | \`envoye_le\` | statut |
+| 1 | 3 | 2026-11-02 | prévu |
+
+Remarquez la règle \`CHECK … IN\` : une **liste fermée**. Plus jamais de « envoyer », « Envoyé ! » et « envoyé  » avec deux espaces.
+
+## Où mettre les règles ?
+
+%pyramide Trois remparts : L’écran aide à bien remplir > Le programme vérifie les règles du métier > La base refuse l’impossible
+
+L’écran est gentil et rapide, mais on peut le contourner : un import, un autre logiciel, un script du dimanche. La base est le dernier rempart. Tout le monde passe par elle.
+
+!exemple [Une règle trop dure] Un éditeur impose « le code postal a quatre chiffres ». Parfait pour le Luxembourg. Puis arrive un client de Metz, avec cinq chiffres. L’accueil tape « 0000 » pour passer. La règle a créé une fausse donnée. Une contrainte doit interdire **l’impossible**, pas le rare.
+
+!attention [Ajouter une règle après coup] Sur une vieille table, la base refuse une nouvelle contrainte si des lignes la violent déjà. C’est une bonne nouvelle : elle vient de vous montrer le ménage à faire.
+
+?! Écrivez les règles d’une table des réservations de salle : une salle, un début, une fin, un nombre de personnes. Une réservation dure au moins une minute et la salle existe.
+> \`salle_id INTEGER NOT NULL REFERENCES salles(id)\` : la salle existe.
+> \`debut TIMESTAMP NOT NULL\`, \`fin TIMESTAMP NOT NULL\`, et \`CHECK (fin > debut)\`.
+> \`personnes INTEGER NOT NULL CHECK (personnes > 0)\`.
+> Deux réservations ne doivent pas se chevaucher : cette règle est plus difficile. Une contrainte simple ne regarde qu’une ligne. PostgreSQL possède un outil spécial ; ailleurs, le programme vérifie.
+
+? Quelle contrainte empêche de créer une visite pour un animal qui n’existe pas ?
++ La clé étrangère, avec \`REFERENCES\`
+~ \`UNIQUE\`
+~ \`DEFAULT\`
+> Le gardien cherche l’animal. S’il ne le trouve pas, il refuse.
+
+= Contrainte : Règle que la base fait respecter à chaque écriture.
+= Liste fermée : Ensemble de valeurs permises. Tout le reste est refusé.
+
+!retenir Une règle dite s’oublie, une règle écrite dans la base s’applique. Interdisez l’impossible, pas le rare.
+
+# Construire la clinique | 1
+
+Le plan est prêt. On pose les briques. Trois mots suffisent : \`CREATE TABLE\`, un nom, une liste de colonnes.
+
+## La première table
+
+\`\`\`sql
+CREATE TABLE fournisseurs (
+  id      INTEGER PRIMARY KEY,
+  nom     TEXT NOT NULL,
+  pays    TEXT NOT NULL DEFAULT 'LU',
+  delai   INTEGER CHECK (delai BETWEEN 1 AND 60)
+);
+INSERT INTO fournisseurs (id, nom, delai)
+VALUES (1, 'Croquettes du Nord', 5),
+       (2, 'Pharma Animaux', 2);
+SELECT * FROM fournisseurs;
+\`\`\`
+
+| id | nom | pays | delai |
+| 1 | Croquettes du Nord | LU | 5 |
+| 2 | Pharma Animaux | LU | 2 |
+
+Une ligne par colonne : le nom, le type, les règles. Une virgule entre chaque, aucune après la dernière. La virgule de trop est l’erreur la plus commise au monde. Même par les experts, même le vendredi.
+
+## Une table qui en regarde une autre
+
+\`\`\`sql
+CREATE TABLE achats (
+  id             INTEGER PRIMARY KEY,
+  article_id     INTEGER NOT NULL REFERENCES articles(id),
+  jour           TEXT    NOT NULL,
+  quantite       INTEGER NOT NULL CHECK (quantite > 0),
+  prix_unitaire  NUMERIC(10,2) NOT NULL
+);
+INSERT INTO achats VALUES (1, 1, '2026-10-12', 12, 31.50);
+SELECT * FROM achats;
+\`\`\`
+
+| id | \`article_id\` | jour | quantite | \`prix_unitaire\` |
+| 1 | 1 | 2026-10-12 | 12 | 31,5 |
+
+On crée d’abord la table visée, ici \`articles\`, puis celle qui pointe vers elle. Pour effacer, c’est l’inverse. Comme les chaussettes et les chaussures.
+
+## Bien nommer
+
+| À éviter | Préférer | Pourquoi |
+| Date | \`ne_le\`, \`pris_le\` | « Date » est un mot réservé, et ne dit pas laquelle |
+| \`Nom du client\` | \`nom\` | Pas d’espace, pas de majuscule, pas d’accent |
+| \`tbl_ani_2\` | \`animaux\` | Un nom se lit |
+| \`duree\` | \`duree_min\` | L’unité évite des disputes |
+| \`client\`, \`clients\` et \`Client\` | Une seule habitude | Au pluriel pour les tables, au singulier pour les colonnes |
+
+Ce sont des habitudes, pas des lois. Choisissez-en une et tenez-la.
+
+## Changer d’avis
+
+La vie change, les tables aussi. Le mot \`ALTER TABLE\` ajoute une colonne sans toucher aux données.
+
+\`\`\`sql
+ALTER TABLE animaux ADD COLUMN puce TEXT;
+UPDATE animaux SET puce = '981000001234567' WHERE id = 1;
+SELECT id, nom, puce FROM animaux LIMIT 3;
+\`\`\`
+
+| id | nom | puce |
+| 1 | Biscuit | 981000001234567 |
+| 2 | Moka | NULL |
+| 3 | Rex | NULL |
+
+Les anciens animaux ont \`NULL\` : on ne connaît pas encore leur puce. Voilà un vide honnête.
+
+!attention [Le mot qui ne pardonne pas] \`DROP TABLE visites\` efface la table et tout son contenu. Pas de corbeille, pas de « êtes-vous sûr ? ». Dans la fenêtre d’essai, amusez-vous : chaque essai repart d’une base neuve. Au travail, vérifiez trois fois où vous êtes.
+
+## Garder le plan
+
+Le texte qui crée les tables est un trésor. Gardez-le dans un fichier, avec la date et la raison de chaque changement. On appelle ces fichiers des **migrations**. Le jour où il faut reconstruire la base ailleurs, on les rejoue dans l’ordre, et tout revient.
+
+%flux Une migration bien élevée : Écrire le changement dans un fichier > L’essayer sur une copie > Sauvegarder > Le lancer > Noter la date
+
+?! Écrivez la table \`vaccins\` : un animal, le nom du vaccin, le jour, le prochain rappel. Le rappel est facultatif, mais il doit être après le jour.
+> \`\`\`sql
+> CREATE TABLE vaccins (
+>   id         INTEGER PRIMARY KEY,
+>   animal_id  INTEGER NOT NULL REFERENCES animaux(id),
+>   nom        TEXT NOT NULL,
+>   jour       TEXT NOT NULL,
+>   rappel     TEXT,
+>   CHECK (rappel IS NULL OR rappel > jour)
+> );
+> INSERT INTO vaccins VALUES (1, 1, 'rage', '2026-01-12', '2027-01-12');
+> SELECT * FROM vaccins;
+> \`\`\`
+> | id | \`animal_id\` | nom | jour | rappel |
+> | 1 | 1 | rage | 2026-01-12 | 2027-01-12 |
+> La règle porte sur deux colonnes : on l’écrit à la fin. Le vide est permis, car certains vaccins ne se rappellent pas.
+
+? Dans quel ordre crée-t-on \`animaux\` et \`visites\` ?
++ \`animaux\` d’abord, car \`visites\` pointe vers elle
+~ \`visites\` d’abord
+~ L’ordre alphabétique
+> Une clé étrangère a besoin que sa cible existe.
+
+= Migration : Fichier qui décrit un changement de structure, pour pouvoir le relire et le rejouer.
+
+!retenir Un nom, un type, une règle. Pas de virgule à la fin. Et l’on garde le plan dans un fichier.
+
+# Lire le plan d’une autre | 1
+
+Vous arrivez dans une entreprise. On vous donne un accès à une base de 140 tables, dont une qui s’appelle « tmp_old_2 ». La personne qui l’a construite est partie élever des chèvres. Respirez. Une base se visite comme une maison : par l’entrée.
+
+## Demander la liste des pièces
+
+\`\`\`sql
+SELECT name AS nom
+FROM sqlite_master
+WHERE type = 'table'
+ORDER BY name;
+\`\`\`
+
+| nom |
+| animaux |
+| articles |
+| equipe |
+| \`import_clients\` |
+| \`lignes_visite\` |
+| mouvements |
+| paiements |
+| proprietaires |
+| recettes |
+| \`rendez_vous\` |
+| soins |
+| visites |
+
+Dans PostgreSQL et dans beaucoup d’autres logiciels, la liste se trouve dans \`information_schema.tables\`. L’idée est la même : la base possède des tables qui décrivent les tables.
+
+## Regarder une pièce
+
+\`\`\`sql
+SELECT name AS colonne, type, "notnull" AS obligatoire, pk AS cle
+FROM pragma_table_info('visites');
+\`\`\`
+
+| colonne | type | obligatoire | cle |
+| id | INTEGER | 0 | 1 |
+| \`animal_id\` | INTEGER | 1 | 0 |
+| jour | TEXT | 1 | 0 |
+| motif | TEXT | 0 | 0 |
+| montant | REAL | 0 | 0 |
+| \`equipe_id\` | INTEGER | 0 | 0 |
+
+En dix secondes, vous savez : six colonnes, une clé, un animal et un jour obligatoires. Le motif et le montant peuvent manquer. Tiens, le montant peut manquer ! Notez-le quelque part.
+
+## Compter les habitants
+
+\`\`\`sql
+SELECT 'proprietaires' AS nom_table, COUNT(*) AS lignes FROM proprietaires
+UNION ALL SELECT 'animaux',   COUNT(*) FROM animaux
+UNION ALL SELECT 'visites',   COUNT(*) FROM visites
+UNION ALL SELECT 'paiements', COUNT(*) FROM paiements;
+\`\`\`
+
+| \`nom_table\` | lignes |
+| proprietaires | 5 |
+| animaux | 7 |
+| visites | 12 |
+| paiements | 12 |
+
+Les grandes tables racontent l’activité. Les petites décrivent des listes. Les tables vides sont souvent des projets abandonnés.
+
+## Les cinq premières minutes
+
+| Minute | Question | Où regarder |
+| 1 | Quelles sont les cinq plus grosses tables ? | Le nombre de lignes |
+| 2 | À quoi ressemblent dix lignes ? | \`SELECT * … LIMIT 10\` |
+| 3 | Qui pointe vers qui ? | Les colonnes qui finissent par \`_id\` |
+| 4 | De quand date la dernière ligne ? | \`MAX(jour)\` |
+| 5 | Qui peut m’expliquer un chiffre ? | Une personne, pas une table |
+
+La cinquième minute est la plus rentable. « Le statut 7, c’est quoi ? » « Ah, ça, ce sont les commandes de l’ancienne boutique, on ne les compte pas. » Aucune requête ne vous l’aurait dit.
+
+!attention [Regarder, puis seulement demander tout] Sur une table de 200 millions de lignes, \`SELECT *\` sans \`LIMIT\` peut occuper la base pour tout le monde. Commencez toujours par dix lignes.
+
+!scene [La table mystère] Lia découvre une table \`zz_ne_pas_toucher\`. Personne ne sait pourquoi elle existe. Elle demande, elle attend, elle lit le journal : personne ne l’a ouverte depuis trois ans. Elle ne l’efface pas. Elle la copie dans un coffre, la renomme, et attend un mois. Au bout de vingt-neuf jours, la comptabilité appelle.
+
+?! Dans la fenêtre d’essai, explorez la table \`rendez_vous\` : combien de colonnes, combien de lignes, quelles valeurs dans « statut », et quelle est la dernière date ?
+> \`\`\`sql
+> SELECT COUNT(*) AS lignes,
+>        COUNT(DISTINCT statut) AS statuts,
+>        MAX(debut) AS dernier
+> FROM rendez_vous;
+> \`\`\`
+> | lignes | statuts | dernier |
+> | 14 | 3 | 2026-10-09 09:00 |
+> Six colonnes : id, animal, date de prise, début, minutes, statut.
+> Les trois statuts : \`SELECT DISTINCT statut FROM rendez_vous\` donne « venu », « absent » et « annulé ».
+
+? Quelle est la meilleure première requête sur une table inconnue et énorme ?
++ \`SELECT * FROM la_table LIMIT 10\`
+~ \`SELECT * FROM la_table\`
+~ \`DROP TABLE la_table\`
+> Dix lignes suffisent pour comprendre, et ne dérangent personne.
+
+!retenir La liste, la taille, dix lignes, les fils, la dernière date. Puis on parle à un humain.
+
+# Faire le point : comprendre une base | 1
+
+Cinq minutes pour vérifier que tout tient. Répondez sans revenir en arrière. Si une question résiste, le nom du chapitre est écrit dans le tableau.
+
+## Tout le module en un tableau
+
+| Idée | En une phrase | Chapitre |
+| La base est un gardien | Elle range, vérifie, partage, protège | Le gardien et ses quatre promesses |
+| La clé primaire | Un numéro unique, rempli, stable, muet | La clé primaire, un numéro de casier |
+| La clé étrangère | Un fil vers une autre table | La clé étrangère, un fil à tirer |
+| Les liens | Le fil va du côté « plusieurs » | Un à plusieurs, plusieurs à plusieurs |
+| La normalisation | La clé, toute la clé, rien que la clé | D’une feuille en désordre à un beau schéma |
+| Le type | Exact pour l’argent, texte pour les numéros | À chaque colonne son type |
+| Le vide | Inconnu, ni zéro ni texte vide | Le vide n’est pas zéro |
+| La contrainte | Interdire l’impossible | Des règles que l’on ne peut pas oublier |
+
+## Questions rapides
+
+? Une table a la clé primaire (\`eleve_id\`, \`cours_id\`). Que contient-elle sans doute ?
++ Des inscriptions
+~ Des élèves
+~ Des salles
+> Deux clés étrangères qui forment la clé : c’est une table de liaison.
+
+? \`SELECT COUNT(*) FROM clients WHERE ville <> 'Esch'\` : quelles lignes oublie-t-on souvent ?
++ Celles dont la ville est vide
+~ Celles d’Esch
+~ Les premières
+> « Inconnu différent d’Esch » donne inconnu. La ligne n’est pas gardée.
+
+? Où ranger la date d’un emprunt de livre ?
++ Dans la table des emprunts
+~ Dans la table des livres
+~ Dans la table des lecteurs
+> Elle appartient à la rencontre entre un livre et un lecteur.
+
+? Quelle promesse ACID garantit « tout ou rien » ?
++ L’atomicité
+~ La durabilité
+~ L’isolation
+> Atome veut dire « que l’on ne peut pas couper ».
+
+? Une colonne « age » pose un problème. Lequel ?
++ Elle devient fausse toute seule
+~ Elle prend trop de place
+~ Elle doit être un texte
+> On garde la date de naissance et l’on calcule l’âge.
+
+## Le grand exercice
+
+!exemple [Le festival] Un festival de théâtre a cette feuille : « Titre, Troupe, Pays de la troupe, Salle, Places de la salle, Dates (10/7 20h, 12/7 21h), Prix, Vendus (120, 98) ». Chaque pièce est jouée plusieurs fois, parfois dans des salles différentes.
+
+?! Proposez les tables, leurs clés, et trois contraintes. Puis dites où l’on écrit le nombre de billets vendus.
+> troupes (id, nom, pays).
+> pieces (id, titre, \`troupe_id\`).
+> salles (id, nom, places).
+> representations (id, \`piece_id\`, \`salle_id\`, debut, prix, vendus).
+> Contraintes : \`places > 0\` ; \`prix >= 0\` ; \`vendus >= 0\` ; et \`UNIQUE (salle_id, debut)\`, car une salle ne joue pas deux pièces en même temps.
+> Les billets vendus appartiennent à la **représentation**. Encore mieux : une table \`billets\`, une ligne par billet, et l’on compte. On saura alors aussi quand et à quel prix.
+> Une règle ne tient pas dans une contrainte simple : vendus ne doit pas dépasser les places, car les places sont dans une autre table. Le programme, ou un déclencheur, s’en charge.
+
+!retenir Vous savez dessiner une base. Il est temps de lui parler.
+
 # L’art de poser une question | 2
 
-Une bonne requête commence en français. Écrivez la phrase, soulignez le verbe, entourez les conditions. Ensuite seulement, traduisez.
+Une bonne requête commence en français. Écrivez la phrase, soulignez le verbe, entourez les conditions. Ensuite seulement, traduisez. Ceux qui tapent d’abord et réfléchissent ensuite finissent tard.
 
 ## De la phrase à la requête
 
@@ -50298,7 +51432,7 @@ Une bonne requête commence en français. Écrivez la phrase, soulignez le verbe
 \`\`\`sql
 SELECT jour, montant
 FROM visites
-WHERE jour BETWEEN '2026-03-01' AND '2026-03-31'
+WHERE jour >= '2026-03-01' AND jour < '2026-04-01'
   AND montant > 70
 ORDER BY montant DESC;
 \`\`\`
@@ -50307,143 +51441,2154 @@ ORDER BY montant DESC;
 | 2026-03-16 | 95 |
 | 2026-03-09 | 75 |
 
-!attention [Attention aux heures] Si la colonne contient aussi l’heure, \`BETWEEN '2026-03-01' AND '2026-03-31'\` oublie tout le 31 mars après minuit. Écrivez plutôt \`jour >= '2026-03-01' AND jour < '2026-04-01'\`. Cette forme est toujours juste.
+Chaque morceau de la phrase a trouvé sa ligne.
 
-## Si, alors, sinon : CASE
+| En français | En SQL |
+| Montre-moi le jour et le montant | \`SELECT jour, montant\` |
+| des visites | \`FROM visites\` |
+| de mars, à plus de 70 euros | \`WHERE … AND …\` |
+| la plus chère d’abord | \`ORDER BY montant DESC\` |
 
-SQL sait donner une étiquette selon une condition.
+## Les six mots, toujours dans cet ordre
+
+%flux L’ordre d’écriture : SELECT, ce que je veux > FROM, où chercher > WHERE, quelles lignes > GROUP BY, quels tas > HAVING, quels tas garder > ORDER BY, dans quel ordre
+
+Vous n’avez pas besoin des six à chaque fois. Seul \`SELECT\` est obligatoire. Mais quand ils sont là, ils se rangent toujours ainsi. Comme les wagons d’un train.
+
+## Trois habitudes qui sauvent
+
+- **Un mot important par ligne.** Une requête sur une seule ligne est un texte sans ponctuation.
+- **Les mots de SQL en majuscules.** La base s’en moque. Vos yeux, non.
+- **Un point-virgule à la fin.** Il dit : « J’ai fini ma phrase. »
+
+Une requête se lit dix fois plus qu’elle ne s’écrit. Pensez à celui qui la lira dans deux ans. Ce sera probablement vous, un lundi matin.
+
+## Écrire des notes
+
+Tout ce qui suit deux tirets est un commentaire. La base ne le lit pas.
+
+\`\`\`sql
+-- Visites chères depuis le printemps, demandé par Mme Hoffmann
+SELECT id, jour, montant
+FROM visites
+WHERE montant >= 100            -- seuil fixé le 2 octobre
+  AND jour >= '2026-03-20';
+\`\`\`
+
+| id | jour | montant |
+| 8 | 2026-04-14 | 110 |
+| 9 | 2026-05-05 | 180 |
+| 11 | 2026-07-08 | 130 |
+
+Un bon commentaire dit **pourquoi**, pas quoi. « Garde les montants supérieurs à 100 » ne sert à rien : on le voit. « Seuil fixé le 2 octobre » vaut de l’or.
+
+!attention [Les guillemets] Un texte se met entre apostrophes droites : \`'vaccin'\`. Les guillemets doubles servent aux noms de colonnes. Et si le texte contient une apostrophe, on la double : \`'l''oreille'\`. Copier une requête depuis un traitement de texte peut changer les apostrophes. La base ne comprend alors plus rien.
+
+?! Écrivez d’abord la phrase, puis la requête : on veut le nom et la date de naissance des chats, du plus âgé au plus jeune.
+> « Montre-moi le nom et la date de naissance, dans animaux, pour l’espèce chat, la naissance la plus ancienne d’abord. »
+> \`\`\`sql
+> SELECT nom, ne_le
+> FROM animaux
+> WHERE espece = 'chat'
+> ORDER BY ne_le;
+> \`\`\`
+> | nom | \`ne_le\` |
+> | Gribouille | 2015-11-30 |
+> | Moka | 2021-09-15 |
+> Le plus âgé est né le premier : la date la plus petite vient donc en tête.
+
+? Que contient un bon commentaire ?
++ La raison d’un choix
+~ La traduction de chaque mot
+~ Le mot de passe de la base
+> Le code dit ce qui est fait. Le commentaire dit pourquoi.
+
+= Commentaire : Note écrite dans une requête après deux tirets. La base l’ignore, les humains la lisent.
+
+!retenir La phrase en français d’abord. Si vous ne pouvez pas la dire, vous ne pourrez pas l’écrire.
+
+# Choisir ses colonnes | 2
+
+Au restaurant, on ne dit pas « donnez-moi tout ». Enfin, pas souvent. \`SELECT *\` est pratique pour découvrir une table. Pour travailler, on choisit.
+
+## Demander peu
+
+\`\`\`sql
+SELECT nom, prix
+FROM articles;
+\`\`\`
+
+| nom | prix |
+| Croquettes chien 10 kg | 48 |
+| Croquettes chat 4 kg | 29 |
+| Foin 2 kg | 9 |
+| Collier antipuces | 24 |
+| Shampoing doux | 14 |
+| Balle à lancer | 6 |
+
+Les colonnes sortent dans l’ordre demandé, pas dans celui de la table. Trois raisons de ne pas prendre l’étoile : c’est plus lisible, c’est plus rapide, et votre rapport ne casse pas le jour où quelqu’un ajoute une colonne au milieu.
+
+## Calculer dans la ligne
+
+Une colonne peut être un calcul. Les prix de l’accueil comprennent la TVA à 17 %. Quel est le prix sans TVA ?
+
+\`\`\`sql
+SELECT nom,
+       prix,
+       ROUND(prix / 1.17, 2) AS prix_ht
+FROM articles
+WHERE famille = 'hygiène';
+\`\`\`
+
+| nom | prix | \`prix_ht\` |
+| Collier antipuces | 24 | 20,51 |
+| Shampoing doux | 14 | 11,97 |
+
+La table n’a pas de colonne \`prix_ht\`. La base la calcule au moment de répondre, puis l’oublie. \`AS\` lui donne un nom pour l’affichage. On l’appelle un **alias**.
+
+!luxembourg [Et la nourriture ?] Au Luxembourg, les taux de TVA sont de 17 %, 14 %, 8 % et 3 %. Un même magasin peut vendre des articles à des taux différents. Dans une vraie base, le taux est donc une colonne, jamais un nombre caché dans une requête.
+
+## Coller des textes
+
+Deux barres droites collent des morceaux de texte.
+
+\`\`\`sql
+SELECT nom || ' (' || espece || ')' AS fiche
+FROM animaux
+LIMIT 4;
+\`\`\`
+
+| fiche |
+| Biscuit (chien) |
+| Moka (chat) |
+| Rex (chien) |
+| Plume (perruche) |
+
+Attention au vide : un texte collé à \`NULL\` donne \`NULL\`. Toute la fiche disparaît. Pensez à \`COALESCE\`.
+
+## Un alias qui aide
+
+| Requête | Titre obtenu | Verdict |
+| \`SELECT ROUND(prix/1.17,2)\` | \`ROUND(prix/1.17,2)\` | Personne ne sait ce que c’est |
+| \`… AS x\` | x | Guère mieux |
+| \`… AS prix_ht\` | \`prix_ht\` | On comprend sans la requête |
+
+Un résultat part souvent dans un tableur ou un courriel, loin de sa requête. Son titre voyage avec lui. Choisissez-le bien.
+
+!exemple [Le chiffre orphelin] Un directeur reçoit un tableau avec une colonne « total2 ». Il décide d’embaucher. Deux mois plus tard, on découvre que « total2 » était le total **avant** les remises. Personne n’avait menti. Le titre n’avait simplement rien dit.
+
+?! Affichez les articles avec leur prix, le prix avec 10 % de remise arrondi à deux décimales, et une phrase « Balle à lancer : 6 euros ».
+> \`\`\`sql
+> SELECT nom || ' : ' || CAST(prix AS INTEGER) || ' euros' AS phrase,
+>        ROUND(prix * 0.9, 2) AS prix_remise
+> FROM articles;
+> \`\`\`
+> | phrase | \`prix_remise\` |
+> | Croquettes chien 10 kg : 48 euros | 43,2 |
+> | Croquettes chat 4 kg : 29 euros | 26,1 |
+> | Foin 2 kg : 9 euros | 8,1 |
+> | Collier antipuces : 24 euros | 21,6 |
+> | Shampoing doux : 14 euros | 12,6 |
+> | Balle à lancer : 6 euros | 5,4 |
+> \`CAST … AS INTEGER\` enlève la partie décimale pour l’affichage. Ici, tous les prix sont ronds : on ne perd rien.
+
+? Que devient la colonne calculée après la requête ?
++ Rien, elle n’est pas enregistrée
+~ Elle est ajoutée à la table
+~ Elle remplace le prix
+> Un \`SELECT\` ne change jamais les données. Il regarde, il calcule, il montre.
+
+= Alias : Nom donné à une colonne ou à une table dans une requête, avec le mot \`AS\`.
+
+!retenir On choisit ses colonnes, on calcule dans la ligne, et l’on donne un vrai nom au résultat.
+
+# Garder les bonnes lignes | 2
+
+\`SELECT\` choisit des colonnes. \`WHERE\` choisit des lignes. Imaginez un videur devant une boîte de nuit. Il regarde chaque ligne, pose sa question, et ne laisse entrer que les « vrai ».
+
+## Les comparaisons
+
+| Signe | Il veut dire | Exemple |
+| \`=\` | Égal | \`espece = 'chat'\` |
+| \`<>\` | Différent | \`motif <> 'vaccin'\` |
+| Signe \`<\` ou \`<=\` | Plus petit, ou égal | \`montant <= 62\` |
+| Signe \`>\` ou \`>=\` | Plus grand, ou égal | \`jour >= '2026-06-01'\` |
+| \`BETWEEN\` | Entre deux bornes, bornes comprises | \`montant BETWEEN 60 AND 100\` |
+| \`IS NULL\` | Vide | \`courriel IS NULL\` |
+
+\`\`\`sql
+SELECT id, jour, motif, montant
+FROM visites
+WHERE montant BETWEEN 95 AND 145;
+\`\`\`
+
+| id | jour | motif | montant |
+| 2 | 2026-01-20 | boiterie | 145 |
+| 6 | 2026-03-16 | boiterie | 95 |
+| 8 | 2026-04-14 | dents | 110 |
+| 11 | 2026-07-08 | estomac | 130 |
+| 12 | 2026-09-22 | bilan | 95 |
+
+La visite à 95 euros et celle à 145 euros sont là : \`BETWEEN\` garde les deux bornes.
+
+## Comparer des dates
+
+Les dates bien écrites se comparent comme des nombres. Pour prendre un mois entier, retenez cette forme.
+
+\`\`\`sql
+SELECT id, jour, motif
+FROM visites
+WHERE jour >= '2026-01-01'
+  AND jour <  '2026-02-01';
+\`\`\`
+
+| id | jour | motif |
+| 1 | 2026-01-12 | vaccin |
+| 2 | 2026-01-20 | boiterie |
+
+Le premier jour compris, le premier jour **suivant** exclu. Pourquoi pas \`BETWEEN '2026-01-01' AND '2026-01-31'\` ? Parce que, si la colonne contient aussi l’heure, le 31 janvier à 9 h 30 est « après » le 31 janvier à minuit. Une journée entière disparaît. La forme avec la borne exclue est juste dans tous les cas, même en février.
+
+## Calculer dans la condition
+
+\`\`\`sql
+SELECT nom, prix
+FROM articles
+WHERE prix * 3 > 80;
+\`\`\`
+
+| nom | prix |
+| Croquettes chien 10 kg | 48 |
+| Croquettes chat 4 kg | 29 |
+
+On peut. Mais gardez la colonne seule quand c’est possible : \`prix > 80 / 3.0\` dit la même chose, et vous verrez dans la quatrième partie que la base l’aime mieux.
+
+!attention [L’alias arrive trop tard] \`WHERE prix_ht > 20\` ne marche pas dans la plupart des logiciels, si \`prix_ht\` est un alias du \`SELECT\`. Le videur travaille **avant** que le nom soit donné. SQLite est plus indulgent. N’en prenez pas l’habitude.
+
+## Majuscules et accents
+
+\`\`\`sql
+SELECT COUNT(*) AS avec_majuscule
+FROM animaux
+WHERE espece = 'Chat';
+\`\`\`
+
+| \`avec_majuscule\` |
+| 0 |
+
+Zéro. Pour la base, « Chat » et « chat » sont deux mots différents. Certains logiciels, comme MySQL, sont réglés pour ne pas voir la différence. Le bon réflexe : une liste fermée à la saisie, et \`LOWER\` en cas de doute.
+
+!exemple [Le videur distrait] Une boutique envoie un bon d’achat aux clients dont la ville est « Luxembourg ». Un tiers des clients ne reçoit rien. Leur fiche dit « luxembourg », « LUXEMBOURG », « Luxembourg-Ville » ou « Lux ». Le videur a fait exactement ce qu’on lui a demandé.
+
+?! Écrivez trois conditions : a) les animaux nés en 2021 ; b) les visites qui ne sont pas des vaccins et coûtent moins de 100 euros ; c) les articles qui coûtent exactement 9, 14 ou 24 euros.
+> a) \`WHERE ne_le >= '2021-01-01' AND ne_le < '2022-01-01'\`. Une seule réponse : Moka.
+> b) \`WHERE motif <> 'vaccin' AND montant < 100\`. Trois visites : 5, 6 et 12.
+> c) \`WHERE prix = 9 OR prix = 14 OR prix = 24\`, ou plus court : \`WHERE prix IN (9, 14, 24)\`.
+
+? Quelle condition prend tout le mois de février, quelle que soit l’année ?
++ \`jour >= '2026-02-01' AND jour < '2026-03-01'\`
+~ \`jour BETWEEN '2026-02-01' AND '2026-02-30'\`
+~ \`jour = 'février'\`
+> La borne de fin exclue évite de savoir si le mois a 28 ou 29 jours.
+
+= WHERE : Partie d’une requête qui garde seulement les lignes pour lesquelles la condition est vraie.
+
+!retenir \`WHERE\` est un videur : il ne garde que le vrai. Et un mois va du premier compris au premier suivant exclu.
+
+# Et, ou, non | 2
+
+« Je veux un dessert avec du chocolat ou de la vanille et sans noix. » Les noix sont-elles interdites partout, ou seulement avec la vanille ? Le serveur devine. La base, elle, applique une règle que vous devez connaître.
+
+## La règle des priorités
+
+\`AND\` passe avant \`OR\`, comme la multiplication passe avant l’addition.
+
+Mme Hoffmann demande : « Les visites de Biscuit ou de Rex, à plus de 100 euros. »
+
+\`\`\`sql
+-- Sans parenthèses : ce n’est pas la question
+SELECT id, animal_id, montant
+FROM visites
+WHERE animal_id = 1 OR animal_id = 3 AND montant > 100;
+\`\`\`
+
+| id | \`animal_id\` | montant |
+| 1 | 1 | 62 |
+| 2 | 3 | 145 |
+| 5 | 1 | 75 |
+| 11 | 1 | 130 |
+
+Des visites de Biscuit à 62 et 75 euros sont entrées. La base a lu : « Biscuit, **ou bien** Rex à plus de 100 euros ». Avec des parenthèses :
+
+\`\`\`sql
+SELECT id, animal_id, montant
+FROM visites
+WHERE (animal_id = 1 OR animal_id = 3) AND montant > 100;
+\`\`\`
+
+| id | \`animal_id\` | montant |
+| 2 | 3 | 145 |
+| 11 | 1 | 130 |
+
+Deux lignes. La bonne question, la bonne réponse.
+
+!retenir Dès que \`AND\` et \`OR\` se croisent, mettez des parenthèses. Même quand elles ne servent à rien. Surtout quand elles ne servent à rien : le lecteur suivant ne doutera pas.
+
+## Le NON retourne tout
+
+\`NOT\` devant une condition la retourne. Il a deux lois amusantes.
+
+| Dire non à… | Cela donne |
+| « chat **et** noir » | « pas chat **ou** pas noir » |
+| « chat **ou** lapin » | « pas chat **et** pas lapin » |
+
+Le « et » devient « ou », et le « ou » devient « et ». Beaucoup d’erreurs de filtres viennent de là. « Ni chien ni chat » se traduit donc :
+
+\`\`\`sql
+SELECT nom, espece
+FROM animaux
+WHERE espece <> 'chien' AND espece <> 'chat';
+\`\`\`
+
+| nom | espece |
+| Plume | perruche |
+| Noisette | lapin |
+
+Avec \`OR\`, tous les animaux entreraient : un chien n’est pas un chat, donc la seconde moitié est vraie. Et inversement. Essayez, c’est instructif.
+
+## Un tableau pour ne plus hésiter
+
+| A | B | A et B | A ou B |
+| Vrai | Vrai | Vrai | Vrai |
+| Vrai | Faux | Faux | Vrai |
+| Faux | Faux | Faux | Faux |
+| Vrai | Inconnu | Inconnu | Vrai |
+| Faux | Inconnu | Faux | Inconnu |
+
+Les deux dernières lignes sont celles des cases vides. Elles ne figurent dans aucun cours de logique à l’école. Elles sont dans toutes les bases.
+
+## Construire un filtre compliqué
+
+Ne l’écrivez pas d’un coup. Ajoutez une condition, comptez les lignes, ajoutez la suivante.
+
+%flux Un filtre en escalier : Aucune condition, 12 visites > Sans les vaccins, 8 visites > À plus de 90 euros, 7 visites > Depuis avril, 4 visites
+
+Si le nombre chute brutalement à un étage, c’est là qu’il faut regarder. Vérifions le dernier étage.
+
+\`\`\`sql
+SELECT COUNT(*) AS nombre
+FROM visites
+WHERE motif <> 'vaccin'
+  AND montant > 90
+  AND jour >= '2026-04-01';
+\`\`\`
+
+| nombre |
+| 4 |
+
+!scene [Le bouquet de conditions] Weber montre à Lia une requête de quatorze conditions. « Elle ne rend rien. » Lia retire les conditions une à une. À la neuvième, des lignes apparaissent. « Statut = 'venu ' », avec un espace à la fin. Un seul espace, quatorze conditions, une matinée.
+
+?! Traduisez : « les visites de 2026 qui sont un vaccin ou une boiterie, mais pas celles de Rex ». Rex est l’animal 3.
+> \`\`\`sql
+> SELECT id, animal_id, jour, motif
+> FROM visites
+> WHERE (motif = 'vaccin' OR motif = 'boiterie')
+>   AND animal_id <> 3;
+> \`\`\`
+> | id | \`animal_id\` | jour | motif |
+> | 1 | 1 | 2026-01-12 | vaccin |
+> | 3 | 2 | 2026-02-03 | vaccin |
+> | 7 | 7 | 2026-03-23 | vaccin |
+> Toutes les visites sont de 2026 : la condition de date serait juste, mais inutile ici. Les deux boiteries étaient celles de Rex ; il ne reste que des vaccins.
+
+? « Ni chien ni chat » s’écrit…
++ \`espece <> 'chien' AND espece <> 'chat'\`
+~ \`espece <> 'chien' OR espece <> 'chat'\`
+~ \`espece = 'ni chien ni chat'\`
+> Il faut que les deux refus soient vrais en même temps.
+
+= Priorité : Ordre dans lequel la base lit les conditions : \`NOT\`, puis \`AND\`, puis \`OR\`.
+
+!retenir \`AND\` avant \`OR\`, des parenthèses partout, et un filtre construit étage par étage.
+
+# Listes, bornes et morceaux de texte | 2
+
+Écrire dix fois \`OR\` fatigue les doigts et les yeux. Trois mots raccourcissent les filtres : \`IN\`, \`BETWEEN\` et \`LIKE\`.
+
+## IN : fait partie de la liste
+
+\`\`\`sql
+SELECT id, jour, motif
+FROM visites
+WHERE motif IN ('dents', 'détartrage', 'estomac');
+\`\`\`
+
+| id | jour | motif |
+| 4 | 2026-02-17 | détartrage |
+| 8 | 2026-04-14 | dents |
+| 11 | 2026-07-08 | estomac |
+
+\`IN\` remplace une suite de « égal ou égal ou égal ». \`NOT IN\` garde tout le reste, avec le piège que vous connaissez : si la liste contient un vide, plus rien ne sort.
+
+## LIKE : ressemble à
+
+Deux jokers suffisent. Le signe \`%\` remplace n’importe quelle suite de lettres, même aucune. Le signe \`_\` remplace exactement une lettre.
+
+| Motif | Trouve | Ne trouve pas |
+| \`'B%'\` | Biscuit, Balle | Tombola |
+| \`'%o'\` | Tango | Rex |
+| \`'%ou%'\` | Gribouille | Moka |
+| \`'_oka'\` | Moka | Mokka |
+
+\`\`\`sql
+SELECT nom, famille
+FROM articles
+WHERE nom LIKE '%kg%';
+\`\`\`
+
+| nom | famille |
+| Croquettes chien 10 kg | nourriture |
+| Croquettes chat 4 kg | nourriture |
+| Foin 2 kg | nourriture |
+
+Dans PostgreSQL, \`LIKE\` distingue les majuscules, et \`ILIKE\` ne les distingue pas. SQLite ne les distingue pas pour les lettres sans accent. Encore une question d’accent, dans les deux sens du mot.
+
+## Les limites de LIKE
+
+« Croquettes », « croquette », « Croq. » : \`LIKE\` peut aider, mais il ne comprend rien. Il compare des lettres. Pour chercher par le sens, il existe d’autres outils, que vous rencontrerez dans la matière sur les assistants.
+
+!attention [Le joker au début] \`LIKE '%ex'\` oblige la base à lire toutes les lignes. Sur sept animaux, aucune importance. Sur sept millions, allez prendre un café. Nous verrons pourquoi au chapitre des index.
+
+## BETWEEN marche aussi avec des textes
+
+\`\`\`sql
+SELECT nom
+FROM animaux
+WHERE nom BETWEEN 'A' AND 'M'
+ORDER BY nom;
+\`\`\`
+
+| nom |
+| Biscuit |
+| Gribouille |
+
+Moka n’est pas dans la liste ! « Moka » vient **après** « M » tout seul, comme dans un dictionnaire. Pour prendre tous les noms en M, il faut écrire \`nom >= 'A' AND nom < 'N'\`. C’est la même leçon que pour les dates : borne de fin exclue.
+
+## Chercher un vrai signe pour cent
+
+Et si l’on cherche « 10 % » dans un texte ? Le signe \`%\` est un joker. On le protège avec un caractère choisi :
+
+\`\`\`sql
+SELECT '-10 % sur le foin' LIKE '%10 !%%' ESCAPE '!' AS trouve;
+\`\`\`
+
+| trouve |
+| 1 |
+
+Le point d’exclamation dit : « Le signe suivant n’est pas un joker. » On s’en sert deux fois par an, et l’on est content de l’avoir lu.
+
+?! Écrivez une condition pour chaque besoin : a) les propriétaires de Mamer, Kehlen ou Bertrange ; b) les courriels qui se terminent par « @exemple.lu » ; c) les noms d’animaux de trois lettres ; d) les articles dont le nom contient « chat », mais pas « chien ».
+> a) \`WHERE commune IN ('Mamer', 'Kehlen', 'Bertrange')\`
+> b) \`WHERE courriel LIKE '%@exemple.lu'\`
+> c) \`WHERE nom LIKE '___'\`, avec trois traits. On trouve Rex. Ou \`WHERE LENGTH(nom) = 3\`.
+> d) \`WHERE nom LIKE '%chat%' AND nom NOT LIKE '%chien%'\`. Une réponse : les croquettes pour chat.
+
+? Que trouve \`LIKE 'R%'\` ?
++ Tous les textes qui commencent par R
+~ Tous les textes qui finissent par R
+~ Seulement la lettre R
+> Le signe % remplace la suite, quelle qu’elle soit.
+
+= Joker : Signe qui remplace des lettres dans une recherche : % pour plusieurs, _ pour une seule.
+
+!retenir \`IN\` pour une liste, \`LIKE\` pour un morceau, et les bornes de fin exclues. Toujours.
+
+# Trier et limiter | 2
+
+Une table n’a pas d’ordre. Elle ressemble à un sac de billes, pas à une étagère. Si vous ne demandez rien, la base sort les lignes comme cela l’arrange. Souvent dans l’ordre des numéros. Et un jour, non.
+
+## Demander un ordre
+
+\`\`\`sql
+SELECT nom, prix
+FROM articles
+ORDER BY prix DESC;
+\`\`\`
+
+| nom | prix |
+| Croquettes chien 10 kg | 48 |
+| Croquettes chat 4 kg | 29 |
+| Collier antipuces | 24 |
+| Shampoing doux | 14 |
+| Foin 2 kg | 9 |
+| Balle à lancer | 6 |
+
+\`DESC\` descend, du plus grand au plus petit. \`ASC\` monte ; c’est l’ordre par défaut, et l’on peut l’omettre.
+
+## Trier sur deux niveaux
+
+\`\`\`sql
+SELECT famille, nom, prix
+FROM articles
+ORDER BY famille, prix DESC;
+\`\`\`
+
+| famille | nom | prix |
+| hygiène | Collier antipuces | 24 |
+| hygiène | Shampoing doux | 14 |
+| jeu | Balle à lancer | 6 |
+| nourriture | Croquettes chien 10 kg | 48 |
+| nourriture | Croquettes chat 4 kg | 29 |
+| nourriture | Foin 2 kg | 9 |
+
+D’abord par famille, dans l’ordre alphabétique. **À l’intérieur** de chaque famille, du plus cher au moins cher. Le second niveau ne sert que pour départager les égalités du premier.
+
+## Les trois premiers
+
+\`LIMIT\` coupe après quelques lignes.
+
+\`\`\`sql
+SELECT id, jour, montant
+FROM visites
+ORDER BY montant DESC
+LIMIT 3;
+\`\`\`
+
+| id | jour | montant |
+| 4 | 2026-02-17 | 230 |
+| 9 | 2026-05-05 | 180 |
+| 2 | 2026-01-20 | 145 |
+
+!attention [LIMIT sans ORDER BY] « Donne-moi trois lignes » sans ordre donne trois lignes **au hasard de la base**. Elles changeront peut-être demain. Un classement a toujours besoin d’un tri.
+
+## Les ex æquo
+
+Regardez les vaccins : trois visites coûtent 62 euros. Si vous demandez « les trois moins chères », laquelle reste dehors ?
+
+\`\`\`sql
+SELECT id, montant
+FROM visites
+ORDER BY montant, id
+LIMIT 3;
+\`\`\`
+
+| id | montant |
+| 3 | 58 |
+| 1 | 62 |
+| 7 | 62 |
+
+On ajoute \`id\` à la fin du tri. Le résultat devient toujours le même, quel que soit le jour. Pour un concours, où l’on ne veut pas éliminer un ex æquo au hasard, il faudra les rangs de la troisième partie.
+
+## Tourner les pages
+
+\`OFFSET\` saute des lignes. Page 1 : on saute 0. Page 2 : on en saute 5.
+
+\`\`\`sql
+SELECT id, jour, motif
+FROM visites
+ORDER BY jour DESC
+LIMIT 5 OFFSET 5;
+\`\`\`
+
+| id | jour | motif |
+| 7 | 2026-03-23 | vaccin |
+| 6 | 2026-03-16 | boiterie |
+| 5 | 2026-03-09 | oreille |
+| 4 | 2026-02-17 | détartrage |
+| 3 | 2026-02-03 | vaccin |
+
+Pour la page 4 000, la base doit compter et jeter 19 995 lignes avant de répondre. Les grands sites font autrement : « donne-moi les cinq suivantes **avant** le 5 mai », avec un \`WHERE\`.
+
+## Où vont les vides ?
+
+Trié par courriel, un propriétaire sans courriel vient-il en premier ou en dernier ? Cela dépend du logiciel. SQLite et MySQL les mettent en premier, PostgreSQL et Oracle en dernier. Pour décider vous-même : \`ORDER BY courriel IS NULL, courriel\`. Les vides partent à la fin.
+
+!exemple [Le prix du mois] Une boutique offre un panier « au premier client de la liste ». La requête n’avait pas de tri. Le même client a gagné quatre mois de suite : le numéro 1. Il trouve cette boutique formidable.
+
+?! La directrice veut « les deux animaux les plus jeunes ». Écrivez la requête, puis dites ce qui se passe si deux animaux sont nés le même jour.
+> \`\`\`sql
+> SELECT nom, espece, ne_le
+> FROM animaux
+> ORDER BY ne_le DESC, id
+> LIMIT 2;
+> \`\`\`
+> | nom | espece | \`ne_le\` |
+> | Plume | perruche | 2024-03-05 |
+> | Noisette | lapin | 2023-06-11 |
+> Le plus jeune est né le dernier : on trie donc en descendant.
+> En cas d’égalité pour la deuxième place, l’\`id\` tranche. Il faut le dire à la directrice : « il y avait un ex æquo ».
+
+? Que garantit une requête sans \`ORDER BY\` ?
++ Rien sur l’ordre des lignes
+~ L’ordre alphabétique
+~ L’ordre de création
+> L’ordre peut changer après une mise à jour, une sauvegarde ou un nouvel index.
+
+= Tri stable : Tri qui donne toujours le même ordre, grâce à une dernière colonne unique.
+
+!retenir Pas de tri, pas d’ordre. Et l’on finit par une colonne unique, pour que demain ressemble à aujourd’hui.
+
+# Chacun une seule fois | 2
+
+« Dans quelles communes avons-nous des clients ? » Vous affichez la colonne : Mamer, Pétange, Mamer, Bertrange, Kehlen. Mamer deux fois. Mme Hoffmann voulait une liste, pas un appel en classe.
+
+## DISTINCT
+
+\`\`\`sql
+SELECT DISTINCT commune
+FROM proprietaires
+ORDER BY commune;
+\`\`\`
+
+| commune |
+| Bertrange |
+| Kehlen |
+| Mamer |
+| Pétange |
+
+\`DISTINCT\` range les lignes identiques les unes sur les autres et n’en montre qu’une.
+
+## Identique, mais sur quoi ?
+
+Il compare **toute la ligne** affichée. Ajoutez une colonne, et tout change.
+
+\`\`\`sql
+SELECT DISTINCT animal_id, motif
+FROM visites
+WHERE animal_id = 3;
+\`\`\`
+
+| \`animal_id\` | motif |
+| 3 | boiterie |
+| 3 | vaccin |
+
+Rex est venu trois fois, dont deux pour une boiterie. Le couple « 3, boiterie » n’apparaît qu’une fois. Ajoutez le jour, et les trois lignes reviennent, car chaque jour est différent.
+
+## Compter sans répéter
+
+\`\`\`sql
+SELECT COUNT(*)                  AS visites,
+       COUNT(DISTINCT animal_id) AS animaux,
+       COUNT(DISTINCT motif)     AS motifs
+FROM visites;
+\`\`\`
+
+| visites | animaux | motifs |
+| 12 | 6 | 7 |
+
+Douze visites, six animaux, sept motifs. Trois nombres, trois sens. « Nous avons eu douze clients cette année » serait faux. « Douze visites » est juste.
+
+| On annonce | On doit compter |
+| Des visites | \`COUNT(*)\` |
+| Des patients | \`COUNT(DISTINCT animal_id)\` |
+| Des clients | Les propriétaires différents, avec une jointure |
+
+Beaucoup de disputes en réunion viennent de ces trois lignes. Deux personnes ont raison, chacune avec son compte.
+
+!attention [Le cache-misère] Un résultat contient des doublons bizarres. Tentation : ajouter \`DISTINCT\`. Les doublons partent, l’erreur reste. Un doublon inattendu signale presque toujours une jointure mal faite. Cherchez la cause avant de passer la serpillière.
+
+!exemple [Le doublon innocent] Deux paiements de 62 euros, par carte, le même jour, par deux personnes différentes. Avec \`SELECT DISTINCT montant, moyen\`, il n’en reste qu’un. \`DISTINCT\` vient d’effacer un client honnête.
+
+## Une alternative à connaître
+
+\`GROUP BY\` sans calcul donne la même liste. Et il permet, en plus, de compter chaque tas. C’est le sujet d’un prochain chapitre.
+
+\`\`\`sql
+SELECT commune, COUNT(*) AS maitres
+FROM proprietaires
+GROUP BY commune
+ORDER BY maitres DESC, commune;
+\`\`\`
+
+| commune | maitres |
+| Mamer | 2 |
+| Bertrange | 1 |
+| Kehlen | 1 |
+| Pétange | 1 |
+
+?! Combien de jours différents la clinique a-t-elle encaissé de l’argent, et avec combien de moyens de paiement ?
+> \`\`\`sql
+> SELECT COUNT(DISTINCT jour)  AS jours,
+>        COUNT(DISTINCT moyen) AS moyens,
+>        COUNT(*)              AS paiements
+> FROM paiements;
+> \`\`\`
+> | jours | moyens | paiements |
+> | 12 | 3 | 12 |
+> Douze paiements, douze jours différents, trois moyens. Si un jour comptait deux paiements, les deux premiers nombres seraient différents.
+
+? \`COUNT(DISTINCT animal_id)\` compte…
++ Les animaux différents venus au moins une fois
+~ Toutes les visites
+~ Tous les animaux inscrits
+> Plume n’est jamais venue : elle n’est pas dans la table des visites.
+
+= DISTINCT : Mot qui enlève les lignes identiques du résultat.
+
+!retenir Dites toujours ce que vous comptez : des visites, des animaux ou des personnes. Et méfiez-vous d’un \`DISTINCT\` posé pour cacher.
+
+# Jouer avec les textes | 2
+
+« mamer », « Mamer », « Mamer » suivi d’un espace. Pour vous, la même commune. Pour la base, trois. Voici la trousse pour recoudre des textes.
+
+## Les ciseaux et la colle
+
+| Fonction | Elle fait | Exemple | Résultat |
+| \`LOWER\` | Met en minuscules | \`LOWER('Rex')\` | rex |
+| \`UPPER\` | Met en majuscules | \`UPPER('Rex')\` | REX |
+| \`TRIM\` | Enlève les espaces du bord | \`TRIM('  Rex ')\` | Rex |
+| \`LENGTH\` | Compte les lettres | \`LENGTH('Rex')\` | 3 |
+| \`SUBSTR\` | Prend un morceau | \`SUBSTR('Rex', 1, 2)\` | Re |
+| \`REPLACE\` | Remplace | \`REPLACE('Rex', 'x', 'my')\` | Remy |
+
+Ces fonctions s’emboîtent comme des poupées russes. La base commence par la plus petite, à l’intérieur.
+
+\`\`\`sql
+SELECT ligne, nom, LOWER(TRIM(nom)) AS propre
+FROM import_clients
+WHERE ligne <= 3;
+\`\`\`
+
+| ligne | nom | propre |
+| 1 | Weis | weis |
+| 2 |   weis  | weis |
+| 3 | Thill | thill |
+
+Les lignes 1 et 2 se ressemblent enfin. « Weis » était enregistré deux fois.
+
+## Découper un courriel
+
+La partie après l’arobase dit chez qui est la boîte. \`INSTR\` donne la position d’un signe, \`SUBSTR\` prend la suite.
+
+\`\`\`sql
+SELECT nom,
+       SUBSTR(courriel, INSTR(courriel, '@') + 1) AS domaine
+FROM proprietaires
+WHERE courriel IS NOT NULL;
+\`\`\`
+
+| nom | domaine |
+| Lentz | exemple.lu |
+| Dubois | exemple.lu |
+| Schneider | exemple.lu |
+
+Dans PostgreSQL, \`SPLIT_PART(courriel, '@', 2)\` fait la même chose, en plus court.
+
+## Nettoyer des téléphones
+
+« 621 100 201 », « 621100201 » : même numéro. On enlève les espaces avant de comparer.
+
+\`\`\`sql
+SELECT ligne, telephone,
+       REPLACE(telephone, ' ', '') AS chiffres
+FROM import_clients
+WHERE LOWER(TRIM(nom)) = 'weis';
+\`\`\`
+
+| ligne | telephone | chiffres |
+| 1 | 621 100 201 | 621100201 |
+| 2 | 621100201 | 621100201 |
+
+Enlevez aussi les points, les tirets et les parenthèses. Et gardez l’indicatif du pays : au Luxembourg, beaucoup de clients ont un numéro belge, français ou allemand.
+
+## Des initiales
+
+\`\`\`sql
+SELECT nom, UPPER(SUBSTR(nom, 1, 3)) AS code
+FROM animaux;
+\`\`\`
+
+| nom | code |
+| Biscuit | BIS |
+| Moka | MOK |
+| Rex | REX |
+| Plume | PLU |
+| Gribouille | GRI |
+| Noisette | NOI |
+| Tango | TAN |
+
+Joli pour une étiquette, dangereux comme clé : « Gribouille » et « Grizzli » auraient le même code.
+
+!attention [Le vide et le texte vide] \`TRIM('   ')\` donne un texte vide, pas \`NULL\`. Pour les traiter ensemble : \`NULLIF(TRIM(nom), '')\`. Si le nom ne contient que des espaces, il devient un vrai vide.
+
+!exemple [Le mauvais élève] Un site refuse le nom « O’Brien » à cause de l’apostrophe, et « Li » parce qu’il a moins de trois lettres. Les noms des gens ne suivent aucune règle. On enlève les espaces du bord, et l’on s’arrête là. Corriger le nom de quelqu’un sans lui demander, c’est un peu l’effacer.
+
+?! Dans la table des articles, affichez le premier mot de chaque nom. « Croquettes chien 10 kg » doit donner « Croquettes ».
+> \`\`\`sql
+> SELECT nom,
+>        SUBSTR(nom || ' ', 1, INSTR(nom || ' ', ' ') - 1) AS premier
+> FROM articles;
+> \`\`\`
+> | nom | premier |
+> | Croquettes chien 10 kg | Croquettes |
+> | Croquettes chat 4 kg | Croquettes |
+> | Foin 2 kg | Foin |
+> | Collier antipuces | Collier |
+> | Shampoing doux | Shampoing |
+> | Balle à lancer | Balle |
+> On cherche le premier espace et l’on prend ce qui est avant. L’espace ajouté à la fin évite un problème : sans lui, un nom d’un seul mot n’aurait pas d’espace, et le résultat serait vide.
+
+? Comment comparer « Mamer » et « mamer » suivi d’un espace ?
++ \`LOWER(TRIM(commune)) = 'mamer'\`
+~ \`commune = 'mamer'\`
+~ \`commune LIKE 'M'\`
+> On enlève l’espace, on met en minuscules, puis on compare.
+
+!retenir \`TRIM\`, \`LOWER\`, \`REPLACE\` : trois points de couture. Mais le vrai remède reste une bonne saisie.
+
+# Jouer avec les dates | 2
+
+« Combien de jours entre le rendez-vous et la visite ? Quel jour de la semaine sommes-nous pleins ? Quel âge a Rex ? » Les dates posent les meilleures questions. Et les pires fautes.
+
+## Prendre un morceau de date
+
+Dans SQLite, \`strftime\` découpe une date selon un modèle.
+
+| Je veux | SQLite | PostgreSQL |
+| L’année | \`strftime('%Y', jour)\` | \`EXTRACT(YEAR FROM jour)\` |
+| Le mois | \`strftime('%m', jour)\` | \`EXTRACT(MONTH FROM jour)\` |
+| L’année et le mois | \`strftime('%Y-%m', jour)\` | \`TO_CHAR(jour, 'YYYY-MM')\` |
+| Le jour de la semaine | \`strftime('%w', jour)\` | \`EXTRACT(DOW FROM jour)\` |
+
+Dans les deux derniers cas, dimanche vaut 0 et samedi vaut 6.
+
+\`\`\`sql
+SELECT id, jour,
+       strftime('%m', jour) AS mois,
+       strftime('%w', jour) AS semaine
+FROM visites
+LIMIT 4;
+\`\`\`
+
+| id | jour | mois | semaine |
+| 1 | 2026-01-12 | 01 | 1 |
+| 2 | 2026-01-20 | 01 | 2 |
+| 3 | 2026-02-03 | 02 | 2 |
+| 4 | 2026-02-17 | 02 | 2 |
+
+Le 12 janvier 2026 est un lundi, le 20 un mardi. Prenez **toujours** l’année avec le mois dans un vrai rapport. Sinon, janvier 2025 et janvier 2026 finissent dans le même tas.
+
+## Compter des jours
+
+\`julianday\` transforme une date en nombre de jours. On soustrait, et c’est fini.
+
+\`\`\`sql
+SELECT id, pris_le, debut,
+       CAST(julianday(DATE(debut)) - julianday(pris_le) AS INTEGER) AS attente
+FROM rendez_vous
+LIMIT 4;
+\`\`\`
+
+| id | \`pris_le\` | debut | attente |
+| 1 | 2026-09-28 | 2026-10-05 09:00 | 7 |
+| 2 | 2026-09-30 | 2026-10-05 09:30 | 5 |
+| 3 | 2026-10-01 | 2026-10-05 10:00 | 4 |
+| 4 | 2026-10-02 | 2026-10-05 14:00 | 3 |
+
+Une semaine d’attente pour Biscuit. Dans PostgreSQL, on écrit simplement \`debut::date - pris_le\`.
+
+## Ajouter du temps
+
+\`\`\`sql
+SELECT DATE('2026-01-12', '+1 year') AS rappel,
+       DATE('2026-03-31', '+1 month') AS piege,
+       DATE('2026-03-01', '-1 day') AS veille;
+\`\`\`
+
+| rappel | piege | veille |
+| 2027-01-12 | 2026-05-01 | 2026-02-28 |
+
+Regardez le deuxième. Un mois après le 31 mars, SQLite répond le **1er mai**, car le 31 avril n’existe pas. PostgreSQL répondrait le 30 avril. Les deux se défendent. Votre contrat, lui, doit choisir.
+
+Le troisième est l’astuce pour trouver le dernier jour d’un mois : le premier du mois suivant, moins un jour. Plus besoin de réciter les mois sur ses doigts.
+
+## Calculer un âge
+
+Soustraire les années ne suffit pas : né en novembre 2015, Gribouille n’a pas encore 11 ans au 5 octobre 2026.
+
+\`\`\`sql
+SELECT nom, ne_le,
+       2026 - strftime('%Y', ne_le)
+         - ('10-05' < strftime('%m-%d', ne_le)) AS age
+FROM animaux
+ORDER BY ne_le;
+\`\`\`
+
+| nom | \`ne_le\` | age |
+| Gribouille | 2015-11-30 | 10 |
+| Rex | 2016-01-20 | 10 |
+| Biscuit | 2019-04-02 | 7 |
+| Moka | 2021-09-15 | 5 |
+| Tango | 2022-02-28 | 4 |
+| Noisette | 2023-06-11 | 3 |
+| Plume | 2024-03-05 | 2 |
+
+La petite comparaison vaut 1 si l’anniversaire n’est pas encore passé, et 0 sinon. On l’enlève. Rex a bien 10 ans, et Gribouille aussi, encore pour quelques semaines.
+
+!attention [Aujourd’hui n’est pas un nombre fixe] \`CURRENT_DATE\` donne la date du jour. Pratique ! Mais un rapport lancé demain donnera un autre résultat. Pour un chiffre que l’on doit pouvoir refaire, écrivez la date en toutes lettres.
+
+!exemple [L’heure qui n’existe pas] Dans la nuit du changement d’heure, au printemps, 2 h 30 n’existe pas. À l’automne, elle existe deux fois. Une machine enregistre un départ à 2 h 50 et une arrivée à 2 h 10. Durée : moins 40 minutes. On garde donc les instants à l’heure universelle, et on les convertit à l’affichage.
+
+?! Pour chaque paiement, on voudrait savoir s’il tombe un lundi. Écrivez la requête pour les paiements de 2026 et dites combien il y en a.
+> \`\`\`sql
+> SELECT COUNT(*) AS lundis
+> FROM paiements
+> WHERE strftime('%w', jour) = '1';
+> \`\`\`
+> | lundis |
+> | 3 |
+> \`strftime\` rend du texte : on compare avec \`'1'\`, entre apostrophes.
+
+? Pourquoi regrouper par année **et** mois ?
++ Pour ne pas mélanger le même mois de deux années
+~ Pour aller plus vite
+~ Parce que SQL l’exige
+> Avec le mois seul, janvier 2025 et janvier 2026 s’additionnent.
+
+= CURRENT_DATE : Date du jour, donnée par la base. Elle change chaque nuit, et vos résultats aussi.
+
+!retenir L’année avec le mois, la borne de fin exclue, et un anniversaire se vérifie au jour près.
+
+# Arrondir, convertir, diviser | 2
+
+Un tiers fait zéro. Non, ce n’est pas une blague. Tapez-le.
+
+\`\`\`sql
+SELECT 1 / 3 AS un_tiers, 7 / 2 AS sept_demis;
+\`\`\`
+
+| \`un_tiers\` | \`sept_demis\` |
+| 0 | 3 |
+
+## La division entière
+
+Quand on divise deux nombres **entiers**, beaucoup de logiciels rendent un entier. Ils jettent la fin, sans arrondir ni prévenir. Une part de marché de 87 % devient 0. Et le graphique est tout plat.
+
+Le remède tient en un point :
+
+\`\`\`sql
+SELECT 1.0 / 3 AS un_tiers,
+       ROUND(100.0 * 7 / 12, 1) AS pourcentage;
+\`\`\`
+
+| \`un_tiers\` | pourcentage |
+| 0,333333 | 58,3 |
+
+Écrivez \`100.0\`, jamais \`100\`, dans un calcul de pourcentage. C’est une superstition utile.
+
+| Calcul | Résultat | Pourquoi |
+| \`5 / 12 * 100\` | 0 | 5 / 12 donne 0, puis 0 × 100 |
+| \`100 * 5 / 12\` | 41 | 500 / 12, sans la fin |
+| \`100.0 * 5 / 12\` | 41,666… | Un nombre à virgule suffit pour tout changer |
+
+## Arrondir, mais quand ?
+
+\`ROUND(nombre, 2)\` garde deux décimales. **Quand** arrondir change parfois le total.
+
+Trois lignes à 3,333 euros : arrondies d’abord, elles font 3 × 3,33 = 9,99. Additionnées d’abord, elles font 9,999, donc 10,00. Un centime. Sur une facture, la loi ou le contrat dit comment faire. Dans une analyse, on additionne d’abord et l’on arrondit à la fin.
+
+## Convertir
+
+\`CAST\` change le type d’une valeur.
+
+\`\`\`sql
+SELECT CAST('62' AS INTEGER) + 1     AS nombre,
+       CAST(108.67 AS INTEGER)       AS coupe,
+       CAST('62 euros' AS INTEGER)   AS gentil;
+\`\`\`
+
+| nombre | coupe | gentil |
+| 63 | 108 | 62 |
+
+Le troisième est suspect : SQLite a lu 62 et ignoré « euros ». PostgreSQL aurait refusé, avec un message d’erreur. Un refus vaut mieux qu’une réponse inventée. Avant de convertir un vieux fichier, vérifiez les valeurs étranges.
+
+## Ne jamais diviser par zéro
+
+Montant moyen par animal, pour un propriétaire sans animal : total divisé par zéro. PostgreSQL arrête tout. SQLite rend \`NULL\`. \`NULLIF\` met tout le monde d’accord.
+
+\`\`\`sql
+SELECT 100.0 / NULLIF(0, 0) AS resultat,
+       100.0 / NULLIF(4, 0) AS normal;
+\`\`\`
+
+| resultat | normal |
+| NULL | 25 |
+
+\`NULLIF(a, b)\` veut dire : « Si a vaut b, rends un vide ; sinon, rends a. » La division par zéro devient « on ne sait pas ». C’est exactement la vérité.
+
+!attention [Le pourcentage de pourcentage] La TVA passe de 14 % à 17 %. Elle augmente de 3 **points**, mais de 21 % : 3 ÷ 14. Écrivez toujours lequel des deux vous donnez.
+
+!scene [Le graphique plat] Weber prépare un tableau de bord. « Taux d’absence : 0 % partout. Formidable ! » Lia sourit. « Tu as écrit absents / total ? » Il ajoute \`100.0 *\` devant. Vingt et un pour cent. Le tableau devient moins joli et beaucoup plus utile.
+
+?! Calculez la part des rendez-vous « absent », en pour cent, avec une décimale. Il y en a 3 sur 14.
+> \`\`\`sql
+> SELECT ROUND(100.0 * SUM(statut = 'absent') / COUNT(*), 1) AS part
+> FROM rendez_vous;
+> \`\`\`
+> | part |
+> | 21,4 |
+> Dans SQLite, une condition vraie vaut 1 et une condition fausse vaut 0 : on peut les additionner. Dans PostgreSQL, on écrit \`COUNT(*) FILTER (WHERE statut = 'absent')\`, ou un \`CASE\`, que voici au chapitre suivant.
+
+? Que donne \`100 * 1 / 8\` dans un logiciel qui divise en entiers ?
++ 12
+~ 12,5
+~ 0
+> 100 fois 1 font 100, puis 100 / 8 donne 12, et la fin est jetée.
+
+= Division entière : Division entre deux entiers, dont le logiciel garde seulement la partie entière.
+= NULLIF : Fonction qui transforme une valeur précise en vide. Elle évite les divisions par zéro.
+= CAST : Conversion d’une valeur dans un autre type.
+
+!retenir \`100.0\` pour les pourcentages, l’arrondi à la fin, et \`NULLIF\` sous chaque barre de division.
+
+# Si, alors, sinon | 2
+
+« Si la facture dépasse 150 euros, écris grande. Sinon, si elle dépasse 70, écris moyenne. Sinon, petite. » SQL sait faire cela avec un mot : \`CASE\`.
+
+## La forme de base
 
 \`\`\`sql
 SELECT id, montant,
        CASE WHEN montant < 70  THEN 'petite'
             WHEN montant < 150 THEN 'moyenne'
             ELSE 'grande' END AS taille
+FROM visites
+LIMIT 6;
+\`\`\`
+
+| id | montant | taille |
+| 1 | 62 | petite |
+| 2 | 145 | moyenne |
+| 3 | 58 | petite |
+| 4 | 230 | grande |
+| 5 | 75 | moyenne |
+| 6 | 95 | moyenne |
+
+La base lit de haut en bas et s’arrête à la **première** condition vraie. Une visite à 62 euros est « petite » : la deuxième ligne n’est même pas regardée. L’ordre compte donc beaucoup. Si vous commencez par \`< 150\`, plus rien ne sera jamais petit.
+
+\`ELSE\` attrape tout le reste, y compris les vides. Sans \`ELSE\`, le reste devient \`NULL\`.
+
+## Traduire des codes
+
+\`\`\`sql
+SELECT nom,
+       CASE espece WHEN 'chien' THEN 'Wouf'
+                   WHEN 'chat'  THEN 'Miaou'
+                   ELSE 'Autre chanson' END AS cri
+FROM animaux;
+\`\`\`
+
+| nom | cri |
+| Biscuit | Wouf |
+| Moka | Miaou |
+| Rex | Wouf |
+| Plume | Autre chanson |
+| Gribouille | Miaou |
+| Noisette | Autre chanson |
+| Tango | Wouf |
+
+Cette forme courte compare une colonne à des valeurs. Pour plus de cinq ou six codes, créez plutôt une petite table de correspondance. Elle se corrige sans toucher aux requêtes.
+
+## Trier à sa façon
+
+Vous voulez les rendez-vous « venu » d’abord, « absent » ensuite, « annulé » à la fin. L’alphabet ne le fera pas.
+
+\`\`\`sql
+SELECT statut, COUNT(*) AS nombre
+FROM rendez_vous
+GROUP BY statut
+ORDER BY CASE statut WHEN 'venu' THEN 1
+                     WHEN 'absent' THEN 2 ELSE 3 END;
+\`\`\`
+
+| statut | nombre |
+| venu | 10 |
+| absent | 3 |
+| annulé | 1 |
+
+## Compter sous condition
+
+Voici l’usage le plus précieux. Chaque ligne vaut 1 ou 0, puis on additionne.
+
+\`\`\`sql
+SELECT COUNT(*) AS total,
+       SUM(CASE WHEN statut = 'venu'   THEN 1 ELSE 0 END) AS venus,
+       SUM(CASE WHEN statut = 'absent' THEN 1 ELSE 0 END) AS absents
+FROM rendez_vous;
+\`\`\`
+
+| total | venus | absents |
+| 14 | 10 | 3 |
+
+Une seule lecture de la table, trois réponses côte à côte.
+
+!attention [La règle cachée] Un \`CASE\` contient souvent une décision de l’entreprise : « grande » commence à 150 euros. Si vingt requêtes contiennent ce nombre, il y aura un jour vingt vérités. Mettez la règle à un seul endroit : une vue, ou une table.
+
+!exemple [L’ordre qui change tout] Un programme de fidélité écrit : si les points dépassent 100, « bronze » ; si les points dépassent 500, « or ». Une cliente à 800 points reçoit… bronze. La première ligne était déjà vraie. On commence toujours par la condition la plus exigeante.
+
+?! Classez les animaux selon leur année de naissance : « senior » avant 2018, « adulte » de 2018 à 2022, « jeune » ensuite. Comptez chaque groupe.
+> \`\`\`sql
+> SELECT CASE WHEN ne_le < '2018-01-01' THEN 'senior'
+>             WHEN ne_le < '2023-01-01' THEN 'adulte'
+>             ELSE 'jeune' END AS age,
+>        COUNT(*) AS nombre
+> FROM animaux
+> GROUP BY age
+> ORDER BY nombre DESC, age;
+> \`\`\`
+> | age | nombre |
+> | adulte | 3 |
+> | jeune | 2 |
+> | senior | 2 |
+> Trois adultes (Biscuit, Moka, Tango), deux jeunes, deux seniors : sept animaux en tout. Vérifiez toujours que les groupes font bien le total.
+
+? Dans un \`CASE\`, que fait la base après la première condition vraie ?
++ Elle s’arrête
+~ Elle lit toutes les autres
+~ Elle recommence
+> C’est pourquoi l’ordre des conditions compte.
+
+= CASE : Mot qui donne une valeur selon une condition : si, alors, sinon.
+
+!retenir La première condition vraie gagne. Additionner des 1 et des 0, c’est compter ce que l’on veut.
+
+# Compter, additionner, moyenner | 2
+
+Jusqu’ici, une ligne entrait, une ligne sortait. Voici les fonctions qui prennent cent mille lignes et n’en rendent qu’une : les **agrégats**.
+
+## Les cinq grandes
+
+\`\`\`sql
+SELECT COUNT(*)              AS nombre,
+       SUM(montant)          AS total,
+       ROUND(AVG(montant), 2) AS moyenne,
+       MIN(montant)          AS mini,
+       MAX(montant)          AS maxi
 FROM visites;
 \`\`\`
 
-La base lit de haut en bas et s’arrête à la première condition vraie. Une visite à 62 euros est « petite » : la deuxième ligne n’est même pas regardée.
+| nombre | total | moyenne | mini | maxi |
+| 12 | 1304 | 108,67 | 58 | 230 |
 
-## Les outils de poche
+Toute l’année de la clinique en une ligne : 12 visites, 1 304 euros, 108,67 euros en moyenne.
 
-| Besoin | PostgreSQL | SQLite, dans nos exercices |
-| Le mois d’une date | \`EXTRACT(MONTH FROM jour)\` | \`strftime('%m', jour)\` |
-| Tout en minuscules | \`LOWER(nom)\` | \`LOWER(nom)\` |
-| Enlever les espaces autour | \`TRIM(nom)\` | \`TRIM(nom)\` |
-| Remplacer un vide | \`COALESCE(courriel, 'à demander')\` | Le même |
-| Éviter une division par zéro | \`total / NULLIF(nombre, 0)\` | Le même |
+## Ce que chacune fait des vides
 
-Le dernier est élégant : si le nombre vaut zéro, \`NULLIF\` le transforme en vide, et le résultat devient « inconnu » au lieu de tout arrêter.
+| Fonction | Que fait-elle d’un \`NULL\` ? |
+| \`COUNT(*)\` | Elle compte la ligne quand même |
+| \`COUNT(courriel)\` | Elle ne compte que les cases remplies |
+| \`SUM\`, \`AVG\`, \`MIN\`, \`MAX\` | Elles font comme si la ligne n’existait pas |
 
-## Comparer sans se faire avoir
+\`\`\`sql
+SELECT COUNT(*)        AS maitres,
+       COUNT(courriel) AS avec_courriel,
+       COUNT(*) - COUNT(courriel) AS sans
+FROM proprietaires;
+\`\`\`
 
-« mamer », « Mamer » et « Mamer » suivi d’un espace sont trois textes différents. \`LOWER(TRIM(commune)) = 'mamer'\` les rassemble. Mais le vrai remède est une liste fermée à la saisie.
+| maitres | \`avec_courriel\` | sans |
+| 5 | 3 | 2 |
 
-?! Traduisez : « les visites de Rex ou de Biscuit, sauf les vaccins, de la plus récente à la plus ancienne ». Rex est l’animal 3, Biscuit l’animal 1.
-> \`SELECT jour, motif, montant FROM visites WHERE animal_id IN (1, 3) AND motif <> 'vaccin' ORDER BY jour DESC\`
-> On obtient quatre lignes : estomac le 8 juillet, boiterie le 16 mars, oreille le 9 mars, boiterie le 20 janvier.
-> \`IN\` remplace deux conditions reliées par \`OR\`. Sans lui, il aurait fallu des parenthèses.
+La soustraction de la troisième ligne est la façon la plus rapide de compter des cases vides. Vous l’utiliserez toute votre vie.
 
-? Comment écrire « tout le mois de mars », même avec des heures ?
-+ Du 1er mars inclus au 1er avril exclu
-~ Entre le 1er et le 31 mars
-~ Le mois commence par la lettre M
-> La borne de fin exclue ne perd aucune minute, et l’on n’a pas à savoir si le mois a 30 ou 31 jours.
+## La moyenne ment, la médiane moins
 
-= CASE : Mot qui donne une valeur selon une condition : si, alors, sinon.
-= NULLIF : Fonction qui transforme une valeur précise en vide. Elle évite les divisions par zéro.
+La visite moyenne coûte 108,67 euros. Pourtant, sept visites sur douze coûtent moins. Une seule grosse facture de 230 euros tire la moyenne vers le haut. La **médiane** est la valeur du milieu.
 
-!retenir La phrase en français d’abord. Si vous ne pouvez pas la dire, vous ne pourrez pas l’écrire.
+\`\`\`sql
+WITH rangees AS (
+  SELECT montant,
+         ROW_NUMBER() OVER (ORDER BY montant) AS rang,
+         COUNT(*) OVER () AS n
+  FROM visites
+)
+SELECT AVG(montant) AS mediane
+FROM rangees
+WHERE rang IN ((n + 1) / 2, (n + 2) / 2);
+\`\`\`
 
-# Faire parler les groupes | 2
+| mediane |
+| 95 |
+
+Ne vous inquiétez pas de cette écriture : elle utilise les fenêtres de la troisième partie. Retenez l’idée : on range, on prend le milieu. Avec douze valeurs, il y en a deux au milieu, 95 et 95. PostgreSQL offre une fonction toute faite, \`PERCENTILE_CONT\`.
+
+%barres Une visite, trois façons de résumer : Médiane 95 € > Moyenne 108,67 € > Maximum 230 €
+
+## Un agrégat ne garde pas les noms
+
+« Quelle est la visite la plus chère ? » Cette requête paraît logique :
+
+\`\`\`sql
+-- Attention : fausse dans la plupart des logiciels
+SELECT id, MAX(montant) FROM visites;
+\`\`\`
+
+PostgreSQL refuse : il veut bien le maximum, mais quel \`id\` afficher à côté ? SQLite répond quand même. Ne comptez pas dessus. La façon propre : trier et prendre la première.
+
+\`\`\`sql
+SELECT id, jour, montant
+FROM visites
+ORDER BY montant DESC
+LIMIT 1;
+\`\`\`
+
+| id | jour | montant |
+| 4 | 2026-02-17 | 230 |
+
+!attention [Additionner n’a pas toujours de sens] On additionne des euros. On n’additionne pas des températures, des âges, des pourcentages ni des numéros. La base ne dira rien. Elle calculera la somme des codes postaux avec le plus grand sérieux.
+
+?! Donnez le nombre de paiements par carte, leur total, et le montant moyen de tous les paiements arrondi à l’euro.
+> \`\`\`sql
+> SELECT SUM(CASE WHEN moyen = 'carte' THEN 1 ELSE 0 END)       AS par_carte,
+>        SUM(CASE WHEN moyen = 'carte' THEN montant ELSE 0 END) AS total_carte,
+>        ROUND(AVG(montant)) AS moyenne
+> FROM paiements;
+> \`\`\`
+> | \`par_carte\` | \`total_carte\` | moyenne |
+> | 6 | 484 | 85 |
+> Contrôle : 62 + 80 + 115 + 75 + 62 + 90 = 484.
+
+? \`AVG(note)\` sur les valeurs 10, 20 et \`NULL\` donne…
++ 15
+~ 10
+~ \`NULL\`
+> La case vide est ignorée : (10 + 20) ÷ 2.
+
+= Agrégat : Fonction qui résume plusieurs lignes en une seule valeur : nombre, somme, moyenne, minimum, maximum.
+
+!retenir \`COUNT(*)\` compte des lignes, \`COUNT(colonne)\` compte des cases remplies. Et la moyenne aime qu’on lui présente sa sœur, la médiane.
+
+# Faire des tas | 2
+
+Imaginez que vous videz une boîte de Lego sur la table. « Combien de briques de chaque couleur ? » Vous faites des tas, puis vous comptez chaque tas. \`GROUP BY\` fait les tas.
+
+## Un tas par espèce
+
+\`\`\`sql
+SELECT espece, COUNT(*) AS nombre
+FROM animaux
+GROUP BY espece
+ORDER BY nombre DESC, espece;
+\`\`\`
+
+| espece | nombre |
+| chien | 3 |
+| chat | 2 |
+| lapin | 1 |
+| perruche | 1 |
+
+Une ligne par tas. Sept animaux sont entrés, quatre lignes sont sorties.
+
+## Un tas par mois
+
+\`\`\`sql
+SELECT strftime('%Y-%m', jour) AS mois,
+       COUNT(*)     AS visites,
+       SUM(montant) AS total
+FROM visites
+GROUP BY mois
+ORDER BY mois;
+\`\`\`
+
+| mois | visites | total |
+| 2026-01 | 2 | 207 |
+| 2026-02 | 2 | 288 |
+| 2026-03 | 3 | 232 |
+| 2026-04 | 1 | 110 |
+| 2026-05 | 1 | 180 |
+| 2026-06 | 1 | 62 |
+| 2026-07 | 1 | 130 |
+| 2026-09 | 1 | 95 |
+
+Cherchez août. Il n’est pas là. Personne n’est venu, donc aucun tas, donc aucune ligne. Nous réparerons cela bientôt.
+
+## Deux critères, des tas plus petits
+
+\`\`\`sql
+SELECT famille, prix > 20 AS cher, COUNT(*) AS articles
+FROM articles
+GROUP BY famille, cher
+ORDER BY famille, cher;
+\`\`\`
+
+| famille | cher | articles |
+| hygiène | 0 | 1 |
+| hygiène | 1 | 1 |
+| jeu | 0 | 1 |
+| nourriture | 0 | 1 |
+| nourriture | 1 | 2 |
+
+Un tas par couple « famille et prix élevé ». Plus on ajoute de critères, plus les tas sont nombreux et petits. À la fin, chaque tas contient une seule ligne, et l’on n’a plus rien résumé.
+
+## La règle d’or
+
+**Chaque colonne du \`SELECT\` est soit dans le \`GROUP BY\`, soit dans un agrégat.** Il n’y a pas de troisième place.
+
+| Requête | Juste ? | Pourquoi |
+| \`SELECT espece, COUNT(*) … GROUP BY espece\` | Oui | L’espèce fait les tas |
+| \`SELECT espece, nom … GROUP BY espece\` | Non | Quel nom afficher pour le tas des chiens ? |
+| \`SELECT espece, MIN(nom) … GROUP BY espece\` | Oui | On a choisi un nom : le premier de l’alphabet |
+
+PostgreSQL refuse la deuxième. SQLite en choisit un au hasard, sans prévenir. Le refus est plus honnête.
+
+!attention [Le tas des inconnus] Les vides forment un tas à part. Si vous regroupez par courriel, Ferreira et Nowak se retrouvent ensemble, sous \`NULL\`. Ce n’est pas une personne. C’est « ceux dont on ne sait rien ».
+
+!exemple [Ce que les tas racontent] Par vétérinaire, combien de visites ? La réponse surprend souvent la direction. Mais attention à la conclusion : celui qui fait trois visites par jour opère peut-être des patients très malades. Un tas compte. Il n’explique pas.
+
+\`\`\`sql
+SELECT equipe_id, COUNT(*) AS visites, SUM(montant) AS total
+FROM visites
+GROUP BY equipe_id
+ORDER BY total DESC;
+\`\`\`
+
+| \`equipe_id\` | visites | total |
+| 2 | 4 | 600 |
+| 1 | 5 | 457 |
+| 3 | 3 | 247 |
+
+?! Pour chaque moyen de paiement, donnez le nombre, le total et le plus gros paiement. Quel moyen rapporte le plus ? Quel est le contrôle ?
+> \`\`\`sql
+> SELECT moyen, COUNT(*) AS nombre, SUM(montant) AS total,
+>        MAX(montant) AS plus_gros
+> FROM paiements
+> GROUP BY moyen
+> ORDER BY total DESC;
+> \`\`\`
+> | moyen | nombre | total | \`plus_gros\` |
+> | carte | 6 | 484 | 115 |
+> | virement | 4 | 420 | 130 |
+> | espèces | 2 | 120 | 62 |
+> Les cartes rapportent le plus. Contrôle : 484 + 420 + 120 = 1 024, le total de la table.
+
+? Combien de lignes rend \`GROUP BY espece\` si la table contient 4 espèces et 7 animaux ?
++ 4
+~ 7
+~ 28
+> Une ligne par tas.
+
+= GROUP BY : Partie d’une requête qui réunit les lignes semblables en tas, pour calculer sur chaque tas.
+
+!retenir Un tas, une ligne. Ce qui n’est pas dans le \`GROUP BY\` doit être calculé.
+
+# Garder certains tas | 2
+
+« Quels animaux sont venus au moins deux fois ? » On ne peut le savoir qu’**après** avoir compté. Or \`WHERE\` travaille avant. Il faut un second videur, posté à la sortie des tas : \`HAVING\`.
+
+## Après le comptage
+
+\`\`\`sql
+SELECT animal_id, COUNT(*) AS visites, SUM(montant) AS total
+FROM visites
+GROUP BY animal_id
+HAVING COUNT(*) >= 2
+ORDER BY total DESC;
+\`\`\`
+
+| \`animal_id\` | visites | total |
+| 5 | 3 | 505 |
+| 3 | 3 | 302 |
+| 1 | 3 | 267 |
+
+Trois animaux reviennent souvent. Les trois autres tas, d’une seule visite, sont restés dehors.
+
+## Deux videurs, deux portes
+
+| | \`WHERE\` | \`HAVING\` |
+| Il regarde | Des lignes | Des tas |
+| Il travaille | Avant \`GROUP BY\` | Après \`GROUP BY\` |
+| Il connaît | Les colonnes | Les agrégats |
+| Exemple | \`montant > 70\` | \`SUM(montant) > 70\` |
+
+On peut utiliser les deux. « Sans compter les vaccins, quels animaux ont coûté plus de 200 euros ? »
+
+\`\`\`sql
+SELECT animal_id, SUM(montant) AS total
+FROM visites
+WHERE motif <> 'vaccin'
+GROUP BY animal_id
+HAVING SUM(montant) > 200
+ORDER BY total DESC;
+\`\`\`
+
+| \`animal_id\` | total |
+| 5 | 505 |
+| 3 | 240 |
+| 1 | 205 |
+
+## L’ordre caché
+
+On **écrit** \`SELECT\` en premier. La base le **lit** presque en dernier.
+
+%flux L’ordre de lecture de la base : FROM, je prends la table > WHERE, je jette des lignes > GROUP BY, je fais des tas > HAVING, je jette des tas > SELECT, je calcule et je nomme > ORDER BY, je trie > LIMIT, je coupe
+
+Ce petit train explique presque toutes les erreurs mystérieuses.
+
+- Un alias du \`SELECT\` n’existe pas encore pendant \`WHERE\`. Voilà pourquoi beaucoup de logiciels le refusent.
+- \`COUNT(*)\` n’existe pas pendant \`WHERE\`. D’où le message « misuse of aggregate ».
+- \`ORDER BY\` arrive après \`SELECT\` : lui, il connaît les alias.
+
+Recopiez ce train sur un papier et collez-le sur l’écran. Beaucoup de professionnels l’ont encore.
+
+!attention [Le bon videur au bon endroit] \`HAVING espece = 'chien'\` marche parfois. Mais la base fabrique alors tous les tas, puis jette les chats. Filtrez avec \`WHERE\` tout ce qui peut l’être : moins de lignes, moins de travail.
+
+!exemple [Trouver les doublons] La requête la plus rentable du livre tient en deux lignes : on regroupe par ce qui devrait être unique, et l’on garde les tas de plus d’une ligne.
+
+\`\`\`sql
+SELECT LOWER(TRIM(nom)) AS qui, COUNT(*) AS fois
+FROM import_clients
+GROUP BY qui
+HAVING COUNT(*) > 1;
+\`\`\`
+
+| qui | fois |
+| hansen | 2 |
+| marques | 2 |
+| weis | 2 |
+
+Weis, Marques et Hansen apparaissent deux fois. Est-ce la même personne ? Pas toujours. Nous mènerons l’enquête dans la quatrième partie.
+
+?! Trouvez les jours d’octobre où plus de trois rendez-vous étaient prévus, sans compter les annulés. Donnez aussi les minutes occupées.
+> \`\`\`sql
+> SELECT DATE(debut) AS jour,
+>        COUNT(*) AS rendez_vous,
+>        SUM(minutes) AS minutes
+> FROM rendez_vous
+> WHERE statut <> 'annulé'
+> GROUP BY DATE(debut)
+> HAVING COUNT(*) > 3;
+> \`\`\`
+> | jour | \`rendez_vous\` | minutes |
+> | 2026-10-05 | 4 | 110 |
+> Le statut concerne une ligne : \`WHERE\`. Le nombre concerne un tas : \`HAVING\`.
+
+? « Les communes qui ont plus de deux clients » demande…
++ \`HAVING COUNT(*) > 2\`
+~ \`WHERE COUNT(*) > 2\`
+~ \`ORDER BY 2\`
+> On ne connaît le nombre qu’une fois les tas formés.
+
+= HAVING : Filtre appliqué aux tas, après \`GROUP BY\`.
+
+!retenir \`WHERE\` trie les lignes, \`HAVING\` trie les tas. Et la base lit \`FROM\` d’abord, \`SELECT\` presque à la fin.
+
+# La moyenne de quoi ? | 2
 
 « Combien dépense un client en moyenne ? » Cette petite question a trois réponses différentes. Et toutes sont exactes.
 
-## La moyenne de quoi ?
-
-| Calcul | Résultat | Ce que cela veut dire |
-| Total divisé par le nombre de visites | 1 304 / 12 = 108,67 € | Une visite moyenne |
-| Total divisé par les animaux venus | 1 304 / 6 = 217,33 € | Un animal soigné |
-| Total divisé par tous les animaux | 1 304 / 7 = 186,29 € | Un animal inscrit, même jamais venu |
-
-Plume, la perruche, n’est jamais venue. Faut-il la compter ? Cela dépend de la décision à prendre. Écrivez toujours **le dénominateur** à côté du chiffre.
-
-!attention [Moyenne de moyennes] Bertrange dépense 153,75 euros par visite sur 4 visites, Kehlen 62 euros sur 1 visite. La moyenne des deux communes n’est **pas** la moitié de la somme, soit 107,88 euros. C’est (615 + 62) divisé par 5 visites, soit 135,40 euros. On additionne d’abord, on divise à la fin.
-
-## Un tableau croisé avec CASE
-
-On veut les vaccins et les autres visites, côte à côte, par espèce.
+## Trois dénominateurs
 
 \`\`\`sql
-SELECT a.espece,
-       SUM(CASE WHEN v.motif = 'vaccin'  THEN 1 ELSE 0 END) AS vaccins,
-       SUM(CASE WHEN v.motif <> 'vaccin' THEN 1 ELSE 0 END) AS autres
-FROM visites AS v
-JOIN animaux AS a ON a.id = v.animal_id
-GROUP BY a.espece;
+SELECT ROUND(SUM(montant) / COUNT(*), 2)                  AS par_visite,
+       ROUND(SUM(montant) / COUNT(DISTINCT animal_id), 2) AS par_patient,
+       ROUND(SUM(montant) / (SELECT COUNT(*) FROM animaux), 2) AS par_inscrit
+FROM visites;
 \`\`\`
 
-| espece | vaccins | autres |
-| chat | 1 | 3 |
-| chien | 3 | 4 |
-| lapin | 0 | 1 |
+| \`par_visite\` | \`par_patient\` | \`par_inscrit\` |
+| 108,67 | 217,33 | 186,29 |
 
-Chaque ligne vaut 1 ou 0, puis on additionne. Avec cette astuce, vous savez faire un tableau croisé dynamique… sans tableur.
+| Calcul | Ce que cela veut dire |
+| 1 304 ÷ 12 visites | Une visite moyenne |
+| 1 304 ÷ 6 animaux venus | Un animal soigné |
+| 1 304 ÷ 7 animaux inscrits | Un animal de la base, même jamais venu |
 
-## Le mois qui manque
+Plume, la perruche, n’est jamais venue. Faut-il la compter ? Cela dépend de la décision à prendre. Pour fixer un prix, la première. Pour prévoir l’année avec cent nouveaux inscrits, la troisième. Écrivez toujours **le dénominateur** à côté du chiffre.
 
-Regroupez les visites par mois : vous obtenez huit lignes. Janvier, février, mars, avril, mai, juin, juillet, septembre. Et **août** ? Aucune visite, donc aucun groupe, donc aucune ligne. Un graphique tracé là-dessus relierait juillet à septembre comme si de rien n’était.
+## La moyenne de moyennes
 
-La parade est une petite table \`calendrier\`, avec tous les mois, et un \`LEFT JOIN\` : août revient, avec zéro. Beaucoup d’entreprises gardent une telle table, avec les jours fériés, les vacances et les numéros de semaine. Elle sert tous les jours.
+Bertrange dépense 153,75 euros par visite, sur 4 visites. Kehlen, 62 euros, sur 1 visite. Quelle est la moyenne des deux ?
+
+- Moitié de la somme : (153,75 + 62) ÷ 2 = **107,88**. Faux.
+- Total divisé par les visites : (615 + 62) ÷ 5 = **135,40**. Juste.
+
+La première donne autant de poids à une seule visite qu’à quatre. On additionne d’abord, on divise à la fin.
+
+%barres Deux calculs, deux réponses : Moyenne des moyennes 107,88 € > Vraie moyenne 135,40 €
+
+## La moyenne pondérée
+
+Parfois, on n’a **que** les moyennes, avec leur nombre. On les remet alors à leur poids.
+
+\`\`\`sql
+WITH communes AS (
+  SELECT 'Bertrange' AS commune, 153.75 AS moyenne, 4 AS visites
+  UNION ALL SELECT 'Kehlen', 62, 1
+)
+SELECT SUM(moyenne * visites) / SUM(visites) AS vraie_moyenne
+FROM communes;
+\`\`\`
+
+| \`vraie_moyenne\` |
+| 135,4 |
+
+Chaque moyenne est multipliée par son nombre de visites. On retrouve les totaux, puis on divise.
+
+## Un pourcentage a aussi un dénominateur
+
+« 30 % des clients sont en retard de paiement. » De quels clients ? Tous ceux de la base, ou ceux qui ont eu une facture cette année ? Le premier compte inclut des gens partis depuis cinq ans. Le second est plus dur et plus utile.
+
+!attention [Le petit nombre] « 100 % des lapins ont eu un problème de dents ! » Il y a un lapin. Affichez toujours le nombre à côté du pourcentage, et n’en calculez pas sur moins de trente cas sans le dire.
+
+!scene [La dispute des trois chiffres] Lundi, trois personnes annoncent trois « dépenses moyennes » : 109, 217 et 186 euros. Mme Hoffmann soupire. Lia écrit les trois divisions au tableau. Personne ne s’était trompé. On choisit la deuxième pour tous les rapports, et on l’écrit dans le dictionnaire : « dépense par patient venu dans l’année ».
 
 ?! Calculez de tête : total des visites des chiens et montant moyen. Biscuit : 62, 75, 130. Rex : 145, 95, 62. Tango : 62.
 > Total : 267 pour Biscuit, 302 pour Rex, 62 pour Tango, soit 631 euros.
-> Sept visites : 631 divisé par 7 donne 90,14 euros.
+> Sept visites : 631 ÷ 7 = 90,14 euros.
 > La moyenne des trois moyennes (89, 100,67 et 62) donnerait 83,89 euros. C’est faux : Tango, avec une seule visite, pèserait autant que Rex.
 
-? Pourquoi août n’apparaît-il pas ?
-+ Il n’y a aucune ligne pour ce mois, donc aucun groupe
-~ SQL ne connaît pas le mois d’août
-~ Les dates sont fausses
-> \`GROUP BY\` crée des groupes avec ce qui existe. Il n’invente pas les absents.
+? Deux classes ont 12 et 15 de moyenne, avec 10 et 30 élèves. Quelle est la moyenne générale ?
++ 14,25
+~ 13,5
+~ 27
+> (12 × 10 + 15 × 30) ÷ 40 = 570 ÷ 40.
 
 = Dénominateur : Nombre par lequel on divise. Il change le sens d’une moyenne.
-= Tableau croisé : Tableau où une question se lit en lignes et une autre en colonnes.
-= Table calendrier : Table qui contient toutes les dates, avec leurs informations utiles.
+= Moyenne pondérée : Moyenne où chaque valeur compte selon son importance.
 
 !retenir On additionne d’abord, on divise à la fin, et l’on dit par quoi.
 
-# Marier les tables sans créer de fantômes | 3
+# Tableaux croisés et mois manquants | 2
+
+Votre directrice aime les tableaux avec des lignes **et** des colonnes. SQL n’aime que les lignes. Avec une petite astuce, tout le monde est content.
+
+## Un tableau croisé avec CASE
+
+On veut les paiements par trimestre, une colonne par moyen.
+
+\`\`\`sql
+SELECT 'T' || ((CAST(strftime('%m', jour) AS INTEGER) + 2) / 3) AS trimestre,
+       SUM(CASE WHEN moyen = 'carte'    THEN montant ELSE 0 END) AS carte,
+       SUM(CASE WHEN moyen = 'virement' THEN montant ELSE 0 END) AS virement,
+       SUM(CASE WHEN moyen = 'espèces'  THEN montant ELSE 0 END) AS especes,
+       SUM(montant) AS total
+FROM paiements
+GROUP BY trimestre
+ORDER BY trimestre;
+\`\`\`
+
+| trimestre | carte | virement | especes | total |
+| T1 | 394 | 180 | 58 | 632 |
+| T2 | 90 | 110 | 62 | 262 |
+| T3 | 0 | 130 | 0 | 130 |
+
+Chaque colonne ne garde que son moyen de paiement et met zéro ailleurs. La division entière est ici une amie : mars, 3 + 2 = 5, divisé par 3, donne 1. Avril, 4 + 2 = 6, donne 2.
+
+Vous savez faire un tableau croisé dynamique… sans tableur. Une limite : il faut connaître les colonnes à l’avance. Si un quatrième moyen de paiement apparaît, il se cache dans le total. Voilà pourquoi la colonne « total » est utile : si les trois autres n’en font pas la somme, il manque quelqu’un.
+
+## Le mois qui manque
+
+Regroupez les visites par mois : huit lignes. Janvier, février, mars, avril, mai, juin, juillet, septembre. Un graphique tracé là-dessus relierait juillet à septembre comme si de rien n’était. Août a disparu, sans bruit.
+
+La parade : une liste de **tous** les mois, que l’on marie aux données. Voici un avant-goût de la troisième partie.
+
+\`\`\`sql
+WITH mois(m) AS (VALUES ('2026-06'), ('2026-07'), ('2026-08'), ('2026-09'))
+SELECT m, COUNT(v.id) AS visites, COALESCE(SUM(v.montant), 0) AS total
+FROM mois
+LEFT JOIN visites AS v ON strftime('%Y-%m', v.jour) = m
+GROUP BY m
+ORDER BY m;
+\`\`\`
+
+| m | visites | total |
+| 2026-06 | 1 | 62 |
+| 2026-07 | 1 | 130 |
+| 2026-08 | 0 | 0 |
+| 2026-09 | 1 | 95 |
+
+Août est revenu, avec zéro. Zéro est une information. L’absence n’en est pas une.
+
+## La table calendrier
+
+Beaucoup d’entreprises gardent une table avec tous les jours, préparée pour des années.
+
+| jour | semaine | mois | férié | vacances scolaires |
+| 2026-05-01 | 18 | 2026-05 | oui | non |
+| 2026-05-04 | 19 | 2026-05 | non | non |
+
+Elle répond à des questions que les fonctions de date ne connaissent pas : « ventes des jours ouvrables », « première semaine des vacances », « comparé au même jour de semaine de l’an dernier ». Une après-midi de travail, dix ans de service.
+
+!luxembourg [Vos jours fériés] Le Luxembourg compte onze jours fériés légaux, dont la journée de l’Europe, le 9 mai, et la fête nationale, le 23 juin. Un calendrier copié d’un autre pays sera faux deux fois par an, au moins.
+
+!attention [Zéro ou inconnu ?] Le capteur était en panne en août : le bon mot est « inconnu », pas « zéro ». Remplacer un trou par zéro n’est juste que si l’on est sûr que rien ne s’est passé.
+
+?! Pour chaque jour de la semaine d’octobre, donnez trois colonnes : venus, absents, annulés. Vérifiez le total.
+> \`\`\`sql
+> SELECT DATE(debut) AS jour,
+>        SUM(statut = 'venu')   AS venus,
+>        SUM(statut = 'absent') AS absents,
+>        SUM(statut = 'annulé') AS annules
+> FROM rendez_vous
+> GROUP BY DATE(debut);
+> \`\`\`
+> | jour | venus | absents | annules |
+> | 2026-10-05 | 3 | 1 | 0 |
+> | 2026-10-06 | 2 | 0 | 1 |
+> | 2026-10-07 | 2 | 1 | 0 |
+> | 2026-10-08 | 2 | 1 | 0 |
+> | 2026-10-09 | 1 | 0 | 0 |
+> Contrôle : 10 venus, 3 absents et 1 annulé font 14, comme \`COUNT(*)\`.
+
+? Pourquoi un mois sans vente n’apparaît-il pas dans un \`GROUP BY\` ?
++ Il n’y a aucune ligne pour ce mois, donc aucun tas
+~ SQL ne connaît pas les mois vides
+~ La date est fausse
+> \`GROUP BY\` fait des tas avec ce qui existe. Il n’invente pas les absents.
+
+= Tableau croisé : Tableau où une question se lit en lignes et une autre en colonnes.
+= Table calendrier : Table qui contient toutes les dates, avec leurs informations utiles.
+
+!retenir Un \`CASE\` par colonne, un total pour contrôler, et une table calendrier pour les absents.
+
+# Faire le point : poser des questions | 2
+
+Vous connaissez maintenant les six mots de base. Avec eux, on répond à la moitié des questions d’une entreprise. Vérifions.
+
+## La carte du module
+
+| Besoin | Le mot | Le piège |
+| Choisir des colonnes | \`SELECT\` | L’alias sans signification |
+| Garder des lignes | \`WHERE\` | Les vides disparaissent |
+| Combiner | \`AND\`, \`OR\` | Les parenthèses oubliées |
+| Un mois entier | \`jour >= …\` et \`jour < …\` | \`BETWEEN\` avec des heures |
+| Trier | \`ORDER BY\` | Pas de tri, pas d’ordre |
+| Résumer | \`COUNT\`, \`SUM\`, \`AVG\` | Le dénominateur |
+| Faire des tas | \`GROUP BY\` | Le tas qui n’existe pas |
+| Garder des tas | \`HAVING\` | Le confondre avec \`WHERE\` |
+
+## Huit questions rapides
+
+? Quelle partie est lue en premier par la base ?
++ \`FROM\`
+~ \`SELECT\`
+~ \`ORDER BY\`
+> Il faut une table avant de choisir quoi que ce soit.
+
+? \`COUNT(telephone)\` compte…
++ Les cases remplies
+~ Toutes les lignes
+~ Les téléphones différents
+> Pour les différents, il faut \`COUNT(DISTINCT telephone)\`.
+
+? \`WHERE a = 1 OR a = 2 AND b = 3\` : quelles lignes avec a = 1 sont gardées ?
++ Toutes
+~ Celles où b = 3
+~ Aucune
+> \`AND\` passe d’abord. La condition sur b ne concerne que a = 2.
+
+? \`AVG\` de 4, 8 et \`NULL\` vaut…
++ 6
+~ 4
+~ 12
+> Le vide est ignoré.
+
+? Comment avoir les cinq plus grosses ventes ?
++ \`ORDER BY montant DESC LIMIT 5\`
+~ \`LIMIT 5\`
+~ \`WHERE montant = 5\`
+> Sans tri, on obtient cinq lignes quelconques.
+
+? \`SELECT 3 / 4\` donne 0. Que faire ?
++ Écrire \`3.0 / 4\`
+~ Redémarrer l’ordinateur
+~ Ajouter \`ROUND\`
+> Arrondir zéro donne toujours zéro. Il faut agir avant la division.
+
+? Quel filtre pour « les fournisseurs qui livrent plus de 10 fois » ?
++ \`HAVING COUNT(*) > 10\`
+~ \`WHERE COUNT(*) > 10\`
+~ \`LIMIT 10\`
+> Le nombre concerne un tas.
+
+? Vous ajoutez \`DISTINCT\` et le total change. Que faire ?
++ Chercher d’où venaient les doublons
+~ Garder le plus petit total
+~ Garder le plus grand total
+> \`DISTINCT\` cache le symptôme. Il faut comprendre la cause.
+
+## Un problème complet
+
+?! Mme Hoffmann demande : « Quels motifs, hors vaccins, rapportent plus de 100 euros au total, et combien coûte une visite en moyenne pour chacun ? Du plus rentable au moins rentable. »
+> \`\`\`sql
+> SELECT motif,
+>        COUNT(*)      AS visites,
+>        SUM(montant)  AS total,
+>        ROUND(AVG(montant), 2) AS moyenne
+> FROM visites
+> WHERE motif <> 'vaccin'
+> GROUP BY motif
+> HAVING SUM(montant) > 100
+> ORDER BY total DESC;
+> \`\`\`
+> | motif | visites | total | moyenne |
+> | bilan | 2 | 275 | 137,5 |
+> | boiterie | 2 | 240 | 120 |
+> | détartrage | 1 | 230 | 230 |
+> | estomac | 1 | 130 | 130 |
+> | dents | 1 | 110 | 110 |
+> Le motif « oreille », à 75 euros, reste dehors. Les bilans arrivent en tête, mais avec deux visites seulement : je le dirais à la directrice avant qu’elle ne change ses tarifs.
+> Et j’ajouterais une question : « rapporte » veut-il dire facturé, ou payé ? Ce n’est pas la même table.
+
+!scene [Vendredi soir] « Combien de requêtes as-tu écrites cette semaine ? » demande Weber. Lia réfléchit. « Trente. » « Et combien étaient justes du premier coup ? » « Quatre. Mais j’ai vérifié les trente. »
+
+!retenir Une phrase, six mots, un contrôle. Il est temps de réunir plusieurs tables.
+
+# Marier deux tables | 3
+
+« 2026-01-20, boiterie, animal 3. » Utile pour la base. Pas pour Mme Hoffmann, qui veut lire « Rex ». Le nom est dans une autre table. Il faut les réunir. En SQL, on dit **joindre**.
+
+## Le mariage
+
+\`\`\`sql
+SELECT animaux.nom, visites.jour, visites.motif
+FROM visites
+JOIN animaux ON animaux.id = visites.animal_id
+LIMIT 5;
+\`\`\`
+
+| nom | jour | motif |
+| Biscuit | 2026-01-12 | vaccin |
+| Rex | 2026-01-20 | boiterie |
+| Moka | 2026-02-03 | vaccin |
+| Gribouille | 2026-02-17 | détartrage |
+| Biscuit | 2026-03-09 | oreille |
+
+Lisez : « Prends les visites. Pour chacune, cherche l’animal dont le numéro est égal à \`animal_id\`. Mets les deux côte à côte. » La condition après \`ON\` est presque toujours la même : **la clé étrangère d’un côté, la clé primaire de l’autre.**
+
+## Des surnoms pour respirer
+
+Écrire « visites » dix fois fatigue. On donne une lettre à chaque table.
+
+\`\`\`sql
+SELECT a.nom, a.espece, v.jour, v.montant
+FROM visites AS v
+JOIN animaux AS a ON a.id = v.animal_id
+WHERE a.espece = 'chat'
+ORDER BY v.jour;
+\`\`\`
+
+| nom | espece | jour | montant |
+| Moka | chat | 2026-02-03 | 58 |
+| Gribouille | chat | 2026-02-17 | 230 |
+| Gribouille | chat | 2026-05-05 | 180 |
+| Gribouille | chat | 2026-09-22 | 95 |
+
+\`v.jour\` veut dire « le jour de la table v ». Écrivez toujours la lettre devant la colonne, même quand ce n’est pas obligatoire. Le lecteur sait alors d’où vient chaque chose. Et si les deux tables ont une colonne \`id\`, la base l’exige : sans lettre, elle répond « ambiguous column name ».
+
+## Ce qui se passe vraiment
+
+%flux Une jointure, ligne par ligne : Prendre la première visite > Lire son animal_id > Trouver l’animal qui porte ce numéro > Coller les deux lignes > Passer à la visite suivante
+
+Douze visites entrent. Chacune trouve **un** animal. Douze lignes sortent. Retenez ce raisonnement, il vous protégera : avant de joindre, demandez-vous combien de partenaires chaque ligne va trouver.
+
+| La ligne trouve | Il sort |
+| Un partenaire | Une ligne |
+| Aucun partenaire | Rien : la ligne disparaît |
+| Trois partenaires | Trois lignes |
+
+## Oublier le ON
+
+Que se passe-t-il sans condition ? Chaque visite est mariée avec **chaque** animal.
+
+\`\`\`sql
+SELECT COUNT(*) AS lignes
+FROM visites CROSS JOIN animaux;
+\`\`\`
+
+| lignes |
+| 84 |
+
+Douze fois sept : 84 lignes. Avec un million de clients et dix millions de commandes, vous verrez surtout votre écran se figer. Si un résultat est beaucoup trop long, cherchez un \`ON\` oublié ou trop vague.
+
+!attention [Même nom ne veut pas dire même chose] Marier deux tables sur la colonne « nom » semble marcher. Puis deux clients s’appellent Schmit, et les factures de l’un arrivent chez l’autre. On joint sur des clés, pas sur des ressemblances.
+
+?! Affichez pour chaque visite le nom de la personne qui a soigné l’animal, son métier et le motif, seulement pour les visites de plus de 120 euros.
+> \`\`\`sql
+> SELECT e.nom, e.metier, v.motif, v.montant
+> FROM visites AS v
+> JOIN equipe AS e ON e.id = v.equipe_id
+> WHERE v.montant > 120
+> ORDER BY v.montant DESC;
+> \`\`\`
+> | nom | metier | motif | montant |
+> | Antunes | vétérinaire | détartrage | 230 |
+> | Hoffmann | vétérinaire | bilan | 180 |
+> | Antunes | vétérinaire | boiterie | 145 |
+> | Antunes | vétérinaire | estomac | 130 |
+> La clé étrangère est \`equipe_id\`, dans la table des visites.
+
+? Une ligne de gauche trouve trois partenaires à droite. Combien de lignes sortent ?
++ Trois
+~ Une
+~ Zéro
+> Elle est recopiée trois fois, une par partenaire.
+
+= Jointure : Réunion de deux tables, ligne par ligne, selon une condition.
+
+!retenir La clé étrangère d’un côté, la clé primaire de l’autre. Et avant de marier, on compte les partenaires.
+
+# Suivre le fil sur quatre tables | 3
+
+Dans la première partie, il fallait quatre requêtes pour savoir comment Ferreira avait payé. Une seule suffit maintenant.
+
+## Une jointure après l’autre
+
+\`\`\`sql
+SELECT p.nom AS maitre, a.nom AS animal, v.motif, v.montant
+FROM visites       AS v
+JOIN animaux       AS a ON a.id = v.animal_id
+JOIN proprietaires AS p ON p.id = a.proprietaire_id
+WHERE p.nom = 'Schneider';
+\`\`\`
+
+| maitre | animal | motif | montant |
+| Schneider | Gribouille | détartrage | 230 |
+| Schneider | Noisette | dents | 110 |
+| Schneider | Gribouille | bilan | 180 |
+| Schneider | Gribouille | bilan | 95 |
+
+La base marie d’abord visites et animaux. Elle obtient une table un peu plus large. Puis elle marie ce résultat avec les propriétaires. On peut continuer ainsi très loin. Chaque \`JOIN\` ajoute un wagon.
+
+## Trouver son chemin
+
+Avant d’écrire, posez le doigt sur le plan et suivez les fils.
+
+%flux Du maître au soin : proprietaires > animaux > visites > lignes_visite > soins
+
+« Quels soins ont reçus les animaux de Mamer ? » On part d’un bout, on arrive à l’autre, sans sauter de table. On ne peut pas passer directement de \`animaux\` à \`soins\` : aucun fil ne les relie.
+
+\`\`\`sql
+SELECT a.nom AS animal, s.libelle AS soin, SUM(l.prix_facture) AS total
+FROM proprietaires AS p
+JOIN animaux       AS a ON a.proprietaire_id = p.id
+JOIN visites       AS v ON v.animal_id = a.id
+JOIN lignes_visite AS l ON l.visite_id = v.id
+JOIN soins         AS s ON s.id = l.soin_id
+WHERE p.commune = 'Mamer'
+GROUP BY a.nom, s.libelle
+ORDER BY a.nom, total DESC;
+\`\`\`
+
+| animal | soin | total |
+| Biscuit | Consultation | 126 |
+| Biscuit | Radio | 60 |
+| Biscuit | Bandage | 33 |
+| Biscuit | Vermifuge | 28 |
+| Biscuit | Vaccin annuel | 20 |
+| Moka | Consultation | 42 |
+| Moka | Vaccin annuel | 16 |
+
+Cinq tables, une question. Remarquez la mise en page : un \`JOIN\` par ligne, les \`ON\` alignés. On relit la requête comme une liste.
+
+## Compter après avoir marié
+
+Combien de visites par commune, et pour quel montant ?
+
+\`\`\`sql
+SELECT p.commune, COUNT(*) AS visites, SUM(v.montant) AS total
+FROM visites       AS v
+JOIN animaux       AS a ON a.id = v.animal_id
+JOIN proprietaires AS p ON p.id = a.proprietaire_id
+GROUP BY p.commune
+ORDER BY total DESC;
+\`\`\`
+
+| commune | visites | total |
+| Bertrange | 4 | 615 |
+| Mamer | 4 | 325 |
+| Pétange | 3 | 302 |
+| Kehlen | 1 | 62 |
+
+Contrôle : 615 + 325 + 302 + 62 = 1 304. C’est bien le total de la table des visites. **Un total qui ne bouge pas après une jointure est une bonne nouvelle.** S’il a changé, un fantôme est entré, et nous irons bientôt le chasser.
+
+## Une habitude de professionnel
+
+Construisez la requête table par table, et comptez à chaque étape.
+
+| Étape | Tables | Lignes attendues |
+| 1 | visites | 12 |
+| 2 | avec animaux | 12, car une visite a un animal |
+| 3 | avec proprietaires | 12, car un animal a un maître |
+| 4 | avec \`lignes_visite\` | 27, car une visite a plusieurs soins |
+
+À l’étape 4, le nombre change. C’est normal, et prévu. Mais attention : à partir d’ici, additionner \`v.montant\` serait faux. Chaque visite est là plusieurs fois.
+
+!scene [Le fil manquant] Weber veut les articles achetés par chaque client. Lia pose le doigt sur le plan. « D’\`articles\`, je vais à \`mouvements\`. Et de \`mouvements\`, je vais… nulle part. » On enregistre ce qui sort du stock, pas à qui. « La requête est impossible », dit-elle. « Ce n’est pas SQL qui manque, c’est une colonne. »
+
+?! Quels vétérinaires ont soigné des animaux de Bertrange ? Donnez le nom et le nombre de visites.
+> \`\`\`sql
+> SELECT e.nom, COUNT(*) AS visites
+> FROM proprietaires AS p
+> JOIN animaux AS a ON a.proprietaire_id = p.id
+> JOIN visites AS v ON v.animal_id = a.id
+> JOIN equipe  AS e ON e.id = v.equipe_id
+> WHERE p.commune = 'Bertrange'
+> GROUP BY e.nom
+> ORDER BY visites DESC, e.nom;
+> \`\`\`
+> | nom | visites |
+> | Hoffmann | 2 |
+> | Antunes | 1 |
+> | Klein | 1 |
+> Quatre visites en tout, comme prévu : trois pour Gribouille, une pour Noisette.
+
+? Le total des montants augmente après une jointure. Que faut-il soupçonner ?
++ Des lignes recopiées
+~ Une bonne semaine
+~ Un problème de réseau
+> Une ligne qui trouve plusieurs partenaires est comptée plusieurs fois.
+
+!retenir On suit les fils sans sauter de table, un \`JOIN\` par ligne, et l’on compte à chaque étape.
+
+# Voir les absents | 3
+
+Plume n’est jamais venue. Dans toutes nos jointures, elle n’existe pas. Une jointure ordinaire ne montre que ceux qui ont trouvé un partenaire. Or, en affaires, les absents intéressent beaucoup : le client qui ne commande plus, l’article qui ne se vend pas, l’élève sans note.
+
+## Garder tout le côté gauche
+
+\`\`\`sql
+SELECT a.nom, v.jour, v.motif
+FROM animaux AS a
+LEFT JOIN visites AS v ON v.animal_id = a.id
+WHERE a.id IN (4, 6, 7);
+\`\`\`
+
+| nom | jour | motif |
+| Plume | NULL | NULL |
+| Noisette | 2026-04-14 | dents |
+| Tango | 2026-03-23 | vaccin |
+
+\`LEFT JOIN\` dit : « Garde **tous** les animaux, même seuls. » Plume apparaît. À la place de la visite, il y a \`NULL\` : on n’a rien trouvé.
+
+La table de **gauche** est celle qui est écrite avant \`LEFT JOIN\`. L’ordre compte. Mettez à gauche ce que vous voulez voir en entier.
+
+## Compter sans mentir
+
+\`\`\`sql
+SELECT a.nom,
+       COUNT(*)    AS lignes,
+       COUNT(v.id) AS visites
+FROM animaux AS a
+LEFT JOIN visites AS v ON v.animal_id = a.id
+GROUP BY a.id
+ORDER BY visites DESC, a.nom;
+\`\`\`
+
+| nom | lignes | visites |
+| Biscuit | 3 | 3 |
+| Gribouille | 3 | 3 |
+| Rex | 3 | 3 |
+| Moka | 1 | 1 |
+| Noisette | 1 | 1 |
+| Tango | 1 | 1 |
+| Plume | 1 | 0 |
+
+Regardez la dernière ligne. \`COUNT(*)\` donne 1 pour Plume : il y a bien une ligne, même vide. \`COUNT(v.id)\` donne 0 : aucune visite. Après un \`LEFT JOIN\`, on compte **une colonne de droite**, jamais l’étoile.
+
+## Ne garder que les absents
+
+\`\`\`sql
+SELECT a.nom, a.espece
+FROM animaux AS a
+LEFT JOIN visites AS v ON v.animal_id = a.id
+WHERE v.id IS NULL;
+\`\`\`
+
+| nom | espece |
+| Plume | perruche |
+
+La recette tient en trois mots : gauche, vide, garder. On marie tout le monde, puis on ne garde que ceux qui sont restés seuls. Vous l’utiliserez chaque mois.
+
+| Question de l’entreprise | À gauche | À droite, puis \`IS NULL\` |
+| Clients qui n’ont rien acheté cette année | clients | commandes de l’année |
+| Factures jamais payées | factures | paiements |
+| Salariés sans évaluation | salariés | évaluations |
+| Produits jamais vendus | produits | ventes |
+
+## Le total des absents
+
+\`SUM\` d’un groupe vide donne \`NULL\`, pas zéro. On finit donc souvent par un \`COALESCE\`.
+
+\`\`\`sql
+SELECT s.libelle, COALESCE(SUM(l.prix_facture), 0) AS facture
+FROM soins AS s
+LEFT JOIN lignes_visite AS l ON l.soin_id = s.id
+GROUP BY s.id
+ORDER BY facture DESC;
+\`\`\`
+
+| libelle | facture |
+| Consultation | 504 |
+| Radio | 201 |
+| Détartrage | 188 |
+| Bandage | 131 |
+| Prise de sang | 108 |
+| Vaccin annuel | 76 |
+| Taille des dents | 68 |
+| Vermifuge | 28 |
+| Anesthésie | 0 |
+
+L’anesthésie n’a jamais été facturée. Est-ce qu’on ne la fait pas… ou est-ce qu’on oublie de la facturer ? Un détartrage de chat sans anesthésie, vraiment ? Lia note la question. Les absents posent souvent les meilleures.
+
+!attention [Le LEFT de trop] Certains mettent \`LEFT JOIN\` partout, « pour ne rien perdre ». La requête devient plus lente et cache des erreurs : des vides apparaissent, et personne ne sait s’ils sont normaux. Choisissez : ai-je besoin de voir les absents, oui ou non ?
+
+?! Listez les six personnes de l’équipe avec leur nombre de visites, y compris celles qui n’en ont pas.
+> \`\`\`sql
+> SELECT e.nom, e.metier, COUNT(v.id) AS visites
+> FROM equipe AS e
+> LEFT JOIN visites AS v ON v.equipe_id = e.id
+> GROUP BY e.id
+> ORDER BY visites DESC, e.nom;
+> \`\`\`
+> | nom | metier | visites |
+> | Hoffmann | vétérinaire | 5 |
+> | Antunes | vétérinaire | 4 |
+> | Klein | vétérinaire | 3 |
+> | Meyer | assistant | 0 |
+> | Rossi | assistante | 0 |
+> | Weber | accueil | 0 |
+> Meyer, Rossi et Weber ont zéro visite. C’est normal : ils ne sont pas vétérinaires. Avec un \`JOIN\` simple, on les aurait oubliés dans la liste.
+
+? Après un \`LEFT JOIN\`, comment compter correctement ?
++ \`COUNT\` d’une colonne de la table de droite
+~ \`COUNT(*)\`
+~ \`SUM(1)\`
+> L’étoile compte aussi la ligne vide des absents.
+
+= LEFT JOIN : Jointure qui garde toutes les lignes de la table de gauche, même sans partenaire.
+
+!retenir À gauche, ceux que l’on veut tous voir. On compte une colonne de droite. Et \`IS NULL\` montre les absents.
+
+# Le filtre qui efface les absents | 3
+
+Voici l’erreur la plus discrète de ce livre. La requête marche. Le résultat est joli. Et trois clients ont disparu.
+
+## La scène du crime
+
+« Pour chaque animal, le total des visites du second semestre, zéro s’il n’y en a pas. »
+
+\`\`\`sql
+-- Le piège : le filtre est au mauvais endroit
+SELECT a.nom, COALESCE(SUM(v.montant), 0) AS total
+FROM animaux AS a
+LEFT JOIN visites AS v ON v.animal_id = a.id
+WHERE v.jour >= '2026-07-01'
+GROUP BY a.id;
+\`\`\`
+
+| nom | total |
+| Biscuit | 130 |
+| Gribouille | 95 |
+
+Deux animaux. Où sont les cinq autres ? Le \`LEFT JOIN\` les avait gardés, avec des vides. Puis \`WHERE\` a demandé : « Le jour est-il après le 1er juillet ? » Pour un vide, la réponse est « je ne sais pas ». Dehors ! Le videur a jeté tous les absents que l’on venait d’inviter.
+
+## La réparation
+
+Le filtre sur la table de **droite** va dans le \`ON\`.
+
+\`\`\`sql
+SELECT a.nom, COALESCE(SUM(v.montant), 0) AS total
+FROM animaux AS a
+LEFT JOIN visites AS v ON v.animal_id = a.id
+                      AND v.jour >= '2026-07-01'
+GROUP BY a.id
+ORDER BY total DESC, a.nom;
+\`\`\`
+
+| nom | total |
+| Biscuit | 130 |
+| Gribouille | 95 |
+| Moka | 0 |
+| Noisette | 0 |
+| Plume | 0 |
+| Rex | 0 |
+| Tango | 0 |
+
+Sept animaux. La phrase a changé de sens : « Marie chaque animal avec ses visites **du second semestre**. S’il n’y en a pas, garde-le quand même. »
+
+## La règle à retenir
+
+| Le filtre porte sur | On l’écrit dans |
+| La table de gauche | \`WHERE\` |
+| La table de droite | \`ON\` |
+| L’absence elle-même, avec \`IS NULL\` | \`WHERE\` |
+
+Un test simple. Votre \`WHERE\` parle d’une colonne de droite, sans dire \`IS NULL\` ? Alors votre \`LEFT JOIN\` est devenu un \`JOIN\` ordinaire. Autant l’écrire ainsi, si c’est ce que vous vouliez.
+
+%flux Dans quel ordre la base travaille : Elle cherche les partenaires avec ON > Elle ajoute les absents, avec des vides > Elle applique WHERE > Elle fait les tas
+
+## Une chaîne de LEFT JOIN
+
+Le même piège se cache dans les chaînes. Si vous écrivez \`LEFT JOIN\` puis \`JOIN\`, la seconde jointure demande un partenaire à une ligne vide, ne le trouve pas, et jette la ligne.
+
+\`\`\`sql
+SELECT a.nom, e.nom AS soignant
+FROM animaux AS a
+LEFT JOIN visites AS v ON v.animal_id = a.id
+LEFT JOIN equipe  AS e ON e.id = v.equipe_id
+WHERE a.id IN (4, 7);
+\`\`\`
+
+| nom | soignant |
+| Plume | NULL |
+| Tango | Klein |
+
+Une fois que l’on est « à gauche », on y reste jusqu’au bout de la chaîne.
+
+!exemple [Le rapport des cent magasins] Une enseigne reçoit chaque matin « les ventes d’hier par magasin ». Un filtre sur la date était dans le \`WHERE\`. Les magasins sans vente n’apparaissaient pas. Un matin, un magasin fermé par une inondation manquait dans la liste. Personne ne l’a remarqué avant le jeudi. Un zéro aurait crié. Une absence se tait.
+
+?! On veut chaque article du stock avec les quantités **vendues** (les mouvements négatifs) depuis le 1er octobre, et 0 si rien n’est sorti.
+> \`\`\`sql
+> SELECT a.nom, COALESCE(-SUM(m.quantite), 0) AS sorties
+> FROM articles AS a
+> LEFT JOIN mouvements AS m ON m.article_id = a.id
+>                          AND m.quantite < 0
+>                          AND m.jour >= '2026-10-01'
+> GROUP BY a.id
+> ORDER BY sorties DESC, a.nom;
+> \`\`\`
+> | nom | sorties |
+> | Collier antipuces | 17 |
+> | Croquettes chien 10 kg | 10 |
+> | Shampoing doux | 2 |
+> | Balle à lancer | 0 |
+> | Croquettes chat 4 kg | 0 |
+> | Foin 2 kg | 0 |
+> Les deux conditions portent sur la table de droite : elles vont dans le \`ON\`. On change le signe pour afficher des sorties positives.
+
+? \`WHERE v.jour > …\` après un \`LEFT JOIN visites AS v\` a pour effet…
++ De supprimer les lignes sans visite
+~ D’accélérer la requête
+~ De trier les visites
+> Le jour des absents est vide, donc la condition n’est jamais vraie pour eux.
+
+!retenir Filtre sur la droite, dans le \`ON\`. Un zéro crie, une absence se tait.
+
+# Le fantôme des totaux | 3
 
 Les jointures sont le cœur de SQL. Elles sont aussi l’endroit où naissent les plus beaux mensonges.
 
-## Quatre mariages
-
-| Jointure | Qui est invité ? | Exemple |
-| \`INNER JOIN\` | Ceux qui ont un partenaire des deux côtés | Les animaux venus au moins une fois |
-| \`LEFT JOIN\` | Tout le côté gauche, seul s’il le faut | Tous les animaux, même Plume |
-| \`FULL JOIN\` | Tout le monde, des deux côtés | Rapprocher deux listes qui devraient être égales |
-| \`CROSS JOIN\` | Chacun avec chacun | Toutes les boutiques pour tous les jours du mois |
-
-\`RIGHT JOIN\` existe aussi. C’est un \`LEFT JOIN\` lu dans l’autre sens. Presque personne ne l’utilise : on préfère changer l’ordre des tables.
-
-## Le fantôme des totaux
+## Deux euros pour le prix d’un
 
 La directrice demande : « Combien avons-nous facturé, et combien est payé ? » Un collègue pressé écrit :
 
 \`\`\`sql
--- FAUX : ne pas recopier
+-- FAUX : à ne pas recopier
 SELECT SUM(v.montant) AS facture, SUM(p.montant) AS paye
 FROM visites AS v
 JOIN paiements AS p ON p.visite_id = v.id;
 \`\`\`
 
-Résultat : 1 489 euros facturés. Or la table des visites, seule, dit 1 304. D’où viennent 185 euros de trop ?
+| facture | paye |
+| 1489 | 1024 |
+
+1 489 euros facturés ! Or la table des visites, seule, dit 1 304. D’où viennent 185 euros de trop ?
 
 1. La visite 2, à 145 euros, a été payée en deux fois. Elle apparaît **deux fois** : 145 de trop.
 2. La visite 4, à 230 euros, aussi : 230 de trop.
 3. Les visites 6 et 12, de 95 euros chacune, n’ont aucun paiement. Elles ont **disparu** : 190 de moins.
 
-145 plus 230 moins 190 font bien 185. Le résultat mélange deux erreurs opposées, et semble presque normal.
+145 plus 230 moins 190 font bien 185. Le résultat mélange deux erreurs opposées, et semble presque normal. C’est ce qui le rend dangereux. Un total absurde se remarque. Un total faux de 14 % passe en réunion.
 
 ## La bonne méthode : résumer d’abord
 
@@ -50469,21 +53614,48 @@ WHERE v.montant > COALESCE(p.paye, 0);
 
 Facturé : 1 304. Payé : 1 024. Reste : 280. Les trois lignes font bien 280. Quand deux chemins donnent le même nombre, on peut dormir.
 
-## La table qui se marie avec elle-même
+\`WITH\` prépare une petite table provisoire, avec un nom. Un chapitre entier l’attend. Ici, retenez le geste : **une ligne par clé de chaque côté, puis on marie.**
 
-« Quels animaux vivent dans la même maison ? » On prend la table \`animaux\` deux fois, sous deux noms.
+## Le détecteur de fantômes
+
+Avant toute jointure suivie d’une somme, posez cette question à la table de droite : « La clé apparaît-elle plusieurs fois ? »
 
 \`\`\`sql
-SELECT x.nom, y.nom
-FROM animaux AS x
-JOIN animaux AS y ON x.proprietaire_id = y.proprietaire_id
-                 AND x.id < y.id;
+SELECT visite_id, COUNT(*) AS paiements
+FROM paiements
+GROUP BY visite_id
+HAVING COUNT(*) > 1;
 \`\`\`
 
-On trouve Biscuit et Moka, Gribouille et Noisette. La condition \`x.id < y.id\` évite deux bêtises : marier Biscuit avec lui-même, et afficher chaque couple deux fois.
+| \`visite_id\` | paiements |
+| 2 | 2 |
+| 4 | 2 |
+
+Deux visites. Donc danger. Si cette requête ne rend rien, la jointure est sûre : personne ne sera recopié.
+
+## Deux enfants, un parent
+
+Le pire cas : une table marie **deux** tables qui ont chacune plusieurs lignes. Une visite a trois soins et deux paiements. On joint les deux : 3 × 2 = 6 lignes.
+
+\`\`\`sql
+SELECT v.id, COUNT(*) AS lignes
+FROM visites AS v
+JOIN lignes_visite AS l ON l.visite_id = v.id
+JOIN paiements     AS p ON p.visite_id = v.id
+WHERE v.id IN (2, 4)
+GROUP BY v.id;
+\`\`\`
+
+| id | lignes |
+| 2 | 6 |
+| 4 | 4 |
+
+Pour la visite 2, les soins sont multipliés par deux, et les paiements par trois. La solution est toujours la même : résumer chaque enfant dans son coin, puis réunir les résumés.
+
+!attention [DISTINCT ne chasse pas les fantômes] \`SUM(DISTINCT v.montant)\` enlève les répétitions… et aussi les **vrais** montants égaux. Trois vaccins à 62 euros n’en feraient plus qu’un. Le remède serait pire que le mal.
 
 ?! Une boutique a 3 commandes et 2 livraisons pour le même client. On joint le client, ses commandes et ses livraisons. Combien de lignes obtient-on, et que devient le total des commandes ?
-> 3 fois 2, soit 6 lignes. Chaque commande apparaît deux fois.
+> 3 × 2 = 6 lignes. Chaque commande apparaît deux fois.
 > Le total des commandes est multiplié par deux, et celui des livraisons par trois.
 > La solution : résumer les commandes par client, résumer les livraisons par client, puis joindre les deux résumés, qui ont chacun une seule ligne par client.
 
@@ -50491,139 +53663,1733 @@ On trouve Biscuit et Moka, Gribouille et Noisette. La condition \`x.id < y.id\` 
 + Ramener chaque table à une ligne par clé avant de joindre
 ~ Ajouter \`DISTINCT\` partout
 ~ Diviser le total par deux
-> \`DISTINCT\` cache le problème et peut effacer de vrais doublons, comme deux paiements du même montant.
+> \`DISTINCT\` cache le problème et peut effacer de vraies lignes.
 
 = Jointure multiplicatrice : Jointure où une ligne trouve plusieurs partenaires et gonfle les totaux.
-= Autojointure : Jointure d’une table avec elle-même, sous deux noms.
 
 !retenir Avant de marier, comptez les partenaires. Une ligne par clé de chaque côté, ou les totaux mentent.
+
+# Une table qui se marie avec elle-même | 3
+
+« Quels animaux vivent dans la même maison ? » Les deux noms sont dans **la même** table. Pas de problème : on la prend deux fois, sous deux surnoms. Comme un acteur qui joue les jumeaux.
+
+## Les colocataires
+
+\`\`\`sql
+SELECT x.nom AS premier, y.nom AS second
+FROM animaux AS x
+JOIN animaux AS y ON x.proprietaire_id = y.proprietaire_id
+                 AND x.id < y.id;
+\`\`\`
+
+| premier | second |
+| Biscuit | Moka |
+| Gribouille | Noisette |
+
+La condition \`x.id < y.id\` évite deux bêtises : marier Biscuit avec lui-même, et afficher chaque couple deux fois. Enlevez-la dans la fenêtre d’essai : onze lignes au lieu de deux.
+
+## Qui est le chef de qui ?
+
+Dans la table de l’équipe, \`chef_id\` pointe vers… l’équipe. Une clé étrangère peut viser sa propre table.
+
+\`\`\`sql
+SELECT e.nom, e.metier, c.nom AS chef
+FROM equipe AS e
+LEFT JOIN equipe AS c ON c.id = e.chef_id
+ORDER BY e.id;
+\`\`\`
+
+| nom | metier | chef |
+| Hoffmann | vétérinaire | NULL |
+| Antunes | vétérinaire | Hoffmann |
+| Klein | vétérinaire | Hoffmann |
+| Meyer | assistant | Antunes |
+| Rossi | assistante | Klein |
+| Weber | accueil | Hoffmann |
+
+\`LEFT JOIN\` est important : Mme Hoffmann n’a pas de chef. Avec un \`JOIN\` simple, la directrice disparaîtrait de la liste du personnel. Fâcheux.
+
+## Comparer deux dates de la même table
+
+« Quels animaux sont revenus moins de 60 jours après une visite ? » On compare chaque visite avec les visites suivantes du même animal.
+
+\`\`\`sql
+SELECT a.nom, v1.jour AS visite, v2.jour AS retour,
+       CAST(julianday(v2.jour) - julianday(v1.jour) AS INTEGER) AS jours
+FROM visites AS v1
+JOIN visites AS v2 ON v2.animal_id = v1.animal_id
+                  AND v2.jour > v1.jour
+JOIN animaux AS a ON a.id = v1.animal_id
+WHERE julianday(v2.jour) - julianday(v1.jour) < 60;
+\`\`\`
+
+| nom | visite | retour | jours |
+| Biscuit | 2026-01-12 | 2026-03-09 | 56 |
+| Rex | 2026-01-20 | 2026-03-16 | 55 |
+
+Deux retours rapides. Celui de Rex pour la même boiterie mérite un coup de téléphone. Une condition de jointure n’est donc pas forcément une égalité : « plus grand que » marche aussi.
+
+## Chercher des jumeaux
+
+L’autojointure trouve aussi les doublons à la main : même nom nettoyé, numéro de ligne différent.
+
+\`\`\`sql
+SELECT x.ligne AS l1, y.ligne AS l2,
+       x.commune AS c1, y.commune AS c2
+FROM import_clients AS x
+JOIN import_clients AS y ON LOWER(TRIM(x.nom)) = LOWER(TRIM(y.nom))
+                        AND x.ligne < y.ligne;
+\`\`\`
+
+| l1 | l2 | c1 | c2 |
+| 1 | 2 | Mersch | mersch |
+| 4 | 10 | PETANGE | Pétange |
+| 5 | 6 | Pétange | Mersch |
+
+Les deux Hansen n’habitent pas la même commune : sans doute deux personnes. On ne supprime rien sans regarder.
+
+!exemple [Les vols avec escale] Une table contient des vols : départ, arrivée, heure. Pour trouver un voyage avec une escale, on marie la table avec elle-même : l’arrivée du premier vol est le départ du second, et l’heure du second est plus tardive. Tous les sites de voyage font cela, plusieurs fois par seconde.
+
+!attention [Le nombre explose vite] Comparer chaque ligne avec toutes les autres : pour 100 000 clients, cela fait 5 milliards de couples. Ajoutez toujours une condition d’égalité, comme la même commune ou la même première lettre, pour réduire le travail.
+
+?! Trouvez les personnes de l’équipe entrées **avant** leur chef.
+> \`\`\`sql
+> SELECT e.nom, e.entree, c.nom AS chef, c.entree AS entree_chef
+> FROM equipe AS e
+> JOIN equipe AS c ON c.id = e.chef_id
+> WHERE e.entree < c.entree;
+> \`\`\`
+> La requête ne rend aucune ligne : tout le monde est arrivé après son chef. Une réponse vide est une réponse. Vérifiez-la quand même : changez \`<\` en \`>\`, et cinq personnes apparaissent.
+
+? Pourquoi écrire \`x.id < y.id\` ?
++ Pour éviter les couples en double et le couple avec soi-même
+~ Pour trier les noms
+~ Pour aller plus vite seulement
+> « Biscuit et Moka » suffit. « Moka et Biscuit » dirait la même chose.
+
+= Autojointure : Jointure d’une table avec elle-même, sous deux noms.
+
+!retenir Deux surnoms, une seule table, et une condition pour ne pas se marier avec soi-même.
+
+# Tout le monde avec tout le monde | 3
+
+Il existe d’autres mariages, plus rares. Ils rendent service deux fois par an, mais ces deux fois-là, rien ne les remplace.
+
+## La carte des mariages
+
+| Jointure | Qui est gardé ? | Exemple |
+| \`JOIN\` | Ceux qui ont un partenaire | Les visites avec leur animal |
+| \`LEFT JOIN\` | Tout le côté gauche | Tous les animaux, même Plume |
+| \`RIGHT JOIN\` | Tout le côté droit | Presque jamais utilisé |
+| \`FULL JOIN\` | Tout le monde, des deux côtés | Rapprocher deux listes |
+| \`CROSS JOIN\` | Chacun avec chacun | Toutes les boutiques, tous les jours |
+
+\`RIGHT JOIN\` est un \`LEFT JOIN\` lu dans l’autre sens. On préfère changer l’ordre des tables.
+
+## Rapprocher deux listes
+
+La banque donne ses virements. Votre base a les siens. Ils devraient être égaux. Un \`FULL JOIN\` montre ce qui manque de chaque côté.
+
+\`\`\`sql
+WITH banque(ref, montant) AS (
+  VALUES ('V-3', 65), ('V-6', 115), ('V-9', 110), ('V-40', 75)
+), nous AS (
+  SELECT 'V-' || id AS ref, montant
+  FROM paiements WHERE moyen = 'virement'
+)
+SELECT COALESCE(b.ref, n.ref) AS ref,
+       b.montant AS banque, n.montant AS nous
+FROM banque AS b
+FULL JOIN nous AS n ON n.ref = b.ref
+WHERE b.montant IS NULL OR n.montant IS NULL
+   OR b.montant <> n.montant;
+\`\`\`
+
+| ref | banque | nous |
+| V-40 | 75 | NULL |
+| V-12 | NULL | 130 |
+
+La banque a reçu 75 euros que personne n’attendait. Et le virement 12, de 130 euros, n’est pas arrivé. Deux appels à faire. Tous les comptables du monde connaissent ce travail : le rapprochement bancaire. Souvent à la main, avec une règle et un crayon.
+
+## Fabriquer une grille complète
+
+« Une case pour chaque vétérinaire et chaque jour de la semaine, même vide. » \`CROSS JOIN\` fabrique toutes les cases. \`LEFT JOIN\` les remplit.
+
+\`\`\`sql
+WITH jours(jour) AS (VALUES ('2026-01-12'), ('2026-01-20'))
+SELECT e.nom, j.jour, COUNT(v.id) AS visites
+FROM equipe AS e
+CROSS JOIN jours AS j
+LEFT JOIN visites AS v ON v.equipe_id = e.id AND v.jour = j.jour
+WHERE e.metier = 'vétérinaire'
+GROUP BY e.id, j.jour
+ORDER BY j.jour, e.nom;
+\`\`\`
+
+| nom | jour | visites |
+| Antunes | 2026-01-12 | 0 |
+| Hoffmann | 2026-01-12 | 1 |
+| Klein | 2026-01-12 | 0 |
+| Antunes | 2026-01-20 | 1 |
+| Hoffmann | 2026-01-20 | 0 |
+| Klein | 2026-01-20 | 0 |
+
+Trois personnes, deux jours, six cases. Un tableau de planning, un calendrier de ventes, un relevé de présence : toujours cette recette. **On fabrique la grille, puis on pose les données dessus.**
+
+%flux Une grille sans trou : Lister les lignes voulues > Lister les colonnes voulues > Croiser tout avec tout > Poser les vraies données > Remplacer les vides par zéro
+
+!attention [Le croisement qui déborde] 500 boutiques, 365 jours, 2 000 produits : 365 millions de cases. Fabriquez seulement la grille utile : les produits **vendus dans** la boutique, les jours **d’ouverture**.
+
+!exemple [Le menu du restaurant] Trois entrées, cinq plats, quatre desserts. Combien de menus ? \`CROSS JOIN\` répond : 60. Il sert aussi à préparer des jeux d’essai, toutes les tailles et toutes les couleurs d’un tee-shirt par exemple.
+
+?! Vous avez la liste des élèves et la liste des matières. Certains élèves n’ont pas de note dans certaines matières. Décrivez la requête qui trouve toutes les notes manquantes.
+> On croise élèves et matières avec \`CROSS JOIN\` : une case par élève et par matière.
+> On ajoute les notes avec \`LEFT JOIN\`, sur l’élève **et** la matière.
+> On garde \`WHERE note.id IS NULL\`.
+> Avec 25 élèves et 10 matières, on attend 250 cases. S’il y a 243 notes, la requête doit rendre 7 lignes.
+
+? Quel mariage montre ce qui manque des **deux** côtés ?
++ \`FULL JOIN\`
+~ \`JOIN\`
+~ \`CROSS JOIN\`
+> Il garde tout le monde et met des vides là où il manque un partenaire.
+
+= FULL JOIN : Jointure qui garde toutes les lignes des deux tables.
+= CROSS JOIN : Croisement de chaque ligne de gauche avec chaque ligne de droite.
+= Rapprochement : Comparaison de deux listes qui devraient être égales, pour trouver les écarts.
+
+!retenir \`FULL JOIN\` compare deux listes. \`CROSS JOIN\` fabrique une grille. Le reste du temps, \`JOIN\` et \`LEFT JOIN\` suffisent.
+
+# Empiler au lieu de marier | 3
+
+Une jointure met des tables **côte à côte**. Parfois, on veut les poser **l’une sur l’autre** : les clients de 2025 et ceux de 2026, les entrées et les sorties. On les empile avec \`UNION\`.
+
+## Une seule histoire
+
+L’animal 3 a des visites et des rendez-vous. Racontons sa vie dans l’ordre.
+
+\`\`\`sql
+SELECT jour, 'visite' AS quoi, motif AS detail
+FROM visites WHERE animal_id = 3
+UNION ALL
+SELECT DATE(debut), 'rendez-vous', statut
+FROM rendez_vous WHERE animal_id = 3
+ORDER BY jour;
+\`\`\`
+
+| jour | quoi | detail |
+| 2026-01-20 | visite | boiterie |
+| 2026-03-16 | visite | boiterie |
+| 2026-06-02 | visite | vaccin |
+| 2026-10-05 | rendez-vous | venu |
+| 2026-10-07 | rendez-vous | absent |
+| 2026-10-08 | rendez-vous | venu |
+
+Trois règles : le même **nombre** de colonnes, dans le même **ordre**, avec des types qui vont ensemble. Les titres viennent de la première requête. Et \`ORDER BY\` s’écrit une seule fois, à la fin.
+
+## UNION ou UNION ALL ?
+
+| Mot | Il fait | À choisir |
+| \`UNION ALL\` | Il empile tout | Par défaut |
+| \`UNION\` | Il empile, puis enlève les lignes identiques | Quand on veut une liste sans répétition |
+
+\`UNION\` compare toutes les lignes entre elles : c’est plus lent. Et il peut effacer deux vraies ventes identiques. Prenez \`UNION ALL\`, sauf raison contraire.
+
+## Ce que deux listes ont en commun
+
+\`INTERSECT\` garde ce qui est dans les deux. \`EXCEPT\` garde ce qui est dans la première, mais pas dans la seconde.
+
+\`\`\`sql
+SELECT animal_id FROM visites
+EXCEPT
+SELECT animal_id FROM rendez_vous
+WHERE statut = 'venu';
+\`\`\`
+
+Cette requête cherche les animaux déjà soignés qui ne sont pas venus en octobre. Aucune ligne ne sort : tous les anciens patients sont passés cette semaine-là. Retournez les deux parties, ou changez le statut, pour voir la différence.
+
+\`\`\`sql
+SELECT id FROM animaux
+EXCEPT
+SELECT animal_id FROM rendez_vous;
+\`\`\`
+
+| id |
+| 4 |
+
+L’animal 4, encore : Plume n’a même jamais pris rendez-vous. Voilà une seconde façon de trouver les absents.
+
+%flux Trois façons de trouver un absent : LEFT JOIN avec IS NULL > EXCEPT entre deux listes > NOT EXISTS, au prochain chapitre
+
+## Ajouter une ligne de total
+
+\`\`\`sql
+SELECT moyen, SUM(montant) AS total
+FROM paiements GROUP BY moyen
+UNION ALL
+SELECT 'Total', SUM(montant) FROM paiements;
+\`\`\`
+
+| moyen | total |
+| carte | 484 |
+| espèces | 120 |
+| virement | 420 |
+| Total | 1024 |
+
+Pratique pour un petit rapport. Certains logiciels offrent \`ROLLUP\`, qui ajoute les totaux tout seul.
+
+!attention [La colonne qui change de sens] \`SELECT nom, commune … UNION ALL SELECT commune, nom …\` fonctionne sans erreur : ce sont deux textes. Le résultat contient des communes dans la colonne des noms. \`UNION\` empile par **place**, pas par nom. Relisez l’ordre.
+
+!exemple [Deux magasins, deux logiciels] Une enseigne rachète un concurrent. Deux tables de clients, avec des colonnes différentes. On écrit deux petites requêtes qui les habillent de la même façon, puis on empile. Et l’on ajoute une colonne « origine ». Sans elle, dans un an, personne ne saura d’où vient une ligne bizarre.
+
+?! Faites une liste unique de toutes les communes, celles des propriétaires et celles du vieux fichier d’import, nettoyées et sans répétition.
+> \`\`\`sql
+> SELECT LOWER(TRIM(commune)) AS commune FROM proprietaires
+> UNION
+> SELECT LOWER(TRIM(commune)) FROM import_clients
+> ORDER BY commune;
+> \`\`\`
+> | commune |
+> | bertrange |
+> | kehlen |
+> | mamer |
+> | mersch |
+> | petange |
+> | pétange |
+> « petange » et « pétange » restent deux lignes : l’accent manque dans le vieux fichier. Le nettoyage n’est pas fini.
+> Et selon le logiciel, \`LOWER\` ne sait pas toujours mettre en minuscules les lettres accentuées, comme É.
+
+? Deux requêtes sont empilées avec \`UNION ALL\`. Que doit-il y avoir en commun ?
++ Le nombre et l’ordre des colonnes
+~ Le nombre de lignes
+~ Une clé étrangère
+> On pose des lignes les unes sur les autres : elles doivent avoir la même forme.
+
+= UNION ALL : Empilement de deux résultats qui ont les mêmes colonnes.
+= EXCEPT : Lignes de la première requête qui ne sont pas dans la seconde.
+
+!retenir \`JOIN\` élargit, \`UNION ALL\` allonge. On empile par place, et l’on note l’origine.
+
+# Une question dans la question | 3
+
+« Quelles visites coûtent plus que la moyenne ? » Pour répondre, il faut d’abord connaître la moyenne. Deux questions. On met la petite dans la grande, entre parenthèses.
+
+## Une valeur
+
+\`\`\`sql
+SELECT id, motif, montant
+FROM visites
+WHERE montant > (SELECT AVG(montant) FROM visites)
+ORDER BY montant DESC;
+\`\`\`
+
+| id | motif | montant |
+| 4 | détartrage | 230 |
+| 9 | bilan | 180 |
+| 2 | boiterie | 145 |
+| 11 | estomac | 130 |
+| 8 | dents | 110 |
+
+La base calcule d’abord la parenthèse : 108,67. Puis elle lit la grande requête avec ce nombre à la place. C’est une **sous-requête**. Elle doit rendre une seule valeur, puisqu’on la compare avec \`>\`.
+
+## Une valeur dans le SELECT
+
+\`\`\`sql
+SELECT motif, montant,
+       ROUND(100.0 * montant / (SELECT SUM(montant) FROM visites), 1) AS part
+FROM visites
+WHERE montant >= 130;
+\`\`\`
+
+| motif | montant | part |
+| boiterie | 145 | 11,1 |
+| détartrage | 230 | 17,6 |
+| bilan | 180 | 13,8 |
+| estomac | 130 | 10 |
+
+Un seul détartrage représente plus d’un sixième de l’année. À retenir pour la conversation avec la directrice.
+
+## Une table
+
+Une sous-requête peut aussi remplacer une table. Moyenne des **totaux** par animal :
+
+\`\`\`sql
+SELECT ROUND(AVG(total), 2) AS moyenne_par_patient
+FROM (
+  SELECT animal_id, SUM(montant) AS total
+  FROM visites
+  GROUP BY animal_id
+) AS totaux;
+\`\`\`
+
+| \`moyenne_par_patient\` |
+| 217,33 |
+
+On ne peut pas écrire \`AVG(SUM(montant))\` : la base ne fait qu’un étage de tas à la fois. On fabrique donc les totaux d’abord, puis la moyenne. Le résultat est 217,33, comme au chapitre « La moyenne de quoi ? ».
+
+## Une question par ligne
+
+Parfois, la petite question dépend de la ligne que l’on est en train de lire. « Pour chaque visite, est-elle plus chère que la moyenne **de cet animal** ? »
+
+\`\`\`sql
+SELECT v.id, v.animal_id, v.montant
+FROM visites AS v
+WHERE v.montant > (SELECT AVG(x.montant)
+                   FROM visites AS x
+                   WHERE x.animal_id = v.animal_id);
+\`\`\`
+
+| id | \`animal_id\` | montant |
+| 2 | 3 | 145 |
+| 4 | 5 | 230 |
+| 9 | 5 | 180 |
+| 11 | 1 | 130 |
+
+La sous-requête regarde \`v.animal_id\`, qui vient de dehors. On dit qu’elle est **corrélée**. La base la refait, en principe, pour chaque ligne. Sur douze lignes, aucune importance. Sur un million, les fenêtres, dans quelques pages, feront mieux.
+
+| Sous-requête | Elle rend | On la place |
+| Une valeur | Une ligne, une colonne | Après \`=\`, \`<\`, \`>\`, ou dans \`SELECT\` |
+| Une liste | Plusieurs lignes, une colonne | Après \`IN\` |
+| Une table | Plusieurs lignes et colonnes | Après \`FROM\`, avec un surnom |
+
+!attention [Une valeur, pas deux] \`WHERE nom = (SELECT nom FROM …)\` : si la parenthèse rend trois noms, PostgreSQL s’arrête avec une erreur. SQLite prend le premier et se tait. Quand il peut y en avoir plusieurs, écrivez \`IN\`.
+
+!exemple [Les poupées russes] Une sous-requête, dans une sous-requête, dans une sous-requête. Cela marche. Pour la lire, il faut partir du milieu et remonter en comptant les parenthèses. Au-delà d’un niveau, préférez \`WITH\`, qui se lit de haut en bas, comme tout le monde.
+
+?! Quel est l’animal le plus jeune de chaque propriétaire ? Donnez le nom de l’animal et sa naissance.
+> \`\`\`sql
+> SELECT a.nom, a.ne_le, a.proprietaire_id
+> FROM animaux AS a
+> WHERE a.ne_le = (SELECT MAX(b.ne_le)
+>                  FROM animaux AS b
+>                  WHERE b.proprietaire_id = a.proprietaire_id);
+> \`\`\`
+> | nom | \`ne_le\` | \`proprietaire_id\` |
+> | Moka | 2021-09-15 | 1 |
+> | Rex | 2016-01-20 | 2 |
+> | Plume | 2024-03-05 | 3 |
+> | Noisette | 2023-06-11 | 4 |
+> | Tango | 2022-02-28 | 5 |
+> Le plus jeune est celui qui a la date la plus grande, **parmi les animaux de la même maison**. C’est une sous-requête corrélée.
+
+? Où place-t-on une sous-requête qui rend une table ?
++ Après \`FROM\`, avec un surnom
+~ Après le signe égal
+~ Après \`ORDER BY\`
+> Une table se met là où l’on attend une table.
+
+= Sous-requête : Requête placée entre parenthèses à l’intérieur d’une autre.
+= Sous-requête corrélée : Sous-requête qui utilise une valeur de la ligne lue par la grande requête.
+
+!retenir On répond d’abord à la petite question. Une valeur, une liste ou une table : chaque forme a sa place.
+
+# Est-ce que cela existe ? | 3
+
+« Avez-vous **un** paiement pour cette visite ? » On ne demande ni lequel, ni combien. Juste oui ou non. Le mot s’appelle \`EXISTS\`, et il est plus malin qu’il n’en a l’air.
+
+## Oui ou non
+
+\`\`\`sql
+SELECT v.id, v.motif, v.montant
+FROM visites AS v
+WHERE NOT EXISTS (
+  SELECT 1 FROM paiements AS p WHERE p.visite_id = v.id
+);
+\`\`\`
+
+| id | motif | montant |
+| 6 | boiterie | 95 |
+| 12 | bilan | 95 |
+
+Pour chaque visite, la base cherche un paiement. Dès qu’elle en trouve un, elle s’arrête : elle a sa réponse. Ce que la sous-requête affiche n’a aucune importance. Par habitude, on écrit \`SELECT 1\`.
+
+## Deux avantages sur la jointure
+
+1. **Pas de fantôme.** Même si une visite a dix paiements, \`EXISTS\` dit « oui » une seule fois. La ligne n’est jamais recopiée.
+2. **Pas de souci avec les vides.** \`NOT EXISTS\` marche même si la liste contient des \`NULL\`. Pas \`NOT IN\`.
+
+Voyons ce second point, qui a gâché tant de vendredis.
+
+\`\`\`sql
+SELECT COUNT(*) AS trouves
+FROM equipe
+WHERE id NOT IN (SELECT chef_id FROM equipe);
+\`\`\`
+
+| trouves |
+| 0 |
+
+On cherche les personnes qui ne sont chef de personne. Réponse : zéro. Or Klein, Antunes et Hoffmann sont chefs ; les trois autres ne le sont pas ! La liste des chefs contient un vide, celui de la directrice. « Meyer est-il différent de l’inconnu ? » Inconnu. Tout le monde dehors.
+
+\`\`\`sql
+SELECT e.nom
+FROM equipe AS e
+WHERE NOT EXISTS (
+  SELECT 1 FROM equipe AS s WHERE s.chef_id = e.id
+);
+\`\`\`
+
+| nom |
+| Meyer |
+| Rossi |
+| Weber |
+
+## IN, EXISTS ou JOIN ?
+
+| Vous voulez | Le plus clair |
+| Des lignes dont la valeur est dans une petite liste | \`IN\` |
+| Savoir si un lien existe | \`EXISTS\` |
+| Savoir qu’il n’existe pas | \`NOT EXISTS\` |
+| Afficher des colonnes de l’autre table | \`JOIN\` |
+
+Les trois premiers filtrent. Le dernier ajoute. Si vous joignez une table sans afficher une seule de ses colonnes, un \`EXISTS\` serait sans doute plus juste.
+
+## Des conditions fines
+
+\`EXISTS\` accepte n’importe quelle condition. « Les propriétaires dont un animal a coûté plus de 150 euros en une fois » :
+
+\`\`\`sql
+SELECT p.nom
+FROM proprietaires AS p
+WHERE EXISTS (
+  SELECT 1
+  FROM animaux AS a
+  JOIN visites AS v ON v.animal_id = a.id
+  WHERE a.proprietaire_id = p.id AND v.montant > 150
+);
+\`\`\`
+
+| nom |
+| Schneider |
+
+Schneider n’apparaît qu’une fois, bien qu’il ait deux visites à plus de 150 euros. Avec une jointure, son nom serait sorti deux fois.
+
+!scene [La promesse du samedi] « Envoie un bon aux clients qui ne sont **jamais** venus un samedi », dit Mme Hoffmann. Weber prend les visites dont le jour n’est pas un samedi. Lia l’arrête : « Cela donne ceux qui sont venus **un autre jour**. Pas ceux qui ne sont jamais venus le samedi. » Le mot « jamais » se traduit presque toujours par \`NOT EXISTS\`.
+
+?! Trouvez les animaux qui ont eu un vaccin, mais jamais de bilan.
+> \`\`\`sql
+> SELECT a.nom
+> FROM animaux AS a
+> WHERE EXISTS (SELECT 1 FROM visites AS v
+>               WHERE v.animal_id = a.id AND v.motif = 'vaccin')
+>   AND NOT EXISTS (SELECT 1 FROM visites AS v
+>                   WHERE v.animal_id = a.id AND v.motif = 'bilan');
+> \`\`\`
+> | nom |
+> | Biscuit |
+> | Moka |
+> | Rex |
+> | Tango |
+> Ne cherchez pas \`motif = 'vaccin' AND motif <> 'bilan'\` : une seule ligne ne peut pas répondre à une question sur **toutes** les visites d’un animal.
+
+? « Jamais » se traduit le plus sûrement par…
++ \`NOT EXISTS\`
+~ \`<>\`
+~ \`NOT IN\` avec des vides possibles
+> Il faut regarder toutes les lignes liées, pas une seule.
+
+= EXISTS : Condition vraie dès que la sous-requête trouve au moins une ligne.
+
+!retenir \`EXISTS\` répond oui ou non, sans recopier et sans craindre les vides. « Jamais » s’écrit \`NOT EXISTS\`.
 
 # Penser en étapes | 3
 
 Un bon cuisinier ne met pas tout dans la casserole. Il prépare des petits bols. En SQL, les bols s’appellent \`WITH\`.
 
-## La dernière visite de chaque animal
+## Une étape, un nom
 
-Question fréquente et délicate : le dernier achat de chaque client, le dernier salaire de chaque salarié, la dernière version de chaque document. La méthode est toujours la même : **numéroter, puis garder le numéro 1**.
+« Quelles communes dépensent plus que la commune moyenne ? » Trois étapes : le total par commune, la moyenne de ces totaux, la comparaison.
+
+\`\`\`sql
+WITH par_commune AS (
+  SELECT p.commune, SUM(v.montant) AS total
+  FROM visites AS v
+  JOIN animaux AS a       ON a.id = v.animal_id
+  JOIN proprietaires AS p ON p.id = a.proprietaire_id
+  GROUP BY p.commune
+), moyenne AS (
+  SELECT AVG(total) AS seuil FROM par_commune
+)
+SELECT commune, total, seuil
+FROM par_commune
+CROSS JOIN moyenne
+WHERE total > seuil;
+\`\`\`
+
+| commune | total | seuil |
+| Bertrange | 615 | 326 |
+
+Chaque bol a un nom, une parenthèse, une virgule. Le second peut utiliser le premier. La requête finale mélange. On lit de haut en bas, comme une recette. Le nom savant est « expression de table commune », ou CTE.
+
+## Regarder dans les bols
+
+Le grand avantage de \`WITH\` : on peut goûter chaque étape. Remplacez la fin par \`SELECT * FROM par_commune\`, et vérifiez. Quand le résultat final est faux, on remonte bol par bol. L’erreur est toujours dans le premier bol qui a mauvais goût.
+
+| Étape | Je vérifie | Attendu |
+| \`par_commune\` | Nombre de lignes, somme des totaux | 4 lignes, 1 304 |
+| \`moyenne\` | Une seule ligne | 326 |
+| Résultat | Moins de lignes que de communes | 1 |
+
+## Bien découper
+
+- Une étape, une idée.
+- Un nom qui dit ce qu’elle contient : \`par_commune\`, pas \`t1\`.
+- Un commentaire quand la règle vient de l’entreprise.
+- Entre trois et six étapes. Au-delà, pensez à une vue.
+
+\`\`\`sql
+WITH absences AS (              -- rendez-vous manqués, sans les annulés
+  SELECT animal_id, COUNT(*) AS manques
+  FROM rendez_vous
+  WHERE statut = 'absent'       -- décision du 3 mars : annulé ne compte pas
+  GROUP BY animal_id
+)
+SELECT p.nom, SUM(b.manques) AS manques
+FROM absences AS b
+JOIN animaux AS a       ON a.id = b.animal_id
+JOIN proprietaires AS p ON p.id = a.proprietaire_id
+GROUP BY p.id
+ORDER BY p.nom;
+\`\`\`
+
+| nom | manques |
+| Ferreira | 1 |
+| Lentz | 1 |
+| Schneider | 1 |
+
+## WITH ou sous-requête ?
+
+Les deux disent la même chose à la base. La différence est pour le lecteur. Une petite valeur : sous-requête. Dès qu’il y a deux étapes, ou qu’une étape sert deux fois : \`WITH\`.
+
+!attention [Le bol oublié] Un résultat provisoire n’existe que pendant **cette** requête. La suivante ne le connaît plus. Si vous en avez besoin tous les jours, créez une vue : la quatrième partie en parle.
+
+!scene [La requête de quarante lignes] Lia ouvre une vieille requête : quarante lignes, cinq niveaux de parenthèses, aucun nom. Elle met une heure à la comprendre. Puis elle la réécrit en quatre étapes. Même résultat, même temps de calcul. Trois mois plus tard, Weber la modifie tout seul. Voilà le vrai gain.
+
+?! Écrivez, en français puis en SQL, les étapes pour trouver les vétérinaires dont la visite moyenne est plus chère que la visite moyenne de la clinique.
+> Étape 1, \`par_vet\` : la moyenne des visites de chaque vétérinaire. Étape 2, \`clinique\` : la moyenne de toutes les visites. Puis on compare.
+> \`\`\`sql
+> WITH par_vet AS (
+>   SELECT equipe_id, AVG(montant) AS moyenne
+>   FROM visites GROUP BY equipe_id
+> ), clinique AS (
+>   SELECT AVG(montant) AS moyenne FROM visites
+> )
+> SELECT e.nom, ROUND(pv.moyenne, 2) AS la_sienne,
+>        ROUND(c.moyenne, 2) AS clinique
+> FROM par_vet AS pv
+> CROSS JOIN clinique AS c
+> JOIN equipe AS e ON e.id = pv.equipe_id
+> WHERE pv.moyenne > c.moyenne;
+> \`\`\`
+> | nom | \`la_sienne\` | clinique |
+> | Antunes | 150 | 108,67 |
+> Une personne. Et une seule conclusion prudente : elle reçoit peut-être les cas les plus lourds.
+
+? Quel est le principal avantage de \`WITH\` ?
++ On lit et l’on vérifie étape par étape
+~ Le calcul est toujours plus rapide
+~ Les données sont enregistrées
+> Le résultat provisoire disparaît après la requête. Le gain est pour le lecteur.
+
+= CTE : Résultat provisoire nommé avec \`WITH\`, utilisable dans la suite de la même requête. En anglais, « common table expression ».
+
+!retenir Des petits bols bien nommés, goûtés un par un. L’erreur est dans le premier qui a mauvais goût.
+
+# Les fenêtres : donner un rang | 3
+
+\`GROUP BY\` écrase les lignes en tas. Mais si l’on veut garder **chaque** ligne et lui ajouter une information sur son groupe ? « Rex, 145 euros, deuxième visite la plus chère. » Il faut une **fenêtre**.
+
+## Une ligne qui regarde les autres
+
+\`\`\`sql
+SELECT motif, montant,
+       RANK() OVER (ORDER BY montant DESC) AS rang
+FROM visites
+ORDER BY rang
+LIMIT 6;
+\`\`\`
+
+| motif | montant | rang |
+| détartrage | 230 | 1 |
+| bilan | 180 | 2 |
+| boiterie | 145 | 3 |
+| estomac | 130 | 4 |
+| dents | 110 | 5 |
+| boiterie | 95 | 6 |
+
+Aucune ligne n’a disparu. Chacune a levé la tête, regardé les autres, et noté sa place. Le mot important est \`OVER\` : « en regardant par-dessus ». Dans la parenthèse, on dit **comment** regarder.
+
+## Trois façons de numéroter
+
+| Fonction | Notes 18, 15, 15, 12 | Quand ? |
+| \`ROW_NUMBER\` | 1, 2, 3, 4 | Il faut exactement une ligne par numéro |
+| \`RANK\` | 1, 2, 2, 4 | Un classement sportif |
+| \`DENSE_RANK\` | 1, 2, 2, 3 | Des niveaux, sans trou |
+
+\`\`\`sql
+SELECT id, montant,
+       ROW_NUMBER() OVER (ORDER BY montant, id) AS numero,
+       RANK()       OVER (ORDER BY montant)     AS rang,
+       DENSE_RANK() OVER (ORDER BY montant)     AS niveau
+FROM visites
+LIMIT 6;
+\`\`\`
+
+| id | montant | numero | rang | niveau |
+| 3 | 58 | 1 | 1 | 1 |
+| 1 | 62 | 2 | 2 | 2 |
+| 7 | 62 | 3 | 2 | 2 |
+| 10 | 62 | 4 | 2 | 2 |
+| 5 | 75 | 5 | 5 | 3 |
+| 6 | 95 | 6 | 6 | 4 |
+
+Trois visites à 62 euros : trois numéros différents, un seul rang, un seul niveau. Puis le rang saute de 2 à 5, tandis que le niveau passe à 3.
+
+## Un classement par groupe
+
+\`PARTITION BY\` ouvre une fenêtre par groupe. Le classement recommence à chaque fois.
+
+\`\`\`sql
+SELECT a.nom, v.motif, v.montant,
+       RANK() OVER (PARTITION BY v.animal_id
+                    ORDER BY v.montant DESC) AS rang
+FROM visites AS v
+JOIN animaux AS a ON a.id = v.animal_id
+WHERE v.animal_id IN (1, 5);
+\`\`\`
+
+| nom | motif | montant | rang |
+| Biscuit | estomac | 130 | 1 |
+| Biscuit | oreille | 75 | 2 |
+| Biscuit | vaccin | 62 | 3 |
+| Gribouille | détartrage | 230 | 1 |
+| Gribouille | bilan | 180 | 2 |
+| Gribouille | bilan | 95 | 3 |
+
+Lisez à voix haute : « Pour chaque animal, du plus cher au moins cher, donne un rang. »
+
+%flux Lire une fenêtre à voix haute : PARTITION BY, « pour chaque… » > ORDER BY, « du plus… au moins… » > La fonction, « donne le rang »
+
+## On ne filtre pas une fenêtre dans WHERE
+
+« Les deux plus chères de chaque animal » : \`WHERE RANK() … <= 2\` est refusé. Les fenêtres sont calculées **après** \`WHERE\`, presque à la fin. On range donc d’abord dans un bol, puis on filtre.
+
+\`\`\`sql
+WITH classees AS (
+  SELECT animal_id, motif, montant,
+         ROW_NUMBER() OVER (PARTITION BY animal_id
+                            ORDER BY montant DESC, id) AS n
+  FROM visites
+)
+SELECT animal_id, motif, montant
+FROM classees
+WHERE n <= 2 AND animal_id IN (1, 3, 5);
+\`\`\`
+
+| \`animal_id\` | motif | montant |
+| 1 | estomac | 130 |
+| 1 | oreille | 75 |
+| 3 | boiterie | 145 |
+| 3 | boiterie | 95 |
+| 5 | détartrage | 230 |
+| 5 | bilan | 180 |
+
+!attention [Le classement et ses victimes] Classer des personnes a l’air objectif. Mais « dernière » ne veut pas dire « mauvaise » : il y a toujours un dernier, même dans une équipe excellente. Affichez l’écart avec le premier, pas seulement le rang.
+
+?! Classez les articles du plus cher au moins cher **dans chaque famille**, puis gardez le premier de chaque famille.
+> \`\`\`sql
+> WITH c AS (
+>   SELECT famille, nom, prix,
+>          ROW_NUMBER() OVER (PARTITION BY famille
+>                             ORDER BY prix DESC) AS n
+>   FROM articles
+> )
+> SELECT famille, nom, prix FROM c WHERE n = 1;
+> \`\`\`
+> | famille | nom | prix |
+> | hygiène | Collier antipuces | 24 |
+> | jeu | Balle à lancer | 6 |
+> | nourriture | Croquettes chien 10 kg | 48 |
+> Trois familles, trois lignes. Avec \`RANK\`, deux articles au même prix seraient sortis tous les deux.
+
+? Quelle fonction donne 1, 2, 2, 4 ?
++ \`RANK\`
+~ \`ROW_NUMBER\`
+~ \`DENSE_RANK\`
+> Deux deuxièmes, puis un quatrième : comme aux Jeux olympiques.
+
+= Fonction de fenêtre : Calcul qui regarde d’autres lignes sans les réunir. Il s’écrit avec \`OVER\`.
+= PARTITION BY : Partie d’une fenêtre qui sépare les lignes en groupes, comme \`GROUP BY\`, mais sans les écraser.
+
+!retenir \`GROUP BY\` écrase, \`OVER\` regarde. « Pour chaque… du plus… au moins… donne le rang. »
+
+# Les fenêtres : part et cumul | 3
+
+« Où en sommes-nous dans l’année ? » « Quelle part représente chaque commune ? » Deux questions de tous les conseils d’administration. Deux fenêtres.
+
+## La part dans le total
+
+\`\`\`sql
+SELECT moyen, SUM(montant) AS total,
+       ROUND(100.0 * SUM(montant) / SUM(SUM(montant)) OVER (), 1) AS part
+FROM paiements
+GROUP BY moyen
+ORDER BY total DESC;
+\`\`\`
+
+| moyen | total | part |
+| carte | 484 | 47,3 |
+| virement | 420 | 41 |
+| espèces | 120 | 11,7 |
+
+\`OVER ()\`, avec une parenthèse vide, veut dire « en regardant toutes les lignes ». \`SUM(SUM(montant))\` surprend : la petite somme fait le total de chaque tas, la grande additionne les tas. Contrôle : 47,3 + 41 + 11,7 = 100.
+
+## La part dans le groupe
+
+\`\`\`sql
+SELECT famille, nom, prix,
+       ROUND(100.0 * prix / SUM(prix) OVER (PARTITION BY famille)) AS part
+FROM articles
+WHERE famille <> 'jeu';
+\`\`\`
+
+| famille | nom | prix | part |
+| hygiène | Collier antipuces | 24 | 63 |
+| hygiène | Shampoing doux | 14 | 37 |
+| nourriture | Croquettes chien 10 kg | 48 | 56 |
+| nourriture | Croquettes chat 4 kg | 29 | 34 |
+| nourriture | Foin 2 kg | 9 | 10 |
+
+Chaque famille fait 100. Le dénominateur a changé avec la fenêtre. Vous vous souvenez de la question : la part **de quoi** ?
+
+## Le cumul
+
+Ajoutez un \`ORDER BY\` dans la fenêtre, et la somme avance pas à pas.
+
+\`\`\`sql
+SELECT mois, montant,
+       SUM(montant) OVER (ORDER BY mois) AS cumul
+FROM recettes
+WHERE mois LIKE '2026%';
+\`\`\`
+
+| mois | montant | cumul |
+| 2026-01 | 10600 | 10600 |
+| 2026-02 | 9900 | 20500 |
+| 2026-03 | 12300 | 32800 |
+| 2026-04 | 13900 | 46700 |
+| 2026-05 | 14200 | 60900 |
+| 2026-06 | 13600 | 74500 |
+| 2026-07 | 11500 | 86000 |
+| 2026-08 | 8300 | 94300 |
+| 2026-09 | 13400 | 107700 |
+| 2026-10 | 14100 | 121800 |
+| 2026-11 | 13000 | 134800 |
+
+Chaque ligne additionne tout ce qui est **avant elle, elle comprise**. En novembre, la clinique dépasse déjà le total de toute l’année 2025.
+
+%courbes Le cumul de deux années :: euros depuis le 1er janvier
+| Mois | 2026 | 2025 |
+| 1 | 10600 | 9800 |
+| 2 | 20500 | 18900 |
+| 3 | 32800 | 30100 |
+| 4 | 46700 | 42500 |
+| 5 | 60900 | 55600 |
+| 6 | 74500 | 68400 |
+| 7 | 86000 | 78600 |
+| 8 | 94300 | 86500 |
+| 9 | 107700 | 98400 |
+| 10 | 121800 | 111100 |
+| 11 | 134800 | 123200 |
+
+## Un stock qui bouge
+
+Le cumul est aussi un compte en banque, un réservoir, un stock. Les entrées sont positives, les sorties négatives.
+
+\`\`\`sql
+SELECT jour, quantite,
+       SUM(quantite) OVER (ORDER BY jour, id) AS reste
+FROM mouvements
+WHERE article_id = 1;
+\`\`\`
+
+| jour | quantite | reste |
+| 2026-09-01 | 20 | 20 |
+| 2026-09-03 | -4 | 16 |
+| 2026-09-11 | -5 | 11 |
+| 2026-09-17 | -6 | 5 |
+| 2026-09-21 | 12 | 17 |
+| 2026-09-25 | -3 | 14 |
+| 2026-10-02 | -6 | 8 |
+| 2026-10-10 | -4 | 4 |
+
+Le 17 septembre, il reste 5 sacs, sous le seuil de 6. La livraison arrive le 21. Le 10 octobre, le stock tombe à 4 : il faut commander.
+
+!attention [Les ex æquo du cumul] Si deux lignes ont le même jour, \`ORDER BY jour\` les traite **ensemble** : elles affichent toutes les deux le cumul de la fin de journée. Ajoutez l’\`id\` pour avancer ligne par ligne.
+
+!exemple [Le jour où tout s’est joué] Un théâtre regarde le cumul des billets vendus, jour après jour, pour ses quatre derniers spectacles. Les quatre courbes ont la même forme : lente, puis raide dans les dix derniers jours. Le cinquième spectacle a l’air mal parti. En posant sa courbe sur les autres, la directrice voit qu’il est… en avance. Elle annule la campagne de publicité.
+
+?! Pour chaque année de la table \`recettes\`, donnez le cumul qui recommence en janvier. Affichez seulement les mois de novembre.
+> \`\`\`sql
+> WITH c AS (
+>   SELECT mois, SUM(montant) OVER (
+>            PARTITION BY SUBSTR(mois, 1, 4) ORDER BY mois) AS cumul
+>   FROM recettes
+> )
+> SELECT mois, cumul FROM c WHERE mois LIKE '%-11';
+> \`\`\`
+> | mois | cumul |
+> | 2025-11 | 123200 |
+> | 2026-11 | 134800 |
+> \`PARTITION BY\` sur l’année remet le compteur à zéro. 2026 est en avance de 11 600 euros à la même date.
+
+? Que veut dire \`OVER ()\` ?
++ En regardant toutes les lignes du résultat
+~ Aucune ligne
+~ Seulement la ligne précédente
+> Une fenêtre vide n’a ni groupe ni ordre : elle voit tout.
+
+= Cumul : Total de toutes les valeurs depuis le début, jusqu’à la ligne du moment.
+
+!retenir \`OVER ()\` donne une part, \`OVER (ORDER BY …)\` donne un cumul, et \`PARTITION BY\` remet le compteur à zéro.
+
+# Les fenêtres : avant, après, autour | 3
+
+« Est-ce mieux que le mois dernier ? » Pour le savoir, une ligne doit parler à sa voisine. Elle a deux téléphones : \`LAG\` appelle la précédente, \`LEAD\` appelle la suivante.
+
+## Le mois d’avant
+
+\`\`\`sql
+SELECT mois, montant,
+       LAG(montant) OVER (ORDER BY mois) AS avant,
+       montant - LAG(montant) OVER (ORDER BY mois) AS ecart
+FROM recettes
+WHERE mois >= '2026-05'
+ORDER BY mois;
+\`\`\`
+
+| mois | montant | avant | ecart |
+| 2026-05 | 14200 | NULL | NULL |
+| 2026-06 | 13600 | 14200 | -600 |
+| 2026-07 | 11500 | 13600 | -2100 |
+| 2026-08 | 8300 | 11500 | -3200 |
+| 2026-09 | 13400 | 8300 | 5100 |
+| 2026-10 | 14100 | 13400 | 700 |
+| 2026-11 | 13000 | 14100 | -1100 |
+
+La première ligne n’a pas de voisine : \`NULL\`. Août perd 3 200 euros. Catastrophe ? Regardons mieux.
+
+## La même période, un an plus tôt
+
+Une clinique est plus calme en août, chaque année. Comparer août avec juillet, c’est comparer un pique-nique avec un mercredi. On saute donc **douze** lignes en arrière.
+
+\`\`\`sql
+WITH e AS (
+  SELECT mois, montant,
+         LAG(montant, 12) OVER (ORDER BY mois) AS an_passe
+  FROM recettes
+)
+SELECT mois, montant, an_passe,
+       ROUND(100.0 * (montant - an_passe) / an_passe, 1) AS evolution
+FROM e
+WHERE mois >= '2026-06';
+\`\`\`
+
+| mois | montant | \`an_passe\` | evolution |
+| 2026-06 | 13600 | 12800 | 6,3 |
+| 2026-07 | 11500 | 10200 | 12,7 |
+| 2026-08 | 8300 | 7900 | 5,1 |
+| 2026-09 | 13400 | 11900 | 12,6 |
+| 2026-10 | 14100 | 12700 | 11 |
+| 2026-11 | 13000 | 12100 | 7,4 |
+
+Août a progressé de 5,1 %. Le même chiffre, 8 300 euros, passe de « catastrophe » à « bonne nouvelle ». Le choix de la comparaison fait toute la différence.
+
+!attention [Douze lignes ne sont pas toujours douze mois] \`LAG\` compte des **lignes**. S’il manque un mois dans la table, tout se décale, sans bruit. Avec une table calendrier, chaque mois est là, et le problème disparaît.
+
+## Lisser une courbe
+
+Pour voir la tendance, on fait la moyenne du mois et des deux précédents.
+
+\`\`\`sql
+SELECT mois, montant,
+       ROUND(AVG(montant) OVER (
+         ORDER BY mois
+         ROWS BETWEEN 2 PRECEDING AND CURRENT ROW)) AS lisse
+FROM recettes
+WHERE mois LIKE '2026%';
+\`\`\`
+
+| mois | montant | lisse |
+| 2026-01 | 10600 | 10600 |
+| 2026-02 | 9900 | 10250 |
+| 2026-03 | 12300 | 10933 |
+| 2026-04 | 13900 | 12033 |
+| 2026-05 | 14200 | 13467 |
+| 2026-06 | 13600 | 13900 |
+| 2026-07 | 11500 | 13100 |
+| 2026-08 | 8300 | 11133 |
+| 2026-09 | 13400 | 11067 |
+| 2026-10 | 14100 | 11933 |
+| 2026-11 | 13000 | 13500 |
+
+La phrase \`ROWS BETWEEN 2 PRECEDING AND CURRENT ROW\` dessine la taille de la fenêtre : deux lignes avant, et celle du moment. Les deux premiers mois ont une fenêtre plus petite : il n’y a rien avant eux dans le résultat filtré.
+
+%courbes Une année, vue de près puis lissée :: euros par mois
+| Mois | Recettes | Moyenne de trois mois |
+| 1 | 10600 | 10600 |
+| 2 | 9900 | 10250 |
+| 3 | 12300 | 10933 |
+| 4 | 13900 | 12033 |
+| 5 | 14200 | 13467 |
+| 6 | 13600 | 13900 |
+| 7 | 11500 | 13100 |
+| 8 | 8300 | 11133 |
+| 9 | 13400 | 11067 |
+| 10 | 14100 | 11933 |
+| 11 | 13000 | 13500 |
+
+La ligne lissée arrive un peu en retard : son plus bas est en septembre, pas en août. Une moyenne mobile calme la courbe, et décale l’histoire.
+
+## Le temps entre deux visites
+
+\`\`\`sql
+SELECT a.nom, v.jour,
+       CAST(julianday(v.jour) - julianday(LAG(v.jour) OVER (
+         PARTITION BY v.animal_id ORDER BY v.jour)) AS INTEGER) AS depuis
+FROM visites AS v
+JOIN animaux AS a ON a.id = v.animal_id
+WHERE a.nom IN ('Biscuit', 'Gribouille');
+\`\`\`
+
+| nom | jour | depuis |
+| Biscuit | 2026-01-12 | NULL |
+| Biscuit | 2026-03-09 | 56 |
+| Biscuit | 2026-07-08 | 121 |
+| Gribouille | 2026-02-17 | NULL |
+| Gribouille | 2026-05-05 | 77 |
+| Gribouille | 2026-09-22 | 140 |
+
+\`PARTITION BY\` est indispensable : sans lui, la première visite de Gribouille serait comparée à la dernière de Biscuit.
+
+?! Pour chaque rendez-vous d’un même jour, combien de minutes libres y a-t-il avant le suivant ? Regardez seulement le 5 octobre.
+> \`\`\`sql
+> WITH r AS (
+>   SELECT debut, minutes,
+>          LEAD(debut) OVER (ORDER BY debut) AS suivant
+>   FROM rendez_vous
+>   WHERE DATE(debut) = '2026-10-05'
+> )
+> SELECT debut, minutes, suivant,
+>        ROUND((julianday(suivant) - julianday(debut)) * 1440 - minutes) AS libre
+> FROM r;
+> \`\`\`
+> | debut | minutes | suivant | libre |
+> | 2026-10-05 09:00 | 20 | 2026-10-05 09:30 | 10 |
+> | 2026-10-05 09:30 | 30 | 2026-10-05 10:00 | 0 |
+> | 2026-10-05 10:00 | 20 | 2026-10-05 14:00 | 220 |
+> | 2026-10-05 14:00 | 40 | NULL | NULL |
+> Une journée vaut 1 440 minutes. On calcule la distance jusqu’au suivant et l’on retire la durée. Le trou du milieu de journée fait 220 minutes.
+
+? Pour comparer les ventes de décembre, quel mois est le plus juste ?
++ Décembre de l’an dernier
+~ Novembre
+~ Juin
+> Décembre a sa propre saison. On compare ce qui se ressemble.
+
+= LAG : Fonction qui va chercher la valeur d’une ligne précédente. \`LEAD\` regarde la suivante.
+= Moyenne mobile : Moyenne de la valeur du moment et de quelques valeurs voisines.
+= Saisonnalité : Variation qui revient chaque année à la même période.
+
+!retenir \`LAG\` appelle la ligne d’avant, \`LEAD\` celle d’après. Et l’on compare un mois avec le même mois.
+
+# Le dernier de chaque | 3
+
+Le dernier achat de chaque client. Le dernier salaire de chaque salarié. La dernière version de chaque document. Cette question revient si souvent qu’elle mérite sa propre recette : **numéroter, puis garder le numéro 1**.
+
+## La recette
 
 \`\`\`sql
 WITH rangees AS (
   SELECT a.nom, v.jour, v.motif,
-         ROW_NUMBER() OVER (PARTITION BY a.id ORDER BY v.jour DESC) AS n
+         ROW_NUMBER() OVER (PARTITION BY a.id
+                            ORDER BY v.jour DESC, v.id DESC) AS n
   FROM visites AS v
   JOIN animaux AS a ON a.id = v.animal_id
 )
 SELECT nom, jour, motif
 FROM rangees
-WHERE n = 1;
+WHERE n = 1
+ORDER BY jour DESC;
 \`\`\`
 
 | nom | jour | motif |
-| Moka | 2026-02-03 | vaccin |
-| Tango | 2026-03-23 | vaccin |
-| Noisette | 2026-04-14 | dents |
-| Rex | 2026-06-02 | vaccin |
-| Biscuit | 2026-07-08 | estomac |
 | Gribouille | 2026-09-22 | bilan |
+| Biscuit | 2026-07-08 | estomac |
+| Rex | 2026-06-02 | vaccin |
+| Noisette | 2026-04-14 | dents |
+| Tango | 2026-03-23 | vaccin |
+| Moka | 2026-02-03 | vaccin |
 
-Lisez la fenêtre à voix haute : « Pour chaque animal, du plus récent au plus ancien, donne un numéro. » Puis : « Garde le 1. »
+« Pour chaque animal, du plus récent au plus ancien, donne un numéro. » Puis : « Garde le 1. » Changez \`DESC\` en \`ASC\`, et vous avez la **première** visite. Gardez \`n <= 3\`, et vous avez les trois dernières.
 
-## Trois façons de numéroter
-
-| Fonction | Notes 18, 15, 15, 12 | Quand ? |
-| \`ROW_NUMBER\` | 1, 2, 3, 4 | Il faut exactement une ligne |
-| \`RANK\` | 1, 2, 2, 4 | Un classement sportif |
-| \`DENSE_RANK\` | 1, 2, 2, 3 | Des niveaux, sans trou |
-
-## Lisser une courbe
-
-Les recettes sautent d’un mois à l’autre. Pour voir la tendance, on fait la moyenne du mois et des deux précédents.
+## Pourquoi pas MAX ?
 
 \`\`\`sql
-WITH mois AS (
-  SELECT strftime('%m', jour) AS mois, SUM(montant) AS total
-  FROM visites GROUP BY strftime('%m', jour)
-)
-SELECT mois, total,
-       ROUND(AVG(total) OVER (
-         ORDER BY mois
-         ROWS BETWEEN 2 PRECEDING AND CURRENT ROW), 1) AS lisse
-FROM mois;
+SELECT animal_id, MAX(jour) AS dernier
+FROM visites
+GROUP BY animal_id;
 \`\`\`
 
-| mois | total | lisse |
-| 01 | 207 | 207 |
-| 02 | 288 | 247.5 |
-| 03 | 232 | 242.3 |
-| 04 | 110 | 210 |
-| 05 | 180 | 174 |
-| 06 | 62 | 117.3 |
+| \`animal_id\` | dernier |
+| 1 | 2026-07-08 |
+| 2 | 2026-02-03 |
+| 3 | 2026-06-02 |
+| 5 | 2026-09-22 |
+| 6 | 2026-04-14 |
+| 7 | 2026-03-23 |
 
-!attention [Toujours le mois d’août] La fenêtre compte des **lignes**, pas des mois. En septembre, elle prendra juin, juillet et septembre, car août n’existe pas dans la table. Avec la table calendrier, le problème disparaît.
+C’est plus court, et parfait si l’on ne veut que la date. Mais on veut aussi le **motif** de cette visite. Et là, \`MAX\` ne sait pas répondre : il connaît la date la plus grande, pas la ligne d’où elle vient.
 
-## Relire comme un autre
+| Besoin | Outil |
+| La dernière date seulement | \`MAX\` avec \`GROUP BY\` |
+| Toute la dernière ligne | \`ROW_NUMBER\`, puis garder le 1 |
+| Tous les ex æquo du dernier jour | \`RANK\`, puis garder le 1 |
 
-Une requête se lit dix fois plus qu’elle ne s’écrit. Quatre habitudes :
+PostgreSQL a un raccourci bien à lui, \`DISTINCT ON\`. Il est pratique, mais les autres ne le comprennent pas.
 
-- un nom d’étape qui dit ce qu’elle contient : \`payes\`, pas \`t1\` ;
-- une étape, une idée ;
-- un commentaire quand la règle vient de l’entreprise : \`-- sans les annulations, décision du 3 mars\` ;
-- un contrôle après chaque étape : combien de lignes, quel total ?
+## Ne pas oublier ceux qui n’ont rien
 
-?! Écrivez, en français, les étapes pour trouver « les deux animaux qui ont coûté le plus cher, dans chaque commune ».
-> Étape 1, \`depenses\` : pour chaque animal, additionner ses visites et garder la commune de son propriétaire. Une ligne par animal.
-> Étape 2, \`rangees\` : numéroter les animaux dans chaque commune, du plus cher au moins cher, avec \`ROW_NUMBER() OVER (PARTITION BY commune ORDER BY total DESC)\`.
-> Étape 3 : garder les numéros 1 et 2.
-> Contrôle : à Bertrange, on trouve Gribouille (505 euros) puis Noisette (110 euros). À Mamer, Biscuit (267 euros) puis Moka (58 euros).
+Plume manque encore. Si la liste doit contenir tous les animaux, on part des animaux et on ajoute la dernière visite avec un \`LEFT JOIN\`.
 
-? Quelle fonction choisir pour garder exactement une ligne par client ?
+\`\`\`sql
+WITH derniere AS (
+  SELECT animal_id, jour, motif,
+         ROW_NUMBER() OVER (PARTITION BY animal_id
+                            ORDER BY jour DESC) AS n
+  FROM visites
+)
+SELECT a.nom, COALESCE(d.jour, 'jamais') AS dernier
+FROM animaux AS a
+LEFT JOIN derniere AS d ON d.animal_id = a.id AND d.n = 1
+ORDER BY dernier;
+\`\`\`
+
+| nom | dernier |
+| Moka | 2026-02-03 |
+| Tango | 2026-03-23 |
+| Noisette | 2026-04-14 |
+| Rex | 2026-06-02 |
+| Biscuit | 2026-07-08 |
+| Gribouille | 2026-09-22 |
+| Plume | jamais |
+
+La condition \`d.n = 1\` est dans le \`ON\`, pas dans le \`WHERE\`. Vous savez pourquoi.
+
+## Le prix valable à une date
+
+Une variante très utile : « Quel était le tarif **ce jour-là** ? » On garde seulement les tarifs antérieurs à la date, puis le plus récent d’entre eux.
+
+\`\`\`sql
+WITH tarifs(debut, prix) AS (
+  VALUES ('2024-01-01', 38), ('2025-07-01', 42), ('2026-10-01', 45)
+)
+SELECT prix
+FROM tarifs
+WHERE debut <= '2026-03-09'
+ORDER BY debut DESC
+LIMIT 1;
+\`\`\`
+
+| prix |
+| 42 |
+
+Le 9 mars 2026, la consultation coûtait 42 euros, comme sur les factures. On garde l’histoire des prix, on ne l’écrase jamais.
+
+!exemple [L’adresse d’hier] Un client déménage en juin. On remplace son adresse. En décembre, on analyse les ventes par commune : toutes ses commandes du printemps ont déménagé avec lui. Pour les analyses, il faut parfois garder les anciennes adresses avec leurs dates, comme les tarifs.
+
+?! Quel est le paiement le plus récent de chaque moyen de paiement ? Donnez le moyen, le jour et le montant.
+> \`\`\`sql
+> WITH p AS (
+>   SELECT moyen, jour, montant,
+>          ROW_NUMBER() OVER (PARTITION BY moyen
+>                             ORDER BY jour DESC) AS n
+>   FROM paiements
+> )
+> SELECT moyen, jour, montant FROM p WHERE n = 1 ORDER BY jour;
+> \`\`\`
+> | moyen | jour | montant |
+> | carte | 2026-05-05 | 90 |
+> | espèces | 2026-06-02 | 62 |
+> | virement | 2026-07-15 | 130 |
+> Dernière carte en mai, dernières espèces en juin, dernier virement en juillet. Personne n’a payé depuis ? Voilà une question pour l’enquête de la caisse vide.
+
+? Quelle fonction garde exactement une ligne par client ?
 + \`ROW_NUMBER\`
 ~ \`RANK\`
-~ DENSE_RANK
+~ \`MAX\`
 > Avec \`RANK\`, deux achats le même jour auraient tous les deux le numéro 1.
 
-= ROW_NUMBER : Fonction qui numérote les lignes sans jamais répéter un numéro.
-= Moyenne mobile : Moyenne de la valeur du moment et de quelques valeurs précédentes.
+!retenir On numérote du plus récent au plus ancien, et l’on garde le 1. Cette recette vous servira toutes les semaines.
 
-!retenir Des petits bols bien nommés. Et quand on veut « le dernier de chaque », on numérote et l’on garde le 1.
+# Monter l’escalier | 3
 
-# Une base en bonne santé | 4
+Weber a un chef, qui a un chef, qui a peut-être un chef. Combien de jointures faut-il écrire ? On ne sait pas : cela dépend de l’escalier. Il existe une requête qui monte les marches jusqu’en haut, toute seule. On l’appelle **récursive**.
+
+## Compter jusqu’à cinq
+
+Commençons petit.
+
+\`\`\`sql
+WITH RECURSIVE n(i) AS (
+  SELECT 1
+  UNION ALL
+  SELECT i + 1 FROM n WHERE i < 5
+)
+SELECT i FROM n;
+\`\`\`
+
+| i |
+| 1 |
+| 2 |
+| 3 |
+| 4 |
+| 5 |
+
+La première ligne pose le pied sur la marche 1. La seconde dit : « Prends la marche où tu es, monte d’un cran, **tant que** tu es sous 5. » Puis la base recommence, jusqu’à ce que plus rien ne sorte.
+
+%flux Une requête récursive : Le départ > Une marche de plus > On recommence avec les nouvelles lignes > Rien de nouveau ? On s’arrête
+
+## Tous les jours d’une semaine
+
+La même idée fabrique un calendrier.
+
+\`\`\`sql
+WITH RECURSIVE jours(jour) AS (
+  SELECT '2026-10-05'
+  UNION ALL
+  SELECT DATE(jour, '+1 day') FROM jours WHERE jour < '2026-10-09'
+)
+SELECT j.jour, COUNT(r.id) AS rendez_vous
+FROM jours AS j
+LEFT JOIN rendez_vous AS r ON DATE(r.debut) = j.jour
+GROUP BY j.jour;
+\`\`\`
+
+| jour | \`rendez_vous\` |
+| 2026-10-05 | 4 |
+| 2026-10-06 | 3 |
+| 2026-10-07 | 3 |
+| 2026-10-08 | 3 |
+| 2026-10-09 | 1 |
+
+Voilà votre table calendrier, fabriquée à la demande. PostgreSQL a une fonction plus courte, \`generate_series\`.
+
+## L’organigramme
+
+\`\`\`sql
+WITH RECURSIVE arbre AS (
+  SELECT id, nom, 0 AS niveau, nom AS chemin
+  FROM equipe WHERE chef_id IS NULL
+  UNION ALL
+  SELECT e.id, e.nom, a.niveau + 1, a.chemin || ' > ' || e.nom
+  FROM equipe AS e
+  JOIN arbre AS a ON e.chef_id = a.id
+)
+SELECT niveau, chemin
+FROM arbre
+ORDER BY chemin;
+\`\`\`
+
+| niveau | chemin |
+| 0 | Hoffmann |
+| 1 | Hoffmann > Antunes |
+| 2 | Hoffmann > Antunes > Meyer |
+| 1 | Hoffmann > Klein |
+| 2 | Hoffmann > Klein > Rossi |
+| 1 | Hoffmann > Weber |
+
+Le départ : la personne sans chef. La marche : tous ceux dont le chef est déjà dans l’arbre. La colonne \`chemin\` garde la trace de la montée. Trier par ce chemin remet chacun sous son chef.
+
+## Où trouve-t-on des escaliers ?
+
+| Domaine | L’escalier |
+| Entreprise | Qui dirige qui |
+| Industrie | Un vélo est fait d’une roue, qui est faite de rayons |
+| Commerce | Maison, puis cuisine, puis casseroles |
+| Comptabilité | Un compte et ses sous-comptes |
+| Logiciel | Une page qui pointe vers une page |
+
+!attention [L’escalier sans fin] Si, par erreur, A est le chef de B, et B le chef de A, la requête tourne en rond. On ajoute une limite : \`WHERE niveau < 20\`. Un organigramme de plus de vingt niveaux a d’autres problèmes que SQL.
+
+!exemple [Le prix du vélo] Un atelier vend un vélo. Il contient 2 roues, chaque roue 32 rayons, chaque rayon 1 écrou. Combien d’écrous faut-il commander pour 50 vélos ? 50 × 2 × 32 = 3 200. Avec dix mille pièces et six niveaux, seule une requête récursive garde son calme.
+
+?! Écrivez la requête qui remonte **de** Meyer **vers** la direction, marche par marche.
+> \`\`\`sql
+> WITH RECURSIVE montee AS (
+>   SELECT id, nom, chef_id, 1 AS marche
+>   FROM equipe WHERE nom = 'Meyer'
+>   UNION ALL
+>   SELECT c.id, c.nom, c.chef_id, m.marche + 1
+>   FROM equipe AS c
+>   JOIN montee AS m ON c.id = m.chef_id
+> )
+> SELECT marche, nom FROM montee;
+> \`\`\`
+> | marche | nom |
+> | 1 | Meyer |
+> | 2 | Antunes |
+> | 3 | Hoffmann |
+> Le départ change, et le sens de la jointure aussi : on cherche le chef de la marche où l’on est.
+
+? Qu’est-ce qui arrête une requête récursive ?
++ Une étape qui ne donne plus de nouvelle ligne
+~ Le nombre 100
+~ Le point-virgule
+> D’où l’importance de la condition, comme \`i < 5\`.
+
+= Requête récursive : Requête qui se sert de son propre résultat pour avancer, étape par étape.
+
+!retenir Un départ, une marche, une condition d’arrêt. Et la base monte l’escalier à votre place.
+
+# Faire le point : croiser les tables | 3
+
+Vous avez passé la partie la plus difficile du livre. Ceux qui savent marier, compter les absents et ouvrir une fenêtre répondent à presque toutes les questions d’une entreprise.
+
+## Quel outil pour quelle question ?
+
+| La question contient… | Pensez à… |
+| « le nom de… » | \`JOIN\` |
+| « tous les…, même sans… » | \`LEFT JOIN\` |
+| « jamais », « aucun » | \`NOT EXISTS\`, ou \`LEFT JOIN\` avec \`IS NULL\` |
+| « plus que la moyenne » | Une sous-requête ou un \`WITH\` |
+| « la part de… » | \`SUM(…) OVER ()\` |
+| « depuis le début de l’année » | \`SUM(…) OVER (ORDER BY …)\` |
+| « par rapport au mois dernier » | \`LAG\` |
+| « le dernier de chaque » | \`ROW_NUMBER\`, puis 1 |
+| « sous la direction de », « composé de » | \`WITH RECURSIVE\` |
+
+## Les trois questions avant une jointure
+
+1. Combien de partenaires chaque ligne va-t-elle trouver ?
+2. Ai-je besoin de voir ceux qui n’en ont pas ?
+3. Le total est-il le même avant et après ?
+
+## Questions rapides
+
+? \`LEFT JOIN\` puis \`WHERE droite.statut = 'actif'\` : que se passe-t-il ?
++ Les lignes sans partenaire disparaissent
+~ Rien de spécial
+~ Une erreur s’affiche
+> Le statut des absents est vide. Il faut mettre la condition dans le \`ON\`.
+
+? Une facture a 3 lignes et 2 paiements. On joint les trois tables. Combien de lignes ?
++ 6
+~ 5
+~ 3
+> 3 × 2 : chaque ligne rencontre chaque paiement.
+
+? Quel mot empile deux résultats sans enlever les répétitions ?
++ \`UNION ALL\`
+~ \`UNION\`
+~ \`JOIN\`
+> \`UNION\` tout court enlève les lignes identiques.
+
+? \`RANK() OVER (PARTITION BY ville ORDER BY ventes DESC)\` donne…
++ Un classement dans chaque ville
+~ Un seul classement général
+~ Le total par ville
+> \`PARTITION BY\` se lit « pour chaque ».
+
+? Que rend \`LAG\` sur la toute première ligne ?
++ \`NULL\`
+~ 0
+~ La dernière ligne
+> Il n’y a personne avant elle.
+
+## Un problème complet
+
+?! Mme Hoffmann demande : « Pour chaque propriétaire, je veux le nombre d’animaux, le total facturé, la part dans le total de la clinique, et la date de la dernière visite. Même ceux qui ne sont jamais venus. »
+> On prépare un bol par propriétaire pour les animaux, un autre pour les visites, puis on marie. Ainsi, aucun fantôme.
+> \`\`\`sql
+> WITH betes AS (
+>   SELECT proprietaire_id, COUNT(*) AS animaux
+>   FROM animaux GROUP BY proprietaire_id
+> ), factures AS (
+>   SELECT a.proprietaire_id, SUM(v.montant) AS total,
+>          MAX(v.jour) AS dernier
+>   FROM visites AS v JOIN animaux AS a ON a.id = v.animal_id
+>   GROUP BY a.proprietaire_id
+> )
+> SELECT p.nom, b.animaux, COALESCE(f.total, 0) AS total,
+>        ROUND(100.0 * COALESCE(f.total, 0)
+>              / SUM(f.total) OVER (), 1) AS part,
+>        f.dernier
+> FROM proprietaires AS p
+> LEFT JOIN betes    AS b ON b.proprietaire_id = p.id
+> LEFT JOIN factures AS f ON f.proprietaire_id = p.id
+> ORDER BY total DESC;
+> \`\`\`
+> | nom | animaux | total | part | dernier |
+> | Schneider | 2 | 615 | 47,2 | 2026-09-22 |
+> | Lentz | 2 | 325 | 24,9 | 2026-07-08 |
+> | Ferreira | 1 | 302 | 23,2 | 2026-06-02 |
+> | Nowak | 1 | 62 | 4,8 | 2026-03-23 |
+> | Dubois | 1 | 0 | 0 | NULL |
+> Contrôles : cinq propriétaires, sept animaux, 1 304 euros, 100 % à un arrondi près. Dubois est là, avec zéro : Plume va toujours bien.
+
+!retenir On compte les partenaires, on prépare des bols, on ouvre une fenêtre, et l’on vérifie le total. Maintenant, prenons soin de la base.
+
+# Ajouter, modifier, effacer | 4
+
+Jusqu’ici, vous avez posé des questions. Une question ne change rien : on peut se tromper mille fois. Maintenant, vous allez **écrire** dans la base. Le ton change un peu. Trois mots suffisent, et l’un d’eux fait peur à tout le monde.
+
+## Ajouter
+
+\`\`\`sql
+INSERT INTO animaux (id, nom, espece, ne_le, proprietaire_id)
+VALUES (8, 'Pistache', 'chat', '2025-04-20', 3);
+
+SELECT nom, espece, ne_le FROM animaux WHERE proprietaire_id = 3;
+\`\`\`
+
+| nom | espece | \`ne_le\` |
+| Plume | perruche | 2024-03-05 |
+| Pistache | chat | 2025-04-20 |
+
+Écrivez toujours la liste des colonnes. Sans elle, la requête compte sur l’**ordre** des colonnes. Le jour où quelqu’un en ajoute une, tout se décale.
+
+On peut ajouter plusieurs lignes d’un coup, ou recopier le résultat d’une question :
+
+\`\`\`sql
+CREATE TABLE a_rappeler (animal_id INTEGER, raison TEXT);
+
+INSERT INTO a_rappeler (animal_id, raison)
+SELECT animal_id, 'rendez-vous manqué'
+FROM rendez_vous
+WHERE statut = 'absent';
+
+SELECT * FROM a_rappeler;
+\`\`\`
+
+| \`animal_id\` | raison |
+| 2 | rendez-vous manqué |
+| 3 | rendez-vous manqué |
+| 6 | rendez-vous manqué |
+
+## Modifier
+
+\`\`\`sql
+UPDATE proprietaires
+SET courriel = 'ferreira@exemple.lu'
+WHERE id = 2;
+
+SELECT id, nom, courriel FROM proprietaires;
+\`\`\`
+
+| id | nom | courriel |
+| 1 | Lentz | lentz@exemple.lu |
+| 2 | Ferreira | ferreira@exemple.lu |
+| 3 | Dubois | dubois@exemple.lu |
+| 4 | Schneider | schneider@exemple.lu |
+| 5 | Nowak | NULL |
+
+\`SET\` dit quoi changer. \`WHERE\` dit **où**. On peut changer plusieurs colonnes en les séparant par une virgule, et utiliser l’ancienne valeur : \`SET prix = prix * 1.03\`.
+
+## Effacer
+
+\`\`\`sql
+DELETE FROM rendez_vous
+WHERE statut = 'annulé';
+
+SELECT COUNT(*) AS restants FROM rendez_vous;
+\`\`\`
+
+| restants |
+| 13 |
+
+\`DELETE\` enlève des lignes entières. Pour vider une seule case, on fait un \`UPDATE … SET colonne = NULL\`.
+
+## Le mot qui manque
+
+!attention [Sans WHERE, c’est tout le monde] \`UPDATE proprietaires SET courriel = 'ferreira@exemple.lu'\` donne la même adresse aux cinq clients. \`DELETE FROM visites\` vide la table. La base obéit, sans demander « Êtes-vous sûr ? »
+
+Prenez cette habitude, une fois pour toutes :
+
+%flux Écrire sans trembler : Écrire d’abord un SELECT avec le même WHERE > Regarder les lignes et les compter > Remplacer SELECT par UPDATE ou DELETE > Comparer le nombre de lignes touchées
+
+Le logiciel répond toujours combien de lignes ont changé. Vous en attendiez 1 et il en annonce 4 812 ? Ne fermez rien : le prochain chapitre vous sauvera.
+
+## Ajouter ou modifier ?
+
+« Si le client existe, mets à jour. Sinon, ajoute-le. » Ce besoin a son mot : \`ON CONFLICT\`.
+
+\`\`\`sql
+INSERT INTO articles (id, nom, famille, prix, seuil)
+VALUES (4, 'Collier antipuces', 'hygiène', 25, 10)
+ON CONFLICT (id) DO UPDATE SET prix = excluded.prix;
+
+SELECT id, nom, prix FROM articles WHERE id = 4;
+\`\`\`
+
+| id | nom | prix |
+| 4 | Collier antipuces | 25 |
+
+\`excluded\` désigne la ligne qui voulait entrer. SQL Server et Oracle utilisent \`MERGE\`. MySQL dit \`ON DUPLICATE KEY UPDATE\`.
+
+!scene [Vendredi, 17 h 58] Un collègue de Weber corrige une adresse. Il est pressé. Il sélectionne la requête à la souris, et oublie la dernière ligne. Entrée. « 5 lignes modifiées. » Tous les clients habitent maintenant Kehlen. Il a appris deux choses ce soir-là : ne jamais écrire dans une base le vendredi à 17 h 58, et toujours lire le \`WHERE\` à voix haute.
+
+?! Le prix de tous les articles de la famille « nourriture » augmente de 2 euros. Écrivez la vérification, puis la modification.
+> D’abord, on regarde : \`SELECT nom, prix FROM articles WHERE famille = 'nourriture'\`. Trois lignes. Ensuite :
+> \`\`\`sql
+> UPDATE articles
+> SET prix = prix + 2
+> WHERE famille = 'nourriture';
+> SELECT nom, prix FROM articles WHERE famille = 'nourriture';
+> \`\`\`
+> | nom | prix |
+> | Croquettes chien 10 kg | 50 |
+> | Croquettes chat 4 kg | 31 |
+> | Foin 2 kg | 11 |
+> Trois lignes attendues, trois lignes modifiées.
+
+? Que fait \`DELETE FROM visites\` sans \`WHERE\` ?
++ Il efface toutes les lignes de la table
+~ Il affiche une question de confirmation
+~ Il efface la table et ses colonnes
+> La table reste, mais vide. Pour supprimer la table elle-même, le mot est \`DROP TABLE\`.
+
+= INSERT : Ordre qui ajoute des lignes dans une table.
+= UPDATE : Ordre qui modifie des lignes existantes.
+= DELETE : Ordre qui efface des lignes entières.
+
+!retenir On écrit d’abord le \`SELECT\`, on compte, puis on modifie. Et l’on relit le \`WHERE\` à voix haute.
+
+# Tout ou rien | 4
+
+Un virement de 100 euros, c’est deux gestes : retirer 100 euros ici, ajouter 100 euros là. Coupure de courant entre les deux. Où sont les 100 euros ? Nulle part. Une base sérieuse refuse cette histoire. Elle groupe les gestes dans une **transaction** : tous, ou aucun.
+
+## Trois mots
+
+| Mot | Il dit |
+| \`BEGIN\` | Je commence. Rien n’est définitif |
+| \`COMMIT\` | Tout est bon. Grave tout |
+| \`ROLLBACK\` | Je me suis trompé. Oublie tout |
+
+\`\`\`sql
+BEGIN;
+DELETE FROM paiements;
+SELECT COUNT(*) AS pendant FROM paiements;
+ROLLBACK;
+SELECT COUNT(*) AS apres FROM paiements;
+\`\`\`
+
+| apres |
+| 12 |
+
+Pendant la transaction, la table était vide. Après \`ROLLBACK\`, les douze paiements sont revenus. Vous venez de survivre à la pire erreur du chapitre précédent.
+
+## Un vrai cas
+
+Gribouille passe un bilan. Il faut écrire la visite, ses deux soins, et le paiement. Quatre lignes dans trois tables. Une visite sans soins, ou des soins sans visite, n’auraient aucun sens.
+
+\`\`\`sql
+BEGIN;
+INSERT INTO visites VALUES (13, 5, '2026-11-24', 'bilan', 97, 1);
+INSERT INTO lignes_visite VALUES (13, 1, 42), (13, 6, 55);
+INSERT INTO paiements VALUES (13, 13, '2026-11-24', 97, 'carte');
+COMMIT;
+
+SELECT v.id, v.montant, SUM(l.prix_facture) AS soins
+FROM visites AS v JOIN lignes_visite AS l ON l.visite_id = v.id
+WHERE v.id = 13 GROUP BY v.id;
+\`\`\`
+
+| id | montant | soins |
+| 13 | 97 | 97 |
+
+Si une seule ligne avait été refusée, par exemple un soin inconnu, rien n’aurait été gardé.
+
+## La méthode du filet
+
+Pour toute correction un peu large :
+
+1. \`BEGIN\`.
+2. La modification.
+3. Un \`SELECT\` de contrôle : combien de lignes, quel total ?
+4. C’est bon : \`COMMIT\`. C’est étrange : \`ROLLBACK\`, puis on réfléchit.
+
+!attention [La transaction oubliée] Une transaction ouverte retient des lignes. Vous écrivez \`BEGIN\`, vous modifiez, vous partez déjeuner. Pendant ce temps, tout le monde attend derrière vous. Ouvrez tard, fermez vite.
+
+## Une base qui valide toute seule
+
+La plupart des logiciels valident **chaque ordre** tout de suite, si l’on n’a pas écrit \`BEGIN\`. On appelle cela la validation automatique. Alors \`ROLLBACK\` ne peut plus rien. Apprenez à connaître le réglage de votre outil **avant** d’en avoir besoin.
+
+!exemple [Le panier de courses] Sur un site marchand, le clic sur « Payer » fait souvent cinq choses : créer la commande, écrire ses lignes, baisser le stock, enregistrer le paiement, vider le panier. Dans une transaction, le client a tout, ou il recommence. Sans transaction, il a parfois payé un panier vide.
+
+?! Un programme de paie écrit 80 bulletins, un par un, sans transaction. Il s’arrête au bulletin 47, à cause d’un salarié sans adresse. Quel est le problème, et que proposez-vous ?
+> Quarante-six bulletins existent, trente-quatre manquent. Si l’on relance, les quarante-six premiers seront créés deux fois.
+> Solution 1 : tout mettre dans une transaction. En cas d’erreur, rien n’est écrit. On corrige l’adresse et on relance.
+> Solution 2, en plus : une contrainte d’unicité sur le salarié et le mois. Un double devient impossible.
+> Et une vérification avant de commencer : quels salariés ont une fiche incomplète ?
+
+? Que fait \`ROLLBACK\` après un \`COMMIT\` ?
++ Rien : c’est déjà gravé
+~ Il annule la dernière heure
+~ Il efface la table
+> On annule **avant** de valider. Après, il ne reste que la sauvegarde.
+
+= Transaction : Groupe d’ordres que la base accepte entièrement ou refuse entièrement.
+= ROLLBACK : Annulation de tout ce qui a été fait depuis le début de la transaction.
+
+!retenir \`BEGIN\`, modifier, compter, puis \`COMMIT\` ou \`ROLLBACK\`. Jamais de grande correction sans filet.
+
+# Deux personnes en même temps | 4
+
+Il reste une place chez Mme Hoffmann, à 10 heures. Weber la donne à Mme Lentz au téléphone. Au même instant, M. Nowak la réserve sur le site. Qui a la place ?
+
+## Le verrou
+
+Quand quelqu’un modifie une ligne, la base pose un **verrou** : un petit cadenas. Le suivant attend que la première transaction soit finie. Puis il reprend, avec la valeur à jour.
+
+%flux Deux ventes du dernier article : Alice demande la ligne > La base la verrouille > Bob demande la même ligne et attend > Alice valide, stock à zéro > Bob voit zéro et reçoit un refus
+
+Encore faut-il écrire la bonne requête. Comparez.
+
+| Mauvaise façon | Bonne façon |
+| Lire le stock, le garder dans le programme, soustraire 1, puis écrire le résultat | Demander à la base de soustraire, avec une condition |
+| Deux personnes lisent 1, et deux personnes écrivent 0 | La seconde ne trouve plus de ligne à modifier |
+
+\`\`\`sql
+CREATE TABLE places (heure TEXT PRIMARY KEY, libres INTEGER);
+INSERT INTO places VALUES ('10:00', 1);
+
+UPDATE places SET libres = libres - 1
+WHERE heure = '10:00' AND libres > 0;   -- 1 ligne : réservé
+UPDATE places SET libres = libres - 1
+WHERE heure = '10:00' AND libres > 0;   -- 0 ligne : complet
+
+SELECT * FROM places;
+\`\`\`
+
+| heure | libres |
+| 10:00 | 0 |
+
+La condition \`libres > 0\` et la soustraction sont dans **le même ordre**. Personne ne peut se glisser entre les deux. Le programme lit ensuite le nombre de lignes modifiées : 1, c’est réservé ; 0, c’est trop tard.
+
+## Que voit-on pendant que l’autre écrit ?
+
+Une base protège aussi ceux qui lisent. Elle propose plusieurs niveaux de protection, du plus souple au plus strict.
+
+| Niveau | Ce qu’il promet | Prix |
+| \`READ COMMITTED\` | On ne lit que ce qui est validé | Deux lectures de suite peuvent différer |
+| \`REPEATABLE READ\` | Une ligne déjà lue ne change plus | Un peu plus d’attente ou de refus |
+| \`SERIALIZABLE\` | Comme si chacun passait à son tour | Certaines transactions sont à refaire |
+
+PostgreSQL choisit le premier par défaut, et MySQL le deuxième. Pour un tableau de bord, le réglage habituel suffit. Pour de l’argent qui change de compte, posez la question à un spécialiste.
+
+## Chacun attend l’autre
+
+Alice tient la ligne A et veut la ligne B. Bob tient la ligne B et veut la ligne A. Personne ne bouge. C’est un **interblocage**, « deadlock » en anglais. La base s’en aperçoit, annule l’un des deux, et l’autre continue. Le remède : toujours prendre les lignes dans le même ordre, et faire des transactions courtes.
+
+## Le numéro de version
+
+Deux collègues ouvrent la même fiche client. L’un corrige l’adresse. L’autre, dix minutes plus tard, enregistre le téléphone… et remet l’ancienne adresse. Pas de panne, pas d’erreur. Juste un travail perdu.
+
+La solution : une colonne \`version\`. On écrit \`UPDATE … SET version = version + 1 WHERE id = 7 AND version = 3\`. Si quelqu’un est passé avant, la version n’est plus 3, et zéro ligne change. Le programme affiche alors : « Cette fiche a été modifiée entre-temps. Voulez-vous voir les changements ? »
+
+!attention [Le test en solo] Seul sur votre ordinateur, tout marche. Le problème n’apparaît qu’à deux. Quand vous testez une réservation, un stock ou une caisse, ouvrez toujours **deux** fenêtres.
+
+?! Une salle de cinéma a vendu deux fois le fauteuil F12. Le programme fait : \`SELECT\` pour vérifier que le fauteuil est libre, puis \`INSERT\` du billet. Donnez deux réparations.
+> Une contrainte \`UNIQUE\` sur la séance et le fauteuil. Le second \`INSERT\` est refusé par la base, quoi que fasse le programme.
+> Et un programme qui sait lire ce refus : « Ce fauteuil vient d’être pris, en voici d’autres. »
+> La vérification par \`SELECT\` reste utile pour afficher le plan de la salle. Elle ne protège pas : entre la question et l’achat, il peut se passer trois minutes.
+
+? Comment baisser un stock sans risque ?
++ \`UPDATE … SET stock = stock - 1 WHERE … AND stock > 0\`
+~ Lire le stock, calculer, puis l’écrire
+~ Demander aux clients d’attendre
+> Un seul ordre, avec sa condition : personne ne se glisse au milieu.
+
+= Verrou : Cadenas posé par la base sur une ligne pendant qu’une transaction la modifie.
+= Interblocage : Situation où deux transactions s’attendent l’une l’autre. En anglais, « deadlock ».
+
+!retenir La condition et le changement dans le même ordre, une contrainte derrière, et un test à deux fenêtres.
+
+# Le carnet de santé | 4
 
 Un animal ne dit pas « j’ai mal ». Il boite, il mange moins, il se cache. Une base non plus ne se plaint pas. Il faut savoir regarder.
 
-## Le carnet de santé
-
-Pour chaque table importante, notez cinq mesures et regardez-les chaque semaine.
+## Cinq mesures par semaine
 
 | Mesure | Requête | Alerte si |
 | Nombre de lignes | \`COUNT(*)\` | Il baisse, ou double d’un coup |
-| Fraîcheur | \`MAX(jour)\` | La dernière date a plus de deux jours |
-| Trous | \`COUNT(*) - COUNT(courriel)\` | La part dépasse 10 % |
+| Fraîcheur | \`MAX(jour)\` | La dernière date est trop vieille |
+| Trous | \`COUNT(*) - COUNT(…)\` | La part dépasse 10 % |
 | Doublons | \`COUNT(*) - COUNT(DISTINCT …)\` | Plus de zéro sur une clé |
-| Valeurs hors limites | \`COUNT(*)\` avec un \`WHERE\` | Plus de zéro |
+| Hors limites | \`COUNT(*)\` avec un \`WHERE\` | Plus de zéro |
 
 La **fraîcheur** est la plus oubliée. Un beau graphique qui s’arrête mardi dernier trompe tout le monde jusqu’au vendredi.
 
-## Le dictionnaire
+## Une seule requête pour tout voir
 
-Une page par table. Pas un roman.
+\`\`\`sql
+SELECT 'propriétaires' AS quoi, COUNT(*) AS lignes,
+       SUM(courriel IS NULL) AS trous, NULL AS dernier
+FROM proprietaires
+UNION ALL
+SELECT 'visites', COUNT(*), SUM(motif IS NULL), MAX(jour) FROM visites
+UNION ALL
+SELECT 'paiements', COUNT(*), SUM(moyen IS NULL), MAX(jour) FROM paiements
+UNION ALL
+SELECT 'mouvements', COUNT(*), SUM(jour IS NULL), MAX(jour) FROM mouvements;
+\`\`\`
 
-| Colonne | Sens | Règle | Responsable |
-| montant | Prix de la visite, TVA comprise, en euros | Plus grand que zéro | L’accueil |
-| motif | Raison principale de la visite | Dans la liste fermée | Le vétérinaire |
-| \`ne_le\` | Date de naissance, estimée si besoin | Pas dans le futur | L’accueil |
+| quoi | lignes | trous | dernier |
+| propriétaires | 5 | 2 | NULL |
+| visites | 12 | 0 | 2026-09-22 |
+| paiements | 12 | 0 | 2026-07-15 |
+| mouvements | 27 | 0 | 2026-10-10 |
 
-Le mot important est **responsable**. Une donnée sans responsable est une plante sans personne pour l’arroser.
+Une lecture rapide suffit : deux courriels manquent sur cinq propriétaires. Et la dernière visite date de septembre, alors que le stock bouge jusqu’en octobre. Quelqu’un a-t-il oublié de saisir les visites d’octobre ?
 
-## Réparer sans casser
+## Des vérifications entre tables
 
-1. Copier la table avant de toucher quoi que ce soit.
-2. Écrire la correction comme une requête, pas à la main : on pourra la relire et la refaire.
-3. La lancer dans une transaction, compter, vérifier, valider.
-4. Ajouter la contrainte qui empêchera le retour du problème.
-5. Noter la date, la cause et le nombre de lignes corrigées.
+Les erreurs les plus sournoises sont **entre** les tables. Écrivez des phrases qui doivent toujours être vraies, puis cherchez celles qui sont fausses.
 
-!exemple [Quatre orthographes pour Pétange] La clinique découvre « Pétange », « Petange », « PETANGE » et « Petingen ». Une table de correspondance à deux colonnes, l’ancien nom et le bon, corrige tout en une requête. Et la saisie propose désormais une liste.
+| La phrase | Si elle est fausse |
+| Le montant d’une visite est la somme de ses soins | Une ligne a été oubliée ou changée |
+| Personne n’a payé plus que sa facture | Un paiement est entré deux fois |
+| Un rendez-vous « venu » a une visite le même jour | La visite n’a pas été saisie |
+| Un stock n’est jamais négatif | Une livraison n’a pas été notée |
+
+\`\`\`sql
+SELECT DATE(r.debut) AS jour, a.nom
+FROM rendez_vous AS r
+JOIN animaux AS a ON a.id = r.animal_id
+WHERE r.statut = 'venu'
+  AND NOT EXISTS (
+    SELECT 1 FROM visites AS v
+    WHERE v.animal_id = r.animal_id AND v.jour = DATE(r.debut));
+\`\`\`
+
+| jour | nom |
+| 2026-10-05 | Biscuit |
+| 2026-10-05 | Rex |
+| 2026-10-05 | Noisette |
+| 2026-10-06 | Gribouille |
+| 2026-10-06 | Biscuit |
+| … | … |
+
+Les dix rendez-vous honorés n’ont **aucune** visite. L’hypothèse était bonne : la semaine d’octobre n’a pas été saisie. Dix visites à environ 110 euros : plus de mille euros de factures jamais faites.
+
+!scene [Mille euros sous un classeur] Weber ouvre le tiroir. La pile de fiches d’octobre est là, sous un classeur, avec un trombone. « On devait les entrer le vendredi », dit-il. « Quel vendredi ? », demande Lia. Elle ajoute la vérification à la liste du lundi. Le tiroir n’a plus jamais débordé.
+
+## Des tests qui tournent la nuit
+
+Un professionnel range ces vérifications dans un fichier. Un programme les lance chaque nuit. Chaque test cherche des **lignes fautives**. Zéro ligne : vert. Une ligne : rouge, et un message part. Des outils gratuits comme dbt font exactement cela.
+
+!attention [La vérification qui crie toujours] Une alerte rouge tous les matins finit par ne plus être lue. Si une règle a des exceptions connues, écrivez-les dans la règle. Le rouge doit rester rare.
 
 ?! Le nombre de visites par semaine passe de 60 à 122. Personne n’a travaillé davantage. Quelles hypothèses vérifiez-vous, et dans quel ordre ?
 > D’abord les doublons : un fichier a peut-être été chargé deux fois. \`GROUP BY animal_id, jour, motif HAVING COUNT(*) > 1\` le montre en une minute.
@@ -50638,17 +55404,309 @@ Le mot important est **responsable**. Une donnée sans responsable est une plant
 > La date la plus récente dit jusqu’où vont les données.
 
 = Fraîcheur : Âge de la donnée la plus récente.
+
+!retenir Compter, dater, chercher les trous, et vérifier les phrases qui doivent toujours être vraies.
+
+# La chasse aux doublons | 4
+
+Un client en double reçoit deux courriers. Il s’agace. Un paiement en double fausse les comptes. Le comptable s’agace. Un doublon paraît petit. Il fait grandir tous les totaux.
+
+## Trois sortes de doublons
+
+| Sorte | Exemple | Comment le trouver |
+| Parfait | Deux lignes identiques | \`GROUP BY\` sur toutes les colonnes |
+| Déguisé | « Weis » et «  weis  » | Nettoyer, puis \`GROUP BY\` |
+| Ressemblant | « Schmit » et « Schmidt » | Comparer d’autres indices, puis demander à un humain |
+
+## Choisir l’empreinte
+
+Une **empreinte** est l’ensemble des colonnes qui disent « c’est la même personne ». Le nom seul ne suffit pas : nous avons deux vrais Hansen. Nom et téléphone nettoyés, c’est mieux.
+
+\`\`\`sql
+SELECT LOWER(TRIM(nom)) AS nom,
+       REPLACE(telephone, ' ', '') AS tel,
+       COUNT(*) AS fois,
+       GROUP_CONCAT(ligne) AS lignes
+FROM import_clients
+GROUP BY 1, 2
+HAVING COUNT(*) > 1;
+\`\`\`
+
+| nom | tel | fois | lignes |
+| marques | 661300403 | 2 | 4,10 |
+| weis | 621100201 | 2 | 1,2 |
+
+\`GROUP BY 1, 2\` veut dire « selon la première et la deuxième colonne affichées ». \`GROUP_CONCAT\` recopie les numéros des lignes côte à côte. PostgreSQL dit \`STRING_AGG\`.
+
+Les Hansen ne sont pas dans la liste : l’un n’a pas de téléphone. Très bien. Dans le doute, on garde deux fiches.
+
+## Lequel garder ?
+
+Il faut une règle, écrite avant de commencer : la plus ancienne, la plus récente, ou la plus complète ? \`ROW_NUMBER\` applique la règle et numérote.
+
+\`\`\`sql
+WITH rangees AS (
+  SELECT ligne, nom, commune,
+         ROW_NUMBER() OVER (
+           PARTITION BY LOWER(TRIM(nom)), REPLACE(telephone, ' ', '')
+           ORDER BY ligne) AS n
+  FROM import_clients
+)
+SELECT ligne, nom, commune FROM rangees WHERE n > 1;
+\`\`\`
+
+| ligne | nom | commune |
+| 10 | Marques | Pétange |
+| 2 |   weis  | mersch |
+
+Voilà les lignes **en trop**. On les regarde. Puis, et seulement alors, on agit.
+
+%flux Fusionner deux fiches sans rien perdre : Choisir la fiche à garder > Compléter ses cases vides avec l’autre > Déplacer les commandes et les visites vers elle > Archiver l’autre > Empêcher le retour avec UNIQUE
+
+L’étape du milieu est la plus oubliée. Si l’on efface la fiche 10 alors que trois commandes pointent vers elle, ces commandes deviennent orphelines. Ou la base refuse, si les clés étrangères sont bien posées. Merci, les clés étrangères.
+
+!attention [Fusionner deux vraies personnes] Deux jumeaux, un père et son fils du même nom, deux Hansen : une fusion trop rapide mélange deux dossiers. Dans un hôpital, c’est dangereux. Un doublon se corrige facilement. Une fausse fusion, presque jamais.
+
+## D’où viennent-ils ?
+
+- Un formulaire envoyé deux fois, parce que la page était lente.
+- Un fichier importé deux fois, parce que quelqu’un n’était pas sûr.
+- Une recherche trop stricte : on tape « Weis », on ne trouve pas « weis », on crée une fiche.
+- Deux logiciels qui ne se parlent pas.
+
+Nettoyer sans fermer le robinet, c’est essuyer le sol sous une fuite. Une contrainte \`UNIQUE\`, une recherche tolérante, un import qui refuse deux fois le même fichier : voilà le robinet.
+
+?! Une association a 4 000 adhérents. 180 paires ont le même nom et la même date de naissance. Proposez une règle en trois niveaux.
+> Niveau 1, automatique : même nom, même date de naissance **et** même courriel. On fusionne, en gardant une trace.
+> Niveau 2, à vérifier : même nom et même date de naissance, mais courriel différent. Une personne regarde l’adresse et l’historique.
+> Niveau 3, on ne touche pas : même nom seulement.
+> Et l’on garde la liste des fusions pendant un an, pour pouvoir revenir en arrière.
+
+? Pourquoi ne pas chercher les doublons sur le nom seul ?
++ Deux vraies personnes peuvent porter le même nom
+~ Le nom est une donnée interdite
+~ \`GROUP BY\` ne marche pas sur du texte
+> Il faut plusieurs indices pour reconnaître quelqu’un.
+
+= Empreinte : Ensemble de colonnes nettoyées qui permet de dire que deux lignes parlent de la même chose.
+
+!retenir Une empreinte, une règle pour choisir, une fusion qui déplace tout, et une contrainte pour fermer le robinet.
+
+# Nettoyer un fichier reçu | 4
+
+« Tu peux charger ce petit fichier ? Dix lignes, cinq minutes. » Dix lignes, oui. Mais quelles lignes ! La clinique reprend la clientèle d’un cabinet qui ferme. Voici son fichier.
+
+\`\`\`sql
+SELECT * FROM import_clients;
+\`\`\`
+
+| ligne | nom | commune | telephone | inscrit |
+| 1 | Weis | Mersch | 621 100 201 | 2024-03-05 |
+| 2 |   weis  | mersch | 621100201 | 05/03/2024 |
+| 3 | Thill | Petange | 691 200 302 | 2023-11-18 |
+| 4 | Marques | PETANGE | 661 300 403 | 2025-01-09 |
+| 5 | Hansen | Pétange | NULL | 2022-07-30 |
+| 6 | Hansen | Mersch | 621 500 605 | 2024-02-14 |
+| 7 | Braun | Mamer  | 691 600 706 | 14/02/2025 |
+| 8 |   | Mamer | 661 700 807 | 2025-05-20 |
+| 9 | Da Silva | Kehlen | 621 800 908 | 2030-01-01 |
+| 10 | Marques | Pétange | 661300403 | 2025-01-09 |
+
+## Lire avant de laver
+
+| Ce que l’on voit | Lignes | Le problème |
+| Espaces et minuscules | 2, 7 | « weis » n’est pas égal à « Weis » |
+| Accents perdus, majuscules | 3, 4 | Trois orthographes pour Pétange |
+| Dates à l’envers | 2, 7 | Deux façons d’écrire |
+| Date dans le futur | 9 | Inscrit en 2030 ? |
+| Nom vide | 8 | Personne au téléphone |
+| Doublons | 1 et 2, 4 et 10 | Même client, deux lignes |
+
+Première règle : **on ne corrige jamais le fichier d’origine**. On le charge tel quel dans une table à part, toute en texte. C’est le vestiaire. On garde ainsi la preuve de ce que l’on a reçu.
+
+%flux Du fichier à la base : Charger tel quel dans une table d’attente > Nettoyer dans une requête > Trier entre lignes propres et lignes refusées > Montrer les refus à quelqu’un > Verser les lignes propres
+
+## Le lavage
+
+\`\`\`sql
+WITH bon_nom(brut, propre) AS (
+  VALUES ('petange', 'Pétange'), ('pétange', 'Pétange'),
+         ('mersch', 'Mersch'), ('mamer', 'Mamer'), ('kehlen', 'Kehlen')
+)
+SELECT i.ligne,
+       TRIM(i.nom) AS nom,
+       b.propre AS commune,
+       REPLACE(i.telephone, ' ', '') AS tel,
+       CASE WHEN i.inscrit LIKE '__/__/____'
+            THEN SUBSTR(i.inscrit, 7, 4) || '-' ||
+                 SUBSTR(i.inscrit, 4, 2) || '-' ||
+                 SUBSTR(i.inscrit, 1, 2)
+            ELSE i.inscrit END AS inscrit
+FROM import_clients AS i
+LEFT JOIN bon_nom AS b ON b.brut = LOWER(TRIM(i.commune));
+\`\`\`
+
+| ligne | nom | commune | tel | inscrit |
+| 1 | Weis | Mersch | 621100201 | 2024-03-05 |
+| 2 | weis | Mersch | 621100201 | 2024-03-05 |
+| 3 | Thill | Pétange | 691200302 | 2023-11-18 |
+| 4 | Marques | Pétange | 661300403 | 2025-01-09 |
+| 5 | Hansen | Pétange | NULL | 2022-07-30 |
+| 6 | Hansen | Mersch | 621500605 | 2024-02-14 |
+| 7 | Braun | Mamer | 691600706 | 2025-02-14 |
+| 8 |   | Mamer | 661700807 | 2025-05-20 |
+| 9 | Da Silva | Kehlen | 621800908 | 2030-01-01 |
+| 10 | Marques | Pétange | 661300403 | 2025-01-09 |
+
+La petite table \`bon_nom\` est une **table de correspondance** : à gauche ce que l’on reçoit, à droite ce que l’on veut. Bien plus lisible que cinq \`REPLACE\` empilés, et facile à compléter. Le \`LEFT JOIN\` laisse un vide si une commune est inconnue : on la verra tout de suite.
+
+!attention [Le 05/03 ambigu] Le 5 mars, ou le 3 mai ? Un fichier américain écrit le mois d’abord. Si toutes les dates ont un jour inférieur à 13, impossible de deviner. Demandez à celui qui a envoyé le fichier. Ne choisissez pas au hasard.
+
+## Trier
+
+Chaque ligne refusée reçoit sa raison.
+
+\`\`\`sql
+SELECT ligne, nom,
+       CASE WHEN TRIM(nom) = '' THEN 'nom vide'
+            WHEN telephone IS NULL THEN 'téléphone manquant'
+            WHEN inscrit > '2026-12-31' THEN 'date dans le futur'
+       END AS raison
+FROM import_clients
+WHERE TRIM(nom) = '' OR telephone IS NULL OR inscrit > '2026-12-31';
+\`\`\`
+
+| ligne | nom | raison |
+| 5 | Hansen | téléphone manquant |
+| 8 |   | nom vide |
+| 9 | Da Silva | date dans le futur |
+
+Trois lignes à montrer à un humain. On ne les jette pas, on ne les invente pas. On demande.
+
+Attention à la troisième condition : elle compare du texte. Pour les dates encore écrites « 05/03/2024 », la comparaison ne veut rien dire. Il faut donc nettoyer les dates **d’abord**, puis trier. Ici, par chance, le résultat est juste. On ne construit rien sur la chance.
+
+!exemple [Le compte est bon] À la fin, additionnez : 10 lignes reçues = 5 versées + 2 doublons + 3 refusées. Si le compte n’est pas bon, une ligne s’est perdue en route. Ce petit calcul prend dix secondes. Il figure dans tous les imports sérieux.
+
+?! Écrivez la requête qui compte, dans le fichier, les lignes dont la commune n’est pas déjà écrite exactement comme dans la table \`proprietaires\`.
+> \`\`\`sql
+> SELECT COUNT(*) AS a_corriger
+> FROM import_clients AS i
+> WHERE NOT EXISTS (
+>   SELECT 1 FROM proprietaires AS p WHERE p.commune = i.commune
+> );
+> \`\`\`
+> | \`a_corriger\` |
+> | 6 |
+> Attention à l’interprétation : « Mersch » est bien écrit, mais aucun de nos clients n’y habite encore. Absent ne veut pas dire faux.
+
+? Où charge-t-on un fichier reçu ?
++ Dans une table d’attente, tel quel
+~ Directement dans la table des clients
+~ Dans un courriel
+> On garde l’original intact, et l’on nettoie dans une requête que l’on peut relancer.
+
+= Table d’attente : Table où l’on charge un fichier tel qu’il est arrivé, avant de le nettoyer. En anglais, « staging ».
+= Table de correspondance : Petite table qui donne, pour chaque écriture reçue, la bonne écriture.
+
+!retenir Charger tel quel, laver par requête, trier avec une raison, et vérifier que le compte est bon.
+
+# Réparer sans casser | 4
+
+Vous avez trouvé une erreur : « Petange », sans accent, dans 312 fiches. La main vous démange. Respirez. Une réparation ratée fait plus de dégâts que l’erreur.
+
+## Cinq gestes
+
+1. **Copier** la table avant de toucher quoi que ce soit.
+2. **Écrire** la correction comme une requête, pas à la main. On pourra la relire et la refaire.
+3. **Lancer** dans une transaction, compter, vérifier, valider.
+4. **Empêcher** le retour du problème avec une contrainte ou une liste.
+5. **Noter** la date, la cause et le nombre de lignes corrigées.
+
+\`\`\`sql
+CREATE TABLE copie_import AS SELECT * FROM import_clients;
+
+BEGIN;
+UPDATE import_clients
+SET commune = 'Pétange'
+WHERE LOWER(TRIM(commune)) IN ('petange', 'pétange');
+SELECT commune, COUNT(*) AS lignes
+FROM import_clients GROUP BY commune ORDER BY commune;
+\`\`\`
+
+| commune | lignes |
+| Kehlen | 1 |
+| Mamer | 1 |
+| Mamer  | 1 |
+| Mersch | 2 |
+| Pétange | 4 |
+| mersch | 1 |
+
+Pétange compte maintenant quatre lignes. Le total fait toujours dix. On peut valider. Remarquez « Mamer » deux fois : une espace se cache à la fin. Et « mersch » attend son tour. Une réparation à la fois. Et si quelque chose ne va pas, \`ROLLBACK\`, ou bien la copie.
+
+## Ajouter une colonne à une base vivante
+
+Une base change : on ajoute une colonne, on en renomme une autre. Cela s’appelle une **migration**. Chaque changement est un petit fichier numéroté, gardé avec le programme.
+
+| Fichier | Il fait |
+| 014 | Ajoute la colonne \`langue\` aux propriétaires |
+| 015 | Remplit « français » là où c’est vide |
+| 016 | Rend la colonne obligatoire |
+
+Trois petits pas, et non un grand saut. Entre chaque pas, l’ancien programme continue de marcher.
+
+\`\`\`sql
+ALTER TABLE proprietaires ADD COLUMN langue TEXT;
+UPDATE proprietaires SET langue = 'français' WHERE langue IS NULL;
+UPDATE proprietaires SET langue = 'luxembourgeois' WHERE id = 1;
+
+SELECT nom, langue FROM proprietaires;
+\`\`\`
+
+| nom | langue |
+| Lentz | luxembourgeois |
+| Ferreira | français |
+| Dubois | français |
+| Schneider | français |
+| Nowak | français |
+
+!attention [Supprimer une colonne] Avant d’enlever une colonne, cherchez qui l’utilise : le site, le rapport du lundi, l’export du comptable. La bonne méthode : la renommer \`ancien_fax\`, attendre un mois, puis supprimer si personne n’a crié.
+
+## Le dictionnaire
+
+Beaucoup d’erreurs viennent d’un mot mal compris. Une page par table suffit. Pas un roman.
+
+| Colonne | Sens | Règle | Responsable |
+| montant | Prix de la visite, TVA comprise, en euros | Zéro ou plus | L’accueil |
+| motif | Raison principale de la visite | Dans la liste fermée | Le vétérinaire |
+| \`ne_le\` | Date de naissance, estimée si besoin | Pas dans le futur | L’accueil |
+
+Le mot important est **responsable**. Une donnée sans responsable est une plante sans personne pour l’arroser.
+
+!exemple [Quatre orthographes pour Pétange] La clinique découvre « Pétange », « Petange », « PETANGE » et « Petingen », le nom allemand. Une table de correspondance corrige tout en une requête. Et la saisie propose désormais une liste. Le dictionnaire note : « nom français, avec accent ». Plus personne n’hésite.
+
+?! Dans la table des paiements, 40 lignes portent la date du 1er janvier 1970. Que s’est-il passé, et que faites-vous ?
+> Beaucoup d’ordinateurs comptent le temps en secondes depuis le 1er janvier 1970. Une date vide, devenue zéro, s’affiche donc ainsi. Ce n’est pas une vraie date.
+> On ne devine pas la bonne : on cherche dans le journal du logiciel ou dans les relevés de la banque.
+> Si l’on ne trouve rien, on met \`NULL\`, qui dit honnêtement « on ne sait pas », plutôt qu’une fausse date.
+> Enfin, une contrainte \`CHECK (jour >= '2010-01-01')\` empêche le retour du fantôme.
+
+? Pourquoi écrire une correction sous forme de requête ?
++ On peut la relire, la refaire et la montrer
+~ C’est obligatoire selon la loi
+~ La souris ne fonctionne pas dans une base
+> Une correction à la main ne laisse aucune trace.
+
 = Dictionnaire de données : Page qui explique chaque colonne : sens, unité, règle, responsable.
 
-!retenir Compter, dater, chercher les trous et les doublons. Cinq mesures par semaine valent mieux qu’un grand nettoyage par an.
+!retenir Copier, écrire, compter, empêcher, noter. Une réparation qui ne laisse pas de trace sera refaite dans six mois.
 
-# Pourquoi c’est lent, et que faire | 4
+# Pourquoi c’est lent | 4
 
 La requête tourne. Le petit rond bleu aussi. Avant d’acheter un ordinateur plus gros, regardez comment la base cherche.
 
 ## Chercher dans un annuaire
 
-Un annuaire de 1 million de noms, rangé par ordre alphabétique. Vous l’ouvrez au milieu : trop loin ? Vous coupez encore en deux. En **vingt** coups, vous avez trouvé. Sans ordre alphabétique, il faut lire jusqu’à un million de noms.
+Un annuaire d’un million de noms, rangé par ordre alphabétique. Vous l’ouvrez au milieu : trop loin ? Vous coupez encore en deux. En **vingt** coups, vous avez trouvé. Sans ordre alphabétique, il faut lire jusqu’à un million de noms.
 
 Un **index** est cet annuaire. Il est rangé, et il donne l’adresse de la ligne.
 
@@ -50657,55 +55715,431 @@ Un **index** est cet annuaire. Il est rangé, et il donne l’adresse de la lign
 | 1 000 000 | 1 000 000 lignes | Environ 20 coups |
 | 1 000 000 000 | 1 milliard de lignes | Environ 30 coups |
 
+## Nous avons mesuré
+
+Pour ce livre, nous avons rempli une table SQLite d’un million de ventes, pour 50 000 clients. Puis nous avons cherché les ventes d’un seul client.
+
+| | Temps | Combien de fois plus vite ? |
+| Sans index | 38 millièmes de seconde | |
+| Avec un index sur le client | Moins de 0,1 millième | Plus de 300 fois |
+
+Votre ordinateur donnera d’autres nombres. L’écart, lui, sera du même genre. Et 38 millièmes de seconde, est-ce grave ? Pour une question, non. Pour une page qui en pose deux cents, cela fait presque huit secondes.
+
 ## Demander son plan au gardien
 
-Le mot \`EXPLAIN\`, placé devant une requête, montre le chemin choisi. Cherchez deux expressions : « lecture complète de la table », souvent écrite *seq scan* ou *scan*, et « recherche par index », *index scan* ou *search*. La première, sur une grande table, est la première suspecte.
+Le mot \`EXPLAIN\`, placé devant une requête, montre le chemin choisi.
+
+\`\`\`sql
+CREATE INDEX i_visites_animal ON visites (animal_id);
+
+EXPLAIN QUERY PLAN
+SELECT * FROM visites WHERE animal_id = 5;
+\`\`\`
+
+| Situation | Ce que SQLite répond |
+| Avant l’index | \`SCAN visites\` |
+| Après l’index | \`SEARCH visites USING INDEX …\` |
+
+**SCAN** : je lis tout. **SEARCH** : je saute au bon endroit. PostgreSQL dit *Seq Scan* et *Index Scan*. Essayez : effacez la première ligne et regardez la réponse changer.
 
 ## Les cinq causes habituelles
 
 | Cause | Exemple | Remède |
-| Pas d’index sur la clé étrangère | \`JOIN … ON v.animal_id = a.id\` | \`CREATE INDEX\` sur \`animal_id\` |
-| Une fonction cache la colonne | \`WHERE LOWER(nom) = 'rex'\` | Un index sur \`LOWER(nom)\`, ou une colonne propre |
-| Le joker au début | \`LIKE '%ex'\` | L’annuaire ne sert à rien si l’on ignore la première lettre |
-| Trop de colonnes demandées | \`SELECT *\` | Choisir ses colonnes |
-| Trop de lignes au départ | Filtrer après la jointure | Filtrer dès que possible |
+| Pas d’index sur la clé étrangère | \`ON v.animal_id = a.id\` | Un index sur \`animal_id\` |
+| Une fonction cache la colonne | \`LOWER(nom) = 'rex'\` | Un index sur \`LOWER(nom)\` |
+| Le joker au début | \`LIKE '%ex'\` | Aucun annuaire n’aide |
+| Trop de colonnes | \`SELECT *\` | Choisir ses colonnes |
+| La même question mille fois | Une requête par client | Une seule requête pour tous |
 
-!attention [Le remède de trop] Chaque index ralentit un peu les ajouts et prend de la place. On en crée un parce qu’une requête précise est lente, pas par décoration. Et l’on supprime ceux que personne n’utilise.
+La dernière cause mérite un mot. Un programme affiche 100 clients. Pour chacun, il demande ses commandes. Cela fait 101 questions au lieu d’une ou deux. Chaque question est rapide, et la page est lente. Les développeurs appellent cela « le problème N + 1 ».
 
-## Mesurer avant de changer
+!attention [Le test sur trois lignes] Sur votre petite base d’essai, tout est instantané. En production, il y a quatre millions de lignes. Testez avec une quantité réaliste, quitte à fabriquer de fausses lignes.
 
-Notez le temps avant. Changez **une** chose. Notez le temps après. Sinon, vous garderez dix « optimisations » dont neuf ne servent à rien.
-
-?! Une page affiche en 9 secondes les visites d’un animal. La table a 4 millions de lignes. La requête est \`SELECT * FROM visites WHERE animal_id = 812 ORDER BY jour DESC\`. Que proposez-vous ?
+?! Un site affiche en 9 secondes les visites d’un animal. La table a 4 millions de lignes. La requête est \`SELECT * FROM visites WHERE animal_id = 812 ORDER BY jour DESC\`. Que proposez-vous ?
 > Un index sur (\`animal_id\`, jour) : la base saute directement à l’animal 812, et les dates sont déjà rangées.
 > Choisir les colonnes affichées au lieu de l’étoile.
 > Ajouter \`LIMIT 20\` si la page ne montre que les vingt dernières.
-> Mesurer après chaque changement. Le premier suffit sans doute : quelques millisecondes au lieu de 9 secondes.
+> Mesurer après chaque changement. Le premier suffit sans doute.
 
-? Pourquoi \`LIKE '%ex'\` ne profite-t-il pas d’un index ordinaire ?
-+ L’index est rangé par le début du mot, et l’on ne connaît que la fin
-~ Le signe % est interdit
-~ Les mots courts ne sont pas indexés
-> Cherchez dans un dictionnaire tous les mots qui finissent par « ex » : il faut tout lire.
+? Que veut dire \`SCAN\` dans un plan ?
++ La base lit toute la table
+~ La base utilise un index
+~ La base cherche un virus
+> Sur une petite table, ce n’est pas un problème. Sur une grande, c’est le premier suspect.
 
+= Index : Copie rangée d’une ou plusieurs colonnes, qui permet de trouver une ligne sans tout lire.
 = Plan d’exécution : Chemin choisi par la base pour répondre à une requête. On le voit avec EXPLAIN.
 = Lecture complète : Lecture de toutes les lignes d’une table, l’une après l’autre.
 
-!retenir Un index est un annuaire. On le crée pour une question précise, et l’on mesure avant et après.
+!retenir Un index est un annuaire. \`SCAN\` lit tout, \`SEARCH\` saute au bon endroit. Et l’on demande son plan au gardien avant d’accuser l’ordinateur.
 
-# Garder les secrets | 4
+# Bien choisir un index | 4
 
-La base des Quatre-Pattes contient des noms, des adresses, des impayés. Rien de spectaculaire. Assez pour nuire, pourtant, si elle se promène.
+Si un index accélère tout, pourquoi ne pas en mettre partout ? Parce que chaque annuaire doit être tenu à jour. À chaque ligne ajoutée, la base corrige la table **et** tous les annuaires.
+
+## Ce que coûte un index
+
+Même table d’un million de ventes. Nous avons ajouté 20 000 lignes d’un coup.
+
+%barres Temps pour ajouter 20 000 lignes : Sans index 22 ms > Un index 100 ms > Quatre index 260 ms
+
+| | Taille du fichier |
+| Sans index | 31 Mo |
+| Un index | 43 Mo |
+| Quatre index | 98 Mo |
+
+Quatre index : douze fois plus de temps pour écrire, trois fois plus de place. Pour une base que l’on lit cent fois plus qu’on ne l’écrit, c’est un bon échange. Pour un capteur qui écrit mille mesures par seconde, sûrement pas.
+
+## Quand l’index ne sert à rien
+
+Toujours sur le million de ventes, nous avons cherché par date, quinze fois avec l’index et quinze fois sans. Voici le temps du milieu, en millièmes de seconde.
+
+| On demande… | Sans index | Avec l’index |
+| Un seul jour, 990 ventes | 40 | 2 |
+| Un vingtième de la table | 80 | 95 |
+| Un quart de la table | 245 | 503 |
+
+Pour un jour, l’index va vingt fois plus vite. Pour un quart de la table, il va **deux fois moins vite** ! Logique : pour lire un livre sur quatre, on parcourt les rayons ; on ne cherche pas chaque titre dans le catalogue. Les bases le savent, en général. Elles estiment le nombre de lignes, puis choisissent. Elles peuvent donc ignorer votre bel index, et avoir raison.
+
+Un index est utile quand la colonne **trie finement** : un numéro de client, un courriel, une date précise.
+
+## L’ordre des colonnes
+
+Un index peut porter sur deux colonnes. Il est alors rangé comme un annuaire : par nom, **puis** par prénom.
+
+| Index sur (\`client_id\`, jour) | Il aide ? |
+| \`WHERE client_id = 7\` | Oui |
+| \`WHERE client_id = 7 AND jour >= …\` | Oui, parfaitement |
+| \`WHERE jour >= …\` seul | Non, ou presque |
+
+Cherchez tous les « Marie » dans un annuaire rangé par nom de famille : il ne vous aide pas. Mettez d’abord la colonne testée avec \`=\`, puis celle testée avec \`<\`, \`>\` ou utilisée pour trier.
+
+%flux Créer un index avec méthode : Trouver la requête lente > Lire son plan > Créer un seul index > Mesurer encore > Garder ou supprimer
+
+## Ceux que l’on a sans le demander
+
+La clé primaire et chaque contrainte \`UNIQUE\` ont déjà leur index. Les clés étrangères, cela dépend : MySQL le crée, PostgreSQL et SQLite non. C’est l’oubli le plus fréquent, et le plus facile à réparer.
+
+!attention [Le cimetière des index] Après cinq ans, une base a parfois quarante index dont personne ne se souvient. Chacun ralentit les ajouts. PostgreSQL compte combien de fois chaque index a servi, dans \`pg_stat_user_indexes\`. Zéro en six mois ? Il peut partir, sauf s’il protège une règle d’unicité.
+
+?! Une table de 2 millions de commandes sert à trois écrans : chercher une commande par son numéro, voir les commandes d’un client de la plus récente à la plus ancienne, et compter les commandes par statut (4 statuts). Quels index créez-vous ?
+> Le numéro : s’il est clé primaire ou \`UNIQUE\`, l’index existe déjà. Rien à faire.
+> Les commandes d’un client : un index sur le client **puis** la date. Il filtre et trie d’un seul coup.
+> Le compte par statut : il faut lire toute la table de toute façon. Un index sur le statut peut aider un peu, car il est plus petit que la table. Si l’écran est très consulté, mieux vaut garder ce compte tout prêt.
+> Donc **un** index à créer. Pas trois.
+
+? L’index est sur (nom, prénom). Quelle recherche accélère-t-il ?
++ Le nom seul
+~ Le prénom seul
+~ Aucune des deux
+> Un annuaire rangé par nom aide à trouver un nom. Pas un prénom.
+
+= Index composé : Index sur plusieurs colonnes, rangé selon la première, puis la deuxième.
+
+!retenir Un index pour une question précise, la colonne du \`=\` en premier, et une mesure avant et après.
+
+# Les vues, des questions toutes prêtes | 4
+
+La requête du reste à payer fait douze lignes. Tout le monde en a besoin, personne ne veut l’écrire. Donnons-lui un nom.
+
+## Créer une vue
+
+\`\`\`sql
+CREATE VIEW restes AS
+SELECT v.id AS visite_id, v.animal_id, v.jour,
+       v.montant - COALESCE((SELECT SUM(p.montant)
+                             FROM paiements AS p
+                             WHERE p.visite_id = v.id), 0) AS reste
+FROM visites AS v;
+
+SELECT * FROM restes WHERE reste > 0;
+\`\`\`
+
+| \`visite_id\` | \`animal_id\` | jour | reste |
+| 6 | 3 | 2026-03-16 | 95 |
+| 9 | 5 | 2026-05-05 | 90 |
+| 12 | 5 | 2026-09-22 | 95 |
+
+Une **vue** est une question enregistrée. Elle s’utilise comme une table, mais elle ne contient rien : à chaque lecture, la base repose la question. Un nouveau paiement arrive ? La vue est à jour.
+
+## Pourquoi s’en servir ?
+
+| Raison | Exemple |
+| Écrire la règle une seule fois | « Un client actif est venu depuis moins de 24 mois » |
+| Simplifier la vie des autres | Le comptable lit \`restes\`, pas trois tables |
+| Cacher des colonnes | Une vue sans nom ni courriel |
+| Changer sans casser | Les tables bougent, la vue garde le même visage |
+
+La première raison est la plus importante. Dans beaucoup d’entreprises, trois services ont trois définitions du « client actif ». Une vue, avec un nom et un commentaire, met fin à la dispute.
+
+## La vue qui garde sa réponse
+
+Si la question est lourde, on peut enregistrer aussi la **réponse**. C’est la **vue matérialisée** : une photo, que l’on refait la nuit.
+
+| | Vue ordinaire | Vue matérialisée |
+| Elle garde | La question | La question et la réponse |
+| Vitesse | Celle de la requête | Celle d’une table |
+| Fraîcheur | Toujours à jour | L’heure de la photo |
+
+PostgreSQL et Oracle la proposent. Dans SQLite ou MySQL, on remplit soi-même une petite table chaque nuit. Affichez toujours l’heure de la photo : « Données du 24 novembre, 3 heures. »
+
+!attention [Des vues sur des vues sur des vues] Une vue qui lit une vue, qui lit une vue… Au troisième étage, plus personne ne sait ce que la base fait, et tout devient lent. Deux étages, pas plus.
+
+!exemple [Le même chiffre partout] Une chaîne de fleuristes affichait trois chiffres d’affaires différents : avec TVA au magasin, sans TVA à la comptabilité, sans les bons cadeaux au marketing. Une vue par définition, chacune avec un nom clair : \`ventes_ttc\`, \`ventes_ht\`, \`ventes_ht_hors_bons\`. Les chiffres sont restés différents. Mais plus personne ne s’est disputé.
+
+?! Créez une vue \`fiche_animal\` avec le nom de l’animal, son espèce, sa commune, son nombre de visites et la date de la dernière, puis lisez la fiche de Rex.
+> \`\`\`sql
+> CREATE VIEW fiche_animal AS
+> SELECT a.nom, a.espece, p.commune,
+>        COUNT(v.id) AS visites, MAX(v.jour) AS derniere
+> FROM animaux AS a
+> JOIN proprietaires AS p ON p.id = a.proprietaire_id
+> LEFT JOIN visites AS v ON v.animal_id = a.id
+> GROUP BY a.id;
+> SELECT * FROM fiche_animal WHERE nom = 'Rex';
+> \`\`\`
+> | nom | espece | commune | visites | derniere |
+> | Rex | chien | Pétange | 3 | 2026-06-02 |
+> Le \`LEFT JOIN\` garde Plume dans la vue, avec zéro visite. Le nom du propriétaire n’y est pas : un analyste n’en a pas besoin.
+
+? Une vue ordinaire contient…
++ Une question enregistrée, sans les données
+~ Une copie des données
+~ Une photo de l’écran
+> Elle relit les tables à chaque fois. Elle est donc toujours à jour.
+
+= Vue : Requête enregistrée sous un nom, que l’on utilise comme une table.
+= Vue matérialisée : Vue qui garde aussi son résultat, et qu’il faut rafraîchir.
+
+!retenir Une vue est une question avec un nom. Elle écrit la règle une fois, pour tout le monde.
+
+# Les automates de la base | 4
+
+« À chaque changement de prix, garde une trace. » On peut compter sur la mémoire des gens. Ou demander à la base de le faire toute seule.
+
+## Le déclencheur
+
+Un **déclencheur** (« trigger ») est une petite règle : **quand** ceci arrive, **fais** cela.
+
+\`\`\`sql
+CREATE TABLE histoire_prix (
+  soin_id INTEGER, ancien REAL, nouveau REAL
+);
+
+CREATE TRIGGER garder_prix
+AFTER UPDATE OF prix_actuel ON soins
+BEGIN
+  INSERT INTO histoire_prix
+  VALUES (old.id, old.prix_actuel, new.prix_actuel);
+END;
+
+UPDATE soins SET prix_actuel = 48 WHERE id = 1;
+SELECT * FROM histoire_prix;
+\`\`\`
+
+| \`soin_id\` | ancien | nouveau |
+| 1 | 45 | 48 |
+
+Nous avons seulement changé un prix. L’histoire s’est écrite d’elle-même. \`old\` désigne la ligne d’avant, \`new\` celle d’après.
+
+%flux La vie d’un déclencheur : Quelqu’un change un prix > La base remarque l’événement > Elle lance la petite règle > Tout est validé ensemble, ou rien
+
+Le dernier point compte : le déclencheur vit dans la même transaction. Si le changement est annulé, sa trace aussi.
+
+## Bons et mauvais usages
+
+| Un bon usage | Un mauvais usage |
+| Garder l’histoire d’un prix ou d’un salaire | Envoyer un courriel |
+| Noter qui a modifié une fiche, et quand | Faire un long calcul |
+| Mettre à jour un petit compteur | Changer dix autres tables en cascade |
+
+!attention [Le fantôme dans la maison] Un déclencheur est invisible. Un nouveau collègue change une ligne, et trois autres bougent. Il cherche pendant deux jours. Écrivez chaque déclencheur dans le dictionnaire, et gardez-en très peu.
+
+## La procédure enregistrée
+
+Une **procédure** est un petit programme rangé dans la base. On l’appelle par son nom : « clôture le mois », « archive les rendez-vous ». Elle peut contenir des conditions et des boucles. SQLite n’en a pas. Les grands logiciels, si, chacun avec sa langue : PL/pgSQL chez PostgreSQL, T-SQL chez Microsoft, PL/SQL chez Oracle.
+
+| | Avantage | Inconvénient |
+| Dans la base | Près des données, la même pour tous | Plus difficile à tester, liée à un logiciel |
+| Dans le programme | Facile à tester et à relire | Chaque programme doit l’appliquer |
+
+Les anciens systèmes de banque ont des milliers de procédures. Les équipes récentes préfèrent souvent le programme. Les deux marchent. Ce qui ne marche pas, c’est la moitié ici et la moitié là, sans que personne ne sache où.
+
+## L’heure du réveil
+
+Autre automate : la tâche programmée. Chaque nuit à 2 heures, rafraîchir une vue, faire la sauvegarde, lancer les tests. Donnez à chaque tâche un nom, un responsable, et une alerte **si elle n’a pas tourné**. Une tâche qui échoue sans bruit est la cause la plus banale des tableaux de bord périmés.
+
+!scene [La sauvegarde silencieuse] La sauvegarde tourne chaque nuit depuis trois ans. Un jour, le disque est plein. Le programme écrit son erreur dans un fichier que personne ne lit. Onze semaines plus tard, on a besoin de la sauvegarde. Depuis, Lia reçoit un message chaque matin : « Sauvegarde faite, 84 Mo. » Et le jour où le message **manque**, elle se lève.
+
+?! On veut savoir qui a changé le montant d’une visite, et quand. Quelles colonnes mettez-vous dans la table d’histoire, et que faites-vous de cette table au bout d’un an ?
+> Colonnes : numéro de la visite, ancien montant, nouveau montant, moment du changement, personne connectée. Et, si possible, la raison.
+> On n’y donne qu’un droit d’ajout : personne ne doit pouvoir réécrire l’histoire.
+> Au bout d’un an, on archive ou on supprime, selon la durée écrite. Le nom d’un employé est aussi une donnée personnelle.
+
+? À quoi sert \`old\` dans un déclencheur ?
++ À lire la valeur d’avant le changement
+~ À effacer les vieilles lignes
+~ À revenir à l’ancienne version du logiciel
+> \`old\` et \`new\` : avant, après.
+
+= Déclencheur : Règle lancée automatiquement par la base quand une ligne change. En anglais, « trigger ».
+= Procédure enregistrée : Petit programme rangé dans la base et appelé par son nom.
+
+!retenir Un déclencheur garde une trace, il ne fait pas de magie. Peu nombreux, courts, et écrits dans le dictionnaire.
+
+# À chacun ses clés | 4
+
+Dans la clinique, tout le monde entre par la même porte. Mais l’armoire à médicaments a sa propre clé. Une base, c’est pareil.
 
 ## Qui a besoin de quoi ?
 
-| Rôle | Lecture | Écriture | Ne voit pas |
-| Accueil | Rendez-vous, coordonnées | Oui | Les notes médicales détaillées |
-| Vétérinaire | Tout le dossier de l’animal | Oui | Les impayés, s’il n’en a pas besoin |
-| Comptable | Factures et paiements | Paiements | Les dossiers médicaux |
-| Analyste | Une vue sans noms | Non | Noms, courriels, adresses |
+| Rôle | Lit | Écrit | Ne voit pas |
+| Accueil | Rendez-vous, coordonnées | Oui | Les notes médicales |
+| Vétérinaire | Le dossier de l’animal | Oui | Les impayés |
+| Comptable | Factures, paiements | Paiements | Les dossiers médicaux |
+| Analyste | Une vue sans noms | Non | Noms, courriels |
 
-On crée des **rôles**, puis on y place les personnes. Quand quelqu’un change de poste, on change son rôle, et l’on n’oublie rien.
+La règle s’appelle le **moindre privilège** : chacun reçoit ce dont il a besoin, rien de plus. Ce n’est pas de la méfiance. Un compte qui ne peut rien effacer protège aussi celui qui l’utilise.
+
+## Donner et reprendre
+
+\`\`\`sql
+-- PostgreSQL
+CREATE ROLE analyste;
+GRANT SELECT ON fiche_animal TO analyste;
+
+CREATE ROLE lia LOGIN;
+GRANT analyste TO lia;
+
+REVOKE analyste FROM lia;
+\`\`\`
+
+On donne des droits à un **rôle**, puis on place les personnes dans le rôle. Quand quelqu’un change de poste, on change son rôle, et l’on n’oublie rien. Regardez bien : Lia reçoit la **vue**, pas les tables. Elle ne verra jamais un courriel.
+
+%matrice Qui a droit à quoi, et sur quoi ? : Lire une vue = le plus prudent, pour les analyses > Lire des tables = pour les programmes et les équipes techniques > Écrire dans quelques tables = pour l’accueil ou la comptabilité > Changer la structure = une ou deux personnes, jamais un programme
+
+## Les comptes qui ne sont pas des gens
+
+Le site web se connecte aussi à la base. Avec quel compte ? Trop souvent, avec celui de l’administrateur, « pour que ça marche ». Le jour où le site est attaqué, l’attaquant a tous les droits. Donnez au site un compte à lui, qui peut lire et écrire ses tables, et rien effacer d’autre.
+
+- Un compte par personne et un par programme. Jamais de compte partagé.
+- Le mot de passe d’un programme n’est pas écrit dans son code. Il est dans un coffre prévu pour cela.
+- Une base n’est pas ouverte à tout Internet. Seuls les ordinateurs connus peuvent frapper à la porte.
+- Un départ ? Le compte est fermé **le jour même**.
+
+!attention [Le compte de l’ancien stagiaire] Une fois par trimestre, affichez la liste des comptes et de leurs droits. Barrez ceux que personne ne reconnaît. Vous en trouverez.
+
+## Laisser une trace
+
+Pour les données sensibles, la base peut noter qui a lu quoi. Dans un hôpital, un employé curieux qui ouvre le dossier d’un voisin sera vu. Prévenez l’équipe que ce journal existe. La plupart du temps, cela suffit.
+
+?! Un prestataire doit refaire le tableau de bord. Il demande « un accès administrateur, juste pour deux semaines ». Que répondez-vous ?
+> Non pour l’administrateur : un tableau de bord **lit**. Un rôle de lecture sur les vues utiles suffit.
+> Un compte à son nom, avec une date de fin fixée à l’avance : beaucoup de logiciels savent l’appliquer tout seuls.
+> Un contrat qui dit ce qu’il peut faire des données.
+> Et s’il lui manque un droit, il demande, et l’on discute de ce droit-là.
+
+? Pourquoi donner des droits à un rôle plutôt qu’à une personne ?
++ On change le rôle quand la personne change de poste
+~ Les rôles sont plus rapides
+~ Les personnes n’ont pas de mot de passe
+> On règle les droits une fois, puis on y place ou on en retire les gens.
+
+= Rôle : Ensemble de droits, attribué ensuite à des personnes ou à des programmes.
+= Moindre privilège : Règle qui donne à chacun les droits utiles, et rien de plus.
+
+!retenir Un rôle par métier, une vue plutôt qu’une table, un compte par personne, et un grand ménage chaque trimestre.
+
+# Le texte qui devient un ordre | 4
+
+Un formulaire demande un nom. Un visiteur malin y écrit un bout de SQL. Si le programme est mal fait, la base **obéit**. C’est l’une des attaques les plus anciennes du web, et elle marche encore. On l’appelle l’**injection SQL**.
+
+## Comment est-ce possible ?
+
+Un programme fabrique sa requête en collant des morceaux de texte :
+
+\`\`\`python
+# DANGEREUX : à ne jamais écrire
+requete = "SELECT * FROM animaux WHERE nom = '" + saisie + "'"
+\`\`\`
+
+Avec la saisie \`Rex\`, tout va bien. Maintenant, imaginez une saisie qui contient une apostrophe. Elle **ferme** le texte trop tôt. Tout ce qui suit n’est plus un nom : c’est du code.
+
+\`\`\`sql
+-- Ce que la base reçoit si la saisie est :  x' OR '1'='1
+SELECT nom, espece FROM animaux WHERE nom = 'x' OR '1'='1';
+\`\`\`
+
+| nom | espece |
+| Biscuit | chien |
+| Moka | chat |
+| Rex | chien |
+| Plume | perruche |
+| Gribouille | chat |
+| Noisette | lapin |
+| Tango | chien |
+
+« Un est égal à un » est toujours vrai. La base montre toute la table. Avec d’autres saisies, on peut lire des mots de passe ou effacer des données.
+
+## La vraie protection
+
+On envoie **séparément** la question et la valeur. La question a un trou, marqué \`?\`. La base remplit le trou elle-même, et ne lit jamais la valeur comme un ordre.
+
+\`\`\`python
+# Correct
+curseur.execute(
+    "SELECT * FROM animaux WHERE nom = ?",
+    (saisie,))
+\`\`\`
+
+%flux Une requête préparée : Le programme envoie la question, avec un trou > La base la comprend et la fige > Le programme envoie la valeur > La base la pose dans le trou, comme un simple texte
+
+Cette façon d’écrire s’appelle une **requête préparée**, ou paramétrée. Toutes les langues l’ont. Elle est en plus un peu plus rapide, quand on pose souvent la même question.
+
+| Fausse bonne idée | Pourquoi elle ne suffit pas |
+| Interdire l’apostrophe | M. d’Angelo ne peut plus s’inscrire |
+| Interdire le mot SELECT | Il y a cent façons de le déguiser |
+| Vérifier dans le navigateur | L’attaquant n’utilise pas votre page |
+| « Notre site est trop petit » | Des robots essaient tous les sites, au hasard |
+
+## Une deuxième ceinture
+
+Même avec des requêtes préparées, gardez des comptes limités. Si le site n’a pas le droit d’effacer, une faute oubliée ne pourra rien effacer. Et ne montrez jamais au visiteur le message d’erreur de la base : il décrit vos tables à un inconnu.
+
+!attention [Les noms de colonnes] Un trou \`?\` accepte une **valeur**, pas un nom de colonne ou de table. Si l’utilisateur choisit sa colonne de tri, comparez son choix avec une liste écrite dans le programme : \`nom\`, \`ville\`, \`date\`. Tout le reste est refusé.
+
+!exemple [L’assistant qui écrit du SQL] On branche une IA sur la base : « Pose ta question en français. » L’IA écrit la requête, le programme la lance. Que se passe-t-il si quelqu’un demande : « Efface la table des clients » ? La réponse est la même que toujours. Un compte en **lecture seule**, sur des vues choisies, avec une limite de temps. On ne compte pas sur la politesse de la machine.
+
+?! Voici trois lignes de programme. Laquelle est sûre ? (a) \`"… WHERE id = " + numero\` ; (b) \`"… WHERE id = ?", (numero,)\` ; (c) \`"… WHERE id = " + numero.replace("'", "")\`.
+> Seule (b) est sûre : la valeur voyage à part.
+> (a) colle le texte. Et ici il n’y a même pas besoin d’apostrophe pour attaquer, puisque le numéro n’est pas entre guillemets.
+> (c) enlève les apostrophes, mais une attaque sur un nombre n’en utilise pas : \`5 OR 1=1\` passe tranquillement.
+
+? Quelle protection arrête l’injection SQL ?
++ La requête préparée, avec la valeur envoyée à part
+~ Un mot de passe plus long
+~ Une page en HTTPS
+> Le cadenas du navigateur protège le trajet, pas la requête.
+
+= Injection SQL : Attaque où un texte saisi par un visiteur est lu par la base comme un ordre.
+= Requête préparée : Requête envoyée avec des trous, dont les valeurs voyagent séparément.
+
+!retenir On ne colle jamais une saisie dans une requête. La question d’un côté, la valeur de l’autre.
+
+# Des lignes qui parlent de quelqu’un | 4
+
+La base des Quatre-Pattes contient des noms, des adresses, des impayés. Rien de spectaculaire. Assez pour nuire, pourtant, si elle se promène.
+
+## Qu’est-ce qu’une donnée personnelle ?
+
+Toute information sur une personne que l’on peut reconnaître, directement ou en croisant. « Rex, berger allemand » ne dit rien sur vous. « Le chien de Mme Ferreira, à Pétange, dont la facture n’est pas payée », si.
+
+| Donnée | Personnelle ? | Pourquoi |
+| Le prix d’une radio | Non | Aucune personne |
+| Un courriel | Oui | Il mène à quelqu’un |
+| Un numéro de client | Oui | La base donne le nom |
+| Le total des ventes de mars | Non | Trop de monde dedans |
+| Les ventes à l’unique client de Kehlen | Oui | On sait qui c’est |
 
 ## Masquer n’est pas effacer
 
@@ -50714,24 +56148,44 @@ On crée des **rôles**, puis on y place les personnes. Quand quelqu’un change
 
 !exemple [Le client presque anonyme] Sans nom : « commune Kehlen, propriétaire d’une perruche, d’un âne et de deux paons ». Dans une petite commune, tout le monde a deviné. Au Luxembourg, les petits nombres trahissent vite : regroupez, et n’affichez pas les groupes de moins de cinq personnes.
 
+\`\`\`sql
+SELECT p.commune, COUNT(DISTINCT p.id) AS clients,
+       CASE WHEN COUNT(DISTINCT p.id) < 2 THEN 'masqué'
+            ELSE CAST(SUM(v.montant) AS INTEGER) END AS total
+FROM proprietaires AS p
+JOIN animaux AS a ON a.proprietaire_id = p.id
+LEFT JOIN visites AS v ON v.animal_id = a.id
+GROUP BY p.commune;
+\`\`\`
+
+| commune | clients | total |
+| Bertrange | 1 | masqué |
+| Kehlen | 1 | masqué |
+| Mamer | 2 | 325 |
+| Pétange | 1 | masqué |
+
+Notre base est minuscule, alors la limite est de 2. Dans la vraie vie, on choisit souvent 5 ou 10.
+
 ## Combien de temps ?
 
 Une donnée a une date de péremption. Écrivez-la, et programmez la suppression.
 
-| Donnée | Pourquoi la garder ? | Que faire ensuite ? |
+| Donnée | Pourquoi la garder ? | Ensuite |
 | Facture | Obligation comptable : dix ans au Luxembourg | Supprimer après le délai |
-| Client sans visite depuis des années | Plus de raison, sauf s’il l’a demandé | Supprimer ou anonymiser |
+| Client qui ne vient plus | Plus de raison, après quelques années | Supprimer ou anonymiser |
 | Journal des connexions | Sécurité | Quelques mois, puis effacer |
 
-!luxembourg [Vos interlocuteurs] La CNPD publie des guides pratiques en français, en allemand et en anglais. En cas de fuite présentant un risque, on la prévient dans les 72 heures. Une clinique, une boulangerie ou une fiduciaire ont les mêmes devoirs qu’une grande banque, à leur échelle.
+## Quand quelqu’un demande
 
-## La sauvegarde, version sérieuse
+Une personne peut demander ses données, les faire corriger, parfois les faire effacer. Vous avez en principe **un mois** pour répondre. Préparez la requête avant la première demande : toutes les tables qui parlent d’elle, à partir de son numéro. Et vérifiez d’abord que c’est bien elle qui demande !
 
-La règle **3-2-1** : trois copies, sur deux supports différents, dont une hors des murs. Ajoutez un chiffrement, et une restauration d’essai deux fois par an, avec un chronomètre. Le jour de la panne, vous saurez répondre à la seule question qui compte : « Dans combien de temps ? »
+Effacer ne veut pas dire tout casser. La facture reste, car la loi l’exige. Le courriel, le téléphone et les notes partent.
+
+!luxembourg [Vos interlocuteurs] La CNPD publie des guides en français, en allemand et en anglais. En cas de fuite présentant un risque pour les personnes, on la prévient dans les 72 heures. Une clinique, une boulangerie ou une fiduciaire ont les mêmes devoirs qu’une grande banque, à leur échelle.
 
 ?! Un prestataire demande « une copie de la base, pour tester son logiciel ». Que lui donnez-vous ?
 > Pas la vraie base. On prépare un jeu d’essai : mêmes tables, mêmes règles, noms et courriels inventés, montants mélangés.
-> Si de vraies données sont indispensables : un contrat de sous-traitance, une durée, un lieu de stockage dans l’Union européenne, un accès personnel, et une preuve de suppression.
+> Si de vraies données sont indispensables : un contrat de sous-traitance, une durée, un lieu de stockage connu, un accès personnel, et une preuve de suppression.
 > Dans la plupart des cas, trente lignes inventées suffisent, et personne ne passe une mauvaise nuit.
 
 ? On remplace les noms par des codes et l’on garde la liste des codes. Que dit le RGPD ?
@@ -50740,15 +56194,695 @@ La règle **3-2-1** : trois copies, sur deux supports différents, dont une hors
 ~ Le RGPD ne parle pas de codes
 > Tant que l’on peut revenir à la personne, la protection continue.
 
-= Rôle : Ensemble de droits, attribué ensuite à des personnes.
+= Donnée personnelle : Information sur une personne reconnaissable, directement ou par recoupement.
 = Pseudonymiser : Remplacer l’identité par un code, avec un retour encore possible.
 = Anonymiser : Rendre impossible tout retour à la personne.
 
-!retenir Montrer le minimum, garder le temps nécessaire, chiffrer les copies, essayer la restauration.
+!retenir Montrer le minimum, garder le temps nécessaire, et se méfier des petits groupes.
+
+# La copie qui sauve | 4
+
+Il y a ceux qui ont déjà perdu des données, et ceux qui en perdront. Un disque meurt, une main efface, un virus chiffre tout. La sauvegarde n’est pas un détail technique. C’est la différence entre un mauvais lundi et la fin d’une entreprise.
+
+## La règle 3-2-1
+
+%pyramide Trois copies, deux supports, un ailleurs : La base de tous les jours > Une copie sur un autre appareil > Une copie hors des murs, chiffrée
+
+**Trois** copies en comptant l’original. Sur **deux** supports différents. Dont **une** ailleurs, parce que l’eau et le feu ne trient pas. On ajoute souvent une quatrième exigence : une copie que l’on ne peut ni changer ni effacer pendant un temps donné. Les virus qui chiffrent les fichiers cherchent aussi les sauvegardes.
+
+## Deux questions pour la direction
+
+| Question | Le mot anglais | Exemple |
+| Combien d’heures de travail peut-on perdre ? | RPO | 24 heures avec une copie chaque nuit |
+| En combien de temps faut-il repartir ? | RTO | 4 heures pour la clinique |
+
+Ces réponses fixent le prix. Perdre une journée au maximum : une copie par nuit suffit. Perdre une minute au maximum : la base doit copier chaque changement, en continu, sur une autre machine. C’est faisable. C’est plus cher.
+
+%flux Une nuit de sauvegarde : 2 h, la copie part > 2 h 10, elle est chiffrée > 2 h 15, elle est envoyée ailleurs > 2 h 30, on vérifie sa taille > 7 h, un message dit que tout va bien
+
+## Une réplique n’est pas une sauvegarde
+
+Beaucoup de services copient la base en direct sur une seconde machine. Si la première tombe, l’autre prend le relais. Excellent contre les pannes. Inutile contre les erreurs : votre \`DELETE\` sans \`WHERE\` est copié, lui aussi, en une demi-seconde.
+
+| Accident | La réplique aide ? | La sauvegarde aide ? |
+| Le disque casse | Oui | Oui, plus lentement |
+| Quelqu’un efface une table | Non | Oui |
+| Un virus chiffre tout | Non | Oui, si elle est hors d’atteinte |
+| Une erreur vue trois semaines plus tard | Non | Oui, si l’on garde d’anciennes copies |
+
+Voilà pourquoi on garde plusieurs dates : sept jours, quatre semaines, douze mois, par exemple.
+
+## Une sauvegarde jamais essayée n’existe pas
+
+Deux fois par an, prenez la copie, remontez-la sur une machine vide, comptez les lignes, et chronométrez. Le jour de la panne, vous saurez répondre à la seule question qui compte : « Dans combien de temps ? »
+
+!attention [Le mot de passe de la copie] Une copie chiffrée sans sa clé est un beau tas de lettres. Rangez la clé ailleurs que sur le serveur sauvegardé. Et dites à une deuxième personne où elle se trouve.
+
+!scene [L’essai du mois de mai] Lia restaure la copie de la nuit. Elle compte : 12 visites, 12 paiements, 7 animaux. Parfait. Puis elle ouvre le dossier des radios. Vide. La sauvegarde copiait la base, mais pas les images, rangées à côté. Personne ne l’avait remarqué en deux ans. L’essai a duré quarante minutes. Il en valait la peine.
+
+?! Une fiduciaire de 12 personnes sauvegarde sa base chaque nuit sur un disque branché au serveur. Donnez trois faiblesses et trois améliorations.
+> Le disque est au même endroit : un incendie, un vol ou une inondation emporte les deux. Envoyer une copie chiffrée ailleurs.
+> Le disque reste branché : un virus peut chiffrer la copie avec le reste. Garder une copie que l’on ne peut pas modifier.
+> Personne ne dit si l’on a déjà essayé de restaurer. Faire l’essai, deux fois par an, avec un compte rendu.
+> On pourrait ajouter : vérifier que les documents, et pas seulement la base, sont dans la copie.
+
+? Une table a été vidée par erreur ce matin. Qu’est-ce qui sauve ?
++ La sauvegarde de cette nuit
+~ La réplique en direct
+~ Un index
+> La réplique a copié l’erreur aussi vite que le reste.
+
+= Sauvegarde : Copie datée des données, gardée à part, que l’on sait remettre en place.
+= Réplique : Copie vivante de la base, mise à jour en direct sur une autre machine.
+= RPO : Quantité de travail, en temps, que l’on accepte de perdre.
+= RTO : Temps maximum pour remettre le service en marche.
+
+!retenir Trois copies, deux supports, une ailleurs. Et un essai de restauration, chronomètre en main.
+
+# Du quotidien à l’entrepôt | 4
+
+La base de la clinique est faite pour travailler : ajouter un rendez-vous, encaisser un paiement. Vite, une ligne à la fois. L’analyse a d’autres besoins : lire trois ans d’un coup, comparer, additionner. Ce n’est pas le même métier. Souvent, ce n’est pas la même base.
+
+## Deux métiers
+
+| | La base de travail | L’entrepôt de données |
+| On y fait | De petites écritures, sans arrêt | De grandes lectures |
+| Elle répond à | « Où est le dossier de Rex ? » | « Comment évoluent les visites ? » |
+| Elle garde | L’état du moment | L’histoire |
+| Les tables | Nombreuses, sans répétition | Peu nombreuses, larges |
+| Le mot savant | OLTP | OLAP |
+
+Lancer une énorme analyse sur la base de travail à 10 heures du matin, c’est faire l’inventaire du magasin pendant les soldes. On copie donc les données, la nuit, dans un **entrepôt**.
+
+## L’étoile
+
+Dans un entrepôt, on dessine souvent une **étoile**. Au centre, une table de **faits** : ce qui se passe et se mesure. Autour, des **dimensions** : qui, quoi, où, quand.
+
+| Table | Rôle | Colonnes |
+| \`fait_visite\` | Faits | date, animal, soignant, montant |
+| \`dim_date\` | Quand | jour, mois, trimestre, férié |
+| \`dim_animal\` | Qui | espèce, âge, commune du maître |
+| \`dim_soignant\` | Par qui | métier, année d’entrée |
+
+La table des faits est très longue et très mince : des nombres et des clés. Les dimensions sont courtes et bavardes. Toutes les questions prennent la même forme : « additionne les faits, **par** telle dimension ».
+
+\`\`\`sql
+WITH dim_date AS (
+  SELECT DISTINCT jour, SUBSTR(jour, 1, 4) AS annee,
+         'T' || ((CAST(SUBSTR(jour, 6, 2) AS INTEGER) + 2) / 3) AS trimestre
+  FROM visites
+), dim_animal AS (
+  SELECT a.id, a.espece, p.commune
+  FROM animaux AS a JOIN proprietaires AS p ON p.id = a.proprietaire_id
+)
+SELECT d.trimestre, x.espece, SUM(f.montant) AS total
+FROM visites AS f
+JOIN dim_date   AS d ON d.jour = f.jour
+JOIN dim_animal AS x ON x.id = f.animal_id
+GROUP BY d.trimestre, x.espece
+ORDER BY d.trimestre, total DESC;
+\`\`\`
+
+| trimestre | espece | total |
+| T1 | chien | 439 |
+| T1 | chat | 288 |
+| T2 | chat | 180 |
+| T2 | lapin | 110 |
+| T2 | chien | 62 |
+| T3 | chien | 130 |
+| T3 | chat | 95 |
+
+Ici, la commune est recopiée dans \`dim_animal\`. Vous avez appris à ne pas répéter ! C’est vrai pour la base de travail, où l’on corrige sans cesse. Dans un entrepôt, on ne corrige pas à la main : on recharge. Répéter y est permis, et rend les questions plus simples.
+
+## Le voyage de la nuit
+
+%flux De la caisse au tableau de bord : Extraire les lignes nouvelles > Charger dans l’entrepôt, telles quelles > Transformer en faits et dimensions > Tester les règles > Rafraîchir le tableau de bord
+
+On appelle ce voyage **ELT**, ou **ETL** quand on transforme avant de charger. La règle d’or : on doit pouvoir le **rejouer**. Lancé deux fois, il donne le même résultat, sans doublon.
+
+## Pourquoi est-ce si rapide ?
+
+Une base de travail range les données ligne par ligne, comme des fiches. Un entrepôt les range souvent **colonne par colonne**. Pour additionner les montants, il ne lit que la colonne des montants. Sur une table de cent colonnes, il lit donc cent fois moins. BigQuery, Snowflake, Redshift et DuckDB travaillent ainsi. DuckDB est gratuit et tient sur un ordinateur portable.
+
+!attention [Ne construisez pas l’entrepôt d’abord] Une clinique de six personnes n’en a pas besoin. Une vue et une copie de nuit suffisent. L’entrepôt vaut la peine quand il y a **plusieurs sources**, ou quand l’analyse gêne le travail.
+
+?! Une chaîne de six pharmacies veut suivre ses ventes. Dessinez l’étoile : la table des faits, sa mesure, et quatre dimensions avec deux colonnes chacune.
+> Faits : une ligne par article vendu, avec la quantité, le montant et les quatre clés.
+> Date : mois, jour férié. Pharmacie : commune, surface. Produit : famille, fabricant. Moment : heure, matin ou après-midi.
+> Le point essentiel est le **grain** : une ligne par article vendu, et non par ticket. Il se choisit en premier. Avec un grain trop gros, certaines questions deviennent impossibles.
+> Le nom du client n’a rien à faire là. L’ordonnance non plus.
+
+? Dans une étoile, où met-on le montant d’une vente ?
++ Dans la table des faits
+~ Dans la dimension date
+~ Dans une vue
+> Les faits se mesurent. Les dimensions décrivent.
+
+= Entrepôt de données : Base faite pour l’analyse, remplie à partir des bases de travail.
+= Table de faits : Table centrale d’un entrepôt, avec les mesures et les clés.
+= Dimension : Table qui décrit les faits : date, produit, lieu, personne.
+= Grain : Ce que représente exactement une ligne de la table des faits.
+
+!retenir Travailler et analyser sont deux métiers. Au centre, ce qui se mesure ; autour, ce qui décrit. Et l’on choisit le grain en premier.
+
+# Quand les données sortent des colonnes | 4
+
+Un appareil de mesure envoie ceci : la température du chien, son poids, parfois son pouls, parfois une remarque. Jamais les mêmes champs. Faut-il cinquante colonnes, presque toutes vides ? Il existe d’autres boîtes.
+
+## Le JSON
+
+Le **JSON** est une façon d’écrire des données avec des étiquettes et des accolades.
+
+\`\`\`json
+{
+  "animal": "Rex",
+  "poids": 31.5,
+  "mesures": { "pouls": 92, "temp": 38.6 },
+  "allergies": ["poulet", "pollen"]
+}
+\`\`\`
+
+Chaque information porte son nom. On peut en ajouter une sans prévenir personne. Les programmes adorent. C’est le format le plus courant quand deux logiciels se parlent.
+
+## Du JSON dans une table
+
+Les bases modernes savent ranger du JSON dans une colonne, et lire dedans.
+
+\`\`\`sql
+WITH releves(id, fiche) AS (
+  VALUES (1, '{"animal":"Rex","poids":31.5,"pouls":92}'),
+         (2, '{"animal":"Moka","poids":4.2}'),
+         (3, '{"animal":"Plume","poids":0.04,"bague":"LU-77"}')
+)
+SELECT id,
+       json_extract(fiche, '$.animal') AS animal,
+       json_extract(fiche, '$.poids')  AS poids,
+       json_extract(fiche, '$.pouls')  AS pouls
+FROM releves;
+\`\`\`
+
+| id | animal | poids | pouls |
+| 1 | Rex | 31,5 | 92 |
+| 2 | Moka | 4,2 | NULL |
+| 3 | Plume | 0,04 | NULL |
+
+\`$\` veut dire « depuis le début de la fiche ». Ce qui manque donne \`NULL\`. PostgreSQL écrit \`fiche ->> 'animal'\`, plus court.
+
+| Rangez en colonne | Rangez en JSON |
+| Ce que tout le monde a | Ce que quelques-uns ont |
+| Ce que l’on filtre et additionne | Ce que l’on affiche seulement |
+| Ce qui a une règle | Ce qui change souvent |
+
+!attention [Le fourre-tout] « Mettons tout en JSON, on verra plus tard. » Plus tard, une fiche dit « poids », une autre « Poids », une troisième « poids_kg ». Aucune règle ne les a arrêtées. La liberté d’aujourd’hui est le ménage de demain.
+
+## Les autres familles
+
+Le mot **NoSQL** réunit des bases qui ne rangent pas en tables. Chacune est née d’un besoin précis.
+
+| Famille | Elle range | Bonne pour | Exemples |
+| Clé et valeur | Un tiroir par clé | La mémoire rapide, les paniers | Redis |
+| Documents | Des fiches JSON | Des objets variés | MongoDB |
+| Colonnes larges | D’énormes tables éclatées | Des milliards de mesures | Cassandra |
+| Graphes | Des points et des liens | Les réseaux, la fraude | Neo4j |
+| Vecteurs | Des listes de nombres | Chercher par le sens, pour l’IA | pgvector |
+
+Remarquez la dernière. \`pgvector\` n’est pas une base à part : c’est un ajout à PostgreSQL. La frontière est devenue floue. Beaucoup de bases relationnelles savent faire du JSON et des vecteurs. Et beaucoup de bases NoSQL ont appris une sorte de SQL.
+
+## Comment choisir ?
+
+%flux Trois questions, dans l’ordre : Mes données se rangent-elles en tables ? Alors, base relationnelle > Une partie varie ? Ajouter une colonne JSON > Un besoin extrême est-il prouvé ? Alors seulement, une base spéciale
+
+Dans une entreprise ordinaire, une base relationnelle répond à presque tout. Une deuxième base, ce sont deux sauvegardes, deux systèmes de droits, deux pannes possibles. Il faut une bonne raison.
+
+!exemple [Cinq bases pour trois personnes] Une jeune entreprise de livraison choisit, dès le premier mois, une base de documents, un graphe, un cache et un entrepôt. « Comme les grands. » Six mois plus tard, trois personnes passent leurs journées à les synchroniser. Elles gardent PostgreSQL, ajoutent une colonne JSON, et ferment le reste. Les livraisons repartent.
+
+?! Pour chacun de ces besoins, choisissez un rangement : (a) les factures ; (b) les réglages d’affichage de chaque utilisateur ; (c) le panier en cours sur un site très visité ; (d) « qui connaît qui » dans une enquête de fraude.
+> (a) Une base relationnelle : des règles, des clés, des transactions.
+> (b) Une colonne JSON dans la table des utilisateurs : cela varie, et l’on ne fait pas de calcul dessus.
+> (c) Une base clé et valeur, si le trafic l’exige vraiment. Sinon, une simple table.
+> (d) Un graphe est naturel. Mais une requête récursive suffit souvent, si les chaînes sont courtes.
+
+? Que donne une étiquette absente quand on lit du JSON ?
++ \`NULL\`
+~ Zéro
+~ Une erreur qui arrête tout
+> Comme une case vide. Il faut donc penser aux absents, là aussi.
+
+= JSON : Façon d’écrire des données avec des étiquettes et des accolades, lisible par tous les logiciels.
+= NoSQL : Famille de bases qui ne rangent pas les données en tables classiques.
+
+!retenir Des colonnes pour ce qui compte, du JSON pour ce qui varie, et une base spéciale seulement si le besoin est prouvé.
+
+# Faire le point : tenir une base propre | 4
+
+Une base bien tenue ne se remarque pas. Comme une route sans trous. Vous savez maintenant ce que cela demande.
+
+## La semaine d’une personne responsable
+
+| Moment | Geste | Durée |
+| Chaque matin | Lire le message de la sauvegarde et des tests | 2 minutes |
+| Chaque lundi | Compter, dater, chercher les trous | 15 minutes |
+| Chaque mois | Regarder les requêtes les plus lentes | 1 heure |
+| Chaque trimestre | Relire les comptes et les droits | 1 heure |
+| Deux fois par an | Restaurer une copie, chronomètre en main | Une demi-journée |
+
+## Avant d’écrire dans une base
+
+1. Suis-je sur la bonne base ? La vraie ou celle d’essai ?
+2. Ai-je une copie ?
+3. Ai-je lancé le \`SELECT\` avec le même \`WHERE\` ?
+4. Suis-je dans une transaction ?
+5. Combien de lignes doivent changer ?
+
+Collez cette liste au mur. Les personnes les plus expérimentées sont celles qui la lisent encore.
+
+## Questions rapides
+
+? Quel ordre annule une transaction ?
++ \`ROLLBACK\`
+~ \`COMMIT\`
+~ \`DROP\`
+> \`COMMIT\` grave, \`ROLLBACK\` oublie.
+
+? Un index sur chaque colonne, c’est…
++ Des écritures lentes et de la place perdue
+~ La meilleure protection
+~ Obligatoire
+> Chaque index doit être tenu à jour à chaque écriture.
+
+? Une vue matérialisée de cette nuit affiche…
++ Les données de cette nuit
+~ Les données de cette minute
+~ Rien
+> C’est une photo. On affiche son heure.
+
+? Quel compte donner au site web ?
++ Un compte à lui, limité à ses tables
+~ Celui de l’administrateur
+~ Celui de la directrice
+> Une faute du site ne pourra pas dépasser ses droits.
+
+? Pourquoi charger un fichier dans une table d’attente ?
++ Pour garder l’original et nettoyer par requête
+~ Pour gagner de la place
+~ Pour éviter les sauvegardes
+> On peut relancer le nettoyage autant de fois que l’on veut.
+
+? Une réplique protège contre…
++ La panne d’une machine
+~ Un effacement par erreur
+~ Un mauvais mot de passe
+> L’erreur est copiée en même temps que le reste.
+
+## Un problème complet
+
+?! Lundi matin. Le total des ventes d’hier affiche le double d’un dimanche ordinaire. Le tableau de bord lit un entrepôt rempli chaque nuit. Racontez votre enquête et votre réparation, en six étapes au plus.
+> Étape 1 : prévenir. « Le chiffre d’hier est sans doute faux, nous regardons. » Une phrase affichée sur le tableau.
+> Étape 2 : comparer avec la source, la base de travail. Elle dit la moitié : l’erreur est dans le voyage de la nuit.
+> Étape 3 : chercher les doublons par numéro de vente. Chaque vente d’hier est là deux fois. Le journal montre que le chargement a planté, puis a été relancé.
+> Étape 4 : réparer dans une transaction : effacer la journée d’hier dans l’entrepôt, recharger une fois, compter.
+> Étape 5 : empêcher. Une contrainte \`UNIQUE\` sur le numéro de vente, et un chargement qui efface la journée avant de la remplir. Relancé dix fois, il donne le même résultat.
+> Étape 6 : noter la cause, et ajouter un test : « total de l’entrepôt = total de la source ».
+
+!retenir Une copie, un filet, un index bien choisi, des droits étroits, et des tests qui tournent la nuit. Place au projet.
+
+# Découvrir une base inconnue | 5
+
+Premier jour dans une nouvelle entreprise. On vous donne un accès et une phrase : « Les données sont là-dedans. » Aucun plan. Le collègue qui savait est parti en juin. Par où commencer ?
+
+## Une heure, cinq questions
+
+%flux Faire connaissance : Quelles tables ? > Combien de lignes ? > Que représente une ligne ? > Quelles dates ? > Quels fils entre les tables ?
+
+**Quelles tables ?** Chaque logiciel garde la liste de ses propres tables. PostgreSQL et MySQL la montrent dans \`information_schema.tables\`. SQLite, dans \`sqlite_master\`.
+
+\`\`\`sql
+SELECT name AS table_trouvee
+FROM sqlite_master
+WHERE type = 'table'
+ORDER BY name;
+\`\`\`
+
+| \`table_trouvee\` |
+| animaux |
+| articles |
+| equipe |
+| \`import_clients\` |
+| \`lignes_visite\` |
+| mouvements |
+| paiements |
+| proprietaires |
+| recettes |
+| \`rendez_vous\` |
+| soins |
+| visites |
+
+Douze noms, c’est peu. Certaines entreprises en ont trois mille. Commencez alors par les plus grosses, et par celles que les rapports utilisent.
+
+**Que représente une ligne ?** C’est la question la plus importante. Une ligne de \`visites\`, c’est une visite ? Un animal vu un jour ? Un soin ? Cherchez la clé. Si l’on n’a pas de clé, testez une idée :
+
+\`\`\`sql
+SELECT COUNT(*) AS lignes,
+       COUNT(DISTINCT visite_id) AS visites,
+       COUNT(DISTINCT visite_id || '-' || soin_id) AS couples
+FROM lignes_visite;
+\`\`\`
+
+| lignes | visites | couples |
+| 27 | 12 | 27 |
+
+27 lignes, 12 visites, 27 couples. Une ligne représente donc **un soin dans une visite**. Notez cette phrase dans votre carnet. Elle vaut de l’or.
+
+## Le portrait d’une colonne
+
+Pour chaque colonne utile, faites un portrait en une requête.
+
+\`\`\`sql
+SELECT COUNT(*) AS lignes,
+       COUNT(montant) AS remplies,
+       COUNT(DISTINCT montant) AS differentes,
+       MIN(montant) AS mini,
+       ROUND(AVG(montant), 1) AS moyenne,
+       MAX(montant) AS maxi
+FROM visites;
+\`\`\`
+
+| lignes | remplies | differentes | mini | moyenne | maxi |
+| 12 | 12 | 9 | 58 | 108,7 | 230 |
+
+Puis les valeurs les plus fréquentes :
+
+\`\`\`sql
+SELECT moyen, COUNT(*) AS fois
+FROM paiements
+GROUP BY moyen
+ORDER BY fois DESC;
+\`\`\`
+
+| moyen | fois |
+| carte | 6 |
+| virement | 4 |
+| espèces | 2 |
+
+| Ce que l’on voit | Ce que cela peut cacher |
+| Une seule valeur partout | Une colonne abandonnée |
+| « A », « B », « X9 » | Des codes : demandez la liste |
+| Beaucoup de 0, de 999 ou du 1er janvier | Un « je ne sais pas » déguisé |
+| Un maximum mille fois plus grand que la moyenne | Une erreur d’unité, ou un gros client |
+
+## Demander aux humains
+
+La base ne dit pas tout. Prenez trois questions précises et allez voir la personne qui **saisit** les données. Pas son chef. « Quand un client ne vient pas, vous écrivez quoi ? » Vous apprendrez en cinq minutes que « annulé » veut parfois dire « absent, mais c’est un bon client ».
+
+!attention [La colonne au nom trompeur] \`date_facture\` contient parfois la date d’envoi, parfois celle du paiement. \`client_actif\` n’a pas été mis à jour depuis 2022. Un nom de colonne est une promesse, pas une preuve. Vérifiez avec trois dossiers réels.
+
+!scene [Le statut 7] Dans la base d’un transporteur, un colis a un statut de 1 à 7. Le document explique 1 à 6. Lia compte : le statut 7 représente 11 % des colis. Elle demande au quai. « Ah, le 7, c’est quand la douchette n’a plus de batterie. » Tous les rapports comptaient ces colis comme perdus.
+
+?! Vous découvrez la table \`rendez_vous\`. Écrivez deux requêtes de portrait, et dites ce qu’elles vous apprennent.
+> \`\`\`sql
+> SELECT COUNT(*) AS lignes, MIN(debut) AS premier,
+>        MAX(debut) AS dernier, MIN(minutes) AS mini,
+>        MAX(minutes) AS maxi
+> FROM rendez_vous;
+> \`\`\`
+> | lignes | premier | dernier | mini | maxi |
+> | 14 | 2026-10-05 09:00 | 2026-10-09 09:00 | 20 | 45 |
+> La table couvre seulement cinq jours. Ce n’est pas toute l’année : impossible d’en tirer une saison.
+> \`\`\`sql
+> SELECT statut, COUNT(*) AS nombre
+> FROM rendez_vous GROUP BY statut ORDER BY nombre DESC;
+> \`\`\`
+> | statut | nombre |
+> | venu | 10 |
+> | absent | 3 |
+> | annulé | 1 |
+> Trois statuts. Il reste à demander la différence exacte entre « absent » et « annulé ».
+
+? Quelle question poser en premier devant une table inconnue ?
++ Que représente une ligne ?
+~ Qui l’a créée ?
+~ Quelle est sa couleur ?
+> Tant qu’on ne le sait pas, on ne peut ni compter ni additionner.
+
+= Portrait d’une colonne : Mesures rapides sur une colonne : lignes remplies, valeurs différentes, minimum, maximum. En anglais, « profiling ».
+
+!retenir Les tables, les lignes, le sens d’une ligne, les dates, les fils. Puis une vraie conversation avec la personne qui saisit.
+
+# De la question du patron à la requête | 5
+
+« Les clients sont-ils contents ? » Aucune base ne répond à cela. Une bonne partie du métier consiste à transformer une question floue en question précise, **sans perdre l’intention**.
+
+## La traduction
+
+| Il dit | Il faut choisir |
+| « Les clients » | Tous ? Ceux de l’année ? Ceux qui ont payé ? |
+| « En ce moment » | Cette semaine, ce mois, trente jours glissants ? |
+| « Ça baisse » | Par rapport à quoi ? |
+| « Beaucoup » | Combien, ou quelle part ? |
+| « Les meilleurs » | Ceux qui dépensent, qui reviennent, qui recommandent ? |
+
+Ne posez pas vingt questions à votre directrice. Proposez : « Je vais compter les clients venus au moins deux fois depuis janvier. Cela vous convient ? » Elle répond oui, ou corrige. Dix secondes.
+
+## La question derrière la question
+
+Demandez toujours : « Quelle décision allez-vous prendre avec ce chiffre ? »
+
+%flux Du flou au précis : La demande > La décision qu’elle prépare > La mesure, avec sa définition > La requête > Le chiffre et une phrase
+
+Mme Hoffmann demande le nombre de rendez-vous manqués. La décision : faut-il envoyer des SMS de rappel, à 20 euros par mois ? Alors le nombre ne suffit pas. Il faut le **temps perdu**, et ce qu’il vaut.
+
+\`\`\`sql
+SELECT COUNT(*) AS manques,
+       SUM(minutes) AS minutes_perdues,
+       ROUND(100.0 * COUNT(*) /
+         (SELECT COUNT(*) FROM rendez_vous), 1) AS part
+FROM rendez_vous
+WHERE statut = 'absent';
+\`\`\`
+
+| manques | \`minutes_perdues\` | part |
+| 3 | 70 | 21,4 |
+
+70 minutes perdues en une semaine, soit environ 5 heures par mois. Une visite dure à peu près une demi-heure et rapporte 109 euros en moyenne. Même si un quart seulement de ces absences était évité, les 20 euros sont vite remboursés. Voilà une réponse. « 21,4 % », seul, n’en était pas une.
+
+## Écrire la définition
+
+Une mesure sans définition devient trois mesures. Écrivez-la en une phrase, au-dessus de la requête.
+
+| Mesure | Définition écrite |
+| Taux d’absence | Rendez-vous « absent » divisés par tous les rendez-vous de la semaine, annulés compris |
+| Client actif | Au moins une visite pendant les douze derniers mois |
+| Panier moyen | Total facturé divisé par le nombre de visites |
+
+Avec ou sans les annulés ? 3 sur 14 font 21,4 %. 3 sur 13 font 23,1 %. Les deux se défendent. Choisissez, écrivez, et ne changez plus sans prévenir.
+
+!attention [La question piégée] « Prouvez-moi que la nouvelle affiche a marché. » Ce n’est pas une question, c’est une commande de réponse. Reformulez : « Je vais comparer les ventes avant et après, et avec les magasins sans affiche. Je vous dirai ce que je trouve, même si l’affiche n’a rien fait. »
+
+!exemple [Le bon chiffre, trop tard] Une analyste passe trois semaines sur une étude parfaite des livraisons en retard. La décision de changer de transporteur avait été prise le jeudi de la première semaine. Un ordre de grandeur donné le mercredi aurait été plus utile. Demandez aussi : « Pour quand ? »
+
+?! La directrice demande : « Quels sont nos soins les plus importants ? » Proposez trois lectures, et donnez la requête de celle que vous choisissez.
+> Les plus fréquents : combien de fois chaque soin est donné. Les plus rentables : combien il rapporte moins ce qu’il coûte, mais la base ne connaît pas les coûts. Les plus gros en chiffre d’affaires.
+> Je propose le chiffre d’affaires et la fréquence ensemble :
+> \`\`\`sql
+> SELECT s.libelle, COUNT(*) AS fois, SUM(l.prix_facture) AS total
+> FROM lignes_visite AS l
+> JOIN soins AS s ON s.id = l.soin_id
+> GROUP BY s.id
+> ORDER BY total DESC
+> LIMIT 4;
+> \`\`\`
+> | libelle | fois | total |
+> | Consultation | 12 | 504 |
+> | Radio | 3 | 201 |
+> | Détartrage | 1 | 188 |
+> | Bandage | 3 | 131 |
+> La consultation est partout. Un seul détartrage pèse presque autant que trois radios : les deux classements racontent deux histoires.
+
+? Quelle est la meilleure question à poser à celui qui demande un chiffre ?
++ Quelle décision allez-vous prendre avec ?
+~ Quel logiciel préférez-vous ?
+~ Combien de décimales voulez-vous ?
+> La décision fixe la mesure, la précision et le délai.
+
+!retenir On propose une définition, on demande la décision, et l’on répond avec une phrase. Pas avec un nombre tout seul.
+
+# Vérifier son résultat | 5
+
+La requête a répondu, sans erreur. Félicitations, vous êtes à la moitié du chemin. Une requête fausse s’exécute aussi bien qu’une juste.
+
+## Quatre contrôles, cinq minutes
+
+| Contrôle | Question | Exemple |
+| L’ordre de grandeur | Est-ce possible ? | 4 000 visites pour trois vétérinaires en un mois ? Non |
+| Le second chemin | Un autre calcul donne-t-il pareil ? | Total des visites = total des soins |
+| Un cas à la main | Un dossier réel tombe-t-il juste ? | Biscuit : 62 + 75 + 130 = 267 |
+| Les bords | Le premier jour, le dernier, les vides ? | Le 31 est-il dedans ? |
+
+## Le second chemin
+
+\`\`\`sql
+SELECT (SELECT SUM(montant) FROM visites)            AS par_visites,
+       (SELECT SUM(prix_facture) FROM lignes_visite) AS par_soins;
+\`\`\`
+
+| \`par_visites\` | \`par_soins\` |
+| 1304 | 1304 |
+
+Deux tables différentes, le même total. Cherchez toujours un second chemin : la comptabilité, un ancien rapport, le relevé de la banque.
+
+## La somme des morceaux
+
+Vous découpez un total en catégories ? Additionnez les catégories. Il manque quelque chose ? Un \`NULL\` ou un filtre a mangé des lignes.
+
+\`\`\`sql
+SELECT CASE WHEN montant < 80 THEN 'moins de 80'
+            WHEN montant > 80 AND montant < 150 THEN '80 à 150'
+            WHEN montant > 150 THEN 'plus de 150' END AS tranche,
+       COUNT(*) AS visites
+FROM visites
+GROUP BY tranche;
+\`\`\`
+
+| tranche | visites |
+| 80 à 150 | 5 |
+| moins de 80 | 5 |
+| plus de 150 | 2 |
+
+Total : 12. Tout y est, aujourd’hui. Mais regardez les bords : où irait une visite à **exactement** 80 euros ? Nulle part. Le jour où elle arrivera, elle tombera dans un tas sans nom. Écrivez \`ELSE 'autre'\`, et vous la verrez.
+
+## Se relire après une pause
+
+Quand on vient d’écrire une requête, on lit ce que l’on **voulait** écrire. Allez chercher un verre d’eau. Relisez dans cet ordre : \`FROM\` (la bonne table ?), \`JOIN\` (combien de partenaires ?), \`WHERE\` (que perd-on ?), \`GROUP BY\` (quel tas ?), et enfin \`SELECT\`.
+
+Mieux encore : la relecture croisée. Un collègue explique votre requête à voix haute. Là où il hésite, il y a un problème, ou il manque un commentaire.
+
+!attention [Le chiffre qui fait plaisir] Un résultat étrange, on le vérifie. Un résultat qui confirme notre idée, on l’envoie. C’est humain, et dangereux. Vérifiez avec **plus** de soin ce que vous espériez trouver.
+
+!exemple [Le mois record] Un site annonce un mois de mars record, plus 18 %. Champagne. Le lendemain, quelqu’un remarque que février avait 28 jours et mars 31, soit 11 % de jours en plus. Et que Pâques est tombé en mars. Par jour ouvert, la hausse était de 3 %. Le champagne était bon quand même.
+
+## Dire ce que l’on ne sait pas
+
+Un résultat honnête est livré avec ses limites. Trois phrases suffisent : la période, ce qui est exclu, ce qui reste incertain. « Du 1er janvier au 22 septembre. Les visites d’octobre ne sont pas encore saisies. » On vous croira davantage, pas moins.
+
+?! Un collègue vous envoie : « Le panier moyen des propriétaires de chats est de 140,75 euros, contre 90,14 pour les chiens. Il faut attirer les chats ! » Vérifiez le calcul, puis la conclusion.
+> \`\`\`sql
+> SELECT a.espece, COUNT(*) AS visites,
+>        COUNT(DISTINCT a.id) AS animaux,
+>        ROUND(AVG(v.montant), 2) AS panier
+> FROM visites AS v JOIN animaux AS a ON a.id = v.animal_id
+> WHERE a.espece IN ('chat', 'chien')
+> GROUP BY a.espece;
+> \`\`\`
+> | espece | visites | animaux | panier |
+> | chat | 4 | 2 | 140,75 |
+> | chien | 7 | 3 | 90,14 |
+> Les moyennes sont exactes. La conclusion, non : quatre visites, deux chats, et trois de ces visites viennent de Gribouille, âgé de dix ans. On mesure l’âge de Gribouille, pas les chats.
+> Réponse possible : « Calcul juste, mais deux chats ne suffisent pas pour décider. »
+
+? Une requête s’exécute sans erreur. Que sait-on ?
++ Seulement que la syntaxe est correcte
+~ Que le résultat est juste
+~ Que les données sont à jour
+> La base vérifie la grammaire, pas le sens.
+
+!retenir L’ordre de grandeur, un second chemin, un cas à la main, les bords. Et méfiance envers les chiffres qui font plaisir.
+
+# Demander à une IA d’écrire du SQL | 5
+
+Les assistants écrivent aujourd’hui un SQL très correct. Ils connaissent la grammaire mieux que nous. Ils ne connaissent pas **votre** entreprise. Toute la différence est là.
+
+## La bonne demande
+
+Quatre morceaux, toujours les mêmes.
+
+| Morceau | Exemple |
+| Le logiciel | « J’utilise PostgreSQL » |
+| Le plan | « Voici mes tables et leurs colonnes », sans aucune ligne de données |
+| Les règles | « Payé veut dire : la somme des paiements égale le montant » |
+| La question | « Je veux une ligne par propriétaire, avec le reste à payer » |
+
+Et une cinquième phrase, la plus précieuse : **« Explique chaque étape, et dis-moi ce que tu as supposé. »** Les hypothèses cachées sont la première cause d’erreur.
+
+!attention [Le plan, pas les gens] Collez la structure des tables. Jamais de vrais noms, de vrais courriels ni de vrais montants dans un outil que votre entreprise n’a pas validé. L’IA n’en a pas besoin : \`courriel TEXT\` lui suffit.
+
+## Lire ce qu’elle a écrit
+
+Lia demande : « Le total facturé et le total payé par propriétaire. » L’assistant répond, sûr de lui :
+
+\`\`\`sql
+-- Réponse de l’assistant : elle s’exécute, mais elle est fausse
+SELECT p.nom, SUM(v.montant) AS facture, SUM(pa.montant) AS paye
+FROM proprietaires AS p
+JOIN animaux AS a ON a.proprietaire_id = p.id
+JOIN visites AS v ON v.animal_id = a.id
+JOIN paiements AS pa ON pa.visite_id = v.id
+GROUP BY p.nom;
+\`\`\`
+
+| nom | facture | paye |
+| Ferreira | 352 | 207 |
+| Lentz | 325 | 325 |
+| Nowak | 62 | 62 |
+| Schneider | 750 | 430 |
+
+Vous reconnaissez deux vieux amis. **Le fantôme** : Ferreira a 352 euros de factures au lieu de 302. **L’absent** : Dubois a disparu, et les visites jamais payées aussi. La phrase est jolie, l’indentation parfaite, le résultat faux.
+
+%flux Travailler à deux : Demander avec le plan et les règles > Lire et repérer les suppositions > Lancer sur une petite base connue > Comparer avec un total sûr > Corriger, puis garder la requête et son commentaire
+
+## Ce qu’il faut contrôler à chaque fois
+
+1. Chaque \`JOIN\` : combien de partenaires ?
+2. Les absents : \`JOIN\` ou \`LEFT JOIN\` ?
+3. Les vides : que deviennent-ils ?
+4. Les dates : la borne de fin est-elle dedans ?
+5. Les noms : la colonne existe-t-elle vraiment ? Une IA en invente parfois une, parce qu’elle **devrait** exister.
+
+## Là où elle est excellente
+
+| Demandez-lui | Pourquoi c’est utile |
+| D’expliquer une vieille requête de 80 lignes | Elle la résume étape par étape |
+| De traduire de MySQL vers PostgreSQL | Elle connaît les petites différences |
+| D’inventer des lignes d’essai | Avec des cas limites auxquels on ne pense pas |
+| De chercher ce qui pourrait casser | « Trouve cinq cas où cette requête se trompe » |
+
+La dernière demande est la meilleure de toutes. Au lieu de lui faire confiance, faites-la chercher la faute.
+
+!scene [Cinq minutes contre deux heures] « Si l’IA écrit les requêtes, à quoi tu sers ? », demande Weber. Lia sourit. « Hier, elle a écrit en dix secondes une requête qui m’aurait pris une heure. J’ai mis cinq minutes à voir qu’elle comptait Rex deux fois. Sans ces cinq minutes, tu aurais relancé Ferreira pour cinquante euros de trop. »
+
+?! Réécrivez correctement la demande de Lia : facturé et payé par propriétaire, tout le monde compris.
+> On prépare un total par visite, puis un total par propriétaire.
+> \`\`\`sql
+> WITH payes AS (
+>   SELECT visite_id, SUM(montant) AS paye
+>   FROM paiements GROUP BY visite_id
+> )
+> SELECT p.nom, COALESCE(SUM(v.montant), 0) AS facture,
+>        COALESCE(SUM(y.paye), 0) AS paye
+> FROM proprietaires AS p
+> LEFT JOIN animaux AS a ON a.proprietaire_id = p.id
+> LEFT JOIN visites AS v ON v.animal_id = a.id
+> LEFT JOIN payes   AS y ON y.visite_id = v.id
+> GROUP BY p.id;
+> \`\`\`
+> | nom | facture | paye |
+> | Lentz | 325 | 325 |
+> | Ferreira | 302 | 207 |
+> | Dubois | 0 | 0 |
+> | Schneider | 615 | 430 |
+> | Nowak | 62 | 62 |
+> Contrôle : 325 + 302 + 0 + 615 + 62 = 1 304, et 325 + 207 + 0 + 430 + 62 = 1 024. Les deux totaux sont les bons.
+
+? Que faut-il donner à une IA pour qu’elle écrive une bonne requête ?
++ Le plan des tables, les règles et la question
+~ Une copie de la base
+~ Le mot de passe de l’administrateur
+> La structure suffit. Les données et les accès restent chez vous.
+
+!retenir L’IA connaît la grammaire, vous connaissez l’entreprise. Donnez le plan, demandez les suppositions, et vérifiez avec un total sûr.
 
 # L’enquête de la caisse vide | 5
 
-Lundi, 8 h 30. La directrice des Quatre-Pattes regarde son compte en banque. « Nous avons facturé 1 304 euros. Il en manque. Trouvez-les-moi avant midi. » Voici l’enquête, requête après requête.
+Lundi, 8 h 30. La directrice des Quatre-Pattes regarde son compte en banque. « Pour ces cinq familles, nous avons facturé 1 304 euros. Il en manque. Trouvez-les-moi avant midi. » Voici l’enquête, requête après requête.
 
 ## Indice n° 1 : combien manque-t-il ?
 
@@ -50764,24 +56898,23 @@ SELECT (SELECT SUM(montant) FROM visites)   AS facture,
 
 Il manque 280 euros. Le chiffre est petit, la méthode serait la même pour 280 000.
 
-## Indice n° 2 : quelles visites ?
+## Indice n° 2 : quelles visites, et à qui ?
 
-La requête du chapitre 6 donne trois lignes : 95, 90 et 95 euros. Total : 280. Tout est expliqué, il n’y a pas de quatrième coupable.
-
-## Indice n° 3 : à qui ?
-
-On suit le fil des clés jusqu’au propriétaire.
+On prépare un bol avec les paiements, un autre avec les restes. Puis on suit le fil des clés jusqu’au propriétaire.
 
 \`\`\`sql
 WITH payes AS (
-  SELECT visite_id, SUM(montant) AS paye FROM paiements GROUP BY visite_id
+  SELECT visite_id, SUM(montant) AS paye
+  FROM paiements GROUP BY visite_id
 ), restes AS (
-  SELECT v.animal_id, v.jour, v.montant - COALESCE(p.paye, 0) AS reste
-  FROM visites AS v LEFT JOIN payes AS p ON p.visite_id = v.id
+  SELECT v.animal_id, v.jour,
+         v.montant - COALESCE(p.paye, 0) AS reste
+  FROM visites AS v
+  LEFT JOIN payes AS p ON p.visite_id = v.id
 )
 SELECT o.nom, a.nom AS animal, r.jour, r.reste
 FROM restes AS r
-JOIN animaux AS a ON a.id = r.animal_id
+JOIN animaux AS a       ON a.id = r.animal_id
 JOIN proprietaires AS o ON o.id = a.proprietaire_id
 WHERE r.reste > 0
 ORDER BY r.jour;
@@ -50792,26 +56925,69 @@ ORDER BY r.jour;
 | Schneider | Gribouille | 2026-05-05 | 90 |
 | Schneider | Gribouille | 2026-09-22 | 95 |
 
-## Indice n° 4 : pourquoi ?
+95, 90 et 95 : total 280. Tout est expliqué, il n’y a pas de quatrième coupable.
+
+## Indice n° 3 : pourquoi ?
+
+\`\`\`sql
+SELECT o.nom, o.courriel,
+       COUNT(p.id) AS paiements, MAX(p.jour) AS dernier
+FROM proprietaires AS o
+JOIN animaux AS a ON a.proprietaire_id = o.id
+JOIN visites AS v ON v.animal_id = a.id
+LEFT JOIN paiements AS p ON p.visite_id = v.id
+WHERE o.nom IN ('Ferreira', 'Schneider')
+GROUP BY o.id;
+\`\`\`
+
+| nom | courriel | paiements | dernier |
+| Ferreira | NULL | 3 | 2026-06-02 |
+| Schneider | schneider@exemple.lu | 4 | 2026-05-05 |
 
 Ferreira n’a pas de courriel dans la base. La facture n’est donc jamais partie : le programme d’envoi ignore les cases vides, sans prévenir personne. Schneider a payé la moitié du bilan de mai et attend la seconde facture. En septembre, même motif, même attente.
 
-Le coupable n’est pas un client. C’est un \`NULL\` et une règle jamais écrite : « un bilan se paie en deux fois ».
+Le coupable n’est pas un client. C’est un \`NULL\`, et une règle jamais écrite : « un bilan se paie en deux fois ».
+
+## Indice n° 4 : est-ce fréquent ?
+
+Une cause trouvée une fois peut frapper ailleurs. Cherchez tous ceux qui risquent la même chose.
+
+\`\`\`sql
+SELECT nom, commune FROM proprietaires WHERE courriel IS NULL;
+\`\`\`
+
+| nom | commune |
+| Ferreira | Pétange |
+| Nowak | Kehlen |
+
+Nowak non plus n’a pas de courriel. Il a payé tout de suite, par carte. Mais à la prochaine facture envoyée, le même oubli recommencera.
 
 ## La conclusion, en cinq lignes
 
-1. Il manque 280 euros, répartis sur trois visites et deux personnes.
+1. Il manque 280 euros, répartis sur trois visites et deux familles.
 2. Une facture n’est jamais partie, faute de courriel. Deux autres attendent un second envoi.
 3. Aujourd’hui : téléphoner, envoyer les trois factures.
 4. Demain : le programme signale chaque facture impossible à envoyer.
 5. Dès cette semaine : une requête compte les restes à payer, tous les lundis.
 
-!scene [Midi moins cinq] « Donc personne ne nous a volés », dit la directrice. « Si, un peu », répond l’analyste. « Une case vide. » Rex, sous la table, remue la queue.
+!scene [Midi moins cinq] « Donc personne ne nous a volés », dit la directrice. « Si, un peu », répond Lia. « Une case vide. » Rex, sous la table, remue la queue.
 
 ?! Écrivez la requête du lundi : le nombre de visites non soldées depuis plus de 30 jours, et le total restant. Supposez que nous sommes le 1er octobre 2026.
-> \`WITH payes AS (SELECT visite_id, SUM(montant) AS paye FROM paiements GROUP BY visite_id) SELECT COUNT(*) AS nombre, SUM(v.montant - COALESCE(p.paye, 0)) AS reste FROM visites AS v LEFT JOIN payes AS p ON p.visite_id = v.id WHERE v.montant > COALESCE(p.paye, 0) AND v.jour < '2026-09-01'\`
-> Résultat : 2 visites et 185 euros. La visite du 22 septembre est trop récente pour être relancée.
-> Le 1er septembre est la date du jour moins 30 jours. Chaque logiciel a sa façon de la calculer : dans PostgreSQL, \`CURRENT_DATE - 30\`.
+> \`\`\`sql
+> WITH payes AS (
+>   SELECT visite_id, SUM(montant) AS paye
+>   FROM paiements GROUP BY visite_id
+> )
+> SELECT COUNT(*) AS nombre,
+>        SUM(v.montant - COALESCE(p.paye, 0)) AS reste
+> FROM visites AS v
+> LEFT JOIN payes AS p ON p.visite_id = v.id
+> WHERE v.montant > COALESCE(p.paye, 0)
+>   AND v.jour < DATE('2026-10-01', '-30 days');
+> \`\`\`
+> | nombre | reste |
+> | 2 | 185 |
+> La visite du 22 septembre est trop récente pour être relancée. Dans la vraie vie, on remplace la date fixe par celle du jour.
 
 ? Pourquoi la première requête n’utilise-t-elle pas de jointure ?
 + Pour éviter que des paiements multiples ne gonflent le total
@@ -50821,57 +56997,1447 @@ Le coupable n’est pas un client. C’est un \`NULL\` et une règle jamais écr
 
 !retenir Mesurer l’écart, trouver les lignes, suivre les clés, chercher la cause, empêcher le retour. Une enquête, pas une chasse aux sorcières.
 
+# Combien de sacs commander ? | 5
+
+Vendredi, 11 h. Un client veut des croquettes pour chien. Weber ouvre le placard : quatre sacs. « On en commande quand ? » Personne ne sait. Transformons l’armoire en requête.
+
+## Le stock d’aujourd’hui
+
+La table \`mouvements\` note les entrées et les sorties. Le stock est leur somme.
+
+\`\`\`sql
+SELECT a.nom, COALESCE(SUM(m.quantite), 0) AS stock, a.seuil,
+       CASE WHEN COALESCE(SUM(m.quantite), 0) < a.seuil
+            THEN 'commander' ELSE 'ça va' END AS avis
+FROM articles AS a
+LEFT JOIN mouvements AS m ON m.article_id = a.id
+GROUP BY a.id
+ORDER BY avis DESC, a.nom;
+\`\`\`
+
+| nom | stock | seuil | avis |
+| Croquettes chat 4 kg | 12 | 8 | ça va |
+| Foin 2 kg | 7 | 5 | ça va |
+| Shampoing doux | 5 | 4 | ça va |
+| Balle à lancer | 0 | 5 | commander |
+| Collier antipuces | 8 | 10 | commander |
+| Croquettes chien 10 kg | 4 | 6 | commander |
+
+Trois articles sous le seuil. Attention à la balle : zéro mouvement. Est-elle épuisée, ou n’en a-t-on jamais acheté ? Le chiffre est le même. La réponse n’est pas dans la base.
+
+## Combien de jours tient-on ?
+
+Le seuil est une vieille habitude. Mieux : calculer la vitesse à laquelle les sacs partent.
+
+\`\`\`sql
+WITH v AS (
+  SELECT article_id, SUM(quantite) AS stock,
+         -SUM(CASE WHEN quantite < 0 THEN quantite ELSE 0 END) AS sorties
+  FROM mouvements
+  GROUP BY article_id
+)
+SELECT a.nom, v.stock, v.sorties,
+       ROUND(v.sorties / 40.0, 2) AS par_jour,
+       ROUND(v.stock / (v.sorties / 40.0)) AS jours_restants
+FROM v JOIN articles AS a ON a.id = v.article_id
+ORDER BY jours_restants;
+\`\`\`
+
+| nom | stock | sorties | \`par_jour\` | \`jours_restants\` |
+| Croquettes chien 10 kg | 4 | 28 | 0,7 | 6 |
+| Collier antipuces | 8 | 42 | 1,05 | 8 |
+| Croquettes chat 4 kg | 12 | 22 | 0,55 | 22 |
+| Shampoing doux | 5 | 3 | 0,07 | 67 |
+| Foin 2 kg | 7 | 3 | 0,07 | 93 |
+
+Du 1er septembre au 10 octobre, il y a 40 jours. Les croquettes pour chien tiendront 6 jours, les colliers 8. Le foin : trois mois. Le seuil disait « colliers : 10, foin : 5 ». La vitesse raconte autre chose.
+
+## La règle de commande
+
+Le fournisseur livre en 5 jours. On veut 3 jours de sécurité. Il faut donc commander quand il reste moins de 8 jours de stock.
+
+%flux Calculer le bon seuil : Ventes par jour, 0,7 sac > Délai de livraison, 5 jours > Sécurité, 3 jours > Seuil : 0,7 × 8 = 5,6, donc 6 sacs
+
+Le seuil de 6 pour les croquettes était donc bon. Celui des colliers : 1,05 × 8 = 8,4, soit 9. Correct aussi. La vieille habitude avait raison, et maintenant on sait **pourquoi**. Si le fournisseur passe à 10 jours, on refait le calcul.
+
+## Combien en prendre ?
+
+De quoi tenir un mois, par exemple : 0,7 × 30 = 21 sacs, moins les 4 qui restent, donc 17. Puis on arrondit à la palette ou au carton. Trop commander coûte aussi : de la place, de l’argent dormant, et des sacs périmés.
+
+| Trop peu | Trop |
+| Des clients déçus | De l’argent qui dort |
+| Une livraison express, plus chère | Des dates dépassées |
+| Une vente perdue | Un placard plein |
+
+!attention [Une moyenne n’est pas une promesse] En septembre, les colliers partent vite : c’est la saison des tiques. En janvier, non. Quarante jours d’automne ne disent rien de l’hiver. Regardez la même période de l’an dernier quand vous l’avez.
+
+!exemple [La pièce à deux euros] Un atelier de réparation surveille de près ses pièces chères. Un jour, une machine reste arrêtée quatre jours, faute d’un joint à deux euros. Le prix d’un article ne dit pas l’importance de son absence. Certains stocks se gèrent selon le **dégât**, pas selon le prix.
+
+?! Quel jour le stock de colliers a-t-il été le plus bas, et de combien ? Utilisez un cumul.
+> \`\`\`sql
+> WITH c AS (
+>   SELECT jour, SUM(quantite) OVER (ORDER BY jour, id) AS stock
+>   FROM mouvements WHERE article_id = 4
+> )
+> SELECT jour, stock FROM c ORDER BY stock, jour LIMIT 2;
+> \`\`\`
+> | jour | stock |
+> | 2026-09-18 | 5 |
+> | 2026-10-09 | 8 |
+> Cinq colliers le 18 septembre, puis plus rien jusqu’à la livraison du 30. Douze jours avec cinq colliers, alors qu’il en part un par jour : des clients sont sans doute repartis sans. Les ventes de septembre sont donc **sous-estimées**.
+
+? Le stock est de 4 sacs et il en part 0,7 par jour. Combien de temps tient-on ?
++ Un peu moins de six jours
+~ Quatre jours
+~ Vingt-huit jours
+> 4 ÷ 0,7 = 5,7 jours.
+
+= Seuil de commande : Quantité en dessous de laquelle on commande : ventes par jour, multipliées par le délai plus la sécurité.
+
+!retenir Le stock est la somme des mouvements. La vitesse des ventes dit quand commander, et une rupture cache toujours des ventes perdues.
+
+# Qui sont nos clients fidèles ? | 5
+
+« Nos clients sont-ils fidèles ? » Mme Hoffmann pose la question en rangeant son stéthoscope. Trois mots, et au moins trois réponses possibles.
+
+## Trois regards sur chaque client
+
+| Regard | Question | En SQL |
+| **Récence** | Depuis quand n’est-il pas venu ? | \`MAX(jour)\` |
+| **Fréquence** | Combien de fois ? | \`COUNT(*)\` |
+| **Montant** | Pour combien ? | \`SUM(montant)\` |
+
+Les commerçants appellent cela l’analyse RFM. Elle a plus de trente ans, tient en une requête, et rend toujours service.
+
+\`\`\`sql
+SELECT p.nom,
+       CAST(julianday('2026-10-01') - julianday(MAX(v.jour))
+            AS INTEGER) AS recence,
+       COUNT(v.id) AS frequence,
+       COALESCE(SUM(v.montant), 0) AS montant
+FROM proprietaires AS p
+JOIN animaux AS a      ON a.proprietaire_id = p.id
+LEFT JOIN visites AS v ON v.animal_id = a.id
+GROUP BY p.id
+ORDER BY montant DESC;
+\`\`\`
+
+| nom | recence | frequence | montant |
+| Schneider | 9 | 4 | 615 |
+| Lentz | 85 | 4 | 325 |
+| Ferreira | 121 | 3 | 302 |
+| Nowak | 192 | 1 | 62 |
+| Dubois | NULL | 0 | 0 |
+
+## Des groupes, pas des notes
+
+Un tableau de nombres ne dit pas quoi faire. Des groupes, si.
+
+\`\`\`sql
+WITH rfm AS (
+  SELECT p.nom, COUNT(v.id) AS f,
+         julianday('2026-10-01') - julianday(MAX(v.jour)) AS r
+  FROM proprietaires AS p
+  JOIN animaux AS a      ON a.proprietaire_id = p.id
+  LEFT JOIN visites AS v ON v.animal_id = a.id
+  GROUP BY p.id
+)
+SELECT nom,
+       CASE WHEN f = 0            THEN 'jamais venu'
+            WHEN f >= 3 AND r < 60  THEN 'fidèle'
+            WHEN f >= 3 AND r < 150 THEN 'à surveiller'
+            WHEN r >= 150           THEN 'à rappeler'
+            ELSE 'nouveau' END AS groupe
+FROM rfm;
+\`\`\`
+
+| nom | groupe |
+| Lentz | à surveiller |
+| Ferreira | à surveiller |
+| Dubois | jamais venu |
+| Schneider | fidèle |
+| Nowak | à rappeler |
+
+%matrice Quel geste pour quel groupe ? : Fidèle = remercier, demander un avis > À surveiller = un petit mot, sans promotion > À rappeler = rappel de vaccin, au bon moment > Jamais venu = une visite de découverte
+
+Lisez encore une fois la requête : l’ordre des \`WHEN\` compte. Le premier qui est vrai gagne.
+
+## La seconde visite
+
+Un indicateur simple : quelle part des animaux est revenue au moins une fois ?
+
+\`\`\`sql
+WITH n AS (
+  SELECT animal_id, COUNT(*) AS fois
+  FROM visites GROUP BY animal_id
+)
+SELECT COUNT(*) AS venus,
+       SUM(fois >= 2) AS revenus,
+       ROUND(100.0 * SUM(fois >= 2) / COUNT(*)) AS part
+FROM n;
+\`\`\`
+
+| venus | revenus | part |
+| 6 | 3 | 50 |
+
+Un animal sur deux. Est-ce bien ? Seul, ce chiffre ne dit rien. Il lui faut une comparaison : l’an dernier, ou une autre clinique. Et une réflexion : un chien qui ne revient pas va peut-être simplement très bien.
+
+!attention [Le client du mois dernier] Un client arrivé il y a deux semaines n’a pas eu le temps de revenir. Le compter comme « infidèle » est injuste. On compare des clients arrivés **à la même époque**, après la même durée. On appelle un tel groupe une **cohorte**.
+
+!exemple [Les abonnés de janvier] Une salle de sport regarde ses inscrits, mois par mois. Ceux de janvier sont deux fois plus nombreux. Trois mois plus tard, il en reste 40 %. Pour ceux de mai : 75 %. Sans les cohortes, la moyenne cachait tout. La salle a changé une seule chose : un rendez-vous offert dans la deuxième semaine de janvier.
+
+?! Écrivez la requête qui donne, pour chaque animal venu au moins deux fois, le temps moyen entre deux visites. Que dire à la clinique ?
+> \`\`\`sql
+> WITH e AS (
+>   SELECT animal_id, julianday(jour) - julianday(LAG(jour) OVER (
+>            PARTITION BY animal_id ORDER BY jour)) AS ecart
+>   FROM visites
+> )
+> SELECT a.nom, COUNT(ecart) AS ecarts, ROUND(AVG(ecart)) AS jours
+> FROM e JOIN animaux AS a ON a.id = e.animal_id
+> GROUP BY a.id
+> HAVING COUNT(ecart) >= 1
+> ORDER BY jours;
+> \`\`\`
+> | nom | ecarts | jours |
+> | Rex | 2 | 67 |
+> | Biscuit | 2 | 89 |
+> | Gribouille | 2 | 109 |
+> Trois animaux, deux écarts chacun. Ces trois-là viennent tous les deux à quatre mois. Les autres viennent une fois par an, pour le vaccin.
+> On ne mélange donc pas les deux dans une seule moyenne : un animal suivi pour une maladie et un animal en bonne santé n’ont pas le même calendrier.
+
+? Que mesure la récence ?
++ Le temps écoulé depuis la dernière visite
+~ Le nombre de visites
+~ L’âge du client
+> Quelqu’un qui est venu récemment a plus de chances de revenir.
+
+= RFM : Analyse des clients selon la récence, la fréquence et le montant.
+= Cohorte : Groupe de personnes arrivées à la même période, que l’on suit ensemble.
+
+!retenir Récence, fréquence, montant, puis des groupes avec un geste chacun. Et l’on compare des cohortes, pas des inconnus.
+
+# Le tableau de bord du lundi | 5
+
+Chaque lundi à 9 heures, Mme Hoffmann a dix minutes. Pas onze. Que doit-elle voir ?
+
+## Choisir peu
+
+| Question | Mesure | Décision possible |
+| Travaillons-nous assez ? | Recettes du mois, comparées à l’an dernier | Ouvrir un samedi |
+| Sommes-nous payés ? | Reste à payer de plus de 30 jours | Téléphoner |
+| Perdons-nous du temps ? | Rendez-vous manqués | Envoyer des rappels |
+| Que manque-t-il ? | Articles sous le seuil | Commander |
+
+Quatre questions, quatre chiffres, quatre décisions. Un chiffre qui ne change aucune décision n’a pas sa place ici. Il peut vivre ailleurs.
+
+## Une requête par ligne, un seul tableau
+
+\`\`\`sql
+SELECT 'Recettes de novembre' AS mesure, montant AS valeur,
+       (SELECT montant FROM recettes WHERE mois = '2025-11') AS repere
+FROM recettes WHERE mois = '2026-11'
+UNION ALL
+SELECT 'Reste à payer',
+       (SELECT SUM(montant) FROM visites) -
+       (SELECT SUM(montant) FROM paiements), 0
+UNION ALL
+SELECT 'Rendez-vous manqués', COUNT(*), 1
+FROM rendez_vous WHERE statut = 'absent'
+UNION ALL
+SELECT 'Articles sous le seuil', COUNT(*), 0
+FROM (SELECT a.id FROM articles AS a
+      LEFT JOIN mouvements AS m ON m.article_id = a.id
+      GROUP BY a.id
+      HAVING COALESCE(SUM(m.quantite), 0) < a.seuil) AS x;
+\`\`\`
+
+| mesure | valeur | repere |
+| Recettes de novembre | 13000 | 12100 |
+| Reste à payer | 280 | 0 |
+| Rendez-vous manqués | 3 | 1 |
+| Articles sous le seuil | 3 | 0 |
+
+La colonne \`repere\` est aussi importante que la valeur. 13 000 euros, est-ce beaucoup ? À côté de 12 100, on comprend tout de suite.
+
+## Les règles d’un tableau que l’on lit
+
+%pyramide Ce que l’on regarde, dans l’ordre : Ce qui ne va pas > Le chiffre et son repère > La courbe des derniers mois > Le détail, sur demande
+
+- **En haut à gauche**, le plus important. C’est là que l’œil se pose.
+- **Une couleur pour l’alerte**, et une seule. Si tout est rouge, rien n’est rouge.
+- **La date des données**, toujours visible.
+- **Un lien vers le détail** : trois articles sous le seuil, oui, mais lesquels ?
+- **Une définition** à portée de main, pour chaque mesure.
+
+%courbes Recettes de la clinique, mois par mois :: euros
+| Mois | 2026 | 2025 |
+| 1 | 10600 | 9800 |
+| 2 | 9900 | 9100 |
+| 3 | 12300 | 11200 |
+| 4 | 13900 | 12400 |
+| 5 | 14200 | 13100 |
+| 6 | 13600 | 12800 |
+| 7 | 11500 | 10200 |
+| 8 | 8300 | 7900 |
+| 9 | 13400 | 11900 |
+| 10 | 14100 | 12700 |
+| 11 | 13000 | 12100 |
+
+Les deux lignes ont la même forme. L’été creuse, l’automne remonte. 2026 passe au-dessus chaque mois. Aucun commentaire n’est nécessaire, et c’est le signe d’un bon dessin.
+
+!attention [L’objectif qui déforme] On décide que les rendez-vous manqués doivent baisser. Le mois suivant, ils baissent. Bravo ? Non : l’accueil note « annulé » au lieu de « absent ». Dès qu’une mesure devient un objectif, on apprend à la contourner. Surveillez aussi la mesure voisine.
+
+!scene [Le tableau de quarante chiffres] Le précédent prestataire avait livré quarante chiffres, six cadrans et une carte du pays. Très beau. En huit mois, personne ne l’a ouvert plus de deux fois. Lia en garde quatre lignes, imprimées sur une demi-page. Le lundi suivant, la feuille est annotée au stylo. « Voilà », dit-elle. « Maintenant, c’est un tableau de bord. »
+
+?! Un restaurant veut son tableau du lundi. Choisissez quatre mesures, avec pour chacune un repère et une décision.
+> Couverts servis la semaine passée, comparés à la même semaine de l’an dernier. Décision : le nombre de serveurs.
+> Coût des produits divisé par les ventes, comparé à 30 %, le repère choisi par le patron. Décision : la carte et les portions.
+> Tables réservées non venues, comparées à la moyenne des huit dernières semaines. Décision : demander une confirmation.
+> Note moyenne et nombre d’avis nouveaux. Décision : appeler un client mécontent.
+> Tout le reste, du plat préféré à la météo, peut attendre l’analyse du mois.
+
+? Quel élément manque le plus souvent sur un tableau de bord ?
++ Un repère de comparaison
+~ Une carte du monde
+~ Un quatrième cadran
+> Un nombre seul ne dit ni bien ni mal.
+
+= Tableau de bord : Petit ensemble de mesures choisies pour décider, mis à jour régulièrement.
+
+!retenir Quatre questions, quatre chiffres avec leur repère, quatre décisions. Et la date des données, toujours visible.
+
+# Réussir un exercice de SQL | 5
+
+Examen, test d’embauche ou certification : l’exercice de SQL a ses règles. Ceux qui échouent connaissent souvent la réponse. Ils ont lu trop vite.
+
+## Dix minutes pour lire
+
+%flux Avant d’écrire la première requête : Lire les tables et leurs clés > Dessiner les fils au brouillon > Noter le sens d’une ligne > Lire toutes les questions > Commencer par les faciles
+
+Le dessin au brouillon n’est pas une perte de temps. Trois ronds, deux flèches, et vous ne vous tromperez plus de jointure.
+
+## Souligner les mots qui commandent
+
+| Le mot de l’énoncé | Il réclame |
+| « chaque », « par » | \`GROUP BY\`, ou \`PARTITION BY\` |
+| « tous, même ceux qui… » | \`LEFT JOIN\` |
+| « jamais », « aucun », « sans » | \`NOT EXISTS\`, ou \`IS NULL\` |
+| « au moins trois » | \`HAVING COUNT(*) >= 3\` |
+| « distincts », « différents » | \`DISTINCT\` |
+| « le plus », « le dernier » | Un tri avec \`LIMIT\`, ou \`ROW_NUMBER\` |
+| « par ordre… » | \`ORDER BY\` : des points faciles |
+| « afficher le nom et… » | Exactement ces colonnes, dans cet ordre |
+
+La dernière ligne coûte cher. On demande deux colonnes, vous en donnez cinq : le correcteur retire des points.
+
+## Construire par étages
+
+1. \`FROM\` et les \`JOIN\`. Combien de lignes ?
+2. \`WHERE\`. Les bonnes lignes restent-elles ?
+3. \`GROUP BY\` et les agrégats.
+4. \`HAVING\`, si l’on filtre des tas.
+5. \`SELECT\` : les colonnes demandées.
+6. \`ORDER BY\` : l’ordre demandé.
+
+Sur papier, écrivez une clause par ligne et laissez de la place. Vous reviendrez.
+
+## Les points que l’on perd bêtement
+
+- L’apostrophe oubliée autour d’un texte : \`espece = chat\`.
+- \`= NULL\` au lieu de \`IS NULL\`.
+- Un \`ON\` oublié.
+- Une colonne affichée sans être dans le \`GROUP BY\`.
+- Une borne de date : « jusqu’en mars » contient le 31 mars.
+- \`COUNT(*)\` après un \`LEFT JOIN\`.
+
+!attention [Écrire quand même] Vous êtes bloqué ? Écrivez en français ce que la requête devrait faire, étape par étape, avec les tables utiles. Beaucoup de correcteurs donnent une partie des points pour un raisonnement juste. Une page blanche n’en rapporte jamais.
+
+## Répondre à une question ouverte
+
+« Que pensez-vous de cette base ? » « Comment l’améliorer ? » Répondez en trois temps : ce que l’on **voit**, le **risque**, le **remède**. Exemple : « Le nom du client est recopié dans chaque commande. S’il change, il faudra corriger partout. Je créerais une table des clients, avec une clé étrangère. » Trois phrases, tous les points.
+
+?! Sans écrire la requête entière, dites quels mots de SQL réclame cet énoncé : « Afficher, par ordre alphabétique, le nom de tous les animaux et leur nombre de visites de plus de 100 euros, même ceux qui n’en ont aucune. »
+> « Tous… même ceux » : \`LEFT JOIN\`, avec les animaux à gauche.
+> « De plus de 100 euros » : la condition porte sur la table de droite, elle va dans le \`ON\`.
+> « Nombre » : \`COUNT\` d’une colonne des visites, pas l’étoile, et \`GROUP BY\` animal.
+> « Par ordre alphabétique » : \`ORDER BY nom\`.
+> Un seul énoncé, quatre pièges.
+
+? « Au moins deux commandes » se traduit par…
++ \`HAVING COUNT(*) >= 2\`
+~ \`WHERE COUNT(*) > 2\`
+~ \`LIMIT 2\`
+> On filtre des tas, et « au moins » comprend le nombre lui-même.
+
+!retenir Lire, dessiner, souligner, construire par étages. Et ne jamais laisser une page blanche.
+
+# Neuf petits cas | 5
+
+Neuf demandes, comme elles arrivent un mardi ordinaire. Cachez le corrigé, écrivez votre requête dans la fenêtre d’essai, puis comparez. Une autre requête que la nôtre peut être juste : c’est le **résultat** qui compte.
+
+## Pour s’échauffer
+
+?! Cas 1. « Les clients dont on n’a pas le courriel, par ordre alphabétique. »
+> \`\`\`sql
+> SELECT nom, commune
+> FROM proprietaires
+> WHERE courriel IS NULL
+> ORDER BY nom;
+> \`\`\`
+> | nom | commune |
+> | Ferreira | Pétange |
+> | Nowak | Kehlen |
+> \`= NULL\` n’aurait rien rendu.
+
+?! Cas 2. « Les articles entre 10 et 30 euros, du plus cher au moins cher. »
+> \`\`\`sql
+> SELECT nom, prix
+> FROM articles
+> WHERE prix BETWEEN 10 AND 30
+> ORDER BY prix DESC;
+> \`\`\`
+> | nom | prix |
+> | Croquettes chat 4 kg | 29 |
+> | Collier antipuces | 24 |
+> | Shampoing doux | 14 |
+> \`BETWEEN\` garde les deux bornes.
+
+?! Cas 3. « Combien de rendez-vous durent plus d’une demi-heure ? »
+> \`\`\`sql
+> SELECT COUNT(*) AS longs
+> FROM rendez_vous
+> WHERE minutes > 30;
+> \`\`\`
+> | longs |
+> | 2 |
+> « Plus de » ne comprend pas 30. Avec \`>=\`, on en trouverait six.
+
+## Pour réfléchir
+
+?! Cas 4. « Le nom de chaque soignant, avec son premier et son dernier jour de visite. »
+> \`\`\`sql
+> SELECT e.nom, MIN(v.jour) AS premier, MAX(v.jour) AS dernier
+> FROM equipe AS e
+> JOIN visites AS v ON v.equipe_id = e.id
+> GROUP BY e.id
+> ORDER BY e.nom;
+> \`\`\`
+> | nom | premier | dernier |
+> | Antunes | 2026-01-20 | 2026-07-08 |
+> | Hoffmann | 2026-01-12 | 2026-09-22 |
+> | Klein | 2026-03-09 | 2026-04-14 |
+> Klein n’a plus de visite depuis avril dans notre extrait. Congé, ou oubli de saisie ? On demande avant de conclure.
+
+?! Cas 5. « Quels soins ont été facturés à un prix différent du catalogue actuel ? Donnez l’écart. »
+> \`\`\`sql
+> SELECT s.libelle, l.prix_facture AS facture,
+>        s.prix_actuel AS catalogue,
+>        l.prix_facture - s.prix_actuel AS ecart
+> FROM lignes_visite AS l
+> JOIN soins AS s ON s.id = l.soin_id
+> WHERE ABS(l.prix_facture - s.prix_actuel) > 5
+> ORDER BY ecart DESC;
+> \`\`\`
+> | libelle | facture | catalogue | ecart |
+> | Radio | 83 | 60 | 23 |
+> | Bandage | 53 | 35 | 18 |
+> | Vermifuge | 28 | 15 | 13 |
+> | Bandage | 45 | 35 | 10 |
+> | Vaccin annuel | 16 | 22 | -6 |
+> Nous avons gardé les écarts de plus de 5 euros : les plus petits viennent de la hausse des tarifs. Une radio à 83 euros, un bandage à 53, un vaccin à 16 : plusieurs clichés, une grosse patte, une remise, ou une erreur ? La base pose la question, le vétérinaire y répond.
+
+?! Cas 6. « Quelle part du chiffre vient des consultations, et quelle part du reste ? »
+> \`\`\`sql
+> SELECT CASE WHEN s.libelle = 'Consultation'
+>             THEN 'consultations' ELSE 'autres soins' END AS genre,
+>        SUM(l.prix_facture) AS total,
+>        ROUND(100.0 * SUM(l.prix_facture)
+>              / SUM(SUM(l.prix_facture)) OVER (), 1) AS part
+> FROM lignes_visite AS l
+> JOIN soins AS s ON s.id = l.soin_id
+> GROUP BY genre;
+> \`\`\`
+> | genre | total | part |
+> | autres soins | 800 | 61,3 |
+> | consultations | 504 | 38,7 |
+> 504 et 800 font 1 304. Le total tient.
+
+## Pour transpirer un peu
+
+?! Cas 7. « Pour chaque mois de 2026, l’évolution en pour cent par rapport au même mois de 2025. Montrez les trois plus fortes. »
+> \`\`\`sql
+> SELECT n.mois, n.montant,
+>        ROUND(100.0 * (n.montant - a.montant) / a.montant, 1) AS hausse
+> FROM recettes AS n
+> JOIN recettes AS a
+>   ON a.mois = '2025' || SUBSTR(n.mois, 5)
+> WHERE n.mois LIKE '2026%'
+> ORDER BY hausse DESC
+> LIMIT 3;
+> \`\`\`
+> | mois | montant | hausse |
+> | 2026-07 | 11500 | 12,7 |
+> | 2026-09 | 13400 | 12,6 |
+> | 2026-04 | 13900 | 12,1 |
+> Une table mariée avec elle-même, sur un mois recalculé. \`LAG\` avec 12 donnerait le même résultat, tant qu’aucun mois ne manque.
+
+?! Cas 8. « Y a-t-il des animaux qui ont manqué un rendez-vous, puis sont venus plus tard ? »
+> \`\`\`sql
+> SELECT DISTINCT a.nom
+> FROM rendez_vous AS r
+> JOIN animaux AS a ON a.id = r.animal_id
+> WHERE r.statut = 'absent'
+>   AND EXISTS (SELECT 1 FROM rendez_vous AS s
+>               WHERE s.animal_id = r.animal_id
+>                 AND s.statut = 'venu'
+>                 AND s.debut > r.debut);
+> \`\`\`
+> | nom |
+> | Moka |
+> | Rex |
+> Moka et Rex sont revenus. Noisette, pas encore : un coup de téléphone s’impose.
+
+?! Cas 9. « Une visite a-t-elle été payée en retard, plus de 14 jours après ? »
+> \`\`\`sql
+> SELECT v.id, v.jour AS visite, p.jour AS paiement,
+>        CAST(julianday(p.jour) - julianday(v.jour) AS INTEGER) AS jours
+> FROM paiements AS p
+> JOIN visites AS v ON v.id = p.visite_id
+> WHERE julianday(p.jour) - julianday(v.jour) > 14
+> ORDER BY jours DESC;
+> \`\`\`
+> | id | visite | paiement | jours |
+> | 2 | 2026-01-20 | 2026-02-20 | 31 |
+> | 4 | 2026-02-17 | 2026-03-17 | 28 |
+> Dans les deux cas, c’est le second morceau d’un paiement en deux fois. Prévu, donc, et non en retard. Un chiffre juste, une première impression fausse.
+
+## Votre score
+
+| Résultats justes | Notre conseil |
+| 8 ou 9 | Passez aux neuf suivants |
+| 5 à 7 | Relisez le chapitre de chaque cas manqué |
+| Moins de 5 | Reprenez les exercices des parties 2 et 3, un par jour |
+
+!retenir On lit les mots de la demande, on écrit, on compare le résultat. Et l’on se demande toujours ce que la base ne dit pas.
+
+# Neuf autres cas | 5
+
+Le mercredi est plus corsé. Cette fois, certaines demandes ont un piège.
+
+## Des modifications
+
+?! Cas 10. « Tango a un nouveau vaccin aujourd’hui, le 2 novembre 2026, avec Klein, au tarif du catalogue. » Écrivez tout ce qu’il faut.
+> \`\`\`sql
+> BEGIN;
+> INSERT INTO visites (id, animal_id, jour, motif, montant, equipe_id)
+> VALUES (13, 7, '2026-11-02', 'vaccin', 67, 3);
+> INSERT INTO lignes_visite (visite_id, soin_id, prix_facture)
+> SELECT 13, id, prix_actuel FROM soins WHERE id IN (1, 2);
+> COMMIT;
+> SELECT v.montant, SUM(l.prix_facture) AS soins
+> FROM visites AS v JOIN lignes_visite AS l ON l.visite_id = v.id
+> WHERE v.id = 13 GROUP BY v.id;
+> \`\`\`
+> | montant | soins |
+> | 67 | 67 |
+> Une transaction, deux tables, et un contrôle : 45 + 22 = 67. Le prix est copié du catalogue, pas tapé à la main.
+
+?! Cas 11. « Weber quitte la clinique. Supprimez-le de la base. »
+> Attention, on ne se précipite pas. Weber est-il cité ailleurs ? Ses visites ? Zéro. Est-il le chef de quelqu’un ? Non. La base accepterait donc.
+> Mais on perdrait l’histoire : qui a encaissé, qui a pris les rendez-vous. Mieux vaut une colonne « sorti le », remplie avec la date, et des listes qui ne montrent que les présents.
+> En revanche, son **compte** de connexion est fermé le jour même. Garder une ligne et garder un accès sont deux choses différentes.
+
+?! Cas 12. « Augmentez de 3 % tous les prix du catalogue, arrondis à l’euro. »
+> \`\`\`sql
+> UPDATE soins SET prix_actuel = ROUND(prix_actuel * 1.03);
+> SELECT libelle, prix_actuel FROM soins ORDER BY id;
+> \`\`\`
+> | libelle | \`prix_actuel\` |
+> | Consultation | 46 |
+> | Vaccin annuel | 23 |
+> | Radio | 62 |
+> | Bandage | 36 |
+> | Détartrage | 196 |
+> | Prise de sang | 57 |
+> | Anesthésie | 77 |
+> | Taille des dents | 70 |
+> | Vermifuge | 15 |
+> Ici, pas de \`WHERE\` : c’est voulu, et on l’écrit en commentaire. Regardez le vermifuge : 15 euros plus 3 %, arrondi, font encore 15. Et l’anesthésie passe de 75 à 77.
+> Les anciennes factures ne bougent pas, car leur prix est gardé dans \`lignes_visite\`. Voilà pourquoi on l’avait recopié.
+
+## Des pièges
+
+?! Cas 13. Que vaut ce résultat ? \`SELECT nom FROM proprietaires WHERE commune <> 'Mamer' OR commune <> 'Pétange'\`
+> Il rend tout le monde. Une commune est forcément différente de l’une **ou** de l’autre. Mamer est différent de Pétange, donc la condition est vraie.
+> Il fallait \`AND\`, ou plus clair : \`commune NOT IN ('Mamer', 'Pétange')\`.
+
+?! Cas 14. « La moyenne des visites par soignant est de 108. » Un collègue a fait la moyenne des trois moyennes. Vérifiez.
+> \`\`\`sql
+> WITH m AS (
+>   SELECT equipe_id, AVG(montant) AS moy, COUNT(*) AS n
+>   FROM visites GROUP BY equipe_id
+> )
+> SELECT ROUND(AVG(moy), 2) AS moyenne_des_moyennes,
+>        ROUND(SUM(moy * n) / SUM(n), 2) AS vraie_moyenne
+> FROM m;
+> \`\`\`
+> | \`moyenne_des_moyennes\` | \`vraie_moyenne\` |
+> | 107,91 | 108,67 |
+> Les deux nombres sont proches, par hasard. Le premier donne le même poids à un soignant qui a fait trois visites et à un autre qui en a fait cinq. Dès que les groupes sont très inégaux, l’écart devient énorme.
+
+?! Cas 15. Cette requête veut les animaux sans visite en 2026. Elle ne rend rien. Pourquoi ?
+> \`SELECT a.nom FROM animaux AS a LEFT JOIN visites AS v ON v.animal_id = a.id WHERE v.jour >= '2026-01-01' AND v.id IS NULL\`
+> Les deux conditions se contredisent : pour un absent, \`v.jour\` est vide, donc jamais plus grand qu’une date.
+> La date doit passer dans le \`ON\`. Alors Plume réapparaît.
+
+## Des questions de fond
+
+?! Cas 16. On vous propose d’ajouter les colonnes \`animal2\`, \`animal3\` et \`animal4\` à la table des propriétaires, « pour voir tout d’un coup ». Que répondez-vous ?
+> Et le client qui a cinq animaux ? Et pour compter les chats, il faudrait lire quatre colonnes.
+> Un propriétaire a plusieurs animaux : c’est un lien « un à plusieurs ». Il se range avec une ligne par animal et une clé étrangère. C’est déjà le cas.
+> Pour « voir tout d’un coup », on crée une vue, avec \`GROUP_CONCAT\` par exemple.
+
+?! Cas 17. Une requête d’un collègue met 40 secondes. Elle commence par \`SELECT DISTINCT\` et joint six tables. Où regardez-vous d’abord ?
+> Le \`DISTINCT\` est un indice : il cache souvent un fantôme. Une jointure multiplie les lignes, puis \`DISTINCT\` fait le ménage. La base fabrique dix millions de lignes pour en garder deux mille.
+> On cherche la table dont aucune colonne n’est affichée, et on la remplace par un \`EXISTS\`.
+> Ensuite seulement, on demande le plan et l’on vérifie les index.
+
+?! Cas 18. La directrice veut envoyer la liste des clients à un fabricant de croquettes, « pour qu’il leur offre un échantillon ». Que faites-vous ?
+> On ne l’envoie pas. Les clients ont donné leur adresse pour soigner leurs animaux, pas pour recevoir de la publicité d’un tiers.
+> Autres chemins : la clinique distribue elle-même les échantillons à l’accueil, ou bien elle demande d’abord aux clients s’ils sont d’accord, et n’envoie que ceux qui ont dit oui.
+> On peut donner au fabricant un nombre, sans aucun nom : « 3 chiens et 2 chats suivis dans ces familles ».
+
+!retenir Un \`OR\` avec deux « différent de », une moyenne de moyennes, un filtre au mauvais endroit : les pièges se répètent. Une fois reconnus, ils ne prennent plus.
+
+%base
+CREATE TABLE lecteurs (id INTEGER PRIMARY KEY, nom TEXT NOT NULL, naissance TEXT, commune TEXT, inscrit TEXT);
+INSERT INTO lecteurs VALUES
+(1,'Kieffer','1958-05-02','Diekirch','2019-09-10'),(2,'Moreira','1991-11-23','Ettelbruck','2021-01-15'),
+(3,'Thoma','2014-03-08','Diekirch','2023-10-04'),(4,'Bauer','1979-07-30','Vianden','2020-06-22'),
+(5,'Sousa','2003-12-12','Diekirch','2025-02-11'),(6,'Reding','1966-01-19','Ettelbruck','2018-03-27'),
+(7,'Lopes','2016-08-25','Vianden','2025-09-16');
+CREATE TABLE livres (id INTEGER PRIMARY KEY, titre TEXT NOT NULL, auteur TEXT, rayon TEXT, annee INTEGER);
+INSERT INTO livres VALUES
+(1,'Le Phare de verre','Ines Valmont','roman',2021),(2,'Trois pommes et un loup','Paul Orban','jeunesse',2018),
+(3,'La Cuisine du dimanche','Rosa Teixeira','pratique',2015),(4,'Une nuit à Bamberg','Karl Seidel','policier',2023),
+(5,'Mille oiseaux','Ines Valmont','roman',2024),(6,'Les Marées','Aline Corbeau','roman',2009),
+(7,'Réparer son vélo','Paul Orban','pratique',2020),(8,'Le Petit Astronome','Mia Kremer','jeunesse',2022);
+CREATE TABLE exemplaires (id INTEGER PRIMARY KEY, livre_id INTEGER NOT NULL REFERENCES livres(id), etat TEXT);
+INSERT INTO exemplaires VALUES
+(101,1,'bon'),(102,1,'usé'),(103,2,'bon'),(104,3,'bon'),(105,4,'neuf'),(106,4,'neuf'),
+(107,5,'neuf'),(108,6,'usé'),(109,7,'bon'),(110,8,'bon'),(111,8,'usé');
+CREATE TABLE emprunts (id INTEGER PRIMARY KEY, exemplaire_id INTEGER NOT NULL REFERENCES exemplaires(id), lecteur_id INTEGER NOT NULL REFERENCES lecteurs(id), sorti TEXT NOT NULL, prevu TEXT NOT NULL, rendu TEXT);
+INSERT INTO emprunts VALUES
+(1,101,1,'2026-09-01','2026-09-22','2026-09-20'),(2,103,3,'2026-09-02','2026-09-23','2026-09-23'),
+(3,105,4,'2026-09-04','2026-09-25','2026-10-02'),(4,110,3,'2026-09-09','2026-09-30','2026-09-28'),
+(5,102,2,'2026-09-10','2026-10-01','2026-10-08'),(6,106,6,'2026-09-15','2026-10-06','2026-10-01'),
+(7,103,7,'2026-09-25','2026-10-16','2026-10-14'),(8,107,1,'2026-09-29','2026-10-20','2026-10-19'),
+(9,105,5,'2026-10-03','2026-10-24',NULL),(10,109,4,'2026-10-06','2026-10-27','2026-11-03'),
+(11,110,7,'2026-10-07','2026-10-28','2026-10-21'),(12,101,6,'2026-10-13','2026-11-03','2026-11-02'),
+(13,107,2,'2026-10-21','2026-11-11',NULL),(14,111,3,'2026-10-28','2026-11-18','2026-11-17'),
+(15,106,1,'2026-11-05','2026-11-26',NULL),(16,103,3,'2026-11-18','2026-12-09',NULL);
+CREATE TABLE reservations (id INTEGER PRIMARY KEY, livre_id INTEGER NOT NULL REFERENCES livres(id), lecteur_id INTEGER NOT NULL REFERENCES lecteurs(id), jour TEXT, servie INTEGER DEFAULT 0);
+INSERT INTO reservations VALUES (1,4,2,'2026-11-06',0),(2,5,6,'2026-11-08',0),(3,4,6,'2026-11-12',0),(4,5,4,'2026-11-15',0),(5,1,5,'2026-11-02',1);
+%fin
+
+# Sujet complet : la médiathèque des Deux-Rives | 5
+
+Installez-vous. Une feuille, un crayon, **une heure et demie**, sans regarder les corrigés. Le sujet est noté sur 20. La fenêtre d’essai contient maintenant la base de la médiathèque.
+
+## Le contexte
+
+La médiathèque des Deux-Rives prête des livres. Un même livre peut exister en plusieurs **exemplaires**. Un lecteur emprunte un exemplaire pour trois semaines. Si le livre est sorti, il peut le réserver. Nous sommes le **1er décembre 2026**.
+
+| Table | Colonnes |
+| \`lecteurs\` | id, nom, naissance, commune, inscrit |
+| \`livres\` | id, titre, auteur, rayon, annee |
+| \`exemplaires\` | id, \`livre_id\`, etat |
+| \`emprunts\` | id, \`exemplaire_id\`, \`lecteur_id\`, sorti, prevu, rendu |
+| \`reservations\` | id, \`livre_id\`, \`lecteur_id\`, jour, servie |
+
+La colonne \`rendu\` est vide tant que le livre n’est pas revenu.
+
+%flux Les fils de la base : livres > exemplaires > emprunts > lecteurs
+
+\`\`\`sql
+SELECT id, exemplaire_id AS copie, lecteur_id AS qui,
+       sorti, prevu, rendu
+FROM emprunts ORDER BY id;
+\`\`\`
+
+| id | copie | qui | sorti | prevu | rendu |
+| 1 | 101 | 1 | 2026-09-01 | 2026-09-22 | 2026-09-20 |
+| 2 | 103 | 3 | 2026-09-02 | 2026-09-23 | 2026-09-23 |
+| 3 | 105 | 4 | 2026-09-04 | 2026-09-25 | 2026-10-02 |
+| 4 | 110 | 3 | 2026-09-09 | 2026-09-30 | 2026-09-28 |
+| 5 | 102 | 2 | 2026-09-10 | 2026-10-01 | 2026-10-08 |
+| 6 | 106 | 6 | 2026-09-15 | 2026-10-06 | 2026-10-01 |
+| … | … | … | … | … | … |
+
+## Partie A. Comprendre la base (4 points)
+
+?! A1 (2 points). Pourquoi deux tables, \`livres\` et \`exemplaires\` ? Pourquoi l’emprunt pointe-t-il vers l’exemplaire ?
+> Un livre a un titre et un auteur, une seule fois. La médiathèque en possède parfois deux copies, chacune avec son état. Avec une seule table, on recopierait le titre et l’auteur pour chaque copie.
+> C’est un objet précis qui sort de la bibliothèque, pas une idée de livre. En pointant vers l’exemplaire, on sait quelle copie est usée, et laquelle est encore sur l’étagère.
+
+?! A2 (2 points). Proposez deux règles que la base devrait refuser de laisser passer, et le moyen de les écrire.
+> Un retour avant la sortie : \`CHECK (rendu IS NULL OR rendu >= sorti)\`.
+> Deux emprunts en cours pour le même exemplaire. Une contrainte \`UNIQUE\` simple ne convient pas, car un exemplaire sort plusieurs fois dans sa vie. Il faut un index unique **partiel** : \`CREATE UNIQUE INDEX un_seul_dehors ON emprunts (exemplaire_id) WHERE rendu IS NULL\`.
+> Autres bonnes réponses : une date prévue après la sortie, un lecteur obligatoire, une seule réservation non servie par lecteur et par livre.
+
+## Partie B. Interroger (8 points)
+
+?! B1 (1 point). Les livres des rayons « roman » et « policier » parus depuis 2020, du plus récent au plus ancien.
+> \`\`\`sql
+> SELECT titre, rayon, annee
+> FROM livres
+> WHERE rayon IN ('roman', 'policier') AND annee >= 2020
+> ORDER BY annee DESC;
+> \`\`\`
+> | titre | rayon | annee |
+> | Mille oiseaux | roman | 2024 |
+> | Une nuit à Bamberg | policier | 2023 |
+> | Le Phare de verre | roman | 2021 |
+
+?! B2 (2 points). Les livres en retard aujourd’hui : titre, lecteur, date prévue et nombre de jours de retard.
+> \`\`\`sql
+> SELECT l.titre, r.nom, e.prevu,
+>        CAST(julianday('2026-12-01') - julianday(e.prevu)
+>             AS INTEGER) AS retard
+> FROM emprunts AS e
+> JOIN exemplaires AS x ON x.id = e.exemplaire_id
+> JOIN livres   AS l ON l.id = x.livre_id
+> JOIN lecteurs AS r ON r.id = e.lecteur_id
+> WHERE e.rendu IS NULL AND e.prevu < '2026-12-01'
+> ORDER BY retard DESC;
+> \`\`\`
+> | titre | nom | prevu | retard |
+> | Une nuit à Bamberg | Sousa | 2026-10-24 | 38 |
+> | Mille oiseaux | Moreira | 2026-11-11 | 20 |
+> | Une nuit à Bamberg | Kieffer | 2026-11-26 | 5 |
+> Quatre livres sont dehors, trois sont en retard. Celui de Thoma est attendu pour le 9 décembre. Oublier \`rendu IS NULL\` coûte un point : on afficherait aussi des livres déjà revenus.
+
+?! B3 (1 point). Le nombre d’emprunts par rayon, du plus grand au plus petit.
+> \`\`\`sql
+> SELECT l.rayon, COUNT(*) AS emprunts
+> FROM emprunts AS e
+> JOIN exemplaires AS x ON x.id = e.exemplaire_id
+> JOIN livres AS l ON l.id = x.livre_id
+> GROUP BY l.rayon
+> ORDER BY emprunts DESC;
+> \`\`\`
+> | rayon | emprunts |
+> | jeunesse | 6 |
+> | roman | 5 |
+> | policier | 4 |
+> | pratique | 1 |
+> Contrôle : le total fait 16.
+
+?! B4 (2 points). Tous les livres, avec leur nombre d’emprunts, même ceux que personne n’a pris.
+> \`\`\`sql
+> SELECT l.titre, COUNT(e.id) AS emprunts
+> FROM livres AS l
+> LEFT JOIN exemplaires AS x ON x.livre_id = l.id
+> LEFT JOIN emprunts    AS e ON e.exemplaire_id = x.id
+> GROUP BY l.id
+> ORDER BY emprunts DESC, l.titre;
+> \`\`\`
+> | titre | emprunts |
+> | Une nuit à Bamberg | 4 |
+> | Le Petit Astronome | 3 |
+> | Le Phare de verre | 3 |
+> | Trois pommes et un loup | 3 |
+> | Mille oiseaux | 2 |
+> | Réparer son vélo | 1 |
+> | La Cuisine du dimanche | 0 |
+> | Les Marées | 0 |
+> Deux \`LEFT JOIN\` de suite, et \`COUNT(e.id)\`. Avec \`COUNT(*)\`, les deux derniers auraient 1.
+
+?! B5 (2 points). Pour chaque lecteur, le nombre de livres rendus en retard parmi ceux qu’il a rendus. N’affichez que les lecteurs concernés.
+> \`\`\`sql
+> SELECT r.nom, COUNT(*) AS rendus, SUM(e.rendu > e.prevu) AS retards
+> FROM emprunts AS e
+> JOIN lecteurs AS r ON r.id = e.lecteur_id
+> WHERE e.rendu IS NOT NULL
+> GROUP BY r.id
+> HAVING SUM(e.rendu > e.prevu) > 0
+> ORDER BY retards DESC;
+> \`\`\`
+> | nom | rendus | retards |
+> | Bauer | 2 | 2 |
+> | Moreira | 1 | 1 |
+> \`SUM(CASE WHEN e.rendu > e.prevu THEN 1 ELSE 0 END)\` marche dans tous les logiciels. Bauer a rendu ses deux livres une semaine trop tard : peut-être que les horaires ne lui conviennent pas.
+
+## Partie C. Aller plus loin (4 points)
+
+?! C1 (2 points). Pour chaque lecteur, son dernier emprunt : titre et date de sortie.
+> \`\`\`sql
+> WITH d AS (
+>   SELECT e.lecteur_id, e.sorti, x.livre_id,
+>          ROW_NUMBER() OVER (PARTITION BY e.lecteur_id
+>                             ORDER BY e.sorti DESC) AS n
+>   FROM emprunts AS e
+>   JOIN exemplaires AS x ON x.id = e.exemplaire_id
+> )
+> SELECT r.nom, l.titre, d.sorti
+> FROM d
+> JOIN lecteurs AS r ON r.id = d.lecteur_id
+> JOIN livres   AS l ON l.id = d.livre_id
+> WHERE d.n = 1
+> ORDER BY d.sorti DESC;
+> \`\`\`
+> | nom | titre | sorti |
+> | Thoma | Trois pommes et un loup | 2026-11-18 |
+> | Kieffer | Une nuit à Bamberg | 2026-11-05 |
+> | Moreira | Mille oiseaux | 2026-10-21 |
+> | Reding | Le Phare de verre | 2026-10-13 |
+> | Lopes | Le Petit Astronome | 2026-10-07 |
+> | Bauer | Réparer son vélo | 2026-10-06 |
+> | Sousa | Une nuit à Bamberg | 2026-10-03 |
+> Le classement se fait dans un bol, puis on garde le numéro 1.
+
+?! C2 (2 points). Quels livres ont plus de réservations en attente que d’exemplaires ? Que faire de ce résultat ?
+> \`\`\`sql
+> SELECT l.titre,
+>        (SELECT COUNT(*) FROM exemplaires AS x
+>         WHERE x.livre_id = l.id) AS exemplaires,
+>        (SELECT COUNT(*) FROM reservations AS v
+>         WHERE v.livre_id = l.id AND v.servie = 0) AS attentes
+> FROM livres AS l
+> WHERE (SELECT COUNT(*) FROM reservations AS v
+>        WHERE v.livre_id = l.id AND v.servie = 0) >
+>       (SELECT COUNT(*) FROM exemplaires AS x
+>        WHERE x.livre_id = l.id);
+> \`\`\`
+> | titre | exemplaires | attentes |
+> | Mille oiseaux | 1 | 2 |
+> Une seule ligne : deux personnes attendent l’unique exemplaire, qui a déjà vingt jours de retard. On relance Moreira aujourd’hui. Et l’on peut acheter un deuxième exemplaire.
+> On a pris deux sous-requêtes, et non deux jointures : joindre exemplaires et réservations aurait multiplié les lignes.
+
+## Partie D. Conseiller (4 points)
+
+?! D1 (2 points). La commune demande « la liste des lecteurs et de leurs lectures, pour mieux connaître le public ». Que répondez-vous ?
+> Ce qu’une personne lit en dit long sur elle : sa santé, ses idées, ses soucis. On ne transmet pas de liste nominative.
+> On propose des nombres : les emprunts par rayon et par tranche d’âge, en cachant les groupes trop petits. À Vianden, il n’y a que deux lecteurs : une ligne « Vianden » les désignerait presque.
+> Et l’on fixe une durée : une fois le livre rendu et le retard réglé, a-t-on encore besoin de savoir qui l’a lu ? On peut couper le lien au bout de quelques mois.
+
+?! D2 (2 points). La recherche par titre est lente : la table a grossi jusqu’à 300 000 livres. Le programme utilise \`WHERE titre LIKE '%astronome%'\`. Expliquez la cause, et proposez une solution.
+> Le \`%\` au début empêche l’usage d’un index ordinaire : on ne connaît pas le début du titre. La base lit les 300 000 lignes.
+> Solution : un index de recherche en texte intégral, qui range les **mots**, comme l’index à la fin d’un livre. PostgreSQL, MySQL et SQLite en proposent un.
+> Réponse partielle acceptée : chercher par le début du titre, \`LIKE 'Le Petit%'\`, avec un index sur le titre.
+
+| Votre note | Lecture |
+| 16 et plus | Vous pouvez passer un test professionnel |
+| 12 à 15 | Solide. Refaites seulement ce qui a manqué |
+| 8 à 11 | Reprenez les jointures et les groupes |
+| Moins de 8 | Un chapitre par jour pendant deux semaines, puis recommencez |
+
+!retenir Un sujet se gagne sur les questions simples, faites proprement. Lire, dessiner les fils, construire par étages, contrôler le total.
+
+%base
+CREATE TABLE stations (id INTEGER PRIMARY KEY, nom TEXT NOT NULL, places INTEGER);
+INSERT INTO stations VALUES (1,'Gare',12),(2,'Marché',8),(3,'Piscine',10),(4,'Lycée',15),(5,'Moulin',6);
+CREATE TABLE velos (id INTEGER PRIMARY KEY, modele TEXT, achat TEXT, prix REAL);
+INSERT INTO velos VALUES (1,'électrique','2024-03-01',1900),(2,'électrique','2024-03-01',1900),(3,'classique','2023-05-10',600),(4,'classique','2023-05-10',600),(5,'cargo','2025-04-15',3400),(6,'électrique','2025-04-15',2100);
+CREATE TABLE abonnes (id INTEGER PRIMARY KEY, nom TEXT, formule TEXT, depuis TEXT);
+INSERT INTO abonnes VALUES (1,'Wagner','année','2024-04-02'),(2,'Ribeiro','mois','2026-05-01'),(3,'Faber','année','2025-03-20'),(4,'Conrad','mois','2026-04-10'),(5,'Petrov','année','2025-09-05'),(6,'Glesener','mois','2026-06-15');
+CREATE TABLE trajets (id INTEGER PRIMARY KEY, velo_id INTEGER REFERENCES velos(id), abonne_id INTEGER REFERENCES abonnes(id), depart_id INTEGER REFERENCES stations(id), arrivee_id INTEGER REFERENCES stations(id), debut TEXT, minutes INTEGER, prix REAL);
+INSERT INTO trajets VALUES
+(1,1,1,1,4,'2026-06-01 07:42',11,0),(2,3,2,2,1,'2026-06-01 08:05',9,1.5),(3,1,3,4,1,'2026-06-01 12:10',12,0),(4,5,4,2,3,'2026-06-01 17:30',34,3.5),
+(5,2,1,1,4,'2026-06-02 07:40',10,0),(6,6,5,3,2,'2026-06-02 09:15',22,0),(7,3,2,1,2,'2026-06-02 18:02',10,1.5),
+(8,1,1,1,4,'2026-06-03 07:44',11,0),(9,4,6,4,4,'2026-06-03 14:00',55,4.5),(10,2,3,4,1,'2026-06-03 16:20',12,0),(11,5,4,3,2,'2026-06-03 17:45',31,3.5),
+(12,6,5,2,3,'2026-06-05 10:05',21,0),(13,1,1,1,4,'2026-06-05 07:41',10,0),(14,3,2,2,1,'2026-06-05 08:00',9,1.5),(15,1,3,4,1,'2026-06-05 12:15',13,0),(16,2,6,1,3,'2026-06-05 18:30',26,2.5),
+(17,5,4,2,2,'2026-06-06 10:00',95,7.5),(18,6,5,3,3,'2026-06-06 11:20',64,0),(19,2,6,3,1,'2026-06-06 15:10',28,3.5),(20,1,1,4,1,'2026-06-06 16:00',12,0);
+CREATE TABLE entretiens (id INTEGER PRIMARY KEY, velo_id INTEGER REFERENCES velos(id), jour TEXT, quoi TEXT, cout REAL);
+INSERT INTO entretiens VALUES (1,1,'2026-02-12','batterie',240),(2,3,'2026-03-03','freins',45),(3,5,'2026-04-20','pneus',90),(4,1,'2026-05-18','freins',60),(5,4,'2026-05-19','chaîne',35),(6,3,'2026-05-28','roue',80);
+%fin
+
+# Sujet complet : Les Vélos de l’Attert | 5
+
+Deuxième sujet, plus tourné vers l’analyse. Comptez **deux heures**, sur 20 points. La fenêtre d’essai contient maintenant la base des vélos.
+
+## Le contexte
+
+Une petite commune prête des vélos, dans cinq stations. Les abonnés à l’année ne paient pas leurs trajets. Les abonnés au mois paient **0,50 euro par trajet, plus 1 euro par quart d’heure commencé**. Voici une semaine de juin 2026.
+
+| Table | Colonnes |
+| \`stations\` | id, nom, places |
+| \`velos\` | id, modele, achat, prix |
+| \`abonnes\` | id, nom, formule, depuis |
+| \`trajets\` | id, \`velo_id\`, \`abonne_id\`, \`depart_id\`, \`arrivee_id\`, debut, minutes, prix |
+| \`entretiens\` | id, \`velo_id\`, jour, quoi, cout |
+
+\`\`\`sql
+SELECT id, velo_id, abonne_id, debut, minutes, prix
+FROM trajets ORDER BY debut;
+\`\`\`
+
+| id | \`velo_id\` | \`abonne_id\` | debut | minutes | prix |
+| 1 | 1 | 1 | 2026-06-01 07:42 | 11 | 0 |
+| 2 | 3 | 2 | 2026-06-01 08:05 | 9 | 1,5 |
+| 3 | 1 | 3 | 2026-06-01 12:10 | 12 | 0 |
+| 4 | 5 | 4 | 2026-06-01 17:30 | 34 | 3,5 |
+| 5 | 2 | 1 | 2026-06-02 07:40 | 10 | 0 |
+| 6 | 6 | 5 | 2026-06-02 09:15 | 22 | 0 |
+| … | … | … | … | … | … |
+
+## Partie A. Le portrait de la semaine (5 points)
+
+?! A1 (1 point). Nombre de trajets, durée totale, durée moyenne et recette de la semaine.
+> \`\`\`sql
+> SELECT COUNT(*) AS trajets, SUM(minutes) AS minutes,
+>        AVG(minutes) AS moyenne, SUM(prix) AS recette
+> FROM trajets;
+> \`\`\`
+> | trajets | minutes | moyenne | recette |
+> | 20 | 495 | 24,75 | 29,5 |
+
+?! A2 (2 points). La moyenne est-elle un bon résumé ? Calculez la part des trajets plus courts que la moyenne.
+> \`\`\`sql
+> SELECT COUNT(*) AS courts,
+>        ROUND(100.0 * COUNT(*) / (SELECT COUNT(*) FROM trajets)) AS part
+> FROM trajets
+> WHERE minutes < (SELECT AVG(minutes) FROM trajets);
+> \`\`\`
+> | courts | part |
+> | 13 | 65 |
+> Presque deux trajets sur trois durent moins que la « moyenne ». Trois longues sorties, de 55, 64 et 95 minutes, la tirent vers le haut. La médiane, 12,5 minutes, décrit mieux le trajet ordinaire.
+
+?! A3 (2 points). Le nombre de trajets par jour, du 1er au 6 juin, sans oublier un jour vide.
+> \`\`\`sql
+> WITH RECURSIVE j(jour) AS (
+>   SELECT '2026-06-01'
+>   UNION ALL
+>   SELECT DATE(jour, '+1 day') FROM j WHERE jour < '2026-06-06'
+> )
+> SELECT j.jour, COUNT(t.id) AS trajets
+> FROM j LEFT JOIN trajets AS t ON DATE(t.debut) = j.jour
+> GROUP BY j.jour;
+> \`\`\`
+> | jour | trajets |
+> | 2026-06-01 | 4 |
+> | 2026-06-02 | 3 |
+> | 2026-06-03 | 4 |
+> | 2026-06-04 | 0 |
+> | 2026-06-05 | 5 |
+> | 2026-06-06 | 4 |
+> Le jeudi 4 juin apparaît, avec zéro. Un \`GROUP BY\` simple l’aurait caché. Panne, orage, ou jour non saisi ? Il faut demander.
+
+## Partie B. Les stations et les vélos (6 points)
+
+?! B1 (2 points). Pour chaque station, les départs, les arrivées et la différence.
+> \`\`\`sql
+> WITH d AS (
+>   SELECT depart_id AS id, COUNT(*) AS n FROM trajets GROUP BY 1
+> ), a AS (
+>   SELECT arrivee_id AS id, COUNT(*) AS n FROM trajets GROUP BY 1
+> )
+> SELECT s.nom, COALESCE(d.n, 0) AS departs,
+>        COALESCE(a.n, 0) AS arrivees,
+>        COALESCE(a.n, 0) - COALESCE(d.n, 0) AS solde
+> FROM stations AS s
+> LEFT JOIN d ON d.id = s.id
+> LEFT JOIN a ON a.id = s.id
+> ORDER BY s.id;
+> \`\`\`
+> | nom | departs | arrivees | solde |
+> | Gare | 6 | 7 | 1 |
+> | Marché | 5 | 4 | -1 |
+> | Piscine | 4 | 4 | 0 |
+> | Lycée | 5 | 5 | 0 |
+> | Moulin | 0 | 0 | 0 |
+> La somme des soldes est nulle : chaque vélo parti est arrivé quelque part. La station Moulin n’a servi à personne. Deux bols, puis une réunion : joindre directement les trajets deux fois aurait créé des fantômes.
+
+?! B2 (2 points). Pour chaque vélo : nombre de trajets, minutes, et rang selon les minutes.
+> \`\`\`sql
+> SELECT v.id, v.modele, COUNT(t.id) AS trajets,
+>        COALESCE(SUM(t.minutes), 0) AS minutes,
+>        RANK() OVER (ORDER BY SUM(t.minutes) DESC) AS rang
+> FROM velos AS v
+> LEFT JOIN trajets AS t ON t.velo_id = v.id
+> GROUP BY v.id
+> ORDER BY rang;
+> \`\`\`
+> | id | modele | trajets | minutes | rang |
+> | 5 | cargo | 3 | 160 | 1 |
+> | 6 | électrique | 3 | 107 | 2 |
+> | 2 | électrique | 4 | 76 | 3 |
+> | 1 | électrique | 6 | 69 | 4 |
+> | 4 | classique | 1 | 55 | 5 |
+> | 3 | classique | 3 | 28 | 6 |
+> Le vélo cargo est premier en durée avec trois trajets seulement. Le vélo 1 est premier en nombre. « Le plus utilisé » n’a donc pas de réponse unique : il faut dire selon quoi.
+
+?! B3 (2 points). Pour chaque vélo, le coût d’entretien de l’année et sa part du prix d’achat. Triez par la part.
+> \`\`\`sql
+> SELECT v.id, v.modele, v.prix,
+>        COALESCE(SUM(e.cout), 0) AS entretien,
+>        ROUND(100.0 * COALESCE(SUM(e.cout), 0) / v.prix, 1) AS part
+> FROM velos AS v
+> LEFT JOIN entretiens AS e ON e.velo_id = v.id
+> GROUP BY v.id
+> ORDER BY part DESC;
+> \`\`\`
+> | id | modele | prix | entretien | part |
+> | 3 | classique | 600 | 125 | 20,8 |
+> | 1 | électrique | 1900 | 300 | 15,8 |
+> | 4 | classique | 600 | 35 | 5,8 |
+> | 5 | cargo | 3400 | 90 | 2,6 |
+> | 2 | électrique | 1900 | 0 | 0 |
+> | 6 | électrique | 2100 | 0 | 0 |
+> Le vieux vélo classique numéro 3 a déjà coûté un cinquième de son prix. Le numéro 1 a coûté plus cher en euros, mais il roule beaucoup plus.
+
+## Partie C. Contrôler (4 points)
+
+?! C1 (2 points). Vérifiez le prix des trajets des abonnés au mois. Y a-t-il une erreur ?
+> Un quart d’heure « commencé » compte en entier : 16 minutes font deux quarts. Avec des entiers, \`(minutes + 14) / 15\` arrondit vers le haut.
+> \`\`\`sql
+> SELECT t.id, t.minutes, t.prix,
+>        0.5 + (t.minutes + 14) / 15 AS attendu
+> FROM trajets AS t
+> JOIN abonnes AS a ON a.id = t.abonne_id
+> WHERE a.formule = 'mois'
+>   AND t.prix <> 0.5 + (t.minutes + 14) / 15;
+> \`\`\`
+> | id | minutes | prix | attendu |
+> | 19 | 28 | 3,5 | 2,5 |
+> Un trajet de 28 minutes a été facturé 3,50 euros au lieu de 2,50. Un euro, ce n’est rien. Mais si la machine se trompe une fois sur neuf, il faut chercher la cause avant l’été.
+
+?! C2 (2 points). Un trajet part et arrive à la même station : lesquels, et faut-il les supprimer des analyses ?
+> \`\`\`sql
+> SELECT t.id, s.nom, t.minutes, v.modele
+> FROM trajets AS t
+> JOIN stations AS s ON s.id = t.depart_id
+> JOIN velos AS v ON v.id = t.velo_id
+> WHERE t.depart_id = t.arrivee_id;
+> \`\`\`
+> | id | nom | minutes | modele |
+> | 9 | Lycée | 55 | classique |
+> | 17 | Marché | 95 | cargo |
+> | 18 | Piscine | 64 | électrique |
+> Trois boucles, entre 55 et 95 minutes : ce sont des promenades, pas des erreurs. On les garde. On peut les **séparer** : les trajets utiles d’un côté, les promenades de l’autre.
+> Une boucle d’une minute, en revanche, serait sans doute un vélo repris parce qu’il était cassé.
+
+## Partie D. Décider (5 points)
+
+?! D1 (2 points). La commune veut fermer la station Moulin, « puisqu’elle ne sert à rien ». Que répondez-vous ?
+> Une semaine de juin et vingt trajets ne suffisent pas. Le jeudi manque, et nous ne savons pas s’il y avait des vélos à cette station.
+> Une station vide de vélos ne peut avoir aucun départ : la cause serait la répartition, pas les habitants.
+> Proposition : regarder trois mois, compter les vélos présents chaque matin, et placer un panneau. Décider ensuite.
+
+?! D2 (1 point). Quel index créez-vous si la table atteint cinq millions de trajets, et que l’écran le plus lent affiche les trajets d’un abonné, du plus récent au plus ancien ?
+> \`CREATE INDEX i_trajets_abonne ON trajets (abonne_id, debut)\`. La colonne testée avec \`=\` d’abord, celle du tri ensuite.
+
+?! D3 (2 points). Quels risques pour la vie privée contient la table \`trajets\` ? Donnez deux mesures.
+> Wagner part de la gare vers le lycée quatre fois avant 7 h 45 en une semaine. On devine son métier, ses horaires, et les jours où sa maison est vide. Un trajet daté est une donnée personnelle très parlante.
+> Mesure 1 : après quelques semaines, remplacer l’abonné par rien, et garder seulement les stations, l’heure et la durée.
+> Mesure 2 : ne donner aux analystes qu’une vue sans numéro d’abonné, avec l’heure arrondie, et sans les petits groupes.
+> Autres bonnes réponses : une durée de conservation écrite, un journal des accès, une information claire des abonnés.
+
+!retenir Un bon analyste compte juste, vérifie les prix, voit les jours vides, et sait dire : « une semaine ne suffit pas ».
+
+%base
+CREATE TABLE proprietaires (id INTEGER PRIMARY KEY, nom TEXT NOT NULL, commune TEXT, courriel TEXT);
+INSERT INTO proprietaires VALUES
+(1,'Lentz','Mamer','lentz@exemple.lu'),
+(2,'Ferreira','Pétange',NULL),
+(3,'Dubois','Mamer','dubois@exemple.lu'),
+(4,'Schneider','Bertrange','schneider@exemple.lu'),
+(5,'Nowak','Kehlen',NULL);
+CREATE TABLE animaux (id INTEGER PRIMARY KEY, nom TEXT NOT NULL, espece TEXT, ne_le TEXT, proprietaire_id INTEGER REFERENCES proprietaires(id));
+INSERT INTO animaux VALUES
+(1,'Biscuit','chien','2019-04-02',1),
+(2,'Moka','chat','2021-09-15',1),
+(3,'Rex','chien','2016-01-20',2),
+(4,'Plume','perruche','2024-03-05',3),
+(5,'Gribouille','chat','2015-11-30',4),
+(6,'Noisette','lapin','2023-06-11',4),
+(7,'Tango','chien','2022-02-28',5);
+CREATE TABLE equipe (id INTEGER PRIMARY KEY, nom TEXT NOT NULL, metier TEXT, entree TEXT, chef_id INTEGER REFERENCES equipe(id));
+INSERT INTO equipe VALUES
+(1,'Hoffmann','vétérinaire','2014-09-01',NULL),
+(2,'Antunes','vétérinaire','2018-03-15',1),
+(3,'Klein','vétérinaire','2023-01-09',1),
+(4,'Meyer','assistant','2020-06-01',2),
+(5,'Rossi','assistante','2024-02-12',3),
+(6,'Weber','accueil','2016-04-18',1);
+CREATE TABLE visites (id INTEGER PRIMARY KEY, animal_id INTEGER NOT NULL REFERENCES animaux(id), jour TEXT NOT NULL, motif TEXT, montant REAL CHECK (montant >= 0), equipe_id INTEGER REFERENCES equipe(id));
+INSERT INTO visites VALUES
+(1,1,'2026-01-12','vaccin',62,1),
+(2,3,'2026-01-20','boiterie',145,2),
+(3,2,'2026-02-03','vaccin',58,1),
+(4,5,'2026-02-17','détartrage',230,2),
+(5,1,'2026-03-09','oreille',75,3),
+(6,3,'2026-03-16','boiterie',95,2),
+(7,7,'2026-03-23','vaccin',62,3),
+(8,6,'2026-04-14','dents',110,3),
+(9,5,'2026-05-05','bilan',180,1),
+(10,3,'2026-06-02','vaccin',62,1),
+(11,1,'2026-07-08','estomac',130,2),
+(12,5,'2026-09-22','bilan',95,1);
+CREATE TABLE paiements (id INTEGER PRIMARY KEY, visite_id INTEGER NOT NULL REFERENCES visites(id), jour TEXT, montant REAL, moyen TEXT);
+INSERT INTO paiements VALUES
+(1,1,'2026-01-12',62,'carte'),
+(2,2,'2026-01-20',80,'carte'),
+(3,2,'2026-02-20',65,'virement'),
+(4,3,'2026-02-03',58,'espèces'),
+(5,4,'2026-02-17',115,'carte'),
+(6,4,'2026-03-17',115,'virement'),
+(7,5,'2026-03-09',75,'carte'),
+(8,7,'2026-03-23',62,'carte'),
+(9,8,'2026-04-21',110,'virement'),
+(10,9,'2026-05-05',90,'carte'),
+(11,10,'2026-06-02',62,'espèces'),
+(12,11,'2026-07-15',130,'virement');
+CREATE TABLE soins (id INTEGER PRIMARY KEY, libelle TEXT UNIQUE, famille TEXT, prix_actuel REAL);
+INSERT INTO soins VALUES
+(1,'Consultation','examen',45),
+(2,'Vaccin annuel','prévention',22),
+(3,'Radio','examen',60),
+(4,'Bandage','petit soin',35),
+(5,'Détartrage','dents',190),
+(6,'Prise de sang','examen',55),
+(7,'Anesthésie','bloc',75),
+(8,'Taille des dents','dents',68),
+(9,'Vermifuge','prévention',15);
+CREATE TABLE lignes_visite (visite_id INTEGER REFERENCES visites(id), soin_id INTEGER REFERENCES soins(id), prix_facture REAL, PRIMARY KEY (visite_id, soin_id));
+INSERT INTO lignes_visite VALUES
+(1,1,42),(1,2,20),
+(2,1,42),(2,3,58),(2,4,45),
+(3,1,42),(3,2,16),
+(4,1,42),(4,5,188),
+(5,1,42),(5,4,33),
+(6,1,42),(6,4,53),
+(7,1,42),(7,2,20),
+(8,1,42),(8,8,68),
+(9,1,42),(9,3,83),(9,6,55),
+(10,1,42),(10,2,20),
+(11,1,42),(11,3,60),(11,9,28),
+(12,1,42),(12,6,53);
+CREATE TABLE rendez_vous (id INTEGER PRIMARY KEY, animal_id INTEGER REFERENCES animaux(id), pris_le TEXT, debut TEXT, minutes INTEGER, statut TEXT);
+INSERT INTO rendez_vous VALUES
+(1,1,'2026-09-28','2026-10-05 09:00',20,'venu'),
+(2,3,'2026-09-30','2026-10-05 09:30',30,'venu'),
+(3,2,'2026-10-01','2026-10-05 10:00',20,'absent'),
+(4,6,'2026-10-02','2026-10-05 14:00',40,'venu'),
+(5,7,'2026-10-02','2026-10-06 09:00',20,'annulé'),
+(6,5,'2026-10-04','2026-10-06 09:30',30,'venu'),
+(7,1,'2026-10-05','2026-10-06 15:00',20,'venu'),
+(8,3,'2026-10-05','2026-10-07 08:30',30,'absent'),
+(9,2,'2026-10-06','2026-10-07 09:00',20,'venu'),
+(10,7,'2026-10-06','2026-10-07 11:00',20,'venu'),
+(11,5,'2026-10-07','2026-10-08 09:00',45,'venu'),
+(12,3,'2026-10-07','2026-10-08 10:00',30,'venu'),
+(13,6,'2026-10-07','2026-10-08 16:30',20,'absent'),
+(14,1,'2026-10-08','2026-10-09 09:00',20,'venu');
+CREATE TABLE articles (id INTEGER PRIMARY KEY, nom TEXT, famille TEXT, prix REAL, seuil INTEGER);
+INSERT INTO articles VALUES
+(1,'Croquettes chien 10 kg','nourriture',48,6),
+(2,'Croquettes chat 4 kg','nourriture',29,8),
+(3,'Foin 2 kg','nourriture',9,5),
+(4,'Collier antipuces','hygiène',24,10),
+(5,'Shampoing doux','hygiène',14,4),
+(6,'Balle à lancer','jeu',6,5);
+CREATE TABLE mouvements (id INTEGER PRIMARY KEY, article_id INTEGER REFERENCES articles(id), jour TEXT, quantite INTEGER);
+INSERT INTO mouvements VALUES
+(1,1,'2026-09-01',20),(2,2,'2026-09-01',24),(3,3,'2026-09-01',10),(4,4,'2026-09-01',30),(5,5,'2026-09-01',8),
+(6,1,'2026-09-03',-4),(7,4,'2026-09-04',-12),(8,2,'2026-09-07',-6),(9,3,'2026-09-08',-2),(10,4,'2026-09-10',-9),
+(11,1,'2026-09-11',-5),(12,2,'2026-09-14',-7),(13,5,'2026-09-15',-1),(14,1,'2026-09-17',-6),(15,4,'2026-09-18',-4),
+(16,1,'2026-09-21',12),(17,2,'2026-09-22',-5),(18,3,'2026-09-24',-1),(19,1,'2026-09-25',-3),(20,2,'2026-09-29',-4),
+(21,4,'2026-09-30',20),(22,1,'2026-10-02',-6),(23,4,'2026-10-05',-8),(24,2,'2026-10-06',10),(25,5,'2026-10-08',-2),(26,4,'2026-10-09',-9),(27,1,'2026-10-10',-4);
+CREATE TABLE recettes (mois TEXT PRIMARY KEY, montant REAL);
+INSERT INTO recettes VALUES
+('2025-01',9800),('2025-02',9100),('2025-03',11200),('2025-04',12400),('2025-05',13100),('2025-06',12800),
+('2025-07',10200),('2025-08',7900),('2025-09',11900),('2025-10',12700),('2025-11',12100),('2025-12',10400),
+('2026-01',10600),('2026-02',9900),('2026-03',12300),('2026-04',13900),('2026-05',14200),('2026-06',13600),
+('2026-07',11500),('2026-08',8300),('2026-09',13400),('2026-10',14100),('2026-11',13000);
+CREATE TABLE import_clients (ligne INTEGER PRIMARY KEY, nom TEXT, commune TEXT, telephone TEXT, inscrit TEXT);
+INSERT INTO import_clients VALUES
+(1,'Weis','Mersch','621 100 201','2024-03-05'),
+(2,'  weis ','mersch','621100201','05/03/2024'),
+(3,'Thill','Petange','691 200 302','2023-11-18'),
+(4,'Marques','PETANGE','661 300 403','2025-01-09'),
+(5,'Hansen','Pétange',NULL,'2022-07-30'),
+(6,'Hansen','Mersch','621 500 605','2024-02-14'),
+(7,'Braun','Mamer ','691 600 706','14/02/2025'),
+(8,'','Mamer','661 700 807','2025-05-20'),
+(9,'Da Silva','Kehlen','621 800 908','2030-01-01'),
+(10,'Marques','Pétange','661300403','2025-01-09');
+%fin
+
+# Dix erreurs que tout le monde fait | 5
+
+Elles ne viennent pas d’un manque d’intelligence. Elles viennent d’un vendredi, d’une fatigue, d’une habitude. Les voici réunies, avec leur remède.
+
+## Les cinq erreurs de calcul
+
+| L’erreur | Ce que l’on voit | Le remède |
+| Le fantôme | Un total trop grand | Une ligne par clé avant de joindre |
+| L’absent | Une liste trop courte | \`LEFT JOIN\`, et le filtre dans le \`ON\` |
+| Le vide | \`NULL\` partout, ou rien du tout | \`IS NULL\`, \`COALESCE\` |
+| La division entière | 0 au lieu de 0,33 | \`100.0\`, avec le point |
+| La moyenne des moyennes | Un nombre presque juste | Refaire la division avec les totaux |
+
+Toutes les cinq s’exécutent sans message d’erreur. C’est ce qui les rend redoutables.
+
+\`\`\`sql
+SELECT 1 / 3          AS entier,
+       1.0 / 3        AS decimal,
+       NULL + 5       AS vide,
+       COALESCE(NULL, 0) + 5 AS repare;
+\`\`\`
+
+| entier | decimal | vide | repare |
+| 0 | 0,333333 | NULL | 5 |
+
+## Les cinq erreurs de méthode
+
+**Écrire avant de comprendre.** Vingt minutes de SQL sur une question mal lue. Reformulez d’abord.
+
+**Modifier sans regarder.** \`UPDATE\` avant \`SELECT\`. Vous connaissez la suite.
+
+**Croire le nom d’une colonne.** \`date\` de quoi ? Vérifiez avec trois dossiers réels.
+
+**Livrer un chiffre nu.** Sans période, sans définition, sans repère, il sera répété de travers dans la réunion suivante.
+
+**Ne rien garder.** La requête de mardi est perdue, et il faut tout refaire jeudi. Rangez vos requêtes dans des fichiers, avec un nom, une date et une phrase. Une demi-heure de rangement par mois vous en fera gagner cinq.
+
+%flux La vie d’une bonne requête : Une question reformulée > Un brouillon par étapes > Un contrôle par un second chemin > Un commentaire > Un fichier bien nommé
+
+!exemple [Le fichier « final_v3_ok »] Dans un dossier partagé : \`ventes.sql\`, \`ventes2.sql\`, \`ventes_final.sql\`, \`ventes_final_v3_ok.sql\`. Quatre chiffres différents. Un outil comme Git garde l’histoire d’un seul fichier : qui a changé quoi, quand, et pourquoi. Il n’est pas réservé aux développeurs.
+
+!scene [L’erreur de Lia] « Et toi, tu t’es déjà trompée ? », demande Weber. Lia rit. « Mon premier mois. J’ai annoncé que 100 % des clients étaient revenus. J’avais fait un \`JOIN\` au lieu d’un \`LEFT JOIN\` : ceux qui n’étaient pas revenus avaient disparu du calcul. » « Et qu’a dit la directrice ? » « Elle a dit : “C’est trop beau.” Depuis, quand c’est trop beau, je vérifie. »
+
+?! Trouvez les trois erreurs : \`SELECT p.nom, SUM(v.montant) / COUNT(v.id) FROM proprietaires p, animaux a, visites v WHERE a.proprietaire_id = p.id AND v.jour > 2026-01-01 GROUP BY p.commune\`
+> La condition entre visites et animaux manque : chaque visite est mariée avec chaque animal.
+> La date n’a pas d’apostrophes : \`2026-01-01\` est lu comme une soustraction, 2026 moins 1 moins 1, soit 2024.
+> On affiche le nom, mais on groupe par commune.
+> On peut ajouter : pas d’alias pour le calcul, et des jointures écrites à l’ancienne, avec des virgules, qui rendent l’oubli de la première erreur si facile.
+
+? Quel point commun ont les erreurs de calcul les plus dangereuses ?
++ Elles s’exécutent sans message
+~ Elles arrêtent la base
+~ Elles sont toujours énormes
+> Une requête qui plante est une amie. Elle prévient.
+
+!retenir Quand c’est trop beau, on vérifie. Et la meilleure requête est celle que l’on retrouve jeudi.
+
+# Passer d’un logiciel à l’autre | 5
+
+SQL est une langue avec des accents. PostgreSQL, MySQL, SQL Server, Oracle et SQLite se comprennent à neuf mots sur dix. Le dixième mot vous fera perdre une heure, sauf si vous gardez cette page.
+
+## Limiter le nombre de lignes
+
+| Logiciel | On écrit |
+| PostgreSQL, MySQL, SQLite | \`LIMIT 10\`, à la fin |
+| SQL Server | \`SELECT TOP 10 …\`, au début |
+| Oracle | \`FETCH FIRST 10 ROWS ONLY\`, à la fin |
+
+## La date d’aujourd’hui
+
+| Logiciel | Aujourd’hui | Un mois plus tard |
+| PostgreSQL | \`CURRENT_DATE\` | \`d + INTERVAL '1 month'\` |
+| MySQL | \`CURDATE()\` | \`DATE_ADD(d, INTERVAL 1 MONTH)\` |
+| SQL Server | \`CAST(GETDATE() AS DATE)\` | \`DATEADD(month, 1, d)\` |
+| SQLite | \`DATE('now')\` | \`DATE(d, '+1 month')\` |
+
+## Coller deux textes
+
+PostgreSQL, Oracle et SQLite utilisent deux barres verticales. SQL Server utilise le signe \`+\`. MySQL demande \`CONCAT(a, b)\`, qui existe aussi ailleurs. Dans le doute, prenez \`CONCAT\`.
+
+## Un numéro qui avance tout seul
+
+| Logiciel | On écrit |
+| PostgreSQL | \`GENERATED ALWAYS AS IDENTITY\` |
+| MySQL | \`AUTO_INCREMENT\` |
+| SQL Server | \`IDENTITY(1, 1)\` |
+| SQLite | \`INTEGER PRIMARY KEY\` suffit |
+
+## Les différences sans bruit
+
+Celles du dessus provoquent une erreur. On corrige, c’est réglé. Celles-ci changent le résultat **en silence**.
+
+| Situation | Ici | Là |
+| \`'Rex' = 'rex'\` | Faux dans PostgreSQL, Oracle et SQLite | Vrai, par défaut, dans MySQL et SQL Server |
+| \`1 / 3\` | 0 dans PostgreSQL, SQL Server et SQLite | 0,33 dans MySQL et Oracle |
+| Un texte vide | Un vrai texte presque partout | \`NULL\` dans Oracle |
+| Un texte dans une colonne de nombres | Refusé presque partout | Accepté par défaut dans SQLite |
+| Les \`NULL\` dans un tri croissant | À la fin dans PostgreSQL et Oracle | Au début dans MySQL, SQL Server et SQLite |
+
+!attention [Le grand déménagement] On passe de MySQL à PostgreSQL. Tout s’exécute. Deux mois plus tard, les recherches de clients ne trouvent plus « dupont » quand on a saisi « Dupont ». Aucune erreur, juste des clients introuvables. Lors d’un changement de logiciel, comparez les **résultats** des vingt requêtes les plus utilisées, pas seulement leur syntaxe.
+
+## Ce qui manque
+
+MySQL n’a pas de \`FULL JOIN\` : on empile un \`LEFT JOIN\` et son contraire avec \`UNION\`. SQLite n’a ni comptes ni droits : c’est un simple fichier, protégé comme un fichier. Dans PostgreSQL, un nom de table avec des majuscules doit toujours être écrit entre guillemets : restez en minuscules, vous dormirez mieux.
+
+!exemple [Un seul dialecte par maison] Une entreprise utilise trois logiciels. Son équipe a choisi une règle : écrire dans la langue commune chaque fois que c’est possible, par exemple \`COALESCE\` et non \`IFNULL\`, \`CASE\` et non \`IIF\`. Les requêtes voyagent mieux. Les gens aussi.
+
+?! Traduisez pour SQL Server : \`SELECT nom || ' (' || espece || ')' AS fiche FROM animaux ORDER BY ne_le LIMIT 3\`
+> \`SELECT TOP 3 nom + ' (' + espece + ')' AS fiche FROM animaux ORDER BY ne_le\`
+> La limite passe au début, et le collage change de signe. \`CONCAT(nom, ' (', espece, ')')\` est encore mieux : avec \`+\`, une espèce vide rendrait toute la fiche vide.
+
+? Quelle différence est la plus dangereuse ?
++ Celle qui change le résultat sans message d’erreur
+~ Celle qui arrête la requête
+~ Celle de la couleur des mots
+> Un message d’erreur se corrige. Un silence se découvre deux mois plus tard.
+
+= Dialecte : Façon propre à un logiciel d’écrire certains mots de SQL.
+
+!retenir Neuf mots sur dix sont communs. Méfiez-vous des majuscules, des divisions et des vides : ils changent sans prévenir.
+
+# Petit dictionnaire anglais et français | 5
+
+La documentation, les messages d’erreur et les offres d’emploi sont en anglais. Voici de quoi lire sans avoir peur.
+
+## Les mots de tous les jours
+
+| Anglais | Français |
+| Row, record | Ligne |
+| Column, field | Colonne, champ |
+| Primary key | Clé primaire |
+| Foreign key | Clé étrangère |
+| Query | Requête |
+| Join | Jointure |
+| Subquery | Sous-requête |
+| View | Vue |
+| Index | Index |
+| Constraint | Contrainte |
+| Schema | Plan de la base |
+| Backup, restore | Sauvegarde, restauration |
+
+## Les mots de l’analyse
+
+| Anglais | Français |
+| Data warehouse | Entrepôt de données |
+| Fact table | Table de faits |
+| Star schema | Schéma en étoile |
+| Data pipeline | Chaîne de traitement |
+| Data quality | Qualité des données |
+| Dashboard | Tableau de bord |
+| Rolling average | Moyenne mobile |
+| Year to date | Depuis le début de l’année |
+| Churn | Départ des clients |
+| Outlier | Valeur très éloignée des autres |
+
+## Lire un message d’erreur
+
+Un message d’erreur est une phrase utile, écrite par quelqu’un de pressé. Lisez la première ligne, puis regardez **juste avant** l’endroit indiqué.
+
+| Le message | En français | Cherchez… |
+| \`syntax error near "FROM"\` | Faute de grammaire avant FROM | Une virgule en trop ou manquante |
+| \`no such column: nome\` | Cette colonne n’existe pas | Une faute de frappe |
+| \`ambiguous column name: id\` | Deux tables ont cette colonne | La lettre de la table devant |
+| \`UNIQUE constraint failed\` | Cette valeur existe déjà | Un doublon |
+| \`FOREIGN KEY constraint failed\` | Le numéro cité n’existe pas | Le parent manquant |
+| \`misuse of aggregate\` | Un total au mauvais endroit | \`WHERE\` à la place de \`HAVING\` |
+| \`permission denied\` | Vous n’avez pas ce droit | Demander, pas contourner |
+| \`deadlock detected\` | Deux transactions s’attendent | Recommencer la transaction |
+
+Essayez vous-même. Cette requête est fausse. Lisez le message, puis corrigez-la.
+
+\`\`\`sql
+-- ERREUR voulue : la colonne n’existe pas
+SELECT nome, espece FROM animaux;
+\`\`\`
+
+!attention [Copier une solution trouvée en ligne] Vous collez le message dans un moteur de recherche, et trouvez une réponse de 2013 pour un autre logiciel. Vérifiez trois choses : le logiciel, la version, et ce que fait la commande. Une réponse qui commence par \`DROP\` mérite un second café.
+
+?! Une offre d’emploi demande : « Strong SQL skills (joins, window functions, query optimization), experience with data pipelines and star schemas. » Traduisez, et dites où l’on en parle dans ce livre.
+> De bonnes bases en SQL : jointures et fonctions de fenêtre, dans la partie 3 ; accélération des requêtes, dans la partie 4, avec les index et le plan d’exécution.
+> Une expérience des chaînes de traitement et des schémas en étoile : partie 4, chapitre sur l’entrepôt.
+> Pour l’entretien, préparez un exemple vécu par point. L’enquête de la caisse vide ferait très bien l’affaire.
+
+? Que veut dire « foreign key » ?
++ Clé étrangère
+~ Clé perdue
+~ Mot de passe
+> C’est la colonne qui pointe vers la clé primaire d’une autre table.
+
+!retenir Un message d’erreur se lit, il ne s’efface pas. Et l’anglais du métier tient sur deux pages.
+
 # Le carnet de recettes | 5
 
-À garder à côté du clavier. Remplacez les noms en gras par les vôtres.
+La dernière page à garder à côté du clavier. Remplacez les noms par les vôtres.
+
+## Regarder et compter
 
 | Je veux… | La recette |
-| Voir dix lignes d’une table | \`SELECT * FROM table LIMIT 10\` |
-| Compter les valeurs différentes | \`SELECT COUNT(DISTINCT colonne) FROM table\` |
+| Voir dix lignes | \`SELECT * FROM t LIMIT 10\` |
+| Compter les valeurs différentes | \`COUNT(DISTINCT c)\` |
+| Compter les cases vides | \`COUNT(*) - COUNT(c)\` |
 | Les cinq plus grands | \`ORDER BY total DESC LIMIT 5\` |
-| Trouver les doublons | \`GROUP BY colonne HAVING COUNT(*) > 1\` |
+| Trouver les doublons | \`GROUP BY c HAVING COUNT(*) > 1\` |
+| Un mois entier | \`j >= '2026-03-01' AND j < '2026-04-01'\` |
+
+## Croiser et comparer
+
+| Je veux… | La recette |
 | Trouver les absents | \`LEFT JOIN … WHERE b.id IS NULL\` |
-| Compter les cases vides | \`COUNT(*) - COUNT(colonne)\` |
-| Une part en pour cent | \`100.0 * total / SUM(total) OVER ()\` |
-| Un cumul | \`SUM(total) OVER (ORDER BY jour)\` |
-| L’écart avec la période d’avant | \`total - LAG(total) OVER (ORDER BY mois)\` |
-| Le dernier de chaque groupe | \`ROW_NUMBER() OVER (PARTITION BY client ORDER BY jour DESC)\`, puis garder le 1 |
-| Deux conditions dans deux colonnes | \`SUM(CASE WHEN … THEN 1 ELSE 0 END)\` |
-| Un mois entier | \`jour >= '2026-03-01' AND jour < '2026-04-01'\` |
+| Une part en pour cent | \`100.0 * x / SUM(x) OVER ()\` |
+| Un cumul | \`SUM(x) OVER (ORDER BY j)\` |
+| L’écart avec avant | \`x - LAG(x) OVER (ORDER BY m)\` |
+| Un tableau croisé | \`SUM(CASE WHEN … THEN x ELSE 0 END)\` |
+| Une valeur par défaut | \`COALESCE(x, 0)\` |
 
-!attention [Le 100.0] Écrivez \`100.0\`, avec le point. Dans plusieurs logiciels, diviser deux nombres **entiers** donne un entier : 1 / 3 vaut 0. Le point force un calcul avec des décimales.
+Et la plus utile de toutes, le dernier de chaque groupe :
 
-## Travailler avec une IA qui écrit du SQL
+\`\`\`sql
+WITH r AS (
+  SELECT v.*, ROW_NUMBER() OVER (
+           PARTITION BY animal_id ORDER BY jour DESC) AS n
+  FROM visites AS v
+)
+SELECT animal_id, jour, motif FROM r WHERE n = 1;
+\`\`\`
 
-Voici une demande qui donne de bons résultats :
+| \`animal_id\` | jour | motif |
+| 1 | 2026-07-08 | estomac |
+| 2 | 2026-02-03 | vaccin |
+| 3 | 2026-06-02 | vaccin |
+| 5 | 2026-09-22 | bilan |
+| 6 | 2026-04-14 | dents |
+| 7 | 2026-03-23 | vaccin |
 
-1. « Voici mes tables » : la liste des colonnes, sans données.
-2. « Voici mes règles » : ce que veut dire « payé », ce que l’on exclut.
-3. « Voici ma question », avec le résultat attendu : quelles colonnes, dans quel ordre.
-4. « Explique chaque étape, et dis-moi ce que tu as supposé. »
+## Écrire sans trembler
 
-La dernière phrase est la plus précieuse. Les hypothèses cachées sont la première cause d’erreur.
+\`\`\`sql
+BEGIN;
+UPDATE articles SET seuil = 9 WHERE id = 4;
+SELECT id, nom, seuil FROM articles WHERE id = 4;
+-- C’est bon ?  COMMIT;    Un doute ?  ROLLBACK;
+COMMIT;
+\`\`\`
+
+| id | nom | seuil |
+| 4 | Collier antipuces | 9 |
 
 ## Dix réflexes
 
-- Une phrase en français avant la requête.
-- Le nombre de lignes après chaque jointure.
-- Le dénominateur à côté de chaque moyenne.
-- \`IS NULL\` dans un coin de la tête.
-- Un total contrôlé par un second chemin.
-- Les annulations : dedans ou dehors ?
-- La date de la dernière donnée, affichée.
-- Un \`SELECT\` avant tout \`UPDATE\`.
-- Un commentaire pour chaque règle de l’entreprise.
-- Une question de moins, si la réponse ne change aucune décision.
+1. Une phrase en français avant la requête.
+2. Le sens d’une ligne, pour chaque table.
+3. Le nombre de lignes après chaque jointure.
+4. Le dénominateur à côté de chaque moyenne.
+5. \`IS NULL\` dans un coin de la tête.
+6. Un total contrôlé par un second chemin.
+7. La date de la dernière donnée, affichée.
+8. Un \`SELECT\` avant tout \`UPDATE\`.
+9. Un commentaire pour chaque règle de l’entreprise.
+10. Une question de moins, si la réponse ne change aucune décision.
 
 %pyramide De la donnée à la décision : Décider > Expliquer > Vérifier > Interroger > Ranger proprement
 
-?! Dernier défi. La directrice demande : « Nos clients sont-ils fidèles ? » Transformez cette question en trois requêtes possibles, et dites laquelle vous choisiriez.
-> Première lecture : la part des animaux revenus au moins deux fois dans l’année. Ici, 3 animaux sur 6 venus, soit 50 %.
-> Deuxième lecture : la part des clients de l’an dernier qui sont revenus cette année. Il faut deux années de données.
-> Troisième lecture : le temps moyen entre deux visites, avec \`LAG\` par animal.
-> La deuxième est la plus utile pour décider : elle dit si la clinique perd des clients. La première dépend beaucoup de la santé des animaux : un chien qui ne revient pas va peut-être simplement très bien.
+## Et maintenant ?
+
+Vous savez ranger, demander, croiser, vérifier et protéger. Il reste à pratiquer. Prenez un sujet qui vous tient à cœur : vos dépenses, une collection, les résultats de votre club. Trois tables, cinquante lignes, dix questions. En une soirée, vous apprendrez plus qu’en relisant ce livre.
+
+!scene [Vendredi soir] La clinique ferme. Weber éteint les lampes. « Tu sais, dit-il, hier un client m’a demandé quand Tango avait été vacciné. J’ai ouvert la base, j’ai écrit trois lignes, et j’ai répondu. » Lia range son ordinateur. « Quelles trois lignes ? » « \`SELECT\`, \`FROM\`, \`WHERE\`. » Dans la salle d’attente vide, Plume se met à siffler. Elle n’était même pas malade.
+
+?! Dernier défi. Choisissez une petite base à créer chez vous. Donnez les tables, les clés, une contrainte, et trois questions auxquelles elle répondra.
+> Exemple : le prêt de livres entre amis. \`amis\` (id, prénom) ; \`livres\` (id, titre, auteur) ; \`prets\` (id, \`livre_id\`, \`ami_id\`, sorti, rendu).
+> Contrainte : \`CHECK (rendu IS NULL OR rendu >= sorti)\`.
+> Trois questions : qui a mes livres depuis plus de trois mois ? Quel livre voyage le plus ? Quels livres personne ne m’a jamais demandés ?
+> Un filtre sur une date, un groupe avec un tri, et un \`NOT EXISTS\`. Tout le livre tient dans ces trois questions.
 
 ? 1 / 3 donne 0 dans votre logiciel. Pourquoi ?
 + Les deux nombres sont entiers, et le résultat aussi
@@ -50879,9 +58445,7 @@ La dernière phrase est la plus précieuse. Les hypothèses cachées sont la pre
 ~ Un tiers vaut zéro
 > Écrivez \`1.0 / 3\` pour garder les décimales.
 
-= Division entière : Division entre deux entiers, dont le logiciel garde seulement la partie entière.
-
-!retenir Vous savez ranger, demander, vérifier et protéger. La suite du parcours met Python au travail sur ces mêmes données.`,"juridictions-du-travail-et-controles-de-l-itm":`# Choisir la bonne aide | 1
+!retenir Trois tables, cinquante lignes, dix questions. Le reste du parcours met Python au travail sur les mêmes idées.`,"juridictions-du-travail-et-controles-de-l-itm":`# Choisir la bonne aide | 1
 
 Tom a perdu 140 €. Il appelle l’ITM, écrit au tribunal et raconte tout à son voisin. Trois réponses arrivent. Aucune ne parle de la même chose.
 
