@@ -40481,7 +40481,8565 @@ Une calculatrice et des piles neuves. La convocation, une pièce d’identité. 
 !scene [Dans la cave, un an plus tard]
 ! La cave de la Nive sent le bois neuf. Le découvert est à zéro depuis le 3 février. Sur le mur, Peio a accroché trois choses : un diplôme, celui de Xan ; une courbe de trésorerie, un peu tordue ; et une étiquette de fromage. Dessus, quelqu’un a écrit à la main : « Le bénéfice est une opinion, la patience est un actif. » Personne n’a avoué. Mais Mme Etcheverry sourit dans son tricot.
 
-!retenir Vous savez lire une entreprise, choisir un projet, trouver l’argent et passer le mois de juin. Le reste s’appelle l’expérience. Bonne route.`,"dcg-ue-9-comptabilite":`# Une entreprise racontée en chiffres | 1
+!retenir Vous savez lire une entreprise, choisir un projet, trouver l’argent et passer le mois de juin. Le reste s’appelle l’expérience. Bonne route.`,"dcg-ue-8-systemes-d-information-de-gestion":`%base
+CREATE TABLE BOUTIQUE (idBoutique INTEGER PRIMARY KEY, ville TEXT NOT NULL);
+CREATE TABLE FAMILLE (idFamille INTEGER PRIMARY KEY, nom TEXT NOT NULL);
+CREATE TABLE INSTRUMENT (idInstrument INTEGER PRIMARY KEY, libelle TEXT NOT NULL, valeur REAL, loyer REAL, idFamille INTEGER NOT NULL REFERENCES FAMILLE(idFamille), idBoutique INTEGER NOT NULL REFERENCES BOUTIQUE(idBoutique));
+CREATE TABLE CLIENT (idClient INTEGER PRIMARY KEY, nom TEXT NOT NULL, type TEXT, ville TEXT, courriel TEXT);
+CREATE TABLE CONTRAT (idContrat INTEGER PRIMARY KEY, dateDebut TEXT NOT NULL, dateFin TEXT, idClient INTEGER NOT NULL REFERENCES CLIENT(idClient));
+CREATE TABLE LOUER (idContrat INTEGER REFERENCES CONTRAT(idContrat), idInstrument INTEGER REFERENCES INSTRUMENT(idInstrument), mois INTEGER, PRIMARY KEY (idContrat, idInstrument));
+CREATE TABLE LUTHIER (idLuthier INTEGER PRIMARY KEY, nom TEXT NOT NULL);
+CREATE TABLE REPARATION (idReparation INTEGER PRIMARY KEY, dateEntree TEXT NOT NULL, dateRetour TEXT, motif TEXT, cout REAL, idInstrument INTEGER NOT NULL REFERENCES INSTRUMENT(idInstrument), idLuthier INTEGER NOT NULL REFERENCES LUTHIER(idLuthier));
+INSERT INTO BOUTIQUE VALUES (1, 'Mirecourt'), (2, 'Nancy'), (3, 'Épinal'), (4, 'Metz');
+INSERT INTO FAMILLE VALUES (1, 'Cordes'), (2, 'Vents'), (3, 'Claviers'), (4, 'Percussions');
+INSERT INTO INSTRUMENT VALUES (1, 'Violon 4/4', 900, 22, 1, 1), (2, 'Violon 1/2', 450, 16, 1, 1), (3, 'Alto', 1100, 26, 1, 2), (4, 'Violoncelle 4/4', 2400, 45, 1, 1), (5, 'Violoncelle 3/4', 1900, 38, 1, 2), (6, 'Contrebasse', 5200, 80, 1, 1), (7, 'Flûte traversière', 780, 20, 2, 2), (8, 'Clarinette', 950, 24, 2, 2), (9, 'Hautbois', 2100, 42, 2, 3), (10, 'Trompette', 620, 18, 2, 3), (11, 'Saxophone alto', 1300, 30, 2, 1), (12, 'Piano numérique', 1500, 35, 3, 3), (13, 'Harpe celtique', 3600, 60, 1, 1), (14, 'Caisse claire', 300, 12, 4, 3);
+INSERT INTO CLIENT VALUES (1, 'École Dutilleux', 'École', 'Épinal', 'contact@dutilleux.example'), (2, 'Lambert Inès', 'Particulier', 'Nancy', 'ines@lambert.example'), (3, 'Orchestre des Ballons', 'Orchestre', 'Gérardmer', 'bureau@ballons.example'), (4, 'Moreau Théo', 'Particulier', 'Mirecourt', NULL), (5, 'École Saint-Luc', 'École', 'Nancy', 'accueil@saintluc.example'), (6, 'Haddad Lina', 'Particulier', 'Nancy', NULL), (7, 'Fanfare du Val', 'Orchestre', 'Saint-Dié', 'fanfare@val.example'), (8, 'Petitjean Marc', 'Particulier', 'Épinal', 'marc@petitjean.example');
+INSERT INTO CONTRAT VALUES (1, '2026-09-07', '2027-06-30', 1), (2, '2026-09-12', NULL, 2), (3, '2026-10-01', '2026-12-31', 3), (4, '2026-10-15', NULL, 4), (5, '2026-11-02', '2027-02-28', 5), (6, '2027-01-08', NULL, 6), (7, '2027-01-15', '2027-03-15', 3), (8, '2027-02-01', '2027-06-30', 7), (9, '2027-02-20', NULL, 2), (10, '2027-03-01', NULL, 1);
+INSERT INTO LOUER VALUES (1, 1, 10), (1, 2, 10), (1, 7, 10), (2, 4, 6), (3, 5, 3), (3, 6, 3), (4, 11, 5), (5, 3, 4), (5, 8, 4), (6, 12, 3), (7, 6, 2), (7, 9, 2), (8, 5, 5), (8, 10, 5), (9, 13, 2), (10, 3, 1), (10, 8, 1);
+INSERT INTO LUTHIER VALUES (1, 'Baldi'), (2, 'Nguyen'), (3, 'Ferry');
+INSERT INTO REPARATION VALUES (1, '2026-09-03', '2026-09-05', 'Cordes', 35, 1, 1), (2, '2026-10-20', '2026-10-28', 'Chevalet', 90, 4, 1), (3, '2026-11-14', '2026-11-16', 'Tampons', 70, 8, 2), (4, '2027-01-05', '2027-01-12', 'Fissure', 260, 6, 1), (5, '2027-01-18', '2027-01-19', 'Cordes', 40, 4, 1), (6, '2027-02-11', '2027-02-20', 'Pistons', 55, 10, 2), (7, '2027-03-03', NULL, 'Âme', 120, 5, 1), (8, '2027-03-08', NULL, 'Tampons', 75, 11, 2);
+%fin
+
+# Le violoncelle introuvable | 1
+
+À Mirecourt, dans les Vosges, on fabrique des violons depuis plus de trois siècles. La Maison Valmont, elle, les loue. Mille huit cents instruments, trois boutiques, trente-quatre salariés. Ce matin de mars, une élève de conservatoire attend son violoncelle. Elle passe un concours à 14 heures. L’écran dit : « Violoncelle 4/4, disponible, Mirecourt. » Dans la réserve, il n’y a qu’un étui vide. Le violoncelle est à l’atelier, l’âme décollée. Orso, le luthier, l’avait noté. Sur un carton. Au crayon.
+
+!attention [Programme 2027] Ce livre suit le programme du DCG applicable depuis la rentrée 2026 : une épreuve de quatre heures, sans calculatrice. La Maison Valmont, ses clients et ses chiffres sont inventés.
+
+## Ce que vous allez apprendre
+
+L’UE 8 a un nom long et une idée simple. Une entreprise vit d’informations. Si elles arrivent fausses, en retard ou chez la mauvaise personne, tout s’arrête. Ce livre suit les cinq étapes du programme et de l’examen.
+
+%flux Le voyage de ce livre : Comprendre le système > Interroger la base > Maîtriser le tableur > Améliorer et protéger > S’entraîner
+
+## Les personnages
+
+| Qui ? | Quoi ? |
+| **Céleste Valmont** | Directrice et violoncelliste. Veut des réponses, pas des sigles |
+| **Yasmine** | Responsable du système d’information. A longtemps été « la dame des imprimantes » |
+| **Bastien** | Alternant en gestion. Pose les questions que vous n’osez pas poser |
+| **Mme Perrin** | Comptable. Connaît le tableur mieux que sa propre cuisine |
+| **Orso Baldi** | Maître luthier. Mains en or, méfiance des écrans |
+
+## Pourquoi cette matière fait peur, et pourquoi elle a tort
+
+Elle demande quatre langues à la fois : celle des bases de données, celle du tableur, celle des schémas et le français. Bonne nouvelle : on ne vous demande pas de devenir informaticien. On vous demande d’être le **traducteur**. Celui qui comprend ce que veut Céleste, ce que peut Yasmine, et ce que craint Orso.
+
+- **La technique** se gagne en pratiquant : une requête, une formule, un schéma chaque jour.
+- **L’analyse** se gagne en reliant : une idée du cours, un fait du dossier, un conseil.
+
+Le jury le répète : les copies perdent des points quand la syntaxe est approximative, et quand la réponse oublie l’entreprise du sujet. Ce livre travaille ces deux points à chaque page.
+
+## Ce que ce livre a de particulier
+
+Trois outils vous attendent dans la version en ligne.
+
+| Quand vous voyez… | Vous pouvez… |
+| Une requête SQL | Toucher « Essayer » : elle tourne sur la vraie base de Valmont |
+| Une feuille de calcul | Toucher « Essayer » : changer une case, tout se recalcule |
+| Un schéma de processus | L’agrandir, ou le lire en phrases |
+
+Vous ne pouvez rien casser. Chaque essai repart d’une base neuve.
+
+? Pourquoi l’écran affichait-il « disponible » alors que le violoncelle était en réparation ?
++ L’information était restée sur un carton, hors du système
+~ L’ordinateur était trop ancien
+~ Le luthier avait menti
+> Le matériel marchait. L’homme avait fait son travail. C’est le lien entre les deux qui manquait.
+
+!retenir L’UE 8 parle d’informations avant de parler d’ordinateurs. La bonne question est toujours : quelle information manque, à qui, et à quel moment ?
+
+# Donnée, information, connaissance | 1
+
+Bastien trouve un papier dans une housse : « 38 ». Il le montre à Mme Perrin. « Trente-huit quoi ? » Elle sourit. « Voilà la meilleure définition d’une donnée que j’aie entendue. »
+
+## Trois étages
+
+Une **donnée** est un fait brut. Seule, elle ne dit rien. Une **information** est une donnée avec son contexte. Elle répond à une question. Une **connaissance** est une information que l’on sait utiliser pour agir.
+
+%pyramide Du plus utile au plus brut : Connaissance > Information > Donnée
+
+| Étage | Chez Valmont |
+| Donnée | 38 |
+| Information | Le violoncelle 3/4 se loue 38 € par mois |
+| Connaissance | Un loyer sous 2 % de la valeur ne couvre pas les réparations : il faut le revoir |
+
+= Donnée : Fait brut, enregistré, sans contexte.
+
+= Information : Donnée placée dans un contexte, qui réduit une incertitude.
+
+= Connaissance : Information comprise et reliée à d’autres, qui permet de décider ou d’agir.
+
+Le passage d’un étage à l’autre ne se fait pas tout seul. Il faut un **traitement** pour passer de la donnée à l’information : trier, calculer, comparer. Il faut une **personne**, et son expérience, pour passer à la connaissance.
+
+## Les données ont des familles
+
+| Critère | Deux familles | Exemples chez Valmont |
+| L’origine | Interne ou externe | Le stock d’instruments, le calendrier des concours |
+| La forme | Structurée ou non structurée | Une date de contrat, la photo d’une fissure |
+| La nature | Quantitative ou qualitative | Un loyer de 45 €, un avis « très satisfait » |
+| La durée de vie | Stable ou changeante | La date de naissance, l’adresse |
+
+Une donnée **structurée** entre dans une colonne : un nombre, une date, un choix dans une liste. Une donnée **non structurée** n’y entre pas : un courriel, une photo, un enregistrement. La plupart des données d’une entreprise sont non structurées, et ce sont les plus difficiles à exploiter.
+
+!exemple [La même donnée, deux informations] La ligne « 03/03/2027, violoncelle 3/4, âme » veut dire « instrument indisponible » pour la boutique, et « 120 € à prévoir » pour Mme Perrin. Le contexte dépend de celui qui lit.
+
+## Les données de référence et les données de mouvement
+
+Voici une distinction très utile pour lire un schéma de base.
+
+- Les données **de référence** changent peu : les instruments, les clients, les boutiques.
+- Les données **de mouvement** racontent des événements : les contrats, les réparations, les paiements.
+
+Une erreur dans une donnée de référence se répand partout. Un loyer faux dans la fiche du violoncelle fausse tous les contrats suivants. On la contrôle donc deux fois.
+
+? Classez : « le client a téléphoné hier à 10 h 12 ».
++ Donnée de mouvement
+~ Donnée de référence
+> C’est un événement daté. Le numéro de téléphone du client, lui, serait une donnée de référence.
+
+?! Prenez la donnée « 14/09 ». Construisez une information, puis une connaissance utile à la Maison Valmont.
+> Information : le 14 septembre, 62 violons ont été loués, le record de l’année.
+> Connaissance : la rentrée des écoles crée un pic mi-septembre. Il faut finir les réparations avant fin août et renforcer l’accueil.
+
+!retenir Une donnée devient une information grâce à son contexte, puis une connaissance grâce à une personne qui sait quoi en faire.
+
+# Ce que vaut une information | 1
+
+Céleste reçoit un rapport de 84 pages sur l’année passée. Elle cherche une seule chose : combien d’instruments dorment en réserve ? Page 61, en note de bas de page, avec des chiffres de juin. « C’est peut-être exact, soupire-t-elle. C’est surtout inutile. »
+
+## Les qualités à vérifier
+
+| Qualité | La question à se poser | Le défaut chez Valmont |
+| **Exactitude** | Est-ce vrai ? | L’écran dit « disponible », l’instrument est cassé |
+| **Fraîcheur** | Est-ce encore vrai ? | Les chiffres datent de juin |
+| **Pertinence** | Cela répond-il à la question ? | 84 pages pour un seul nombre |
+| **Exhaustivité** | Manque-t-il quelque chose ? | Le carton d’Orso ne donne pas la date de retour |
+| **Accessibilité** | La bonne personne peut-elle la trouver ? | Le carton est au fond de l’atelier |
+| **Clarté** | Peut-on la comprendre sans aide ? | « Âme décollée » n’aide pas un vendeur débutant |
+| **Confidentialité** | La mauvaise personne ne la voit-elle pas ? | La liste des clients reste affichée au comptoir |
+| **Coût raisonnable** | Rapporte-t-elle plus qu’elle ne coûte ? | Compter la réserve à la main prend deux jours |
+
+Aucune information n’a toutes les qualités au maximum. Une information très exacte arrive souvent plus tard. On cherche un **équilibre** adapté à la décision.
+
+## Une information a de la valeur quand elle change une décision
+
+Si la réponse ne change rien à ce que vous allez faire, elle ne vaut rien, même exacte. Savoir que la harpe a 47 cordes est vrai. Savoir qu’elle est louée deux mois par an peut faire décider de la vendre.
+
+!exemple [Combien payer pour savoir ?] Un inventaire complet coûte 3 200 €. Il permettrait de retrouver des instruments oubliés, estimés à 11 000 €. L’information mérite d’être achetée. Si l’estimation tombait à 1 500 €, elle ne le mériterait plus.
+
+## Écrire la phrase d’examen
+
+Les sujets demandent souvent : « Montrez que l’information n’est pas satisfaisante. » Une bonne réponse suit toujours trois temps.
+
+%flux Trois temps pour répondre : Nommer la qualité qui manque > Citer le fait du dossier > Dire la conséquence
+
+Voici la phrase complète : « L’information manque de **fraîcheur** (la qualité) : le carton de l’atelier n’est recopié qu’une fois par semaine (le fait). Un vendeur promet donc un instrument en réparation et l’entreprise déçoit un client (la conséquence). »
+
+?! Le site internet affiche des photos magnifiques mais des loyers de 2025. Rédigez l’analyse en trois temps.
+> Qualité : l’information manque de fraîcheur, et donc d’exactitude.
+> Fait : les loyers affichés datent de 2025.
+> Conséquence : le client découvre un autre prix en boutique. Il se sent trompé, il part, et l’entreprise risque un litige, car un prix affiché engage le commerçant.
+
+?! Une information peut-elle être exacte mais inutile ? Donnez un exemple dans une boutique de location.
+> Oui, si elle n’est pas pertinente. « 41 % de nos clients ont les yeux bleus » serait peut-être exact. Aucune décision n’en dépend. En plus, cette donnée personnelle n’aurait aucune raison d’être collectée.
+
+!retenir Pour juger une information : nommez la qualité, citez le fait, dites la conséquence. Trois temps, toujours.
+
+# Le système d’information, bien plus que des ordinateurs | 1
+
+« Notre système d’information ? Il est dans le placard, à côté du balai », dit Orso en montrant le serveur. Yasmine lève les yeux au ciel. « Non. Le serveur est dans le placard. Le système d’information, c’est aussi vous. »
+
+## Une définition à connaître mot à mot
+
+= Système d’information : Ensemble organisé de ressources (personnes, matériels, logiciels, données, procédures) qui permet de collecter, traiter, stocker, diffuser et sécuriser l’information dans une organisation.
+
+Deux listes se cachent dans cette phrase : les ressources et les fonctions.
+
+%matrice Les ressources du système d’information : Les personnes = utilisateurs, spécialistes, direction > Le matériel = postes, serveurs, réseau, lecteurs > Les logiciels = site, base, comptabilité, tableur > Les données et les règles = fiches, contrats, procédures
+
+## Les cinq fonctions, suivies sur un seul contrat
+
+| Fonction | Ce qui se passe quand Inès loue un violoncelle |
+| Collecter | Le vendeur saisit le nom, la date et l’instrument |
+| Traiter | Le système calcule le loyer et la caution |
+| Stocker | Le contrat est enregistré dans la base |
+| Diffuser | Inès reçoit une copie, la comptable voit la recette attendue |
+| Sécuriser | Seuls la boutique et la comptabilité peuvent ouvrir le contrat |
+
+La cinquième fonction est récente dans les listes, mais elle est devenue essentielle. Une information volée ou perdue ne sert plus à rien, ou sert à d’autres.
+
+## Système d’information et système informatique
+
+%barres Une image pour s’en souvenir, en parts d’un projet réussi : La technique 40 % > Les personnes et les règles 60 %
+
+Ces parts sont une image, pas une mesure. Elles rappellent une vérité simple : la plupart des projets échouent pour des raisons humaines. Un logiciel parfait que personne n’utilise n’a aucune valeur.
+
+Le système **informatique** est la partie technique : matériels, logiciels, réseaux. Le système **d’information** le contient. Une procédure papier, un planning au mur, une réunion du lundi font partie du second, pas du premier.
+
+? Lesquels appartiennent au système d’information, mais pas au système informatique ?
++ La règle : « tout instrument rendu passe à l’atelier »
++ Le carton d’Orso
+~ Le serveur du placard
+~ Le logiciel de comptabilité
+> Une règle et un carton portent de l’information sans être de l’informatique.
+
+## Formel et informel
+
+Une partie de l’information circule par des voies prévues : c’est l’information **formelle**. Une autre passe à la machine à café : « Le hautbois d’Épinal siffle. » C’est l’information **informelle**. Elle est rapide et précieuse, mais fragile. Un bon système d’information donne une place officielle aux nouvelles importantes, sans tuer les conversations.
+
+?! Citez, pour chaque ressource du système d’information, un exemple dans une pharmacie.
+> Personnes : le pharmacien, le préparateur.
+> Matériel : le lecteur de carte, l’ordinateur du comptoir, l’imprimante d’étiquettes.
+> Logiciels : la gestion des stocks, la télétransmission des feuilles de soins.
+> Données : les ordonnances, les dates de péremption.
+> Procédures : la double vérification des médicaments à risque.
+
+!retenir Le système informatique est une partie du système d’information. Cinq ressources, cinq fonctions : sachez les réciter et les illustrer.
+
+# Un même système, trois étages de décision | 1
+
+Lundi matin, trois personnes ouvrent le même logiciel. Le vendeur cherche un alto. Mme Perrin compare les recettes de février. Céleste se demande s’il faut ouvrir à Metz. Même données, trois mondes.
+
+## Opérationnel, tactique, stratégique
+
+| Niveau | Horizon | Qui décide ? | Exemple chez Valmont |
+| Opérationnel | Le jour, la semaine | Les équipes | Quel instrument donner à ce client ? |
+| Tactique | Le mois, l’année | Les responsables | Combien de violons acheter avant septembre ? |
+| Stratégique | Plusieurs années | La direction | Faut-il ouvrir une boutique à Metz ? |
+
+%pyramide Trois niveaux, de la direction au comptoir : Stratégique > Tactique > Opérationnel
+
+En montant, les données deviennent plus **résumées**, plus **externes** et plus **incertaines**. Le vendeur veut une réponse exacte, tout de suite. La directrice accepte une estimation, pourvu qu’elle éclaire l’avenir.
+
+## Ce que le système apporte à chaque étage
+
+- **En bas**, il automatise : il enregistre, il calcule, il imprime. Il fait gagner du temps et évite les erreurs.
+- **Au milieu**, il compare : des tableaux de bord montrent les écarts et alertent.
+- **En haut**, il éclaire : il croise l’historique avec des données du marché et permet des scénarios.
+
+= Tableau de bord : Petit nombre d’indicateurs, présentés clairement, pour suivre une activité et décider vite.
+
+!exemple [La même donnée monte les étages] Un vendeur enregistre la location d’un saxophone à Nancy. Le soir, elle entre dans la recette du mois. À la fin de l’année, elle compte dans la part des vents à Nancy. Et cette part décidera peut-être du stock de la boutique de Metz.
+
+## Le système, un avantage face aux concurrents
+
+Un système d’information peut faire la différence. Si Valmont sait, avant tout le monde, quelles écoles changent de taille d’instrument chaque année, elle peut leur écrire au bon moment. Mais un avantage se copie. Il dure plus longtemps quand il repose sur des **données** que les autres n’ont pas, comme vingt ans d’historique de location.
+
+? Suivre chaque mois le taux de location par boutique relève de quel niveau ?
++ Tactique
+~ Opérationnel
+~ Stratégique
+> C’est un suivi périodique par un responsable, pour corriger la trajectoire de l’année.
+
+?! Pour une salle de concert, donnez une décision de chaque niveau et l’information nécessaire.
+> Opérationnel : ouvrir une caisse de plus ce soir. Information : le nombre de billets vendus et de personnes attendues.
+> Tactique : fixer le prix des places de la saison. Information : le remplissage par type de concert et par tarif.
+> Stratégique : construire une seconde salle. Information : l’évolution du public sur dix ans, les projets des salles voisines, le coût des emprunts.
+
+!retenir Opérationnel : faire. Tactique : ajuster. Stratégique : choisir l’avenir. Le même système nourrit les trois.
+
+# Les acteurs de l’intérieur | 1
+
+« J’ai besoin de quelqu’un qui fasse tout », dit l’annonce de Céleste. Yasmine l’a lue il y a six ans et a postulé. Depuis, elle fait tout. Le problème, c’est qu’elle a aussi besoin de dormir.
+
+## Une distribution complète
+
+Dans une grande entreprise, chaque rôle a son titulaire.
+
+| Acteur | Mission principale |
+| **Utilisateur** | Se sert du système dans son travail, fournit et consulte les données |
+| **Directeur des systèmes d’information (DSI)** | Fixe la stratégie du SI, gère le budget et l’équipe |
+| **Chef de projet** | Pilote un projet : délai, coût, qualité |
+| **Développeur** | Écrit, teste et corrige les programmes |
+| **Administrateur des infrastructures** | Fait fonctionner serveurs, réseau et sauvegardes |
+| **Analyste de données** | Extrait et présente les données utiles à une décision |
+| **Scientifique des données** | Construit des modèles pour prévoir ou classer |
+| **Responsable de la sécurité (RSSI)** | Repère les risques, fixe les règles, vérifie leur application |
+
+= DSI : Directeur des systèmes d’information, ou la direction elle-même. Responsable de la stratégie, du budget et des équipes du SI.
+
+= RSSI : Responsable de la sécurité des systèmes d’information.
+
+## Analyste ou scientifique ?
+
+La différence revient souvent en question courte. L’**analyste** explique ce qui s’est passé : « Les locations de vents ont baissé de 8 % à Nancy. » Le **scientifique des données** construit un modèle qui prévoit : « Ce client a 70 chances sur 100 de rendre son instrument avant l’été. » Le premier regarde derrière, le second regarde devant.
+
+## L’utilisateur n’est pas un spectateur
+
+Dans les sujets, une erreur revient sans cesse : oublier les utilisateurs. Ils ont pourtant trois rôles.
+
+1. Ils **expriment le besoin** : eux seuls savent ce qui coince.
+2. Ils **alimentent** le système : sans saisie sérieuse, pas de bonne donnée.
+3. Ils **acceptent ou refusent** l’outil. Un logiciel imposé est contourné.
+
+!scene [Orso et la tablette] Yasmine a installé une tablette à l’atelier. Au bout d’un mois, elle sert de planche à découper. Elle demande pourquoi. « Mes mains sont pleines de colle », répond Orso. Personne ne lui avait posé la question. Une semaine plus tard, il utilise une commande au pied.
+
+= Utilisateur clé : Utilisateur expérimenté qui représente ses collègues dans un projet, teste l’outil et les aide ensuite.
+
+## Dans une petite entreprise
+
+Yasmine cumule trois rôles : DSI, administratrice et support. C’est courant, et risqué. Si elle part, tout son savoir part avec elle. Trois conseils classiques :
+
+- écrire des procédures simples, pour qu’un autre puisse prendre le relais ;
+- former un second, même à temps partiel ;
+- confier à l’extérieur ce qui demande une compétence rare, comme la sécurité.
+
+? Qui fixe les règles de mots de passe et contrôle les accès ?
++ Le responsable de la sécurité
+~ Le développeur
+~ L’analyste de données
+> Dans une petite entreprise, la même personne porte souvent plusieurs casquettes. À l’examen, nommez la fonction, pas la personne.
+
+?! La direction veut un modèle qui prévoit quels instruments tomberont en panne. Quels acteurs internes réunissez-vous, et pourquoi ?
+> Le luthier, utilisateur : il connaît les causes de panne et jugera les résultats.
+> Le scientifique des données : il construit le modèle.
+> L’administrateur : il donne accès aux données de réparation.
+> Le chef de projet : il tient le calendrier et le budget.
+> Le RSSI : il vérifie que les données utilisées sont protégées.
+
+!retenir Citez toujours les utilisateurs parmi les acteurs. Un projet sans eux est un logiciel sans vie.
+
+# Les acteurs de l’extérieur | 1
+
+Sur le bureau de Yasmine, il y a sept cartes de visite : un éditeur, un hébergeur, une société de services, un opérateur, un formateur, un installateur et un certain Kévin qui « répare tout ». Bastien demande : « Lequel appelle-t-on quand le site tombe ? » Silence.
+
+## Qui sont-ils ?
+
+| Acteur | Ce qu’il apporte | Le contrat type |
+| **Client** | Crée des données : commandes, avis, paiements | Conditions générales de vente |
+| **Fournisseur** | Échange catalogues, commandes, factures | Contrat d’achat |
+| **Éditeur** | Conçoit un logiciel et le vend à beaucoup de clients | Licence ou abonnement |
+| **Entreprise de services du numérique (ESN)** | Vend des compétences : conseil, développement, exploitation | Prestation de services |
+| **Hébergeur** | Garde et fait tourner des serveurs | Hébergement, avec un niveau de service |
+| **Opérateur** | Relie les sites à internet | Abonnement réseau |
+
+= ESN : Entreprise de services du numérique. Elle met des compétences informatiques à la disposition de ses clients.
+
+= Éditeur de logiciel : Entreprise qui conçoit, développe et commercialise des logiciels.
+
+!attention Un **éditeur** vend un produit identique à tous. Une **ESN** vend du temps et du savoir-faire. Certaines entreprises font les deux, mais la question d’examen attend cette différence.
+
+## Le client, un acteur nouveau
+
+Autrefois, le client remplissait un papier et l’entreprise recopiait. Aujourd’hui, Inès crée elle-même son compte, choisit son instrument et signe à l’écran. Elle travaille pour le système sans le savoir. Avantage : moins de saisie et moins d’erreurs. Limite : si l’écran est mal fait, elle abandonne, et personne ne le voit.
+
+## Dépendre, mais en le sachant
+
+Chaque acteur extérieur est une aide et une dépendance. Trois questions à poser avant de signer :
+
+1. Que se passe-t-il s’il disparaît demain ?
+2. À qui appartiennent les données et le programme ?
+3. Quelles données personnelles voit-il ?
+
+!exemple [La panne du dimanche] Le site de Valmont tombe un dimanche. L’hébergeur dit : « Notre serveur marche. » L’ESN dit : « Notre programme marche. » L’opérateur dit : « Le réseau marche. » Tout marche, sauf le site. Yasmine a retenu la leçon : un seul interlocuteur doit être responsable du résultat, et c’est écrit dans le contrat.
+
+? L’entreprise qui a conçu le logiciel de comptabilité vendu à 9 000 cabinets est…
++ Un éditeur
+~ Une ESN
+~ Un hébergeur
+> Un même produit pour beaucoup de clients : c’est le métier d’éditeur.
+
+?! Valmont veut un nouveau site de location. Distinguez trois acteurs extérieurs possibles et le rôle de chacun.
+> L’ESN conçoit et réalise le site, puis le corrige.
+> L’hébergeur garde le site et garantit sa disponibilité.
+> L’éditeur fournit la solution de paiement ou le logiciel de contrats à relier au site.
+> On ajoute les clients eux-mêmes : quelques-uns peuvent tester le site avant son ouverture.
+
+!retenir Éditeur : un produit. ESN : des compétences. Hébergeur : des machines. Et le client est devenu un acteur du système.
+
+# Le matériel, de la poche au placard | 1
+
+Bastien doit faire la liste des machines de Valmont. Il compte les ordinateurs, les tablettes, les imprimantes. « Tu as oublié la caisse, la serrure de la réserve et le thermomètre de la salle des violons », dit Yasmine. « Le thermomètre est un ordinateur ? » « Il a une adresse sur le réseau. Donc oui, il compte. »
+
+## Les postes et les périphériques
+
+| Matériel | Exemple | Rôle |
+| Poste fixe ou portable | L’ordinateur du comptoir | Saisir, consulter |
+| Terminal mobile | La tablette de l’atelier | Travailler debout, en déplacement |
+| Périphérique d’entrée | Lecteur de code-barres, appareil photo | Collecter sans taper |
+| Périphérique de sortie | Imprimante, écran du magasin | Diffuser |
+| Objet connecté | Sonde d’humidité | Mesurer et envoyer tout seul |
+
+Un code-barres sur chaque étui change tout. Le vendeur passe le lecteur : aucune faute de frappe, une seconde au lieu de vingt.
+
+## Le serveur
+
+= Serveur : Ordinateur, ou programme, qui répond aux demandes d’autres machines appelées clients.
+
+Un serveur ressemble à un ordinateur ordinaire, avec trois différences. Il reste allumé jour et nuit. Il a des pièces en double, pour continuer si l’une casse. Et il travaille pour plusieurs personnes à la fois.
+
+## Ranger les données
+
+| Solution | Image | Avantage | Limite |
+| Disque du poste | Le tiroir du bureau | Simple | Perdu si le poste casse, invisible pour les autres |
+| Serveur de fichiers | L’armoire commune | Partagé, sauvegardé | Il faut le gérer |
+| Stockage en ligne | Le coffre de la banque | Accessible partout | Dépend d’internet et du prestataire |
+
+## Choisir un matériel : cinq critères
+
+1. **L’usage** : que fait-on avec, combien de fois par jour ?
+2. **Le coût total** : achat, énergie, réparation, temps d’installation.
+3. **La durée** : est-il réparable, les pièces existent-elles ?
+4. **La compatibilité** : marche-t-il avec le reste ?
+5. **La sécurité** : peut-on le mettre à jour, le verrouiller à distance ?
+
+= Coût total de possession : Somme de tous les coûts d’un équipement pendant sa vie : achat, installation, énergie, entretien, formation et fin de vie.
+
+!exemple [Le moins cher n’est pas le moins cher] Tablette A : 220 €, dure deux ans, sans réparation possible. Tablette B : 390 €, dure cinq ans, avec 40 € de réparation. Coût par an : 110 € pour A, 86 € pour B. La tablette B coûte moins cher et produit moins de déchets.
+
+?! Vérifiez le calcul des deux tablettes, puis dites quel autre argument pourrait faire préférer A.
+> A : 220 / 2 = 110 € par an. B : (390 + 40) / 5 = 86 € par an.
+> On pourrait préférer A pour un besoin très court, comme un salon de deux mois, ou si l’argent manque aujourd’hui. Le calcul éclaire le choix, il ne le fait pas à notre place.
+
+? Quel matériel évite le mieux les fautes de frappe à l’entrée des instruments ?
++ Un lecteur de code-barres
+~ Un écran plus grand
+~ Un serveur plus rapide
+> On supprime l’erreur à la source : la collecte.
+
+!retenir Un matériel se juge sur son coût total et sa durée, pas sur son prix d’achat. Et tout objet relié au réseau fait partie du parc.
+
+# Le réseau, ou comment les machines se parlent | 1
+
+La boutique d’Épinal n’arrive plus à voir le stock. « C’est le réseau », dit tout le monde, comme on dit « c’est la météo ». Yasmine sort un crayon. « Un réseau, ce n’est pas de la magie. C’est la poste. »
+
+## L’enveloppe, l’adresse et le facteur
+
+Pour envoyer une lettre, il faut une adresse, des règles d’écriture et un facteur. Un réseau, c’est pareil.
+
+| À la poste | Dans un réseau |
+| L’adresse | L’adresse **IP**, comme \`192.168.1.24\` |
+| Les règles d’écriture | Les **protocoles** |
+| Le tri dans un village | Le **commutateur**, qui relie les machines d’un même lieu |
+| Le tri entre les villes | Le **routeur**, qui relie deux réseaux et choisit le chemin |
+| Une grande lettre en plusieurs enveloppes | Les **paquets** |
+
+= Protocole : Ensemble de règles communes qui permet à deux machines d’échanger.
+
+= Adresse IP : Numéro qui désigne une machine sur un réseau.
+
+## Le couple TCP/IP
+
+- **IP** met l’adresse sur chaque paquet et le fait avancer de routeur en routeur.
+- **TCP** découpe le message, numérote les paquets, vérifie qu’ils sont tous arrivés et redemande ceux qui manquent.
+
+Ensemble, ils forment la base d’internet.
+
+## HTTP et HTTPS
+
+**HTTP** est le protocole des pages web : le navigateur demande, le serveur répond. Le contenu voyage comme une carte postale, lisible par le facteur. **HTTPS** met la carte dans une enveloppe fermée : le contenu est **chiffré**. Il vérifie aussi, grâce à un certificat, que le site est bien celui qu’il prétend être.
+
+%flux Quand Inès ouvre le site : Elle tape l’adresse > Le DNS donne l’adresse IP > Le navigateur demande la page en HTTPS > Le serveur l’envoie > Le navigateur l’affiche
+
+!attention Le petit cadenas du navigateur dit que le voyage est protégé. Il ne dit pas que le commerçant est honnête. Un faux site peut aussi avoir un cadenas.
+
+## Internet, intranet, extranet
+
+%matrice Qui entre où ? : Internet = tout le monde, par exemple le site de location > Intranet = les salariés, par exemple les plannings > Extranet = des partenaires choisis, par exemple les écoles > VPN = un tunnel chiffré pour rejoindre l’intranet de loin
+
+= Intranet : Réseau privé d’une organisation, réservé à ses membres, qui utilise les techniques d’internet.
+
+= Extranet : Partie du réseau d’une organisation ouverte à des partenaires autorisés.
+
+= VPN : Réseau privé virtuel. Tunnel chiffré qui relie en sécurité un poste éloigné au réseau de l’organisation.
+
+L’École Dutilleux loue quarante violons. Sur l’extranet, son directeur suit les échéances et signale une corde cassée. Il ne voit que ses contrats. Personne ne lui envoie plus de tableau par courriel.
+
+? Mme Perrin travaille de chez elle et doit ouvrir la comptabilité. Que faut-il ?
++ Une connexion VPN vers l’intranet
+~ Une adresse IP personnelle affichée au bureau
+~ Un site en HTTP
+> Le tunnel chiffré prolonge le réseau de l’entreprise jusqu’à elle.
+
+?! La boutique d’Épinal ne voit plus le stock, mais ses vendeurs peuvent lire un journal en ligne. Que peut-on déjà exclure ? Où chercher ?
+> Internet fonctionne : la panne ne vient ni du poste, ni de la box, ni de l’opérateur.
+> Il faut chercher du côté du chemin vers Mirecourt : le VPN est-il ouvert, le serveur de la base répond-il, les droits d’Épinal ont-ils changé ?
+
+!retenir IP adresse, TCP vérifie, HTTPS protège le voyage. Intranet pour les salariés, extranet pour les partenaires, VPN pour ceux qui sont loin.
+
+# Les serveurs et leurs métiers | 1
+
+Yasmine ouvre le placard. Un seul boîtier ronronne. « Là-dedans, il y a sept métiers. Si l’un s’arrête, chacun dit que “l’informatique est en panne”. Le bon réflexe, c’est de demander : lequel ? »
+
+## Sept services
+
+| Service | Sa mission | Quand il tombe… |
+| **Web** | Envoyer les pages du site | Le site ne s’affiche plus |
+| **Messagerie** | Envoyer, recevoir, garder les courriels | Plus aucun message |
+| **Fichiers** | Garder les documents communs | Les dossiers partagés disparaissent des écrans |
+| **Base de données** | Garder les données, répondre aux requêtes | Le stock et les contrats sont muets |
+| **Annuaire** | Connaître les comptes et les droits | Personne ne peut se connecter |
+| **DHCP** | Donner une adresse IP à chaque appareil | Les nouveaux appareils n’ont plus de réseau |
+| **DNS** | Traduire un nom en adresse IP | Les sites sont introuvables, même s’ils marchent |
+
+On ajoute souvent un serveur **antivirus**, qui met à jour la protection de tous les postes et reçoit les alertes.
+
+= DHCP : Service qui attribue automatiquement une adresse IP à chaque appareil qui se connecte au réseau.
+
+= DNS : Service qui traduit un nom de site, facile à retenir, en adresse IP.
+
+= Annuaire : Service qui garde les comptes des utilisateurs, leurs mots de passe et leurs droits.
+
+!attention DNS et annuaire se ressemblent en français, pas en réalité. Le DNS connaît les **machines**. L’annuaire connaît les **personnes**.
+
+## L’architecture client-serveur
+
+= Architecture client-serveur : Organisation où des postes, les clients, demandent des services à une machine centrale, le serveur.
+
+| Avantages | Limites |
+| Une seule version des données | Si le serveur tombe, tout le monde s’arrête |
+| Une sauvegarde unique | Il faut une personne pour l’administrer |
+| Des droits gérés à un seul endroit | Il coûte plus cher qu’un simple partage |
+
+L’application elle-même peut se découper en trois étages : l’**écran** que voit l’utilisateur, le **programme** qui applique les règles, et la **base** qui garde les données. On peut alors changer l’écran sans toucher aux données.
+
+## Enquêter comme Yasmine
+
+!scene [Trois appels, trois diagnostics] 8 h 05 : « Je ne peux plus ouvrir ma session. » Annuaire. 8 h 20 : « Ma nouvelle tablette dit : pas de connexion. » DHCP. 8 h 40 : « Le site des partitions est introuvable, mais il s’ouvre quand je tape des chiffres. » DNS. À 9 heures, Bastien prend des notes.
+
+? Le site répond à l’adresse \`203.0.113.7\`, mais pas à son nom. Quel service est en cause ?
++ Le DNS
+~ Le DHCP
+~ La messagerie
+> La machine marche, puisque son adresse répond. C’est la traduction du nom qui échoue.
+
+?! Expliquez en trois phrases à Céleste pourquoi le stock ne doit plus être dans une feuille de calcul posée sur le bureau d’un vendeur.
+> Aujourd’hui, une seule personne peut la modifier, et les autres lisent une copie déjà ancienne.
+> Si cet ordinateur tombe en panne, le stock est perdu.
+> Sur un serveur de base de données, tout le monde lit et écrit au même endroit, avec des droits, et une sauvegarde a lieu chaque nuit.
+
+!retenir À chaque panne, demandez quel service est touché. Le DNS connaît les machines, l’annuaire connaît les personnes.
+
+# La virtualisation, plusieurs machines dans une seule | 1
+
+Le vieux serveur de messagerie rend l’âme. Yasmine sort son carnet : commande, livraison, installation, deux semaines. Son confrère lui dit : « Moi, j’en crée un nouveau en dix minutes. » « Tu l’achètes où ? » « Nulle part. »
+
+## Le principe
+
+= Virtualisation : Technique qui fait fonctionner plusieurs machines logicielles, dites virtuelles, sur une seule machine physique.
+
+Un logiciel spécial, l’**hyperviseur**, partage la puissance de la machine réelle. Chaque machine virtuelle a son propre système, sa mémoire et ses programmes. Elle croit être seule. C’est une maison divisée en appartements : une seule toiture, des portes séparées.
+
+## Peser le pour et le contre
+
+| Avantages | Limites |
+| Moins de machines, moins d’électricité et de place | Une panne du serveur physique arrête toutes les machines |
+| Création et copie en quelques minutes | Il faut un serveur puissant, donc cher |
+| Chaque service est isolé des autres | Des compétences particulières |
+| Restauration rapide : on recopie la machine entière | Les licences se comptent parfois par machine virtuelle |
+
+%barres Taux d’utilisation du processeur, avant et après, chez Valmont : Quatre serveurs séparés 12 % > Un serveur virtualisé 58 %
+
+Avant, quatre serveurs dormaient presque tout le temps. Après, une seule machine travaille vraiment.
+
+## Et les postes de travail ?
+
+On peut aussi virtualiser les postes. L’ordinateur du vendeur n’affiche plus que l’image d’un bureau qui tourne sur le serveur. Un poste ancien suffit. Un salarié retrouve son bureau partout. En revanche, sans réseau, il n’y a plus rien.
+
+!exemple [Une réponse complète] « La virtualisation permettrait à Valmont de remplacer quatre serveurs peu utilisés par un seul (**fait**). Elle réduirait la consommation et rendrait les copies plus simples (**avantages**). Elle crée toutefois un point de fragilité unique : il faut un second serveur de secours (**limite et conseil**). »
+
+? Que se passe-t-il si la machine physique tombe en panne, sans secours ?
++ Toutes les machines virtuelles s’arrêtent
+~ Seule la dernière créée s’arrête
+~ Rien, elles sont virtuelles
+> Virtuelle ne veut pas dire magique. Elle a besoin d’une vraie machine.
+
+?! Donnez deux raisons de ne pas virtualiser, pour un cabinet de trois personnes qui n’a qu’un logiciel en ligne.
+> Le cabinet n’a presque pas de serveurs : il n’y a rien à regrouper.
+> Il n’a pas les compétences pour administrer un hyperviseur. Le gain serait plus petit que le coût. Le logiciel en ligne est d’ailleurs déjà, très souvent, sur les machines virtuelles de son éditeur.
+
+!retenir Une machine réelle, plusieurs machines logicielles. On gagne en souplesse et en énergie, on doit prévoir un secours.
+
+# Les logiciels, du moteur aux applications | 1
+
+« On prend le logiciel libre, c’est gratuit », dit Céleste. Yasmine ouvre la bouche, la referme, puis dessine deux ronds au tableau. Dans l’un : « libre ». Dans l’autre : « gratuit ». Ils se touchent à peine.
+
+## Deux grandes familles
+
+- Le **système d’exploitation** fait fonctionner la machine. Il gère la mémoire, les fichiers, l’écran et les autres programmes. Exemples : Windows, macOS, Linux, Android.
+- Les **applications** rendent service à l’utilisateur : traitement de texte, tableur, gestion des contrats.
+
+= Système d’exploitation : Logiciel de base qui fait fonctionner un appareil et sert de lien entre le matériel et les applications.
+
+## Progiciel ou logiciel sur mesure ?
+
+= Progiciel : Logiciel prêt à l’emploi, conçu pour de nombreux clients, que l’on paramètre.
+
+| Critère | Progiciel | Sur mesure |
+| Délai | Court | Long |
+| Coût de départ | Modéré | Élevé |
+| Adaptation au métier | L’entreprise s’adapte en partie | Le logiciel s’adapte |
+| Mises à jour | Par l’éditeur, pour tous | À payer soi-même |
+| Avantage face aux concurrents | Faible, ils ont le même | Possible |
+
+**La règle de bon sens.** Pour une activité que tout le monde fait de la même façon, comme la comptabilité, on prend un progiciel. Pour ce qui rend l’entreprise unique, on peut envisager le sur mesure.
+
+## Propriétaire ou libre ?
+
+Un logiciel **propriétaire** appartient à son éditeur, qui garde le code secret. Un logiciel **libre** donne quatre libertés : l’utiliser, l’étudier, le modifier, le redistribuer.
+
+!attention **Libre ne veut pas dire gratuit.** On peut vendre un logiciel libre. Et un logiciel gratuit peut rester propriétaire. Le vrai coût d’un logiciel libre est ailleurs : installation, formation, assistance.
+
+| Pour le libre | Contre le libre |
+| Pas de dépendance à un seul éditeur | Assistance à organiser soi-même |
+| Code vérifiable par tous | Compétences techniques nécessaires |
+| Pas de licence à payer par poste, le plus souvent | Certains formats passent mal |
+
+?! Valmont hésite : un progiciel de location à 6 900 € par an, ou un développement à 58 000 € avec 7 000 € d’entretien par an. Comparez le coût sur six ans, puis donnez deux critères autres que le prix.
+> Progiciel : 6 × 6 900 = 41 400 €.
+> Sur mesure : 58 000 + 6 × 7 000 = 100 000 €.
+> Autres critères : le délai (Valmont a perdu un client ce matin, l’urgence est réelle) et l’adaptation (le suivi des réparations de lutherie existe-t-il dans le progiciel ?).
+> Le progiciel semble préférable, à condition de vérifier ce second point par une démonstration avec Orso.
+
+? Parmi ces phrases, laquelle est juste ?
++ On a le droit de modifier un logiciel libre
+~ Un logiciel libre est toujours gratuit
+~ Un logiciel gratuit est toujours libre
+> La liberté porte sur les droits, pas sur le prix.
+
+!retenir Progiciel pour ce que tout le monde fait, sur mesure pour ce qui vous distingue. Et libre parle de droits, pas d’argent.
+
+# Le nuage a les pieds sur terre | 1
+
+« Nos données seront dans le nuage », annonce le commercial en pointant le plafond. Orso regarde le plafond. « Et quand il pleut ? » Yasmine rit. « Ton nuage, Orso, est un hangar plein d’ordinateurs, quelque part près d’un fleuve. »
+
+## Louer au lieu d’acheter
+
+= Informatique en nuage : Location de ressources informatiques à distance, par internet, payées selon l’usage. En anglais : cloud computing.
+
+| Niveau | Le fournisseur gère | Le client gère | Exemple |
+| **IaaS** | Machines, réseau, stockage | Système, outils, applications, données | Louer un serveur virtuel |
+| **PaaS** | La même chose, plus le système et les outils | Ses applications et ses données | Louer un atelier de développement |
+| **SaaS** | Tout, y compris l’application | Ses données et ses réglages | Louer un logiciel de paie en ligne |
+
+Moyen de s’en souvenir : plus la lettre avance vers « Software », moins vous avez de travail, et moins vous avez de contrôle.
+
+## Public, privé, hybride
+
+- Nuage **public** : les machines sont partagées entre beaucoup de clients. Le moins cher.
+- Nuage **privé** : elles sont réservées à une seule organisation. Plus de contrôle, plus de coût.
+- Nuage **hybride** : les données sensibles en privé, le reste en public.
+
+## Le tableau que tout correcteur attend
+
+| Avantages du nuage | Limites du nuage |
+| Peu d’investissement, des charges mensuelles | Un abonnement sans fin |
+| Accès partout, télétravail facile | Rien ne marche sans connexion |
+| Puissance ajustable : plus en septembre, moins en août | Dépendance envers le fournisseur |
+| Mises à jour et sauvegardes assurées | Lieu et droit applicable aux données |
+
+!exemple [De l’achat à l’abonnement] Un serveur acheté 12 000 € est une immobilisation, amortie sur cinq ans. Un abonnement de 260 € par mois est une charge : 3 120 € par an. Le résultat et la trésorerie ne bougent pas au même moment. C’est un argument que vous seul, futur gestionnaire, pouvez apporter dans la discussion.
+
+## Le risque d’enfermement
+
+Entrer dans un service en ligne prend une heure. En sortir peut prendre un an. Avant de signer, on vérifie : dans quel **format** récupère-t-on ses données ? En combien de **temps** ? À quel **prix** ?
+
+? Valmont utilise un logiciel de paie depuis un navigateur, par abonnement. C’est un…
++ SaaS
+~ IaaS
+~ PaaS
+> L’application est prête à l’emploi. Valmont n’apporte que ses données et ses réglages.
+
+?! Une association d’aide aux malades garde des dossiers de santé. Doit-elle choisir un nuage public bon marché, situé hors d’Europe ? Argumentez.
+> Non, pas sans précaution. Les données de santé sont sensibles. Le règlement européen sur la protection des données encadre leur traitement et leur transfert hors de l’Union européenne.
+> En France, un hébergeur de données de santé doit être certifié pour cela. L’association choisira donc un hébergeur certifié, avec un contrat précis sur le lieu, la sécurité et la récupération des données.
+
+!retenir IaaS, PaaS, SaaS : du moins au plus clé en main. On compare toujours le coût, la connexion, la dépendance et le lieu des données.
+
+# Le cahier des charges, une demande bien écrite | 1
+
+Céleste dicte : « Je veux un truc moderne, simple et complet. » Bastien écrit. Il relit. Trois mots, trois malentendus possibles. « Moderne pour qui ? » Il vient d’inventer la deuxième page du cahier des charges.
+
+## À quoi sert-il ?
+
+= Cahier des charges : Document qui décrit le besoin, les contraintes et les critères de choix d’un projet. Il dit ce que l’on attend, sans imposer la solution technique.
+
+Il a trois vies. Avant l’achat, il oblige à **se mettre d’accord** entre soi. Pendant le choix, il permet de **comparer** des offres faites sur la même base. Après, il sert de **référence** pour vérifier que l’on a reçu ce que l’on avait demandé.
+
+## Que met-on dedans ?
+
+| Partie | Contenu | Exemple Valmont |
+| Présentation | L’entreprise, ses sites, son activité | 3 boutiques, 1 800 instruments, 34 salariés |
+| Existant | Outils, volumes, problèmes | Une feuille de calcul, des cartons d’atelier |
+| Besoins fonctionnels | Ce que le système doit faire | Bloquer un instrument dès son entrée à l’atelier |
+| Besoins techniques | Performances, sécurité, liens | Marcher sur tablette, échanger avec la comptabilité |
+| Contraintes | Budget, délai, loi | 45 000 €, avant le 1er septembre, RGPD |
+| Critères de choix | Notes et poids | Fonctions 40 %, prix 30 %, assistance 30 % |
+
+!exemple [Vague ou précis ?] Vague : « Le logiciel doit être rapide. » Précis : « L’état d’un instrument s’affiche en moins de deux secondes. » Un besoin précis se **vérifie**. C’est la seule façon de refuser une mauvaise livraison.
+
+## Maîtrise d’ouvrage et maîtrise d’œuvre
+
+= Maîtrise d’ouvrage (MOA) : Celui qui a le besoin, décide, paie et accepte le résultat.
+
+= Maîtrise d’œuvre (MOE) : Celui qui conçoit et réalise la solution, ou la fait réaliser.
+
+| Étape | MOA : Valmont | MOE : le prestataire |
+| Le besoin | Rédige le cahier des charges | Pose des questions |
+| La solution | Choisit | Propose et chiffre |
+| La réalisation | Suit l’avancement | Construit et teste |
+| La livraison | Fait la recette et accepte, ou refuse | Corrige |
+
+La **recette** n’a rien à voir avec la cuisine. C’est l’essai organisé avant l’acceptation : on déroule chaque besoin et on coche.
+
+## Comparer des offres avec une note pondérée
+
+| Critère | Poids | Offre A | Offre B |
+| Fonctions | 40 % | 14 | 17 |
+| Prix | 30 % | 18 | 11 |
+| Assistance | 30 % | 10 | 15 |
+
+Offre A : 14 × 0,4 + 18 × 0,3 + 10 × 0,3 = 5,6 + 5,4 + 3 = **14,0**.
+Offre B : 17 × 0,4 + 11 × 0,3 + 15 × 0,3 = 6,8 + 3,3 + 4,5 = **14,6**.
+
+L’offre B gagne de peu. Un écart si petit invite à une démonstration avant de décider.
+
+? Qui prononce la recette ?
++ La maîtrise d’ouvrage
+~ La maîtrise d’œuvre
+~ L’hébergeur
+> Celui qui a demandé et qui paie est aussi celui qui accepte.
+
+?! Transformez ces souhaits en besoins vérifiables : « Le site doit être beau », « les vendeurs ne doivent pas perdre de temps », « les données doivent être en sécurité ».
+> « Le site respecte la charte graphique fournie et s’affiche correctement sur un téléphone. »
+> « Un contrat de location se crée en moins de trois minutes, avec six champs au plus. »
+> « Chaque salarié a un compte personnel, et une sauvegarde a lieu chaque nuit, hors du site. »
+
+!retenir Le cahier des charges dit quoi, jamais comment. Un besoin bien écrit est un besoin que l’on peut vérifier.
+
+# Quand les logiciels parlent la même langue | 1
+
+Chaque vendredi, Mme Perrin imprime la liste des contrats, puis la retape dans le logiciel de comptabilité. Bastien calcule : 2 heures par semaine, 90 heures par an. « Et combien d’erreurs ? » demande-t-il. Elle le regarde par-dessus ses lunettes. « On ne pose pas cette question à une dame. »
+
+## L’interopérabilité
+
+= Interopérabilité : Capacité de systèmes différents à échanger des données et à les utiliser, sans ressaisie.
+
+Elle demande deux accords : un **format** commun, qui dit comment les données sont écrites, et un **moyen** commun, qui dit comment elles voyagent.
+
+| Moyen | Fonctionnement | Quand l’utiliser ? |
+| Fichier exporté puis importé | Une personne, ou un programme, transporte un fichier | Un échange par jour ou par semaine |
+| Interface de programmation (API) | Un logiciel interroge l’autre directement | Un échange immédiat |
+| Base commune | Les deux logiciels lisent les mêmes tables | Un progiciel intégré |
+
+= API : Interface de programmation. Porte prévue par un logiciel pour que d’autres programmes lui demandent des données ou des actions.
+
+## XML, des étiquettes partout
+
+**XML** est un format de texte ouvert. Il n’affiche rien. Il **décrit** les données avec des balises que l’on choisit.
+
+\`\`\`xml
+<?xml version="1.0" encoding="UTF-8"?>
+<contrats boutique="Mirecourt">
+  <contrat numero="2">
+    <client>Lambert Inès</client>
+    <debut>2026-09-12</debut>
+    <instrument loyer="45">Violoncelle 4/4</instrument>
+  </contrat>
+  <contrat numero="4">
+    <client>Moreau Théo</client>
+    <debut>2026-10-15</debut>
+    <instrument loyer="30">Saxophone alto</instrument>
+  </contrat>
+</contrats>
+\`\`\`
+
+Un document XML **bien formé** respecte cinq règles.
+
+1. Il a une seule racine, qui contient tout le reste. Ici : \`contrats\`.
+2. Chaque balise ouverte est fermée.
+3. Les balises s’emboîtent sans se croiser.
+4. Les majuscules comptent : \`Client\` et \`client\` sont deux balises.
+5. La valeur d’un attribut est entre guillemets.
+
+Un document est **valide** quand, en plus, il respecte un modèle qui fixe les balises permises et leur ordre. Bien formé : la grammaire est juste. Valide : la lettre suit aussi le formulaire prévu.
+
+Voici un document abîmé. Lisez-le comme un douanier : lentement.
+
+\`\`\`xml
+<client numero=6>
+  <nom>Haddad</Nom>
+  <ville>Nancy
+  <tel>0612</ville></tel>
+\`\`\`
+
+?! Trouvez les quatre erreurs du document ci-dessus, puis écrivez la version juste.
+> 1. L’attribut \`numero=6\` n’a pas de guillemets.
+> 2. \`</Nom>\` ne ferme pas \`<nom>\`, à cause de la majuscule.
+> 3. \`<ville>\` et \`<tel>\` se croisent : il fallait fermer la ville avant d’ouvrir le téléphone.
+> 4. La racine \`client\` n’est jamais fermée.
+> \`\`\`xml
+> <client numero="6">
+>   <nom>Haddad</nom>
+>   <ville>Nancy</ville>
+>   <tel>0612</tel>
+> </client>
+> \`\`\`
+
+## Pourquoi un format ouvert ?
+
+Un format **ouvert** est public : chacun peut créer un logiciel qui le lit. Un format **fermé** appartient à un éditeur. Si l’éditeur disparaît, les données deviennent illisibles. Une pièce comptable se garde dix ans : le choix du format n’est pas un détail.
+
+? Dans quel cas une API est-elle plus utile qu’un fichier exporté chaque soir ?
++ Quand le site doit afficher la disponibilité à la seconde près
+~ Quand on archive les comptes de l’année
+~ Quand un seul échange a lieu par mois
+> L’API répond tout de suite. Le fichier du soir aurait un jour de retard.
+
+!retenir Une donnée se saisit une seule fois. XML décrit les données avec des balises ouvertes, fermées et bien emboîtées.
+
+# Les échanges que la loi impose | 1
+
+Une lettre arrive : « avis de vérification de comptabilité ». Mme Perrin ne tremble pas. Elle ouvre un menu, choisit « exporter le FEC », et retourne à son café. Bastien admire. Il ne sait pas encore que tout s’est joué deux ans plus tôt, au choix du logiciel.
+
+## Trois grands documents électroniques
+
+| Document | Qui l’envoie ? | À qui ? | Quand ? |
+| **DSN**, déclaration sociale nominative | L’employeur | Les organismes sociaux | Chaque mois, à partir de la paie, et lors de certains événements |
+| **FEC**, fichier des écritures comptables | L’entreprise contrôlée | Le vérificateur fiscal | En cas de contrôle |
+| **Facture électronique** | Le fournisseur | Le client, par une plateforme agréée | À chaque vente entre entreprises concernées |
+
+= DSN : Déclaration sociale nominative. Fichier unique et mensuel, issu de la paie, qui remplace la plupart des déclarations sociales.
+
+= FEC : Fichier des écritures comptables. Fichier normalisé qui contient toutes les écritures d’un exercice, à remettre en cas de contrôle fiscal.
+
+Leur point commun : des **données structurées**, dans un format imposé. Un logiciel doit donc savoir les produire. C’est une ligne obligatoire de tout cahier des charges de gestion.
+
+## La facture électronique en France
+
+Une facture électronique est créée, envoyée et reçue sous une forme **structurée**. Un PDF attaché à un courriel n’en est pas une, même s’il est joli.
+
+| Date | Obligation |
+| 1er septembre 2026 | **Recevoir** : toutes les entreprises concernées. **Émettre** : grandes entreprises et entreprises de taille intermédiaire |
+| 1er septembre 2027 | **Émettre** : petites et moyennes entreprises, microentreprises |
+
+Trois formats sont admis : **UBL**, **CII** et **Factur-X**. Ce dernier est un format double : un PDF que l’œil peut lire, avec un fichier XML caché dedans pour la machine.
+
+%flux Le trajet d’une facture : Le vendeur crée la facture > Sa plateforme agréée la contrôle > La plateforme du client la reçoit > Le logiciel du client la lit > L’administration reçoit les données utiles
+
+## Ce que l’entreprise y gagne
+
+- Moins de saisie : la facture entre toute seule dans la comptabilité.
+- Moins d’erreurs et de litiges.
+- Des paiements plus rapides, car la facture n’est jamais « perdue ».
+- Une déclaration de TVA qui pourra être préparée d’avance.
+
+Et ce qu’elle doit prévoir : choisir une plateforme agréée, nettoyer son fichier clients (un numéro d’identification faux bloque la facture), former l’équipe.
+
+!luxembourg Au Luxembourg, les fournisseurs du secteur public doivent déjà envoyer des factures électroniques structurées. À l’examen du DCG, appuyez-vous sur les règles françaises ci-dessus.
+
+? Valmont a 34 salariés et 3 millions d’euros de chiffre d’affaires. En mars 2027, que doit-elle déjà savoir faire ?
++ Recevoir des factures électroniques
+~ Émettre toutes ses factures au format électronique
+~ Rien avant 2028
+> C’est une petite entreprise : réception depuis septembre 2026, émission à partir de septembre 2027.
+
+?! Un fournisseur vous dit : « J’envoie mes factures en PDF par courriel depuis dix ans, je suis donc prêt. » Répondez-lui en quatre phrases.
+> Un PDF simple est une image de la facture. Une machine ne peut pas en lire les données de façon sûre.
+> La facture électronique contient des données structurées, dans un format comme Factur-X.
+> Elle passe par une plateforme agréée, et non par un courriel.
+> Il doit donc vérifier son logiciel, choisir une plateforme et contrôler les numéros d’identification de ses clients.
+
+!retenir DSN pour le social, FEC pour le contrôle fiscal, facture électronique pour les ventes entre entreprises. Toujours des données structurées, jamais une simple image.
+
+# L’audit du système d’information | 1
+
+Le consultant arrive avec un carnet, pas avec une solution. Pendant deux jours, il regarde, il écoute, il compte. Céleste s’impatiente : « Alors, on achète quoi ? » « Pour l’instant, madame, on n’achète rien. On ouvre les yeux. »
+
+## Diagnostiquer avant de soigner
+
+= Audit du système d’information : Examen méthodique qui compare le système à des références (besoins, lois, bonnes pratiques), mesure les écarts et formule des recommandations.
+
+%flux Les quatre temps d’un audit : Préparer le périmètre > Recueillir les faits > Analyser les écarts > Recommander
+
+L’audit peut être **interne**, fait par l’entreprise, ou **externe**, fait par un cabinet indépendant. L’interne connaît la maison. L’externe a le regard neuf.
+
+## Que regarde-t-on ?
+
+| Domaine | Questions |
+| Organisation | Qui est responsable de quoi ? Les procédures existent-elles ? |
+| Matériel et réseau | Quel âge ? Combien de pannes ? |
+| Logiciels | Sont-ils à jour, utilisés, reliés entre eux ? |
+| Données | Sont-elles justes, uniques, sauvegardées ? |
+| Sécurité | Qui a accès à quoi ? Que se passe-t-il en cas d’attaque ? |
+| Conformité | RGPD, licences, archivage, facture électronique ? |
+| Coûts | Combien coûte le SI par salarié ? |
+
+## Du constat à l’action
+
+Un bon rapport n’accuse personne. Pour chaque point, il suit la même ligne.
+
+| Constat | Risque | Recommandation | Priorité |
+| L’état des instruments est noté sur des cartons | Promettre un instrument cassé | Saisie à l’atelier dans la base commune | 1 |
+| Une seule personne connaît le serveur | Arrêt long si elle est absente | Procédures écrites, second formé | 1 |
+| Trois anciens salariés ont encore un compte | Accès par une personne sans droit | Fermer les comptes le jour du départ | 1 |
+| Deux logiciels de dessin payés, aucun utilisé | 1 400 € perdus par an | Résilier les abonnements | 2 |
+
+Pour classer, on croise deux questions : est-ce **grave** ? Est-ce **facile** à corriger ? On commence par ce qui est grave et facile.
+
+%matrice Par quoi commencer ? : Grave et facile = tout de suite > Grave et difficile = un projet, avec un budget > Peu grave et facile = quand on a une heure > Peu grave et difficile = plus tard, ou jamais
+
+?! Voici trois constats dans une clinique vétérinaire. Rédigez pour chacun le risque et la recommandation. 1. Le mot de passe est écrit sur un papier collé à l’écran. 2. Les radios sont sur un seul disque, dans la salle d’examen. 3. Le logiciel de rendez-vous n’est plus mis à jour depuis trois ans.
+> 1. Risque : n’importe qui peut ouvrir les dossiers et modifier une facture. Recommandation : un compte par personne, un gestionnaire de mots de passe, une courte formation.
+> 2. Risque : perte de toutes les radios en cas de panne, de vol ou d’incendie. Recommandation : une copie automatique chaque nuit, dont une hors de la clinique.
+> 3. Risque : des failles connues restent ouvertes aux pirates, et l’éditeur ne corrige plus. Recommandation : demander la mise à jour ou préparer un remplacement.
+
+? Quel est le premier travail de l’auditeur ?
++ Fixer le périmètre et recueillir des faits
+~ Choisir le nouveau logiciel
+~ Trouver un coupable
+> Sans faits, il n’y a que des opinions.
+
+!retenir Un audit suit une chaîne : constat, risque, recommandation, priorité. Il s’appuie sur des faits et n’accuse personne.
+
+# Faire soi-même ou confier | 1
+
+« Yasmine, tu peux aussi faire la sécurité, le site et l’assistance du soir ? » « Je peux. Mais dans quel ordre veux-tu que je tombe malade ? » Céleste comprend. Il faut choisir ce que l’on garde.
+
+## Deux mots, deux chemins
+
+= Internalisation : Choix de réaliser une activité avec ses propres équipes et ses propres moyens.
+
+= Externalisation : Choix de confier une activité à un prestataire, de façon durable et par contrat. On dit aussi infogérance pour le système d’information.
+
+## Le bilan des deux options
+
+| Critère | Garder | Confier |
+| Compétence | Elle grandit dans la maison | Elle est rare et disponible tout de suite |
+| Coût | Salaires, formation, matériel | Un prix fixé, parfois plus bas |
+| Contrôle | Fort | Il dépend du contrat |
+| Continuité | Fragile si l’équipe est petite | Une équipe jour et nuit |
+| Confidentialité | Les données restent chez soi | Il faut faire confiance et vérifier |
+| Souplesse | Lente : recruter, former | Rapide à l’entrée, lente à la sortie |
+
+## Une méthode pour trancher
+
+1. **L’activité est-elle au cœur du métier ?** Si oui, on garde. Sinon, on peut confier.
+2. **A-t-on les compétences ?** Si elles manquent et sont rares, on confie.
+3. **Les données sont-elles sensibles ?** Si oui, on garde, ou l’on confie avec un contrat très strict.
+4. **Combien cela coûte-t-il vraiment ?** On compte aussi le temps passé à suivre le prestataire.
+5. **Peut-on revenir en arrière ?** Si non, on hésite deux fois.
+
+!exemple [La réponse pour Valmont] **Confier** l’hébergement et la surveillance de sécurité : une seule informaticienne ne peut pas veiller jour et nuit. **Garder** la base des instruments et la relation avec les écoles : c’est le savoir-faire de la maison. **Partager** le site : une ESN le construit, Valmont écrit les textes et décide des prix.
+
+## Le coût caché
+
+Un prestataire facture 1 900 € par mois pour l’assistance. Un salarié à mi-temps coûterait 1 700 €. Le salarié semble moins cher. Mais il faut ajouter sa formation, son remplacement pendant les congés et le fait qu’il ne répond pas la nuit. À l’inverse, le prestataire demande une demi-journée de suivi par mois. **Comparer, c’est compter les deux côtés en entier.**
+
+?! Un cabinet d’avocats de huit personnes veut externaliser toute son informatique. Donnez un avantage, un risque et une condition.
+> Avantage : le cabinet n’a pas la taille pour un informaticien à plein temps. Il aura une équipe complète pour un prix connu.
+> Risque : les dossiers sont couverts par le secret professionnel. Une fuite chez le prestataire serait très grave.
+> Condition : un contrat avec clause de confidentialité, données chiffrées, lieu d’hébergement connu, et récupération des données à la fin.
+
+? Laquelle de ces activités Valmont devrait-elle garder en priorité ?
++ La connaissance des besoins de chaque école
+~ Le nettoyage des virus
+~ L’hébergement du site
+> C’est elle qui distingue Valmont d’un loueur ordinaire.
+
+!retenir On garde le cœur du métier et les données sensibles. On confie le reste, avec un contrat et une porte de sortie.
+
+# Ranger la ville : urbanisation et transition | 1
+
+Yasmine a dessiné tous les logiciels de Valmont et les fichiers qui les relient. Bastien regarde la feuille. « On dirait un plat de spaghettis. » « Exactement. Et chaque fois que l’on tire sur une pâte, une autre bouge à l’autre bout de l’assiette. »
+
+## L’urbanisation
+
+= Urbanisation du système d’information : Démarche qui organise le système en zones cohérentes, comme les quartiers d’une ville, et règle leurs échanges pour qu’il puisse évoluer sans tout casser.
+
+On ne rase pas la ville. On trace un plan, puis chaque travaux nouveau le respecte.
+
+| Dans une ville | Dans le système d’information |
+| Les zones : habitat, commerce, industrie | Ventes, atelier, finance, pilotage |
+| Les quartiers | Contrats, réparations, comptabilité |
+| Les routes communes | Un bus ou des interfaces partagées |
+| Le plan d’urbanisme | La carte des applications |
+| L’adresse unique | Chaque donnée a un seul propriétaire |
+
+Quatre règles suffisent pour l’examen.
+
+1. Une fonction n’existe qu’à **un seul endroit**.
+2. Une donnée a **un seul propriétaire**, les autres la lisent.
+3. Les blocs échangent par des **points d’entrée** connus.
+4. On peut **remplacer un bloc** sans toucher aux autres.
+
+!exemple [Le plat de spaghettis] Avec 6 applications reliées deux à deux, il faut jusqu’à 6 × 5 / 2 = 15 liaisons. Avec un point d’échange central, il en faut 6. Une septième application ajoute 6 liaisons dans le premier cas, une seule dans le second.
+
+## La transition numérique
+
+= Transition numérique : Transformation du travail, des services et de l’organisation grâce au numérique.
+
+Ce n’est pas « acheter des tablettes ». C’est changer une façon de faire.
+
+| Domaine | Avant | Après |
+| Client | Il vient en boutique | Il réserve en ligne et retire l’instrument |
+| Atelier | Cartons au crayon | Suivi à l’écran, photo de la réparation |
+| Direction | Bilan en fin d’année | Tableau de bord chaque lundi |
+
+## Pourquoi cela échoue, pourquoi cela réussit
+
+| Frein | Réponse |
+| La peur de perdre sa place ou son savoir | Expliquer tôt, associer, former |
+| L’outil copié sur un mauvais processus | Simplifier avant d’équiper |
+| Trop de changements en même temps | Avancer par étapes, commencer par une boutique |
+| Pas de temps pour apprendre | Prévoir des heures de formation, une personne à qui demander |
+
+Orso a changé d’avis le jour où il a vu, sur la tablette, l’histoire complète d’un violon qu’il avait réparé en 2009. L’outil lui rendait enfin quelque chose.
+
+? Une nouvelle adresse de client doit être changée dans quatre logiciels. Quelle règle d’urbanisation n’est pas respectée ?
++ Une donnée doit avoir un seul propriétaire
+~ Il faut un logiciel par service
+~ Un bloc doit pouvoir être remplacé
+> L’adresse devrait être modifiée une fois, puis lue par les autres.
+
+?! Combien de liaisons au maximum entre 8 applications reliées deux à deux ? Et avec un point d’échange central ? Concluez.
+> Deux à deux : 8 × 7 / 2 = 28 liaisons. Avec un point central : 8 liaisons.
+> Le système central est plus simple à comprendre et à faire évoluer. Il devient en revanche un point critique : s’il tombe, plus rien ne circule. Il faut donc le protéger et le doubler.
+
+!retenir Urbaniser, c’est donner à chaque fonction et à chaque donnée une seule place. La transition numérique change le travail, pas seulement l’outil.
+
+# Lire un contrat informatique sans s’endormir | 1
+
+Le contrat fait onze pages. Céleste cherche la ligne « prix » et s’apprête à signer. Bastien pose un doigt sur la page neuf : « En cas de départ, les données sont restituées sur demande, dans un format choisi par le prestataire, moyennant un devis. » Le stylo retourne dans sa poche.
+
+## Les clauses à connaître
+
+| Clause | Ce qu’elle doit dire | Si elle manque… |
+| **Objet** | Les prestations comprises, et celles qui ne le sont pas | Tout devient un supplément |
+| **Durée et reconduction** | Début, fin, préavis | Le contrat repart pour trois ans tout seul |
+| **Prix et révision** | Montant, indice, plafond de hausse | Le prix monte sans limite |
+| **Niveau de service** | Disponibilité, délai de réponse, délai de réparation | On ne peut rien reprocher |
+| **Pénalités** | La somme due si l’engagement n’est pas tenu | L’engagement n’est qu’une promesse |
+| **Confidentialité et données** | Rôle de sous-traitant, lieu, sécurité, alerte en cas de fuite | Non conforme au RGPD |
+| **Propriété intellectuelle** | Qui possède le programme et le code source ? | Impossible de changer de prestataire |
+| **Responsabilité et assurance** | Le plafond d’indemnisation | Un gros dommage reste à votre charge |
+| **Réversibilité** | Format, délai et prix pour récupérer les données | On devient prisonnier |
+
+= Engagement de niveau de service : Partie d’un contrat qui fixe des objectifs mesurables, comme la disponibilité et les délais, avec des pénalités. En anglais : SLA.
+
+= Réversibilité : Clause qui organise la reprise des données et du service par le client, ou par un autre prestataire, à la fin du contrat.
+
+## Que veut dire 99,9 % ?
+
+Un mois de 30 jours compte 720 heures. Voici ce que chaque promesse autorise.
+
+| Disponibilité promise | Panne possible par mois |
+| 99 % | 7,2 heures |
+| 99,5 % | 3,6 heures |
+| 99,9 % | 0,72 heure, environ 43 minutes |
+| 99,99 % | environ 4 minutes |
+
+Chaque « 9 » de plus coûte beaucoup plus cher. Pour une boutique ouverte six jours, 99,5 % peut suffire. Encore faut-il lire **quand** la panne compte : la nuit, le dimanche, pendant la maintenance ?
+
+!attention Un prestataire informatique a souvent une obligation de **moyens** : faire de son mieux. Le client préfère une obligation de **résultat** : atteindre un niveau mesuré. Les indicateurs chiffrés rapprochent les deux.
+
+## La propriété du programme
+
+Payer un développement ne suffit pas toujours pour en devenir propriétaire. En droit français, la cession des droits d’auteur doit être **écrite** et préciser les droits cédés, leur étendue, leur lieu et leur durée. Sans cette clause, Valmont a payé un site qu’elle ne peut ni modifier, ni emporter.
+
+?! Relevez trois défauts dans cet extrait : « Le prestataire assurera un service de qualité. Le prix, de 890 € par mois, pourra être révisé. Le contrat dure trois ans et se renouvelle automatiquement. »
+> 1. « De qualité » ne se mesure pas. Il faut une disponibilité et un délai de réparation, avec des pénalités.
+> 2. La révision du prix n’a ni règle, ni plafond. Il faut citer un indice et une hausse maximale.
+> 3. Le renouvellement automatique n’indique pas de préavis. Il faut un délai de dénonciation, par exemple trois mois.
+> On peut ajouter l’absence de réversibilité et de clause sur les données personnelles.
+
+? Une plateforme promet 99,5 % de disponibilité. Elle est tombée 5 heures en avril, mois de 30 jours. L’engagement est-il tenu ?
++ Non : 3,6 heures au plus étaient permises
+~ Oui : 5 heures, c’est moins de 1 %
+~ On ne peut pas le savoir
+> 5 / 720 = 0,69 % de panne, soit 99,31 % de disponibilité. C’est moins que 99,5 %.
+
+!retenir Un bon contrat a des chiffres, des pénalités et une sortie. Cherchez toujours la réversibilité et la propriété du programme.
+
+# Bilan du premier module : conseiller Valmont | 1
+
+Vendredi soir. Céleste pose trois questions sur la table, avec une boîte de chocolats. « Si vous répondez bien, vous pouvez en prendre. » Bastien regarde les chocolats, puis ses notes.
+
+## Dossier d’entraînement
+
+La Maison Valmont a 34 salariés et trois boutiques. Le stock est dans une feuille de calcul, sur l’ordinateur de Mirecourt. Les boutiques de Nancy et d’Épinal téléphonent pour savoir si un instrument est libre. L’atelier utilise des cartons. Le site affiche un catalogue sans disponibilité. La comptable ressaisit les contrats chaque vendredi. Yasmine gère seule quatre serveurs âgés de sept ans. Une sauvegarde est faite « quand on y pense ».
+
+?! Question 1. Présentez trois défauts du système d’information de Valmont. Pour chacun : la fonction ou la qualité touchée, le fait, la conséquence.
+> **Partage de l’information.** Le stock est sur un seul poste. Les autres boutiques téléphonent, attendent, et peuvent recevoir une réponse déjà fausse : des ventes sont perdues.
+> **Fraîcheur et exactitude.** Les réparations restent sur des cartons. Un instrument cassé est annoncé disponible : le client est déçu, comme l’élève du concours.
+> **Sécurité.** Il n’y a pas de sauvegarde régulière et les serveurs ont sept ans. Une panne ferait perdre les contrats, et la preuve des loyers dus.
+> On pouvait aussi citer la double saisie du vendredi, source d’erreurs et de temps perdu.
+
+?! Question 2. Yasmine propose un logiciel de location en ligne, à 85 € par mois et par boutique, avec quatre comptes compris. L’achat et l’installation sur un serveur interne coûteraient 14 000 €, puis 1 500 € par an. Comparez sur cinq ans et conseillez Céleste.
+> En ligne : 85 × 3 × 12 = 3 060 € par an, soit 15 300 € sur cinq ans.
+> Sur serveur interne : 14 000 + 5 × 1 500 = 21 500 €, sans compter un nouveau serveur ni le temps de Yasmine.
+> Le logiciel en ligne coûte moins cher et les trois boutiques y accèdent sans installation. Les mises à jour et les sauvegardes sont assurées par l’éditeur.
+> Il faut vérifier deux points avant de signer : la qualité de la connexion à Épinal, et la clause de réversibilité. Sous ces réserves, je conseille la solution en ligne.
+
+?! Question 3. Quels acteurs associer au projet ? Citez-en quatre et leur rôle.
+> Céleste, maîtrise d’ouvrage : elle décide, fixe le budget et accepte la livraison.
+> Orso et un vendeur de chaque boutique, utilisateurs clés : ils décrivent le travail réel et testent.
+> Mme Perrin, utilisatrice : elle précise les données utiles à la comptabilité.
+> L’éditeur, maîtrise d’œuvre : il paramètre le logiciel et reprend les données.
+> Yasmine, chef de projet : elle tient le calendrier et fait le lien entre tous.
+
+?! Question 4. Citez trois lignes à mettre absolument dans le cahier des charges, écrites de façon vérifiable.
+> « Un instrument scanné à l’entrée de l’atelier devient indisponible dans les trois boutiques en moins d’une minute. »
+> « Chaque nuit, les contrats du jour sont transmis au logiciel de comptabilité, sans ressaisie. »
+> « À la fin du contrat, toutes les données sont rendues dans un format ouvert, sous trente jours et sans frais. »
+
+## Dix phrases à savoir compléter
+
+| Début | Fin |
+| Une donnée devient une information grâce à… | son contexte |
+| Le système d’information contient le système informatique, plus… | les personnes et les règles |
+| Un éditeur vend un produit, une ESN vend… | des compétences |
+| Le DNS traduit un nom en… | adresse IP |
+| L’extranet est ouvert à… | des partenaires choisis |
+| En SaaS, le client garde la main sur… | ses données et ses réglages |
+| La recette est prononcée par… | la maîtrise d’ouvrage |
+| Un XML bien formé a une seule… | racine |
+| Un PDF simple n’est pas… | une facture électronique |
+| La sortie d’un contrat s’organise avec la clause de… | réversibilité |
+
+!retenir Un bon conseil suit trois pas : le constat dans le dossier, l’idée du cours, la décision pour cette entreprise.
+
+# Le tableau qui se contredit | 2
+
+Nancy, 16 heures. Bastien ouvre la feuille « LOCATIONS_v7_FINAL_bis ». Elle a une ligne par instrument loué, et sur chaque ligne tout est recopié : le client, sa ville, l’instrument, son loyer. L’École Saint-Luc y vit dans trois villes. « Elle voyage beaucoup », dit le vendeur.
+
+\`\`\`feuille
+titre La feuille LOCATIONS_v7_FINAL_bis
+| Contrat | Client | Ville | Instrument | Loyer |
+| 5 | École Saint-Luc | Nancy | Alto | 26 € |
+| 5 | Ecole St Luc | Nanci | Clarinette | 24 € |
+| 10 | École Dutilleux | Épinal | Alto | 28 € |
+| 10 | École Dutilleux | Épinal | Clarinette | 24 € |
+| 2 | Lambert Inès | Nancy | Violoncelle 4/4 | 45 € |
+\`\`\`
+
+## Le défaut a un nom : la redondance
+
+= Redondance : Répétition d’une même donnée à plusieurs endroits. Elle prend de la place et finit par créer des contradictions.
+
+Quatre problèmes en découlent. Les correcteurs les attendent.
+
+| Problème | Ce qui arrive dans la feuille |
+| À la **saisie** | On retape le nom et la ville à chaque ligne. Les fautes s’installent |
+| À la **modification** | L’école déménage : il faut changer toutes ses lignes, et l’on en oublie une |
+| À la **suppression** | On efface le contrat d’Inès, et l’on perd aussi son nom et sa ville |
+| À l’**ajout** | On achète un hautbois. Personne ne l’a loué : où l’écrire ? |
+
+Les trois derniers s’appellent des **anomalies de mise à jour**. Retenez une image : la feuille mélange des choses qui n’ont pas la même durée de vie. Un client existe avant son contrat, et après.
+
+## Les limites de la feuille partagée
+
+La redondance n’est pas la seule faiblesse.
+
+- **Un seul à la fois.** Deux vendeurs ouvrent le fichier, chacun enregistre sa version.
+- **Tout ou rien.** On ne peut pas montrer les loyers sans montrer les adresses.
+- **Aucun gardien.** Rien n’empêche de louer un instrument qui n’existe pas.
+- **Des questions difficiles.** « Quels clients n’ont rien loué cette année ? » demande une soirée.
+
+## La base et son gardien
+
+= Base de données : Ensemble structuré de données, enregistrées une seule fois et partagées entre plusieurs utilisateurs et applications.
+
+= Système de gestion de base de données (SGBD) : Logiciel qui crée la base, la protège et répond aux questions qu’on lui pose.
+
+Le SGBD fait cinq choses qu’une feuille ne fait pas : il **partage** entre plusieurs personnes à la fois, il **contrôle** chaque saisie, il gère les **droits**, il **sauvegarde**, et il répond à des **questions** écrites dans une langue simple, le SQL.
+
+!attention Le tableur n’est pas un ennemi. Il est parfait pour calculer, simuler, présenter. Il devient dangereux quand il sert de mémoire commune à une entreprise. Le module suivant lui est entièrement consacré.
+
+? L’École Saint-Luc change d’adresse. Vous corrigez deux lignes sur trois. Quel problème venez-vous de créer ?
++ Une anomalie de modification
+~ Une anomalie d’ajout
+~ Une panne du réseau
+> La même donnée a maintenant deux valeurs. Laquelle est la bonne ? Plus personne ne le sait.
+
+?! La feuille d’un club de sport contient : date, nom de l’adhérent, téléphone, activité, nom du professeur, salaire du professeur. Citez une anomalie de chaque type et un problème de confidentialité.
+> Modification : un professeur change de salaire, il faut corriger toutes les lignes où il apparaît.
+> Suppression : on efface le dernier adhérent de la zumba, et l’on perd le nom du professeur.
+> Ajout : un nouveau professeur sans élève n’a pas de ligne où aller.
+> Confidentialité : tout vendeur qui lit la feuille voit les salaires.
+
+!retenir Une donnée répétée finit par se contredire. La base de données écrit chaque fait une seule fois, à un seul endroit.
+
+# Tables, lignes et colonnes | 2
+
+Yasmine efface le tableau blanc. « On recommence. De quoi parle-t-on, chez nous ? » Orso répond : « D’instruments. » Bastien : « De clients. » Mme Perrin : « De contrats. » « Voilà. Trois sujets, trois tables. »
+
+## Le vocabulaire du modèle relationnel
+
+| Mot courant | Mot de l’examen | Exemple |
+| Table | Relation | INSTRUMENT |
+| Ligne | Tuple, ou enregistrement | Le violon 4/4, avec toutes ses valeurs |
+| Colonne | Attribut, ou champ | \`loyer\` |
+| Valeurs permises | Domaine | Un nombre positif |
+| Liste des tables et des liens | Schéma relationnel | La page que l’on vous donne à l’examen |
+
+La règle d’or : **une table, un sujet**. INSTRUMENT parle d’instruments. Si une colonne parle d’autre chose, elle est dans la mauvaise table.
+
+## Une ligne, une chose. Une colonne, une qualité
+
+\`\`\`sql
+SELECT idInstrument, libelle, valeur, loyer
+FROM INSTRUMENT
+WHERE idBoutique = 2;
+\`\`\`
+| idInstrument | libelle | valeur | loyer |
+| 3 | Alto | 1100 | 26 |
+| 5 | Violoncelle 3/4 | 1900 | 38 |
+| 7 | Flûte traversière | 780 | 20 |
+| 8 | Clarinette | 950 | 24 |
+
+Voici les instruments de Nancy. Chaque ligne est un instrument réel, que l’on peut toucher. Chaque colonne répond à une seule question.
+
+!exemple [Deux altos ?] Si Valmont achète un second alto identique, il aura sa propre ligne et son propre numéro. La table décrit des objets, pas des modèles. Pour décrire des modèles, il faudrait une table MODELE.
+
+## Choisir le bon type
+
+Chaque colonne a un **type**. Il protège la base : on ne pourra pas écrire « demain » dans une colonne de dates.
+
+| Type | Pour quoi ? | Exemples |
+| Entier | Compter, numéroter | \`idClient\`, \`mois\` |
+| Décimal | Montants, mesures | \`loyer\`, \`cout\` |
+| Texte | Noms, libellés, codes | \`ville\`, \`libelle\` |
+| Date | Jours | \`dateDebut\` |
+| Booléen | Oui ou non | \`assure\` |
+
+!attention Un numéro de téléphone, un code postal et un numéro de compte sont des **textes**. On ne les additionne jamais, et ils commencent souvent par un zéro qu’un type numérique effacerait : \`06…\` deviendrait \`6…\`.
+
+## Le vide n’est pas zéro
+
+Une case peut être vide. En base de données, le vide s’appelle **NULL**. Il veut dire « on ne sait pas » ou « cela ne s’applique pas ». Théo Moreau n’a pas donné de courriel : sa case vaut NULL. Un coût de 0 € veut dire « réparation gratuite ». Un coût NULL veut dire « pas encore connu ». Ce n’est pas la même histoire.
+
+? Quel type pour la colonne \`codePostal\` ?
++ Texte
+~ Entier
+~ Décimal
+> Épinal est en 88000, mais Bourg-en-Bresse en 01000. Un entier perdrait le zéro.
+
+?! Une salle de musique veut enregistrer ses concerts : titre, date, heure, prix de la place, complet ou non, numéro de licence du spectacle. Donnez le type de chaque colonne et dites laquelle peut rester vide.
+> Titre : texte. Date : date. Heure : heure. Prix : décimal. Complet : booléen. Numéro de licence : texte.
+> Le prix peut rester vide tant qu’il n’est pas décidé. Il ne faut pas mettre 0, qui voudrait dire « gratuit ».
+
+!retenir Une table, un sujet. Une ligne, une chose. Une colonne, une qualité, avec un type. Et NULL veut dire « inconnu », jamais zéro.
+
+# Les clés, cartes d’identité des lignes | 2
+
+« J’ai réparé le violon de Moreau », dit Orso. « Lequel ? » demande Yasmine. Il y a trois Moreau, et le premier loue deux violons. Orso réfléchit. « Celui qui sent la lavande. » Ce n’est pas une clé primaire.
+
+## La clé primaire
+
+= Clé primaire : Colonne, ou groupe de colonnes, qui désigne une ligne et une seule dans une table.
+
+Elle a trois qualités obligatoires.
+
+1. **Unique** : deux lignes n’ont jamais la même.
+2. **Toujours remplie** : jamais NULL.
+3. **Stable** : elle ne change pas au cours de la vie de la ligne.
+
+Passons des candidats devant le jury.
+
+| Candidat pour CLIENT | Unique ? | Toujours remplie ? | Stable ? | Verdict |
+| Le nom | Non | Oui | Non, il peut changer | Refusé |
+| Le courriel | Oui | Non, Théo n’en a pas | Non | Refusé |
+| Le téléphone | Non, une famille le partage | Non | Non | Refusé |
+| Un numéro créé pour cela | Oui | Oui | Oui | Accepté |
+
+Un numéro **sans signification** est le meilleur choix. Méfiez-vous des codes intelligents, comme « VIO-NAN-2024 ». Le jour où le violon part à Épinal, le code ment.
+
+## La clé étrangère
+
+= Clé étrangère : Colonne qui reprend la valeur d’une clé primaire d’une autre table, pour relier les deux lignes.
+
+Dans CONTRAT, la colonne \`idClient\` contient 3. Elle renvoie à la ligne 3 de CLIENT, l’Orchestre des Ballons. On n’écrit pas son nom. On écrit où le trouver.
+
+\`\`\`schema
+titre Un contrat renvoie à son client
+CLIENT (_idClient, nom, type, ville, courriel)
+CONTRAT (_idContrat, dateDebut, dateFin, #idClient > CLIENT)
+\`\`\`
+
+La clé primaire est **soulignée**. La clé étrangère porte un **#**. Vous écrirez exactement cela sur votre copie.
+
+## De quel côté mettre la clé étrangère ?
+
+C’est la question qui fait perdre le plus de points, et elle a une réponse simple. **Du côté qui n’a qu’un seul partenaire.**
+
+- Un contrat a **un seul** client. Un client a **plusieurs** contrats. La clé étrangère va dans CONTRAT.
+- Un instrument est dans **une seule** boutique. Une boutique a **plusieurs** instruments. La clé étrangère va dans INSTRUMENT.
+
+Essayez le contraire : dans CLIENT, il faudrait une colonne \`contrat1\`, \`contrat2\`, \`contrat3\`… Combien en prévoir ? Le problème saute aux yeux.
+
+## La clé en deux morceaux
+
+Un contrat peut porter sur plusieurs instruments. Un instrument, au fil des mois, passe dans plusieurs contrats. Il y a **plusieurs des deux côtés**. Il faut une table au milieu : LOUER.
+
+\`\`\`schema
+titre Une table de liaison entre CONTRAT et INSTRUMENT
+CONTRAT (_idContrat, dateDebut, dateFin, #idClient > CLIENT)
+INSTRUMENT (_idInstrument, libelle, valeur, loyer)
+LOUER (_#idContrat > CONTRAT, _#idInstrument > INSTRUMENT, mois)
+ailleurs CLIENT
+\`\`\`
+
+Sa clé primaire est le **couple** (\`idContrat\`, \`idInstrument\`). Chaque morceau est aussi une clé étrangère. La colonne \`mois\` donne la durée prévue : elle dépend des deux, car le violon du contrat 1 et celui du contrat 9 n’ont pas la même durée.
+
+? Dans LOUER, peut-on écrire deux fois la ligne (1, 7) ?
++ Non, le couple est la clé primaire
+~ Oui, si la durée est différente
+~ Oui, si la date change
+> La clé doit rester unique. Pour louer le même instrument plus tard, on crée un nouveau contrat.
+
+?! Donnez la clé primaire de chaque table : 1. ELEVE (numéro d’élève, nom, date de naissance). 2. NOTER (numéro d’élève, code de l’épreuve, note). 3. EMPRUNTER (numéro d’adhérent, numéro de partition, date de sortie, date de retour), sachant qu’un adhérent peut emprunter la même partition plusieurs fois.
+> 1. Le numéro d’élève.
+> 2. Le couple (numéro d’élève, code de l’épreuve) : une note par élève et par épreuve.
+> 3. Le triplet (numéro d’adhérent, numéro de partition, date de sortie). Sans la date, le deuxième emprunt serait refusé.
+
+!retenir La clé étrangère va du côté qui n’a qu’un partenaire. S’il y en a plusieurs des deux côtés, on crée une table de liaison.
+
+# Lire le schéma de la Maison Valmont | 2
+
+Yasmine punaise une grande feuille au mur. Huit rectangles, des flèches. Céleste recule d’un pas. « On dirait une partition. » « C’en est une, dit Yasmine. Je vais vous apprendre à la déchiffrer. »
+
+## La partition complète
+
+\`\`\`schema
+titre La base de la Maison Valmont
+BOUTIQUE (_idBoutique, ville)
+FAMILLE (_idFamille, nom)
+INSTRUMENT (_idInstrument, libelle, valeur, loyer, #idFamille > FAMILLE, #idBoutique > BOUTIQUE)
+CLIENT (_idClient, nom, type, ville, courriel)
+CONTRAT (_idContrat, dateDebut, dateFin, #idClient > CLIENT)
+LOUER (_#idContrat > CONTRAT, _#idInstrument > INSTRUMENT, mois)
+LUTHIER (_idLuthier, nom)
+REPARATION (_idReparation, dateEntree, dateRetour, motif, cout, #idInstrument > INSTRUMENT, #idLuthier > LUTHIER)
+\`\`\`
+
+Gardez cette page sous les yeux. Toutes les requêtes du module l’utilisent.
+
+| Colonne | Ce qu’elle contient |
+| \`valeur\` | Prix de remplacement de l’instrument, en euros |
+| \`loyer\` | Loyer d’un mois, en euros |
+| \`type\` | Particulier, École ou Orchestre |
+| \`dateFin\` | Fin prévue du contrat. NULL si aucune date n’est fixée |
+| \`mois\` | Nombre de mois de location |
+| \`dateRetour\` | Jour où l’instrument quitte l’atelier. NULL s’il y est encore |
+
+Pour travailler à la main, la base du livre est petite : 14 instruments, 8 clients, 10 contrats, 8 réparations.
+
+## Traduire une flèche en deux phrases
+
+Chaque flèche se lit dans les deux sens.
+
+| Clé étrangère | Dans un sens | Dans l’autre |
+| \`idBoutique\` dans INSTRUMENT | Un instrument est dans une seule boutique | Une boutique a plusieurs instruments, ou aucun |
+| \`idClient\` dans CONTRAT | Un contrat a un seul client | Un client a plusieurs contrats, ou aucun |
+| \`idLuthier\` dans REPARATION | Une réparation est faite par un seul luthier | Un luthier fait plusieurs réparations |
+
+## Les questions pièges des sujets
+
+Les sujets posent souvent des questions du type : « Le schéma permet-il de… ? Justifiez. » La réponse se trouve dans les clés, jamais dans le bon sens.
+
+- **« Un contrat peut-il porter sur deux instruments ? »** Oui. La clé de LOUER est le couple (\`idContrat\`, \`idInstrument\`) : le même contrat peut revenir avec un autre instrument.
+- **« Peut-on confier une réparation à deux luthiers ? »** Non. \`idLuthier\` est une clé étrangère simple dans REPARATION : il n’y a qu’une place.
+- **« Un instrument peut-il être réparé deux fois par le même luthier ? »** Oui. La clé de REPARATION est \`idReparation\`. Rien n’empêche deux lignes avec le même instrument et le même luthier.
+- **« Connaît-on le vendeur qui a signé le contrat ? »** Non. Aucune table ne parle des vendeurs.
+
+!exemple [La phrase qui rapporte les points] « Non. Dans REPARATION, \`idLuthier\` est une clé étrangère qui ne fait pas partie de la clé primaire. À une réparation correspond donc un seul luthier. » Trois éléments : la réponse, la clé nommée, la conclusion.
+
+?! À l’aide du schéma, répondez et justifiez. 1. Un client peut-il louer un instrument de Nancy et un d’Épinal dans le même contrat ? 2. Sait-on combien de mois un instrument a passé à l’atelier ? 3. Un même instrument peut-il appartenir à deux familles ? 4. Peut-on retrouver la ville où un client a loué ?
+> 1. Oui. La boutique est liée à l’instrument, pas au contrat. Rien n’impose que tous les instruments d’un contrat viennent de la même boutique.
+> 2. On peut le calculer : REPARATION contient \`dateEntree\` et \`dateRetour\`. La durée n’est pas enregistrée, elle se déduit.
+> 3. Non. \`idFamille\` est une clé étrangère simple dans INSTRUMENT.
+> 4. Oui, indirectement : client, contrat, louer, instrument, boutique. On obtient la boutique à laquelle l’instrument est rattaché.
+
+? Quelle table permettrait de savoir que la harpe n’est louée que deux mois par an ?
++ LOUER
+~ INSTRUMENT
+~ REPARATION
+> La durée \`mois\` est dans LOUER. INSTRUMENT décrit l’objet, pas son histoire.
+
+!retenir Pour répondre à une question sur un schéma : oui ou non, la clé qui le prouve, la conclusion en français.
+
+# Qui détermine qui ? | 2
+
+Jeu du vendredi. Yasmine donne un indice, Bastien doit trouver la réponse. « Client numéro 4 ? » « Moreau Théo ! » « Ville : Nancy ? » « Euh… Inès ? Saint-Luc ? Lina ? » « Tu vois. Le numéro mène à une personne. La ville mène à un embouteillage. »
+
+## La dépendance fonctionnelle
+
+= Dépendance fonctionnelle : Lien noté A → B. Pour chaque valeur de A, il existe une seule valeur de B. On dit que A détermine B.
+
+| Dépendance | Vraie ? | Pourquoi ? |
+| \`idClient\` → \`ville\` | Oui | Un client a une seule ville dans la table |
+| \`ville\` → \`idClient\` | Non | Trois clients habitent à Nancy |
+| \`idInstrument\` → \`loyer\` | Oui | Un instrument a un seul loyer |
+| (\`idContrat\`, \`idInstrument\`) → \`mois\` | Oui | Il faut les deux pour connaître la durée |
+| \`idContrat\` → \`mois\` | Non | Un contrat peut avoir plusieurs instruments, et donc plusieurs durées |
+
+La flèche a un sens. La lire à l’envers est l’erreur la plus fréquente.
+
+## Trouver les dépendances à partir du français
+
+Un sujet donne rarement des flèches. Il donne des phrases. Traduisez-les.
+
+| Phrase du dossier | Dépendance |
+| « Chaque réparation est confiée à un luthier. » | \`idReparation\` → \`idLuthier\` |
+| « Le loyer dépend de l’instrument et de la saison. » | (\`idInstrument\`, \`idSaison\`) → \`loyer\` |
+| « Un client peut avoir plusieurs numéros de téléphone. » | \`idClient\` ne détermine pas \`telephone\` |
+| « Une boutique n’a qu’un responsable. » | \`idBoutique\` → \`idResponsable\` |
+
+Les mots qui comptent : **un seul, chaque, unique, dépend de**. Le mot **plusieurs** annonce au contraire qu’il n’y a pas de dépendance dans ce sens.
+
+!attention Une dépendance est une **règle de gestion**, pas une coïncidence. Dans la base du livre, chaque loyer est différent sauf un ou deux. Cela ne veut pas dire que le loyer détermine l’instrument. Demain, un autre violon coûtera aussi 22 €.
+
+## De la dépendance à la clé
+
+La clé primaire d’une table est la source d’où partent toutes les flèches. Pour la trouver, on cherche la plus petite réunion de colonnes qui détermine **tout le reste**.
+
+!exemple [L’atelier du samedi] Valmont ouvre des cours. Colonnes : \`idProf\`, \`idSalle\`, \`creneau\`, \`niveau\`. Règles : un professeur n’est qu’à un endroit par créneau, et une salle n’accueille qu’un cours par créneau. Alors (\`idProf\`, \`creneau\`) → \`idSalle\`, \`niveau\`. Et (\`idSalle\`, \`creneau\`) → \`idProf\`, \`niveau\`. Deux clés sont possibles. On en choisit une.
+
+?! Voici les règles d’un loueur de vélos. « Chaque vélo a un modèle. Le modèle fixe le prix à l’heure. Une location concerne un seul vélo et un seul client, à une date et une heure données. » Écrivez quatre dépendances fonctionnelles, puis dites si \`idVelo\` → \`prixHeure\`.
+> \`idVelo\` → \`idModele\`. \`idModele\` → \`prixHeure\`. \`idLocation\` → \`idVelo\`. \`idLocation\` → \`idClient\`, \`dateHeure\`.
+> Oui, \`idVelo\` → \`prixHeure\`, mais **en passant par** \`idModele\`. C’est une dépendance indirecte, dite transitive. Le chapitre sur la troisième forme normale lui réserve un sort.
+
+? Que signifie A → B ?
++ Quand je connais A, je connais une seule valeur de B
+~ Quand je connais B, je connais une seule valeur de A
+~ A et B ont la même valeur
+> La flèche part de ce que l’on connaît et arrive à ce que l’on trouve.
+
+!retenir A → B se lit : « A donne un seul B ». Les dépendances viennent des règles de l’entreprise, pas des exemples du jour.
+
+# Une valeur par case, et toute la clé | 2
+
+Bastien est fier de sa première table. Dans la colonne « instruments », il a écrit : « violon 4/4, violon 1/2, flûte ». « Combien de flûtes avons-nous louées ? » demande Yasmine. Bastien commence à compter avec le doigt. Elle attend. Il comprend.
+
+## Pourquoi normaliser ?
+
+= Normalisation : Méthode qui range les colonnes dans les bonnes tables pour supprimer les redondances, en vérifiant une suite de règles appelées formes normales.
+
+Le programme en demande trois. Elles se contrôlent **dans l’ordre**. Une table en troisième forme normale respecte aussi les deux premières.
+
+%flux Les trois contrôles : Première forme normale > Deuxième forme normale > Troisième forme normale
+
+## Première forme normale (1FN) : une valeur par case
+
+= Première forme normale : Une table est en 1FN si elle a une clé primaire et si chaque case contient une seule valeur, que l’on ne découpe pas.
+
+La table de Bastien ne l’est pas.
+
+| idContrat | client | instruments |
+| 1 | École Dutilleux | violon 4/4, violon 1/2, flûte |
+| 2 | Lambert Inès | violoncelle 4/4 |
+
+On corrige : **une ligne par instrument**. La clé devient (\`idContrat\`, \`idInstrument\`).
+
+| idContrat | idInstrument | libelle | mois |
+| 1 | 1 | Violon 4/4 | 10 |
+| 1 | 2 | Violon 1/2 | 10 |
+| 1 | 7 | Flûte traversière | 10 |
+| 2 | 4 | Violoncelle 4/4 | 6 |
+
+!attention Créer des colonnes \`instrument1\`, \`instrument2\`, \`instrument3\` ne résout rien. C’est la même liste, couchée sur le côté. Que ferez-vous du quatrième instrument ?
+
+Une **adresse complète** dans une seule case pose la même question. Si l’entreprise cherche parfois par ville, il faut la découper en rue, code postal et ville. Si elle ne fait qu’imprimer des enveloppes, elle peut rester entière. Tout dépend de l’usage.
+
+## Deuxième forme normale (2FN) : toute la clé
+
+= Deuxième forme normale : Une table est en 2FN si elle est en 1FN et si chaque colonne hors clé dépend de toute la clé, et non d’une partie seulement.
+
+Regardez la table ci-dessus. Sa clé a deux morceaux. Interrogeons chaque colonne.
+
+- \`mois\` dépend de quoi ? Du contrat **et** de l’instrument. Toute la clé. Très bien.
+- \`libelle\` dépend de quoi ? De l’instrument **seul**. Un morceau de la clé. Voilà l’intrus.
+
+Conséquence visible : « Violon 4/4 » sera recopié à chaque location. On sort l’intrus et on l’installe chez lui.
+
+\`\`\`schema
+titre Après correction : la deuxième forme normale est respectée
+INSTRUMENT (_idInstrument, libelle)
+LOUER (_idContrat, _#idInstrument > INSTRUMENT, mois)
+\`\`\`
+
+!retenir [Le raccourci] Une table en 1FN dont la clé a **une seule** colonne est toujours en 2FN. Il n’y a pas de « morceau » de clé. Dites-le dans votre copie : cela suffit comme justification.
+
+## La méthode pour corriger
+
+1. J’écris la dépendance fautive : \`idInstrument\` → \`libelle\`.
+2. Je crée une table avec le côté gauche comme clé : INSTRUMENT (\`idInstrument\`, \`libelle\`).
+3. Je retire le côté droit de l’ancienne table.
+4. Je laisse le côté gauche dans l’ancienne table : il devient clé étrangère.
+
+?! LIGNE_FACTURE (**numFacture, refProduit**, quantite, designation, prixCatalogue, dateFacture). La clé primaire est le couple en gras. Cette table est-elle en 2FN ? Corrigez-la.
+> Non. \`designation\` et \`prixCatalogue\` dépendent de \`refProduit\` seul. \`dateFacture\` dépend de \`numFacture\` seul. Seule \`quantite\` dépend de toute la clé.
+> \`\`\`schema
+> titre Trois tables au lieu d’une
+> FACTURE (_numFacture, dateFacture)
+> PRODUIT (_refProduit, designation, prixCatalogue)
+> LIGNE_FACTURE (_#numFacture > FACTURE, _#refProduit > PRODUIT, quantite)
+> \`\`\`
+
+? CLIENT a pour clé primaire \`idClient\`, et une seule valeur par case. Peut-elle ne pas être en 2FN ?
++ Non, la clé n’a qu’une colonne
+~ Oui, si elle a plus de cinq colonnes
+~ Oui, si elle contient des NULL
+> Pas de morceau de clé, donc pas de dépendance partielle.
+
+!retenir 1FN : une valeur par case et une clé. 2FN : chaque colonne dépend de toute la clé.
+
+# Rien que la clé | 2
+
+« Cette fois, c’est parfait », annonce Bastien. Yasmine lit : INSTRUMENT (idInstrument, libelle, idBoutique, villeBoutique, telBoutique). Elle prend son feutre rouge, l’air navré. « La boutique d’Épinal change de téléphone. Combien de lignes à corriger ? » « … Six cents. »
+
+## Troisième forme normale (3FN)
+
+= Troisième forme normale : Une table est en 3FN si elle est en 2FN et si aucune colonne hors clé ne dépend d’une autre colonne hors clé.
+
+\`idInstrument\` → \`idBoutique\` → \`telBoutique\`. Le téléphone dépend bien de la clé, mais **en passant par** \`idBoutique\`. C’est une **dépendance transitive**. Il n’a rien à faire là.
+
+\`\`\`schema
+titre Le téléphone rentre chez lui
+BOUTIQUE (_idBoutique, ville, telephone)
+INSTRUMENT (_idInstrument, libelle, #idBoutique > BOUTIQUE)
+\`\`\`
+
+Une ligne à corriger, au lieu de six cents.
+
+## La phrase magique
+
+Chaque colonne doit dépendre de **la clé, de toute la clé, et de rien d’autre que la clé**.
+
+| Morceau de phrase | Forme | Question à poser |
+| La clé | 1FN | Y a-t-il une clé, et une seule valeur par case ? |
+| Toute la clé | 2FN | Dépend-elle d’un morceau seulement ? |
+| Rien que la clé | 3FN | Passe-t-elle par une autre colonne ? |
+
+## Rédiger la justification
+
+%flux Quatre phrases, toujours les mêmes : La table est en 1FN car… > Elle est en 2FN car… > Elle n’est pas en 3FN car A → B → C > Je sors B et C dans une nouvelle table
+
+!exemple [Une copie complète] « CONTRAT (**idContrat**, dateDebut, idClient, nomClient). La table est en 1FN : elle a une clé et chaque case contient une seule valeur. Elle est en 2FN : sa clé a une seule colonne. Elle n’est pas en 3FN : \`idContrat\` → \`idClient\` et \`idClient\` → \`nomClient\`. Le nom est répété à chaque contrat. Je crée CLIENT (**idClient**, nomClient) et je garde #idClient dans CONTRAT. »
+
+## Et les colonnes calculées ?
+
+Faut-il enregistrer le montant total d’un contrat ? Il se calcule à partir des loyers et des durées. L’enregistrer crée une redondance : si une durée change, le total devient faux. En principe, **on ne stocke pas ce qui se calcule**.
+
+Il existe une exception importante pour un gestionnaire. Le loyer de l’alto passe de 26 € à 28 € en janvier. Le contrat signé en novembre doit garder 26 €. Le loyer **au moment du contrat** n’est donc pas une copie : c’est une autre donnée. Dans une vraie base, on ajouterait \`loyerApplique\` dans LOUER. Une facture ne doit jamais changer après coup.
+
+?! Normalisez COURS (**idCours**, date, idProf, nomProf, telProf, idSalle, nomSalle, capacite, prix) en 3FN. Justifiez brièvement.
+> 1FN : une clé, une valeur par case. 2FN : la clé a une seule colonne.
+> Pas en 3FN. \`idProf\` → \`nomProf\`, \`telProf\`. Et \`idSalle\` → \`nomSalle\`, \`capacite\`.
+> \`\`\`schema
+> titre Les cours, en troisième forme normale
+> PROF (_idProf, nomProf, telProf)
+> SALLE (_idSalle, nomSalle, capacite)
+> COURS (_idCours, date, prix, #idProf > PROF, #idSalle > SALLE)
+> \`\`\`
+
+?! PARTICIPER (**idConcert, idMusicien**, instrumentJoue, cachet, nomMusicien, idSalle). Quelle forme normale est atteinte ? Corrigez.
+> 1FN : oui. 2FN : non. \`nomMusicien\` dépend de \`idMusicien\` seul, et \`idSalle\` dépend de \`idConcert\` seul.
+> \`\`\`schema
+> titre Le concert et ses musiciens
+> CONCERT (_idConcert, #idSalle > SALLE)
+> SALLE (_idSalle, nomSalle)
+> MUSICIEN (_idMusicien, nomMusicien)
+> PARTICIPER (_#idConcert > CONCERT, _#idMusicien > MUSICIEN, instrumentJoue, cachet)
+> \`\`\`
+> \`instrumentJoue\` et \`cachet\` restent : ils changent d’un concert à l’autre pour le même musicien.
+
+? Quelle table est en 3FN ?
++ REPARATION (idReparation, dateEntree, cout, idLuthier)
+~ REPARATION (idReparation, cout, idLuthier, nomLuthier)
+~ REPARATION (idReparation, luthiers) avec « Baldi, Nguyen » dans une case
+> La deuxième a une dépendance transitive. La troisième n’est même pas en 1FN.
+
+!retenir La clé, toute la clé, rien que la clé. Nommez toujours la dépendance en cause, avec ses flèches.
+
+# Faire grandir la base | 2
+
+Céleste a passé un bon week-end. Mauvaise nouvelle pour Yasmine : elle a eu des idées. « Je veux garder les photos des réparations. Je veux savoir quel vendeur signe. Et je veux prêter des accessoires. » Le schéma doit grandir, sans casser ce qui marche.
+
+## Quatre questions, dans cet ordre
+
+1. **Est-ce un nouveau sujet ?** Une chose que l’on veut décrire à part demande une nouvelle table. Une simple qualité demande une nouvelle colonne.
+2. **Combien de chaque côté ?** On écrit les deux phrases : « Un A a… B », « Un B a… A ».
+3. **Où va la clé étrangère ?** Du côté qui n’a qu’un partenaire. Sinon, table de liaison.
+4. **Y a-t-il des données sur le lien ?** Une quantité, une date, une note : elles vont dans la table de liaison.
+
+## Demande 1 : les photos
+
+Une réparation a plusieurs photos. Une photo montre une seule réparation. La clé étrangère va dans PHOTO.
+
+## Demande 2 : le vendeur
+
+Un contrat est signé par un vendeur. Un vendeur signe plusieurs contrats. Il faut une table VENDEUR, et une clé étrangère dans CONTRAT. Le vendeur travaille dans une boutique : encore une clé étrangère.
+
+## Demande 3 : les accessoires
+
+Un contrat peut contenir plusieurs accessoires : un pupitre, deux archets. Un même modèle d’accessoire figure dans plusieurs contrats. Plusieurs des deux côtés : table de liaison, avec une **quantité** sur le lien.
+
+\`\`\`schema
+titre Le schéma après les trois demandes
+ailleurs INSTRUMENT, LUTHIER, CLIENT, BOUTIQUE
+REPARATION (_idReparation, dateEntree, dateRetour, motif, cout, #idInstrument > INSTRUMENT, #idLuthier > LUTHIER)
+PHOTO (_idPhoto, fichier, datePrise, #idReparation > REPARATION)
+VENDEUR (_idVendeur, nom, #idBoutique > BOUTIQUE)
+CONTRAT (_idContrat, dateDebut, dateFin, #idClient > CLIENT, #idVendeur > VENDEUR)
+ACCESSOIRE (_idAccessoire, libelle, prix)
+FOURNIR (_#idContrat > CONTRAT, _#idAccessoire > ACCESSOIRE, quantite)
+\`\`\`
+
+!attention Réécrivez **seulement** les tables nouvelles ou modifiées. Ici, INSTRUMENT, CLIENT et LOUER ne bougent pas. Recopier tout le schéma fait perdre du temps et des points, car une faute s’y glisse souvent.
+
+## Colonne ou table ?
+
+| Demande | Réponse | Raison |
+| Garder l’année de fabrication | Une colonne dans INSTRUMENT | Une seule valeur par instrument |
+| Savoir si l’instrument est assuré | Une colonne oui ou non | Une seule valeur |
+| Garder tous les propriétaires passés d’un violon | Une table | Plusieurs valeurs par instrument |
+| Garder l’assureur, son téléphone, son contrat | Une table ASSUREUR | Un nouveau sujet, avec ses propres qualités |
+
+?! La Maison Valmont propose des ateliers d’entretien. Un atelier a un titre, une date et un nombre de places. Il est animé par un seul luthier. Les clients s’inscrivent, et l’on note s’ils sont venus. Complétez le schéma et justifiez chaque clé étrangère.
+> \`\`\`schema
+> titre Les ateliers d’entretien
+> ailleurs LUTHIER, CLIENT
+> ATELIER (_idAtelier, titre, dateAtelier, places, #idLuthier > LUTHIER)
+> INSCRIRE (_#idClient > CLIENT, _#idAtelier > ATELIER, present)
+> \`\`\`
+> ATELIER : un atelier a un seul luthier, la clé étrangère va donc dans ATELIER.
+> INSCRIRE : un client suit plusieurs ateliers et un atelier reçoit plusieurs clients. Il faut une table de liaison. La présence dépend du couple.
+
+? Un orchestre a un seul chef. Un chef peut diriger plusieurs orchestres. Où va la clé étrangère ?
++ Dans ORCHESTRE
+~ Dans CHEF
+~ Dans une table de liaison
+> L’orchestre n’a qu’un partenaire : c’est chez lui que la place existe une seule fois.
+
+!retenir Nouveau sujet : nouvelle table. Nouvelle qualité : nouvelle colonne. Et l’on réécrit seulement ce qui change.
+
+# Les demandes difficiles : historiques et liens doubles | 2
+
+« Et si le violon change de boutique ? » demande Orso. « On change \`idBoutique\` », répond Bastien. « Et comment sais-tu où il était en septembre ? » Silence. La base vient d’oublier son passé.
+
+## Garder l’histoire
+
+Tant que l’on veut seulement la situation **actuelle**, une clé étrangère suffit. Dès que l’on veut le **passé**, il faut une table, avec des dates.
+
+\`\`\`schema
+titre Savoir où était chaque instrument, et quand
+ailleurs INSTRUMENT, BOUTIQUE
+SEJOURNER (_#idInstrument > INSTRUMENT, _dateArrivee, dateDepart, #idBoutique > BOUTIQUE)
+\`\`\`
+
+Pourquoi \`idBoutique\` n’est-il pas dans la clé ? Parce que l’instrument et la date d’arrivée suffisent : (\`idInstrument\`, \`dateArrivee\`) → \`idBoutique\`. Un instrument n’arrive que dans une boutique à la fois.
+
+Et \`dateDepart\` ? Elle vaut NULL tant que l’instrument est encore là. C’est une façon simple de trouver sa place actuelle.
+
+## Quand une date entre dans la clé
+
+| Situation | Clé primaire |
+| Un client note un instrument une seule fois | (\`idClient\`, \`idInstrument\`) |
+| Un client peut noter le même instrument chaque année | (\`idClient\`, \`idInstrument\`, \`annee\`) |
+| Un instrument a un loyer par saison | (\`idInstrument\`, \`idSaison\`) |
+
+**La question à se poser** : le même couple peut-il revenir ? Si oui, il faut un troisième élément, le plus souvent une date.
+
+!attention Une date seule n’est pas toujours une table. Certains schémas contiennent une table DATE, d’autres écrivent la date directement dans la clé. Les deux sont admis. Suivez l’usage du sujet.
+
+## Un prix qui dépend de deux choses
+
+Céleste veut un loyer selon la durée : court, moyen, long. Le loyer ne dépend plus de l’instrument seul. Il **quitte** INSTRUMENT.
+
+\`\`\`schema
+titre Un loyer par instrument et par formule
+ailleurs FAMILLE, BOUTIQUE
+FORMULE (_idFormule, libelle, moisMin, moisMax)
+INSTRUMENT (_idInstrument, libelle, valeur, #idFamille > FAMILLE, #idBoutique > BOUTIQUE)
+TARIFER (_#idInstrument > INSTRUMENT, _#idFormule > FORMULE, loyer)
+\`\`\`
+
+Oublier de retirer \`loyer\` d’INSTRUMENT est une faute classique. La donnée existerait à deux endroits.
+
+## Deux liens entre les mêmes tables
+
+Un contrat peut avoir un client qui **loue** et un client qui **paie**, comme une mairie pour son école. Deux clés étrangères vers la même table, avec deux noms différents.
+
+\`\`\`schema
+titre Celui qui loue et celui qui paie
+CLIENT (_idClient, nom, type, ville, courriel)
+CONTRAT (_idContrat, dateDebut, dateFin, #idLocataire > CLIENT, #idPayeur > CLIENT)
+\`\`\`
+
+## Un lien d’une table avec elle-même
+
+Certains vendeurs ont un responsable, qui est lui-même un vendeur. La clé étrangère désigne une autre ligne **de la même table**.
+
+\`\`\`schema
+titre Un vendeur peut avoir un responsable, vendeur lui aussi
+VENDEUR (_idVendeur, nom, #idResponsable > VENDEUR)
+\`\`\`
+
+Pour la responsable de tous, \`idResponsable\` vaut NULL.
+
+?! Valmont veut suivre les diplômes de ses luthiers. Un diplôme a un intitulé et un organisme. Un luthier peut avoir plusieurs diplômes, chacun obtenu à une date. Certains diplômes doivent être repassés tous les cinq ans : on veut garder toutes les dates. Écrivez les tables.
+> \`\`\`schema
+> titre Les diplômes des luthiers
+> ailleurs LUTHIER
+> DIPLOME (_idDiplome, intitule, organisme)
+> OBTENIR (_#idLuthier > LUTHIER, _#idDiplome > DIPLOME, _dateObtention)
+> \`\`\`
+> Plusieurs des deux côtés : il faut une table de liaison. La date entre dans la clé, car le même luthier peut repasser le même diplôme.
+
+? Un adhérent emprunte une partition, la rend, puis la reprend l’année suivante. Quelle clé convient pour EMPRUNTER ?
++ (\`idAdherent\`, \`idPartition\`, \`dateSortie\`)
+~ (\`idAdherent\`, \`idPartition\`)
+~ \`idPartition\` seul
+> Sans la date, le deuxième emprunt serait refusé comme doublon.
+
+!retenir Le présent tient dans une colonne, le passé demande une table et une date. Si le même couple peut revenir, la date entre dans la clé.
+
+# Votre première phrase en SQL | 2
+
+« Tu parles à la machine ? » demande Orso. « En anglais de cuisine, répond Bastien. Je lui dis : sélectionne le nom, dans la table des clients, où la ville est Nancy. » Orso se penche. L’écran répond. Trois noms. « Elle est polie, au moins. »
+
+= SQL : Langage standard pour interroger et modifier une base de données relationnelle. En anglais : Structured Query Language.
+
+= Requête : Phrase écrite en SQL, qui pose une question à la base ou lui donne un ordre.
+
+## Trois mots suffisent
+
+\`\`\`sql
+SELECT nom, type
+FROM CLIENT
+WHERE ville = 'Nancy';
+\`\`\`
+| nom | type |
+| Lambert Inès | Particulier |
+| École Saint-Luc | École |
+| Haddad Lina | Particulier |
+
+| Mot | Il répond à la question |
+| \`SELECT\` | Quelles **colonnes** ? |
+| \`FROM\` | Dans quelle **table** ? |
+| \`WHERE\` | Quelles **lignes** ? |
+
+\`SELECT\` découpe la table dans un sens, \`WHERE\` dans l’autre. Les savants parlent de **projection** pour les colonnes et de **sélection**, ou restriction, pour les lignes.
+
+## Règles d’écriture
+
+- Un **texte** se met entre apostrophes droites : \`'Nancy'\`.
+- Un **nombre** s’écrit nu, avec un point pour les décimales : \`22.5\`.
+- Une **date** se met entre apostrophes, année d’abord : \`'2027-01-08'\`.
+- Les mots du langage peuvent être en majuscules ou en minuscules. On écrit les mots-clés en majuscules pour mieux lire.
+- Le point-virgule termine la phrase.
+
+\`SELECT *\` affiche toutes les colonnes. C’est pratique pour découvrir une table, et à éviter dans une copie : on vous demande des colonnes précises.
+
+\`\`\`sql
+SELECT *
+FROM LUTHIER;
+\`\`\`
+| idLuthier | nom |
+| 1 | Baldi |
+| 2 | Nguyen |
+| 3 | Ferry |
+
+## Comparer
+
+| Signe | Sens | Exemple |
+| \`=\` | Égal | \`idBoutique = 2\` |
+| \`<>\` | Différent | \`type <> 'École'\` |
+| \`<\` et \`<=\` | Plus petit, plus petit ou égal | \`loyer <= 20\` |
+| \`>\` et \`>=\` | Plus grand, plus grand ou égal | \`valeur >= 2000\` |
+
+Quels instruments valent au moins 2 000 € ?
+
+\`\`\`sql
+SELECT libelle, valeur
+FROM INSTRUMENT
+WHERE valeur >= 2000;
+\`\`\`
+| libelle | valeur |
+| Violoncelle 4/4 | 2400 |
+| Contrebasse | 5200 |
+| Hautbois | 2100 |
+| Harpe celtique | 3600 |
+
+## Lire avant d’écrire
+
+Avant de toucher le clavier, faites trois traits sur la question.
+
+!exemple [« Donnez le libellé et le loyer des instruments de la famille 2 loués plus de 20 € par mois. »] Ce que l’on affiche : libellé, loyer. Où : INSTRUMENT. À quelle condition : famille 2, loyer supérieur à 20.
+
+\`\`\`sql
+SELECT libelle, loyer
+FROM INSTRUMENT
+WHERE idFamille = 2 AND loyer > 20;
+\`\`\`
+| libelle | loyer |
+| Clarinette | 24 |
+| Hautbois | 42 |
+| Saxophone alto | 30 |
+
+La flûte traversière n’est pas là : son loyer est exactement 20 €. « Plus de 20 » veut dire \`>\`. « Au moins 20 » veut dire \`>=\`. Une lettre du sujet peut changer une ligne du résultat.
+
+?! Écrivez les requêtes. 1. Le nom et la ville des clients qui sont des orchestres. 2. Toutes les colonnes des réparations qui ont coûté moins de 60 €. 3. Le libellé des instruments qui ne sont pas à Mirecourt (boutique 1).
+> \`\`\`sql
+> SELECT nom, ville
+> FROM CLIENT
+> WHERE type = 'Orchestre';
+> \`\`\`
+> | nom | ville |
+> | Orchestre des Ballons | Gérardmer |
+> | Fanfare du Val | Saint-Dié |
+> \`\`\`sql
+> SELECT *
+> FROM REPARATION
+> WHERE cout < 60;
+> \`\`\`
+> | idReparation | dateEntree | dateRetour | motif | cout | idInstrument | idLuthier |
+> | 1 | 2026-09-03 | 2026-09-05 | Cordes | 35 | 1 | 1 |
+> | 5 | 2027-01-18 | 2027-01-19 | Cordes | 40 | 4 | 1 |
+> | 6 | 2027-02-11 | 2027-02-20 | Pistons | 55 | 10 | 2 |
+> \`\`\`sql
+> SELECT libelle
+> FROM INSTRUMENT
+> WHERE idBoutique <> 1;
+> \`\`\`
+> | libelle |
+> | Alto |
+> | Violoncelle 3/4 |
+> | Flûte traversière |
+> | Clarinette |
+> | Hautbois |
+> | Trompette |
+> | Piano numérique |
+> | Caisse claire |
+
+? Que manque-t-il dans \`SELECT nom FROM CLIENT WHERE ville = Nancy\` ?
++ Les apostrophes autour de Nancy
+~ Un ORDER BY
+~ La colonne ville dans SELECT
+> Sans apostrophes, la base cherche une colonne nommée Nancy. On a le droit de filtrer sur une colonne que l’on n’affiche pas.
+
+!retenir SELECT choisit les colonnes, FROM la table, WHERE les lignes. Texte et date entre apostrophes, nombre sans rien.
+
+# Des conditions plus fines | 2
+
+« Les violons, les altos et les violoncelles », demande Céleste. Bastien écrit une condition, puis une deuxième, puis une troisième. Yasmine tousse. « Il y a plus court. » Elle écrit \`LIKE 'Viol%'\`. Bastien regarde le signe comme on regarde un passe-partout.
+
+## Quatre outils
+
+| Outil | Il sélectionne | Exemple |
+| \`BETWEEN a AND b\` | De a à b, **bornes comprises** | \`loyer BETWEEN 20 AND 30\` |
+| \`IN (…)\` | Une valeur de la liste | \`ville IN ('Nancy', 'Épinal')\` |
+| \`LIKE\` | Un texte qui ressemble au modèle | \`libelle LIKE 'Viol%'\` |
+| \`IS NULL\` | Les cases vides | \`courriel IS NULL\` |
+
+Avec \`LIKE\`, le signe \`%\` remplace n’importe quelle suite de lettres, même vide. Le signe \`_\` remplace **une** lettre exactement.
+
+\`\`\`sql
+SELECT libelle, loyer
+FROM INSTRUMENT
+WHERE libelle LIKE 'Viol%';
+\`\`\`
+| libelle | loyer |
+| Violon 4/4 | 22 |
+| Violon 1/2 | 16 |
+| Violoncelle 4/4 | 45 |
+| Violoncelle 3/4 | 38 |
+
+| Modèle | Trouve | Ne trouve pas |
+| \`'Viol%'\` | Violon 1/2, Violoncelle 4/4 | Alto |
+| \`'%4/4'\` | Violon 4/4, Violoncelle 4/4 | Violon 1/2 |
+| \`'%ette%'\` | Clarinette, Trompette | Hautbois |
+
+## Chercher le vide
+
+Qui n’a pas donné de courriel ?
+
+\`\`\`sql
+SELECT nom, ville
+FROM CLIENT
+WHERE courriel IS NULL;
+\`\`\`
+| nom | ville |
+| Moreau Théo | Mirecourt |
+| Haddad Lina | Nancy |
+
+!attention N’écrivez **jamais** \`courriel = NULL\`. NULL veut dire « inconnu ». Demander si une valeur est égale à l’inconnu n’a pas de réponse, et la base ne renvoie aucune ligne. Elle ne signale même pas l’erreur. C’est l’un des pièges favoris des sujets.
+
+Quels instruments sont à l’atelier en ce moment ? Ceux dont la date de retour est vide.
+
+\`\`\`sql
+SELECT idInstrument, dateEntree, motif
+FROM REPARATION
+WHERE dateRetour IS NULL;
+\`\`\`
+| idInstrument | dateEntree | motif |
+| 5 | 2027-03-03 | Âme |
+| 11 | 2027-03-08 | Tampons |
+
+Avec une seule colonne bien remplie, la question du premier chapitre trouve sa réponse. Le violoncelle 3/4, numéro 5, est à l’atelier depuis le 3 mars.
+
+## ET, OU, NON
+
+- \`AND\` : les deux conditions sont vraies.
+- \`OR\` : au moins une est vraie.
+- \`NOT\` : le contraire.
+
+\`AND\` passe avant \`OR\`, comme la multiplication passe avant l’addition. Si vous mélangez les deux, mettez des **parenthèses**.
+
+« Les instruments de Nancy ou d’Épinal, à moins de 25 € par mois. »
+
+\`\`\`sql
+SELECT libelle, loyer, idBoutique
+FROM INSTRUMENT
+WHERE (idBoutique = 2 OR idBoutique = 3)
+  AND loyer < 25;
+\`\`\`
+| libelle | loyer | idBoutique |
+| Flûte traversière | 20 | 2 |
+| Clarinette | 24 | 2 |
+| Trompette | 18 | 3 |
+| Caisse claire | 12 | 3 |
+
+Sans les parenthèses, la base comprend : « tous ceux de Nancy, plus ceux d’Épinal à moins de 25 € ». L’alto à 26 € et le violoncelle à 38 € entreraient par erreur.
+
+Le français est traître. « Je veux les clients de Nancy **et** d’Épinal » s’écrit avec \`OR\`, ou mieux, avec \`IN\`. Aucun client n’habite dans les deux villes à la fois.
+
+?! Écrivez les requêtes. 1. Les contrats commencés en octobre ou novembre 2026. 2. Les clients particuliers qui ont donné un courriel. 3. Les instruments dont le libellé contient « tte » et dont le loyer est entre 18 € et 24 €.
+> \`\`\`sql
+> SELECT idContrat, dateDebut
+> FROM CONTRAT
+> WHERE dateDebut BETWEEN '2026-10-01' AND '2026-11-30';
+> \`\`\`
+> | idContrat | dateDebut |
+> | 3 | 2026-10-01 |
+> | 4 | 2026-10-15 |
+> | 5 | 2026-11-02 |
+> \`\`\`sql
+> SELECT nom, courriel
+> FROM CLIENT
+> WHERE type = 'Particulier' AND courriel IS NOT NULL;
+> \`\`\`
+> | nom | courriel |
+> | Lambert Inès | ines@lambert.example |
+> | Petitjean Marc | marc@petitjean.example |
+> \`\`\`sql
+> SELECT libelle, loyer
+> FROM INSTRUMENT
+> WHERE libelle LIKE '%tte%' AND loyer BETWEEN 18 AND 24;
+> \`\`\`
+> | libelle | loyer |
+> | Clarinette | 24 |
+> | Trompette | 18 |
+
+? \`loyer BETWEEN 20 AND 24\` garde-t-il la flûte à 20 € ?
++ Oui, les bornes sont comprises
+~ Non, il faut strictement plus de 20
+~ Seulement la borne du haut
+> C’est la même chose que \`loyer >= 20 AND loyer <= 24\`.
+
+!retenir BETWEEN comprend ses bornes, LIKE aime le signe %, le vide se cherche avec IS NULL, et OR réclame des parenthèses.
+
+# Trier, calculer, dater | 2
+
+Mme Perrin aime l’ordre. Ses crayons sont rangés par taille, ses factures par date, ses biscuits par qualité. Quand Bastien lui tend une liste dans le désordre, elle la lui rend sans un mot. Il ajoute deux mots à sa requête.
+
+## ORDER BY
+
+\`\`\`sql
+SELECT libelle, loyer
+FROM INSTRUMENT
+WHERE idFamille = 2
+ORDER BY loyer DESC;
+\`\`\`
+| libelle | loyer |
+| Hautbois | 42 |
+| Saxophone alto | 30 |
+| Clarinette | 24 |
+| Flûte traversière | 20 |
+| Trompette | 18 |
+
+\`DESC\` range du plus grand au plus petit. \`ASC\`, ou rien, range du plus petit au plus grand. On peut trier sur deux colonnes : \`ORDER BY ville, nom\` range par ville, puis par nom dans chaque ville.
+
+Sans \`ORDER BY\`, l’ordre n’est **pas garanti**, même s’il a l’air bon aujourd’hui.
+
+## Enlever les doublons
+
+Dans quelles villes avons-nous des clients ?
+
+\`\`\`sql
+SELECT DISTINCT ville
+FROM CLIENT
+ORDER BY ville;
+\`\`\`
+| ville |
+| Gérardmer |
+| Mirecourt |
+| Nancy |
+| Saint-Dié |
+| Épinal |
+
+Huit clients, cinq villes. Épinal arrive en dernier, car la petite base de ce livre range les majuscules accentuées après le Z. Les grandes bases savent trier à la française. \`DISTINCT\` enlève les lignes identiques du **résultat**. Il ne change rien dans la table.
+
+## Une colonne calculée
+
+Un loyer annuel ne s’enregistre pas, il se calcule. \`AS\` donne un nom à la colonne.
+
+\`\`\`sql
+SELECT libelle, loyer * 12 AS loyerAnnuel, valeur
+FROM INSTRUMENT
+WHERE loyer * 12 > valeur * 0.4
+ORDER BY loyerAnnuel DESC;
+\`\`\`
+| libelle | loyerAnnuel | valeur |
+| Violon 1/2 | 192 | 450 |
+| Caisse claire | 144 | 300 |
+
+Ces deux petits instruments rapportent, en un an de location pleine, plus de 40 % de leur valeur. Le calcul se répète dans \`WHERE\` : à cet endroit, le nom donné par \`AS\` n’est pas encore connu.
+
+## Travailler avec les dates
+
+Trois fonctions suffisent à l’examen. Elles sont en général rappelées dans l’annexe du sujet.
+
+| Fonction | Pour \`'2027-03-08'\` |
+| \`YEAR(date)\` | 2027 |
+| \`MONTH(date)\` | 3 |
+| \`DAY(date)\` | 8 |
+
+Les réparations entrées en janvier 2027 :
+
+\`\`\`sql
+SELECT idReparation, dateEntree, motif, cout
+FROM REPARATION
+WHERE YEAR(dateEntree) = 2027 AND MONTH(dateEntree) = 1;
+\`\`\`
+| idReparation | dateEntree | motif | cout |
+| 4 | 2027-01-05 | Fissure | 260 |
+| 5 | 2027-01-18 | Cordes | 40 |
+
+Oublier l’année est une faute discrète : \`MONTH(dateEntree) = 1\` prendrait tous les mois de janvier de l’histoire de la maison.
+
+!exemple [Deux écritures, un même résultat] \`WHERE YEAR(dateDebut) = 2026\` et \`WHERE dateDebut BETWEEN '2026-01-01' AND '2026-12-31'\` donnent les mêmes contrats. Choisissez celle que vous maîtrisez.
+
+?! Écrivez les requêtes. 1. Le libellé, la valeur et la valeur augmentée de 5 % des instruments de la boutique 3, du plus cher au moins cher. 2. Les types de clients, sans doublon. 3. Les contrats commencés en 2027 et sans date de fin, du plus récent au plus ancien.
+> \`\`\`sql
+> SELECT libelle, valeur, valeur * 1.05 AS valeurRevue
+> FROM INSTRUMENT
+> WHERE idBoutique = 3
+> ORDER BY valeur DESC;
+> \`\`\`
+> | libelle | valeur | valeurRevue |
+> | Hautbois | 2100 | 2205 |
+> | Piano numérique | 1500 | 1575 |
+> | Trompette | 620 | 651 |
+> | Caisse claire | 300 | 315 |
+> \`\`\`sql
+> SELECT DISTINCT type
+> FROM CLIENT;
+> \`\`\`
+> | type |
+> | École |
+> | Particulier |
+> | Orchestre |
+> \`\`\`sql
+> SELECT idContrat, dateDebut
+> FROM CONTRAT
+> WHERE YEAR(dateDebut) = 2027 AND dateFin IS NULL
+> ORDER BY dateDebut DESC;
+> \`\`\`
+> | idContrat | dateDebut |
+> | 10 | 2027-03-01 |
+> | 9 | 2027-02-20 |
+> | 6 | 2027-01-08 |
+
+? \`SELECT DISTINCT type, ville FROM CLIENT\` peut-il afficher deux fois « Nancy » ?
++ Oui, avec deux types différents
+~ Non, DISTINCT l’interdit
+~ Seulement avec ORDER BY
+> DISTINCT compare la ligne entière du résultat. « École, Nancy » et « Particulier, Nancy » sont deux lignes différentes.
+
+!retenir ORDER BY trie, DESC renverse, DISTINCT enlève les doublons du résultat, AS nomme une colonne calculée.
+
+# Relier deux tables | 2
+
+« Le contrat 5, c’est qui ? » demande Orso. « C’est le client 5. » « Et le client 5, c’est qui ? » « … Attends, j’ouvre l’autre table. » Au bout de trois questions, Orso soupire. « Tes tables ne se parlent pas ? » « Si, dit Yasmine. Il faut les présenter. »
+
+## INNER JOIN … ON …
+
+= Jointure : Opération qui rapproche deux tables grâce à une colonne commune, en général une clé étrangère et la clé primaire qu’elle désigne.
+
+\`\`\`sql
+SELECT idContrat, dateDebut, nom, ville
+FROM CONTRAT
+INNER JOIN CLIENT ON CONTRAT.idClient = CLIENT.idClient
+WHERE dateDebut >= '2027-01-01'
+ORDER BY dateDebut;
+\`\`\`
+| idContrat | dateDebut | nom | ville |
+| 6 | 2027-01-08 | Haddad Lina | Nancy |
+| 7 | 2027-01-15 | Orchestre des Ballons | Gérardmer |
+| 8 | 2027-02-01 | Fanfare du Val | Saint-Dié |
+| 9 | 2027-02-20 | Lambert Inès | Nancy |
+| 10 | 2027-03-01 | École Dutilleux | Épinal |
+
+Lisez à voix haute : « Prends les contrats. Colle à chacun la ligne du client qui a le même numéro. »
+
+La condition après \`ON\` est toujours la même : **clé étrangère = clé primaire**. Le schéma la donne : suivez la flèche.
+
+## De quelle table parle-t-on ?
+
+\`idClient\` existe dans les deux tables. Si l’on écrit seulement \`idClient\`, la base demande laquelle.
+
+\`\`\`sql
+-- ERREUR : la colonne existe dans deux tables
+SELECT idClient, nom
+FROM CONTRAT
+INNER JOIN CLIENT ON CONTRAT.idClient = CLIENT.idClient;
+\`\`\`
+
+On met donc le nom de la table devant : \`CLIENT.idClient\`. Pour écrire moins, on donne un **surnom** à chaque table, juste après son nom.
+
+\`\`\`sql
+SELECT I.libelle, B.ville
+FROM INSTRUMENT I
+INNER JOIN BOUTIQUE B ON I.idBoutique = B.idBoutique
+WHERE I.valeur > 2000;
+\`\`\`
+| libelle | ville |
+| Violoncelle 4/4 | Mirecourt |
+| Contrebasse | Mirecourt |
+| Hautbois | Épinal |
+| Harpe celtique | Mirecourt |
+
+Une fois le surnom donné, on l’utilise partout, y compris dans \`SELECT\`.
+
+## Que se passe-t-il sans ON ?
+
+La base colle chaque ligne de la première table à chaque ligne de la seconde : 14 instruments × 4 boutiques = 56 lignes. Presque toutes sont fausses. C’est le **produit cartésien**. Si votre résultat est beaucoup trop long, cherchez le \`ON\` oublié.
+
+!exemple [L’ancienne écriture] Dans des sujets plus anciens, vous lirez \`FROM CONTRAT, CLIENT WHERE CONTRAT.idClient = CLIENT.idClient\`. Le résultat est le même. \`INNER JOIN\` sépare mieux les liens, après \`ON\`, et les filtres, après \`WHERE\`. Préférez-la.
+
+?! Écrivez les requêtes. 1. Le libellé et la famille des instruments de la boutique 1. 2. La date d’entrée, le motif et le nom du luthier des réparations de plus de 80 €.
+> \`\`\`sql
+> SELECT I.libelle, F.nom
+> FROM INSTRUMENT I
+> INNER JOIN FAMILLE F ON I.idFamille = F.idFamille
+> WHERE I.idBoutique = 1;
+> \`\`\`
+> | libelle | nom |
+> | Violon 4/4 | Cordes |
+> | Violon 1/2 | Cordes |
+> | Violoncelle 4/4 | Cordes |
+> | Contrebasse | Cordes |
+> | Saxophone alto | Vents |
+> | Harpe celtique | Cordes |
+> \`\`\`sql
+> SELECT R.dateEntree, R.motif, L.nom
+> FROM REPARATION R
+> INNER JOIN LUTHIER L ON R.idLuthier = L.idLuthier
+> WHERE R.cout > 80;
+> \`\`\`
+> | dateEntree | motif | nom |
+> | 2026-10-20 | Chevalet | Baldi |
+> | 2027-01-05 | Fissure | Baldi |
+> | 2027-03-03 | Âme | Baldi |
+
+? Entre REPARATION et INSTRUMENT, quelle condition est juste ?
++ \`R.idInstrument = I.idInstrument\`
+~ \`R.idReparation = I.idInstrument\`
+~ \`R.cout = I.valeur\`
+> La clé étrangère de REPARATION rejoint la clé primaire d’INSTRUMENT.
+
+!retenir Une jointure suit une flèche du schéma : clé étrangère = clé primaire. Un surnom par table évite les confusions.
+
+# Relier trois tables et plus | 2
+
+« Qui a loué la contrebasse ? » La question tient en cinq mots. Pour y répondre, il faut passer par quatre tables. Yasmine tend à Bastien un feutre et le schéma. « Trace le chemin avec le doigt. Le clavier, c’est après. »
+
+## Tracer le chemin
+
+%flux De l’instrument au client : INSTRUMENT > LOUER > CONTRAT > CLIENT
+
+Trois flèches, donc trois jointures. **Le nombre de jointures est le nombre de tables moins un**, quand elles se suivent.
+
+\`\`\`sql
+SELECT C.nom, K.dateDebut, L.mois
+FROM INSTRUMENT I
+INNER JOIN LOUER L ON I.idInstrument = L.idInstrument
+INNER JOIN CONTRAT K ON L.idContrat = K.idContrat
+INNER JOIN CLIENT C ON K.idClient = C.idClient
+WHERE I.libelle = 'Contrebasse';
+\`\`\`
+| nom | dateDebut | mois |
+| Orchestre des Ballons | 2026-10-01 | 3 |
+| Orchestre des Ballons | 2027-01-15 | 2 |
+
+## La méthode en quatre gestes
+
+1. **J’entoure** les colonnes à afficher et celles qui servent de condition.
+2. **Je note** leurs tables : ici CLIENT, CONTRAT, LOUER, INSTRUMENT.
+3. **Je cherche le chemin** entre elles. S’il manque une table au milieu, je l’ajoute, même si je n’affiche rien d’elle.
+4. **J’écris** une jointure par flèche, puis les conditions.
+
+L’étape 3 est celle que l’on oublie. « Le nom des clients et le libellé de leurs instruments » ne demande rien de CONTRAT ni de LOUER. Pourtant, sans elles, aucun chemin n’existe.
+
+!attention Ne reliez jamais deux tables par des colonnes qui se ressemblent par hasard. CLIENT et BOUTIQUE ont toutes deux une colonne \`ville\`. Les joindre répondrait à une autre question : « quels clients habitent une ville où nous avons une boutique ? »
+
+## Un chemin à deux branches
+
+Quelles réparations a faites Baldi, sur quels instruments, et de quelle boutique ? REPARATION est au centre : elle mène au luthier d’un côté, à l’instrument de l’autre.
+
+\`\`\`sql
+SELECT R.dateEntree, I.libelle, B.ville, R.cout
+FROM REPARATION R
+INNER JOIN LUTHIER L ON R.idLuthier = L.idLuthier
+INNER JOIN INSTRUMENT I ON R.idInstrument = I.idInstrument
+INNER JOIN BOUTIQUE B ON I.idBoutique = B.idBoutique
+WHERE L.nom = 'Baldi'
+ORDER BY R.dateEntree;
+\`\`\`
+| dateEntree | libelle | ville | cout |
+| 2026-09-03 | Violon 4/4 | Mirecourt | 35 |
+| 2026-10-20 | Violoncelle 4/4 | Mirecourt | 90 |
+| 2027-01-05 | Contrebasse | Mirecourt | 260 |
+| 2027-01-18 | Violoncelle 4/4 | Mirecourt | 40 |
+| 2027-03-03 | Violoncelle 3/4 | Nancy | 120 |
+
+## Des doublons qui n’en sont pas
+
+« Donnez le nom des clients qui ont loué un instrument de la famille Cordes. »
+
+\`\`\`sql
+SELECT DISTINCT C.nom
+FROM CLIENT C
+INNER JOIN CONTRAT K ON C.idClient = K.idClient
+INNER JOIN LOUER L ON K.idContrat = L.idContrat
+INNER JOIN INSTRUMENT I ON L.idInstrument = I.idInstrument
+INNER JOIN FAMILLE F ON I.idFamille = F.idFamille
+WHERE F.nom = 'Cordes'
+ORDER BY C.nom;
+\`\`\`
+| nom |
+| Fanfare du Val |
+| Lambert Inès |
+| Orchestre des Ballons |
+| École Dutilleux |
+| École Saint-Luc |
+
+Sans \`DISTINCT\`, l’École Dutilleux apparaîtrait trois fois : une fois par violon, une fois pour l’alto. La base ne se trompe pas. Elle répond à « chaque location », alors que l’on demandait « chaque client ».
+
+?! Écrivez les requêtes. 1. Le nom des clients et la ville de la boutique pour les saxophones loués. 2. Le libellé des instruments loués par des écoles, sans doublon. 3. Le motif et le coût des réparations des instruments à vent.
+> \`\`\`sql
+> SELECT C.nom, B.ville
+> FROM CLIENT C
+> INNER JOIN CONTRAT K ON C.idClient = K.idClient
+> INNER JOIN LOUER L ON K.idContrat = L.idContrat
+> INNER JOIN INSTRUMENT I ON L.idInstrument = I.idInstrument
+> INNER JOIN BOUTIQUE B ON I.idBoutique = B.idBoutique
+> WHERE I.libelle LIKE 'Saxophone%';
+> \`\`\`
+> | nom | ville |
+> | Moreau Théo | Mirecourt |
+> \`\`\`sql
+> SELECT DISTINCT I.libelle
+> FROM INSTRUMENT I
+> INNER JOIN LOUER L ON I.idInstrument = L.idInstrument
+> INNER JOIN CONTRAT K ON L.idContrat = K.idContrat
+> INNER JOIN CLIENT C ON K.idClient = C.idClient
+> WHERE C.type = 'École'
+> ORDER BY I.libelle;
+> \`\`\`
+> | libelle |
+> | Alto |
+> | Clarinette |
+> | Flûte traversière |
+> | Violon 1/2 |
+> | Violon 4/4 |
+> \`\`\`sql
+> SELECT R.motif, R.cout
+> FROM REPARATION R
+> INNER JOIN INSTRUMENT I ON R.idInstrument = I.idInstrument
+> INNER JOIN FAMILLE F ON I.idFamille = F.idFamille
+> WHERE F.nom = 'Vents';
+> \`\`\`
+> | motif | cout |
+> | Tampons | 70 |
+> | Pistons | 55 |
+> | Tampons | 75 |
+
+? Combien de jointures pour afficher le nom des clients et le nom des familles d’instruments qu’ils louent ?
++ 4
+~ 1
+~ 2
+> CLIENT, CONTRAT, LOUER, INSTRUMENT, FAMILLE : cinq tables en file, donc quatre jointures.
+
+!retenir On trace le chemin sur le schéma avant d’écrire. Une table qui n’affiche rien peut être un pont obligatoire.
+
+# Ceux qui n’ont jamais | 2
+
+Céleste veut vendre ce qui dort. « Quels instruments n’ont jamais été loués ? » Bastien cherche dans LOUER. Yasmine le laisse chercher deux minutes. « Tu ne trouveras pas un absent dans la liste des présents. »
+
+## LEFT JOIN : garder aussi les solitaires
+
+\`INNER JOIN\` ne garde que les lignes qui ont un partenaire. \`LEFT JOIN\` garde **toutes** les lignes de la table de gauche. Quand le partenaire manque, il écrit NULL.
+
+\`\`\`sql
+SELECT L.nom, R.idReparation, R.motif
+FROM LUTHIER L
+LEFT JOIN REPARATION R ON L.idLuthier = R.idLuthier
+WHERE L.nom <> 'Baldi';
+\`\`\`
+| nom | idReparation | motif |
+| Nguyen | 6 | Pistons |
+| Nguyen | 3 | Tampons |
+| Nguyen | 8 | Tampons |
+| Ferry | NULL | NULL |
+
+Ferry n’a encore rien réparé. Il reste pourtant dans la liste, avec des cases vides. Avec \`INNER JOIN\`, il disparaîtrait sans prévenir.
+
+%matrice Deux jointures, deux intentions : INNER JOIN = seulement les couples > LEFT JOIN = toute la table de gauche, avec ou sans partenaire > INNER JOIN sert à = qui a loué quoi ? > LEFT JOIN sert à = qui n’a rien loué ?
+
+## La recette du « jamais »
+
+%flux Trois gestes : Mettre à gauche ce que l’on cherche > LEFT JOIN vers la table des événements > Garder les lignes où la clé de droite est NULL
+
+Les instruments jamais loués :
+
+\`\`\`sql
+SELECT I.idInstrument, I.libelle
+FROM INSTRUMENT I
+LEFT JOIN LOUER L ON I.idInstrument = L.idInstrument
+WHERE L.idContrat IS NULL;
+\`\`\`
+| idInstrument | libelle |
+| 14 | Caisse claire |
+
+Les clients qui n’ont jamais signé de contrat :
+
+\`\`\`sql
+SELECT C.nom, C.courriel
+FROM CLIENT C
+LEFT JOIN CONTRAT K ON C.idClient = K.idClient
+WHERE K.idContrat IS NULL;
+\`\`\`
+| nom | courriel |
+| Petitjean Marc | marc@petitjean.example |
+
+!attention Testez une colonne de **clé** de la table de droite. Une colonne ordinaire peut être vide pour une autre raison. Si vous écriviez \`K.dateFin IS NULL\`, vous trouveriez aussi les clients dont le contrat n’a pas de fin prévue.
+
+## Le sens compte
+
+\`INSTRUMENT LEFT JOIN LOUER\` garde tous les instruments. \`LOUER LEFT JOIN INSTRUMENT\` garde toutes les locations. Or une location a toujours un instrument : cette seconde requête ne sert à rien. Demandez-vous : **qui a le droit d’être seul ?** Celui-là va à gauche.
+
+?! Écrivez les requêtes. 1. Les boutiques qui n’ont aucun instrument. 2. Les instruments jamais réparés, avec leur valeur, du plus cher au moins cher.
+> \`\`\`sql
+> SELECT B.ville
+> FROM BOUTIQUE B
+> LEFT JOIN INSTRUMENT I ON B.idBoutique = I.idBoutique
+> WHERE I.idInstrument IS NULL;
+> \`\`\`
+> | ville |
+> | Metz |
+> \`\`\`sql
+> SELECT I.libelle, I.valeur
+> FROM INSTRUMENT I
+> LEFT JOIN REPARATION R ON I.idInstrument = R.idInstrument
+> WHERE R.idReparation IS NULL
+> ORDER BY I.valeur DESC;
+> \`\`\`
+> | libelle | valeur |
+> | Harpe celtique | 3600 |
+> | Hautbois | 2100 |
+> | Piano numérique | 1500 |
+> | Alto | 1100 |
+> | Flûte traversière | 780 |
+> | Violon 1/2 | 450 |
+> | Caisse claire | 300 |
+
+? Pour lister tous les luthiers, même ceux sans réparation, on écrit…
++ \`LUTHIER LEFT JOIN REPARATION\`
+~ \`LUTHIER INNER JOIN REPARATION\`
+~ \`REPARATION LEFT JOIN LUTHIER\`
+> Le solitaire possible est le luthier : il va à gauche.
+
+!retenir « Jamais », « aucun », « sans » : LEFT JOIN, puis IS NULL sur la clé de la table de droite.
+
+# Compter et additionner | 2
+
+« Combien ? » C’est le mot préféré de Mme Perrin. Combien de contrats, combien d’euros, combien en moyenne. Bastien lui montrait des listes. Elle lui apprend à montrer un nombre.
+
+## Cinq fonctions
+
+| Fonction | Résultat |
+| \`COUNT(*)\` | Nombre de lignes |
+| \`COUNT(colonne)\` | Nombre de lignes où la colonne est remplie |
+| \`SUM(colonne)\` | Somme |
+| \`AVG(colonne)\` | Moyenne |
+| \`MIN(colonne)\`, \`MAX(colonne)\` | Plus petite et plus grande valeur |
+
+= Fonction d’agrégat : Fonction qui résume plusieurs lignes en une seule valeur : compter, additionner, faire une moyenne, trouver un extrême.
+
+\`\`\`sql
+SELECT COUNT(*) AS nombre, SUM(valeur) AS total, MIN(loyer) AS mini, MAX(loyer) AS maxi
+FROM INSTRUMENT;
+\`\`\`
+| nombre | total | mini | maxi |
+| 14 | 23100 | 12 | 80 |
+
+Quatorze lignes entrent, **une seule** ligne sort. Une fonction d’agrégat écrase les détails.
+
+## COUNT(*) ou COUNT(colonne) ?
+
+\`\`\`sql
+SELECT COUNT(*) AS clients, COUNT(courriel) AS avecCourriel
+FROM CLIENT;
+\`\`\`
+| clients | avecCourriel |
+| 8 | 6 |
+
+\`COUNT(*)\` compte les lignes. \`COUNT(courriel)\` saute les cases vides. Pour envoyer une lettre d’information par courriel, seul le second nombre est utile.
+
+Une troisième forme compte les valeurs **différentes**. Combien de clients ont signé au moins un contrat ?
+
+\`\`\`sql
+SELECT COUNT(*) AS contrats, COUNT(DISTINCT idClient) AS clients
+FROM CONTRAT;
+\`\`\`
+| contrats | clients |
+| 10 | 7 |
+
+Dix contrats, mais sept clients : trois d’entre eux en ont signé deux.
+
+## Résumer après avoir filtré
+
+\`WHERE\` choisit d’abord les lignes, puis la fonction les résume.
+
+\`\`\`sql
+SELECT COUNT(*) AS reparations, SUM(cout) AS total, AVG(cout) AS moyenne
+FROM REPARATION
+WHERE YEAR(dateEntree) = 2027;
+\`\`\`
+| reparations | total | moyenne |
+| 5 | 550 | 110 |
+
+## Un calcul dans une somme
+
+Que rapportera le contrat 1, sur toute sa durée ? Pour chaque instrument, loyer × mois. Puis on additionne.
+
+\`\`\`sql
+SELECT SUM(I.loyer * L.mois) AS montant
+FROM LOUER L
+INNER JOIN INSTRUMENT I ON L.idInstrument = I.idInstrument
+WHERE L.idContrat = 1;
+\`\`\`
+| montant |
+| 580 |
+
+Vérifions à la main : (22 + 16 + 20) × 10 = 580. Juste.
+
+!attention Ne mélangez pas une fonction et une colonne ordinaire sans \`GROUP BY\`. \`SELECT ville, COUNT(*) FROM CLIENT\` n’a pas de sens : quelle ville afficher à côté du nombre 8 ? La plupart des bases refusent. Quelques-unes répondent n’importe quoi, ce qui est pire. Le chapitre suivant apporte la solution.
+
+?! Écrivez les requêtes. 1. Le nombre d’instruments de la boutique 1 et leur valeur totale. 2. La réparation la moins chère et la plus chère, en deux colonnes. 3. Le montant total de toutes les locations, sur toute leur durée.
+> \`\`\`sql
+> SELECT COUNT(*) AS nombre, SUM(valeur) AS total
+> FROM INSTRUMENT
+> WHERE idBoutique = 1;
+> \`\`\`
+> | nombre | total |
+> | 6 | 13850 |
+> \`\`\`sql
+> SELECT MIN(cout) AS mini, MAX(cout) AS maxi
+> FROM REPARATION;
+> \`\`\`
+> | mini | maxi |
+> | 35 | 260 |
+> \`\`\`sql
+> SELECT SUM(I.loyer * L.mois) AS montant
+> FROM LOUER L
+> INNER JOIN INSTRUMENT I ON L.idInstrument = I.idInstrument;
+> \`\`\`
+> | montant |
+> | 2353 |
+
+? Une table a 10 lignes. La colonne \`dateFin\` est vide sur 5 d’entre elles. Que vaut \`COUNT(dateFin)\` ?
++ 5
+~ 10
+~ 0
+> COUNT d’une colonne ne compte que les cases remplies.
+
+!retenir Une fonction d’agrégat transforme plusieurs lignes en un nombre. COUNT(*) compte tout, COUNT(colonne) saute les vides.
+
+# Un résultat par groupe | 2
+
+« Et par boutique ? » demande Céleste. C’est toujours la question suivante. Bastien pourrait lancer quatre requêtes, une par boutique. Yasmine secoue la tête. « Fais des tas. Compte chaque tas. »
+
+## GROUP BY fait des tas
+
+\`\`\`sql
+SELECT B.ville, COUNT(*) AS instruments, SUM(I.valeur) AS valeur
+FROM BOUTIQUE B
+INNER JOIN INSTRUMENT I ON B.idBoutique = I.idBoutique
+GROUP BY B.idBoutique, B.ville;
+\`\`\`
+| ville | instruments | valeur |
+| Mirecourt | 6 | 13850 |
+| Nancy | 4 | 4730 |
+| Épinal | 4 | 4520 |
+
+%flux Ce que fait la base : Relier les tables > Faire un tas par boutique > Calculer sur chaque tas > Écrire une ligne par tas
+
+Retenez : **autant de lignes que de tas**. Metz n’a pas d’instrument, donc pas de tas, donc pas de ligne.
+
+## La règle d’or
+
+!retenir [La règle qui évite la moitié des erreurs] Toute colonne écrite dans \`SELECT\` est soit dans une fonction d’agrégat, soit dans \`GROUP BY\`. Pas d’exception.
+
+Pourquoi écrire \`B.idBoutique\` **et** \`B.ville\` ? On groupe par la clé, pour ne pas mélanger deux boutiques de même ville. On ajoute la ville, pour avoir le droit de l’afficher.
+
+## Du mot au code
+
+| Le sujet dit… | Vous écrivez… |
+| « pour chaque client », « par client » | \`GROUP BY\` sur le client |
+| « le nombre de » | \`COUNT(*)\` |
+| « le montant total » | \`SUM(…)\` |
+| « en moyenne » | \`AVG(…)\` |
+| « du plus élevé au plus faible » | \`ORDER BY … DESC\` |
+
+« Donnez, pour chaque client, le montant total de ses locations, du plus élevé au plus faible. »
+
+\`\`\`sql
+SELECT C.nom, SUM(I.loyer * L.mois) AS montant
+FROM CLIENT C
+INNER JOIN CONTRAT K ON C.idClient = K.idClient
+INNER JOIN LOUER L ON K.idContrat = L.idContrat
+INNER JOIN INSTRUMENT I ON L.idInstrument = I.idInstrument
+GROUP BY C.idClient, C.nom
+ORDER BY montant DESC;
+\`\`\`
+| nom | montant |
+| École Dutilleux | 630 |
+| Orchestre des Ballons | 598 |
+| Lambert Inès | 390 |
+| Fanfare du Val | 280 |
+| École Saint-Luc | 200 |
+| Moreau Théo | 150 |
+| Haddad Lina | 105 |
+
+L’École Dutilleux est le premier client. Additionnez la colonne : 630 + 598 + 390 + 280 + 200 + 150 + 105 = 2 353 €. C’est bien le total trouvé dans l’exercice du chapitre précédent.
+
+## Grouper sur deux colonnes
+
+« Combien de réparations par luthier et par année ? »
+
+\`\`\`sql
+SELECT L.nom, YEAR(R.dateEntree) AS annee, COUNT(*) AS reparations, SUM(R.cout) AS total
+FROM LUTHIER L
+INNER JOIN REPARATION R ON L.idLuthier = R.idLuthier
+GROUP BY L.idLuthier, L.nom, YEAR(R.dateEntree)
+ORDER BY L.nom, annee;
+\`\`\`
+| nom | annee | reparations | total |
+| Baldi | 2026 | 2 | 125 |
+| Baldi | 2027 | 3 | 420 |
+| Nguyen | 2026 | 1 | 70 |
+| Nguyen | 2027 | 2 | 130 |
+
+## Afficher zéro
+
+Avec \`LEFT JOIN\`, les solitaires restent. Mais attention à ce que l’on compte.
+
+\`\`\`sql
+SELECT B.ville, COUNT(I.idInstrument) AS instruments
+FROM BOUTIQUE B
+LEFT JOIN INSTRUMENT I ON B.idBoutique = I.idBoutique
+GROUP BY B.idBoutique, B.ville;
+\`\`\`
+| ville | instruments |
+| Mirecourt | 6 |
+| Nancy | 4 |
+| Épinal | 4 |
+| Metz | 0 |
+
+\`COUNT(*)\` donnerait **1** pour Metz : la ligne existe, avec ses cases vides. \`COUNT(I.idInstrument)\` donne 0, parce qu’il saute le NULL.
+
+?! Écrivez les requêtes. 1. Le nombre de clients par type. 2. Pour chaque famille, le loyer moyen des instruments, arrondi à deux décimales avec \`ROUND(…, 2)\`. 3. Pour chaque instrument, même jamais réparé, son libellé et son nombre de réparations, pour la boutique 1.
+> \`\`\`sql
+> SELECT type, COUNT(*) AS clients
+> FROM CLIENT
+> GROUP BY type;
+> \`\`\`
+> | type | clients |
+> | Orchestre | 2 |
+> | Particulier | 4 |
+> | École | 2 |
+> \`\`\`sql
+> SELECT F.nom, ROUND(AVG(I.loyer), 2) AS loyerMoyen
+> FROM FAMILLE F
+> INNER JOIN INSTRUMENT I ON F.idFamille = I.idFamille
+> GROUP BY F.idFamille, F.nom;
+> \`\`\`
+> | nom | loyerMoyen |
+> | Cordes | 41 |
+> | Vents | 26,8 |
+> | Claviers | 35 |
+> | Percussions | 12 |
+> \`\`\`sql
+> SELECT I.libelle, COUNT(R.idReparation) AS reparations
+> FROM INSTRUMENT I
+> LEFT JOIN REPARATION R ON I.idInstrument = R.idInstrument
+> WHERE I.idBoutique = 1
+> GROUP BY I.idInstrument, I.libelle;
+> \`\`\`
+> | libelle | reparations |
+> | Violon 4/4 | 1 |
+> | Violon 1/2 | 0 |
+> | Violoncelle 4/4 | 2 |
+> | Contrebasse | 1 |
+> | Saxophone alto | 1 |
+> | Harpe celtique | 0 |
+
+? Une requête groupe 17 locations par famille. Il y a 4 familles, dont une jamais louée. Combien de lignes avec INNER JOIN ?
++ 3
+~ 4
+~ 17
+> Une ligne par tas, et un tas vide n’existe pas.
+
+!retenir « Pour chaque » appelle GROUP BY. Toute colonne non calculée de SELECT doit y figurer.
+
+# Filtrer les groupes | 2
+
+« Seulement les bons clients », précise Céleste. « C’est quoi, un bon client ? » « Plus de 300 €. » Bastien écrit \`WHERE SUM(…) > 300\`. La base refuse. Elle a raison : on ne peut pas juger un total avant de l’avoir calculé.
+
+## WHERE d’abord, HAVING ensuite
+
+| | WHERE | HAVING |
+| Il filtre | Des **lignes** | Des **groupes** |
+| Il agit | Avant GROUP BY | Après GROUP BY |
+| On y met | Des colonnes | Des fonctions d’agrégat |
+| Exemple | \`C.type = 'École'\` | \`SUM(…) > 300\` |
+
+\`\`\`sql
+SELECT C.nom, SUM(I.loyer * L.mois) AS montant
+FROM CLIENT C
+INNER JOIN CONTRAT K ON C.idClient = K.idClient
+INNER JOIN LOUER L ON K.idContrat = L.idContrat
+INNER JOIN INSTRUMENT I ON L.idInstrument = I.idInstrument
+GROUP BY C.idClient, C.nom
+HAVING SUM(I.loyer * L.mois) > 300
+ORDER BY montant DESC;
+\`\`\`
+| nom | montant |
+| École Dutilleux | 630 |
+| Orchestre des Ballons | 598 |
+| Lambert Inès | 390 |
+
+## Les deux ensemble
+
+« Parmi les contrats commencés depuis le 1er octobre 2026, quels clients en ont signé au moins deux ? » Deux filtres, de deux natures. La date concerne chaque **contrat** : \`WHERE\`. Le nombre concerne le **groupe** : \`HAVING\`.
+
+\`\`\`sql
+SELECT C.nom, COUNT(*) AS contrats
+FROM CLIENT C
+INNER JOIN CONTRAT K ON C.idClient = K.idClient
+WHERE K.dateDebut >= '2026-10-01'
+GROUP BY C.idClient, C.nom
+HAVING COUNT(*) >= 2;
+\`\`\`
+| nom | contrats |
+| Orchestre des Ballons | 2 |
+
+Une aide pour choisir : la condition a-t-elle besoin d’un \`COUNT\`, d’un \`SUM\` ou d’une \`AVG\` ? Si oui, \`HAVING\`. Sinon, \`WHERE\`.
+
+## L’ordre complet, à savoir par cœur
+
+%flux L’ordre d’écriture : SELECT > FROM et JOIN > WHERE > GROUP BY > HAVING > ORDER BY
+
+L’ordre **d’exécution** est un peu différent. La base commence par \`FROM\`, puis \`WHERE\`, \`GROUP BY\`, \`HAVING\`, et ne traite \`SELECT\` et \`ORDER BY\` qu’à la fin. Cela explique deux mystères. Pourquoi \`WHERE\` ne connaît-il pas le nom donné par \`AS\` ? Il passe avant \`SELECT\`. Pourquoi \`ORDER BY\` le connaît-il ? Il passe après.
+
+!exemple [Une phrase pour l’ordre] « **S**ophie **F**ait **W**agner **G**aiement, **H**ier **O**rgue. » SELECT, FROM, WHERE, GROUP BY, HAVING, ORDER BY. Plus la phrase est bizarre, mieux elle tient.
+
+?! Écrivez les requêtes. 1. Les instruments réparés au moins deux fois, avec leur nombre de réparations. 2. Les boutiques dont les instruments valent plus de 5 000 € au total, sans compter les instruments de moins de 700 €. 3. Les luthiers dont le coût moyen de réparation dépasse 80 €.
+> \`\`\`sql
+> SELECT I.libelle, COUNT(*) AS reparations
+> FROM INSTRUMENT I
+> INNER JOIN REPARATION R ON I.idInstrument = R.idInstrument
+> GROUP BY I.idInstrument, I.libelle
+> HAVING COUNT(*) >= 2;
+> \`\`\`
+> | libelle | reparations |
+> | Violoncelle 4/4 | 2 |
+> \`\`\`sql
+> SELECT B.ville, SUM(I.valeur) AS valeur
+> FROM BOUTIQUE B
+> INNER JOIN INSTRUMENT I ON B.idBoutique = I.idBoutique
+> WHERE I.valeur >= 700
+> GROUP BY B.idBoutique, B.ville
+> HAVING SUM(I.valeur) > 5000;
+> \`\`\`
+> | ville | valeur |
+> | Mirecourt | 13400 |
+> \`\`\`sql
+> SELECT L.nom, AVG(R.cout) AS moyenne
+> FROM LUTHIER L
+> INNER JOIN REPARATION R ON L.idLuthier = R.idLuthier
+> GROUP BY L.idLuthier, L.nom
+> HAVING AVG(R.cout) > 80;
+> \`\`\`
+> | nom | moyenne |
+> | Baldi | 109 |
+
+? « Les villes où habitent au moins deux particuliers. » Où vont les conditions ?
++ Particulier dans WHERE, au moins deux dans HAVING
+~ Les deux dans WHERE
+~ Les deux dans HAVING
+> Être un particulier se juge ligne par ligne. Être au moins deux se juge sur le groupe.
+
+!retenir WHERE trie les lignes avant les tas, HAVING trie les tas après le calcul.
+
+# Une question dans la question | 2
+
+« Lequel est le plus cher ? » demande Céleste. Bastien tape \`WHERE valeur = MAX(valeur)\`. Refus. « Tu demandes deux choses à la fois, dit Yasmine. D’abord : quel est le maximum ? Ensuite : qui l’atteint ? Pose la première entre parenthèses. »
+
+## La sous-requête qui rend une valeur
+
+= Sous-requête : Requête écrite entre parenthèses à l’intérieur d’une autre. La base la calcule d’abord et utilise son résultat.
+
+\`\`\`sql
+SELECT libelle, valeur
+FROM INSTRUMENT
+WHERE valeur = (SELECT MAX(valeur) FROM INSTRUMENT);
+\`\`\`
+| libelle | valeur |
+| Contrebasse | 5200 |
+
+La partie entre parenthèses vaut 5 200. La base remplace, puis répond à la question extérieure.
+
+**Plus cher que la moyenne ?** Même construction, avec un autre signe.
+
+\`\`\`sql
+SELECT libelle, loyer
+FROM INSTRUMENT
+WHERE loyer > (SELECT AVG(loyer) FROM INSTRUMENT)
+ORDER BY loyer DESC;
+\`\`\`
+| libelle | loyer |
+| Contrebasse | 80 |
+| Harpe celtique | 60 |
+| Violoncelle 4/4 | 45 |
+| Hautbois | 42 |
+| Violoncelle 3/4 | 38 |
+| Piano numérique | 35 |
+
+## La sous-requête qui rend une liste
+
+Si la question intérieure peut donner plusieurs réponses, on utilise \`IN\` au lieu de \`=\`.
+
+« Quels clients ont loué un instrument de plus de 3 000 € ? »
+
+\`\`\`sql
+SELECT nom
+FROM CLIENT
+WHERE idClient IN (
+  SELECT K.idClient
+  FROM CONTRAT K
+  INNER JOIN LOUER L ON K.idContrat = L.idContrat
+  INNER JOIN INSTRUMENT I ON L.idInstrument = I.idInstrument
+  WHERE I.valeur > 3000
+);
+\`\`\`
+| nom |
+| Lambert Inès |
+| Orchestre des Ballons |
+
+Une jointure avec \`DISTINCT\` donnerait le même résultat. Les deux réponses sont acceptées. Choisissez la plus claire pour vous.
+
+| Ce que rend la sous-requête | Opérateur |
+| Une seule valeur : MAX, AVG, COUNT… | \`=\`, \`>\`, \`<\` |
+| Une liste de valeurs | \`IN\` |
+
+## La sous-requête après HAVING
+
+« Quel luthier réalise, à lui seul, plus de la moitié du coût des réparations ? » On compare chaque total à un nombre calculé.
+
+\`\`\`sql
+SELECT L.nom, SUM(R.cout) AS total
+FROM LUTHIER L
+INNER JOIN REPARATION R ON L.idLuthier = R.idLuthier
+GROUP BY L.idLuthier, L.nom
+HAVING SUM(R.cout) > (SELECT SUM(cout) / 2 FROM REPARATION);
+\`\`\`
+| nom | total |
+| Baldi | 545 |
+
+Le coût total vaut 745 €, dont la moitié fait 372,50 €. Baldi la dépasse largement.
+
+!attention Une sous-requête ne porte pas toujours sur les mêmes lignes que la requête extérieure. « Plus cher que la moyenne **des violons** » demande un filtre sur les violons à l’intérieur. « **Les violons** plus chers que la moyenne » demande un filtre à l’extérieur. Relisez deux fois la phrase du sujet.
+
+?! Écrivez les requêtes. 1. Les instruments de la même boutique que la harpe celtique, harpe comprise. 2. La réparation la plus récente : instrument, date, motif. 3. Les instruments à cordes dont le loyer est inférieur au loyer moyen des instruments à cordes.
+> \`\`\`sql
+> SELECT libelle
+> FROM INSTRUMENT
+> WHERE idBoutique = (SELECT idBoutique FROM INSTRUMENT WHERE libelle = 'Harpe celtique');
+> \`\`\`
+> | libelle |
+> | Violon 4/4 |
+> | Violon 1/2 |
+> | Violoncelle 4/4 |
+> | Contrebasse |
+> | Saxophone alto |
+> | Harpe celtique |
+> \`\`\`sql
+> SELECT I.libelle, R.dateEntree, R.motif
+> FROM REPARATION R
+> INNER JOIN INSTRUMENT I ON R.idInstrument = I.idInstrument
+> WHERE R.dateEntree = (SELECT MAX(dateEntree) FROM REPARATION);
+> \`\`\`
+> | libelle | dateEntree | motif |
+> | Saxophone alto | 2027-03-08 | Tampons |
+> \`\`\`sql
+> SELECT libelle, loyer
+> FROM INSTRUMENT
+> WHERE idFamille = 1
+>   AND loyer < (SELECT AVG(loyer) FROM INSTRUMENT WHERE idFamille = 1);
+> \`\`\`
+> | libelle | loyer |
+> | Violon 4/4 | 22 |
+> | Violon 1/2 | 16 |
+> | Alto | 26 |
+> | Violoncelle 3/4 | 38 |
+> Dans la troisième, le filtre sur les cordes apparaît deux fois : dehors pour choisir, dedans pour calculer la moyenne.
+
+? Pourquoi \`WHERE loyer > AVG(loyer)\` est-il refusé ?
++ Une fonction d’agrégat ne peut pas se trouver directement dans WHERE
+~ Il manque ORDER BY
+~ AVG ne marche que sur des entiers
+> WHERE regarde une ligne à la fois. La moyenne demande toutes les lignes : il faut la calculer à part, entre parenthèses.
+
+!retenir Deux questions en une ? La première va entre parenthèses. Une valeur : = ou >. Une liste : IN.
+
+# Modifier les données sans trembler | 2
+
+Vendredi, 17 h 58. Bastien veut augmenter le loyer de la clarinette de 2 €. Il tape, il valide. L’écran répond : « 14 lignes modifiées. » Il y a un grand silence dans la boutique. Il avait oublié une ligne. Laquelle ?
+
+## Trois verbes
+
+| Verbe | Action | Modèle |
+| \`INSERT\` | Ajouter une ligne | \`INSERT INTO table (colonnes) VALUES (valeurs)\` |
+| \`UPDATE\` | Changer des valeurs | \`UPDATE table SET colonne = valeur WHERE condition\` |
+| \`DELETE\` | Supprimer des lignes | \`DELETE FROM table WHERE condition\` |
+
+## Ajouter
+
+\`\`\`sql
+INSERT INTO LUTHIER (idLuthier, nom)
+VALUES (4, 'Sorel');
+\`\`\`
+| idLuthier | nom |
+| 1 | Baldi |
+| 2 | Nguyen |
+| 3 | Ferry |
+| 4 | Sorel |
+
+Les valeurs suivent l’ordre des colonnes annoncées. Une colonne que l’on ne cite pas reçoit NULL, si la table l’autorise.
+
+Pour ajouter un contrat avec ses instruments, il faut **deux tables**, et un ordre : d’abord CONTRAT, ensuite LOUER. On ne peut pas relier une ligne à un contrat qui n’existe pas encore.
+
+\`\`\`sql
+INSERT INTO CONTRAT (idContrat, dateDebut, dateFin, idClient)
+VALUES (11, '2027-03-15', '2027-06-30', 8);
+INSERT INTO LOUER (idContrat, idInstrument, mois)
+VALUES (11, 7, 4);
+SELECT *
+FROM LOUER
+WHERE idContrat = 11;
+\`\`\`
+| idContrat | idInstrument | mois |
+| 11 | 7 | 4 |
+
+## Changer
+
+La bonne version de la requête de Bastien :
+
+\`\`\`sql
+UPDATE INSTRUMENT
+SET loyer = loyer + 2
+WHERE idInstrument = 8;
+SELECT idInstrument, libelle, loyer
+FROM INSTRUMENT
+WHERE idFamille = 2;
+\`\`\`
+| idInstrument | libelle | loyer |
+| 7 | Flûte traversière | 20 |
+| 8 | Clarinette | 26 |
+| 9 | Hautbois | 42 |
+| 10 | Trompette | 18 |
+| 11 | Saxophone alto | 30 |
+
+La clarinette passe de 24 à 26 €. Les autres n’ont pas bougé, grâce au \`WHERE\`.
+
+!attention **Sans WHERE, tout y passe.** \`UPDATE INSTRUMENT SET loyer = 26\` met toute la maison à 26 €, contrebasse comprise. \`DELETE FROM CLIENT\` vide la table. Prenez une habitude de chirurgien : écrivez d’abord un \`SELECT\` avec la même condition, regardez les lignes, puis remplacez par \`UPDATE\` ou \`DELETE\`.
+
+On peut changer plusieurs colonnes d’un coup, séparées par des virgules. Le violoncelle 3/4 quitte enfin l’atelier :
+
+\`\`\`sql
+UPDATE REPARATION
+SET dateRetour = '2027-03-10', cout = 135
+WHERE idReparation = 7;
+SELECT idReparation, dateRetour, motif, cout
+FROM REPARATION
+WHERE idInstrument = 5;
+\`\`\`
+| idReparation | dateRetour | motif | cout |
+| 7 | 2027-03-10 | Âme | 135 |
+
+## Supprimer
+
+\`\`\`sql
+DELETE FROM CLIENT
+WHERE idClient = 8;
+SELECT COUNT(*) AS clients
+FROM CLIENT;
+\`\`\`
+| clients |
+| 7 |
+
+Marc Petitjean n’avait aucun contrat : la base accepte. Essayons avec Inès, qui en a deux.
+
+\`\`\`sql
+-- ERREUR : ce client a des contrats
+DELETE FROM CLIENT
+WHERE idClient = 2;
+\`\`\`
+
+La base refuse. Elle protège les contrats d’Inès. Ce garde du corps s’appelle l’intégrité référentielle, et il mérite le chapitre suivant.
+
+?! Écrivez les ordres. 1. Ajouter la boutique 5, à Colmar. 2. Augmenter de 10 % le loyer de tous les instruments à cordes. 3. Enregistrer l’adresse \`lina@haddad.example\` pour Lina Haddad, cliente 6. 4. Supprimer la caisse claire, instrument 14.
+> \`\`\`sql
+> INSERT INTO BOUTIQUE (idBoutique, ville)
+> VALUES (5, 'Colmar');
+> \`\`\`
+> | idBoutique | ville |
+> | 1 | Mirecourt |
+> | 2 | Nancy |
+> | 3 | Épinal |
+> | 4 | Metz |
+> | 5 | Colmar |
+> \`\`\`sql
+> UPDATE INSTRUMENT
+> SET loyer = loyer * 1.1
+> WHERE idFamille = 1;
+> SELECT libelle, loyer
+> FROM INSTRUMENT
+> WHERE idFamille = 1;
+> \`\`\`
+> | libelle | loyer |
+> | Violon 4/4 | 24,2 |
+> | Violon 1/2 | 17,6 |
+> | Alto | 28,6 |
+> | Violoncelle 4/4 | 49,5 |
+> | Violoncelle 3/4 | 41,8 |
+> | Contrebasse | 88 |
+> | Harpe celtique | 66 |
+> \`\`\`sql
+> UPDATE CLIENT
+> SET courriel = 'lina@haddad.example'
+> WHERE idClient = 6;
+> SELECT nom, courriel
+> FROM CLIENT
+> WHERE idClient = 6;
+> \`\`\`
+> | nom | courriel |
+> | Haddad Lina | lina@haddad.example |
+> \`\`\`sql
+> DELETE FROM INSTRUMENT
+> WHERE idInstrument = 14;
+> SELECT COUNT(*) AS instruments
+> FROM INSTRUMENT;
+> \`\`\`
+> | instruments |
+> | 13 |
+
+? On ajoute un contrat et ses instruments. Dans quel ordre ?
++ CONTRAT, puis LOUER
+~ LOUER, puis CONTRAT
+~ L’ordre n’a pas d’importance
+> LOUER désigne un contrat par sa clé étrangère : il doit déjà exister.
+
+!retenir INSERT ajoute, UPDATE change, DELETE supprime. Avant tout UPDATE ou DELETE, un SELECT avec le même WHERE.
+
+# Le garde du corps : l’intégrité | 2
+
+« Pourquoi refuse-t-elle ? » s’énerve Bastien. « C’est une machine têtue. » « C’est une machine honnête, corrige Yasmine. Si elle effaçait Inès, à qui appartiendrait le violoncelle ? »
+
+## Trois sortes de règles
+
+= Contrainte d’intégrité : Règle enregistrée dans la base, que le SGBD fait respecter à chaque ajout, changement ou suppression.
+
+| Contrainte | Elle garantit | Exemple refusé |
+| D’**entité** | La clé primaire est unique et remplie | Un second client numéro 3 |
+| De **domaine** | La valeur est du bon type et dans les limites permises | Un loyer de « beaucoup » |
+| **Référentielle** | La clé étrangère désigne une ligne qui existe | Un contrat pour le client 99 |
+
+= Intégrité référentielle : Règle selon laquelle toute valeur d’une clé étrangère doit exister comme clé primaire dans la table désignée.
+
+## Voir les refus
+
+Un client numéro 99 ? Inconnu.
+
+\`\`\`sql
+-- ERREUR : le client 99 n'existe pas
+INSERT INTO CONTRAT (idContrat, dateDebut, idClient)
+VALUES (12, '2027-03-20', 99);
+\`\`\`
+
+Une seconde boutique numéro 2 ? Le numéro est pris.
+
+\`\`\`sql
+-- ERREUR : la clé primaire existe déjà
+INSERT INTO BOUTIQUE (idBoutique, ville)
+VALUES (2, 'Colmar');
+\`\`\`
+
+Un instrument sans boutique ? La colonne est obligatoire.
+
+\`\`\`sql
+-- ERREUR : la boutique est obligatoire
+INSERT INTO INSTRUMENT (idInstrument, libelle, valeur, loyer, idFamille)
+VALUES (15, 'Basson', 3800, 70, 2);
+\`\`\`
+
+Chaque refus protège l’avenir. Une erreur bloquée à l’entrée coûte dix secondes. La même, trouvée six mois plus tard, coûte une journée.
+
+## Que faire quand on veut vraiment supprimer ?
+
+| Choix | Ce qui se passe | Quand ? |
+| Refuser | Tant qu’il y a des lignes liées, on ne supprime pas | Client, instrument, compte comptable |
+| Supprimer en cascade | Les lignes liées partent avec | Les photos d’une réparation supprimée |
+| Vider le lien | La clé étrangère devient NULL | Le responsable d’un vendeur qui part |
+
+!attention La suppression en cascade est puissante et dangereuse. Supprimer une boutique pourrait emporter ses instruments, leurs locations et leurs réparations. Pour un client qui part, on préfère une colonne \`actif\` à « non » : l’histoire reste, et la comptabilité aussi.
+
+## L’ordre de suppression
+
+Pour supprimer le contrat 9 : d’abord ses lignes dans LOUER, ensuite le contrat. C’est l’ordre inverse de la création. On enlève le toit avant les murs.
+
+\`\`\`sql
+DELETE FROM LOUER
+WHERE idContrat = 9;
+DELETE FROM CONTRAT
+WHERE idContrat = 9;
+SELECT COUNT(*) AS contrats
+FROM CONTRAT;
+\`\`\`
+| contrats |
+| 9 |
+
+?! Pour chaque ordre, dites si la base accepte ou refuse, et pourquoi. 1. Ajouter dans LOUER la ligne (1, 1, 6). 2. Supprimer le luthier 3. 3. Supprimer la famille 3. 4. Ajouter un client numéro 9 sans courriel. 5. Ajouter dans LOUER la ligne (3, 20, 2).
+> 1. Refus. Le couple (1, 1) existe déjà : contrainte d’entité.
+> 2. Accepté. Ferry n’a aucune réparation.
+> 3. Refus. Le piano numérique appartient à la famille 3 : intégrité référentielle.
+> 4. Accepté. Le courriel n’est pas obligatoire.
+> 5. Refus. L’instrument 20 n’existe pas : intégrité référentielle.
+
+? Pourquoi la base refuse-t-elle de supprimer Inès ?
++ Deux contrats désignent son numéro
+~ Son nom est trop long
+~ Elle n’a pas rendu l’instrument
+> La base ne sait rien des instruments rendus. Elle voit seulement que des clés étrangères resteraient sans partenaire.
+
+!retenir Trois gardes : la clé unique, le bon type, la clé étrangère qui existe. On crée du principal vers le lié, on supprime dans l’autre sens.
+
+# Lire la requête d’un autre | 2
+
+Yasmine donne à Bastien une feuille avec une requête imprimée. Aucune question, juste le code. « Qu’est-ce qu’elle raconte ? » Il lit les mots un à un, comme un enfant. Elle l’arrête. « Ne traduis pas les mots. Dis-moi à quoi elle sert. »
+
+## La question d’examen
+
+Le sujet vous donne une requête et demande : « Que permet d’obtenir cette requête ? » La mauvaise réponse décrit le code. La bonne parle **métier**.
+
+\`\`\`sql
+SELECT I.libelle, I.valeur
+FROM INSTRUMENT I
+LEFT JOIN REPARATION R ON I.idInstrument = R.idInstrument
+LEFT JOIN LOUER L ON I.idInstrument = L.idInstrument
+WHERE R.idReparation IS NULL AND L.idContrat IS NULL;
+\`\`\`
+| libelle | valeur |
+| Caisse claire | 300 |
+
+- Mauvaise réponse : « Elle fait deux jointures gauches et teste si les clés sont NULL. »
+- Bonne réponse : « Elle donne le libellé et la valeur des instruments qui n’ont **jamais été réparés ni loués**. Céleste peut s’en servir pour choisir ceux à vendre. »
+
+## Lire dans le bon ordre
+
+%flux On ne lit pas de haut en bas : FROM et JOIN : de quoi parle-t-on ? > WHERE : lesquels ? > GROUP BY : par quoi ? > HAVING : quels groupes ? > SELECT : que montre-t-on ?
+
+## Trouver la panne
+
+Une autre question fréquente : « Cette requête donne un résultat faux. Expliquez et corrigez. » Voici les six pannes les plus courantes.
+
+| Panne | Symptôme | Remède |
+| \`= NULL\` | Aucune ligne | \`IS NULL\` |
+| \`ON\` oublié | Beaucoup trop de lignes | Relier clé étrangère et clé primaire |
+| Colonne absente de \`GROUP BY\` | Refus, ou valeur au hasard | L’ajouter |
+| \`SUM\` dans \`WHERE\` | Refus | \`HAVING\` |
+| \`OR\` sans parenthèses | Des lignes en trop | Parenthèses |
+| \`INNER JOIN\` à la place de \`LEFT JOIN\` | Des lignes manquent | Penser aux solitaires |
+
+!exemple [La panne invisible] « Les instruments qui ne sont pas à l’atelier. » Bastien écrit \`LEFT JOIN REPARATION R ON …\`, puis \`WHERE R.idReparation IS NULL\`. Il manque du monde. Il a cherché ceux qui n’y sont **jamais** allés, alors que l’on voulait ceux qui n’y sont pas **en ce moment**.
+
+Le remède : préciser l’événement dans \`ON\`. On colle seulement les réparations en cours, puis on garde ceux qui n’en ont pas.
+
+\`\`\`sql
+SELECT I.libelle
+FROM INSTRUMENT I
+LEFT JOIN REPARATION R ON I.idInstrument = R.idInstrument
+  AND R.dateRetour IS NULL
+WHERE R.idReparation IS NULL
+  AND I.idBoutique = 2;
+\`\`\`
+| libelle |
+| Alto |
+| Flûte traversière |
+| Clarinette |
+
+Trois instruments de Nancy sur quatre. Le violoncelle 3/4 manque, et c’est juste : il est à l’atelier.
+
+!attention Vous rencontrerez parfois \`NOT IN\` pour chercher les absents. À l’examen, on attend \`LEFT JOIN … IS NULL\`. Entraînez-vous sur cette écriture.
+
+Voici maintenant deux requêtes sans légende.
+
+\`\`\`sql
+-- Requête A
+SELECT B.ville, COUNT(DISTINCT K.idClient) AS n
+FROM BOUTIQUE B
+INNER JOIN INSTRUMENT I ON B.idBoutique = I.idBoutique
+INNER JOIN LOUER L ON I.idInstrument = L.idInstrument
+INNER JOIN CONTRAT K ON L.idContrat = K.idContrat
+GROUP BY B.idBoutique, B.ville;
+\`\`\`
+| ville | n |
+| Mirecourt | 4 |
+| Nancy | 4 |
+| Épinal | 3 |
+
+\`\`\`sql
+-- Requête B
+SELECT I.libelle, SUM(R.cout) AS n
+FROM INSTRUMENT I
+INNER JOIN REPARATION R ON I.idInstrument = R.idInstrument
+GROUP BY I.idInstrument, I.libelle, I.loyer
+HAVING SUM(R.cout) > 3 * I.loyer;
+\`\`\`
+| libelle | n |
+| Violoncelle 3/4 | 120 |
+| Contrebasse | 260 |
+| Trompette | 55 |
+
+?! Dites à quoi servent les requêtes A et B, en une phrase chacune, destinée à Céleste.
+> A : « Pour chaque boutique, voici le nombre de clients différents qui ont loué au moins un de ses instruments. »
+> B : « Voici les instruments dont les réparations ont coûté plus de trois mois de loyer. Leur prix est à revoir. »
+
+?! Corrigez : « le nombre de contrats par client, pour les écoles ». \`SELECT nom, COUNT(*) FROM CLIENT, CONTRAT WHERE type = École GROUP BY idContrat\`.
+> Quatre erreurs. 1. Aucune condition ne relie les deux tables. 2. \`École\` doit être entre apostrophes. 3. Il faut grouper par client, pas par contrat. 4. La colonne \`nom\` doit être dans GROUP BY.
+> \`\`\`sql
+> SELECT C.nom, COUNT(*) AS contrats
+> FROM CLIENT C
+> INNER JOIN CONTRAT K ON C.idClient = K.idClient
+> WHERE C.type = 'École'
+> GROUP BY C.idClient, C.nom;
+> \`\`\`
+> | nom | contrats |
+> | École Dutilleux | 2 |
+> | École Saint-Luc | 1 |
+
+!retenir Pour expliquer une requête, dites à quelle question de l’entreprise elle répond. Pour la corriger, cherchez d’abord les six pannes courantes.
+
+# De la base au tableur | 2
+
+« J’ai la réponse, dit Bastien. Trente lignes. » Mme Perrin tend la main. « Donne-les-moi dans mon tableur. Je veux faire un graphique. » Bastien commence à recopier. Elle lui retire doucement le stylo.
+
+## Exporter le résultat d’une requête
+
+Une base répond, un tableur présente. Entre les deux, le plus simple est un fichier **CSV** : du texte, une ligne par enregistrement, un séparateur entre les colonnes.
+
+\`\`\`
+nom;montant
+École Dutilleux;630
+Lambert Inès;390
+Orchestre des Ballons;598
+\`\`\`
+
+= CSV : Fichier de texte où les valeurs sont séparées par un caractère, souvent un point-virgule en France. Tous les tableurs et toutes les bases savent le lire.
+
+## Quatre pièges à l’ouverture
+
+| Piège | Ce que l’on voit | Remède |
+| Le séparateur | Tout dans la première colonne | Choisir le point-virgule ou la virgule à l’import |
+| L’encodage | \`Ã‰cole\` au lieu d’École | Choisir l’encodage UTF-8 |
+| Les zéros | 88000 reste juste, 01000 devient 1000 | Importer la colonne comme texte |
+| Les décimales | 22.5 compris comme une date ou un texte | Indiquer le séparateur décimal |
+
+Le bon réflexe : ne pas double-cliquer sur le fichier. On ouvre le tableur, puis on **importe**, en choisissant le type de chaque colonne.
+
+## Fichier ou connexion ?
+
+| Solution | Avantage | Limite |
+| Exporter un fichier | Simple, sans accès à la base | Une photo, déjà vieille demain |
+| Relier le tableur à la base | Un clic met à jour | Il faut un droit d’accès en lecture |
+
+Pour un tableau de bord mensuel, la connexion évite douze exports et douze occasions de se tromper.
+
+!attention Un export contient souvent des **données personnelles**. Le fichier sort de la base, donc de ses droits d’accès. On n’exporte que les colonnes utiles, on range le fichier dans un dossier protégé, et on le supprime quand il ne sert plus.
+
+## Qui a le droit de quoi ?
+
+Dans la base, chaque compte reçoit des droits. On donne à chacun **le minimum nécessaire**.
+
+| Table | Vendeur | Luthier | Comptable |
+| INSTRUMENT | Lire | Lire | Lire |
+| CLIENT | Lire, ajouter, modifier | Aucun | Lire |
+| CONTRAT | Lire, ajouter | Aucun | Lire |
+| REPARATION | Lire | Lire, ajouter, modifier | Lire |
+
+Orso n’a pas besoin des adresses des clients. S’il ne les voit pas, personne ne pourra les voler en passant par son compte.
+
+?! Mme Perrin veut chaque lundi un tableau des loyers par boutique. Écrivez la requête à relier au tableur, puis donnez deux avantages de cette solution sur une copie à la main.
+> \`\`\`sql
+> SELECT B.ville, SUM(I.loyer * L.mois) AS loyers
+> FROM BOUTIQUE B
+> INNER JOIN INSTRUMENT I ON B.idBoutique = I.idBoutique
+> INNER JOIN LOUER L ON I.idInstrument = L.idInstrument
+> GROUP BY B.idBoutique, B.ville
+> ORDER BY loyers DESC;
+> \`\`\`
+> | ville | loyers |
+> | Mirecourt | 1320 |
+> | Nancy | 754 |
+> | Épinal | 279 |
+> Avantages : aucune faute de recopie, et des chiffres à jour chaque lundi en un clic. On gagne aussi du temps, et la requête est la même chaque semaine : les résultats se comparent.
+
+? Après l’ouverture d’un CSV, tout est dans la colonne A. Pourquoi ?
++ Le séparateur choisi n’est pas celui du fichier
+~ Le fichier est vide
+~ La base est en panne
+> Le tableur attendait peut-être des virgules et a trouvé des points-virgules.
+
+!retenir La base garde et répond, le tableur calcule et présente. On importe proprement, et l’on n’emporte que les colonnes utiles.
+
+# Bilan du deuxième module : le dossier Metz | 2
+
+Céleste ouvrira Metz le 1er septembre. Elle pose une pile de questions sur le bureau. « Tu as deux heures, comme à l’examen. » Bastien règle son téléphone. Mme Perrin règle le sien, en cachette, pour voir si elle irait plus vite.
+
+## Partie A : comprendre le schéma
+
+?! Question 1. Le schéma permet-il d’enregistrer la date à laquelle un instrument est **réellement** rendu, si le contrat en contient plusieurs et qu’ils reviennent à des dates différentes ? Justifiez et corrigez si besoin.
+> Non. \`dateFin\` est dans CONTRAT : il n’y a qu’une date par contrat, et c’est une date prévue.
+> La date réelle dépend du contrat et de l’instrument : elle va dans LOUER.
+> \`\`\`schema
+> titre La date de retour réelle, par instrument
+> ailleurs CONTRAT, INSTRUMENT
+> LOUER (_#idContrat > CONTRAT, _#idInstrument > INSTRUMENT, mois, dateRetourReelle)
+> \`\`\`
+
+?! Question 2. À Metz, la boutique donnera des cours. Un cours a un jour, une heure et un niveau. Il est donné par un professeur, dans une boutique. Chaque élève est un client. Un élève peut suivre plusieurs cours, et l’on enregistre sa date d’inscription. Complétez le schéma.
+> \`\`\`schema
+> titre Les cours de musique
+> ailleurs CLIENT, BOUTIQUE
+> PROFESSEUR (_idProf, nom, telephone)
+> COURS (_idCours, jour, heure, niveau, #idProf > PROFESSEUR, #idBoutique > BOUTIQUE)
+> SUIVRE (_#idClient > CLIENT, _#idCours > COURS, dateInscription)
+> \`\`\`
+> Un cours a un seul professeur et une seule boutique : deux clés étrangères dans COURS. Un client suit plusieurs cours et un cours reçoit plusieurs clients : table de liaison SUIVRE.
+
+## Partie B : interroger
+
+?! Question 3. Quels instruments pourraient partir à Metz ? Céleste veut ceux qui valent moins de 1 000 € et qui ne sont pas à l’atelier aujourd’hui, c’est-à-dire sans réparation en cours. Affichez le libellé, la valeur et la ville actuelle.
+> \`\`\`sql
+> SELECT I.libelle, I.valeur, B.ville
+> FROM INSTRUMENT I
+> INNER JOIN BOUTIQUE B ON I.idBoutique = B.idBoutique
+> LEFT JOIN REPARATION R ON I.idInstrument = R.idInstrument
+>   AND R.dateRetour IS NULL
+> WHERE I.valeur < 1000 AND R.idReparation IS NULL
+> ORDER BY I.valeur;
+> \`\`\`
+> | libelle | valeur | ville |
+> | Caisse claire | 300 | Épinal |
+> | Violon 1/2 | 450 | Mirecourt |
+> | Trompette | 620 | Épinal |
+> | Flûte traversière | 780 | Nancy |
+> | Violon 4/4 | 900 | Mirecourt |
+> | Clarinette | 950 | Nancy |
+> La condition sur la date de retour est dans \`ON\` : on ne colle que les réparations en cours.
+
+?! Question 4. Pour chaque famille, donnez le nombre de locations et le montant total, du plus élevé au plus faible.
+> \`\`\`sql
+> SELECT F.nom, COUNT(*) AS locations, SUM(I.loyer * L.mois) AS montant
+> FROM FAMILLE F
+> INNER JOIN INSTRUMENT I ON F.idFamille = I.idFamille
+> INNER JOIN LOUER L ON I.idInstrument = L.idInstrument
+> GROUP BY F.idFamille, F.nom
+> ORDER BY montant DESC;
+> \`\`\`
+> | nom | locations | montant |
+> | Cordes | 10 | 1604 |
+> | Vents | 6 | 644 |
+> | Claviers | 1 | 105 |
+> Les percussions n’apparaissent pas : aucune location. Avec LEFT JOIN et \`COUNT(L.idContrat)\`, elles seraient là, avec 0.
+
+?! Question 5. Quels clients ont loué des instruments d’au moins deux boutiques différentes ?
+> \`\`\`sql
+> SELECT C.nom, COUNT(DISTINCT I.idBoutique) AS boutiques
+> FROM CLIENT C
+> INNER JOIN CONTRAT K ON C.idClient = K.idClient
+> INNER JOIN LOUER L ON K.idContrat = L.idContrat
+> INNER JOIN INSTRUMENT I ON L.idInstrument = I.idInstrument
+> GROUP BY C.idClient, C.nom
+> HAVING COUNT(DISTINCT I.idBoutique) >= 2;
+> \`\`\`
+> | nom | boutiques |
+> | École Dutilleux | 2 |
+> | Orchestre des Ballons | 3 |
+> | Fanfare du Val | 2 |
+> Ces clients se déplacent, ou se font livrer. Ils sont les premiers à prévenir de l’ouverture de Metz.
+
+## Partie C : modifier
+
+?! Question 6. Le violon 1/2 (instrument 2) part à Metz (boutique 4). Son loyer baisse de 10 % pour l’ouverture. Écrivez un seul ordre.
+> \`\`\`sql
+> UPDATE INSTRUMENT
+> SET idBoutique = 4, loyer = loyer * 0.9
+> WHERE idInstrument = 2;
+> SELECT libelle, loyer, idBoutique
+> FROM INSTRUMENT
+> WHERE idInstrument = 2;
+> \`\`\`
+> | libelle | loyer | idBoutique |
+> | Violon 1/2 | 14,4 | 4 |
+
+?! Question 7. Bastien propose d’ajouter \`villeBoutique\` dans INSTRUMENT, « pour aller plus vite ». Répondez-lui en trois phrases.
+> INSTRUMENT ne serait plus en troisième forme normale : \`idInstrument\` → \`idBoutique\` → \`ville\`.
+> La ville serait recopiée pour chaque instrument, avec un risque de contradiction lors d’un déménagement.
+> Une jointure avec BOUTIQUE donne la ville sans rien recopier.
+
+## Comptez vos points
+
+| Question | Points | Ce qui les donne |
+| 1 et 2 | 4 | Clés soulignées, dièses, justification |
+| 3 à 5 | 6 | Chemin complet, bon regroupement, syntaxe |
+| 6 | 1 | Le WHERE |
+| 7 | 1 | La dépendance nommée |
+
+Bastien a eu 9 sur 12. Mme Perrin a eu 10. Elle ne l’a dit à personne, sauf à Orso, qui l’a dit à tout le monde.
+
+!retenir Le schéma d’abord, le chemin ensuite, la syntaxe enfin. Dix minutes de SQL par jour valent mieux qu’un dimanche entier.
+
+# Une case, une adresse, une formule | 3
+
+Mme Perrin a ouvert son premier tableur en 1994. Elle s’en souvient comme d’autres de leur premier baiser. Quand Bastien arrive avec sa calculatrice, elle la prend, la range dans un tiroir et ferme à clé. « Ici, on ne calcule pas. On explique au tableur comment calculer. »
+
+## Trois choses dans une case
+
+Une cellule se trouve à un croisement : colonne B, ligne 3, donc **B3**. Elle peut contenir trois choses.
+
+| Contenu | Exemple | Le tableur… |
+| Un texte | Violon 4/4 | L’affiche |
+| Un nombre ou une date | 22 | Peut calculer avec |
+| Une **formule** | \`=B2*C2\` | Calcule et affiche le résultat |
+
+Une formule commence toujours par le signe **=**. Elle ne dit pas « 22 fois 10 ». Elle dit « la case B2 fois la case C2 ». Si le loyer change, le résultat suit tout seul.
+
+\`\`\`feuille
+titre Le contrat de l’École Dutilleux
+| Instrument | Loyer mensuel | Mois | Montant |
+| Violon 4/4 | 22 € | 10 | =B2*C2 {€} |
+| Violon 1/2 | 16 € | 10 | =B3*C3 {€} |
+| Flûte traversière | 20 € | 10 | =B4*C4 {€} |
+| **Total** | | | =SOMME(D2:D4) {€} |
+\`\`\`
+
+Le total vaut 580 €. C’est le nombre trouvé avec une requête SQL au module précédent. Deux outils, une même vérité.
+
+En ligne, touchez « Essayer », changez le loyer du violon, et regardez le total bouger.
+
+## Les signes
+
+| Opération | Signe | Priorité |
+| Puissance | \`^\` | 1 |
+| Multiplier, diviser | \`*\` et \`/\` | 2 |
+| Ajouter, enlever | \`+\` et \`-\` | 3 |
+| Coller deux textes | \`&\` | 4 |
+| Comparer | \`=\`, \`<>\`, \`<\`, \`>\`, \`<=\`, \`>=\` | 5 |
+
+Les parenthèses passent avant tout le reste. \`=(A1+B1)/2\` fait la moyenne. \`=A1+B1/2\` fait autre chose : elle ne divise que B1.
+
+## Les zones
+
+\`D2:D4\` veut dire « de D2 **à** D4 » : trois cases. \`D2;D4\` veut dire « D2 **et** D4 » : deux cases. Un seul signe change tout.
+
+| Fonction | Rôle |
+| \`SOMME\` | Additionner |
+| \`MOYENNE\` | Faire la moyenne des cases remplies |
+| \`MIN\`, \`MAX\` | Trouver la plus petite, la plus grande valeur |
+| \`NB\`, \`NBVAL\` | Compter les nombres, compter les cases remplies |
+
+!attention Une case vide et une case à zéro ne sont pas pareilles. \`MOYENNE(10 ; 20 ; vide)\` donne 15. \`MOYENNE(10 ; 20 ; 0)\` donne 10.
+
+?! La colonne B contient les recettes de janvier à mars, en B2, B3 et B4. Écrivez les formules pour : le total, la moyenne, la part de janvier dans le total, l’écart entre le meilleur et le plus mauvais mois.
+> Total : \`=SOMME(B2:B4)\`.
+> Moyenne : \`=MOYENNE(B2:B4)\`.
+> Part de janvier : \`=B2/SOMME(B2:B4)\`, affichée en pourcentage.
+> Écart : \`=MAX(B2:B4)-MIN(B2:B4)\`.
+
+? Que calcule \`=SOMME(A1;A5)\` ?
++ A1 plus A5
+~ La somme de A1 à A5
+~ La moyenne de A1 et A5
+> Le point-virgule veut dire « et ». Pour aller de A1 à A5, il faut les deux-points.
+
+!retenir Une formule cite des adresses, jamais des nombres. Deux-points : de… à. Point-virgule : et.
+
+# Le dollar qui retient | 3
+
+Bastien écrit une formule parfaite en C3. Il la tire vers le bas. C4 est fausse. C5 aussi. « Elle est vexée ? » « Elle a bougé, dit Mme Perrin. Tu ne lui as pas dit de rester. »
+
+## Une adresse relative avance
+
+Quand on recopie une formule vers le bas, les lignes avancent. Vers la droite, les colonnes avancent. Le plus souvent, c’est exactement ce que l’on veut : chaque ligne regarde ses propres cases.
+
+Mais si tout le monde doit regarder **la même case**, il faut l’attacher.
+
+\`\`\`feuille
+titre La hausse des loyers, avec un taux unique
+| Hausse | 5 % | |
+| Instrument | Loyer actuel | Nouveau loyer |
+| Violon 4/4 | 22 € | =B3*(1+$B$1) {€2} |
+| Alto | 26 € | =B4*(1+$B$1) {€2} |
+| Violoncelle 4/4 | 45 € | =B5*(1+$B$1) {€2} |
+\`\`\`
+
+Sans dollars, la formule de C4 chercherait le taux en B2, où se trouve un texte. Le résultat serait une erreur.
+
+## Quatre écritures, une même case
+
+| Écriture | Ce qui est bloqué | Recopiée vers le bas | Recopiée à droite |
+| \`B1\` | Rien | \`B2\` | \`C1\` |
+| \`$B$1\` | Colonne et ligne | \`$B$1\` | \`$B$1\` |
+| \`B$1\` | La ligne | \`B$1\` | \`C$1\` |
+| \`$B1\` | La colonne | \`$B2\` | \`$B1\` |
+
+Le dollar bloque **ce qui le suit**. Devant la lettre, il bloque la colonne. Devant le chiffre, il bloque la ligne.
+
+= Référence relative : Adresse qui se décale quand on recopie la formule, comme B1.
+
+= Référence absolue : Adresse qui ne bouge jamais, comme $B$1.
+
+= Référence mixte : Adresse dont une seule partie est bloquée, comme $B1 ou B$1.
+
+## Le tableau à deux entrées
+
+Une seule formule pour tout un tableau : c’est le grand classique des sujets. Le loyer est en colonne A, la durée en ligne 1.
+
+\`\`\`feuille
+titre Montant selon le loyer et la durée
+| Loyer | 3 | 6 | 12 |
+| 20 € | =$A2*B$1 {€} | =$A2*C$1 {€} | =$A2*D$1 {€} |
+| 30 € | =$A3*B$1 {€} | =$A3*C$1 {€} | =$A3*D$1 {€} |
+| 45 € | =$A4*B$1 {€} | =$A4*C$1 {€} | =$A4*D$1 {€} |
+\`\`\`
+
+La formule écrite en B2 est \`=$A2*B$1\`. Le loyer reste toujours en **colonne** A : on bloque A. La durée reste toujours en **ligne** 1 : on bloque 1. On recopie à droite, puis vers le bas, et c’est fini.
+
+!exemple [La question à se poser] Mettez le doigt sur la case de départ. « Si je descends, cette adresse doit-elle descendre avec moi ? » Non : dollar devant le chiffre. « Si je vais à droite, doit-elle me suivre ? » Non : dollar devant la lettre.
+
+?! En D5 se trouve \`=$B5*D$2+$F$1\`. Que devient cette formule recopiée en E7 ?
+> On va d’une colonne à droite et de deux lignes vers le bas.
+> \`$B5\` devient \`$B7\`. \`D$2\` devient \`E$2\`. \`$F$1\` ne bouge pas.
+> Résultat : \`=$B7*E$2+$F$1\`.
+
+?! Un tableau donne les recettes de chaque boutique, de B2 à B4, avec le total en B5. Écrivez en C2 la formule du pourcentage de chaque boutique, à recopier jusqu’en C4.
+> \`=B2/B$5\`. En descendant, B2 doit avancer, B5 doit rester. On peut aussi écrire \`$B$5\`.
+
+? Une formule doit être recopiée seulement vers le bas. Le taux est en F1. Quelle écriture suffit ?
++ \`F$1\`
+~ \`$F1\`
+~ \`F1\`
+> Seule la ligne risque de bouger. Bloquer aussi la colonne, \`$F$1\`, marche tout autant.
+
+!retenir Le dollar bloque ce qui le suit. Avant de recopier, demandez-vous pour chaque adresse : doit-elle me suivre ?
+
+# Une case pour chaque règle | 3
+
+« La caution passe de deux à trois mois », annonce Céleste. Bastien ouvre la feuille. Le 2 est écrit dans 214 formules. Il en change 211. Les trois autres se cachent très bien.
+
+## La cellule de paramètre
+
+= Cellule de paramètre : Case réservée à une valeur qui peut changer, comme un taux ou un seuil. Les formules la citent au lieu de répéter la valeur.
+
+Une règle qui peut changer a droit à sa case. Une case, un nom, une unité.
+
+\`\`\`feuille
+titre La fiche de location, avec ses paramètres
+| Mois de caution | 3 | |
+| Frais de dossier | 15 € | |
+| Taux de TVA | 20 % | |
+| Instrument | Loyer hors taxes | À payer le premier jour |
+| Violon 4/4 | 22 € | =B5*(1+$B$3)+B5*$B$1+$B$2 {€2} |
+| Harpe celtique | 60 € | =B6*(1+$B$3)+B6*$B$1+$B$2 {€2} |
+\`\`\`
+
+Le client paie le premier mois avec la TVA, la caution sans TVA, et les frais. Pour le violon : 26,40 + 66 + 15 = 107,40 €.
+
+Demain, si la caution change, on modifie **une** case. Bastien peut rentrer chez lui.
+
+## Donner un nom à une case
+
+Un nom rend une formule lisible. Au lieu de \`$B$3\`, on écrit \`TauxTVA\`.
+
+\`\`\`feuille
+titre La même idée, avec des noms
+| Mois de caution | 3 | |
+| Taux de TVA | 20 % | |
+| Instrument | Loyer hors taxes | Loyer toutes taxes | Caution |
+| Violon 4/4 | 22 € | =B4*(1+TauxTVA) {€2} | =B4*MoisCaution {€} |
+| Contrebasse | 80 € | =B5*(1+TauxTVA) {€2} | =B5*MoisCaution {€} |
+nom MoisCaution = $B$1
+nom TauxTVA = $B$2
+\`\`\`
+
+Trois avantages : la formule se lit comme une phrase, le nom est **toujours absolu**, et l’on ne se trompe plus de case. Règles d’écriture : pas d’espace, on commence par une lettre, et l’on évite un nom qui ressemble à une adresse, comme \`TVA20\`.
+
+On peut aussi nommer une **zone** : \`Loyers\` pour \`B2:B40\`. \`=MOYENNE(Loyers)\` se passe d’explication.
+
+!attention « Écrire en dur » veut dire taper un nombre dans une formule, comme \`=B5*1,2\`. C’est la faute la plus sanctionnée dans les sujets de tableur. Exception : les vraies constantes, comme 12 mois dans une année.
+
+## Séparer les rôles
+
+Un classeur propre a trois zones, de couleurs différentes.
+
+%flux Du plus libre au plus protégé : Paramètres et saisies > Calculs > Résultats
+
+| Zone | Qui la modifie ? |
+| Paramètres | Le responsable, rarement |
+| Saisies | L’utilisateur, chaque jour |
+| Calculs et résultats | Personne : ce sont des formules |
+
+?! Une feuille contient en D8 la formule \`=C8*0,055+12\`. Trouvez deux défauts et proposez une meilleure écriture.
+> 1. Le taux de 5,5 % est écrit en dur. S’il change, il faudra chercher toutes les formules.
+> 2. Le nombre 12 n’est pas expliqué : est-ce un prix, un nombre de mois, des frais ?
+> Correction : créer deux cases nommées, par exemple \`TauxTVAReduit\` et \`FraisPort\`, puis écrire \`=C8*TauxTVAReduit+FraisPort\`.
+
+? Lequel de ces nombres peut rester écrit en dur ?
++ 12, pour passer d’un mois à une année
+~ 20 %, le taux de TVA
+~ 15 €, les frais de dossier
+> Le nombre de mois dans une année ne changera pas. Un taux et un tarif, si.
+
+!retenir Une règle, une case, un nom. Un nombre tapé dans une formule est une erreur qui attend son heure.
+
+# Ce que l’on voit et ce qui est vrai | 3
+
+La feuille affiche 33 €, 33 € et 33 €. Le total affiche 100 €. « Ton tableur ne sait pas compter », triomphe Orso. Mme Perrin ajuste ses lunettes. « Il sait trop bien compter. »
+
+## Le format change l’habit, pas la valeur
+
+\`\`\`feuille
+titre Un tiers de 100 euros, trois fois
+| Part | Affiché sans décimale | Affiché avec deux décimales | Arrondi pour de vrai |
+| 1 | =100/3 {€0} | =100/3 {€2} | =ARRONDI(100/3;2) {€2} |
+| 2 | =100/3 {€0} | =100/3 {€2} | =ARRONDI(100/3;2) {€2} |
+| 3 | =100/3 {€0} | =100/3 {€2} | =ARRONDI(100/3;2) {€2} |
+| **Total** | =SOMME(B2:B4) {€0} | =SOMME(C2:C4) {€2} | =SOMME(D2:D4) {€2} |
+\`\`\`
+
+Dans les colonnes B et C, la case contient 33,33333… Le **format** en cache une partie. Le total est juste, mais il ne correspond pas à ce que l’œil additionne. En colonne D, \`ARRONDI\` a vraiment coupé la valeur. Le total vaut 99,99 €.
+
+## Laquelle choisir ?
+
+Une facture se paie au centime. Le client doit pouvoir refaire l’addition. On **arrondit** donc les montants qui seront payés. En revanche, on n’arrondit pas les étapes intermédiaires d’un long calcul, sinon les petits écarts s’ajoutent.
+
+| Fonction | Exemple | Résultat |
+| \`ARRONDI(x;2)\` | 107,456 | 107,46 |
+| \`ARRONDI(x;0)\` | 107,456 | 107 |
+| \`ARRONDI(x;-1)\` | 107,456 | 110 |
+| \`ARRONDI.SUP(x;0)\` | 107,1 | 108 |
+| \`ARRONDI.INF(x;0)\` | 107,9 | 107 |
+| \`ENT(x)\` | 107,9 | 107 |
+
+Le second nombre donne la quantité de décimales. Un nombre négatif arrondit à la dizaine, à la centaine…
+
+!exemple [Compter des cartons] Un carton contient 12 cahiers de musique. Il en faut 100. \`100/12\` donne 8,33. On ne commande pas 8,33 cartons, ni 8. Il faut \`=ARRONDI.SUP(100/12;0)\`, donc 9.
+
+## Les pourcentages
+
+Un pourcentage est un nombre plus petit que 1, bien habillé. 5 % vaut 0,05.
+
+| Je veux… | J’écris… |
+| 5 % de B2 | \`=B2*5%\` |
+| B2 augmenté de 5 % | \`=B2*(1+5%)\` |
+| B2 diminué de 5 % | \`=B2*(1-5%)\` |
+| L’évolution de B2 à C2 | \`=(C2-B2)/B2\` |
+| Le prix hors taxes à partir du prix TTC | \`=B2/(1+20%)\` |
+
+!attention Pour revenir en arrière, on **divise**. Un prix de 120 € TTC à 20 % donne 100 € hors taxes : \`120/1,2\`. Enlever 20 % donnerait 96 €, ce qui est faux.
+
+?! Le prix d’un violon passe de 900 € à 855 €. Écrivez la formule de l’évolution, avec 900 en B2 et 855 en C2. Donnez le résultat. Puis Céleste veut revenir à 900 € : de quel pourcentage faut-il augmenter 855 € ?
+> \`=(C2-B2)/B2\`, soit -45 / 900 = -5 %.
+> Retour : (900 - 855) / 855 = 45 / 855 = 5,26 % environ. Baisser de 5 %, puis remonter de 5 %, ne ramène pas au point de départ : le pourcentage ne s’applique plus à la même base.
+
+? Une case affiche 12 %, mais contient 0,1249. Que donne \`=B1*1000\` ?
++ 124,9
+~ 120
+~ 12 000
+> Le tableur calcule avec la valeur vraie, pas avec l’habit.
+
+!retenir Le format habille, ARRONDI coupe. On arrondit ce que l’on paie, pas les étapes du calcul.
+
+# Quand la feuille décide | 3
+
+« Livraison gratuite à partir de 100 €. » La règle de Céleste tient sur une affichette. Sur l’écran, Bastien écrit « 0 » ou « 12 » à la main, client après client. À la soixantième ligne, il offre une livraison à quelqu’un qui a loué une flûte.
+
+## Une question, deux réponses
+
+La fonction \`SI\` prend trois morceaux.
+
+\`\`\`tableur
+=SI(condition ; valeur si vrai ; valeur si faux)
+\`\`\`
+
+\`\`\`feuille
+titre Les frais de livraison
+| Seuil | 100 € | |
+| Frais | 12 € | |
+| Client | Montant | Livraison |
+| École Dutilleux | 580 € | =SI(B4>=$B$1;0;$B$2) {€} |
+| Haddad Lina | 35 € | =SI(B5>=$B$1;0;$B$2) {€} |
+| Moreau Théo | 100 € | =SI(B6>=$B$1;0;$B$2) {€} |
+\`\`\`
+
+Théo est exactement à 100 €. « À partir de 100 » comprend 100 : on écrit \`>=\`. Avec \`>\`, il paierait sa livraison, et il aurait raison de se plaindre.
+
+## Traduire les mots en signes
+
+| Le texte dit | Vous écrivez |
+| « à partir de », « au moins », « dès » | \`>=\` |
+| « plus de », « au-delà de », « strictement supérieur » | \`>\` |
+| « jusqu’à », « au plus », « ne dépasse pas » | \`<=\` |
+| « moins de », « en dessous de » | \`<\` |
+| « différent de », « sauf » | \`<>\` |
+
+Un **texte** dans une formule se met entre guillemets : \`=SI(C2="École";10%;0)\`. Oublier les guillemets donne l’erreur \`#NOM?\`.
+
+## Trois présentations du même calcul
+
+« Remise de 10 % pour les écoles. » On peut écrire :
+
+- \`=SI(C2="École";B2*0,9;B2)\` : deux calculs complets ;
+- \`=B2*(1-SI(C2="École";10%;0))\` : un seul calcul, la décision porte sur le taux ;
+- une colonne pour le **taux**, une autre pour le **montant**.
+
+La troisième est la plus claire. On voit le taux, on peut le vérifier. Dans une copie, une étape visible vaut mieux qu’une formule géniale.
+
+\`\`\`feuille
+titre Une colonne pour décider, une colonne pour calculer
+| Taux école | 10 % | | |
+| Client | Type | Montant | Taux | Net à payer |
+| École Dutilleux | École | 580 € | =SI(B3="École";$B$1;0) {%} | =C3*(1-D3) {€} |
+| Lambert Inès | Particulier | 270 € | =SI(B4="École";$B$1;0) {%} | =C4*(1-D4) {€} |
+| École Saint-Luc | École | 200 € | =SI(B5="École";$B$1;0) {%} | =C5*(1-D5) {€} |
+\`\`\`
+
+## Une case vide qui reste vide
+
+Une formule tirée trop bas affiche une longue colonne de zéros. On ajoute un test : \`=SI(B7="";"";B7*C7)\`. Les deux guillemets collés veulent dire « rien ». La feuille reste propre, et les nouvelles lignes se calculent dès qu’on les remplit.
+
+?! Écrivez les formules. 1. En C2, afficher « Relancer » si la date d’échéance en B2 est passée, sinon rien. La date du jour est en F1. 2. En D2, calculer une pénalité de 2 % du montant B2 si le retard en jours, en C2, est supérieur à 30, sinon 0.
+> 1. \`=SI(B2<$F$1;"Relancer";"")\`.
+> 2. \`=SI(C2>30;B2*2%;0)\`. Mieux : mettre 2 % et 30 dans deux cases de paramètres.
+
+? « Remise pour toute location de plus de 6 mois. » Le nombre de mois est en C2. Quelle condition ?
++ \`C2>6\`
+~ \`C2>=6\`
+~ \`C2<6\`
+> « Plus de 6 » ne comprend pas 6. Pour « à partir de 6 mois », il aurait fallu \`>=\`.
+
+!retenir SI : une question, une réponse si oui, une réponse si non. Le sort du seuil exact se lit dans les mots du sujet.
+
+# Plusieurs conditions à la fois | 3
+
+La règle grandit. « Caution gratuite pour les écoles **et** les orchestres, **sauf** si elles ont une facture en retard. » Orso résume : « En gros, on fait confiance à ceux qui paient. » Il faut maintenant le dire au tableur.
+
+## ET, OU, NON
+
+| Fonction | Vraie quand… |
+| \`ET(a;b;c)\` | **Toutes** les conditions sont vraies |
+| \`OU(a;b;c)\` | **Au moins une** est vraie |
+| \`NON(a)\` | La condition est fausse |
+
+\`\`\`feuille
+titre Qui est dispensé de caution ?
+| Client | Type | Factures en retard | Dispense |
+| École Dutilleux | École | 0 | =SI(ET(OU(B2="École";B2="Orchestre");C2=0);"Oui";"Non") |
+| Fanfare du Val | Orchestre | 1 | =SI(ET(OU(B3="École";B3="Orchestre");C3=0);"Oui";"Non") |
+| Lambert Inès | Particulier | 0 | =SI(ET(OU(B4="École";B4="Orchestre");C4=0);"Oui";"Non") |
+\`\`\`
+
+Construisez de l’intérieur vers l’extérieur. D’abord \`OU\` : école ou orchestre ? Ensuite \`ET\` : et aucune facture en retard ? Enfin \`SI\` : que répondre ?
+
+!attention Le « et » du français est trompeur. « Gratuit pour les écoles **et** les orchestres » s’écrit avec \`OU\` : un client ne peut pas être les deux en même temps.
+
+## Trois réponses ou plus
+
+\`SI\` ne donne que deux réponses. Pour trois, on met un \`SI\` dans un \`SI\`. On avance **dans l’ordre**, du plus grand au plus petit, ou l’inverse.
+
+« Usure : au-dessus de 60 % de la valeur en réparations, vendre. De 30 à 60 %, surveiller. En dessous, garder. »
+
+\`\`\`feuille
+titre Garder, surveiller ou vendre ?
+| Instrument | Valeur | Réparations | Part | Conseil |
+| Violon 4/4 | 900 € | 35 € | =C2/B2 {%0} | =SI(D2>60%;"Vendre";SI(D2>=30%;"Surveiller";"Garder")) |
+| Vieux tuba | 400 € | 290 € | =C3/B3 {%0} | =SI(D3>60%;"Vendre";SI(D3>=30%;"Surveiller";"Garder")) |
+| Accordéon | 700 € | 230 € | =C4/B4 {%0} | =SI(D4>60%;"Vendre";SI(D4>=30%;"Surveiller";"Garder")) |
+\`\`\`
+
+Le deuxième \`SI\` ne répète pas « et inférieur à 60 % ». Si l’on arrive là, c’est que la première réponse était non.
+
+**Compter les SI.** Pour *n* réponses, il faut *n* moins un \`SI\`, et autant de parenthèses à fermer à la fin.
+
+## SI.CONDITIONS, pour respirer
+
+Les versions récentes proposent une forme plus lisible : une condition, sa réponse, la condition suivante…
+
+\`\`\`tableur
+=SI.CONDITIONS(D2>60%;"Vendre";D2>=30%;"Surveiller";VRAI;"Garder")
+\`\`\`
+
+La dernière condition, \`VRAI\`, veut dire « dans tous les autres cas ». Sans elle, une ligne imprévue afficherait \`#N/A\`.
+
+## Dessiner avant d’écrire
+
+Au-delà de deux conditions, faites un tableau de décision. Il évite les oublis.
+
+| École ou orchestre ? | Retard ? | Caution |
+| Oui | Non | 0 mois |
+| Oui | Oui | 1 mois |
+| Non | Non | 2 mois |
+| Non | Oui | 3 mois |
+
+\`=SI(OU(B2="École";B2="Orchestre");SI(C2=0;0;1);SI(C2=0;2;3))\`. Chaque ligne du tableau devient une réponse de la formule.
+
+?! Un théâtre fixe ses tarifs. Moins de 12 ans : 8 €. De 12 à 25 ans : 14 €. Plus de 25 ans : 22 €. Le mardi, tout le monde paie 8 €. L’âge est en B2, le jour en C2. Écrivez la formule.
+> \`=SI(OU(B2<12;C2="mardi");8;SI(B2<=25;14;22))\`.
+> On regroupe les deux cas à 8 € avec \`OU\`. Le deuxième \`SI\` ne teste que 25, car les moins de 12 ans sont déjà servis.
+
+? Combien de réponses différentes peut donner une formule avec trois SI emboîtés ?
++ 4
+~ 3
+~ 6
+> Toujours un de plus que le nombre de SI.
+
+!retenir ET : toutes. OU : au moins une. On construit de l’intérieur vers l’extérieur, et l’on dessine un tableau de décision avant une longue formule.
+
+# Compter ceux qui correspondent | 3
+
+« Combien de violons ? Combien de retards ? Combien d’écoles qui louent plus de 200 € ? » Céleste parle vite. Avant, Bastien triait, puis comptait à l’écran avec le bout du crayon. L’écran garde quelques traces.
+
+## NB.SI : une condition
+
+\`\`\`tableur
+=NB.SI(plage ; critère)
+\`\`\`
+
+\`\`\`feuille
+titre Les locations du trimestre
+| Client | Type | Famille | Montant |
+| École Dutilleux | École | Cordes | 380 € |
+| École Dutilleux | École | Vents | 200 € |
+| Lambert Inès | Particulier | Cordes | 270 € |
+| Orchestre des Ballons | Orchestre | Cordes | 354 € |
+| Moreau Théo | Particulier | Vents | 150 € |
+| École Saint-Luc | École | Cordes | 104 € |
+| École Saint-Luc | École | Vents | 96 € |
+| Haddad Lina | Particulier | Claviers | 105 € |
+| **Locations d’écoles** | | | =NB.SI(B2:B9;"École") |
+| **Au moins 200 €** | | | =NB.SI(D2:D9;">=200") |
+| **Écoles et cordes** | | | =NB.SI.ENS(B2:B9;"École";C2:C9;"Cordes") |
+\`\`\`
+
+## Écrire le critère
+
+| Je cherche | J’écris |
+| Un texte exact | \`"École"\` |
+| Un nombre exact | \`200\` |
+| Une comparaison | \`">=200"\`, le tout entre guillemets |
+| Une comparaison avec la case F1 | \`">="&F1\` |
+| Différent de vide | \`"<>"\` |
+| Un début de texte | \`"École*"\` |
+
+Dans \`">="&F1\`, le signe est du texte, l’adresse est dehors. Le \`&\` les colle. Écrire \`">=F1"\` chercherait le texte « F1 » : le résultat serait 0, sans message d’erreur.
+
+L’étoile \`*\` remplace n’importe quels caractères, comme le \`%\` de SQL.
+
+## NB.SI.ENS : plusieurs conditions
+
+On enchaîne les couples : plage, critère, plage, critère. **Toutes** les conditions doivent être vraies. Les plages doivent avoir la **même taille**.
+
+Et pour « ou » ? On additionne deux comptages : \`=NB.SI(B2:B9;"École")+NB.SI(B2:B9;"Orchestre")\`. Attention à ne pas compter deux fois une ligne qui remplirait les deux conditions.
+
+## Les trois autres compteurs
+
+| Fonction | Elle compte | Exemple : 12, « absent », vide, 0 |
+| \`NB\` | Les nombres | 2 |
+| \`NBVAL\` | Tout ce qui n’est pas vide | 3 |
+| \`NB.VIDE\` | Les cases vides | 1 |
+
+!exemple [Un pourcentage en une formule] La part des écoles dans les locations : \`=NB.SI(B2:B9;"École")/NBVAL(B2:B9)\`. Ici, 4 sur 8, soit 50 %.
+
+?! La colonne C contient des dates de retour, vides si l’instrument n’est pas rendu. La colonne B contient les dates prévues. La date du jour est en F1. Écrivez : 1. le nombre d’instruments non rendus, de la ligne 2 à la ligne 50, sachant que la colonne A est toujours remplie quand la ligne sert ; 2. le nombre de retards, c’est-à-dire non rendus et date prévue dépassée.
+> 1. \`=NBVAL(A2:A50)-NBVAL(C2:C50)\`. Compter les vides de C jusqu’à 50 compterait aussi les lignes inutilisées.
+> 2. \`=NB.SI.ENS(A2:A50;"<>";C2:C50;"";B2:B50;"<"&F1)\`.
+
+? Que donne \`=NB.SI(D2:D9;">200")\` dans la feuille ci-dessus ?
++ 3
+~ 4
+~ 8
+> 380, 270 et 354. La location à 200 € exactement ne compte pas avec le signe \`>\`.
+
+!retenir Le critère se met entre guillemets, l’adresse reste dehors, et le & fait la colle.
+
+# Additionner ce qui correspond | 3
+
+Mme Perrin ne compte pas les locations. Elle compte l’argent. « Combien ont rapporté les cordes ? Et les cordes louées par des écoles ? » Même technique, un morceau de plus.
+
+## SOMME.SI et SOMME.SI.ENS
+
+\`\`\`tableur
+=SOMME.SI(plage du critère ; critère ; plage à additionner)
+=SOMME.SI.ENS(plage à additionner ; plage 1 ; critère 1 ; plage 2 ; critère 2)
+\`\`\`
+
+!attention La plage à additionner est **en dernier** dans \`SOMME.SI\`, et **en premier** dans \`SOMME.SI.ENS\`. Un truc : quand il y a plusieurs conditions, on annonce d’abord ce que l’on veut, puis on énumère.
+
+\`\`\`feuille
+titre Les recettes par famille et par type de client
+| Type | Famille | Montant | | Famille | Total | dont écoles |
+| École | Cordes | 380 € | | Cordes | =SOMME.SI($B$2:$B$9;E2;$C$2:$C$9) {€} | =SOMME.SI.ENS($C$2:$C$9;$B$2:$B$9;E2;$A$2:$A$9;"École") {€} |
+| École | Vents | 200 € | | Vents | =SOMME.SI($B$2:$B$9;E3;$C$2:$C$9) {€} | =SOMME.SI.ENS($C$2:$C$9;$B$2:$B$9;E3;$A$2:$A$9;"École") {€} |
+| Particulier | Cordes | 270 € | | Claviers | =SOMME.SI($B$2:$B$9;E4;$C$2:$C$9) {€} | =SOMME.SI.ENS($C$2:$C$9;$B$2:$B$9;E4;$A$2:$A$9;"École") {€} |
+| Orchestre | Cordes | 354 € | | **Total** | =SOMME(F2:F4) {€} | =SOMME(G2:G4) {€} |
+| Particulier | Vents | 150 € | | | | |
+| École | Cordes | 104 € | | | | |
+| École | Vents | 96 € | | | | |
+| Particulier | Claviers | 105 € | | | | |
+\`\`\`
+
+Les plages sont bloquées avec des dollars, le critère E2 reste libre. Une seule formule, recopiée vers le bas, sert toutes les familles.
+
+**Le contrôle de l’auditeur** : le total des familles doit être égal à la somme de toute la colonne C. S’il manque de l’argent, c’est qu’une famille a été mal écrite quelque part.
+
+## Les moyennes et les extrêmes
+
+| Fonction | Exemple |
+| \`MOYENNE.SI\` | \`=MOYENNE.SI(A2:A9;"École";C2:C9)\` |
+| \`MOYENNE.SI.ENS\` | \`=MOYENNE.SI.ENS(C2:C9;A2:A9;"École";B2:B9;"Cordes")\` |
+| \`MAX.SI.ENS\` | \`=MAX.SI.ENS(C2:C9;A2:A9;"École")\` |
+| \`MIN.SI.ENS\` | \`=MIN.SI.ENS(C2:C9;A2:A9;"École")\` |
+
+\`MOYENNE.SI\` suit l’ordre de \`SOMME.SI\`. Toutes les fonctions en \`.ENS\` suivent l’ordre de \`SOMME.SI.ENS\`. Si aucune ligne ne correspond, une moyenne donne \`#DIV/0!\` : on diviserait par zéro.
+
+## Entre deux dates
+
+« Les recettes du premier trimestre » demande deux conditions sur la **même** colonne.
+
+\`\`\`feuille
+titre Les recettes entre deux dates
+| Du | 01/01/2027 | |
+| Au | 31/03/2027 | |
+| Recettes | =SOMME.SI.ENS(B6:B10;A6:A10;">="&B1;A6:A10;"<="&B2) {€} | |
+| | | |
+| Date | Montant | |
+| 12/12/2026 | 354 € | |
+| 08/01/2027 | 105 € | |
+| 15/01/2027 | 244 € | |
+| 20/02/2027 | 120 € | |
+| 02/04/2027 | 90 € | |
+\`\`\`
+
+?! À partir de la feuille « Les recettes par famille », écrivez : 1. le total des particuliers ; 2. la moyenne des locations de cordes ; 3. la part des écoles dans le total, en pourcentage ; 4. le total des locations d’au moins 200 € faites par des écoles.
+> 1. \`=SOMME.SI(A2:A9;"Particulier";C2:C9)\`, soit 270 + 150 + 105 = 525 €.
+> 2. \`=MOYENNE.SI(B2:B9;"Cordes";C2:C9)\`, soit (380 + 270 + 354 + 104) / 4 = 277 €.
+> 3. \`=SOMME.SI(A2:A9;"École";C2:C9)/SOMME(C2:C9)\`, soit 780 / 1 659 = 47 %.
+> 4. \`=SOMME.SI.ENS(C2:C9;A2:A9;"École";C2:C9;">=200")\`, soit 580 €.
+
+? Dans \`=SOMME.SI.ENS(C2:C9;B2:B9;"Vents";A2:A9;"École")\`, quelle plage est additionnée ?
++ C2:C9
+~ B2:B9
+~ A2:A9
+> En .ENS, on annonce d’abord ce que l’on additionne.
+
+!retenir SOMME.SI : la somme à la fin. SOMME.SI.ENS : la somme au début. Et l’on contrôle toujours que les parties refont le tout.
+
+# Trouver dans un catalogue | 3
+
+Le client dit : « Je prends le V-044. » Bastien fait défiler dix-huit cents lignes. Le client regarde sa montre, puis le plafond, puis la porte. Mme Perrin arrive, tape une formule, et le prix apparaît avant que la porte ne bouge.
+
+## RECHERCHEV, le chercheur vertical
+
+\`\`\`tableur
+=RECHERCHEV(valeur cherchée ; tableau ; numéro de colonne ; FAUX)
+\`\`\`
+
+Elle descend dans la **première colonne** du tableau, trouve la valeur, puis va à droite chercher la colonne demandée.
+
+\`\`\`feuille
+titre Le devis qui se remplit tout seul
+| Code | Instrument | Loyer | Mois | Montant |
+| V-044 | =RECHERCHEV(A2;Catalogue!$A$2:$C$7;2;FAUX) | =RECHERCHEV(A2;Catalogue!$A$2:$C$7;3;FAUX) {€} | 6 | =C2*D2 {€} |
+| F-007 | =RECHERCHEV(A3;Catalogue!$A$2:$C$7;2;FAUX) | =RECHERCHEV(A3;Catalogue!$A$2:$C$7;3;FAUX) {€} | 10 | =C3*D3 {€} |
+| H-013 | =RECHERCHEV(A4;Catalogue!$A$2:$C$7;2;FAUX) | =RECHERCHEV(A4;Catalogue!$A$2:$C$7;3;FAUX) {€} | 2 | =C4*D4 {€} |
+| **Total** | | | | =SOMME(E2:E4) {€} |
+--- Catalogue
+| Code | Instrument | Loyer |
+| V-001 | Violon 4/4 | 22 € |
+| A-003 | Alto | 26 € |
+| V-044 | Violoncelle 4/4 | 45 € |
+| F-007 | Flûte traversière | 20 € |
+| H-013 | Harpe celtique | 60 € |
+| S-011 | Saxophone alto | 30 € |
+\`\`\`
+
+Une adresse sur une autre feuille s’écrit avec le nom de la feuille et un point d’exclamation : \`Catalogue!$A$2:$C$7\`.
+
+## Les quatre morceaux, un par un
+
+| Morceau | Piège |
+| La valeur cherchée | Elle doit être écrite **exactement** pareil. Un espace en trop suffit à tout rater |
+| Le tableau | Il commence par la colonne où l’on cherche. Dollars obligatoires |
+| Le numéro de colonne | On compte à partir de la première colonne **du tableau** |
+| \`FAUX\` | Il exige la valeur exacte. On peut aussi écrire 0 |
+
+!attention Oublier \`FAUX\` est dangereux. Le tableur cherche alors une valeur **proche** et renvoie un résultat faux, sans aucun message. Une erreur visible se corrige. Une erreur invisible se paie.
+
+## Quand le code n’existe pas
+
+Un code inconnu donne \`#N/A\`. C’est normal, mais laid sur un devis. Deux solutions.
+
+- \`=SI(A2="";"";RECHERCHEV(…))\` : la ligne vide reste vide.
+- \`=SI.NON.DISP(RECHERCHEV(…);"Code inconnu")\` : un message clair remplace \`#N/A\`.
+
+\`\`\`feuille
+titre Un devis qui sait dire non
+| Code | Loyer | | Code | Instrument | Loyer |
+| S-011 | =SI(A2="";"";SI.NON.DISP(RECHERCHEV(A2;$D$2:$F$4;3;FAUX);"Code inconnu")) {€} | | V-001 | Violon 4/4 | 22 € |
+| Z-999 | =SI(A3="";"";SI.NON.DISP(RECHERCHEV(A3;$D$2:$F$4;3;FAUX);"Code inconnu")) {€} | | S-011 | Saxophone alto | 30 € |
+| | =SI(A4="";"";SI.NON.DISP(RECHERCHEV(A4;$D$2:$F$4;3;FAUX);"Code inconnu")) {€} | | H-013 | Harpe celtique | 60 € |
+\`\`\`
+
+En ligne, écrivez \`H-013\` à la place de \`Z-999\`, puis dans la case vide A4. Le loyer apparaît tout seul.
+
+?! Un tableau \`Clients!A2:E300\` contient : numéro, nom, type, ville, remise. En B4, on tape un numéro de client. Écrivez les formules qui donnent son nom et sa remise, avec un résultat vide si B4 est vide.
+> Nom : \`=SI(B4="";"";RECHERCHEV(B4;Clients!$A$2:$E$300;2;FAUX))\`.
+> Remise : \`=SI(B4="";"";RECHERCHEV(B4;Clients!$A$2:$E$300;5;FAUX))\`.
+
+? Le catalogue occupe D2:G50. Le prix est en colonne F. Quel numéro de colonne faut-il donner ?
++ 3
+~ 6
+~ 4
+> On compte dans le tableau : D est la 1, E la 2, F la 3.
+
+!retenir On cherche dans la première colonne, on compte les colonnes dans le tableau, on bloque avec des dollars, et l’on termine par FAUX.
+
+# Lire un barème | 3
+
+« 5 % de remise dès 3 mois, 10 % dès 6 mois, 15 % dès 12 mois. » Bastien commence une formule avec quatre SI. Mme Perrin pose la main sur la souris. « Et si Céleste ajoute deux tranches demain ? »
+
+## La recherche approchée
+
+Quand on cherche une **tranche**, et non une valeur exacte, on termine par \`VRAI\`.
+
+\`\`\`feuille
+titre La remise selon la durée
+| Client | Mois | Remise | | À partir de | Taux |
+| Lina | 2 | =RECHERCHEV(B2;$E$2:$F$5;2;VRAI) {%} | | 0 | 0 % |
+| Théo | 3 | =RECHERCHEV(B3;$E$2:$F$5;2;VRAI) {%} | | 3 | 5 % |
+| Inès | 7 | =RECHERCHEV(B4;$E$2:$F$5;2;VRAI) {%} | | 6 | 10 % |
+| Saint-Luc | 12 | =RECHERCHEV(B5;$E$2:$F$5;2;VRAI) {%} | | 12 | 15 % |
+\`\`\`
+
+Le tableur descend tant que la valeur du barème est **inférieure ou égale** à celle que l’on cherche. Il s’arrête à la dernière tranche commencée. Pour 7 mois : 0, 3, 6 sont dépassés, 12 non. Il s’arrête à 6 et donne 10 %.
+
+## Trois conditions pour que cela marche
+
+1. La première colonne contient la **borne basse** de chaque tranche.
+2. Elle est triée dans l’ordre **croissant**.
+3. Elle commence par la plus petite valeur possible, souvent 0.
+
+« Moins de 3 mois : rien » devient donc une ligne « 0 ; 0 % ». Oublier cette ligne donne \`#N/A\` pour les petites durées.
+
+| | FAUX | VRAI |
+| On cherche | Une valeur exacte | Une tranche |
+| Exemples | Un code, un numéro | Une remise, une prime, un taux |
+| L’ordre du tableau | N’importe lequel | Croissant obligatoire |
+
+## Le barème par tranches additionnées
+
+Certaines règles sont plus subtiles. « Prime du vendeur : 2 % sur les 10 000 premiers euros, 3 % sur la partie entre 10 000 et 20 000 €, 5 % au-delà. » Chaque taux ne s’applique qu’à **sa** tranche, comme pour l’impôt sur le revenu.
+
+\`\`\`feuille
+titre La prime par tranches
+| De | À | Taux | Part de la tranche | Prime |
+| 0 € | 10 000 € | 2 % | =MAX(0;MIN($B$6;B2)-A2) {€} | =D2*C2 {€} |
+| 10 000 € | 20 000 € | 3 % | =MAX(0;MIN($B$6;B3)-A3) {€} | =D3*C3 {€} |
+| 20 000 € | 999 999 € | 5 % | =MAX(0;MIN($B$6;B4)-A4) {€} | =D4*C4 {€} |
+| | | | **Prime totale** | =SOMME(E2:E4) {€} |
+| **Ventes** | 24 000 € | | | |
+\`\`\`
+
+La formule de D2 se lit ainsi : « le plus petit entre les ventes et le haut de la tranche, moins le bas, mais jamais moins que zéro ». Pour 24 000 € : 200 + 300 + 200 = 700 €. Un seul taux de 5 % sur le tout donnerait 1 200 €. L’écart vaut la peine de bien lire la règle.
+
+?! Un transporteur facture : jusqu’à 5 kg, 9 €. Plus de 5 kg et jusqu’à 10 kg, 14 €. Plus de 10 kg, 22 €. Peut-on utiliser RECHERCHEV avec VRAI et les bornes 0, 5, 10 ? Que se passe-t-il pour un colis de 5 kg exactement ?
+> Avec 0, 5, 10, un colis de 5 kg tomberait dans la deuxième tranche : 14 €. Or le texte dit « jusqu’à 5 kg » : il doit payer 9 €.
+> La borne haute est comprise, alors que RECHERCHEV comprend la borne **basse**.
+> Solutions : un SI, \`=SI(B2<=5;9;SI(B2<=10;14;22))\`, ou des bornes adaptées si l’on pèse au dixième, 0 ; 5,1 ; 10,1.
+
+? Un barème a pour bornes 0, 100 et 500. Quelle ligne est choisie pour 500 ?
++ Celle de 500
+~ Celle de 100
+~ Aucune, erreur
+> La borne basse est comprise : 500 commence sa propre tranche.
+
+!retenir VRAI pour une tranche, FAUX pour un code. Le barème contient les bornes basses, triées, et commence à zéro.
+
+# Chercher dans tous les sens | 3
+
+« Je connais le nom, je veux le code », dit Bastien. Il lance un \`RECHERCHEV\`. Rien. Le code est à **gauche** du nom, et \`RECHERCHEV\` ne sait regarder qu’à droite. « C’est comme les chevaux de labour, dit Mme Perrin. Il leur faut des œillères. À toi, non. »
+
+## Deux fonctions qui travaillent ensemble
+
+- \`EQUIV(valeur ; colonne ; 0)\` répond : « elle est à la **position** 4 ».
+- \`INDEX(colonne ; position)\` répond : « à la position 4, il y a **ceci** ».
+
+\`\`\`feuille
+titre Du nom vers le code
+| Code | Instrument | Loyer | | Je cherche | Position | Code | Loyer |
+| V-001 | Violon 4/4 | 22 € | | Alto | =EQUIV(E2;$B$2:$B$6;0) | =INDEX($A$2:$A$6;F2) | =INDEX($C$2:$C$6;F2) {€} |
+| A-003 | Alto | 26 € | | Harpe celtique | =EQUIV(E3;$B$2:$B$6;0) | =INDEX($A$2:$A$6;F3) | =INDEX($C$2:$C$6;F3) {€} |
+| V-044 | Violoncelle 4/4 | 45 € | | | | | |
+| F-007 | Flûte traversière | 20 € | | | | | |
+| H-013 | Harpe celtique | 60 € | | | | | |
+\`\`\`
+
+En une seule formule : \`=INDEX($A$2:$A$6;EQUIV(E2;$B$2:$B$6;0))\`. Lisez-la de l’intérieur : je trouve la position, puis je prends la valeur à cette position.
+
+Les deux plages doivent commencer à la **même ligne**. Sinon, tout est décalé d’un cran.
+
+## Le croisement d’une ligne et d’une colonne
+
+\`INDEX\` accepte aussi deux positions : la ligne, puis la colonne. Parfait pour un tableau à deux entrées.
+
+\`\`\`feuille
+titre Le loyer selon la famille et la durée
+| Famille | 3 | 6 | 12 | | Famille voulue | Vents |
+| Cordes | 40 € | 38 € | 34 € | | Durée voulue | 6 |
+| Vents | 28 € | 26 € | 23 € | | Loyer | =INDEX(B2:D4;EQUIV(G1;A2:A4;0);EQUIV(G2;B1:D1;0)) {€} |
+| Claviers | 35 € | 33 € | 30 € | | | |
+\`\`\`
+
+La première \`EQUIV\` trouve la ligne des vents, la seconde la colonne de six mois. \`INDEX\` lit la case au croisement.
+
+## La question du champion
+
+« Quel instrument rapporte le plus ? » On veut un **nom**, à partir d’un **maximum**.
+
+\`\`\`tableur
+=INDEX(noms ; EQUIV(MAX(montants) ; montants ; 0))
+\`\`\`
+
+C’est un grand classique d’examen. Trois étages : le maximum, sa position, le nom à cette position.
+
+## RECHERCHEX, la dernière venue
+
+Dans les versions récentes, une seule fonction suffit, vers la droite comme vers la gauche.
+
+\`\`\`tableur
+=RECHERCHEX(valeur ; colonne où chercher ; colonne à rendre ; "si absent")
+\`\`\`
+
+Elle cherche la valeur exacte sans qu’on le demande, et le dernier morceau remplace \`#N/A\` par votre message. À l’examen, utilisez la fonction que le sujet propose dans son annexe.
+
+| | RECHERCHEV | INDEX et EQUIV | RECHERCHEX |
+| Regarde à gauche | Non | Oui | Oui |
+| Survit si l’on insère une colonne | Non | Oui | Oui |
+| Facile à lire | Oui | Moyennement | Oui |
+
+?! Une feuille contient les vendeurs en A2:A8 et leurs ventes en C2:C8. Écrivez la formule qui donne : 1. le nom du meilleur vendeur ; 2. le nom du troisième.
+> 1. \`=INDEX(A2:A8;EQUIV(MAX(C2:C8);C2:C8;0))\`.
+> 2. \`=INDEX(A2:A8;EQUIV(GRANDE.VALEUR(C2:C8;3);C2:C8;0))\`. \`GRANDE.VALEUR(plage;3)\` donne la troisième plus grande valeur.
+
+? Pourquoi RECHERCHEV donne-t-elle un mauvais résultat après l’insertion d’une colonne dans le catalogue ?
++ Le numéro de colonne écrit dans la formule n’a pas changé
+~ Les dollars ont disparu
+~ FAUX est devenu VRAI
+> Le 3 désigne toujours la troisième colonne, mais ce n’est plus le loyer.
+
+!retenir EQUIV donne la place, INDEX donne le contenu. Ensemble, elles cherchent dans tous les sens.
+
+# Le temps est un nombre | 3
+
+« Du 7 septembre au 30 juin, cela fait combien de jours ? » Bastien compte sur ses phalanges. Mme Perrin tape une soustraction. « Le tableur compte les jours depuis le 1er janvier 1900. Pour lui, ton anniversaire est juste un grand nombre. »
+
+## Calculer avec des dates
+
+Une date est un nombre de jours habillé en date. On peut donc soustraire, ajouter, comparer.
+
+\`\`\`feuille
+titre Les échéances de l’atelier
+| Date du jour | 15/03/2027 | | |
+| Instrument | Entrée | Délai en jours | Sortie prévue | Retard |
+| Violoncelle 3/4 | 03/03/2027 | 7 | =B3+C3 {date} | =MAX(0;$B$1-D3) |
+| Saxophone alto | 08/03/2027 | 10 | =B4+C4 {date} | =MAX(0;$B$1-D4) |
+| Accordéon | 12/02/2027 | 21 | =B5+C5 {date} | =MAX(0;$B$1-D5) |
+\`\`\`
+
+\`MAX(0 ; …)\` évite les retards négatifs : un instrument en avance n’a pas « moins trois jours » de retard.
+
+## Les fonctions utiles
+
+| Fonction | Résultat |
+| \`AUJOURDHUI()\` | La date du jour, mise à jour chaque matin |
+| \`ANNEE(d)\`, \`MOIS(d)\`, \`JOUR(d)\` | Un morceau de la date |
+| \`DATE(2027;6;30)\` | La date du 30 juin 2027 |
+| \`FIN.MOIS(d;0)\` | Le dernier jour du mois de d |
+| \`FIN.MOIS(d;1)\` | Le dernier jour du mois suivant |
+| \`MOIS.DECALER(d;3)\` | La même date, trois mois plus tard |
+| \`JOURSEM(d;2)\` | 1 pour lundi, 7 pour dimanche |
+| \`NB.JOURS.OUVRES(d1;d2)\` | Le nombre de jours du lundi au vendredi |
+
+!attention \`AUJOURDHUI()\` change tous les jours. Ne l’utilisez pas pour dater une facture : demain, elle porterait une autre date. Elle sert à calculer un retard, pas à enregistrer un fait.
+
+## « 30 jours fin de mois »
+
+Une condition de paiement très courante. Deux lectures existent, et elles ne donnent pas la même date. Pour une facture du 28 janvier 2027 :
+
+\`\`\`feuille
+titre Deux façons de lire « 30 jours fin de mois »
+| Date de facture | 28/01/2027 |
+| Trente jours, puis fin du mois | =FIN.MOIS(B1+30;0) {date} |
+| Fin du mois, puis trente jours | =FIN.MOIS(B1;0)+30 {date} |
+\`\`\`
+
+Deux jours d’écart, et une relance envoyée trop tôt. Le contrat, ou le sujet, dit laquelle choisir. Écrivez-la toujours en toutes lettres sur la facture.
+
+## Des mois et des âges
+
+« Combien de mois complets entre deux dates ? » \`DATEDIF(début ; fin ; "m")\` donne les mois, \`"y"\` les années, \`"d"\` les jours.
+
+\`\`\`tableur
+=DATEDIF(B2 ; AUJOURDHUI() ; "y")
+\`\`\`
+
+Voilà l’âge d’un client, ou l’ancienneté d’un salarié.
+
+!exemple [Les heures aussi] Une heure est un morceau de jour : midi vaut 0,5. Un luthier qui travaille de 8 h 30 à 12 h 00 a fait 3 h 30. Pour le payer, il faut des heures en décimal : \`(fin - début) * 24\`, soit 3,5.
+
+?! En B2 se trouve la date de début d’un contrat, en C2 sa durée en mois. 1. Calculez la date de fin. 2. Affichez « À renouveler » si la fin arrive dans moins de 30 jours, sinon rien. La date du jour est en F1.
+> 1. En D2 : \`=MOIS.DECALER(B2;C2)\`.
+> 2. En E2 : \`=SI(ET(D2>=$F$1;D2-$F$1<30);"À renouveler";"")\`. La première condition évite de signaler les contrats déjà terminés.
+
+? Que donne \`=FIN.MOIS(DATE(2027;2;10);0)\` ?
++ Le 28 février 2027
+~ Le 10 mars 2027
+~ Le 31 janvier 2027
+> Le 0 veut dire « ce mois-ci ». 2027 n’est pas bissextile.
+
+!retenir Une date est un nombre de jours. On peut ajouter, soustraire et comparer. Et une facture ne se date jamais avec AUJOURDHUI.
+
+# Découper et coller des mots | 3
+
+L’ancien fichier d’Orso contient « VIOLON 4/4 - MIRECOURT - 2009 » dans une seule case. Deux mille lignes. Bastien se voit déjà vieillir devant l’écran. Mme Perrin lui tend un café. « Le tableur sait lire, tu sais. »
+
+## Prendre un morceau
+
+| Fonction | Exemple avec « V-044-NAN » | Résultat |
+| \`GAUCHE(t;1)\` | Le premier caractère | V |
+| \`DROITE(t;3)\` | Les trois derniers | NAN |
+| \`STXT(t;3;3)\` | Trois caractères à partir du troisième | 044 |
+| \`NBCAR(t)\` | Le nombre de caractères | 9 |
+| \`CHERCHE("-";t)\` | La position du premier tiret | 2 |
+
+\`\`\`feuille
+titre Décoder l’étiquette d’un étui
+| Étiquette | Famille | Numéro | Boutique |
+| V-044-NAN | =GAUCHE(A2;1) | =CNUM(STXT(A2;3;3)) | =DROITE(A2;3) |
+| F-007-EPI | =GAUCHE(A3;1) | =CNUM(STXT(A3;3;3)) | =DROITE(A3;3) |
+| H-013-MIR | =GAUCHE(A4;1) | =CNUM(STXT(A4;3;3)) | =DROITE(A4;3) |
+\`\`\`
+
+\`STXT\` rend un **texte**. « 044 » ne se laisse pas additionner. \`CNUM\` le transforme en nombre : 44.
+
+## Quand la longueur change
+
+« Violon 4/4 » et « Violoncelle 3/4 » n’ont pas la même longueur. On cherche l’espace, puis on coupe juste avant.
+
+\`\`\`feuille
+titre Couper au premier espace
+| Libellé | Nom | Taille |
+| Violon 4/4 | =GAUCHE(A2;CHERCHE(" ";A2)-1) | =STXT(A2;CHERCHE(" ";A2)+1;10) |
+| Violoncelle 3/4 | =GAUCHE(A3;CHERCHE(" ";A3)-1) | =STXT(A3;CHERCHE(" ";A3)+1;10) |
+\`\`\`
+
+## Coller et nettoyer
+
+| Besoin | Formule | Résultat |
+| Coller | \`=A2&" "&B2\` | Lambert Inès |
+| En majuscules | \`=MAJUSCULE(A2)\` | LAMBERT |
+| Première lettre en majuscule | \`=NOMPROPRE("orso baldi")\` | Orso Baldi |
+| Enlever les espaces en trop | \`=SUPPRESPACE(A2)\` | Un seul espace entre les mots |
+| Remplacer | \`=SUBSTITUE(A2;"-";"/")\` | V/044/NAN |
+| Écrire un nombre dans une phrase | \`="Total : "&TEXTE(B2;"0,00")&" €"\` | Total : 107,40 € |
+
+!exemple [Le numéro de contrat automatique] Trois lettres de la ville, l’année, un numéro sur quatre chiffres : \`=MAJUSCULE(GAUCHE(B2;3))&"-"&ANNEE(C2)&"-"&TEXTE(D2;"0000")\`. Pour Nancy, en 2027, contrat 12 : \`NAN-2027-0012\`.
+
+!attention \`RECHERCHEV\` ne trouve pas « Lambert » et « Lambert » ? L’un des deux a un espace à la fin. Avec \`NBCAR\`, vous verrez 7 et 8. Avec \`SUPPRESPACE\`, le problème disparaît.
+
+?! La colonne A contient des adresses de courriel, comme \`ines@lambert.example\`. Écrivez la formule qui donne : 1. ce qui est avant l’arobase ; 2. ce qui est après.
+> 1. \`=GAUCHE(A2;CHERCHE("@";A2)-1)\`.
+> 2. \`=DROITE(A2;NBCAR(A2)-CHERCHE("@";A2))\`. On prend la longueur totale et l’on enlève tout jusqu’à l’arobase.
+
+? Que donne \`=GAUCHE("Contrebasse";6)\` ?
++ Contre
+~ Contreb
+~ basse
+> Six caractères à partir de la gauche : C, o, n, t, r, e.
+
+!retenir GAUCHE, DROITE et STXT coupent, & colle, SUPPRESPACE nettoie. Un nombre extrait d’un texte reste un texte, sauf avec CNUM.
+
+# Classer et pondérer | 3
+
+Céleste veut un podium des boutiques. Nancy est furieuse : « Nous avons moins d’instruments, c’est injuste ! » Nancy n’a pas tort. Un classement dépend toujours de ce que l’on choisit de mesurer.
+
+## Le rang
+
+\`\`\`feuille
+titre Deux podiums pour les mêmes boutiques
+| Boutique | Recette | Instruments | Recette par instrument | Rang en recette | Rang par instrument |
+| Mirecourt | 21 600 € | 720 | =B2/C2 {€} | =RANG(B2;$B$2:$B$4) | =RANG(D2;$D$2:$D$4) |
+| Nancy | 20 400 € | 510 | =B3/C3 {€} | =RANG(B3;$B$2:$B$4) | =RANG(D3;$D$2:$D$4) |
+| Épinal | 13 680 € | 570 | =B4/C4 {€} | =RANG(B4;$B$2:$B$4) | =RANG(D4;$D$2:$D$4) |
+\`\`\`
+
+Mirecourt gagne en recette, Nancy gagne par instrument. Un bon tableau de bord montre les deux.
+
+\`RANG(valeur ; plage)\` donne 1 à la plus grande. \`RANG(valeur ; plage ; 1)\` donne 1 à la plus petite, utile pour un délai ou un coût. En cas d’égalité, deux lignes ont le même rang, et le suivant est sauté.
+
+\`GRANDE.VALEUR(plage ; 2)\` donne la deuxième plus grande valeur. \`PETITE.VALEUR(plage ; 1)\` donne la plus petite.
+
+## SOMMEPROD
+
+\`\`\`tableur
+=SOMMEPROD(plage 1 ; plage 2)
+\`\`\`
+
+Elle multiplie ligne par ligne, puis additionne tout. Une seule formule remplace une colonne entière.
+
+\`\`\`feuille
+titre Choisir un prestataire avec une note pondérée
+| Critère | Poids | Offre A | Offre B |
+| Fonctions | 40 % | 14 | 17 |
+| Prix | 30 % | 18 | 11 |
+| Assistance | 30 % | 10 | 15 |
+| **Note sur 20** | =SOMME(B2:B4) {%} | =SOMMEPROD($B$2:$B$4;C2:C4) {n1} | =SOMMEPROD($B$2:$B$4;D2:D4) {n1} |
+\`\`\`
+
+Vous reconnaissez les offres du cahier des charges. 14,0 et 14,6, sans poser une seule multiplication.
+
+**Vérifiez toujours que les poids font 100 %.** Sinon, divisez par leur somme : \`=SOMMEPROD(poids ; notes)/SOMME(poids)\`.
+
+## La moyenne qui ment
+
+Loyer moyen des cordes : 34 €. Loyer moyen des vents : 26 €. Le loyer moyen de la maison est-il 30 € ? Non, sauf s’il y a autant de cordes que de vents.
+
+\`\`\`feuille
+titre Moyenne simple et moyenne pondérée
+| Famille | Instruments | Loyer moyen |
+| Cordes | 1 200 | 34 € |
+| Vents | 400 | 26 € |
+| Claviers | 200 | 35 € |
+| Moyenne simple | | =MOYENNE(C2:C4) {€2} |
+| Moyenne pondérée | | =SOMMEPROD(B2:B4;C2:C4)/SOMME(B2:B4) {€2} |
+\`\`\`
+
+La moyenne pondérée donne à chaque famille le poids de ses instruments. C’est elle qui, multipliée par 1 800, redonne la recette totale.
+
+?! Un magasin achète 200 archets à 18 €, puis 50 archets à 24 €. Écrivez la formule du coût moyen pondéré avec les quantités en B2:B3 et les prix en C2:C3. Donnez le résultat.
+> \`=SOMMEPROD(B2:B3;C2:C3)/SOMME(B2:B3)\`.
+> (200 × 18 + 50 × 24) / 250 = (3 600 + 1 200) / 250 = 19,20 €. La moyenne simple donnerait 21 €, ce qui serait trop.
+
+? Quatre boutiques ont 90, 80, 80 et 70 points. Quel est le rang de la dernière avec RANG ?
++ 4
+~ 3
+~ 2
+> 1, 2, 2, puis 4. Le rang 3 est sauté à cause de l’égalité.
+
+!retenir RANG classe, SOMMEPROD pondère. Avant de lire un classement, demandez ce qu’il mesure et par rapport à quoi.
+
+# Quand la feuille crie | 3
+
+\`#DIV/0!\` Bastien sursaute. \`#REF!\` Il lève les mains. \`#NOM?\` Il cherche des yeux Mme Perrin. Elle tricote. « Ce ne sont pas des insultes, dit-elle sans lever la tête. Ce sont des explications. Très courtes. »
+
+## Le petit dictionnaire des erreurs
+
+| Message | Ce qu’il dit | Où regarder |
+| \`#DIV/0!\` | On divise par zéro, ou par une case vide | Le bas de la division |
+| \`#N/A\` | La valeur cherchée est introuvable | Le code, les espaces, les dollars |
+| \`#NOM?\` | Un mot n’est pas connu | Le nom de la fonction, les guillemets oubliés |
+| \`#REF!\` | Une case citée n’existe plus | Une ligne ou une colonne supprimée |
+| \`#VALEUR!\` | On calcule avec un texte | Un espace, un « € » tapé à la main |
+| \`#####\` | La colonne est trop étroite | Rien de grave : élargir |
+
+\`\`\`feuille
+titre Quatre fautes et leurs messages
+avec erreurs
+| Formule fautive | Ce qu’elle affiche |
+| Diviser par une case vide | =100/C2 |
+| Écrire SOM au lieu de SOMME | =SOM(A1:A2) |
+| Multiplier un texte | =A2*2 |
+| Chercher un code absent | =RECHERCHEV("Z9";A2:B3;2;FAUX) |
+\`\`\`
+
+## Réparer ou cacher ?
+
+Il existe une fonction qui remplace toute erreur par ce que l’on veut : \`=SIERREUR(formule ; "")\`. Pratique et dangereuse. Elle cache aussi les vraies fautes. Si quelqu’un écrit mal le nom de la fonction, la case devient vide et tout le monde croit qu’il n’y a rien à voir.
+
+| Situation | Bon remède |
+| La case du dessous est vide | \`=SI(B2=0;"";A2/B2)\` : on teste la cause |
+| Le code peut être absent | \`=SI.NON.DISP(…;"Code inconnu")\` : on dit la vérité |
+| Une colonne a été supprimée | On répare la formule. On ne la cache pas |
+
+!retenir [L’erreur la plus grave] Une erreur affichée est une amie. L’erreur grave est celle qui n’affiche rien : un total qui oublie une ligne, un \`FAUX\` oublié, un taux périmé écrit en dur.
+
+## La référence circulaire
+
+En B10, Bastien écrit \`=SOMME(B2:B10)\`. La case s’additionne elle-même. Le tableur affiche un avertissement : **référence circulaire**. Remède : arrêter la somme à B9.
+
+?! Pour chaque cas, nommez l’erreur affichée, puis réparez. 1. \`=B2/B3\`, B3 est vide. 2. \`=SI(C2=École;10%;0)\`. 3. \`=RECHERCHEV("V-044";A2:C50;4;FAUX)\`. 4. \`=B2*C2\`, où C2 contient « 10 mois ».
+> 1. \`#DIV/0!\`. Réparation : \`=SI(B3=0;"";B2/B3)\`.
+> 2. \`#NOM?\`. Le texte doit être entre guillemets : \`"École"\`.
+> 3. \`#REF!\`. Le tableau n’a que trois colonnes, on demande la quatrième.
+> 4. \`#VALEUR!\`. C2 est un texte. On tape 10 dans la case, et l’on écrit « mois » dans le titre de la colonne.
+
+? Une feuille affiche \`#REF!\` depuis ce matin dans vingt cases. Quelle est la cause la plus probable ?
++ Quelqu’un a supprimé une ligne, une colonne ou une feuille
+~ La TVA a changé
+~ L’ordinateur manque de mémoire
+> Annuler la suppression, tout de suite, est souvent le remède le plus simple.
+
+!retenir Chaque message désigne une cause. On traite la cause, on ne cache pas le message.
+
+# Empêcher la faute d’entrer | 3
+
+« Nançy », « NANCY », « Nancy  » avec deux espaces, « Nencie ». Quatre boutiques pour le tableur, une seule sur la carte. Mme Perrin a passé l’hiver à corriger. Au printemps, elle a fermé la porte.
+
+## La validation des données
+
+= Validation des données : Règle attachée à une case, qui refuse les saisies non prévues et peut afficher un message.
+
+Trois réglages : ce que l’on **autorise**, le **message** qui aide avant, l’**alerte** qui explique après.
+
+| Case | On autorise | Message d’alerte |
+| Boutique | Une valeur de la liste | « Choisissez une boutique dans la liste. » |
+| Mois de location | Un entier entre 1 et 36 | « La durée va de 1 à 36 mois. » |
+| Date de début | Une date à partir d’aujourd’hui | « Cette date est déjà passée. » |
+| Courriel | Une formule vraie : \`=NB.SI(D2;"*@*.*")=1\` | « Il manque l’arobase ou le point. » |
+| Code d’instrument | Une formule : \`=NB.SI($A$2:$A$500;A2)=1\` | « Ce code existe déjà. » |
+
+La dernière règle interdit les **doublons**. Elle joue, dans une feuille, le rôle de la clé primaire dans une base.
+
+## La liste déroulante
+
+C’est la reine des validations. L’utilisateur ne tape plus : il choisit. Une petite flèche apparaît, puis les valeurs. Plus de faute d’orthographe, donc des \`SOMME.SI\` justes.
+
+%flux Installer une liste : Écrire les valeurs dans une feuille Listes > Leur donner un nom > Choisir la validation « Liste » > Écrire la source =Boutiques
+
+!attention La validation contrôle ce que l’on **tape**. Elle ne contrôle ni ce que l’on **colle**, ni ce qui était déjà là. Un bon classeur ajoute donc une case de contrôle, par exemple le nombre de lignes dont la boutique est inconnue.
+
+\`\`\`feuille
+titre Combien de boutiques inconnues ?
+| Boutique | Recette | Contrôle | | Boutiques |
+| Nancy | 105 € | =SI(NB.SI($E$2:$E$4;A2)=0;"À corriger";"") | | Mirecourt |
+| Nencie | 80 € | =SI(NB.SI($E$2:$E$4;A3)=0;"À corriger";"") | | Nancy |
+| Épinal | 90 € | =SI(NB.SI($E$2:$E$4;A4)=0;"À corriger";"") | | Épinal |
+| Mirecourt | 270 € | =SI(NB.SI($E$2:$E$4;A5)=0;"À corriger";"") | | |
+| **Lignes à corriger** | | =NB.SI(C2:C5;"À corriger") | | |
+\`\`\`
+
+Une seule ligne à corriger, et l’on sait laquelle. Le contrôle travaille tout le temps, sans que personne y pense.
+
+## Deux listes qui se suivent
+
+Après avoir choisi la famille « Vents », on ne veut voir que les instruments à vent. C’est une liste **dépendante** : la seconde regarde la première. On crée un nom par famille, \`Vents\`, \`Cordes\`, \`Claviers\`, et la source de la seconde liste devient \`=INDIRECT(A2)\`. La fonction \`INDIRECT\` lit le texte de A2 et l’utilise comme un nom de zone.
+
+?! Proposez une validation et un message pour chaque case d’un formulaire de réparation : 1. le coût ; 2. le nom du luthier ; 3. la date de retour, qui doit être après la date d’entrée en B4.
+> 1. Un nombre décimal supérieur ou égal à 0. « Le coût est un nombre positif, sans le signe €. »
+> 2. Une liste dont la source est le nom \`Luthiers\`. « Choisissez un luthier dans la liste. »
+> 3. Une date supérieure ou égale à \`=B4\`. « Le retour ne peut pas être avant l’entrée. »
+
+? Quelle est la meilleure protection contre les fautes d’orthographe dans une colonne ?
++ Une liste déroulante
+~ Une formule MAJUSCULE
+~ Un message d’accueil
+> On supprime la cause : plus rien à taper.
+
+!retenir Une faute empêchée ne se corrige pas. Liste déroulante pour les mots, bornes pour les nombres, message clair pour les humains.
+
+# La zone qui grandit toute seule | 3
+
+Céleste ouvre Metz. Bastien ajoute « Metz » sous Épinal. La liste déroulante ne le voit pas. Les totaux non plus. « Ils sont aveugles ? » « Non, obéissants, répond Mme Perrin. Tu leur as dit de s’arrêter à la ligne 4. »
+
+## Le problème des bornes fixes
+
+\`Listes!$A$2:$A$4\` désigne trois cases, pour toujours. Prévoir large, \`$A$2:$A$100\`, ajoute 96 lignes vides à la liste déroulante. Il faut une zone qui **mesure sa propre longueur**.
+
+## DECALER
+
+\`\`\`tableur
+=DECALER(case de départ ; lignes ; colonnes ; hauteur ; largeur)
+\`\`\`
+
+À l’examen, les deux arguments du milieu valent 0 : on ne se déplace pas. On ne s’intéresse qu’à la **hauteur** et à la **largeur**.
+
+La hauteur, c’est le nombre de cases remplies. \`NBVAL($A$1:$A$100)\` les compte, titre compris. On enlève 1.
+
+\`\`\`feuille
+titre Un nom qui suit la liste
+| Boutique | Recette | | Nombre de boutiques | =NBVAL(Boutiques) |
+| Mirecourt | 21 600 € | | Recette totale | =SOMME(Recettes) {€} |
+| Nancy | 20 400 € | | Dernière boutique | =INDEX(Boutiques;NBVAL(Boutiques)) |
+| Épinal | 13 680 € | | | |
+nom Boutiques = DECALER(Feuil1!$A$2;0;0;NBVAL(Feuil1!$A$1:$A$100)-1;1)
+nom Recettes = DECALER(Feuil1!$B$2;0;0;NBVAL(Feuil1!$A$1:$A$100)-1;1)
+\`\`\`
+
+En ligne, écrivez Metz en A5 et 4 000 en B5. Les trois résultats suivent, sans toucher aux formules.
+
+!attention Remarquez que \`Recettes\` compte les lignes dans la colonne **A**, pas dans la colonne B. Si une recette n’est pas encore remplie, la zone garde la bonne longueur.
+
+## Disséquer la formule
+
+| Morceau | Valeur ici | Rôle |
+| \`$A$2\` | La première donnée | Le point de départ, sans le titre |
+| \`0 ; 0\` | Aucun déplacement | On reste sur place |
+| \`NBVAL(…)-1\` | 3 | La hauteur : trois boutiques |
+| \`1\` | Une colonne | La largeur |
+
+Pour un tableau de trois colonnes, la largeur devient 3. \`RECHERCHEV\` peut alors utiliser un nom : \`=RECHERCHEV(A2;Catalogue;3;FAUX)\`.
+
+## L’autre solution : le tableau structuré
+
+Les tableurs récents ont une commande « Mettre sous forme de tableau ». La zone s’agrandit d’elle-même, et les formules utilisent les titres : \`=SOMME(Locations[Montant])\`. C’est plus simple au quotidien. Mais les sujets d’examen demandent souvent \`DECALER\` : sachez l’écrire de tête.
+
+?! La feuille \`Clients\` contient un titre en ligne 1, le numéro en A, le nom en B, la ville en C, à partir de la ligne 2. Il y aura moins de 1 000 clients. Écrivez : 1. le nom dynamique \`TableClients\` qui couvre les trois colonnes ; 2. la formule qui donne la ville du client dont le numéro est en F2.
+> 1. \`=DECALER(Clients!$A$2;0;0;NBVAL(Clients!$A$1:$A$1000)-1;3)\`.
+> 2. \`=RECHERCHEV(F2;TableClients;3;FAUX)\`.
+
+? La colonne A contient un titre et 25 noms. Que vaut \`NBVAL($A$1:$A$500)-1\` ?
++ 25
+~ 26
+~ 499
+> NBVAL compte 26 cases remplies. On retire le titre.
+
+!retenir Départ, 0, 0, NBVAL moins un, largeur. Récitez-la comme une comptine : elle tombe souvent.
+
+# La couleur qui prévient | 3
+
+Mme Perrin surligne les retards au feutre rouge. Sur l’écran. Avec le doigt, heureusement. Yasmine voit la scène et a une idée : la feuille va surligner toute seule.
+
+## Une condition, une couleur
+
+= Mise en forme conditionnelle : Couleur, gras ou icône appliqués automatiquement aux cases qui remplissent une condition.
+
+On choisit une **zone**, puis on écrit une **formule** qui rend VRAI ou FAUX pour la première case de cette zone. Le tableur la recopie en pensée sur toutes les autres. Les dollars comptent donc autant que dans une formule ordinaire.
+
+\`\`\`feuille
+titre Les retards se voient
+| Date du jour | 15/03/2027 | |
+| Client | Retour prévu | Rendu ? |
+| Haddad Lina | 08/03/2027 | |
+| Fanfare du Val | 30/06/2027 | |
+| Orchestre des Ballons | 15/03/2027 | Oui |
+| Moreau Théo | 01/03/2027 | |
+| Lambert Inès | 02/03/2027 | Oui |
+couleur A3:C7 rouge = ET($B3<$B$1;$C3="")
+\`\`\`
+
+La règle : la date est passée **et** rien n’est rendu.
+
+## Comprendre les dollars
+
+| Écriture | Effet |
+| \`$B3\` | Toute la ligne regarde la colonne B : la ligne entière se colore |
+| \`B3\` | Chaque colonne regarde la sienne : seule une case se colore, au hasard des valeurs |
+| \`B$3\` | Toutes les lignes regardent la ligne 3 : tout ou rien |
+| \`$B$1\` | La date du jour, la même pour tous |
+
+**La phrase à retenir** : pour colorer une **ligne** entière, on bloque la **colonne**.
+
+## Des règles utiles
+
+| Je veux voir | Formule, à partir de la ligne 2 |
+| Les doublons | \`=NB.SI($A$2:$A$50;$A2)>1\` |
+| Le meilleur montant | \`=$D2=MAX($D$2:$D$50)\` |
+| Ce qui dépasse la moyenne | \`=$D2>MOYENNE($D$2:$D$50)\` |
+| Les cases oubliées | \`=ET($A2<>"";$D2="")\` |
+| Une ligne sur deux | \`=MOD(LIGNE();2)=0\` |
+
+!attention Trop de couleurs, plus de message. Une règle, deux au plus. Et une personne sur douze environ, chez les hommes, distingue mal le rouge du vert : ajoutez un mot ou un signe, pas seulement une couleur.
+
+\`\`\`feuille
+titre Les instruments trop souvent réparés
+| Instrument | Loyers perçus | Réparations | Part | État |
+| Violoncelle 4/4 | 270 € | 130 € | =C2/B2 {%0} | =SI(D2>40%;"À revoir";"") |
+| Contrebasse | 400 € | 260 € | =C3/B3 {%0} | =SI(D3>40%;"À revoir";"") |
+| Clarinette | 120 € | 70 € | =C4/B4 {%0} | =SI(D4>40%;"À revoir";"") |
+| Violon 4/4 | 220 € | 35 € | =C5/B5 {%0} | =SI(D5>40%;"À revoir";"") |
+couleur A2:E5 jaune = $D2>40%
+\`\`\`
+
+La couleur attire l’œil, la colonne « État » dit pourquoi.
+
+?! La zone A5:F80 liste des contrats. La colonne C contient le montant, la colonne E la date de fin. La date du jour est en B1, un seuil en B2. Écrivez la règle qui colore toute la ligne quand le montant dépasse le seuil et que le contrat se termine dans moins de 15 jours, sans être déjà fini.
+> \`=ET($C5>$B$2;$E5>=$B$1;$E5-$B$1<15)\`.
+> La formule est écrite pour la première ligne de la zone, la 5. Les colonnes C et E sont bloquées, les lignes sont libres. Les paramètres sont entièrement bloqués.
+
+? Sur la zone A2:D20, on écrit \`=$C$2>100\`. Que se passe-t-il ?
++ Toute la zone prend la même décision, celle de C2
+~ Seule la ligne 2 se colore
+~ Chaque ligne regarde sa colonne C
+> Tout est bloqué. Il fallait \`$C2\`, avec la ligne libre.
+
+!retenir Une formule vraie ou fausse, écrite pour la première case. Pour colorer la ligne, on bloque la colonne.
+
+# Résumer sans formule | 3
+
+Quatre mille lignes de locations. Céleste demande : « Par boutique et par famille. » Bastien compte les formules à écrire. Mme Perrin attrape un titre de colonne avec la souris, le dépose dans un rectangle, puis un autre. Quinze secondes. « Voilà. »
+
+## Le tableau croisé dynamique
+
+= Tableau croisé dynamique : Outil qui résume une liste en croisant des champs, sans écrire de formule. On change le point de vue en déplaçant les champs.
+
+La liste de départ doit être **propre** : une ligne de titres, une ligne par événement, aucune ligne vide, pas de total au milieu.
+
+| Zone | On y dépose | Ici |
+| Lignes | Ce que l’on compare | La boutique |
+| Colonnes | Le second critère | La famille |
+| Valeurs | Un nombre et un calcul | La somme des montants |
+| Filtres | Une restriction | L’année 2027 |
+
+Le résultat pour le trimestre :
+
+| Boutique | Cordes | Vents | Claviers | Total |
+| Mirecourt | 890 € | 150 € | 0 € | 1 040 € |
+| Nancy | 218 € | 296 € | 0 € | 514 € |
+| Épinal | 0 € | 0 € | 105 € | 105 € |
+| **Total** | 1 108 € | 446 € | 105 € | 1 659 € |
+
+On contrôle comme toujours : la somme des lignes doit être égale à la somme des colonnes. 1 659 € des deux côtés.
+
+## Changer de question en un geste
+
+- « En pourcentage du total ? » Un réglage d’affichage : Mirecourt pèse 63 %.
+- « Combien de locations, au lieu de combien d’euros ? » On remplace la **somme** par le **nombre**.
+- « Et par mois ? » On dépose la date, puis on **groupe** par mois.
+- « Qui se cache derrière ces 296 € ? » Un double clic sur la case ouvre les lignes de départ.
+
+!attention Le tableau croisé est une **photo** de la liste. Si une location s’ajoute, il faut l’**actualiser**. Et si la source est une zone fixe, la nouvelle ligne n’est même pas dedans : d’où l’intérêt d’un nom dynamique ou d’un tableau structuré.
+
+## La même question dans trois langues
+
+| Outil | « Total par famille » |
+| SQL | \`SELECT famille, SUM(montant) … GROUP BY famille\` |
+| Formule | \`=SOMME.SI(B2:B9;E2;C2:C9)\` |
+| Tableau croisé | Famille en lignes, somme des montants en valeurs |
+
+**Quand choisir quoi ?** Le tableau croisé pour explorer. La formule pour une feuille fixe, à la mise en page soignée. Le SQL quand les données sont dans une base ou trop nombreuses.
+
+?! Une liste contient : date, vendeur, boutique, instrument, montant. Pour chaque question, dites ce que vous mettez en lignes, en colonnes et en valeurs. 1. Le chiffre d’affaires par vendeur et par mois. 2. Le nombre de locations par boutique. 3. Le montant moyen par vendeur, à Nancy seulement.
+> 1. Lignes : vendeur. Colonnes : date, groupée par mois. Valeurs : somme du montant.
+> 2. Lignes : boutique. Valeurs : nombre de montants.
+> 3. Filtre : boutique, Nancy. Lignes : vendeur. Valeurs : moyenne du montant.
+
+? Un collègue ajoute 200 lignes à la liste. Le tableau croisé ne change pas. Pourquoi ?
++ Il n’a pas été actualisé, ou sa source ne couvre pas les nouvelles lignes
+~ Il faut recréer le fichier
+~ Les tableaux croisés sont limités à 100 lignes
+> Deux causes possibles : on vérifie d’abord l’actualisation, ensuite la source.
+
+!retenir Lignes, colonnes, valeurs, filtres : quatre tiroirs pour toutes les questions. Et l’on pense à actualiser.
+
+# Un graphique qui dit la vérité | 3
+
+Le concurrent affiche un graphique : ses ventes « explosent ». Bastien est impressionné. Mme Perrin met ses lunettes et lit l’axe. Il commence à 98 et finit à 101. « Ses ventes ne sautent pas, mon petit. C’est son échelle qui saute. »
+
+## À chaque question son dessin
+
+| Question | Dessin |
+| Comparer des boutiques | Des barres, rangées de la plus grande à la plus petite |
+| Suivre des mois | Une courbe |
+| Montrer les parts d’un tout | Une barre découpée, ou un secteur avec quatre parts au plus |
+| Voir un lien entre deux mesures | Un nuage de points |
+| Comparer le prévu et le réel | Des barres côte à côte |
+
+%barres Recette mensuelle par boutique, mars 2027 : Mirecourt 21600 € > Nancy 20400 € > Épinal 13680 €
+
+## Voir une saison
+
+Pour une évolution, la courbe montre en une seconde ce qu’un tableau cache. Ici, les locations de violons, de septembre (mois 1) à août (mois 12).
+
+%courbes Violons loués par mois, de septembre à août :: violons
+| Mois | Saison 2025-2026 | Saison 2026-2027 |
+| 1 | 520 | 560 |
+| 2 | 540 | 590 |
+| 3 | 545 | 600 |
+| 4 | 540 | 596 |
+| 5 | 548 | 604 |
+| 6 | 550 | 610 |
+| 7 | 546 | 606 |
+| 8 | 540 | 598 |
+| 9 | 530 | 585 |
+| 10 | 470 | 520 |
+| 11 | 210 | 240 |
+| 12 | 190 | 225 |
+! 1 :: Rentrée
+
+La chute de juillet et d’août saute aux yeux. C’est la fenêtre idéale pour réparer.
+
+## Les huit règles d’un bon graphique
+
+1. Un **titre** qui dit la conclusion : « Les locations chutent en juillet », et non « Graphique 1 ».
+2. Les **unités** sur chaque axe.
+3. Pour des barres, un axe qui part de **zéro**.
+4. Pas de relief en trois dimensions.
+5. Peu de couleurs, et toujours la même pour la même chose.
+6. Une légende seulement s’il y a plusieurs séries.
+7. La **source** et la date.
+8. Un seul message par graphique.
+
+!attention Un axe qui ne part pas de zéro grossit les écarts. C’est parfois permis pour une courbe, à condition de le signaler. Pour des barres, c’est une tromperie, même involontaire : l’œil compare des longueurs.
+
+!exemple [Le graphique qui se met à jour] Un graphique branché sur une zone fixe oublie le mois suivant. Branché sur un tableau structuré, un tableau croisé ou un nom dynamique, il s’allonge tout seul. Préparez-le une fois, il servira toute l’année.
+
+?! Céleste veut montrer à la banque : 1. la croissance des recettes sur cinq ans ; 2. le poids de chaque famille d’instruments ; 3. la différence entre budget et réalité pour quatre postes. Choisissez un graphique pour chacun et proposez un titre.
+> 1. Une courbe. « Les recettes progressent chaque année depuis cinq ans », si c’est bien ce que disent les chiffres.
+> 2. Une barre découpée en trois parts, ou un secteur. « Les cordes font les deux tiers de l’activité. »
+> 3. Des barres côte à côte, budget et réel, par poste. « Seul l’atelier dépasse son budget. »
+
+? Pourquoi éviter un secteur avec douze parts ?
++ L’œil compare mal des angles proches
+~ Il faut trop de mémoire
+~ Les secteurs sont interdits par la norme comptable
+> Des barres rangées par taille se lisent beaucoup mieux.
+
+!retenir Des barres pour comparer, une courbe pour le temps, un titre qui conclut, un axe honnête.
+
+# Faire entrer des données | 3
+
+Le fournisseur envoie son catalogue : 640 instruments. Bastien double-clique. Tout est dans la colonne A. Les prix sont devenus des dates. « 12.5 » s’appelle maintenant « 12 mai ». Il appelle ça de la poésie. Mme Perrin appelle ça un lundi.
+
+## Importer n’est pas ouvrir
+
+Ouvrir, c’est laisser le tableur deviner. **Importer**, c’est lui dire quoi faire. La commande s’appelle selon les logiciels « Données », « Obtenir des données » ou « À partir d’un fichier texte ».
+
+%flux Cinq choix pour importer : L’encodage > Le séparateur > La ligne des titres > Le type de chaque colonne > L’endroit où déposer
+
+| Colonne | Type à choisir | Si l’on oublie |
+| Code postal, téléphone | Texte | Le zéro du début disparaît |
+| Prix avec un point | Nombre, séparateur décimal « point » | Un texte, ou une date |
+| Date américaine | Date, ordre mois-jour-année | 03/04 devient le 3 avril au lieu du 4 mars |
+| Référence longue | Texte | 1,23E+15 |
+
+## Nettoyer après l’import
+
+Un fichier extérieur est rarement propre. Passez-le au peigne fin.
+
+\`\`\`feuille
+titre Le catalogue du fournisseur, avant et après
+| Reçu | Prix reçu | Nettoyé | Prix en nombre |
+|   violon   d’étude | '312.50 | =NOMPROPRE(SUPPRESPACE(A2)) | =CNUM(SUBSTITUE(B2;".";",")) {€2} |
+| ARCHET  CARBONE | '89.90 | =NOMPROPRE(SUPPRESPACE(A3)) | =CNUM(SUBSTITUE(B3;".";",")) {€2} |
+| étui rigide  | '64.00 | =NOMPROPRE(SUPPRESPACE(A4)) | =CNUM(SUBSTITUE(B4;".";",")) {€2} |
+\`\`\`
+
+| Défaut | Outil |
+| Espaces en trop | \`SUPPRESPACE\` |
+| Points au lieu de virgules | \`SUBSTITUE\`, puis \`CNUM\` |
+| Majuscules partout | \`NOMPROPRE\` ou \`MINUSCULE\` |
+| Lignes en double | La commande « Supprimer les doublons » |
+| Une colonne pour deux informations | La commande « Convertir », ou \`GAUCHE\` et \`STXT\` |
+
+!attention Gardez toujours le fichier d’origine, intact, dans un dossier « Reçus ». Si le nettoyage supprime une ligne par erreur, vous pourrez revenir en arrière.
+
+## Contrôler l’import
+
+Trois contrôles suffisent. Le **nombre de lignes** : 640 dans le fichier, 640 dans la feuille ? Le **total** d’une colonne connue : est-il égal à celui du fournisseur ? Les **extrêmes** : \`MIN\` et \`MAX\` révèlent un prix à zéro ou à 312 500 €.
+
+?! Vous recevez un fichier avec les dates \`03/12/2026\` et \`12/25/2026\`. Que déduisez-vous ? Que faites-vous ?
+> Il n’existe pas de vingt-cinquième mois : le fichier est au format américain, mois puis jour. La première date est donc le 12 mars 2026, et non le 3 décembre.
+> Il faut importer cette colonne en choisissant l’ordre mois-jour-année. Sinon, une partie des dates sera fausse sans aucun message, ce qui est le pire des cas.
+
+? Quel type choisir pour un numéro de téléphone lors de l’import ?
++ Texte
+~ Nombre
+~ Date
+> On ne calcule pas avec un téléphone, et son zéro doit rester.
+
+!retenir On importe, on n’ouvre pas. Puis trois contrôles : le nombre de lignes, le total, les extrêmes.
+
+# Un classeur que l’on a envie d’ouvrir | 3
+
+Bastien livre son premier vrai outil. Orso l’ouvre. Quatorze couleurs, des colonnes nommées « X1 » et « tmp2 », un bouton « NE PAS TOUCHER ». Il le touche. Tout le monde l’aurait touché.
+
+## L’ergonomie
+
+= Ergonomie : Qualité d’un outil facile à comprendre, agréable à utiliser et qui limite les erreurs.
+
+| Principe | Concrètement |
+| **Guider** | Une couleur pour les cases à remplir, une phrase d’aide, un ordre de haut en bas |
+| **Séparer** | Une feuille Paramètres, une feuille Saisie, une feuille Résultats |
+| **Alléger** | Cacher les calculs intermédiaires, supprimer le décor inutile |
+| **Nommer** | Des titres clairs, avec les unités : « Loyer, en € par mois » |
+| **Prévenir** | Listes déroulantes, messages d’erreur utiles |
+| **Rester constant** | Mêmes couleurs, mêmes mots, partout |
+
+%matrice Les quatre feuilles d’un classeur sain : Mode d’emploi = à quoi ça sert, qui le tient, quelle version > Paramètres = taux, seuils, listes > Saisie = une ligne par événement > Résultats = tableaux et graphiques, sans aucune saisie
+
+## Protéger sans enfermer
+
+La protection se fait en deux temps, et l’ordre surprend toujours.
+
+1. On **déverrouille** les cases de saisie. Par défaut, toutes les cases sont verrouillées.
+2. On **active** la protection de la feuille.
+
+L’utilisateur peut alors remplir les cases prévues et rien d’autre. On peut aussi protéger la **structure** du classeur, pour empêcher de supprimer une feuille.
+
+!attention La protection d’une feuille évite les accidents. Ce n’est pas un coffre-fort : elle se contourne facilement. Pour un fichier confidentiel, on chiffre le **fichier** lui-même avec un mot de passe à l’ouverture, et on le range dans un dossier aux droits limités.
+
+## Travailler à plusieurs
+
+| Problème | Remède |
+| Plusieurs versions circulent par courriel | Un seul fichier, à un seul endroit partagé |
+| « Qui a changé ce taux ? » | L’historique des versions |
+| « Laquelle est la bonne ? » | Un nom clair : \`Tarifs_2027_v3\`, une date et un auteur dans le mode d’emploi |
+
+## Savoir s’arrêter
+
+Le tableur a des limites. Voici les signes qu’il faut passer à une base de données ou à un vrai logiciel :
+
+- plusieurs personnes saisissent en même temps ;
+- la liste dépasse des dizaines de milliers de lignes ;
+- les mêmes données sont recopiées dans plusieurs classeurs ;
+- il faut savoir qui a fait quoi, et quand ;
+- une seule personne comprend le fichier. Et elle part en retraite.
+
+?! Orso doit saisir ses réparations sur la tablette. Proposez cinq choix d’ergonomie, avec leur raison.
+> 1. Peu de cases : instrument, motif, coût, date de retour. Orso a les mains occupées.
+> 2. Des listes déroulantes pour l’instrument et le motif : rien à taper.
+> 3. De grandes cases et de gros caractères : la tablette est lue de loin.
+> 4. Une couleur unique pour les cases à remplir : il sait où toucher.
+> 5. Un message clair en cas d’erreur : « Le coût doit être un nombre. » Il corrige sans appeler Yasmine.
+
+? On active la protection de la feuille sans rien déverrouiller. Que se passe-t-il ?
++ Plus personne ne peut rien saisir
+~ Rien ne change
+~ Seules les formules sont protégées
+> Toutes les cases sont verrouillées au départ. Il faut d’abord libérer les cases de saisie.
+
+!retenir Paramètres, saisie, résultats : chacun sa feuille. On déverrouille ce qui se remplit, puis on protège le reste.
+
+# Auditer la feuille d’un autre | 3
+
+Le classeur des primes a été fait par l’ancien comptable. Il est parti vivre aux Açores. Il répond aux courriels, mais lentement, et avec des photos de baleines. Mme Perrin et Bastien vont devoir vérifier sans lui.
+
+## Les quatre regards de l’auditeur
+
+%flux Du plus large au plus fin : La structure > Les formules > Les données > Les résultats
+
+| Regard | Questions |
+| **Structure** | Les paramètres sont-ils à part ? Y a-t-il des feuilles cachées ? |
+| **Formules** | Sont-elles identiques dans toute la colonne ? Y a-t-il des nombres en dur ? |
+| **Données** | Manque-t-il des lignes, des doublons, des textes à la place de nombres ? |
+| **Résultats** | Les totaux se recoupent-ils ? L’ordre de grandeur est-il plausible ? |
+
+Le tableur aide : la commande « Afficher les formules » montre ce qu’il y a dans les cases, « Repérer les antécédents » dessine des flèches vers les cases utilisées.
+
+## À vous de jouer
+
+Règle écrite dans le contrat : « Prime de 3 % des ventes, à partir de 10 000 € de ventes. En dessous, pas de prime. »
+
+\`\`\`feuille
+titre Les primes du trimestre, à contrôler
+| Taux | 3 % | | |
+| Seuil | 10 000 € | | |
+| Vendeur | Ventes | Prime | Net à verser |
+| Agathe | 14 200 € | =SI(B4>=$B$2;B4*$B$1;0) {€} | =C4 {€} |
+| Basile | 10 000 € | =SI(B5>$B$2;B5*$B$1;0) {€} | =C5 {€} |
+| Clément | 9 800 € | =SI(B6>=$B$2;B6*$B$1;0) {€} | =C6 {€} |
+| Dora | 18 500 € | =SI(B7>=$B$2;B7*2,5%;0) {€} | =C7 {€} |
+| Élise | 12 600 € | 378 € | =C8 {€} |
+| **Total** | =SOMME(B4:B8) {€} | =SOMME(C4:C7) {€} | =SOMME(D4:D8) {€} |
+\`\`\`
+
+?! Listez toutes les anomalies de cette feuille. Pour chacune, donnez la case, l’effet et la correction.
+> **C5** : le signe \`>\` exclut le seuil. Basile, à 10 000 € pile, devrait toucher 300 €. Correction : \`>=\`.
+> **C7** : le taux 2,5 % est en dur, et il est faux. Dora reçoit 462,50 € au lieu de 555 €. Correction : \`$B$1\`.
+> **C8** : la prime est tapée à la main. 378 € est juste aujourd’hui, mais ne suivra pas un changement de ventes ou de taux. Correction : recopier la formule.
+> **C9** : la somme s’arrête à C7 et oublie Élise. Correction : \`=SOMME(C4:C8)\`.
+> **Un signal d’alarme** : C9 et D9 devraient être égaux, et ils ne le sont pas. Un contrôle croisé aurait tout de suite révélé la quatrième faute.
+> Total juste : 426 + 300 + 0 + 555 + 378 = 1 659 €.
+
+## Rédiger le rapport
+
+Le correcteur, comme un directeur, veut un tableau, pas un roman.
+
+| Case | Anomalie | Conséquence | Gravité |
+| C5 | Seuil exclu | 300 € non versés à Basile | Forte |
+| C7 | Taux en dur et faux | 92,50 € en moins pour Dora | Forte |
+| C8 | Valeur tapée | Risque futur | Moyenne |
+| C9 | Somme incomplète | Total affiché faux | Forte |
+
+!exemple [Le test de l’ordre de grandeur] Avant toute formule, calculez de tête. 65 000 € de ventes à 3 % : environ 1 950 €. On enlève Clément, qui n’a rien, environ 300 €. On attend donc 1 650 €. La feuille affiche moins de 900 € en C9. Quelque chose ne va pas, et vous le savez avant d’avoir ouvert une seule case.
+
+? Quelle anomalie est la plus difficile à voir sur une feuille imprimée ?
++ Une valeur juste, mais tapée à la main
+~ Un message d’erreur
+~ Une colonne trop étroite
+> Sur le papier, une formule et un nombre tapé se ressemblent parfaitement. Il faut ouvrir la feuille.
+
+!retenir Dans une colonne, toutes les formules sont sœurs. Celle qui ne ressemble pas aux autres est la première à interroger.
+
+# Le jeu d’essai | 3
+
+« J’ai testé, ça marche », dit Bastien. « Avec quoi ? » « Avec 100 €. » « Et avec zéro ? Et avec rien ? Et avec le seuil pile ? » Bastien retourne à son écran. Mme Perrin reprend son tricot : une maille à l’endroit, une maille à l’envers.
+
+## Prévoir avant d’essayer
+
+= Jeu d’essai : Liste de cas choisis, avec le résultat attendu écrit avant l’essai, pour vérifier qu’une feuille ou un programme respecte ses règles.
+
+L’ordre est important. Si l’on regarde d’abord le résultat de la machine, on le trouve toujours raisonnable. On écrit donc la réponse attendue **avant**, à la main.
+
+## Choisir les bons cas
+
+| Famille de cas | Question | Exemple, prime dès 10 000 € |
+| **Normal** | Le cas courant | 14 000 € |
+| **Aux bornes** | Juste avant, pile, juste après | 9 999 €, 10 000 €, 10 001 € |
+| **Extrême** | Zéro, très grand | 0 €, 2 000 000 € |
+| **Vide** | Rien n’est saisi | Case vide |
+| **Interdit** | La saisie doit être refusée | -50, « beaucoup » |
+
+Un cas par famille vaut mieux que vingt cas normaux.
+
+\`\`\`feuille
+titre Le jeu d’essai se corrige tout seul
+| Taux | 3 % | | |
+| Seuil | 10 000 € | | |
+| Ventes | Attendu | Calculé | Verdict |
+| 14 000 € | 420 € | =SI(A4>=$B$2;A4*$B$1;0) {€} | =SI(ABS(B4-C4)<0,005;"Juste";"Faux") |
+| 9 999 € | 0 € | =SI(A5>=$B$2;A5*$B$1;0) {€} | =SI(ABS(B5-C5)<0,005;"Juste";"Faux") |
+| 10 000 € | 300 € | =SI(A6>=$B$2;A6*$B$1;0) {€} | =SI(ABS(B6-C6)<0,005;"Juste";"Faux") |
+| 0 € | 0 € | =SI(A7>=$B$2;A7*$B$1;0) {€} | =SI(ABS(B7-C7)<0,005;"Juste";"Faux") |
+| | 0 € | =SI(A8>=$B$2;A8*$B$1;0) {€} | =SI(ABS(B8-C8)<0,005;"Juste";"Faux") |
+\`\`\`
+
+En ligne, remplacez \`>=\` par \`>\` en C6. Le verdict passe à « Faux ». Le jeu d’essai vient de faire son métier.
+
+Pourquoi \`ABS(B4-C4)<0,005\` au lieu de \`B4=C4\` ? Parce qu’un calcul peut laisser une poussière à la dixième décimale. On accepte un écart plus petit qu’un demi-centime.
+
+## Couvrir une règle à plusieurs conditions
+
+« Livraison gratuite pour les écoles ou à partir de 200 €. » Deux conditions, donc quatre combinaisons au moins.
+
+| École ? | 200 € ou plus ? | Livraison attendue |
+| Oui | Oui | Gratuite |
+| Oui | Non | Gratuite |
+| Non | Oui | Gratuite |
+| Non | Non | 12 € |
+
+Si l’on avait écrit \`ET\` au lieu de \`OU\`, les lignes 2 et 3 le révéleraient. La ligne 1 et la ligne 4, non. D’où l’intérêt de toutes les essayer.
+
+?! Règle : « La caution est de deux mois de loyer. Elle est plafonnée à 100 €. Pour une école, elle est nulle. » Proposez un jeu d’essai de cinq cas, avec le résultat attendu.
+> 1. Particulier, loyer 22 € : 44 €. Cas normal.
+> 2. Particulier, loyer 50 € : 100 €. Pile sur le plafond.
+> 3. Particulier, loyer 80 € : 100 €, et non 160 €. Le plafond joue.
+> 4. École, loyer 80 € : 0 €. La règle des écoles passe avant le plafond.
+> 5. Particulier, loyer vide : 0 €, sans message d’erreur.
+
+? Une formule passe les essais à 5 000 € et 20 000 €. Le seuil est 10 000 €. Que manque-t-il ?
++ L’essai à 10 000 € exactement
+~ Un essai à 15 000 €
+~ Rien
+> \`>\` et \`>=\` donnent la même réponse à 5 000 et à 20 000. Seul le seuil les départage.
+
+!retenir Le résultat attendu s’écrit avant l’essai. Un cas normal, les bornes, le zéro, le vide, l’interdit.
+
+# Une macro pour les gestes répétés | 3
+
+Chaque soir, Mme Perrin efface la zone de saisie, met la date du lendemain et enregistre. Vingt-trois gestes. Elle les fait depuis onze ans. Bastien calcule en silence : « Soixante mille clics. » Elle pose sa tasse. « Montre-moi ton bouton. »
+
+## Macro et VBA
+
+= Macro : Suite d’actions enregistrée ou écrite, que le tableur exécute d’un coup.
+
+= VBA : Langage de programmation des logiciels de bureautique de Microsoft. En anglais : Visual Basic for Applications.
+
+Deux façons de créer une macro. L’**enregistreur** copie vos gestes : rapide, mais bête. L’**éditeur** permet d’écrire et de corriger le code : c’est ce que l’examen demande.
+
+\`\`\`vba
+Sub PreparerDemain()
+    ' Efface la saisie du jour, puis écrit la date de demain
+    Range("A5:D60").ClearContents
+    Range("B1").Value = Date + 1
+    MsgBox "La feuille de demain est prête."
+End Sub
+\`\`\`
+
+## Lire cette macro
+
+| Ligne | Traduction |
+| \`Sub PreparerDemain()\` | Voici une procédure nommée PreparerDemain |
+| \`' Efface…\` | Un commentaire, pour les humains |
+| \`Range("A5:D60").ClearContents\` | Prends cette zone et vide son contenu |
+| \`Range("B1").Value = Date + 1\` | Range dans B1 la date du jour plus un |
+| \`MsgBox "…"\` | Montre une petite fenêtre |
+| \`End Sub\` | Fin |
+
+= Procédure : Bloc d’instructions entre Sub et End Sub, qui effectue des actions.
+
+## Objets, propriétés, méthodes
+
+VBA voit le classeur comme des poupées russes : l’application contient des classeurs, un classeur contient des feuilles, une feuille contient des cases.
+
+%flux Les poupées russes : Application > Workbooks("Locations") > Worksheets("Saisie") > Range("B1")
+
+| Mot | Image | Exemple |
+| **Objet** | Une chose | \`Range("B1")\` |
+| **Propriété** | Une qualité de la chose, que l’on lit ou change | \`.Value\`, \`.Font.Bold\`, \`.Interior.Color\` |
+| **Méthode** | Une action de la chose | \`.ClearContents\`, \`.Select\`, \`.Copy\` |
+
+Un point relie le tout. \`Worksheets("Saisie").Range("B1").Value\` se lit de droite à gauche : « la valeur de la case B1 de la feuille Saisie ».
+
+Une case peut se désigner de deux façons : \`Range("C5")\`, avec son nom, ou \`Cells(5, 3)\`, avec ses numéros. **Ligne d’abord, colonne ensuite.** La seconde forme sera précieuse dans les boucles.
+
+!attention Une macro ne s’annule pas. Le bouton « Annuler » n’a plus d’effet après son passage. On enregistre **avant** de lancer, et l’on essaie d’abord sur une copie.
+
+## Les précautions
+
+Un classeur qui contient des macros porte une autre extension, \`.xlsm\`. À l’ouverture, le tableur demande s’il faut les activer. Répondez oui seulement si vous connaissez l’auteur : une macro est un programme, et un programme peut être malveillant.
+
+?! Écrivez une macro nommée \`ViderCommande\` qui efface les zones B2 et A6:C30, écrit 0 en C31, puis affiche « Nouvelle commande ».
+> \`\`\`vba
+> Sub ViderCommande()
+>     Range("B2").ClearContents
+>     Range("A6:C30").ClearContents
+>     Range("C31").Value = 0
+>     MsgBox "Nouvelle commande"
+> End Sub
+> \`\`\`
+
+? Que désigne \`Cells(2, 4)\` ?
++ D2
+~ B4
+~ A2:D4
+> Ligne 2, colonne 4. La quatrième colonne est D.
+
+!retenir Objet, point, propriété ou méthode. Cells prend la ligne puis la colonne. Et une macro ne s’annule pas.
+
+# Des boîtes et des questions | 3
+
+« Et si je veux choisir la date ? » demande Mme Perrin. La macro doit devenir polie : poser une question, retenir la réponse, s’en servir. Pour retenir, il lui faut une mémoire.
+
+## Les variables
+
+= Variable : Boîte de mémoire qui a un nom et un type, et dont le contenu peut changer pendant l’exécution.
+
+\`\`\`vba
+Sub CalculerCaution()
+    Dim loyer As Double
+    Dim mois As Integer
+    Dim caution As Double
+
+    loyer = Range("B2").Value
+    mois = InputBox("Combien de mois de caution ?")
+    caution = loyer * mois
+    Range("B4").Value = caution
+End Sub
+\`\`\`
+
+**\`Dim\`** crée la boîte. **\`As\`** dit ce qu’elle peut contenir.
+
+| Type | Contenu | Exemple |
+| \`Integer\` | Petit entier, jusqu’à 32 767 | Un nombre de mois |
+| \`Long\` | Grand entier | Un numéro de ligne |
+| \`Double\` | Nombre à virgule | Un taux |
+| \`Currency\` | Montant | Un loyer |
+| \`String\` | Texte | Un nom |
+| \`Date\` | Date | Une échéance |
+| \`Boolean\` | Vrai ou faux | Payé ou non |
+
+## L’affectation
+
+\`caution = loyer * mois\` ne pose pas une question. C’est un ordre : **calcule à droite, range à gauche**.
+
+= Affectation : Instruction qui range une valeur dans une variable ou une case. Le signe = se lit « reçoit ».
+
+Cela explique une ligne étrange : \`n = n + 1\`. En mathématiques, elle est fausse. En VBA, elle veut dire : « prends n, ajoute 1, et range le résultat dans n ».
+
+Suivez les boîtes, instruction par instruction. C’est la **trace**, un exercice fréquent.
+
+| Instruction | a | b |
+| \`a = 5\` | 5 | |
+| \`b = a * 2\` | 5 | 10 |
+| \`a = b - 3\` | 7 | 10 |
+| \`b = a + b\` | 7 | 17 |
+
+## Entrer et sortir
+
+| Besoin | Instruction |
+| Lire une case | \`x = Range("B2").Value\` |
+| Écrire dans une case | \`Range("B4").Value = x\` |
+| Demander à l’utilisateur | \`x = InputBox("Votre question ?")\` |
+| Afficher un message | \`MsgBox "Total : " & x & " €"\` |
+
+Le signe \`&\` colle un texte et une valeur, comme dans les formules.
+
+!attention Les mots de VBA sont en **anglais**, et les nombres s’écrivent avec un **point** : \`taux = 0.05\`. Dans la feuille, on écrit 0,05. Dans le code, 0.05. Les fonctions aussi changent de langue : \`Year(d)\` et non \`ANNEE(d)\`.
+
+Une bonne habitude : écrire \`Option Explicit\` tout en haut. VBA refuse alors toute variable non déclarée. Une faute de frappe, \`louer\` au lieu de \`loyer\`, est signalée au lieu de créer une boîte vide.
+
+?! Que contiennent x et y à la fin ? \`x = 4\`, \`y = 10\`, \`x = x + y\`, \`y = x - y\`, \`x = x - y\`.
+> Après la troisième instruction : x = 14, y = 10.
+> Après la quatrième : y = 14 - 10 = 4.
+> Après la cinquième : x = 14 - 4 = 10.
+> Les deux valeurs ont été échangées. C’est un tour de magie classique.
+
+?! Écrivez une macro qui demande un prix hors taxes, lit le taux de TVA en B1 et affiche le prix toutes taxes comprises dans une fenêtre.
+> \`\`\`vba
+> Sub AfficherTTC()
+>     Dim prixHT As Double
+>     Dim taux As Double
+>     Dim prixTTC As Double
+>     prixHT = InputBox("Prix hors taxes ?")
+>     taux = Range("B1").Value
+>     prixTTC = prixHT * (1 + taux)
+>     MsgBox "Prix TTC : " & prixTTC & " €"
+> End Sub
+> \`\`\`
+
+? Que fait \`Range("C2").Value = total\` ?
++ Elle écrit la valeur de total dans C2
+~ Elle lit C2 et la met dans total
+~ Elle compare C2 et total
+> On calcule à droite, on range à gauche.
+
+!retenir Dim crée la boîte, = la remplit. À droite ce que je calcule, à gauche où je le range.
+
+# La macro qui réfléchit | 3
+
+Première version : la macro enregistre tout, même une durée de moins trois mois. Un client facétieux a essayé. Valmont lui doit maintenant 66 €, d’après l’ordinateur. Bastien ajoute un mot : \`If\`.
+
+## If … Then … Else … End If
+
+\`\`\`vba
+Sub VerifierDuree()
+    Dim mois As Integer
+    mois = InputBox("Durée en mois ?")
+    If mois < 1 Then
+        MsgBox "La durée doit être d'au moins un mois."
+    Else
+        Range("C2").Value = mois
+        MsgBox "Durée enregistrée."
+    End If
+End Sub
+\`\`\`
+
+C’est le \`SI\` de la feuille, avec une différence : chaque branche peut contenir **plusieurs actions**. Le décalage vers la droite, l’**indentation**, montre ce qui est à l’intérieur.
+
+## Plusieurs cas : ElseIf
+
+\`\`\`vba
+If mois >= 12 Then
+    remise = 0.15
+ElseIf mois >= 6 Then
+    remise = 0.1
+ElseIf mois >= 3 Then
+    remise = 0.05
+Else
+    remise = 0
+End If
+\`\`\`
+
+L’ordre compte. On commence par la condition la plus **exigeante**. Si l’on testait \`mois >= 3\` en premier, un client de douze mois n’aurait que 5 %.
+
+## Combiner : And, Or, Not
+
+\`\`\`vba
+If typeClient = "École" And retard = 0 Then
+    caution = 0
+Else
+    caution = 2 * loyer
+End If
+\`\`\`
+
+## Des tests les uns dans les autres
+
+Certaines règles demandent un \`If\` dans un \`If\`. Règle de Valmont : « Une école ne paie pas de caution, sauf si elle a un retard : alors un mois. Un particulier paie deux mois, trois s’il a un retard. »
+
+\`\`\`vba
+If typeClient = "École" Then
+    If retard = 0 Then
+        caution = 0
+    Else
+        caution = loyer
+    End If
+Else
+    If retard = 0 Then
+        caution = 2 * loyer
+    Else
+        caution = 3 * loyer
+    End If
+End If
+\`\`\`
+
+Chaque \`If\` a son \`End If\`. L’indentation permet de vérifier les paires d’un coup d’œil.
+
+!attention Trois oublis classiques sur les copies : le mot \`Then\` à la fin de la ligne, le \`End If\` à la fin du bloc, et les guillemets autour d’un texte.
+
+## Quand les cas sont nombreux : Select Case
+
+\`\`\`vba
+Select Case ville
+    Case "Mirecourt"
+        frais = 0
+    Case "Nancy", "Épinal"
+        frais = 12
+    Case Else
+        frais = 25
+End Select
+\`\`\`
+
+?! Écrivez le morceau de code qui calcule \`penalite\` : 0 si le retard est de 0 jour ; 10 € jusqu’à 15 jours compris ; 10 % du loyer au-delà, avec un minimum de 20 €.
+> \`\`\`vba
+> If retard = 0 Then
+>     penalite = 0
+> ElseIf retard <= 15 Then
+>     penalite = 10
+> Else
+>     penalite = loyer * 0.1
+>     If penalite < 20 Then
+>         penalite = 20
+>     End If
+> End If
+> \`\`\`
+> Le minimum se traite après le calcul, avec un second test à l’intérieur.
+
+? Avec le code des remises ci-dessus, quelle est la remise pour 6 mois ?
++ 10 %
+~ 5 %
+~ 15 %
+> 6 n’est pas au moins 12, mais il est au moins 6. Le deuxième test est vrai, et VBA s’arrête là.
+
+!retenir If, Then, Else, End If. On teste d’abord le cas le plus exigeant, et l’on ferme toutes les portes que l’on ouvre.
+
+# Répéter sans se fatiguer | 3
+
+Quarante contrats, quarante cautions à calculer. Bastien recopie son code une fois, deux fois, trois fois. Yasmine passe derrière lui. « Combien de fois as-tu l’intention de faire ça ? » « Quarante. » Elle écrit deux lignes, une en haut, une en bas. Le reste disparaît.
+
+## For … Next : on sait combien de fois
+
+\`\`\`vba
+Sub CalculerMontants()
+    Dim i As Integer
+    For i = 2 To 41
+        Cells(i, 4).Value = Cells(i, 2).Value * Cells(i, 3).Value
+    Next i
+End Sub
+\`\`\`
+
+La variable \`i\` vaut 2, puis 3, puis 4… jusqu’à 41. À chaque tour, \`Cells(i, 4)\` désigne une nouvelle ligne de la colonne D.
+
+= Boucle : Bloc d’instructions répété plusieurs fois, un nombre de fois connu ou tant qu’une condition est vraie.
+
+## L’accumulateur
+
+Pour additionner, on prépare une boîte à zéro **avant** la boucle, et l’on verse dedans à chaque tour.
+
+\`\`\`vba
+Sub TotaliserEcoles()
+    Dim i As Integer
+    Dim total As Double
+    Dim nombre As Integer
+    total = 0
+    nombre = 0
+    For i = 2 To 9
+        If Cells(i, 2).Value = "École" Then
+            total = total + Cells(i, 4).Value
+            nombre = nombre + 1
+        End If
+    Next i
+    MsgBox nombre & " locations d'écoles, pour " & total & " €."
+End Sub
+\`\`\`
+
+Appliquée à la feuille « Les locations du trimestre », elle affiche : 4 locations d’écoles, pour 780 €. C’est un \`NB.SI\` et un \`SOMME.SI\` écrits à la main.
+
+Faisons la trace des quatre premiers tours.
+
+| i | Type | total | nombre |
+| 2 | École | 380 | 1 |
+| 3 | École | 580 | 2 |
+| 4 | Particulier | 580 | 2 |
+| 5 | Orchestre | 580 | 2 |
+
+## Do While … Loop : on ne sait pas combien
+
+Demain, il y aura peut-être cinquante lignes. On avance **tant que** la case n’est pas vide.
+
+\`\`\`vba
+Sub CalculerTout()
+    Dim i As Long
+    i = 2
+    Do While Cells(i, 1).Value <> ""
+        Cells(i, 4).Value = Cells(i, 2).Value * Cells(i, 3).Value
+        i = i + 1
+    Loop
+    MsgBox "Lignes traitées : " & i - 2
+End Sub
+\`\`\`
+
+!attention Oubliez \`i = i + 1\`, et la boucle ne finit **jamais**. Le tableur se fige. La touche Échap, ou Ctrl et Pause, l’arrête. C’est la première chose à vérifier dans une boucle \`Do While\`.
+
+| | For | Do While |
+| On connaît le nombre de tours | Oui | Non |
+| Le compteur avance | Tout seul | À écrire soi-même |
+| Image | Monter dix marches | Marcher jusqu’à la mer |
+
+On rencontre aussi \`Do … Loop Until condition\` : on répète **jusqu’à ce que** la condition devienne vraie, et l’on fait toujours au moins un tour.
+
+?! Les coûts de réparation sont en colonne C, à partir de la ligne 2, sans ligne vide. Écrivez une macro qui affiche le coût le plus élevé, sans utiliser MAX.
+> \`\`\`vba
+> Sub PlusGrandCout()
+>     Dim i As Long
+>     Dim maxi As Double
+>     maxi = Cells(2, 3).Value
+>     i = 3
+>     Do While Cells(i, 3).Value <> ""
+>         If Cells(i, 3).Value > maxi Then
+>             maxi = Cells(i, 3).Value
+>         End If
+>         i = i + 1
+>     Loop
+>     MsgBox "Coût le plus élevé : " & maxi & " €"
+> End Sub
+> \`\`\`
+> On suppose que le premier est le plus grand. À chaque ligne, si l’on trouve mieux, on remplace.
+
+? Combien de tours fait \`For i = 5 To 12\` ?
++ 8
+~ 7
+~ 12
+> 12 - 5 + 1 = 8. Les deux bornes comptent.
+
+!retenir For quand on sait compter, Do While quand on avance jusqu’au vide. L’accumulateur part de zéro, avant la boucle.
+
+# Fabriquer sa propre fonction | 3
+
+Céleste a inventé une règle de fidélité si compliquée que la formule fait trois lignes. Mme Perrin la recopie dans six classeurs. « Et si l’on pouvait écrire \`=REMISEFIDELITE(B2)\` ? » demande Bastien. On peut.
+
+## Function … End Function
+
+\`\`\`vba
+Function REMISEFIDELITE(annees As Integer) As Double
+    If annees >= 5 Then
+        REMISEFIDELITE = 0.1
+    ElseIf annees >= 2 Then
+        REMISEFIDELITE = 0.05
+    Else
+        REMISEFIDELITE = 0
+    End If
+End Function
+\`\`\`
+
+Dans la feuille, on écrit \`=REMISEFIDELITE(B2)\`, comme n’importe quelle fonction.
+
+| | Procédure \`Sub\` | Fonction \`Function\` |
+| Elle fait | Des actions | Un calcul |
+| Elle rend | Rien | Une valeur |
+| On l’appelle | Avec un bouton ou un raccourci | Dans une formule |
+| Exemple | Vider une feuille | Calculer une remise |
+
+**La ligne qui rend le résultat** est celle où l’on affecte une valeur au **nom de la fonction**. Sans elle, la fonction rend 0, sans message.
+
+= Paramètre : Valeur donnée à une fonction ou à une procédure pour qu’elle travaille avec, écrite entre parenthèses.
+
+## Plusieurs paramètres
+
+\`\`\`vba
+Function CAUTION(loyer As Double, typeClient As String, retard As Integer) As Double
+    Dim mois As Integer
+    If typeClient = "École" Then
+        mois = 0
+    Else
+        mois = 2
+    End If
+    If retard > 0 Then
+        mois = mois + 1
+    End If
+    CAUTION = loyer * mois
+End Function
+\`\`\`
+
+Appel : \`=CAUTION(B2;C2;D2)\`. Les valeurs sont données **dans l’ordre** : loyer, type, retard. Dans la feuille, on les sépare par des points-virgules. Dans le code, par des virgules.
+
+Essayons à la main. Une école, loyer 45 €, un retard : mois = 0, puis 1, donc 45 €. Un particulier, loyer 22 €, sans retard : 44 €.
+
+\`\`\`feuille
+titre La fonction CAUTION au travail
+| Loyer | Type | Retards | Caution |
+| 45 € | École | 1 | =CAUTION(A2;B2;C2) {€} |
+| 22 € | Particulier | 0 | =CAUTION(A3;B3;C3) {€} |
+| 60 € | Particulier | 2 | =CAUTION(A4;B4;C4) {€} |
+fonction CAUTION(l;t;r) = l*(SI(t="École";0;2)+SI(r>0;1;0))
+\`\`\`
+
+## Pourquoi s’en donner la peine ?
+
+- La règle est écrite **une seule fois**. Si elle change, on corrige un seul endroit.
+- Son nom explique ce qu’elle fait.
+- On peut la **tester** toute seule, avec un jeu d’essai.
+
+!attention Une fonction ne doit pas modifier la feuille, ni ouvrir une fenêtre. Elle reçoit, elle calcule, elle rend. Si vous avez besoin d’agir, écrivez une procédure.
+
+?! Écrivez une fonction \`FRAISPORT\` qui reçoit un poids en kilos et une ville. À Nancy : 5 €. Ailleurs : 8 € jusqu’à 10 kg compris, puis 0,50 € par kilo au-dessus de 10 kg, en plus des 8 €. Vérifiez avec 14 kg à Metz.
+> \`\`\`vba
+> Function FRAISPORT(poids As Double, ville As String) As Double
+>     If ville = "Nancy" Then
+>         FRAISPORT = 5
+>     ElseIf poids <= 10 Then
+>         FRAISPORT = 8
+>     Else
+>         FRAISPORT = 8 + (poids - 10) * 0.5
+>     End If
+> End Function
+> \`\`\`
+> 14 kg à Metz : 8 + 4 × 0,5 = 10 €.
+
+? Une fonction rend toujours 0. Quelle est la cause la plus fréquente ?
++ Aucune ligne n’affecte de valeur au nom de la fonction
+~ Le classeur est protégé
+~ Il manque un MsgBox
+> Le résultat doit être rangé dans une boîte qui porte le nom de la fonction.
+
+!retenir Une fonction reçoit des paramètres, calcule et rend une valeur, en l’affectant à son propre nom.
+
+# Lire et réparer la macro d’un autre | 3
+
+Dans le classeur des Açores, il reste une macro. Elle s’appelle \`Truc2\`. Pas de commentaire. Bastien la lance pour voir. La colonne E devient entièrement rose. « Au moins, on sait ce qu’elle fait », dit-il. « On sait ce qu’on a vu, corrige Yasmine. Ce n’est pas pareil. »
+
+## La question d’examen
+
+On vous donne un code numéroté. On demande : « Que fait la ligne 5 ? », « À quoi sert cette macro ? », « Complétez les lignes manquantes », « Corrigez les erreurs ».
+
+\`\`\`vba
+Sub Truc2()                                      ' 1
+    Dim i As Long, n As Integer                  ' 2
+    i = 4                                        ' 3
+    Do While Cells(i, 1).Value <> ""             ' 4
+        If Cells(i, 3).Value = "" And _
+           Cells(i, 2).Value < Date Then         ' 5
+            Cells(i, 5).Value = "Relancer"       ' 6
+            n = n + 1                            ' 7
+        End If                                   ' 8
+        i = i + 1                                ' 9
+    Loop                                         ' 10
+    MsgBox n & " client(s) à relancer"           ' 11
+End Sub                                          ' 12
+\`\`\`
+
+L’espace suivi du signe \`_\` coupe une longue ligne en deux.
+
+%flux Lire une macro inconnue : Que lit-elle ? > Où avance-t-elle ? > Que teste-t-elle ? > Que change-t-elle ? > Que montre-t-elle ?
+
+1. Elle **lit** les colonnes A, B et C, à partir de la ligne 4.
+2. Elle **avance** tant que la colonne A est remplie.
+3. Elle **teste** : colonne C vide et date de la colonne B passée.
+4. Elle **change** la colonne E : « Relancer ».
+5. Elle **montre** le nombre de lignes concernées.
+
+Réponse complète : « Cette macro parcourt la liste des locations. Elle marque “Relancer” en face des clients dont la date de retour est dépassée et qui n’ont pas rendu l’instrument, puis affiche leur nombre. »
+
+## Les erreurs les plus fréquentes
+
+| Erreur | Symptôme | Correction |
+| \`End If\`, \`Loop\` ou \`Next\` oublié | La macro refuse de partir | Fermer chaque bloc |
+| Compteur qui n’avance pas | Le tableur se fige | \`i = i + 1\` |
+| \`Cells(colonne, ligne)\` | Elle lit ailleurs | Ligne d’abord |
+| Texte sans guillemets | Une variable vide est comparée | \`"École"\` |
+| Virgule au lieu du point | Erreur de syntaxe | \`0.05\` |
+| Total remis à zéro **dans** la boucle | Seule la dernière ligne compte | Le mettre avant la boucle |
+
+Le classeur cache une seconde macro, plus malade encore. Elle devait augmenter de 4 % les loyers de la colonne C, à partir de la ligne 2, pour les instruments de Nancy (colonne B), puis afficher le nombre de loyers modifiés.
+
+\`\`\`vba
+Sub Augmenter()
+    Dim i As Long, n As Integer
+    i = 2
+    Do While Cells(1, i).Value <> ""
+        n = 0
+        If Cells(i, 2).Value = Nancy Then
+            Cells(i, 3).Value = Cells(i, 3).Value * 1,04
+            n = n + 1
+        End If
+    Loop
+    MsgBox n & " loyers modifiés"
+End Sub
+\`\`\`
+
+?! Trouvez les cinq erreurs de la macro \`Augmenter\`, puis écrivez la version juste.
+> 1. \`Cells(1, i)\` : la ligne et la colonne sont inversées. Il faut \`Cells(i, 1)\`.
+> 2. \`n = 0\` est dans la boucle : le compteur repart de zéro à chaque tour. Il faut le placer avant.
+> 3. \`Nancy\` doit être entre guillemets.
+> 4. \`1,04\` doit s’écrire \`1.04\`.
+> 5. Il manque \`i = i + 1\` avant \`Loop\` : la boucle ne finirait jamais.
+> Version juste :
+> \`\`\`vba
+> Sub Augmenter()
+>     Dim i As Long, n As Integer
+>     i = 2
+>     n = 0
+>     Do While Cells(i, 1).Value <> ""
+>         If Cells(i, 2).Value = "Nancy" Then
+>             Cells(i, 3).Value = Cells(i, 3).Value * 1.04
+>             n = n + 1
+>         End If
+>         i = i + 1
+>     Loop
+>     MsgBox n & " loyers modifiés"
+> End Sub
+> \`\`\`
+
+!exemple [Le danger caché de cette macro] Si l’on clique deux fois, les loyers augmentent deux fois : 4 %, puis encore 4 %, soit 8,16 %. Une macro qui modifie des données devrait demander une confirmation, ou garder la date de la dernière hausse.
+
+? Dans \`Truc2\`, que se passe-t-il si une ligne de la liste a une colonne A vide au milieu ?
++ La macro s’arrête à cette ligne et oublie la suite
+~ Elle saute la ligne et continue
+~ Elle affiche une erreur
+> La condition du Do While devient fausse. D’où la règle : pas de ligne vide dans une liste.
+
+!retenir Pour expliquer une macro : ce qu’elle lit, où elle avance, ce qu’elle teste, ce qu’elle change, ce qu’elle montre.
+
+# Bilan du troisième module : le devis de Metz | 3
+
+Dernier exercice avant le printemps. Céleste veut un devis automatique pour Metz. Elle décrit ce qu’elle veut en trente secondes, en marchant, avec les mains. Bastien prend des notes. Mme Perrin prend une photo de ses mains.
+
+## La demande
+
+« Je tape le code, la famille et le loyer arrivent. Je choisis la durée, la remise se met toute seule. Une école ne paie pas de caution. Je veux voir en rouge quand la durée est oubliée. Et un bouton pour recommencer. »
+
+\`\`\`feuille
+titre Le devis de Metz
+| Client | École des Trois Ponts | | Taux de TVA | 20 % | |
+| Type | École | | Mois de caution | 2 | |
+| Code | Instrument | Loyer | Mois | Remise | Montant hors taxes |
+| V-001 | =SI(A4="";"";RECHERCHEV(A4;Catalogue;2;FAUX)) | =SI(A4="";"";RECHERCHEV(A4;Catalogue;3;FAUX)) {€} | 10 | =SI(D4="";0;RECHERCHEV(D4;Bareme;2;VRAI)) {%} | =SI(OU(A4="";D4="");0;ARRONDI(C4*D4*(1-E4);2)) {€2} |
+| F-007 | =SI(A5="";"";RECHERCHEV(A5;Catalogue;2;FAUX)) | =SI(A5="";"";RECHERCHEV(A5;Catalogue;3;FAUX)) {€} | 4 | =SI(D5="";0;RECHERCHEV(D5;Bareme;2;VRAI)) {%} | =SI(OU(A5="";D5="");0;ARRONDI(C5*D5*(1-E5);2)) {€2} |
+| V-044 | =SI(A6="";"";RECHERCHEV(A6;Catalogue;2;FAUX)) | =SI(A6="";"";RECHERCHEV(A6;Catalogue;3;FAUX)) {€} | | =SI(D6="";0;RECHERCHEV(D6;Bareme;2;VRAI)) {%} | =SI(OU(A6="";D6="");0;ARRONDI(C6*D6*(1-E6);2)) {€2} |
+| | | | | Total hors taxes | =SOMME(F4:F6) {€2} |
+| | | | | TVA | =ARRONDI(F7*$E$1;2) {€2} |
+| | | | | Total toutes taxes | =F7+F8 {€2} |
+| | | | | Caution | =SI($B$2="École";0;SOMME(C4:C6)*$E$2) {€2} |
+couleur A4:F6 rouge = ET($A4<>"";$D4="")
+nom Catalogue = Tarifs!$A$2:$C$5
+nom Bareme = Tarifs!$E$2:$F$5
+--- Tarifs
+| Code | Instrument | Loyer | | À partir de | Taux |
+| V-001 | Violon 4/4 | 22 € | | 0 | 0 % |
+| F-007 | Flûte traversière | 20 € | | 3 | 5 % |
+| V-044 | Violoncelle 4/4 | 45 € | | 6 | 10 % |
+| H-013 | Harpe celtique | 60 € | | 12 | 15 % |
+\`\`\`
+
+?! Question 1. Expliquez à Céleste la formule du montant en F4, morceau par morceau.
+> \`OU(A4="";D4="")\` : s’il manque le code ou la durée, on affiche 0.
+> Sinon, on multiplie le loyer par le nombre de mois, puis par un moins la remise.
+> \`ARRONDI(…;2)\` coupe au centime, car ce montant sera payé.
+> Ici : 22 × 10 × 0,9 = 198 €.
+
+?! Question 2. Vérifiez les totaux à la main.
+> Violon : 198 €. Flûte : 20 × 4 × 0,95 = 76 €. Violoncelle : durée oubliée, 0 €.
+> Total hors taxes : 274 €. TVA : 54,80 €. Total : 328,80 €. Caution : 0 €, car c’est une école.
+
+?! Question 3. Pourquoi avoir utilisé \`VRAI\` dans la recherche de la remise et \`FAUX\` dans celle du loyer ?
+> Le loyer se cherche avec un code exact : une valeur proche serait fausse.
+> La remise se cherche par tranche : 10 mois n’est pas écrit dans le barème, et l’on veut la tranche « à partir de 6 ».
+
+?! Question 4. Céleste ajoutera des instruments au catalogue. Remplacez le nom \`Catalogue\` par une zone dynamique.
+> \`=DECALER(Tarifs!$A$2;0;0;NBVAL(Tarifs!$A$1:$A$500)-1;3)\`.
+> Trois colonnes de large, et autant de lignes que de codes, sans compter le titre.
+
+?! Question 5. Écrivez la macro du bouton « Nouveau devis » : elle demande une confirmation, puis efface le client, le type, les codes et les durées. Attention à ne pas effacer les formules.
+> \`\`\`vba
+> Sub NouveauDevis()
+>     Dim reponse As String
+>     reponse = InputBox("Effacer le devis ? Tapez OUI.")
+>     If reponse = "OUI" Then
+>         Range("B1:B2").ClearContents
+>         Range("A4:A6").ClearContents
+>         Range("D4:D6").ClearContents
+>         Range("B1").Select
+>     Else
+>         MsgBox "Le devis est conservé."
+>     End If
+> End Sub
+> \`\`\`
+> Les colonnes B, C, E et F des lignes 4 à 6 contiennent des formules : on n’y touche pas.
+
+?! Question 6. Proposez quatre cas pour tester ce devis.
+> Une durée au seuil exact : 6 mois, la remise doit être de 10 %.
+> Un code absent du catalogue : on doit voir \`#N/A\`, ou mieux, un message.
+> Un particulier : la caution doit valoir deux loyers.
+> Une ligne sans durée : elle devient rouge et compte pour 0.
+
+## Votre fiche de poche
+
+| Je veux… | J’utilise… |
+| Choisir entre deux réponses | \`SI\` |
+| Compter ou additionner sous condition | \`NB.SI.ENS\`, \`SOMME.SI.ENS\` |
+| Trouver par un code | \`RECHERCHEV(…;FAUX)\` |
+| Trouver dans un barème | \`RECHERCHEV(…;VRAI)\` |
+| Chercher à gauche | \`INDEX\` et \`EQUIV\` |
+| Une zone qui grandit | \`DECALER\` et \`NBVAL\` |
+| Une moyenne pondérée | \`SOMMEPROD\` |
+| Une date de fin | \`MOIS.DECALER\`, \`FIN.MOIS\` |
+| Répéter une action | Une macro avec une boucle |
+
+!retenir Une bonne feuille se lit comme une lettre : on comprend qui remplit, ce qui se calcule, et où regarder.
+
+# L’entreprise vue de profil | 4
+
+Un organigramme montre Valmont de face : des cases, des chefs, des noms. Yasmine préfère la regarder de profil. Elle suit un violon. Il est rendu à Nancy, vérifié à l’accueil, réparé par Orso, remis en rayon, reloué. Il traverse quatre services. Aucun organigramme ne raconte son voyage.
+
+## Le processus
+
+= Processus : Suite d’activités organisées qui transforme une demande en un résultat utile à un client, interne ou externe.
+
+Un processus a toujours :
+
+- un **déclencheur** : un client rend un instrument ;
+- des **activités** : contrôler, réparer, ranger ;
+- des **acteurs** : l’accueil, l’atelier ;
+- des **données** : la fiche, le contrat ;
+- un **résultat** : un instrument prêt à louer, une caution rendue.
+
+**Processus ou procédure ?** Le processus dit **quoi** : ce qui se passe, de bout en bout. La procédure dit **comment** : la manière précise de faire une étape.
+
+## Trois familles
+
+%matrice Une maison a besoin des trois : Processus métier = créent ce que le client achète, comme louer ou réparer > Processus support = aident les autres, comme payer les salaires ou entretenir le réseau > Processus de pilotage = fixent les objectifs et contrôlent, comme préparer le budget > Ensemble = la cartographie des processus
+
+= Cartographie des processus : Vue d’ensemble qui montre les processus d’une organisation et leurs liens.
+
+| Processus de Valmont | Famille |
+| Louer un instrument | Métier |
+| Réparer un instrument | Métier |
+| Recruter un vendeur | Support |
+| Sauvegarder les données | Support |
+| Choisir les achats de l’année | Pilotage |
+
+!attention Une même activité change parfois de famille selon l’entreprise. La formation est un support chez Valmont, mais un métier dans une école. Demandez-vous : le client paie-t-il pour cela ?
+
+## Pourquoi dessiner ?
+
+Parce que personne ne voit le voyage entier. L’accueil connaît sa partie, Orso la sienne. Quand Yasmine a dessiné le retour d’un instrument, elle a découvert que la même information était écrite quatre fois. Personne ne le savait. Chacun pensait être le seul à l’écrire.
+
+Dessiner sert à **comprendre**, à **améliorer**, à **former** les nouveaux, à **choisir un logiciel**, et à **prouver** que l’on respecte une règle.
+
+?! Pour le processus « embaucher un vendeur », donnez le déclencheur, trois activités, deux acteurs, une donnée et le résultat. À quelle famille appartient-il ?
+> Déclencheur : une demande de la boutique de Metz.
+> Activités : rédiger l’annonce, choisir les candidats, signer le contrat.
+> Acteurs : la directrice, la comptable qui gère la paie. Donnée : le curriculum vitæ.
+> Résultat : un vendeur en poste. C’est un processus support : il aide le métier, sans être vendu au client.
+
+? « Fixer les objectifs de l’année et suivre les écarts » est un processus…
++ De pilotage
+~ Métier
+~ Support
+> Il oriente les autres processus et les contrôle.
+
+!retenir Un déclencheur, des activités, un résultat pour un client. Métier, support, pilotage : trois familles à reconnaître.
+
+# Premiers dessins en BPMN | 4
+
+« Je dessine des carrés, des flèches, et tout le monde comprend », dit Bastien. Il montre son œuvre à Orso, qui y voit un plan d’évacuation. Pour que tout le monde lise pareil, il faut une norme. Elle s’appelle BPMN.
+
+= BPMN : Norme internationale de représentation des processus, en version 2.0. En anglais : Business Process Model and Notation.
+
+À l’examen, un formulaire rappelle les symboles. Il ne rappelle pas comment s’en servir.
+
+## Le retour d’un instrument
+
+\`\`\`processus
+titre Le retour d’un instrument sans dommage
+piscine Maison Valmont
+couloir Accueil
+debut-message d 1 Client présent
+humaine a 2 Scanner l’étui
+humaine b 3 Vérifier l’instrument
+humaine c 4 Rendre la caution
+fin f 5 Dossier clos
+d > a > b > c > f
+\`\`\`
+
+Touchez « Lire en phrases » pour entendre le dessin parler.
+
+| Forme | Nom | Rôle |
+| Cercle au trait fin | Événement de **début** | Ce qui déclenche |
+| Double cercle | Événement **intermédiaire** | Ce qui arrive ou ce que l’on attend en route |
+| Cercle au trait épais | Événement de **fin** | Le résultat |
+| Rectangle aux coins ronds | **Tâche** | Un travail, avec un verbe |
+| Flèche pleine | **Flux de séquence** | L’ordre |
+
+Un événement **arrive**. Une tâche **se fait**. On nomme donc un événement avec un participe, « Client présent », « Dossier clos », et une tâche avec un verbe à l’infinitif, « Scanner l’étui ».
+
+## Les petits dessins dans les formes
+
+| Dans un cercle | Sens |
+| Une enveloppe claire | On reçoit un message |
+| Une enveloppe pleine | On envoie un message |
+| Une horloge | Une date, un délai |
+
+| Dans une tâche | Sens |
+| Un bonhomme | Une personne, avec un logiciel |
+| Une main | Une personne, sans logiciel |
+| Des engrenages | Le système, tout seul |
+| Une enveloppe | Envoyer ou recevoir un message |
+
+Le petit signe \`+\` au bas d’un rectangle désigne un **sous-processus** : un groupe de tâches, détaillé sur un autre dessin.
+
+## Attendre
+
+Une relance part sept jours après la date prévue, si l’instrument n’est pas rendu. L’attente est un événement, pas une tâche : personne ne travaille pendant qu’on attend.
+
+\`\`\`processus
+titre La relance d’un retard
+piscine Maison Valmont
+couloir Système
+debut-minuterie d 1 Date de retour atteinte
+attente-minuterie w 2 7 jours
+service a 3 Lister les retards
+couloir Accueil
+humaine b 4 Appeler le client
+fin f 5 Client relancé
+d > w > a > b > f
+\`\`\`
+
+!exemple [Tâche humaine ou manuelle ?] Orso colle l’âme d’un violoncelle : tâche **manuelle**, aucun logiciel. Orso note sa réparation sur la tablette : tâche **humaine**, avec un logiciel. Le système calcule le coût moyen : tâche **de service**. Cette distinction montre d’un coup d’œil ce qui est automatisé.
+
+? Quel nom convient à une tâche ?
++ Contrôler le dossier
+~ Dossier contrôlé
+~ Le contrôle
+> Une tâche commence par un verbe à l’infinitif. « Dossier contrôlé » conviendrait à un événement.
+
+?! Donnez le type de chaque élément : 1. « Le 1er de chaque mois ». 2. « Emballer la harpe ». 3. « Calculer le loyer », fait par le logiciel. 4. « Commande reçue par courriel ». 5. « Saisir le contrat ».
+> 1. Événement de début, avec une horloge.
+> 2. Tâche manuelle.
+> 3. Tâche de service.
+> 4. Événement de début, avec une enveloppe claire.
+> 5. Tâche humaine.
+
+!retenir Un événement arrive, une tâche se fait. Cercle fin pour commencer, double pour attendre, épais pour finir.
+
+# Les carrefours | 4
+
+Le violon revient avec une corde cassée. Le dessin de Bastien n’a pas prévu les cordes cassées. Dans son dessin, le monde est parfait. Dans la réserve, beaucoup moins. Il faut un carrefour.
+
+## Trois passerelles
+
+= Passerelle : Losange qui sépare un chemin en plusieurs, ou réunit plusieurs chemins en un seul.
+
+| Losange | Nom | Combien de chemins ? | Mot du texte |
+| **X** | Exclusive | Un seul | « si… sinon », « ou bien » |
+| **+** | Parallèle | Tous | « en même temps », « et aussi » |
+| **O** | Inclusive | Un ou plusieurs | « éventuellement », « et/ou » |
+
+## Un seul chemin : la passerelle exclusive
+
+\`\`\`processus
+titre Le retour, avec ou sans dommage
+piscine Maison Valmont
+couloir Accueil
+debut-message d 1 Client présent
+humaine a 2 Vérifier l’instrument
+ou x 3 Dommage ?
+humaine c 6 Rendre la caution
+fin f 7 Dossier clos
+couloir Atelier
+humaine e 4 Chiffrer la réparation
+service r 5 Réduire la caution
+d > a > x
+x > c : non
+x > e : oui
+e > r > c
+c > f
+\`\`\`
+
+Trois règles de politesse. On écrit une **question** près du losange. On écrit la **réponse** sur chaque flèche qui sort. Les réponses couvrent **tous** les cas, sans se recouvrir.
+
+## Tous les chemins : la passerelle parallèle
+
+Quand un contrat est signé, on prépare l’instrument **et** on enregistre le paiement. Les deux, dans n’importe quel ordre.
+
+\`\`\`processus
+titre Préparer et encaisser en même temps
+piscine Maison Valmont
+couloir Accueil
+debut d 1 Contrat signé
+et p 2
+humaine a 3 Encaisser
+et q 4
+humaine c 5 Remettre l’instrument
+fin f 6 Client équipé
+couloir Atelier
+manuelle b 3 Accorder l’instrument
+d > p
+p > a > q
+p > b > q
+q > c > f
+\`\`\`
+
+Le premier losange **ouvre** les chemins. Le second les **attend** : l’instrument n’est remis que si le paiement et l’accordage sont finis. Aucune question près d’une passerelle parallèle, aucune réponse sur ses flèches : il n’y a rien à choisir.
+
+## Un ou plusieurs : la passerelle inclusive
+
+« Selon la demande, on ajoute un pupitre, un archet ou un étui renforcé. » Le client peut en vouloir un, deux ou trois. Chaque chemin a sa condition, et plusieurs peuvent être vraies.
+
+!attention La faute la plus chère : ouvrir avec un **+** et refermer avec un **X**. Le processus continuerait dès la première branche finie, puis recommencerait à la deuxième. On referme avec le même signe que celui qui a ouvert.
+
+?! Choisissez la passerelle. 1. « Si le client est une école, on établit une facture. Sinon, il paie au comptoir. » 2. « On envoie le contrat par courriel et on imprime l’étiquette de l’étui. » 3. « Le client peut demander une livraison, une assurance, ou les deux. » 4. « Selon le montant : moins de 100 €, de 100 à 500 €, plus de 500 €. »
+> 1. Exclusive. 2. Parallèle. 3. Inclusive. 4. Exclusive, avec trois sorties : les tranches ne se recouvrent pas. Vérifiez où vont 100 € et 500 € pile.
+
+? Dans quel cas la seconde passerelle doit-elle attendre toutes les branches ?
++ Quand la première est parallèle
+~ Quand la première est exclusive
+~ Toujours
+> Avec une passerelle exclusive, une seule branche arrive : attendre les autres bloquerait tout.
+
+!retenir X : un seul. + : tous. O : un ou plusieurs. Et l’on referme comme on a ouvert.
+
+# Deux maisons qui se parlent | 4
+
+L’École Dutilleux commande vingt violons. Elle a ses propres habitudes : un directeur qui valide, une mairie qui paie. Valmont n’a pas à dessiner tout cela. Elle doit seulement savoir ce qui entre et ce qui sort.
+
+## Piscines et couloirs
+
+= Piscine : Cadre qui représente une organisation, ou un participant, dans un schéma BPMN.
+
+= Couloir : Bande à l’intérieur d’une piscine, qui représente un rôle ou un service.
+
+L’École est **une autre organisation** : une autre piscine. L’accueil et la comptabilité sont **deux services** de Valmont : deux couloirs dans la même piscine.
+
+\`\`\`processus
+titre La commande d’une école
+participant École Dutilleux
+piscine Maison Valmont
+couloir Accueil
+debut-message d 1 Demande reçue
+humaine a 2 Vérifier le stock
+envoi b 3 Envoyer le devis
+attente-message m 4 Accord reçu
+humaine c 5 Livrer les violons
+couloir Comptabilité
+envoi g 6 Envoyer la facture
+fin f 7 École servie
+d > a > b > m > c > g > f
+École Dutilleux ~ d : demande
+b ~ École Dutilleux : devis
+École Dutilleux ~ m : accord
+g ~ École Dutilleux : facture
+\`\`\`
+
+L’école est une **piscine fermée** : on ne montre pas ce qui se passe à l’intérieur. Cela suffit le plus souvent.
+
+## Deux sortes de flèches
+
+| Flèche | Nom | Où ? | Ce qu’elle porte |
+| Pleine | Flux de séquence | **Dans** une piscine | L’ordre des tâches |
+| En pointillés | Flux de message | **Entre** deux piscines | Une information, un document |
+
+!attention **Deux interdictions absolues.** Une flèche pleine ne traverse jamais le bord d’une piscine. Une flèche en pointillés ne relie jamais deux éléments d’une même piscine. Entre deux couloirs, c’est une flèche pleine.
+
+## Collaboration
+
+Un schéma avec plusieurs piscines et leurs messages s’appelle un **diagramme de collaboration**. C’est celui que le programme demande. Chaque message a un nom : devis, accord, facture. Un message sans nom est une enveloppe sans adresse.
+
+%flux Pour chaque message, trois vérifications : Qui l’envoie ? > Qui le reçoit ? > Où arrive-t-il dans le processus ?
+
+Un message qui arrive rejoint un événement « message » (l’enveloppe claire) ou une tâche de réception. S’il n’aboutit nulle part, c’est que l’on a oublié une étape.
+
+?! Un client demande un devis de réparation par courriel. L’accueil transmet à l’atelier. L’atelier estime le coût. L’accueil envoie le devis. Le client répond. Si c’est oui, l’atelier répare et l’accueil prévient le client. Sinon, l’accueil propose de reprendre l’instrument. Dessinez le schéma.
+> \`\`\`processus
+> titre Le devis de réparation
+> participant Client
+> piscine Maison Valmont
+> couloir Accueil
+> debut-message d 1 Demande reçue
+> envoi b 3 Envoyer le devis
+> attente-message m 4 Réponse reçue
+> ou x 5 Accord ?
+> fin-message z 6 Reprise proposée
+> envoi p 7 Prévenir le client
+> fin f 8 Client prévenu
+> couloir Atelier
+> humaine a 2 Estimer le coût
+> manuelle r 6 Réparer
+> d > a > b > m > x
+> x > z : non
+> x > r : oui
+> r > p > f
+> Client ~ d : demande
+> b ~ Client : devis
+> Client ~ m : réponse
+> z ~ Client : proposition
+> p ~ Client : fin des travaux
+> \`\`\`
+> Le client est une autre personne que Valmont : il a sa propre piscine. L’accueil et l’atelier sont deux couloirs.
+
+? L’accueil envoie un dossier à l’atelier. Quelle flèche ?
++ Pleine, car ils sont dans la même piscine
+~ En pointillés, car un dossier circule
+~ Aucune
+> Les pointillés sont réservés aux échanges entre deux organisations.
+
+!retenir Une organisation : une piscine. Un service : un couloir. Pleine dedans, pointillés dehors, et chaque message a un nom.
+
+# Du texte au schéma, pas à pas | 4
+
+Dix lignes de texte, une feuille blanche, vingt minutes. C’est le moment où beaucoup de candidats dessinent un rectangle, le regardent, et espèrent qu’il aura des petits. Bastien a une méthode. Elle demande quatre couleurs.
+
+## Le texte
+
+« Quand un instrument est rendu, le vendeur le scanne et l’examine. S’il est abîmé, il le transmet à l’atelier. Le luthier établit un devis. Si le coût dépasse 40 % de la valeur, la directrice décide : réparer ou vendre. Une fois réparé, l’instrument est remis en stock par le vendeur. »
+
+## Quatre passages de feutre
+
+%flux Quatre lectures, quatre couleurs : Bleu : les acteurs > Vert : les verbes > Orange : les « si » > Rouge : le début et les fins
+
+| Couleur | On trouve | Cela devient |
+| Bleu | Vendeur, luthier, directrice | Trois couloirs, une piscine |
+| Vert | Scanner, examiner, établir un devis, décider, réparer, remettre en stock | Six tâches |
+| Orange | S’il est abîmé ; si le coût dépasse 40 % ; réparer ou vendre | Trois passerelles exclusives |
+| Rouge | Instrument rendu ; en stock ; à vendre | Un début, deux fins |
+
+## Le dessin
+
+\`\`\`processus
+titre Le contrôle d’un instrument rendu
+piscine Maison Valmont
+couloir Vendeur
+debut d 1 Instrument rendu
+humaine a 2 Scanner et examiner
+ou x 3 Abîmé ?
+humaine s 7 Remettre en stock
+fin f 8 Instrument en stock
+couloir Luthier
+humaine v 3 Établir le devis
+ou y 4 Plus de 40 % ?
+manuelle r 6 Réparer
+couloir Directrice
+humaine k 4 Décider
+ou w 5 Réparer ?
+fin z 6 Instrument à vendre
+d > a > x
+x > s : non
+x > v : oui
+v > y
+y > r : non
+y > k : oui
+k > w
+w > r : oui
+w > z : non
+r > s > f
+\`\`\`
+
+## La relecture
+
+Reprenez le texte, phrase par phrase, avec le doigt sur le schéma. Puis posez cinq questions.
+
+1. Chaque chemin mène-t-il à une **fin** ?
+2. Chaque passerelle exclusive a-t-elle **toutes** ses réponses ?
+3. Chaque tâche est-elle dans le **couloir** de celui qui la fait ?
+4. Ai-je **inventé** quelque chose que le texte ne dit pas ?
+5. Ai-je **oublié** un verbe ?
+
+!exemple [Ce que le texte ne dit pas] Que se passe-t-il quand l’instrument n’est pas abîmé ? Le texte ne le dit pas clairement. On suppose qu’il retourne en stock. Une phrase sur la copie suffit : « Hypothèse : un instrument en bon état est remis en stock directement. » Le correcteur apprécie.
+
+?! Dessinez à votre tour. « Un client réserve en ligne. Le système vérifie si l’instrument est disponible. S’il ne l’est pas, le système envoie un message d’excuse et tout s’arrête. Sinon, le système bloque l’instrument et envoie un lien de paiement. Le client paie. Le système confirme la réservation, et l’atelier prépare l’instrument. »
+> \`\`\`processus
+> titre La réservation en ligne
+> participant Client
+> piscine Maison Valmont
+> couloir Système
+> debut-message d 1 Réservation reçue
+> ou x 2 Disponible ?
+> fin-message z 3/2 Excuse envoyée
+> service b 3 Bloquer l’instrument
+> envoi l 4 Envoyer le lien
+> attente-message m 5 Paiement reçu
+> envoi c 6 Confirmer
+> couloir Atelier
+> manuelle p 7 Préparer l’instrument
+> fin f 8 Instrument prêt
+> d > x
+> x > z : non
+> x > b : oui
+> b > l > m > c > p > f
+> Client ~ d : demande
+> l ~ Client : lien
+> Client ~ m : paiement
+> c ~ Client : confirmation
+> \`\`\`
+> Le client est à part. Le système est un couloir : ses tâches sont automatiques. L’attente du paiement est un événement intermédiaire.
+
+? Le texte dit : « Le client signe, puis la comptable enregistre. » Où placez-vous « signer » ?
++ Dans la piscine du client, ou dans un message reçu
+~ Dans le couloir de la comptable
+~ Nulle part, ce n’est pas important
+> Valmont ne signe pas à la place du client. Elle reçoit le contrat signé.
+
+!retenir Acteurs, verbes, si, début et fins : quatre lectures avant le premier trait. Puis on relit le texte avec le doigt sur le dessin.
+
+# Chasser les gestes inutiles | 4
+
+Yasmine chronomètre le retour d’un violon. Travail réel : 14 minutes. Durée totale, du comptoir au rayon : six jours. « Que fait le violon pendant les cinq jours et vingt-trois heures qui restent ? » demande Céleste. « Il attend. Comme nous tous. »
+
+## Avant
+
+\`\`\`processus
+titre Le retour, tel qu’il est aujourd’hui
+piscine Maison Valmont
+couloir Accueil
+debut d 1 Instrument rendu
+manuelle a 2 Remplir un carton
+humaine g 6 Recopier dans la feuille
+fin f 7 Instrument en rayon
+couloir Atelier
+manuelle b 3 Lire le carton
+manuelle c 4 Réparer
+manuelle e 5 Compléter le carton
+d > a > b > c > e > g > f
+\`\`\`
+
+## Six questions pour trouver les défauts
+
+| Question | Réponse ici |
+| Qui **attend** ? | L’instrument, jusqu’au passage du luthier le vendredi |
+| Qui **recopie** ? | L’accueil recopie le carton dans la feuille |
+| Qui **se déplace** ? | Le carton fait deux trajets |
+| Qui **décide** ? | Personne ne trie les urgences |
+| Où peut-on se **tromper** ? | Un carton perdu, une écriture illisible |
+| Qui **contrôle** ? | Personne ne sait combien d’instruments attendent |
+
+## Après
+
+\`\`\`processus
+titre Le retour, tel qu’il sera demain
+piscine Maison Valmont
+couloir Accueil
+debut d 1 Instrument rendu
+humaine a 2 Scanner et décrire
+couloir Système
+service s 3 Bloquer et classer
+service t 5 Remettre en location
+fin f 6 Instrument disponible
+couloir Atelier
+humaine c 4 Réparer et valider
+d > a > s > c > t > f
+\`\`\`
+
+| | Avant | Après |
+| Saisies de la même information | 3 | 1 |
+| Trajets du carton | 2 | 0 |
+| État visible par les trois boutiques | Non | Oui |
+| Urgences en premier | Non | Oui |
+
+## Des indicateurs pour vérifier
+
+Améliorer sans mesurer, c’est croire. On choisit deux ou trois **indicateurs** avant de commencer.
+
+| Indicateur | Avant | Objectif |
+| Délai moyen entre retour et remise en rayon | 6 jours | 2 jours |
+| Part des instruments annoncés libres à tort | 4 % | 0,5 % |
+| Temps de saisie par retour | 9 minutes | 3 minutes |
+
+!attention **Automatiser un mauvais processus donne un mauvais processus rapide.** L’ordre est toujours : supprimer l’inutile, simplifier le reste, puis informatiser.
+
+Une amélioration peut aussi avoir un coût caché. Moins de contrôles va plus vite, mais laisse passer des erreurs. Un scan de plus ralentit l’accueil. On cherche l’équilibre, et on le dit.
+
+?! Voici le processus de remboursement des frais d’un salarié : il imprime un formulaire, colle ses tickets, le donne à son responsable, qui signe, puis à la comptable, qui saisit tout, puis à la directrice, qui signe à son tour, quel que soit le montant. Proposez trois améliorations, avec le défaut visé et le gain.
+> 1. Défaut : saisie en double. Solution : le salarié remplit un formulaire en ligne et photographie son ticket. Gain : la comptable vérifie au lieu de retaper.
+> 2. Défaut : deux signatures pour un café. Solution : la directrice ne valide qu’au-dessus d’un seuil, par exemple 200 €. Gain : un délai plus court.
+> 3. Défaut : le salarié ne sait pas où en est sa demande. Solution : un suivi visible, avec un message à chaque étape. Gain : moins de questions, moins d’oublis.
+> Il faut garder un contrôle : des vérifications au hasard sur les petites sommes.
+
+? Quelle action vient en premier ?
++ Supprimer les étapes inutiles
+~ Acheter un logiciel
+~ Former tout le monde à l’outil actuel
+> Rien ne sert d’accélérer ce que l’on aurait dû arrêter.
+
+!retenir Attendre, recopier, se déplacer, se tromper : quatre gaspillages à chercher. On supprime, on simplifie, puis on automatise.
+
+# À chacun ses clés | 4
+
+Agathe, stagiaire, a créé un fournisseur, saisi sa facture et lancé le paiement. Tout était juste. Mme Perrin a pourtant pâli. « Le problème, ce n’est pas ce qu’elle a fait. C’est qu’elle ait pu le faire toute seule. »
+
+## Le moindre privilège
+
+= Moindre privilège : Principe qui donne à chaque personne seulement les droits dont elle a besoin pour son travail, et rien de plus.
+
+On ne donne pas des droits à des **personnes**, mais à des **rôles**. Agathe reçoit le rôle « accueil ». Quand elle part, on retire le rôle. Quand quelqu’un arrive, on le donne. C’est plus rapide, et l’on n’oublie rien.
+
+| Rôle | Fiche client | Contrat | Réparation | Paiement |
+| Accueil | Lire, créer, modifier | Lire, créer | Lire, créer | Aucun |
+| Atelier | Aucun | Aucun | Lire, modifier | Aucun |
+| Comptabilité | Lire | Lire | Lire | Lire, créer |
+| Direction | Lire | Lire | Lire | Lire, valider |
+
+## Déduire les droits d’un processus
+
+Chaque tâche demande des droits précis. Les sujets aiment cette question : « Quels droits donner au vendeur sur la table CONTRAT ? »
+
+| Ce que dit la tâche | Droit | Verbe SQL |
+| Consulter, vérifier, lister | Lecture | \`SELECT\` |
+| Enregistrer, créer, ajouter | Création | \`INSERT\` |
+| Corriger, compléter, valider | Modification | \`UPDATE\` |
+| Effacer, annuler définitivement | Suppression | \`DELETE\` |
+
+!exemple [La réponse justifiée] « Le luthier complète une réparation déjà créée par l’accueil : il a besoin de lire et de modifier REPARATION. Il n’a pas besoin de créer, ni de supprimer. Il n’a aucun droit sur CLIENT : le nom du client ne lui sert pas. »
+
+## La séparation des tâches
+
+= Séparation des tâches : Règle qui empêche une même personne de réaliser seule toutes les étapes d’une opération sensible.
+
+Trois rôles ne devraient jamais être réunis : celui qui **décide**, celui qui **enregistre**, celui qui **paie**. Avec deux personnes, la fraude demande un complice. L’erreur aussi se voit mieux : le second œil corrige le premier.
+
+Dans une petite entreprise, on ne peut pas toujours séparer. On **compense** : la directrice regarde chaque semaine la liste des nouveaux fournisseurs et des paiements au-dessus de 500 €.
+
+## Faire vivre les droits
+
+%flux La vie d’un compte : Arrivée : on crée > Changement de poste : on retire, puis on donne > Départ : on ferme le jour même > Chaque année : on vérifie tout
+
+Le changement de poste est le plus oublié. Après trois postes, un salarié garde souvent les clés de trois bureaux.
+
+?! Dans une clinique vétérinaire : la secrétaire prend les rendez-vous et encaisse ; le vétérinaire écrit dans les dossiers médicaux ; l’assistant commande les médicaments et vérifie les livraisons. Proposez les droits sur DOSSIER_MEDICAL et trouvez un défaut de séparation des tâches.
+> DOSSIER_MEDICAL : vétérinaire, lire, créer, modifier. Secrétaire, aucun droit, ou lecture très limitée. Assistant, lecture s’il participe aux soins.
+> Personne ne supprime un dossier : on le ferme, pour garder l’historique.
+> Défaut : l’assistant commande et vérifie les livraisons. Il pourrait commander pour lui-même. Une autre personne doit contrôler la livraison ou la facture.
+
+? Un vendeur devient comptable. Que fait-on de ses droits ?
++ On retire ceux du vendeur et on donne ceux du comptable
+~ On ajoute ceux du comptable
+~ On ne change rien
+> Cumuler les deux rôles lui permettrait de créer un contrat et d’encaisser, seul.
+
+!retenir Des droits par rôle, le minimum nécessaire, et jamais décider, enregistrer et payer avec les mêmes mains.
+
+# Un seul logiciel pour toute la maison | 4
+
+Valmont utilise maintenant six logiciels. Une vente de cordes est écrite dans la caisse, recopiée dans le stock, recopiée en comptabilité. Le soir, trois nombres différents. « Lequel est vrai ? » demande Céleste. « La moyenne ? » propose Bastien.
+
+## Le PGI
+
+= Progiciel de gestion intégré (PGI) : Logiciel composé de modules qui couvrent les grandes fonctions de l’entreprise et partagent une base de données unique. En anglais : ERP.
+
+Trois mots comptent. **Progiciel** : un produit prêt à l’emploi, que l’on règle. **Gestion** : ventes, achats, stocks, comptabilité, paie. **Intégré** : une seule base, donc une seule vérité.
+
+| Module | Son travail | Ce qu’il déclenche |
+| Ventes et locations | Devis, contrats, factures | Le stock baisse, le client doit de l’argent |
+| Achats | Commandes, réceptions | Le stock monte, on doit de l’argent |
+| Stocks | Entrées, sorties, alertes | Une proposition d’achat |
+| Comptabilité et finance | Écritures, TVA, relances | Les tableaux de bord |
+| Ressources humaines et paie | Bulletins, congés | Une écriture comptable et la DSN |
+| Relation client | Contacts, demandes, offres | Un devis |
+
+%flux Une vente de cordes dans un PGI : Le vendeur scanne > Le stock baisse > La recette est enregistrée > Le seuil est atteint > Une commande est proposée
+
+Un seul geste, cinq effets. Personne ne recopie.
+
+## Pour et contre
+
+| Avantages | Limites |
+| Une seule saisie, une seule vérité | Un projet long et coûteux |
+| Une vue d’ensemble immédiate | L’entreprise doit s’adapter au logiciel |
+| Des processus homogènes entre les boutiques | Une forte dépendance envers l’éditeur |
+| Des droits et une trace communs | Si le PGI tombe, tout s’arrête |
+| Des mises à jour légales faites par l’éditeur | Une erreur se propage partout, tout de suite |
+
+La dernière limite est moins connue. Dans un système intégré, une faute de prix saisie le matin est déjà dans les factures à midi.
+
+## Intégré ou spécialisé ?
+
+L’autre solution garde le **meilleur logiciel de chaque métier** et les relie par des interfaces. Chaque service est heureux. Mais il faut entretenir les ponts.
+
+| | PGI | Logiciels spécialisés reliés |
+| Cohérence | Forte | Elle dépend des interfaces |
+| Finesse de chaque fonction | Moyenne | Forte |
+| Interlocuteur | Un seul | Plusieurs |
+| Remplacer un morceau | Difficile | Plus facile |
+
+?! Une entreprise de 12 salariés, avec un seul magasin, hésite entre un PGI complet à 38 000 € et un logiciel de caisse relié à sa comptabilité pour 6 000 €. Que lui conseillez-vous ?
+> Les besoins sont simples : un magasin, peu de salariés, deux fonctions à relier.
+> Le PGI apporterait des modules inutilisés, un projet long et une formation lourde.
+> Je conseille le logiciel de caisse relié à la comptabilité, à condition que le lien soit automatique et que l’éditeur garantisse la facture électronique.
+> Le PGI redeviendrait intéressant si l’entreprise ouvrait d’autres magasins ou gérait un stock important.
+
+? Qu’est-ce qui définit le mieux un PGI ?
++ Des modules autour d’une base de données unique
+~ Un logiciel de comptabilité très complet
+~ Un ensemble de feuilles de calcul reliées
+> L’unicité de la base est la clé de tout le reste.
+
+!retenir Un PGI : des modules, une base unique, une seule saisie. Sa force fait aussi sa faiblesse : tout y est lié.
+
+# Régler, faire circuler, garder la trace | 4
+
+Le PGI est installé. Première commande : le logiciel propose la TVA polonaise, imprime en anglais et envoie la facture d’une guitare à la salle de bains du siège. « Il est cassé », dit Orso. « Il n’est pas réglé, dit Yasmine. Un piano neuf aussi, il faut l’accorder. »
+
+## Paramétrer ou développer
+
+= Paramétrage : Réglage d’un progiciel à l’aide de ses propres écrans, sans écrire de programme.
+
+| Paramétrer | Développer |
+| Choisir le plan de comptes, les taux de TVA | Écrire un calcul que le logiciel ne connaît pas |
+| Créer les rôles et les droits | Ajouter un écran entier |
+| Dessiner la facture avec le modèle fourni | Relier une vieille machine |
+| Rapide, conservé lors des mises à jour | Cher, à revoir à chaque version |
+
+**La règle d’or** : on adapte d’abord l’entreprise au logiciel quand sa façon de faire n’a rien d’unique. On développe seulement ce qui la distingue vraiment.
+
+## Le circuit de validation
+
+= Workflow : Circuit automatique qui fait passer un document ou une demande d’une personne à l’autre, selon des règles.
+
+« Un achat de moins de 300 € part tout de suite. De 300 à 2 000 €, il faut l’accord de la responsable. Au-delà, celui de la directrice. » Le PGI applique la règle sans oublier, sans s’énerver, même un vendredi soir.
+
+\`\`\`processus
+titre La demande d’achat, réglée dans le PGI
+piscine Maison Valmont
+couloir Demandeur
+debut d 1 Besoin
+humaine a 2 Saisir la demande
+couloir PGI
+ou x 3 Montant ?
+service c 6 Créer la commande
+fin f 7 Commande envoyée
+couloir Responsable
+humaine r 4 Examiner
+ou y 5 Accord ?
+fin z 6 Demande refusée
+d > a > x
+x > c : moins de 300 €
+x > r : 300 € ou plus
+r > y
+y > c : oui
+y > z : non
+c > f
+\`\`\`
+
+Un bon circuit prévoit aussi l’**absence** : qui valide si la responsable est en congé ? Et le **délai** : que se passe-t-il après cinq jours sans réponse ?
+
+## La traçabilité
+
+= Traçabilité : Capacité de retrouver qui a fait quoi, quand, et sur quelle donnée.
+
+Le PGI écrit un **journal** : « 15/03/2027, 9 h 12, Basile, loyer de V-044 changé de 45 à 40 € ». Il sert à trois choses : comprendre une erreur, détecter une fraude, prouver que l’on respecte la loi.
+
+!attention En comptabilité, on ne supprime pas une écriture validée. On la corrige par une écriture inverse. Un logiciel conforme rend les écritures validées **intouchables**. C’est ce qui permet de produire un FEC fiable.
+
+## Les étapes d’un projet réussi
+
+%flux Du choix à la vie quotidienne : Cahier des charges > Choix > Paramétrage > Reprise des données > Essais > Formation > Démarrage > Suivi
+
+| Étape sous-estimée | Pourquoi elle fait mal |
+| **Reprise des données** | Les vieux fichiers sont pleins de doublons. On nettoie avant de verser |
+| **Formation** | Un outil mal compris est contourné en une semaine |
+| **Démarrage** | Tout changer un lundi matin de septembre, en pleine rentrée, est une mauvaise idée |
+
+Deux façons de démarrer : **tout d’un coup**, rapide et risqué, ou **par étapes**, une boutique ou un module après l’autre, plus long et plus sûr.
+
+?! Valmont doit basculer vers son nouveau PGI. Quand et comment lui conseillez-vous de démarrer ? Donnez aussi trois contrôles à faire avant d’éteindre l’ancien système.
+> Quand : en juillet, le mois où les locations sont les plus basses. Jamais en septembre.
+> Comment : par étapes, en commençant par Épinal, la plus petite boutique, puis les autres.
+> Contrôles : le nombre d’instruments et de contrats est le même dans les deux systèmes ; le total des sommes dues par les clients est identique ; un cas complet, du devis au paiement, a été testé par un vrai vendeur.
+
+? Changer le taux de TVA dans l’écran prévu, c’est…
++ Du paramétrage
+~ Du développement
+~ De la maintenance matérielle
+> On utilise un réglage prévu par l’éditeur.
+
+!retenir On paramètre d’abord, on développe à contrecœur. Le workflow fait circuler, le journal garde la trace, et la reprise des données prend toujours plus de temps que prévu.
+
+# Connaître ses clients sans les espionner | 4
+
+« Bonjour Inès, votre violoncelle va bien ? » Inès sourit. Le vendeur ne l’a jamais vue. Il a lu une ligne sur son écran. Cette ligne vaut plus que dix publicités.
+
+## La gestion de la relation client
+
+= CRM : Gestion de la relation client. Méthode et logiciel qui rassemblent tout ce que l’entreprise sait d’un client, pour mieux le servir et le fidéliser. En anglais : customer relationship management.
+
+| Le CRM sait… | Il permet de… |
+| Qui a loué quoi, et quand | Proposer la bonne taille de violon à un enfant qui grandit |
+| Les appels, les courriels, les plaintes | Ne pas faire répéter le client |
+| Les devis restés sans réponse | Relancer au bon moment |
+| Les préférences | Choisir le courriel plutôt que le téléphone |
+
+%flux La vie d’un client dans le CRM : Contact > Devis > Premier contrat > Fidélité > Recommandation
+
+## L’analyse des données
+
+= Analyse de données : Exploration de données pour décrire, comprendre ou prévoir une activité. En anglais : data analytics.
+
+On distingue quatre niveaux, du plus simple au plus ambitieux.
+
+| Niveau | Question | Exemple |
+| Décrire | Que s’est-il passé ? | 8 % de contrats en moins à Nancy |
+| Expliquer | Pourquoi ? | Une école a changé de fournisseur |
+| Prévoir | Que va-t-il se passer ? | 60 retours en juin |
+| Conseiller | Que faire ? | Proposer un renouvellement en mai |
+
+Un tableau croisé suffit pour décrire. Prévoir demande un modèle et un historique.
+
+= Science des données : Domaine qui associe statistiques, informatique et connaissance du métier pour tirer des enseignements de grandes quantités de données.
+
+## Le piège de la coïncidence
+
+Les ventes de cordes montent en même temps que celles de chocolat chaud. Faut-il servir du chocolat ? Non. Les deux montent à l’automne, avec la rentrée et le froid. **Corrélation n’est pas causalité.** Deux courbes qui se ressemblent n’ont pas forcément de lien.
+
+!exemple [La qualité avant la quantité] Valmont a 9 400 fiches clients. Après nettoyage : 6 100. Les autres étaient des doublons, des morts, des déménagés. Une campagne envoyée à 9 400 adresses aurait coûté 35 % de trop et fâché quelques veuves.
+
+!attention Un CRM contient des données personnelles, parfois des remarques libres. N’écrivez jamais dans une fiche ce que vous n’oseriez pas lire au client : il a le droit d’en demander une copie.
+
+?! Proposez trois utilisations du CRM pour l’ouverture de Metz, en précisant la donnée utilisée.
+> 1. Prévenir les clients qui habitent près de Metz. Donnée : la ville du client.
+> 2. Proposer aux écoles déjà clientes une visite de la boutique. Donnée : le type de client et l’historique.
+> 3. Relancer les devis refusés à cause de la distance. Donnée : le motif du refus.
+> Condition : respecter le choix des clients qui ne veulent pas de messages commerciaux.
+
+? « Que va-t-il se passer si nous baissons les loyers de 5 % ? » Quel niveau d’analyse ?
++ Prévoir
+~ Décrire
+~ Expliquer
+> On cherche une réponse sur l’avenir, avec un modèle ou une simulation.
+
+!retenir Le CRM rassemble la mémoire du client. L’analyse décrit, explique, prévoit, conseille. Et deux courbes jumelles ne prouvent rien.
+
+# La machine qui apprend | 4
+
+Yasmine montre au logiciel deux mille photos de violons : mille avec une fissure, mille sans. Puis elle en montre une nouvelle. « Fissure, sûr à 94 %. » Orso se penche, passe le pouce sur le bois. « C’est un reflet. » Le logiciel a bien appris. Orso aussi, mais depuis quarante ans.
+
+## Des mots que l’on confond
+
+= Intelligence artificielle (IA) : Ensemble de techniques qui permettent à une machine de réaliser des tâches demandant d’ordinaire de l’intelligence humaine.
+
+= Apprentissage automatique : Branche de l’IA où le programme apprend à partir d’exemples, au lieu de suivre des règles écrites une à une. En anglais : machine learning.
+
+%pyramide Du plus large au plus précis : Intelligence artificielle > Apprentissage automatique > IA générative
+
+L’**IA générative** produit du nouveau contenu : un texte, une image, un code. Elle est un cas particulier, très visible, pas toute l’IA.
+
+## Apprendre avec ou sans correction
+
+| Façon d’apprendre | Principe | Exemple chez Valmont |
+| Supervisée | On donne les exemples **et** les réponses | Prévoir si un client renouvellera |
+| Non supervisée | On donne les exemples, le programme cherche des groupes | Découvrir des familles de clients |
+
+## Ce que l’IA sait faire en gestion
+
+| Usage | Gain | Vigilance |
+| Lire une facture et proposer l’écriture | Moins de saisie | Un humain valide |
+| Repérer un paiement inhabituel | La fraude vue plus tôt | Des fausses alertes |
+| Prévoir la trésorerie ou les ventes | Des décisions mieux préparées | Une rupture brutale n’est pas prévue |
+| Répondre aux questions simples | Une réponse immédiate | Un accès à un humain |
+| Résumer de longs documents | Du temps gagné | Des erreurs dites avec assurance |
+
+## La fraude, un exemple complet
+
+Un faux fournisseur envoie un nouveau numéro de compte bancaire. Un programme peut comparer : ce compte est-il nouveau ? Le montant est-il habituel ? L’heure est-elle étrange ? Il donne une **note de risque**. Il ne condamne pas. Il dit : « Regardez celui-ci. »
+
+| | Le programme alerte | Le programme se tait |
+| C’est une fraude | Bien vu | **Fraude ratée** |
+| Ce n’est pas une fraude | **Fausse alerte** | Bien vu |
+
+Deux erreurs, deux coûts. Trop de fausses alertes, et l’équipe ne regarde plus. Trop de silences, et l’argent part. Régler le seuil est un choix de **gestion**, pas de technique.
+
+!attention Quatre limites à citer : la qualité des données (« on récolte ce que l’on sème »), les **biais** (un modèle nourri d’injustices les répète), l’**opacité** (il ne sait pas toujours expliquer), et la **confidentialité** (ne collez pas la liste des salaires dans un outil public).
+
+?! Céleste veut qu’une IA refuse seule les clients qui risquent de ne pas payer. Donnez un avantage, trois risques, et une solution équilibrée.
+> Avantage : une réponse rapide et la même méthode pour tous.
+> Risques : un client refusé sans explication ; une discrimination cachée, par exemple selon le quartier ; une décision purement automatique, que la loi encadre strictement.
+> Solution : l’IA donne un avis et ses raisons, une personne décide, le client peut demander un réexamen. On vérifie chaque trimestre que les refus ne touchent pas un groupe plus qu’un autre.
+
+? Un modèle prévoit très bien les ventes de 2024 et très mal celles de 2027. Quelle explication est plausible ?
++ La situation a changé depuis les données d’apprentissage
+~ L’ordinateur est fatigué
+~ L’IA ne sait pas compter après 2025
+> Un modèle suppose que demain ressemble à hier. Il faut le réentraîner et le surveiller.
+
+!retenir L’apprentissage automatique apprend par l’exemple. Il propose, l’humain décide. Et sans bonnes données, il apprend de mauvaises leçons.
+
+# Capteurs, chaînes de blocs et outils sans code | 4
+
+Un commercial déballe trois brochures sur le comptoir. Chaque phrase contient le mot « révolution ». Orso compte à voix basse. À dix-sept, il va accorder un piano.
+
+## Les objets connectés
+
+= Internet des objets : Ensemble d’objets équipés de capteurs, reliés au réseau, qui envoient des données ou reçoivent des ordres. En anglais : IoT.
+
+Le bois craint l’air sec. Une sonde mesure l’humidité de la réserve toutes les dix minutes. En dessous de 40 %, un message part. Une sonde à 30 € peut sauver une contrebasse à 5 200 €.
+
+| Avantages | Limites |
+| Mesure continue, sans personne | Beaucoup de données à trier |
+| Alerte immédiate | Un objet mal protégé est une porte pour les pirates |
+| Entretien avant la panne | Des piles, des pannes, des déchets |
+
+## La chaîne de blocs
+
+= Chaîne de blocs : Registre partagé entre plusieurs ordinateurs, où chaque ajout est relié au précédent. Modifier une ancienne ligne sans que les autres s’en aperçoivent est presque impossible. En anglais : blockchain.
+
+%flux Comment une ligne entre dans la chaîne : Une opération est proposée > Les participants la vérifient > Elle rejoint un bloc > Le bloc est attaché au précédent > Tous gardent une copie
+
+Un violon ancien vaut par son histoire : fabrication, propriétaires, réparations. Si luthiers, assureurs et vendeurs partageaient un registre commun, falsifier un passé deviendrait très difficile.
+
+**La bonne question** : plusieurs organisations qui ne se font pas confiance doivent-elles partager une même histoire ? Si oui, la chaîne de blocs peut servir. Si une seule entreprise tient le registre, une base de données ordinaire suffit, plus simple et moins chère.
+
+!attention La chaîne garantit que l’on n’a pas **modifié** une information. Elle ne garantit pas qu’elle était **vraie** au départ. Un mensonge inscrit dans une chaîne de blocs est un mensonge très bien conservé.
+
+## Les outils sans code
+
+= Outil sans code : Plateforme qui permet de créer une application ou d’automatiser des tâches avec la souris, sans programmer. En anglais : no-code.
+
+Bastien a créé en une après-midi un formulaire qui enregistre les demandes des écoles et prévient la bonne boutique. Avant, il fallait un développeur et deux mois.
+
+| Avantages | Limites |
+| Rapide, peu cher, fait par ceux qui connaissent le besoin | Des besoins complexes hors de portée |
+| Facile à modifier | Dépendance envers la plateforme |
+| Bon pour essayer une idée | L’informatique de l’ombre |
+
+= Informatique de l’ombre : Outils utilisés dans l’entreprise sans que le responsable informatique le sache.
+
+Trois formulaires créés par trois services, sur trois plateformes, avec des données de clients : personne ne sait plus où elles sont. Le sans-code a besoin de règles simples : une liste des outils permis, un propriétaire pour chaque application, une vérification des données personnelles.
+
+?! Pour chaque besoin, choisissez une technologie, ou aucune, et justifiez. 1. Savoir quand une harpe a été exposée à la chaleur pendant un transport. 2. Enregistrer les heures de travail d’Orso. 3. Garantir à un acheteur japonais l’histoire d’un violon de 1780, suivie par trois experts indépendants.
+> 1. Un objet connecté : une sonde de température dans l’étui, qui garde l’historique.
+> 2. Aucune technologie nouvelle : un logiciel de temps ou un simple formulaire suffit.
+> 3. Une chaîne de blocs peut se défendre : plusieurs acteurs indépendants, une histoire longue, une valeur élevée. Il faut que les experts acceptent d’y inscrire leurs avis.
+
+? Que garantit une chaîne de blocs ?
++ Qu’une ligne ancienne n’a pas été changée en secret
+~ Que chaque information inscrite est vraie
+~ Que le registre est gratuit
+> La vérité de départ dépend de celui qui écrit.
+
+!retenir Un capteur mesure, une chaîne de blocs conserve, un outil sans code dépanne. Aucun ne remplace la question : de quoi avons-nous besoin ?
+
+# Choisir une technologie sans se laisser éblouir | 4
+
+Céleste revient d’un salon avec des étoiles dans les yeux et quatre contrats dans le sac. Mme Perrin lui sert un thé très fort. « Avant de signer, ma petite Céleste, on va poser cinq questions. »
+
+## La grille des cinq questions
+
+| Question | Si la réponse est floue… |
+| 1. Quel **problème** concret règle-t-elle ? | On arrête là |
+| 2. Combien cela **coûte**-t-il, tout compris ? | On demande un devis détaillé |
+| 3. Avons-nous les **données** et les compétences ? | On commence par elles |
+| 4. Quels **risques** : sécurité, loi, dépendance ? | On demande des garanties |
+| 5. Peut-on **essayer** en petit ? | On propose un pilote de trois mois |
+
+## Un exemple complet
+
+« Une IA qui prévoit les pannes d’instruments, 14 000 € la première année. »
+
+1. **Problème** : les réparations d’urgence coûtent 9 000 € par an. Bien.
+2. **Coût** : 14 000 €, plus des capteurs, plus du temps. Déjà plus que le problème.
+3. **Données** : trois ans de cartons au crayon. Presque rien d’exploitable.
+4. **Risques** : dépendance envers un petit éditeur.
+5. **Essai** : possible, sur les cent violoncelles.
+
+Conclusion : pas maintenant. D’abord, un suivi numérique des réparations pendant deux ans. Ensuite, on aura des données, et la question se posera autrement.
+
+## Calculer un retour
+
+Un outil de lecture automatique des factures coûte 1 800 € par an. Il fait gagner 3 heures par semaine, 46 semaines par an, à 24 € de l’heure.
+
+Gain : 3 × 46 × 24 = 3 312 €. Gain net : 3 312 - 1 800 = 1 512 € par an. L’outil est rentable, **si** les heures gagnées servent vraiment à autre chose.
+
+!exemple [Construire un paragraphe d’examen] « L’outil réduirait la saisie manuelle des factures, aujourd’hui de 3 heures par semaine (**fait**). Il ferait gagner environ 1 500 € par an, une fois l’abonnement payé (**calcul**). Il suppose toutefois une vérification humaine, car une lecture fausse se répercuterait en comptabilité (**limite**). Je recommande un essai de trois mois sur les factures du principal fournisseur (**conseil**). »
+
+%flux Quatre temps pour convaincre : Le fait > Le calcul ou l’avantage > La limite > Le conseil
+
+?! Un vendeur propose un robot d’accueil qui répond aux questions des clients, pour 250 € par mois. L’accueil reçoit 400 questions par mois, dont 60 % sont simples et prennent 4 minutes. Le coût horaire est de 22 €. Le robot traiterait bien 70 % des questions simples. Est-ce rentable ?
+> Questions simples : 400 × 60 % = 240. Traitées par le robot : 240 × 70 % = 168.
+> Temps gagné : 168 × 4 = 672 minutes, soit 11,2 heures. Gain : 11,2 × 22 = 246,40 €.
+> Coût : 250 €. Le gain couvre à peine l’abonnement. Le choix doit donc reposer sur autre chose : une réponse le soir et le dimanche, ou une équipe plus disponible pour les cas difficiles.
+> Il faut toujours prévoir un accès simple à une personne.
+
+? Quelle question poser en premier ?
++ Quel problème voulons-nous régler ?
+~ Combien coûte la version haut de gamme ?
+~ Que font nos concurrents ?
+> Une solution sans problème est une dépense.
+
+!retenir Problème, coût, données, risques, essai. Cinq questions, et l’on signe après, jamais pendant le salon.
+
+# Les données qui parlent de quelqu’un | 4
+
+Sur le comptoir de Nancy, une feuille traîne : noms, téléphones, âges des enfants, et une colonne « remarques ». À la ligne 14, on lit : « Divorce, payer en deux fois. » Yasmine retourne la feuille. « Cette dame nous a confié un numéro de téléphone. Pas sa vie. »
+
+## Une donnée personnelle, c’est quoi ?
+
+= Donnée à caractère personnel : Toute information qui se rapporte à une personne physique identifiée, ou que l’on peut identifier, directement ou en recoupant des informations.
+
+| Donnée | Personnelle ? | Pourquoi ? |
+| Le nom d’Inès Lambert | Oui | Elle désigne une personne |
+| Un numéro de client | Oui | On peut retrouver la personne dans la base |
+| Une adresse IP, une plaque | Oui | On peut remonter à quelqu’un |
+| \`contact@valmont.example\` | Non | Une adresse générale, sans personne derrière |
+| « 62 violons loués en septembre » | Non | Un nombre sans personne |
+
+**Personne physique** : un être humain. Les données d’une société ne sont pas protégées par ce règlement. Celles de son comptable, si.
+
+= Donnée sensible : Donnée personnelle sur l’origine, la santé, les opinions politiques, la religion, l’appartenance syndicale, la vie sexuelle, la génétique ou la biométrie. Son traitement est interdit, sauf exceptions prévues par la loi.
+
+« Mon fils est asthmatique, il lui faut un instrument à cordes » : utile au vendeur, mais c’est une donnée de **santé**. On conseille l’instrument. On n’enregistre pas la raison.
+
+## Le cadre : le RGPD
+
+Le **règlement général sur la protection des données**, ou RGPD, s’applique dans toute l’Union européenne depuis 2018. En France, une autorité indépendante veille à son respect : la **CNIL**.
+
+!luxembourg Le même règlement s’applique au Luxembourg. L’autorité s’y appelle la Commission nationale pour la protection des données, ou CNPD.
+
+= Traitement : Toute opération sur des données personnelles : collecter, enregistrer, consulter, envoyer, effacer. Un simple carnet classé par noms peut suffire.
+
+## Qui porte la responsabilité ?
+
+| Acteur | Rôle | Ici |
+| **Personne concernée** | Celle dont on parle | Inès |
+| **Responsable de traitement** | Décide pourquoi et comment on utilise les données | La Maison Valmont |
+| **Sous-traitant** | Traite les données pour le responsable, sur ses instructions | L’hébergeur, l’éditeur du logiciel |
+| **Délégué à la protection des données** | Conseille et contrôle | Obligatoire dans certains cas, utile dans les autres |
+
+!attention Le responsable de traitement, c’est **l’entreprise**, représentée par sa direction. Ce n’est pas l’informaticienne. Écrire « Yasmine est responsable de traitement » coûte des points.
+
+## Six principes
+
+%flux Avant de collecter, puis pendant : Un but précis > Le minimum de données > Une base légale > Une durée limitée > De la sécurité > De la transparence
+
+| Principe | La mauvaise pratique | La bonne |
+| But précis | « On verra bien à quoi ça sert » | « Gérer la location » |
+| Minimum | Demander la profession | Demander l’adresse de livraison |
+| Durée limitée | Tout garder « au cas où » | Archiver, puis effacer |
+
+La **base légale** est la raison qui autorise le traitement. Six existent. Quatre reviennent tout le temps : le **contrat** (louer un violon), l’**obligation légale** (garder les factures), le **consentement** (envoyer une lettre d’information) et l’**intérêt légitime** (lutter contre la fraude).
+
+?! Pour chaque traitement, donnez la base légale la plus adaptée. 1. Enregistrer l’adresse du client pour livrer. 2. Transmettre la paie aux organismes sociaux. 3. Envoyer une offre par courriel à une personne qui n’a jamais loué. 4. Garder trois mois les images de la réserve : est-ce acceptable ?
+> 1. L’exécution du contrat.
+> 2. L’obligation légale.
+> 3. Le consentement, donné librement, par une action claire. Une case déjà cochée ne vaut rien.
+> 4. La sécurité peut relever de l’intérêt légitime, mais la durée doit rester courte. La CNIL recommande en général de ne pas dépasser un mois. Trois mois sont excessifs, sans raison particulière.
+
+? Une liste de « clients nés en 1980, à Mirecourt, joueurs de harpe » sans les noms. Est-ce anonyme ?
++ Non, on peut retrouver la personne en recoupant
+~ Oui, puisqu’il n’y a pas de nom
+~ Oui, si le fichier est protégé
+> Combien de harpistes nés en 1980 à Mirecourt ? Probablement une seule.
+
+!retenir Dès que l’on peut retrouver quelqu’un, la donnée est personnelle. Un but, un minimum, une durée, et c’est l’entreprise qui répond.
+
+# Le client a des droits, l’entreprise a des devoirs | 4
+
+Une lettre arrive, écrite à l’encre violette : « Je souhaite connaître toutes les informations que vous détenez à mon sujet. » « C’est légal, ça ? » demande le vendeur. « C’est même la loi », répond Yasmine en cherchant une enveloppe.
+
+## Les droits des personnes
+
+| Droit | Ce que la personne peut demander |
+| **Information** | Savoir ce que l’on collecte, pourquoi, combien de temps |
+| **Accès** | Une copie de ses données |
+| **Rectification** | Corriger une erreur |
+| **Effacement** | Supprimer, quand rien n’oblige à garder |
+| **Opposition** | Dire non, par exemple à la publicité |
+| **Limitation** | Geler l’utilisation le temps d’une vérification |
+| **Portabilité** | Récupérer ses données dans un format réutilisable |
+| **Intervention humaine** | Ne pas subir une décision importante prise par une machine seule |
+
+L’entreprise répond **gratuitement**, en principe sous **un mois**. Ce délai peut être prolongé de deux mois pour une demande complexe, à condition de prévenir la personne. En cas de doute, on vérifie l’identité, sans demander plus que nécessaire.
+
+!exemple [Le droit à l’effacement a des limites] Inès demande que l’on efface tout. Valmont supprime son profil et les messages commerciaux. Mais elle garde les factures dix ans : la loi comptable l’y oblige. Et elle garde le contrat tant que l’instrument n’est pas rendu. La bonne réponse explique ce qui est effacé, ce qui est gardé, et pourquoi.
+
+## Les devoirs de l’entreprise
+
+- Tenir un **registre des traitements** : quoi, pourquoi, qui, combien de temps.
+- **Informer** clairement, au moment de la collecte.
+- **Protéger** les données, selon le risque.
+- **Encadrer** ses sous-traitants par un contrat écrit.
+- **Prévoir** la protection dès la conception d’un nouvel outil.
+- Faire une **analyse d’impact** quand le traitement présente un risque élevé.
+- **Prouver** que tout cela est fait.
+
+Le dernier point change tout. L’entreprise n’attend pas un contrôle pour se mettre en règle. Elle doit pouvoir **montrer**, à tout moment, qu’elle l’est.
+
+Voici un extrait de celui de Valmont.
+
+| Traitement | But | Données | Qui y accède ? | Durée |
+| Gestion des locations | Exécuter le contrat | Nom, adresse, téléphone | Vendeurs, comptable | Contrat, puis archivage |
+| Lettre d’information | Annoncer les nouveautés | Courriel | Vendeurs | Jusqu’au retrait du consentement |
+| Paie | Payer et déclarer | Identité, salaire | Comptable | Durées légales |
+
+## Quand cela tourne mal
+
+= Violation de données : Destruction, perte, modification, divulgation ou accès non autorisé à des données personnelles, accidentels ou non.
+
+Un vendeur envoie la liste des clients au mauvais destinataire. C’est une violation, même sans pirate.
+
+%flux Que faire, dans l’ordre ? : Arrêter la fuite > Noter dans le registre > Évaluer le risque > Prévenir la CNIL sous 72 heures > Prévenir les personnes > Corriger la cause
+
+| Niveau de risque pour les personnes | Registre interne | CNIL, 72 heures | Personnes concernées |
+| Aucun | Oui | Non | Non |
+| Risque | Oui | Oui | Non |
+| Risque élevé | Oui | Oui | Oui |
+
+La CNIL peut avertir, ordonner, et infliger une amende. Le plafond atteint **20 millions d’euros ou 4 % du chiffre d’affaires mondial**, le montant le plus élevé étant retenu. Dans la réalité, elle tient compte de la gravité, de la taille et de la bonne volonté.
+
+?! Un ordinateur portable est volé dans la voiture d’un vendeur. Il contient les noms, adresses et numéros de compte bancaire de 300 clients. Le disque n’était pas chiffré. Que doit faire Valmont ?
+> 1. Arrêter les dégâts : bloquer le compte du vendeur, changer ses mots de passe, porter plainte.
+> 2. Inscrire l’événement dans le registre des violations.
+> 3. Notifier la CNIL dans les 72 heures : il y a un risque, avec des coordonnées bancaires lisibles.
+> 4. Prévenir les 300 clients : le risque est élevé. Leur dire de surveiller leurs comptes et de se méfier des faux messages.
+> 5. Corriger : chiffrer tous les portables, et ne plus garder de données bancaires sur un poste.
+> Si le disque avait été chiffré solidement, le risque pour les personnes aurait été bien plus faible.
+
+? Un client demande l’accès à ses données le 3 mars. Quel est le délai normal de réponse ?
++ Un mois
+~ 72 heures
+~ Un an
+> Les 72 heures concernent la notification d’une violation à la CNIL. Ne les confondez pas.
+
+!retenir Un mois pour répondre à une personne, 72 heures pour prévenir la CNIL. Et l’entreprise doit pouvoir prouver ce qu’elle fait.
+
+# À qui appartient ce logiciel ? | 4
+
+Bastien a trouvé un excellent logiciel de partitions. Il en a une copie. Il propose de l’installer sur les huit postes. « Tu as payé combien de violons, la dernière fois ? » demande Yasmine. « Un. » « Et tu es reparti avec combien ? »
+
+## Le logiciel est une œuvre
+
+En droit français, un logiciel est protégé par le **droit d’auteur**. L’acheter, c’est acheter un **droit d’utilisation**. Ce droit s’appelle une licence.
+
+= Licence de logiciel : Contrat par lequel le titulaire des droits autorise l’utilisation d’un logiciel, sous certaines conditions.
+
+| Licence | Ce que l’on peut faire |
+| Propriétaire, par poste | L’installer sur le nombre de postes payés |
+| Propriétaire, par abonnement | L’utiliser tant que l’on paie |
+| Libre | L’utiliser, l’étudier, le modifier, le redistribuer, selon les conditions de la licence |
+| Gratuit, mais propriétaire | L’utiliser sans payer. Pas le modifier |
+
+L’utilisateur légitime a le droit de faire une **copie de sauvegarde**, quand elle est nécessaire. Installer sans licence est une **contrefaçon** : un délit, qui expose à une amende et à une peine de prison.
+
+!attention Certaines licences libres demandent que le programme modifié et distribué reste libre à son tour. D’autres non. Avant d’utiliser un morceau de code trouvé en ligne, on lit sa licence.
+
+## Qui possède ce qui est créé au travail ?
+
+| Créateur | Propriétaire du programme, en principe |
+| Un salarié, dans l’exercice de ses fonctions | L’employeur |
+| Un prestataire extérieur | Le prestataire, sauf cession **écrite** |
+| Un stagiaire | Une règle proche de celle du salarié s’il est accueilli par contrat et reçoit une contrepartie. Mieux vaut l’écrire |
+
+Bastien écrit une macro pour Valmont pendant ses heures : elle appartient à Valmont. L’ESN qui a créé le site en garde les droits, sauf clause contraire.
+
+## Les règles de la maison
+
+= Charte informatique : Document interne qui fixe les règles d’utilisation du système : mots de passe, messagerie, internet, matériel personnel, départ du salarié.
+
+Annexée au règlement intérieur, elle peut servir de base à une sanction. Une bonne charte tient en quatre pages et se lit sans juriste.
+
+**Peut-on lire les courriels d’un salarié ?** Les messages professionnels, oui. Ceux qui sont clairement marqués « personnel », non, sauf cas particuliers. Le salarié doit être informé de tout contrôle.
+
+## Entrer sans y être invité
+
+Entrer ou rester frauduleusement dans un système informatique est un délit : jusqu’à **trois ans de prison et 100 000 € d’amende**. Supprimer ou modifier des données porte le maximum à **cinq ans et 150 000 €**. Peu importe que la porte ait été mal fermée.
+
+?! Dites si c’est permis et pourquoi. 1. Installer sur huit postes un logiciel acheté pour un seul. 2. Modifier un logiciel libre pour l’adapter à l’atelier. 3. Un ancien salarié se connecte avec son vieux mot de passe, « juste pour voir ». 4. Recopier sur son site les photos d’un concurrent.
+> 1. Interdit. La licence limite le nombre de postes. C’est une contrefaçon.
+> 2. Permis. C’est l’une des libertés du logiciel libre. Il faut respecter la licence si l’on redistribue.
+> 3. Interdit. Il n’a plus d’autorisation : accès frauduleux. L’entreprise a aussi commis une faute en laissant le compte ouvert.
+> 4. Interdit. Les photos sont protégées par le droit d’auteur.
+
+? Un prestataire a développé le site de Valmont. Le contrat ne parle pas de propriété. Qui détient les droits ?
++ Le prestataire
+~ Valmont, puisqu’elle a payé
+~ L’hébergeur
+> Payer donne le droit d’utiliser. La cession des droits doit être écrite.
+
+!retenir On achète un droit d’usage, pas le logiciel. Le code du salarié est à l’employeur, celui du prestataire reste à lui, sauf écrit.
+
+# Le règlement européen sur l’IA | 4
+
+« On peut acheter ce logiciel qui note les candidats selon leur sourire ? » demande Céleste. Yasmine relit la brochure deux fois. « Non. Et on peut aussi changer de fournisseur. »
+
+## Une règle selon le risque
+
+Le règlement européen sur l’intelligence artificielle, adopté en 2024, ne juge pas la technique. Il juge **l’usage**. Plus le risque pour les personnes est grand, plus les obligations sont lourdes.
+
+%pyramide Du plus surveillé au plus libre : Risque inacceptable : interdit > Haut risque : très encadré > Risque de tromperie : transparence > Risque faible : libre
+
+| Niveau | Exemples | Règle |
+| **Inacceptable** | Noter les citoyens selon leur conduite ; manipuler une personne à son insu ; lire les émotions au travail, sauf raison médicale ou de sécurité | Interdit |
+| **Haut risque** | Trier des candidatures ; décider d’un crédit à un particulier | Dossier, données de qualité, contrôle humain, traces |
+| **Transparence** | Robot de conversation ; image ou voix fabriquée | Prévenir la personne |
+| **Faible** | Filtre à courriels indésirables ; suggestion d’accords | Pas d’obligation particulière |
+
+## Où en est-on ?
+
+Le calendrier a été modifié en 2026. À la fin de 2026, voici l’essentiel.
+
+| Règle | Date |
+| Usages interdits | Depuis février 2025 |
+| Prévenir que l’on parle à une machine | Depuis août 2026 |
+| Obligations des usages à haut risque de la liste, comme le recrutement | Décembre 2027 |
+
+!attention Ce calendrier a déjà changé une fois. À l’examen, le **principe** compte plus que la date : quatre niveaux de risque, des obligations qui montent avec le risque. Vérifiez les dates l’année de votre épreuve.
+
+## Qui doit faire quoi ?
+
+Le **fournisseur** crée le système et prouve sa conformité. Le **déployeur** l’utilise dans son activité : il suit le mode d’emploi, garde un contrôle humain, informe les personnes. Valmont serait déployeur.
+
+Toute entreprise qui utilise l’IA doit aussi veiller à ce que son équipe en comprenne assez pour s’en servir correctement.
+
+## IA et RGPD se cumulent
+
+Un outil peut respecter l’un et violer l’autre. Un robot de conversation se présente bien comme une machine : le règlement sur l’IA est respecté. Il garde les conversations cinq ans sans le dire : le RGPD ne l’est pas.
+
+?! Classez chaque usage, puis dites ce que Valmont doit faire. 1. Un robot répond aux questions sur le site. 2. Un logiciel trie les CV pour la boutique de Metz. 3. Un outil propose une harmonie pour une mélodie. 4. Une caméra mesure l’humeur des vendeurs.
+> 1. Transparence : prévenir le client qu’il parle à une machine, et lui offrir un contact humain.
+> 2. Haut risque : exiger un système conforme, garder une décision humaine, informer les candidats, surveiller les biais.
+> 3. Risque faible : aucune obligation particulière. Attention tout de même au droit d’auteur.
+> 4. Interdit au travail. On n’achète pas.
+
+? Que regarde d’abord le règlement européen sur l’IA ?
++ Le risque de l’usage pour les personnes
+~ La marque de l’ordinateur
+~ Le nombre de lignes de code
+> Le même modèle peut être libre dans un jeu et très encadré dans un recrutement.
+
+!retenir Interdit, haut risque, transparence, faible : on classe l’usage, pas la technique. Et le RGPD s’applique toujours en plus.
+
+# Les qualités d’un système sûr | 4
+
+« La sécurité, c’est les pirates », dit Bastien. Yasmine compte sur ses doigts les incidents de l’année : un café renversé, un mot de passe oublié, une mise à jour ratée, un fichier effacé par erreur. « Zéro pirate, dit-elle. Quatre pannes. »
+
+## Trois qualités d’abord
+
+%matrice Que protège-t-on exactement ? : Disponibilité = le système marche quand on en a besoin > Intégrité = les données ne sont pas modifiées à tort > Confidentialité = seules les bonnes personnes voient > Traçabilité = on sait qui a fait quoi
+
+= Disponibilité : Qualité d’un système accessible au moment où l’on en a besoin.
+
+= Intégrité : Qualité de données exactes, complètes, qui n’ont pas été modifiées sans autorisation.
+
+= Confidentialité : Qualité d’une information accessible aux seules personnes autorisées.
+
+## Trois autres, liées à la preuve
+
+- **Traçabilité** : on garde l’histoire des actions.
+- **Authenticité** : on est sûr de l’identité de la personne, ou de l’origine du message.
+- **Imputabilité** : une action peut être attribuée à une personne, qui ne peut pas la nier.
+
+!exemple [Traçabilité ou imputabilité ?] Le journal dit : « Le compte *accueil* a supprimé la facture 812 à 18 h 04. » C’est tracé. Mais cinq vendeurs partagent ce compte. On ne sait pas **qui**. Ce n’est pas imputable. Un compte par personne règle le problème.
+
+## Relier un incident à une qualité
+
+| Incident | Qualité touchée |
+| Le serveur est en panne le jour de la rentrée | Disponibilité |
+| Un loyer est passé de 45 à 4,50 € | Intégrité |
+| La liste des clients circule sur un réseau social | Confidentialité |
+| Un faux courriel semble venir de Céleste | Authenticité |
+| Un vendeur nie avoir accordé une remise | Imputabilité |
+
+Un même événement en touche souvent plusieurs. Un **rançongiciel**, qui chiffre les fichiers et exige de l’argent, atteint la disponibilité. S’il vole aussi les données, il atteint la confidentialité.
+
+## Combien protéger ?
+
+Tout n’a pas la même valeur. On donne une note à chaque information, de 1 à 4, pour chaque qualité.
+
+| Information | Disponibilité | Intégrité | Confidentialité |
+| Catalogue des instruments | 3 | 3 | 1 |
+| Bulletins de paie | 2 | 4 | 4 |
+| Base des contrats | 4 | 4 | 3 |
+| Photos du concert de Noël | 1 | 1 | 1 |
+
+Protéger les photos de Noël comme les salaires serait absurde. L’inverse serait grave.
+
+?! Pour chaque mesure, dites quelle qualité elle renforce surtout. 1. Une sauvegarde quotidienne. 2. Un mot de passe personnel. 3. Un second serveur prêt à prendre le relais. 4. Le chiffrement d’un ordinateur portable. 5. Le journal des actions. 6. Une validation des données dans une feuille.
+> 1. Disponibilité, et intégrité : on peut revenir à la bonne version.
+> 2. Confidentialité, authenticité et imputabilité.
+> 3. Disponibilité.
+> 4. Confidentialité.
+> 5. Traçabilité.
+> 6. Intégrité.
+
+? Un pirate lit les contrats sans rien modifier ni rien casser. Quelle qualité est touchée ?
++ La confidentialité
+~ L’intégrité
+~ La disponibilité
+> Les données sont exactes et accessibles, mais la mauvaise personne les a vues.
+
+!retenir Disponible, intègre, confidentiel, tracé, authentique, imputable. Pour chaque incident, nommez la qualité touchée.
+
+# Menace, faille, risque | 4
+
+La réserve a une fenêtre qui ferme mal. « C’est un risque », dit Orso. « Non, répond Yasmine. C’est une vulnérabilité. Le voleur est la menace. Le risque, c’est de perdre la contrebasse. » Orso va chercher un tournevis. « Et ça, c’est une mesure », ajoute-t-elle.
+
+## Trois mots, une chaîne
+
+= Menace : Cause possible d’un incident, volontaire ou non : un pirate, un incendie, une maladresse.
+
+= Vulnérabilité : Faiblesse du système qu’une menace peut exploiter.
+
+= Risque : Possibilité qu’une menace exploite une vulnérabilité et cause un dommage. On l’évalue par sa probabilité et sa gravité.
+
+| Menace | Vulnérabilité | Conséquence |
+| Un voleur | Une fenêtre qui ferme mal | Une contrebasse perdue, 5 200 € |
+| Un pirate | Un logiciel non mis à jour | Les contrats chiffrés, l’activité arrêtée |
+| Un vendeur pressé | Aucune confirmation avant suppression | Cent fiches effacées |
+| Une crue | Le serveur est à la cave | Tout le système détruit |
+
+## Les menaces les plus courantes
+
+| Attaque | Comment elle marche | Signe |
+| **Hameçonnage** | Un faux message pousse à donner son mot de passe | Urgence, adresse étrange, lien inconnu |
+| **Rançongiciel** | Un programme chiffre les fichiers et réclame de l’argent | Des fichiers qui ne s’ouvrent plus |
+| **Fraude au faux virement** | On se fait passer pour un chef ou un fournisseur | Un nouveau compte bancaire, un secret à garder |
+| **Déni de service** | Des milliers de demandes saturent le site | Le site est très lent, puis tombe |
+| **Vol de compte** | Un mot de passe réutilisé a fuité ailleurs | Une connexion la nuit, d’un autre pays |
+
+= Hameçonnage : Technique qui trompe une personne par un faux message, pour lui faire donner des informations ou cliquer sur un lien. En anglais : phishing.
+
+= Rançongiciel : Programme malveillant qui chiffre les données et exige une rançon. En anglais : ransomware.
+
+## L’humain, maillon faible ou premier rempart ?
+
+Vendredi, 17 h 40. Mme Perrin reçoit un message de Céleste : « Je suis en réunion. Virement urgent de 8 700 €. Discrétion absolue. » L’adresse finit par \`valmont-direction.example\`. Mme Perrin se lève, traverse le couloir et ouvre la porte. Céleste mange une pomme.
+
+Urgence, autorité, secret : **les trois ingrédients de presque toutes les arnaques**. Le remède est une procédure : tout changement de compte bancaire est vérifié par téléphone, à un numéro **déjà connu**.
+
+## Classer les risques
+
+On multiplie la probabilité par la gravité, chacune de 1 à 4.
+
+\`\`\`feuille
+titre La matrice des risques de Valmont
+| Risque | Probabilité | Gravité | Note | Décision |
+| Hameçonnage réussi | 4 | 3 | =B2*C2 | =SI(D2>=9;"Traiter tout de suite";SI(D2>=5;"Planifier";"Surveiller")) |
+| Panne du serveur | 3 | 4 | =B3*C3 | =SI(D3>=9;"Traiter tout de suite";SI(D3>=5;"Planifier";"Surveiller")) |
+| Vol d’un portable | 2 | 3 | =B4*C4 | =SI(D4>=9;"Traiter tout de suite";SI(D4>=5;"Planifier";"Surveiller")) |
+| Incendie | 1 | 4 | =B5*C5 | =SI(D5>=9;"Traiter tout de suite";SI(D5>=5;"Planifier";"Surveiller")) |
+| Écran cassé | 3 | 1 | =B6*C6 | =SI(D6>=9;"Traiter tout de suite";SI(D6>=5;"Planifier";"Surveiller")) |
+couleur A2:E6 rouge = $D2>=9
+couleur A2:E6 jaune = ET($D2>=5;$D2<9)
+\`\`\`
+
+Face à un risque, il y a quatre réponses : le **réduire** (une sauvegarde), le **transférer** (une assurance), l’**éviter** (ne plus garder de numéros de carte), ou l’**accepter** (un écran cassé se rachète).
+
+?! Dans une crèche, la liste des enfants, avec leurs allergies, est affichée dans l’entrée. Identifiez la menace, la vulnérabilité, le risque, la qualité touchée et une mesure.
+> Menace : tout visiteur de passage, malveillant ou simplement curieux.
+> Vulnérabilité : un affichage à la vue de tous.
+> Risque : la divulgation de données de santé d’enfants, qui sont des données sensibles.
+> Qualité touchée : la confidentialité.
+> Mesure : afficher la liste seulement en cuisine et dans les salles, hors de la vue des visiteurs. Il ne faut pas la supprimer : elle protège la vie des enfants.
+
+? « Le logiciel n’a pas été mis à jour depuis deux ans. » C’est…
++ Une vulnérabilité
+~ Une menace
+~ Un dommage
+> C’est une faiblesse. La menace est le pirate qui la cherche.
+
+!retenir Menace, plus vulnérabilité, donne un risque. Probabilité fois gravité donne la priorité. Urgence, autorité, secret : on vérifie par un autre chemin.
+
+# Fermer les portes, une par une | 4
+
+Le mot de passe de l’atelier est \`violon\`. Celui de Nancy est \`Violon1\`. Celui de Céleste est sur un papier, sous son clavier : \`Vi0l0n!\`. Yasmine respire lentement. « Vous avez au moins un thème. »
+
+## De bons mots de passe
+
+La CNIL propose trois façons équivalentes d’atteindre un niveau suffisant.
+
+| Façon | Exemple de règle |
+| Court, mais varié | 12 caractères, avec majuscules, minuscules, chiffres et signes |
+| Plus long, moins varié | 14 caractères, avec majuscules, minuscules et chiffres |
+| Une phrase | 7 mots au moins |
+
+La longueur protège plus que les bizarreries. « le chat du luthier mange trois sardines bleues » vaut mieux que \`Vi0l0n!\`, et se retient.
+
+- **Un compte, un mot de passe.** S’il fuit quelque part, les autres tiennent.
+- **Un gestionnaire de mots de passe** retient tout à votre place.
+- **On ne le change plus tous les mois.** Pour un compte ordinaire, on le change quand on soupçonne une fuite. Le changement forcé pousse à écrire \`Violon2\`, puis \`Violon3\`.
+
+## La double preuve
+
+= Authentification à plusieurs facteurs : Vérification de l’identité par au moins deux preuves de nature différente.
+
+| Famille | Exemple |
+| Ce que je **sais** | Un mot de passe |
+| Ce que je **possède** | Un téléphone, une clé |
+| Ce que je **suis** | Une empreinte |
+
+Un mot de passe **et** une question secrète ne font qu’un seul facteur : deux choses que l’on sait. Un mot de passe et un code sur le téléphone en font deux.
+
+## Les couches de protection
+
+%flux Du plus extérieur au plus profond : Pare-feu > Mises à jour > Antivirus > Droits limités > Chiffrement > Sauvegarde
+
+| Mesure | Rôle |
+| **Pare-feu** | Filtre ce qui entre et ce qui sort du réseau |
+| **Mises à jour** | Ferment les failles connues |
+| **Antivirus** | Repère et bloque les programmes malveillants |
+| **Droits limités** | Un compte volé ne donne pas tout |
+| **Chiffrement** | Rend les données illisibles sans la clé |
+| **Sauvegarde** | Permet de repartir quand tout a échoué |
+
+Aucune couche n’est parfaite. Ensemble, elles découragent. Un cambrioleur choisit rarement la maison qui a six serrures.
+
+## Les gestes humains
+
+- Une **formation** courte, deux fois par an, avec de vrais exemples.
+- Un faux message d’hameçonnage envoyé par Yasmine, **sans punir** ceux qui cliquent.
+- Une phrase affichée partout : « En cas de doute, j’appelle. »
+- Un écran verrouillé dès que l’on quitte son poste.
+
+!attention La peur est mauvaise conseillère. Si un vendeur craint d’être puni, il ne dira pas qu’il a cliqué. Or chaque minute compte. L’entreprise sûre est celle où l’on ose dire : « J’ai fait une bêtise. »
+
+## Et la machine infectée ?
+
+1. La **débrancher du réseau**, sans l’éteindre.
+2. **Prévenir** Yasmine tout de suite.
+3. **Ne pas payer** la rançon : rien ne garantit le retour des données.
+4. **Noter** l’heure, le message, les gestes faits.
+5. **Restaurer** à partir d’une sauvegarde saine, puis porter plainte.
+
+?! L’auto-évaluation d’un petit cabinet donne : même mot de passe pour les quatre salariés, antivirus gratuit non mis à jour, sauvegarde sur une clé laissée dans l’ordinateur, télétravail sans VPN. Classez ces points par urgence et proposez une mesure pour chacun.
+> 1. **Sauvegarde** : un rançongiciel chiffrerait aussi la clé. Mesure : une copie automatique, dont une débranchée ou à distance. Urgent, car tout le reste peut échouer.
+> 2. **Mot de passe commun** : aucune imputabilité, et une fuite ouvre tout. Mesure : un compte par personne et un second facteur.
+> 3. **Télétravail sans VPN** : les données circulent sans tunnel protégé. Mesure : un VPN avec double authentification.
+> 4. **Antivirus** : mesure simple et rapide, activer les mises à jour automatiques sur tous les postes. On peut la faire le jour même.
+
+? Lequel est une authentification à deux facteurs ?
++ Un mot de passe et un code reçu sur le téléphone
+~ Un mot de passe et la date de naissance
+~ Deux mots de passe différents
+> Il faut deux familles différentes : ce que je sais et ce que je possède.
+
+!retenir Des mots de passe longs et uniques, un second facteur, des mises à jour, des droits limités. Et une équipe qui ose dire qu’elle a cliqué.
+
+# Signer sans stylo | 4
+
+L’École Dutilleux doit signer un contrat de 6 400 €. Le directeur est en Écosse. Il scanne sa signature et la colle dans le document. « Joli, dit Yasmine. Je peux coller la même sur un chèque ? »
+
+## Une image n’est pas une signature
+
+Une signature électronique fait deux choses qu’une image ne fait pas. Elle garantit **qui** a signé. Elle garantit que le document **n’a pas changé** depuis.
+
+= Signature électronique : Procédé fiable qui identifie le signataire et garantit son lien avec l’acte signé.
+
+En France, un écrit électronique a la même force qu’un écrit sur papier, si l’on peut identifier son auteur et si l’intégrité est garantie.
+
+## Le principe, sans mathématiques
+
+Le signataire possède deux **clés** liées l’une à l’autre. L’une est **privée** : il est le seul à l’avoir. L’autre est **publique** : tout le monde peut la connaître. Ce que l’une ferme, l’autre l’ouvre.
+
+%flux Comment naît une signature : Le logiciel calcule l’empreinte du document > La clé privée la protège > On envoie le document et la signature > Le destinataire vérifie avec la clé publique > Les empreintes sont identiques
+
+L’**empreinte** est un court résumé du document. Changez une virgule, et elle devient complètement différente. C’est ce qui révèle une modification.
+
+| Garantie | Obtenue grâce à |
+| Intégrité | L’empreinte |
+| Authenticité | La clé privée, que le signataire est seul à posséder |
+| Imputabilité | Il ne peut pas nier : personne d’autre n’a sa clé |
+
+Et la confidentialité ? Non. Un document signé peut être lu par tous. Pour le cacher, il faut le **chiffrer**.
+
+## Le certificat, carte d’identité numérique
+
+Qui me dit que cette clé publique est bien celle du directeur ? Un tiers de confiance.
+
+= Certificat électronique : Document numérique délivré par une autorité de certification, qui relie une clé publique à une personne ou à un site.
+
+Il contient le nom du titulaire, sa clé publique, le nom de l’autorité et une **date de fin**. C’est le même principe qui met un cadenas à côté de l’adresse d’un site.
+
+## Trois niveaux
+
+| Niveau | Garantie | Usage courant |
+| **Simple** | Faible : un nom, une case, un code | Un devis de petite valeur |
+| **Avancée** | Forte : liée au signataire, toute modification se voit | Un contrat commercial, un contrat de travail |
+| **Qualifiée** | La plus forte : identité vérifiée et dispositif certifié. Elle est **présumée fiable** | Un acte à fort enjeu |
+
+Seule la signature qualifiée vaut, partout dans l’Union européenne, une signature à la main. Avec elle, c’est à celui qui conteste de prouver qu’elle est fausse. Avec les autres, c’est à celui qui s’en sert de prouver qu’elle est bonne. Mais aucune ne peut être rejetée au seul motif qu’elle est électronique.
+
+%flux Choisir le niveau : Quel montant ? > Quel risque de litige ? > La loi impose-t-elle un niveau ? > Quel confort pour le client ?
+
+?! Quel niveau conseillez-vous ? 1. Un parent accepte un devis de location de 22 € par mois. 2. Le contrat de 6 400 € avec l’école. 3. L’accord d’un salarié pour un planning. 4. La cession de la boutique de Nancy, avec un acheteur à l’étranger.
+> 1. Simple : faible montant, faible risque.
+> 2. Avancée : montant réel, relation durable, besoin de preuve.
+> 3. Simple, voire une validation dans le logiciel avec un compte personnel.
+> 4. Qualifiée : fort enjeu, partenaire à l’étranger, reconnaissance dans toute l’Union. Les conseils d’un avocat ou d’un notaire restent nécessaires.
+
+? Que garantit une signature électronique avancée ?
++ L’identité du signataire et l’absence de modification
+~ Que personne ne peut lire le document
+~ Que le contrat est équilibré
+> La lecture reste possible. Pour la confidentialité, on chiffre.
+
+!retenir L’empreinte prouve l’intégrité, la clé privée prouve l’auteur, le certificat relie la clé à la personne. Et une image collée ne prouve rien.
+
+# Repartir après la tempête | 4
+
+Dimanche, 4 heures. Un tuyau éclate au-dessus du placard. À 8 heures, le serveur flotte. À 9 heures, Céleste appelle Yasmine. « Dis-moi que tu as une copie. » Un silence. « J’en ai trois. » Céleste pleure un peu. De joie.
+
+## La règle 3-2-1
+
+%matrice Une règle que l’on retient au premier regard : 3 copies = l’original et deux sauvegardes > 2 supports différents = un serveur et un disque, par exemple > 1 copie ailleurs = dans un autre bâtiment, et débranchée du réseau > Et un test = on restaure pour de vrai, plusieurs fois par an
+
+La copie **débranchée** est la plus précieuse. Un rançongiciel chiffre tout ce qu’il peut atteindre, y compris les sauvegardes reliées au réseau.
+
+!attention Une sauvegarde jamais essayée n’est qu’un espoir. On restaure un vrai dossier, on l’ouvre, on compare. Beaucoup d’entreprises découvrent le jour du drame que leurs copies étaient vides.
+
+## Trois façons de sauvegarder
+
+| Type | On copie… | Sauvegarde | Restauration |
+| **Complète** | Tout | Longue, volumineuse | Simple : une seule copie |
+| **Différentielle** | Ce qui a changé depuis la dernière complète | Moyenne | Deux copies : la complète et la dernière |
+| **Incrémentale** | Ce qui a changé depuis la dernière copie, quelle qu’elle soit | Rapide, légère | Longue : la complète et toutes les suivantes |
+
+!exemple [Le mercredi matin] Copie complète le dimanche, puis une copie chaque soir. Le serveur tombe le jeudi à midi. En différentiel : dimanche, puis mercredi. En incrémental : dimanche, lundi, mardi, mercredi, dans l’ordre. Dans les deux cas, la matinée du jeudi est perdue.
+
+**Sauvegarder n’est pas archiver.** La sauvegarde sert à **repartir** : elle est récente et remplacée. L’archive sert à **prouver** : elle garde un document intact pendant des années, comme les factures.
+
+## Deux questions pour la direction
+
+1. **Combien de données peut-on perdre ?** Si la réponse est « une journée », une copie par nuit suffit. Si c’est « une heure », il faut copier toutes les heures.
+2. **Combien de temps peut-on rester arrêté ?** « Trois jours » : on rachète un serveur. « Une heure » : il faut un second serveur prêt.
+
+Plus les réponses sont petites, plus la facture est grande. C’est un choix de direction, pas d’informaticien.
+
+## Le plan de reprise
+
+= Plan de reprise d’activité : Document qui décrit comment remettre le système en marche après un arrêt grave : qui, quoi, dans quel ordre, en combien de temps.
+
+= Plan de continuité d’activité : Organisation qui permet de continuer à travailler pendant la crise, même en mode réduit.
+
+| Ordre | Service | Délai visé | Mode réduit en attendant |
+| 1 | Base des contrats | 4 heures | Fiches papier numérotées |
+| 2 | Paiement | 4 heures | Terminal autonome |
+| 3 | Site internet | 1 jour | Page d’excuse et téléphone |
+| 4 | Comptabilité | 3 jours | Aucun |
+
+Le plan est **imprimé**. Un plan rangé dans le serveur en panne a déjà fait rire beaucoup de monde, mais pas ceux qui le cherchaient.
+
+?! Un photographe sauvegarde ses images chaque mois sur un disque posé à côté de son ordinateur. Donnez quatre défauts et proposez une organisation simple.
+> Défauts : une fréquence trop faible, jusqu’à un mois de travail perdu ; une seule copie ; le même lieu, donc le même incendie ou le même vol ; aucun test.
+> Organisation : une copie automatique chaque soir sur un disque ; une seconde copie chaque nuit chez un hébergeur ; un troisième disque, échangé chaque semaine et rangé ailleurs, débranché ; un essai de restauration par trimestre.
+
+? Pourquoi garder une copie débranchée ?
++ Un rançongiciel ne peut pas l’atteindre
+~ Elle consomme moins
+~ Elle est plus rapide à restaurer
+> Ce qui n’est relié à rien ne peut pas être chiffré à distance.
+
+!retenir Trois copies, deux supports, une ailleurs et débranchée. Et un essai, sinon ce n’est qu’un espoir.
+
+# Le poids du nuage | 4
+
+Orso adore cette question : « Combien pèse un courriel ? » « Rien », répond Bastien. « Alors pourquoi ton téléphone chauffe-t-il ? » Dans une réserve pleine de bois précieux, on sait depuis longtemps que toute chose vient de quelque part.
+
+## Trois étapes, trois impacts
+
+%flux La vie d’un ordinateur : Extraire les métaux > Fabriquer > Transporter > Utiliser > Réparer ou jeter
+
+| Étape | Impacts |
+| Fabrication | Mines, eau, énergie, produits chimiques |
+| Utilisation | Électricité des appareils, des réseaux et des centres de données |
+| Fin de vie | Déchets, métaux perdus, pollution si l’on ne recycle pas |
+
+## Quelques ordres de grandeur, en France
+
+D’après l’agence publique de la transition écologique, pour l’année 2022 :
+
+- le numérique représente **4,4 %** de l’empreinte carbone du pays ;
+- il consomme environ **11 %** de l’électricité ;
+- la fabrication, le transport et la fin de vie des équipements pèsent **60 %** de cette empreinte, l’utilisation **40 %**.
+
+%barres D’où vient l’empreinte carbone du numérique : Terminaux : écrans, téléphones, ordinateurs 50 % > Centres de données 46 % > Réseaux 4 %
+
+La conclusion pratique est claire. Le geste le plus efficace n’est pas d’effacer ses courriels. C’est de **garder son matériel plus longtemps**.
+
+= Empreinte environnementale du numérique : Ensemble des effets des équipements, des réseaux et des centres de données sur l’environnement : climat, eau, métaux, déchets.
+
+## Deux faces de la même pièce
+
+| Le numérique abîme | Le numérique aide |
+| Des équipements renouvelés trop vite | Une réunion à distance évite un trajet |
+| Des vidéos partout, tout le temps | Une sonde évite de chauffer une pièce vide |
+| Des serveurs sous-utilisés | Un planning réduit les livraisons inutiles |
+
+!attention Méfiez-vous de l’**effet rebond**. Une visioconférence évite un voyage. Mais si elle est si facile que l’on en fait dix fois plus, le gain fond. On vérifie toujours l’effet total.
+
+= Effet rebond : Augmentation de l’usage provoquée par un gain d’efficacité, qui réduit ou annule l’économie attendue.
+
+## Le calcul de Bastien
+
+Valmont a 40 ordinateurs. Fabriquer l’un d’eux émet, dans notre exemple, 200 kg de CO₂.
+
+| Durée de vie | Ordinateurs achetés par an | Émissions de fabrication par an |
+| 4 ans | 10 | 2 000 kg |
+| 6 ans | 6,7 | 1 333 kg |
+| 8 ans | 5 | 1 000 kg |
+
+Passer de quatre à six ans enlève un tiers des émissions de fabrication, et un tiers des achats. L’écologie et la trésorerie sont ici du même avis.
+
+?! Classez ces actions de la plus efficace à la moins efficace pour Valmont, et expliquez : effacer les vieux courriels ; garder les postes deux ans de plus ; éteindre les écrans le soir ; remplacer tous les ordinateurs par des modèles « verts ».
+> 1. Garder les postes deux ans de plus : on agit sur la fabrication, qui pèse le plus.
+> 2. Éteindre les écrans le soir : un gain réel, facile, gratuit.
+> 3. Effacer les vieux courriels : un gain très faible.
+> 4. Remplacer des ordinateurs qui marchent : le plus souvent une perte. La fabrication des nouveaux dépasse longtemps l’électricité économisée.
+
+? Quelle part de l’empreinte carbone vient des terminaux, d’après les chiffres cités ?
++ La moitié
+~ Presque rien
+~ La totalité
+> 50 % pour les terminaux, 46 % pour les centres de données, 4 % pour les réseaux.
+
+!retenir Le numérique pèse d’abord par la fabrication des équipements. Le geste numéro un : faire durer.
+
+# Un numérique plus sobre | 4
+
+Céleste veut « faire quelque chose pour la planète ». Le commercial propose de changer les quarante écrans. Yasmine propose de ne rien acheter. Le commercial n’avait pas prévu cette réponse.
+
+## Quatre leviers
+
+%matrice Agir à chaque étape : Acheter moins et mieux = besoin réel, reconditionné, réparable > Faire durer = entretien, réparation, mémoire ajoutée > Utiliser sobrement = veille, vidéos plus légères, fichiers triés > Finir proprement = don, reprise, recyclage
+
+| Levier | Action chez Valmont | Indicateur |
+| Acheter | Dix téléphones reconditionnés | Part du reconditionné |
+| Faire durer | Un disque neuf dans vingt postes | Durée de vie moyenne |
+| Utiliser | Extinction automatique à 20 heures | Électricité consommée |
+| Finir | Douze postes donnés à une école, données effacées | Part du matériel réemployé |
+
+!attention Avant de donner ou de recycler une machine, on **efface vraiment** les données. Mettre à la corbeille ne suffit pas. Un don généreux ne doit pas devenir une fuite.
+
+## Concevoir léger
+
+= Écoconception : Démarche qui réduit les impacts d’un produit ou d’un service dès sa conception, sur toute sa durée de vie.
+
+Pour un site : des images plus légères, une vidéo qui ne démarre pas toute seule, des pages courtes. Le site va plus vite, s’affiche sur de vieux téléphones et coûte moins à héberger. Le client, lui, remarque seulement qu’il n’attend plus.
+
+## La loi s’en mêle
+
+La loi du 15 novembre 2021, dite **loi REEN**, vise à réduire l’empreinte environnementale du numérique en France. Elle agit dans cinq directions.
+
+1. Faire **prendre conscience** des impacts, dès l’école.
+2. Limiter le **renouvellement** des appareils.
+3. Développer des usages **plus sobres**.
+4. Rendre les **centres de données et les réseaux** moins gourmands.
+5. Aider les **territoires** à définir une stratégie numérique responsable.
+
+S’y ajoutent d’autres règles utiles à un acheteur : un indice de **réparabilité** ou de **durabilité** affiché sur certains appareils, et la reprise de l’ancien matériel par le vendeur.
+
+## Convaincre sans discours
+
+Un bon argument relie trois bénéfices.
+
+| Action | Pour l’environnement | Pour l’entreprise | Pour les personnes |
+| Garder les postes six ans | Moins de fabrication | Moins d’achats | Moins de changements d’outil |
+| Regrouper les serveurs | Moins d’électricité | Une facture réduite | Un placard silencieux |
+| Des images plus légères | Moins de données échangées | Un hébergement moins cher | Un site plus rapide |
+
+!exemple [Le piège du vert de façade] « Notre nuage est 100 % vert. » Demandez : mesuré comment, sur quelle période, vérifié par qui ? Une promesse sans chiffre ni preuve expose à des critiques, et parfois à des sanctions pour pratique trompeuse.
+
+?! La Maison Valmont possède 40 postes de cinq ans, 3 serveurs peu utilisés et un site avec une vidéo d’accueil très lourde. Proposez un plan en trois actions, chacune avec un indicateur, et le bénéfice pour l’entreprise.
+> 1. Prolonger les postes de deux ans, en ajoutant de la mémoire à ceux qui sont lents. Indicateur : âge moyen du parc. Bénéfice : des achats repoussés.
+> 2. Regrouper les trois serveurs en un seul, par virtualisation, avec un secours. Indicateur : électricité du local. Bénéfice : une facture et une maintenance réduites.
+> 3. Remplacer la vidéo par une photo légère, avec un bouton pour lancer le film. Indicateur : poids de la page d’accueil. Bénéfice : un affichage plus rapide, donc moins de visiteurs qui partent.
+
+? Que demande la loi REEN, en une phrase ?
++ Réduire l’empreinte environnementale du numérique
+~ Interdire les courriels le dimanche
+~ Chiffrer toutes les données
+> Son nom le dit : réduire l’empreinte environnementale du numérique.
+
+!retenir Acheter moins, faire durer, utiliser sobrement, finir proprement. Et l’on cite toujours un indicateur.
+
+# Bilan du quatrième module : la nuit du 11 mars | 4
+
+Jeudi 11 mars, 23 h 47. Les écrans de Nancy affichent un message en anglais. Les fichiers ne s’ouvrent plus. On demande 15 000 €. Yasmine enfile un manteau sur son pyjama. Bastien l’attend déjà devant la porte, avec un thermos.
+
+## Le dossier
+
+L’enquête du lendemain établit les faits. Un vendeur a cliqué à 17 h 10 sur un faux avis de livraison. Il s’en est rendu compte, mais n’a rien dit. Son compte avait des droits sur les dossiers des trois boutiques. La sauvegarde de la nuit, branchée au réseau, est chiffrée. Celle du dimanche, débranchée, est intacte. Des preuves montrent que la liste des clients a été copiée : noms, adresses, téléphones et numéros de compte bancaire.
+
+?! Question 1. Relevez une menace, trois vulnérabilités et deux qualités de sécurité touchées.
+> Menace : un pirate qui utilise l’hameçonnage et un rançongiciel.
+> Vulnérabilités : un vendeur qui n’ose pas signaler son erreur ; des droits trop larges ; une sauvegarde branchée en permanence.
+> Qualités : la disponibilité, car les fichiers ne s’ouvrent plus ; la confidentialité, car la liste des clients a été copiée.
+
+?! Question 2. Que doit faire l’entreprise au regard du RGPD, et dans quel délai ?
+> Inscrire la violation dans son registre interne.
+> Notifier la CNIL dans les 72 heures : des données personnelles ont été copiées, le risque existe.
+> Prévenir les clients : avec des coordonnées bancaires et des adresses, le risque est élevé. Le message explique ce qui s’est passé et les précautions à prendre.
+
+?! Question 3. Céleste veut payer « pour en finir ». Donnez-lui trois arguments contre, et une autre solution.
+> Rien ne garantit que les fichiers seront rendus.
+> Payer désigne l’entreprise comme un bon client pour la prochaine attaque.
+> Cela n’efface pas la copie volée.
+> Autre solution : restaurer la sauvegarde du dimanche, ressaisir quatre jours à partir des contrats papier et des courriels, et porter plainte.
+
+?! Question 4. Combien de jours de travail sont perdus ? Quelle règle aurait évité cela ?
+> La copie intacte date de dimanche. Lundi, mardi, mercredi et jeudi sont à ressaisir : quatre jours.
+> Règle : une copie débranchée ou protégée contre l’effacement **chaque nuit**, et non chaque semaine.
+
+?! Question 5. Dessinez le processus « Traiter un message suspect » : le salarié signale le message. Le système prévient la responsable. Elle l’examine. S’il est dangereux, elle bloque l’expéditeur et prévient toutes les boutiques. Dans tous les cas, elle remercie le salarié.
+> \`\`\`processus
+> titre Traiter un message suspect
+> piscine Maison Valmont
+> couloir Salarié
+> debut d 1 Message suspect
+> humaine a 2 Signaler
+> couloir Système
+> service s 3 Prévenir la responsable
+> couloir Responsable
+> humaine e 4 Examiner
+> ou x 5 Dangereux ?
+> humaine b 6/2 Bloquer et prévenir
+> humaine m 7 Remercier
+> fin f 8 Alerte close
+> d > a > s > e > x
+> x > m : non
+> x > b : oui
+> b > m
+> m > f
+> \`\`\`
+> Le remerciement figure sur les deux chemins. C’est voulu : une personne remerciée signalera encore la prochaine fois.
+
+?! Question 6. Proposez trois mesures pour les six prochains mois, classées par priorité.
+> 1. Revoir les droits : chaque vendeur ne voit que sa boutique. Peu coûteux, effet immédiat.
+> 2. Installer une sauvegarde quotidienne, avec une copie hors réseau, testée chaque trimestre.
+> 3. Former l’équipe et activer la double authentification. On explique que signaler une erreur ne sera jamais puni.
+
+Le lundi suivant, les trois boutiques ont rouvert. Le vendeur a raconté lui-même son histoire aux nouveaux. Il commence toujours par la même phrase : « J’ai cliqué, et j’ai attendu. Ne faites pas comme moi. Pour attendre, je veux dire. »
+
+!retenir Un incident est une leçon payée d’avance. On répare, on prévient, on comprend, on corrige, et l’on ne cherche pas un coupable.
+
+# Quatre heures, vingt points | 5
+
+Yasmine a passé cette épreuve il y a quinze ans. « J’ai écrit huit pages sur le premier dossier, dit-elle. Magnifiques. » « Et le dernier ? » demande Bastien. « Quel dernier ? » Il restait six points sur la table, et plus une minute.
+
+## Ce que l’on vous donne
+
+| Règle | À retenir |
+| Durée | 4 heures |
+| Coefficient | 1 |
+| Calculatrice | Interdite |
+| Contenu | Un cas d’entreprise, 4 ou 5 dossiers indépendants |
+| Symboles BPMN | Un aide-mémoire est fourni |
+
+Sans calculatrice, les nombres restent simples. Si vous vous retrouvez avec une division à cinq décimales, relisez l’énoncé.
+
+## Deux moitiés
+
+Le jury de la session 2026 l’a rappelé : une moitié des points récompense la **technique**, l’autre l’**analyse**. La moyenne nationale était de 8,5 sur 20. Beaucoup de copies perdaient leurs points au même endroit : une syntaxe approximative, et des réponses apprises par cœur, sans lien avec l’entreprise.
+
+%matrice Où se gagnent les points ? : Syntaxe exacte = une requête presque juste perd des points > Nom du cas = chaque réponse parle de l’entreprise > Justification = une cause, une conséquence > Tous les dossiers = même le dernier, même court
+
+## Le plan de bataille
+
+| Temps | Action |
+| 15 minutes | Lire tout le sujet, noter les points de chaque dossier |
+| 10 minutes par point environ | Traiter les dossiers, en commençant par celui que l’on aime |
+| 20 minutes | Relire : virgules, clés, guillemets, unités |
+
+Quatre heures font 240 minutes. Moins 35 minutes de lecture et de relecture, il reste 205 minutes pour 20 points : un peu plus de **10 minutes par point**. Un dossier de 6 points a donc droit à une heure. Pas à deux.
+
+!attention Un dossier ne dépend presque jamais du précédent. Si vous bloquez, laissez une demi-page blanche et passez à la suite. On revient plus calme.
+
+## Lire la consigne comme un contrat
+
+| Le verbe | Ce que l’on attend |
+| **Citer** | Une liste courte, sans explication |
+| **Définir** | Une phrase, précise |
+| **Expliquer** | Une cause et une conséquence |
+| **Justifier** | Une réponse, puis la preuve prise dans le dossier |
+| **Proposer** | Une action, son avantage, sa limite |
+| **Écrire la requête, la formule** | Le code seul, prêt à être tapé |
+| **Commenter** | Ce que les nombres signifient pour l’entreprise |
+
+?! Voici quatre consignes. Dites combien de lignes elles méritent, à peu près. 1. « Citez deux acteurs du système d’information. » 2. « Justifiez le choix d’une solution en SaaS. » (2 points) 3. « Écrivez la requête 3. » 4. « Rédigez une note à la directrice. » (3 points)
+> 1. Une ligne, deux noms.
+> 2. Dix à douze lignes : la réponse, deux ou trois raisons tirées du cas, une limite.
+> 3. Seulement la requête, trois à six lignes. Pas de commentaire.
+> 4. Une page : l’en-tête, la réponse, les raisons, les limites, la suite.
+
+? Il reste vingt minutes et deux dossiers entiers. Que faites-vous ?
++ Les réponses courtes des deux dossiers, en priorité
+~ Un seul dossier, parfaitement
+~ Une relecture du premier dossier
+> Le premier point d’une question se gagne vite. Le dernier coûte cher.
+
+!retenir Lire tout, compter le temps par point, répondre avec les mots de l’entreprise, et ne jamais laisser un dossier vide.
+
+# L’art de répondre pour de vrai | 5
+
+Deux copies, même question : « Quel est l’intérêt d’un PGI pour ce traiteur ? » La première récite une page de cours. La seconde dit : « Aujourd’hui, Marius recopie chaque commande trois fois. » Le correcteur se redresse sur sa chaise.
+
+## La recette en trois gestes
+
+%flux Une réponse d’analyse : Le fait du dossier > La notion du cours > La conséquence pour l’entreprise
+
+!exemple [La question du PGI]
+! **Récitation.** « Un PGI est un progiciel modulaire, avec une base unique, qui améliore la performance. »
+! **Réponse.** « Chaque commande est saisie trois fois : à la vente, en cuisine, en comptabilité. Un PGI repose sur une base unique : la commande ne serait saisie qu’une fois. Pimprenelle éviterait les erreurs de recopie, comme les 80 repas livrés à la mauvaise date en mai. »
+
+La notion est la même. Mais la seconde réponse contient un nom, un fait et une date.
+
+## Quatre ponts utiles
+
+- **La cause** : « … parce que les droits ne sont pas séparés. »
+- **La conséquence** : « … donc une erreur peut rester invisible pendant des mois. »
+- **La limite** : « … à condition que l’équipe soit formée. »
+- **La priorité** : « … en commençant par les sauvegardes, car rien d’autre ne se rattrape. »
+
+## Soigner la technique
+
+| Domaine | Ce que le correcteur vérifie d’abord |
+| Schéma relationnel | Clé primaire soulignée, clé étrangère marquée d’un #, clé composée complète |
+| SQL | Jointures présentes, texte entre apostrophes, GROUP BY cohérent |
+| Tableur | Le signe =, les points-virgules, les $, une formule qui se recopie |
+| VBA | Déclarations, \`End If\`, \`Next\`, nom de la fonction qui reçoit le résultat |
+| BPMN | Un début, une fin, des verbes, des conditions sur les branches |
+
+!attention En SQL, une seule jointure oubliée change tout le résultat. En tableur, un $ oublié donne une première ligne juste et toutes les autres fausses. Ce sont les deux erreurs les plus chères de l’épreuve.
+
+## La note au dirigeant
+
+| Partie | Longueur | Contenu |
+| L’en-tête | 3 lignes | De, à, objet |
+| La réponse | 1 phrase | « Je conseille l’abonnement, à deux conditions. » |
+| Les raisons | 3 petits paragraphes | Un fait et une notion dans chacun |
+| Les limites | 2 phrases | Le risque, et comment le réduire |
+| La suite | 1 phrase | Qui fait quoi, et quand |
+
+On n’écrit jamais son vrai nom. Une copie d’examen est anonyme. « Le collaborateur comptable » suffit.
+
+?! Transformez cette phrase de cours en réponse utile, pour une auto-école où les cinq moniteurs utilisent le même mot de passe : « La traçabilité permet de connaître l’auteur d’une action. »
+> « Les cinq moniteurs partagent un seul compte. Quand une leçon est supprimée du planning, personne ne sait qui l’a fait : l’action n’est pas imputable. Je propose un compte par moniteur, avec un mot de passe personnel. Le gérant pourra retrouver l’auteur d’une erreur et l’aider, au lieu de soupçonner tout le monde. »
+
+? Quelle phrase rapporte le plus de points ?
++ « Le serveur est sous l’évier de la cuisine : une fuite arrêterait les trois restaurants »
+~ « La sécurité est très importante de nos jours »
+~ « Il faut mettre en place des mesures adaptées »
+> Un fait, un risque, une conséquence. Les deux autres phrases vont avec n’importe quelle entreprise.
+
+!retenir Un fait du dossier, une notion du cours, une conséquence pour l’entreprise. Trois gestes, à chaque réponse.
+
+# Neuf cas pour s’échauffer | 5
+
+Neuf petites entreprises, neuf ennuis. Comptez dix à quinze minutes par cas. Cachez les corrigés, écrivez vraiment, puis comparez.
+
+## Cas 1. L’auto-école du Pont
+
+Le gérant reçoit chaque lundi un tableau de 14 pages : toutes les leçons, heure par heure. Il ne le lit plus. Il décide pourtant, chaque mois, d’embaucher ou non un moniteur.
+
+?! 1. Quelles qualités manquent à cette information ? 2. À quel niveau se situe la décision d’embaucher ? 3. Proposez trois indicateurs qui tiennent sur une page.
+> 1. Elle n’est ni **synthétique** ni **pertinente** pour cette décision. Elle est peut-être exacte, mais inutilisable.
+> 2. C’est une décision **tactique**, ou de pilotage : elle engage quelques mois à quelques années et relève du responsable. L’affectation d’une leçon à un moniteur serait opérationnelle.
+> 3. Le taux de remplissage des moniteurs, le délai d’attente pour obtenir une leçon, le nombre de nouveaux inscrits du mois. Chacun se compare au mois précédent.
+
+## Cas 2. Le théâtre des Lanternes
+
+La directrice hésite entre deux logiciels de billetterie. **L’achat** : 15 500 € au départ, serveur compris, puis 2 400 € par an. **L’abonnement en SaaS** : 2 000 € de mise en service et de formation, puis 390 € par mois.
+
+?! 1. Calculez le coût total de chaque solution sur un à sept ans, avec une feuille de calcul. 2. À partir de quelle année l’achat devient-il le moins cher ? 3. Conseillez la directrice, qui n’a aucun informaticien.
+> \`\`\`feuille
+> titre Coût cumulé des deux solutions
+> | Années | Achat | Abonnement | La moins chère |
+> | 1 | =15500+2400*A2 {€0} | =2000+390*12*A2 {€0} | =SI(B2<C2;"Achat";"Abonnement") |
+> | 2 | =15500+2400*A3 {€0} | =2000+390*12*A3 {€0} | =SI(B3<C3;"Achat";"Abonnement") |
+> | 3 | =15500+2400*A4 {€0} | =2000+390*12*A4 {€0} | =SI(B4<C4;"Achat";"Abonnement") |
+> | 4 | =15500+2400*A5 {€0} | =2000+390*12*A5 {€0} | =SI(B5<C5;"Achat";"Abonnement") |
+> | 5 | =15500+2400*A6 {€0} | =2000+390*12*A6 {€0} | =SI(B6<C6;"Achat";"Abonnement") |
+> | 6 | =15500+2400*A7 {€0} | =2000+390*12*A7 {€0} | =SI(B7<C7;"Achat";"Abonnement") |
+> | 7 | =15500+2400*A8 {€0} | =2000+390*12*A8 {€0} | =SI(B8<C8;"Achat";"Abonnement") |
+> \`\`\`
+> **2.** À partir de la sixième année, et de peu : 180 € d’écart.
+> **3.** Je conseille l’abonnement. Il coûte moins cher pendant cinq ans et évite 15 500 € au départ. Surtout, l’éditeur s’occupe des mises à jour, des pannes et des sauvegardes : le théâtre n’a personne pour cela. Deux conditions : pouvoir récupérer ses données dans un format ouvert, et disposer d’une solution de secours si internet tombe un soir de première.
+
+Dans une vraie feuille, on mettrait les montants dans des cases à part. C’est justement l’une des remarques attendues.
+
+## Cas 3. Les transports Marchandeau
+
+Un client envoie ses demandes de livraison dans ce format.
+
+\`\`\`xml
+<?xml version="1.0" encoding="UTF-8"?>
+<demandes client="C118">
+  <livraison numero="501">
+    <ville>Dole</ville>
+    <date>2027-04-12</date>
+    <colis poids="14"/>
+    <colis poids="22"/>
+  </livraison>
+  <livraison numero="502">
+    <ville>Arbois</ville>
+    <date>2027-04-12</date>
+    <colis poids="9"/>
+  </livraison>
+</demandes>
+\`\`\`
+
+?! 1. Combien de livraisons, de colis, de kilos ? 2. Quel est l’élément racine ? Citez un attribut. 3. Écrivez la livraison 503 : Poligny, le 13 avril 2027, deux colis de 5 et 31 kilos. 4. Quel intérêt pour Marchandeau, qui recevait ces demandes par courriel ?
+> 1. Deux livraisons, trois colis, 45 kilos.
+> 2. La racine est \`demandes\`. \`client\`, \`numero\` et \`poids\` sont des attributs.
+> 3. À placer avant \`</demandes>\` :
+> \`\`\`xml
+> <livraison numero="503">
+>   <ville>Poligny</ville>
+>   <date>2027-04-13</date>
+>   <colis poids="5"/>
+>   <colis poids="31"/>
+> </livraison>
+> \`\`\`
+> 4. Le logiciel de Marchandeau lit ce fichier tout seul : pas de ressaisie, donc moins de temps et moins d’erreurs. C’est un échange de données informatisé.
+
+## Cas 4. Le cabinet Astier
+
+Un auditeur a noté cinq constats dans ce cabinet comptable : deux salariés partis ont encore un compte ouvert ; la clé du local du serveur est sur la porte ; les sauvegardes existent mais n’ont jamais été essayées ; les dossiers sont bien classés ; aucun document ne décrit le réseau.
+
+?! Pour chaque point faible, donnez le risque et une recommandation. Classez-les par priorité.
+> | Priorité | Constat | Risque | Recommandation |
+> | 1 | Sauvegardes jamais essayées | Découvrir trop tard qu’elles sont vides | Restaurer un dossier dès cette semaine, puis chaque trimestre |
+> | 2 | Comptes encore ouverts | Un ancien salarié lit les dossiers des clients | Fermer aujourd’hui, puis prévoir une fiche de départ |
+> | 3 | Clé sur la porte | Vol ou sabotage du serveur | Retirer la clé, tenir un registre |
+> | 4 | Réseau non décrit | Dépannage lent, dépendance à une seule personne | Dessiner un schéma, le mettre à jour |
+> Les dossiers bien classés sont un **point fort**. Un bon rapport le dit aussi.
+
+## Cas 5. La crèche Les Moineaux
+
+La directrice explique : « Chaque enfant appartient à un groupe. Chaque groupe a un éducateur référent. Un enfant peut réagir à plusieurs allergènes, et nous notons la gravité. Chaque jour, nous notons l’heure d’arrivée et l’heure de départ de chaque enfant. »
+
+?! 1. Écrivez les dépendances fonctionnelles. 2. Donnez le schéma relationnel. 3. Pourquoi la gravité ne peut-elle être ni dans la table des enfants, ni dans celle des allergènes ?
+> **1.** numEnfant → nom, prénom, naissance, numGroupe. numGroupe → nomGroupe, numEducateur. numEducateur → nomEducateur. codeAllergene → libellé. (numEnfant, codeAllergene) → gravité. (numEnfant, date) → arrivée, départ.
+> **2.**
+> \`\`\`schema
+> titre La crèche Les Moineaux
+> EDUCATEUR (_numEducateur, nomEducateur)
+> GROUPE (_numGroupe, nomGroupe, #numEducateur > EDUCATEUR)
+> ENFANT (_numEnfant, nom, prenom, naissance, #numGroupe > GROUPE)
+> ALLERGENE (_codeAllergene, libelle)
+> REAGIR (_#numEnfant > ENFANT, _#codeAllergene > ALLERGENE, gravite)
+> PRESENCE (_#numEnfant > ENFANT, _datePresence, arrivee, depart)
+> \`\`\`
+> **3.** Elle dépend des deux à la fois. Le lait peut être grave pour Zoé et bénin pour Ilan. La gravité appartient au couple.
+
+## Cas 6. Le traiteur Pimprenelle
+
+La base contient trois tables.
+
+\`\`\`schema
+titre Les commandes de Pimprenelle
+PLAT (_idPlat, nom, categorie, prix)
+COMMANDE (_idCommande, dateLivraison, client, convives)
+CONTENIR (_#idCommande > COMMANDE, _#idPlat > PLAT, quantite)
+\`\`\`
+
+%base
+CREATE TABLE PLAT (idPlat INTEGER PRIMARY KEY, nom TEXT NOT NULL, categorie TEXT, prix REAL);
+CREATE TABLE COMMANDE (idCommande INTEGER PRIMARY KEY, dateLivraison TEXT, client TEXT, convives INTEGER);
+CREATE TABLE CONTENIR (idCommande INTEGER REFERENCES COMMANDE(idCommande), idPlat INTEGER REFERENCES PLAT(idPlat), quantite INTEGER, PRIMARY KEY (idCommande, idPlat));
+INSERT INTO PLAT VALUES (1, 'Velouté de courge', 'Entrée', 6), (2, 'Tarte aux poireaux', 'Entrée', 7), (3, 'Volaille au vin jaune', 'Plat', 16), (4, 'Gratin de légumes', 'Plat', 12), (5, 'Truite aux amandes', 'Plat', 18), (6, 'Crème brûlée', 'Dessert', 6), (7, 'Tarte aux myrtilles', 'Dessert', 7);
+INSERT INTO COMMANDE VALUES (1, '2027-04-03', 'Mairie de Saint-Lin', 40), (2, '2027-04-10', 'Mariage Faivre', 90), (3, '2027-04-17', 'Boulons Ferrand', 25);
+INSERT INTO CONTENIR VALUES (1, 1, 40), (1, 3, 40), (1, 6, 40), (2, 2, 90), (2, 3, 60), (2, 4, 30), (2, 7, 90), (3, 1, 25), (3, 4, 25);
+%fin
+
+?! Écrivez les requêtes. A. Les plats à plus de 10 €, du plus cher au moins cher. B. Le montant de chaque commande. C. Les plats jamais commandés. D. Les catégories qui rapportent plus de 1 000 €.
+> **A.**
+> \`\`\`sql
+> SELECT nom, prix
+> FROM PLAT
+> WHERE prix > 10
+> ORDER BY prix DESC;
+> \`\`\`
+> | nom | prix |
+> | Truite aux amandes | 18 |
+> | Volaille au vin jaune | 16 |
+> | Gratin de légumes | 12 |
+> **B.**
+> \`\`\`sql
+> SELECT C.idCommande, C.client, SUM(CO.quantite * P.prix) AS montant
+> FROM COMMANDE C
+> INNER JOIN CONTENIR CO ON C.idCommande = CO.idCommande
+> INNER JOIN PLAT P ON CO.idPlat = P.idPlat
+> GROUP BY C.idCommande, C.client;
+> \`\`\`
+> | idCommande | client | montant |
+> | 1 | Mairie de Saint-Lin | 1120 |
+> | 2 | Mariage Faivre | 2580 |
+> | 3 | Boulons Ferrand | 450 |
+> **C.**
+> \`\`\`sql
+> SELECT P.nom
+> FROM PLAT P
+> LEFT JOIN CONTENIR CO ON P.idPlat = CO.idPlat
+> WHERE CO.idPlat IS NULL;
+> \`\`\`
+> | nom |
+> | Truite aux amandes |
+> **D.**
+> \`\`\`sql
+> SELECT P.categorie, SUM(CO.quantite * P.prix) AS total
+> FROM PLAT P
+> INNER JOIN CONTENIR CO ON P.idPlat = CO.idPlat
+> GROUP BY P.categorie
+> HAVING SUM(CO.quantite * P.prix) > 1000;
+> \`\`\`
+> | categorie | total |
+> | Entrée | 1020 |
+> | Plat | 2260 |
+
+## Cas 7. Les ambulances du Haut-Doubs
+
+Un stagiaire a écrit trois requêtes sur cette base. Aucune ne répond à la question posée.
+
+\`\`\`schema
+titre Les missions du Haut-Doubs
+VEHICULE (_idVehicule, immatriculation, type)
+CHAUFFEUR (_idChauffeur, nom)
+MISSION (_idMission, dateMission, km, #idVehicule > VEHICULE, #idChauffeur > CHAUFFEUR)
+\`\`\`
+
+%base
+CREATE TABLE VEHICULE (idVehicule INTEGER PRIMARY KEY, immatriculation TEXT, type TEXT);
+CREATE TABLE CHAUFFEUR (idChauffeur INTEGER PRIMARY KEY, nom TEXT);
+CREATE TABLE MISSION (idMission INTEGER PRIMARY KEY, dateMission TEXT, km REAL, idVehicule INTEGER REFERENCES VEHICULE(idVehicule), idChauffeur INTEGER REFERENCES CHAUFFEUR(idChauffeur));
+INSERT INTO VEHICULE VALUES (1, 'GA-101-HD', 'Ambulance'), (2, 'GB-202-HD', 'Ambulance'), (3, 'GC-303-HD', 'Véhicule léger');
+INSERT INTO CHAUFFEUR VALUES (1, 'Morel'), (2, 'Ozan'), (3, 'Tissot');
+INSERT INTO MISSION VALUES (1, '2027-03-01', 42, 1, 1), (2, '2027-03-01', 18, 3, 2), (3, '2027-03-02', 65, 1, 1), (4, '2027-03-02', 30, 2, 2), (5, '2027-03-03', 24, 3, 1), (6, '2027-03-04', 51, 1, 1);
+%fin
+
+**Requête 1.** « Les missions, avec le nom du chauffeur. »
+
+\`\`\`sql
+SELECT M.idMission, M.dateMission, C.nom
+FROM MISSION M, CHAUFFEUR C;
+\`\`\`
+
+**Requête 2.** « Le nombre de missions de chaque chauffeur. »
+
+\`\`\`sql
+SELECT idChauffeur, COUNT(*) AS missions
+FROM MISSION;
+\`\`\`
+
+**Requête 3.** « Les chauffeurs qui ont fait plus de deux missions. »
+
+\`\`\`sql
+-- ERREUR
+SELECT idChauffeur, COUNT(*) AS missions
+FROM MISSION
+WHERE COUNT(*) > 2
+GROUP BY idChauffeur;
+\`\`\`
+
+?! Trouvez chaque erreur, expliquez-la et corrigez. Puis dites pourquoi Tissot n’apparaît jamais, et comment l’afficher avec zéro mission.
+> **1. La jointure manque.** Chaque mission est associée aux trois chauffeurs : 18 lignes au lieu de 6.
+> \`\`\`sql
+> SELECT M.idMission, M.dateMission, C.nom
+> FROM MISSION M
+> INNER JOIN CHAUFFEUR C ON M.idChauffeur = C.idChauffeur;
+> \`\`\`
+> | idMission | dateMission | nom |
+> | 1 | 2027-03-01 | Morel |
+> | 2 | 2027-03-01 | Ozan |
+> | 3 | 2027-03-02 | Morel |
+> | 4 | 2027-03-02 | Ozan |
+> | 5 | 2027-03-03 | Morel |
+> | 6 | 2027-03-04 | Morel |
+> **2. Le regroupement manque.** Il faut \`GROUP BY idChauffeur\`.
+> \`\`\`sql
+> SELECT idChauffeur, COUNT(*) AS missions
+> FROM MISSION
+> GROUP BY idChauffeur;
+> \`\`\`
+> | idChauffeur | missions |
+> | 1 | 4 |
+> | 2 | 2 |
+> **3. \`WHERE\` filtre des lignes, \`HAVING\` filtre des groupes.**
+> \`\`\`sql
+> SELECT idChauffeur, COUNT(*) AS missions
+> FROM MISSION
+> GROUP BY idChauffeur
+> HAVING COUNT(*) > 2;
+> \`\`\`
+> | idChauffeur | missions |
+> | 1 | 4 |
+> **Tissot** n’a aucune mission. Une jointure externe le garde, et l’on compte les missions, pas les lignes.
+> \`\`\`sql
+> SELECT C.nom, COUNT(M.idMission) AS missions
+> FROM CHAUFFEUR C
+> LEFT JOIN MISSION M ON C.idChauffeur = M.idChauffeur
+> GROUP BY C.idChauffeur, C.nom;
+> \`\`\`
+> | nom | missions |
+> | Morel | 4 |
+> | Ozan | 2 |
+> | Tissot | 0 |
+
+## Cas 8. La salle d’escalade Vertige
+
+Le tarif dépend de l’âge : 6 € avant 12 ans, 9 € de 12 à 17 ans, 13 € de 18 à 64 ans, 10 € à partir de 65 ans. Les chaussons coûtent 4 € par personne. Un groupe de dix personnes ou plus obtient 15 % sur le total.
+
+?! Construisez la feuille qui calcule le prix de quatre clients : Zélie, 9 ans, seule, avec chaussons ; un groupe de 12 lycéens de 16 ans, avec chaussons ; Paul, 34 ans, sans chaussons ; deux amies de 67 ans, avec chaussons. Le barème sera dans une seconde feuille.
+> \`\`\`feuille
+> titre La caisse de Vertige
+> --- Caisse
+> | Client | Âge | Personnes | Chaussons | Tarif | Total | Réduction | À payer |
+> | Zélie | 9 | 1 | oui | =RECHERCHEV(B2;Bareme!$A$2:$B$5;2;VRAI) {€} | =C2*(E2+SI(D2="oui";Bareme!$E$2;0)) {€} | =SI(C2>=Bareme!$E$3;F2*Bareme!$E$4;0) {€} | =F2-G2 {€} |
+> | Lycéens | 16 | 12 | oui | =RECHERCHEV(B3;Bareme!$A$2:$B$5;2;VRAI) {€} | =C3*(E3+SI(D3="oui";Bareme!$E$2;0)) {€} | =SI(C3>=Bareme!$E$3;F3*Bareme!$E$4;0) {€} | =F3-G3 {€} |
+> | Paul | 34 | 1 | non | =RECHERCHEV(B4;Bareme!$A$2:$B$5;2;VRAI) {€} | =C4*(E4+SI(D4="oui";Bareme!$E$2;0)) {€} | =SI(C4>=Bareme!$E$3;F4*Bareme!$E$4;0) {€} | =F4-G4 {€} |
+> | Amies | 67 | 2 | oui | =RECHERCHEV(B5;Bareme!$A$2:$B$5;2;VRAI) {€} | =C5*(E5+SI(D5="oui";Bareme!$E$2;0)) {€} | =SI(C5>=Bareme!$E$3;F5*Bareme!$E$4;0) {€} | =F5-G5 {€} |
+> --- Bareme
+> | À partir de | Tarif | | Règle | Valeur |
+> | 0 | 6 {€} | | Chaussons | 4 {€} |
+> | 12 | 9 {€} | | Taille du groupe | 10 |
+> | 18 | 13 {€} | | Réduction | 15% {%0} |
+> | 65 | 10 {€} | | | |
+> \`\`\`
+> Le dernier argument vaut \`VRAI\`, car on cherche une **tranche**. La première colonne du barème est donc triée. Les règles sont hors des formules : le prix des chaussons change en une seule case.
+
+## Cas 9. Les cuisines Berthelot
+
+M. Roche a reçu ce devis. Quatre erreurs s’y cachent. Le taux de TVA du sujet est de 20 %. La remise de 5 % s’applique au-dessus de 2 000 € hors taxes, et la TVA se calcule après la remise.
+
+\`\`\`feuille
+titre Le devis de M. Roche
+| Élément | Prix | Quantité | Montant |
+| Meuble bas | 240 {€} | 4 | =B2*C2 {€} |
+| Meuble haut | 180 {€} | 3 | =B3*C3 {€} |
+| Plan de travail, le mètre | 95 {€} | 3 | =B4+C4 {€} |
+| Pose | 620 {€} | 1 | =B5*C5 {€} |
+| Total hors taxes | | | =SOMME(D2:D4) {€} |
+| Remise | | | =SI(D6>2000;D6*5;0) {€} |
+| TVA | | | =D6*20% {€} |
+| Total TTC | | | =D6-D7+D8 {€} |
+\`\`\`
+
+?! 1. Trouvez les quatre erreurs. 2. Donnez les bonnes formules et le bon total. 3. Pourquoi l’erreur sur la remise ne se voit-elle pas ?
+> **1.** D4 additionne au lieu de multiplier. D6 oublie la pose, en D5. D7 multiplie par 5 au lieu de 5 %. D8 calcule la TVA avant la remise.
+> **2.**
+> \`\`\`feuille
+> titre Le devis corrigé
+> | Élément | Prix | Quantité | Montant |
+> | Meuble bas | 240 {€} | 4 | =B2*C2 {€} |
+> | Meuble haut | 180 {€} | 3 | =B3*C3 {€} |
+> | Plan de travail, le mètre | 95 {€} | 3 | =B4*C4 {€} |
+> | Pose | 620 {€} | 1 | =B5*C5 {€} |
+> | Total hors taxes | | | =SOMME(D2:D5) {€} |
+> | Remise | | | =SI(D6>2000;D6*5%;0) {€} |
+> | TVA | | | =(D6-D7)*20% {€} |
+> | Total TTC | | | =D6-D7+D8 {€} |
+> \`\`\`
+> **3.** Le total faux, 1 598 €, reste sous 2 000 €. La formule de la remise renvoie donc zéro. Une erreur en cachait une autre. Dès que l’on corrige le total, la remise devient énorme. C’est pourquoi on teste une feuille avec plusieurs cas.
+
+!retenir Neuf cas, et presque toujours la même question derrière : où l’information se perd-elle ?
+
+# Neuf cas pour prendre de la vitesse | 5
+
+Cette fois, le chronomètre tourne : dix minutes par cas. Si vous dépassez, notez où vous avez perdu du temps. Ce sera votre programme de révision.
+
+## Cas 10. La lunetterie Garance
+
+Voici les ventes du samedi.
+
+?! Écrivez les formules qui donnent : le nombre de ventes de Nora ; le total des lunettes de soleil ; le nombre de ventes de Nora au-dessus de 150 € ; la moyenne des ventes d’Ismaël ; le nom de la personne qui a fait la plus grosse vente. Les ventes sont dans la zone A2:C8 : le vendeur, le type, le montant.
+> \`\`\`feuille
+> titre Les ventes du samedi
+> | Vendeur | Type | Montant | | Question | Réponse |
+> | Nora | Vue | 240 {€} | | Ventes de Nora | =NB.SI(A2:A8;"Nora") |
+> | Ismaël | Soleil | 95 {€} | | Total du soleil | =SOMME.SI(B2:B8;"Soleil";C2:C8) {€} |
+> | Nora | Soleil | 130 {€} | | Nora, plus de 150 € | =NB.SI.ENS(A2:A8;"Nora";C2:C8;">150") |
+> | Ismaël | Vue | 310 {€} | | Moyenne d’Ismaël | =MOYENNE.SI(A2:A8;"Ismaël";C2:C8) {€} |
+> | Nora | Vue | 185 {€} | | Plus grosse vente | =INDEX(A2:A8;EQUIV(MAX(C2:C8);C2:C8;0)) |
+> | Ismaël | Soleil | 75 {€} | | | |
+> | Nora | Vue | 160 {€} | | | |
+> \`\`\`
+> Le critère \`">150"\` s’écrit entre guillemets. \`EQUIV\` se termine par 0, car la liste n’est pas triée.
+
+## Cas 11. Les boulons Ferrand
+
+Un collègue a laissé cette macro sans un mot d’explication.
+
+\`\`\`vba
+Sub Mystere()
+    Dim i As Integer
+    Dim n As Integer
+    Dim t As Double
+
+    For i = 2 To 6
+        If Cells(i, 3).Value < Cells(i, 4).Value Then
+            n = n + 1
+            t = t + (Cells(i, 4).Value - Cells(i, 3).Value) * Cells(i, 2).Value
+            Cells(i, 5).Value = "À commander"
+        End If
+    Next i
+
+    MsgBox n & " articles, " & t & " euros"
+End Sub
+\`\`\`
+
+| Ligne | Article | Prix | Stock | Minimum |
+| 2 | Vis M6 | 0,05 | 800 | 1 000 |
+| 3 | Écrou M6 | 0,03 | 1 500 | 1 000 |
+| 4 | Boulon M8 | 0,12 | 300 | 500 |
+| 5 | Rondelle | 0,02 | 2 000 | 2 000 |
+| 6 | Goujon | 0,40 | 90 | 100 |
+
+L’article est dans la colonne A, le prix en B, le stock en C, le minimum en D.
+
+?! 1. Que fait cette macro ? 2. Déroulez-la et donnez le message affiché. 3. La rondelle est-elle commandée ? 4. Proposez trois améliorations.
+> 1. Pour chaque article dont le stock est inférieur au minimum, elle écrit « À commander » et additionne le coût du réapprovisionnement.
+> 2. | i | Test | n | t |
+> | 2 | 800 < 1 000, vrai | 1 | 10 |
+> | 3 | 1 500 < 1 000, faux | 1 | 10 |
+> | 4 | 300 < 500, vrai | 2 | 34 |
+> | 5 | 2 000 < 2 000, faux | 2 | 34 |
+> | 6 | 90 < 100, vrai | 3 | 38 |
+> Message : « 3 articles, 38 euros ».
+> 3. Non : 2 000 n’est pas strictement inférieur à 2 000. Pour la commander, il faudrait \`<=\`.
+> 4. Donner de vrais noms aux variables et à la macro ; effacer la colonne E avant de commencer, sinon d’anciens messages restent ; trouver la dernière ligne au lieu d’écrire 6, pour que la macro suive la liste.
+
+## Cas 12. La fleuriste Capucine
+
+Les vendeurs reçoivent 3 % de leurs ventes jusqu’à 10 000 €, puis 5 % sur la partie au-dessus. À partir de trois ans d’ancienneté, on ajoute 50 €.
+
+?! 1. Écrivez la fonction VBA \`Commission(ventes, anciennete)\`. 2. Donnez un jeu d’essai qui vérifie toutes les règles. 3. Comment l’utilise-t-on dans une feuille ?
+> **1.**
+> \`\`\`vba
+> Function Commission(ventes As Double, anciennete As Integer) As Double
+>     Dim resultat As Double
+>     If ventes <= 10000 Then
+>         resultat = ventes * 0.03
+>     Else
+>         resultat = 10000 * 0.03 + (ventes - 10000) * 0.05
+>     End If
+>     If anciennete >= 3 Then
+>         resultat = resultat + 50
+>     End If
+>     Commission = resultat
+> End Function
+> \`\`\`
+> **2 et 3.** Le jeu d’essai, calculé avec la fonction :
+> \`\`\`feuille
+> titre Le jeu d’essai de la commission
+> | Ventes | Ancienneté | Attendu, à la main | Résultat | Accord |
+> | 8000 {€0} | 1 | 240 {€0} | =COMMISSION(A2;B2) {€0} | =SI(C2=D2;"oui";"non") |
+> | 10000 {€0} | 1 | 300 {€0} | =COMMISSION(A3;B3) {€0} | =SI(C3=D3;"oui";"non") |
+> | 14000 {€0} | 1 | 500 {€0} | =COMMISSION(A4;B4) {€0} | =SI(C4=D4;"oui";"non") |
+> | 14000 {€0} | 3 | 550 {€0} | =COMMISSION(A5;B5) {€0} | =SI(C5=D5;"oui";"non") |
+> | 0 {€0} | 5 | 50 {€0} | =COMMISSION(A6;B6) {€0} | =SI(C6=D6;"oui";"non") |
+> fonction COMMISSION(ventes;anciennete) = SI(ventes<=10000;ventes*3%;300+(ventes-10000)*5%)+SI(anciennete>=3;50;0)
+> \`\`\`
+> On teste les bords : exactement 10 000 €, exactement trois ans. La dernière ligne pose une vraie question à la gérante : verse-t-on 50 € à une personne qui n’a rien vendu ? L’informatique ne doit pas décider à sa place.
+
+## Cas 13. Le pressing Duvernay
+
+« Un client dépose un vêtement. Au comptoir, on l’examine. S’il n’y a pas de risque, il part à l’atelier. S’il y a un risque, on demande l’accord du client. S’il refuse, on lui rend le vêtement. S’il accepte, l’atelier le nettoie. Ensuite, le logiciel prévient le client que son vêtement est prêt. »
+
+?! Dessinez ce processus en BPMN.
+> \`\`\`processus
+> titre Nettoyer un vêtement
+> piscine Pressing Duvernay
+> couloir Comptoir
+> debut d 1 Vêtement déposé
+> humaine e 2 Examiner
+> ou x 3 Risque ?
+> humaine p 4/2 Demander l’accord
+> ou y 5/2 Accord ?
+> fin r 6/2 Vêtement rendu
+> couloir Atelier
+> manuelle n 6 Nettoyer
+> couloir Logiciel
+> service m 7 Prévenir le client
+> fin f 8 Vêtement prêt
+> d > e > x
+> x > n : non
+> x > p : oui
+> p > y
+> y > r : non
+> y > n : oui
+> n > m > f
+> \`\`\`
+> Deux fins, car l’histoire peut se terminer de deux façons. Chaque sortie d’un carrefour porte sa condition.
+
+## Cas 14. Le loueur de skis Avalanche
+
+Le matin, la file sort du magasin. Voici le trajet d’un client et la durée de chaque étape.
+
+\`\`\`processus
+titre Louer des skis, aujourd’hui
+piscine Avalanche
+couloir Vendeur
+debut d 1 Client arrivé
+manuelle a 2 Écrire la fiche, 4 min
+humaine b 3 Recopier au clavier, 5 min
+manuelle g 5 Imprimer deux fois, 3 min
+manuelle h 6 Régler les skis, 8 min
+fin f 7 Client équipé
+couloir Responsable
+humaine c 4 Contrôler la saisie, 6 min
+d > a > b > c > g > h > f
+\`\`\`
+
+?! 1. Calculez la durée totale. 2. Quelles étapes n’apportent rien au client ? 3. Dessinez un nouveau processus. 4. Calculez le gain, si la saisie par le client se fait la veille, chez lui, et si l’accueil dure 2 minutes.
+> 1. 4 + 5 + 6 + 3 + 8 = 26 minutes.
+> 2. La recopie, le contrôle de la recopie et l’impression. Le contrôle n’existe que parce que l’on recopie.
+> 3.
+> \`\`\`processus
+> titre Louer des skis, demain
+> participant Client
+> piscine Avalanche
+> couloir Logiciel
+> debut-message r 1 Formulaire reçu
+> service v 2 Contrôler la fiche
+> couloir Vendeur
+> attente-message w 3 Client arrivé
+> humaine a 4 Accueillir, 2 min
+> manuelle h 5 Régler les skis, 8 min
+> fin f 6 Client équipé
+> r > v > w > a > h > f
+> Client ~ r : fiche
+> Client ~ w : arrivée
+> \`\`\`
+> 4. Le client reste 10 minutes au lieu de 26 : 16 minutes de moins, soit plus de 60 %. À prévoir : une tablette au magasin pour les clients qui n’ont rien rempli, et une information claire sur l’usage des données.
+
+## Cas 15. La salle de sport Tonus
+
+Six habitudes : la fiche d’inscription demande la religion ; un certificat médical est photographié et rangé dans le téléphone personnel du coach ; les adresses des anciens adhérents sont gardées depuis 2009 ; une case « J’accepte de recevoir des publicités » est déjà cochée ; un adhérent qui demande ses données attend trois mois ; la liste des adhérents est vendue à un magasin.
+
+?! Jugez chaque habitude au regard du RGPD et corrigez-la.
+> | Habitude | Règle oubliée | Correction |
+> | La religion | Donnée sensible, inutile | Supprimer la question et les réponses |
+> | Le certificat dans un téléphone | Sécurité, donnée de santé | Un espace protégé, ou simplement noter « vu le… » |
+> | Les adresses de 2009 | Durée limitée | Fixer une durée, effacer ou rendre anonyme |
+> | La case cochée | Consentement par une action claire | Une case vide |
+> | Trois mois d’attente | Un mois en principe | Une adresse dédiée, une personne chargée de répondre |
+> | La vente de la liste | But précis, base légale, information | Arrêter ; à défaut, recueillir un vrai consentement avant toute transmission |
+
+## Cas 16. L’étude Hurel
+
+Une étude de notaires. Deux dangers inquiètent : un faux message qui modifie le compte bancaire d’une vente (probabilité 3, gravité 4) et une panne d’internet d’une journée (probabilité 3, gravité 2). Un troisième amuse tout le monde : la machine à café (probabilité 4, gravité 1).
+
+?! 1. Calculez les notes et classez. 2. Pour le premier risque, donnez la menace, la vulnérabilité, puis deux mesures : une humaine, une technique. 3. Que répondre à une clerc qui dit : « Nous avons un antivirus, nous sommes tranquilles » ?
+> 1. Faux message : 12. Panne : 6. Café : 4.
+> 2. **Menace** : un escroc qui imite une adresse. **Vulnérabilité** : un changement de compte accepté par simple courriel. **Mesure humaine** : rappeler la personne à un numéro déjà connu. **Mesure technique** : la double authentification sur les messageries, et un signal visible pour les messages venus de l’extérieur.
+> 3. « L’antivirus reconnaît des programmes dangereux. Ici, il n’y a aucun programme : seulement une phrase polie et un mauvais numéro de compte. Seule notre procédure peut l’arrêter. »
+
+## Cas 17. Les architectes Duval et Kim
+
+Leurs plans pèsent 400 Go. Du lundi au vendredi, 20 Go de fichiers nouveaux apparaissent chaque jour. Une copie complète a lieu le dimanche. Le serveur tombe en panne le vendredi à 10 heures. Les copies se font à 20 heures.
+
+?! 1. Quel volume copie-t-on du lundi au jeudi, en différentiel puis en incrémental ? 2. Quelles copies faut-il pour restaurer, dans chaque cas ? 3. Qu’a-t-on perdu ? 4. Le contrat d’un chantier de 900 000 € peut-il être signé avec une image de signature ?
+> 1. **Différentiel** : 20 + 40 + 60 + 80 = 200 Go. **Incrémental** : 20 × 4 = 80 Go.
+> 2. **Différentiel** : dimanche et jeudi. **Incrémental** : dimanche, puis lundi, mardi, mercredi et jeudi.
+> 3. Le travail du vendredi, de l’ouverture à 10 heures, et ce qui aurait été fait le jeudi après 20 heures.
+> 4. Il vaut mieux l’éviter : une image ne prouve ni l’identité, ni l’absence de modification. Pour cet enjeu, on choisit une signature avancée avec certificat, ou qualifiée.
+
+## Cas 18. Le collège des Tilleuls
+
+Soixante ordinateurs, remplacés tous les quatre ans, à 500 € pièce. L’intendante envisage six ans, avec un disque neuf à 45 € par poste. Dans ce cas, la fabrication d’un ordinateur émet 200 kg de CO₂. Un fournisseur propose aussi une IA qui note les copies des élèves.
+
+?! 1. Calculez l’économie annuelle, en euros et en CO₂. 2. Quel texte français encourage cette démarche ? 3. À quel niveau de risque se situe l’IA qui note les élèves, et que conseillez-vous ?
+> 1. Aujourd’hui : 60 ÷ 4 = 15 postes par an, soit 7 500 € et 3 000 kg. Demain : 60 ÷ 6 = 10 postes, soit 5 000 € et 2 000 kg. Les disques : 60 × 45 ÷ 6 = 450 € par an.
+> **Économie** : 7 500 − 5 000 − 450 = **2 050 € par an**, et **1 000 kg de CO₂** sur la fabrication, hors disques.
+> 2. La loi REEN de 2021, qui vise à réduire l’empreinte environnementale du numérique et à limiter le renouvellement des appareils.
+> 3. **Haut risque** : évaluer des élèves touche à leur avenir. Un enseignant doit garder la décision, et le fournisseur doit prouver sa conformité. Le conseil : utiliser l’IA pour proposer des exercices, pas pour noter.
+
+!retenir Dix-huit cas, les quatre parties du programme. Refaites dans trois jours ceux où vous avez hésité, sans relire le corrigé.
+
+# Vingt questions éclair | 5
+
+Vingt questions, vingt minutes. Bastien les a affichées au-dessus de la machine à café. Le café a refroidi plusieurs fois.
+
+? Un tableau de bord mensuel pour la direction relève surtout du…
++ Pilotage
+~ Traitement des opérations
+~ Contrôle d’accès
+> Il aide à décider. Il n’enregistre pas les opérations.
+
+? L’entreprise loue des machines virtuelles, installe son système et ses logiciels. C’est du…
++ IaaS
+~ SaaS
+~ PaaS
+> On loue l’infrastructure. Tout ce qui est au-dessus reste à sa charge.
+
+? Quel équipement relie le réseau de l’entreprise à internet ?
++ Le routeur
+~ Le commutateur
+~ L’imprimante
+> Le commutateur relie les machines entre elles, à l’intérieur.
+
+? Dans un appel à concurrence, qui rédige le cahier des charges ?
++ L’entreprise qui a le besoin
+~ Le prestataire choisi
+~ L’hébergeur
+> On décrit d’abord son besoin. Les prestataires répondent ensuite.
+
+? Que mesure un accord de niveau de service ?
++ La qualité promise par le prestataire
+~ Le nombre de salariés
+~ La vitesse de frappe
+> Une disponibilité, un délai de réparation, et souvent une pénalité.
+
+? Une table a la clé (numCommande, codeArticle) et une colonne « désignation ». Quelle forme normale n’est pas respectée ?
++ La deuxième
+~ La première
+~ Aucune
+> La désignation dépend seulement du code de l’article, donc d’une partie de la clé.
+
+? Où place-t-on la clé étrangère quand un client passe plusieurs commandes ?
++ Dans COMMANDE
+~ Dans CLIENT
+~ Dans les deux
+> Une commande n’a qu’un client. Le numéro du client voyage du côté « un ».
+
+? Que fait \`COUNT(dateRetour)\` ?
++ Il compte les dates remplies
+~ Il compte toutes les lignes
+~ Il additionne les dates
+> Les cases vides, NULL, sont ignorées. \`COUNT(*)\` compte toutes les lignes.
+
+? Quelle condition trouve les villes qui commencent par M ?
++ \`ville LIKE 'M%'\`
+~ \`ville = 'M%'\`
+~ \`ville LIKE '%M'\`
+> Avec le signe égal, on chercherait une ville nommée « M% ».
+
+? Une clé étrangère contient un numéro qui n’existe pas dans l’autre table. Quelle règle est violée ?
++ L’intégrité référentielle
+~ L’intégrité de domaine
+~ La confidentialité
+> La référence ne mène nulle part.
+
+? La formule \`=B2*$E$1\` est recopiée d’une ligne vers le bas. Elle devient…
++ \`=B3*$E$1\`
+~ \`=B3*$E$2\`
+~ \`=B2*$E$1\`
+> Seule la partie sans dollar bouge.
+
+? Que renvoie \`=RECHERCHEV("Tuba";A2:B9;2;FAUX)\` si « Tuba » n’existe pas ?
++ \`#N/A\`
+~ Zéro
+~ La ligne la plus proche
+> Avec FAUX, la recherche est exacte. Rien trouvé donne #N/A.
+
+? En VBA, quelle boucle choisir quand on connaît le nombre de tours ?
++ \`For … Next\`
+~ \`Do While … Loop\`
+~ \`If … End If\`
+> Do While convient quand on s’arrête à une condition.
+
+? Dans une fonction VBA nommée \`Remise\`, comment renvoyer le résultat ?
++ \`Remise = …\`
+~ \`MsgBox …\`
+~ \`End Remise\`
+> Le nom de la fonction reçoit la valeur.
+
+? En BPMN, quel carrefour fait partir tous les chemins en même temps ?
++ Le parallèle, marqué d’un +
+~ L’exclusif, marqué d’un X
+~ L’inclusif, marqué d’un O
+> Aucune condition sur ses sorties : tout part.
+
+? Quelle flèche peut passer d’une piscine à une autre ?
++ Le flux de message, en pointillés
+~ Le flux de séquence, en trait plein
+~ Aucune
+> Le trait plein reste dans sa piscine.
+
+? Deux salariés, l’un saisit les factures, l’autre les paie. Pourquoi ?
++ Pour séparer les tâches et limiter la fraude
+~ Pour aller plus vite
+~ Pour utiliser deux ordinateurs
+> Une personne seule pourrait créer une fausse facture et la payer.
+
+? Un fournisseur perd par erreur le fichier de vos clients. Qui prévient la CNIL ?
++ Votre entreprise, responsable de traitement
+~ Le fournisseur seul
+~ Les clients
+> Le sous-traitant vous prévient sans tarder. C’est vous qui notifiez.
+
+? Quelle signature électronique est présumée fiable ?
++ La signature qualifiée
+~ La signature simple
+~ L’image d’une signature
+> Les autres peuvent servir de preuve, mais il faut démontrer leur fiabilité.
+
+? Quel geste réduit le plus l’empreinte d’un parc informatique ?
++ Garder les appareils plus longtemps
+~ Supprimer les vieux courriels
+~ Changer de fond d’écran
+> La fabrication pèse le plus lourd dans l’empreinte.
+
+## Votre score
+
+| Bonnes réponses | Conseil |
+| 18 à 20 | Passez aux sujets complets |
+| 13 à 17 | Relisez les chapitres des questions manquées |
+| Moins de 13 | Reprenez les fiches des modules, puis revenez dans deux jours |
+
+!retenir Une question éclair manquée est une bonne nouvelle : elle vous dit exactement quoi relire, tant qu’il est encore temps.
+
+# Premier sujet complet : le cinéma Le Rialto, départ | 5
+
+Fermez la porte, posez le téléphone dans une autre pièce. Vous avez quatre heures, quatre dossiers et 20 points. Les deux premiers dossiers sont dans ce chapitre, les deux suivants dans le prochain.
+
+!scene [La situation]
+! Le Rialto est un cinéma de trois salles, dans une ville de 18 000 habitants. Il emploie neuf personnes. Sa directrice, Odile Marchal, vend encore les billets à la caisse, avec un logiciel installé en 2014 sur un ordinateur de l’accueil. Les clients réclament la réservation en ligne. Vous êtes en stage au cabinet qui tient les comptes du cinéma, et Mme Marchal vous demande de l’aide.
+
+## Dossier 1. Changer de billetterie. 4 points
+
+**Document 1. L’entretien avec la directrice.** « Notre logiciel ne reçoit plus de mises à jour depuis deux ans. Le vendredi soir, il ralentit, et la file va jusqu’à la boulangerie. Le fichier des ventes est recopié à la main dans un tableur chaque lundi, pour la comptabilité. Lors de l’orage de juin, nous avons perdu trois jours de ventes. Je n’ai pas d’informaticien, seulement mon neveu, et il part à Lisbonne. »
+
+**Document 2. L’offre Strapontin.** Billetterie en ligne et à la caisse, en SaaS. 260 € par mois, mise en service de 900 €. Sauvegarde quotidienne chez l’hébergeur, en France. Disponibilité promise de 99,5 % par mois. Export des ventes vers le logiciel comptable. En fin de contrat : « Les données peuvent être restituées sur demande. »
+
+?! **Travail à faire.** **1.** Relevez trois faiblesses du système actuel et leur conséquence. (1,5 point) **2.** Expliquez ce qu’est le SaaS et donnez deux avantages et une limite pour le Rialto. (1,5 point) **3.** Quelle clause du contrat faut-il préciser, et pourquoi ? (1 point)
+> **1.** Le logiciel n’est plus mis à jour : ses failles restent ouvertes, un pirate peut les utiliser. Les ventes sont recopiées à la main : perte de temps et erreurs dans les comptes. Il n’y a pas de vraie sauvegarde : trois jours de ventes ont disparu en juin. On pouvait aussi citer la lenteur du vendredi, ou la dépendance à une seule personne.
+> **2.** Avec le SaaS, l’éditeur héberge le logiciel, et le cinéma l’utilise par internet en échange d’un abonnement.
+> **Avantages.** Mme Marchal n’a pas d’informaticien : les mises à jour et les sauvegardes sont faites par l’éditeur. Les ventes en ligne réduisent la file du vendredi.
+> **Limite.** Sans internet, plus de billets. Il faut une connexion de secours et une procédure sur papier.
+> **3.** La **réversibilité** : « sur demande » ne dit ni dans quel format, ni dans quel délai, ni à quel prix. Le cinéma pourrait rester prisonnier de Strapontin. On écrira par exemple : « dans un format ouvert, sous quinze jours, sans frais ».
+> On pouvait aussi discuter la disponibilité. 99,5 % d’un mois de 720 heures laissent 3 heures et 36 minutes d’arrêt : un vendredi soir, ce serait une catastrophe.
+
+## Dossier 2. La base des séances. 7 points
+
+Strapontin fournit l’extrait suivant de son schéma relationnel.
+
+\`\`\`schema
+titre La base du Rialto
+FILM (_idFilm, titre, genre, duree)
+SALLE (_idSalle, nomSalle, places)
+SEANCE (_idSeance, dateSeance, heure, #idFilm > FILM, #idSalle > SALLE)
+ABONNE (_idAbonne, nom, courriel, dateFin)
+BILLET (_idBillet, prix, canal, #idSeance > SEANCE, #idAbonne > ABONNE)
+\`\`\`
+
+La colonne \`canal\` vaut « Caisse » ou « Internet ». La colonne \`idAbonne\` est vide si le spectateur n’est pas abonné. La durée est en minutes.
+
+%base
+CREATE TABLE FILM (idFilm INTEGER PRIMARY KEY, titre TEXT NOT NULL, genre TEXT, duree INTEGER);
+CREATE TABLE SALLE (idSalle INTEGER PRIMARY KEY, nomSalle TEXT, places INTEGER);
+CREATE TABLE SEANCE (idSeance INTEGER PRIMARY KEY, dateSeance TEXT, heure TEXT, idFilm INTEGER REFERENCES FILM(idFilm), idSalle INTEGER REFERENCES SALLE(idSalle));
+CREATE TABLE ABONNE (idAbonne INTEGER PRIMARY KEY, nom TEXT, courriel TEXT, dateFin TEXT);
+CREATE TABLE BILLET (idBillet INTEGER PRIMARY KEY, prix REAL, canal TEXT, idSeance INTEGER NOT NULL REFERENCES SEANCE(idSeance), idAbonne INTEGER REFERENCES ABONNE(idAbonne));
+INSERT INTO FILM VALUES (1, 'La Nuit des lampadaires', 'Policier', 118), (2, 'Mamie fait du cross', 'Comédie', 94), (3, 'Le Phare', 'Drame', 132), (4, 'Trois hérissons', 'Animation', 78);
+INSERT INTO SALLE VALUES (1, 'Lumière', 180), (2, 'Tati', 90), (3, 'Varda', 60);
+INSERT INTO SEANCE VALUES (1, '2027-05-14', '20:30', 1, 1), (2, '2027-05-14', '20:45', 2, 2), (3, '2027-05-15', '14:00', 4, 1), (4, '2027-05-15', '20:30', 1, 1), (5, '2027-05-15', '21:00', 3, 3), (6, '2027-05-16', '16:00', 2, 2);
+INSERT INTO ABONNE VALUES (1, 'Colas', 'colas@exemple.example', '2027-12-31'), (2, 'Danesi', NULL, '2027-06-30'), (3, 'Ngo', 'ngo@exemple.example', '2027-04-30'), (4, 'Weber', 'weber@exemple.example', '2028-02-28');
+INSERT INTO BILLET VALUES (1, 9, 'Internet', 1, NULL), (2, 6, 'Internet', 1, 1), (3, 9, 'Caisse', 1, NULL), (4, 9, 'Caisse', 2, NULL), (5, 6, 'Internet', 2, 2), (6, 5, 'Caisse', 3, NULL), (7, 5, 'Caisse', 3, NULL), (8, 5, 'Internet', 3, NULL), (9, 9, 'Internet', 4, NULL), (10, 6, 'Internet', 4, 1), (11, 9, 'Caisse', 4, NULL), (12, 6, 'Internet', 6, 4), (13, 9, 'Caisse', 6, NULL);
+%fin
+
+**Document 3.** Mme Marchal veut annuler la première séance. Elle lance cette requête, à étudier à la question 4.
+
+\`\`\`sql
+-- ERREUR
+DELETE FROM SEANCE
+WHERE idSeance = 1;
+\`\`\`
+
+?! **Travail à faire.** **1.** Une séance peut-elle projeter deux films ? Un film peut-il passer dans deux salles ? Justifiez avec le schéma. (1 point) **2.** Le cinéma veut enregistrer les langues dans lesquelles chaque film est disponible. Modifiez le schéma. (1 point) **3.** Écrivez les requêtes. (4 points) **A.** Les films de moins de deux heures, du plus court au plus long. **B.** Les séances du 15 mai 2027, avec l’heure, le titre et la salle. **C.** La recette de chaque film. **D.** Les séances sans aucun billet vendu. **E.** Les abonnés qui ont acheté au moins deux billets. **4.** Que se passe-t-il avec la requête du document 3, et pourquoi ? (1 point)
+> **1.** Non : \`idFilm\` est une clé étrangère dans SEANCE, donc une séance a un seul film. Oui : un film a plusieurs séances, et chacune a sa salle.
+> **2.** Un film a plusieurs langues, une langue concerne plusieurs films. Il faut une table de liaison.
+> \`\`\`schema
+> titre Les langues des films
+> LANGUE (_idLangue, nomLangue)
+> PROPOSER (_#idFilm > FILM, _#idLangue > LANGUE)
+> ailleurs FILM
+> \`\`\`
+> **3. A.**
+> \`\`\`sql
+> SELECT titre, duree
+> FROM FILM
+> WHERE duree < 120
+> ORDER BY duree;
+> \`\`\`
+> | titre | duree |
+> | Trois hérissons | 78 |
+> | Mamie fait du cross | 94 |
+> | La Nuit des lampadaires | 118 |
+> **B.**
+> \`\`\`sql
+> SELECT S.heure, F.titre, SA.nomSalle
+> FROM SEANCE S
+> INNER JOIN FILM F ON S.idFilm = F.idFilm
+> INNER JOIN SALLE SA ON S.idSalle = SA.idSalle
+> WHERE S.dateSeance = '2027-05-15';
+> \`\`\`
+> | heure | titre | nomSalle |
+> | 14:00 | Trois hérissons | Lumière |
+> | 20:30 | La Nuit des lampadaires | Lumière |
+> | 21:00 | Le Phare | Varda |
+> **C.**
+> \`\`\`sql
+> SELECT F.titre, SUM(B.prix) AS recette
+> FROM FILM F
+> INNER JOIN SEANCE S ON F.idFilm = S.idFilm
+> INNER JOIN BILLET B ON S.idSeance = B.idSeance
+> GROUP BY F.idFilm, F.titre;
+> \`\`\`
+> | titre | recette |
+> | La Nuit des lampadaires | 48 |
+> | Mamie fait du cross | 30 |
+> | Trois hérissons | 15 |
+> **D.**
+> \`\`\`sql
+> SELECT S.idSeance, S.dateSeance, S.heure
+> FROM SEANCE S
+> LEFT JOIN BILLET B ON S.idSeance = B.idSeance
+> WHERE B.idBillet IS NULL;
+> \`\`\`
+> | idSeance | dateSeance | heure |
+> | 5 | 2027-05-15 | 21:00 |
+> **E.**
+> \`\`\`sql
+> SELECT A.nom, COUNT(*) AS billets
+> FROM ABONNE A
+> INNER JOIN BILLET B ON A.idAbonne = B.idAbonne
+> GROUP BY A.idAbonne, A.nom
+> HAVING COUNT(*) >= 2;
+> \`\`\`
+> | nom | billets |
+> | Colas | 2 |
+> **4.** La base refuse. La séance 1 a déjà des billets : les supprimer la laisserait sans parent. C’est l’**intégrité référentielle**. Il faudrait d’abord rembourser et supprimer les billets, ou mieux : ajouter une colonne « annulée » pour garder l’histoire.
+
+? Dans la requête C, le film « Le Phare » n’apparaît pas. Pourquoi ?
++ Aucun billet n’a été vendu pour lui
+~ Son titre est trop court
+~ Il dure plus de deux heures
+> La jointure interne ne garde que les films qui ont des billets. Avec deux LEFT JOIN, il apparaîtrait avec une recette vide.
+
+!retenir Dossier 1 : le fait, la notion, la conséquence. Dossier 2 : une jointure par lien, et un groupe par question « de chaque ».
+
+# Le Rialto, arrivée | 5
+
+Vous avez une heure et cinquante minutes devant vous, si tout va bien. Étirez-vous. Le dossier 3 demande de la précision, le dossier 4 du bon sens.
+
+## Dossier 3. Le tableau de bord du vendredi. 5 points
+
+Chaque séance est analysée dans un tableur. Le cinéma verse au distributeur du film 48 % de la recette hors taxes. Dans ce sujet, le prix hors taxes est le prix du billet divisé par 1,055. Une séance est « à revoir » si le taux de remplissage est inférieur à 30 % **ou** si la part du cinéma est inférieure à 200 €.
+
+**Document 4.** Voici les données de quatre séances : Lumière, 180 places, 126 billets, recette de 1 008 € ; Tati, 90 places, 24 billets, recette de 186 € ; Varda, 60 places, 45 billets, recette de 351 € ; Lumière, 180 places, 45 billets, recette de 392 €.
+
+?! **Travail à faire.** **1.** Construisez la feuille : le taux de remplissage, la recette hors taxes, la part du cinéma, l’avis. Les paramètres sont à part. (2,5 points) **2.** Écrivez la formule qui compte les séances à revoir et celle qui donne la recette totale de la salle Lumière. (1 point) **3.** Écrivez une fonction VBA \`Avis\` qui reçoit le taux et la part du cinéma, et qui renvoie « À revoir » ou « Correct ». (1,5 point)
+> **1 et 2.**
+> \`\`\`feuille
+> titre Le tableau de bord du Rialto
+> --- Seances
+> | Salle | Places | Billets | Recette TTC | Taux | Recette HT | Part du cinéma | Avis |
+> | Lumière | 180 | 126 | 1008 {€} | =C2/B2 {%0} | =D2/Regles!$B$1 {€2} | =F2*(1-Regles!$B$2) {€2} | =SI(OU(E2<Regles!$B$3;G2<Regles!$B$4);"À revoir";"Correct") |
+> | Tati | 90 | 24 | 186 {€} | =C3/B3 {%0} | =D3/Regles!$B$1 {€2} | =F3*(1-Regles!$B$2) {€2} | =SI(OU(E3<Regles!$B$3;G3<Regles!$B$4);"À revoir";"Correct") |
+> | Varda | 60 | 45 | 351 {€} | =C4/B4 {%0} | =D4/Regles!$B$1 {€2} | =F4*(1-Regles!$B$2) {€2} | =SI(OU(E4<Regles!$B$3;G4<Regles!$B$4);"À revoir";"Correct") |
+> | Lumière | 180 | 45 | 392 {€} | =C5/B5 {%0} | =D5/Regles!$B$1 {€2} | =F5*(1-Regles!$B$2) {€2} | =SI(OU(E5<Regles!$B$3;G5<Regles!$B$4);"À revoir";"Correct") |
+> | | | | | | | Séances à revoir | =NB.SI(H2:H5;"À revoir") |
+> | | | | | | | Recette de Lumière | =SOMME.SI(A2:A5;"Lumière";D2:D5) {€} |
+> --- Regles
+> | Diviseur pour le hors taxes | 1,055 |
+> | Part du distributeur | 48% {%0} |
+> | Taux minimum | 30% {%0} |
+> | Part minimum du cinéma | 200 {€} |
+> \`\`\`
+> **3.**
+> \`\`\`vba
+> Function Avis(taux As Double, part As Double) As String
+>     If taux < 0.3 Or part < 200 Then
+>         Avis = "À revoir"
+>     Else
+>         Avis = "Correct"
+>     End If
+> End Function
+> \`\`\`
+> La salle Varda est remplie aux trois quarts, mais elle est petite : sa part n’atteint pas 200 €. L’outil la signale, et pourtant personne ne voudrait arrêter une séance pleine. Un indicateur aide à réfléchir. Il ne réfléchit pas.
+
+## Dossier 4. Réserver, protéger. 4 points
+
+**Document 5.** « Le client choisit une séance sur le site. Le logiciel contrôle les places. S’il n’y en a plus, il propose une autre séance et la demande s’arrête. S’il en reste, le logiciel demande le paiement. Quand le paiement est reçu, il envoie le billet. »
+
+**Document 6.** Le formulaire prévu demande : le nom, le courriel, le téléphone, la date de naissance, la profession, et « Êtes-vous en situation de handicap ? ». Une phrase indique : « En validant, vous acceptez tout. »
+
+?! **Travail à faire.** **1.** Dessinez le processus de réservation. (2 points) **2.** Critiquez le formulaire au regard du RGPD et proposez une version correcte. (2 points)
+> **1.**
+> \`\`\`processus
+> titre Réserver une place
+> participant Client
+> piscine Le Rialto
+> couloir Billetterie en ligne
+> debut-message d 1 Séance choisie
+> service c 2 Contrôler les places
+> ou x 3 Place libre ?
+> service p 4 Demander le paiement
+> attente-message a 5 Paiement reçu
+> envoi e 6 Envoyer le billet
+> fin f 7 Billet envoyé
+> service r 4/2 Proposer une autre séance
+> fin g 5/2 Demande close
+> d > c > x
+> x > p : oui
+> x > r : non
+> p > a > e > f
+> r > g
+> Client ~ d : choix
+> Client ~ a : paiement
+> e ~ Client : billet
+> \`\`\`
+> **2.** Le courriel est utile : il sert à envoyer le billet. Le nom peut l’être. Le téléphone n’est pas nécessaire. La date de naissance ne l’est que pour un tarif réduit : une case « moins de 14 ans », vérifiée à l’entrée, suffit. La profession est inutile. La question sur le handicap touche à la **santé**, donnée sensible : on la remplace par « Souhaitez-vous une place accessible en fauteuil ? », car ce besoin est lié au service.
+> « Vous acceptez tout » n’est pas un consentement valable : il doit être précis et libre. Pour la réservation, la base légale est le contrat. Pour la lettre du cinéma, une case vide, séparée. Et le formulaire doit informer : qui utilise les données, pourquoi, combien de temps, et comment exercer ses droits.
+
+## Votre note
+
+| Dossier | Points | Votre note |
+| 1. Changer de billetterie | 4 | … |
+| 2. La base des séances | 7 | … |
+| 3. Le tableau de bord | 5 | … |
+| 4. Réserver, protéger | 4 | … |
+
+Comptez sévèrement : une virgule oubliée dans une requête coûte un quart de point, une jointure manquante la moitié de la question.
+
+? Pourquoi une séance de la salle Varda est-elle « à revoir » alors qu’elle est remplie à 75 % ?
++ La part du cinéma est inférieure à 200 €
+~ Le taux est inférieur à 30 %
+~ La formule est fausse
+> La règle contient un OU : une seule condition suffit. L’analyse consiste à dire si la règle a du sens.
+
+!retenir Les formules donnent des signaux, les schémas donnent des chemins. Les points d’analyse vont à ceux qui disent ce que l’on en fait.
+
+# Second sujet : les Pépinières Loriot, départ | 5
+
+Attendez au moins trois jours après le premier. Même règle : quatre heures, sans calculatrice, sans livre. Cinq dossiers cette fois.
+
+!scene [La situation]
+! Les Pépinières Loriot cultivent et vendent des arbres. Elles emploient 26 personnes sur deux sites : les serres, à la campagne, et le magasin, en ville. Le directeur, Gaspard Loriot, a repris l’affaire de sa mère, avec ses carnets. L’an dernier, 140 pommiers ont été vendus deux fois. Il vous confie une mission de conseil.
+
+## Dossier 1. L’état des lieux. 3 points
+
+**Document 1. Les observations du premier jour.** Le stock des serres est tenu sur un carnet. Le magasin utilise un tableur, mis à jour le vendredi. La comptabilité a son propre logiciel. Les trois ne contiennent jamais les mêmes nombres. Le mot de passe du tableur est « pommier » ; il est connu des 26 salariés. Marion, chef de culture, sait lire les carnets ; elle part à la retraite dans un an.
+
+?! **Travail à faire.** **1.** Expliquez pourquoi 140 pommiers ont pu être vendus deux fois. (1 point) **2.** Comparez deux solutions : relier les trois outils existants, ou installer un PGI. (1 point) **3.** Relevez un risque humain et proposez une mesure. (1 point)
+> **1.** La même information, le stock, existe en trois endroits. Aucun n’est à jour en même temps que les autres. Le magasin a vendu le mardi des arbres que les serres avaient déjà promis : le tableur ne le saurait que le vendredi. L’information manquait d’actualité et de cohérence.
+> **2.** **Relier** les outils, par des échanges automatiques, coûte moins cher et change peu les habitudes. Mais le carnet n’a pas de prise, et chaque lien devra être entretenu. **Un PGI** repose sur une base unique : une vente au magasin baisse aussitôt le stock des serres. Il demande plus d’argent, une formation et une remise à plat des habitudes. Avec trois outils dont un carnet, je conseille un PGI simple, en abonnement, installé en deux étapes : les stocks, puis la comptabilité.
+> **3.** Marion est la seule à savoir lire les carnets. Son départ ferait perdre l’histoire des cultures. Mesure : saisir les fiches avec elle dès maintenant, deux heures par semaine, et former une seconde personne.
+
+## Dossier 2. Une base pour les arbres. 6 points
+
+**Document 2.** Un arbre appartient à une **variété** : un code, un nom, une hauteur adulte. Une variété est cultivée dans un ou plusieurs **carrés** de la pépinière ; on note le nombre d’arbres disponibles de chaque variété dans chaque carré. Un carré a un numéro et un type de sol. Un **client** passe des **commandes**, datées. Chaque commande porte sur une ou plusieurs variétés, avec une quantité et un prix de vente convenu.
+
+?! **Travail à faire.** **1.** Établissez le schéma relationnel. (3 points)
+> \`\`\`schema
+> titre Les Pépinières Loriot
+> VARIETE (_codeVariete, nomVariete, hauteur)
+> CARRE (_numCarre, typeSol)
+> CULTIVER (_#codeVariete > VARIETE, _#numCarre > CARRE, disponibles)
+> CLIENT (_numClient, nomClient, ville)
+> COMMANDE (_numCommande, dateCommande, #numClient > CLIENT)
+> CONTENIR (_#numCommande > COMMANDE, _#codeVariete > VARIETE, quantite, prixConvenu)
+> \`\`\`
+> \`disponibles\` dépend de la variété **et** du carré. \`prixConvenu\` dépend de la commande **et** de la variété : le prix d’un client fidèle n’est pas celui du catalogue. Ces deux colonnes vont dans les tables de liaison.
+
+Pour la suite, la base contient déjà quelques données. Dans le livre en ligne, le bouton « Essayer » permet de les explorer.
+
+%base
+CREATE TABLE VARIETE (codeVariete TEXT PRIMARY KEY, nomVariete TEXT NOT NULL, hauteur REAL);
+CREATE TABLE CARRE (numCarre INTEGER PRIMARY KEY, typeSol TEXT);
+CREATE TABLE CULTIVER (codeVariete TEXT REFERENCES VARIETE(codeVariete), numCarre INTEGER REFERENCES CARRE(numCarre), disponibles INTEGER, PRIMARY KEY (codeVariete, numCarre));
+CREATE TABLE CLIENT (numClient INTEGER PRIMARY KEY, nomClient TEXT NOT NULL, ville TEXT);
+CREATE TABLE COMMANDE (numCommande INTEGER PRIMARY KEY, dateCommande TEXT, numClient INTEGER NOT NULL REFERENCES CLIENT(numClient));
+CREATE TABLE CONTENIR (numCommande INTEGER REFERENCES COMMANDE(numCommande), codeVariete TEXT REFERENCES VARIETE(codeVariete), quantite INTEGER, prixConvenu REAL, PRIMARY KEY (numCommande, codeVariete));
+INSERT INTO VARIETE VALUES ('POM', 'Pommier', 5), ('CER', 'Cerisier', 8), ('NOI', 'Noisetier', 4), ('TIL', 'Tilleul', 20), ('ERA', 'Érable', 12);
+INSERT INTO CARRE VALUES (1, 'Argileux'), (2, 'Sableux'), (3, 'Calcaire');
+INSERT INTO CULTIVER VALUES ('POM', 1, 120), ('POM', 2, 80), ('CER', 1, 60), ('NOI', 2, 150), ('NOI', 3, 40), ('TIL', 3, 25), ('ERA', 1, 30);
+INSERT INTO CLIENT VALUES (1, 'Ville de Morez', 'Morez'), (2, 'Jardins Pascale', 'Dole'), (3, 'Domaine Aubin', 'Arbois'), (4, 'Lycée agricole', 'Dole');
+INSERT INTO COMMANDE VALUES (10, '2027-01-18', 1), (11, '2027-02-04', 2), (12, '2027-02-19', 1), (13, '2027-03-02', 3);
+INSERT INTO CONTENIR VALUES (10, 'TIL', 12, 60), (10, 'ERA', 5, 48), (11, 'POM', 40, 18), (11, 'NOI', 60, 9), (12, 'CER', 20, 22), (13, 'POM', 90, 17);
+%fin
+
+?! **Travail à faire, suite.** **2.** Écrivez les requêtes. (3 points) **A.** Le nombre total d’arbres disponibles de chaque variété. **B.** Les clients qui n’ont rien commandé. **C.** Le chiffre d’affaires de février 2027. **D.** Les variétés dont le stock total est inférieur au stock moyen des variétés du carré 1. **E.** Enregistrez la vente de 10 noisetiers prélevés dans le carré 3.
+> **A.**
+> \`\`\`sql
+> SELECT V.nomVariete, SUM(CU.disponibles) AS stock
+> FROM VARIETE V
+> INNER JOIN CULTIVER CU ON V.codeVariete = CU.codeVariete
+> GROUP BY V.codeVariete, V.nomVariete;
+> \`\`\`
+> | nomVariete | stock |
+> | Cerisier | 60 |
+> | Érable | 30 |
+> | Noisetier | 190 |
+> | Pommier | 200 |
+> | Tilleul | 25 |
+> **B.**
+> \`\`\`sql
+> SELECT C.nomClient
+> FROM CLIENT C
+> LEFT JOIN COMMANDE CO ON C.numClient = CO.numClient
+> WHERE CO.numCommande IS NULL;
+> \`\`\`
+> | nomClient |
+> | Lycée agricole |
+> **C.**
+> \`\`\`sql
+> SELECT SUM(CT.quantite * CT.prixConvenu) AS chiffreAffaires
+> FROM COMMANDE CO
+> INNER JOIN CONTENIR CT ON CO.numCommande = CT.numCommande
+> WHERE CO.dateCommande BETWEEN '2027-02-01' AND '2027-02-28';
+> \`\`\`
+> | chiffreAffaires |
+> | 1700 |
+> **D.** Le stock moyen des variétés du carré 1 est de 70 arbres.
+> \`\`\`sql
+> SELECT codeVariete, SUM(disponibles) AS stock
+> FROM CULTIVER
+> GROUP BY codeVariete
+> HAVING SUM(disponibles) < (SELECT AVG(disponibles)
+>                            FROM CULTIVER
+>                            WHERE numCarre = 1);
+> \`\`\`
+> | codeVariete | stock |
+> | CER | 60 |
+> | ERA | 30 |
+> | TIL | 25 |
+> **E.**
+> \`\`\`sql
+> UPDATE CULTIVER
+> SET disponibles = disponibles - 10
+> WHERE codeVariete = 'NOI' AND numCarre = 3;
+> \`\`\`
+> | codeVariete | numCarre | disponibles |
+> | POM | 1 | 120 |
+> | POM | 2 | 80 |
+> | CER | 1 | 60 |
+> | NOI | 2 | 150 |
+> | NOI | 3 | 30 |
+> | TIL | 3 | 25 |
+> | ERA | 1 | 30 |
+> Sans la condition sur le carré, les deux carrés de noisetiers baisseraient de dix.
+
+? Dans la base, où lit-on le prix payé par un client pour une variété ?
++ Dans CONTENIR
+~ Dans VARIETE
+~ Dans CLIENT
+> Il dépend de la commande et de la variété. Il appartient donc à la table de liaison.
+
+!retenir On lit le texte mot à mot : chaque nom devient une table, chaque « un ou plusieurs » devient un lien.
+
+# Les Pépinières Loriot, arrivée | 5
+
+Trois dossiers, onze points. C’est ici que l’on gagne une épreuve : beaucoup de candidats n’y arrivent jamais, faute de temps.
+
+## Dossier 3. Le devis de plantation. 5 points
+
+**Document 3.** Un devis comprend des arbres et une plantation. Le magasin applique une remise selon la **quantité totale** d’arbres : 0 % jusqu’à 19 arbres, 5 % de 20 à 49, 10 % de 50 à 99, 15 % à partir de 100. La plantation coûte 12 € par arbre. Elle est offerte si le montant des arbres après remise dépasse 1 500 €. Le client indique « oui » s’il veut la plantation.
+
+?! **Travail à faire.** **1.** Donnez la feuille du devis d’un client qui commande 30 pommiers à 18 €, 40 noisetiers à 9 € et 10 cerisiers à 22 €, avec la plantation. (3 points) **2.** Le prix d’une variété doit se remplir tout seul à partir de son nom. Quelle formule, et pourquoi ce dernier argument ? (1 point) **3.** Donnez trois devis d’essai qui vérifient les règles aux bords. (1 point)
+> **1.**
+> \`\`\`feuille
+> titre Le devis de plantation
+> --- Devis
+> | Variété | Quantité | Prix | Montant |
+> | Pommier | 30 | =RECHERCHEV(A2;Tarif!$A$2:$B$4;2;FAUX) {€} | =B2*C2 {€} |
+> | Noisetier | 40 | =RECHERCHEV(A3;Tarif!$A$2:$B$4;2;FAUX) {€} | =B3*C3 {€} |
+> | Cerisier | 10 | =RECHERCHEV(A4;Tarif!$A$2:$B$4;2;FAUX) {€} | =B4*C4 {€} |
+> | Total des arbres | =SOMME(B2:B4) | | =SOMME(D2:D4) {€} |
+> | Remise | | =RECHERCHEV(B5;Tarif!$D$2:$E$5;2;VRAI) {%0} | =D5*C6 {€} |
+> | Net des arbres | | | =D5-D6 {€} |
+> | Plantation ? | oui | | =SI(B8="oui";SI(D7>Tarif!$B$7;0;B5*Tarif!$B$6);0) {€} |
+> | Total du devis | | | =D7+D8 {€} |
+> --- Tarif
+> | Variété | Prix | | À partir de | Remise |
+> | Pommier | 18 {€} | | 0 | 0% {%0} |
+> | Noisetier | 9 {€} | | 20 | 5% {%0} |
+> | Cerisier | 22 {€} | | 50 | 10% {%0} |
+> | | | | 100 | 15% {%0} |
+> | Plantation, par arbre | 12 {€} | | | |
+> | Offerte au-dessus de | 1500 {€} | | | |
+> \`\`\`
+> **2.** \`=RECHERCHEV(A2;Tarif!$A$2:$B$4;2;FAUX)\`. On cherche un nom **exact** : l’argument est FAUX. Pour la remise, on cherche une **tranche** : l’argument est VRAI. Les deux se trouvent dans la même feuille, et c’est voulu.
+> **3.** 19 puis 20 arbres : la remise passe de 0 à 5 %. Un net de 1 500 € exactement : la plantation reste payante, car il faut **dépasser** 1 500 €. Un client qui répond « non » : la plantation vaut zéro, quel que soit le montant.
+
+## Dossier 4. Protéger les serres et les données. 3 points
+
+**Document 4.** Le PGI sera accessible aux serres et au magasin. Le directeur propose de garder le mot de passe « pommier », « puisque tout le monde le connaît ». Les commandes de plus de 5 000 € seront signées à distance avec les mairies.
+
+?! **Travail à faire.** **1.** Donnez deux raisons de refuser ce mot de passe et proposez une règle. (1 point) **2.** Dressez une matrice des droits pour trois profils : le magasin, les serres, la comptabilité. (1 point) **3.** Quel niveau de signature conseillez-vous pour les mairies ? (1 point)
+> **1.** Il se devine en une seconde, dans une pépinière. Et comme il est partagé, aucune action n’est imputable à une personne. Règle : un compte par salarié, une phrase d’au moins sept mots, et un second facteur pour les accès à distance.
+> **2.**
+> | | Stocks | Commandes | Clients | Comptes |
+> | Magasin | Lire | Créer, modifier | Créer, modifier | Aucun |
+> | Serres | Créer, modifier | Lire | Aucun | Aucun |
+> | Comptabilité | Lire | Lire | Lire | Créer, modifier |
+> Chacun voit ce dont il a besoin, rien de plus. Celui qui enregistre une vente n’enregistre pas son paiement.
+> **3.** Une signature **avancée**, avec un certificat : l’enjeu est réel, et le signataire doit être identifié. Si la mairie ou la règle de l’achat public impose un niveau, c’est celui-là que l’on suit. Une image de signature serait refusée.
+
+## Dossier 5. Des arbres et des octets. 3 points
+
+**Document 5.** Pour aller avec son image verte, M. Loriot veut remplacer d’un coup ses 14 ordinateurs, tous âgés de trois ans, et afficher sur son site : « Pépinière 100 % numérique, zéro impact. »
+
+?! **Travail à faire.** Rédigez une note à M. Loriot : dites ce que vous pensez du remplacement et de la phrase, puis proposez trois actions avec un indicateur chacune. (3 points)
+> **De :** le collaborateur en mission. **À :** M. Loriot. **Objet :** nos ordinateurs et notre communication.
+> « Je vous conseille de garder les 14 ordinateurs et de retirer la phrase “zéro impact”.
+> Un ordinateur pèse surtout sur l’environnement au moment de sa fabrication. Remplacer des appareils de trois ans qui fonctionnent ajouterait un impact au lieu d’en enlever un, et ferait sortir de l’argent dont le PGI a besoin.
+> La phrase est fausse : tout service numérique consomme de l’électricité et des matières. Un client attentif, ou un concurrent, pourrait la contester. Elle abîmerait une réputation que les arbres, eux, méritent.
+> Je propose trois actions. Garder les postes au moins six ans, en réparant d’abord : on suivra l’âge moyen du parc. Éteindre les écrans et les postes la nuit : on suivra l’électricité du magasin. Alléger les photos du site : on suivra le poids de la page d’accueil.
+> Je n’ai pas mesuré ces effets chez vous. Un relevé de trois mois donnerait des nombres que nous pourrions publier honnêtement. »
+
+? Quel argument détruit la phrase « zéro impact » ?
++ Fabriquer et utiliser un appareil consomme toujours des ressources
+~ Les arbres poussent lentement
+~ Le site a été créé avant le PGI
+> Le « zéro » est presque toujours faux. Dites ce que vous avez réduit, et comment vous l’avez mesuré.
+
+## Votre note
+
+| Dossier | Points | Votre note |
+| 1. L’état des lieux | 3 | … |
+| 2. Une base pour les arbres | 6 | … |
+| 3. Le devis de plantation | 5 | … |
+| 4. Protéger | 3 | … |
+| 5. Des arbres et des octets | 3 | … |
+
+!retenir Trois petits dossiers à la fin valent plus qu’un grand au début. Gardez-leur toujours une heure et demie.
+
+# Le carnet de l’informaticien | 5
+
+Tout ce que l’on copie à la main, une dernière fois. Yasmine appelle cela « la recette de grand-mère » : on connaît le plat par cœur, mais on garde la feuille sur le frigo.
+
+## SQL, dans l’ordre
+
+Cette requête s’essaie, une dernière fois, sur la base de la Maison Valmont.
+
+%base
+CREATE TABLE BOUTIQUE (idBoutique INTEGER PRIMARY KEY, ville TEXT NOT NULL);
+CREATE TABLE FAMILLE (idFamille INTEGER PRIMARY KEY, nom TEXT NOT NULL);
+CREATE TABLE INSTRUMENT (idInstrument INTEGER PRIMARY KEY, libelle TEXT NOT NULL, valeur REAL, loyer REAL, idFamille INTEGER NOT NULL REFERENCES FAMILLE(idFamille), idBoutique INTEGER NOT NULL REFERENCES BOUTIQUE(idBoutique));
+CREATE TABLE CLIENT (idClient INTEGER PRIMARY KEY, nom TEXT NOT NULL, type TEXT, ville TEXT, courriel TEXT);
+CREATE TABLE CONTRAT (idContrat INTEGER PRIMARY KEY, dateDebut TEXT NOT NULL, dateFin TEXT, idClient INTEGER NOT NULL REFERENCES CLIENT(idClient));
+CREATE TABLE LOUER (idContrat INTEGER REFERENCES CONTRAT(idContrat), idInstrument INTEGER REFERENCES INSTRUMENT(idInstrument), mois INTEGER, PRIMARY KEY (idContrat, idInstrument));
+CREATE TABLE LUTHIER (idLuthier INTEGER PRIMARY KEY, nom TEXT NOT NULL);
+CREATE TABLE REPARATION (idReparation INTEGER PRIMARY KEY, dateEntree TEXT NOT NULL, dateRetour TEXT, motif TEXT, cout REAL, idInstrument INTEGER NOT NULL REFERENCES INSTRUMENT(idInstrument), idLuthier INTEGER NOT NULL REFERENCES LUTHIER(idLuthier));
+INSERT INTO BOUTIQUE VALUES (1, 'Mirecourt'), (2, 'Nancy'), (3, 'Épinal'), (4, 'Metz');
+INSERT INTO FAMILLE VALUES (1, 'Cordes'), (2, 'Vents'), (3, 'Claviers'), (4, 'Percussions');
+INSERT INTO INSTRUMENT VALUES (1, 'Violon 4/4', 900, 22, 1, 1), (2, 'Violon 1/2', 450, 16, 1, 1), (3, 'Alto', 1100, 26, 1, 2), (4, 'Violoncelle 4/4', 2400, 45, 1, 1), (5, 'Violoncelle 3/4', 1900, 38, 1, 2), (6, 'Contrebasse', 5200, 80, 1, 1), (7, 'Flûte traversière', 780, 20, 2, 2), (8, 'Clarinette', 950, 24, 2, 2), (9, 'Hautbois', 2100, 42, 2, 3), (10, 'Trompette', 620, 18, 2, 3), (11, 'Saxophone alto', 1300, 30, 2, 1), (12, 'Piano numérique', 1500, 35, 3, 3), (13, 'Harpe celtique', 3600, 60, 1, 1), (14, 'Caisse claire', 300, 12, 4, 3);
+INSERT INTO CLIENT VALUES (1, 'École Dutilleux', 'École', 'Épinal', 'contact@dutilleux.example'), (2, 'Lambert Inès', 'Particulier', 'Nancy', 'ines@lambert.example'), (3, 'Orchestre des Ballons', 'Orchestre', 'Gérardmer', 'bureau@ballons.example'), (4, 'Moreau Théo', 'Particulier', 'Mirecourt', NULL), (5, 'École Saint-Luc', 'École', 'Nancy', 'accueil@saintluc.example'), (6, 'Haddad Lina', 'Particulier', 'Nancy', NULL), (7, 'Fanfare du Val', 'Orchestre', 'Saint-Dié', 'fanfare@val.example'), (8, 'Petitjean Marc', 'Particulier', 'Épinal', 'marc@petitjean.example');
+INSERT INTO CONTRAT VALUES (1, '2026-09-07', '2027-06-30', 1), (2, '2026-09-12', NULL, 2), (3, '2026-10-01', '2026-12-31', 3), (4, '2026-10-15', NULL, 4), (5, '2026-11-02', '2027-02-28', 5), (6, '2027-01-08', NULL, 6), (7, '2027-01-15', '2027-03-15', 3), (8, '2027-02-01', '2027-06-30', 7), (9, '2027-02-20', NULL, 2), (10, '2027-03-01', NULL, 1);
+INSERT INTO LOUER VALUES (1, 1, 10), (1, 2, 10), (1, 7, 10), (2, 4, 6), (3, 5, 3), (3, 6, 3), (4, 11, 5), (5, 3, 4), (5, 8, 4), (6, 12, 3), (7, 6, 2), (7, 9, 2), (8, 5, 5), (8, 10, 5), (9, 13, 2), (10, 3, 1), (10, 8, 1);
+INSERT INTO LUTHIER VALUES (1, 'Baldi'), (2, 'Nguyen'), (3, 'Ferry');
+INSERT INTO REPARATION VALUES (1, '2026-09-03', '2026-09-05', 'Cordes', 35, 1, 1), (2, '2026-10-20', '2026-10-28', 'Chevalet', 90, 4, 1), (3, '2026-11-14', '2026-11-16', 'Tampons', 70, 8, 2), (4, '2027-01-05', '2027-01-12', 'Fissure', 260, 6, 1), (5, '2027-01-18', '2027-01-19', 'Cordes', 40, 4, 1), (6, '2027-02-11', '2027-02-20', 'Pistons', 55, 10, 2), (7, '2027-03-03', NULL, 'Âme', 120, 5, 1), (8, '2027-03-08', NULL, 'Tampons', 75, 11, 2);
+%fin
+
+\`\`\`sql
+SELECT C.nom, COUNT(*) AS contrats
+FROM CLIENT C
+INNER JOIN CONTRAT CT ON C.idClient = CT.idClient
+WHERE CT.dateDebut >= '2026-10-01'
+GROUP BY C.idClient, C.nom
+HAVING COUNT(*) >= 1
+ORDER BY contrats DESC, C.nom;
+\`\`\`
+
+| Besoin | Écriture |
+| Sans doublon | \`SELECT DISTINCT ville\` |
+| Commence par, contient | \`LIKE 'V%'\`, \`LIKE '%lon%'\` |
+| Entre deux valeurs | \`BETWEEN 10 AND 20\` |
+| Dans une liste | \`IN ('Nancy', 'Metz')\` |
+| Vide, non vide | \`IS NULL\`, \`IS NOT NULL\` |
+| Ceux qui n’ont pas de | \`LEFT JOIN … WHERE … IS NULL\` |
+| Au-dessus de la moyenne | \`WHERE valeur > (SELECT AVG(valeur) FROM …)\` |
+| Ajouter | \`INSERT INTO T (a, b) VALUES (1, 'x')\` |
+| Modifier | \`UPDATE T SET a = 2 WHERE …\` |
+| Supprimer | \`DELETE FROM T WHERE …\` |
+
+## Tableur
+
+| Besoin | Formule |
+| Deux issues | \`=SI(B2>=10;"oui";"non")\` |
+| Toutes, une au moins | \`ET(…;…)\`, \`OU(…;…)\` |
+| Compter avec conditions | \`=NB.SI.ENS(A2:A9;"Nancy";B2:B9;">100")\` |
+| Additionner avec conditions | \`=SOMME.SI.ENS(C2:C9;A2:A9;"Nancy";B2:B9;">100")\` |
+| Trouver un nom exact | \`=RECHERCHEV(A2;Tarif!$A$2:$C$20;3;FAUX)\` |
+| Trouver une tranche | \`=RECHERCHEV(B2;$F$2:$G$6;2;VRAI)\` |
+| Chercher à gauche | \`=INDEX(A2:A9;EQUIV(E1;C2:C9;0))\` |
+| Remplacer une erreur | \`=SIERREUR(…;"Inconnu")\` |
+| Fin de mois | \`=FIN.MOIS(A2;0)\` |
+| Morceaux de texte | \`GAUCHE\`, \`DROITE\`, \`STXT\`, \`NBCAR\` |
+
+!attention Dans \`SOMME.SI\`, la zone à additionner vient **en dernier**. Dans \`SOMME.SI.ENS\`, elle vient **en premier**. Cette inversion coûte des points chaque année.
+
+## VBA
+
+\`\`\`vba
+Sub Modele()
+    Dim i As Long
+    Dim derniere As Long
+    Dim total As Double
+
+    derniere = Cells(Rows.Count, 1).End(xlUp).Row
+    For i = 2 To derniere
+        If Cells(i, 2).Value > 0 Then
+            total = total + Cells(i, 2).Value
+        End If
+    Next i
+
+    MsgBox "Total : " & total
+End Sub
+\`\`\`
+
+| Besoin | Écriture |
+| Lire, écrire une case | \`Range("B2").Value\`, \`Cells(2, 2).Value\` |
+| Demander | \`InputBox("Quantité ?")\` |
+| Répéter tant que | \`Do While Cells(i, 1).Value <> "" … Loop\` |
+| Fonction | \`Function Prix(x As Double) As Double\`, puis \`Prix = …\` |
+| Coller des textes | L’opérateur \`&\` |
+
+## Modèle relationnel
+
+1. Chaque table a une clé primaire, soulignée.
+2. « Un client, plusieurs contrats » : la clé du client va dans CONTRAT, avec un #.
+3. « Plusieurs des deux côtés » : une table de liaison, dont la clé réunit les deux.
+4. Une donnée qui dépend des deux va dans la table de liaison.
+5. Première forme : une valeur par case. Deuxième : toute la clé. Troisième : rien que la clé.
+
+## BPMN
+
+| Symbole | Sens |
+| Cercle fin | Début |
+| Cercle épais | Fin |
+| Cercle double | Attente, au milieu |
+| Rectangle arrondi | Tâche : un verbe à l’infinitif |
+| Losange X | Un seul chemin |
+| Losange + | Tous les chemins, puis tous les attendre |
+| Losange O | Un ou plusieurs chemins |
+| Trait plein | L’ordre, dans une piscine |
+| Pointillés | Un message, entre deux piscines |
+
+## Sécurité et données
+
+- Les qualités : disponibilité, intégrité, confidentialité, traçabilité, authenticité, imputabilité.
+- Menace, plus vulnérabilité, égale risque. Probabilité fois gravité donne la priorité.
+- Une demande d’une personne : un mois. Une violation risquée : 72 heures.
+- Trois copies, deux supports, une ailleurs, et un essai.
+- Signature : simple, avancée, qualifiée.
+
+?! Sans regarder, écrivez : 1. une requête qui donne le nombre d’instruments de chaque famille, avec son nom ; 2. la formule qui additionne les loyers de Nancy au-dessus de 20 €, avec les villes en A, les loyers en B ; 3. la première ligne d’une fonction VBA \`Caution\` qui reçoit une valeur et renvoie un montant.
+> 1. Avec la base de la Maison Valmont :
+> \`\`\`sql
+> SELECT F.nom, COUNT(*) AS instruments
+> FROM FAMILLE F
+> INNER JOIN INSTRUMENT I ON F.idFamille = I.idFamille
+> GROUP BY F.idFamille, F.nom;
+> \`\`\`
+> 2. \`=SOMME.SI.ENS(B2:B50;A2:A50;"Nancy";B2:B50;">20")\`
+> 3. \`Function Caution(valeur As Double) As Double\`
+
+!retenir Recopiez ce carnet à la main, une fois. La main se souvient de ce que l’œil a seulement survolé.
+
+# Dix erreurs, et une bonne nuit | 5
+
+La veille de l’examen, Bastien veut apprendre trois chapitres de plus. Yasmine lui prend le livre des mains et le met dans l’étui du violoncelle. « Il est vide, l’étui ? » « Non, dit-elle. Il a ton livre. »
+
+## Les dix erreurs
+
+| L’erreur | Le remède |
+| Oublier une jointure | Compter : trois tables, deux jointures |
+| Mettre une condition sur un total dans WHERE | Un total se filtre avec HAVING |
+| Oublier les apostrophes autour d’un texte | \`'Nancy'\`, pas Nancy |
+| Compter avec \`COUNT(*)\` après un LEFT JOIN | Compter la clé de la table de droite |
+| Oublier le $ avant de recopier | Demander : « Cette case doit-elle bouger ? » |
+| Écrire un paramètre dans une formule | Une case pour chaque règle |
+| Choisir VRAI ou FAUX au hasard | Nom exact : FAUX. Tranche : VRAI |
+| Oublier \`End If\` ou \`Next\` | Écrire la fermeture dès l’ouverture |
+| Relier deux piscines par un trait plein | Entre piscines, seulement des messages |
+| Réciter sans parler de l’entreprise | Un fait du dossier dans chaque réponse |
+
+Une copie contient cette requête, pour répondre à : « Donnez le nombre de réparations de chaque luthier, même zéro. »
+
+\`\`\`sql
+SELECT L.nom, COUNT(*) AS reparations
+FROM LUTHIER L
+LEFT JOIN REPARATION R ON L.idLuthier = R.idLuthier
+GROUP BY L.idLuthier, L.nom;
+\`\`\`
+
+?! Trouvez l’erreur et corrigez.
+> \`COUNT(*)\` compte les lignes, et un luthier sans réparation en a quand même une, vide. Il obtiendrait 1. Il faut compter les réparations.
+> \`\`\`sql
+> SELECT L.nom, COUNT(R.idReparation) AS reparations
+> FROM LUTHIER L
+> LEFT JOIN REPARATION R ON L.idLuthier = R.idLuthier
+> GROUP BY L.idLuthier, L.nom;
+> \`\`\`
+
+## Les sept derniers jours
+
+%flux Une semaine légère : Jour 7, le sujet du Rialto > Jour 5, les cas ratés > Jour 3, le sujet Loriot > Jour 2, le carnet à la main > La veille, une heure, puis on ferme tout
+
+## Ce qui peut changer d’ici l’épreuve
+
+Ce manuel suit le programme de la session 2027 et les règles connues à la fin de décembre 2026. Vérifiez ces points au printemps.
+
+| Sujet | Où en est-on ? | À vérifier |
+| Règlement européen sur l’IA | Calendrier modifié en 2026 | Les dates, pas le principe |
+| Facturation électronique en France | Toutes les entreprises reçoivent depuis septembre 2026. Les plus petites émettent à partir de septembre 2027 | Un report éventuel |
+| Cybersécurité | Une loi votée le 15 décembre 2026 concerne plus de 18 000 entités | Sa publication et ses décrets |
+| RGPD | Des changements sont discutés en Europe | S’ils sont adoptés |
+
+!luxembourg Au Luxembourg, le RGPD et le règlement sur l’IA s’appliquent aussi. Les autorités, les délais de facturation électronique et les sanctions pénales sont différents. Ce manuel prépare une épreuve française : il suit le droit français.
+
+## La veille
+
+1. Une phrase relie chaque réponse à l’entreprise.
+2. Trois tables, deux jointures.
+3. WHERE filtre les lignes, HAVING les groupes.
+4. Nom exact : FAUX. Tranche : VRAI.
+5. Un paramètre, une case.
+6. Une piscine, un début, une fin.
+7. Une demande : un mois. Une fuite : 72 heures.
+8. Trois copies, deux supports, une ailleurs.
+9. Tous les dossiers reçoivent une réponse.
+
+## Le sac
+
+La convocation, une pièce d’identité, trois stylos, une règle pour les schémas, de l’eau. Pas de calculatrice : elle est interdite dans cette épreuve. Les consignes de votre convocation passent toujours avant ce livre.
+
+? Lundi, 14 heures. Le sujet arrive. Quel est votre premier geste ?
++ Lire tous les dossiers et noter les points
+~ Écrire tout de suite la première requête
+~ Compter les pages
+> Quinze minutes de lecture évitent une heure au mauvais endroit.
+
+Le jour de la rentrée, Metz ouvre ses portes. Bastien a son diplôme dans une poche et un tournevis dans l’autre. Un petit garçon demande un violoncelle. Bastien tape trois mots. La base répond : « Mirecourt, réserve, étagère 4. » Le violoncelle est à l’étagère 4. Yasmine ne dit rien. Elle sourit, ce qui, chez elle, compte comme une ovation.
+
+!retenir Un bon système d’information se remarque à peine : la bonne information arrive, au bon moment, à la bonne personne. À vous de jouer.`,"dcg-ue-9-comptabilite":`# Une entreprise racontée en chiffres | 1
 
 Berck-sur-Mer, un matin de janvier. Le vent se lève sur la plage et, dans un atelier au bout de la digue, une machine à coudre se met en route. Colibri fabrique des cerfs-volants. L’entreprise vend aussi des jouets de plage et organise des ateliers pour les enfants. Garance l’a créée il y a trois ans. Ce matin, sa banquière lui pose une question toute simple : « Est-ce que vous gagnez de l’argent ? » Garance ouvre la bouche, puis la referme. Elle sait qu’elle travaille beaucoup. Gagner, elle n’en est pas sûre.
 
