@@ -24042,69 +24042,840 @@ Le barème de l’impôt sur le revenu, le plafond des voitures et le taux des c
 
 !retenir La fiscalité récompense les gens calmes : une question après l’autre, une règle, un calcul, une phrase. Bonne nuit, et bonne chance.`,"dcg-ue-9-comptabilite":`# Une entreprise racontée en chiffres | 1
 
-En 1494, à Venise, un moine mathématicien nommé Luca Pacioli décrit dans un livre la méthode des marchands de la ville : écrire chaque affaire deux fois, une fois à gauche, une fois à droite. Cinq siècles plus tard, les logiciels ont remplacé la plume. La méthode, elle, n’a pas bougé.
+Berck-sur-Mer, un matin de janvier. Le vent se lève sur la plage et, dans un atelier au bout de la digue, une machine à coudre se met en route. Colibri fabrique des cerfs-volants. L’entreprise vend aussi des jouets de plage et organise des ateliers pour les enfants. Garance l’a créée il y a trois ans. Ce matin, sa banquière lui pose une question toute simple : « Est-ce que vous gagnez de l’argent ? » Garance ouvre la bouche, puis la referme. Elle sait qu’elle travaille beaucoup. Gagner, elle n’en est pas sûre.
+
+La comptabilité sert à répondre à cette question. À celle-là, et à beaucoup d’autres. Ce livre va vous apprendre à la tenir, pas à pas, en suivant Colibri du premier achat jusqu’aux comptes de fin d’année.
 
 !attention [Droit français] Ce livre suit le plan comptable général français, dans sa version en vigueur depuis le 1er janvier 2025, vérifiée en décembre 2026. Les comptes luxembourgeois portent d’autres numéros. Ne mélangez pas les deux le jour de l’examen.
 
+## Les personnages de ce livre
+
+| Personne | Rôle | Ce qu’elle attend des comptes |
+| Garance | Fondatrice et gérante de Colibri | Savoir si l’affaire gagne de l’argent |
+| Théo | Comptable de l’entreprise | Des pièces complètes et un travail à jour |
+| Nour | Apprentie, en première année de DCG | Comprendre chaque geste, pas seulement le recopier |
+| Madame Delorme | Expert-comptable, à l’extérieur | Des comptes justes, qu’elle peut signer |
+
+Nour, c’est un peu vous. Elle pose les questions que l’on n’ose pas toujours poser.
+
 ## Trois questions, trois documents
 
+Tout le travail d’une année aboutit à trois documents. On les appelle les **comptes annuels**.
+
 | Question | Document | Image |
-| Que possède l’entreprise, que doit-elle ? | Le bilan | Une photo prise le 31 décembre |
+| Que possède l’entreprise, que doit-elle ? | Le bilan | Une photo prise le dernier jour de l’année |
 | A-t-elle gagné de l’argent cette année ? | Le compte de résultat | Un film de douze mois |
 | Comment lire les deux premiers ? | L’annexe | Le mode d’emploi |
 
+Les trois forment un tout. Une photo sans légende peut tromper. Un film sans la photo d’arrivée laisse sur sa faim.
+
+## À qui servent les comptes ?
+
+Garance pensait que les comptes servaient aux impôts. C’est vrai, mais l’administration n’est qu’un lecteur parmi d’autres.
+
+| Lecteur | Ce qu’il cherche | Où il regarde d’abord |
+| Le dirigeant | Décider : embaucher, investir, changer un prix | Le compte de résultat, produit par produit |
+| Les associés | Savoir ce que vaut leur argent | Le résultat et les capitaux propres |
+| La banque | Savoir si le prêt sera remboursé | Les dettes et la trésorerie |
+| Les fournisseurs | Savoir s’ils seront payés | Les dettes à court terme |
+| Les salariés | Savoir si l’emploi est solide | Le résultat sur plusieurs années |
+| L’État | Calculer l’impôt et contrôler | Tout, avec les pièces à l’appui |
+| Un concurrent | Comparer | Les comptes déposés au greffe |
+
+On distingue les utilisateurs **internes**, qui travaillent dans l’entreprise, et les utilisateurs **externes**, qui la regardent de l’extérieur. Les premiers peuvent demander n’importe quel détail. Les seconds doivent se contenter de ce qui est publié : c’est pour eux que la loi impose des règles communes.
+
+## Deux comptabilités pour deux besoins
+
+La comptabilité que vous apprenez ici est la **comptabilité financière**, que l’on appelle aussi comptabilité générale. Elle est obligatoire, elle suit des règles écrites et elle regarde l’entreprise entière.
+
+Il en existe une autre, la **comptabilité de gestion**. Elle est libre. Elle répond à des questions précises : combien coûte vraiment un cerf-volant ? L’atelier du mercredi est-il rentable ? Vous la retrouverez dans l’UE 11.
+
+| | Comptabilité financière | Comptabilité de gestion |
+| Obligatoire ? | Oui | Non |
+| Pour qui ? | Tout le monde, dedans et dehors | Les dirigeants |
+| Quelles règles ? | Le Code de commerce et le plan comptable | Celles que l’entreprise choisit |
+| Quel moment ? | Le passé, en général l’année | Le passé et l’avenir, à tout moment |
+| Quel niveau de détail ? | L’entreprise entière | Un produit, un atelier, un client |
+
+La première nourrit la seconde. Si les achats de toile sont mal enregistrés, le coût du cerf-volant sera faux aussi.
+
 ## Un bénéfice n’est pas un compte en banque plein
 
-C’est la confusion la plus répandue. La comptabilité enregistre une vente quand elle est **faite**, pas quand elle est payée. On parle de **comptabilité d’engagement**.
+C’est la confusion la plus répandue. Garance la faisait, et beaucoup de dirigeants la font encore. Nous y reviendrons dans un chapitre entier. Retenez déjà ceci : une vente compte dès qu’elle est **faite**, même si le client paie plus tard. Et l’argent d’un emprunt remplit la banque sans faire gagner un seul euro.
 
-!exemple [Riche sur le papier] Une menuiserie vend une cuisine 12 000 € en novembre. Le client paiera en février. En décembre, le bénéfice compte déjà cette vente. La banque, elle, attend toujours. Une entreprise peut donc être bénéficiaire et manquer d’argent.
-
-L’inverse existe aussi. Un emprunt remplit la banque sans créer un euro de bénéfice.
+!exemple [Riche sur le papier] En novembre, Colibri livre 12 000 € de cerfs-volants à une chaîne de magasins. Le client paiera en février. En décembre, le bénéfice compte déjà cette vente. La banque, elle, attend toujours. Une entreprise peut donc être bénéficiaire et manquer d’argent pour payer les salaires.
 
 ## Qui doit tenir une comptabilité ?
 
-- **Les commerçants** et presque toutes les sociétés : une comptabilité complète.
-- **Les micro-entrepreneurs :** un registre des recettes, et des achats pour ceux qui vendent des marchandises.
-- **Les professions libérales :** souvent une comptabilité de recettes et de dépenses.
-- **Les associations :** selon leur taille et les aides reçues.
+- **Les commerçants et presque toutes les sociétés :** une comptabilité complète, avec des comptes annuels. C’est le cas de Colibri, qui est une SARL.
+- **Les micro-entrepreneurs :** un livre des recettes, et un registre des achats pour ceux qui vendent des marchandises.
+- **Les professions libérales :** souvent une comptabilité de recettes et de dépenses, quand elles relèvent de la déclaration contrôlée.
+- **Les associations :** selon leur taille, leur activité et les aides publiques reçues.
 
-## Un métier de confiance
-
-Le comptable voit tout : les salaires, les marges, les difficultés. Il est tenu à la **discrétion**, et l’expert-comptable au **secret professionnel**. Il doit aussi savoir dire non. « Arrange les chiffres » n’est jamais une consigne.
+Le Code de commerce impose trois devoirs aux commerçants. Enregistrer les mouvements dans l’ordre des dates. Faire un inventaire au moins une fois tous les douze mois. Établir des comptes annuels à la fin de l’exercice.
 
 %flux Le chemin d’une information : Une pièce > Une écriture > Un compte > Une balance > Des comptes annuels > Une décision
 
-? Une entreprise a 80 000 € en banque et une perte de 5 000 €. Est-ce possible ?
-+ Oui, par exemple après un emprunt
+?! Une jeune entreprise demande un prêt. La banque réclame les deux derniers bilans et les deux derniers comptes de résultat. Que cherche-t-elle dans chacun ?
+> Dans le bilan, elle cherche ce que l’entreprise possède, ce qu’elle doit déjà, et la part apportée par les associés. Elle veut savoir si l’entreprise est déjà très endettée.
+> Dans le compte de résultat, elle cherche si l’activité dégage chaque année de quoi rembourser.
+> Elle en demande deux pour voir une évolution. Un seul chiffre ne dit pas si les choses vont mieux ou moins bien.
+> **Règle.** Le bilan montre une situation, le compte de résultat montre une activité.
+
+? Une entreprise a 80 000 € en banque et une perte de 5 000 € sur l’année. Est-ce possible ?
++ Oui, par exemple si elle vient de recevoir un emprunt
 ~ Non, une perte vide toujours la banque
 ~ Non, le bilan serait faux
 > L’argent d’un emprunt entre en banque sans être un produit. Le résultat et la trésorerie sont deux choses différentes.
 
-= Comptabilité d’engagement : On enregistre l’opération quand elle est faite, sans attendre le paiement.
-= Secret professionnel : Obligation de ne pas révéler ce que l’on apprend dans son métier.
-= Trésorerie : Argent disponible tout de suite, en banque et en caisse.
+? Quel document est destiné d’abord aux dirigeants, et n’est imposé par aucune loi ?
++ Le calcul du coût d’un atelier pour enfants
+~ Le compte de résultat
+~ L’annexe
+> Ce calcul relève de la comptabilité de gestion, qui est libre.
 
-!retenir Le résultat dit si l’on gagne. La trésorerie dit si l’on peut payer. Il faut regarder les deux.
+= Comptes annuels : Bilan, compte de résultat et annexe, qui forment un tout.
+= Comptabilité financière : Comptabilité obligatoire, qui décrit l’entreprise entière avec des règles communes.
+= Comptabilité de gestion : Comptabilité libre, faite pour aider les dirigeants à décider.
+= Exercice : Période de douze mois, en général, au bout de laquelle on établit les comptes.
+= Trésorerie : Argent disponible tout de suite, en banque et en caisse.
+= Utilisateur externe : Personne extérieure à l’entreprise qui lit ses comptes, comme un banquier ou un fournisseur.
+
+!retenir La comptabilité raconte l’entreprise à ceux qui doivent décider. Le bilan est une photo, le compte de résultat un film, l’annexe un mode d’emploi.
+
+# Une très vieille histoire | 1
+
+Nour range la bibliothèque du bureau. Entre deux classeurs, elle trouve un vieux registre relié de cuir, acheté par Garance dans une brocante. Des colonnes, des dates, une écriture penchée. « Doit », d’un côté. « Avoir », de l’autre. « C’est drôle, dit Nour, on dirait notre logiciel. » Elle a raison. L’outil a changé, l’idée a plus de cinq cents ans.
+
+Le programme demande de connaître les grandes étapes de cette histoire. Elle se retient bien si l’on se pose, à chaque époque, la même question : **qui avait besoin de comptes, et pourquoi ?**
+
+## Compter pour ne pas oublier
+
+En Mésopotamie, il y a plus de cinq mille ans, des scribes gravent sur l’argile des sacs de grain, des moutons, des jarres d’huile. Certaines des plus anciennes traces d’écriture sont des comptes. On ne raconte pas encore des histoires, on note ce qui entre et ce qui sort du grenier.
+
+À Rome, le chef de famille tient un livre des recettes et des dépenses. La comptabilité sert à garder la mémoire et à surveiller celui qui gère les biens d’un autre.
+
+## Compter en deux fois
+
+Au Moyen Âge, le commerce change d’échelle. Des marchands de Gênes, de Florence et de Venise envoient des marchandises au loin, achètent à crédit et travaillent à plusieurs. Se souvenir ne suffit plus. Il faut savoir, pour chaque affaire, d’où vient l’argent et où il est parti.
+
+Ils inventent la **partie double** : chaque opération s’écrit deux fois, une fois à gauche, une fois à droite, pour le même montant. Les registres de la ville de Gênes, en 1340, l’emploient déjà.
+
+En **1494**, à Venise, un moine mathématicien, **Luca Pacioli**, décrit la méthode dans un gros livre d’arithmétique et de géométrie. Il ne l’a pas inventée. Il l’a expliquée clairement, et l’imprimerie a fait le reste : la méthode voyage dans toute l’Europe.
+
+!retenir [Une date à connaître] 1494 : Luca Pacioli publie la première description imprimée de la partie double.
+
+## Compter parce que la loi le demande
+
+En France, l’État s’en mêle au XVIIe siècle. Trop de faillites se terminent sans que l’on sache qui a pris quoi. En **1673**, une ordonnance préparée sous **Colbert** oblige les marchands à tenir des livres et à dresser un inventaire régulier. Un négociant, Jacques Savary, y a beaucoup contribué. En **1807**, le Code de commerce reprend ces règles.
+
+Le but a changé. La comptabilité ne sert plus seulement au marchand. Elle devient une **preuve**, que l’on peut montrer à un juge.
+
+## Compter pour les actionnaires
+
+Au XIXe siècle, les chemins de fer et les usines réclament des sommes énormes. Des milliers de personnes apportent leur argent sans connaître l’entreprise. Elles veulent des comptes. En 1867, une loi sur les sociétés crée des commissaires chargés de les vérifier.
+
+En **1929**, la Bourse de New York s’effondre. Des épargnants découvrent que les comptes publiés ne voulaient pas dire grand-chose. Dans plusieurs pays, on comprend qu’il faut des règles communes, sinon chacun raconte ce qu’il veut.
+
+## Compter tous de la même façon
+
+Après la guerre, la France doit reconstruire. L’État veut des chiffres comparables d’une entreprise à l’autre. Le premier **plan comptable général** appliqué date de **1947**. Il sera refait plusieurs fois.
+
+| Date | Étape | Ce qu’elle apporte |
+| 1947 | Premier plan comptable général appliqué | Une liste de comptes commune |
+| 1957 | Révision | Plus de précision, une diffusion large |
+| 1982 et 1983 | Nouveau plan, puis loi comptable | L’image fidèle, venue du droit européen |
+| 1999 | Réécriture à droit constant | Un règlement clair, facile à mettre à jour |
+| 2005 | Normes internationales pour les groupes cotés | Des comptes comparables entre pays |
+| 2014 | Nouveau règlement de l’Autorité des normes comptables | Un texte unique, organisé par thèmes |
+| 2025 | Version rénovée | Des états financiers simplifiés, un résultat exceptionnel plus étroit |
+
+Vous apprenez la version de **2025**. Attention aux vieux manuels et aux vidéos d’avant cette date. Certains comptes qu’ils utilisent n’existent plus.
+
+## Ce qui a disparu en 2025
+
+- Le compte **671** pour les pénalités : elles vont maintenant au compte 658.
+- Les comptes **675** et **775** pour les ventes de machines : ils sont devenus **657** et **757**.
+- Le compte **79** des transferts de charges : on utilise désormais des comptes précis, comme 649 ou 7587.
+- Le compte **777** pour la part de subvention : il est devenu **747**.
+
+!attention [Le piège des anciennes annales] Un corrigé de 2023 qui utilise le compte 675 n’était pas faux à l’époque. Il l’est aujourd’hui. Travaillez les anciens sujets pour la méthode, et corrigez les numéros.
+
+## Et demain ?
+
+La machine à calculer, puis la carte perforée, puis l’ordinateur ont changé le travail. Aujourd’hui, les factures deviennent des fichiers et des logiciels proposent eux-mêmes les écritures. La question reste celle des scribes : qu’est-ce qui est entré, qu’est-ce qui est sorti, et qui peut le prouver ?
+
+%flux Cinq mille ans en cinq mots : Se souvenir > Équilibrer > Prouver > Informer > Comparer
+
+? Quel est le mérite de Luca Pacioli ?
++ Il a décrit la partie double dans un livre imprimé
+~ Il a inventé la partie double
+~ Il a écrit le premier plan comptable français
+> La méthode existait chez les marchands italiens depuis plus d’un siècle. Son livre de 1494 l’a fait connaître.
+
+? Pourquoi les vieux corrigés d’examen sont-ils à lire avec prudence ?
++ Des comptes ont été supprimés ou renumérotés en 2025
+~ La partie double a été abandonnée
+~ Le taux de TVA a changé en 2025
+> La méthode reste la même, mais les comptes 671, 675, 775 et 79, par exemple, n’existent plus.
+
+?! Pour chaque époque, dites qui réclame des comptes et pourquoi : le marchand vénitien, le juge de 1680, l’actionnaire de 1870, l’État de 1947.
+> Le marchand vénitien les tient pour lui-même : il fait du crédit et partage ses affaires avec des associés.
+> Le juge de 1680 les demande en cas de faillite : ils servent de preuve.
+> L’actionnaire de 1870 les demande pour surveiller des dirigeants qu’il ne connaît pas.
+> L’État de 1947 les demande pour comparer les entreprises et piloter la reconstruction.
+> **Règle.** Les comptes changent quand leurs lecteurs changent.
+
+= Partie double : Méthode où chaque opération est écrite deux fois, pour le même montant, à gauche et à droite.
+= Plan comptable général : Règlement français qui fixe les règles et la liste des comptes, souvent appelé PCG.
+= Normalisation comptable : Fait d’imposer à toutes les entreprises les mêmes règles et la même présentation.
+
+!retenir Les comptes ont servi à se souvenir, puis à prouver, puis à informer, puis à comparer. La version du plan comptable à connaître est celle de 2025.
+
+# Ceux qui comptent | 1
+
+Un lundi, Nour reçoit un message d’une camarade : « Tu veux devenir expert-comptable, commissaire aux comptes ou contrôleur de gestion ? » Elle répond : « Quelle différence ? » La question mérite mieux qu’un haussement d’épaules. Derrière le mot « comptable » se cachent plusieurs métiers, avec des droits et des devoirs différents.
+
+## Dans l’entreprise
+
+| Métier | Son travail | Un exemple chez Colibri |
+| Assistant comptable | Classer les pièces, saisir, rapprocher | Nour enregistre les factures de toile |
+| Comptable | Tenir tous les comptes, préparer la clôture | Théo prépare l’inventaire |
+| Gestionnaire de paie | Établir les bulletins et les déclarations sociales | Théo le fait aussi, car l’équipe est petite |
+| Contrôleur de gestion | Calculer les coûts, faire des prévisions | Personne encore, Garance fait ses tableaux |
+| Directeur financier | Trouver l’argent, décider des investissements | Garance, avec sa banquière |
+
+Le comptable salarié travaille **pour** l’entreprise, sous l’autorité du dirigeant. Il n’a pas besoin d’un titre protégé pour exercer.
+
+## L’expert-comptable
+
+L’expert-comptable est un professionnel **indépendant**. Son titre est protégé. Il doit être inscrit au tableau de l’**Ordre des experts-comptables**, créé en 1945. Personne d’autre n’a le droit de tenir la comptabilité de plusieurs clients à titre habituel : ce serait un délit d’exercice illégal de la profession.
+
+La France compte plus de 22 000 experts-comptables. Avec leurs équipes, la branche emploie plus de 186 000 salariés.
+
+Ses missions sont variées.
+
+| Mission | Ce qu’il fait | Le niveau de confiance donné |
+| Tenue de comptabilité | Il enregistre à la place du client | Aucun avis sur les comptes |
+| Présentation des comptes | Il vérifie la cohérence et la vraisemblance, puis signe une attestation | Une assurance modérée |
+| Examen limité | Il contrôle davantage, avec des questions et des analyses | Une assurance modérée, plus fondée |
+| Conseil | Il aide à créer, à choisir un statut, à prévoir | Un avis, pas une garantie |
+| Social et juridique | Il fait des bulletins de paie, prépare une assemblée | En accessoire de sa mission comptable |
+
+Avant de commencer, il signe avec son client une **lettre de mission**. Elle dit ce que chacun doit faire, à quelle date et pour quel prix.
+
+!exemple [Le partage du travail chez Colibri] Théo tient les comptes toute l’année. Madame Delorme vient deux fois : en juin pour un point, en janvier pour l’inventaire. Elle signe l’attestation jointe aux comptes. Sa lettre de mission le précise, avec la liste des documents que Colibri doit lui remettre avant le 31 janvier.
+
+## Le commissaire aux comptes
+
+Le commissaire aux comptes ne fait pas les comptes. Il les **contrôle**, puis il **certifie** qu’ils sont réguliers, sincères et fidèles. C’est l’arbitre du match, pas l’un des joueurs.
+
+- Il est nommé par les associés, en principe pour **six exercices**. Une mission plus courte, de trois exercices, existe pour certaines petites entreprises.
+- Il est obligatoire quand la société dépasse, à la clôture, deux des trois seuils suivants : 5 millions d’euros de bilan, 10 millions d’euros de chiffre d’affaires, 50 salariés.
+- Il doit révéler au procureur les faits délictueux qu’il découvre.
+- Il déclenche une procédure d’alerte s’il voit que l’entreprise risque de s’arrêter.
+
+Il ne peut pas être en même temps l’expert-comptable de la même société. Nul ne peut juger son propre travail.
+
+| | Expert-comptable | Commissaire aux comptes |
+| Qui le choisit ? | Le dirigeant | Les associés |
+| Est-il obligatoire ? | Non | Oui, au-dessus des seuils |
+| Que fait-il ? | Il aide, il établit, il conseille | Il contrôle et certifie |
+| Peut-il gérer l’entreprise ? | Non | Non |
+| Qui le surveille ? | L’Ordre des experts-comptables | La Haute autorité de l’audit |
+
+Le même professionnel peut exercer les deux métiers, mais pas chez le même client.
+
+## Le chemin des études
+
+%flux De l’école au titre d’expert-comptable : DCG, niveau licence > DSCG, niveau master > Stage de trois ans dans un cabinet > Diplôme d’expertise comptable > Serment et inscription à l’Ordre
+
+Le DCG que vous préparez ouvre déjà des portes : cabinet, entreprise, association, collectivité. On peut s’arrêter là, travailler, puis reprendre plus tard.
+
+## Où travaille-t-on ?
+
+- Dans un **cabinet**, on suit plusieurs clients. On apprend vite, car on voit beaucoup d’entreprises. Le printemps est chargé.
+- Dans une **entreprise**, on connaît une seule maison à fond. On suit les suites de ses propres écritures.
+- Dans une **association de gestion et de comptabilité**, on travaille pour des adhérents, souvent des artisans ou des agriculteurs.
+- Dans le **secteur public**, d’autres règles s’appliquent. L’ordonnateur décide la dépense, le comptable public la paie.
+
+!scene Le voisin de Garance tient un salon de coiffure. Il demande à Nour : « Tu es douée. Tu ne voudrais pas faire mes comptes le soir, et ceux de mes trois amis restaurateurs ? Je te paie de la main à la main. » Nour hésite. Théo lui explique : tenir les comptes de plusieurs clients sans être inscrit à l’Ordre est interdit. Et l’argent « de la main à la main » est un travail caché. Double non.
+
+? Colibri n’a pas de commissaire aux comptes. Pourquoi ?
++ Elle reste loin en dessous des seuils
+~ Elle a déjà un expert-comptable
+~ Elle n’existe que depuis trois ans
+> L’expert-comptable et le commissaire n’ont pas le même rôle. La nomination dépend de la taille, et de cas particuliers prévus par la loi.
+
+? Qui nomme le commissaire aux comptes ?
++ Les associés
+~ Le dirigeant seul
+~ L’expert-comptable
+> Il contrôle des comptes préparés sous la responsabilité du dirigeant. Il doit donc être choisi par ceux à qui ces comptes sont destinés.
+
+?! Une société a 6 millions d’euros de bilan, 8 millions d’euros de chiffre d’affaires et 62 salariés. Doit-elle nommer un commissaire aux comptes ?
+> On compare chaque chiffre à son seuil. Le bilan dépasse 5 millions : oui. Le chiffre d’affaires ne dépasse pas 10 millions : non. L’effectif dépasse 50 salariés : oui.
+> Deux seuils sur trois sont dépassés. La nomination est obligatoire.
+> **Règle.** Deux critères sur trois suffisent.
+
+= Lettre de mission : Contrat écrit entre l’expert-comptable et son client, qui fixe le travail de chacun.
+= Certification : Avis du commissaire aux comptes, qui déclare les comptes réguliers, sincères et fidèles.
+= Ordre des experts-comptables : Organisation qui réunit, surveille et défend les experts-comptables.
+= Exercice illégal : Fait de tenir les comptes de plusieurs clients sans avoir le droit de le faire.
+= Attestation : Document signé par l’expert-comptable, joint aux comptes qu’il a présentés.
+
+!retenir L’expert-comptable aide à faire les comptes. Le commissaire aux comptes vérifie qu’ils sont justes. Jamais les deux à la fois chez le même client.
+
+# Dire non, dire vrai, se taire | 1
+
+Fin décembre. Garance est inquiète : l’année est moins bonne que prévu et la banque veut des chiffres. Elle entre dans le bureau de Théo : « On pourrait compter tout de suite la commande de janvier, non ? Ce n’est qu’une question de jours. » Théo pose son stylo. Il aime bien Garance. Il va pourtant lui dire non.
+
+Tenir des comptes, c’est tenir une parole. Ce chapitre parle de ce qui protège cette parole : la **déontologie**.
+
+## Un code pour les experts-comptables
+
+Les experts-comptables ont un code de déontologie, inscrit dans un décret de 2012. Il tient en quelques grands devoirs.
+
+| Devoir | En clair | Exemple |
+| Compétence | N’accepter que ce que l’on sait faire, et se former | Refuser une mission de fiscalité étrangère que l’on ne maîtrise pas |
+| Indépendance | Rester libre de son avis | Ne pas emprunter d’argent à un client |
+| Probité | Être honnête, même quand c’est gênant | Signaler sa propre erreur |
+| Secret professionnel | Ne rien révéler de ce que l’on apprend | Ne pas parler d’un client à un autre |
+| Loyauté | Respecter les confrères et les clients | Prévenir le confrère que l’on remplace |
+| Conseil | Alerter le client, même sans question | Lui dire qu’il a oublié une déclaration |
+
+Quand un client change de cabinet, le nouvel expert-comptable écrit à l’ancien avant de commencer. Il lui demande s’il y a une raison de refuser le dossier.
+
+## Le secret, ce n’est pas la discrétion
+
+Tout le monde confond les deux. La différence est importante, et les correcteurs aiment la demander.
+
+| | Discrétion | Secret professionnel |
+| Qui ? | Tout salarié | L’expert-comptable, le commissaire aux comptes et leurs équipes |
+| D’où vient-elle ? | Du contrat de travail | De la loi |
+| Que risque-t-on ? | Une sanction, un licenciement, des dommages et intérêts | Un an de prison et 15 000 € d’amende, plus une sanction disciplinaire |
+
+Le secret peut être levé dans des cas prévus par la loi. Le plus connu est la lutte contre le **blanchiment**.
+
+## Le blanchiment : quand il faut parler
+
+Un professionnel des chiffres peut voir passer de l’argent sale. La loi lui demande donc de connaître ses clients, de rester vigilant et, s’il a un soupçon, de faire une déclaration à **TRACFIN**. Il s’agit d’un service de l’État qui analyse les mouvements suspects.
+
+Quelques signes qui doivent alerter :
+
+- des ventes payées en espèces, sans rapport avec l’activité ;
+- des virements qui passent par plusieurs pays sans raison ;
+- un client qui refuse de montrer sa pièce d’identité ou de dire d’où vient l’argent ;
+- des factures pour des services impossibles à décrire.
+
+On ne prévient **jamais** le client que l’on a fait une déclaration. Ce serait une faute.
+
+## Trois responsabilités
+
+Une même erreur peut coûter trois fois.
+
+| Responsabilité | Devant qui ? | Pour quoi ? | Quelle conséquence ? |
+| Civile | Le tribunal, à la demande du client ou d’un tiers | Réparer un dommage | De l’argent, souvent payé par l’assurance |
+| Pénale | Le tribunal, à la demande du procureur | Punir une infraction | Une amende, la prison, une interdiction |
+| Disciplinaire | La chambre de discipline de l’Ordre | Sanctionner un manquement au code | Du simple rappel jusqu’à la radiation |
+
+En matière civile, l’expert-comptable est en général tenu à une obligation de **moyens** : faire de son mieux, comme un bon professionnel. Pour un travail simple et daté, comme envoyer une déclaration à temps, on attend de lui un **résultat**. L’assurance est obligatoire.
+
+!exemple [Une déclaration oubliée] Un cabinet oublie de déposer une déclaration de TVA. L’administration réclame 800 € de pénalités au client. Le client peut demander au cabinet de payer ces 800 € : c’est la responsabilité civile. Si l’oubli était volontaire, pour cacher de l’argent, il y aurait aussi une responsabilité pénale.
+
+## Le comptable salarié aussi
+
+Théo n’est pas expert-comptable. Il doit pourtant refuser certains ordres. Présenter des comptes faux pour cacher la vraie situation d’une société est un **délit**. Celui qui aide en connaissance de cause peut être poursuivi comme complice. « Mon patron me l’a demandé » n’est pas une excuse.
+
+## Quatre situations, quatre réponses
+
+%matrice Que faire quand… : Le dirigeant demande de compter une vente de janvier en décembre = Refuser, expliquer la règle, écrire sa réponse > Un ami demande si un concurrent va bien = Se taire, même s’il insiste > On découvre sa propre erreur dans des comptes déjà signés = La dire tout de suite et proposer une correction > Un client paie 9 000 € en billets, sans raison = Refuser, alerter, garder une trace
+
+## Refuser sans se fâcher
+
+Théo ne répond pas « jamais ». Il répond : « Je comprends que l’année t’inquiète. La commande sera livrée en janvier, donc elle appartient à janvier. En revanche, je peux préparer pour la banque un tableau des commandes déjà signées. C’est vrai, et c’est rassurant. » Garance repart avec une solution. Un bon refus propose toujours un autre chemin.
+
+%flux Refuser une demande : Écouter le besoin > Rappeler la règle > Dire le risque > Proposer une solution honnête > Garder une trace écrite
+
+? Un comptable salarié raconte à un journaliste le montant des salaires de son entreprise. Qu’a-t-il violé ?
++ Son obligation de discrétion
+~ Le secret professionnel de l’expert-comptable
+~ Rien, les salaires sont publics
+> Le comptable salarié est tenu à la discrétion par son contrat. Le secret professionnel, au sens du Code pénal, vise certaines professions, dont l’expert-comptable et son équipe.
+
+? Un expert-comptable soupçonne un blanchiment et prévient son client avant de faire sa déclaration. A-t-il bien agi ?
++ Non, il ne doit jamais prévenir le client
+~ Oui, par loyauté
+~ Oui, s’il le fait par écrit
+> Prévenir le client lui permettrait de cacher des preuves. La loi l’interdit.
+
+?! Un dirigeant demande à son expert-comptable de ne pas inscrire dans les comptes un procès qu’il risque de perdre. « Ça ferait peur aux actionnaires », dit-il. Quels devoirs sont en jeu, et que répondre ?
+> La probité et l’indépendance : l’expert-comptable doit garder son avis, même si le client insiste.
+> La règle comptable de prudence : une perte probable s’enregistre.
+> La réponse : refuser, expliquer que des comptes trompeurs sont un délit, proposer une note claire dans l’annexe. Si le client refuse, ne pas signer l’attestation et, au besoin, mettre fin à la mission.
+> **Règle.** L’avis de l’expert-comptable ne se vend pas.
+
+= Déontologie : Ensemble des devoirs moraux d’une profession.
+= Indépendance : Liberté de donner son avis sans pression ni intérêt caché.
+= Obligation de discrétion : Devoir du salarié de ne pas divulguer les informations de son employeur.
+= Secret professionnel : Devoir, puni par la loi, de ne pas révéler ce que l’on apprend dans certains métiers.
+= Blanchiment : Fait de donner une apparence honnête à de l’argent gagné par un délit.
+= TRACFIN : Service de l’État qui reçoit les déclarations de soupçon.
+= Radiation : Exclusion définitive de l’Ordre.
+
+!retenir Compétence, indépendance, probité, secret, loyauté. Et une phrase à garder : un refus poli vaut mieux qu’un faux signé.
+
+# Qui écrit les règles ? | 1
+
+« Où est-ce écrit ? » C’est la question préférée de Madame Delorme. Quand Nour affirme quelque chose, l’expert-comptable sourit et demande la source. Au début, Nour trouvait cela agaçant. Puis elle a compris : une règle sans source, c’est une rumeur.
+
+En 2026, la première question du sujet de l’UE 9 portait sur ce thème. Il fallait reconnaître un texte et dire sa place dans la hiérarchie. Voici de quoi répondre.
+
+## Une pyramide de textes
+
+%pyramide Du plus fort au plus précis : Union européenne > Lois : Code de commerce > Règlements de l’ANC, dont le plan comptable général > Recommandations, usages et avis des professionnels
+
+Le texte du dessous doit respecter celui du dessus. Un règlement ne peut pas contredire une loi, et la loi française doit respecter les directives européennes.
+
+| Source | Exemple | Ce qu’elle contient |
+| Droit européen | La directive comptable de 2013 | Les grands principes et les seuils |
+| Loi | Code de commerce, articles L. 123-12 et suivants | L’obligation de tenir des comptes, l’image fidèle, la prudence |
+| Décret | Partie réglementaire du même code | La durée de conservation, les livres, les seuils chiffrés |
+| Règlement de l’ANC | Le plan comptable général | Les règles détaillées et la liste des comptes |
+| Doctrine | Avis de l’Ordre, bulletins des commissaires aux comptes | Des explications, sans force obligatoire |
+| Jurisprudence | Décision d’un juge | La façon d’appliquer un texte à un cas |
+
+!attention [Ne confondez pas règlement et règlement] Un règlement **européen** s’applique directement dans tous les pays et passe avant la loi. Un règlement de l’**Autorité des normes comptables** est un texte français, placé sous la loi.
+
+## L’Autorité des normes comptables
+
+L’**ANC** écrit les règles comptables françaises. Elle a remplacé en 2009 deux organismes plus anciens. Elle réunit des professionnels, des juges, des représentants des entreprises et de l’État. Son règlement n’a d’effet qu’après une **homologation** par des ministres et une publication au Journal officiel.
+
+Elle remplit quatre missions :
+
+- écrire les règlements comptables ;
+- donner son avis sur les textes de loi qui touchent aux comptes ;
+- défendre la position française dans les discussions internationales ;
+- encourager la recherche en comptabilité.
+
+%flux La naissance d’un règlement comptable : L’ANC prépare un projet > Elle consulte la profession > Son collège vote > Les ministres homologuent > Le Journal officiel publie > Les entreprises appliquent
+
+Le règlement qui a rénové le plan comptable porte le numéro **2022-06**. Il s’applique aux exercices ouverts depuis le 1er janvier 2025. Les règles continuent de bouger : un autre règlement, sur les ventes, s’applique aux exercices ouverts à partir du 1er janvier 2027. Vous l’étudierez dans l’UE 10.
+
+## Les normes internationales
+
+Une entreprise japonaise et une entreprise française doivent pouvoir se comparer. Un organisme privé installé à Londres, l’**IASB**, écrit des normes internationales, les **IFRS**. L’Union européenne les a rendues obligatoires depuis 2005 pour les **comptes consolidés des groupes cotés**, c’est-à-dire les comptes qui additionnent toutes les sociétés d’un groupe présent en Bourse.
+
+| Comptes de… | Règles à suivre |
+| Colibri, SARL | Plan comptable général |
+| Une société cotée, seule | Plan comptable général |
+| Le groupe coté, consolidé | Normes IFRS |
+| Un groupe non coté, consolidé | Règles françaises, ou IFRS sur option |
+
+Colibri n’est donc pas concernée. En France, les comptes d’une société seule suivent toujours le plan comptable général.
+
+## Que contient le plan comptable général ?
+
+Il ne se réduit pas à une liste de numéros. On y trouve :
+
+- les **principes** à respecter ;
+- la définition des actifs, des passifs, des charges et des produits ;
+- les règles d’**évaluation** : à quelle valeur inscrire un bien ;
+- la **nomenclature** des comptes et leur fonctionnement ;
+- les modèles de bilan, de compte de résultat et d’annexe.
+
+## Citer une source à l’examen
+
+Le jury attend une réponse courte et précise. Trois éléments suffisent : **le nom** du texte, **son auteur**, **sa place**.
+
+!exemple [Une réponse type] « Le document est un règlement de l’Autorité des normes comptables, homologué par arrêté. C’est un texte de nature réglementaire. Il se situe sous la loi, c’est-à-dire sous le Code de commerce, et au-dessus de la doctrine, qui n’a pas de force obligatoire. »
+
+?! Classez ces textes du plus fort au plus faible : un avis de l’Ordre des experts-comptables, l’article L. 123-14 du Code de commerce, le règlement 2014-03 qui contient le plan comptable général, la directive comptable de 2013.
+> 1er rang : la directive de 2013, droit de l’Union européenne.
+> 2e rang : l’article L. 123-14 du Code de commerce, une loi.
+> 3e rang : le règlement 2014-03 de l’ANC, un texte réglementaire.
+> 4e rang : l’avis de l’Ordre, de la doctrine. Il aide, mais n’oblige pas.
+> **Règle.** Europe, loi, règlement, doctrine.
+
+? Une SARL française non cotée peut-elle établir ses comptes individuels en normes IFRS à la place du plan comptable général ?
++ Non, ses comptes individuels suivent le plan comptable général
+~ Oui, sur option
+~ Oui, si elle exporte
+> Les IFRS concernent les comptes consolidés. Pour ses comptes individuels, toute société française suit le plan comptable général.
+
+? Un règlement de l’ANC s’applique à partir de quel moment ?
++ Après son homologation et sa publication
+~ Dès le vote du collège
+~ Quand l’expert-comptable le décide
+> Tant qu’un arrêté ne l’a pas homologué, le règlement n’oblige personne.
+
+= Autorité des normes comptables : Organisme public qui écrit les règles comptables françaises, souvent appelé ANC.
+= Homologation : Validation d’un règlement par les ministres, qui le rend obligatoire.
+= IFRS : Normes comptables internationales, obligatoires pour les comptes consolidés des groupes cotés européens.
+= Comptes consolidés : Comptes d’un groupe entier, présentés comme s’il formait une seule entreprise.
+= Doctrine : Avis des spécialistes, utile mais sans force obligatoire.
+= Directive européenne : Texte de l’Union qui fixe un but, que chaque pays doit traduire dans sa loi.
+= Hiérarchie des normes : Ordre de force entre les textes : le plus bas doit respecter le plus haut.
+
+!retenir Europe, loi, règlement de l’ANC, doctrine. Pour Colibri, tout se joue entre le Code de commerce et le plan comptable général.
+
+# Dix principes pour une image fidèle | 1
+
+Madame Delorme propose un jeu à Nour. « Imagine que deux comptables tiennent les comptes de Colibri, chacun dans son coin, sans se parler. Doivent-ils arriver au même résultat ? » Nour réfléchit. « Presque », dit-elle. « Et qu’est-ce qui les rapproche ? » La réponse tient en un mot : les principes.
+
+Les principes sont les règles du jeu. Quand aucun article ne répond, c’est vers eux qu’on se tourne. À l’examen, on vous demande souvent de **nommer** celui qui explique une écriture.
+
+## Le but : l’image fidèle
+
+Les comptes doivent donner une **image fidèle** du patrimoine, de la situation financière et du résultat de l’entreprise. Tous les autres principes servent celui-là. Si une règle, appliquée dans un cas très particulier, donnait une image trompeuse, il faudrait s’en écarter et l’expliquer dans l’annexe. C’est rarissime.
+
+## Les principes, un par un
+
+| Principe | Ce qu’il dit | Chez Colibri |
+| Régularité | On respecte les règles | Théo applique le plan comptable général |
+| Sincérité | On les applique de bonne foi | Il ne cache pas une dette embarrassante |
+| Prudence | On ne transmet pas au futur un risque déjà présent | Une perte probable est inscrite, un gain probable non |
+| Continuité d’exploitation | On suppose que l’entreprise va continuer | Les machines ne sont pas évaluées au prix de la casse |
+| Indépendance des exercices | Chaque année porte ses charges et ses produits | Le loyer de janvier n’est pas une charge de décembre |
+| Permanence des méthodes | On ne change pas de méthode sans raison | Le stock est toujours évalué de la même façon |
+| Coût historique | Un bien entre à sa valeur du jour de l’achat | Un terrain acheté 50 000 € reste à 50 000 € s’il prend de la valeur |
+| Non-compensation | On ne mélange pas une dette et une créance | 300 € dus par un client et 200 € dus à un fournisseur restent séparés |
+| Intangibilité du bilan d’ouverture | Le bilan du 1er janvier est celui du 31 décembre | On ne réécrit pas le passé |
+| Importance significative | On signale ce qui peut changer un avis | Une agrafeuse n’a pas besoin d’un chapitre dans l’annexe |
+
+Ajoutez-y la **comparabilité** : les comptes de cette année doivent pouvoir se lire à côté de ceux de l’an dernier.
+
+## La prudence, un principe à deux vitesses
+
+C’est le plus demandé, et le plus mal expliqué. La prudence traite différemment les bonnes et les mauvaises nouvelles.
+
+%matrice Une nouvelle arrive avant la clôture : Perte certaine = On l’enregistre > Perte seulement probable = On l’enregistre aussi, avec une provision ou une dépréciation > Gain certain = On l’enregistre > Gain seulement probable = On attend, sans rien inscrire
+
+!exemple [Deux procès] Colibri est en procès avec un ancien fournisseur. L’avocat pense qu’elle devra payer 3 000 €. Elle est aussi en procès avec un assureur, qui lui devra sans doute 5 000 €. Le premier procès s’inscrit dans les comptes. Le second non : on attend que le gain soit sûr. Ce n’est pas du pessimisme, c’est une protection pour le lecteur.
+
+## L’indépendance des exercices, le principe du 31 décembre
+
+Le Code de commerce découpe la vie de l’entreprise en tranches d’un an. Mais la vie, elle, ne s’arrête pas le 31 décembre. Une assurance payée en octobre couvre une partie de l’année suivante. Un client livré en décembre recevra sa facture en janvier. Presque tout le travail d’inventaire consiste à remettre chaque chose dans la bonne année.
+
+On parle aussi de **spécialisation des exercices** ou de séparation des exercices. Ces mots désignent la même idée.
+
+## Permanence ne veut pas dire immobilité
+
+On peut changer de méthode si la nouvelle donne une meilleure information, ou si une règle l’impose. Il faut alors l’expliquer dans l’annexe. Ce que l’on interdit, c’est de changer tous les ans pour choisir la méthode qui arrange.
+
+## Principe ou écriture ?
+
+Le jury pose souvent la question à l’envers : voici une écriture, quel principe la justifie ?
+
+| Écriture ou choix | Principe |
+| Enregistrer les intérêts d’emprunt courus au 31 décembre | Indépendance des exercices |
+| Déprécier la créance d’un client en difficulté | Prudence |
+| Garder un immeuble à son prix d’achat de 1998 | Coût historique |
+| Inscrire séparément la dette et la créance d’une même société | Non-compensation |
+| Reprendre au 1er janvier les soldes du 31 décembre | Intangibilité du bilan d’ouverture |
+| Amortir une machine sur dix ans | Continuité d’exploitation, et indépendance des exercices |
+
+!attention [Donnez une raison] Le nom du principe ne suffit pas. Écrivez une phrase qui le relie au cas : « Les intérêts de novembre et décembre correspondent à un service rendu cette année. Selon le principe d’indépendance des exercices, ils sont une charge de l’année, même s’ils seront payés en mars. »
+
+?! Une entreprise possède un terrain acheté 80 000 €, qui en vaut 200 000 aujourd’hui. Elle doit 12 000 € à un fournisseur, qui lui doit aussi 4 000 €. Le dirigeant veut inscrire le terrain à 200 000 € et une dette de 8 000 €. Que répondre ?
+> Le terrain reste à 80 000 € : c’est le principe du coût historique. Le gain de 120 000 € est seulement possible, et la prudence interdit de l’inscrire.
+> La dette reste à 12 000 € et la créance à 4 000 € : c’est la non-compensation entre actifs et passifs.
+> On peut signaler la vraie valeur du terrain dans l’annexe, si elle est utile au lecteur.
+> **Règle.** On n’inscrit pas un gain qui n’est pas réalisé, et on ne cache pas une dette derrière une créance.
+
+? Le 28 décembre, un avocat écrit que Colibri gagnera probablement 10 000 € dans un procès l’an prochain. Que fait-on ?
++ Rien dans les comptes, car le gain est seulement probable
+~ On inscrit un produit de 10 000 €
+~ On inscrit la moitié, par prudence
+> Un gain probable ne s’enregistre pas. Une information dans l’annexe est possible.
+
+? Quel principe impose de ne pas modifier les soldes d’ouverture pour corriger une vieille erreur ?
++ L’intangibilité du bilan d’ouverture
+~ La prudence
+~ La régularité
+> Le bilan du 1er janvier doit être identique à celui du 31 décembre. La correction passe par les comptes de l’année en cours.
+
+= Image fidèle : But de la comptabilité : montrer la situation réelle de l’entreprise.
+= Prudence : Principe qui fait inscrire les pertes probables, mais pas les gains probables.
+= Continuité d’exploitation : Hypothèse selon laquelle l’entreprise va poursuivre son activité.
+= Indépendance des exercices : Principe qui rattache à chaque année ses propres charges et produits.
+= Permanence des méthodes : Principe qui impose de garder les mêmes méthodes d’une année à l’autre.
+= Coût historique : Valeur d’un bien au jour de son entrée dans l’entreprise.
+= Non-compensation : Interdiction de soustraire une dette d’une créance, ou une charge d’un produit.
+= Intangibilité du bilan d’ouverture : Principe selon lequel le bilan d’ouverture est égal au bilan de clôture précédent.
+
+!retenir La perte probable entre dans les comptes, le gain probable reste à la porte. Chaque année porte ses charges, toutes ses charges, et rien que ses charges.
+
+# Suivre l’argent et les choses | 1
+
+Nour a étalé des photos sur la table. Un rouleau de toile qui arrive par camion. Un virement qui part de la banque. Une salariée qui coud. Un client qui repart avec un cerf-volant sous le bras. « Raconte-moi ce qui bouge », dit Théo. Avant d’écrire des comptes, il faut apprendre à **voir** les mouvements.
+
+## Un échange, deux flux
+
+Une opération est presque toujours un échange. Quelque chose part, quelque chose arrive. Le comptable appelle ces mouvements des **flux**.
+
+| Flux | Ce qui se déplace | Exemple |
+| Flux réel | Un bien ou un service | Un rouleau de toile entre dans l’atelier |
+| Flux monétaire | De l’argent | 480 € quittent la banque |
+
+Quand Colibri achète de la toile et paie tout de suite, les deux flux se croisent le même jour. Quand elle paie un mois plus tard, le second flux est en retard. Entre les deux, il reste une **dette**. C’est aussi un flux, un peu particulier : une promesse.
+
+%flux Un achat payé plus tard : La toile arrive > Une dette naît envers le fournisseur > Trente jours passent > L’argent part > La dette disparaît
+
+## D’où ça vient, où ça va
+
+Voici l’idée qui fait tenir toute la comptabilité. Pour chaque opération, on se demande deux choses.
+
+- **Où va la richesse ?** C’est l’**emploi**, l’usage que l’on en fait.
+- **D’où vient-elle ?** C’est la **ressource**, l’origine.
+
+L’emploi est toujours égal à la ressource. Rien n’apparaît par magie et rien ne s’évapore.
+
+| Opération | Emploi : où va la richesse ? | Ressource : d’où vient-elle ? |
+| Garance apporte 40 000 € à la création | Dans la banque | De Garance, associée |
+| Colibri emprunte 30 000 € | Dans la banque | De la banque prêteuse |
+| Elle achète une machine à coudre 6 000 €, payée comptant | Dans la machine | De la banque |
+| Elle achète 1 500 € de toile à crédit | Dans la toile | Du fournisseur, qui accepte d’attendre |
+| Elle vend 900 € de cerfs-volants, payés comptant | Dans la banque | De la vente |
+| Elle paie 1 500 € au fournisseur | Dans l’effacement de la dette | De la banque |
+
+Lisez la dernière ligne deux fois. Payer une dette est bien un emploi : l’argent sert à éteindre ce que l’on doit.
+
+## Quand la même chose passe d’une poche à l’autre
+
+Parfois, rien n’entre ni ne sort de l’entreprise. Garance prend 200 € au distributeur pour la caisse du magasin. L’emploi est la caisse, la ressource est la banque. L’entreprise n’est ni plus riche, ni plus pauvre. L’argent a seulement changé de poche.
+
+Cela permet de séparer deux grandes familles d’opérations.
+
+- Celles qui changent la **composition** du patrimoine : acheter une machine, rembourser un emprunt, déposer un chèque.
+- Celles qui changent la **richesse** : vendre plus cher que le coût, consommer, payer un loyer.
+
+Les premières ne touchent que le bilan. Les secondes passent par le résultat.
+
+## Le bilan de naissance de Colibri
+
+Suivons les premiers jours de l’entreprise. À chaque étape, on compare la colonne de ce qu’elle possède et celle de l’origine de l’argent.
+
+| Étape | Ce qu’elle possède | D’où cela vient |
+| Apport de Garance, 40 000 € | Banque 40 000 | Capital 40 000 |
+| Emprunt de 30 000 € | Banque 70 000 | Capital 40 000, emprunt 30 000 |
+| Achat de machines, 25 000 €, payé | Machines 25 000, banque 45 000 | Capital 40 000, emprunt 30 000 |
+| Achat de toile à crédit, 5 000 € | Machines 25 000, stock 5 000, banque 45 000 | Capital 40 000, emprunt 30 000, fournisseur 5 000 |
+
+À chaque ligne, les totaux sont égaux : 40 000, puis 70 000, encore 70 000, et enfin 75 000. L’égalité n’est pas un hasard. Elle vient de ce que chaque emploi a sa ressource.
+
+!retenir [L’égalité fondamentale] Ce que l’entreprise possède est toujours égal à ce qu’elle doit à ses associés et aux autres. En langage comptable : **actif = passif**.
+
+## S’entraîner à voir
+
+!exemple [Un samedi sur la digue] Un père achète un cerf-volant 45 € et paie en billets. Flux réel : un cerf-volant sort. Flux monétaire : 45 € entrent. Emploi : la caisse. Ressource : la vente. Une heure plus tard, une école réserve un atelier et versera l’argent le mois prochain. Le service n’est pas encore rendu, aucun argent n’a bougé. Il ne s’est encore rien passé pour les comptes.
+
+Un simple devis, une réservation ou une promesse de vente ne créent pas d’écriture. Il faut un fait : une livraison, un service rendu, un paiement.
+
+?! Donnez l’emploi et la ressource : a) Colibri reçoit un virement de 2 000 € d’un client qui devait cette somme ; b) elle paie 700 € de loyer ; c) un fournisseur accepte de transformer une dette de 3 000 € en prêt sur deux ans ; d) elle rembourse 1 000 € de son emprunt.
+> a) Emploi : la banque. Ressource : la créance du client, qui disparaît.
+> b) Emploi : la jouissance du local, une charge. Ressource : la banque.
+> c) Emploi : l’effacement de la dette de fournisseur. Ressource : le nouvel emprunt. L’entreprise doit toujours 3 000 €, mais autrement.
+> d) Emploi : l’effacement d’une partie de l’emprunt. Ressource : la banque.
+> **Règle.** Une créance ou un bien qui disparaît est une ressource. Une dette qui disparaît est un emploi.
+
+? Colibri achète une machine 6 000 € et la paie comptant. Est-elle devenue plus pauvre ?
++ Non, elle a remplacé de l’argent par une machine
+~ Oui, de 6 000 €
+~ Oui, mais seulement si la machine est neuve
+> Seule la composition du patrimoine change. L’usure de la machine, elle, appauvrira l’entreprise au fil des années.
+
+? Un client signe un bon de commande de 5 000 € pour le mois prochain, sans rien verser. Que fait le comptable ?
++ Rien pour l’instant
+~ Il enregistre une vente de 5 000 €
+~ Il enregistre une dette de 5 000 €
+> La commande n’est pas encore exécutée. Il n’y a ni livraison, ni service, ni paiement.
+
+= Flux réel : Déplacement d’un bien ou d’un service.
+= Flux monétaire : Déplacement d’argent.
+= Emploi : Usage que l’on fait d’une richesse, sa destination.
+= Ressource : Origine d’une richesse.
+= Patrimoine : Ensemble de ce que l’on possède et de ce que l’on doit.
+
+!retenir Pour chaque opération, demandez-vous où va la richesse et d’où elle vient. L’emploi et la ressource sont toujours égaux.
+
+# Débit à gauche, crédit à droite | 1
+
+Les mots « débit » et « crédit » font peur à presque tout le monde le premier jour. Nour avait même fait un cauchemar, dit-elle, avec des colonnes qui la poursuivaient. Théo a pris une feuille, a tracé un grand T et a dit : « Oublie ta banque. Oublie ce que tu crois savoir. À gauche, c’est le débit. À droite, c’est le crédit. C’est tout. »
+
+## Un T, deux côtés
+
+Un **compte** est un tableau qui rassemble tous les mouvements d’une même nature. On le dessine comme un T. Le côté gauche s’appelle le **débit**, le côté droit le **crédit**. Ces mots ne veulent dire ni « bien » ni « mal », ni « plus » ni « moins ». Ce sont des noms de côtés.
+
+La règle qui relie les côtés aux flux est simple :
+
+- l’**emploi** s’écrit au **débit** ;
+- la **ressource** s’écrit au **crédit**.
+
+## Pourquoi la banque dit-elle le contraire ?
+
+Votre relevé bancaire affiche « crédit : 1 500 € » quand votre salaire arrive. Dans vos propres comptes, cet argent serait au débit. Qui a tort ? Personne. Le relevé est écrit du point de vue **de la banque**. Quand elle garde vos 1 500 €, elle vous les doit : c’est une dette pour elle, donc un crédit. Vous regardez le même billet de l’autre côté de la vitre.
+
+## Qui augmente de quel côté ?
+
+| Famille de comptes | Augmente au | Diminue au |
+| Ce que l’on possède : machines, stocks, clients, banque | Débit | Crédit |
+| Ce que l’on doit, et l’argent des associés : capital, emprunts, fournisseurs | Crédit | Débit |
+| Les charges : achats, loyers, salaires | Débit | Crédit |
+| Les produits : ventes, services | Crédit | Débit |
+
+Une astuce pour s’en souvenir : les **charges** se comportent comme ce que l’on possède, car dépenser est un emploi. Les **produits** se comportent comme les dettes, car vendre est une ressource.
+
+## La partie double en action
+
+Chaque opération touche au moins deux comptes. Le total écrit au débit est toujours égal au total écrit au crédit.
+
+%ecriture 4 janvier | Achat de fil à coudre, payé par carte
+d 601 Achats de matières premières = 60
+c 512 Banques = 60
+
+Le fil entre et sert à fabriquer : c’est l’emploi, au débit. L’argent sort de la banque : c’est la ressource, au crédit. Pour l’instant, on laisse la TVA de côté. Elle arrive au module suivant.
+
+%ecriture 9 janvier | Vente de cerfs-volants, encaissée en espèces
+d 53 Caisse = 135
+c 701 Ventes de produits finis = 135
+
+%ecriture 12 janvier | Remboursement d’une partie de l’emprunt
+d 164 Emprunts auprès des établissements de crédit = 1 000
+c 512 Banques = 1 000
+
+Une écriture peut avoir trois lignes, ou dix. Elle doit seulement être équilibrée.
+
+%ecriture 15 janvier | Achat de deux machines, dont une partie payée plus tard
+d 2154 Matériel industriel = 9 000
+c 512 Banques = 4 000
+c 404 Fournisseurs d’immobilisations = 5 000
+
+## Le solde, la différence qui parle
+
+À la fin du mois, on additionne chaque côté d’un compte. La différence s’appelle le **solde**.
+
+| Compte 512 Banques | Débit | Crédit |
+| Solde au 1er janvier | 8 500 | |
+| Carte, fil à coudre | | 60 |
+| Remboursement d’emprunt | | 1 000 |
+| Machines | | 4 000 |
+| Virement d’un client | 2 300 | |
+| **Totaux** | 10 800 | 5 060 |
+
+Le débit dépasse le crédit de 10 800 − 5 060 = **5 740 €**. Le compte a un **solde débiteur** de 5 740 €. C’est l’argent disponible.
+
+- Si le débit est plus grand que le crédit, le solde est **débiteur**.
+- Si le crédit est plus grand, le solde est **créditeur**.
+- S’ils sont égaux, le compte est **soldé**.
+
+!attention [Les soldes impossibles] Une caisse créditrice n’existe pas : on ne sort pas des billets que l’on n’a pas. Un compte de client créditeur est suspect : il a peut-être payé deux fois. Un compte de fournisseur débiteur aussi. Un solde anormal est un message, il faut le lire.
+
+## Trouver l’écriture en quatre questions
+
+%flux La méthode de Théo : Quels comptes sont touchés ? > À quelle famille appartiennent-ils ? > Augmentent-ils ou diminuent-ils ? > Le débit égale-t-il le crédit ?
+
+!exemple [La méthode sur un cas] Un client règle 700 € par virement pour une vente déjà enregistrée. Comptes touchés : la banque et le client. Ce sont deux choses que l’on possède. La banque augmente : débit 512. La créance diminue : crédit 411. Total : 700 au débit, 700 au crédit. L’écriture est bonne.
+
+## L’erreur que tout le monde fait une fois
+
+On enregistre parfois la vente une seconde fois au moment du paiement. C’est faux. La vente a déjà été comptée le jour de la livraison. Le jour du virement, on ne vend rien : on transforme une créance en argent. Le compte 701 ne bouge pas.
+
+?! Passez les écritures de Colibri, sans TVA : a) le 2 février, Garance apporte 10 000 € de plus au capital, versés à la banque ; b) le 5 février, loyer de 700 € payé par virement ; c) le 8 février, vente à crédit de 1 200 € de cerfs-volants au magasin Gribouille ; d) le 28 février, Gribouille paie 1 200 €.
+> %ecriture 2 février | Apport de Garance
+> d 512 Banques = 10 000
+> c 101 Capital = 10 000
+> %ecriture 5 février | Loyer du mois
+> d 613 Locations = 700
+> c 512 Banques = 700
+> %ecriture 8 février | Vente à crédit, magasin Gribouille
+> d 411 Clients = 1 200
+> c 701 Ventes de produits finis = 1 200
+> %ecriture 28 février | Règlement de Gribouille
+> d 512 Banques = 1 200
+> c 411 Clients = 1 200
+> Vérifiez chaque écriture : le total au débit égale le total au crédit. Le compte 411 est soldé à la fin du mois.
+> **Règle.** Une vente à crédit se note en deux temps : la créance, puis l’argent.
+
+? Le compte 401 Fournisseurs a reçu 3 400 € au crédit et 2 900 € au débit. Quel est son solde, et que veut-il dire ?
++ 500 € créditeur : l’entreprise doit encore 500 €
+~ 500 € débiteur : le fournisseur doit 500 €
+~ 6 300 € créditeur
+> Le crédit dépasse le débit de 500 €. Pour un compte de fournisseur, c’est la somme qui reste à payer.
+
+? Une charge augmente. De quel côté l’écrit-on ?
++ Au débit
+~ Au crédit
+~ Cela dépend du mode de paiement
+> Une charge est un emploi. Elle s’écrit au débit, qu’elle soit payée tout de suite ou plus tard.
+
+= Compte : Tableau qui rassemble toutes les opérations d’une même nature.
+= Débit : Côté gauche d’un compte, celui des emplois.
+= Crédit : Côté droit d’un compte, celui des ressources.
+= Solde : Différence entre le total du débit et le total du crédit.
+= Solde débiteur : Solde d’un compte dont le débit est le plus grand.
+= Solde créditeur : Solde d’un compte dont le crédit est le plus grand.
+
+!retenir L’emploi au débit, la ressource au crédit. Et toujours, dans chaque écriture, deux totaux égaux.
 
 # Le plan de comptes, une carte du pays | 1
 
-Le jour de l’examen, vous avez le droit à la liste des comptes. Encore faut-il savoir la lire. Voyez-la comme une carte : le premier chiffre donne la région, le deuxième la ville, les suivants la rue.
+Le jour de l’examen, vous avez le droit à la liste des comptes, sans aucune note. Encore faut-il savoir la lire. Nour a passé une soirée à essayer de l’apprendre par cœur. Mauvaise idée. « On n’apprend pas un annuaire, lui a dit Madame Delorme. On apprend à s’y retrouver. »
+
+Voyez la liste comme une carte. Le premier chiffre donne la région, le deuxième la ville, les suivants la rue.
+
+## Les huit régions
+
+| Classe | Ce qu’on y trouve | Document |
+| 1 | Capitaux propres et emprunts | Bilan |
+| 2 | Immobilisations : ce qui sert longtemps | Bilan |
+| 3 | Stocks | Bilan |
+| 4 | Tiers : clients, fournisseurs, salariés, État | Bilan |
+| 5 | Argent : banque, caisse, placements | Bilan |
+| 6 | Charges : ce qui appauvrit | Compte de résultat |
+| 7 | Produits : ce qui enrichit | Compte de résultat |
+| 8 | Comptes spéciaux, peu utilisés | Aucun des deux |
+
+Les classes 1 à 5 racontent ce que l’entreprise possède et doit. Les classes 6 et 7 racontent l’année. Au 1er janvier, les classes 6 et 7 repartent de zéro, les autres continuent.
 
 ## Lire un numéro
 
 | Numéro | Ce qu’il dit |
 | 6 | Une charge |
-| 62 | Une charge payée à l’extérieur, autre que les achats |
+| 62 | Un service extérieur, deuxième groupe |
 | 622 | Une rémunération d’intermédiaire ou des honoraires |
 | 6226 | Les honoraires, par exemple ceux d’un avocat |
 
-Une entreprise peut ajouter des chiffres pour ses besoins : 6226 01 pour l’avocat, 6226 02 pour le notaire. Elle ne peut pas changer le début.
+Plus il y a de chiffres, plus on est précis. Une entreprise peut ajouter des chiffres pour ses besoins : 622601 pour l’avocat, 622602 pour l’expert-comptable. Elle ne peut pas changer le début.
 
-## Trois repères qui font gagner du temps
+À l’examen, utilisez le compte le plus précis de la liste officielle. Trois chiffres suffisent souvent, mais 6241 vaut mieux que 624 quand le sujet parle du transport d’un achat.
+
+## Quatre repères qui font gagner du temps
 
 - Un **8** en deuxième position dans la classe 2 annonce un **amortissement** : 2154 pour la machine, 28154 pour son usure.
-- Un **9** en deuxième position annonce une **dépréciation** : 37 pour le stock, 397 pour sa perte de valeur.
+- Un **9** en deuxième position dans les classes 2 à 5 annonce une **dépréciation** : 37 pour le stock, 397 pour sa perte de valeur.
 - Un **9** en troisième position dans les classes 6 et 7 annonce une **réduction** : 607 et 6097, 707 et 7097.
+- Un **8** en troisième position dans la classe 4 annonce souvent une facture **pas encore arrivée** : 408 pour les achats, 418 pour les ventes.
+
+Il existe aussi des miroirs entre les charges et les produits.
+
+| Charge | Produit | Le point commun |
+| 607 Achats de marchandises | 707 Ventes de marchandises | Les marchandises |
+| 656 Pertes de change commerciales | 756 Gains de change commerciaux | Le change |
+| 657 Valeur comptable des biens cédés | 757 Prix de vente des biens cédés | La cession |
+| 665 Escomptes accordés | 765 Escomptes obtenus | L’escompte |
+| 681 Dotations d’exploitation | 781 Reprises d’exploitation | L’usure et les risques |
+
+Si vous connaissez l’un, vous trouvez l’autre.
+
+## Trois étages dans les charges et les produits
+
+| Étage | Charges | Produits | Il parle de… |
+| Exploitation | 60 à 65, et 681 | 70 à 75, et 781 | Le métier de tous les jours |
+| Financier | 66, et 686 | 76, et 786 | L’argent prêté, emprunté ou placé |
+| Exceptionnel | 67, et 687 | 77, et 787 | Des événements majeurs et inhabituels |
+
+Depuis 2025, l’étage exceptionnel est presque vide. Il n’accueille que ce qui est directement lié à un événement **majeur et inhabituel**, par exemple une inondation qui détruit l’atelier. Une amende ou la vente d’une vieille camionnette restent à l’étage de l’exploitation.
 
 ## Les faux jumeaux
 
@@ -24112,65 +24883,614 @@ Une entreprise peut ajouter des chiffres pour ses besoins : 6226 01 pour l’avo
 | 401 Fournisseurs | 404 Fournisseurs d’immobilisations | Achat courant ou bien durable |
 | 411 Clients | 462 Créances sur cessions d’immobilisations | Vente du métier ou vente d’une machine |
 | 607 Achats de marchandises | 601 Achats de matières premières | On revend tel quel, ou on transforme |
-| 606 Achats non stockés | 607 Achats de marchandises | Eau, énergie, petites fournitures, ou produits à revendre |
+| 606 Achats non stockés | 602 Autres approvisionnements stockés | Consommés tout de suite, ou gardés en réserve |
 | 701 Ventes de produits finis | 707 Ventes de marchandises | On l’a fabriqué, ou on l’a acheté pour le revendre |
 | 706 Prestations de services | 708 Produits des activités annexes | Le métier, ou un à-côté comme un port facturé |
-| 665 Escomptes accordés | 6616 Intérêts bancaires | Un cadeau au client pressé, ou le prix d’une avance de la banque |
+| 613 Locations | 612 Redevances de crédit-bail | Simple location, ou location avec option d’achat |
 | 164 Emprunts | 519 Concours bancaires courants | Un prêt sur plusieurs années, ou un découvert |
+| 271 Titres immobilisés | 503 Actions de placement | Gardés longtemps, ou achetés pour revendre |
 
-!exemple [Une boulangerie] La farine est au compte 601, car elle est transformée. Les canettes vendues telles quelles sont au 607. Les baguettes se vendent au 701. Et l’électricité du four ? Au 606.
+!exemple [Une boulangerie] La farine est au compte 601, car elle est transformée. Les canettes vendues telles quelles sont au 607. Les baguettes se vendent au 701, les canettes au 707. Et l’électricité du four ? Au 606. Les sacs en papier donnés aux clients ? Au 602, avec les emballages.
 
-?! Une école de danse achète des chaussons pour les revendre, paie une affiche et encaisse des cours. Donnez les trois comptes.
+## Où ranger chez Colibri ?
+
+| Ce que l’entreprise achète | Compte |
+| Toile de spi et baguettes de carbone | 601 |
+| Seaux et pelles à revendre | 607 |
+| Cartons d’expédition, gardés en réserve | 602 |
+| Électricité, eau, petites fournitures | 606 |
+| Loyer de l’atelier | 613 |
+| Réparation d’une machine | 615 |
+| Assurance | 616 |
+| Honoraires de Madame Delorme | 6226 |
+| Affiches et site publicitaire | 623 |
+| Billets de train de Garance | 625 |
+| Téléphone et internet | 626 |
+| Frais de tenue de compte | 627 |
+
+?! Une école de danse achète des chaussons pour les revendre, paie une affiche, encaisse des cours, achète une barre d’exercice de 1 800 € prévue pour dix ans et loue sa salle à une troupe un dimanche par mois. Donnez les cinq comptes.
 > Les chaussons revendus tels quels : 607, achats de marchandises.
 > L’affiche : 623, publicité, publications, relations publiques.
 > Les cours : 706, prestations de services.
+> La barre d’exercice : classe 2, car elle servira dix ans. Compte 2154 ou 218 selon la nature du matériel.
+> La location du dimanche : 708, produits des activités annexes. Ce n’est pas le métier de l’école.
+> **Règle.** Cherchez d’abord la nature de l’opération, ensuite le numéro.
 
-= Compte : Tableau qui rassemble toutes les opérations d’une même nature.
-= Classe : Premier chiffre d’un compte. Il indique la grande famille.
+? Que désigne le compte 28183 ?
++ L’amortissement du matériel de bureau et informatique
+~ Le matériel informatique en location
+~ La dépréciation du matériel informatique
+> Le 8 en deuxième position annonce un amortissement. On enlève ce 8 et on lit 2183 : matériel de bureau et informatique.
+
+? Une entreprise paie une contravention de stationnement. À quel étage du résultat va-t-elle, depuis 2025 ?
++ À l’exploitation, compte 658
+~ À l’exceptionnel, compte 671
+~ Au financier, compte 668
+> L’amende n’est pas un événement majeur et inhabituel. L’ancien compte 671 n’existe plus.
+
+= Classe : Premier chiffre d’un compte, qui indique la grande famille.
+= Nomenclature : Liste officielle des comptes, avec leurs numéros et leurs noms.
 = Subdivision : Chiffre ajouté pour rendre un compte plus précis.
+= Résultat exceptionnel : Charges et produits directement liés à un événement majeur et inhabituel.
 
-!retenir Cherchez d’abord la nature de l’opération, ensuite le numéro. Jamais l’inverse.
+!retenir Classes 1 à 5 pour le bilan, 6 et 7 pour le résultat. Un 8 pour l’usure, un 9 pour la perte de valeur ou la réduction.
+
+# De la pièce à la balance | 1
+
+Vendredi, 17 heures. Il y a sur le bureau de Théo une pile de factures, trois tickets de caisse froissés et un relevé de banque. Lundi, tout cela sera devenu un tableau propre d’une page. Entre les deux, il y a une chaîne. Chaque maillon a son nom, et chaque maillon peut casser.
+
+%flux La chaîne comptable : Pièce justificative > Journal > Grand livre > Balance > Inventaire > Comptes annuels
+
+## Premier maillon : la pièce
+
+Pas d’écriture sans **pièce justificative**. C’est la preuve : une facture, un relevé de banque, un bulletin de paie, un contrat, un ticket de caisse. La pièce peut être en papier ou sous forme de fichier. Elle porte une date et une référence, qui permettent de la retrouver.
+
+| Pièce | Vient de l’extérieur ou de l’intérieur ? | Ce qu’elle prouve |
+| Facture d’achat | Extérieur | Une dette |
+| Facture de vente | Intérieur | Une créance |
+| Relevé bancaire | Extérieur | Des mouvements d’argent |
+| Bulletin de paie | Intérieur | Un salaire et des cotisations |
+| Bordereau de remise de chèques | Intérieur | Un dépôt à la banque |
+| Note interne signée | Intérieur | Une correction, un calcul d’inventaire |
+
+On classe les pièces dans l’ordre, avec un numéro. Théo a une règle : toute personne qui ouvre le classeur doit retrouver une pièce en moins d’une minute.
+
+## Deuxième maillon : le journal
+
+Le **journal** enregistre les écritures **dans l’ordre des dates**, une par une. Chaque écriture porte une date, les comptes, les montants, un libellé et la référence de la pièce.
+
+%ecriture 6 mars | Facture n° 311 de Gribouille, cerfs-volants
+d 411 Clients = 840
+c 701 Ventes de produits finis = 840
+
+%ecriture 7 mars | Facture F-88, réparation de la machine à coudre
+d 615 Entretien et réparations = 120
+c 401 Fournisseurs = 120
+
+Une écriture validée ne s’efface plus. Le logiciel la verrouille. Si elle est fausse, on la corrige par une nouvelle écriture, visible de tous. Une comptabilité où l’on peut effacer n’a aucune valeur de preuve.
+
+## Corriger proprement
+
+Théo a enregistré une facture de 120 € au compte 625 au lieu du 615. Deux méthodes existent.
+
+- La **contre-passation** : on écrit l’écriture à l’envers pour l’annuler, puis on passe la bonne. C’est la plus claire.
+- Le **virement de compte** : on passe seulement la différence, ici 615 au débit et 625 au crédit.
+
+%ecriture 9 mars | Annulation de l’écriture du 7 mars
+d 401 Fournisseurs = 120
+c 625 Déplacements, missions et réceptions = 120
+
+%ecriture 9 mars | Écriture correcte, facture F-88
+d 615 Entretien et réparations = 120
+c 401 Fournisseurs = 120
+
+## Troisième maillon : le grand livre
+
+Le journal raconte la semaine dans l’ordre. Mais combien doit Gribouille, au juste ? Il faudrait relire tout le journal. Le **grand livre** range les mêmes écritures autrement : **compte par compte**.
+
+| Grand livre, compte 411 Gribouille | Débit | Crédit | Solde |
+| 8 février, facture n° 295 | 1 200 | | 1 200 débiteur |
+| 28 février, virement | | 1 200 | 0 |
+| 6 mars, facture n° 311 | 840 | | 840 débiteur |
+
+Le journal et le grand livre contiennent la même information. Seul le rangement change. Le logiciel remplit le second tout seul à partir du premier.
+
+## Quatrième maillon : la balance
+
+La **balance** résume tout sur une page. Une ligne par compte, avec ses totaux et son solde.
+
+| Compte | Total débit | Total crédit | Solde débiteur | Solde créditeur |
+| 101 Capital | 0 | 40 000 | | 40 000 |
+| 164 Emprunts | 2 000 | 30 000 | | 28 000 |
+| 2154 Matériel | 25 000 | 0 | 25 000 | |
+| 401 Fournisseurs | 9 000 | 14 000 | | 5 000 |
+| 411 Clients | 21 000 | 16 000 | 5 000 | |
+| 512 Banques | 86 000 | 46 000 | 40 000 | |
+| 601 Achats | 14 000 | 0 | 14 000 | |
+| 613 Locations | 2 000 | 0 | 2 000 | |
+| 641 Salaires | 8 000 | 0 | 8 000 | |
+| 701 Ventes | 0 | 21 000 | | 21 000 |
+| **Totaux** | 167 000 | 167 000 | 94 000 | 94 000 |
+
+Trois contrôles se font en un coup d’œil :
+
+- le total des débits égale le total des crédits ;
+- le total des soldes débiteurs égale le total des soldes créditeurs ;
+- le total des mouvements de la balance égale le total du journal.
+
+!attention [Une balance équilibrée peut être fausse] Si Théo enregistre 120 € au mauvais compte, la balance reste équilibrée. S’il oublie une facture entière, aussi. S’il la saisit deux fois, encore. La balance voit les erreurs d’équilibre. Elle ne voit ni l’oubli, ni le doublon, ni le mauvais compte.
+
+## Les comptes auxiliaires
+
+Colibri a cent vingt clients. Ouvrir cent vingt comptes dans la balance la rendrait illisible. On crée donc un compte **auxiliaire** par client, et un seul compte **collectif**, 411, qui les additionne. La somme des soldes auxiliaires doit être égale au solde du compte collectif. C’est encore un contrôle, et c’est le plus utile de tous en fin de mois.
+
+| Client | Solde |
+| Gribouille | 840 |
+| Mairie de Berck | 1 660 |
+| Magasins Bulle d’Air | 2 500 |
+| **Total, égal au compte 411** | 5 000 |
+
+## Un journal ou plusieurs ?
+
+Dans la pratique, on sépare les journaux : achats, ventes, banque, caisse, opérations diverses. Chacun peut être confié à une personne. Le logiciel les regroupe ensuite. À l’examen, on vous demande presque toujours un **journal unique**.
+
+!scene Un vendredi, la balance des clients affiche 5 000 €, mais la liste des clients donne 5 300 €. Nour cherche deux heures. Elle trouve enfin : un chèque de 300 € de la mairie a été enregistré au compte 411, sans préciser le nom du client. Le total collectif était juste, le détail ne l’était pas. Depuis, elle fait ce contrôle chaque semaine, quand il y a peu de lignes à relire.
+
+?! À partir de ce journal, établissez le solde du compte 512 et du compte 401, puis vérifiez l’équilibre. 2 avril : achat de toile à crédit, 900 €. 5 avril : vente encaissée par carte, 1 400 €. 20 avril : paiement de la toile, 900 €. 25 avril : achat de carbone à crédit, 650 €. Le solde de départ de la banque est de 3 000 €, celui du fournisseur est nul.
+> Compte 512 : débit 3 000 + 1 400 = 4 400. Crédit : 900. Solde débiteur : 3 500 €.
+> Compte 401 : crédit 900 + 650 = 1 550. Débit : 900. Solde créditeur : 650 €. C’est la facture de carbone, pas encore payée.
+> Mouvements du mois au débit : 601 pour 900 + 650, banque pour 1 400, fournisseur pour 900, soit 3 850 €. Au crédit : fournisseur 900 + 650, ventes 1 400, banque 900, soit 3 850 €.
+> **Règle.** Les mouvements d’une période sont toujours égaux des deux côtés.
+
+? Que montre le grand livre que le journal ne montre pas directement ?
++ La situation d’un compte, avec son solde
+~ La date des opérations
+~ Le numéro des pièces
+> Les deux contiennent les mêmes écritures. Le journal les range par date, le grand livre par compte.
+
+? Une facture a été enregistrée deux fois. La balance le signale-t-elle ?
++ Non, elle reste équilibrée
+~ Oui, les totaux seront différents
+~ Oui, si la facture dépasse 1 000 €
+> Chaque enregistrement est équilibré, donc la balance l’est aussi. Seul un contrôle des pièces ou du compte fournisseur révèle le doublon.
+
+= Pièce justificative : Document qui prouve une opération, en papier ou en fichier.
+= Journal : Registre des écritures, rangées par ordre de date.
+= Grand livre : Registre des mêmes écritures, rangées compte par compte.
+= Balance : Tableau de tous les comptes, avec leurs totaux et leurs soldes.
+= Contre-passation : Écriture passée à l’envers pour en annuler une autre.
+= Compte collectif : Compte qui additionne plusieurs comptes de détail, comme 411.
+= Compte auxiliaire : Compte de détail, par exemple celui d’un seul client.
+= Libellé : Courte phrase qui explique une écriture.
+
+!retenir Pièce, journal, grand livre, balance. La balance prouve l’équilibre, pas la vérité : il faut aussi contrôler les pièces.
+
+# Premiers pas dans un bilan | 1
+
+La banquière de Garance pose le bilan de Colibri sur la table. Deux colonnes, une vingtaine de lignes. « Avant de parler du prêt, dites-moi ce que vous y voyez. » Garance voit surtout des chiffres. Dix minutes plus tard, grâce à Madame Delorme, elle y voit son entreprise : l’atelier, les machines, les clients, la dette, sa propre part.
+
+## À gauche, l’actif
+
+L’**actif** regroupe ce que l’entreprise contrôle et qui lui rapportera quelque chose plus tard. Pour être inscrit à l’actif, un élément doit remplir quatre conditions :
+
+- on peut l’**identifier**, le distinguer du reste ;
+- l’entreprise le **contrôle** : elle décide de son usage et profite de ses avantages ;
+- elle en attend des **avantages** dans le futur ;
+- on peut le **mesurer** en euros, de façon assez fiable.
+
+| Élément | Actif ? | Pourquoi |
+| Une machine achetée | Oui | Contrôlée, utile, mesurable |
+| Le savoir-faire d’une couturière | Non | L’entreprise ne contrôle pas une personne |
+| Un stock de toile | Oui | Il sera transformé et vendu |
+| La bonne réputation, née avec le temps | Non | On ne peut pas la mesurer de façon fiable |
+| Un logiciel acheté | Oui | Identifiable et utile |
+| Un local loué | Non | Le propriétaire en garde le contrôle |
+
+L’actif se lit de haut en bas, du plus lent au plus rapide. En haut, l’**actif immobilisé** : ce qui reste longtemps. En bas, l’**actif circulant** : ce qui tourne, les stocks, les créances, l’argent.
+
+## À droite, le passif
+
+Le **passif** montre d’où vient l’argent. Il a deux grandes parties.
+
+- Les **capitaux propres** : ce que les associés ont apporté, plus les bénéfices qu’ils ont laissés dans l’entreprise.
+- Les **dettes** et les **provisions** : ce que l’entreprise doit, ou devra probablement, à d’autres.
+
+Une dette est une obligation envers quelqu’un, qui fera sortir de l’argent sans rien recevoir en échange. On connaît le montant et la date. Quand l’un des deux est incertain, on parle de provision.
+
+## Le bilan de Colibri
+
+| Actif | Montant | Passif | Montant |
+| Machines et matériel | 38 000 | Capital | 40 000 |
+| Dépôt de garantie du local | 2 100 | Réserves | 6 650 |
+| Stocks | 24 400 | Résultat de l’année | 11 050 |
+| Clients | 17 500 | Emprunt | 21 000 |
+| Banque et caisse | 12 600 | Fournisseurs | 9 800 |
+| | | Dettes fiscales et sociales | 6 100 |
+| **Total** | 94 600 | **Total** | 94 600 |
+
+Que lit la banquière ?
+
+- Les capitaux propres sont de 40 000 + 6 650 + 11 050 = 57 700 €. L’entreprise appartient donc surtout à ses associés.
+- L’ensemble des dettes est de 21 000 + 9 800 + 6 100 = 36 900 €.
+- Pour payer ses dettes proches, 15 900 €, Colibri a 12 600 € en banque et 17 500 € à recevoir. C’est correct.
+
+## Le compte de résultat
+
+Le compte de résultat additionne les **produits** et soustrait les **charges** de l’année.
+
+| Compte de résultat de Colibri | Montant |
+| Ventes de cerfs-volants et de jouets | 412 000 |
+| Ateliers et prestations | 38 000 |
+| **Produits d’exploitation** | 450 000 |
+| Achats consommés | 168 000 |
+| Services extérieurs | 74 500 |
+| Salaires et charges sociales | 182 900 |
+| Usure du matériel | 10 900 |
+| **Charges d’exploitation** | 436 300 |
+| **Résultat d’exploitation** | 13 700 |
+| Intérêts de l’emprunt | − 700 |
+| Impôt sur les bénéfices | − 1 950 |
+| **Bénéfice** | 11 050 |
+
+Vérifions : 168 000 + 74 500 + 182 900 + 10 900 = 436 300. Puis 450 000 − 436 300 = 13 700. Enfin 13 700 − 700 − 1 950 = 11 050 €.
+
+## Le pont entre les deux
+
+Le bénéfice de 11 050 € apparaît deux fois. En bas du compte de résultat, et au passif du bilan. C’est le même nombre, et c’est normal : ce que l’entreprise a gagné appartient à ses associés. Il augmente donc les capitaux propres.
+
+%flux Le voyage du bénéfice : Produits moins charges > Résultat de l’année > Capitaux propres au bilan > Réserves, dividendes ou report
+
+Si les deux montants diffèrent, il y a une erreur. C’est l’un des contrôles les plus simples et les plus utiles.
+
+!attention [Bénéfice et passif] Le mot « passif » donne l’impression que le bénéfice est une dette. En un sens, oui : l’entreprise, qui est une personne juridique, le « doit » à ses associés. Tant qu’ils ne le retirent pas, il reste un moyen de financer l’activité.
+
+## Lire vite, lire juste
+
+%matrice Ce qu’un bilan peut dire : Beaucoup d’immobilisations, peu de capitaux propres = L’entreprise a investi avec des emprunts > Beaucoup de clients, peu de banque = Elle vend, mais elle est payée tard > Stocks en forte hausse, ventes stables = Des produits se vendent mal > Capitaux propres négatifs = Les pertes ont mangé le capital, il faut réagir
+
+?! Une entreprise possède des machines pour 50 000 €, des stocks pour 12 000 €, des créances pour 8 000 € et 5 000 € en banque. Elle doit 30 000 € à la banque et 14 000 € à ses fournisseurs. Le capital est de 25 000 €. Quel est son résultat ?
+> Total de l’actif : 50 000 + 12 000 + 8 000 + 5 000 = 75 000 €.
+> Le passif doit être égal : 75 000 €. Dettes : 30 000 + 14 000 = 44 000 €. Capitaux propres : 75 000 − 44 000 = 31 000 €.
+> Le capital est de 25 000 €. S’il n’y a pas de réserves, le résultat est de 31 000 − 25 000 = 6 000 €, un bénéfice.
+> **Règle.** Capitaux propres = actif − dettes.
+
+? Une entreprise loue un local avec un bail de neuf ans. Le local figure-t-il à son actif ?
++ Non, elle n’en a pas le contrôle comme un propriétaire
+~ Oui, car elle l’utilise
+~ Oui, pour le total des loyers
+> En comptabilité française, le bien loué reste à l’actif du propriétaire. Le locataire enregistre les loyers en charge.
+
+? Le bénéfice du compte de résultat est de 11 050 €. Le bilan affiche un résultat de 11 000 €. Qu’en conclut-on ?
++ Il y a une erreur, les deux montants doivent être égaux
+~ L’écart correspond à l’impôt
+~ C’est normal, le bilan est arrondi
+> Le résultat est calculé une seule fois. Il est repris tel quel dans les deux documents.
+
+= Actif : Ensemble des éléments que l’entreprise contrôle et dont elle attend un avantage.
+= Passif : Origine de l’argent : capitaux propres, provisions et dettes.
+= Actif immobilisé : Biens destinés à servir longtemps dans l’entreprise.
+= Actif circulant : Éléments qui tournent vite : stocks, créances, argent.
+= Capitaux propres : Part des associés : apports, réserves et résultat.
+= Charge : Emploi qui appauvrit l’entreprise pendant l’année.
+= Produit : Ressource qui enrichit l’entreprise pendant l’année.
+= Résultat : Différence entre les produits et les charges.
+
+!retenir Actif = passif. Résultat = produits − charges. Et le même résultat apparaît dans les deux documents.
+
+# Gagner de l’argent, en avoir | 1
+
+Un jour de mars, Garance regarde son compte de résultat provisoire : 6 000 € de bénéfice depuis janvier. Elle regarde la banque : 900 €. « Où est passé mon argent ? » Théo connaît cette question. Il l’entend une fois par an, souvent en mars, quand il faut payer les achats de la saison avant d’avoir vendu.
+
+## Deux façons de compter
+
+| | Comptabilité de trésorerie | Comptabilité d’engagement |
+| On note une vente… | quand l’argent arrive | quand le bien est livré ou le service rendu |
+| On note un achat… | quand on paie | quand on reçoit le bien ou le service |
+| Avantage | Simple, proche du relevé bancaire | Montre la vraie activité de la période |
+| Limite | Ignore les dettes et les créances | Demande plus de travail |
+| Pour qui ? | Certains indépendants et petites associations | Les commerçants et les sociétés |
+
+Le plan comptable général repose sur la **comptabilité d’engagement**. Colibri n’a donc pas le choix : une vente du 28 mars payée le 30 avril est une vente de mars.
+
+## Le trajet de l’argent perdu
+
+Où sont partis les 6 000 € de bénéfice de Garance ? Théo dresse un petit tableau.
+
+| De janvier à mars | Effet sur le bénéfice | Effet sur la banque |
+| Ventes livrées et payées | + 48 000 | + 48 000 |
+| Ventes livrées, pas encore payées | + 9 000 | 0 |
+| Charges payées | − 49 500 | − 49 500 |
+| Usure des machines | − 1 500 | 0 |
+| Achat d’une découpeuse | 0 | − 7 000 |
+| Remboursement de l’emprunt | 0 | − 1 200 |
+| Stock de toile en plus | 0 | − 3 400 |
+| **Total** | + 6 000 | − 13 100 |
+
+La banque avait 14 000 € au 1er janvier. Il reste 14 000 − 13 100 = 900 €. Rien n’a disparu. L’argent est devenu une machine, du stock, des créances et une dette plus petite.
+
+## Quatre causes d’écart
+
+- **Le temps** : on vend aujourd’hui, on encaisse dans un mois.
+- **Les stocks** : on achète avant de vendre.
+- **Les investissements** : on paie une machine d’un coup, et on l’use en dix ans.
+- **Les financements** : un emprunt fait entrer de l’argent, son remboursement en fait sortir, sans gain ni perte. Seuls les **intérêts** sont une charge.
+
+%matrice Quatre entreprises, quatre situations : Bénéfice et trésorerie = Tout va bien, on peut investir > Bénéfice sans trésorerie = Les clients paient trop tard, ou l’on investit trop vite > Perte avec trésorerie = Attention, l’argent vient peut-être d’un emprunt > Perte sans trésorerie = Danger immédiat
+
+!exemple [La mort d’une entreprise bénéficiaire] Un artisan reçoit la plus grosse commande de sa vie : 90 000 €. Il achète 50 000 € de bois et embauche deux personnes. Le client paiera à soixante jours. Avant ce délai, il ne peut plus payer les salaires. Sur le papier, il gagne de l’argent. En réalité, il s’arrête. On ne ferme pas parce qu’on perd de l’argent, on ferme parce qu’on n’en a plus.
+
+## Des charges sans argent, de l’argent sans charge
+
+Certaines lignes du compte de résultat ne font jamais bouger la banque. L’usure des machines, par exemple, s’appelle l’**amortissement**. C’est une charge **calculée**. À l’inverse, le remboursement du capital d’un emprunt vide la banque sans être une charge.
+
+| Opération | Charge ou produit ? | Argent ? |
+| Amortissement d’une machine | Charge | Non |
+| Salaire payé | Charge | Oui |
+| Remboursement du capital d’un emprunt | Non | Oui, il sort |
+| Emprunt reçu | Non | Oui, il entre |
+| Vente à crédit | Produit | Pas encore |
+| Apport d’un associé | Non | Oui, il entre |
+| TVA encaissée | Non | Oui, mais elle est pour l’État |
+
+La dernière ligne surprend les créateurs d’entreprise. La TVA payée par le client passe par la banque, mais elle ne vous appartient pas. Garance l’a appris la première année, en dépensant l’argent qu’elle devait reverser.
+
+## Le travail du comptable
+
+Le comptable tient les deux regards. Avec la comptabilité d’engagement, il mesure ce que l’entreprise **gagne**. Avec un suivi de trésorerie, il surveille ce qu’elle peut **payer**. Le premier se fait selon des règles. Le second tient souvent dans un tableau simple, semaine par semaine.
+
+?! Pour chaque opération de mai, dites l’effet sur le résultat de mai et sur la banque en mai. a) Loyer de mai payé le 5 : 700 €. b) Vente du 20 mai, payée le 20 juin : 2 000 €. c) Règlement reçu le 10 mai d’une vente d’avril : 1 500 €. d) Emprunt reçu : 10 000 €. e) Usure mensuelle du matériel : 400 €.
+> a) Résultat : − 700. Banque : − 700.
+> b) Résultat : + 2 000. Banque : 0, l’argent arrive en juin.
+> c) Résultat : 0, la vente était déjà comptée en avril. Banque : + 1 500.
+> d) Résultat : 0. Banque : + 10 000.
+> e) Résultat : − 400. Banque : 0.
+> Total : résultat 2 000 − 700 − 400 = + 900 €. Banque : − 700 + 1 500 + 10 000 = + 10 800 €.
+> **Règle.** Le résultat suit les faits, la banque suit les paiements.
+
+? Pourquoi le remboursement du capital d’un emprunt n’est-il pas une charge ?
++ Il diminue une dette, il n’appauvrit pas l’entreprise
+~ Il est trop petit pour être compté
+~ Il est payé par la banque
+> L’entreprise a moins d’argent, mais aussi moins de dettes. Sa richesse ne change pas. Seuls les intérêts l’appauvrissent.
+
+? Une entreprise encaisse 1 200 €, dont 200 € de TVA. Combien a-t-elle gagné de chiffre d’affaires ?
++ 1 000 €
+~ 1 200 €
+~ 200 €
+> La TVA est collectée pour l’État. Elle passe par la banque, pas par le résultat.
+
+= Comptabilité d’engagement : On enregistre l’opération quand elle est faite, sans attendre le paiement.
+= Comptabilité de trésorerie : On enregistre l’opération quand l’argent entre ou sort.
+= Charge calculée : Charge sans sortie d’argent, comme l’usure d’une machine.
+= Investissement : Dépense pour un bien qui servira plusieurs années.
+
+!retenir Le résultat dit si l’on gagne. La trésorerie dit si l’on peut payer. Une entreprise a besoin des deux.
 
 # La vie d’une facture | 2
 
-Une facture ne tombe pas du ciel. Elle arrive après un devis, une commande et une livraison. Un bon comptable vérifie que ces papiers racontent la même histoire.
+Le livreur pose douze rouleaux de toile à l’entrée de l’atelier. Nour signe, il repart. Deux jours plus tard, la facture arrive : quinze rouleaux. « C’est une erreur ? » demande-t-elle. Théo sourit. « C’est exactement pour cela que l’on garde le bon de livraison. »
 
-%flux Du besoin au paiement : Commande > Livraison > Contrôle > Facture > Enregistrement > Paiement > Classement
+Une facture ne tombe pas du ciel. Elle vient après un devis, une commande et une livraison. Un bon comptable vérifie que ces papiers racontent la même histoire.
+
+%flux Du besoin au paiement : Devis > Commande > Livraison > Facture > Contrôle > Enregistrement > Paiement > Classement
+
+## Quatre papiers, quatre effets
+
+| Document | Ce qu’il dit | Écriture ? |
+| Devis | Voici mon prix, si vous êtes d’accord | Non |
+| Bon de commande | Je veux acheter ceci à ce prix | Non |
+| Bon de livraison | Voici ce qui est arrivé, signé par le client | Pas tout de suite, mais il servira à l’inventaire |
+| Facture | Voici ce que vous me devez | Oui |
+
+Le devis et la commande engagent les personnes, mais ils ne changent rien au patrimoine. La livraison, elle, transfère la marchandise. En pratique, on attend la facture pour écrire. Si l’année se termine entre la livraison et la facture, il faudra enregistrer l’achat quand même. Vous verrez comment au module 4.
 
 ## Le contrôle des trois papiers
 
-Avant de payer, on compare le bon de commande, le bon de livraison et la facture. Même quantité, même prix, mêmes conditions. Ce geste simple évite les doublons et les fausses factures.
+Avant de payer, on compare le **bon de commande**, le **bon de livraison** et la **facture**.
+
+| Question | Commande | Livraison | Facture |
+| Combien de rouleaux ? | 12 | 12 | 15 |
+| Quel prix ? | 80 € | non indiqué | 80 € |
+| Quelle remise ? | 10 % | non indiqué | aucune |
+
+Deux anomalies apparaissent : trois rouleaux de trop, et une remise oubliée. Nour appelle le fournisseur, qui enverra une facture corrigée. Sans ce contrôle, Colibri payait 1 200 € au lieu de 864 €.
+
+Calculons. Somme demandée : 15 × 80 = 1 200 €. Somme due : 12 × 80 = 960 €, moins 10 %, soit 960 − 96 = **864 €**.
 
 ## Ce qu’une facture doit contenir
 
-- Une date et un numéro qui se suivent sans trou.
-- Le nom, l’adresse et le numéro SIREN du vendeur, le nom et l’adresse du client.
-- Les numéros de TVA quand ils sont exigés.
-- La désignation, la quantité et le prix unitaire hors taxes.
-- Le taux et le montant de la TVA, les réductions, le total.
-- La date de paiement, les conditions d’escompte, les pénalités de retard et l’indemnité de 40 € pour frais de recouvrement.
+- La **date** d’émission et un **numéro** qui se suit sans trou.
+- Le nom, l’adresse et le numéro **SIREN** du vendeur, le nom et l’adresse du client.
+- Les numéros de **TVA** du vendeur et du client, quand ils sont exigés.
+- La date de la livraison ou du service.
+- La désignation, la quantité et le prix unitaire **hors taxes**.
+- Le **taux** et le **montant** de la TVA, les réductions, le total.
+- La date de paiement, les conditions d’escompte, les pénalités de retard et l’**indemnité de 40 €** pour frais de recouvrement.
+- La mention de l’option pour le paiement de la TVA **d’après les débits**, si le vendeur l’a choisie.
 
-!attention [Pourquoi c’est important] Sans mentions correctes, l’administration peut refuser la déduction de la TVA. Une facture bâclée coûte 20 % plus cher.
+La facture électronique ajoute quelques informations, comme le SIREN du client, l’adresse de livraison et la nature de l’opération : bien, service, ou les deux.
 
-## Les délais de paiement
+!attention [Une facture bâclée coûte cher] Sans mentions correctes, l’administration peut refuser la déduction de la TVA. Pour une facture de 1 000 € hors taxes, c’est 200 € de perdus.
 
-Entre entreprises françaises, le délai normal est de **30 jours**. Le contrat peut aller jusqu’à **60 jours** après la date de la facture, ou 45 jours fin de mois. Un client en retard doit des pénalités, même si personne ne les réclame.
+## Les réductions, dans l’ordre
 
-## Le port : trois situations
+Une facture peut contenir plusieurs réductions. Elles ne se mélangent pas.
 
-| Qui paie le transporteur ? | Chez le vendeur | Chez l’acheteur |
-| L’acheteur, directement | Rien | 6241 Transports sur achats |
-| Le vendeur, sans le facturer | 6242 Transports sur ventes | Rien |
-| Le vendeur, puis il le facture au client | 6242 pour sa dépense, 7085 pour sa facture | 6241 ou 608 |
+| Réduction | Pourquoi ? | Famille |
+| Rabais | Un défaut, un retard | Commerciale |
+| Remise | Une grosse commande, un client fidèle | Commerciale |
+| Ristourne | Un volume atteint sur une période | Commerciale |
+| Escompte | Un paiement rapide | Financière |
 
-## Les emballages qui reviennent
+On les calcule **en cascade** : chaque réduction s’applique au montant qui reste après la précédente. On finit toujours par l’escompte. Le port s’ajoute ensuite, puis la TVA.
 
-Un fournisseur livre avec des palettes consignées 60 €. On les paie, mais on les rendra. Ce n’est pas une charge : c’est une créance, au compte **4096**. Au retour, le fournisseur rembourse. Si on garde les palettes, elles deviennent un achat.
+| Facture de Toiles du Ponant à Colibri | Montant |
+| 50 rouleaux à 40 € | 2 000 |
+| Remise de 10 % | − 200 |
+| Premier net commercial | 1 800 |
+| Remise de 5 % | − 90 |
+| **Net commercial** | 1 710 |
+| Escompte de 2 % | − 34,20 |
+| **Net financier** | 1 675,80 |
+| Port | 24,20 |
+| **Total hors taxes** | 1 700 |
+| TVA de 20 % | 340 |
+| **Net à payer** | 2 040 |
 
-?! Atelier Lumen reçoit une facture : marchandises 1 000 € hors taxes, palettes consignées 60 €, TVA de 20 % sur les marchandises. Quel est le total et comment l’enregistrer ?
-> Total : 1 000 + 200 + 60 = 1 260 €. La consigne n’est pas soumise à la TVA, car ce n’est pas une vente.
-> Débit 607 pour 1 000 €, débit 44566 pour 200 €, débit 4096 pour 60 €, crédit 401 pour 1 260 €.
-> Au retour des palettes : débit 401, crédit 4096 pour 60 €.
+!attention [10 % plus 5 % ne font pas 15 %] 2 000 − 15 % = 1 700 €. Or le bon net commercial est de 1 710 €. La deuxième remise porte sur 1 800, pas sur 2 000. Dans une épreuve sans calculatrice, posez les étapes une par une.
+
+## Combien de temps pour payer ?
+
+Entre entreprises françaises, le délai normal est de **30 jours** après la réception des biens ou la fin du service. Le contrat peut aller jusqu’à **60 jours** après la date de la facture, ou **45 jours fin de mois**. Des règles plus courtes existent, par exemple pour les produits frais ou le transport.
+
+Un client en retard doit des **pénalités**, même si personne ne les réclame, plus 40 € par facture. Beaucoup de petites entreprises n’osent pas les demander. Le dire poliment, dès le premier retard, suffit souvent.
+
+?! Une facture porte sur 200 seaux à 5 €. Remise de 20 %, puis 5 %. Escompte de 1 % pour paiement sous huit jours. Port : 7,60 €. TVA de 20 %. Calculez le net commercial, le net financier et le net à payer.
+> Brut : 200 × 5 = 1 000 €. Remise de 20 % : 200, reste 800 €. Remise de 5 % : 40, reste 760 €. Le net commercial est de 760 €.
+> Escompte : 1 % de 760 = 7,60 €. Net financier : 752,40 €.
+> Port : 7,60 €. Total hors taxes : 760 €. TVA : 152 €. Net à payer : 912 €.
+> **Règle.** Réductions commerciales d’abord, escompte ensuite, port après, TVA à la fin.
+
+? Le client a signé un bon de commande de 3 000 € et versé un acompte de 600 €. Que faut-il enregistrer ?
++ Seulement l’acompte
+~ Toute la commande
+~ Rien
+> La commande ne change pas le patrimoine. L’acompte, lui, fait entrer de l’argent. Le vendeur le doit au client tant qu’il n’a pas livré.
+
+? Quelle réduction récompense un paiement rapide ?
++ L’escompte
+~ La remise
+~ La ristourne
+> L’escompte est une réduction financière. Les trois autres sont commerciales.
+
+= Bon de livraison : Papier signé à la réception, qui prouve ce qui est arrivé.
+= Net commercial : Montant hors taxes après les rabais, remises et ristournes.
+= Net financier : Net commercial moins l’escompte.
+= Rabais : Réduction accordée pour un défaut ou un retard.
+= Remise : Réduction accordée pour la quantité ou la fidélité.
+= Ristourne : Réduction calculée sur l’ensemble des achats d’une période.
+= Escompte de règlement : Réduction accordée à celui qui paie plus tôt que prévu.
+= Pénalités de retard : Somme due par celui qui paie après la date prévue.
+
+!retenir Commande, livraison, facture : trois papiers, une seule histoire. Si l’un diffère, on ne paie pas encore.
+
+# Enregistrer un achat | 2
+
+Lundi matin, cinq factures attendent. De la toile, des seaux, une caisse de colle, une réparation et une livraison par camion. Nour les étale. « Ce sont tous des achats, non ? » Oui, mais pas dans les mêmes comptes. La première question n’est pas « combien ? », c’est « **quoi, et pour quoi faire ?** ».
+
+## Choisir le bon compte
+
+%flux Cinq questions devant une facture d’achat : Le bien servira-t-il plus d’un an ? > Va-t-on le transformer ? > Va-t-on le revendre tel quel ? > Peut-on le garder en réserve ? > Est-ce un service ?
+
+| Réponse | Compte |
+| Il servira longtemps | Classe 2, une immobilisation |
+| On le transforme en produit | 601 Matières premières |
+| On le revend sans le changer | 607 Marchandises |
+| Il aide à produire et se garde en réserve | 602 Autres approvisionnements stockés |
+| Il ne se garde pas : eau, énergie, petit matériel | 606 Achats non stockés |
+| Un autre fait une partie de notre travail | 604 ou 611 Sous-traitance |
+| C’est un service | 61 ou 62 |
+
+Les comptes 604 et 611 se ressemblent. Le 604 concerne un service qui entre **directement** dans le produit vendu, comme l’impression d’un motif sur la toile. Le 611 concerne une sous-traitance plus générale.
+
+## L’écriture de base
+
+%ecriture 3 mars | Facture T-118 de Toiles du Ponant
+d 601 Achats de matières premières = 1 500
+d 44566 TVA déductible sur autres biens et services = 300
+c 401 Fournisseurs = 1 800
+
+Trois lignes, trois idées.
+
+- Colibri consomme de la toile : c’est une **charge** de 1 500 €.
+- Elle récupérera la TVA auprès de l’État : c’est une **créance** de 300 €.
+- Elle doit toute la somme au fournisseur : c’est une **dette** de 1 800 €.
+
+La TVA n’est donc pas une charge. Elle passe, sans appauvrir l’entreprise.
+
+## Une facture avec des réductions
+
+Les réductions **commerciales** inscrites sur la facture n’apparaissent pas dans les comptes. On enregistre directement le net commercial. L’**escompte**, lui, est un produit financier, au compte 765. Reprenons la facture du chapitre précédent, sans le port : net commercial de 1 710 €, escompte de 34,20 €, total hors taxes de 1 675,80 €, TVA de 335,16 €.
+
+%ecriture 10 mars | Facture T-131, escompte de 2 % compris
+d 601 Achats de matières premières = 1 710
+d 44566 TVA déductible sur autres biens et services = 335,16
+c 765 Escomptes obtenus = 34,20
+c 401 Fournisseurs = 2 010,96
+
+La TVA se calcule sur le net financier, c’est-à-dire après l’escompte. La charge, elle, reste au net commercial.
+
+## Le transport
+
+| Qui paie le transporteur ? | Chez l’acheteur | Chez le vendeur |
+| L’acheteur, directement | 6241 Transports sur achats | Rien |
+| Le vendeur, sans le facturer | Rien | 6242 Transports sur ventes |
+| Le vendeur, puis il le facture au client | 6241, ou avec l’achat | 6242 pour sa dépense, 7085 pour sa facture |
+
+Le plan comptable laisse un choix à l’acheteur : inscrire le port au compte **6241**, ou l’ajouter au prix d’achat, dans le compte 601 ou 607, quand on peut le rattacher sans hésiter à un achat précis. Dans un sujet d’examen, suivez la consigne. Sans consigne, le 6241 est le choix le plus clair.
+
+%ecriture 12 mars | Facture S-40 de Seaux et Compagnie, avec 60 € de port
+d 607 Achats de marchandises = 940
+d 6241 Transports sur achats = 60
+d 44566 TVA déductible sur autres biens et services = 200
+c 401 Fournisseurs = 1 200
+
+## Les services
+
+%ecriture 14 mars | Facture R-7, réparation de la machine à coudre
+d 6155 Entretien et réparations sur biens mobiliers = 150
+d 44566 TVA déductible sur autres biens et services = 30
+c 401 Fournisseurs = 180
+
+Un service peut cacher un piège : la TVA n’est récupérable que lorsque le vendeur la doit à l’État. Pour un service, c’est en principe le jour du **paiement**. Le chapitre sur la TVA y revient.
+
+## La TVA que l’on ne récupère pas
+
+Certaines dépenses ne donnent droit à aucune déduction : l’hôtel d’un salarié en déplacement, le transport de personnes, l’achat et la location d’une voiture de tourisme, la plupart des cadeaux de valeur. Dans ce cas, la charge s’enregistre **toutes taxes comprises**.
+
+%ecriture 18 mars | Nuit d’hôtel de Garance, salon du jouet
+d 6251 Voyages et déplacements = 110
+c 401 Fournisseurs = 110
+
+!exemple [Le même hôtel, deux traitements] Garance invite un client à l’hôtel : la TVA est récupérable, car le séjour profite à une personne extérieure. Elle y dort elle-même : la TVA est perdue. La facture est identique. Seule la personne change.
+
+## L’acompte versé
+
+Avant de fabriquer une toile spéciale, le fournisseur demande 600 €. Rien n’a encore été livré. Colibri a donc une **créance** : le fournisseur lui doit une livraison, ou son argent. On utilise le compte **4091**.
+
+%ecriture 20 mars | Acompte versé à Toiles du Ponant, dont 100 € de TVA
+d 4091 Fournisseurs, avances et acomptes versés sur commandes = 500
+d 44566 TVA déductible sur autres biens et services = 100
+c 512 Banques = 600
+
+À la livraison, la facture de 2 000 € hors taxes reprend l’acompte.
+
+%ecriture 15 avril | Facture T-160, acompte déduit
+d 601 Achats de matières premières = 2 000
+d 44566 TVA déductible sur autres biens et services = 300
+c 4091 Fournisseurs, avances et acomptes versés sur commandes = 500
+c 401 Fournisseurs = 1 800
+
+Contrôlons. La TVA totale est de 400 € : 100 € avec l’acompte, 300 € avec la facture. Le prix toutes taxes est de 2 400 €. Il reste 2 400 − 600 = 1 800 € à payer. Depuis 2023, la TVA d’un acompte sur un **bien** est due dès l’encaissement, comme pour un service. Beaucoup de sujets simplifient et versent l’acompte au compte 4091 en entier, sans parler de TVA. Lisez l’énoncé.
+
+?! Passez les écritures d’achat. a) 2 mai : 100 pelles à 6 €, remise de 10 %, TVA de 20 %. b) 4 mai : électricité, 250 € hors taxes, TVA de 20 %. c) 9 mai : baguettes de carbone pour 800 € hors taxes, escompte de 1 % sur la facture, TVA de 20 %.
+> a) Brut : 600 €. Remise : 60 €. Net commercial : 540 €. TVA : 108 €.
+> %ecriture 2 mai | 100 pelles à revendre
+> d 607 Achats de marchandises = 540
+> d 44566 TVA déductible = 108
+> c 401 Fournisseurs = 648
+> b) L’électricité ne se stocke pas.
+> %ecriture 4 mai | Facture d’électricité
+> d 606 Achats non stockés de matières et fournitures = 250
+> d 44566 TVA déductible = 50
+> c 401 Fournisseurs = 300
+> c) Escompte : 8 €. Net financier : 792 €. TVA : 158,40 €.
+> %ecriture 9 mai | Baguettes de carbone
+> d 601 Achats de matières premières = 800
+> d 44566 TVA déductible = 158,40
+> c 765 Escomptes obtenus = 8
+> c 401 Fournisseurs = 950,40
+> **Règle.** La remise disparaît, l’escompte se voit.
 
 ? Une remise de 200 € figure sur la facture d’origine. Où l’enregistre-t-on ?
 + Nulle part, on écrit le montant net
@@ -24178,114 +25498,936 @@ Un fournisseur livre avec des palettes consignées 60 €. On les paie, mais on 
 ~ Au compte 765
 > Le compte 609 sert aux réductions accordées après la facture. Le compte 765 sert à l’escompte.
 
-= Bon de livraison : Papier signé à la réception, qui prouve ce qui est arrivé.
-= Consigne : Somme payée pour un emballage, rendue quand on le rapporte.
-= Pénalités de retard : Somme due par celui qui paie après la date prévue.
+? Colibri achète un ordinateur de 1 100 € hors taxes, qui servira quatre ans. Dans quelle classe ?
++ Classe 2
+~ Classe 6, compte 606
+~ Classe 3
+> Il servira plusieurs années : c’est une immobilisation, au compte 2183.
 
-!retenir Commande, livraison, facture : trois papiers, une seule histoire. Si l’un diffère, on ne paie pas encore.
+= Sous-traitance : Travail confié à une autre entreprise, qui agit à notre demande.
+= Fournisseurs, avances et acomptes : Compte 4091, l’argent versé avant une livraison.
+= TVA déductible : TVA payée sur les achats, que l’entreprise peut récupérer.
+= Approvisionnements : Tout ce qui sert à produire : matières, fournitures, emballages.
+
+!retenir La nature du bien décide du compte. La TVA est une créance, la facture est une dette, le net commercial est la charge.
+
+# Enregistrer une vente | 2
+
+Le magasin Gribouille commande quarante cerfs-volants « Goéland » et dix lots de seaux. L’école Jean-Moulin réserve un atelier de construction. Un touriste passe la porte et repart avec un modèle rouge. Trois ventes, trois comptes, et la même mécanique que pour les achats, vue dans un miroir.
+
+## Le miroir
+
+| Chez l’acheteur | Chez le vendeur |
+| 601 ou 607, au débit | 701 ou 707, au crédit |
+| 44566 TVA déductible, au débit | 44571 TVA collectée, au crédit |
+| 401 Fournisseurs, au crédit | 411 Clients, au débit |
+| 765 Escomptes obtenus, au crédit | 665 Escomptes accordés, au débit |
+| 4091 Acomptes versés, au débit | 4191 Acomptes reçus, au crédit |
+
+À l’examen, avant toute chose, cherchez **dans quelle entreprise vous êtes**. Une même facture donne deux écritures différentes. C’est l’erreur la plus coûteuse, car toutes les lignes deviennent fausses d’un coup.
+
+## Fabriqué, revendu ou rendu ?
+
+| Ce que Colibri vend | Compte |
+| Un cerf-volant cousu dans l’atelier | 701 Ventes de produits finis |
+| Un seau acheté puis revendu | 707 Ventes de marchandises |
+| Un atelier pour enfants | 706 Prestations de services |
+| Le port facturé au client | 7085 Ports et frais accessoires facturés |
+| La location d’un bout du local, un week-end | 708 Produits des activités annexes |
+
+%ecriture 5 mai | Facture n° 402 à Gribouille
+d 411 Clients = 1 920
+c 701 Ventes de produits finis = 1 200
+c 707 Ventes de marchandises = 350
+c 7085 Ports et frais accessoires facturés = 50
+c 44571 TVA collectée = 320
+
+Contrôle : 1 200 + 350 + 50 = 1 600 €. TVA : 320 €. Total : 1 920 €.
+
+## Vendre avec un escompte
+
+Une facture à la mairie de Berck : net commercial de 2 000 €, escompte de 1 % pour paiement sous dix jours. Escompte : 20 €. Net financier : 1 980 €. TVA : 396 €. Net à payer : 2 376 €.
+
+%ecriture 12 mai | Facture n° 405 à la mairie, escompte accordé
+d 411 Clients = 2 376
+d 665 Escomptes accordés = 20
+c 701 Ventes de produits finis = 2 000
+c 44571 TVA collectée = 396
+
+L’escompte accordé est une **charge financière**. Colibri paie, en quelque sorte, pour être réglée plus tôt.
+
+## Les ventes au comptant
+
+Pour les clients de passage, on n’enregistre pas chaque ticket. On passe une écriture par jour, à partir du **ticket Z**, l’état que la caisse imprime à la fermeture.
+
+%ecriture 20 mai | Ventes du jour, ticket Z n° 141
+d 53 Caisse = 216
+d 5115 Cartes bancaires à l’encaissement = 504
+c 701 Ventes de produits finis = 400
+c 707 Ventes de marchandises = 200
+c 44571 TVA collectée = 120
+
+Le compte 5115 est une subdivision que l’entreprise ouvre pour ses besoins. Il attend le virement de la banque, qui arrivera le lendemain, moins une petite commission.
+
+!attention [Du toutes taxes comprises au hors taxes] La caisse donne 720 € **toutes taxes comprises**. Pour retrouver le hors taxes avec un taux de 20 %, on **divise par 1,20**. Donc 720 ÷ 1,2 = 600 €. Retirer 20 % de 720 donnerait 576 € : c’est faux. Astuce sans calculatrice : la TVA est égale au prix toutes taxes divisé par 6. Ici : 720 ÷ 6 = 120 €.
+
+| Prix toutes taxes, à 20 % | TVA : diviser par 6 | Hors taxes : le reste |
+| 60 | 10 | 50 |
+| 120 | 20 | 100 |
+| 720 | 120 | 600 |
+| 1 500 | 250 | 1 250 |
+
+## L’acompte reçu
+
+L’école Jean-Moulin verse 300 € pour réserver un atelier en juin. Colibri n’a encore rien fait. Elle **doit** un service, ou l’argent. C’est une dette, au compte **4191**. La TVA est due dès l’encaissement : 300 ÷ 6 = 50 €.
+
+%ecriture 22 mai | Acompte de l’école Jean-Moulin
+d 512 Banques = 300
+c 4191 Clients, avances et acomptes reçus sur commandes = 250
+c 44571 TVA collectée = 50
+
+En juin, l’atelier a lieu. Le prix total est de 750 € hors taxes, soit 900 € toutes taxes. L’école doit encore 600 €.
+
+%ecriture 14 juin | Facture n° 431, atelier du 14 juin, acompte déduit
+d 411 Clients = 600
+d 4191 Clients, avances et acomptes reçus sur commandes = 250
+c 706 Prestations de services = 750
+c 44571 TVA collectée = 100
+
+Les 150 € de TVA sont bien là : 50 € avec l’acompte, 100 € avec le reste.
+
+## À quel moment la vente existe-t-elle ?
+
+Pour un bien, la vente compte quand le client en prend possession, en général à la **livraison**. Pour un service, quand il est **rendu**. La date de la facture ne décide pas. Elle suit.
+
+| Situation | Date de la vente |
+| Commande le 3, livraison le 18, facture le 20, paiement le 30 | Le 18 |
+| Atelier réservé le 22 mai, réalisé le 14 juin | Le 14 juin |
+| Abonnement de douze mois, payé d’avance | Un douzième chaque mois |
+| Marchandise en dépôt chez un commerçant, qui la rendra s’il ne la vend pas | Le jour où il la vend |
+
+!scene Un client appelle, le 30 juin : « Je prends les vingt cerfs-volants, gardez-les-moi, je passe dans quinze jours. » Garance veut compter la vente en juin. Théo demande : « Sont-ils mis de côté, à son nom ? A-t-il signé ? Le risque est-il pour lui si l’atelier brûle ? » Non, non et non. La vente sera donc de juillet.
+
+?! Passez les écritures chez Colibri. a) 3 juillet, facture à Bulle d’Air : 60 cerfs-volants à 25 €, remise de 10 %, port de 50 €, TVA de 20 %. b) 6 juillet, ventes au comptant en espèces : 360 € toutes taxes de seaux et pelles.
+> a) Brut : 1 500 €. Remise : 150 €. Net commercial : 1 350 €. Port : 50 €. Total hors taxes : 1 400 €. TVA : 280 €.
+> %ecriture 3 juillet | Facture à Bulle d’Air
+> d 411 Clients = 1 680
+> c 701 Ventes de produits finis = 1 350
+> c 7085 Ports et frais accessoires facturés = 50
+> c 44571 TVA collectée = 280
+> b) TVA : 360 ÷ 6 = 60 €. Hors taxes : 300 €.
+> %ecriture 6 juillet | Ventes au comptant
+> d 53 Caisse = 360
+> c 707 Ventes de marchandises = 300
+> c 44571 TVA collectée = 60
+> **Règle.** Au taux de 20 %, la TVA est le sixième du prix toutes taxes comprises.
+
+? Un client verse 500 € avant toute livraison. Que représente cette somme pour le vendeur ?
++ Une dette envers le client
+~ Un produit
+~ Une créance
+> Le vendeur doit livrer ou rembourser. La vente n’est pas encore faite.
+
+? Un prix de 240 € toutes taxes comprises contient combien de TVA, au taux de 20 % ?
++ 40 €
+~ 48 €
+~ 24 €
+> 240 ÷ 6 = 40 €. Le prix hors taxes est de 200 €, et 20 % de 200 font bien 40.
+
+= TVA collectée : TVA facturée aux clients, que l’entreprise doit à l’État.
+= Produits finis : Biens que l’entreprise a fabriqués pour les vendre.
+= Marchandises : Biens achetés pour être revendus sans les transformer.
+= Ticket Z : État de fin de journée d’une caisse, avec le total des ventes.
+= Clients, avances et acomptes : Compte 4191, l’argent reçu avant une livraison.
+
+!retenir Avant d’écrire, demandez-vous : suis-je l’acheteur ou le vendeur ? Et la vente existe quand le bien est livré ou le service rendu.
+
+# Rendre, réduire, corriger | 2
+
+Le téléphone sonne. Gribouille a reçu quarante cerfs-volants, mais cinq ont une couture décousue. Le client en renvoie cinq et demande un geste pour trois autres, un peu tachés. Garance promet un **avoir**. « C’est quoi, exactement, un avoir ? » demande Nour. « Une facture à l’envers », répond Théo.
+
+## Trois raisons d’établir un avoir
+
+| Raison | Exemple | Compte du vendeur | Compte de l’acheteur |
+| Un retour | Cinq cerfs-volants renvoyés | 701 ou 707, au débit | 601 ou 607, au crédit |
+| Une réduction commerciale après coup | Un rabais pour des taches, une ristourne annuelle | 709, au débit | 609, au crédit |
+| Un escompte après coup | Le client paie plus tôt que prévu | 665, au débit | 765, au crédit |
+
+Un **retour** annule la vente. On reprend donc le même compte, de l’autre côté. Une **réduction** ne l’annule pas : la marchandise reste chez le client. On utilise un compte spécial, avec un 9, pour pouvoir mesurer ces cadeaux en fin d’année.
+
+## Le retour
+
+Cinq cerfs-volants à 25 €, remise de 10 % : 125 − 12,50 = 112,50 €. TVA : 22,50 €. Attention, on rend au prix **réellement facturé**, donc après la remise d’origine.
+
+%ecriture 9 juillet | Avoir n° A-12, retour de cinq cerfs-volants de Gribouille
+d 701 Ventes de produits finis = 112,50
+d 44571 TVA collectée = 22,50
+c 411 Clients = 135
+
+Chez Gribouille, tout s’inverse. Pour ce magasin, les cerfs-volants sont des marchandises.
+
+%ecriture 11 juillet | Chez Gribouille, avoir n° A-12 de Colibri
+d 401 Fournisseurs = 135
+c 607 Achats de marchandises = 112,50
+c 44566 TVA déductible sur autres biens et services = 22,50
+
+## La réduction après la facture
+
+Pour les trois modèles tachés, Garance accorde un rabais de 30 € hors taxes. Le compte 709 se précise : **7091** pour les produits finis, **7097** pour les marchandises, **7096** pour les services.
+
+%ecriture 9 juillet | Avoir n° A-13, rabais à Gribouille
+d 7091 Rabais, remises et ristournes accordés sur produits finis = 30
+d 44571 TVA collectée = 6
+c 411 Clients = 36
+
+%ecriture 11 juillet | Chez Gribouille, avoir n° A-13 de Colibri
+d 401 Fournisseurs = 36
+c 6097 Rabais, remises et ristournes obtenus sur marchandises = 30
+c 44566 TVA déductible sur autres biens et services = 6
+
+!attention [Le piège du 609 et du 709] Ces comptes servent seulement aux réductions **hors facture d’origine**. Une remise déjà déduite sur la première facture n’y passe jamais. Et ils ne servent pas aux retours.
+
+## L’escompte après la facture
+
+La mairie paie une facture de 1 200 € toutes taxes en trois jours. Colibri lui accorde 2 % d’escompte : 24 € toutes taxes, soit 20 € hors taxes et 4 € de TVA.
+
+%ecriture 16 juillet | Règlement de la mairie, avec escompte
+d 512 Banques = 1 176
+d 665 Escomptes accordés = 20
+d 44571 TVA collectée = 4
+c 411 Clients = 1 200
+
+Beaucoup d’entreprises écrivent sur la facture : « en cas d’escompte, seule la TVA correspondant au prix payé est déductible ». Elles évitent ainsi d’envoyer un avoir. Dans ce cas, la TVA n’est pas corrigée. L’escompte est alors de 24 € au compte 665, et la ligne de TVA disparaît. L’énoncé vous dira quelle solution suivre.
+
+## La ristourne annuelle
+
+En décembre, Toiles du Ponant accorde à Colibri 3 % sur tous ses achats de l’année : 18 000 € hors taxes. Ristourne : 540 €. TVA : 108 €.
+
+%ecriture 20 décembre | Avoir AV-900 de Toiles du Ponant, ristourne annuelle
+d 401 Fournisseurs = 648
+c 6091 Rabais, remises et ristournes obtenus sur matières premières = 540
+c 44566 TVA déductible sur autres biens et services = 108
+
+Si l’avoir n’arrive qu’en janvier, il faudra quand même l’enregistrer en décembre. C’est l’objet du compte 4098, au module 4.
+
+## Et le stock ?
+
+Le retour d’un produit ne change rien au stock dans la méthode française habituelle, l’**inventaire intermittent** : on compte les stocks en fin d’année. Les cerfs-volants décousus seront réparés, puis recomptés le 31 décembre.
+
+%matrice Quel compte pour l’avoir ? : Le client renvoie un produit fabriqué = Débit 701 chez le vendeur > Le client garde le produit, avec un rabais = Débit 7091 > Le client paie plus tôt = Débit 665 > La facture contenait une erreur de prix = Débit 701 ou 707, on corrige la vente
+
+!exemple [Un avoir mal rangé, une décision fausse] Pendant un an, un magasin a enregistré tous ses retours au compte 7097. Le patron a cru que ses vendeurs distribuaient trop de remises. Il les a réprimandés. En réalité, un fournisseur livrait des produits défectueux. Le bon compte aurait montré le vrai problème.
+
+?! Colibri reçoit l’avoir n° 55 de Seaux et Compagnie : retour de 40 seaux facturés 5 € avec une remise de 10 %, et rabais de 20 € hors taxes sur les seaux gardés, un peu rayés. TVA de 20 %. Passez l’écriture chez Colibri, puis chez Seaux et Compagnie, qui fabrique les seaux.
+> Retour : 40 × 5 = 200 €, moins 10 %, soit 180 €. Rabais : 20 €. Total hors taxes : 200 €. TVA : 40 €. Total : 240 €.
+> %ecriture 3 août | Chez Colibri, avoir n° 55
+> d 401 Fournisseurs = 240
+> c 607 Achats de marchandises = 180
+> c 6097 Rabais, remises et ristournes obtenus = 20
+> c 44566 TVA déductible = 40
+> %ecriture 3 août | Chez Seaux et Compagnie, avoir n° 55
+> d 701 Ventes de produits finis = 180
+> d 7091 Rabais, remises et ristournes accordés = 20
+> d 44571 TVA collectée = 40
+> c 411 Clients = 240
+> **Règle.** Un retour revient dans le compte d’origine, une réduction va dans un compte en 9.
+
+? Une ristourne est accordée en fin d’année, sur facture d’avoir. Quel compte utilise le client, pour des marchandises ?
++ 6097, au crédit
+~ 607, au débit
+~ 765, au crédit
+> C’est une réduction commerciale hors facture. Elle diminue le coût des achats, dans un compte séparé.
+
+? Un client renvoie une marchandise payée avec une remise de 20 %. Quel prix figure sur l’avoir ?
++ Le prix après la remise
+~ Le prix du catalogue
+~ La moitié du prix
+> On annule ce qui a été facturé, ni plus ni moins.
+
+= Avoir : Document qui diminue une facture, pour un retour, une réduction ou une erreur.
+= Hors facture : Se dit d’une réduction accordée après la facture d’origine.
+= Inventaire intermittent : Méthode où les stocks sont comptés et corrigés en fin d’exercice seulement.
+
+!retenir Retour : même compte, sens inverse. Réduction après coup : 609 ou 709. Escompte : 765 ou 665.
+
+# Les emballages qui voyagent | 2
+
+Les baguettes de carbone arrivent sur de belles palettes en bois. En bas de la facture, une ligne intrigue Nour : « 10 palettes consignées à 24 €, soit 240 € ». « On achète des palettes ? » Non. On les emprunte, en laissant un gage.
+
+## Trois sortes d’emballages
+
+| Sorte | Exemple | Compte |
+| Perdus : ils partent avec le produit | Carton, papier bulle, sachet | 6026, un approvisionnement |
+| Récupérables, non identifiables un par un | Cageots, casiers | Souvent 6026, stockés |
+| Récupérables et identifiables | Fûts, conteneurs numérotés | Classe 2, des immobilisations |
+
+La **consignation** concerne les emballages récupérables. Le fournisseur les prête contre une somme, qu’il rendra au retour.
+
+## La consigne n’est pas un achat
+
+La somme versée est une créance pour l’acheteur, une dette pour le vendeur. Pas de charge, pas de produit, et **pas de TVA** : le prix de consigne est donné toutes taxes comprises, mais la taxe n’est pas due tant que l’emballage doit revenir.
+
+%ecriture 2 septembre | Chez Colibri, facture C-77 de Carbone du Nord
+d 601 Achats de matières premières = 3 000
+d 44566 TVA déductible sur autres biens et services = 600
+d 4096 Fournisseurs, créances pour emballages et matériel à rendre = 240
+c 401 Fournisseurs = 3 840
+
+%ecriture 2 septembre | Chez Carbone du Nord, facture C-77
+d 411 Clients = 3 840
+c 701 Ventes de produits finis = 3 000
+c 44571 TVA collectée = 600
+c 4196 Clients, dettes sur emballages et matériels consignés = 240
+
+## Trois fins possibles
+
+%matrice Que devient la palette ? : Rendue au prix de consigne = On efface la créance et la dette > Rendue à un prix plus bas = L’écart est une charge pour l’acheteur, un produit pour le vendeur > Gardée ou perdue par l’acheteur = Elle devient un achat, avec de la TVA > Abîmée au retour = Le vendeur propose un prix de reprise réduit
+
+**Première fin : tout revient au même prix.** Colibri rend cinq palettes : 5 × 24 = 120 €.
+
+%ecriture 20 septembre | Chez Colibri, avoir pour cinq palettes rendues
+d 401 Fournisseurs = 120
+c 4096 Fournisseurs, créances pour emballages et matériel à rendre = 120
+
+**Deuxième fin : un prix de reprise plus bas.** Trois palettes sont un peu abîmées. Carbone du Nord les reprend 18 € au lieu de 24 €. L’écart est de 6 € par palette, soit 18 € toutes taxes. Hors taxes : 15 €. TVA : 3 €. Chez l’acheteur, cet écart est un **mali**, au compte **60262**. Chez le vendeur, c’est un **boni**, au compte **7086**.
+
+%ecriture 25 septembre | Chez Colibri, trois palettes reprises à 18 €
+d 401 Fournisseurs = 54
+d 60262 Malis sur emballages = 15
+d 44566 TVA déductible sur autres biens et services = 3
+c 4096 Fournisseurs, créances pour emballages et matériel à rendre = 72
+
+%ecriture 25 septembre | Chez Carbone du Nord, trois palettes reprises à 18 €
+d 4196 Clients, dettes sur emballages et matériels consignés = 72
+c 411 Clients = 54
+c 7086 Bonis sur reprises d’emballages consignés = 15
+c 44571 TVA collectée = 3
+
+Vérifions : 3 × 24 = 72 € de consigne, 3 × 18 = 54 € rendus, 18 € d’écart, soit 15 + 3.
+
+**Troisième fin : l’acheteur les garde.** Les deux dernières palettes servent d’étagères à l’atelier. Colibri les achète donc : 48 € toutes taxes, soit 40 € hors taxes et 8 € de TVA.
+
+%ecriture 30 septembre | Chez Colibri, facture pour deux palettes gardées
+d 6026 Emballages = 40
+d 44566 TVA déductible sur autres biens et services = 8
+c 4096 Fournisseurs, créances pour emballages et matériel à rendre = 48
+
+Le vendeur, lui, a perdu ses palettes et gagné une vente. Il débite 4196 pour 48 €. Il crédite 44571 pour 8 € et un compte de produit pour 40 € : **7088**, autres produits d’activités annexes, si ses palettes étaient des approvisionnements.
+
+## Le contrôle qui rassure
+
+| Compte 4096 chez Colibri | Débit | Crédit |
+| Facture C-77, dix palettes | 240 | |
+| Cinq rendues au même prix | | 120 |
+| Trois reprises à 18 € | | 72 |
+| Deux gardées | | 48 |
+| **Totaux** | 240 | 240 |
+
+Le compte est soldé. Dix palettes sont arrivées, dix ont trouvé leur destin. Si un solde restait, il faudrait chercher les palettes dans la cour.
+
+!attention [Attention au vocabulaire et aux numéros] Avant 2025, le mali se trouvait au compte 6136. Les anciens corrigés l’utilisent encore. Le bon numéro est maintenant **60262**.
+
+## Les emballages identifiables
+
+Une brasserie qui prête des fûts numérotés les inscrit dans ses **immobilisations**. Si un client ne rend pas un fût, elle ne vend pas une marchandise. Elle cède une immobilisation, avec les comptes 657 et 757. Nous étudierons les cessions au module 3.
+
+?! Un caviste consigne 100 casiers à 6 € toutes taxes. Le client en rend 80 au prix de consigne et 10 repris à 4,80 €. Il garde les 10 derniers. Passez les écritures chez le client, au taux de TVA de 20 %.
+> Consigne totale : 600 €. Rendus au même prix : 80 × 6 = 480 €.
+> Repris moins cher : 10 × 6 = 60 € de consigne, 48 € rendus, 12 € d’écart, soit 10 € hors taxes et 2 € de TVA.
+> Gardés : 60 € toutes taxes, soit 50 € hors taxes et 10 € de TVA.
+> %ecriture 1er octobre | Consignation de 100 casiers
+> d 4096 Créances pour emballages à rendre = 600
+> c 401 Fournisseurs = 600
+> %ecriture 31 octobre | 80 casiers rendus, 10 repris à 4,80 €
+> d 401 Fournisseurs = 528
+> d 60262 Malis sur emballages = 10
+> d 44566 TVA déductible = 2
+> c 4096 Créances pour emballages à rendre = 540
+> %ecriture 31 octobre | 10 casiers gardés
+> d 6026 Emballages = 50
+> d 44566 TVA déductible = 10
+> c 4096 Créances pour emballages à rendre = 60
+> **Règle.** La consigne est un gage. Seul l’écart, ou l’emballage gardé, touche le résultat.
+
+? Dans quel compte le fournisseur inscrit-il la consigne reçue ?
++ 4196, une dette
+~ 4096, une créance
+~ 701, un produit
+> Il devra rendre cet argent quand les emballages reviendront.
+
+? La consignation d’un emballage supporte-t-elle la TVA, le jour de la facture ?
++ Non, ce n’est pas une vente
+~ Oui, au taux de 20 %
+~ Oui, mais seulement pour les palettes
+> La TVA apparaît seulement si l’emballage est gardé, ou repris à un prix plus bas.
+
+= Consigne : Somme versée pour un emballage, rendue quand on le rapporte.
+= Mali : Perte de l’acheteur quand l’emballage est repris moins cher que la consigne.
+= Boni : Gain du fournisseur dans la même situation.
+= Emballage perdu : Emballage qui part avec le produit et ne revient pas.
+
+!retenir 4096 chez celui qui rendra, 4196 chez celui qui reprendra. La consigne n’est ni une charge, ni un produit, ni soumise à la TVA.
 
 # La TVA sans peur | 2
 
-Faisons le mois de mai d’une entreprise fictive, Les Jardins de Sierck, qui vend des plantes et entretient des parcs. À la fin, vous saurez remplir une déclaration.
+Garance montre un ticket à Nour : « Regarde, j’ai payé 20 € de taxe sur cette colle. C’est du vol. » Nour, fière de ses cours, répond : « Non. Tu vas les récupérer. C’est le client final qui paiera. » En une phrase, elle a tout dit.
 
-## Les ventes du mois
+La **taxe sur la valeur ajoutée** est payée par le consommateur. Les entreprises la collectent pour l’État, étape après étape. Elles sont des facteurs, pas des payeurs.
 
-| Opération | Hors taxes | Taux | TVA collectée |
-| Outils vendus et livrés | 10 000 | 20 % | 2 000 |
-| Entretien de parcs, payé par les clients | 6 000 | 20 % | 1 200 |
-| Entretien de parcs, facturé mais pas encore payé | 4 000 | 20 % | 0 ce mois-ci |
-| Plantes vendues et livrées | 8 000 | 10 % | 800 |
-| Outils envoyés à un client belge, assujetti | 5 000 | exonéré | 0 |
+## Le voyage d’un cerf-volant
 
-La TVA collectée est de 4 000 €. La prestation non payée attendra : pour un service, la taxe est due à l’**encaissement**. Dans les comptes, elle patiente au compte 44587 ou dans un sous-compte prévu pour cela.
+| Étape | Achat hors taxes | Vente hors taxes | TVA collectée | TVA déductible | Versé à l’État |
+| Le tisserand fabrique la toile | 0 | 10 | 2 | 0 | 2 |
+| Colibri coud le cerf-volant | 10 | 30 | 6 | 2 | 4 |
+| Le magasin le vend | 30 | 50 | 10 | 6 | 4 |
+| L’enfant joue avec | 60 toutes taxes | | | | |
+| **Total** | | | | | 10 |
 
-La vente en Belgique est **exonérée** si trois conditions sont réunies : le client donne un numéro de TVA valable, la marchandise quitte vraiment la France, et la vente est déclarée.
+Le client final paie 60 €, dont 10 € de taxe. L’État reçoit exactement 2 + 4 + 4 = 10 €. Aucune entreprise n’a perdu un centime. Chacune a versé la taxe sur ce qu’elle a **ajouté** : 10, puis 20, puis 20.
 
-## Les achats du mois
+## Trois questions pour chaque ligne
 
-| Opération | Hors taxes | TVA déductible |
-| Achats de plantes et d’outils | 9 000 | 1 400 |
-| Loyer du dépôt | 1 500 | 300 |
-| Tondeuse professionnelle | 2 500 | 500 |
-| Voiture de tourisme du gérant | 20 000 | 0 |
-| Achat de pots à un fournisseur allemand | 1 000 | 200, et 200 à collecter |
+%flux La TVA en trois questions : L’opération est-elle imposable ? > À quel taux ? > À quel moment ?
 
-La TVA déductible est de 1 400 + 300 + 500 + 200 = 2 400 €. Les pots allemands ajoutent 200 € du côté collecté.
+**Imposable ?** La plupart des ventes et services le sont. Certaines opérations sont **exonérées** : les soins médicaux, les ventes à une entreprise d’un autre pays de l’Union, les exportations.
+
+**À quel taux ?** En France métropolitaine, quatre taux existent.
+
+| Taux | Pour quoi ? | Exemple |
+| 20 % | Le cas général | Un cerf-volant, une réparation |
+| 10 % | Restaurant, transport, certains travaux | Un billet de train |
+| 5,5 % | Produits de première nécessité, livres | Une baguette, un roman |
+| 2,1 % | Cas très particuliers | Un médicament remboursé |
+
+**À quel moment ?** C’est l’**exigibilité** : la date à partir de laquelle l’État peut réclamer la taxe. Et là, il faut distinguer.
+
+| Opération | TVA exigible… |
+| Vente d’un bien | À la livraison |
+| Acompte sur un bien | Quand l’acompte est encaissé |
+| Prestation de services | À l’encaissement du prix |
+| Prestation, si le vendeur a opté pour les débits | À la facture, ou à l’encaissement s’il vient avant |
+
+!retenir [La règle miroir] La TVA est **déductible** chez le client au moment où elle devient **exigible** chez le vendeur. L’acheteur ne récupère pas la taxe avant que l’État ne puisse la réclamer au vendeur.
+
+## « TVA acquittée d’après les débits »
+
+Cette petite phrase, en bas de certaines factures, a fait l’objet d’une question au sujet de 2026. Elle signifie que le prestataire a **choisi** de payer la TVA dès la facture, sans attendre d’être réglé.
+
+- Pour lui, la taxe est exigible à la facturation. C’est plus simple, mais il avance l’argent.
+- Pour son client, bonne nouvelle : la TVA est déductible dès la réception de la facture, même s’il paie deux mois plus tard.
+
+Attention, l’option concerne les **services**. Elle ne retarde jamais la taxe sur un acompte déjà encaissé.
+
+## Une prestation, deux dates
+
+Colibri facture un atelier de 500 € hors taxes à un centre de loisirs le 10 juin. Le centre paie le 5 août. Colibri n’a pas choisi l’option pour les débits. La TVA de juin n’est donc pas encore due. On la fait patienter dans un compte **4458**.
+
+%ecriture 10 juin | Facture n° 428, atelier du centre de loisirs
+d 411 Clients = 600
+c 706 Prestations de services = 500
+c 4458 Taxes sur le chiffre d’affaires en attente = 100
+
+%ecriture 5 août | Règlement du centre de loisirs
+d 512 Banques = 600
+c 411 Clients = 600
+
+%ecriture 5 août | La TVA devient exigible
+d 4458 Taxes sur le chiffre d’affaires en attente = 100
+c 44571 TVA collectée = 100
+
+À l’examen, si le sujet ne donne pas de dates de paiement, on admet d’enregistrer directement 44571. Dites-le dans une phrase : « Je considère que la TVA est exigible à la facturation. »
+
+## Ai-je le droit de déduire ?
+
+Quatre conditions doivent être réunies : la dépense sert à l’activité, l’activité est elle-même soumise à la taxe, une facture correcte le prouve, et la loi n’interdit pas la déduction.
+
+| Dépense | TVA récupérable ? |
+| Toile, seaux, loyer avec TVA | Oui |
+| Repas d’affaires au restaurant | Oui |
+| Hôtel du dirigeant ou d’un salarié | Non |
+| Billet de train ou d’avion | Non |
+| Voiture de tourisme, achat et location | Non |
+| Camionnette | Oui |
+| Cadeau de grande valeur à un client | Non |
+| Ordinateur de l’atelier | Oui |
+
+Quand la TVA n’est pas récupérable, elle s’ajoute au coût. Une voiture de tourisme de 20 000 € hors taxes coûte 24 000 € et entre à ce prix dans les comptes.
+
+## Deux comptes déductibles
+
+- **44562** pour les **immobilisations** : machines, ordinateurs, camionnettes.
+- **44566** pour tout le reste.
+
+L’État demande de les séparer dans la déclaration. Un achat courant au 44562 est une petite faute, facile à éviter.
+
+?! Pour chaque opération de Colibri, dites le mois où la TVA devient exigible ou déductible. a) Cerfs-volants livrés le 28 mars, facturés le 2 avril, payés en mai. b) Atelier réalisé en mars, payé en avril, sans option. c) Facture de réparation reçue en mars avec la mention « TVA d’après les débits », payée en avril. d) Facture de Madame Delorme reçue en mars, sans mention, payée en avril.
+> a) Vente d’un bien : exigible en mars, le mois de la livraison.
+> b) Service sans option : exigible en avril, le mois de l’encaissement.
+> c) Le prestataire a opté pour les débits : la taxe est déductible en mars, dès la facture.
+> d) Service sans option : la taxe est déductible en avril, le mois du paiement.
+> **Règle.** Bien : livraison. Service : paiement, sauf option pour les débits.
+
+? Un magasin achète un jouet 40 € hors taxes et le revend 70 € hors taxes. Combien verse-t-il à l’État pour cette vente, à 20 % ?
++ 6 €
+~ 14 €
+~ 8 €
+> Il collecte 14 € et déduit 8 €. Il verse la différence, soit 20 % de sa valeur ajoutée de 30 €.
+
+? Colibri achète une voiture de tourisme 18 000 € hors taxes. À quel montant entre-t-elle dans les comptes ?
++ 21 600 €
+~ 18 000 €
+~ 3 600 €
+> La TVA d’une voiture de tourisme n’est pas récupérable. Elle fait partie du coût : 18 000 + 3 600.
+
+= Taxe sur la valeur ajoutée : Impôt payé par le consommateur et collecté par les entreprises, souvent appelé TVA.
+= Valeur ajoutée : Ce qu’une entreprise ajoute au prix de ses achats.
+= Exigibilité : Moment où l’État peut réclamer la taxe.
+= Option pour les débits : Choix d’un prestataire de payer la TVA dès la facture.
+= Exonération : Opération sans TVA, prévue par la loi.
+= Assujetti : Personne qui exerce une activité économique indépendante et entre dans le système de la TVA.
+
+!retenir Trois questions pour chaque ligne : est-ce imposable, à quel taux, à quel moment ? Et la TVA n’est jamais un gain ni une perte pour l’entreprise.
+
+# La TVA aux frontières | 2
+
+Une boutique de Bruxelles commande trente cerfs-volants. Un fabricant de Gand propose des dérives en fibre. Un fournisseur de Hanoï vend du fil très résistant. Et une salariée de Garance vient de souscrire un logiciel américain. Quatre factures sans TVA. « Pas de taxe, donc rien à faire ? » demande Nour. Surtout pas.
+
+## Qui collecte, quand la marchandise voyage ?
+
+Entre deux pays, un principe simple : la taxe est due **là où le bien est consommé**. Le vendeur ne la facture pas. L’acheteur professionnel la calcule lui-même, au taux de son pays. On dit qu’il **autoliquide**.
+
+%matrice Quatre sens de voyage : Achat dans l’Union = Pas de TVA sur la facture, l’acheteur autoliquide > Vente dans l’Union, à un professionnel = Exonérée, sous conditions > Importation d’un pays hors de l’Union = L’acheteur autoliquide aussi, et paie les droits de douane > Exportation hors de l’Union = Exonérée, avec une preuve de sortie
+
+## L’achat dans l’Union européenne
+
+Colibri achète des dérives à Gand pour 2 000 €. La facture porte la mention « autoliquidation » et les deux numéros de TVA. Colibri calcule 20 % : 400 €. Elle les **doit** à l’État français, et elle peut aussi les **déduire**.
+
+%ecriture 8 avril | Facture G-15 de Fibra, Gand, acquisition intracommunautaire
+d 601 Achats de matières premières = 2 000
+d 44566 TVA déductible sur autres biens et services = 400
+c 401 Fournisseurs = 2 000
+c 4452 TVA due intracommunautaire = 400
+
+Regardez bien : les deux lignes de TVA s’annulent. Colibri ne verse rien. Pourquoi s’embêter, alors ? Parce que l’opération doit être **déclarée**. L’oublier coûte une amende de 5 % de la taxe oubliée, même si elle était récupérable. Ici : 20 €.
+
+Le fournisseur reçoit 2 000 €. C’est ce montant, et pas 2 400 €, qui figure au compte 401.
+
+## La vente dans l’Union européenne
+
+La boutique de Bruxelles est assujettie et donne son numéro de TVA. Colibri vérifie ce numéro sur le site officiel de la Commission européenne, puis facture sans taxe.
+
+%ecriture 15 avril | Facture n° 390 à Vent d’Ouest, Bruxelles
+d 411 Clients = 900
+c 701 Ventes de produits finis, Union européenne = 900
+
+L’exonération demande plusieurs conditions :
+
+- le client est assujetti dans un autre pays de l’Union et donne un **numéro de TVA valable** ;
+- la marchandise **quitte vraiment** la France, et l’on garde la preuve du transport ;
+- la vente figure dans l’**état récapitulatif** envoyé à la douane ;
+- la facture porte la bonne mention.
+
+S’il manque un élément, l’administration peut réclamer 20 % au vendeur. Le client, lui, sera déjà loin.
+
+!attention [Et si le client est un particulier ?] Un père de famille belge commande un cerf-volant en ligne. Il n’a pas de numéro de TVA. La vente supporte donc la TVA. Tant que l’ensemble de ces ventes à distance reste sous 10 000 € par an, Colibri peut facturer la TVA française. Au-delà, elle applique la taxe du pays du client et passe par un guichet unique en ligne.
+
+## L’importation
+
+Le fil de Hanoï coûte 3 000 €. À l’arrivée, la douane réclame des **droits de douane** de 4 %, soit 120 €. La TVA à l’importation se calcule sur le total : 3 120 €. Elle est de 624 €. Depuis 2022, elle n’est plus payée à la douane : l’entreprise l’autoliquide dans sa déclaration.
+
+%ecriture 12 mai | Facture H-9 de Lotus Thread, Hanoï
+d 601 Achats de matières premières = 3 000
+c 401 Fournisseurs = 3 000
+
+%ecriture 20 mai | Droits de douane avancés par le transitaire, et TVA autoliquidée
+d 601 Achats de matières premières, droits de douane = 120
+d 44566 TVA déductible sur autres biens et services = 624
+c 401 Fournisseurs, transitaire = 120
+c 4457 TVA collectée, importations autoliquidées = 624
+
+Les droits de douane ne se récupèrent pas. Ils font partie du coût d’achat. La TVA, elle, se neutralise. Le plan comptable ne prévoit pas de compte spécial pour la TVA à l’importation : l’entreprise ouvre une subdivision.
+
+## L’exportation
+
+Une vente à Montréal est exonérée. Colibri garde le document de sortie du territoire, délivré par la douane. L’écriture ressemble à celle de Bruxelles : 411 au débit, 701 au crédit, sans TVA.
+
+## Les services venus d’ailleurs
+
+Le logiciel américain coûte 50 € par mois. Il est facturé sans taxe par une entreprise établie hors de France. Entre professionnels, le service est taxé **dans le pays du client**. Colibri autoliquide 10 €.
+
+%ecriture 1er juin | Abonnement mensuel, logiciel américain
+d 651 Redevances pour concessions, brevets, licences et logiciels = 50
+d 44566 TVA déductible sur autres biens et services = 10
+c 401 Fournisseurs = 50
+c 4457 TVA collectée, services étrangers autoliquidés = 10
+
+Beaucoup de petites entreprises l’oublient, car l’abonnement est payé par carte et la facture arrive par courriel. L’amende de 5 % existe là aussi.
+
+## Le tableau à connaître par cœur
+
+| Opération | TVA sur la facture | Ce que fait Colibri |
+| Achat à Lille | Oui, 20 % | Elle déduit |
+| Achat à Gand | Non | Elle collecte et déduit |
+| Achat à Hanoï | Non | Elle paie la douane, collecte et déduit la TVA |
+| Vente à un magasin de Bruxelles | Non | Elle vérifie le numéro et déclare |
+| Vente à un particulier de Bruxelles | Oui | TVA française, puis belge au-delà du seuil |
+| Vente à Montréal | Non | Elle garde la preuve de sortie |
+| Service acheté à une entreprise étrangère | Non | Elle collecte et déduit |
+
+?! Passez les écritures. a) 3 juin, achat à un fabricant de Milan de tissu pour 1 500 €. b) 9 juin, vente de cerfs-volants pour 4 000 € à un magasin de Genève. c) 12 juin, achat à une entreprise de Porto de seaux à revendre, 800 €, avec un escompte de 1 %.
+> a) TVA : 300 €, à collecter et à déduire.
+> %ecriture 3 juin | Tissu de Milan
+> d 601 Achats de matières premières = 1 500
+> d 44566 TVA déductible = 300
+> c 401 Fournisseurs = 1 500
+> c 4452 TVA due intracommunautaire = 300
+> b) La Suisse n’est pas dans l’Union : c’est une exportation, exonérée.
+> %ecriture 9 juin | Vente à Genève
+> d 411 Clients = 4 000
+> c 701 Ventes de produits finis, exportations = 4 000
+> c) Escompte : 8 €. Base : 792 €. TVA : 158,40 €.
+> %ecriture 12 juin | Seaux de Porto
+> d 607 Achats de marchandises = 800
+> d 44566 TVA déductible = 158,40
+> c 765 Escomptes obtenus = 8
+> c 401 Fournisseurs = 792
+> c 4452 TVA due intracommunautaire = 158,40
+> **Règle.** On paie au fournisseur le hors taxes, et on déclare la TVA des deux côtés.
+
+? Une entreprise autoliquide 400 € de TVA, entièrement déductible. Combien paie-t-elle à l’État pour cet achat ?
++ Rien, mais elle doit le déclarer
+~ 400 €
+~ 800 €
+> La taxe due et la taxe déductible s’annulent. Oublier de les déclarer reste puni.
+
+? Un client allemand ne donne pas de numéro de TVA. Que doit faire le vendeur français ?
++ Facturer avec TVA
+~ Facturer sans TVA
+~ Refuser toujours la vente
+> Sans numéro valable, l’exonération ne s’applique pas. Le client est traité comme un consommateur.
+
+= Autoliquidation : Fait, pour l’acheteur, de calculer lui-même la TVA et de la déclarer à la place du vendeur.
+= Acquisition intracommunautaire : Achat d’un bien venu d’un autre pays de l’Union européenne.
+= Livraison intracommunautaire : Vente d’un bien à un professionnel d’un autre pays de l’Union.
+= Importation : Achat d’un bien venu d’un pays situé hors de l’Union.
+= Exportation : Vente d’un bien vers un pays situé hors de l’Union.
+= Droits de douane : Taxe payée à l’entrée de certains produits dans l’Union, qui ne se récupère pas.
+= Transitaire : Professionnel qui s’occupe des formalités de douane.
+
+!retenir Pas de TVA sur la facture ne veut pas dire pas de TVA dans les comptes. L’acheteur autoliquide : il collecte et il déduit.
+
+# La déclaration, de la balance au virement | 2
+
+Le 20 du mois approche. Théo ouvre la balance de septembre, prend une feuille et trace trois colonnes. « Je collecte, je déduis, je verse. » Vingt minutes plus tard, la déclaration est prête. Voici comment il fait.
+
+## Rassembler les chiffres
+
+Colibri dépose une déclaration chaque mois. Les entreprises qui doivent moins de 4 000 € de taxe par an peuvent la déposer chaque trimestre. L’ancien régime simplifié, avec ses deux acomptes, a disparu le 1er janvier 2027.
+
+| Opérations de septembre | Hors taxes | TVA |
+| Cerfs-volants livrés en France | 24 000 | 4 800 collectée |
+| Ateliers payés ce mois-ci par les clients | 3 000 | 600 collectée |
+| Ateliers facturés, pas encore payés | 1 500 | 0 ce mois-ci |
+| Vente à Bruxelles | 2 000 | 0 |
+| Achat de dérives à Gand | 2 500 | 500 due, 500 déductible |
+| Toile et seaux livrés | 11 000 | 2 200 déductible |
+| Honoraires payés ce mois-ci | 1 000 | 200 déductible |
+| Réparation facturée, pas encore payée, sans mention des débits | 400 | 0 ce mois-ci |
+| Nouvelle machine à coudre | 4 000 | 800 déductible sur immobilisation |
+| Hôtel de Garance | 90 | 0, non récupérable |
+| Crédit reporté du mois d’août | | 300 |
 
 ## Le calcul
 
-- TVA collectée : 4 000 + 200 = **4 200 €**
-- TVA déductible : **2 400 €**
-- TVA à décaisser : 4 200 − 2 400 = **1 800 €**
+- TVA due : 4 800 + 600 + 500 = **5 900 €**.
+- TVA déductible sur immobilisations : **800 €**.
+- TVA déductible sur autres biens et services : 500 + 2 200 + 200 = **2 900 €**.
+- Crédit reporté : **300 €**.
+- TVA à payer : 5 900 − 800 − 2 900 − 300 = **1 900 €**.
 
-!attention [Ce qui change en 2027] Le régime simplifié de TVA disparaît le 1er janvier 2027. Les entreprises concernées déposent désormais une déclaration régulière, chaque mois ou chaque trimestre selon leur chiffre d’affaires.
+%flux L’ordre du calcul : Taxe due sur les ventes > Plus la taxe autoliquidée > Moins la taxe déductible > Moins le crédit reporté > Taxe à payer, ou nouveau crédit
+
+## L’écriture de déclaration
+
+L’idée est simple : on **solde** tous les comptes de TVA du mois, et la différence va dans le compte **44551**, TVA à décaisser.
+
+%ecriture 30 septembre | Déclaration de TVA de septembre
+d 44571 TVA collectée = 5 400
+d 4452 TVA due intracommunautaire = 500
+c 44562 TVA déductible sur immobilisations = 800
+c 44566 TVA déductible sur autres biens et services = 2 900
+c 44567 Crédit de TVA à reporter = 300
+c 44551 TVA à décaisser = 1 900
+
+%ecriture 20 octobre | Prélèvement de la TVA de septembre
+d 44551 TVA à décaisser = 1 900
+c 512 Banques = 1 900
+
+Après la première écriture, les comptes 44571, 4452, 44562, 44566 et 44567 sont à zéro. C’est votre contrôle.
+
+## Quand l’État vous doit de l’argent
+
+En février, Colibri achète beaucoup pour préparer l’été et vend peu. TVA collectée : 1 200 €. TVA déductible : 2 000 €. L’État doit 800 € à l’entreprise : c’est un **crédit de TVA**.
+
+%ecriture 28 février | Déclaration de février, crédit de TVA
+d 44571 TVA collectée = 1 200
+d 44567 Crédit de TVA à reporter = 800
+c 44566 TVA déductible sur autres biens et services = 2 000
+
+Deux choix s’offrent à Garance. Elle peut **reporter** le crédit sur le mois suivant. Elle peut aussi en demander le **remboursement**, si le montant est assez élevé. La demande passe au compte 44583.
+
+%ecriture 5 mars | Demande de remboursement du crédit
+d 44583 Remboursement de taxes sur le chiffre d’affaires demandé = 800
+c 44567 Crédit de TVA à reporter = 800
 
 ## Les arrondis
 
-La déclaration se remplit en **euros entiers**. Si les comptes donnent 1 800,40 € et que l’on paie 1 800 €, les 40 centimes vont en produit divers, au compte 758. À l’inverse, un arrondi en trop va au compte 658.
+La déclaration se remplit en **euros entiers**. Les comptes, eux, contiennent des centimes. Si les comptes donnent 1 800,40 € et que l’on paie 1 800 €, les 40 centimes en moins sont un petit gain, au compte **758**. À l’inverse, un arrondi en trop va au compte **658**.
 
-?! Une entreprise a collecté 7 350 € et payé 5 150 € de TVA sur ses achats, dont 1 000 € pour une machine. Le mois précédent, elle avait un crédit de 700 €. Que doit-elle, et quelle est l’écriture ?
-> 7 350 − 5 150 − 700 = 1 500 € à payer.
-> Débit 44571 pour 7 350 €. Crédit 44566 pour 4 150 €, crédit 44562 pour 1 000 €, crédit 44567 pour 700 €, crédit 44551 pour 1 500 €.
-> Vérification : 4 150 + 1 000 + 700 + 1 500 = 7 350 €.
+%ecriture 31 octobre | Déclaration d’octobre, avec arrondi
+d 44571 TVA collectée = 4 300,70
+c 44566 TVA déductible sur autres biens et services = 2 500,30
+c 44551 TVA à décaisser = 1 800
+c 758 Produits divers de gestion courante = 0,40
 
-? Un artisan facture un dépannage en mars et reçoit l’argent en mai. Quand la TVA est-elle due, sans option particulière ?
-+ En mai
-~ En mars
-~ En avril
-> Pour une prestation de services, la taxe est due à l’encaissement.
+## Le contrôle avant l’envoi
 
-= Exonération : Opération sans TVA, prévue par la loi.
-= Assujetti : Personne qui exerce une activité économique indépendante et entre dans le système de la TVA.
-= Crédit de TVA : Somme que l’État doit à l’entreprise, quand la taxe déductible dépasse la taxe collectée.
+- Le chiffre d’affaires déclaré est-il égal au total des comptes 70 du mois ? S’il y a un écart, vient-il des ateliers pas encore payés ?
+- Les achats à l’étranger apparaissent-ils **deux fois**, dans la taxe due et dans la taxe déductible ?
+- Les comptes de TVA sont-ils à zéro après l’écriture ?
+- La TVA des hôtels et des voitures de tourisme a-t-elle été exclue ?
+- La TVA des immobilisations est-elle sur la bonne ligne ?
 
-!retenir Trois questions pour chaque ligne : quel taux, à quel moment, et a-t-on le droit de déduire ?
+!attention [Un retard se paie] Une déclaration envoyée en retard, ou un paiement tardif, coûte des pénalités et des intérêts. Elles ne sont pas de la TVA. On les enregistre en charge, au compte 658, et elles ne diminuent pas l’impôt sur les bénéfices.
 
-# L’argent qui entre et qui sort | 2
+!exemple [L’argent des autres] La première année, Garance avait 5 000 € en banque à la fin de juin. Elle a acheté un barnum. Le 20 juillet, l’État a prélevé 3 400 € de TVA et le compte est passé à découvert. Depuis, elle vire chaque semaine la TVA collectée sur un second compte. L’argent des autres ne dort plus avec le sien.
 
-« Le client a payé », dit le vendeur. « Je ne vois rien », répond la banque. Entre les deux, il y a des délais, des frais et parfois une erreur.
+?! En novembre, une entreprise a collecté 7 350 € de TVA. Elle a acheté des marchandises avec 4 150 € de TVA et une machine avec 1 000 €. Elle a aussi acheté en Espagne pour 3 000 € hors taxes de marchandises. Elle avait un crédit de 700 €. Calculez la TVA à payer et passez l’écriture.
+> TVA sur l’achat en Espagne : 600 €, due et déductible.
+> TVA due : 7 350 + 600 = 7 950 €. TVA déductible : 4 150 + 600 = 4 750 € sur biens et services, 1 000 € sur immobilisation. Crédit : 700 €.
+> À payer : 7 950 − 4 750 − 1 000 − 700 = 1 500 €.
+> %ecriture 30 novembre | Déclaration de TVA de novembre
+> d 44571 TVA collectée = 7 350
+> d 4452 TVA due intracommunautaire = 600
+> c 44566 TVA déductible sur autres biens et services = 4 750
+> c 44562 TVA déductible sur immobilisations = 1 000
+> c 44567 Crédit de TVA à reporter = 700
+> c 44551 TVA à décaisser = 1 500
+> **Règle.** On débite ce que l’on doit, on crédite ce que l’on récupère, et la différence est la taxe à payer.
 
-## Un effet de commerce, de la naissance à l’argent
+? Après la déclaration, le compte 44566 garde un solde de 80 €. Que cela signifie-t-il ?
++ Une TVA déductible a été oubliée ou refusée, il faut chercher
+~ C’est normal, il se solde en fin d’année
+~ L’entreprise a gagné 80 €
+> L’écriture de déclaration doit vider le compte. Un reste indique une facture oubliée, ou un décalage volontaire à expliquer.
 
-Nova doit 6 000 € à Atelier Lumen et accepte une lettre de change à 60 jours. Lumen a besoin d’argent maintenant. Elle remet l’effet à sa banque, qui prend 6 % d’intérêts par an et 12 € de commission.
+? L’État doit 900 € de TVA à l’entreprise. Dans quel compte cette créance est-elle inscrite, si elle est reportée ?
++ 44567, au débit
+~ 44551, au crédit
+~ 758, au crédit
+> Le crédit de TVA à reporter est une créance. Il n’est pas un produit.
 
-- Intérêts : 6 000 × 6 % × 60/360 = 60 €
-- Commission : 12 €
-- Argent reçu : 6 000 − 60 − 12 = **5 928 €**
+= TVA à décaisser : Taxe que l’entreprise doit verser pour la période.
+= Crédit de TVA : Somme que l’État doit à l’entreprise, quand la taxe déductible dépasse la taxe due.
+= Solder un compte : Passer l’écriture qui ramène son solde à zéro.
+= Déclaration de TVA : Document envoyé chaque mois ou chaque trimestre, qui calcule la taxe à payer.
 
-| Étape | Débit | Crédit | Montant |
-| Nova accepte l’effet | 413 | 411 | 6 000 |
-| Lumen le remet à la banque | 5114 | 413 | 6 000 |
-| La banque verse l’argent | 512 pour 5 928, 6616 pour 60, 627 pour 12 | 5114 | 6 000 |
+!retenir Due, moins déductible, moins crédit reporté. Et après l’écriture, tous les comptes de TVA du mois sont à zéro.
 
-!attention [Le risque reste] Si Nova ne paie pas à l’échéance, la banque reprend l’argent. Lumen retrouve alors une créance sur Nova, plus des frais. Tant que l’effet n’est pas échu, l’annexe doit le signaler.
+# Quand la facture parle dollars | 2
+
+La deuxième facture de Hanoï arrive en dollars américains : 5 000 $. Nour ouvre le logiciel et s’arrête net. « Je mets quoi, dans la case ? 5 000 ? » Surtout pas. Les comptes français se tiennent en **euros** et en **français**. C’est le Code de commerce qui le dit.
+
+## Traduire au cours du jour
+
+Le jour où l’on enregistre l’opération, on convertit la somme au **cours de change** du jour. Il se présente de deux façons. Il faut les reconnaître au premier regard.
+
+| Façon d’écrire le cours | Ce que l’on fait | Exemple avec 5 000 $ |
+| 1 $ = 0,90 € | On **multiplie** | 5 000 × 0,90 = 4 500 € |
+| 1 € = 1,25 $ | On **divise** | 5 000 ÷ 1,25 = 4 000 € |
+
+Une bonne habitude : demandez-vous si le résultat est logique. Si un dollar vaut moins d’un euro, la somme en euros doit être plus petite que la somme en dollars.
+
+%ecriture 4 juin | Facture H-21 de Lotus Thread, 5 000 $ à 0,90 €
+d 601 Achats de matières premières = 4 500
+c 401 Fournisseurs, dette en dollars = 4 500
+
+Théo note trois informations dans le libellé : la devise, le montant et le cours. Sans elles, personne ne pourra vérifier plus tard.
+
+## Le jour du paiement
+
+Le 4 juillet, Colibri règle les 5 000 $. Entre-temps, le dollar a monté : il vaut 0,92 €. La banque débite donc 5 000 × 0,92 = 4 600 €. La dette était inscrite pour 4 500 €. L’écart de 100 € est une **perte de change**.
+
+%ecriture 4 juillet | Paiement de Lotus Thread, 5 000 $ à 0,92 €
+d 401 Fournisseurs, dette en dollars = 4 500
+d 656 Pertes de change sur créances et dettes commerciales = 100
+c 512 Banques = 4 600
+
+La dette s’efface pour la valeur où elle était entrée. La banque sort pour la valeur réelle. L’écart se place là où il équilibre l’écriture.
+
+## Gain ou perte ?
+
+%matrice Une dette ou une créance en dollars : Je dois, et le dollar monte = Perte, compte 656 > Je dois, et le dollar baisse = Gain, compte 756 > On me doit, et le dollar monte = Gain, compte 756 > On me doit, et le dollar baisse = Perte, compte 656
+
+Ne l’apprenez pas par cœur. Imaginez plutôt le billet. Si vous devez acheter des dollars demain et qu’ils deviennent plus chers, c’est mauvais pour vous. Si vous allez en recevoir, c’est bon.
+
+## Commercial ou financier ?
+
+| L’opération vient… | Perte | Gain |
+| D’un achat ou d’une vente | 656 | 756 |
+| D’un emprunt, d’un prêt ou d’un placement | 666 | 766 |
+
+C’est la **nature** de l’opération qui décide, pas la banque qui l’exécute.
+
+!exemple [Une vente à Boston] Colibri vend pour 8 000 $ à un magasin de Boston, à 0,90 € le dollar. Créance : 7 200 €. Le client paie quand le dollar vaut 0,87 €. La banque reçoit 6 960 €. Perte de change : 240 €. Débit 512 pour 6 960 €, débit 656 pour 240 €, crédit 411 pour 7 200 €.
+
+## Et si l’année se termine avant le paiement ?
+
+Au 31 décembre, une dette en dollars n’est pas encore payée. Son montant en euros a changé. On le réévalue et l’on note un écart de conversion. S’il annonce une perte, la prudence demande une provision. Vous étudierez ce point au module 4.
+
+## Se protéger
+
+Une entreprise qui achète souvent en devises peut réduire son risque : facturer en euros, payer plus vite, ou signer avec sa banque un contrat qui fixe d’avance le cours. La protection a un prix. Le comptable en suit le coût et les effets.
+
+?! Une facture de vente du 3 mars s’élève à 6 000 $. Cours du jour : 1 € = 1,20 $. Le client paie la moitié le 3 avril, quand 1 € = 1,25 $, et l’autre moitié le 3 mai, quand 1 € = 1,00 $. Passez toutes les écritures.
+> Créance : 6 000 ÷ 1,20 = 5 000 €, soit 2 500 € par moitié.
+> %ecriture 3 mars | Vente de 6 000 $
+> d 411 Clients = 5 000
+> c 701 Ventes de produits finis = 5 000
+> Le 3 avril : 3 000 ÷ 1,25 = 2 400 €. On attendait 2 500 €. Perte de 100 €.
+> %ecriture 3 avril | Premier règlement, 3 000 $
+> d 512 Banques = 2 400
+> d 656 Pertes de change sur créances et dettes commerciales = 100
+> c 411 Clients = 2 500
+> Le 3 mai : 3 000 ÷ 1,00 = 3 000 €. Gain de 500 €.
+> %ecriture 3 mai | Second règlement, 3 000 $
+> d 512 Banques = 3 000
+> c 411 Clients = 2 500
+> c 756 Gains de change sur créances et dettes commerciales = 500
+> **Règle.** Le tiers se solde à la valeur d’entrée, la banque à la valeur réelle.
+
+? Une dette de 2 000 $ est entrée à 0,95 € et payée à 0,90 €. Quel est le résultat de change ?
++ Un gain de 100 €
+~ Une perte de 100 €
+~ Aucun effet
+> La dette valait 1 900 €, on paie 1 800 €. L’entreprise gagne 100 €, au compte 756.
+
+? Le cours est affiché « 1 € = 1,10 $ ». Pour convertir des dollars en euros, il faut…
++ diviser par 1,10
+~ multiplier par 1,10
+~ ajouter 10 %
+> Chaque euro vaut 1,10 $. Il y a donc moins d’euros que de dollars : on divise.
+
+= Devise : Monnaie étrangère.
+= Cours de change : Prix d’une monnaie dans une autre.
+= Perte de change : Perte due à l’évolution du cours entre la facture et le paiement.
+= Gain de change : Gain né de la même évolution, dans le bon sens.
+
+!retenir Convertir au cours du jour, garder la trace du cours, et noter l’écart au paiement : 656 pour une perte, 756 pour un gain.
+
+# Payer, encaisser, lettrer | 2
+
+« Bulle d’Air a payé ? » demande Garance. Nour regarde le compte : quatre factures, trois virements, aucun montant identique. Impossible de répondre. Théo soupire : « Le mois dernier, personne n’a lettré. »
+
+## Les moyens de paiement
+
+| Moyen | Avantage | Limite |
+| Virement | Rapide, laisse une trace | Une erreur d’IBAN peut coûter cher |
+| Prélèvement | Automatique | Il faut une autorisation, et surveiller les sommes |
+| Carte | Immédiat pour le client | La banque prend une commission |
+| Chèque | Encore accepté en France | Lent, il peut être sans provision |
+| Espèces | Simple | Risque de vol, montant limité |
+| Lettre de change | Donne une date sûre, peut se transformer en argent | Demande un peu de gestion |
+
+Entre professionnels, ou d’un particulier domicilié en France à un professionnel, un paiement en espèces ne peut pas dépasser **1 000 €**.
+
+## Les écritures simples
+
+%ecriture 6 juin | Virement à Toiles du Ponant, facture T-118
+d 401 Fournisseurs = 1 800
+c 512 Banques = 1 800
+
+%ecriture 8 juin | Virement de Gribouille, facture n° 402
+d 512 Banques = 1 920
+c 411 Clients = 1 920
+
+Payer un fournisseur, c’est **débiter** 401. Encaisser un client, c’est **créditer** 411. Aucune charge, aucun produit, aucune TVA sur les biens : tout cela a été compté à la facture.
+
+## Les chèques et les cartes
+
+Un chèque reçu n’est pas encore de l’argent. On l’inscrit au compte **5112**, chèques à encaisser. Il passe au compte 512 quand la banque l’a crédité.
+
+%ecriture 10 juin | Chèque de l’école Jean-Moulin
+d 5112 Chèques à encaisser = 600
+c 411 Clients = 600
+
+%ecriture 13 juin | Avis de crédit de la banque
+d 512 Banques = 600
+c 5112 Chèques à encaisser = 600
+
+Pour les cartes, la banque retient sa commission. Le 21 mai, Colibri attend 504 € et reçoit 501 €.
+
+%ecriture 21 mai | Virement des cartes du 20 mai, commission retenue
+d 512 Banques = 501
+d 627 Services bancaires = 3
+c 5115 Cartes bancaires à l’encaissement = 504
 
 ## La caisse ne ment pas
 
-Une caisse a toujours un solde débiteur ou nul. On ne peut pas sortir plus de billets qu’il n’y en a. Un compte 53 **créditeur** prouve une erreur ou une fraude. On compte la caisse souvent, et par une autre personne que celle qui encaisse.
+Le compte **53 Caisse** a toujours un solde débiteur ou nul. On ne peut pas sortir des billets que l’on n’a pas. Un solde créditeur prouve une erreur, un oubli ou une fraude.
 
-Entre professionnels établis en France, un paiement en espèces ne peut pas dépasser **1 000 €**.
+- On compte les billets souvent, et une autre personne que le caissier le fait.
+- On note chaque sortie, même petite, avec un ticket.
+- On dépose l’argent à la banque sans attendre.
 
-## Un second rapprochement, avec un piège
+Le dépôt passe par le compte **58, virements internes**. Il évite de compter deux fois le même mouvement, une fois dans le journal de caisse et une fois dans celui de la banque.
 
-Au 30 avril, le compte 512 montre 5 300 € au débit. Le relevé affiche 5 870 €. Inès trouve :
+%ecriture 22 mai | Dépôt d’espèces : sortie de la caisse
+d 58 Virements internes = 800
+c 53 Caisse = 800
 
-- un virement reçu de 640 € que personne n’a enregistré ;
-- un prélèvement d’électricité de 180 € absent des comptes ;
-- un chèque n° 240 de 110 € émis, pas encore présenté à la banque ;
-- le chèque n° 238 de 540 €, noté 450 € dans les comptes.
+%ecriture 23 mai | Dépôt d’espèces : entrée en banque
+d 512 Banques = 800
+c 58 Virements internes = 800
 
-| | Compte 512 | Banque |
-| Solde de départ | 5 300 | 5 870 |
-| Virement reçu | + 640 | |
-| Électricité | − 180 | |
-| Chèque n° 240 | | − 110 |
-| Correction du chèque n° 238 | − 90 | |
-| **Solde corrigé** | 5 670 | 5 760 |
+Quand tout est enregistré, le compte 58 est à zéro. S’il ne l’est pas, un mouvement manque.
 
-Les soldes ne sont pas égaux ! L’écart est de 90 €. En regardant de près, Inès voit que la banque a bien débité 540 €. L’erreur vient donc d’ailleurs : le virement reçu est de **730 €**, pas de 640. Elle corrige : 5 300 + 730 − 180 − 90 = 5 760 €. Tout est d’accord.
+## Le lettrage
 
-!retenir Un écart n’est jamais « petit ». Il est expliqué, ou il ne l’est pas.
+**Lettrer**, c’est relier un paiement à la facture qu’il règle, avec la même lettre. Ce qui reste sans lettre est ce que le client doit encore.
+
+| Compte de Bulle d’Air | Débit | Crédit | Lettre |
+| 3 juillet, facture n° 440 | 1 680 | | A |
+| 12 juillet, facture n° 447 | 900 | | B |
+| 20 juillet, avoir n° A-15 | | 60 | B |
+| 28 juillet, facture n° 455 | 1 240 | | |
+| 2 août, virement | | 1 680 | A |
+| 9 août, virement | | 840 | B |
+
+Le virement de 840 € ne correspond à aucune facture. Nour pense à l’avoir : 900 − 60 = 840. Elle lettre les trois lignes ensemble. Il reste la facture n° 455. Bulle d’Air doit donc 1 240 €.
+
+Le lettrage répond à trois questions : qui nous doit de l’argent, depuis quand, et pour quelle facture ? Sans lui, un compte peut avoir un solde juste et cacher une facture oubliée depuis deux ans.
+
+## Relancer sans se fâcher
+
+La **balance âgée** classe les créances selon leur retard. Elle dit par qui commencer.
+
+| Client | Pas encore dû | Moins de 30 jours de retard | De 30 à 60 jours | Plus de 60 jours |
+| Bulle d’Air | 1 240 | | | |
+| Mairie | | 480 | | |
+| Le Hangar à Jeux | | | 750 | 1 100 |
+
+%flux Une relance bien menée : Un appel aimable avant l’échéance > Un courriel le lendemain du retard > Un appel, puis une lettre > Une mise en demeure > Un avocat ou un commissaire de justice
+
+La plupart des retards viennent d’un problème simple : une facture perdue, une adresse fausse, un litige que personne n’a signalé. Un appel aimable règle les trois quarts des cas.
+
+!exemple [Le faux changement d’IBAN] Un courriel de Toiles du Ponant annonce : « Nous avons changé de banque, voici notre nouvel IBAN. » Nour s’apprête à payer 3 600 €. Théo l’arrête. Il appelle le fournisseur, au numéro habituel, pas à celui du message. Personne n’a changé de banque. C’était une fraude. Règle de la maison : aucun nouvel IBAN sans un appel et une seconde personne.
+
+?! Le compte de Vent d’Ouest montre : facture n° 390 de 900 €, facture n° 410 de 1 300 €, avoir de 100 € sur la facture n° 410, virement de 900 €, virement de 700 €. Lettrez et dites ce qu’il doit.
+> Le virement de 900 € règle la facture n° 390 : lettre A.
+> La facture n° 410 vaut 1 300 − 100 = 1 200 €. Le virement de 700 € n’en paie qu’une partie. On ne lettre pas encore, ou l’on utilise un lettrage partiel.
+> Il reste 1 200 − 700 = 500 € à recevoir. Le solde du compte le confirme : 900 + 1 300 − 100 − 900 − 700 = 500 €.
+> **Règle.** Ce qui n’est pas lettré demande une action.
 
 ? Le compte 53 Caisse est créditeur de 40 €. Qu’en pensez-vous ?
 + C’est impossible, il y a une erreur à trouver
@@ -24293,44 +26435,470 @@ Les soldes ne sont pas égaux ! L’écart est de 90 €. En regardant de près,
 ~ La caisse a gagné 40 €
 > On ne peut pas dépenser des billets que l’on n’a pas.
 
+? Quel est le rôle du compte 58 ?
++ Faire passer un mouvement entre deux comptes d’argent de l’entreprise
+~ Enregistrer les virements des clients
+~ Noter les frais de banque
+> Il relie la caisse et la banque, ou deux banques. Il doit finir à zéro.
+
+= Lettrage : Fait de relier chaque paiement à la facture qu’il règle.
+= Balance âgée : Tableau des créances classées selon leur retard.
+= Virement interne : Mouvement entre deux comptes de la même entreprise.
+= Mise en demeure : Lettre qui exige un paiement et fait courir des effets juridiques.
+= Chèque à encaisser : Chèque reçu, que la banque n’a pas encore crédité.
+
+!retenir Un paiement efface une dette ou une créance, rien de plus. Lettrez chaque semaine : ce qui reste sans lettre est à relancer.
+
+# La lettre de change | 2
+
+Le Hangar à Jeux voudrait payer dans soixante jours. Garance accepte, mais elle aimerait une garantie, et peut-être son argent plus tôt. « Et si on tirait une traite ? » propose Théo. Nour imagine un duel. C’est plus calme que cela : il s’agit d’une feuille, ou d’un fichier, qui promet un paiement à une date précise.
+
+## Qui fait quoi ?
+
+Un **effet de commerce** est un titre qui porte une somme, une date et des noms.
+
+| | Lettre de change, ou traite | Billet à ordre |
+| Qui l’écrit ? | Le créancier, appelé **tireur** | Le débiteur, appelé **souscripteur** |
+| Qui paie ? | Le débiteur, appelé **tiré** | Le souscripteur lui-même |
+| À qui ? | Au **bénéficiaire** | Au bénéficiaire |
+| Quand compte-t-elle dans les comptes ? | Quand le tiré l’a **acceptée** | Quand il est signé |
+
+L’effet a deux intérêts : il fixe la date, et il peut circuler. Le bénéficiaire peut le donner à sa banque pour recevoir l’argent tout de suite.
+
+## La naissance
+
+Le 1er juin, Colibri tire une lettre de change de 6 000 € sur Le Hangar à Jeux, à échéance du 31 juillet. Le client accepte. La créance change de forme : elle quitte 411 et entre au compte **413, effets à recevoir**.
+
+%ecriture 1er juin | Lettre de change n° 7, acceptée par Le Hangar à Jeux
+d 413 Clients, effets à recevoir = 6 000
+c 411 Clients = 6 000
+
+Chez Le Hangar à Jeux, la dette passe du compte 401 au compte **403, effets à payer**.
+
+%ecriture 1er juin | Chez Le Hangar à Jeux, acceptation de l’effet n° 7
+d 401 Fournisseurs = 6 000
+c 403 Fournisseurs, effets à payer = 6 000
+
+## Trois chemins possibles
+
+%matrice Que faire d’un effet ? : Attendre l’échéance = On le remet à la banque quelques jours avant, à l’encaissement > Demander l’argent tout de suite = On le remet à l’escompte, la banque prend un prix > Payer un fournisseur avec = On l’endosse à son nom > Garder l’effet dans un tiroir = Dangereux, une échéance oubliée se perd
+
+## Premier chemin : l’encaissement
+
+Colibri donne l’effet à sa banque fin juillet. Elle le range au compte **5113**. La banque le présente au client, puis verse l’argent, moins une petite commission, au compte **6275**.
+
+%ecriture 24 juillet | Remise de l’effet n° 7 à l’encaissement
+d 5113 Effets à l’encaissement = 6 000
+c 413 Clients, effets à recevoir = 6 000
+
+%ecriture 31 juillet | Avis de crédit, commission de 5 € et TVA
+d 512 Banques = 5 994
+d 6275 Frais sur effets = 5
+d 44566 TVA déductible sur autres biens et services = 1
+c 5113 Effets à l’encaissement = 6 000
+
+## Deuxième chemin : l’escompte
+
+Colibri a besoin d’argent dès le 1er juin. La banque accepte d’avancer les 6 000 €. Elle retient des **intérêts**, ici 6 % par an, et une **commission** de 10 € hors taxes.
+
+- Durée : 60 jours.
+- Intérêts : 6 000 × 6 % × 60/360. D’abord 6 000 × 6 % = 360 € par an. Soixante jours, c’est un sixième d’année : **60 €**.
+- Commission : 10 €, plus 2 € de TVA.
+- Argent reçu : 6 000 − 60 − 12 = **5 928 €**.
+
+%ecriture 2 juin | Remise de l’effet n° 7 à l’escompte
+d 5114 Effets à l’escompte = 6 000
+c 413 Clients, effets à recevoir = 6 000
+
+%ecriture 4 juin | Avis de crédit de la banque
+d 512 Banques = 5 928
+d 6616 Intérêts bancaires et sur opérations de financement = 60
+d 6275 Frais sur effets = 10
+d 44566 TVA déductible sur autres biens et services = 2
+c 5114 Effets à l’escompte = 6 000
+
+!attention [Escompte et escompte] Le même mot désigne deux choses. L’**escompte de règlement** est une réduction donnée à un client pressé : comptes 665 et 765. L’**escompte bancaire** est une avance de la banque : ses intérêts vont au compte 6616. Le sujet compte souvent sur cette confusion.
+
+## Troisième chemin : l’endossement
+
+Colibri doit 6 000 € à Toiles du Ponant. Elle signe l’effet au dos et le lui donne. La créance sur le client disparaît, la dette aussi : débit 401, crédit 413.
+
+## Le jour où le client ne paie pas
+
+Le 31 juillet, Le Hangar à Jeux n’a pas d’argent. La banque, qui avait avancé la somme, la reprend, avec 15 € de frais. Le risque n’a jamais quitté Colibri.
+
+%ecriture 2 août | Effet n° 7 impayé, frais compris
+d 411 Clients, Le Hangar à Jeux = 6 015
+c 512 Banques = 6 015
+
+La créance revient à sa place d’origine. Les frais sont ajoutés au compte du client, car il les a causés. C’est pour cette raison que l’annexe signale les effets escomptés qui ne sont pas encore échus.
+
+## Le client demande un délai
+
+Il arrive qu’un client prévienne avant l’échéance. On annule alors le premier effet et l’on en crée un second, avec des intérêts de retard. Pour 6 000 € reportés de soixante jours à 5 % : 6 000 × 5 % × 60/360 = 50 €.
+
+%ecriture 28 juillet | Annulation de l’effet n° 7
+d 411 Clients = 6 000
+c 413 Clients, effets à recevoir = 6 000
+
+%ecriture 28 juillet | Intérêts de retard facturés
+d 411 Clients = 50
+c 763 Revenus des autres créances = 50
+
+%ecriture 28 juillet | Nouvel effet n° 12, au 30 septembre
+d 413 Clients, effets à recevoir = 6 050
+c 411 Clients = 6 050
+
+?! Le 1er mars, Colibri remet à l’escompte un effet de 9 000 € qui échoit le 30 avril, soit soixante jours. Taux : 4 %. Commission : 15 € hors taxes, TVA de 20 %. Calculez la somme reçue et passez les deux écritures.
+> Intérêts : 9 000 × 4 % = 360 € par an, donc 60 € pour soixante jours.
+> Commission : 15 €, TVA : 3 €. Somme reçue : 9 000 − 60 − 18 = 8 922 €.
+> %ecriture 1er mars | Remise à l’escompte
+> d 5114 Effets à l’escompte = 9 000
+> c 413 Clients, effets à recevoir = 9 000
+> %ecriture 3 mars | Avis de crédit
+> d 512 Banques = 8 922
+> d 6616 Intérêts bancaires = 60
+> d 6275 Frais sur effets = 15
+> d 44566 TVA déductible = 3
+> c 5114 Effets à l’escompte = 9 000
+> **Règle.** Intérêts = montant × taux × jours ÷ 360.
+
+? Après une remise à l’escompte, qui supporte le risque si le client ne paie pas ?
++ L’entreprise qui a remis l’effet
+~ La banque
+~ L’État
+> La banque reprend l’argent avancé. L’entreprise retrouve sa créance sur le client.
+
+? Dans quel compte vont les intérêts de l’escompte bancaire ?
++ 6616
+~ 665
+~ 627
+> C’est le prix d’une avance de la banque. Le 665 concerne l’escompte accordé à un client.
+
+= Effet de commerce : Titre qui promet le paiement d’une somme à une date fixée.
+= Lettre de change : Effet par lequel un créancier demande à son client de payer un bénéficiaire.
+= Billet à ordre : Effet par lequel le débiteur promet lui-même de payer.
+= Tireur : Personne qui crée la lettre de change.
+= Tiré : Personne qui devra payer la lettre de change.
 = Échéance : Date à laquelle il faut payer.
-= Agios : Intérêts et frais pris par la banque.
-= Virement interne : Mouvement entre deux comptes de la même entreprise, par le compte 58.
+= Escompte bancaire : Avance d’argent par la banque contre la remise d’un effet.
+= Endossement : Signature au dos d’un effet pour le transmettre.
 
-# Payer les salaires, compter en dollars | 2
+!retenir 411, puis 413, puis 5113 ou 5114, puis 512. Un effet escompté rapporte l’argent plus tôt, mais le risque reste chez vous.
 
-La fiche de paie est le document le plus lu de l’entreprise, et le moins compris. Pour le comptable, elle devient trois écritures. Pas une de plus.
+# Deux regards sur un même compte | 2
+
+Le 31 mai, le compte 512 de Colibri affiche 7 460 € au débit. Le relevé de la banque annonce 7 930 €. « L’un des deux ment », dit Nour. « Aucun, répond Théo. Ils ne sont pas à l’heure, c’est tout. »
+
+## Pourquoi les deux soldes diffèrent
+
+| Ce qui s’est passé | Connu de l’entreprise | Connu de la banque |
+| Un chèque envoyé hier à un fournisseur | Oui | Pas encore |
+| Un dépôt de chèques fait ce matin | Oui | Pas encore |
+| Des frais de tenue de compte | Pas encore | Oui |
+| Le virement d’un client | Pas encore | Oui |
+| Un prélèvement oublié | Non | Oui |
+| Une faute de frappe | Une fois à droite, une fois à gauche | |
+
+Le **rapprochement bancaire** compare les deux listes, ligne par ligne, et explique chaque écart. Il se fait au moins une fois par mois. C’est le contrôle le plus sûr de toute la comptabilité, car il s’appuie sur un document extérieur.
+
+## Le miroir
+
+La banque écrit de son point de vue. Un compte qui vous appartient et qui contient de l’argent est, pour elle, une dette. Donc :
+
+- ce que vous avez au **débit** de 512 apparaît au **crédit** du relevé ;
+- ce que vous avez au **crédit** de 512 apparaît au **débit** du relevé.
+
+## La méthode, sur un cas
+
+%flux Rapprocher en cinq gestes : Pointer ce qui est des deux côtés > Lister ce qui manque chez nous > Lister ce qui manque à la banque > Calculer les deux soldes corrigés > Enregistrer ce qui manque chez nous
+
+Voici le compte 512 et le relevé de mai.
+
+| Compte 512 dans les livres | Débit | Crédit | Pointé ? |
+| 1er mai, solde | 6 200 | | Oui |
+| 6 mai, virement à Toiles du Ponant | | 1 800 | Oui |
+| 9 mai, virement de Gribouille | 1 920 | | Oui |
+| 27 mai, chèque n° 512 à l’imprimeur | | 360 | Non |
+| 30 mai, remise de chèques | 1 500 | | Non |
+| **Solde au 31 mai** | 7 460 | | |
+
+| Relevé de la banque | Débit | Crédit | Pointé ? |
+| 1er mai, solde | | 6 200 | Oui |
+| 6 mai, virement émis | 1 800 | | Oui |
+| 9 mai, virement reçu | | 1 920 | Oui |
+| 25 mai, frais de tenue de compte | 18 | | Non |
+| 28 mai, virement de la mairie | | 2 028 | Non |
+| 30 mai, échéance de l’emprunt | 400 | | Non |
+| **Solde au 31 mai** | | 7 930 | |
+
+Tout ce qui apparaît des deux côtés est pointé. Le reste entre dans l’**état de rapprochement**. On part de chaque solde, et l’on ajoute ou retire ce que l’autre sait déjà.
+
+| État de rapprochement au 31 mai | Compte 512 | Banque |
+| Soldes de départ | 7 460 | 7 930 |
+| Frais de tenue de compte | − 18 | |
+| Virement de la mairie | + 2 028 | |
+| Échéance de l’emprunt | − 400 | |
+| Chèque n° 512, pas encore débité | | − 360 |
+| Remise de chèques, pas encore créditée | | + 1 500 |
+| **Soldes rapprochés** | 9 070 | 9 070 |
+
+Les deux colonnes donnent 9 070 €. Le mystère est levé.
+
+## Enregistrer, seulement ce qui manque chez nous
+
+Le chèque de l’imprimeur est déjà dans les livres. La banque le verra passer en juin. On n’écrit **rien** pour la colonne de droite. En revanche, les trois lignes de la colonne de gauche demandent une écriture.
+
+%ecriture 31 mai | Frais de tenue de compte de mai
+d 627 Services bancaires = 18
+c 512 Banques = 18
+
+%ecriture 31 mai | Virement de la mairie de Berck
+d 512 Banques = 2 028
+c 411 Clients = 2 028
+
+L’échéance de 400 € contient du capital et des intérêts. Le tableau de l’emprunt donne 340 € et 60 €.
+
+%ecriture 31 mai | Échéance de l’emprunt
+d 164 Emprunts auprès des établissements de crédit = 340
+d 6611 Intérêts des emprunts et dettes = 60
+c 512 Banques = 400
+
+Après ces écritures, le compte 512 affiche 9 070 €. C’est ce montant qui figurera au bilan. Pas 7 930.
+
+!attention [Le solde du bilan] Le bilan reprend le solde du **compte 512 corrigé**, jamais celui du relevé. Le relevé ignore encore les chèques en route.
+
+## Et si cela ne tombe pas juste ?
+
+- Cherchez un écart **divisible par 9** : deux chiffres ont peut-être été inversés, comme 540 et 450.
+- Cherchez la **moitié** de l’écart : une somme a peut-être été écrite du mauvais côté.
+- Cherchez le montant **exact** de l’écart dans les deux listes : une ligne a été oubliée.
+
+?! Au 30 juin, le compte 512 est débiteur de 4 200 €. Le relevé affiche un solde créditeur de 4 885 €. Écarts trouvés : un chèque de 250 € envoyé à un fournisseur, pas encore débité ; un virement client de 500 € inconnu dans les livres ; un prélèvement de téléphone de 65 € toutes taxes, inconnu dans les livres, dont la facture est déjà enregistrée. Établissez l’état et passez les écritures.
+> Compte 512 : 4 200 + 500 − 65 = 4 635 €.
+> Banque : 4 885 − 250 = 4 635 €. Les deux soldes sont égaux.
+> %ecriture 30 juin | Virement d’un client
+> d 512 Banques = 500
+> c 411 Clients = 500
+> %ecriture 30 juin | Prélèvement du téléphone, facture déjà enregistrée
+> d 401 Fournisseurs = 65
+> c 512 Banques = 65
+> Pour le chèque, aucune écriture : il est déjà dans les livres.
+> **Règle.** On n’enregistre que ce que la banque savait et que nous ignorions.
+
+? Un chèque émis par l’entreprise n’est pas encore débité par la banque. Quelle écriture faut-il passer ?
++ Aucune
+~ Débit 401, crédit 512
+~ Débit 512, crédit 401
+> Le chèque est déjà dans le compte 512. Seule la banque est en retard.
+
+? Quel solde bancaire figure au bilan ?
++ Celui du compte 512 après les corrections
+~ Celui du relevé de la banque
+~ La moyenne des deux
+> Le compte corrigé tient compte de tout ce qui est connu, y compris les chèques en route.
+
+= Rapprochement bancaire : Comparaison entre le compte 512 et le relevé de la banque, pour expliquer chaque écart.
+= État de rapprochement : Tableau qui part des deux soldes et arrive au même montant.
+= Pointer : Marquer une ligne qui existe des deux côtés.
+= Relevé bancaire : Document de la banque qui liste les mouvements d’un compte.
+
+!retenir On corrige les deux soldes, mais on n’écrit que dans ses propres livres. Le rapprochement est réussi quand les deux totaux sont égaux.
+
+# Le rapprochement qui résiste | 2
+
+Au 30 septembre, Nour refait seule le rapprochement. Elle a tout pointé, tout listé. Il reste 270 € d’écart. Elle recommence. Toujours 270 €. Il est 18 heures. « Ne force pas, dit Théo. Écoute ce que le chiffre te dit. »
+
+## Les données
+
+Le compte 512 est débiteur de 5 300 €. Le relevé affiche 5 385 € au crédit. Après le pointage, il reste :
+
+- un virement reçu de 730 € que personne n’a enregistré ;
+- un prélèvement d’électricité de 165 €, dont la facture est déjà au compte 401 ;
+- un chèque n° 240 de 110 € envoyé à un fournisseur, pas encore débité ;
+- une remise de chèques de 410 € faite le 30 au soir, pas encore créditée.
+
+| | Compte 512 | Banque |
+| Soldes de départ | 5 300 | 5 385 |
+| Virement reçu | + 730 | |
+| Électricité | − 165 | |
+| Chèque n° 240 | | − 110 |
+| Remise de chèques | | + 410 |
+| **Soldes provisoires** | 5 865 | 5 685 |
+
+L’écart est de 180 €, et non de 270. Nour s’était trompée dans une addition. Bien : l’écart a déjà changé. Mais 180 €, qu’est-ce que c’est ?
+
+## Lire l’écart
+
+180 est divisible par 9 : 180 ÷ 9 = 20. C’est le signe classique de **deux chiffres inversés**. Nour cherche un montant qui, retourné, donne 180 de différence. Elle trouve le chèque n° 238 : il est noté **350 €** dans les livres et **530 €** sur le relevé. Différence : 530 − 350 = 180 €.
+
+La facture, sortie du classeur, dit bien 530 €. L’erreur est donc chez Colibri. On la corrige dans la colonne de gauche.
+
+| | Compte 512 | Banque |
+| Soldes provisoires | 5 865 | 5 685 |
+| Chèque n° 238, écart de saisie | − 180 | |
+| **Soldes rapprochés** | 5 685 | 5 685 |
+
+%ecriture 30 septembre | Virement reçu d’un client
+d 512 Banques = 730
+c 411 Clients = 730
+
+%ecriture 30 septembre | Prélèvement d’électricité
+d 401 Fournisseurs = 165
+c 512 Banques = 165
+
+%ecriture 30 septembre | Correction du chèque n° 238, noté 350 au lieu de 530
+d 401 Fournisseurs = 180
+c 512 Banques = 180
+
+## Le catalogue des écarts
+
+| Écart observé | Cause probable | Que faire ? |
+| Divisible par 9 | Chiffres inversés, ou un zéro en trop | Chercher une paire comme 450 et 540, ou 60 et 600 |
+| Le double d’un montant connu | Une ligne écrite du mauvais côté | Annuler, puis réécrire dans le bon sens |
+| Exactement un montant connu | Un oubli ou un doublon | Chercher ce montant dans les deux listes |
+| Quelques centimes | Une erreur de lecture | Reprendre les montants avec centimes |
+| Un écart qui traîne depuis des mois | Un ancien état jamais soldé | Repartir du dernier rapprochement juste |
+
+## Quand la banque se trompe
+
+Cela arrive. En août, un chèque d’un autre client a été débité sur le compte de Colibri. On ne corrige pas ses propres livres : ils sont justes. On corrige la **colonne de la banque** dans l’état, on prévient la banque, et l’on vérifie le mois suivant qu’elle a bien réparé.
+
+## D’un mois à l’autre
+
+Les suspens d’un mois se retrouvent au début du mois suivant. Le chèque n° 240 devra apparaître au débit du relevé d’octobre. S’il n’est toujours pas passé en décembre, Nour appellera le fournisseur : il l’a peut-être perdu. Un chèque se périme **un an et huit jours** après son émission, s’il est payable en France métropolitaine.
+
+%flux Le tri des suspens : Suspens de moins d’un mois, normal > De un à trois mois, vérifier > Plus de trois mois, appeler > Plus d’un an, annuler le chèque et noter la dette
+
+!attention [Un écart n’est jamais « petit »] Un écart de 3 € peut cacher une erreur de 3 000 € et une autre de 2 997 €. Il est expliqué, ou il ne l’est pas. Il n’existe pas de troisième cas.
+
+!scene Garance passe une tête : « Il manque combien ? Dix euros ? Mets-les en frais divers et rentre chez toi. » Nour est tentée. Puis elle repense aux 180 €. Le lendemain, elle trouve les 10 €. Une facture de 1 200 € avait été payée 1 210 €, et le fournisseur les a rendus. Elle a gagné 10 €, et surtout la confiance de Garance.
+
+?! Compte 512 : solde débiteur de 8 140 €. Relevé : solde créditeur de 8 365 €. Suspens : chèque n° 31 de 600 € non débité ; intérêts d’emprunt de 45 € inconnus dans les livres ; un encaissement de 72 € d’un client noté 27 € dans les livres ; une remise de chèques de 375 € non créditée. Établissez l’état et passez les écritures.
+> Compte 512 : 8 140 − 45 + 45 = 8 140 €. L’encaissement noté 27 au lieu de 72 ajoute 45 €, et les intérêts en retirent 45.
+> Banque : 8 365 − 600 + 375 = 8 140 €. Les soldes sont égaux.
+> Remarquez que les deux soldes de départ différaient, alors que le compte 512 était juste par hasard : deux erreurs se compensaient. Sans rapprochement, personne ne les aurait vues.
+> %ecriture 30 novembre | Intérêts d’emprunt
+> d 6611 Intérêts des emprunts et dettes = 45
+> c 512 Banques = 45
+> %ecriture 30 novembre | Correction d’un encaissement, 72 au lieu de 27
+> d 512 Banques = 45
+> c 411 Clients = 45
+> **Règle.** Un solde juste peut cacher deux erreurs. On pointe toujours les lignes, pas seulement le total.
+
+? L’écart d’un rapprochement est de 63 €. Quelle piste explorer d’abord ?
++ Deux chiffres inversés, comme 81 et 18
+~ Un vol
+~ Une erreur de la banque
+> 63 est divisible par 9 : 81 − 18 = 63. L’inversion de chiffres est la cause la plus fréquente.
+
+? La banque a débité par erreur le chèque d’une autre entreprise. Que fait-on dans ses livres ?
++ Rien, on corrige la colonne de la banque et on la prévient
+~ On enregistre une charge
+~ On débite le compte 411
+> Nos livres sont justes. C’est à la banque de corriger.
+
+= Suspens : Ligne connue d’un seul côté au moment du rapprochement.
+= Doublon : Opération enregistrée deux fois.
+= Chèque périmé : Chèque que la banque ne paie plus, car il est trop ancien.
+
+!retenir Divisible par 9 : des chiffres inversés. Le double d’un montant : le mauvais côté. Et jamais de « divers » pour faire disparaître un écart.
+
+# De la fiche de paie aux comptes | 2
+
+Le 31 mai, Théo termine les bulletins de paie des six salariés. Nour regarde le sien et cligne des yeux. « Trente lignes ! Comment tu fais entrer tout ça dans un journal ? » Théo rit. « En deux écritures. Tu vas voir, c’est l’une des plus belles de la comptabilité. »
+
+La fiche de paie est le document le plus lu de l’entreprise, et le moins compris.
 
 ## Du brut au net
 
-%barres Pour 13 900 € de coût total : Net versé aux salariés 53 % > Cotisations des salariés 16 % > Impôt à la source 3 % > Charges de l’employeur 28 %
+| Étape | Montant de mai |
+| Salaires bruts des six salariés | 12 000 |
+| Cotisations des salariés | − 2 640 |
+| Prélèvement à la source | − 360 |
+| Acompte déjà versé à Malik | − 500 |
+| **Net à payer** | 8 500 |
 
-| Montant | Compte | Sens |
-| Salaires bruts | 641 | Débit |
-| Cotisations retenues | 431 et 437 | Crédit |
-| Prélèvement à la source | 4421 | Crédit |
-| Acomptes déjà versés | 425 | Crédit |
-| Saisie sur salaire | 427 | Crédit |
-| Net à payer | 421 | Crédit |
+Le salaire **brut** est la charge de l’entreprise. Le salarié n’en reçoit qu’une partie. Le reste n’est pas « perdu » : l’employeur le garde quelques jours, puis le verse à la Sécurité sociale, aux caisses de retraite et à l’État, à la place du salarié.
 
-La somme des crédits est toujours égale au brut. C’est votre contrôle.
+## Avant la paie : l’acompte
 
-!exemple [Un acompte et une saisie] Salaires bruts 8 000 €. Cotisations 1 760 €. Impôt 300 €. Un salarié avait reçu un acompte de 400 €. Un autre a une saisie de 150 €. Net à payer : 8 000 − 1 760 − 300 − 400 − 150 = 5 390 €.
+Le 15 mai, Malik a demandé 500 € sur son salaire. Il a déjà travaillé quinze jours : c’est un **acompte**. L’entreprise a maintenant une créance sur lui, au compte **425**.
 
-## Les congés payés, la dette que l’on oublie
+%ecriture 15 mai | Acompte à Malik
+d 425 Personnel, avances et acomptes = 500
+c 512 Banques = 500
 
-Un salarié gagne des congés chaque mois. Au 31 décembre, il en a acquis sans les avoir pris. L’entreprise lui doit donc quelque chose. On estime ces jours, on ajoute les charges sociales, et on enregistre la dette : débit 641, crédit 4282, puis débit 645, crédit 4382.
+Un **acompte** paie un travail déjà fait. Une **avance** paie un travail à venir. L’écriture est la même.
 
-## Quand la facture parle une autre langue
+## Première écriture : les bulletins
 
-Une facture en livres ou en dollars entre dans les comptes au cours du jour. On garde trois informations : la devise, le cours, le montant en euros. Au paiement, l’écart est noté.
+%ecriture 31 mai | Bulletins de paie de mai
+d 641 Rémunérations du personnel = 12 000
+c 431 Sécurité sociale = 1 500
+c 437 Autres organismes sociaux = 1 140
+c 4421 Prélèvement à la source, impôt sur le revenu = 360
+c 425 Personnel, avances et acomptes = 500
+c 421 Personnel, rémunérations dues = 8 500
 
-%matrice Dette ou créance en dollars : Le dollar monte, je dois payer = Perte de change, compte 656 > Le dollar baisse, je dois payer = Gain de change, compte 756 > Le dollar monte, on me doit = Gain de change, compte 756 > Le dollar baisse, on me doit = Perte de change, compte 656
+Au débit, une seule charge : le **brut**. Au crédit, tous ceux à qui l’entreprise doit de l’argent. La somme des crédits égale le brut. C’est votre contrôle : 1 500 + 1 140 + 360 + 500 + 8 500 = 12 000.
 
-?! Un client américain doit 8 000 dollars. Cours à la facture : 0,90 €. Cours au paiement : 0,87 €. Quelle est l’écriture du règlement ?
-> Créance enregistrée : 8 000 × 0,90 = 7 200 €. Somme reçue : 8 000 × 0,87 = 6 960 €.
-> Perte de change : 240 €.
-> Débit 512 pour 6 960 €, débit 656 pour 240 €, crédit 411 pour 7 200 €.
+!attention [Les cotisations du salarié ne sont pas une charge de plus] Elles sont déjà dans le brut. Les ajouter au compte 645 les compterait deux fois. Cette erreur revient chaque année dans les rapports des correcteurs.
+
+## Deuxième écriture : la part de l’employeur
+
+L’entreprise paie aussi ses propres cotisations. Celles-là sont une charge **en plus** du brut.
+
+%ecriture 31 mai | Charges sociales de l’employeur, mai
+d 645 Cotisations de sécurité sociale et de prévoyance = 4 080
+c 431 Sécurité sociale = 3 000
+c 437 Autres organismes sociaux = 1 080
+
+Le coût total de mai est donc de 12 000 + 4 080 = **16 080 €**. Les salariés reçoivent 9 000 €, en comptant l’acompte.
+
+%barres Pour 16 080 € de coût total : Net pour les salariés 56 % > Cotisations des salariés 16,4 % > Impôt à la source 2,2 % > Cotisations de l’employeur 25,4 %
+
+## Les paiements
+
+Les salaires partent d’abord. Les cotisations et l’impôt suivent, le 5 ou le 15 du mois suivant selon la taille de l’entreprise.
+
+%ecriture 31 mai | Virement des salaires
+d 421 Personnel, rémunérations dues = 8 500
+c 512 Banques = 8 500
+
+%ecriture 15 juin | Paiement des cotisations et de l’impôt de mai
+d 431 Sécurité sociale = 4 500
+d 437 Autres organismes sociaux = 2 220
+d 4421 Prélèvement à la source, impôt sur le revenu = 360
+c 512 Banques = 7 080
+
+Vérifions : 1 500 + 3 000 = 4 500, et 1 140 + 1 080 = 2 220. Tous les comptes de tiers sont maintenant à zéro. En tout, la banque a versé 500 + 8 500 + 7 080 = 16 080 €. C’est exactement le coût total.
+
+## La même histoire en un tableau
+
+| Compte | Naît quand ? | Meurt quand ? |
+| 425 Acomptes | Au versement de l’acompte | À la paie |
+| 421 Salaires dus | À la paie | Au virement |
+| 431 et 437 Organismes sociaux | À la paie | Au paiement des cotisations |
+| 4421 Impôt à la source | À la paie | Au paiement à l’État |
+
+%flux Deux charges, cinq dettes : Brut au 641 > Part de l’employeur au 645 > Dettes aux salariés > Dettes aux organismes > Dette à l’État > Tout est payé, tout est à zéro
+
+?! Salaires bruts de juin : 10 000 €. Cotisations des salariés : 1 300 € à la Sécurité sociale, 900 € aux autres organismes. Impôt à la source : 300 €. Acomptes : 400 €. Cotisations de l’employeur : 2 500 € et 800 €. Passez les écritures de paie et de charges, puis calculez le coût total.
+> Net à payer : 10 000 − 1 300 − 900 − 300 − 400 = 7 100 €.
+> %ecriture 30 juin | Bulletins de paie
+> d 641 Rémunérations du personnel = 10 000
+> c 431 Sécurité sociale = 1 300
+> c 437 Autres organismes sociaux = 900
+> c 4421 Prélèvement à la source = 300
+> c 425 Personnel, avances et acomptes = 400
+> c 421 Personnel, rémunérations dues = 7 100
+> %ecriture 30 juin | Charges de l’employeur
+> d 645 Cotisations de sécurité sociale et de prévoyance = 3 300
+> c 431 Sécurité sociale = 2 500
+> c 437 Autres organismes sociaux = 800
+> Coût total : 10 000 + 3 300 = 13 300 €.
+> **Règle.** Brut = net + cotisations du salarié + impôt + autres retenues.
 
 ? Les cotisations retenues sur le salaire sont-elles une charge en plus du brut ?
 + Non, elles sont déjà dans le brut
@@ -24338,119 +26906,1789 @@ Une facture en livres ou en dollars entre dans les comptes au cours du jour. On 
 ~ Oui, si le salarié est cadre
 > Le compte 645 reçoit seulement la part de l’employeur.
 
+? Après le paiement des cotisations, le compte 431 garde un solde créditeur de 200 €. Que faut-il penser ?
++ L’entreprise doit encore 200 €, ou il y a une erreur
+~ C’est un bénéfice
+~ C’est normal, il se solde en décembre
+> Le compte doit revenir à zéro après chaque paiement. Un reste demande une explication.
+
+= Salaire brut : Salaire avant toutes les retenues, qui est la charge de l’entreprise.
 = Net à payer : Somme virée au salarié après toutes les retenues.
-= Saisie sur salaire : Part du salaire versée à une personne à qui le salarié doit de l’argent.
-= Cours de change : Prix d’une devise dans une autre.
+= Cotisations salariales : Part du salaire que l’employeur retient et verse aux organismes sociaux.
+= Cotisations patronales : Part payée par l’employeur, en plus du salaire brut.
+= Prélèvement à la source : Impôt sur le revenu retenu chaque mois par l’employeur.
+= Acompte sur salaire : Paiement, avant la fin du mois, d’un travail déjà fait.
 
-!retenir Brut = net + cotisations du salarié + impôt + autres retenues. Coût total = brut + charges de l’employeur.
+!retenir Le brut au débit, tous les créanciers au crédit. Puis la part de l’employeur, à part. Deux écritures suffisent.
 
-# Investir sans se tromper | 3
+# Primes, saisies et notes de frais | 2
 
-Marc veut un nouveau bâtiment, un logiciel et un camion. Trois biens, trois façons de compter. Et une question avant tout : combien de temps chacun va-t-il servir ?
+Une paie n’est jamais tout à fait normale. En juin, une couturière touche une prime. Un commissaire de justice réclame une partie du salaire de Malik. Une vendeuse, Lila, rapporte une poignée de tickets de Paris. Et la Sécurité sociale rembourse un arrêt maladie. Nour ouvre un nouveau carnet : « les cas pas comme les autres ».
+
+## Les subdivisions du compte 641
+
+| Compte | Contenu |
+| 6411 | Salaires et appointements |
+| 6412 | Congés payés |
+| 6413 | Primes et gratifications |
+| 6414 | Indemnités et avantages divers |
+
+Une petite entreprise se contente souvent du 641. Un sujet d’examen peut donner le détail : suivez-le.
+
+## La saisie sur salaire
+
+Un salarié ne paie pas ses dettes. Un juge peut ordonner à l’employeur de retenir une partie de son salaire et de la verser au créancier. L’employeur n’a pas le choix. On utilise le compte **427, oppositions**.
+
+%ecriture 30 juin | Bulletin de Malik, avec saisie
+d 641 Rémunérations du personnel = 2 200
+c 431 Sécurité sociale = 280
+c 437 Autres organismes sociaux = 204
+c 4421 Prélèvement à la source, impôt sur le revenu = 66
+c 427 Personnel, oppositions = 150
+c 421 Personnel, rémunérations dues = 1 500
+
+%ecriture 5 juillet | Versement de la saisie
+d 427 Personnel, oppositions = 150
+c 512 Banques = 150
+
+La retenue ne change pas la charge : 2 200 €, avec ou sans saisie. Elle change seulement la personne qui reçoit l’argent. La loi protège une partie du salaire, que l’on ne peut jamais saisir. Et une saisie reste confidentielle : ni les collègues ni le chef d’équipe n’ont à la connaître.
+
+## Les titres-restaurant
+
+Colibri donne à chaque salarié des titres-restaurant. Elle les achète, en paie une part et retient l’autre sur le salaire. Pour 1 000 € de titres, avec une part de 60 % pour l’employeur :
+
+%ecriture 1er juin | Achat de titres-restaurant
+d 437 Autres organismes sociaux, titres-restaurant = 1 000
+c 512 Banques = 1 000
+
+%ecriture 30 juin | Part de l’employeur
+d 647 Autres charges sociales = 600
+c 437 Autres organismes sociaux, titres-restaurant = 600
+
+La part des salariés, 400 €, apparaît comme une retenue dans l’écriture de paie : crédit 437 pour 400 €. Après la paie, le sous-compte est à zéro.
+
+## Les notes de frais
+
+Lila a avancé 240 € pour un salon : 150 € de train, 72 € de restaurant toutes taxes, 18 € de parking toutes taxes. L’entreprise lui doit cette somme.
+
+- Le train : la TVA n’est pas récupérable. Charge : 150 €.
+- Le restaurant : la TVA est récupérable. Le prix contient 10 % de taxe sur le repas. Le ticket indique 65,45 € hors taxes et 6,55 € de TVA.
+- Le parking : 15 € hors taxes et 3 € de TVA.
+
+%ecriture 12 juin | Note de frais, salon du jouet
+d 6251 Voyages et déplacements = 165
+d 6257 Réceptions = 65,45
+d 44566 TVA déductible sur autres biens et services = 9,55
+c 421 Personnel, frais à rembourser = 240
+
+Une note de frais n’est **pas** un salaire. Elle ne passe pas par le compte 641 et ne supporte pas de cotisations, si elle correspond à une vraie dépense prouvée. Gardez les tickets : sans pièce, pas de charge.
+
+## Quand la Sécurité sociale rembourse
+
+Une salariée est malade dix jours. Colibri continue à la payer et reçoit à sa place l’indemnité de la Sécurité sociale : 320 €. Depuis 2025, ce remboursement va au compte **649**.
+
+%ecriture 25 juin | Indemnités journalières reçues par l’employeur
+d 512 Banques = 320
+c 649 Remboursements de charges de personnel = 320
+
+L’ancien compte 791 n’existe plus. Le 649 se place juste sous les charges de personnel. Le lecteur voit ainsi le vrai coût des salaires.
+
+## Les impôts sur les salaires
+
+Certaines contributions dépendent aussi des salaires : la formation professionnelle, l’apprentissage, parfois la participation à la construction de logements. Elles ne sont pas des cotisations sociales mais des **impôts et taxes**, au compte **631** ou **633** selon l’organisme qui les reçoit. Beaucoup sont payées avec la même déclaration mensuelle.
+
+## Une déclaration pour tout
+
+Chaque mois, l’employeur envoie un seul fichier : la **déclaration sociale nominative**, ou DSN. Elle contient, salarié par salarié, le salaire, les cotisations, l’impôt retenu, les arrêts et les départs. Une erreur dans la paie se retrouve donc partout.
+
+%matrice Est-ce une charge de personnel ? : Prime de fin d’année = Oui, compte 641 > Remboursement d’un billet de train = Non, compte 625 > Médecine du travail = Oui, compte 647 > Intérimaire envoyé par une agence = Non, compte 621, c’est une facture
+
+!exemple [Le bulletin et le secret] Nour laisse un bulletin de paie sur l’imprimante. Un collègue le lit. Le lendemain, tout l’atelier connaît le salaire de Malik et sa saisie. Personne n’a voulu mal faire. Depuis, les bulletins partent dans un coffre-fort numérique, et l’imprimante demande un code.
+
+?! Salaires bruts : 8 000 €, primes : 500 €. Cotisations des salariés : 1 870 €, dont 1 100 € à la Sécurité sociale. Impôt à la source : 230 €. Saisie : 200 €. Titres-restaurant, part des salariés : 100 €. Passez l’écriture de paie.
+> Brut total : 8 500 €. Autres organismes : 1 870 − 1 100 = 770 €.
+> Net à payer : 8 500 − 1 870 − 230 − 200 − 100 = 6 100 €.
+> %ecriture 31 juillet | Bulletins de paie de juillet
+> d 6411 Salaires et appointements = 8 000
+> d 6413 Primes et gratifications = 500
+> c 431 Sécurité sociale = 1 100
+> c 437 Autres organismes sociaux = 770
+> c 437 Autres organismes sociaux, titres-restaurant = 100
+> c 4421 Prélèvement à la source = 230
+> c 427 Personnel, oppositions = 200
+> c 421 Personnel, rémunérations dues = 6 100
+> **Règle.** Chaque retenue a son créancier, donc son compte.
+
+? Une saisie sur salaire augmente-t-elle la charge de l’employeur ?
++ Non, elle change seulement le destinataire de l’argent
+~ Oui, du montant saisi
+~ Oui, de la moitié
+> La charge reste le salaire brut. Une partie du net est versée au créancier du salarié.
+
+? Colibri utilise un intérimaire pendant l’été. Quel compte reçoit la facture de l’agence ?
++ 621 Personnel extérieur à l’entreprise
+~ 641 Rémunérations du personnel
+~ 645 Charges sociales
+> L’intérimaire est salarié de l’agence. Colibri reçoit une facture de service, avec de la TVA.
+
+= Saisie sur salaire : Part du salaire versée, sur ordre d’un juge, à une personne à qui le salarié doit de l’argent.
+= Note de frais : Liste des dépenses qu’un salarié a avancées pour l’entreprise.
+= Déclaration sociale nominative : Fichier mensuel qui transmet toutes les données de la paie, souvent appelé DSN.
+= Subrogation : Fait, pour l’employeur, de recevoir à la place du salarié les indemnités de la Sécurité sociale.
+= Personnel extérieur : Personnes qui travaillent dans l’entreprise sans en être salariées.
+
+!retenir Une retenue change le destinataire, pas la charge. Et une note de frais n’est jamais un salaire.
+
+# Un mois avec Colibri | 2
+
+Octobre. Théo part en congé une semaine. Il laisse à Nour une pile de pièces et un mot : « Tu sais tout faire. Commence par trier. » Faites ce mois avec elle. Cachez les corrigés, prenez une feuille, et comparez ensuite.
+
+## Les pièces du mois
+
+Le taux de TVA est de 20 %, sauf indication contraire. Les achats de services sont payés dans le mois, sauf mention.
+
+| Date | Pièce |
+| 2 octobre | Facture de Toiles du Ponant : toile, 3 000 €, remise de 10 %, port de 100 € |
+| 4 octobre | Facture à Gribouille : cerfs-volants, 5 000 €, remise de 20 %, escompte de 1 % |
+| 7 octobre | Facture de Fibra, à Gand : dérives, 1 000 € |
+| 10 octobre | Virement de Gribouille pour la facture du 4 |
+| 12 octobre | Avoir à Gribouille : retour de cerfs-volants pour 200 € de prix net commercial |
+| 15 octobre | Paiement de la TVA de septembre : 1 900 € |
+| 18 octobre | Ticket Z : 1 440 € toutes taxes, dont 960 € de cerfs-volants et 480 € de seaux, tout en carte |
+| 20 octobre | Facture d’une imprimante, 700 € hors taxes, prévue pour quatre ans |
+| 31 octobre | Paie : brut 12 000 €, cotisations des salariés 2 640 €, dont 1 500 € à la Sécurité sociale, impôt 360 € |
+| 31 octobre | Cotisations de l’employeur : 4 080 €, dont 3 000 € à la Sécurité sociale |
+
+## Les calculs d’abord
+
+- **Toile.** 3 000 − 300 = 2 700 €. Port : 100 €. Total hors taxes : 2 800 €. TVA : 560 €. Total : 3 360 €.
+- **Gribouille.** 5 000 − 1 000 = 4 000 €. Escompte : 40 €. Net financier : 3 960 €. TVA : 792 €. Total : 4 752 €.
+- **Fibra.** TVA autoliquidée : 200 €.
+- **Avoir.** Net commercial : 200 €. Escompte repris : 2 €. Base : 198 €. TVA : 39,60 €. Total : 237,60 €.
+- **Ticket Z.** Cerfs-volants : 960 ÷ 6 = 160 € de TVA, 800 € hors taxes. Seaux : 80 € et 400 €.
+- **Imprimante.** TVA : 140 €. Total : 840 €.
+
+Le retour du 12 octobre mérite un arrêt. La facture d’origine contenait un escompte de 1 %. En annulant une partie de la vente, on annule aussi une partie de l’escompte. C’est un détail, et c’est le genre de détail qui distingue une bonne copie.
+
+## Les écritures
+
+%ecriture 2 octobre | Toiles du Ponant, facture T-201
+d 601 Achats de matières premières = 2 700
+d 6241 Transports sur achats = 100
+d 44566 TVA déductible sur autres biens et services = 560
+c 401 Fournisseurs = 3 360
+
+%ecriture 4 octobre | Gribouille, facture n° 480
+d 411 Clients = 4 752
+d 665 Escomptes accordés = 40
+c 701 Ventes de produits finis = 4 000
+c 44571 TVA collectée = 792
+
+%ecriture 7 octobre | Fibra, acquisition intracommunautaire
+d 601 Achats de matières premières = 1 000
+d 44566 TVA déductible sur autres biens et services = 200
+c 401 Fournisseurs = 1 000
+c 4452 TVA due intracommunautaire = 200
+
+%ecriture 10 octobre | Virement de Gribouille
+d 512 Banques = 4 752
+c 411 Clients = 4 752
+
+%ecriture 12 octobre | Avoir n° A-31 à Gribouille
+d 701 Ventes de produits finis = 200
+d 44571 TVA collectée = 39,60
+c 665 Escomptes accordés = 2
+c 411 Clients = 237,60
+
+%ecriture 15 octobre | Paiement de la TVA de septembre
+d 44551 TVA à décaisser = 1 900
+c 512 Banques = 1 900
+
+%ecriture 18 octobre | Ventes au comptant, cartes
+d 5115 Cartes bancaires à l’encaissement = 1 440
+c 701 Ventes de produits finis = 800
+c 707 Ventes de marchandises = 400
+c 44571 TVA collectée = 240
+
+%ecriture 20 octobre | Imprimante
+d 2183 Matériel de bureau et matériel informatique = 700
+d 44562 TVA déductible sur immobilisations = 140
+c 404 Fournisseurs d’immobilisations = 840
+
+%ecriture 31 octobre | Bulletins de paie
+d 641 Rémunérations du personnel = 12 000
+c 431 Sécurité sociale = 1 500
+c 437 Autres organismes sociaux = 1 140
+c 4421 Prélèvement à la source, impôt sur le revenu = 360
+c 421 Personnel, rémunérations dues = 9 000
+
+%ecriture 31 octobre | Charges sociales de l’employeur
+d 645 Cotisations de sécurité sociale et de prévoyance = 4 080
+c 431 Sécurité sociale = 3 000
+c 437 Autres organismes sociaux = 1 080
+
+## La TVA d’octobre
+
+| Compte | Calcul | Montant |
+| 44571 | 792 − 39,60 + 240 | 992,40 |
+| 4452 | Fibra | 200 |
+| 44562 | Imprimante | 140 |
+| 44566 | 560 + 200 | 760 |
+| À payer | 992,40 + 200 − 140 − 760 | 292,40 |
+
+La déclaration se fait en euros entiers : 292 €.
+
+%ecriture 31 octobre | Déclaration de TVA d’octobre
+d 44571 TVA collectée = 992,40
+d 4452 TVA due intracommunautaire = 200
+c 44562 TVA déductible sur immobilisations = 140
+c 44566 TVA déductible sur autres biens et services = 760
+c 44551 TVA à décaisser = 292
+c 758 Produits divers de gestion courante = 0,40
+
+## Les questions de Nour
+
+- **Pourquoi Gribouille est-il créditeur de 237,60 € ?** Il a payé la facture entière, puis rendu une partie des produits. Colibri lui doit cette somme. Elle la remboursera ou la déduira de la prochaine facture.
+- **Pourquoi l’imprimante va-t-elle au 404 ?** Parce que c’est une immobilisation. Sa dette ne se mélange pas avec les achats courants.
+- **La TVA payée le 15 est-elle une charge d’octobre ?** Non. C’est le paiement d’une dette de septembre.
+
+?! Avec les écritures d’octobre, calculez le résultat du mois avant toute régularisation.
+> Produits : 701 pour 4 000 − 200 + 800 = 4 600 €. 707 pour 400 €. 758 pour 0,40 €. Total : 5 000,40 €.
+> Charges : 601 pour 2 700 + 1 000 = 3 700 €. 6241 pour 100 €. 641 pour 12 000 €. 645 pour 4 080 €. 665 pour 40 − 2 = 38 €. Total : 19 918 €.
+> Résultat : 5 000,40 − 19 918 = − 14 917,60 €. Une perte.
+> Faut-il s’inquiéter ? Pas forcément. En octobre, Colibri prépare le printemps : elle paie des salaires et fabrique des cerfs-volants qui ne sont pas encore vendus. Le stock n’apparaît pas encore. C’est l’inventaire qui corrigera cette image.
+> **Règle.** Un résultat mensuel sans inventaire ne veut pas dire grand-chose.
+
+? Pourquoi enregistre-t-on l’avoir du 12 octobre avec un crédit du compte 665 ?
++ L’escompte accordé sur les produits rendus est annulé lui aussi
+~ C’est un nouvel escompte
+~ Pour équilibrer une erreur
+> La vente disparaît en partie. L’escompte de 1 % qui l’accompagnait disparaît dans la même proportion.
+
+!retenir Trier, calculer, écrire, contrôler. Toujours dans cet ordre. Les écritures ne sont difficiles que lorsque les calculs ne sont pas posés.
+
+# Dépenser ou investir ? | 3
+
+Garance a trois envies. Une découpeuse automatique à 18 000 €, un nouveau logo, et vingt paires de ciseaux. « Tout ça, ce sont des dépenses, non ? » Pour la banque, oui. Pour la comptabilité, une question change tout : **combien de temps cela va-t-il servir ?**
+
+## La question qui décide
+
+Un achat consommé dans l’année est une **charge**. Il appauvrit l’entreprise tout de suite. Un bien qui servira plusieurs années est une **immobilisation**. Il entre à l’actif et s’use petit à petit.
+
+| Critère | Charge | Immobilisation |
+| Durée d’utilisation | L’année | Plus d’un an |
+| Contrôle | Sans importance | L’entreprise décide de son usage |
+| Avantage attendu | Immédiat | Dans les années à venir |
+| Coût mesurable | Oui | Oui, de façon fiable |
+| Classe | 6 | 2 |
+
+Pour être une immobilisation, un bien doit remplir **toutes** les conditions de la colonne de droite. S’il en manque une, c’est une charge.
+
+## Trois familles d’immobilisations
+
+- **Corporelles**, comptes 21 et 23 : on peut les toucher. Terrain, bâtiment, machine, camionnette, ordinateur, meuble.
+- **Incorporelles**, compte 20 : on ne peut pas les toucher. Logiciel, brevet, marque achetée, fonds commercial.
+- **Financières**, comptes 26 et 27 : des droits sur d’autres personnes. Actions gardées longtemps, prêt, dépôt de garantie.
+
+## Les petites choses qui durent
+
+Une agrafeuse dure dix ans. Faut-il la suivre pendant dix ans ? L’administration fiscale accepte que les petits matériels et logiciels de moins de **500 € hors taxes** passent en charge. C’est une tolérance, pas une règle comptable. Beaucoup d’entreprises l’utilisent, car le suivi coûterait plus cher que l’objet.
+
+Elle a ses limites. Colibri achète trente chaises identiques à 80 €. Chacune est sous la limite, mais l’ensemble vaut 2 400 €. S’il s’agit d’un ameublement complet, c’est une immobilisation.
+
+## Entretenir ou améliorer ?
+
+C’est l’endroit où l’on se trompe le plus.
+
+%matrice La machine reçoit des soins : Un réglage annuel = Charge, compte 615 > Le remplacement d’une courroie = Charge, compte 615 > Un nouveau moteur, qui prolonge la vie de quatre ans = Immobilisation > Un module qui double la vitesse = Immobilisation
+
+La règle : si la dépense **garde** le bien en état, c’est une charge. Si elle **augmente** sa durée, sa capacité ou sa qualité, c’est une immobilisation.
+
+| Dépense de Colibri | Décision | Compte |
+| Peinture d’un mur abîmé | Charge | 6152 |
+| Construction d’une mezzanine | Immobilisation | 2181, car le local est loué |
+| Réparation du toit après une fuite | Charge, si le bail le met au locataire | 6152 |
+| Contrat annuel de maintenance | Charge | 6156 |
+| Batterie neuve pour l’ordinateur | Charge | 615 ou 606 |
+| Disque plus grand et mémoire ajoutée, 900 € | Immobilisation | 2183 |
+
+## Le même objet, deux destins
+
+Un ordinateur est une immobilisation chez Colibri, car elle l’utilise. Chez un marchand d’ordinateurs, c’est une **marchandise**, car il le vend. Une camionnette chez un loueur est une immobilisation. Chez un concessionnaire, c’est un stock. Ce n’est pas l’objet qui décide. C’est ce que l’on en **fait**.
+
+!exemple [Le logo] L’agence facture 1 500 € pour dessiner un logo. Va-t-il servir dix ans ? Sans doute. Peut-on mesurer ce qu’il rapportera ? Non, pas de façon fiable. Les dépenses pour créer une marque en interne sont des charges : compte 623. La même marque **achetée** à une autre entreprise serait une immobilisation, au compte 205, car son prix a été fixé par une vraie vente.
+
+## Pourquoi est-ce si important ?
+
+Supposons que Théo mette les 18 000 € de la découpeuse en charge. Le résultat de l’année plonge et celui des années suivantes est trop beau. S’il fait l’inverse, en mettant une réparation à l’actif, il cache une charge et gonfle le bénéfice. Dans les deux cas, l’image est fausse. Certaines grandes fraudes comptables ont commencé ainsi : des dépenses ordinaires déguisées en investissements.
+
+?! Classez et donnez le compte. a) Une camionnette d’occasion à 9 000 €. b) La vidange de cette camionnette. c) Vingt paires de ciseaux à 15 €. d) Un terrain à 60 000 €. e) Un dépôt de garantie de 1 400 € pour le local. f) Une tablette achetée par un magasin d’électronique pour la vendre.
+> a) Immobilisation corporelle, 2182 Matériel de transport.
+> b) Charge, 6155 Entretien et réparations sur biens mobiliers.
+> c) Charge, 6063 Fournitures d’entretien et de petit équipement.
+> d) Immobilisation corporelle, 211 Terrains.
+> e) Immobilisation financière, 275 Dépôts et cautionnements versés. L’argent sera rendu à la fin du bail.
+> f) Marchandise, 607. Le magasin ne va pas l’utiliser, il va la vendre.
+> **Règle.** L’usage prévu décide, pas l’objet.
+
+? Une dépense de 3 000 € remet une machine en panne dans son état normal. Que fait-on ?
++ On l’enregistre en charge
+~ On l’ajoute au coût de la machine
+~ On la partage en deux
+> Elle maintient le bien en état, sans rien ajouter. Le montant élevé n’y change rien.
+
+? Quelle condition manque à une marque créée en interne pour entrer à l’actif ?
++ Un coût mesurable de façon fiable et distinct de l’activité
+~ Une durée de plus d’un an
+~ Un usage par l’entreprise
+> Les dépenses de marque se mélangent avec la publicité courante. On ne peut pas isoler ce qu’elles rapporteront.
+
+= Immobilisation : Bien ou droit que l’entreprise contrôle et utilise plus d’un an.
+= Immobilisation corporelle : Bien durable que l’on peut toucher.
+= Immobilisation incorporelle : Bien durable que l’on ne peut pas toucher, comme un logiciel.
+= Immobilisation financière : Titre ou prêt destiné à être gardé longtemps, ou dépôt de garantie.
+= Dépense d’entretien : Dépense qui maintient un bien en état, sans l’améliorer.
+
+!retenir Plus d’un an, contrôlé, utile et mesurable : c’est une immobilisation. Entretenir est une charge, améliorer est un investissement.
+
+# Le vrai prix d’une machine | 3
+
+La découpeuse arrive. Il a fallu un camion, un électricien, une dalle plus solide et deux jours de réglages. Nour demande : « On l’inscrit à 18 000 €, le prix du catalogue ? » Théo secoue la tête. « On l’inscrit à ce qu’elle a coûté **pour pouvoir travailler**. »
+
+## La recette du coût d’acquisition
+
+%flux Du catalogue au bilan : Prix du catalogue > Moins remises et escompte > Plus frais directs de mise en service > Coût d’acquisition
+
+| Élément | Dans le coût ? | Pourquoi |
+| Rabais, remises, ristournes | Oui, en moins | On n’a pas payé cette part |
+| **Escompte** | Oui, en moins | Règle propre aux immobilisations |
+| Transport et livraison | Oui | Sans eux, la machine reste chez le vendeur |
+| Installation, montage, essais | Oui | Nécessaires au démarrage |
+| Dalle de béton pour la porter | Oui | Nécessaire à son usage |
+| Droits de douane | Oui | Ils ne se récupèrent pas |
+| TVA récupérable | Non | Une créance, pas un coût |
+| TVA non récupérable | Oui | L’entreprise la supporte vraiment |
+| Formation donnée par un collègue | Non | Une charge de personnel |
+| Première année de maintenance | Non | Une charge de l’année |
+| Publicité pour le nouveau produit | Non | Elle ne concerne pas la machine |
+
+!attention [L’escompte change de camp] Sur un achat courant, l’escompte est un produit financier, au compte 765. Sur une immobilisation, il **diminue le coût**. C’est l’un des pièges préférés des sujets.
+
+Deux dépenses suivent une **option** de l’entreprise : les frais d’acquisition, comme les honoraires du notaire et les droits de mutation, et la formation extérieure nécessaire à la mise en service. La méthode conseillée pour les premiers est de les inclure dans le coût. L’entreprise peut aussi les passer en charge, à condition de faire toujours la même chose.
+
+## La découpeuse de Colibri
+
+| Élément | Montant hors taxes |
+| Prix du catalogue | 18 000 |
+| Remise de 5 % | − 900 |
+| Escompte de 1 % sur 17 100 | − 171 |
+| Transport | 450 |
+| Raccordement électrique | 621 |
+| Réglages et essais | 1 000 |
+| **Coût d’acquisition** | 19 000 |
+
+Sur la même facture figure un an de maintenance pour 600 €. C’est une charge. La TVA est de 3 800 € sur la machine et de 120 € sur la maintenance.
+
+%ecriture 1er avril | Facture DC-9 de Découpe Précision
+d 2154 Matériel industriel = 19 000
+d 6156 Maintenance = 600
+d 44562 TVA déductible sur immobilisations = 3 800
+d 44566 TVA déductible sur autres biens et services = 120
+c 404 Fournisseurs d’immobilisations = 23 520
+
+Une seule facture, deux natures, deux comptes de TVA. En pratique, on inscrit souvent la dette entière au compte 404, puisque c’est la même facture. Le sujet peut demander de séparer 404 et 401 : suivez-le.
+
+## La voiture de tourisme
+
+Garance achète une voiture : 15 000 € hors taxes, 3 000 € de TVA, 250 € de carte grise. La TVA n’est pas récupérable. Elle entre donc dans le coût. La carte grise est une taxe d’immatriculation, au compte 6354.
+
+%ecriture 10 avril | Voiture de tourisme
+d 2182 Matériel de transport = 18 000
+d 6354 Droits d’enregistrement et de timbre = 250
+c 404 Fournisseurs d’immobilisations = 18 250
+
+## L’acompte sur une machine
+
+En février, Colibri a versé 4 000 € d’avance sur la découpeuse. Cette somme est une créance, dans la classe 2, au compte **238**. À la réception de la facture, elle disparaît.
+
+%ecriture 10 février | Acompte sur la découpeuse
+d 238 Avances et acomptes versés sur commandes d’immobilisations corporelles = 4 000
+c 512 Banques = 4 000
+
+%ecriture 1er avril | Imputation de l’acompte sur la facture DC-9
+d 404 Fournisseurs d’immobilisations = 4 000
+c 238 Avances et acomptes versés sur commandes d’immobilisations corporelles = 4 000
+
+Il reste 23 520 − 4 000 = 19 520 € à payer.
+
+## Le terrain et la maison dans le même acte
+
+Une entreprise achète un immeuble pour 200 000 €. L’acte ne donne qu’un prix. Or le terrain ne s’use pas, et la construction si. Il faut donc **partager** le prix, d’après la valeur de chacun : par exemple 40 000 € au compte 211 et 160 000 € au compte 213. L’oubli de ce partage fausse tous les amortissements à venir.
+
+## Reçu en cadeau, ou échangé
+
+Une association reçoit une machine gratuitement. Le coût est nul, mais la machine existe. On l’inscrit à sa **valeur vénale**, c’est-à-dire au prix qu’il aurait fallu payer sur le marché. Il en va de même pour un échange entre deux biens. Le coût historique n’est donc pas toujours un prix payé.
+
+?! Une entreprise achète un four : catalogue 30 000 €, remise de 10 %, escompte de 2 %. Transport : 540 €. Installation : 1 000 €. Formation donnée par un salarié : 300 €. TVA de 20 %. Calculez le coût et passez l’écriture de la facture, transport et installation compris.
+> Remise : 3 000 €, reste 27 000 €. Escompte : 540 €, reste 26 460 €.
+> Coût : 26 460 + 540 + 1 000 = 28 000 €. La formation interne est déjà dans les salaires.
+> TVA : 5 600 €. Total : 33 600 €.
+> %ecriture 2 mai | Facture du four
+> d 2154 Matériel industriel = 28 000
+> d 44562 TVA déductible sur immobilisations = 5 600
+> c 404 Fournisseurs d’immobilisations = 33 600
+> **Règle.** Tout ce qui est nécessaire pour que le bien fonctionne entre dans son coût.
+
+? Un vendeur accorde un escompte de 300 € sur une machine. Où va-t-il ?
++ En moins du coût de la machine
+~ Au compte 765
+~ Au compte 609
+> Pour une immobilisation, l’escompte diminue le coût d’acquisition.
+
+? Quel compte reçoit la TVA d’une camionnette utilitaire ?
++ 44562
+~ 44566
+~ Aucun, elle est perdue
+> C’est une immobilisation, et la TVA d’un véhicule utilitaire est récupérable.
+
+= Coût d’acquisition : Prix net plus les frais nécessaires pour mettre le bien en service.
+= Mise en service : Moment où le bien est prêt à être utilisé.
+= Valeur vénale : Prix que l’on obtiendrait en vendant le bien sur le marché.
+= Coût d’entrée : Valeur à laquelle un bien est inscrit pour la première fois dans les comptes.
+
+!retenir Prix net, moins l’escompte, plus tout ce qui permet au bien de démarrer. Le fournisseur va au 404, la TVA au 44562.
+
+# Construire soi-même, ou en plusieurs morceaux | 3
+
+L’hiver, l’atelier est calme. Malik propose de fabriquer lui-même trois grandes tables de coupe. « On n’achète rien, donc on n’enregistre rien ? » demande-t-il. Nour a retenu la leçon : « Tu vas y passer trois semaines, avec du bois et des vis. Ça coûte quelque chose. Et les tables vont durer dix ans. »
+
+## La production immobilisée
+
+Quand une entreprise fabrique un bien pour elle-même, elle l’inscrit à son **coût de production** : les matières, la main-d’œuvre directe et une part raisonnable des autres charges de fabrication. On n’y met ni les frais d’administration, ni les frais de vente, ni un bénéfice.
+
+| Coût des trois tables | Montant |
+| Bois, vis, plateaux | 1 400 |
+| Heures de Malik, charges comprises | 2 100 |
+| Usure des outils et électricité | 100 |
+| **Coût de production** | 3 600 |
+
+Ces dépenses sont déjà en charge : le bois au 601, le salaire au 641. Il ne faut pas les compter deux fois. On crée donc un **produit** du même montant, au compte **72, production immobilisée**. Les charges sont neutralisées et les tables entrent à l’actif.
+
+%ecriture 28 février | Trois tables de coupe terminées
+d 2154 Matériel industriel = 3 600
+c 722 Production immobilisée, immobilisations corporelles = 3 600
+
+Le compte 721 sert de la même façon aux biens incorporels, comme un logiciel développé par l’équipe.
+
+## Un chantier à cheval sur deux années
+
+Si les tables ne sont pas finies le 31 décembre, elles attendent au compte **231, immobilisations corporelles en cours**. On n’amortit pas un bien en cours : il ne s’use pas encore, puisqu’il ne sert pas.
+
+%ecriture 31 décembre N | Tables en cours de fabrication
+d 231 Immobilisations corporelles en cours = 1 500
+c 722 Production immobilisée, immobilisations corporelles = 1 500
+
+%ecriture 28 février N + 1 | Tables terminées
+d 2154 Matériel industriel = 3 600
+c 231 Immobilisations corporelles en cours = 1 500
+c 722 Production immobilisée, immobilisations corporelles = 2 100
 
 ## Un bien en plusieurs morceaux
 
-Un bâtiment vit quarante ans. Son toit, vingt. Si une partie importante a une durée différente, on la sépare. C’est l’approche par **composants**.
+Colibri rêve d’acheter son atelier. Un bâtiment vit cinquante ans, son toit vingt-cinq, sa chaudière quinze. Si une partie **importante** a une durée vraiment différente, on la sépare. C’est l’approche par **composants**.
 
 | Partie | Coût | Durée | Amortissement par an |
-| Structure | 240 000 | 40 ans | 6 000 |
-| Toiture | 60 000 | 20 ans | 3 000 |
-| **Total** | 300 000 | | 9 000 |
+| Structure | 200 000 | 50 ans | 4 000 |
+| Toiture | 50 000 | 25 ans | 2 000 |
+| Chaudière | 15 000 | 15 ans | 1 000 |
+| **Total** | 265 000 | | 7 000 |
 
-Dans vingt ans, on sortira l’ancien toit du bilan et on fera entrer le nouveau. Le terrain, lui, reste à part et ne s’amortit pas.
+Le jour où l’on change le toit, on sort l’ancien des comptes et l’on fait entrer le nouveau. Sans ce découpage, la dépense tomberait d’un coup en charge, vingt-cinq ans plus tard, sur une année qui n’y est pour rien.
 
-## Le logiciel et le site internet
+Pour un petit bien, on ne découpe pas. Personne ne sépare l’écran et le clavier d’un ordinateur. La séparation doit apporter une vraie information.
 
-Un logiciel acheté va au compte **205**. Un site qui vend peut aussi être une immobilisation. En revanche, la création d’une simple page de présentation, ou la publicité, reste en charge.
+!exemple [Un camion frigorifique] Le camion coûte 60 000 € et roulera huit ans. Son groupe de froid en représente 16 000 € et devra être remplacé après quatre ans. On inscrit 44 000 € sur huit ans, soit 5 500 € par an, et 16 000 € sur quatre ans, soit 4 000 € par an. Les quatre premières années portent 9 500 € chacune.
 
-!attention [Les frais de recherche] La recherche reste toujours en charge. Le développement d’un projet précis, faisable et rentable peut être inscrit au compte 203. Il faut prouver chaque condition.
+## Les pièces de rechange et la grande révision
 
-## Crédit-bail ou emprunt ?
+- Les petites pièces courantes sont des stocks ou des charges.
+- Une pièce principale, réservée à une machine précise et utile plus d’un an, est une immobilisation.
+- Une **grande révision** obligatoire, prévue tous les trois ou cinq ans, peut être traitée comme un composant. L’autre solution est une provision, étalée sur plusieurs exercices. Une même révision ne peut pas suivre les deux méthodes.
 
-| | Emprunt | Crédit-bail |
-| Propriétaire pendant le contrat | L’entreprise | Le bailleur |
-| Au bilan | Le bien et la dette | Rien |
-| En charge | Amortissement et intérêts | La redevance |
-| À la fin | Le bien est payé | On achète, on rend ou on prolonge |
+?! Un moulin achète une turbine 90 000 €, dont 30 000 € pour des pales à changer tous les cinq ans. Le reste durera quinze ans. Quel est l’amortissement annuel, avec et sans composants ?
+> Avec composants : pales 30 000 ÷ 5 = 6 000 €. Reste : 60 000 ÷ 15 = 4 000 €. Total : 10 000 € par an.
+> Sans composants : 90 000 ÷ 15 = 6 000 € par an, puis 30 000 € de charge d’un coup au bout de cinq ans.
+> La première méthode répartit mieux le coût. C’est celle que demande le plan comptable quand les morceaux sont importants.
+> **Règle.** Durée différente et montant important : un composant à part.
 
-Un banquier attentif lit l’annexe : les redevances restantes y sont indiquées. Une entreprise peut sembler peu endettée et devoir beaucoup de loyers.
+? Que devient le compte 722 dans le compte de résultat ?
++ Un produit d’exploitation, qui neutralise les charges engagées
+~ Une charge
+~ Un produit exceptionnel
+> L’entreprise a dépensé pour fabriquer un bien qu’elle garde. Le produit annule l’effet de ces dépenses sur le résultat.
 
-## Un emprunt à annuité constante
+? Un bien est encore en construction à la clôture. L’amortit-on ?
++ Non, il n’est pas encore en service
+~ Oui, sur la partie construite
+~ Oui, à moitié
+> L’amortissement commence quand le bien est utilisé. Avant, il reste au compte 231.
 
-Lumen emprunte 10 000 € à 5 % sur deux ans. L’annuité constante est de 5 378 €.
+= Production immobilisée : Bien que l’entreprise fabrique pour elle-même et garde plusieurs années.
+= Coût de production : Matières, main-d’œuvre et part des charges de fabrication d’un bien.
+= Immobilisation en cours : Bien durable qui n’est pas encore terminé.
+= Composant : Partie importante d’un bien, avec sa propre durée d’utilisation.
+
+!retenir Ce que l’on fabrique pour soi entre au coût de production, avec le compte 72 en face. Et un gros morceau qui vit moins longtemps se compte à part.
+
+# Ce que l’on ne peut pas toucher | 3
+
+Un vendeur propose à Garance une boutique sur la digue de Merlimont : le bail, la clientèle, l’enseigne, les étagères. Prix : 45 000 €. Les étagères valent 5 000 €. « Et les 40 000 restants, dit-elle, je les touche où ? » Nulle part. C’est de l’incorporel, et cela se compte aussi.
+
+## Le tour du compte 20
+
+| Compte | Contenu | Exemple |
+| 201 | Frais d’établissement | Frais de création de la société |
+| 203 | Frais de développement | Mise au point d’une nouvelle toile |
+| 205 | Logiciels, brevets, licences, marques achetées | Logiciel de coupe |
+| 206 | Droit au bail | Somme payée au locataire précédent |
+| 207 | Fonds commercial | Clientèle achetée avec la boutique |
+
+## Le logiciel
+
+- **Acheté** pour plusieurs années : compte **205**, au coût d’acquisition.
+- **Loué** par abonnement, comme la plupart des logiciels en ligne : une charge, compte **651** ou 613 selon le contrat.
+- **Développé par l’équipe** : compte 205 en face du compte 721, si le projet est clair et réalisable.
+
+%ecriture 3 mai | Logiciel de coupe, licence de cinq ans
+d 205 Concessions, brevets, licences, logiciels = 2 400
+d 44562 TVA déductible sur immobilisations = 480
+c 404 Fournisseurs d’immobilisations = 2 880
+
+## Le site internet
+
+Un site n’est pas toujours une immobilisation. On regarde ce qu’il fait et l’étape du travail.
+
+| Étape | Traitement |
+| Réflexion, choix de l’agence, cahier des charges | Charge |
+| Création d’une vraie boutique en ligne : code, base de données, graphisme | Immobilisation, si les conditions sont remplies |
+| Simple page de présentation | Charge |
+| Mise à jour des photos et des textes | Charge |
+| Nouvelle fonction importante | Immobilisation |
+
+## La recherche et le développement
+
+Malik cherche une toile qui résiste au sel. Tant qu’il **cherche**, tout est en charge : personne ne sait si cela marchera. Quand un projet précis prend forme, il s’agit de **développement**. On peut alors inscrire les dépenses au compte 203, si l’entreprise prouve six points : le projet est faisable, elle veut le finir, elle sait s’en servir ou le vendre, il rapportera, elle a les moyens de le terminer, et elle sait mesurer son coût.
+
+!attention [Recherche ou développement ?] La recherche reste **toujours** en charge. Le développement peut entrer à l’actif. Si l’on ne sait pas séparer les deux, tout reste en charge.
+
+## Les frais d’établissement
+
+Créer Colibri a coûté 1 800 € : annonces légales, greffe, conseils. Ces frais ne valent rien si l’on cherche à les revendre. La méthode conseillée est de les passer en **charge**. On peut aussi les inscrire au compte 201 et les étaler sur cinq ans au plus. Tant qu’ils ne sont pas entièrement amortis, la société ne peut distribuer de dividendes que si ses réserves couvrent le reste.
+
+## Le fonds commercial
+
+Reprenons la boutique de Merlimont. Dans les 45 000 €, il y a les étagères, 5 000 €, et le droit au bail, 12 000 €. Le reste, 28 000 €, rémunère surtout la clientèle. C’est le **fonds commercial**, au compte **207**.
+
+%ecriture 15 mai | Achat de la boutique de Merlimont
+d 206 Droit au bail = 12 000
+d 207 Fonds commercial = 28 000
+d 2184 Mobilier = 5 000
+c 404 Fournisseurs d’immobilisations = 45 000
+
+La vente d’un commerce complet entre deux assujettis peut être dispensée de TVA. L’acheteur paie en revanche des droits d’enregistrement.
+
+- Un fonds **acheté** s’inscrit à l’actif. Un fonds **créé** par l’entreprise, jamais : Colibri a ses propres clients depuis trois ans, et ils n’apparaissent nulle part.
+- En principe, on n’amortit pas le fonds commercial, car sa durée est illimitée. On vérifie chaque année s’il a perdu de la valeur. Les petites entreprises peuvent choisir de l’amortir sur dix ans.
+
+%matrice Incorporel : acheté ou créé ? : Marque achetée = Actif, compte 205 > Marque créée = Charge > Clientèle achetée = Actif, compte 207 > Clientèle gagnée jour après jour = Rien à l’actif
+
+?! Donnez le traitement. a) Abonnement annuel à un logiciel de facturation, 360 €. b) Brevet acheté 8 000 €. c) Étude pour savoir s’il est possible de faire un cerf-volant solaire. d) Droit au bail payé 10 000 €. e) Campagne pour faire connaître la marque Colibri, 3 000 €.
+> a) Charge, compte 651 : l’entreprise loue le droit d’utiliser le logiciel.
+> b) Immobilisation, compte 205.
+> c) Recherche : charge. Rien ne dit encore que le projet est faisable.
+> d) Immobilisation, compte 206.
+> e) Charge de publicité, compte 623. Une marque créée en interne n’entre pas à l’actif.
+> **Règle.** L’achat donne une valeur mesurable, la création interne rarement.
+
+? Colibri a gagné 300 clients fidèles en trois ans. Peut-elle inscrire un fonds commercial de 20 000 € ?
++ Non, elle l’a créé elle-même
+~ Oui, si un expert l’évalue
+~ Oui, au compte 207
+> Seul un fonds acheté peut entrer à l’actif. Sa valeur vient alors d’un prix réel.
+
+? Les dépenses de recherche peuvent-elles entrer à l’actif ?
++ Non, jamais
+~ Oui, au compte 203
+~ Oui, si elles dépassent 10 000 €
+> Seuls les frais de développement d’un projet précis le peuvent, sous conditions.
+
+= Fonds commercial : Partie du fonds achetée avec une boutique et qui ne peut pas être évaluée à part, surtout la clientèle.
+= Droit au bail : Somme payée pour reprendre le bail d’un local commercial.
+= Frais d’établissement : Dépenses de création ou d’agrandissement d’une société.
+= Frais de développement : Dépenses pour un projet précis, faisable et rentable.
+= Brevet : Titre qui protège une invention pendant une durée limitée.
+
+!retenir L’incorporel acheté entre à l’actif, l’incorporel créé presque jamais. La recherche est toujours une charge.
+
+# Les titres, quatre tiroirs | 3
+
+Il reste 20 000 € sur le compte de Colibri à la fin de l’été. Garance hésite : les placer quelques mois, ou acheter 15 % de la société Carbone du Nord, son fournisseur ? Dans les deux cas, elle achèterait des actions. Dans les comptes, pourtant, elles n’iraient pas au même endroit.
+
+## L’intention range les titres
+
+Une **action** est un morceau de société. Une **obligation** est un morceau de prêt. Pour savoir où les ranger, on ne regarde pas le papier. On demande : **pourquoi l’achète-t-on, et pour combien de temps ?**
+
+%matrice Quatre tiroirs : Influencer une société utile à l’activité = Titres de participation, compte 261 > Gagner à long terme, sans se mêler de la gestion = Titres de l’activité de portefeuille, compte 273 > Garder longtemps, sans autre but précis = Autres titres immobilisés, comptes 271 et 272 > Placer pour quelques mois = Titres de placement, comptes 503 et 506
+
+| Tiroir | Durée | Exemple |
+| 261 Titres de participation | Longue | 15 % d’un fournisseur stratégique |
+| 273 Activité de portefeuille | Assez longue | Un fonds qui aide de jeunes sociétés |
+| 271 et 272 Autres titres immobilisés | Longue, choisie ou subie | Parts d’une banque mutualiste demandées pour un prêt |
+| 503 et 506 Titres de placement | Courte | Actions achetées pour les revendre |
+
+On présume qu’une participation d’au moins **10 %** donne une influence. Les 15 % de Carbone du Nord iraient donc au compte 261.
+
+## L’achat
+
+La valeur d’entrée est le **prix d’achat**. Et les frais, comme la commission de la banque ? Deux méthodes existent :
+
+- les **ajouter** au coût des titres, c’est la méthode conseillée ;
+- les passer en **charge**, au compte 6271 pour un placement, si l’entreprise a choisi cette option.
+
+L’énoncé le précise presque toujours. Lisez-le deux fois.
+
+%ecriture 5 septembre | Achat de 200 actions Marée à 40 €, frais de 60 € et TVA, frais en charge
+d 503 Actions = 8 000
+d 6271 Frais sur titres = 60
+d 44566 TVA déductible sur autres biens et services = 12
+c 512 Banques = 8 072
+
+%ecriture 12 septembre | Achat de 150 actions de Carbone du Nord à 60 €, frais inclus de 90 €
+d 261 Titres de participation = 9 090
+c 512 Banques = 9 090
+
+Quand la somme n’est pas payée tout de suite, la dette va au compte **464** pour un placement, et au compte **404** ou 269 pour une participation, selon le cas.
+
+## Ce que rapportent les titres
+
+Une action donne parfois un **dividende**, une obligation donne un **intérêt**. Le compte dépend du tiroir d’où viennent les titres.
+
+| Les titres sont au… | Leurs revenus vont au… |
+| 261 | 761 Produits de participations |
+| 271, 272, 273 | 762 Produits des autres immobilisations financières |
+| 503, 506 | 764 Revenus des titres de placement |
+
+%ecriture 20 novembre | Dividende des actions Marée, 1,50 € par action
+d 512 Banques = 300
+c 764 Revenus des titres de placement = 300
+
+Un dividende ne supporte pas de TVA. Et il se compte le jour où l’assemblée de la société le décide, pas le jour où l’on espère l’avoir.
+
+## Prêts et dépôts de garantie
+
+Le compte 27 reçoit aussi de l’argent prêté ou bloqué.
+
+- **274** : un prêt à un salarié ou à un partenaire.
+- **275** : un dépôt de garantie, comme les deux mois de loyer versés pour l’atelier.
+
+%ecriture 1er janvier | Dépôt de garantie du local
+d 275 Dépôts et cautionnements versés = 1 400
+c 512 Banques = 1 400
+
+Cet argent n’est pas une charge : il sera rendu. Celui qui le reçoit note une dette, au compte 165.
+
+!exemple [Changer d’avis] Colibri a acheté des actions pour un placement court. Six mois plus tard, elle décide de les garder pour entrer au capital d’un partenaire. L’intention a changé. On peut transférer les titres d’un tiroir à l’autre, avec une explication. On ne le fait pas simplement parce que le cours a baissé et que l’on veut cacher une perte.
+
+?! Rangez ces titres et donnez le compte de leurs revenus. a) 30 % d’une société qui distribue vos produits. b) Des obligations achetées pour six mois. c) Dix parts d’une banque mutualiste, imposées pour obtenir un prêt de sept ans.
+> a) Titres de participation, 261. Revenus : 761.
+> b) Obligations de placement, 506. Revenus : 764.
+> c) Autres titres immobilisés, 271. L’entreprise doit les garder aussi longtemps que le prêt. Revenus : 762.
+> **Règle.** L’intention au moment de l’achat décide du compte.
+
+? Une société achète 12 % du capital de son principal client, pour garder de bonnes relations. Quel compte ?
++ 261 Titres de participation
+~ 503 Actions
+~ 411 Clients
+> Le but est durable et utile à l’activité. Au-delà de 10 %, on présume une influence.
+
+? Un dépôt de garantie versé au propriétaire est…
++ Une immobilisation financière, compte 275
+~ Une charge, compte 613
+~ Une perte probable
+> L’argent sera rendu à la fin du bail, si le local est en bon état.
+
+= Action : Part du capital d’une société, qui donne un droit de vote et parfois un dividende.
+= Obligation : Part d’un emprunt émis par une société ou un État, qui rapporte un intérêt.
+= Titres de participation : Titres gardés longtemps pour influencer une société.
+= Titres de placement : Titres achetés pour gagner un peu d’argent à court terme.
+= Dividende : Part du bénéfice versée aux associés.
+= Dépôt de garantie : Somme laissée en gage, rendue si tout se passe bien.
+
+!retenir Influencer : 261. Garder : 271 ou 272. Placer : 503 ou 506. L’intention décide, et le revenu suit le tiroir.
+
+# Emprunter et rembourser | 3
+
+La banquière a dit oui. Colibri recevra 24 000 € pour la boutique de Merlimont, à 4 % sur quatre ans. Garance signe, soulagée. Puis elle regarde le tableau joint au contrat, quarante-huit lignes de chiffres. « Et je rembourse quoi, exactement ? » Deux choses à la fois : l’argent prêté, et son prix.
+
+## Recevoir les fonds
+
+%ecriture 1er juillet N | Emprunt de 24 000 €, frais de dossier de 200 €
+d 512 Banques = 23 800
+d 6272 Commissions et frais sur émission d’emprunts = 200
+c 164 Emprunts auprès des établissements de crédit = 24 000
+
+La dette est de 24 000 €, même si la banque n’en verse que 23 800. Les frais sont une charge. Un emprunt n’est **jamais** un produit : il faudra le rendre.
+
+## Le capital et les intérêts
+
+Chaque versement contient deux morceaux.
+
+- Le **capital remboursé**, ou amortissement de l’emprunt : il efface une partie de la dette, au compte 164. Ce n’est pas une charge.
+- L’**intérêt** : c’est le prix du prêt, au compte 6611. C’est une charge.
+
+L’intérêt se calcule toujours sur le capital **encore dû** au début de la période. Il baisse donc à mesure que l’on rembourse.
+
+## Première façon : le capital constant
+
+Colibri rend 24 000 ÷ 4 = 6 000 € de capital par an.
+
+| Échéance | Dû au début | Intérêts à 4 % | Capital remboursé | Somme payée | Dû à la fin |
+| 1er juillet N + 1 | 24 000 | 960 | 6 000 | 6 960 | 18 000 |
+| 1er juillet N + 2 | 18 000 | 720 | 6 000 | 6 720 | 12 000 |
+| 1er juillet N + 3 | 12 000 | 480 | 6 000 | 6 480 | 6 000 |
+| 1er juillet N + 4 | 6 000 | 240 | 6 000 | 6 240 | 0 |
+| **Total** | | 2 400 | 24 000 | 26 400 | |
+
+%ecriture 1er juillet N + 1 | Première échéance
+d 164 Emprunts auprès des établissements de crédit = 6 000
+d 6611 Intérêts des emprunts et dettes = 960
+c 512 Banques = 6 960
+
+Le total des paiements diminue chaque année. Les premières échéances sont les plus lourdes.
+
+## Deuxième façon : l’annuité constante
+
+La banque propose souvent une somme fixe à chaque échéance, plus facile à prévoir. La part d’intérêt baisse, la part de capital monte. Prenons un autre exemple : 10 000 € à 5 % sur deux ans, avec une annuité constante de 5 378 €.
 
 | Année | Dû au début | Intérêts | Capital | Payé |
 | 1 | 10 000 | 500 | 4 878 | 5 378 |
 | 2 | 5 122 | 256 | 5 122 | 5 378 |
 | **Total** | | 756 | 10 000 | 10 756 |
 
-Le total du capital remboursé redonne toujours la somme empruntée. Si ce n’est pas le cas, le tableau est faux.
+La méthode pour remplir une ligne ne change jamais.
 
-?! La société achète un camion 30 000 € hors taxes. Le vendeur accorde 2 % d’escompte. Une peinture aux couleurs de la société coûte 600 € hors taxes et la formation du chauffeur par un collègue 400 €. Quel est le coût d’acquisition ?
-> Prix net : 30 000 − 600 = 29 400 €. L’escompte vient en moins.
-> La peinture prépare le bien à l’usage voulu : + 600 €.
-> La formation donnée par un collègue est une charge. Coût d’acquisition : 30 000 €.
+%flux Remplir une ligne du tableau : Capital dû × taux = intérêts > Annuité − intérêts = capital remboursé > Capital dû − capital remboursé = nouveau capital dû > On recommence à la ligne suivante
 
-? Un toit de 60 000 € et une structure de 240 000 € sont dans le même bâtiment. Que fait-on ?
-+ On les amortit séparément, chacun sur sa durée
-~ On amortit le tout sur quarante ans
-~ On met le toit en charge
-> Une partie importante, avec une durée différente, est un composant à part.
+Le total du capital remboursé redonne toujours la somme empruntée. Si ce n’est pas le cas, le tableau est faux. À l’examen, sans calculatrice, l’annuité constante est donnée.
 
-= Composant : Partie importante d’un bien, avec sa propre durée d’utilisation.
+## Troisième façon : tout à la fin
+
+Parfois, on ne paie que les intérêts pendant la durée du prêt et l’on rend tout le capital à la dernière échéance. On parle de remboursement **in fine**. Le coût total est plus élevé, car la dette ne baisse pas. Pour 24 000 € à 4 % sur quatre ans : 960 € par an, soit 3 840 € d’intérêts au total, au lieu de 2 400 €.
+
+| | Capital constant | Annuité constante | À la fin |
+| Paiements | Ils baissent | Ils sont égaux | Petits, puis un très gros |
+| Intérêts totaux | Les plus faibles | Entre les deux | Les plus élevés |
+| Avantage | Coûte le moins | Facile à prévoir | Laisse de l’argent disponible |
+
+## Le 31 décembre tombe au mauvais moment
+
+L’échéance est le 1er juillet. Le 31 décembre, Colibri a déjà utilisé l’argent pendant six mois. Les intérêts de juillet à décembre sont une charge de l’année, même s’ils seront payés l’été suivant : 24 000 × 4 % × 6/12 = **480 €**.
+
+%ecriture 31 décembre N | Intérêts courus de juillet à décembre
+d 6611 Intérêts des emprunts et dettes = 480
+c 1688 Intérêts courus = 480
+
+Le sujet de 2026 demandait cette écriture, puis le nom du principe qui la justifie. Vous le connaissez : l’**indépendance des exercices**.
+
+## Le découvert n’est pas un emprunt
+
+Un compte bancaire qui passe sous zéro est un **concours bancaire courant**, au compte **519** dans le bilan. C’est une dette très courte et souvent chère. Ses intérêts vont au compte 6616.
+
+!attention [L’erreur la plus fréquente] Mettre toute l’échéance en charge. En la première année, cela transformerait 960 € de charge en 6 960 €. Le capital efface une dette. Il ne passe jamais par le résultat.
+
+?! Une entreprise emprunte 30 000 € le 1er avril N à 3 % sur trois ans, capital constant, échéances le 1er avril. Établissez le tableau, puis passez l’écriture du 1er avril N + 1 et celle du 31 décembre N.
+> Capital par an : 10 000 €. Intérêts : 900 €, puis 600 €, puis 300 €. Total des intérêts : 1 800 €.
+> Au 31 décembre N, neuf mois se sont écoulés : 900 × 9/12 = 675 €.
+> %ecriture 31 décembre N | Intérêts courus d’avril à décembre
+> d 6611 Intérêts des emprunts et dettes = 675
+> c 1688 Intérêts courus = 675
+> %ecriture 1er avril N + 1 | Première échéance
+> d 164 Emprunts auprès des établissements de crédit = 10 000
+> d 6611 Intérêts des emprunts et dettes = 900
+> c 512 Banques = 10 900
+> Au 1er janvier N + 1, l’écriture des 675 € aura été annulée. L’année N + 1 ne garde donc que 225 € pour cette échéance.
+> **Règle.** Intérêts = capital encore dû × taux × durée.
+
+? Quelle partie d’une échéance d’emprunt est une charge ?
++ Les intérêts
+~ Le capital
+~ Les deux
+> Le capital remboursé fait baisser la dette. L’entreprise n’en est pas plus pauvre.
+
+? Dans un emprunt à annuité constante, que devient la part des intérêts au fil du temps ?
++ Elle baisse
+~ Elle monte
+~ Elle reste fixe
+> Le capital dû diminue à chaque versement, et l’intérêt se calcule sur ce capital.
+
+= Emprunt : Somme prêtée, à rendre selon un calendrier.
+= Intérêt : Prix payé pour utiliser l’argent d’un autre.
+= Annuité : Somme payée chaque année pour rembourser un emprunt, capital et intérêts.
+= Amortissement d’un emprunt : Part de l’échéance qui rembourse le capital.
+= Remboursement in fine : Remboursement de tout le capital à la dernière échéance.
+= Concours bancaire courant : Découvert ou crédit très court accordé par la banque.
+= Intérêts courus : Intérêts déjà gagnés par le prêteur, mais pas encore payés.
+
+!retenir Le capital au 164, les intérêts au 6611. On calcule l’intérêt sur ce qui reste dû, et l’on n’oublie pas les mois courus au 31 décembre.
+
+# Louer avec une option d’achat | 3
+
+La camionnette de livraison rend l’âge. Le concessionnaire propose à Garance un **crédit-bail** : 400 € par mois pendant trois ans, puis elle pourra l’acheter pour 1 200 €. « Alors, elle est à moi ou pas ? » Pas encore. Et c’est ce qui change tout dans les comptes.
+
+## Trois acteurs
+
+%flux Le crédit-bail en trois temps : Colibri choisit la camionnette > Une société de crédit-bail l’achète et la loue à Colibri > À la fin, Colibri achète, rend ou prolonge
+
+La société de crédit-bail reste **propriétaire** pendant tout le contrat. Colibri est locataire. Dans les comptes français individuels, le bien n’apparaît donc pas à son actif, et aucune dette au passif.
+
+## Les écritures
+
+%ecriture 1er mars | Première redevance de crédit-bail
+d 6122 Crédit-bail mobilier = 400
+d 44566 TVA déductible sur autres biens et services = 80
+c 512 Banques = 480
+
+Un dépôt de garantie, s’il existe, va au compte 275. Il n’est pas une charge.
+
+À la fin des trois ans, Colibri lève l’option pour 1 200 € hors taxes. La camionnette entre alors à l’actif, au **prix de l’option**, et pas à sa valeur d’origine.
+
+%ecriture 1er mars N + 3 | Levée de l’option d’achat
+d 2182 Matériel de transport = 1 200
+d 44562 TVA déductible sur immobilisations = 240
+c 404 Fournisseurs d’immobilisations = 1 440
+
+Colibri l’amortira sur le temps qu’elle compte encore l’utiliser, par exemple deux ans.
+
+!attention [Voiture de tourisme] Si le véhicule était une voiture de tourisme, la TVA des redevances ne serait pas récupérable. On enregistrerait 480 € au compte 6122.
+
+## Louer, louer avec option, emprunter
+
+| | Location simple | Crédit-bail | Achat avec emprunt |
+| Propriétaire pendant le contrat | Le loueur | Le bailleur | L’entreprise |
+| Option d’achat | Non | Oui | Sans objet |
+| À l’actif | Rien | Rien | Le bien |
+| Au passif | Rien | Rien | L’emprunt |
+| En charge | 613 | 612 | Amortissement et intérêts |
+| Dans l’annexe | Si c’est important | Oui | Le détail de la dette |
+
+## Ce que le bilan ne montre pas
+
+Une entreprise peut louer toutes ses machines en crédit-bail. Son bilan semble léger, sans dette. Pourtant, elle doit des années de redevances. L’**annexe** corrige cette illusion : elle indique la valeur des biens, les redevances déjà payées, celles qui restent et le prix d’achat final. Un banquier attentif commence par là.
+
+!exemple [Deux transporteurs] Roulez Jeunesse a acheté dix camions à crédit : 600 000 € à l’actif, 500 000 € de dettes. Vite Livré a pris les mêmes en crédit-bail : rien à l’actif, rien au passif. Lequel est le plus endetté ? Aucun des deux. L’annexe de Vite Livré annonce 500 000 € de redevances à venir. Sans elle, la comparaison serait impossible.
+
+Dans les normes internationales, la règle est différente : le locataire inscrit presque toujours le bien et la dette. Et la comptabilité française prévoit un traitement proche dans les comptes consolidés.
+
+## Comment choisir ?
+
+| Le crédit-bail convient si… | L’emprunt convient si… |
+| On n’a pas d’argent pour l’apport | On peut payer une partie comptant |
+| Le matériel vieillit vite | Le bien durera longtemps |
+| On veut une charge régulière | On veut le coût total le plus bas |
+| On préfère pouvoir rendre le bien | On est sûr de le garder |
+
+Faisons le calcul pour la camionnette. Redevances : 400 × 36 = 14 400 €. Option : 1 200 €. Total : 15 600 €. Le prix comptant était de 13 800 €. Le financement coûte donc 1 800 €. Il faut comparer cette somme aux intérêts d’un emprunt.
+
+?! Une imprimerie prend une machine en crédit-bail le 1er janvier N. Dépôt de garantie : 2 000 €. Redevance semestrielle : 6 000 € hors taxes, payée d’avance le 1er janvier et le 1er juillet, pendant quatre ans. Option finale : 3 000 €. Passez les écritures du 1er janvier N et dites ce qui figure au bilan le 31 décembre N.
+> %ecriture 1er janvier N | Dépôt de garantie et première redevance
+> d 275 Dépôts et cautionnements versés = 2 000
+> d 6122 Crédit-bail mobilier = 6 000
+> d 44566 TVA déductible sur autres biens et services = 1 200
+> c 512 Banques = 9 200
+> Au bilan du 31 décembre N : seulement le dépôt de 2 000 €, dans les immobilisations financières. Ni la machine, ni les redevances à venir.
+> Dans l’annexe : redevances payées, 12 000 € ; redevances restantes, 6 × 6 000 = 36 000 € ; option, 3 000 €.
+> **Règle.** Pendant le contrat, le crédit-bail est une location. Il se voit dans les charges et dans l’annexe.
+
+? À quelle valeur le bien entre-t-il à l’actif après la levée de l’option ?
++ Au prix de l’option
+~ Au total des redevances payées
+~ À sa valeur neuve
+> Les redevances ont déjà été des charges. Seul le prix payé pour devenir propriétaire est un coût d’acquisition.
+
+? Où signale-t-on un crédit-bail en cours ?
++ Dans l’annexe
+~ Nulle part
+~ À l’actif du bilan
+> Le bien n’est pas à l’actif, mais les redevances restantes sont un engagement important.
+
+= Crédit-bail : Location avec une option d’achat à la fin du contrat.
+= Bailleur : Celui qui possède le bien et le loue.
 = Redevance : Somme payée régulièrement pour utiliser un bien ou une marque.
 = Levée d’option : Décision d’acheter le bien à la fin d’un crédit-bail.
+= Engagement hors bilan : Promesse qui ne se voit pas dans le bilan, mais qui peut coûter un jour.
 
-!retenir Combien de temps cela servira-t-il ? La réponse décide presque tout le reste.
+!retenir Pendant le contrat, le crédit-bail est une charge au 6122. À la fin, le bien entre au prix de l’option. Et l’annexe dit ce qui reste à payer.
 
-# L’inventaire, la grande visite | 4
+# L’argent des propriétaires | 3
 
-Une fois par an, on ouvre toutes les portes. On compte les stocks, on regarde les machines, on relit les contrats. L’inventaire n’est pas seulement un comptage : c’est un moment de vérité.
+Un dimanche, Garance paie les courses de la famille avec la carte de Colibri. Lundi, Théo voit passer 84 € de supermarché. « C’est quoi, ça ? » Garance rougit. « C’est mon entreprise, non ? » La réponse dépend de la forme de l’entreprise, et elle est sévère quand il s’agit d’une société.
 
-%flux Les travaux de fin d’année : Compter > Amortir > Déprécier > Provisionner > Rattacher > Contrôler > Présenter
+## Entreprise individuelle ou société
 
-## Donner un prix au stock
+Dans une **entreprise individuelle**, la même personne possède tout. Dans une **société**, l’entreprise est une personne juridique à part. Son argent n’est pas celui des associés. Le prendre pour soi sans droit s’appelle un abus de biens sociaux. C’est un délit.
 
-Atelier Lumen avait 100 ampoules à 10 €. Elle en achète 300 à 12 €. Elle en utilise 250. Combien vaut le reste ? Tout dépend de la méthode.
+| | Entreprise individuelle | Société, comme Colibri |
+| Apport du propriétaire | 101, puis 108 | 101 Capital, au moment de la création |
+| Argent ajouté ou retiré en cours d’année | **108** Compte de l’exploitant | **455** Compte courant d’associé |
+| Salaire du dirigeant | Pas de salaire | Rémunération possible, au 641 ou 644 |
+| Bénéfice | Il lui revient | Les associés décident du partage |
+
+## Le compte de l’exploitant
+
+Hugo est électricien à son compte. Il retire 1 500 € pour ses dépenses personnelles. Il prend aussi dans son stock une lampe achetée 40 € hors taxes, pour son salon.
+
+%ecriture 5 juin | Retrait personnel d’Hugo
+d 108 Compte de l’exploitant = 1 500
+c 512 Banques = 1 500
+
+%ecriture 9 juin | Lampe prise pour la maison, TVA reversée
+d 108 Compte de l’exploitant = 48
+c 607 Achats de marchandises = 40
+c 44571 TVA collectée = 8
+
+La lampe n’a pas servi à l’entreprise. L’achat est donc annulé. Et comme la TVA avait été déduite, il faut la rendre.
+
+Si Hugo ajoute de l’argent en mars, il crédite le compte 108. À la clôture, son solde est reporté dans le capital.
+
+## Créer une société
+
+Garance et sa sœur Ondine fondent Colibri. Elles promettent d’apporter 40 000 € : 30 000 € et 10 000 €. Le notaire ou la banque reçoit l’argent, puis le verse sur le compte de la société.
+
+%ecriture 1er octobre | Promesse d’apport des associées
+d 4561 Associés, comptes d’apport en société = 40 000
+c 101 Capital = 40 000
+
+%ecriture 5 octobre | Versement des apports
+d 512 Banques = 40 000
+c 4561 Associés, comptes d’apport en société = 40 000
+
+Le capital est une dette envers les associés, mais une dette étrange : on ne la rend qu’à la fin de la vie de la société, s’il reste quelque chose.
+
+## Le compte courant d’associé
+
+Un an plus tard, la trésorerie est tendue. Garance ne veut pas passer chez le notaire. Elle **prête** 5 000 € à sa société. Ce prêt va au compte **455**.
+
+%ecriture 1er mars | Avance de Garance en compte courant
+d 512 Banques = 5 000
+c 455 Associés, comptes courants = 5 000
+
+La société peut verser des intérêts. À 4 % sur dix mois : 5 000 × 4 % × 10/12, soit 166,67 €. Prenons plutôt douze mois, pour un calcul simple : 200 €.
+
+%ecriture 28 février N + 1 | Intérêts du compte courant de Garance
+d 6615 Intérêts des comptes courants et des dépôts créditeurs = 200
+c 455 Associés, comptes courants = 200
+
+| | Capital | Compte courant |
+| Nature | Apport | Prêt |
+| Peut-on le reprendre ? | Presque jamais | Oui, à tout moment, sauf accord de blocage |
+| Donne-t-il une part du pouvoir ? | Oui, des voix | Non |
+| Rapporte-t-il ? | Un dividende, si l’on décide d’en verser | Un intérêt, si c’est prévu |
+| Où est-il au bilan ? | Capitaux propres | Dettes |
+
+!attention [Un compte courant débiteur est interdit] Dans une SARL ou une SA, un gérant ou un associé personne physique ne peut pas emprunter à la société. Le compte 455 ne doit donc **jamais** être débiteur pour lui. Les 84 € de courses de Garance doivent être remboursés tout de suite.
+
+%ecriture 8 juin | Courses personnelles payées avec la carte de la société
+d 455 Associés, comptes courants = 84
+c 512 Banques = 84
+
+L’écriture est possible parce que le compte courant de Garance est créditeur. La société lui rend simplement une partie de ce qu’elle lui doit.
+
+## Le dividende
+
+En juin, l’assemblée approuve les comptes et décide de verser 4 000 € aux associées. Entre la décision et le paiement, c’est une dette, au compte **457**. Le partage complet du bénéfice sera étudié au module 5 et dans l’UE 10.
+
+%ecriture 30 juin | Dividende décidé par l’assemblée
+d 120 Résultat de l’exercice = 4 000
+c 457 Associés, dividendes à payer = 4 000
+
+%matrice D’où vient l’argent ? : L’associé donne et garde des voix = Capital, compte 101 > L’associé prête = Compte courant, 455 > L’exploitant individuel ajoute ou retire = Compte 108 > La société verse une part du bénéfice = Dividende, compte 457
+
+?! Passez les écritures. a) Hugo, électricien à son compte, verse 3 000 € de son épargne sur le compte de l’entreprise. b) Ondine prête 2 000 € à Colibri. c) Colibri lui rend 500 €. d) Hugo paie avec la carte de l’entreprise un vélo pour son fils, 240 €.
+> %ecriture 1er mai | a) Apport d’Hugo
+> d 512 Banques = 3 000
+> c 108 Compte de l’exploitant = 3 000
+> %ecriture 3 mai | b) Prêt d’Ondine à Colibri
+> d 512 Banques = 2 000
+> c 455 Associés, comptes courants = 2 000
+> %ecriture 20 mai | c) Remboursement partiel à Ondine
+> d 455 Associés, comptes courants = 500
+> c 512 Banques = 500
+> %ecriture 22 mai | d) Dépense personnelle d’Hugo
+> d 108 Compte de l’exploitant = 240
+> c 512 Banques = 240
+> Aucune de ces opérations ne passe par une charge ou un produit.
+> **Règle.** L’argent des propriétaires n’enrichit pas et n’appauvrit pas l’entreprise au sens du résultat.
+
+? Où figure le compte courant d’un associé au bilan ?
++ Dans les dettes
+~ Dans les capitaux propres
+~ À l’actif
+> C’est un prêt, que l’associé peut réclamer. Le capital, lui, est dans les capitaux propres.
+
+? Un entrepreneur individuel retire 1 000 € pour ses vacances. Est-ce une charge ?
++ Non, on débite le compte 108
+~ Oui, au compte 641
+~ Oui, au compte 658
+> La dépense est personnelle. Elle diminue la part du propriétaire, pas le résultat.
+
+= Compte de l’exploitant : Compte 108, qui note l’argent ajouté ou retiré par un entrepreneur individuel.
+= Compte courant d’associé : Argent prêté par un associé à sa société, au compte 455.
+= Apport : Argent ou bien donné à la société en échange de parts.
+= Capital social : Total des apports faits par les associés.
+= Abus de biens sociaux : Délit d’un dirigeant qui utilise les biens de la société pour lui-même.
+
+!retenir 108 pour l’entrepreneur individuel, 101 et 455 pour les associés. Et la carte de la société n’est pas votre carte.
+
+# Trouver de l’argent tout de suite | 3
+
+Avril. Les magasins commandent pour l’été, mais ils paieront en juillet. En attendant, il faut acheter la toile et payer six salaires. Garance a 18 000 € de factures clients dans un tiroir, et 2 000 € en banque. « Mes factures, je ne peux pas les vendre ? » Si. C’est même un métier.
+
+## Quatre solutions, quatre prix
+
+| Solution | Principe | Coût |
+| Le découvert | La banque laisse le compte passer sous zéro | Intérêts élevés, commissions |
+| L’escompte d’effets | La banque avance l’argent d’une lettre de change | Intérêts et commission par effet |
+| L’affacturage | Une société rachète les factures | Commission et intérêts |
+| La cession Dailly | On donne des factures en garantie d’un crédit | Intérêts |
+
+Vous connaissez l’escompte. Regardons les autres.
+
+## Le découvert
+
+Le 20 avril, Colibri paie 3 500 € et n’a que 2 000 €. Dans le journal, rien de spécial : on crédite 512, qui devient créditeur de 1 500 €. Au bilan, ce solde créditeur passe au passif, au compte **519, concours bancaires courants**. À la fin du trimestre, la banque prélève ses intérêts, les **agios**.
+
+%ecriture 30 juin | Agios du deuxième trimestre
+d 6616 Intérêts bancaires et sur opérations de financement = 42
+c 512 Banques = 42
+
+## L’affacturage
+
+Une société spécialisée, le **factor**, achète les factures de Colibri. Elle verse l’argent en quelques jours, se charge de relancer les clients et, selon le contrat, supporte le risque s’ils ne paient pas.
+
+%flux L’affacturage en cinq étapes : Colibri livre et facture son client > Elle transmet la facture au factor > Le factor verse l’argent, moins ses frais > Le client paie le factor > Le factor garde le risque ou le rend, selon le contrat
+
+Colibri cède 12 000 € de factures toutes taxes comprises. Le factor prend une **commission** de 1,5 % pour ses services, soit 180 € plus 36 € de TVA, et des **intérêts** de 84 € pour l’avance.
+
+La créance change d’abord de débiteur. Ce n’est plus le client qui doit l’argent, c’est le factor. On l’inscrit au compte **467**.
+
+%ecriture 10 avril | Cession de factures au factor
+d 467 Divers comptes débiteurs, factor = 12 000
+c 411 Clients = 12 000
+
+%ecriture 12 avril | Versement du factor
+d 512 Banques = 11 700
+d 6225 Rémunérations d’affacturage = 180
+d 44566 TVA déductible sur autres biens et services = 36
+d 6616 Intérêts bancaires et sur opérations de financement = 84
+c 467 Divers comptes débiteurs, factor = 12 000
+
+Vérifions : 12 000 − 180 − 36 − 84 = 11 700 €. La commission est un **service**, avec de la TVA. L’intérêt est le prix de l’argent, sans TVA. Il faut donc les séparer.
+
+Le factor garde souvent une réserve, le **fonds de garantie**, par exemple 10 %. Elle reste au compte 467 jusqu’au paiement du client.
+
+## Combien cela coûte-t-il vraiment ?
+
+180 + 84 = 264 € pour 12 000 € avancés deux mois. Cela représente 2,2 % en deux mois, soit environ 13 % sur un an. C’est cher. Mais le factor fait aussi les relances et protège contre les impayés. Pour une petite entreprise sans service comptable, le calcul peut être bon.
+
+!exemple [Le prix de la tranquillité] Garance compare. Un découvert de 12 000 € pendant deux mois coûterait environ 200 €, si la banque acceptait. Elle devrait relancer elle-même et garderait le risque. L’affacturage coûte 264 €. Pour 64 € de plus, elle dort mieux. Elle choisit pourtant une troisième voie, gratuite : demander 30 % d’acompte à chaque commande.
+
+## Avant de payer un crédit
+
+Les solutions les moins chères ne sont pas à la banque.
+
+- Demander un acompte à la commande.
+- Facturer le jour même de la livraison, pas à la fin du mois.
+- Relancer avant l’échéance.
+- Négocier un délai avec les fournisseurs, dans les limites de la loi.
+- Réduire un stock qui dort.
+
+## Escompte ou affacturage ?
+
+| | Escompte d’un effet | Affacturage |
+| Ce que l’on remet | Une lettre de change acceptée | Un ensemble de factures |
+| À qui ? | À sa banque | À une société spécialisée |
+| Qui relance le client ? | Personne, la banque présente l’effet | Le factor |
+| Qui supporte l’impayé ? | L’entreprise | Le factor, si le contrat le prévoit |
+| Comptes de frais | 6616 et 6275 | 6616 et 6225 |
+
+?! Une entreprise cède 30 000 € de factures à un factor. Commission : 2 % hors taxes. Intérêts : 150 €. Fonds de garantie : 10 %, rendu plus tard. TVA de 20 %. Passez les écritures de cession et de versement.
+> Commission : 600 €, TVA : 120 €. Fonds de garantie : 3 000 €.
+> Somme reçue : 30 000 − 600 − 120 − 150 − 3 000 = 26 130 €.
+> %ecriture 2 mai | Cession des factures
+> d 467 Divers comptes débiteurs, factor = 30 000
+> c 411 Clients = 30 000
+> %ecriture 4 mai | Versement du factor, fonds de garantie retenu
+> d 512 Banques = 26 130
+> d 6225 Rémunérations d’affacturage = 600
+> d 44566 TVA déductible sur autres biens et services = 120
+> d 6616 Intérêts bancaires et sur opérations de financement = 150
+> c 467 Divers comptes débiteurs, factor = 27 000
+> Il reste 3 000 € au débit du compte 467 : c’est le fonds de garantie, encore dû par le factor.
+> **Règle.** La commission est un service, l’intérêt est le prix de l’argent.
+
+? Dans quel compte enregistre-t-on la commission d’un factor ?
++ 6225
+~ 6275
+~ 665
+> Le compte 6225 est réservé aux rémunérations d’affacturage. Le 6275 concerne les frais sur effets.
+
+? Un compte bancaire est à découvert de 900 € le 31 décembre. Où apparaît-il au bilan ?
++ Au passif, dans les dettes
+~ À l’actif, avec un signe moins
+~ Nulle part
+> L’entreprise doit 900 € à la banque. On ne présente pas un actif négatif.
+
+= Affacturage : Vente de ses factures à une société spécialisée, qui avance l’argent et relance les clients.
+= Factor : Société qui rachète les factures d’autres entreprises.
+= Agios : Intérêts et frais pris par la banque pour un découvert.
+= Cession Dailly : Remise de factures à une banque, en garantie d’un crédit.
+= Fonds de garantie : Somme gardée par le factor en cas de problème, puis rendue.
+
+!retenir 467 pour le factor, 6225 pour sa commission, 6616 pour ses intérêts. Et le crédit le moins cher reste un client qui paie à l’heure.
+
+# Recevoir une aide publique | 3
+
+Bonne nouvelle : la région soutient les métiers d’art. Elle accorde à Colibri 6 000 € pour la découpeuse, et 1 500 € pour maintenir l’atelier ouvert l’hiver. Garance veut fêter ça. Nour, elle, voit deux aides, donc deux traitements.
+
+## Trois sortes de subventions
+
+| Aide | À quoi sert-elle ? | Compte | Effet sur le résultat |
+| Subvention d’exploitation | Compenser un prix trop bas ou une charge courante | 741 | Tout de suite |
+| Subvention d’investissement | Acheter ou créer un bien durable | 131 | Petit à petit |
+| Subvention d’équilibre | Combler une perte | 74 | Tout de suite |
+
+Une subvention n’est pas un emprunt : on ne la rend pas, si l’on respecte les conditions. Et elle n’est pas soumise à la TVA quand l’État n’achète rien en échange.
+
+## Trois dates à ne pas confondre
+
+%flux La vie d’une subvention : Demande, aucune écriture > Notification, on enregistre la créance > Versement, la créance devient de l’argent > Chaque 31 décembre, une part rejoint le résultat
+
+Une demande est un espoir. Une **notification** est un droit. On enregistre donc l’aide le jour de la décision écrite, si les conditions sont remplies, sans attendre l’argent.
+
+## L’aide de tous les jours
+
+%ecriture 15 février | Notification, aide à l’ouverture d’hiver
+d 441 État, subventions et aides à recevoir = 1 500
+c 741 Subventions d’exploitation = 1 500
+
+%ecriture 20 mars | Versement de l’aide
+d 512 Banques = 1 500
+c 441 État, subventions et aides à recevoir = 1 500
+
+## L’aide pour la machine
+
+La découpeuse a coûté 19 000 € et sera utilisée dix ans à partir du 1er avril. Si les 6 000 € entraient d’un coup dans le résultat, l’année N aurait un beau bénéfice, et les neuf suivantes porteraient seules l’usure. Ce serait injuste. On inscrit donc l’aide dans les **capitaux propres**, puis on la fait passer au résultat **au même rythme que l’amortissement**.
+
+%ecriture 1er mars N | Notification de la subvention d’investissement
+d 441 État, subventions et aides à recevoir = 6 000
+c 131 Subventions d’investissement octroyées = 6 000
+
+%ecriture 10 avril N | Versement
+d 512 Banques = 6 000
+c 441 État, subventions et aides à recevoir = 6 000
+
+Au 31 décembre N, la machine a servi neuf mois sur les cent vingt prévus. Un an d’aide vaut 6 000 ÷ 10 = 600 €. Neuf mois : 600 × 9/12 = **450 €**.
+
+%ecriture 31 décembre N | Part de la subvention rapportée au résultat
+d 139 Subventions d’investissement inscrites au compte de résultat = 450
+c 747 Quote-part des subventions d’investissement virée au résultat = 450
+
+Au bilan, on lit la différence : 6 000 − 450 = 5 550 €. Chaque année suivante, 600 € rejoindront le résultat. À la fin, les comptes 131 et 139 auront le même solde, et l’on pourra les effacer l’un par l’autre.
+
+%ecriture Fin de l’amortissement | Subvention entièrement rapportée
+d 131 Subventions d’investissement octroyées = 6 000
+c 139 Subventions d’investissement inscrites au compte de résultat = 6 000
+
+!attention [Les anciens numéros] Avant 2025, cette part passait par le compte 777, un produit exceptionnel. Elle se trouve maintenant au compte **747**, un produit d’exploitation.
+
+## Et pour un terrain ?
+
+Un terrain ne s’use pas. Il n’a donc pas d’amortissement à suivre. La subvention est alors étalée sur la durée pendant laquelle l’entreprise ne peut pas revendre le terrain, si le contrat en prévoit une. Sinon, elle est rapportée par dixièmes, année après année.
+
+## Choisir l’étalement ou non
+
+Le plan comptable laisse un choix : inscrire l’aide en capitaux propres, comme nous venons de le faire, ou la compter tout de suite en produit. La première solution donne une image plus régulière. Elle est la plus demandée à l’examen. Une fois le choix fait, on s’y tient.
+
+!exemple [Une aide avec une condition] La mairie promet 3 000 € si Colibri embauche une personne pendant un an. Garance embauche en octobre. Au 31 décembre, trois mois ont passé. La condition n’est pas encore remplie. L’aide est-elle un produit de l’année ? Si le contrat prévoit de tout rendre en cas de départ, la prudence demande de n’en compter que la part acquise, ou d’attendre. On lit le texte de la convention, on ne devine pas.
+
+?! Une entreprise reçoit le 1er juillet N la notification d’une subvention de 12 000 € pour un four de 40 000 €, mis en service le même jour et amorti sur huit ans. L’argent arrive le 5 septembre. Passez toutes les écritures de l’année N.
+> %ecriture 1er juillet N | Notification
+> d 441 État, subventions et aides à recevoir = 12 000
+> c 131 Subventions d’investissement octroyées = 12 000
+> %ecriture 5 septembre N | Versement
+> d 512 Banques = 12 000
+> c 441 État, subventions et aides à recevoir = 12 000
+> Part annuelle : 12 000 ÷ 8 = 1 500 €. Six mois : 750 €.
+> %ecriture 31 décembre N | Part de l’année
+> d 139 Subventions d’investissement inscrites au compte de résultat = 750
+> c 747 Quote-part des subventions d’investissement = 750
+> Il reste 12 000 − 750 = 11 250 € dans les capitaux propres.
+> **Règle.** L’aide suit l’amortissement du bien qu’elle a payé.
+
+? Quand enregistre-t-on une subvention accordée sans condition particulière ?
++ À la notification
+~ À la demande
+~ Au versement
+> La décision écrite donne un droit. L’entreprise a alors une créance.
+
+? Où se trouve une subvention d’investissement au bilan ?
++ Dans les capitaux propres
+~ Dans les emprunts
+~ À l’actif, en moins de la machine
+> Elle ne sera pas rendue. Elle rejoint le résultat peu à peu, par le compte 139.
+
+= Subvention d’exploitation : Aide qui compense une charge courante ou un prix trop bas.
+= Subvention d’investissement : Aide reçue pour financer un bien durable.
+= Notification : Décision écrite qui accorde l’aide et crée le droit.
+= Quote-part de subvention : Part de l’aide qui rejoint le résultat de l’année.
+
+!retenir Notifiée, puis versée, puis étalée. L’aide à l’exploitation est un produit tout de suite, l’aide à l’investissement suit l’amortissement : débit 139, crédit 747.
+
+# La grande visite de décembre | 4
+
+Le 31 décembre, l’atelier est fermé. Pourtant, il y a du monde. Malik compte les rouleaux, Lila les seaux, Nour coche des listes. Théo, lui, relit des contrats. « On ferait mieux de rentrer, dit Malik, les chiffres sont déjà dans l’ordinateur. » Théo lève la tête. « L’ordinateur sait ce qu’on lui a dit. Aujourd’hui, on vérifie ce qui est **vrai**. »
+
+## Pourquoi un inventaire ?
+
+Toute l’année, on enregistre ce que disent les pièces. Mais certaines choses arrivent sans pièce.
+
+- Une machine s’use, et personne n’envoie de facture.
+- Un rouleau de toile a moisi au fond de la réserve.
+- Un client ne paiera sans doute jamais.
+- Une assurance payée en octobre couvre une partie de l’année suivante.
+- De l’électricité a été consommée en décembre, et la facture viendra en janvier.
+
+Le Code de commerce impose donc un **inventaire** au moins une fois tous les douze mois. C’est un contrôle de l’existence et de la valeur de tout ce que l’entreprise possède et doit.
+
+## Deux inventaires en un
+
+| | Inventaire physique | Travaux comptables d’inventaire |
+| Que fait-on ? | On compte, on pèse, on regarde | On corrige les comptes |
+| Où ? | Dans la réserve, l’atelier, la boutique | Au bureau |
+| Avec quoi ? | Des listes, des étiquettes | Des contrats, des tableaux, des calculs |
+| Résultat | Des quantités et un état | Des écritures |
+
+%flux Les travaux de fin d’année : Compter les stocks > Amortir > Déprécier > Provisionner > Régulariser > Calculer le résultat > Présenter les comptes
+
+## Le chemin des comptes en décembre
+
+La **balance avant inventaire** contient tout ce qui a été enregistré dans l’année. On passe les écritures d’inventaire. On obtient la **balance après inventaire**, qui sert à construire le bilan et le compte de résultat.
+
+| Étape | Document | Question |
+| 1 | Balance avant inventaire | Les comptes sont-ils complets et contrôlés ? |
+| 2 | Dossier d’inventaire | Quelles corrections faut-il, et avec quelles preuves ? |
+| 3 | Écritures d’inventaire | Chaque charge est-elle dans la bonne année ? |
+| 4 | Balance après inventaire | Est-elle équilibrée ? |
+| 5 | Comptes annuels | Se lisent-ils bien ? |
+
+## Les contrôles avant de commencer
+
+Une correction sur des comptes faux reste fausse. Avant l’inventaire, Théo vérifie :
+
+- le rapprochement bancaire est fait et juste ;
+- le compte 58 est à zéro, ainsi que les comptes d’attente ;
+- les clients et les fournisseurs sont lettrés ;
+- aucun solde n’est anormal, comme une caisse créditrice ;
+- les cotisations sociales dues correspondent aux déclarations ;
+- le chiffre d’affaires des comptes est égal à celui des déclarations de TVA.
+
+## Ce qui s’est passé après
+
+L’inventaire décrit la situation au 31 décembre. Mais les comptes s’établissent en mars. Entre les deux, on apprend des choses. Que faire ?
+
+%matrice Une nouvelle arrive en février : Elle éclaire une situation qui existait le 31 décembre = On corrige les comptes > Elle concerne un fait né après le 31 décembre = On ne corrige pas > Ce fait nouveau est très important = On le signale dans l’annexe > Il menace la survie de l’entreprise = Il faut revoir la façon d’établir les comptes
+
+!exemple [Deux clients en février] Un client de Colibri, déjà en grande difficulté en décembre, est mis en liquidation le 10 février. La situation existait à la clôture : on déprécie la créance dans les comptes de N. Un autre client, en pleine forme en décembre, perd son magasin dans un incendie le 12 février. L’événement est nouveau : les comptes de N ne changent pas. S’il est important, l’annexe en parle.
+
+## Qui signe ?
+
+Le dirigeant est responsable de l’inventaire. Chaque feuille de comptage porte une date et deux signatures. On garde ces feuilles dix ans. Le jour où un contrôleur demande : « Comment savez-vous qu’il y avait 262 rouleaux ? », la réponse doit tenir dans une main.
+
+? Pourquoi la balance avant inventaire ne suffit-elle pas à établir le bilan ?
++ Elle ignore l’usure, les risques et les décalages de fin d’année
+~ Elle n’est pas équilibrée
+~ Elle ne contient pas la banque
+> Elle est équilibrée et complète pour les opérations courantes. Mais personne n’envoie de facture pour l’usure d’une machine.
+
+? Le 5 février N + 1, un juge condamne l’entreprise pour un accident survenu en octobre N. Que fait-on ?
++ On enregistre le risque dans les comptes de N
+~ On attend les comptes de N + 1
+~ On n’écrit rien, le jugement est postérieur
+> Le fait à l’origine du risque, l’accident, date de N. Le jugement aide seulement à le chiffrer.
+
+?! Citez cinq situations de fin d’année qui ne laissent aucune pièce, et dites pour chacune où l’on trouve l’information.
+> L’usure d’une machine : dans le plan d’amortissement.
+> Un stock abîmé : en regardant sur place, lors du comptage.
+> Un client qui ne paiera pas : dans la balance âgée et les courriers.
+> Un procès : dans la lettre de l’avocat.
+> Des congés gagnés mais pas pris : dans les compteurs de la paie.
+> **Règle.** L’inventaire cherche ce que les factures ne disent pas.
+
+= Inventaire : Contrôle annuel de l’existence et de la valeur de tout ce que l’entreprise possède et doit.
+= Balance avant inventaire : Balance établie avant les corrections de fin d’année.
+= Écriture d’inventaire : Correction passée en fin d’exercice, à partir d’un calcul ou d’un constat.
+= Événement postérieur : Fait survenu entre la clôture et l’établissement des comptes.
+
+!retenir L’inventaire remet la réalité dans les comptes. On corrige ce qui existait au 31 décembre, même si on l’apprend plus tard.
+
+# Compter ce qu’il reste | 4
+
+« 105 rouleaux de spi, 640 mètres de fil, 430 cerfs-volants prêts, 88 en cours de couture. » Malik dicte, Nour écrit. Toute l’année, chaque achat de toile est parti en charge. Or 105 rouleaux sont encore là. Ils n’ont pas été consommés. Il faut les retirer des charges.
+
+## La logique de la variation
+
+Colibri suit ses stocks en **inventaire intermittent** : un comptage par an. À la clôture, deux gestes.
+
+1. On **annule** le stock du 1er janvier. Il a été consommé pendant l’année.
+2. On **crée** le stock du 31 décembre. Il servira l’an prochain.
+
+La différence entre les deux s’appelle la **variation de stock**. Elle passe par le compte **603** pour ce que l’on achète, et par le compte **713** pour ce que l’on fabrique.
+
+| Ce que l’on compte | Compte de stock | Compte de variation |
+| Matières premières | 31 | 6031 |
+| Autres approvisionnements | 32 | 6032 |
+| Marchandises | 37 | 6037 |
+| Produits en cours | 33 | 7133 |
+| Produits finis | 35 | 7135 |
+
+## Les stocks de ce que l’on achète
+
+La toile valait 9 000 € au 1er janvier. Elle vaut 10 500 € au 31 décembre.
+
+%ecriture 31 décembre | Annulation du stock initial de toile
+d 6031 Variation des stocks de matières premières = 9 000
+c 31 Matières premières = 9 000
+
+%ecriture 31 décembre | Constatation du stock final de toile
+d 31 Matières premières = 10 500
+c 6031 Variation des stocks de matières premières = 10 500
+
+Le compte 6031 a un solde **créditeur** de 1 500 €. Le stock a augmenté : on a acheté plus que l’on n’a consommé. Les charges diminuent donc de 1 500 €.
+
+%flux Trouver la consommation : Achats de l’année, 118 000 € > Plus le stock du début, 9 000 € > Moins le stock de la fin, 10 500 € > Consommation, 116 500 €
+
+## Les stocks de ce que l’on fabrique
+
+Les cerfs-volants prêts valaient 14 000 € au 1er janvier et valent 17 200 € au 31 décembre, au coût de production. Cette fois, on utilise un compte de **produit**.
+
+%ecriture 31 décembre | Annulation du stock initial de cerfs-volants
+d 7135 Variation des stocks de produits = 14 000
+c 355 Produits finis = 14 000
+
+%ecriture 31 décembre | Constatation du stock final de cerfs-volants
+d 355 Produits finis = 17 200
+c 7135 Variation des stocks de produits = 17 200
+
+Le solde du 7135 est créditeur de 3 200 €. L’entreprise a produit plus qu’elle n’a vendu. Cette production stockée est un produit : les charges pour fabriquer ces cerfs-volants sont dans les comptes, il faut une contrepartie.
+
+## Lire le signe
+
+| | Le stock augmente | Le stock diminue |
+| 603, achats | Solde créditeur, la charge baisse | Solde débiteur, la charge monte |
+| 713, fabrication | Solde créditeur, le produit monte | Solde débiteur, le produit baisse |
+
+Dans les deux cas, un stock qui monte **améliore** le résultat, et un stock qui baisse le diminue. C’est pour cela qu’un stock inventé est une fraude si tentante, et que les contrôleurs aiment compter eux-mêmes.
+
+## Bien compter
+
+- On arrête les livraisons pendant le comptage, ou on les isole.
+- Deux personnes comptent, chacune de son côté, sans se parler.
+- On n’oublie pas les produits **ailleurs** : en dépôt chez un commerçant, ou en route.
+- On ne compte pas ce qui est **aux autres** : un jouet laissé en réparation par un client.
+- On met à part ce qui est abîmé ou démodé.
+
+!attention [À qui appartient la marchandise ?] Colibri a vendu 40 cerfs-volants le 30 décembre. Ils partent le 3 janvier, mais la vente a été enregistrée en N, parce que le client les a acceptés sur place. Il ne faut plus les compter dans le stock. Sinon, ils seraient dans les ventes **et** dans le stock : on gagnerait deux fois.
+
+!exemple [Une erreur de stock voyage dans le temps] Le stock final de N est trop haut de 2 000 €. Le bénéfice de N est donc trop haut de 2 000 €. Mais ce stock devient le stock initial de N + 1, dont le bénéfice sera trop bas de 2 000 €. L’erreur finit par s’annuler, après avoir faussé deux années.
+
+## L’autre méthode
+
+Une grande entreprise suit ses stocks **en continu**. Chaque entrée et chaque sortie met à jour la quantité et la valeur. On parle d’**inventaire permanent**. Même alors, on compte au moins une fois par an, car la réalité et l’ordinateur s’écartent toujours un peu : vol, casse, erreur de saisie.
+
+?! Une épicerie avait 6 000 € de marchandises au 1er janvier. Elle en a acheté pour 85 000 €. Il en reste 4 500 € au 31 décembre. Passez les écritures et calculez le coût des marchandises vendues.
+> %ecriture 31 décembre | Annulation du stock initial
+> d 6037 Variation des stocks de marchandises = 6 000
+> c 37 Stocks de marchandises = 6 000
+> %ecriture 31 décembre | Constatation du stock final
+> d 37 Stocks de marchandises = 4 500
+> c 6037 Variation des stocks de marchandises = 4 500
+> Le compte 6037 est débiteur de 1 500 € : le stock a baissé.
+> Coût des marchandises vendues : 85 000 + 1 500 = 86 500 €.
+> **Règle.** Achats + stock initial − stock final = consommation.
+
+? Le stock de produits finis passe de 8 000 € à 5 000 €. Quel est l’effet sur le résultat ?
++ Il diminue de 3 000 €
+~ Il augmente de 3 000 €
+~ Aucun
+> Le compte 7135 a un solde débiteur de 3 000 €. On a vendu une partie de la production de l’an dernier.
+
+? Quel compte utilise-t-on pour la variation d’un stock de seaux achetés puis revendus ?
++ 6037
+~ 7135
+~ 6031
+> Les seaux sont des marchandises achetées. Le 713 est réservé à ce que l’entreprise fabrique.
+
+= Variation de stock : Différence entre le stock du début et celui de la fin de l’exercice.
+= Inventaire permanent : Suivi des stocks à chaque entrée et à chaque sortie.
+= Production stockée : Ce que l’entreprise a fabriqué et n’a pas encore vendu.
+= Stock initial : Stock au premier jour de l’exercice.
+= Stock final : Stock au dernier jour de l’exercice.
+
+!retenir On annule le stock du début, on inscrit celui de la fin. 603 pour ce que l’on achète, 713 pour ce que l’on fabrique.
+
+# Donner un prix au stock | 4
+
+105 rouleaux. Très bien. Mais Colibri a acheté du spi à 95 € en mars, à 102 € en juin et à 98 € en septembre. Les rouleaux se ressemblent tous. Lesquels sont encore là ? Personne ne le sait. Il faut une méthode.
+
+## Trois familles de coûts
+
+| Ce que l’on évalue | Valeur | Contenu |
+| Un bien acheté | Coût d’acquisition | Prix net, plus transport et droits de douane, moins les réductions |
+| Un bien fabriqué | Coût de production | Matières, main-d’œuvre directe, part des charges de fabrication |
+| Un bien reçu gratuitement | Valeur vénale | Prix du marché |
+
+On n’ajoute **jamais** les frais de vente, ni les frais d’administration générale, ni un bénéfice. Un cerf-volant vendu 30 € et qui coûte 18 € à fabriquer vaut 18 € en stock. Le gain ne viendra que le jour de la vente.
+
+## Le coût unitaire moyen pondéré
+
+On calcule un prix moyen de tout ce qui est entré, en tenant compte des quantités. Reprenons un exemple plus petit : du fil de couture.
+
+| Mouvement | Quantité | Prix | Total |
+| Stock au 1er janvier | 100 | 10 | 1 000 |
+| Achat du 3 mai | 300 | 12 | 3 600 |
+| **Total disponible** | 400 | | 4 600 |
+| Bobines utilisées | 250 | | |
+| **Bobines restantes** | 150 | | |
+
+Coût moyen : 4 600 ÷ 400 = **11,50 €**. Stock final : 150 × 11,50 = **1 725 €**. Consommation : 250 × 11,50 = 2 875 €. Et 1 725 + 2 875 = 4 600 : rien ne s’est perdu.
+
+!attention [Pondéré, pas simple] La moyenne de 10 et 12 donne 11 €. C’est faux, car il y a trois fois plus de bobines à 12 €. Il faut diviser la **valeur totale** par la **quantité totale**.
+
+On peut faire ce calcul une fois, en fin de période, ou après chaque entrée. Les deux façons sont admises. Le sujet précise laquelle utiliser.
+
+## Premier entré, premier sorti
+
+On suppose que les bobines les plus anciennes partent les premières, comme les yaourts d’un magasin. C’est la méthode **PEPS**.
+
+- Sorties : les 100 bobines à 10 €, puis 150 à 12 €. Total : 1 000 + 1 800 = 2 800 €.
+- Restant : 150 bobines à 12 €, soit **1 800 €**.
 
 | | Coût moyen pondéré | Premier entré, premier sorti |
-| Total entré | 400 pour 4 600 € | 400 pour 4 600 € |
-| Prix d’une ampoule | 4 600 ÷ 400 = 11,50 € | 10 €, puis 12 € |
-| Sorties | 250 × 11,50 = 2 875 € | 100 × 10 + 150 × 12 = 2 800 € |
-| **Stock restant** | 1 725 € | 1 800 € |
+| Consommation | 2 875 | 2 800 |
+| Stock final | 1 725 | 1 800 |
+| Total | 4 600 | 4 600 |
 
-Les deux méthodes sont permises. Une fois choisie, on la garde : c’est la permanence des méthodes. En France, la méthode « dernier entré, premier sorti » est interdite.
+Quand les prix montent, PEPS donne un stock plus élevé, une consommation plus faible et donc un résultat un peu plus haut. L’écart est de 75 €. Une fois choisie, on **garde** la méthode : c’est la permanence des méthodes. La méthode inverse, « dernier entré, premier sorti », est interdite en France.
 
-## Quand une machine perd sa valeur d’un coup
+## Le coût de production d’un cerf-volant
 
-Le tour à métaux vaut 26 000 € dans les comptes à la fin de N + 1. Mais une machine plus rapide vient de sortir. On cherche sa **valeur actuelle** : la plus élevée entre son prix de vente possible et ce qu’elle peut encore rapporter.
+| Élément | Coût pour un « Goéland » |
+| Toile, fil, carbone | 9,20 |
+| Couture et montage, charges sociales comprises | 7,30 |
+| Part de l’usure des machines et de l’électricité | 1,50 |
+| **Coût de production** | 18,00 |
+| Emballage pour l’envoi, publicité, bureau | Exclus |
 
-- Prix de vente possible : 19 000 €
-- Valeur d’usage : 22 000 €
-- Valeur actuelle : 22 000 €
+%matrice Dans le coût du stock ? : Transport de la toile jusqu’à l’atelier = Oui > Salaire de la couturière = Oui > Commission du vendeur = Non > Loyer du bureau de Garance = Non
 
-La dépréciation est de 26 000 − 22 000 = 4 000 € : débit 6816, crédit 2915. Les années suivantes, on amortit sur la nouvelle base.
+## La sous-activité
 
-## Le suivi d’une provision
+En février, une tempête ferme l’atelier deux semaines. Les salaires et l’usure continuent, mais on produit moitié moins. Faut-il dire que chaque cerf-volant coûte plus cher ? Non. La part des charges fixes due à cette **sous-activité** reste une charge de la période. Elle n’entre pas dans le stock. Un cerf-volant ne vaut pas plus parce que l’atelier a été fermé.
 
-| Date | Estimation du risque | Écriture | Montant |
-| 31 décembre N | 8 000 | Dotation, débit 6815, crédit 1511 | 8 000 |
-| 31 décembre N + 1 | 11 000 | Dotation complémentaire | 3 000 |
-| 15 mai N + 2 | Jugement : 9 500 à payer | Charge réelle, puis reprise de 11 000 | − 1 500 au total |
+!exemple [L’usine à moitié vide] Un atelier a 10 000 € de charges fixes par mois et peut fabriquer 1 000 pièces : 10 € par pièce. Ce mois-ci, il en fabrique 600. On met 600 × 10 = 6 000 € dans le coût des pièces. Les 4 000 € restants sont le prix de l’arrêt.
 
-En N + 2, la charge réelle est de 9 500 € et la reprise de 11 000 €. L’année N + 2 gagne 1 500 € : les années précédentes avaient été un peu trop prudentes.
+?! Un magasin de jouets a 50 puzzles à 8 € au 1er janvier. Il en achète 150 à 10 €. Il lui en reste 40. Évaluez le stock final et le coût des puzzles vendus, avec les deux méthodes.
+> Total disponible : 50 × 8 + 150 × 10 = 400 + 1 500 = 1 900 € pour 200 puzzles. Vendus : 160.
+> Coût moyen : 1 900 ÷ 200 = 9,50 €. Stock : 40 × 9,50 = 380 €. Vendus : 160 × 9,50 = 1 520 €.
+> PEPS : il reste 40 puzzles récents à 10 €, soit 400 €. Vendus : 50 × 8 + 110 × 10 = 400 + 1 100 = 1 500 €.
+> Contrôle : 380 + 1 520 = 1 900, et 400 + 1 500 = 1 900.
+> **Règle.** Stock final + sorties = total disponible, quelle que soit la méthode.
 
-## Régulariser sans se perdre
+? Un produit coûte 18 € à fabriquer et se vend 30 €. À quelle valeur entre-t-il en stock ?
++ 18 €
+~ 30 €
+~ 24 €
+> On évalue un stock à son coût. Le bénéfice n’est compté que le jour de la vente.
 
-Posez toujours la même question : le service a-t-il été rendu **avant** le 31 décembre ?
+? Les prix d’achat montent. Quelle méthode donne le stock final le plus élevé ?
++ Premier entré, premier sorti
+~ Le coût moyen pondéré
+~ Les deux donnent le même
+> PEPS laisse en stock les achats les plus récents, donc les plus chers.
 
-%matrice Service rendu ou non, facture ou non : Rendu et facturé = Rien à faire > Rendu, pas facturé = Ajouter, comptes 408 ou 418 > Pas rendu, facturé = Retirer, comptes 486 ou 487 > Ni rendu, ni facturé = Rien à faire
+= Coût moyen pondéré : Prix moyen de tout ce qui est entré en stock, compte tenu des quantités.
+= Premier entré, premier sorti : Méthode où l’on sort d’abord les articles les plus anciens, aussi appelée PEPS.
+= Sous-activité : Période où l’on produit moins que la capacité normale.
+= Coût direct : Coût que l’on peut relier sans calcul à un produit.
 
-!exemple [Le loyer d’avance] Un locataire paie 3 000 € le 1er décembre pour décembre, janvier et février. Chez le propriétaire, deux mois appartiennent à N + 1. On débite 708 et on crédite 487 pour 2 000 €.
+!retenir On évalue au coût, jamais au prix de vente. Coût moyen pondéré ou premier entré, premier sorti : au choix, mais toujours la même.
 
-?! L’entreprise a reçu en décembre une facture de publicité de 900 € hors taxes pour une campagne de janvier à mars. Elle a aussi envoyé le 27 décembre des lampes pour 1 500 € hors taxes, sans facture. Quelles sont les deux écritures, avec une TVA de 20 % ?
-> Publicité : le service n’est pas rendu. Débit 486, crédit 623, pour 900 €. La TVA n’est pas touchée.
-> Lampes : la vente est faite. Débit 418 pour 1 800 €, crédit 701 pour 1 500 €, crédit 44587 pour 300 €.
+# La machine s’use, le résultat aussi | 4
+
+La découpeuse a coûté 19 000 €. Elle servira dix ans. Faut-il compter 19 000 € de charge cette année et zéro ensuite ? Le résultat ferait des montagnes russes. Et l’an prochain, Garance croirait que ses cerfs-volants ne coûtent presque rien à couper.
+
+## L’idée
+
+**Amortir**, c’est répartir le coût d’un bien sur la durée pendant laquelle il sert. Chaque année porte sa part. Cette part est une charge, sans aucune sortie d’argent.
+
+Tous les biens ne s’amortissent pas. Il faut que leur durée d’utilisation soit **limitée**, par l’usure, la technique ou un contrat. Un terrain ne s’use pas. Un tableau de maître non plus.
+
+## Le calcul linéaire
+
+L’amortissement **linéaire** répartit le coût en parts égales.
+
+- Annuité = coût ÷ durée. Pour la découpeuse : 19 000 ÷ 10 = **1 900 €** par an.
+- On peut aussi utiliser un **taux** : 100 ÷ 10 = 10 % par an.
+
+| Durée | Taux linéaire |
+| 3 ans | 33,33 % |
+| 4 ans | 25 % |
+| 5 ans | 20 % |
+| 8 ans | 12,5 % |
+| 10 ans | 10 % |
+
+## La première année n’est pas entière
+
+La découpeuse a été mise en service le **1er avril**. En N, elle n’a servi que neuf mois. On compte au **prorata du temps**.
+
+- Première année : 1 900 × 9/12 = **1 425 €**.
+- Dernière année : les trois mois qui manquent, soit 1 900 × 3/12 = 475 €.
+
+Le calcul commence le jour de la **mise en service**, pas le jour de la facture ni du paiement. Quand la date tombe au milieu d’un mois, on compte en jours, avec des mois de trente jours. Pour une mise en service le 16 mai, il reste 15 jours en mai et 7 mois, soit 225 jours sur 360.
+
+## Le tableau d’amortissement
+
+| Exercice | Base | Annuité | Cumul | Valeur nette |
+| N, neuf mois | 19 000 | 1 425 | 1 425 | 17 575 |
+| N + 1 | 19 000 | 1 900 | 3 325 | 15 675 |
+| N + 2 | 19 000 | 1 900 | 5 225 | 13 775 |
+| … jusqu’à N + 9 | 19 000 | 1 900 | 18 525 | 475 |
+| N + 10, trois mois | 19 000 | 475 | 19 000 | 0 |
+
+La **valeur nette comptable** est ce qui reste : coût moins amortissements cumulés. Attention, ce n’est pas le prix auquel on pourrait vendre la machine.
+
+## L’écriture
+
+%ecriture 31 décembre N | Amortissement de la découpeuse, neuf mois
+d 6811 Dotations aux amortissements sur immobilisations = 1 425
+c 28154 Amortissements du matériel industriel = 1 425
+
+Le compte **2154** ne bouge pas : il garde le coût d’origine. L’usure s’accumule dans un compte séparé, avec un **8** en deuxième position. Le lecteur peut ainsi comparer les deux et deviner l’âge du bien.
+
+| Au bilan | Brut | Amortissements | Net |
+| Matériel industriel | 19 000 | 1 425 | 17 575 |
+
+Le compte 6811 se précise : 68111 pour l’incorporel, 68112 pour le corporel.
+
+## Quand s’arrête-t-on ?
+
+- Quand le bien est **entièrement amorti**. S’il sert encore, il reste au bilan avec une valeur nette de zéro.
+- Quand il est **vendu** ou jeté. On complète l’amortissement jusqu’à ce jour.
+
+On ne s’arrête **pas** parce que le bien prend de la valeur, ni parce que l’année est mauvaise. Sauter une année d’amortissement pour embellir le résultat est interdit.
+
+## La durée, qui la choisit ?
+
+L’entreprise, selon son propre usage. Un ordinateur dure trois ans chez un graphiste et six dans une réserve. Des durées d’usage existent dans chaque métier, et les petites entreprises peuvent les reprendre. Le plus important est de pouvoir expliquer son choix.
+
+!exemple [Deux boulangers, un four] Le premier fait tourner son four sept jours sur sept et le changera dans six ans. Le second ouvre cinq jours et le gardera douze ans. Même four, même prix, deux amortissements. Aucun ne se trompe : chacun décrit sa propre réalité.
+
+?! Un véhicule utilitaire coûte 24 000 € hors taxes. Il est mis en service le 1er octobre N et amorti sur cinq ans. Calculez les annuités de N et de N + 1, puis la valeur nette au 31 décembre N + 1. Passez l’écriture de N.
+> Annuité pleine : 24 000 ÷ 5 = 4 800 €. En N, trois mois : 4 800 × 3/12 = 1 200 €. En N + 1 : 4 800 €.
+> Valeur nette au 31 décembre N + 1 : 24 000 − 6 000 = 18 000 €.
+> %ecriture 31 décembre N | Amortissement du véhicule, trois mois
+> d 6811 Dotations aux amortissements sur immobilisations = 1 200
+> c 28182 Amortissements du matériel de transport = 1 200
+> **Règle.** Annuité = base ÷ durée, et la première année au prorata.
+
+? Une machine est livrée le 10 mars, payée le 10 avril et mise en service le 1er mai. Quand commence l’amortissement ?
++ Le 1er mai
+~ Le 10 mars
+~ Le 10 avril
+> Le bien s’use quand il sert. C’est la date de mise en service qui compte.
+
+? Que représente la valeur nette comptable ?
++ Le coût moins les amortissements cumulés
+~ Le prix de vente possible
+~ La somme encore due au fournisseur
+> C’est une valeur de calcul. Le marché peut donner un prix très différent.
+
+= Amortissement : Répartition du coût d’un bien sur la durée pendant laquelle il sert.
+= Annuité d’amortissement : Part du coût supportée par une année.
+= Prorata du temps : Part calculée selon la durée réelle d’utilisation dans l’année.
+= Valeur nette comptable : Coût d’un bien moins ses amortissements et ses dépréciations.
+= Plan d’amortissement : Tableau qui prévoit toutes les annuités d’un bien.
+= Durée d’utilisation : Temps pendant lequel l’entreprise compte se servir du bien.
+
+!retenir Coût divisé par la durée, à partir de la mise en service. Débit 6811, crédit 28. Le brut reste intact.
+
+# Amortir selon l’usage réel | 4
+
+La nouvelle machine à broder ne s’use pas avec le temps, mais avec les points. Le vendeur promet 40 millions de points. En été, elle tourne jour et nuit. En hiver, elle dort. « Dix pour cent par an, ça ne veut rien dire », remarque Malik. Il a raison.
+
+## Les unités d’œuvre
+
+Le plan comptable demande de choisir le mode qui traduit le mieux la **consommation** des avantages du bien. Quand l’usage varie beaucoup, on compte en **unités d’œuvre** : kilomètres, heures, pièces, points.
+
+| Bien | Unité possible |
+| Camion | Kilomètres |
+| Machine | Heures ou pièces |
+| Moule | Nombre de moulages |
+| Avion | Heures de vol |
+
+Annuité = base × unités de l’année ÷ total des unités prévues.
+
+La machine à broder coûte 20 000 €. Prévisions : 40 millions de points.
+
+| Exercice | Points, en millions | Calcul | Annuité | Valeur nette |
+| N | 6 | 20 000 × 6/40 | 3 000 | 17 000 |
+| N + 1 | 14 | 20 000 × 14/40 | 7 000 | 10 000 |
+| N + 2 | 12 | 20 000 × 12/40 | 6 000 | 4 000 |
+| N + 3 | 8 | 20 000 × 8/40 | 4 000 | 0 |
+
+Il n’y a pas de prorata du temps : le nombre de points tient déjà compte des mois sans travail.
+
+## La base amortissable et la valeur résiduelle
+
+Colibri sait qu’elle revendra la machine à la fin. Si elle peut estimer ce prix de façon sûre, et s’il est important, elle ne doit pas l’amortir. La **base amortissable** devient :
+
+Base = coût − **valeur résiduelle**
+
+La valeur résiduelle est le prix de revente attendu, moins les frais de vente. Supposons 2 000 €. La base serait alors de 18 000 €. Une annuité de 6/40 donnerait 2 700 € au lieu de 3 000 €.
+
+!attention [Seulement si elle est sérieuse] La plupart des petites entreprises n’ont aucune idée du prix de revente dans huit ans. Elles retiennent zéro. À l’examen, on n’utilise une valeur résiduelle que si l’énoncé la donne.
+
+## Changer d’avis en chemin
+
+En N + 3, Garance décide de garder la découpeuse deux ans de plus que prévu. On ne refait pas le passé. On répartit **ce qui reste** sur la nouvelle durée restante.
+
+Un exemple simple : une machine de 12 000 €, prévue pour six ans, amortie de 2 000 € par an. Après deux ans, sa valeur nette est de 8 000 €. L’entreprise pense maintenant l’utiliser encore cinq ans, au lieu de quatre. Nouvelle annuité : 8 000 ÷ 5 = **1 600 €**. C’est un changement d’estimation : il vaut pour l’avenir et l’annexe le signale.
+
+## Le mode dégressif
+
+La loi fiscale autorise parfois des annuités plus fortes au début, pour encourager l’achat de machines neuves. C’est l’amortissement **dégressif**. Il réduit l’impôt des premières années. Il ne décrit pas toujours l’usure réelle. Quand il s’en écarte, la comptabilité garde le bon calcul et note la différence à part. Cette technique, l’amortissement dérogatoire, appartient à l’UE 10.
+
+## Quel mode choisir ?
+
+%matrice Quel amortissement ? : L’usage est régulier = Linéaire > L’usage varie et se mesure = Unités d’œuvre > On ne sait pas mesurer = Linéaire, par défaut > La loi fiscale accorde un avantage = Dégressif, à part, dans l’UE 10
+
+## Un composant, son propre rythme
+
+Rappelez-vous le camion frigorifique : 44 000 € sur huit ans et 16 000 € sur quatre ans. Chaque morceau peut même avoir son propre **mode**. Le moteur d’un bateau s’amortit en heures, sa coque en années.
+
+%ecriture 31 décembre N | Camion frigorifique, année pleine
+d 6811 Dotations aux amortissements sur immobilisations = 9 500
+c 28182 Amortissements du matériel de transport, véhicule = 5 500
+c 28182 Amortissements du matériel de transport, groupe de froid = 4 000
+
+!exemple [L’avion d’un club] Un petit avion coûte 90 000 €, dont 30 000 € pour le moteur. Le moteur est bon pour 2 000 heures, la cellule pour 20 ans. Une année, l’avion vole 150 heures. Moteur : 30 000 × 150/2 000 = 2 250 €. Cellule : 60 000 ÷ 20 = 3 000 €. Total : 5 250 €. Une année de tempêtes et cent heures de vol donnerait 4 500 €.
+
+?! Un camion coûte 60 000 € hors taxes. L’entreprise le revendra 10 000 € après 500 000 km. Il roule 80 000 km en N et 120 000 km en N + 1. Calculez les annuités et la valeur nette au 31 décembre N + 1.
+> Base amortissable : 60 000 − 10 000 = 50 000 €. Pour 500 000 km, cela fait 0,10 € par kilomètre.
+> N : 80 000 × 0,10 = 8 000 €. N + 1 : 120 000 × 0,10 = 12 000 €.
+> Valeur nette : 60 000 − 20 000 = 40 000 €. On part bien du coût, pas de la base.
+> **Règle.** L’annuité se calcule sur la base, la valeur nette sur le coût.
+
+? Un bien est amorti en heures de fonctionnement. Il est mis en service le 1er octobre et tourne 300 heures. Faut-il un prorata de trois mois ?
++ Non, les 300 heures suffisent
+~ Oui, 300 × 3/12
+~ Oui, la première année
+> Le nombre d’heures mesure déjà l’usage de la période.
+
+? Une valeur résiduelle de 3 000 € est certaine et importante pour un bien de 23 000 €. Quelle est la base amortissable ?
++ 20 000 €
+~ 23 000 €
+~ 26 000 €
+> On n’amortit pas ce que l’on récupérera à la revente.
+
+= Unité d’œuvre : Mesure de l’usage d’un bien : heures, kilomètres, pièces.
+= Base amortissable : Coût du bien moins sa valeur résiduelle.
+= Valeur résiduelle : Prix de revente attendu à la fin de l’utilisation, moins les frais de vente.
+= Amortissement linéaire : Amortissement en parts égales.
+= Amortissement dégressif : Amortissement plus fort au début, autorisé par la loi fiscale.
+
+!retenir L’amortissement doit ressembler à la vie du bien. Usage régulier : linéaire. Usage irrégulier : unités d’œuvre. Et pas de prorata avec les unités.
+
+# Quand un bien perd sa valeur d’un coup | 4
+
+En novembre, un concurrent sort une machine à broder deux fois plus rapide. Celle de Colibri vaut encore 17 000 € dans les comptes. Sur le marché, plus personne n’en donnerait 12 000 €. L’amortissement prévoyait une usure tranquille. La réalité vient de sauter une marche.
+
+## Amortissement ou dépréciation ?
+
+| | Amortissement | Dépréciation |
+| Cause | L’usage, le temps | Un événement : technique, marché, dégât |
+| Est-elle prévue ? | Oui, dès l’achat | Non |
+| Peut-on revenir en arrière ? | Non | Oui, si la valeur remonte |
+| Sur quels biens ? | Ceux dont la durée est limitée | Tous, même un terrain |
+| Compte | 28 | 29 |
+
+## Le test de dépréciation
+
+On ne le fait pas pour chaque bien chaque année. On le fait quand un **indice** apparaît : une baisse du marché, une technique nouvelle, une casse, un arrêt d’activité, des résultats beaucoup plus faibles que prévu.
+
+%flux Le test en quatre étapes : Un indice de perte apparaît > On calcule la valeur actuelle > On la compare à la valeur nette comptable > Si elle est plus basse, on déprécie la différence
+
+La **valeur actuelle** est la plus élevée de deux valeurs :
+
+- la **valeur vénale** : le prix de vente possible, moins les frais de vente ;
+- la **valeur d’usage** : ce que le bien rapportera encore si l’on continue à s’en servir.
+
+Pourquoi la plus élevée ? Parce qu’un dirigeant raisonnable choisira la meilleure solution. S’il gagne plus en gardant la machine, il la garde.
+
+## Le cas de la brodeuse
+
+- Valeur nette après l’amortissement de l’année : 17 000 €.
+- Valeur vénale : 12 000 €.
+- Valeur d’usage : 14 000 €.
+- Valeur actuelle : 14 000 €.
+- Dépréciation : 17 000 − 14 000 = **3 000 €**.
+
+On fait toujours l’amortissement de l’année **avant** le test.
+
+%ecriture 31 décembre N | Dépréciation de la machine à broder
+d 6816 Dotations aux dépréciations des immobilisations = 3 000
+c 2915 Dépréciations du matériel industriel = 3 000
+
+## Et les années suivantes ?
+
+Le bien ne vaut plus que 14 000 €. On amortit donc ce montant sur le temps qu’il reste. Pour une machine amortie en linéaire qui a encore quatre ans à vivre : 14 000 ÷ 4 = 3 500 € par an, au lieu de 17 000 ÷ 4 = 4 250 €.
+
+## Si la valeur remonte
+
+Deux ans plus tard, le concurrent fait faillite. Les anciennes machines redeviennent recherchées. On peut reprendre la dépréciation, mais avec une **limite** : la valeur nette ne peut pas dépasser celle qu’elle aurait eue sans la dépréciation. On n’inscrit jamais une plus-value cachée.
+
+%ecriture 31 décembre N + 2 | Reprise partielle de la dépréciation
+d 2915 Dépréciations du matériel industriel = 1 000
+c 7816 Reprises sur dépréciations des immobilisations = 1 000
+
+## Le terrain et le fonds commercial
+
+Un terrain de 30 000 € est déclaré non constructible. Il n’en vaut plus que 10 000. On ne l’amortit pas, mais on le **déprécie** de 20 000 €, au compte 2911.
+
+Le fonds commercial non amorti fait l’objet d’un test **chaque année**, même sans indice. Et sa dépréciation ne se reprend **jamais**. Pourquoi ? Si la clientèle revient, c’est grâce au travail de l’entreprise. Ce serait donc une clientèle créée, que l’on n’a pas le droit d’inscrire.
+
+!attention [Dépréciation n’est pas disparition] La machine cassée en mille morceaux n’est pas dépréciée. Elle sort des comptes. La dépréciation concerne un bien toujours là, qui vaut moins qu’avant.
+
+!exemple [Une route change tout] Une station-service a une valeur nette de 200 000 €. Une nouvelle autoroute vide la route nationale. Prix de vente possible : 120 000 €. Valeur d’usage : 90 000 €. Valeur actuelle : 120 000 €. Dépréciation : 80 000 €. Le propriétaire devrait vendre : la station vaut plus dans les mains d’un autre.
+
+?! Une imprimante 3D a coûté 30 000 € le 1er janvier N, sur cinq ans en linéaire. Au 31 décembre N + 1, sa valeur vénale est de 13 000 € et sa valeur d’usage de 15 000 €. Calculez la dépréciation, passez l’écriture, puis donnez l’annuité de N + 2.
+> Annuité : 6 000 €. Valeur nette après deux ans : 30 000 − 12 000 = 18 000 €.
+> Valeur actuelle : la plus élevée, 15 000 €. Dépréciation : 3 000 €.
+> %ecriture 31 décembre N + 1 | Dépréciation de l’imprimante 3D
+> d 6816 Dotations aux dépréciations des immobilisations = 3 000
+> c 2915 Dépréciations du matériel industriel = 3 000
+> Il reste trois ans : 15 000 ÷ 3 = 5 000 € en N + 2.
+> **Règle.** Amortir d’abord, tester ensuite, puis répartir la nouvelle valeur.
 
 ? Le prix de vente possible d’un bien est de 7 000 €, sa valeur d’usage de 9 000 € et sa valeur nette de 8 500 €. Faut-il déprécier ?
 + Non, la valeur actuelle est de 9 000 €
@@ -24458,126 +28696,2451 @@ Posez toujours la même question : le service a-t-il été rendu **avant** le 31
 ~ Oui, de 500 €
 > On retient la plus élevée des deux valeurs. 9 000 dépasse 8 500 : aucune perte.
 
-= Valeur actuelle : La plus élevée entre la valeur de vente et la valeur d’usage.
-= Coût moyen pondéré : Prix moyen de tout ce qui est entré en stock.
-= Premier entré, premier sorti : Méthode où l’on sort d’abord les articles les plus anciens.
+? La dépréciation d’un fonds commercial peut-elle être reprise ?
++ Non, jamais
+~ Oui, si la clientèle revient
+~ Oui, après trois ans
+> La remontée viendrait d’une clientèle créée par l’entreprise, qui ne peut pas être inscrite à l’actif.
 
-!retenir Une année paie ce qu’elle a consommé, et rien d’autre.
+= Dépréciation : Perte de valeur constatée sur un bien, en plus de l’amortissement.
+= Valeur actuelle : La plus élevée entre la valeur vénale et la valeur d’usage.
+= Valeur d’usage : Ce qu’un bien rapportera encore si l’on continue à l’utiliser.
+= Indice de perte de valeur : Signe qui oblige à vérifier la valeur d’un bien.
 
-# Présenter les comptes | 5
+!retenir Un indice, un test, une comparaison. Valeur actuelle : la plus élevée des deux. Débit 6816, crédit 29.
 
-Les comptes sont justes. Encore faut-il qu’on les comprenne. Un bilan de deux pages vaut mieux qu’un fichier de dix mille lignes.
+# Le client qui ne paiera peut-être pas | 4
 
-## Brut, amortissements, net
+Le Hangar à Jeux ne répond plus au téléphone. Il doit 2 400 € depuis juin. Un autre client, Tempête, a fermé ses portes. Le tribunal vient d’écrire : il n’y aura rien pour les créanciers. Deux mauvais clients, deux situations, deux traitements.
 
-L’actif du bilan a plusieurs colonnes. Elles racontent l’âge des biens.
+## Trois états d’une créance
 
-| Élément | Brut | Amortissements | Net |
-| Machines | 90 000 | 26 000 | 64 000 |
-| Clients | 28 500 | 1 200 | 27 300 |
+%matrice Où en est la créance ? : Le client va bien = Compte 411, rien à faire > Il est en difficulté, on doute = Compte 416, et une dépréciation > Il ne paiera jamais, c’est sûr = On efface la créance, perte au 654 > Il a finalement payé = On reprend la dépréciation
 
-Une machine de 90 000 € amortie de 80 000 € annonce un achat prochain. Le net seul ne l’aurait pas dit.
+La différence entre les deux derniers cas tient en un mot. **Probable** : on déprécie. **Certain** : on constate une perte.
 
-## Ce que raconte l’annexe
+## Le doute
 
-- Les méthodes choisies : durée d’amortissement, évaluation des stocks.
-- Le tableau des immobilisations : début, entrées, sorties, fin.
-- Le tableau des dépréciations et des provisions.
-- Les dettes à moins d’un an, entre un et cinq ans, et au-delà.
-- Les engagements : cautions, crédit-bail, effets escomptés.
+Le Hangar à Jeux doit 2 400 € toutes taxes comprises, dont 400 € de TVA. Théo déplace d’abord la créance, pour la surveiller.
+
+%ecriture 31 décembre N | Le Hangar à Jeux devient un client douteux
+d 416 Clients douteux ou litigieux = 2 400
+c 411 Clients = 2 400
+
+Puis il estime la perte : environ la moitié. Elle se calcule sur le montant **hors taxes**. Pourquoi ? Parce que si le client ne paie pas du tout, l’État rendra la TVA. L’entreprise ne risque donc que le hors taxes.
+
+2 400 ÷ 1,2 = 2 000 €. Perte probable : 2 000 × 50 % = **1 000 €**.
+
+%ecriture 31 décembre N | Dépréciation de la créance sur Le Hangar à Jeux
+d 6817 Dotations aux dépréciations des actifs circulants = 1 000
+c 491 Dépréciations des comptes de clients = 1 000
+
+Au bilan : 2 400 € bruts, 1 000 € de dépréciation, 1 400 € nets.
+
+## L’année suivante
+
+On réexamine chaque dossier. On compare la dépréciation **nécessaire** à celle qui **existe**.
+
+| Client | Créance hors taxes | Perte estimée | Dépréciation nécessaire | Dépréciation existante | Action |
+| A | 2 000 | 80 % | 1 600 | 1 000 | Ajouter 600 |
+| B | 3 000 | 20 % | 600 | 1 500 | Reprendre 900 |
+| C | 1 000 | 50 % | 500 | 0 | Créer 500 |
+
+Si le client a payé une partie entre-temps, on calcule sur ce qu’il doit **encore**. C’est l’étape que l’on oublie le plus.
+
+%ecriture 31 décembre N + 1 | Client B, dépréciation devenue trop forte
+d 491 Dépréciations des comptes de clients = 900
+c 7817 Reprises sur dépréciations des actifs circulants = 900
+
+## La perte certaine
+
+Tempête doit 600 € toutes taxes. L’an dernier, Colibri avait déprécié 250 €. Le tribunal a rendu un certificat : rien ne sera payé. Trois lignes effacent la créance.
+
+%ecriture 31 décembre N | Tempête, créance irrécouvrable
+d 654 Pertes sur créances irrécouvrables = 500
+d 44571 TVA collectée = 100
+c 416 Clients douteux ou litigieux = 600
+
+%ecriture 31 décembre N | Tempête, reprise de la dépréciation
+d 491 Dépréciations des comptes de clients = 250
+c 7817 Reprises sur dépréciations des actifs circulants = 250
+
+La perte de l’année est de 500 − 250 = 250 €. L’autre moitié avait déjà pesé sur l’année précédente. Le compte 491 de Tempête est à zéro : plus de créance, plus de dépréciation.
+
+!attention [La TVA se récupère, avec une preuve] L’entreprise peut récupérer la TVA quand la créance est vraiment perdue. Il lui faut une preuve, comme un jugement de liquidation ou un certificat du mandataire. Elle envoie aussi au client un duplicata de la facture avec une mention qui précise que la somme est impayée.
+
+## Le tableau que l’examen adore
+
+D’abord, trouver la perte probable.
+
+| Client | Créance, taxes comprises | Encaissé en N | Reste dû | Reste hors taxes | Perte |
+| Alizé | 4 800 | 1 200 | 3 600 | 3 000 | 40 % |
+| Bora | 1 200 | 0 | 1 200 | 1 000 | 30 % |
+| Cers | 2 400 | 0 | 2 400 | 2 000 | Certaine |
+
+Ensuite, comparer avec ce qui existe déjà.
+
+| Client | Dépréciation à prévoir | Dépréciation existante | Dotation | Reprise |
+| Alizé | 1 200 | 1 000 | 200 | |
+| Bora | 300 | 500 | | 200 |
+| Cers | 0 | 1 600 | | 1 600 |
+| **Total** | 1 500 | 3 100 | 200 | 1 800 |
+
+Pour Cers, la créance est perdue. On écrit la perte, 2 000 € au 654 et 400 € de TVA, puis on reprend toute la dépréciation, 1 600 €.
+
+!exemple [Le bon moment pour douter] Un client a deux mois de retard. Est-ce assez pour déprécier ? Pas toujours. Il faut des signes : des relances sans réponse, un chèque refusé, une procédure au tribunal, une rumeur confirmée. La dépréciation se décide client par client, avec un dossier. Un pourcentage appliqué à tous, sans raison, serait contestable.
+
+?! Brise doit 3 600 € toutes taxes. Dépréciation existante : 900 €. En N, Brise a payé 1 200 €. On pense perdre 60 % du reste. Passez l’écriture au 31 décembre N, au taux de TVA de 20 %.
+> Reste dû : 2 400 € toutes taxes, soit 2 000 € hors taxes.
+> Dépréciation nécessaire : 2 000 × 60 % = 1 200 €. Existante : 900 €. À ajouter : 300 €.
+> %ecriture 31 décembre N | Dépréciation complémentaire, client Brise
+> d 6817 Dotations aux dépréciations des actifs circulants = 300
+> c 491 Dépréciations des comptes de clients = 300
+> **Règle.** Reste dû, hors taxes, perte estimée, puis comparaison avec l’existant.
+
+? Une créance de 1 800 € toutes taxes risque d’être perdue à 50 %. Quelle est la dépréciation, au taux de 20 % ?
++ 750 €
+~ 900 €
+~ 300 €
+> Hors taxes : 1 800 ÷ 1,2 = 1 500 €. La moitié : 750 €.
+
+? Un client est définitivement perdu. Que devient la dépréciation déjà constituée ?
++ On la reprend en entier
+~ On la garde un an
+~ On l’ajoute à la perte
+> La créance n’existe plus. Sa dépréciation n’a plus d’objet.
+
+= Client douteux : Client dont on pense qu’il ne paiera peut-être pas tout.
+= Créance irrécouvrable : Créance définitivement perdue.
+= Dotation : Charge calculée pour une usure, une perte de valeur ou un risque.
+= Reprise : Produit qui annule une dépréciation ou une provision devenue inutile.
+
+!retenir Le doute se déprécie, hors taxes. La certitude se passe en perte, au 654, avec la TVA récupérée. Et une dépréciation sans créance se reprend toujours.
+
+# Les stocks et les titres qui baissent | 4
+
+Au fond de la réserve, Lila trouve soixante cerfs-volants « Mondial » à l’effigie d’une équipe éliminée. Coût : 18 € pièce. Un soldeur en offre 11 €. Et les actions Marée, achetées 40 €, cotent 37 €. Rien n’est vendu, rien n’est perdu. Mais la prudence frappe à la porte.
+
+## Les stocks
+
+À la clôture, on compare pour chaque article le **coût** et la **valeur actuelle**. Pour un produit destiné à la vente, cette valeur est le prix de vente attendu, moins les frais qu’il reste à payer pour le vendre.
+
+| | Goéland | Mondial |
+| Coût unitaire | 18 | 18 |
+| Prix de vente prévu | 30 | 11 |
+| Frais de vente | 2 | 1 |
+| Valeur actuelle | 28 | 10 |
+| Perte par pièce | aucune | 8 |
+
+Pour les soixante « Mondial » : 60 × 8 = **480 €**.
+
+%ecriture 31 décembre N | Dépréciation des cerfs-volants « Mondial »
+d 6817 Dotations aux dépréciations des actifs circulants = 480
+c 3955 Dépréciations des produits finis = 480
+
+Le Goéland gagnera 10 € par pièce à la vente. On ne l’inscrit pas : un gain probable attend. On ne **compense** pas non plus. Le gain du Goéland ne peut pas cacher la perte du Mondial.
+
+## L’année suivante
+
+Le stock du 1er janvier est supposé vendu. Sa dépréciation n’a plus de raison d’être. On la **reprend en entier**, puis on en crée une nouvelle si le stock final le demande.
+
+%ecriture 31 décembre N + 1 | Reprise de la dépréciation du stock initial
+d 3955 Dépréciations des produits finis = 480
+c 7817 Reprises sur dépréciations des actifs circulants = 480
+
+C’est une différence avec les créances et les machines, pour lesquelles on ajuste. Pour un stock, on efface et l’on recommence, comme pour le stock lui-même.
+
+## Les matières premières
+
+La toile a perdu 10 % sur le marché. Faut-il la déprécier ? Pas forcément. Elle ne sera pas revendue, elle sera transformée. Si le cerf-volant fini se vend encore plus cher qu’il ne coûte, la toile garde sa valeur pour l’entreprise.
+
+## Les titres de placement
+
+Pour des actions cotées, on compare le prix d’achat au **cours moyen du dernier mois**. Pour des titres non cotés, à leur valeur probable de vente.
+
+- Achat : 200 actions Marée à 40 € = 8 000 €.
+- Cours moyen de décembre : 37 €.
+- Perte probable : 200 × 3 = **600 €**.
+
+%ecriture 31 décembre N | Dépréciation des actions Marée
+d 6866 Dotations aux dépréciations des éléments financiers = 600
+c 590 Dépréciations des titres de placement = 600
+
+C’est une charge **financière**. On raisonne ligne par ligne : une hausse des actions Phare ne compense pas la baisse des actions Marée.
+
+| Titre | Nombre | Prix d’achat | Cours moyen | Écart | Que fait-on ? |
+| Marée | 200 | 40 | 37 | − 600 | Dépréciation de 600 |
+| Phare | 100 | 25 | 31 | + 600 | Rien, gain probable |
+
+## Les titres de participation
+
+Pour les 150 actions de Carbone du Nord, le cours de Bourse d’un jour importe peu. On retient la **valeur d’utilité** : ce que l’entreprise accepterait de payer aujourd’hui pour cette participation, compte tenu de ce qu’elle lui apporte. Une perte passagère ne suffit pas.
+
+%ecriture 31 décembre N | Dépréciation de titres de participation, exemple
+d 6866 Dotations aux dépréciations des éléments financiers = 1 500
+c 2961 Dépréciations des titres de participation = 1 500
+
+## Les comptes de dépréciation, d’un seul regard
+
+| Bien | Bilan | Dotation | Reprise |
+| Machine, terrain, logiciel | 29 | 6816 | 7816 |
+| Stock | 39 | 6817 | 7817 |
+| Client | 49 | 6817 | 7817 |
+| Titres durables | 296, 297 | 6866 | 7866 |
+| Titres de placement | 59 | 6866 | 7866 |
+
+Un 9 en deuxième position : vous aviez le repère depuis le module 1.
+
+!exemple [Le stock de chocolats] Un chocolatier a 300 lapins de Pâques en stock le 31 décembre. Ils ont coûté 4 € et valaient 9 € au printemps. Leur valeur actuelle est presque nulle : personne ne les achètera, et la date limite approche. La dépréciation est de 1 200 €. Le comptable qui ne descend pas à la réserve ne le saura jamais.
+
+?! Au 31 décembre N : 80 lampes au coût de 25 €, vendues 24 € avec 3 € de frais. Dépréciation du stock initial : 150 €. Et 50 actions achetées 60 €, cours moyen de décembre 52 €, dépréciation existante 250 €. Passez les écritures. L’entreprise fabrique les lampes.
+> Lampes : valeur actuelle 24 − 3 = 21 €. Perte : 4 € par lampe, soit 320 €.
+> %ecriture 31 décembre N | Stocks de lampes
+> d 3955 Dépréciations des produits finis = 150
+> c 7817 Reprises sur dépréciations des actifs circulants = 150
+> %ecriture 31 décembre N | Dépréciation du stock final
+> d 6817 Dotations aux dépréciations des actifs circulants = 320
+> c 3955 Dépréciations des produits finis = 320
+> Actions : perte de 8 € × 50 = 400 €. Existant : 250 €. À ajouter : 150 €.
+> %ecriture 31 décembre N | Complément sur les actions
+> d 6866 Dotations aux dépréciations des éléments financiers = 150
+> c 590 Dépréciations des titres de placement = 150
+> **Règle.** Pour un stock, on efface et l’on refait. Pour des titres, on ajuste.
+
+? Une entreprise gagne 500 € en valeur sur un titre et perd 300 € sur un autre. Que fait-elle ?
++ Une dépréciation de 300 €
+~ Rien, le total est positif
+~ Un produit de 200 €
+> On ne compense pas. La perte probable s’inscrit, le gain probable attend la vente.
+
+? Dans quel résultat apparaît la dépréciation d’actions de placement ?
++ Le résultat financier
+~ Le résultat d’exploitation
+~ Le résultat exceptionnel
+> Le compte 6866 fait partie des charges financières.
+
+= Cours moyen : Moyenne des prix d’une action en Bourse sur une période, ici le dernier mois.
+= Valeur d’utilité : Ce que l’on accepterait de payer aujourd’hui pour une participation.
+= Moins-value latente : Perte possible sur un bien qui n’est pas encore vendu.
+= Plus-value latente : Gain possible sur un bien qui n’est pas encore vendu.
+
+!retenir Article par article, titre par titre, sans compenser. Les pertes probables entrent, les gains probables patientent.
+
+# Prévoir un coup dur | 4
+
+En septembre, un ancien salarié a saisi le conseil de prud’hommes. Il réclame 6 000 €. L’avocate de Colibri écrit le 15 janvier : « Le risque est sérieux. Je pense à une condamnation autour de 3 000 €. Jugement attendu en juin. » Rien n’est payé. Rien n’est certain. Et pourtant, il faut écrire quelque chose.
+
+## Trois degrés d’incertitude
+
+| Situation | On connaît… | Traitement |
+| Dette | Le montant et la date | Compte de tiers |
+| Charge à payer | Le montant à peu près, la date à peu près | 408, 428, 438 et autres |
+| **Provision** | L’obligation, mais ni le montant exact, ni la date | Compte 15 |
+| Passif éventuel | Une simple possibilité | Annexe seulement |
+
+## Trois conditions
+
+Une provision n’est pas une réserve pour les mauvais jours. Il faut trois éléments **réunis** au 31 décembre.
+
+%flux Provision ou pas ? : Une obligation existe envers quelqu’un > Une sortie d’argent est probable, sans rien recevoir en échange > On peut estimer le montant > On inscrit la provision
+
+!attention [Pas de provision pour un projet] Garance prévoit de refaire la façade l’an prochain pour 8 000 €. Aucune obligation envers personne, au 31 décembre. Pas de provision. De même, on ne prévoit pas une perte future parce que « l’année s’annonce difficile ».
+
+## Le cas des prud’hommes
+
+- Obligation : le contrat de travail et la demande du salarié. Le fait date de N.
+- Sortie probable : l’avocate le pense.
+- Montant : estimé à 3 000 €.
+
+%ecriture 31 décembre N | Litige avec un ancien salarié
+d 6815 Dotations aux provisions d’exploitation = 3 000
+c 1511 Provisions pour litiges = 3 000
+
+Le sujet de 2026 posait cette question, puis demandait l’effet sur le résultat et sur la trésorerie. Réponse : le résultat baisse de 3 000 €. La trésorerie ne bouge pas, car aucun argent n’est sorti.
+
+## La vie d’une provision
+
+| Date | Nouvelle | Écriture | Effet sur le résultat |
+| 31 décembre N | Risque estimé à 3 000 | Dotation de 3 000 | − 3 000 |
+| 31 décembre N + 1 | Risque estimé à 4 200 | Dotation de 1 200 | − 1 200 |
+| 10 mai N + 2 | Jugement : 3 800 à payer | Charge réelle, puis reprise de 4 200 | + 400 |
+
+Chaque année, on compare le risque **actuel** à la provision **existante** et l’on ajuste. Le jour du dénouement, deux écritures.
+
+%ecriture 10 mai N + 2 | Condamnation, indemnité payée à l’ancien salarié
+d 6414 Indemnités et avantages divers = 3 800
+c 512 Banques = 3 800
+
+%ecriture 10 mai N + 2 | La provision n’a plus d’objet
+d 1511 Provisions pour litiges = 4 200
+c 7815 Reprises sur provisions d’exploitation = 4 200
+
+On reprend **toute** la provision, même si la dépense est différente. La charge réelle, elle, va dans son compte normal, selon sa nature. En tout, l’entreprise a supporté 3 000 + 1 200 − 400 = 3 800 €. Exactement l’indemnité.
+
+## D’autres provisions
+
+| Risque | Compte |
+| Un procès | 1511 Litiges |
+| Des réparations gratuites promises aux clients | 1512 Garanties données aux clients |
+| Une amende probable | 1514 Amendes et pénalités |
+| Une perte de change sur une dette en dollars | 1515 Pertes de change |
+| Autres risques | 1518 |
+| Une grosse charge à venir, déjà certaine dans son principe | 152 |
+
+**La garantie.** Colibri répare gratuitement les coutures pendant un an. Elle a vendu 14 000 cerfs-volants. D’après l’expérience, 2 % reviennent, pour un coût moyen de 5 €. Provision : 14 000 × 2 % × 5 = 280 × 5 = **1 400 €**.
+
+%ecriture 31 décembre N | Garantie d’un an sur les cerfs-volants
+d 6815 Dotations aux provisions d’exploitation = 1 400
+c 1512 Provisions pour garanties données aux clients = 1 400
+
+Pour un risque financier, on utilise 6865 à la place de 6815.
+
+%matrice Provision ou non ? : Procès, l’avocat pense que l’on perdra = Oui > Procès, l’avocat pense que l’on gagnera = Non, une note dans l’annexe > Travaux souhaités l’an prochain = Non > Licenciement annoncé au salarié avant la clôture = Oui
+
+!exemple [Trop de prudence nuit] Une société crée 50 000 € de provisions « au cas où » dans une bonne année. L’année suivante, mauvaise, elle les reprend et affiche un joli bénéfice. Les lecteurs croient que tout va bien. C’est une manipulation. La prudence demande de prévoir les vrais risques, pas d’en inventer.
+
+?! Au 31 décembre N, une provision pour litige de 5 000 € existe. L’avocat pense maintenant à 3 500 €. Un second procès, né en novembre, pourrait coûter 2 000 €, mais l’avocat estime la condamnation peu probable. Que faire ?
+> Premier litige : risque de 3 500 €, provision existante de 5 000 €. On reprend 1 500 €.
+> %ecriture 31 décembre N | Ajustement de la provision pour litige
+> d 1511 Provisions pour litiges = 1 500
+> c 7815 Reprises sur provisions d’exploitation = 1 500
+> Second litige : la sortie d’argent n’est pas probable. Aucune provision. On le mentionne dans l’annexe comme passif éventuel, s’il est important.
+> **Règle.** Probable : provision. Seulement possible : annexe.
+
+? Une provision de 2 000 € est créée. Quel est l’effet immédiat sur la banque ?
++ Aucun
+~ − 2 000 €
+~ + 2 000 €
+> C’est une charge calculée. L’argent ne sortira que le jour du paiement, s’il y en a un.
+
+? L’entreprise est condamnée à payer 9 500 €, avec une provision de 11 000 €. Que fait-on ?
++ On enregistre la charge de 9 500 € et on reprend 11 000 €
+~ On reprend seulement 9 500 €
+~ On paie avec la provision, sans charge
+> La charge réelle apparaît, et la provision disparaît en entier. L’année gagne 1 500 €.
+
+= Provision : Dette probable, dont le montant ou la date n’est pas encore sûr.
+= Passif éventuel : Obligation seulement possible, signalée dans l’annexe.
+= Obligation envers un tiers : Lien qui force l’entreprise à agir ou à payer envers quelqu’un.
+= Garantie donnée aux clients : Promesse de réparer ou de remplacer un produit pendant un temps.
+
+!retenir Une obligation, une sortie probable, un montant estimé. Débit 6815, crédit 15. Et quand l’affaire est finie, on reprend tout.
+
+# Payé trop tôt, encaissé trop tôt | 4
+
+Le 1er octobre, Colibri a payé son assurance : 2 400 € pour douze mois. Neuf mois concernent l’année prochaine. En décembre, l’école Jean-Moulin a payé d’avance un atelier prévu en janvier. Dans les deux cas, une partie de l’argent n’est pas à sa place. Il faut la faire passer de l’autre côté du 31 décembre.
+
+## Une seule question
+
+Demandez-vous toujours : **le bien a-t-il été reçu, le service a-t-il été rendu avant le 31 décembre ?**
+
+%matrice Livré ou non, facturé ou non : Livré et facturé = Rien à faire > Livré, pas facturé = Il manque une charge ou un produit, on l’ajoute > Facturé, pas livré = Il y en a trop, on le retire > Ni livré, ni facturé = Rien à faire
+
+Ce chapitre traite le troisième cas. Le suivant traitera le deuxième.
+
+## La charge constatée d’avance
+
+L’assurance a été enregistrée en entier au compte 616. Or trois mois seulement appartiennent à N : octobre, novembre, décembre.
+
+- Part de N : 2 400 × 3/12 = 600 €.
+- Part de N + 1 : 2 400 × 9/12 = **1 800 €**.
+
+On **retire** 1 800 € des charges de N et on les met de côté à l’actif, au compte **486**.
+
+%ecriture 31 décembre N | Assurance, neuf mois à reporter
+d 486 Charges constatées d’avance = 1 800
+c 616 Primes d’assurance = 1 800
+
+Pourquoi à l’actif ? Parce que l’assureur doit encore neuf mois de protection. C’est un avantage futur.
+
+Le 1er janvier N + 1, on passe l’écriture inverse. La charge apparaît alors dans la bonne année.
+
+%ecriture 1er janvier N + 1 | Extourne de l’assurance
+d 616 Primes d’assurance = 1 800
+c 486 Charges constatées d’avance = 1 800
+
+## Le produit constaté d’avance
+
+L’école a reçu en décembre une facture de 600 € hors taxes pour un atelier du 15 janvier. Le produit a été enregistré au 706. Il n’est pas encore gagné : on le **retire**, et on le met au passif, au compte **487**.
+
+%ecriture 31 décembre N | Atelier de janvier, facturé en décembre
+d 706 Prestations de services = 600
+c 487 Produits constatés d’avance = 600
+
+Pourquoi au passif ? Parce que Colibri doit un atelier. C’est une dette de travail.
+
+## La TVA ne bouge pas
+
+On ne touche **jamais** à la TVA dans ces écritures. Elle suit ses propres règles, liées à la facture et au paiement. On travaille donc toujours sur le montant **hors taxes**.
+
+| | Charge d’avance | Produit d’avance |
+| Situation | Facture reçue, service à venir | Facture envoyée, service à rendre |
+| Compte | 486, à l’actif | 487, au passif |
+| On crédite ou débite | Crédit du compte de charge | Débit du compte de produit |
+| Effet sur le résultat de N | Il augmente | Il diminue |
+| TVA | Rien | Rien |
+
+## Les cas qui reviennent
+
+- **Loyer payé d’avance** : le trimestre de décembre à février payé le 1er décembre. Deux mois sur trois sont à reporter.
+- **Abonnement** : douze mois payés en juillet, six à reporter.
+- **Fournitures** achetées et non consommées, s’il en reste beaucoup et qu’on ne les suit pas en stock.
+- **Marchandises** facturées mais pas encore reçues : elles ne sont pas dans le stock compté, il faut donc retirer la charge.
+- **Publicité** payée pour une campagne de janvier.
+
+!attention [Marchandise en route] Une facture de seaux de 800 € est enregistrée le 28 décembre. Le camion arrive le 4 janvier. Si l’on ne fait rien, la charge est dans N et le stock ne contient pas les seaux : le résultat perd 800 €. On débite 486 et on crédite 607 pour 800 €.
+
+## Compter les mois
+
+Une erreur fréquente est de se tromper d’un mois. Faites un petit dessin.
+
+| Abonnement du 1er août N au 31 juillet N + 1 | Mois |
+| Août, septembre, octobre, novembre, décembre | 5 mois pour N |
+| Janvier à juillet | 7 mois pour N + 1 |
+| **Total** | 12 mois |
+
+!exemple [Le loyer vu des deux côtés] Un locataire paie 3 000 € le 1er décembre pour décembre, janvier et février. Chez le locataire : débit 486, crédit 613 pour 2 000 €. Chez le propriétaire, dont la location est une activité annexe : débit 708, crédit 487 pour 2 000 €. Le même contrat, deux écritures en miroir.
+
+?! Au 31 décembre N, passez les écritures. a) Contrat de maintenance de 1 200 € hors taxes, payé le 1er septembre pour un an. b) Prime de publicité de 900 € hors taxes pour une campagne de janvier à mars, facture reçue le 20 décembre. c) Abonnement vendu à un client le 1er novembre, 360 € hors taxes pour un an, au compte 706.
+> a) Huit mois sur douze à reporter : 1 200 × 8/12 = 800 €.
+> %ecriture 31 décembre N | Maintenance, huit mois
+> d 486 Charges constatées d’avance = 800
+> c 6156 Maintenance = 800
+> b) Toute la campagne est à venir.
+> %ecriture 31 décembre N | Publicité de janvier à mars
+> d 486 Charges constatées d’avance = 900
+> c 623 Publicité, publications, relations publiques = 900
+> c) Dix mois sur douze à rendre : 360 × 10/12 = 300 €.
+> %ecriture 31 décembre N | Abonnement vendu, dix mois
+> d 706 Prestations de services = 300
+> c 487 Produits constatés d’avance = 300
+> **Règle.** On retire la part de l’année suivante, hors taxes.
+
+? Quel est l’effet d’une charge constatée d’avance sur le résultat de N ?
++ Il augmente
+~ Il diminue
+~ Il ne change pas
+> On retire une charge de l’année. Le résultat s’améliore, et la charge pèsera sur N + 1.
+
+? Une facture de vente de 1 200 € toutes taxes est envoyée le 29 décembre pour une livraison du 5 janvier. Quel montant inscrit-on au compte 487 ?
++ 1 000 €
+~ 1 200 €
+~ 200 €
+> On reporte le hors taxes. La TVA garde son propre calendrier.
+
+= Charge constatée d’avance : Charge enregistrée cette année mais qui concerne l’année suivante, au compte 486.
+= Produit constaté d’avance : Produit enregistré cette année mais qui sera gagné l’année suivante, au compte 487.
+= Régularisation : Correction de fin d’année qui place une charge ou un produit dans la bonne année.
+= Extourne : Écriture du premier jour de l’exercice qui annule une régularisation.
+
+!retenir Facturé mais pas livré : on retire. 486 pour les charges, 487 pour les produits, toujours hors taxes.
+
+# Livré, mais sans facture | 4
+
+L’électricité de décembre a bien éclairé l’atelier. La facture viendra en janvier. Et le 29 décembre, Colibri a livré la mairie, mais Nour était en congé : la facture n’est pas partie. Cette fois, il **manque** quelque chose dans les comptes de N.
+
+## La facture que l’on n’a pas reçue
+
+Colibri a consommé 300 € d’électricité hors taxes. La charge est de N. On l’ajoute, avec une dette estimée au compte **408**.
+
+%ecriture 31 décembre N | Électricité de décembre, facture à recevoir
+d 606 Achats non stockés de matières et fournitures = 300
+d 44586 TVA sur factures non parvenues = 60
+c 408 Fournisseurs, factures non parvenues = 360
+
+La TVA attend au compte **44586**. On ne peut pas encore la déduire, car il manque la facture. On l’inscrit pourtant, car la dette sera bien de 360 €.
+
+## La facture que l’on n’a pas envoyée
+
+La mairie a reçu pour 1 500 € hors taxes de cerfs-volants. La vente est faite. On l’ajoute, avec une créance au compte **418**.
+
+%ecriture 31 décembre N | Livraison du 29 décembre à la mairie, facture à établir
+d 4181 Clients, factures à établir = 1 800
+c 701 Ventes de produits finis = 1 500
+c 44587 TVA sur factures à établir = 300
+
+!attention [La TVA de décembre] Pour une vente de biens livrés en décembre, la TVA est exigible dès la livraison, même sans facture. Il faudra donc la déclarer pour décembre. Dans les écritures d’inventaire, on la place malgré tout au compte 44587, puis on corrige à la déclaration.
+
+## Le 1er janvier
+
+On annule ces deux écritures. Quand la vraie facture arrivera, on l’enregistrera normalement, comme n’importe quelle autre.
+
+%ecriture 1er janvier N + 1 | Extourne de la facture d’électricité
+d 408 Fournisseurs, factures non parvenues = 360
+c 606 Achats non stockés de matières et fournitures = 300
+c 44586 TVA sur factures non parvenues = 60
+
+Puis, le 12 janvier, la facture arrive. Elle est de 310 € hors taxes.
+
+%ecriture 12 janvier N + 1 | Facture d’électricité de décembre
+d 606 Achats non stockés de matières et fournitures = 310
+d 44566 TVA déductible sur autres biens et services = 62
+c 401 Fournisseurs = 372
+
+En N + 1, le compte 606 montre 310 − 300 = 10 €. L’estimation était trop basse de 10 €. C’est sans importance.
+
+## Le tableau des quatre comptes
+
+| | Trop de charges ou de produits | Pas assez de charges ou de produits |
+| Achats | 486, on retire | 408, on ajoute |
+| Ventes | 487, on retire | 418, on ajoute |
+| TVA | On n’y touche pas | On la place au 44586 ou au 44587 |
+
+%flux Le bon réflexe : Le bien ou le service est-il de N ? > La facture est-elle dans les comptes ? > Si l’un dit oui et l’autre non, régulariser > Choisir le compte > Extourner le 1er janvier
+
+## La réduction que l’on attend
+
+Toiles du Ponant a promis une ristourne de 540 € hors taxes sur les achats de N. L’avoir arrivera en janvier. C’est un gain **certain**, promis par écrit. On l’ajoute. Le compte **4098** signale que le fournisseur nous doit quelque chose.
+
+%ecriture 31 décembre N | Ristourne à recevoir de Toiles du Ponant
+d 4098 Fournisseurs, rabais, remises et ristournes à obtenir = 648
+c 6091 Rabais, remises et ristournes obtenus sur matières premières = 540
+c 44586 TVA sur factures non parvenues = 108
+
+Dans l’autre sens, si Colibri a promis une ristourne de 200 € à Gribouille, elle inscrit une dette au compte **4198**.
+
+%ecriture 31 décembre N | Ristourne promise à Gribouille
+d 7091 Rabais, remises et ristournes accordés sur produits finis = 200
+d 44587 TVA sur factures à établir = 40
+c 4198 Clients, rabais, remises et ristournes à accorder = 240
+
+## Et le stock ?
+
+Une marchandise livrée le 30 décembre, sans facture, **est** dans la réserve. On l’a comptée. Il faut donc aussi compter l’achat. Sinon, le stock augmente sans aucune charge en face, et le résultat est trop beau.
+
+| La marchandise est… | La facture est… | Dans le stock ? | Régularisation |
+| Arrivée | Reçue | Oui | Aucune |
+| Arrivée | Pas reçue | Oui | 408 |
+| En route | Reçue | Non | 486 |
+| En route | Pas reçue | Non | Aucune |
+
+!exemple [Le carnet du 5 janvier] Pendant les deux premières semaines de janvier, Théo met un tampon sur chaque facture : « N » ou « N + 1 ». Il ne regarde pas la date de la facture. Il lit la date de la **livraison** ou du **service**. En une demi-heure par jour, il trouve presque toutes ses régularisations.
+
+?! Au 31 décembre N, passez les écritures. a) Toile reçue le 27 décembre pour 2 000 € hors taxes, pas de facture. b) Atelier animé le 22 décembre, 450 € hors taxes, pas encore facturé. c) Honoraires de Madame Delorme pour ses travaux de décembre, 700 € hors taxes, facture prévue en février.
+> %ecriture 31 décembre N | a) Toile, facture à recevoir
+> d 601 Achats de matières premières = 2 000
+> d 44586 TVA sur factures non parvenues = 400
+> c 408 Fournisseurs, factures non parvenues = 2 400
+> %ecriture 31 décembre N | b) Atelier à facturer
+> d 4181 Clients, factures à établir = 540
+> c 706 Prestations de services = 450
+> c 44587 TVA sur factures à établir = 90
+> %ecriture 31 décembre N | c) Honoraires à recevoir
+> d 6226 Honoraires = 700
+> d 44586 TVA sur factures non parvenues = 140
+> c 408 Fournisseurs, factures non parvenues = 840
+> **Règle.** Livré sans facture : on ajoute la charge ou le produit, avec la TVA en attente.
+
+? Une facture d’achat datée du 5 janvier N + 1 concerne une livraison du 20 décembre N. À quelle année appartient la charge ?
++ N
+~ N + 1
+~ Moitié, moitié
+> C’est la date de la livraison qui compte, pas celle du papier.
+
+? Quel compte reçoit la TVA d’une facture non parvenue ?
++ 44586
+~ 44566
+~ 486
+> Sans facture, la taxe n’est pas encore déductible. Elle attend dans un compte spécial.
+
+= Facture non parvenue : Facture d’un achat déjà reçu, que le fournisseur n’a pas encore envoyée.
+= Facture à établir : Facture d’une vente déjà faite, que l’entreprise n’a pas encore envoyée.
+= Charge à payer : Charge de l’année que l’on n’a pas encore enregistrée ni payée.
+= Produit à recevoir : Produit de l’année que l’on n’a pas encore enregistré ni encaissé.
+
+!retenir Livré mais pas facturé : on ajoute. 408 et 44586 pour les achats, 418 et 44587 pour les ventes.
+
+# Ce qui court sans faire de bruit | 4
+
+La nuit du 31 décembre, pendant que tout le monde trinque, trois compteurs tournent encore. Celui des intérêts de l’emprunt. Celui des congés que les salariés n’ont pas pris. Celui des impôts. Aucun n’enverra de facture avant des mois. Et un quatrième, plus nerveux : celui du dollar.
+
+## Les intérêts courus
+
+Vous connaissez déjà l’emprunt de Colibri : 24 000 € à 4 %, reçu le 1er juillet. Au 31 décembre, six mois d’intérêts sont dus.
+
+%ecriture 31 décembre N | Intérêts courus sur l’emprunt
+d 6611 Intérêts des emprunts et dettes = 480
+c 1688 Intérêts courus = 480
+
+Le calcul se fait depuis la **dernière échéance**, ou depuis le versement des fonds si aucune échéance n’est passée. Pas depuis le 1er janvier.
+
+Colibri a aussi prêté 3 000 € à un partenaire, à 5 %, depuis le 1er octobre. Cette fois, elle gagne : 3 000 × 5 % × 3/12 = 37,50 €.
+
+%ecriture 31 décembre N | Intérêts à recevoir sur un prêt
+d 2768 Intérêts courus = 37,50
+c 762 Produits des autres immobilisations financières = 37,50
+
+| Intérêts courus sur… | Compte de bilan | Résultat |
+| Un emprunt | 1688, au crédit | 6611 |
+| Un découvert | 5198, au crédit | 6616 |
+| Un prêt accordé | 2768, au débit | 762 |
+| Des obligations de placement | 5088, au débit | 764 |
+
+## Les congés payés
+
+Chaque mois, un salarié gagne des jours de congé. Au 31 décembre, il en a acquis sans les avoir pris. S’il partait demain, l’entreprise devrait les lui payer. C’est donc une **dette**, avec ses charges sociales.
+
+Pour l’équipe de Colibri, les congés acquis et non pris représentent 5 400 €. Les cotisations de l’employeur, au taux moyen de 34 %, ajoutent 1 836 €.
+
+%ecriture 31 décembre N | Congés payés à verser
+d 641 Rémunérations du personnel = 5 400
+c 4282 Dettes provisionnées pour congés à payer = 5 400
+
+%ecriture 31 décembre N | Cotisations sur ces congés
+d 645 Cotisations de sécurité sociale et de prévoyance = 1 836
+c 4382 Charges sociales sur congés à payer = 1 836
+
+Le mot « provisionnées » peut tromper. Il ne s’agit pas d’une provision du compte 15, mais d’une dette : l’obligation est certaine.
+
+Pour une prime de N versée en mars, on utilise **4286**, et **4386** pour les charges qui l’accompagnent.
+
+## Les impôts et taxes
+
+Une taxe qui concerne N et que l’on paiera en N + 1 s’ajoute de la même façon : débit 63, crédit **4481**, État, charges à payer. L’impôt sur les bénéfices, lui, se calcule en dernier, une fois tout le reste connu.
+
+## Les autres petites dettes
+
+- Un sinistre déclaré à l’assurance, dont l’indemnité est acceptée par écrit : débit 467, crédit 7587.
+- Une redevance de marque à payer en janvier pour N : débit 651, crédit 408.
+
+## Les dettes et créances en dollars
+
+La facture H-30 de Lotus Thread, 4 000 $, est entrée à 0,90 €, soit 3 600 €. Au 31 décembre, elle n’est pas payée et le dollar vaut 0,93 €. La dette vaut maintenant 3 720 €. L’écart est de 120 €.
+
+Rien n’est joué : le dollar peut redescendre avant le paiement. La règle se fait en deux temps.
+
+**D’abord, on met la dette à jour.** L’écart ne va pas au résultat. Il attend dans un compte de bilan : **476** si c’est une perte probable, **477** si c’est un gain probable.
+
+%ecriture 31 décembre N | Dette en dollars réévaluée, perte probable
+d 476 Différences de conversion, actif = 120
+c 401 Fournisseurs, dette en dollars = 120
+
+**Ensuite, la prudence.** La perte probable demande une provision. Le gain probable, non.
+
+%ecriture 31 décembre N | Provision pour perte de change
+d 6815 Dotations aux provisions d’exploitation = 120
+c 1515 Provisions pour pertes de change = 120
+
+Le 1er janvier, on annule la première écriture. Le jour du paiement, on constate le vrai résultat de change et l’on reprend la provision.
+
+| Au 31 décembre | Écart de conversion | Provision |
+| Dette, le dollar monte | 476, perte probable | Oui |
+| Dette, le dollar baisse | 477, gain probable | Non |
+| Créance, le dollar monte | 477, gain probable | Non |
+| Créance, le dollar baisse | 476, perte probable | Oui |
+
+!attention [L’argent en banque] Un compte bancaire **en dollars** suit une autre règle. L’argent est là, disponible. On le convertit au cours du 31 décembre et l’écart va tout de suite au résultat, au compte 666 ou 766.
+
+!exemple [Pourquoi tant de prudence ?] Si l’on comptait la perte directement, on dirait au lecteur : « J’ai perdu 120 €. » Ce serait faux, on n’a encore rien payé. Avec l’écart et la provision, on lui dit : « Je risque de perdre 120 €. » La nuance vaut deux écritures.
+
+?! Au 31 décembre N : a) emprunt de 50 000 € à 3,6 %, dernière échéance annuelle le 1er octobre, capital restant dû après cette échéance 40 000 € ; b) prime de fin d’année de 3 000 €, versée en février, cotisations de 1 000 € ; c) créance de 10 000 $ entrée à 0,88 €, cours de clôture 0,85 €. Passez les écritures.
+> a) 40 000 × 3,6 % = 1 440 € par an. Trois mois : 360 €.
+> %ecriture 31 décembre N | Intérêts courus
+> d 6611 Intérêts des emprunts et dettes = 360
+> c 1688 Intérêts courus = 360
+> b) La prime récompense le travail de N.
+> %ecriture 31 décembre N | Prime à payer et cotisations
+> d 6413 Primes et gratifications = 3 000
+> d 645 Cotisations de sécurité sociale et de prévoyance = 1 000
+> c 4286 Personnel, autres charges à payer = 3 000
+> c 4386 Organismes sociaux, autres charges à payer = 1 000
+> c) Créance : 8 800 €. À la clôture : 8 500 €. Perte probable : 300 €.
+> %ecriture 31 décembre N | Créance en dollars
+> d 476 Différences de conversion, actif = 300
+> c 411 Clients = 300
+> %ecriture 31 décembre N | Provision pour perte de change
+> d 6815 Dotations aux provisions d’exploitation = 300
+> c 1515 Provisions pour pertes de change = 300
+> **Règle.** Les intérêts courent depuis la dernière échéance, sur le capital encore dû.
+
+? Une dette en dollars laisse prévoir un gain de change au 31 décembre. Que fait-on ?
++ On note l’écart au compte 477, sans produit ni provision
+~ On crédite 756
+~ On crée une provision
+> Un gain probable n’entre pas au résultat. L’écart reste au bilan jusqu’au paiement.
+
+? Pourquoi enregistre-t-on les congés non pris au 31 décembre ?
++ Le salarié les a déjà gagnés par son travail de l’année
+~ Pour réduire l’impôt
+~ Parce que l’entreprise ferme en janvier
+> Le droit est né en N. La charge aussi.
+
+= Congés à payer : Jours de congé gagnés et pas encore pris, que l’entreprise doit à ses salariés.
+= Différence de conversion : Écart entre la valeur d’origine et la valeur au 31 décembre d’une créance ou d’une dette en devises.
+= Provision pour perte de change : Provision qui couvre la perte probable sur une dette ou une créance en devises.
+= Cours de clôture : Cours de change du dernier jour de l’exercice.
+
+!retenir Intérêts depuis la dernière échéance, congés avec leurs cotisations, devises au cours du 31 décembre. La perte de change probable se provisionne, le gain attend.
+
+# Dire adieu à la vieille camionnette | 4
+
+Le 1er juillet, Colibri a vendu sa vieille camionnette 5 000 € hors taxes à un maraîcher. Garance est ravie : « 5 000 € de gagnés ! » Nour lève un doigt. Elle commence à avoir des réflexes. « Il faut d’abord savoir ce qu’elle valait encore dans les comptes. »
+
+## Quatre gestes, toujours les mêmes
+
+%flux Vendre une immobilisation : Enregistrer la vente > Amortir jusqu’au jour de la vente > Calculer la valeur nette > Sortir le bien du bilan
+
+La camionnette a été achetée 12 000 € le 1er janvier, trois ans et demi plus tôt. Elle est amortie sur cinq ans, soit 2 400 € par an. Au 1er janvier N, les amortissements cumulés sont de 7 200 €.
+
+**Premier geste, la vente.** Ce n’est pas le métier de Colibri. On n’utilise ni 411 ni 701, mais **462** et **757**.
+
+%ecriture 1er juillet N | Vente de la camionnette
+d 462 Créances sur cessions d’immobilisations = 6 000
+c 757 Produits des cessions d’immobilisations = 5 000
+c 44571 TVA collectée = 1 000
+
+**Deuxième geste, l’amortissement jusqu’au 1er juillet.** Six mois : 2 400 × 6/12 = 1 200 €.
+
+%ecriture 31 décembre N | Amortissement de la camionnette, six mois
+d 6811 Dotations aux amortissements sur immobilisations = 1 200
+c 28182 Amortissements du matériel de transport = 1 200
+
+**Troisième geste, la valeur nette.** Amortissements : 7 200 + 1 200 = 8 400 €. Valeur nette : 12 000 − 8 400 = **3 600 €**.
+
+**Quatrième geste, la sortie.** On efface le coût et les amortissements. La valeur nette devient une charge, au compte **657**.
+
+%ecriture 31 décembre N | Sortie de la camionnette
+d 28182 Amortissements du matériel de transport = 8 400
+d 657 Valeurs comptables des immobilisations cédées = 3 600
+c 2182 Matériel de transport = 12 000
+
+## Le résultat de la vente
+
+Résultat = 5 000 − 3 600 = **1 400 €** de gain. On le lit en comparant 757 et 657. On ne l’écrit pas directement : le lecteur doit voir le prix **et** la valeur.
+
+Depuis 2025, ces deux comptes sont dans le résultat **d’exploitation**. Les anciens corrigés donnent 675 et 775, dans le résultat exceptionnel. Changez les numéros.
+
+## Et s’il y avait une dépréciation ?
+
+Si la camionnette avait une dépréciation de 500 €, il faudrait la **reprendre**, comme pour une créance disparue : débit 2918, crédit 7816. Le compte 657 garde alors la valeur nette calculée avec les seuls amortissements, et la reprise vient l’adoucir.
+
+%matrice Le bien s’en va, mais comment ? : Il est vendu = 462 et 757, puis sortie au 657 > Il est jeté = Pas de prix, sortie au 657 seulement > Il est repris par le vendeur du nouveau = Deux opérations, un achat et une vente > Il est détruit, l’assurance paie = Sortie, et indemnité en produit
+
+## La mise au rebut
+
+La vieille imprimante ne marche plus. Elle a coûté 600 €, elle est amortie de 450 €. On la porte à la déchetterie. Aucun prix de vente.
+
+%ecriture 31 décembre N | Imprimante mise au rebut
+d 28183 Amortissements du matériel de bureau et informatique = 450
+d 657 Valeurs comptables des immobilisations cédées = 150
+c 2183 Matériel de bureau et matériel informatique = 600
+
+Si elle avait été totalement amortie, on aurait simplement débité 28183 et crédité 2183 pour 600 €. Un bien qui n’existe plus ne doit pas rester au bilan, même à zéro.
+
+## L’échange contre un neuf
+
+Le concessionnaire vend un véhicule neuf 20 000 € et reprend l’ancien 4 000 €. La facture affiche 16 000 € à payer. On n’enregistre pas 16 000 € d’achat. Il y a **deux** opérations : un achat de 20 000 € et une vente de 4 000 €. Les compenser cacherait la moitié de l’histoire.
+
+## La TVA au moment de la vente
+
+- L’entreprise avait déduit la TVA à l’achat : la vente est soumise à la TVA.
+- Elle ne l’avait pas déduite, comme pour une voiture de tourisme : la vente à un particulier ou à un négociant se fait en principe sans TVA.
+
+!attention [Oublier un geste] Le sujet donne souvent une balance où **seul le prix** a été enregistré. Il reste alors trois gestes à faire. Lisez la phrase : « Seule la vente a été comptabilisée. » Elle vaut plusieurs points.
+
+!exemple [Un gain qui n’en est pas un] Un artisan vend son camion 9 000 €, avec une valeur nette de 2 000 €. Gain : 7 000 €. Il se croit riche. En fait, il avait amorti trop vite : le camion a duré plus longtemps que prévu. Les années précédentes ont payé trop, celle-ci récupère.
+
+?! Une machine a coûté 40 000 € le 1er avril N − 3, amortie sur huit ans en linéaire. Elle est vendue 18 000 € hors taxes le 1er octobre N, payée comptant. Passez toutes les écritures de N et calculez le résultat.
+> Annuité : 5 000 €. Au 31 décembre N − 1 : 9 mois en N − 3, puis N − 2 et N − 1, soit 3 750 + 5 000 + 5 000 = 13 750 €.
+> En N, neuf mois : 3 750 €. Cumul : 17 500 €. Valeur nette : 22 500 €.
+> %ecriture 1er octobre N | Vente de la machine
+> d 512 Banques = 21 600
+> c 757 Produits des cessions d’immobilisations = 18 000
+> c 44571 TVA collectée = 3 600
+> %ecriture 31 décembre N | Amortissement complémentaire
+> d 6811 Dotations aux amortissements sur immobilisations = 3 750
+> c 28154 Amortissements du matériel industriel = 3 750
+> %ecriture 31 décembre N | Sortie de la machine
+> d 28154 Amortissements du matériel industriel = 17 500
+> d 657 Valeurs comptables des immobilisations cédées = 22 500
+> c 2154 Matériel industriel = 40 000
+> Résultat : 18 000 − 22 500 = − 4 500 €, une perte.
+> **Règle.** Prix hors taxes moins valeur nette au jour de la vente.
+
+? Quel compte utilise-t-on pour la créance née de la vente d’une machine ?
++ 462
+~ 411
+~ 404
+> Vendre une machine n’est pas l’activité courante. Le compte 411 est réservé aux clients du métier.
+
+? Une machine totalement amortie est jetée. Quel est l’effet sur le résultat ?
++ Aucun
+~ Une perte égale au coût d’origine
+~ Un gain
+> Sa valeur nette est nulle. On efface seulement le coût et les amortissements.
+
+= Cession : Vente d’un bien durable ou de titres.
+= Plus-value : Gain obtenu quand le prix de vente dépasse la valeur nette comptable.
+= Moins-value : Perte subie quand le prix de vente est plus bas que la valeur nette comptable.
+= Mise au rebut : Fait de jeter un bien qui ne sert plus et de le sortir des comptes.
+
+!retenir Vendre, amortir jusqu’au jour, calculer la valeur nette, sortir le bien. 757 pour le prix, 657 pour la valeur nette.
+
+# Vendre des actions | 4
+
+En novembre, Colibri a besoin d’argent. Elle vend une partie de ses actions Marée. Problème : elle les a achetées en trois fois, à trois prix différents. « Lesquelles je vends ? » demande Garance. Une action ressemble à une autre. Il faut, là encore, une méthode.
+
+## Deux méthodes pour le coût
+
+| Achat | Nombre | Prix | Total |
+| 5 mars | 100 | 30 | 3 000 |
+| 12 juin | 100 | 36 | 3 600 |
+| 9 septembre | 200 | 42 | 8 400 |
+| **Total** | 400 | | 15 000 |
+
+Colibri vend 150 actions à 45 €, soit 6 750 €.
+
+**Premier entré, premier sorti.** On vend les 100 premières à 30 €, puis 50 à 36 € : 3 000 + 1 800 = 4 800 €. Gain : 6 750 − 4 800 = **1 950 €**.
+
+**Coût moyen pondéré.** 15 000 ÷ 400 = 37,50 €. Pour 150 actions : 5 625 €. Gain : 6 750 − 5 625 = **1 125 €**.
+
+L’écart n’est pas un vrai gain : il se compensera quand les autres actions seront vendues. L’entreprise choisit une méthode et la garde.
+
+## L’écriture d’un placement
+
+Pour des titres de placement, on écrit directement le **résultat net**, au compte **767** pour un gain ou **667** pour une perte.
+
+%ecriture 15 novembre | Vente de 150 actions Marée, premier entré, premier sorti
+d 512 Banques = 6 750
+c 503 Actions = 4 800
+c 767 Produits sur cession d’éléments financiers = 1 950
+
+%ecriture 20 novembre | Vente à perte d’autres actions, achetées 1 200 €
+d 512 Banques = 1 050
+d 667 Charges sur cession d’éléments financiers = 150
+c 503 Actions = 1 200
+
+Le plan comptable précise ces comptes : 7673 et 6673 pour les titres de placement.
+
+Si l’acheteur paie plus tard, on débite **465**, créances sur cessions de titres de placement. Les frais de la banque vont au compte 6271, avec leur TVA. On ne les retire pas du prix de vente.
+
+## Et la dépréciation ?
+
+Les actions vendues étaient dépréciées de 300 €. Elles ne sont plus là. La dépréciation non plus.
+
+%ecriture 31 décembre | Reprise de la dépréciation des actions vendues
+d 590 Dépréciations des titres de placement = 300
+c 7866 Reprises sur dépréciations des éléments financiers = 300
+
+## L’écriture d’une participation
+
+Pour les titres **durables**, des comptes 26 et 27, on fait comme pour une machine : deux écritures, l’une pour le prix, l’autre pour la valeur. Colibri vend ses 150 actions de Carbone du Nord, achetées 9 090 €, au prix de 10 500 €.
+
+%ecriture 3 décembre | Vente des titres Carbone du Nord
+d 462 Créances sur cessions d’immobilisations = 10 500
+c 7671 Produits des cessions d’immobilisations financières = 10 500
+
+%ecriture 3 décembre | Sortie des titres
+d 6671 Valeurs comptables des immobilisations financières cédées = 9 090
+c 261 Titres de participation = 9 090
+
+Gain : 10 500 − 9 090 = 1 410 €. Les titres ne s’amortissent pas : la valeur de sortie est leur coût d’entrée.
+
+| | Machine | Titres durables | Titres de placement |
+| Écritures | Deux, plus l’amortissement | Deux | Une seule |
+| Prix | 757 | 7671 | Net au 767 ou au 667 |
+| Valeur | 657 | 6671 | Net au 767 ou au 667 |
+| Créance | 462 | 462 | 465 |
+| Résultat | Exploitation | Financier | Financier |
+
+!attention [Pas de TVA] La vente d’actions est exonérée de TVA. Aucune ligne 44571 dans ces écritures. Seule la commission de la banque peut en supporter.
+
+%matrice Quel compte pour le résultat ? : Machine vendue plus cher que sa valeur nette = 757 et 657 > Titres de participation vendus = 7671 et 6671 > Actions de placement, gain = 767 seul > Actions de placement, perte = 667 seul
+
+!exemple [La dernière ligne du tableau] Après la vente de 150 actions en premier entré, premier sorti, il reste 50 actions à 36 € et 200 à 42 €, soit 1 800 + 8 400 = 10 200 €. Contrôle : 15 000 − 4 800 = 10 200 €. Ce petit calcul prend dix secondes et sauve des points.
+
+?! Une société achète 200 actions à 20 € en janvier et 300 à 25 € en avril. Elle en vend 250 à 27 € en octobre, avec 40 € de frais hors taxes. Passez l’écriture de vente avec la méthode du premier entré, premier sorti, puis donnez le gain au coût moyen pondéré.
+> Prix : 250 × 27 = 6 750 €. Coût : 200 × 20 + 50 × 25 = 4 000 + 1 250 = 5 250 €. Gain : 1 500 €.
+> %ecriture 10 octobre | Vente de 250 actions
+> d 512 Banques = 6 702
+> d 6271 Frais sur titres = 40
+> d 44566 TVA déductible = 8
+> c 503 Actions = 5 250
+> c 767 Produits sur cession d’éléments financiers = 1 500
+> Coût moyen : (4 000 + 7 500) ÷ 500 = 11 500 ÷ 500 = 23 €. Pour 250 actions : 5 750 €. Gain : 1 000 €.
+> **Règle.** Prix de vente moins coût selon la méthode choisie, frais à part.
+
+? Une action de placement achetée 50 € est vendue 44 €. Quelle écriture traduit la perte ?
++ Débit 667 pour 6 €
+~ Débit 657 pour 50 €
+~ Débit 665 pour 6 €
+> Pour un placement, on note seulement la perte nette, dans les charges financières.
+
+? Pourquoi les titres de participation demandent-ils deux écritures ?
++ Ce sont des immobilisations, on montre le prix et la valeur
+~ Ils sont plus chers
+~ Ils supportent de la TVA
+> Comme pour une machine, le lecteur doit voir le prix de vente et la valeur sortie.
+
+= Résultat de cession : Différence entre le prix de vente et la valeur sortie.
+= Coût moyen d’un titre : Total payé pour des titres identiques, divisé par leur nombre.
+= Créance sur cession de titres : Somme que doit l’acheteur de titres de placement, au compte 465.
+
+!retenir Placement : une écriture, gain ou perte net. Participation : deux écritures, prix et valeur. Et la dépréciation part avec les titres.
+
+# Fermer l’année, ouvrir la suivante | 4
+
+Le 28 mars, toutes les écritures d’inventaire sont passées. Théo appuie sur un bouton : « Clôture ». Une fenêtre demande : « Cette opération est définitive. Continuer ? » Nour retient son souffle. « Il se passe quoi, quand on clique ? »
+
+## Le dernier calcul : l’impôt
+
+Une fois le résultat connu, la société calcule son **impôt sur les bénéfices**. En France, le taux normal est de 25 %. Les petites sociétés paient 15 % sur une première tranche. Le calcul exact, avec ses corrections, appartient à l’UE 4. Ici, on retient le montant et l’on écrit la charge.
+
+%ecriture 31 décembre N | Impôt sur les bénéfices de l’exercice
+d 695 Impôts sur les bénéfices = 4 777
+c 444 État, impôts sur les bénéfices = 4 777
+
+L’entreprise a souvent payé des **acomptes** pendant l’année, au débit de 444. Le solde du compte dit ce qu’il reste à payer, ou ce que l’État doit rendre. Une entreprise individuelle ne passe pas cette écriture : c’est Hugo, l’électricien, qui paie l’impôt sur ses revenus.
+
+## Vider les classes 6 et 7
+
+Les charges et les produits racontent **une** année. Ils doivent repartir de zéro. On les solde donc tous, et leur différence entre au compte **12, résultat de l’exercice**.
+
+- Bénéfice : compte **120**, au crédit.
+- Perte : compte **129**, au débit.
+
+Un petit exemple, avec trois comptes seulement :
+
+%ecriture 31 décembre N | Regroupement des produits
+d 701 Ventes de produits finis = 90 000
+c 120 Résultat de l’exercice = 90 000
+
+%ecriture 31 décembre N | Regroupement des charges
+d 120 Résultat de l’exercice = 78 000
+c 601 Achats de matières premières = 48 000
+c 641 Rémunérations du personnel = 30 000
+
+Le compte 120 est créditeur de 12 000 € : un bénéfice. Dans la pratique, le logiciel fait ce travail. À l’examen, on vous demande surtout d’en comprendre le sens.
+
+## La clôture
+
+Clôturer, c’est **figer**. Après la clôture, plus aucune écriture ne peut être ajoutée, changée ou supprimée dans l’exercice. Le logiciel numérote et verrouille tout. C’est une exigence de la loi et une protection pour tout le monde.
+
+%flux De décembre à mars : Écritures d’inventaire > Balance après inventaire > Impôt > Résultat > Comptes annuels > Clôture > Réouverture
+
+## La réouverture
+
+Le 1er janvier N + 1, les comptes de **bilan** reprennent leur solde. On parle d’écritures d’**à-nouveaux**. Les classes 6 et 7, elles, commencent à zéro.
+
+| Au 31 décembre N | Au 1er janvier N + 1 |
+| 512 débiteur de 10 390 | 512 débiteur de 10 390 |
+| 401 créditeur de 11 400 | 401 créditeur de 11 400 |
+| 701 créditeur de 353 500 | 701 à zéro |
+| 616 débiteur de 1 800 | 616 à zéro |
+
+Le bilan d’ouverture est exactement le bilan de clôture. Vous connaissez le nom de ce principe : l’**intangibilité du bilan d’ouverture**.
+
+## L’extourne
+
+Le même jour, on passe à l’envers les régularisations de fin d’année. Pourquoi ? Pour que les factures de janvier puissent s’enregistrer normalement, sans réfléchir.
+
+| Écriture de décembre | Extourne au 1er janvier ? |
+| 486, 487 | Oui |
+| 408, 418, 4098, 4198 | Oui |
+| 1688, 4282, 4382, 4286, 4481 | Oui |
+| 476, 477 | Oui |
+| Amortissements | Non |
+| Dépréciations et provisions | Non, on les ajuste au 31 décembre suivant |
+| Variation de stock | Non |
+
+Suivons les intérêts de l’emprunt.
+
+%ecriture 1er janvier N + 1 | Extourne des intérêts courus
+d 1688 Intérêts courus = 480
+c 6611 Intérêts des emprunts et dettes = 480
+
+%ecriture 1er juillet N + 1 | Échéance de l’emprunt
+d 164 Emprunts auprès des établissements de crédit = 6 000
+d 6611 Intérêts des emprunts et dettes = 960
+c 512 Banques = 6 960
+
+En N + 1, le compte 6611 montre 960 − 480 = 480 € : les intérêts de janvier à juin. Chaque année porte sa moitié.
+
+!attention [Oublier l’extourne] Si Théo oubliait l’extourne, l’année N + 1 porterait 960 €. L’année N en aurait déjà 480. Le total serait de 1 440 € pour 960 € réellement payés.
+
+## Une erreur découverte après la clôture
+
+En avril, Nour découvre qu’une facture de N de 500 € n’a jamais été enregistrée. On ne rouvre pas N. La charge entre dans les comptes de N + 1, au compte de charge normal. Si le montant est important, l’annexe l’explique. Une erreur grave peut demander un traitement particulier, étudié dans l’UE 10.
+
+!scene Un client de Madame Delorme lui demande de « juste rouvrir décembre deux minutes » pour ajouter une dépense. Elle refuse. « Vos comptes ont été approuvés, déposés et envoyés à l’administration. Ils sont dans trois tiroirs que je n’ouvre pas. Nous corrigerons en janvier, et nous l’écrirons noir sur blanc. »
+
+?! Au 31 décembre N, une entreprise a enregistré : charge constatée d’avance de 700 € sur un loyer ; facture non parvenue de 250 € hors taxes pour un nettoyage, TVA de 50 € ; provision de 1 000 €. Passez les écritures du 1er janvier N + 1.
+> %ecriture 1er janvier N + 1 | Extourne du loyer
+> d 613 Locations = 700
+> c 486 Charges constatées d’avance = 700
+> %ecriture 1er janvier N + 1 | Extourne de la facture de nettoyage
+> d 408 Fournisseurs, factures non parvenues = 300
+> c 615 Entretien et réparations = 250
+> c 44586 TVA sur factures non parvenues = 50
+> La provision ne s’extourne pas. Elle reste au bilan jusqu’à ce que le risque disparaisse ou change.
+> **Règle.** On extourne les régularisations, pas les dotations.
+
+? Quels comptes repartent de zéro au 1er janvier ?
++ Les charges et les produits
+~ Tous les comptes
+~ Les comptes de banque et de caisse
+> Les classes 6 et 7 racontent une seule année. Les comptes de bilan gardent leurs soldes.
+
+? Une provision pour litige est-elle annulée au 1er janvier ?
++ Non, elle reste au bilan
+~ Oui, comme toutes les écritures d’inventaire
+~ Oui, si l’année est bonne
+> Le risque existe toujours. On le réévaluera à la prochaine clôture.
+
+= Clôture : Opération définitive qui fige toutes les écritures de l’exercice.
+= À-nouveaux : Soldes des comptes de bilan repris au premier jour de l’exercice suivant.
+= Réouverture des comptes : Reprise, au 1er janvier, des soldes du bilan de clôture.
+= Résultat de l’exercice : Bénéfice ou perte de l’année, au compte 120 ou 129.
+
+!retenir Solder les classes 6 et 7, figer, rouvrir avec les mêmes soldes, extourner les régularisations. Les provisions, elles, restent.
+
+# L’inventaire complet de Colibri | 4
+
+Voici le grand rendez-vous. Toutes les techniques du module, sur une seule entreprise. Installez-vous comme Nour : une feuille pour les calculs, une pour les écritures. Comptez deux heures. Cachez les corrigés, puis comparez.
+
+## La balance avant inventaire, au 31 décembre N
+
+| Compte | Débit | Crédit |
+| 101 Capital | | 40 000 |
+| 1061 Réserve légale | | 1 100 |
+| 1068 Autres réserves | | 16 600 |
+| 131 Subventions d’investissement | | 6 000 |
+| 164 Emprunts | | 24 000 |
+| 205 Logiciel | 2 400 | |
+| 206 Droit au bail | 12 000 | |
+| 207 Fonds commercial | 28 000 | |
+| 2154 Matériel industriel | 44 000 | |
+| 28154 Amortissements du matériel industriel | | 7 500 |
+| 2182 Matériel de transport | 12 000 | |
+| 28182 Amortissements du matériel de transport | | 7 200 |
+| 2183 Matériel informatique | 2 400 | |
+| 2184 Mobilier | 5 000 | |
+| 275 Dépôts versés | 1 400 | |
+| 31 Matières premières | 9 000 | |
+| 355 Produits finis | 14 000 | |
+| 37 Marchandises | 4 000 | |
+| 401 Fournisseurs | | 11 400 |
+| 404 Fournisseurs d’immobilisations | | 2 880 |
+| 411 Clients | 21 600 | |
+| 416 Clients douteux | 3 000 | |
+| 491 Dépréciations des clients | | 250 |
+| 431 et 437 Organismes sociaux | | 6 720 |
+| 4421 Prélèvement à la source | | 360 |
+| 44551 TVA à décaisser | | 1 900 |
+| 455 Associés | | 5 000 |
+| 503 Actions | 8 000 | |
+| 512 Banques | 10 390 | |
+| 53 Caisse | 640 | |
+
+| Charges et produits | Débit | Crédit |
+| 601 Achats de matières premières | 118 000 | |
+| 606 Achats non stockés | 9 600 | |
+| 607 Achats de marchandises | 21 000 | |
+| 612 Crédit-bail | 4 000 | |
+| 613 Locations | 8 400 | |
+| 615 Entretien | 3 200 | |
+| 616 Assurances | 3 600 | |
+| 6226 Honoraires | 4 800 | |
+| 623 Publicité | 6 300 | |
+| 624 Transports | 7 100 | |
+| 625 Déplacements | 3 400 | |
+| 626 Téléphone et internet | 2 100 | |
+| 627 Services bancaires | 900 | |
+| 63 Impôts et taxes | 3 900 | |
+| 641 Rémunérations | 148 000 | |
+| 645 Cotisations de l’employeur | 50 320 | |
+| 6616 Intérêts bancaires | 420 | |
+| 665 Escomptes accordés | 300 | |
+| 701 Ventes de produits finis | | 352 000 |
+| 706 Prestations de services | | 41 000 |
+| 707 Ventes de marchandises | | 38 000 |
+| 7085 Ports facturés | | 4 200 |
+| 741 Subventions d’exploitation | | 1 500 |
+| 757 Produits des cessions | | 5 000 |
+| 764 Revenus des titres | | 300 |
+| 765 Escomptes obtenus | | 260 |
+
+Chaque total, pour l’ensemble des deux tableaux, est de 573 170 €. La balance est équilibrée. On peut commencer.
+
+## Les informations d’inventaire
+
+- **Stocks comptés** : toile 10 500 €, cerfs-volants 17 200 €, jouets 3 100 €.
+- **Logiciel** : en service le 1er mai, cinq ans.
+- **Matériel industriel** : anciennes machines 25 000 €, dix ans, en service depuis trois ans au 1er janvier ; découpeuse 19 000 €, en service le 1er avril, dix ans.
+- **Matériel informatique** : en service le 1er octobre, quatre ans.
+- **Mobilier** : en service le 1er juillet, cinq ans.
+- **Camionnette** : coût 12 000 €, cinq ans, vendue le 1er juillet. Seul le prix a été enregistré.
+- **Fonds commercial et droit au bail** : pas d’amortissement, aucune perte de valeur.
+- **Clients** : Tempête, 600 € toutes taxes, définitivement perdu, déjà déprécié de 250 €. Le Hangar à Jeux, 2 400 € toutes taxes, perte probable de 50 %.
+- **Actions** : 200 titres achetés 40 €, cours moyen de décembre 37 €.
+- **Litige** avec un ancien salarié : 3 000 € probables.
+- **Assurance** de 2 400 € payée le 1er octobre pour un an.
+- **Atelier** facturé 600 € hors taxes en décembre, prévu en janvier.
+- **Électricité** de décembre : 300 € hors taxes, facture à recevoir.
+- **Livraison** à la mairie le 29 décembre : 1 500 € hors taxes, à facturer.
+- **Emprunt** de 24 000 € à 4 %, reçu le 1er juillet.
+- **Congés payés** : 5 400 €, cotisations de 34 %.
+- **Subvention** de 6 000 € pour la découpeuse.
+- **Ristourne** de Toiles du Ponant : 540 € hors taxes, avoir à recevoir.
+
+## Étape 1 : les stocks
+
+| Stock | Début | Fin | Variation |
+| Toile, 6031 | 9 000 | 10 500 | 1 500 au crédit |
+| Jouets, 6037 | 4 000 | 3 100 | 900 au débit |
+| Cerfs-volants, 7135 | 14 000 | 17 200 | 3 200 au crédit |
+
+%ecriture 31 décembre N | Annulation des stocks initiaux
+d 6031 Variation des stocks de matières premières = 9 000
+d 6037 Variation des stocks de marchandises = 4 000
+d 7135 Variation des stocks de produits = 14 000
+c 31 Matières premières = 9 000
+c 37 Stocks de marchandises = 4 000
+c 355 Produits finis = 14 000
+
+%ecriture 31 décembre N | Constatation des stocks finaux
+d 31 Matières premières = 10 500
+d 37 Stocks de marchandises = 3 100
+d 355 Produits finis = 17 200
+c 6031 Variation des stocks de matières premières = 10 500
+c 6037 Variation des stocks de marchandises = 3 100
+c 7135 Variation des stocks de produits = 17 200
+
+## Étape 2 : les amortissements
+
+| Bien | Calcul | Annuité |
+| Logiciel | 2 400 ÷ 5 × 8/12 | 320 |
+| Anciennes machines | 25 000 ÷ 10 | 2 500 |
+| Découpeuse | 19 000 ÷ 10 × 9/12 | 1 425 |
+| Matériel informatique | 2 400 ÷ 4 × 3/12 | 150 |
+| Mobilier | 5 000 ÷ 5 × 6/12 | 500 |
+| Camionnette, jusqu’au 1er juillet | 12 000 ÷ 5 × 6/12 | 1 200 |
+| **Total** | | 6 095 |
+
+%ecriture 31 décembre N | Dotations aux amortissements
+d 6811 Dotations aux amortissements sur immobilisations = 6 095
+c 2805 Amortissements des logiciels = 320
+c 28154 Amortissements du matériel industriel = 3 925
+c 28182 Amortissements du matériel de transport = 1 200
+c 28183 Amortissements du matériel informatique = 150
+c 28184 Amortissements du mobilier = 500
+
+%ecriture 31 décembre N | Sortie de la camionnette
+d 28182 Amortissements du matériel de transport = 8 400
+d 657 Valeurs comptables des immobilisations cédées = 3 600
+c 2182 Matériel de transport = 12 000
+
+## Étape 3 : les pertes de valeur et les risques
+
+%ecriture 31 décembre N | Tempête, créance perdue
+d 654 Pertes sur créances irrécouvrables = 500
+d 44571 TVA collectée = 100
+c 416 Clients douteux ou litigieux = 600
+
+%ecriture 31 décembre N | Tempête, reprise de la dépréciation
+d 491 Dépréciations des comptes de clients = 250
+c 7817 Reprises sur dépréciations des actifs circulants = 250
+
+%ecriture 31 décembre N | Le Hangar à Jeux, 2 000 × 50 %
+d 6817 Dotations aux dépréciations des actifs circulants = 1 000
+c 491 Dépréciations des comptes de clients = 1 000
+
+%ecriture 31 décembre N | Actions, 200 × 3
+d 6866 Dotations aux dépréciations des éléments financiers = 600
+c 590 Dépréciations des titres de placement = 600
+
+%ecriture 31 décembre N | Litige avec un ancien salarié
+d 6815 Dotations aux provisions d’exploitation = 3 000
+c 1511 Provisions pour litiges = 3 000
+
+## Étape 4 : les régularisations
+
+%ecriture 31 décembre N | Assurance, 2 400 × 9/12
+d 486 Charges constatées d’avance = 1 800
+c 616 Primes d’assurance = 1 800
+
+%ecriture 31 décembre N | Atelier de janvier
+d 706 Prestations de services = 600
+c 487 Produits constatés d’avance = 600
+
+%ecriture 31 décembre N | Électricité de décembre
+d 606 Achats non stockés de matières et fournitures = 300
+d 44586 TVA sur factures non parvenues = 60
+c 408 Fournisseurs, factures non parvenues = 360
+
+%ecriture 31 décembre N | Livraison à la mairie, à facturer
+d 4181 Clients, factures à établir = 1 800
+c 701 Ventes de produits finis = 1 500
+c 44587 TVA sur factures à établir = 300
+
+%ecriture 31 décembre N | Ristourne à recevoir
+d 4098 Fournisseurs, rabais, remises et ristournes à obtenir = 648
+c 6091 Rabais, remises et ristournes obtenus = 540
+c 44586 TVA sur factures non parvenues = 108
+
+%ecriture 31 décembre N | Intérêts courus, 24 000 × 4 % × 6/12
+d 6611 Intérêts des emprunts et dettes = 480
+c 1688 Intérêts courus = 480
+
+%ecriture 31 décembre N | Congés payés et cotisations
+d 641 Rémunérations du personnel = 5 400
+d 645 Cotisations de sécurité sociale et de prévoyance = 1 836
+c 4282 Dettes provisionnées pour congés à payer = 5 400
+c 4382 Charges sociales sur congés à payer = 1 836
+
+%ecriture 31 décembre N | Subvention, 6 000 ÷ 10 × 9/12
+d 139 Subventions d’investissement inscrites au compte de résultat = 450
+c 747 Quote-part des subventions d’investissement = 450
+
+## Étape 5 : l’effet sur le résultat
+
+| Correction | Effet sur le résultat |
+| Résultat avant inventaire | 46 920 |
+| Stocks : 1 500 − 900 + 3 200 | + 3 800 |
+| Amortissements | − 6 095 |
+| Sortie de la camionnette | − 3 600 |
+| Tempête : − 500 + 250 | − 250 |
+| Le Hangar à Jeux | − 1 000 |
+| Actions | − 600 |
+| Litige | − 3 000 |
+| Assurance | + 1 800 |
+| Atelier de janvier | − 600 |
+| Électricité | − 300 |
+| Livraison à la mairie | + 1 500 |
+| Ristourne | + 540 |
+| Intérêts courus | − 480 |
+| Congés payés | − 7 236 |
+| Subvention | + 450 |
+| **Résultat avant impôt** | 31 849 |
+
+L’impôt est donné : 4 777 €, soit 15 % arrondis. Le **bénéfice** est de 31 849 − 4 777 = **27 072 €**.
+
+Sans l’inventaire, Garance aurait annoncé 46 920 €. L’écart est de 15 071 € avant impôt. Voilà pourquoi l’on passe le 31 décembre à compter des rouleaux.
+
+## Les erreurs de Nour
+
+- Elle avait amorti la découpeuse sur douze mois : 475 € de trop.
+- Elle avait calculé la dépréciation du Hangar à Jeux sur 2 400 € : 200 € de trop.
+- Elle avait oublié de sortir la camionnette : un gain de 5 000 € au lieu de 1 400 €.
+- Elle avait touché à la TVA de l’assurance.
+
+Quatre erreurs, quatre règles que vous connaissez maintenant.
+
+?! Imaginez que la livraison à la mairie ait été comptée dans le stock de cerfs-volants, pour un coût de 900 €. Quel serait l’effet, et que faut-il faire ?
+> Les cerfs-volants ne sont plus à Colibri : ils ont été livrés le 29 décembre. S’ils sont dans le stock et dans les ventes, le résultat est trop élevé de 900 €.
+> Il faut retirer 900 € du stock final : débit 7135, crédit 355.
+> %ecriture 31 décembre N | Correction du stock, produits déjà livrés
+> d 7135 Variation des stocks de produits = 900
+> c 355 Produits finis = 900
+> **Règle.** Un bien est soit vendu, soit en stock. Jamais les deux.
+
+? Quelle correction de Colibri a l’effet le plus fort sur le résultat ?
++ Les congés payés
+~ Les amortissements
+~ Le litige
+> 5 400 + 1 836 = 7 236 €. C’est aussi l’une des plus souvent oubliées.
+
+!retenir Stocks, amortissements, sorties, dépréciations, provisions, régularisations, impôt. Suivez toujours cet ordre, et cochez chaque information de l’énoncé.
+
+# Le bilan, ligne par ligne | 5
+
+Garance pose sur la table la balance après inventaire. Quatre pages, soixante-dix comptes. « Je dois envoyer ça à la banque ? » Madame Delorme sourit. « Personne ne lira soixante-dix comptes. On va les ranger dans une page. » Ranger, c’est tout l’art du bilan.
+
+## Une photo à une date précise
+
+Le bilan montre ce que l’entreprise possède et ce qu’elle doit, **le 31 décembre à minuit**. Pas en moyenne, pas pendant l’année. Un jour plus tard, il serait déjà différent.
+
+Chaque ligne s’appelle un **poste**. Un poste réunit souvent plusieurs comptes. « Banque et caisse » additionne ainsi les comptes 512 et 53.
+
+## L’actif en trois colonnes
+
+| Actif de Colibri au 31 décembre N | Brut | Amortissements et dépréciations | Net |
+| Logiciels | 2 400 | 320 | 2 080 |
+| Droit au bail | 12 000 | | 12 000 |
+| Fonds commercial | 28 000 | | 28 000 |
+| Matériel industriel | 44 000 | 11 425 | 32 575 |
+| Autres immobilisations corporelles | 7 400 | 650 | 6 750 |
+| Dépôts versés | 1 400 | | 1 400 |
+| **Actif immobilisé** | 95 200 | 12 395 | 82 805 |
+| Matières premières | 10 500 | | 10 500 |
+| Produits finis | 17 200 | | 17 200 |
+| Marchandises | 3 100 | | 3 100 |
+| Clients | 25 800 | 1 000 | 24 800 |
+| Autres créances | 748 | | 748 |
+| Titres de placement | 8 000 | 600 | 7 400 |
+| Banque et caisse | 11 030 | | 11 030 |
+| Charges constatées d’avance | 1 800 | | 1 800 |
+| **Actif circulant** | 78 178 | 1 600 | 76 578 |
+| **Total de l’actif** | 173 378 | 13 995 | 159 383 |
+
+Trois colonnes, trois informations. Le **brut** dit combien on a payé. La deuxième dit combien s’est usé ou a perdu de la valeur. Le **net** dit ce qui reste.
+
+Regardez le matériel industriel : 44 000 € payés, 11 425 € déjà amortis, environ un quart. Les machines sont encore jeunes. Avec 40 000 € d’amortissements, le banquier aurait compris qu’il faudrait bientôt tout remplacer.
+
+## D’où viennent ces chiffres ?
+
+| Poste | Comptes réunis | Calcul |
+| Autres immobilisations corporelles | 2183, 2184 | 2 400 + 5 000 = 7 400 |
+| Clients | 411, 416, 4181 | 21 600 + 2 400 + 1 800 = 25 800 |
+| Autres créances | 4098, et 44571 au débit | 648 + 100 = 748 |
+| Banque et caisse | 512, 53 | 10 390 + 640 = 11 030 |
+
+La camionnette a disparu, le client Tempête aussi. Le bilan ne montre que ce qui existe encore.
+
+## Le passif
+
+| Passif de Colibri au 31 décembre N | Montant |
+| Capital | 40 000 |
+| Réserve légale | 1 100 |
+| Autres réserves | 16 600 |
+| Résultat de l’exercice | 27 072 |
+| Subventions d’investissement | 5 550 |
+| **Capitaux propres** | 90 322 |
+| **Provisions** | 3 000 |
+| Emprunts auprès des banques | 24 480 |
+| Emprunts et dettes financières divers | 5 000 |
+| Fournisseurs | 11 760 |
+| Dettes fiscales et sociales | 21 341 |
+| Dettes sur immobilisations | 2 880 |
+| Produits constatés d’avance | 600 |
+| **Dettes** | 66 061 |
+| **Total du passif** | 159 383 |
+
+- **Emprunts** : le capital, 24 000 €, plus les intérêts courus, 480 €.
+- **Dettes financières divers** : le compte courant d’Ondine, 5 000 €.
+- **Fournisseurs** : 401 et 408, soit 11 400 + 360.
+- **Dettes fiscales et sociales** : organismes sociaux 6 720, prélèvement à la source 360, TVA 1 900 + 348, congés 5 400 + 1 836, impôt 4 777. Total : 21 341 €.
+
+Les 348 € de TVA viennent des régularisations : 300 € sur la facture à établir, et 48 € de solde créditeur au compte 44586.
+
+## La règle qui surprend : ne pas compenser
+
+Colibri doit 11 760 € à ses fournisseurs, et l’un d’eux lui doit 648 €. On n’écrit pas 11 112 €. On montre la dette au passif **et** la créance à l’actif. De même, un client qui a payé deux fois apparaît au passif, avec un compte 411 créditeur. Une banque à découvert passe au passif aussi.
+
+%matrice De quel côté ? : Banque avec de l’argent = Actif > Banque à découvert = Passif, avec les dettes > Client qui doit de l’argent = Actif > Client à qui l’on doit un avoir = Passif
+
+!attention [Les amortissements ne sont pas au passif] Le compte 28 a un solde créditeur. Beaucoup d’élèves le placent donc à droite. Non : il vient en **moins** de l’actif, dans la deuxième colonne. Même chose pour les comptes 29, 39, 49 et 59. De même, le compte 139 vient en moins des subventions, au passif : 6 000 − 450 = 5 550 €.
+
+## Lire vite un bilan
+
+1. Le total : la taille de l’entreprise.
+2. Les capitaux propres : 90 322 sur 159 383. Plus de la moitié appartient aux associés. C’est solide.
+3. Les emprunts : 24 480 €, raisonnables à côté des capitaux propres.
+4. Les dettes proches, à comparer aux clients et à la banque.
+
+!exemple [Deux bilans jumeaux] Deux entreprises ont un actif net de 100 000 €. La première a des machines de 400 000 € amorties de 300 000 €. La seconde a des machines neuves de 100 000 €. Même net, avenir très différent. La première devra bientôt investir.
+
+?! Voici des soldes : 2154 à 60 000 D, 28154 à 22 000 C, 37 à 9 000 D, 397 à 500 C, 411 à 14 000 D, 4191 à 1 000 C, 512 à 3 000 C, 101 à 30 000 C, 164 à 15 000 C, 401 à 6 500 C. Construisez le bilan et trouvez le résultat.
+> Actif net : matériel 60 000 − 22 000 = 38 000 ; marchandises 9 000 − 500 = 8 500 ; clients 14 000. Total : 60 500 €.
+> Passif hors résultat : capital 30 000 ; emprunt 15 000 ; découvert 3 000 ; avances des clients 1 000 ; fournisseurs 6 500. Total : 55 500 €.
+> Résultat : 60 500 − 55 500 = 5 000 €, un bénéfice.
+> La banque créditrice et les avances reçues sont au passif. Les comptes 28 et 39 diminuent l’actif.
+> **Règle.** Actif net = capitaux propres + provisions + dettes.
+
+? Où place-t-on le compte 491, dépréciations des clients ?
++ En déduction des clients, à l’actif
+~ Au passif, avec les provisions
+~ Dans les charges
+> Une dépréciation diminue un actif. Une provision, elle, est une dette probable et figure au passif.
+
+? Le compte 411 d’un client est créditeur de 200 €. Où apparaît-il au bilan ?
++ Au passif
+~ À l’actif, en moins des autres clients
+~ Nulle part
+> L’entreprise lui doit 200 €. On ne compense pas une dette et une créance entre deux personnes différentes.
+
+= Bilan : Photo de ce que l’entreprise possède et de ce qu’elle doit, à une date précise.
+= Poste : Ligne d’un bilan ou d’un compte de résultat, qui réunit un ou plusieurs comptes.
+= Valeur brute : Montant d’origine d’un bien, avant toute déduction.
+= Dettes fiscales et sociales : Ce que l’entreprise doit à l’État, aux organismes sociaux et à ses salariés.
+
+!retenir L’actif montre le brut, l’usure et le net. Le passif montre l’origine de l’argent. On ne compense jamais une dette et une créance.
+
+# Le compte de résultat, étage par étage | 5
+
+Le bilan est une photo. Le compte de résultat est le film de l’année. Combien Colibri a-t-elle vendu ? Combien cela a-t-il coûté ? Et surtout, à quel étage de la maison l’argent a-t-il été gagné ?
+
+## Trois étages et un toit
+
+%flux Du chiffre d’affaires au bénéfice : Exploitation, le métier de tous les jours > Financier, l’argent prêté ou emprunté > Exceptionnel, l’événement majeur et inhabituel > Impôt sur les bénéfices > Résultat net
+
+## Les produits d’exploitation
+
+| Produits d’exploitation de Colibri, année N | Montant |
+| Ventes de marchandises | 38 000 |
+| Production vendue de biens | 353 500 |
+| Production vendue de services | 44 600 |
+| **Chiffre d’affaires net** | 436 100 |
+| Production stockée | 3 200 |
+| Subventions, avec la quote-part de 450 | 1 950 |
+| Reprises sur dépréciations | 250 |
+| Produits des cessions d’immobilisations | 5 000 |
+| **Total des produits d’exploitation** | 446 500 |
+
+Le **chiffre d’affaires** ne comprend que les ventes : 70, moins les réductions du 709. Ni la production stockée, ni la vente de la camionnette n’y entrent. Les ports facturés, 4 200 €, sont dans les services : 41 000 − 600 + 4 200 = 44 600 €.
+
+## Les charges d’exploitation
+
+| Charges d’exploitation de Colibri, année N | Montant |
+| Achats de marchandises | 21 000 |
+| Variation du stock de marchandises | 900 |
+| Achats de matières premières | 117 460 |
+| Variation du stock de matières premières | − 1 500 |
+| Autres achats et charges externes | 51 900 |
+| Impôts et taxes | 3 900 |
+| Salaires | 153 400 |
+| Cotisations sociales | 52 156 |
+| Dotations aux amortissements | 6 095 |
+| Dotations aux dépréciations | 1 000 |
+| Dotations aux provisions | 3 000 |
+| Valeur comptable des immobilisations cédées | 3 600 |
+| Autres charges | 500 |
+| **Total des charges d’exploitation** | 413 411 |
+
+« Autres achats et charges externes » réunit les comptes **606**, **61** et **62** : électricité, crédit-bail, loyers, assurance, honoraires, transports et le reste. C’est souvent la ligne la plus fourre-tout. Colibri y dépense 51 900 €.
+
+La variation de stock de matières est **négative** : le stock a augmenté. Elle reste dans les charges, avec un signe moins. À l’inverse, la production stockée se trouve toujours dans les produits, même quand elle est négative.
+
+## Les autres étages
+
+| | Montant |
+| **Résultat d’exploitation**, 446 500 − 413 411 | 33 089 |
+| Produits financiers, 300 + 260 | 560 |
+| Charges financières, 900 + 300 + 600 | − 1 800 |
+| **Résultat financier** | − 1 240 |
+| **Résultat courant avant impôt** | 31 849 |
+| Résultat exceptionnel | 0 |
+| Impôt sur les bénéfices | − 4 777 |
+| **Bénéfice** | 27 072 |
+
+27 072 € : le même nombre qu’au bilan. La preuve est faite.
+
+Les charges financières réunissent les intérêts de la banque, 420 €, ceux de l’emprunt, 480 €, les escomptes accordés, 300 €, et la dépréciation des actions, 600 €.
+
+## Le nouvel étage exceptionnel
+
+Depuis 2025, l’exceptionnel est devenu très rare. Il faut un événement **majeur et inhabituel**, qui n’a pas de lien avec l’activité normale.
+
+| Événement | Avant 2025 | Depuis 2025 |
+| Vente d’une vieille camionnette | Exceptionnel | Exploitation |
+| Amende de stationnement | Exceptionnel | Exploitation |
+| Don à une association | Souvent exceptionnel | Exploitation |
+| Quote-part de subvention | Exceptionnel | Exploitation |
+| Atelier détruit par une tempête historique | Exceptionnel | Exceptionnel |
+
+!attention [Lire un vieux corrigé] Un sujet d’avant 2025 donne un résultat d’exploitation sans la cession. Le bénéfice final est le même, mais les étages changent. Vérifiez toujours l’année du corrigé.
+
+## Ce que l’on peut dire de Colibri
+
+Un bon commentaire compare et explique. Il ne récite pas.
+
+- L’activité courante est rentable : 33 089 €, soit environ 7,6 € pour 100 € de ventes.
+- Le personnel, 205 556 €, représente presque la moitié des ventes. C’est normal pour un travail d’atelier.
+- La vente de la camionnette a rapporté 1 400 €. Ce gain ne reviendra pas l’an prochain.
+- Les intérêts restent faibles, mais l’emprunt n’a couru que six mois.
+
+%barres Où vont 100 € de ventes ? : Personnel 47,1 % > Matières et marchandises, stocks compris 31,6 % > Services extérieurs 11,9 % > Usure, impôts, divers et bénéfice 9,4 %
+
+!exemple [Le bénéfice qui trompe] Une entreprise annonce 60 000 € de bénéfice. En regardant les étages, on voit 80 000 € de gain sur la vente de l’ancien local. Sans cela, elle aurait perdu 20 000 €. Le total rassure, l’étage inquiète.
+
+?! Classez chaque élément dans son étage : a) loyer du bureau ; b) dividendes reçus d’une participation ; c) gain de change sur un emprunt en dollars ; d) amende pour excès de vitesse ; e) reprise d’une provision pour litige avec un client ; f) escompte accordé.
+> a) Exploitation, compte 613.
+> b) Financier, compte 761.
+> c) Financier, compte 766, car il concerne un financement. Pour une dette commerciale, ce serait 756, en exploitation.
+> d) Exploitation, compte 6582.
+> e) Exploitation, compte 7815.
+> f) Financier, compte 665.
+> **Règle.** Demandez-vous si l’élément vient du métier ou de l’argent. L’exceptionnel ne sert presque jamais.
+
+? La production stockée est de − 2 000 €. Où la place-t-on ?
++ Dans les produits, avec un signe moins
+~ Dans les charges
+~ Dans le résultat financier
+> Elle reste toujours dans les produits d’exploitation. Le signe dit que le stock a baissé.
+
+? Que contient le chiffre d’affaires net ?
++ Les ventes de biens et de services, moins les réductions
+~ Tous les produits d’exploitation
+~ Les ventes et les produits financiers
+> Le compte 70, réductions déduites. Rien d’autre.
+
+= Compte de résultat : Document qui compare les produits et les charges d’une année.
+= Chiffre d’affaires net : Total des ventes de l’année, hors taxes et réductions déduites.
+= Résultat d’exploitation : Résultat du métier de tous les jours, avant les intérêts et l’impôt.
+= Résultat financier : Produits financiers moins charges financières.
+= Résultat courant avant impôt : Résultat d’exploitation plus résultat financier.
+
+!retenir Exploitation, financier, exceptionnel, impôt. Le total dit combien. Les étages disent pourquoi.
+
+# L’annexe, ce que les chiffres ne disent pas | 5
+
+La banquière a lu le bilan. Elle pose trois questions. « Cette camionnette que je vois devant la porte, où est-elle ? Sur combien d’années amortissez-vous vos machines ? Et ce litige de 3 000 €, c’est quoi ? » Les réponses ne sont ni dans le bilan, ni dans le compte de résultat. Elles sont dans le troisième document.
+
+## Trois documents, un tout
+
+Le bilan, le compte de résultat et l’**annexe** forment un ensemble que l’on ne peut pas séparer. L’annexe **complète** et **commente**. Elle ne remplace pas une écriture oubliée.
+
+Elle suit une idée simple : on y met ce qui pourrait changer l’avis du lecteur. Pas tout. Mais tout ce qui compte. On parle d’information **significative**.
+
+## Les règles et méthodes
+
+Première partie : comment a-t-on compté ?
+
+!exemple [Extrait de l’annexe de Colibri] « Les immobilisations sont évaluées à leur coût d’acquisition. Les amortissements sont linéaires : logiciels, cinq ans ; matériel industriel, dix ans ; mobilier, cinq ans ; matériel informatique, quatre ans. Les stocks sont évalués au coût moyen pondéré. Le fonds commercial n’est pas amorti ; aucun indice de perte de valeur n’a été relevé. »
+
+Si une méthode a changé, l’annexe explique pourquoi et mesure l’effet.
+
+## Les tableaux
+
+**Le tableau des immobilisations.** Il raconte le voyage de l’année.
+
+| Valeurs brutes | Début | Entrées | Sorties | Fin |
+| Incorporelles | 0 | 42 400 | 0 | 42 400 |
+| Corporelles | 37 000 | 26 400 | 12 000 | 51 400 |
+| Financières | 0 | 1 400 | 0 | 1 400 |
+| **Total** | 37 000 | 70 200 | 12 000 | 95 200 |
+
+**Le tableau des amortissements.**
+
+| Amortissements | Début | Dotations | Sorties | Fin |
+| Incorporels | 0 | 320 | 0 | 320 |
+| Corporels | 14 700 | 5 775 | 8 400 | 12 075 |
+| **Total** | 14 700 | 6 095 | 8 400 | 12 395 |
+
+**Le tableau des dépréciations et des provisions.**
+
+| | Début | Dotations | Reprises | Fin |
+| Provision pour litige | 0 | 3 000 | 0 | 3 000 |
+| Dépréciation des clients | 250 | 1 000 | 250 | 1 000 |
+| Dépréciation des titres de placement | 0 | 600 | 0 | 600 |
+
+Chaque tableau se contrôle de deux façons : début + entrées − sorties = fin, et la colonne « fin » est égale au bilan. 95 200 € et 12 395 € : nous les avons vus au premier chapitre du module.
+
+**L’état des créances et des dettes, selon leur échéance.**
+
+| Dettes | Total | Moins d’un an | De un à cinq ans | Plus de cinq ans |
+| Emprunts et intérêts | 24 480 | 6 480 | 18 000 | 0 |
+| Compte courant d’associé | 5 000 | 5 000 | 0 | 0 |
+| Fournisseurs et immobilisations | 14 640 | 14 640 | 0 | 0 |
+| Fiscales et sociales | 21 341 | 21 341 | 0 | 0 |
+| **Total** | 65 461 | 47 461 | 18 000 | 0 |
+
+Le banquier regarde d’abord la colonne « moins d’un an ». C’est ce qu’il faudra payer bientôt.
+
+## Les engagements
+
+Voilà la réponse à la première question. La nouvelle camionnette est en **crédit-bail**. Elle n’est pas au bilan, mais l’annexe la dévoile.
+
+| Crédit-bail de la camionnette | Montant |
+| Valeur d’origine | 13 800 |
+| Redevances payées en N | 4 000 |
+| Redevances à payer en N + 1 | 4 800 |
+| Redevances à payer ensuite | 5 600 |
+| Prix d’achat final | 1 200 |
+
+On signale aussi les cautions données, les effets escomptés non échus, les hypothèques.
+
+## Les autres informations
+
+- L’effectif moyen de l’année.
+- Le détail du chiffre d’affaires, s’il aide à comprendre.
 - Les événements importants arrivés après la clôture.
+- Les litiges : « Un ancien salarié réclame 6 000 €. Une provision de 3 000 € a été constituée, selon l’avis de l’avocate. »
+- Le nom de la société mère, s’il y en a une.
 
-!retenir [La règle d’or de l’annexe] On y met ce qui changerait l’avis du lecteur. Pas tout, mais tout ce qui compte.
+!attention [Tout dire, sans se nuire] Écrire « nous pensons perdre notre procès contre Monsieur Martin » donnerait un argument à l’adversaire. On décrit la nature du risque, sans nommer ni détailler plus que nécessaire.
 
-## Du bénéfice au dividende
+## Qui peut s’en passer ?
 
-%flux Le partage du bénéfice : Bénéfice de l’exercice > Moins les pertes anciennes > Moins la réserve légale > Plus le report à nouveau positif > Bénéfice distribuable > Dividendes et réserves
+Les très petites entreprises, que la loi appelle **micro-entreprises** au sens comptable, peuvent être dispensées d’annexe. Elles indiquent alors leurs engagements en bas du bilan. Les petites entreprises peuvent présenter une annexe plus courte.
 
-La réserve légale se calcule sur le bénéfice **après** les pertes anciennes.
+%matrice Dans quel document ? : Le montant des emprunts = Bilan > Les intérêts payés dans l’année = Compte de résultat > La date de remboursement de l’emprunt = Annexe > La durée d’amortissement des machines = Annexe
 
-!exemple [Une perte à absorber] Bénéfice : 20 000 €. Report à nouveau débiteur : 4 000 €. Base de la réserve légale : 16 000 €. Dotation : 5 % × 16 000 = 800 €, si le plafond de 10 % du capital n’est pas atteint. Bénéfice distribuable : 15 200 €.
+?! Complétez : immobilisations corporelles, début 80 000 €, achats 25 000 €, fin 92 000 €. Amortissements, début 30 000 €, dotations 11 000 €, fin 34 000 €. Quelle est la valeur nette des biens sortis ? Le prix de vente était de 8 000 €. Quel est le résultat de cession ?
+> Sorties brutes : 80 000 + 25 000 − 92 000 = 13 000 €.
+> Sorties d’amortissements : 30 000 + 11 000 − 34 000 = 7 000 €.
+> Valeur nette des biens vendus : 13 000 − 7 000 = 6 000 €.
+> Résultat : 8 000 − 6 000 = 2 000 € de gain.
+> **Règle.** Début + entrées − sorties = fin. Avec trois nombres, on trouve le quatrième.
+
+? Un bien en crédit-bail figure-t-il dans les comptes individuels français ?
++ Dans l’annexe, et ses redevances en charges
+~ À l’actif, à sa valeur d’origine
+~ Nulle part
+> L’entreprise n’en est pas propriétaire. L’annexe donne la valeur du bien et les sommes encore dues.
+
+? L’annexe peut-elle corriger un oubli dans le bilan ?
++ Non, elle complète mais ne remplace pas une écriture
+~ Oui, si l’oubli est petit
+~ Oui, avec l’accord des associés
+> Une dette certaine doit être au bilan. La mentionner seulement en annexe serait une faute.
+
+= Annexe : Troisième document des comptes, qui complète et commente les deux autres.
+= Information significative : Information qui pourrait changer l’avis d’un lecteur.
+= Tableau des immobilisations : Tableau de l’annexe qui montre les entrées et les sorties de biens durables.
+= État des échéances : Tableau qui classe les créances et les dettes selon leur date de paiement.
+
+!retenir Méthodes, tableaux, engagements, événements. L’annexe répond aux questions que le bilan fait naître.
+
+# Qui lit les comptes, et quand ? | 5
+
+Le 15 avril, les comptes de Colibri sont prêts. Garance voudrait les ranger dans un tiroir. Mais un tiroir ne suffit pas. Il y a une sœur associée, une banque, un greffe et une administration qui attendent. Chacun reçoit sa version.
 
 ## Le calendrier
 
 | Moment | Ce qui se passe |
 | 31 décembre | Fin de l’exercice, inventaire |
-| Printemps | Établissement des comptes et déclaration fiscale |
-| Avant le 30 juin | Assemblée des associés, approbation |
-| Dans le mois qui suit, deux si c’est en ligne | Dépôt au greffe |
+| De janvier à avril | Comptes annuels, déclaration fiscale |
+| Avant le 30 juin | Les associés approuvent les comptes |
+| Dans le mois qui suit, ou deux mois en ligne | Dépôt au greffe |
 
-?! Le capital est de 100 000 €, la réserve légale de 9 400 €. Le bénéfice est de 30 000 € et le report à nouveau est débiteur de 6 000 €. Les associés veulent 20 000 € de dividendes. Est-ce possible ?
+La règle est « dans les **six mois** de la clôture » pour l’approbation. Si l’exercice finit le 30 septembre, la limite est le 31 mars.
+
+## Que devient le bénéfice ?
+
+Garance et Ondine se réunissent. Elles décident du sort des 27 072 €. La loi impose un ordre.
+
+%flux Le partage du bénéfice : Bénéfice de l’exercice > Moins les pertes anciennes > Moins la réserve légale > Plus le report à nouveau positif > Bénéfice distribuable > Dividendes, réserves ou report
+
+La **réserve légale** reçoit **5 %** du bénéfice, jusqu’à ce qu’elle atteigne **10 %** du capital.
+
+- Plafond : 40 000 × 10 % = 4 000 €. Réserve actuelle : 1 100 €.
+- Dotation : 27 072 × 5 % = 1 353,60 €. Le total serait de 2 453,60 €, sous le plafond.
+- Bénéfice distribuable : 27 072 − 1 353,60 = 25 718,40 €.
+- Décision des associées : 10 000 € de dividendes, le reste en réserves.
+
+%ecriture 15 juin N + 1 | Affectation du bénéfice de N
+d 120 Résultat de l’exercice = 27 072
+c 1061 Réserve légale = 1 353,60
+c 1068 Autres réserves = 15 718,40
+c 457 Associés, dividendes à payer = 10 000
+
+Le dividende est d’abord une dette, au compte **457**. Il sera versé quelques semaines plus tard.
+
+!exemple [Une perte à absorber] Bénéfice : 20 000 €. Report à nouveau débiteur : 4 000 €. Base de la réserve légale : 16 000 €. Dotation : 5 % × 16 000 = 800 €, si le plafond n’est pas atteint. Bénéfice distribuable : 15 200 €.
+
+## Le dépôt au greffe
+
+Les sociétés commerciales comme les SARL et les SAS **déposent** leurs comptes au greffe du tribunal de commerce. Tout le monde peut alors les consulter. Un concurrent aussi.
+
+La loi protège les plus petits.
+
+| Catégorie | Ce qui peut rester confidentiel |
+| Micro-entreprise | Tous les comptes |
+| Petite entreprise | Le compte de résultat |
+| Moyenne entreprise | Rien, mais elle peut publier une version plus courte du bilan et de l’annexe |
+
+Il faut le **demander** au moment du dépôt. Certaines sociétés n’y ont pas droit, comme celles qui font partie d’un groupe. Une entreprise individuelle, comme celle de Hugo, n’a pas de comptes à déposer.
+
+## Les seuils
+
+| Catégorie | Total du bilan | Chiffre d’affaires net | Salariés |
+| Micro | 450 000 € | 900 000 € | 10 |
+| Petite | 7,5 millions € | 15 millions € | 50 |
+| Moyenne | 25 millions € | 50 millions € | 250 |
+
+On appartient à une catégorie quand on ne dépasse pas **deux critères sur trois**. Pour changer, il faut franchir la limite deux exercices de suite. À l’examen, les seuils sont fournis. Il faut savoir les **utiliser**.
+
+Colibri : bilan de 159 383 €, chiffre d’affaires de 436 100 €, six salariés. Aucun seuil dépassé. C’est une micro-entreprise au sens comptable.
+
+!attention [Deux sens pour un même mot] Le « micro-entrepreneur » a un régime fiscal et social très simple, réservé aux entreprises individuelles. La « micro-entreprise » du Code de commerce est une catégorie de taille. Une SARL peut être la seconde, jamais le premier.
+
+## Système de base, système abrégé
+
+Le plan comptable propose deux modèles de bilan et de compte de résultat : un modèle **de base**, et un modèle **abrégé** avec moins de lignes, pour les petites structures. Le résultat est le même. Seul le niveau de détail change.
+
+## La plaquette et la liasse
+
+%matrice Chaque lecteur, son document : Les associés et la banque = La plaquette > L’administration fiscale = La liasse > Le greffe et le public = Les comptes déposés > Le dirigeant, chaque mois = Un tableau de bord
+
+- La **plaquette** est un dossier clair, souvent relié. Elle contient les comptes, le détail des postes, des graphiques et un commentaire. Elle porte aussi l’attestation de l’expert-comptable.
+- La **liasse fiscale** est une série de tableaux officiels, numérotés, envoyés par internet à l’administration. Ils reprennent le bilan et le compte de résultat dans des cases précises. Ils servent aussi à passer du résultat comptable au résultat fiscal.
+
+Les deux disent les mêmes chiffres. La première doit se faire **comprendre**, la seconde doit se faire **contrôler**.
+
+!scene « Page 4, je ne comprends rien », dit Ondine. Madame Delorme retourne la feuille et dessine trois rectangles : ce que l’on vend, ce que cela coûte, ce qui reste. « Voilà la page 4. » Le mois suivant, la plaquette de Colibri commençait par trois rectangles.
+
+?! Une société a un capital de 100 000 € et une réserve légale de 9 400 €. Bénéfice : 30 000 €. Report à nouveau débiteur : 6 000 €. Les associés veulent 20 000 € de dividendes. Est-ce possible ? Passez l’écriture.
 > Base de la réserve légale : 30 000 − 6 000 = 24 000 €. 5 % donnent 1 200 €.
 > Le plafond est de 10 000 €. Il manque 600 € : on dote seulement 600 €.
-> Bénéfice distribuable : 24 000 − 600 = 23 400 €. Les 20 000 € sont donc possibles.
-> Il reste 3 400 € en report à nouveau.
+> Bénéfice distribuable : 24 000 − 600 = 23 400 €. Les 20 000 € sont possibles. Il reste 3 400 €.
+> %ecriture 20 juin | Affectation du bénéfice
+> d 120 Résultat de l’exercice = 30 000
+> c 119 Report à nouveau, solde débiteur = 6 000
+> c 1061 Réserve légale = 600
+> c 457 Associés, dividendes à payer = 20 000
+> c 110 Report à nouveau, solde créditeur = 3 400
+> **Règle.** D’abord effacer les pertes, ensuite la réserve légale, enfin les associés.
 
-? Où signale-t-on un crédit-bail en cours ?
-+ Dans l’annexe
-~ Nulle part
-~ À l’actif du bilan
-> Le bien n’est pas à l’actif, mais les loyers restants sont un engagement important.
+? Une petite entreprise ne veut pas que ses concurrents voient ses marges. Que peut-elle demander ?
++ La confidentialité du compte de résultat
+~ La dispense de dépôt
+~ La confidentialité de tous les documents
+> La petite entreprise peut cacher son compte de résultat. Seule la micro-entreprise peut tout garder confidentiel.
 
-= Capitaux propres : Ce qui appartient aux associés : capital, réserves, résultat.
+? Un exercice se termine le 31 mars. Quand faut-il approuver les comptes au plus tard ?
++ Le 30 septembre
+~ Le 30 juin
+~ Le 31 décembre
+> Six mois après la clôture.
+
+= Réserve légale : Part du bénéfice que la loi oblige à garder dans la société.
 = Bénéfice distribuable : Somme maximale que les associés peuvent se partager.
-= Engagement : Promesse qui ne se voit pas dans le bilan, mais qui peut coûter un jour.
+= Report à nouveau : Bénéfice ou perte des années passées, laissé en attente.
+= Plaquette : Dossier clair qui présente les comptes aux associés et à la banque.
+= Liasse fiscale : Tableaux officiels envoyés chaque année à l’administration fiscale.
+= Greffe : Service du tribunal qui reçoit et publie les actes et les comptes des sociétés.
+= Confidentialité des comptes : Droit de certaines entreprises de ne pas rendre leurs comptes publics.
 
-!retenir Des comptes utiles sont justes, clairs et comparables d’une année à l’autre.
+!retenir Approuver dans les six mois, affecter le bénéfice, déposer dans le mois. Une plaquette pour comprendre, une liasse pour contrôler.
 
-# Le métier change | 5
+# La facture devient un fichier | 5
 
-Il y a vingt ans, un assistant passait la moitié de son temps à recopier des factures. Aujourd’hui, le fichier arrive tout seul. Faut-il s’inquiéter ? Plutôt se préparer.
+« Je t’envoie la facture en PDF ! » écrit le nouveau fournisseur de Colibri. Il y a encore peu de temps, Nour aurait imprimé la pièce et l’aurait rangée. Aujourd’hui, elle répond : « Merci, mais il me la faut par la plateforme. » Le métier a changé de papier. En fait, il n’y a plus de papier.
 
-## Le voyage d’une facture électronique
+## Une vraie facture électronique
 
-%flux De votre logiciel à celui du client : Votre logiciel > Votre plateforme agréée > La plateforme du client > Son logiciel > Le statut revient : reçue, refusée ou payée
-
-En même temps, certaines données partent vers l’administration. Elle pourra un jour préparer une partie de la déclaration de TVA. L’entreprise reste responsable de la vérification.
+Un PDF envoyé par courriel est une **image**. Un humain la lit, un logiciel devine. Une facture électronique contient des **données rangées dans des cases** : ici le montant hors taxes, là le taux de TVA, là le SIREN. Le logiciel ne devine plus, il lit.
 
 | Format | Particularité |
 | Factur-X | Un PDF lisible, avec un fichier de données caché dedans |
-| UBL | Un fichier de données, utilisé dans de nombreux pays |
+| UBL | Un fichier de données, très utilisé dans le monde |
 | CII | Un autre fichier de données, conçu pour les échanges internationaux |
 
-## L’intelligence artificielle au bureau
+## Le calendrier
 
-Un outil peut lire une facture, proposer un compte, repérer un doublon ou résumer un contrat. Il peut aussi se tromper avec beaucoup d’assurance.
+| Date | Qui ? | Quoi ? |
+| 1er septembre 2026 | Toutes les entreprises soumises à la TVA | Savoir **recevoir** |
+| 1er septembre 2026 | Grandes entreprises et entreprises intermédiaires | **Émettre** |
+| 1er septembre 2027 | Petites et moyennes entreprises, micro-entreprises | **Émettre** |
 
-%matrice Répartir le travail : Répétitif et simple = L’outil fait, on contrôle par sondage > Répétitif et délicat = L’outil propose, on valide tout > Rare et simple = On fait à la main > Rare et délicat = On réfléchit à deux
+## Le voyage
 
-!attention [Les données des clients] Ne collez jamais une balance ou une fiche de paie dans un outil public. Ces données sont confidentielles. Utilisez un outil choisi par l’entreprise, avec un contrat clair.
+%flux De votre logiciel à celui du client : Votre logiciel > Votre plateforme agréée > La plateforme du client > Son logiciel > Le statut revient : reçue, refusée, payée
 
-## Trois façons de perdre ses données
+La **plateforme agréée** est un service privé, immatriculé par l’État. L’entreprise la choisit librement. Un annuaire public dit où envoyer la facture de chaque client. En chemin, certaines données partent vers l’administration.
 
-- Un disque qui tombe en panne.
-- Un virus qui bloque tous les fichiers et réclame de l’argent.
-- Une personne qui supprime le mauvais dossier.
+Quatre mentions se sont ajoutées sur les factures :
 
-La réponse est la même : des **sauvegardes** séparées, testées, et des droits d’accès limités.
+- le numéro SIREN du client ;
+- la nature de l’opération : biens, services, ou les deux ;
+- l’option pour la TVA sur les débits, si elle existe ;
+- l’adresse de livraison, si elle est différente.
 
-## Une comptabilité plus verte
+## Et les ventes au public ?
 
-Les entreprises comptent aussi leur énergie, leurs déchets et leurs émissions. Le comptable a un avantage : il sait déjà recueillir une donnée, la vérifier et garder la preuve.
+Une cliente achète un cerf-volant 30 € à la boutique. Pas de facture électronique pour elle. Mais Colibri doit transmettre à l’administration un **résumé** de ses ventes aux particuliers et à l’étranger. Cela s’appelle l’**e-reporting**, ou transmission des données. Pour les services, elle transmet aussi les données d’encaissement.
 
-?! Votre outil a classé 200 factures. Comment contrôlez-vous sans tout relire ?
-> D’abord les grosses factures : au-dessus d’un montant choisi, on vérifie tout.
-> Ensuite les nouveaux fournisseurs et les comptes inhabituels.
-> Enfin un tirage au hasard parmi le reste. Si une erreur revient, on élargit le contrôle et on corrige le réglage.
+| Opération | Facture électronique | Transmission des données |
+| Vente à un magasin français | Oui | Déjà fait par la facture |
+| Vente à une famille | Non | Oui |
+| Vente à Vent d’Ouest, à Bruxelles | Non | Oui |
+| Vente à la mairie | Oui, par le portail public prévu pour elle | Non |
 
-? Un collègue veut utiliser un outil d’IA gratuit pour résumer les salaires de l’équipe. Que dites-vous ?
-+ Non, ce sont des données personnelles et confidentielles
+## Les sanctions
+
+- **50 €** par facture non électronique, avec un maximum de 15 000 € par an.
+- **500 €** par transmission de données oubliée, avec le même maximum.
+- **500 €**, puis **1 000 €** tous les trois mois, si l’on ne choisit aucune plateforme pour recevoir, après une mise en demeure.
+
+Une première erreur corrigée à temps n’est en général pas punie. Ces montants viennent de la loi de finances pour 2026. Ils peuvent changer : vérifiez-les avant de conseiller un client.
+
+## Garder les preuves
+
+| Document | Combien de temps ? | Pourquoi ? |
+| Journaux, grand livre, comptes | 10 ans | Code de commerce |
+| Factures et pièces | 10 ans | Code de commerce |
+| Documents utiles au contrôle de l’impôt | 6 ans au moins | Règles fiscales |
+| Fiches de paie, côté employeur | 5 ans | Code du travail |
+
+On garde une facture **sous sa forme d’origine**. Une facture électronique se garde en fichier. L’imprimer puis effacer le fichier ne vaut rien. Une facture papier peut être numérisée, mais il faut respecter des règles strictes, pour prouver que la copie est fidèle.
+
+!attention [Le ticket qui s’efface] Un ticket de caisse imprimé sur papier thermique devient blanc en quelques mois. Numérisez-le dès son arrivée. Sans preuve lisible, la TVA n’est plus déductible.
+
+## Ce que cela change pour Nour
+
+Avant, elle recopiait quarante factures par jour. Maintenant, elles arrivent déjà lues. Elle vérifie le compte, le taux de TVA et l’accord de Malik sur la livraison. Elle a moins de saisie et plus de **contrôle**. Elle repère aussi plus vite les factures en double et les factures de décembre arrivées en janvier.
+
+!exemple [La facture refusée] Un fournisseur facture 30 rouleaux, Malik en a reçu 28. Sur la plateforme, Nour choisit « refusée » et écrit le motif. Le fournisseur voit le message dans la minute. Il envoie une nouvelle facture. L’ancienne reste visible, avec son statut. Personne n’a perdu trois semaines en courriers.
+
+?! Un plombier vous dit : « Je fais mes factures sur un tableur et je les envoie en PDF. J’ai donc déjà la facture électronique. » Que lui répondez-vous ? Donnez-lui trois conseils.
+> Un PDF ordinaire n’est pas une facture électronique au sens de la loi : il ne contient pas de données structurées et ne passe pas par une plateforme agréée.
+> Premier conseil : choisir une plateforme, car il doit déjà pouvoir recevoir des factures depuis le 1er septembre 2026.
+> Deuxième conseil : prendre un logiciel capable d’émettre en Factur-X avant le 1er septembre 2027.
+> Troisième conseil : compléter ses fiches clients, avec le SIREN et l’adresse de livraison.
+> Pour ses clients particuliers, il transmettra les données de ses ventes, sans facture électronique.
+> **Règle.** Structurée et transmise par une plateforme agréée : il faut les deux.
+
+? Quelle facture est électronique au sens de la loi ?
++ Un Factur-X transmis par une plateforme agréée
+~ Un PDF envoyé par courriel
+~ Une photo de la facture papier
+> Il faut des données structurées et le bon canal.
+
+? Combien de temps garde-t-on le grand livre ?
++ 10 ans
+~ 3 ans
+~ 6 ans
+> C’est la durée du Code de commerce. Le délai fiscal est plus court, mais le plus long l’emporte.
+
+= Facture électronique : Facture dans un fichier structuré, transmise par une plateforme agréée.
+= Plateforme agréée : Service immatriculé par l’État pour transmettre les factures électroniques.
+= Factur-X : Facture qui contient à la fois un PDF et un fichier de données.
+= Donnée structurée : Information rangée dans une case qu’un logiciel lit sans deviner.
+= E-reporting : Envoi à l’administration des données de ventes aux particuliers et à l’étranger.
+= Archivage : Conservation organisée des documents, pour les retrouver et les prouver.
+
+!retenir Des données dans des cases, une plateforme agréée, un statut qui revient. Et dix ans de conservation, dans la forme d’origine.
+
+# Déclarer sans papier | 5
+
+Un matin, Colibri reçoit une lettre : « Avis de vérification de comptabilité. » Garance pâlit. Théo, lui, vérifie trois fichiers. « Ils demandent d’abord le FEC. Il est prêt. » Le contrôle a duré quatre jours et s’est terminé par une poignée de main. Tout s’est joué bien avant la lettre.
+
+## Tout passe par internet
+
+| Déclaration | Pour qui ? | Quand ? |
+| TVA | L’administration fiscale | Chaque mois ou selon le régime |
+| Liasse fiscale | L’administration fiscale | Au printemps |
+| Impôt sur les sociétés | L’administration fiscale | Quatre acomptes et un solde |
+| Déclaration sociale nominative | Les organismes sociaux et l’administration fiscale | Chaque mois |
+| Dépôt des comptes | Le greffe | Après l’assemblée |
+
+Il y a deux façons de déclarer.
+
+- **Remplir soi-même** les cases sur le site officiel. On appelle cela l’échange de formulaires.
+- **Envoyer un fichier** depuis le logiciel de comptabilité, par un partenaire habilité. On appelle cela l’échange de données. Un cabinet l’utilise pour ses centaines de clients.
+
+Après l’envoi, on reçoit un **accusé de réception**. On le garde. « J’ai cliqué » n’est pas une preuve, « voici l’accusé » en est une.
+
+## La DSN, une saisie pour tout le monde
+
+Avant, l’employeur remplissait des dizaines de formulaires différents. Aujourd’hui, le logiciel de paie produit **un fichier par mois**. Il sert à la sécurité sociale, à la retraite, à la mutuelle, à l’impôt et à France Travail.
+
+%flux Le chemin d’une donnée de paie : Fiche de paie > Fichier mensuel unique > Contrôle automatique > Distribution aux organismes > Paiement des cotisations
+
+Le contrôle est simple : le total des cotisations du fichier doit être égal aux comptes **431** et **437**. Théo le vérifie chaque mois, avant l’envoi.
+
+## Le fichier des écritures comptables
+
+Toute entreprise qui tient sa comptabilité sur ordinateur doit pouvoir remettre au vérificateur un **fichier des écritures comptables**, le **FEC**. Une ligne pour chaque ligne d’écriture, et **18 informations** dans un ordre imposé.
+
+| Groupe | Informations |
+| Le journal | Code, nom |
+| L’écriture | Numéro, date, libellé |
+| Le compte | Numéro, nom, compte auxiliaire et son nom |
+| La pièce | Référence, date |
+| Les montants | Débit, crédit |
+| Le suivi | Lettrage, date de lettrage, date de validation |
+| Les devises | Montant en devise, code de la devise |
+
+Un exemple, avec quelques colonnes seulement :
+
+| Journal | Numéro | Date | Compte | Libellé | Débit | Crédit |
+| AC | 1204 | 20270112 | 601 | Toiles du Ponant F-118 | 2 000,00 | 0,00 |
+| AC | 1204 | 20270112 | 44566 | Toiles du Ponant F-118 | 400,00 | 0,00 |
+| AC | 1204 | 20270112 | 401 | Toiles du Ponant F-118 | 0,00 | 2 400,00 |
+
+En quelques secondes, l’ordinateur du vérificateur contrôle l’équilibre, la suite des numéros, les dates, les écritures du dimanche, les gros montants ronds de décembre.
+
+Ne pas remettre le fichier, ou remettre un fichier non conforme, coûte **5 000 €**. Si l’impôt corrigé est important, l’amende peut atteindre **10 %** de cette somme.
+
+!attention [Un libellé n’est pas une poubelle] « Divers », « à voir avec Garance », « ??? » : ces mots partiront dans le FEC, tels quels. Un libellé dit qui, quoi et quand. « Toiles du Ponant, spi, janvier » suffit.
+
+## Tester avant d’en avoir besoin
+
+L’administration propose un outil gratuit pour tester la forme du fichier. Théo le lance chaque année, juste après la clôture. Il fait aussi ses propres contrôles :
+
+- les totaux du FEC sont égaux à la balance ;
+- toutes les écritures ont une date de validation ;
+- la numérotation n’a pas de trou ;
+- le résultat est celui de la liasse.
+
+%matrice Qu’est-ce qui attire l’œil ? : Des numéros qui sautent = Une écriture a peut-être été effacée > Beaucoup d’écritures passées en avril sur N = Des corrections à expliquer > Une caisse négative = Des recettes ou des pièces oubliées > Des montants ronds répétés = Des estimations sans justificatif
+
+## Pendant un contrôle
+
+- On répond avec politesse, par écrit quand c’est possible.
+- On donne ce qui est demandé, ni moins, ni plus.
+- On prévient l’expert-comptable le jour même.
+- On garde une copie de tout ce qui est remis.
+
+!exemple [Trois minutes qui valent cher] Un restaurant change de logiciel en juin et perd l’accès à l’ancien. Deux ans plus tard, un contrôle demande le FEC de cette année-là. Impossible de le produire. La leçon : avant de quitter un logiciel, on exporte les écritures et les pièces de toutes les années, et on ouvre les fichiers pour vérifier.
+
+?! Théo compare : cotisations de mars dans la déclaration sociale, 6 720 € ; soldes créditeurs des comptes 431 et 437, 6 950 €. Quelles sont les causes possibles, et par où commencer ?
+> L’écart est de 230 €. On regarde d’abord les fiches de paie du mois : une régularisation, une absence saisie après l’envoi, un taux qui a changé.
+> On vérifie ensuite que le mois précédent est bien soldé : une ancienne différence peut traîner.
+> On contrôle enfin une écriture passée à la main, sans lien avec la paie.
+> Si la déclaration est fausse, on la corrige dans celle du mois suivant. Si la comptabilité est fausse, on passe l’écriture de correction.
+> **Règle.** Une déclaration et un compte doivent dire la même chose. On cherche l’écart avant de payer.
+
+? Combien d’informations contient chaque ligne d’un FEC ?
++ 18
+~ 8
+~ 30
+> L’ordre et le nom de ces 18 colonnes sont fixés par les règles fiscales.
+
+? Quel document prouve qu’une déclaration a été envoyée ?
++ L’accusé de réception
+~ Le brouillon imprimé
+~ Le relevé d’heures
+> Il porte une date et un numéro. On le range avec la déclaration.
+
+= Télédéclaration : Déclaration envoyée par internet.
+= Fichier des écritures comptables : Fichier de toutes les écritures d’une année, remis en cas de contrôle fiscal, aussi appelé FEC.
+= Accusé de réception : Message qui prouve la date et l’arrivée d’un envoi.
+= Vérification de comptabilité : Contrôle fiscal des comptes, dans l’entreprise.
+= Date de validation : Jour où une écriture devient définitive.
+
+!retenir Une donnée, une seule saisie, plusieurs destinataires. Le FEC se prépare toute l’année, un libellé après l’autre.
+
+# Le logiciel et ses gardiens | 5
+
+Lundi, 8 h 10. L’écran de Lila affiche un message en anglais et un compte à rebours. Tous les fichiers sont bloqués. Quelqu’un réclame 4 bitcoins. Théo respire, puis débranche le câble. « On a une copie de vendredi soir ? » Tout dépend de la réponse.
+
+## De la facture au bilan, dans un logiciel
+
+%flux Le chemin d’une écriture : Paramétrer le dossier > Saisir ou importer > Contrôler le brouillard > Valider > Éditer les journaux et la balance > Clôturer
+
+1. **Paramétrer** : exercice, plan de comptes, journaux, taux de TVA, utilisateurs.
+2. **Saisir** ou recevoir les écritures. Elles restent au **brouillard** : on peut encore les corriger.
+3. **Contrôler** : équilibre, pièces, lettrage, rapprochement.
+4. **Valider** : l’écriture reçoit un numéro et une date. Elle ne change plus.
+5. **Éditer** : journal, grand livre, balance, comptes annuels.
+6. **Clôturer** l’exercice, puis rouvrir.
+
+## Ce que la loi exige du logiciel
+
+| Exigence | Ce que cela veut dire |
+| Pas de modification après validation | On corrige par une nouvelle écriture |
+| Une suite sans trou | Chaque écriture a un numéro |
+| Des dates sûres | L’ordre du temps ne peut pas être changé |
+| Une trace | On sait qui a fait quoi, et quand |
+| Une conservation | Les données restent lisibles pendant dix ans |
+
+Une **documentation** explique aussi comment le système fonctionne, qui a quels droits, et comment les données passent d’un logiciel à l’autre.
+
+## Logiciels reliés
+
+Dans une petite entreprise, le logiciel de caisse, celui des commandes et celui de la comptabilité se parlent. Dans une plus grande, un **progiciel de gestion intégré** réunit tout autour d’une seule base de données. La vente saisie au comptoir diminue le stock et crée l’écriture, sans nouvelle saisie.
+
+L’avantage est clair : moins d’erreurs de recopie. Le danger aussi : une erreur de réglage se répète mille fois. Une TVA mal choisie dans la fiche d’un produit fausse toutes ses ventes.
+
+%matrice Installé ou en ligne ? : Logiciel sur l’ordinateur du bureau = On gère soi-même les mises à jour et les copies > Logiciel en ligne = Le fournisseur s’en occupe, il faut lire le contrat > Panne d’internet = Le logiciel en ligne s’arrête > Vol de l’ordinateur = Les données en ligne sont à l’abri
+
+## Trois copies
+
+La règle la plus connue s’appelle **3, 2, 1** :
+
+- **3** exemplaires des données, celui du travail compris ;
+- sur **2** supports différents ;
+- dont **1** dans un autre lieu, non relié au réseau.
+
+Pourquoi non relié ? Parce que le programme pirate qui bloque l’ordinateur bloque aussi le disque branché dessus.
+
+Et une sauvegarde qui n’a jamais été **testée** n’est qu’un espoir. Une fois par trimestre, Théo restaure un vieux dossier pour voir s’il s’ouvre.
+
+## Qui voit quoi ?
+
+| Personne | Factures | Paie | Validation | Virements |
+| Nour | Saisie | Non | Non | Préparation |
+| Théo | Tout | Tout | Oui | Préparation |
+| Lila | Ventes seulement | Non | Non | Non |
+| Garance | Lecture | Lecture | Non | Accord final |
+
+C’est la **séparation des tâches**. Celui qui prépare un virement ne le valide pas. Celui qui crée un fournisseur ne le paie pas seul. La règle protège l’entreprise, et elle protège aussi l’employé honnête de tout soupçon.
+
+Un mot de passe est personnel. Il est long, unique, et complété par un second contrôle sur le téléphone. Quand quelqu’un quitte l’entreprise, on ferme ses accès **le jour même**.
+
+## Des données qui touchent des personnes
+
+Les fiches de paie, les adresses et les comptes bancaires sont des **données personnelles**. Le règlement européen, appelé **RGPD**, demande de n’en garder que le nécessaire, de les protéger, de les effacer quand elles ne servent plus, et de respecter les droits des personnes. En cas de fuite dangereuse pour elles, il faut prévenir la CNIL dans les **72 heures**.
+
+!attention [Le faux changement de compte] « Nous avons changé de banque, voici notre nouvel IBAN. » Le courriel semble venir de Toiles du Ponant. Nour appelle le fournisseur, au numéro **déjà connu**, jamais à celui du message. C’était une fraude. Un appel de deux minutes a sauvé 7 200 €.
+
+!scene Lundi, 11 h 30. La copie de vendredi soir est intacte, sur un disque rangé chez Garance. Un technicien nettoie les postes. Mardi matin, il manque seulement les saisies du samedi : onze factures. Théo n’a rien payé et a porté plainte. Lila demande : « Et sans la copie ? » Personne n’a envie de répondre.
+
+?! Une association garde sa comptabilité sur l’ordinateur du trésorier. La copie est sur une clé USB, branchée en permanence. Le mot de passe est collé sur l’écran. Trouvez quatre risques et proposez une solution pour chacun.
+> Vol ou incendie : l’ordinateur et la clé disparaissent ensemble. Garder une copie dans un autre lieu.
+> Programme pirate : la clé branchée sera bloquée aussi. La débrancher après chaque copie.
+> Mot de passe visible : n’importe qui peut entrer. Le changer, le garder dans un coffre de mots de passe et activer le second contrôle.
+> Une seule personne : si le trésorier est absent, tout s’arrête. Prévoir un second utilisateur, avec ses propres droits.
+> **Règle.** Trois copies, deux supports, un autre lieu. Et jamais tout sur une seule personne.
+
+? Une écriture validée contient une erreur de compte. Que fait-on ?
++ On passe une écriture de correction
+~ On la modifie
+~ On la supprime
+> Après validation, rien ne s’efface. On garde la trace de l’erreur et de sa correction.
+
+? Pourquoi une copie doit-elle rester débranchée du réseau ?
++ Un programme pirate bloquerait tout ce qui est relié
+~ Pour économiser l’électricité
+~ Pour aller plus vite
+> La copie isolée est celle qui sauve l’entreprise le jour de l’attaque.
+
+= Brouillard : Écritures saisies mais pas encore validées, que l’on peut corriger.
+= Validation : Action qui rend une écriture définitive.
+= Progiciel de gestion intégré : Logiciel qui réunit toutes les fonctions d’une entreprise dans une seule base de données.
+= Sauvegarde : Copie des données, gardée à part pour pouvoir les retrouver.
+= Rançongiciel : Programme pirate qui bloque les fichiers et réclame de l’argent.
+= Séparation des tâches : Règle qui confie à des personnes différentes la préparation et l’accord.
+= Donnée personnelle : Information qui permet de reconnaître une personne.
+
+!retenir Brouillard, validation, clôture : de moins en moins de retours en arrière. Trois copies, des droits limités, et un appel avant tout nouveau compte bancaire.
+
+# La machine propose, vous décidez | 5
+
+Un outil a lu les 214 factures du mois en neuf secondes. Il a proposé un compte pour chacune. Théo ouvre la liste : 209 sont justes. Cinq sont fausses, et l’une d’elles vaut 9 000 €. « Cinq sur 214, c’est très bien », dit Lila. « Oui, répond Théo, à condition de trouver lesquelles. »
+
+## Ce que l’outil sait faire
+
+- **Lire** une facture, même mal scannée.
+- **Proposer** un compte, d’après ce que l’on a fait les mois d’avant.
+- **Rapprocher** une ligne de banque et une facture.
+- **Repérer** un doublon ou un montant étrange.
+- **Prévoir** la trésorerie des semaines à venir.
+- **Rédiger** un premier commentaire ou un rappel à un client.
+
+## Ce qu’il ne sait pas
+
+Il ne sait pas que la machine servira six ans. Il ne sait pas que Garance a promis une remise au téléphone. Il ne sait pas qu’une facture de restaurant concerne un anniversaire privé. Il reconnaît des **habitudes**. Il ne comprend pas une **situation**.
+
+| Facture | Compte proposé | Bon compte | Pourquoi l’outil s’est trompé |
+| Machine à broder, 9 000 € | 6063 | 2154 | Ce fournisseur vend d’habitude des aiguilles |
+| Électricité, reçue en janvier | 606 de N + 1 | 606 de N | Il a lu la date de la facture, pas la période |
+| Toile de Gand | 44566 seul | 4452 et 445662 | Il n’a pas vu l’achat européen |
+| Repas du dimanche | 6257 | 455, à rembourser | Dépense privée de la gérante |
+| Avoir de 300 € | Achat de 300 € | 609 ou 601 au crédit | Il n’a pas vu le mot « avoir » |
+
+## Répartir le travail
+
+%matrice Qui fait quoi ? : Répétitif et simple = L’outil fait, on contrôle par sondage > Répétitif et délicat = L’outil propose, on valide tout > Rare et simple = On le fait à la main > Rare et délicat = On réfléchit à deux
+
+## Contrôler sans tout relire
+
+1. Toutes les factures **au-dessus** d’un montant choisi, par exemple 1 000 €.
+2. Tous les **nouveaux** fournisseurs.
+3. Tous les comptes **inhabituels** : classe 2, comptes 67, comptes 455.
+4. Tout ce qui est **près de la clôture**.
+5. Un tirage **au hasard** dans le reste.
+
+Si le hasard révèle une erreur, on élargit le contrôle, puis on corrige le réglage. Une machine apprend mal si personne ne lui dit qu’elle s’est trompée.
+
+## Les règles de prudence
+
+- **Confidentialité.** On ne copie jamais une balance ou une fiche de paie dans un outil public. On utilise un outil choisi par l’entreprise, avec un contrat clair.
+- **Vérification.** Un texte bien écrit peut contenir une règle inventée. On remonte toujours à la source.
+- **Responsabilité.** « C’est l’ordinateur qui l’a dit » n’a jamais convaincu un juge. Celui qui signe répond des comptes.
+- **Transparence.** On dit au client quand un outil a aidé, et comment on a contrôlé.
+
+!attention [La règle qui n’existe pas] Un outil affirme : « Selon l’article 332-9 bis du plan comptable, l’amortissement est facultatif pour les petites entreprises. » Le ton est sûr. L’article n’existe pas. Demandez toujours où trouver le texte, puis ouvrez-le.
+
+## Le nouveau visage du métier
+
+| Moins de… | Plus de… |
+| Saisie | Contrôle |
+| Classement | Explication |
+| Chiffres du passé | Prévisions |
+| Travail seul devant l’écran | Conseil avec le client |
+
+Une autre mission arrive : compter autre chose que des euros. Des entreprises mesurent leur énergie, leurs déchets, leurs émissions. Le comptable a un avantage. Il sait recueillir une donnée, la vérifier et garder la preuve.
+
+!exemple [L’outil qui a vu juste] Un matin, l’outil signale : « Deux factures de 1 284 €, même fournisseur, à six jours d’écart. » Nour allait payer la seconde. C’était un doublon, avec un numéro légèrement différent. La machine voit ce que des yeux fatigués laissent passer. L’humain voit ce que la machine ne peut pas savoir. Il faut les deux.
+
+?! Un outil a classé 200 factures pour un total de 48 000 €. Vingt dépassent 1 000 € et font ensemble 31 000 €. Douze viennent de nouveaux fournisseurs, dont deux au-dessus de 1 000 €. Construisez votre plan de contrôle.
+> Je contrôle les vingt grosses factures : elles font 31 000 € sur 48 000 €, presque les deux tiers du total.
+> J’ajoute les dix nouveaux fournisseurs restants, puis les comptes inhabituels.
+> Il reste environ 170 factures. J’en tire dix-sept au hasard, soit une sur dix.
+> Si je trouve une erreur, je cherche sa cause : un fournisseur, un taux, une période. Je contrôle toutes les factures du même type et je corrige le réglage.
+> Je note ce que j’ai vérifié, avec la date. Cette trace prouve mon travail.
+> **Règle.** Contrôler d’abord ce qui pèse lourd et ce qui est nouveau.
+
+? L’outil propose une réponse et cite un texte de loi. Que faites-vous ?
++ J’ouvre le texte officiel pour vérifier
+~ Je fais confiance, puisqu’il cite sa source
+~ Je demande à l’outil s’il est sûr
+> Une source citée peut être fausse ou inventée. La vérification se fait dans le texte, pas auprès de l’outil.
+
+? Un collègue veut résumer les salaires de l’équipe avec un outil gratuit en ligne. Que lui dites-vous ?
++ Non, ces données sont personnelles et confidentielles
 ~ Oui, si le résumé est court
-~ Oui, si on efface la conversation ensuite
+~ Oui, s’il efface la conversation ensuite
 > Une donnée envoyée échappe à votre contrôle. L’effacer de l’écran ne suffit pas.
 
-= Factur-X : Facture qui contient à la fois un PDF et un fichier de données.
-= Donnée structurée : Information rangée dans des cases qu’un logiciel peut lire sans deviner.
-= Sondage : Contrôle d’une partie choisie des éléments, pas de tous.
+= Intelligence artificielle : Programme qui apprend à partir d’exemples pour proposer une réponse ou une action.
+= Sondage : Contrôle d’une partie choisie des éléments, et non de tous.
+= Automatisation : Fait de confier à un logiciel une tâche répétée.
 
-!retenir L’outil accélère la saisie. Le jugement reste votre métier.
+!retenir La machine lit et propose. Vous vérifiez, vous corrigez, vous expliquez, vous signez.
 
-# Cas corrigé : la Librairie du Port | 6
+# Trois heures sans calculatrice | 6
 
-Voici un exercice complet, de la balance au bilan. Prévoyez une heure. La Librairie du Port est une SARL de Metz. Elle vend des livres. L’exercice finit le 31 décembre N.
+Nour ouvre l’enveloppe. Quatorze pages, trois dossiers, vingt-deux questions. Autour d’elle, des stylos courent déjà. Elle, elle ne bouge pas. Elle lit. Dix minutes plus tard, elle sait par où commencer, combien de temps y passer, et quelle question garder pour la fin. Elle n’a encore rien écrit, et elle a déjà pris de l’avance.
+
+## L’épreuve en bref
+
+| Point | Ce qu’il faut savoir |
+| Durée | **3 heures** |
+| Coefficient | 1, comme toutes les matières |
+| Document autorisé | La **liste des comptes** du plan comptable, sans aucune note |
+| Calculatrice | **Interdite** |
+| Forme | Des dossiers indépendants, avec des documents |
+| On vous demande de | Enregistrer, calculer, justifier, expliquer |
+
+En 2026, trois dossiers se partageaient les 20 points : les opérations courantes, 10,5 points ; l’investissement et le financement, 5 points ; l’inventaire, 4,5 points. La moyenne était de **11,3 sur 20** et près de deux candidats sur trois ont eu la moyenne. C’est l’une des matières les plus réussies du diplôme. Avec un peu de méthode, elle peut compenser une autre note.
+
+## Ce que le jury répète
+
+| Le reproche | Le remède |
+| Une écriture sans explication | Une phrase de règle avant l’écriture |
+| Une écriture qui ne s’équilibre pas | Additionner débit et crédit avant de passer à la suite |
+| Des principes confondus | Savoir définir les dix principes en une ligne chacun |
+| Une réponse qui s’arrête au calcul | Finir par une phrase qui répond à la question |
+| Des dossiers mélangés | Commencer chaque dossier sur une nouvelle copie |
+| Des comptes d’avant 2025 | Vérifier 657, 757, 747, 667, 767 dans la liste |
+
+## La réponse en quatre temps
+
+%flux Une réponse qui gagne tous ses points : La règle > Le calcul posé > L’écriture ou le montant > La phrase de conclusion
+
+!exemple [Copie fragile] « Dotation : 1 425. Débit 6811, crédit 28154. »
+
+!exemple [Copie solide] « L’amortissement répartit le coût d’un bien sur sa durée d’utilisation, à partir de sa mise en service. La découpeuse coûte 19 000 € et servira dix ans, depuis le 1er avril : 19 000 ÷ 10 × 9/12 = 1 425 €. On débite 6811 et on crédite 28154. L’exercice N supporte donc 1 425 €. »
+
+Même montant, deux notes. Si le montant est faux, la seconde copie garde les points de la règle et de la méthode.
+
+## La liste des comptes, une amie discrète
+
+On ne la découvre pas le jour de l’épreuve. Entraînez-vous **toujours** avec elle.
+
+- Elle donne les numéros, pas les règles.
+- Vérifiez un compte rare en dix secondes : 4098, 6225, 4282, 7086.
+- Un compte à trois chiffres suffit souvent, si l’énoncé ne demande pas plus.
+- Écrivez le **numéro et le nom**. Si le numéro est faux, le nom peut sauver le point.
+
+## Le plan de bataille
+
+| Temps | Action |
+| 0 h 00 à 0 h 10 | Lire tout : forme de l’entreprise, dates, taux de TVA, option pour les débits |
+| 0 h 10 à 2 h 40 | Traiter les dossiers, environ sept minutes et demie par point |
+| 2 h 40 à 2 h 55 | Relire : équilibre, dates, unités, conclusions |
+| 2 h 55 à 3 h 00 | Numéroter les copies |
+
+Une question résiste ? Après cinq minutes, laissez un blanc et continuez. Les dossiers sont indépendants. Une erreur au début ne vous condamne pas : le correcteur suit votre raisonnement avec **vos** chiffres, si vous les annoncez clairement.
+
+## Sept questions à poser à l’énoncé
+
+1. Quelle est la date de clôture ?
+2. L’entreprise a-t-elle choisi la TVA sur les débits ?
+3. Le montant est-il hors taxes ou toutes taxes comprises ?
+4. Quelle est la date de **mise en service** ?
+5. Qu’est-ce qui est **déjà** enregistré ?
+6. Y a-t-il une dépréciation ou une provision ancienne ?
+7. Demande-t-on une écriture, un calcul, une définition, ou les trois ?
+
+La cinquième question fait gagner le plus de points. « Seul le prix de vente a été enregistré » : dix mots, trois écritures à passer.
+
+## Six semaines de révision
+
+| Semaine | Modules | Chaque jour, 40 minutes |
+| 1 | Écosystème et méthode | Deux principes définis de mémoire, un journal simple |
+| 2 | Achats, ventes, TVA | Cinq factures sans aide |
+| 3 | Règlements, banque, paie | Un rapprochement ou une paie complète |
+| 4 | Investir et financer | Un coût d’entrée, un tableau d’emprunt |
+| 5 | Inventaire | Trois écritures d’inventaire et leur effet sur le résultat |
+| 6 | Comptes annuels et sujets | Un sujet entier en trois heures, puis sa correction |
+
+?! Voici la question : « Justifiez l’enregistrement des 480 € d’intérêts courus au 31 décembre N, en citant le principe concerné. » Rédigez une réponse complète.
+> **Règle.** Selon le principe d’indépendance des exercices, chaque exercice supporte les charges qui le concernent, même si elles ne sont pas encore payées.
+> **Cas.** L’emprunt de 24 000 € à 4 % a été reçu le 1er juillet N. Au 31 décembre, six mois d’intérêts sont dus : 24 000 × 4 % × 6/12 = 480 €. Ils seront payés en juillet N + 1.
+> **Écriture.** On débite 6611, intérêts des emprunts, et on crédite 1688, intérêts courus, pour 480 €.
+> **Conclusion.** L’exercice N porte ainsi sa part du coût de l’emprunt, et la dette du bilan est complète.
+
+? Un dossier de 5 points résiste depuis trente-cinq minutes. Que faites-vous ?
++ Je note ce que j’ai, je laisse un blanc et je passe au suivant
+~ Je continue jusqu’à trouver
+~ J’efface tout et je recommence
+> À sept minutes et demie par point, le temps prévu est presque écoulé. Des points faciles attendent ailleurs.
+
+!retenir Lire tout, commencer par ce que l’on sait, écrire la règle, poser le calcul, équilibrer, conclure.
+
+# Compter de tête sans se tromper | 6
+
+18 % de 6 500 ? Nour ferme les yeux. « 10 %, 650. 8 %, 520. Total, 1 170. » Lila la regarde comme une magicienne. Il n’y a pas de magie. Les nombres d’un sujet sont choisis pour tomber juste, et quelques chemins suffisent pour les atteindre.
+
+## Les pourcentages
+
+| Calcul | Chemin | Exemple |
+| 20 % | Diviser par 5 | 4 350 ÷ 5 = 870 |
+| 10 % | Déplacer la virgule | 6 480 : 648 |
+| 5,5 % | 5 %, plus un dixième de ces 5 % | 2 000 : 100 + 10 = 110 |
+| 15 % | 10 % plus la moitié | 31 800 : 3 180 + 1 590 = 4 770 |
+| 25 % | Diviser deux fois par 2 | 11 200 : 5 600, puis 2 800 |
+| 2 % | Diviser par 100, doubler | 3 700 : 37, puis 74 |
+| 12,5 % | Diviser par 8 | 9 600 ÷ 8 = 1 200 |
+
+## Du prix toutes taxes au prix hors taxes
+
+À 20 %, le hors taxes représente **cinq sixièmes** du prix. Divisez par 6, vous avez la **TVA**. Multipliez-la par 5, vous avez le **hors taxes**.
+
+- 7 200 ÷ 6 = 1 200 de TVA. 7 200 − 1 200 = 6 000 hors taxes.
+- 1 440 ÷ 6 = 240. Hors taxes : 1 200.
+- 864 ÷ 6 = 144. Hors taxes : 720.
+
+À 10 %, divisez par 11 : 66 ÷ 11 = 6 de TVA, 60 hors taxes.
+
+## Les prorata
+
+Écrivez toujours la **fraction** avant le calcul, puis simplifiez-la.
+
+| Période | Fraction | Simplifiée |
+| Du 1er avril au 31 décembre | 9/12 | 3/4 |
+| Du 1er septembre au 31 décembre | 4/12 | 1/3 |
+| Du 1er novembre au 31 décembre | 2/12 | 1/6 |
+| 60 jours | 60/360 | 1/6 |
+| 45 jours | 45/360 | 1/8 |
+
+10 000 € à 4,5 % pendant quatre mois : 450 € par an, divisés par 3, soit 150 €. Aucun chiffre après la virgule.
+
+Pour compter les mois jusqu’au 31 décembre, un truc : **13 moins le numéro du mois de départ**. Mise en service le 1er avril, mois 4 : 13 − 4 = 9 mois.
+
+## Multiplier et diviser avec malice
+
+- **Par 25** : multiplier par 100, diviser par 4. 36 × 25 = 3 600 ÷ 4 = 900.
+- **Par 50** : multiplier par 100, diviser par 2. 82 × 50 = 4 100.
+- **Par 9** : multiplier par 10, retirer une fois. 145 × 9 = 1 450 − 145 = 1 305.
+- **Diviser par 5** : doubler, diviser par 10. 13 200 ÷ 5 = 26 400 ÷ 10 = 2 640.
+- **Diviser par 8** : trois fois par 2. 12 800 : 6 400, 3 200, 1 600.
+
+Un prix moins 5 % puis moins 2 % ? Faites deux étapes : 2 000 − 100 = 1 900, puis 1 900 − 38 = 1 862. Jamais 7 % d’un coup.
+
+## Poser proprement
+
+Sur le brouillon, une opération par ligne, les unités sous les unités, les virgules sous les virgules. Une addition de dix nombres se fait par groupes : repérez ceux qui font un compte rond.
+
+12 400 + 3 150 + 7 600 + 850 : prenez 12 400 + 7 600 = 20 000, puis 3 150 + 850 = 4 000. Total : 24 000.
+
+## Trois contrôles rapides
+
+%flux Avant d’écrire le résultat : L’ordre de grandeur est-il possible ? > Le calcul inverse retombe-t-il juste ? > Le signe est-il logique ?
+
+- **L’ordre de grandeur.** Une dotation annuelle de 19 000 € pour une machine de 19 000 € amortie sur dix ans : impossible.
+- **L’inverse.** 22 500 + 17 500 = 40 000 : la valeur nette et les amortissements redonnent le coût.
+- **Le signe.** Une charge constatée d’avance améliore le résultat. Si le vôtre baisse, cherchez.
+
+Un écart entre débit et crédit parle aussi. Divisible par 2 ? Une somme est peut-être du mauvais côté. Divisible par 9 ? Deux chiffres sont peut-être inversés. Égal à un nombre de l’énoncé ? Une ligne manque.
+
+!exemple [L’écart qui parle] Débits : 14 580. Crédits : 14 040. Écart : 540, divisible par 9. En relisant, Nour trouve : elle a écrit 1 260 au lieu de 1 800, le montant de la ligne du dessous. La différence est bien de 540, mais ce n’est pas une inversion. L’indice donne une piste, pas une preuve.
+
+?! Sans calculatrice, et en moins de six minutes : a) TVA et hors taxes de 5 400 € toutes taxes à 20 % ; b) 24 000 € à 3 % pendant 5 mois ; c) annuité et première dotation d’un bien de 28 800 € sur six ans, mis en service le 1er août ; d) coût moyen de 200 pièces à 14 € et 300 à 19 € ; e) 4,5 % de 8 000 €.
+> a) 5 400 ÷ 6 = 900 € de TVA, 4 500 € hors taxes.
+> b) 24 000 × 3 % = 720 € par an, 60 € par mois. Cinq mois : 300 €.
+> c) 28 800 ÷ 6 = 4 800 €. Du 1er août : 13 − 8 = 5 mois. 4 800 × 5/12 = 400 × 5 = 2 000 €.
+> d) 2 800 + 5 700 = 8 500 €. 8 500 ÷ 500 = 17 €.
+> e) 4 % : 320. 0,5 % : 40. Total : 360 €.
+> **Règle.** Chercher d’abord la valeur d’un an, d’un mois ou d’une pièce, puis multiplier.
+
+? Un bien est mis en service le 1er octobre. Combien de mois jusqu’au 31 décembre ?
++ 3
+~ 2
+~ 4
+> 13 − 10 = 3 : octobre, novembre, décembre.
+
+? Une facture de 3 000 € toutes taxes au taux de 20 % contient combien de TVA ?
++ 500 €
+~ 600 €
+~ 400 €
+> 3 000 ÷ 6 = 500. Prendre 20 % de 3 000 est l’erreur la plus fréquente.
+
+!retenir Diviser par 6 pour trouver la TVA. 13 moins le mois pour compter les mois. Et toujours vérifier par le calcul inverse.
+
+# Dix-huit cas pour s’entraîner | 6
+
+Dix-huit petites histoires, sans lien entre elles. Comptez huit à douze minutes par cas, stylo en main. Sauf indication, la TVA est de 20 % et l’exercice finit le 31 décembre N. Écrivez une réponse complète avant d’ouvrir la correction.
+
+## Le cadre et la méthode
+
+?! **Cas 1. Quatre textes sur une table.** Classez du plus fort au plus faible : une instruction de l’administration, le Code de commerce, une directive européenne, le plan comptable général. Le plan comptable peut-il contredire le Code de commerce ?
+> **Ordre.** Directive européenne, Code de commerce, plan comptable général, instruction de l’administration.
+> **Règle.** Un texte ne peut pas contredire celui qui est au-dessus de lui.
+> **Conclusion.** Non. Le plan comptable est un règlement de l’Autorité des normes comptables, homologué par arrêté. Il précise la loi, il ne la change pas.
+
+?! **Cas 2. Trois phrases, trois principes.** Nommez le principe : a) « Nous gardons le coût moyen pondéré cette année encore. » b) « Nous montrons la dette envers la banque et l’argent en caisse, sur deux lignes. » c) « Le terrain vaut le double, mais nous le laissons à son prix d’achat. »
+> a) **Permanence des méthodes** : les comptes doivent pouvoir se comparer d’une année à l’autre.
+> b) **Non-compensation** : on ne soustrait pas une dette d’un actif.
+> c) **Coût historique** et **prudence** : un gain possible n’est pas inscrit tant que la vente n’a pas eu lieu.
+
+?! **Cas 3. L’ami expert-comptable.** Un expert-comptable apprend, dans le dossier d’un client, que celui-ci va vendre son entreprise. Il en parle à un ami, intéressé par l’achat. Il pense rendre service aux deux. Qu’en dites-vous ?
+> **Règle.** L’expert-comptable est tenu au secret professionnel pour tout ce qu’il apprend dans sa mission.
+> **Cas.** L’information vient du dossier, et le client n’a pas donné son accord. La bonne intention ne change rien.
+> **Conclusion.** Il commet une faute grave, avec un risque de sanction pénale et disciplinaire. Il devait demander l’accord écrit du client, ou se taire.
+
+## Les achats, les ventes, la TVA
+
+?! **Cas 4. Deux remises et un port.** Une librairie achète des carnets : 1 500 € bruts, remise de 10 %, puis remise de 2 %, port de 27 €. Enregistrez la facture.
+> 1 500 − 150 = 1 350. Puis 1 350 − 27 = 1 323 €. Le port ramène le total hors taxes à 1 350 €. TVA : 270 €. Total : 1 620 €.
+> %ecriture 6 mars | Facture d’achat de carnets
+> d 607 Achats de marchandises = 1 323
+> d 624 Transports de biens = 27
+> d 44566 TVA déductible sur autres biens et services = 270
+> c 401 Fournisseurs = 1 620
+> **À noter.** Les deux remises se suivent, elles ne s’additionnent pas.
+
+?! **Cas 5. Le client revient.** Un magasin a vendu 40 lampes à 25 € hors taxes, avec 5 % de remise. Le client en rend 4, abîmées. Enregistrez l’avoir.
+> Prix net d’une lampe : 25 − 1,25 = 23,75 €. Quatre lampes : 95 €. TVA : 19 €. Total : 114 €.
+> %ecriture 12 avril | Avoir pour quatre lampes rendues
+> d 707 Ventes de marchandises = 95
+> d 44571 TVA collectée = 19
+> c 411 Clients = 114
+> **À noter.** La remise d’origine s’applique aussi au retour.
+
+?! **Cas 6. Du cuir de Florence.** Un maroquinier français reçoit du cuir de Florence pour 2 600 €, facture sans TVA. Enregistrez. L’effet sur la TVA à payer ?
+> %ecriture 3 mai | Cuir reçu d’Italie, acquisition intracommunautaire
+> d 601 Achats de matières premières = 2 600
+> d 445662 TVA déductible intracommunautaire = 520
+> c 401 Fournisseurs = 2 600
+> c 4452 TVA due intracommunautaire = 520
+> **Conclusion.** Il doit 520 € et déduit 520 €. L’effet est nul, mais les deux lignes sont obligatoires.
+
+?! **Cas 7. La TVA de juin.** Soldes au 30 juin : 44571, 9 400 C ; 4452, 520 C ; 44566, 5 100 D ; 445662, 520 D ; 44562, 6 000 D. Aucun crédit ancien. Que se passe-t-il ?
+> TVA due : 9 400 + 520 = 9 920 €. TVA déductible : 5 100 + 520 + 6 000 = 11 620 €. La déductible dépasse de 1 700 € : c’est un crédit.
+> %ecriture 30 juin | Déclaration de TVA de juin
+> d 44571 TVA collectée = 9 400
+> d 4452 TVA due intracommunautaire = 520
+> d 44567 Crédit de TVA à reporter = 1 700
+> c 44566 TVA déductible sur autres biens et services = 5 100
+> c 445662 TVA déductible intracommunautaire = 520
+> c 44562 TVA déductible sur immobilisations = 6 000
+> **Conclusion.** Rien à payer en juillet. Les 1 700 € diminueront la prochaine déclaration.
+
+## Les règlements et la paie
+
+?! **Cas 8. Payé plus vite.** Un fournisseur attend 2 400 €. L’entreprise paie tout de suite et obtient un escompte de 2 %, avec un avoir. Passez l’écriture de règlement.
+> Escompte : 48 € toutes taxes, soit 40 € hors taxes et 8 € de TVA. Payé : 2 352 €.
+> %ecriture 9 juin | Règlement avec escompte de 2 %
+> d 401 Fournisseurs = 2 400
+> c 512 Banques = 2 352
+> c 765 Escomptes obtenus = 40
+> c 44566 TVA déductible sur autres biens et services = 8
+
+?! **Cas 9. Un effet escompté.** Une lettre de change de 9 000 €, à échéance de 40 jours, est remise à l’escompte à 6 %. Commission : 12 € hors taxes. Combien reçoit-on ? Passez l’écriture de l’avis de crédit.
+> Intérêts : 540 € par an. 40 jours sur 360, c’est un neuvième : 60 €. Commission toutes taxes : 14,40 €. Reçu : 8 925,60 €.
+> %ecriture 5 juillet | Avis de crédit, effet escompté
+> d 512 Banques = 8 925,60
+> d 6616 Intérêts bancaires et sur opérations de financement = 60
+> d 6275 Frais sur effets = 12
+> d 44566 TVA déductible sur autres biens et services = 2,40
+> c 5114 Effets à l’escompte = 9 000
+
+?! **Cas 10. Le chèque oublié.** Au 31 mai, le compte 512 est débiteur de 3 480 €. Le relevé montre 3 905 € au crédit. Un chèque de 610 € n’est pas encore débité. Un virement d’un client, 200 €, et des frais de 18 € toutes taxes ne sont pas dans les comptes. Une remise de chèques n’est pas encore au relevé. Combien vaut-elle ?
+> Compte de l’entreprise corrigé : 3 480 + 200 − 18 = 3 662 €.
+> Relevé corrigé : 3 905 − 610 + remise = 3 662 €. Remise : 3 662 − 3 295 = 367 €.
+> %ecriture 31 mai | Virement du client
+> d 512 Banques = 200
+> c 411 Clients = 200
+> %ecriture 31 mai | Frais bancaires
+> d 627 Services bancaires et assimilés = 15
+> d 44566 TVA déductible sur autres biens et services = 3
+> c 512 Banques = 18
+
+?! **Cas 11. Une fiche de paie.** Brut : 2 500 €. Cotisations du salarié : 550 €. Prélèvement à la source : 70 €. Acompte déjà versé : 300 €. Cotisations de l’employeur : 850 €. Passez les écritures et donnez le coût total. Toutes les cotisations vont au 431.
+> Net à payer : 2 500 − 550 − 70 − 300 = 1 580 €.
+> %ecriture 30 juin | Bulletin de paie
+> d 641 Rémunérations du personnel = 2 500
+> c 431 Sécurité sociale = 550
+> c 4421 Prélèvement à la source, impôt sur le revenu = 70
+> c 425 Personnel, avances et acomptes = 300
+> c 421 Personnel, rémunérations dues = 1 580
+> %ecriture 30 juin | Cotisations de l’employeur
+> d 645 Cotisations de sécurité sociale et de prévoyance = 850
+> c 431 Sécurité sociale = 850
+> **Conclusion.** Coût total : 2 500 + 850 = 3 350 €.
+
+## Investir et financer
+
+?! **Cas 12. Le four du traiteur.** Four : 18 000 €. Transport : 700 €. Installation : 1 300 €. Contrat d’entretien d’un an : 600 €. Farine offerte pour les essais, valeur 40 €. Enregistrez la facture.
+> Coût du four : 18 000 + 700 + 1 300 = 20 000 €. L’entretien est une charge. La farine offerte n’est pas facturée.
+> %ecriture 2 septembre | Four et contrat d’entretien
+> d 2154 Matériel industriel = 20 000
+> d 6156 Maintenance = 600
+> d 44562 TVA déductible sur immobilisations = 4 000
+> d 44566 TVA déductible sur autres biens et services = 120
+> c 404 Fournisseurs d’immobilisations = 24 720
+
+?! **Cas 13. Une aide pour le four.** Le même four sert depuis le 1er octobre, pendant dix ans. La région a accordé 6 000 €. Passez les écritures du 31 décembre et donnez la valeur nette du four.
+> Amortissement : 20 000 ÷ 10 × 3/12 = 500 €. Subvention : 6 000 ÷ 10 × 3/12 = 150 €.
+> %ecriture 31 décembre N | Amortissement du four
+> d 6811 Dotations aux amortissements sur immobilisations = 500
+> c 28154 Amortissements du matériel industriel = 500
+> %ecriture 31 décembre N | Part de la subvention
+> d 139 Subventions d’investissement inscrites au compte de résultat = 150
+> c 747 Quote-part des subventions d’investissement virée au résultat = 150
+> **Conclusion.** Valeur nette : 19 500 €. L’aide ne diminue pas le coût du four, elle figure à part.
+
+?! **Cas 14. L’emprunt à annuités constantes.** Emprunt de 30 000 € à 4 %, annuité constante de 6 739 €, premier paiement le 31 décembre N. Construisez les deux premières lignes et passez l’écriture de N.
+> N : intérêts 1 200 €, capital 6 739 − 1 200 = 5 539 €, reste 24 461 €.
+> N + 1 : intérêts 24 461 × 4 % = 978,44 €, capital 5 760,56 €, reste 18 700,44 €.
+> %ecriture 31 décembre N | Première annuité
+> d 164 Emprunts auprès des établissements de crédit = 5 539
+> d 6611 Intérêts des emprunts et dettes = 1 200
+> c 512 Banques = 6 739
+> **À noter.** L’annuité ne change pas. Les intérêts baissent, le capital remboursé monte.
+
+## L’inventaire et les comptes
+
+?! **Cas 15. Trois clients.** Au 31 décembre N, tous les montants sont toutes taxes comprises. Nord doit 2 400 €, perte probable 30 %, aucune dépréciation. Sud doit encore 1 200 €, perte probable 20 %, dépréciation existante 350 €. Est, 960 €, est perdu ; dépréciation existante 500 €. Passez les écritures.
+> Nord : 2 000 × 30 % = 600 €, à créer. Sud : 1 000 × 20 % = 200 € ; on reprend 150 €. Est : perte de 800 €, TVA de 160 €, reprise de 500 €.
+> %ecriture 31 décembre N | Nord devient douteux
+> d 416 Clients douteux ou litigieux = 2 400
+> c 411 Clients = 2 400
+> %ecriture 31 décembre N | Dépréciation de Nord
+> d 6817 Dotations aux dépréciations des actifs circulants = 600
+> c 491 Dépréciations des comptes de clients = 600
+> %ecriture 31 décembre N | Est, créance perdue
+> d 654 Pertes sur créances irrécouvrables = 800
+> d 44571 TVA collectée = 160
+> c 416 Clients douteux ou litigieux = 960
+> %ecriture 31 décembre N | Reprises, Sud 150 et Est 500
+> d 491 Dépréciations des comptes de clients = 650
+> c 7817 Reprises sur dépréciations des actifs circulants = 650
+
+?! **Cas 16. Quatre factures à cheval.** Donnez le compte et le montant : a) loyer de 1 800 € payé le 1er novembre pour trois mois ; b) facture de nettoyage de décembre, 240 € hors taxes, attendue en janvier ; c) formation vendue 900 € hors taxes, facturée le 15 décembre, donnée le 20 janvier ; d) livraison du 30 décembre, 500 € hors taxes, pas encore facturée.
+> a) Un mois sur trois à reporter : 486 pour 600 €, crédit 613.
+> b) 408 pour 288 €, avec 615 pour 240 € et 44586 pour 48 €.
+> c) 487 pour 900 €, débit 706.
+> d) 4181 pour 600 €, avec 707 pour 500 € et 44587 pour 100 €.
+> **À noter.** Facturé mais pas livré : hors taxes seulement. Livré mais pas facturé : avec la taxe en attente.
+
+?! **Cas 17. La perceuse vendue.** Une perceuse achetée 9 000 € le 1er janvier N − 2, amortie sur cinq ans, est vendue 4 500 € hors taxes le 1er juillet N. Rien n’est enregistré. Passez les écritures. L’entreprise a-t-elle gagné de l’argent ?
+> Annuité : 1 800 €. Cumul fin N − 1 : 3 600 €. En N, six mois : 900 €. Total : 4 500 €. Valeur nette : 4 500 €.
+> %ecriture 1er juillet N | Vente de la perceuse
+> d 462 Créances sur cessions d’immobilisations = 5 400
+> c 757 Produits des cessions d’immobilisations = 4 500
+> c 44571 TVA collectée = 900
+> %ecriture 31 décembre N | Amortissement complémentaire
+> d 6811 Dotations aux amortissements sur immobilisations = 900
+> c 28154 Amortissements du matériel industriel = 900
+> %ecriture 31 décembre N | Sortie de la perceuse
+> d 28154 Amortissements du matériel industriel = 4 500
+> d 657 Valeurs comptables des immobilisations cédées = 4 500
+> c 2154 Matériel industriel = 9 000
+> **Conclusion.** Ni gain, ni perte : le prix est égal à la valeur nette. La vente a tout de même apporté de la trésorerie.
+
+?! **Cas 18. Résultat ou trésorerie ?** Dites l’effet sur le résultat et sur la banque : a) dotation aux amortissements de 2 000 € ; b) remboursement de 5 000 € du capital d’un emprunt ; c) provision de 1 500 € ; d) apport de 10 000 € d’un associé ; e) vente à crédit de 3 000 € hors taxes, encaissement en février.
+> a) Résultat − 2 000. Banque : rien.
+> b) Résultat : rien. Banque − 5 000.
+> c) Résultat − 1 500. Banque : rien.
+> d) Résultat : rien. Banque + 10 000.
+> e) Résultat + 3 000. Banque : rien cette année.
+> **Règle.** Un produit n’est pas un encaissement, une charge n’est pas un paiement.
+
+!retenir Refaites dans une semaine les cas que vous avez manqués. Les autres, dans un mois.
+
+# Échauffement : la Librairie du Port | 6
+
+Voici une petite entreprise complète, de la balance au bilan. Prévoyez une heure et quart. C’est plus court qu’un vrai sujet, mais aucune étape ne manque.
+
+!scene [Le contexte] La **Librairie du Port** est une SARL de Metz. Elle vend des livres, taxés à 5,5 %, et quelques jeux, taxés à 20 %. L’exercice finit le 31 décembre N.
 
 ## La balance avant inventaire
 
@@ -24598,7 +31161,7 @@ Voici un exercice complet, de la balance au bilan. Prévoyez une heure. La Libra
 | 606 Achats non stockés | 3 200 | |
 | 607 Achats de marchandises | 172 000 | |
 | 613 Locations | 18 000 | |
-| 616 Primes d’assurances | 2 400 | |
+| 616 Primes d’assurance | 2 400 | |
 | 641 Rémunérations du personnel | 42 000 | |
 | 645 Cotisations sociales | 14 000 | |
 | 6611 Intérêts des emprunts | 800 | |
@@ -24607,93 +31170,558 @@ Voici un exercice complet, de la balance au bilan. Prévoyez une heure. La Libra
 
 ## Les informations d’inventaire
 
-1. Le matériel informatique s’amortit en 3 ans, le mobilier en 10 ans. Les deux ont servi toute l’année.
+1. Le matériel informatique s’amortit en trois ans, le mobilier en dix ans. Les deux ont servi toute l’année.
 2. Le stock compté au 31 décembre vaut 28 000 €.
-3. Une école doit 1 200 € toutes taxes comprises, au taux de 20 %. On pense perdre la moitié.
+3. Une école de jeux doit 1 200 € toutes taxes comprises, au taux de 20 %. On pense perdre la moitié.
 4. L’assurance de 2 400 € a été payée le 1er juillet pour douze mois.
-5. Des livres sont arrivés le 30 décembre sans facture : 2 000 € hors taxes, TVA à 5,5 %.
+5. Des livres sont arrivés le 30 décembre sans facture : 2 000 € hors taxes, TVA à 5,5 %. Ils sont dans le stock compté.
 6. L’emprunt porte intérêt à 4 %. Le dernier paiement date du 1er octobre.
-7. L’impôt sur les sociétés est de 1 959 €.
+7. L’impôt sur les bénéfices est de 1 959 €.
 
-!scene [À vous] Posez les écritures sur une feuille avant de lire la suite. Une erreur trouvée seul vaut dix corrigés lus.
+?! **1.** Passez les écritures d’amortissement et de stock.
+> 6 000 ÷ 3 = 2 000 €. 20 000 ÷ 10 = 2 000 €.
+> %ecriture 31 décembre N | Dotations aux amortissements
+> d 6811 Dotations aux amortissements sur immobilisations = 4 000
+> c 28183 Amortissements du matériel informatique = 2 000
+> c 28184 Amortissements du mobilier = 2 000
+> %ecriture 31 décembre N | Annulation du stock initial
+> d 6037 Variation des stocks de marchandises = 25 000
+> c 37 Stocks de marchandises = 25 000
+> %ecriture 31 décembre N | Stock final
+> d 37 Stocks de marchandises = 28 000
+> c 6037 Variation des stocks de marchandises = 28 000
 
-## Les écritures
+?! **2.** Passez les autres écritures d’inventaire.
+> Créance : 1 200 ÷ 1,2 = 1 000, puis 50 % : 500 €. Assurance : 2 400 × 6/12 = 1 200 €. Livres : TVA de 110 €. Intérêts : 24 000 × 4 % × 3/12 = 240 €.
+> %ecriture 31 décembre N | L’école devient un client douteux
+> d 416 Clients douteux ou litigieux = 1 200
+> c 411 Clients = 1 200
+> %ecriture 31 décembre N | Dépréciation de la créance
+> d 6817 Dotations aux dépréciations des actifs circulants = 500
+> c 491 Dépréciations des comptes de clients = 500
+> %ecriture 31 décembre N | Assurance, six mois
+> d 486 Charges constatées d’avance = 1 200
+> c 616 Primes d’assurance = 1 200
+> %ecriture 31 décembre N | Livres reçus, facture à recevoir
+> d 607 Achats de marchandises = 2 000
+> d 44586 TVA sur factures non parvenues = 110
+> c 408 Fournisseurs, factures non parvenues = 2 110
+> %ecriture 31 décembre N | Intérêts courus
+> d 6611 Intérêts des emprunts et dettes = 240
+> c 1688 Intérêts courus = 240
+> %ecriture 31 décembre N | Impôt sur les bénéfices
+> d 695 Impôts sur les bénéfices = 1 959
+> c 444 État, impôts sur les bénéfices = 1 959
 
-| N° | Débit | Crédit | Montant |
-| 1 | 6811 Dotations | 28183 | 2 000 |
-| 1 | 6811 Dotations | 28184 | 2 000 |
-| 2 | 6037 Variation de stock | 37 | 25 000 |
-| 2 | 37 Stocks | 6037 | 28 000 |
-| 3 | 416 Clients douteux | 411 | 1 200 |
-| 3 | 6817 Dotations | 491 | 500 |
-| 4 | 486 Charges constatées d’avance | 616 | 1 200 |
-| 5 | 607 pour 2 000 et 44586 pour 110 | 408 | 2 110 |
-| 6 | 6611 Intérêts | 1688 | 240 |
-| 7 | 695 Impôts sur les bénéfices | 444 | 1 959 |
+?! **3.** Établissez le compte de résultat.
+> Ventes : 268 000 €.
+> Achats : 172 000 + 2 000 = 174 000 €. Variation de stock : 25 000 − 28 000 = − 3 000 €.
+> Autres achats et charges externes : 3 200 + 18 000 + 1 200 = 22 400 €.
+> Personnel : 56 000 €. Dotations : 4 000 + 500 = 4 500 €.
+> Résultat d’exploitation : 268 000 − 174 000 + 3 000 − 22 400 − 56 000 − 4 500 = **14 100 €**.
+> Résultat financier : − (800 + 240) = − 1 040 €. Résultat courant : 13 060 €.
+> Impôt : 1 959 €. **Bénéfice : 11 101 €.**
 
-Quelques calculs, pour vérifier. Créance : 1 200 ÷ 1,20 = 1 000, puis 50 % : 500 €. Assurance : 2 400 × 6/12 = 1 200 €. Intérêts : 24 000 × 4 % × 3/12 = 240 €.
+?! **4.** Établissez le bilan.
+> **Actif net.** Immobilisations 26 000 − 10 000 = 16 000. Stocks 28 000. Clients 9 600 − 500 = 9 100. TVA en attente 110. Banque 39 500. Charges constatées d’avance 1 200. Total : **93 910 €**.
+> **Passif.** Capital 30 000. Réserve légale 3 000. Résultat 11 101. Emprunt et intérêts courus 24 240. Fournisseurs 18 000 + 2 110 = 20 110. Dettes fiscales et sociales 1 100 + 2 400 + 1 959 = 5 459. Total : **93 910 €**.
+> Les deux totaux sont égaux et le bénéfice est le même dans les deux documents.
 
-## Le compte de résultat
-
-| Ligne | Calcul | Montant |
-| Ventes de marchandises | | 268 000 |
-| Achats de marchandises | 172 000 + 2 000 | − 174 000 |
-| Variation de stock | 25 000 − 28 000 | + 3 000 |
-| Autres achats et charges externes | 3 200 + 18 000 + 1 200 | − 22 400 |
-| Salaires et charges sociales | 42 000 + 14 000 | − 56 000 |
-| Dotations | 4 000 + 500 | − 4 500 |
-| **Résultat d’exploitation** | | 14 100 |
-| Intérêts | 800 + 240 | − 1 040 |
-| **Résultat courant avant impôt** | | 13 060 |
-| Impôt sur les bénéfices | | − 1 959 |
-| **Résultat net** | | 11 101 |
-
-## Le bilan
-
-| Actif | Brut | Amortissements et dépréciations | Net |
-| Immobilisations | 26 000 | 10 000 | 16 000 |
-| Stocks | 28 000 | | 28 000 |
-| Clients | 9 600 | 500 | 9 100 |
-| Autres créances, TVA | 110 | | 110 |
-| Banque | 39 500 | | 39 500 |
-| Charges constatées d’avance | 1 200 | | 1 200 |
-| **Total** | 104 410 | 10 500 | 93 910 |
-
-| Passif | Montant |
-| Capital | 30 000 |
-| Réserve légale | 3 000 |
-| Résultat | 11 101 |
-| Emprunts et intérêts courus | 24 240 |
-| Fournisseurs et factures non parvenues | 20 110 |
-| Dettes fiscales et sociales | 5 459 |
-| **Total** | 93 910 |
-
-Les dettes fiscales et sociales réunissent la TVA (1 100 €), la sécurité sociale (2 400 €) et l’impôt (1 959 €).
-
-## Commenter comme le demande le jury
-
-Un bon commentaire tient en quatre phrases. Exemple : « La librairie dégage un bénéfice de 11 101 €, soit environ 4 % de ses ventes. Son activité courante est rentable, avec 14 100 € de résultat d’exploitation. Les stocks progressent de 3 000 € : il faut vérifier qu’ils se vendent bien. La trésorerie est confortable, mais une créance montre un premier risque de non-paiement. »
-
-?! Les associés veulent partager le bénéfice. Faut-il doter la réserve légale ?
-> Non. Elle est de 3 000 €, soit 10 % du capital de 30 000 €. Le plafond est atteint.
-> Tout le bénéfice peut donc être distribué ou gardé, soit 11 101 €.
-
-? Dans ce cas, pourquoi le stock final est-il au débit du compte 37 ?
-+ Parce que c’est un actif qui entre au bilan
-~ Parce que c’est une charge
-~ Parce que c’est une dette
-> Un actif augmente au débit. La contrepartie, au crédit du 6037, réduit la charge d’achats.
+?! **5.** Commentez la situation en quatre phrases. La réserve légale doit-elle recevoir quelque chose ?
+> La librairie dégage un bénéfice de 11 101 €, soit environ 4 % de ses ventes. Son activité courante est rentable, avec 14 100 € de résultat d’exploitation. Les stocks progressent de 3 000 € : il faut vérifier qu’ils se vendent bien. La trésorerie est confortable, mais une créance montre un premier risque de non-paiement.
+> La réserve légale est de 3 000 €, soit 10 % du capital de 30 000 €. Le plafond est atteint : aucune dotation. Les associés peuvent distribuer ou garder tout le bénéfice.
 
 = Balance après inventaire : Balance qui contient aussi les écritures de fin d’année.
-= Résultat courant avant impôt : Résultat d’exploitation plus résultat financier.
 
-!retenir Le résultat du compte de résultat et celui du bilan sont le même nombre : 11 101 €. C’est votre preuve finale.
+!retenir Le résultat du compte de résultat et celui du bilan sont le même nombre. C’est votre preuve finale.
 
-# Vingt erreurs à ne plus faire | 6
+# Sujet complet : le Comptoir d’Odette | 6
 
-Cette liste vient des pièges les plus classiques de la matière. Lisez-la la veille de l’épreuve. Cochez celles qui vous sont déjà arrivées. Personne ne regarde.
+Trois heures, une vraie table, le téléphone dans une autre pièce, et la seule liste des comptes. Le barème est sur 20. Lisez tout le sujet avant d’écrire la première ligne.
 
-## Les factures et la TVA
+!scene [Le contexte] À Rouen, le **Comptoir d’Odette** vend des boutons, des rubans et des tissus depuis 1987. C’est une SARL au capital de 20 000 €, dirigée par Odette Varin. Elle donne aussi des stages de couture. La TVA est de 20 %, déclarée chaque mois. L’exercice suit l’année civile.
+
+## Dossier 1 : les opérations de novembre (10 points)
+
+**Document 1, extrait des pièces du mois.**
+
+| Date | Pièce | Détail |
+| 3 novembre | Facture de Rubans du Nord | Mercerie 4 000 € bruts, remise de 10 %, port de 100 €, hors taxes |
+| 10 novembre | Facture de Bottoni Rossi, à Milan | Boutons, 1 500 €, facture sans TVA |
+| 14 novembre | Facture n° 812 à l’atelier Aux Petits Plis | Tissus 2 000 €, remise de 5 %, port facturé 50 €, hors taxes |
+| 18 novembre | Avoir n° A-14 à Aux Petits Plis | Retour de tissus, 200 € au prix du catalogue |
+| 20 novembre | Stage de couture | Virement de 720 € toutes taxes, stage donné le jour même |
+| 22 novembre | Virement à Rubans du Nord | Escompte de 1 % accordé sur le total de la facture, avoir reçu |
+| 25 novembre | Lettre de change | Acceptée par Aux Petits Plis pour tout ce qu’il doit, au 31 janvier |
+
+**Document 2, livre de paie de novembre.** Salaires bruts : 5 200 €. Cotisations salariales : Sécurité sociale 880 €, autres organismes 264 €. Prélèvement à la source : 96 €. Cotisations de l’employeur : Sécurité sociale 1 400 €, autres organismes 420 €.
+
+**Document 3, comptes de TVA au 30 novembre.** 44571 : 6 840 € au crédit. 4452 : 300 € au crédit. 44566 : 2 310 € au débit. 445662 : 300 € au débit. 44567, crédit d’octobre : 150 € au débit.
+
+**Document 4, la banque.** Le compte 512 est débiteur de 6 215 €. Le relevé montre un solde créditeur de 7 888,60 €. En pointant, on trouve : un chèque n° 208 de 1 450 € pas encore débité ; une remise de chèques de 320 € du 30 novembre, absente du relevé ; un prélèvement d’assurance de 186 € ; des frais bancaires de 14,40 € toutes taxes ; un virement de 744 € d’un client. Ces trois dernières opérations ne sont que sur le relevé.
+
+?! **1.** Enregistrez les opérations du document 1. (5 points)
+> %ecriture 3 novembre | Rubans du Nord, remise de 10 % déduite
+> d 607 Achats de marchandises = 3 600
+> d 624 Transports de biens = 100
+> d 44566 TVA déductible sur autres biens et services = 740
+> c 401 Fournisseurs, Rubans du Nord = 4 440
+> %ecriture 10 novembre | Bottoni Rossi, acquisition intracommunautaire
+> d 607 Achats de marchandises = 1 500
+> d 445662 TVA déductible intracommunautaire = 300
+> c 401 Fournisseurs, Bottoni Rossi = 1 500
+> c 4452 TVA due intracommunautaire = 300
+> %ecriture 14 novembre | Facture n° 812, Aux Petits Plis
+> d 411 Clients, Aux Petits Plis = 2 340
+> c 707 Ventes de marchandises = 1 900
+> c 7085 Ports et frais accessoires facturés = 50
+> c 44571 TVA collectée = 390
+> %ecriture 18 novembre | Avoir n° A-14, 200 € moins 5 %
+> d 707 Ventes de marchandises = 190
+> d 44571 TVA collectée = 38
+> c 411 Clients, Aux Petits Plis = 228
+> %ecriture 20 novembre | Stage de couture encaissé
+> d 512 Banques = 720
+> c 706 Prestations de services = 600
+> c 44571 TVA collectée = 120
+> %ecriture 22 novembre | Règlement de Rubans du Nord, escompte de 1 %
+> d 401 Fournisseurs, Rubans du Nord = 4 440
+> c 512 Banques = 4 395,60
+> c 765 Escomptes obtenus = 37
+> c 44566 TVA déductible sur autres biens et services = 7,40
+> %ecriture 25 novembre | Lettre de change acceptée, 2 340 − 228
+> d 413 Clients, effets à recevoir = 2 112
+> c 411 Clients, Aux Petits Plis = 2 112
+
+?! **2.** Enregistrez la paie de novembre. Quel est son coût pour l’entreprise ? (1,5 point)
+> Net à payer : 5 200 − 880 − 264 − 96 = 3 960 €.
+> %ecriture 30 novembre | Bulletins de paie
+> d 641 Rémunérations du personnel = 5 200
+> c 431 Sécurité sociale = 880
+> c 437 Autres organismes sociaux = 264
+> c 4421 Prélèvement à la source, impôt sur le revenu = 96
+> c 421 Personnel, rémunérations dues = 3 960
+> %ecriture 30 novembre | Cotisations de l’employeur
+> d 645 Cotisations de sécurité sociale et de prévoyance = 1 820
+> c 431 Sécurité sociale = 1 400
+> c 437 Autres organismes sociaux = 420
+> Le coût est de 5 200 + 1 820 = 7 020 €. Les cotisations salariales n’ajoutent rien : elles sont déjà dans le brut.
+
+?! **3.** Calculez la TVA de novembre et enregistrez la déclaration. (1,5 point)
+> TVA due : 6 840 + 300 = 7 140 €. TVA déductible : 2 310 + 300 = 2 610 €. Crédit d’octobre : 150 €. À payer : 7 140 − 2 610 − 150 = **4 380 €**.
+> %ecriture 30 novembre | Déclaration de TVA de novembre
+> d 44571 TVA collectée = 6 840
+> d 4452 TVA due intracommunautaire = 300
+> c 44566 TVA déductible sur autres biens et services = 2 310
+> c 445662 TVA déductible intracommunautaire = 300
+> c 44567 Crédit de TVA à reporter = 150
+> c 44551 TVA à décaisser = 4 380
+> Cette dette sera payée en décembre, par le débit du compte 44551.
+
+?! **4.** Établissez l’état de rapprochement et passez les écritures nécessaires. (1,5 point)
+> **Compte 512.** 6 215 + 744 − 186 − 14,40 = 6 758,60 €.
+> **Relevé.** 7 888,60 − 1 450 + 320 = 6 758,60 €.
+> Les deux soldes rapprochés sont égaux.
+> %ecriture 30 novembre | Virement d’un client
+> d 512 Banques = 744
+> c 411 Clients = 744
+> %ecriture 30 novembre | Prélèvement de l’assurance
+> d 616 Primes d’assurance = 186
+> c 512 Banques = 186
+> %ecriture 30 novembre | Frais bancaires
+> d 627 Services bancaires et assimilés = 12
+> d 44566 TVA déductible sur autres biens et services = 2,40
+> c 512 Banques = 14,40
+> Le chèque n° 208 et la remise de 320 € sont déjà dans les comptes de l’entreprise. Aucune écriture : la banque les enregistrera bientôt.
+
+?! **5.** Odette demande : « Pourquoi enregistrer la TVA des boutons italiens, si elle s’annule ? » Répondez. (0,5 point)
+> Dans l’Union européenne, un achat entre professionnels est taxé dans le pays d’arrivée. C’est donc l’acheteuse qui déclare la TVA due et, en même temps, la déduit. L’effet est nul, mais l’administration doit voir l’opération : l’oubli peut coûter une amende de 5 % de la taxe déductible. La non-compensation demande aussi de montrer les deux montants.
+
+## Dossier 2 : une brodeuse et un emprunt (5 points)
+
+**Document 5, facture du 1er septembre N de Fil & Machine.** Brodeuse : 12 600 €. Rabais pour un défaut de peinture : 600 €. Livraison : 300 €. Installation : 500 €. Aiguilles et fils pour l’année : 400 €. Contrat de maintenance d’un an, à partir du 1er octobre : 480 €. Montants hors taxes. La brodeuse est mise en service le 1er octobre N. Durée d’utilisation : huit ans.
+
+**Document 6, courrier de la région, 15 septembre N.** Une subvention de 3 200 € est accordée pour la brodeuse. Elle sera rapportée au résultat au rythme de l’amortissement.
+
+**Document 7, contrat de prêt.** 10 000 € versés le 1er septembre N, à 4,5 %, remboursables en cinq ans par amortissements constants. Premier paiement le 1er septembre N + 1. Frais de dossier, sans TVA : 100 €, retenus sur le versement.
+
+?! **6.** Déterminez le coût d’entrée de la brodeuse, en justifiant les éléments écartés, puis enregistrez la facture. (1,5 point)
+> **Règle.** Le coût d’acquisition comprend le prix, réductions déduites, et les frais nécessaires pour mettre le bien en place et en état de marche.
+> **Calcul.** 12 600 − 600 + 300 + 500 = **12 800 €**.
+> **Écartés.** Les aiguilles et les fils sont consommés dans l’année. La maintenance est un service futur. Ce sont des charges.
+> TVA sur l’immobilisation : 2 560 €. TVA sur le reste : 880 × 20 % = 176 €.
+> %ecriture 1er septembre N | Fil & Machine, brodeuse
+> d 2154 Matériel industriel = 12 800
+> d 606 Achats non stockés de matières et fournitures = 400
+> d 6156 Maintenance = 480
+> d 44562 TVA déductible sur immobilisations = 2 560
+> d 44566 TVA déductible sur autres biens et services = 176
+> c 404 Fournisseurs d’immobilisations = 16 416
+
+?! **7.** Enregistrez l’accord de la subvention et le versement du prêt. (1 point)
+> %ecriture 15 septembre N | Subvention accordée par la région
+> d 441 État, subventions et aides à recevoir = 3 200
+> c 131 Subventions d’investissement octroyées = 3 200
+> %ecriture 1er septembre N | Prêt reçu, frais retenus
+> d 512 Banques = 9 900
+> d 627 Services bancaires et assimilés = 100
+> c 164 Emprunts auprès des établissements de crédit = 10 000
+> La dette est de 10 000 €, même si la banque n’a versé que 9 900 €.
+
+?! **8.** Présentez les deux premières lignes du tableau d’amortissement de l’emprunt. (0,5 point)
+> Amortissement constant : 10 000 ÷ 5 = 2 000 €.
+> N + 1 : dû 10 000 ; intérêts 450 ; amortissement 2 000 ; annuité 2 450 ; reste 8 000.
+> N + 2 : dû 8 000 ; intérêts 360 ; amortissement 2 000 ; annuité 2 360 ; reste 6 000.
+
+?! **9.** Passez toutes les écritures du 31 décembre N liées à ces documents. Quel principe justifie celle des intérêts ? (1,5 point)
+> Amortissement : 12 800 ÷ 8 × 3/12 = 400 €. Subvention : 3 200 ÷ 8 × 3/12 = 100 €. Maintenance : 480 × 9/12 = 360 €. Intérêts : 10 000 × 4,5 % × 4/12 = 150 €.
+> %ecriture 31 décembre N | Amortissement de la brodeuse
+> d 6811 Dotations aux amortissements sur immobilisations = 400
+> c 28154 Amortissements du matériel industriel = 400
+> %ecriture 31 décembre N | Part de la subvention
+> d 139 Subventions d’investissement inscrites au compte de résultat = 100
+> c 747 Quote-part des subventions d’investissement virée au résultat = 100
+> %ecriture 31 décembre N | Maintenance, neuf mois
+> d 486 Charges constatées d’avance = 360
+> c 6156 Maintenance = 360
+> %ecriture 31 décembre N | Intérêts courus
+> d 6611 Intérêts des emprunts et dettes = 150
+> c 1688 Intérêts courus = 150
+> **Principe.** L’indépendance des exercices : N doit porter le coût des quatre mois pendant lesquels l’argent a servi, même si le paiement vient plus tard.
+
+?! **10.** Présentez l’extrait du bilan au 31 décembre N pour ces trois éléments. (0,5 point)
+> **Actif.** Matériel industriel : brut 12 800, amortissements 400, net 12 400 €. Charges constatées d’avance : 360 €.
+> **Passif.** Subventions d’investissement : 3 200 − 100 = 3 100 €. Emprunts : 10 000 + 150 = 10 150 €.
+
+## Dossier 3 : l’inventaire (5 points)
+
+**Document 8, notes d’Odette au 31 décembre N.**
+
+- Stock de marchandises : 22 400 € au 1er janvier, déprécié de 250 €. Stock compté : 24 100 €, dont des laines démodées, coût 900 €, vendables 300 €.
+- Client Atelier Minuit, déjà au compte 416 : il doit 1 440 € toutes taxes. Dépréciation existante : 480 €. Perte probable maintenant : 75 %.
+- Client Fil d’Ariane, au compte 416 : 360 € toutes taxes, définitivement perdus. Dépréciation existante : 150 €.
+- Loyer de décembre à février, 2 700 €, payé le 1er décembre.
+- Téléphone de décembre : 90 € hors taxes, facture attendue.
+- Ancienne machine à coudre achetée 6 000 € le 1er juillet N − 4, amortie sur six ans, vendue 1 500 € hors taxes le 1er octobre N. Seul le prix a été enregistré.
+- Une ancienne salariée réclame 5 000 € aux prud’hommes. L’avocat prévoit une condamnation probable de 2 000 €.
+
+?! **11.** Passez les écritures d’inventaire, calculs à l’appui. (3,5 points)
+> %ecriture 31 décembre N | Annulation du stock initial et de sa dépréciation
+> d 6037 Variation des stocks de marchandises = 22 400
+> d 397 Dépréciations des stocks de marchandises = 250
+> c 37 Stocks de marchandises = 22 400
+> c 7817 Reprises sur dépréciations des actifs circulants = 250
+> %ecriture 31 décembre N | Stock final et dépréciation des laines, 900 − 300
+> d 37 Stocks de marchandises = 24 100
+> d 6817 Dotations aux dépréciations des actifs circulants = 600
+> c 6037 Variation des stocks de marchandises = 24 100
+> c 397 Dépréciations des stocks de marchandises = 600
+> Atelier Minuit : 1 440 ÷ 1,2 = 1 200 ; 1 200 × 75 % = 900 ; 900 − 480 = 420 €.
+> %ecriture 31 décembre N | Atelier Minuit, complément
+> d 6817 Dotations aux dépréciations des actifs circulants = 420
+> c 491 Dépréciations des comptes de clients = 420
+> %ecriture 31 décembre N | Fil d’Ariane, créance perdue
+> d 654 Pertes sur créances irrécouvrables = 300
+> d 44571 TVA collectée = 60
+> c 416 Clients douteux ou litigieux = 360
+> %ecriture 31 décembre N | Fil d’Ariane, reprise
+> d 491 Dépréciations des comptes de clients = 150
+> c 7817 Reprises sur dépréciations des actifs circulants = 150
+> %ecriture 31 décembre N | Loyer de janvier et février
+> d 486 Charges constatées d’avance = 1 800
+> c 613 Locations = 1 800
+> %ecriture 31 décembre N | Téléphone à recevoir
+> d 626 Frais postaux et de télécommunications = 90
+> d 44586 TVA sur factures non parvenues = 18
+> c 408 Fournisseurs, factures non parvenues = 108
+> Machine : annuité de 1 000 €. Cumul fin N − 1 : 500 + 3 × 1 000 = 3 500 €. En N, neuf mois : 750 €. Total : 4 250 €. Valeur nette : 1 750 €.
+> %ecriture 31 décembre N | Machine vendue, neuf mois
+> d 6811 Dotations aux amortissements sur immobilisations = 750
+> c 28154 Amortissements du matériel industriel = 750
+> %ecriture 31 décembre N | Sortie de la machine
+> d 28154 Amortissements du matériel industriel = 4 250
+> d 657 Valeurs comptables des immobilisations cédées = 1 750
+> c 2154 Matériel industriel = 6 000
+> %ecriture 31 décembre N | Litige avec une ancienne salariée
+> d 6815 Dotations aux provisions d’exploitation = 2 000
+> c 1511 Provisions pour litiges = 2 000
+
+?! **12.** Odette dit : « Je mets 5 000 € de côté pour le procès, c’est plus prudent. Et la banque va baisser d’autant. » Corrigez ses deux idées. (1 point)
+> **Montant.** Une provision exige une obligation, une sortie d’argent probable et une estimation fiable. L’avocat estime le risque à 2 000 €. Provisionner 5 000 € dépasserait le risque réel : la prudence n’autorise pas l’exagération. L’annexe peut signaler le montant réclamé.
+> **Banque.** La provision est une charge calculée. Elle diminue le résultat de 2 000 €, mais aucun argent ne sort. La trésorerie ne changera que le jour du paiement.
+
+?! **13.** Quel est l’effet total de ces écritures sur le résultat ? (0,5 point)
+> Stocks : + 1 700. Dépréciation des stocks : 250 − 600 = − 350. Atelier Minuit : − 420. Fil d’Ariane : − 300 + 150 = − 150. Loyer : + 1 800. Téléphone : − 90. Machine : − 750 − 1 750 = − 2 500. Litige : − 2 000.
+> Total : **− 2 010 €**. L’inventaire réduit donc le résultat avant impôt de 2 010 €.
+
+!retenir Notez-vous honnêtement. Entre 8 et 12, refaites le dossier le plus faible demain, sans regarder. Au-dessus de 14, passez au second sujet.
+
+# Second sujet : Scènes d’Ailleurs | 6
+
+Ce sujet est un peu plus technique que le premier. Il demande aussi davantage de phrases. Trois heures, toujours sans calculatrice. Barème sur 20.
+
+!scene [Le contexte] Née dans un garage de Montpellier, **Scènes d’Ailleurs** loue des projecteurs, des enceintes et des scènes pour les festivals. C’est une SAS au capital de 50 000 €, divisé en 2 000 actions. Salomé Ribes la préside. La société vend aussi des câbles et des lampes. Elle a **opté pour la TVA sur les débits**. Taux : 20 %. L’exercice suit l’année civile.
+
+## Dossier 1 : un mois de festival (8 points)
+
+**Document 1, opérations de juin.**
+
+| Date | Opération |
+| 4 juin | Facture L-205 au Festival des Garrigues : location, 6 000 € hors taxes. Un acompte de 1 800 € hors taxes avait été encaissé en mai, avec sa TVA |
+| 6 juin | Câbles achetés à une société américaine : 5 000 $, cours de 0,90 €. TVA à l’importation autoliquidée |
+| 12 juin | Location à une société de Gand, professionnelle : 2 500 €, facture sans TVA |
+| 15 juin | Une lettre de change de 4 800 €, échéance dans 60 jours, est remise à l’escompte. Avis de crédit le jour même : intérêts à 6 %, commission de 15 € hors taxes |
+| 20 juin | Note de frais d’Ulysse, régisseur : train 140 €, repas 66 € dont 6 € de TVA récupérable. Payée par virement |
+| 28 juin | Facture L-219 au Théâtre des Dunes : location, 2 400 € hors taxes, payable le 15 juillet |
+| 30 juin | Paiement du fournisseur américain, cours de 0,92 € |
+
+?! **1.** Enregistrez les opérations de juin. (4,5 points)
+> L-205 : TVA totale 1 200 €, dont 360 € déjà collectés en mai. Reste dû : 7 200 − 2 160 = 5 040 €.
+> %ecriture 4 juin | Facture L-205, acompte déduit
+> d 411 Clients, Festival des Garrigues = 5 040
+> d 4191 Clients, avances et acomptes reçus sur commandes = 1 800
+> c 706 Prestations de services = 6 000
+> c 44571 TVA collectée = 840
+> %ecriture 6 juin | Câbles importés, 5 000 $ à 0,90 €
+> d 607 Achats de marchandises = 4 500
+> c 401 Fournisseurs, dette en dollars = 4 500
+> %ecriture 6 juin | TVA à l’importation autoliquidée
+> d 44566 TVA déductible sur autres biens et services = 900
+> c 4457 TVA collectée, importations autoliquidées = 900
+> %ecriture 12 juin | Location à la société de Gand
+> d 411 Clients, Gand = 2 500
+> c 706 Prestations de services = 2 500
+> %ecriture 15 juin | Remise de l’effet à l’escompte
+> d 5114 Effets à l’escompte = 4 800
+> c 413 Clients, effets à recevoir = 4 800
+> Intérêts : 4 800 × 6 % = 288 € par an, dont un sixième, soit 48 €. Commission : 18 € toutes taxes.
+> %ecriture 15 juin | Avis de crédit
+> d 512 Banques = 4 734
+> d 6616 Intérêts bancaires et sur opérations de financement = 48
+> d 6275 Frais sur effets = 15
+> d 44566 TVA déductible sur autres biens et services = 3
+> c 5114 Effets à l’escompte = 4 800
+> %ecriture 20 juin | Note de frais du régisseur
+> d 6251 Voyages et déplacements = 140
+> d 6257 Réceptions = 60
+> d 44566 TVA déductible sur autres biens et services = 6
+> c 512 Banques = 206
+> %ecriture 28 juin | Facture L-219, Théâtre des Dunes
+> d 411 Clients, Théâtre des Dunes = 2 880
+> c 706 Prestations de services = 2 400
+> c 44571 TVA collectée = 480
+> %ecriture 30 juin | Paiement de 5 000 $ à 0,92 €
+> d 401 Fournisseurs, dette en dollars = 4 500
+> d 656 Pertes de change sur créances et dettes commerciales = 100
+> c 512 Banques = 4 600
+
+?! **2.** La facture L-219 est payée le 15 juillet. Quand la TVA est-elle due ? Qu’est-ce qui changerait sans l’option ? Citez un avantage et un inconvénient de l’option. (1,5 point)
+> **Règle.** Pour un service, la TVA est due à l’encaissement. Avec l’option pour les débits, elle est due à la facture, sauf si un acompte est encaissé avant.
+> **Cas.** Avec l’option : juin, 480 €. Sans l’option : juillet, le mois du paiement.
+> **Avantage.** Le suivi est simple : la TVA suit les factures, comme la comptabilité. Les clients professionnels peuvent aussi déduire plus tôt.
+> **Inconvénient.** L’entreprise paie parfois la TVA avant d’avoir été payée par son client.
+
+?! **3.** Un stagiaire propose de passer les 100 € de perte de change au compte 666. Que répondez-vous ? (0,5 point)
+> La dette vient d’un **achat** de marchandises : la perte est commerciale et va au compte 656, en exploitation. Le compte 666 est réservé aux opérations de financement, comme un emprunt en dollars.
+
+?! **4.** Rangez dans l’ordre, avec une phrase chacun : plan comptable général, Code de commerce, règlement européen, instruction de l’administration. Où trouve-t-on la règle de l’image fidèle ? (1,5 point)
+> **Règlement européen** : il s’applique directement dans tous les pays de l’Union.
+> **Code de commerce** : la loi et les décrets français, qui fixent les grandes obligations, comme l’inventaire annuel.
+> **Plan comptable général** : règlement de l’Autorité des normes comptables, homologué par arrêté, qui précise les comptes et les méthodes.
+> **Instruction de l’administration** : son interprétation des textes, au dernier rang.
+> **Image fidèle** : le Code de commerce demande des comptes réguliers, sincères, qui donnent une image fidèle. Le plan comptable reprend cette règle.
+
+## Dossier 2 : investir, vendre, placer (6 points)
+
+**Document 2, la régie mobile.** Mise en service le 1er avril N. Coût : 96 000 € hors taxes, dont 30 000 € pour l’écran géant. L’écran servira cinq ans, le reste dix ans.
+
+**Document 3, les projecteurs laser.** Coût : 24 000 €. Durée prévue : 8 000 heures. Ils ont tourné 1 200 heures en N. En décembre, un modèle deux fois plus puissant sort au même prix. Prix de vente possible : 17 500 €. Valeur d’usage : 18 900 €.
+
+**Document 4, l’ancien fourgon.** Acheté 21 000 € hors taxes le 1er juillet N − 3, amorti sur sept ans. Vendu 12 500 € hors taxes le 1er novembre N, payable à trente jours. Rien n’est enregistré.
+
+**Document 5, les actions Calypso, un placement.** 100 actions achetées 20 € en janvier, 200 achetées 26 € en mai. 150 vendues 30 € en octobre. Cours moyen de décembre : 23 €. Méthode : premier entré, premier sorti.
+
+**Document 6, le crédit-bail.** Une console de son est louée avec option d’achat. Redevance de 1 500 € hors taxes payée le 1er décembre pour trois mois. Il reste sept redevances et une option de 2 000 €.
+
+?! **5.** Pourquoi faut-il séparer l’écran du reste ? Calculez et enregistrez l’amortissement de la régie. (1,5 point)
+> **Règle.** Quand un élément important a une durée d’utilisation différente, on l’amortit séparément : c’est un composant.
+> **Cas.** L’écran représente presque un tiers du coût et dure deux fois moins longtemps.
+> Structure : 66 000 ÷ 10 × 9/12 = 4 950 €. Écran : 30 000 ÷ 5 × 9/12 = 4 500 €. Total : 9 450 €.
+> %ecriture 31 décembre N | Régie mobile, neuf mois
+> d 6811 Dotations aux amortissements sur immobilisations = 9 450
+> c 28154 Amortissements du matériel industriel, structure = 4 950
+> c 28154 Amortissements du matériel industriel, écran = 4 500
+
+?! **6.** Calculez l’amortissement des projecteurs, puis dites s’il faut les déprécier. Enregistrez. (1,25 point)
+> Unités d’œuvre : 24 000 × 1 200/8 000 = 3 600 €. Valeur nette : 20 400 €.
+> **Indice.** Un matériel plus performant est arrivé : il faut tester.
+> **Valeur actuelle.** La plus élevée entre 17 500 et 18 900, soit 18 900 €. Elle est inférieure à 20 400 : dépréciation de 1 500 €.
+> %ecriture 31 décembre N | Projecteurs, 1 200 heures
+> d 6811 Dotations aux amortissements sur immobilisations = 3 600
+> c 28154 Amortissements du matériel industriel, projecteurs = 3 600
+> %ecriture 31 décembre N | Dépréciation des projecteurs
+> d 6816 Dotations aux dépréciations des immobilisations = 1 500
+> c 2915 Dépréciations du matériel industriel = 1 500
+
+?! **7.** Passez toutes les écritures liées à la vente du fourgon et calculez le résultat. (1,5 point)
+> Annuité : 3 000 €. Cumul fin N − 1 : 1 500 + 3 000 + 3 000 = 7 500 €. En N, dix mois : 2 500 €. Total : 10 000 €. Valeur nette : 11 000 €.
+> %ecriture 1er novembre N | Vente du fourgon
+> d 462 Créances sur cessions d’immobilisations = 15 000
+> c 757 Produits des cessions d’immobilisations = 12 500
+> c 44571 TVA collectée = 2 500
+> %ecriture 31 décembre N | Fourgon, dix mois
+> d 6811 Dotations aux amortissements sur immobilisations = 2 500
+> c 28182 Amortissements du matériel de transport = 2 500
+> %ecriture 31 décembre N | Sortie du fourgon
+> d 28182 Amortissements du matériel de transport = 10 000
+> d 657 Valeurs comptables des immobilisations cédées = 11 000
+> c 2182 Matériel de transport = 21 000
+> Résultat : 12 500 − 11 000 = **1 500 €** de gain, dans le résultat d’exploitation.
+
+?! **8.** Enregistrez la vente des actions et la situation au 31 décembre. Quel aurait été le gain au coût moyen pondéré ? (1,25 point)
+> Prix : 150 × 30 = 4 500 €. Coût : 100 × 20 + 50 × 26 = 3 300 €. Gain : 1 200 €.
+> %ecriture 10 octobre N | Vente de 150 actions Calypso
+> d 512 Banques = 4 500
+> c 503 Actions = 3 300
+> c 767 Produits sur cession d’éléments financiers = 1 200
+> Il reste 150 actions à 26 €. Cours moyen : 23 €. Perte probable : 150 × 3 = 450 €.
+> %ecriture 31 décembre N | Dépréciation des actions restantes
+> d 6866 Dotations aux dépréciations des éléments financiers = 450
+> c 590 Dépréciations des titres de placement = 450
+> Coût moyen : (2 000 + 5 200) ÷ 300 = 24 €. Gain : 150 × (30 − 24) = 900 €.
+
+?! **9.** Régularisez la redevance de crédit-bail et dites ce que l’annexe doit indiquer. (0,5 point)
+> Décembre appartient à N, janvier et février à N + 1 : 1 500 × 2/3 = 1 000 €.
+> %ecriture 31 décembre N | Redevance de janvier et février
+> d 486 Charges constatées d’avance = 1 000
+> c 6122 Crédit-bail mobilier = 1 000
+> **Annexe.** La valeur d’origine de la console, les redevances payées, les redevances restantes, 7 × 1 500 = 10 500 €, et le prix de l’option, 2 000 €.
+
+## Dossier 3 : la fin d’année et le résultat (6 points)
+
+**Document 7, informations au 31 décembre N.**
+
+- Contrat d’entretien vendu à un théâtre : 3 600 € hors taxes, facturé le 1er septembre pour douze mois, au compte 706.
+- Location terminée le 29 décembre, pas encore facturée : 1 100 € hors taxes.
+- Dette de 3 000 $ enregistrée à 0,88 €. Cours du 31 décembre : 0,91 €.
+- Congés acquis et non pris : 8 000 €. Cotisations : 35 %.
+- Procès terminé : 3 200 € payés et enregistrés en décembre. Une provision de 4 000 € existait.
+
+**Document 8, comptes de gestion après toutes les écritures d’inventaire.**
+
+| Produits | Montant | Charges | Montant |
+| 706 Prestations de services | 398 000 | 607 Achats de marchandises | 9 800 |
+| 707 Ventes de marchandises | 14 500 | 6037 Variation de stock, au crédit | − 600 |
+| 757 Produits des cessions | 12 500 | 606, 61 et 62 Charges externes | 148 300 |
+| 7815 Reprises sur provisions | 4 000 | 63 Impôts et taxes | 6 200 |
+| 767 Gain sur titres | 1 200 | 641 Rémunérations | 132 000 |
+| | | 645 Cotisations | 46 200 |
+| | | 654 Pertes sur créances | 800 |
+| | | 656 Pertes de change | 100 |
+| | | 657 Valeurs comptables cédées | 11 000 |
+| | | 6811 Dotations aux amortissements | 38 400 |
+| | | 6815 et 6816 Autres dotations | 1 590 |
+| | | 6611 et 6616 Intérêts | 2 900 |
+| | | 6866 Dotations financières | 450 |
+
+L’impôt sur les bénéfices est de 15 %. Réserve légale avant affectation : 4 700 €. Report à nouveau créditeur : 1 199 €. L’assemblée décide un dividende de 7 € par action.
+
+?! **10.** Passez les écritures du document 7. (2,5 points)
+> Contrat : huit mois sur douze, soit 2 400 €. Location : TVA de 220 €. Dollars : 3 000 × 0,03 = 90 € de perte probable. Cotisations sur congés : 2 800 €.
+> %ecriture 31 décembre N | Contrat d’entretien, huit mois à rendre
+> d 706 Prestations de services = 2 400
+> c 487 Produits constatés d’avance = 2 400
+> %ecriture 31 décembre N | Location à facturer
+> d 4181 Clients, factures à établir = 1 320
+> c 706 Prestations de services = 1 100
+> c 44587 TVA sur factures à établir = 220
+> %ecriture 31 décembre N | Dette en dollars réévaluée
+> d 476 Différences de conversion, actif = 90
+> c 401 Fournisseurs, dette en dollars = 90
+> %ecriture 31 décembre N | Provision pour perte de change
+> d 6815 Dotations aux provisions d’exploitation = 90
+> c 1515 Provisions pour pertes de change = 90
+> %ecriture 31 décembre N | Congés à payer et cotisations
+> d 641 Rémunérations du personnel = 8 000
+> d 645 Cotisations de sécurité sociale et de prévoyance = 2 800
+> c 4282 Dettes provisionnées pour congés à payer = 8 000
+> c 4382 Charges sociales sur congés à payer = 2 800
+> %ecriture 31 décembre N | Procès terminé, reprise entière
+> d 1511 Provisions pour litiges = 4 000
+> c 7815 Reprises sur provisions d’exploitation = 4 000
+
+?! **11.** Établissez le compte de résultat simplifié, jusqu’au bénéfice. (1,5 point)
+> Produits d’exploitation : 398 000 + 14 500 + 12 500 + 4 000 = 429 000 €.
+> Charges d’exploitation : 9 800 − 600 + 148 300 + 6 200 + 132 000 + 46 200 + 800 + 100 + 11 000 + 38 400 + 1 590 = 393 790 €.
+> **Résultat d’exploitation : 35 210 €.**
+> Résultat financier : 1 200 − 2 900 − 450 = − 2 150 €. Résultat courant : 33 060 €.
+> Impôt : 33 060 × 15 % = 3 306 + 1 653 = 4 959 €.
+> **Bénéfice : 28 101 €.** Chiffre d’affaires : 412 500 €.
+
+?! **12.** Salomé dit : « La vente du fourgon devrait être dans l’exceptionnel. » Répondez. (0,5 point)
+> Depuis 2025, le résultat exceptionnel est réservé aux conséquences d’un événement majeur et inhabituel. Revendre un vieux fourgon fait partie de la vie normale d’une entreprise. Le prix et la valeur nette vont donc aux comptes 757 et 657, dans le résultat d’exploitation.
+
+?! **13.** Calculez l’affectation du bénéfice et passez l’écriture. (1,5 point)
+> **Réserve légale.** 5 % du bénéfice feraient 1 405,05 €. Mais le plafond est de 10 % du capital, soit 5 000 €. Il manque 300 € : on dote 300 €.
+> **Bénéfice distribuable.** 28 101 − 300 + 1 199 = 29 000 €.
+> **Dividendes.** 2 000 × 7 = 14 000 €. Report à nouveau : 29 000 − 14 000 = 15 000 €.
+> %ecriture 20 juin N + 1 | Affectation du bénéfice de N
+> d 120 Résultat de l’exercice = 28 101
+> d 110 Report à nouveau, solde créditeur = 1 199
+> c 1061 Réserve légale = 300
+> c 457 Associés, dividendes à payer = 14 000
+> c 110 Report à nouveau, solde créditeur = 15 000
+
+!retenir Deux sujets complets sont derrière vous. Le jour de l’épreuve, vous reconnaîtrez plus de la moitié des situations.
+
+# La fiche de la veille | 6
+
+Demain, c’est le jour. Pas de nouveau chapitre ce soir. Vingt minutes avec cette fiche, un sac prêt, et au lit. La mémoire range mieux quand vous dormez.
+
+## Le sac
+
+- La convocation et une pièce d’identité.
+- Deux stylos, une règle, un crayon.
+- Une montre simple, sans connexion.
+- La liste des comptes, **sans aucune note**, si votre centre demande de l’apporter.
+- De l’eau. La calculatrice reste à la maison.
+
+## Quinze écritures à savoir par cœur
+
+| Situation | Débit | Crédit |
+| Achat de marchandises | 607 et 44566 | 401 |
+| Vente de marchandises | 411 | 707 et 44571 |
+| Achat dans l’Union | 607 et 445662 | 401 et 4452 |
+| Machine | 2154 et 44562 | 404 |
+| Paie, le brut | 641 | 421, 431, 437, 4421 |
+| Paie, l’employeur | 645 | 431, 437 |
+| Amortissement | 6811 | 28 |
+| Client douteux | 416, puis 6817 | 411, puis 491 |
+| Créance perdue | 654 et 44571 | 416 |
+| Provision | 6815 | 15 |
+| Charge d’avance | 486 | Compte de charge |
+| Produit d’avance | Compte de produit | 487 |
+| Facture à recevoir | Charge et 44586 | 408 |
+| Facture à établir | 418 | Produit et 44587 |
+| Machine vendue | 28 et 657 | 21 |
+
+## Dix principes en une ligne
+
+| Principe | En une ligne |
+| Continuité d’exploitation | On fait les comptes comme si l’entreprise allait continuer |
+| Indépendance des exercices | À chaque année ses charges et ses produits |
+| Coût historique | On garde le prix d’entrée |
+| Prudence | Les pertes probables s’inscrivent, les gains probables attendent |
+| Permanence des méthodes | Mêmes règles d’une année à l’autre |
+| Non-compensation | On montre la dette et la créance séparément |
+| Intangibilité du bilan d’ouverture | Le bilan d’ouverture est celui de la clôture |
+| Régularité et sincérité | On suit les règles, de bonne foi |
+| Importance significative | On dit ce qui peut changer un avis |
+| Image fidèle | Le but de tous les autres |
+
+## Vingt erreurs à ne plus faire
+
+### Les factures et la TVA
 
 1. Enregistrer une remise qui figure sur la facture de départ.
 2. Mettre un escompte au compte 609. C’est le 765.
@@ -24703,26 +31731,26 @@ Cette liste vient des pièges les plus classiques de la matière. Lisez-la la ve
 6. Déduire la TVA d’une voiture de tourisme.
 7. Oublier l’autoliquidation sur un achat européen.
 
-## La banque et les salaires
+### La banque et les salaires
 
 1. Enregistrer un chèque émis que la banque n’a pas encore débité : il est déjà dans les comptes.
 2. Débiter le salaire net au compte 641.
 3. Ajouter les cotisations du salarié au coût total.
 
-## Les immobilisations
+### Les immobilisations
 
 1. Utiliser 401 et 44566 pour une machine. Ce sont 404 et 44562.
-2. Faire partir l’amortissement linéaire de la date de facture.
+2. Faire partir l’amortissement de la date de la facture.
 3. Amortir un terrain.
 4. Oublier l’amortissement de l’année de la vente.
 5. Écrire 675 et 775. Depuis 2025, ce sont 657 et 757.
 
-## L’inventaire et les comptes
+### L’inventaire et les comptes
 
 1. Calculer une dépréciation de créance sur le montant toutes taxes comprises.
-2. Refaire toute la dépréciation chaque année, au lieu d’enregistrer la variation.
-3. Comptabiliser un gain latent.
-4. Compter les mois à partir du paiement au lieu de la période couverte.
+2. Refaire toute la dépréciation d’une créance, au lieu d’enregistrer la variation.
+3. Inscrire un gain qui n’est que possible.
+4. Régulariser la TVA avec les comptes 486 et 487.
 5. Dépasser le plafond de la réserve légale.
 
 ## La relecture en cinq gestes
@@ -24733,8 +31761,10 @@ Cette liste vient des pièges les plus classiques de la matière. Lisez-la la ve
 - Chaque calcul est posé, avec son unité.
 - Chaque réponse rédigée finit par une **conclusion**.
 
+!scene Théo a laissé un mot dans la trousse de Nour : « Tu as équilibré plus d’écritures cette année que moi à ton âge. Lis tout. Respire. Commence par ce que tu aimes. Et si une ligne te résiste, laisse-la : elle sera encore là dans une heure. »
+
 ?! Une copie propose : « Débit 641 : 7 380 €, crédit 512 : 7 380 €. Paiement des salaires. » Que corrigez-vous ?
-> Le compte 641 reçoit le salaire brut, au moment où la paie est établie, pas au paiement.
+> Le compte 641 reçoit le salaire **brut**, au moment où la paie est établie, pas au paiement.
 > Au paiement, on solde la dette envers le personnel : débit 421, crédit 512, pour 7 380 €.
 > La justification : la charge est constatée quand le travail est fait. Le virement éteint seulement une dette.
 
@@ -24744,10 +31774,7 @@ Cette liste vient des pièges les plus classiques de la matière. Lisez-la la ve
 ~ 775
 > Les comptes 675 et 775 ont disparu du plan comptable. Une ancienne copie corrigée peut encore les montrer.
 
-= Libellé : Courte phrase qui explique une écriture.
-= Gain latent : Gain possible, tant que le bien n’est pas vendu.
-
-!retenir Une erreur connue est une erreur évitée. Relisez cette liste juste avant d’entrer dans la salle.`,"debuter-en-marketing-digital":`# Découvrir le marketing digital | 1
+!retenir Lire tout. Écrire la règle. Équilibrer. Conclure. Vous savez faire. Bonne chance !`,"debuter-en-marketing-digital":`# Découvrir le marketing digital | 1
 
 Une fleuriste d’Ettelbruck publie chaque matin la photo d’un bouquet. Un client la voit dans le train, clique, commande et passe le retirer à midi. En dix minutes, il a traversé un réseau social, un site, un paiement et une boutique. Tout cela relève du marketing digital.
 
