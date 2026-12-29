@@ -18519,7 +18519,21 @@ Trois règles étaient encore en attente fin décembre 2026 : la transparence de
 
 Un matin, une rue est réparée. Une ambulance arrive en huit minutes. Une école ouvre ses portes. Personne ne sort sa carte bancaire. Pourtant, quelqu’un a payé. L’impôt, c’est cela : une caisse commune, remplie selon des règles que chacun peut lire. Le métier du fiscaliste commence ici : connaître les règles, et les appliquer sans en ajouter ni en cacher.
 
-!attention [Droit français] Ce livre suit les règles françaises vérifiées en décembre 2026. La loi de finances pour 2027, adoptée le 18 décembre 2026, attendait encore sa publication le 28 décembre. Les chiffres changent chaque année : avant l’épreuve, relisez le site des impôts. La méthode, elle, reste la même.
+!attention [Droit français] Ce manuel suit les règles françaises vérifiées le 29 décembre 2026. La loi de finances pour 2027, adoptée le 18 décembre 2026, attendait encore la décision du Conseil constitutionnel et sa publication. Les chiffres changent chaque année. À l’épreuve, on applique le droit en vigueur au 1er janvier de l’année de la session. La méthode, elle, reste la même.
+
+## Quatre mots que tout le monde mélange
+
+Au comptoir, on dit « taxe » pour tout. Dans une copie, chaque mot a son sens.
+
+| Mot | Ce que l’on reçoit en échange | Exemple |
+| Impôt | Rien de direct : on finance l’ensemble | Impôt sur le revenu, TVA |
+| Taxe | Un service existe, mais on paie même sans l’utiliser | Taxe d’enlèvement des ordures |
+| Redevance | Un service que l’on utilise vraiment, à son prix | Droit d’occuper une place de marché |
+| Cotisation sociale | Une protection : maladie, retraite | Cotisation retraite du salarié |
+
+Le nom ne suffit pas. La TVA s’appelle « taxe », mais c’est un vrai impôt : on la paie sans rien recevoir en échange. La contribution sociale généralisée, la CSG, finance la Sécurité sociale, mais les juges français la traitent comme un impôt.
+
+Tous ensemble, les impôts et les cotisations forment les **prélèvements obligatoires**. En France, ils représentent plus de 40 % de la richesse produite en une année.
 
 ## Trois rôles pour un même outil
 
@@ -18530,85 +18544,631 @@ Un matin, une rue est réparée. Une ambulance arrive en huit minutes. Une écol
 
 Un impôt peut jouer les trois rôles à la fois. C’est aussi pour cela qu’il est compliqué : chaque exception a une raison, parfois oubliée.
 
-## Direct ou indirect ?
+!scene [À l’Atelier Lumen] L’Atelier Lumen fabrique des lampes à Nancy. Inès Caron le dirige. Marc tient les comptes. Léa, en alternance, prépare le DCG. « Pourquoi la camionnette électrique ne paie pas la taxe, et la berline du commercial, si ? » demande-t-elle.
+! « Parce que l’État veut que tu choisisses la camionnette », répond Marc. « Il ne te l’ordonne pas. Il te le fait comprendre par la facture. »
 
-L’impôt **direct** est payé par celui qui le supporte : l’impôt sur le revenu, l’impôt sur les sociétés. L’impôt **indirect** est versé par un intermédiaire : la TVA est encaissée par le commerçant, mais supportée par le client.
+## Classer un impôt en trois questions
 
-Autre différence utile : un impôt **proportionnel** a un seul taux, comme la TVA. Un impôt **progressif** a un taux qui monte avec le revenu, comme l’impôt sur le revenu.
+**Qui le verse, et qui le supporte ?** Un impôt **direct** est versé par celui qui le supporte : l’impôt sur le revenu, l’impôt sur les sociétés, la taxe foncière. Un impôt **indirect** est versé par un intermédiaire. La TVA est encaissée par le commerçant, mais c’est le client qui la supporte.
 
-!exemple [Le même ticket, deux poids] Une étudiante et un chirurgien achètent la même lampe à 120 €. Chacun paie 20 € de TVA. Pour l’étudiante, c’est une journée de travail. Pour le chirurgien, quelques minutes. L’impôt indirect est simple et rapporte beaucoup, mais il ne regarde pas qui paie.
+**Sur quoi porte-t-il ?** Sur un **revenu**, quand on gagne. Sur une **dépense**, quand on achète. Sur un **patrimoine**, quand on possède.
+
+**Comment se calcule-t-il ?** Un impôt **proportionnel** a un seul taux. Un impôt **progressif** a un taux qui monte avec la base.
+
+%matrice Quatre impôts, deux questions : TVA = Sur la dépense, taux fixes > Impôt sur les sociétés = Sur le bénéfice, presque proportionnel > Impôt sur le revenu = Sur les revenus, progressif > Fortune immobilière = Sur le patrimoine, progressif
+
+!exemple [Le même ticket, deux poids] Une étudiante et un chirurgien achètent la même lampe à 120 €. Chacun paie 20 € de TVA. Pour l’étudiante, c’est une grande partie d’une journée de travail. Pour le chirurgien, quelques minutes. L’impôt indirect est simple et rapporte beaucoup, mais il ne regarde pas qui paie.
+
+## Les quatre temps d’un impôt
+
+Quel que soit l’impôt, le même film se déroule.
+
+%flux La vie d’un impôt : Assiette, on mesure la base > Liquidation, on calcule > Recouvrement, on paie > Contrôle, on vérifie
+
+L’**assiette** répond à « sur quoi ? ». La **liquidation** répond à « combien ? ». Le **recouvrement** répond à « quand et comment ? ». Ces trois mots reviennent dans les sujets. Une question sur la liquidation attend un calcul. Une question sur l’assiette attend un raisonnement : cette somme est-elle dans la base, oui ou non ?
+
+## Territoire et annualité
+
+Un impôt a une frontière. La taxe foncière frappe un immeuble situé en France, même si son propriétaire vit à Lisbonne. L’impôt sur les sociétés frappe un bénéfice fait en France. La TVA suit le lieu où l’on consomme. Dans chaque chapitre, demandez-vous d’abord : la France a-t-elle le droit de taxer ?
+
+Un impôt a aussi une date de fin. Chaque année, le Parlement autorise de nouveau sa perception. C’est le principe d’**annualité**. Voilà pourquoi la loi de finances fait la une des journaux en automne, et pourquoi les barèmes ont une date, comme les yaourts.
+
+? La TVA payée par un client dans un magasin est…
++ un impôt indirect, sur la dépense
+~ un impôt direct, sur la dépense
+~ une redevance pour service rendu
+> Le magasin la verse, le client la supporte : elle est indirecte. Elle est due quand on dépense. Elle ne paie aucun service précis.
+
+?! La commune de Léa lui réclame trois sommes : 210 € de taxe d’enlèvement des ordures ménagères, 45 € pour une carte d’accès à la piscine, et une taxe foncière. Classez-les et justifiez.
+> **Ordures.** C’est une taxe : le service existe, et on la paie même si l’on ne remplit jamais sa poubelle.
+> **Piscine.** C’est une redevance : on ne la paie que si l’on utilise le service, et son prix correspond à ce service.
+> **Taxe foncière.** Malgré son nom, c’est un impôt direct sur le patrimoine : aucun service précis n’est rendu en échange.
+
+= Impôt direct : Impôt versé par la personne qui le supporte.
+= Impôt indirect : Impôt versé par un intermédiaire et supporté par un autre, souvent le client.
+= Impôt progressif : Impôt dont le taux augmente quand la base augmente.
+= Impôt proportionnel : Impôt à taux unique.
+= Assiette : Base sur laquelle l’impôt est calculé.
+= Liquidation : Calcul du montant de l’impôt.
+= Recouvrement : Paiement de l’impôt et moyens de l’obtenir.
+= Annualité : Principe selon lequel le Parlement autorise l’impôt chaque année.
+
+!retenir Un impôt a toujours un rôle, une base, un taux, un lieu et une date. Si vous connaissez les cinq, vous le connaissez.
+
+# La pyramide des règles fiscales | 1
+
+Un client pose une question à Marc : « J’ai lu sur un forum que… » Marc lève la main. « Un forum n’a jamais remboursé personne. » Il ouvre trois onglets : la loi, l’explication de l’administration, une décision de juge. Dans cet ordre. Toute la fiscalité tient dans ces trois onglets, et dans l’ordre où on les ouvre.
 
 ## Une règle, un étage
 
 %pyramide La hiérarchie des règles fiscales : Constitution > Traités et droit européen > Lois et codes > Décrets et arrêtés > Doctrine administrative
 
-La **doctrine** n’est pas une loi. Elle ne peut pas vous imposer plus que la loi. Mais si elle vous est favorable et que vous la suivez, l’administration ne peut pas vous le reprocher. C’est une protection précieuse.
+Une règle d’en bas ne peut pas contredire une règle d’en haut. Un décret qui ajoute une condition absente de la loi peut être annulé. Une loi contraire à une directive européenne est écartée par le juge.
 
-## Le principe qui explique tout : l’annualité
+## Tout en haut : la Constitution
 
-On ne vote pas l’impôt pour toujours. Chaque année, le Parlement autorise de nouveau sa perception. Voilà pourquoi la loi de finances fait la une des journaux en automne, et pourquoi les barèmes ont une date, comme les yaourts.
+La Déclaration de 1789 pose deux idées. Selon l’article 13, chacun contribue **selon ses facultés** : c’est l’égalité devant l’impôt. Selon l’article 14, les citoyens **consentent** à l’impôt, par leurs représentants.
 
-? Une instruction de l’administration est plus favorable que la loi. Une entreprise la suit. Peut-elle être corrigée ?
+L’article 34 de la Constitution en tire la conséquence : seule la **loi** fixe l’assiette, le taux et le recouvrement des impôts. Un ministre ne peut pas créer un impôt par arrêté.
+
+## Le droit européen et les traités
+
+La TVA vient d’une directive européenne. C’est pour cela que les mêmes mots se retrouvent à Nancy, à Trèves et à Esch-sur-Alzette. Les taux et quelques options changent d’un pays à l’autre.
+
+L’Union surveille aussi les aides fiscales : un pays ne peut pas offrir un avantage qui fausse la concurrence. Entre deux pays, des **conventions** évitent qu’un même revenu soit taxé deux fois. Leur contenu n’est pas au programme : il suffit de savoir qu’elles existent.
+
+## La loi, et surtout la loi de finances
+
+Les impôts sont rangés dans plusieurs codes.
+
+| Code | Ce que l’on y trouve |
+| Code général des impôts, CGI | Impôt sur le revenu, impôt sur les sociétés, impôts locaux, droits d’enregistrement |
+| Livre des procédures fiscales, LPF | Contrôle, délais, réclamations |
+| Code des impositions sur les biens et services, CIBS | Taxes sur les produits, sur les voitures et, depuis le 1er septembre 2026, la TVA |
+
+!attention [Un déménagement récent] Le 1er septembre 2026, la TVA a quitté le Code général des impôts pour le CIBS. Le droit n’a pas changé sur le fond. Les numéros d’articles, eux, ont changé. Sur les factures, les anciens numéros restent acceptés jusqu’au 31 décembre 2027. Dans une copie, citez la règle avec précision. Un numéro faux coûte plus cher qu’un numéro absent.
+
+Chaque année, trois textes peuvent changer l’impôt.
+
+- La **loi de finances de l’année** : elle fixe les recettes et les dépenses de l’État, et modifie les codes.
+- La **loi de finances rectificative** ou de fin de gestion : elle corrige l’année en cours.
+- La **loi de financement de la sécurité sociale** : elle change la CSG et les cotisations.
+
+%flux Le voyage d’une loi de finances : Projet déposé début octobre > Vote de l’Assemblée et du Sénat > Conseil constitutionnel > Publication avant le 31 décembre > Application
+
+## Quand la nouvelle règle s’applique-t-elle ?
+
+C’est la question que les candidats oublient. Un même texte peut avoir plusieurs dates.
+
+| Impôt | Date habituelle d’application |
+| Impôt sur le revenu | Revenus de l’année qui se termine : la loi votée fin 2026 vise les revenus de 2026 |
+| Impôt sur les sociétés | Exercices clos à partir du 31 décembre |
+| TVA, droits d’enregistrement | Opérations faites à partir du 1er janvier, ou du lendemain de la publication |
+
+La loi votée en décembre 2026 change donc l’impôt sur des salaires gagnés en janvier 2026. On parle de **petite rétroactivité**. Elle surprend, mais elle est admise : l’impôt sur le revenu naît le 31 décembre, quand l’année est complète.
+
+!exemple [Une réduction qui disparaît] La loi adoptée le 18 décembre 2026 supprime la réduction d’impôt pour frais de scolarité : 61, 153 ou 183 € par enfant. Si le texte est publié, elle disparaît dès la déclaration du printemps 2027, donc pour les revenus de 2026. Une famille qui comptait dessus en septembre 2026 ne l’aura pas.
+
+## La doctrine, une règle à sens unique
+
+L’administration publie ses explications dans une base en ligne, le **BOFiP**. Ce n’est pas une loi. Elle ne peut pas vous imposer plus que la loi. Mais si elle vous est favorable et que vous la suivez, l’administration ne peut pas vous le reprocher.
+
+Cette garantie est écrite à l’article L 80 A du Livre des procédures fiscales. Elle a trois conditions :
+
+1. La position était **publiée** et en vigueur au moment des faits.
+2. L’entreprise l’a **appliquée à la lettre**, sans l’étendre à un cas voisin.
+3. Elle est de **bonne foi**.
+
+## Les juges
+
+Deux familles de juges se partagent l’impôt.
+
+| Impôt en cause | Juge de base | Juge suprême |
+| Impôt sur le revenu, impôt sur les sociétés, TVA, impôts locaux | Tribunal administratif | Conseil d’État |
+| Droits d’enregistrement, impôt sur la fortune immobilière | Tribunal judiciaire | Cour de cassation |
+
+Leurs décisions forment la **jurisprudence**. Elle précise les mots vagues de la loi, par exemple « l’intérêt de l’entreprise ». La Cour de justice de l’Union européenne a le dernier mot sur le sens de la directive TVA.
+
+? Une instruction du BOFiP est plus favorable que la loi. Une entreprise la suit exactement. Peut-elle être corrigée ?
 + Non, tant que cette position est publiée et en vigueur
 ~ Oui, seule la loi compte
 ~ Oui, mais sans majoration
-> L’entreprise peut opposer la doctrine à l’administration. L’inverse est faux : l’administration ne peut pas imposer une règle plus sévère que la loi.
+> L’entreprise oppose la doctrine à l’administration. L’inverse est faux : l’administration ne peut pas imposer une règle plus sévère que la loi.
 
-= Impôt progressif : Impôt dont le taux augmente quand la base augmente.
-= Impôt proportionnel : Impôt à taux unique.
-= Annualité : Principe selon lequel le Parlement autorise l’impôt chaque année.
+?! Un arrêté du ministre crée une « contribution exceptionnelle de 50 € » pour toutes les entreprises qui vendent des lampes. L’Atelier Lumen doit-il la payer ?
+> **Règle.** Selon l’article 34 de la Constitution, seule la loi fixe l’assiette, le taux et le recouvrement d’un impôt.
+> **Application.** Le texte est un arrêté. Il se situe sous la loi dans la hiérarchie. Il crée pourtant un impôt nouveau, avec un taux et des redevables.
+> **Conclusion.** L’arrêté est illégal. L’entreprise peut le contester devant le juge administratif et demander le remboursement si elle a payé.
 
-!retenir Un impôt a toujours un rôle, une base, un taux et une date. Si vous connaissez les quatre, vous le connaissez.
+= CGI : Code général des impôts, qui contient l’essentiel des règles de calcul.
+= LPF : Livre des procédures fiscales, qui organise le contrôle et les recours.
+= CIBS : Code des impositions sur les biens et services, où se trouve désormais la TVA.
+= Doctrine administrative : Explications publiées par l’administration, que le contribuable peut lui opposer.
+= Petite rétroactivité : Application d’une loi de fin d’année aux revenus de l’année entière.
+= Jurisprudence : Ensemble des décisions des juges sur une question.
 
-# Le calendrier d’une entreprise tranquille | 1
+!retenir La loi crée, le décret précise, la doctrine explique, le juge tranche. Et chaque règle porte une date.
 
-L’Atelier Lumen fabrique des lampes à Nancy. Inès le dirige. Marc tient les comptes. Sur le mur du bureau, il y a un calendrier avec des gommettes : rouge pour la TVA, bleu pour l’impôt sur les sociétés, jaune pour les impôts locaux. Depuis trois ans, l’atelier n’a pas payé un euro de pénalité.
+# Malin, abusif ou frauduleux ? | 1
+
+Un ami d’Inès arrive avec une idée : « Ma société m’achète un voilier. On l’appelle salle de réunion flottante. » Marc ne rit pas. Entre choisir la voie la moins chère et maquiller un voilier, il y a trois marches. La première est permise. La deuxième coûte cher. La troisième peut mener au tribunal pénal.
+
+## La première marche : l’optimisation
+
+Personne n’est obligé de choisir la solution la plus taxée. Choisir l’impôt sur les sociétés plutôt que l’impôt sur le revenu, c’est légal. Verser un dividende plutôt qu’un salaire, aussi. On appelle cela l’**optimisation**. Le conseil fiscal vit de ces choix.
+
+La limite est simple à dire : le choix doit être **réel**. Si l’on signe un contrat, il faut le vivre.
+
+## La deuxième marche : l’abus de droit
+
+L’**abus de droit** prend deux formes.
+
+| Forme | Ce que c’est | Exemple |
+| L’acte fictif | Le papier dit une chose, la réalité en dit une autre | Un bail avec un loyer jamais payé |
+| La fraude à la loi | L’acte est réel, mais il n’a qu’un but : éviter l’impôt, contre l’esprit du texte | Une société créée pour une journée, puis dissoute |
+
+L’administration écarte alors l’acte et calcule l’impôt comme s’il n’existait pas. La majoration est de **80 %**. Elle descend à 40 % si le contribuable n’est ni l’auteur principal du montage, ni son principal bénéficiaire.
+
+Depuis 2020, un second texte vise les actes dont le but fiscal est seulement **principal**, et non exclusif. Il ne prévoit pas de majoration propre : les pénalités ordinaires s’appliquent.
+
+## L’acte anormal de gestion
+
+Voici un cousin discret de l’abus de droit. Une entreprise peut mal gérer : le juge ne la note pas. Mais elle ne peut pas s’**appauvrir** volontairement sans contrepartie.
+
+!exemple [Un cadeau à une cousine] L’Atelier Lumen vend 40 lampes à la société de la cousine d’Inès, à la moitié du prix normal, sans raison commerciale. Le bénéfice perdu est rajouté au résultat fiscal. Si la remise récompense un gros volume, elle est normale. Tout se joue sur la contrepartie.
+
+## La troisième marche : la fraude
+
+La **fraude fiscale** suppose une règle violée **et** une volonté de la violer : cacher des ventes, inventer des factures, organiser son insolvabilité. Elle entraîne deux séries de sanctions.
+
+| Sanctions fiscales | Sanctions pénales |
+| Majoration de 40 % pour un manquement délibéré | Cinq ans de prison et 500 000 € d’amende |
+| Majoration de 80 % pour des manœuvres frauduleuses | Sept ans et 3 000 000 € dans les cas les plus graves |
+| Rappel sur dix ans en cas d’activité cachée | Interdiction de diriger, publication du jugement |
+
+Une erreur, même grosse, n’est pas une fraude. C’est à l’administration de prouver l’intention.
+
+## Les lois qui ont durci le ton
+
+**La loi Sapin II, du 9 décembre 2016.** Elle protège les **lanceurs d’alerte**, ces personnes qui révèlent de bonne foi un fait grave. Elle crée l’Agence française anticorruption. Les grandes entreprises, à partir de 500 salariés et de 100 millions d’euros de chiffre d’affaires, doivent prévenir la corruption : code de conduite, cartographie des risques, formation.
+
+**La loi du 23 octobre 2018 contre la fraude.** L’administration doit transmettre au procureur les dossiers les plus graves, au-delà de 100 000 € de droits rappelés. Elle peut publier le nom de certaines entreprises sanctionnées. Un conseil qui aide à monter un abus de droit paie aussi une amende.
+
+**La loi du 25 juin 2026 contre les fraudes sociales et fiscales.** Elle alourdit la peine de ceux qui fournissent des outils pour frauder : cinq ans et 500 000 €, sept ans et 3 000 000 € en bande organisée. Elle fait aussi circuler plus d’informations entre administrations.
+
+## L’éthique, au-delà de la peur
+
+Un professionnel du chiffre a trois devoirs quand un client s’approche de la ligne.
+
+1. **Alerter**, par écrit, avec la règle et le risque chiffré.
+2. **Refuser** de participer si le client insiste.
+3. **Déclarer** ses soupçons au service spécialisé, Tracfin, dans les cas prévus par la loi.
+
+Une entreprise a elle aussi une image à défendre. Payer sa juste part fait partie de sa responsabilité sociale. Des clients, des salariés et des banques y regardent de plus près chaque année.
+
+!scene [La salle de réunion flottante] « Et mon voilier ? » insiste l’ami.
+! « Un voilier de plaisance fait partie des dépenses de luxe que la loi refuse », dit Marc. « Tu paieras l’impôt sur le bateau, plus 40 %, plus les intérêts. À ce prix-là, tu peux louer un vrai bureau pendant dix ans. »
+
+? Une société choisit de fermer son exercice le 30 juin pour décaler le paiement de son impôt. C’est…
++ une optimisation permise
+~ un abus de droit
+~ une fraude
+> La loi laisse chaque société choisir sa date de clôture. Le choix est réel et permis, même si son but est la trésorerie.
+
+?! Une mère donne un appartement à son fils. En réalité, un acte de vente est signé, avec un prix de 200 000 € jamais payé, pour éviter les droits de donation. Qualifiez la situation et indiquez le risque.
+> **Qualification.** L’acte dit « vente ». La réalité est un cadeau, puisque le prix n’est pas payé. C’est un acte fictif, donc un abus de droit.
+> **Conséquence.** L’administration rétablit la donation, réclame les droits évités, ajoute l’intérêt de retard et une majoration de 80 %.
+> **À noter.** La majoration peut descendre à 40 % pour celui qui n’est ni l’auteur principal ni le principal bénéficiaire.
+
+= Optimisation : Choix légal de la solution la moins taxée.
+= Abus de droit : Acte fictif, ou fait dans un but fiscal contraire à l’esprit de la loi.
+= Acte anormal de gestion : Appauvrissement volontaire d’une entreprise, sans contrepartie.
+= Fraude fiscale : Violation volontaire d’une règle pour échapper à l’impôt.
+= Lanceur d’alerte : Personne qui signale de bonne foi un fait grave et que la loi protège.
+
+!retenir Un choix réel est permis. Un décor de théâtre coûte 80 %. Un mensonge peut mener devant le juge pénal.
+
+# Le grand tour des impôts | 1
+
+Pour sa première semaine, Léa reçoit une boîte à chaussures. Dedans, tous les avis d’imposition de l’année. « Classe-les », dit Marc. « Et pour chacun, dis-moi qui paie, sur quoi, et à quel moment. » Le soir, le sol du bureau est couvert de papiers. Mais Léa a compris une chose : chaque impôt répond à un verbe.
+
+## Un verbe, un impôt
+
+| Verbe | Impôts concernés |
+| Gagner | Impôt sur le revenu, impôt sur les sociétés, prélèvements sociaux |
+| Vendre ou acheter | TVA, droits d’enregistrement |
+| Posséder | Taxe foncière, impôt sur la fortune immobilière |
+| Utiliser | Cotisation foncière des entreprises, taxes sur les voitures |
+| Employer | Taxe d’apprentissage, contribution à la formation, taxe sur les salaires |
+| Produire de la richesse | Cotisation sur la valeur ajoutée des entreprises |
+
+## La carte d’identité des principaux impôts
+
+| Impôt | Qui le doit ? | Sur quoi ? | Pour qui ? |
+| TVA | L’entreprise, pour le compte du client | Le prix hors taxes | État, régions, Sécurité sociale |
+| Impôt sur les sociétés | La société | Son bénéfice fiscal | État |
+| Impôt sur le revenu | Le foyer fiscal | Ses revenus nets | État |
+| Prélèvements sociaux | Les personnes physiques | Salaires et revenus du capital | Sécurité sociale |
+| Impôt sur la fortune immobilière | Le foyer | Ses immeubles, nets de dettes | État |
+| Taxe foncière | Le propriétaire au 1er janvier | La moitié de la valeur locative | Communes, départements |
+| Taxe d’habitation | L’occupant d’un second logement | La valeur locative | Communes |
+| CFE | L’entreprise qui utilise des locaux | La valeur locative | Communes |
+| CVAE | L’entreprise de plus de 500 000 € de ventes | La valeur ajoutée | Fonds national des territoires |
+
+Depuis 2023, plus personne ne paie la **taxe d’habitation** pour son logement principal. Elle reste due pour une maison de vacances et, parfois, pour un logement vide.
+
+## Les mêmes personnes, des impôts différents
+
+Un même bénéfice de 50 000 € ne suit pas le même chemin selon la forme de l’entreprise.
+
+| Forme | Qui paie l’impôt sur le bénéfice ? |
+| Entreprise individuelle | L’entrepreneur, à l’impôt sur le revenu |
+| Société en nom collectif, SNC | Chaque associé, pour sa part, à l’impôt sur le revenu |
+| SARL, SAS, SA | La société, à l’impôt sur les sociétés |
+| Micro-entreprise | L’entrepreneur, sur ses ventes moins un pourcentage |
+
+On dit que l’entreprise individuelle et la SNC sont **transparentes** ou, plus exactement, **translucides** : l’impôt les traverse et touche les personnes. Une société à l’impôt sur les sociétés est **opaque** : elle s’arrête à elle.
+
+!exemple [Deux ateliers voisins] Omar, ébéniste, travaille à son nom. Il gagne 50 000 € et laisse 20 000 € sur le compte de l’atelier pour acheter une machine. Il est taxé sur 50 000 €. L’Atelier Lumen, une SAS, gagne aussi 50 000 €. La société paie son impôt. Inès, elle, n’est taxée que sur ce qu’elle reçoit.
+
+## Ce que l’impôt coûte vraiment
+
+Tous les impôts ne pèsent pas de la même façon sur le résultat.
+
+| Type | Effet pour l’entreprise |
+| La TVA | Aucun coût en principe : elle passe, elle ne reste pas |
+| CFE, taxe foncière, taxe d’apprentissage | Une charge, qui réduit le bénéfice imposable |
+| Impôt sur les sociétés | Un coût, mais non déductible du bénéfice |
+| Taxes sur les voitures de tourisme | Un coût, non déductible pour une société à l’impôt sur les sociétés |
+
+!attention [La TVA n’est pas gratuite pour tous] Une clinique, une banque ou une association récupère peu ou pas de TVA. Pour elles, la TVA sur les achats devient un vrai coût. Nous y reviendrons souvent.
+
+? Une librairie est locataire de sa boutique. Quel impôt paie-t-elle en décembre pour ces murs ?
++ La cotisation foncière des entreprises
+~ La taxe foncière
+~ La taxe d’habitation
+> Elle **utilise** les locaux pour son activité : c’est la CFE. La taxe foncière est due par le propriétaire. Le bail peut prévoir qu’elle la rembourse, mais cela ne change pas le redevable.
+
+?! Une kinésithérapeute possède son cabinet, loue un studio vide à une étudiante, emploie une secrétaire et conduit sa propre voiture. Dressez la liste de ses impôts, avec un verbe pour chacun.
+> **Gagner.** Impôt sur le revenu sur son bénéfice et sur ses loyers, prélèvements sociaux sur ses loyers.
+> **Posséder.** Taxe foncière sur le cabinet et sur le studio. Impôt sur la fortune immobilière si le patrimoine net dépasse 1 300 000 €, avec une exonération possible du cabinet.
+> **Utiliser.** CFE pour le cabinet.
+> **Employer.** Taxe sur les salaires, car ses soins sont exonérés de TVA, et contribution à la formation. La taxe d’apprentissage ne vise pas, en principe, les professions libérales qui exercent seules.
+> **Vendre.** Pas de TVA sur les soins, donc pas de TVA récupérée.
+
+= Redevable : Personne qui doit verser l’impôt à l’administration.
+= Société translucide : Société dont le bénéfice est taxé directement chez les associés.
+= Valeur locative : Loyer théorique d’un local, fixé par l’administration.
+= Taxe d’habitation : Impôt local dû, depuis 2023, pour les logements qui ne sont pas la résidence principale.
+
+!retenir Cherchez le verbe : gagner, vendre, posséder, utiliser, employer. L’impôt vient avec.
+
+# Les impôts des murs | 1
+
+En octobre, le propriétaire de l’atelier envoie une facture : « Remboursement de la taxe foncière, 3 600 €. » En décembre, le site des impôts affiche une autre somme : « CFE, 1 840 €. » Inès soupire : « On paie deux fois le même mur ? » Presque. Une fois pour celui qui possède, une fois pour celui qui utilise.
+
+## La taxe foncière
+
+Elle est due par la personne **propriétaire au 1er janvier**, pour l’année entière. Celui qui vend en février paie tout, sauf si l’acte de vente prévoit un partage.
+
+Pour un bâtiment, le calcul est le suivant.
+
+1. On prend la **valeur locative**, fixée par l’administration.
+2. On retire **50 %** pour les frais d’entretien.
+3. On multiplie par les taux votés par les communes et leurs groupements.
+
+!exemple [Le petit immeuble] Valeur locative : 16 000 €. Base : 8 000 €. Taux total : 45 %. Taxe : 3 600 €. À cette somme s’ajoute souvent la taxe d’enlèvement des ordures ménagères.
+
+Une construction neuve est exonérée pendant deux ans, en tout ou en partie, si elle est déclarée dans les 90 jours. Pour un terrain, l’abattement est de 20 %, et non de 50 %.
+
+Dans un **bail commercial**, le contrat peut prévoir que le locataire rembourse la taxe. Entre eux, c’est une affaire de contrat. Pour l’administration, le seul redevable reste le propriétaire.
+
+## La cotisation foncière des entreprises
+
+La **CFE** est due par toute personne qui exerce, en France et au 1er janvier, une activité professionnelle non salariée. Peu importe la forme : une société, un artisan, un consultant dans son salon.
+
+| Question | Réponse |
+| Sur quoi ? | La valeur locative des biens soumis à la taxe foncière, utilisés deux ans plus tôt |
+| Et sans local, ou avec un tout petit local ? | Une base minimale, votée par la commune selon le chiffre d’affaires |
+| L’année de création ? | Aucune CFE |
+| L’année suivante ? | Une base réduite de moitié |
+| Quand payer ? | Le 15 décembre au plus tard, avec un acompte en juin si la CFE précédente atteint 3 000 € |
+
+Une entreprise qui encaisse 5 000 € ou moins dans l’année ne paie pas la base minimale. Beaucoup d’artisans qui travaillent seuls ou avec leur famille sont exonérés, comme certains artistes et la plupart des exploitants agricoles.
+
+!attention [L’avis ne vient plus par la poste] Il faut aller le chercher dans l’espace professionnel, en novembre. Chaque année, des milliers de petites entreprises découvrent la CFE en même temps que la majoration.
+
+## La cotisation sur la valeur ajoutée
+
+La **CVAE** regarde la richesse créée, et non les murs. Une entreprise la **déclare** à partir de 152 500 € de chiffre d’affaires, et la **paie** à partir de 500 000 €. Son taux monte avec le chiffre d’affaires.
+
+| Chiffre d’affaires hors taxes | Taux en 2026 et 2027 |
+| Jusqu’à 500 000 € | 0 % |
+| De 500 000 € à 3 000 000 € | De 0 à 0,094 % |
+| De 3 000 000 € à 10 000 000 € | De 0,094 à 0,263 % |
+| De 10 000 000 € à 50 000 000 € | De 0,263 à 0,28 % |
+| Plus de 50 000 000 € | 0,28 % |
+
+Le taux dépend du **chiffre d’affaires**, mais il s’applique à la **valeur ajoutée**. C’est l’erreur classique. La CVAE baisse encore en 2028 et en 2029, puis disparaît en 2030.
+
+!exemple [Un calcul entier] Une société réalise 1 750 000 € de ventes et 800 000 € de valeur ajoutée. Son taux : 0,094 % × (1 750 000 − 500 000) ÷ 2 500 000, soit la moitié de 0,094 %, donc 0,047 %. Sa cotisation : 800 000 × 0,047 % = 376 €.
+
+## Le plafond qui protège
+
+La CFE et la CVAE forment la **contribution économique territoriale**, la CET. Si elle pèse trop par rapport à la richesse créée, l’entreprise demande une baisse. En 2026 et en 2027, le plafond est de **1,531 %** de la valeur ajoutée.
+
+!exemple [Une usine au ralenti] Un atelier paie 9 000 € de CFE et aucune CVAE. Sa valeur ajoutée est de 400 000 €. Plafond : 400 000 × 1,531 % = 6 124 €. Il peut demander un dégrèvement de 2 876 €. L’administration ne le propose pas : il faut le réclamer.
+
+? Une société s’installe à Nancy le 3 avril 2027. Quand paie-t-elle sa première CFE ?
++ En décembre 2028, avec une base réduite de moitié
+~ En décembre 2027, au prorata des mois
+~ En décembre 2027, pour l’année entière
+> La CFE est due par ceux qui exercent au 1er janvier. L’année de création, rien. La première année d’imposition, la base est divisée par deux.
+
+?! L’Atelier Lumen utilise deux locaux loués. Ses ventes sont de 900 000 €, sa valeur ajoutée de 420 000 €, sa CFE de 1 840 €. Doit-il de la CVAE ? Peut-il demander un plafonnement ?
+> **CVAE.** Le chiffre d’affaires dépasse 500 000 €. Taux : 0,094 % × (900 000 − 500 000) ÷ 2 500 000 = 0,094 % × 0,16, soit 0,015 %. Cotisation : 420 000 × 0,015 % = 63 €.
+> **Plafonnement.** 420 000 × 1,531 % = 6 430 € environ. La CET est de 1 840 + 63 = 1 903 €, bien au-dessous. Aucun dégrèvement.
+> **Conclusion.** L’entreprise déclare et paie une petite CVAE. Elle ne peut rien demander au titre du plafond.
+
+= Taxe foncière : Impôt local dû par le propriétaire d’un immeuble au 1er janvier.
+= CFE : Cotisation foncière des entreprises, due par celui qui utilise des locaux pour son activité.
+= CVAE : Cotisation sur la valeur ajoutée des entreprises, supprimée par étapes jusqu’en 2030.
+= CET : Contribution économique territoriale, total de la CFE et de la CVAE.
+= Dégrèvement : Baisse ou annulation d’un impôt, accordée après demande ou d’office.
+
+!retenir Posséder : taxe foncière. Utiliser : CFE. Créer de la richesse : CVAE. Et un plafond, que personne ne réclamera à votre place.
+
+# Les salaires et les voitures | 1
+
+Une clinique privée de Nancy emploie 60 personnes. Son directeur compare ses comptes à ceux de l’Atelier Lumen et s’étonne : « Vous ne payez pas de taxe sur les salaires ? Moi, elle me coûte le prix de trois infirmières. » Marc connaît la réponse. Elle tient en une phrase, et cette phrase commence par la TVA.
+
+## Les prélèvements que presque tous paient
+
+| Prélèvement | Qui ? | Taux sur les salaires bruts |
+| Taxe d’apprentissage | Entreprises soumises à l’impôt sur les sociétés, commerçants, artisans | 0,68 %, ou 0,44 % en Alsace-Moselle |
+| Contribution à la formation | Tous les employeurs | 0,55 % avant 11 salariés, 1 % à partir de 11 |
+| Participation à la construction | Employeurs d’au moins 50 salariés | 0,45 % |
+
+La taxe d’apprentissage se partage en deux. Une **part principale** de 0,59 % est versée chaque mois avec les cotisations. Un **solde** de 0,09 % est versé une fois par an, au printemps. L’entreprise choisit alors les écoles qu’elle veut aider.
+
+!exemple [Vingt salariés] Une menuiserie verse 600 000 € de salaires bruts. Apprentissage : 600 000 × 0,68 % = 4 080 €. Formation : 600 000 × 1 % = 6 000 €. Construction : rien, elle a moins de 50 salariés. Total : 10 080 €.
+
+## La taxe sur les salaires
+
+Elle frappe les employeurs établis en France qui n’ont **pas été soumis à la TVA sur au moins 90 %** de leurs recettes l’année précédente. Les banques, les assurances, les cliniques, les cabinets médicaux et beaucoup d’associations la connaissent bien.
+
+L’idée est ancienne : ces secteurs ne versent pas de TVA à l’État. L’État compense par les salaires.
+
+Le barème est progressif et s’applique **salarié par salarié**.
+
+| Salaire brut annuel, barème 2026 | Taux |
+| Jusqu’à 9 229 € | 4,25 % |
+| De 9 229 € à 18 422 € | 8,50 % |
+| Au-delà de 18 422 € | 13,60 % |
+
+Pour calculer sans machine, un sujet peut arrondir les tranches. Avec 9 000 € et 18 000 €, un salaire de 30 000 € donne :
+
+- 9 000 × 4,25 % = 382,50 € ;
+- 9 000 × 8,50 % = 765 € ;
+- 12 000 × 13,60 % = 1 632 €.
+
+Total : 2 779,50 €, soit plus de 9 % du salaire.
+
+## Quand l’employeur est à moitié dans la TVA
+
+Une entreprise peut avoir des recettes avec TVA et d’autres sans. Elle calcule alors un **rapport d’assujettissement**.
+
+**Rapport = recettes sans TVA ÷ recettes totales**, pour l’année précédente.
+
+!exemple [Un centre de soins et sa boutique] Soins exonérés : 700 000 €. Vente de produits avec TVA : 300 000 €. Rapport : 70 %. La taxe calculée sur tous les salaires est multipliée par 70 %. Si la TVA couvre au moins 90 % des recettes, rien n’est dû.
+
+Trois coups de pouce existent en 2026. Une taxe annuelle inférieure à 1 200 € n’est pas due. Entre 1 200 € et 2 040 €, elle est réduite. Les associations et quelques autres organismes retirent 24 041 € de leur taxe.
+
+## Les voitures de tourisme
+
+Une entreprise qui utilise des voitures de tourisme pour son activité paie chaque année deux taxes. Elles remplacent l’ancienne taxe sur les véhicules de sociétés.
+
+| Taxe | Ce qu’elle regarde | Exemple pour 2027 |
+| Taxe sur le CO2 | Les grammes de CO2 au kilomètre, par tranches | 100 g : 232 €. 120 g : 432 €. 140 g : 1 432 € |
+| Taxe sur les polluants | Le type de moteur | Électrique : 0 €. Essence récente : 160 €. Diesel : 800 € |
+
+Les deux se calculent selon le nombre de **jours** d’utilisation dans l’année. Une voiture achetée le 1er juillet compte pour environ la moitié.
+
+Les principales sorties de secours :
+
+- les voitures **électriques** ou à hydrogène ;
+- les **camionnettes** et les camions, qui ne sont pas des voitures de tourisme ;
+- les locations de **30 jours** au plus ;
+- les véhicules des taxis, des auto-écoles et des loueurs ;
+- les voitures des entrepreneurs individuels, dans certaines limites.
+
+La déclaration se fait en janvier de l’année suivante, avec celle de la TVA.
+
+!scene [La berline du commercial] « 120 grammes, essence, 432 plus 160 : 592 € par an », calcule Léa. « Et en plus, cette taxe n’est pas déductible. »
+! « Exact », dit Marc. « Pour une société à l’impôt sur les sociétés, on la rajoute au résultat. Note-le, tu la retrouveras au chapitre des charges. »
+
+? Pourquoi une compagnie d’assurances paie-t-elle la taxe sur les salaires ?
++ Parce que ses recettes sont exonérées de TVA
+~ Parce qu’elle a beaucoup de salariés
+~ Parce qu’elle fait des bénéfices
+> Le nombre de salariés et le bénéfice ne comptent pas. Seule compte la part des recettes qui échappe à la TVA.
+
+?! Une école de musique, constituée en association, encaisse 180 000 € de cours exonérés et 20 000 € de concerts soumis à la TVA. La taxe calculée sur les salaires avant tout ajustement est de 30 000 €. Combien doit-elle, avec un abattement de 24 041 € ?
+> **Principe.** La TVA couvre 20 000 ÷ 200 000 = 10 % des recettes, donc moins de 90 %. La taxe est due.
+> **Rapport.** 180 000 ÷ 200 000 = 90 %.
+> **Calcul.** 30 000 × 90 % = 27 000 €. Après l’abattement : 27 000 − 24 041 = 2 959 €.
+> **Conclusion.** L’association verse 2 959 €.
+
+= Taxe d’apprentissage : Prélèvement sur les salaires qui finance la formation des apprentis.
+= Taxe sur les salaires : Impôt progressif dû par les employeurs dont les recettes échappent largement à la TVA.
+= Rapport d’assujettissement : Part des recettes sans TVA, qui sert à réduire la taxe sur les salaires.
+
+!retenir Peu de TVA sur les ventes, taxe sur les salaires. Et pour les voitures : moins de grammes, moins d’euros.
+
+# Vendre un fonds, vendre un immeuble | 1
+
+Rue des Quatre-Églises, une boutique de luminaires est à vendre. Inès hésite. Le prix est de 260 000 €. « C’est le prix final ? » demande-t-elle au notaire. « C’est le prix du vendeur. Il manque celui de l’État. » Certains actes doivent être présentés à l’administration. À cette occasion, elle prélève des **droits d’enregistrement**.
+
+## À quoi sert l’enregistrement ?
+
+La formalité a deux effets. Elle donne à l’acte une **date certaine**, que personne ne pourra contester. Elle permet de percevoir un impôt. Le programme en retient deux : la vente d’un fonds de commerce et la vente d’un immeuble sans TVA.
+
+Sauf accord contraire, c’est l’**acheteur** qui paie les droits.
+
+## Vendre un fonds de commerce
+
+Un **fonds de commerce** est l’ensemble des moyens qui attirent la clientèle : le nom, le droit au bail, le matériel, la clientèle elle-même.
+
+| Partie du prix | Taux total |
+| Jusqu’à 23 000 € | 0 % |
+| De 23 000 € à 200 000 € | 3 % |
+| Au-delà de 200 000 € | 5 % |
+
+Le calcul se fait par tranches, comme un escalier. Pour la boutique à 260 000 € :
+
+- 23 000 € à 0 % : 0 € ;
+- 177 000 € à 3 % : 5 310 € ;
+- 60 000 € à 5 % : 3 000 €.
+
+Total : **8 310 €**.
+
+!attention [Qu’est-ce qui entre dans la base ?] Le matériel, la clientèle et le droit au bail : oui. Les **marchandises neuves**, vendues à part et détaillées dans l’acte : non. Écrire un prix global, sans détail, fait payer des droits sur le stock. Un bon rédacteur sépare toujours.
+
+La base est le prix, augmenté des charges que l’acheteur prend à la place du vendeur. L’administration peut la corriger si le prix est trop bas par rapport à la valeur réelle.
+
+Et la TVA ? Quand un fonds complet passe d’un professionnel à un autre, la vente est **dispensée de TVA**. C’est la règle de la transmission d’une « universalité ». Les droits prennent donc le relais.
+
+Des réductions existent pour encourager la reprise : un abattement de 500 000 € pour certains salariés ou proches qui rachètent leur entreprise. La loi adoptée en décembre 2026 ajoute, pour les ventes de 2027 à 2029, un taux de 0,1 % pour certains rachats par des salariés. À vérifier après publication.
+
+## Vendre un immeuble sans TVA
+
+Quand un immeuble ancien change de mains, la vente est en général hors TVA. L’acheteur paie alors un droit que l’on appelle, à tort, « frais de notaire ».
+
+| Élément | Taux habituel | Taux relevé |
+| Département | 4,50 % | 5 % |
+| Commune | 1,20 % | 1,20 % |
+| Frais d’assiette et de recouvrement | 2,37 % de la part du département | 2,37 % de la part du département |
+| Total | 5,81 % environ | 6,32 % environ |
+
+Depuis 2025, les départements peuvent relever leur part à 5 %, jusqu’au printemps 2028. La plupart l’ont fait. Ceux qui achètent leur premier logement principal échappent à la hausse. Une contribution de sécurité immobilière de 0,10 % s’ajoute pour la publication de l’acte.
+
+!exemple [Un local à 200 000 €] Dans un département à 5 % : 200 000 × 6,32 % = 12 640 €. La rémunération du notaire vient en plus. Elle n’est pas un impôt.
+
+## TVA ou droits ? Une balance
+
+Les deux impôts se répondent. Quand la vente d’un immeuble supporte la TVA sur le prix entier, les droits tombent à un taux réduit, 0,715 %. Quand elle ne la supporte pas, ils sont pleins.
+
+| Situation | TVA | Droits d’enregistrement |
+| Vente d’un fonds de commerce entier | Non | Oui, par tranches |
+| Vente d’un immeuble ancien, sans option | Non | Oui, au taux plein |
+| Vente d’un immeuble neuf par un professionnel | Oui | Réduits |
+| Vente d’une machine seule | Oui | Non |
+
+? Un café est vendu 120 000 €, stock non compris. Combien de droits paie l’acheteur ?
++ 2 910 €
+~ 3 600 €
+~ 6 000 €
+> 120 000 − 23 000 = 97 000 €. Puis 97 000 × 3 % = 2 910 €. La première tranche est toujours gratuite.
+
+?! Un vendeur propose deux rédactions. A : « Fonds de commerce, prix global de 240 000 €. » B : « Fonds de commerce : 200 000 €. Marchandises neuves, selon inventaire : 40 000 €. » Comparez les droits et conseillez l’acheteur.
+> **Rédaction A.** Le prix global entre dans la base. 177 000 × 3 % = 5 310 €. 40 000 × 5 % = 2 000 €. Total : 7 310 €.
+> **Rédaction B.** Seuls les 200 000 € du fonds sont taxés. 177 000 × 3 % = 5 310 €.
+> **Conseil.** Choisir la rédaction B, avec un inventaire joint. L’économie est de 2 000 €. Il faut que l’inventaire soit exact : un stock gonflé pour réduire les droits serait une fraude.
+
+= Droits d’enregistrement : Impôt perçu lors de certains actes, comme la vente d’un fonds ou d’un immeuble.
+= Fonds de commerce : Ensemble des moyens qui attirent et gardent la clientèle d’un commerçant.
+= Date certaine : Date d’un acte que les tiers ne peuvent plus contester.
+
+!retenir Trois marches pour un fonds : 0, 3 et 5 %. Et un stock toujours détaillé à part.
+
+# L’agenda et le prix du retard | 1
+
+Sur le mur du bureau, il y a un calendrier avec des gommettes : rouge pour la TVA, bleu pour l’impôt sur les sociétés, jaune pour les impôts locaux. Depuis trois ans, l’Atelier Lumen n’a pas payé un euro de pénalité. « Ce n’est pas du talent », dit Marc. « C’est de la papeterie. »
+
+## À qui parle-t-on ?
+
+L’administration de l’impôt s’appelle la **Direction générale des finances publiques**, la DGFiP. Elle dépend du ministère de l’Économie. Sur le terrain, elle a plusieurs guichets.
+
+| Service | Pour qui ? |
+| Service des impôts des entreprises, SIE | Les entreprises : TVA, impôt sur les sociétés, CFE |
+| Service des impôts des particuliers, SIP | Les familles : impôt sur le revenu, taxe foncière |
+| Direction des grandes entreprises | Les plus grands groupes |
+| Services de contrôle, directions spécialisées | Les vérifications |
+
+La douane s’occupe surtout des échanges avec l’extérieur. Pour l’essentiel, l’entreprise passe par son **espace professionnel** en ligne : elle y déclare, paie, écrit et demande des délais.
 
 ## Une année en gommettes
 
-| Mois | Ce qui part | Couleur |
-| Tous les mois | TVA du mois précédent | Rouge |
-| Mars, juin, septembre, décembre, le 15 | Un acompte d’impôt sur les sociétés | Bleu |
-| Mai | Déclaration du résultat, puis solde de l’impôt | Bleu |
-| Octobre | Taxe foncière, si l’on est propriétaire | Jaune |
-| Décembre | Cotisation foncière des entreprises | Jaune |
+Voici l’agenda d’une société qui clôture le 31 décembre et déclare sa TVA chaque mois.
 
-## Pourquoi une date coûte si cher
+| Date | Ce qui part | Couleur |
+| Entre le 15 et le 24 de chaque mois | TVA du mois précédent | Rouge |
+| 15 mars, 15 juin, 15 septembre, 15 décembre | Un acompte d’impôt sur les sociétés | Bleu |
+| Début mai | Déclaration du résultat, la liasse fiscale | Bleu |
+| 15 mai | Solde de l’impôt sur les sociétés | Bleu |
+| Octobre | Taxe foncière, si l’on est propriétaire | Jaune |
+| 15 décembre | CFE | Jaune |
+
+Une société qui déclare sa TVA **par trimestre** a quatre gommettes rouges : en avril, juillet, octobre et janvier. Le jour exact, entre le 15 et le 24, dépend du département, de la forme et du numéro de l’entreprise. Il s’affiche dans l’espace professionnel.
+
+Si l’exercice ne se termine pas le 31 décembre, la liasse part dans les **trois mois** de la clôture, et le solde se paie le 15 du **quatrième mois**.
+
+## Deux sanctions, deux idées
 
 La loi sépare deux choses. L’**intérêt de retard** n’est pas une punition : l’État a attendu son argent, on lui verse le prix du temps. La **majoration**, elle, punit.
 
+| Situation | Majoration |
+| TVA ou impôt sur les sociétés payés en retard | 5 % |
+| Déclaration en retard | 10 % |
+| Déclaration non faite dans les 30 jours d’une mise en demeure | 40 % |
+| Manquement délibéré | 40 % |
+| Activité cachée, manœuvres frauduleuses | 80 % |
+
+L’intérêt est de **0,20 % par mois**, soit 2,40 % par an. Il court à partir du premier jour du mois qui suit la date limite, et jusqu’au dernier jour du mois du paiement.
+
+%flux Compter les mois d’un retard : Date limite, 24 avril > Départ, 1er mai > Paiement, 10 juin > Fin, 30 juin > Deux mois
+
 !exemple [Le même oubli, trois prix] L’atelier doit 8 000 € de TVA.
-! Déclarée à temps et payée avec un mois d’intérêt : 5 % de 8 000, soit 400 €, plus 0,20 %, soit 16 €. Total : **416 €**.
-! Déclarée en retard, mais sans attendre de lettre : 10 %, soit 800 €, plus l’intérêt.
+! Déclarée à temps, payée avec un mois d’intérêt : 5 % de 8 000, soit 400 €, plus 0,20 %, soit 16 €. Total : **416 €**.
+! Déclarée en retard, spontanément, avec le paiement : 10 %, soit 800 €, plus l’intérêt.
 ! Jamais déclarée, malgré une mise en demeure restée sans réponse pendant 30 jours : 40 %, soit 3 200 €, plus l’intérêt.
 
 La leçon est simple : si l’argent manque, **déclarez quand même**. Une déclaration à temps et une demande de délai coûtent beaucoup moins qu’un silence.
 
 ## L’erreur de bonne foi
 
-La loi française reconnaît un **droit à l’erreur**. Celui qui se trompe une première fois, de bonne foi, et corrige de lui-même, évite en principe la majoration et ne paie que la moitié de l’intérêt de retard. Attention : ce droit ne protège ni les retards répétés, ni la fraude.
+La loi reconnaît un **droit à l’erreur**. Celui qui se trompe de bonne foi, et corrige de lui-même avant tout contrôle, évite en principe la majoration. Son intérêt de retard est réduit de moitié : 0,10 % par mois. Pendant un contrôle, une correction rapide reste possible, avec un intérêt réduit de 30 %.
 
-## Faire sa veille en dix minutes
+Ce droit ne protège ni les retards répétés, ni la fraude.
 
-1. Chaque lundi, lire les actualités du site des impôts pour les professionnels.
-2. Noter la règle, sa source et sa **date d’application**.
-3. Ranger la note par impôt, pas par date.
-4. En janvier, relire tout le dossier avec la nouvelle loi de finances.
+## Payer autrement
+
+- **Par petits morceaux.** Le service des impôts peut accorder un plan de paiement, sur demande motivée.
+- **Avec une créance.** Un crédit de TVA peut payer un acompte d’impôt sur les sociétés, si l’on en fait la demande.
+- **Avec l’aide d’une commission.** Une entreprise qui a plusieurs dettes publiques peut les faire étaler ensemble.
 
 ? L’Atelier Lumen n’a pas assez d’argent pour payer sa TVA. Quel est le meilleur réflexe ?
 + Déclarer à temps, puis demander un délai de paiement
 ~ Attendre d’avoir l’argent pour déclarer
 ~ Déclarer une TVA plus faible
-> Déclarer coûte zéro euro. Le silence, lui, ajoute une majoration plus forte. Une fausse déclaration est une faute grave.
+> Déclarer coûte zéro euro. Le silence ajoute une majoration plus forte. Une fausse déclaration est une faute grave.
 
 ?! Une TVA de 12 000 € était due le 24 février. Elle a été déclarée le 20 février et payée le 5 mai. Calculez le coût total du retard.
-> Déclaration faite à temps : pas de majoration de 10 %.
-> Paiement en retard : 12 000 × 5 % = 600 €.
-> Intérêt : il court du 1er mars au 31 mai, soit trois mois. 12 000 × 0,20 % × 3 = 72 €.
-> Coût total : 672 €.
+> **Déclaration.** Elle est faite à temps : pas de majoration de 10 %.
+> **Paiement.** Il est en retard : 12 000 × 5 % = 600 €.
+> **Intérêt.** Il court du 1er mars au 31 mai, soit trois mois : 12 000 × 0,20 % × 3 = 72 €.
+> **Coût total :** 672 €.
 
+?! Une société découvre en juillet qu’elle a oublié 5 000 € de TVA dans sa déclaration de mars, due le 24 avril. Elle corrige d’elle-même et paie le 12 juillet. Quel est le coût ?
+> **Bonne foi.** La correction est spontanée : pas de majoration.
+> **Intérêt réduit.** Mai, juin et juillet : trois mois. 5 000 × 0,10 % × 3 = 15 €.
+> **Conclusion.** Corriger vite coûte 15 €. Attendre le contrôle coûterait au moins l’intérêt entier, et peut-être 40 % si l’administration y voit un acte délibéré.
+
+= Intérêt de retard : Prix du temps, de 0,20 % par mois, dû quand un impôt est payé trop tard.
+= Majoration : Pourcentage ajouté à l’impôt pour punir un retard ou une faute.
 = Mise en demeure : Lettre qui ordonne de déclarer dans un délai de 30 jours.
-= Droit à l’erreur : Possibilité de corriger une première erreur de bonne foi sans majoration.
+= Droit à l’erreur : Possibilité de corriger une erreur de bonne foi sans majoration.
+= Liasse fiscale : Déclaration du résultat et de ses tableaux annexes.
 
 !retenir Pas d’argent ? On déclare quand même. Une erreur ? On corrige soi-même. Le silence est toujours l’option la plus chère.
 
@@ -18616,19 +19176,32 @@ La loi française reconnaît un **droit à l’erreur**. Celui qui se trompe une
 
 Le recommandé arrive un mardi. « Vérification de comptabilité. » Inès pâlit. Marc sort une pochette verte. « On l’attendait. C’est comme une visite médicale : si le dossier est propre, c’est long, mais ça ne fait pas mal. »
 
+## Trois façons de contrôler
+
+| Contrôle | Où ? | Comment ? |
+| Contrôle sur pièces | Au bureau de l’administration | On compare les déclarations entre elles et avec d’autres informations |
+| Examen de comptabilité | À distance | L’entreprise envoie son fichier d’écritures dans les 15 jours |
+| Vérification de comptabilité | Dans l’entreprise | L’agent vient, regarde et discute |
+
+Le premier est quotidien et souvent invisible. Une simple lettre peut en sortir : une **demande de renseignements**. Le deuxième dure au plus six mois. Le troisième est le plus complet, et il est entouré de garanties.
+
 ## Semaine 1 : lire l’avis
 
-L’avis donne les années contrôlées, les impôts visés, la date de la première visite et le droit de se faire **assister**. Il laisse un délai raisonnable pour se préparer. Marc vérifie chaque point : un avis incomplet peut faire tomber toute la procédure.
+L’avis de vérification donne les années contrôlées, les impôts visés, la date de la première visite et le droit de se faire **assister** par un conseil. La **charte** des droits et obligations du contribuable l’accompagne. L’entreprise doit avoir un délai raisonnable, d’au moins **deux jours francs**, pour se préparer.
+
+Marc vérifie chaque point. Un avis qui oublie le droit d’être assisté fait tomber toute la procédure.
 
 ## Semaine 3 : la première visite
 
-La vérificatrice commence par des questions. Que vendez-vous ? À qui ? Avec quelle caisse ? Elle demande le **fichier des écritures comptables**. C’est un fichier normalisé, avec toutes les écritures de l’année. Ne pas pouvoir le donner coûte 5 000 €.
+La vérificatrice commence par des questions. Que vendez-vous ? À qui ? Avec quelle caisse ? Elle demande le **fichier des écritures comptables**, le FEC. C’est un fichier normalisé, avec toutes les écritures de l’année. Ne pas pouvoir le donner coûte 5 000 €.
 
-Pour une petite entreprise, la présence dans les locaux est limitée à **trois mois**.
+Pour une petite entreprise, la présence dans les locaux est limitée à **trois mois**. Le seuil est celui du régime simplifié des bénéfices : de 2026 à 2028, 945 000 € de ventes ou 286 000 € de services.
+
+Une même année et un même impôt ne peuvent pas, en principe, être vérifiés deux fois.
 
 ## Les semaines du milieu : discuter
 
-Les discussions comptent autant que les chiffres. La loi exige un échange réel. La vérificatrice doit écouter, et l’entreprise peut expliquer.
+La loi exige un échange réel. On parle de **débat oral et contradictoire**. La vérificatrice doit écouter, et l’entreprise peut expliquer. Si elle emporte des documents sans reçu ou refuse tout dialogue, la procédure devient fragile.
 
 !scene [Une question gênante] « Vous avez déduit 6 000 € pour un voyage à Milan. »
 ! « Le salon international du luminaire », répond Inès. Elle montre le badge d’entrée, trois rendez-vous et deux commandes.
@@ -18640,9 +19213,9 @@ Les discussions comptent autant que les chiffres. La loi exige un échange réel
 
 %flux Le chemin d’une rectification : Avis > Visites et discussions > Proposition motivée > Réponse en 30 jours > Recours > Paiement ou tribunal
 
-Une **proposition de rectification** doit donner les faits, la règle et le calcul. Une phrase vague comme « dépense non justifiée » ne suffit pas. Sans réponse dans les délais, l’entreprise est réputée d’accord : c’est la faute la plus fréquente.
+Une **proposition de rectification** doit donner les faits, la règle, l’année et le calcul. Une phrase vague comme « dépense non justifiée » ne suffit pas. L’entreprise a **30 jours** pour répondre, et 30 de plus si elle les demande avant la fin du premier délai.
 
-## Répondre comme un professionnel
+Sans réponse, elle est réputée d’accord. C’est la faute la plus fréquente, et la plus chère : la preuve passe alors de son côté.
 
 | Partie de la réponse | Contenu |
 | Ce que l’on accepte | « Nous acceptons la rectification sur la voiture. » |
@@ -18650,9 +19223,99 @@ Une **proposition de rectification** doit donner les faits, la règle et le calc
 | Pourquoi | Une règle, un fait, une pièce jointe |
 | Ce que l’on demande | L’abandon de la rectification, un rendez-vous |
 
+L’administration doit répondre à ces remarques, avec des raisons.
+
+## Jusqu’où peut-elle remonter ?
+
+Le **délai de reprise** limite le passé. Pour l’impôt sur le revenu, l’impôt sur les sociétés et la TVA, il court jusqu’au 31 décembre de la **troisième année** qui suit celle de l’impôt.
+
+| Année de l’impôt | Fin du délai normal | Activité cachée |
+| 2024 | 31 décembre 2027 | 31 décembre 2034 |
+| 2025 | 31 décembre 2028 | 31 décembre 2035 |
+| 2026 | 31 décembre 2029 | 31 décembre 2036 |
+
+Une proposition de rectification reçue avant la date coupe le délai : un nouveau délai de même durée repart.
+
+## Les cas où l’on perd ses garanties
+
+La procédure normale est **contradictoire** : on discute. Elle s’efface quand le contribuable se met en faute. Celui qui ne dépose pas sa déclaration, malgré une mise en demeure, est **taxé d’office**. Celui qui empêche le contrôle l’est aussi, avec une majoration de 100 %. Dans ces deux cas, c’est à lui de prouver que l’impôt est trop élevé.
+
+? L’avis de vérification ne parle pas du droit d’être assisté par un conseil. Quelle est la conséquence ?
++ La procédure est irrégulière et la rectification peut tomber
+~ Aucune, tout le monde connaît ce droit
+~ Le délai de réponse passe à 60 jours
+> C’est une garantie essentielle. Son oubli fait annuler les rectifications qui viennent de cette vérification.
+
+?! L’administration propose de rectifier l’impôt sur les sociétés de 2023. La lettre est reçue le 14 janvier 2027. Qu’en pensez-vous ?
+> **Règle.** Le délai de reprise court jusqu’au 31 décembre de la troisième année qui suit, donc jusqu’au 31 décembre 2026.
+> **Application.** La lettre arrive le 14 janvier 2027. Elle est trop tardive, sauf activité cachée, où le délai est de dix ans.
+> **Conseil.** Contester par écrit, dans les 30 jours, en invoquant la prescription.
+
+= Contrôle sur pièces : Vérification des déclarations depuis le bureau de l’administration.
+= Examen de comptabilité : Contrôle à distance, à partir du fichier des écritures.
+= Vérification de comptabilité : Contrôle dans l’entreprise, avec visites et discussion.
+= Fichier des écritures comptables : Fichier informatique normalisé, remis lors d’un contrôle.
+= Débat oral et contradictoire : Échange réel que le vérificateur doit avoir avec l’entreprise.
+= Proposition de rectification : Lettre motivée qui annonce les corrections envisagées.
+= Délai de reprise : Temps pendant lequel l’administration peut corriger un impôt.
+= Taxation d’office : Calcul de l’impôt par l’administration seule, quand le contribuable est défaillant.
+
+!retenir Un bon dossier se prépare avant le contrôle. Chaque dépense doit pouvoir répondre à deux questions : pour quoi, et avec quelle preuve ?
+
+# Contester sans se fâcher | 1
+
+La proposition est arrivée. Deux points sont justes, un troisième ne l’est pas. Inès veut écrire tout de suite, en rouge. Marc lui tend un crayon à papier. « On va contester, mais dans l’ordre. Chaque porte a son horaire. Si tu arrives trop tard, elle est fermée, même si tu as raison. »
+
 ## Gracieux ou contentieux ?
 
-Deux portes, deux langages. Le recours **contentieux** dit : « Vous vous trompez, la loi dit autre chose. » Le recours **gracieux** dit : « Vous avez raison, mais je ne peux pas tout payer, ou la sanction est trop lourde. » Le premier parle de droit. Le second demande un geste, sur les pénalités le plus souvent.
+Deux portes, deux langages.
+
+| Recours | Ce qu’il dit | Ce qu’il demande |
+| Contentieux | « Vous vous trompez, la loi dit autre chose » | La décharge ou la baisse de l’impôt |
+| Gracieux | « Vous avez raison, mais je ne peux pas tout payer » | Une remise, sur les pénalités le plus souvent |
+
+Le premier parle de **droit**. Le second demande un **geste**. L’administration n’est jamais obligée de l’accorder. Elle ne peut pas remettre la TVA ni les droits d’enregistrement eux-mêmes, seulement leurs pénalités.
+
+## Avant de payer : les recours de la procédure
+
+Tant que l’impôt n’est pas mis en recouvrement, plusieurs étages existent.
+
+1. **Le supérieur hiérarchique** de la vérificatrice. Un rendez-vous suffit parfois.
+2. **L’interlocuteur départemental**, si le désaccord continue.
+3. **La commission des impôts** du département. Elle réunit un juge, des agents et des professionnels. Elle donne un avis sur les **faits** : le montant d’une rémunération, la réalité d’une dépense. Elle ne tranche pas le droit.
+
+L’avis de la commission ne lie personne, mais il pèse devant le juge.
+
+## Après la mise en recouvrement : la réclamation
+
+Personne ne peut aller directement au tribunal. Il faut d’abord écrire à l’administration : c’est la **réclamation préalable**.
+
+| Impôt | Date limite |
+| Impôt sur le revenu, impôt sur les sociétés, TVA | 31 décembre de la **deuxième année** qui suit la mise en recouvrement ou le paiement |
+| Impôts locaux, comme la CFE | 31 décembre de l’année **suivante** |
+| Impôt corrigé après un contrôle | Un délai égal à celui de l’administration |
+
+La réclamation est écrite, signée, et contient quatre choses : l’impôt visé, les raisons, la demande, la copie de l’avis. L’administration a **six mois** pour répondre.
+
+## Payer ou attendre ?
+
+Réclamer ne dispense pas de payer. Pour suspendre le paiement, il faut le demander **dans la réclamation** : c’est le **sursis de paiement**. Au-delà de 4 500 € de droits contestés, l’administration peut exiger une garantie, comme une caution bancaire. Si le contribuable perd, l’intérêt de retard a continué de courir.
+
+## Le juge
+
+Si la réponse est négative, l’entreprise a **deux mois** pour saisir le tribunal. Si l’administration se tait plus de six mois, elle peut le saisir aussi.
+
+%flux Un litige sur l’impôt sur les sociétés : Réclamation > Réponse ou silence de six mois > Tribunal administratif > Cour administrative d’appel > Conseil d’État
+
+Pour les droits d’enregistrement et la fortune immobilière, le chemin passe par le tribunal judiciaire, la cour d’appel et la Cour de cassation.
+
+## Des portes plus douces
+
+- Le **conciliateur fiscal** du département, pour un particulier ou une petite entreprise mécontente d’un service.
+- Le **médiateur** du ministère, après un premier refus.
+- La **transaction** : l’administration baisse des pénalités, l’entreprise renonce au procès.
+
+!exemple [Un calcul avant la colère] Le point contesté vaut 1 200 € d’impôt et 30 € d’intérêts. Un avocat demanderait 3 000 €. Marc choisit le rendez-vous avec le supérieur et apporte les trois commandes signées à Milan. Le point est abandonné. Coût : une heure et un café.
 
 ? Une entreprise reconnaît son erreur, mais trouve la majoration trop lourde. Quelle porte choisir ?
 + Le recours gracieux
@@ -18660,577 +19323,4286 @@ Deux portes, deux langages. Le recours **contentieux** dit : « Vous vous trompe
 ~ Aucune, une majoration est définitive
 > Elle ne conteste pas la règle. Elle demande une baisse de la sanction : c’est un recours gracieux.
 
-?! L’administration propose de rectifier l’impôt de 2023. La lettre est reçue le 14 janvier 2027. Qu’en pensez-vous ?
-> Le délai de reprise court jusqu’au 31 décembre de la troisième année qui suit, donc jusqu’au 31 décembre 2026.
-> La lettre arrive trop tard, sauf cas particulier comme une activité cachée, où le délai est de dix ans.
-> Réponse conseillée : contester par écrit, dans les 30 jours, en invoquant la prescription.
+?! L’impôt sur les sociétés de 2024 de la société Verrine a été mis en recouvrement en mai 2025. En mars 2027, elle s’aperçoit qu’elle a oublié de déduire 20 000 € de charges. Peut-elle encore agir ? Comment ?
+> **Règle.** Une réclamation est recevable jusqu’au 31 décembre de la deuxième année qui suit la mise en recouvrement.
+> **Application.** Mise en recouvrement en 2025 : la limite est le 31 décembre 2027. Mars 2027 est dans le délai.
+> **Démarche.** Écrire une réclamation contentieuse, avec le calcul, les factures et la copie de la déclaration. Au taux de 25 %, elle demande la restitution de 5 000 €.
+> **Suite.** Sans réponse dans les six mois, elle pourra saisir le tribunal administratif.
 
-= Fichier des écritures comptables : Fichier informatique normalisé, remis lors d’un contrôle.
 = Recours gracieux : Demande de clémence, sans contester la règle.
 = Recours contentieux : Contestation de l’impôt, fondée sur le droit.
+= Réclamation préalable : Lettre obligatoire à l’administration avant d’aller devant le juge.
+= Sursis de paiement : Droit d’attendre la décision avant de payer la somme contestée.
 = Prescription : Perte du droit d’agir une fois le délai passé.
 
-!retenir Un bon dossier se prépare avant le contrôle. Chaque dépense doit pouvoir répondre à deux questions : pour quoi, et avec quelle preuve ?
+!retenir D’abord réclamer, ensuite plaider. Et toujours regarder la date avant de regarder ses arguments.
+
+# Faire sa veille en dix minutes | 1
+
+En janvier, un confrère de Marc a conseillé un client avec le barème de l’année d’avant. Rien de dramatique : 40 € d’écart. Mais le client a vérifié en ligne, et il a changé de cabinet. En fiscalité, une bonne règle périmée est une mauvaise règle. La **veille** n’est pas un luxe : c’est l’hygiène du métier.
+
+## Quatre sources, quatre usages
+
+| Source | Ce qu’elle vaut | Quand l’ouvrir ? |
+| Légifrance | Le texte de la loi, avec ses dates | Pour vérifier un taux, une condition |
+| BOFiP | L’avis de l’administration, opposable | Pour un cas pratique, un exemple |
+| Site des impôts | Formulaires, barèmes, agenda | Pour déclarer |
+| Revue ou base professionnelle | L’explication claire et rapide | Pour comprendre, avant de vérifier |
+
+Un article de blog peut aider à **trouver** une règle. Il ne la **prouve** pas. Une réponse d’assistant automatique non plus : demandez-lui la source, puis ouvrez-la.
+
+## Trois dates sur chaque règle
+
+Une règle sans date est une rumeur. Notez toujours :
+
+1. la date du **texte** ;
+2. la date d’**application** ;
+3. la date de **votre lecture**.
+
+!exemple [La fiche de Léa] « Régime simplifié de TVA. Supprimé par la loi de finances pour 2025. S’applique au 1er janvier 2027. Lu le 12 décembre 2026 sur le site des services publics. Effet pour nos clients : quatre passent à une déclaration par trimestre. À faire : les prévenir avant Noël. »
+
+La dernière ligne fait la différence. Une veille qui ne dit pas « pour qui » et « que faire » finit dans un tiroir.
+
+## La routine
+
+- **Chaque lundi**, dix minutes : les actualités du site des impôts et d’une revue.
+- **Chaque mois**, une relecture de l’agenda.
+- **En octobre**, le projet de loi de finances : on repère, sans rien appliquer.
+- **En janvier**, la loi publiée : on met à jour toutes les fiches.
+
+%flux De l’information au conseil : Repérer > Vérifier à la source > Dater > Résumer en trois lignes > Dire qui est concerné > Agir
+
+## Un projet n’est pas une loi
+
+Chaque automne, des dizaines d’articles annoncent « ce qui change ». La moitié ne survivra pas au vote. En décembre 2026, une réforme des gains immobiliers a été discutée, puis abandonnée. Un conseil donné en octobre sur cette base aurait été faux.
+
+| Étape | Ce que l’on peut dire au client |
+| Projet déposé | « C’est envisagé, ne changez rien » |
+| Texte adopté | « C’est voté, mais pas encore applicable » |
+| Décision du Conseil constitutionnel | « Voici ce qui reste » |
+| Publication au Journal officiel | « C’est la règle, à partir de telle date » |
+
+## Mettre en forme pour les autres
+
+Un dirigeant lit une note en deux minutes. Donnez-lui quatre blocs.
+
+1. **Ce qui change**, en une phrase.
+2. **Pour qui.**
+3. **À partir de quand.**
+4. **Ce que je vous propose.**
+
+? Un article d’octobre annonce la fin d’un avantage fiscal « dès janvier ». Que faire ?
++ Noter le sujet et vérifier le texte publié avant tout conseil
+~ Prévenir tout de suite les clients que l’avantage est supprimé
+~ Ne rien faire, les projets ne passent jamais
+> Un projet peut être modifié, abandonné ou censuré. On surveille, on prépare, mais on n’affirme rien avant la publication.
+
+?! Rédigez, pour un artisan dont les ventes sont de 600 000 €, une note de veille sur la fin du régime simplifié de TVA.
+> **Ce qui change.** Le régime simplifié, avec ses deux acomptes et sa déclaration annuelle, disparaît.
+> **Pour qui.** Toutes les entreprises qui l’utilisaient, sauf les agriculteurs.
+> **À partir de quand.** Le 1er janvier 2027. Votre première déclaration portera sur le premier trimestre, à envoyer en avril.
+> **Ce que je vous propose.** Vos ventes sont sous 1 000 000 € : vous déclarerez chaque trimestre. Mettons vos factures à jour chaque mois, et mettons de côté la TVA encaissée sur un compte séparé.
+
+= Veille : Recherche régulière et organisée des nouvelles règles utiles.
+= Projet de loi : Texte proposé par le gouvernement, encore modifiable.
+= Journal officiel : Publication de l’État qui rend une loi applicable.
+
+!retenir Une règle, c’est un texte, une date et un public. S’il en manque un, ce n’est encore qu’une information.
 
 # La TVA, une idée géniale | 2
 
-En 1954, un haut fonctionnaire français, Maurice Lauré, propose une taxe d’un genre nouveau. Avant, chaque vente était taxée sur son prix entier : plus il y avait d’intermédiaires, plus le client payait. Son idée : ne taxer que la valeur **ajoutée** par chacun. Le monde entier l’a copiée.
+En 1954, un haut fonctionnaire français, Maurice Lauré, propose une taxe d’un genre nouveau. Avant, chaque vente était taxée sur son prix entier : plus il y avait d’intermédiaires, plus le client payait. Son idée : ne taxer que la valeur **ajoutée** par chacun. Plus de 170 pays l’ont copiée. Soixante-dix ans plus tard, c’est l’impôt qui rapporte le plus à la France.
 
-## Suivre une chaise
+## La lampe, du verre au salon
 
-| Étape | Vend | TVA encaissée | TVA récupérée | Verse à l’État |
-| La scierie | 100 | 20 | 0 | 20 |
-| La menuiserie | 160 | 32 | 20 | 12 |
-| Le magasin | 240 | 48 | 32 | 16 |
-| **Total** | | | | **48** |
+Suivons une lampe vendue 240 € dans un magasin.
 
-Le client paie 240 + 48 = 288 €. L’État reçoit 48 €, soit exactement 20 % du prix final. Ajoutez dix intermédiaires : le total ne bouge pas. On dit que la TVA est **neutre**.
+| Étape | Prix hors taxes | TVA facturée | TVA déjà payée | TVA versée à l’État |
+| Verrier | 50 € | 10 € | 0 € | 10 € |
+| Atelier Lumen | 120 € | 24 € | 10 € | 14 € |
+| Magasin | 200 € | 40 € | 24 € | 16 € |
+| Total | | | | 40 € |
 
-!exemple [Et si une étape sort de la chaîne ?] Supposons que la menuiserie soit exonérée, sans droit à récupérer. Elle paie 20 € de TVA à la scierie et les garde sur les bras. Elle vend donc sa chaise 180 € au lieu de 160 €. Le magasin ne voit aucune TVA sur la facture et ne récupère rien. L’exonération, qui a l’air d’un cadeau, a mis une taxe cachée dans le prix.
+Le client paie 200 € plus 40 € de TVA. L’État reçoit 40 €, en trois fois. Chaque entreprise n’a versé que la taxe sur la valeur qu’elle a **ajoutée** : 50, puis 70, puis 80 €.
 
-## Cinq questions, dans l’ordre
+Et aucune n’a rien perdu. Le magasin paie 24 € à l’atelier et verse 16 € à l’État. Il a reçu 40 € de son client. Le compte est bon.
 
-1. **Est-ce dans le champ ?** Un professionnel indépendant, un bien ou un service, un prix en échange.
-2. **Est-ce exonéré ?** Santé, enseignement, assurance, logement vide, vente hors de France.
-3. **Où est-ce taxé ?** France, autre pays de l’Union, reste du monde.
-4. **Quand ?** Livraison, encaissement, acompte.
-5. **Sur combien, à quel taux ?** Le prix hors taxes, avec les frais facturés.
+## Deux mots pour tout comprendre
 
-Beaucoup d’erreurs viennent d’une question sautée. On calcule 20 % sur une indemnité d’assurance, par exemple, alors qu’elle s’arrête à la question 1.
+La TVA facturée aux clients est la **TVA collectée**. La TVA payée aux fournisseurs est la **TVA déductible**.
+
+**TVA à payer = TVA collectée − TVA déductible.**
+
+Si le résultat est négatif, l’État doit de l’argent à l’entreprise : c’est un **crédit de TVA**. Un exportateur, un jeune atelier qui investit beaucoup sont souvent dans ce cas.
+
+!exemple [Un mois de l’atelier] Ventes : 50 000 € hors taxes, soit 10 000 € de TVA collectée. Achats : 30 000 € hors taxes, soit 6 000 € de TVA déductible. À payer : 4 000 €. L’argent encaissé pour la TVA n’a jamais appartenu à l’atelier. Il était de passage.
+
+## Une taxe neutre, sous conditions
+
+Pour une entreprise qui facture la TVA, l’impôt est **neutre**. Il ne change ni ses charges ni son bénéfice. C’est pourquoi la comptabilité enregistre les achats et les ventes **hors taxes**.
+
+La neutralité disparaît dans deux cas.
+
+1. **L’entreprise ne facture pas de TVA.** Un médecin, une petite entreprise en franchise. Elle ne récupère rien : la TVA de ses achats devient un coût.
+2. **La dépense est exclue.** Une voiture de tourisme, par exemple. La TVA payée reste à sa charge.
+
+!attention [Le trésor qui n’en est pas un] Beaucoup de jeunes entreprises dépensent l’argent de la TVA. Le 20 du mois, il manque. Un réflexe simple : un compte séparé, où l’on met la TVA à chaque encaissement.
+
+## Hors taxes, toutes taxes comprises
+
+Passer de l’un à l’autre est un geste quotidien. Sans calculatrice, retenez les fractions.
+
+| Taux | Du hors taxes au toutes taxes | La TVA dans un prix toutes taxes comprises |
+| 20 % | × 1,20 | Le prix ÷ 6 |
+| 10 % | × 1,10 | Le prix ÷ 11 |
+| 5,5 % | × 1,055 | Le prix × 5,5 ÷ 105,5 |
+
+Pourquoi un sixième ? Pour 120 €, il y a 20 € de TVA. Et 20 est bien le sixième de 120.
+
+!attention [L’erreur à 4 %] Retirer 20 % d’un prix toutes taxes comprises donne un résultat faux. 120 − 20 % = 96, et non 100. Il faut **diviser** par 1,20.
+
+## Les cinq questions de la TVA
+
+Tous les chapitres qui viennent répondent à une seule liste. Gardez-la sous les yeux.
+
+%flux Le parcours d’une opération : Champ, la TVA concerne-t-elle cette opération ? > Territoire, est-ce la TVA française ? > Taux et base, combien ? > Exigibilité, quel mois ? > Déduction, qui récupère ?
+
+Un sujet d’examen est une pile d’opérations. Pour chacune, les cinq questions donnent la réponse et la justification.
+
+? Une lampe est affichée 180 € toutes taxes comprises, au taux de 20 %. Quelle est la TVA ?
++ 30 €
+~ 36 €
+~ 32 €
+> 180 ÷ 6 = 30 €. Le prix hors taxes est de 150 €, et 150 × 20 % = 30 €. Calculer 20 % de 180 est l’erreur classique.
+
+?! Un ébéniste achète 6 000 € de bois hors taxes et vend un meuble 15 000 € hors taxes, au taux de 20 %. Calculez la TVA qu’il verse. Retrouvez ce montant par la valeur ajoutée.
+> **Par différence.** Collectée : 3 000 €. Déductible : 1 200 €. À payer : 1 800 €.
+> **Par la valeur ajoutée.** 15 000 − 6 000 = 9 000 €. Puis 9 000 × 20 % = 1 800 €.
+> **Conclusion.** Les deux chemins se rejoignent. L’entreprise verse la taxe sur ce qu’elle a ajouté, rien de plus.
+
+= TVA collectée : Taxe facturée aux clients pour le compte de l’État.
+= TVA déductible : Taxe payée aux fournisseurs, que l’entreprise peut récupérer.
+= Crédit de TVA : Somme due par l’État quand la TVA déductible dépasse la TVA collectée.
+= Neutralité : Qualité d’une taxe qui ne change ni les coûts ni les choix des entreprises.
+
+!retenir Chacun paie sur ce qu’il ajoute, et le client paie tout. L’entreprise n’est que le facteur.
+
+# Qui entre dans le champ ? | 2
+
+Léa a une liste de vingt opérations et un surligneur. « Ce dividende, il est soumis à la TVA ? » « Non. » « Donc il est exonéré ? » Marc fronce les sourcils. « Surtout pas. Il est **hors du champ**. Ce n’est pas la même chose, et un jour cette différence te coûtera deux points, ou deux mille euros. »
+
+## Les trois conditions
+
+Une opération entre dans le champ de la TVA si elle réunit trois éléments.
+
+1. Une **livraison de bien** ou une **prestation de services**.
+2. Effectuée **à titre onéreux** : quelque chose est donné en échange.
+3. Par un **assujetti** qui agit en tant que tel.
+
+## Quelque chose en échange
+
+Il faut un **lien direct** entre le service rendu et la somme reçue. Le juge pose deux questions. Le client obtient-il un avantage précis ? Le prix correspond-il à cet avantage ?
+
+| Somme reçue | Lien direct ? | Dans le champ ? |
+| Prix d’une réparation | Oui | Oui |
+| Indemnité versée par l’assurance après un incendie | Non, elle répare un dommage | Non |
+| Subvention qui comble un déficit | Non | Non |
+| Subvention qui réduit le prix de chaque billet vendu | Oui, elle complète le prix | Oui |
+| Dividende | Non, il rémunère un placement | Non |
+| Pénalité de retard payée par un client | Non | Non |
+
+Un échange compte aussi. Si l’atelier donne dix lampes à un photographe contre des photos, il y a deux ventes, donc deux TVA.
+
+## Qui est assujetti ?
+
+Un **assujetti** exerce une **activité économique**, de façon **indépendante**, quels que soient sa forme, son but et ses bénéfices.
+
+- **Économique** : produire, vendre, rendre des services, exploiter un bien pour en tirer des recettes.
+- **Indépendante** : ce n’est pas le cas d’un salarié. Il a un employeur, des horaires et des ordres.
+
+Un particulier qui vend son vieux canapé n’est pas assujetti. Un particulier qui achète et revend cinquante canapés par an l’est.
+
+!exemple [Le dirigeant] Inès préside l’Atelier Lumen. Sa rémunération n’est pas soumise à la TVA : elle agit au nom de la société, et non pour son propre compte. Si elle facture, à côté, des cours de dessin à une école, elle devient assujettie pour cette activité.
+
+## Imposables par nature, imposables par la loi
+
+La plupart des opérations sont imposables **par nature** : elles remplissent les trois conditions. D’autres le sont parce qu’un texte le dit, même sans client.
+
+| Opération imposable par la loi | Pourquoi ? |
+| Importation | Un bien étranger doit être taxé comme un bien français |
+| Acquisition intracommunautaire | Même raison, à l’intérieur de l’Union |
+| Livraison à soi-même | Éviter qu’un usage privé échappe à la taxe |
+
+## Trois statuts à ne jamais mélanger
+
+| Statut | Facture-t-il la TVA ? | Récupère-t-il ? | Exemple |
+| Assujetti soumis | Oui | Oui | Atelier Lumen |
+| Assujetti exonéré | Non | Non, en principe | Médecin, banque |
+| Non assujetti | Non | Non | Particulier, salarié, société qui ne fait que détenir des titres |
+
+Pour la facture, le médecin et le particulier se ressemblent. Pour le droit, non. Le médecin est **dans** le champ, mais un texte l’exonère. Le jour où il vend un tableau de sa salle d’attente ou loue son parking, la TVA peut le rattraper.
+
+%matrice Quatre cases pour toutes les opérations : Imposable = TVA facturée, TVA récupérée > Exonérée avec récupération = Exportation, vente à une entreprise de l’Union > Exonérée sans récupération = Soins, assurances, logement loué vide > Hors du champ = Dividende, indemnité, salaire
+
+## La vente d’une entreprise entière
+
+Quand un commerçant vend son fonds complet à un autre commerçant soumis à la TVA, la loi **dispense** l’opération. Pas de TVA à facturer, pas de TVA à récupérer, aucune correction du passé. L’acheteur est réputé continuer la personne du vendeur. On parle de transmission d’une **universalité**.
+
+? Une commune verse 10 000 € à un théâtre privé pour qu’il propose des billets à moitié prix aux élèves, soit 5 € par billet vendu. Cette somme est…
++ dans le champ, car elle complète le prix de chaque billet
+~ hors du champ, car c’est une subvention
+~ exonérée, car elle vient d’une commune
+> Le mot « subvention » ne suffit pas. Ici, la somme dépend du nombre de billets et en réduit le prix : le lien est direct.
+
+?! Classez et justifiez : a) l’Atelier Lumen vend une lampe à un salarié ; b) il touche 4 000 € de dividendes ; c) son assureur lui verse 9 000 € après un dégât des eaux ; d) il loue un stand à un voisin pendant une foire ; e) Inès vend sa bicyclette personnelle.
+> **a.** Livraison d’un bien, à titre onéreux, par un assujetti : imposable. Le client est salarié, cela ne change rien.
+> **b.** Hors du champ : un dividende n’est pas le prix d’un service.
+> **c.** Hors du champ : l’indemnité répare un dommage.
+> **d.** Prestation de services rémunérée : imposable.
+> **e.** Inès agit comme particulière : hors du champ.
+
+= Assujetti : Personne qui exerce de façon indépendante une activité économique.
+= Lien direct : Rapport précis entre le prix payé et l’avantage reçu.
+= Opération hors du champ : Opération que la TVA ignore totalement.
+= Opération exonérée : Opération du champ de la TVA qu’un texte dispense de taxe.
+= Universalité : Ensemble de biens transmis en bloc, comme un fonds de commerce, dispensé de TVA.
+
+!retenir D’abord le champ, ensuite l’exonération. « Hors du champ » et « exonéré » donnent la même facture, mais pas les mêmes conséquences.
+
+# Exonérations et options | 2
+
+Le cabinet dentaire du deuxième étage refait sa salle d’attente. Devis : 24 000 € toutes taxes comprises. « On récupère les 4 000 € ? » demande la dentiste. Marc secoue la tête. « Vos soins sont exonérés. Vous ne facturez rien, vous ne récupérez rien. » Elle soupire : « Je croyais qu’une exonération était un cadeau. » Pas toujours.
+
+## Deux familles d’exonérations
+
+| Famille | TVA sur la vente | TVA sur les achats | Raison |
+| Avec droit à récupération | Non | Récupérée | La taxe sera payée dans un autre pays |
+| Sans droit à récupération | Non | Perdue | L’activité est protégée ou taxée autrement |
+
+La première famille est un vrai avantage : exportations et livraisons vers des entreprises de l’Union. La seconde est ambiguë. Elle évite une taxe au client final, mais fait payer celle des achats au professionnel.
+
+## Les exonérations sans récupération
+
+- **La santé** : soins des médecins, dentistes, infirmiers, kinésithérapeutes, hôpitaux.
+- **L’enseignement** : écoles, universités, cours donnés par une personne seule. La formation professionnelle continue est exonérée si l’organisme a demandé une attestation.
+- **La banque et l’assurance** : intérêts d’un prêt, primes. Les commissions de certains services bancaires sont taxées, parfois sur option.
+- **Le logement loué**, vide ou meublé, sans services d’hôtel.
+- **Certaines associations** : services rendus aux membres, sous conditions de gestion désintéressée.
+- **Les immeubles achevés depuis plus de cinq ans**, sauf option.
+
+Un même professionnel peut sortir de l’exonération. Un chirurgien qui opère pour guérir est exonéré. S’il opère pour la seule apparence, sans but médical, il est taxé.
+
+## Louer des murs : le tableau à connaître
+
+| Ce qui est loué | Régime |
+| Logement vide | Exonéré, sans option possible |
+| Logement meublé, sans services | Exonéré, sans option possible |
+| Meublé avec services proches de l’hôtel | Imposable |
+| Local professionnel **équipé** | Imposable |
+| Local professionnel **nu** | Exonéré, mais **option possible** |
+| Parking | Imposable, sauf s’il accompagne un logement exonéré |
+
+## L’option pour la TVA
+
+Certaines activités exonérées peuvent **choisir** la TVA. Le cas classique est la location d’un local professionnel nu.
+
+!exemple [Madame Aubry et ses murs] Madame Aubry possède un local de 300 000 €. Elle le loue 2 000 € par mois à l’Atelier Lumen et veut refaire la toiture : 60 000 € plus 12 000 € de TVA.
+! **Sans option** : elle ne facture pas de TVA, et perd les 12 000 €.
+! **Avec option** : elle facture 400 € de TVA par mois et récupère les 12 000 €. L’atelier, qui facture la TVA, récupère les 400 €. Tout le monde y gagne.
+
+L’option se demande par lettre au service des impôts, local par local. Elle engage plusieurs années : on ne peut la dénoncer qu’à partir de la neuvième année civile qui suit. Si le locataire ne facture pas de TVA, le bail doit la mentionner clairement. Un locataire médecin, lui, n’aimera pas l’option : ses 400 € seraient perdus.
+
+| Locataire | Que penser de l’option ? |
+| Soumis à la TVA | Neutre pour lui, utile au propriétaire |
+| Exonéré, comme un médecin ou une banque | Coûteuse pour lui, à négocier |
+
+## La franchise : une exonération par la taille
+
+Une petite entreprise peut ne pas facturer la TVA tant que ses ventes restent sous un seuil. C’est la **franchise en base**.
+
+| Activité, de 2026 à 2028 | Seuil de l’année précédente | Seuil de l’année en cours |
+| Ventes, logement | 85 000 € | 93 500 € |
+| Services | 37 500 € | 41 250 € |
+
+Au-delà du second seuil, la TVA s’applique dès le jour du dépassement. En franchise, la facture porte la phrase « TVA non applicable », avec l’article de la loi. Écrire quand même une TVA oblige à la **verser**.
+
+La franchise n’est pas toujours une bonne idée. Avec des clients professionnels et de gros achats, mieux vaut y renoncer : c’est l’option pour le paiement de la TVA, valable deux ans.
+
+? Un propriétaire loue un local nu à une banque. Il demande votre avis sur l’option pour la TVA.
++ Elle lui permet de récupérer la TVA de ses travaux, mais elle coûtera à la banque
+~ Elle est interdite, car le locataire est une banque
+~ Elle est neutre pour tous les deux
+> L’option dépend du local et de l’usage, pas du statut du locataire. Mais une banque récupère très peu : la TVA du loyer deviendrait une charge pour elle.
+
+?! Une professeure de dessin donne des cours particuliers, seule, pour 30 000 € par an, et vend ses tableaux et du matériel pour 12 000 €. Doit-elle facturer la TVA ?
+> **Les cours.** Donnés personnellement, ils sont exonérés comme enseignement. Aucune TVA, aucune récupération.
+> **Les ventes.** Elles sont dans le champ et imposables. Mais 12 000 € est très en dessous de 85 000 € : la franchise s’applique.
+> **Conclusion.** Elle ne facture aucune TVA. Ses factures de vente portent la phrase « TVA non applicable ». Si elle achète un gros équipement pour ses ventes, elle peut comparer avec l’option.
+
+= Exonération avec droit à déduction : Dispense de TVA sur la vente qui laisse récupérer la TVA des achats.
+= Option : Choix de soumettre à la TVA une opération normalement exonérée.
+= Franchise en base : Régime des petites entreprises qui ne facturent pas la TVA et ne la récupèrent pas.
+
+!retenir Une exonération protège le client, rarement le vendeur. Avant d’applaudir, regardez la TVA perdue sur les achats.
+
+# Le taux et la base | 2
+
+Au café, deux tickets, la même table. Le croque-monsieur : 10 %. Le verre de vin : 20 %. La bouteille d’eau à emporter : 5,5 %. « Ils font exprès », râle Inès. Oui, un peu. Chaque taux raconte un choix du Parlement. À l’examen, le taux est presque toujours donné. La **base**, elle, ne l’est jamais.
+
+## Les quatre taux
+
+| Taux | Pour quoi ? |
+| 20 % | La règle générale : tout ce qui n’est pas ailleurs |
+| 10 % | Restaurant sur place, transport de voyageurs, hôtel, travaux dans un logement ancien, médicaments non remboursés |
+| 5,5 % | Aliments, livres, eau, travaux qui économisent l’énergie, billets de cinéma et de spectacle |
+| 2,1 % | Presse, médicaments remboursés |
+
+La Corse et les départements d’outre-mer ont leurs propres taux. Quand une vente réunit plusieurs éléments séparables, chacun suit son taux. Quand un élément domine et que les autres l’accompagnent, tout suit le principal.
+
+!exemple [Un livre et son jouet] Une librairie vend un livre avec une peluche, 25 € le lot. Les deux ont une valeur propre : on partage le prix. Une notice livrée avec une lampe, elle, suit la lampe : personne n’achète la notice.
 
 ## Ce qui entre dans la base
 
-On taxe tout ce que le client paie pour obtenir le bien : le prix, l’emballage, le transport, les intérêts réclamés pour la commande. On retire les **remises**, si elles figurent sur la facture. Les pénalités de retard de paiement, elles, sont hors du champ : elles réparent un dommage.
+La **base d’imposition** est tout ce que le vendeur reçoit, ou doit recevoir, en échange de la vente.
 
-?! Une lampe est vendue 500 € hors taxes. La facture ajoute 30 € de port et retire 10 % de remise sur la lampe. Quel est le total à payer, au taux de 20 % ?
-> Lampe après remise : 500 − 50 = 450 €. Port : 30 €. Base : 480 €.
-> TVA : 480 × 20 % = 96 €.
-> Total : 576 € toutes taxes comprises.
+| À ajouter au prix | À retirer, ou à ne pas compter |
+| Frais de port et d’emballage facturés | Rabais, remises, ristournes |
+| Commissions, frais de dossier | Escompte pour paiement rapide |
+| Taxes et droits, sauf la TVA elle-même | Débours, avancés au nom du client |
+| Assurance facturée par le vendeur | Intérêts et pénalités pour paiement tardif |
 
-## Les immeubles, en deux phrases
+!attention [La TVA dépend de la facture] Une remise accordée **après** la facture n’efface pas la taxe toute seule. Il faut une facture d’avoir. Sans elle, le vendeur doit la TVA sur l’ancien prix.
 
-Un immeuble **neuf**, achevé depuis cinq ans au plus, est vendu avec TVA par un professionnel. Un immeuble **ancien** est exonéré, sauf si le vendeur choisit la TVA. Ce choix a un intérêt : le vendeur garde la taxe récupérée sur ses travaux.
+## Les débours, un piège discret
 
-? Une société d’assurance facture ses contrats sans TVA. Que se passe-t-il pour la TVA de ses ordinateurs ?
-+ Elle ne peut pas la récupérer
-~ Elle la récupère, car l’achat est professionnel
-~ Elle la récupère à moitié, toujours
-> L’assurance est exonérée sans droit à récupérer. La TVA devient un coût.
+Un **débours** est une somme que l’on paie au nom et pour le compte du client. L’avocat qui avance 100 € de frais de greffe récupère 100 €, sans TVA. Trois conditions :
 
-= Neutralité de la TVA : Le nombre d’intermédiaires ne change pas la taxe finale.
-= Base d’imposition : Somme sur laquelle on calcule la TVA, frais compris, remises déduites.
+1. agir sur un **ordre** du client ;
+2. lui rendre un **compte exact**, au centime ;
+3. pouvoir **justifier** la dépense.
 
-!retenir Champ, exonération, lieu, date, base. Cinq questions, toujours dans cet ordre, et la TVA devient calme.
+Un forfait « frais de déplacement 80 € » n’est pas un débours. C’est un élément du prix, donc soumis à la TVA.
 
-# Dix factures, dix réponses | 2
+!exemple [Une facture à lire] L’atelier facture 1 000 € de lampes, 50 € de transport, et accorde 5 % de remise sur les lampes. Il propose 1 % d’escompte pour un paiement sous huit jours.
+! Base : 950 + 50 = 1 000 €. Escompte : si le client le prend, la base baisse à 990 €. TVA : 198 €, ou 200 € sans escompte.
 
-Marc a étalé dix factures sur la grande table. « Pour chacune, une seule question : l’Atelier Lumen doit-il de la TVA française ? » Cachez la colonne de droite avec une feuille, et jouez avec lui.
+## Le client qui ne paie pas
 
-| L’opération | TVA française ? Pourquoi |
-| Lampes livrées à un hôtel de Nancy | Oui, 20 %. Vente en France, due à la livraison |
-| Lampes vendues à un magasin de Bruxelles, numéro de TVA valable | Non. Livraison intracommunautaire, exonérée |
-| Lampe envoyée à un particulier de Bruxelles, 3 000 € de ventes à distance dans l’année | Oui. Le total reste sous 10 000 € |
-| La même vente, une fois les 10 000 € dépassés | Non. TVA belge, déclarée au guichet unique |
-| Lampes vendues à un musée de Genève | Non. Exportation, avec la preuve de sortie |
-| Dessin d’une lampe pour une société de Milan | Non. Service à un professionnel : TVA italienne, déclarée par lui |
-| Pose de lampes dans un immeuble de Sarrebruck | Non. L’immeuble est en Allemagne : TVA allemande |
-| Camionnette louée deux jours à Nancy à une société allemande | Oui. Location courte, taxée là où le véhicule est remis |
-| Dividende reçu d’une filiale | Non. Hors du champ, aucun service en échange |
-| Indemnité versée par l’assureur après un incendie | Non. Hors du champ, elle répare un dommage |
+La TVA a été versée à l’État, mais le client a disparu. Pour la récupérer, la créance doit être **définitivement irrécouvrable** : toutes les relances ont échoué, un certificat le prouve, ou une procédure collective est ouverte. L’entreprise envoie alors une copie de la facture avec une mention précise : prix et taxe restés impayés, taxe non déductible.
 
-Moins de sept bonnes réponses ? Relisez la leçon sur les frontières avant de continuer.
+Pour une vente simplement annulée, une facture d’avoir suffit.
 
-## Et le bon mois ?
+## La marge, une base réduite
 
-Une bonne réponse sur le lieu ne suffit pas. Il faut encore la **date**.
+Certains vendeurs ne sont taxés que sur leur **marge**. C’est le cas des biens d’occasion achetés à des particuliers. Le vélo a déjà supporté la TVA une fois. Le taxer de nouveau sur tout son prix serait injuste. Nous ferons ce calcul au chapitre des biens d’occasion.
 
-| Situation | Mois de la TVA |
-| Lampes livrées le 30 juin, payées en août | Juin |
-| Lampes à livrer en juillet, acompte reçu en juin | Juin, pour l’acompte |
-| Pose facturée en juin, payée en août | Août |
-| Pose facturée en juin, entreprise ayant choisi les débits | Juin |
-| Verre acheté en Italie, livré le 20 juin, facture du 28 juin | Juin |
+? Un artisan facture 500 € de travaux, plus 40 € de « frais de déplacement ». Quelle est sa base ?
++ 540 €
+~ 500 €
+~ 500 €, et 40 € de débours
+> Le forfait de déplacement fait partie du prix du service. Ce n’est pas un débours : aucun compte exact n’est rendu, et l’artisan n’a pas agi au nom du client.
 
-!scene [Le piège du vendredi] « Le client a payé l’acompte ce matin, on déclarera à la livraison », dit un stagiaire.
-! Marc secoue la tête. « C’était vrai avant 2023. Aujourd’hui, l’acompte sur un bien rend la taxe exigible tout de suite. »
-! « Mais mon livre dit… »
-! « Quelle année, ton livre ? »
+?! L’Atelier Lumen vend des lampes pour 8 000 € hors taxes. Remise de 10 %. Port : 300 €. Escompte de 2 % sur les lampes et le port, pris par le client. Taux de 20 %. Calculez la base, la TVA et le total.
+> **Net commercial.** 8 000 − 800 = 7 200 €.
+> **Avec le port.** 7 200 + 300 = 7 500 €.
+> **Escompte.** 7 500 × 2 % = 150 €. Base : 7 350 €.
+> **TVA.** 7 350 × 20 % = 1 470 €. Total : 8 820 €.
 
-## Trois preuves pour une vente sans TVA
+= Base d’imposition : Tout ce que le vendeur reçoit en échange de la vente, hors TVA.
+= Débours : Somme avancée au nom du client et remboursée au centime près.
+= Facture d’avoir : Facture qui annule ou réduit une facture précédente.
+= Créance irrécouvrable : Somme que le client ne paiera jamais, preuve à l’appui.
 
-Quand une vente intracommunautaire est contrôlée, l’administration cherche trois papiers.
+!retenir Tout ce que le client paie pour obtenir la chose entre dans la base. Ce qu’il paie pour réparer un retard, ou au nom d’un autre, n’y entre pas.
 
-1. Le **numéro de TVA** du client, vérifié le jour de la vente. Gardez la capture d’écran.
-2. La **preuve du transport** : lettre de voiture, bon signé à l’arrivée.
-3. L’**état récapitulatif** des ventes, envoyé chaque mois.
+# Le bon mois | 2
 
-S’il en manque un, la vente peut redevenir taxable. Et le client, lui, est déjà loin.
+Le 28 mars, une lampe part de l’atelier. Le client paiera en mai. Le même jour, Omar, l’ébéniste, finit de réparer une armoire. Il sera payé en avril. Deux travaux finis le même jour, deux dates pour la TVA. Se tromper de mois ne change pas l’impôt total. Cela change les pénalités.
 
-## Au Luxembourg, la même histoire
+## Deux mots, deux moments
 
-!luxembourg Un magasin de Luxembourg achète 5 000 € de lampes à l’Atelier Lumen. La facture ne porte pas de TVA. L’acheteur déclare 17 % au Luxembourg, soit 850 €, et récupère ces 850 € sur la même déclaration s’il a un droit complet. Une vente, deux déclarations, zéro euro déboursé.
+- Le **fait générateur** est l’événement qui crée la taxe : la livraison du bien, la fin du service.
+- L’**exigibilité** est le moment où l’État peut la réclamer. C’est elle qui fixe le mois de la déclaration, et qui ouvre la récupération chez le client.
 
-? Un salon de coiffure de Nancy, en franchise de TVA, reçoit une lampe de l’Atelier Lumen. Que contient la facture ?
-+ 20 % de TVA, que le salon ne pourra pas récupérer
-~ Aucune TVA, car le client est en franchise
-~ Une TVA autoliquidée
-> La franchise du client ne change rien pour le vendeur. Mais le salon ne facture pas de TVA, donc il ne récupère rien.
+| Opération | Fait générateur | Exigibilité |
+| Livraison d’un bien | Livraison | Livraison, ou acompte encaissé avant |
+| Prestation de services, travaux | Fin du service | Encaissement, acompte compris |
+| Service avec option pour les débits | Fin du service | Facture, ou acompte encaissé avant |
+| Acquisition dans l’Union | Livraison | Facture, au plus tard le 15 du mois suivant la livraison |
+| Service acheté à une entreprise étrangère, autoliquidé | Fin du service | Fin du service, ou acompte versé |
+| Importation | Entrée du bien | Entrée du bien |
 
-?! L’Atelier Lumen vend une lampe 240 € toutes taxes comprises à une habitante de Liège. C’est sa première vente en Belgique et ses ventes à distance de l’année sont de 1 500 €. Quel montant de TVA, et pour quel État ?
-> Le total des ventes à distance reste sous 10 000 € : la TVA est française.
-> Prix hors taxes : 240 ÷ 1,20 = 200 €. TVA : 40 €, pour la France.
-> L’atelier pourrait choisir la TVA belge dès le premier euro, mais il n’y est pas obligé.
+## Pour un bien : la livraison
 
-= Guichet unique : Site où l’on déclare en une fois la TVA due dans plusieurs pays de l’Union.
-= État récapitulatif : Liste mensuelle des ventes faites à des entreprises d’autres pays de l’Union.
+La **livraison** est le moment où l’acheteur peut disposer du bien comme un propriétaire. Une facture envoyée avant n’avance rien. Un paiement tardif ne retarde rien. Une clause de réserve de propriété non plus.
 
-!retenir Le client d’abord, l’objet ensuite, le lieu enfin. Et une preuve pour chaque euro non taxé.
+!attention [L’acompte, depuis 2023] Depuis le 1er janvier 2023, un **acompte** encaissé avant la livraison d’un bien rend la TVA exigible, à hauteur de l’acompte. Beaucoup d’anciens livres disent encore le contraire.
 
-# Récupérer la TVA sans se faire reprendre | 2
+## Pour un service : l’argent
 
-La TVA collectée ne vous appartient pas. La TVA récupérable, si. C’est la seule partie de la déclaration où l’on peut gagner de l’argent en travaillant bien, et en perdre en travaillant trop vite.
+Le prestataire ne doit la TVA que lorsqu’il est **payé**. Chaque encaissement compte, même partiel. Encore faut-il savoir à quelle date l’argent est encaissé.
 
-## Le tri de Marc
+| Moyen de paiement | Date d’encaissement |
+| Espèces, chèque | Remise au créancier |
+| Virement | Inscription sur le compte du créancier |
+| Carte | Paiement par le client |
+| Lettre de change | Échéance, même si la banque l’escompte avant |
 
-| Dépense | Bon réflexe |
-| Voiture de tourisme, vélo de fonction | Non, même avec une belle facture |
-| Camionnette, vélo cargo | Oui |
-| Péage, parking de la camionnette | Oui |
-| Billet de train du commercial | Non |
-| Repas avec un client | Oui, avec son nom sur le ticket |
-| Facture sans le mot TVA | Non, impossible à prouver |
+## L’option pour les débits
 
-!exemple [La voiture à deux places] Un modèle vendu comme voiture existe aussi en version « société » : la banquette arrière est retirée, l’espace devient un coffre. L’administration l’accepte comme véhicule utilitaire s’il n’est pas facile de remettre des sièges. La TVA redevient récupérable. Le détail qui change tout est sur la carte grise.
+Un prestataire peut choisir de payer la TVA dès qu’il **facture**. Il écrit au service des impôts, et l’option commence le premier jour du mois suivant. Elle porte sur l’ensemble de ses services, sauf activités vraiment distinctes. Elle ne retarde jamais la taxe sur un acompte. La facture porte la mention « Option pour le paiement de la taxe d’après les débits ».
 
-## Quand l’activité est mélangée
+| Pour | Contre |
+| La TVA suit les factures : un seul suivi | On avance la taxe si le client tarde |
+| Le client récupère dès la facture : argument commercial | Un impayé coûte deux fois, le temps d’une procédure |
+| Moins d’erreurs lors d’un contrôle | L’option vaut pour tous les clients, bons et mauvais payeurs |
 
-Le Théâtre du Pont vend des billets, taxés, et donne des cours de formation, exonérés dans son cas. En 2025, 50 % de ses recettes ouvraient droit à récupérer. Il achète cette année-là des projecteurs : 30 000 € hors taxes, 6 000 € de TVA. Ils servent à tout.
+!exemple [Combien coûte l’option ?] Un installateur facture 30 000 € hors taxes par mois. Ses clients paient à 60 jours. TVA mensuelle : 6 000 €. Avec l’option, il avance deux mois de taxe : 12 000 € en permanence. Si sa banque lui prête à 5 %, cela coûte 600 € par an, et surtout une réserve d’argent en moins.
 
-- TVA récupérée en 2025 : 6 000 × 0,50 = **3 000 €**.
-- Coût des projecteurs : 30 000 + 3 000 = 33 000 €. La TVA perdue est entrée dans le prix.
+## Le miroir du client
 
-## Le film des cinq années
+Le droit à déduction naît chez le client quand la taxe devient exigible chez le fournisseur.
 
-Le théâtre n’est pas quitte. Pendant cinq ans, on compare chaque année au point de départ.
+- Un **bien** livré en mars, payé en mai : le client récupère en mars.
+- Un **service** facturé en mars, payé en mai : le client récupère en mai.
+- Le même service, avec l’option : le client récupère en mars.
 
-| Année | Part taxée | Écart | Conséquence |
-| 2025 | 0,50 | | Point de départ |
-| 2026 | 0,55 | + 0,05 | Rien |
-| 2027 | 0,72 | + 0,22 | On récupère 264 € |
-| 2028 | 0,35 | − 0,15 | On rend 180 € |
+Le vendeur et l’acheteur regardent donc toujours le même calendrier.
 
-Vérifions 2027 : 6 000 × 0,22 ÷ 5 = 264 €. Et 2028 : 6 000 × 0,15 ÷ 5 = 180 €.
+%flux Une vente de lampes avec acompte : Commande, rien > Acompte de 1 200 €, TVA de 200 € > Livraison, TVA sur le reste > Paiement du solde, rien
 
-!attention On compare toujours avec l’année d’**achat**, jamais avec l’année d’avant. C’est l’erreur la plus fréquente.
+? Un architecte, sans option, envoie sa facture le 5 mai et reçoit le virement le 2 juillet. Sa cliente, une SAS, récupère la TVA…
++ en juillet
+~ en mai
+~ en juin
+> C’est un service, sans option. La taxe est exigible à l’encaissement, en juillet. La cliente récupère le même mois.
 
-## Vendre avant la fin du film
+?! Classez dans le bon mois la TVA de l’Atelier Lumen : a) lampes livrées le 30 avril pour 5 000 €, payées en juin ; b) pose facturée 2 000 € le 28 avril, payée pour moitié le 10 mai ; c) acompte de 1 200 € toutes taxes comprises reçu le 15 avril pour des lampes livrées en juin. Taux de 20 %, sans option.
+> **a.** Bien : la livraison rend la taxe exigible. Avril : 5 000 × 20 % = 1 000 €.
+> **b.** Service : l’encaissement. Mai : 1 000 × 20 % = 200 €. Le reste suivra le second paiement.
+> **c.** Acompte sur un bien : exigible à l’encaissement. Avril : 1 200 ÷ 6 = 200 €.
+> **Total d’avril :** 1 200 €. **Mai :** 200 €.
 
-En 2028, le théâtre vend ses projecteurs, avec TVA. Quatre années sont écoulées, l’année en cours comptant pour une entière. Il en reste une.
+?! Un client propose à Omar : « Prenez l’option pour les débits, je récupérerai plus vite. » Omar facture 10 000 € hors taxes par mois et attend 45 jours. Que lui conseillez-vous ?
+> **Règle.** L’option avance la TVA au jour de la facture, pour tous les clients.
+> **Calcul.** TVA mensuelle : 2 000 €. Un mois et demi d’attente : environ 3 000 € avancés en permanence.
+> **Conseil.** Refuser l’option si la trésorerie est tendue. Proposer plutôt au client une remise contre un paiement comptant : chacun y gagne, et la TVA reste alignée sur l’argent.
 
-La vente est taxée. Pour l’année restante, c’est comme si les projecteurs servaient à une activité taxée à 100 %. Le théâtre récupère donc la part qu’il n’avait pas eue : 6 000 × (1 − 0,50) × 1/5 = **600 €**.
+= Fait générateur : Événement qui fait naître l’impôt.
+= Exigibilité : Moment à partir duquel l’État peut réclamer la taxe.
+= Option pour les débits : Choix de payer la TVA des services dès la facture.
+= Acompte : Paiement partiel fait avant la livraison ou la fin du service.
 
-Sans TVA sur la vente, ce serait l’inverse : il rendrait 6 000 × 0,50 × 1/5 = 600 €.
+!retenir Un bien : la livraison. Un service : l’argent. Un acompte : tout de suite, dans les deux cas.
 
-? Un immeuble est acheté avec 90 000 € de TVA, toute récupérée. Il est vendu sans TVA pendant la cinquième année. Combien rendre ?
-+ 67 500 €
-~ 18 000 €
-~ 90 000 €
-> Vingt ans de surveillance, cinq écoulés, quinze restants : 90 000 × 15/20 = 67 500 €.
+# Vendre un objet au loin | 2
 
-?! Une clinique vétérinaire, taxée à 20 %, ouvre une école privée exonérée. Recettes de l’année : 300 000 € de soins, 100 000 € de cours. Elle achète un logiciel commun : 8 000 € hors taxes. Combien de TVA récupérer ?
-> TVA payée : 8 000 × 20 % = 1 600 €.
-> Coefficient de taxation : 300 000 ÷ 400 000 = 0,75. Les deux autres coefficients valent 1.
-> TVA récupérée : 1 600 × 0,75 = 1 200 €. Les 400 € restants s’ajoutent au coût du logiciel.
+Lundi, trois cartons quittent l’atelier. Le premier va chez un magasin de Trèves. Le deuxième chez une famille de Milan. Le troisième dans un hôtel de Lausanne. Trois lampes identiques, au même prix. Une seule porte de la TVA française, et encore, cela dépend de l’année.
 
-= Coefficient de référence : Part de TVA calculée l’année de l’achat, qui sert de comparaison ensuite.
-= Régularisation globale : Correction faite en une seule fois, lors de la vente du bien.
+## Le principe : taxer là où l’on consomme
 
-!retenir La facture ouvre la porte. L’usage dit combien. Et pour les gros achats, l’histoire dure cinq ou vingt ans.
+La TVA est un impôt sur la consommation. Quand un objet part, la taxe devrait partir avec lui. Tout le système sert à cela : détaxer au départ, taxer à l’arrivée.
 
-# Le grand tri : du résultat comptable au résultat fiscal | 3
+| Destination | Client | Nom de l’opération | TVA française ? |
+| Union européenne | Entreprise avec un numéro de TVA | Livraison intracommunautaire | Non, exonérée |
+| Union européenne | Particulier | Vente à distance | Cela dépend du seuil |
+| Hors de l’Union | Tous | Exportation | Non, exonérée |
 
-« Combien avons-nous gagné ? » Marc pourrait donner deux réponses. La première vient des comptes. La seconde vient du Code général des impôts. Entre les deux, il y a un tableau, et ce tableau est la question reine de l’épreuve.
+Dans les deux cas d’exonération, l’atelier **garde** son droit de récupérer la TVA sur ses achats.
 
-## La règle des trois colonnes
+## Vendre à une entreprise de l’Union
 
-Pour chaque ligne, écrivez : la **règle**, puis **ajouter**, **retirer** ou **rien**. N’en sautez aucune.
+La **livraison intracommunautaire** est exonérée si quatre conditions sont réunies.
 
-%flux Le passage : Résultat comptable > Ajouter les charges refusées > Retirer les produits non taxés > Résultat fiscal > Impôt
+1. Le vendeur est un assujetti qui agit comme tel.
+2. L’acheteur est assujetti dans un autre pays de l’Union et donne un **numéro de TVA valable**.
+3. Le bien est réellement **transporté** hors de France vers un autre pays de l’Union.
+4. Le vendeur envoie chaque mois un **état récapitulatif** de ces ventes.
 
-## Le dossier de l’Atelier Lumen
+Le numéro se vérifie sur le site européen VIES, et l’on garde la preuve de la recherche. Pour le transport, il faut au moins deux documents concordants : lettre de voiture signée, facture du transporteur, assurance, paiement.
 
-L’atelier est une petite société au taux réduit. Son capital est entièrement versé. Bénéfice comptable : 61 000 €, après 18 000 € d’impôt sur les sociétés.
+La facture porte les **deux numéros** de TVA et la raison de l’absence de taxe.
 
-| Élément de l’année | Règle | Effet |
-| Impôt sur les sociétés, 18 000 | Jamais déductible | + 18 000 |
-| Pénalité de retard de TVA, 250 | Sanction | + 250 |
-| Sortie en yacht avec des clients, 3 000 | Dépense de luxe | + 3 000 |
-| Repas avec des fournisseurs, 2 400 | Intérêt de l’entreprise, justifiés | Rien |
-| Taxes sur les voitures de tourisme, 500 | Refusées à l’impôt sur les sociétés | + 500 |
-| Provision pour garanties, calculée sur cinq ans de statistiques, 4 000 | Précise et probable | Rien |
-| Provision pour départs à la retraite, 5 000 | Refusée par la loi | + 5 000 |
-| Reprise d’une provision refusée l’an dernier, 1 500 | Déjà taxée | − 1 500 |
-| Perte de change latente, 700 | Admise | − 700 |
-| Provision pour cette perte de change, 700 | Refusée, sinon double déduction | + 700 |
-| Gain de change latent, 900 | Taxé tout de suite | + 900 |
-| Don à une association, 1 500 | Refusé en charge, mais donne une réduction | + 1 500 |
-| Dividendes d’une filiale détenue à 10 %, 6 000 | 95 % exonérés | − 5 700 |
-| Intérêts du compte d’Inès : 50 000 € à 5 %, maximum 4,2 % | Partie au-dessus du maximum refusée | + 400 |
+!attention [Un numéro qui n’existe pas] Sans numéro valable au jour de la vente, l’exonération tombe. L’atelier devra la TVA, prise sur sa propre marge, puisque le client ne l’aura pas payée. Vérifier prend dix secondes.
 
-Le total des ajouts est de 30 250 €. Le total des retraits est de 7 900 €. Résultat fiscal : 61 000 + 30 250 − 7 900 = **83 350 €**.
+## Vendre à un particulier de l’Union
 
-L’impôt : 6 375 + 40 850 × 25 % = 16 587,50 €. Moins la réduction pour le don, 1 500 × 60 % = 900 €. Reste 15 687,50 €, arrondi à **15 688 €**.
+Une entreprise française qui expédie un objet à une famille de Milan fait une **vente à distance**. Un seuil unique s’applique : **10 000 €** hors taxes par an, pour **tous** les pays de l’Union additionnés.
 
-## Les lignes « rien » rapportent aussi
+| Ventes à distance de l’année | TVA à facturer |
+| 10 000 € au plus, cette année et l’année d’avant | TVA française |
+| Plus de 10 000 € | TVA du pays du client |
 
-Un correcteur attend une phrase, même quand il n’y a rien à faire : « La provision pour garanties est déductible, car elle repose sur des statistiques précises. Aucun retraitement. » Sans la phrase, il ne sait pas si vous avez réfléchi ou oublié.
+Au-delà du seuil, l’atelier facture 22 % à Milan, 19 % à Trèves, 17 % à Luxembourg. Faut-il s’inscrire dans chaque pays ? Non. Un **guichet unique** en ligne reçoit une déclaration par trimestre et répartit l’argent. On peut aussi choisir la TVA du client avant d’atteindre le seuil.
 
-## Une charge a aussi une date
+Si le client vient chercher sa lampe à Nancy, ce n’est plus une vente à distance. L’objet ne voyage pas avec le vendeur : la TVA est française.
 
-Une charge appartient à l’année où elle est **née**, pas à celle où elle est payée. La facture d’électricité de décembre, reçue en janvier, est une charge de décembre. À l’inverse, l’assurance payée d’avance pour l’an prochain ne compte pas encore.
+## Vendre hors de l’Union
 
-? La société prête gratuitement une voiture à l’épouse d’un associé, qui n’y travaille pas. Que deviennent les frais ?
-+ Ils sont réintégrés : l’entreprise n’y a aucun intérêt
-~ Ils sont déductibles, la voiture est à la société
-~ Ils sont déductibles à 80 %
-> La dépense est réelle et prouvée, mais elle ne sert pas l’entreprise. C’est un acte anormal de gestion.
+L’**exportation** est exonérée, que l’acheteur soit une entreprise ou une famille. Il faut une **preuve de sortie** : le document électronique de la douane, qui confirme que la lampe a quitté l’Union.
 
-?! Une société au taux réduit a un bénéfice comptable de 30 000 €, après 5 000 € d’impôt. Elle a payé 600 € d’amendes et reçu 4 000 € de dividendes d’une filiale détenue à 25 %. Calculez son résultat fiscal et son impôt.
-> Impôt sur les sociétés : + 5 000. Amendes : + 600. Dividendes : − 4 000 × 95 % = − 3 800.
-> Résultat fiscal : 30 000 + 5 000 + 600 − 3 800 = 31 800 €.
-> Impôt : 31 800 × 15 % = 4 770 €.
+La Suisse, le Royaume-Uni et les États-Unis sont hors de l’Union. Monaco suit les règles françaises. L’Irlande du Nord garde, pour les biens, un régime proche de celui de l’Union.
 
-= Acte anormal de gestion : Dépense ou renoncement que l’entreprise fait contre son propre intérêt.
-= Dépense somptuaire : Dépense de luxe que la loi refuse, comme un yacht ou une chasse.
+!exemple [Le bilan du lundi] Trèves : 2 000 €, numéro vérifié. TVA : 0 €. Milan : 300 €, et l’atelier a déjà dépassé 10 000 € cette année. TVA italienne : 66 €, par le guichet unique. Lausanne : 1 500 €, preuve de sortie reçue. TVA : 0 €. Dans la déclaration française, Trèves et Lausanne figurent parmi les opérations **non taxées**. Milan n’y figure pas comme une vente taxée en France.
 
-!retenir Une règle par ligne, un signe par ligne, une phrase par ligne. Même quand la réponse est « rien ».
+?! Un magasin de Liège commande 40 lampes pour 6 000 € hors taxes. Il donne un numéro de TVA valable. Mais il vient les chercher avec sa propre camionnette. Que doit vérifier l’atelier ?
+> **Règle.** L’exonération suppose un transport réel hors de France, peu importe qui le fait.
+> **Risque.** Ici, l’atelier ne maîtrise pas la preuve : le client pourrait revendre les lampes à Nancy.
+> **Précautions.** Demander une attestation écrite de l’acheteur, datée du mois suivant au plus tard, avec le lieu et la date d’arrivée, et un autre document comme un plein de carburant ou un péage en Belgique.
+> **Conclusion.** Avec ces preuves, la livraison est exonérée. Sans elles, l’atelier doit 1 200 €.
 
-# Amortir, provisionner, vendre | 3
+? L’atelier vend pour 7 000 € par an à des familles de l’Union, dont 4 000 € en Allemagne et 3 000 € en Espagne. Quelle TVA facturer ?
++ La TVA française, car le total ne dépasse pas 10 000 €
+~ La TVA allemande et la TVA espagnole
+~ Aucune, les ventes dans l’Union sont exonérées
+> Le seuil s’apprécie pour tous les pays ensemble : 7 000 €. L’exonération ne vise que les ventes à des entreprises.
 
-Trois décisions ordinaires, trois conséquences fiscales. Une bonne décision peut décaler l’impôt de plusieurs années. Une mauvaise peut le doubler.
+= Livraison intracommunautaire : Vente d’un bien expédié à une entreprise d’un autre pays de l’Union, exonérée de TVA française.
+= Vente à distance : Vente d’un bien expédié à un particulier d’un autre pays de l’Union.
+= Exportation : Vente d’un bien expédié hors de l’Union européenne.
+= État récapitulatif : Liste mensuelle des ventes faites aux entreprises de l’Union.
+= Guichet unique : Site qui permet de déclarer en une fois la TVA de plusieurs pays.
+= VIES : Service européen qui vérifie un numéro de TVA.
 
-## Le dégressif, année après année
+!retenir Entreprise de l’Union : un numéro et une preuve. Famille de l’Union : un seuil de 10 000 €. Hors de l’Union : une preuve de sortie.
 
-Une machine de 40 000 €, prévue pour 5 ans, est achetée le 1er juillet. Taux linéaire : 20 %. Coefficient : 1,75. Taux dégressif : **35 %**.
+# Acheter un objet au loin | 2
 
-| Année | Calcul | Amortissement | Reste |
-| 1 | 40 000 × 35 % × 6/12 | 7 000,00 | 33 000,00 |
-| 2 | 33 000 × 35 % | 11 550,00 | 21 450,00 |
-| 3 | 21 450 × 35 % | 7 507,50 | 13 942,50 |
-| 4 | 13 942,50 ÷ 2 | 6 971,25 | 6 971,25 |
-| 5 | Le reste | 6 971,25 | 0,00 |
+Une palette de verre arrive de Venise. Sur la facture, 20 000 €, et aucune ligne de TVA. « Super, on n’a rien à payer ! » dit Léa. Marc prend un feutre rouge et écrit deux fois 4 000 sur le tableau blanc. Une fois avec un plus. Une fois avec un moins.
 
-Pourquoi diviser par 2 en année 4 ? Il reste deux ans. Un linéaire sur deux ans donne 50 %, plus que 35 %. Dès que le linéaire sur les années restantes devient plus fort, on y passe.
+## L’acquisition intracommunautaire
 
-Dans les comptes, l’entreprise amortit 4 000 € la première année en linéaire. Les 3 000 € d’écart vont en **amortissement dérogatoire**. En fin de vie, le mouvement s’inverse. L’impôt total est le même : seul le **moment** change. Mais de l’argent gardé trois ans, c’est un crédit gratuit.
+Quand une entreprise française achète un bien à une entreprise d’un autre pays de l’Union, le vendeur ne facture pas de taxe. C’est l’acheteur qui la calcule, au taux **français**, et la déclare. On dit qu’il **autoliquide**.
 
-## Une provision doit passer un entretien
+S’il a le droit de récupérer la TVA, il la déduit sur la **même** déclaration.
 
-Imaginez-la devant un jury. « Quelle charge couvrez-vous ? Combien ? Pourquoi est-ce probable ? Depuis quand ? » Si elle hésite, elle est refusée.
+| Ligne de la déclaration | Montant |
+| Acquisitions intracommunautaires, base | 20 000 € |
+| TVA due | 4 000 € |
+| TVA déductible | 4 000 € |
+| Effet sur la somme à payer | 0 € |
 
-%matrice Provision : le jury délibère : Probable et précise = Acceptée > Probable mais vague = Refusée, il faut chiffrer > Précise mais seulement possible = Refusée, le risque doit être probable > Vague et possible = Refusée
+La TVA est exigible à la date de la **facture**, et au plus tard le **15 du mois qui suit** la livraison. Des plaques livrées le 20 mai et facturées le 3 juin se déclarent en juin. Facturées le 28 mai, elles se déclarent en mai. Jamais facturées, elles se déclarent en juin, à cause du 15.
 
-## Vendre : le même gain, deux impôts
+## Pourquoi cette gymnastique ?
 
-Léon, électricien à son nom, vend une nacelle 26 000 €. Il l’avait payée 24 000 € quatre ans plus tôt et l’a amortie de 16 000 €.
+Pour l’atelier, le résultat est nul. Alors pourquoi s’en donner la peine ? Regardons une clinique.
 
-- Valeur nette : 24 000 − 16 000 = 8 000 €.
-- Gain : 26 000 − 8 000 = 18 000 €.
-- **Court terme :** 16 000 €, le montant des amortissements. Ils avaient réduit l’impôt, ils reviennent.
-- **Long terme :** 2 000 €, la vraie hausse de valeur.
+!exemple [Deux acheteurs, le même verre] La clinique achète des vitres à Venise pour 20 000 €. Elle déclare 4 000 € de TVA, mais ne récupère rien : ses soins sont exonérés. Elle paie 4 000 €. Si elle avait acheté à Nancy, elle aurait payé la même somme à son fournisseur. Le verre italien n’a donc aucun avantage injuste.
 
-Si l’Atelier Lumen, soumis à l’impôt sur les sociétés, avait fait la même vente, ses 18 000 € seraient simplement entrés dans son bénéfice.
+L’autoliquidation protège les vendeurs français et empêche des sociétés éphémères de disparaître avec la taxe.
 
-!exemple [Attendre huit jours] Léon possède aussi un terrain acheté le 10 mars 2025. Il veut le vendre le 2 mars 2027 avec 15 000 € de gain. Moins de deux ans : court terme, taxé comme un bénéfice, jusqu’à 45 %. En signant le 11 mars, il passe en long terme, à 12,8 % plus les prélèvements sociaux. Huit jours de patience, plusieurs milliers d’euros. Voilà un vrai conseil.
+!attention [Oublier coûte 5 %] « Puisque le résultat est nul, à quoi bon ? » Oublier d’autoliquider coûte une amende de 5 % de la TVA oubliée, même si elle était récupérable. Ici : 200 €. Les deux lignes sont obligatoires.
 
-## Compenser avant de taxer
+## L’importation
 
-| Ventes de Léon | Court terme | Long terme |
-| Nacelle | 16 000 | 2 000 |
-| Fourgon, perte | − 5 000 | |
-| Terrain, vendu après deux ans | | 15 000 |
-| **Solde** | **11 000** | **17 000** |
+Le métal vient de Turquie : c’est une **importation**. La TVA se calcule sur la **valeur en douane**, à laquelle s’ajoutent les droits de douane et les frais jusqu’à la première destination dans l’Union.
 
-Les 11 000 € rejoignent le bénéfice. Ils peuvent être étalés sur trois ans. Les 17 000 € sont retirés du bénéfice, puis taxés : 17 000 × 12,8 % = 2 176 €, plus les prélèvements sociaux.
+| Élément | Montant |
+| Prix du métal | 9 000 € |
+| Transport et assurance jusqu’à la frontière | 500 € |
+| Droits de douane | 300 € |
+| Transport jusqu’à Nancy | 200 € |
+| Base de la TVA | 10 000 € |
+| TVA à 20 % | 2 000 € |
 
-? Une perte nette à long terme de 6 000 € apparaît cette année. Que peut en faire Léon ?
-+ La garder dix ans, pour effacer de futurs gains à long terme
-~ La déduire de son bénéfice de l’année
-~ Rien, elle est perdue
-> Le long terme vit dans un compartiment séparé. Il ne se mélange pas au bénéfice courant.
+Depuis 2022, plus personne ne paie cette TVA à la douane. Elle est déclarée et récupérée sur la **CA3**, comme pour une acquisition. L’administration prépare la ligne à partir des données de la douane. L’entreprise doit **vérifier** ce montant, puis inscrire elle-même la TVA déductible.
 
-?! Un camion acheté 50 000 €, amorti de 30 000 €, est vendu 17 000 € après trois ans, par un entrepreneur à l’impôt sur le revenu. Qualifiez et calculez.
-> Valeur nette : 20 000 €. Résultat : 17 000 − 20 000 = − 3 000 €, une perte.
-> Bien amortissable : la perte est à court terme, quelle que soit la durée.
-> Elle se déduit du bénéfice, après compensation avec les gains à court terme de l’année.
+Les **droits de douane**, eux, sont payés à la douane et ne se récupèrent jamais. Ils font partie du coût d’achat.
 
-= Amortissement dérogatoire : Part d’amortissement admise par l’impôt, au-delà de l’usure réelle.
-= Valeur nette : Prix d’achat moins les amortissements.
+## Tableau de synthèse
 
-!retenir Amortir plus vite, c’est payer plus tard. Vendre plus tard, c’est parfois payer moins. Le calendrier est un outil fiscal.
+| Origine | Nom | Qui déclare ? | Quand ? |
+| France | Achat ordinaire | Le vendeur facture | Livraison |
+| Autre pays de l’Union | Acquisition intracommunautaire | L’acheteur | Facture, 15 du mois suivant au plus tard |
+| Reste du monde | Importation | L’acheteur, ligne préremplie | Entrée du bien |
 
-# L’impôt d’une société au fil de l’année | 3
+%flux Le contrôle d’un achat étranger : Pays d’origine ? > Numéro de TVA donné au vendeur ? > TVA due au taux français > TVA récupérable ? > Deux lignes sur la CA3
 
-L’impôt sur les sociétés ressemble à un abonnement. On paie d’avance, par quarts, sur la base de l’an dernier. Puis on fait les comptes. Et si l’année est mauvaise, on ne jette rien : une perte se garde comme un bon d’achat.
+? Une association exonérée achète 10 000 € de mobilier à une entreprise suédoise, avec son numéro de TVA. Que se passe-t-il ?
++ Elle déclare 2 000 € de TVA et ne récupère rien
+~ Elle ne paie rien, car elle est exonérée
+~ Elle paie la TVA suédoise de 25 %
+> Son exonération porte sur ses **ventes**. Son achat, lui, est taxé en France. Sans droit à récupération, la taxe reste un coût.
 
-## Les acomptes de l’Atelier Lumen
+?! L’Atelier Lumen reçoit le 25 octobre une machine allemande de 40 000 €. La facture est datée du 6 novembre. Il importe aussi du Maroc des tiges pour 5 000 €, dédouanées le 12 octobre, avec 250 € de droits. Quelles lignes figurent dans les déclarations d’octobre et de novembre ?
+> **Importation, octobre.** Base : 5 000 + 250 = 5 250 €. TVA due : 1 050 €. TVA déductible : 1 050 €.
+> **Acquisition, novembre.** La facture est du 6 novembre, avant le 15 : la taxe est exigible en novembre. TVA due : 8 000 €. TVA déductible sur immobilisations : 8 000 €.
+> **À payer.** Les deux opérations ne changent pas la somme finale, mais leur absence coûterait une amende de 5 %.
 
-Impôt de 2025 : 6 000 €. Impôt de 2026 : 9 000 €.
+= Acquisition intracommunautaire : Achat d’un bien expédié par une entreprise d’un autre pays de l’Union.
+= Autoliquidation : Mécanisme où l’acheteur calcule et déclare la TVA à la place du vendeur.
+= Importation : Entrée dans l’Union d’un bien venu d’un pays extérieur.
+= Valeur en douane : Prix du bien rendu à la frontière de l’Union, base des droits et de la TVA.
 
-| Date en 2027 | Calcul | Versé |
-| 15 mars | 6 000 ÷ 4, car 2026 n’est pas encore arrêté | 1 500 |
-| 15 juin | 2 × 2 250, moins 1 500 | 3 000 |
-| 15 septembre | 9 000 ÷ 4 | 2 250 |
-| 15 décembre | 9 000 ÷ 4 | 2 250 |
-| **Total** | | **9 000** |
+!retenir Pas de TVA sur la facture étrangère ne veut pas dire pas de TVA. L’acheteur l’écrit lui-même, avec un plus et un moins.
 
-L’impôt réel de 2027 est de 7 800 €. Le 15 mai 2028, l’atelier a donc 1 200 € à récupérer.
+# Un service n’a pas de camion | 2
 
-!exemple [Lever le pied avec prudence] En octobre, Marc prévoit un impôt de 6 500 € seulement. Déjà versé : 6 750 €. Il peut supprimer l’acompte de décembre. Mais si l’impôt final dépasse nettement sa prévision, la société paiera une majoration et un intérêt. Il garde donc par écrit le calcul qui l’a convaincu.
+Une graphiste de Nancy dessine un logo pour une société de Bruxelles. Elle envoie un fichier. Rien n’a traversé la frontière, sauf une idée. Où taxer une idée ? La loi a inventé une adresse pour les services. Elle dépend d’une seule question : le client est-il un professionnel ?
 
-## La perte, un bon d’achat
+## La règle générale
 
-En 2027, une société voisine, plus grande, perd 3 000 000 €. En 2028, elle gagne 2 000 000 €.
+| Client | Lieu de taxation | Qui déclare ? |
+| Un assujetti | Le pays du **client** | Le client, par autoliquidation |
+| Un particulier | Le pays du **prestataire** | Le prestataire |
 
-- Part toujours utilisable : 1 000 000 €.
-- Moitié du bénéfice au-delà : (2 000 000 − 1 000 000) × 50 % = 500 000 €.
-- Perte utilisée : 1 500 000 €. Bénéfice taxé : 500 000 €.
-- Perte restante pour plus tard : 1 500 000 €, sans date limite.
+La graphiste facture donc sans TVA à la société belge. Celle-ci déclare 21 % de TVA belge et la récupère si elle le peut. Pour un particulier de Bruxelles, la graphiste facturerait 20 % de TVA française.
 
-Pourquoi ce plafond ? Pour qu’une grande société très bénéficiaire paie toujours un minimum d’impôt.
+Un professionnel se reconnaît à son **numéro de TVA**. Sans numéro, traitez-le comme un particulier.
 
-## Regarder derrière soi
+!attention [Des formalités, encore] La facture porte la mention « **Autoliquidation** » et le numéro du client. La graphiste remplit chaque mois une **déclaration européenne de services**. L’oublier coûte 750 €.
 
-Le report en arrière efface une partie du bénéfice de l’**année précédente**. L’État doit alors rendre l’impôt correspondant. Il ne le verse pas tout de suite : il reconnaît une **créance**. Elle paie l’impôt des cinq années suivantes. Ce qui reste est ensuite remboursé.
+## Deux exceptions à connaître
 
-| Question | En avant | En arrière |
-| Démarche | Aucune | Une option à cocher |
-| Combien de temps ? | Sans limite | Une seule année |
-| Plafond | 1 000 000 € et 50 % au-delà | 1 000 000 € |
-| Bénéfice distribué aux associés | Sans effet | Il ne compte plus |
-| Pour qui ? | Celui qui croit à l’année prochaine | Celui qui veut une valeur sûre |
+Le programme en retient deux.
 
-? Une société perd 80 000 € en 2027. En 2026, elle avait gagné 100 000 €, taxés à 25 %, et distribué 60 000 €. Sur quel montant porter la perte en arrière ?
-+ 40 000 € au maximum
-~ 80 000 €
-~ 100 000 €
-> Le bénéfice distribué ne compte pas : 100 000 − 60 000 = 40 000 €. Créance : 40 000 × 25 % = 10 000 €. Les 40 000 € de perte restants partent en avant.
+**Les services liés à un immeuble.** Ils sont taxés là où se trouve l’immeuble : architecte, maçon, peintre, agence immobilière, hôtel, gestion d’un bâtiment. Peu importe le client.
 
-## Le groupe et ses filiales
+**La location courte d’un moyen de transport.** Trente jours au plus, ou quatre-vingt-dix pour un bateau. Elle est taxée là où le véhicule est **remis** au client.
 
-L’Atelier Lumen possède 10 % d’une verrerie depuis trois ans. Quand la verrerie verse un dividende, elle a déjà payé l’impôt. Taxer de nouveau le dividende reviendrait à compter deux fois. Le régime **mère-fille** n’en taxe donc que 5 %.
+%flux Où taxer un service ? : Immeuble ? Lieu de l’immeuble > Sinon, location courte d’un véhicule ? Lieu de remise > Sinon, client professionnel ? Pays du client > Sinon, pays du prestataire
 
-Le même esprit guide la vente de ces titres, s’ils sont gardés deux ans : taux de 0 %, avec 12 % du gain ajoutés au résultat. Pour un gain de 50 000 €, la part taxable est de 6 000 €, soit 1 500 € d’impôt au taux de 25 %.
+## S’entraîner avec le bon réflexe
 
-?! Une société au taux de 25 % reçoit 30 000 € de dividendes d’une filiale détenue à 3 % depuis cinq ans. Calculez l’impôt sur ces dividendes. Refaites le calcul avec une détention de 6 %.
-> À 3 %, le régime mère-fille ne s’applique pas : il faut 5 %. Impôt : 30 000 × 25 % = 7 500 €.
-> À 6 %, seuls 5 % des dividendes sont taxés : 1 500 €. Impôt : 1 500 × 25 % = 375 €.
-> Trois points de capital en plus font économiser 7 125 €.
+| Service | Client | TVA |
+| Un décorateur de Nancy conseille une boutique de Cologne sur ses vitrines, à distance | Entreprise allemande | Allemande, autoliquidée |
+| Une architecte de Nancy suit un chantier à Arlon | Entreprise française | Belge, lieu de l’immeuble |
+| Une agence loue une voiture à Nancy pour quatre jours | Touriste polonais | Française, lieu de remise |
+| Un avocat de Nancy conseille un retraité belge | Particulier | Française |
+| Un peintre de Trèves repeint l’Atelier Lumen | Entreprise française | Française, l’atelier autoliquide |
 
-= Créance de report en arrière : Dette de l’État envers la société qui a imputé une perte sur l’année passée.
-= Filiale : Société dont une autre possède une part du capital.
+La dernière ligne surprend. Le peintre allemand travaille sur un immeuble français : la TVA est française. Comme il n’est pas établi en France et que son client a un numéro de TVA français, c’est le client qui la déclare.
 
-!retenir Quatre quarts, un solde. Une perte se garde. Un dividende de filiale ne se taxe presque pas.
+## Quand l’entreprise française est la cliente
 
-# Entreprise individuelle ou société : le match | 3
+L’Atelier Lumen achète de la publicité à une société irlandaise pour 3 000 €. Le client est un professionnel français : la TVA est française, au taux de 20 %. L’atelier déclare 600 € et récupère 600 €.
 
-Léon gagne bien sa vie. Ses clients lui répètent : « Passe en société, tu paieras moins. » Est-ce vrai ? Pour le savoir, il faut faire ce que personne ne fait au café : poser le calcul en entier.
+La taxe est exigible quand le service est **terminé**, ou quand un acompte est versé. L’option pour les débits n’existe pas ici.
 
-## Le premier round : rester à l’impôt sur le revenu
+Un prestataire américain suit la même règle. Beaucoup de petites entreprises oublient d’autoliquider leurs abonnements à des logiciels étrangers. L’amende de 5 % les attend, comme pour les biens.
 
-L’entreprise de Léon dégage 60 000 € avant sa rémunération. Il vit seul. Il lui faut 30 000 € pour vivre. Pour comparer simplement, nous laissons de côté les cotisations sociales.
+## Biens ou services : ne pas croiser les règles
 
-Tout le bénéfice est taxé chez lui, même les 30 000 € qu’il laisse dans l’entreprise.
+| Question | Bien | Service |
+| Ce qui compte | Le trajet de l’objet | L’adresse du client |
+| Vente à une entreprise de l’Union | Exonérée en France | Hors de la TVA française, taxée chez le client |
+| Vente à un particulier de l’Union | Seuil de 10 000 € | TVA du prestataire, en général |
+| Formulaire mensuel | État récapitulatif | Déclaration européenne de services |
 
-Impôt : 60 000 × 30 % − 7 047,75 = 10 952,25 €, soit **10 952 €**.
+? Un consultant de Nancy passe deux jours chez un client professionnel de Madrid pour auditer ses ventes. Quelle TVA ?
++ TVA espagnole, déclarée par le client
+~ TVA française, car le consultant est français
+~ Aucune TVA, c’est un service à l’étranger
+> Le lieu du travail ne compte pas. Le client est un assujetti établi en Espagne : la règle générale s’applique. Ce n’est pas un service lié à un immeuble.
 
-## Le deuxième round : créer une société
+?! L’agence Belvue, à Nancy, facture en mai : a) 2 000 € pour la vente d’une maison située à Metz, à un vendeur allemand ; b) 1 000 € de conseil à une société danoise ; c) 800 € de conseil à une famille danoise ; d) 300 € pour la location d’un vélo pendant trois jours, remis à Nancy à un cycliste néerlandais. Déterminez la TVA française.
+> **a.** Service lié à un immeuble situé en France : TVA française, 400 €.
+> **b.** Client professionnel danois : TVA danoise, autoliquidée. Facture sans TVA avec la mention « Autoliquidation ».
+> **c.** Client particulier : pays du prestataire. TVA française, 160 €.
+> **d.** Location courte, remise en France : TVA française, 60 €.
+> **Total :** 620 €. La ligne b figure dans la déclaration européenne de services.
 
-La société verse 30 000 € de salaire à Léon et garde le reste.
+= Déclaration européenne de services : Liste mensuelle des services rendus à des entreprises de l’Union.
+= Moyen de transport de courte durée : Véhicule loué trente jours au plus, taxé là où il est remis.
+= Lieu de taxation : Pays dont la TVA s’applique à une opération.
 
-| Calcul | Montant |
-| Impôt de la société : (60 000 − 30 000) × 15 % | 4 500 |
-| Impôt de Léon : 27 000 × 11 % − 1 304,05 | 1 666 |
-| **Total immédiat** | **6 166** |
-| Argent resté dans la société | 25 500 |
+!retenir Immeuble : son adresse. Location courte : la remise des clés. Professionnel : chez lui. Particulier : chez moi.
 
-Gain apparent : 4 786 €. Les clients du café avaient raison ?
+# Se servir soi-même, vendre d’occasion | 2
 
-## Le troisième round : sortir l’argent
+Un samedi, Inès prend trois lampes dans le stock pour l’appartement de sa fille. Le même jour, un client rapporte une vieille lampe et la vend 60 € à l’atelier, qui la remettra en état. Deux gestes simples. Deux règles de TVA que les étudiants oublient, parce qu’aucune vraie facture ne les annonce.
 
-Un jour, Léon voudra ces 25 500 €. Il se les versera en dividende. Le forfait prendra 25 500 × 31,4 % = 8 007 €. Le total passe à 14 173 €. C’est **plus** que les 10 952 € de départ.
+## La livraison à soi-même
 
-%barres Impôt total de Léon, pour 60 000 € de bénéfice : À son nom 10 952 € > Société, argent laissé dedans 6 166 € > Société, argent sorti en dividende 14 173 €
+Quand une entreprise a récupéré la TVA sur un bien, puis le détourne vers un usage qui n’y donne pas droit, la loi rétablit l’équilibre. Elle fait comme si l’entreprise s’était **vendu** le bien à elle-même.
 
-!retenir La société n’efface pas l’impôt. Elle le repousse. Elle est excellente pour celui qui réinvestit, et décevante pour celui qui sort tout.
+| Situation | TVA à déclarer ? |
+| Biens du stock pris pour un usage privé | Oui, si la TVA avait été récupérée |
+| Cadeau à un client au-dessus du petit seuil | Oui, ou renoncer à la récupération |
+| Petits échantillons, cadeaux de faible valeur | Non |
+| Machine construite par l’entreprise pour une activité entièrement taxée | Non, l’opération serait nulle |
+| Machine construite pour une activité qui ne récupère pas tout | Oui |
 
-## Les vraies questions à poser
+La base est le **prix de revient** : les matières, la main-d’œuvre et une part des frais. Ce n’est pas le prix de vente.
 
-1. **Avez-vous besoin de tout l’argent ?** Si oui, l’avantage de la société fond.
-2. **Attendez-vous des pertes au début ?** À l’impôt sur le revenu, elles réduisent les autres revenus du foyer.
-3. **Quels sont vos autres revenus ?** Plus la tranche est haute, plus les 15 % de la société attirent.
-4. **Quelle protection sociale voulez-vous ?** Un salaire de président donne plus de droits, et coûte plus cher.
-5. **Allez-vous vendre l’entreprise ?** La fiscalité de la vente n’est pas la même.
+!exemple [Les trois lampes d’Inès] Prix de vente : 150 € pièce. Prix de revient : 80 €. La TVA avait été récupérée sur les matières. TVA à verser : 3 × 80 × 20 % = 48 €. En comptabilité, les lampes deviennent un avantage pour Inès, ou une somme qu’elle doit à la société.
 
-!exemple [Changer sans changer] Depuis 2022, un entrepreneur individuel peut choisir l’impôt sur les sociétés sans créer de société. Il garde sa simplicité juridique et change seulement de régime fiscal. Le choix ne peut être abandonné que pendant les premières années. Il faut donc réfléchir avant de cocher la case.
+Un **service** gratuit suit la même logique. Si un salarié de l’atelier repeint la maison d’Inès pendant ses heures de travail, la TVA est due sur le coût du travail.
 
-? Une créatrice prévoit 20 000 € de pertes la première année. Son mari gagne 50 000 € de salaire. Quel impôt étudier d’abord ?
-+ L’impôt sur le revenu, car la perte réduira les revenus du couple
-~ L’impôt sur les sociétés, car la perte sera remboursée tout de suite
-~ Peu importe, une perte n’a aucun effet
-> À l’impôt sur le revenu, la perte professionnelle se déduit du salaire du mari. Dans une société, elle attendrait les bénéfices futurs.
+## Vol, casse et oubli
 
-?! Une associée dans la tranche à 41 % reçoit 10 000 € de dividendes. Vaut-il mieux garder le forfait ou choisir le barème ? Laissez la CSG déductible de côté.
-> Forfait : 10 000 × 12,8 % = 1 280 € d’impôt sur le revenu.
-> Barème : 10 000 × 60 % × 41 % = 2 460 €.
-> Les prélèvements sociaux de 18,6 % sont les mêmes dans les deux cas. Elle garde le forfait.
+Un bien qui disparaît pose une question au vérificateur. A-t-il été vendu en cachette ?
 
-= Rémunération du dirigeant : Salaire ou équivalent versé à celui qui dirige la société.
+- **Vol** prouvé par une plainte, **destruction** prouvée par un constat : la TVA récupérée reste acquise.
+- **Disparition** sans explication : il faut la rendre.
 
-!retenir Avant de choisir, écrivez trois chiffres : ce que l’entreprise gagne, ce dont vous avez besoin, ce que vous laisserez dedans.
+Donner ses invendus à une association reconnue d’utilité publique ou d’intérêt général à but humanitaire ne coûte pas de TVA. La loi encourage le don plutôt que la benne.
 
-# Une famille devant son impôt | 4
+## Les biens d’occasion et la marge
 
-Dimanche de mai. Chez les Garnier, la table est couverte de papiers. Alice est infirmière, David est employé de mairie et donne quelques cours de musique. Leur fille Zoé a trois ans. « On y passe la soirée ? » « Non. On suit l’entonnoir. »
+Un professionnel qui **achète pour revendre** des biens d’occasion peut être taxé sur sa **marge**, et non sur le prix entier. Condition : il a acheté le bien à quelqu’un qui n’a pas facturé de TVA. C’est le cas d’un particulier, d’un médecin, d’une entreprise en franchise, d’un autre négociant sous le même régime.
 
-## Étape 1 : un net par famille de revenus
+**Marge toutes taxes = prix de vente − prix d’achat. TVA = marge ÷ 6, au taux de 20 %.**
 
-| Revenu | Calcul | Net |
-| Salaire d’Alice, 42 000 | − 10 % | 37 800 |
-| Salaire de David, 31 000 | − 10 % | 27 900 |
-| Cours de musique, 10 000 | Micro, − 34 % | 6 600 |
-| **Revenu brut global** | | **72 300** |
+!exemple [La lampe de 1960] Achetée 60 € à un particulier, revendue 180 €. Marge : 120 €. TVA : 120 ÷ 6 = 20 €. Sur la facture, l’atelier écrit « Régime particulier, biens d’occasion ». Il ne montre pas la TVA : l’acheteur, même professionnel, ne peut pas la récupérer.
 
-Alice pourrait choisir ses frais réels. Ses trajets lui coûtent 3 100 € par an. L’abattement de 10 % lui donne 4 200 €. Elle garde l’abattement.
+Les pièces et le travail de réparation ouvrent droit à récupération dans les conditions normales. Mais ils n’entrent pas dans le prix d’achat pour calculer la marge.
 
-## Étape 2 : les charges qui réduisent le revenu
+Le professionnel peut renoncer à la marge, vente par vente. Il facture alors la TVA sur tout le prix, et un client professionnel la récupère. C’est parfois plus intéressant pour lui.
 
-David verse 2 300 € sur un plan d’épargne retraite. Revenu net imposable : 72 300 − 2 300 = **70 000 €**.
+## Vendre un bien que l’on a utilisé
 
-## Étape 3 : le quotient et son plafond
+Un **bien mobilier d’investissement** est une machine, un bureau, une camionnette. Quand l’entreprise le vend, une question décide de tout : a-t-elle pu récupérer la TVA à l’achat ?
 
-Deux parents, un enfant : 2,5 parts.
+| À l’achat | À la revente |
+| TVA récupérée, en tout ou en partie | TVA sur le prix de vente |
+| Aucune TVA récupérée, car le bien était exclu | Pas de TVA |
+| Achat à un particulier, sans TVA | Pas de TVA |
 
-| Calcul | Avec 2,5 parts | Avec 2 parts |
-| Quotient | 28 000,00 | 35 000,00 |
-| Impôt d’une part | 1 775,95 | 3 452,25 |
-| Impôt du foyer | 4 439,88 | 6 904,50 |
+La camionnette de l’atelier est donc vendue avec TVA. La berline du commercial, sans TVA, sauf si l’acheteur est un négociant et que l’atelier choisit de la soumettre.
 
-Zoé ferait gagner 6 904,50 − 4 439,88 = 2 464,62 €. Le plafond est de 1 847 €. On retient donc 6 904,50 − 1 847 = 5 057,50 €, arrondi à **5 058 €**.
+? L’atelier vend 9 000 € une voiture de tourisme achetée trois ans plus tôt. La TVA n’avait pas été récupérée. Quelle TVA facturer ?
++ Aucune
+~ 1 800 €
+~ 1 500 €
+> Le bien était exclu de la récupération. Taxer la revente ferait payer la TVA deux fois sur le même véhicule.
 
-Voyez la surprise : avec 70 000 € et un seul enfant, le plafond joue déjà. Ne le sautez jamais.
+?! Un brocanteur achète à une famille une armoire 300 € et un lustre 120 €. Il dépense 60 € hors taxes de vernis pour l’armoire. Il revend l’armoire 780 € et le lustre 240 €. Calculez la TVA nette, au taux de 20 %.
+> **Armoire.** Marge : 780 − 300 = 480 €. TVA : 480 ÷ 6 = 80 €. Le vernis n’entre pas dans le calcul de la marge.
+> **Lustre.** Marge : 240 − 120 = 120 €. TVA : 20 €.
+> **Vernis.** TVA récupérable : 60 × 20 % = 12 €.
+> **À payer :** 80 + 20 − 12 = 88 €.
 
-## Étape 4 : les cadeaux de la loi
+= Livraison à soi-même : Opération taxée quand une entreprise utilise pour elle-même un bien qu’elle produit ou détient.
+= Prix de revient : Coût complet d’un bien : matières, travail et part des frais.
+= Régime de la marge : Taxation de la seule différence entre le prix de vente et le prix d’achat d’un bien d’occasion.
+= Bien mobilier d’investissement : Machine, meuble ou véhicule utilisé durablement par l’entreprise.
 
-- Un don de 600 € à une association d’intérêt général : 66 %, soit **396 €** de réduction.
-- La crèche de Zoé, 3 000 € après les aides : crédit de 50 %, soit **1 500 €**. Il faut que l’enfant ait moins de six ans au 1er janvier, et la dépense est plafonnée.
+!retenir La question magique : la TVA a-t-elle été récupérée à l’achat ? Si oui, elle revient à la sortie. Si non, on la laisse dormir.
 
-Impôt net : 5 058 − 396 − 1 500 = **3 162 €**.
+# La TVA des immeubles | 2
 
-## Étape 5 : déjà payé ?
+« Un immeuble neuf, c’est comme une lampe neuve ? » demande Léa. « Presque », dit Marc. « Sauf que la lampe ne reste pas neuve cinq ans. » La TVA immobilière fait peur. Pourtant, elle tient dans un tableau à trois lignes et une question : qui vend ?
 
-Les employeurs ont retenu 3 400 €. L’administration rend 238 € pendant l’été.
+## D’abord : qui vend ?
 
-%flux L’entonnoir des Garnier : 83 000 € gagnés > 72 300 € nets > 70 000 € imposables > 5 058 € d’impôt brut > 3 162 € d’impôt net
+La TVA ne concerne que les ventes faites par un **assujetti agissant comme tel** : un promoteur, un marchand de biens, une société qui cède un local de son activité. Une famille qui vend sa maison, même neuve, agit comme particulière. Pas de TVA.
 
-## Deux taux à ne pas confondre
+## Ensuite : que vend-on ?
 
-Le **taux marginal** est celui du dernier euro. Le **taux moyen** est l’impôt divisé par le revenu. Pour les Garnier, le taux moyen est de 5 058 ÷ 70 000, soit environ 7,2 %. Quand quelqu’un dit « je suis à 30 % », il parle du dernier euro, pas de tout son salaire.
+| Bien vendu par un assujetti | TVA | Base |
+| Terrain à bâtir | Oui | Le prix entier, ou la marge |
+| Immeuble neuf, achevé depuis cinq ans au plus | Oui | Le prix entier |
+| Immeuble ancien, achevé depuis plus de cinq ans | Exonéré, avec option possible | Si option : le prix entier, ou la marge |
+| Terrain non constructible | Exonéré, avec option possible | Comme l’immeuble ancien |
 
-!exemple [Refuser une prime ?] Une collègue d’Alice refuse 500 € de prime « pour ne pas changer de tranche ». Mauvais calcul. Dans la tranche à 30 %, après les 10 % de frais, une prime de 500 € coûte 135 € d’impôt. Il lui reste 365 €. On ne perd jamais d’argent en changeant de tranche.
+Un immeuble redevient **neuf** après de gros travaux : fondations refaites, façades remplacées, ou l’essentiel des aménagements intérieurs changé.
 
-? David et Alice veulent réduire leur impôt. Quelle dépense donne un avantage, même si leur impôt tombe à zéro ?
-+ La crèche, car c’est un crédit d’impôt
-~ Le don, car c’est une réduction
-~ Aucune
-> Le crédit est remboursé s’il dépasse l’impôt. La réduction s’arrête à zéro.
+## Prix entier ou marge ?
 
-?! Karima vit seule avec son fils de huit ans. Son revenu net imposable est de 44 000 €. L’avantage lié à ce premier enfant est plafonné à 4 356 €. Calculez son impôt.
-> Parts : 1 + 0,5 + 0,5 = 2, car elle élève seule son enfant.
-> Avec 2 parts : 22 000 × 11 % − 1 304,05 = 1 115,95 €, × 2 = 2 231,90 €.
-> Avec 1 part : 44 000 × 30 % − 7 047,75 = 6 152,25 €.
-> Avantage : 3 920,35 €, sous le plafond de 4 356 €. Impôt : 2 232 €.
+Pour un terrain à bâtir ou un immeuble ancien sur option, regardez l’achat d’origine.
 
-= Taux marginal : Taux appliqué au dernier euro gagné.
-= Taux moyen : Impôt total divisé par le revenu.
-= Parent isolé : Parent qui élève seul ses enfants, avec une demi-part de plus.
+- Le vendeur avait payé une **TVA récupérable** : il taxe le **prix entier**.
+- Le vendeur avait acheté **sans TVA**, à un particulier par exemple : il taxe la **marge**.
 
-!retenir L’entonnoir ne change jamais : nets, total, charges, quotient, plafond, avantages, déjà payé.
+!exemple [Le terrain du promoteur] Un promoteur achète un terrain 90 000 € à une famille, sans TVA. Il le revend 150 000 € toutes taxes comprises, sans l’avoir transformé. Marge : 60 000 €. TVA : 60 000 ÷ 6 = 10 000 €. S’il l’avait acheté avec TVA à un autre professionnel, la taxe porterait sur les 150 000 € : 25 000 €.
 
-# Louer, vendre, posséder | 4
+## Faut-il choisir l’option ?
 
-La tante d’Alice possède trois logements. Elle loue le premier vide, le deuxième meublé, et veut vendre le troisième. « Trois appartements, trois déclarations ? » Presque.
+Une société vend un local de douze ans, 480 000 €. Sans option, la vente est exonérée. Deux conséquences.
 
-## Vide ou meublé ?
+1. L’acheteur paie les droits d’enregistrement au taux plein.
+2. Le vendeur doit peut-être **rendre** une partie de la TVA récupérée à l’achat, s’il l’a acheté depuis moins de vingt ans.
 
-| Question | Vide | Meublé |
-| Famille de revenus | Revenus fonciers | Bénéfices industriels et commerciaux |
-| Régime simple | − 30 %, jusqu’à 15 000 € de loyers | − 50 %, ou − 30 % pour un meublé de tourisme non classé |
-| Régime réel | Charges et intérêts, pas d’amortissement | Charges, intérêts et amortissement du logement |
+Avec l’option, le vendeur facture la TVA et ne rend rien. L’acheteur récupère la taxe s’il en a le droit. Et ses droits baissent si la TVA porte sur le prix entier.
+
+| Acheteur | L’option est-elle bienvenue ? |
+| Entreprise soumise à la TVA | Oui : elle récupère |
+| Médecin, banque, association | Non : la TVA augmente le prix de 20 % |
+| Famille | Non |
+
+L’option se décide **au moment de la vente**, dans l’acte.
+
+## Et louer ?
+
+Nous l’avons vu : louer un local nu est exonéré, avec option. Louer un local équipé est taxé. Les deux questions sont liées. Le propriétaire qui a choisi la TVA sur ses loyers a récupéré celle de l’achat ou de la construction. Le jour où il vend sans TVA avant vingt ans, il en rend une partie. Ce calcul nous attend au chapitre « Vendre avant la fin ».
+
+!attention [Deux horloges] La première compte **cinq ans** depuis l’achèvement : elle dit si l’immeuble est neuf. La seconde compte **vingt ans** depuis l’achat ou la construction : elle dit combien de TVA il faut rendre. Beaucoup de copies les confondent.
+
+? Une famille revend, après deux ans, une maison qu’elle a fait construire. La vente est-elle soumise à la TVA ?
++ Non, la famille n’agit pas comme un assujetti
+~ Oui, la maison a moins de cinq ans
+~ Oui, mais seulement sur la marge
+> Avant l’âge de l’immeuble, il faut regarder le vendeur. Une famille gère son patrimoine privé : elle est hors du champ.
+
+?! Une société possède un entrepôt acheté neuf il y a huit ans. Elle le vend à une imprimerie soumise à la TVA. Conseillez-la sur l’option.
+> **Règle.** L’entrepôt a plus de cinq ans : la vente est exonérée, sauf option.
+> **Sans option.** La société a sans doute récupéré la TVA à l’achat. Le bien est encore dans sa période de surveillance de vingt ans : elle devra en rendre une partie. L’imprimerie paiera des droits au taux plein.
+> **Avec option.** La TVA est facturée sur le prix entier, car le bien avait été acheté avec TVA. L’imprimerie la récupère. Rien à rendre pour la société, et des droits réduits pour l’acheteur.
+> **Conseil.** Choisir l’option, et l’écrire dans l’acte.
+
+= Terrain à bâtir : Terrain où une construction est permise par les règles d’urbanisme.
+= Immeuble neuf : Immeuble achevé depuis cinq ans au plus, au sens de la TVA.
+= Marchand de biens : Professionnel qui achète des immeubles pour les revendre.
+
+!retenir Qui vend ? Que vend-il ? Avait-il récupéré la TVA ? Trois réponses, et la vente est classée.
+
+# Récupérer : les conditions | 2
+
+Vendredi, Léa trie les factures. L’une est au nom d’Inès, pas de l’atelier. Une autre dit seulement « divers, 240 € ». Une troisième est parfaite, mais l’entreprise n’a pas encore payé. « Trois factures, trois refus », annonce Marc. « Enfin, deux refus et une attente. »
+
+## Les conditions de fond
+
+1. L’acheteur est un **assujetti** qui agit pour son activité.
+2. La dépense sert à des opérations qui **donnent droit** à récupération.
+3. La taxe est devenue **exigible** chez le fournisseur.
+4. La dépense n’est pas **exclue** par un texte.
+
+## Les conditions de forme
+
+Sans papier correct, pas de récupération. Il faut une **facture** au nom de l’entreprise, ou un document d’importation. L’original peut être électronique.
+
+| Mention obligatoire | Pourquoi ? |
+| Nom, adresse et numéro du vendeur | Savoir qui a encaissé la taxe |
+| Nom et adresse du client | Prouver que la dépense est la sienne |
+| Numéro et date de la facture | Suivre la chronologie |
+| Numéro de TVA du vendeur, et du client en cas d’autoliquidation | Contrôler les échanges |
+| Quantité, nature exacte, prix unitaire hors taxes | Vérifier l’utilité de la dépense |
+| Taux et montant de TVA, total hors taxes | Calculer |
+| Date de la vente ou du service, si elle diffère | Trouver le bon mois |
+| Remises, conditions d’escompte et de pénalités | Connaître la base réelle |
+
+Un ticket de caisse suffit pour une petite dépense de 150 € hors taxes au plus, s’il contient les éléments essentiels.
+
+!attention [La TVA écrite à tort] Un artisan en franchise écrit « TVA 100 € » sur sa facture. Il **doit** ces 100 € à l’État, car il les a facturés. Et son client **ne peut pas** les récupérer, car ils n’étaient pas dus. Tout le monde perd. Il faut une facture corrigée.
+
+## Le bon moment, et le rattrapage
+
+La TVA d’un achat se déduit dans la déclaration du mois où elle devient exigible chez le fournisseur.
+
+| Achat | Mois de la déduction |
+| Bien livré en mars, payé en mai | Mars |
+| Acompte sur un bien, versé en février | Février, avec une facture d’acompte |
+| Service sans option, payé en mai | Mai |
+| Service avec option, facturé en mars | Mars |
+
+Un oubli n’est pas perdu. L’entreprise peut l’ajouter sur une déclaration suivante, jusqu’au **31 décembre de la deuxième année** qui suit. La TVA d’une facture de juin 2026 se rattrape donc jusqu’à fin 2028, sur une ligne à part.
+
+## Et si l’opération échoue ?
+
+- **Vente annulée** : le vendeur envoie un avoir, le client corrige sa déduction.
+- **Fournisseur jamais payé** : la TVA d’un bien reste acquise au client, mais il devra la rendre si le vendeur constate un impayé définitif et le lui écrit.
+- **Fournisseur fraudeur** : le client perd son droit s’il **savait**, ou **aurait dû savoir**, qu’il participait à une fraude. Un prix trop beau, un compte à l’étranger, un vendeur créé la veille : autant de signaux.
+
+!scene [Les trois factures] « Celle au nom d’Inès », dit Marc, « demande au fournisseur de la refaire. » « Celle qui dit divers ? » « Pareil : on doit savoir ce que l’on achète. » « Et la troisième ? »
+! « C’est un service, facturé en avril. On la paiera en mai. Mets-la dans la pochette de mai. »
+
+? Une facture de réparation d’août 2025 a été oubliée. Jusqu’à quand peut-on en récupérer la TVA ?
++ Jusqu’au 31 décembre 2027
+~ Jusqu’au 31 décembre 2025
+~ Jusqu’en août 2028
+> Le délai court jusqu’à la fin de la deuxième année qui suit : 2025 plus deux ans.
+
+?! Une société paie en juin 2 400 € toutes taxes comprises à un consultant. La facture, sans numéro de TVA, porte la phrase « TVA non applicable ». En bas, une ligne ajoute pourtant : « dont TVA 400 € ». Que faire ?
+> **Analyse.** Les deux mentions se contredisent. Un prestataire en franchise ne peut pas facturer la TVA.
+> **Pour la société.** Elle ne doit pas récupérer les 400 € : la taxe n’était pas due, et la facture est irrégulière.
+> **Pour le consultant.** Il doit reverser ces 400 € tant que la facture n’est pas corrigée.
+> **Action.** Demander une facture rectifiée. Si le consultant est vraiment en franchise, le prix de 2 400 € est à payer sans TVA, et passe entièrement en charge.
+
+= Facture d’acompte : Facture remise pour une somme versée avant la livraison.
+= Facture rectificative : Facture qui corrige une facture inexacte.
+= Mentions obligatoires : Informations que la loi impose sur chaque facture.
+
+!retenir Une dépense utile, une vraie facture, le bon mois, pas d’exclusion. Il faut les quatre.
+
+# La liste des refus | 2
+
+Le commercial pose ses notes de frais : un hôtel à Lyon, un déjeuner avec un client, un plein d’essence, un billet de train, un parapluie de marque pour un acheteur fidèle. Tout est professionnel. Tout est justifié. Et pourtant, Marc barre la moitié des lignes de TVA. La loi se méfie de ce qui ressemble trop à la vie privée.
+
+## Les véhicules
+
+Le principe : la TVA est refusée pour les engins **conçus pour transporter des personnes** ou à usage mixte. Le critère est la conception, pas l’utilisation.
+
+| Véhicule | TVA sur l’achat, la location, l’entretien |
+| Voiture de tourisme, moto, vélo pour les trajets | Refusée |
+| Camionnette deux places, camion, tracteur | Récupérée |
+| Vélo cargo conçu pour les marchandises | Récupérée |
+| Véhicule d’un taxi, d’une auto-école, d’un loueur | Récupérée |
+| Voiture achetée par un garage pour être revendue | Récupérée |
+
+L’**accessoire suit le principal**. La réparation, les pneus et le parking de la berline sont refusés comme elle. Ceux de la camionnette sont acceptés.
+
+## L’énergie
+
+| Produit | Voiture de tourisme | Véhicule utilitaire |
+| Essence, gazole | 80 % | 100 % |
+| Électricité | 100 % | 100 % |
+| Gaz naturel | 100 % | 100 % |
+
+Une exception joyeuse : une voiture exclue, mais une recharge électrique récupérable. L’État pousse doucement vers la prise.
+
+## Les déplacements et les repas
+
+| Dépense | TVA |
+| Train, avion, taxi, bus, car | Refusée |
+| Péage d’autoroute | Récupérée |
+| Hôtel pour un salarié ou un dirigeant | Refusée |
+| Hôtel pour un client ou un candidat | Récupérée |
+| Restaurant, pour tous, dans l’intérêt de l’entreprise | Récupérée |
+| Logement gratuit du gardien sur un chantier ou un site | Récupérée |
+
+Pourquoi le repas et pas la chambre ? La loi exclut le **logement** des salariés et des dirigeants. Elle n’exclut pas la nourriture. Une seule facture d’hôtel peut donc contenir une ligne refusée, la nuit, et une ligne acceptée, le dîner.
+
+## Les cadeaux
+
+La TVA d’un cadeau est récupérable si sa valeur est très faible : **73 €** toutes taxes comprises par personne et par an. Au-delà, elle est perdue **en entier**, et pas seulement sur le dépassement. Les frais de port et d’emballage comptent dans les 73 €.
+
+Le seuil date de 2021. La loi prévoit de le revoir tous les cinq ans, mais il n’avait pas bougé fin 2026. Un sujet d’examen le donne.
+
+Un parapluie avec le grand logo de l’atelier, offert pour la publicité, suit la même limite.
+
+## Les autres refus
+
+- Les dépenses privées, évidemment.
+- Les biens ou services vendus sans rémunération, ou très en dessous du prix normal.
+- La publicité interdite, comme celle pour certaines boissons alcoolisées.
+
+!exemple [Le tri du commercial] Hôtel à Lyon, nuit : refusé. Petit déjeuner et dîner de la même facture : acceptés. Déjeuner avec le client : accepté. Plein d’essence de la berline, 12 € de TVA : 9,60 €. Train : refusé. Parapluie à 85 € : refusé en entier.
+
+%matrice Refuser ou accepter ? : Transporter des personnes = Refusé, sauf métier du transport > Transporter des choses = Accepté > Loger un salarié = Refusé > Nourrir ou loger un tiers = Accepté
+
+? L’atelier loue une berline pour son commercial, 480 € toutes taxes comprises par mois. Quelle TVA récupère-t-il ?
++ Rien
+~ 80 €
+~ 64 €
+> La location suit le véhicule : une voiture de tourisme est exclue. Les 80 % ne concernent que le carburant.
+
+?! Calculez la TVA récupérable sur ces dépenses de mai, toutes payées : a) réparation de la camionnette, 300 € hors taxes ; b) gazole de la berline, 200 € ; c) taxi du dirigeant, 60 € ; d) chambre pour un acheteur japonais invité, 150 €, taux de 10 % ; e) 20 stylos gravés à 6 € offerts à 20 clients ; f) recharge électrique d’une voiture, 50 €.
+> **a.** Utilitaire : 300 × 20 % = 60 €.
+> **b.** 200 × 20 % × 80 % = 32 €.
+> **c.** Transport de personnes : 0 €.
+> **d.** Logement d’un tiers : 150 × 10 % = 15 €.
+> **e.** Très faible valeur : 120 × 20 % = 24 €.
+> **f.** Électricité : 50 × 20 % = 10 €.
+> **Total :** 141 €.
+
+= Exclusion du droit à déduction : Règle qui empêche de récupérer la TVA d’une dépense, même avec une facture.
+= Véhicule utilitaire : Véhicule conçu pour transporter des marchandises.
+
+!retenir Transporter des personnes et loger son équipe : non. Transporter des choses, nourrir, loger un invité : oui.
+
+# Récupérer une partie | 2
+
+À la clinique vétérinaire et à l’école de menuiserie, le problème est le même. Une partie des recettes porte la TVA, l’autre non. Et l’ordinateur du secrétariat sert aux deux. Récupérer tout serait trop. Ne rien récupérer serait injuste. La loi propose une multiplication à trois chiffres.
+
+## Trois filtres
+
+**Coefficient de déduction = assujettissement × taxation × admission.** Chaque coefficient va de 0 à 1.
+
+| Coefficient | La question | Valeurs fréquentes |
+| Assujettissement | La dépense sert-elle à des opérations **dans le champ** ? | 1 pour un usage professionnel complet |
+| Taxation | Ces opérations **donnent-elles droit** à récupération ? | 1, 0, ou un pourcentage |
+| Admission | Un texte **exclut-il** la dépense ? | 1, 0, ou 0,80 pour l’essence |
+
+L’assujettissement et la taxation dépendent de l’**usage**. L’admission dépend de la **nature** de la dépense.
+
+!exemple [Trois dépenses, trois produits] Une machine utilisée seulement pour des ventes taxées : 1 × 1 × 1 = 1. L’essence d’une voiture, même entreprise : 1 × 1 × 0,80 = 0,80. Un meuble pour la salle des cours exonérés : 1 × 0 × 1 = 0.
+
+## Le coefficient de taxation
+
+Trois cas se présentent.
+
+1. La dépense sert **seulement** à des opérations taxées : 1.
+2. Elle sert **seulement** à des opérations exonérées sans récupération : 0.
+3. Elle sert aux **deux** : on calcule un pourcentage avec le chiffre d’affaires.
+
+**Taxation = chiffre d’affaires qui donne droit à récupération ÷ chiffre d’affaires dans le champ.**
+
+| On compte | On ne compte pas |
+| Ventes taxées, hors taxes | Dividendes, indemnités : hors du champ |
+| Exportations et ventes à des entreprises de l’Union, en haut et en bas | Vente de machines et d’immeubles utilisés |
+| Ventes exonérées sans récupération, seulement en bas | Opérations financières ou immobilières accessoires |
+
+Le résultat est **arrondi au centième supérieur** : 0,601 devient 0,61.
+
+!exemple [L’école Copeaux] L’école Copeaux forme des menuisiers et vend des outils. Outils vendus en France : 90 000 €. Outils exportés en Suisse : 30 000 €. Formations exonérées : 80 000 €. Vente d’une vieille scie : 5 000 €, à ignorer.
+! Taxation : (90 000 + 30 000) ÷ 200 000 = 0,60.
+! Un ordinateur du secrétariat coûte 3 000 €, TVA 600 €. Récupération : 600 × 0,60 = 360 €. Coût enregistré : 3 000 + 240 = 3 240 €.
+
+## Provisoire, puis définitif
+
+En janvier 2027, personne ne connaît le chiffre d’affaires de 2027. On utilise donc le coefficient de **2026**, dit provisoire. Le coefficient définitif se calcule au début de 2028, et la correction est faite avant le **25 avril**.
+
+| Étape | Coefficient | TVA de 600 € |
+| Achat, mars 2027 | 0,60, provisoire | 360 € récupérés |
+| Avril 2028 | 0,70, définitif | 420 € auraient dû l’être |
+| Correction | + 0,10 | 60 € de plus à récupérer |
+
+Pour cette première correction, il n’y a **pas** de seuil : tout écart se corrige. C’est une différence avec les années suivantes.
+
+## Le secteur distinct
+
+Quand deux activités sont vraiment séparées, avec des règles de TVA différentes, l’entreprise crée des **secteurs distincts** : une comptabilité pour chacun. Les dépenses propres à un secteur suivent ses règles. Seules les dépenses communes sont partagées. Dans un sujet, les deux secteurs sont en général décrits : l’un taxé, l’autre exonéré ou hors du champ.
+
+? Une association a 40 000 € de recettes taxées, 60 000 € de recettes exonérées et 25 000 € de dons. Quel est son coefficient de taxation ?
++ 0,40
+~ 0,32
+~ 0,67
+> Les dons sont hors du champ : on ne les met pas dans la fraction. 40 000 ÷ 100 000 = 0,40. Les dons jouent sur le coefficient d’assujettissement, pas sur celui-ci.
+
+?! L’école Copeaux achète en mai : a) du bois pour les cours, 1 000 € ; b) des outils à revendre, 5 000 € ; c) une photocopieuse commune, 4 000 € ; d) de l’essence pour la voiture du directeur, usage commun, 200 €. Taux de 20 %, coefficient de taxation provisoire de 0,60. Calculez la TVA récupérable.
+> **a.** Usage exonéré : coefficient 0. Rien.
+> **b.** Usage taxé : coefficient 1. 1 000 €.
+> **c.** Usage mixte : 1 × 0,60 × 1. 800 × 0,60 = 480 €.
+> **d.** Usage mixte et admission limitée : 1 × 0,60 × 0,80 = 0,48. 40 × 0,48 = 19,20 €.
+> **Total :** 1 499,20 €, arrondi à 1 499 €.
+
+= Coefficient de déduction : Part de la TVA qu’une entreprise peut récupérer sur une dépense.
+= Coefficient d’assujettissement : Part d’usage d’un bien pour des opérations dans le champ de la TVA.
+= Coefficient de taxation : Part des opérations du champ qui donnent droit à récupération.
+= Coefficient d’admission : Part de la TVA qu’aucun texte n’exclut.
+= Secteurs distincts : Activités séparées, suivies chacune avec ses propres règles de TVA.
+
+!retenir Usage, droit, nature : trois filtres, une multiplication. Et l’on arrondit toujours vers le haut.
+
+# Surveiller les années suivantes | 2
+
+L’école Copeaux a acheté une grande scie en 2025. À l’époque, 60 % de ses recettes étaient taxées. En 2027, les ventes d’outils s’envolent. La scie, elle, est toujours là. Elle sert maintenant bien plus à l’activité taxée. L’école a-t-elle droit à un petit rattrapage ? Oui. Et l’inverse existe aussi.
+
+## Pourquoi surveiller ?
+
+Une facture d’électricité se consomme en un mois. Une machine sert des années. Sa TVA a été récupérée en un jour, selon l’usage de ce jour-là. La loi suit donc le bien pendant une **période de régularisation**.
+
+| Bien immobilisé | Durée | Part de chaque année |
+| Meuble : machine, véhicule, ordinateur | 5 ans | Un cinquième |
+| Immeuble | 20 ans | Un vingtième |
+
+Les années se comptent en années **civiles**. L’année de l’achat est la première, même si l’achat date du 20 décembre.
+
+## La comparaison
+
+Chaque année, à partir de la deuxième, on compare deux nombres.
+
+- Le **coefficient de référence** : assujettissement × taxation, définitifs, de l’année d’achat.
+- Le **coefficient de l’année** : le même produit, calculé pour l’année en cours.
+
+Si l’écart dépasse **0,10**, dans un sens ou dans l’autre, on corrige. Si l’écart est de 0,10 exactement ou moins, on ne fait rien.
+
+**Correction = TVA d’origine × coefficient d’admission × (coefficient de l’année − référence) ÷ 5 ou 20.**
+
+Un résultat positif est une TVA **à récupérer**. Un résultat négatif est une TVA **à rendre**.
+
+## La vie d’une scie
+
+Scie achetée en 2025. TVA d’origine : 5 000 €. Coefficient de référence : 0,60. Admission : 1.
+
+| Année | Coefficient | Écart | Correction |
+| 2026 | 0,66 | + 0,06 | Rien |
+| 2027 | 0,80 | + 0,20 | 5 000 × 0,20 ÷ 5 = 200 € à récupérer |
+| 2028 | 0,50 | − 0,10 | Rien, l’écart ne dépasse pas 0,10 |
+| 2029 | 0,40 | − 0,20 | 200 € à rendre |
+
+En 2030, la scie sort de la période : la première année était 2025, la cinquième est 2029.
+
+!attention [Toujours la même référence] Chaque année, on compare avec 2025, et non avec l’année d’avant. C’est l’erreur la plus fréquente dans les copies.
+
+## Le même calcul pour un immeuble
+
+Un bâtiment acheté en 2020, TVA de 100 000 €, référence de 0,50. En 2027, le coefficient passe à 0,70. Correction : 100 000 × 0,20 ÷ 20 = 1 000 € à récupérer. La période court jusqu’à la fin de 2039.
+
+## Quand et comment ?
+
+La correction de 2027 se calcule au début de 2028, avec les coefficients définitifs, et figure sur une déclaration déposée avant le 25 avril. En comptabilité, une TVA à rendre devient une charge, et une TVA à récupérer un produit. Le coût du bien, lui, ne change plus.
+
+%flux La correction d’une année : Bien encore surveillé ? > Coefficient définitif de l’année > Écart avec la référence > Plus de 0,10 ? > TVA × écart ÷ 5 ou 20
+
+? Un ordinateur a été acheté en novembre 2026. Quelle est la dernière année de surveillance ?
++ 2030
+~ 2031
+~ 2027
+> 2026 est la première année, même incomplète. La cinquième est 2030.
+
+?! En 2024, une société de services a acheté un camion, TVA de 8 000 €, coefficient de référence de 0,45. Coefficients suivants : 0,50 en 2025, 0,65 en 2026, 0,34 en 2027. Calculez chaque correction.
+> **2025.** Écart : + 0,05. Rien.
+> **2026.** Écart : + 0,20. 8 000 × 0,20 ÷ 5 = 320 € à récupérer.
+> **2027.** Écart : − 0,11, supérieur à 0,10 en valeur absolue. 8 000 × 0,11 ÷ 5 = 176 € à rendre.
+> **À noter.** La référence reste 0,45 chaque année.
+
+= Période de régularisation : Durée pendant laquelle la TVA d’une immobilisation peut être corrigée, 5 ou 20 ans.
+= Coefficient de référence : Produit de l’assujettissement et de la taxation de l’année d’achat, point de comparaison des années suivantes.
+= Régularisation annuelle : Correction d’un cinquième ou d’un vingtième, quand l’écart dépasse 0,10.
+
+!retenir Une référence fixe, un écart de plus de 0,10, une part d’un cinquième ou d’un vingtième.
+
+# Vendre avant la fin | 2
+
+Trois ans après son achat, la grande scie quitte l’école Copeaux. La cinquième année n’est pas finie. Que devient la TVA des années qui restent ? Le même problème se pose pour un immeuble vendu après huit ans. La loi ne continue pas à compter chaque année. Elle solde le compte, en une fois.
+
+## Une seule question : la vente porte-t-elle la TVA ?
+
+| La vente est… | On fait comme si, pour les années restantes… | Effet |
+| Sans TVA | le bien servait à une activité sans récupération | On **rend** une part de la TVA récupérée |
+| Avec TVA | le bien servait à une activité entièrement taxée | On **récupère** une part de la TVA perdue au départ |
+
+C’est une régularisation **globale**. Elle s’ajoute à la TVA éventuelle sur le prix de vente, sans la remplacer.
+
+## Compter les années
+
+Toute année commencée compte pour une année entière, celle de l’achat comme celle de la vente.
+
+**Années restantes = 5 ou 20 − nombre d’années civiles, de l’achat à la vente, les deux comprises.**
+
+Un bien acheté en 2025 et vendu en 2027 a vécu 2025, 2026 et 2027 : trois années. Il en reste deux sur cinq.
+
+## Premier cas : une vente sans TVA
+
+Une société achète un entrepôt en 2019, avec 200 000 € de TVA, toute récupérée. Elle le vend en 2027, sans choisir l’option.
+
+- Années utilisées : de 2019 à 2027, soit 9.
+- Années restantes : 11.
+- TVA à rendre : 200 000 × 11 ÷ 20 = **110 000 €**.
+
+Cette somme est énorme. Elle explique pourquoi le vendeur préfère presque toujours l’**option** pour la TVA. Il peut aussi transmettre la TVA rendue à l’acheteur, par une attestation, si celui-ci utilise l’immeuble pour une activité taxée.
+
+## Deuxième cas : une vente avec TVA
+
+L’école Copeaux avait payé 5 000 € de TVA sur sa scie en 2025, et n’en avait récupéré que 60 %. Elle la vend en 2027, 12 000 € hors taxes.
+
+1. **TVA sur la vente.** Une partie avait été récupérée : la vente est taxée. 12 000 × 20 % = 2 400 € collectés.
+2. **TVA perdue au départ.** 5 000 × 40 % = 2 000 €.
+3. **Années restantes.** 5 − 3 = 2.
+4. **Récupération complémentaire.** 2 000 × 2 ÷ 5 = **800 €**.
+
+La récupération complémentaire ne peut pas dépasser la TVA due sur la vente. Ici, 800 est inférieur à 2 400 : elle est entière.
+
+!attention [Et la voiture de tourisme ?] Sa TVA n’a jamais été récupérée, à cause d’une exclusion. Sa revente n’est pas taxée. Il n’y a donc rien à rendre, et rien à récupérer.
+
+## Les cas sans correction
+
+- La vente d’un fonds complet, dispensée de TVA : l’acheteur prend la suite de la surveillance.
+- Le vol prouvé et la destruction prouvée.
+- Le bien dont la période est terminée.
+
+## Un schéma à refaire de mémoire
+
+%flux Vendre une immobilisation : TVA récupérée à l’achat ? > Vente taxée ou non ? > Années restantes ? > Sans TVA, je rends > Avec TVA, je récupère le manque
+
+? Un ordinateur acheté en 2023, TVA de 400 € entièrement récupérée, est vendu en 2026 avec TVA. Quelle correction ?
++ Aucune, tout avait déjà été récupéré
+~ 80 € à rendre
+~ 160 € à récupérer
+> La vente est taxée : on regarde la TVA **perdue** à l’achat. Elle est nulle. Il reste seulement à collecter la TVA sur le prix de vente.
+
+?! Une clinique a acheté en 2021 un local neuf, avec 120 000 € de TVA. Coefficient de déduction : 0,25. Elle le vend en 2027. Calculez la correction a) si la vente est exonérée, b) si elle choisit l’option.
+> **Années.** De 2021 à 2027 : sept années. Restent 13 sur 20.
+> **a. Vente exonérée.** TVA récupérée à l’achat : 120 000 × 0,25 = 30 000 €. À rendre : 30 000 × 13 ÷ 20 = 19 500 €.
+> **b. Vente avec option.** TVA perdue à l’achat : 90 000 €. À récupérer : 90 000 × 13 ÷ 20 = 58 500 €, dans la limite de la TVA facturée sur la vente.
+> **Conseil.** L’écart est de 78 000 €. L’option s’impose si l’acheteur peut récupérer la TVA. Sinon, il faut comparer avec la baisse de prix qu’il demandera.
+
+= Régularisation globale : Correction faite en une fois, pour toutes les années restantes, lors d’une vente.
+= Déduction complémentaire : TVA perdue à l’achat que l’on récupère grâce à une vente taxée.
+
+!retenir Vente sans TVA : je rends ce que j’avais récupéré. Vente avec TVA : je récupère ce que j’avais perdu. Toujours au prorata des années qui restent.
+
+# La déclaration, ligne à ligne | 2
+
+Le 18 du mois, Marc ouvre la CA3. Léa s’attend à un monstre. Elle découvre trois blocs : ce que l’on a vendu, ce que l’on doit, ce que l’on récupère. « C’est tout ? » « C’est tout. Le reste, c’est du rangement. »
+
+## Mensuel ou trimestriel ?
+
+Depuis le 1er janvier 2027, le régime simplifié a disparu, sauf pour les agriculteurs. Il reste la franchise et le **régime réel normal**.
+
+| Entreprise | Rythme |
+| En franchise | Aucune déclaration, sauf cas particuliers |
+| Réel normal, sous 1 000 000 € l’année d’avant, et sous 1 100 000 € dans l’année | Chaque **trimestre** |
+| Réel normal, au-delà | Chaque **mois** |
+
+Une entreprise trimestrielle peut demander à déclarer chaque mois. C’est utile si elle est souvent en crédit. Le programme n’exige pas de connaître les seuils : le sujet donne le rythme.
+
+## Les trois blocs de la CA3
+
+**Bloc A : les opérations réalisées.** D’un côté, les opérations **imposables** : ventes, services, acquisitions dans l’Union, importations, achats de services à l’étranger. De l’autre, les opérations **non imposées** : exportations, livraisons dans l’Union, ventes exonérées.
+
+**Bloc B : le décompte de la TVA.** On calcule la **TVA brute**, taux par taux. Puis on retire la **TVA déductible**, sur trois lignes.
+
+| Ligne de TVA déductible | Contenu |
+| Biens constituant des immobilisations | Machines, camionnette, bâtiment |
+| Autres biens et services | Marchandises, loyers, honoraires |
+| Autre TVA à déduire | Rattrapages, régularisations, avoirs |
+
+On ajoute le crédit reporté du mois d’avant.
+
+**Bloc C : la différence.** Brute plus forte : TVA à payer. Déductible plus forte : crédit.
+
+Les bases et les taxes sont **arrondies à l’euro** le plus proche. Une déclaration sans aucune opération doit quand même être envoyée, avec la case « néant ».
+
+## Un trimestre d’Omar
+
+Omar, ébéniste, déclare chaque trimestre. Premier trimestre 2027, hors taxes, au taux de 20 %.
+
+| Opération | Base | TVA brute | TVA déductible |
+| Meubles livrés en France | 30 000 | 6 000 | |
+| Réparations encaissées | 5 000 | 1 000 | |
+| Table expédiée à Genève | 4 000 | 0 | |
+| Bois acheté en Belgique | 8 000 | 1 600 | 1 600 |
+| Bois et vernis achetés en France | 6 000 | | 1 200 |
+| Ponceuse | 2 500 | | 500 |
+| Loyer avec TVA, payé | 3 000 | | 600 |
+| Total | | 8 600 | 3 900 |
+
+TVA à payer : 8 600 − 3 900 = **4 700 €**, à déclarer en avril.
+
+## Le crédit de TVA
+
+Un crédit se **reporte** sur la déclaration suivante. Ou bien l’entreprise demande son **remboursement**.
+
+| Demande | Montant minimum |
+| Au cours de l’année, chaque mois ou chaque trimestre | 760 € |
+| À la fin de l’année | 150 € |
+
+La demande se fait en ligne, avec la déclaration. L’administration peut poser des questions avant de payer : une première demande d’une jeune entreprise est souvent examinée.
+
+## Contrôler avant d’envoyer
+
+1. Le total des ventes de la CA3 correspond-il à la comptabilité ?
+2. Chaque achat étranger apparaît-il **deux fois** ?
+3. La TVA des immobilisations est-elle sur sa ligne ?
+4. Un taux moyen étrange, comme 17 %, a-t-il une explication ?
+
+!exemple [Le rapprochement de décembre] Ventes en comptabilité : 910 000 €. Total des douze CA3 : 895 000 €. Écart : 15 000 €. Marc trouve des poses facturées en décembre et payées en janvier. L’écart est normal, et il est écrit dans le dossier. Un vérificateur posera cette question en premier.
+
+? La TVA brute de mars est de 5 000 €. La TVA déductible est de 6 200 €. Le crédit de février était de 300 €. Que montre la déclaration de mars ?
++ Un crédit de 1 500 €
+~ Un crédit de 1 200 €
+~ 900 € à payer
+> 5 000 − 6 200 − 300 = − 1 500. Le crédit reporté s’ajoute à la TVA déductible. Au-dessus de 760 €, un remboursement est possible.
+
+?! Sur la déclaration d’avril, déjà envoyée, Marc a oublié 1 000 € de TVA sur une vente et 400 € de TVA sur un achat. Comment corriger ?
+> **La TVA collectée oubliée.** Elle était due en avril. Marc dépose vite une déclaration rectificative. La correction est spontanée : pas de majoration, un intérêt réduit de moitié.
+> **La TVA déductible oubliée.** Elle peut être ajoutée sur une déclaration suivante, ligne « Autre TVA à déduire », avant la fin de la deuxième année qui suit.
+> **Conclusion.** Si une seule déclaration rectificative reprend les deux, le supplément est de 600 €.
+
+= CA3 : Déclaration de TVA du régime réel normal, mensuelle ou trimestrielle.
+= TVA brute : Total de la taxe due sur les ventes et sur les achats autoliquidés.
+= Régime réel normal : Régime où l’entreprise calcule et déclare sa TVA réelle, chaque mois ou chaque trimestre.
+
+!retenir Ce que je vends, ce que je dois, ce que je récupère. Et chaque achat étranger se voit deux fois.
+
+# La facture devient électronique | 2
+
+Le 1er septembre 2026, l’ordinateur de Marc a fait « ding ». Une facture venait d’arriver. Pas par courriel, pas en PDF : par une plateforme, lisible par les machines. « Fini le tampon et l’agrafeuse », dit Léa. « Fini surtout le droit d’oublier », répond Marc.
+
+## Ce que c’est, et ce que ce n’est pas
+
+Une **facture électronique** contient des données structurées que les logiciels lisent directement. Elle passe par une **plateforme agréée** par l’État. Un simple PDF joint à un courriel n’en est pas une.
+
+Trois formats sont admis. L’un d’eux mélange une image lisible par l’humain et des données lisibles par la machine.
+
+## Le calendrier
+
+| Date | Recevoir | Émettre |
+| 1er septembre 2026 | Toutes les entreprises soumises à la TVA | Grandes entreprises et entreprises de taille intermédiaire |
+| 1er septembre 2027 | Déjà en place | Petites, moyennes et micro-entreprises |
+
+L’Atelier Lumen doit donc **recevoir** depuis 2026, et **émettre** à partir de septembre 2027. Même une entreprise en franchise est concernée.
+
+## Deux obligations, à ne pas confondre
+
+| Obligation | Pour quelles opérations ? | Ce que l’on envoie |
+| Facturation électronique | Ventes entre entreprises établies en France | La facture entière, par la plateforme |
+| Transmission de données | Ventes aux particuliers, ventes et achats avec l’étranger | Des totaux et des informations, sans la facture |
+
+La seconde s’appelle aussi « e-reporting ». Elle vise également les **encaissements** des services, puisque leur TVA dépend du paiement.
+
+%flux Le trajet d’une facture : L’atelier crée la facture > Sa plateforme la contrôle > La plateforme du client la reçoit > Des données partent à l’administration
+
+## Quatre mentions nouvelles
+
+- le numéro **SIREN** du client ;
+- l’**adresse de livraison**, si elle diffère ;
+- la nature : biens, services, ou les deux ;
+- l’**option pour les débits**, si elle est choisie.
+
+## Les sanctions
+
+Depuis la loi de finances pour 2026, l’amende est de **50 €** par facture non électronique et de **500 €** par transmission oubliée, dans la limite de 15 000 € par an pour chaque obligation. Une entreprise qui ne choisit aucune plateforme de réception reçoit une mise en demeure, puis une amende.
+
+## Pourquoi l’État le fait-il ?
+
+1. **Lutter contre la fraude** : une facture reçue par un client est connue de l’administration.
+2. **Simplifier** : la déclaration de TVA pourra, à terme, être préremplie.
+3. **Accélérer les paiements** : le client ne peut plus dire « je n’ai rien reçu ».
+4. **Mieux connaître l’économie**, presque en temps réel.
+
+!attention [Ce qui ne change pas] Les règles de fond restent les mêmes : champ, taux, exigibilité, exclusions. Une facture électronique avec un mauvais taux reste une facture fausse. La machine transporte, elle ne réfléchit pas.
+
+!exemple [Le plan de Marc] Juin 2026 : choisir la plateforme. Juillet : nettoyer le fichier des clients et vérifier les numéros SIREN. Septembre : recevoir. Janvier 2027 : tester l’envoi avec trois clients. Septembre 2027 : tout envoyer par la plateforme. Coût principal : trois journées de rangement.
+
+? Une fleuriste vend un bouquet à une cliente de passage. Quelle obligation s’applique à partir de septembre 2027 ?
++ La transmission de données, sans facture électronique
+~ La facture électronique obligatoire
+~ Aucune obligation
+> La cliente est une particulière. La fleuriste transmet des totaux de ventes, pas une facture par bouquet.
+
+?! Un gérant affirme : « J’envoie déjà mes factures en PDF par courriel, je suis donc prêt. » Répondez-lui en trois phrases.
+> Un PDF envoyé par courriel n’est pas une facture électronique au sens de la loi, car ses données ne sont pas structurées et il ne passe pas par une plateforme agréée.
+> Votre entreprise doit déjà pouvoir recevoir les factures électroniques depuis le 1er septembre 2026, et elle devra en émettre à partir du 1er septembre 2027.
+> Je vous propose de choisir une plateforme ce mois-ci, puis de compléter votre fichier de clients avec leur numéro SIREN.
+
+= Facture électronique : Facture aux données structurées, transmise par une plateforme agréée.
+= Plateforme agréée : Service privé autorisé par l’État à échanger les factures et leurs données.
+= Transmission de données : Envoi à l’administration d’informations sur les ventes aux particuliers et avec l’étranger.
+
+!retenir Tous reçoivent depuis 2026. Tous émettent à partir de septembre 2027. Le fond du droit, lui, n’a pas bougé.
+
+# Un mois complet à l’atelier | 2
+
+Le tableau blanc est couvert de post-it. Octobre 2027 a été un mois fou : une foire, une machine, un client belge, un vol. Marc tend le marqueur à Léa. « À toi. Je regarde. » Prenez une feuille, vous aussi. Cachez la colonne de droite. Et justifiez chaque ligne à voix haute.
+
+## Les données
+
+L’Atelier Lumen déclare chaque mois. Il n’a pas choisi les débits. Taux de 20 %, montants hors taxes sauf indication contraire.
+
+| N° | Opération d’octobre | Montant |
+| 1 | Lampes livrées à des magasins français, payables fin novembre | 62 000 € |
+| 2 | Poses facturées en octobre, dont 4 000 € encaissés | 9 000 € |
+| 3 | Pose facturée en août, encaissée en octobre | 2 500 € |
+| 4 | Lampes livrées à un magasin de Liège, numéro vérifié | 11 000 € |
+| 5 | Acompte reçu d’un hôtel de Metz pour des lampes livrées en décembre, toutes taxes comprises | 6 000 € |
+| 6 | Lampes expédiées à New York | 3 000 € |
+| 7 | Verre reçu de Venise le 28 septembre, facture du 4 octobre | 18 000 € |
+| 8 | Métal livré par un fournisseur de Lille | 21 000 € |
+| 9 | Machine livrée le 12 octobre, payée en trois fois | 30 000 € |
+| 10 | Stand à la foire de Nancy, facture d’octobre payée | 4 500 € |
+| 11 | Honoraires de l’avocat, facture d’octobre payée en décembre | 1 500 € |
+| 12 | Gazole de la berline | 300 € |
+| 13 | Nuit d’hôtel du commercial | 120 € |
+| 14 | Vente de l’ancienne camionnette, achetée avec TVA récupérée | 5 000 € |
+| 15 | Abonnement à un logiciel irlandais, octobre | 200 € |
+| 16 | Trois lampes volées à la foire, plainte déposée | 400 € |
+
+## La TVA brute
+
+| N° | Raisonnement | TVA |
+| 1 | Bien livré en octobre : exigible, payé ou non | 12 400 |
+| 2 | Service : seul l’encaissement compte | 800 |
+| 3 | Service encaissé en octobre | 500 |
+| 4 | Livraison intracommunautaire, exonérée | 0 |
+| 5 | Acompte sur un bien : 6 000 ÷ 6 | 1 000 |
+| 6 | Exportation, exonérée | 0 |
+| 7 | Acquisition : facture du 4 octobre, avant le 15 | 3 600 |
+| 14 | Camionnette : TVA récupérée à l’achat, vente taxée | 1 000 |
+| 15 | Service étranger, autoliquidé | 40 |
+| Total | | 19 340 |
+
+## La TVA déductible
+
+| N° | Raisonnement | Immobilisations | Autres |
+| 7 | Miroir de l’acquisition | | 3 600 |
+| 8 | Bien livré | | 4 200 |
+| 9 | Bien livré : le paiement en trois fois ne compte pas | 6 000 | |
+| 10 | Service payé | | 900 |
+| 11 | Service non payé : décembre | | 0 |
+| 12 | Voiture de tourisme : 60 × 80 % | | 48 |
+| 13 | Logement d’un salarié : exclu | | 0 |
+| 15 | Miroir de l’autoliquidation | | 40 |
+| 16 | Vol prouvé : rien à rendre | | 0 |
+| Total | | 6 000 | 8 788 |
+
+## Le résultat
+
+TVA à payer : 19 340 − 6 000 − 8 788 = **4 552 €**, à verser entre le 15 et le 24 novembre.
+
+!scene [La correction] « Tu as oublié la machine dans les autres achats », commence Marc.
+! « Non. Je l’ai mise sur la ligne des immobilisations. »
+! « Et le bénéfice sur la camionnette ? »
+! « Ce n’est pas une question de TVA. C’est pour l’impôt sur les sociétés. »
+! Marc rebouche le marqueur. « Tu es prête. »
+
+## Les formalités qui accompagnent la CA3
+
+- L’**état récapitulatif** pour la vente à Liège.
+- La **preuve de sortie** pour New York, à classer.
+- La **transmission** des données de vente à l’étranger, par la plateforme.
+- Aucune déclaration européenne de services : l’atelier a **acheté** un service, il n’en a pas vendu.
+
+?! Refaites le calcul si l’atelier avait choisi l’option pour les débits en 2026, et si l’avocat l’avait aussi choisie.
+> **Pose n° 2.** Exigible à la facture : 9 000 × 20 % = 1 800 €, soit 1 000 € de plus.
+> **Pose n° 3.** Facturée en août : la TVA a déjà été déclarée en août. 500 € de moins en octobre.
+> **Avocat n° 11.** L’option du **fournisseur** compte : la TVA est exigible à la facture, donc récupérable en octobre. 300 € de plus.
+> **Nouveau total.** Brute : 19 340 + 1 000 − 500 = 19 840 €. Déductible : 14 788 + 300 = 15 088 €. À payer : 4 752 €.
+> **À retenir.** L’option de l’atelier ne change que sa TVA collectée. Pour ses achats, c’est l’option de chaque fournisseur qui compte.
+
+? Pour récupérer la TVA d’un service, quelle option regarder ?
++ Celle du fournisseur
+~ Celle du client
+~ Les deux doivent avoir opté
+> Le droit à déduction suit l’exigibilité chez celui qui facture. L’option du client ne concerne que ses propres ventes.
+
+= TVA sur immobilisations : TVA récupérée sur les biens durables, inscrite sur une ligne séparée.
+= Preuve de sortie : Document de la douane qui confirme qu’un bien a quitté l’Union.
+
+!retenir Seize lignes, seize phrases. Quand chaque phrase est juste, l’addition n’est plus qu’une formalité.
+
+# Deux lunettes pour un bénéfice | 3
+
+Omar, ébéniste, travaille à son nom. Sa comptable lui annonce 42 000 € de bénéfice. L’administration, elle, en taxe 58 000. « Elle s’est trompée ? » Non. Elles regardent le même atelier avec deux paires de lunettes. L’une cherche une image fidèle. L’autre cherche une base juste pour l’impôt.
+
+## Pourquoi deux résultats ?
+
+Le résultat **comptable** suit le plan comptable. Il est prudent : une perte probable est enregistrée, un gain probable ne l’est pas. Le résultat **fiscal** suit le Code général des impôts. Il refuse certaines charges et ignore certains produits.
+
+Tenir deux comptabilités serait ruineux. On part donc du premier, et l’on corrige.
+
+**Résultat fiscal = résultat comptable + réintégrations − déductions.**
+
+| Correction | Sens | Exemple |
+| Réintégration | On ajoute | Une amende notée en charge |
+| Déduction | On retire | Un dividende déjà taxé ailleurs |
+
+Ces corrections ne passent **jamais** dans les comptes. On dit qu’elles sont **extra-comptables**. Elles se font sur un tableau de la liasse, le n° 2058-A.
+
+## Qui relève des BIC ?
+
+Les **bénéfices industriels et commerciaux** concernent les personnes qui exercent à leur compte une activité commerciale, industrielle ou artisanale.
+
+| Par nature | Par la loi |
+| Commerçants, artisans, industriels | Location en meublé |
+| Transporteurs, hôteliers | Location d’un local équipé |
+| Agents d’affaires | Marchands de biens, promoteurs |
+
+Une avocate ou un infirmier relèvent des bénéfices **non commerciaux**, les BNC. Un agriculteur relève des bénéfices **agricoles**. Leur revenu entre lui aussi à l’impôt sur le revenu, mais avec d’autres règles.
+
+Les associés d’une société en nom collectif sont dans la même situation qu’Omar. La société calcule un résultat, mais ce sont eux qui paient.
+
+## La théorie du bilan
+
+L’entrepreneur individuel choisit ce qu’il inscrit à son bilan. Ce qui sert à l’activité est professionnel. Depuis 2022, la loi sépare même automatiquement ses deux patrimoines.
+
+Un placement sans rapport avec l’atelier, inscrit au bilan, ne profite pas du régime professionnel. Ses revenus sont retirés du résultat, puis taxés dans leur propre famille : dividendes, loyers. Ses charges sont rajoutées.
+
+## L’exercice et le bon rattachement
+
+Un produit compte dans l’exercice où la créance est **certaine** : à la livraison pour un bien, à la fin du travail pour un service. Peu importe la date du paiement. Une charge suit la même logique : elle compte quand la dette est certaine.
+
+!attention [TVA et bénéfice, deux horloges] La pose terminée le 20 décembre et payée en février compte dans le bénéfice de **décembre**, mais dans la TVA de **février**. Un même travail, deux dates, deux raisons.
+
+## Le plan de la suite
+
+%flux Du comptable au fiscal : Résultat comptable > Produits, imposables ou non ? > Charges, déductibles ou non ? > Amortissements et provisions > Plus-values > Résultat fiscal
+
+Chaque étape a son chapitre. À la fin, nous ferons le dossier d’Omar en entier.
+
+? Une réintégration sert à…
++ rajouter au résultat une charge que le droit fiscal refuse
+~ corriger une erreur de comptabilité
+~ remettre dans la caisse une somme prise par l’exploitant
+> La comptabilité est juste. Seule la vue fiscale est différente. Une vraie erreur se corrige par une écriture.
+
+?! Omar termine un escalier le 28 décembre 2026, facturé 9 000 € hors taxes le 5 janvier 2027 et payé le 10 mars. Il reçoit le 15 décembre un acompte de 2 000 € pour une table livrée en février. Que retenir dans le bénéfice de 2026 ?
+> **L’escalier.** Le travail est fini en décembre : la créance est certaine. Les 9 000 € sont un produit de 2026, même si la facture part en janvier. En comptabilité : facture à établir.
+> **La table.** Elle n’est pas livrée. L’acompte est une dette envers le client, pas un produit. Rien en 2026.
+> **À comparer.** Pour la TVA, l’acompte est exigible en décembre, et l’escalier en mars.
+
+= Résultat fiscal : Bénéfice ou perte retenu pour calculer l’impôt.
+= Réintégration : Ajout au résultat comptable d’une charge non déductible ou d’un produit non enregistré.
+= Déduction extra-comptable : Retrait du résultat comptable d’un produit non imposable ici ou d’une charge admise en plus.
+= BIC : Bénéfices industriels et commerciaux, revenus des commerçants, artisans et industriels à leur compte.
+= Créance acquise : Droit certain à un paiement, même si l’argent n’est pas encore reçu.
+
+!retenir Un seul atelier, un seul jeu de comptes, et un tableau de corrections. Plus pour ce qui est refusé, moins pour ce qui est ailleurs.
+
+# Micro ou réel ? | 3
+
+Sur un marché, deux créateurs comparent leurs impôts. Même chiffre d’affaires, même étal. L’un paie deux fois plus que l’autre. Il a gardé toutes ses factures dans un classeur. L’autre n’a rien gardé du tout. Et c’est elle qui paie moins. Vraiment ? Cela dépend de ce qu’il y avait dans le classeur.
+
+## Le régime micro : un pourcentage
+
+L’entrepreneur déclare son **chiffre d’affaires**. L’administration retire un pourcentage qui représente toutes les charges.
+
+| Activité, de 2026 à 2028 | Limite de chiffre d’affaires | Abattement |
+| Ventes, hôtels, repas | 203 100 € | 71 % |
+| Services commerciaux et artisanaux, logement meublé | 83 600 € | 50 % |
+| Meublé de tourisme non classé | 15 000 € | 30 % |
+| Professions libérales, BNC | 83 600 € | 34 % |
+| Agriculture, moyenne de trois ans | 129 200 € | 87 % |
+
+L’abattement est d’au moins 305 €. Il remplace **toutes** les charges : achats, loyer, amortissements, cotisations. Impossible d’en rajouter une seule. Impossible aussi d’avoir une perte.
+
+Le régime s’applique tant que le chiffre d’affaires de l’année précédente, **ou** celui de l’année d’avant, reste sous la limite. Il faut deux années de suite au-dessus pour en sortir.
+
+!attention [Micro-entreprise et société] Une société commerciale ne peut pas être au régime micro. Ce régime vise les personnes. Seule exception notable : une société à associé unique dirigée par cet associé, soumise à l’impôt sur le revenu.
+
+## Le régime réel : les vraies charges
+
+On calcule un vrai résultat, avec une vraie comptabilité. Deux niveaux existent.
+
+| Régime | Chiffre d’affaires, de 2026 à 2028 |
+| Réel simplifié | Jusqu’à 945 000 € de ventes ou 286 000 € de services |
+| Réel normal | Au-delà, ou sur option |
+
+Le réel simplifié allège les tableaux à remplir. Il subsiste pour les **bénéfices**, alors qu’il a disparu pour la **TVA**. À l’examen, on raisonne au réel normal.
+
+Un entrepreneur au micro peut **choisir** le réel. L’option se fait avant la date de dépôt de la première déclaration concernée, vaut un an et se renouvelle.
+
+## Le calcul qui décide
+
+Comparez le pourcentage de l’abattement avec le poids réel des charges.
+
+!exemple [Deux artisanes] Lina vend des bougies : 60 000 € de ventes, 25 000 € de charges, soit 42 %.
+! Micro : 60 000 × 29 % = 17 400 € imposables. Réel : 35 000 €. Le **micro** gagne de loin.
+! Maud pose des parquets : 60 000 € de services, 38 000 € de charges, soit 63 %.
+! Micro : 30 000 € imposables. Réel : 22 000 €. Le **réel** gagne.
+
+Mais le bénéfice n’est pas tout.
+
+| Avantage du micro | Avantage du réel |
+| Presque aucun papier | Les vraies charges, amortissements compris |
+| Pas de comptable obligatoire | Une perte est possible, et utile |
+| Impôt simple à prévoir | L’image d’une entreprise suivie, pour la banque |
+
+Une jeune entreprise qui investit beaucoup a souvent intérêt au réel : sa perte de départ réduit les autres revenus du foyer.
+
+## Et la TVA ?
+
+Les deux questions sont **séparées**. On peut être au micro pour le bénéfice et facturer la TVA. Un artisan à 60 000 € de services dépasse le seuil de franchise de 37 500 € : il est au micro **et** à la TVA. L’abattement se calcule alors sur le chiffre d’affaires hors taxes.
+
+? Un photographe indépendant, au régime micro-BNC, encaisse 40 000 € et dépense 6 000 €. Quel est son bénéfice imposable ?
++ 26 400 €
+~ 34 000 €
+~ 20 000 €
+> 40 000 × 66 % = 26 400 €. L’abattement est de 34 %. Ses vraies dépenses ne comptent pas.
+
+?! Omar réalise 80 000 € de services artisanaux. Ses charges sont de 47 000 €, et il veut acheter une machine de 20 000 €, amortie sur cinq ans. Son chiffre d’affaires devrait être stable. Comparez micro et réel pour l’année d’achat, faite en janvier.
+> **Micro.** 80 000 × 50 % = 40 000 €. La machine ne change rien.
+> **Réel.** 80 000 − 47 000 − 4 000 = 29 000 €. L’amortissement annuel est de 20 000 ÷ 5 = 4 000 €.
+> **Écart.** 11 000 € de base en moins. Dans la tranche à 11 %, cela fait 1 210 € d’impôt en moins, et des cotisations sociales plus faibles aussi.
+> **Conseil.** Choisir le réel, si le comptable coûte moins que l’économie totale. Et se rappeler que l’écart durera autant que ses charges dépasseront 50 %.
+
+= Régime micro : Régime où l’impôt se calcule sur le chiffre d’affaires moins un pourcentage.
+= Régime réel : Régime où l’impôt se calcule sur le bénéfice tiré de la comptabilité.
+= Abattement forfaitaire : Pourcentage retiré d’une recette pour représenter toutes les charges.
+
+!retenir Charges plus faibles que l’abattement : micro. Charges plus fortes, ou perte à venir : réel.
+
+# Les produits, un par un | 3
+
+Marc épluche les comptes d’Omar, côté recettes. Une vente. Une subvention. Un remboursement d’impôt. Un dividende. Un gain sur le dollar. Cinq lignes, cinq réponses différentes. « Un produit est imposable, sauf si… », commence Léa. « Garde cette phrase », dit Marc. « Tout est dans la fin. »
+
+## Les ventes et leurs réductions
+
+Les ventes comptent pour leur prix hors taxes, moins les réductions accordées. Une créance que le client ne paiera peut-être pas reste un produit. La perte se traite à part, par une dépréciation.
+
+La production **immobilisée**, une machine fabriquée pour soi, est un produit imposable. Les stocks de fin d’année réduisent les charges : les sous-évaluer, c’est cacher du bénéfice.
+
+## Les subventions
+
+| Subvention | Traitement fiscal |
+| D’exploitation ou d’équilibre | Imposable tout de suite |
+| D’équipement, bien amortissable | Au choix : tout de suite, ou au rythme de l’amortissement du bien |
+| D’équipement, bien non amortissable | Au choix : tout de suite, ou par parts égales sur dix ans |
+
+!exemple [L’aide de la région] Omar reçoit 10 000 € pour une machine de 50 000 €, amortie sur cinq ans, achetée le 1er janvier. Il choisit l’étalement. Chaque année, un cinquième de l’aide est imposable : 2 000 €. La comptabilité et le droit fiscal vont ici du même pas.
+
+## Les remboursements d’impôts
+
+La règle tient en une ligne : le remboursement **suit** l’impôt.
+
+- L’impôt avait été **déduit**, comme la CFE : son remboursement est **imposable**.
+- L’impôt n’avait **pas** été déduit, comme l’impôt sur le revenu : son remboursement est **retiré** du résultat.
+
+## Les produits financiers
+
+Pour un entrepreneur individuel, les dividendes et les intérêts de placements sont **déduits** du résultat professionnel. Ils sont taxés dans la famille des revenus de capitaux. On évite ainsi une double taxe.
+
+Les intérêts payés par un client en retard restent dans le résultat : ils viennent de l’activité.
+
+## Les écarts de change
+
+L’atelier a une créance de 10 000 dollars. À la clôture, le cours a bougé.
+
+| Situation | En comptabilité | En droit fiscal | Correction |
+| Gain latent, écart de conversion passif | Rien dans le résultat | Imposable | On **réintègre** |
+| Perte latente, écart de conversion actif | Provision, donc charge | La perte se déduit, la provision non | On **réintègre** la provision et l’on **déduit** l’écart |
+
+L’année suivante, on fait l’inverse : les écarts de l’année d’avant sont repris en sens contraire, puis on calcule ceux de la nouvelle clôture.
+
+!exemple [Deux années de dollars] Clôture 2026 : gain latent de 500 €. Marc réintègre 500 €. Clôture 2027 : le client a payé, le gain réel est dans les comptes. Marc déduit 500 €. Sans cette déduction, Omar serait taxé deux fois.
+
+## Les indemnités et les abandons
+
+- L’indemnité qui remplace une **recette perdue** est imposable.
+- L’indemnité qui répare une **charge déductible** l’est aussi.
+- L’indemnité pour un **bien** détruit entre dans le calcul d’une plus-value.
+- Une dette effacée par un fournisseur est un produit imposable : l’entreprise s’est enrichie.
+
+%matrice Un produit, une question : Vente, service, aide à l’exploitation = Imposable, rien à corriger > Dividende d’un entrepreneur individuel = On déduit, taxé ailleurs > Remboursement d’un impôt non déduit = On déduit > Gain de change latent = On réintègre
+
+? Une société individuelle reçoit un remboursement de CFE de 300 €, pour une cotisation payée en trop l’an dernier. Quelle correction ?
++ Aucune, le produit est imposable
+~ On déduit 300 €
+~ On réintègre 300 €
+> La CFE avait été déduite. Son remboursement est donc imposable. Il est déjà dans les produits : rien à faire. Dans une copie, on l’écrit.
+
+?! Les produits d’Omar comprennent : a) 1 200 € de dividendes d’actions personnelles inscrites au bilan ; b) 450 € de remboursement d’impôt sur le revenu, versés par erreur sur le compte professionnel et notés en produit ; c) 700 € d’indemnité d’assurance pour perte d’activité. Son bilan montre un écart de conversion passif de 250 €. Celui de l’an dernier était de 100 €. Corrigez.
+> **a.** Revenu de capitaux, taxé ailleurs : on déduit 1 200 €.
+> **b.** L’impôt sur le revenu n’est jamais déductible, son remboursement n’est pas imposable : on déduit 450 €.
+> **c.** L’indemnité remplace une recette : imposable, aucune correction.
+> **Écarts.** On réintègre le gain latent de l’année, 250 €, et l’on déduit celui de l’an dernier, 100 €.
+> **Total.** Réintégrations : 250 €. Déductions : 1 750 €.
+
+= Subvention d’équipement : Aide reçue pour acheter ou créer une immobilisation.
+= Écart de conversion actif : Perte de change probable sur une créance ou une dette en monnaie étrangère.
+= Écart de conversion passif : Gain de change probable, que la comptabilité n’enregistre pas en produit.
+= Produit latent : Gain probable, pas encore réalisé.
+
+!retenir Un produit est imposable, sauf s’il est taxé ailleurs ou s’il rembourse une charge que l’on n’avait pas pu déduire.
+
+# Les charges : cinq conditions | 3
+
+« Tout ce que je paie avec la carte de l’entreprise est une charge. » Omar y croit dur comme fer. Marc pose devant lui un ticket : deux places de cinéma, un samedi soir. « Intérêt de l’entreprise ? » Silence. « Alors c’est une charge pour toi, pas pour l’atelier. »
+
+## Les cinq conditions
+
+1. **L’intérêt de l’entreprise.** La dépense sert l’activité, ou s’y rattache normalement.
+2. **La réalité.** Il existe une contrepartie, et une pièce le prouve.
+3. **La bonne année.** La charge est engagée pendant l’exercice.
+4. **Une vraie diminution de l’actif.** Acheter une machine n’appauvrit pas : on échange de l’argent contre un bien.
+5. **Aucun texte ne l’interdit.**
+
+Une dépense qui échoue à une seule condition est **réintégrée**. L’ordre aide à rédiger : dites laquelle manque.
+
+## Charge ou immobilisation ?
+
+| Dépense | Traitement |
+| Petit matériel de 500 € hors taxes au plus | Charge admise |
+| Réparation qui maintient le bien en état | Charge |
+| Travaux qui allongent sa vie ou augmentent sa valeur | Immobilisation, donc amortissement |
+| Logiciel et mobilier importants | Immobilisation |
+
+Si une machine de 6 000 € a été notée en charge par erreur, on réintègre 6 000 € et l’on déduit l’amortissement de l’année.
+
+## L’exploitant et sa famille
+
+Un entrepreneur individuel ne peut pas se verser un salaire : il ne peut pas signer un contrat avec lui-même.
+
+| Dépense | Pour Omar |
+| « Salaire » d’Omar, argent pris pour vivre | Réintégré |
+| Impôt sur le revenu d’Omar | Réintégré |
+| Cotisations sociales obligatoires d’Omar | Déductibles |
+| CSG et CRDS non déductibles, 2,9 points | Réintégrées |
+| Cotisations facultatives de retraite ou de santé | Déductibles, dans une limite donnée par le sujet |
+| Salaire de sa conjointe, pour un vrai travail payé normalement | Déductible |
+
+Quand Omar prend trop d’argent, son compte dans l’entreprise peut devenir **négatif**. Si, au même moment, l’atelier paie des intérêts à la banque, une partie finance en réalité sa vie privée. Cette part est réintégrée.
+
+**Intérêts à réintégrer = intérêts payés × solde négatif moyen du compte ÷ montant moyen du prêt.**
+
+!exemple [Un compte dans le rouge] Prêt moyen : 40 000 €. Intérêts : 2 000 €. Compte d’Omar, en moyenne : − 10 000 €. À réintégrer : 2 000 × 10 000 ÷ 40 000 = 500 €.
+
+## Les impôts et les sanctions
+
+| Dépense | Déductible ? |
+| Taxe foncière, CFE, CVAE, taxe d’apprentissage | Oui |
+| TVA non récupérable | Oui, avec le coût de la dépense |
+| Impôt sur le revenu, impôt sur les sociétés | Non |
+| Amendes, majorations et intérêts de retard dus à l’État | Non |
+| Pénalité de retard versée à un client, prévue par un contrat | Oui |
+| Taxes sur les voitures de tourisme | Oui à l’impôt sur le revenu, non à l’impôt sur les sociétés |
+
+Une amende punit une personne. La déduire ferait payer une partie de la punition par l’État. Une pénalité de **contrat**, elle, est un risque normal des affaires.
+
+## Le luxe et les cadeaux
+
+La loi refuse les dépenses **somptuaires** : chasse, pêche non professionnelle, yachts et bateaux de plaisance, résidences de vacances. Peu importe qu’un client soit venu.
+
+Les cadeaux aux clients sont admis s’ils servent l’entreprise et restent raisonnables. Au-delà de 3 000 € par an, il faut en donner la liste sur un tableau spécial. Le seuil est de 6 100 € pour les repas et réceptions. L’oublier coûte 5 % des sommes.
+
+## Les dons
+
+Un don à une association n’est pas fait dans l’intérêt direct de l’entreprise. Il est **réintégré**. En échange, il ouvre une **réduction d’impôt** de **60 %**. Les dons retenus sont limités, chaque année, à 20 000 € ou à 0,5 % du chiffre d’affaires, si ce second montant est plus fort. Le surplus se garde cinq ans.
+
+Un **parrainage** est différent : le club porte le nom de l’atelier sur ses maillots. C’est de la publicité, donc une charge.
+
+? Omar paie 600 € à un client parce qu’il a livré avec trois semaines de retard, comme le contrat le prévoyait. Cette somme est…
++ déductible, c’est un risque normal de l’activité
+~ non déductible, c’est une pénalité
+~ déductible pour moitié
+> Seules les sanctions qui punissent la violation d’une loi, dues à l’État ou à un organisme public, sont refusées. Une pénalité de contrat est une charge ordinaire.
+
+?! Dans les charges d’Omar : a) 24 000 € « salaire Omar » ; b) 135 € d’amende de stationnement ; c) 2 500 € de week-end de pêche avec un gros client ; d) 1 000 € de don à la Croix-Rouge ; e) 800 € de banderole au tournoi de judo, avec le nom de l’atelier ; f) 4 200 € de cotisations sociales, dont 700 € de CSG et CRDS non déductibles. Corrigez.
+> **a.** Prélèvement personnel : + 24 000 €.
+> **b.** Amende : + 135 €.
+> **c.** Pêche, dépense de luxe : + 2 500 €.
+> **d.** Don : + 1 000 €, puis réduction d’impôt de 600 €.
+> **e.** Parrainage, publicité : aucune correction.
+> **f.** Part non déductible : + 700 €.
+> **Total des réintégrations :** 28 335 €.
+
+= Dépense somptuaire : Dépense de luxe que la loi refuse, même faite avec un client.
+= Mécénat : Don à une œuvre, réintégré mais récompensé par une réduction d’impôt.
+= Parrainage : Dépense de publicité faite en soutenant un événement ou un club.
+= Compte de l’exploitant : Compte qui suit les apports et les retraits personnels de l’entrepreneur.
+
+!retenir Utile, prouvée, de la bonne année, vraiment dépensée, et pas interdite. Sinon, on réintègre.
+
+# Voitures, loyers et repas | 3
+
+Un vendeur souriant montre une berline à Omar : 38 300 €. « Vous passez tout en charges ! » Marc, au téléphone, corrige : « Tu passes 18 300. Le reste, c’est ton goût pour les sièges chauffants. » La voiture est la dépense la plus surveillée du droit fiscal. Elle mérite son chapitre.
+
+## Le plafond d’amortissement
+
+L’amortissement d’une voiture de tourisme n’est déductible que dans la limite d’un prix **toutes taxes comprises**, qui dépend de ses émissions.
+
+| Émissions de CO2 par kilomètre | Plafond |
+| Moins de 20 g | 30 000 € |
+| De 20 à moins de 50 g | 20 300 € |
+| De 50 à 160 g | 18 300 € |
+| Plus de 160 g | 9 900 € |
+
+La TVA n’étant pas récupérable, le prix taxes comprises **est** le coût du véhicule. La batterie d’une voiture électrique échappe au plafond si elle est facturée à part.
+
+**À réintégrer chaque année = (prix − plafond) ÷ durée**, avec le nombre de jours la première année.
+
+!exemple [La berline à 38 300 €] 120 g, amortie sur cinq ans, achetée le 1er juillet. Partie au-dessus du plafond : 20 000 €. Par an : 4 000 €. La première année, six mois : 2 000 €.
+
+Le plafond ne vise ni les camionnettes, ni les véhicules indispensables à l’activité, comme ceux d’un taxi ou d’une auto-école.
+
+## Louer ne sauve pas
+
+« Alors je la loue ! » La loi y a pensé. Pour une location de plus de trois mois, la part du loyer qui correspond à l’amortissement au-dessus du plafond est réintégrée. Le loueur donne le chiffre.
+
+**À réintégrer = (prix du véhicule neuf − plafond) × taux d’amortissement du loueur**, au prorata de la durée.
+
+!exemple [La même voiture, louée] Prix : 38 300 €, taux du loueur : 20 %. À réintégrer sur une année entière : 20 000 × 20 % = 4 000 €. Exactement comme pour l’achat.
+
+## Quand la voiture sert aussi au dimanche
+
+Omar utilise la voiture de l’atelier 30 % du temps pour lui. Cette part n’est pas professionnelle : on réintègre 30 % des charges, amortissement déductible compris.
+
+Dans quel ordre calculer ? D’abord le plafond, ensuite la part privée sur ce qui reste déductible.
+
+| Étape | Calcul | Montant |
+| Amortissement comptable | 38 300 ÷ 5 | 7 660 |
+| Partie au-dessus du plafond | 20 000 ÷ 5 | 4 000 |
+| Amortissement encore déductible | 7 660 − 4 000 | 3 660 |
+| Part privée, 30 % | 3 660 × 30 % | 1 098 |
+| Total réintégré | 4 000 + 1 098 | 5 098 |
+
+L’essence, l’assurance et l’entretien suivent : 30 % réintégrés. Pour une société, l’usage privé par un salarié ou un dirigeant est un **avantage en nature** : il s’ajoute à sa rémunération.
+
+## Le bail avec option d’achat
+
+Le crédit-bail d’une machine est une location. Les loyers sont déductibles. Si l’entreprise lève l’option, elle achète le bien au prix prévu et l’amortit. Pour une voiture en crédit-bail, la règle du plafond s’applique comme pour une location.
+
+## Les repas de l’entrepreneur
+
+Un artisan qui ne peut pas rentrer chez lui déjeuner déduit une partie de son repas, puisqu’il aurait de toute façon mangé.
+
+| Partie du repas | Traitement |
+| Le prix d’un repas à la maison, fixé chaque année | Dépense personnelle, refusée |
+| Du prix à la maison jusqu’à une limite | Dépense professionnelle, admise |
+| Au-delà de la limite | Personnelle, refusée |
+
+Les deux montants sont donnés par le sujet. Le repas d’affaires avec un client, lui, est admis en entier s’il est raisonnable.
+
+? Une entreprise achète 26 300 € une voiture qui émet 40 g. Elle l’amortit sur cinq ans. Combien réintègre-t-elle pour une année pleine ?
++ 1 200 €
+~ 1 600 €
+~ 740 €
+> De 20 à moins de 50 g, le plafond est de 20 300 €. 26 300 − 20 300 = 6 000 €. 6 000 ÷ 5 = 1 200 €.
+
+?! L’atelier hésite entre trois voitures amorties sur cinq ans : A, électrique, 32 000 € ; B, hybride, 45 g, 30 300 € ; C, essence, 130 g, 28 300 €. Comparez les réintégrations annuelles et l’impôt supplémentaire au taux de 25 %.
+> **A.** (32 000 − 30 000) ÷ 5 = 400 €. Impôt : 100 € par an.
+> **B.** (30 300 − 20 300) ÷ 5 = 2 000 €. Impôt : 500 € par an.
+> **C.** (28 300 − 18 300) ÷ 5 = 2 000 €. Impôt : 500 € par an.
+> **À ajouter.** Les taxes annuelles sur le CO2 et les polluants : rien pour A, une petite somme pour B, plus pour C. L’électricité donne une TVA récupérable à 100 %, l’essence à 80 %.
+> **Conclusion.** L’écart de prix entre A et C est de 3 700 €. Sur cinq ans, A économise 2 000 € d’impôt, plus les taxes et le carburant. A l’emporte, si l’autonomie convient.
+
+= Amortissement excédentaire : Part de l’amortissement d’une voiture au-dessus du plafond, réintégrée chaque année.
+= Avantage en nature : Bien ou service donné à une personne pour son usage privé.
+= Crédit-bail : Location d’un bien avec la possibilité de l’acheter à la fin.
+
+!retenir Le plafond d’abord, la part privée ensuite. Louer ne change rien : la loi suit le véhicule, pas le contrat.
+
+# Amortir, version fiscale | 3
+
+La comptabilité et l’impôt ne regardent pas une machine de la même façon. La première cherche la vérité : combien d’années va-t-elle vraiment servir ? Le second cherche la simplicité, et parfois un coup de pouce. Entre les deux, un compte fait le pont. Il porte un nom compliqué et une idée simple : l’amortissement **dérogatoire**.
+
+## Trois différences
+
+| Question | En comptabilité | En droit fiscal |
+| Durée | Celle de l’utilisation prévue | Celle des **usages** de la profession |
+| Base | Prix moins valeur de revente prévue | Prix entier |
+| Rythme | Consommation des avantages | Linéaire, ou dégressif pour certains biens |
+
+Durées d’usage courantes : bâtiment, 20 à 50 ans ; machine, 5 à 10 ans ; mobilier, 10 ans ; véhicule, 4 ou 5 ans ; ordinateur, 3 ans. Une petite entreprise peut souvent retenir la durée fiscale dans ses comptes : une seule durée, un seul tableau.
+
+Le terrain ne s’amortit pas. Le fonds commercial non plus, en principe, pour l’impôt.
+
+## Le linéaire
+
+**Annuité = prix ÷ durée**, avec un calcul en **jours** à partir de la mise en service, sur une année de 360 jours.
+
+## Le dégressif
+
+Il est permis pour des biens **neufs**, utilisables au moins trois ans, d’un type industriel : machines, manutention, informatique, énergie. Les voitures de tourisme, les camionnettes et le mobilier de bureau en sont exclus.
+
+| Durée | Coefficient |
+| 3 ou 4 ans | 1,25 |
+| 5 ou 6 ans | 1,75 |
+| Plus de 6 ans | 2,25 |
+
+**Taux dégressif = taux linéaire × coefficient.** On l’applique à la valeur **restante**. La première année se compte en **mois**, à partir du premier jour du mois d’achat. Quand le linéaire sur les années qui restent devient plus fort, on bascule.
+
+!exemple [Une machine à 40 000 €] Cinq ans, achetée le 1er janvier. Taux : 20 % × 1,75 = 35 %.
+
+| Année | Valeur au départ | Calcul | Annuité |
+| 1 | 40 000 | 35 % | 14 000 |
+| 2 | 26 000 | 35 % | 9 100 |
+| 3 | 16 900 | 35 %, plus fort qu’un tiers | 5 915 |
+| 4 | 10 985 | Un demi, plus fort que 35 % | 5 492,50 |
+| 5 | 5 492,50 | Le reste | 5 492,50 |
+
+Pour décider : en année 3, il reste trois ans, donc un tiers, 33,33 %. Le taux de 35 % est encore plus fort. En année 4, un demi, 50 %, l’emporte.
+
+## L’amortissement dérogatoire
+
+Si le droit fiscal permet d’amortir **plus vite** que la comptabilité, l’écart est enregistré dans une **provision réglementée**. C’est un avantage fiscal qui n’a rien à voir avec l’usure réelle.
+
+| Année | Comptable | Fiscal | Dérogatoire |
+| 1 | 8 000 | 14 000 | + 6 000, dotation |
+| 2 | 8 000 | 9 100 | + 1 100, dotation |
+| 3 | 8 000 | 5 915 | − 2 085, reprise |
+| 4 | 8 000 | 5 492,50 | − 2 507,50, reprise |
+| 5 | 8 000 | 5 492,50 | − 2 507,50, reprise |
+
+À la fin, la somme est nulle. L’avantage n’est pas une économie d’impôt : c’est un **décalage**. Payer plus tard, c’est une aide de trésorerie.
+
+La dotation est déductible, la reprise est imposable. Comme elles passent dans les comptes, **aucune correction** n’est nécessaire sur le tableau 2058-A.
+
+Si, au contraire, la comptabilité amortit plus vite que l’usage fiscal, l’excédent est **réintégré**. Il sera déduit plus tard.
+
+## La règle du minimum
+
+À la clôture de chaque exercice, le total des amortissements enregistrés depuis l’achat doit atteindre au moins le total du **linéaire** fiscal. Une entreprise ne peut pas sauter une année parce que le bénéfice est faible.
+
+| Cas | Nom | Conséquence |
+| On a enregistré moins que le linéaire cumulé | Amortissement **irrégulièrement** différé | La partie manquante est perdue : elle ne sera plus déductible |
+| On a gardé en réserve la partie dégressive au-dessus du linéaire | Amortissement **régulièrement** différé | Elle reste utilisable plus tard |
+
+!exemple [L’année sautée] Machine de 10 000 €, cinq ans, linéaire : 2 000 € par an. En année 2, l’entreprise n’enregistre rien. Cumul enregistré : 2 000 €. Minimum exigé : 4 000 €. Les 2 000 € manquants ne seront jamais déductibles. S’ils sont enregistrés l’an prochain, il faudra les réintégrer.
+
+## Les coups de pouce
+
+De temps en temps, une loi autorise une **déduction exceptionnelle**. La loi adoptée en décembre 2026 en prévoit une pour moderniser l’industrie : des machines neuves, acquises de 2027 à 2029, donneraient droit à une déduction en plus de 40 % du prix, ou de 80 % pour les petites entreprises. Elle ne passe pas dans les comptes : on la **déduit** sur le tableau, année après année. À vérifier après publication.
+
+? Une entreprise en perte décide de ne pas enregistrer l’amortissement linéaire de l’année. Que se passe-t-il ?
++ La partie manquante est définitivement perdue pour l’impôt
+~ Elle sera déduite l’année suivante
+~ Rien, l’amortissement est facultatif
+> C’est un amortissement irrégulièrement différé. Même en perte, il faut enregistrer le minimum linéaire.
+
+?! Une machine neuve de 24 000 €, durée d’usage de huit ans, est achetée le 10 octobre. La comptabilité l’amortit sur huit ans, en linéaire, à partir du 10 octobre. Calculez la première année : comptable, dégressif et dérogatoire.
+> **Comptable.** 24 000 ÷ 8 = 3 000 € par an. Du 10 octobre au 31 décembre : 81 jours. 3 000 × 81 ÷ 360 = 675 €.
+> **Dégressif.** Taux : 12,5 % × 2,25 = 28,125 %. Annuité : 24 000 × 28,125 % = 6 750 €. Trois mois, octobre compris : 6 750 × 3 ÷ 12 = 1 687,50 €.
+> **Dérogatoire.** 1 687,50 − 675 = 1 012,50 € de dotation aux provisions réglementées.
+> **Tableau fiscal.** Aucune correction : tout est dans les comptes.
+
+= Durée d’usage : Durée d’amortissement admise par la profession et par l’administration.
+= Amortissement dégressif : Amortissement plus fort au début, permis pour certains biens neufs.
+= Amortissement dérogatoire : Écart entre l’amortissement fiscal et l’amortissement comptable, noté en provision réglementée.
+= Amortissement irrégulièrement différé : Amortissement oublié sous le minimum linéaire, perdu pour l’impôt.
+= Provision réglementée : Somme mise de côté pour profiter d’un avantage fiscal, sans risque réel à couvrir.
+
+!retenir Le dégressif avance l’économie, il ne l’agrandit pas. Et le linéaire est un plancher : on ne passe jamais dessous.
+
+# Provisionner sans exagérer | 3
+
+En décembre, une entreprise bénéficiaire se découvre soudain beaucoup de soucis. Un client bizarre, un procès possible, une toiture fatiguée. Léa additionne : « Avec tout ça, plus de bénéfice ! » L’administration a déjà vu ce film. Elle a écrit cinq conditions. Les provisions qui passent sont honnêtes, et elles ont des papiers.
+
+## Les cinq conditions
+
+1. La perte ou la charge serait elle-même **déductible**.
+2. Elle est **nettement précisée** : on sait de quoi il s’agit et l’on peut l’estimer.
+3. Elle est **probable**, et non seulement possible.
+4. Son origine se trouve dans un événement **de l’exercice**.
+5. Elle est **enregistrée** dans les comptes et sur le tableau des provisions.
+
+## Le tri
+
+| Provision ou dépréciation | Fiscalement | Condition qui manque |
+| Procès avec un client, engagé dans l’année | Admise | |
+| Amende probable | Refusée | La charge serait refusée |
+| Garantie donnée aux clients, calculée sur l’expérience | Admise | |
+| Client en difficulté, étudié un par un | Admise, hors taxes | |
+| 3 % de tous les clients, par prudence | Refusée | La précision |
+| Congés payés des salariés | Admise, en règle générale | |
+| Indemnités de départ à la retraite | Refusée | Un texte l’interdit |
+| Licenciement pour motif économique | Refusée | Un texte l’interdit |
+| Perte de change | Refusée, mais la perte latente se déduit | Un texte organise l’échange |
+| Propre assureur : incendie possible un jour | Refusée | La probabilité |
+| Stock abîmé, prix de vente en baisse | Admise | |
+
+!attention [La date du fait] Un procès engagé en janvier 2027, pour une livraison de mars 2026, peut être provisionné en 2026 si le client avait déjà protesté cette année-là. Si tout commence en janvier, c’est une charge de 2027.
+
+## Les créances
+
+Une créance devient **douteuse** quand un fait précis le montre : lettres sans réponse, chèque refusé, redressement judiciaire. La dépréciation se calcule **hors taxes**, car la TVA sera récupérée si la perte devient certaine.
+
+!exemple [Le restaurant de la gare] Il doit 6 000 € toutes taxes comprises. Son mandataire annonce qu’il paiera 40 %. Créance hors taxes : 5 000 €. Perte probable : 60 %, soit 3 000 €. Dépréciation déductible : 3 000 €.
+
+## La reprise, un miroir
+
+Une provision ne dure pas. Un jour, le risque se réalise ou disparaît, et l’on **reprend** la provision en produit.
+
+| La dotation avait été… | La reprise est… |
+| Déduite | Imposable, rien à corriger |
+| Réintégrée | **Déduite** sur le tableau, sinon on paierait deux fois |
+
+Marc tient un tableau de suivi à trois colonnes : provision, année de dotation, traitement. Une reprise oubliée, c’est de l’impôt payé pour rien.
+
+## La provision pour hausse des prix
+
+Voici une provision **réglementée**, comme l’amortissement dérogatoire. Quand le prix d’une matière monte de plus de **10 %** en deux exercices au plus, remplacer le stock coûte plus cher. L’entreprise peut mettre de côté une somme en franchise d’impôt. Elle est réintégrée au plus tard à la fin de la **sixième année** qui suit. La formule n’est pas à connaître : le sujet la donne.
+
+## Les titres de placement
+
+Pour une entreprise, la dépréciation d’actions ou de parts suit les règles des plus-values à **long terme**. Elle ne réduit pas le bénéfice ordinaire : on la réintègre, puis on la classe avec les pertes à long terme. À l’impôt sur les sociétés, d’autres nuances viendront.
+
+? Une entreprise provisionne 4 000 € pour le ravalement obligatoire de sa façade, jamais fait, et 2 000 € pour une contravention probable. Que déduire ?
++ Rien pour la contravention, et le ravalement seulement s’il est précis, probable et programmé
+~ Les deux, car elles sont probables
+~ Aucune des deux, une provision n’est jamais déductible
+> La contravention échoue à la première condition. Pour la façade, il faut un programme, un devis et une périodicité. Une simple inquiétude ne suffit pas.
+
+?! Provisions de l’année chez Omar : a) 1 500 € pour un litige avec une cliente, assignation reçue en novembre ; b) 5 000 € pour le départ à la retraite de son salarié ; c) 800 € pour perte de change, avec un écart de conversion actif de 800 € ; d) reprise de 600 € d’une provision refusée il y a deux ans. Corrigez.
+> **a.** Précise, probable, née dans l’année, charge déductible : aucune correction.
+> **b.** Refusée par un texte : + 5 000 €.
+> **c.** Provision réintégrée : + 800 €. Perte latente déduite : − 800 €. Effet nul, mais deux lignes.
+> **d.** La dotation avait déjà été taxée : − 600 €.
+> **Total.** Réintégrations : 5 800 €. Déductions : 1 400 €.
+
+= Provision pour risques : Somme mise de côté pour une charge probable et précise.
+= Dépréciation : Baisse probable de la valeur d’un bien ou d’une créance.
+= Créance douteuse : Créance dont le paiement est incertain à cause d’un fait précis.
+= Reprise : Retour en produit d’une provision devenue inutile ou utilisée.
+= Provision pour hausse des prix : Provision réglementée qui aide à remplacer un stock devenu plus cher.
+
+!retenir Précise, probable, née dans l’année, déductible et enregistrée. Et chaque reprise se souvient de sa dotation.
+
+# Vendre un bien : trier le gain | 3
+
+Omar vend quatre choses : une scie, une machine, un terrain, une fourgonnette presque neuve. Au total, 35 500 € de gain. « Je suis taxé sur tout ? » Oui, mais pas de la même façon. L’impôt regarde l’âge du bien, puis il coupe le gain en deux, comme une bûche.
+
+## Calculer le gain
+
+**Plus-value = prix de vente − valeur nette comptable. Valeur nette = prix d’achat − amortissements.**
+
+Si le résultat est négatif, c’est une **moins-value**. Le prix est hors taxes, moins les frais de vente. Les amortissements comprennent les dérogatoires, et aussi la part réintégrée d’une voiture : c’est l’usure enregistrée qui compte.
+
+## Le tri, pour une entreprise à l’impôt sur le revenu
+
+| Bien | Détenu moins de deux ans | Détenu deux ans ou plus |
+| Amortissable, gain | Court terme | Court terme jusqu’au total des amortissements, long terme au-delà |
+| Amortissable, perte | Court terme | Court terme |
+| Non amortissable, gain ou perte | Court terme | Long terme |
+
+Pourquoi couper le gain ? Les amortissements avaient réduit le bénéfice, au taux normal. Si la machine se vend plus cher que sa valeur nette, c’est que l’on avait trop amorti. On **rend** d’abord cet avantage : court terme. Ce qui dépasse le prix d’achat est un vrai enrichissement : long terme.
+
+%flux Couper un gain sur un bien amortissable : Deux ans ou plus ? > Gain total > Part égale aux amortissements, court terme > Part au-dessus du prix d’achat, long terme
+
+## Les quatre ventes d’Omar
+
+| Bien et âge | Achat | Amorti | Vente | Gain | Court terme | Long terme |
+| Scie, 5 ans | 10 000 | 7 000 | 4 500 | 1 500 | 1 500 | |
+| Machine, 6 ans | 20 000 | 12 000 | 23 000 | 15 000 | 12 000 | 3 000 |
+| Terrain, 10 ans | 30 000 | 0 | 50 000 | 20 000 | | 20 000 |
+| Fourgonnette, 1 an | 18 000 | 3 000 | 14 000 | − 1 000 | − 1 000 | |
+| Total | | | | 35 500 | 12 500 | 23 000 |
+
+Un truc de vérification : pour un bien amortissable, le long terme n’existe que si le prix de vente dépasse le **prix d’achat**. La machine : 23 000 − 20 000 = 3 000 €. C’est bien le long terme trouvé.
+
+## Des biens un peu particuliers
+
+- **La mise au rebut** d’une machine cassée équivaut à une vente à zéro euro. La valeur nette est une moins-value à court terme.
+- **Le retrait** d’un bien par l’exploitant, qui l’emporte chez lui, équivaut à une vente à la valeur réelle.
+- **Le fonds de commerce créé** par l’exploitant a une valeur nette de zéro. Le gain est égal au prix.
+- **Un immeuble** se découpe : le bâtiment s’amortit, le terrain non. Il faut deux calculs.
+
+!exemple [Un petit local] Omar vend 130 000 € un local acheté 90 000 € il y a huit ans : terrain 20 000 €, bâtiment 70 000 €, amorti de 28 000 €. Le prix se partage en 30 000 € pour le terrain et 100 000 € pour le bâtiment.
+! Terrain : 10 000 € à long terme.
+! Bâtiment : valeur nette 42 000 €, gain 58 000 €. Court terme : 28 000 €. Long terme : 30 000 €.
+! Total : 28 000 € à court terme, 40 000 € à long terme.
+
+## Les titres
+
+Les actions et les parts inscrites au bilan depuis au moins deux ans donnent du long terme. S’il y a plusieurs achats, on vend d’abord les plus anciens. Les titres de placement gardés moins de deux ans donnent du court terme.
+
+? Une machine achetée 8 000 €, amortie de 5 000 €, gardée quatre ans, est vendue 7 000 €. Quel est le gain ?
++ 4 000 €, entièrement à court terme
+~ 4 000 €, entièrement à long terme
+~ 4 000 €, dont 1 000 € à court terme
+> Valeur nette : 3 000 €. Gain : 4 000 €, inférieur aux 5 000 € amortis. Tout est à court terme. Le prix de vente n’a pas dépassé le prix d’achat.
+
+?! Classez ces ventes d’une entreprise individuelle : a) brevet créé il y a six ans, valeur nette nulle, vendu 9 000 € ; b) camion acheté 40 000 € il y a trois ans, amorti de 24 000 €, vendu 13 000 € ; c) actions achetées 5 000 € il y a dix-huit mois, vendues 6 200 € ; d) presse achetée 12 000 € il y a sept ans, totalement amortie, vendue 13 500 €.
+> **a.** Gain de 9 000 €. Le brevet créé n’a pas été amorti et il est détenu depuis plus de deux ans : long terme.
+> **b.** Valeur nette : 16 000 €. Perte de 3 000 €, court terme : une perte sur bien amortissable l’est toujours.
+> **c.** Gain de 1 200 €, moins de deux ans : court terme.
+> **d.** Valeur nette : 0 €. Gain : 13 500 €. Court terme : 12 000 €. Long terme : 1 500 €.
+> **Totaux.** Court terme : − 3 000 + 1 200 + 12 000 = 10 200 €. Long terme : 9 000 + 1 500 = 10 500 €.
+
+= Plus-value : Gain fait lors de la vente d’une immobilisation.
+= Moins-value : Perte faite lors de la vente d’une immobilisation.
+= Court terme : Part d’un gain taxée comme le bénéfice ordinaire.
+= Long terme : Part d’un gain taxée à un taux réduit, à l’impôt sur le revenu.
+= Valeur nette comptable : Prix d’achat moins les amortissements et les dépréciations.
+
+!retenir Deux ans, montant amorti, prix d’achat : trois repères pour couper n’importe quel gain.
+
+# Compenser, étaler, payer | 3
+
+Le tri est fait : 12 500 € à court terme, 23 000 € à long terme. Omar croit avoir fini. Marc pose deux boîtes sur la table, une rouge et une bleue. « Maintenant, on mélange ce qui est dans la même boîte. Jamais d’une boîte à l’autre. Et ensuite, chaque boîte a sa caisse. »
+
+## Compenser
+
+Dans chaque boîte, on additionne gains et pertes de l’année. Il reste un solde par boîte.
+
+| Solde net de l’année | Traitement |
+| Gain à court terme | Ajouté au bénéfice, ou étalé sur trois ans |
+| Perte à court terme | Déduite du bénéfice |
+| Gain à long terme | Retiré du bénéfice, taxé à part |
+| Perte à long terme | Mise de côté dix ans, pour réduire de futurs gains à long terme |
+
+## Le gain à court terme et son étalement
+
+La comptabilité a déjà enregistré ce gain. Sans choix particulier, rien à corriger. Omar peut aussi l’**étaler** : un tiers cette année, un tiers l’an prochain, un tiers l’année suivante.
+
+- Cette année : il **déduit** les deux tiers.
+- Chacune des deux années suivantes : il **réintègre** un tiers.
+
+!exemple [12 500 € en trois fois] Arrondi à 12 600 € pour le calcul : 4 200 € par an. En 2026, Omar déduit 8 400 €. En 2027, il réintègre 4 200 €. En 2028, encore 4 200 €. Utile si 2026 est une très bonne année et que le barème monte vite.
+
+## Le gain à long terme
+
+Il est **retiré** du résultat ordinaire. Puis il supporte :
+
+- **12,8 %** d’impôt sur le revenu ;
+- **17,2 %** de prélèvements sociaux.
+
+Total : **30 %**. Pour Omar : 23 000 × 30 % = 6 900 €. On peut utiliser d’abord les pertes à long terme des dix années passées, ou le déficit de l’exercice.
+
+!attention [La correction oubliée] Le gain à long terme est déjà dans le résultat comptable. Si l’on ne le **déduit** pas, Omar le paie deux fois : au barème, puis à 30 %. C’est l’oubli le plus coûteux des copies.
+
+La perte à long terme fonctionne à l’envers : elle est dans les charges, on la **réintègre**, puis on l’inscrit sur le tableau de suivi.
+
+## Le feu et l’expropriation
+
+L’atelier brûle. L’assurance verse 80 000 €, plus que la valeur nette. Omar n’a rien vendu, mais il a fait un **gain**. Comme il n’a rien choisi, la loi l’aide.
+
+| Partie du gain | Aide |
+| Court terme sur des biens amortissables | Étalement sur la durée moyenne d’amortissement déjà passée, quinze ans au plus, à partir de l’exercice **suivant** |
+| Long terme | Impôt reporté de **deux ans** |
+
+La même aide existe quand l’État prend un immeuble : c’est l’**expropriation**. L’étalement est une option, à demander avec la déclaration.
+
+!exemple [L’incendie] Machines : gain à court terme de 24 000 €. Elles étaient amorties en moyenne depuis six ans. Étalement sur six ans : 4 000 € par an, à partir de l’année suivante. L’année du sinistre, Omar déduit 24 000 €. Les six années suivantes, il réintègre 4 000 €.
+
+## Les brevets
+
+Vendre ou louer un **brevet**, un logiciel protégé ou un procédé peut profiter d’un taux de **10 %**, au choix de l’entreprise, brevet par brevet. Pour une personne, les prélèvements sociaux s’ajoutent. En échange, elle doit suivre ses dépenses de recherche. Le calcul détaillé du rapport entre ces dépenses n’est pas au programme.
+
+## Écrire la réponse
+
+Un correcteur attend un tableau et trois phrases.
+
+1. **Le tri** : « La machine est amortissable et détenue depuis plus de deux ans. »
+2. **La compensation** : « Le solde net à court terme est un gain de 12 500 €. »
+3. **La correction** : « Je déduis 23 000 € du résultat, taxés à part à 30 %. »
+
+? Une entreprise individuelle a une perte nette à long terme de 5 000 € en 2026. Que peut-elle en faire ?
++ La réintégrer et la garder dix ans contre des gains à long terme
+~ La déduire du bénéfice de 2026
+~ La déduire de n’importe quel gain des trois prochaines années
+> La boîte bleue ne se vide que dans la boîte bleue. Le bénéfice ordinaire ne profite pas de la perte à long terme.
+
+?! Résultat comptable de Lina, fleuriste : 50 000 €. Il contient un gain à court terme de 9 000 € et un gain à long terme de 14 000 €. Elle a gardé une perte à long terme de 4 000 €, datée de 2021. Elle choisit l’étalement. Calculez le résultat fiscal et l’impôt sur le long terme.
+> **Court terme.** Étalement : elle garde 3 000 € et déduit 6 000 €.
+> **Long terme.** Elle déduit 14 000 € du résultat.
+> **Résultat fiscal.** 50 000 − 6 000 − 14 000 = 30 000 €.
+> **Taxe à part.** 14 000 − 4 000 = 10 000 €. Impôt : 1 280 €. Prélèvements sociaux : 1 720 €. Total : 3 000 €.
+> **À noter.** La perte de 2021 est utilisable jusqu’en 2031. En 2027 et en 2028, Lina réintégrera 3 000 €.
+
+= Compensation : Addition des gains et des pertes de même durée.
+= Étalement : Répartition d’un gain sur plusieurs années.
+= Expropriation : Achat forcé d’un immeuble par une collectivité, pour un projet d’intérêt public.
+= Sinistre : Événement comme un incendie, qui détruit un bien et peut donner droit à une indemnité.
+
+!retenir Rouge avec rouge, bleu avec bleu. Le bleu sort du résultat et paie 30 %, tout seul.
+
+# Le dossier complet d’Omar | 3
+
+Marc pousse une chemise vers Léa. Sur l’étiquette : « Omar, 2026 ». Dedans, un bénéfice comptable et douze notes. « Quatre colonnes, douze lignes, une phrase par ligne. Tu as une heure. » Faites comme elle. Le corrigé est juste après, mais il est plus utile à celui qui a cherché.
+
+## Le contexte
+
+Omar exerce seul, au réel normal. Son résultat comptable est un bénéfice de **42 000 €**. L’exercice suit l’année civile.
+
+| N° | Informations |
+| 1 | Prélèvements personnels notés en charges de personnel : 18 000 € |
+| 2 | Cotisations sociales d’Omar : 14 000 €, dont 2 000 € de CSG et CRDS non déductibles |
+| 3 | CFE : 900 €. Taxe foncière de l’atelier : 1 100 € |
+| 4 | Contravention : 90 € |
+| 5 | Voiture de tourisme de 33 300 €, 110 g, amortie sur cinq ans, année pleine, usage privé 20 % |
+| 6 | Essence et assurance de cette voiture : 3 000 € |
+| 7 | Don au Secours populaire : 500 € |
+| 8 | Provision de 2 400 € pour un procès avec un fournisseur, engagé en juin |
+| 9 | Provision de 3 000 € pour l’indemnité de retraite de son salarié |
+| 10 | Dividendes d’actions personnelles inscrites au bilan : 700 € |
+| 11 | Écart de conversion passif : 310 €. Celui de 2025 : 0 € |
+| 12 | Vente d’une toupie : prix 16 000 €, achat 14 000 € il y a quatre ans, amortie de 8 000 € |
+
+## Le tableau
+
+| N° | Règle | À ajouter | À retirer |
+| 1 | L’exploitant ne peut pas être son propre salarié | 18 000 | |
+| 2 | Cotisations déductibles, sauf CSG et CRDS non déductibles | 2 000 | |
+| 3 | Impôts liés à l’activité, déductibles | | |
+| 4 | Une sanction n’est jamais déductible | 90 | |
+| 5 | Plafond de 18 300 € : 15 000 ÷ 5 = 3 000 €. Part privée : (6 660 − 3 000) × 20 % = 732 € | 3 732 | |
+| 6 | Part privée : 3 000 × 20 % | 600 | |
+| 7 | Mécénat, réintégré | 500 | |
+| 8 | Charge précise, probable, née en 2026 : déductible | | |
+| 9 | Un texte refuse cette provision | 3 000 | |
+| 10 | Revenus de capitaux, taxés ailleurs | | 700 |
+| 11 | Gain latent, imposable | 310 | |
+| 12 | Gain de 10 000 €, dont 8 000 € à court terme et 2 000 € à long terme | | 2 000 |
+| | Totaux | 28 232 | 2 700 |
+
+## Le résultat
+
+42 000 + 28 232 − 2 700 = **67 532 €** de bénéfice fiscal, taxé au barème avec les autres revenus du foyer.
+
+S’ajoute, à part : 2 000 × 30 % = **600 €** pour le long terme. Omar profite aussi d’une réduction de 500 × 60 % = **300 €** pour son don.
+
+## Les questions de l’oral que le correcteur se pose
+
+**Pourquoi traiter la ligne 3, puisqu’il n’y a rien ?** Parce que « aucun retraitement » avec une raison rapporte des points. Une ligne absente en perd.
+
+**Pourquoi la toupie donne-t-elle 2 000 € de long terme ?** Valeur nette : 6 000 €. Gain : 10 000 €. Amortissements : 8 000 €, donc 8 000 € à court terme. Le reste dépasse le prix d’achat de 14 000 € : 2 000 €.
+
+**Et si Omar veut étaler le court terme ?** Il déduirait en plus deux tiers de 8 000 €. L’option se dit, avec sa conséquence.
+
+!scene [Une heure plus tard] « 67 532 € », annonce Léa.
+! « Et maintenant, dis-le à Omar », répond Marc.
+! Elle réfléchit. « Votre atelier a gagné 42 000 € selon les comptes. L’impôt en retient 67 532, surtout parce que vos 18 000 € de vie courante ne sont pas une charge. »
+! « Voilà. Là, tu as fait du conseil. Avant, tu avais fait un calcul. »
+
+?! Omar trouve son impôt trop lourd et demande : « Et si je passais au régime micro ? » Ses services s’élèvent à 82 000 €. Répondez.
+> **Règle.** Le micro est ouvert jusqu’à 83 600 € de services, avec un abattement de 50 %.
+> **Calcul.** 82 000 × 50 % = 41 000 € imposables, contre 67 532 € au réel. Le long terme resterait taxé à part.
+> **Attention.** Une partie du bénéfice réel vient de lignes exceptionnelles : la toupie, la provision refusée. Sans elles, le réel donnerait environ 56 000 €.
+> **Conseil.** Le micro paraît meilleur, tant que le chiffre d’affaires reste sous la limite et qu’aucun gros investissement n’est prévu. Vérifier l’effet sur les cotisations sociales et la date de sortie de l’option avant de décider.
+
+? Dans un tableau de passage, une charge déductible se traite…
++ en écrivant « aucun retraitement » et la raison
+~ en la déduisant une nouvelle fois
+~ en ne disant rien
+> Elle est déjà dans le résultat comptable. La déduire encore la compterait deux fois. Le silence ne prouve pas que vous l’avez analysée.
+
+= Tableau 2058-A : Tableau de la liasse qui mène du résultat comptable au résultat fiscal.
+= Retraitement : Correction faite pour passer de la vue comptable à la vue fiscale.
+
+!retenir Douze lignes, douze phrases, deux colonnes. Le chiffre final n’est que la récompense.
+
+# Une société, plusieurs contribuables | 3
+
+Deux amis, Paulette et Rémi, tiennent une quincaillerie sous la forme d’une société en nom collectif, la SNC Les Deux Rives. Fin décembre, la société affiche 80 000 € de bénéfice et décide de tout garder pour refaire le toit. Au printemps, chacun reçoit un avis d’impôt sur 40 000 €. « Mais on n’a rien touché ! » C’est toute l’originalité de cette société : l’impôt la traverse.
+
+## Qui est concerné ?
+
+Sans option pour l’impôt sur les sociétés, les bénéfices de certaines sociétés sont taxés chez leurs associés : la **SNC**, la société civile, l’**EURL** dont l’associé est une personne physique, la SARL de famille qui a choisi l’impôt sur le revenu.
+
+La société a une vie propre : elle signe, elle déclare, elle est contrôlée. Mais elle ne paie pas l’impôt sur son bénéfice. On dit qu’elle est **translucide**.
+
+## Deux étapes
+
+%flux Du résultat commun à l’impôt de chacun : La société calcule un résultat fiscal > Elle le partage selon les droits > Chaque associé déclare sa part > Chacun paie selon sa situation
+
+**Étape 1 : le résultat commun.** On suit les règles des BIC, avec quelques adaptations.
+
+| Élément | Traitement |
+| Rémunération d’un associé | Réintégrée : c’est une avance sur sa part |
+| Cotisations sociales personnelles des associés, payées par la société | Réintégrées, puis déduites chez l’associé |
+| Intérêts des comptes courants d’associés | Déductibles, si le capital est entièrement versé et dans la limite d’un taux |
+| Loyer versé à un associé propriétaire | Déductible, s’il est normal |
+| Gain net à long terme | Retiré, puis partagé à part |
+
+**Étape 2 : le partage.** Il suit les statuts, ou la part de chacun dans le capital. Un associé payé pour son travail ajoute sa **rémunération** à sa part.
+
+## Le calcul des Deux Rives
+
+Résultat comptable : 80 000 €. La société a noté en charges 30 000 € de rémunération pour Paulette, gérante. Elle a versé à Rémi 3 000 € d’intérêts, dont 500 € au-dessus du taux admis. Un gain à long terme de 6 000 € est dans les produits. Chacun détient la moitié.
+
+| Étape | Montant |
+| Résultat comptable | 80 000 |
+| Rémunération de Paulette, à ajouter | 30 000 |
+| Intérêts refusés de Rémi, à ajouter | 500 |
+| Gain à long terme, à retirer | 6 000 |
+| Résultat fiscal | 104 500 |
+
+La rémunération et les intérêts refusés vont à celui qui les a reçus. Il reste 104 500 − 30 000 − 500 = 74 000 € à partager.
+
+| Associé | Rémunération ou intérêts | Moitié du reste | Part imposable | Long terme |
+| Paulette | 30 000 | 37 000 | 67 000 | 3 000 |
+| Rémi | 500 | 37 000 | 37 500 | 3 000 |
+| Total | 30 500 | 74 000 | 104 500 | 6 000 |
+
+Le total retombe sur 104 500 €. Faites toujours cette vérification.
+
+## Et chez l’associé ?
+
+Une personne physique qui travaille dans la société déclare sa part dans les BIC professionnels. Elle peut déduire ses cotisations sociales et les intérêts de l’emprunt fait pour acheter ses parts.
+
+Si l’associé est une **société à l’impôt sur les sociétés**, sa part est calculée selon les règles de cet impôt : pas de long terme à taux réduit pour une machine, par exemple. Une même SNC peut donc calculer **deux** résultats fiscaux, un pour chaque type d’associé.
+
+!attention [Taxé sans argent] L’associé est taxé même si rien n’est distribué. La société sage verse au moins de quoi payer l’impôt. Quand la réserve est distribuée plus tard, elle n’est pas taxée une seconde fois.
+
+## Une perte, une chance
+
+Si la société perd 20 000 €, chaque associé déduit 10 000 €. Celui qui travaille dans l’entreprise peut les retirer de tous les revenus de son foyer. C’est l’un des attraits de la SNC au démarrage. Son défaut : chacun répond de toutes les dettes.
+
+? Une SNC réalise 60 000 € de bénéfice et n’en distribue que 10 000 €. Sur quoi les deux associés à parts égales sont-ils taxés ?
++ 30 000 € chacun
+~ 5 000 € chacun
+~ Rien, la société paie l’impôt
+> L’impôt suit le bénéfice, pas la distribution. Chaque associé déclare sa moitié du résultat fiscal.
+
+?! La SNC Gris Souris, deux associés : Ada, 60 %, gérante, et Brice, 40 %. Résultat comptable : 50 000 €, après 20 000 € de rémunération d’Ada, 1 000 € d’amende et 2 000 € de don. Calculez le résultat fiscal et la part de chacun.
+> **Résultat fiscal.** 50 000 + 20 000 + 1 000 + 2 000 = 73 000 €.
+> **À partager.** 73 000 − 20 000 = 53 000 €.
+> **Ada.** 20 000 + 53 000 × 60 % = 20 000 + 31 800 = 51 800 €.
+> **Brice.** 53 000 × 40 % = 21 200 €.
+> **Contrôle.** 51 800 + 21 200 = 73 000 €.
+> **Don.** La réduction de 60 %, soit 1 200 €, se partage aussi : 720 € pour Ada, 480 € pour Brice.
+
+= Résultat commun : Résultat fiscal calculé par la société avant son partage entre les associés.
+= Quote-part : Fraction du résultat qui revient à un associé.
+= SARL de famille : SARL entre proches qui peut choisir l’impôt sur le revenu.
+
+!retenir La société calcule, les associés paient. La rémunération revient à celui qui l’a reçue, le reste se partage.
+
+# L’impôt sur les sociétés : qui, où, combien ? | 3
+
+L’Atelier Lumen est une société par actions simplifiée. Elle a un nom, un compte, des dettes. Elle a aussi son propre impôt. « Donc si l’atelier gagne 100 000 €, moi, je ne paie rien ? » demande Inès. « Tant que l’argent reste dans la société, non. Le jour où il entre dans ta poche, on en reparle. » Deux personnes, deux portefeuilles.
+
+## Qui ?
+
+| Chemin | Entreprises concernées |
+| Par la forme | SA, SAS, SARL, sociétés en commandite par actions |
+| Par l’activité | Société civile qui fait du commerce |
+| Par option | SNC, EURL d’une personne physique, entrepreneur individuel, société civile |
+
+L’option est lourde. Elle engage la société, qui peut revenir en arrière pendant les cinq premiers exercices, puis plus jamais. L’**entrepreneur individuel** peut choisir l’impôt sur les sociétés depuis 2022 : l’administration le traite alors comme une EURL.
+
+Dans l’autre sens, une SARL, une SAS ou une SA de **moins de cinq ans**, petite et détenue par des personnes physiques, peut choisir l’impôt sur le revenu pour cinq exercices au plus. Une SARL **de famille** peut le faire sans limite de durée.
+
+## Où ?
+
+L’impôt sur les sociétés suit le **territoire**. La France taxe les bénéfices des entreprises **exploitées en France**, quelle que soit la nationalité de la société. À l’inverse, elle ne taxe pas les bénéfices d’une activité exploitée à l’étranger, et n’admet pas ses pertes.
+
+Une activité est exploitée dans un pays dans trois cas :
+
+1. un **établissement** stable : magasin, usine, bureau avec du personnel ;
+2. un **représentant** qui peut engager l’entreprise ;
+3. un **cycle complet** d’opérations : acheter et revendre sur place.
+
+!exemple [Le magasin de Luxembourg] L’atelier ouvre une boutique à Luxembourg-Ville, avec deux vendeuses. Elle gagne 30 000 €. Ce bénéfice est taxé au Luxembourg. Dans la déclaration française, Marc le **déduit**. Une perte de 30 000 €, elle, aurait été **réintégrée**. Une simple vente expédiée depuis Nancy, sans boutique, reste taxée en France.
+
+C’est une grande différence avec une **personne**, qui déclare ses revenus du monde entier.
+
+## Combien ?
+
+| Partie du bénéfice | Taux |
+| Jusqu’à 42 500 €, pour une petite société | 15 % |
+| Au-delà, et pour toutes les autres | 25 % |
+
+Le taux de 15 % demande **trois** conditions réunies :
+
+1. un chiffre d’affaires hors taxes d’au plus **10 000 000 €** ;
+2. un capital **entièrement versé** ;
+3. un capital détenu à **75 % au moins** par des personnes physiques, ou par des sociétés qui remplissent elles-mêmes ces conditions.
+
+La limite de 42 500 € vaut pour un exercice de douze mois. Pour six mois, elle est de 21 250 €.
+
+**Impôt sur 42 500 € : 6 375 €.** Apprenez ce nombre : il fait gagner du temps.
+
+!exemple [Trois sociétés, 80 000 € de bénéfice] Société A, conditions réunies : 6 375 + 37 500 × 25 % = 15 750 €.
+! Société B, capital versé à moitié : 80 000 × 25 % = 20 000 €.
+! Société C, détenue à 40 % par un grand groupe : 20 000 €.
+! Verser le reste du capital rapporterait 4 250 € par an à la société B.
+
+## Ce qui change par rapport à Omar
+
+| Point | Omar, impôt sur le revenu | Atelier Lumen, impôt sur les sociétés |
+| Travail du dirigeant | Non déductible | Salaire déductible, s’il est réel et normal |
+| Gains sur les immobilisations | Court et long terme | Taux normal, sauf quelques titres et brevets |
+| Dividendes reçus | Retirés, taxés ailleurs | Imposables, sauf régime des filiales |
+| Taxes sur les voitures | Déductibles | Non déductibles |
+| Impôt sur le bénéfice | Dépense privée | Noté en charge, puis réintégré |
+| Bénéfice gardé dans l’entreprise | Taxé quand même au barème | Taxé à 15 ou 25 % seulement |
+
+Pour le reste, les règles des BIC s’appliquent : conditions des charges, amortissements, provisions, voitures, dons. Tout ce que vous avez appris sert encore.
+
+? Une SARL détenue par deux frères a versé tout son capital. Son chiffre d’affaires est de 12 000 000 €. Quel taux s’applique à ses premiers 42 500 € ?
++ 25 %
+~ 15 %
+~ 20 %
+> La première condition manque : le chiffre d’affaires dépasse 10 000 000 €. Les trois conditions sont cumulatives.
+
+?! La SAS Verrine, conditions du taux réduit réunies, clôture un premier exercice de six mois avec un bénéfice fiscal de 31 250 €. Elle a aussi un bureau à Trèves, avec un salarié, qui a perdu 5 000 €. Cette perte est dans le résultat comptable de 26 250 €. Calculez l’impôt.
+> **Territoire.** Le bureau de Trèves est un établissement stable. Sa perte n’est pas admise en France : on réintègre 5 000 €. 26 250 + 5 000 = 31 250 €.
+> **Limite du taux réduit.** 42 500 × 6 ÷ 12 = 21 250 €.
+> **Impôt.** 21 250 × 15 % = 3 187,50 €. 10 000 × 25 % = 2 500 €. Total : 5 687,50 €, arrondi à 5 688 €.
+
+= Impôt sur les sociétés : Impôt sur le bénéfice payé par la société elle-même.
+= Établissement stable : Installation fixe et durable d’une entreprise dans un pays.
+= Taux réduit : Taux de 15 % réservé aux petites sociétés jusqu’à 42 500 € de bénéfice.
+= Capital libéré : Capital que les associés ont réellement versé à la société.
+
+!retenir La forme, l’activité ou l’option. Le territoire et non la nationalité. Trois conditions pour 15 %.
+
+# Payer celui qui dirige | 3
+
+Au conseil d’administration de la SA Boréal, on boit de l’eau minérale et l’on parle d’argent. Le directeur général voudrait doubler son salaire. Les quatre administrateurs aimeraient une enveloppe plus épaisse. La secrétaire comptable note tout, puis sourit. Elle sait déjà ce que l’impôt laissera passer.
+
+## Le salaire du dirigeant
+
+Dans une société à l’impôt sur les sociétés, la rémunération d’un dirigeant est une charge **déductible** à deux conditions.
+
+1. Elle correspond à un **travail effectif**.
+2. Elle n’est pas **excessive**, compte tenu du travail, de la taille de l’entreprise et des salaires voisins.
+
+La partie excessive est réintégrée. Chez le dirigeant, elle change de famille : elle devient un **revenu distribué**, taxé comme un dividende, sans abattement. L’excès coûte donc deux fois.
+
+!exemple [Le fils du patron] La SARL Durance verse 45 000 € par an au fils du gérant pour « conseil commercial ». Il vit à Lisbonne et n’a rendu aucun travail. Les 45 000 € sont réintégrés, les cotisations aussi. Le fils est taxé sur un revenu distribué.
+
+## Les frais : ne pas payer deux fois
+
+Un dirigeant peut recevoir une **allocation forfaitaire** pour ses déplacements, ou se faire **rembourser** ses frais réels. Pas les deux.
+
+| Situation | Traitement |
+| Remboursement des frais réels, avec preuves | Déductible |
+| Allocation forfaitaire, seule, d’un montant raisonnable | Déductible |
+| Allocation forfaitaire **et** remboursement des mêmes frais | Les remboursements sont réintégrés |
+
+C’est la règle du **non-cumul**. Elle vise les dirigeants et les cadres les mieux payés. La phrase à écrire : « L’allocation couvre déjà ces frais ; leur remboursement est réintégré. »
+
+## Les administrateurs
+
+Dans une **SA**, les membres du conseil reçoivent une rémunération pour leur présence et leur travail au conseil. L’ancien nom était « jetons de présence ». La loi limite la part déductible.
+
+**Limite = 5 % × moyenne des rémunérations les plus élevées × nombre d’administrateurs.**
+
+| Effectif | Rémunérations retenues pour la moyenne |
+| Plus de 200 salariés | Les **dix** plus élevées |
+| 200 salariés ou moins | Les **cinq** plus élevées |
+| Moins de cinq salariés | Pas de calcul : 457 € par administrateur |
+
+!exemple [Le conseil de Boréal] 80 salariés, quatre administrateurs. Les cinq salaires les plus élevés font 400 000 €, soit 80 000 € en moyenne. Limite : 80 000 × 5 % × 4 = 16 000 €. La société a versé 22 000 €. À réintégrer : 6 000 €.
+
+Un administrateur peut aussi avoir un **contrat de travail**. Son salaire suit alors les règles ordinaires des salaires.
+
+## L’attribution de bénéfices
+
+Une prime votée par les associés « sur le bénéfice », sans lien avec un travail, n’est pas une charge. C’est un partage. De même, les **dividendes** ne passent jamais en charges.
+
+La **participation** des salariés aux résultats, elle, est déductible, mais de l’exercice pendant lequel elle est répartie, donc l’année suivante. On réintègre la participation de l’année, et l’on déduit celle de l’année d’avant.
+
+## Avantages en nature
+
+Un logement, une voiture, un téléphone donnés au dirigeant sont déductibles s’ils sont **écrits** dans la comptabilité comme tels et si le total reste raisonnable. Cachés, ils sont réintégrés, et le dirigeant est taxé sur un revenu occulte.
+
+? Une SA de 30 salariés compte trois administrateurs. Les cinq plus hautes rémunérations totalisent 300 000 €. Quel montant versé au conseil est déductible au plus ?
++ 9 000 €
+~ 15 000 €
+~ 45 000 €
+> Moyenne : 60 000 €. 60 000 × 5 % × 3 = 9 000 €.
+
+?! SA Boréal, exercice 2026. Charges : a) salaire du directeur général, 180 000 €, alors que des entreprises semblables versent 130 000 € au plus ; b) allocation forfaitaire de déplacement au même, 12 000 €, et remboursement de 3 500 € de billets d’avion couverts par cette allocation ; c) participation de 2026 : 25 000 €, celle de 2025 était de 18 000 €. Corrigez.
+> **a.** Travail réel, mais montant excessif : on réintègre 50 000 €. Pour le directeur, cette somme est un revenu distribué.
+> **b.** Non-cumul : l’allocation est gardée, les 3 500 € sont réintégrés.
+> **c.** Participation de 2026 réintégrée : + 25 000 €. Celle de 2025, répartie en 2026, est déduite : − 18 000 €.
+> **Total.** Réintégrations : 78 500 €. Déductions : 18 000 €.
+
+= Rémunération excessive : Part d’un salaire de dirigeant sans rapport avec le travail fourni.
+= Revenu distribué : Somme sortie de la société au profit d’un associé ou d’un dirigeant, taxée comme un dividende.
+= Allocation forfaitaire : Somme fixe versée pour couvrir des frais, sans justificatif détaillé.
+= Administrateur : Membre du conseil d’administration d’une société anonyme.
+
+!retenir Un travail réel, un prix normal, une seule fois. Tout ce qui déborde revient dans le bénéfice.
+
+# L’argent des associés | 3
+
+Inès a prêté 50 000 € à l’atelier l’an dernier, pour acheter un four. Elle demande 6 % d’intérêts : « C’est moins risqué que la bourse, et la banque m’aurait dit non. » Marc est d’accord sur le principe. Il l’est moins sur le taux. Une associée n’est pas un prêteur comme un autre : elle est des deux côtés de la table.
+
+## Le compte courant d’associé
+
+Quand un associé laisse ou apporte de l’argent sans augmenter le capital, il fait un prêt. La société le note dans un **compte courant d’associé**. Les intérêts sont déductibles sous deux conditions.
+
+1. Le **capital** est entièrement versé. Sinon, aucun intérêt n’est déductible.
+2. Le **taux** ne dépasse pas un maximum, publié chaque trimestre. Il vient de la moyenne des taux des banques pour les prêts aux entreprises.
+
+Pour un exercice de douze mois clos entre le 30 novembre et le 30 décembre 2026, ce taux est de **4,45 %**. Celui d’une clôture au 31 décembre est publié au tout début de janvier. Un sujet le donne toujours.
+
+**À réintégrer = intérêts versés − (montant du prêt × taux maximum).**
+
+!exemple [Les 6 % d’Inès] Prêt : 50 000 €, toute l’année. Taux maximum de l’énoncé : 4,50 %. Versé : 3 000 €. Admis : 2 250 €. À réintégrer : 750 €. Inès, elle, est taxée sur les 3 000 € : 2 250 € comme des intérêts, 750 € comme un revenu distribué.
+
+Si le prêt n’a duré qu’une partie de l’année, on calcule au prorata des jours.
+
+## Emprunter à sa société : interdit
+
+Dans l’autre sens, un dirigeant personne physique d’une SARL ou d’une SAS **ne peut pas** emprunter à sa société. Un compte débiteur est présumé être un revenu distribué. Le remboursement rapide limite les dégâts, sans les effacer tous.
+
+## Aider une filiale en difficulté
+
+La société Boréal possède Nordik, qui va mal et lui doit 100 000 €. Boréal renonce à cette somme. C’est un **abandon de créance**. L’impôt demande : pour quelle raison ?
+
+| Raison principale | Exemple | Déductible pour celle qui abandonne ? |
+| **Commerciale** | Garder un client ou un fournisseur important | Oui, en entier |
+| **Financière** | Sauver une filiale pour protéger ses titres | Non, en principe |
+
+Une exception existe pour l’aide financière : la filiale est en conciliation, en sauvegarde, en redressement ou en liquidation. L’abandon devient déductible, mais pas toujours en entier.
+
+- Jusqu’à ce que la situation nette de la filiale **remonte à zéro** : déductible.
+- Au-delà, la filiale devient positive et ses titres reprennent de la valeur. Seule la part qui profite aux **autres** associés est déductible.
+
+!exemple [Le calcul pour Nordik] Nordik est en redressement. Boréal en détient 80 %. Situation nette avant l’aide : − 60 000 €. Abandon : 100 000 €.
+! Les premiers 60 000 € ramènent à zéro : déductibles.
+! Les 40 000 € suivants créent une situation positive : part des autres associés, 20 %, soit 8 000 € déductibles.
+! Total déductible : 68 000 €. À réintégrer : 32 000 €, qui s’ajoutent au prix de revient des titres.
+
+Le programme ne va pas plus loin : un seul associé fait l’effort.
+
+## Et pour celle qui est aidée ?
+
+Une dette effacée est un **produit imposable** pour Nordik. Une société mère peut éviter cet impôt : si l’aide est financière et si la filiale s’engage à augmenter son capital d’un montant au moins égal, avant la fin du **deuxième exercice** qui suit, le produit n’est pas imposable.
+
+Une clause de **retour à meilleure fortune** peut prévoir que la dette renaîtra si la filiale refait des bénéfices. Le remboursement sera alors déductible pour la filiale, et imposable pour la mère, à hauteur de ce qui avait été déduit.
+
+? Une SAS au capital versé pour moitié paie 2 000 € d’intérêts à son associé, à 2 %. Quelle somme est déductible ?
++ 0 €
+~ 2 000 €
+~ 1 000 €
+> Le taux est bas, mais la première condition manque : le capital n’est pas entièrement versé. Tout est réintégré.
+
+?! L’atelier abandonne une facture de 12 000 € due par un magasin partenaire, qui réalise le quart de ses ventes et risque de fermer. L’atelier ne détient aucune part de ce magasin. Quel est le traitement pour les deux ?
+> **Nature.** Aucun lien de capital, un intérêt commercial évident : garder un client important. L’abandon est commercial.
+> **Pour l’atelier.** La charge est déductible en entier, avec un courrier qui explique la raison. La TVA suit : l’atelier peut la récupérer par une facture rectificative si les conditions sont réunies.
+> **Pour le magasin.** La dette effacée est un produit imposable.
+> **Conseil.** Écrire l’accord, dater, conserver les chiffres qui montrent l’importance du client.
+
+= Compte courant d’associé : Prêt d’un associé à sa société, en dehors du capital.
+= Taux maximum déductible : Taux publié au-delà duquel les intérêts versés aux associés sont réintégrés.
+= Abandon de créance : Renonciation volontaire à une somme due.
+= Situation nette : Différence entre ce qu’une société possède et ce qu’elle doit.
+= Retour à meilleure fortune : Clause qui fait renaître une dette abandonnée si le débiteur va mieux.
+
+!retenir Capital versé, taux plafonné. Et pour une aide : commerciale, elle passe ; financière, elle bute sur la porte.
+
+# Filiales, titres et brevets | 3
+
+L’Atelier Lumen détient 15 % d’une verrerie. Elle lui verse 12 000 € de dividendes. La verrerie a déjà payé son impôt sur ce bénéfice. Taxer encore l’atelier, puis Inès, ferait trois impôts sur le même euro. La loi coupe la chaîne au milieu. Presque.
+
+## Le régime des sociétés mères et filiales
+
+Une société mère peut retirer de son résultat les dividendes de sa filiale, à une petite part près.
+
+| Condition | Détail |
+| Les deux sociétés | Soumises à l’impôt sur les sociétés |
+| Part du capital | Au moins **5 %** |
+| Durée | Titres gardés **deux ans**, ou engagement de les garder |
+| Forme des titres | Au nom de la mère, ou déposés dans un établissement |
+
+**On déduit 100 % du dividende, et l’on réintègre 5 % pour les frais.** En pratique, on déduit 95 %.
+
+!exemple [La verrerie] Dividende : 12 000 €. Exonéré : 11 400 €. Reste taxé : 600 €. Au taux de 25 %, l’impôt est de 150 €, au lieu de 3 000 €.
+
+C’est une **option**. Elle se fait en déduisant le dividende sur le tableau. Si les titres sont vendus avant deux ans, l’impôt économisé est réclamé, avec l’intérêt.
+
+Pour des titres détenus à moins de 5 %, le dividende est taxé en entier.
+
+## Vendre des titres de participation
+
+Un **titre de participation** est un titre utile durablement, qui permet d’influencer la société. Une détention d’au moins 5 % du capital le fait présumer. Gardé **deux ans**, sa vente profite d’un régime de faveur.
+
+| Résultat de la vente | Traitement |
+| Gain net | Taxé à **0 %** : on le déduit. Mais **12 %** du gain brut sont réintégrés |
+| Perte nette | Ni déductible, ni reportable : on la **réintègre** |
+
+!exemple [Une vente réussie] Titres achetés 40 000 € il y a six ans, vendus 90 000 €. Gain : 50 000 €. On déduit 50 000 €. On réintègre 6 000 €. Au taux de 25 %, l’impôt est de 1 500 €, soit 3 % du gain.
+
+Deux nuances. Les titres de sociétés surtout **immobilières** ne profitent pas de ce taux de 0 %. Les titres vendus avant deux ans donnent un gain ordinaire, au taux normal.
+
+La **dépréciation** des titres de participation suit le même sort. Sa dotation est réintégrée, sa reprise est déduite.
+
+## Les brevets
+
+Le résultat net de la vente ou de la location d’un brevet, d’un logiciel protégé ou d’un procédé peut être taxé à **10 %**, au choix de l’entreprise.
+
+- Les **redevances** reçues, moins les dépenses de recherche de l’année, sont déduites du résultat ordinaire et taxées à 10 %.
+- Le choix se fait **brevet par brevet**, chaque année.
+- L’avantage est réduit si la recherche a été achetée à des sociétés liées. Ce calcul n’est pas demandé.
+
+## Tout le reste au taux normal
+
+À l’impôt sur les sociétés, la frontière du court et du long terme a presque disparu. Le gain sur une machine, un terrain ou un fonds de commerce est compris dans le résultat ordinaire. **Aucun retraitement.** Un candidat qui recopie le régime d’Omar commet une erreur lourde.
+
+| Bien vendu par une société | Traitement |
+| Machine, immeuble, fonds | Taux normal, rien à corriger |
+| Titres de participation, deux ans ou plus | 0 %, avec 12 % réintégrés |
+| Brevet, sur option | 10 % |
+| Autres titres | Taux normal |
+
+? Une société vend avec 30 000 € de gain des titres de participation détenus depuis cinq ans. Quel est l’effet net sur son résultat fiscal, par rapport au résultat comptable ?
++ Il baisse de 26 400 €
+~ Il baisse de 30 000 €
+~ Il augmente de 3 600 €
+> On déduit 30 000 € et l’on réintègre 12 %, soit 3 600 €. Effet net : − 26 400 €.
+
+?! La SAS Boréal reçoit en 2026 : a) 8 000 € de dividendes de Nordik, détenue à 80 % depuis dix ans ; b) 2 000 € de dividendes d’une banque, 0,1 % du capital ; c) 20 000 € de gain sur un terrain ; d) 15 000 € de redevances d’un brevet, avec 3 000 € de dépenses de recherche, régime spécial choisi. Corrigez le résultat et calculez l’impôt séparé.
+> **a.** Régime mère-fille : − 7 600 €.
+> **b.** Moins de 5 % : imposable en entier, aucune correction.
+> **c.** Société : taux normal, aucune correction.
+> **d.** Résultat net du brevet : 12 000 €. On le déduit : − 12 000 €. Impôt séparé : 12 000 × 10 % = 1 200 €.
+> **Total des déductions :** 19 600 €.
+
+= Société mère : Société qui détient une part importante du capital d’une autre.
+= Filiale : Société dont une autre détient une part importante du capital.
+= Quote-part de frais : Petite part d’un produit exonéré qui reste taxée : 5 % d’un dividende, 12 % d’un gain sur titres.
+= Titre de participation : Titre gardé durablement pour influencer une société.
+= Redevance : Somme payée pour utiliser le brevet, la marque ou le bien d’un autre.
+
+!retenir Dividendes d’une filiale : 95 % dehors. Gain sur titres de participation : 100 % dehors, 12 % dedans. Brevet : 10 %. Le reste : rien à corriger.
+
+# Placements, incendies et imprévus | 3
+
+L’atelier a mis 100 000 € dans un fonds de placement, en attendant d’acheter une machine. À Noël, il en vaut 104 000. Rien n’est vendu, rien n’est encaissé. « Donc rien à déclarer », dit Inès. Marc grimace. Voici l’un des rares cas où l’impôt taxe un gain qui n’existe que sur l’écran.
+
+## Les fonds de placement
+
+Une entreprise à l’impôt sur les sociétés qui possède des parts de **fonds**, les OPCVM, compare chaque année leur valeur à l’ouverture et à la clôture.
+
+| Variation de l’année | Correction |
+| La valeur monte | On **réintègre** la hausse |
+| La valeur baisse | On **déduit** la baisse |
+
+La première année, on compare la clôture au prix d’achat. Les fonds investis presque entièrement en **actions** européennes, à 90 % au moins, échappent à cette règle.
+
+**Lors de la vente**, une partie du gain a déjà été taxée. Il faut l’enlever.
+
+**Gain fiscal = prix de vente − (prix d’achat + hausses déjà taxées − baisses déjà déduites).**
+
+!exemple [Trois ans d’un fonds] Achat 2025 : 100 000 €. Clôture 2025 : 104 000 €, on réintègre 4 000 €. Clôture 2026 : 103 000 €, on déduit 1 000 €. Vente 2027 : 109 000 €.
+! Gain comptable : 9 000 €. Déjà taxé : 4 000 − 1 000 = 3 000 €. Gain fiscal : 6 000 €. En 2027, Marc **déduit** 3 000 €.
+! Contrôle : 4 000 − 1 000 + 6 000 = 9 000 €. Tout le gain a été taxé, une seule fois.
+
+Si l’entreprise avait enregistré une dépréciation du fonds, elle serait réintégrée : la baisse est déjà déduite par l’autre règle.
+
+## Le sinistre et l’expropriation
+
+Une société qui reçoit une indemnité pour un bien détruit ou pris par l’État fait un gain malgré elle. Le régime d’aide vu pour Omar s’applique : le gain à court terme sur des biens amortissables peut être **étalé** sur la durée moyenne d’amortissement déjà passée, quinze ans au plus, à partir de l’exercice suivant.
+
+Pour une société, il faut donc refaire le tri entre court et long terme, seulement pour ce calcul.
+
+!exemple [Le four explose] Four acheté 60 000 €, amorti de 36 000 € en quatre ans. Indemnité : 50 000 €. Valeur nette : 24 000 €. Gain : 26 000 €, à court terme, puisqu’il est inférieur à 36 000 €. Étalement sur quatre ans, à partir de 2027 : 6 500 € par an. En 2026, Marc déduit 26 000 €.
+
+L’indemnité qui remplace des **ventes perdues** ou des **marchandises** reste un produit ordinaire.
+
+## Intérêts, escomptes, gains de change
+
+Les intérêts d’un compte bancaire, les escomptes obtenus et les gains de change réalisés entrent dans le résultat, sans correction. Les écarts de conversion suivent les mêmes règles que pour Omar.
+
+## Le crédit d’impôt étranger
+
+Un dividende ou un intérêt venu d’un autre pays peut avoir supporté un impôt à la source. Une convention donne alors un **crédit d’impôt**, qui s’impute sur l’impôt français. Les conventions ne sont pas au programme : si un sujet en parle, il donne la règle.
+
+%flux Un placement devant l’impôt : Est-ce un fonds ? > Non, seul le gain réalisé compte > Oui, on suit la valeur chaque année > À la vente, on retire ce qui a déjà été taxé
+
+? À la clôture de 2026, un fonds acheté 50 000 € en juin 2026 vaut 48 500 €. La société a enregistré une dépréciation de 1 500 €. Que faire ?
++ Réintégrer la dépréciation et déduire la baisse, pour un effet nul
+~ Ne rien faire, la dépréciation est déductible
+~ Réintégrer seulement la dépréciation
+> La règle spéciale remplace la dépréciation. On ajoute 1 500 € et l’on retire 1 500 €. Les deux lignes doivent apparaître.
+
+?! Une SAS détient depuis 2024 des parts d’un fonds achetées 20 000 €. Valeurs : 21 000 € fin 2024, 23 500 € fin 2025. Elle les vend 23 000 € en mars 2026. Donnez les corrections des trois années.
+> **2024.** Hausse de 1 000 € : + 1 000.
+> **2025.** Hausse de 2 500 € : + 2 500.
+> **2026.** Gain comptable : 3 000 €. Déjà taxé : 3 500 €. Gain fiscal : 23 000 − 23 500 = − 500 €, une perte. On déduit 3 500 €.
+> **Contrôle.** 1 000 + 2 500 − 500 = 3 000 €, égal au gain total.
+
+= OPCVM : Fonds qui rassemble l’argent de plusieurs épargnants pour acheter des titres.
+= Valeur liquidative : Prix d’une part de fonds à une date donnée.
+= Indemnité : Somme versée pour réparer un dommage ou une perte.
+
+!retenir Un fonds se taxe chaque année, vendu ou non. À la sortie, on ne taxe que ce qui ne l’a pas encore été.
+
+# Le dossier complet de l’Atelier Lumen | 3
+
+La lampe du bureau est restée allumée tard. Sur la table, le résultat comptable de 2026 : un bénéfice de **52 000 €**. Marc a préparé seize notes. Léa connaît maintenant les règles d’Omar et celles des sociétés. Le piège du soir : ne pas appliquer les unes aux autres.
+
+## Les informations
+
+L’Atelier Lumen remplit les trois conditions du taux réduit. Exercice du 1er janvier au 31 décembre 2026.
+
+| N° | Informations |
+| 1 | Impôt sur les sociétés noté en charge : 14 000 € |
+| 2 | Salaire d’Inès, présidente : 48 000 €, normal pour son travail |
+| 3 | Taxes annuelles sur la voiture de tourisme : 560 € |
+| 4 | Voiture de 28 300 €, 120 g, amortie sur cinq ans, année pleine |
+| 5 | Intérêts versés à Inès : 3 000 € pour un prêt de 50 000 €. Taux maximum : 4,50 % |
+| 6 | Amende de circulation : 135 € |
+| 7 | Pénalité de retard payée à un client, prévue au contrat : 700 € |
+| 8 | Don à la Fondation du patrimoine : 1 500 €. Chiffre d’affaires : 900 000 € |
+| 9 | Provision pour un procès engagé en janvier 2027 : 6 000 € |
+| 10 | Dépréciation de 2 000 € sur un client en redressement, étudiée, hors taxes |
+| 11 | Reprise d’une provision pour retraite de 1 200 €, refusée en 2024 |
+| 12 | Dividendes de la verrerie, 15 % du capital depuis quatre ans : 12 000 € |
+| 13 | Gain sur des titres de participation gardés quatre ans : 20 000 € |
+| 14 | Gain sur une machine gardée six ans : 5 000 € |
+| 15 | Fonds de placement acheté 100 000 € en mars, valeur de clôture : 104 000 € |
+| 16 | Dotation aux amortissements dérogatoires : 3 000 € |
+
+## Le tableau de passage
+
+| N° | Règle | À ajouter | À retirer |
+| 1 | L’impôt sur les sociétés n’est pas déductible | 14 000 | |
+| 2 | Travail réel, montant normal : déductible | | |
+| 3 | Taxes sur les voitures, refusées aux sociétés | 560 | |
+| 4 | (28 300 − 18 300) ÷ 5 | 2 000 | |
+| 5 | Admis : 2 250 €. Refusé : 750 € | 750 | |
+| 6 | Sanction publique | 135 | |
+| 7 | Pénalité de contrat : déductible | | |
+| 8 | Mécénat, réintégré | 1 500 | |
+| 9 | Fait né après la clôture | 6 000 | |
+| 10 | Client précis, perte probable : déductible | | |
+| 11 | La dotation avait été taxée | | 1 200 |
+| 12 | Mère-fille, 95 % | | 11 400 |
+| 13 | Taux de 0 %, puis 12 % réintégrés | 2 400 | 20 000 |
+| 14 | Machine : taux normal, rien à corriger | | |
+| 15 | Hausse du fonds | 4 000 | |
+| 16 | Provision réglementée, déductible et déjà en charge | | |
+| Total | | 31 345 | 32 600 |
+
+**Résultat fiscal :** 52 000 + 31 345 − 32 600 = **50 745 €**.
+
+## L’impôt
+
+| Étape | Calcul | Montant |
+| Première tranche | 42 500 × 15 % | 6 375,00 |
+| Seconde tranche | 8 245 × 25 % | 2 061,25 |
+| Impôt brut | | 8 436 |
+| Réduction pour don | 1 500 × 60 % | − 900 |
+| Impôt net | | 7 536 |
+
+Les dons retenus sont limités à 20 000 € ou 0,5 % de 900 000 €, soit 4 500 €. On prend la plus forte limite. 1 500 € passent en entier.
+
+## Réductions et crédits : l’ordre compte
+
+| Avantage | Que se passe-t-il s’il dépasse l’impôt ? |
+| Réduction pour mécénat | Le surplus se garde cinq ans |
+| Crédit d’impôt recherche, 30 % des dépenses | Le surplus est utilisable trois ans, puis remboursé. Une petite entreprise le récupère tout de suite |
+| Crédit d’impôt innovation, pour les petites et moyennes entreprises, 20 % des dépenses | Remboursé |
+| Crédit d’impôt étranger | Le surplus est perdu |
+
+Une **réduction** ne se rembourse jamais. Un **crédit** peut l’être.
+
+## Le résultat net comptable
+
+L’impôt noté en charge était de 14 000 €. Le vrai montant est de 7 536 €. Marc corrige l’écriture. Bénéfice avant impôt : 52 000 + 14 000 = 66 000 €. Bénéfice net définitif : 66 000 − 7 536 = **58 464 €**.
+
+!attention [Une boucle sans fin ?] Corriger l’impôt change le résultat comptable. Faut-il tout refaire ? Non. L’impôt est réintégré en entier, quel que soit son montant. Le résultat fiscal reste 50 745 €.
+
+?! Refaites uniquement les lignes 13 et 14 si l’Atelier Lumen était l’entreprise individuelle d’Inès, avec une machine amortie de 4 000 € et vendue 1 000 € au-dessus de son prix d’achat.
+> **Ligne 14, machine.** Impôt sur le revenu : le tri revient. Gain de 5 000 €. Court terme : 4 000 €, déjà dans le résultat. Long terme : 1 000 €, à déduire, taxé à 30 %.
+> **Ligne 13, titres.** Pas de taux de 0 %, pas de 12 %. Titres au bilan gardés quatre ans : long terme de 20 000 €, à déduire, taxé à 30 %, sous réserve de leur lien avec l’activité.
+> **À retenir.** Même opération, deux impôts, deux traitements. Lisez toujours la première phrase du sujet : quelle est la forme de l’entreprise ?
+
+? Pourquoi ne corrige-t-on pas la ligne 16 ?
++ La dotation est déductible et déjà enregistrée en charge
+~ Parce qu’elle est interdite
+~ Parce qu’elle concerne seulement la TVA
+> Les amortissements dérogatoires existent justement pour faire entrer l’avantage fiscal dans les comptes.
+
+= Crédit d’impôt : Somme qui diminue l’impôt et dont le surplus peut être remboursé.
+= Réduction d’impôt : Somme qui diminue l’impôt, sans remboursement du surplus.
+= Impôt brut : Impôt calculé avant les réductions et les crédits.
+
+!retenir D’abord la forme de l’entreprise, ensuite les lignes. Seize notes, et la première question reste : impôt sur le revenu ou impôt sur les sociétés ?
+
+# Payer en cinq fois | 3
+
+L’impôt de 2027 ne sera connu qu’en 2028. L’État n’attend pas : il prend des avances. Quatre acomptes, puis un solde. La mécanique est simple, sauf en mars. Ce jour-là, l’entreprise ne connaît pas encore le résultat de l’année qui vient de finir. Elle avance dans le brouillard, et corrige en juin.
+
+## Le calendrier
+
+Pour une société qui clôture le 31 décembre :
+
+| Date | Paiement | Base du calcul |
+| 15 mars 2027 | 1er acompte | Impôt de 2025, dernier connu |
+| 15 juin 2027 | 2e acompte et correction du premier | Impôt de 2026 |
+| 15 septembre 2027 | 3e acompte | Impôt de 2026 |
+| 15 décembre 2027 | 4e acompte | Impôt de 2026 |
+| 15 mai 2028 | Solde | Impôt réel de 2027 |
+
+Chaque acompte vaut un **quart** de l’impôt de référence. L’impôt de référence est l’impôt au taux normal et au taux réduit, avant les crédits.
+
+## La correction de juin
+
+**Deuxième acompte = (impôt de 2026 ÷ 2) − premier acompte.**
+
+!exemple [L’Atelier Lumen en 2027] Impôt de 2025 : 6 000 €. Impôt de 2026 : 8 400 €, arrondi pour le calcul.
+
+| Date | Calcul | Montant |
+| 15 mars | 6 000 ÷ 4 | 1 500 |
+| 15 juin | 8 400 ÷ 2 − 1 500 | 2 700 |
+| 15 septembre | 8 400 ÷ 4 | 2 100 |
+| 15 décembre | 8 400 ÷ 4 | 2 100 |
+| Total | | 8 400 |
+
+Le total des quatre acomptes est toujours égal à l’impôt de l’année d’avant. Servez-vous-en pour vérifier.
+
+En mai 2028, l’impôt de 2027 se révèle de 10 000 €. Solde : 10 000 − 8 400 = **1 600 €** à payer. S’il avait été de 7 000 €, l’État aurait rendu 1 400 € dans les trente jours.
+
+## Qui est dispensé ?
+
+- Une société dont l’impôt de référence ne dépasse pas **3 000 €**.
+- Une société **nouvelle**, pendant son premier exercice.
+- Une société qui a eu une **perte** : son impôt de référence est nul.
+
+## Baisser un acompte
+
+Si l’entreprise prévoit une mauvaise année, elle peut **réduire** ou **suspendre** ses acomptes, dès qu’elle estime avoir déjà payé assez. Elle le fait sous sa responsabilité. Si elle se trompe largement, elle paie 5 % de majoration et l’intérêt de retard sur ce qui manque.
+
+!scene [Septembre] « Les commandes ont baissé d’un tiers », dit Inès. « On paie quand même les 2 100 € ? »
+! Marc ouvre un tableau. « On prévoit 5 000 € d’impôt cette année. On a déjà payé 4 200. Il manque 800. Je verse 800 en septembre, et rien en décembre. »
+! « Et si on se trompe ? »
+! « Alors on complétera en décembre. Garde un œil sur les ventes. »
+
+## L’écriture et la trésorerie
+
+Chaque acompte est noté dans un compte de créance sur l’État. À la clôture, l’impôt de l’année devient une charge et une dette. La différence donne le solde. L’acompte n’est **jamais** une charge.
+
+Le crédit de recherche et la réduction pour don s’imputent sur le **solde**, pas sur les acomptes. Une créance née d’un déficit reporté en arrière peut, elle, payer un acompte.
+
+? Une société a payé 12 000 € d’impôt pour 2025 et 8 000 € pour 2026. Quel est son acompte de juin 2027 ?
++ 1 000 €
+~ 2 000 €
+~ 4 000 €
+> Mars : 12 000 ÷ 4 = 3 000 €. Juin : 8 000 ÷ 2 − 3 000 = 1 000 €. La correction peut faire baisser l’acompte, et même donner lieu à un remboursement.
+
+?! La SAS Verrine clôture le 31 décembre. Impôts : 2 800 € en 2025, 9 200 € en 2026. Établissez l’échéancier de 2027, puis le solde si l’impôt de 2027 est de 11 000 €, avec 500 € de réduction pour don.
+> **15 mars.** L’impôt de 2025 ne dépasse pas 3 000 € : aucun acompte.
+> **15 juin.** 9 200 ÷ 2 − 0 = 4 600 €.
+> **15 septembre et 15 décembre.** 2 300 € chacun.
+> **Total des acomptes.** 9 200 €.
+> **Solde, 15 mai 2028.** 11 000 − 500 − 9 200 = 1 300 €.
+
+= Acompte d’impôt sur les sociétés : Avance d’un quart de l’impôt de référence, payée chaque trimestre.
+= Solde de liquidation : Différence entre l’impôt réel et les acomptes déjà versés.
+= Impôt de référence : Impôt du dernier exercice clos, qui sert à calculer les acomptes.
+
+!retenir Mars dans le brouillard, juin pour corriger, puis deux quarts. Le total des acomptes redonne l’impôt d’hier.
+
+# La perte d’une personne | 3
+
+Omar a une mauvaise année : un client en faillite, une machine cassée. Son résultat fiscal est une perte de 18 000 €. Sa compagne, Sarah, gagne 34 000 € de salaire. « Une perte, c’est une perte », dit Omar. « Pas tout à fait », répond Marc. « Pour l’impôt, c’est aussi une petite clé. »
+
+## Professionnel ou non ?
+
+Tout dépend d’une question : Omar **participe-t-il** lui-même, de façon directe et continue, à l’activité ?
+
+| Activité | Exemple | Que devient la perte ? |
+| Professionnelle | L’ébéniste dans son atelier | Elle réduit le **revenu global** du foyer |
+| Non professionnelle | Un associé qui n’y met jamais les pieds | Elle ne réduit que les bénéfices **de même nature**, pendant six ans |
+
+La loi se méfie des investisseurs qui achètent des pertes pour payer moins d’impôt sur leur salaire.
+
+## Le mécanisme
+
+Le revenu global est la somme des revenus nets du foyer. La perte professionnelle y entre avec un signe moins.
+
+!exemple [Le foyer d’Omar et de Sarah] Salaire de Sarah après abattement de 10 % : 30 600 €. Perte d’Omar : − 18 000 €. Revenu global : 12 600 €. Le couple n’a que 6 300 € par part. L’impôt tombe à zéro.
+
+Combien la perte a-t-elle fait gagner ? Sans elle, l’impôt aurait été calculé sur 30 600 €, soit 15 300 € par part. Impôt d’une part : 15 300 × 11 % − 1 304,05 = 378,95 €. Pour deux parts : 758 €. L’économie est modeste, parce que le revenu du foyer est modeste. Une perte vaut ce que vaut la **tranche** qu’elle efface.
+
+## Et s’il en reste ?
+
+Si la perte est plus forte que tous les revenus, le surplus se garde **six ans**. On l’impute sur le revenu global des années suivantes, en commençant par la perte la plus ancienne.
+
+| Année | Revenus du foyer avant pertes | Perte utilisée | Revenu global | Reste à reporter |
+| 2026 | 10 000 | 10 000 sur 18 000 | 0 | 8 000 |
+| 2027 | 5 000 | 5 000 | 0 | 3 000 |
+| 2028 | 40 000 | 3 000 | 37 000 | 0 |
+
+La perte de 2026 pouvait servir jusqu’en 2032.
+
+!attention [Le régime micro n’a pas de perte] L’abattement ne peut pas dépasser le chiffre d’affaires. Un entrepreneur au micro qui dépense plus qu’il ne gagne paie quand même l’impôt sur ses ventes. S’il prévoit une perte, il doit choisir le réel **avant**.
+
+## Le loueur en meublé, un cas à part
+
+Celui qui loue un meublé à titre **non professionnel** déclare des BIC. Sa perte ne réduit ni son salaire, ni ses loyers vides. Elle se garde **dix ans**, contre les bénéfices de ses locations meublées seulement. Et l’amortissement ne peut pas créer cette perte.
+
+## Les associés d’une SNC
+
+Paulette travaille à la quincaillerie : sa part de perte réduit le revenu global de son foyer. Rémi, s’il n’est qu’investisseur, garde la sienne pour de futurs bénéfices semblables. Une même société, deux sorts.
+
+## Conseiller
+
+Une perte n’est jamais une bonne nouvelle, mais elle se gère.
+
+1. **L’année de la perte**, éviter les charges que l’on peut décaler : elles effaceraient des tranches à 0 %.
+2. **Avancer un produit**, par exemple renoncer à l’étalement d’un gain à court terme.
+3. **Prévoir** : une forte perte annoncée au démarrage plaide pour l’impôt sur le revenu plutôt que pour l’impôt sur les sociétés.
+
+? Un dentiste détient 20 % d’une SNC qui exploite un camping. Il n’y travaille pas. Sa part de perte est de 8 000 €. Que peut-il en faire ?
++ La garder six ans contre des bénéfices BIC non professionnels
+~ La déduire de ses honoraires de dentiste
+~ La perdre tout de suite
+> Il ne participe pas à l’activité : la perte n’est pas professionnelle. Elle reste enfermée dans sa catégorie.
+
+?! Lina, célibataire, lance sa boutique au réel. Perte de 2026 : 25 000 €. Elle a perçu cette année-là 20 000 € de salaires nets de l’abattement de 10 %. En 2027, son bénéfice est de 15 000 €. Calculez son revenu global de 2026 et de 2027.
+> **2026.** 20 000 − 25 000 = − 5 000 €. Revenu global : zéro. Reste à reporter : 5 000 €, jusqu’en 2032.
+> **2027.** 15 000 − 5 000 = 10 000 €. C’est moins que 11 855 € pour une part : aucun impôt.
+> **Remarque.** Si Lina avait pu décaler 5 000 € de charges de 2026 à 2027, l’effet aurait été le même. Le report suffit ici.
+
+= Revenu global : Total des revenus nets de toutes les catégories du foyer, moins certaines pertes.
+= Déficit professionnel : Perte d’une activité à laquelle le contribuable participe lui-même, retirée du revenu global.
+= Loueur en meublé non professionnel : Personne qui loue des logements meublés sans en faire son activité principale.
+
+!retenir Je travaille dans l’affaire : la perte aide tout le foyer. Je n’y suis qu’investisseur : elle attend, seule, dans son coin.
+
+# La perte d’une société | 3
+
+En 2027, l’Atelier Lumen perd 60 000 €. L’année d’avant, il avait gagné 50 745 €. La perte ne remonte pas chez Inès : une société opaque garde ses pertes, comme elle garde ses bénéfices. Mais elle peut choisir une direction. En avant, vers les bénéfices à venir. En arrière, vers celui d’hier.
+
+## Vers l’avant : automatique
+
+La perte s’impute sur les bénéfices suivants, **sans limite de durée**. Un plafond annuel existe : 1 000 000 €, plus la moitié du bénéfice au-delà. Il ne gêne que les grandes sociétés.
+
+!exemple [Une grande perte] Perte reportée : 3 000 000 €. Bénéfice de l’année : 2 400 000 €. Imputation maximale : 1 000 000 + 50 % × 1 400 000 = 1 700 000 €. Bénéfice taxé : 700 000 €. Reste à reporter : 1 300 000 €.
+
+Pour l’atelier, si 2028 rapporte 80 000 €, la base tombe à 20 000 €.
+
+Attention à un piège : si la société **change** vraiment d’activité, elle perd ses déficits.
+
+## Vers l’arrière : une option
+
+La société peut imputer sa perte sur le bénéfice de l’exercice **précédent**, et lui seul. Elle ne reçoit pas d’argent tout de suite, mais une **créance** sur l’État, égale à l’impôt payé en trop.
+
+| Condition | Explication |
+| Plafond | 1 000 000 €, et jamais plus que le bénéfice de l’année d’avant |
+| Bénéfice **taxé** | Au taux normal ou réduit, et non payé avec un crédit d’impôt |
+| Bénéfice **non distribué** | Un dividende versé réduit la base disponible |
+| Demande | Avec la déclaration de l’exercice de la perte, sur un formulaire spécial |
+
+**Créance = perte imputée × taux auquel ce bénéfice a été taxé.**
+
+Elle peut payer un futur impôt sur les sociétés pendant **cinq ans**. Ce qui reste est ensuite **remboursé**. La banque peut aussi l’accepter en garantie d’un prêt.
+
+!exemple [Un cas simple] Bénéfice de 2026 : 40 000 €, taxé à 15 %, dont 10 000 € distribués. Perte de 2027 : 50 000 €.
+! Base disponible : 40 000 − 10 000 = 30 000 €.
+! Créance : 30 000 × 15 % = 4 500 €.
+! Reste à reporter en avant : 50 000 − 30 000 = 20 000 €.
+
+## L’écriture de la créance
+
+La créance est enregistrée tout de suite. Elle améliore le résultat comptable de l’année de la perte. Comme il s’agit d’un impôt, ce produit n’est **pas imposable** : on le **déduit** sur le tableau fiscal. C’est un oubli fréquent.
+
+## Choisir sa direction
+
+| Critère | En avant | En arrière |
+| Trésorerie proche | Aucun effet avant le retour des bénéfices | Une créance, utile pour un acompte ou une garantie |
+| Taux de l’économie | Celui des bénéfices **futurs**, peut-être 25 % | Celui du bénéfice **passé**, peut-être 15 % |
+| Risque | Les bénéfices ne reviendront peut-être pas | Aucun, l’impôt a été payé |
+| Image devant la banque | Neutre | Résultat comptable meilleur |
+
+%flux Choisir une direction : Bénéfice l’an dernier ? > Reste-t-il non distribué ? > À quel taux était-il taxé ? > Quand reviendront les bénéfices ? > Conseil
+
+!attention [Un calcul, pas un réflexe] « En arrière, c’est du liquide » est une phrase à moitié fausse. La créance n’est encaissée qu’au bout de cinq ans si elle ne sert pas avant. En avant, « c’est gratuit et automatique », mais rien n’arrive si la société ne gagne plus jamais d’argent.
+
+? Une société perd 20 000 € en 2027. En 2026, elle avait gagné 15 000 €, taxés à 15 % et entièrement distribués. Quelle créance peut-elle obtenir ?
++ Aucune
+~ 2 250 €
+~ 3 000 €
+> Le bénéfice distribué ne peut plus servir de base. Il reste zéro. La perte part tout entière en avant.
+
+?! L’Atelier Lumen perd 40 000 € en 2027. Pour simplifier, son bénéfice de 2026 était de 40 000 €, taxé à 15 % et non distribué. Inès prévoit 100 000 € de bénéfice en 2028. La banque réclame une garantie pour un prêt. Conseillez-la, chiffres à l’appui.
+> **En avant.** En 2028, la base passe de 100 000 à 60 000 €. Les 40 000 € effacés étaient dans la tranche à 25 %. Économie : 10 000 €, en mai 2029 au moment du solde, ou plus tôt par des acomptes réduits.
+> **En arrière.** Créance : 40 000 × 15 % = 6 000 €, sûre, utilisable dès 2028.
+> **Comparaison.** L’avant rapporte 4 000 € de plus, si la prévision se réalise.
+> **Conseil.** Si les commandes de 2028 sont déjà signées, choisir l’avant et proposer à la banque une autre garantie. Si la prévision est fragile, choisir l’arrière : 6 000 € sûrs valent mieux que 10 000 € espérés.
+
+= Report en avant : Imputation d’une perte sur les bénéfices des exercices suivants.
+= Report en arrière : Imputation d’une perte sur le bénéfice de l’exercice précédent, contre une créance sur l’État.
+= Bénéfice d’imputation : Part du bénéfice passé, taxée et non distribuée, qui peut recevoir la perte.
+
+!retenir En avant : plus tard, peut-être plus. En arrière : plus sûr, souvent moins. Le conseil est dans le « souvent » et dans le « peut-être ».
+
+# Impôt sur le revenu ou sur les sociétés ? | 3
+
+Omar réfléchit à voix haute : « Je crée une société, et je paie 15 % au lieu de 30 ? » Marc sort une feuille et trace deux colonnes. « Tu paieras 15 %, oui. Puis tu voudras manger. » L’impôt sur les sociétés est un bon coffre. Il est moins bon comme porte-monnaie.
+
+## La question à poser en premier
+
+Où ira le bénéfice ?
+
+- Omar a besoin de **tout** pour vivre : le coffre ne sert à rien.
+- Omar veut **laisser** la moitié pour investir : le coffre devient intéressant.
+
+## Le même bénéfice, deux chemins
+
+Hypothèses de l’énoncé : bénéfice de 80 000 € avant toute rémunération. Omar est célibataire, sans autre revenu. On laisse de côté les cotisations sociales, pour ne regarder que l’impôt.
+
+**Chemin 1 : impôt sur le revenu.** Omar est taxé sur 80 000 €, même s’il n’en prend que 40 000. 80 000 × 30 % − 7 047,75 = **16 952 €**.
+
+**Chemin 2 : impôt sur les sociétés.** La société verse 40 000 € de rémunération et garde le reste.
+
+| Étape | Calcul | Montant |
+| Bénéfice de la société | 80 000 − 40 000 | 40 000 |
+| Impôt sur les sociétés | 40 000 × 15 % | 6 000 |
+| Revenu imposable d’Omar | 40 000 × 90 % | 36 000 |
+| Impôt sur le revenu | 36 000 × 30 % − 7 047,75 | 3 752 |
+| Total des impôts | | 9 752 |
+
+Écart : 7 200 € en faveur de l’impôt sur les sociétés. Mais 34 000 € restent dans la société. Pour les sortir, il faudra payer encore.
+
+## Le grand tableau de comparaison
+
+| Critère | Impôt sur le revenu | Impôt sur les sociétés |
+| Taux | De 0 à 45 %, selon le foyer | 15 puis 25 % |
+| Bénéfice gardé | Taxé comme s’il était sorti | Taxé une seule fois, au taux de la société |
+| Bénéfice sorti | Rien de plus | Deuxième impôt, sur le dividende ou le salaire |
+| Perte | Aide tout le foyer | Reste dans la société |
+| Travail du dirigeant | Non déductible | Déductible |
+| Vente d’une machine | Court et long terme | Taux normal |
+| Vente de l’entreprise | Règles des plus-values professionnelles | Règles des titres du particulier |
+| Formalités | Plus légères | Statuts, assemblées, dépôt des comptes |
+
+## Quatre profils
+
+%matrice Quatre situations, quatre pistes : Démarrage avec des pertes = Impôt sur le revenu, la perte aide le foyer > Petit bénéfice, tout est consommé = Impôt sur le revenu, plus simple > Gros bénéfice, forte tranche = Impôt sur les sociétés, taux plus bas > Croissance, investissements = Impôt sur les sociétés, le bénéfice reste au chaud
+
+## Changer d’avis
+
+Passer à l’impôt sur les sociétés est possible par option, ou en changeant de forme. Ce passage peut coûter : il est traité, en partie, comme la fin d’une entreprise. Les bénéfices en attente et certains gains deviennent imposables. Des reports existent. Revenir en arrière est difficile. On ne choisit donc pas pour **une** année, mais pour cinq ou dix.
+
+!attention [Ne pas comparer que l’impôt] Les cotisations sociales, la retraite, la protection du patrimoine et le coût d’un comptable pèsent souvent plus que l’écart d’impôt. Une bonne note de conseil le dit, même sans le chiffrer.
+
+? Un couple a 90 000 € de salaires. L’un des deux ouvre un salon de thé et prévoit deux années de pertes. Quel impôt conseiller au départ ?
++ L’impôt sur le revenu, car les pertes réduiront le revenu global
+~ L’impôt sur les sociétés, car le taux est de 15 %
+~ Peu importe, il n’y a pas de bénéfice
+> Un taux de 15 % sur une perte ne donne rien. Les pertes professionnelles, elles, effacent des tranches élevées du couple. Le choix pourra changer plus tard.
+
+?! Reprenez Omar : bénéfice de 80 000 €, mais il a besoin de 70 000 € pour vivre. Calculez l’impôt total dans les deux cas et concluez.
+> **Impôt sur le revenu.** 16 952 €, comme avant.
+> **Société.** Rémunération de 70 000 €. Bénéfice : 10 000 €. Impôt sur les sociétés : 1 500 €. Revenu imposable : 63 000 €. Impôt : 63 000 × 30 % − 7 047,75 = 11 852 €. Total : 13 352 €.
+> **Écart.** 3 600 € environ, qui viennent surtout de l’abattement de 10 % sur le salaire. Les frais d’une société et les cotisations peuvent l’absorber.
+> **Conclusion.** Moins on laisse d’argent dans l’entreprise, moins l’impôt sur les sociétés a d’intérêt.
+
+= Option pour l’impôt sur les sociétés : Choix d’une société de personnes ou d’un entrepreneur de faire taxer le bénéfice à part.
+= Cessation : Fin d’une entreprise ou changement de régime qui rend certains bénéfices immédiatement imposables.
+
+!retenir L’impôt sur les sociétés récompense ceux qui laissent l’argent travailler. L’impôt sur le revenu convient à ceux qui en vivent, ou qui perdent.
+
+# Salaire ou dividende ? | 3
+
+Inès a une belle année derrière elle. La société dispose de **60 000 €** qu’elle voudrait recevoir. « En salaire ou en dividendes ? » C’est la question la plus posée du métier. La réponse la plus honnête commence par : « Vous avez combien de trimestres de retraite ? »
+
+## Deux chemins pour le même argent
+
+| Point | Salaire | Dividende |
+| Déductible du bénéfice | Oui | Non : il se paie après l’impôt |
+| Cotisations sociales | Oui, élevées | Non, en SAS |
+| Prélèvements sociaux | Compris dans les cotisations | 18,6 % |
+| Impôt sur le revenu | Barème, après 10 % d’abattement | 12,8 %, ou barème après 40 % d’abattement |
+| Droits sociaux | Retraite, maladie | Aucun |
+| Rythme | Chaque mois | Après les comptes, s’il y a un bénéfice |
+
+## Le prélèvement forfaitaire unique
+
+Depuis 2026, un dividende supporte par défaut **31,4 %** : 12,8 % d’impôt sur le revenu et 18,6 % de prélèvements sociaux. C’est le **prélèvement forfaitaire unique**.
+
+On peut choisir le **barème**. Dans ce cas :
+
+1. on retire **40 %** du dividende ;
+2. on retire aussi la **CSG déductible**, 6,8 % du dividende entier ;
+3. le reste entre dans le revenu du foyer.
+
+Les prélèvements sociaux de 18,6 % sont dus dans les deux cas.
+
+## Le calcul d’Inès
+
+Hypothèses de l’énoncé : Inès est célibataire, une part, sans autre revenu cette année. La société est déjà dans la tranche à 25 %. Un coût total de 60 000 € donne 42 000 € de salaire brut et 33 000 € nets, que l’on suppose imposables.
+
+| Étape | Salaire | Dividende au forfait | Dividende au barème |
+| Disponible | 60 000 | 60 000 | 60 000 |
+| Impôt sur les sociétés | 0 | 15 000 | 15 000 |
+| Cotisations sociales | 27 000 | 0 | 0 |
+| Reçu par Inès | 33 000 | 45 000 | 45 000 |
+| Prélèvements sociaux, 18,6 % | 0 | 8 370 | 8 370 |
+| Impôt sur le revenu | 1 963 | 5 760 | 1 329 |
+| Il reste | 31 037 | 30 870 | 35 301 |
+
+**Le détail du barème.** 45 000 × 60 % = 27 000 €. CSG déductible : 45 000 × 6,8 % = 3 060 €. Revenu imposable : 23 940 €. Impôt : 23 940 × 11 % − 1 304,05 = 1 329 €.
+
+**Le détail du salaire.** 33 000 × 90 % = 29 700 €. Impôt : 29 700 × 11 % − 1 304,05 = 1 963 €.
+
+## Lire le tableau comme un conseiller
+
+Le dividende au barème laisse le plus d’argent. Mais trois remarques s’imposent.
+
+1. **Le barème n’est bon que pour des revenus modestes.** Dans la tranche à 30 %, un dividende de 100 € donne environ 16 € d’impôt : (60 − 6,8) × 30 %. Le forfait en prend 12,80. Le forfait gagne.
+2. **27 000 € de cotisations ne sont pas perdus.** Ils paient une retraite, des soins, des indemnités.
+3. **Le salaire ne dépend pas du bénéfice.** Le dividende, si.
+
+!attention [Un choix pour toute l’année] L’option pour le barème vaut pour **tous** les dividendes, intérêts et gains sur titres du foyer. On ne peut pas choisir titre par titre.
+
+## Et la forme de la société ?
+
+| Dirigeant | Statut social | Dividendes |
+| Président de SAS | Assimilé salarié | Aucune cotisation, seulement 18,6 % |
+| Gérant **majoritaire** de SARL | Indépendant | Cotisations sur la part au-dessus de 10 % du capital, des primes et du compte courant |
+| Gérant minoritaire ou égalitaire de SARL | Assimilé salarié | Comme en SAS |
+
+Dans une SARL, le gérant majoritaire paie des cotisations plus faibles sur son salaire, mais ses gros dividendes en supportent aussi. Comparer salaire et dividende sans demander la forme de la société, c’est répondre à côté.
+
+## Les autres façons d’être payé
+
+- Des **intérêts** de compte courant : déductibles dans la limite d’un taux, taxés à 31,4 %.
+- Une **rémunération d’administrateur**, dans une SA : limitée pour la société, taxée comme un revenu de capitaux.
+- Un **loyer**, si Inès possède les murs.
+
+%flux Le conseil en quatre temps : Combien faut-il pour vivre ? > Quels droits sociaux manquent ? > Quelle tranche d’impôt ? > Compléter par un dividende
+
+? Inès est désormais dans la tranche à 41 %. Quel régime choisir pour ses dividendes ?
++ Le forfait, car 12,8 % est inférieur à l’impôt au barème
+~ Le barème, à cause de l’abattement de 40 %
+~ Aucune différence
+> Au barème : (60 − 6,8) × 41 % = 21,80 € d’impôt pour 100 € de dividende, contre 12,80 €. Le forfait l’emporte nettement.
+
+?! Rédigez pour Inès un conseil d’une demi-page : elle a 38 ans, deux ans d’ancienneté comme présidente, aucun autre revenu, et veut disposer de 60 000 € de coût pour la société.
+> **Objet.** Choix entre salaire et dividende.
+> **Règle.** Le salaire est déductible, supporte des cotisations et ouvre des droits. Le dividende est versé après l’impôt sur les sociétés et supporte 31,4 %, ou le barème sur option avec 18,6 % de prélèvements sociaux.
+> **Application.** Pour 60 000 €, le salaire laisse 31 037 €. Le dividende laisse 30 870 € au forfait et 35 301 € au barème.
+> **Analyse.** L’avantage du dividende est de 4 264 € par an. En contrepartie, vous n’auriez ni retraite pour cette année, ni indemnités en cas de maladie.
+> **Conseil.** Versez-vous un salaire mensuel qui valide vos quatre trimestres et une vraie couverture maladie. Complétez une fois par an par un dividende, si le bénéfice le permet, en comparant forfait et barème avant la déclaration.
+> **Réserve.** Ces chiffres reposent sur des cotisations simplifiées. Un calcul exact sera fait avec le service de paie.
+
+= Prélèvement forfaitaire unique : Taxe de 31,4 % sur les dividendes et les intérêts, faite de 12,8 % d’impôt et de 18,6 % de prélèvements sociaux.
+= CSG déductible : Part de la contribution sociale que l’on retire du revenu imposable au barème.
+= Assimilé salarié : Dirigeant protégé comme un salarié, sans assurance chômage en principe.
+= Gérant majoritaire : Gérant qui détient, avec sa famille proche, plus de la moitié d’une SARL.
+
+!retenir Le dividende paie mieux aujourd’hui. Le salaire paie aussi demain. Le bon conseil mélange les deux, et dit pourquoi.
+
+# Où habite votre impôt ? | 4
+
+Chez les Ferrand, la déclaration de revenus se remplit un dimanche pluvieux, avec du chocolat. Simon est chef cuisinier, salarié d’un restaurant. Nadia est infirmière à son compte. Jade a quatorze ans, Malo en a quatre. Sur le frigo, un papier d’un cousin : « Je travaille trois mois en Belgique, je déclare où ? » Avant de compter les euros, il faut savoir qui déclare, où, et avec qui.
+
+## Un pays pour déclarer
+
+Une personne a son **domicile fiscal** en France si **un seul** de ces critères est rempli.
+
+| Critère | Question à poser |
+| Le foyer | Où vit la famille d’habitude ? |
+| Le séjour principal | À défaut de foyer, où passe-t-on le plus de temps ? |
+| Le travail | Où exerce-t-on son activité principale ? |
+| L’argent | D’où viennent les revenus, où sont les affaires ? |
+
+La conséquence est lourde.
+
+- **Domicile en France** : tous les revenus du monde sont déclarés en France.
+- **Domicile à l’étranger** : seuls les revenus de source française y sont taxés, par exemple le loyer d’un appartement à Lyon.
+
+Quand deux pays veulent taxer la même personne, une **convention** entre eux tranche. Elle passe avant la loi française. Les conventions ne sont pas au programme : si un sujet en a besoin, il en donne la règle.
+
+!exemple [Le cousin] Il travaille trois mois en Belgique. Sa compagne et ses enfants restent à Nancy. Son foyer est en France : il y a son domicile fiscal et déclare aussi son salaire belge. La convention dira comment éviter de payer deux fois.
+
+## Une déclaration pour qui ?
+
+| Situation | Déclaration |
+| Mariés ou pacsés | Une seule, pour les deux |
+| En couple sans mariage ni pacs | Deux déclarations séparées |
+| Année du mariage ou du pacs | Une seule, ou deux si le couple le choisit |
+| Année du divorce | Deux, chacun ses revenus de l’année entière |
+| Année d’un décès | Une commune jusqu’au décès, une seconde pour le survivant |
+
+Les **enfants mineurs** sont à charge. Un enfant **majeur** déclare seul, sauf s’il demande son **rattachement** : possible s’il a moins de 21 ans, ou moins de 25 ans s’il étudie. Ses parents gagnent alors une part ou une demi-part, mais ajoutent ses revenus aux leurs.
+
+Un enfant **handicapé** peut être rattaché sans limite d’âge. Une personne titulaire d’une carte d’invalidité qui vit sous le toit du foyer peut aussi compter à charge.
+
+## Compter les parts
+
+| Membre du foyer | Parts |
+| Personne seule | 1 |
+| Couple marié ou pacsé | 2 |
+| Premier enfant, deuxième enfant | 0,5 chacun |
+| Troisième enfant et suivants | 1 chacun |
+| Premier enfant d’un parent qui vit vraiment seul | 0,5 de plus |
+| Membre du foyer avec une carte d’invalidité | 0,5 de plus |
+
+En **garde alternée**, chaque parent prend la moitié : 0,25 part pour chacun des deux premiers enfants.
+
+!exemple [Cinq foyers] Les Ferrand : 2 + 0,5 + 0,5 = 3 parts.
+! Un couple marié, quatre enfants : 2 + 0,5 + 0,5 + 1 + 1 = 5 parts.
+! Marc, qui élève seul sa fille : 1 + 0,5 + 0,5 = 2 parts.
+! Une mère seule avec trois enfants : 1 + 0,5 + 0,5 + 1 + 0,5 = 3,5 parts.
+! Deux concubins, un enfant commun déclaré par le père : le père a 1,5 part, la mère 1 part. Ils ne vivent pas seuls : aucune demi-part en plus.
+
+La situation de famille s’apprécie au **1er janvier**. Mais un mariage, une naissance ou une invalidité en cours d’année comptent aussi, si c’est favorable. Un bébé né le 31 décembre à 23 h 50 donne une demi-part pour toute l’année.
+
+? Un couple pacsé élève deux enfants. Son fils aîné, 22 ans, étudie et demande son rattachement. Combien d’enfants à charge, et combien de parts ?
++ Trois enfants, 4 parts
+~ Deux enfants, 3 parts
+~ Trois enfants, 3,5 parts
+> L’étudiant de moins de 25 ans compte à charge. Le troisième enfant donne une part entière : 2 + 0,5 + 0,5 + 1.
+
+?! Clara vit à Metz avec son mari et leurs jumeaux. Elle travaille à Luxembourg cinq jours par semaine et y loue une chambre. Où est son domicile fiscal ? Quels revenus déclare-t-elle en France ? Combien de parts ?
+> **Règle.** Le domicile fiscal est en France si le foyer y est situé. Un seul critère suffit.
+> **Application.** La famille vit à Metz : le foyer est en France, même si Clara travaille ailleurs.
+> **Conséquence.** Le couple déclare tous ses revenus en France, y compris le salaire luxembourgeois. La convention entre les deux pays évite la double taxation.
+> **Parts.** 2 + 0,5 + 0,5 = 3 parts.
+
+= Domicile fiscal : Pays où une personne doit déclarer tous ses revenus.
+= Foyer fiscal : Personnes réunies sur une même déclaration de revenus.
+= Rattachement : Choix d’un enfant majeur de rester dans la déclaration de ses parents.
+= Quotient familial : Revenu imposable divisé par le nombre de parts du foyer.
+
+!retenir Un critère suffit pour habiter en France. Les couples mariés déclarent ensemble, les concubins séparément. Le troisième enfant vaut une part.
+
+# Salaires, pensions et dirigeants | 4
+
+Simon rapporte sa fiche de paie de décembre. Trois nombres y portent presque le même nom : net payé, net social, net imposable. « Lequel je déclare ? » Le plus grand des trois, hélas. Mais l’impôt lui rendra aussitôt un dixième.
+
+## Ce qui entre dans la famille des salaires
+
+| Revenu | Traitement |
+| Salaires, primes, congés payés | Imposables |
+| Avantages en nature | Imposables, à leur valeur |
+| Pourboires | Imposables, avec des exonérations provisoires |
+| Indemnités de maladie | Imposables en général |
+| Heures supplémentaires | Exonérées d’impôt jusqu’à 7 500 € par an |
+| Part de l’employeur sur les titres-restaurant et les transports | Exonérée dans des limites |
+| Remboursement de vrais frais professionnels | Non imposable |
+
+La **rémunération des dirigeants** suit la même route : président de SAS, gérant de SARL, même majoritaire, directeur général de SA. L’associé d’une SNC, lui, n’est jamais dans cette famille.
+
+## Le net imposable n’est pas le net payé
+
+Le salaire **net imposable** est plus élevé que l’argent reçu, avant l’impôt retenu. Une partie de la CSG et toute la CRDS ne se déduisent pas. Elles sont payées, puis taxées.
+
+!exemple [La fiche de Simon] Salaire net versé avant impôt : 34 700 €. CSG non déductible et CRDS : 1 300 €. Net imposable : 36 000 €. C’est ce nombre que l’employeur transmet, et que Simon retrouve déjà écrit sur sa déclaration.
+
+## Les frais : dix pour cent, ou la vérité
+
+Chaque salarié choisit.
+
+| Méthode | Fonctionnement | Preuves |
+| Abattement de **10 %** | Automatique, avec un minimum et un maximum, donnés par le sujet | Aucune |
+| **Frais réels** | Trajets, repas, formation, vêtements spéciaux, double résidence | Toutes |
+
+L’abattement se calcule **par personne**, pas par foyer. Simon peut prendre ses frais réels pendant que son épouse garde les 10 %.
+
+Avec les frais réels :
+
+- les **trajets** se comptent selon un barème par kilomètre, qui comprend l’essence, l’assurance et l’usure ; la distance est limitée à 40 kilomètres par trajet, sauf raison particulière ;
+- les **repas** se déduisent pour la partie qui dépasse le prix d’un repas à la maison ;
+- les **remboursements** de l’employeur s’ajoutent alors au salaire.
+
+!exemple [Simon fait ses comptes] Trajets : 2 200 €. Couteaux de cuisine : 400 €. Formation : 300 €. Total : 2 900 €. Dix pour cent de 36 000 € : 3 600 €. Il garde l’abattement. Salaire net retenu : 32 400 €.
+
+!attention [Ne pas mélanger] On ne cumule jamais les 10 % et une facture. « 10 % plus mes couteaux » est une réponse fausse. C’est l’un ou l’autre.
+
+## Les pensions de retraite
+
+Une retraite suit une règle voisine : un abattement de 10 %, avec un minimum par personne et un maximum **pour le foyer**. Ce maximum était d’environ 4 400 €. La loi de finances pour 2027, adoptée le 18 décembre 2026, le ramène à 1 000 €. Vérifiez sa publication et l’année du sujet.
+
+Une **pension alimentaire** reçue est imposable. Celle qui est versée est déductible pour celui qui paie, sous conditions. Le miroir fonctionne : ce que l’un retire, l’autre l’ajoute.
+
+? Une présidente de SAS reçoit 50 000 € de rémunération et 10 000 € de dividendes. Quelle somme profite de l’abattement de 10 % ?
++ 50 000 €
+~ 60 000 €
+~ 10 000 €
+> Seule la rémunération appartient à la famille des salaires. Le dividende a ses propres règles.
+
+?! Élise, gérante majoritaire de SARL, touche 42 000 € et parcourt 30 kilomètres pour aller travailler. Ses frais réels, tous prouvés, sont de 5 600 €, dont 900 € déjà remboursés par la société. Quel est son revenu net si elle choisit les frais réels ? Est-ce le bon choix ?
+> **Règle.** Le gérant de SARL est taxé comme un salarié. Les remboursements s’ajoutent au revenu si l’on choisit les frais réels.
+> **Frais réels.** 42 000 + 900 − 5 600 = 37 300 €.
+> **Abattement.** 42 000 × 90 % = 37 800 €.
+> **Conclusion.** Les frais réels font gagner 500 € de base. À 30 %, cela représente 150 € d’impôt. À elle de voir si ce gain vaut le classement des preuves.
+
+= Salaire net imposable : Salaire à déclarer, qui comprend la CSG non déductible et la CRDS.
+= Frais réels : Dépenses professionnelles exactes, déduites à la place de l’abattement de 10 %.
+= Pension alimentaire : Somme versée à un proche pour ses besoins, déductible sous conditions.
+
+!retenir Le net imposable, moins 10 % ou les frais réels, par personne. Les dirigeants suivent, les associés de SNC non.
+
+# Travailler à son compte : BIC, BNC, BA | 4
+
+Dans l’immeuble des Ferrand, trois portes, trois métiers. Au premier, Lina vend des bougies. Au deuxième, Nadia soigne. Au rez-de-chaussée, le père Gaspard vend ses pommes. Tous trois sont indépendants. L’impôt leur donne pourtant trois noms différents. Comme pour les cuisines, tout dépend de ce qui sort du four.
+
+## Trois familles
+
+| Famille | Qui ? | Exemples |
+| BIC | Commerce, artisanat, industrie, meublé | Boulangère, ébéniste, plombier |
+| BNC, bénéfices non commerciaux | Travail surtout intellectuel ou de soin | Infirmière, avocat, formatrice, auteur |
+| BA, bénéfices agricoles | Culture, élevage, forêt | Pomiculteur, vigneronne |
+
+## Les régimes simples
+
+| Régime | Limite de recettes, 2026 à 2028 | Abattement |
+| Micro, ventes et logement | 203 100 € | 71 % |
+| Micro, services artisanaux et commerciaux | 83 600 € | 50 % |
+| Micro, professions non commerciales | 83 600 € | 34 % |
+| Micro, agriculture | 129 200 €, en moyenne sur trois ans | 87 % |
+
+L’abattement ne peut pas être inférieur à 305 €. Il remplace **toutes** les dépenses.
+
+## Les bénéfices non commerciaux au réel
+
+Le régime réel de Nadia porte un nom à lui : la **déclaration contrôlée**. Sa logique est plus simple que celle des BIC : on compte l’argent qui **entre** et qui **sort**.
+
+**Bénéfice = recettes encaissées − dépenses payées − amortissements.**
+
+| Point | BIC | BNC |
+| Une facture faite en décembre, payée en janvier | Produit de décembre | Recette de janvier |
+| Un stock | À compter | Pas de stock |
+| Une provision | Possible | Impossible |
+| Matériel coûteux | Amorti | Amorti |
+
+Une option permet de compter comme les BIC, selon les créances et les dettes. Il faut la demander.
+
+!exemple [L’année de Nadia] Recettes encaissées : 62 000 €. Dépenses payées et amortissements : 24 000 €.
+! Micro : 62 000 × 66 % = 40 920 €.
+! Déclaration contrôlée : 62 000 − 24 000 = 38 000 €.
+! Le réel gagne : 24 000 € dépassent 34 % de 62 000 €, soit 21 080 €.
+
+Une facture de 1 200 € envoyée le 20 décembre et payée le 8 janvier comptera l’année suivante.
+
+Les ventes de matériel suivent les mêmes règles que chez Omar : court terme et long terme, avec la date de deux ans.
+
+## Les bénéfices agricoles
+
+Une récolte dépend du ciel. Le régime simple en tient compte : on prend la **moyenne** des recettes hors taxes de trois années, celle de l’imposition et les deux d’avant.
+
+!exemple [Les pommes de Gaspard] Recettes : 80 000 € en 2024, 100 000 € en 2025, 90 000 € en 2026. Moyenne : 90 000 €. Bénéfice : 90 000 × 13 % = 11 700 €.
+
+Au-delà de la limite, l’agriculteur passe au réel, avec des règles proches des BIC et quelques aides pour les mauvaises années.
+
+%matrice Quel tiroir ? : Je vends des objets = BIC, 71 % au micro > Je répare, je pose = BIC, 50 % au micro > Je soigne, j’enseigne, je plaide = BNC, 34 % au micro > Je cultive, j’élève = BA, 87 % au micro
+
+!attention [Deux métiers, deux tiroirs] Une formatrice en cuisine qui vend aussi ses livres et ses tabliers a deux activités. Les cours sont des BNC, les tabliers des BIC. On sépare les recettes. Si une activité n’est que le petit prolongement de l’autre, elle peut la suivre.
+
+? Un avocat encaisse en janvier 2027 des honoraires facturés en novembre 2026. En l’absence d’option, pour quelle année sont-ils taxés ?
++ 2027
+~ 2026
+~ La moitié chaque année
+> En BNC, la recette compte au jour de l’encaissement. Une facture n’est pas encore de l’argent.
+
+?! Tom est graphiste à son compte. En 2026, il a facturé 48 000 € et encaissé 45 000 €. Il a payé 9 000 € de dépenses. Il a aussi acheté un ordinateur de 2 400 € le 1er juillet, à amortir sur trois ans. Comparez les deux régimes.
+> **Micro-BNC.** Les recettes encaissées : 45 000 €, sous 83 600 €. Bénéfice : 45 000 × 66 % = 29 700 €.
+> **Déclaration contrôlée.** Amortissement : 2 400 ÷ 3 × 6/12 = 400 €. Bénéfice : 45 000 − 9 000 − 400 = 35 600 €.
+> **Conseil.** Le micro est meilleur de 5 900 €. Ses dépenses, 9 400 €, sont loin des 15 300 € de l’abattement. Il évite aussi une comptabilité détaillée.
+
+= BNC : Bénéfices non commerciaux, ceux des professions libérales et de soin.
+= BA : Bénéfices agricoles, ceux de la culture et de l’élevage.
+= Déclaration contrôlée : Régime réel des BNC, fondé sur l’argent encaissé et l’argent payé.
+= Micro-BA : Régime simple des agriculteurs, calculé sur la moyenne de trois années de recettes.
+
+!retenir Vendre ou réparer : BIC. Penser ou soigner : BNC. Cultiver : BA. Le BNC compte l’argent, pas les factures.
+
+# Louer un toit | 4
+
+Les Ferrand possèdent un studio, acheté avant la naissance de Jade. Ils le louent vide. Un agent leur souffle : « Mettez un lit et une table, vous paierez moins d’impôt. » Un lit peut-il changer la nature d’un loyer ? Oui. C’est même l’un des meubles les plus efficaces du droit fiscal.
+
+## Vide : les revenus fonciers
+
+| Régime | Condition | Calcul |
+| **Micro-foncier** | Loyers du foyer jusqu’à 15 000 € par an | Loyers moins 30 % |
+| **Réel** | Au-dessus, ou sur option pour trois ans | Loyers encaissés moins charges payées |
+
+Au réel, quelles charges ?
+
+| Acceptées | Refusées |
+| Réparations et entretien | Construction, agrandissement |
+| Amélioration d’un logement | Frais remboursés par le locataire |
+| Intérêts d’emprunt et assurance du prêt | Remboursement du capital emprunté |
+| Taxe foncière, sans la part des ordures | Amortissement du logement, sauf régime spécial |
+| Assurance, frais de gestion, et 20 € par local | Travail du propriétaire |
+
+!exemple [Le studio des Ferrand] Loyers : 7 800 €. Taxe foncière, assurance, intérêts, réparations et forfait de 20 € : 3 900 €. Micro : 5 460 €. Réel : 3 900 €. Ils choisissent le réel.
+
+## Quand les charges dépassent les loyers
+
+La perte s’appelle un **déficit foncier**. Elle se partage en deux.
+
+1. La part qui vient des **intérêts d’emprunt** reste chez les loyers. Elle se garde dix ans.
+2. La part qui vient des **autres charges** réduit le revenu global, dans la limite de **10 700 €** par an. Le surplus se garde dix ans, contre des loyers.
+
+Les loyers effacent d’abord les intérêts. Un plafond plus élevé, 21 400 €, existe pour un temps lorsque des travaux font sortir un logement très gourmand en énergie de sa mauvaise note.
+
+!exemple [Un toit à refaire] Loyers : 9 600 €. Intérêts : 3 000 €. Autres charges : 24 000 €.
+! Étape 1 : 9 600 − 3 000 = 6 600 €. Les intérêts sont couverts.
+! Étape 2 : 6 600 − 24 000 = − 17 400 €. Tout vient des autres charges.
+! Étape 3 : 10 700 € réduisent le revenu global. 6 700 € attendent de futurs loyers.
+! Condition : garder le logement en location trois ans encore. Sinon, l’avantage est repris.
+
+## Meublé : des BIC
+
+Un loyer meublé appartient au commerce. Trois conséquences.
+
+| Point | Vide | Meublé non professionnel |
+| Abattement micro | 30 %, jusqu’à 15 000 € | 50 %, jusqu’à 83 600 € |
+| Amortissement au réel | Non, en principe | Oui, dans des limites |
+| Perte | Revenu global, jusqu’à 10 700 € | Seulement contre d’autres meublés, dix ans |
 | Prélèvements sociaux | 17,2 % | 18,6 % |
 
-L’amortissement a longtemps fait du meublé la star des placements. La loi de finances pour 2027 le limite à 2,5 % de la valeur par an et à 10 000 € par foyer. Le meublé garde un avantage, mais il est plus petit.
+Pour un **meublé de tourisme** non classé, l’abattement tombe à 30 %, avec une limite de 15 000 €.
 
-!exemple [Un calcul sur un coin de table] Un studio rapporte 7 200 € de loyers. Charges : 1 700 €.
-! Loué vide, régime simple : 7 200 × 70 % = 5 040 € taxés.
-! Loué vide, au réel : 7 200 − 1 700 = 5 500 € taxés.
-! Loué meublé, régime simple : 7 200 × 50 % = 3 600 € taxés.
-! Le meublé gagne. Mais il faut acheter les meubles, et les locataires changent plus souvent.
+L’**amortissement** était longtemps libre. La loi de finances pour 2027 le limite à 2,5 % de la valeur du logement par an, et à 10 000 € par foyer. Il ne peut toujours pas créer une perte. Et depuis 2025, les amortissements déduits sont repris lors de la vente : ils augmentent le gain. L’impôt gagné chaque année est donc en partie prêté.
 
-## Vendre : le temps travaille pour vous
+## Comparer, avec un tableau
 
-Le gain sur un logement, hors résidence principale, profite d’un abattement qui grandit avec les années.
+Studio de Nadia et Simon, valeur 80 000 € sans le terrain. Le couple est dans la tranche à 11 %. On suppose que le loyer passe à 9 000 € une fois meublé.
 
-| Durée de détention | Abattement, impôt de 19 % | Abattement, prélèvements sociaux |
-| 5 ans | 0 % | 0 % |
-| 10 ans | 30 % | 8,25 % |
-| 15 ans | 60 % | 16,50 % |
-| 20 ans | 90 % | 24,75 % |
-| 22 ans | 100 % | 28 % |
-| 30 ans | 100 % | 100 % |
+| Choix | Revenu imposable | Impôt et prélèvements |
+| Vide, micro | 5 460 | 5 460 × 28,2 % = 1 540 |
+| Vide, réel | 3 900 | 3 900 × 28,2 % = 1 100 |
+| Meublé, micro | 4 500 | 4 500 × 29,6 % = 1 332 |
+| Meublé, réel | 9 000 − 3 900 − 2 000 = 3 100 | 3 100 × 29,6 % = 918 |
 
-La tante vend 240 000 € un appartement acheté 150 000 € il y a douze ans.
+Le meublé au réel laisse plus d’argent, mais il demande des meubles, un comptable et des locataires qui changent souvent. Le conseil ne se lit pas dans la dernière colonne seule.
 
-1. Prix d’achat augmenté : 150 000 + 7,5 % + 15 % = 183 750 €.
-2. Gain : 240 000 − 183 750 = 56 250 €.
-3. Impôt : abattement de 7 × 6 % = 42 %. Base 32 625 €, à 19 % : **6 199 €**.
-4. Prélèvements sociaux : abattement de 7 × 1,65 % = 11,55 %. Base 49 753 €, à 17,2 % : **8 558 €**.
+? Un propriétaire a 9 000 € de loyers vides, 11 000 € d’intérêts et 2 000 € d’autres charges. Quelle part réduit son revenu global ?
++ 2 000 €
+~ 4 000 €
+~ 0 €
+> Les loyers couvrent 9 000 € d’intérêts. Il reste 2 000 € d’intérêts, à garder dix ans. Les 2 000 € d’autres charges réduisent le revenu global.
 
-Les prélèvements sociaux coûtent ici plus que l’impôt. Dans une note de conseil, c’est la phrase que le client n’attend pas et qu’il retient.
+?! Mme Roy, dans la tranche à 30 %, a 12 000 € de loyers vides, 1 000 € d’intérêts et 20 000 € de travaux de réparation, payés en 2026. Calculez le déficit, son partage et l’impôt économisé cette année sur son revenu global.
+> **Calcul.** 12 000 − 1 000 = 11 000 €. Puis 11 000 − 20 000 = − 9 000 €, venant des travaux.
+> **Partage.** 9 000 € sont sous 10 700 € : tout réduit le revenu global.
+> **Économie.** 9 000 × 30 % = 2 700 €. Aucun prélèvement social n’est dû sur les loyers, puisque le résultat est négatif.
+> **Obligation.** Louer encore pendant trois ans.
 
-## Posséder beaucoup : l’impôt sur la fortune immobilière
+= Revenus fonciers : Loyers d’un immeuble loué vide.
+= Micro-foncier : Régime simple des loyers vides, avec un abattement de 30 %.
+= Déficit foncier : Perte d’un propriétaire dont les charges dépassent les loyers.
+= Meublé de tourisme : Logement meublé loué pour de courts séjours.
 
-Le seuil est de 1 300 000 €, mais le barème commence à 800 000 €. Avec 1 800 000 € nets, on paie 500 000 × 0,50 % + 500 000 × 0,70 % = **6 000 €**.
+!retenir Vide : foncier. Meublé : commerce. Au réel, les réparations comptent, le capital remboursé jamais.
 
-Un garde-fou protège les familles riches en murs et pauvres en revenus.
+# L’épargne : dividendes, intérêts, titres | 4
 
-!exemple [La maison trop grande] Un retraité a touché 40 000 € de revenus l’an dernier. Il doit 8 000 € d’impôt et de prélèvements, et 26 000 € d’impôt sur la fortune. Total : 34 000 €. Le maximum est de 75 % de 40 000, soit 30 000 €. L’impôt sur la fortune baisse de 4 000 € : il paiera 22 000 €.
+Malo a trouvé une pièce dans le canapé. « Si je la mets à la banque, elle fait des bébés ? » « Oui », dit Nadia. « Et l’État prend un petit morceau de chaque bébé. » Voici la taille du morceau. Et l’unique question du chapitre : le forfait, ou le barème ?
 
-## Actions ou immeuble ?
+## Trois sortes de bébés
 
-Deux personnes ont 2 000 000 € chacune. La première possède des immeubles : elle paie l’impôt sur la fortune. La seconde possède des actions de grandes entreprises : elle ne le paie pas. Ce choix du législateur, fait en 2018, voulait orienter l’épargne vers les entreprises. Il est débattu chaque automne.
+| Revenu | D’où vient-il ? |
+| Dividende | Une société partage son bénéfice |
+| Intérêt | Un emprunteur paie l’argent prêté |
+| Gain sur titres | Une action ou une part est vendue plus cher |
 
-? Quelle location ouvre droit à amortir le logement ?
-+ La location meublée, au régime réel
-~ La location vide, au régime réel
-~ Toute location, au régime simple
-> Le meublé suit les règles commerciales. Le vide ne permet pas l’amortissement, dans le cas général.
+Certaines épargnes sont **exonérées** : livret A, livret de développement durable, livret d’épargne populaire. D’autres le sont en partie : dans un **plan d’épargne en actions** de plus de cinq ans, les gains échappent à l’impôt, mais pas aux prélèvements sociaux.
 
-?! M. Reuter possède sa maison, 1 000 000 €, un appartement loué, 500 000 €, et un terrain, 200 000 €. Il doit encore 60 000 € sur l’appartement. Calculez son impôt sur la fortune immobilière.
-> Maison : 1 000 000 × 70 % = 700 000 €. Appartement : 500 000 €. Terrain : 200 000 €. Dette : − 60 000 €.
-> Patrimoine net : 1 340 000 €, au-dessus du seuil.
-> 500 000 × 0,50 % = 2 500 €. 40 000 × 0,70 % = 280 €. Total : 2 780 €.
+## Le forfait : 31,4 %
 
-= Abattement : Part que l’on retire avant de calculer l’impôt.
-= Patrimoine net : Ce que l’on possède, moins ce que l’on doit.
+Sans rien demander, on paie 12,8 % d’impôt et 18,6 % de prélèvements sociaux, sur le montant **brut**. Pas d’abattement, pas de frais déduits, pas de CSG récupérée.
 
-!retenir Vide ou meublé change la famille de revenus. Le temps efface le gain. Et la fortune immobilière se compte toujours dettes déduites.
+La banque ou la société verse d’avance ces deux parts au moment du paiement. L’avance de 12,8 % sera comparée à l’impôt définitif, l’année suivante.
 
-# Le sujet complet : Atelier Lumen | 5
+## Le barème, sur option
 
-Trois heures, une feuille, pas de calculatrice. Voici un sujet inventé pour ce livre, avec son corrigé. Faites chaque dossier avant de lire la réponse. Un bon entraînement laisse des ratures.
+| Revenu | Base au barème |
+| Dividende | 60 % du montant, et certains frais |
+| Intérêt | 100 % |
+| Gain sur titres | 100 %, sauf vieux titres achetés avant 2018 |
 
-!scene [Le contexte] L’Atelier Lumen est une SAS au capital entièrement versé, détenue par Inès. Son chiffre d’affaires est de 900 000 €. Elle déclare sa TVA chaque mois et n’a pas choisi les débits. Tous ses produits sont au taux de 20 %. Inès élève seule sa fille de dix ans.
+Ensuite, on retire la **CSG déductible** : 6,8 % des montants bruts.
+
+L’option est **globale** : elle s’applique à tous les revenus de l’épargne du foyer. Elle se prend chaque année, sur la déclaration.
+
+## Où est la frontière ?
+
+Pour 100 € de dividende, l’impôt au barème est de (60 − 6,8) × la tranche.
+
+| Tranche | Dividende, au barème | Intérêt, au barème | Forfait |
+| 0 % | 0 | 0 | 12,80 |
+| 11 % | 5,85 | 10,25 | 12,80 |
+| 30 % | 15,96 | 27,96 | 12,80 |
+| 41 % | 21,81 | 38,21 | 12,80 |
+
+La règle pratique : barème jusqu’à la tranche à **11 %**, forfait au-dessus. Mais attention au plafond du quotient familial, qui peut changer la vraie tranche. Nous y reviendrons avec les Ferrand.
+
+## Les pertes sur titres
+
+Une perte sur la vente d’une action s’enlève des gains de même nature, l’année même, puis pendant **dix ans**. Elle ne réduit ni un dividende, ni un salaire. Une action qui baisse sans être vendue ne donne rien : pour une personne, seule la vente compte.
+
+!exemple [Trois ventes de Simon] Gain de 2 600 € sur une action, perte de 600 € sur une autre. Gain net : 2 000 €. S’il avait perdu 3 000 €, les 400 € restants auraient attendu.
+
+Le gain se calcule avec les frais : prix de vente moins frais de vente, moins prix d’achat et frais d’achat. Pour des titres achetés en plusieurs fois, on prend le **prix moyen**.
+
+!exemple [Prix moyen] 100 actions achetées à 10 €, puis 100 à 14 €. Prix moyen : 12 €. Vente de 50 actions à 20 € : gain de 50 × 8 = 400 €.
+
+? Un foyer non imposable reçoit 1 000 € d’intérêts sur un compte ordinaire. Que conseiller ?
++ Choisir le barème : aucun impôt sur le revenu, seuls les prélèvements sociaux restent
+~ Garder le forfait : il est toujours meilleur
+~ Ne rien déclarer
+> Dans la tranche à 0 %, le barème efface les 128 € d’impôt. Les 186 € de prélèvements sociaux sont dus dans tous les cas.
+
+?! Les Ferrand reçoivent 4 000 € de dividendes et 1 500 € d’intérêts. Ils ont un gain net de 2 000 € sur titres. Calculez la base au barème, puis l’impôt des deux méthodes, en supposant une tranche à 11 %, puis à 30 %.
+> **Base au barème.** Dividendes : 2 400 €. Intérêts : 1 500 €. Gain : 2 000 €. Total : 5 900 €. CSG déductible : 7 500 × 6,8 % = 510 €. Base : 5 390 €.
+> **Forfait.** 7 500 × 12,8 % = 960 €.
+> **Tranche à 11 %.** 5 390 × 11 % = 593 €. Le barème gagne 367 €.
+> **Tranche à 30 %.** 5 390 × 30 % = 1 617 €. Le forfait gagne 657 €.
+> **Dans les deux cas,** les prélèvements sociaux sont de 7 500 × 18,6 % = 1 395 €.
+
+= Dividende : Part du bénéfice d’une société versée à ses associés.
+= Plan d’épargne en actions : Compte pour acheter des actions européennes, exonéré d’impôt sur les gains après cinq ans.
+= Option globale : Choix qui s’applique à tous les revenus de l’épargne du foyer, sans tri.
+
+!retenir Le forfait sans rien faire. Le barème si l’on est dans une petite tranche. Jamais les deux.
+
+# Vendre un logement | 4
+
+Le studio est petit, Jade grandit, et une maison avec jardin est à vendre. Les Ferrand pensent à céder le studio. Le notaire demande : « Vous l’avez depuis combien d’années entières ? » Ce n’est pas de la curiosité. Chaque année passée après la cinquième efface un morceau d’impôt.
+
+## Quand ne paie-t-on rien ?
+
+| Situation | Condition |
+| Résidence principale | Occupée au jour de la vente, ou en vente depuis un délai normal |
+| Petite vente | Prix de 15 000 € au plus |
+| Longue détention | 22 ans pour l’impôt, 30 ans pour les prélèvements sociaux |
+| Première vente d’un autre logement | Si l’argent sert à acheter sa résidence principale dans les deux ans, et sous conditions |
+| Retraités ou invalides modestes | Revenus sous une limite |
+
+Une **perte** sur un immeuble, elle, ne sert à rien. Elle ne réduit aucun autre gain.
+
+## Les cinq étapes
+
+1. **Prix de vente**, moins les frais payés par le vendeur.
+2. **Prix d’achat augmenté** : + 7,5 % pour les frais, ou les frais exacts ; + 15 % pour les travaux si l’on a plus de cinq ans de détention, ou les travaux exacts et prouvés, jamais déjà déduits des loyers.
+3. **Gain brut** : la différence.
+4. **Deux abattements**, un pour l’impôt, un pour les prélèvements sociaux.
+5. **Deux taux** : 19 % et 17,2 %.
+
+Le forfait de 15 % ne demande aucune facture, ni même aucun travail.
+
+## Les abattements
+
+| Années de détention | Impôt sur le revenu, par an | Prélèvements sociaux, par an |
+| De 1 à 5 | 0 % | 0 % |
+| De 6 à 21 | 6 % | 1,65 % |
+| 22e | 4 % | 1,60 % |
+| De 23 à 30 | Déjà exonéré | 9 % |
+
+Contrôle : 16 × 6 + 4 = 100 %. Et 16 × 1,65 + 1,60 + 8 × 9 = 100 %.
+
+On compte les années **pleines**, de date à date.
+
+!exemple [Le studio] Acheté 120 000 € le 3 avril 2014, vendu 210 000 € le 10 juin 2026. Durée : 12 ans pleins.
+! Prix d’achat augmenté : 120 000 + 9 000 + 18 000 = 147 000 €.
+! Gain brut : 63 000 €.
+! Années au-delà de la cinquième : 7.
+
+| Étape | Impôt sur le revenu | Prélèvements sociaux |
+| Abattement | 7 × 6 % = 42 % | 7 × 1,65 % = 11,55 % |
+| Gain taxé | 36 540 | 55 723,50 |
+| Taux | 19 % | 17,2 % |
+| À payer | 6 942,60 | 9 584,44 |
+
+Total : **16 527 €**. Le notaire le retient sur le prix et le verse à l’État. Les Ferrand n’avancent rien.
+
+Si le gain taxé dépasse 50 000 €, une taxe supplémentaire peut s’ajouter. Elle est hors programme.
+
+## Attendre, est-ce rentable ?
+
+Vendre un an plus tard donnerait 48 % et 13,20 %. L’impôt baisserait de 63 000 × 6 % × 19 % = 718 €, et les prélèvements de 63 000 × 1,65 % × 17,2 % = 179 €. Une année d’attente vaut 897 €. Si le prix du marché baisse de 1 %, le gain disparaît. Le conseil fiscal ne doit pas oublier le marché.
+
+!attention [Une réforme annoncée, puis retirée] Fin 2026, un nouveau système a été discuté au Parlement, puis abandonné. Pour 2027, les abattements ci-dessus restent valables. C’est un bon exemple de l’utilité de la veille.
+
+## Les autres ventes
+
+La vente d’un terrain à bâtir suit les mêmes règles. Un immeuble inscrit au bilan d’une entreprise suit celles des plus-values professionnelles : ne mélangez pas. Une société civile à l’impôt sur le revenu applique les règles des particuliers. Une société à l’impôt sur les sociétés paie son taux normal, sans abattement de durée.
+
+? Un appartement est détenu depuis 25 ans pleins. Que reste-t-il à payer sur le gain ?
++ Des prélèvements sociaux, sur une partie du gain
+~ Rien du tout
+~ 19 % d’impôt sur le gain entier
+> L’impôt sur le revenu disparaît après 22 ans. Pour les prélèvements : 16 × 1,65 + 1,60 + 3 × 9 = 55 % d’abattement. Il reste 45 % du gain, à 17,2 %.
+
+?! M. Petit vend 300 000 € une maison de vacances achetée 180 000 € il y a 8 ans pleins. Frais d’achat réels : 14 400 €. Travaux prouvés : 20 000 €. Calculez l’impôt total.
+> **Frais.** Forfait : 13 500 €. Réels : 14 400 €. On prend les réels.
+> **Travaux.** Forfait de 15 % : 27 000 €, possible après cinq ans. Il dépasse les 20 000 € prouvés. On prend le forfait.
+> **Prix d’achat augmenté.** 180 000 + 14 400 + 27 000 = 221 400 €. Gain brut : 78 600 €.
+> **Impôt.** Trois années au-delà de cinq : 18 %. Base : 64 452 €. À 19 % : 12 245,88 €.
+> **Prélèvements sociaux.** 4,95 %. Base : 74 709,30 €. À 17,2 % : 12 850 €.
+> **Total.** 25 096 € environ. Réserve : une taxe supplémentaire, hors programme, peut s’appliquer car la base dépasse 50 000 €.
+
+= Plus-value immobilière : Gain fait par un particulier lors de la vente d’un immeuble.
+= Abattement pour durée de détention : Baisse du gain taxé pour chaque année passée après la cinquième.
+= Résidence principale : Logement où le foyer vit la plus grande partie de l’année.
+
+!retenir Frais, travaux, durée, deux abattements, deux taux. Et la maison où l’on vit ne paie rien.
+
+# Du revenu à l’impôt | 4
+
+Tous les revenus nets sont sur la table, chacun dans son enveloppe. Il faut les verser dans le même bol, retirer quelques cuillères, puis passer le tout au barème. Le barème français ressemble à un escalier : on monte marche après marche, et l’on ne paie le prix d’une marche que pour ce qui s’y trouve.
+
+## Du brut global au net imposable
+
+**Revenu net imposable = somme des revenus nets − charges du revenu global.**
+
+| Charge déductible | Conditions |
+| Pension alimentaire à un parent, un enfant majeur, un ancien conjoint | Vrai besoin, preuves ; pour un enfant majeur, un plafond |
+| CSG déductible | Pour les revenus de l’épargne et des loyers taxés au barème |
+| Versements sur un **plan d’épargne retraite** | Limite proche de 10 % des revenus professionnels |
+| Perte professionnelle, déficit foncier | Déjà étudiés |
+
+Une pension versée à un **enfant mineur** qui vit avec vous n’est pas déductible : il compte déjà dans les parts. Pour un enfant majeur, on choisit : la pension **ou** le rattachement.
+
+## Le barème
+
+| Part de revenu, pour une part | Taux |
+| Jusqu’à 11 855 € | 0 % |
+| De 11 855 à 30 230 € | 11 % |
+| De 30 230 à 86 438 € | 30 % |
+| De 86 438 à 185 919 € | 41 % |
+| Au-delà de 185 919 € | 45 % |
+
+Ce sont les nombres de la loi de finances pour 2027, adoptée le 18 décembre 2026, pour les revenus de 2026. Un sujet donne toujours son barème.
+
+Trois formules évitent les additions :
+
+| Quotient compris entre | Impôt d’une part |
+| 11 855 et 30 230 € | quotient × 11 % − 1 304,05 |
+| 30 230 et 86 438 € | quotient × 30 % − 7 047,75 |
+| 86 438 et 185 919 € | quotient × 41 % − 16 555,93 |
+
+D’où viennent ces nombres ? 11 855 × 11 % = 1 304,05. Puis 1 304,05 + 30 230 × 19 % = 7 047,75. La correction rend le 0 % et le 11 % des premières marches.
+
+## Taux de la marche, taux de la poche
+
+Le **taux marginal** est celui de la dernière marche. Il sert à **conseiller** : que rapporte 1 000 € de plus, ou de moins ? Le **taux moyen** est l’impôt divisé par le revenu. Il dit ce que l’on paie vraiment.
+
+!exemple [Nora, seule, 36 000 €] Impôt : 36 000 × 30 % − 7 047,75 = 3 752 €. Taux marginal : 30 %. Taux moyen : 10,4 %. Une prime de 1 000 € brute d’impôt lui laissera 700 € après l’impôt, pas 896.
+
+## Le plafond du quotient familial
+
+Les enfants font baisser l’impôt, mais chaque **demi-part** au-delà de 2 parts, ou de 1 part pour une personne seule, ne peut pas faire gagner plus de **1 847 €**.
+
+La méthode ne change jamais :
+
+1. Calculer l’impôt A avec **toutes** les parts.
+2. Calculer l’impôt B avec les parts du couple ou de la personne seule.
+3. Avantage = B − A. Le comparer au plafond.
+4. Si l’avantage dépasse le plafond : impôt = B − plafond.
+
+!exemple [Un couple, deux enfants, 120 000 €] A : 40 000 € par part, 4 952,25 € d’impôt par part, × 3 = 14 856,75 €.
+! B : 60 000 € par part, 10 952,25 €, × 2 = 21 904,50 €.
+! Avantage : 7 047,75 €. Plafond : 2 × 1 847 = 3 694 €.
+! Impôt : 21 904,50 − 3 694 = 18 210,50 €.
+
+Pour un parent qui vit **seul**, la première part entière due au premier enfant a son propre plafond : **4 356 €**.
+
+!exemple [Marc et sa fille, 50 000 €] A : 25 000 € par part, 1 445,95 €, × 2 = 2 891,90 €.
+! B : 50 000 × 30 % − 7 047,75 = 7 952,25 €.
+! Avantage : 5 060,35 €. Plafond : 4 356 €. Impôt : 3 596,25 €.
+
+!attention [Quand le plafond joue, la vraie tranche change] Le couple à 120 000 € a un quotient de 40 000 €. Même si ce quotient était de 29 000 €, dès que le plafond joue, un euro de plus est taxé selon le calcul **B**. Pour conseiller, regardez la tranche du calcul qui donne l’impôt final.
+
+? Un couple marié sans enfant a 70 000 € de revenu imposable. Faut-il vérifier le plafond du quotient ?
++ Non, il n’a que ses deux parts de base
+~ Oui, comme pour tout foyer
+~ Oui, avec 2 × 1 847 €
+> Le plafond concerne les demi-parts qui s’ajoutent. Ici, 35 000 × 30 % − 7 047,75 = 3 452,25 €, × 2 = 6 904,50 €.
+
+?! Un couple pacsé avec trois enfants dispose d’un revenu net imposable de 88 000 €. Calculez l’impôt brut.
+> **Parts.** 2 + 0,5 + 0,5 + 1 = 4.
+> **A.** 88 000 ÷ 4 = 22 000 €. 22 000 × 11 % − 1 304,05 = 1 115,95 €. × 4 = 4 463,80 €.
+> **B.** 88 000 ÷ 2 = 44 000 €. 44 000 × 30 % − 7 047,75 = 6 152,25 €. × 2 = 12 304,50 €.
+> **Avantage.** 7 840,70 €. Plafond : 4 demi-parts × 1 847 = 7 388 €.
+> **Impôt.** 12 304,50 − 7 388 = 4 916,50 €, arrondi à 4 917 €.
+
+= Revenu net imposable : Revenu qui entre dans le barème, après toutes les déductions.
+= Taux marginal : Taux de la dernière tranche atteinte par le revenu.
+= Taux moyen : Impôt total divisé par le revenu imposable.
+= Plafonnement du quotient familial : Limite de l’avantage donné par chaque demi-part supplémentaire.
+
+!retenir Deux calculs, une différence, un plafond. Le taux marginal conseille, le taux moyen raconte.
+
+# Baisser l’impôt, puis le payer | 4
+
+Nadia a rangé les reçus dans une boîte à chaussures : association des chiens guides, crèche de Malo, syndicat de Simon. Chacun va faire baisser l’impôt d’une façon un peu différente. Ensuite viendra une surprise : la plus grande partie de l’impôt est déjà payée, sans que personne n’ait signé de chèque.
+
+## Réductions et crédits
+
+| Dépense | Avantage | Nature |
+| Don à une association d’intérêt général | 66 %, dans la limite de 20 % du revenu imposable | Réduction |
+| Don pour aider des personnes en difficulté | 75 %, jusqu’à 2 000 € de dons | Réduction |
+| Cotisation syndicale | 66 %, dans la limite de 1 % du salaire | Crédit |
+| Garde d’un enfant de moins de six ans, hors de la maison | 50 %, jusqu’à 3 500 € de dépenses par enfant | Crédit |
+| Aide à domicile | 50 %, avec une limite de dépenses annuelle | Crédit |
+
+La réduction pour **frais de scolarité** figure dans beaucoup de manuels. La loi de finances pour 2027 la supprime dès les revenus de 2026.
+
+L’ordre compte. On retire d’abord les **réductions** : si elles dépassent l’impôt, le surplus est perdu. Pour les dons, la part qui dépasse la limite de 20 % du revenu se reporte pendant cinq ans. On retire ensuite les **crédits** : s’il reste un surplus, l’État le rembourse.
+
+!exemple [Un petit impôt] Impôt : 300 €. Réduction : 450 €. Crédit : 200 €. Impôt après réduction : 0. Le crédit est remboursé en entier : le foyer reçoit 200 €.
+
+Certains avantages, comme l’aide à domicile, sont soumis ensemble à un **plafond global** de 10 000 € par an. Les dons n’y sont pas soumis.
+
+## Payer au fil de l’eau
+
+Le **prélèvement à la source** suit deux chemins.
+
+| Revenu | Qui prélève ? | Quand ? |
+| Salaire, retraite, chômage | L’employeur ou la caisse | À chaque versement |
+| Bénéfice d’indépendant, loyers | L’administration, sur le compte bancaire | Le 15 de chaque mois, ou quatre fois par an |
+| Dividendes, intérêts | La banque ou la société | Au versement |
+
+L’administration calcule un **taux** avec la dernière déclaration. Pour un couple, ce taux est **individualisé** d’office : chacun a le sien, selon ses propres revenus. Le total ne change pas, il est mieux partagé. Un salarié peut demander un taux **neutre**, sans lien avec sa situation, pour ne rien révéler à son employeur. Il paie alors lui-même la différence.
+
+!exemple [Le mois de Simon] Net imposable : 3 000 €. Taux : 5,8 %. Retenue : 174 €. L’employeur la verse à l’État avec les cotisations.
+
+## Quand la vie change
+
+- Un **mariage**, une naissance, un divorce : à signaler dans les 60 jours, en ligne.
+- Une **baisse de revenus** : le foyer peut demander un taux plus bas. S’il exagère, une pénalité est possible.
+- Un indépendant qui démarre n’a rien à payer tout de suite. Il peut choisir de verser des acomptes, pour éviter une grosse note l’année suivante.
+
+## Le calendrier
+
+| Moment | Ce qui se passe |
+| Janvier | Avance de 60 % de certains crédits de l’année d’avant |
+| D’avril à juin | Déclaration en ligne |
+| De juillet à août | Avis d’impôt |
+| Septembre | Nouveau taux ; solde à payer, ou en quatre fois si plus de 300 € |
+
+L’été, on fait la vraie addition : impôt définitif, moins réductions et crédits, moins ce qui a été prélevé, moins l’avance de janvier.
+
+!scene [La boîte à chaussures] « On nous a déjà versé 840 € en janvier pour la crèche », dit Simon. « C’était un cadeau ? »
+! « Une avance », répond Nadia. « Soixante pour cent du crédit de l’année d’avant. On la retire à la fin. »
+! « Donc il ne faut pas la compter deux fois. »
+! « Voilà. C’est l’erreur que tout le monde fait. »
+
+? Une salariée paie 400 € de cotisation syndicale pour un salaire de 24 000 €. Quel est son crédit d’impôt ?
++ 158,40 €
+~ 264 €
+~ 400 €
+> La dépense est limitée à 1 % du salaire, soit 240 €. 240 × 66 % = 158,40 €.
+
+?! Un couple a un impôt brut de 1 900 €. Dons : 600 € à une association sportive d’intérêt général, 300 € aux Restos du cœur. Garde d’un enfant de trois ans : 4 200 €. Prélèvements déjà faits : 1 600 €. Avance de janvier : 900 €. Que paie ou que reçoit le couple ?
+> **Réductions.** 600 × 66 % = 396 €. 300 × 75 % = 225 €. Total : 621 €. Impôt : 1 279 €.
+> **Crédit.** Dépense limitée à 3 500 €, × 50 % = 1 750 €. Résultat : 1 279 − 1 750 = − 471 €. L’État doit 471 €.
+> **Prélèvements.** − 471 − 1 600 = − 2 071 €.
+> **Avance.** − 2 071 + 900 = − 1 171 €.
+> **Conclusion.** Le couple est remboursé de 1 171 €. La limite de 20 % du revenu pour les dons doit être vérifiée.
+
+= Prélèvement à la source : Paiement de l’impôt au moment où le revenu est reçu.
+= Taux individualisé : Taux propre à chaque membre du couple, selon ses revenus.
+= Taux neutre : Taux fixé selon le seul salaire, pour garder sa situation secrète.
+= Modulation : Demande de changer le taux ou les acomptes en cours d’année.
+
+!retenir D’abord les réductions, ensuite les crédits, puis ce qui est déjà payé, enfin l’avance à rendre.
+
+# CSG, CRDS et compagnie | 4
+
+Jade lit la fiche de paie de son père. « Papa, il y a deux lignes avec le même nom. CSG déductible et CSG non déductible. Ils ont imprimé deux fois ? » Non. C’est la même taxe, coupée en deux. Un morceau adoucit l’impôt, l’autre pas.
+
+## À quoi servent-ils ?
+
+Les **prélèvements sociaux** financent la sécurité sociale. Ils touchent les revenus du travail, les revenus de remplacement et les revenus du patrimoine. Juridiquement, ce sont des impôts, mais leur argent est réservé.
+
+| Nom | But |
+| CSG, contribution sociale généralisée | Santé, famille, vieillesse |
+| CRDS, contribution au remboursement de la dette sociale | Rembourser la dette de la sécurité sociale |
+| Prélèvement de solidarité | Aider l’équilibre des comptes sociaux, pour les revenus du patrimoine |
+
+## Sur les salaires
+
+La base est de **98,25 %** du salaire brut, dans une limite de quatre plafonds de la sécurité sociale. Les 1,75 % retirés représentent des frais.
+
+| Ligne | Taux | Déductible de l’impôt sur le revenu ? |
+| CSG déductible | 6,80 % | Oui |
+| CSG non déductible | 2,40 % | Non |
+| CRDS | 0,50 % | Non |
+| Total | 9,70 % | |
+
+!exemple [Un salaire brut de 3 000 €] Base : 2 947,50 €. CSG déductible : 200,43 €. CSG non déductible : 70,74 €. CRDS : 14,74 €. Total : 285,91 €. Les 85,48 € non déductibles s’ajoutent au net pour former le net imposable.
+
+Les indépendants paient les mêmes taux sur leur bénéfice, avec une base propre à eux.
+
+## Sur les retraites et le chômage
+
+Les taux dépendent des revenus du foyer : zéro, réduit, moyen ou plein. Une grosse retraite supporte 8,3 % de CSG, 0,5 % de CRDS et 0,3 % pour l’autonomie des personnes âgées. Une petite retraite ne supporte rien. Un sujet donne ces taux.
+
+## Sur le patrimoine : deux taux
+
+Depuis 2026, la CSG a augmenté pour une partie de ces revenus. Il faut trier.
+
+| Composition | Taux ordinaire | Taux augmenté |
+| CSG | 9,2 % | 10,6 % |
+| CRDS | 0,5 % | 0,5 % |
+| Prélèvement de solidarité | 7,5 % | 7,5 % |
+| Total | **17,2 %** | **18,6 %** |
+
+| Au taux de 17,2 % | Au taux de 18,6 % |
+| Loyers d’un logement vide | Dividendes et intérêts |
+| Gain sur un immeuble | Gains sur titres |
+| Plus-value professionnelle à long terme | Loyers meublés non professionnels |
+| Assurance-vie, épargne logement | Gains d’un plan d’épargne en actions |
+
+La base est le revenu **net** pour un loyer, mais le montant **brut** pour un dividende. L’abattement de 40 % n’existe pas pour les prélèvements sociaux. C’est une erreur classique.
+
+La part déductible reste de **6,8 %**, seulement pour les revenus soumis au barème. Un gain immobilier taxé à 19 % ou un dividende au forfait ne donne aucune CSG déductible.
+
+%flux Trier un revenu : Travail, remplacement ou patrimoine ? > Quel taux ? > Quelle base, brute ou nette ? > Barème ? Alors 6,8 % se déduisent
+
+## Qui paie, qui verse ?
+
+| Revenu | Versement |
+| Salaire | L’employeur, avec les cotisations |
+| Dividende, intérêt | La société ou la banque, au paiement |
+| Gain immobilier | Le notaire |
+| Loyer | L’administration, par acomptes puis avec l’avis d’impôt |
+
+? Une retraitée reçoit 6 000 € de loyers nets d’un appartement vide et 2 000 € de dividendes. Combien paie-t-elle de prélèvements sociaux ?
++ 1 404 €
+~ 1 376 €
+~ 1 488 €
+> 6 000 × 17,2 % = 1 032 €. 2 000 × 18,6 % = 372 €. Total : 1 404 €. Chaque revenu a son taux.
+
+?! Calculez tous les prélèvements sociaux des Ferrand sur leur patrimoine : 3 900 € de loyers nets, 4 000 € de dividendes, 1 500 € d’intérêts, 2 000 € de gain sur titres. Quelle CSG pourront-ils déduire s’ils choisissent le barème ?
+> **Loyers.** 3 900 × 17,2 % = 670,80 €.
+> **Épargne.** 7 500 × 18,6 % = 1 395 €.
+> **Total.** 2 065,80 €.
+> **CSG déductible.** Épargne au barème : 7 500 × 6,8 % = 510 €. Loyers, toujours au barème : 3 900 × 6,8 % = 265,20 €, à retirer l’année du paiement, donc en principe l’année suivante.
+
+= Prélèvements sociaux : Taxes sur les revenus qui financent la sécurité sociale.
+= CSG : Contribution sociale généralisée, principale taxe sociale sur presque tous les revenus.
+= CRDS : Petite contribution de 0,5 % qui rembourse la dette sociale.
+= Revenu de remplacement : Revenu qui prend la place d’un salaire, comme une retraite ou le chômage.
+
+!retenir Travail : 9,7 % sur 98,25 %. Loyers et immeubles : 17,2 %. Épargne et meublé : 18,6 %. Et 6,8 % seulement se déduisent.
+
+# La fortune en pierre | 4
+
+Tante Solange a soixante-douze ans, un chapeau à plumes et trois immeubles. Elle vit simplement et ne se croit pas riche. « Je n’ai pas d’argent », dit-elle, « j’ai des murs. » C’est exactement ce que regarde l’impôt sur la fortune immobilière.
+
+## Qui, quoi, quand ?
+
+L’**IFI** concerne les foyers dont le patrimoine immobilier **net** dépasse **1 300 000 €** au **1er janvier**.
+
+Le foyer est plus large que pour l’impôt sur le revenu : il comprend aussi les **concubins** et leurs enfants mineurs.
+
+| Compté | Pas compté |
+| Maisons, appartements, terrains | Comptes bancaires, livrets |
+| Parts de sociétés, pour leur part d’immeubles | Actions ordinaires, or, tableaux, voitures |
+| Immeubles à l’étranger, pour une personne domiciliée en France | Immeubles utilisés pour son activité professionnelle |
+
+Celui qui a l’**usufruit** d’un bien, c’est-à-dire le droit d’y vivre ou de le louer, déclare en principe sa valeur entière. Le futur propriétaire ne déclare rien.
+
+## Évaluer
+
+On retient la valeur du marché au 1er janvier. La **résidence principale** profite d’un abattement de **30 %**. Une seule, et seulement si elle est détenue directement.
+
+Pour des **parts de société**, on ne prend que la fraction de leur valeur qui vient des immeubles.
+
+!exemple [Des parts de société civile] Une société possède un immeuble de 600 000 € et doit 200 000 € à la banque. Ses parts valent 400 000 €. Solange en a la moitié : 200 000 €, entièrement immobiliers.
+
+## Retirer les dettes
+
+| Dette déductible | Dette refusée |
+| Emprunt pour acheter ou réparer un immeuble taxable | Emprunt pour une voiture |
+| Taxe foncière due au 1er janvier | Impôt sur le revenu, taxe d’habitation |
+| Travaux facturés, non payés | Prêt d’un membre du foyer |
+
+Un bien qui n’est pas taxable ne donne pas de dette déductible.
+
+## Calculer
+
+| Part du patrimoine net | Taux |
+| Jusqu’à 800 000 € | 0 % |
+| De 800 000 à 1 300 000 € | 0,50 % |
+| De 1 300 000 à 2 570 000 € | 0,70 % |
+| De 2 570 000 à 5 000 000 € | 1 % |
+| De 5 000 000 à 10 000 000 € | 1,25 % |
+| Au-delà | 1,50 % |
+
+On n’entre qu’au-dessus de 1 300 000 €. Mais, une fois entré, on paie dès **800 000 €**. Deux nombres, deux rôles.
+
+Voici ce que possède Solange au 1er janvier.
+
+| Bien | Valeur | Retenu |
+| Maison où elle vit | 1 200 000 | 840 000 |
+| Immeuble loué | 1 100 000 | 1 100 000 |
+| Parts de la société civile | 200 000 | 200 000 |
+| Portefeuille d’actions | 500 000 | 0 |
+| Emprunt de l’immeuble | − 240 000 | − 240 000 |
+| Taxes foncières | − 8 000 | − 8 000 |
+| Total net | | 1 892 000 |
+
+Impôt : 500 000 × 0,50 % = 2 500 €. 592 000 × 0,70 % = 4 144 €. Total : **6 644 €**.
+
+Les dons à certaines fondations donnent une réduction de 75 %, dans une limite annuelle.
+
+## Le garde-fou de 75 %
+
+Une personne riche en murs et pauvre en revenus pourrait devoir plus qu’elle ne gagne. La loi pose une limite.
+
+**Impôt sur le revenu + prélèvements sociaux + IFI ≤ 75 % des revenus de l’année d’avant.** Ce qui dépasse réduit l’IFI, et seulement lui.
+
+!exemple [Solange, une année maigre] Revenus : 40 000 €. Limite : 30 000 €. Impôt sur le revenu et prélèvements : 28 000 €. Avec l’IFI : 34 644 €. Dépassement : 4 644 €. IFI final : 6 644 − 4 644 = 2 000 €.
+
+La déclaration se fait au printemps, avec celle des revenus. L’avis arrive en fin d’été.
+
+? Un couple possède sa maison, 1 800 000 €, sans dette, et 100 000 € d’économies. Doit-il l’IFI ?
++ Non, la maison compte pour 1 260 000 €
+~ Oui, sur 1 800 000 €
+~ Oui, sur 1 900 000 €
+> 1 800 000 × 70 % = 1 260 000 €, sous le seuil. Les économies ne comptent pas.
+
+?! M. et Mme Alba, mariés, possèdent : une résidence principale de 1 000 000 € ; un chalet de 650 000 €, avec un emprunt restant de 150 000 € ; le local de la pharmacie où Mme Alba travaille, 400 000 € ; un terrain de 300 000 €. Ils doivent 6 000 € de taxes foncières sur la maison et le chalet. Calculez leur IFI.
+> **Résidence.** 1 000 000 × 70 % = 700 000 €.
+> **Chalet.** 650 000 €. **Terrain.** 300 000 €.
+> **Pharmacie.** Bien professionnel, exonéré.
+> **Dettes.** 150 000 + 6 000 = 156 000 €.
+> **Net.** 700 000 + 650 000 + 300 000 − 156 000 = 1 494 000 €, au-dessus du seuil.
+> **Impôt.** 2 500 + 194 000 × 0,70 % = 2 500 + 1 358 = 3 858 €.
+
+= IFI : Impôt annuel sur le patrimoine immobilier net au-delà de 1 300 000 €.
+= Usufruit : Droit d’utiliser un bien ou d’en toucher les loyers, sans en être le futur propriétaire complet.
+= Bien professionnel : Immeuble utilisé pour l’activité principale de son propriétaire, exonéré d’IFI.
+= Patrimoine net : Valeur des biens moins les dettes.
+
+!retenir Entrer à 1 300 000, payer dès 800 000. Trente pour cent de moins pour la maison où l’on vit. Jamais plus de 75 % des revenus en tout.
+
+# La déclaration des Ferrand, de bout en bout | 4
+
+Le chocolat a refroidi. Sur la table, il ne reste qu’une feuille blanche et tous les nombres de l’année. Nadia prend le stylo rouge, Simon la gomme. Suivez-les : ce chapitre rassemble tout le module. Et, comme dans un bon sujet d’examen, un piège attend vers la fin.
+
+## Les données
+
+| Élément | Montant |
+| Salaire net imposable de Simon | 36 000 |
+| Frais réels de Simon | 2 900 |
+| Recettes de soins de Nadia, encaissées | 62 000 |
+| Dépenses et amortissements de Nadia | 24 000 |
+| Loyers du studio vide | 7 800 |
+| Charges du studio | 3 900 |
+| Dividendes | 4 000 |
+| Intérêts | 1 500 |
+| Gain net sur titres | 2 000 |
+| Pension versée à la mère de Simon, prouvée | 2 400 |
+| Versement sur le plan d’épargne retraite de Nadia | 3 000 |
+| Don aux chiens guides | 400 |
+| Don à une banque alimentaire | 200 |
+| Crèche de Malo | 2 800 |
+| Cotisation syndicale de Simon | 180 |
+
+## Étape 1 : les revenus nets
+
+| Famille | Calcul | Net |
+| Salaire | 36 000 × 90 %, meilleur que les frais réels | 32 400 |
+| BNC | 62 000 − 24 000, meilleur que le micro | 38 000 |
+| Loyers | 7 800 − 3 900, meilleur que 5 460 | 3 900 |
+| Total | | 74 300 |
+
+L’épargne attend : forfait ou barème ?
+
+## Étape 2 : l’impôt au forfait
+
+Revenu net imposable : 74 300 − 2 400 − 3 000 = **68 900 €**.
+
+| Calcul | 3 parts | 2 parts |
+| Quotient | 22 966,67 | 34 450 |
+| Impôt d’une part | 1 222,28 | 3 287,25 |
+| Impôt du foyer | 3 666,85 | 6 574,50 |
+
+Avantage des enfants : 2 907,65 €, sous le plafond de 3 694 €. Impôt : 3 666,85 €. On ajoute le forfait sur l’épargne : 7 500 × 12,8 % = 960 €. Total : **4 626,85 €**.
+
+## Étape 3 : l’impôt au barème
+
+Base de l’épargne : 5 390 €, calculée au chapitre sur l’épargne. Revenu net imposable : 68 900 + 5 390 = **74 290 €**.
+
+| Calcul | 3 parts | 2 parts |
+| Quotient | 24 763,33 | 37 145 |
+| Impôt d’une part | 1 419,92 | 4 095,75 |
+| Impôt du foyer | 4 259,75 | 8 191,50 |
+
+« On est dans la tranche à 11 % », dit Simon. « Le barème donne 4 259,75. On gagne 367 €. » Nadia lève le stylo rouge.
+
+**Le piège.** Avantage des enfants : 8 191,50 − 4 259,75 = 3 931,75 €. Il dépasse 3 694 €. Le plafond joue. Impôt : 8 191,50 − 3 694 = **4 497,50 €**.
+
+Le barème reste meilleur, mais de 129 € seulement. L’épargne a poussé la famille au-dessus du plafond, et les derniers euros ont été taxés à 30 %.
+
+## Étape 4 : réductions et crédits
+
+| Avantage | Calcul | Montant |
+| Don d’intérêt général | 400 × 66 % | 264 |
+| Don d’aide aux personnes | 200 × 75 % | 150 |
+| Crèche | 2 800 × 50 % | 1 400 |
+| Syndicat, limite de 360 € respectée | 180 × 66 % | 119 |
+| Total | | 1 933 |
+
+Impôt net : 4 498 − 1 933 = **2 565 €**.
+
+## Étape 5 : ce qui est déjà payé
+
+| Paiement | Montant |
+| Retenues sur le salaire de Simon | 2 100 |
+| Acomptes de Nadia et des loyers | 2 400 |
+| Avance de 12,8 % gardée par la banque | 960 |
+| Total | 5 460 |
+
+2 565 − 5 460 = − 2 895 €. Les Ferrand ont trop payé. Mais ils ont reçu en janvier une avance de 840 € sur le crédit de la crèche. Remboursement : 2 895 − 840 = **2 055 €**.
+
+À part, les prélèvements sociaux sur le patrimoine : 670,80 € pour les loyers, réglés par acomptes, et 1 395 € déjà gardés par la banque.
+
+## Étape 6 : le conseil
+
+1. **L’an prochain**, Nadia pourrait verser 1 000 € de plus sur son plan de retraite. Tant que le plafond joue, chaque euro retiré vient de la tranche à 30 %. Ces 1 000 € feraient donc gagner 300 €, et non 110 €.
+2. **La crèche** : la limite est de 3 500 €. Il reste 700 € de dépenses possibles.
+3. **Le studio** : à revoir en meublé si les Ferrand le gardent.
+
+!attention [Jusqu’où ces 30 % ?] L’avantage des enfants dépasse le plafond de 237,75 €. Chaque euro retiré du revenu baisse l’impôt à deux parts de 0,30 €, et l’impôt à trois parts de 0,11 €. L’écart se referme donc de 0,19 € par euro. 237,75 ÷ 0,19 = 1 251 €. Au-delà, un versement ne rapporte plus que 11 %.
+
+?! Vérifiez ce seuil de 1 251 € en refaisant le calcul complet. Combien rapporterait alors un versement de 2 000 € ?
+> **Vérification.** Revenu : 74 290 − 1 251 = 73 039 €. Trois parts : 73 039 × 11 % − 3 912,15 = 4 122,14 €. Deux parts : 73 039 × 30 % − 14 095,50 = 7 816,20 €. Avantage : 3 694 €, exactement le plafond.
+> **Versement de 2 000 €.** Les premiers 1 251 € rapportent 30 %, soit 375,30 €. Les 749 € suivants rapportent 11 %, soit 82,39 €. Total : 458 € environ.
+> **Leçon.** Un seuil trouvé par un raccourci se vérifie toujours par le calcul entier.
+
+? Pourquoi les Ferrand ne peuvent-ils pas choisir le barème pour les dividendes et le forfait pour les intérêts ?
++ L’option est globale pour toute l’épargne du foyer
+~ Parce que les intérêts sont exonérés
+~ Parce qu’ils ont deux enfants
+> La loi interdit le tri. On compare donc les deux totaux, comme l’a fait Nadia.
+
+= Restitution : Somme que l’administration rend quand l’impôt a été trop payé.
+
+!retenir L’ordre protège des erreurs. Et le plafond du quotient se vérifie à chaque essai, pas une fois pour toutes.
+
+# Quatre conseils à chiffrer | 4
+
+Un conseiller n’attend pas que l’année soit finie. Il fait des essais, comme un cuisinier goûte la sauce. Voici quatre questions que des familles posent vraiment, et que les sujets posent aussi. Pour chacune : la règle, deux calculs, une phrase de conseil.
+
+## Se marier, est-ce rentable ?
+
+Aline a un revenu imposable de 60 000 €, Bruno de 15 000 €. Ils vivent ensemble.
+
+| Situation | Calcul | Impôt |
+| Séparés, Aline | 60 000 × 30 % − 7 047,75 | 10 952,25 |
+| Séparés, Bruno | 15 000 × 11 % − 1 304,05 | 345,95 |
+| Total séparé | | 11 298,20 |
+| Mariés ou pacsés | (37 500 × 30 % − 7 047,75) × 2 | 8 404,50 |
+
+Gain : **2 894 €** environ. L’avantage vient de l’**écart** entre les deux revenus. Deux revenus égaux ne gagnent rien. Une phrase de prudence : le mariage a aussi des effets sur les dettes, les biens et la succession.
+
+## Rattacher un étudiant ou l’aider ?
+
+Un couple a 90 000 € de revenu imposable. Hugo, 20 ans, étudie et n’a aucun revenu. Ses parents lui donnent 6 900 € par an, plafond de l’énoncé pour une pension.
+
+**Rattachement.** 2,5 parts. Quotient : 36 000 €. Impôt : 3 752,25 × 2,5 = 9 380,63 €. Avec 2 parts : 12 904,50 €. Avantage : 3 523,87 €, plafonné à 1 847 €. Impôt : **11 057,50 €**.
+
+**Pension.** Revenu : 83 100 €. Deux parts : 41 550 € chacune. Impôt : 5 417,25 × 2 = **10 834,50 €**. Hugo déclare 6 900 € : il ne paie rien.
+
+La pension gagne 223 €. Avec 6 000 € au lieu de 6 900, l’impôt serait de 11 104,50 € : le rattachement gagnerait. Le résultat dépend de peu. Il faut faire les deux calculs, chaque année.
+
+## Épargner pour la retraite ?
+
+Verser 5 000 € sur un plan d’épargne retraite fait baisser le revenu imposable de 5 000 €.
+
+| Tranche | Économie aujourd’hui |
+| 0 % | 0 |
+| 11 % | 550 |
+| 30 % | 1 500 |
+| 41 % | 2 050 |
+
+En contrepartie, l’argent est **bloqué** jusqu’à la retraite, sauf accident de la vie ou achat de la résidence principale. Et il sera taxé à la sortie. L’intérêt est grand si la tranche d’aujourd’hui est plus haute que celle de demain. Dans la tranche à 0 % ou 11 %, le conseil est souvent de s’abstenir.
+
+## Vendre ou donner ?
+
+Tante Solange veut aider sa nièce. Elle hésite entre vendre un appartement et donner l’argent, ou donner l’appartement. Le calcul complet dépasse le programme, mais deux réflexes suffisent à l’examen.
+
+- **Vendre** : impôt sur le gain, selon la durée de détention.
+- **Donner** : pas d’impôt sur le gain, mais des droits de donation, élevés entre tante et nièce.
+
+Le bon réflexe est de le dire et d’envoyer vers le notaire. Reconnaître une limite fait partie du métier.
+
+## La forme d’un bon conseil
+
+%flux Une note de conseil : La demande, en une phrase > La règle > Le calcul des deux solutions > La recommandation > La réserve
+
+!exemple [Une conclusion bien écrite] « Pour 2026, la pension est préférable au rattachement : elle économise 223 €. Cette différence est faible et dépend du montant versé. Conservez les virements comme preuves. Nous referons le calcul l’an prochain, car Hugo travaillera cet été et son salaire, s’il était rattaché, s’ajouterait au vôtre au-delà d’une limite. »
+
+? Deux concubins gagnent chacun 40 000 € imposables. Quel serait l’effet fiscal d’un pacs sur le barème ?
++ Aucun
+~ Un gain de 2 894 €
+~ Une perte de 1 847 €
+> 40 000 € par part dans les deux cas. L’imposition commune ne profite qu’aux revenus inégaux.
+
+?! M. et Mme Diop, 2 parts, 96 000 € de revenu imposable, peuvent verser 4 000 € sur un plan d’épargne retraite. Calculez l’économie. Que se passerait-il si leur revenu était de 62 000 € ?
+> **96 000 €.** Quotient : 48 000 €. Après versement : 46 000 €. On reste dans la tranche à 30 %. Économie : 4 000 × 30 % = 1 200 €.
+> **62 000 €.** Quotient : 31 000 €. Après versement : 29 000 €. On passe de la tranche à 30 % à celle à 11 %. Avant : (31 000 × 30 % − 7 047,75) × 2 = 4 504,50 €. Après : (29 000 × 11 % − 1 304,05) × 2 = 3 771,90 €. Économie : 732,60 €.
+> **Leçon.** Un versement qui traverse une marche ne se calcule pas avec un seul taux.
+
+= Imposition commune : Déclaration unique d’un couple marié ou pacsé.
+= Plan d’épargne retraite : Placement bloqué jusqu’à la retraite, dont les versements réduisent le revenu imposable.
+= Droits de donation : Impôt payé sur un bien reçu en cadeau, selon le lien de famille.
+
+!retenir Toujours deux calculs, jamais une intuition. Le conseil vaut par sa preuve et par sa réserve.
+
+# Trois heures sans calculatrice | 5
+
+Léa pose sa calculatrice dans son sac, au fond, sous le pull. Elle n’en aura pas besoin. Sur sa table, il reste un stylo, une montre et une feuille de brouillon déjà pliée en quatre. En haut, elle écrit quatre mots : règle, calcul, montant, phrase. Toute l’épreuve tient dans cette ligne.
+
+## L’épreuve en bref
+
+| Point | Ce qu’il faut savoir |
+| Durée | **3 heures** |
+| Coefficient | 1 |
+| Forme | Des dossiers indépendants, avec des documents et des questions précises |
+| On vous demande de | Qualifier, justifier, calculer, conseiller par écrit |
+| Droit applicable | Celui du 1er janvier de l’année de l’examen |
+| Matériel | **Aucune calculatrice** pour cette épreuve ; suivez votre convocation |
+
+En 2026, trois blocs se partageaient les 20 points : la TVA et un contrôle, 8 points ; le bénéfice d’une entreprise et la fiscalité de son exploitant, 9 points ; l’impôt sur le revenu, 3 points. La moyenne était proche de **8,5 sur 20**. Un peu plus d’un candidat sur trois a eu la moyenne.
+
+Les calculs représentent environ la moitié des points. L’autre moitié récompense des **phrases**. Beaucoup de candidats l’apprennent trop tard.
+
+## Ce que le jury reproche
+
+| Le reproche | Le remède |
+| Un nombre sans explication | Une ligne de règle devant chaque montant |
+| Les règles de l’impôt sur les sociétés dans une entreprise individuelle | Écrire en haut du brouillon : « Impôt sur le revenu » ou « Impôt sur les sociétés » |
+| La TVA datée au hasard | Bien : livraison. Service : encaissement. Le vérifier ligne par ligne |
+| Des éléments sans correction passés sous silence | Écrire « déductible, aucune correction » : cette phrase rapporte des points |
+| Une note de conseil sans conseil | Finir par « Je vous recommande… » |
+| Des règles d’il y a cinq ans | Vérifier l’année des taux et des plafonds |
+
+## La réponse en quatre mots
+
+%flux Chaque ligne d’un devoir : La règle > Le calcul > Le montant et son sens > La phrase qui répond
+
+!exemple [Copie fragile] « Voiture : + 1 800. »
+
+!exemple [Copie solide] « L’amortissement d’une voiture de tourisme n’est déductible que dans la limite d’un prix de 18 300 €. Partie au-dessus : 12 000 €. (12 000 ÷ 5) × 9/12 = 1 800 €, à réintégrer. »
+
+Les deux copies ont le même nombre. La première a la moitié des points. Si le nombre est faux, la seconde garde encore les points de la règle.
+
+## Compter de tête, sans se tromper
+
+Les nombres des sujets sont choisis pour tomber juste. Quelques habitudes suffisent.
+
+| Calcul | Astuce | Exemple |
+| 20 % | Diviser par 5 | 8 400 ÷ 5 = 1 680 |
+| 5,5 % | 5 % plus un dixième de ces 5 % | 12 000 : 600 + 60 = 660 |
+| 25 % | Diviser deux fois par 2 | 113 100 : 56 550, puis 28 275 |
+| 15 % | 10 % plus la moitié | 42 500 : 4 250 + 2 125 = 6 375 |
+| 11 % | 10 % plus 1 % | 23 000 : 2 300 + 230 = 2 530 |
+| 30 % | 3 fois 10 % | 45 000 : 4 500 × 3 = 13 500 |
+| 17,2 % | 17 % plus 0,2 % | 10 000 : 1 700 + 20 = 1 720 |
+| Prix taxes comprises vers hors taxes, à 20 % | Diviser par 6, puis multiplier par 5 | 1 200 : 200 × 5 = 1 000 |
+
+Trois contrôles rapides :
+
+- **L’ordre de grandeur.** Une TVA de 48 000 € sur 24 000 € de ventes est impossible.
+- **Le signe.** Une charge refusée s’ajoute. Un produit exonéré se retire.
+- **Le retour.** Après une soustraction, additionnez dans l’autre sens.
+
+Posez les opérations sur le brouillon, en colonnes, avec les unités sous les unités. Écrire proprement va plus vite que recompter.
+
+## Le plan de bataille
+
+| Temps | Action |
+| 0 h 00 à 0 h 15 | Lire tout, noter la forme des entreprises, les dates, les points |
+| 0 h 15 à 2 h 40 | Traiter les dossiers, environ sept minutes par point |
+| 2 h 40 à 2 h 55 | Relire les signes, les totaux, les phrases de conclusion |
+| 2 h 55 à 3 h 00 | Numéroter les pages |
+
+Un dossier qui résiste après cinq minutes attend son tour. On écrit le début, on laisse de la place, on revient.
+
+## La note structurée
+
+Un sujet demande souvent une **note** à un client. Elle a toujours la même forme.
+
+1. **En-tête** : de, à, date, objet.
+2. **Une phrase** qui rappelle la question.
+3. **La règle**, sans numéro d’article inutile.
+4. **L’application**, avec un petit tableau si deux solutions sont comparées.
+5. **La recommandation**, nette.
+6. **La réserve** : ce qu’il faudrait vérifier.
+
+N’inventez pas de nom ni de signature : une copie d’examen reste anonyme.
+
+## Six semaines de révision
+
+| Semaine | Modules | Chaque jour, 40 minutes |
+| 1 | Cadre, impôts divers, contrôle, recours | Un chapitre, ses questions, trois définitions de mémoire |
+| 2 | TVA : champ, taux, dates, frontières | Dix opérations à classer |
+| 3 | TVA : déduction, corrections, déclaration | Une déclaration complète, sans aide |
+| 4 | Bénéfice des entreprises | Un tableau de passage de dix lignes |
+| 5 | Impôt sur les sociétés, déficits, choix | Un calcul d’impôt et un échéancier |
+| 6 | Famille et patrimoine, puis deux sujets | Un sujet en trois heures, puis sa correction |
+
+? Vous ne vous souvenez plus du maximum d’une règle, et le sujet ne le donne pas. Que faire ?
++ Écrire la règle, poser une hypothèse claire, puis finir le calcul
+~ Laisser la question vide
+~ Écrire seulement un résultat au hasard
+> La règle et la méthode rapportent des points. L’hypothèse montre que vous savez ce qui manque.
+
+= Hypothèse : Donnée que l’on pose clairement quand le sujet ne la fournit pas.
+= Note structurée : Texte court qui donne une question, une règle, un calcul et un conseil.
+= Ordre de grandeur : Estimation rapide qui permet de repérer un résultat impossible.
+
+!retenir Règle, calcul, montant, phrase. Et la forme de l’entreprise, écrite en haut du brouillon.
+
+# Dix-huit cas pour s’entraîner | 5
+
+Dix-huit petites histoires, sans lien entre elles. Comptez dix à quinze minutes par cas, stylo en main, calculatrice au fond du sac. Écrivez une réponse complète avant de lire la correction. Un cas raté aujourd’hui est un point gagné en mai.
+
+## Le cadre et les impôts divers
+
+?! **Cas 1. Le loyer du patron.** La SARL Brume loue son entrepôt à son gérant : 60 000 € par an. Des entrepôts semblables, dans la même rue, se louent 36 000 €. Qu’en dira un vérificateur ?
+> **Règle.** Une dépense doit servir l’intérêt de l’entreprise. Un prix anormalement élevé, au profit d’un dirigeant, est un acte anormal de gestion.
+> **Application.** Le loyer normal est de 36 000 €. L’excès est de 24 000 € par an.
+> **Conclusion.** Les 24 000 € sont réintégrés. Pour le gérant, ils deviennent un revenu distribué. L’administration doit prouver l’écart : le gérant peut répondre avec l’état ou l’équipement de l’entrepôt.
+
+?! **Cas 2. Deux mois de silence.** Une entreprise devait déclarer et payer 9 000 € de TVA le 24 mars. Elle fait les deux d’elle-même le 11 mai, sans mise en demeure. Combien coûte ce retard ? Et si elle avait déclaré à temps, puis payé le 11 mai ?
+> **Déclaration en retard, avec le paiement entier.** Une seule majoration : 10 %, soit 900 €. Celle de 5 % ne s’ajoute pas.
+> **Intérêt.** Du 1er avril au 31 mai : deux mois. 9 000 × 0,20 % × 2 = 36 €.
+> **Total.** 936 €.
+> **Déclaration à temps, paiement en retard.** 5 %, soit 450 €, plus 36 € : 486 €. Le simple envoi du formulaire aurait évité 450 €.
+
+?! **Cas 3. Trop tard ?** Le 9 décembre 2027, une société reçoit une proposition de rectification pour l’impôt sur les sociétés de 2024 et pour celui de 2023. Que répondre ?
+> **Règle.** L’administration peut corriger jusqu’au 31 décembre de la troisième année qui suit.
+> **Application.** Pour 2024 : jusqu’au 31 décembre 2027. La proposition est à temps. Pour 2023 : jusqu’au 31 décembre 2026. Elle est trop tardive.
+> **Conclusion.** Dans les 30 jours, contester 2023 pour prescription, et répondre sur le fond pour 2024. Demander 30 jours de plus avant la fin du premier délai si le dossier est lourd.
+
+## La TVA
+
+?! **Cas 4. L’architecte voyageur.** Une architecte de Lille, au taux de 20 %, facture : a) les plans d’une villa située à Genève, pour un particulier français ; b) un conseil en décoration à une société de Madrid ; c) le même conseil à un particulier de Madrid ; d) une conférence avec billets d’entrée, donnée à Bruxelles. Où est la TVA ?
+> **a.** Service lié à un immeuble : lieu de l’immeuble. Suisse, pas de TVA française, même si le client est français.
+> **b.** Service entre professionnels : lieu du client. Espagne. Facture sans TVA, le client l’autoliquide, et l’architecte remplit la déclaration européenne de services.
+> **c.** Service à un particulier : lieu du prestataire. France, 20 %.
+> **d.** Entrée à un événement : lieu de l’événement. Belgique.
+
+?! **Cas 5. Une même commande, trois dates.** Un menuisier vend une cuisine 10 000 € hors taxes : 8 000 € de meubles et 2 000 € de pose, facturés à part. Acompte de 3 000 € hors taxes sur les meubles reçu le 5 avril. Livraison le 20 mai, pose le 3 juin. Le solde est payé le 10 juillet. Taux : 20 %. Quand la TVA est-elle due ?
+> **Avril.** Acompte sur un bien : exigible à l’encaissement. 3 000 × 20 % = 600 €.
+> **Mai.** Livraison : le reste des meubles, payé ou non. 5 000 × 20 % = 1 000 €.
+> **Juin.** La pose est faite, mais pas payée : rien.
+> **Juillet.** Encaissement de la pose : 2 000 × 20 % = 400 €.
+> **Total.** 2 000 €, soit 20 % de 10 000 €. Le compte est bon.
+
+?! **Cas 6. L’école et ses ordinateurs.** Une école réalise 90 000 € de cours exonérés et 60 000 € de ventes de livres. Elle achète des ordinateurs utilisés pour tout, TVA de 3 000 €. Elle fait aussi, à titre gratuit, des actions municipales hors du champ : 10 % de l’usage des ordinateurs. Quelle TVA récupère-t-elle ?
+> **Assujettissement.** 90 % de l’usage est dans le champ : 0,90.
+> **Taxation.** 60 000 ÷ 150 000 = 0,40.
+> **Admission.** Aucune exclusion : 1.
+> **Déduction.** 0,90 × 0,40 × 1 = 0,36. 3 000 × 0,36 = 1 080 €.
+
+?! **Cas 7. L’immeuble revendu.** En 2024, une société entièrement taxée achète des bureaux construits en 2008. Le vendeur avait choisi la TVA : 160 000 €, toute récupérée. Elle les revend en 2027. L’acheteur est un cabinet médical qui ne récupère pas la TVA. Que se passe-t-il sans option ? Avec option ?
+> **Années.** 2024, 2025, 2026, 2027 : quatre. Restent 16 sur 20.
+> **Sans option.** Vente exonérée. TVA à rendre : 160 000 × 16 ÷ 20 = 128 000 €.
+> **Avec option.** La vente est taxée. Rien à rendre. Mais le cabinet paie 20 % de plus, sans pouvoir les récupérer.
+> **Conseil.** Négocier : l’option évite 128 000 € au vendeur, et le prix peut baisser pour aider l’acheteur. Les deux calculs doivent être posés côte à côte.
+
+## Le bénéfice
+
+?! **Cas 8. Le même tableau, deux entreprises.** Une entreprise a noté en charges : a) 1 200 € de taxes sur les voitures ; b) 30 000 € de rémunération du dirigeant ; c) 90 € d’amende ; d) 400 € d’intérêts de retard sur la TVA. Corrigez dans une entreprise individuelle, puis dans une SAS.
+> **Entreprise individuelle.** a) Déductible : rien. b) Le travail de l’exploitant n’est pas une charge : + 30 000. c) + 90. d) + 400. Total : 30 490 €.
+> **SAS.** a) Refusée : + 1 200. b) Déductible si le travail est réel et le montant normal : rien. c) + 90. d) + 400. Total : 1 690 €.
+> **À noter.** Les sanctions sont refusées partout. Les deux premières lignes montrent l’importance de la forme.
+
+?! **Cas 9. La machine bien vendue.** Un artisan au réel vend 45 000 € une machine achetée 40 000 € trois ans plus tôt, amortie de 25 000 €. Il est dans la tranche à 30 %. Qualifiez le gain et proposez le traitement le plus doux.
+> **Valeur nette.** 40 000 − 25 000 = 15 000 €. Gain : 30 000 €.
+> **Tri.** Plus de deux ans. Court terme : 25 000 €, égal aux amortissements. Long terme : 5 000 €.
+> **Long terme.** On le retire du résultat. Impôt : 5 000 × 30 % = 1 500 €, dont 17,2 % de prélèvements sociaux.
+> **Court terme.** Étalement possible sur trois ans : 8 333 € par an. Il évite de grimper d’une tranche.
+
+?! **Cas 10. Le fonds qui monte.** Une SAS a acheté en 2025 des parts d’un fonds pour 40 000 €. Valeurs : 41 500 € fin 2025, 43 000 € fin 2026. Elle les vend 42 000 € en 2027. Donnez les corrections de chaque année.
+> **2025.** + 1 500. **2026.** + 1 500.
+> **2027.** Gain comptable : 2 000 €. Déjà taxé : 3 000 €. Résultat fiscal de la vente : 42 000 − 43 000 = − 1 000 €. Correction : − 3 000.
+> **Contrôle.** 1 500 + 1 500 − 1 000 = 2 000 €, le gain total.
+
+?! **Cas 11. Le prêt d’une associée.** Une associée prête 60 000 € à sa SARL, du 1er avril au 31 décembre, à 5 %. Taux maximum de l’énoncé : 4,40 %. Le capital de 10 000 € est versé en entier. Intérêts de l’année : 2 250 €. Que réintégrer ? Et si 1 000 € de capital manquaient encore ?
+> **Capital versé.** Première condition remplie. Limite : 60 000 × 4,40 % × 9/12 = 1 980 €. À réintégrer : 270 €.
+> **Capital incomplet.** Aucun intérêt n’est déductible : on réintègre 2 250 €. Il est urgent de verser les 1 000 €.
+
+?! **Cas 12. Trois produits financiers.** Une SA à l’impôt sur les sociétés reçoit en 2026 : a) 10 000 € de dividendes d’une filiale à 60 %, gardée depuis huit ans ; b) 10 000 € de gain sur des titres de participation gardés vingt mois ; c) 10 000 € de gain sur des titres de participation gardés six ans. Corrigez.
+> **a.** Mère-fille : − 9 500.
+> **b.** Moins de deux ans : taux normal, aucune correction.
+> **c.** Taux de 0 % : − 10 000, puis 12 % : + 1 200.
+> **Effet total.** − 18 300 €. Sur 30 000 € de produits, 11 700 € sont taxés.
+
+?! **Cas 13. L’échéancier.** Impôt sur les sociétés d’une SAS : 16 000 € en 2025, 22 000 € en 2026. Exercices au 31 décembre. Donnez les acomptes de 2027, puis le solde si l’impôt de 2027 est de 20 500 €.
+> **Mars.** 16 000 ÷ 4 = 4 000 €.
+> **Juin.** 22 000 ÷ 2 − 4 000 = 7 000 €.
+> **Septembre et décembre.** 5 500 € chacun.
+> **Contrôle.** 4 000 + 7 000 + 11 000 = 22 000 €.
+> **Mai 2028.** 20 500 − 22 000 = − 1 500 €. L’État rembourse.
+
+?! **Cas 14. Avant ou arrière ?** Une petite SAS perd 30 000 € en 2027. En 2026, elle avait 42 000 € de bénéfice, taxés à 15 %, et a distribué 20 000 €. Quelle créance peut-elle obtenir ? Conseillez-la, sachant qu’elle attend 25 000 € de bénéfice par an.
+> **Base.** Bénéfice non distribué : 42 000 − 20 000 = 22 000 €. La perte est plus forte : on impute 22 000 € en arrière. Il reste 8 000 € en avant.
+> **Créance.** 22 000 × 15 % = 3 300 €. Les 8 000 € restants économiseront 1 200 € sur l’impôt de 2028.
+> **Tout en avant.** 25 000 € sur 2028 et 5 000 € sur 2029 : 30 000 × 15 % = 4 500 €.
+> **Comparaison.** 3 300 + 1 200 = 4 500 €. Le total est le même, car le taux est le même.
+> **Conseil.** Choisir le retour en arrière. Il n’apporte pas plus d’argent, mais une créance sûre, tout de suite, qui peut payer un acompte ou rassurer une banque.
+
+## Choisir et conseiller
+
+?! **Cas 15. Le démarrage.** Lola quitte un emploi à 70 000 € pour ouvrir une galerie. Son mari gagne 65 000 €. Elle prévoit 25 000 € de perte la première année, 10 000 € la deuxième, puis des bénéfices. Quel impôt choisir au départ ?
+> **Règle.** À l’impôt sur le revenu, la perte professionnelle réduit le revenu du foyer. À l’impôt sur les sociétés, elle attend les bénéfices de la société.
+> **Application.** Le mari est taxé dans la tranche à 30 %. Salaire net : 58 500 €, soit 29 250 € par part. Une partie de la perte n’efface que la tranche à 11 %.
+> **Calcul.** Sans perte : (29 250 × 11 % − 1 304,05) × 2 = 3 826,90 €. Avec 25 000 € de perte : 33 500 €, soit 16 750 € par part : (16 750 × 11 % − 1 304,05) × 2 = 1 076,90 €. Économie : 2 750 €.
+> **Conseil.** Commencer à l’impôt sur le revenu, puis revoir le choix quand les bénéfices seront là. Attention au premier réflexe : le couple n’est pas dans la tranche à 30 %, mais à 11 %. Il fallait diviser par deux avant de conclure.
+
+?! **Cas 16. Le loyer de Bastien.** Bastien, célibataire dans la tranche à 30 %, loue vide un appartement : 10 000 € de loyers, 3 600 € de charges. Meublé, il en tirerait 11 000 €, avec 4 000 € de charges et 3 000 € d’amortissement. Comparez au réel et concluez.
+> **Vide.** 10 000 − 3 600 = 6 400 €. Taux : 30 + 17,2 = 47,2 %. Impôt : 3 020,80 €. Argent restant : 6 400 − 3 021 = 3 379 €.
+> **Meublé.** 11 000 − 4 000 − 3 000 = 4 000 €. Taux : 30 + 18,6 = 48,6 %. Impôt : 1 944 €. Argent restant : 7 000 − 1 944 = 5 056 €.
+> **Conclusion.** Le meublé laisse 1 677 € de plus par an. Réserve : les meubles, la rotation des locataires, et l’amortissement repris lors de la vente.
+
+?! **Cas 17. La vente après quinze ans.** Mme Ott vend 260 000 € un appartement loué, acheté 160 000 € il y a quinze ans pleins, sans preuve de frais ni de travaux. Calculez ce que le notaire gardera.
+> **Prix d’achat augmenté.** 160 000 × 122,5 % = 196 000 €. Gain : 64 000 €.
+> **Impôt.** Dix années au-delà de cinq : 60 %. Base : 25 600 €. À 19 % : 4 864 €.
+> **Prélèvements sociaux.** 16,5 %. Base : 53 440 €. À 17,2 % : 9 191,68 €.
+> **Total.** 14 056 € environ.
+
+?! **Cas 18. Les murs de Maxence.** Maxence, marié, possède une résidence principale de 1 400 000 €, un appartement loué de 560 000 €, 300 000 € d’actions, et doit 90 000 € sur l’appartement. Calculez l’IFI. Que gagnerait-il à rembourser l’emprunt en avance avec ses actions ?
+> **Net.** 1 400 000 × 70 % = 980 000 €. 980 000 + 560 000 − 90 000 = 1 450 000 €. Le seuil de 1 300 000 € est dépassé.
+> **Impôt.** 2 500 + 150 000 × 0,70 % = 3 550 €.
+> **Remboursement.** La dette disparaît : le patrimoine net monte à 1 540 000 €. L’impôt passe à 2 500 + 1 680 = 4 180 €. Fiscalement, il y perd 630 € par an.
+> **Conseil.** Garder l’emprunt, de ce point de vue. Le taux du prêt et le rendement des actions comptent toutefois plus que ces 630 €.
+
+? Quel réflexe évite l’erreur du cas 15 ?
++ Diviser par le nombre de parts avant de choisir une tranche
+~ Prendre toujours 30 %
+~ Ignorer le conjoint
+> La tranche se lit sur le quotient familial, jamais sur le revenu entier du couple.
+
+= Étude comparative : Présentation de deux solutions dans le même tableau, pour choisir avec des nombres.
+
+!retenir Dix-huit histoires, un seul chemin : la forme, la règle, le calcul, la phrase.
+
+# Échauffement : l’année 2027 de l’Atelier Lumen | 5
+
+Avant les deux grands sujets, un sujet moyen, sur une entreprise que vous connaissez bien. Comptez deux heures. Les nombres sont nouveaux : ne cherchez pas ceux des chapitres précédents.
+
+!scene [Le contexte] L’Atelier Lumen est une SAS au capital entièrement versé, détenue par Inès. Son chiffre d’affaires est de 900 000 €. Elle déclare sa TVA chaque mois et n’a pas choisi les débits. Tous ses produits sont au taux de 20 %. Marc, le comptable, élève seul sa fille de dix ans.
 
 ## Dossier 1 : la TVA de juin 2027
 
@@ -19257,42 +23629,43 @@ Trois heures, une feuille, pas de calculatrice. Voici un sujet inventé pour ce 
 | Informations sur l’année | Montant |
 | Bénéfice comptable, après 1 000 € d’impôt provisoire | 34 000 |
 | Amendes | 400 |
-| Voiture de tourisme, 45 g de CO2, achetée le 1er juillet, amortie sur 5 ans | 40 300 |
+| Voiture de tourisme, 45 g de CO2, achetée le 1er juillet, amortie sur cinq ans | 40 300 |
 | Provision pour un procès engagé en janvier de l’année suivante | 6 000 |
-| Dividendes d’une filiale détenue à 15 % depuis quatre ans | 12 000 |
-| Gain sur la vente de titres de participation, gardés quatre ans | 30 000 |
+| Dividendes d’une filiale détenue à 15 % depuis cinq ans | 12 000 |
+| Gain sur la vente de titres de participation gardés quatre ans | 30 000 |
 | Don à une association d’intérêt général | 500 |
 
 ?! Déterminez le résultat fiscal, puis l’impôt.
-> Impôt provisoire : non déductible, + 1 000. Amendes : + 400.
-> Voiture : plafond de 20 300 €. Partie refusée : 20 000 ÷ 5 × 6/12 = 2 000 €, + 2 000.
-> Provision : le procès est né après la clôture, + 6 000.
-> Dividendes : régime mère-fille, 95 % exonérés, − 11 400.
-> Titres : gain taxé à 0 %, − 30 000, puis une part de 12 %, + 3 600.
-> Don : + 500, puis une réduction de 60 %, soit 300 €.
-> Résultat fiscal : 34 000 + 1 000 + 400 + 2 000 + 6 000 − 11 400 − 30 000 + 3 600 + 500 = **6 100 €**.
-> Impôt : 6 100 × 15 % = 915 €. Après la réduction : **615 €**.
+> **Impôt provisoire.** Non déductible : + 1 000. **Amendes.** + 400.
+> **Voiture.** Plafond de 20 300 €. Partie refusée : 20 000 ÷ 5 × 6/12 = 2 000 € : + 2 000.
+> **Provision.** Le procès est né après la clôture : + 6 000.
+> **Dividendes.** Régime mère-fille, 95 % exonérés : − 11 400.
+> **Titres.** Gain taxé à 0 % : − 30 000, puis une part de 12 % : + 3 600.
+> **Don.** + 500, puis une réduction de 60 %, soit 300 €.
+> **Résultat fiscal.** 34 000 + 13 500 − 41 400 = **6 100 €**.
+> **Impôt.** 6 100 × 15 % = 915 €. Après la réduction : **615 €**.
 
-## Dossier 3 : l’impôt d’Inès
+## Dossier 3 : l’impôt de Marc
 
-Son revenu net imposable est de 50 000 €. Le plafond lié à son premier enfant est de 4 356 €.
+Son revenu net imposable est de 50 000 €. Le plafond lié au premier enfant d’un parent qui vit seul est de 4 356 €.
 
-?! Calculez son impôt.
-> Parts : 1 + 0,5 + 0,5 = 2.
-> Avec 2 parts : 25 000 × 11 % − 1 304,05 = 1 445,95 €, × 2 = 2 891,90 €.
-> Avec 1 part : 50 000 × 30 % − 7 047,75 = 7 952,25 €.
-> Avantage : 5 060,35 €, au-dessus du plafond. Impôt : 7 952,25 − 4 356 = 3 596,25 €, arrondi à **3 596 €**.
+?! Calculez son impôt et commentez son taux moyen.
+> **Parts.** 1 + 0,5 + 0,5 = 2.
+> **Avec 2 parts.** (25 000 × 11 % − 1 304,05) × 2 = 2 891,90 €.
+> **Avec 1 part.** 50 000 × 30 % − 7 047,75 = 7 952,25 €.
+> **Plafond.** Avantage : 5 060,35 €, au-dessus de 4 356 €. Impôt : 7 952,25 − 4 356 = 3 596,25 €, arrondi à **3 596 €**.
+> **Taux moyen.** 3 596 ÷ 50 000 = 7,2 %. Mais un euro de plus sera taxé à 30 %, puisque le plafond joue.
 
 ## Dossier 4 : la note de conseil
 
-Inès hérite d’un studio. Loyer possible : 8 400 € par an. Charges : 3 400 €. Valeur du logement, sans le terrain : 100 000 €. Elle se trouve dans la tranche à 30 %. Vide ou meublé ?
+Inès hérite d’un studio. Loyer possible : 8 400 € par an. Charges : 3 400 €. Valeur du logement, sans le terrain : 100 000 €. Elle se trouve cette année dans la tranche à 30 %. Vide ou meublé ?
 
 ?! Rédigez une note courte, avec un tableau et une recommandation.
 > **Règles.** Un logement vide relève des revenus fonciers : abattement de 30 % ou charges réelles, prélèvements sociaux de 17,2 %. Un meublé relève des bénéfices industriels et commerciaux : abattement de 50 %, ou charges réelles et amortissement limité à 2,5 % par an, prélèvements sociaux de 18,6 %.
-> **Vide, régime simple :** 5 880 € taxés à 47,2 %, soit 2 775 €.
-> **Vide, au réel :** 5 000 € taxés à 47,2 %, soit 2 360 €.
-> **Meublé, régime simple :** 4 200 € taxés à 48,6 %, soit 2 041 €.
-> **Meublé, au réel :** 8 400 − 3 400 − 2 500 = 2 500 € taxés à 48,6 %, soit 1 215 €.
+> **Vide, régime simple.** 5 880 € taxés à 47,2 %, soit 2 775 €.
+> **Vide, au réel.** 5 000 € taxés à 47,2 %, soit 2 360 €.
+> **Meublé, régime simple.** 4 200 € taxés à 48,6 %, soit 2 041 €.
+> **Meublé, au réel.** 8 400 − 3 400 − 2 500 = 2 500 € taxés à 48,6 %, soit 1 215 €.
 > **Conseil.** Louer meublé, au régime réel. Prévoir le prix des meubles et celui du comptable. Si Inès cherche avant tout la simplicité, le meublé au régime simple reste un bon choix.
 
 ## Votre note
@@ -19305,56 +23678,361 @@ Inès hérite d’un studio. Loyer possible : 8 400 € par an. Charges : 3 400 
 
 !retenir Un bon candidat ne calcule pas plus vite. Il écrit pourquoi il calcule.
 
-# Le carnet de la dernière semaine | 5
+# Sujet complet : la Conserverie du Phare | 5
 
-Plus de théorie ici. Des repères, des pièges, et un plan pour arriver reposé.
+Trois heures, une vraie table, le téléphone dans une autre pièce. Le barème est sur 20. Les documents sont courts : tout ce qu’ils disent sert à quelque chose. Lisez le sujet en entier avant d’écrire la première ligne.
 
-## À savoir par cœur
+!scene [Le contexte] À Douarnenez, la **Conserverie du Phare** met des sardines en boîte depuis 1931. C’est une SAS au capital entièrement versé, détenue par Maëlle Le Goff et ses deux sœurs. Son chiffre d’affaires est de 1 800 000 € hors taxes. Elle emploie quatorze personnes. L’exercice suit l’année civile. La TVA est déclarée chaque mois, sans option pour les débits. Les conserves sont taxées à 5,5 %.
+
+## Dossier 1 : le contrôle (5 points)
+
+Le 3 mars 2027, la société reçoit un avis de vérification qui porte sur 2024, 2025 et 2026. La première visite a lieu le 9 mars. Le 11 juin 2027, elle reçoit une proposition de rectification. L’administration refuse une provision de 20 000 € déduite en 2025 pour un litige avec un transporteur : le tribunal n’avait été saisi qu’en février 2026. Elle applique une majoration de 40 % pour manquement délibéré. Or, la société avait décrit cette provision, avec ses raisons, dans une note jointe à sa déclaration. L’impôt sur les sociétés de 2025 avait son solde au 15 mai 2026. Taux applicable : 25 %.
+
+?! **1.** L’administration pouvait-elle contrôler 2024 ? Aurait-elle pu ajouter 2023 ?
+> **Règle.** Le délai de reprise s’achève le 31 décembre de la troisième année qui suit celle de l’impôt.
+> **Application.** Pour 2024 : 31 décembre 2027. Pour 2023 : 31 décembre 2026.
+> **Conclusion.** 2024 peut être contrôlée. 2023 est prescrite, sauf activité cachée.
+
+?! **2.** Le délai entre l’avis et la première visite est-il régulier ?
+> L’entreprise doit disposer d’un délai raisonnable, d’au moins deux jours francs, pour se préparer et se faire assister. Du 3 au 9 mars, elle a eu cinq jours francs. Le délai est régulier, si l’avis mentionne bien le droit d’être assisté par un conseil.
+
+?! **3.** La provision est-elle déductible ? Discutez la majoration.
+> **Provision.** Il faut une perte probable et un événement en cours à la clôture. Le litige existait peut-être en 2025, mais l’administration s’appuie sur la date du procès. La société peut défendre sa position si des lettres de 2025 montrent déjà le désaccord et la réclamation. Sinon, la rectification est fondée.
+> **Majoration.** Le manquement délibéré suppose l’intention d’échapper à l’impôt, et l’administration doit la prouver. Une société qui explique elle-même sa provision dans une note agit au grand jour. La majoration de 40 % doit être contestée.
+
+?! **4.** Calculez la somme due si la rectification est maintenue, avec et sans majoration, pour une mise en paiement en juin 2027.
+> **Impôt.** 20 000 × 25 % = 5 000 €.
+> **Intérêt.** Du 1er juin 2026 au 30 juin 2027 : treize mois. 5 000 × 0,20 % × 13 = 130 €.
+> **Majoration.** 5 000 × 40 % = 2 000 €.
+> **Total.** 7 130 € avec majoration, 5 130 € sans.
+> **À noter.** La provision reprise en 2026 ou plus tard donnera un produit à déduire : l’impôt de 2025 est surtout un décalage.
+
+?! **5.** Quelles sont les étapes possibles, avec leurs délais ?
+> **Réponse** à la proposition dans les 30 jours, avec 30 jours de plus sur demande faite dans ce délai.
+> **Supérieur hiérarchique**, puis interlocuteur départemental. La commission des impôts peut donner un avis sur les faits.
+> **Après la mise en recouvrement** : réclamation préalable, avec demande de sursis de paiement si la société ne veut pas payer tout de suite.
+> **Tribunal administratif** dans les deux mois d’un refus, ou après six mois de silence.
+
+## Dossier 2 : la TVA de mai 2027 (6 points)
+
+| N° | Opérations de mai, hors taxes sauf indication | Montant |
+| 1 | Conserves livrées à des épiceries françaises, payables en juin | 120 000 |
+| 2 | Visites guidées de l’usine, encaissées, taux de 20 % | 3 000 |
+| 3 | Conserves expédiées à un distributeur de Lisbonne, numéro valable | 30 000 |
+| 4 | Conserves vendues en ligne à des particuliers belges ; la limite de 10 000 € par an est dépassée | 9 000 |
+| 5 | Conserves exportées à Montréal | 14 000 |
+| 6 | Sardines achetées à un armateur espagnol, taux de 5,5 % | 40 000 |
+| 7 | Boîtes en métal livrées par un fournisseur français | 25 000 |
+| 8 | Réparation d’une machine à Douarnenez par une société allemande | 6 000 |
+| 9 | Électricité, facture de mai, payée en juin | 3 500 |
+| 10 | Transporteur, facture de mai avec mention « option pour les débits », non payée | 2 000 |
+| 11 | Voiture de tourisme pour la commerciale | 24 000 |
+| 12 | Essence de cette voiture, TVA indiquée sur les factures | 100 |
+| 13 | Fourgon neuf | 30 000 |
+| 14 | Quarante coffrets offerts à des clients, 60 € taxes comprises chacun, taux de 20 % | 2 400 |
+
+Un crédit de TVA de 1 200 € restait en avril.
+
+?! **6.** Calculez la TVA collectée, en justifiant chaque ligne.
+> **1.** Livraison de biens en France : exigible à la livraison, même impayée. 120 000 × 5,5 % = 6 600 €.
+> **2.** Service encaissé : 3 000 × 20 % = 600 €.
+> **3.** Livraison intracommunautaire à un professionnel identifié : exonérée, avec preuve du transport et état récapitulatif.
+> **4.** Vente à distance au-dessus de 10 000 € : TVA belge, déclarée par le guichet unique. Rien sur la déclaration française du mois.
+> **5.** Exportation : exonérée, avec la preuve de sortie.
+> **6.** Acquisition intracommunautaire : 40 000 × 5,5 % = 2 200 €.
+> **8.** Service entre professionnels : lieu du client, donc la France. Autoliquidation : 6 000 × 20 % = 1 200 €.
+> **Total.** 10 600 €.
+
+?! **7.** Calculez la TVA déductible, puis concluez.
+> **6.** 2 200 €. **8.** 1 200 €. **7.** Boîtes livrées : 5 000 €.
+> **9.** Service non payé, fournisseur sans option : rien ce mois-ci.
+> **10.** Option pour les débits chez le fournisseur : la facture suffit. 400 €.
+> **11.** Voiture de tourisme : exclue. **12.** Essence : 80 % de 100 = 80 €.
+> **13.** Fourgon, véhicule utilitaire : 6 000 €.
+> **14.** Cadeaux de 60 €, sous la limite de 73 € par personne et par an : 40 × 10 = 400 €.
+> **Total du mois.** 15 280 €. Avec le crédit d’avril : 16 480 €.
+> **Conclusion.** 10 600 − 16 480 = − 5 880 €. La société a un crédit de 5 880 €, qu’elle peut reporter ou se faire rembourser, puisqu’il dépasse 760 €.
+
+?! **8.** Une stagiaire propose d’ajouter la TVA de la voiture, « parce que la commerciale ne l’utilise que pour travailler ». Répondez-lui en trois phrases.
+> L’exclusion vise le **type** de véhicule, une voiture conçue pour transporter des personnes, et non son usage. Même utilisée tous les jours pour visiter des clients, elle ne donne droit à aucune déduction. Des exceptions existent pour les taxis, les auto-écoles, les loueurs et les vendeurs de voitures, mais pas pour une conserverie.
+
+## Dossier 3 : le résultat fiscal de 2026 (6 points)
+
+Le bénéfice comptable est de **140 000 €**. Les acomptes d’impôt versés en 2026 s’élèvent à 28 000 €, somme égale à l’impôt de 2025.
+
+| N° | Informations |
+| 1 | Impôt sur les sociétés noté en charge : 40 000 € |
+| 2 | Rémunération de Maëlle, présidente : 72 000 €, normale |
+| 3 | Intérêts versés à une associée : 4 800 € pour 80 000 € prêtés toute l’année. Taux maximum de l’énoncé : 4,50 % |
+| 4 | Voiture de 30 300 €, 125 g, achetée le 1er avril, amortie sur cinq ans |
+| 5 | Taxes annuelles sur les voitures : 900 € |
+| 6 | Provision pour les futurs départs à la retraite : 7 000 € |
+| 7 | Amende d’hygiène : 1 500 € |
+| 8 | Don aux sauveteurs en mer, association reconnue : 5 000 € |
+| 9 | Dividendes de la Fumerie du Cap, 30 % du capital depuis cinq ans : 20 000 € |
+| 10 | Gain sur des titres de participation gardés trois ans : 25 000 € |
+| 11 | Gain sur la vente d’une vieille sertisseuse : 8 000 € |
+| 12 | Parts d’un fonds, valeur de 52 000 € fin 2025 et de 51 200 € fin 2026 ; aucune écriture |
+| 13 | Abandon d’une facture de 3 000 € d’une crêperie cliente, pour l’aider à rouvrir |
+
+?! **9.** Déterminez le résultat fiscal. Justifiez aussi les lignes sans correction.
+> **1.** Impôt sur les sociétés non déductible : + 40 000.
+> **2.** Travail réel, montant normal : déductible, aucune correction.
+> **3.** Capital versé. Limite : 80 000 × 4,50 % = 3 600 €. + 1 200.
+> **4.** (30 300 − 18 300) ÷ 5 × 9/12 : + 1 800.
+> **5.** Taxes sur les voitures, refusées aux sociétés : + 900.
+> **6.** Provision pour retraites, interdite par la loi : + 7 000.
+> **7.** Sanction : + 1 500.
+> **8.** Mécénat : + 5 000, puis une réduction.
+> **9.** Mère-fille : − 19 000.
+> **10.** Titres de participation, plus de deux ans : − 25 000, + 3 000.
+> **11.** Machine dans une société : taux normal, aucune correction.
+> **12.** Baisse de valeur du fonds : − 800.
+> **13.** Aide commerciale à un client : déductible, aucune correction.
+> **Total.** 140 000 + 60 400 − 44 800 = **155 600 €**.
+
+?! **10.** Calculez l’impôt, le solde et sa date, puis les acomptes de mars et de juin 2027.
+> **Conditions du taux réduit.** Chiffre d’affaires sous 10 000 000 €, capital versé, associées personnes physiques : réunies.
+> **Impôt.** 42 500 × 15 % = 6 375 €. 113 100 × 25 % = 28 275 €. Total : 34 650 €.
+> **Don.** Limite : 20 000 €, supérieure à 0,5 % du chiffre d’affaires. 5 000 × 60 % = 3 000 €. Impôt net : 31 650 €.
+> **Solde.** 31 650 − 28 000 = **3 650 €**, au plus tard le 15 mai 2027.
+> **Mars 2027.** 28 000 ÷ 4 = 7 000 €. **Juin 2027.** 34 650 ÷ 2 − 7 000 = 10 325 €.
+
+## Dossier 4 : la question de Maëlle (3 points)
+
+Maëlle voudrait recevoir plus d’argent. La société peut y consacrer **40 000 €** avant impôt, au taux marginal de 25 %. Maëlle est dans la tranche à 30 %. Hypothèses : 40 000 € de coût salarial donnent 28 000 € brut, 22 000 € nets versés et 23 000 € nets imposables.
+
+?! **11.** Comparez un complément de salaire et un dividende, au forfait puis au barème. Concluez dans une note de dix lignes.
+> **Salaire.** Impôt : 23 000 × 90 % × 30 % = 6 210 €. Il reste 22 000 − 6 210 = 15 790 €.
+> **Dividende.** Après l’impôt sur les sociétés : 30 000 €. Au forfait : 30 000 × 31,4 % = 9 420 €. Il reste 20 580 €.
+> **Dividende au barème.** Prélèvements sociaux : 5 580 €. Base : 18 000 − 2 040 = 15 960 €. Impôt : 4 788 €. Il reste 19 632 €.
+> **Note.** Objet : complément de revenu. Le salaire est déductible, mais supporte des cotisations. Le dividende est versé après l’impôt, sans cotisations en SAS. Pour 40 000 €, le dividende au forfait laisse 20 580 €, contre 15 790 € pour le salaire. Au barème, il laisserait 948 € de moins. Je vous recommande donc un dividende, taxé au forfait. Deux réserves : il n’ouvre aucun droit à la retraite, et vos sœurs recevront leur part, puisque le dividende se partage selon le capital. Pour verser 30 000 € à vous seule, il faudrait en distribuer bien davantage.
+
+## Votre note
+
+| Dossier | Points | Le point qui distingue |
+| Contrôle | 5 | L’intention, à prouver pour les 40 % |
+| TVA | 6 | L’option du transporteur, l’essence, les cadeaux |
+| Résultat et impôt | 6 | Les lignes sans correction, expliquées |
+| Conseil | 3 | Les sœurs, oubliées par presque tout le monde |
+
+!retenir Entre 8 et 12, il manque des phrases. Entre 12 et 16, il manque des réserves. Au-dessus, on a pensé aux sœurs.
+
+# Second sujet : Papier Plume | 5
+
+Un sujet de nature opposée : pas de SAS, pas d’impôt sur les sociétés. Une société de personnes, une activité mixte, deux familles. Attendez quelques jours après le premier, puis installez-vous pour trois heures.
+
+!scene [Le contexte] À Angoulême, **Papier Plume** est une société en nom collectif. Elle vend du papier et des carnets, taxés à 20 %. Elle donne aussi des formations professionnelles à l’écriture, exonérées de TVA. Colette possède 60 % des parts, Idris 40 %. Ils y travaillent tous les deux. Le capital est entièrement versé. L’exercice est l’année 2026. Aucune option pour l’impôt sur les sociétés n’a été faite.
+
+## Dossier 1 : la TVA d’une activité mixte (5 points)
+
+| Recettes de 2026, hors taxes | Montant |
+| Ventes de papier en France | 240 000 |
+| Ventes de papier au Canada | 20 000 |
+| Formations exonérées | 140 000 |
+
+Pendant l’année, la société a utilisé un coefficient de taxation **provisoire** de 0,60 pour les dépenses communes. Le coefficient d’assujettissement est de 1.
+
+| N° | Dépenses et biens | TVA |
+| 1 | Papier acheté pour la revente, 2026 | 8 000 |
+| 2 | Pupitres utilisés seulement pour les formations, 2026 | 1 500 |
+| 3 | Copieur commun, acheté en 2026 | 4 000 |
+| 4 | Loyers du local commun, 2026, taxés sur option du propriétaire | 3 000 |
+| 5 | Presse commune achetée en 2023, coefficient de référence de 0,50 | 10 000 |
+| 6 | Mobilier commun acheté en 2024, coefficient de référence de 0,55, revendu 6 000 € hors taxes en 2026 | 5 000 |
+
+?! **1.** Calculez le coefficient de taxation définitif de 2026.
+> **Règle.** Opérations qui donnent droit à déduction, exportations comprises, divisées par toutes les opérations du champ.
+> **Calcul.** (240 000 + 20 000) ÷ 400 000 = **0,65**.
+
+?! **2.** Quelle TVA est récupérable sur les lignes 1 à 4 ? Quelle correction faut-il faire pour 2026 ?
+> **1.** Usage entièrement taxé : 8 000 €. **2.** Usage exonéré : 0 €.
+> **3.** Copieur : 4 000 × 0,65 = 2 600 €. Déjà récupéré : 4 000 × 0,60 = 2 400 €. À ajouter : 200 €.
+> **4.** Loyers : 3 000 × 0,65 = 1 950 €. Déjà récupéré : 1 800 €. À ajouter : 150 €.
+> **Total à récupérer en plus :** 350 €.
+
+?! **3.** Faut-il corriger la TVA de la presse ?
+> **Règle.** Pendant cinq ans, on compare le coefficient de l’année avec la référence. On corrige si l’écart dépasse 0,10.
+> **Application.** 0,65 − 0,50 = 0,15. L’année 2026 est la quatrième : la presse est encore surveillée.
+> **Calcul.** 10 000 × 0,15 ÷ 5 = **300 €** à récupérer.
+
+?! **4.** Quelles sont les conséquences de la vente du mobilier ?
+> **Vente taxée.** Une partie de la TVA avait été récupérée. 6 000 × 20 % = 1 200 € à collecter.
+> **TVA perdue au départ.** 5 000 × 45 % = 2 250 €.
+> **Années restantes.** 2024, 2025 et 2026 sont utilisées : il en reste deux.
+> **Récupération complémentaire.** 2 250 × 2 ÷ 5 = **900 €**, sous la limite de 1 200 €.
+
+## Dossier 2 : le bénéfice et son partage (6 points)
+
+Le résultat comptable est un bénéfice de **84 000 €**.
+
+| N° | Informations |
+| 1 | Rémunérations notées en charges : Colette 24 000 €, Idris 18 000 € |
+| 2 | Intérêts versés à Idris : 1 200 € pour 20 000 € prêtés toute l’année. Taux maximum de l’énoncé : 4,50 % |
+| 3 | Taxes annuelles sur la voiture : 300 € |
+| 4 | Dépréciation de 1 800 €, égale à 2 % de toutes les créances |
+| 5 | Don à une association d’intérêt général : 800 € |
+| 6 | Dividendes de titres inscrits au bilan : 1 000 € |
+| 7 | Vente d’une machine 34 000 €. Prix d’achat en 2021 : 30 000 €. Amortissements : 21 000 € |
+
+Les associés veulent l’étalement le plus long possible pour le gain à court terme.
+
+?! **5.** Analysez la vente de la machine.
+> **Gain.** Valeur nette : 9 000 €. 34 000 − 9 000 = 25 000 €.
+> **Tri.** Bien gardé plus de deux ans, société à l’impôt sur le revenu. Court terme, dans la limite des amortissements : 21 000 €. Long terme : 4 000 €.
+> **Étalement.** Le court terme se partage en trois : 7 000 € en 2026, 2027 et 2028. En 2026, on retire 14 000 €.
+> **Long terme.** On retire 4 000 €, partagés et taxés à part.
+
+?! **6.** Déterminez le résultat fiscal de 2026.
+> **1.** Le travail des associés n’est pas une charge : + 42 000.
+> **2.** Limite : 20 000 × 4,50 % = 900 €. + 300.
+> **3.** Impôt sur le revenu : taxes sur les voitures déductibles, aucune correction.
+> **4.** Calcul global, sans examen de chaque client : + 1 800.
+> **5.** Don : + 800, avec une réduction partagée entre les associés.
+> **6.** Dividendes, taxés dans une autre famille : − 1 000.
+> **7.** Étalement : − 14 000. Long terme : − 4 000.
+> **Total.** 84 000 + 44 900 − 19 000 = **109 900 €**.
+
+?! **7.** Partagez ce résultat entre Colette et Idris.
+> **Sommes à attribuer d’abord.** Rémunérations : 42 000 €. Intérêts refusés : 300 €. Reste : 109 900 − 42 300 = 67 600 €.
+> **Colette.** 24 000 + 67 600 × 60 % = 24 000 + 40 560 = **64 560 €**.
+> **Idris.** 18 000 + 300 + 67 600 × 40 % = 18 300 + 27 040 = **45 340 €**.
+> **Contrôle.** 64 560 + 45 340 = 109 900 €.
+> **À part.** Long terme : 2 400 € pour Colette, 1 600 € pour Idris. Dividendes : 600 € et 400 €. Don : 480 € et 320 €.
+
+## Dossier 3 : l’impôt d’Idris (5 points)
+
+Idris est marié avec Salomé, salariée : 32 000 € nets imposables. Ils ont trois enfants : 12 ans, 17 ans, et une étudiante de 20 ans, sans revenu, qui demande son rattachement. Ils louent un appartement vide : 7 200 € de loyers, 1 200 € d’intérêts d’emprunt, 14 000 € de réparations. Ils ont payé 1 200 € d’aide à domicile, qui ouvre droit à un crédit de 50 %. Le prélèvement à la source a déjà pris 1 900 €. Les revenus de l’épargne restent au forfait. Idris a aussi perçu 900 € d’intérêts de la société, à déclarer avec l’épargne.
+
+?! **8.** Calculez le revenu net imposable au barème.
+> **Bénéfice d’Idris.** 45 340 €. **Salaire net.** 32 000 × 90 % = 28 800 €.
+> **Loyers.** 7 200 − 1 200 = 6 000 €. 6 000 − 14 000 = − 8 000 €. La perte vient des réparations, sous 10 700 € : elle réduit le revenu global.
+> **Total.** 45 340 + 28 800 − 8 000 = **66 140 €**.
+
+?! **9.** Calculez l’impôt du barème. Le plafond du quotient joue-t-il ?
+> **Parts.** 2 + 0,5 + 0,5 + 1 = 4.
+> **Quatre parts.** 16 535 × 11 % − 1 304,05 = 514,80 €. × 4 = **2 059,20 €**.
+> **Deux parts.** 33 070 × 30 % − 7 047,75 = 2 873,25 €. × 2 = 5 746,50 €.
+> **Avantage.** 3 687,30 €, sous 4 × 1 847 = 7 388 €. Le plafond ne joue pas.
+
+?! **10.** Terminez : impôt total, prélèvements sociaux, somme à payer ou à recevoir.
+> **Long terme.** 1 600 × 12,8 % = 204,80 €.
+> **Épargne.** Dividendes 400 € et intérêts 900 € : 1 300 × 12,8 % = 166,40 €.
+> **Impôt avant avantages.** 2 059,20 + 204,80 + 166,40 = 2 430,40 €.
+> **Don.** Part d’Idris : 320 × 60 % = 192 €. **Aide à domicile.** 600 €.
+> **Impôt net.** 2 430,40 − 192 − 600 = 1 638,40 €.
+> **Résultat.** 1 638 − 1 900 = − 262 €. Le foyer est remboursé de 262 € environ, avant de tenir compte de ce que la société a déjà gardé sur l’épargne.
+> **Prélèvements sociaux.** Long terme : 1 600 × 17,2 % = 275,20 €. Épargne : 1 300 × 18,6 % = 241,80 €. Loyers : rien, le résultat est négatif.
+
+## Dossier 4 : les murs de Colette et l’avenir (4 points)
+
+Colette est veuve, sans enfant à charge. Au 1er janvier 2027, elle possède : sa résidence principale, 950 000 € ; le local où travaille Papier Plume, 350 000 € ; un appartement loué, 420 000 €, avec un emprunt restant de 100 000 € ; un terrain, 480 000 € ; 200 000 € sur un livret. Elle doit 5 000 € de taxes foncières sur ses biens taxables.
+
+?! **11.** Calculez son impôt sur la fortune immobilière.
+> **Résidence.** 950 000 × 70 % = 665 000 €.
+> **Local.** Utilisé pour son activité principale : exonéré.
+> **Appartement et terrain.** 420 000 + 480 000 = 900 000 €. **Livret.** Hors du champ.
+> **Dettes.** 105 000 €.
+> **Net.** 665 000 + 900 000 − 105 000 = 1 460 000 €, au-dessus du seuil.
+> **Impôt.** 500 000 × 0,50 % + 160 000 × 0,70 % = 2 500 + 1 120 = **3 620 €**.
+
+?! **12.** Colette et Idris veulent garder 25 000 € par an dans la société pour ouvrir une seconde boutique. Un ami conseille l’impôt sur les sociétés. Colette est dans la tranche à 30 %, Idris à 11 %. Rédigez une réponse de quinze lignes.
+> **Objet.** Option de Papier Plume pour l’impôt sur les sociétés.
+> **Règle.** Aujourd’hui, chaque associé paie l’impôt sur sa part, même si l’argent reste dans la société. Avec l’option, la société paierait 15 % jusqu’à 42 500 € de bénéfice, puis 25 %. Les rémunérations seraient déductibles, puis taxées chez les associés après un abattement de 10 %.
+> **Application.** Sur 25 000 € gardés, l’impôt actuel est de 15 000 × 30 % = 4 500 € pour Colette et de 10 000 × 11 % = 1 100 € pour Idris, soit 5 600 €. Avec l’option : 25 000 × 15 % = 3 750 €. Gain : 1 850 € par an.
+> **Analyse.** Le gain profite à Colette seule. Idris paierait plus : 15 % au lieu de 11 %. Quand l’argent sortira, il sera taxé une seconde fois, à 31,4 %. Les pertes de la nouvelle boutique resteraient dans la société, alors qu’elles réduiraient aujourd’hui les revenus des deux familles. Enfin, l’option devient définitive après quelques années.
+> **Conseil.** Ne pas opter maintenant. Ouvrir la boutique, dont les débuts seront peut-être en perte, puis refaire le calcul quand les bénéfices gardés dépasseront nettement 25 000 €.
+> **Réserve.** Les cotisations sociales n’ont pas été chiffrées. Elles changent aussi avec l’option.
+
+## Votre note
+
+| Dossier | Points | Le point qui distingue |
+| TVA mixte | 5 | L’exportation, au numérateur |
+| Bénéfice et partage | 6 | Les taxes de la voiture, déductibles ici |
+| Impôt d’Idris | 5 | La perte des loyers et les quatre parts |
+| Patrimoine et conseil | 4 | Un avis nuancé, avec Idris |
+
+!retenir Deux sujets, deux mondes. Si vous avez écrit en haut du brouillon « impôt sur le revenu », la moitié des pièges ont disparu tout seuls.
+
+# La fiche de la veille | 5
+
+Il est dix-neuf heures. Demain, l’épreuve. Vous n’apprendrez plus rien de neuf ce soir, et ce n’est pas grave. Une seule lecture de cette fiche, lentement. Puis un vrai repas, un sac prêt, et le lit.
+
+## Les nombres à garder en tête
 
 | Repère | Valeur |
 | Taux de TVA | 20, 10, 5,5 et 2,1 % |
 | Ventes à distance dans l’Union | 10 000 € par an |
+| Cadeaux, TVA récupérable | 73 € par personne et par an |
 | Essence d’une voiture de tourisme | 80 % de la TVA |
-| Taux de l’impôt sur les sociétés | 15 % jusqu’à 42 500 €, puis 25 % |
-| Impôt sur la première tranche | 6 375 € |
-| Régime mère-fille | 5 % de détention, 5 % taxés |
-| Forfait sur les dividendes | 31,4 %, dont 12,8 % d’impôt |
-| Long terme à l’impôt sur le revenu | Deux ans, 12,8 % |
-| Seuil de la fortune immobilière | 1 300 000 € |
+| Surveillance de la TVA | 5 ans pour un meuble, 20 ans pour un immeuble |
+| Écart qui déclenche une correction | Plus de 0,10 |
+| Impôt sur les sociétés | 15 % jusqu’à 42 500 €, soit 6 375 €, puis 25 % |
+| Mère-fille | 5 % du capital, deux ans, 5 % taxés |
+| Titres de participation | 0 %, avec 12 % réintégrés |
+| Long terme à l’impôt sur le revenu | Deux ans, 12,8 % + 17,2 % = 30 % |
+| Forfait sur l’épargne | 12,8 % + 18,6 % = 31,4 % |
+| Loyers et immeubles | Prélèvements sociaux de 17,2 % |
+| Perte d’un foyer | Six ans |
+| Perte d’une société | Sans limite en avant, un exercice en arrière |
+| Déficit foncier sur le revenu global | 10 700 € |
+| Vente d’un logement | 19 % + 17,2 %, exonération à 22 et 30 ans |
+| Fortune immobilière | Seuil 1 300 000 €, barème dès 800 000 € |
 | Intérêt de retard | 0,20 % par mois |
+| Reprise de l’administration | Trois ans |
+| Réponse à une proposition | 30 jours, et 30 de plus sur demande |
 
-Le barème de l’impôt sur le revenu, les plafonds des voitures et les taux d’intérêt maximaux sont en général **donnés dans le sujet**. Inutile de les apprendre au centime.
+Le barème de l’impôt sur le revenu, le plafond des voitures et le taux des comptes courants sont en général donnés dans le sujet. Inutile de les apprendre au centime.
 
-## Dix pièges qui reviennent
+## Les phrases à savoir écrire
 
-1. Oublier l’acompte sur un bien dans la TVA du mois.
-2. Compter la TVA d’un service facturé, mais non payé.
-3. Récupérer la TVA d’un hôtel ou d’une voiture de tourisme.
-4. Oublier de **déclarer** la TVA d’un achat dans l’Union.
-5. Oublier de réintégrer l’impôt sur les sociétés lui-même.
-6. Laisser en déduction une provision refusée.
-7. Déduire 100 % d’un dividende de filiale au lieu de 95 %.
-8. Taxer à long terme la part qui correspond aux amortissements.
-9. Sauter le plafond du quotient familial.
-10. Écrire un chiffre sans une phrase.
+- **TVA sur un bien** : « La taxe est exigible à la livraison, ou à l’encaissement d’un acompte. »
+- **TVA sur un service** : « La taxe est exigible à l’encaissement, sauf option pour les débits. »
+- **Une provision** : « La perte est précise, probable, et son origine existe à la clôture. »
+- **Une charge** : « La dépense est engagée dans l’intérêt de l’entreprise et n’est exclue par aucun texte. »
+- **Une ligne neutre** : « Ce produit est imposable et déjà enregistré : aucune correction. »
+- **Un conseil** : « Je vous recommande…, sous réserve de… »
 
-## Une semaine, sept rendez-vous
+## Quinze pièges qui reviennent
 
-| Jour | Travail |
-| Lundi | TVA : champ, dates, frontières |
-| Mardi | TVA : récupération et déclaration |
-| Mercredi | Résultat fiscal, sans aide |
-| Jeudi | Impôt sur les sociétés, acomptes, déficits |
-| Vendredi | Impôt sur le revenu et patrimoine |
-| Samedi | Un sujet entier, en trois heures |
-| Dimanche | Relire ses erreurs, puis marcher |
+1. Traiter une SAS comme un entrepreneur individuel, ou l’inverse.
+2. Oublier l’acompte sur un bien dans la TVA du mois.
+3. Compter la TVA d’un service facturé, mais non payé.
+4. Récupérer la TVA d’un hôtel pour le personnel ou d’une voiture de tourisme.
+5. Oublier de **collecter** la TVA d’un achat dans l’Union.
+6. Comparer un coefficient avec celui de l’année d’avant, au lieu de la référence.
+7. Oublier de réintégrer l’impôt sur les sociétés lui-même.
+8. Oublier la règle des douze mois : une voiture achetée en juillet, c’est six mois.
+9. Retirer 100 % d’un dividende de filiale au lieu de 95 %.
+10. Mettre au long terme la part du gain qui correspond aux amortissements.
+11. Traiter une machine vendue par une société au long terme.
+12. Lire la tranche sur le revenu du couple, sans diviser par les parts.
+13. Sauter le plafond du quotient familial.
+14. Appliquer l’abattement de 40 % aux prélèvements sociaux d’un dividende.
+15. Écrire un nombre sans une phrase.
 
-## Le jour même
+## Trois tableaux à refaire de mémoire
 
-- Lisez tout le sujet une fois, sans stylo.
-- Répartissez le temps selon les points.
+**L’ordre d’une TVA mensuelle**
+
+%flux Du mois à la déclaration : Ventes en France > Achats dans l’Union et services étrangers > Total collecté > TVA récupérable > Crédit d’avant > À payer ou crédit
+
+**L’ordre d’un résultat fiscal**
+
+%flux Du résultat comptable à l’impôt : Bénéfice comptable > Charges refusées, en plus > Produits exonérés, en moins > Résultat fiscal > Impôt > Réductions et crédits > Acomptes
+
+**L’ordre d’un impôt sur le revenu**
+
+%flux Du salaire à l’avis : Revenus nets par famille > Charges retirées > Quotient et barème > Plafond > Réductions, puis crédits > Déjà payé
+
+## Demain matin
+
+- Convocation, pièce d’identité, deux stylos, une règle, une montre simple, de l’eau.
+- Pas de calculatrice, sauf si votre convocation dit autre chose.
+- Lisez tout le sujet, sans stylo.
+- Écrivez en haut du brouillon la **forme** de chaque entreprise.
 - Commencez par le dossier que vous aimez. La confiance fait gagner du temps.
-- Gardez dix minutes pour relire les signes plus et moins. C’est là que se cachent les points perdus.
+- Gardez quinze minutes pour relire les signes plus et moins. C’est là que se cachent les points perdus.
 
 ? Il reste vingt minutes et deux questions. L’une est un calcul long à 2 points, l’autre une note à 4 points. Que faire ?
 + La note, avec un plan simple et une vraie conclusion
@@ -19362,9 +24040,7 @@ Le barème de l’impôt sur le revenu, les plafonds des voitures et les taux d�
 ~ Un peu des deux, sans finir
 > Quatre points pour vingt minutes. Même une note courte, avec une règle, une application et un conseil, rapporte plus.
 
-!exemple [La phrase qui sauve] Vous ne connaissez pas le taux ? Écrivez : « Je retiens l’hypothèse d’un taux de 25 %. » Puis finissez le calcul. Le correcteur suit votre raisonnement, et vos points avec lui.
-
-!retenir La fiscalité récompense les gens calmes : une question après l’autre, une règle, un calcul, une phrase.`,"dcg-ue-9-comptabilite":`# Une entreprise racontée en chiffres | 1
+!retenir La fiscalité récompense les gens calmes : une question après l’autre, une règle, un calcul, une phrase. Bonne nuit, et bonne chance.`,"dcg-ue-9-comptabilite":`# Une entreprise racontée en chiffres | 1
 
 En 1494, à Venise, un moine mathématicien nommé Luca Pacioli décrit dans un livre la méthode des marchands de la ville : écrire chaque affaire deux fois, une fois à gauche, une fois à droite. Cinq siècles plus tard, les logiciels ont remplacé la plume. La méthode, elle, n’a pas bougé.
 
