@@ -5590,7 +5590,7 @@ Pour un dommage corporel, les juges et les assureurs suivent une liste de postes
 
 # Prouver | 5
 
-« Je lui ai prêté 2 000 € devant toute la famille ! » Mme Klein est sûre d’elle. Inès demande : « Vous avez un écrit ? » Silence. Avoir un droit sans pouvoir le prouver, c’est presque ne pas l’avoir. Les juristes latins le disaient déjà : *idem est non esse et non probari*.
+« Je lui ai prêté 2 000 € devant toute la famille ! » Mme Klein est sûre d’elle. Inès demande : « Vous avez un écrit ? » Silence. Avoir un droit sans pouvoir le prouver, c’est presque ne pas l’avoir. Les juristes latins le disaient déjà : « idem est non esse et non probari ».
 
 ## Qui doit prouver ?
 
@@ -10784,7 +10784,7 @@ Kerdoran a besoin d’un million. Au lieu d’une seule banque, il s’adresse �
 
 La différence entre les deux derniers est la **prime de remboursement** : 1 010 − 985 = 25 € par obligation, 25 000 € en tout. C’est un intérêt déguisé, payé à la fin.
 
-L’emprunt démarre le 1er avril N. Il dure quatre ans et se rembourse **en une seule fois**, à la fin. On dit *in fine*. Frais de la banque : 12 000 €.
+L’emprunt démarre le 1er avril N. Il dure quatre ans et se rembourse **en une seule fois**, à la fin. On dit « in fine ». Frais de la banque : 12 000 €.
 
 ## L’émission
 
@@ -11705,7 +11705,7 @@ Une perte fiscale n’est pas inutile. Elle peut voyager dans deux directions.
 
 ## Le retour en arrière, en chiffres
 
-En N+1, Kerdoran perd 200 000 € fiscalement. En N, il avait été imposé sur 572 000 €, dont une bonne partie n’a pas été distribuée. Il choisit le report **en arrière**, que l’on appelle aussi *carry-back*.
+En N+1, Kerdoran perd 200 000 € fiscalement. En N, il avait été imposé sur 572 000 €, dont une bonne partie n’a pas été distribuée. Il choisit le report **en arrière**, que l’on appelle aussi « carry-back ».
 
 200 000 × 25 % = **50 000 €** : l’impôt payé en trop sur N, si l’on efface 200 000 € de bénéfice.
 
