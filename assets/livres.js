@@ -103323,7 +103323,12810 @@ Rappel    : 0.83
 
 !scene À 6 h 45, Séraphin attend devant le dépôt. Moteur chaud, portes ouvertes, trois minutes d’avance. Tout le monde le remarque. Personne ne dit rien. « Vous montez ? » demande-t-il. « Je connais la route. »
 
-!retenir Une décision, une référence, un examen honnête, un prix pour chaque erreur, et quelqu’un à qui l’expliquer. Le reste se cherche dans la documentation. Bonne route.`,"ia-comprendre-l-ia-et-le-big-data":`# La question qui a tout commencé | 1
+!retenir Une décision, une référence, un examen honnête, un prix pour chaque erreur, et quelqu’un à qui l’expliquer. Le reste se cherche dans la documentation. Bonne route.`,"ia-cloud-big-data-et-mise-en-production":`# Georgette ne répond plus | 1
+
+À Bettembourg, chez Pigeonnier Express, on livre des colis dans tout le Luxembourg. Le 17 décembre 2025, à 10 h 40, plus personne ne sait où sont les colis. L’écran de suivi est noir. Le téléphone sonne. Lucien court vers son bureau, regarde dessous, et trouve l’aspirateur branché à la place du serveur. Le serveur s’appelle Georgette. Georgette n’a rien dit. Elle ne pouvait pas.
+
+%base
+# python
+%fichier communes.csv
+commune;km;tournee
+Bettembourg;2;Sud
+Dudelange;7;Sud
+Esch-sur-Alzette;15;Sud
+Differdange;24;Sud
+Luxembourg;14;Centre
+Mondorf-les-Bains;20;Est
+Remich;28;Est
+Grevenmacher;42;Est
+Echternach;48;Est
+Mersch;32;Nord
+Ettelbruck;45;Nord
+Diekirch;48;Nord
+Wiltz;68;Nord
+Clervaux;76;Nord
+%fichier modele.py
+"""Le modèle de Perrine : combien d'heures avant la livraison ?"""
+
+VERSION = "delai-2.3"
+
+def prevoir(km, poids, express=False, charge=1.0):
+    heures = 7 + 0.16 * km + 0.4 * poids + 9 * (charge - 1)
+    if express:
+        heures -= 4
+    return round(max(2.0, heures), 1)
+%prepare
+import random, datetime, csv, json, math
+h = random.Random(12)
+villes = [l.split(";") for l in open("communes.csv", encoding="utf-8").read().split("\\n")[1:] if l]
+poidsv = [6, 9, 14, 8, 26, 3, 3, 4, 4, 5, 5, 4, 5, 4]
+j0 = datetime.date(2025, 12, 1)
+def charge(d):
+    c = {12: 1.0, 11: 1.15}.get(d.month, .8)
+    if d.month == 12: c = 1.0 + 1.3 * math.exp(-((d.day - 17) / 6) ** 2)
+    return c * {5: .55, 6: 0}.get(d.weekday(), 1)
+n = 0
+with open("colis.csv", "w", encoding="utf-8") as f:
+    f.write("numero;date;heure;commune;km;poids;type;delai;retard\\n")
+    for k in range(365):
+        d = j0 + datetime.timedelta(days=k); c = charge(d)
+        for _ in range(int(round(38 * c + h.gauss(0, 2.5) * (c > 0)))):
+            n += 1; v = h.choices(villes, poidsv)[0]
+            p = round(min(30, h.lognormvariate(.7, .8)), 1); e = h.random() < .18
+            t = max(1.5, 7 + .16 * int(v[1]) + .4 * p - 4 * e + 9 * (c - .8) + h.gauss(0, 2.2))
+            f.write(f"CP{n:05d};{d};{h.randint(7, 17):02d}:{h.randint(0, 59):02d};{v[0]};{v[1]};{p};{'express' if e else 'normal'};{t:.1f};{int(t > (12 if e else 24))}\\n")
+%fin
+
+## La maison Pigeonnier
+
+Pigeonnier Express existe depuis 1987. Le fondateur élevait des pigeons voyageurs. Il a gardé le nom, puis il a acheté des camionnettes.
+
+| Personne | Rôle | Ce qui l’inquiète |
+| Gervaise | Directrice | Le 17 décembre |
+| Perrine | Analyste, auteure du modèle | Que son modèle reste dans un tiroir |
+| Lucien | Informatique, à lui tout seul | Partir en vacances |
+| Omer | Chef de quai | Les écrans qui parlent en « erreur 502 » |
+| Mme Pesch | Comptable | Les factures sans plafond |
+
+Il y a aussi Turbo, un vieux pigeon de course à la retraite. Il vit au-dessus du quai. Omer affirme qu’il est plus rapide que le suivi des colis. Ce mois-là, c’était vrai.
+
+## Le modèle de Perrine
+
+Perrine a construit un modèle. On lui donne la distance, le poids, le type d’envoi et la charge du jour. Il répond : « livré dans quinze heures ».
+
+\`\`\`python
+from modele import prevoir, VERSION
+
+print("Ettelbruck, 2 kg :", prevoir(45, 2), "heures")
+print("Clervaux, 5 kg, express :",
+      prevoir(76, 5, express=True), "heures")
+print("Ettelbruck, le 17 décembre :",
+      prevoir(45, 2, charge=2.3), "heures")
+print("Modèle", VERSION)
+\`\`\`
+
+\`\`\`resultat
+Ettelbruck, 2 kg : 15.0 heures
+Clervaux, 5 kg, express : 17.2 heures
+Ettelbruck, le 17 décembre : 26.7 heures
+Modèle delai-2.3
+\`\`\`
+
+Le modèle est bon. Il est même très bon. Mais il vit dans l’ordinateur portable de Perrine. Pour l’utiliser, un client doit appeler Perrine, qui ouvre son carnet, tape trois nombres et rappelle. Ce n’est pas un service. C’est une amie.
+
+## De la démonstration au service
+
+| Question | Démonstration | Service |
+| Qui l’utilise ? | Son auteur | Des inconnus, à toute heure |
+| Si une donnée manque ? | On corrige à la main | Il refuse poliment |
+| S’il tombe ? | On relance | Il prévient, et quelqu’un sait quoi faire |
+| Si une version est mauvaise ? | On cherche | On remet la précédente |
+| Combien coûte-t-il ? | On ne sait pas | On le sait avant la fin du mois |
+
+La **mise en production** est le passage de la première colonne à la seconde. C’est tout le sujet de ce manuel. Le modèle, lui, ne représente qu’une petite partie du travail.
+
+## Une année de colis
+
+Perrine a gardé les colis d’une année entière. Vous les retrouverez dans tous les chapitres.
+
+\`\`\`python
+import pandas as pd
+
+colis = pd.read_csv("colis.csv", sep=";")
+colis["mois"] = colis["date"].str[:7]
+bilan = colis.groupby("mois").agg(
+    colis=("numero", "size"),
+    delai=("delai", "mean"),
+    retard=("retard", "mean"))
+bilan["delai"] = bilan["delai"].round(1)
+bilan["retard"] = (100 * bilan["retard"]).round(1)
+print(bilan.to_string())
+\`\`\`
+
+\`\`\`resultat
+         colis  delai  retard
+mois
+2025-12   1368   18.3    29.5
+2026-01    764   11.0     2.6
+2026-02    686   11.2     3.4
+2026-03    714   11.1     3.4
+2026-04    722   10.9     2.2
+2026-05    722   10.9     2.5
+2026-06    734   11.1     4.2
+2026-07    749   11.3     2.9
+2026-08    715   11.0     1.8
+2026-09    711   10.9     3.5
+2026-10    755   11.2     3.4
+2026-11   1028   14.5     8.9
+\`\`\`
+
+Tout se joue en décembre. Il y a presque deux fois plus de colis qu’un mois normal, et le retard explose. C’est aussi le moment où tout le monde regarde le suivi. Un service doit tenir **le jour où l’on en a besoin**, pas en moyenne.
+
+## Pourquoi Georgette est tombée
+
+On pourrait accuser l’aspirateur. Ce serait injuste. Cherchons plutôt ce qui a permis la panne.
+
+%flux Du bouton de l’aspirateur au client en colère : Une seule prise > Une seule machine > Aucune alerte > Une seule personne qui sait la relancer > Quatre heures d’arrêt
+
+Chaque maillon est une décision que personne n’a prise. Il aurait suffi d’en changer un seul. Une deuxième machine. Une alerte. Une page qui explique comment relancer.
+
+!attention Une panne a rarement une cause unique. Quand on dit « c’est la faute de l’aspirateur », on achète un aspirateur différent, et on garde les quatre autres problèmes.
+
+## Les cinq parties du voyage
+
+1. **Le cloud.** Louer des machines, comprendre la facture, ne plus dépendre d’une prise.
+2. **Les données en grand.** Que faire quand elles ne tiennent plus dans un tableur, ni dans la mémoire.
+3. **Le programme solide.** Tests, versions, conteneurs, livraison automatique.
+4. **Le modèle en service.** Répondre vite, surveiller, vieillir proprement, survivre aux pannes.
+5. **Décider.** Dessiner, chiffrer, respecter la loi, et s’entraîner sur deux sujets complets.
+
+Vous n’avez pas besoin de louer quoi que ce soit pour suivre. Les programmes marqués « Essayer » tournent dans la page. Les commandes d’outils comme Docker sont montrées et expliquées, mais pas exécutées ici.
+
+= Production : Environnement réel, utilisé par de vrais clients, par opposition aux essais.
+= Service : Programme disponible en permanence, qui répond à d’autres personnes ou à d’autres programmes.
+
+? Quel est le premier signe qu’un modèle n’est pas encore un service ?
+~ Il fait des erreurs
++ Il a besoin de son auteur pour fonctionner
+~ Il est écrit en Python
+~ Il est trop simple
+> Un service peut se tromper parfois. Mais il répond sans que son auteur soit là.
+
+?! Reprenez la chaîne de la panne de Georgette. Pour chaque maillon, proposez une mesure simple. Laquelle choisiriez-vous en premier, avec 200 euros ?
+> Une seule prise : une multiprise fixée au mur et un onduleur, environ 100 euros. Une seule machine : une copie du suivi ailleurs. Aucune alerte : un petit programme extérieur qui vérifie le site chaque minute et envoie un message, souvent gratuit. Une seule personne : une page « Relancer Georgette », lue et essayée par Omer. Quatre heures d’arrêt : la somme de tout le reste.
+> Avec 200 euros, on commence par l’alerte et la page. L’arrêt passe de quatre heures à quelques minutes, sans acheter de machine. L’onduleur vient ensuite.
+
+!scene Gervaise pose l’aspirateur sur la table de réunion. « Voilà notre pirate informatique. » Mme Pesch demande combien a coûté la matinée. Omer répond : « Quatre heures, 80 colis, et une dame qui voulait son sapin. » Turbo roucoule. Personne n’ose le contredire.
+
+!retenir Un modèle qui marche chez son auteur est une démonstration. Un service répond à des inconnus, refuse les mauvaises demandes, prévient quand il tombe et revient en arrière. Les pannes ont plusieurs causes : on renforce les maillons, on n’accuse pas l’aspirateur.
+
+# Louer au lieu d’acheter | 1
+
+« Le cloud, dit Lucien, c’est l’ordinateur de quelqu’un d’autre. » « Alors pourquoi payer quelqu’un d’autre ? » demande Mme Pesch. Bonne question. Pour y répondre, il faut savoir ce que l’on achète vraiment. Ce n’est pas une machine. C’est la possibilité d’en changer.
+
+## Cinq propriétés
+
+L’institut américain des normes, le NIST, a écrit en 2011 une définition que tout le monde utilise encore. Un vrai cloud a cinq propriétés.
+
+| Propriété | En clair | Chez Pigeonnier |
+| En libre-service | On se sert soi-même, sans appeler un vendeur | Lucien crée une machine en deux minutes |
+| Accessible par le réseau | On l’utilise de partout | Le quai, le bureau, la camionnette |
+| Partagée | Les machines servent à plusieurs clients | Le voisin est peut-être une banque |
+| Élastique | On grandit et on rétrécit vite | Cinq machines le 17 décembre, deux en janvier |
+| Mesurée | On paie ce que l’on consomme | Au quart d’heure, au gigaoctet |
+
+Si une propriété manque, on a autre chose. Un serveur loué au mois, avec un formulaire et trois jours d’attente, est un hébergement. C’est parfois très bien. Ce n’est pas un cloud.
+
+= Cloud : Ensemble de machines et de services loués à distance, en libre-service, et payés à l’usage.
+= Élasticité : Capacité à augmenter puis à réduire vite les moyens utilisés.
+
+## Ce que l’élasticité change
+
+Regardons la charge de l’année. Combien de colis par jour, au pire et en moyenne ?
+
+\`\`\`python
+import pandas as pd
+
+colis = pd.read_csv("colis.csv", sep=";")
+par_jour = colis.groupby("date").size()
+print("jours travaillés :", len(par_jour))
+print("moyenne :", round(par_jour.mean()), "colis par jour")
+print("maximum :", par_jour.max(), "le", par_jour.idxmax())
+print("jours au-dessus de 60 colis :", (par_jour > 60).sum())
+\`\`\`
+
+\`\`\`resultat
+jours travaillés : 313
+moyenne : 31 colis par jour
+maximum : 89 le 2025-12-17
+jours au-dessus de 60 colis : 6
+\`\`\`
+
+Un serveur acheté doit être assez grand pour le pire jour. Il dort donc presque toute l’année. C’est comme acheter une salle de bal pour y fêter son anniversaire.
+
+Avec une location, on suit la courbe. Comparons.
+
+\`\`\`python
+par_machine = 20          # colis suivis par jour et par machine
+prix_jour = 3.0           # euros par machine et par jour
+
+besoin = -(-par_jour // par_machine)     # arrondi au-dessus
+fixe = besoin.max() * len(par_jour) * prix_jour
+souple = besoin.sum() * prix_jour
+print("machines le pire jour :", besoin.max())
+print("toujours au maximum :", round(fixe), "euros par an")
+print("en suivant la charge :", round(souple), "euros par an")
+print(f"économie : {1 - souple / fixe:.0%}")
+\`\`\`
+
+\`\`\`resultat
+machines le pire jour : 5
+toujours au maximum : 4695 euros par an
+en suivant la charge : 1887 euros par an
+économie : 60%
+\`\`\`
+
+Les nombres sont inventés, l’idée est réelle. Plus la charge varie, plus l’élasticité rapporte. Si la charge est plate, elle ne rapporte rien.
+
+\`\`\`python
+import matplotlib.pyplot as plt
+
+x = pd.to_datetime(par_jour.index)
+fig, ax = plt.subplots(figsize=(8, 3.6))
+ax.fill_between(x, besoin * par_machine, color="#bfe3f7", step="mid",
+                label="louer en suivant")
+ax.plot(x, par_jour, color="#0b6aa2", lw=1.2, label="colis du jour")
+ax.axhline(besoin.max() * par_machine, color="#e30613", ls="--",
+           label="acheter pour le pire jour")
+ax.set_ylabel("colis par jour")
+ax.legend(frameon=False, loc="upper center", ncol=3)
+ax.set_ylim(0, 125)
+\`\`\`
+
+\`\`\`figure
+ia7/salle_de_bal
+Tout ce qui est entre la ligne rouge et la zone bleue est payé pour rien quand on achète pour le pire jour.
+\`\`\`
+
+## Ce que l’on gagne, ce que l’on donne
+
+%matrice Louer dans le cloud : Avantage immédiat = Commencer en deux minutes, sans achat > Avantage durable = Quelqu’un d’autre change les disques à 3 heures du matin > Risque immédiat = Une facture qui surprend > Risque durable = Dépendre d’un fournisseur et de ses prix
+
+Le marché montre à quel point l’idée a pris. Au troisième trimestre 2026, les entreprises du monde entier ont dépensé 168 milliards de dollars en infrastructure de cloud, soit 55 % de plus qu’un an plus tôt, selon le cabinet Synergy. Trois sociétés américaines en reçoivent plus de la moitié : Amazon environ 26 %, Microsoft 19 %, Google 16 %.
+
+%barres Parts du marché mondial du cloud, 3e trimestre 2026 : Amazon 26 % > Microsoft 19 % > Google 16 % > Tous les autres 39 %
+
+En Europe, d’après Eurostat, 52,7 % des entreprises de dix personnes ou plus payaient des services de cloud en 2025. Elles étaient 18 % en 2014. L’usage le plus courant n’est pas l’intelligence artificielle. C’est le courriel.
+
+## Ce que le cloud ne fait pas
+
+- Il ne range pas vos données à votre place.
+- Il ne corrige pas un programme mal écrit. Il le fait tourner plus cher.
+- Il ne supprime pas les pannes. Il les déplace, et vous donne des outils pour y survivre.
+- Il ne remplace pas Lucien. Il lui évite de ramper sous les bureaux.
+
+? Quelle entreprise profite le plus de l’élasticité ?
+~ Une usine dont la charge est la même jour et nuit
++ Un magasin de costumes très visité en février et en octobre
+~ Un musée qui a dix visiteurs par jour, toute l’année
+~ Une archive que l’on ouvre une fois par an
+> Plus la charge monte et descend, plus il est intéressant de suivre la courbe. Une charge plate peut coûter moins cher en achat.
+
+?! Un site reçoit 100 visiteurs par heure pendant 23 heures, puis 5 000 pendant une heure. Une machine en sert 500 par heure et coûte 0,20 euro de l’heure. Comparez les deux solutions sur un jour.
+> Au maximum, il faut dix machines : 5 000 divisé par 500. Toujours allumées, elles coûtent 10 × 24 × 0,20 = 48 euros par jour.
+> En suivant la charge, il faut une machine pendant 23 heures, soit 4,60 euros, puis dix machines pendant une heure, soit 2 euros. Total : 6,60 euros. La location souple coûte sept fois moins.
+
+!scene Mme Pesch relit ses calculs. « Donc, on paie seulement quand on s’en sert. » « Oui. » « Comme un taxi. » « Oui. » « Et si on oublie de descendre du taxi ? » Lucien rougit. Il a déjà oublié de descendre du taxi. Trois semaines.
+
+!retenir Un cloud se loue en libre-service, par le réseau, sur des machines partagées, de façon élastique et mesurée. Il est imbattable quand la charge varie. Il l’est moins quand elle est plate. Il ne remplace ni l’ordre, ni les tests, ni les personnes.
+
+# Où se trouve le nuage ? | 1
+
+Omer regarde le ciel. « Il est où, notre nuage ? » Lucien montre une carte. Un point à Francfort, un à Paris, un à Bruxelles, un autre à Dublin. Le nuage a une adresse, un toit, des gardiens et une énorme facture d’électricité. Il ressemble à un entrepôt, en moins accueillant.
+
+## Centre, zone, région
+
+Un **centre de données** est un bâtiment plein d’ordinateurs. Il a plusieurs arrivées d’électricité, des batteries, des groupes de secours et beaucoup de froid. Malgré tout cela, un bâtiment peut tomber : incendie, inondation, erreur humaine.
+
+Alors les fournisseurs les groupent.
+
+%pyramide Du bâtiment à la planète : Région : un groupe de zones dans une même partie du monde > Zone : un ou plusieurs bâtiments, avec leur propre électricité > Centre de données : un bâtiment > Machine : un ordinateur dans une armoire
+
+Deux **zones** d’une même région sont assez loin pour ne pas brûler ensemble, et assez proches pour se parler en un ou deux millièmes de seconde. Deux **régions** sont éloignées de centaines de kilomètres.
+
+| Où sont mes copies ? | Je survis à | Je ne survis pas à |
+| Une seule machine | Rien du tout | Un disque cassé |
+| Deux machines, même zone | Un disque ou une machine en panne | Une coupure du bâtiment |
+| Deux zones, même région | Un bâtiment en panne | Une panne de toute la région |
+| Deux régions | Une panne de région | Une erreur copiée partout |
+
+La dernière ligne est importante. Si Lucien efface un fichier par erreur, l’erreur est copiée fidèlement dans les deux régions, en moins d’une seconde. Une copie n’est pas une sauvegarde.
+
+= Région : Ensemble de centres de données d’un fournisseur, dans une même zone géographique.
+= Zone de disponibilité : Un ou plusieurs centres de données d’une région, indépendants des autres pour l’électricité et le réseau.
+
+## La lumière est trop lente
+
+Dans une fibre, la lumière parcourt environ 200 000 kilomètres par seconde. C’est énorme, et ce n’est pas assez. Calculons le meilleur aller-retour possible depuis Bettembourg.
+
+\`\`\`python
+import pandas as pd
+
+vitesse = 200_000                 # km par seconde dans une fibre
+lieux = {"Bruxelles": 200, "Francfort": 230, "Dublin": 960,
+         "Virginie": 6400, "Singapour": 10400}
+
+lignes = []
+for lieu, km in lieux.items():
+    ar = 2 * km / vitesse * 1000
+    lignes.append([lieu, km, round(ar, 1), round(30 * ar / 1000, 2)])
+print(pd.DataFrame(lignes, columns=["lieu", "km", "aller-retour ms",
+      "30 échanges s"]).to_string(index=False))
+\`\`\`
+
+\`\`\`resultat
+     lieu    km  aller-retour ms  30 échanges s
+Bruxelles   200              2.0           0.06
+Francfort   230              2.3           0.07
+   Dublin   960              9.6           0.29
+ Virginie  6400             64.0           1.92
+Singapour 10400            104.0           3.12
+\`\`\`
+
+Ce sont des minimums théoriques. Les câbles font des détours et les appareils ajoutent du temps. Une page qui demande trente échanges avec Singapour prend au moins trois secondes. Aucun achat de machine n’y changera rien. On ne négocie pas avec la lumière.
+
+!retenir Pour des utilisateurs au Luxembourg, on choisit une région proche. On évite aussi les programmes bavards : un seul échange qui rapporte trente réponses vaut mieux que trente échanges.
+
+## Quand une région tombe
+
+Cela arrive, même aux plus grands. L’année 2026 en a donné plusieurs exemples, racontés par les fournisseurs eux-mêmes.
+
+| Date | Où | Ce qui s’est passé |
+| 7 février | Microsoft, ouest des États-Unis | Un transformateur lâche, puis les groupes de secours s’enclenchent mal |
+| 24 avril | Microsoft, est des États-Unis | Douze heures de panne à cause d’un défaut dans une version récente |
+| 7 mai | Amazon, Virginie | Surchauffe d’un bâtiment |
+| 20 octobre | Google, Londres | Coupure de courant et groupes de secours mal réglés |
+
+Deux leçons. La première : l’électricité et le froid restent les points faibles. La seconde : beaucoup de pannes viennent d’un **changement**. Nous y reviendrons quand nous parlerons de livraison.
+
+## Choisir sa région
+
+1. **La loi.** Les données des clients doivent-elles rester en Europe ? Souvent, c’est plus simple si elles y restent.
+2. **La distance.** Où sont les utilisateurs ? À Clervaux, pas en Californie.
+3. **Les services.** Toutes les régions n’offrent pas tout. Les nouveautés arrivent d’abord aux États-Unis.
+4. **Le prix.** Il varie d’une région à l’autre, parfois de 10 à 30 %.
+5. **L’énergie.** L’électricité n’est pas la même à Paris et à Francfort.
+
+!luxembourg Le pays possède ses propres centres de données de haut niveau, notamment ceux de LuxConnect, à Bettembourg et à Bissen. On peut donc louer des machines à quelques kilomètres du quai d’Omer. Ce sont souvent des offres d’hébergeurs locaux, avec moins de services automatiques que les géants, mais avec quelqu’un au téléphone.
+
+? Les données de Pigeonnier sont copiées dans deux zones de la même région. Lucien supprime la base par erreur. Que se passe-t-il ?
+~ La seconde zone garde l’ancienne version
++ La suppression est copiée aussi : il faut une vraie sauvegarde
+~ Le fournisseur refuse
+~ Rien, une base ne se supprime pas
+> La copie protège contre les pannes de matériel. La sauvegarde protège contre les erreurs humaines.
+
+?! Le suivi des colis fait douze échanges avec sa base à chaque page. La base est à Dublin, le programme à Francfort, à environ 1 100 km. Quel temps minimum ces échanges prennent-ils ? Proposez deux améliorations.
+> Un aller-retour : 2 × 1 100 / 200 000 = 0,011 seconde, soit 11 millisecondes. Douze échanges : 132 millisecondes, au minimum, et plutôt 250 en pratique.
+> Première amélioration : mettre le programme et la base dans la même région. L’échange tombe à une ou deux millisecondes. Seconde amélioration : demander tout en une seule question à la base, au lieu de douze.
+
+!scene « Donc, dit Omer, mes colis de Bettembourg passent par Dublin avant d’aller à Dudelange. » « Leurs données, oui. » Omer hoche la tête. « Turbo, lui, il va tout droit. »
+
+!retenir Le nuage est fait de bâtiments, groupés en zones et en régions. Deux zones protègent d’un bâtiment en panne, deux régions d’une panne plus large, et seule une sauvegarde protège d’une erreur. On choisit une région proche et légale, et l’on évite les programmes bavards.
+
+# Quatre façons de louer | 1
+
+Pour manger ce soir, Omer a quatre solutions. Louer une cuisine vide. Louer une cuisine avec un cuisinier. Commander un plat. Ou payer à la bouchée. Le cloud propose exactement la même chose, avec des sigles moins appétissants.
+
+## Du plus nu au plus complet
+
+| Formule | Je reçois | Je m’occupe de | Exemple |
+| IaaS | Une machine nue | Système, mises à jour, programme, données | Une machine virtuelle |
+| PaaS | Un endroit prêt pour mon programme | Programme et données | Une base ou un site géré |
+| Sans serveur | Une exécution à la demande | Une fonction et ses données | Un calcul lancé à l’arrivée d’un fichier |
+| SaaS | Une application finie | Mes données et mes utilisateurs | Un courriel, une comptabilité en ligne |
+
+Les sigles viennent de l’anglais : « infrastructure », « platform » et « software as a service ». Retenez surtout la question : **où s’arrête mon travail ?**
+
+%pyramide Qui s’occupe de quoi, du haut vers le bas : Les données et les droits : toujours vous > Le programme : vous, sauf en SaaS > Le système et ses mises à jour : vous en IaaS, eux ensuite > Les machines, l’électricité, le froid : toujours eux
+
+La première ligne ne bouge jamais. Quel que soit le contrat, **vos données et vos droits d’accès restent votre responsabilité**. Les fournisseurs parlent de responsabilité partagée. En français courant : s’ils perdent un disque, c’est pour eux. Si Lucien laisse la porte ouverte, c’est pour Lucien.
+
+= Responsabilité partagée : Répartition écrite entre ce que le fournisseur protège et ce que le client doit protéger lui-même.
+= Sans serveur : Formule où l’on dépose une fonction, exécutée à la demande et payée à l’usage.
+
+## Sans serveur, avec des serveurs
+
+Le nom est trompeur. Il y a bien des serveurs. Simplement, on ne les voit pas. On donne une fonction. Elle s’exécute quand quelque chose arrive, puis elle disparaît.
+
+\`\`\`python
+def quand_un_fichier_arrive(evenement):
+    """Lancée par le cloud quand une photo de colis est déposée."""
+    nom = evenement["fichier"]
+    if not nom.endswith((".jpg", ".png")):
+        return f"{nom} : ignoré"
+    return f"{nom} : lecture de l'étiquette, puis rangement"
+
+for f in ("CP00012.jpg", "notes.txt"):
+    print(quand_un_fichier_arrive({"fichier": f}))
+\`\`\`
+
+\`\`\`resultat
+CP00012.jpg : lecture de l'étiquette, puis rangement
+notes.txt : ignoré
+\`\`\`
+
+C’est parfait pour un travail rare. Omer photographie quarante étiquettes abîmées par jour. Une machine allumée 24 heures pour quarante photos s’ennuierait beaucoup.
+
+Il y a deux pièges. Le premier est le **démarrage à froid** : après une pause, la première demande attend une ou deux secondes, le temps que tout se réveille. Le second est le prix quand le travail n’est plus rare.
+
+\`\`\`python
+prix_machine = 25.0                    # euros par mois, toujours allumée
+prix_appel = 0.000025                  # euros par appel
+for appels in (1_200, 100_000, 1_000_000, 5_000_000):
+    f = appels * prix_appel
+    mieux = "fonction" if f < prix_machine else "machine"
+    print(f"{appels:>9} appels par mois : {f:7.2f} euros, {mieux}")
+\`\`\`
+
+\`\`\`resultat
+     1200 appels par mois :    0.03 euros, fonction
+   100000 appels par mois :    2.50 euros, fonction
+  1000000 appels par mois :   25.00 euros, machine
+  5000000 appels par mois :  125.00 euros, machine
+\`\`\`
+
+À un million d’appels, les deux se valent. Au-delà, la machine toujours allumée gagne. Les nombres exacts changent selon les fournisseurs. La forme de la courbe, non.
+
+## Comment choisir
+
+%flux Descendre l’échelle seulement si nécessaire : Une application toute faite existe-t-elle ? > Sinon, un service géré ? > Sinon, une fonction à la demande ? > Sinon seulement, une machine nue
+
+La plupart des équipes font l’inverse. Elles commencent par la machine nue, parce qu’elle ressemble à ce qu’elles connaissent. Puis elles passent leurs lundis à faire des mises à jour.
+
+| Besoin de Pigeonnier | Formule choisie | Pourquoi |
+| Courriel et agenda | SaaS | Personne ne veut fabriquer un courriel |
+| Base des colis | PaaS | Sauvegardes et mises à jour comprises |
+| Lecture des étiquettes abîmées | Sans serveur | Quarante fois par jour |
+| Vieux logiciel de quai de 2009 | IaaS | Il exige un vieux système |
+
+!attention Un service géré coûte plus cher à l’heure qu’une machine nue. Il coûte souvent moins cher au total, car il économise des heures de travail. Comparez toujours les deux avec le temps passé.
+
+? Dans quelle formule devez-vous installer vous-même les mises à jour du système ?
++ IaaS
+~ PaaS
+~ SaaS
+~ Sans serveur
+> Avec une machine nue, le système est à vous. Avec les autres, le fournisseur s’en charge.
+
+? Avec un logiciel en ligne, qui est responsable si un ancien employé garde son accès ?
+~ Le fournisseur
++ Le client
+~ Personne
+~ L’ancien employé seulement
+> Les droits d’accès restent toujours du côté du client, même en SaaS.
+
+?! Pour chaque besoin, choisissez une formule et donnez une raison : a) un formulaire d’inscription utilisé trois jours par an ; b) un calcul de prévision chaque nuit, dix minutes ; c) la paie ; d) un moteur de recherche interne utilisé toute la journée.
+> a) Sans serveur, ou un service de formulaires tout fait : l’usage est rare. b) Sans serveur ou une machine lancée dix minutes, puis éteinte. c) SaaS : la paie change avec la loi, et un éditeur spécialisé suit les changements. d) Service géré : l’usage est constant, et personne ne veut entretenir le moteur.
+
+!scene Mme Pesch a fait un tableau avec quatre couleurs. « Et Georgette, c’est quoi ? » Lucien réfléchit. « C’est moi qui fournis la machine, le système, le programme, l’électricité et la multiprise. » « Donc c’est du Lucien as a service. » Il aimerait beaucoup que ce soit un compliment.
+
+!retenir IaaS loue une machine nue, PaaS un endroit géré, sans serveur une exécution à la demande, SaaS une application finie. Les données et les accès restent toujours à votre charge. On commence par la formule la plus complète et l’on descend seulement si c’est nécessaire.
+
+# La machine dans la machine | 1
+
+Un matin, Georgette a une sœur. Elles partagent la même boîte en métal, sous le même bureau. L’une fait tourner le suivi, l’autre les essais de Lucien. Omer soulève la boîte, regarde dessous, la repose. « Il y en a qu’une. » « Physiquement, oui », dit Lucien.
+
+## Découper un ordinateur
+
+Une **machine virtuelle** est un ordinateur imité par un programme. Sur un gros ordinateur réel, on peut en faire tourner dix, vingt ou cent. Chacune a son système, ses fichiers, son mot de passe. Elles s’ignorent. Le programme qui les sépare s’appelle un **hyperviseur**.
+
+Un **conteneur** est plus léger. Il ne contient pas de système complet. Il partage celui de la machine, et n’emporte que le programme et ce qu’il lui faut.
+
+| Question | Machine virtuelle | Conteneur |
+| Que contient-elle ? | Un système entier et le programme | Le programme et ses bibliothèques |
+| Démarrage | Une minute environ | Une seconde environ |
+| Taille | Plusieurs gigaoctets | De 50 à 500 mégaoctets |
+| Séparation | Très forte | Bonne, mais le système est partagé |
+| Comparaison | Une maison | Un appartement dans un immeuble |
+
+Dans un immeuble, on partage les murs et la chaudière. C’est moins cher, et l’on entend un peu le voisin.
+
+= Machine virtuelle : Ordinateur complet imité par un programme, sur un ordinateur réel plus puissant.
+= Hyperviseur : Programme qui partage un ordinateur réel entre plusieurs machines virtuelles.
+
+## Remplir une boîte sans gaspiller
+
+Le grand intérêt est de mieux remplir les machines. Un programme seul sur son serveur en utilise souvent moins de 20 %. Voici huit programmes et la mémoire dont ils ont besoin, en gigaoctets. Combien de machines de 16 Go faut-il ?
+
+\`\`\`python
+besoins = {"suivi": 6, "base": 7, "prévision": 4, "étiquettes": 2,
+           "compta": 5, "essais": 3, "site": 3, "journaux": 2}
+
+def ranger(besoins, taille):
+    machines = []
+    for nom, go in sorted(besoins.items(), key=lambda x: -x[1]):
+        for m in machines:
+            if sum(besoins[n] for n in m) + go <= taille:
+                m.append(nom)
+                break
+        else:
+            machines.append([nom])
+    return machines
+
+for i, m in enumerate(ranger(besoins, 16), 1):
+    print(i, sum(besoins[n] for n in m), "Go :", ", ".join(m))
+\`\`\`
+
+\`\`\`resultat
+1 16 Go : base, suivi, essais
+2 16 Go : compta, prévision, site, étiquettes, journaux
+\`\`\`
+
+Deux machines suffisent, au lieu de huit serveurs à moitié vides. La règle utilisée est très simple : prendre les plus gros d’abord, et poser chacun dans la première machine où il reste de la place. Les logiciels qui rangent les conteneurs, comme Kubernetes, font la même chose, avec beaucoup plus de règles.
+
+!attention Des machines pleines à 100 %, c’est joli sur le papier. Si l’une tombe, où vont ses programmes ? On garde toujours de la place libre pour accueillir les réfugiés.
+
+## Les tailles de machine
+
+Un fournisseur propose des centaines de modèles. Ils se lisent tous de la même façon : un nombre de **processeurs**, une quantité de **mémoire**, parfois une **carte graphique**.
+
+| Famille | Rapport habituel | Pour quoi faire ? |
+| Équilibrée | 4 Go par processeur | Sites, API, petits calculs |
+| Calcul | 2 Go par processeur | Compression, simulation |
+| Mémoire | 8 Go ou plus par processeur | Bases, grands tableaux |
+| Carte graphique | Très chère à l’heure | Entraîner ou servir de gros modèles |
+
+Pour choisir, on mesure. Combien de mémoire prend vraiment une année de colis ?
+
+\`\`\`python
+import pandas as pd
+
+colis = pd.read_csv("colis.csv", sep=";")
+mo = colis.memory_usage(deep=True).sum() / 1e6
+print("lignes :", len(colis))
+print("mémoire :", round(mo, 1), "Mo")
+print("pour cent fois plus :", round(mo * 100 / 1000, 2), "Go")
+\`\`\`
+
+\`\`\`resultat
+lignes : 9668
+mémoire : 1.9 Mo
+pour cent fois plus : 0.19 Go
+\`\`\`
+
+Pigeonnier pourrait grandir cent fois et garder une petite machine. Beaucoup de projets « Big Data » s’arrêtent ici, au grand soulagement de la comptable.
+
+## Ce qui disparaît quand la machine s’arrête
+
+Une machine louée est jetable. On l’éteint, on en crée une autre. C’est une force, à une condition : **rien d’important ne doit vivre seulement dedans**. Les données vont dans un stockage séparé, le programme dans un dépôt, les réglages dans un fichier.
+
+Les anciens disent : un serveur, avant, c’était un animal de compagnie. Il avait un nom et on le soignait. Aujourd’hui, c’est du bétail. On ne pleure pas, on remplace. Lucien trouve la comparaison dure pour Georgette.
+
+? Pourquoi un conteneur démarre-t-il plus vite qu’une machine virtuelle ?
+~ Il est écrit dans un meilleur langage
++ Il n’a pas de système complet à démarrer
+~ Il utilise moins d’électricité
+~ Il est rangé plus près
+> Il se sert du système déjà en marche. Il ne reste qu’à lancer le programme.
+
+?! Ajoutez un programme « photos » de 9 Go à la liste, puis relancez le rangement. Combien de machines faut-il ? Et avec des machines de 32 Go ?
+> \`\`\`python
+> plus = {**besoins, "photos": 9}
+> for taille in (16, 32):
+>     r = ranger(plus, taille)
+>     print(taille, "Go :", len(r), "machines,",
+>           [sum(plus[n] for n in m) for m in r])
+> \`\`\`
+> \`\`\`resultat
+> 16 Go : 3 machines, [16, 15, 10]
+> 32 Go : 2 machines, [31, 10]
+> \`\`\`
+> La somme vaut 41 Go. Trois machines de 16 Go ou deux de 32 Go suffisent. Avec deux grosses machines, une panne enlève plus de la moitié du service. Avec trois petites, un tiers seulement.
+
+!scene Lucien écrit « remplaçable » sur une étiquette et la colle sur Georgette. Il la regarde un moment. Puis il la décolle. « On commencera par la machine d’essai », dit-il.
+
+!retenir Une machine virtuelle imite un ordinateur entier, un conteneur n’emporte que le programme. Les deux permettent de mieux remplir le matériel, en gardant de la place pour les pannes. Une machine louée est jetable : rien d’important ne doit vivre seulement dedans.
+
+# Trois façons de ranger | 1
+
+Au quai, il y a trois endroits pour ranger. Le casier d’Omer, juste à côté, où il prend une vis sans regarder. L’armoire commune, où tout le monde ouvre les mêmes classeurs. Et le garde-meuble, immense, où chaque carton a un numéro. Le cloud a exactement les trois.
+
+## Bloc, fichier, objet
+
+| Stockage | Comme | Vitesse | Prix | Pour |
+| Bloc | Le casier : un disque attaché à une machine | Très rapide | Élevé | Le système, une base de données |
+| Fichier | L’armoire commune : des dossiers partagés | Rapide | Élevé | Plusieurs machines, vieux logiciels |
+| Objet | Le garde-meuble : des cartons numérotés | Correcte | Très bas | Photos, sauvegardes, données à analyser |
+
+Le stockage **objet** est la grande invention du cloud. On dépose un fichier sous une adresse. On le reprend par cette adresse. Il n’y a pas de limite de place, et le prix tourne autour de deux centimes par gigaoctet et par mois.
+
+Il a deux particularités. On ne modifie pas un petit bout : on remplace l’objet entier. Et les dossiers n’existent pas vraiment. Le nom \`photos/2025/12/CP00012.jpg\` est une seule longue adresse, avec des barres pour faire joli.
+
+= Stockage objet : Réserve de fichiers presque illimitée, où chaque fichier est déposé et repris par son adresse.
+
+## Un garde-meuble en vingt lignes
+
+Construisons une maquette, pour bien voir les gestes.
+
+\`\`\`python
+import hashlib
+
+class GardeMeuble:
+    def __init__(self):
+        self.objets = {}
+
+    def deposer(self, adresse, contenu):
+        empreinte = hashlib.sha256(contenu).hexdigest()[:8]
+        self.objets.setdefault(adresse, []).append((empreinte, contenu))
+        return empreinte
+
+    def lister(self, debut):
+        return sorted(a for a in self.objets if a.startswith(debut))
+
+    def reprendre(self, adresse, version=-1):
+        return self.objets[adresse][version][1]
+
+g = GardeMeuble()
+print(g.deposer("photos/2025/12/CP00012.jpg", b"une photo floue"))
+print(g.deposer("photos/2025/12/CP00012.jpg", b"une photo nette"))
+g.deposer("photos/2026/01/CP01400.jpg", b"un carton mouille")
+print(g.lister("photos/2025/"))
+print(g.reprendre("photos/2025/12/CP00012.jpg"))
+print(g.reprendre("photos/2025/12/CP00012.jpg", version=0))
+\`\`\`
+
+\`\`\`resultat
+f6f6e1c8
+0be99530
+['photos/2025/12/CP00012.jpg']
+b'une photo nette'
+b'une photo floue'
+\`\`\`
+
+Trois idées à retenir. L’**empreinte** prouve que le fichier n’a pas changé en route. La liste se fait par le **début de l’adresse**, d’où l’importance de bien la construire. Et l’on peut garder les **versions** précédentes. Cette option sauve des carrières. Elle est souvent éteinte au départ.
+
+## Du chaud au glacé
+
+Une photo de colis est regardée la première semaine. Ensuite, presque jamais. Pourtant on doit parfois la garder, pour un litige. Les fournisseurs vendent donc plusieurs températures.
+
+| Classe | Prix du Go par mois | Pour la relire |
+| Chaude | Environ 0,023 $ | Tout de suite, gratuitement |
+| Tiède | Environ 0,0125 $ | Tout de suite, contre un petit prix |
+| Glacée | Environ 0,001 $ | Quelques heures d’attente, et un prix |
+
+Ces prix sont ceux d’Amazon, fin 2026, dans une région américaine. Les autres sont voisins. Voyons ce que donne une règle simple : chaud pendant un mois, tiède jusqu’à six mois, glacé ensuite. Pigeonnier ajoute 40 Go de photos par mois.
+
+\`\`\`python
+prix = {"chaud": 0.023, "tiède": 0.0125, "glacé": 0.001}
+
+def classe(age):
+    return "chaud" if age < 1 else "tiède" if age < 6 else "glacé"
+
+tout_chaud = range_ = 0
+for mois in range(36):                         # trois ans
+    for age in range(mois + 1):                # chaque paquet déposé
+        tout_chaud += 40 * prix["chaud"]
+        range_ += 40 * prix[classe(age)]
+print("tout au chaud :", round(tout_chaud), "dollars en trois ans")
+print("avec la règle :", round(range_), "dollars en trois ans")
+\`\`\`
+
+\`\`\`resultat
+tout au chaud : 613 dollars en trois ans
+avec la règle : 134 dollars en trois ans
+\`\`\`
+
+La règle s’écrit une fois, dans les réglages du stockage. Elle travaille ensuite toute seule. À l’échelle de Pigeonnier, l’économie paie quelques cafés. À l’échelle d’un hôpital, elle paie un scanner.
+
+!attention La classe glacée a trois pièges : un délai de plusieurs heures, un prix de relecture, et souvent une durée minimale de garde, facturée même si l’on efface avant. Lisez les trois avant d’y mettre quelque chose.
+
+## Construire une bonne adresse
+
+\`\`\`texte
+titre Deux mauvaises adresses, puis deux bonnes
+photo1 (2) finale.jpg
+Schmitt_Marie_accident.jpg
+
+photos/2025/12/22/CP01022.jpg
+litiges/2025/L-0042/photo-1.jpg
+\`\`\`
+
+La bonne adresse va du général au particulier. Elle permet de trouver un mois entier d’un coup. Elle ne contient jamais le nom d’un client, car les adresses se retrouvent dans les journaux, les factures et les captures d’écran.
+
+? Où mettre dix ans de photos de colis, que l’on ouvre deux fois par an ?
+~ Sur le disque d’une machine virtuelle
+~ Dans un dossier partagé
++ Dans un stockage objet, en classe froide
+~ Dans une base de données
+> Le volume est grand, l’usage est rare, et un petit délai ne gêne personne.
+
+? Pourquoi une base de données utilise-t-elle plutôt un stockage par blocs ?
++ Elle modifie sans cesse de petits morceaux, très vite
+~ Elle a besoin de dossiers
+~ C’est moins cher
+~ Elle ne supporte pas les adresses
+> Le stockage objet remplace des fichiers entiers. Une base change quelques octets, des milliers de fois par seconde.
+
+?! Ajoutez au garde-meuble une méthode \`effacer_avant(debut, annee)\` qui supprime les objets dont l’adresse contient une année plus ancienne. Testez-la sur les photos d’avant 2026.
+> \`\`\`python
+> def effacer_avant(g, debut, annee):
+>     vieux = [a for a in g.lister(debut)
+>              if int(a.split("/")[1]) < annee]
+>     for a in vieux:
+>         del g.objets[a]
+>     return vieux
+>
+> print("effacés :", effacer_avant(g, "photos/", 2026))
+> print("restent :", g.lister("photos/"))
+> \`\`\`
+> \`\`\`resultat
+> effacés : ['photos/2025/12/CP00012.jpg']
+> restent : ['photos/2026/01/CP01400.jpg']
+> \`\`\`
+> C’est la règle de fin de vie. Le RGPD demande de ne pas garder les données personnelles plus longtemps que nécessaire. Une adresse bien rangée rend cette règle facile à appliquer.
+
+!scene Omer a numéroté son casier. « Tournevis, version 2 », dit une étiquette. « Et la version 1 ? » demande Perrine. « Perdue sur la version 3 de la camionnette. »
+
+!retenir Le bloc est un disque rapide pour une machine, le fichier un dossier partagé, l’objet un garde-meuble immense et peu cher. On garde les versions, on descend en température avec l’âge, et l’on construit des adresses du général au particulier, sans nom de personne.
+
+# La base que quelqu’un d’autre soigne | 1
+
+Depuis 2014, la base des colis vit dans Georgette. Lucien la sauvegarde le vendredi, quand il y pense. Il installe les mises à jour le dimanche, quand il ose. « Et si quelqu’un d’autre le faisait ? » demande Gervaise. Lucien sent un poids quitter ses épaules. Puis un autre poids arriver : la confiance.
+
+## Ce que fait un service géré
+
+Une **base gérée** est une base ordinaire, par exemple PostgreSQL, installée et entretenue par le fournisseur.
+
+| Tâche | Chez soi | Base gérée |
+| Installer et mettre à jour | Lucien, le dimanche | Le fournisseur, à l’heure choisie |
+| Sauvegarder | Lucien, le vendredi | Chaque nuit, et en continu |
+| Revenir à 10 h 39 | Impossible | Possible à la minute près |
+| Changer de machine en cas de panne | Une journée | Une minute environ |
+| Concevoir les tables | Vous | Toujours vous |
+| Donner les droits | Vous | Toujours vous |
+
+La quatrième ligne s’appelle la **bascule**. Une copie de la base suit l’original, dans une autre zone. Si l’original tombe, la copie prend sa place. Les programmes se reconnectent. On perd quelques dizaines de secondes, pas une matinée.
+
+= Base gérée : Base de données installée, sauvegardée et mise à jour par le fournisseur.
+= Bascule : Passage automatique d’un service en panne vers sa copie.
+= Réplique : Copie d’une base, tenue à jour en continu, qui sert à lire ou à prendre le relais.
+
+## Quelle famille de base ?
+
+| Famille | Range | Très bonne pour | Moins bonne pour |
+| Relationnelle | Des tables liées | Commandes, clients, argent | Milliards de lignes à résumer |
+| Documents | Des fiches souples | Catalogues, profils | Calculs entre fiches |
+| Clé et valeur | Une réponse par clé | Sessions, compteurs, cache | Toute autre question |
+| Analytique | Des colonnes | Bilans sur des années | Modifier une ligne |
+| Vecteurs | Des positions de sens | Recherche par le sens | Les totaux |
+
+Dans le doute, prenez une base relationnelle. Elle sait tout faire correctement. On en ajoute une autre quand une mesure le demande, pas avant.
+
+## Deux métiers dans la même base
+
+La base des colis reçoit deux sortes de questions. « Où est le colis CP01022 ? » arrive cinquante fois par minute et touche une ligne. « Quel est le retard moyen par commune depuis un an ? » arrive deux fois par jour et touche tout.
+
+\`\`\`python
+import sqlite3, time
+import pandas as pd
+
+base = sqlite3.connect(":memory:")
+pd.read_csv("colis.csv", sep=";").to_sql("colis", base, index=False)
+
+plan = "EXPLAIN QUERY PLAN SELECT * FROM colis WHERE numero='CP01022'"
+print("avant :", base.execute(plan).fetchone()[3])
+base.execute("CREATE INDEX par_numero ON colis(numero)")
+print("après :", base.execute(plan).fetchone()[3])
+
+q = """SELECT commune, COUNT(*) AS colis,
+              ROUND(100.0 * AVG(retard), 1) AS retard
+       FROM colis GROUP BY commune ORDER BY retard DESC LIMIT 3"""
+print(pd.read_sql(q, base).to_string(index=False))
+\`\`\`
+
+\`\`\`resultat
+avant : SCAN colis
+après : SEARCH colis USING INDEX par_numero (numero=?)
+   commune  colis  retard
+  Clervaux    370    35.1
+     Wiltz    509    24.2
+Echternach    400    16.0
+\`\`\`
+
+Le mot anglais SCAN veut dire que la base lit tout. Le mot SEARCH veut dire qu’elle va droit au but, grâce à l’**index**. Sans index, chaque client qui suit son colis fait relire l’année entière.
+
+La seconde question, elle, doit tout lire. Le 17 décembre, elle ralentit tout le monde. D’où une idée très répandue : envoyer les bilans sur une **réplique**, ou les calculer la nuit dans une base séparée.
+
+%flux Séparer les deux métiers : Les clients interrogent la base principale > Une réplique la suit en continu > Les bilans interrogent la réplique > Personne ne se gêne
+
+!attention Une réplique a parfois quelques secondes de retard. Un client qui vient de changer son adresse et ne la voit pas encore va recommencer trois fois. Pour lire ce que l’on vient d’écrire, on interroge la base principale.
+
+## Ce que l’on perd
+
+- Le contrôle total : certains réglages sont interdits.
+- Un peu d’argent : une base gérée coûte souvent une fois et demie à deux fois le prix de la machine nue.
+- Une partie de la liberté : les fonctions propres au fournisseur ne se retrouvent pas ailleurs.
+
+Le dernier point se maîtrise. On choisit un moteur libre et répandu, comme PostgreSQL ou MySQL, et l’on évite les options que lui seul propose. Le jour où l’on part, on emporte tout.
+
+? Que reste-t-il à faire à Lucien avec une base gérée ?
+~ Rien du tout
+~ Changer les disques
++ Concevoir les tables, les index et les droits d’accès
+~ Installer les mises à jour le dimanche
+> Le fournisseur soigne la machine et le logiciel. Le contenu et les accès restent à vous.
+
+? Pourquoi envoyer les grands bilans sur une réplique ?
++ Pour ne pas ralentir les clients pendant le calcul
+~ Parce que la réplique est plus exacte
+~ Parce que c’est obligatoire
+~ Pour économiser des disques
+> Un bilan lit tout. Sur la base principale, il gêne les petites questions urgentes.
+
+?! La base gérée coûte 140 euros par mois. Une machine nue équivalente coûte 70 euros, mais demande deux heures de travail par mois à 60 euros. Quelle est la différence sur un an ? Que manque-t-il au calcul ?
+> Base gérée : 140 × 12 = 1 680 euros. Machine nue : (70 + 2 × 60) × 12 = 2 280 euros. La base gérée coûte 600 euros de moins par an.
+> Il manque le risque. Une seule matinée d’arrêt le 17 décembre coûte plus que la différence. Il manque aussi la valeur des dimanches de Lucien, que Mme Pesch refuse de chiffrer.
+
+!scene Le premier dimanche, Lucien ouvre son ordinateur à 8 heures, par habitude. Un message l’attend : « Mise à jour terminée à 4 h 12. Aucune action nécessaire. » Il referme l’ordinateur. Il ne sait pas quoi faire. Il va nourrir Turbo.
+
+!retenir Une base gérée est sauvegardée, mise à jour et basculée par le fournisseur. Les tables, les index et les droits restent à vous. On sépare les petites questions des clients et les grands bilans, souvent avec une réplique. On choisit un moteur libre pour pouvoir partir.
+
+# Qui peut frapper à la porte ? | 1
+
+Lucien vient de créer sa première machine dans le cloud. Il va chercher un café. À son retour, neuf minutes plus tard, le journal montre déjà quarante essais de mot de passe. Ils viennent de partout. « Mais personne ne connaît son adresse ! » Des robots essaient toutes les adresses du monde, sans arrêt. Ils n’ont rien contre Lucien. Ils essaient, c’est tout.
+
+## Une adresse et des portes
+
+Sur internet, une machine a une **adresse**. Elle a aussi 65 535 **portes**, appelées ports. Derrière chaque porte, un programme peut attendre.
+
+| Porte | Qui attend derrière ? | Ouverte à tous ? |
+| 443 | Le site web, en chiffré | Oui |
+| 80 | Le site web, en clair | Oui, pour renvoyer vers 443 |
+| 22 | L’administration de la machine | Non, jamais |
+| 5432 | Une base PostgreSQL | Non, jamais |
+
+Un **pare-feu** est un portier avec une liste. Qui vient d’où, pour quelle porte ? Si rien ne le permet, il refuse. Dans cet ordre : on ferme tout, puis on ouvre ce qui est nécessaire. Jamais l’inverse.
+
+\`\`\`python
+import ipaddress
+
+regles = [("0.0.0.0/0", 443),            # tout le monde, site web
+          ("10.0.1.0/24", 5432),         # les programmes, vers la base
+          ("192.0.2.17/32", 22)]         # le bureau de Lucien
+
+def portier(adresse, porte):
+    a = ipaddress.ip_address(adresse)
+    ok = any(a in ipaddress.ip_network(r) and porte == p
+             for r, p in regles)
+    return "entre" if ok else "refusé"
+
+for a, p in [("203.0.113.9", 443), ("203.0.113.9", 5432),
+             ("10.0.1.8", 5432), ("203.0.113.9", 22)]:
+    print(f"{a:12} porte {p:<5}", portier(a, p))
+\`\`\`
+
+\`\`\`resultat
+203.0.113.9  porte 443   entre
+203.0.113.9  porte 5432  refusé
+10.0.1.8     porte 5432  entre
+203.0.113.9  porte 22    refusé
+\`\`\`
+
+L’écriture \`10.0.1.0/24\` désigne un groupe de 256 adresses. Le nombre après la barre dit combien de bits sont fixés. Avec \`/32\`, il n’y a qu’une adresse. Avec \`/0\`, il y a la planète entière.
+
+!attention La règle « tout le monde » sur la porte d’une base de données est l’une des erreurs les plus fréquentes du cloud. On l’ajoute « juste pour essayer ». Puis on part en week-end.
+
+= Port : Numéro d’une porte par laquelle un programme reçoit des connexions.
+= Pare-feu : Liste de règles qui dit quelles connexions peuvent entrer ou sortir.
+
+## Une maison avec un jardin
+
+On ne pose pas tout au bord de la route. Un réseau de cloud se découpe en **sous-réseaux**.
+
+| Zone | Ce que l’on y met | Qui y accède |
+| Publique | Le portier d’entrée : un répartiteur | Tout internet, par la porte 443 |
+| Privée | Les programmes | Le portier seulement |
+| Très privée | Les bases de données | Les programmes seulement |
+
+Un pirate qui entre par une fenêtre du site se retrouve dans le jardin. Il lui reste deux portes à passer avant la base. Chaque porte est une chance de l’arrêter, et une alarme de plus.
+
+%flux Le chemin d’une question honnête : Client > Répartiteur, zone publique > Programme, zone privée > Base, zone très privée > Réponse
+
+## Entrer sans porte
+
+Et Lucien, comment administre-t-il ses machines, si la porte 22 est fermée ? Il a trois solutions.
+
+1. Un **réseau privé virtuel** : un tunnel chiffré entre son ordinateur et le réseau du cloud. De loin, c’est comme s’il était dans la pièce.
+2. Un passage fourni par le cloud, qui vérifie son identité et enregistre ce qu’il fait.
+3. Ne pas entrer du tout. Si la machine est remplaçable, on corrige la recette, et l’on refait la machine.
+
+La troisième est la meilleure. Elle demande un peu d’habitude.
+
+## Chiffrer en route et au repos
+
+Une lettre dans une enveloppe transparente n’est pas un secret. Deux moments comptent.
+
+- **En route** : le petit cadenas du navigateur, HTTPS. Aussi entre vos propres programmes, pas seulement avec les clients.
+- **Au repos** : sur le disque. La plupart des fournisseurs le font d’office. Cela protège du vol d’un disque. Cela ne protège pas d’un mot de passe volé, car la porte ouverte déchiffre tout.
+
+? La base de Pigeonnier doit être lue par le programme de suivi. Quelle règle écrire ?
+~ Tout le monde peut utiliser la porte 5432
++ Seul le sous-réseau des programmes peut utiliser la porte 5432
+~ Toutes les portes sont ouvertes au bureau
+~ Aucune règle, on verra
+> On ouvre une porte, pour ceux qui en ont besoin, et pour eux seuls.
+
+?! Combien d’adresses contiennent \`10.0.0.0/16\`, \`10.0.1.0/28\` et \`192.0.2.17/32\` ? Vérifiez avec Python. L’adresse \`10.0.1.20\` est-elle dans le deuxième groupe ?
+> \`\`\`python
+> for r in ("10.0.0.0/16", "10.0.1.0/28", "192.0.2.17/32"):
+>     print(r, ipaddress.ip_network(r).num_addresses)
+> print(ipaddress.ip_address("10.0.1.20")
+>       in ipaddress.ip_network("10.0.1.0/28"))
+> \`\`\`
+> \`\`\`resultat
+> 10.0.0.0/16 65536
+> 10.0.1.0/28 16
+> 192.0.2.17/32 1
+> False
+> \`\`\`
+> Une adresse a 32 bits. Avec /28, il en reste quatre de libres, soit 16 adresses, de 10.0.1.0 à 10.0.1.15. L’adresse finissant par 20 est donc dehors.
+
+!scene Omer applique la leçon au quai. Une affiche : « Porte 1, tout le monde. Porte 2, livreurs. Porte 3, Omer. » Le facteur demande par où passer. « Vous êtes un protocole inconnu », répond Omer, très fier.
+
+!retenir Une machine sur internet est testée par des robots en quelques minutes. On ferme tout, puis on ouvre le nécessaire à ceux qui en ont besoin. Les bases ne sont jamais au bord de la route. On chiffre en route et au repos.
+
+# Qui a le droit de faire quoi ? | 1
+
+Dans le tiroir de Gervaise, il y a un trousseau. Vingt-trois clés. Trois sont utiles. Personne ne sait ce qu’ouvrent les autres, et personne n’ose les jeter. Dans le compte de cloud de Lucien, c’est pareil, avec 140 permissions.
+
+## Trois mots
+
+- Une **identité** : une personne ou un programme. « Perrine », ou « le programme des étiquettes ».
+- Un **rôle** : un ensemble de droits. « Lecteur des colis ».
+- Une **règle** : telle identité a tel rôle, sur telle chose.
+
+On donne des droits à des rôles, puis des rôles à des personnes. Le jour où Perrine change de poste, on change son rôle. On ne cherche pas quarante droits un par un.
+
+\`\`\`python
+roles = {
+    "lecteur":  {"colis:lire"},
+    "analyste": {"colis:lire", "modeles:lire", "modeles:écrire"},
+    "robot-étiquettes": {"photos:lire", "colis:corriger"},
+    "gardien":  {"colis:lire", "sauvegardes:restaurer"},
+}
+gens = {"Omer": ["lecteur"], "Perrine": ["analyste"],
+        "étiqueteur": ["robot-étiquettes"], "Lucien": ["gardien"]}
+
+def peut(qui, action):
+    return any(action in roles[r] for r in gens.get(qui, []))
+
+for qui, action in [("Omer", "colis:lire"), ("Omer", "colis:corriger"),
+                    ("étiqueteur", "colis:corriger"),
+                    ("étiqueteur", "sauvegardes:restaurer"),
+                    ("Turbo", "colis:lire")]:
+    print(f"{qui:11} {action:23}", "oui" if peut(qui, action) else "non")
+\`\`\`
+
+\`\`\`resultat
+Omer        colis:lire              oui
+Omer        colis:corriger          non
+étiqueteur  colis:corriger          oui
+étiqueteur  sauvegardes:restaurer   non
+Turbo       colis:lire              non
+\`\`\`
+
+Remarquez la dernière ligne. Une identité inconnue reçoit « non », sans discussion. C’est la règle du **refus par défaut**.
+
+= Moindre privilège : Principe qui consiste à ne donner que les droits nécessaires, pendant le temps nécessaire.
+= Rôle : Ensemble de droits que l’on attribue à des personnes ou à des programmes.
+
+## Le moindre privilège
+
+Le programme des étiquettes lit des photos et corrige des colis. Il n’a pas besoin de supprimer la base. Pourtant, le premier jour, Lucien lui avait donné tous les droits « pour que ça marche ».
+
+Voyons ce que coûte cette générosité. On compte ce qu’un voleur pourrait faire avec chaque identité.
+
+| Identité volée | Droits trop larges | Droits justes |
+| Programme des étiquettes | Tout effacer, tout lire | Corriger une adresse |
+| Compte d’Omer | Tout voir | Voir les colis |
+| Ordinateur de Lucien | Tout, sans limite | Restaurer, avec un second facteur |
+
+On appelle cela le **rayon de l’explosion**. On ne peut pas promettre que rien n’explosera. On peut choisir la taille du trou.
+
+!attention Le compte principal du cloud, celui de la création, a tous les droits, y compris celui de fermer le compte. On lui met un mot de passe long, une clé physique, et on ne l’utilise plus jamais au quotidien. Lucien a rangé la clé dans le coffre de Mme Pesch, le lieu le plus sûr du pays.
+
+## Les programmes aussi ont une identité
+
+L’ancienne méthode donne au programme un mot de passe, écrit dans un fichier. Le fichier voyage, se copie, se perd. La bonne méthode : la machine ou le conteneur reçoit une **identité**, et le cloud lui donne un jeton valable une heure. Rien à écrire, rien à voler durablement.
+
+| Mot de passe dans un fichier | Identité avec jeton court |
+| Valable pendant des années | Valable une heure |
+| Copié dans des courriels | Jamais vu par une personne |
+| Changé « un jour » | Renouvelé tout seul |
+
+## Le ménage de printemps
+
+Les droits s’accumulent comme les clés du trousseau. Tous les trois mois, on pose trois questions.
+
+1. Qui est parti ? On retire tout.
+2. Quel droit n’a pas servi depuis 90 jours ? On le retire aussi.
+3. Qui a des droits d’administrateur ? La liste doit tenir sur les doigts d’une main.
+
+\`\`\`python
+import datetime as dt
+
+aujourdhui = dt.date(2026, 12, 29)
+usage = {"Omer / colis:lire": dt.date(2026, 12, 28),
+         "Lucien / tout": dt.date(2026, 6, 3),
+         "stagiaire 2024 / colis:lire": dt.date(2024, 8, 30),
+         "étiqueteur / colis:corriger": dt.date(2026, 12, 29)}
+
+for droit, dernier in sorted(usage.items(), key=lambda x: x[1]):
+    jours = (aujourdhui - dernier).days
+    if jours > 90:
+        print(f"à retirer : {droit} ({jours} jours)")
+\`\`\`
+
+\`\`\`resultat
+à retirer : stagiaire 2024 / colis:lire (851 jours)
+à retirer : Lucien / tout (209 jours)
+\`\`\`
+
+? Omer part en congé. Son remplaçant demande « les mêmes droits que tout le monde, pour aller plus vite ». Que faire ?
+~ Lui donner le mot de passe d’Omer
+~ Lui donner les droits d’administrateur
++ Lui créer une identité avec le rôle « lecteur », jusqu’à la fin du remplacement
+~ Refuser tout accès
+> Une identité à lui, un rôle déjà défini, une date de fin. Cela prend deux minutes.
+
+?! Écrivez une fonction \`rayon(qui)\` qui liste toutes les actions possibles d’une identité volée. Quelle identité de Pigeonnier est la plus dangereuse, à votre avis ?
+> \`\`\`python
+> def rayon(qui):
+>     return sorted(set().union(*(roles[r] for r in gens.get(qui, []))))
+>
+> for qui in gens:
+>     print(f"{qui:11}", ", ".join(rayon(qui)))
+> \`\`\`
+> \`\`\`resultat
+> Omer        colis:lire
+> Perrine     colis:lire, modeles:lire, modeles:écrire
+> étiqueteur  colis:corriger, photos:lire
+> Lucien      colis:lire, sauvegardes:restaurer
+> \`\`\`
+> Le nombre de droits ne suffit pas. Perrine peut changer un modèle, donc toutes les prévisions. Lucien peut restaurer une vieille sauvegarde par-dessus la base du jour. Ce sont les deux identités à protéger par un second facteur.
+
+!scene Gervaise vide son trousseau. Vingt clés dans la corbeille. Une heure plus tard, Omer cherche la clé du local à vélos. « Refus par défaut », dit Gervaise. Elle va quand même fouiller la corbeille.
+
+!retenir On donne des droits à des rôles, et des rôles à des identités, personnes ou programmes. Le minimum, pour le temps nécessaire. Ce qui n’est pas permis est refusé. Le compte principal ne sert jamais au quotidien, et l’on fait le ménage tous les trois mois.
+
+# Où cacher la clé ? | 1
+
+La clé de la réserve est sous le pot de fleurs. Tout Bettembourg le sait. Le mot de passe de la base, lui, est dans le fichier \`prevision.py\`, ligne 4. Tout le dépôt de code le sait aussi. Le pot de fleurs a au moins l’avantage de décorer.
+
+## Un secret, qu’est-ce que c’est ?
+
+Tout ce qui ouvre une porte sans poser d’autre question : mot de passe d’une base, clé d’un service payant, jeton, certificat privé.
+
+| Où est-il ? | Niveau | Pourquoi |
+| Dans le code | Très mauvais | Copié sur chaque ordinateur, gardé pour toujours dans l’histoire |
+| Dans un courriel | Très mauvais | Transféré, archivé, oublié |
+| Dans un fichier à part, ignoré par Git | Passable | Il traîne en clair sur un disque |
+| Dans une variable donnée au lancement | Correct | Hors du code, mais visible sur la machine |
+| Dans un coffre, avec un jeton court | Bon | Accès noté, changement facile |
+
+Un **coffre à secrets** est un service. Le programme montre son identité, le coffre lui prête le secret, et écrit dans un carnet : « 10 h 41, l’étiqueteur a pris la clé de la base ».
+
+= Coffre à secrets : Service qui garde des mots de passe et des clés, les prête aux programmes autorisés et note chaque accès.
+
+## Sortir le secret du code
+
+\`\`\`python
+import os
+
+os.environ["BASE_MOT_DE_PASSE"] = "essai-local"   # fait par la machine
+
+def mot_de_passe():
+    valeur = os.environ.get("BASE_MOT_DE_PASSE")
+    if not valeur:
+        raise RuntimeError("BASE_MOT_DE_PASSE n'est pas défini")
+    return valeur
+
+m = mot_de_passe()
+print("secret reçu, longueur :", len(m))
+print("affichage prudent :", m[:2] + "…")
+\`\`\`
+
+\`\`\`resultat
+secret reçu, longueur : 11
+affichage prudent : es…
+\`\`\`
+
+Trois détails comptent. Le code ne contient que le **nom** du secret. S’il manque, le programme s’arrête avec un message clair. Et l’on n’affiche jamais la valeur, même « pour vérifier ». Elle finirait dans un journal, lu par vingt personnes.
+
+## Trouver ceux qui traînent
+
+Des outils cherchent les secrets dans le code avant chaque envoi. Leur principe tient en quelques lignes.
+
+\`\`\`python
+import re
+
+fichier = '''
+serveur = "base.pigeonnier.example"
+mot_de_passe = "Turbo1987!"
+jours = 7
+cle_api = "pk_live_9f8a7b6c5d4e3f2a1b0c"
+mot_de_passe_test = os.environ["MDP_TEST"]
+'''
+
+motif = re.compile(
+    r'(mot_de_passe|cle|secret|jeton)\\w*\\s*=\\s*"([^"]{6,})"', re.I)
+for n, ligne in enumerate(fichier.split("\\n")):
+    if m := motif.search(ligne):
+        print(f"ligne {n} : {m[1]}… ressemble à un secret "
+              f"({len(m[2])} caractères)")
+\`\`\`
+
+\`\`\`resultat
+ligne 2 : mot_de_passe… ressemble à un secret (10 caractères)
+ligne 4 : cle… ressemble à un secret (28 caractères)
+\`\`\`
+
+La dernière ligne du fichier n’est pas signalée : elle lit une variable, elle ne contient rien. Un tel contrôle se branche sur Git. Il refuse l’envoi avant que le mal soit fait.
+
+## « Oups, je l’ai envoyé »
+
+Cela arrive à tout le monde. Il y a un seul bon ordre.
+
+1. **Changer le secret.** Tout de suite. Pas après la réunion.
+2. **Regarder le carnet du coffre et la facture.** Quelqu’un s’en est-il servi ?
+3. **Nettoyer le code** et, si possible, l’histoire.
+4. **Comprendre** comment c’est passé, et poser le contrôle automatique.
+
+Beaucoup de gens commencent par l’étape 3. Ils effacent, soupirent, et laissent la clé en service. Or des robots lisent les dépôts publics sans arrêt. Une clé publiée est souvent essayée en quelques minutes.
+
+!exemple Un étudiant publie par erreur la clé de son compte de cloud. Dans la nuit, des inconnus louent soixante machines avec cartes graphiques. Au réveil, la facture a cinq chiffres. Les fournisseurs annulent parfois la dette. Ils n’y sont pas obligés.
+
+## Changer souvent, sans panne
+
+Un secret qui ne change jamais finit par être connu. Mais si l’on change le mot de passe de la base à midi, le programme s’arrête à midi. La méthode consiste à avoir **deux clés valables** pendant un moment.
+
+%flux Changer une clé sans couper le service : Créer la clé B, la clé A marche encore > Donner la clé B aux programmes > Vérifier que plus personne n’utilise A > Désactiver A > Une semaine plus tard, supprimer A
+
+? Un mot de passe est parti dans un dépôt privé, partagé par quatre collègues. Que faire en premier ?
+~ Rien, le dépôt est privé
+~ Supprimer la ligne et envoyer
++ Changer le mot de passe
+~ Demander aux collègues d’oublier
+> Le dépôt est copié sur leurs machines, dans les sauvegardes, chez l’hébergeur. Seul le changement rend la vieille clé inutile.
+
+?! Améliorez le détecteur : il doit aussi signaler les adresses de la forme \`postgres://nom:motdepasse@serveur\`. Testez sur deux lignes, dont une sans mot de passe.
+> \`\`\`python
+> adresse = re.compile(r"\\w+://[^:/\\s]+:([^@/\\s]+)@")
+> for l in ["postgres://suivi:Croquette9@base/colis",
+>           "postgres://base/colis"]:
+>     m = adresse.search(l)
+>     print("secret" if m else "rien   ", "|", l.split("@")[-1])
+> \`\`\`
+> \`\`\`resultat
+> secret | base/colis
+> rien    | postgres://base/colis
+> \`\`\`
+> Notez l’affichage : on montre seulement la fin de l’adresse, après le signe @. Un détecteur qui recopie le secret dans son rapport ne rend pas service.
+
+!scene Lucien change le mot de passe « Turbo1987! ». Il en choisit un de 24 caractères, au hasard, et le met au coffre. Omer est déçu. « C’était facile à retenir. » « C’était le problème, Omer. »
+
+!retenir Un secret ne vit ni dans le code, ni dans un courriel, ni dans un journal. Le programme lit son nom, reçoit sa valeur au lancement, s’arrête s’il manque. Un secret publié se change d’abord et se nettoie ensuite. Deux clés valables en même temps permettent de changer sans panne.
+
+# La facture a soixante lignes | 1
+
+Mme Pesch ouvre la première facture du cloud. Soixante-deux lignes. L’une dit : « DataTransfer-Regional-Bytes, 0,4112 ». Elle pose ses lunettes. « Lucien, ceci n’est pas une facture. C’est un appel au secours. »
+
+## Quatre choses que l’on paie
+
+Derrière soixante lignes se cachent toujours les quatre mêmes idées.
+
+| On paie | Unité | Piège |
+| Le calcul | L’heure ou la seconde de machine | Tourne aussi quand personne ne s’en sert |
+| Le stockage | Le gigaoctet par mois | S’accumule sans bruit |
+| Le voyage des données | Le gigaoctet qui sort | Entrer est gratuit, sortir ne l’est pas |
+| Les demandes | Le million d’appels | Un programme bavard coûte cher |
+
+Pour comprendre une facture, on range les lignes dans ces quatre boîtes. Ensuite seulement, on s’inquiète.
+
+\`\`\`python
+import pandas as pd
+
+lignes = pd.DataFrame([
+    ["Machine suivi, 2 x 730 h", "calcul", 146.0],
+    ["Machine essais, 730 h", "calcul", 73.0],
+    ["Base gérée", "calcul", 140.0],
+    ["Disques, 600 Go", "stockage", 54.0],
+    ["Photos, 1 400 Go", "stockage", 32.2],
+    ["Vieilles copies de disque", "stockage", 61.0],
+    ["Sortie vers internet, 380 Go", "voyage", 25.2],
+    ["Entre deux zones, 900 Go", "voyage", 18.0],
+    ["Appels au stockage", "demandes", 9.6],
+], columns=["ligne", "boite", "euros"])
+
+par_boite = lignes.groupby("boite")["euros"].sum()
+total = par_boite.sum()
+for b, e in par_boite.sort_values(ascending=False).items():
+    print(f"{b:9} {e:7.2f} euros  {e / total:4.0%}")
+print(f"total     {total:7.2f} euros")
+\`\`\`
+
+\`\`\`resultat
+calcul     359.00 euros   64%
+stockage   147.20 euros   26%
+voyage      43.20 euros    8%
+demandes     9.60 euros    2%
+total      559.00 euros
+\`\`\`
+
+Deux lignes attirent l’œil. La machine d’essais tourne 730 heures par mois, c’est-à-dire sans arrêt. Lucien travaille 160 heures. Et les « vieilles copies de disque » coûtent plus que toutes les photos. Personne ne sait ce qu’elles contiennent.
+
+= Frais de sortie : Prix payé pour faire sortir des données du réseau d’un fournisseur.
+= FinOps : Habitude de suivre les dépenses de cloud chaque semaine, avec les techniciens et les financiers ensemble.
+
+## Étiqueter, sinon rien
+
+« C’est à qui, cette machine ? » est la question la plus chère du cloud. La réponse tient en quatre **étiquettes**, obligatoires à la création.
+
+| Étiquette | Exemple | À quoi elle sert |
+| projet | suivi-colis | Savoir ce que coûte chaque service |
+| responsable | lucien | Savoir à qui parler |
+| milieu | essai ou production | Savoir ce que l’on peut éteindre |
+| fin | 2027-01-31 | Savoir quand supprimer |
+
+Une machine sans étiquette est éteinte le vendredi. C’est brutal. Cela marche dès le deuxième vendredi.
+
+## Le prix d’une chose utile
+
+Un total de 559 euros ne dit rien. Est-ce beaucoup ? Divisons par ce que l’on vend : un colis suivi.
+
+\`\`\`python
+colis = pd.read_csv("colis.csv", sep=";")
+par_mois = colis["date"].str[:7].value_counts().sort_index()
+fixe, variable = 480.0, 0.10        # euros par mois, puis par colis
+cout = fixe + variable * par_mois
+print((cout / par_mois).round(2).iloc[[0, 1, 9]].to_string())
+\`\`\`
+
+\`\`\`resultat
+date
+2025-12    0.45
+2026-01    0.73
+2026-09    0.78
+\`\`\`
+
+Le même service coûte 45 centimes par colis en décembre et plus de 70 en janvier. Rien n’a changé, sauf le nombre de colis. Ce **coût par unité** est le nombre à montrer à Gervaise. S’il baisse quand l’activité monte, tout va bien. S’il monte avec l’activité, il y a un défaut de construction.
+
+## Ne pas être surpris
+
+1. **Un budget par projet**, avec une alerte à 50 %, 80 % et 100 %.
+2. **Une alerte de rythme** : si la journée coûte le double d’hier, un message.
+3. **Des plafonds** sur ce qui peut s’emballer : nombre maximal de machines, de demandes, de cartes graphiques.
+4. **Un rendez-vous de quinze minutes** chaque lundi, avec Mme Pesch.
+
+!attention Chez la plupart des grands fournisseurs, un budget **prévient** mais ne **coupe** pas. Pour couper, il faut l’avoir programmé soi-même. Vérifiez ce point avant de dormir tranquille.
+
+!exemple Un développeur écrit une fonction déclenchée par l’arrivée d’un fichier. La fonction écrit un fichier. Au même endroit. Ce fichier la déclenche à nouveau. Le lundi matin, elle a tourné onze millions de fois. Un plafond à cent exécutions simultanées aurait limité la leçon.
+
+? Quelle ligne de la facture faut-il regarder en premier ?
+~ Celle qui a le nom le plus étrange
+~ La plus petite
++ La plus grosse, puis celles dont personne ne connaît l’usage
+~ La première
+> On commence par ce qui pèse, puis par ce qui n’a pas de propriétaire. Les noms étranges à dix centimes attendront.
+
+?! La machine d’essais coûte 0,10 euro de l’heure. Elle est utile du lundi au vendredi, de 8 h à 19 h. Quelle économie par an fait-on en l’éteignant le reste du temps ? Et en supprimant les vieilles copies de disque ?
+> Heures utiles : 11 × 5 × 52 = 2 860 par an, soit 286 euros. Toujours allumée : 8 760 heures, soit 876 euros. Économie : 590 euros par an, avec une règle d’extinction écrite une fois.
+> Vieilles copies : 61 × 12 = 732 euros par an. Avant de supprimer, on regarde ce qu’elles contiennent et l’on demande à leur propriétaire. Puis on ajoute une règle : garder trente jours.
+
+!scene Mme Pesch encadre la facture suivante. Neuf lignes, quatre couleurs, un total. « Celle-ci, dit-elle, je pourrais la lire à mes petits-enfants. » Lucien décide de prendre cela pour un compliment.
+
+!retenir On paie du calcul, du stockage, du voyage et des demandes. On étiquette tout, on suit le coût par colis plutôt que le total, on pose des alertes et des plafonds. Un budget prévient, il ne coupe pas. Quinze minutes par semaine évitent les grandes frayeurs.
+
+# Payer moins sans souffrir | 1
+
+« Il faut baisser la facture de 30 %, dit Gervaise. Qui voulez-vous que j’éteigne ? » Omer propose l’éclairage du bureau de Lucien. Avant d’en arriver là, il existe un ordre. Du plus facile au plus pénible.
+
+## L’ordre des économies
+
+%flux Du gratuit au difficile : Éteindre ce qui ne sert pas > Réduire ce qui est trop grand > Réserver ce qui est stable > Utiliser le bradé pour ce qui peut attendre > Réécrire ce qui gaspille
+
+Beaucoup d’équipes commencent par la fin. Elles réécrivent un programme pendant deux mois pour gagner 40 euros, pendant qu’une machine oubliée en coûte 200. D’après une étude de Flexera de mars 2026, menée auprès de 750 responsables, environ 29 % des dépenses de cloud seraient du gaspillage. C’est une estimation des intéressés eux-mêmes. Elle donne l’ordre de grandeur.
+
+## Trop grand
+
+Une machine à moitié vide se repère avec deux mesures : le processeur et la mémoire, sur deux semaines, au **95e centile**. Autrement dit : le niveau que l’on dépasse seulement 5 % du temps.
+
+| Machine | Processeur, p95 | Mémoire, p95 | Décision |
+| Suivi | 62 % | 71 % | On garde |
+| Essais | 9 % | 22 % | Deux tailles en dessous |
+| Prévision de nuit | 88 % | 35 % | Modèle « calcul », moins de mémoire |
+| Vieux logiciel de quai | 3 % | 12 % | La plus petite taille |
+
+Descendre d’une taille divise souvent le prix par deux. On le fait en semaine, le matin, et l’on regarde pendant une heure.
+
+## Réserver, brader
+
+Il existe trois façons d’acheter la même heure de machine.
+
+| Façon | Remise habituelle | Contrepartie |
+| À la demande | Aucune | Aucune : on arrête quand on veut |
+| Réservée 1 ou 3 ans | De 30 à 60 % | On paie même sans s’en servir |
+| Bradée | De 60 à 90 % | Le fournisseur peut la reprendre en deux minutes |
+
+La machine **bradée** est une place d’avion en attente. Si un client plus riche arrive, vous sortez. C’est parfait pour un calcul de nuit que l’on peut reprendre. C’est absurde pour le suivi des colis un 17 décembre.
+
+= Instance réservée : Machine louée avec un engagement de durée, contre une remise.
+= Instance bradée : Machine très peu chère que le fournisseur peut reprendre à tout moment.
+
+Combien faut-il réserver ? Trop peu, on rate la remise. Trop, on paie du vide. Essayons toutes les possibilités avec la vraie charge de l’année.
+
+\`\`\`python
+import pandas as pd
+
+colis = pd.read_csv("colis.csv", sep=";")
+par_jour = colis.groupby("date").size()
+besoin = -(-par_jour // 20)             # machines utiles chaque jour
+demande, reservee = 3.0, 1.8            # euros par jour
+jours = len(besoin)
+
+for r in range(0, 6):
+    socle = r * reservee * jours
+    reste = (besoin - r).clip(lower=0).sum() * demande
+    print(f"{r} réservée(s) : {socle + reste:6.0f} euros par an")
+\`\`\`
+
+\`\`\`resultat
+0 réservée(s) :   1887 euros par an
+1 réservée(s) :   1511 euros par an
+2 réservée(s) :   1271 euros par an
+3 réservée(s) :   1720 euros par an
+4 réservée(s) :   2266 euros par an
+5 réservée(s) :   2817 euros par an
+\`\`\`
+
+Le meilleur choix suit une règle simple : on réserve **le socle**, ce qui tourne presque tous les jours, et l’on loue les pointes à la demande. Avec une remise de 40 %, une machine réservée devient rentable si elle sert plus de 60 % des jours.
+
+## Interrompre sans perdre
+
+Pour utiliser le bradé, un calcul doit savoir reprendre où il s’est arrêté. On écrit un **point de reprise** de temps en temps.
+
+\`\`\`python
+import json, os
+
+def calculer(paquets, couper_apres=None):
+    fait = json.load(open("ou.json"))["fait"] if os.path.exists("ou.json") else 0
+    for i in range(fait, len(paquets)):
+        if couper_apres is not None and i >= couper_apres:
+            return f"machine reprise après {i} paquets"
+        # ... le vrai calcul du paquet i ...
+        json.dump({"fait": i + 1}, open("ou.json", "w"))
+    return f"terminé, reprise au paquet {fait}"
+
+paquets = list(range(100))
+print(calculer(paquets, couper_apres=63))
+print(calculer(paquets))
+\`\`\`
+
+\`\`\`resultat
+machine reprise après 63 paquets
+terminé, reprise au paquet 63
+\`\`\`
+
+Sans le fichier, on recommencerait à zéro. Avec lui, on perd au pire un paquet. Cette petite habitude rend aussi les pannes ordinaires indolores.
+
+!attention Une réservation de trois ans suppose que l’on aura encore besoin de cette machine dans trois ans. Dans une entreprise qui change vite, un an est souvent plus raisonnable, même avec une remise plus faible.
+
+## Ce qu’il ne faut pas couper
+
+- Les sauvegardes. Elles semblent inutiles jusqu’au jour où elles sont tout ce qui reste.
+- La deuxième zone de la base, le mois de décembre.
+- La surveillance. Une panne qui dure quatre heures coûte plus que dix ans d’alertes.
+
+? Un calcul de nuit dure trois heures et peut reprendre après une coupure. Quelle façon d’acheter choisir ?
+~ Réservée trois ans
+~ À la demande, par prudence
++ Bradée
+~ Un serveur sous le bureau
+> Il peut attendre et reprendre. La coupure ne coûte que quelques minutes, et la remise est très forte.
+
+?! La remise passe à 30 % (2,10 euros par jour au lieu de 3). Refaites le calcul. Le meilleur nombre de machines réservées change-t-il ?
+> \`\`\`python
+> def total(r, prix):
+>     reste = (besoin - r).clip(lower=0).sum() * demande
+>     return r * prix * jours + reste
+>
+> for prix in (1.8, 2.1):
+>     r = min(range(6), key=lambda r: total(r, prix))
+>     print(prix, "euros :", r, "réservée(s),",
+>           round(total(r, prix)), "euros par an")
+> for r in (1, 2):
+>     print(r, "machine(s) utiles", f"{(besoin >= r).mean():.0%} des jours")
+> \`\`\`
+> \`\`\`resultat
+> 1.8 euros : 2 réservée(s), 1271 euros par an
+> 2.1 euros : 2 réservée(s), 1459 euros par an
+> 1 machine(s) utiles 100% des jours
+> 2 machine(s) utiles 86% des jours
+> \`\`\`
+> La deuxième machine sert assez souvent pour rester rentable dans les deux cas. La troisième ne sert presque jamais : on la loue à la demande.
+
+!scene Le rendez-vous du lundi dure douze minutes. « Moins 34 % », annonce Lucien. Gervaise regarde la lampe de son bureau, toujours allumée. « Et sans éteindre personne », ajoute Mme Pesch, un peu déçue pour la lampe.
+
+!retenir On éteint, on réduit, on réserve le socle, on brade ce qui peut attendre, et l’on réécrit en dernier. Une machine réservée est rentable si elle sert assez de jours. Un point de reprise rend les coupures sans douleur. On ne coupe jamais les sauvegardes ni la surveillance.
+
+# Combien de neuf ? | 1
+
+Le vendeur est formel : « Disponible à 99,9 % ! » Gervaise trouve cela magnifique. Mme Pesch sort sa calculatrice, tape quelques touches, et tourne l’écran vers le vendeur. « Donc, presque neuf heures de panne par an. » Le vendeur regarde ses chaussures.
+
+## Traduire les pourcentages
+
+\`\`\`python
+minutes = 365 * 24 * 60
+for taux in (99, 99.9, 99.95, 99.99, 99.999):
+    m = minutes * (100 - taux) / 100
+    print(f"{taux:7} %  {m / 60:6.1f} heures par an,"
+          f" {m / 12:6.1f} minutes par mois")
+\`\`\`
+
+\`\`\`resultat
+     99 %    87.6 heures par an,  438.0 minutes par mois
+   99.9 %     8.8 heures par an,   43.8 minutes par mois
+  99.95 %     4.4 heures par an,   21.9 minutes par mois
+  99.99 %     0.9 heures par an,    4.4 minutes par mois
+ 99.999 %     0.1 heures par an,    0.4 minutes par mois
+\`\`\`
+
+Chaque « neuf » ajouté divise la panne par dix, et multiplie souvent le prix. La bonne question n’est pas « peut-on faire mieux ? ». C’est « combien nous coûte une heure d’arrêt ? ».
+
+| Service de Pigeonnier | Une heure d’arrêt | Objectif raisonnable |
+| Suivi des colis, en décembre | Des centaines d’appels | 99,95 % |
+| Suivi des colis, en mars | Quelques appels | 99,9 % |
+| Prévision des délais | On donne une valeur de secours | 99,5 % |
+| Bilan du mois | Personne ne le remarque | 95 % |
+
+= Disponibilité : Part du temps pendant laquelle un service répond correctement.
+
+## En chaîne ou côte à côte
+
+Le suivi a besoin de quatre éléments : le répartiteur, le programme, la base et le réseau. Si un seul tombe, tout tombe. Ils sont **en chaîne**.
+
+\`\`\`python
+from math import prod
+
+chaine = {"répartiteur": 0.9999, "programme": 0.995,
+          "base": 0.9995, "réseau": 0.9999}
+d = prod(chaine.values())
+print(f"en chaîne : {d:.2%}, soit {(1 - d) * 8760:.0f} h par an")
+
+deux = 1 - (1 - 0.995) ** 2
+print(f"deux programmes côte à côte : {deux:.4%}")
+chaine["programme"] = deux
+d = prod(chaine.values())
+print(f"nouvelle chaîne : {d:.2%}, soit {(1 - d) * 8760:.0f} h par an")
+\`\`\`
+
+\`\`\`resultat
+en chaîne : 99.43%, soit 50 h par an
+deux programmes côte à côte : 99.9975%
+nouvelle chaîne : 99.93%, soit 6 h par an
+\`\`\`
+
+Une chaîne est moins solide que son maillon le plus faible. Mais deux éléments **côte à côte**, dont un seul suffit, sont bien plus solides que chacun. En doublant uniquement le programme, le maillon faible, on passe de deux jours d’arrêt à quelques heures.
+
+!attention Ce calcul suppose que les deux programmes ne tombent pas **ensemble**. Or ils ont la même version, le même défaut, la même base, parfois la même prise. Une mauvaise mise à jour les couche tous les deux. Le calcul est un plafond, pas une promesse.
+
+## Le contrat et la réalité
+
+Le fournisseur écrit une promesse, le **contrat de niveau de service**. Lisons-le avec les lunettes de Mme Pesch.
+
+1. Que mesure-t-on ? « Disponible » peut vouloir dire « la machine répond », pas « votre service marche ».
+2. Sur quelle durée ? 99,9 % par mois et 99,9 % par an, ce n’est pas pareil.
+3. Que se passe-t-il en cas d’échec ? En général, un avoir de 10 % de la facture. Pas le remboursement des sapins.
+4. Quelles sont les exceptions ? La maintenance prévue, par exemple, ne compte pas.
+
+\`\`\`python
+facture = 559.0                    # euros par mois
+pannes = {"10 minutes": 10, "50 minutes": 50, "8 heures": 480}
+for nom, m in pannes.items():
+    dispo = 100 * (1 - m / (30 * 24 * 60))
+    avoir = 0 if dispo >= 99.95 else .10 if dispo >= 99 else .25
+    print(f"{nom:11} {dispo:.2f} %  avoir {avoir * facture:6.2f} euros")
+\`\`\`
+
+\`\`\`resultat
+10 minutes  99.98 %  avoir   0.00 euros
+50 minutes  99.88 %  avoir  55.90 euros
+8 heures    98.89 %  avoir 139.75 euros
+\`\`\`
+
+Huit heures de panne un 17 décembre rapportent 140 euros d’avoir. Le contrat ne protège pas votre activité. Il exprime un niveau de soin. Votre protection, c’est votre propre organisation.
+
+## Vivre avec des morceaux cassés
+
+Le meilleur service n’est pas celui qui ne casse jamais. C’est celui qui casse **un peu**.
+
+| Ce qui tombe | Mauvais service | Bon service |
+| La prévision | Page blanche | « Livraison habituelle : 24 heures » |
+| Les photos | Page blanche | Le suivi, sans la photo |
+| Le paiement en ligne | Page blanche | « Payez au livreur » |
+
+On appelle cela un **mode dégradé**. On le prépare à l’avance, élément par élément, avec une question : « Et sans lui, que montre-t-on ? »
+
+? Deux éléments indispensables ont chacun 99 % de disponibilité. Quelle est celle de l’ensemble ?
+~ 99 %
+~ 99,99 %
++ Environ 98 %
+~ 50 %
+> 0,99 × 0,99 = 0,9801. En chaîne, les fragilités s’additionnent.
+
+?! Un service gagne 40 euros par heure en moyenne. Passer de 99,9 % à 99,99 % coûte 1 500 euros par an. Est-ce rentable ? Même question en décembre, où l’heure vaut 600 euros, si les pannes tombaient toutes ce mois-là.
+> À 99,9 %, on perd environ 8,8 heures par an, soit 350 euros. À 99,99 %, 0,9 heure, soit 35 euros. On gagne 315 euros pour 1 500 dépensés : ce n’est pas rentable en moyenne.
+> Si toutes les pannes tombent en décembre, on perd 8,8 × 600 = 5 260 euros, contre 526. Le gain est de 4 700 euros. La bonne décision est donc de renforcer **décembre** : plus de machines, aucune installation, une personne d’astreinte. Pas toute l’année.
+
+!scene Le vendeur revient avec une offre à 99,99 %. Mme Pesch tape sur sa calculatrice. « 53 minutes. » Un silence. « Pouvons-nous choisir lesquelles ? » Le vendeur n’a pas cette option.
+
+!retenir Un taux se traduit en heures de panne : 99,9 %, c’est presque neuf heures par an. En chaîne, les risques s’ajoutent. Côte à côte, ils se compensent, sauf si la même erreur touche tout. Le contrat rembourse un peu. Le mode dégradé protège beaucoup.
+
+# Grandir sans tomber | 1
+
+Le 17 décembre, 89 colis passent sur le quai, trois fois plus qu’un jour ordinaire. Omer a deux solutions : trouver un Omer trois fois plus grand, ou trouver deux autres Omer. La première est impressionnante. La seconde existe.
+
+## Vers le haut, vers le côté
+
+| | Vers le haut | Vers le côté |
+| L’idée | Une machine plus puissante | Plus de machines |
+| Avantage | Rien à changer dans le programme | Presque sans limite, survit à une panne |
+| Limite | La plus grosse machine du catalogue | Le programme doit être prévu pour |
+| Pendant le changement | Souvent un court arrêt | Aucun arrêt |
+| Bon pour | Une base de données | Un site, une API |
+
+Commencez vers le haut. C’est simple, et une machine moderne est étonnamment forte. Passez sur le côté quand vous voulez survivre à une panne, ou quand la prochaine taille devient absurde.
+
+## Le programme sans mémoire
+
+Pour ajouter des machines, n’importe laquelle doit pouvoir répondre à n’importe quel client. Regardons un mauvais exemple.
+
+\`\`\`python
+class Serveur:
+    def __init__(self, nom, partage=None):
+        self.nom, self.paniers = nom, {} if partage is None else partage
+    def ajouter(self, client, article):
+        self.paniers.setdefault(client, []).append(article)
+        return f"{self.nom} : panier de {client} = {self.paniers[client]}"
+
+a, b = Serveur("A"), Serveur("B")
+print(a.ajouter("Anna", "carton"))
+print(b.ajouter("Anna", "ruban"))
+
+print("--- avec une mémoire commune")
+commun = {}
+a, b = Serveur("A", commun), Serveur("B", commun)
+print(a.ajouter("Anna", "carton"))
+print(b.ajouter("Anna", "ruban"))
+\`\`\`
+
+\`\`\`resultat
+A : panier de Anna = ['carton']
+B : panier de Anna = ['ruban']
+--- avec une mémoire commune
+A : panier de Anna = ['carton']
+B : panier de Anna = ['carton', 'ruban']
+\`\`\`
+
+Dans le premier cas, le carton d’Anna a disparu. Il est resté dans la mémoire du serveur A. Dans le second, les serveurs ne gardent rien. Ils sont **sans état**. La mémoire vit ailleurs, dans une base ou un cache partagé. On peut alors en ajouter ou en retirer sans rien perdre.
+
+= Sans état : Se dit d’un programme qui ne garde rien entre deux demandes, et que l’on peut donc multiplier.
+= Répartiteur : Programme placé devant plusieurs machines, qui partage les demandes entre elles.
+
+## Le répartiteur
+
+Devant les machines, un **répartiteur** distribue les demandes. Il vérifie aussi que chacune va bien, en posant une petite question toutes les quelques secondes : « Ça va ? » Celle qui ne répond plus est mise de côté.
+
+Comment choisir la machine ? Chacun son tour semble juste. Mais certaines demandes sont dix fois plus longues que d’autres.
+
+\`\`\`python
+import random
+
+def simuler(regle, n=3000, machines=4):
+    h = random.Random(5)
+    libre = [0.0] * machines          # quand chaque machine se libère
+    t, attentes = 0.0, []
+    for i in range(n):
+        t += h.expovariate(3.2)       # une nouvelle demande arrive
+        duree = 5.0 if h.random() < .1 else 0.6
+        if regle == "tour":
+            m = i % machines
+        elif regle == "hasard":
+            m = h.randrange(machines)
+        else:
+            m = min(range(machines), key=lambda k: libre[k])
+        debut = max(t, libre[m])
+        attentes.append(debut - t)
+        libre[m] = debut + duree
+    attentes.sort()
+    return sum(attentes) / n, attentes[int(.95 * n)]
+
+for regle in ("hasard", "tour", "la moins chargée"):
+    moy, p95 = simuler(regle)
+    print(f"{regle:17} attente moyenne {moy:5.1f} s, p95 {p95:5.1f} s")
+\`\`\`
+
+\`\`\`resultat
+hasard            attente moyenne   6.3 s, p95  23.2 s
+tour              attente moyenne   4.3 s, p95  17.4 s
+la moins chargée  attente moyenne   1.4 s, p95   6.2 s
+\`\`\`
+
+Mêmes machines, mêmes demandes. Seule la règle change. Envoyer vers la moins chargée divise l’attente. Omer le savait déjà : au quai, on ne met pas le nouveau camion derrière celui qui décharge un piano.
+
+## Grandir tout seul
+
+L’**ajustement automatique** ajoute ou retire des machines selon une mesure. On lui donne quatre nombres.
+
+| Réglage | Exemple | Si l’on se trompe |
+| Le minimum | 2 | Avec 1, une panne arrête tout |
+| Le maximum | 8 | Sans maximum, la facture n’en a pas non plus |
+| Le seuil | 65 % d’occupation | À 95 %, on réagit trop tard |
+| Le délai avant de réduire | 10 minutes | Trop court, les machines clignotent |
+
+!attention Une nouvelle machine met une à trois minutes à être prête. Si la foule arrive en dix secondes, l’ajustement arrive après elle. Quand l’heure est connue, on ouvre avant. Pigeonnier passe à cinq machines le 10 décembre, et ne laisse rien au hasard.
+
+## Le goulot se déplace
+
+On triple les programmes. Tout le monde interroge alors la même base, et c’est elle qui s’essouffle. Ajouter des machines ne supprime pas le goulot. Cela le déplace.
+
+%flux Où est le goulot, après chaque réparation ? : Le programme est lent > On ajoute des machines > La base est lente > On ajoute un index et un cache > Le service de paiement est lent > On met les demandes en file
+
+On cherche toujours l’élément **le plus occupé**. Renforcer un autre ne sert à rien, comme ajouter une caisse quand c’est la cuisine qui manque de bras.
+
+? Pourquoi un serveur « sans état » est-il plus facile à multiplier ?
+~ Il est plus petit
++ N’importe quelle machine peut répondre à n’importe quel client
+~ Il n’a pas besoin de base
+~ Il ne tombe jamais en panne
+> Il ne garde rien pour lui. La mémoire est dans un lieu partagé.
+
+?! Dans la simulation, combien faut-il de machines pour que 95 % des clients attendent moins d’une seconde, avec la règle « la moins chargée » ?
+> \`\`\`python
+> for k in range(4, 8):
+>     moy, p95 = simuler("la moins chargée", machines=k)
+>     print(k, "machines : p95 de", round(p95, 1), "s")
+> \`\`\`
+> \`\`\`resultat
+> 4 machines : p95 de 6.2 s
+> 5 machines : p95 de 1.7 s
+> 6 machines : p95 de 0.4 s
+> 7 machines : p95 de 0.1 s
+> \`\`\`
+> On lit la première ligne sous une seconde. Remarquez la chute brutale entre deux valeurs : près de la limite, une seule machine de plus change tout.
+
+!scene Omer a engagé deux intérimaires pour décembre. Il leur donne le même gilet et la même consigne. « Vous êtes sans état », leur explique-t-il. Ils se demandent s’ils doivent se vexer.
+
+!retenir On grandit d’abord vers le haut, puis sur le côté. Pour multiplier les machines, les programmes ne gardent rien pour eux. Un répartiteur envoie vers la moins chargée et écarte les malades. L’ajustement automatique a un minimum, un maximum et du retard. Le goulot se déplace : on suit l’élément le plus occupé.
+
+# La copie de la copie | 1
+
+« J’ai une sauvegarde », dit Lucien. Il montre un disque dur, posé sur Georgette. Gervaise regarde le disque, puis Georgette, puis l’extincteur. « Et si le bureau brûle ? » Lucien prend le disque et le met dans son sac. « Voilà, dit-il. Sauvegarde externe. »
+
+## La règle 3, 2, 1
+
+La règle est vieille, et personne n’a trouvé mieux.
+
+- **Trois** copies des données : l’original et deux autres.
+- Sur **deux** supports différents.
+- Dont **une** ailleurs, dans un autre bâtiment ou chez un autre fournisseur.
+
+On y ajoute aujourd’hui un quatrième chiffre : **une copie que personne ne peut modifier**, même pas l’administrateur, pendant trente jours. Les pirates qui bloquent les données commencent par détruire les sauvegardes. Une copie **non modifiable** leur gâche la journée.
+
+| Danger | Copie sur la même machine | Réplique dans une autre zone | Sauvegarde ailleurs, non modifiable |
+| Disque cassé | Perdu | Sauvé | Sauvé |
+| Incendie | Perdu | Sauvé | Sauvé |
+| Suppression par erreur | Perdu | Perdu | Sauvé |
+| Pirate qui chiffre tout | Perdu | Perdu | Sauvé |
+| Compte fermé par le fournisseur | Perdu | Perdu | Sauvé, si c’est un autre fournisseur |
+
+= Copie non modifiable : Sauvegarde que personne ne peut changer ni effacer avant une date fixée.
+
+## Deux nombres à choisir
+
+Avant d’acheter quoi que ce soit, Gervaise doit répondre à deux questions.
+
+1. **Combien de données accepte-t-on de perdre ?** Une heure de saisie ? Une journée ? C’est l’objectif de point de reprise, en anglais RPO.
+2. **En combien de temps doit-on être reparti ?** Dix minutes ? Un jour ? C’est l’objectif de temps de reprise, en anglais RTO.
+
+| Service | Perte acceptée | Reprise en | Moyen |
+| Colis du jour | 5 minutes | 30 minutes | Base gérée avec journal continu |
+| Photos | 1 jour | 2 jours | Versions et copie de nuit ailleurs |
+| Vieux bilans | 1 semaine | 1 semaine | Copie glacée |
+| Machine d’essais | Tout | 1 heure | Aucune : on la refait avec la recette |
+
+La dernière ligne est la plus reposante. Ce que l’on sait refabriquer n’a pas besoin d’être sauvegardé.
+
+= RPO : Durée maximale de données que l’on accepte de perdre.
+= RTO : Durée maximale acceptée avant que le service reparte.
+
+## Combien de copies garder ?
+
+Garder tout coûte cher. Garder seulement hier est dangereux : on découvre souvent un problème après trois semaines. La solution s’appelle **grand-père, père, fils**. On garde sept jours, quatre semaines, douze mois.
+
+\`\`\`python
+import datetime as dt
+
+def garder(jour, aujourdhui):
+    age = (aujourdhui - jour).days
+    if age < 7:
+        return "jour"
+    if age < 35 and jour.weekday() == 6:       # les dimanches
+        return "semaine"
+    if age < 366 and jour.day == 1:            # les 1ers du mois
+        return "mois"
+    return None
+
+auj = dt.date(2026, 12, 29)
+copies = [auj - dt.timedelta(days=k) for k in range(400)]
+choix = {}
+for j in copies:
+    if c := garder(j, auj):
+        choix.setdefault(c, []).append(j)
+for nom, l in choix.items():
+    print(f"{nom:8} {len(l):2} copies, la plus vieille : {min(l)}")
+print("gardées :", sum(map(len, choix.values())), "sur", len(copies))
+\`\`\`
+
+\`\`\`resultat
+jour      7 copies, la plus vieille : 2026-12-23
+semaine   4 copies, la plus vieille : 2026-11-29
+mois     12 copies, la plus vieille : 2026-01-01
+gardées : 23 sur 400
+\`\`\`
+
+Vingt-trois copies au lieu de quatre cents, et l’on peut quand même remonter à un an.
+
+## Une sauvegarde qui n’a pas été essayée
+
+Voici la phrase la plus importante du chapitre. **Une sauvegarde jamais restaurée n’est pas une sauvegarde. C’est un espoir.**
+
+Le fichier peut être vide. Le mot de passe peut être perdu. La restauration peut durer trois jours. On ne l’apprend que le jour où l’on essaie. Autant choisir ce jour.
+
+\`\`\`python
+import sqlite3, hashlib, pandas as pd
+
+def empreinte(base):
+    n, total = base.execute(
+        "SELECT COUNT(*), SUM(poids) FROM colis").fetchone()
+    return n, round(total, 1)
+
+original = sqlite3.connect(":memory:")
+pd.read_csv("colis.csv", sep=";").to_sql("colis", original, index=False)
+
+copie = sqlite3.connect("sauvegarde.db")
+original.backup(copie)
+avant = empreinte(original)
+
+original.execute("DELETE FROM colis WHERE commune='Wiltz'")   # oups
+original.commit()
+print("après l'erreur  :", empreinte(original))
+copie.backup(original)
+print("après retour    :", empreinte(original))
+print("identique ?", empreinte(original) == avant)
+\`\`\`
+
+\`\`\`resultat
+après l'erreur  : (9159, 25452.7)
+après retour    : (9668, 26821.8)
+identique ? True
+\`\`\`
+
+Voilà un vrai essai : on compare le nombre de lignes et une somme. Faites-le une fois par trimestre, pour de vrai, avec un chronomètre. Notez la durée. C’est votre temps de reprise réel. Il est souvent trois fois plus long que prévu.
+
+!attention La sauvegarde contient les mêmes données personnelles que l’original. Elle est chiffrée, son accès est limité, et elle a une fin de vie. Un disque dans un sac, oublié dans le train de Luxembourg, est une fuite de données. Il faut alors prévenir la CNPD, en principe dans les 72 heures.
+
+? Un pirate a chiffré la base et sa réplique. Quelle copie sauve Pigeonnier ?
+~ La réplique, dans l’autre zone
+~ La copie posée sur le même disque
++ La copie non modifiable, chez un autre fournisseur
+~ Aucune, par définition
+> La réplique a fidèlement copié le chiffrement. Seule une copie séparée, que personne ne peut toucher, reste saine.
+
+?! Une sauvegarde complète pèse 80 Go. La connexion restaure 25 Mo par seconde. Combien de temps faut-il au minimum ? Gervaise veut repartir en 30 minutes. Que proposez-vous ?
+> 80 000 Mo divisés par 25 font 3 200 secondes, soit 53 minutes. Il faut y ajouter les vérifications : comptez une heure et demie.
+> Pour tenir 30 minutes, on ne restaure pas depuis une copie lointaine. On bascule vers une réplique déjà prête. La copie lointaine reste indispensable pour les erreurs et les pirates, avec un temps de reprise plus long, annoncé et accepté.
+
+!scene Premier essai de restauration. Lucien lance, Omer chronomètre. Une heure cinquante. Le mot de passe du disque était « le même que d’habitude ». Personne ne savait lequel. « Je préfère un mardi de mars, dit Gervaise, qu’un 17 décembre. »
+
+!retenir Trois copies, deux supports, une ailleurs, et une que personne ne peut modifier. On choisit d’abord la perte acceptée et le temps de reprise. On garde des jours, des semaines et des mois. Une sauvegarde qui n’a jamais été restaurée est un espoir : on l’essaie chaque trimestre.
+
+# Public, privé, ou un peu des deux ? | 1
+
+Le cousin de Gervaise travaille dans une banque. « Nous, on a notre propre cloud. » « Et ça marche ? » « Il y a un comité. » Gervaise comprend que la réponse est longue. Tous les nuages ne se ressemblent pas, et le plus à la mode n’est pas toujours le vôtre.
+
+## Quatre façons de s’organiser
+
+| Forme | Machines | Pour qui ? | Limite |
+| Public | Partagées entre tous les clients | La plupart des besoins | Dépendance, lois étrangères |
+| Privé | Réservées à une organisation | Grandes structures, règles strictes | Il faut une équipe et du volume |
+| Hybride | Une partie chez soi, une partie louée | Usines, hôpitaux, transitions | Deux mondes à surveiller |
+| Multiple | Plusieurs fournisseurs | Très grands groupes | Tout est à faire deux fois |
+
+D’après la même étude de Flexera de mars 2026, 73 % des organisations interrogées ont une organisation hybride. Souvent, ce n’est pas un choix. C’est ce qui arrive quand on commence à déménager et que l’on ne finit jamais.
+
+= Cloud hybride : Organisation où une partie des services tourne chez soi et l’autre chez un fournisseur.
+
+## La vraie question : dépendre de qui ?
+
+Dépendre n’est pas une faute. Pigeonnier dépend de son garagiste. Mais il pourrait en changer en une semaine. Avec le cloud, posez-vous la même question.
+
+| Ce que j’utilise | Partir demande | Dépendance |
+| Une machine virtuelle | Quelques jours | Faible |
+| Une base PostgreSQL gérée | Quelques jours, et un arrêt court | Faible |
+| Des conteneurs | Une à deux semaines | Faible |
+| Un format de fichier ouvert | Copier les fichiers | Faible |
+| Une base propre au fournisseur | Réécrire une partie du programme | Forte |
+| Trente fonctions reliées par ses outils | Des mois | Très forte |
+
+Une dépendance forte peut valoir la peine. Il faut seulement l’avoir **choisie**, et écrite quelque part. Pas la découvrir le jour où le prix double.
+
+!luxembourg Depuis le 12 septembre 2025, le règlement européen sur les données, le Data Act, donne des droits à celui qui part. Le préavis ne peut pas dépasser deux mois. La transition doit se faire en 30 jours, sauf impossibilité technique prouvée, avec sept mois au plus. Vous avez ensuite au moins 30 jours pour reprendre vos données. À partir du 12 janvier 2027, les frais de départ sont interdits, y compris ceux de sortie des données liés au changement. Une pénalité pour fin de contrat anticipée reste possible : lisez cette clause.
+
+## Souverain, mais jusqu’où ?
+
+Le mot **souverain** est à la mode. Il répond à une vraie question : un gouvernement étranger peut-il obliger mon fournisseur à montrer mes données, ou à couper mon service ?
+
+%pyramide Quatre niveaux, du plus simple au plus strict : Coupé de tout : technologie copiée, exploitée sur place, sans lien extérieur > Exploité par une société européenne, avec clés européennes > Données et clés en Europe, fournisseur étranger > Données en Europe seulement
+
+Au Luxembourg, **Clarence** se trouve tout en haut. LuxConnect et Proximus exploitent un cloud qui utilise la technologie de Google, sans être relié à Google. L’un de ses premiers clients est la CSSF, l’autorité qui surveille les banques. En échange, il y a moins de services et ils arrivent plus tard.
+
+Pour les données personnelles envoyées aux États-Unis, un accord existe entre l’Union et ce pays : le « cadre de protection des données ». Le Tribunal de l’Union l’a confirmé en septembre 2025. Un recours est toujours en cours devant la Cour de justice, fin décembre 2026. Les deux accords précédents avaient été annulés. Une organisation prudente garde donc un plan B.
+
+Enfin, une proposition européenne, présentée le 3 juin 2026, veut fixer des règles communes sur le cloud et l’IA. Elle est encore discutée. On la surveille, on ne s’appuie pas dessus.
+
+## Faut-il deux fournisseurs ?
+
+« Si l’un tombe, on passe sur l’autre ! » L’idée est belle. En pratique, il faut deux équipes, deux surveillances, et l’on n’utilise que ce que les deux ont en commun. La plupart des entreprises y perdent.
+
+Une voie plus sage existe.
+
+1. **Un** fournisseur principal, dans deux zones.
+2. **Une** copie des sauvegardes chez un autre.
+3. Des formats ouverts, des conteneurs, une infrastructure écrite.
+4. Une page « comment partir », relue une fois par an.
+
+On n’est pas partout. On est simplement capable de partir.
+
+? Qu’est-ce qui réduit le plus la dépendance envers un fournisseur ?
+~ Avoir deux comptes chez lui
++ Utiliser des formats ouverts et des outils qui existent ailleurs
+~ Payer d’avance
+~ Garder une vieille machine sous un bureau
+> Ce que l’on peut emporter et relancer ailleurs ne nous enferme pas.
+
+?! Pigeonnier utilise : une base PostgreSQL gérée, des photos en stockage objet, un moteur de files propre au fournisseur, et trois conteneurs. Classez ces éléments du plus facile au plus difficile à déménager, puis écrivez la page « comment partir » en cinq lignes.
+> Du plus facile au plus difficile : les conteneurs, les photos, la base, le moteur de files. Les photos sont simples mais longues à copier. Le moteur de files demande de modifier le programme.
+> Page : 1. Prévenir par écrit, préavis de deux mois au plus. 2. Copier les photos en avance, puis les nouvelles chaque nuit. 3. Installer les conteneurs ailleurs, avec les mêmes images. 4. Remplacer le moteur de files par un équivalent libre, derrière une petite fonction unique. 5. Copier la base un dimanche matin, vérifier les comptes, basculer, garder l’ancienne un mois.
+
+!scene « Notre banque a un cloud privé, un cloud public et un comité », explique le cousin. Omer réfléchit. « Moi, j’ai un quai, une camionnette et Turbo. C’est hybride. »
+
+!retenir Public, privé, hybride ou multiple : on choisit d’après ses besoins, pas d’après la mode. Une dépendance se choisit et s’écrit. Les formats ouverts et une page « comment partir » valent mieux que deux fournisseurs. Le droit européen aide celui qui veut changer.
+
+# Choisir son fournisseur | 1
+
+Trois vendeurs sont venus. Le premier avait des biscuits, le deuxième une vidéo, le troisième un robot. Gervaise a adoré le robot. « Et sinon, demande Mme Pesch, lequel garde nos colis ? » On va comparer autrement.
+
+## Écrire le besoin avant le nom
+
+Une comparaison honnête commence sans aucun nom de fournisseur. Pigeonnier a besoin de peu de choses.
+
+| Besoin | Mesure | Indispensable ? |
+| Une base relationnelle gérée | Retour à la minute près | Oui |
+| Des conteneurs sans gérer de machine | De 2 à 8 copies | Oui |
+| Un stockage objet | 1,5 To, avec versions | Oui |
+| Données dans l’Union européenne | Contrat écrit | Oui |
+| Aide humaine, en français ou en anglais | Réponse en moins de 4 heures | Oui |
+| Cartes graphiques | Quelques heures par mois | Non |
+
+Les lignes « oui » éliminent. Un fournisseur qui n’en remplit pas une seule sort de la liste, même s’il a un robot. Les autres lignes servent à classer.
+
+## La grille pondérée
+
+Tous les critères ne pèsent pas pareil. On donne un poids, puis une note de 0 à 5.
+
+\`\`\`feuille
+titre Trois offres comparées : changez les poids et les notes
+| Critère | Poids | Offre A | Offre B | Offre C |
+| Prix sur trois ans | 3 | 3 | 4 | 5 |
+| Facilité pour Lucien | 3 | 5 | 4 | 2 |
+| Aide en cas de panne | 2 | 2 | 4 | 5 |
+| Facilité de départ | 2 | 2 | 4 | 4 |
+| Choix de services | 1 | 5 | 4 | 2 |
+| Total | =SOMME(B2:B6) | =B2*C2+B3*C3+B4*C4+B5*C5+B6*C6 | =B2*D2+B3*D3+B4*D4+B5*D5+B6*D6 | =B2*E2+B3*E3+B4*E4+B5*E5+B6*E6 |
+\`\`\`
+
+L’offre B gagne ici sans être la meilleure nulle part, sauf pour partir facilement, à égalité. Elle n’a pas de gros défaut. C’est souvent ce que l’on cherche.
+
+Maintenant, testons la solidité du résultat. Si un petit changement de poids inverse le classement, la grille n’a rien décidé.
+
+\`\`\`python
+import itertools
+
+notes = {"A": [3, 5, 2, 2, 5], "B": [4, 4, 4, 4, 4], "C": [5, 2, 5, 4, 2]}
+gagnes = dict.fromkeys(notes, 0)
+for poids in itertools.product((1, 2, 3), repeat=5):
+    score = {o: sum(p * n for p, n in zip(poids, l))
+             for o, l in notes.items()}
+    gagnes[max(score, key=score.get)] += 1
+total = sum(gagnes.values())
+for o, n in gagnes.items():
+    print(f"offre {o} : première dans {n / total:.0%} des cas")
+\`\`\`
+
+\`\`\`resultat
+offre A : première dans 2% des cas
+offre B : première dans 95% des cas
+offre C : première dans 4% des cas
+\`\`\`
+
+On a essayé toutes les combinaisons de poids entre 1 et 3. L’offre B l’emporte presque toujours. Le choix est solide.
+
+## L’essai, le vrai
+
+Une grille compare des promesses. Un essai compare des faits. Deux semaines suffisent, avec le même petit exercice chez deux fournisseurs.
+
+1. Installer le suivi avec une copie des données, sans noms de clients.
+2. Envoyer trois fois la charge du 17 décembre.
+3. Restaurer la base à une minute précise.
+4. Ouvrir une demande d’aide, un mardi à 16 h, et noter le temps de réponse.
+5. Tout supprimer, et vérifier que la facture s’arrête.
+
+L’étape 4 est la plus instructive. L’étape 5, la plus surprenante.
+
+!exemple Chez un fournisseur, la demande d’aide de Lucien a reçu une réponse en six minutes. C’était un robot, très poli, qui proposait de lire la documentation. La réponse humaine est arrivée le jeudi.
+
+## Ce qu’il faut lire dans le contrat
+
+| Clause | Question | Mauvais signe |
+| Lieu des données | Pays, sauvegardes et journaux compris ? | « Principalement en Europe » |
+| Sous-traitants | Qui d’autre y touche ? | Liste absente |
+| Prix | Peut-il changer en cours d’année ? | « À tout moment, sans préavis » |
+| Fin | Comment reprendre ses données ? | Rien n’est dit |
+| Incident | Qui prévient, et en combien de temps ? | « Dès que possible » |
+
+Pour des données personnelles, le RGPD exige un contrat de sous-traitance écrit, avec des mentions précises. Les grands fournisseurs en proposent un tout prêt. Il faut le lire, le dater et le garder.
+
+!attention Les crédits gratuits du début sont un cadeau et un piège. On construit vite, avec les outils maison du fournisseur. Un an plus tard, les crédits sont finis et le déménagement coûterait une fortune. Profitez-en, mais avec des outils que l’on trouve ailleurs.
+
+? Une offre obtient la meilleure note, mais ne peut pas garantir que les données restent dans l’Union. C’était un critère indispensable. Que faire ?
+~ La choisir quand même, la note décide
+~ Baisser le poids du critère
++ L’éliminer
+~ Lui demander un robot
+> Un critère indispensable ne se compense pas. C’est la différence entre éliminer et classer.
+
+?! Ajoutez un critère « énergie peu carbonée », poids 2, avec les notes A 3, B 3, C 5. Le classement change-t-il ? Refaites aussi le test de solidité.
+> \`\`\`python
+> for o, n in (("A", 3), ("B", 3), ("C", 5)):
+>     notes[o] = notes[o] + [n]
+> poids = (3, 3, 2, 2, 1, 2)
+> print({o: sum(p * n for p, n in zip(poids, l))
+>        for o, l in notes.items()})
+> g = dict.fromkeys(notes, 0)
+> for ps in itertools.product((1, 2, 3), repeat=6):
+>     s = {o: sum(p * n for p, n in zip(ps, l)) for o, l in notes.items()}
+>     g[max(s, key=s.get)] += 1
+> print({o: f"{n / 3**6:.0%}" for o, n in g.items()})
+> \`\`\`
+> \`\`\`resultat
+> {'A': 43, 'B': 50, 'C': 51}
+> {'A': '2%', 'B': '55%', 'C': '43%'}
+> \`\`\`
+> L’offre C passe devant d’un point, et le test montre que le classement dépend maintenant des poids. Il faut discuter des priorités, ou départager par l’essai.
+
+!scene Gervaise signe avec l’offre B. Le vendeur au robot rappelle. « Nous pourrions vous offrir le robot. » Un long silence. Mme Pesch prend le téléphone et raccroche à sa place.
+
+!retenir On écrit le besoin avant les noms. Les critères indispensables éliminent, les autres classent, avec des poids. On vérifie que le résultat résiste à un petit changement. Puis deux semaines d’essai réel, une demande d’aide et un contrat lu jusqu’à la page de fin.
+
+# Écrire son infrastructure | 1
+
+Lucien a créé vingt-trois choses dans le cloud, en cliquant. Il est fier. « Tu peux refaire la même chose pour les essais ? » demande Perrine. Il rouvre la page, regarde les vingt-trois cases, et se souvient d’environ onze. Le reste est dans ses doigts, et ses doigts ont oublié.
+
+## Du clic au texte
+
+L’**infrastructure écrite** décrit les machines, les réseaux et les droits dans des fichiers. Un outil lit le fichier et fabrique ce qui manque. Le plus répandu s’appelle Terraform. Son cousin libre, OpenTofu, est né en 2023 quand Terraform a changé de licence. Les deux se lisent presque pareil.
+
+\`\`\`texte
+titre Le stockage des photos, écrit
+resource "stockage" "photos" {
+  nom      = "pigeonnier-photos"
+  region   = "europe-ouest"
+  versions = true
+
+  regle_de_vie {
+    apres_jours = 30
+    classe      = "tiede"
+  }
+
+  etiquettes = {
+    projet      = "suivi-colis"
+    responsable = "lucien"
+  }
+}
+\`\`\`
+
+Les noms exacts dépendent du fournisseur. L’idée reste la même : on n’écrit pas **comment** faire, on écrit **ce que l’on veut**. « Je veux un stockage, avec des versions. » L’outil se débrouille.
+
+= Infrastructure écrite : Description des machines, réseaux et droits dans des fichiers, à partir desquels un outil les crée.
+= Dérive de configuration : Différence qui apparaît entre ce qui est écrit et ce qui existe réellement.
+
+## Comparer le voulu et le réel
+
+Le cœur d’un tel outil est une comparaison. Écrivons-le, il est étonnamment court.
+
+\`\`\`python
+voulu = {
+    "photos":  {"type": "stockage", "versions": True},
+    "suivi":   {"type": "conteneur", "copies": 2},
+    "base":    {"type": "base", "zones": 2},
+}
+reel = {
+    "photos":  {"type": "stockage", "versions": False},
+    "suivi":   {"type": "conteneur", "copies": 2},
+    "test-lucien": {"type": "machine", "taille": "grande"},
+}
+
+def plan(voulu, reel):
+    for nom in sorted(voulu.keys() | reel.keys()):
+        if nom not in reel:
+            print("+ créer   ", nom)
+        elif nom not in voulu:
+            print("- détruire", nom)
+        elif voulu[nom] != reel[nom]:
+            ecart = {k: (reel[nom].get(k), v)
+                     for k, v in voulu[nom].items() if reel[nom].get(k) != v}
+            print("~ modifier", nom, ecart)
+
+plan(voulu, reel)
+\`\`\`
+
+\`\`\`resultat
++ créer    base
+~ modifier photos {'versions': (False, True)}
+- détruire test-lucien
+\`\`\`
+
+Trois lignes qui se lisent avant d’agir. C’est la grande force de la méthode : on voit **le plan**, on le fait relire, puis on l’applique. Avec la souris, on découvre le plan après l’avoir exécuté.
+
+Relancez l’outil juste après : il n’affiche plus rien. Le réel est égal au voulu. L’opération est idempotente, comme les bons ascenseurs.
+
+## Le quotidien
+
+\`\`\`bash
+titre Trois commandes, dans cet ordre
+$ tofu init
+$ tofu plan -out=mardi.plan
+Plan: 1 to add, 1 to change, 1 to destroy.
+$ tofu apply mardi.plan
+Apply complete! Resources: 1 added, 1 changed, 1 destroyed.
+\`\`\`
+
+%flux Changer l’infrastructure à deux : Modifier le fichier > Demander une relecture > Lire le plan ensemble > Appliquer > Vérifier
+
+!attention Lisez toujours la ligne « to destroy ». Changer le nom d’une base peut vouloir dire « détruire l’ancienne et en créer une neuve, vide ». L’outil vous le dit. Il ne vous retient pas par la manche. On protège donc les bases avec un réglage qui interdit la destruction.
+
+## Le carnet de l’outil
+
+L’outil garde un fichier, l’**état**, où il note ce qu’il a créé. Ce fichier mérite trois précautions.
+
+| Précaution | Pourquoi |
+| Le ranger dans un lieu partagé et versionné | Sinon, deux personnes ont deux vérités |
+| Le verrouiller pendant une modification | Deux changements à la fois se mélangent |
+| Le chiffrer et limiter l’accès | Il contient parfois des mots de passe |
+
+## Ce que l’on y gagne vraiment
+
+- **Refaire.** Un environnement d’essai identique, en dix minutes, supprimé le soir.
+- **Relire.** Un collègue voit qu’une porte s’ouvre au monde entier, avant qu’elle ne s’ouvre.
+- **Se souvenir.** Chaque changement a une date, un auteur et une raison.
+- **Repartir.** Après une catastrophe, la recette existe. Il ne manque que les données.
+
+Et si quelqu’un clique quand même ? Le réel s’éloigne du texte. C’est la **dérive de configuration**. On lance un plan chaque nuit. S’il n’est pas vide, on cherche qui a cliqué.
+
+? Le plan affiche « - détruire base ». Vous vouliez seulement la renommer. Que faites-vous ?
+~ J’applique, l’outil sait ce qu’il fait
++ Je n’applique pas, et je cherche comment renommer sans détruire
+~ J’applique, puis je restaure
+~ Je clique dans la console pour aller plus vite
+> Le plan est là pour cela. La plupart des outils ont une commande pour déplacer un nom sans toucher à la chose.
+
+?! Améliorez \`plan\` : la fonction renvoie « refusé » si une base doit être détruite. Testez avec une base présente dans le réel et absente du voulu.
+> \`\`\`python
+> def controler(voulu, reel):
+>     perdus = [n for n in reel if n not in voulu
+>               and reel[n]["type"] == "base"]
+>     return f"refusé : {perdus}" if perdus else "accepté"
+>
+> print(controler(voulu, reel))
+> print(controler(voulu, {**reel, "base-2019": {"type": "base"}}))
+> \`\`\`
+> \`\`\`resultat
+> accepté
+> refusé : ['base-2019']
+> \`\`\`
+> Ce garde-fou s’ajoute à la chaîne automatique. Une base se détruit à deux, à la main, après avoir essayé la sauvegarde.
+
+!scene Lucien relance tout depuis zéro, devant Gervaise. Huit minutes plus tard, vingt-trois choses existent, identiques. « Et la machine test-lucien ? » Elle a disparu. Elle coûtait 73 euros par mois depuis juin. Personne ne l’a pleurée.
+
+!retenir On écrit ce que l’on veut, l’outil compare avec le réel et propose un plan. On lit le plan, surtout les destructions, puis on applique. Le fichier d’état est partagé, verrouillé et protégé. Un plan de nuit montre si quelqu’un a cliqué.
+
+# Le nuage pèse son poids | 1
+
+Dans le bureau, une affiche : « Pigeonnier roule à l’électrique ! » Turbo, dessous, fonctionne aux graines. « Et votre cloud, demande une cliente, il fonctionne à quoi ? » Lucien n’y a jamais pensé. Le nuage ne fume pas. Enfin, pas chez nous.
+
+## Des ordres de grandeur
+
+En 2025, les centres de données du monde ont consommé environ 485 térawattheures, selon l’Agence internationale de l’énergie. C’est 17 % de plus en un an. L’agence en attend environ 950 en 2030, soit à peu près 3 % de l’électricité mondiale.
+
+%barres Électricité des centres de données dans le monde : 2025 485 TWh > 2030 (prévision) 950 TWh
+
+Un térawattheure, c’est un milliard de kilowattheures. Personne ne voit ce que c’est. Descendons à la taille de Pigeonnier.
+
+## Calculer son empreinte
+
+Il faut trois nombres : la puissance des machines, le rendement du bâtiment, et la propreté de l’électricité.
+
+Le rendement s’appelle **PUE**. C’est l’électricité totale du bâtiment, divisée par celle des ordinateurs. Avec 1,5, il faut un demi-kilowattheure de froid et de pertes pour chaque kilowattheure utile. En 2026, la moyenne est de 1,52 dans le monde, d’après l’Uptime Institute, et les grands bâtiments récents descendent à 1,3 ou moins. Georgette, sous son bureau, avec sa climatisation d’appoint, fait plutôt 1,8.
+
+La propreté dépend du pays. Un kilowattheure consommé au Luxembourg en 2025 représentait en moyenne 212 grammes de CO2, selon Electricity Maps. Celui importé de France, 30 grammes. Celui importé d’Allemagne, 336.
+
+\`\`\`python
+def kilos(watts, pue, grammes):
+    kwh = watts / 1000 * 8760 * pue
+    return round(kwh), round(kwh * grammes / 1000)
+
+cas = {"Georgette, au bureau": (180, 1.8, 212),
+       "Cloud, en Allemagne": (45, 1.3, 336),
+       "Cloud, en France": (45, 1.3, 30)}
+for nom, c in cas.items():
+    kwh, co2 = kilos(*c)
+    print(f"{nom:21} {kwh:5} kWh  {co2:4} kg de CO2 par an")
+\`\`\`
+
+\`\`\`resultat
+Georgette, au bureau   2838 kWh   602 kg de CO2 par an
+Cloud, en Allemagne     512 kWh   172 kg de CO2 par an
+Cloud, en France        512 kWh    15 kg de CO2 par an
+\`\`\`
+
+La puissance de Georgette et celle du cloud sont des hypothèses raisonnables. Une grande machine partagée travaille plus souvent, donc mieux. Deux enseignements : le partage aide, et le lieu compte autant que la machine.
+
+= PUE : Électricité totale d’un centre de données divisée par celle qui alimente vraiment les ordinateurs.
+
+## Et la fabrication ?
+
+L’électricité n’est qu’une partie. Fabriquer un serveur émet, selon les modèles, de quelques centaines de kilos à plus d’une tonne de CO2. Quand l’électricité est propre, la fabrication devient la plus grosse part. Alors le meilleur geste est de **garder les machines plus longtemps**, et de bien les remplir.
+
+%matrice Où agir en premier ? : Électricité propre, machine peu utilisée = Partager et réduire le nombre de machines > Électricité propre, machine bien remplie = Garder longtemps > Électricité carbonée, machine peu utilisée = Éteindre tout de suite > Électricité carbonée, machine bien remplie = Déplacer le calcul ailleurs
+
+## Quand calculer ?
+
+L’électricité change au cours de la journée. À midi, le soleil aide. À 19 h, beaucoup moins. Un calcul de nuit peut attendre. Voici une journée imaginée, en grammes par kilowattheure.
+
+\`\`\`python
+heures = [310, 300, 290, 285, 280, 290, 320, 340, 300, 240, 190, 150,
+          130, 125, 140, 180, 250, 330, 380, 390, 370, 350, 330, 320]
+duree = 3
+couts = {h: sum(heures[h:h + duree]) / duree
+         for h in range(24 - duree + 1)}
+mieux = min(couts, key=couts.get)
+print("à 19 h :", round(couts[19]), "g par kWh")
+print("à", mieux, "h :", round(couts[mieux]), "g par kWh")
+print(f"réduction : {1 - couts[mieux] / couts[19]:.0%}")
+\`\`\`
+
+\`\`\`resultat
+à 19 h : 370 g par kWh
+à 12 h : 132 g par kWh
+réduction : 64%
+\`\`\`
+
+Trois heures de calcul, le même résultat, près de trois fois moins de CO2. Il a suffi de déplacer une ligne dans l’ordonnanceur. Cela marche seulement pour ce qui peut attendre. Un client qui cherche son colis n’attendra pas le soleil.
+
+## Les cinq gestes, dans l’ordre
+
+1. **Ne pas calculer** ce que personne ne lit. Le rapport quotidien ouvert deux fois par an, par exemple.
+2. **Éteindre** le soir et le week-end.
+3. **Prendre plus petit** : une machine plus petite, un modèle plus simple.
+4. **Choisir le lieu et l’heure.**
+5. **Garder le matériel** et supprimer les données inutiles.
+
+Bonne nouvelle pour Mme Pesch : les trois premiers gestes réduisent aussi la facture. L’écologie et l’avarice sont, pour une fois, assises du même côté.
+
+!attention Méfiez-vous du mot « neutre ». Un fournisseur peut compenser ses émissions en achetant des certificats, sans changer son électricité réelle. Demandez deux nombres : les émissions selon le lieu, et les émissions après achats. L’écart entre les deux est instructif.
+
+!luxembourg Les entreprises concernées par les règles européennes de durabilité doivent publier leurs émissions, y compris celles de leurs achats. Les seuils ont été relevés en 2026, et beaucoup de petites sociétés ne sont plus visées. Leurs grands clients, eux, leur posent la question. Mieux vaut avoir le chiffre.
+
+? Un centre de données a un PUE de 1,3. Que cela veut-il dire ?
+~ Il utilise 1,3 % d’électricité verte
++ Pour 1 kWh d’ordinateur, il consomme 1,3 kWh en tout
+~ Il est 1,3 fois plus rapide
+~ Ses machines ont 1,3 an
+> Les 0,3 restants servent au froid, aux batteries et aux pertes. Plus on est proche de 1, mieux c’est.
+
+?! L’entraînement mensuel du modèle dure 6 heures sur une machine de 400 watts. Calculez les émissions annuelles en Allemagne à 336 g, puis comparez avec une camionnette qui émet 180 g par kilomètre.
+> \`\`\`python
+> kwh = 0.4 * 6 * 12 * 1.3
+> co2 = kwh * 336 / 1000
+> print(round(kwh, 1), "kWh,", round(co2, 1), "kg de CO2 par an")
+> print("soit", round(co2 / 0.18), "km de camionnette")
+> \`\`\`
+> \`\`\`resultat
+> 37.4 kWh, 12.6 kg de CO2 par an
+> soit 70 km de camionnette
+> \`\`\`
+> C’est moins qu’un aller-retour à Clervaux. Pour Pigeonnier, l’enjeu est dans les camionnettes, pas dans le modèle. Un bon modèle de tournée peut même en économiser. On agit là où pèse le problème.
+
+!scene Lucien affiche les chiffres sous l’affiche de la camionnette. « Entraîner le modèle : treize kilos de CO2 par an. » Omer calcule sur ses doigts. « C’est à peu près ce que Turbo mange. » « Il ne mange pas de CO2, Omer. » « Ah. Alors il est meilleur. »
+
+!retenir L’empreinte dépend de la puissance, du rendement du bâtiment et de la propreté de l’électricité, sans oublier la fabrication. On commence par ne pas calculer l’inutile, puis on éteint, on réduit, on choisit le lieu et l’heure. On mesure avant de se vanter.
+
+# Faire le point : le cloud | 1
+
+Lucien débranche Georgette, un vendredi, à 17 heures. Exprès, cette fois. Le suivi continue de tourner. Omer apporte un gâteau. Mme Pesch vérifie que la prise ne sert plus à rien, puis rebranche l’aspirateur.
+
+## Ce que vous savez faire
+
+| Sujet | Vous savez… |
+| Services | Choisir entre machine nue, service géré, fonction et logiciel fini |
+| Lieu | Distinguer zone, région, copie et sauvegarde |
+| Sécurité | Fermer les portes, donner le minimum de droits, cacher les secrets |
+| Argent | Lire une facture, calculer un coût par colis, réserver le socle |
+| Solidité | Traduire un taux en heures, doubler le maillon faible |
+| Organisation | Écrire l’infrastructure et préparer un départ |
+
+## L’infrastructure de Pigeonnier
+
+Voici ce que Lucien a finalement installé. Comptez les boîtes : il n’y en a pas quinze.
+
+%flux Le suivi des colis, version finale : Répartiteur > Programme en conteneur, 2 à 8 copies, deux zones > Base gérée avec réplique > Stockage objet pour les photos > Copie de nuit chez un second fournisseur
+
+Et la facture, prévue pour une année.
+
+\`\`\`feuille
+titre Le budget annuel du suivi : changez les cases
+| Poste | Quantité par mois | Prix | Par an |
+| Conteneurs, heures | 1600 | 0,04 | =B2*C2*12 |
+| Base et réplique | 1 | 210 | =B3*C3*12 |
+| Stockage, Go | 1500 | 0,018 | =B4*C4*12 |
+| Sortie, Go | 300 | 0,08 | =B5*C5*12 |
+| Copie ailleurs, Go | 1700 | 0,006 | =B6*C6*12 |
+| Travail de Lucien, heures | 4 | 60 | =B7*C7*12 |
+| Total de l'année | 12 mois | tout compris | =SOMME(D2:D7) |
+\`\`\`
+
+La ligne la plus lourde, avec la base, reste le travail. Elle a fortement baissé, mais elle n’est pas à zéro. Elle ne le sera jamais.
+
+## Dix questions pour se tester
+
+1. Quelles sont les cinq propriétés d’un cloud ?
+2. Pourquoi une réplique n’est-elle pas une sauvegarde ?
+3. Que reste-t-il toujours à la charge du client, même en SaaS ?
+4. Quand une fonction à la demande coûte-t-elle plus cher qu’une machine ?
+5. Que fait-on en premier quand un secret est publié ?
+6. Quels sont les quatre postes d’une facture ?
+7. Quand réserver une machine, quand utiliser une machine bradée ?
+8. Combien d’heures de panne par an autorise 99,9 % ?
+9. Que doit-on lire en priorité dans un plan d’infrastructure ?
+10. Quels sont les deux nombres à fixer avant d’acheter une sauvegarde ?
+
+Les réponses sont dans les chapitres. Si une question résiste, relisez son « À retenir » avant de tout relire.
+
+## Trois petits cas
+
+?! **Cas 1.** Une boulangerie en ligne reçoit 90 % de ses commandes entre 6 h et 8 h. Elle a une seule machine, achetée, trop petite le matin et vide le reste du temps. Proposez une organisation en cinq lignes.
+> Le programme tourne en conteneurs, avec une copie la nuit et l’après-midi, et cinq de 5 h 45 à 8 h 15, ouvertes à l’heure et non quand la foule arrive. La base est gérée, dans deux zones. Les paniers sont dans un lieu partagé, pas dans la mémoire des machines. Un maximum de huit copies protège la facture. Si la base tombe, le site affiche un numéro de téléphone et la carte du jour.
+
+?! **Cas 2.** Un cabinet médical veut placer ses dossiers « dans le cloud le moins cher ». Quelles sont vos quatre premières questions ?
+> Dans quel pays sont les données, les copies et les journaux ? Existe-t-il un contrat de sous-traitance, et la loi impose-t-elle un hébergement particulier pour des données de santé ? Qui détient les clés de chiffrement ? Combien de temps peut-on travailler sans les dossiers, et que perd-on si l’on revient à hier soir ? Le prix vient ensuite.
+
+?! **Cas 3.** La facture d’une petite association double en un mois. Personne n’a rien changé. Décrivez votre recherche, étape par étape.
+> On compare les deux mois, boîte par boîte : calcul, stockage, voyage, demandes. On prend la boîte qui a le plus grossi et l’on descend au jour : à quelle date cela commence-t-il ? On regarde ce qui s’est passé ce jour-là : une version installée, un secret publié, un robot qui télécharge toutes les images. On arrête la cause, puis on pose un plafond et une alerte de rythme, pour l’apprendre en un jour et non en un mois.
+
+!scene Georgette est posée sur l’armoire. Lucien lui a mis une étiquette : « 2014 à 2026. A tenu bon, sauf un jeudi. » Omer corrige au crayon : « C’était un mercredi. » Turbo s’installe dessus. Elle est encore tiède.
+
+!retenir Le cloud ne supprime ni les choix, ni les pannes, ni les factures. Il donne des moyens de les maîtriser : des services gérés, deux zones, des droits justes, des sauvegardes essayées, une infrastructure écrite, un coût par colis. Commencez petit, écrivez tout, et sachez partir.
+
+# Le jour où tout refuse de s’ouvrir | 2
+
+Gervaise a eu une idée. Chaque camionnette enverra sa position toutes les cinq secondes. « Comme ça, on saura tout. » Trois semaines plus tard, Perrine ouvre le fichier. Le tableur réfléchit. Il réfléchit encore. Puis il affiche une petite fenêtre désolée et se ferme. On sait tout, mais on ne peut plus rien lire.
+
+%base
+# python
+%fichier communes.csv
+commune;km;tournee
+Bettembourg;2;Sud
+Dudelange;7;Sud
+Esch-sur-Alzette;15;Sud
+Differdange;24;Sud
+Luxembourg;14;Centre
+Mondorf-les-Bains;20;Est
+Remich;28;Est
+Grevenmacher;42;Est
+Echternach;48;Est
+Mersch;32;Nord
+Ettelbruck;45;Nord
+Diekirch;48;Nord
+Wiltz;68;Nord
+Clervaux;76;Nord
+%fichier modele.py
+"""Le modèle de Perrine : combien d'heures avant la livraison ?"""
+
+VERSION = "delai-2.3"
+
+def prevoir(km, poids, express=False, charge=1.0):
+    heures = 7 + 0.16 * km + 0.4 * poids + 9 * (charge - 1)
+    if express:
+        heures -= 4
+    return round(max(2.0, heures), 1)
+%prepare
+import random, datetime, csv, json, math
+h = random.Random(12)
+villes = [l.split(";") for l in open("communes.csv", encoding="utf-8").read().split("\\n")[1:] if l]
+poidsv = [6, 9, 14, 8, 26, 3, 3, 4, 4, 5, 5, 4, 5, 4]
+j0 = datetime.date(2025, 12, 1)
+def charge(d):
+    c = {12: 1.0, 11: 1.15}.get(d.month, .8)
+    if d.month == 12: c = 1.0 + 1.3 * math.exp(-((d.day - 17) / 6) ** 2)
+    return c * {5: .55, 6: 0}.get(d.weekday(), 1)
+n = 0
+with open("colis.csv", "w", encoding="utf-8") as f:
+    f.write("numero;date;heure;commune;km;poids;type;delai;retard\\n")
+    for k in range(365):
+        d = j0 + datetime.timedelta(days=k); c = charge(d)
+        for _ in range(int(round(38 * c + h.gauss(0, 2.5) * (c > 0)))):
+            n += 1; v = h.choices(villes, poidsv)[0]
+            p = round(min(30, h.lognormvariate(.7, .8)), 1); e = h.random() < .18
+            t = max(1.5, 7 + .16 * int(v[1]) + .4 * p - 4 * e + 9 * (c - .8) + h.gauss(0, 2.2))
+            f.write(f"CP{n:05d};{d};{h.randint(7, 17):02d}:{h.randint(0, 59):02d};{v[0]};{v[1]};{p};{'express' if e else 'normal'};{t:.1f};{int(t > (12 if e else 24))}\\n")
+def _scans():
+    g = random.Random(17); jour = [l.split(";") for l in open("colis.csv", encoding="utf-8").read().split("\\n") if ";2025-12-17;" in l]
+    ev = []; k = 0
+    for x in jour:
+        m = int(x[2][:2]) * 60 + int(x[2][3:])
+        for etape, plus in (("dépôt", 0), ("quai", g.randint(15, 90)), ("camion", g.randint(30, 150))):
+            m += plus; k += 1
+            if m >= 24 * 60: break
+            retard = g.choice([0, 0, 0, 1, 1, 2]) if g.random() > .08 else g.randint(20, 95)
+            e = {"id": f"S{k:04d}", "colis": x[0], "etape": etape, "heure": m, "recu": m + retard}
+            ev.append(e)
+            if g.random() < .06: ev.append({**e, "recu": e["recu"] + g.randint(1, 9)})
+    ev.sort(key=lambda e: (e["recu"], e["id"]))
+    with open("scans.jsonl", "w", encoding="utf-8") as f:
+        for e in ev:
+            f.write(json.dumps({"id": e["id"], "colis": e["colis"], "etape": e["etape"], "heure": f"{e['heure'] // 60:02d}:{e['heure'] % 60:02d}", "recu": f"{e['recu'] // 60 % 24:02d}:{e['recu'] % 60:02d}"}, ensure_ascii=False) + "\\n")
+_scans()
+%fin
+
+## Trois murs
+
+Quand les données grandissent, on se cogne à trois murs, toujours dans le même ordre.
+
+| Mur | Le symptôme | Ordre de grandeur |
+| Le tableur | Il s’arrête à 1 048 576 lignes, et souffre bien avant | 1 million de lignes |
+| La mémoire | « MemoryError », ou la machine se fige | Quelques milliards de cases |
+| Une seule machine | Le calcul dure plus longtemps que la nuit | Des dizaines de téraoctets |
+
+La plupart des entreprises rencontrent le premier mur, parfois le deuxième, presque jamais le troisième. Ce détail économise beaucoup d’argent.
+
+= Big Data : Situation où les données sont trop nombreuses, trop rapides ou trop variées pour les outils habituels de l’organisation.
+
+Vous avez sans doute rencontré les fameux « V » : volume, vitesse, variété. Ajoutons-en un que les vendeurs oublient : la **valeur**. Un téraoctet de positions de camionnettes que personne ne regarde est un téraoctet de facture.
+
+## Combien de lignes, vraiment ?
+
+Calculons ce que produit l’idée de Gervaise.
+
+\`\`\`python
+camionnettes, secondes, heures, jours = 12, 5, 9, 26
+par_jour = camionnettes * heures * 3600 // secondes
+par_an = par_jour * jours * 12
+octets = 60                      # une ligne : heure, véhicule, position
+print(f"{par_jour:,} lignes par jour".replace(",", " "))
+print(f"{par_an:,} lignes par an".replace(",", " "))
+print(round(par_an * octets / 1e9, 2), "Go par an")
+\`\`\`
+
+\`\`\`resultat
+77 760 lignes par jour
+24 261 120 lignes par an
+1.46 Go par an
+\`\`\`
+
+En deux semaines de travail, le tableur est plein. Une année, c’est 24 millions de lignes. Et pourtant, le tout pèse un gigaoctet et demi. Cela tient sur une clé USB offerte par un garagiste.
+
+!retenir Beaucoup de lignes ne veut pas dire « Big Data ». Un gigaoctet et demi se traite sur un ordinateur portable, avec les bons outils. On compte avant de paniquer.
+
+## La mémoire gonfle
+
+Un fichier d’un gigaoctet n’occupe pas un gigaoctet une fois ouvert. Il gonfle ou il maigrit, selon la façon de le ranger.
+
+\`\`\`python
+import pandas as pd
+
+c = pd.read_csv("colis.csv", sep=";")
+def mo(d): return d.memory_usage(deep=True).sum() / 1e6
+
+serre = c.astype({"commune": "category", "type": "category",
+                  "km": "int16", "retard": "int8",
+                  "poids": "float32", "delai": "float32"})
+serre["date"] = pd.to_datetime(serre["date"])
+serre["numero"] = c["numero"].str[2:].astype("int32")
+serre["heure"] = (c["heure"].str[:2].astype("int16") * 60
+                  + c["heure"].str[3:].astype("int16"))
+for nom, d in [("par défaut", c), ("types choisis", serre)]:
+    print(f"{nom:14} {mo(d):5.2f} Mo")
+\`\`\`
+
+\`\`\`resultat
+par défaut      1.89 Mo
+types choisis   0.26 Mo
+\`\`\`
+
+Même contenu, sept fois moins de place. « Clervaux » est écrit une seule fois, puis remplacé par un petit numéro. L’heure devient un nombre de minutes. Avant de louer une machine plus grosse, on choisit ses types.
+
+## L’ordre des remèdes
+
+%flux Du plus simple au plus lourd : Ne garder que les colonnes utiles > Choisir de meilleurs types > Lire par morceaux > Changer de format et d’outil > Prendre une machine plus grande > Répartir sur plusieurs machines
+
+Chaque flèche ajoute de la complexité. Beaucoup de projets sautent directement à la dernière, parce que c’est le mot qui brille. Ils y gagnent dix machines, deux ingénieurs et un calcul plus lent qu’avant.
+
+!exemple Une équipe louait un groupe de seize machines pour résumer 40 Go chaque nuit. Une stagiaire a réécrit le calcul pour un seul ordinateur, en ne lisant que quatre colonnes sur soixante. Trois minutes. Le groupe de seize machines en mettait vingt.
+
+? Un fichier de 3 Go ne s’ouvre pas dans le tableur. Quel est le premier geste ?
+~ Louer un groupe de machines
++ Ne lire que les colonnes utiles, avec un outil de données
+~ Couper le fichier à la main
+~ Supprimer la moitié des lignes
+> Le plus souvent, trois ou quatre colonnes suffisent. Le problème disparaît sans rien louer.
+
+?! Gervaise veut maintenant une position par seconde, et 40 camionnettes. Combien de lignes et de gigaoctets par an ? Quelle question lui posez-vous ?
+> 40 × 9 × 3 600 = 1 296 000 lignes par jour. Sur 312 jours : environ 404 millions de lignes, soit 24 Go par an à 60 octets par ligne.
+> La question : « À quoi servira la position à la seconde ? » Pour annoncer une heure d’arrivée, une position par minute suffit. C’est soixante fois moins. Elle est aussi moins indiscrète pour les livreurs, dont on suit la journée : le RGPD demande de ne collecter que le nécessaire.
+
+!scene « Donc on ne sait pas tout ? » demande Gervaise. « On sait ce qui est utile », répond Perrine. Omer lève la main. « Moi, je sais où sont les camionnettes. Elles sont en retard. »
+
+!retenir Les données butent d’abord sur le tableur, puis sur la mémoire, rarement sur la machine entière. On compte les lignes et les octets avant de choisir. Moins de colonnes et de meilleurs types règlent souvent l’affaire. Et l’on ne collecte que ce qui servira.
+
+# Compter avant de construire | 2
+
+« Il faut combien de machines ? » demande Mme Pesch. Trois consultants donnent trois réponses : deux, quatorze et « cela dépend ». Perrine prend un dos d’enveloppe et un crayon. En cinq minutes, elle aura mieux que les trois.
+
+## Les vitesses à connaître
+
+Pour estimer, on a besoin de quelques vitesses. Voici des valeurs rondes, bonnes à un facteur deux près.
+
+| Geste | Vitesse ou durée |
+| Lire en mémoire | 10 Go par seconde |
+| Lire sur un bon disque SSD | 2 Go par seconde |
+| Lire par un réseau de centre de données | 1 Go par seconde |
+| Lire dans un stockage objet, un seul fil | 100 Mo par seconde |
+| Lire par la connexion du bureau | 25 Mo par seconde |
+| Aller-retour dans la même zone | 0,5 milliseconde |
+| Aller-retour Luxembourg et Virginie | 90 millisecondes |
+
+La mémoire est cent fois plus rapide que le stockage objet lu par un seul fil. C’est pourquoi l’on passe son temps à éviter de lire.
+
+\`\`\`python
+import matplotlib.pyplot as plt
+
+noms = ["Mémoire", "Disque SSD", "Réseau du centre", "Stockage objet",
+        "Connexion du bureau"]
+mo_s = [10_000, 2_000, 1_000, 100, 25]
+minutes = [100_000 / v / 60 for v in mo_s]          # pour 100 Go
+fig, ax = plt.subplots(figsize=(8, 3))
+b = ax.barh(noms[::-1], minutes[::-1], color="#0b6aa2")
+b[0].set_color("#e30613")
+for i, m in enumerate(minutes[::-1]):
+    t = f"{m:.0f} min" if m >= 1 else f"{m * 60:.0f} s"
+    ax.text(m * 1.15, i, t, va="center")
+ax.set_xscale("log"); ax.set_xlim(.1, 300)
+ax.set_xlabel("minutes pour lire 100 Go (échelle qui se multiplie par 10)")
+\`\`\`
+
+\`\`\`figure
+ia7/cent_gigas
+Le temps de lire 100 gigaoctets change de dix secondes à plus d'une heure, selon l'endroit où ils se trouvent.
+\`\`\`
+
+## Le calcul du dos d’enveloppe
+
+Trois questions, trois divisions.
+
+1. **Combien d’octets faut-il lire ?** Lignes, multipliées par la taille des colonnes utiles.
+2. **À quelle vitesse ?** La plus lente de la chaîne.
+3. **En combien de temps doit-on finir ?** Le rapport donne le nombre de lecteurs à la fois.
+
+\`\`\`python
+def machines(lignes, octets_utiles, mo_par_s, minutes):
+    go = lignes * octets_utiles / 1e9
+    secondes = go * 1000 / mo_par_s
+    return round(go, 1), round(secondes / 60, 1), \\
+           max(1, -(-secondes // (minutes * 60)))
+
+cas = {"Pigeonnier, un an": (24e6, 20),
+       "Un grand transporteur": (5e9, 20),
+       "Un réseau social": (4e12, 50)}
+for nom, (l, o) in cas.items():
+    go, m, n = machines(l, o, 500, 10)
+    print(f"{nom:21} {go:>8} Go {m:>6} min, {n:>4.0f} machine(s)")
+\`\`\`
+
+\`\`\`resultat
+Pigeonnier, un an          0.5 Go    0.0 min,    1 machine(s)
+Un grand transporteur    100.0 Go    3.3 min,    1 machine(s)
+Un réseau social      200000.0 Go 6666.7 min,  667 machine(s)
+\`\`\`
+
+Le grand transporteur, avec ses cinq milliards de lignes, finit en quelques minutes sur **une** machine. Il faut un réseau social pour justifier des centaines de machines. Et si l’on accepte d’attendre deux heures au lieu de dix minutes, le nombre fond encore.
+
+= Débit : Quantité de données traitées par seconde.
+= Ordre de grandeur : Estimation à un facteur dix près, suffisante pour écarter les mauvaises solutions.
+
+## Ajouter des machines ne divise pas le temps
+
+Quatre peintres ne peignent pas une porte quatre fois plus vite. Une partie du travail ne se partage pas : ouvrir le pot, attendre que cela sèche. C’est la loi d’**Amdahl**. Supposons que 10 % du calcul ne se partage pas.
+
+\`\`\`python
+def temps(n, seul=0.10):
+    return seul + (1 - seul) / n
+
+for n in (1, 2, 4, 10, 100, 1000):
+    print(f"{n:>5} machines : {1 / temps(n):4.1f} fois plus vite,"
+          f" chacune utile à {1 / temps(n) / n:.0%}")
+\`\`\`
+
+\`\`\`resultat
+    1 machines :  1.0 fois plus vite, chacune utile à 100%
+    2 machines :  1.8 fois plus vite, chacune utile à 91%
+    4 machines :  3.1 fois plus vite, chacune utile à 77%
+   10 machines :  5.3 fois plus vite, chacune utile à 53%
+  100 machines :  9.2 fois plus vite, chacune utile à 9%
+ 1000 machines :  9.9 fois plus vite, chacune utile à 1%
+\`\`\`
+
+Avec mille machines, on va à peine dix fois plus vite. Neuf cent quatre-vingt-dix machines regardent les autres travailler. Avant d’ajouter des bras, on réduit la partie qui ne se partage pas.
+
+!attention Un calcul réparti a aussi des frais : démarrer, distribuer, regrouper. Pour quelques gigaoctets, ces frais dépassent le calcul lui-même. Le groupe de machines est alors plus lent qu’un portable.
+
+## Mesurer pour corriger l’enveloppe
+
+L’estimation donne la direction. Une mesure donne la vérité. On essaie sur 1 % des données, puis on multiplie, avec prudence : certains calculs grandissent plus vite que les données.
+
+| Calcul | Données multipliées par 10 | Exemple |
+| Constant | Temps identique | Trouver un colis avec un index |
+| Proportionnel | Temps × 10 | Une moyenne |
+| Un peu plus | Temps × 12 environ | Un tri |
+| Au carré | Temps × 100 | Comparer chaque colis à tous les autres |
+
+La dernière ligne est un piège mortel. Cela marche très bien en démonstration, avec mille lignes. Puis arrivent les vraies données.
+
+? Un calcul au carré prend 6 secondes sur 10 000 lignes. Combien sur un million de lignes ?
+~ 10 minutes
+~ 1 heure
++ Environ 17 heures
+~ 6 secondes
+> Cent fois plus de lignes, donc dix mille fois plus de temps : 60 000 secondes, soit 16 heures et 40 minutes.
+
+?! Estimez le temps nécessaire pour envoyer 2 To de photos depuis le bureau vers le cloud, à 25 Mo par seconde. Et par un camion qui met deux heures, avec un disque qui se remplit à 200 Mo par seconde et se vide à la même vitesse ?
+> Par la connexion : 2 000 000 / 25 = 80 000 secondes, soit 22 heures.
+> Par le disque : 10 000 secondes pour remplir, autant pour vider, plus deux heures de route. Total : 5 h 33 + 2 h, soit environ 7 heures et demie.
+> Le camion gagne. Les grands fournisseurs prêtent d’ailleurs de gros disques que l’on renvoie par la poste. Omer trouve que c’est enfin une technologie sérieuse.
+
+!scene Mme Pesch plie l’enveloppe et la range dans son dossier. « Une machine », a écrit Perrine. Les consultants avaient facturé quarante pages. « L’enveloppe est moins chère, dit Mme Pesch. Et elle a un timbre. »
+
+!retenir On estime d’abord : octets utiles, vitesse du maillon le plus lent, temps permis. Une seule machine suffit dans la grande majorité des cas. En ajouter ne divise pas le temps, à cause de la partie qui ne se partage pas. Puis on mesure sur un petit morceau, en se méfiant des calculs au carré.
+
+# En rangs ou en colonnes ? | 2
+
+Omer range les bons de livraison par colis : une feuille, toutes les informations. Mme Pesch préférerait un classeur de poids, un classeur de prix, un classeur de communes. Ils se disputent depuis 1998. Ils ont raison tous les deux.
+
+## Deux métiers, deux rangements
+
+Omer cherche **un** colis et veut tout savoir sur lui. Mme Pesch veut le poids moyen de **tous** les colis, et rien d’autre.
+
+| | Rangé par lignes | Rangé par colonnes |
+| Lire un colis en entier | Très rapide | Lent : il faut ouvrir neuf classeurs |
+| Moyenne d’une colonne | Lent : on lit tout | Très rapide |
+| Ajouter un colis | Facile, à la fin | Pénible, neuf endroits |
+| Compression | Moyenne | Excellente |
+| Exemples | PostgreSQL, CSV | Parquet, DuckDB, BigQuery |
+
+Les bases de tous les jours rangent par lignes. Les outils d’analyse rangent par colonnes. Aucun n’est meilleur.
+
+= Stockage en colonnes : Rangement où toutes les valeurs d’une même colonne se suivent, idéal pour les calculs sur beaucoup de lignes.
+
+## Voir la différence
+
+Écrivons les colis des deux façons, et comptons les octets à lire pour une moyenne de poids.
+
+\`\`\`python
+import pandas as pd, zlib
+
+c = pd.read_csv("colis.csv", sep=";", dtype=str)
+en_lignes = "\\n".join(";".join(l) for l in c.to_numpy()).encode()
+colonnes = {k: "\\n".join(c[k]).encode() for k in c.columns}
+
+print("par lignes, à lire   :", len(en_lignes), "octets")
+print("par colonnes, à lire :", len(colonnes["poids"]), "octets")
+print("rapport :", round(len(en_lignes) / len(colonnes["poids"])))
+\`\`\`
+
+\`\`\`resultat
+par lignes, à lire   : 552624 octets
+par colonnes, à lire : 38904 octets
+rapport : 14
+\`\`\`
+
+Quatorze fois moins de lecture, sans rien changer d’autre. Sur un entrepôt où l’on paie au volume lu, c’est aussi quatorze fois moins cher.
+
+## Pourquoi les colonnes se compriment si bien
+
+Dans une colonne, les valeurs se ressemblent. Une date est suivie de la même date. Un compresseur adore cela.
+
+\`\`\`python
+seul = sum(len(zlib.compress(v)) for v in colonnes.values())
+print("lignes, compressées   :", len(zlib.compress(en_lignes)))
+print("colonnes, compressées :", seul)
+for k in ("date", "commune", "type", "heure"):
+    v = colonnes[k]
+    print(f"  {k:8} {len(v):7} devient {len(zlib.compress(v)):6}")
+\`\`\`
+
+\`\`\`resultat
+lignes, compressées   : 103165
+colonnes, compressées : 81696
+  date      106347 devient    956
+  commune   110718 devient   9163
+  type       69400 devient   1872
+  heure      58007 devient  17667
+\`\`\`
+
+La colonne des dates fond presque entièrement. Celle des heures résiste : elles sont toutes différentes. Trois astuces expliquent l’essentiel de ce résultat.
+
+| Astuce | Avant | Après |
+| Le dictionnaire | Clervaux, Wiltz, Clervaux | 0, 1, 0, avec 0 = Clervaux |
+| La répétition | 17, 17, 17, 17, 17 | 5 fois 17 |
+| La différence | 1001, 1002, 1003, 1004 | 1001, puis +1, +1, +1 |
+
+Essayons la deuxième, à la main.
+
+\`\`\`python
+from itertools import groupby
+
+def compter_les_suites(valeurs):
+    return [(v, len(list(g))) for v, g in groupby(valeurs)]
+
+suites = compter_les_suites(c["date"])
+print(len(c), "dates deviennent", len(suites), "paires")
+print(suites[:3])
+
+melange = c["date"].sample(frac=1, random_state=1)
+print("mélangées :", len(compter_les_suites(melange)), "paires")
+\`\`\`
+
+\`\`\`resultat
+9668 dates deviennent 313 paires
+[('2025-12-01', 34), ('2025-12-02', 35), ('2025-12-03', 39)]
+mélangées : 9628 paires
+\`\`\`
+
+La dernière ligne contient une leçon qui vaut cher : **trier avant d’écrire**. Les mêmes données, mélangées, ne se compriment plus. On trie sur la colonne la plus utilisée dans les filtres, souvent la date.
+
+## Le prix à payer
+
+Modifier une seule ligne dans un fichier en colonnes oblige à réécrire un gros bloc. Ces fichiers sont donc faits pour être écrits une fois et lus mille fois. Pour les colis du jour, qui changent toutes les dix minutes, on garde une base par lignes.
+
+%flux Chacun sa place : Base par lignes, pour les colis du jour > Copie de nuit > Fichiers en colonnes, pour les bilans
+
+!attention « SELECT * » lit toutes les colonnes. Sur un entrepôt en colonnes, cette étoile annule tout l’intérêt du rangement, et multiplie la facture. On écrit le nom des colonnes utiles.
+
+? Mme Pesch veut le poids moyen par commune sur cinq ans. Quel rangement choisir ?
+~ Par lignes
++ Par colonnes
+~ Un classeur par colis
+~ Une photo de chaque bon
+> Deux colonnes suffisent sur neuf. Le reste ne sera même pas ouvert.
+
+?! Triez les colis par commune, puis par date, et comptez les suites pour les deux colonnes. Comparez avec le tri par date seule. Quel tri choisir si l’on filtre surtout par commune ?
+> \`\`\`python
+> def total(d):
+>     return {k: len(compter_les_suites(d[k])) for k in ("commune", "date")}
+>
+> print("par date         :", total(c))
+> print("commune et date  :", total(c.sort_values(["commune", "date"])))
+> \`\`\`
+> \`\`\`resultat
+> par date         : {'commune': 8528, 'date': 313}
+> commune et date  : {'commune': 14, 'date': 3421}
+> \`\`\`
+> Trié par commune, tous les colis de Wiltz se suivent : on peut sauter les treize autres communes sans les lire. Les dates se compriment un peu moins bien, mais cela reste très bon. On choisit le tri d’après la question la plus fréquente.
+
+!scene Trêve historique. Omer garde ses feuilles. Mme Pesch reçoit chaque matin ses colonnes. « 1998 », soupire Gervaise. « On aurait pu commander un photocopieur. »
+
+!retenir Par lignes pour lire ou changer un enregistrement, par colonnes pour calculer sur beaucoup d’enregistrements. Les colonnes se lisent séparément et se compriment très bien, surtout après un tri. On nomme les colonnes utiles, et l’on n’utilise pas l’étoile.
+
+# Le bon emballage | 2
+
+Le partenaire de Diekirch envoie ses données dans un fichier CSV. Une adresse contient un point-virgule. Tout se décale. Les codes postaux deviennent des poids, et un colis pèse 9 201 kilos. Omer va voir. C’est un pull.
+
+## Les formats courants
+
+| Format | Se lit à l’œil ? | Types gardés ? | Idéal pour |
+| CSV | Oui | Non, tout est texte | Petits échanges, tableurs |
+| JSON | Oui | En partie | Messages entre programmes |
+| JSON par lignes | Oui | En partie | Journaux, événements |
+| Avro | Non | Oui, avec schéma | Messages en grand nombre |
+| Parquet | Non | Oui, avec schéma | Analyse, grands volumes |
+
+Le CSV est comme le vélo : tout le monde en a un, et personne n’y met un piano. Il ne dit pas si \`01\` est un nombre ou un code, ni si la virgule sépare les colonnes ou les décimales.
+
+= Parquet : Format de fichier en colonnes, compressé et typé, lu par presque tous les outils d’analyse.
+= Schéma : Liste des colonnes d’un fichier, avec leur nom et leur type.
+
+## Ce que le CSV oublie
+
+\`\`\`python
+import pandas as pd, io
+
+vrai = pd.DataFrame({
+    "code": ["07730", "09201"],
+    "livre": [True, False],
+    "note": ["", "devant ; la porte"],
+    "jour": pd.to_datetime(["2025-12-17", "2025-12-18"])})
+texte = vrai.to_csv(index=False, sep=";")
+relu = pd.read_csv(io.StringIO(texte), sep=";")
+print(texte)
+for k in vrai:
+    print(f"{k:6} {str(vrai[k].dtype):15} puis {relu[k].dtype}")
+print(relu["code"].tolist(), relu["note"].tolist())
+\`\`\`
+
+\`\`\`resultat
+code;livre;note;jour
+07730;True;;2025-12-17
+09201;False;"devant ; la porte";2025-12-18
+
+code   str             puis int64
+livre  bool            puis bool
+note   str             puis str
+jour   datetime64[us]  puis str
+[7730, 9201] [nan, 'devant ; la porte']
+\`\`\`
+
+Le code \`07730\` est devenu 7730. La date est devenue du texte. La note vide est devenue « rien », ce qui n’est pas pareil. Avec un format typé, rien de tout cela n’arrive.
+
+Si vous devez rester en CSV, écrivez une page qui dit : séparateur, codage des accents, format des dates, signe décimal, sens d’une case vide. Puis lisez en imposant les types.
+
+## Dans un fichier Parquet
+
+Un fichier Parquet est découpé en **groupes de lignes**. Pour chaque groupe et chaque colonne, il note le minimum et le maximum. À la fin du fichier, une table des matières donne tout cela.
+
+%pyramide Un fichier Parquet, vu de loin : Pied de page : schéma, et adresse de chaque morceau > Groupe de lignes : environ 100 000 à un million de lignes > Colonne : avec son minimum et son maximum > Page : petit bloc compressé
+
+Pour répondre à « les colis de plus de 25 kg », l’outil lit d’abord le pied de page. Si un groupe a un maximum de 12 kg, il est sauté. On ne lit que les groupes possibles.
+
+Construisons ce mécanisme.
+
+\`\`\`python
+c = pd.read_csv("colis.csv", sep=";")
+
+def groupes(d, taille=1000):
+    for i in range(0, len(d), taille):
+        g = d.iloc[i:i + taille]
+        yield g["date"].min(), g["date"].max(), g
+
+def lire(d, debut, fin):
+    lus = trouves = n = 0
+    for petit, grand, g in groupes(d):
+        n += 1
+        if grand < debut or petit > fin:
+            continue                             # sauté sans lecture
+        lus += 1
+        trouves += g["date"].between(debut, fin).sum()
+    return f"{lus} groupes lus sur {n}, {trouves} colis"
+
+print("trié     :", lire(c, "2026-03-01", "2026-03-31"))
+print("mélangé  :", lire(c.sample(frac=1, random_state=3),
+                         "2026-03-01", "2026-03-31"))
+\`\`\`
+
+\`\`\`resultat
+trié     : 2 groupes lus sur 10, 714 colis
+mélangé  : 10 groupes lus sur 10, 714 colis
+\`\`\`
+
+Trié, on lit deux groupes. Mélangé, chaque groupe contient un peu de mars : on lit tout. Le tri revient toujours.
+
+\`\`\`python
+# À LIRE
+import pandas as pd
+
+colis.to_parquet("colis.parquet", compression="zstd")
+mars = pd.read_parquet(
+    "colis.parquet",
+    columns=["commune", "delai"],
+    filters=[("date", ">=", "2026-03-01"), ("date", "<=", "2026-03-31")])
+\`\`\`
+
+Voilà l’usage réel, sur votre ordinateur, avec la bibliothèque \`pyarrow\` installée. Les deux options \`columns\` et \`filters\` sont les plus rentables du chapitre.
+
+## Compresser, mais avec quoi ?
+
+\`\`\`python
+import gzip, lzma, time
+
+brut = open("colis.csv", "rb").read()
+for nom, f in [("gzip rapide", lambda b: gzip.compress(b, 1)),
+               ("gzip fort", lambda b: gzip.compress(b, 9)),
+               ("lzma", lzma.compress)]:
+    print(f"{nom:12} {len(f(brut)) / len(brut):.0%} du poids")
+\`\`\`
+
+\`\`\`resultat
+gzip rapide  24% du poids
+gzip fort    18% du poids
+lzma         14% du poids
+\`\`\`
+
+Un compresseur fort gagne de la place et perd du temps. En pratique, \`zstd\` est un très bon compromis moderne, \`snappy\` est rapide, \`gzip\` se lit partout. On ne passe pas une semaine à choisir.
+
+!attention Un gros fichier CSV compressé avec gzip ne se lit que du début à la fin, par une seule machine. Vingt machines attendent la première. Un fichier Parquet compressé, lui, se partage par groupes de lignes.
+
+? Un partenaire envoie un CSV où les codes postaux ont perdu leur zéro. Quelle est la meilleure solution durable ?
+~ Ajouter les zéros à la main chaque semaine
+~ Supprimer la colonne
++ Demander un format typé, ou lire la colonne comme du texte, avec un contrôle
+~ Changer les codes postaux
+> On corrige la cause. À défaut, on impose le type à la lecture et l’on vérifie que chaque code a la bonne longueur.
+
+?! Écrivez une lecture sûre du CSV de l’exemple : codes en texte, note vide gardée vide, date en vraie date. Vérifiez que le résultat est identique à l’original.
+> \`\`\`python
+> relu = pd.read_csv(io.StringIO(texte), sep=";",
+>                    dtype={"code": "str", "note": "str"},
+>                    keep_default_na=False, parse_dates=["jour"])
+> print(relu["code"].tolist(), relu["note"].tolist())
+> print("identique ?", relu.equals(vrai)
+>       or (relu.astype(str) == vrai.astype(str)).all().all())
+> \`\`\`
+> \`\`\`resultat
+> ['07730', '09201'] ['', 'devant ; la porte']
+> identique ? True
+> \`\`\`
+> Trois options ont suffi. Mais il fallait savoir qu’il y avait un problème. Avec Parquet, il n’y en aurait pas eu.
+
+!scene Le pull de 9 201 kilos est affiché au mur du quai. « Record du monde », a écrit Omer. En dessous, Perrine a ajouté : « Séparateur : tabulation. Merci. »
+
+!retenir Le CSV se lit partout et oublie les types. Le JSON convient aux messages. Parquet garde le schéma, range en colonnes, compresse, et saute les groupes inutiles grâce aux minimums et maximums. On trie avant d’écrire, et l’on ne lit que les colonnes et les lignes utiles.
+
+# Les tiroirs du calendrier | 2
+
+Perrine a rangé trois ans de positions dans un seul fichier. Pour voir la journée d’hier, l’ordinateur relit trois ans. « Il est consciencieux », dit Lucien. Perrine achète un meuble à tiroirs. Un tiroir par mois.
+
+## Une partition est un dossier
+
+**Partitionner**, c’est répartir les lignes dans des dossiers selon une colonne. La façon la plus courante écrit la colonne dans le nom du dossier.
+
+\`\`\`texte
+titre Des tiroirs par mois
+positions/
+  mois=2025-11/  partie-0.parquet
+  mois=2025-12/  partie-0.parquet  partie-1.parquet
+  mois=2026-01/  partie-0.parquet
+\`\`\`
+
+Une question sur décembre n’ouvre qu’un tiroir. Les autres ne sont même pas regardés.
+
+\`\`\`python
+import pandas as pd, os
+
+c = pd.read_csv("colis.csv", sep=";")
+c["mois"] = c["date"].str[:7]
+for mois, g in c.groupby("mois"):
+    os.makedirs(f"colis/mois={mois}", exist_ok=True)
+    g.drop(columns="mois").to_csv(f"colis/mois={mois}/p0.csv", index=False)
+
+def lire(debut, fin):
+    dossiers = sorted(os.listdir("colis"))
+    utiles = [d for d in dossiers if debut <= d.split("=")[1] <= fin]
+    octets = sum(os.path.getsize(f"colis/{d}/p0.csv") for d in utiles)
+    tout = sum(os.path.getsize(f"colis/{d}/p0.csv") for d in dossiers)
+    return f"{len(utiles)} tiroir(s) sur {len(dossiers)}, {octets / tout:.0%}"
+
+print("décembre seul   :", lire("2025-12", "2025-12"))
+print("un trimestre    :", lire("2026-01", "2026-03"))
+\`\`\`
+
+\`\`\`resultat
+décembre seul   : 1 tiroir(s) sur 12, 14%
+un trimestre    : 3 tiroir(s) sur 12, 22%
+\`\`\`
+
+= Partition : Partie d’un tableau rangée à part, selon la valeur d’une colonne, pour ne lire que ce qui est utile.
+
+## Choisir la bonne colonne
+
+Une bonne colonne de partition a trois qualités.
+
+| Qualité | Bon exemple | Mauvais exemple |
+| On filtre presque toujours dessus | La date | Le poids |
+| Elle a peu de valeurs différentes | 12 mois, 14 communes | 9 668 numéros de colis |
+| Les tiroirs ont une taille proche | Les jours ouvrés | « France » et « Andorre » |
+
+Avec un tiroir par numéro de colis, on obtient 9 668 fichiers d’une ligne. C’est la maladie des **petits fichiers**.
+
+## La maladie des petits fichiers
+
+Ouvrir un fichier dans un stockage objet prend environ 50 millisecondes, qu’il soit minuscule ou énorme. Lire 100 Mo prend une seconde. Calculons pour 10 Go, avec dix lecteurs en parallèle.
+
+\`\`\`python
+def secondes(fichiers, go=10, ouvrir=.05, mo_s=100, lecteurs=10):
+    return (fichiers * ouvrir + go * 1000 / mo_s) / lecteurs
+
+for n in (20, 80, 1000, 100_000, 1_000_000):
+    mo = 10_000 / n
+    print(f"{n:>9} fichiers de {mo:8.2f} Mo : {secondes(n):8.0f} s")
+\`\`\`
+
+\`\`\`resultat
+       20 fichiers de   500.00 Mo :       10 s
+       80 fichiers de   125.00 Mo :       10 s
+     1000 fichiers de    10.00 Mo :       15 s
+   100000 fichiers de     0.10 Mo :      510 s
+  1000000 fichiers de     0.01 Mo :     5010 s
+\`\`\`
+
+Un million de miettes, et l’on passe une heure et demie à ouvrir des tiroirs. La cible courante est un fichier de **100 Mo à 1 Go**.
+
+D’où viennent les miettes ? D’un flux qui écrit toutes les dix secondes. D’une tâche répartie sur deux cents machines, qui écrit deux cents petits bouts. D’un excès de partitions. Le remède s’appelle la **compaction** : chaque nuit, on recolle.
+
+\`\`\`python
+def recoller(tailles, cible=128):
+    paquets, en_cours = [], 0
+    for t in sorted(tailles, reverse=True):
+        if en_cours + t > cible and en_cours:
+            paquets.append(en_cours); en_cours = 0
+        en_cours += t
+    return paquets + [en_cours]
+
+miettes = [3] * 200 + [40] * 12
+r = recoller(miettes)
+print(len(miettes), "fichiers deviennent", len(r))
+print("tailles en Mo :", r)
+\`\`\`
+
+\`\`\`resultat
+212 fichiers deviennent 9
+tailles en Mo : [120, 120, 120, 126, 126, 126, 126, 126, 90]
+\`\`\`
+
+!attention Partitionner par heure « pour aller plus vite » crée 8 760 tiroirs par an. Si chaque tiroir contient deux mégaoctets, tout ralentit. Commencez par le mois ou le jour. On descend à l’heure seulement si chaque tiroir garde au moins cent mégaoctets.
+
+## Et les autres colonnes ?
+
+On partitionne sur une colonne, deux au plus. Pour les autres filtres, on **trie** à l’intérieur de chaque fichier. Les minimums et maximums font le reste. Date en tiroirs, commune en tri : voilà une recette qui couvre la plupart des besoins.
+
+Certains outils récents proposent de regrouper automatiquement les lignes qui se ressemblent, sans tiroirs fixes. L’idée est la même : que les lignes lues ensemble dorment ensemble.
+
+? Le service veut chercher par jour et par commune. Il y a 14 communes et environ 2 Mo de données par jour. Que choisir ?
+~ Un tiroir par jour et par commune
++ Un tiroir par mois, avec un tri par commune
+~ Un tiroir par colis
+~ Aucun tiroir et aucun tri
+> Deux mégaoctets par jour, c’est trop peu pour un tiroir. Un mois fait une soixantaine de mégaoctets : c’est une taille raisonnable.
+
+?! Pigeonnier reçoit 1,5 Go de positions par an. Proposez une partition. Même question pour un opérateur qui en reçoit 3 To par jour.
+> Pigeonnier : 1,5 Go par an, soit 125 Mo par mois. Un tiroir par mois, un fichier par tiroir, trié par véhicule. Même un tiroir par an serait acceptable.
+> Opérateur : 3 To par jour, soit 125 Go par heure. Un tiroir par jour et par heure, chacun fait de 250 fichiers de 500 Mo environ, triés par région ou par antenne. La bonne taille de fichier est la même. C’est le nombre de tiroirs qui change.
+
+!scene Le meuble arrive. Omer range tout de suite une vis par tiroir. « C’est la maladie des petites vis », dit Perrine. Il vide le meuble dans un seul bocal. Ils cherchent un juste milieu.
+
+!retenir Une partition est un dossier par valeur d’une colonne très filtrée, avec peu de valeurs. Elle permet de sauter ce qui est inutile. Des fichiers trop petits ruinent tout : on vise 100 Mo à 1 Go et l’on recolle les miettes. Le reste se règle avec un tri.
+
+# Le lac, l’entrepôt et la maison sur la rive | 2
+
+« On met tout dans le lac, disait la brochure, et on verra plus tard. » Plus tard est arrivé. Le lac contient 400 dossiers. L’un s’appelle « test_NE_PAS_TOUCHER ». Personne n’y a touché. Personne ne sait pourquoi.
+
+## Trois lieux
+
+| | Le lac | L’entrepôt | La maison sur la rive |
+| Contient | Des fichiers bruts, de toute sorte | Des tables propres | Des fichiers, organisés en tables |
+| Écrire | Très facile | Il faut un schéma | Il faut un schéma, mais ouvert |
+| Lire | Il faut comprendre | Simple, en SQL | Simple, en SQL |
+| Coût du stockage | Bas | Plus élevé | Bas |
+| Risque | Le marécage | Le prix, la dépendance | Plus de choses à régler |
+
+Le **lac de données** garde tout, à bas prix. L’**entrepôt** garde ce qui est propre et prêt pour les bilans. Le troisième, en anglais « lakehouse », pose des tables fiables sur les fichiers du lac. C’est devenu la forme la plus courante pour les grands projets. Pour Pigeonnier, un petit entrepôt ou même une base suffirait.
+
+= Lac de données : Grand espace de stockage de fichiers bruts, de tous formats.
+= Entrepôt de données : Base organisée pour l’analyse, avec des tables nettoyées et documentées.
+
+## Trois étages, quoi qu’il arrive
+
+Quel que soit le lieu, on range en trois étages.
+
+%flux De la boue à la vitrine : Bronze : la donnée telle qu’elle arrive > Argent : nettoyée, typée, sans doublons > Or : prête pour une question précise
+
+Le bronze ne se modifie jamais. C’est la preuve. Si l’on découvre une erreur de calcul en mars, on refait l’argent et l’or depuis le bronze. Sans bronze, on refait… des excuses.
+
+\`\`\`python
+import json
+import pandas as pd
+
+bronze = pd.DataFrame(json.loads(l)
+                      for l in open("scans.jsonl", encoding="utf-8"))
+
+argent = bronze.drop_duplicates("id").copy()
+argent["minutes"] = (argent["heure"].str[:2].astype(int) * 60
+                     + argent["heure"].str[3:].astype(int))
+
+or_ = argent.pivot_table(index="colis", columns="etape", values="minutes")
+or_["attente_quai"] = or_["camion"] - or_["quai"]
+print("bronze :", len(bronze), "lignes")
+print("argent :", len(argent), "lignes,",
+      len(bronze) - len(argent), "doublons retirés")
+print("or     :", len(or_), "colis, attente moyenne au quai :",
+      round(or_["attente_quai"].mean()), "minutes")
+\`\`\`
+
+\`\`\`resultat
+bronze : 286 lignes
+argent : 267 lignes, 19 doublons retirés
+or     : 89 colis, attente moyenne au quai : 85 minutes
+\`\`\`
+
+Chaque étage a son lecteur. L’ingénieur regarde le bronze. L’analyste travaille dans l’argent. Gervaise ne voit que l’or. Elle demande souvent pourquoi il n’y a pas de platine.
+
+| Étage | On y fait | On n’y fait pas |
+| Bronze | Ajouter la date d’arrivée et la source | Corriger, supprimer |
+| Argent | Types, doublons, noms clairs | Des calculs propres à un service |
+| Or | Totaux, indicateurs | Des données que personne ne demande |
+
+## Le dessin en étoile
+
+Dans l’étage or, les tables ont souvent la même forme. Au centre, les **faits** : ce qui s’est passé, avec des nombres. Autour, les **dimensions** : qui, où, quand.
+
+\`\`\`schema
+TEMPS (_idJour, date, mois, jourFerie)
+COMMUNE (_idCommune, nom, tournee, km)
+TYPE_ENVOI (_idType, nom, delaiPromis)
+LIVRAISON (_idLivraison, poids, delai, retard, #idJour > TEMPS, #idCommune > COMMUNE, #idType > TYPE_ENVOI)
+\`\`\`
+
+On lit une étoile comme une phrase : « le délai moyen, par tournée, les jours fériés ». Chaque mot est une colonne. Voilà pourquoi ce dessin, qui a plus de trente ans, se porte toujours bien.
+
+= Table de faits : Table centrale d’une étoile, qui contient les événements et leurs mesures.
+= Dimension : Table qui décrit le contexte des faits, comme la date, le lieu ou le client.
+
+## Éviter le marécage
+
+Un lac devient un marécage quand plus personne ne sait ce qu’il contient. Quatre règles suffisent à l’éviter.
+
+1. Chaque dossier a un **propriétaire**, avec un prénom.
+2. Chaque dossier a une **fiche** de cinq lignes : contenu, source, fréquence, données personnelles, fin de vie.
+3. Rien n’entre sans passer par le bronze.
+4. Ce qui n’a pas été lu depuis un an est signalé, puis supprimé.
+
+!attention « On garde tout, ça servira peut-être » est interdit pour les données personnelles. Le RGPD exige un but et une durée. Un lac sans fin de vie est une infraction qui grandit chaque nuit.
+
+? Perrine découvre une erreur dans la règle de nettoyage utilisée depuis six mois. Qu’est-ce qui la sauve ?
+~ L’étage or
++ L’étage bronze, resté intact
+~ La mémoire d’Omer
+~ Une nouvelle machine
+> On corrige la règle et l’on recalcule l’argent et l’or, depuis la donnée brute.
+
+?! Classez dans le bon étage : a) le fichier CSV reçu de Diekirch ; b) le retard par tournée et par semaine ; c) les scans sans doublons ; d) les photos des étiquettes ; e) la liste des colis avec un délai négatif. Que faites-vous du dernier ?
+> a) Bronze. b) Or. c) Argent. d) Bronze. e) Ni l’un ni l’autre : une table à part, souvent appelée « quarantaine ». On y met ce qui ne passe pas les contrôles, avec la raison. On la regarde chaque semaine. Un délai négatif signale peut-être une horloge mal réglée.
+
+!scene Le dossier « test_NE_PAS_TOUCHER » est enfin ouvert, en présence de tous. Il contient une photo de Turbo, datée de 2019. « Bronze », décide Perrine. « Or », dit Omer.
+
+!retenir Le lac garde les fichiers bruts, l’entrepôt des tables propres, et la forme mixte pose des tables fiables sur des fichiers ouverts. On range en bronze, argent et or, sans jamais modifier le bronze. L’étage or a souvent la forme d’une étoile. Un propriétaire et une fiche évitent le marécage.
+
+# Des fichiers qui se souviennent | 2
+
+Lundi, 10 h. Perrine remplace les fichiers de décembre par une version corrigée. Au même moment, Mme Pesch lance son bilan. Elle lit la moitié des anciens fichiers et la moitié des nouveaux. Total : 14 % de colis en trop. « L’année est excellente ! » annonce Gervaise. Pas longtemps.
+
+## Ce qui manque à un dossier de fichiers
+
+Une base de données promet que l’on voit **tout ou rien** d’un changement. Un dossier de fichiers ne promet rien. Pendant qu’on en remplace deux cents, un lecteur voit un mélange.
+
+Les **formats de table ouverts** ajoutent ce qui manque. Les plus connus sont **Apache Iceberg** et **Delta Lake**. Leur idée tient en une phrase : on ne remplace pas les fichiers, on ajoute un **journal** qui dit lesquels comptent.
+
+%flux Changer sans déranger : Écrire de nouveaux fichiers, à côté > Écrire une nouvelle liste des fichiers valables > Déplacer d’un coup l’étiquette « version actuelle » > Les lecteurs en cours finissent sur l’ancienne liste
+
+= Format de table ouvert : Ensemble de règles qui transforme un dossier de fichiers en table fiable, avec versions et changements sans mélange.
+= Voyage dans le temps : Possibilité de lire une table telle qu’elle était à une version ou à une date passée.
+
+## En construire un
+
+\`\`\`python
+class Table:
+    def __init__(self):
+        self.fichiers, self.versions = {}, [[]]      # version 0 : vide
+
+    def ecrire(self, ajouts, retirer=()):
+        actuelle = [f for f in self.versions[-1] if f not in retirer]
+        for nom, lignes in ajouts.items():
+            assert nom not in self.fichiers, "un fichier ne change jamais"
+            self.fichiers[nom] = lignes
+            actuelle.append(nom)
+        self.versions.append(actuelle)               # d'un seul coup
+        return len(self.versions) - 1
+
+    def lire(self, version=-1):
+        return [l for f in self.versions[version] for l in self.fichiers[f]]
+
+t = Table()
+t.ecrire({"nov.parquet": [("CP1", 12), ("CP2", 9)]})
+v = t.ecrire({"dec.parquet": [("CP3", 30), ("CP3", 30), ("CP4", 21)]})
+print("version", v, ":", len(t.lire()), "lignes")
+
+v = t.ecrire({"dec-corrige.parquet": [("CP3", 30), ("CP4", 21)]},
+             retirer=["dec.parquet"])
+print("version", v, ":", len(t.lire()), "lignes")
+print("hier    :", len(t.lire(version=v - 1)), "lignes")
+print("fichiers gardés :", len(t.fichiers))
+\`\`\`
+
+\`\`\`resultat
+version 2 : 5 lignes
+version 3 : 4 lignes
+hier    : 5 lignes
+fichiers gardés : 3
+\`\`\`
+
+Mme Pesch, qui avait commencé sur la version 2, finit sur la version 2. Elle voit l’ancien décembre en entier, ou le nouveau en entier. Jamais une soupe des deux.
+
+Et l’on a gagné un cadeau : le **voyage dans le temps**. On peut relire la table d’hier, comparer, revenir en arrière. Pour refaire exactement le calcul d’un modèle, on note la version de la table.
+
+## Deux personnes en même temps
+
+Perrine et Lucien écrivent tous les deux à partir de la version 7. Qui gagne ? Le premier. Le second apprend que la version a changé, relit, et recommence. On parle de contrôle **optimiste** : on suppose que tout ira bien, et l’on vérifie au dernier moment.
+
+\`\`\`python
+def valider(table, base, ajouts):
+    if len(table.versions) - 1 != base:
+        return f"refusé, relisez la version {len(table.versions) - 1}"
+    return f"accepté : version {table.ecrire(ajouts)}"
+
+vue = len(t.versions) - 1
+print("Perrine :", valider(t, vue, {"p.parquet": [("CP5", 8)]}))
+print("Lucien  :", valider(t, vue, {"l.parquet": [("CP6", 7)]}))
+print("Lucien  :", valider(t, vue + 1, {"l.parquet": [("CP6", 7)]}))
+\`\`\`
+
+\`\`\`resultat
+Perrine : accepté : version 4
+Lucien  : refusé, relisez la version 4
+Lucien  : accepté : version 5
+\`\`\`
+
+## Changer les colonnes sans casser
+
+Ajouter une colonne ne réécrit rien : les anciens fichiers répondent « vide ». Renommer non plus, car chaque colonne a un numéro caché. Changer un texte en nombre, en revanche, demande une réécriture. On vérifie toujours les tables qui dépendent de celle-ci.
+
+## Le ménage
+
+Les vieux fichiers restent, puisqu’une ancienne version en a besoin. La table grossit. On règle donc une durée, par exemple trente jours, puis une tâche supprime ce qui n’est plus utile à aucune version gardée.
+
+!attention Le voyage dans le temps et le droit à l’effacement se contredisent. Quand une personne demande la suppression de ses données, la ligne disparaît de la version actuelle, mais dort encore dans les anciennes. Tant que le ménage n’est pas passé, elle existe toujours. Réglez la durée en conséquence.
+
+## Lequel choisir ?
+
+| Question | Réponse courte |
+| Iceberg ou Delta ? | Les deux sont solides et se rapprochent beaucoup depuis 2025 |
+| Que regarder ? | Ce que lisent déjà vos outils |
+| Faut-il un catalogue ? | Oui : c’est lui qui garde l’étiquette « version actuelle » |
+| En ai-je besoin ? | Si plusieurs programmes écrivent, ou au-delà de quelques centaines de Go |
+
+La troisième version d’Iceberg, adoptée par la plupart des grands outils en 2026, sait par exemple marquer des lignes supprimées sans réécrire tout un fichier. Pour Pigeonnier, une base ordinaire fait déjà tout cela. On n’achète pas un voilier pour traverser une flaque.
+
+? Pendant que Perrine corrige la table, Mme Pesch lit. Que voit-elle avec un format de table ouvert ?
+~ Un mélange des deux versions
++ Une version entière, l’ancienne ou la nouvelle
+~ Une erreur
+~ Rien pendant dix minutes
+> L’étiquette se déplace d’un seul coup. Un lecteur finit toujours sur la liste avec laquelle il a commencé.
+
+?! Ajoutez à la classe \`Table\` une méthode \`menage(garder)\` qui ne conserve que les dernières versions et supprime les fichiers devenus inutiles. Combien de fichiers restent si l’on garde deux versions ?
+> \`\`\`python
+> def menage(table, garder):
+>     gardees = table.versions[-garder:]
+>     utiles = {f for v in gardees for f in v}
+>     vieux = sorted(set(table.fichiers) - utiles)
+>     for f in vieux:
+>         del table.fichiers[f]
+>     table.versions = gardees
+>     return vieux
+>
+> print("supprimés :", menage(t, garder=2))
+> print("restent   :", len(t.fichiers), "fichiers")
+> \`\`\`
+> \`\`\`resultat
+> supprimés : ['dec.parquet']
+> restent   : 4 fichiers
+> \`\`\`
+> Seul l’ancien fichier de décembre part. Après le ménage, on ne peut plus revenir à la version qui le contenait. C’est le prix, et parfois le but.
+
+!scene Gervaise doit annoncer que l’année n’est pas excellente, seulement bonne. « On peut revenir à la version d’avant ? » demande-t-elle. « Pour les fichiers, oui », dit Perrine.
+
+!retenir Un format de table ouvert ajoute un journal à un dossier de fichiers. Les changements sont vus en entier ou pas du tout, on peut relire le passé, et deux écritures simultanées ne s’écrasent pas. On règle le ménage, en pensant à l’effacement des données personnelles. Une petite entreprise s’en passe très bien.
+
+# Cent commis et une addition | 2
+
+En 1890, il fallait compter les habitants des États-Unis à la main. On l’a fait avec des centaines de commis, chacun sur sa pile. À Bettembourg, Gervaise veut le total des kilos livrés depuis 1987. Les bons sont dans quarante cartons. Elle réunit la famille, dix cousins, et une pizza. L’informatique répartie vient d’arriver.
+
+## Le principe
+
+1. On **coupe** les données en morceaux.
+2. Chaque commis calcule un petit résultat sur le sien. C’est l’étape **map**.
+3. On **regroupe** les petits résultats qui portent sur la même clé.
+4. On **réduit** chaque groupe à un seul résultat. C’est l’étape **reduce**.
+
+Un cousin ne lit qu’un carton. Il écrit sur un papier : « Wiltz, 412 kilos. Remich, 98 kilos. » Personne ne transporte les cartons. On ne fait voyager que les papiers.
+
+%flux Le total par commune : Quarante cartons > Un papier par carton > Un tas de papiers par commune > Un total par commune
+
+= Map : Étape où chaque machine calcule, seule, un petit résultat sur son morceau.
+= Reduce : Étape où l’on fusionne les petits résultats d’une même clé.
+
+## Le faire tourner
+
+\`\`\`python
+import csv
+from collections import defaultdict
+
+lignes = list(csv.DictReader(open("colis.csv", encoding="utf-8"),
+                             delimiter=";"))
+cartons = [lignes[i::8] for i in range(8)]
+
+def cousin(carton):                              # map
+    papier = defaultdict(float)
+    for l in carton:
+        papier[l["commune"]] += float(l["poids"])
+    return papier
+
+papiers = [cousin(c) for c in cartons]
+
+tas = defaultdict(list)                          # regroupement
+for p in papiers:
+    for commune, kilos in p.items():
+        tas[commune].append(kilos)
+
+total = {c: sum(k) for c, k in tas.items()}      # reduce
+for c, k in sorted(total.items(), key=lambda x: -x[1])[:4]:
+    print(f"{c:18} {k:7.1f} kg")
+print("lignes lues :", len(lignes),
+      "| papiers échangés :", sum(map(len, papiers)))
+\`\`\`
+
+\`\`\`resultat
+Luxembourg          6793.2 kg
+Esch-sur-Alzette    3914.8 kg
+Dudelange           2408.1 kg
+Differdange         2242.2 kg
+lignes lues : 9668 | papiers échangés : 112
+\`\`\`
+
+9 668 lignes ont été lues. Seulement 112 nombres ont voyagé. Tout l’art du calcul réparti est là : **faire voyager le moins possible**.
+
+## Ce qui se réduit bien, ce qui se réduit mal
+
+Un total de totaux est un total. Une moyenne de moyennes n’est pas une moyenne.
+
+| Calcul | Que met-on sur le papier ? | Facile ? |
+| Somme, nombre | La somme, le nombre | Oui |
+| Maximum | Le maximum | Oui |
+| Moyenne | La somme **et** le nombre | Oui, avec deux valeurs |
+| Écart-type | Nombre, somme, somme des carrés | Oui, avec trois valeurs |
+| Médiane exacte | Toutes les valeurs… | Non |
+| Nombre de clients différents | Tous les noms… | Non, sauf à peu près |
+
+Vérifions la moyenne.
+
+\`\`\`python
+grands = [lignes[:9000], lignes[9000:]]          # deux cartons inégaux
+def resume(c):
+    p = [float(l["delai"]) for l in c]
+    return sum(p), len(p)
+
+r = [resume(c) for c in grands]
+moyennes = [s / n for s, n in r]
+print("moyenne des moyennes :", round(sum(moyennes) / 2, 2))
+print("vraie moyenne        :",
+      round(sum(s for s, _ in r) / sum(n for _, n in r), 2))
+\`\`\`
+
+\`\`\`resultat
+moyenne des moyennes : 13.42
+vraie moyenne        : 12.46
+\`\`\`
+
+La différence paraît petite. Sur un salaire, une température de réfrigérateur ou un prix, elle finit en réclamation.
+
+## Et si un cousin tombe malade ?
+
+Avec dix cousins, c’est rare. Avec mille machines, il y en a toujours une en panne. L’idée géniale est de rendre la panne ennuyeuse : le carton existe toujours, donc on le donne à un autre cousin. On ne recommence pas tout.
+
+Il y a aussi le cousin **lent**. Tout le monde a fini, sauf lui. Les outils modernes donnent alors son carton à un second cousin, en double, et prennent le premier qui finit.
+
+\`\`\`python
+durees = [5, 6, 5, 7, 6, 5, 31, 6]               # minutes
+print("fin sans aide :", max(durees), "minutes")
+limite = 2 * sorted(durees)[len(durees) // 2]    # deux fois la médiane
+aide = [min(d, limite + 6) if d > limite else d for d in durees]
+print("fin avec un second essai :", max(aide), "minutes")
+\`\`\`
+
+\`\`\`resultat
+fin sans aide : 31 minutes
+fin avec un second essai : 18 minutes
+\`\`\`
+
+!attention Cette ruse suppose que refaire deux fois le même carton ne change rien. Si le cousin **envoie un courriel** par ligne, deux cousins envoient deux courriels. Un morceau de calcul doit rendre un résultat, et ne rien faire d’autre.
+
+## D’hier à aujourd’hui
+
+Google a décrit cette méthode en 2004. Un outil libre, Hadoop, l’a rendue populaire. Il écrivait tout sur le disque à chaque étape, ce qui était solide et lent. Aujourd’hui, on n’écrit presque plus de map et de reduce soi-même. On écrit du SQL, et un moteur comme Spark s’occupe des cousins. Mais quand un calcul rame, la cause se trouve toujours dans l’une de ces quatre étapes.
+
+? Quel calcul peut-on faire en ne transportant qu’un nombre par carton ?
+~ La médiane exacte
++ Le poids maximum
+~ La liste des clients différents
+~ La moyenne exacte
+> Le plus grand des plus grands est le plus grand. Pour la moyenne, il faut deux nombres : la somme et le compte.
+
+?! Calculez le taux de retard par type d’envoi avec les huit cartons. Que doit contenir chaque papier ?
+> \`\`\`python
+> def cousin2(carton):
+>     p = defaultdict(lambda: [0, 0])
+>     for l in carton:
+>         p[l["type"]][0] += int(l["retard"])
+>         p[l["type"]][1] += 1
+>     return p
+>
+> final = defaultdict(lambda: [0, 0])
+> for p in map(cousin2, cartons):
+>     for t, (r, n) in p.items():
+>         final[t][0] += r
+>         final[t][1] += n
+> for t, (r, n) in sorted(final.items()):
+>     print(f"{t:8} {r:4} retards sur {n:5} : {r / n:.1%}")
+> \`\`\`
+> \`\`\`resultat
+> express   416 retards sur  1725 : 24.1%
+> normal    296 retards sur  7943 : 3.7%
+> \`\`\`
+> Chaque papier porte deux nombres par type : les retards et le total. Avec le taux seul, on ne pourrait plus réunir les papiers correctement.
+
+!scene Le cousin Ferdinand n’a rendu aucun papier. On ouvre son carton. Il s’est endormi dedans. « Reprise sur un autre cousin », annonce Perrine. La pizza, elle, a été répartie en quatre minutes, sans aucune perte.
+
+!retenir On coupe, on calcule sur chaque morceau, on regroupe par clé, on réduit. Seuls les petits résultats voyagent. Une somme et un compte suffisent pour une moyenne, jamais une moyenne de moyennes. Une panne se répare en refaisant un morceau, à condition que le morceau n’ait pas d’autre effet.
+
+# Spark ou l’art de ne rien faire trop tôt | 2
+
+Perrine écrit six lignes de Spark et lance. L’ordinateur répond immédiatement. Elle est impressionnée. Puis elle comprend qu’il n’a rien fait. Il a seulement noté. « Il est comme mon neveu », dit Mme Pesch.
+
+## Le chef, les ouvriers
+
+**Apache Spark** est le moteur de calcul réparti le plus répandu. Sa version 4.3 date d’octobre 2026. Un programme, le **pilote**, prépare le plan. Des **exécuteurs**, sur plusieurs machines, font le travail. Le pilote ne doit jamais recevoir toutes les données. C’est un chef de chantier : si on lui apporte toutes les briques, il disparaît dessous.
+
+| Mot | En clair |
+| Pilote | Celui qui lit votre code et fait le plan |
+| Exécuteur | Celui qui calcule sur une machine |
+| Partition | Un morceau de données, traité par un ouvrier |
+| Tâche | Le travail sur un morceau |
+| Étape | Un groupe de tâches entre deux grands déménagements |
+
+\`\`\`python
+# À LIRE
+from pyspark.sql import SparkSession, functions as F
+
+spark = SparkSession.builder.appName("retards").getOrCreate()
+colis = spark.read.parquet("s3://pigeonnier/colis/")
+
+bilan = (colis
+    .filter(F.col("date") >= "2025-12-01")
+    .groupBy("commune")
+    .agg(F.count("*").alias("colis"), F.avg("retard").alias("retard"))
+    .orderBy(F.desc("retard")))
+
+bilan.show(5)
+\`\`\`
+
+Si vous connaissez pandas ou SQL, vous lisez presque tout. Et l’on peut écrire la même chose en SQL, avec \`spark.sql\`. Le moteur fait exactement le même plan.
+
+= Exécution paresseuse : Façon de travailler où l’outil note les opérations et ne calcule qu’au moment où l’on demande un résultat.
+
+## Paresseux, donc malin
+
+Les lignes \`filter\` et \`groupBy\` ne calculent rien. Seule \`show\` déclenche le travail. Entre-temps, Spark regarde tout le plan et l’améliore. Voici une maquette de ce comportement.
+
+\`\`\`python
+import pandas as pd
+
+class Paresseux:
+    def __init__(self, etapes=()):
+        self.etapes = list(etapes)
+    def _plus(self, e): return Paresseux(self.etapes + [e])
+    def garder(self, col, valeur): return self._plus(("garder", col, valeur))
+    def choisir(self, *cols): return self._plus(("choisir", cols))
+    def plan(self):
+        # les filtres passent d'abord : moins de lignes pour la suite
+        return sorted(self.etapes, key=lambda e: e[0] != "garder")
+    def montrer(self):
+        d = pd.read_csv("colis.csv", sep=";")
+        for e in self.plan():
+            avant = len(d)
+            d = d[d[e[1]] == e[2]] if e[0] == "garder" else d[list(e[1])]
+            print(f"{e[0]:8} {str(e[1]):28} {avant:5} puis {len(d):5}")
+        return d
+
+p = Paresseux().choisir("commune", "delai").garder("commune", "Wiltz")
+print("rien n'a été calculé,", len(p.etapes), "étapes notées")
+print("résultat :", round(p.montrer()["delai"].mean(), 1), "heures")
+\`\`\`
+
+\`\`\`resultat
+rien n'a été calculé, 2 étapes notées
+garder   commune                       9668 puis   509
+choisir  ('commune', 'delai')           509 puis   509
+résultat : 19.3 heures
+\`\`\`
+
+On avait écrit le choix des colonnes d’abord et le filtre ensuite. La maquette a échangé les deux. Le vrai Spark fait bien plus : il saute des fichiers entiers, ne lit que les colonnes utiles, et change de stratégie en cours de route s’il découvre qu’une table est petite.
+
+## Lire un plan
+
+La commande \`explain\` montre le plan. On le lit de bas en haut.
+
+\`\`\`texte
+titre Un plan simplifié
+Sort [retard DESC]
++- Exchange  (regrouper par retard)        <- déménagement
+   +- HashAggregate [commune]
+      +- Exchange  (regrouper par commune) <- déménagement
+         +- HashAggregate [commune]        (petit papier de chaque cousin)
+            +- Filter (date >= 2025-12-01)
+               +- Scan parquet [date, commune, retard]
+\`\`\`
+
+Vous reconnaissez les cousins : un calcul sur chaque morceau, un déménagement, un second calcul. Le mot **Exchange** est celui qu’il faut chercher. C’est là que les données voyagent, et que le temps passe.
+
+## Les cinq erreurs de débutant
+
+1. **\`collect()\` sur un gros tableau.** Tout arrive chez le pilote. Il tombe. On demande un résumé ou un échantillon.
+2. **Une fonction Python ligne par ligne.** Chaque ligne fait l’aller-retour entre deux mondes. On utilise les fonctions de Spark, ou des fonctions qui travaillent par paquets.
+3. **Refaire dix fois le même début.** Sans \`cache()\`, chaque \`show\` relit tout.
+4. **Mille petits fichiers en sortie.** On recolle avant d’écrire.
+5. **Spark pour 2 Go.** Le démarrage dure plus longtemps que le calcul.
+
+!attention Un groupe de machines Spark oublié le vendredi soir coûte tout le week-end. Réglez l’arrêt automatique après dix ou vingt minutes sans travail. C’est la première case à cocher, avant même le nombre de machines.
+
+## Faut-il apprendre Spark ?
+
+Si vos données dépassent régulièrement quelques centaines de gigaoctets, ou si votre entreprise l’utilise déjà : oui. Sinon, apprenez d’abord bien le SQL. Il sert partout, y compris dans Spark. Vous passerez de l’un à l’autre en une semaine.
+
+? Pourquoi \`filter\` rend-il la main tout de suite dans Spark ?
+~ Parce que Spark est très rapide
++ Parce qu’il note l’opération sans la calculer
+~ Parce que le filtre est vide
+~ Parce que les données sont petites
+> Le calcul part au moment où l’on demande un résultat. En attendant, Spark améliore le plan.
+
+?! Ajoutez à la maquette une vérification : si une colonne utilisée dans un filtre n’est pas dans le choix des colonnes, que se passe-t-il ? Essayez de garder les colis de Wiltz en ne choisissant que \`delai\`.
+> \`\`\`python
+> q = Paresseux().choisir("delai").garder("commune", "Wiltz")
+> print(len(q.montrer()), "colis")
+> \`\`\`
+> \`\`\`resultat
+> garder   commune                       9668 puis   509
+> choisir  ('delai',)                     509 puis   509
+> 509 colis
+> \`\`\`
+> Cela marche, car le filtre passe d’abord. Dans l’ordre écrit, pandas aurait refusé : la colonne commune aurait déjà disparu. Un plan réordonné n’est pas seulement plus rapide, il est parfois plus indulgent.
+
+!scene « Le plan est prêt », dit Lucien à Gervaise. « Et le calcul ? » « Il attend que vous demandiez le résultat. » Gervaise le regarde longuement. « Lucien, je vous demande le résultat. »
+
+!retenir Spark répartit un calcul entre des exécuteurs, sous la direction d’un pilote. Il note tout, améliore le plan, et ne calcule qu’à la demande. On lit le plan en cherchant les déménagements. On ne ramène jamais tout chez le pilote, et l’on ne sort pas Spark pour deux gigaoctets.
+
+# Le grand déménagement | 2
+
+Le calcul de Perrine tourne sur dix machines. À 14 h, neuf ont fini. La dixième travaille encore à 17 h. Elle a reçu tous les colis de Luxembourg-Ville. Les autres se partagent le reste du pays. « C’est toujours les mêmes qui bossent », commente Omer.
+
+## Pourquoi tout le monde doit bouger
+
+Pour faire un total par commune, tous les papiers d’une même commune doivent arriver sur la même machine. On envoie donc chaque ligne vers une machine choisie d’après sa clé. En anglais, cela s’appelle un **shuffle**, comme mélanger des cartes.
+
+\`\`\`python
+import hashlib, csv, textwrap
+from collections import Counter
+
+def machine(cle, n=5):
+    return int(hashlib.md5(cle.encode()).hexdigest(), 16) % n
+
+lignes = list(csv.DictReader(open("colis.csv", encoding="utf-8"),
+                             delimiter=";"))
+charge = Counter(machine(l["commune"]) for l in lignes)
+for m in range(5):
+    villes = sorted({l["commune"] for l in lignes
+                     if machine(l["commune"]) == m})
+    print(textwrap.fill(f"{m} {charge[m]:5}  {', '.join(villes)}", 58,
+          subsequent_indent=" " * 9, break_on_hyphens=False))
+\`\`\`
+
+\`\`\`resultat
+0  3914  Clervaux, Differdange, Luxembourg, Remich
+1   370  Grevenmacher
+2  2735  Dudelange, Esch-sur-Alzette, Ettelbruck
+3   893  Diekirch, Wiltz
+4  1756  Bettembourg, Echternach, Mersch,
+         Mondorf-les-Bains
+\`\`\`
+
+Le calcul de la machine s’appelle un **hachage**. Il transforme un texte en nombre, toujours le même pour le même texte. Deux colis de Wiltz vont donc forcément au même endroit.
+
+Mais regardez la charge. Une machine reçoit bien plus que les autres. Le calcul finira quand elle finira.
+
+= Shuffle : Déplacement des lignes entre machines pour réunir celles qui ont la même clé. C’est l’étape la plus lente.
+= Déséquilibre : Situation où une machine reçoit beaucoup plus de données que les autres, à cause d’une clé très fréquente.
+
+## Voir le déséquilibre
+
+\`\`\`python
+import matplotlib.pyplot as plt
+
+c = Counter(l["commune"] for l in lignes).most_common()
+fig, ax = plt.subplots(figsize=(8, 3.6))
+b = ax.bar([x for x, _ in c], [n for _, n in c], color="#9ccbe8")
+b[0].set_color("#e30613")
+ax.axhline(len(lignes) / len(c), color="#0b6aa2", ls="--",
+           label="si tout était égal")
+ax.set_ylabel("colis")
+ax.tick_params(axis="x", rotation=60)
+ax.legend(frameon=False)
+\`\`\`
+
+\`\`\`figure
+ia7/toujours_les_memes
+Une seule commune reçoit un quart des colis. La machine qui la traite finit la dernière.
+\`\`\`
+
+Presque toutes les données réelles ressemblent à cela. Un client commande plus que mille autres. Un pays domine. Et la valeur la plus fréquente de toutes est souvent… l’absence de valeur. Des millions de lignes sans numéro de client arrivent sur la même machine.
+
+## Trois remèdes
+
+**Résumer avant d’envoyer.** Chaque machine fait d’abord son petit total. Pour Luxembourg, on n’envoie plus 2 500 lignes, mais une par machine. Les moteurs modernes le font seuls pour les sommes et les comptes.
+
+**Saler la clé.** On coupe chaque grosse clé en morceaux, au hasard : « Luxembourg-0 », « Luxembourg-1 », et ainsi de suite. Ici, deux cents petits morceaux. Chaque morceau va ailleurs. Puis on réunit les morceaux.
+
+\`\`\`python
+import random
+h = random.Random(3)
+nombre = Counter(l["commune"] for l in lignes)
+
+def salee(commune, grains=200):
+    if nombre[commune] > 400:                 # les grosses clés
+        return f"{commune}-{h.randrange(grains)}"
+    return commune
+
+avant = Counter(machine(l["commune"]) for l in lignes)
+apres = Counter(machine(salee(l["commune"])) for l in lignes)
+for nom, k in (("sans sel", avant), ("avec sel", apres)):
+    pire = max(k.values())
+    print(f"{nom} : {sorted(k.values(), reverse=True)}")
+    print(f"  la pire : {pire / (len(lignes) / 5):.1f} fois la moyenne")
+\`\`\`
+
+\`\`\`resultat
+sans sel : [3914, 2735, 1756, 893, 370]
+  la pire : 2.0 fois la moyenne
+avec sel : [2236, 2124, 2019, 1935, 1354]
+  la pire : 1.2 fois la moyenne
+\`\`\`
+
+La machine la plus chargée respire, et le calcul finit plus tôt. Il reste un peu d’écart : les petites communes, elles, n’ont pas été coupées.
+
+**Traiter les absents à part.** Les lignes sans clé ne correspondent à personne. On les met de côté avant le déménagement.
+
+| Remède | Quand | Coût |
+| Résumer avant | Sommes, comptes, maximums | Aucun, souvent automatique |
+| Saler | Jointure ou calcul complexe avec une clé énorme | Une étape de plus |
+| Écarter les vides | Toujours à vérifier | Une ligne de code |
+
+!attention Avant de saler, regardez si le moteur sait le faire. Depuis sa version 3, Spark repère en route les partitions trop grosses et les coupe, dans beaucoup de jointures. On n’ajoute du sel que si le plat en manque.
+
+## Combien de morceaux ?
+
+Trop peu de morceaux, et chacun déborde de la mémoire. Trop, et l’on passe son temps à les gérer. Un repère : **entre 100 et 200 Mo par morceau**, et deux à quatre morceaux par processeur.
+
+\`\`\`python
+def morceaux(go, coeurs, cible_mo=150):
+    par_taille = go * 1000 / cible_mo
+    return round(max(par_taille, 2 * coeurs))
+
+for go, coeurs in ((5, 16), (300, 64), (4000, 256)):
+    print(f"{go:5} Go sur {coeurs:3} processeurs :",
+          morceaux(go, coeurs), "morceaux")
+\`\`\`
+
+\`\`\`resultat
+    5 Go sur  16 processeurs : 33 morceaux
+  300 Go sur  64 processeurs : 2000 morceaux
+ 4000 Go sur 256 processeurs : 26667 morceaux
+\`\`\`
+
+? Neuf tâches sur dix finissent en deux minutes, la dixième en une heure. Quelle est la cause la plus probable ?
+~ Une machine trop vieille
++ Une clé beaucoup plus fréquente que les autres
+~ Un réseau trop rapide
+~ Un fichier trop bien trié
+> C’est la signature du déséquilibre. On regarde quelle clé arrive sur cette tâche.
+
+?! Dans les colis, comptez combien de lignes voyageraient sans résumé préalable, puis avec un résumé fait sur huit cartons. Quel est le gain ?
+> \`\`\`python
+> cartons = [lignes[i::8] for i in range(8)]
+> avec = sum(len({l["commune"] for l in c}) for c in cartons)
+> print("sans résumé :", len(lignes), "lignes")
+> print("avec résumé :", avec, "lignes")
+> print("gain :", round(len(lignes) / avec), "fois moins")
+> \`\`\`
+> \`\`\`resultat
+> sans résumé : 9668 lignes
+> avec résumé : 112 lignes
+> gain : 86 fois moins
+> \`\`\`
+> Quatorze communes, huit cartons : 112 petits totaux. Avec des milliards de lignes, il y en aurait toujours 112. C’est pourquoi une somme par commune ne coûte presque rien, même sur une montagne de données.
+
+!scene Omer réorganise le quai. « Luxembourg-Ville, désormais, c’est quatre équipes. » Il a écrit « Luxembourg-0 » à « Luxembourg-3 » sur des gilets. Le quatrième livreur demande pourquoi il s’appelle zéro. « C’est l’informatique », répond Omer.
+
+!retenir Pour réunir une même clé, les lignes voyagent entre machines : c’est l’étape lente. Une clé trop fréquente surcharge une machine et retarde tout. On résume avant d’envoyer, on sale les clés énormes, on écarte les clés vides, et l’on vise des morceaux de 100 à 200 Mo.
+
+# Marier deux géants | 2
+
+Perrine veut réunir les colis et les communes. Dix mille lignes d’un côté, quatorze de l’autre. « Facile. » Puis elle veut réunir les colis et les positions des camionnettes. Dix mille d’un côté, vingt-quatre millions de l’autre. L’ordinateur devient chaud. Croire que toutes les jointures se valent est une erreur que l’on fait une fois.
+
+## Trois façons de faire
+
+| Méthode | L’image | Quand |
+| Comparer tout avec tout | Chacun serre la main de tout le monde | Jamais, sauf minuscule |
+| Distribuer la petite table | On donne la liste des communes à chaque ouvrier | Une table petite, l’autre immense |
+| Ranger les deux par clé | Deux files triées avancent ensemble | Deux tables immenses |
+
+\`\`\`python
+import csv
+colis = list(csv.DictReader(open("colis.csv", encoding="utf-8"),
+                            delimiter=";"))
+communes = list(csv.DictReader(open("communes.csv", encoding="utf-8"),
+                               delimiter=";"))
+
+essais = 0
+for c in colis[:500]:                         # tout avec tout
+    for v in communes:
+        essais += 1
+        if v["commune"] == c["commune"]:
+            break
+print("en comparant tout :", essais, "comparaisons pour 500 colis")
+
+table = {v["commune"]: v["tournee"] for v in communes}   # dictionnaire
+resultat = [(c["numero"], table[c["commune"]]) for c in colis]
+print("avec un dictionnaire :", len(table), "écritures puis",
+      len(colis), "lectures")
+print(resultat[:2])
+\`\`\`
+
+\`\`\`resultat
+en comparant tout : 3141 comparaisons pour 500 colis
+avec un dictionnaire : 14 écritures puis 9668 lectures
+[('CP00001', 'Est'), ('CP00002', 'Centre')]
+\`\`\`
+
+Le dictionnaire change tout. On construit une petite table de correspondance, puis chaque colis trouve sa tournée en un geste. Dans un groupe de machines, on **envoie** ce petit dictionnaire à tout le monde. Les colis, eux, ne bougent pas. Pas de déménagement.
+
+= Jointure par diffusion : Jointure où la petite table est copiée sur chaque machine, ce qui évite de déplacer la grande.
+
+En Spark, on peut le demander explicitement : \`colis.join(F.broadcast(communes), "commune")\`. Le moteur le fait seul si la table pèse moins de quelques dizaines de mégaoctets.
+
+## Deux files triées
+
+Quand les deux tables sont énormes, aucune ne tient en mémoire. On trie les deux par la même clé, puis on avance dans les deux files, comme deux personnes qui comparent des listes alphabétiques.
+
+\`\`\`python
+def fusion(a, b):
+    """a et b : listes triées de (clé, valeur). b sans doublon de clé."""
+    i, sortie, pas = 0, [], 0
+    for cle, va in a:
+        while i < len(b) and b[i][0] < cle:
+            i += 1; pas += 1
+        pas += 1
+        if i < len(b) and b[i][0] == cle:
+            sortie.append((cle, va, b[i][1]))
+    return sortie, pas
+
+a = sorted((c["commune"], c["numero"]) for c in colis)
+b = sorted((v["commune"], v["tournee"]) for v in communes)
+s, pas = fusion(a, b)
+print(len(s), "colis réunis en", pas, "pas")
+\`\`\`
+
+\`\`\`resultat
+9668 colis réunis en 9681 pas
+\`\`\`
+
+On n’est jamais revenu en arrière. La mémoire ne contient que deux lignes à la fois. Le prix est ailleurs : trier et déplacer les deux géants.
+
+Si les deux tables ont déjà été rangées par la même clé, au moment de les écrire, le prix disparaît. Les tables que l’on marie tous les jours méritent ce soin.
+
+## Les pièges
+
+**L’explosion.** Une clé présente dix fois à gauche et dix fois à droite donne cent lignes. Avec les vides, cela peut donner des milliards.
+
+\`\`\`python
+import pandas as pd
+
+g = pd.DataFrame({"client": [1, 1, 1, 2], "colis": list("abcd")})
+d = pd.DataFrame({"client": [1, 1, 2], "appel": ["lundi", "mardi", "jeudi"]})
+j = g.merge(d, on="client")
+print(len(g), "x", len(d), "donne", len(j), "lignes")
+try:
+    g.merge(d, on="client", validate="many_to_one")
+except pd.errors.MergeError as e:
+    print("refusé :", type(e).__name__)
+\`\`\`
+
+\`\`\`resultat
+4 x 3 donne 7 lignes
+refusé : MergeError
+\`\`\`
+
+Trois colis et deux appels du client 1 donnent six lignes. La somme des poids est comptée deux fois. L’option \`validate\` de pandas pose la question à votre place.
+
+**Les types différents.** \`"42"\` et \`42\` ne se marient pas. Il n’y a pas d’erreur, seulement zéro ligne.
+
+**La clé presque unique.** « Müller, Luxembourg » désigne plusieurs personnes.
+
+!attention Après chaque jointure, comptez. Combien de lignes avant, combien après, combien sans correspondance ? Trois nombres. Ils attrapent la grande majorité des erreurs de bilan.
+
+## Marier dans le temps
+
+Quelle était la position de la camionnette **au moment** de la livraison ? Il n’y a pas de clé exacte. On cherche la dernière position connue avant l’heure donnée. pandas a une fonction pour cela.
+
+\`\`\`python
+livre = pd.DataFrame({"heure": pd.to_datetime(["10:07", "10:31"],
+                      format="%H:%M"), "colis": ["CP1", "CP2"]})
+pos = pd.DataFrame({"heure": pd.to_datetime(
+    ["10:00", "10:05", "10:10", "10:30"], format="%H:%M"),
+    "lieu": ["Mersch", "Colmar-Berg", "Ettelbruck", "Diekirch"]})
+r = pd.merge_asof(livre, pos, on="heure",
+                  tolerance=pd.Timedelta("5min"))
+print(r.assign(heure=r["heure"].dt.strftime("%H:%M")).to_string(index=False))
+\`\`\`
+
+\`\`\`resultat
+heure colis        lieu
+10:07   CP1 Colmar-Berg
+10:31   CP2    Diekirch
+\`\`\`
+
+L’option \`tolerance\` évite de rattacher une livraison à une position vieille de trois heures. Mieux vaut une case vide qu’une fausse certitude.
+
+? Une table de 2 milliards de scans doit être mariée à une table de 14 communes. Quelle méthode ?
+~ Tout comparer
++ Copier la table des communes sur chaque machine
+~ Trier les deux milliards de lignes
+~ Couper la table des communes en 100
+> La petite table voyage, la grande ne bouge pas. Aucun déménagement.
+
+?! Le bilan des kilos par tournée a doublé après l’ajout d’une table « communes » mise à jour. Cherchez la cause et corrigez, en supposant que Wiltz y figure deux fois.
+> \`\`\`python
+> t = pd.read_csv("communes.csv", sep=";")
+> t = pd.concat([t, t[t["commune"] == "Wiltz"]])
+> c = pd.read_csv("colis.csv", sep=";")
+> avant, apres = len(c), len(c.merge(t, on="commune"))
+> print(avant, "lignes avant,", apres, "après :", apres - avant, "de trop")
+> doubles = t["commune"].value_counts()
+> print("en double :", doubles[doubles > 1].index.tolist())
+> print("corrigé :", len(c.merge(t.drop_duplicates("commune"), on="commune")))
+> \`\`\`
+> \`\`\`resultat
+> 9668 lignes avant, 10177 après : 509 de trop
+> en double : ['Wiltz']
+> corrigé : 9668
+> \`\`\`
+> Compter avant et après a suffi. Une contrainte d’unicité sur la table des communes empêchera que cela recommence.
+
+!scene Omer observe les deux files triées sur l’écran. « C’est comme quand je pointe les bons avec le chauffeur. » « Exactement. » « Et si le chauffeur n’est pas trié ? » Perrine cherche une réponse polie.
+
+!retenir On copie la petite table partout, on trie et l’on fusionne les deux grandes, on ne compare jamais tout avec tout. Après une jointure, on compte les lignes avant, après et sans correspondance. Une clé en double multiplie les totaux. Pour le temps, on cherche la dernière valeur connue, avec une limite.
+
+# Et si une seule machine suffisait ? | 2
+
+Un vendeur propose à Pigeonnier « une plateforme Big Data complète ». Douze machines, deux jours de formation. Perrine rentre chez elle, branche son portable sur la table de la cuisine, et résume un an de positions pendant que les pâtes cuisent. Al dente.
+
+## Les machines ont grandi en silence
+
+En 2006, un gros serveur avait 16 Go de mémoire. En 2026, on loue à l’heure des machines avec un, deux, parfois plus de dix téraoctets de mémoire. Pendant ce temps, les données de la plupart des entreprises n’ont pas été multipliées par mille.
+
+En octobre 2025, l’équipe de **DuckDB** a publié un essai étonnant : un jeu de données de 100 téraoctets, traité sur une seule machine de 192 processeurs et 1,5 To de mémoire. Une requête y prend environ une heure. Ce n’est pas instantané. Mais c’est **une** machine.
+
+= Moteur embarqué : Moteur de calcul qui s’installe comme une simple bibliothèque, sans serveur à gérer.
+
+| Outil | C’est | Fort quand |
+| pandas | La trousse de tous les jours | Quelques millions de lignes |
+| Polars | Un cousin rapide, paresseux, multiprocesseur | Dizaines de Go |
+| DuckDB | Un entrepôt SQL dans une bibliothèque | De 1 Go à plusieurs To |
+| Spark | Un chef d’orchestre pour plusieurs machines | Au-delà, ou déjà en place |
+
+\`\`\`python
+# À LIRE
+import duckdb
+
+duckdb.sql("""
+    SELECT commune, COUNT(*) AS colis, AVG(delai) AS delai
+    FROM 'colis/mois=*/*.parquet'
+    WHERE mois >= '2025-11'
+    GROUP BY commune
+    ORDER BY delai DESC
+""").show()
+\`\`\`
+
+Pas de serveur, pas de compte, pas de groupe de machines. On interroge un dossier de fichiers comme une table. La version 2.0, sortie en octobre 2026, sait aussi jouer le rôle d’un petit serveur partagé.
+
+## Lire par morceaux
+
+Et quand le fichier dépasse la mémoire ? On n’a pas besoin de tout avoir sous les yeux. On lit un paquet, on garde un petit résumé, on oublie le paquet.
+
+\`\`\`python
+import pandas as pd
+
+sommes = None
+for i, bloc in enumerate(pd.read_csv("colis.csv", sep=";",
+                         chunksize=2000,
+                         usecols=["commune", "delai", "retard"])):
+    s = bloc.groupby("commune").agg(n=("delai", "size"),
+                                    total=("delai", "sum"),
+                                    retards=("retard", "sum"))
+    sommes = s if sommes is None else sommes.add(s, fill_value=0)
+print(i + 1, "blocs lus, 2 000 lignes en mémoire au plus")
+
+r = pd.DataFrame({"délai moyen": sommes["total"] / sommes["n"],
+                  "retard %": 100 * sommes["retards"] / sommes["n"]})
+print(r.sort_values("retard %", ascending=False).head(3).round(1))
+\`\`\`
+
+\`\`\`resultat
+5 blocs lus, 2 000 lignes en mémoire au plus
+            délai moyen  retard %
+commune
+Clervaux           20.6      35.1
+Wiltz              19.3      24.2
+Echternach         16.3      16.0
+\`\`\`
+
+Ce sont nos cousins, mais un seul cousin fait tous les cartons, l’un après l’autre. Avec 2 000 lignes en mémoire, on traiterait un fichier de cent gigaoctets. Lentement, mais sans jamais tomber.
+
+## Trier plus grand que la mémoire
+
+Même un tri fonctionne par morceaux. On trie des paquets, on les écrit, puis on fusionne les paquets triés en ne regardant que la première ligne de chacun.
+
+\`\`\`python
+import heapq
+
+valeurs = pd.read_csv("colis.csv", sep=";")["delai"].tolist()
+fichiers = []
+for i in range(0, len(valeurs), 2500):
+    nom = f"tri{i}.txt"
+    open(nom, "w").write("\\n".join(map(str, sorted(valeurs[i:i + 2500]))))
+    fichiers.append(nom)
+
+flux = [map(float, open(f)) for f in fichiers]
+fusion = list(heapq.merge(*flux))
+print(len(fichiers), "paquets triés, puis fusionnés")
+print("identique au tri direct ?", fusion == sorted(valeurs))
+print("trois plus longs délais :", fusion[-3:])
+\`\`\`
+
+\`\`\`resultat
+4 paquets triés, puis fusionnés
+identique au tri direct ? True
+trois plus longs délais : [35.2, 35.8, 36.2]
+\`\`\`
+
+Les bases de données et Spark font la même chose. Quand vous lisez « spill to disk » dans un journal, cela veut dire : la mémoire est pleine, je continue avec le disque. C’est plus lent. Ce n’est pas une panne.
+
+## Alors, une ou plusieurs ?
+
+%matrice Une machine ou plusieurs ? : Peu de données, réponse quand on veut = Un portable suffit > Peu de données, réponse tout de suite = Une base bien indexée > Beaucoup de données, une fois par nuit = Une grosse machine louée une heure > Beaucoup de données, toute la journée = Un groupe de machines, ou un entrepôt géré
+
+Une grosse machine louée une heure par nuit coûte quelques euros. Elle n’a ni déménagement, ni déséquilibre, ni pilote qui tombe. Elle a un défaut : si elle s’arrête, on recommence. Pour un calcul de nuit, c’est acceptable.
+
+!attention « On va grandir, prévoyons grand » est une phrase coûteuse. Calculez votre taille dans cinq ans, avec une croissance optimiste. Si elle tient sur une machine d’aujourd’hui, elle tiendra encore mieux sur une machine de demain.
+
+? Une entreprise a 400 Go de ventes et un bilan par nuit. Quelle solution proposer d’abord ?
+~ Un groupe de vingt machines, toujours allumé
++ Une grosse machine louée une heure par nuit, avec un moteur en colonnes
+~ Un tableur très patient
+~ Un développeur par région
+> Seules quelques colonnes seront lues, soit peut-être 40 Go. Une machine le fait en quelques minutes.
+
+?! Avec la lecture par morceaux, calculez l’écart-type des délais sans jamais garder toutes les valeurs. Indice : gardez le nombre, la somme et la somme des carrés.
+> \`\`\`python
+> n = s1 = s2 = 0
+> for bloc in pd.read_csv("colis.csv", sep=";", chunksize=2000):
+>     x = bloc["delai"]
+>     n, s1, s2 = n + len(x), s1 + x.sum(), s2 + (x ** 2).sum()
+> ecart = (s2 / n - (s1 / n) ** 2) ** .5
+> print("par morceaux :", round(ecart, 4))
+> print("d'un coup    :", round(pd.Series(valeurs).std(ddof=0), 4))
+> \`\`\`
+> \`\`\`resultat
+> par morceaux : 5.3307
+> d'un coup    : 5.3307
+> \`\`\`
+> Trois nombres suffisent pour résumer des milliards de lignes. Pour des valeurs très grandes, on utilise une variante plus stable, la méthode de Welford, que les bibliothèques appliquent déjà.
+
+!scene Le vendeur rappelle. « Avez-vous réfléchi à la plateforme ? » « Oui, dit Perrine. Elle est dans ma cuisine. » « Et la montée en charge ? » « J’ai une plus grande casserole. »
+
+!retenir Les machines modernes sont énormes, et un moteur comme DuckDB traite des téraoctets sans serveur. Par morceaux, on calcule et l’on trie des données plus grandes que la mémoire. On répartit sur plusieurs machines quand une mesure le prouve, pas quand une brochure le suggère.
+
+# À peu près, mais tout de suite | 2
+
+« Combien de clients différents depuis dix ans ? » demande Gervaise, au téléphone, dans sa voiture. La réponse exacte demande vingt minutes. La réponse à 1 % près demande une demi-seconde. Gervaise arrive à un feu rouge. Le choix est vite fait.
+
+## Quand l’à-peu-près suffit
+
+Pour payer une facture, il faut l’exact. Pour décider d’ouvrir une tournée, savoir s’il y a 41 200 ou 41 350 clients ne change rien. L’approximation n’est pas de la paresse. C’est un choix, avec une **marge annoncée**.
+
+| Question | Exact ou à peu près ? |
+| Montant d’une facture | Exact |
+| Nombre de visiteurs différents du site | À peu près |
+| Délai médian sur dix ans | À peu près |
+| Nombre de colis perdus | Exact, il y en a trois |
+
+## Un échantillon honnête
+
+La méthode la plus simple : regarder une partie. Combien faut-il de lignes ?
+
+\`\`\`python
+import pandas as pd, numpy as np
+
+c = pd.read_csv("colis.csv", sep=";")
+vrai = c["delai"].mean()
+h = np.random.default_rng(6)
+print("vrai délai moyen :", round(vrai, 2))
+for n in (50, 200, 1000, 4000):
+    x = h.choice(c["delai"].to_numpy(), n)
+    marge = 1.96 * x.std() / n ** .5
+    print(f"{n:5} colis : {x.mean():5.2f} à {marge:.2f} près")
+\`\`\`
+
+\`\`\`resultat
+vrai délai moyen : 12.46
+   50 colis : 11.97 à 1.45 près
+  200 colis : 12.35 à 0.70 près
+ 1000 colis : 12.14 à 0.33 près
+ 4000 colis : 12.50 à 0.17 près
+\`\`\`
+
+Pour diviser la marge par deux, il faut quatre fois plus de lignes. Mille lignes donnent déjà un bon ordre de grandeur. Que la table en contienne dix mille ou dix milliards n’y change presque rien.
+
+!attention L’échantillon doit être tiré **au hasard**. Les mille premières lignes ne sont que les premiers jours de décembre. Elles donnent un délai très faux. C’est l’erreur la plus fréquente du chapitre.
+
+## Compter les différents sans les retenir
+
+Un échantillon ne sait pas compter les clients **différents**. Une autre idée existe, et elle est magnifique.
+
+Lancez une pièce jusqu’à obtenir pile. Si quelqu’un vous dit « une fois, j’ai eu dix faces de suite », vous devinez qu’il a lancé très souvent. C’est le principe de **HyperLogLog**. On transforme chaque client en suite de bits qui ressemble au hasard, et l’on note la plus longue série de zéros au début. Pour être plus précis, on répète avec beaucoup de petits compteurs.
+
+\`\`\`python
+import hashlib
+
+class CompteurRuse:
+    def __init__(self, b=10):                    # 2 puissance b compteurs
+        self.b, self.m = b, 1 << b
+        self.c = [0] * self.m
+    def voir(self, x):
+        n = int(hashlib.sha1(str(x).encode()).hexdigest()[:16], 16)
+        case, reste = n & (self.m - 1), n >> self.b
+        rang = 64 - self.b - reste.bit_length() + 1
+        self.c[case] = max(self.c[case], rang)
+    def estimer(self):
+        a = 0.7213 / (1 + 1.079 / self.m)
+        return a * self.m ** 2 / sum(2.0 ** -v for v in self.c)
+
+r = CompteurRuse()
+for passage in range(3):                         # chaque client, trois fois
+    for client in range(60_000):
+        r.voir(client)
+e = r.estimer()
+print("clients différents :", round(e))
+print(f"erreur : {abs(e - 60_000) / 60_000:.1%}")
+print("mémoire : 1 024 petits compteurs, environ 1 ko")
+\`\`\`
+
+\`\`\`resultat
+clients différents : 59311
+erreur : 1.1%
+mémoire : 1 024 petits compteurs, environ 1 ko
+\`\`\`
+
+Un kilo-octet pour compter soixante mille clients, vus chacun trois fois. Pour un milliard, il faudrait la même place. Dans les entrepôts, cette fonction s’appelle souvent \`APPROX_COUNT_DISTINCT\`.
+
+Et les compteurs de deux jours se **fusionnent** : on garde le maximum de chaque case. On obtient les clients différents de la semaine sans relire la semaine. L’exact ne sait pas faire cela.
+
+= HyperLogLog : Méthode qui estime le nombre de valeurs différentes avec très peu de mémoire, à quelques pour cent près.
+= Filtre de Bloom : Petite structure qui répond « certainement absent » ou « peut-être présent ».
+
+## « Celui-là, je l’ai déjà vu ? »
+
+Le **filtre de Bloom** répond à cette question avec quelques bits par élément. Il peut se tromper, mais **dans un seul sens**. S’il dit « jamais vu », c’est certain. S’il dit « peut-être », on va vérifier.
+
+\`\`\`python
+class Bloom:
+    def __init__(self, bits=100_000, k=4):
+        self.n, self.k, self.b = bits, k, bytearray(bits)
+    def _places(self, x):
+        d = hashlib.sha256(x.encode()).digest()
+        return [int.from_bytes(d[4 * i:4 * i + 4]) % self.n
+                for i in range(self.k)]
+    def ajouter(self, x):
+        for p in self._places(x): self.b[p] = 1
+    def peut_etre(self, x):
+        return all(self.b[p] for p in self._places(x))
+
+f = Bloom()
+for n in c["numero"]:
+    f.ajouter(n)
+print("oubliés :", sum(not f.peut_etre(n) for n in c["numero"]))
+faux = sum(f.peut_etre(f"XX{i}") for i in range(10_000))
+print(f"fausses alertes : {faux / 10_000:.1%} sur 10 000 inconnus")
+\`\`\`
+
+\`\`\`resultat
+oubliés : 0
+fausses alertes : 0.9% sur 10 000 inconnus
+\`\`\`
+
+Aucun oubli. Un peu de fausses alertes, qui coûtent chacune une petite vérification. Les bases s’en servent pour éviter d’ouvrir des fichiers qui ne contiennent pas la clé cherchée.
+
+| Besoin | Outil | L’erreur |
+| Une moyenne, une part | Échantillon au hasard | Marge calculable |
+| Nombre de différents | HyperLogLog | Un à trois pour cent |
+| Déjà vu ? | Filtre de Bloom | Fausses alertes seulement |
+| Une médiane, un p95 | Résumé de centiles, comme t-digest | Faible, surtout aux extrémités |
+
+? Un filtre de Bloom répond « jamais vu » pour le colis CP99999. Que peut-on dire ?
++ Il n’a certainement pas été ajouté
+~ Il a peut-être été ajouté
+~ Il a été ajouté deux fois
+~ Le filtre est plein
+> Seul le « peut-être » demande une vérification. Le « jamais » est sûr.
+
+?! Faites deux compteurs rusés : un pour les clients 0 à 39 999, un pour les clients 30 000 à 69 999. Fusionnez-les. Combien de clients différents en tout, et comparez avec l’addition des deux.
+> \`\`\`python
+> x, y = CompteurRuse(), CompteurRuse()
+> for i in range(40_000): x.voir(i)
+> for i in range(30_000, 70_000): y.voir(i)
+> z = CompteurRuse()
+> z.c = [max(p, q) for p, q in zip(x.c, y.c)]
+> print("fusion   :", round(z.estimer()), "pour 70 000")
+> print("addition :", round(x.estimer() + y.estimer()))
+> \`\`\`
+> \`\`\`resultat
+> fusion   : 70169 pour 70 000
+> addition : 79701
+> \`\`\`
+> L’addition compte deux fois les dix mille clients communs. La fusion ne les compte qu’une fois. C’est ce qui rend cette petite structure si précieuse.
+
+!scene Le feu passe au vert. « Environ 41 000 », dit Perrine. « À combien près ? » « Un pour cent. » « Et les colis perdus ? » « Trois. Exactement trois. Nous les cherchons. » Omer regarde sous Turbo.
+
+!retenir On garde l’exact pour l’argent et l’on accepte l’à-peu-près pour décider, avec une marge annoncée. Un échantillon se tire au hasard. HyperLogLog compte les différents avec un kilo-octet et se fusionne. Un filtre de Bloom ne se trompe que dans un sens, le moins grave.
+
+# Le tapis qui ne s’arrête jamais | 2
+
+Au centre de tri, un tapis roulant passe sans fin. Chaque colis porte un numéro. Le trieur prend les siens, le peseur pèse, le photographe photographie. Personne n’attend que la journée soit finie pour commencer. « Et si nos données faisaient pareil ? » demande Perrine. Omer trouve l’idée excellente. Il a toujours soupçonné les données d’être paresseuses.
+
+%base
+# python
+%fichier communes.csv
+commune;km;tournee
+Bettembourg;2;Sud
+Dudelange;7;Sud
+Esch-sur-Alzette;15;Sud
+Differdange;24;Sud
+Luxembourg;14;Centre
+Mondorf-les-Bains;20;Est
+Remich;28;Est
+Grevenmacher;42;Est
+Echternach;48;Est
+Mersch;32;Nord
+Ettelbruck;45;Nord
+Diekirch;48;Nord
+Wiltz;68;Nord
+Clervaux;76;Nord
+%fichier modele.py
+"""Le modèle de Perrine : combien d'heures avant la livraison ?"""
+
+VERSION = "delai-2.3"
+
+def prevoir(km, poids, express=False, charge=1.0):
+    heures = 7 + 0.16 * km + 0.4 * poids + 9 * (charge - 1)
+    if express:
+        heures -= 4
+    return round(max(2.0, heures), 1)
+%prepare
+import random, datetime, csv, json, math
+h = random.Random(12)
+villes = [l.split(";") for l in open("communes.csv", encoding="utf-8").read().split("\\n")[1:] if l]
+poidsv = [6, 9, 14, 8, 26, 3, 3, 4, 4, 5, 5, 4, 5, 4]
+j0 = datetime.date(2025, 12, 1)
+def charge(d):
+    c = {12: 1.0, 11: 1.15}.get(d.month, .8)
+    if d.month == 12: c = 1.0 + 1.3 * math.exp(-((d.day - 17) / 6) ** 2)
+    return c * {5: .55, 6: 0}.get(d.weekday(), 1)
+n = 0
+with open("colis.csv", "w", encoding="utf-8") as f:
+    f.write("numero;date;heure;commune;km;poids;type;delai;retard\\n")
+    for k in range(365):
+        d = j0 + datetime.timedelta(days=k); c = charge(d)
+        for _ in range(int(round(38 * c + h.gauss(0, 2.5) * (c > 0)))):
+            n += 1; v = h.choices(villes, poidsv)[0]
+            p = round(min(30, h.lognormvariate(.7, .8)), 1); e = h.random() < .18
+            t = max(1.5, 7 + .16 * int(v[1]) + .4 * p - 4 * e + 9 * (c - .8) + h.gauss(0, 2.2))
+            f.write(f"CP{n:05d};{d};{h.randint(7, 17):02d}:{h.randint(0, 59):02d};{v[0]};{v[1]};{p};{'express' if e else 'normal'};{t:.1f};{int(t > (12 if e else 24))}\\n")
+def _scans():
+    g = random.Random(17); jour = [l.split(";") for l in open("colis.csv", encoding="utf-8").read().split("\\n") if ";2025-12-17;" in l]
+    ev = []; k = 0
+    for x in jour:
+        m = int(x[2][:2]) * 60 + int(x[2][3:])
+        for etape, plus in (("dépôt", 0), ("quai", g.randint(15, 90)), ("camion", g.randint(30, 150))):
+            m += plus; k += 1
+            if m >= 24 * 60: break
+            retard = g.choice([0, 0, 0, 1, 1, 2]) if g.random() > .08 else g.randint(20, 95)
+            e = {"id": f"S{k:04d}", "colis": x[0], "etape": etape, "heure": m, "recu": m + retard}
+            ev.append(e)
+            if g.random() < .06: ev.append({**e, "recu": e["recu"] + g.randint(1, 9)})
+    ev.sort(key=lambda e: (e["recu"], e["id"]))
+    with open("scans.jsonl", "w", encoding="utf-8") as f:
+        for e in ev:
+            f.write(json.dumps({"id": e["id"], "colis": e["colis"], "etape": e["etape"], "heure": f"{e['heure'] // 60:02d}:{e['heure'] % 60:02d}", "recu": f"{e['recu'] // 60 % 24:02d}:{e['recu'] % 60:02d}"}, ensure_ascii=False) + "\\n")
+_scans()
+%fin
+
+## Du lot au flux
+
+Jusqu’ici, on ramassait tout le soir. C’est le traitement par **lot**. Dans un **flux**, chaque événement est un petit message, traité à son arrivée.
+
+| Question | Lot | Flux |
+| Quand sait-on ? | Demain matin | Dans les secondes qui suivent |
+| Peut-on tout recalculer ? | Facilement | Avec un peu d’organisation |
+| Que surveiller ? | Une tâche par nuit | Un programme jour et nuit |
+| Erreur typique | Le calcul n’a pas tourné | Le calcul tourne, mais en retard |
+
+Une question décide : **que ferait-on de l’information, une minute plus tard ?** Si la réponse est « rien avant demain », le lot suffit.
+
+## Le journal partagé
+
+L’outil le plus connu est **Apache Kafka**. Son idée est très simple : un grand cahier où l’on ajoute des lignes à la fin. On n’efface pas, on ne corrige pas. Chaque lecteur a son **marque-page**.
+
+\`\`\`python
+class Cahier:
+    def __init__(self):
+        self.lignes, self.marques = [], {}
+    def ecrire(self, message):
+        self.lignes.append(message)
+    def lire(self, lecteur, combien=2):
+        ici = self.marques.get(lecteur, 0)
+        lot = self.lignes[ici:ici + combien]
+        self.marques[lecteur] = ici + len(lot)
+        return lot
+
+k = Cahier()
+for m in ("CP1 dépôt", "CP2 dépôt", "CP1 quai", "CP3 dépôt"):
+    k.ecrire(m)
+print("alerte :", k.lire("alerte"))
+print("alerte :", k.lire("alerte"))
+print("bilan  :", k.lire("bilan", 10))
+k.ecrire("CP2 quai")
+print("alerte :", k.lire("alerte"))
+\`\`\`
+
+\`\`\`resultat
+alerte : ['CP1 dépôt', 'CP2 dépôt']
+alerte : ['CP1 quai', 'CP3 dépôt']
+bilan  : ['CP1 dépôt', 'CP2 dépôt', 'CP1 quai', 'CP3 dépôt']
+alerte : ['CP2 quai']
+\`\`\`
+
+Deux lecteurs lisent le même cahier, chacun à sa vitesse. Si le programme du bilan tombe pendant une heure, il reprend à son marque-page. Rien n’est perdu. Et si l’on trouve une erreur dans le bilan, on remet le marque-page à zéro, puis on relit tout.
+
+= Flux de données : Suite d’événements traités au fur et à mesure de leur arrivée.
+= Décalage : Position d’un lecteur dans un journal partagé, comme un marque-page.
+
+## Plusieurs cahiers pour aller plus vite
+
+Un seul cahier a une limite. Kafka coupe donc un sujet en **partitions**. Chacune est un cahier, lu par un seul lecteur du groupe à la fois.
+
+\`\`\`python
+import hashlib
+def cahier_de(cle, n=3):
+    return int(hashlib.md5(cle.encode()).hexdigest(), 16) % n
+
+cahiers = {i: [] for i in range(3)}
+for m in ("CP1 dépôt", "CP2 dépôt", "CP1 quai", "CP3 dépôt",
+          "CP2 quai", "CP1 camion"):
+    cahiers[cahier_de(m.split()[0])].append(m)
+for i, l in cahiers.items():
+    print("cahier", i, l)
+\`\`\`
+
+\`\`\`resultat
+cahier 0 ['CP2 dépôt', 'CP2 quai']
+cahier 1 ['CP3 dépôt']
+cahier 2 ['CP1 dépôt', 'CP1 quai', 'CP1 camion']
+\`\`\`
+
+Regardez CP1 : ses trois étapes sont dans le même cahier, dans l’ordre. L’ordre est garanti **à l’intérieur d’un cahier**, pas entre les cahiers. Le choix de la clé est donc essentiel. Avec le numéro du colis, chaque colis a une histoire correcte.
+
+| Réglage | Conséquence |
+| Trois cahiers | Trois lecteurs utiles au plus dans un groupe, le quatrième regarde |
+| Clé = numéro du colis | Ordre garanti pour chaque colis |
+| Clé = commune | Déséquilibre : Luxembourg remplit son cahier |
+| Durée de garde = 7 jours | Un lecteur peut être en panne une semaine |
+| Trois copies | On survit à la perte d’une machine |
+
+## Le retard du lecteur
+
+La mesure la plus importante d’un flux est le **retard** : combien de messages le lecteur n’a pas encore lus. S’il est stable, tout va bien. S’il monte sans redescendre, le lecteur est trop lent.
+
+\`\`\`python
+retard = 0
+for heure, arrivees in zip(range(8, 16), (90, 100, 260, 300, 240, 90, 60, 40)):
+    retard = max(0, retard + arrivees - 150)      # 150 traités par heure
+    print(f"{heure:2} h : retard {retard:4}", "#" * (retard // 15))
+\`\`\`
+
+\`\`\`resultat
+ 8 h : retard    0
+ 9 h : retard    0
+10 h : retard  110 #######
+11 h : retard  260 #################
+12 h : retard  350 #######################
+13 h : retard  290 ###################
+14 h : retard  200 #############
+15 h : retard   90 ######
+\`\`\`
+
+Le retard culmine après la pointe, pas pendant. Et il faut plusieurs heures pour l’absorber. Dans l’intervalle, l’alerte « votre colis est au quai » arrive quand le colis est déjà dans le salon.
+
+!attention Un flux tourne la nuit, le week-end et à Noël. Il lui faut une surveillance, une astreinte et une façon de redémarrer. Beaucoup de projets en flux redeviennent des lots de cinq minutes, qui suffisent très bien et laissent dormir tout le monde.
+
+? Pourquoi choisir le numéro du colis comme clé ?
+~ Pour chiffrer le message
++ Pour que toutes les étapes d’un colis restent dans l’ordre
+~ Pour réduire la taille
+~ Pour effacer plus vite
+> Une même clé va toujours dans la même partition, où l’ordre d’arrivée est conservé.
+
+?! Le lecteur traite 150 messages par heure et le retard est de 330 à midi. Combien de lecteurs faut-il pour l’absorber en une heure, si 240 nouveaux messages arrivent pendant cette heure ? Combien de partitions au minimum ?
+> Il faut traiter 330 + 240 = 570 messages en une heure. 570 divisé par 150 donne 3,8 : il faut quatre lecteurs. Il faut donc au moins quatre partitions, car deux lecteurs d’un même groupe ne se partagent pas une partition. On prévoit un peu large dès le départ, par exemple douze : changer ce nombre plus tard dérange l’ordre des clés.
+
+!scene Le tapis s’arrête. Silence. « Panne ? » demande Gervaise. « Non, dit Omer. Mon marque-page est à midi. J’ai faim. » Il reprend à treize heures, exactement là où il s’était arrêté.
+
+!retenir Un flux traite chaque événement à son arrivée. Kafka est un cahier partagé où l’on ajoute à la fin, et chaque lecteur garde son marque-page. La clé garantit l’ordre. On surveille le retard du lecteur. Et l’on se demande d’abord si un petit lot toutes les cinq minutes ne suffirait pas.
+
+# L’heure du colis, l’heure du message | 2
+
+La camionnette d’Eugène traverse la forêt entre Wiltz et Clervaux. Pas de réseau. Il livre six colis. Quarante minutes plus tard, à la sortie du bois, les six messages partent d’un coup. À l’écran, on voit six livraisons à 11 h 52. Dans la vie, il y en a eu une toutes les six minutes. Quelle heure est la bonne ?
+
+## Deux horloges
+
+- L’**heure de l’événement** : quand le colis a été scanné. Elle est écrite dans le message.
+- L’**heure d’arrivée** : quand le message nous est parvenu.
+
+\`\`\`python
+import json
+import pandas as pd
+
+s = pd.DataFrame(json.loads(l) for l in open("scans.jsonl", encoding="utf-8"))
+def minutes(x): return x.str[:2].astype(int) * 60 + x.str[3:].astype(int)
+s["m"], s["r"] = minutes(s["heure"]), minutes(s["recu"])
+s = s.drop_duplicates("id")
+ecart = s["r"] - s["m"]
+print("messages :", len(s))
+print("à l'heure, 2 min au plus :", (ecart <= 2).sum())
+print("plus de 15 min de retard :", (ecart > 15).sum())
+print("pire retard :", ecart.max(), "minutes")
+\`\`\`
+
+\`\`\`resultat
+messages : 267
+à l'heure, 2 min au plus : 246
+plus de 15 min de retard : 21
+pire retard : 94 minutes
+\`\`\`
+
+Si l’on compte par heure d’arrivée, chaque trou de réseau crée une fausse accalmie, puis une fausse pointe. On compte donc **toujours** par heure de l’événement. Mais alors, une question surgit. À 12 h 00, peut-on annoncer le total de 11 h à 12 h ?
+
+= Heure de l’événement : Moment où le fait s’est réellement produit, écrit dans le message.
+= Fenêtre : Intervalle de temps sur lequel on calcule un résultat dans un flux.
+
+## Le filigrane
+
+On fixe une patience. Par exemple : « je suppose qu’un message n’a pas plus de vingt minutes de retard ». Quand l’horloge des messages reçus passe 12 h 20, on ferme la fenêtre de 11 h à 12 h. Cette ligne mobile s’appelle un **filigrane**, en anglais « watermark ».
+
+Essayons plusieurs patiences sur la vraie journée. Combien de messages rate-t-on, et combien de temps attend-on ?
+
+\`\`\`python
+def essai(patience, taille=60):
+    horloge = rates = 0
+    for m in s.sort_values("r")["m"]:
+        fin = (m // taille + 1) * taille
+        if horloge - patience >= fin:            # fenêtre déjà fermée
+            rates += 1
+        horloge = max(horloge, m)
+    return rates
+
+for p in (0, 10, 20, 40, 60, 90):
+    print(f"patience {p:2} min : {essai(p):2} message(s) hors délai,"
+          f" résultat à h + {p:2}")
+\`\`\`
+
+\`\`\`resultat
+patience  0 min : 17 message(s) hors délai, résultat à h +  0
+patience 10 min : 14 message(s) hors délai, résultat à h + 10
+patience 20 min : 13 message(s) hors délai, résultat à h + 20
+patience 40 min :  6 message(s) hors délai, résultat à h + 40
+patience 60 min :  1 message(s) hors délai, résultat à h + 60
+patience 90 min :  0 message(s) hors délai, résultat à h + 90
+\`\`\`
+
+Voilà le marché. Plus on attend, plus on est complet. Moins on attend, plus on est rapide. Aucun réglage n’est parfait. On choisit selon l’usage : dix minutes pour un écran au quai, une nuit pour une facture.
+
+\`\`\`python
+import matplotlib.pyplot as plt
+
+fig, ax = plt.subplots(figsize=(7.5, 4.6))
+tard = ecart > 15
+ax.plot([420, 1200], [420, 1200], color="#8a94a0", lw=1,
+        label="arrivée immédiate")
+ax.scatter(s.loc[~tard, "m"], s.loc[~tard, "r"], s=12, color="#0b6aa2")
+ax.scatter(s.loc[tard, "m"], s.loc[tard, "r"], s=26, color="#e30613",
+           label="plus de 15 min de retard")
+h = range(420, 1201, 120)
+ax.set_xticks(h, [f"{x // 60} h" for x in h])
+ax.set_yticks(h, [f"{x // 60} h" for x in h])
+ax.set_xlabel("heure du scan"); ax.set_ylabel("heure d'arrivée du message")
+ax.legend(frameon=False)
+\`\`\`
+
+\`\`\`figure
+ia7/foret_de_wiltz
+Chaque point est un message. Les points rouges ont traversé une forêt avant d'arriver.
+\`\`\`
+
+## Que faire des retardataires ?
+
+| Choix | Effet | Pour |
+| Jeter et compter | Simple, un peu faux | Écrans, tendances |
+| Corriger le résultat | Exact, mais le chiffre change après coup | Tableaux de bord |
+| Mettre de côté | Une tâche de nuit les reprend | Facturation |
+
+On ne jette jamais **sans compter**. Le nombre de messages écartés est une mesure, avec une alerte. S’il triple un mardi, un téléphone est cassé, ou une forêt a poussé.
+
+## Trois formes de fenêtres
+
+- **Fixe** : 11 h à 12 h, puis 12 h à 13 h. Pour les totaux.
+- **Glissante** : les 60 dernières minutes, recalculées toutes les 5 minutes. Pour les alertes.
+- **De session** : tant qu’il se passe quelque chose. Une tournée commence au premier scan et finit après 30 minutes de silence.
+
+\`\`\`python
+def sessions(minutes, silence=30):
+    r = []
+    for m in sorted(minutes):
+        if r and m - r[-1][-1] <= silence:
+            r[-1].append(m)
+        else:
+            r.append([m])
+    return r
+
+camion = s[s["etape"] == "camion"]["m"]
+for x in sessions(camion, silence=25):
+    print(f"{x[0] // 60:02d}:{x[0] % 60:02d} à"
+          f" {x[-1] // 60:02d}:{x[-1] % 60:02d}, {len(x):2} colis chargés")
+\`\`\`
+
+\`\`\`resultat
+08:35 à 09:00,  2 colis chargés
+09:28 à 09:28,  1 colis chargés
+10:04 à 12:53, 26 colis chargés
+13:26 à 14:40, 14 colis chargés
+15:06 à 18:23, 31 colis chargés
+19:02 à 19:56, 11 colis chargés
+20:24 à 20:45,  4 colis chargés
+\`\`\`
+
+!attention Une horloge mal réglée casse tout. Un téléphone réglé en 2031 pousse le filigrane dans le futur, et tous les messages honnêtes deviennent des retardataires. On refuse les heures d’événement situées dans l’avenir, avec quelques minutes de tolérance.
+
+? Un message scanné à 11 h 58 arrive à 12 h 06. Dans quelle fenêtre fixe d’une heure faut-il le compter ?
++ 11 h à 12 h
+~ 12 h à 13 h
+~ Dans les deux
+~ Dans aucune
+> On compte par heure de l’événement. La patience sert justement à attendre ce message.
+
+?! Le quai veut une alerte dès que plus de dix colis attendent depuis plus d’une heure. Quelle fenêtre, quelle patience, et que faire des retardataires ?
+> Une fenêtre glissante d’une heure, recalculée toutes les cinq minutes. Une patience courte, cinq minutes : une alerte tardive ne sert à rien. Les retardataires corrigent simplement le calcul suivant.
+> Le risque est une fausse alerte : un colis semble attendre alors que son scan de départ est coincé dans une forêt. On l’accepte, à condition que l’alerte dise « à vérifier » et non « perdu ».
+
+!scene Eugène sort du bois. Son téléphone vibre onze fois. « Vous êtes où ? » « Vous êtes où ? » Il répond à la première question. La onzième arrive avant sa réponse. « Ils n’ont pas de filigrane », soupire-t-il.
+
+!retenir On compte par heure de l’événement, écrite dans le message. Le filigrane dit jusqu’à quand on attend les retardataires : plus de patience, plus d’exactitude, moins de vitesse. On compte toujours les messages écartés. Et l’on se méfie des horloges qui vivent dans le futur.
+
+# Une fois, et une seule | 2
+
+Mme Reding a été livrée deux fois du même canapé. Le message « livrer » est parti deux fois, car le premier accusé de réception s’était perdu. Elle a trouvé le geste généreux. Mme Pesch, beaucoup moins.
+
+## Trois promesses
+
+Entre deux programmes, un message peut se perdre, et l’accusé de réception aussi. L’envoyeur ne sait pas lequel des deux s’est perdu. Il a trois politiques possibles.
+
+| Politique | Comportement | Risque |
+| Au plus une fois | On envoie, on n’insiste pas | Perdre |
+| Au moins une fois | On insiste jusqu’à la réponse | Doubler |
+| Exactement une fois | Le résultat est comme si le message était arrivé une fois | Plus de travail |
+
+« Exactement une fois » ne veut pas dire que le message **voyage** une seule fois. Il peut voyager trois fois. C’est l’**effet** qui est unique. On l’obtient presque toujours ainsi : insister à l’envoi, et reconnaître les doublons à la réception.
+
+%flux La recette de « une fois et une seule » : L’envoyeur donne un numéro unique > Il insiste jusqu’à la réponse > Le receveur vérifie s’il connaît ce numéro > Il agit et note le numéro, en même temps
+
+= Idempotence : Propriété d’une opération que l’on peut répéter sans changer le résultat.
+
+## Voir le problème
+
+\`\`\`python
+import random
+
+def reseau(h, perte=.2):
+    return h.random() > perte                  # vrai si cela passe
+
+def envoyer(messages, receveur, h):
+    voyages = 0
+    for num, montant in messages:
+        while True:
+            voyages += 1
+            if reseau(h):                      # aller
+                receveur(num, montant)
+                if reseau(h):                  # accusé de réception
+                    break
+    return voyages
+
+messages = [(i, 10) for i in range(500)]       # 5 000 euros
+caisse = {"naif": 0, "sage": 0}
+vus = set()
+
+def naif(num, montant):
+    caisse["naif"] += montant
+
+def sage(num, montant):
+    if num in vus:
+        return
+    vus.add(num)
+    caisse["sage"] += montant
+
+v = envoyer(messages, naif, random.Random(8))
+envoyer(messages, sage, random.Random(8))
+print("messages :", len(messages), "| voyages :", v)
+print("caisse naïve :", caisse["naif"], "euros")
+print("caisse sage  :", caisse["sage"], "euros")
+\`\`\`
+
+\`\`\`resultat
+messages : 500 | voyages : 774
+caisse naïve : 6320 euros
+caisse sage  : 5000 euros
+\`\`\`
+
+Le programme naïf a encaissé plus d’un millier d’euros imaginaires. Le sage a reçu exactement les mêmes messages.
+
+## Le détail qui tue
+
+Le programme sage fait deux choses : noter le numéro et encaisser. S’il tombe **entre les deux** ? Selon l’ordre, on perd un paiement ou on le double. Il faut faire les deux d’un seul coup, dans une **transaction**.
+
+\`\`\`python
+import sqlite3
+
+b = sqlite3.connect(":memory:")
+b.executescript("""CREATE TABLE vus (num INTEGER PRIMARY KEY);
+CREATE TABLE caisse (total REAL); INSERT INTO caisse VALUES (0);""")
+
+def encaisser(num, montant, panne=False):
+    try:
+        with b:                                # tout ou rien
+            b.execute("INSERT INTO vus VALUES (?)", (num,))
+            if panne:
+                raise RuntimeError("coupure de courant")
+            b.execute("UPDATE caisse SET total = total + ?", (montant,))
+        return "encaissé"
+    except sqlite3.IntegrityError:
+        return "déjà vu, ignoré"
+    except RuntimeError as e:
+        return f"rien n'a changé : {e}"
+
+print(encaisser(7, 10, panne=True))
+print(encaisser(7, 10))
+print(encaisser(7, 10))
+print("total :", b.execute("SELECT total FROM caisse").fetchone()[0])
+\`\`\`
+
+\`\`\`resultat
+rien n'a changé : coupure de courant
+encaissé
+déjà vu, ignoré
+total : 10.0
+\`\`\`
+
+La clé primaire fait le travail : la base elle-même refuse le deuxième numéro 7. Et après la coupure, le numéro n’est pas noté, donc le message suivant passe.
+
+## Rendre une opération répétable
+
+| Fragile | Répétable |
+| Ajouter 10 au solde | Écrire « mouvement n° 7 : 10 euros », une seule fois |
+| Ajouter les ventes du jour | Remplacer les ventes du 17 décembre |
+| Envoyer un courriel | Noter « courriel 7 envoyé » avant, vérifier d’abord |
+| Créer un compte | Créer si le numéro n’existe pas |
+| Passer au statut suivant | Passer au statut « livré » |
+
+La dernière ligne est subtile. « Suivant » dépend de l’état actuel. « Livré » n’en dépend pas.
+
+!attention Un courriel ou un virement ne peut pas être mis dans la transaction de votre base. Si le programme tombe juste après l’envoi, on ne sait plus. Les services sérieux acceptent alors un **numéro d’opération** : vous le redonnez, et ils refusent le doublon. Vérifiez que le vôtre le fait avant de brancher de l’argent dessus.
+
+## Le numéro, d’où vient-il ?
+
+Pas de l’heure : deux événements peuvent arriver à la même milliseconde. Pas du hasard tiré à chaque essai : il changerait à chaque envoi. On le crée **une fois**, à la naissance de l’événement, puis on le garde. On peut aussi le fabriquer à partir du contenu.
+
+\`\`\`python
+import hashlib
+def numero(*parts):
+    return hashlib.sha256("|".join(map(str, parts)).encode()).hexdigest()[:12]
+
+print(numero("CP01022", "livré", "2025-12-23"))
+print(numero("CP01022", "livré", "2025-12-23"))
+print(numero("CP01022", "livré", "2025-12-24"))
+\`\`\`
+
+\`\`\`resultat
+7c941e3c4ad3
+7c941e3c4ad3
+3d4e46f3ba08
+\`\`\`
+
+Combien de temps garde-t-on les numéros vus ? Pas toujours. On garde plus longtemps que le plus long retard possible, par exemple sept jours, comme la durée de garde du cahier.
+
+? Quelle opération est idempotente ?
+~ Ajouter 5 euros au solde
+~ Envoyer un SMS
++ Fixer le statut du colis à « livré »
+~ Augmenter un compteur
+> La faire une ou dix fois laisse le même résultat.
+
+?! Une tâche de nuit ajoute les scans du jour dans une table. Elle a planté au milieu, puis a été relancée. Écrivez une version répétable avec SQLite, et prouvez-le en la lançant trois fois.
+> \`\`\`python
+> b.execute("CREATE TABLE scans (jour TEXT, id TEXT)")
+>
+> def charger(jour, lignes):
+>     with b:
+>         b.execute("DELETE FROM scans WHERE jour = ?", (jour,))
+>         b.executemany("INSERT INTO scans VALUES (?, ?)",
+>                       [(jour, i) for i in lignes])
+>
+> for _ in range(3):
+>     charger("2025-12-17", ["S1", "S2", "S3"])
+> print(b.execute("SELECT COUNT(*) FROM scans").fetchone()[0], "scans")
+> \`\`\`
+> \`\`\`resultat
+> 3 scans
+> \`\`\`
+> On efface la journée et on la réécrit, dans une même transaction. Trois lancements, trois scans. Si la tâche tombe au milieu, l’ancienne journée reste en place.
+
+!scene Mme Reding rappelle. « Pour le deuxième canapé, il y a un numéro d’opération ? » « Le même que le premier », dit Mme Pesch. « Alors c’est le même canapé », conclut Mme Reding, avec une logique implacable. Il a fallu deux hommes pour prouver le contraire.
+
+!retenir Sur un réseau, on perd ou l’on double. On insiste à l’envoi et l’on reconnaît les doublons à la réception, grâce à un numéro unique créé à la naissance de l’événement. Agir et noter se font dans une même transaction. On remplace une journée au lieu de l’ajouter.
+
+# Le prix de l’étoile | 2
+
+Le stagiaire est curieux. Il tape une requête avec une étoile, sur la grande table, et regarde dix lignes. Puis il recommence, quarante fois dans la journée, pour voir d’autres lignes. Le soir, il a dépensé le prix d’un vélo. Personne ne le lui avait dit.
+
+## Payer ce que l’on lit
+
+Il existe deux grandes façons de facturer un entrepôt loué.
+
+| Façon | On paie | Bien si | Danger |
+| Au volume lu | Chaque téraoctet parcouru | Peu de requêtes, bien écrites | L’étoile |
+| Au temps de calcul | Chaque seconde de moteur | Beaucoup de requêtes | Le moteur oublié |
+
+Prenons un prix public courant : 6,25 dollars par téraoctet lu, le premier étant offert chaque mois. C’est celui de BigQuery fin 2026. Une table de positions d’un grand transporteur pèse 4 To, avec vingt colonnes et un tiroir par jour sur deux ans.
+
+\`\`\`python
+prix, table, colonnes, jours = 6.25, 4.0, 20, 730
+
+cas = {"l'étoile, toute la table": (20, 730),
+       "l'étoile avec LIMIT 10": (20, 730),
+       "3 colonnes, toute la table": (3, 730),
+       "3 colonnes, 30 jours": (3, 30)}
+for nom, (c, j) in cas.items():
+    lu = table * c / colonnes * j / jours
+    print(f"{nom:27} {lu * 1000:7.0f} Go  {lu * prix:7.3f} dollars")
+\`\`\`
+
+\`\`\`resultat
+l'étoile, toute la table       4000 Go   25.000 dollars
+l'étoile avec LIMIT 10         4000 Go   25.000 dollars
+3 colonnes, toute la table      600 Go    3.750 dollars
+3 colonnes, 30 jours             25 Go    0.154 dollars
+\`\`\`
+
+La deuxième ligne surprend tout le monde. \`LIMIT 10\` limite ce que l’on **affiche**, pas ce que l’on **lit**, dans la plupart des entrepôts facturés au volume. Le stagiaire a payé quarante fois la table entière pour voir quatre cents lignes.
+
+Entre la première et la dernière ligne, il y a un facteur 160. Même question, même table.
+
+## Les bonnes habitudes
+
+1. **Nommer les colonnes.** Toujours.
+2. **Filtrer sur la partition.** Mettre la date dans le \`WHERE\`, sans la cacher dans une fonction.
+3. **Regarder l’estimation** avant de lancer. Les outils l’affichent.
+4. **Essayer sur un jour**, puis élargir.
+5. **Garder les résultats.** Dix personnes ouvrent le même tableau chaque matin : on le calcule une fois.
+
+Le point 2 mérite un exemple.
+
+\`\`\`sql
+-- PostgreSQL, mais l'idée vaut partout
+-- Le moteur ne reconnaît pas la partition : il lit tout
+SELECT COUNT(*) FROM positions
+WHERE TO_CHAR(jour, 'YYYY-MM') = '2025-12';
+
+-- Le moteur saute directement aux bons tiroirs
+SELECT COUNT(*) FROM positions
+WHERE jour >= '2025-12-01' AND jour < '2026-01-01';
+\`\`\`
+
+= Vue matérialisée : Résultat d’une requête calculé d’avance et enregistré, pour ne pas le recalculer à chaque lecture.
+
+## Calculer une fois, lire mille fois
+
+Le tableau de bord de Gervaise est ouvert par quinze personnes, vingt fois par jour chacune. Il lit 200 Go.
+
+\`\`\`python
+lectures = 15 * 20 * 22                          # par mois
+direct = max(0, lectures * 0.2 - 1) * prix       # 1 To offert
+prepare = max(0, 24 * 30 * 0.2 - 1) * prix       # recalcul chaque heure
+print("requête à chaque ouverture :", round(direct), "dollars par mois")
+print("table préparée chaque heure :", round(prepare), "dollars par mois")
+print("table préparée chaque nuit :",
+      round(max(0, 30 * 0.2 - 1) * prix), "dollars par mois")
+\`\`\`
+
+\`\`\`resultat
+requête à chaque ouverture : 8244 dollars par mois
+table préparée chaque heure : 894 dollars par mois
+table préparée chaque nuit : 31 dollars par mois
+\`\`\`
+
+La vraie question n’est pas technique : « Avez-vous besoin de ce chiffre à la minute, à l’heure ou au jour ? » Gervaise répond « à la minute ». On lui montre les trois prix. Elle répond « au jour ».
+
+## Des garde-fous
+
+| Garde-fou | Effet |
+| Plafond par requête | Refuse toute requête qui lirait plus de 100 Go |
+| Plafond par personne et par jour | Protège le stagiaire de lui-même |
+| Filtre de partition obligatoire | La table refuse une requête sans date |
+| Moteur qui s’éteint après 5 minutes | Pas de compteur qui tourne la nuit |
+| Liste des dix requêtes les plus chères | À regarder chaque lundi |
+
+!attention On ne gronde pas le stagiaire. Il a utilisé l’outil comme l’outil le permettait. Un système où une personne honnête peut dépenser mille euros sans le savoir est mal réglé. On règle le système.
+
+## Trouver la requête coûteuse
+
+\`\`\`python
+import pandas as pd
+
+journal = pd.DataFrame([
+    ["tableau Gervaise", 6600, 200], ["export nuit", 30, 3800],
+    ["stagiaire", 40, 4000], ["recherche colis", 90000, 0.02],
+], columns=["requete", "fois", "go"])
+journal["To"] = journal["fois"] * journal["go"] / 1000
+journal["dollars"] = (journal["To"] * prix).round()
+j = journal.sort_values("dollars", ascending=False)
+j["part"] = (100 * j["dollars"] / j["dollars"].sum()).round().astype(int)
+print(j.to_string(index=False))
+\`\`\`
+
+\`\`\`resultat
+         requete  fois      go     To  dollars  part
+tableau Gervaise  6600  200.00 1320.0   8250.0    83
+       stagiaire    40 4000.00  160.0   1000.0    10
+     export nuit    30 3800.00  114.0    712.0     7
+ recherche colis 90000    0.02    1.8     11.0     0
+\`\`\`
+
+Le tableau de Gervaise coûte bien plus que le stagiaire. Le bruit et le coût sont deux choses différentes. On commence par la première ligne.
+
+? Une requête avec \`LIMIT 10\` sur une table de 4 To, dans un entrepôt facturé au volume lu. Que paie-t-on en général ?
+~ Dix lignes
++ Les colonnes demandées, sur toute la table
+~ Rien
+~ Dix mégaoctets
+> La limite s’applique à l’affichage. Seuls le choix des colonnes et les filtres sur les partitions réduisent la lecture.
+
+?! L’« export nuit » lit 3 800 Go chaque nuit pour envoyer les livraisons de la veille à un partenaire, qui n’utilise que quatre colonnes sur vingt. Combien peut-on économiser par mois ?
+> Aujourd’hui : 30 × 3,8 = 114 To, soit environ 712 dollars.
+> Avec quatre colonnes sur vingt et un seul jour sur 730 : 4 To × 4/20 × 1/730 = 1,1 Go par nuit. Le mois entier tient dans le téraoctet offert. L’économie est de 712 dollars, en ajoutant une ligne et en retirant une étoile.
+
+!scene Le stagiaire présente ses excuses, avec des croissants. Gervaise lui montre la première ligne du tableau, la sienne. « C’est moi qui devrais apporter les croissants. » Mme Pesch note que les deux propositions sont recevables.
+
+!retenir Dans un entrepôt, on paie souvent ce qu’on lit. On nomme les colonnes, on filtre sur la date, on ne compte pas sur LIMIT. Un résultat très lu se calcule d’avance. On pose des plafonds, on regarde les dix requêtes les plus chères, et l’on corrige le système plutôt que les gens.
+
+# Un contrat avec les données | 2
+
+Mardi, le retard moyen est tombé à zéro. Gervaise a ouvert une bouteille. Mercredi, Perrine a compris. Le partenaire avait renommé la colonne « retard » en « late ». Le programme n’avait rien trouvé, et avait rempli avec des zéros. La bouteille était bonne.
+
+## Les données cassent sans bruit
+
+Un programme en panne affiche une erreur. Une donnée fausse affiche un chiffre. C’est bien plus dangereux.
+
+| Dimension | Question | Exemple de panne |
+| Complétude | Tout est-il arrivé ? | 40 % des poids manquent |
+| Unicité | Y a-t-il des doubles ? | Fichier chargé deux fois |
+| Validité | Les valeurs sont-elles possibles ? | Un colis de −3 kg |
+| Cohérence | Les tables sont-elles d’accord ? | Une commune inconnue |
+| Fraîcheur | Est-ce récent ? | Les données d’avant-hier |
+| Exactitude | Est-ce vrai ? | Le colis « livré » est encore au quai |
+
+La dernière est la plus difficile. Aucun programme ne peut la vérifier seul. Il faut parfois envoyer Omer voir.
+
+## Écrire le contrat
+
+Un **contrat de données** est une page signée par celui qui produit et celui qui utilise.
+
+\`\`\`yaml
+titre Contrat : colis livrés, version 2.1
+table: colis_livres
+proprietaire: quai de Diekirch, Auguste
+livraison: chaque jour avant 5 h
+colonnes:
+  numero: {type: texte, unique: oui, forme: "CP suivi de 5 chiffres"}
+  poids:  {type: decimal, min: 0.05, max: 30, vides: "2 % au plus"}
+  commune: {type: texte, parmi: communes.csv}
+  retard: {type: entier, parmi: [0, 1]}
+changements: "30 jours de préavis, par courriel et dans ce fichier"
+en_cas_de_probleme: "on garde la version de la veille, et on appelle"
+\`\`\`
+
+Le contrat ne sert pas à punir. Il sert à ne plus découvrir les changements dans un tableau de bord.
+
+= Contrat de données : Accord écrit sur la forme, la qualité, la fraîcheur et les changements d’un jeu de données.
+
+## Le faire respecter
+
+\`\`\`python
+import pandas as pd
+
+connues = set(pd.read_csv("communes.csv", sep=";")["commune"])
+REGLES = {
+    "colonnes présentes": lambda d: {"numero", "poids", "commune",
+                                     "retard"} <= set(d.columns),
+    "numéros uniques": lambda d: d["numero"].is_unique,
+    "poids possibles": lambda d: d["poids"].dropna()
+                                  .between(.05, 30).mean() > .99,
+    "peu de poids vides": lambda d: d["poids"].isna().mean() <= .02,
+    "communes connues": lambda d: set(d["commune"]) <= connues,
+    "volume habituel": lambda d: 20 <= len(d) <= 120,
+}
+
+def controler(d):
+    echecs = []
+    for nom, regle in REGLES.items():
+        try:
+            ok = bool(regle(d))
+        except KeyError as e:
+            ok = False
+        if not ok:
+            echecs.append(nom)
+    return echecs
+
+c = pd.read_csv("colis.csv", sep=";")
+bon = c[c["date"] == "2025-12-17"].copy()
+print("jour normal :", controler(bon))
+print("renommé     :", controler(bon.rename(columns={"retard": "late"})))
+abime = pd.concat([bon, bon.head(40)])
+abime.loc[abime.index[:5], "poids"] = None
+print("abîmé       :", *controler(abime), sep="\\n  ")
+\`\`\`
+
+\`\`\`resultat
+jour normal : []
+renommé     : ['colonnes présentes']
+abîmé       :
+  numéros uniques
+  peu de poids vides
+  volume habituel
+\`\`\`
+
+La règle « volume habituel » est la plus rentable. Une ligne de code, et elle attrape les fichiers vides, tronqués ou doublés.
+
+## Bloquer ou prévenir ?
+
+%matrice Que faire quand une règle échoue ? : Grave et rare = Bloquer, garder la veille, prévenir tout de suite > Grave et fréquent = Bloquer, et revoir le contrat avec le producteur > Léger et rare = Laisser passer, et noter > Léger et fréquent = Laisser passer, et corriger la règle
+
+Un contrôle qui crie tous les jours finit ignoré. On garde peu de règles, et chacune mérite d’être écoutée.
+
+Les lignes fautives ne sont pas jetées. Elles vont en **quarantaine**, avec la raison et la date. Chaque lundi, quelqu’un les regarde. C’est souvent là que l’on découvre un vrai problème du quai, bien avant les clients.
+
+## La dérive lente
+
+Un contrat attrape les cassures. Il rate les glissements. Le poids moyen passe de 2,8 à 3,1 kg en trois mois : aucune règle n’est violée. On suit donc aussi quelques moyennes dans le temps, avec une bande habituelle.
+
+\`\`\`python
+jour = c.groupby("date")["poids"].agg(["mean", "size"])
+jour = jour[jour["size"] >= 15]
+m, e = jour["mean"].mean(), jour["mean"].std()
+hors = jour[(jour["mean"] - m).abs() > 3 * e]
+print(f"poids moyen habituel : {m:.1f} kg,"
+      f" de {m - 3 * e:.1f} à {m + 3 * e:.1f}")
+print("jours hors de la bande :", len(hors), "sur", len(jour))
+\`\`\`
+
+\`\`\`resultat
+poids moyen habituel : 2.8 kg, de 1.3 à 4.2
+jours hors de la bande : 3 sur 308
+\`\`\`
+
+Trois jours sur plus de trois cents : c’est peu, et c’est normal. Si dix jours de suite sortaient de la bande, on irait voir la balance.
+
+? Le fichier du jour contient deux fois moins de lignes que d’habitude, toutes correctes. Que faire ?
+~ Rien, les lignes sont correctes
++ Bloquer ou prévenir, car il manque probablement la moitié du fichier
+~ Doubler chaque ligne
+~ Supprimer le fichier
+> Toutes les lignes peuvent être bonnes et le total faux. C’est la règle de volume qui parle.
+
+?! Écrivez une règle « fraîcheur » : la date la plus récente du fichier doit être celle d’hier. Testez avec un fichier du 17 décembre lu le 18, puis lu le 20.
+> \`\`\`python
+> def fraiche(d, lu_le, max_jours=1):
+>     age = (pd.Timestamp(lu_le) - pd.Timestamp(d["date"].max())).days
+>     return age <= max_jours, age
+>
+> for j in ("2025-12-18", "2025-12-20"):
+>     ok, age = fraiche(bon, j)
+>     print(j, "accepté" if ok else "refusé", f"({age} jour(s))")
+> \`\`\`
+> \`\`\`resultat
+> 2025-12-18 accepté (1 jour(s))
+> 2025-12-20 refusé (3 jour(s))
+> \`\`\`
+> Attention au lundi : le dernier jour travaillé est samedi, donc l’âge normal est de deux jours. Une bonne règle connaît le calendrier de la maison.
+
+!scene Le quai de Diekirch renvoie le contrat signé, avec une remarque d’Auguste : « On peut aussi prévenir quand on change de café ? » Perrine répond que oui, si cela modifie le poids moyen des colis.
+
+!retenir Les données tombent en panne sans bruit. Un contrat dit les colonnes, les limites, l’heure de livraison et le préavis. Quelques règles automatiques, dont le volume, bloquent les fichiers douteux et gardent la veille. Les lignes fautives vont en quarantaine. On suit aussi les glissements lents.
+
+# Qui a touché à ce chiffre ? | 2
+
+« 94,2 % de colis à l’heure », dit l’affiche du quai. « 91,7 % », dit le rapport de Mme Pesch. « 96 %, au moins », dit Omer, qui n’a pas de source. Trois chiffres, une entreprise. Gervaise demande simplement : « D’où viennent-ils ? » Il faut quatre jours pour répondre.
+
+## Le catalogue
+
+Un **catalogue** est l’annuaire des données. On y cherche un mot, on trouve la bonne table, son propriétaire et ses limites.
+
+| Champ | Exemple |
+| Nom | livraisons_jour |
+| En clair | Une ligne par colis livré, sans les retours |
+| Propriétaire | Perrine |
+| Mise à jour | Chaque nuit, 4 h 30 |
+| Données personnelles | Oui : adresse. Durée : 24 mois |
+| Pièges | Les retours sont dans une autre table |
+
+La ligne « Pièges » est la plus lue. C’est la seule que personne n’écrit spontanément.
+
+= Catalogue de données : Annuaire des tables d’une organisation, avec leur sens, leur propriétaire et leurs règles.
+= Lignage : Trajet d’une donnée, depuis sa source jusqu’aux tableaux qui l’utilisent.
+
+## Le lignage
+
+Le **lignage** est la carte des chemins. D’où vient cette table ? Qui en dépend ? Avec un petit graphe, on répond en une seconde.
+
+\`\`\`python
+VIENT_DE = {
+    "affiche du quai": ["livraisons_jour"],
+    "rapport Pesch": ["livraisons_jour", "retours"],
+    "livraisons_jour": ["scans_propres", "communes"],
+    "scans_propres": ["scans_bruts"],
+    "retours": ["scans_propres"],
+    "modèle délai": ["livraisons_jour", "meteo"],
+}
+
+def amont(x, vus=None):
+    vus = set() if vus is None else vus
+    for s in VIENT_DE.get(x, []):
+        if s not in vus:
+            vus.add(s); amont(s, vus)
+    return sorted(vus)
+
+def aval(x):
+    return sorted(t for t in VIENT_DE if x in amont(t))
+
+print("le rapport vient de :")
+for s in amont("rapport Pesch"):
+    print("  ", s)
+print("si « communes » change :")
+for t in aval("communes"):
+    print("  prévenir", t)
+\`\`\`
+
+\`\`\`resultat
+le rapport vient de :
+   communes
+   livraisons_jour
+   retours
+   scans_bruts
+   scans_propres
+si « communes » change :
+  prévenir affiche du quai
+  prévenir livraisons_jour
+  prévenir modèle délai
+  prévenir rapport Pesch
+\`\`\`
+
+La réponse à Gervaise apparaît. L’affiche ne connaît pas les retours, le rapport si. Un colis livré à l’heure puis retourné compte comme un succès d’un côté, comme un échec de l’autre. Aucun des deux n’a tort. Ils ne mesurent pas la même chose.
+
+La seconde fonction est encore plus utile. **Avant** de modifier la table des communes, on sait qui prévenir.
+
+## Un chiffre, une définition
+
+Le remède aux trois chiffres est une **définition unique**, écrite à un seul endroit, et réutilisée partout.
+
+\`\`\`yaml
+titre Une définition partagée
+indicateur: part_a_l_heure
+en_clair: "Colis livrés avant la limite promise, retours exclus"
+formule: "livrés à l'heure / livrés"
+limite: {normal: 24 h, express: 12 h}
+exclus: [retours, adresses refusées]
+responsable: Perrine
+valable_depuis: 2026-02-01
+\`\`\`
+
+On appelle cela une **couche sémantique**. Les tableaux ne calculent plus chacun leur version. Ils demandent « part à l’heure », et reçoivent la même réponse.
+
+## Le droit d’être oublié
+
+Une cliente demande l’effacement de ses données. Sans lignage, on cherche pendant des semaines. Avec lui, on suit les chemins.
+
+%flux Répondre à une demande d’effacement : Vérifier l’identité > Chercher la personne dans le catalogue > Suivre le lignage vers chaque copie > Effacer ou rendre anonyme > Noter ce qui doit être gardé par la loi, et pourquoi > Répondre en un mois
+
+Le RGPD laisse en principe **un mois** pour répondre, avec une prolongation possible si la demande est complexe. L’effacement n’est pas absolu : une facture se garde dix ans au Luxembourg. On explique alors ce qui reste, et pour quelle raison.
+
+Reste un problème : les sauvegardes, les vieilles versions, les cahiers du flux. On ne peut pas réécrire chaque copie. Une solution élégante est de **perdre la clé**.
+
+\`\`\`python
+import hashlib, secrets
+
+cles = {}                                    # un coffre, une clé par personne
+def chiffrer(personne, texte):
+    cle = cles.setdefault(personne, secrets.token_bytes(32))
+    flot = hashlib.sha256(cle).digest() * 4
+    return bytes(a ^ b for a, b in zip(texte.encode(), flot))
+
+def lire(personne, code):
+    if personne not in cles:
+        return "illisible pour toujours"
+    flot = hashlib.sha256(cles[personne]).digest() * 4
+    return bytes(a ^ b for a, b in zip(code, flot)).decode()
+
+copies = [chiffrer("client 42", "12, rue des Tilleuls")] * 3
+print([lire("client 42", c) for c in copies][:1], "dans 3 copies")
+del cles["client 42"]                        # on détruit la clé
+print({lire("client 42", c) for c in copies})
+\`\`\`
+
+\`\`\`resultat
+['12, rue des Tilleuls'] dans 3 copies
+{'illisible pour toujours'}
+\`\`\`
+
+On détruit une seule clé, et toutes les copies deviennent du bruit. Ce petit chiffrement sert à comprendre l’idée. Dans la vraie vie, on utilise une bibliothèque reconnue, jamais une invention du mardi soir.
+
+!attention Remplacer un nom par un numéro ne rend pas anonyme. Une adresse, une date et un poids suffisent souvent à reconnaître quelqu’un. On parle alors de données **pseudonymes**, et le RGPD s’applique toujours.
+
+? Vous devez changer la colonne « km » de la table des communes. Que faire en premier ?
+~ La changer, puis attendre les plaintes
++ Chercher dans le lignage qui en dépend, et prévenir
+~ Créer une copie secrète
+~ Demander à Omer
+> C’est tout l’intérêt de la carte. On prévient avant, avec une date.
+
+?! Ajoutez au lignage une table « clients » dont dépend « livraisons_jour ». Quels tableaux et modèles contiennent potentiellement des données de clients ?
+> \`\`\`python
+> VIENT_DE["livraisons_jour"] = ["scans_propres", "communes", "clients"]
+> for t in aval("clients"):
+>     print(t)
+> \`\`\`
+> \`\`\`resultat
+> affiche du quai
+> livraisons_jour
+> modèle délai
+> rapport Pesch
+> \`\`\`
+> « Potentiellement » est le bon mot. L’affiche ne montre qu’un pourcentage. Mais le modèle a peut-être appris sur des adresses. On vérifie chaque ligne de la liste, on n’en suppose aucune.
+
+!scene Une seule affiche, désormais : « 92,4 % à l’heure, retours exclus, source Perrine ». Omer trouve cela long. « Mon 96 % tenait mieux sur le mur. »
+
+!retenir Le catalogue dit ce que contient chaque table, le lignage d’où elle vient et qui en dépend. Un indicateur a une seule définition, écrite une fois. Le lignage permet de prévenir avant un changement et d’effacer une personne partout. Un numéro à la place du nom ne suffit pas à rendre anonyme.
+
+# Faire le point : les grandes données | 2
+
+Un an après l’idée de Gervaise, les positions des camionnettes arrivent chaque minute. Elles tiennent dans douze fichiers. Un seul ordinateur les lit pendant que Perrine boit son café. Le vendeur de la plateforme à douze machines envoie une carte de vœux.
+
+## Le chemin de décision
+
+%flux Avant tout grand projet de données : Compter les lignes et les octets > Garder les colonnes utiles > Écrire en colonnes, trié, par mois > Essayer sur une seule machine > Passer au réparti si une mesure l’exige
+
+| Vous entendez… | Vous répondez… |
+| « C’est du Big Data » | « Combien de gigaoctets ? » |
+| « Il faut du temps réel » | « Que ferez-vous de l’information une minute plus tard ? » |
+| « On garde tout » | « Dans quel but, et jusqu’à quand ? » |
+| « Le calcul est lent » | « Quelle étape ? Lecture, déménagement, déséquilibre ? » |
+| « Les chiffres sont différents » | « Montrez-moi les deux définitions » |
+
+## Dix questions pour se tester
+
+1. Quels sont les trois murs que rencontrent des données qui grandissent ?
+2. Pourquoi mille machines ne vont-elles pas mille fois plus vite ?
+3. Quand ranger en lignes, quand ranger en colonnes ?
+4. Comment Parquet évite-t-il de lire des groupes de lignes ?
+5. Qu’est-ce que la maladie des petits fichiers ?
+6. Que ne fait-on jamais avec le bronze ?
+7. Pourquoi ne peut-on pas faire la moyenne des moyennes ?
+8. Quelle est l’étape la plus lente d’un calcul réparti ?
+9. Quelle heure utilise-t-on pour compter dans un flux ?
+10. Pourquoi une réplique du message ne doit-elle pas doubler l’effet ?
+
+## Un exercice complet
+
+On vous donne les scans du 17 décembre, avec leurs doublons et leurs retardataires. Produisez l’étage argent, puis un étage or : le temps passé entre le dépôt et le chargement, par tournée. Contrôlez à chaque étape.
+
+\`\`\`python
+import json
+import pandas as pd
+
+bronze = pd.DataFrame(json.loads(l)
+                      for l in open("scans.jsonl", encoding="utf-8"))
+argent = bronze.drop_duplicates("id").copy()
+argent["m"] = (argent["heure"].str[:2].astype(int) * 60
+               + argent["heure"].str[3:].astype(int))
+assert argent["id"].is_unique and argent["m"].between(0, 1439).all()
+
+temps = argent.pivot(index="colis", columns="etape", values="m")
+temps["passage"] = temps["camion"] - temps["dépôt"]
+colis = pd.read_csv("colis.csv", sep=";")
+communes = pd.read_csv("communes.csv", sep=";")[["commune", "tournee"]]
+avant = len(temps)
+or_ = (temps.reset_index()
+       .merge(colis[["numero", "commune"]], left_on="colis",
+              right_on="numero", validate="one_to_one")
+       .merge(communes, on="commune", validate="many_to_one"))
+assert len(or_) == avant, "la jointure a changé le nombre de colis"
+print(or_.groupby("tournee")["passage"].agg(["size", "median", "max"])
+      .astype(int).rename(columns={"size": "colis", "median": "médiane"}))
+print("sans chargement connu :", int(or_["passage"].isna().sum()))
+\`\`\`
+
+\`\`\`resultat
+         colis  médiane  max
+tournee
+Centre      19      138  220
+Est         12      125  217
+Nord        17      113  208
+Sud         41      149  214
+sans chargement connu : 0
+\`\`\`
+
+Trois contrôles tiennent en trois lignes : des numéros uniques, des heures possibles, un nombre de colis qui ne change pas. La dernière ligne vérifie qu’aucun colis n’est resté au quai sans chargement. Zéro : le tableau est complet, et l’on peut l’affirmer au lieu de l’espérer.
+
+## Trois petits cas
+
+?! **Cas 1.** Une chaîne de pharmacies veut « du temps réel » pour ses stocks. Elle a 60 magasins et 4 000 ventes par magasin et par jour. Estimez le volume, puis proposez une solution.
+> 60 × 4 000 = 240 000 ventes par jour, soit moins de trois par seconde en moyenne, peut-être quinze à la pointe. À 200 octets, cela fait 48 Mo par jour et 17 Go par an. Ce n’est pas du Big Data.
+> Le stock doit être juste au moment de commander. Un petit lot toutes les cinq minutes dans une base relationnelle suffit. On ajoute un seuil d’alerte par produit. Un flux avec un cahier partagé serait utile si plusieurs programmes devaient réagir à chaque vente.
+
+?! **Cas 2.** Un calcul de nuit sur dix machines passe de 20 minutes à 3 heures, d’un jour à l’autre. Rien n’a changé dans le code. Donnez votre ordre de recherche.
+> On regarde d’abord le volume : a-t-il doublé ? Puis les tâches : sont-elles toutes lentes, ou une seule ? Une seule indique un déséquilibre, par exemple un million de lignes sans clé arrivées ce jour-là. Toutes lentes : on cherche des milliers de petits fichiers, une partition qui n’est plus reconnue, ou des machines plus petites. On ouvre le plan, et l’on compare avec celui d’hier.
+
+?! **Cas 3.** Un musée garde les mouvements de ses visiteurs, seconde par seconde, avec l’identifiant de leur téléphone, « au cas où ». Que conseillez-vous ?
+> On demande le but. Pour compter les visiteurs par salle, un total par quart d’heure suffit, sans identifiant. L’identifiant d’un téléphone est une donnée personnelle : il faut une base légale, une information claire, une durée courte. La bonne solution est de ne pas le collecter. Le volume est divisé par mille, et le risque disparaît.
+
+!scene La carte de vœux du vendeur est posée sur le bureau. « Que vos données grandissent ! » Perrine la range en colonne, avec les autres. Triée par année. Elle se comprime très bien.
+
+!retenir On compte avant de choisir, on lit le moins possible, on range en colonnes et par mois, et l’on fait travailler une seule machine tant qu’elle suffit. On compte par heure de l’événement, on rend chaque étape répétable, on signe un contrat avec ses sources, et l’on ne garde que ce qui sert.
+
+# Du carnet au programme | 3
+
+Perrine a un carnet. Quarante cellules, exécutées dans un ordre qu’elle seule connaît : la 12, puis la 7, puis la 31, puis la 7 encore. « Le modèle fonctionne ! » dit-elle, et c’est vrai. Elle part trois jours à la mer. Lucien ouvre le carnet et le lance de haut en bas. Rien ne fonctionne. La mer est belle, il paraît.
+
+%base
+# python
+%fichier communes.csv
+commune;km;tournee
+Bettembourg;2;Sud
+Dudelange;7;Sud
+Esch-sur-Alzette;15;Sud
+Differdange;24;Sud
+Luxembourg;14;Centre
+Mondorf-les-Bains;20;Est
+Remich;28;Est
+Grevenmacher;42;Est
+Echternach;48;Est
+Mersch;32;Nord
+Ettelbruck;45;Nord
+Diekirch;48;Nord
+Wiltz;68;Nord
+Clervaux;76;Nord
+%fichier modele.py
+"""Le modèle de Perrine : combien d'heures avant la livraison ?"""
+
+VERSION = "delai-2.3"
+
+def prevoir(km, poids, express=False, charge=1.0):
+    heures = 7 + 0.16 * km + 0.4 * poids + 9 * (charge - 1)
+    if express:
+        heures -= 4
+    return round(max(2.0, heures), 1)
+%prepare
+import random, datetime, csv, json, math
+h = random.Random(12)
+villes = [l.split(";") for l in open("communes.csv", encoding="utf-8").read().split("\\n")[1:] if l]
+poidsv = [6, 9, 14, 8, 26, 3, 3, 4, 4, 5, 5, 4, 5, 4]
+j0 = datetime.date(2025, 12, 1)
+def charge(d):
+    c = {12: 1.0, 11: 1.15}.get(d.month, .8)
+    if d.month == 12: c = 1.0 + 1.3 * math.exp(-((d.day - 17) / 6) ** 2)
+    return c * {5: .55, 6: 0}.get(d.weekday(), 1)
+n = 0
+with open("colis.csv", "w", encoding="utf-8") as f:
+    f.write("numero;date;heure;commune;km;poids;type;delai;retard\\n")
+    for k in range(365):
+        d = j0 + datetime.timedelta(days=k); c = charge(d)
+        for _ in range(int(round(38 * c + h.gauss(0, 2.5) * (c > 0)))):
+            n += 1; v = h.choices(villes, poidsv)[0]
+            p = round(min(30, h.lognormvariate(.7, .8)), 1); e = h.random() < .18
+            t = max(1.5, 7 + .16 * int(v[1]) + .4 * p - 4 * e + 9 * (c - .8) + h.gauss(0, 2.2))
+            f.write(f"CP{n:05d};{d};{h.randint(7, 17):02d}:{h.randint(0, 59):02d};{v[0]};{v[1]};{p};{'express' if e else 'normal'};{t:.1f};{int(t > (12 if e else 24))}\\n")
+%fin
+
+## À quoi sert un carnet
+
+Un carnet, comme Jupyter, est excellent pour **chercher**. On essaie, on regarde un graphique, on change d’avis. Il est mauvais pour **servir**. Personne ne l’appelle à 5 h du matin. Il garde en mémoire des variables que l’on a effacées de la page.
+
+| Carnet | Programme |
+| On explore | On répète |
+| L’ordre dépend de la personne | L’ordre est écrit |
+| L’état se cache en mémoire | Tout part de zéro |
+| Un humain regarde | Un code de sortie dit si cela a marché |
+| Difficile à comparer dans Git | Facile à comparer |
+
+%flux Du carnet au programme : Relancer le carnet de haut en bas > Couper en fonctions > Sortir les réglages > Ajouter un point d’entrée > Écrire deux tests
+
+= Point d’entrée : Endroit unique par lequel un programme commence.
+= Code de sortie : Nombre rendu par un programme quand il se termine. Zéro veut dire que tout va bien.
+
+## Avant
+
+\`\`\`python
+# À LIRE
+df = pd.read_csv("C:/Users/perrine/Bureau/colis_final_v3.csv", sep=";")
+df = df[df.poids > 0]
+x = df.groupby("commune").delai.mean()
+# x = x[x > 5]
+seuil = 14
+y = x[x > seuil]
+y.to_csv("resultat.csv")
+print("ok")
+\`\`\`
+
+Comptez les problèmes. Un chemin qui n’existe que sur un seul bureau. Un seuil perdu au milieu. Une ligne en commentaire dont personne ne sait si elle compte. Un fichier de sortie écrasé à chaque fois. Et un « ok » qui s’affiche même si le résultat est vide.
+
+## Après
+
+\`\`\`python
+import csv, sys
+from collections import defaultdict
+from pathlib import Path
+
+def lire(chemin):
+    with open(chemin, encoding="utf-8") as f:
+        return list(csv.DictReader(f, delimiter=";"))
+
+def delai_moyen(colis):
+    """Délai moyen par commune, en heures."""
+    par = defaultdict(list)
+    for c in colis:
+        if float(c["poids"]) > 0:
+            par[c["commune"]].append(float(c["delai"]))
+    return {k: sum(v) / len(v) for k, v in par.items()}
+
+def lentes(moyennes, seuil):
+    return sorted((k for k, m in moyennes.items() if m > seuil),
+                  key=lambda k: -moyennes[k])
+
+def main(args):
+    source, seuil = Path(args[0]), float(args[1])
+    if not source.exists():
+        print(f"fichier introuvable : {source}")
+        return 2
+    m = delai_moyen(lire(source))
+    for commune in lentes(m, seuil):
+        print(f"{commune:12} {m[commune]:.1f} h")
+    return 0
+
+print("code de sortie :", main(["colis.csv", "15"]))
+print("code de sortie :", main(["colis_final_v3.csv", "15"]))
+\`\`\`
+
+\`\`\`resultat
+Clervaux     20.6 h
+Wiltz        19.3 h
+Diekirch     16.3 h
+Echternach   16.3 h
+Ettelbruck   15.6 h
+Grevenmacher 15.0 h
+code de sortie : 0
+fichier introuvable : colis_final_v3.csv
+code de sortie : 2
+\`\`\`
+
+Trois changements comptent plus que les autres.
+
+1. **Chaque fonction fait une chose** et rend un résultat. On peut la tester seule.
+2. **Les réglages entrent par la porte** : le fichier et le seuil sont des arguments.
+3. **Le programme dit s’il a réussi.** Un planificateur lit le code de sortie, pas le mot « ok ».
+
+## Séparer le calcul et le monde
+
+La règle la plus utile du chapitre tient en une phrase : **les fonctions qui calculent ne lisent rien et n’écrivent rien**. \`delai_moyen\` reçoit une liste et rend un dictionnaire. Elle ignore d’où viennent les colis. On peut lui donner trois faux colis dans un test, ou un million de vrais.
+
+Lire un fichier, appeler un service, envoyer un message : tout cela reste au bord, dans des fonctions fines.
+
+!attention Ne réécrivez pas tout d’un coup. Gardez le carnet, sortez une fonction, vérifiez que le résultat n’a pas changé, passez à la suivante. Un grand nettoyage sans vérification remplace un programme laid et juste par un programme joli et faux.
+
+## Garder le carnet, à sa place
+
+Le carnet reste utile, à condition d’**importer** les fonctions du programme au lieu de les recopier. Il devient un compte rendu : une question, un appel, un graphique, une conclusion.
+
+? Un planificateur lance un programme chaque nuit. Comment sait-il que tout s’est bien passé ?
+~ Il lit le mot « ok » dans le texte
++ Il regarde le code de sortie
+~ Il compte les lignes
+~ Il appelle Perrine
+> Zéro signifie succès. Tout autre nombre signifie un échec, et déclenche une alerte ou un nouvel essai.
+
+?! La fonction ci-dessous mélange tout. Séparez le calcul du reste : \`def bilan(): t = open("colis.csv").read(); n = t.count("express"); open("n.txt","w").write(str(n)); print("envoyé")\`.
+> \`\`\`python
+> def compter_express(colis):              # calcule, rien d'autre
+>     return sum(c["type"] == "express" for c in colis)
+>
+> def ecrire(chemin, valeur):              # écrit, rien d'autre
+>     Path(chemin).write_text(str(valeur), encoding="utf-8")
+>
+> n = compter_express(lire("colis.csv"))
+> ecrire("n.txt", n)
+> print(n, "colis express")
+> print("test :", compter_express([{"type": "express"}, {"type": "normal"}]))
+> \`\`\`
+> \`\`\`resultat
+> 1725 colis express
+> test : 1
+> \`\`\`
+> Le mot « express » cherché dans tout le texte aurait aussi compté une commune ou un commentaire portant ce mot. En séparant, on a aussi corrigé un défaut.
+
+!scene Perrine revient, bronzée. Le carnet a été relancé de haut en bas. Il s’arrête à la cellule 3. « C’est normal, dit-elle, il faut d’abord faire la 12. » Lucien ne répond pas. Il écrit quelque chose sur un papier : « plus jamais la 12 ».
+
+!retenir Le carnet sert à chercher, le programme à servir. On coupe en petites fonctions qui calculent sans lire ni écrire, on fait entrer les réglages par les arguments, et l’on rend un code de sortie. On avance par petits pas, en vérifiant que le résultat ne change pas.
+
+# Chaque chose à sa place | 3
+
+Dans le dossier de Perrine : \`modele.py\`, \`modele2.py\`, \`modele_bon.py\`, \`modele_bon_OLD.py\` et \`essai_ne_pas_toucher.py\`. Omer regarde par-dessus son épaule. « Au quai, dit-il, celui qui range comme ça, je lui confisque son transpalette. »
+
+## Un plan que tout le monde connaît
+
+Un projet bien rangé se lit sans guide. Voici une disposition très courante.
+
+\`\`\`texte
+titre Le dossier du projet
+delai-colis/
+  README.md            à lire en premier : quoi, pourquoi, comment lancer
+  pyproject.toml       nom, version, dépendances
+  uv.lock              versions exactes de tout
+  Dockerfile           comment fabriquer la boîte
+  .gitignore           ce qui ne va jamais dans Git
+  src/delai/
+    donnees.py         lire et nettoyer
+    modele.py          entraîner et prévoir
+    api.py             répondre aux demandes
+    reglages.py        les réglages, en un seul endroit
+  tests/
+    test_donnees.py
+    test_modele.py
+  carnets/             les explorations, datées
+  docs/                décisions, consignes de panne
+\`\`\`
+
+Le dossier \`src\` évite un piège : sans lui, Python importe parfois le code du dossier courant au lieu de celui qui est installé.
+
+## Ce qui ne va pas dans le dossier
+
+| Quoi | Où le mettre |
+| Les données | Stockage objet, avec un lien dans le README |
+| Le modèle entraîné | Registre de modèles |
+| Les mots de passe | Coffre à secrets |
+| Les fichiers fabriqués | Nulle part : on les refabrique |
+
+\`\`\`texte
+titre .gitignore
+.env
+__pycache__/
+.venv/
+*.csv
+*.parquet
+modeles/
+\`\`\`
+
+## Le fichier d’identité
+
+Le fichier \`pyproject.toml\` décrit le projet. Il est lu par tous les outils Python modernes, et Python sait le lire lui-même.
+
+\`\`\`python
+import tomllib
+
+texte = """
+[project]
+name = "delai-colis"
+version = "2.3.0"
+requires-python = ">=3.12"
+dependencies = ["pandas>=3,<4", "scikit-learn>=1.8,<1.9"]
+
+[project.scripts]
+delai = "delai.api:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+"""
+p = tomllib.loads(texte)["project"]
+print(p["name"], p["version"], "| Python", p["requires-python"])
+for d in p["dependencies"]:
+    print("  a besoin de", d)
+\`\`\`
+
+\`\`\`resultat
+delai-colis 2.3.0 | Python >=3.12
+  a besoin de pandas>=3,<4
+  a besoin de scikit-learn>=1.8,<1.9
+\`\`\`
+
+= Dépendance : Bibliothèque dont un programme a besoin pour fonctionner.
+= Versionnage sémantique : Convention de numérotation en trois nombres : majeur, mineur, correctif.
+
+## Numéroter les versions
+
+\`2.3.0\` se lit **majeur.mineur.correctif**.
+
+- **Correctif** : on répare, rien ne change pour les autres.
+- **Mineur** : on ajoute, sans casser.
+- **Majeur** : on casse quelque chose. Les utilisateurs doivent lire avant de changer.
+
+\`\`\`python
+def suivante(version, quoi):
+    a, b, c = map(int, version.split("."))
+    return {"majeur": f"{a + 1}.0.0", "mineur": f"{a}.{b + 1}.0",
+            "correctif": f"{a}.{b}.{c + 1}"}[quoi]
+
+for quoi in ("correctif", "mineur", "majeur"):
+    print("2.3.0 puis", quoi, ":", suivante("2.3.0", quoi))
+
+vs = ["2.10.0", "2.9.1", "2.3.0"]
+print("tri de textes  :", sorted(vs))
+print("tri de nombres :", sorted(vs, key=lambda v: [*map(int, v.split("."))]))
+\`\`\`
+
+\`\`\`resultat
+2.3.0 puis correctif : 2.3.1
+2.3.0 puis mineur : 2.4.0
+2.3.0 puis majeur : 3.0.0
+tri de textes  : ['2.10.0', '2.3.0', '2.9.1']
+tri de nombres : ['2.3.0', '2.9.1', '2.10.0']
+\`\`\`
+
+La dernière comparaison est un piège classique. En triant les textes, 2.10 passe avant 2.9.
+
+## Le README qui sert
+
+Un bon README répond à cinq questions, dans cet ordre. À quoi cela sert-il ? Comment le lancer en cinq minutes ? D’où viennent les données ? Qui appeler ? Quelles sont les limites connues ?
+
+Testez-le ainsi : donnez-le à quelqu’un qui n’a jamais vu le projet, et taisez-vous. Chaque question qu’il pose est une ligne manquante.
+
+!attention « On rangera plus tard » coûte peu le premier mois et beaucoup la première année. Le bon moment pour ranger est celui où l’on touche déjà au fichier. On laisse l’endroit un peu plus propre qu’en arrivant, sans lancer de grand ménage.
+
+? La version 2.3.0 du modèle rendait un délai en heures. La nouvelle le rend en minutes. Quel numéro ?
+~ 2.3.1
+~ 2.4.0
++ 3.0.0
+~ 2.3.0, c’est le même modèle
+> Tous les programmes qui l’utilisent vont se tromper d’un facteur soixante. C’est un changement majeur, même si une seule ligne a bougé.
+
+?! Écrivez une fonction qui vérifie qu’un projet contient les fichiers essentiels, à partir de la liste de ses fichiers, et qui signale aussi les noms suspects comme « final », « old » ou « v2 ».
+> \`\`\`python
+> import re
+> def inspecter(fichiers):
+>     r = [f"manque {f}" for f in ("README.md", "pyproject.toml",
+>                                  "uv.lock", ".gitignore")
+>          if f not in fichiers]
+>     r += [f"nom suspect : {f}" for f in fichiers
+>           if re.search(r"final|old|_v?\\d+\\.|bon", f.lower())]
+>     return r
+>
+> for x in inspecter(["README.md", "modele.py", "modele2.py",
+>                     "modele_bon.py", "modele_bon_OLD.py"]):
+>     print(x)
+> \`\`\`
+> \`\`\`resultat
+> manque pyproject.toml
+> manque uv.lock
+> manque .gitignore
+> nom suspect : modele_bon.py
+> nom suspect : modele_bon_OLD.py
+> \`\`\`
+> « modele2.py » passe entre les mailles : notre règle demande un tiret bas. Faut-il la durcir ? Peut-être pas. « tournee2.py » pourrait être la deuxième tournée. Un contrôle automatique aide, un regard humain décide.
+
+!scene Perrine a supprimé quatre fichiers. Elle a vérifié trois fois que Git s’en souvenait. Omer lui tend solennellement un transpalette miniature. « Permis rendu. »
+
+!retenir Un projet a un plan connu : README, description, versions exactes, code dans src, tests à côté. Les données, les modèles et les secrets vivent ailleurs. On numérote en majeur, mineur, correctif. Et un bon README se teste en se taisant.
+
+# La machine à remonter le temps | 3
+
+Vendredi, 16 h 40. Lucien corrige une virgule. À 17 h, tous les colis partent à Remich. « Qu’est-ce que tu as changé ? » « Rien. » C’est la réponse la plus ancienne de l’informatique. Heureusement, il existe un témoin.
+
+## Git en cinq mots
+
+**Git** garde chaque état du projet, avec un auteur, une date et une raison. Il est né en 2005 pour le noyau Linux. Presque tout le monde l’utilise.
+
+| Mot | En clair |
+| Dépôt | Le dossier et toute son histoire |
+| Commit | Une photo, avec un message |
+| Branche | Une ligne de travail à part |
+| Fusion | Ramener une branche dans la ligne principale |
+| Dépôt distant | La copie partagée, chez GitHub ou GitLab |
+
+\`\`\`bash
+$ git switch -c corriger-remich      # une branche à part
+$ git add src/delai/donnees.py
+$ git commit -m "Corrige la tournée par défaut des colis sans commune"
+$ git push -u origin corriger-remich # partage la branche
+$ git log --oneline -3
+a41f09c Corrige la tournée par défaut des colis sans commune
+7be2210 Ajoute la charge du jour au modèle
+19c0d5e Refuse les poids négatifs
+\`\`\`
+
+= Commit : Photo de l’état du projet à un moment, avec un auteur, une date et un message.
+
+## Comment cela marche
+
+Git donne à chaque contenu une empreinte. Deux contenus identiques ont la même. Et chaque commit contient l’empreinte du précédent. Impossible donc de modifier le passé en cachette.
+
+\`\`\`python
+import hashlib
+
+def empreinte_git(texte):
+    b = texte.encode()
+    return hashlib.sha1(b"blob %d\\0" % len(b) + b).hexdigest()
+
+print(empreinte_git("bonjour\\n"))
+print(empreinte_git("Bonjour\\n"))
+
+histoire, parent = [], "0" * 7
+for message, contenu in (("départ", "seuil = 14"),
+                         ("baisse le seuil", "seuil = 12"),
+                         ("ajoute express", "seuil = 12, express = 8")):
+    n = hashlib.sha1(f"{parent}|{message}|{contenu}".encode()).hexdigest()[:7]
+    histoire.append((n, parent, message)); parent = n
+for h in histoire:
+    print("commit {} après {} : {}".format(*h))
+\`\`\`
+
+\`\`\`resultat
+1cd909e05d33f0f6bc4ea1caf19b5749b434ceb3
+632e4fe73c3da8c9018008dbda117fc6b00e3e83
+commit b4ae163 après 0000000 : départ
+commit bcfd2f3 après b4ae163 : baisse le seuil
+commit 10a5bfc après bcfd2f3 : ajoute express
+\`\`\`
+
+La première empreinte est la vraie. Tapez \`echo bonjour | git hash-object --stdin\` sur votre machine : vous obtiendrez la même. Il n’y a pas de magie, seulement un calcul.
+
+## Trouver le coupable
+
+Mercredi dernier, tout marchait. Aujourd’hui, non. Entre les deux, 200 commits. Les relire tous ? Non : on essaie celui du milieu. S’il est bon, le défaut est après. S’il est mauvais, il est avant.
+
+\`\`\`python
+def chercher(n, est_mauvais):
+    bon, mauvais, essais = 0, n, 0
+    while mauvais - bon > 1:
+        milieu = (bon + mauvais) // 2
+        essais += 1
+        if est_mauvais(milieu):
+            mauvais = milieu
+        else:
+            bon = milieu
+    return mauvais, essais
+
+coupable, essais = chercher(200, lambda i: i >= 137)
+print("premier commit fautif :", coupable, "en", essais, "essais")
+\`\`\`
+
+\`\`\`resultat
+premier commit fautif : 137 en 8 essais
+\`\`\`
+
+La commande \`git bisect\` fait ce travail. Avec un test automatique, elle trouve le coupable pendant que vous prenez un café.
+
+## Travailler à plusieurs
+
+%flux Le chemin d’un changement : Une branche courte > Des commits petits et clairs > Une demande de fusion > Les tests automatiques > Un collègue relit > On fusionne
+
+La **relecture** est le moment le plus rentable. Le collègue ne cherche pas des fautes de goût. Il pose trois questions. Est-ce que je comprends ? Qu’est-ce qui peut casser ? Où est le test ?
+
+Les branches doivent vivre **peu de temps**. Une branche de trois semaines devient un cauchemar à fusionner. Les équipes les plus efficaces fusionnent au moins une fois par jour, en petits morceaux.
+
+| Message de commit | Utile dans un an ? |
+| « correction » | Non |
+| « ça marche enfin » | Non, mais on compatit |
+| « Refuse les poids négatifs venus du quai de Diekirch » | Oui |
+
+## Revenir en arrière
+
+- **\`git revert\`** ajoute un commit qui défait un autre. L’histoire reste honnête. C’est la bonne façon sur une branche partagée.
+- **\`git restore\`** abandonne les changements d’un fichier non enregistrés.
+- **Réécrire l’histoire** d’une branche partagée oblige tous les collègues à réparer leur copie. On évite.
+
+!attention Un secret enregistré dans Git y reste, même après suppression du fichier. Il faut considérer le mot de passe comme **volé** : on le change tout de suite, puis on nettoie l’histoire. L’ordre compte. Des robots parcourent les dépôts publics et trouvent une clé en quelques minutes.
+
+? Un défaut est apparu quelque part dans les 1 000 derniers commits. Combien d’essais avec la méthode du milieu ?
+~ 1 000
+~ 500
++ Environ 10
+~ 1
+> Chaque essai élimine la moitié. Deux multiplié dix fois par lui-même fait 1 024.
+
+?! Lucien a fusionné hier un changement qui casse les prévisions. Trois collègues ont déjà travaillé par-dessus. Que fait-il, et dans quel ordre ?
+> Il annule son changement avec \`git revert\`, sur une branche, avec une relecture rapide, puis il fusionne. Le service refonctionne. L’histoire garde la trace de l’erreur et de l’annulation, et le travail des trois collègues est intact.
+> Ensuite seulement, il cherche la cause, écrit un test qui échoue, corrige, et refait une demande de fusion. Réparer d’abord le service, comprendre ensuite.
+
+!scene Le journal affiche : « vendredi 16 h 41, Lucien, retire une virgule ». Lucien lit son propre nom longtemps. « Ce n’était donc pas rien », admet-il. La virgule revient. Remich aussi.
+
+!retenir Git garde chaque état avec son auteur et sa raison. On travaille sur des branches courtes, relues et fusionnées souvent. On cherche un défaut en coupant l’histoire en deux. On annule par un nouveau commit. Un secret enregistré est un secret volé : on le change d’abord.
+
+# Chez moi, ça marche | 3
+
+« Chez moi, ça marche. » Lucien a fait broder la phrase sur un coussin, pour Perrine. Son programme utilisait une bibliothèque installée un soir d’octobre 2024. La machine du quai en avait une autre, plus récente. Le même code, deux résultats. Le coussin est très confortable.
+
+## Trois couches invisibles
+
+Un programme Python repose sur trois choses qu’on oublie : la version de **Python**, les **bibliothèques**, et les bibliothèques **des bibliothèques**. Vous en demandez cinq, vous en obtenez soixante.
+
+\`\`\`python
+import importlib.metadata as im
+import re
+import matplotlib
+
+vus = set()
+def visiter(nom, niveau=0):
+    nom = nom.lower()
+    if nom in vus:
+        return
+    vus.add(nom)
+    try:
+        d = im.distribution(nom)
+    except im.PackageNotFoundError:
+        return
+    print("  " * niveau + nom)
+    for r in d.requires or []:
+        if "extra ==" not in r and "platform" not in r:
+            visiter(re.match(r"[\\w.-]+", r)[0], niveau + 1)
+
+visiter("matplotlib")
+print("pour une bibliothèque demandée :", len(vus))
+\`\`\`
+
+\`\`\`resultat
+matplotlib
+  contourpy
+    numpy
+  cycler
+  fonttools
+  kiwisolver
+  packaging
+  pillow
+  pyparsing
+  python-dateutil
+    six
+pour une bibliothèque demandée : 11
+\`\`\`
+
+Chacune sort de nouvelles versions quand elle veut. Votre programme change donc **sans que vous y touchiez**.
+
+= Environnement isolé : Dossier contenant une version de Python et ses bibliothèques, réservé à un seul projet.
+= Fichier de verrouillage : Liste des versions exactes de toutes les bibliothèques, avec leurs empreintes.
+
+## Deux fichiers, deux rôles
+
+- Dans \`pyproject.toml\`, on écrit ce que l’on **accepte** : « pandas, au moins 3, moins de 4 ».
+- Dans le **fichier de verrouillage**, l’outil écrit ce que l’on **a** : « pandas 3.0.2, empreinte a1b2… ».
+
+Le premier s’écrit à la main. Le second ne se touche jamais à la main. Les deux vont dans Git.
+
+\`\`\`python
+import re
+
+def accepte(version, regle):
+    v = [int(x) for x in version.split(".")]
+    for signe, borne in re.findall(r"(>=|<|==)([\\d.]+)", regle):
+        b = [int(x) for x in borne.split(".")]
+        b += [0] * (3 - len(b))
+        if signe == ">=" and v < b: return False
+        if signe == "<" and v >= b: return False
+        if signe == "==" and v != b: return False
+    return True
+
+for version in ("2.9.4", "3.0.2", "3.4.0", "4.0.0"):
+    print(version, "accepté" if accepte(version, ">=3,<4") else "refusé")
+\`\`\`
+
+\`\`\`resultat
+2.9.4 refusé
+3.0.2 accepté
+3.4.0 accepté
+4.0.0 refusé
+\`\`\`
+
+L’empreinte protège d’autre chose : quelqu’un qui remplacerait un paquet connu par un paquet piégé, avec le même nom et le même numéro.
+
+## Avec uv
+
+L’outil **uv** s’est imposé en deux ans. Il installe Python, crée l’environnement et verrouille les versions, très vite.
+
+\`\`\`bash
+$ uv init delai-colis
+$ uv add "pandas>=3,<4" scikit-learn
+$ uv run python -m delai.api        # dans le bon environnement
+$ uv sync --locked                  # exactement ce qui est verrouillé
+$ uv lock --upgrade-package pandas  # une mise à jour, choisie
+\`\`\`
+
+Sur le serveur, on utilise toujours \`--locked\`. Si le verrou et la description ne sont plus d’accord, l’installation échoue. C’est ce que l’on veut.
+
+## Mettre à jour, un peu, souvent
+
+| Stratégie | Résultat |
+| Ne jamais mettre à jour | Calme pendant trois ans, puis une semaine de cauchemar |
+| Tout mettre à jour chaque nuit | Une surprise par semaine |
+| Un petit lot par semaine, avec les tests | Ennuyeux, donc parfait |
+
+Des robots proposent les mises à jour, une demande de fusion à la fois. Les tests tournent. S’ils passent, on relit et l’on accepte. Les **correctifs de sécurité** passent devant tout le reste.
+
+!attention Attention aux noms presque justes. Un paquet « pandsa » ou « scikit-lern » peut avoir été déposé par quelqu’un qui compte sur votre faute de frappe. Les assistants de code inventent aussi parfois des noms plausibles, que des malins s’empressent de créer. Avant d’ajouter un paquet, on regarde sa page, son âge et ses auteurs.
+
+## Et les différences qui restent
+
+Même avec les mêmes versions, deux machines peuvent différer.
+
+| Différence | Symptôme | Remède |
+| Fuseau horaire | Tout est décalé d’une heure | Stocker en temps universel |
+| Langue du système | Virgule ou point dans les nombres | Fixer la langue |
+| Majuscules des fichiers | Trouvé sous Windows, pas sous Linux | Tout en minuscules |
+| Bibliothèques du système | Erreur obscure au chargement | L’image Docker, bientôt |
+
+? Quel fichier garantit que le serveur utilise exactement les mêmes versions que vous ?
+~ README.md
+~ pyproject.toml
++ Le fichier de verrouillage
+~ .gitignore
+> La description donne des bornes. Le verrou donne les versions exactes de tout, avec leurs empreintes.
+
+?! Écrivez une fonction qui compare deux verrous, sous forme de dictionnaires nom et version, et qui dit ce qui a été ajouté, retiré ou changé. Signalez les changements majeurs.
+> \`\`\`python
+> def comparer(avant, apres):
+>     for n in sorted(avant.keys() | apres.keys()):
+>         a, b = avant.get(n), apres.get(n)
+>         if a == b: continue
+>         if a is None: print("ajouté ", n, b)
+>         elif b is None: print("retiré ", n, a)
+>         else:
+>             grave = a.split(".")[0] != b.split(".")[0]
+>             print("changé ", n, a, "puis", b,
+>                   "(majeur, à lire)" if grave else "")
+>
+> comparer({"pandas": "2.3.1", "numpy": "2.4.1", "six": "1.17.0"},
+>          {"pandas": "3.0.2", "numpy": "2.4.6", "tzdata": "2026.2"})
+> \`\`\`
+> \`\`\`resultat
+> changé  numpy 2.4.1 puis 2.4.6
+> changé  pandas 2.3.1 puis 3.0.2 (majeur, à lire)
+> retiré  six 1.17.0
+> ajouté  tzdata 2026.2
+> \`\`\`
+> Une revue de mise à jour tient en trois lignes. On lit les notes de version de pandas, on accepte le reste si les tests passent.
+
+!scene Le programme tourne enfin au quai. Mêmes versions, même résultat. Perrine rend le coussin à Lucien. Au dos, elle a brodé : « Partout ailleurs aussi. »
+
+!retenir Un programme dépend de dizaines de bibliothèques qui changent sans lui. On isole chaque projet, on décrit ce que l’on accepte, on verrouille ce que l’on a, et le serveur installe le verrou, rien d’autre. On met à jour un peu, souvent, avec des tests, en lisant bien le nom des paquets.
+
+# Le filet sous le funambule | 3
+
+Lucien raccourcit une fonction de vingt lignes à huit. Elle est plus belle. Est-elle encore juste ? Il relit. Il relit encore. Il demande à Turbo. Il existe pourtant une façon plus sûre, que Turbo lui-même approuverait.
+
+## Un test, c’est un exemple qui se vérifie seul
+
+Un **test** est un petit programme qui appelle votre code et vérifie la réponse. On le lance à chaque changement. Le module \`unittest\` est livré avec Python.
+
+\`\`\`python
+import unittest
+
+def tarif(poids, km, express=False):
+    if poids <= 0 or poids > 30:
+        raise ValueError("poids entre 0 et 30 kg")
+    prix = 4.90 + 0.40 * poids + 0.03 * km
+    return round(prix * (1.5 if express else 1), 2)
+
+class TestTarif(unittest.TestCase):
+    def test_cas_simple(self):
+        self.assertEqual(tarif(2, 20), 6.30)
+    def test_express_plus_cher(self):
+        self.assertGreater(tarif(2, 20, True), tarif(2, 20))
+    def test_limite_haute_acceptee(self):
+        self.assertEqual(tarif(30, 0), 16.90)
+    def test_trop_lourd_refuse(self):
+        with self.assertRaises(ValueError):
+            tarif(30.01, 0)
+
+def lancer(classe):
+    r = unittest.TestResult()
+    unittest.defaultTestLoader.loadTestsFromTestCase(classe).run(r)
+    print(r.testsRun, "tests,", len(r.failures) + len(r.errors), "échec(s)")
+    for t, message in r.failures + r.errors:
+        print("  ", t._testMethodName, ":", message.splitlines()[-1][:48])
+
+lancer(TestTarif)
+\`\`\`
+
+\`\`\`resultat
+4 tests, 0 échec(s)
+\`\`\`
+
+Les noms des tests se lisent comme un cahier des charges : « trop lourd, refusé ». Beaucoup d’équipes préfèrent **pytest**, plus court à écrire. Les idées sont exactement les mêmes.
+
+= Test unitaire : Petit programme qui vérifie une fonction seule, en quelques millisecondes.
+= Régression : Défaut qui réapparaît, ou nouvelle panne causée par un changement.
+
+## Casser pour voir
+
+Un test qui ne peut pas échouer ne sert à rien. Cassons la fonction exprès : quelqu’un remplace \`> 30\` par \`>= 30\`.
+
+\`\`\`python
+def tarif(poids, km, express=False):
+    if poids <= 0 or poids >= 30:                 # le défaut
+        raise ValueError("poids entre 0 et 30 kg")
+    prix = 4.90 + 0.40 * poids + 0.03 * km
+    return round(prix * (1.5 if express else 1), 2)
+
+lancer(TestTarif)
+\`\`\`
+
+\`\`\`resultat
+4 tests, 1 échec(s)
+   test_limite_haute_acceptee : ValueError: poids entre 0 et 30 kg
+\`\`\`
+
+Le test de la limite a crié. Les défauts adorent les **bords** : zéro, un, le maximum, la liste vide, le 29 février, minuit. On teste toujours les bords.
+
+## Que tester ?
+
+| À tester | Pourquoi |
+| Un cas ordinaire | Il explique la fonction |
+| Les bords | Les défauts y habitent |
+| Les refus | Une mauvaise entrée doit être refusée |
+| Chaque défaut trouvé | Il ne reviendra pas |
+| Une propriété | Elle couvre mille cas |
+
+La dernière ligne est puissante. On ne connaît pas toujours la bonne réponse, mais on connaît une **vérité générale** : un colis plus lourd ne coûte jamais moins cher.
+
+\`\`\`python
+import random
+
+def tarif(poids, km, express=False):
+    if poids <= 0 or poids > 30:
+        raise ValueError
+    remise = 0.9 if poids > 10 else 1            # la nouvelle remise
+    return round((4.90 + 0.40 * poids * remise + 0.03 * km)
+                 * (1.5 if express else 1), 2)
+
+h = random.Random(4)
+for essai in range(1, 5001):
+    a, b = sorted(round(h.uniform(.1, 30), 1) for _ in range(2))
+    km = h.randrange(80)
+    if tarif(a, km) > tarif(b, km):
+        print(f"essai {essai}, {km} km :")
+        print(f"  {a} kg coûte {tarif(a, km)} euros")
+        print(f"  {b} kg coûte {tarif(b, km)} euros")
+        break
+\`\`\`
+
+\`\`\`resultat
+essai 240, 35 km :
+  9.8 kg coûte 9.87 euros
+  10.2 kg coûte 9.62 euros
+\`\`\`
+
+La remise au-delà de dix kilos crée un trou : un colis un peu plus lourd coûte moins cher. Personne n’aurait écrit ce cas à la main. Quelques centaines de tirages au hasard l’ont trouvé, en un instant.
+
+## La pyramide
+
+%pyramide Beaucoup de petits, peu de gros : Quelques essais du parcours complet, lents > Des dizaines de tests entre deux morceaux > Des centaines de tests d’une fonction, très rapides
+
+Un test complet, « commander, trier, livrer », rassure. Mais il est lent, et il ne dit pas **où** cela casse. Les petits tests répondent en un éclair et montrent la ligne.
+
+## Remplacer le monde
+
+Pour tester une fonction qui appelle un service extérieur, on lui donne un faux service.
+
+\`\`\`python
+from unittest.mock import Mock
+
+def prevenir(client, colis, facteur):
+    if colis["retard"]:
+        facteur.envoyer(client, f"Colis {colis['numero']} en retard")
+        return True
+    return False
+
+faux = Mock()
+print(prevenir("Mme Reding", {"numero": "CP7", "retard": 1}, faux))
+faux.envoyer.assert_called_once_with("Mme Reding", "Colis CP7 en retard")
+print(prevenir("Mme Reding", {"numero": "CP8", "retard": 0}, faux))
+print("messages partis :", faux.envoyer.call_count)
+\`\`\`
+
+\`\`\`resultat
+True
+False
+messages partis : 1
+\`\`\`
+
+Personne n’a reçu de message. On a pourtant vérifié le destinataire, le texte et le nombre d’envois.
+
+!attention Le pourcentage de code « couvert » par les tests ment facilement. On peut exécuter chaque ligne sans rien vérifier. Une couverture de 40 % est un signal, 100 % n’est pas une preuve. La vraie question est : si je casse cette ligne, un test crie-t-il ?
+
+? Un client signale un défaut. Que fait-on en premier ?
+~ On corrige vite
++ On écrit un test qui échoue à cause de ce défaut
+~ On augmente la couverture
+~ On accuse le client
+> Le test prouve que l’on a compris. Quand il passe, le défaut est corrigé. Et il ne reviendra jamais sans bruit.
+
+?! Écrivez une fonction \`tournee_du_jour(colis, maximum)\` qui coupe une liste de colis en paquets d’au plus \`maximum\`. Puis vérifiez trois propriétés sur des cas tirés au hasard.
+> \`\`\`python
+> def tournee_du_jour(colis, maximum):
+>     return [colis[i:i + maximum] for i in range(0, len(colis), maximum)]
+>
+> for _ in range(2000):
+>     n, m = h.randrange(60), h.randrange(1, 12)
+>     liste = list(range(n))
+>     p = tournee_du_jour(liste, m)
+>     assert all(1 <= len(x) <= m for x in p), "taille"
+>     assert [c for x in p for c in x] == liste, "perdu ou mélangé"
+>     assert len(p) == -(-n // m), "nombre de paquets"
+> print("2 000 cas vérifiés, liste vide comprise")
+> \`\`\`
+> \`\`\`resultat
+> 2 000 cas vérifiés, liste vide comprise
+> \`\`\`
+> Aucun paquet vide ni trop gros, aucun colis perdu ni doublé, le bon nombre de tournées. Trois phrases que Gervaise comprend, et deux mille vérifications.
+
+!scene Lucien raccourcit la fonction. Les tests passent. Il raccourcit encore. Un test crie. Il recule d’un pas, soulagé. « On dirait qu’il y a quelqu’un en dessous », dit-il. « C’est le principe du filet », répond Perrine.
+
+!retenir Un test est un exemple qui se vérifie seul. On teste un cas ordinaire, les bords, les refus, et chaque défaut trouvé. Une propriété vérifiée sur des cas au hasard voit ce que l’on n’aurait pas imaginé. Beaucoup de petits tests, peu de gros, et de faux services pour ne déranger personne.
+
+# Tester ce qui change tout le temps | 3
+
+Les tests du code sont verts. Tous. Pourtant, ce matin, le modèle prévoit quarante-sept jours pour livrer à Dudelange, à sept kilomètres. Le code n’a pas changé d’une lettre. Ce sont les données qui ont changé. Dans un projet d’IA, le code n’est que la moitié du programme.
+
+## Trois choses à tester
+
+%flux Dans un projet d’IA, on teste : Le code > Les données > Le modèle
+
+Nous avons vu les tests du code, et le contrat des données. Reste le modèle. On ne peut pas vérifier que « la réponse est 12,4 ». On vérifie qu’il est **assez bon**, qu’il se comporte **raisonnablement**, et qu’il n’est **pas pire** que le précédent.
+
+= Test de comportement : Vérification que la réponse d’un modèle varie dans le bon sens, sans connaître la réponse exacte.
+= Test de fumée : Vérification très rapide que le service démarre et répond.
+
+## Assez bon
+
+\`\`\`python
+import pandas as pd
+from modele import prevoir
+
+c = pd.read_csv("colis.csv", sep=";")
+c["prevu"] = [prevoir(k, p, t == "express")
+              for k, p, t in zip(c["km"], c["poids"], c["type"])]
+c["erreur"] = (c["prevu"] - c["delai"]).abs()
+base = (c["delai"] - c.groupby("type")["delai"].transform("mean")).abs()
+
+print("erreur moyenne du modèle  :", round(c["erreur"].mean(), 2), "h")
+print("erreur d'une simple moyenne :", round(base.mean(), 2), "h")
+assert c["erreur"].mean() < 0.9 * base.mean(), "pas mieux qu'une moyenne"
+\`\`\`
+
+\`\`\`resultat
+erreur moyenne du modèle  : 2.76 h
+erreur d'une simple moyenne : 3.96 h
+\`\`\`
+
+La comparaison avec une méthode **très simple** est indispensable. Un modèle qui ne bat pas la moyenne n’a pas sa place en service, même avec un joli nom.
+
+## Assez bon pour tout le monde
+
+Une bonne moyenne peut cacher un groupe maltraité.
+
+\`\`\`python
+par = c.groupby("commune")["erreur"].mean().sort_values()
+print("les plus mal servies :")
+print(par.tail(3).round(2).to_string(header=False))
+print("la mieux servie :")
+print(par.head(1).round(2).to_string(header=False))
+limite = 1.6 * c["erreur"].mean()
+print("au-delà de la limite :", par[par > limite].index.tolist())
+\`\`\`
+
+\`\`\`resultat
+les plus mal servies :
+Differdange    2.91
+Echternach     2.97
+Clervaux       3.15
+la mieux servie :
+Bettembourg    2.59
+au-delà de la limite : []
+\`\`\`
+
+On fixe une limite par groupe, avant de regarder les résultats. Sinon, on trouve toujours une bonne raison de les accepter.
+
+## Raisonnable
+
+On ne connaît pas la bonne réponse, mais on connaît des vérités.
+
+\`\`\`python
+VERITES = {
+    "plus loin, pas plus vite":
+        lambda: all(prevoir(k, 2) <= prevoir(k + 10, 2)
+                    for k in range(1, 70)),
+    "express plus rapide":
+        lambda: all(prevoir(k, 2, True) < prevoir(k, 2)
+                    for k in range(1, 70)),
+    "un gramme ne change rien":
+        lambda: abs(prevoir(20, 2) - prevoir(20, 2.001)) < .05,
+    "jamais négatif":
+        lambda: min(prevoir(0, .1, True), prevoir(1, .1)) > 0,
+    "moins de deux jours au Luxembourg":
+        lambda: prevoir(80, 30) < 48,
+}
+for nom, v in VERITES.items():
+    print("OK   " if v() else "ÉCHEC", nom)
+\`\`\`
+
+\`\`\`resultat
+OK    plus loin, pas plus vite
+OK    express plus rapide
+OK    un gramme ne change rien
+OK    jamais négatif
+OK    moins de deux jours au Luxembourg
+\`\`\`
+
+Ces cinq vérités auraient refusé les quarante-sept jours de Dudelange. Elles s’exécutent en moins d’une seconde, à chaque changement.
+
+Pour un modèle de langage, on fait la même chose avec un jeu de questions, comme dans le livre sur l’IA générative : les réponses doivent citer une source, refuser l’interdit, garder leur format.
+
+## Pas pire qu’avant
+
+| Mesure | En service | Nouveau | Décision |
+| Erreur moyenne | 2,8 h | 2,7 h | Mieux |
+| Pire commune | 3,2 h | 4,4 h | Moins bien |
+| Temps de réponse | 12 ms | 35 ms | Moins bien, acceptable |
+
+Mieux en moyenne, pire à Clervaux. Que faire ? Il n’y a pas de réponse automatique. Il y a une règle écrite avant : « aucune commune ne doit perdre plus de 20 % ». Le nouveau modèle est donc refusé, et l’on cherche pourquoi.
+
+!attention Le jeu qui sert à choisir le modèle s’use. À force de choisir les modèles qui lui plaisent, on s’y adapte. On garde un second jeu, fermé à clé, que l’on ouvre rarement. Et on le renouvelle, car le monde change.
+
+## Des données de test
+
+On n’utilise pas les vraies données des clients dans les tests. On fabrique des données **synthétiques**, avec les bons défauts : un poids vide, un nom avec apostrophe, une commune inconnue, un colis du 29 février. Cinquante lignes suffisent. Elles vont dans Git, à côté du code.
+
+? Un modèle a une erreur moyenne de 2 heures. Est-ce bon ?
+~ Oui, 2 est petit
+~ Non, il faut zéro
++ Cela dépend de l’erreur d’une méthode très simple et du besoin
+~ Seulement si le code est court
+> Sans point de comparaison, un chiffre ne dit rien. Et une bonne moyenne peut cacher un groupe où l’erreur est énorme.
+
+?! Écrivez un test qui refuse un nouveau modèle si l’erreur augmente de plus de 20 % dans une commune. Essayez-le avec un faux nouveau modèle qui ajoute quatre heures au-delà de 45 km.
+> \`\`\`python
+> def nouveau(k, p, e=False):
+>     return prevoir(k, p, e) + (4 if k > 45 else 0)
+>
+> c["n"] = [abs(nouveau(k, p, t == "express") - d) for k, p, t, d in
+>           zip(c["km"], c["poids"], c["type"], c["delai"])]
+> g = c.groupby("commune")[["erreur", "n"]].mean()
+> refus = g[g["n"] > 1.2 * g["erreur"]].round(2)
+> print(f"moyenne : {c['erreur'].mean():.2f} puis {c['n'].mean():.2f}")
+> print("refusé à cause de :" if len(refus) else "accepté")
+> print(refus)
+> \`\`\`
+> \`\`\`resultat
+> moyenne : 2.76 puis 2.97
+> refusé à cause de :
+>             erreur     n
+> commune
+> Clervaux      3.15  4.32
+> Diekirch      2.87  3.97
+> Echternach    2.97  4.22
+> Wiltz         2.62  4.04
+> \`\`\`
+> La moyenne générale bouge peu, car peu de colis vont loin. Sans le détail par commune, personne n’aurait rien vu avant les clients de Clervaux.
+
+!scene « Quarante-sept jours pour Dudelange, relit Omer. À pied, c’est une heure et demie. » On découvre la cause : le quai envoyait les kilomètres en mètres. Le contrat est corrigé, la vérité « moins de deux jours » ajoutée. Omer propose un test de marche.
+
+!retenir Dans un projet d’IA, on teste le code, les données et le modèle. Le modèle doit battre une méthode simple, rester correct pour chaque groupe, respecter des vérités évidentes, et ne pas être pire que l’ancien selon une règle écrite avant. Les tests utilisent des données fabriquées, jamais celles des clients.
+
+# La boîte qui contient tout | 3
+
+Déménager un aquarium est un cauchemar. L’eau, la température, le filtre, les poissons qui se vexent. Déménager un aquarium **posé dans un camion qui est lui-même un aquarium**, c’est plus simple : on ne touche à rien. C’est exactement l’idée de Docker. Omer a compris tout de suite. Il a seulement demandé où l’on mettait Turbo.
+
+%base
+# python
+%fichier communes.csv
+commune;km;tournee
+Bettembourg;2;Sud
+Dudelange;7;Sud
+Esch-sur-Alzette;15;Sud
+Differdange;24;Sud
+Luxembourg;14;Centre
+Mondorf-les-Bains;20;Est
+Remich;28;Est
+Grevenmacher;42;Est
+Echternach;48;Est
+Mersch;32;Nord
+Ettelbruck;45;Nord
+Diekirch;48;Nord
+Wiltz;68;Nord
+Clervaux;76;Nord
+%fichier modele.py
+"""Le modèle de Perrine : combien d'heures avant la livraison ?"""
+
+VERSION = "delai-2.3"
+
+def prevoir(km, poids, express=False, charge=1.0):
+    heures = 7 + 0.16 * km + 0.4 * poids + 9 * (charge - 1)
+    if express:
+        heures -= 4
+    return round(max(2.0, heures), 1)
+%prepare
+import random, datetime, csv, json, math
+h = random.Random(12)
+villes = [l.split(";") for l in open("communes.csv", encoding="utf-8").read().split("\\n")[1:] if l]
+poidsv = [6, 9, 14, 8, 26, 3, 3, 4, 4, 5, 5, 4, 5, 4]
+j0 = datetime.date(2025, 12, 1)
+def charge(d):
+    c = {12: 1.0, 11: 1.15}.get(d.month, .8)
+    if d.month == 12: c = 1.0 + 1.3 * math.exp(-((d.day - 17) / 6) ** 2)
+    return c * {5: .55, 6: 0}.get(d.weekday(), 1)
+n = 0
+with open("colis.csv", "w", encoding="utf-8") as f:
+    f.write("numero;date;heure;commune;km;poids;type;delai;retard\\n")
+    for k in range(365):
+        d = j0 + datetime.timedelta(days=k); c = charge(d)
+        for _ in range(int(round(38 * c + h.gauss(0, 2.5) * (c > 0)))):
+            n += 1; v = h.choices(villes, poidsv)[0]
+            p = round(min(30, h.lognormvariate(.7, .8)), 1); e = h.random() < .18
+            t = max(1.5, 7 + .16 * int(v[1]) + .4 * p - 4 * e + 9 * (c - .8) + h.gauss(0, 2.2))
+            f.write(f"CP{n:05d};{d};{h.randint(7, 17):02d}:{h.randint(0, 59):02d};{v[0]};{v[1]};{p};{'express' if e else 'normal'};{t:.1f};{int(t > (12 if e else 24))}\\n")
+%fin
+
+## Une image, un conteneur
+
+- Une **image** est une boîte fermée : votre programme, Python, les bibliothèques, les fichiers du système.
+- Un **conteneur** est une boîte ouverte et en marche. On peut en lancer dix à partir de la même image.
+
+| Dans la cuisine | Dans Docker |
+| La recette | Le \`Dockerfile\` |
+| Le plat surgelé | L’image |
+| Le plat réchauffé, dans l’assiette | Le conteneur |
+| Le congélateur partagé | Le registre d’images |
+
+= Image : Boîte non modifiable contenant un programme et tout ce qu’il lui faut pour tourner.
+= Conteneur : Image en cours d’exécution, isolée du reste de la machine.
+= Registre d’images : Magasin où l’on dépose et d’où l’on retire des images.
+
+Un conteneur n’est pas une machine virtuelle. Il partage le cœur du système de la machine qui l’accueille. Il démarre donc en une seconde et pèse beaucoup moins.
+
+## La recette
+
+\`\`\`docker
+titre Dockerfile
+FROM python:3.14-slim
+WORKDIR /app
+
+COPY pyproject.toml uv.lock ./
+RUN pip install uv \\
+ && uv sync --locked --no-dev --no-install-project
+
+COPY src/ src/
+
+ENV PATH="/app/.venv/bin:$PATH" PYTHONPATH="/app/src"
+USER 1000
+EXPOSE 8080
+CMD ["python", "-m", "delai.api"]
+\`\`\`
+
+Chaque ligne se lit comme une consigne. On part d’une base. On se place dans un dossier. On copie la liste des bibliothèques, puis on les installe. On copie le code. On indique où trouver les bibliothèques et le programme. On renonce aux droits d’administrateur. On annonce la porte 8080. On dit quoi lancer.
+
+\`\`\`bash
+$ docker build -t delai-colis:2.3.0 .
+$ docker run -p 8080:8080 delai-colis:2.3.0
+$ curl "http://localhost:8080/delai?km=68&poids=2"
+{"heures": 18.7, "version": "delai-2.3"}
+$ docker push registre.pigeonnier.lu/delai-colis:2.3.0
+\`\`\`
+
+Le \`-p 8080:8080\` relie la porte de la machine à celle de la boîte. L’oubli de cette option est la première panne de tout débutant : le programme tourne, et personne ne peut lui parler.
+
+## Pourquoi copier le code en deux fois ?
+
+Docker construit l’image par **couches**. Chaque ligne en ajoute une. Si une ligne et ce qui la précède n’ont pas changé, il reprend la couche déjà prête. Dès qu’une couche change, **toutes les suivantes** sont refaites.
+
+\`\`\`python
+def construire(ordre, change, durees):
+    refaire, total = False, 0
+    for etape in ordre:
+        refaire = refaire or etape in change
+        total += durees[etape] if refaire else 0
+    return total
+
+durees = {"base": 20, "liste": 1, "installer": 140, "code": 1}
+malin = ["base", "liste", "installer", "code"]
+naif = ["base", "code", "installer"]
+for nom, ordre in (("code en dernier", malin), ("code en premier", naif)):
+    s = construire(ordre, {"code"}, durees)
+    print(f"{nom} : {s:3} s à chaque virgule changée")
+\`\`\`
+
+\`\`\`resultat
+code en dernier :   1 s à chaque virgule changée
+code en premier : 141 s à chaque virgule changée
+\`\`\`
+
+Vingt fois par jour, la différence fait trois quarts d’heure. On place donc **ce qui change peu en premier**, et le code en dernier.
+
+## Ce qui n’entre pas dans la boîte
+
+Une image est la même partout. Ce qui diffère d’un endroit à l’autre reste dehors.
+
+| Chose | Comment elle arrive |
+| Adresse de la base | Variable d’environnement |
+| Mot de passe | Coffre à secrets, au démarrage |
+| Données | Stockage objet ou volume |
+| Modèle | Souvent téléchargé au démarrage, par numéro de version |
+
+Et ce qu’un conteneur écrit chez lui disparaît avec lui. Une boîte est jetable. C’est sa principale qualité.
+
+!attention Un mot de passe copié dans une image y reste, même si une ligne suivante l’efface. Les couches précédentes sont conservées. N’importe qui possédant l’image peut le lire. On utilise le fichier \`.dockerignore\` pour ne jamais copier \`.env\`, les données ou l’historique Git.
+
+## Plusieurs boîtes ensemble
+
+Sur son ordinateur, on veut l’API, la base et le cache en une commande. Un fichier « compose » les décrit.
+
+\`\`\`yaml
+titre compose.yaml
+services:
+  api:
+    build: .
+    ports: ["8080:8080"]
+    environment:
+      BASE_URL: "postgresql://colis@base/colis"
+    depends_on:
+      base: {condition: service_healthy}
+  base:
+    image: postgres:18
+    environment:
+      POSTGRES_USER: colis
+      POSTGRES_HOST_AUTH_METHOD: trust   # sans mot de passe : essais seulement
+    volumes: ["donnees:/var/lib/postgresql"]
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "colis"]
+volumes:
+  donnees:
+\`\`\`
+
+Un \`docker compose up\`, et un nouveau collègue travaille au bout de dix minutes au lieu de deux jours.
+
+? Vous changez une virgule dans le code. La construction réinstalle tout à chaque fois. Pourquoi ?
+~ La virgule est interdite
++ Le code est copié avant l’installation des bibliothèques
+~ L’image est trop petite
+~ Il manque un port
+> Une couche modifiée fait refaire toutes les suivantes. On copie la liste, on installe, puis on copie le code.
+
+?! Voici une recette : \`FROM python:latest\`, \`COPY . .\`, \`RUN pip install -r requirements.txt\`, \`ENV MOT_DE_PASSE=turbo\`, \`CMD python api.py\`. Trouvez cinq défauts.
+> 1. \`latest\` change sans prévenir : on fixe la version, par exemple \`3.14-slim\`.
+> 2. On copie tout avant d’installer : chaque virgule réinstalle les bibliothèques.
+> 3. On copie aussi \`.env\`, les données et l’historique Git, faute de \`.dockerignore\`.
+> 4. Le mot de passe est écrit dans l’image pour toujours.
+> 5. Le programme tourne avec tous les droits, car il n’y a pas de ligne \`USER\`.
+> On peut ajouter que l’image complète est bien plus lourde que la version « slim ».
+
+!scene Le conteneur part au quai, chez le prestataire et sur l’ordinateur du stagiaire. Trois fois la même réponse : 18,7 heures. Lucien décroche le coussin. Il n’a plus d’usage. Turbo s’y installe aussitôt.
+
+!retenir Une image est une boîte fermée avec tout le nécessaire, un conteneur est cette boîte en marche. On copie la liste, on installe, puis on copie le code. Les réglages, les secrets et les données restent dehors. Une boîte est jetable : rien d’important ne vit dedans.
+
+# Une boîte légère et bien fermée | 3
+
+L’image de Perrine pèse 4,1 Go. Elle contient un compilateur, trois polices de caractères et un jeu de solitaire. « Le solitaire, je ne sais pas », dit-elle. À chaque démarrage, une nouvelle copie met deux minutes à arriver. Pendant la pointe, deux minutes, c’est cent cinquante clients qui rappellent.
+
+## Alléger
+
+| Geste | Gain habituel |
+| Partir de la version « slim » | De 1 Go à 150 Mo pour la base |
+| Ne pas installer les outils de développement | Quelques centaines de Mo |
+| Construire en deux étapes | Le compilateur reste dehors |
+| Choisir la bibliothèque sans carte graphique | Plusieurs Go en apprentissage profond |
+| Un \`.dockerignore\` complet | Les données et \`.git\` restent dehors |
+
+La **construction en deux étapes** est la plus élégante. La première boîte sert d’atelier. La seconde reçoit seulement le résultat.
+
+\`\`\`docker
+titre Dockerfile en deux étapes
+FROM python:3.14-slim AS atelier
+WORKDIR /app
+RUN pip install uv
+COPY pyproject.toml uv.lock ./
+RUN uv sync --locked --no-dev --no-install-project
+
+FROM python:3.14-slim
+WORKDIR /app
+COPY --from=atelier /app/.venv .venv
+COPY src/ src/
+ENV PATH="/app/.venv/bin:$PATH" PYTHONPATH="/app/src"
+USER 1000
+HEALTHCHECK CMD ["python", "-m", "delai.sante"]
+CMD ["python", "-m", "delai.api"]
+\`\`\`
+
+L’outil uv n’existe pas dans la boîte finale. Moins de choses, c’est aussi moins de portes.
+
+## Combien coûte un gros bagage ?
+
+\`\`\`python
+def arrivee(taille_go, debit_gbit, demarrage_s):
+    return taille_go * 8 / debit_gbit + demarrage_s
+
+for nom, go, dem in (("image de Perrine", 4.1, 9),
+                     ("version légère", 0.35, 4)):
+    s = arrivee(go, 0.4, dem)
+    print(f"{nom:17} prête en {s:5.0f} s,"
+          f" {round(s * 75 / 60)} clients ont attendu")
+\`\`\`
+
+\`\`\`resultat
+image de Perrine  prête en    91 s, 114 clients ont attendu
+version légère    prête en    11 s, 14 clients ont attendu
+\`\`\`
+
+On suppose ici un téléchargement à 0,4 gigabit par seconde et 75 demandes par minute. La taille d’une image n’est pas une coquetterie. C’est un délai de secours.
+
+## Les failles
+
+Une image contient des centaines de petits logiciels. Chacun peut avoir une faille connue. Des outils la parcourent et donnent une liste.
+
+\`\`\`python
+trouvailles = [
+    ("bibliothèque ssl", "critique", True, True),
+    ("compilateur", "critique", True, False),
+    ("outil d'archives", "haute", True, True),
+    ("lecteur d'images", "haute", False, True),
+    ("polices", "faible", True, False),
+]   # nom, gravité, correctif disponible, vraiment utilisé
+
+def priorite(t):
+    nom, gravite, corrige, utile = t
+    if not utile:
+        return "retirer de l'image"
+    if gravite == "critique":
+        return "corriger aujourd'hui" if corrige else "isoler aujourd'hui"
+    if gravite == "haute":
+        return "corriger cette semaine" if corrige else "surveiller"
+    return "à la prochaine version"
+
+for t in trouvailles:
+    print(f"{t[0]:18} {t[1]:9} {priorite(t)}")
+\`\`\`
+
+\`\`\`resultat
+bibliothèque ssl   critique  corriger aujourd'hui
+compilateur        critique  retirer de l'image
+outil d'archives   haute     corriger cette semaine
+lecteur d'images   haute     surveiller
+polices            faible    retirer de l'image
+\`\`\`
+
+La meilleure réponse à une faille est souvent de **retirer** l’objet. Un compilateur absent n’a jamais été piraté.
+
+= Nomenclature logicielle : Liste de tous les composants d’un logiciel, avec leurs versions. En anglais SBOM.
+
+Depuis plusieurs années, les clients importants demandent la **nomenclature logicielle** : la liste des ingrédients, comme sur un paquet de biscuits. Le règlement européen sur la cyberrésilience la rend obligatoire pour les produits numériques vendus dans l’Union, avec une application complète fin 2027. Votre service interne n’est pas un produit vendu. Mais votre client peut vous la demander quand même.
+
+## Des étiquettes qui ne mentent pas
+
+L’étiquette \`delai-colis:latest\` désigne la dernière image, quelle qu’elle soit. Demain, elle désignera autre chose. En production, on utilise une version précise, ou mieux, l’**empreinte** de l’image, qui ne peut pas changer.
+
+| Référence | Peut-elle changer ? |
+| \`delai-colis:latest\` | Oui, à chaque envoi |
+| \`delai-colis:2.3.0\` | En principe non, si le registre l’interdit |
+| \`delai-colis@sha256:9f2c…\` | Jamais |
+
+## Fermer la porte
+
+1. **Pas d’administrateur** dans la boîte : la ligne \`USER\`.
+2. **Un système de fichiers en lecture seule**, avec un seul dossier temporaire.
+3. **Une limite** de mémoire et de processeur : un programme fou ne doit pas affamer les voisins.
+4. **Pas d’accès au réseau** dont il n’a pas besoin.
+5. **Reconstruire chaque semaine**, même sans changer le code, pour recevoir les correctifs de la base.
+
+!attention Une image trouvée sur Internet est un programme inconnu, lancé chez vous. On prend des images officielles ou d’éditeurs vérifiés, on fixe leur version, et l’on en garde une copie dans son propre registre. Le jour où l’original disparaît, on travaille encore.
+
+? Une faille critique est trouvée dans un outil que votre programme n’utilise pas. Que faire ?
+~ Rien, il n’est pas utilisé
++ Le retirer de l’image
+~ Attendre un correctif
+~ Changer de langage
+> Un intrus pourrait l’utiliser, lui. Ce qui n’est pas dans la boîte ne peut pas servir d’arme.
+
+?! L’image pèse 2,8 Go : base complète 1,0 Go, bibliothèque d’apprentissage avec carte graphique 1,4 Go, code et données d’essai 0,4 Go. Le service tourne sans carte graphique. Proposez trois gestes et estimez la taille finale.
+> Base « slim » : environ 0,15 Go au lieu de 1,0. Version sans carte graphique de la bibliothèque : autour de 0,25 Go au lieu de 1,4. Données d’essai exclues par \`.dockerignore\` : le code pèse quelques mégaoctets.
+> Total : environ 0,4 Go, sept fois moins. Le démarrage d’une nouvelle copie passe d’une minute à une dizaine de secondes. Ce sont des ordres de grandeur, que l’on vérifie en construisant.
+
+!scene Perrine regarde la nouvelle image : 350 Mo. « Il manque quelque chose. » Lucien pâlit. « Quoi ? » « Le solitaire. » On découvre alors qui l’avait installé. Omer a soudain très à faire sur le quai.
+
+!retenir Une image légère arrive plus vite et offre moins de portes. On part d’une base réduite, on construit en deux étapes, on retire ce qui ne sert pas. On fixe des versions, on cherche les failles, on reconstruit chaque semaine, et le programme tourne sans droits d’administrateur.
+
+# Le robot qui dit non | 3
+
+Lucien a pris l’habitude de demander « Tu as lancé les tests ? » Perrine a pris l’habitude de répondre « Oui ». Un jour, les deux habitudes se sont contredites. Depuis, on demande au robot. Le robot n’est jamais pressé de rentrer chez lui.
+
+## L’intégration continue
+
+À chaque changement proposé, une machine neuve prend le code, installe tout, lance les vérifications, et répond par un feu vert ou rouge. On parle d’**intégration continue**. Quand le feu est vert et que le changement est fusionné, la même chaîne peut fabriquer l’image et la livrer : c’est la **livraison continue**.
+
+%flux La chaîne du Pigeonnier : Style et types, 10 s > Tests du code, 40 s > Tests des données et du modèle, 1 min > Image et failles, 2 min > Livraison en essai
+
+\`\`\`yaml
+titre .github/workflows/verifier.yml
+name: verifier
+on:
+  pull_request:
+  push: {branches: [main]}
+permissions:
+  contents: read
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+      - uses: astral-sh/setup-uv@v7
+      - run: uv sync --locked
+      - run: uv run ruff check .
+      - run: uv run pytest -q
+      - run: uv run python -m delai.verites
+\`\`\`
+
+= Intégration continue : Vérification automatique de chaque changement sur une machine neuve. En anglais CI.
+= Livraison continue : Chaîne qui prépare et peut livrer automatiquement chaque version vérifiée. En anglais CD.
+
+## Le plus rapide d’abord
+
+Dans quel ordre mettre les étapes ? On place en premier celles qui échouent souvent et durent peu. Calculons.
+
+\`\`\`python
+from itertools import permutations
+
+etapes = {"style": (10, .20), "tests": (40, .15),
+          "modele": (60, .05), "image": (120, .03)}   # secondes, échec
+
+def attente(ordre):
+    """durée moyenne avant une réponse"""
+    encore, total = 1.0, 0.0
+    for e in ordre:
+        d, p = etapes[e]
+        total += encore * d
+        encore *= 1 - p
+    return total
+
+tous = sorted(permutations(etapes), key=attente)
+print("meilleur :", " puis ".join(tous[0]), round(attente(tous[0])), "s")
+print("pire     :", " puis ".join(tous[-1]), round(attente(tous[-1])), "s")
+\`\`\`
+
+\`\`\`resultat
+meilleur : style puis tests puis modele puis image 160 s
+pire     : image puis modele puis tests puis style 223 s
+\`\`\`
+
+Mieux encore : lancer plusieurs étapes **en même temps**. L’objectif d’une bonne chaîne est de répondre en moins de dix minutes. Au-delà, les gens passent à autre chose, et reviennent en ayant oublié.
+
+## Le test capricieux
+
+Il existe un ennemi : le test qui échoue une fois sur vingt, sans raison. Un seul semble supportable. Trente le rendent invivable.
+
+\`\`\`python
+for n in (1, 5, 30):
+    print(f"{n:2} tests capricieux à 5 % :"
+          f" chaîne rouge {1 - .95 ** n:.0%} du temps")
+\`\`\`
+
+\`\`\`resultat
+ 1 tests capricieux à 5 % : chaîne rouge 5% du temps
+ 5 tests capricieux à 5 % : chaîne rouge 23% du temps
+30 tests capricieux à 5 % : chaîne rouge 79% du temps
+\`\`\`
+
+Au bout d’un mois, tout le monde relance sans regarder. Le jour où le rouge est vrai, personne ne le voit. Un test capricieux se répare **le jour même**. Les causes sont presque toujours les mêmes : l’heure, le hasard non fixé, l’ordre des tests, un service extérieur.
+
+## Les bonnes manières
+
+| Règle | Raison |
+| La branche principale est toujours verte | Tout le monde part de là |
+| Un rouge sur la branche principale arrête tout | Les autres sont bloqués |
+| Les secrets viennent du coffre de l’outil | Jamais du fichier |
+| Des droits minimaux | La chaîne peut livrer, elle est donc une cible |
+| On fixe la version des actions extérieures | Elles s’exécutent avec vos droits |
+
+!attention La chaîne de livraison possède les clés de la production. C’est l’endroit préféré des voleurs. Une modification proposée par un inconnu ne doit **jamais** s’exécuter avec accès aux secrets. Et une action extérieure se fixe par son empreinte complète, pas seulement par un numéro que son auteur peut déplacer.
+
+## Qui appuie sur le bouton ?
+
+Livrer automatiquement chaque changement vert, ou garder un bouton ? Les deux existent. Plus une équipe livre souvent, plus chaque livraison est petite, et moins elle fait peur. Un programme d’études mené depuis plus de dix ans auprès de milliers d’équipes, DORA, le confirme : les équipes qui livrent souvent ne cassent pas davantage. Elles réparent plus vite.
+
+Pour un modèle qui décide de choses importantes, on garde un humain avant la dernière étape, avec le rapport d’évaluation sous les yeux.
+
+? La chaîne est rouge une fois sur trois, sans raison claire. Quel est le danger principal ?
+~ Elle use la machine
++ L’équipe s’habitue à ignorer le rouge
+~ Elle est trop colorée
+~ Aucun, il suffit de relancer
+> Une alarme que l’on ignore n’est plus une alarme. On répare les tests capricieux le jour même.
+
+?! Avec deux machines, on peut lancer « style » et « tests » en même temps, puis « modele » et « image » en même temps. Combien dure la chaîne quand tout est vert, contre l’ordre un par un ? Et quand « style » échoue ?
+> Un par un : 10 + 40 + 60 + 120 = 230 secondes. Par paires : 40 + 120 = 160 secondes, soit 30 % de moins.
+> Si « style » échoue, on le sait au bout de 10 secondes dans les deux cas, à condition que la chaîne affiche le résultat dès qu’il est connu et arrête le reste. Sinon, on attend la fin des tests pour rien.
+
+!scene « Rouge », annonce le robot. « C’est impossible, dit Perrine, c’est une virgule. » On regarde. C’était la virgule de Lucien, celle de Remich. Le robot l’avait reconnue. On lui apporte un croissant. Il le mérite davantage que certains.
+
+!retenir À chaque changement, une machine neuve installe et vérifie tout. Les étapes rapides passent d’abord, la réponse vient en moins de dix minutes. Un test capricieux se répare le jour même. La chaîne possède les clés : droits minimaux, versions fixées. Livrer souvent, par petits morceaux, fait moins peur et casse moins.
+
+# Changer la roue en roulant | 3
+
+La première fois, Lucien a remplacé le service un mardi à midi. Il l’a arrêté, a copié les fichiers, l’a relancé. Quatre minutes. Il avait choisi l’heure du déjeuner parce que « personne n’appelle ». C’est l’heure où tout le monde regarde où est son colis.
+
+## Quatre façons de livrer
+
+| Façon | Principe | Coupure | Retour en arrière |
+| Tout arrêter | On coupe, on change, on rallume | Oui | Lent |
+| Au fur et à mesure | On remplace une copie après l’autre | Non | Moyen |
+| Bleu et vert | Deux parcs complets, on bascule | Non | Immédiat |
+| Canari | On envoie d’abord 1 %, puis 10 %, puis tout | Non | Immédiat |
+
+Le mot **canari** vient des mineurs, qui emportaient un oiseau au fond. S’il se taisait, on remontait. Turbo a demandé qu’on lui explique le principe, puis a quitté la pièce.
+
+= Déploiement bleu et vert : Livraison où l’ancienne et la nouvelle version tournent ensemble, et où l’on bascule d’un coup.
+= Canari : Livraison où une petite partie des demandes seulement passe d’abord par la nouvelle version.
+
+%flux Une livraison en canari : 1 % des demandes pendant 10 minutes > On compare les erreurs et le temps de réponse > 10 % pendant 30 minutes > 50 % pendant une heure > 100 %, l’ancienne reste prête un jour
+
+## Le canari chante-t-il faux ?
+
+Avec 1 % des demandes, on a peu de mesures. Une erreur sur cinquante peut être un hasard. Il faut savoir quand conclure.
+
+\`\`\`python
+from math import comb
+
+def au_moins(k, n, p):
+    """probabilité d'avoir k erreurs ou plus, si rien n'a changé"""
+    return 1 - sum(comb(n, i) * p**i * (1 - p)**(n - i) for i in range(k))
+
+habituel = 0.005                              # 0,5 % d'erreurs d'ordinaire
+for n, erreurs in ((50, 1), (400, 3), (400, 8)):
+    p = au_moins(erreurs, n, habituel)
+    verdict = "on arrête" if p < .01 else "on continue d'observer"
+    print(f"{erreurs} erreur(s) sur {n} : hasard {p:.1%}, {verdict}")
+\`\`\`
+
+\`\`\`resultat
+1 erreur(s) sur 50 : hasard 22.2%, on continue d'observer
+3 erreur(s) sur 400 : hasard 32.3%, on continue d'observer
+8 erreur(s) sur 400 : hasard 0.1%, on arrête
+\`\`\`
+
+La décision doit être **automatique** et écrite avant. Sinon, à 17 h 30, quelqu’un dira « attendons encore un peu ».
+
+## Toujours les mêmes au canari
+
+Un client ne doit pas voir la nouvelle version, puis l’ancienne, puis la nouvelle. On choisit donc le groupe avec une empreinte de son numéro, pas au hasard à chaque demande.
+
+\`\`\`python
+import hashlib
+
+def au_canari(client, pourcent):
+    n = int(hashlib.sha256(client.encode()).hexdigest(), 16) % 100
+    return n < pourcent
+
+clients = [f"client{i}" for i in range(10_000)]
+un = {c for c in clients if au_canari(c, 1)}
+dix = {c for c in clients if au_canari(c, 10)}
+print(len(un), "clients à 1 %,", len(dix), "à 10 %")
+print("ceux du premier palier y restent :", un <= dix)
+\`\`\`
+
+\`\`\`resultat
+104 clients à 1 %, 1030 à 10 %
+ceux du premier palier y restent : True
+\`\`\`
+
+## Le piège de la base de données
+
+Revenir au programme d’avant prend une seconde. Revenir à la **base** d’avant est une autre histoire. Si la nouvelle version a renommé une colonne, l’ancienne ne marche plus.
+
+La solution : élargir, puis rétrécir.
+
+%flux Renommer une colonne sans coupure : Ajouter la nouvelle colonne > Écrire dans les deux > Recopier l’ancien contenu > Lire dans la nouvelle > Plus tard, retirer l’ancienne
+
+Cinq petites livraisons au lieu d’une grande. À chaque étape, la version précédente fonctionne encore.
+
+## Livrer un modèle
+
+Un modèle ajoute une difficulté. Il ne plante pas. Il répond autre chose. Les erreurs techniques restent à zéro pendant qu’il se trompe.
+
+Avant le canari, on ajoute donc une étape **d’ombre** : la nouvelle version reçoit les mêmes demandes, répond, mais sa réponse n’est montrée à personne. On compare.
+
+\`\`\`python
+from modele import prevoir
+import pandas as pd
+
+c = pd.read_csv("colis.csv", sep=";").tail(600)
+def candidat(k, p, e):
+    return prevoir(k, p, e) * (0.7 if e else 1.02)
+ecarts = []
+for k, p, t in zip(c["km"], c["poids"], c["type"]):
+    a, b = prevoir(k, p, t == "express"), candidat(k, p, t == "express")
+    ecarts.append((t, abs(a - b)))
+e = pd.DataFrame(ecarts, columns=["type", "ecart"])
+print(e.groupby("type")["ecart"].agg(["size", "mean", "max"]).round(1))
+\`\`\`
+
+\`\`\`resultat
+         size  mean  max
+type
+express    89   2.7  5.2
+normal    511   0.2  0.5
+\`\`\`
+
+L’ombre révèle que le candidat répond très différemment pour les colis express. Est-ce mieux ou pire ? On ne le sait pas encore. Mais on sait **où regarder**, avant qu’un client le voie.
+
+!attention On ne livre pas le vendredi soir, sauf si l’on aime travailler le samedi. Plus sérieusement : on livre quand l’équipe est là pour regarder les deux heures suivantes. Une équipe qui livre dix fois par semaine, avec un retour automatique, peut se moquer du vendredi. Les autres, non.
+
+? La nouvelle version renomme une colonne de la base. Pourquoi le retour en arrière ne suffit-il pas ?
+~ Parce que le retour est trop lent
++ Parce que l’ancienne version cherche une colonne qui n’existe plus
+~ Parce que la base est verte
+~ Parce que le canari est mort
+> On élargit d’abord, on rétrécit plus tard. À chaque étape, l’ancienne version doit pouvoir tourner.
+
+?! À 10 %, le canari a servi 2 000 demandes avec 16 erreurs. D’habitude, on a 0,5 % d’erreurs. Continue-t-on ? Calculez la chance qu’il s’agisse d’un hasard.
+> \`\`\`python
+> p = au_moins(16, 2000, 0.005)
+> print("attendu :", 2000 * 0.005, "erreurs, observé : 16")
+> print(f"probabilité d'un hasard : {p:.1%}")
+> \`\`\`
+> \`\`\`resultat
+> attendu : 10.0 erreurs, observé : 16
+> probabilité d'un hasard : 4.8%
+> \`\`\`
+> C’est au-dessus de notre limite de 1 %, mais franchement louche. La règle dit de continuer à observer, sans monter à 50 %. On lit les seize erreurs : si elles se ressemblent toutes, la statistique devient inutile, on a trouvé la cause.
+
+!scene Mardi midi, nouvelle version. Personne ne remarque rien. Lucien reste pourtant deux heures devant l’écran, un sandwich à la main. « Que regardes-tu ? » « Rien. C’est magnifique. »
+
+!retenir On ne coupe plus pour livrer. On remplace copie par copie, on bascule du bleu au vert, ou l’on envoie d’abord un petit pourcentage. La règle d’arrêt est écrite avant et s’applique seule. On élargit la base avant de la rétrécir. Un modèle passe d’abord dans l’ombre, puis en canari.
+
+# Extraire, charger, transformer | 3
+
+Chaque lundi, Mme Pesch ouvre six fichiers, copie, colle, trie, supprime les doubles, corrige trois noms de communes et envoie le tout à 11 h. « C’est un ETL », dit Perrine. « C’est mon lundi », répond Mme Pesch.
+
+## Trois lettres, deux ordres
+
+- **E** pour extraire : aller chercher.
+- **T** pour transformer : nettoyer, réunir, calculer.
+- **L** pour charger, « load » en anglais : déposer.
+
+Dans l’ordre ancien, **ETL**, on transformait avant de charger, car l’entrepôt était petit et cher. Dans l’ordre moderne, **ELT**, on charge d’abord le brut, puis on transforme **dans** l’entrepôt, avec du SQL.
+
+| Critère | ETL | ELT |
+| Où travaille-t-on ? | Dans un programme à part | Dans l’entrepôt |
+| Garde-t-on le brut ? | Souvent non | Oui |
+| Corriger une règle | Il faut tout réextraire | On relance le SQL |
+| Données très sensibles | On masque avant de charger | Le brut les contient : attention |
+
+= ETL : Extraire, transformer, puis charger. Les données sont nettoyées avant d’arriver.
+= ELT : Extraire, charger, puis transformer. Le brut est gardé, et le travail se fait dans l’entrepôt.
+
+Le grand avantage de l’ELT est de pouvoir **refaire**. Le jour où l’on découvre une erreur dans la règle des retards, on corrige le SQL et l’on recalcule trois ans. Avec le brut, c’est possible. Sans lui, non.
+
+## Extraire sans tout reprendre
+
+Chaque nuit, faut-il relire toute la source ? Pas si elle sait dire ce qui a changé.
+
+\`\`\`python
+import sqlite3
+
+s = sqlite3.connect(":memory:")                  # la source
+s.executescript("""CREATE TABLE colis (numero TEXT PRIMARY KEY,
+  statut TEXT, modifie TEXT);
+INSERT INTO colis VALUES ('CP1','livré','2026-03-02 09:10'),
+ ('CP2','au quai','2026-03-02 18:40'),('CP3','au quai','2026-03-03 07:05');""")
+
+entrepot, repere = {}, "2000-01-01 00:00"
+
+def extraire():
+    global repere
+    lignes = s.execute("SELECT * FROM colis WHERE modifie > ? "
+                       "ORDER BY modifie", (repere,)).fetchall()
+    for numero, statut, modifie in lignes:
+        entrepot[numero] = statut                # remplace ou ajoute
+        repere = modifie
+    return len(lignes)
+
+print("nuit 1 :", extraire(), "lignes")
+s.execute("UPDATE colis SET statut = 'livré', "
+          "modifie = '2026-03-03 16:20' WHERE numero = 'CP2'")
+print("nuit 2 :", extraire(), "ligne")
+print("nuit 3 :", extraire(), "ligne")
+s.execute("DELETE FROM colis WHERE numero = 'CP1'")
+print("nuit 4 :", extraire(), "ligne")
+print("dans l'entrepôt :", sorted(entrepot))
+\`\`\`
+
+\`\`\`resultat
+nuit 1 : 3 lignes
+nuit 2 : 1 ligne
+nuit 3 : 0 ligne
+nuit 4 : 0 ligne
+dans l'entrepôt : ['CP1', 'CP2', 'CP3']
+\`\`\`
+
+Le repère a bien marché, jusqu’à la nuit 4. CP1 a été **supprimé** dans la source, et l’entrepôt l’ignore. Une ligne qui n’existe plus ne peut pas dire qu’elle a changé.
+
+| Méthode | Voit les ajouts | Voit les suppressions | Effort |
+| Tout relire | Oui | Oui | Grand |
+| Date de modification | Oui | Non | Petit |
+| Suppression douce : une colonne « supprimé le » | Oui | Oui | Demande à la source |
+| Lire le journal de la base | Oui | Oui | Un outil spécialisé |
+
+La dernière méthode, la **capture des changements**, lit le journal interne de la base. Elle voit tout, dans l’ordre, sans fatiguer la source.
+
+= Capture des changements : Lecture du journal interne d’une base pour recevoir chaque ajout, modification et suppression. En anglais CDC.
+
+## Garder l’histoire
+
+Un client change de tournée. Faut-il écraser l’ancienne ? Si oui, le bilan de l’an dernier change tout seul. Mieux vaut garder deux lignes, avec des dates.
+
+\`\`\`python
+import pandas as pd
+
+h = pd.DataFrame([["Mersch", "Centre", "2020-01-01", "2026-02-28"],
+                  ["Mersch", "Nord", "2026-03-01", "9999-12-31"]],
+                 columns=["commune", "tournee", "du", "au"])
+def tournee(commune, jour):
+    l = h[(h["commune"] == commune) & (h["du"] <= jour) & (jour <= h["au"])]
+    return l["tournee"].item()
+print(tournee("Mersch", "2025-12-17"), "|", tournee("Mersch", "2026-03-09"))
+\`\`\`
+
+\`\`\`resultat
+Centre | Nord
+\`\`\`
+
+On parle de **dimension à évolution lente**. Le bilan de 2025 reste celui de 2025.
+
+!attention Ne corrigez jamais une donnée à la main dans l’entrepôt. La nuit suivante, la chaîne remet l’erreur. On corrige à la source, ou l’on ajoute une règle écrite, avec un motif et une date.
+
+? Une règle de calcul était fausse depuis un an. Avec quelle méthode peut-on refaire l’année sans redemander les données ?
+~ ETL sans copie du brut
++ ELT, avec le brut conservé
+~ Aucune
+~ En changeant de base
+> Le brut est toujours là. On corrige la transformation et on la relance.
+
+?! Mme Pesch corrige toujours les mêmes trois noms : « Esch », « Esch/Alzette », « ESCH-SUR-ALZETTE ». Écrivez la règle, et faites en sorte qu’un nom inconnu soit signalé au lieu d’être deviné.
+> \`\`\`python
+> connues = {c.lower(): c for c in
+>            pd.read_csv("communes.csv", sep=";")["commune"]}
+> alias = {"esch": "Esch-sur-Alzette", "esch/alzette": "Esch-sur-Alzette"}
+>
+> def nettoyer(nom):
+>     n = " ".join(nom.split()).lower()
+>     return alias.get(n) or connues.get(n)
+>
+> for n in ("Esch", "Esch/Alzette", "ESCH-SUR-ALZETTE", " Wiltz ", "Eche"):
+>     print(f"{n!r:20} {nettoyer(n) or 'INCONNU, à vérifier'}")
+> \`\`\`
+> \`\`\`resultat
+> 'Esch'               Esch-sur-Alzette
+> 'Esch/Alzette'       Esch-sur-Alzette
+> 'ESCH-SUR-ALZETTE'   Esch-sur-Alzette
+> ' Wiltz '            Wiltz
+> 'Eche'               INCONNU, à vérifier
+> \`\`\`
+> « Eche » n’est pas deviné. Il existe un Esch-sur-Sûre, au nord du pays : une devinette pourrait envoyer le colis à soixante kilomètres.
+
+!scene Le lundi suivant, à 7 h, le tableau est prêt. Mme Pesch arrive, s’assoit, regarde l’écran, puis regarde Perrine. « Et maintenant, qu’est-ce que je fais de mon lundi ? » À midi, elle a trouvé 1 400 euros d’erreurs de facturation.
+
+!retenir On extrait, on charge le brut, puis on transforme dans l’entrepôt : on peut ainsi tout refaire. Une extraction par date de modification rate les suppressions, le journal de la base les voit. On garde l’histoire avec des dates. On corrige à la source ou par une règle écrite, jamais à la main.
+
+# Le chef d’orchestre de la nuit | 3
+
+À 4 h, le calcul des tournées a commencé. À 4 h 10, les données du quai sont arrivées. Dans cet ordre. Le résultat était magnifique : il portait sur la veille. Personne n’a rien vu, sauf Mme Reding, livrée pour la troisième fois.
+
+## L’heure ne suffit pas
+
+La façon la plus simple de lancer des tâches est de leur donner une heure. Sous Linux, c’est le rôle de \`cron\`. « Le chargement à 4 h, le calcul à 4 h 30 ». Cela marche tant que le chargement dure moins de trente minutes.
+
+Le vrai lien n’est pas l’heure. C’est la **dépendance** : le calcul commence quand le chargement a **réussi**.
+
+On dessine donc un graphe de tâches, sans boucle. On l’appelle un **DAG**.
+
+= DAG : Ensemble de tâches reliées par des dépendances, sans aucune boucle.
+= Orchestrateur : Programme qui lance les tâches dans le bon ordre, réessaie et prévient en cas d’échec.
+
+\`\`\`python
+from graphlib import TopologicalSorter, CycleError
+
+attend = {"nettoyer": {"scans", "communes"},
+          "tournées": {"nettoyer"},
+          "modèle": {"nettoyer", "météo"},
+          "tableau": {"tournées", "modèle"},
+          "courriel": {"tableau"}}
+t = TopologicalSorter(attend)
+t.prepare()
+vague = 1
+while t.is_active():
+    pretes = sorted(t.get_ready())
+    print(f"vague {vague} :", ", ".join(pretes))
+    t.done(*pretes); vague += 1
+
+attend["scans"] = {"courriel"}
+try:
+    TopologicalSorter(attend).prepare()
+except CycleError as e:
+    print("refusé, boucle :", len(e.args[1]) - 1, "tâches en rond")
+\`\`\`
+
+\`\`\`resultat
+vague 1 : communes, météo, scans
+vague 2 : nettoyer
+vague 3 : modèle, tournées
+vague 4 : tableau
+vague 5 : courriel
+refusé, boucle : 5 tâches en rond
+\`\`\`
+
+Trois tâches partent en même temps. Le graphe donne l’ordre **et** ce qui peut se faire en parallèle. Et une boucle est refusée tout de suite.
+
+## Le chemin critique
+
+Combien de temps dure la nuit ? Pas la somme des tâches. La plus longue **chaîne**.
+
+\`\`\`python
+duree = {"scans": 12, "communes": 1, "météo": 3, "nettoyer": 9,
+         "tournées": 25, "modèle": 14, "tableau": 6, "courriel": 1}
+attend["scans"] = set()
+
+def fin(t):
+    return duree[t] + max((fin(p) for p in attend.get(t, ())), default=0)
+
+chemin, t = [], "courriel"
+while True:
+    chemin.append(t)
+    if not attend.get(t): break
+    t = max(attend[t], key=fin)
+print("somme des tâches :", sum(duree.values()), "minutes")
+print("durée réelle     :", fin("courriel"), "minutes")
+print("chemin critique  :")
+for t in reversed(chemin):
+    print(f"  {t:9} finie à {fin(t):2} min")
+\`\`\`
+
+\`\`\`resultat
+somme des tâches : 71 minutes
+durée réelle     : 53 minutes
+chemin critique  :
+  scans     finie à 12 min
+  nettoyer  finie à 21 min
+  tournées  finie à 46 min
+  tableau   finie à 52 min
+  courriel  finie à 53 min
+\`\`\`
+
+Accélérer le modèle ne gagnera **pas une minute**. Il n’est pas sur le chemin. Seules les tâches du chemin critique méritent des efforts.
+
+## Avec Airflow
+
+**Apache Airflow** est l’orchestrateur le plus répandu. Dagster et Prefect sont des alternatives connues. On écrit le graphe en Python.
+
+\`\`\`python
+# À LIRE
+from datetime import datetime, timedelta
+from airflow.sdk import dag, task
+
+@dag(schedule="0 4 * * 1-6", start_date=datetime(2026, 1, 1),
+     catchup=False, tags=["pigeonnier"])
+def nuit():
+    @task(retries=3, retry_delay=timedelta(minutes=5))
+    def scans(ds=None):
+        return charger_scans(jour=ds)
+
+    @task
+    def nettoyer(chemin): ...
+
+    @task(execution_timeout=timedelta(minutes=40))
+    def tournees(chemin): ...
+
+    tournees(nettoyer(scans()))
+
+nuit()
+\`\`\`
+
+Lisez les quatre réglages. Il réessaie trois fois. Il attend cinq minutes entre deux essais. Il abandonne après quarante minutes. Et \`ds\` contient la **date du travail**, pas la date d’aujourd’hui. Ce dernier point est la clé du chapitre suivant.
+
+L’écriture \`0 4 * * 1-6\` se lit : minute 0, heure 4, tous les jours du mois, tous les mois, du lundi au samedi.
+
+## Ce que l’orchestrateur ne doit pas faire
+
+| À faire | À éviter |
+| Dire à l’entrepôt de calculer | Faire passer 10 Go par l’orchestrateur |
+| Des tâches qui se relancent seules | Une tâche géante de trois heures |
+| Une alerte par échec utile | Un courriel par tâche réussie |
+| Écrire le résultat dans un stockage | Garder le résultat en mémoire |
+
+L’orchestrateur est un chef. Il ne joue d’aucun instrument.
+
+!attention Que se passe-t-il si l’orchestrateur lui-même s’arrête ? Personne ne se plaint, puisque c’est lui qui prévient. Il faut un petit gardien **extérieur** : « si je n’ai pas reçu le signal de fin à 6 h, j’appelle Lucien ». On l’appelle un interrupteur de l’homme mort. Le nom est lugubre, le service est excellent.
+
+? Le calcul des tournées commence à 4 h 30, le chargement finit parfois à 4 h 40. Quelle est la bonne correction ?
+~ Commencer à 5 h
+~ Acheter un ordinateur plus rapide
++ Faire dépendre le calcul de la réussite du chargement
+~ Supprimer le chargement
+> Repousser l’heure ne fait que déplacer l’accident. La dépendance le supprime.
+
+?! La nuit doit finir en 45 minutes. Les tournées peuvent être coupées en trois parties égales, lancées ensemble. Est-ce suffisant ?
+> \`\`\`python
+> attend2 = {k: set(v) for k, v in attend.items()}
+> duree2 = dict(duree)
+> del attend2["tournées"], duree2["tournées"]
+> for i in "123":
+>     attend2["tournées " + i] = {"nettoyer"}
+>     duree2["tournées " + i] = 25 / 3
+> attend2["tableau"] = {"modèle"} | {"tournées " + i for i in "123"}
+>
+> def fin2(t):
+>     return duree2[t] + max((fin2(p) for p in attend2.get(t, ())), default=0)
+> print(round(fin2("courriel")), "minutes")
+> print("tournées finies à", round(fin2("tournées 1")),
+>       "| modèle fini à", round(fin2("modèle")))
+> \`\`\`
+> \`\`\`resultat
+> 42 minutes
+> tournées finies à 29 | modèle fini à 35
+> \`\`\`
+> Oui. Mais le chemin critique a changé : c’est maintenant le modèle. Continuer à couper les tournées ne servirait plus à rien. Après chaque amélioration, on recalcule le chemin.
+
+!scene À 4 h, le chef d’orchestre lève sa baguette. Les scans, les communes, la météo partent ensemble. À 4 h 54, le courriel arrive. Gervaise le lit à 7 h. Mme Reding, elle, ne reçoit rien ce jour-là. Elle est presque déçue.
+
+!retenir Les tâches se suivent par dépendance, pas par l’heure. Un graphe sans boucle donne l’ordre et ce qui peut aller en parallèle. Seul le chemin critique fixe la durée. L’orchestrateur dirige, réessaie et prévient, mais ne transporte pas les données. Un petit gardien extérieur surveille le chef.
+
+# Recommencer sans doubler | 3
+
+La nuit a échoué à 4 h 22. À 8 h, Lucien relance. Puis il doute et relance encore. À 9 h, le tableau annonce trois fois plus de colis que la veille. « Une journée record ! » s’écrie Gervaise. Mme Pesch, qui sait compter, baisse les yeux.
+
+%base
+# python
+%fichier communes.csv
+commune;km;tournee
+Bettembourg;2;Sud
+Dudelange;7;Sud
+Esch-sur-Alzette;15;Sud
+Differdange;24;Sud
+Luxembourg;14;Centre
+Mondorf-les-Bains;20;Est
+Remich;28;Est
+Grevenmacher;42;Est
+Echternach;48;Est
+Mersch;32;Nord
+Ettelbruck;45;Nord
+Diekirch;48;Nord
+Wiltz;68;Nord
+Clervaux;76;Nord
+%fichier modele.py
+"""Le modèle de Perrine : combien d'heures avant la livraison ?"""
+
+VERSION = "delai-2.3"
+
+def prevoir(km, poids, express=False, charge=1.0):
+    heures = 7 + 0.16 * km + 0.4 * poids + 9 * (charge - 1)
+    if express:
+        heures -= 4
+    return round(max(2.0, heures), 1)
+%prepare
+import random, datetime, csv, json, math
+h = random.Random(12)
+villes = [l.split(";") for l in open("communes.csv", encoding="utf-8").read().split("\\n")[1:] if l]
+poidsv = [6, 9, 14, 8, 26, 3, 3, 4, 4, 5, 5, 4, 5, 4]
+j0 = datetime.date(2025, 12, 1)
+def charge(d):
+    c = {12: 1.0, 11: 1.15}.get(d.month, .8)
+    if d.month == 12: c = 1.0 + 1.3 * math.exp(-((d.day - 17) / 6) ** 2)
+    return c * {5: .55, 6: 0}.get(d.weekday(), 1)
+n = 0
+with open("colis.csv", "w", encoding="utf-8") as f:
+    f.write("numero;date;heure;commune;km;poids;type;delai;retard\\n")
+    for k in range(365):
+        d = j0 + datetime.timedelta(days=k); c = charge(d)
+        for _ in range(int(round(38 * c + h.gauss(0, 2.5) * (c > 0)))):
+            n += 1; v = h.choices(villes, poidsv)[0]
+            p = round(min(30, h.lognormvariate(.7, .8)), 1); e = h.random() < .18
+            t = max(1.5, 7 + .16 * int(v[1]) + .4 * p - 4 * e + 9 * (c - .8) + h.gauss(0, 2.2))
+            f.write(f"CP{n:05d};{d};{h.randint(7, 17):02d}:{h.randint(0, 59):02d};{v[0]};{v[1]};{p};{'express' if e else 'normal'};{t:.1f};{int(t > (12 if e else 24))}\\n")
+%fin
+
+## Trois sortes d’échecs
+
+| Échec | Exemple | Réponse |
+| Passager | Le réseau a toussé | Réessayer, en attendant un peu |
+| Durable | Le fichier n’existe pas | Arrêter et prévenir |
+| Partiel | La moitié est écrite | Pouvoir recommencer sans doubler |
+
+Réessayer un échec durable ne sert à rien. Ne pas réessayer un échec passager réveille quelqu’un pour rien.
+
+## Attendre de plus en plus
+
+Quand un service peine, le rappeler toutes les secondes l’achève. On double donc l’attente à chaque essai, et l’on ajoute un peu de **hasard**, pour que mille programmes ne rappellent pas à la même seconde.
+
+\`\`\`python
+import random
+
+class Passager(Exception): pass
+class Durable(Exception): pass
+
+def avec_essais(action, essais=5, base=2, h=random.Random(5)):
+    for n in range(essais):
+        try:
+            return action(n)
+        except Durable as e:
+            return f"abandon immédiat : {e}"
+        except Passager as e:
+            if n == essais - 1:
+                return f"abandon après {essais} essais : {e}"
+            attente = h.uniform(0, base * 2 ** n)
+            print(f"  essai {n + 1} raté, on attend {attente:.1f} s")
+
+def scans(n):
+    if n < 2: raise Passager("délai dépassé")
+    return "scans chargés"
+def absent(n): raise Durable("fichier introuvable")
+
+print(avec_essais(scans))
+print(avec_essais(absent))
+\`\`\`
+
+\`\`\`resultat
+  essai 1 raté, on attend 1.2 s
+  essai 2 raté, on attend 3.0 s
+scans chargés
+abandon immédiat : fichier introuvable
+\`\`\`
+
+## Des tâches datées
+
+Une tâche ne doit jamais demander « quel jour sommes-nous ? ». Elle doit recevoir « le jour à traiter ». Sinon, relancée le mercredi, elle traite le mercredi au lieu du mardi.
+
+Et elle doit **remplacer** son résultat, pas l’ajouter. Voici les deux écritures côte à côte.
+
+\`\`\`python
+import csv, sqlite3
+
+lignes = list(csv.DictReader(open("colis.csv", encoding="utf-8"),
+                             delimiter=";"))
+b = sqlite3.connect(":memory:")
+b.execute("CREATE TABLE bilan (jour TEXT, commune TEXT, colis INTEGER)")
+
+def compter(jour):
+    n = {}
+    for l in lignes:
+        if l["date"] == jour:
+            n[l["commune"]] = n.get(l["commune"], 0) + 1
+    return [(jour, c, k) for c, k in n.items()]
+
+def fragile(jour):
+    b.executemany("INSERT INTO bilan VALUES (?,?,?)", compter(jour))
+
+def solide(jour):
+    with b:
+        b.execute("DELETE FROM bilan WHERE jour = ?", (jour,))
+        b.executemany("INSERT INTO bilan VALUES (?,?,?)", compter(jour))
+
+def total():
+    return b.execute("SELECT SUM(colis) FROM bilan").fetchone()[0]
+
+for _ in range(3): fragile("2025-12-17")
+print("fragile, trois lancements :", total(), "colis")
+for _ in range(3): solide("2025-12-17")
+print("solide, trois lancements  :", total(), "colis")
+\`\`\`
+
+\`\`\`resultat
+fragile, trois lancements : 267 colis
+solide, trois lancements  : 89 colis
+\`\`\`
+
+La version solide a même réparé les dégâts de la première. C’est la marque d’une bonne tâche : on peut la relancer **sans réfléchir**, à 4 h du matin, à moitié endormi.
+
+= Rattrapage : Nouvelle exécution d’une tâche pour des jours passés. En anglais « backfill ».
+
+## Rattraper le passé
+
+On a corrigé la règle du retard. Il faut recalculer onze mois. Avec des tâches datées et répétables, c’est une boucle.
+
+\`\`\`python
+import datetime as d
+
+def jours(debut, fin):
+    j = d.date.fromisoformat(debut)
+    while j <= d.date.fromisoformat(fin):
+        yield j.isoformat()
+        j += d.timedelta(days=1)
+
+faits = 0
+for jour in jours("2025-12-01", "2025-12-31"):
+    solide(jour); faits += 1
+attendu = sum(l["date"].startswith("2025-12") for l in lignes)
+print(faits, "jours refaits,", total(), "colis, attendu", attendu)
+\`\`\`
+
+\`\`\`resultat
+31 jours refaits, 1368 colis, attendu 1368
+\`\`\`
+
+Quelques précautions pour un grand rattrapage :
+
+1. **Commencer par un seul jour**, et comparer avec l’ancien résultat.
+2. **Limiter la vitesse** : ne pas lancer 330 jours d’un coup sur la base que les clients utilisent.
+3. **Écrire à côté**, puis basculer, si les tableaux sont lus pendant ce temps.
+4. **Prévenir** : les chiffres du passé vont changer. Mme Pesch veut le savoir avant, pas après.
+
+!attention Une tâche qui utilise « maintenant », un prix du jour, ou un modèle « dernière version » ne se rattrape pas correctement. Refaire décembre avec le modèle de juin ne donne pas décembre. On enregistre la version utilisée avec le résultat.
+
+## Écrire puis renommer
+
+Pour un fichier, le même principe s’applique : écrire sous un nom provisoire, puis renommer à la fin. Un lecteur ne voit jamais un fichier à moitié écrit.
+
+\`\`\`python
+import os
+
+def ecrire_sur(chemin, texte):
+    provisoire = chemin + ".en_cours"
+    with open(provisoire, "w", encoding="utf-8") as f:
+        f.write(texte)
+    os.replace(provisoire, chemin)           # d'un seul coup
+
+ecrire_sur("bilan.csv", "jour;colis\\n2025-12-17;89\\n")
+print(open("bilan.csv", encoding="utf-8").read().splitlines())
+print([x for x in os.listdir() if "en_cours" in x])
+\`\`\`
+
+\`\`\`resultat
+['jour;colis', '2025-12-17;89']
+[]
+\`\`\`
+
+? Une tâche a échoué parce que le mot de passe est refusé. Que doit faire le programme ?
+~ Réessayer cinq fois, puis mille
++ S’arrêter tout de suite et prévenir
+~ Attendre une heure
+~ Continuer avec des données vides
+> C’est un échec durable. Réessayer risque même de bloquer le compte.
+
+?! Le service météo répond « trop de demandes » et indique « réessayez dans 30 secondes ». Complétez la règle d’attente. Que fait-on si l’attente demandée dépasse la durée permise de la tâche ?
+> \`\`\`python
+> def attente(n, demande=None, base=2, plafond=60, h=random.Random(1)):
+>     if demande is not None:
+>         return demande + h.uniform(0, 3)
+>     return min(plafond, h.uniform(0, base * 2 ** n))
+>
+> print([round(attente(n), 1) for n in range(6)])
+> print(round(attente(0, demande=30), 1))
+> \`\`\`
+> \`\`\`resultat
+> [0.3, 3.4, 6.1, 4.1, 15.9, 28.8]
+> 32.0
+> \`\`\`
+> On respecte le délai demandé, avec un petit hasard en plus. Si l’on ne peut pas attendre si longtemps, on continue **sans la météo**, en le notant, ou l’on utilise celle de la veille. Le service météo est utile, il n’est pas vital.
+
+!scene Lucien relance la nuit. Puis il la relance encore, exprès, devant tout le monde. Le tableau ne bouge pas : 89 colis. « Encore ! » demande Omer, enchanté. Lucien relance sept fois. 89, 89, 89. On finit par le lui interdire.
+
+!retenir On réessaie les échecs passagers, avec une attente qui double et un peu de hasard. On s’arrête sur les échecs durables. Une tâche reçoit sa date et remplace son résultat : on peut alors la relancer sans réfléchir et refaire le passé. Un fichier s’écrit à côté, puis se renomme.
+
+# Du SQL bien élevé | 3
+
+Le calcul du retard existe en onze exemplaires, dans onze tableaux de bord. Neuf disent « après 24 heures ». Un dit « après 24 heures ou plus ». Le dernier contient une remarque : « ne pas toucher, demander à Aristide ». Aristide est parti en 2019.
+
+## Traiter le SQL comme du code
+
+L’outil **dbt** a popularisé une idée simple : chaque table est un fichier SQL, dans Git, avec des tests et une description. On écrit seulement le \`SELECT\`. L’outil crée la table, dans le bon ordre.
+
+\`\`\`sql
+-- BigQuery
+-- modeles/argent/livraisons.sql
+SELECT
+  numero,
+  commune,
+  date AS jour,
+  type,
+  delai,
+  delai > IF(type = 'express', 12, 24) AS en_retard
+FROM {{ ref('scans_propres') }}
+WHERE delai IS NOT NULL
+\`\`\`
+
+Le mot magique est \`ref\`. Il désigne une autre table par son nom. L’outil en déduit les dépendances. Il sait donc dans quel ordre construire, et dessine le lignage tout seul.
+
+= Modèle dbt : Fichier contenant une requête, dont l’outil fait une table ou une vue.
+
+## Une maquette en trente lignes
+
+\`\`\`python
+import re, sqlite3, csv
+from graphlib import TopologicalSorter
+
+MODELES = {
+ "or_retards": """SELECT commune, COUNT(*) AS colis,
+      ROUND(100.0 * SUM(en_retard) / COUNT(*), 1) AS pct
+      FROM {{ ref('livraisons') }} GROUP BY commune""",
+ "livraisons": """SELECT numero, commune, type, delai,
+      delai > CASE type WHEN 'express' THEN 12 ELSE 24 END AS en_retard
+      FROM {{ ref('source') }} WHERE delai IS NOT NULL""",
+}
+b = sqlite3.connect(":memory:")
+b.execute("CREATE TABLE source (numero, commune, type, delai REAL)")
+b.executemany("INSERT INTO source VALUES (?,?,?,?)",
+    [(l["numero"], l["commune"], l["type"], l["delai"]) for l in
+     csv.DictReader(open("colis.csv", encoding="utf-8"), delimiter=";")])
+
+REF = r"\\{\\{ ref\\('(\\w+)'\\) \\}\\}"
+attend = {n: set(re.findall(REF, s)) & MODELES.keys()
+          for n, s in MODELES.items()}
+for n in TopologicalSorter(attend).static_order():
+    b.execute(f"CREATE TABLE {n} AS " + re.sub(REF, r"\\1", MODELES[n]))
+    k = b.execute(f"SELECT COUNT(*) FROM {n}").fetchone()[0]
+    print(f"{n:12} {k:5} lignes")
+for l in b.execute("SELECT * FROM or_retards ORDER BY pct DESC LIMIT 3"):
+    print(l)
+\`\`\`
+
+\`\`\`resultat
+livraisons    9668 lignes
+or_retards      14 lignes
+('Clervaux', 370, 35.1)
+('Wiltz', 509, 23.8)
+('Echternach', 400, 16.0)
+\`\`\`
+
+Les modèles étaient écrits dans le désordre. L’outil a construit \`livraisons\` avant \`or_retards\`. La règle du retard n’existe plus qu’à **un seul endroit**.
+
+## Des tests dans la description
+
+\`\`\`yaml
+titre modeles/argent/livraisons.yml
+models:
+  - name: livraisons
+    description: "Une ligne par colis livré, sans les retours."
+    columns:
+      - name: numero
+        description: "Numéro du colis"
+        data_tests: [unique, not_null]
+      - name: type
+        data_tests:
+          - accepted_values:
+              arguments: {values: [normal, express]}
+      - name: commune
+        data_tests:
+          - relationships:
+              arguments: {to: ref('communes'), field: commune}
+\`\`\`
+
+Quatre tests couvrent la plupart des besoins : unique, jamais vide, valeurs permises, lien valable. Chacun devient une requête qui cherche les lignes **fautives**. Si elle n’en trouve aucune, le test passe.
+
+\`\`\`python
+TESTS = {
+ "numero unique": "SELECT numero FROM livraisons "
+                  "GROUP BY numero HAVING COUNT(*) > 1",
+ "type permis": "SELECT * FROM livraisons "
+                "WHERE type NOT IN ('normal','express')",
+ "delai plausible": "SELECT * FROM livraisons "
+                    "WHERE delai NOT BETWEEN 0.5 AND 240",
+}
+b.execute("INSERT INTO livraisons VALUES ('CP00001','Wiltz','urgent',9,0)")
+for nom, sql in TESTS.items():
+    fautes = b.execute(sql).fetchall()
+    print("OK   " if not fautes else "ÉCHEC", nom, fautes[:1])
+\`\`\`
+
+\`\`\`resultat
+ÉCHEC numero unique [('CP00001',)]
+ÉCHEC type permis [('CP00001', 'Wiltz', 'urgent', 9.0, 0)]
+OK    delai plausible []
+\`\`\`
+
+Une seule ligne ajoutée à la main a fait tomber deux tests.
+
+## Table, vue ou incrémental ?
+
+| Façon | Principe | Pour |
+| Vue | On garde la requête, pas le résultat | Petits calculs, toujours frais |
+| Table | On recalcule tout chaque nuit | La plupart des cas |
+| Incrémental | On ne traite que les nouveaux jours | Les très grandes tables |
+
+L’incrémental économise beaucoup. Il est aussi le plus délicat : que faire d’un colis d’il y a trois jours qui arrive ce soir ? On retraite toujours les **quelques derniers jours**, et l’on refait tout une fois par mois.
+
+Commencez par une table. Passez à l’incrémental quand la nuit devient trop courte.
+
+!attention Un outil élégant ne remplace pas un nom clair. \`tmp2_final_agg\` n’est pas mieux dans Git qu’ailleurs. Une convention suffit : l’étage en premier, puis le sujet, puis le grain. Par exemple \`or_retards_commune\`.
+
+? À quoi sert \`ref('livraisons')\` au lieu d’écrire le nom de la table ?
+~ À aller plus vite
++ À déclarer une dépendance, pour construire dans le bon ordre
+~ À chiffrer la table
+~ À faire joli
+> L’outil en tire l’ordre de construction, le lignage, et le bon environnement, essai ou production.
+
+?! Ajoutez à la maquette un modèle « or_pires » qui garde les communes au-dessus de 10 % de retard. Placez-le en premier dans le dictionnaire et vérifiez que l’ordre de construction reste correct.
+> \`\`\`python
+> MODELES = {"or_pires": "SELECT * FROM {{ ref('or_retards') }} "
+>                        "WHERE pct > 10", **MODELES}
+> attend = {n: set(re.findall(REF, s)) & MODELES.keys()
+>           for n, s in MODELES.items()}
+> print(list(TopologicalSorter(attend).static_order()))
+> b.execute("CREATE TABLE or_pires AS "
+>           + re.sub(REF, r"\\1", MODELES["or_pires"]))
+> print(b.execute("SELECT commune, pct FROM or_pires").fetchall()[:2])
+> \`\`\`
+> \`\`\`resultat
+> ['livraisons', 'or_retards', 'or_pires']
+> [('Clervaux', 35.1), ('Diekirch', 14.3)]
+> \`\`\`
+> L’ordre d’écriture n’a aucune importance. Seules les dépendances comptent.
+
+!scene On retrouve Aristide au marché de Dudelange. « Pourquoi 24 heures ou plus ? » Il réfléchit. « Une faute de frappe. J’allais la corriger. » C’était en 2017. Neuf ans de rapports en dépendent.
+
+!retenir Chaque table est une requête dans un fichier, sous Git, avec une description et des tests. \`ref\` déclare les dépendances, et l’outil construit dans l’ordre. Une règle n’existe qu’à un seul endroit. On commence par des tables recalculées chaque nuit, et l’on passe à l’incrémental seulement par nécessité.
+
+# L’heure qui n’existe pas | 3
+
+La tâche de 2 h 30 n’a pas tourné, dans la nuit du 28 au 29 mars 2026. Aucune erreur. Aucun message. Lucien cherche pendant deux jours. Puis Omer, en réglant l’horloge du quai, dit : « Cette nuit-là, il n’y a pas eu de 2 h 30. » Il avait raison.
+
+## Vingt-trois heures, puis vingt-cinq
+
+Au Luxembourg, le dernier dimanche de mars, on passe de 2 h à 3 h. Le dernier dimanche d’octobre, l’heure entre 2 h et 3 h existe **deux fois**.
+
+\`\`\`python
+from datetime import datetime, timedelta, timezone
+from zoneinfo import ZoneInfo
+
+lux = ZoneInfo("Europe/Luxembourg")
+for debut in ("2026-03-29", "2026-07-14", "2026-10-25"):
+    a = datetime.fromisoformat(debut).replace(tzinfo=lux)
+    b = (datetime.fromisoformat(debut) + timedelta(days=1)).replace(tzinfo=lux)
+    duree = b.astimezone(timezone.utc) - a.astimezone(timezone.utc)
+    print(debut, ":", duree.total_seconds() / 3600, "heures")
+
+for pli in (0, 1):
+    x = datetime(2026, 10, 25, 2, 30, tzinfo=lux, fold=pli)
+    print("2 h 30, passage", pli + 1, "=",
+          x.astimezone(timezone.utc).strftime("%H:%M"), "en temps universel")
+\`\`\`
+
+\`\`\`resultat
+2026-03-29 : 23.0 heures
+2026-07-14 : 24.0 heures
+2026-10-25 : 25.0 heures
+2 h 30, passage 1 = 00:30 en temps universel
+2 h 30, passage 2 = 01:30 en temps universel
+\`\`\`
+
+Un même « 2 h 30 » désigne deux instants. Une moyenne par heure, cette nuit-là, est fausse si l’on n’y pense pas.
+
+= Temps universel : Heure de référence mondiale, UTC, sans changement d’été. On la stocke, puis on la traduit pour l’affichage.
+
+## La règle d’or
+
+| Moment | Heure à utiliser |
+| Stocker | Temps universel, avec le décalage |
+| Calculer une durée | Temps universel |
+| Afficher | Heure locale de la personne |
+| Regrouper par jour | Heure locale, car un jour est une affaire de gens |
+| Programmer une tâche | Heure locale, hors de la zone 2 h à 3 h |
+
+La quatrième ligne est la plus oubliée. Un colis livré à 0 h 40 le 15 juillet au Luxembourg est encore au 14 en temps universel.
+
+\`\`\`python
+import pandas as pd
+
+t = pd.Series(pd.to_datetime(["2026-07-14 21:50", "2026-07-14 22:40"],
+                             utc=True))
+print("jour en temps universel :", t.dt.strftime("%d/%m").tolist())
+print("jour au Luxembourg      :",
+      t.dt.tz_convert("Europe/Luxembourg").dt.strftime("%d/%m").tolist())
+\`\`\`
+
+\`\`\`resultat
+jour en temps universel : ['14/07', '14/07']
+jour au Luxembourg      : ['14/07', '15/07']
+\`\`\`
+
+## La tâche porte la date de ses données
+
+La tâche qui tourne le mercredi à 4 h traite les données de **mardi**. Quelle date doit-elle porter ? Celle des données. C’est ce que font les orchestrateurs, et ce qui trouble tous les débutants : l’exécution « du mardi » se lance le mercredi.
+
+\`\`\`python
+def journee(lance_le):
+    """la journée de données traitée par une tâche lancée ce matin-là"""
+    j = lance_le.astimezone(lux).date() - timedelta(days=1)
+    while j.weekday() == 6:                    # pas de livraison le dimanche
+        j -= timedelta(days=1)
+    return j
+
+for m in ("2026-03-04 04:00", "2026-03-09 04:00"):
+    x = datetime.fromisoformat(m).replace(tzinfo=lux)
+    print("lancée le", x.strftime("%d/%m"), "pour les données du",
+          journee(x).strftime("%d/%m"))
+\`\`\`
+
+\`\`\`resultat
+lancée le 04/03 pour les données du 03/03
+lancée le 09/03 pour les données du 07/03
+\`\`\`
+
+## Le calendrier de la maison
+
+Le 23 juin, le Luxembourg est en fête. Pas l’Allemagne. Le 9 mai, journée de l’Europe, est férié au Luxembourg depuis 2019, et presque nulle part ailleurs. Une alerte « volume anormalement bas » qui ignore cela sonnera ces jours-là, et l’on finira par la couper.
+
+Un petit fichier de jours particuliers, tenu par Omer, vaut mieux qu’un algorithme savant : jours fériés, braderie de Luxembourg, grand marathon, jour où le pont est fermé.
+
+!attention Le mot « bimensuel », le format 03/04/2026 et l’expression « à minuit lundi » ont causé plus de pannes que beaucoup de virus. Écrivez l’année d’abord : \`2026-04-03\`. Ces dates se comprennent partout, et se trient toutes seules.
+
+? Une tâche doit tourner chaque nuit au Luxembourg. Quelle heure évite tous les pièges ?
+~ 2 h 30, heure locale
+~ 2 h 00, heure locale
++ 4 h 00, heure locale
+~ N’importe laquelle
+> Entre 2 h et 3 h, l’heure disparaît en mars et se répète en octobre. À 4 h, rien de tel.
+
+?! Un camion part le 24 octobre 2026 à 23 h 00 et arrive le 25 à 5 h 00, heures du Luxembourg. Combien de temps a-t-il roulé ? Comparez le calcul naïf et le calcul juste.
+> \`\`\`python
+> a = datetime(2026, 10, 24, 23, 0, tzinfo=lux)
+> b = datetime(2026, 10, 25, 5, 0, tzinfo=lux)
+> print("naïf  :", b - a)
+> print("juste :", b.astimezone(timezone.utc) - a.astimezone(timezone.utc))
+> \`\`\`
+> \`\`\`resultat
+> naïf  : 6:00:00
+> juste : 7:00:00
+> \`\`\`
+> Sept heures, et non six. Python soustrait les heures affichées quand les deux dates portent le même fuseau. Pour une durée réelle, on passe toujours par le temps universel. Le chauffeur, lui, avait remarqué la différence, et Mme Pesch doit la payer.
+
+!scene L’horloge du quai a été réglée. Omer a noté sur le mur : « mars, une heure en moins, octobre, une heure en plus, Turbo : aucune différence ». Les pigeons ont toujours vécu en temps universel.
+
+!retenir On stocke et l’on calcule en temps universel, on affiche et l’on regroupe par jour en heure locale. Entre 2 h et 3 h, une heure disparaît en mars et se répète en octobre : on programme ailleurs. Une tâche porte la date de ses données. Un petit calendrier des jours particuliers évite beaucoup de fausses alertes.
+
+# Un seul programme, trois maisons | 3
+
+Le programme d’essai a envoyé 4 100 courriels à de vrais clients. « Bonjour TEST TEST, votre colis TRUC est arrivé. » L’adresse de production était écrite dans le code. Mme Reding a répondu, très poliment, qu’elle n’attendait pas de TRUC.
+
+## Trois environnements
+
+- **Développement** : l’ordinateur de chacun. On casse, on rit.
+- **Essai** : une copie fidèle de la production, avec de fausses données.
+- **Production** : les vrais clients. On ne rit plus.
+
+La même image passe par les trois maisons. Seuls les **réglages** changent, et ils viennent de l’extérieur.
+
+| Réglage | Essai | Production |
+| Base | base-essai | base-prod |
+| Courriels | Vers une boîte interne | Vers les clients |
+| Copies de l’API | 1 | De 2 à 6 |
+| Détail du journal | Tout | L’essentiel |
+
+= Configuration : Tout ce qui change d’un environnement à l’autre sans changer le programme.
+
+## Des réglages vérifiés au démarrage
+
+Un réglage manquant doit empêcher le démarrage. Pas provoquer une surprise trois heures plus tard.
+
+\`\`\`python
+from dataclasses import dataclass
+
+@dataclass(frozen=True)
+class Reglages:
+    maison: str
+    base_url: str
+    courriels_reels: bool
+    copies_max: int = 2
+
+    @classmethod
+    def lire(cls, env):
+        manque = [k for k in ("MAISON", "BASE_URL") if not env.get(k)]
+        if manque:
+            raise SystemExit(f"réglages absents : {', '.join(manque)}")
+        r = cls(env["MAISON"], env["BASE_URL"],
+                env.get("COURRIELS_REELS", "non") == "oui",
+                int(env.get("COPIES_MAX", "2")))
+        if r.courriels_reels and r.maison != "production":
+            raise SystemExit(f"courriels réels interdits en {r.maison}")
+        if ("prod" in r.base_url) != (r.maison == "production"):
+            raise SystemExit("la base ne va pas avec la maison")
+        return r
+
+essais = [
+    {"MAISON": "essai", "BASE_URL": "base-essai"},
+    {"MAISON": "essai"},
+    {"MAISON": "essai", "BASE_URL": "base-essai", "COURRIELS_REELS": "oui"},
+    {"MAISON": "essai", "BASE_URL": "base-prod"},
+]
+for e in essais:
+    try:
+        print("démarre :", Reglages.lire(e).base_url)
+    except SystemExit as err:
+        print("refuse  :", err)
+\`\`\`
+
+\`\`\`resultat
+démarre : base-essai
+refuse  : réglages absents : BASE_URL
+refuse  : courriels réels interdits en essai
+refuse  : la base ne va pas avec la maison
+\`\`\`
+
+Regardez la valeur par défaut des courriels réels : **non**. Un réglage oublié doit toujours tomber du côté sans danger. C’est la règle la plus précieuse du chapitre.
+
+## Où les ranger ?
+
+| Quoi | Où |
+| Réglages ordinaires | Un fichier par maison, dans Git |
+| Secrets | Le coffre, jamais dans Git |
+| Interrupteurs de fonctions | Un service ou une table, modifiable sans livrer |
+| Constantes du métier (24 heures, 12 heures) | Dans le code, avec un nom |
+
+La dernière ligne évite un excès. Tout rendre réglable crée un programme que personne n’a jamais essayé dans la bonne combinaison.
+
+## Les interrupteurs
+
+Un **interrupteur de fonction** permet de livrer du code éteint, puis de l’allumer pour quelques personnes. Et surtout de l’éteindre en une seconde.
+
+\`\`\`python
+import hashlib
+INTERRUPTEURS = {"nouveau_delai": {"actif": True, "pourcent": 20,
+                                   "toujours": {"quai", "Perrine"}}}
+
+def allume(nom, qui):
+    i = INTERRUPTEURS.get(nom)
+    if not i or not i["actif"]:
+        return False
+    if qui in i["toujours"]:
+        return True
+    n = int(hashlib.sha256(f"{nom}{qui}".encode()).hexdigest(), 16) % 100
+    return n < i["pourcent"]
+
+groupe = [f"client{i}" for i in range(1000)]
+print("Perrine :", allume("nouveau_delai", "Perrine"))
+print("clients concernés :", sum(allume("nouveau_delai", c) for c in groupe))
+INTERRUPTEURS["nouveau_delai"]["actif"] = False
+print("après extinction  :", sum(allume("nouveau_delai", c) for c in groupe))
+\`\`\`
+
+\`\`\`resultat
+Perrine : True
+clients concernés : 221
+après extinction  : 0
+\`\`\`
+
+Un interrupteur a une date de fin. Au bout d’un an, un programme avec quarante interrupteurs oubliés a plus de chemins possibles qu’il n’y a de grains de sable. On les retire dès que la nouveauté est adoptée.
+
+!attention Un environnement d’essai avec de **vraies** données de clients est une production déguisée, sans ses protections. On fabrique de fausses données, ou l’on masque les vraies. Et l’on colore l’écran d’essai en orange vif. Cette couleur a sauvé plus de bases que beaucoup de procédures.
+
+? Que doit-il se passer si le réglage « courriels réels » est oublié ?
+~ Les envoyer, au cas où
++ Ne pas les envoyer
+~ Demander à Mme Reding
+~ Arrêter la base
+> La valeur par défaut est toujours celle qui ne fait de mal à personne.
+
+?! L’API doit accepter une clé d’accès, \`CLE_API\`. Elle vient du coffre. Où la vérifie-t-on, et comment éviter qu’elle apparaisse dans un journal ?
+> \`\`\`python
+> class Secret:
+>     def __init__(self, v): self._v = v
+>     def reveler(self): return self._v
+>     def __repr__(self): return "Secret(***)"
+>     __str__ = __repr__
+>
+> cle = Secret("p1g30n-tres-long")
+> print("réglages :", {"maison": "essai", "cle": cle})
+> print(f"connexion avec {cle}")
+> print(len(cle.reveler()), "caractères, disponible quand il le faut")
+> \`\`\`
+> \`\`\`resultat
+> réglages : {'maison': 'essai', 'cle': Secret(***)}
+> connexion avec Secret(***)
+> 16 caractères, disponible quand il le faut
+> \`\`\`
+> On vérifie sa présence au démarrage, avec les autres réglages. Et on l’enveloppe : même affichée par erreur, elle montre des étoiles. Pour la lire, il faut le demander explicitement, ce qui se voit dans une relecture.
+
+!scene L’écran d’essai est orange. Très orange. Omer le voit depuis le quai. « On dirait un gilet. » Le mois suivant, personne ne se trompe de maison. Mme Reding, à qui l’on a présenté des excuses, garde le courriel. Elle l’a encadré.
+
+!retenir Une même image passe de l’essai à la production, seuls les réglages changent et viennent de l’extérieur. On les vérifie au démarrage, on refuse les combinaisons dangereuses, et le défaut est toujours sans danger. Les secrets restent au coffre. Un interrupteur allume, éteint, et finit à la poubelle.
+
+# Ce que Lucien a dans la tête | 3
+
+Lucien a la grippe. Le service est en panne. Au téléphone, d’une voix de canard, il explique : « Tu ouvres le machin, tu cherches la ligne avec le truc, et tu relances le bidule, mais pas l’autre. » Perrine note scrupuleusement. Le bidule est relancé. C’était l’autre.
+
+## Quatre sortes de documents
+
+Un document essaie souvent de tout faire, et n’aide personne. On en distingue quatre.
+
+| Document | Il répond à | Ton |
+| Prise en main | « Comment je commence ? » | On accompagne |
+| Recette | « Comment je fais X ? » | Des étapes |
+| Référence | « Que veut dire ce réglage ? » | Exact et sec |
+| Explication | « Pourquoi est-ce ainsi ? » | On raconte |
+
+= Consigne d’exploitation : Document court qui dit quoi faire face à une alerte précise. En anglais « runbook ».
+
+## La consigne de 3 heures du matin
+
+Elle est lue par quelqu’un de fatigué, stressé, qui n’a pas écrit le programme. Elle doit être **courte et bête**, au meilleur sens du mot.
+
+\`\`\`consigne
+titre Alerte « le délai répond lentement »
+CE QUE LE CLIENT VOIT : la page de suivi met plus de 3 secondes.
+
+1. Ouvrir l'écran « Délai ». Regarder le graphique « demandes par minute ».
+2. Plus de 300 par minute : passer le nombre de copies à 6. Attendre 3 minutes.
+3. Demandes normales : regarder « dernière livraison ».
+   Moins de 2 heures : revenir à la version précédente (bouton « Retour »).
+4. Rien de tout cela : allumer la réponse de secours (interrupteur
+   « delai_fixe »). Le client voit « livraison sous 24 h ».
+5. Appeler Lucien au bout de 20 minutes, pas avant, pas après.
+
+NE PAS relancer la base. Cela ne résout rien et coupe tout le monde.
+Essayée pour la dernière fois le 12 mai 2026, par Perrine.
+\`\`\`
+
+Chaque détail compte. On commence par ce que **le client** voit. Chaque étape a une condition. Il existe une issue de secours. On sait quand appeler, et surtout quoi ne pas faire. La dernière ligne dit si l’on peut lui faire confiance.
+
+## Le carnet des décisions
+
+Six mois plus tard, quelqu’un demandera : « Pourquoi n’a-t-on pas pris Kafka ? » Une page écrite le jour même évite de refaire le débat.
+
+\`\`\`texte
+titre Décision 7 : un lot de cinq minutes plutôt qu'un flux
+Date : 14 avril 2026. Présents : Gervaise, Perrine, Lucien, Omer.
+Contexte : on veut l'état des colis presque en direct.
+Choix : un petit lot toutes les cinq minutes, dans la base actuelle.
+Écarté : Kafka. Trois personnes de garde en plus, aucun gain visible.
+Conséquence : un colis peut avoir cinq minutes de retard à l'écran.
+On rouvrira la question si : on dépasse 100 scans par seconde.
+\`\`\`
+
+La ligne la plus importante est la dernière. Une bonne décision dit **quand elle cessera d’être bonne**.
+
+## Une documentation qui ne ment pas
+
+Un document périmé est pire qu’un document absent, car on le croit. Trois gestes le gardent vivant.
+
+1. Il vit **à côté du code**, et change dans la même demande de fusion.
+2. Ses exemples sont **exécutés** par les tests.
+3. Il porte une date de dernier essai.
+
+Python sait vérifier les exemples d’une description. C’est le module \`doctest\`.
+
+\`\`\`python
+import doctest
+
+def en_heures(minutes):
+    """Écrit une durée lisible.
+
+    >>> en_heures(75)
+    '1 h 15'
+    >>> en_heures(60)
+    '1 h'
+    """
+    h, m = divmod(minutes, 60)
+    return f"{h} h {m:02d}"
+
+r = doctest.DocTestRunner(verbose=False)
+for t in doctest.DocTestFinder().find(en_heures, "en_heures",
+                                      globs={"en_heures": en_heures}):
+    r.run(t, out=lambda s: None)
+print("exemples faux :", r.failures, "sur", r.tries)
+print("vraie réponse pour 60 :", en_heures(60))
+\`\`\`
+
+\`\`\`resultat
+exemples faux : 1 sur 2
+vraie réponse pour 60 : 1 h 00
+\`\`\`
+
+La description promettait « 1 h », le programme répond « 1 h 00 ». L’un des deux ment. Le test le dit avant le lecteur.
+
+## Le facteur camion
+
+Combien de personnes peuvent partir avant que le projet s’arrête ? On l’appelle, avec un humour discutable, le **facteur camion**. S’il vaut un, vous avez un problème, même si cette personne est formidable. Surtout si elle est formidable.
+
+%flux Passer de un à deux : L’autre lit la consigne sans aide > Il l’exécute, vous regardez en silence > On corrige la consigne > Il est de garde une semaine > On échange les rôles
+
+!attention Une consigne ne contient jamais de mot de passe. Elle dit où il se trouve et qui peut y accéder. Une consigne se partage, s’imprime, se colle au mur, et finit en photo dans un message.
+
+? Quelle consigne aidera le plus quelqu’un à 3 h du matin ?
+~ « Vérifier que tout est normal »
+~ « Le système utilise une architecture répartie »
++ « Plus de 300 demandes par minute : passer à 6 copies, attendre 3 minutes »
+~ « Voir avec Lucien »
+> Une condition mesurable, un geste, un délai. Rien à interpréter.
+
+?! Transformez cette phrase de Lucien en trois étapes de consigne : « Si le tableau du matin est vide, c’est souvent les scans, faut relancer mais seulement si le fichier est là, sinon ça sert à rien. »
+> 1. Ouvrir le dossier \`bronze/scans/\` et chercher le fichier de la veille.
+> 2. **Fichier présent** : relancer la tâche « nettoyer » pour cette date. Le tableau revient en dix minutes environ. On peut relancer plusieurs fois sans danger.
+> 3. **Fichier absent** : ne rien relancer. Appeler le quai pour qu’il renvoie le fichier, et écrire dans le canal « Quai » que le tableau aura du retard.
+> On ajoute : « Toujours vide après une relance : appeler Lucien », et la date du dernier essai.
+
+!scene Lucien revient guéri. Le service est tombé deux fois sans lui. On a suivi la consigne. Personne ne l’a appelé. Il est fier, et vaguement vexé. « Vous auriez pu prendre de mes nouvelles. »
+
+!retenir On distingue la prise en main, la recette, la référence et l’explication. Une consigne d’alerte commence par ce que voit le client, donne des conditions mesurables, une issue de secours et ce qu’il ne faut pas faire. On note les décisions et ce qui les ferait changer. Et l’on vise au moins deux personnes capables de tout relancer.
+
+# Faire le point : une chaîne solide | 3
+
+Un nouveau est arrivé lundi. Il s’appelle Léopold. À 10 h, il a lu le README. À 11 h, le projet tournait sur son ordinateur. À 15 h, il proposait une correction. À 15 h 09, le robot disait non. À 15 h 30, le robot disait oui. « C’est toujours comme ça ? » demande-t-il. Personne n’ose lui raconter le carnet.
+
+## Le chemin entier
+
+%flux D’une idée à la production : Une branche courte > Des tests, code, données, modèle > Une relecture > Une image légère, signée par son numéro > L’essai, puis l’ombre et le canari > La nuit, orchestrée et relançable
+
+| Avant | Maintenant |
+| Un carnet dans le désordre | Un programme avec un code de sortie |
+| « Chez moi, ça marche » | Un verrou et une image |
+| « Tu as testé ? » « Oui. » | Un robot qui vérifie |
+| Une coupure le midi | Un canari |
+| 4 h, 4 h 30, 5 h | Un graphe de dépendances |
+| « Demande à Aristide » | Une règle, un fichier, un test |
+
+## Dix questions pour se tester
+
+1. Pourquoi une fonction de calcul ne doit-elle ni lire ni écrire de fichier ?
+2. Que contient le fichier de verrouillage, et qui l’écrit ?
+3. Pourquoi copie-t-on le code en dernier dans une image ?
+4. Que fait-on d’un secret enregistré dans Git par erreur ?
+5. Quels bords testerait-on pour un tarif valable de 0 à 30 kg ?
+6. Pourquoi un test capricieux est-il dangereux ?
+7. Comment renommer une colonne sans coupure ?
+8. Quelle différence entre un échec passager et un échec durable ?
+9. Pourquoi une tâche doit-elle recevoir sa date au lieu de la demander ?
+10. Que doit contenir la dernière ligne d’une décision écrite ?
+
+## Un exercice complet
+
+Assemblons une petite nuit entière : dépendances, essais, contrôle, écriture répétable, et un rapport qui dit la vérité.
+
+\`\`\`python
+import csv, sqlite3, random
+from graphlib import TopologicalSorter
+
+b = sqlite3.connect(":memory:")
+b.executescript("CREATE TABLE brut (jour, numero, commune, delai REAL);"
+                "CREATE TABLE bilan (jour, commune, colis, delai REAL);")
+h = random.Random(2)
+
+def charger(jour):
+    if h.random() < .6:
+        raise ConnectionError("réseau")          # échec passager
+    l = [(jour, x["numero"], x["commune"], float(x["delai"])) for x in
+         csv.DictReader(open("colis.csv", encoding="utf-8"), delimiter=";")
+         if x["date"] == jour]
+    with b:
+        b.execute("DELETE FROM brut WHERE jour = ?", (jour,))
+        b.executemany("INSERT INTO brut VALUES (?,?,?,?)", l)
+    return f"{len(l)} colis"
+
+def controler(jour):
+    n, u = b.execute("SELECT COUNT(*), COUNT(DISTINCT numero) FROM brut "
+                     "WHERE jour = ?", (jour,)).fetchone()
+    if n < 10: raise ValueError(f"seulement {n} colis")
+    if n != u: raise ValueError("numéros en double")
+    return "contrat respecté"
+
+def resumer(jour):
+    with b:
+        b.execute("DELETE FROM bilan WHERE jour = ?", (jour,))
+        n = b.execute("INSERT INTO bilan SELECT jour, commune, COUNT(*), "
+                      "AVG(delai) FROM brut WHERE jour = ? "
+                      "GROUP BY commune", (jour,)).rowcount
+    return f"{n} communes"
+
+TACHES = {"charger": charger, "controler": controler, "resumer": resumer}
+ATTEND = {"controler": {"charger"}, "resumer": {"controler"}}
+
+def nuit(jour):
+    etat = {}
+    for t in TopologicalSorter(ATTEND).static_order():
+        if any(etat[p] != "ok" for p in ATTEND.get(t, ())):
+            etat[t] = "sautée"; print(f"  {t:10} sautée"); continue
+        for essai in range(1, 9):
+            try:
+                print(f"  {t:10} {TACHES[t](jour)}, essai {essai}")
+                etat[t] = "ok"; break
+            except ConnectionError: continue
+            except ValueError as e:
+                etat[t] = "échec"; print(f"  {t:10} ÉCHEC : {e}"); break
+        else:
+            etat[t] = "échec"; print(f"  {t:10} ÉCHEC après 8 essais")
+    return all(e == "ok" for e in etat.values())
+
+for jour in ("2025-12-17", "2025-12-17", "2025-12-21"):
+    print(jour); print("  réussie :", nuit(jour))
+print("lignes du bilan :", b.execute("SELECT COUNT(*) FROM bilan").fetchone()[0])
+\`\`\`
+
+\`\`\`resultat
+2025-12-17
+  charger    89 colis, essai 1
+  controler  contrat respecté, essai 1
+  resumer    14 communes, essai 1
+  réussie : True
+2025-12-17
+  charger    89 colis, essai 1
+  controler  contrat respecté, essai 1
+  resumer    14 communes, essai 1
+  réussie : True
+2025-12-21
+  charger    0 colis, essai 3
+  controler  ÉCHEC : seulement 0 colis
+  resumer    sautée
+  réussie : False
+lignes du bilan : 14
+\`\`\`
+
+Le 17 décembre lancé deux fois ne double rien. Le 21 est un dimanche : aucun colis, donc le contrôle refuse, et le résumé n’est même pas tenté. Est-ce un vrai problème ? Non. Il manque le calendrier d’Omer. Une bonne alerte se règle ainsi, en la voyant sonner pour rien.
+
+## Trois petits cas
+
+?! **Cas 1.** Une équipe livre une fois par trimestre, le dimanche à 22 h, avec douze personnes au téléphone. Une livraison sur trois casse quelque chose. Que proposez-vous pour les trois prochains mois ?
+> Le premier mois : une chaîne de vérification à chaque changement, et une image identique de l’essai à la production. Le deuxième : une livraison toutes les deux semaines, plus petite, avec un retour en arrière essayé. Le troisième : un canari à 5 %, avec une règle d’arrêt automatique.
+> On ne commence pas par livrer chaque jour. On rend d’abord la livraison ennuyeuse, puis fréquente.
+
+?! **Cas 2.** Un collègue propose de réécrire en deux mois les onze tableaux d’Aristide. Que répondez-vous ?
+> On ne réécrit pas les onze d’un coup. On choisit la règle la plus utilisée, le retard. On la met dans un seul modèle, avec des tests. On compare l’ancien et le nouveau résultat pendant deux semaines. On branche un tableau, puis le suivant. À chaque étape, on peut s’arrêter, et la situation est déjà meilleure.
+
+?! **Cas 3.** Le modèle réentraîné est meilleur de 4 % en moyenne. La chaîne est verte. Le client principal est une crèche, à Clervaux. Que regardez-vous avant de livrer ?
+> L’erreur par commune et par type, surtout Clervaux et les petits groupes. Les vérités évidentes. Le comportement dans l’ombre, sur les demandes de cette semaine. Une moyenne meilleure de 4 % est compatible avec une crèche servie deux fois moins bien. Si la règle écrite avant dit « aucun groupe ne perd plus de 20 % », elle décide.
+
+!scene Léopold a une question. « Pourquoi l’écran d’essai est-il orange, pourquoi 24 heures, et pourquoi y a-t-il un coussin sous le pigeon ? » Perrine lui tend le carnet des décisions. Il y a une page pour les deux premières. Pour le coussin, on lui dira plus tard.
+
+!retenir Une chaîne solide se compose de petites choses ennuyeuses : des fonctions simples, des versions verrouillées, une image légère, un robot qui vérifie, une livraison progressive, des tâches relançables, des consignes courtes. Aucune n’est brillante. Ensemble, elles permettent de dormir.
+
+# Un modèle n’est pas un produit | 4
+
+Perrine pose son ordinateur sur la table. « Il marche. Erreur moyenne : 2,8 heures. » Applaudissements. Puis Gervaise pose la question qui tue : « Très bien. Et le client, il clique où ? » Le silence dure assez longtemps pour que l’on entende Turbo réfléchir.
+
+%base
+# python
+%fichier communes.csv
+commune;km;tournee
+Bettembourg;2;Sud
+Dudelange;7;Sud
+Esch-sur-Alzette;15;Sud
+Differdange;24;Sud
+Luxembourg;14;Centre
+Mondorf-les-Bains;20;Est
+Remich;28;Est
+Grevenmacher;42;Est
+Echternach;48;Est
+Mersch;32;Nord
+Ettelbruck;45;Nord
+Diekirch;48;Nord
+Wiltz;68;Nord
+Clervaux;76;Nord
+%fichier modele.py
+"""Le modèle de Perrine : combien d'heures avant la livraison ?"""
+
+VERSION = "delai-2.3"
+
+def prevoir(km, poids, express=False, charge=1.0):
+    heures = 7 + 0.16 * km + 0.4 * poids + 9 * (charge - 1)
+    if express:
+        heures -= 4
+    return round(max(2.0, heures), 1)
+%prepare
+import random, datetime, csv, json, math
+h = random.Random(12)
+villes = [l.split(";") for l in open("communes.csv", encoding="utf-8").read().split("\\n")[1:] if l]
+poidsv = [6, 9, 14, 8, 26, 3, 3, 4, 4, 5, 5, 4, 5, 4]
+j0 = datetime.date(2025, 12, 1)
+def charge(d):
+    c = {12: 1.0, 11: 1.15}.get(d.month, .8)
+    if d.month == 12: c = 1.0 + 1.3 * math.exp(-((d.day - 17) / 6) ** 2)
+    return c * {5: .55, 6: 0}.get(d.weekday(), 1)
+n = 0
+with open("colis.csv", "w", encoding="utf-8") as f:
+    f.write("numero;date;heure;commune;km;poids;type;delai;retard\\n")
+    for k in range(365):
+        d = j0 + datetime.timedelta(days=k); c = charge(d)
+        for _ in range(int(round(38 * c + h.gauss(0, 2.5) * (c > 0)))):
+            n += 1; v = h.choices(villes, poidsv)[0]
+            p = round(min(30, h.lognormvariate(.7, .8)), 1); e = h.random() < .18
+            t = max(1.5, 7 + .16 * int(v[1]) + .4 * p - 4 * e + 9 * (c - .8) + h.gauss(0, 2.2))
+            f.write(f"CP{n:05d};{d};{h.randint(7, 17):02d}:{h.randint(0, 59):02d};{v[0]};{v[1]};{p};{'express' if e else 'normal'};{t:.1f};{int(t > (12 if e else 24))}\\n")
+%fin
+
+## La partie visible
+
+Le modèle, c’est quelques lignes de code et un fichier. Autour de lui, il faut tout le reste.
+
+| Il faut aussi… | Question |
+| Des données fraîches | D’où vient la charge du jour ? |
+| Une porte d’entrée | Comment l’interroge-t-on ? |
+| Une décision | Que fait-on de la réponse ? |
+| Un filet | Et s’il se tait ? |
+| Une surveillance | Comment sait-on qu’il se trompe ? |
+| Une personne | Qui s’en occupe en août ? |
+
+Une étude célèbre de Google, en 2015, le montrait déjà avec un dessin : le modèle est un tout petit carré au milieu d’une grande machine. Onze ans plus tard, le carré n’a pas beaucoup grossi.
+
+= Mise en service : Passage d’un modèle qui marche une fois à un service qui répond tous les jours.
+= Inférence : Utilisation d’un modèle déjà entraîné pour obtenir une réponse.
+
+## Partir de la décision
+
+On ne demande pas « que peut prédire le modèle ? ». On demande « **qui va faire quoi de différent ?** ».
+
+| Décision | Il faut la réponse… | Une erreur coûte |
+| Écrire un délai sur la page du client | En moins d’une seconde | Une réclamation |
+| Choisir le nombre de camionnettes | La veille au soir | Une camionnette vide, ou des colis au sol |
+| Dédommager un client | Sous deux jours | De l’argent, et une injustice |
+
+Un même modèle, trois services très différents. Le premier doit être rapide. Le deuxième peut prendre une heure. Le troisième demande un humain.
+
+## L’erreur a deux côtés
+
+Annoncer 14 heures et livrer en 16 fâche le client. Annoncer 18 et livrer en 16 le rend content. Les deux erreurs valent deux heures. Elles ne coûtent pas pareil.
+
+\`\`\`python
+import pandas as pd
+from modele import prevoir
+
+c = pd.read_csv("colis.csv", sep=";").query("type == 'normal'")
+c["prevu"] = [prevoir(k, p) for k, p in zip(c["km"], c["poids"])]
+
+print("marge  tenus  attente annoncée")
+for marge in (0, 2, 4, 6):
+    tenus = (c["delai"] <= c["prevu"] + marge).mean()
+    print(f"{marge:3} h  {tenus:5.0%}  {(c['prevu'] + marge).mean():5.1f} h")
+\`\`\`
+
+\`\`\`resultat
+marge  tenus  attente annoncée
+  0 h    45%   12.2 h
+  2 h    70%   14.2 h
+  4 h    86%   16.2 h
+  6 h    92%   18.2 h
+\`\`\`
+
+Sans marge, le modèle est « juste en moyenne », et l’on ment à une grande partie des clients. Combien de marge faut-il ? Ce n’est pas une question de science. C’est une question pour Gervaise : préfère-t-elle une promesse courte, ou une promesse tenue ?
+
+## Et s’il se tait ?
+
+Un service qui dépend d’un modèle doit survivre sans lui. On prévoit une **réponse de secours**, simple et prudente.
+
+\`\`\`python
+SECOURS = c.groupby("commune")["delai"].quantile(.9).round().to_dict()
+
+def delai_annonce(commune, km, poids, modele=prevoir):
+    try:
+        h = modele(km, poids)
+        if not 1 <= h <= 48:
+            raise ValueError("réponse absurde")
+        return h + 4, "modèle"
+    except Exception:
+        return SECOURS.get(commune, 24), "secours"
+
+def en_panne(km, poids): raise TimeoutError
+def fou(km, poids): return 1127.0
+
+print(delai_annonce("Dudelange", 7, 2))
+print(delai_annonce("Wiltz", 68, 2, en_panne))
+print(delai_annonce("Wiltz", 68, 2, fou))
+\`\`\`
+
+\`\`\`resultat
+(12.9, 'modèle')
+(25.0, 'secours')
+(25.0, 'secours')
+\`\`\`
+
+Le client ne voit jamais d’erreur. Il voit un délai prudent. Et l’on compte les réponses de secours : si leur part monte, quelqu’un doit regarder.
+
+!attention Une réponse de secours silencieuse est un piège. Un site a fonctionné sept mois en secours sans que personne le remarque. Tout allait bien, sauf que le modèle ne servait plus à rien. On affiche la part de secours sur le tableau, avec une alerte.
+
+## La fiche du service
+
+Avant d’écrire du code, une page suffit.
+
+\`\`\`yaml
+titre Fiche du service « délai »
+decision: "Afficher un délai promis sur la page de suivi"
+pour_qui: "Les clients, environ 10 000 consultations par jour"
+reponse_en: "moins de 300 ms, 95 fois sur 100"
+juste_si: "promesse tenue au moins 9 fois sur 10"
+si_panne: "délai prudent par commune"
+donnees_personnelles: "aucune : commune, distance, poids, type"
+responsable: Perrine
+second: Lucien
+arret_si: "moins de 80 % de promesses tenues pendant 3 jours"
+\`\`\`
+
+La dernière ligne est rare et précieuse. Écrire **quand on arrêtera** évite des années d’un service inutile que personne n’ose éteindre.
+
+? Le modèle a une erreur moyenne de 2,8 heures. Peut-on afficher son résultat tel quel ?
+~ Oui, 2,8 est une bonne erreur
++ Non, car près de la moitié des promesses seraient dépassées
+~ Oui, si le client est patient
+~ Non, il faut une erreur de zéro
+> Une prévision « juste en moyenne » est dépassée très souvent. Une promesse demande une marge, choisie selon le coût de chaque erreur.
+
+?! Un retard promis fâche un client et coûte en moyenne 6 euros. Chaque heure de marge fait perdre 0,20 euro de ventes par colis, car les clients partent ailleurs. Quelle marge choisir ?
+> \`\`\`python
+> for marge in range(0, 11, 2):
+>     rate = (c["delai"] > c["prevu"] + marge).mean()
+>     print(f"{marge:2} h : {6 * rate:.2f} + {.2 * marge:.2f}"
+>           f" = {6 * rate + .2 * marge:.2f} euro par colis")
+> \`\`\`
+> \`\`\`resultat
+>  0 h : 3.31 + 0.00 = 3.31 euro par colis
+>  2 h : 1.79 + 0.40 = 2.19 euro par colis
+>  4 h : 0.86 + 0.80 = 1.66 euro par colis
+>  6 h : 0.48 + 1.20 = 1.68 euro par colis
+>  8 h : 0.32 + 1.60 = 1.92 euro par colis
+> 10 h : 0.26 + 2.00 = 2.26 euro par colis
+> \`\`\`
+> Le minimum donne la marge. Si les 6 euros deviennent 2, la meilleure marge diminue. C’est pourquoi la conversation avec Gervaise vaut plus qu’un nouveau modèle.
+
+!scene « Alors, le client clique où ? » répète Gervaise. Perrine montre la page de suivi. Un seul chiffre, gros, au milieu. « Il ne clique pas. Il lit. » Gervaise hoche la tête. C’est, chez elle, une ovation.
+
+!retenir Un modèle n’est qu’un petit morceau du service. On part de la décision et du coût de chaque erreur, on ajoute une marge choisie par le métier, une réponse de secours visible, et une fiche d’une page. Elle dit aussi quand on arrêtera.
+
+# Quatre façons de répondre | 4
+
+« Combien de fois par jour faut-il interroger le modèle ? » Gervaise dit une fois. Perrine dit à chaque visite. Omer dit jamais, il sait. Ils ont tous les trois raison, pour trois services différents.
+
+## Le lot, le direct, le flux, l’embarqué
+
+| Façon | Quand calcule-t-on ? | Exemple au Pigeonnier |
+| Par lot | À l’avance, pour tout le monde | Les camionnettes de demain |
+| En direct | À la demande, on attend la réponse | Le délai affiché au client |
+| En flux | À chaque événement, sans que personne attende | Alerte « colis oublié » |
+| Embarqué | Dans l’appareil, sans réseau | Lire une étiquette au fond d’une cave |
+
+= Prévision par lot : Calcul de toutes les réponses à l’avance, rangées dans une table.
+= Prévision en direct : Calcul de la réponse au moment où quelqu’un la demande.
+
+## Le lot, ce grand oublié
+
+Le lot est la façon la plus simple, la moins chère et la plus solide. On calcule tout la nuit, on range les réponses dans une table, et le jour, on **lit**.
+
+\`\`\`python
+import csv, sqlite3
+from modele import prevoir, VERSION
+
+b = sqlite3.connect(":memory:")
+b.execute("CREATE TABLE previsions (commune, tranche, express, heures REAL,"
+          " version, PRIMARY KEY (commune, tranche, express))")
+TRANCHES = {"léger": 1, "moyen": 5, "lourd": 18}
+for l in csv.DictReader(open("communes.csv", encoding="utf-8"),
+                        delimiter=";"):
+    for nom, poids in TRANCHES.items():
+        for e in (0, 1):
+            b.execute("INSERT INTO previsions VALUES (?,?,?,?,?)",
+                      (l["commune"], nom, e,
+                       prevoir(int(l["km"]), poids, bool(e)), VERSION))
+
+def lire(commune, poids, express=0):
+    tranche = "léger" if poids < 3 else "moyen" if poids < 10 else "lourd"
+    return b.execute("SELECT heures, version FROM previsions WHERE "
+                     "commune=? AND tranche=? AND express=?",
+                     (commune, tranche, express)).fetchone()
+
+print("réponses préparées :",
+      b.execute("SELECT COUNT(*) FROM previsions").fetchone()[0])
+print("Wiltz, 2 kg :", lire("Wiltz", 2), "| calcul exact :", prevoir(68, 2))
+\`\`\`
+
+\`\`\`resultat
+réponses préparées : 84
+Wiltz, 2 kg : (18.3, 'delai-2.3') | calcul exact : 18.7
+\`\`\`
+
+Quatre-vingt-quatre réponses couvrent tous les cas, avec une petite approximation. Pas de service à garder allumé, pas d’attente. Si la nuit échoue, on garde les réponses d’hier.
+
+La limite apparaît quand la réponse dépend de quelque chose qui **change dans la journée**, ou quand les cas possibles sont trop nombreux.
+
+## Choisir
+
+\`\`\`python
+def conseiller(change_dans_la_journee, cas_possibles, on_attend, reseau):
+    if not reseau:
+        return "embarqué"
+    if not change_dans_la_journee and cas_possibles < 10_000_000:
+        return "par lot"
+    return "en direct" if on_attend else "en flux"
+
+besoins = {
+    "camionnettes de demain": (False, 14, False, True),
+    "délai avec la charge du moment": (True, 10**9, True, True),
+    "colis oublié au quai": (True, 10**9, False, True),
+    "lire une étiquette en cave": (True, 10**9, True, False),
+}
+for nom, r in besoins.items():
+    print(f"{nom:32} {conseiller(*r)}")
+\`\`\`
+
+\`\`\`resultat
+camionnettes de demain           par lot
+délai avec la charge du moment   en direct
+colis oublié au quai             en flux
+lire une étiquette en cave       embarqué
+\`\`\`
+
+On peut aussi **mélanger**. Une partie coûteuse est calculée la nuit : les habitudes de chaque commune. Une petite partie est ajoutée en direct : la charge du moment. C’est souvent le meilleur équilibre.
+
+## L’embarqué
+
+Le modèle vit dans le téléphone, le scanner ou la camionnette. Il répond sans réseau, sans délai, et les données ne sortent pas. En échange, il doit être petit, et le mettre à jour prend des semaines : il y a toujours un téléphone au fond d’un tiroir.
+
+| Critère | Lot | Direct | Flux | Embarqué |
+| Fraîcheur | Hier | Maintenant | Maintenant | Maintenant |
+| Coût | Faible | Moyen à fort | Moyen à fort | Dans l’appareil |
+| Panne | Invisible | Immédiate | Retard | Aucune dépendance |
+| Mise à jour | Une nuit | Une livraison | Une livraison | Des semaines |
+
+!attention « En direct » n’est pas un compliment. C’est une contrainte : quelqu’un attend, à chaque instant, jour et nuit. Si un lot suffit, choisissez-le sans complexe. On peut toujours passer du lot au direct. Le chemin inverse blesse les amours-propres.
+
+? Une compagnie veut envoyer chaque lundi une offre à 300 000 clients, choisie par un modèle. Quelle façon ?
++ Par lot, dans la nuit de dimanche
+~ En direct, au moment de l’envoi
+~ En flux
+~ Dans le téléphone des clients
+> Personne n’attend, et rien ne change d’une minute à l’autre. Le lot est plus simple et moins cher.
+
+?! Le service en direct demande deux copies allumées toute l’année, à 45 euros par mois chacune. Le lot demande dix minutes par nuit d’une machine à 0,40 euro l’heure. Comparez sur un an, et dites ce que le chiffre ne montre pas.
+> Direct : 2 × 45 × 12 = 1 080 euros. Lot : 365 × 10/60 × 0,40 = environ 24 euros.
+> Le chiffre ne montre pas le temps humain. Le service en direct demande une surveillance, une astreinte, des mises à jour. C’est sans doute quelques milliers d’euros de plus. Il ne montre pas non plus ce que gagne le client avec un délai qui tient compte de la charge du moment. C’est à cela qu’il faut comparer le surcoût.
+
+!scene On choisit : le lot pour les camionnettes, le direct pour la page du client. Et pour Omer ? « Moi, je suis embarqué », dit-il en montrant son front. Aucune panne en trente ans. Les mises à jour, en effet, prennent des semaines.
+
+!retenir On calcule par lot quand rien ne change dans la journée, en direct quand quelqu’un attend, en flux quand un événement déclenche une action, dans l’appareil quand il n’y a pas de réseau. Le lot est le plus simple : on commence par lui. On peut préparer le gros la nuit et ajouter le détail en direct.
+
+# Une porte pour le modèle | 4
+
+Le site du Pigeonnier est écrit dans un langage. Le modèle dans un autre. Ils ne se comprennent pas. « Comme mon oncle Ferdinand et sa belle-mère », dit Omer. On leur installe un passe-plat : une fenêtre, un format fixe, et chacun reste dans sa cuisine.
+
+## Une API
+
+Une **API** est cette fenêtre. On envoie une demande à une adresse, dans un format convenu. On reçoit une réponse, avec un **code**.
+
+| Code | Sens | Qui doit agir ? |
+| 200 | Voici la réponse | Personne |
+| 400 ou 422 | Votre demande est mal faite | Celui qui demande |
+| 401, 403 | Je ne vous connais pas, ou vous n’avez pas le droit | Celui qui demande |
+| 404 | Cela n’existe pas | Celui qui demande |
+| 429 | Vous demandez trop | Attendre, puis réessayer |
+| 500 | J’ai planté | Celui qui répond |
+| 503 | Je suis débordé ou fermé | Attendre, puis réessayer |
+
+La frontière entre 4 et 5 est essentielle. Une erreur en 4 est la faute du demandeur : réessayer ne sert à rien. Une erreur en 5 est la vôtre : votre téléphone sonne.
+
+= API : Fenêtre par laquelle un programme en interroge un autre, avec des adresses et un format convenus.
+= Point d’accès : Une adresse précise d’une API, avec ce qu’elle attend et ce qu’elle rend.
+
+## La construire
+
+Dans la vraie vie, on utilise une bibliothèque comme **FastAPI**. Voici l’essentiel.
+
+\`\`\`python
+# À LIRE
+from fastapi import FastAPI
+from pydantic import BaseModel, Field
+from modele import prevoir, VERSION
+
+app = FastAPI(title="Délai des colis", version="2.3.0")
+
+class Demande(BaseModel):
+    km: int = Field(ge=0, le=90)
+    poids: float = Field(gt=0, le=30)
+    express: bool = False
+
+class Reponse(BaseModel):
+    heures: float
+    version: str
+
+@app.post("/v1/delai")
+def delai(d: Demande) -> Reponse:
+    return Reponse(heures=prevoir(d.km, d.poids, d.express),
+                   version=VERSION)
+\`\`\`
+
+Les limites sont écrites dans la description. La bibliothèque refuse seule une mauvaise demande, et fabrique une documentation que l’on peut essayer dans le navigateur.
+
+Pour comprendre ce qui se passe dessous, construisons la même fenêtre avec Python seul.
+
+\`\`\`python
+import json, io
+from wsgiref.util import setup_testing_defaults
+from modele import prevoir, VERSION
+
+def api(env, repondre):
+    def rendre(code, corps):
+        repondre(code, [("Content-Type", "application/json")])
+        return [json.dumps(corps, ensure_ascii=False).encode()]
+    if env["PATH_INFO"] == "/sante":
+        return rendre("200 OK", {"etat": "prêt", "version": VERSION})
+    if env["PATH_INFO"] != "/v1/delai":
+        return rendre("404 Not Found", {"erreur": "adresse inconnue"})
+    try:
+        n = int(env.get("CONTENT_LENGTH") or 0)
+        d = json.loads(env["wsgi.input"].read(n))
+        h = prevoir(int(d["km"]), float(d["poids"]), bool(d.get("express")))
+    except (ValueError, KeyError, TypeError) as e:
+        return rendre("422 Unprocessable Content",
+                      {"erreur": f"{type(e).__name__} : {e}"[:38]})
+    return rendre("200 OK", {"heures": h, "version": VERSION})
+
+def appeler(chemin, corps=None):
+    env = {"PATH_INFO": chemin}
+    b = json.dumps(corps).encode() if corps is not None else b""
+    env["wsgi.input"], env["CONTENT_LENGTH"] = io.BytesIO(b), str(len(b))
+    setup_testing_defaults(env)
+    code = []
+    r = b"".join(api(env, lambda c, h: code.append(c)))
+    print(code[0][:3], r.decode())
+
+appeler("/v1/delai", {"km": 68, "poids": 2})
+appeler("/v1/delai", {"poids": 2})
+appeler("/v1/delai", {"km": "loin", "poids": 2})
+appeler("/v2/delai", {})
+appeler("/sante")
+\`\`\`
+
+\`\`\`resultat
+200 {"heures": 18.7, "version": "delai-2.3"}
+422 {"erreur": "KeyError : 'km'"}
+422 {"erreur": "ValueError : invalid literal for int()"}
+404 {"erreur": "adresse inconnue"}
+200 {"etat": "prêt", "version": "delai-2.3"}
+\`\`\`
+
+## Les bonnes manières d’une fenêtre
+
+1. **Un numéro dans l’adresse** : \`/v1/\`. Le jour où le format change, on ouvre \`/v2/\` et l’on garde l’ancienne quelques mois.
+2. **La version du modèle dans la réponse.** Sans elle, on ne saura jamais qui a répondu quoi.
+3. **Une page de santé.** Le répartiteur la consulte.
+4. **Un numéro de demande.** Le client le cite, on le retrouve dans le journal.
+5. **Des messages d’erreur utiles** : « km doit être entre 0 et 90 », et non « erreur 12 ».
+
+## Vivant ou prêt ?
+
+On distingue deux questions de santé. « Es-tu **vivant** ? » Sinon, on te redémarre. « Es-tu **prêt** ? » Sinon, on ne t’envoie personne, mais on ne te touche pas. Un service qui charge un gros modèle pendant une minute est vivant, pas encore prêt. Si l’on confond, on le redémarre toutes les trente secondes, et il ne sera jamais prêt.
+
+!attention Un message d’erreur détaillé aide vos collègues, et aussi les curieux. On ne renvoie jamais un chemin de fichier, une requête SQL ou une trace complète au dehors. On garde le détail dans le journal, et l’on donne au client un numéro à citer.
+
+? Le site envoie un poids de moins 3 kilos. Quel code l’API doit-elle rendre ?
+~ 200, avec un délai négatif
++ 422, la demande est mal faite
+~ 500, le modèle a planté
+~ 404, le colis n’existe pas
+> C’est la faute du demandeur, et réessayer ne changera rien. Le message doit dire quelle valeur est attendue.
+
+?! Dans notre fenêtre, que se passe-t-il avec \`{"km": 68, "poids": -3}\` ? Essayez, puis corrigez.
+> \`\`\`python
+> appeler("/v1/delai", {"km": 68, "poids": -3})
+> ancien = prevoir
+> def prevoir(km, poids, express=False):
+>     if not 0 < poids <= 30: raise ValueError("poids entre 0 et 30")
+>     if not 0 <= km <= 90: raise ValueError("km entre 0 et 90")
+>     return ancien(km, poids, express)
+> appeler("/v1/delai", {"km": 68, "poids": -3})
+> \`\`\`
+> \`\`\`resultat
+> 200 {"heures": 16.7, "version": "delai-2.3"}
+> 422 {"erreur": "ValueError : poids entre 0 et 30"}
+> \`\`\`
+> La première réponse est la pire de toutes : un code 200 et un chiffre plausible, calculé sur une absurdité. Un modèle ne dit jamais « je ne comprends pas ». C’est à la porte de le dire.
+
+!scene Le site demande, le modèle répond, le passe-plat glisse. Ils ne se sont jamais rencontrés. « C’est exactement ce qu’il faudrait à Ferdinand », soupire Omer.
+
+!retenir Une API est une fenêtre avec un format fixe et des codes. Les codes en 4 accusent la demande, les codes en 5 accusent le service. On numérote l’adresse, on rend la version du modèle, on offre une page de santé, et l’on distingue vivant et prêt. La porte refuse ce que le modèle avalerait sans broncher.
+
+# Le videur à l’entrée | 4
+
+Une demande arrive un matin : commune « Wiltz », poids 2 000, express « peut-être ». Le modèle répond sans hésiter : 818 heures. Trente-quatre jours. Quelqu’un avait tapé des grammes. Le modèle, lui, n’a pas d’instinct. Il lui faut un videur.
+
+## Trois questions à l’entrée
+
+1. **La forme** : est-ce un nombre, un texte, un oui ou un non ?
+2. **Les bornes** : est-ce possible dans la vie ?
+3. **Le connu** : le modèle a-t-il déjà vu quelque chose de semblable ?
+
+La troisième est propre à l’IA. Un colis de 28 kilos pour 80 kilomètres est possible, mais si le modèle n’en a jamais vu, il invente avec assurance.
+
+\`\`\`python
+from modele import prevoir
+import pandas as pd
+
+c = pd.read_csv("colis.csv", sep=";")
+CONNU = {"km": (c["km"].min(), c["km"].max()),
+         "poids": (c["poids"].quantile(.001), c["poids"].quantile(.999))}
+
+def controler(d):
+    e, avis = [], []
+    p, km = d.get("poids"), d.get("km")
+    if not isinstance(p, (int, float)) or isinstance(p, bool):
+        e.append("poids : un nombre est attendu")
+    elif not 0 < p <= 30:
+        aide = " (des grammes ?)" if 30 < p <= 30_000 else ""
+        e.append(f"poids : entre 0 et 30 kg{aide}")
+    if not isinstance(km, int) or not 0 <= km <= 90:
+        e.append("km : un entier entre 0 et 90")
+    if d.get("express", False) not in (True, False):
+        e.append("express : vrai ou faux")
+    if not e:
+        for k, (a, b) in CONNU.items():
+            if not a <= d[k] <= b:
+                avis.append(f"{k} rarement vu")
+    return e, avis
+
+for d in ({"km": 68, "poids": 2}, {"km": 68, "poids": 2000},
+          {"km": 68, "poids": 2, "express": "peut-être"},
+          {"km": 88, "poids": 29}):
+    e, avis = controler(d)
+    print("refusé " if e else "accepté", *(e or avis or ["sans remarque"]),
+          sep=" | ")
+\`\`\`
+
+\`\`\`resultat
+accepté | sans remarque
+refusé  | poids : entre 0 et 30 kg (des grammes ?)
+refusé  | express : vrai ou faux
+accepté | km rarement vu | poids rarement vu
+\`\`\`
+
+Regardez le deuxième message : « des grammes ? ». Il transforme un refus en aide. Celui qui a écrit la demande corrige en dix secondes.
+
+= Hors domaine : Demande très différente de tout ce que le modèle a vu pendant son apprentissage.
+
+## Refuser, corriger ou accepter avec réserve ?
+
+| Cas | Réponse | Raison |
+| Un poids en texte « 2,5 » | Corriger si c’est sans ambiguïté | La virgule est claire |
+| Un poids de 2 000 | Refuser et suggérer | Deviner serait dangereux |
+| Une commune inconnue | Refuser, ou répondre en secours | Le modèle ne la connaît pas |
+| Un poids rare | Accepter, avec une réserve | Possible, mais peu sûr |
+
+Deviner une unité est tentant. Un jour, un colis pèsera vraiment 25 kilos et l’on aura lu 25 grammes. On demande, on ne devine pas.
+
+## La méfiance
+
+Toutes les demandes ne viennent pas d’amis.
+
+- **La taille.** On limite la taille d’une demande avant de la lire. Un gigaoctet de texte bloque un service naïf.
+- **Le nombre.** On limite les demandes par client et par minute.
+- **Le contenu.** Un texte reçu n’est jamais exécuté, ni collé dans une requête SQL.
+- **Les fichiers de modèle.** Le format \`pickle\` peut contenir du code. Ouvrir un modèle inconnu, c’est exécuter un programme inconnu.
+
+Ce dernier point surprend. Démonstration inoffensive.
+
+\`\`\`python
+import pickle
+
+class Cadeau:
+    def __reduce__(self):
+        return (print, ("  je suis du code, et je viens de tourner",))
+
+fichier = pickle.dumps(Cadeau())
+print("on ouvre un « modèle » reçu par courriel :")
+objet = pickle.loads(fichier)
+print("objet obtenu :", objet)
+\`\`\`
+
+\`\`\`resultat
+on ouvre un « modèle » reçu par courriel :
+  je suis du code, et je viens de tourner
+objet obtenu : None
+\`\`\`
+
+Le simple fait d’**ouvrir** le fichier a lancé du code. Ici, un message. Ailleurs, un voleur. On n’ouvre que ses propres fichiers, avec une empreinte vérifiée, ou l’on utilise un format sans code, comme ONNX ou safetensors.
+
+## Compter les demandes
+
+La limite la plus courante est le **seau à jetons**. Le seau se remplit doucement. Chaque demande prend un jeton. Seau vide : on répond 429.
+
+\`\`\`python
+class Seau:
+    def __init__(self, taille, par_seconde):
+        self.t, self.r, self.n, self.vu = taille, par_seconde, taille, 0.0
+    def passer(self, maintenant):
+        self.n = min(self.t, self.n + (maintenant - self.vu) * self.r)
+        self.vu = maintenant
+        if self.n < 1:
+            return False
+        self.n -= 1
+        return True
+
+s = Seau(taille=5, par_seconde=1)
+rafale = [s.passer(0.1 * i) for i in range(20)]
+print("20 demandes en 2 secondes :", sum(rafale), "acceptées")
+print("après 5 secondes de repos :", s.passer(7.0))
+\`\`\`
+
+\`\`\`resultat
+20 demandes en 2 secondes : 6 acceptées
+après 5 secondes de repos : True
+\`\`\`
+
+Le seau accepte une petite rafale, puis calme le jeu. C’est plus doux qu’une limite stricte par seconde.
+
+!attention Un modèle peut fuir par ses réponses. Quelqu’un qui pose des millions de questions bien choisies peut le copier, ou deviner si une personne faisait partie des données d’apprentissage. Limiter le nombre de demandes et arrondir les réponses rend ces attaques beaucoup plus coûteuses.
+
+? Une demande arrive avec un poids de 2 000. Que fait le videur ?
+~ Il divise par mille
+~ Il laisse passer
++ Il refuse, et demande si ce sont des grammes
+~ Il répond 500
+> On ne devine pas une unité. On aide celui qui demande à corriger.
+
+?! Le site envoie parfois « 2,5 » ou « 2.5 kg » comme poids. Écrivez une fonction qui accepte ces formes sans ambiguïté et refuse le reste.
+> \`\`\`python
+> import re
+> def poids(x):
+>     m = re.fullmatch(r"\\s*(\\d{1,2}(?:[.,]\\d{1,3})?)\\s*(kg)?\\s*", str(x))
+>     v = float(m[1].replace(",", ".")) if m else None
+>     return v if v is not None and 0 < v <= 30 else None
+>
+> for x in ("2,5", "2.5 kg", 3, "2 000", "2500 g", "1.250,5", ""):
+>     print(f"{x!r:10} {poids(x)}")
+> \`\`\`
+> \`\`\`resultat
+> '2,5'      2.5
+> '2.5 kg'   2.5
+> 3          3.0
+> '2 000'    None
+> '2500 g'   None
+> '1.250,5'  None
+> ''         None
+> \`\`\`
+> « 2500 g » est refusé. On pourrait accepter les grammes quand l’unité est écrite : il n’y a plus d’ambiguïté. Sans unité, jamais.
+
+!scene Omer veut essayer le videur. Il tape : poids, un âne. « Un nombre est attendu. » Il tape 200. « Des grammes ? » Il réfléchit. « Il est poli, votre videur. Le mien, au bal de Bettembourg, il posait moins de questions. »
+
+!retenir On vérifie la forme, les bornes, puis si le modèle a déjà vu un cas semblable. On refuse avec un message qui aide, on ne devine jamais une unité. On limite la taille et le nombre des demandes. Et l’on n’ouvre jamais un fichier de modèle inconnu : il peut contenir un programme.
+
+# Le client du fond de la salle | 4
+
+« En moyenne, on répond en 90 millisecondes », annonce fièrement Lucien. « Moi, j’attends trois secondes », dit Mme Reding. Lucien vérifie. Les deux disent vrai. La moyenne ne connaît pas Mme Reding.
+
+## Pourquoi la moyenne ment
+
+\`\`\`python
+import random, statistics as st
+
+h = random.Random(10)
+def reponse():
+    x = h.lognormvariate(3.9, .35)               # le cas courant
+    return x + (h.uniform(900, 3200) if h.random() < .02 else 0)
+
+t = sorted(reponse() for _ in range(20_000))
+def centile(p): return t[int(p / 100 * len(t))]
+print("moyenne :", round(st.mean(t)), "ms")
+for p in (50, 95, 99, 99.9):
+    print(f"p{p:<5} : {centile(p):6.0f} ms")
+\`\`\`
+
+\`\`\`resultat
+moyenne : 93 ms
+p50    :     50 ms
+p95    :     94 ms
+p99    :   2043 ms
+p99.9  :   3111 ms
+\`\`\`
+
+Le **p50** est la médiane : la moitié des gens attend moins. Le **p95** laisse 5 % de gens derrière lui. Le **p99** montre le fond de la salle : une personne sur cent attend plus longtemps encore.
+
+= Latence : Temps entre une demande et sa réponse, vu par celui qui demande.
+= p99 : Durée que 99 demandes sur 100 ne dépassent pas. Le pire centième attend davantage.
+
+\`\`\`python
+import matplotlib.pyplot as plt
+
+fig, ax = plt.subplots(figsize=(8, 3.6))
+ax.hist([x for x in t if x < 400], bins=60, color="#9ccbe8")
+for p, c in ((50, "#0b6aa2"), (95, "#e30613")):
+    ax.axvline(centile(p), color=c, lw=2)
+    ax.text(centile(p) + 4, ax.get_ylim()[1] * .86, f"p{p}", color=c)
+ax.annotate("les 2 % oubliés\\nsont là-bas, à droite", xy=(395, 60),
+            xytext=(255, 520), arrowprops={"arrowstyle": "->"})
+ax.set_xlabel("millisecondes"); ax.set_ylabel("demandes")
+\`\`\`
+
+\`\`\`figure
+ia7/fond_de_salle
+La plupart des réponses sont rapides. Celles qui fâchent sont hors du dessin.
+\`\`\`
+
+## Une page, dix appels
+
+Une page de suivi interroge dix services. Elle s’affiche quand **le dernier** a répondu. Si chacun est lent une fois sur cent, combien de pages sont lentes ?
+
+\`\`\`python
+for n in (1, 5, 10, 50):
+    print(f"{n:2} appels : {1 - .99 ** n:.0%} des pages touchées")
+\`\`\`
+
+\`\`\`resultat
+ 1 appels : 1% des pages touchées
+ 5 appels : 5% des pages touchées
+10 appels : 10% des pages touchées
+50 appels : 39% des pages touchées
+\`\`\`
+
+Le cas « rare » d’un service devient le cas ordinaire de la page. C’est pour cela que les ingénieurs parlent tant du p99.
+
+## Où passe le temps ?
+
+| Étape | Durée ordinaire |
+| Aller et retour du réseau, au Luxembourg | 5 à 20 ms |
+| Vérifier la demande | Moins de 1 ms |
+| Chercher la charge du jour dans la base | 2 à 30 ms |
+| Petit modèle | 1 à 10 ms |
+| Grand modèle de langage | De 0,3 s à plusieurs secondes |
+| Écrire le journal | 1 à 5 ms, mieux vaut le faire après |
+
+Presque toujours, le modèle n’est pas le coupable. C’est une recherche dans la base, sans index, faite trois fois.
+
+## Le budget de temps
+
+On décide d’un total, puis on le partage. Et l’on impose une **limite** à chaque appel.
+
+\`\`\`python
+budget = {"réseau": 30, "contrôle": 2, "charge du jour": 60,
+          "modèle": 20, "marge": 88}
+total = sum(budget.values())
+print("total promis :", total, "ms")
+
+def repondre(charge_ms):
+    if charge_ms > budget["charge du jour"]:
+        return budget["charge du jour"] + 52, "charge habituelle"
+    return charge_ms + 52, "charge réelle"
+
+for ms in (12, 45, 2400):
+    print(f"base en {ms:4} ms : réponse en %d ms avec la %s" % repondre(ms))
+\`\`\`
+
+\`\`\`resultat
+total promis : 200 ms
+base en   12 ms : réponse en 64 ms avec la charge réelle
+base en   45 ms : réponse en 97 ms avec la charge réelle
+base en 2400 ms : réponse en 112 ms avec la charge habituelle
+\`\`\`
+
+Quand la base est lente, on ne l’attend pas deux secondes. On prend la charge **habituelle** d’un tel jour et l’on répond à temps. Une réponse un peu moins fine, tout de suite, vaut mieux qu’une réponse parfaite que personne n’a attendue.
+
+## Accélérer, dans l’ordre
+
+1. **Mesurer** chaque étape. Ne rien deviner.
+2. **Supprimer** les appels inutiles, regrouper ceux qui se répètent.
+3. **Faire en parallèle** ceux qui sont indépendants.
+4. **Garder** les réponses fréquentes : c’est le chapitre du cache.
+5. **Rapprocher** : même région, connexions gardées ouvertes.
+6. En dernier, un modèle plus petit ou une machine plus grosse.
+
+!attention Un centile ne se moyenne pas. Le p99 de la journée n’est pas la moyenne des p99 de chaque heure. Et le p99 de trois serveurs n’est pas la moyenne des trois. Il faut les durées, ou un résumé fait pour cela, comme un histogramme.
+
+? Le p50 est de 40 ms et le p99 de 2 800 ms. Que peut-on dire ?
+~ Le service est rapide pour tout le monde
++ La plupart des réponses sont rapides, mais une sur cent dure presque trois secondes ou plus
+~ La moyenne est de 1 400 ms
+~ Le service est en panne
+> Avec 10 000 demandes par jour, cela fait cent personnes mécontentes. Chaque jour.
+
+?! Un appel est lent dans 2 % des cas. On ajoute une ruse : si la réponse n’est pas venue après 100 ms, on envoie la même demande à une seconde copie, et l’on prend la première réponse. Simulez l’effet sur le p99 et le nombre de demandes en plus.
+> \`\`\`python
+> g = random.Random(3)
+> def une():
+>     x = g.lognormvariate(3.9, .35)
+>     return x + (g.uniform(900, 3200) if g.random() < .02 else 0)
+> seul, double, plus = [], [], 0
+> for _ in range(20_000):
+>     a = une(); seul.append(a)
+>     if a > 100:
+>         plus += 1; a = min(a, 100 + une())
+>     double.append(a)
+> for nom, x in (("seul", seul), ("avec doublure", double)):
+>     print(f"{nom:14} p99 : {sorted(x)[19_800]:5.0f} ms")
+> print(f"demandes en plus : {plus / 20_000:.1%}")
+> \`\`\`
+> \`\`\`resultat
+> seul           p99 :  2156 ms
+> avec doublure  p99 :   151 ms
+> demandes en plus : 4.3%
+> \`\`\`
+> Quelques pour cent de travail en plus, et le fond de la salle est servi. Deux conditions : la demande doit être répétable sans danger, et l’on coupe la ruse quand tout le service est débordé, sinon elle aggrave la foule.
+
+!scene Lucien change son annonce : « 99 personnes sur 100 attendent moins de 200 millisecondes. » Mme Reding vérifie, chronomètre en main. « 180. » Elle est rassurée. Elle continue pourtant de chronométrer. On ne sait jamais.
+
+!retenir La moyenne cache les gens qui attendent. On regarde le p50, le p95 et le p99. Une page qui fait dix appels rend fréquent ce qui était rare. On partage un budget de temps, on limite chaque appel, et l’on prévoit une réponse moins fine mais à l’heure. Un centile ne se moyenne jamais.
+
+# La file à la boulangerie | 4
+
+Samedi matin, une vendeuse, une boulangerie. Un client par minute, chacun servi en 55 secondes. « Elle a le temps », pense-t-on. Pourtant la file sort sur le trottoir. Omer, qui y achète ses croissants, connaît la raison : « Il suffit d’une dame qui choisit un gâteau. »
+
+## Pourquoi une file se forme
+
+Les clients n’arrivent pas toutes les soixante secondes. Ils arrivent **au hasard** : trois d’un coup, puis personne. Et certains prennent plus de temps. Le temps perdu à vide ne se rattrape pas.
+
+\`\`\`python
+import random, heapq
+
+def file(par_min, service_min, vendeuses=1, n=120_000, g=None):
+    g = g or random.Random(1)
+    libres, t, attentes = [0.0] * vendeuses, 0.0, []
+    for _ in range(n):
+        t += g.expovariate(par_min)                 # prochaine arrivée
+        dispo = heapq.heappop(libres)
+        debut = max(t, dispo)
+        attentes.append(debut - t)
+        heapq.heappush(libres, debut + g.expovariate(1 / service_min))
+    attentes.sort()
+    return sum(attentes) / n, attentes[int(.95 * n)]
+
+print("occupation  attente moyenne   p95")
+for taux in (.5, .7, .8, .9, .95):
+    m, p = file(taux, 1)
+    print(f"{taux:8.0%}  {m:10.1f} min  {p:8.1f} min")
+\`\`\`
+
+\`\`\`resultat
+occupation  attente moyenne   p95
+     50%         1.0 min       4.6 min
+     70%         2.3 min       8.7 min
+     80%         4.1 min      13.9 min
+     90%         9.2 min      30.3 min
+     95%        24.6 min      91.8 min
+\`\`\`
+
+De 50 à 80 % d’occupation, l’attente quadruple. De 80 à 95 %, elle explose. Ce n’est pas un défaut de la vendeuse. C’est une loi, et elle s’applique aussi à votre API, à votre base et à votre réseau.
+
+= File d’attente : Suite de demandes qui patientent parce que tous les serveurs sont occupés.
+= Taux d’occupation : Part du temps pendant laquelle un serveur travaille.
+
+\`\`\`python
+import matplotlib.pyplot as plt
+
+x = [i / 100 for i in range(5, 97)]
+fig, ax = plt.subplots(figsize=(7.5, 3.6))
+ax.plot([100 * r for r in x], [r / (1 - r) for r in x],
+        color="#e30613", lw=2.5)
+ax.axvspan(0, 70, color="#9ccbe8", alpha=.35)
+ax.text(18, 14, "zone calme", color="#0b6aa2")
+ax.set_xlabel("occupation (%)")
+ax.set_ylabel("attente (en durées de service)")
+\`\`\`
+
+\`\`\`figure
+ia7/boulangerie
+Tant qu'il reste de la marge, on n'attend presque pas. Puis tout bascule.
+\`\`\`
+
+La formule de la courbe est simple. Pour un seul serveur, avec arrivées et durées au hasard, l’attente vaut la durée d’un service multipliée par **occupation ÷ (1 − occupation)**. À 90 %, on attend neuf services. À 95 %, dix-neuf. Notre simulation donne d’autres nombres tout au bord : près de la limite, le hasard fait énormément varier l’attente d’un essai à l’autre.
+
+C’est pourquoi l’on vise **60 à 70 %** d’occupation, et non 95 %. Les 30 % « perdus » achètent le calme.
+
+## Une file ou deux ?
+
+Deux vendeuses. Vaut-il mieux une seule file commune, ou une file chacune ?
+
+\`\`\`python
+g = random.Random(4)
+commune = file(1.6, 1, vendeuses=2, g=g)
+separee = file(0.8, 1, vendeuses=1, g=g)
+print(f"une file commune : {commune[0]:.1f} min, p95 {commune[1]:.1f}")
+print(f"deux files       : {separee[0]:.1f} min, p95 {separee[1]:.1f}")
+\`\`\`
+
+\`\`\`resultat
+une file commune : 1.6 min, p95 6.0
+deux files       : 4.1 min, p95 14.1
+\`\`\`
+
+Même travail, même nombre de vendeuses, et l’on attend deux fois moins avec une file commune. Dans deux files, une vendeuse peut être libre pendant que l’autre a cinq clients. Pensez-y la prochaine fois que vous choisirez une caisse.
+
+## La loi de Little
+
+Une égalité toute simple relie trois nombres : **personnes présentes = arrivées par minute × temps passé**.
+
+Si 120 demandes arrivent par seconde et que chacune dure 0,25 seconde, il y en a toujours environ 30 en cours. Il faut donc pouvoir en traiter au moins trente à la fois, et plutôt quarante-cinq.
+
+\`\`\`python
+def places(par_seconde, duree_s, occupation=.65):
+    en_cours = par_seconde * duree_s
+    return en_cours, en_cours / occupation
+
+for nom, r, d in (("petit modèle", 120, .02), ("base lente", 120, .25),
+                  ("modèle de langage", 4, 6)):
+    c, p = places(r, d)
+    print(f"{nom:18} {c:5.1f} en cours, prévoir {p:.0f} places")
+\`\`\`
+
+\`\`\`resultat
+petit modèle         2.4 en cours, prévoir 4 places
+base lente          30.0 en cours, prévoir 46 places
+modèle de langage   24.0 en cours, prévoir 37 places
+\`\`\`
+
+Quatre questions par seconde à un modèle de langage demandent plus de place que 120 petites prévisions. La **durée** compte autant que le nombre.
+
+## Dire non
+
+Quand la file s’allonge plus vite qu’elle ne se vide, attendre ne sert à rien. Les demandes au fond seront abandonnées avant d’être servies, et l’on aura travaillé pour rien. On met donc une **limite à la file**, et l’on répond 503 tout de suite aux suivants.
+
+Refuser vite une demande sur dix sauve les neuf autres. Les accepter toutes les perd toutes.
+
+!attention Les réessais aggravent la foule. Un service ralentit, chaque programme réessaie trois fois, et la charge triple au pire moment. On limite le nombre de réessais, on espace, et l’on ajoute un **disjoncteur** : après plusieurs échecs, on cesse d’appeler pendant trente secondes.
+
+? Un service est occupé à 90 %. On ajoute 5 % de demandes. Que se passe-t-il ?
+~ L’attente augmente de 5 %
++ L’attente double environ
+~ Rien, il restait 10 %
+~ Le service s’arrête
+> Près de la limite, la courbe est presque verticale. De 90 à 95 %, on passe de 9 à 19 durées de service.
+
+?! Le quai a un seul poste de pesée. Un colis arrive toutes les 40 secondes en moyenne et la pesée dure 30 secondes. Calculez l’attente, puis celle avec un poste deux fois plus rapide. Comparez avec deux postes ordinaires.
+> \`\`\`python
+> def un(par_min, s):
+>     r = par_min * s
+>     return s * r / (1 - r) * 60
+> print("un poste            :", round(un(1.5, .5)), "s d'attente")
+> print("un poste deux fois plus rapide :", round(un(1.5, .25)), "s")
+> print("deux postes ordinaires :",
+>       round(60 * file(1.5, .5, 2, g=random.Random(6))[0]), "s")
+> \`\`\`
+> \`\`\`resultat
+> un poste            : 90 s d'attente
+> un poste deux fois plus rapide : 9 s
+> deux postes ordinaires : 5 s
+> \`\`\`
+> Doubler la vitesse ne divise pas l’attente par deux : elle tombe de 90 à 9 secondes. Deux postes ordinaires font attendre encore moins avant d’être servi, mais la pesée elle-même reste de 30 secondes. Au total, le poste rapide fait gagner un peu plus de temps.
+
+!scene Omer explique tout cela à la boulangère. Elle ouvre une seule file et embauche son neveu Auguste le samedi. La file disparaît du trottoir. En remerciement, elle offre à Omer un croissant. Il en mange un, puis refuse le deuxième. « Taux d’occupation », dit-il en tapotant son ventre.
+
+!retenir Les demandes arrivent au hasard : une file se forme bien avant 100 %. On vise 60 à 70 % d’occupation, une file commune, et une limite au-delà de laquelle on refuse vite. Demandes en cours = arrivées × durée. Les réessais sans frein transforment une gêne en catastrophe.
+
+# Ne pas recalculer ce que l’on sait | 4
+
+« Quel est le délai pour Bettembourg ? » La question revient 1 400 fois par jour. La réponse est toujours la même. Le modèle la recalcule 1 400 fois, consciencieusement, comme un élève à qui l’on n’a jamais dit qu’il pouvait noter sur un papier.
+
+## Le cache
+
+Un **cache** garde une réponse déjà calculée pour la resservir. C’est la façon la moins chère d’aller vite.
+
+\`\`\`python
+import csv, random
+from collections import OrderedDict
+from modele import prevoir
+
+km = {l["commune"]: int(l["km"]) for l in
+      csv.DictReader(open("communes.csv", encoding="utf-8"), delimiter=";")}
+colis = list(csv.DictReader(open("colis.csv", encoding="utf-8"),
+                            delimiter=";"))
+
+class Cache:
+    def __init__(self, taille):
+        self.d, self.n, self.oui, self.non = OrderedDict(), taille, 0, 0
+    def lire(self, cle, calculer):
+        if cle in self.d:
+            self.oui += 1; self.d.move_to_end(cle)
+        else:
+            self.non += 1; self.d[cle] = calculer()
+            if len(self.d) > self.n: self.d.popitem(last=False)
+        return self.d[cle]
+    def taux(self): return self.oui / (self.oui + self.non)
+
+for nom, arrondi in (("poids exact", 1), ("poids au kilo", 0)):
+    k = Cache(200)
+    for c in colis:
+        cle = (c["commune"], round(float(c["poids"]), arrondi), c["type"])
+        k.lire(cle, lambda: prevoir(km[cle[0]], cle[1], cle[2] == "express"))
+    print(f"{nom:14} déjà connu : {k.taux():.0%}")
+\`\`\`
+
+\`\`\`resultat
+poids exact    déjà connu : 28%
+poids au kilo  déjà connu : 91%
+\`\`\`
+
+Le choix de la **clé** fait tout. Avec le poids au dixième, presque chaque demande est nouvelle. Au kilo, la plupart sont déjà connues, et la réponse change à peine.
+
+= Cache : Réserve de réponses déjà calculées, gardées pour aller plus vite.
+= Durée de vie : Temps pendant lequel une réponse gardée est encore acceptée.
+
+## Les deux problèmes difficiles
+
+On répète souvent qu’il existe deux choses difficiles en informatique : donner des noms, et savoir quand jeter une réponse gardée. Le second est le vrai sujet.
+
+| Façon de jeter | Principe | Risque |
+| Durée de vie | Après 10 minutes, on recalcule | Un peu de vieux |
+| À l’événement | Quand la charge change, on vide | En oublier un |
+| Version dans la clé | Nouveau modèle, nouvelles clés | Aucun, ou presque |
+
+Mettre la **version du modèle dans la clé** est une excellente habitude. Sans cela, après une livraison, vous servez pendant des heures les réponses de l’ancien modèle, en jurant que le nouveau est en place.
+
+\`\`\`python
+import time
+def cle(version, commune, poids, express, minute, duree=10):
+    return (version, commune, round(poids), express, minute // duree)
+
+print(cle("delai-2.3", "Wiltz", 2.2, False, 604))
+print("même tranche  :", cle("delai-2.3", "Wiltz", 2.2, False, 604)
+      == cle("delai-2.3", "Wiltz", 1.8, False, 609))
+print("dix minutes après :", cle("delai-2.3", "Wiltz", 2.2, False, 604)
+      == cle("delai-2.3", "Wiltz", 2.2, False, 611))
+\`\`\`
+
+\`\`\`resultat
+('delai-2.3', 'Wiltz', 2, False, 60)
+même tranche  : True
+dix minutes après : False
+\`\`\`
+
+## La ruée
+
+À 10 h 00 pile, la réponse la plus demandée expire. Cent demandes arrivent dans la même seconde. Aucune ne trouve la réponse. Les cent la recalculent ensemble. La base tombe.
+
+Trois remèdes simples : un seul calcule pendant que les autres reçoivent l’ancienne réponse, on renouvelle **un peu avant** la fin, et l’on ajoute du hasard aux durées de vie.
+
+\`\`\`python
+g = random.Random(8)
+def pointe(gigue):
+    fins = [600 + g.uniform(-gigue, gigue) for _ in range(500)]
+    par_seconde = {}
+    for f in fins:
+        par_seconde[int(f)] = par_seconde.get(int(f), 0) + 1
+    return max(par_seconde.values())
+print("500 réponses gardées 10 minutes, renouvelées ensemble")
+print("sans hasard :", pointe(0), "calculs dans la même seconde")
+print("à 60 secondes près :", pointe(60), "au plus")
+\`\`\`
+
+\`\`\`resultat
+500 réponses gardées 10 minutes, renouvelées ensemble
+sans hasard : 500 calculs dans la même seconde
+à 60 secondes près : 13 au plus
+\`\`\`
+
+## Où mettre le cache ?
+
+%flux Du plus proche au plus lointain : Le navigateur du client > Un réseau de diffusion > La mémoire du service > Un cache partagé, comme Valkey ou Redis > La base
+
+Plus on est près du client, plus c’est rapide. Et plus il est difficile de reprendre une réponse fausse déjà distribuée. Une image se garde un an dans le navigateur. Un délai de livraison, dix minutes dans le service.
+
+## Ce que l’on ne garde pas
+
+!attention Ne mettez jamais une réponse personnelle dans un cache partagé sans l’identité dans la clé. Un oubli, et Mme Reding voit l’adresse de M. Kap. Ce type d’accident est arrivé à de très grandes entreprises. En cas de doute, on ne garde pas.
+
+On ne garde pas non plus une **erreur** pendant longtemps. Un service en panne une seconde deviendrait en panne dix minutes.
+
+## Est-ce rentable ?
+
+\`\`\`python
+def moyenne(taux, cache_ms=1, calcul_ms=60):
+    return taux * cache_ms + (1 - taux) * (cache_ms + calcul_ms)
+for taux in (0, .3, .6, .9):
+    print(f"{taux:4.0%} déjà connu : {moyenne(taux):4.0f} ms en moyenne")
+print("mais le premier attend toujours", moyenne(0), "ms")
+\`\`\`
+
+\`\`\`resultat
+  0% déjà connu :   61 ms en moyenne
+ 30% déjà connu :   43 ms en moyenne
+ 60% déjà connu :   25 ms en moyenne
+ 90% déjà connu :    7 ms en moyenne
+mais le premier attend toujours 61 ms
+\`\`\`
+
+Le cache réduit la moyenne et la charge. Il ne change **rien** au cas le plus lent. Si votre p99 est mauvais, le cache le cache.
+
+? Après une livraison du nouveau modèle, certaines réponses viennent encore de l’ancien. Que manque-t-il ?
+~ Une machine plus rapide
++ La version du modèle dans la clé du cache
+~ Un second cache
+~ Un redémarrage du navigateur
+> Avec la version dans la clé, les anciennes réponses ne sont plus jamais trouvées, et disparaissent d’elles-mêmes.
+
+?! Une réponse d’un modèle de langage coûte 0,01 euro. 20 000 questions par jour, dont 35 % sont exactement identiques à une question récente. Combien économise-t-on par an avec un cache ? Quel risque particulier faut-il surveiller ?
+> 20 000 × 35 % × 0,01 = 70 euros par jour, soit environ 25 500 euros par an.
+> Le risque : deux questions identiques peuvent mériter des réponses différentes, selon la personne, son contrat ou la date. « Où est mon colis ? » s’écrit pareil pour tout le monde. On ne garde que les réponses générales, et l’on met dans la clé tout ce qui change la réponse.
+
+!scene Omer a trouvé son propre cache. Au mur du quai, il a écrit les délais des quatorze communes à la craie. Quand on l’appelle, il lit. Il efface tout le premier du mois. « Durée de vie », précise-t-il.
+
+!retenir Un cache ressert une réponse déjà calculée. Le choix de la clé fait le taux de réussite, et la version du modèle doit y figurer. On fixe une durée de vie, avec un peu de hasard pour éviter la ruée. On ne garde ni erreur, ni réponse personnelle sans identité. Le cas le plus lent, lui, ne s’améliore pas.
+
+# Le capitaine du port | 4
+
+À 11 h, il y a deux conteneurs. À 17 h, il en faut six. À 17 h 12, l’un d’eux tombe. À 17 h 13, personne ne l’a remarqué, sauf un programme qui en a déjà lancé un autre. Omer observe l’écran avec respect. « Celui-là, je l’engage. »
+
+%base
+# python
+%fichier communes.csv
+commune;km;tournee
+Bettembourg;2;Sud
+Dudelange;7;Sud
+Esch-sur-Alzette;15;Sud
+Differdange;24;Sud
+Luxembourg;14;Centre
+Mondorf-les-Bains;20;Est
+Remich;28;Est
+Grevenmacher;42;Est
+Echternach;48;Est
+Mersch;32;Nord
+Ettelbruck;45;Nord
+Diekirch;48;Nord
+Wiltz;68;Nord
+Clervaux;76;Nord
+%fichier modele.py
+"""Le modèle de Perrine : combien d'heures avant la livraison ?"""
+
+VERSION = "delai-2.3"
+
+def prevoir(km, poids, express=False, charge=1.0):
+    heures = 7 + 0.16 * km + 0.4 * poids + 9 * (charge - 1)
+    if express:
+        heures -= 4
+    return round(max(2.0, heures), 1)
+%prepare
+import random, datetime, csv, json, math
+h = random.Random(12)
+villes = [l.split(";") for l in open("communes.csv", encoding="utf-8").read().split("\\n")[1:] if l]
+poidsv = [6, 9, 14, 8, 26, 3, 3, 4, 4, 5, 5, 4, 5, 4]
+j0 = datetime.date(2025, 12, 1)
+def charge(d):
+    c = {12: 1.0, 11: 1.15}.get(d.month, .8)
+    if d.month == 12: c = 1.0 + 1.3 * math.exp(-((d.day - 17) / 6) ** 2)
+    return c * {5: .55, 6: 0}.get(d.weekday(), 1)
+n = 0
+with open("colis.csv", "w", encoding="utf-8") as f:
+    f.write("numero;date;heure;commune;km;poids;type;delai;retard\\n")
+    for k in range(365):
+        d = j0 + datetime.timedelta(days=k); c = charge(d)
+        for _ in range(int(round(38 * c + h.gauss(0, 2.5) * (c > 0)))):
+            n += 1; v = h.choices(villes, poidsv)[0]
+            p = round(min(30, h.lognormvariate(.7, .8)), 1); e = h.random() < .18
+            t = max(1.5, 7 + .16 * int(v[1]) + .4 * p - 4 * e + 9 * (c - .8) + h.gauss(0, 2.2))
+            f.write(f"CP{n:05d};{d};{h.randint(7, 17):02d}:{h.randint(0, 59):02d};{v[0]};{v[1]};{p};{'express' if e else 'normal'};{t:.1f};{int(t > (12 if e else 24))}\\n")
+%fin
+
+## Dire ce que l’on veut
+
+Lancer une boîte à la main est facile. En surveiller quarante, sur cinq machines, jour et nuit, ne l’est pas. C’est le métier de **Kubernetes**, un outil libre né chez Google en 2014. Le mot vient du grec et veut dire « timonier ».
+
+On ne lui donne pas d’ordres. On lui décrit un **état voulu** : « je veux trois copies de cette image, avec tant de mémoire ». Il compare sans cesse avec la réalité, et corrige l’écart.
+
+\`\`\`python
+voulu, reel = 3, ["a1", "b2", "c3"]
+import itertools
+noms = (f"n{i}" for i in itertools.count(1))
+
+def tour(voulu, reel):
+    """un tour de la boucle de contrôle"""
+    if len(reel) < voulu:
+        reel.append(next(noms)); return f"en lance un : {reel}"
+    if len(reel) > voulu:
+        reel.pop(0); return f"en arrête un : {reel}"
+    return "rien à faire"
+
+print("départ          ", tour(voulu, reel))
+reel.remove("b2")
+print("b2 tombe        ", tour(voulu, reel))
+voulu = 5
+for _ in range(3):
+    print("on en veut cinq ", tour(voulu, reel))
+\`\`\`
+
+\`\`\`resultat
+départ           rien à faire
+b2 tombe         en lance un : ['a1', 'c3', 'n1']
+on en veut cinq  en lance un : ['a1', 'c3', 'n1', 'n2']
+on en veut cinq  en lance un : ['a1', 'c3', 'n1', 'n2', 'n3']
+on en veut cinq  rien à faire
+\`\`\`
+
+Toute la machine repose sur cette petite boucle, répétée sans fin. Elle ne sait pas **pourquoi** il manque une copie. Elle en remet une.
+
+= Kubernetes : Outil qui maintient en marche un ensemble de conteneurs sur plusieurs machines, d’après une description.
+= Pod : Plus petite unité que Kubernetes lance : un conteneur, ou quelques-uns inséparables.
+
+## Les mots du port
+
+| Mot | En clair |
+| Pod | Une boîte en marche |
+| Déploiement | « Je veux tant de copies de cette version » |
+| Service | Une adresse fixe devant des copies qui changent |
+| Nœud | Une machine qui porte les boîtes |
+| Espace de noms | Un tiroir par équipe ou par environnement |
+| Secret, ConfigMap | Les réglages, séparés de l’image |
+
+\`\`\`yaml
+titre deploiement.yaml
+apiVersion: apps/v1
+kind: Deployment
+metadata: {name: delai}
+spec:
+  replicas: 3
+  selector: {matchLabels: {app: delai}}
+  strategy:
+    rollingUpdate: {maxUnavailable: 0, maxSurge: 1}
+  template:
+    metadata: {labels: {app: delai}}
+    spec:
+      containers:
+        - name: api
+          image: registre.pigeonnier.lu/delai-colis:2.3.0
+          ports: [{containerPort: 8080}]
+          resources:
+            requests: {cpu: 250m, memory: 300Mi}
+            limits: {memory: 600Mi}
+          readinessProbe:
+            httpGet: {path: /sante, port: 8080}
+          livenessProbe:
+            httpGet: {path: /vivant, port: 8080}
+            failureThreshold: 5
+\`\`\`
+
+Vous reconnaissez tout : trois copies, un remplacement au fur et à mesure sans jamais descendre sous trois, une image à version fixe, la question « prêt ? » et la question « vivant ? ».
+
+## Ranger les boîtes
+
+Chaque boîte annonce ce qu’il lui faut. Kubernetes choisit la machine où elle tient, comme Omer charge les camionnettes.
+
+\`\`\`python
+def ranger(demandes, noeuds):
+    reste, ou = dict(noeuds), {}
+    for nom, m in sorted(demandes.items(), key=lambda x: -x[1]):
+        libres = [n for n in reste if reste[n] >= m]
+        if not libres:
+            ou[nom] = "en attente"; continue
+        n = max(libres, key=lambda n: reste[n])
+        reste[n] -= m; ou[nom] = n
+    return ou, reste
+
+demandes = {"api-1": 300, "api-2": 300, "api-3": 300, "base": 1400,
+            "bilan": 700, "modèle lourd": 1500}
+ou, reste = ranger(demandes, {"machine A": 2000, "machine B": 2000})
+for nom, n in ou.items():
+    print(f"{nom:13} {demandes[nom]:5} Mo  {n}")
+print("place restante :", reste)
+\`\`\`
+
+\`\`\`resultat
+modèle lourd   1500 Mo  machine A
+base           1400 Mo  machine B
+bilan           700 Mo  en attente
+api-1           300 Mo  machine B
+api-2           300 Mo  machine A
+api-3           300 Mo  machine B
+place restante : {'machine A': 200, 'machine B': 0}
+\`\`\`
+
+Le bilan attend. Quand son tour est venu, il restait pourtant 1 100 Mo libres **au total**. Mais aucune machine n’en avait 700 à elle seule. Annoncer des besoins trop grands gaspille. Annoncer trop peu fait tomber la boîte quand elle dépasse sa limite.
+
+## Grandir et rétrécir
+
+L’agrandissement automatique suit une règle simple : **copies voulues = copies × charge mesurée ÷ charge visée**, arrondi au-dessus.
+
+\`\`\`python
+from math import ceil
+copies = 2
+for heure, charge in ((11, 60), (16, 95), (17, 140), (18, 80), (21, 20)):
+    voulu = min(6, max(2, ceil(copies * charge / 65)))
+    print(f"{heure} h : {copies} copies à {charge:3} %, on passe à {voulu}")
+    copies = voulu
+\`\`\`
+
+\`\`\`resultat
+11 h : 2 copies à  60 %, on passe à 2
+16 h : 2 copies à  95 %, on passe à 3
+17 h : 3 copies à 140 %, on passe à 6
+18 h : 6 copies à  80 %, on passe à 6
+21 h : 6 copies à  20 %, on passe à 2
+\`\`\`
+
+On vise 65 %, et non 90 : souvenez-vous de la boulangerie. On garde au moins deux copies, et l’on fixe un maximum, pour la facture.
+
+## En a-t-on besoin ?
+
+%matrice Kubernetes, pour qui ? : Un service, une petite équipe = Un hébergeur de conteneurs géré suffit > Un service, une forte pointe = Un service géré qui grandit seul > Vingt services, une équipe dédiée = Kubernetes géré par le fournisseur > Vingt services, personne pour s’en occuper = D’abord recruter, ou simplifier
+
+Kubernetes est puissant et exigeant. Une version sort environ tous les quatre mois, et chacune n’est maintenue qu’un peu plus d’un an. Il faut donc le mettre à jour sans relâche. Le Pigeonnier, avec ses quatre services, a choisi un hébergeur de conteneurs géré. Mêmes images, mêmes idées, sans le port à entretenir.
+
+!attention Kubernetes relance ce qui tombe. Il ne répare rien. Une boîte qui plante à cause d’un défaut sera relancée cinq cents fois, avec un beau statut « CrashLoopBackOff ». Si l’on ne regarde que le nombre de copies, tout paraît normal.
+
+? Une copie tombe à 3 h du matin. Que fait Kubernetes ?
+~ Il réveille Lucien
+~ Il cherche la cause
++ Il en lance une autre, car l’état réel ne correspond plus à l’état voulu
+~ Il arrête les autres copies
+> Il ne fait que réduire l’écart entre le voulu et le réel. Chercher la cause reste un travail humain.
+
+?! Le nœud « machine B » tombe en panne. Avec les demandes ci-dessus et la seule machine A, qu’est-ce qui tourne ? Que faut-il décider avant que cela arrive ?
+> \`\`\`python
+> ou, reste = ranger(demandes, {"machine A": 2000})
+> print("tourne  :", [n for n, m in ou.items() if m != "en attente"])
+> print("attend  :", [n for n, m in ou.items() if m == "en attente"])
+> \`\`\`
+> \`\`\`resultat
+> tourne  : ['modèle lourd', 'api-1']
+> attend  : ['base', 'bilan', 'api-2', 'api-3']
+> \`\`\`
+> Le modèle lourd a pris presque toute la place. Il reste une API sans base de données, autant dire rien ! Il faut décider avant ce qui est **prioritaire** : l’API et la base d’abord, le modèle lourd ensuite. Kubernetes accepte des classes de priorité. La question, elle, est pour Gervaise.
+
+!scene On propose à Omer de devenir « nœud de secours ». Il accepte à une condition : une limite de mémoire écrite noir sur blanc. « Au-delà de quatre consignes, je redémarre. »
+
+!retenir Kubernetes compare sans cesse l’état voulu et l’état réel, et corrige l’écart. On lui décrit les copies, les besoins, les questions de santé. Il relance, range et agrandit, mais ne répare pas les défauts. Pour quelques services, un hébergeur de conteneurs géré suffit largement.
+
+# Le cahier du laboratoire | 4
+
+« C’était quoi, les réglages du bon modèle ? » Perrine ouvre un tableur, un carnet, deux courriels et une serviette de table. Sur la serviette, on lit « 0,03 !!! ». Trois points d’exclamation. Aucune unité. Le modèle était excellent.
+
+## Tout noter, automatiquement
+
+En cherchant un bon modèle, on fait des dizaines d’essais. La mémoire ne suit pas. Un outil de **suivi des expériences** note chaque essai tout seul.
+
+| On note | Exemple |
+| Les réglages | profondeur 4, pas 0,03 |
+| Les mesures | erreur 2,31 h, pire commune 2,9 h |
+| Les données | version, dates, empreinte |
+| Le code | numéro du commit |
+| Le résultat | le fichier du modèle, un graphique |
+| Le contexte | qui, quand, combien de temps |
+
+= Suivi des expériences : Enregistrement automatique des réglages, des données, du code et des résultats de chaque essai.
+
+\`\`\`python
+import pandas as pd, numpy as np, hashlib, json
+from sklearn.ensemble import HistGradientBoostingRegressor
+from sklearn.linear_model import LinearRegression
+
+c = pd.read_csv("colis.csv", sep=";")
+c["express"] = (c["type"] == "express").astype(int)
+c["jour"] = pd.to_datetime(c["date"]).dt.dayofweek
+c["charge"] = c.groupby("date")["numero"].transform("size")
+X, y = c[["km", "poids", "express", "jour", "charge"]], c["delai"]
+coupe = c["date"] < "2026-07-01"
+
+CAHIER = []
+def essai(nom, modele, colonnes, **reglages):
+    m = modele(**reglages).fit(X.loc[coupe, colonnes], y[coupe])
+    e = (m.predict(X.loc[~coupe, colonnes]) - y[~coupe]).abs()
+    pire = e.groupby(c.loc[~coupe, "commune"]).mean().max()
+    CAHIER.append({"essai": nom, "colonnes": len(colonnes), **reglages,
+                   "erreur": round(e.mean(), 2), "pire": round(pire, 2)})
+
+tout = list(X.columns)
+essai("droite", LinearRegression, tout[:3])
+essai("droite + charge", LinearRegression, tout)
+for prof in (3, 6):
+    for pas in (.03, .1):
+        essai("arbres", HistGradientBoostingRegressor, tout,
+              max_depth=prof, learning_rate=pas, random_state=0)
+t = pd.DataFrame(CAHIER).drop(columns="random_state").rename(columns={"max_depth": "prof",
+    "learning_rate": "pas"})
+print(t.sort_values("erreur").to_string(index=False, na_rep=""))
+\`\`\`
+
+\`\`\`resultat
+          essai  colonnes  erreur  pire  prof  pas
+         arbres         5    1.79  2.14   3.0 0.10
+droite + charge         5    1.81  2.13
+         arbres         5    1.81  2.15   6.0 0.10
+         arbres         5    1.83  2.24   6.0 0.03
+         arbres         5    1.97  2.80   3.0 0.03
+         droite         3    2.33  2.69
+\`\`\`
+
+Six essais, une seule table. On lit ce que la serviette ne disait pas : la **charge du jour** a fait le plus gros du travail, pas le modèle compliqué.
+
+## Avec MLflow
+
+L’outil libre le plus connu est **MLflow**. Il en existe d’autres, comme Weights & Biases. Deux lignes suffisent souvent.
+
+\`\`\`python
+# À LIRE
+import mlflow
+
+mlflow.set_experiment("delai-colis")
+mlflow.autolog()                       # note réglages, mesures et modèle
+
+with mlflow.start_run(run_name="arbres, avec charge"):
+    modele.fit(X_train, y_train)
+    mlflow.log_params({"donnees": "colis@2026-06-30", "commit": "a41f09c"})
+    mlflow.log_metric("pire_commune", 2.14)
+    mlflow.log_artifact("erreurs_par_commune.png")
+\`\`\`
+
+## L’empreinte d’un essai
+
+« Avec les mêmes données » ne veut rien dire si l’on ne peut pas le vérifier. On prend l’empreinte du fichier.
+
+\`\`\`python
+def empreinte(chemin):
+    return hashlib.sha256(open(chemin, "rb").read()).hexdigest()[:10]
+
+fiche = {"donnees": empreinte("colis.csv"), "commit": "a41f09c",
+         "colonnes": ", ".join(tout), "graine": 0}
+print(json.dumps(fiche, indent=1, ensure_ascii=False))
+open("colis2.csv", "w", encoding="utf-8").write(
+    open("colis.csv", encoding="utf-8").read().replace("2.5;", "2.6;", 1))
+print("une seule valeur changée :", empreinte("colis2.csv"))
+\`\`\`
+
+\`\`\`resultat
+{
+ "donnees": "5143904b82",
+ "commit": "a41f09c",
+ "colonnes": "km, poids, express, jour, charge",
+ "graine": 0
+}
+une seule valeur changée : b8db175be3
+\`\`\`
+
+## Choisir sans tricher
+
+| Tentation | Remède |
+| Garder l’essai qui a eu de la chance | Refaire avec trois graines différentes |
+| Regarder le jeu final à chaque essai | Le garder fermé jusqu’à la fin |
+| Oublier de noter les échecs | Tout est noté, même les mauvais |
+| Prendre le meilleur de 0,01 | À résultat proche, prendre le plus simple |
+
+La troisième ligne est importante. Un échec noté évite à un collègue de perdre une semaine. « On a essayé la météo : aucun gain. » Cette phrase vaut de l’or.
+
+!attention Un cahier plein ne remplace pas une conclusion. Une fois par semaine, on écrit trois lignes en français : ce que l’on a appris, ce que l’on abandonne, ce que l’on essaie ensuite. Sans elles, on possède quatre cents essais et aucune idée.
+
+? Deux essais ont une erreur de 2,31 et 2,32. Le premier est un modèle complexe, le second une simple droite. Lequel choisir ?
+~ Le premier, il est meilleur
++ Le second, plus simple pour un résultat équivalent
+~ Aucun
+~ Une moyenne des deux
+> Un écart d’un centième d’heure fait 36 secondes. Le plus simple sera plus facile à servir, à expliquer et à réparer.
+
+?! Vérifiez si l’écart entre deux réglages est réel : entraînez les arbres de profondeur 3 (pas 0,1) sur trois moitiés tirées au hasard des données d’apprentissage, et regardez la dispersion.
+> \`\`\`python
+> g = np.random.default_rng(1)
+> r = []
+> for _ in range(3):
+>     i = g.choice(np.flatnonzero(coupe), coupe.sum() // 2, replace=False)
+>     m = HistGradientBoostingRegressor(max_depth=3, random_state=0)
+>     m.fit(X.iloc[i], y.iloc[i])
+>     r.append(float((m.predict(X[~coupe]) - y[~coupe]).abs().mean()))
+> print([round(x, 3) for x in r])
+> \`\`\`
+> \`\`\`resultat
+> [1.814, 1.804, 1.81]
+> \`\`\`
+> Les trois résultats bougent déjà de quelques millièmes ou centièmes. Un écart du même ordre entre deux réglages ne prouve donc rien.
+
+!scene La serviette a été encadrée. Dessous, une étiquette : « expérience 0, données inconnues, auteur probable : Perrine, contexte : pizza ». Le 0,03 a été retrouvé. C’était le prix d’une serviette.
+
+!retenir On note automatiquement les réglages, les données, le code et les mesures de chaque essai, y compris les échecs. L’empreinte prouve que les données sont les mêmes. On se méfie d’un petit écart, on choisit le plus simple, et l’on écrit chaque semaine ce que l’on a appris.
+
+# L’état civil des modèles | 4
+
+« Quel modèle est en service ? » « Le bon. » « Lequel est-ce ? » « Celui qui s’appelle modele_bon. » Il y en a trois. Celui du mardi 9 contient une erreur. Il est en service depuis le mardi 9.
+
+## Un registre
+
+Un **registre de modèles** est un état civil. Chaque modèle y reçoit un numéro, une date de naissance, des parents (données, code) et un statut.
+
+= Registre de modèles : Catalogue des versions d’un modèle, avec leur origine, leur évaluation et leur rôle actuel.
+= Alias : Nom qui désigne une version et que l’on peut déplacer, comme « champion ».
+
+\`\`\`python
+import datetime as d
+
+class Registre:
+    def __init__(self):
+        self.v, self.alias, self.journal = [], {}, []
+    def ajouter(self, **fiche):
+        self.v.append(fiche); return len(self.v)
+    def nommer(self, alias, n, qui, raison):
+        f = self.v[n - 1]
+        if alias == "champion":
+            for cle in ("donnees", "commit", "erreur", "relu_par"):
+                if not f.get(cle):
+                    raise ValueError(f"version {n} : il manque « {cle} »")
+            if f["relu_par"] == f["auteur"]:
+                raise ValueError(f"version {n} : relue par son auteur")
+        self.journal.append((alias, self.alias.get(alias), n, qui, raison))
+        self.alias[alias] = n
+
+r = Registre()
+r.ajouter(auteur="Perrine", donnees="3f1a", commit="19c0d5e",
+          erreur=2.76, relu_par="Lucien")
+r.ajouter(auteur="Perrine", donnees="77b2", commit="a41f09c",
+          erreur=1.79, relu_par="Perrine")
+r.ajouter(auteur="Perrine", donnees="77b2", commit="a41f09c",
+          erreur=1.79, relu_par="Lucien")
+r.nommer("champion", 1, "Perrine", "premier modèle")
+for n in (2, 3):
+    try:
+        r.nommer("champion", n, "Perrine", "apprend la charge du jour")
+        print("champion :", r.alias["champion"])
+    except ValueError as e:
+        print("refusé   :", e)
+r.nommer("champion", 1, "Lucien", "retour : erreur à Remich")
+for j in r.journal: print(j)
+\`\`\`
+
+\`\`\`resultat
+refusé   : version 2 : relue par son auteur
+champion : 3
+('champion', None, 1, 'Perrine', 'premier modèle')
+('champion', 1, 3, 'Perrine', 'apprend la charge du jour')
+('champion', 3, 1, 'Lucien', 'retour : erreur à Remich')
+\`\`\`
+
+Le service demande toujours « le champion ». Changer de modèle, c’est déplacer une étiquette. Revenir en arrière aussi : **une seconde**, sans reconstruire d’image.
+
+## Champion et prétendant
+
+| Rôle | Que fait-il ? |
+| Champion | Il répond aux clients |
+| Prétendant | Il répond dans l’ombre, on compare |
+| Archive | Il ne sert plus, mais on peut le relancer |
+
+%flux La vie d’une version : Entraînée > Évaluée > Relue par quelqu’un d’autre > Prétendante, dans l’ombre > Championne > Archivée
+
+## La fiche du modèle
+
+Chaque version porte une page que tout le monde peut lire. On l’appelle une **fiche de modèle**.
+
+\`\`\`yaml
+titre Fiche : delai, version 3
+usage_prevu: "Annoncer un délai aux clients particuliers"
+usage_interdit: "Évaluer un livreur. Le modèle ne mesure pas une personne."
+appris_sur: "5 710 colis, de décembre 2025 à juin 2026"
+absent_des_donnees: "colis de plus de 30 kg, livraisons à l'étranger"
+erreur_moyenne: 1.79
+pires_groupes: {Clervaux: 2.1, express: 1.9}
+decisions_humaines: "Gervaise choisit la marge ajoutée"
+relu_par: Lucien
+revoir_avant: 2027-01-31
+\`\`\`
+
+La deuxième ligne protège des gens. Un modèle qui prévoit des délais fait un très mauvais juge de chauffeur. Si quelqu’un veut un jour l’utiliser ainsi, la fiche dit non. Et la loi européenne sur l’IA aurait beaucoup à ajouter.
+
+La troisième et la quatrième évitent les demandes hors domaine.
+
+!attention Un modèle peut rester en service longtemps après le départ de la personne qui l’a fait. La date « revoir avant » n’est pas décorative. Ce jour-là, on réévalue, on renouvelle ou l’on retire. Un modèle sans date de révision est un locataire sans bail.
+
+## Combien en garder ?
+
+On garde les anciens champions, avec leurs données d’origine ou leur empreinte, aussi longtemps que l’on peut devoir **expliquer une décision**. Pour un délai de livraison, quelques mois suffisent. Pour un prêt ou un prix, plusieurs années.
+
+? Le nouveau champion se trompe à Remich. Quelle est la façon la plus rapide de réparer ?
+~ Réentraîner tout de suite
++ Redonner l’étiquette « champion » à la version précédente
+~ Reconstruire l’image
+~ Supprimer Remich
+> On répare d’abord le service, puis on cherche. Déplacer une étiquette prend une seconde.
+
+?! Ajoutez une règle : un modèle ne peut pas devenir champion si son erreur dépasse celle du champion actuel. Que penser de cette règle en décembre ?
+> \`\`\`python
+> def permis(r, n):
+>     a = r.alias.get("champion")
+>     if a is None: return True
+>     return r.v[n - 1]["erreur"] <= r.v[a - 1]["erreur"]
+> n = r.ajouter(auteur="Perrine", donnees="c4", commit="be0", erreur=3.4,
+>               relu_par="Lucien")
+> print("version", n, "permise ?", permis(r, n))
+> \`\`\`
+> \`\`\`resultat
+> version 4 permise ? False
+> \`\`\`
+> La règle compare deux erreurs mesurées à des moments différents. En décembre, tout est plus difficile : un nouveau modèle, évalué en décembre, paraîtra moins bon qu’un ancien, évalué en juin. Il faut mesurer **les deux** sur les mêmes données récentes.
+
+!scene « Quel modèle est en service ? » « La version 1, revenue ce matin à 9 h 12, par Lucien, à cause de Remich. » Gervaise attend la suite. Il n’y a pas de suite. C’était une vraie réponse.
+
+!retenir Le registre donne à chaque version un numéro, une origine, une évaluation et un rôle. Le service demande « le champion », et l’on change de modèle en déplaçant une étiquette. Une fiche dit l’usage prévu, l’usage interdit et la date de révision. Personne ne relit son propre modèle.
+
+# Refaire le même gâteau | 4
+
+Un client conteste. « En mars, vous m’avez annoncé quatorze heures. » Perrine refait le calcul : seize. Le même modèle, le même colis, deux réponses. Le client a une capture d’écran. Perrine a un problème.
+
+## Les cinq ingrédients
+
+Pour refaire un résultat, il faut retrouver **cinq** choses.
+
+| Ingrédient | Où est-il gardé ? |
+| Le code | Git, numéro de commit |
+| Les données | Une version ou une empreinte |
+| Les bibliothèques | Le verrou, ou l’image |
+| Les réglages | Le cahier des expériences |
+| Le hasard | La graine |
+
+%pyramide De plus en plus exigeant : Le même chiffre, au bit près > Le même chiffre, à un cheveu près > La même conclusion
+
+La base de la pyramide est indispensable. Le sommet est rarement utile, et parfois impossible : deux processeurs différents n’additionnent pas toujours dans le même ordre.
+
+## Le hasard et l’ordre
+
+\`\`\`python
+import random
+import numpy as np
+
+print("sans ordre :", (0.1 + 0.2) + 0.3 == 0.1 + (0.2 + 0.3))
+h = random.Random(3)
+v = [h.uniform(-1e9, 1e9) for _ in range(100_000)]
+a = sum(sorted(v)); b = sum(v)
+t = 0.0
+for x in v: t += x
+print("deux sommes d'une même liste, écart :", f"{abs(np.sum(v) - t):.1e}")
+print("proches ?", np.isclose(np.sum(v), t))
+\`\`\`
+
+\`\`\`resultat
+sans ordre : False
+deux sommes d'une même liste, écart : 1.8e-03
+proches ? True
+\`\`\`
+
+La première ligne étonne toujours. Pour un ordinateur, l’addition dépend un peu de l’ordre. On ne compare donc jamais deux résultats avec \`==\`. On demande s’ils sont **proches**.
+
+= Graine : Nombre de départ d’un générateur de hasard. La même graine redonne la même suite.
+= Reproductibilité : Capacité d’obtenir de nouveau le même résultat avec les mêmes ingrédients.
+
+\`\`\`python
+def entrainer(graine):
+    g = np.random.default_rng(graine)
+    return round(float(g.normal(1.79, .03)), 3)
+
+print("sans graine fixe :", len({entrainer(None) for _ in range(5)}) > 1)
+print("graine 7 :", entrainer(7), entrainer(7), entrainer(7))
+\`\`\`
+
+\`\`\`resultat
+sans graine fixe : True
+graine 7 : 1.79 1.79 1.79
+\`\`\`
+
+Fixer la graine ne rend pas un résultat **bon**. Cela le rend **répétable**. Pour savoir s’il est solide, on essaie justement plusieurs graines.
+
+## Les données qui bougent
+
+C’est la cause la plus fréquente. On a entraîné le 30 juin, sur « la table des colis ». Depuis, trois lignes ont été corrigées, et un client a demandé l’effacement de ses données. La table n’est plus la même.
+
+Trois solutions, de la plus simple à la plus fine :
+
+1. **Copier** le jeu d’apprentissage, avec sa date dans le nom.
+2. **Noter la version** de la table, si le format garde ses versions.
+3. **Filtrer par date d’enregistrement** : « ce que l’on savait le 30 juin ».
+
+La troisième demande deux dates dans la table : quand le fait est arrivé, et quand on l’a **appris**.
+
+\`\`\`python
+import pandas as pd
+
+f = pd.DataFrame([["CP1", 14.0, "2026-03-02", "2026-03-02"],
+                  ["CP2", 31.0, "2026-03-02", "2026-03-02"],
+                  ["CP2", 13.0, "2026-03-02", "2026-04-11"]],
+                 columns=["colis", "delai", "arrive", "appris"])
+def connu_le(jour):
+    x = f[f["appris"] <= jour].sort_values("appris")
+    return x.groupby("colis")["delai"].last().to_dict()
+print("vu fin mars   :", connu_le("2026-03-31"))
+print("vu aujourd'hui :", connu_le("2026-12-01"))
+\`\`\`
+
+\`\`\`resultat
+vu fin mars   : {'CP1': 14.0, 'CP2': 31.0}
+vu aujourd'hui : {'CP1': 14.0, 'CP2': 13.0}
+\`\`\`
+
+En avril, on a découvert une faute de frappe : 31 au lieu de 13. Les deux vues sont vraies, à leur date.
+
+## Répondre au client
+
+Pour expliquer une réponse passée, on n’a pas besoin de tout refaire. On a besoin de l’avoir **notée** : la demande, la réponse, la version du modèle, l’heure. Le journal du chapitre 71 sert à cela.
+
+!attention La reproductibilité totale coûte cher. Un modèle de langage appelé par Internet ne redonne pas toujours la même réponse, même avec les mêmes réglages. Dans ce cas, on garde la **réponse elle-même**, avec la version du modèle et les documents cités. On ne promet pas de la refabriquer.
+
+? Deux entraînements avec la même graine donnent 1,7913 et 1,7914 sur deux ordinateurs différents. Est-ce grave ?
+~ Oui, le modèle est faux
++ Non, l’ordre des calculs peut différer un peu selon la machine
+~ Oui, la graine est cassée
+~ On ne peut pas savoir
+> On compare avec une tolérance. Si l’écart changeait la décision, c’est que la décision était fragile.
+
+?! Écrivez une « recette » qui rassemble les cinq ingrédients et en fait un numéro unique. Montrez que changer un seul ingrédient change le numéro, mais pas l’ordre dans lequel on les écrit.
+> \`\`\`python
+> import hashlib, json
+> def recette(**i):
+>     manque = {"code", "donnees", "verrou", "reglages", "graine"} - i.keys()
+>     if manque: raise ValueError(f"il manque : {sorted(manque)}")
+>     t = json.dumps(i, sort_keys=True)
+>     return hashlib.sha256(t.encode()).hexdigest()[:8]
+>
+> a = dict(code="a41f", donnees="77b2", verrou="0c3d",
+>          reglages={"prof": 3}, graine=7)
+> print(recette(**a), recette(**dict(reversed(a.items()))))
+> print(recette(**{**a, "graine": 8}))
+> \`\`\`
+> \`\`\`resultat
+> 998e65b1 998e65b1
+> 400a6150
+> \`\`\`
+> Ce numéro devient le nom de l’essai. Deux personnes qui obtiennent le même numéro ont vraiment la même recette.
+
+!scene On retrouve la réponse de mars : quatorze heures, version 2.2, à 10 h 41. Le modèle a changé en avril. Perrine s’excuse, le client aussi : son colis pesait vingt kilos, il en avait écrit deux. Tout le monde avait raison, à sa date.
+
+!retenir Refaire un résultat demande le code, les données, les bibliothèques, les réglages et la graine. On compare avec une tolérance, jamais avec l’égalité. Les données bougent : on garde une copie ou deux dates. Pour expliquer une réponse passée, on la note au moment où on la donne.
+
+# Le même mot, deux recettes | 4
+
+À l’entraînement, l’erreur était de deux heures. En service, elle est de treize. Même modèle, mêmes colis. Après trois jours, Perrine trouve. À l’entraînement, « charge » voulait dire « colis de la journée ». En service, Lucien avait compris « colis du mois ». Les deux avaient raison. Le modèle, lui, avait peur.
+
+## L’écart entraînement et service
+
+On prépare les données deux fois : une fois en masse, pour apprendre, une fois à l’unité, pour répondre. Deux codes, souvent deux personnes, parfois deux langages. Ils finissent par différer. On parle d’**écart entre entraînement et service**.
+
+\`\`\`python
+import pandas as pd
+from sklearn.ensemble import HistGradientBoostingRegressor
+
+c = pd.read_csv("colis.csv", sep=";")
+c["express"] = (c["type"] == "express").astype(int)
+c["charge"] = c.groupby("date")["numero"].transform("size")
+col = ["km", "poids", "express", "charge"]
+a = c["date"] < "2026-07-01"
+m = HistGradientBoostingRegressor(max_depth=4, random_state=0)
+m.fit(c.loc[a, col], c.loc[a, "delai"])
+
+test = c[~a].copy()
+print("charge du jour :",
+      round((m.predict(test[col]) - test["delai"]).abs().mean(), 2), "h")
+faux = test.copy()
+faux["charge"] = c.groupby(c["date"].str[:7])["numero"].transform("size")
+print("charge du mois :",
+      round((m.predict(faux[col]) - test["delai"]).abs().mean(), 2), "h")
+\`\`\`
+
+\`\`\`resultat
+charge du jour : 1.81 h
+charge du mois : 12.86 h
+\`\`\`
+
+Aucun message d’erreur. Un nombre est arrivé, un nombre est sorti.
+
+= Variable d’entrée : Information donnée au modèle, comme la distance ou la charge du jour. En anglais « feature ».
+= Écart entraînement et service : Différence de préparation des données entre l’apprentissage et l’utilisation.
+
+## Une seule recette
+
+Le premier remède tient en une ligne : **la même fonction** dans les deux cas.
+
+\`\`\`python
+def preparer(km, poids, express, colis_du_jour):
+    """La seule façon de fabriquer les entrées du modèle."""
+    return {"km": km, "poids": min(poids, 30.0),
+            "express": int(bool(express)), "charge": colis_du_jour}
+
+appris = pd.DataFrame([preparer(*l) for l in
+    c[["km", "poids", "express", "charge"]].itertuples(index=False)])
+servi = pd.DataFrame([preparer(68, 2.0, False, 41)])
+print(list(appris.columns) == list(servi.columns) == col)
+print("réponse :", round(float(m.predict(servi[col])[0]), 1), "h")
+\`\`\`
+
+\`\`\`resultat
+True
+réponse : 20.8 h
+\`\`\`
+
+Le deuxième remède est de **comparer**. Chaque jour, on prend cent demandes réelles, on refabrique leurs entrées avec le code d’entraînement, et l’on vérifie que ce sont les mêmes.
+
+## Voyager dans le futur, sans le vouloir
+
+Le piège le plus sournois est la **fuite**. On entraîne avec une information que l’on n’aura pas au moment de répondre.
+
+À 8 h du matin, connaît-on le nombre de colis de la journée ? Non ! On connaît ceux d’hier, et les réservations. Notre « charge du jour » est donc une tricherie involontaire.
+
+\`\`\`python
+jour = c.groupby("date").size().rename("n").reset_index()
+jour["hier"] = jour["n"].shift(1).fillna(jour["n"].mean())
+c2 = c.merge(jour[["date", "hier"]], on="date")
+col2 = ["km", "poids", "express", "hier"]
+m2 = HistGradientBoostingRegressor(max_depth=4, random_state=0)
+m2.fit(c2.loc[a.values, col2], c2.loc[a.values, "delai"])
+e = (m2.predict(c2.loc[~a.values, col2]) - c2.loc[~a.values, "delai"]).abs()
+print("avec la charge connue à 8 h :", round(e.mean(), 2), "h")
+\`\`\`
+
+\`\`\`resultat
+avec la charge connue à 8 h : 2.18 h
+\`\`\`
+
+L’erreur est un peu plus grande. Mais elle est **vraie**. L’autre était une promesse intenable.
+
+Pour chaque entrée, posez la question : « à l’heure où je réponds, est-ce que je le sais déjà ? »
+
+## Le magasin d’entrées
+
+Quand plusieurs modèles utilisent les mêmes entrées, on les prépare une fois, dans un **magasin d’entrées**, en anglais « feature store ». Il offre deux guichets : un grand, avec l’histoire, pour apprendre, et un petit, très rapide, avec la dernière valeur, pour répondre.
+
+| Guichet | Question | Rapidité |
+| Historique | Que valait cette entrée le 12 mars à 8 h ? | Des minutes |
+| Direct | Que vaut-elle maintenant ? | Quelques millisecondes |
+
+C’est utile à partir de plusieurs modèles et de plusieurs équipes. Avant cela, une fonction partagée et une table bien datée font le même travail.
+
+!attention Une valeur absente est un cas particulier de l’écart. À l’entraînement, on a rempli les vides par la moyenne. En service, le programme envoie zéro. Zéro kilo, zéro kilomètre : le modèle répond, très sûr de lui. On traite les vides dans la même fonction, et l’on compte leur nombre chaque jour.
+
+? Le modèle est excellent à l’entraînement et mauvais dès le premier jour de service. Que vérifier d’abord ?
+~ La marque du serveur
++ Que les entrées sont fabriquées de la même façon dans les deux cas
+~ Le nombre de copies
+~ La météo
+> Une dégradation lente fait penser à la dérive. Une dégradation immédiate fait penser à l’écart de préparation, ou à une fuite du futur.
+
+?! Écrivez un contrôle qui compare la moyenne de chaque entrée entre l’apprentissage et les demandes d’une journée de service, et qui signale un rapport supérieur à trois.
+> \`\`\`python
+> def comparer(appris, servi):
+>     for k in col:
+>         r = servi[k].mean() / appris[k].mean()
+>         ok = 1 / 3 < r < 3
+>         print("OK   " if ok else "ÉCART", f"{k:8} rapport {r:5.1f}")
+> comparer(c.loc[a, col], faux[faux["date"] == "2026-09-15"][col])
+> \`\`\`
+> \`\`\`resultat
+> OK    km       rapport   1.0
+> OK    poids    rapport   0.9
+> OK    express  rapport   1.0
+> ÉCART charge   rapport  19.8
+> \`\`\`
+> Trois lignes auraient évité trois jours. Ce contrôle grossier attrape les erreurs d’unité et de définition. Pour les glissements plus fins, il y aura la dérive.
+
+!scene Sur la porte du bureau, une affiche : « Charge : colis enregistrés la VEILLE, tout le pays, retours exclus. » Lucien et Perrine l’ont signée tous les deux. Omer aussi, bien que personne ne le lui ait demandé.
+
+!retenir Les entrées du modèle doivent être fabriquées par la même fonction à l’entraînement et en service. Pour chacune, on se demande si on la connaît déjà au moment de répondre. On compare chaque jour les deux mondes. Un modèle mauvais dès le premier jour a un problème de recette, pas de dérive.
+
+# Voir dans la boîte noire | 4
+
+« Ça marche ? » « Je crois. » « Tu crois ? » Lucien regarde le service. Il est vert. Une petite pastille verte, ronde, sympathique. Elle signifie que la machine est allumée. Elle ne dit pas que, depuis ce matin, tous les colis de Dudelange sont annoncés à Clervaux.
+
+## Trois regards
+
+| Regard | Répond à | Exemple |
+| Mesures | « Est-ce que quelque chose ne va pas ? » | 3 % d’erreurs depuis 10 h |
+| Traces | « Où le temps est-il passé ? » | 1,8 s dans la base |
+| Journaux | « Que s’est-il passé exactement ? » | La demande 7f3 avait un poids vide |
+
+On va presque toujours dans cet ordre. La mesure alerte. La trace montre l’endroit. Le journal donne la raison.
+
+= Observabilité : Capacité de comprendre ce qui se passe dans un service à partir de ce qu’il raconte.
+= Trace : Suivi d’une seule demande à travers tous les services, avec la durée de chaque étape.
+
+## Un journal que l’on peut interroger
+
+Une phrase dans un journal se lit. Une ligne **structurée** se compte, se filtre, se regroupe.
+
+\`\`\`python
+import json, uuid, random
+from modele import prevoir, VERSION
+
+h = random.Random(9)
+uuid_ = lambda: f"{h.getrandbits(32):08x}"
+JOURNAL = []
+
+def noter(**k):
+    JOURNAL.append(json.dumps(k, ensure_ascii=False))
+
+def servir(d):
+    ident, ms, code, r = uuid_(), h.lognormvariate(3.6, .4), 200, None
+    try:
+        r = prevoir(d["km"], d["poids"])
+    except (KeyError, TypeError) as e:
+        code = 422
+    noter(id=ident, code=code, ms=round(ms), km=d.get("km"),
+          poids=d.get("poids"), heures=r, version=VERSION)
+
+for _ in range(400):
+    d = {"km": h.choice([2, 14, 45, 68]), "poids": round(h.uniform(.2, 9), 1)}
+    if h.random() < .03: d["poids"] = None
+    servir(d)
+
+print(JOURNAL[0].replace(', "km"', ',\\n "km"'))
+lignes = [json.loads(l) for l in JOURNAL]
+fautes = [l for l in lignes if l["code"] != 200]
+print(len(fautes), "erreurs sur", len(lignes))
+print("sans poids :", sum(l["poids"] is None for l in fautes))
+\`\`\`
+
+\`\`\`resultat
+{"id": "2fa73207", "code": 200, "ms": 37,
+ "km": 68, "poids": 5.6, "heures": 20.1, "version": "delai-2.3"}
+11 erreurs sur 400
+sans poids : 11
+\`\`\`
+
+Une question, une ligne de code, une réponse : toutes les erreurs viennent d’un poids absent.
+
+## Que ne faut-il pas écrire ?
+
+| Jamais | Pourquoi |
+| Un mot de passe, une clé | Le journal est lu par beaucoup de gens |
+| Un nom, une adresse, un numéro de téléphone | Données personnelles, avec une durée |
+| Une demande entière de 5 Mo | La facture |
+| Un numéro de carte | Interdit, tout simplement |
+
+On écrit le numéro du colis, qui permet à une personne autorisée de retrouver le reste. Et l’on fixe une durée : trente jours en détail, puis des totaux.
+
+## Suivre une demande
+
+Une demande traverse cinq services. On lui donne un numéro à l’entrée, et **chaque service le transmet**. C’est la trace. Le standard libre s’appelle OpenTelemetry.
+
+\`\`\`python
+trace = [("page de suivi", 0, 412), ("api délai", 18, 371),
+         ("contrôle", 19, 1), ("charge du jour", 21, 331),
+         ("modèle", 353, 6), ("journal", 360, 28)]
+echelle = 412 / 34
+for nom, debut, duree in trace:
+    barre = " " * round(debut / echelle) + "#" * max(1, round(duree / echelle))
+    print(f"{nom:15}{barre:36}{duree:4} ms")
+\`\`\`
+
+\`\`\`resultat
+page de suivi  ##################################   412 ms
+api délai       ###############################     371 ms
+contrôle         #                                    1 ms
+charge du jour   ###########################        331 ms
+modèle                                      #         6 ms
+journal                                      ##      28 ms
+\`\`\`
+
+Aucun doute : la charge du jour prend 80 % du temps. Le modèle, que tout le monde accusait, en prend 6 millièmes de seconde.
+
+## Les quatre mesures d’or
+
+Pour n’importe quel service, quatre courbes suffisent au début.
+
+1. **Le trafic** : combien de demandes ?
+2. **Les erreurs** : quelle part échoue ?
+3. **La latence** : p50 et p95.
+4. **La saturation** : à quel point est-il plein ?
+
+Pour un service d’IA, on en ajoute quatre.
+
+5. La part de **réponses de secours**.
+6. La distribution des **entrées** : a-t-elle bougé ?
+7. La distribution des **réponses** : plus aucune au-dessus de 20 heures ?
+8. La **qualité**, dès que l’on connaît la vérité.
+
+\`\`\`python
+import statistics as st
+bons = [l for l in lignes if l["code"] == 200]
+ms = sorted(l["ms"] for l in bons)
+print("trafic     :", len(lignes))
+print(f"erreurs    : {len(fautes) / len(lignes):.1%}")
+print("p50 et p95 :", ms[len(ms) // 2], "et", ms[int(.95 * len(ms))], "ms")
+print("réponse médiane :", st.median(l["heures"] for l in bons), "h")
+\`\`\`
+
+\`\`\`resultat
+trafic     : 400
+erreurs    : 2.8%
+p50 et p95 : 37 et 73 ms
+réponse médiane : 12.4 h
+\`\`\`
+
+La septième aurait vu l’erreur de Dudelange : une commune proche avec des réponses de dix-neuf heures.
+
+!attention Tout enregistrer coûte plus cher que le service lui-même. On garde toutes les **erreurs**, toutes les demandes **lentes**, et un échantillon du reste, par exemple une sur vingt. On note la part gardée, sinon on se trompe d’un facteur vingt dans les totaux.
+
+? Un client dit : « Hier vers 15 h, votre page était lente. » Dans quel ordre cherche-t-on ?
+~ Les journaux, puis on lit tout
++ Les mesures à 15 h, une trace lente, puis son journal
+~ On redémarre
+~ On demande au client de recommencer
+> La mesure confirme et date. La trace montre l’étape. Le journal de cette étape donne la cause.
+
+?! Dans le journal, trouvez si la lenteur dépend de la distance. Donnez la médiane des durées par distance, et concluez.
+> \`\`\`python
+> par = {}
+> for l in bons:
+>     par.setdefault(l["km"], []).append(l["ms"])
+> for km, x in sorted(par.items()):
+>     print(f"{km:3} km : {st.median(x):5.1f} ms sur {len(x)} demandes")
+> \`\`\`
+> \`\`\`resultat
+>   2 km :  37.0 ms sur 118 demandes
+>  14 km :  33.0 ms sur 87 demandes
+>  45 km :  37.0 ms sur 91 demandes
+>  68 km :  39.0 ms sur 93 demandes
+> \`\`\`
+> Les médianes sont voisines : la distance n’explique rien. C’est aussi une information. On cesse de chercher de ce côté et l’on regarde la base.
+
+!scene Lucien retire la pastille verte. À sa place, quatre courbes. L’une d’elles monte. « C’est quoi, celle-là ? » demande Gervaise. « Les gens qui attendent. » « On peut l’avoir en rouge ? » On peut.
+
+!retenir Les mesures disent que cela ne va pas, les traces disent où, les journaux disent pourquoi. On écrit des lignes structurées, avec un numéro de demande et la version du modèle, sans secret ni donnée personnelle. Trafic, erreurs, latence, saturation, puis entrées, réponses, secours et qualité.
+
+# L’alarme que l’on écoute encore | 4
+
+Le téléphone de Lucien sonne 60 fois par nuit. « Processeur à 81 %. » « Processeur à 79 %. » « Processeur à 81 %. » La soixante et unième disait : « Base de données arrêtée. » Il l’a lue à 9 h, au café, entre deux processeurs.
+
+## Une bonne alerte
+
+Une alerte qui réveille quelqu’un doit remplir quatre conditions.
+
+1. **Un client souffre**, ou va souffrir bientôt.
+2. **Quelqu’un peut agir** maintenant.
+3. **C’est urgent** : cela ne peut pas attendre demain.
+4. **Une consigne** dit quoi faire.
+
+S’il en manque une, ce n’est pas une alerte. C’est une ligne dans un rapport.
+
+| Message | Réveiller ? |
+| 5 % des clients reçoivent une erreur | Oui |
+| Processeur à 81 % | Non, une courbe |
+| Le disque sera plein dans 4 heures | Oui |
+| Le disque sera plein dans 40 jours | Non, un ticket |
+| La part de secours a triplé | Demain matin |
+
+## Promettre un chiffre
+
+« Le service doit toujours marcher » n’est pas un objectif, c’est un vœu. On choisit une mesure et un seuil.
+
+= SLI : Mesure de ce que vit le client, comme la part de réponses correctes en moins de 300 ms.
+= SLO : Objectif chiffré fixé sur cette mesure, par exemple 99,5 % sur trente jours.
+= Budget d’erreur : Part d’échecs que l’objectif autorise. À 99,5 %, c’est 0,5 %.
+
+Le **budget d’erreur** change les conversations. À 99,5 % sur un mois, on a le droit d’échouer une demande sur deux cents. Tant qu’il reste du budget, on livre des nouveautés. Quand il est épuisé, on arrête les nouveautés et l’on répare. Plus besoin de se disputer : le compteur décide.
+
+\`\`\`python
+def budget(objectif, demandes, echecs):
+    permis = demandes * (1 - objectif)
+    return permis, echecs, 1 - echecs / permis   # ce qui reste
+
+for nom, obj, n, e in (("semaine calme", .995, 70_000, 90),
+                       ("mois entier", .995, 300_000, 1230),
+                       ("après l'incident", .995, 300_000, 1680)):
+    p, f, reste = budget(obj, n, e)
+    suite = "on livre" if reste > .1 else "on répare d'abord"
+    print(f"{nom:17} {f:4} ratés sur {p:4.0f} permis : {suite}")
+\`\`\`
+
+\`\`\`resultat
+semaine calme       90 ratés sur  350 permis : on livre
+mois entier       1230 ratés sur 1500 permis : on livre
+après l'incident  1680 ratés sur 1500 permis : on répare d'abord
+\`\`\`
+
+Notez que 100 % est un mauvais objectif. Il interdit tout changement, coûte une fortune, et le téléphone du client, lui, n’est pas fiable à 100 %.
+
+## La vitesse de consommation
+
+Faut-il réveiller quelqu’un pour 2 % d’erreurs ? Cela dépend de la **vitesse** à laquelle le budget brûle.
+
+\`\`\`python
+def vitesse(part_erreurs, objectif=.995):
+    return part_erreurs / (1 - objectif)
+
+for part in (.005, .02, .05, .10, 1):
+    v = vitesse(part)
+    jours = 30 / v
+    quoi = ("rien" if v <= 1 else "un ticket" if v < 6 else
+            "un message demain" if v < 14 else "réveiller")
+    print(f"{part:6.1%} d'erreurs : budget vidé en {jours:5.1f} jours, {quoi}")
+\`\`\`
+
+\`\`\`resultat
+  0.5% d'erreurs : budget vidé en  30.0 jours, rien
+  2.0% d'erreurs : budget vidé en   7.5 jours, un ticket
+  5.0% d'erreurs : budget vidé en   3.0 jours, un message demain
+ 10.0% d'erreurs : budget vidé en   1.5 jours, réveiller
+100.0% d'erreurs : budget vidé en   0.2 jours, réveiller
+\`\`\`
+
+Un feu de paille de trente secondes ne réveille personne. Une hémorragie, si. En pratique, on regarde deux fenêtres à la fois, une heure et cinq minutes : la première prouve que c’est sérieux, la seconde que cela **continue**.
+
+## Éteindre le bruit
+
+\`\`\`python
+import random
+h = random.Random(2)
+charge = [81 + h.gauss(0, 3) for _ in range(480)]       # une par minute
+
+def compter(charge, haut=80, bas=80, pendant=1):
+    alertes, active, n = 0, False, 0
+    for x in charge:
+        n = n + 1 if x > haut else 0
+        if not active and n >= pendant:
+            active = True; alertes += 1
+        if active and x < bas:
+            active = False
+    return alertes
+
+print("seuil simple             :", compter(charge), "alertes en 8 h")
+print("dépassé pendant 5 min    :", compter(charge, pendant=5))
+print("et fini sous 72 seulement :", compter(charge, bas=72, pendant=5))
+\`\`\`
+
+\`\`\`resultat
+seuil simple             : 122 alertes en 8 h
+dépassé pendant 5 min    : 15
+et fini sous 72 seulement : 2
+\`\`\`
+
+Deux petits réglages, une durée minimale et un seuil de fin plus bas que le seuil de début, font passer de plus de cent alertes à deux. Et la bonne question reste : fallait-il une alerte sur le processeur ? Si les clients ne sentent rien, non.
+
+!attention Chaque alerte qui a sonné pour rien se corrige ou se supprime **la semaine même**. Une équipe qui reçoit plus de deux réveils par garde s’épuise, puis cesse d’écouter. L’alarme de trop en tue dix autres. Au Luxembourg, l’astreinte est aussi une question de droit du travail : repos, compensation, accord écrit. On en parle avant de distribuer les téléphones.
+
+## Et pour l’IA ?
+
+Une alerte sur la qualité ne réveille presque jamais. Un modèle qui vieillit n’est pas un incendie. On l’annonce le matin. Il y a deux exceptions : une réponse dangereuse, et une réponse absurde en série. Quarante-sept jours pour Dudelange, trois cents fois de suite, méritent un réveil.
+
+? Le budget d’erreur du mois est épuisé le 18. Que fait l’équipe ?
+~ Elle change l’objectif
+~ Elle livre plus vite
++ Elle suspend les nouveautés et travaille sur la fiabilité
+~ Elle éteint les mesures
+> C’est toute l’utilité du budget : la règle est connue d’avance, et elle vaut pour tout le monde, même pour l’idée de Gervaise.
+
+?! L’objectif est de 99,9 % des pages en moins d’une seconde, avec 10 000 pages par jour. Combien de pages peuvent être lentes en trente jours ? Une panne totale de vingt minutes, à l’heure de pointe avec 40 pages par minute, tient-elle dans le budget ?
+> Permis : 10 000 × 30 × 0,1 % = 300 pages. La panne : 20 × 40 = 800 pages. Le budget est dépassé près de trois fois, en vingt minutes.
+> Deux conclusions possibles. Soit 99,9 % est un vrai besoin, et il faut deux zones, un retour automatique et une astreinte. Soit personne n’en a besoin, et 99,5 % suffit : 1 500 pages permises. C’est une décision de prix, à prendre avec Gervaise.
+
+!scene Lucien dort. Le téléphone ne sonne pas. À 3 h, inquiet, il se lève pour vérifier que l’alarme fonctionne. Elle fonctionne. Il en règle une nouvelle : « Lucien debout après minuit, sans raison ». Perrine la reçoit le matin.
+
+!retenir Une alerte réveille si un client souffre, si l’on peut agir, si c’est urgent et si une consigne existe. Un objectif chiffré donne un budget d’erreur, et le budget décide entre livrer et réparer. On alerte sur la vitesse à laquelle il brûle. Toute alerte inutile se corrige dans la semaine.
+
+# Le monde a changé sans prévenir | 4
+
+En mai, le Pigeonnier signe avec un vendeur de sacs de croquettes. Des sacs de vingt kilos. En juin, le modèle est toujours là, fidèle, instruit, dépassé. Il n’a presque jamais vu vingt kilos. « Je ne le juge pas, dit Omer. Moi non plus, au début. »
+
+%base
+# python
+%fichier communes.csv
+commune;km;tournee
+Bettembourg;2;Sud
+Dudelange;7;Sud
+Esch-sur-Alzette;15;Sud
+Differdange;24;Sud
+Luxembourg;14;Centre
+Mondorf-les-Bains;20;Est
+Remich;28;Est
+Grevenmacher;42;Est
+Echternach;48;Est
+Mersch;32;Nord
+Ettelbruck;45;Nord
+Diekirch;48;Nord
+Wiltz;68;Nord
+Clervaux;76;Nord
+%fichier modele.py
+"""Le modèle de Perrine : combien d'heures avant la livraison ?"""
+
+VERSION = "delai-2.3"
+
+def prevoir(km, poids, express=False, charge=1.0):
+    heures = 7 + 0.16 * km + 0.4 * poids + 9 * (charge - 1)
+    if express:
+        heures -= 4
+    return round(max(2.0, heures), 1)
+%prepare
+import random, datetime, csv, json, math
+h = random.Random(12)
+villes = [l.split(";") for l in open("communes.csv", encoding="utf-8").read().split("\\n")[1:] if l]
+poidsv = [6, 9, 14, 8, 26, 3, 3, 4, 4, 5, 5, 4, 5, 4]
+j0 = datetime.date(2025, 12, 1)
+def charge(d):
+    c = {12: 1.0, 11: 1.15}.get(d.month, .8)
+    if d.month == 12: c = 1.0 + 1.3 * math.exp(-((d.day - 17) / 6) ** 2)
+    return c * {5: .55, 6: 0}.get(d.weekday(), 1)
+n = 0
+with open("colis.csv", "w", encoding="utf-8") as f:
+    f.write("numero;date;heure;commune;km;poids;type;delai;retard\\n")
+    for k in range(365):
+        d = j0 + datetime.timedelta(days=k); c = charge(d)
+        for _ in range(int(round(38 * c + h.gauss(0, 2.5) * (c > 0)))):
+            n += 1; v = h.choices(villes, poidsv)[0]
+            p = round(min(30, h.lognormvariate(.7, .8)), 1); e = h.random() < .18
+            t = max(1.5, 7 + .16 * int(v[1]) + .4 * p - 4 * e + 9 * (c - .8) + h.gauss(0, 2.2))
+            f.write(f"CP{n:05d};{d};{h.randint(7, 17):02d}:{h.randint(0, 59):02d};{v[0]};{v[1]};{p};{'express' if e else 'normal'};{t:.1f};{int(t > (12 if e else 24))}\\n")
+%fin
+
+## La dérive des entrées
+
+Un modèle apprend une photo du monde. Le monde continue. Quand les entrées ne ressemblent plus à celles de l’apprentissage, on parle de **dérive des données**.
+
+| Cause | Exemple |
+| Un nouveau client | Les croquettes |
+| Une saison | Les pneus en novembre |
+| Un changement de source | Une balance réglée en livres |
+| Une nouvelle règle | Les colis de plus de 25 kg acceptés |
+| Un événement | Le tram en travaux pendant trois mois |
+
+= Dérive des données : Changement de la distribution des entrées par rapport à celles de l’apprentissage.
+= PSI : Nombre qui mesure l’écart entre deux distributions découpées en tranches.
+
+## Mesurer avec le PSI
+
+L’idée est simple. On découpe les anciennes valeurs en dix tranches égales. On regarde quelle part des nouvelles valeurs tombe dans chaque tranche. Si tout va bien, on trouve encore 10 % partout.
+
+\`\`\`python
+import numpy as np, pandas as pd
+
+def psi(ancien, nouveau, tranches=10):
+    bords = np.quantile(ancien, np.linspace(0, 1, tranches + 1))[1:-1]
+    a = np.bincount(np.searchsorted(bords, ancien), minlength=tranches)
+    n = np.bincount(np.searchsorted(bords, nouveau), minlength=tranches)
+    a = np.clip(a / a.sum(), .001, None)
+    n = np.clip(n / n.sum(), .001, None)
+    return float(((n - a) * np.log(n / a)).sum())
+
+c = pd.read_csv("colis.csv", sep=";")
+avant = c[c["date"] < "2026-05-01"]["poids"].to_numpy()
+mai = c[c["date"].str[:7] == "2026-05"]["poids"].to_numpy()
+g = np.random.default_rng(3)
+croquettes = np.r_[mai, g.normal(20, .4, len(mai) // 4)]
+livres = mai * 2.2046
+
+for nom, x in (("mai normal", mai), ("avec croquettes", croquettes),
+               ("balance en livres", livres)):
+    v = psi(avant, x)
+    avis = "stable" if v < .1 else "à surveiller" if v < .25 else "à traiter"
+    print(f"{nom:18} moyenne {x.mean():4.1f}  PSI {v:.2f}  {avis}")
+\`\`\`
+
+\`\`\`resultat
+mai normal         moyenne  2.9  PSI 0.01  stable
+avec croquettes    moyenne  6.3  PSI 0.26  à traiter
+balance en livres  moyenne  6.3  PSI 0.94  à traiter
+\`\`\`
+
+Les seuils 0,10 et 0,25 sont des habitudes, pas des lois. Ils viennent du monde du crédit. On les ajuste en regardant ce que l’on aurait eu comme alertes l’an dernier.
+
+\`\`\`python
+import matplotlib.pyplot as plt
+
+b = np.arange(0, 25, 1)
+fig, ax = plt.subplots(figsize=(8, 3.6))
+ax.hist(avant, b, density=True, color="#9ccbe8", label="appris")
+ax.hist(croquettes, b, density=True, histtype="step", lw=2.4,
+        color="#e30613", label="reçu en mai")
+ax.annotate("les croquettes", xy=(20, .11), xytext=(12.5, .17),
+            arrowprops={"arrowstyle": "->"})
+ax.set_xlabel("poids (kg)"); ax.set_ylabel("part des colis")
+ax.legend(frameon=False)
+\`\`\`
+
+\`\`\`figure
+ia7/croquettes
+La moyenne dit que quelque chose a changé. Le dessin montre quoi : un nouveau groupe de colis.
+\`\`\`
+
+## Petite quantité, grande prudence
+
+Avec trente colis, le PSI est grand par pur hasard. Vérifions.
+
+\`\`\`python
+for n in (30, 100, 300, 1000):
+    v = [psi(avant, g.choice(avant, n)) for _ in range(200)]
+    print(f"{n:4} colis identiques : PSI moyen {np.mean(v):.2f},"
+          f" jusqu'à {np.quantile(v, .95):.2f}")
+\`\`\`
+
+\`\`\`resultat
+  30 colis identiques : PSI moyen 0.45, jusqu'à 1.03
+ 100 colis identiques : PSI moyen 0.10, jusqu'à 0.19
+ 300 colis identiques : PSI moyen 0.03, jusqu'à 0.06
+1000 colis identiques : PSI moyen 0.01, jusqu'à 0.02
+\`\`\`
+
+Trente colis tirés du **même** monde donnent déjà une alerte. On attend donc d’avoir assez de données, quelques centaines au moins, ou l’on élargit la fenêtre.
+
+## Une dérive est-elle grave ?
+
+Pas toujours. Si l’entrée qui dérive compte peu pour le modèle, rien ne change. Si le modèle répond bien aussi dans la nouvelle zone, rien ne change non plus.
+
+%matrice Que faire d’une dérive ? : Entrée importante, qualité en baisse = Agir : corriger la source ou réentraîner > Entrée importante, qualité stable = Surveiller de près > Entrée peu importante, qualité en baisse = Chercher ailleurs > Entrée peu importante, qualité stable = Noter, et passer à autre chose
+
+!attention Avant de crier à la dérive du monde, cherchez la **panne**. Neuf fois sur dix, un changement brutal vient d’une source : unité, format, colonne décalée, filtre oublié. Le monde change en semaines. Les fichiers changent en une nuit.
+
+? Le PSI du poids passe de 0,03 à 1,1 entre lundi et mardi. Quelle est la cause la plus probable ?
+~ Les gens achètent plus lourd
++ Une source a changé : unité, format ou balance
+~ Le modèle a vieilli
+~ C’est l’hiver
+> Le monde ne change pas en une nuit. On compare d’abord quelques valeurs avec la réalité, balance en main.
+
+?! Le PSI ne marche pas tel quel pour des catégories comme la commune. Écrivez une version pour catégories et testez-la avec un mois où Clervaux reçoit six fois plus de colis.
+> \`\`\`python
+> def psi_cat(a, n):
+>     p = pd.DataFrame({"a": a.value_counts(normalize=True),
+>                       "n": n.value_counts(normalize=True)})
+>     p = p.fillna(0).clip(lower=.001)
+>     p["psi"] = (p["n"] - p["a"]) * np.log(p["n"] / p["a"])
+>     return p.sort_values("psi", ascending=False)
+>
+> m = c[c["date"].str[:7] == "2026-05"]
+> cl = m[m["commune"] == "Clervaux"]
+> r = psi_cat(c["commune"], pd.concat([m] + [cl] * 5)["commune"])
+> print("PSI :", round(r["psi"].sum(), 2))
+> print(r.head(2).to_string(float_format="%.3f"))
+> \`\`\`
+> \`\`\`resultat
+> PSI : 0.33
+>                a     n   psi
+> commune
+> Clervaux   0.038 0.206 0.283
+> Luxembourg 0.254 0.208 0.009
+> \`\`\`
+> Le détail par catégorie donne la réponse avant la question : c’est Clervaux. Un nombre total alerte, le détail explique.
+
+!scene On apprend au modèle les croquettes. Turbo, lui, a appris tout seul : un sac s’est percé au quai, et il a dérivé dans cette direction. Son PSI, ce jour-là, dépassait largement 0,25.
+
+!retenir Les entrées changent, le modèle reste sur sa photo. Le PSI mesure l’écart entre avant et maintenant, tranche par tranche : on surveille au-delà de 0,1 et l’on agit vers 0,25. Il faut quelques centaines de lignes. Un changement brutal est presque toujours une panne de source.
+
+# La vérité arrive en retard | 4
+
+Le modèle annonce : « ce client ne reviendra pas ». A-t-il raison ? On le saura dans six mois. En attendant, il en annonce quarante autres. Gervaise trouve que c’est une façon confortable d’exercer un métier. « Comme les voyants, dit-elle. Mais avec des décimales. »
+
+## Quand connaît-on la vérité ?
+
+| Prévision | Vérité connue après |
+| Délai de livraison | Un jour |
+| Camionnettes nécessaires | Un jour |
+| Colis perdu | Trois semaines |
+| Client qui part | Six mois |
+| Panne d’une camionnette | Parfois jamais, si on la répare avant |
+
+La dernière ligne est troublante. Si l’on agit à cause de la prévision, on **empêche** la vérité d’apparaître. Pour savoir si le modèle a raison, il faut parfois laisser un petit groupe sans action, quand c’est sans danger et sans injustice.
+
+= Vérité terrain : Réponse exacte, connue après coup, à laquelle on compare la prévision.
+= Dérive de concept : Changement du lien entre les entrées et la réponse. Les mêmes entrées ne donnent plus la même réponse.
+
+## Quand le lien change
+
+La dérive de **concept** est différente de celle du chapitre précédent. Les colis sont les mêmes. Mais un chantier ajoute deux heures vers le nord. Aucune entrée n’a bougé, et le modèle se trompe quand même.
+
+\`\`\`python
+import pandas as pd, numpy as np
+from modele import prevoir
+
+c = pd.read_csv("colis.csv", sep=";")
+c = c[c["type"] == "normal"].copy()
+nord = ["Mersch", "Ettelbruck", "Diekirch", "Wiltz", "Clervaux"]
+travaux = c["commune"].isin(nord) & (c["date"] >= "2026-06-15")
+c.loc[travaux, "delai"] += 3.5
+c["prevu"] = [prevoir(k, p) for k, p in zip(c["km"], c["poids"])]
+c["ecart"] = c["delai"] - c["prevu"]
+c["mois"] = c["date"].str[:7]
+c["zone"] = np.where(c["commune"].isin(nord), "nord", "reste")
+t = c[c["mois"] >= "2026-03"].pivot_table(index="mois", columns="zone",
+                                          values="ecart")
+print(t.round(1))
+\`\`\`
+
+\`\`\`resultat
+zone     nord  reste
+mois
+2026-03  -0.2   -0.5
+2026-04  -0.2   -0.3
+2026-05  -0.3   -0.4
+2026-06   1.5   -0.4
+2026-07   3.0   -0.1
+2026-08   3.1   -0.3
+2026-09   3.3   -0.5
+2026-10   3.3   -0.4
+2026-11   6.2    2.7
+\`\`\`
+
+On regarde l’écart **signé**, pas seulement sa taille. Un écart moyen proche de zéro est bon signe. Un écart qui devient nettement positif dans une seule zone raconte une histoire. Ici, elle commence en juin et se passe au nord. Novembre raconte autre chose : les **deux** zones montent ensemble. C’est la foule d’avant Noël, que ce modèle ne connaît pas.
+
+## Ne pas juger trop tôt
+
+Le 1er du mois, on mesure la qualité de la veille. Mais les colis en retard ne sont pas encore livrés ! On ne juge que les colis rapides, et tout paraît magnifique.
+
+\`\`\`python
+g = np.random.default_rng(4)
+reel = g.gamma(4, 5, 5000)                        # délais en heures
+depart = g.uniform(0, 72, 5000)                   # expédiés sur 3 jours
+for maintenant in (72, 84, 96, 144):
+    connus = depart + reel <= maintenant
+    print(f"à {maintenant:3} h : {connus.mean():4.0%} connus,"
+          f" délai moyen {reel[connus].mean():4.1f} h"
+          f" (vrai : {reel.mean():.1f})")
+\`\`\`
+
+\`\`\`resultat
+à  72 h :  73% connus, délai moyen 18.3 h (vrai : 20.1)
+à  84 h :  88% connus, délai moyen 18.8 h (vrai : 20.1)
+à  96 h :  97% connus, délai moyen 19.4 h (vrai : 20.1)
+à 144 h : 100% connus, délai moyen 20.1 h (vrai : 20.1)
+\`\`\`
+
+Le remède : ne mesurer que des groupes **mûrs**, dont presque toutes les réponses sont arrivées. On regarde donc les colis d’il y a quatre jours, pas ceux d’hier. Ce retard est le prix de l’honnêteté.
+
+## En attendant la vérité
+
+Quand elle tarde, on surveille des signes indirects.
+
+- Les entrées ont-elles dérivé ?
+- Les réponses ont-elles changé ? Deux fois plus de « client perdu » cette semaine ?
+- Le modèle est-il moins sûr de lui ?
+- Les gens corrigent-ils plus souvent sa réponse ?
+- Une méthode très simple dit-elle tout autre chose ?
+
+Et l’on peut acheter un peu de vérité : chaque semaine, un expert examine cinquante cas tirés au hasard. C’est peu, c’est cher, et c’est irremplaçable.
+
+\`\`\`python
+def precision(justes, n):
+    p = justes / n
+    marge = 1.96 * (p * (1 - p) / n) ** .5
+    return p, marge
+for justes, n in ((44, 50), (176, 200), (880, 1000)):
+    p, m = precision(justes, n)
+    print(f"{justes} justes sur {n} : {p:.0%}, à {m:.0%} près")
+\`\`\`
+
+\`\`\`resultat
+44 justes sur 50 : 88%, à 9% près
+176 justes sur 200 : 88%, à 5% près
+880 justes sur 1000 : 88%, à 2% près
+\`\`\`
+
+Cinquante cas donnent 88 %, à neuf points près. Assez pour voir une catastrophe, pas pour voir une petite baisse. En cumulant quatre semaines, on y voit déjà mieux.
+
+!attention Un modèle change parfois le monde qu’il observe. S’il annonce un long délai à Clervaux, les habitants commandent moins, donc il y a moins de colis, donc on y va moins souvent, donc le délai s’allonge. Le modèle a eu raison… à cause de lui-même. On garde un œil humain sur ces cercles.
+
+? Aucune entrée n’a dérivé, mais l’erreur au nord augmente depuis trois semaines. De quoi s’agit-il ?
+~ Une dérive des données
++ Une dérive de concept : le lien entre distance et délai a changé
+~ Un problème de réseau
+~ Un hasard
+> Les colis sont les mêmes, le monde répond autrement. Ici, un chantier.
+
+?! Écrivez une alerte simple : la moyenne de l’écart signé sur les 200 derniers colis mûrs d’une zone dépasse 1,5 heure en valeur absolue. À quelle date aurait-elle sonné pour le nord ?
+> \`\`\`python
+> n = c[(c["zone"] == "nord") & (c["date"] >= "2026-04-01")].copy()
+> n["moy"] = n["ecart"].rolling(200).mean()
+> a = n[n["moy"].abs() > 1.5]
+> print("avant les travaux, au pire :",
+>       round(n[n["date"] < "2026-06-15"]["moy"].abs().max(), 1), "h")
+> print("première alerte :", a.iloc[0]["date"])
+> \`\`\`
+> \`\`\`resultat
+> avant les travaux, au pire : 0.3 h
+> première alerte : 2026-07-07
+> \`\`\`
+> Trois semaines après le début du chantier, le temps de réunir assez de colis. Avec 100 colis, elle aurait sonné plus tôt, mais aussi plus souvent pour rien. C’est toujours le même marché entre vitesse et certitude.
+
+!scene « Il y a un chantier sur la route du nord, annonce Perrine, le modèle vient de le découvrir. » Eugène, le chauffeur, lève les yeux de son café. « Le 15 juin. Je vous l’ai dit. » On regarde ses messages. Il l’avait dit. On ajoute Eugène à la liste des capteurs.
+
+!retenir La vérité arrive avec un délai : on ne juge que des groupes mûrs. Une dérive de concept change le lien entre les entrées et la réponse, sans que les entrées bougent. On suit l’écart signé, par zone et par groupe. En attendant, on regarde des signes indirects, et l’on fait vérifier des cas tirés au hasard. Et l’on écoute les chauffeurs.
+
+# Faut-il le renvoyer à l’école ? | 4
+
+« On le réentraîne chaque nuit ! » propose Lucien. « Pourquoi ? » demande Perrine. « Pour qu’il soit frais. » Elle réfléchit. « Il n’est pas un poisson. » Un modèle qui réapprend chaque nuit peut aussi oublier chaque nuit, ou apprendre une bêtise de la veille.
+
+## Trois rythmes
+
+| Rythme | Quand | Risque |
+| À date fixe | Chaque mois | Trop souvent, ou trop tard |
+| Sur signal | Dérive ou qualité en baisse | Il faut une bonne mesure |
+| À la main | Une nouveauté connue : croquettes, chantier | Dépend d’une personne |
+
+La plupart des équipes combinent : une date fixe prudente, **plus** un signal, et la possibilité de le faire à la main.
+
+%flux Un réentraînement complet : Un signal ou une date > Contrôle des données récentes > Entraînement > Comparaison avec le champion, sur les mêmes données > Ombre, puis canari > Un humain approuve
+
+Chaque flèche peut dire non. La plupart du temps, la bonne issue est « on garde l’ancien ».
+
+= Réentraînement : Nouvel apprentissage d’un modèle sur des données plus récentes, suivi de toutes les vérifications.
+
+## Combien de passé garder ?
+
+Faut-il apprendre sur trois mois ou sur trois ans ? Peu de passé : le modèle suit vite, mais il oublie Noël. Beaucoup de passé : il est stable, mais il croit encore au monde d’hier.
+
+\`\`\`python
+import pandas as pd
+from sklearn.linear_model import LinearRegression
+
+c = pd.read_csv("colis.csv", sep=";")
+c["express"] = (c["type"] == "express").astype(int)
+c["nord"] = c["km"] * c["commune"].isin(
+    ["Mersch", "Ettelbruck", "Diekirch", "Wiltz", "Clervaux"])
+change = c["date"] >= "2026-08-01"                 # un pont est fermé
+c.loc[change, "delai"] += .07 * c.loc[change, "nord"]
+col = ["km", "poids", "express", "nord"]
+j = pd.to_datetime(c["date"])
+
+def tester(jour, passe):
+    fin = pd.Timestamp(jour)
+    a = (j < fin) & (j >= fin - pd.Timedelta(days=passe))
+    t = (j >= fin) & (j < fin + pd.Timedelta(days=30))
+    m = LinearRegression().fit(c.loc[a, col], c.loc[a, "delai"])
+    return (m.predict(c.loc[t, col]) - c.loc[t, "delai"]).abs().mean()
+
+print("testé en      ", *("30 j", "90 j", "240 j"), sep="  ")
+for jour in ("2026-07-01", "2026-08-05", "2026-10-01"):
+    print(jour, *(f"{tester(jour, p):7.2f}" for p in (30, 90, 240)))
+\`\`\`
+
+\`\`\`resultat
+testé en        30 j  90 j  240 j
+2026-07-01    1.91    1.92    2.28
+2026-08-05    2.26    2.27    2.29
+2026-10-01    1.81    1.92    2.16
+\`\`\`
+
+Lisez les lignes dans l’ordre. Le 5 août, juste après la fermeture du pont, personne ne sait encore : les trois se trompent autant. En octobre, le passé court a tout appris. Le passé long croit toujours à l’ancien pont. Mais le passé de trente jours n’a jamais vu Noël. Un compromis fréquent : garder beaucoup de passé, mais donner plus de **poids** aux semaines récentes.
+
+## Le réentraînement automatique et ses garde-fous
+
+\`\`\`python
+def decider(champion, pretendant, n_test, controle_ok):
+    if not controle_ok:
+        return "arrêt : données douteuses"
+    if n_test < 500:
+        return "arrêt : pas assez de cas récents"
+    gain = 1 - pretendant["erreur"] / champion["erreur"]
+    if gain < .02:
+        return f"on garde le champion (gain {gain:.1%})"
+    perdants = [g for g in champion["groupes"]
+                if pretendant["groupes"][g] > 1.2 * champion["groupes"][g]]
+    if perdants:
+        return "refus : " + ", ".join(perdants) + " y perd"
+    return f"à proposer à un humain (gain {gain:.1%})"
+
+ch = {"erreur": 2.10, "groupes": {"Clervaux": 2.4, "express": 2.0}}
+print(decider(ch, {"erreur": 2.08, "groupes": {}}, 900, True))
+print(decider(ch, {"erreur": 1.90, "groupes":
+      {"Clervaux": 3.1, "express": 1.7}}, 900, True))
+print(decider(ch, {"erreur": 1.90, "groupes":
+      {"Clervaux": 2.3, "express": 1.9}}, 900, True))
+print(decider(ch, {"erreur": 1.20, "groupes": {}}, 900, False))
+\`\`\`
+
+\`\`\`resultat
+on garde le champion (gain 1.0%)
+refus : Clervaux y perd
+à proposer à un humain (gain 9.5%)
+arrêt : données douteuses
+\`\`\`
+
+Regardez le dernier cas. L’erreur est tombée à 1,2 : magnifique, donc **suspecte**. Les données étaient douteuses. Un gain spectaculaire est plus souvent une fuite du futur qu’un miracle.
+
+## Se nourrir de soi-même
+
+Un danger discret : le modèle apprend sur des données qu’il a lui-même produites. Il choisit quels colis partent en premier. Ces colis arrivent vite. Il en conclut que les colis de ce type sont rapides. Il les choisit encore plus.
+
+On garde une petite part de décisions **au hasard**, ou prises autrement, et l’on note dans les données ce qui vient d’un humain et ce qui vient du modèle.
+
+!attention Réentraîner n’est pas gratuit. Au calcul s’ajoutent l’évaluation, la relecture, la livraison, et le risque de casser quelque chose qui marchait. Réentraîner chaque nuit un modèle qui ne vieillit qu’en six mois, c’est prendre 180 risques pour un seul besoin.
+
+? Le prétendant a une erreur trois fois plus petite que le champion. Que fait-on ?
+~ On le met en service tout de suite
++ On cherche une fuite du futur ou une donnée fausse
+~ On fête cela
+~ On supprime le champion
+> Un progrès énorme et soudain est presque toujours une erreur de préparation. On vérifie, puis on fête.
+
+?! Le modèle perd environ 0,05 heure de précision par mois. Un réentraînement coûte 400 euros de travail et de calcul. Chaque dixième d’heure d’erreur coûte 90 euros par mois. Quel rythme choisir ?
+> \`\`\`python
+> def cout(mois):                       # par mois, si l'on refait tous les n
+>     erreur_moyenne = .05 * (mois - 1) / 2
+>     return 400 / mois + 900 * erreur_moyenne
+> for m in (1, 2, 3, 4, 6, 12):
+>     print(f"tous les {m:2} mois : {cout(m):5.0f} euros par mois")
+> \`\`\`
+> \`\`\`resultat
+> tous les  1 mois :   400 euros par mois
+> tous les  2 mois :   222 euros par mois
+> tous les  3 mois :   178 euros par mois
+> tous les  4 mois :   168 euros par mois
+> tous les  6 mois :   179 euros par mois
+> tous les 12 mois :   281 euros par mois
+> \`\`\`
+> Le meilleur rythme est d’environ quatre mois. Chaque nuit coûterait soixante-dix fois plus. Et en cas de signal, on n’attend pas la date.
+
+!scene Le modèle rentre de l’école. Il connaît les croquettes et le pont fermé. Il a oublié Noël. « On avait gardé seulement trois mois », avoue Lucien. On est le 29 novembre. Perrine regarde le calendrier, puis Lucien, puis le calendrier.
+
+!retenir On réentraîne à une date prudente, sur un signal, ou à la main quand on connaît la nouveauté. Le prétendant affronte le champion sur les mêmes données récentes, et chaque étape peut dire non. Peu de passé suit vite, beaucoup de passé se souvient de Noël. Un gain spectaculaire est suspect.
+
+# Nourrir un géant | 4
+
+Gervaise veut un assistant qui répond aux clients. Lucien propose d’héberger un modèle de langage « chez nous ». Il a repéré une place, à côté de la machine à café. La fiche technique du serveur dit : 10 kilowatts. La machine à café en consomme 1,5, et elle fait déjà sauter les plombs.
+
+## Louer les réponses ou louer la machine ?
+
+| Critère | Payer à la réponse | Louer une carte graphique |
+| Mise en route | Une heure | Des semaines |
+| Coût à vide | Zéro | Le même qu’à plein |
+| Très gros volume | Peut devenir cher | Peut devenir avantageux |
+| Données | Chez un fournisseur, contrat à lire | Où l’on veut |
+| Entretien | Aucun | Une personne au moins |
+
+\`\`\`python
+def par_reponse(q_jour, entree=1500, sortie=250, p_e=2, p_s=10):
+    return q_jour * 30 * (entree * p_e + sortie * p_s) / 1e6
+
+machine = 2.5 * 24 * 30                       # une carte louée, 2,50 l'heure
+print("questions/jour   à la réponse   carte louée + entretien")
+for q in (200, 2000, 20_000, 60_000):
+    n = -(-q // 40_000)                       # une carte sert 40 000 q./jour
+    print(f"{q:12,}   {par_reponse(q):11,.0f}"
+          f"   {n * machine + 1500:11,.0f}".replace(",", " "))
+\`\`\`
+
+\`\`\`resultat
+questions/jour   à la réponse   carte louée + entretien
+         200            33         3 300
+       2 000           330         3 300
+      20 000         3 300         3 300
+      60 000         9 900         5 100
+\`\`\`
+
+Les prix sont des exemples, dans la même monnaie. La forme, elle, est solide : à la réponse, le coût suit l’usage. Avec une machine, il tombe d’un coup dès la première question. Pour deux cents questions par jour, la réponse est évidente. Pour soixante mille, il faut calculer.
+
+## Pourquoi c’est lourd
+
+Un modèle de langage est une énorme table de nombres. Pour répondre, il en relit une grande partie **à chaque morceau de mot**. Il faut donc qu’elle tienne dans la mémoire de la carte graphique.
+
+\`\`\`python
+def memoire(milliards, bits):
+    return milliards * bits / 8                   # en Go
+for m in (8, 70, 400):
+    print(f"{m:3} milliards :", ", ".join(
+        f"{b} bits {memoire(m, b):4.0f} Go" for b in (16, 8, 4)))
+\`\`\`
+
+\`\`\`resultat
+  8 milliards : 16 bits   16 Go, 8 bits    8 Go, 4 bits    4 Go
+ 70 milliards : 16 bits  140 Go, 8 bits   70 Go, 4 bits   35 Go
+400 milliards : 16 bits  800 Go, 8 bits  400 Go, 4 bits  200 Go
+\`\`\`
+
+Écrire chaque nombre sur quatre bits au lieu de seize divise la taille par quatre. On appelle cela la **quantification**. La qualité baisse un peu, parfois sans que personne le voie. On vérifie avec son propre jeu de questions, jamais avec la promesse d’un site.
+
+= Quantification : Écriture des nombres d’un modèle avec moins de bits, pour qu’il prenne moins de place et aille plus vite.
+= Traitement continu : Façon de faire avancer plusieurs réponses ensemble, en ajoutant une nouvelle demande dès qu’une place se libère.
+
+## Deux temps à mesurer
+
+Le client voit deux choses : combien de temps avant **le premier mot**, puis à quelle vitesse le texte **défile**.
+
+| Mesure | Bon repère |
+| Temps avant le premier mot | Moins d’une seconde |
+| Vitesse de défilement | Plus vite que l’on ne lit : 10 à 15 morceaux de mots par seconde |
+
+Afficher le texte au fur et à mesure change tout : une réponse de six secondes paraît rapide si elle commence tout de suite.
+
+## Servir plusieurs personnes à la fois
+
+Une carte graphique qui répond à une seule personne s’ennuie. Si l’on regroupe huit demandes, elle les fait avancer ensemble, presque au même prix. Mais regrouper bêtement oblige les courtes à attendre les longues.
+
+\`\`\`python
+import random, heapq
+h = random.Random(1)
+longueurs = [h.choice([40, 60, 80, 400]) for _ in range(64)]
+places = 8
+
+groupes = [longueurs[i:i + places] for i in range(0, 64, places)]
+fixe, t = [], 0
+for grp in groupes:
+    t += max(grp)                    # tout le groupe attend le plus long
+    fixe += [t] * len(grp)
+
+libres, continu = [0] * places, []
+for l in longueurs:                  # une place libre, une demande entre
+    fin = heapq.heappop(libres) + l
+    continu.append(fin); heapq.heappush(libres, fin)
+
+for nom, x in (("par groupes fixes", fixe), ("en continu", continu)):
+    print(f"{nom:18} fini au pas {max(x):5},"
+          f" attente moyenne {sum(x) / 64:5.0f}")
+\`\`\`
+
+\`\`\`resultat
+par groupes fixes  fini au pas  2880, attente moyenne  1560
+en continu         fini au pas  1600, attente moyenne   739
+\`\`\`
+
+C’est comme un manège où l’on peut monter dès qu’une place se libère, au lieu d’attendre que tout le monde descende. Les serveurs spécialisés, comme vLLM, le font tout seuls.
+
+## Dépenser moins
+
+1. **Un modèle plus petit** pour les questions simples, un grand pour les autres.
+2. **Garder en mémoire le début commun** des demandes, comme les consignes.
+3. **Raccourcir** les documents envoyés.
+4. **Traiter la nuit, par lot**, ce qui n’est pas urgent : souvent moitié prix.
+5. **Limiter la longueur** des réponses.
+
+!attention Les cartes graphiques se louent à l’heure, et une carte oubliée un mois coûte plus qu’une camionnette d’occasion. Étiquette, propriétaire, arrêt automatique : les règles du premier module valent double ici.
+
+? Deux cents questions par jour, un assistant pour les clients. Que conseiller ?
++ Payer à la réponse, avec un contrat relu
+~ Acheter quatre cartes graphiques
+~ Installer un serveur près de la machine à café
+~ Entraîner son propre modèle
+> À ce volume, une machine passerait sa journée à attendre. On paie l’usage, et l’on recalcule si l’usage est multiplié par cinquante.
+
+?! Un modèle de 70 milliards de nombres, quantifié sur 4 bits, doit tenir dans une carte de 48 Go. Il faut ajouter environ 1 Go de mémoire de travail par conversation en cours. Combien de conversations à la fois ? Et sur 8 bits ?
+> Sur 4 bits : 70 × 4 / 8 = 35 Go. Il reste 13 Go, donc environ 12 conversations, avec une petite marge.
+> Sur 8 bits : 70 Go. Cela ne tient pas dans une carte de 48. Il en faut deux, soit 96 Go, et il reste 26 Go, donc environ 25 conversations. Deux fois plus cher, deux fois plus de places, et une qualité un peu meilleure. On mesure avec ses propres questions avant de choisir.
+
+!scene Le serveur n’ira pas près de la machine à café. L’assistant est loué, à la réponse. Pour fêter la décision, Lucien offre un café à tout le monde. Les plombs sautent.
+
+!retenir Pour un petit volume, on paie à la réponse. Une carte louée coûte autant vide que pleine. Un modèle doit tenir dans la mémoire, et la quantification divise sa taille. On mesure le temps avant le premier mot et la vitesse du texte. Les demandes entrent en continu, et l’on réserve le grand modèle aux questions difficiles.
+
+# Le jour où tout s’est arrêté | 4
+
+Le 4 novembre, à 16 h 07, tous les délais affichent « zéro heure ». Votre colis est déjà là. 312 personnes ouvrent leur porte. Rien. Certaines la rouvrent plusieurs fois. Au standard, Gilberte décroche, raccroche, décroche. Ce chapitre raconte les cinquante-deux minutes suivantes.
+
+## Pendant
+
+En plein incident, on ne cherche pas la cause. On **arrête les dégâts**.
+
+%flux Les premières minutes : Quelqu’un prend la tête > On dit ce que voient les clients > On revient en arrière ou on coupe > On prévient > On cherche la cause, ensuite
+
+| Rôle | Fait | Ne fait pas |
+| Chef d’incident | Décide, distribue, regarde l’heure | Ne touche pas au clavier |
+| Opérateur | Agit, une chose à la fois, et le dit | Ne décide pas seul |
+| Porte-parole | Informe les clients et Gervaise | Ne devine pas la cause |
+| Greffier | Note l’heure de chaque geste | Ne commente pas |
+
+À quatre, chacun prend un rôle. À deux, on en cumule deux, mais on les nomme à voix haute.
+
+= Incident : Événement qui dégrade le service rendu aux clients, et qui demande une réaction immédiate.
+= Bilan sans coupable : Récit écrit d’un incident, qui cherche les causes dans le système et non dans les personnes.
+
+## Ce que l’on dit aux clients
+
+« Nous rencontrons un problème technique » ne dit rien. Un bon message contient quatre choses : ce qui ne va pas, qui est touché, ce qu’il faut faire, quand on reparlera.
+
+\`\`\`consigne
+titre Message affiché à 16 h 21
+Les délais affichés depuis 16 h 07 sont faux.
+Votre colis n'est pas perdu : seule la page de suivi se trompe.
+Vous n'avez rien à faire. Les livraisons continuent normalement.
+Prochaine nouvelle à 16 h 45, même si rien n'a changé.
+\`\`\`
+
+La dernière ligne évite des centaines d’appels.
+
+## La frise
+
+Le greffier a tout noté. On peut calculer quatre durées.
+
+\`\`\`python
+from datetime import datetime as D
+
+f = {"début": "16:07", "détecté": "16:16", "compris": "16:31",
+     "arrêté": "16:38", "fini": "16:59"}
+h = {k: D.strptime(v, "%H:%M") for k, v in f.items()}
+def entre(a, b): return int((h[b] - h[a]).total_seconds() // 60)
+print("détecter  :", entre("début", "détecté"), "min")
+print("comprendre :", entre("détecté", "compris"), "min")
+print("arrêter   :", entre("compris", "arrêté"), "min")
+print("total     :", entre("début", "fini"), "min")
+print("clients trompés :", entre("début", "arrêté") * 10, "environ")
+\`\`\`
+
+\`\`\`resultat
+détecter  : 9 min
+comprendre : 15 min
+arrêter   : 7 min
+total     : 52 min
+clients trompés : 310 environ
+\`\`\`
+
+Où gagner du temps ? Neuf minutes pour détecter : c’est une cliente qui a appelé, pas une alerte. Quinze pour comprendre : on a cherché la cause **avant** de revenir en arrière. La version précédente était à un clic.
+
+## Après : le bilan
+
+Le lendemain, on écrit. Pas pour punir. Si les gens ont peur, ils cacheront le prochain incident.
+
+On cherche les causes avec une question répétée : « pourquoi ? »
+
+1. Pourquoi zéro heure ? La table de charge était vide.
+2. Pourquoi vide ? La tâche de 16 h l’efface avant de la remplir, et le remplissage a échoué.
+3. Pourquoi a-t-il échoué ? Le mot de passe avait été changé à 15 h 50.
+4. Pourquoi cela n’a-t-il pas été vu ? Une table vide n’était pas une erreur pour le programme.
+5. Pourquoi le modèle a-t-il répondu zéro ? Rien ne refusait une réponse absurde.
+
+« Lucien a changé le mot de passe » serait une conclusion paresseuse. Demain, ce sera Perrine. Le système doit supporter un mot de passe changé.
+
+| Action | Type | Qui | Avant le |
+| Remplir à côté, puis renommer la table | Empêcher | Lucien | 12 novembre |
+| Refuser un délai hors de 1 à 48 heures | Limiter | Perrine | 6 novembre |
+| Alerte si plus de 5 % de réponses de secours | Détecter | Lucien | 8 novembre |
+| Consigne « retour d’abord, cause ensuite » | Réagir | Perrine | 7 novembre |
+
+Quatre actions, quatre types, un nom et une date. Une action sans nom n’existe pas.
+
+\`\`\`python
+def appliquer(ancien, charger):
+    """remplit à côté, vérifie, puis remplace"""
+    try:
+        nouveau = charger()
+    except Exception as e:
+        return ancien, f"on garde l'ancienne table ({e})"
+    if len(nouveau) < .5 * len(ancien):
+        return ancien, f"on garde l'ancienne ({len(nouveau)} lignes reçues)"
+    return nouveau, "remplacée"
+
+table = {f"commune {i}": 1.0 for i in range(14)}
+def refuse(): raise PermissionError("mot de passe refusé")
+for charge in (refuse, dict, lambda: {k: 1.1 for k in table}):
+    t, message = appliquer(table, charge)
+    print(len(t), "communes :", message)
+\`\`\`
+
+\`\`\`resultat
+14 communes : on garde l'ancienne table (mot de passe refusé)
+14 communes : on garde l'ancienne (0 lignes reçues)
+14 communes : remplacée
+\`\`\`
+
+Avec ces neuf lignes, le 4 novembre aurait été un mercredi ordinaire.
+
+!attention Un incident peut avoir des suites légales. Si des données personnelles ont été perdues ou vues par d’autres, l’entreprise a en principe **72 heures** pour prévenir l’autorité de protection des données, la CNPD au Luxembourg. Pour certaines organisations, la règle européenne NIS 2 demande une première alerte en 24 heures. On écrit ces numéros **avant** d’en avoir besoin.
+
+## S’entraîner
+
+Les pompiers ne découvrent pas leur camion le jour de l’incendie. Une fois par trimestre, on simule : « Il est 17 h, la base ne répond plus. Allez-y. » On coupe vraiment quelque chose, dans l’environnement d’essai. On chronomètre. On corrige la consigne.
+
+? À 16 h 16, on découvre que les délais sont faux depuis neuf minutes. Une livraison a eu lieu à 16 h 02. Que fait-on ?
+~ On cherche la cause pendant une heure
++ On revient à la version d’avant, tout de suite, puis on cherche
+~ On attend 17 h
+~ On demande qui a livré
+> La coïncidence suffit pour agir. Si le retour ne règle rien, on a perdu deux minutes. Sinon, on en a gagné trente.
+
+?! Relisez cette conclusion de bilan et corrigez-la : « Lucien a oublié de prévenir. Il fera plus attention. Nous allons surveiller davantage. »
+> Trois défauts. Elle accuse une personne. « Faire plus attention » n’est pas une action, personne ne peut la vérifier. « Surveiller davantage » n’a ni nom ni date.
+> Une version utile : « Un changement de mot de passe n’était connu d’aucun programme. Désormais, les secrets sont lus dans le coffre à chaque exécution (Lucien, 14 novembre), et la tâche garde l’ancienne table si le remplissage échoue (Perrine, 12 novembre). On vérifiera le 20 en changeant le mot de passe exprès, en essai. »
+
+!scene Le 5 novembre, Gervaise lit le bilan. Deux pages. Son nom y figure une fois, à la rubrique « porte-parole », avec la mention « calme ». Elle le relit. Elle demande si l’on peut encadrer ce mot. On lui répond que le mur est déjà pris par un courriel.
+
+!retenir Pendant un incident, on arrête d’abord les dégâts, souvent en revenant en arrière, puis on cherche. Chacun a un rôle, et les clients savent quand on reparlera. Après, on écrit un bilan sans coupable, avec des actions qui empêchent, limitent, détectent et aident à réagir, chacune avec un nom et une date. Et l’on s’entraîne.
+
+# Faire le point : un modèle en service | 4
+
+Un an après le « il clique où ? », le délai s’affiche sur la page de suivi, 10 000 fois par jour. Personne n’en parle plus. Lucien trouve cela ingrat. « C’est le contraire, dit Gervaise. On parle des trains en retard. Jamais des trains. »
+
+## La vie entière d’un modèle
+
+%flux Un cercle, pas une ligne : Une décision à aider > Des entrées honnêtes > Un modèle évalué et relu > Une porte, un videur, un budget de temps > Une livraison progressive > Une surveillance > Un signal, et l’on recommence
+
+| Couche | Question du matin | Chapitre |
+| Service | Répond-il, et vite ? | Latence, files |
+| Entrées | Ressemblent-elles à hier ? | Dérive |
+| Réponses | Sont-elles plausibles ? | Journal, secours |
+| Qualité | Sur les cas mûrs, a-t-il raison ? | Vérité en retard |
+| Usage | S’en sert-on encore ? | Fiche du service |
+
+La dernière ligne est la plus oubliée. Un modèle parfait que personne ne regarde coûte autant qu’un modèle utile.
+
+## Dix questions pour se tester
+
+1. Pourquoi une prévision « juste en moyenne » est-elle une mauvaise promesse ?
+2. Quand préfère-t-on le lot au direct ?
+3. Qui doit agir après un code 422 ? Après un code 503 ?
+4. Pourquoi n’ouvre-t-on jamais un fichier \`pickle\` inconnu ?
+5. Pourquoi vise-t-on 65 % d’occupation, et non 95 % ?
+6. Que met-on dans la clé d’un cache de prévisions ?
+7. Comment revient-on à un ancien modèle en une seconde ?
+8. Qu’est-ce qu’une fuite du futur ?
+9. Quelle différence entre dérive des données et dérive de concept ?
+10. Que fait-on en premier pendant un incident ?
+
+## Un exercice complet
+
+Voici le tableau du matin du Pigeonnier. À partir du journal d’une semaine, calculez les indicateurs, et laissez le programme rédiger une phrase pour Gervaise.
+
+\`\`\`python
+import pandas as pd, numpy as np
+from modele import prevoir
+
+g = np.random.default_rng(12)
+c = pd.read_csv("colis.csv", sep=";")
+def journal(debut, fin, panne=False):
+    s = c[(c["date"] >= debut) & (c["date"] <= fin)].copy()
+    s["ms"] = g.lognormal(3.7, .4, len(s))
+    s["heures"] = [prevoir(k, p, t == "express") + 4 for k, p, t in
+                   zip(s["km"], s["poids"], s["type"])]
+    s["secours"] = g.random(len(s)) < (.22 if panne else .01)
+    s.loc[s["secours"], "heures"] = 24.0
+    return s
+
+def matin(s, avant):
+    r = {"demandes": len(s), "p95": np.quantile(s["ms"], .95),
+         "secours": s["secours"].mean(),
+         "tenues": (s["delai"] <= s["heures"]).mean(),
+         "avant": (avant["delai"] <= avant["heures"]).mean()}
+    alertes = []
+    if r["p95"] > 300: alertes.append("les réponses sont lentes")
+    if r["secours"] > .05:
+        alertes.append(f"{r['secours']:.0%} de réponses de secours")
+    if r["tenues"] < .8: alertes.append("trop de promesses manquées")
+    print(f"{r['demandes']} colis, p95 {r['p95']:.0f} ms, promesses tenues"
+          f" {r['tenues']:.0%} (avant : {r['avant']:.0%})")
+    print("  À voir :", " ; ".join(alertes) or "rien, bonne journée")
+
+s0 = journal("2026-09-07", "2026-09-12")
+matin(journal("2026-09-14", "2026-09-19"), s0)
+matin(journal("2026-09-21", "2026-09-26", panne=True), s0)
+matin(journal("2025-12-15", "2025-12-20"), s0)
+\`\`\`
+
+\`\`\`resultat
+161 colis, p95 74 ms, promesses tenues 97% (avant : 99%)
+  À voir : rien, bonne journée
+161 colis, p95 86 ms, promesses tenues 98% (avant : 99%)
+  À voir : 24% de réponses de secours
+464 colis, p95 81 ms, promesses tenues 8% (avant : 99%)
+  À voir : trop de promesses manquées
+\`\`\`
+
+La deuxième semaine cache un piège. Avec 22 % de réponses de secours, les promesses tenues ne baissent **pas** : la réponse de secours est très prudente. Avec cette seule mesure, on aurait félicité tout le monde. La troisième semaine est la vraie mauvaise nouvelle : à Noël, le modèle sans charge du jour ne sait pas.
+
+## Trois petits cas
+
+?! **Cas 1.** Une boulangerie en ligne prévoit ses ventes de croissants. Le modèle est réentraîné chaque nuit. Un lundi, il prévoit zéro. Le dimanche, le magasin était fermé pour travaux. Que changez-vous ?
+> Le modèle a appris un dimanche à zéro comme si c’était une vraie demande. On marque les jours de fermeture et on les retire de l’apprentissage. On ajoute un contrôle : une prévision inférieure à la moitié de l’habitude demande un humain. Et l’on passe à un réentraînement mensuel, car les croissants changent peu.
+
+?! **Cas 2.** Un service répond en 60 ms de médiane, mais la page qui l’utilise met deux secondes. Où cherchez-vous ?
+> On regarde le p99, pas la médiane, et le nombre d’appels par page. Si la page demande un délai pour chacun des trente colis, l’un après l’autre, 30 × 60 = 1,8 seconde. Le remède est un seul appel pour trente colis, ou des appels en parallèle.
+
+?! **Cas 3.** On vous demande d’utiliser le modèle de délai pour noter les livreurs. Que répondez-vous ?
+> Non, et la fiche du modèle le dit déjà. Le modèle prévoit un délai à partir d’un colis. L’écart vient du trafic, du chantier, de l’ascenseur en panne, bien plus que de la personne. De plus, noter des salariés avec un algorithme peut faire entrer le système dans les usages à **haut risque** du règlement européen sur l’IA, et demande au Luxembourg d’informer ou d’associer la délégation du personnel. On propose autre chose : montrer aux livreurs les délais par rue, pour qu’ils corrigent les tournées eux-mêmes.
+
+!scene Le tableau du matin est vert. Omer passe, son café à la main. « Bonne journée », lit-il à voix haute. Il se retourne vers l’écran. « Merci, à vous aussi. »
+
+!retenir Un modèle en service vit dans un cercle : décider, préparer, évaluer, ouvrir la porte, livrer doucement, surveiller, recommencer. Cinq couches se vérifient chaque matin : le service, les entrées, les réponses, la qualité et l’usage. Une seule mesure peut mentir. Plusieurs, regardées ensemble, beaucoup moins.
+
+# Dessiner la maison avant les tuyaux | 5
+
+Lucien montre son schéma à Gervaise. Dix-sept carrés, trente et une flèches, quatre nuages. « Et le client, il est où ? » Lucien cherche. Il l’a oublié. Omer pose un doigt gras sur la feuille : « Et ça, c’est quoi ? » « Une tache », dit Lucien. C’était la partie la plus claire du dessin.
+
+%base
+# python
+%fichier communes.csv
+commune;km;tournee
+Bettembourg;2;Sud
+Dudelange;7;Sud
+Esch-sur-Alzette;15;Sud
+Differdange;24;Sud
+Luxembourg;14;Centre
+Mondorf-les-Bains;20;Est
+Remich;28;Est
+Grevenmacher;42;Est
+Echternach;48;Est
+Mersch;32;Nord
+Ettelbruck;45;Nord
+Diekirch;48;Nord
+Wiltz;68;Nord
+Clervaux;76;Nord
+%fichier modele.py
+"""Le modèle de Perrine : combien d'heures avant la livraison ?"""
+
+VERSION = "delai-2.3"
+
+def prevoir(km, poids, express=False, charge=1.0):
+    heures = 7 + 0.16 * km + 0.4 * poids + 9 * (charge - 1)
+    if express:
+        heures -= 4
+    return round(max(2.0, heures), 1)
+%prepare
+import random, datetime, csv, json, math
+h = random.Random(12)
+villes = [l.split(";") for l in open("communes.csv", encoding="utf-8").read().split("\\n")[1:] if l]
+poidsv = [6, 9, 14, 8, 26, 3, 3, 4, 4, 5, 5, 4, 5, 4]
+j0 = datetime.date(2025, 12, 1)
+def charge(d):
+    c = {12: 1.0, 11: 1.15}.get(d.month, .8)
+    if d.month == 12: c = 1.0 + 1.3 * math.exp(-((d.day - 17) / 6) ** 2)
+    return c * {5: .55, 6: 0}.get(d.weekday(), 1)
+n = 0
+with open("colis.csv", "w", encoding="utf-8") as f:
+    f.write("numero;date;heure;commune;km;poids;type;delai;retard\\n")
+    for k in range(365):
+        d = j0 + datetime.timedelta(days=k); c = charge(d)
+        for _ in range(int(round(38 * c + h.gauss(0, 2.5) * (c > 0)))):
+            n += 1; v = h.choices(villes, poidsv)[0]
+            p = round(min(30, h.lognormvariate(.7, .8)), 1); e = h.random() < .18
+            t = max(1.5, 7 + .16 * int(v[1]) + .4 * p - 4 * e + 9 * (c - .8) + h.gauss(0, 2.2))
+            f.write(f"CP{n:05d};{d};{h.randint(7, 17):02d}:{h.randint(0, 59):02d};{v[0]};{v[1]};{p};{'express' if e else 'normal'};{t:.1f};{int(t > (12 if e else 24))}\\n")
+%fin
+
+## Commencer par des phrases
+
+Une architecture répond à des besoins. On les écrit **avant** de dessiner, avec des nombres.
+
+| Question | Réponse vague | Réponse utile |
+| Combien ? | « Beaucoup » | 40 demandes par minute à la pointe |
+| Quelle vitesse ? | « Rapide » | 95 % en moins de 300 ms |
+| Quelle disponibilité ? | « Toujours » | 99,5 %, de 6 h à 22 h |
+| Combien peut-on perdre ? | « Rien » | 15 minutes de données |
+| Quel budget ? | « Raisonnable » | 400 euros par mois |
+| Qui s’en occupe ? | « On verra » | Une personne et demie |
+
+La dernière ligne élimine la moitié des solutions élégantes.
+
+= Exigence non fonctionnelle : Besoin qui décrit comment le service se comporte : vitesse, disponibilité, sécurité, coût.
+= Point unique de défaillance : Élément dont la panne arrête tout le service.
+
+## Un dessin par lecteur
+
+Un seul schéma ne peut pas parler à tout le monde. On en fait trois, du plus large au plus fin.
+
+1. **Le contexte** : le service, les gens, les autres systèmes. Une page pour Gervaise.
+2. **Les blocs** : l’API, la base, la tâche de nuit. Pour l’équipe.
+3. **Le détail** : seulement là où c’est difficile.
+
+%flux Le trajet d’une question, vu par Gervaise : Le client ouvre la page > Le site demande un délai > Le service répond > Le client lit une heure
+
+%flux Le même trajet, vu par Lucien : Site > Répartiteur > Deux copies de l’API > Cache > Base et modèle > Journal
+
+Trois règles évitent les dix-sept carrés. Chaque flèche porte un **verbe**. Chaque carré a un **propriétaire**. Et si un carré ne répond à aucun besoin écrit, on l’enlève.
+
+## Chercher ce qui casse
+
+Un dessin sert surtout à poser une question sur chaque carré : « et s’il s’arrête ? » On peut même laisser un programme chercher.
+
+\`\`\`python
+LIENS = {"site": ["répartiteur"], "répartiteur": ["api A", "api B"],
+         "api A": ["base"], "api B": ["base"], "base": ["réponse"]}
+
+def arrive(sans, ici="site"):
+    if ici == sans: return False
+    if ici == "réponse": return True
+    return any(arrive(sans, x) for x in LIENS.get(ici, []))
+
+for bloc in ("répartiteur", "api A", "api B", "base"):
+    print(f"sans {bloc:12}", "le client a sa réponse" if arrive(bloc)
+          else "TOUT S'ARRÊTE")
+LIENS["api A"].append("cache"); LIENS["api B"].append("cache")
+LIENS["cache"] = ["réponse"]
+print("avec un cache, sans base :", arrive("base"))
+\`\`\`
+
+\`\`\`resultat
+sans répartiteur  TOUT S'ARRÊTE
+sans api A        le client a sa réponse
+sans api B        le client a sa réponse
+sans base         TOUT S'ARRÊTE
+avec un cache, sans base : True
+\`\`\`
+
+Deux points uniques de défaillance. Pour la base, un cache qui sert les réponses d’hier suffit à passer l’orage. Pour le répartiteur, on choisit un service géré, déjà doublé par le fournisseur.
+
+## Simple d’abord
+
+| Tentation | Question à poser |
+| Des dizaines de petits services | Avons-nous des dizaines d’équipes ? |
+| Un flux en direct | Que fait-on une minute plus tôt ? |
+| Trois fournisseurs | Qui les connaît tous les trois ? |
+| Un outil tout neuf | Qui l’aura appris dans deux ans ? |
+
+Un seul programme bien rangé vaut mieux que douze services qui se téléphonent. On coupe quand une raison existe : une partie grandit beaucoup plus que l’autre, ou deux équipes se gênent.
+
+!attention Le schéma périme vite. Mettez-le à côté du code, avec une date. Un dessin faux envoie les gens chercher une panne dans un service supprimé depuis un an.
+
+? Quelle phrase est une exigence utile ?
+~ « Le service doit être performant »
++ « 95 % des réponses en moins de 300 ms, de 6 h à 22 h »
+~ « Il faut utiliser Kubernetes »
+~ « Le cloud doit être moderne »
+> Elle se mesure. « Utiliser Kubernetes » est une solution, pas un besoin.
+
+?! Une crèche veut une application qui prévient les parents : repas, sieste, fièvre. 60 enfants, 120 parents. Écrivez cinq exigences chiffrées, puis dessinez les blocs en une ligne.
+> 1. Au plus 5 messages par minute à midi. 2. Un message « fièvre » arrive en moins d’une minute, 99 fois sur 100. 3. Disponible de 7 h à 19 h, en semaine. 4. Perte admise : aucune pour la fièvre, une heure pour la sieste. 5. Moins de 100 euros par mois, sans astreinte de nuit.
+> Blocs : application, service géré, base gérée, service de messages. Et pour la fièvre, un secours sans informatique : si le message n’est pas lu en cinq minutes, on téléphone.
+> Les données de santé d’enfants demandent une protection forte : c’est la première ligne de la page, pas la dernière.
+
+!scene Le nouveau dessin tient sur une feuille : six carrés, sept verbes, un client bien visible en haut. Omer l’examine. « Il manque la tache. » On la lui ajoute au crayon, avec une date.
+
+!retenir On écrit les besoins avec des nombres avant de dessiner. Un schéma par lecteur, une flèche par verbe, un propriétaire par carré. On demande à chaque bloc ce qui se passe s’il s’arrête. La solution la plus simple gagne, jusqu’à preuve du contraire.
+
+# Le calcul sur la nappe | 5
+
+« Est-ce que ça tiendra ? » demande Gervaise au restaurant. Lucien retourne la nappe en papier et compte. Trois multiplications, une division. « Oui, avec deux copies. » Le serveur apporte l’addition et repart avec la nappe. On n’a jamais retrouvé l’architecture d’origine.
+
+## Quatre nombres
+
+Presque toutes les estimations tiennent dans quatre lignes.
+
+1. **Par jour** : combien d’utilisateurs, combien d’actions chacun ?
+2. **À la pointe** : combien par seconde au pire moment ?
+3. **En octets** : combien par action, combien gardés ?
+4. **En cours** : combien en même temps ?
+
+On arrondit sans honte. Une journée fait 86 400 secondes ? On prend 100 000. L’objectif est de distinguer 10 de 1 000, pas 10 de 12.
+
+= Facteur de pointe : Rapport entre l’activité au pire moment et l’activité moyenne.
+
+## Exemple : la page de suivi
+
+\`\`\`python
+def estimer(personnes, actions, pointe, octets, garde_jours, duree_s,
+            par_copie=20):
+    jour = personnes * actions
+    moyen = jour / 86_400
+    haut = moyen * pointe
+    copies = max(2, -(-haut * duree_s // (par_copie * .65)))
+    return {"par jour": f"{jour:,.0f}".replace(",", " "),
+            "par seconde, moyenne": f"{moyen:.2f}",
+            "par seconde, pointe": f"{haut:.1f}",
+            "stockage": f"{jour * octets * garde_jours / 1e9:.1f} Go",
+            "copies": f"{copies:.0f}"}
+
+for nom, r in {
+    "Pigeonnier": estimer(4000, 2.5, 8, 600, 30, .1),
+    "grande enseigne": estimer(3_000_000, 4, 12, 600, 30, .1)}.items():
+    print(nom)
+    for k, v in r.items(): print(f"  {k:22} {v}")
+\`\`\`
+
+\`\`\`resultat
+Pigeonnier
+  par jour               10 000
+  par seconde, moyenne   0.12
+  par seconde, pointe    0.9
+  stockage               0.2 Go
+  copies                 2
+grande enseigne
+  par jour               12 000 000
+  par seconde, moyenne   138.89
+  par seconde, pointe    1666.7
+  stockage               216.0 Go
+  copies                 13
+\`\`\`
+
+Le Pigeonnier reçoit moins d’**une demande par seconde** au plus fort. Deux copies suffisent, et la seconde sert uniquement à survivre à la première. On vient d’économiser un an de discussions sur la montée en charge.
+
+La grande enseigne, elle, a un vrai sujet.
+
+## Trouver le facteur de pointe
+
+On ne le devine pas, on le mesure.
+
+\`\`\`python
+import pandas as pd
+c = pd.read_csv("colis.csv", sep=";")
+c["h"] = c["date"] + " " + c["heure"].str[:2]
+par_heure = c.groupby("h").size()
+jours = c["date"].nunique()
+moyenne = len(c) / (jours * 24)
+print("moyenne par heure, nuit comprise :", round(moyenne, 1))
+print("pire heure de l'année :", par_heure.max(), "le",
+      par_heure.idxmax()[:10])
+print("facteur de pointe :", round(par_heure.max() / moyenne))
+\`\`\`
+
+\`\`\`resultat
+moyenne par heure, nuit comprise : 1.3
+pire heure de l'année : 13 le 2025-12-17
+facteur de pointe : 10
+\`\`\`
+
+Sans données, quelques repères : 3 à 5 pour un usage de bureau, 10 pour un service grand public, 50 et plus pour une billetterie ou une annonce à la télévision.
+
+## Les ordres de grandeur à connaître
+
+| Action | Durée |
+| Lire en mémoire | Moins d’un millionième de seconde |
+| Lire un petit fichier sur un disque rapide | 0,1 ms |
+| Aller et retour dans la même zone | 0,5 ms |
+| Aller et retour Luxembourg et Francfort | 5 à 10 ms |
+| Aller et retour Luxembourg et New York | 80 à 90 ms |
+| Lire 1 Go sur un disque rapide | Environ une seconde ou moins |
+| Envoyer 1 To à 1 Gbit par seconde | Plus de deux heures |
+
+Une page qui fait vingt allers et retours vers New York prend presque deux secondes, quel que soit le modèle.
+
+## Vérifier par l’essai
+
+Une estimation se vérifie par un **essai de charge**. On envoie de plus en plus de demandes à une copie, dans l’environnement d’essai, et l’on note le moment où l’attente s’envole. Ce nombre, \`par_copie\` dans notre calcul, est le plus important de tous. Il ne se trouve pas dans un livre.
+
+!attention Un essai de charge contre un service qui appartient à quelqu’un d’autre ressemble beaucoup à une attaque. On ne le fait que chez soi, dans l’environnement d’essai, ou avec un accord écrit. Et l’on remplace les services extérieurs par de faux services, sinon on reçoit leur facture.
+
+? Un service reçoit 864 000 demandes par jour, avec un facteur de pointe de 10. Combien par seconde à la pointe ?
+~ 10
++ 100
+~ 1 000
+~ 8 640
+> 864 000 divisé par 86 400 donne 10 par seconde en moyenne. Dix fois plus à la pointe.
+
+?! Une école de 900 élèves dépose les devoirs en ligne : une photo de 4 Mo chacun, le dimanche entre 20 h et 21 h, les trois quarts dans le dernier quart d’heure. Estimez le débit, le stockage par an sur 36 semaines, et dites ce qui sera difficile.
+> Dernier quart d’heure : 675 photos en 900 secondes, soit moins d’une par seconde. Débit : 0,75 × 4 Mo = 3 Mo par seconde, environ 24 mégabits. Une seule petite machine suffit, et mieux encore : le téléphone dépose directement dans le stockage objet, grâce à un lien temporaire.
+> Stockage : 900 × 4 Mo × 36 = 130 Go par an, environ 3 euros par mois.
+> Le difficile n’est pas technique : c’est de décider ce qui se passe à 21 h 01.
+
+!scene Au dessert, Gervaise pose une dernière question : « Et si on double ? » Lucien n’a plus de nappe. Il compte sur sa serviette : toujours deux copies. Perrine récupère la serviette avant le serveur. On apprend de ses erreurs.
+
+!retenir On estime quatre nombres : par jour, à la pointe, en octets, en même temps. On arrondit, on mesure le facteur de pointe, et l’on vérifie par un essai de charge chez soi. Deux copies suffisent bien plus souvent qu’on ne le croit.
+
+# Trois ans, tout compris | 5
+
+« Le serveur coûte 45 euros par mois. » Mme Pesch note : 1 620 euros sur trois ans. Puis elle pose ses questions. Qui l’installe ? Qui le met à jour ? Qui répond le dimanche ? À la fin, sa feuille dit 59 000. Lucien trouve que c’est de la magie. C’est de la comptabilité.
+
+## Ce que l’on oublie
+
+%barres Où va l’argent sur trois ans : Construire 40 % > S’en occuper 42 % > Machines et services 8 % > Former, puis partir un jour 10 %
+
+La machine est rarement le gros morceau. Pour un petit service, le **temps des gens** domine tout.
+
+= Coût complet : Somme de tout ce qu’un service coûte pendant sa vie : construction, usage, entretien et sortie.
+= Coût unitaire : Coût rapporté à une action utile, comme une prévision ou un colis livré.
+
+## Le calcul
+
+\`\`\`feuille
+titre Le service « délai » sur trois ans
+| Poste | Quantité | Prix en euros | Total en euros |
+| Construire, en jours | 45 | 520 | =B2*C2 |
+| Entretenir, jours par an | 16 | 520 | =B3*C3*3 |
+| Machines, par mois | 36 | 135 | =B4*C4 |
+| Astreinte, par mois | 36 | 0 | =B5*C5 |
+| Former, en jours | 6 | 520 | =B6*C6 |
+| Partir, en jours | 5 | 520 | =B7*C7 |
+| Total | en tout | sur trois ans | =SOMME(D2:D7) |
+\`\`\`
+
+Quelques remarques sur cette feuille. Les jours sont au coût réel pour l’entreprise, charges comprises, et non au salaire. L’astreinte vaut zéro, car le délai de secours suffit la nuit : c’est une décision, pas un oubli. Et la dernière ligne, « partir », surprend toujours. On finit pourtant toujours par partir.
+
+## Coût par action
+
+Un total ne dit rien seul. On le divise.
+
+\`\`\`python
+total = 45 * 520 + 16 * 520 * 3 + 36 * 135 + 6 * 520 + 5 * 520
+lectures = 10_000 * 313 * 3
+colis = 9_668 * 3
+print("total            :", f"{total:,} euros".replace(",", " "))
+print("par lecture      :", round(100 * total / lectures, 2), "centime")
+print("par colis        :", round(total / colis, 2), "euros")
+\`\`\`
+
+\`\`\`resultat
+total            : 58 940 euros
+par lecture      : 0.63 centime
+par colis        : 2.03 euros
+\`\`\`
+
+Deux euros par colis ! C’est beaucoup. Gervaise fronce les sourcils. Que rapporte le service, en face ?
+
+## En face
+
+| Gain | Estimation prudente | Par an |
+| Appels « où est mon colis ? » évités | 60 par jour, 4 min, 32 € l’heure | 40 000 € |
+| Colis non représentés | 3 % de passages en moins, 4 € chacun | 1 200 € |
+| Clients qui restent | Difficile à prouver | Compté à zéro |
+
+\`\`\`python
+appels = 60 * 313 * 4 / 60 * 32
+passages = .03 * 9668 * 4
+print("appels évités  :", round(appels), "euros par an")
+print("passages       :", round(passages), "euros par an")
+par_an = appels + passages
+for part in (1, .5, .3):
+    solde = 3 * par_an * part - total
+    print(f"si {part:4.0%} du gain se réalise : {solde:8,.0f} euros sur 3 ans"
+          .replace(",", " "))
+\`\`\`
+
+\`\`\`resultat
+appels évités  : 40064 euros par an
+passages       : 1160 euros par an
+si 100% du gain se réalise :   64 732 euros sur 3 ans
+si  50% du gain se réalise :    2 896 euros sur 3 ans
+si  30% du gain se réalise :  -21 838 euros sur 3 ans
+\`\`\`
+
+Le projet est très rentable si tout le gain se réalise, tout juste à l’équilibre à la moitié, et une mauvaise affaire à 30 %. On sait donc **quoi surveiller** : le nombre d’appels évités. On le mesure dès le premier mois.
+
+## Trois pièges
+
+1. **Comparer le prix de l’un au coût complet de l’autre.** Le service loué paraît cher à côté d’un serveur dont on a oublié l’entretien.
+2. **Croire que le gain est automatique.** Quatre minutes gagnées par appel ne font une économie que si le temps sert à autre chose.
+3. **Oublier la hausse.** Prévoyez 5 à 10 % par an, et un usage qui grandit.
+
+!attention Un prix d’appel, une remise de lancement ou des crédits gratuits se terminent. Calculez toujours avec le prix **d’après**. Et demandez ce que coûte la sortie avant d’entrer.
+
+? Un outil gratuit demande deux jours d’entretien par mois. Un service payant coûte 300 euros par mois. Un jour coûte 520 euros. Lequel est le moins cher ?
+~ L’outil gratuit
++ Le service payant
+~ Les deux se valent
+~ On ne peut pas savoir
+> 1 040 euros de temps contre 300 euros. « Gratuit » veut dire que l’on paie autrement.
+
+?! Que faut-il pour que le projet soit à l’équilibre sur trois ans ? Calculez le nombre d’appels évités par jour.
+> \`\`\`python
+> par_appel = 313 * 3 * 4 / 60 * 32
+> n = (total - 3 * passages) / par_appel
+> print(round(n), "appels évités par jour suffisent")
+> \`\`\`
+> \`\`\`resultat
+> 28 appels évités par jour suffisent
+> \`\`\`
+> Une phrase simple pour Gervaise : « Si le service évite une trentaine d’appels par jour, il est payé. » C’est bien mieux qu’un tableau de quarante lignes.
+
+!scene Mme Pesch relit la feuille. Elle ajoute une ligne : « café de Lucien pendant les incidents, estimation ». Le total augmente de quatre euros. Personne ne conteste.
+
+!retenir Le coût complet compte la construction, l’entretien, les machines, la formation et la sortie. Le temps des gens domine presque toujours. On divise par une action utile, on met les gains en face avec prudence, et l’on cherche le seuil d’équilibre. Il devient la mesure à suivre.
+
+# Déménager sans casser la vaisselle | 5
+
+Un déménagement réussi se reconnaît à un détail : le premier matin, on trouve la cafetière. Pour Georgette, on avait trouvé la cafetière. Aujourd’hui, Gervaise achète un concurrent à Mersch : quatorze programmes, trois serveurs, un fax. « On met tout dans le cloud ? » Lucien regarde le fax avec tendresse.
+
+## Six choix par programme
+
+On ne déménage pas « tout ». On choisit, **programme par programme**.
+
+| Choix | En clair | Exemple |
+| Retirer | Personne ne l’utilise | Le calcul des primes de 2014 |
+| Garder | Pas maintenant | Le pilote de la balance |
+| Déplacer | Tel quel, sur une machine louée | Un vieux programme stable |
+| Remplacer | Par un service tout fait | Le courriel, la paie |
+| Adapter | Petites retouches : base gérée, image | L’API des tournées |
+| Reconstruire | Autrement, parce que cela vaut l’effort | La page de suivi |
+
+En anglais, on les appelle les « 6 R ». Le premier de la liste est le meilleur. Dans presque chaque inventaire, un programme sur dix, parfois plus, ne sert plus à personne.
+
+= Dépendance cachée : Lien entre deux programmes que personne n’a documenté, et que l’on découvre en coupant l’un des deux.
+
+## Dans quel ordre ?
+
+Des programmes qui se parlent sans cesse doivent déménager **ensemble**. Sinon, chaque échange traverse la ville. On forme donc des vagues.
+
+\`\`\`python
+def groupes(liens, tous):
+    chez = {p: {p} for p in tous}
+    for a, b in liens:
+        if chez[a] is not chez[b]:
+            g = chez[a] | chez[b]
+            for p in g: chez[p] = g
+    uniques = {id(g): sorted(g) for g in chez.values()}
+    return sorted(uniques.values(), key=lambda g: (len(g), g))
+
+tous = ["tournées", "base colis", "suivi", "factures", "compta",
+        "badge", "balance", "intranet"]
+liens = [("tournées", "base colis"), ("suivi", "base colis"),
+         ("factures", "compta"), ("balance", "tournées")]
+for i, g in enumerate(groupes(liens, tous), 1):
+    print(f"vague {i} :", ", ".join(g))
+\`\`\`
+
+\`\`\`resultat
+vague 1 : badge
+vague 2 : intranet
+vague 3 : compta, factures
+vague 4 : balance, base colis, suivi, tournées
+\`\`\`
+
+On commence par une vague **petite et sans danger**, pour apprendre. L’intranet et le badge, ici. Le cœur du métier passe en dernier, quand l’équipe sait faire.
+
+## Le jour J
+
+%flux Une bascule tranquille : Copier les données en avance > Copier les changements en continu > Lire dans les deux et comparer > Basculer l’écriture, un mardi matin > Garder l’ancien prêt pendant deux semaines
+
+Comparer est l’étape que l’on saute, et que l’on regrette.
+
+\`\`\`python
+import pandas as pd, hashlib
+
+ancien = pd.read_csv("colis.csv", sep=";")
+nouveau = ancien.copy()
+nouveau.loc[17, "poids"] = 99.9
+nouveau = nouveau.drop(index=4200)
+
+def verifier(a, b, cle="numero"):
+    print("lignes :", len(a), "et", len(b))
+    print("total des poids :", round(a["poids"].sum(), 1),
+          "et", round(b["poids"].sum(), 1))
+    m = a.merge(b, on=cle, how="outer", indicator=True,
+                suffixes=("_a", "_b"))
+    print("absents du nouveau :",
+          m.loc[m["_merge"] == "left_only", cle].tolist())
+    d = m[(m["_merge"] == "both") & (m["poids_a"] != m["poids_b"])]
+    print("poids différents   :", d[cle].tolist())
+verifier(ancien, nouveau)
+\`\`\`
+
+\`\`\`resultat
+lignes : 9668 et 9667
+total des poids : 26821.8 et 26912.0
+absents du nouveau : ['CP04201']
+poids différents   : ['CP00018']
+\`\`\`
+
+Compter, additionner, puis comparer ligne à ligne. Trois niveaux, du plus rapide au plus sûr.
+
+## Les bagages lourds
+
+Copier 40 To par une ligne à 1 Gbit par seconde prend environ quatre jours, si tout va bien et si personne d’autre n’utilise la ligne. On commence donc tôt, et l’on n’emporte pas les cartons que l’on jettera : le tri se fait **avant** le départ.
+
+## Ce qui rate le plus souvent
+
+- Une adresse écrite dans un programme que tout le monde croyait mort.
+- Un certificat qui expire le lendemain.
+- Une tâche de fin de mois, que personne n’a testée un 14.
+- L’ancien serveur éteint le soir même, « puisque ça marche ».
+- La facture double, car l’ancien monde tourne encore un an plus tard.
+
+!attention Fixez dès le début la date d’extinction de l’ancien système, avec un nom. Sans elle, vous paierez deux loyers pendant des années. La moitié d’une migration est de fermer la porte en partant.
+
+? Un programme que personne n’a ouvert depuis trois ans figure dans l’inventaire. Que faire en premier ?
+~ Le déplacer tel quel
+~ Le reconstruire
++ L’éteindre quelques semaines en gardant une copie, puis le retirer
+~ L’adapter
+> On éteint sans détruire. Si quelqu’un crie, on rallume. Le silence est la meilleure confirmation.
+
+?! Classez en six choix : a) la paie faite avec un tableur de 2009, b) un site de suivi lent mais utilisé, c) le fax, d) un logiciel de tournées stable qui exige une vieille version de système, e) une base de colis bien tenue, f) l’écran d’accueil des visiteurs, éteint depuis 2021.
+> a) Remplacer par un service de paie qui connaît les règles luxembourgeoises. b) Reconstruire : c’est ce que les clients voient. c) Garder encore six mois si deux clients l’utilisent, puis retirer, en les prévenant. d) Déplacer tel quel sur une machine isolée, avec une date de fin. e) Adapter vers une base gérée. f) Retirer.
+> Aucun de ces choix ne demande de connaître la marque d’un fournisseur. C’est bon signe.
+
+!scene Le dernier matin, à Mersch, on débranche tout. Le fax se met à sonner. Une commande de Mme Reding. « Je préfère les choses qui font du bruit », explique-t-elle. On garde le fax. Une vague à lui tout seul.
+
+!retenir On choisit programme par programme : retirer, garder, déplacer, remplacer, adapter, reconstruire. Ceux qui se parlent déménagent ensemble, en commençant petit. On copie en avance, on compare à trois niveaux, on bascule un matin de semaine, et l’on fixe la date où l’ancien s’éteint.
+
+# Les règles du jeu | 5
+
+« C’est dans le cloud, donc c’est aux Américains. » « C’est au Luxembourg, donc c’est légal. » « C’est chiffré, donc ce n’est plus personnel. » Omer a entendu les trois phrases dans la même semaine. Les trois sont fausses. Il a quand même hoché la tête, par politesse.
+
+!attention Ce chapitre résume les règles connues au 29 décembre 2026. Il ne remplace pas un avis juridique. Avant une mise en service, faites relire votre cas.
+
+## Quatre textes, quatre questions
+
+| Texte | La question | Qui contrôle au Luxembourg |
+| RGPD | Ai-je le droit d’utiliser ces données de personnes ? | CNPD |
+| Data Act | Puis-je partir de chez mon fournisseur ? | Selon le sujet |
+| NIS 2 | Suis-je assez protégé, et qui dois-je prévenir ? | ILR, et CSSF pour la finance |
+| Règlement sur l’IA | Que fait mon modèle aux gens ? | Plusieurs autorités |
+
+Dans la finance, un cinquième texte, **DORA**, encadre très précisément les prestataires informatiques. À ne pas confondre avec les études DORA sur les équipes de développement. Oui, c’est le même nom. Non, personne ne s’est appelé.
+
+## Où sont mes données ?
+
+Le lieu compte, mais il ne suffit pas.
+
+1. **Le lieu physique** : dans quel pays est le disque ?
+2. **L’accès** : qui peut le lire, depuis où ? Une assistance à distance depuis un autre continent est un transfert.
+3. **La loi du fournisseur** : une entreprise peut dépendre d’un autre pays que celui de ses bâtiments.
+
+Des données personnelles peuvent sortir de l’Union européenne si une garantie existe : une décision de la Commission sur le pays, ou des clauses types. Vers les États-Unis, un cadre existe pour les entreprises inscrites. Le Tribunal de l’Union l’a confirmé en septembre 2025, et un appel est encore en cours devant la Cour de justice. On garde donc un plan de rechange.
+
+Pour les cas les plus sensibles, il existe des offres dites **souveraines**. Au Luxembourg, Clarence, fondée par Proximus et LuxConnect, propose un cloud coupé du reste du monde. Son premier client est le régulateur de la finance, la CSSF. C’est plus cher, et avec moins de services. On le réserve à ce qui le mérite.
+
+= Sous-traitant : Au sens du RGPD, celui qui traite des données pour votre compte. Votre fournisseur de cloud en est un.
+= Registre des traitements : Liste écrite de ce que l’entreprise fait avec des données personnelles.
+
+## Le contrat à ne pas oublier
+
+| Clause | Ce que l’on cherche |
+| Sous-traitants suivants | La liste, et un avertissement en cas de changement |
+| Sécurité | Des mesures décrites, un rapport d’audit |
+| Violation | Prévenu « sans retard », avec un contact |
+| Fin | Récupérer ses données dans un format lisible, puis suppression |
+| Usage | Pas d’entraînement de modèles avec vos données sans accord |
+
+## NIS 2, en deux minutes
+
+La loi luxembourgeoise du **5 mai 2026** a transposé la directive européenne NIS 2. Elle vise les organisations de secteurs importants, en général à partir de 50 personnes. La liste comprend l’énergie, la santé, l’eau, les transports, mais aussi les **services postaux et d’expédition**. Le Pigeonnier livre des colis. Il compte 34 salariés : il n’est en principe pas concerné. Avec le concurrent de Mersch, ils seront 58. Gervaise relit la phrase deux fois.
+
+\`\`\`python
+def nis2(secteur_vise, personnes, ca_m=0, bilan_m=0):
+    """première orientation, à faire confirmer"""
+    if not secteur_vise:
+        return "hors du champ, sauf cas particulier"
+    if personnes >= 250 or (ca_m > 50 and bilan_m > 43):
+        return "grande : essentielle ou importante selon le secteur"
+    if personnes >= 50 or (ca_m > 10 and bilan_m > 10):
+        return "moyenne : en général importante"
+    return "petite : en général hors du champ"
+
+print("aujourd'hui  :", nis2(True, 34, 4, 2))
+print("après Mersch :", nis2(True, 58, 7, 4))
+\`\`\`
+
+\`\`\`resultat
+aujourd'hui  : petite : en général hors du champ
+après Mersch : moyenne : en général importante
+\`\`\`
+
+Les obligations tiennent en trois idées : gérer les risques, former les dirigeants, et **prévenir** en cas d’incident important. Une première alerte part en 24 heures, un rapport suit. Les amendes peuvent atteindre 10 millions d’euros ou 2 % du chiffre d’affaires mondial pour les organisations essentielles, un peu moins pour les autres. Même hors du champ, un client concerné vous posera les mêmes questions : il doit surveiller ses fournisseurs.
+
+## Et le modèle ?
+
+Prévoir un délai de colis présente peu de danger pour les personnes. Le règlement européen sur l’IA lui demande donc peu. Mais **le même modèle** utilisé pour évaluer des livreurs, ou pour refuser un service à des habitants, change de catégorie. La règle à retenir : on classe l’**usage**, pas l’algorithme.
+
+?! Le Pigeonnier veut confier ses sauvegardes à un fournisseur américain, dans un centre de données à Francfort. Quelles questions posez-vous ?
+> Les sauvegardes contiennent-elles des données personnelles ? Oui : noms, adresses. Existe-t-il un contrat de sous-traitance ? Qui peut accéder aux données depuis un autre pays ? L’entreprise est-elle inscrite au cadre entre l’Union et les États-Unis, ou a-t-on signé des clauses types ?
+> Puis une mesure technique simple : chiffrer **avant** l’envoi, avec une clé que l’on garde chez soi. Le fournisseur ne stocke alors que du bruit. On note tout cela dans le registre, avec une date.
+
+? « Nos données sont chiffrées, donc le RGPD ne s’applique plus. » Est-ce exact ?
+~ Oui, toujours
++ Non : tant que quelqu’un détient la clé, ce sont des données personnelles
+~ Oui, si la clé est longue
+~ Non, sauf le dimanche
+> Le chiffrement est une excellente protection. Ce n’est pas une anonymisation.
+
+!scene Gervaise compte les salariés de Mersch une troisième fois. 24. Plus 34. « Et si on ne reprenait que les camionnettes ? » Mme Pesch lui tend simplement le formulaire d’inscription.
+
+!retenir Le RGPD protège les personnes, le Data Act permet de partir, NIS 2 impose de se protéger et de prévenir, le règlement sur l’IA regarde l’usage. Le lieu du disque ne suffit pas : on regarde aussi qui accède et selon quelle loi. Le chiffrement protège, il ne rend pas anonyme. Un contrat écrit accompagne toujours le fournisseur.
+
+# Qui fait quoi quand ça sonne ? | 5
+
+Offre d’emploi rédigée par Gervaise : « Cherche personne sachant faire des bases de données, des modèles, du cloud, de la sécurité, des graphiques, et conduire une camionnette. » Une seule réponse. Eugène. Il sait conduire une camionnette.
+
+## Les métiers
+
+| Métier | Sa question du matin |
+| Ingénieur données | Les tables sont-elles arrivées, et justes ? |
+| Data scientist | Que peut-on prévoir, et avec quelle erreur ? |
+| Ingénieur MLOps ou ML | Le modèle répond-il, et vieillit-il ? |
+| Ingénieur plateforme | Tout le monde peut-il livrer sans moi ? |
+| Analyste | Que disent les chiffres à ceux qui décident ? |
+| Responsable produit | Est-ce que cela sert à quelqu’un ? |
+
+Dans une petite équipe, une personne porte trois casquettes. Ce n’est pas un problème, à condition que chaque casquette soit **portée par quelqu’un**. Une casquette posée sur une table tombe toujours pendant un incident.
+
+= MLOps : Ensemble des pratiques qui permettent de livrer, surveiller et mettre à jour des modèles de façon fiable.
+
+## Un seul responsable
+
+Pour chaque chose importante, on écrit quatre lettres : qui **fait**, qui est **responsable**, qui est **consulté**, qui est **informé**. En anglais RACI.
+
+\`\`\`python
+import pandas as pd
+
+t = pd.DataFrame({
+    "Perrine": ["F", "R", "F", "R", "I"],
+    "Lucien": ["R", "F", "C", "F", "F"],
+    "Gervaise": ["I", "C", "R", "I", "I"],
+    "Omer": ["C", "C", "C", "", "I"],
+}, index=["livrer", "réentraîner", "choisir la marge", "répondre la nuit",
+          "éteindre un modèle"])
+for tache, l in t.iterrows():
+    n = (l == "R").sum()
+    fait = (l == "F").sum()
+    if n != 1: print(f"{tache} : {n} responsable(s)")
+    if fait == 0: print(f"{tache} : personne ne le fait")
+print("vérifié :", len(t), "tâches")
+\`\`\`
+
+\`\`\`resultat
+éteindre un modèle : 0 responsable(s)
+vérifié : 5 tâches
+\`\`\`
+
+Un tableau rempli paraît toujours complet. Le programme a trouvé la case vide : personne n’est responsable d’éteindre un modèle. C’est vrai dans la plupart des entreprises.
+
+## L’astreinte, humainement
+
+Garder un service la nuit fatigue. Quelques règles la rendent supportable.
+
+1. Une semaine sur **quatre** au plus, donc quatre personnes, ou pas d’astreinte.
+2. Deux réveils par semaine au maximum. Au-delà, on arrête les nouveautés et l’on répare.
+3. Du repos le lendemain, et une compensation écrite.
+4. Une passation : quinze minutes, le lundi, sur ce qui s’est passé.
+5. Une première garde **à deux**.
+
+\`\`\`python
+def rythme(personnes):
+    par_an = 52 / personnes
+    return ("impossible à tenir" if personnes < 3 else
+            "dur" if personnes < 4 else "tenable"), round(par_an)
+for n in (1, 2, 4, 6):
+    avis, s = rythme(n)
+    print(f"{n} personne(s) : {s} semaines par an chacune, {avis}")
+\`\`\`
+
+\`\`\`resultat
+1 personne(s) : 52 semaines par an chacune, impossible à tenir
+2 personne(s) : 26 semaines par an chacune, impossible à tenir
+4 personne(s) : 13 semaines par an chacune, tenable
+6 personne(s) : 9 semaines par an chacune, tenable
+\`\`\`
+
+Le Pigeonnier a deux personnes. La réponse honnête est donc : **pas d’astreinte**. À la place, une réponse de secours la nuit, un service géré par un fournisseur, et une alerte à 6 h. On a changé la technique pour respecter les gens, et non l’inverse.
+
+## Acheter, louer ou recruter ?
+
+| Besoin | Conseil |
+| Ce qui vous distingue | Gardez-le en interne |
+| Ce que tout le monde fait | Louez-le |
+| Un pic de travail de trois mois | Un prestataire, avec transmission écrite |
+| Un métier rare, tous les jours | Recrutez, ou formez quelqu’un qui connaît la maison |
+
+La dernière option est la plus sous-estimée. Il est souvent plus rapide d’apprendre Python à quelqu’un qui connaît le quai que d’apprendre le quai à quelqu’un qui connaît Python.
+
+!attention Un prestataire qui part avec le savoir vous laisse un beau service et aucune clé. Dans le contrat : le code vous appartient, la documentation est livrée à chaque étape, et l’un des vôtres sait tout relancer avant la dernière facture.
+
+? Deux personnes, un service utilisé jour et nuit. Quelle organisation proposer ?
+~ Une semaine de garde sur deux, toute l’année
++ Un service géré, une réponse de secours la nuit, une alerte le matin
+~ Laisser le téléphone allumé
+~ Demander à Omer
+> Une garde une semaine sur deux épuise en quelques mois. On conçoit le service pour qu’il survive seul jusqu’au matin.
+
+?! Complétez le tableau des responsabilités pour « répondre à une demande d’effacement » et « payer la facture du cloud ». Un seul responsable chacun.
+> **Effacement** : Mme Pesch responsable, car elle tient déjà les dossiers des clients et connaît les durées légales. Perrine fait, Lucien est consulté pour les sauvegardes, Gervaise est informée.
+> **Facture** : Lucien responsable du montant, Mme Pesch paie et prévient au-dessus de 10 % d’écart, Gervaise est informée chaque mois.
+> D’autres réponses sont possibles. La seule mauvaise est « tout le monde ».
+
+!scene On remplit la case vide : Perrine sera responsable d’éteindre les modèles. Elle regarde le sien, le tout premier, « delai-1.0 ». « Il ne fait de mal à personne… » Tout le monde la regarde. « Oui, oui. J’y vais. »
+
+!retenir Chaque casquette doit être portée, et chaque tâche importante a un seul responsable. Une astreinte se partage à quatre ou ne se fait pas : on conçoit alors le service pour tenir jusqu’au matin. On garde ce qui nous distingue, on loue le reste, et l’on fait écrire la transmission.
+
+# Éteindre la lumière en partant | 5
+
+Le modèle « delai-1.0 » tourne toujours. Personne ne le lui a dit. Il répond, consciencieusement, à un écran du deuxième étage que l’on a démonté en mars. Cela coûte 31 euros par mois. Turbo, retraité lui aussi, le comprend très bien.
+
+## Pourquoi retirer ?
+
+| Raison | Signe |
+| Plus personne ne s’en sert | Zéro lecture en 30 jours |
+| Un meilleur existe | L’ancien reste « au cas où » |
+| Il coûte plus qu’il ne rapporte | Le seuil d’équilibre n’est plus atteint |
+| Il n’est plus permis | Une règle a changé |
+| Plus personne ne sait le réparer | L’auteur est parti |
+
+Un service oublié n’est pas gratuit. Il coûte des machines, du temps, et surtout il reste une **porte ouverte** : personne ne le met à jour.
+
+= Retrait : Arrêt organisé d’un service, avec prévenance, archivage et suppression.
+
+## Les étapes
+
+%flux Un retrait propre : Chercher qui l’utilise encore > Prévenir, avec une date > Couper une heure, puis un jour > Éteindre sans détruire > Archiver ce qu’il faut > Supprimer les accès, puis le reste
+
+La coupure d’**une heure** est la meilleure ruse. Elle réveille les utilisateurs que personne ne connaissait, sans les blesser.
+
+\`\`\`python
+import random
+h = random.Random(5)
+journal = ([("site", j) for j in range(1, 31) for _ in range(40)
+            if j < 9] + [("écran 2e étage", j) for j in range(1, 31)]
+           + [("?", 28)])
+def usages(journal, aujourdhui=30):
+    vu = {}
+    for qui, j in journal:
+        n, d = vu.get(qui, (0, 0)); vu[qui] = (n + 1, max(d, j))
+    return vu
+for qui, (n, dernier) in usages(journal).items():
+    etat = "encore actif" if 30 - dernier < 7 else "arrêté"
+    print(f"{qui:15} {n:4} appels, dernier le {dernier:2} : {etat}")
+\`\`\`
+
+\`\`\`resultat
+site             320 appels, dernier le  8 : arrêté
+écran 2e étage    30 appels, dernier le 30 : encore actif
+?                  1 appels, dernier le 28 : encore actif
+\`\`\`
+
+Le site est passé à la nouvelle version le 8. L’écran démonté appelle encore : son petit ordinateur est resté dans le faux plafond. Et le point d’interrogation, un seul appel, le 28 ? C’est peut-être la tâche de fin de mois de quelqu’un. On cherche **avant** de couper.
+
+## Que garder ?
+
+| Élément | Durée | Pourquoi |
+| Le fichier du modèle et sa fiche | Tant que l’on peut devoir expliquer | Contestations |
+| Les décisions prises | Selon la règle du métier | Preuve |
+| Les données personnelles | Pas plus longtemps que le but | RGPD |
+| Le code | Dans Git, pour toujours ou presque | Presque gratuit |
+| Les machines, les clés, les comptes | Zéro jour | Danger |
+
+## Le compte des économies
+
+\`\`\`python
+def reste(cle, inventaire):
+    return [n for n, m in inventaire if cle in n]
+inv = [("delai-v1 machine", 31), ("delai-v1 disque", 6),
+       ("delai-v1 adresse publique", 4), ("delai-v2 machine", 45),
+       ("sauvegardes delai-v1", 9)]
+coupe = {"delai-v1 machine"}
+oublis = [n for n in reste("delai-v1", inv) if n not in coupe]
+print("éteint :", *coupe)
+print("oublié :", *oublis, sep="\\n  ")
+print("encore payé :", sum(m for n, m in inv if n in oublis), "euros par mois")
+\`\`\`
+
+\`\`\`resultat
+éteint : delai-v1 machine
+oublié :
+  delai-v1 disque
+  delai-v1 adresse publique
+  sauvegardes delai-v1
+encore payé : 19 euros par mois
+\`\`\`
+
+Éteindre la machine n’éteint ni le disque, ni l’adresse, ni les sauvegardes. Avec une infrastructure **écrite**, on supprime la description et tout part ensemble. C’est l’une de ses plus grandes qualités, et la moins racontée.
+
+!attention Détruire est définitif. On éteint, on attend trente jours, on relit la liste à deux, puis on détruit. Et l’on vérifie que l’archive **s’ouvre** avant de supprimer l’original. Une sauvegarde jamais relue n’est qu’une espérance.
+
+? On coupe l’ancien service pendant une heure, un mardi à 10 h. À quoi cela sert-il ?
+~ À économiser une heure
++ À découvrir qui l’utilise encore, sans gros dégât
+~ À le refroidir
+~ À impressionner Gervaise
+> Les utilisateurs inconnus se manifestent. On rallume, on les aide à partir, puis on coupe pour de bon.
+
+?! Écrivez le message envoyé aux utilisateurs d’un service que l’on retire dans deux mois. Quatre phrases.
+> « Le service de délai version 1 s’arrêtera le 1er mars 2027 à 10 h. La version 2 le remplace : même question, réponse plus juste, il suffit de changer l’adresse (mode d’emploi ci-joint). Nous couperons la version 1 pendant une heure le 2 février à 10 h, pour vérifier que personne n’est oublié. Une question ? Perrine, poste 14. »
+> Une date, une solution, un essai annoncé, un nom.
+
+!scene Perrine appuie sur le bouton. « delai-1.0 » s’éteint. Minute de silence, demandée par Lucien. Dans le faux plafond du deuxième étage, un petit ordinateur pose une question dans le vide. Le soir même, Omer monte sur une échelle et le débranche doucement.
+
+!retenir Un service inutile coûte et reste une porte ouverte. On cherche ses derniers utilisateurs, on prévient avec une date, on coupe une heure, on éteint sans détruire, puis on supprime les accès et les restes. On garde ce qu’il faut pour expliquer, jamais les données personnelles au-delà de leur but.
+
+# Convaincre en dix minutes | 5
+
+Lucien a préparé quarante diapositives. À la troisième, on voit un schéma de réseau. À la quatrième, Gervaise regarde sa montre. À la cinquième, Omer dort, ou médite. Perrine se lève : « On perd soixante appels par jour. Je peux en supprimer la moitié pour 21 000 euros. » Tout le monde est réveillé.
+
+## L’ordre des choses
+
+Un décideur ne veut pas suivre votre chemin. Il veut savoir s’il doit dire oui.
+
+%flux Dix minutes, six idées : Le problème, avec un nombre > Ce que l’on propose, en une phrase > Ce que cela rapporte et coûte > Ce qui peut mal tourner > Ce que l’on demande aujourd’hui > Les questions
+
+L’architecture ? Dans l’annexe. On l’ouvre si quelqu’un la demande.
+
+## Traduire
+
+| On dit… | On entend… | Mieux vaut |
+| « Latence p95 de 280 ms » | Rien | « 95 clients sur 100 attendent moins d’un tiers de seconde » |
+| « Migration vers une base gérée » | Une dépense | « Plus de coupure le jour où le disque lâche » |
+| « Dette technique » | Une excuse | « Chaque changement prend trois fois plus de temps qu’en 2024 » |
+| « 99,5 % de disponibilité » | C’est bien | « Au pire, trois heures et demie d’arrêt par mois » |
+
+La dernière traduction mérite un calcul, car elle surprend toujours.
+
+\`\`\`python
+for d in (.99, .995, .999, .9999):
+    m = 30 * 24 * 60 * (1 - d)
+    print(f"{d:.2%} : {int(m // 60)} h {m % 60:04.1f} min par mois")
+\`\`\`
+
+\`\`\`resultat
+99.00% : 7 h 12.0 min par mois
+99.50% : 3 h 36.0 min par mois
+99.90% : 0 h 43.2 min par mois
+99.99% : 0 h 04.3 min par mois
+\`\`\`
+
+## Trois options, une préférence
+
+On ne présente jamais une seule solution. On en présente trois, avec les mêmes lignes, et l’on dit laquelle on choisirait.
+
+| Critère | Ne rien faire | Lot de nuit | Service en direct |
+| Coût sur 3 ans | 0 € | 21 000 € | 59 000 € |
+| Appels évités par jour | 0 | 35 | 60 |
+| Risque | Les appels montent | Faible | Moyen |
+| Prêt dans | Déjà là | 5 semaines | 4 mois |
+
+La colonne « ne rien faire » est honnête et utile. C’est à elle que tout se compare. Ici, une bonne recommandation serait : « Le lot de nuit d’abord. Dans six mois, si les gens demandent plus précis, on passe au direct. »
+
+## Dire ce que l’on ne sait pas
+
+\`\`\`python
+import random
+h = random.Random(7)
+def tirage():
+    appels = h.triangular(15, 70, 35)
+    minutes = h.triangular(2.5, 5, 4)
+    cout = h.triangular(17_000, 32_000, 21_000)
+    return 3 * appels * 313 * minutes / 60 * 32 - cout
+r = sorted(tirage() for _ in range(20_000))
+print("gain sur 3 ans, neuf fois sur dix entre",
+      round(r[1000] / 1000), "000 et", round(r[19000] / 1000), "000 euros")
+print(f"chance de perdre de l'argent : {sum(x < 0 for x in r) / len(r):.1%}")
+\`\`\`
+
+\`\`\`resultat
+gain sur 3 ans, neuf fois sur dix entre 17 000 et 97 000 euros
+chance de perdre de l'argent : 0.1%
+\`\`\`
+
+« Entre ceci et cela, neuf fois sur dix » inspire davantage confiance qu’un nombre précis à l’euro. Un nombre précis se fait attaquer. Une fourchette se discute.
+
+## Répondre aux objections
+
+- **« Et si ça tombe en panne ? »** « Le client voit un délai prudent. Il ne voit pas d’erreur. »
+- **« On n’est pas trop petits ? »** « Si, pour une grande plateforme. C’est pourquoi je propose un lot de nuit. »
+- **« Et l’IA va remplacer Gilberte ? »** On répond avec franchise. Elle prendra moins d’appels « où est mon colis », et plus de temps pour les vrais problèmes. Et on l’a dit à Gilberte **avant** la réunion.
+
+!attention N’annoncez jamais un gain que personne ne pourra vérifier. Six mois plus tard, quelqu’un se souviendra de votre diapositive. Dites plutôt : « Voici ce que nous mesurerons, et la date où nous en reparlerons. »
+
+? Quelle phrase ouvre le mieux une présentation à la direction ?
+~ « Notre architecture repose sur des conteneurs »
+~ « L’IA est l’avenir de la logistique »
++ « Nous perdons soixante appels par jour, voici comment en éviter la moitié »
+~ « Permettez-moi de me présenter »
+> Un problème, un nombre, une promesse mesurable. Le reste peut attendre.
+
+?! Réécrivez pour Gervaise : « Nous proposons de containeriser l’API et d’automatiser la CI/CD afin de réduire le lead time et le change failure rate. »
+> « Aujourd’hui, corriger une erreur sur la page de suivi prend une semaine, et une correction sur quatre casse autre chose. En six semaines, nous pouvons passer à une heure, avec un retour en arrière immédiat. Coût : 9 000 euros. Nous vous montrerons les deux chiffres chaque mois. »
+
+!scene Gervaise dit oui. En neuf minutes. Lucien, un peu triste, demande s’il peut quand même montrer le schéma de réseau. On le regarde ensemble, tous, jusqu’au bout. Omer pose même une question. C’était une belle journée.
+
+!retenir On commence par le problème et un nombre, on finit par une demande claire. On traduit chaque mot technique en conséquence pour les gens. On compare trois options, dont « ne rien faire ». On donne des fourchettes, on dit ce que l’on mesurera, et l’on garde l’architecture pour l’annexe.
+
+# La méthode en douze étapes | 5
+
+Au mur du bureau, à côté du courriel de Mme Reding et de la serviette, il y a maintenant une feuille. Douze lignes. Quand quelqu’un arrive avec une idée formidable, on lui montre la feuille. S’il revient, c’est que l’idée était vraiment formidable.
+
+## Les douze étapes
+
+| Étape | Question | Preuve attendue |
+| 1. Décision | Qui fera quoi de différent ? | Une phrase, un nom |
+| 2. Mesure de départ | Où en est-on aujourd’hui ? | Un nombre |
+| 3. Règles | Ai-je le droit ? | Une ligne au registre |
+| 4. Besoins | Combien, à quelle vitesse, pour qui ? | Six nombres |
+| 5. Solution la plus simple | Une règle ou un lot suffit-il ? | Un essai |
+| 6. Données | Sont-elles justes et datées ? | Un contrat |
+| 7. Chaîne | Puis-je tout refaire ? | Un robot vert |
+| 8. Porte | Que répond-on à une demande absurde ? | Un videur, un secours |
+| 9. Livraison | Comment revient-on en arrière ? | Un retour essayé |
+| 10. Surveillance | Comment saura-t-on que cela va mal ? | Quatre courbes, trois alertes |
+| 11. Personnes | Qui s’en occupe en août ? | Deux noms |
+| 12. Fin | Quand arrête-t-on ? | Un seuil, une date |
+
+## Comment s’en servir
+
+On ne remplit pas les douze lignes le premier jour. On avance en trois passages.
+
+%flux Trois passages : Une journée, une ligne par étape > Un mois, un petit service réel pour dix personnes > Trois mois, le service complet
+
+Le **premier passage** suffit à arrêter les mauvaises idées. L’étape 5 en élimine le tiers, l’étape 3 quelques-unes, et l’étape 1 presque toutes les autres.
+
+\`\`\`python
+ETAPES = ["décision", "départ", "règles", "besoins", "simple", "données",
+          "chaîne", "porte", "livraison", "surveillance", "personnes", "fin"]
+BLOQUANTES = {"décision", "règles", "porte", "livraison", "personnes"}
+
+def pret(projet):
+    manque = [e for e in ETAPES if not projet.get(e)]
+    bloque = [e for e in manque if e in BLOQUANTES]
+    note = 12 - len(manque)
+    if bloque: return note, "non, il manque " + ", ".join(bloque)
+    if note < 10: return note, "essai limité (" + ", ".join(manque) + ")"
+    return note, "oui"
+
+a = dict.fromkeys(ETAPES, True)
+projets = {
+    "délai affiché": a,
+    "tri des photos": {**a, "fin": None, "départ": None, "besoins": None},
+    "note des livreurs": {**a, "règles": None, "décision": None}}
+for nom, p in projets.items():
+    n, avis = pret(p)
+    print(f"{nom:18} {n:2} sur 12 : {avis}")
+\`\`\`
+
+\`\`\`resultat
+délai affiché      12 sur 12 : oui
+tri des photos      9 sur 12 : essai limité (départ, besoins, fin)
+note des livreurs  10 sur 12 : non, il manque décision, règles
+\`\`\`
+
+Cinq étapes sont **bloquantes**. Sans elles, on ne met pas en service, même si le modèle est superbe, même si c’est vendredi, même si Gervaise insiste.
+
+## Lire la méthode à l’envers
+
+Quand un service existe déjà et va mal, on lit la liste depuis la fin. Sait-on quand l’arrêter ? Qui s’en occupe ? Comment le surveille-t-on ? Le premier « non » est souvent le bon endroit où commencer.
+
+## Combien de temps ?
+
+| Projet | Premier passage | Petit service | Service complet |
+| Un lot de nuit simple | Un jour | Deux semaines | Six semaines |
+| Une API avec un petit modèle | Un jour | Un mois | Trois mois |
+| Un assistant en langage naturel | Deux jours | Six semaines | Quatre à six mois |
+
+Ces durées supposent une ou deux personnes qui connaissent la maison. La moitié du temps se passe dans les étapes 6 et 7. Celle qui paraît la plus amusante, le modèle, n’a même pas de ligne à son nom.
+
+!attention La méthode n’est pas un formulaire à remplir pour avoir la paix. Une case cochée sans preuve est pire qu’une case vide : elle rassure à tort. La colonne de droite demande toujours quelque chose que l’on peut **montrer**.
+
+?! Prenez une idée de votre propre travail. Écrivez les étapes 1, 2, 5 et 12 en une phrase chacune.
+> Exemple pour une fiduciaire. **1.** Aline décide chaque matin quels dossiers relancer. **2.** Aujourd’hui, 18 % des pièces arrivent après la date limite. **5.** Une règle simple, « relancer dix jours avant », vaut peut-être un modèle : on l’essaie un mois. **12.** On arrête si, après trois mois, la part en retard n’est pas passée sous 12 %.
+> Si l’étape 1 est difficile à écrire, c’est la réponse la plus utile de l’exercice.
+
+? Un projet a onze étapes sur douze. Il manque « comment revient-on en arrière ? ». Peut-on le mettre en service ?
+~ Oui, onze sur douze est excellent
++ Non, cette étape est bloquante
+~ Oui, avec de la chance
+~ Non, il faut vingt étapes
+> Une moyenne ne compense pas une porte sans sortie. On essaie le retour avant d’ouvrir.
+
+!scene Léopold arrive avec une idée formidable. On lui montre la feuille. Il lit, hoche la tête, repart. Il revient une heure plus tard, avec douze lignes et un croissant pour le robot. Gervaise le regarde. « On garde celui-là. »
+
+!retenir Douze étapes, douze preuves : décision, départ, règles, besoins, solution simple, données, chaîne, porte, livraison, surveillance, personnes, fin. On les parcourt en un jour, puis en un mois, puis en trois. Cinq sont bloquantes. Pour un service malade, on lit la liste à l’envers.
+
+# Vingt erreurs | 5
+
+Omer tient la liste des erreurs de l’année. Il l’appelle « le musée ». Chaque pièce a son étiquette. Certaines ont coûté dix euros, d’autres une semaine de sommeil. L’entrée est gratuite, et la visite recommandée avant chaque nouveau projet.
+
+## Cloud et argent
+
+| Erreur | Ce qui arrive | Le bon geste |
+| 1. Un droit « tout faire » pour aller vite | Une clé volée ouvre toute la maison | Le droit minimal, avec une durée |
+| 2. Un stockage laissé public | Vos factures dans un moteur de recherche | Bloquer au niveau du compte |
+| 3. Une machine oubliée | La facture grandit en silence | Étiquette, propriétaire, arrêt automatique |
+| 4. Une sauvegarde jamais relue | On découvre le jour J qu’elle est vide | Restaurer chaque mois |
+| 5. Tout dans une seule zone | Un transformateur, et tout s’arrête | Deux zones pour ce qui compte |
+
+## Données
+
+| Erreur | Ce qui arrive | Le bon geste |
+| 6. Sortir Spark pour 2 Go | Une plateforme à entretenir | Une seule machine, mesurée |
+| 7. Des milliers de petits fichiers | Les lectures rampent | Recoller chaque nuit |
+| 8. Une moyenne de moyennes | Un bilan faux | Garder la somme et le compte |
+| 9. Une jointure sans compter | Des totaux doublés | Lignes avant, après, perdues |
+| 10. Compter par heure d’arrivée | Une fausse pointe à la sortie du bois | L’heure de l’événement |
+
+## Chaîne
+
+| Erreur | Ce qui arrive | Le bon geste |
+| 11. Ajouter au lieu de remplacer | Trois relances, trois fois plus de colis | Remplacer la journée |
+| 12. Une tâche à 2 h 30 | Elle n’existe pas le dernier dimanche de mars | 4 h, ou temps universel |
+| 13. Un secret dans Git | Il est volé en quelques minutes | Le changer d’abord |
+| 14. Relancer un test rouge jusqu’au vert | Le vrai rouge passe aussi | Réparer le jour même |
+| 15. Renommer une colonne d’un coup | L’ancienne version ne peut plus revenir | Élargir, puis rétrécir |
+
+## Modèle en service
+
+| Erreur | Ce qui arrive | Le bon geste |
+| 16. Promettre la moyenne | Une promesse sur deux est fausse | Une marge choisie |
+| 17. Regarder la moyenne des temps | Mme Reding attend trois secondes | p95 et p99 |
+| 18. Une charge connue trop tard | Un modèle parfait, en théorie | « Le sais-je à l’heure où je réponds ? » |
+| 19. Pas de version dans la réponse | On ne sait plus qui a dit quoi | Version et numéro de demande |
+| 20. Aucun critère d’arrêt | Un service fantôme dans le faux plafond | Un seuil et une date, dès le départ |
+
+## Trois à voir de près
+
+**L’erreur 9**, parce qu’elle ne fait aucun bruit.
+
+\`\`\`python
+import pandas as pd
+colis = pd.read_csv("colis.csv", sep=";")
+communes = pd.read_csv("communes.csv", sep=";")
+double = pd.concat([communes, communes[communes["commune"] == "Luxembourg"]])
+faux = colis.merge(double, on="commune")
+print("kilos justes :", round(colis["poids"].sum()))
+print("kilos faux   :", round(faux["poids"].sum()))
+print("lignes en trop :", len(faux) - len(colis))
+\`\`\`
+
+\`\`\`resultat
+kilos justes : 26822
+kilos faux   : 33615
+lignes en trop : 2458
+\`\`\`
+
+Un quart de kilos en plus, avec un tableau d’apparence parfaite.
+
+**L’erreur 16**, parce qu’elle vexe les clients.
+
+\`\`\`python
+n = colis[colis["type"] == "normal"]
+m = n.groupby("commune")["delai"].transform("mean")
+q = n.groupby("commune")["delai"].transform(lambda x: x.quantile(.9))
+print(f"promettre la moyenne : tenue {(n['delai'] <= m).mean():.0%}")
+print(f"promettre le p90     : tenue {(n['delai'] <= q).mean():.0%}")
+\`\`\`
+
+\`\`\`resultat
+promettre la moyenne : tenue 57%
+promettre le p90     : tenue 90%
+\`\`\`
+
+**L’erreur 11**, parce que tout le monde la fait une fois.
+
+\`\`\`python
+bilan = {}
+def ajouter(jour, n): bilan[jour] = bilan.get(jour, 0) + n
+def remplacer(jour, n): bilan[jour] = n
+for f in (ajouter, remplacer):
+    bilan.clear()
+    for _ in range(3): f("2025-12-17", 89)
+    print(f.__name__, "trois fois :", bilan["2025-12-17"])
+\`\`\`
+
+\`\`\`resultat
+ajouter trois fois : 267
+remplacer trois fois : 89
+\`\`\`
+
+?! Lesquelles de ces vingt erreurs existent aujourd’hui dans votre entreprise ? Choisissez-en trois. Pour chacune, écrivez qui la corrige, et avant quelle date.
+> Il n’y a pas de corrigé, seulement un conseil. Prenez une erreur rapide, une erreur dangereuse et une erreur qui vous agace. La rapide donne du courage, la dangereuse donne raison, et celle qui agace donne envie.
+
+? Laquelle de ces erreurs ne produit aucun message ?
+~ Un mot de passe refusé
++ Une table jointe avec une clé en double
+~ Un disque plein
+~ Un fichier absent
+> Les pannes silencieuses sont les plus coûteuses. On les attrape avec des contrôles écrits, pas avec de l’attention.
+
+!scene Omer ajoute une vingt et unième étiquette, encore vierge. « Pour la prochaine », dit-il. Il dépoussière la vitrine. Turbo y dort, entre l’erreur 7 et l’erreur 8. Il fait partie de la collection permanente.
+
+!retenir Les vingt erreurs se rangent en quatre salles : argent, données, chaîne, modèle. Les plus graves ne font pas de bruit. On les évite avec des gestes écrits et des contrôles automatiques. Et l’on garde un musée : une erreur racontée coûte moins cher que la même, refaite.
+
+# Neuf petits cas : nuages et montagnes | 5
+
+Omer a vidé ses poches. Neuf papiers, un écrou, une plume. Chaque papier raconte le problème d’un voisin, noté au café. Lisez le cas, cachez la réponse, écrivez la vôtre en trois lignes. Puis comparez. L’écrou n’a rien à voir avec l’exercice.
+
+## Cas 1. La clé dans le courriel
+
+?! Un menuisier a envoyé par courriel la clé d’accès de son stockage à un prestataire, « juste pour la journée ». C’était il y a sept mois. Que faire, dans l’ordre ?
+> On **change la clé** maintenant. Le reste attend.
+> On regarde le journal d’accès : quelqu’un l’a-t-il utilisée, depuis où ?
+> On donne au prestataire son propre compte, avec un rôle limité à un seul dossier et une date de fin.
+> Une clé qui voyage par courriel vit pour toujours, dans deux boîtes au moins.
+
+## Cas 2. La machine du samedi
+
+?! Une salle de sport loue une machine à 0,38 euro l’heure pour calculer un bilan, dix minutes chaque samedi. Elle reste allumée toute la semaine. Calculez l’économie possible, et proposez deux façons de faire.
+> Toujours allumée : 0,38 × 8 760 = 3 329 euros par an. Utile : 52 × 10 minutes, soit moins de 9 heures et moins de 4 euros.
+> Première façon : une tâche en conteneur, lancée le samedi, qui disparaît ensuite. Seconde façon : une fonction sans serveur, si le calcul tient en quelques minutes.
+> L’économie dépasse 3 300 euros. Personne n’avait menti : personne n’avait regardé.
+
+## Cas 3. La sauvegarde parfaite
+
+?! Un cabinet dentaire sauvegarde sa base chaque nuit, sur le même serveur, dans le même dossier. « On a 400 sauvegardes. » Quel est le problème ?
+> Il n’a aucune sauvegarde : il a 400 copies au même endroit. Un incendie, un voleur ou un logiciel qui chiffre tout les emporte ensemble.
+> Règle : trois copies, deux supports, une ailleurs, une non modifiable. Et une **restauration** essayée ce mois-ci, chronomètre en main.
+> Ce sont des données de santé : la copie extérieure est chiffrée, avec une clé gardée ailleurs.
+
+## Cas 4. Le milliard de lignes
+
+?! Un parking enregistre l’état de ses 800 places chaque seconde : libre ou occupée. Au bout de deux semaines, presque un milliard de lignes. Le directeur veut « une plateforme Big Data ». Proposez mieux.
+> On note les **changements**, pas les états. Une place change en moyenne dix fois par jour : 8 000 lignes par jour, trois millions par an.
+> Une base ordinaire suffit pour dix ans. Pour retrouver l’état à une heure donnée, on prend le dernier changement avant cette heure.
+> Le meilleur moyen de traiter un milliard de lignes est de ne pas les écrire.
+
+## Cas 5. Le compteur qui ne descend jamais
+
+?! Une boutique affiche « visiteurs différents cette année » en additionnant les visiteurs différents de chaque jour. Elle annonce 1,2 million de personnes. Le Luxembourg compte moins de 700 000 habitants. Expliquez et réparez.
+> La même personne est comptée chaque jour où elle vient. On ne peut pas additionner des nombres de **différents**.
+> Réparation exacte : garder la liste des identifiants de l’année. Réparation légère : un HyperLogLog par jour, que l’on **fusionne**, à un ou deux pour cent près.
+> Et l’on se demande si l’identifiant est permis : une personne suivie toute l’année est une donnée personnelle.
+
+## Cas 6. Le petit fichier de trop
+
+?! Un capteur de température écrit un fichier Parquet par minute dans le stockage objet. La lecture d’un mois prend quatre minutes pour 9 Mo de données. Pourquoi, et que faire ?
+> Un mois fait 43 200 fichiers. Le temps passe à les ouvrir, pas à les lire.
+> On regroupe chaque nuit la journée en un seul fichier, puis le mois en un seul. La lecture tombe à une ou deux secondes.
+> On garde une petite table pour les données du jour, qui bougent encore.
+
+## Cas 7. La jointure qui grossit
+
+?! Le chiffre d’affaires d’un traiteur a augmenté de 11 % après l’ajout d’une colonne « secteur du client ». Aucune vente nouvelle. Où regardez-vous ?
+> Dans la table des secteurs : certains clients y figurent **deux fois**, par exemple après un déménagement. Leurs ventes sont comptées deux fois.
+> On compte les lignes avant et après la jointure. On impose un seul secteur par client **à une date donnée**, avec « valable du » et « valable au ».
+> On ajoute un test d’unicité, pour que cela n’arrive plus sans bruit.
+
+## Cas 8. La facture de sortie
+
+?! Un photographe propose ses albums en téléchargement. 300 clients par mois, 12 Go chacun. Le stockage coûte 25 euros, la sortie 320. Il pense changer de fournisseur. Quelles autres idées ?
+> 3 600 Go par mois : à 0,09 euro environ, on retrouve bien ses 320 euros.
+> D’abord réduire : une version allégée par défaut, 1,5 Go, et les originaux sur demande. Puis placer un réseau de diffusion devant, dont le prix par Go est souvent plus bas. Certains stockages ne facturent pas la sortie.
+> Changer de fournisseur est une bonne question, mais la troisième. La première est : « Le client veut-il vraiment 12 Go ? »
+
+## Cas 9. Les deux centres de données
+
+?! Une clinique vétérinaire a deux serveurs dans deux pièces du même bâtiment. « On est redondants. » Le 14 juillet, l’électricité est coupée trois heures dans la rue. Que manque-t-il, et est-ce grave ?
+> La redondance protège contre ce qui **diffère**. Ici, la rue, le compteur et l’inondation sont communs.
+> Est-ce grave ? On demande ce que coûtent trois heures. Si l’on peut travailler sur papier, une copie extérieure et une consigne suffisent. Si un appareil de soin en dépend, il faut une seconde zone et une batterie.
+> La bonne réponse commence par le métier, pas par le matériel.
+
+!scene Omer récupère ses papiers. Il en a déjà trois nouveaux. « La boulangère, le notaire et mon beau-frère. » On les garde pour demain. L’écrou, finalement, appartenait à Georgette.
+
+!retenir Dans presque tous ces cas, la solution commence par une question sur le métier, pas par un outil. On change la clé d’abord, on note les changements au lieu des états, on ne somme jamais des « différents », et l’on compte les lignes après chaque jointure.
+
+# Neuf petits cas : chaînes et modèles | 5
+
+Deuxième tournée au café. Cette fois, les voisins ont des modèles, des robots et des nuits blanches. Même règle : trois lignes, puis vous comparez. Le café est offert, dit Omer, « à condition de ne pas demander de lait en temps réel ».
+
+## Cas 10. Le test du vendredi
+
+?! Dans une agence, un test échoue tous les vendredis après 17 h. Le reste du temps, il est vert. L’équipe a pris l’habitude de livrer le lundi. Que cherchez-vous ?
+> Un test qui dépend de l’**heure** : il calcule « demain » et tombe sur un samedi, sans livraison.
+> On donne la date en argument au lieu de la demander à l’ordinateur, et l’on teste exprès un vendredi, un samedi et un 29 février.
+> Le test avait raison : le programme aussi se trompe le vendredi. Personne ne l’avait écouté.
+
+## Cas 11. L’image de six gigaoctets
+
+?! Un service de traduction met quatre minutes à démarrer une nouvelle copie. L’image pèse 6 Go, dont 4,5 pour le modèle. À chaque virgule changée, on renvoie tout. Donnez trois améliorations.
+> Sortir le **modèle** de l’image : on le charge depuis le stockage, par numéro de version, et on le garde sur la machine.
+> Construire en deux étapes, avec une base réduite et sans les outils de développement.
+> Copier le code en dernier. Une virgule ne pèse alors que quelques kilo-octets.
+> Et garder une copie d’avance, déjà prête, avant la pointe.
+
+## Cas 12. Le double salaire
+
+?! Un programme de paie a planté au milieu des virements, puis a été relancé. 41 personnes ont été payées deux fois. Comment rendre l’opération sûre ?
+> Chaque virement porte un **numéro unique**, fabriqué à partir de la personne et du mois. La banque, ou votre table, refuse le second.
+> On prépare d’abord la liste complète, on la contrôle (nombre, total), un humain l’approuve, puis on envoie ligne par ligne en notant chaque envoi.
+> Après une panne, on compare avec le relevé de la banque avant de relancer. Et l’on prévient les 41 personnes avec tact : reprendre un trop-perçu sur salaire suit des règles.
+
+## Cas 13. Le modèle du mois de mai
+
+?! Une jardinerie prévoit ses ventes de tondeuses. Entraîné de janvier à mai, le modèle prévoit une hausse sans fin. En octobre, 300 tondeuses dorment au dépôt. Que s’est-il passé ?
+> Le modèle n’a jamais vu l’automne. Il a appris « ça monte » et a continué.
+> Il faut au moins un an de passé, mieux deux, et comparer à une règle simple : « comme la même semaine l’an dernier ».
+> Une limite de bon sens aurait suffi : une commande supérieure au double de l’an dernier demande un humain.
+
+## Cas 14. Le score parfait
+
+?! Un stagiaire présente un modèle qui prévoit les pannes d’ascenseur avec 99 % de réussite. Parmi ses colonnes : « durée de la dernière intervention ». Pourquoi vous méfiez-vous ?
+> Deux raisons. La colonne est peut-être remplie **après** la panne : c’est une fuite du futur.
+> Et si 99 % des jours sont sans panne, un modèle qui répond toujours « non » obtient aussi 99 %.
+> On demande : combien de vraies pannes trouvées, combien de fausses alertes, et chaque colonne est-elle connue la veille ?
+
+## Cas 15. Le service trop gentil
+
+?! Un service de prévision ralentit. Chaque site qui l’appelle réessaie cinq fois, tout de suite. En trois minutes, il s’arrête complètement. Décrivez la réaction en chaîne et trois freins.
+> Un ralentissement devient cinq fois plus de demandes, donc un ralentissement plus grand, donc encore des réessais.
+> Premier frein : espacer les essais, avec du hasard, et deux au maximum. Deuxième : un disjoncteur chez l’appelant, qui passe en réponse de secours. Troisième : une file limitée côté service, qui refuse vite avec un code 503.
+> Refuser une demande sur dix vaut mieux que de n’en servir aucune.
+
+## Cas 16. L’alerte de 3 heures
+
+?! Une alerte sonne chaque nuit à 3 h : « processeur à 95 % pendant 12 minutes ». C’est la sauvegarde. L’équipe a coupé le son. Que proposez-vous ?
+> Couper le son est la pire solution : la vraie panne de 3 h ne sonnera pas non plus.
+> On remplace l’alerte par une question sur le **client** : « des réponses sont-elles lentes ou fausses ? » On surveille la sauvegarde autrement : « n’a pas fini à 4 h ».
+> Le processeur devient une courbe que l’on regarde le jour.
+
+## Cas 17. Le réentraînement glouton
+
+?! Un site de recettes réentraîne son modèle chaque heure avec les clics. Au bout d’un mois, il ne propose plus que des lasagnes. Pourquoi ?
+> On ne peut cliquer que sur ce qui est montré. Les lasagnes sont montrées, donc cliquées, donc montrées davantage. Le modèle se nourrit de lui-même.
+> On réserve une petite part des places à des recettes tirées au hasard, on note la position à l’écran, et l’on corrige son effet.
+> On réentraîne chaque semaine, avec une mesure de **variété** à côté du nombre de clics.
+
+## Cas 18. La panne du voisin
+
+?! Le service de météo dont dépend votre planning tombe un jour entier. Votre propre service affiche une erreur. Votre objectif est de 99,9 %. Est-ce votre faute ?
+> Pour vos clients, oui. Ils ne connaissent pas la météo, ils vous connaissent, vous.
+> On ne peut pas promettre plus que ses dépendances, sauf à savoir **s’en passer**. On garde la dernière prévision, on affiche son heure, et l’on calcule un planning prudent.
+> Puis on demande au fournisseur son propre objectif. S’il promet 99 %, votre 99,9 % ne tient que grâce à votre réponse de secours.
+
+? Dans ces dix-huit cas, quel réflexe revient le plus souvent ?
+~ Acheter une machine plus grosse
++ Se demander ce que vit le client, puis vérifier avec un nombre
+~ Tout reconstruire
+~ Changer de fournisseur
+> Presque chaque réponse commence par une question simple et se termine par une mesure.
+
+!scene Il est tard au café. Omer a rangé dix-huit papiers dans une boîte à biscuits, avec une étiquette : « bronze, ne pas corriger ». Perrine sourit. On lui a donc tout appris. Ou bien c’est l’inverse.
+
+!retenir Un test qui dépend de l’heure, un modèle qui se nourrit de lui-même, des réessais sans frein, une alerte que l’on fait taire : ce sont toujours les mêmes histoires. On cherche ce que vit le client, on vérifie avec un nombre, et l’on prévoit comment vivre sans ses voisins.
+
+# Premier sujet : le Festival du Pyjama | 5
+
+Voici un vrai sujet, à faire en **trois heures**. Prenez du papier, un ordinateur, un verre d’eau. Écrivez vos réponses avant d’ouvrir le chapitre suivant. Une réponse simple et chiffrée vaut mieux qu’une réponse brillante sans nombre.
+
+%base
+# python
+%fichier incident.txt
+09:58 40 000 personnes environ attendent devant la page
+10:00 ouverture de la vente
+10:02 premières erreurs, aucune alerte
+10:11 Clémence apprend la panne à la radio
+10:14 Fridolin redémarre la base, la file repart de zéro
+10:26 on comprend : chaque page redemande trois fois
+10:34 la page « revenez à 14 h » remplace le site
+10:52 le site fonctionne de nouveau
+%fichier facture.csv
+ressource;maison;etiquette;euros
+api billetterie, 2 copies;production;oui;96
+base de production;production;oui;140
+base d'essai, jour et nuit;essai;oui;140
+machine à carte graphique;;non;612
+disque sans machine;;non;38
+adresse publique inutilisée;;non;4
+sauvegardes 2023 à 2025;production;oui;88
+journaux détaillés, sans fin;production;oui;130
+sortie : affiche de 40 Mo;production;oui;216
+courriels;production;oui;24
+%prepare
+import random, math
+h = random.Random(26)
+with open("arrivees.csv", "w", encoding="utf-8") as f:
+    f.write("minute;personnes\\n0;12000\\n")
+    for m in range(1, 90):
+        x = 28000 * (math.exp(-(m - 1) / 14) - math.exp(-m / 14))
+        f.write(f"{m};{max(0, round(x * h.uniform(.93, 1.07)))}\\n")
+with open("achats.csv", "w", encoding="utf-8") as f:
+    f.write("operation;acheteur;billets;euros;heure;statut\\n")
+    l = []
+    for i in range(1, 2401):
+        t = h.uniform(0, 60) if h.random() < .6 else h.uniform(60, 240)
+        b = h.choices((1, 2, 3, 4), (3, 9, 3, 5))[0]
+        a = f"A{h.randint(1, 60000):05d}"
+        st = "refusé" if h.random() < .06 else "payé"
+        l.append((t, f"OP{i:05d}", a, b, b * 28, st))
+        if st == "payé" and t < 40 and h.random() < .16:
+            for k in range(1 if h.random() < .8 else 2):
+                l.append((t + h.uniform(.1, 1.5), f"OP{i:05d}", a, b, b * 28, st))
+        if h.random() < .02:
+            l.append((t + h.uniform(5, 30), f"OP{i + 5000:05d}", a, 1, 28, "payé"))
+    for t, o, a, b, e, st in sorted(l):
+        f.write(f"{o};{a};{b};{e};{10 + int(t) // 60:02d}:{int(t) % 60:02d};{st}\\n")
+%fin
+
+## La situation
+
+Chaque hiver, à Dudelange, le Festival du Pyjama réunit 12 000 personnes en pantoufles. On y écoute des berceuses très fort. Clémence dirige. Fridolin s’occupe de l’informatique, seul, avec un chat sur le clavier.
+
+L’an dernier, la vente a ouvert à 10 h. À 10 h 02, le site est tombé. Des gens ont payé deux fois. D’autres n’ont jamais eu leur billet. La radio en a parlé avant l’équipe.
+
+La prochaine vente aura lieu le **lundi 18 janvier 2027 à 10 h**. Nous sommes le **29 décembre 2026**. Clémence vous donne trois semaines et une seule consigne : « Plus jamais la radio. »
+
+## Ce que l’on sait
+
+- 12 000 billets à 28 euros, quatre au plus par personne.
+- Environ 40 000 personnes se présentent dans la première heure et demie.
+- Sept personnes sur dix qui entrent dans le parcours d’achat vont jusqu’au paiement.
+- Une copie du programme sert **60 personnes par minute** à plein régime.
+- Le prestataire de paiement accepte **300 paiements par minute**, pas un de plus.
+- Le site compte trente fichiers par page : images, polices, un son de ronflement.
+
+## Les fichiers
+
+| Fichier | Contenu |
+| \`arrivees.csv\` | L’an dernier, minute par minute, le nombre de personnes qui arrivent |
+| \`achats.csv\` | Un extrait des opérations de l’an dernier, avec leur statut |
+| \`facture.csv\` | La facture cloud de novembre 2026 |
+| \`incident.txt\` | Les notes de Fridolin, heure par heure |
+
+\`\`\`python
+import pandas as pd
+
+a = pd.read_csv("arrivees.csv", sep=";")
+print(a.head(4).to_string(index=False))
+print("en tout :", a["personnes"].sum())
+o = pd.read_csv("achats.csv", sep=";")
+print(o.head(4).to_string(index=False))
+print(len(o), "lignes")
+print(open("incident.txt", encoding="utf-8").read())
+\`\`\`
+
+\`\`\`resultat
+ minute  personnes
+      0      12000
+      1       1997
+      2       1722
+      3       1604
+en tout : 40061
+operation acheteur  billets  euros heure statut
+  OP02114   A16527        3     84 10:00   payé
+  OP02143   A55477        3     84 10:00   payé
+  OP00673   A51744        2     56 10:00   payé
+  OP01364   A58901        2     56 10:00   payé
+2615 lignes
+09:58 40 000 personnes environ attendent devant la page
+10:00 ouverture de la vente
+10:02 premières erreurs, aucune alerte
+10:11 Clémence apprend la panne à la radio
+10:14 Fridolin redémarre la base, la file repart de zéro
+10:26 on comprend : chaque page redemande trois fois
+10:34 la page « revenez à 14 h » remplace le site
+10:52 le site fonctionne de nouveau
+\`\`\`
+
+\`\`\`python
+f = pd.read_csv("facture.csv", sep=";").fillna("?")
+print(f.to_string(index=False))
+\`\`\`
+
+\`\`\`resultat
+                   ressource     maison etiquette  euros
+   api billetterie, 2 copies production       oui     96
+          base de production production       oui    140
+  base d'essai, jour et nuit      essai       oui    140
+   machine à carte graphique          ?       non    612
+         disque sans machine          ?       non     38
+ adresse publique inutilisée          ?       non      4
+     sauvegardes 2023 à 2025 production       oui     88
+journaux détaillés, sans fin production       oui    130
+   sortie : affiche de 40 Mo production       oui    216
+                   courriels production       oui     24
+\`\`\`
+
+## Les questions
+
+| Question | Travail demandé | Points |
+| 1 | Écrivez six besoins chiffrés. Dessinez le trajet d’un acheteur en une ligne, et montrez deux points uniques de défaillance | 3 |
+| 2 | Calculez combien de copies il faudrait sans salle d’attente, puis avec. Simulez la vente : quand est-elle finie, combien de personnes n’auront rien ? | 4 |
+| 3 | Dans \`achats.csv\`, trouvez les paiements en double et la somme à rembourser. Attention aux vrais seconds achats. Écrivez un encaissement que l’on peut répéter sans danger | 4 |
+| 4 | Sur la facture, repérez le gaspillage. Quel total visez-vous ? | 3 |
+| 5 | Calculez les durées de l’incident. Écrivez quatre actions : empêcher, limiter, détecter, réagir | 3 |
+| 6 | Proposez un calendrier de trois semaines, une règle de décision pour le jour J, et le message affiché à ceux qui n’auront pas de billet | 3 |
+
+!attention Clémence lira votre travail. Elle connaît la musique, pas les conteneurs. Chaque réponse commence par une phrase qu’elle peut répéter à son conseil.
+
+!scene Le chat de Fridolin marche sur le clavier. À l’écran apparaît « kkkkkkkkk ». « C’est son avis sur l’architecture », dit Fridolin. Il n’a pas tout à fait tort.
+
+!retenir Trois heures, six questions, vingt points. Commencez par les nombres de l’énoncé : 12 000 billets, 40 000 personnes, 300 paiements par minute. L’un des trois commande les deux autres.
+
+# Premier sujet : le corrigé | 5
+
+Comparez avec votre copie. D’autres réponses sont justes, à condition d’être chiffrées et vérifiables. Le barème est indiqué à chaque question. Soyez honnête : le chat vous regarde.
+
+On recharge d’abord les fichiers. Tout le corrigé s’en sert.
+
+\`\`\`python
+import pandas as pd
+a = pd.read_csv("arrivees.csv", sep=";")
+o = pd.read_csv("achats.csv", sep=";")
+f = pd.read_csv("facture.csv", sep=";").fillna("?")
+\`\`\`
+
+## Question 1. Les besoins
+
+| Besoin | Valeur |
+| Personnes à la première minute | 12 000 |
+| Vente terminée | En 20 à 30 minutes |
+| Paiement en double | Zéro |
+| Coupure admise pendant la vente | 2 minutes au plus |
+| Personnes informées de leur sort | 100 %, en moins de 5 secondes par page |
+| Le reste de l’année | Presque rien, donc presque gratuit |
+
+%flux Le trajet d’un acheteur : Page d’accueil toute prête > Salle d’attente > Parcours d’achat > Paiement > Billet par courriel
+
+Deux points uniques de défaillance : la **base**, si elle vit dans une seule zone, et le **prestataire de paiement**. On double la première. Pour le second, on garde la réservation dix minutes et l’on permet de réessayer.
+
+La page d’accueil et ses trente fichiers partent d’un réseau de diffusion. Les 12 000 premières personnes ne touchent donc même pas le programme.
+
+**Barème.** Un demi-point pour deux besoins chiffrés, jusqu’à 1,5 point. Un point pour le trajet avec une attente. Un demi-point pour les deux points de défaillance.
+
+## Question 2. La salle d’attente
+
+Phrase pour Clémence : « On ne peut pas vendre plus vite que la banque. Construire une porte plus large que la caisse ne sert à rien. »
+
+Le vrai plafond est le prestataire : 300 paiements par minute. On en vise 240, pour garder une marge. Comme sept personnes sur dix paient, on laisse entrer 240 ÷ 0,7, soit environ 340 personnes par minute.
+
+\`\`\`python
+from math import ceil
+
+sans = ceil(12000 / 60 / .65)
+porte = int(240 / .7)
+avec = ceil(porte / 60 / .65)
+print("sans salle d'attente :", sans, "copies pour la première minute")
+print("avec : on fait entrer", porte, "personnes par minute,",
+      avec, "copies")
+
+payes = o[o["statut"] == "payé"].drop_duplicates("operation")
+panier = payes["billets"].mean()
+print("panier moyen :", round(panier, 2), "billets")
+
+attente, billets, servis = 0, 12000, 0
+for m, n in zip(a["minute"], a["personnes"]):
+    attente += n
+    entre = min(porte, attente)
+    attente -= entre; servis += entre
+    billets -= entre * .7 * panier
+    if m in (0, 5, 10, 15) or billets <= 0:
+        print(f"minute {m:2} : {attente:6} en attente,"
+              f" {max(0, billets):6.0f} billets")
+    if billets <= 0:
+        break
+print("sans billet :", a["personnes"].sum() - round(servis * .7),
+      "personnes environ")
+\`\`\`
+
+\`\`\`resultat
+sans salle d'attente : 308 copies pour la première minute
+avec : on fait entrer 342 personnes par minute, 9 copies
+panier moyen : 2.51 billets
+minute  0 :  11658 en attente,  11400 billets
+minute  5 :  18212 en attente,   8400 billets
+minute 10 :  22438 en attente,   5400 billets
+minute 15 :  24999 en attente,   2401 billets
+minute 20 :  26212 en attente,      0 billets
+sans billet : 35034 personnes environ
+\`\`\`
+
+Neuf copies au lieu de trois cent huit. La vente dure une vingtaine de minutes. Et l’on voit une vérité désagréable : **environ 35 000 personnes n’auront rien**, quoi que l’on construise. L’informatique ne crée pas de billets. Le travail le plus important est donc de le leur dire vite et gentiment.
+
+Qui entre en premier ? Deux solutions justes. Par ordre d’arrivée, on récompense ceux qui rechargent la page depuis 6 h. Par **tirage au sort** entre tous ceux présents à 10 h, on calme la ruée, et personne n’a intérêt à recharger. On choisit la seconde, et on l’annonce avant.
+
+**Barème.** Un point pour le plafond du paiement. Un point pour les deux nombres de copies. Un point et demi pour la simulation. Un demi-point pour l’ordre d’entrée.
+
+## Question 3. Payé deux fois
+
+Phrase pour Clémence : « La même opération a été encaissée plusieurs fois. Voici la liste et la somme. »
+
+Un double porte le **même numéro d’opération**. Une personne avec deux numéros différents a vraiment acheté deux fois : on n’y touche pas.
+
+\`\`\`python
+p = o[o["statut"] == "payé"]
+rang = p.groupby("operation").cumcount()
+doubles = p[rang > 0]
+print("opérations touchées :", doubles["operation"].nunique())
+print("paiements en trop   :", len(doubles))
+print("à rembourser        :", doubles["euros"].sum(), "euros")
+u = p.drop_duplicates("operation")
+print("vrais seconds achats, à ne pas toucher :",
+      int((u.groupby("acheteur").size() > 1).sum()))
+print("dernier double à", doubles["heure"].max())
+\`\`\`
+
+\`\`\`resultat
+opérations touchées : 147
+paiements en trop   : 175
+à rembourser        : 12544 euros
+vrais seconds achats, à ne pas toucher : 77
+dernier double à 10:39
+\`\`\`
+
+Le dernier double date de 10 h 39, cinq minutes après la page de secours. Des réessais étaient encore en route. Il faut donc fermer aussi la porte du paiement, pas seulement la page.
+
+Une recherche par acheteur aurait remboursé aussi ceux qui avaient vraiment acheté deux fois. Ils auraient perdu leur second billet, ou gardé billet et argent.
+
+Pour la prochaine fois, l’encaissement se fait dans une transaction, avec le numéro comme clé.
+
+\`\`\`python
+import sqlite3
+b = sqlite3.connect(":memory:")
+b.executescript("""CREATE TABLE paiements (operation TEXT PRIMARY KEY,
+ euros INTEGER); CREATE TABLE stock (reste INTEGER CHECK (reste >= 0));
+INSERT INTO stock VALUES (5);""")
+
+def encaisser(operation, billets):
+    try:
+        with b:
+            b.execute("INSERT INTO paiements VALUES (?, ?)",
+                      (operation, billets * 28))
+            b.execute("UPDATE stock SET reste = reste - ?", (billets,))
+        return "vendu"
+    except sqlite3.IntegrityError as e:
+        return "déjà payé" if "UNIQUE" in str(e) else "complet"
+
+for op, n in (("OP1", 2), ("OP1", 2), ("OP2", 4), ("OP3", 3)):
+    print(op, n, "billets :", encaisser(op, n))
+print("reste :", b.execute("SELECT reste FROM stock").fetchone()[0],
+      "| caisse :", b.execute("SELECT SUM(euros) FROM paiements")
+      .fetchone()[0], "euros")
+\`\`\`
+
+\`\`\`resultat
+OP1 2 billets : vendu
+OP1 2 billets : déjà payé
+OP2 4 billets : complet
+OP3 3 billets : vendu
+reste : 0 | caisse : 140 euros
+\`\`\`
+
+La base refuse le double, et aussi de vendre plus que le stock. Reste le prestataire : on lui transmet le même numéro d’opération, pour qu’il refuse lui aussi.
+
+**Barème.** Un point pour la clé « opération ». Un point pour la somme. Un demi-point pour les vrais seconds achats. Un point et demi pour l’encaissement répétable, stock compris.
+
+## Question 4. La facture
+
+Phrase pour Clémence : « La plus grosse ligne sert à une affiche dessinée en mars. Personne n’a éteint la machine. »
+
+\`\`\`python
+f["nouveau"] = f["euros"].astype(float)
+def fixer(mot, v): f.loc[f["ressource"].str.startswith(mot), "nouveau"] = v
+fixer("machine à carte", 0); fixer("disque sans", 0); fixer("adresse", 0)
+fixer("base d'essai", 140 * 50 / 168)       # 50 h par semaine sur 168
+fixer("sauvegardes", 25); fixer("journaux", 30)
+fixer("sortie", 216 * .5 / 40)              # affiche allégée à 0,5 Mo
+print(f"avant : {f['euros'].sum()} euros, après :"
+      f" {f['nouveau'].sum():.0f} euros")
+f["gain"] = f["euros"] - f["nouveau"]
+print(f.nlargest(5, "gain")[["ressource", "euros", "nouveau"]]
+      .round(0).astype({"nouveau": int}).to_string(index=False))
+copies = 9 * .10 * 6                        # 9 copies, 6 h, 0,10 l'heure
+print(f"les copies du jour de vente : {copies:.2f} euros")
+\`\`\`
+
+\`\`\`resultat
+avant : 1488 euros, après : 359 euros
+                   ressource  euros  nouveau
+   machine à carte graphique    612        0
+   sortie : affiche de 40 Mo    216        3
+journaux détaillés, sans fin    130       30
+  base d'essai, jour et nuit    140       42
+     sauvegardes 2023 à 2025     88       25
+les copies du jour de vente : 5.40 euros
+\`\`\`
+
+Trois quarts de la facture disparaissent. Le jour de la vente, lui, coûte quelques euros de machines : louer à l’heure est fait pour cela. Le prix de 0,10 euro est une hypothèse, à remplacer par celui de votre fournisseur.
+
+Pour les sauvegardes, on garde celles de l’année et une par an avant cela. Les listes d’acheteurs de 2023 contiennent des données personnelles : on vérifie ce que l’on **doit** garder pour la comptabilité, et l’on efface le reste.
+
+**Barème.** Un point pour la machine oubliée et les restes sans étiquette. Un point pour l’affiche et l’essai. Un demi-point pour le total. Un demi-point pour les données personnelles.
+
+## Question 5. L’incident
+
+\`\`\`python
+from datetime import datetime as D
+def m(x, y): return int((D.strptime(y, "%H:%M")
+                         - D.strptime(x, "%H:%M")).seconds / 60)
+print("détecter   :", m("10:02", "10:11"), "min, par la radio")
+print("comprendre :", m("10:11", "10:26"), "min")
+print("arrêter    :", m("10:26", "10:34"), "min")
+print("réparer    :", m("10:34", "10:52"), "min")
+print("total      :", m("10:02", "10:52"), "min")
+\`\`\`
+
+\`\`\`resultat
+détecter   : 9 min, par la radio
+comprendre : 15 min
+arrêter    : 8 min
+réparer    : 18 min
+total      : 50 min
+\`\`\`
+
+La cause n’est pas « trop de monde ». On le savait. Trois faits se sont enchaînés : chaque page réessayait trois fois, le redémarrage de la base a remis tout le monde en même temps, et rien ne refusait poliment.
+
+| Action | Type | Qui | Avant le |
+| Salle d’attente et porte à 340 par minute | Empêcher | Fridolin | 8 janvier |
+| Un seul réessai, espacé, avec le même numéro | Limiter | Fridolin | 8 janvier |
+| Alerte au-delà de 2 % d’erreurs pendant une minute | Détecter | Vous | 11 janvier |
+| Page de secours prête, activable en un geste | Réagir | Clémence et Fridolin | 11 janvier |
+
+**Barème.** Un point pour les durées. Un demi-point par action correcte, avec un nom et une date.
+
+## Question 6. Trois semaines
+
+| Semaine | Travail | Preuve |
+| Du 29 décembre au 8 janvier | Salle d’attente, numéro unique, page de secours | Tests verts, relus |
+| Du 11 au 13 janvier | Essai de charge : 12 000 arrivées en une minute, en essai | Un graphique |
+| Le 14 janvier | Répétition générale avec vingt amis, et une panne provoquée | Consigne corrigée |
+| Le 15 janvier | On ne change plus rien | Décision signée |
+| Le 18 janvier | Vente. Quatre rôles, une seule personne au clavier | La radio s’ennuie |
+
+**Règle du 15 janvier.** On ouvre si l’essai de charge a tenu 30 minutes, si aucun double n’est apparu sur 5 000 achats fictifs, et si la page de secours s’allume en moins d’une minute. Sinon, on repousse d’une semaine. Mieux vaut une vente décalée qu’une seconde histoire à la radio.
+
+\`\`\`consigne
+titre Message à ceux qui n'auront pas de billet
+Tous les billets sont vendus. Vous n'avez pas été tiré au sort.
+Rien n'a été débité sur votre compte.
+Vous pouvez vous inscrire sur la liste d'attente : les billets rendus y seront proposés le 1er février à 10 h, par tirage au sort.
+Le concert sera diffusé en direct. Le pyjama reste conseillé.
+\`\`\`
+
+La deuxième phrase évite les trois quarts des appels.
+
+**Barème.** Un point pour le calendrier avec un essai et un gel. Un point pour une règle mesurable. Un point pour un message clair, avec l’argent et la suite.
+
+## Votre note
+
+| Points | Lecture |
+| 16 à 20 | Vous pouvez tenir une vente en direct |
+| 11 à 15 | Bon travail : relisez les chapitres 36, 64 et 80 |
+| 6 à 10 | Refaites les questions 2 et 3 avec les programmes du corrigé |
+| 0 à 5 | Reprenez les modules 1 et 4, puis revenez à ce sujet |
+
+!scene Le 18 janvier, à 10 h 21, tout est vendu. La radio appelle. « On nous dit que tout s’est bien passé, c’est vrai ? » « Oui. » « Ah. » Un silence. « Bon, eh bien, bonne nuit. » Il est 10 h 22.
+
+!retenir Le plafond le plus bas commande : ici, le paiement. Une salle d’attente remplace trois cents machines. Un double se reconnaît au numéro d’opération, pas au nom. On cherche la plus grosse ligne de la facture. On répète, on gèle, et l’on soigne le message à ceux qui repartent sans rien.
+
+# Second sujet : l’Observatoire des Hérissons | 5
+
+Second sujet, même durée : **trois heures**. Cette fois, il n’y a pas de foule. Il y a des nuits, des horloges fausses et un modèle qui vieillit avec les feuilles. Lisez les règles lentement. L’une d’elles change toute l’architecture.
+
+%base
+# python
+%fichier regles.txt
+Règles de l'Observatoire
+1. Une nuit va de 18 h à 8 h. Elle porte la date du soir.
+2. Une visite : des passages devant la même caméra, séparés de moins de 20 minutes.
+3. Un hérisson vu entre 9 h et 17 h est peut-être malade. On prévient Colombe en moins de 30 minutes.
+4. On publie le bilan d'une nuit à midi. On le corrige pendant trois jours, puis plus jamais.
+5. Les photos où l'on reconnaît une personne sont effacées le jour même.
+%prepare
+import random, json, datetime as d
+h = random.Random(41)
+J = d.timedelta(days=1); M = d.timedelta(minutes=1)
+caps = [f"J{i:03d}" for i in range(1, 41)]
+folles = {"J007", "J023"}
+lentes = {"J012", "J030", "J036"}
+lignes, n = [], 0
+for k in range(3):
+    soir = d.datetime(2026, 10, 9, 18, 0) + k * J
+    for c in caps:
+        if h.random() < .35: continue
+        for v in range(h.choice((1, 1, 2, 3))):
+            t = soir + d.timedelta(minutes=h.uniform(90, 800))
+            for p in range(h.choice((1, 2, 3, 4))):
+                n += 1; vu = t + d.timedelta(minutes=4 * p + h.uniform(0, 2))
+                esp = h.choices(("hérisson", "chat", "feuille"), (6, 2, 2))[0]
+                if c in lentes: recu = (soir + J).replace(hour=9) + d.timedelta(minutes=h.uniform(0, 400))
+                else: recu = vu + d.timedelta(minutes=h.uniform(0, 3))
+                if c in folles: vu = vu.replace(year=2031)
+                e = dict(id=f"E{n:04d}", capteur=c, vu=vu.isoformat(timespec="minutes"),
+                         recu=recu.isoformat(timespec="minutes"), espece=esp)
+                lignes.append(e)
+                if h.random() < .15: lignes.append({**e, "recu": (recu + 5 * M).isoformat(timespec="minutes")})
+n += 1
+lignes.append(dict(id=f"E{n:04d}", capteur="J018", vu="2026-10-11T14:12", recu="2026-10-11T14:13", espece="hérisson"))
+lignes.sort(key=lambda e: e["recu"])
+with open("passages.jsonl", "w", encoding="utf-8") as f:
+    for e in lignes: f.write(json.dumps(e, ensure_ascii=False) + "\\n")
+with open("verifies.csv", "w", encoding="utf-8") as f:
+    f.write("mois;prediction;verite\\n")
+    for mois, juste, reste in (("2026-06", .93, "chat"), ("2026-07", .92, "chat"), ("2026-08", .93, "chat"),
+                               ("2026-09", .90, "chat"), ("2026-10", .74, "feuille"), ("2026-11", .61, "feuille")):
+        for i in range(100):
+            v = "hérisson" if h.random() < juste else (reste if h.random() < .85 else "chat")
+            f.write(f"{mois};hérisson;{v}\\n")
+        for i in range(60):
+            f.write(f"{mois};autre;{'hérisson' if h.random() < .07 else 'chat'}\\n")
+%fin
+
+## La situation
+
+À Clervaux, l’Observatoire compte les hérissons du nord du pays. 400 familles ont accepté une petite caméra dans leur jardin. Quand quelque chose bouge, elle prend une photo et l’envoie. M. Ronce dirige, il a soixante-dix-huit ans et n’aime pas le mot « donnée ». Colombe soigne les animaux blessés.
+
+Un modèle, installé en juin, regarde chaque photo et répond : hérisson, chat ou feuille. Depuis octobre, il annonce un nombre record de hérissons. M. Ronce est ravi. Colombe, qui passe ses nuits dehors, n’en voit pas plus que d’habitude.
+
+Nous sommes le **29 décembre 2026**. On vous demande un avis, une réparation et un plan pour les trois prochaines années.
+
+## Ce que l’on sait
+
+- 400 caméras, environ 60 photos par nuit chacune, 1,2 Mo par photo.
+- Neuf photos sur dix ne montrent rien d’intéressant : vent, pluie, herbe.
+- Certaines caméras n’ont du réseau que le matin.
+- Le budget est de 150 euros par mois. Une étudiante vient deux heures par semaine.
+
+## Les fichiers
+
+| Fichier | Contenu |
+| \`regles.txt\` | Les cinq règles de l’Observatoire |
+| \`passages.jsonl\` | Trois nuits d’octobre, 40 caméras : événements bruts, comme ils sont arrivés |
+| \`verifies.csv\` | Chaque mois, 160 photos relues par Colombe : réponse du modèle et vérité |
+
+\`\`\`python
+import json, textwrap
+import pandas as pd
+
+for l in open("regles.txt", encoding="utf-8").read().split("\\n")[1:]:
+    print(textwrap.fill(l, 60, subsequent_indent="   "))
+brut = pd.DataFrame(json.loads(l)
+                    for l in open("passages.jsonl", encoding="utf-8"))
+print(brut.head(4).to_string(index=False))
+print(len(brut), "événements")
+v = pd.read_csv("verifies.csv", sep=";")
+print(v.head(3).to_string(index=False))
+\`\`\`
+
+\`\`\`resultat
+1. Une nuit va de 18 h à 8 h. Elle porte la date du soir.
+2. Une visite : des passages devant la même caméra, séparés
+   de moins de 20 minutes.
+3. Un hérisson vu entre 9 h et 17 h est peut-être malade. On
+   prévient Colombe en moins de 30 minutes.
+4. On publie le bilan d'une nuit à midi. On le corrige
+   pendant trois jours, puis plus jamais.
+5. Les photos où l'on reconnaît une personne sont effacées
+   le jour même.
+
+   id capteur               vu             recu   espece
+E0036    J013 2026-10-09T19:42 2026-10-09T19:42 hérisson
+E0037    J013 2026-10-09T19:47 2026-10-09T19:50     chat
+E0060    J019 2026-10-09T19:48 2026-10-09T19:51  feuille
+E0038    J013 2026-10-09T19:51 2026-10-09T19:52 hérisson
+363 événements
+   mois prediction   verite
+2026-06   hérisson hérisson
+2026-06   hérisson hérisson
+2026-06   hérisson hérisson
+\`\`\`
+
+## Les questions
+
+| Question | Travail demandé | Points |
+| 1 | Calculez le volume par nuit et par an. Proposez une architecture à moins de 150 euros par mois, et dites ce que l’on ne garde pas | 3 |
+| 2 | Nettoyez les événements : doublons, horloges fausses, retards. Comptez chaque problème, et dites ce que devient chaque ligne | 4 |
+| 3 | Comptez les **visites** de hérissons par nuit, selon les règles 1 et 2. Combien en aurait-on manqué en publiant à 8 h au lieu de midi ? | 4 |
+| 4 | Le record d’octobre est-il réel ? Mesurez la qualité du modèle mois par mois, avec une marge, et corrigez le compte | 4 |
+| 5 | La règle 3 peut-elle attendre la nuit suivante ? Séparez ce qui se fait par lot et ce qui se fait en direct | 2 |
+| 6 | Écrivez la fiche du service, avec les règles sur les personnes filmées et un critère d’arrêt | 3 |
+
+!attention M. Ronce tient à son record. Votre réponse doit être juste **et** lisible par quelqu’un qui espérait autre chose.
+
+!scene « Les hérissons, dit M. Ronce, on les compte depuis 1974. Au crayon. » Il pose un cahier sur la table. Cinquante-deux ans de nuits, une ligne par nuit. Vous venez de rencontrer la meilleure base de données du projet.
+
+!retenir Six questions, vingt points. La question 3 a une nuit qui traverse minuit. La question 4 a une saison. Et la règle 3 demande de se lever.
+
+# Second sujet : le corrigé | 5
+
+Prenez votre copie et un crayon. Comme M. Ronce. On recharge les fichiers, puis on compare, question après question.
+
+\`\`\`python
+import json
+import pandas as pd
+brut = pd.DataFrame(json.loads(l)
+                    for l in open("passages.jsonl", encoding="utf-8"))
+v = pd.read_csv("verifies.csv", sep=";")
+\`\`\`
+
+## Question 1. Le volume
+
+Phrase pour M. Ronce : « Neuf photos sur dix montrent de l’herbe. On les jette sur place, et tout devient petit. »
+
+\`\`\`python
+nuit = 400 * 60 * 1.2 / 1000                      # Go
+an = nuit * 365 / 1000                            # To
+print(f"par nuit : {nuit:.1f} Go, par an : {an:.1f} To")
+garde = an * .10
+prix = .023                                       # euro par Go et par mois
+for nom, to in (("tout garder", an), ("le dixième utile", garde)):
+    print(f"{nom:17} après 3 ans : {3 * to:5.1f} To,"
+          f" {3 * to * 1000 * prix:4.0f} euros par mois")
+print("photos à regarder par nuit :", int(400 * 60 * .10))
+\`\`\`
+
+\`\`\`resultat
+par nuit : 28.8 Go, par an : 10.5 To
+tout garder       après 3 ans :  31.5 To,  725 euros par mois
+le dixième utile  après 3 ans :   3.2 To,   73 euros par mois
+photos à regarder par nuit : 2400
+\`\`\`
+
+Tout garder coûterait, à la fin du projet, près de cinq fois le budget. Pour de l’herbe.
+
+%flux L’architecture proposée : La caméra écarte les photos vides > Elle envoie les autres dès qu’elle a du réseau > Stockage objet, rangé par nuit > Un lot à 11 h classe et compte > Une petite base et une page web
+
+On ne garde ni les photos vides, ni celles où l’on voit une personne. Les photos utiles passent dans un étage froid après un an. Aucun Spark, aucun Kafka : 2 400 photos par nuit tiennent sur une machine louée une demi-heure.
+
+**Barème.** Un point pour les volumes. Un point pour le tri avant l’envoi. Un point pour une architecture simple et chiffrée.
+
+## Question 2. Le nettoyage
+
+\`\`\`python
+for k in ("vu", "recu"):
+    brut[k] = pd.to_datetime(brut[k])
+
+d = brut.sort_values("recu").drop_duplicates("id").copy()
+futur = d["vu"] > d["recu"] + pd.Timedelta("5min")
+d["statut"] = "propre"
+d.loc[futur, "statut"] = "horloge fausse"
+retard = (d["recu"] - d["vu"]) > pd.Timedelta("1h")
+print("événements bruts :", len(brut))
+print("doublons retirés :", len(brut) - len(d))
+print("horloge fausse   :", futur.sum(), sorted(d.loc[futur, "capteur"]
+                                                .unique()))
+print("retard > 1 h     :", (retard & ~futur).sum(),
+      sorted(d.loc[retard & ~futur, "capteur"].unique()))
+\`\`\`
+
+\`\`\`resultat
+événements bruts : 363
+doublons retirés : 45
+horloge fausse   : 8 ['J007', 'J023']
+retard > 1 h     : 36 ['J012', 'J030', 'J036']
+\`\`\`
+
+| Problème | Ce que l’on fait | Pourquoi |
+| Doublon : même \`id\` | On garde le premier reçu | Le contenu est identique |
+| Heure dans le futur | Quarantaine, puis réglage de la caméra | On ne devine pas une date |
+| Retard | On garde, à l’heure de l’événement | La photo est juste, seul le réseau était absent |
+
+Peut-on réparer les horloges ? Pour ces deux caméras, seule l’**année** semble fausse. On peut proposer une correction, à condition de la noter et de la faire approuver. Dans le doute, la quarantaine est la bonne réponse. On écrit aux deux familles.
+
+**Barème.** Un point par problème traité et compté. Un point pour la quarantaine expliquée.
+
+## Question 3. Les visites
+
+Deux pièges. Une nuit traverse minuit : on enlève douze heures à l’heure du passage, et la date devient celle du soir. Et le même hérisson passe cinq fois devant la caméra : on regroupe.
+
+\`\`\`python
+p = d[(d["statut"] == "propre")].copy()
+h = p["vu"].dt.hour
+p = p[(h >= 18) | (h < 8)]
+p["nuit"] = (p["vu"] - pd.Timedelta("12h")).dt.date
+
+def visites(x):
+    x = x[x["espece"] == "hérisson"].sort_values(["capteur", "vu"])
+    trou = x.groupby(["capteur", "nuit"])["vu"].diff()
+    nouvelle = trou.isna() | (trou >= pd.Timedelta("20min"))
+    return nouvelle.groupby(x["nuit"]).sum()
+
+r = pd.DataFrame({"passages": p[p["espece"] == "hérisson"]
+                  .groupby("nuit").size(), "visites à la fin": visites(p)})
+for heure in (8, 12):
+    limite = (pd.to_datetime(p["nuit"].astype(str))
+              + pd.Timedelta(days=1, hours=heure))
+    r[f"à {heure} h"] = visites(p[p["recu"] <= limite])
+print(r.fillna(0).astype(int).to_string())
+\`\`\`
+
+\`\`\`resultat
+            passages  visites à la fin  à 8 h  à 12 h
+nuit
+2026-10-09        54                31     26      29
+2026-10-10        55                27     25      27
+2026-10-11        80                42     37      40
+\`\`\`
+
+À 8 h, on aurait publié 88 visites au lieu de 96 à midi, et de 100 à la fin. À midi, il manque encore les caméras qui trouvent du réseau l’après-midi. C’est prévu par la règle 4 : on publie, puis on corrige pendant trois jours. La page doit donc afficher « provisoire » jusque-là.
+
+Remarquez que publier les **passages** au lieu des visites multiplierait le nombre de hérissons par deux environ. Un même animal, très content de sa gamelle, compte pour cinq.
+
+**Barème.** Un point pour la nuit qui traverse minuit. Un point et demi pour les visites. Un point pour la comparaison entre 8 h et midi. Un demi-point pour « provisoire ».
+
+## Question 4. Le record
+
+Phrase pour M. Ronce : « En novembre, quatre annonces sur dix étaient fausses. Votre record est un record de feuilles mortes. »
+
+\`\`\`python
+t = v[v["prediction"] == "hérisson"]
+juste = (t["verite"] == "hérisson").groupby(t["mois"]).agg(["mean", "size"])
+juste["marge"] = 1.96 * (juste["mean"] * (1 - juste["mean"])
+                         / juste["size"]) ** .5
+autre = v[v["prediction"] == "autre"]
+juste["oubli"] = (autre["verite"] == "hérisson").groupby(autre["mois"]).mean()
+print((100 * juste[["mean", "marge", "oubli"]]).round(0).astype(int)
+      .rename(columns={"mean": "vrai %", "marge": "± points",
+                       "oubli": "oublié %"}).to_string())
+faux = t[t["verite"] != "hérisson"]
+print(pd.crosstab(faux["mois"], faux["verite"]).tail(3).to_string())
+\`\`\`
+
+\`\`\`resultat
+         vrai %  ± points  oublié %
+mois
+2026-06      93         5         5
+2026-07      91         6         3
+2026-08      90         6         3
+2026-09      96         4         5
+2026-10      71         9        13
+2026-11      62        10         3
+verite   chat  feuille
+mois
+2026-09     4        0
+2026-10     7       22
+2026-11     8       30
+\`\`\`
+
+De juin à septembre, neuf annonces sur dix étaient justes. En octobre, la baisse dépasse nettement la marge : ce n’est pas un hasard. Et la cause est écrite dans la seconde table : des **feuilles**. Le modèle a appris en juin. Il n’avait jamais vu l’automne.
+
+C’est une dérive des données, prévisible et saisonnière. Corrigeons le compte.
+
+\`\`\`python
+annonces = {"2026-09": 5200, "2026-10": 7100, "2026-11": 7900}
+print("mois      annoncé  corrigé, environ")
+for mois, n in annonces.items():
+    q, m = juste.loc[mois, "mean"], juste.loc[mois, "marge"]
+    print(f"{mois}   {n:6}   {n * q:6.0f}, à {n * m:.0f} près")
+\`\`\`
+
+\`\`\`resultat
+mois      annoncé  corrigé, environ
+2026-09     5200     4992, à 200 près
+2026-10     7100     5041, à 631 près
+2026-11     7900     4898, à 752 près
+\`\`\`
+
+Les annonces de ces trois mois viennent de la page publique. Corrigées, elles sont stables, ou en légère baisse à l’approche de l’hiver. C’est exactement ce que disait Colombe. C’est aussi ce que dit le cahier de 1974 : les hérissons s’endorment en novembre.
+
+Cette correction n’enlève que les fausses annonces. Le modèle oublie aussi quelques vrais hérissons, jusqu’à 13 % des photos écartées en octobre. Le vrai total est donc un peu plus haut. On l’écrit sous le graphique.
+
+Que faire ? Réentraîner avec des photos d’automne et d’hiver, comparer sur des photos relues, et vérifier chaque mois 160 photos. On corrige aussi les nombres déjà publiés, avec une note. Une correction affichée fait gagner la confiance, une correction cachée la détruit.
+
+**Barème.** Un point pour la qualité par mois. Un point pour la marge. Un point pour la cause. Un point pour la correction et la décision.
+
+## Question 5. Ce qui ne peut pas attendre
+
+La règle 3 change tout. Un hérisson dehors en plein jour est souvent malade. On prévient Colombe en moins de **trente minutes**. Un lot à 11 h le lendemain ne sert à rien.
+
+\`\`\`python
+jour = d[(d["statut"] == "propre") & (d["espece"] == "hérisson")
+         & d["vu"].dt.hour.between(9, 16)]
+for e in jour.itertuples():
+    print(e.capteur, "vu à", e.vu.strftime("%H:%M le %d/%m"),
+          "| prévenir avant", (e.vu + pd.Timedelta("30min"))
+          .strftime("%H:%M"))
+\`\`\`
+
+\`\`\`resultat
+J018 vu à 14:12 le 11/10 | prévenir avant 14:42
+\`\`\`
+
+On garde donc **deux chemins**. Tout ce qui sert à compter passe par le lot, simple et peu cher. Une photo prise entre 9 h et 17 h déclenche une petite fonction : elle interroge le modèle et envoie un message à Colombe. Quelques photos par jour, quelques centimes par mois. Colombe vérifie la photo avant de se déplacer, car le modèle se trompe.
+
+**Barème.** Un point pour les deux chemins. Un point pour l’alerte vérifiée par une personne.
+
+## Question 6. La fiche
+
+\`\`\`yaml
+titre Fiche du service « hérissons », version 2
+decision: "Publier un compte fiable, soigner les animaux malades"
+bilan: "à midi, provisoire trois jours, puis définitif"
+alerte: "hérisson de jour : Colombe prévenue en moins de 30 minutes"
+qualite: "160 photos relues chaque mois, marge affichée"
+personnes_filmees: "caméra basse, tournée vers le sol du jardin"
+effacement: "photo avec une personne : effacée le jour même"
+accord: "écrit par famille, retiré en un message"
+interdit: "surveiller un voisin, une rue, un enfant"
+responsable: Colombe
+second: "l'étudiante, avec une consigne de deux pages"
+cout: "moins de 60 euros par mois, plafond à 150"
+arret_si: "moins de 80 % d'annonces justes pendant deux mois"
+\`\`\`
+
+Une caméra dans un jardin peut filmer un voisin. Elle est donc réglée très bas, et n’envoie rien quand elle reconnaît une silhouette humaine. Les familles signent un accord clair. Si une caméra voit la rue, on la déplace.
+
+Le critère d’arrêt aurait suspendu les annonces fin novembre : deux mois sous 80 %. On n’éteint pas l’Observatoire. On revient au cahier, le temps de réparer.
+
+**Barème.** Un point pour la fiche complète. Un point pour les personnes filmées. Un point pour le critère d’arrêt et la solution de rechange.
+
+## Votre note
+
+| Points | Lecture |
+| 16 à 20 | Vous savez faire vivre un modèle parmi des humains |
+| 11 à 15 | Bon travail : relisez les chapitres 35, 73 et 74 |
+| 6 à 10 | Refaites les questions 3 et 4 avec les programmes du corrigé |
+| 0 à 5 | Reprenez les modules 2 et 4, puis revenez à ce sujet |
+
+!scene M. Ronce lit votre page deux fois. Il ouvre son cahier à novembre 1974. « Ils dormaient déjà, à cette date. » Il barre le record, au crayon, proprement. Puis il vous tend le cahier. « Vous pouvez l’utiliser pour votre machine. Mais il me le faut ce soir. »
+
+!retenir On jette le vide sur place. On compte par heure de l’événement, sur des nuits qui traversent minuit, et l’on regroupe les passages en visites. Un record soudain se vérifie avec des photos relues et une marge. Le comptage passe par lot, l’urgence par un chemin direct. Et une vieille source au crayon peut valider la plus moderne des machines.
+
+# La fiche de la veille | 5
+
+Il est tard. Gervaise éteint le quai, Lucien ferme son écran, Omer couvre le perchoir de Turbo. Voici la fiche à relire la veille de l’examen, ou la veille d’une mise en service. Elle tient en trois pages. Le reste, vous le savez déjà.
+
+## En quinze lignes
+
+1. Le cloud **se loue à l’usage** : on paie aussi ce que l’on oublie.
+2. Le fournisseur tient le bâtiment, vous tenez **les droits et les données**.
+3. Droit minimal, secret au coffre, **copie non modifiable** et restaurée.
+4. Deux zones pour ce qui compte, et une réponse de secours.
+5. On **compte les octets** avant de choisir un outil.
+6. En colonnes, trié, par mois : on lit cent fois moins.
+7. Une somme et un compte voyagent, **jamais une moyenne**.
+8. On compte par **heure de l’événement**, avec une patience annoncée.
+9. Un numéro unique rend l’opération **répétable**.
+10. Une tâche reçoit sa date et **remplace** son résultat.
+11. Une image fixe, un robot qui vérifie, un retour essayé.
+12. La porte **refuse** ce que le modèle avalerait.
+13. On regarde le **p95 et le p99**, et l’on vise 65 % d’occupation.
+14. Les entrées dérivent, la vérité arrive en retard : on **surveille les deux**.
+15. Pendant un incident, on **revient en arrière**, puis on cherche.
+
+## Les nombres utiles
+
+| Repère | Valeur |
+| 99,5 % de disponibilité | 3 h 36 d’arrêt par mois |
+| 99,9 % | 43 minutes par mois |
+| Un service à 90 % d’occupation | 9 durées de service d’attente |
+| Taille d’un bon fichier Parquet | Entre 100 Mo et 1 Go |
+| Un morceau de calcul réparti | 100 à 200 Mo |
+| Une journée | 86 400 secondes, disons 100 000 |
+| Stockage objet, ordinaire | Environ 0,02 euro par Go et par mois |
+| Sortie vers Internet | Environ 0,09 euro par Go |
+| PSI à surveiller, à traiter | 0,10 et 0,25 |
+| Violation de données | 72 heures pour prévenir la CNPD |
+| Incident important sous NIS 2 | Première alerte en 24 heures |
+
+## Les questions pièges
+
+| On vous dit… | Répondez… |
+| « Le cloud, c’est moins cher » | Pour ce qui varie, oui. Sinon, on calcule |
+| « Le fournisseur sauvegarde » | Montrez-moi la dernière restauration |
+| « C’est chiffré, donc anonyme » | Tant que la clé existe, non |
+| « Il nous faut du temps réel » | Que ferez-vous une minute plus tôt ? |
+| « En moyenne, on répond vite » | Et pour la centième personne ? |
+| « Les tests passent » | Ceux du code. Et ceux des données ? |
+| « Le modèle a 99 % de réussite » | Et celui qui répond toujours non ? |
+| « On réentraîne chaque nuit » | Pour quel signal ? |
+| « Kubernetes s’en occupe » | Il relance. Il ne répare pas |
+
+## Les mots à savoir expliquer à un enfant
+
+| Mot | Pour un enfant de huit ans |
+| Cloud | L’ordinateur de quelqu’un d’autre, que l’on loue |
+| Conteneur | Une boîte où le programme emporte ses affaires |
+| Partition | Un tiroir avec une étiquette |
+| Flux | Un tapis roulant qui ne s’arrête pas |
+| Cache | Un papier où l’on a déjà écrit la réponse |
+| Canari | On essaie d’abord avec quelques personnes |
+| Dérive | Le monde a changé, la machine ne l’a pas vu |
+| Budget d’erreur | Le nombre de bêtises que l’on a le droit de faire |
+
+## Le jour même
+
+- Lisez **toutes** les questions. Cherchez le plafond caché.
+- Commencez chaque réponse par une phrase que Gervaise pourrait répéter.
+- Mettez un nombre, même arrondi, avec son calcul.
+- Proposez la solution la plus simple, puis dites quand elle ne suffira plus.
+- Pour chaque machine, dites qui s’en occupe et comment on l’arrête.
+- Gardez dix minutes pour relire les unités : Go, heures, euros.
+
+? Si vous ne deviez garder qu’une habitude de ce manuel ?
+~ Choisir l’outil le plus récent
++ Compter avant de construire, et essayer le retour en arrière avant d’ouvrir
+~ Tout mettre en temps réel
+~ Donner un nom à chaque serveur
+> Les outils changeront. Compter et savoir revenir resteront utiles.
+
+!scene Minuit. Quelque part, deux copies d’un petit programme répondent à une question : « Quand arrivera mon colis ? » Dix-huit heures. À Bettembourg, sur son coussin brodé, Turbo dort. Il a fait le trajet autrefois en quarante minutes, sans réseau, sans carte, et par temps de pluie. Il n’en a jamais parlé à personne.
+
+!retenir Vous savez louer une machine sans vous ruiner, ranger une montagne de données, bâtir une chaîne que l’on peut relancer sans peur, et faire vivre un modèle au milieu des gens. Dormez. Demain, lisez la question deux fois. Et vérifiez, avant de partir, que rien n’est resté allumé.`,"ia-comprendre-l-ia-et-le-big-data":`# La question qui a tout commencé | 1
 
 En 1950, un mathématicien anglais, Alan Turing, imagine un jeu. Une personne écrit à deux inconnus cachés derrière un mur. L’un est humain, l’autre est une machine. Si, après une longue conversation, la personne ne sait plus dire qui est qui, que faut-il en conclure ? Soixante-seize ans plus tard, des millions de gens jouent à ce jeu chaque jour, sans mur et sans mathématicien.
 
