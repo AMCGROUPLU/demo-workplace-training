@@ -79930,7 +79930,7 @@ Un outil peut respecter l’un et violer l’autre. Un robot de conversation se 
 - **Authenticité** : on est sûr de l’identité de la personne, ou de l’origine du message.
 - **Imputabilité** : une action peut être attribuée à une personne, qui ne peut pas la nier.
 
-!exemple [Traçabilité ou imputabilité ?] Le journal dit : « Le compte *accueil* a supprimé la facture 812 à 18 h 04. » C’est tracé. Mais cinq vendeurs partagent ce compte. On ne sait pas **qui**. Ce n’est pas imputable. Un compte par personne règle le problème.
+!exemple [Traçabilité ou imputabilité ?] Le journal dit : « Le compte “accueil” a supprimé la facture 812 à 18 h 04. » C’est tracé. Mais cinq vendeurs partagent ce compte. On ne sait pas **qui**. Ce n’est pas imputable. Un compte par personne règle le problème.
 
 ## Relier un incident à une qualité
 
@@ -127428,7 +127428,7 @@ SELECT * FROM visites WHERE animal_id = 5;
 | Avant l’index | \`SCAN visites\` |
 | Après l’index | \`SEARCH visites USING INDEX …\` |
 
-**SCAN** : je lis tout. **SEARCH** : je saute au bon endroit. PostgreSQL dit *Seq Scan* et *Index Scan*. Essayez : effacez la première ligne et regardez la réponse changer.
+**SCAN** : je lis tout. **SEARCH** : je saute au bon endroit. PostgreSQL dit \`Seq Scan\` et \`Index Scan\`. Essayez : effacez la première ligne et regardez la réponse changer.
 
 ## Les cinq causes habituelles
 
@@ -165720,7 +165720,9268 @@ Vous savez choisir un projet et dire ce qu’il vaut. La suite du parcours vous 
 
 !scene [Résidence des Glycines, le 24 décembre] Nestor monte. Premier. Deuxième. Troisième. Mme Lisette ferme les yeux. Quatrième. Cinquième. Les portes s’ouvrent. Dans la cabine, il y a Faustin, un tournevis dans la poche et un cake au citron dans les mains. « C’est à vous, dit-il. On vous l’avait emprunté en mars, pour la recette. » Elle regarde les boutons. « Il ne s’est pas arrêté au troisième. » « Non, dit Faustin. On lui a demandé pourquoi il le faisait. »
 
-!retenir Une personne d’abord, un nombre ensuite, une porte toujours. Le reste, c’est de la mécanique. Et la mécanique, cela s’apprend.`,"juridictions-du-travail-et-controles-de-l-itm":`# Choisir la bonne aide | 1
+!retenir Une personne d’abord, un nombre ensuite, une porte toujours. Le reste, c’est de la mécanique. Et la mécanique, cela s’apprend.`,"ia-visualisation-et-pilotage":`# Quarante-deux pages sous une machine à café | 1
+
+À la gare de Luxembourg, à 7 h 40, il se vend un bretzel toutes les vingt secondes. Nanette a commencé en 2019, avec un four, un parapluie et une recette de sa grand-tante. Elle a maintenant six kiosques, un atelier, et un rapport mensuel de quarante-deux pages. Le rapport est posé sous la machine à café, qui penchait. Depuis, la machine est stable. C’est le seul résultat connu de ce rapport.
+
+%base
+# python
+%fichier kiosques.csv
+kiosque;region;ouverture;loyer;couleur
+Luxembourg;Centre;2019-04-01;6200;#0b6fae
+Esch;Sud;2020-09-01;2900;#c98500
+Bettembourg;Sud;2021-03-01;1900;#7a4fb5
+Ettelbruck;Nord;2021-10-01;2100;#0f8f6f
+Belval;Sud;2025-09-01;2400;#d9609c
+Wasserbillig;Est;2026-03-02;1300;#1f9e9e
+%fichier produits.csv
+produit;famille;cout
+Nature;Classique;0.55
+Beurre;Classique;0.78
+Fromage;Garni;1.15
+Cannelle;Sucré;0.95
+Géant;Garni;1.60
+%prepare
+import csv, datetime as _d, random
+def _nanette():
+    g = random.Random(4); n = g.gauss; K = {"Luxembourg": (900, 6.1), "Esch": (420, 8.1), "Bettembourg": (260, 9.2), "Ettelbruck": (330, 9.4), "Belval": (230, 15.5), "Wasserbillig": (150, 18.5)}
+    P = {"Nature": (2.2, 2.3, .42), "Beurre": (2.9, 3.1, .24), "Fromage": (3.4, 3.6, .16), "Cannelle": (3.1, 3.3, .11), "Géant": (4.5, 4.7, .07)}
+    O = {"Belval": _d.date(2025, 9, 1), "Wasserbillig": _d.date(2026, 3, 2)}; fete = (_d.date(2025, 3, 30), _d.date(2026, 3, 15)); hausse = _d.date(2026, 4, 1)
+    v = open("ventes.csv", "w", encoding="utf-8", newline=""); c = open("caisse.csv", "w", encoding="utf-8", newline=""); V = csv.writer(v, delimiter=";", lineterminator="\\n"); C = csv.writer(c, delimiter=";", lineterminator="\\n")
+    V.writerow(["date", "kiosque", "produit", "prix", "vendus", "invendus"]); C.writerow(["date", "kiosque", "clients", "attente", "rupture", "temperature"])
+    j = _d.date(2025, 1, 2)
+    while j <= _d.date(2026, 12, 27):
+        import math
+        t = round(10.5 - 9 * math.cos((j.timetuple().tm_yday - 18) / 365 * 6.283) + n(0, 2.6), 1); w = j.weekday(); a26 = j.year == 2026; ferie = (j.month, j.day) in ((1, 1), (5, 1), (5, 9), (6, 23), (8, 15), (11, 1), (12, 25), (12, 26))
+        for k, (base, perte) in K.items():
+            if j < O.get(k, _d.date(2020, 1, 1)): continue
+            f = {5: .55, 6: .3}.get(w, 1) * (.35 if ferie else 1) * (.8 if j.month in (7, 8) else 1) * (1 - .006 * (t - 10)) * (1.04 if a26 else 1)
+            if j in fete: f = 2.6
+            if j.month == 8 and k in ("Esch", "Belval", "Bettembourg"): f *= .72
+            if k in O: f *= min(1, .55 + .45 * (j - O[k]).days / 150)
+            att = 95 + 70 * f * (k == "Luxembourg") + 25 * f + n(0, 14); rup = g.random() < .06; pe = perte * (.94 if a26 else 1)
+            if k == "Ettelbruck" and j >= _d.date(2026, 6, 1): f *= .84; pe = 2.9; rup = g.random() < .62
+            if k == "Luxembourg" and j >= _d.date(2026, 9, 1): att += 95 * (w < 5); f *= 1 - .16 * min(1, max(0, (j - _d.date(2026, 10, 5)).days / 40))
+            tot = 0
+            for p, (p0, p1, s) in P.items():
+                q = max(1, round(base * s * f * (1.35 if p == "Cannelle" and j.month in (11, 12) else 1) * (1.25 if p == "Géant" and a26 else 1) * (1 + n(0, .1)))); tot += q
+                V.writerow([j, k, p, p1 if j >= hausse else p0, q, max(0, round(q * pe / (100 - pe) * (1 + n(0, .22)) + g.random() - .5))])
+            C.writerow([j, k, round(tot / (1.42 + n(0, .03))), round(max(40, att)), int(rup), t])
+        j += _d.timedelta(1)
+    v.close(); c.close()
+    with open("cartes.csv", "w", encoding="utf-8", newline="") as f:
+        W = csv.writer(f, delimiter=";", lineterminator="\\n"); W.writerow(["carte", "mois_inscription", "mois_achat", "achats"]); no = 1000
+        for m in range(1, 12):
+            for _ in range(round({3: 210, 9: 190}.get(m, 110) + n(0, 9))):
+                no += 1; h = g.random(); garde = (.90 if h > .45 else .62) - (.12 if m == 3 else 0)
+                for x in range(m, 12):
+                    if x > m and g.random() > garde: break
+                    W.writerow([no, f"2026-{m:02d}", f"2026-{x:02d}", 1 + int(g.expovariate(.28))])
+_nanette()
+%fin
+
+## La maison Bretzels de Nanette
+
+L’atelier est à Bettembourg. Les bretzels partent par le premier train. Les kiosques sont dans les gares, là où les gens sont pressés et ont froid aux mains.
+
+| Personne | Rôle | Sa question du lundi |
+| Nanette | Fondatrice et directrice | Est-ce que tout va bien ? |
+| Odon | Finances | Où est passé l’argent ? |
+| Ambroise | Chef boulanger | Combien en cuire demain ? |
+| Hyacinthe | Analyste, arrivé en novembre | Par où commencer ? |
+| Mme Zens | Personnel et qualité | Les gens tiennent-ils le coup ? |
+| Sylvestre | Kiosque de Luxembourg | Pourquoi la file est-elle si longue ? |
+| Evrard | Kiosque d’Ettelbruck | Quand arrive ma prime ? |
+
+Il y a aussi Tendance, une tortue de vingt-trois ans. Elle vit près du four, car il y fait chaud. Elle avance lentement, toujours dans la même direction. Nanette dit que c’est la seule de la maison à ne pas s’affoler le lundi.
+
+## Le fichier de départ
+
+Tout ce que vous lirez dans ce manuel sort de trois fichiers. Le plus grand compte les bretzels, par jour, par kiosque et par sorte.
+
+\`\`\`python
+import pandas as pd
+
+ventes = pd.read_csv("ventes.csv", sep=";", parse_dates=["date"])
+print(len(ventes), "lignes")
+print(ventes.tail(5).to_string(index=False))
+\`\`\`
+
+\`\`\`resultat
+18420 lignes
+      date      kiosque  produit  prix  vendus  invendus
+2026-12-27 Wasserbillig   Nature   2.3      21         6
+2026-12-27 Wasserbillig   Beurre   3.1      12         3
+2026-12-27 Wasserbillig  Fromage   3.6       6         2
+2026-12-27 Wasserbillig Cannelle   3.3       8         2
+2026-12-27 Wasserbillig    Géant   4.7       4         1
+\`\`\`
+
+Une ligne se lit ainsi : « le 27 décembre 2026, à Wasserbillig, on a vendu tant de bretzels géants à 4,70 euros, et il en est resté tant à la fermeture ». Les bretzels qui restent s’appellent les **invendus**. Ambroise les appelle autrement, mais pas devant les clients.
+
+## Deux ans en quatre lignes
+
+\`\`\`python
+ventes["recettes"] = ventes["prix"] * ventes["vendus"]
+annee = ventes["date"].dt.year
+bilan = ventes.groupby(annee)[["vendus", "invendus", "recettes"]].sum()
+bilan["recettes"] = bilan["recettes"].round(0).astype(int)
+print(bilan.rename_axis("année"))
+\`\`\`
+
+\`\`\`resultat
+       vendus  invendus  recettes
+année
+2025   574569     48373   1621234
+2026   670268     59026   1988191
+\`\`\`
+
+Nanette vend près de 670 000 bretzels par an, pour 2 millions d’euros. C’est beaucoup de nœuds. Les ventes montent, et les recettes encore plus. Tout va bien ? Peut-être. Ces quatre nombres ne disent pas où, ni pourquoi, ni ce qu’il faut faire.
+
+## Pourquoi personne ne lisait le rapport
+
+Hyacinthe a repris le rapport page par page. Il a demandé à chacun : « Qu’as-tu décidé grâce à cette page ? »
+
+| Pages | Contenu | Décisions prises en un an |
+| 1 à 6 | Ventes par sorte, en camemberts | Aucune |
+| 7 à 24 | Un tableau de 60 lignes par kiosque | Une, par Ambroise |
+| 25 à 38 | Températures des fours | Aucune : une alarme sonne déjà |
+| 39 à 41 | Comparaison avec 2022 | Aucune |
+| 42 | « Merci de votre attention » | Aucune, mais c’est poli |
+
+Une page utile sur quarante-deux. Le reste avait été ajouté un jour, par quelqu’un, pour une bonne raison oubliée depuis. Un rapport grossit tout seul, comme une armoire. Personne n’ose jeter.
+
+!attention Un chiffre inutile n’est pas gratuit. Il coûte le temps de celui qui le produit, l’attention de celui qui le lit, et la confiance de tous les autres chiffres.
+
+## Ce que ce manuel va construire
+
+%flux Le voyage de ce manuel : De bons chiffres > De bons dessins > Des dessins honnêtes > Un tableau de bord > De bonnes décisions
+
+1. **Des chiffres qui servent.** Choisir, définir, comparer, et ne pas se laisser berner par un total.
+2. **Du tableau au dessin.** Quel graphique pour quelle question.
+3. **Honnête, clair, pour tous.** Les pièges, les couleurs, les titres, l’accessibilité.
+4. **Construire.** Une étoile de données, des mesures, un écran, des droits, des contrôles.
+5. **Décider et raconter.** Séparer le signal du hasard, prévoir, convaincre, et deux sujets complets.
+
+Vous n’avez besoin d’aucun logiciel payant. Les programmes marqués « Essayer » tournent dans la page. Vous pourrez aussi réparer des graphiques en changeant leurs réglages, sans écrire une ligne.
+
+= Visualisation de données : Représentation de données par un dessin, pour comprendre plus vite qu’avec des nombres.
+= Pilotage : Fait de suivre quelques chiffres dans le temps pour décider et corriger.
+
+? Quel est le meilleur signe qu’une page de rapport est utile ?
++ Quelqu’un a pris une décision grâce à elle
+~ Elle est très complète
+~ Elle existe depuis longtemps
+~ Elle contient trois couleurs
+> L’âge et la longueur ne prouvent rien. Une décision, si.
+
+?! Prenez un rapport que vous recevez souvent. Pour chaque page, écrivez la dernière décision qu’elle a permise, puis la date. Que feriez-vous des pages sans décision ?
+> On ne les supprime pas d’un coup. On les retire pendant un mois, sans rien dire de caché : « Ces pages sont en pause. Demandez-les si elles vous manquent. »
+> En général, une ou deux personnes réclament une page, et elles savent dire pourquoi. On remet celle-là, avec le nom de son lecteur. Le reste ne manque à personne.
+
+!scene Nanette soulève la machine à café pour récupérer le rapport. La machine penche. Le café coule sur la page 42, « Merci de votre attention ». Ambroise propose de garder le rapport, mais de changer sa fonction. « Écrivez-le au contrat, dit Odon. Cale. »
+
+!retenir Un rapport ne se juge pas à sa longueur, mais aux décisions qu’il permet. On commence par les décisions, on en tire peu de chiffres, et l’on met en pause tout ce que personne ne réclame.
+
+# Une question avant un chiffre | 1
+
+Premier lundi de Hyacinthe. Nanette lui dit : « Fais-moi un tableau de bord. » Il ouvre son ordinateur, puis s’arrête. Un tableau de bord de quoi ? Pour qui ? Il va poser la question à la seule personne calme du bâtiment. Tendance mâche une feuille de salade. C’est un bon début : elle, au moins, ne propose pas de camembert.
+
+## La phrase magique
+
+Avant tout chiffre, on termine cette phrase :
+
+**« Si ce nombre monte, alors nous allons… Et s’il baisse, alors nous allons… »**
+
+Hyacinthe fait le tour de la maison avec son carnet.
+
+| Personne | Ce qu’elle demande d’abord | Ce qu’elle doit décider |
+| Ambroise | « Toutes les ventes » | Combien cuire demain, par kiosque |
+| Odon | « Un point financier » | Garder ou fermer Wasserbillig au printemps |
+| Sylvestre | « Des statistiques sur la file » | Demander une deuxième personne le matin |
+| Mme Zens | « Le climat social » | Remplacer, former, ou changer les horaires |
+| Nanette | « Une vue d’ensemble » | Où regarder en premier le lundi |
+
+La colonne du milieu parle de données. La colonne de droite parle de travail. Seule la seconde permet de choisir un chiffre.
+
+## De la décision au chiffre
+
+%flux Quatre pas dans le bon ordre : La décision > La question > Le chiffre > Le dessin
+
+Prenons Ambroise. Sa décision : combien cuire demain. Sa question : combien en vend-on d’habitude un jour pareil, et combien en reste-t-il ? Ses chiffres : les ventes des quatre derniers mardis, et les invendus. Le dessin ? Il n’en a pas besoin. Un tableau de six lignes, imprimé, collé sur le four.
+
+\`\`\`python
+import pandas as pd
+
+ventes = pd.read_csv("ventes.csv", sep=";", parse_dates=["date"])
+mardis = ventes[ventes["date"].dt.dayofweek == 1]
+derniers = sorted(mardis["date"].unique())[-5:-1]
+m = mardis[mardis["date"].isin(derniers)]
+t = m.groupby("kiosque")[["vendus", "invendus"]].sum() / 4
+print(t.round(0).astype(int))
+\`\`\`
+
+\`\`\`resultat
+              vendus  invendus
+kiosque
+Belval           273        48
+Bettembourg      299        26
+Esch             500        41
+Ettelbruck       315        10
+Luxembourg       864        55
+Wasserbillig     169        34
+\`\`\`
+
+Hyacinthe a laissé de côté le mardi 22 décembre, trop près de Noël. C’est aussi cela, partir de la décision : on sait quelles données jeter.
+
+## Trois sortes de questions
+
+Toutes les questions ne se traitent pas pareil.
+
+| Question | Exemple | Réponse |
+| Surveiller | « Est-ce que ça va ? » | Un tableau de bord, toujours le même |
+| Comprendre | « Pourquoi la file s’allonge-t-elle ? » | Une analyse, une seule fois |
+| Prévoir | « Combien en vendrons-nous dimanche ? » | Une prévision, avec sa marge d’erreur |
+
+Le piège classique est de répondre à une question de la deuxième ligne avec un outil de la première. On ajoute un graphique au tableau de bord. La question est réglée en une semaine. Le graphique, lui, reste dix ans.
+
+!exemple « Combien de clients prennent un bretzel sans sel ? » Odon voulait le savoir pour négocier le prix du sel. On a compté une journée, à la main. Réponse : 11 %. Fin de l’histoire. Aucun tableau de bord n’a été blessé.
+
+## Quand la personne ne sait pas
+
+Souvent, on vous répond : « Mets tout, je verrai bien. » C’est honnête. Mais ce n’est pas une commande, c’est un soupir. Trois questions aident à avancer.
+
+- « Raconte-moi la dernière fois où il t’a manqué un chiffre. »
+- « Qu’est-ce qui t’a réveillé la nuit, le mois dernier ? »
+- « Si tu ne pouvais regarder qu’un seul nombre en rentrant de vacances, lequel ? »
+
+La dernière est la plus efficace. Les gens répondent en trois secondes, et ils ont presque toujours raison.
+
+= Question de pilotage : Question qui revient régulièrement et à laquelle on répond avec un chiffre suivi dans le temps.
+= Question d’analyse : Question posée une fois, qui demande une recherche et non un écran permanent.
+
+? Odon demande : « Pourquoi a-t-on jeté autant de pâte la semaine du 9 novembre ? » De quelle sorte de question s’agit-il ?
++ Une question d’analyse
+~ Une question de pilotage
+~ Une question de prévision
+~ Une question de confiance
+> Elle porte sur un événement passé, une seule fois. On cherche, on répond, on referme. Si cela recommence chaque mois, alors on pensera à un suivi.
+
+?! Mme Zens dit : « Il me faut un indicateur du climat social. » Menez l’entretien en quatre questions. Puis proposez deux chiffres, et dites ce que l’on fera s’ils montent.
+> Questions possibles : « Quelle décision veux-tu pouvoir prendre ? » « Raconte la dernière fois où tu as été surprise par un départ. » « Qu’aurais-tu aimé voir un mois plus tôt ? » « Qui d’autre regardera ce chiffre ? »
+> Deux chiffres raisonnables : le nombre d’heures supplémentaires par kiosque et par semaine, et le nombre d’échanges d’horaires demandés. S’ils montent, on renforce l’équipe avant que quelqu’un parte. On suit des équipes et non des personnes, et l’on en parle d’abord à la délégation du personnel.
+
+!scene Hyacinthe rend son carnet à Nanette. Il y a cinq décisions, et pas un seul graphique. « C’est tout ? » demande-t-elle. « C’est le plus dur », répond-il. Nanette relit la liste. Elle barre une ligne : elle vient de décider, là, debout, sans aucun chiffre. Il en reste quatre.
+
+!retenir On ne commence jamais par « quel graphique ? », mais par « quelle décision ? ». Une question qui revient mérite un suivi. Une question qui ne revient pas mérite une réponse, puis du repos.
+
+# Donnée, indicateur, objectif | 1
+
+« Nos indicateurs sont bons », annonce Odon. Il montre une liste : 11 919 bretzels vendus, 36 000 euros, 1 062 invendus. Hyacinthe hésite. Il est nouveau. Il lève quand même la main. « Ce sont des nombres. Mais bons, par rapport à quoi ? » On entend le four. On entend même Tendance.
+
+## Trois étages
+
+| Étage | Ce que c’est | Au kiosque |
+| Donnée | Un fait noté, sans opinion | 1 062 invendus cette semaine |
+| Indicateur | Un calcul choisi pour une question | 8,2 % de la production jetée |
+| Objectif | Le niveau voulu, et une date | Moins de 7 % avant le 30 juin |
+
+La donnée ne juge pas. L’indicateur choisit un angle. L’objectif donne une direction. Si l’on saute le deuxième étage, on discute de nombres sans savoir de quoi l’on parle. Si l’on saute le troisième, on regarde passer les nombres comme des trains.
+
+\`\`\`python
+import pandas as pd
+
+ventes = pd.read_csv("ventes.csv", sep=";", parse_dates=["date"])
+semaine = ventes[ventes["date"] >= "2026-12-21"]
+vendus, invendus = semaine["vendus"].sum(), semaine["invendus"].sum()
+part = 100 * invendus / (vendus + invendus)
+objectif = 7
+print("donnée     :", invendus, "invendus")
+print("indicateur :", round(part, 1), "% de la production")
+print("objectif   :", objectif, "% ; écart :", round(part - objectif, 1), "point")
+\`\`\`
+
+\`\`\`resultat
+donnée     : 1062 invendus
+indicateur : 8.2 % de la production
+objectif   : 7 % ; écart : 1.2 point
+\`\`\`
+
+## Le mot KPI
+
+Vous entendrez partout **KPI**, de l’anglais “key performance indicator”. En français : indicateur clé. Le mot important est « clé ». Une entreprise suit des centaines de mesures. Elle en a cinq ou six vraiment clés, celles qui font changer la réunion de sujet.
+
+| Mesure | Indicateur clé ? | Pourquoi |
+| Part des invendus | Oui | On change la fournée du lendemain |
+| Attente au kiosque | Oui | On ajoute une personne |
+| Température de la réserve | Non | Une alarme suffit |
+| Nombre de « j’aime » sous la photo de Tendance | Non | On ne ferait rien de différent |
+
+Le dernier exemple s’appelle un **indicateur de vanité**. Il monte, il fait plaisir, et il ne change rien. La photo de Tendance a 4 200 « j’aime ». Les ventes de ce jour-là étaient ordinaires. Tendance aussi.
+
+## Un objectif n’est pas un vœu
+
+Un objectif utile répond à cinq questions.
+
+1. **De quoi parle-t-on ?** Un indicateur défini, pas un mot vague.
+2. **D’où part-on ?** Le niveau actuel, mesuré de la même façon.
+3. **Où va-t-on ?** Un nombre.
+4. **Pour quand ?** Une date.
+5. **Comment ?** Au moins une action qui peut faire bouger le chiffre.
+
+| Phrase | Objectif ? | Ce qui manque |
+| « Jeter moins » | Non | Tout |
+| « 7 % d’invendus » | Presque | La date, le départ, le moyen |
+| « Passer de 8,1 % à 7 % avant le 30 juin, en cuisant une seconde fournée à 15 h » | Oui | Rien |
+
+La cinquième question est la plus oubliée. Un objectif sans moyen d’agir n’encourage personne. Il attend, au bout du couloir, avec un air de reproche.
+
+!attention Méfiez-vous des objectifs trop ronds. « Plus 10 % » arrive souvent d’une réunion, pas d’un calcul. Demandez toujours : « Si l’on ne changeait rien, où serions-nous dans six mois ? » L’objectif commence à partir de là.
+
+## Seuils : quand s’inquiéter ?
+
+Entre « tout va bien » et « au feu », il faut une marche. On fixe donc deux seuils, écrits à l’avance.
+
+\`\`\`bord
+titre Invendus, semaine du 21 décembre
+carte Esch | 7,7 % | objectif : 7 % | bien | 7,6 7,7 7,4 7,3 7,7
+carte Belval | 14,5 % | limite : 12 % | mal | 13,9 14,9 13,8 13,9 14,5
+carte Ettelbruck | 3,2 % | objectif : 7 % | bien | 3,1 3,1 3,1 3,0 3,2
+note Bien : jusqu'à 9 %. À regarder : au-delà de 12 %. Entre les deux, on en parle.
+\`\`\`
+
+Pourquoi les écrire **avant** ? Parce qu’après, chacun choisit le seuil qui l’arrange. Evrard trouve que 3,2 % est magnifique. Gardez cette carte en tête. Nous découvrirons plus loin comment il a fait, et ce ne sera pas magnifique.
+
+= Donnée : Fait enregistré, avant tout calcul et tout jugement.
+= Indicateur clé : Indicateur suivi de près parce qu’il change directement une décision importante.
+= Indicateur de vanité : Chiffre flatteur qui ne modifie aucune décision.
+= Seuil : Valeur fixée à l’avance, à partir de laquelle on agit.
+
+? Quelle phrase décrit un véritable objectif ?
++ « Ramener l’attente de 290 à 180 secondes avant le 1er mars, avec une deuxième caisse le matin »
+~ « Améliorer nettement l’attente »
+~ « 290 secondes d’attente en décembre »
+~ « Être les meilleurs de la gare »
+> Un départ, une arrivée, une date et un moyen. Le dernier choix est un état d’esprit, ce qui est déjà bien.
+
+?! Transformez ces trois données en indicateurs, puis donnez un objectif à l’un d’eux : 471 939 clients en 2026 ; 670 268 bretzels vendus ; 1,99 million d’euros de recettes.
+> Deux indicateurs simples : le nombre de bretzels par client, 670 268 ÷ 471 939 = 1,42 ; et la recette par client, 1 990 000 ÷ 471 939 = 4,22 euros.
+> Objectif possible : « Passer de 4,22 à 4,50 euros par client avant le 31 décembre 2027, en proposant un café avec chaque bretzel géant. » On a le départ, l’arrivée, la date et le moyen. On ajoutera un contrepoids : l’attente ne doit pas augmenter.
+
+!scene Odon refait sa liste. Trois lignes, trois objectifs, trois dates. Il la colle au mur. Ambroise passe, lit, et demande : « Et le moyen, pour les invendus, c’est qui ? » « C’est toi », dit Odon. Ambroise hoche la tête. Il s’en doutait depuis le mot « fournée ».
+
+!retenir Une donnée constate, un indicateur répond à une question, un objectif fixe un niveau, une date et un moyen. Les seuils s’écrivent avant de voir le résultat. Et un chiffre qui ne change aucune décision n’est pas clé, même s’il est flatteur.
+
+# La fiche d’identité d’un indicateur | 1
+
+Lundi, 9 h. « Nous jetons 8,1 % », dit Hyacinthe. « Non, 8,8 % », répond Odon. « Moi, je dirais 5 %, à l’odeur », ajoute Ambroise. Trois personnes compétentes, trois nombres, un seul tas de bretzels. La réunion devait durer un quart d’heure. À 10 h 15, on cherche encore qui a raison. Tout le monde a raison. C’est bien le problème.
+
+## Deux divisions, deux vérités
+
+\`\`\`python
+import pandas as pd
+
+ventes = pd.read_csv("ventes.csv", sep=";", parse_dates=["date"])
+an = ventes[ventes["date"].dt.year == 2026]
+v, i = an["vendus"].sum(), an["invendus"].sum()
+print("invendus sur production :", round(100 * i / (v + i), 1), "%")
+print("invendus sur ventes     :", round(100 * i / v, 1), "%")
+\`\`\`
+
+\`\`\`resultat
+invendus sur production : 8.1 %
+invendus sur ventes     : 8.8 %
+\`\`\`
+
+Hyacinthe divise par tout ce qui sort du four. Odon divise par ce qui est vendu. Les deux calculs sont corrects. Mais les deux ne portent pas le même nom, et personne ne l’avait dit.
+
+Et Ambroise ? Il retire les bretzels donnés le soir à une association. Pour lui, un bretzel mangé n’est pas jeté. C’est défendable aussi. C’est même assez beau.
+
+## Une fiche, dix lignes
+
+Pour chaque indicateur clé, on écrit une fiche. Elle tient sur une demi-page.
+
+| Rubrique | Part des invendus |
+| Question | Cuisons-nous la bonne quantité ? |
+| Calcul | Invendus ÷ (vendus + invendus) |
+| On compte | Tous les bretzels sortis du four |
+| On ne compte pas | Les ratés de l’atelier, les dégustations |
+| Cas limite | Les dons du soir comptent comme invendus |
+| Source | Relevé de fermeture, saisi au kiosque |
+| Rythme | Chaque nuit, à 3 h |
+| Découpage | Jour, kiosque, sorte |
+| Seuils | Bien jusqu’à 9 %, à regarder dès 12 % |
+| Responsable | Ambroise |
+
+Les deux lignes les plus précieuses sont « on ne compte pas » et « cas limite ». C’est là que les réunions vont mourir.
+
+!retenir Une bonne définition se teste ainsi : deux personnes qui ne se parlent pas font le calcul, chacune de son côté. Elles trouvent le même nombre.
+
+## Six questions qui fâchent
+
+| Question | Au kiosque |
+| Quelle unité ? | Un client, ou un ticket ? Mme Kieffer passe trois fois par jour |
+| Quel moment ? | Une commande de mars pour avril : mars, ou avril ? |
+| Quelle semaine ? | Du lundi au dimanche. Au Luxembourg, la semaine 1 contient le premier jeudi de l’année |
+| Taxe comprise ? | Les prix affichés, oui. La comptabilité, non |
+| Quels retours ? | Un bretzel échangé est-il vendu une fois, ou deux ? |
+| Quel périmètre ? | Avec Wasserbillig, ouvert depuis mars, ou sans ? |
+
+La sixième est sournoise. « Nos ventes ont augmenté de 17 %. » Avec un kiosque de plus. À périmètre égal, c’est une autre histoire.
+
+\`\`\`python
+annee = ventes["date"].dt.year
+tout = ventes.groupby(annee)["vendus"].sum()
+anciens = ["Luxembourg", "Esch", "Bettembourg", "Ettelbruck"]
+pareil = ventes[ventes["kiosque"].isin(anciens)]
+pareil = pareil.groupby(annee)["vendus"].sum()
+for nom, s in [("tous les kiosques", tout), ("les quatre anciens", pareil)]:
+    print(f"{nom:19} {100 * (s[2026] / s[2025] - 1):5.1f} %")
+\`\`\`
+
+\`\`\`resultat
+tous les kiosques    16.7 %
+les quatre anciens    1.9 %
+\`\`\`
+
+Presque toute la hausse vient des deux nouveaux kiosques. Nanette grandit parce qu’elle **ouvre**, pas parce qu’elle vend plus à chaque endroit. Cela change la discussion.
+
+= Périmètre : Ensemble de ce que l’on inclut dans un calcul. À périmètre égal, on compare les mêmes éléments aux deux dates.
+
+## Quand la fiche change
+
+Un jour, on voudra enlever les dons des invendus. Très bien. On note alors trois choses : la date du changement, la raison, et l’effet sur le chiffre. Puis on recalcule les anciens mois avec la nouvelle règle. Si ce n’est pas possible, on trace un trait vertical sur la courbe, avec une phrase.
+
+!exemple En 2025, une chaîne de magasins fêtait une baisse de 20 % de ses vols. En réalité, un nouveau logiciel classait les articles abîmés à part. Les voleurs, eux, n’avaient rien changé à leurs habitudes. L’histoire est inventée, mais demandez autour de vous : chacun a la sienne.
+
+? Pourquoi écrire « on ne compte pas » dans une fiche ?
++ Parce que les désaccords viennent presque toujours des cas laissés de côté
+~ Parce que la fiche paraît plus sérieuse
+~ Pour cacher les mauvais résultats
+~ Parce que la loi l’exige
+> Une définition dit ce qui entre. Une bonne définition dit aussi ce qui reste dehors.
+
+?! Écrivez la fiche de l’indicateur « attente au kiosque ». Pensez à dire quand l’attente commence, quand elle finit, et ce que vous faites des gens qui abandonnent.
+> Question : les clients attendent-ils trop le matin ? Calcul : durée entre l’entrée dans la file et la remise du bretzel, en secondes, moyenne de 7 h à 9 h. On compte : les jours ouvrés. On ne compte pas : les commandes par téléphone. Cas limite : ceux qui abandonnent sont comptés à part, car ils font baisser la moyenne en partant.
+> Source : capteur au-dessus de la file. Rythme : chaque nuit. Découpage : kiosque et heure. Seuils : bien jusqu’à 180 secondes, à regarder dès 240. Responsable : Sylvestre. Le cas des abandons est le plus important. Une file si longue que tout le monde s’en va affiche une attente excellente.
+
+!scene La fiche est affichée au-dessus du four. Ambroise la relit, puis ajoute au crayon, tout en bas : « Les bretzels mangés par le chef boulanger ne sont ni vendus, ni invendus. Ils sont goûtés. » Odon prend une photo. Il sent que cette ligne lui servira un jour.
+
+!retenir Un indicateur sans fiche provoque des réunions. La fiche dit la question, le calcul, ce que l’on ne compte pas, les cas limites, la source, le rythme, les seuils et le responsable. Et toute comparaison précise son périmètre.
+
+# Avant ou après la bataille | 1
+
+Le 30 novembre, Odon ferme le mois. À Luxembourg, les ventes déçoivent. « Encore un mois perdu », dit-il. Sylvestre soupire : « La file est trop longue depuis septembre. Je l’ai dit. » Il l’avait dit. Dans le couloir, à la tortue. Si quelqu’un avait regardé la file, on aurait gagné deux mois.
+
+## Le rétroviseur et le pare-brise
+
+Certains indicateurs racontent ce qui est arrivé. D’autres annoncent ce qui vient.
+
+| Type | Exemple | Avantage | Défaut |
+| Retardé | Les recettes du mois | Sûr, précis | On ne peut plus rien changer |
+| Avancé | L’attente dans la file | On peut encore agir | Moins sûr, il faut l’interpréter |
+
+On dit aussi “lagging” et “leading”. Le chiffre retardé est un rétroviseur. Le chiffre avancé est un pare-brise, un peu embué. On conduit mieux avec les deux.
+
+## L’histoire de Luxembourg, semaine après semaine
+
+\`\`\`python
+import pandas as pd
+import matplotlib.pyplot as plt
+
+caisse = pd.read_csv("caisse.csv", sep=";", parse_dates=["date"])
+lux = caisse[(caisse["kiosque"] == "Luxembourg") & (caisse["date"].dt.dayofweek < 5)]
+lux = lux.assign(an=lux["date"].dt.year, mois=lux["date"].dt.month)
+an = lux.groupby(["an", "mois"])[["attente", "clients"]].mean()
+ecart = (an.loc[2026] / an.loc[2025] - 1) * 100
+ecart = ecart.loc[4:11]
+fig, (haut, bas) = plt.subplots(2, 1, figsize=(6.4, 4.4), sharex=True)
+mois = ["avril", "mai", "juin", "juil.", "août", "sept.", "oct.", "nov."]
+haut.bar(mois, ecart["attente"], color=["#9ccbe8"] * 5 + ["#e8141c"] * 3)
+haut.set_title("L'attente bondit en septembre…", loc="left")
+bas.bar(mois, ecart["clients"], color=["#9ccbe8"] * 7 + ["#e8141c"])
+bas.set_title("… et les clients s'en vont en novembre", loc="left")
+for ax in (haut, bas):
+    ax.axhline(0, color="black", linewidth=.8)
+    ax.set_ylabel("écart sur un an (%)")
+plt.show()
+\`\`\`
+
+\`\`\`figure
+ia8/avance
+Kiosque de Luxembourg, jours ouvrés, 2026 comparé à 2025. Deux mois séparent la cause possible et l'effet.
+\`\`\`
+
+L’attente a prévenu deux mois avant les ventes. Pourquoi si longtemps ? Parce que les habitués sont fidèles. Ils attendent une fois, deux fois, dix fois. Puis, un matin, ils découvrent le croissant d’en face.
+
+!attention « Avant » ne veut pas dire « à cause de ». Le coq chante avant le lever du soleil. L’attente est une piste solide, car elle a un mécanisme évident. Pour en être plus sûr, on demandera à des clients, et l’on testera une deuxième caisse.
+
+## Comment trouver un indicateur avancé
+
+On part du résultat, et l’on remonte le courant.
+
+%flux En remontant la rivière : Moins de recettes > Moins de clients réguliers > Une attente trop longue > Une seule caisse le matin
+
+Plus on remonte, plus on a de temps. Mais plus le lien devient incertain. On s’arrête au premier endroit où l’on peut **agir**.
+
+| Résultat à protéger | Ce qui bouge avant | Combien de temps avant |
+| Les recettes | L’attente du matin | Quelques semaines |
+| Les départs de vendeurs | Les échanges d’horaires, les heures en plus | Un à trois mois |
+| Une panne de four | Le temps de chauffe qui s’allonge | Quelques jours |
+| Les ventes du Bretzelsonndeg | Les commandes déjà reçues | Une à deux semaines |
+
+!luxembourg Le **Bretzelsonndeg**, quatrième dimanche de carême, se prépare longtemps à l’avance. Les hommes offrent un bretzel aux femmes. Les années bissextiles, c’est l’inverse. En 2026, il tombait le 15 mars : 5 859 bretzels en un dimanche, huit fois un dimanche ordinaire. En 2027, ce sera le 7 mars. Ambroise a déjà posé ses congés. Pour le 8.
+
+## Un bon couple
+
+Sur un tableau de bord, on marie chaque résultat avec son annonce. Les recettes avec l’attente. Les départs avec les heures en plus. Si l’annonce se dégrade et que le résultat tient encore, on a une chance. C’est le moment le plus précieux du pilotage, et le plus facile à rater, car **tout va encore bien**.
+
+= Indicateur retardé : Indicateur qui mesure un résultat une fois qu’il est acquis.
+= Indicateur avancé : Indicateur qui change avant le résultat et laisse le temps d’agir.
+
+? Quel indicateur est avancé, pour les recettes d’un hôtel ?
++ Les réservations déjà prises pour le mois prochain
+~ Le chiffre d’affaires du mois dernier
+~ Le bénéfice de l’année
+~ Le nombre de nuits vendues en juin dernier
+> Il parle de nuits à venir. On peut encore baisser un prix, lancer une offre, ou commander moins de croissants.
+
+?! Choisissez un résultat dans votre travail. Remontez trois marches vers l’amont. À quelle marche placeriez-vous votre indicateur avancé, et pourquoi ?
+> Exemple dans une fiduciaire. Résultat : des déclarations de TVA déposées en retard. Une marche : des dossiers commencés trop tard. Deux marches : des pièces reçues trop tard. Trois marches : des clients relancés trop tard.
+> On choisit la deuxième marche : le nombre de clients dont les pièces manquent encore dix jours avant l’échéance. On peut agir, il suffit d’appeler. La troisième marche mesure surtout notre propre travail de relance, et pourrait se remplir de relances inutiles.
+
+!scene Sylvestre reçoit enfin sa deuxième caisse, à l’essai. Le premier matin, la file disparaît si vite que deux clients se demandent si le kiosque est fermé. « Il faut laisser trois personnes dans la file, dit Nanette. Pour rassurer. » Sylvestre propose d’y mettre Odon.
+
+!retenir Un indicateur retardé confirme, un indicateur avancé prévient. On le trouve en remontant de cause en cause, jusqu’au premier endroit où l’on peut agir. Le bon moment pour bouger, c’est quand l’annonce se dégrade et que le résultat tient encore.
+
+# La moyenne ne dit pas tout | 1
+
+« Chez nous, on attend 137 secondes en moyenne », lit Nanette. Un peu plus de deux minutes, c’est raisonnable. Elle descend au kiosque de Luxembourg, un mardi à 7 h 40, pour goûter à la moyenne. Cinq minutes plus tard, elle est toujours dans la file, entre un monsieur qui regarde sa montre et une dame qui regarde le monsieur.
+
+## Une moyenne mélange tout le monde
+
+\`\`\`python
+import pandas as pd
+
+caisse = pd.read_csv("caisse.csv", sep=";", parse_dates=["date"])
+aut = caisse[caisse["date"] >= "2026-09-01"]
+a = aut["attente"]
+print("moyenne        :", round(a.mean()), "s")
+print("médiane        :", round(a.median()), "s")
+print("9 fois sur 10  :", round(a.quantile(0.9)), "s au plus")
+print("maximum        :", a.max(), "s")
+\`\`\`
+
+\`\`\`resultat
+moyenne        : 137 s
+médiane        : 120 s
+9 fois sur 10  : 275 s au plus
+maximum        : 334 s
+\`\`\`
+
+La **médiane** est la valeur du milieu. Un relevé sur deux est en dessous. Elle est plus basse que la moyenne, et c’est un signe : quelques valeurs très hautes tirent la moyenne vers le haut. Le **neuvième décile** montre où commencent les mauvais jours.
+
+## Regarder toute la forme
+
+\`\`\`python
+import matplotlib.pyplot as plt
+
+fig, ax = plt.subplots()
+bornes = range(60, 350, 10)
+lux = aut["kiosque"] == "Luxembourg"
+ouvre = aut["date"].dt.dayofweek < 5
+ax.hist([a[~(lux & ouvre)], a[lux & ouvre]], bins=bornes, stacked=True,
+        color=["#9ccbe8", "#e8141c"], edgecolor="white", linewidth=.4)
+ax.axvline(a.mean(), color="black", linestyle="--", linewidth=1)
+ax.text(a.mean() + 5, 95, "la moyenne\\nn'habite chez personne")
+ax.text(255, 40, "Luxembourg,\\nen semaine", color="#b30d13")
+ax.set_title("Deux mondes, une seule moyenne", loc="left")
+ax.set_xlabel("Attente (secondes)")
+ax.set_ylabel("Nombre de relevés")
+plt.show()
+\`\`\`
+
+\`\`\`figure
+ia8/deux_mondes
+Chaque relevé est la moyenne d'un kiosque pendant un jour, depuis septembre 2026.
+\`\`\`
+
+À gauche, presque tous les kiosques, autour de deux minutes. À droite, une bosse isolée : Luxembourg en semaine, vers cinq minutes. La moyenne tombe entre les deux. Elle ne décrit **aucun** client réel.
+
+## Quel résumé choisir ?
+
+| Résumé | Ce qu’il dit | À utiliser pour |
+| Moyenne | Si l’on partageait tout à égalité | Des totaux, des coûts, des stocks |
+| Médiane | Le cas du milieu | Des salaires, des loyers, des délais |
+| Neuvième décile | Le début des mauvais jours | Une promesse faite aux clients |
+| Maximum | Le pire cas | La sécurité, les ascenseurs, les ponts |
+| Étendue du milieu | Où vit la moitié centrale | Dire si c’est régulier ou non |
+
+Un seul résumé ne suffit jamais. Une bonne habitude : la médiane, et le neuvième décile à côté. « Une fois sur deux, on attend moins de deux minutes. Une fois sur dix, plus de quatre minutes et demie. » Tout le monde comprend, et l’on sait déjà quoi faire.
+
+## Deux séries, même moyenne, deux métiers
+
+| Jour | Kiosque A | Kiosque B |
+| Lundi | 98 | 20 |
+| Mardi | 101 | 180 |
+| Mercredi | 100 | 40 |
+| Jeudi | 99 | 160 |
+| Vendredi | 102 | 100 |
+| **Moyenne** | **100** | **100** |
+
+Pour cuire la bonne quantité, le kiosque A est un rêve. Le kiosque B est un cauchemar. La moyenne ne les distingue pas. Ce qui les sépare, c’est la **dispersion** : l’écart entre les jours. On la mesure souvent par l’**écart type**.
+
+\`\`\`python
+import statistics as st
+
+A, B = [98, 101, 100, 99, 102], [20, 180, 40, 160, 100]
+print("A : moyenne", st.mean(A), " écart type", round(st.stdev(A), 1))
+print("B : moyenne", st.mean(B), " écart type", round(st.stdev(B), 1))
+\`\`\`
+
+\`\`\`resultat
+A : moyenne 100  écart type 1.6
+B : moyenne 100  écart type 70.7
+\`\`\`
+
+Retenez l’idée plus que la formule : environ deux jours sur trois se trouvent à moins d’un écart type de la moyenne, quand les données ont une forme de cloche.
+
+= Médiane : Valeur du milieu, une fois les cas rangés du plus petit au plus grand.
+= Neuvième décile : Valeur que neuf cas sur dix ne dépassent pas.
+= Dispersion : Écart plus ou moins grand entre les cas d’une même série.
+= Écart type : Mesure de la distance habituelle entre les valeurs et leur moyenne.
+
+? Dans une rue, neuf maisons valent 600 000 euros et une dixième en vaut 9 millions. Quel résumé décrit le mieux une maison ordinaire ?
++ La médiane
+~ La moyenne
+~ Le maximum
+~ Le total de la rue
+> La moyenne dépasse 1,4 million, et aucune maison ne vaut ce prix. La médiane reste à 600 000 euros.
+
+?! Une société promet : « Réponse en moins de 24 heures en moyenne. » Que cache cette phrase ? Réécrivez-la pour qu’elle soit utile à un client.
+> « En moyenne » permet tout. Neuf réponses en une heure et une en dix jours donnent une moyenne de 25 heures environ. Le dixième client ne sera pas content, et il écrira des avis.
+> Version utile : « Neuf demandes sur dix reçoivent une réponse en moins de 24 heures. Au-delà de 48 heures, une personne vous appelle. » On promet un décile, et l’on dit ce qui arrive aux autres.
+
+!scene Nanette remonte au bureau, un bretzel froid à la main. « J’ai rencontré la moyenne », dit-elle. « Et alors ? » demande Hyacinthe. « Elle n’était pas dans la file. » Elle pose le bretzel devant Tendance. La tortue le regarde pendant une minute entière, ce qui est, pour elle, une réponse rapide.
+
+!retenir Une moyenne peut ne décrire personne. On ajoute la médiane pour le cas ordinaire, le neuvième décile pour les mauvais jours, et l’on regarde la forme au moins une fois. Deux bosses cachent presque toujours deux groupes.
+
+# Pour cent de quoi ? | 1
+
+Une affiche dans le train : « 87 % de nos clients sont satisfaits. » Hyacinthe la lit trois fois. Quatre-vingt-sept pour cent de qui ? De ceux qui ont répondu. Combien ont répondu ? L’affiche ne le dit pas. Un pourcentage est une moitié de phrase. L’autre moitié est ce que l’on a mis en dessous de la barre.
+
+## Le haut, et le bas
+
+Tout pourcentage est une division. En haut, le **numérateur** : ce que l’on compte. En bas, le **dénominateur** : parmi quoi. Les tricheries, volontaires ou non, vivent presque toutes en bas.
+
+| Phrase | En haut | En bas | La question à poser |
+| 8 % d’invendus | Les invendus | La production | Avec les ratés ? |
+| 87 % de satisfaits | Les réponses « content » | Les réponses reçues | Et ceux qui n’ont pas répondu ? |
+| 3 % d’absence | Les heures perdues | Les heures prévues | Avec les congés ? |
+| 60 % de réussite | Les reçus | Les présents, ou les inscrits ? | Qui a renoncé avant l’examen ? |
+
+## Le même kiosque, meilleur et pire
+
+Quel kiosque jette le plus ? En nombre, ou en part ?
+
+\`\`\`python
+import pandas as pd
+
+ventes = pd.read_csv("ventes.csv", sep=";", parse_dates=["date"])
+an = ventes[ventes["date"] >= "2026-03-02"]
+t = an.groupby("kiosque")[["vendus", "invendus"]].sum()
+t["part %"] = (100 * t["invendus"] / (t["vendus"] + t["invendus"])).round(1)
+print(t.sort_values("invendus", ascending=False))
+\`\`\`
+
+\`\`\`resultat
+              vendus  invendus  part %
+kiosque
+Luxembourg    220620     13520     5.8
+Belval         56922      9678    14.5
+Esch          104064      8670     7.7
+Wasserbillig   33474      6891    17.1
+Bettembourg    64217      6085     8.7
+Ettelbruck     74695      4055     5.1
+\`\`\`
+
+Luxembourg jette le plus de bretzels, et il est pourtant parmi les plus économes. Wasserbillig en jette deux fois moins, mais c’est le moins bon élève. Les deux lectures servent.
+
+- Pour **commander des sacs poubelle**, regardez le nombre.
+- Pour **juger la cuisson**, regardez la part.
+- Pour **gagner le plus d’argent**, regardez les deux : un point de moins à Luxembourg vaut plus que trois points à Wasserbillig.
+
+## Points et pourcentages
+
+La part des invendus d’Ettelbruck passe de 9,4 % à 5,9 %. Comment le dire ?
+
+| Façon de dire | Calcul | Valeur |
+| En points | 9,4 − 5,9 | Moins 3,5 points |
+| En pour cent | 5,9 ÷ 9,4 − 1 | Moins 37 % |
+
+Les deux phrases sont justes. « Moins 37 % » impressionne davantage. Un titre honnête donne les deux niveaux : « de 9,4 % à 5,9 % ». Le lecteur fait le reste.
+
+## Le petit bas
+
+Quand le bas est petit, le pourcentage s’agite. Une réclamation sur dix clients, c’est 10 %. Sur dix mille, c’est 0,01 %. Mettez toujours l’effectif à côté.
+
+!exemple « Les ventes du bretzel à la truffe ont augmenté de 200 % ! » Elles sont passées de un à trois. Le troisième était pour Ambroise.
+
+## Remonter un pourcentage
+
+Autre piège : revenir en arrière. Le bretzel géant coûte 4,70 euros, taxe comprise. Au Luxembourg, la nourriture est taxée à 3 %. Le prix sans taxe n’est pas 4,70 moins 3 %. C’est 4,70 **divisé** par 1,03.
+
+\`\`\`python
+prix = 4.70
+print("juste :", round(prix / 1.03, 3))
+print("faux  :", round(prix * 0.97, 3))
+print("après -20 % puis +20 % :", round(100 * 0.8 * 1.2, 1))
+\`\`\`
+
+\`\`\`resultat
+juste : 4.563
+faux  : 4.559
+après -20 % puis +20 % : 96.0
+\`\`\`
+
+La dernière ligne surprend toujours. Baisser de 20 %, puis remonter de 20 %, ne ramène pas à 100. Le second pourcentage se calcule sur un bas plus petit. Encore lui.
+
+= Numérateur : Nombre du haut dans une division, ce que l’on compte.
+= Dénominateur : Nombre du bas dans une division, l’ensemble auquel on rapporte.
+= Point de pourcentage : Unité de la différence entre deux pourcentages.
+
+? Un site annonce « 95 % de recommandations ». Que demander en premier ?
++ Combien de personnes ont répondu, sur combien de clients
+~ La couleur du questionnaire
+~ Le nom du logiciel
+~ Le détail des 5 % restants, par ordre alphabétique
+> Si vingt personnes ont répondu sur dix mille, le chiffre décrit vingt personnes. Souvent les plus gentilles.
+
+?! Le taux d’abandon d’une formation est de 30 % selon l’école, et de 45 % selon un journal. Les deux partent des mêmes 200 inscrits. Expliquez comment c’est possible, avec des nombres.
+> L’école compte les abandons après la première séance. 200 inscrits, 40 ne sont jamais venus, 160 ont commencé, 48 ont arrêté ensuite : 48 ÷ 160 = 30 %.
+> Le journal compte tous ceux qui n’ont pas terminé : 40 + 48 = 88, sur 200 inscrits, soit 44 %, arrondi à 45 %. Même réalité, deux dénominateurs. La bonne phrase donne les trois nombres : 200 inscrits, 160 au départ, 112 à l’arrivée.
+
+!scene Evrard appelle depuis Ettelbruck. « Moins 37 % d’invendus ! On fête ça ? » Odon sort déjà les verres. Hyacinthe, lui, regarde la colonne d’à côté, celle des ruptures. Il ne dit rien encore. Il range seulement une bouteille dans le placard, pour plus tard.
+
+!retenir Un pourcentage sans son dénominateur est une moitié de phrase. On demande toujours « pour cent de quoi ? » et « sur combien ? ». On dit les deux niveaux plutôt que l’écart seul, et l’on se méfie des petits effectifs.
+
+# Comparer, mais à quoi ? | 1
+
+« Trente-six mille euros cette semaine », lit Hyacinthe. Silence. Nanette attend la suite. Il n’y a pas de suite. « Et c’est… bien ? » demande-t-elle. Un chiffre seul ressemble à un homme sur un quai vide. On ne sait pas s’il est en avance, en retard, ou s’il s’est trompé de gare.
+
+## Six voisins
+
+| Voisin | La question | Le piège |
+| La période d’avant | Est-ce que ça bouge ? | Noël n’est pas une semaine normale |
+| La même période, un an plus tôt | Est-ce que l’on grandit ? | Les fêtes se déplacent |
+| L’objectif | Tient-on le plan ? | L’objectif était peut-être absurde |
+| Un autre kiosque | Qui fait mieux ? | Les gares ne se ressemblent pas |
+| La moyenne du métier | Est-ce normal ? | Les définitions diffèrent |
+| Ce que l’on avait prévu | Avions-nous bien compris ? | Il fallait l’écrire avant |
+
+Le dernier voisin est le plus instructif. Écrivez votre prévision le lundi, comparez le dimanche. Au bout de deux mois, vous connaîtrez mieux votre métier, et un peu mieux votre modestie.
+
+## Même jour, même saison
+
+\`\`\`python
+import pandas as pd
+
+ventes = pd.read_csv("ventes.csv", sep=";", parse_dates=["date"])
+ventes["recettes"] = ventes["prix"] * ventes["vendus"]
+jour = ventes.groupby("date")["recettes"].sum()
+
+def semaine(lundi):
+    lundi = pd.Timestamp(lundi)
+    return jour[lundi:lundi + pd.Timedelta(days=6)].sum()
+
+cette = semaine("2026-12-21")
+for nom, lundi in [("semaine d'avant", "2026-12-14"),
+                   ("52 semaines avant", "2025-12-22")]:
+    autre = semaine(lundi)
+    print(f"{nom:18} {autre:8.0f} €   écart {100 * (cette / autre - 1):6.1f} %")
+print(f"{'cette semaine':18} {cette:8.0f} €")
+\`\`\`
+
+\`\`\`resultat
+semaine d'avant       42951 €   écart  -16.5 %
+52 semaines avant     29642 €   écart   21.1 %
+cette semaine         35883 €
+\`\`\`
+
+La même semaine est catastrophique et excellente. Elle contient Noël, avec des trains presque vides. La comparaison avec la semaine d’avant ne nous apprend que cela. La comparaison avec Noël dernier est la bonne.
+
+!retenir On recule de **52 semaines**, soit 364 jours, et non d’une année de calendrier. Un lundi se compare ainsi à un lundi.
+
+## Les fêtes qui bougent
+
+Pâques se promène entre mars et avril. Le Bretzelsonndeg suit Pâques, trois semaines avant. En 2025, il tombait le 30 mars. En 2026, le 15. Si l’on compare la semaine 11 de chaque année, l’une a la fête, l’autre non.
+
+| Semaine du… | Fête ? | Ce que l’on verrait |
+| 9 mars 2026 | Oui | « Une hausse magnifique » |
+| 23 mars 2026 | Non, mais elle y était en 2025 | « Une chute terrible » |
+
+Les deux conclusions sont fausses. On compare la fête avec la fête, et la semaine calme avec une semaine calme. Une table de calendrier, avec les fêtes et les vacances, vous évitera cette erreur chaque printemps.
+
+## L’indice 100
+
+Comment comparer Luxembourg, énorme, et Bettembourg, petit ? On ramène chaque kiosque à **100** au point de départ. Tout le monde part de la même ligne.
+
+\`\`\`python
+import matplotlib.pyplot as plt
+
+mois = ventes[ventes["date"] < "2026-12-01"]
+m = mois.pivot_table(index=mois["date"].dt.to_period("M"), columns="kiosque",
+                     values="vendus", aggfunc="sum")
+an = m["2026-01":"2026-11"].reset_index(drop=True) / m["2025-01":"2025-11"].reset_index(drop=True) * 100
+fig, ax = plt.subplots()
+noms = ["janv.", "févr.", "mars", "avril", "mai", "juin", "juil.", "août", "sept.", "oct.", "nov."]
+for k, c in [("Bettembourg", "#b9c0ca"), ("Esch", "#b9c0ca"), ("Ettelbruck", "#e8141c"), ("Luxembourg", "#0b6fae")]:
+    ax.plot(noms, an[k], color=c, linewidth=2.2 if k in ("Ettelbruck", "Luxembourg") else 1.4)
+ax.axhline(100, color="black", linewidth=.8)
+ax.text(10.1, an["Ettelbruck"].iloc[-1], "Ettelbruck", color="#e8141c", va="center")
+ax.text(10.1, an["Luxembourg"].iloc[-1], "Luxembourg", color="#0b6fae", va="center")
+ax.text(10.1, an["Esch"].iloc[-1] + 1, "les deux autres", color="#5b616b", va="center")
+ax.set_xlim(0, 12.6)
+ax.set_title("Deux kiosques passent sous leur niveau de 2025", loc="left")
+ax.set_ylabel("Bretzels vendus (même mois de 2025 = 100)")
+plt.show()
+\`\`\`
+
+\`\`\`figure
+ia8/indice
+Au-dessus de 100, on vend plus que l'an dernier. En dessous, moins.
+\`\`\`
+
+La taille a disparu. Il reste la **progression**. Ettelbruck décroche en juin. Luxembourg glisse à l’automne. Deux dates, donc deux histoires à chercher.
+
+L’indice a un défaut : il cache le poids. Perdre 15 % à Luxembourg coûte bien plus que perdre 15 % à Bettembourg. On dessine l’indice pour la forme, et l’on écrit les euros à côté.
+
+= Indice : Nombre qui compare une valeur à une base fixée à 100.
+= Base 100 : Point de départ commun d’un indice.
+= Saisonnalité : Variations qui reviennent chaque semaine ou chaque année, à la même période.
+
+? Pourquoi comparer à 364 jours plutôt qu’à 365 ?
++ Pour tomber sur le même jour de la semaine
+~ Pour éviter les années bissextiles
+~ Parce que l’année commerciale est plus courte
+~ Pour que le résultat soit meilleur
+> 364 jours font exactement 52 semaines. Un samedi reste un samedi.
+
+? Un kiosque passe de l’indice 80 à l’indice 92. Que peut-on dire ?
++ Il a progressé de 15 %, mais reste sous son niveau de départ
+~ Il a progressé de 12 %
+~ Il dépasse son niveau de départ
+~ Il vend 92 bretzels
+> 92 ÷ 80 = 1,15. Et 92 reste inférieur à 100. L’écart entre deux indices ne se lit pas directement en pour cent.
+
+?! Nanette veut comparer Esch, en 2026, à « une année normale ». Proposez trois façons de choisir cette année normale, avec le défaut de chacune.
+> Première façon : 2025, la plus proche. Défaut : elle contenait peut-être ses propres accidents. Deuxième façon : la moyenne des trois dernières années. Défaut : si le kiosque grandit, la moyenne est toujours en retard. Troisième façon : la prévision écrite en janvier. Défaut : elle dépend de l’optimisme de janvier.
+> En pratique, on garde 2025 pour l’écran du lundi, car tout le monde comprend. Et l’on sort la prévision une fois par trimestre, pour apprendre.
+
+!scene Nanette relit la phrase corrigée : « Trente-six mille euros, soit un cinquième de plus qu’à Noël dernier, avec un kiosque de plus. » « Voilà, dit-elle. Ça, je peux le raconter à ma banquière. » Hyacinthe note : un bon chiffre est un chiffre que l’on peut raconter à une banquière.
+
+!retenir Un chiffre a besoin d’un voisin choisi avec soin : même jour, même saison, même périmètre. L’indice 100 compare des formes, pas des poids. Et la comparaison la plus instructive est celle avec votre propre prévision.
+
+# Cumul, fenêtre et moyenne mobile | 1
+
+Ambroise regarde les ventes de chaque jour. Lundi, haut. Samedi, bas. Dimanche, très bas. Lundi, haut. « On dirait un électrocardiogramme », dit-il. Mme Zens s’approche, inquiète : « De qui ? » De personne. C’est une gare. Mais pour voir où l’on va, il faut calmer cette ligne.
+
+## Trois façons de rassembler les jours
+
+| Méthode | On additionne… | Sert à… |
+| Cumul | Tout, depuis le 1er janvier | Suivre un budget |
+| Fenêtre glissante | Les 28 ou 365 derniers jours | Voir le niveau actuel |
+| Moyenne mobile | La même fenêtre, divisée par sa longueur | Voir la direction |
+
+\`\`\`python
+import pandas as pd
+
+ventes = pd.read_csv("ventes.csv", sep=";", parse_dates=["date"])
+jour = ventes.groupby("date")["vendus"].sum()
+t = pd.DataFrame({
+    "jour": jour,
+    "cumul de l'année": jour.groupby(jour.index.year).cumsum(),
+    "moyenne 28 j": jour.rolling("28D").mean().round(0).astype(int),
+})
+print(t["2026-11-26":"2026-12-02"])
+\`\`\`
+
+\`\`\`resultat
+            jour  cumul de l'année  moyenne 28 j
+date
+2026-11-26  2353            611834          1959
+2026-11-27  2365            614199          1962
+2026-11-28  1320            615519          1965
+2026-11-29   724            616243          1981
+2026-11-30  2495            618738          1985
+2026-12-01  2272            621010          1981
+2026-12-02  2214            623224          1976
+\`\`\`
+
+Regardez les trois colonnes. La première saute. La deuxième grimpe toujours, quoi qu’il arrive. La troisième respire doucement. Ce sont les mêmes bretzels.
+
+## Le cumul, ce grand optimiste
+
+Un cumul ne descend jamais. C’est pour cela qu’on l’aime tant dans les discours. « Nos ventes n’ont jamais été aussi élevées » est vrai chaque jour de l’année, pour un cumul. Même pour un kiosque qui ferme demain.
+
+Il devient utile quand on lui donne un compagnon : le cumul prévu.
+
+\`\`\`python
+import matplotlib.pyplot as plt
+
+c25 = jour["2025"].cumsum()
+c26 = jour["2026"].cumsum()
+fig, ax = plt.subplots()
+ax.plot(c25.index.dayofyear, c25 / 1000, color="#b9c0ca", linewidth=2)
+ax.plot(c26.index.dayofyear, c26 / 1000, color="#0b6fae", linewidth=2.4)
+ax.plot([1, 365], [0, 700], color="#e8141c", linestyle="--", linewidth=1)
+ax.text(215, 480, "objectif : 700", color="#e8141c", ha="right")
+ax.text(300, 575, "2026", color="#0b6fae", ha="right", va="bottom")
+ax.text(300, 400, "2025", color="#5b616b")
+ax.set_xticks([1, 91, 182, 274, 365], ["janv.", "avril", "juil.", "oct.", "déc."])
+ax.set_title("2026 finit un peu sous l'objectif, loin devant 2025", loc="left")
+ax.set_ylabel("Bretzels vendus depuis janvier (milliers)")
+plt.show()
+\`\`\`
+
+\`\`\`figure
+ia8/cumul
+Le cumul n'a de sens qu'à côté d'un autre cumul : l'année d'avant, ou l'objectif.
+\`\`\`
+
+En anglais, le cumul depuis janvier s’appelle “year to date”, ou **YTD**. Vous le verrez dans tous les logiciels.
+
+## Choisir la bonne fenêtre
+
+La longueur de la fenêtre n’est pas un détail.
+
+| Fenêtre | Efface | Garde |
+| 7 jours | Le rythme de la semaine | Les vacances, les accidents |
+| 28 jours | La semaine, une partie des accidents | Les saisons |
+| 365 jours | Les saisons | Seulement la grande tendance |
+
+Une règle : la fenêtre contient des **semaines entières**. Avec 30 jours, on a parfois quatre dimanches, parfois cinq. La courbe se met à trembler toute seule. Avec 28 jours, elle se calme.
+
+!attention Une moyenne mobile a toujours du retard. Une fenêtre de 28 jours réagit à moitié au bout de deux semaines. C’est le prix du calme. Pour une alerte rapide, comparez plutôt la semaine à la même semaine de l’an dernier.
+
+## Le total des douze derniers mois
+
+Pour une petite entreprise, un chiffre rend de grands services : le **total des douze derniers mois**, recalculé chaque mois. Il contient toujours un été, un Noël et un Bretzelsonndeg. S’il monte, l’activité monte vraiment. S’il descend, aucun mois ne pourra servir d’excuse.
+
+\`\`\`python
+mois = jour.resample("ME").sum()
+douze = mois.rolling(12).sum().dropna()
+for d in ["2025-12", "2026-03", "2026-06", "2026-09", "2026-11"]:
+    print(d, f"{douze[d].iloc[0]:9.0f}")
+\`\`\`
+
+\`\`\`resultat
+2025-12    574569
+2026-03    605570
+2026-06    640426
+2026-09    664350
+2026-11    675755
+\`\`\`
+
+= Cumul : Somme de toutes les valeurs depuis un point de départ, souvent le 1er janvier.
+= Fenêtre glissante : Période de longueur fixe qui avance avec le temps.
+= Moyenne mobile : Moyenne calculée sur une fenêtre glissante, pour effacer les secousses.
+
+? Pourquoi une fenêtre de 28 jours est-elle plus calme qu’une fenêtre de 30 jours ?
++ Elle contient toujours quatre semaines entières
+~ Elle est plus courte
+~ Elle correspond au mois de février
+~ Elle évite les jours fériés
+> Quatre lundis, quatre dimanches, toujours. Avec 30 jours, le nombre de dimanches change sans arrêt.
+
+? Laquelle de ces courbes ne peut jamais descendre ?
++ Le cumul des ventes depuis janvier
+~ La moyenne mobile sur 7 jours
+~ Le total des douze derniers mois
+~ Les ventes de chaque jour
+> On ajoute chaque jour un nombre positif. La courbe monte, même quand l’activité s’effondre. Seule sa pente parle.
+
+?! Le cumul des ventes d’un kiosque atteint 40 000 bretzels au 30 juin, pour un objectif de 80 000 au 31 décembre. Odon dit : « Nous sommes pile dans les temps. » Êtes-vous d’accord ?
+> Pas forcément. La moitié de l’année est passée et la moitié de l’objectif est faite. Mais les deux moitiés ne se valent pas. Juillet et août sont faibles. Novembre et décembre sont forts. Et le Bretzelsonndeg, énorme, est déjà passé.
+> La bonne méthode : regarder quelle part des ventes était faite au 30 juin l’an dernier. Si c’était 53 %, alors 40 000 bretzels annoncent environ 75 500 en fin d’année : 40 000 ÷ 0,53. On est donc un peu en retard, et l’on a six mois pour agir.
+
+!scene Tendance traverse le bureau. Hyacinthe note sa position chaque minute et trace la courbe. Elle est parfaitement lisse. « Une moyenne mobile avec une carapace », dit Ambroise. « Avec du retard aussi », ajoute Odon. Tendance s’arrête. Elle a entendu.
+
+!retenir Le jour saute, le cumul monte toujours, la fenêtre glissante montre le niveau actuel. On choisit des semaines entières, on compare un cumul à un autre cumul, et l’on accepte le retard d’une moyenne mobile en échange du calme.
+
+# Quand le total ment | 1
+
+Odon arrive avec un graphique et une mine sombre. « Nous jetons de plus en plus. 7,8 % l’an dernier, 8,1 % cette année. » Ambroise pose son rouleau. Il a travaillé toute l’année là-dessus. Chaque kiosque s’est amélioré, il en est sûr. L’un des deux se trompe. Non. Aucun des deux ne se trompe.
+
+## Regardez bien ces deux tableaux
+
+\`\`\`python
+import pandas as pd
+
+ventes = pd.read_csv("ventes.csv", sep=";", parse_dates=["date"])
+ventes["an"] = ventes["date"].dt.year
+
+def part(groupe):
+    s = ventes.groupby(groupe)[["vendus", "invendus"]].sum()
+    return 100 * s["invendus"] / (s["vendus"] + s["invendus"])
+
+print(part("an").round(1).to_string())
+print()
+print(part(["kiosque", "an"]).unstack().round(1).rename_axis(None, axis=1))
+\`\`\`
+
+\`\`\`resultat
+an
+2025    7.8
+2026    8.1
+
+              2025  2026
+kiosque
+Belval        15.3  14.5
+Bettembourg    9.1   8.7
+Esch           8.1   7.7
+Ettelbruck     9.4   5.9
+Luxembourg     6.0   5.8
+Wasserbillig   NaN  17.1
+\`\`\`
+
+Kiosque par kiosque, la part des invendus **baisse partout**. Au total, elle **monte**. Ce n’est pas une erreur. C’est le **paradoxe de Simpson**, du nom d’un statisticien britannique qui l’a décrit en 1951. D’autres l’avaient vu avant lui. Les paradoxes, comme les rues, portent rarement le nom de leur premier passant.
+
+## Le coupable s’appelle mélange
+
+Belval a ouvert en septembre 2025. Wasserbillig en mars 2026. Un kiosque neuf jette beaucoup, car on ne connaît pas encore les habitudes des gens. Ces deux élèves débutants pèsent plus lourd en 2026 qu’en 2025. Ils tirent la moyenne vers le haut.
+
+\`\`\`python
+production = ventes.assign(produits=ventes["vendus"] + ventes["invendus"])
+poids = production.pivot_table(index="kiosque", columns="an", values="produits", aggfunc="sum")
+print((100 * poids / poids.sum()).round(1).fillna("").rename_axis(None, axis=1))
+\`\`\`
+
+\`\`\`resultat
+              2025  2026
+kiosque
+Belval         3.3  11.1
+Bettembourg   13.3  11.8
+Esch          21.2  18.9
+Ettelbruck    17.1  13.5
+Luxembourg    45.1  39.2
+Wasserbillig         5.5
+\`\`\`
+
+Les deux nouveaux passent de 3 % à près de 17 % de la production. Personne n’a mal travaillé. C’est la **composition** du groupe qui a changé.
+
+## Recalculer à mélange constant
+
+Une question juste serait : « Si les poids n’avaient pas bougé, que serait devenu le total ? » On prend les taux de 2026 et les poids de 2025.
+
+\`\`\`python
+taux26 = part(["kiosque", "an"]).unstack()[2026]
+taux25 = part(["kiosque", "an"]).unstack()[2025]
+p25 = poids[2025].fillna(0) / poids[2025].sum()
+print("2025                          :", round((taux25.fillna(0) * p25).sum(), 1), "%")
+print("2026, avec les poids de 2025  :", round((taux26 * p25).sum(), 1), "%")
+print("2026, réel                    :", round(part("an")[2026], 1), "%")
+\`\`\`
+
+\`\`\`resultat
+2025                          : 7.8 %
+2026, avec les poids de 2025  : 6.9 %
+2026, réel                    : 8.1 %
+\`\`\`
+
+Voilà la phrase juste : « Nos kiosques jettent moins qu’avant, 6,9 % au lieu de 7,8 % à mélange égal. Mais nous avons ouvert deux kiosques débutants, et le total monte à 8,1 %. » Ambroise reprend son rouleau. Odon garde son inquiétude, mais il la déplace vers Wasserbillig.
+
+## Où ce piège se cache
+
+| On regarde… | Le mélange qui change |
+| Le salaire moyen | Plus de débutants embauchés |
+| Le prix moyen de vente | Plus de petits produits |
+| La durée moyenne d’un appel | Les questions simples passent par le site |
+| Le taux de réussite d’un hôpital | Il reçoit les cas les plus graves |
+| La note moyenne d’une école | Elle accueille plus d’élèves débutants |
+
+La troisième ligne est très courante. On installe un assistant automatique. Il règle les demandes faciles. Les conseillers ne reçoivent plus que les difficiles. La durée moyenne d’un appel grimpe. On les gronde. C’est injuste, et surtout faux.
+
+!retenir Avant de croire un total, on l’ouvre par groupe. Si toutes les parties vont dans un sens et le total dans l’autre, le mélange a changé.
+
+= Paradoxe de Simpson : Situation où un total évolue à l’inverse de toutes ses parties.
+= Effet de mélange : Part d’une variation due au changement de poids des groupes.
+= Mélange constant : Calcul où l’on garde les poids d’une période de référence pour comparer.
+
+? Le délai moyen de réponse d’un service augmente. Pourtant, il baisse pour les demandes simples et pour les demandes complexes. Que s’est-il passé ?
++ La part des demandes complexes a augmenté
+~ Les agents travaillent moins vite
+~ Il y a une erreur de saisie
+~ Les clients écrivent plus long
+> Chaque sorte va plus vite. Seul le mélange peut faire monter la moyenne.
+
+?! Une société a deux équipes. En 2025 : équipe A, 80 personnes à 3 000 euros ; équipe B, 20 personnes à 5 000 euros. En 2026, tout le monde gagne 3 % de plus, et l’équipe A embauche 60 personnes. Calculez les deux salaires moyens. Écrivez une phrase honnête.
+> 2025 : (80 × 3 000 + 20 × 5 000) ÷ 100 = 3 400 euros. 2026 : (140 × 3 090 + 20 × 5 150) ÷ 160 = (432 600 + 103 000) ÷ 160 = 3 347,50 euros.
+> Phrase honnête : « Tous les salaires ont augmenté de 3 %. Le salaire moyen baisse de 1,5 %, car nous avons embauché 60 personnes dans l’équipe dont les salaires sont les plus bas. »
+
+!scene Odon et Ambroise se serrent la main au-dessus du pétrin. « Tu as raison », dit Odon. « Toi aussi », dit Ambroise. Mme Zens note l’heure. En six ans, c’est la première fois. Elle se demande dans quelle colonne ranger cet événement.
+
+!retenir Un total est une moyenne qui a des poids. Quand les poids bougent, le total bouge, même si chacun s’améliore. On recalcule à mélange constant, puis on dit les deux chiffres.
+
+# Prix, volume, mélange | 1
+
+« Nous avons encaissé 367 000 euros de plus que l’an dernier », annonce Odon. Nanette sourit. Puis elle demande pourquoi. Plus de clients ? Des prix plus hauts ? Des bretzels plus chers ? Odon ouvre la bouche, la referme, et va chercher un tableur. C’est ainsi que naissent les analyses d’écart.
+
+## Trois causes, pas une de plus
+
+Quand des recettes changent, trois forces agissent.
+
+| Effet | Question | Au kiosque |
+| Volume | A-t-on vendu plus de pièces ? | Deux kiosques de plus |
+| Prix | La même pièce coûte-t-elle plus cher ? | Hausse du 1er avril 2026 |
+| Mélange | A-t-on vendu des pièces plus chères ? | Plus de bretzels géants |
+
+Les confondre coûte cher. Une hausse due aux prix peut cacher des clients qui partent. Une hausse due au volume peut cacher des remises trop fortes.
+
+## Un exemple qui tient dans la main
+
+\`\`\`feuille
+titre Deux sortes de bretzels, deux années
+| Sorte | Quantité an 1 | Prix an 1 | Quantité an 2 | Prix an 2 |
+| Nature | 100 | 2 | 110 | 2,2 |
+| Géant | 20 | 4 | 40 | 4,2 |
+| Total pièces | =SOMME(B2:B3) | | =SOMME(D2:D3) | |
+| Recettes | =B2*C2+B3*C3 | | =D2*E2+D3*E3 | |
+| Prix moyen | =B5/B4 | | =D5/D4 | |
+| Effet volume | =(D4-B4)*B6 | | | |
+| Effet prix | =D2*(E2-C2)+D3*(E3-C3) | | | |
+| Effet mélange | =D5-B5-B7-B8 | | | |
+\`\`\`
+
+La méthode, pas à pas :
+
+1. **Volume.** Le nombre de pièces en plus, multiplié par l’ancien prix moyen.
+2. **Prix.** Pour chaque sorte, la nouvelle quantité, multipliée par la hausse de son prix.
+3. **Mélange.** Ce qui reste. On a vendu proportionnellement plus de bretzels géants, donc plus chers.
+
+Changez les quantités dans la feuille. Mettez 10 géants au lieu de 40 : l’effet de mélange devient négatif, alors que tous les prix ont monté.
+
+## Les vrais chiffres de Nanette
+
+\`\`\`python
+import pandas as pd
+
+v = pd.read_csv("ventes.csv", sep=";", parse_dates=["date"])
+v["an"], v["recettes"] = v["date"].dt.year, v["prix"] * v["vendus"]
+q = v.pivot_table(index=["kiosque", "produit"], columns="an", values="vendus", aggfunc="sum").fillna(0)
+r = v.pivot_table(index=["kiosque", "produit"], columns="an", values="recettes", aggfunc="sum").fillna(0)
+p = r / q
+Q, R = q.sum(), r.sum()
+volume = (Q[2026] - Q[2025]) * R[2025] / Q[2025]
+anciens = p[2025].groupby("produit").transform("mean")
+prix = (q[2026] * (p[2026] - p[2025].fillna(anciens))).sum()
+melange = R[2026] - R[2025] - volume - prix
+for nom, x in [("volume", volume), ("prix", prix), ("mélange", melange), ("total", R[2026] - R[2025])]:
+    print(f"{nom:8} {x:9.0f} €")
+\`\`\`
+
+\`\`\`resultat
+volume      270029 €
+prix         77542 €
+mélange      19386 €
+total       366958 €
+\`\`\`
+
+Pour les kiosques ouverts en 2026, il n’y a pas d’ancien prix. On prend celui des autres kiosques. C’est un choix. On l’écrit sous le tableau.
+
+## Le dessin qui va avec : la cascade
+
+\`\`\`python
+import matplotlib.pyplot as plt
+
+etapes = [("2025", R[2025]), ("volume", volume), ("prix", prix), ("mélange", melange), ("2026", R[2026])]
+fig, ax = plt.subplots()
+haut = 0
+for i, (nom, x) in enumerate(etapes):
+    total = nom.startswith("20")
+    bas = 0 if total else haut
+    ax.bar(nom, x / 1000, bottom=bas / 1000, color="#5b616b" if total else "#0b6fae", width=.62)
+    haut = x if total else haut + x
+    texte = f"{x / 1000:.0f}" if total else f"{x / 1000:+.0f}"
+    ax.text(i, haut / 1000 + 25, texte, ha="center", fontweight="bold")
+ax.set_ylim(0, 2250)
+ax.set_title("L'essentiel de la hausse vient du nombre de bretzels", loc="left")
+ax.set_ylabel("Recettes (milliers d'euros)")
+plt.show()
+\`\`\`
+
+\`\`\`figure
+ia8/cascade
+Une cascade part d'un total, empile les causes, et arrive à l'autre total. Les barres de total touchent le sol.
+\`\`\`
+
+La **cascade** montre comment on passe d’un nombre à un autre. Elle marche aussi pour un budget, un effectif, ou le poids d’un chef boulanger après les fêtes.
+
+## Ce que l’on en fait
+
+Le volume domine. Or on sait déjà qu’il vient des deux kiosques neufs. Le prix pèse aussi, avec la hausse d’avril. Le mélange aide un peu : le bretzel géant plaît. Trois phrases, trois suites : surveiller les kiosques neufs, vérifier que la hausse n’a pas fait fuir d’habitués, et faire un peu plus de place au géant dans la vitrine.
+
+= Effet volume : Part d’une variation due au nombre de pièces, à prix moyen constant.
+= Effet prix : Part d’une variation due au changement de prix de chaque produit.
+= Graphique en cascade : Barres qui montrent, étape par étape, comment on passe d’un total à un autre.
+
+? Les recettes sont stables. Les prix ont augmenté de 5 %. Que s’est-il sans doute passé ?
++ On a vendu moins de pièces, ou des pièces moins chères
+~ Rien du tout
+~ La hausse a été oubliée en caisse
+~ Les clients ont payé deux fois
+> L’effet prix positif est annulé par un effet négatif de volume ou de mélange. « Stable » cache souvent deux mouvements contraires.
+
+?! Un café vend 1 000 tasses à 2,50 euros en mars et 900 tasses à 2,80 euros en avril. Calculez les effets volume et prix. Que conseillez-vous ?
+> Recettes de mars : 2 500 euros. Recettes d’avril : 2 520 euros. Écart : + 20. Effet volume : (900 − 1 000) × 2,50 = − 250. Effet prix : 900 × (2,80 − 2,50) = + 270. Total : + 20. Un seul produit, donc pas d’effet de mélange.
+> Les recettes tiennent, mais cent tasses ont disparu en un mois. Si la baisse continue, l’effet prix ne suffira plus. On regarde si ce sont des clients de passage ou des habitués, et l’on évite une nouvelle hausse avant de le savoir. À noter : cent tasses de moins, c’est aussi moins de café à acheter. La marge, elle, a peut-être bien augmenté.
+
+!scene Odon affiche la cascade au mur, dans le couloir. Ambroise s’arrête devant. « C’est mon escalier ? » Il montre le bloc « volume ». « C’est moi, ça. Toute la nuit, depuis mars. » Odon prend un feutre et écrit son nom dans la barre. Ce n’est pas dans la charte graphique. C’est mieux.
+
+!retenir Une variation de recettes se découpe en volume, prix et mélange. On calcule les deux premiers, le troisième est le reste. La cascade le montre en un dessin. « Stable » mérite la même analyse que « en hausse ».
+
+# L’arbre des indicateurs | 1
+
+Nanette veut gagner plus. C’est clair, c’est honnête, et cela n’aide personne à savoir quoi faire à 7 h du matin. Hyacinthe prend une grande feuille, écrit « gagner plus » en haut, et tire deux traits vers le bas. Une heure plus tard, la feuille ressemble à un arbre, et Ambroise a trouvé son nom sur une branche.
+
+## Du but aux gestes
+
+Un **arbre des indicateurs** découpe un grand résultat en morceaux, jusqu’à arriver à quelque chose que quelqu’un peut changer.
+
+\`\`\`texte
+titre L'arbre de Nanette
+Recettes = Clients × Panier
+
+  Clients = Passants × Part qui s'arrête
+  Panier  = Bretzels par client × Prix
+\`\`\`
+
+Lisons-le avec des mots simples. Les recettes sont égales aux clients multipliés par le panier. Les clients viennent des passants qui s’arrêtent. Le panier vient du nombre de bretzels et de leur prix.
+
+| Étage | Relation | Qui agit |
+| Recettes | Clients × panier | Nanette |
+| Clients | Passants × part qui s’arrête | Sylvestre, par la file et l’odeur |
+| Panier | Bretzels par client × prix moyen | Le vendeur, par une phrase |
+| Bénéfice | Recettes − pâte − loyers − salaires | Odon |
+
+Deux sortes de branches existent. Les branches **multipliées** : clients × panier. Les branches **additionnées** : Luxembourg + Esch + les autres. Un bon arbre utilise les deux, mais une seule à la fois à chaque étage.
+
+## L’arbre calculé
+
+\`\`\`python
+import pandas as pd
+
+ventes = pd.read_csv("ventes.csv", sep=";", parse_dates=["date"])
+caisse = pd.read_csv("caisse.csv", sep=";", parse_dates=["date"])
+ventes["recettes"] = ventes["prix"] * ventes["vendus"]
+lux_v = ventes[ventes["kiosque"] == "Luxembourg"]
+lux_c = caisse[caisse["kiosque"] == "Luxembourg"]
+
+def arbre(an):
+    v = lux_v[(lux_v["date"].dt.year == an) & (lux_v["date"].dt.month == 11)]
+    c = lux_c[(lux_c["date"].dt.year == an) & (lux_c["date"].dt.month == 11)]
+    clients, pieces, recettes = c["clients"].sum(), v["vendus"].sum(), v["recettes"].sum()
+    return {"recettes": recettes, "clients": clients, "panier": recettes / clients,
+            "bretzels par client": pieces / clients, "prix moyen": recettes / pieces}
+
+t = pd.DataFrame({2025: arbre(2025), 2026: arbre(2026)})
+t["écart %"] = (100 * (t[2026] / t[2025] - 1))
+print(t.round(2))
+\`\`\`
+
+\`\`\`resultat
+                         2025      2026  écart %
+recettes             64217.40  64407.40     0.30
+clients              16000.00  14971.00    -6.43
+panier                   4.01      4.30     7.19
+bretzels par client      1.41      1.43     0.91
+prix moyen               2.84      3.01     6.22
+\`\`\`
+
+À Luxembourg, les recettes de novembre n’ont presque pas bougé. Un regard rapide dirait : « stable, rien à signaler ». L’arbre dit autre chose. Le nombre de clients recule nettement. Le prix moyen monte d’autant. **La hausse des prix cache la fuite des clients.** L’an prochain, il n’y aura pas de deuxième hausse pour la cacher.
+
+!retenir « Stable » est un résultat suspect. Descendez d’un étage : deux branches se compensent peut-être.
+
+## Additionner des pour cent ?
+
+Quand deux facteurs se multiplient, leurs variations s’additionnent **à peu près**, si elles sont petites. Clients − 6 %, panier + 7 % : recettes environ + 1 %. Le calcul exact est 0,94 × 1,07 = 1,006. Pour de grandes variations, oubliez l’addition : + 50 % puis − 50 % ne font pas zéro.
+
+## Un chiffre pour toute la maison ?
+
+Certaines entreprises choisissent un seul indicateur tout en haut, que l’on appelle parfois **étoile polaire**. Il doit mesurer ce que le client reçoit, pas seulement ce que la caisse encaisse. Chez Nanette, on a hésité entre trois candidats.
+
+| Candidat | Pour | Contre |
+| Les recettes | Simple | Monte aussi quand on augmente les prix |
+| Les bretzels vendus | Concret | Pousse à trop cuire |
+| Les clients servis en moins de trois minutes | Dit la qualité et la quantité | Plus long à expliquer |
+
+Le troisième l’a emporté. Il monte si l’on a plus de clients **et** s’ils attendent peu. Personne ne peut l’améliorer en faisant une bêtise. Enfin, presque. Ambroise cherche encore.
+
+= Arbre des indicateurs : Découpage d’un résultat en facteurs, jusqu’aux actions que quelqu’un peut mener.
+= Panier moyen : Montant moyen dépensé par un client à chaque achat.
+= Étoile polaire : Indicateur unique choisi pour résumer la valeur apportée aux clients.
+
+? Les clients augmentent de 10 % et le panier baisse de 10 %. Que deviennent les recettes ?
++ Elles baissent de 1 %
+~ Elles ne changent pas
+~ Elles augmentent de 1 %
+~ Elles baissent de 20 %
+> 1,10 × 0,90 = 0,99. Des facteurs se multiplient, ils ne s’additionnent pas.
+
+?! Dessinez l’arbre du bénéfice d’une salle de sport, sur trois étages. Entourez les deux branches sur lesquelles l’équipe d’accueil peut agir dès demain.
+> Bénéfice = recettes − charges. Recettes = nombre d’abonnés × prix de l’abonnement, plus les ventes à l’accueil. Nombre d’abonnés = abonnés du mois dernier + inscriptions − départs. Charges = loyer + salaires + machines + énergie.
+> L’accueil peut agir sur les inscriptions, en proposant une visite à chaque curieux, et sur les départs, en appelant ceux qui ne sont pas venus depuis trois semaines. Le loyer est aussi une grosse branche, mais l’accueil n’y peut rien. Un bon arbre sert justement à montrer à chacun la sienne.
+
+!scene Hyacinthe accroche l’arbre à côté du four. Chacun cherche son nom. Mme Zens est sur « départs ». Ambroise est sur « invendus », deux fois. « Et Tendance ? » demande Nanette. On ajoute une feuille de salade tout en bas, sous les racines. Au crayon, pour qu’elle puisse la manger.
+
+!retenir Un arbre relie un grand résultat aux gestes de chacun. Il révèle les branches qui se compensent, comme des prix qui montent et des clients qui partent. Chaque personne doit pouvoir y trouver sa branche.
+
+# Les cohortes, ou qui revient vraiment | 1
+
+La « Carte Nœud » offre un bretzel après neuf achetés. Odon compte les cartes : plus de mille trois cents en onze mois. « Un succès ! » Hyacinthe compte autre chose : combien servent encore. Le succès a soudain besoin de s’asseoir.
+
+## Une promotion, c’est une génération
+
+Une **cohorte** est un groupe de personnes qui ont commencé au même moment. Les cartes ouvertes en janvier forment une cohorte. Celles de mars en forment une autre. On suit chaque groupe séparément, comme une classe d’école, année après année.
+
+\`\`\`python
+import pandas as pd
+
+cartes = pd.read_csv("cartes.csv", sep=";")
+print(cartes.head(4).to_string(index=False))
+g = cartes.pivot_table(index="mois_inscription", columns="mois_achat",
+                       values="carte", aggfunc="nunique")
+print("cartes ouvertes :", cartes["carte"].nunique())
+print("actives en novembre :", int(g["2026-11"].sum()))
+\`\`\`
+
+\`\`\`resultat
+ carte mois_inscription mois_achat  achats
+  1001          2026-01    2026-01       3
+  1001          2026-01    2026-02       4
+  1002          2026-01    2026-01      16
+  1002          2026-01    2026-02       2
+cartes ouvertes : 1353
+actives en novembre : 567
+\`\`\`
+
+Moins de la moitié des cartes ont servi en novembre. Et beaucoup sont récentes. Il faut donc regarder l’âge de chaque carte.
+
+## Le triangle des fidèles
+
+On compte les mois **depuis l’inscription**, et non le mois du calendrier.
+
+\`\`\`python
+import matplotlib.pyplot as plt
+import numpy as np
+
+m = lambda s: s.str[5:].astype(int)
+cartes["age"] = m(cartes["mois_achat"]) - m(cartes["mois_inscription"])
+n = cartes.pivot_table(index="mois_inscription", columns="age", values="carte", aggfunc="nunique")
+garde = 100 * n.div(n[0], axis=0)
+fig, ax = plt.subplots(figsize=(6.4, 4.2))
+ax.imshow(garde, cmap="Blues", vmin=0, vmax=110, aspect="auto")
+for i in range(garde.shape[0]):
+    for k in range(garde.shape[1]):
+        v = garde.iloc[i, k]
+        if not np.isnan(v):
+            ax.text(k, i, f"{v:.0f}", ha="center", va="center", fontsize=9, color="white" if v > 62 else "black")
+ax.set_yticks(range(11), ["janv.", "févr.", "mars", "avril", "mai", "juin", "juil.", "août", "sept.", "oct.", "nov."])
+ax.set_xticks(range(11))
+ax.set_xlabel("Mois depuis l'inscription")
+ax.set_title("La génération de mars s'en va plus vite que les autres", loc="left")
+ax.spines[:].set_visible(False)
+ax.tick_params(length=0)
+plt.show()
+\`\`\`
+
+\`\`\`figure
+ia8/triangle
+Part des cartes encore utilisées, en %. Chaque ligne est une génération, lue de gauche à droite.
+\`\`\`
+
+On lit une ligne vers la droite : comment une génération vieillit. On lit une colonne vers le bas : si les générations récentes sont meilleures que les anciennes. Et l’on repère tout de suite la ligne de mars, plus pâle.
+
+Que s’est-il passé en mars ? Le Bretzelsonndeg. On offrait un bretzel géant à chaque nouvelle carte. Deux fois plus d’inscriptions que d’habitude. Mais ces gens voulaient un bretzel, pas une relation.
+
+## Comparer deux générations
+
+\`\`\`python
+for mois in ["2026-02", "2026-03", "2026-04"]:
+    print(mois, " cartes :", int(n.loc[mois, 0]), " encore là après 3 mois :",
+          round(garde.loc[mois, 3]), "%")
+\`\`\`
+
+\`\`\`resultat
+2026-02  cartes : 105  encore là après 3 mois : 50 %
+2026-03  cartes : 201  encore là après 3 mois : 28 %
+2026-04  cartes : 97  encore là après 3 mois : 56 %
+\`\`\`
+
+En mars, on a ouvert deux fois plus de cartes qu’en février. Après trois mois, il en reste à peu près autant. Le cadeau a coûté cher, pour le même nombre de fidèles. Septembre, avec une simple affiche à la rentrée, a fait bien mieux.
+
+!attention Sans cohortes, on verrait seulement « nombre de cartes actives », qui monte chaque mois grâce aux nouveaux. Un seau percé a l’air plein tant que le robinet coule.
+
+## Où cela sert
+
+| Métier | Cohorte | On suit |
+| Abonnement | Mois d’inscription | La part encore abonnée |
+| Formation | Session de départ | La part qui finit le parcours |
+| Recrutement | Année d’embauche | La part encore présente |
+| Prêts | Trimestre d’octroi | La part remboursée à temps |
+
+= Cohorte : Groupe de personnes ayant commencé au même moment, que l’on suit dans la durée.
+= Rétention : Part d’un groupe encore présente ou active après un certain temps.
+= Attrition : Part d’un groupe qui part pendant une période, le contraire de la rétention.
+
+? Dans un tableau de cohortes, que montre une colonne lue de haut en bas ?
++ Si les nouvelles générations restent plus ou moins que les anciennes, au même âge
+~ Le total des ventes
+~ La vie d’une seule génération
+~ Le classement des kiosques
+> Une colonne correspond à un âge fixe. En descendant, on passe des anciennes aux récentes.
+
+?! Une plateforme de cours compte 5 000 inscrits. Le directeur est ravi : « 1 000 de plus en un an ! » Quelles trois questions poseriez-vous, et quel tableau demanderiez-vous ?
+> Combien d’inscrits ont ouvert un cours ces trente derniers jours ? Que devient une génération après un, trois et six mois ? Les générations venues par la publicité restent-elles autant que celles venues par le bouche à oreille ?
+> On demande un tableau de cohortes : une ligne par mois d’inscription, une colonne par mois d’âge, la part encore active dans chaque case. Et une seconde version, séparée par canal d’arrivée. Le nombre total d’inscrits ne peut que monter : il ne dit rien de la vie du site.
+
+!scene Odon retire l’affiche « Un bretzel géant offert ». Ambroise demande s’il peut avoir les bretzels géants prévus pour l’an prochain. « Tu as une carte ? » demande Odon. Ambroise en sort trois. Toutes ouvertes en mars. Aucune n’a jamais servi.
+
+!retenir Un nombre total de clients cache ceux qui partent. On suit chaque génération depuis son départ. Une ligne raconte la vie d’un groupe, une colonne compare les groupes au même âge. Attirer beaucoup de gens et les garder sont deux métiers.
+
+# L’indicateur qui rend fou | 1
+
+En juin, Nanette a créé une prime : 150 euros par mois au kiosque qui jette le moins. En juillet, Ettelbruck est passé de 9 % à 3 % d’invendus. Evrard a reçu la prime en juillet, en août, en septembre. Il s’est acheté un vélo. Hyacinthe, lui, a trouvé une colonne que personne ne regardait. Elle s’appelle « rupture ».
+
+## Comment ne plus rien jeter
+
+C’est très simple. On cuit moins. À 15 h, la vitrine est vide. À 17 h, quand les trains du soir arrivent, il n’y a plus rien à vendre. Donc plus rien à jeter. L’indicateur est parfait. Le client a faim.
+
+\`\`\`python
+import pandas as pd
+
+ventes = pd.read_csv("ventes.csv", sep=";", parse_dates=["date"])
+caisse = pd.read_csv("caisse.csv", sep=";", parse_dates=["date"])
+v = ventes[(ventes["kiosque"] == "Ettelbruck") & (ventes["date"] >= "2026-01-01")]
+c = caisse[(caisse["kiosque"] == "Ettelbruck") & (caisse["date"] >= "2026-01-01")]
+mois = v.groupby(v["date"].dt.month)[["vendus", "invendus"]].sum()
+t = pd.DataFrame({
+    "invendus %": (100 * mois["invendus"] / (mois["vendus"] + mois["invendus"])).round(1),
+    "jours en rupture %": (100 * c.groupby(c["date"].dt.month)["rupture"].mean()).round(0),
+    "vendus par jour": (mois["vendus"] / c.groupby(c["date"].dt.month).size()).round(0),
+})
+print(t.loc[3:11].astype({"jours en rupture %": int, "vendus par jour": int}).rename_axis("mois"))
+\`\`\`
+
+\`\`\`resultat
+      invendus %  jours en rupture %  vendus par jour
+mois
+3            8.5                   6              324
+4            9.1                   7              292
+5            8.9                   6              270
+6            3.0                  60              229
+7            3.0                  58              188
+8            2.9                  61              179
+9            2.9                  57              243
+10           2.9                  61              248
+11           2.9                  67              253
+\`\`\`
+
+Tout bascule en juin. Les invendus s’effondrent. Les jours de rupture passent de presque rien à plus de la moitié. Et les ventes ne reviennent jamais à leur niveau du printemps, même à la rentrée.
+
+## Combien a coûté la prime ?
+
+Comparons avec Esch, qui n’a pas changé ses habitudes, pour enlever l’effet des saisons.
+
+\`\`\`python
+q = ventes[ventes["kiosque"].isin(["Ettelbruck", "Esch"])]
+q = q[(q["date"].dt.month >= 9) & (q["date"].dt.month <= 11)]
+r = q.groupby(["kiosque", q["date"].dt.year])["vendus"].sum().unstack()
+evolution = r[2026] / r[2025]
+attendu = r.loc["Ettelbruck", 2025] * evolution["Esch"]
+manque = attendu - r.loc["Ettelbruck", 2026]
+print("évolution à Esch       :", round(100 * (evolution["Esch"] - 1), 1), "%")
+print("évolution à Ettelbruck :", round(100 * (evolution["Ettelbruck"] - 1), 1), "%")
+print("bretzels non vendus    :", round(manque), "en trois mois")
+print("recettes perdues       :", round(manque * 2.99), "euros")
+\`\`\`
+
+\`\`\`resultat
+évolution à Esch       : 6.3 %
+évolution à Ettelbruck : -10.2 %
+bretzels non vendus    : 4127 en trois mois
+recettes perdues       : 12338 euros
+\`\`\`
+
+On a donné 450 euros de prime en trois mois pour perdre plus de dix mille euros de recettes. Evrard n’a pas triché. Il a fait **exactement** ce qu’on lui demandait. C’est le côté effrayant de l’affaire.
+
+## La loi de Goodhart
+
+L’économiste Charles Goodhart a formulé l’idée en 1975, à propos de la monnaie. On la résume ainsi : **quand une mesure devient un but, elle cesse d’être une bonne mesure.**
+
+| On récompense | Les gens apprennent à… | Le contrepoids |
+| Peu d’invendus | Cuire trop peu | Les ruptures avant 18 h |
+| Des appels courts | Raccrocher vite | Les rappels sous sept jours |
+| Beaucoup de contrats | Signer n’importe qui | Les annulations à trois mois |
+| Zéro accident déclaré | Ne plus déclarer | Les presque-accidents signalés |
+| Des dossiers fermés | Fermer trop tôt | Les dossiers rouverts |
+
+Le **contrepoids** est un second indicateur, choisi pour monter quand on triche sur le premier. On les affiche toujours ensemble, à la même taille.
+
+## Réparer une prime
+
+1. **Reconnaître l’erreur.** Elle vient de la règle, pas d’Evrard.
+2. **Coupler.** Prime seulement si les invendus **et** les ruptures sont sous leur limite.
+3. **Récompenser l’équipe**, pas un kiosque contre un autre.
+4. **Fixer une date de fin.** Une prime se rediscute tous les six mois.
+5. **Écouter.** Demander à ceux qui font le travail : « Comment pourrait-on tricher ? » Ils savent. Ils savent toujours.
+
+!luxembourg Une prime versée régulièrement peut devenir un droit pour le salarié. Avant d’en créer une, on écrit ses conditions, sa durée et son caractère révisable. Un avis juridique coûte moins cher qu’une surprise.
+
+= Loi de Goodhart : Idée selon laquelle une mesure perd sa valeur quand elle devient un but.
+= Contrepoids : Indicateur affiché avec un autre pour révéler ses effets indésirables.
+= Rupture de stock : Moment où il n’y a plus rien à vendre alors que des clients en demandent.
+
+? Un centre d’appels récompense les conversations de moins de trois minutes. Quel contrepoids choisir ?
++ Le nombre de clients qui rappellent pour le même problème
+~ Le nombre d’appels par jour
+~ La durée moyenne des pauses
+~ Le volume sonore de la salle
+> Si l’on raccroche trop vite, le client rappelle. Le contrepoids monte exactement quand la mesure est faussée.
+
+?! Une bibliothèque veut « augmenter le nombre de livres empruntés ». Imaginez trois façons de faire monter ce chiffre sans que personne ne lise davantage. Puis réécrivez l’objectif.
+> Première façon : réduire la durée des prêts à trois jours, pour que les gens réempruntent. Deuxième façon : compter chaque tome d’une série séparément. Troisième façon : le personnel emprunte tout le rayon le 31 décembre.
+> Objectif réécrit : « Passer de 1 200 à 1 500 lecteurs différents par trimestre avant décembre, avec un contrepoids : la part des lecteurs revenus au moins deux fois ne baisse pas. » On mesure des personnes qui viennent, et qui reviennent.
+
+!scene Nanette appelle Evrard. Elle s’attend à une dispute. « Je vous l’avais écrit en juillet », dit-il. Il retrouve le message : « Prime reçue, merci, mais les gens râlent à 17 h. » Personne n’avait répondu. Il garde le vélo. On garde Evrard. On change la règle.
+
+!retenir Les gens font ce que l’on compte. Chaque indicateur récompensé reçoit un contrepoids, affiché à la même taille. Et avant de lancer une prime, on demande à l’équipe comment on pourrait la gagner sans rien améliorer.
+
+# Combien en faut-il ? | 1
+
+La nouvelle liste de Hyacinthe compte trente et un indicateurs. Tous sont utiles. Tous ont une fiche. Nanette la lit en entier, ce qui prend un café, puis un deuxième. « Et maintenant, dit-elle, garde-moi les cinq que tu emporterais si la maison brûlait. » Hyacinthe regarde le four. Il n’aime pas cette image.
+
+## Le problème n’est pas la place
+
+On peut toujours acheter un écran plus grand. L’attention, elle, ne s’achète pas. Nous gardons à l’esprit environ quatre choses à la fois. Au-delà, on ne lit plus, on survole. Et quand on survole trente et un nombres, on remarque surtout celui qui est écrit en rouge, même s’il ne compte pas.
+
+| Nombre de chiffres | Ce que fait le lecteur |
+| 1 | Il réagit à ce chiffre, et oublie le reste du métier |
+| 4 à 7 | Il compare, il relie, il décide |
+| 15 | Il cherche le sien |
+| 31 | Il vérifie seulement que la page existe |
+
+## Trois étages, trois lecteurs
+
+La solution n’est pas de tout jeter. C’est de ranger par étage.
+
+%pyramide Chacun son étage : Nanette, cinq chiffres le lundi > Chaque responsable, cinq à huit chiffres sur son métier > L’analyste, tout le détail quand il enquête
+
+Chaque étage explique celui du dessus. Si l’attente de Luxembourg passe au rouge chez Nanette, Sylvestre a le détail heure par heure. Et si le détail ne suffit pas, Hyacinthe ouvre les fichiers.
+
+## Choisir par élimination
+
+On passe chaque candidat dans quatre portes. S’il en rate une, il descend d’un étage.
+
+1. **Décision.** Ferons-nous quelque chose de différent ?
+2. **Rythme.** Bouge-t-il assez vite pour être regardé à cette fréquence ? Un chiffre annuel n’a rien à faire dans la réunion du lundi.
+3. **Influence.** Pouvons-nous agir dessus ? La météo, non.
+4. **Doublon.** Un autre chiffre dit-il déjà la même chose ?
+
+La quatrième porte se vérifie par le calcul.
+
+\`\`\`python
+import pandas as pd
+
+ventes = pd.read_csv("ventes.csv", sep=";", parse_dates=["date"])
+caisse = pd.read_csv("caisse.csv", sep=";", parse_dates=["date"])
+ventes["recettes"] = ventes["prix"] * ventes["vendus"]
+j = ventes.groupby(["date", "kiosque"])[["vendus", "invendus", "recettes"]].sum().reset_index()
+j = j.merge(caisse, on=["date", "kiosque"])
+j = j[(j["kiosque"] == "Esch") & (j["date"] >= "2026-04-01")]
+j["perte"] = j["invendus"] / (j["vendus"] + j["invendus"])
+print(j[["vendus", "recettes", "clients", "attente", "perte"]].corr().round(2))
+\`\`\`
+
+\`\`\`resultat
+          vendus  recettes  clients  attente  perte
+vendus      1.00      1.00     1.00     0.43  -0.08
+recettes    1.00      1.00     1.00     0.43  -0.08
+clients     1.00      1.00     1.00     0.43  -0.08
+attente     0.43      0.43     0.43     1.00  -0.03
+perte      -0.08     -0.08    -0.08    -0.03   1.00
+\`\`\`
+
+Un nombre proche de 1 veut dire : ces deux colonnes bougent ensemble. Bretzels vendus, recettes et clients racontent donc la même histoire, jour après jour. Un seul des trois suffit sur l’écran du lundi. L’attente et la part des invendus, elles, apportent du neuf.
+
+!attention Deux chiffres jumeaux aujourd’hui peuvent se séparer demain. À Luxembourg, les clients et les recettes se sont quittés en novembre, à cause des prix. On retire le doublon de l’écran, mais on garde le calcul, avec une alerte s’ils divergent.
+
+## Les cinq de Nanette
+
+| Famille | Indicateur | Contrepoids |
+| Volume | Clients servis, sur un an | Attente |
+| Valeur | Panier moyen | Clients servis |
+| Qualité | Attente du matin à Luxembourg | Clients qui abandonnent |
+| Coût | Part des invendus | Jours en rupture |
+| Équipe | Heures supplémentaires | Départs |
+
+On avait dit cinq. Avec les contrepoids, cela fait huit ou neuf nombres. C’est la bonne taille : cinq **sujets**, chacun avec son garde-fou écrit plus petit, juste en dessous.
+
+## La règle de l’entrée et de la sortie
+
+Un indicateur entre, un autre sort. Écrite sur la porte, cette règle vaut tous les logiciels. Et deux fois par an, on refait passer tout le monde par les quatre portes. Celui qui n’a servi à aucune décision en six mois descend d’un étage, sans cérémonie.
+
+= Surcharge d’information : Situation où trop d’éléments à lire empêchent de voir ce qui compte.
+= Doublon d’indicateur : Indicateur qui apporte presque la même information qu’un autre.
+
+? Quel indicateur retirer en premier de l’écran du lundi ?
++ Celui qui bouge exactement comme un autre déjà affiché
+~ Celui qui est en rouge
+~ Celui qui fait débat
+~ Celui qui a la fiche la plus longue
+> Un doublon prend de la place sans rien ajouter. Celui qui est rouge ou qui fait débat est peut-être le plus utile de tous.
+
+?! Une petite école de langues suit douze indicateurs : élèves inscrits, élèves présents, heures données, recettes, dépenses, note moyenne aux tests, satisfaction, retards de paiement, taux de remplissage des salles, réinscriptions, visites du site, nombre d’affiches collées. Gardez-en cinq pour la directrice, et justifiez.
+> Taux de réinscription : il dit la qualité et annonce les recettes futures. Taux de remplissage : il décide d’ouvrir ou de fermer un cours. Présence : elle baisse avant les départs, c’est un indicateur avancé. Retards de paiement : on peut agir dès demain. Résultat aux tests : il garde la promesse de l’école.
+> Recettes et dépenses vont chez le comptable, une fois par mois. La satisfaction devient un contrepoids. Les visites du site descendent chez la personne qui s’occupe de la publicité. Le nombre d’affiches collées mesure surtout la quantité de colle.
+
+!scene Hyacinthe revient avec cinq sujets sur une feuille. « Et les vingt-six autres ? » demande Odon, un peu triste. « Ils ne sont pas morts, répond Hyacinthe. Ils ont déménagé à l’étage du dessous. » Odon demande l’adresse. Il ira les voir le dimanche.
+
+!retenir L’attention est la ressource rare. On garde cinq sujets environ par lecteur, chacun avec son contrepoids, et l’on range le reste par étage. Un indicateur entre, un autre sort.
+
+# Qui possède le chiffre ? | 1
+
+L’attente de Luxembourg est en rouge depuis trois mois. Tout le monde l’a vue. Nanette pensait que Sylvestre s’en occupait. Sylvestre pensait que Nanette le savait. Odon pensait que c’était un défaut d’affichage. Un chiffre que tout le monde regarde et que personne ne possède s’appelle une décoration.
+
+## Trois rôles, trois noms
+
+| Rôle | Il répond de… | Pour l’attente |
+| Propriétaire | Ce que l’on fait quand ça bouge | Sylvestre |
+| Fabricant | L’exactitude et la mise à jour | Hyacinthe |
+| Lecteur | L’usage : pourquoi l’on regarde | Nanette |
+
+Le propriétaire n’est pas celui que l’on gronde. C’est celui qui a **le droit d’agir** : changer un horaire, commander une machine, appeler quelqu’un. Donner un chiffre à quelqu’un sans lui donner le droit d’agir, c’est lui offrir une alarme sans porte de sortie.
+
+!retenir Un propriétaire a un nom, pas un service. « Le marketing » ne se réveille pas la nuit. Fatima, si.
+
+## Du rouge à l’action
+
+Que se passe-t-il quand un seuil est franchi ? Si la réponse s’écrit après coup, elle dépend de l’humeur. Mieux vaut la décider à froid.
+
+\`\`\`processus
+titre Quand l'attente dépasse 240 secondes
+couloir Tableau de bord
+debut d 1 Seuil dépassé
+service a 2 Envoyer un message
+couloir Sylvestre
+tache b 2 Chercher la cause
+ou c 3 Cause locale ?
+tache e 4 Corriger au kiosque
+fin g 5 Noter la cause
+couloir Nanette
+tache f 4 Décider d'une dépense
+fin h 5 Noter la cause
+d > a
+a > b
+b > c
+c > e : oui
+c > f : non
+e > g
+f > h
+\`\`\`
+
+La case la plus oubliée est la dernière. On **note** la cause, avec la date. Dans six mois, quand quelqu’un demandera pourquoi la courbe a un trou en septembre, la réponse existera encore.
+
+## Le journal des événements
+
+Hyacinthe ouvre un cahier. Une ligne par événement, avec une date.
+
+| Date | Kiosque | Événement |
+| 1er avril 2026 | Tous | Hausse des prix |
+| 1er juin 2026 | Ettelbruck | Début de la prime « zéro invendu » |
+| 1er septembre 2026 | Luxembourg | Nouveau terminal de paiement, plus lent |
+| 3 novembre 2026 | Atelier | Arrivée de Hyacinthe, une chaise de plus |
+
+Ce cahier coûte deux minutes par semaine. C’est probablement la donnée la plus précieuse de la maison. Aucun logiciel ne la fabrique. Un graphique sait dire « ça a changé le 1er septembre ». Seul un humain sait dire « ah oui, le terminal ».
+
+## Quand deux services se battent
+
+Le service des ventes dit que les clients partent à cause de l’attente. L’atelier dit que c’est la faute des prix. Chacun a son chiffre, son graphique et son air blessé. Trois règles calment la dispute.
+
+- **Une seule source.** Les deux partent du même fichier, avec la même fiche.
+- **Une seule question à la fois.** « Quand les clients ont-ils commencé à baisser ? » se vérifie. « À qui la faute ? » se crie.
+- **Un test possible.** Si c’est l’attente, une deuxième caisse doit ramener du monde. Essayons pendant quatre semaines.
+
+= Propriétaire d’un indicateur : Personne nommée qui a le pouvoir et le devoir d’agir quand le chiffre bouge.
+= Journal des événements : Liste datée des changements qui peuvent expliquer une variation.
+
+? Qui doit être propriétaire du taux de retour des colis ?
++ La personne qui peut changer l’emballage, la fiche produit ou le transporteur
+~ La personne qui a dessiné le graphique
+~ Tout le monde
+~ Le plus jeune de l’équipe
+> Sans pouvoir d’agir, on ne possède rien. Et « tout le monde » veut dire personne.
+
+?! Écrivez la règle d’action pour l’indicateur « part des invendus à Belval », avec ses deux seuils, le propriétaire, le délai et ce que l’on note.
+> Propriétaire : la responsable du kiosque de Belval, avec le droit de modifier la commande du lendemain. Entre 9 et 12 % pendant deux semaines : elle baisse la commande des deux sortes les plus jetées, et le note. Au-delà de 12 % pendant deux semaines : elle appelle Ambroise le mardi avant 10 h, et ils refont ensemble le plan de cuisson.
+> On note toujours les jours en rupture à côté, sinon on fabrique un deuxième Evrard. Cause, date et décision vont dans le journal des événements. Si rien n’a changé après un mois, la question monte chez Nanette : le kiosque est-il au bon endroit ?
+
+!scene On découvre enfin pourquoi la file s’allonge depuis septembre. Le nouveau terminal de paiement met neuf secondes à dire « Accepté ». Neuf secondes, six cents fois par jour. Sylvestre le savait. Il croyait que c’était normal, « comme les ordinateurs ». Nanette appelle la banque. Elle reste en attente quatorze minutes.
+
+!retenir Un indicateur a un propriétaire nommé, qui a le droit d’agir. On écrit à froid ce que l’on fera au seuil. On tient un journal des événements, deux minutes par semaine : c’est lui qui explique les courbes.
+
+# Un chiffre faux coûte cher | 1
+
+Un mardi, le tableau annonce 8 640 bretzels vendus à Esch. Un record ! Ambroise lance trois fournées de plus pour le mercredi. Le mercredi, on en vend 500. La veille, quelqu’un avait tapé un zéro de trop. Ce soir-là, toute la rue a mangé des bretzels. Tendance aussi, exceptionnellement.
+
+## Le prix d’une erreur
+
+Le fichier faux coûte une seconde à corriger **au moment de la saisie**. Une heure le lendemain. Une journée au bout d’un mois, quand il est déjà dans trois rapports. Et parfois un client, un contrat ou une réputation. Plus on attend, plus c’est cher.
+
+Le pire n’est pas l’erreur. C’est la suite. Quand un tableau de bord s’est trompé deux fois, les gens recommencent à faire leurs calculs à la main. Ils ne le disent pas. L’écran reste allumé, et ne sert plus.
+
+## Six façons d’être faux
+
+| Défaut | Exemple | Contrôle simple |
+| Absent | Wasserbillig n’a rien envoyé | Compter les lignes attendues |
+| Double | Le fichier d’hier chargé deux fois | Une seule ligne par clé |
+| Impossible | −12 bretzels vendus | Des bornes |
+| Étrange | 8 640 au lieu de 864 | Comparer aux jours semblables |
+| Périmé | Les données d’il y a trois jours | Vérifier la dernière date |
+| Mal nommé | « Etelbruck » et « Ettelbruck » | Une liste fermée de noms |
+
+## Un gardien de vingt lignes
+
+Fabriquons un fichier abîmé, puis envoyons le gardien.
+
+\`\`\`python
+import pandas as pd
+
+ventes = pd.read_csv("ventes.csv", sep=";", parse_dates=["date"])
+jour = ventes[ventes["date"] == "2026-12-15"].copy()
+jour.loc[jour.index[6], "vendus"] *= 10
+jour.loc[jour.index[11], "kiosque"] = "Betembourg"
+jour.loc[jour.index[20], "invendus"] = -4
+jour = pd.concat([jour.iloc[:-5], jour.iloc[[3]]])
+
+KIOSQUES = set(pd.read_csv("kiosques.csv", sep=";")["kiosque"])
+avant = ventes[ventes["date"].isin(pd.to_datetime(["2026-12-08", "2026-12-01", "2026-11-24"]))]
+habituel = avant.groupby(["kiosque", "produit"])["vendus"].mean()
+
+def gardien(j):
+    alertes = []
+    if len(j) != 30:
+        alertes.append(f"{len(j)} lignes au lieu de 30")
+    for k in sorted(set(j["kiosque"]) - KIOSQUES):
+        alertes.append(f"kiosque inconnu : {k}")
+    for k in sorted(KIOSQUES - set(j["kiosque"])):
+        alertes.append(f"kiosque muet : {k}")
+    if j.duplicated(["kiosque", "produit"]).any():
+        alertes.append("lignes en double")
+    if (j[["vendus", "invendus"]] < 0).any(axis=None):
+        alertes.append("nombre négatif")
+    for _, l in j.iterrows():
+        h = habituel.get((l["kiosque"], l["produit"]))
+        if h and l["vendus"] > 3 * h:
+            alertes.append(f"{l['kiosque']}, {l['produit']} : {l['vendus']}, d'habitude {h:.0f}")
+    return alertes
+
+for a in gardien(jour):
+    print("ALERTE", a)
+\`\`\`
+
+\`\`\`resultat
+ALERTE 26 lignes au lieu de 30
+ALERTE kiosque inconnu : Betembourg
+ALERTE kiosque muet : Wasserbillig
+ALERTE lignes en double
+ALERTE nombre négatif
+ALERTE Esch, Beurre : 1160, d'habitude 115
+\`\`\`
+
+Cinq défauts glissés, six alertes. Le gardien ne répare rien. Il dit seulement : « Je ne laisse pas passer sans vous prévenir. » C’est tout ce qu’on lui demande.
+
+## Bloquer ou prévenir ?
+
+| Gravité | Que faire | Exemple |
+| Grave | Ne pas publier, garder l’ancien chiffre et le dire | Fichier vide, doublons |
+| Moyenne | Publier avec un message en haut | Un kiosque manque |
+| Légère | Noter dans le journal | Une vente un peu forte |
+
+!attention Un gardien trop nerveux finit ignoré. Si dix alertes sortent chaque matin et que neuf sont fausses, plus personne ne lit la dixième. On règle les bornes avec le passé : combien d’alertes aurait-on eues l’an dernier ?
+
+## Corriger à la source
+
+Corriger le tableau de bord à la main est tentant. C’est rapide, et c’est un piège : demain, la même erreur revient. On remonte. Qui a saisi ? Sur quel écran ? Pourquoi le zéro de trop était-il possible ? Souvent, il suffit d’un message dans la caisse : « 8 640 ? Vous êtes sûr ? »
+
+= Qualité des données : Degré auquel des données sont complètes, exactes, à jour et utilisables pour leur usage.
+= Contrôle automatique : Règle vérifiée par un programme avant que les chiffres soient publiés.
+
+? Le fichier d’un kiosque n’est pas arrivé. Que doit montrer le tableau de bord ?
++ Le total des cinq autres, avec un message clair : « Wasserbillig manque »
+~ Le total des cinq autres, sans commentaire
+~ Zéro pour ce kiosque
+~ Le chiffre d’hier, discrètement
+> Le lecteur peut travailler avec un chiffre incomplet, s’il le sait. Un zéro ferait croire à une catastrophe. Le silence, à une baisse.
+
+?! Écrivez quatre contrôles pour un fichier d’heures travaillées : personne, date, heure d’arrivée, heure de départ, pause. Donnez la gravité de chacun.
+> L’heure de départ est après l’heure d’arrivée : grave, on ne calcule pas la ligne, sauf équipe de nuit déclarée. Une seule ligne par personne et par jour, ou des plages qui ne se chevauchent pas : grave. La journée ne dépasse pas dix heures de travail : moyenne, on publie et l’on prévient, car c’est peut-être vrai, et c’est alors un problème de droit du travail. Une pause absente au-delà de six heures : moyenne, pour la même raison.
+> Remarquez que les deux derniers contrôles ne cherchent pas des erreurs de saisie. Ils cherchent des situations réelles à corriger. Un bon contrôle fait parfois les deux.
+
+!scene Le vendeur d’Esch apporte des excuses et un gâteau. « C’est le zéro, il était collé. » Il montre la touche. Il y a du sucre dessus. Hyacinthe ajoute une septième ligne à son tableau : « Défaut collant. Contrôle simple : une éponge. »
+
+!retenir Une erreur coûte peu à la saisie, beaucoup dans un rapport, et énormément en confiance. Un petit programme vérifie le nombre de lignes, les noms, les doublons, les bornes et la fraîcheur avant publication. Et l’on corrige à la source.
+
+# Petits nombres, grand hasard | 1
+
+Le classement des kiosques par réclamations arrive. Wasserbillig est dernier : 4 plaintes pour 1 000 clients en juin. Puis il est premier en juillet : zéro. Puis dernier en août. Mme Zens prépare une formation, puis une médaille, puis de nouveau une formation. Le vendeur de Wasserbillig, lui, n’a rien changé. Il voudrait seulement savoir quel visage prendre.
+
+## Pile ou face, version boulangerie
+
+Quand on compte peu de cas, le hasard fait de grands gestes. Lancez dix fois une pièce : sept fois pile n’étonne personne. Lancez-la mille fois : sept cents piles, et l’on appelle la police.
+
+\`\`\`python
+import random
+
+random.seed(12)
+print("clients   plus petit taux   plus grand taux")
+for clients in [50, 500, 5000]:
+    taux = []
+    for essai in range(200):
+        plaintes = sum(random.random() < 0.02 for _ in range(clients))
+        taux.append(100 * plaintes / clients)
+    print(f"{clients:7} {min(taux):13.1f} % {max(taux):15.1f} %")
+\`\`\`
+
+\`\`\`resultat
+clients   plus petit taux   plus grand taux
+     50           0.0 %             8.0 %
+    500           0.6 %             3.6 %
+   5000           1.4 %             2.5 %
+\`\`\`
+
+Dans cette expérience, le **vrai** taux est toujours de 2 %. Personne n’est meilleur, personne n’est pire. Pourtant, avec 50 clients, on observe de 0 % à 8 %. Avec 5 000, on reste tout près de 2 %. La taille du groupe décide de l’agitation.
+
+## Qui est en haut et en bas d’un classement ?
+
+Toujours les petits. Les communes avec le plus fort et le plus faible taux d’une maladie rare sont presque toujours de petites communes. Les écoles les mieux et les moins bien notées sont souvent petites. Ce n’est ni leur vertu, ni leur faute. C’est leur taille.
+
+Le bon dessin s’appelle un **graphique en entonnoir**. On place chaque groupe selon sa taille. On trace la zone où le hasard seul peut l’envoyer.
+
+\`\`\`python
+import matplotlib.pyplot as plt
+import numpy as np
+
+g = np.random.default_rng(5)
+tailles = np.concatenate([g.integers(60, 900, 34), g.integers(900, 4000, 14)])
+taux = g.binomial(tailles, 0.02) / tailles * 100
+tailles, taux = np.append(tailles, 2600), np.append(taux, 4.1)
+x = np.linspace(50, 4000, 200)
+marge = 3 * np.sqrt(0.02 * 0.98 / x) * 100
+fig, ax = plt.subplots()
+ax.fill_between(x, np.maximum(0, 2 - marge), 2 + marge, color="#e3f1fa")
+ax.axhline(2, color="#8a8f98", linewidth=1)
+ax.scatter(tailles[:-1], taux[:-1], color="#0b6fae", s=22)
+ax.scatter(tailles[-1:], taux[-1:], color="#e8141c", s=46)
+ax.text(2680, 4.25, "celui-ci mérite\\nun coup de fil", color="#b30d13")
+ax.text(520, 7.2, "à gauche, le hasard\\nsuffit à tout expliquer", color="#5b616b")
+ax.set_ylim(0, 9)
+ax.set_title("Un seul magasin sort vraiment de l'entonnoir", loc="left")
+ax.set_xlabel("Nombre de clients dans le mois")
+ax.set_ylabel("Plaintes (%)")
+plt.show()
+\`\`\`
+
+\`\`\`figure
+ia8/entonnoir
+Données simulées : 48 magasins identiques, plus un qui a un vrai problème.
+\`\`\`
+
+Le magasin rouge n’a pas le taux le plus élevé. Plusieurs petits font pire. Mais c’est le seul dont le hasard ne rend pas compte. Dans un classement ordinaire, on aurait dérangé cinq innocents avant de le trouver.
+
+## Trois réflexes
+
+1. **Afficher l’effectif.** « 4 plaintes sur 980 clients » calme mieux que « 0,4 % ».
+2. **Attendre d’en avoir assez.** Pour Wasserbillig, on regarde le trimestre, pas le mois.
+3. **Ne pas classer les petits groupes.** Ou les classer avec leur marge.
+
+| Cas observés | Marge approximative | Exemple |
+| 4 | De 1 à 10 | On ne sait presque rien |
+| 25 | De 16 à 37 | On devine |
+| 100 | De 81 à 122 | On commence à savoir |
+| 400 | De 362 à 441 | On sait |
+
+Une règle commode pour des événements rares : la marge vaut environ **deux fois la racine carrée** du nombre de cas. Pour 100 plaintes, à peu près 20 de plus ou de moins.
+
+!attention Le hasard explique aussi un miracle célèbre. On forme le vendeur au pire mois, et le mois suivant va mieux. La formation est-elle bonne ? Pas forcément. Après un mois exceptionnellement mauvais, le suivant est presque toujours plus ordinaire. On appelle cela le **retour vers la moyenne**.
+
+= Effectif : Nombre de cas sur lesquels un calcul est fait.
+= Graphique en entonnoir : Nuage de points placés selon la taille du groupe, avec la zone que le hasard peut expliquer.
+= Retour vers la moyenne : Tendance d’une valeur extrême à être suivie d’une valeur plus ordinaire.
+
+? Dans un classement de 300 communes par taux d’accidents, où trouve-t-on surtout les très petites communes ?
++ Tout en haut et tout en bas
+~ Seulement en haut
+~ Seulement en bas
+~ Au milieu
+> Un seul accident envoie une petite commune tout en haut. Zéro accident l’envoie tout en bas. Les grandes restent près du milieu.
+
+?! Une association annonce : « Notre programme marche. Les dix élèves les plus en difficulté en septembre ont gagné 3 points en janvier. » Que répondez-vous, et comment vérifier ?
+> Les dix plus mauvaises notes de septembre contiennent une part de malchance : un rhume, une mauvaise nuit. En janvier, une partie du hasard se corrige toute seule. Il faut donc s’attendre à une hausse, même sans programme.
+> Pour vérifier, on prend les vingt élèves les plus en difficulté. On en tire dix au sort pour le programme cette année, les dix autres l’auront plus tard. On compare les progrès des deux groupes. Si le premier gagne nettement plus que le second, le programme y est pour quelque chose.
+
+!scene Mme Zens range la médaille. « Et si je la donne à celui qui reste au milieu ? » propose-t-elle. Tout le monde trouve l’idée juste, et personne ne veut de la médaille. On la pose sur la carapace de Tendance, championne incontestée de la régularité.
+
+!retenir Moins on a de cas, plus le hasard s’agite. Les petits groupes occupent toujours le haut et le bas des classements. On montre l’effectif, on attend d’en avoir assez, et l’on se méfie des progrès qui suivent une catastrophe.
+
+# Faire le point : dix questions avant d’ajouter un chiffre | 1
+
+Fin du premier mois pour Hyacinthe. Le rapport de quarante-deux pages est redevenu une cale. Cinq sujets tiennent sur une feuille. Et déjà, trois personnes attendent devant son bureau avec « juste un petit chiffre à ajouter ». Il a préparé une affiche. Elle tient en dix questions, et elle a réduit la file de moitié.
+
+## L’affiche
+
+1. Quelle **décision** ce chiffre aide-t-il à prendre ?
+2. Qui le lit, et à quel **rythme** ?
+3. Que fera-t-on s’il **monte** ? Et s’il **baisse** ?
+4. Quel est le **calcul**, et que ne compte-t-on pas ?
+5. Pour cent **de quoi**, et sur combien de cas ?
+6. À quoi le **compare**-t-on, à périmètre et saison égaux ?
+7. Le total cache-t-il un **mélange** qui change ?
+8. Comment pourrait-on le faire monter **sans rien améliorer** ?
+9. Qui en est **propriétaire**, avec le droit d’agir ?
+10. Quel chiffre **retire**-t-on pour lui faire de la place ?
+
+La dixième fait généralement repartir les deux premiers de la file. Le troisième, lui, a une vraie réponse à chaque question. C’est celui qu’il fallait écouter.
+
+## Ce que ce module vous a donné
+
+| Situation | Outil |
+| On discute de définitions | La fiche d’indicateur |
+| Le chiffre arrive trop tard | Un indicateur avancé |
+| La moyenne rassure à tort | La médiane, le neuvième décile, la forme |
+| Le total contredit le terrain | Le calcul à mélange constant |
+| Les recettes bougent | Volume, prix, mélange |
+| On attire, mais on ne garde pas | Les cohortes |
+| La prime fait des dégâts | Un contrepoids |
+| Le classement change chaque mois | L’entonnoir, et de la patience |
+
+## Entraînement : lisez cette page d’un coup d’œil
+
+\`\`\`bord
+titre Bretzels de Nanette, novembre 2026
+carte Clients servis | 40 919 | +9 % sur un an | bien | 28041 40954 42575 40919
+carte Panier moyen | 4,29 € | +7 % après la hausse d'avril | bien
+carte Attente à Luxembourg | 291 s | limite : 240 s | mal | 169 286 291 291
+carte Part des invendus | 8,1 % | 8,3 % il y a un an | bien
+carte Ruptures à Ettelbruck | 67 % des jours | 7 % au printemps | mal | 6 60 58 61 57 61 67
+note Deux kiosques ouverts depuis moins de quinze mois. Données au 30 novembre.
+\`\`\`
+
+Avant de lire la suite, dites à voix haute les deux sujets de la réunion.
+
+L’attente à Luxembourg, et les ruptures à Ettelbruck. Tout le reste va bien et peut attendre. Si vous avez trouvé en moins de dix secondes, le tableau est bon. Et vous aussi.
+
+## Mini-problème
+
+Le kiosque de Belval affiche en novembre : 14,6 % d’invendus, 150 clients par jour, 8 plaintes. Celui d’Esch : 7,7 %, 272 clients par jour, 12 plaintes. Le gérant d’Esch dit : « Belval devrait venir apprendre chez nous. »
+
+| Question | Belval | Esch |
+| Plaintes pour 1 000 clients | 8 ÷ 4 500 = 1,8 | 12 ÷ 8 160 = 1,5 |
+| Marge sur les plaintes | De 2 à 14 environ | De 5 à 19 environ |
+| Âge du kiosque | 14 mois | 74 mois |
+
+Pour les plaintes, l’écart ne veut rien dire : les marges se recouvrent largement. Pour les invendus, l’écart est réel, mais un kiosque neuf jette toujours plus. La bonne comparaison serait Belval à 14 mois contre Esch à 14 mois. Si l’on n’a pas gardé les chiffres de 2021, on le regrette, et on les garde désormais.
+
+? Parmi ces phrases de réunion, laquelle est la plus solide ?
++ « À périmètre égal, nous servons 2 % de clients en moins qu’en novembre 2025, soit 700 de moins »
+~ « Nous avons une croissance à deux chiffres »
+~ « Nos clients sont ravis à 94 % »
+~ « La tendance est très positive »
+> Elle dit le périmètre, la période, la comparaison et le nombre. Les autres ont surtout du souffle.
+
+?! Faites le tri. Une petite clinique vétérinaire hésite entre ces six chiffres pour son écran du lundi : nombre d’animaux soignés, note sur internet, délai pour obtenir un rendez-vous, stock de vaccins en jours, nombre de chats dans la salle d’attente, factures impayées depuis plus de trente jours. Gardez-en quatre et passez-les par les questions 1, 6 et 8 de l’affiche.
+> Délai de rendez-vous : on décide d’ouvrir un créneau ; comparé à la même semaine de l’an dernier ; on peut le tricher en refusant des patients, donc on compte aussi les refus. Animaux soignés : on décide des horaires ; même comparaison ; on peut tricher en coupant une visite en deux. Stock de vaccins : on décide d’une commande ; comparé au délai de livraison ; on peut tricher avec des vaccins périmés, donc on ne compte que les valables. Impayés : on décide d’appeler ; comparé au total facturé ; on peut tricher en annulant des factures.
+> La note sur internet bouge trop lentement pour un lundi : une fois par trimestre. Le nombre de chats se voit en ouvrant la porte.
+
+!scene Nanette signe la feuille aux cinq sujets. Elle la pose sur la machine à café, bien en vue. Puis elle sort de son tiroir une petite cale en bois, taillée à la bonne hauteur. « Je l’ai fait faire, dit-elle. Pour que plus personne n’ait besoin d’imprimer quarante-deux pages. »
+
+!retenir Un chiffre utile répond à une décision, porte une définition, un voisin, un contrepoids et un propriétaire. Il entre quand un autre sort. Le reste du manuel apprend à le dessiner, sans jamais oublier pourquoi on l’a choisi.
+
+# Quatre frères qui ne se ressemblent pas | 2
+
+Hyacinthe reçoit quatre petits fichiers de quatre fournisseurs de farine. Onze livraisons chacun. Il calcule les moyennes. Identiques. Les écarts types. Identiques. Le lien entre les deux colonnes. Identique, au centième près. « C’est le même fournisseur, avec quatre moustaches », conclut Odon. Ambroise, qui ne croit que ce qu’il voit, demande un dessin.
+
+%base
+# python
+%fichier kiosques.csv
+kiosque;region;ouverture;loyer;couleur
+Luxembourg;Centre;2019-04-01;6200;#0b6fae
+Esch;Sud;2020-09-01;2900;#c98500
+Bettembourg;Sud;2021-03-01;1900;#7a4fb5
+Ettelbruck;Nord;2021-10-01;2100;#0f8f6f
+Belval;Sud;2025-09-01;2400;#d9609c
+Wasserbillig;Est;2026-03-02;1300;#1f9e9e
+%fichier produits.csv
+produit;famille;cout
+Nature;Classique;0.55
+Beurre;Classique;0.78
+Fromage;Garni;1.15
+Cannelle;Sucré;0.95
+Géant;Garni;1.60
+%prepare
+import csv, datetime as _d, random
+def _nanette():
+    g = random.Random(4); n = g.gauss; K = {"Luxembourg": (900, 6.1), "Esch": (420, 8.1), "Bettembourg": (260, 9.2), "Ettelbruck": (330, 9.4), "Belval": (230, 15.5), "Wasserbillig": (150, 18.5)}
+    P = {"Nature": (2.2, 2.3, .42), "Beurre": (2.9, 3.1, .24), "Fromage": (3.4, 3.6, .16), "Cannelle": (3.1, 3.3, .11), "Géant": (4.5, 4.7, .07)}
+    O = {"Belval": _d.date(2025, 9, 1), "Wasserbillig": _d.date(2026, 3, 2)}; fete = (_d.date(2025, 3, 30), _d.date(2026, 3, 15)); hausse = _d.date(2026, 4, 1)
+    v = open("ventes.csv", "w", encoding="utf-8", newline=""); c = open("caisse.csv", "w", encoding="utf-8", newline=""); V = csv.writer(v, delimiter=";", lineterminator="\\n"); C = csv.writer(c, delimiter=";", lineterminator="\\n")
+    V.writerow(["date", "kiosque", "produit", "prix", "vendus", "invendus"]); C.writerow(["date", "kiosque", "clients", "attente", "rupture", "temperature"])
+    j = _d.date(2025, 1, 2)
+    while j <= _d.date(2026, 12, 27):
+        import math
+        t = round(10.5 - 9 * math.cos((j.timetuple().tm_yday - 18) / 365 * 6.283) + n(0, 2.6), 1); w = j.weekday(); a26 = j.year == 2026; ferie = (j.month, j.day) in ((1, 1), (5, 1), (5, 9), (6, 23), (8, 15), (11, 1), (12, 25), (12, 26))
+        for k, (base, perte) in K.items():
+            if j < O.get(k, _d.date(2020, 1, 1)): continue
+            f = {5: .55, 6: .3}.get(w, 1) * (.35 if ferie else 1) * (.8 if j.month in (7, 8) else 1) * (1 - .006 * (t - 10)) * (1.04 if a26 else 1)
+            if j in fete: f = 2.6
+            if j.month == 8 and k in ("Esch", "Belval", "Bettembourg"): f *= .72
+            if k in O: f *= min(1, .55 + .45 * (j - O[k]).days / 150)
+            att = 95 + 70 * f * (k == "Luxembourg") + 25 * f + n(0, 14); rup = g.random() < .06; pe = perte * (.94 if a26 else 1)
+            if k == "Ettelbruck" and j >= _d.date(2026, 6, 1): f *= .84; pe = 2.9; rup = g.random() < .62
+            if k == "Luxembourg" and j >= _d.date(2026, 9, 1): att += 95 * (w < 5); f *= 1 - .16 * min(1, max(0, (j - _d.date(2026, 10, 5)).days / 40))
+            tot = 0
+            for p, (p0, p1, s) in P.items():
+                q = max(1, round(base * s * f * (1.35 if p == "Cannelle" and j.month in (11, 12) else 1) * (1.25 if p == "Géant" and a26 else 1) * (1 + n(0, .1)))); tot += q
+                V.writerow([j, k, p, p1 if j >= hausse else p0, q, max(0, round(q * pe / (100 - pe) * (1 + n(0, .22)) + g.random() - .5))])
+            C.writerow([j, k, round(tot / (1.42 + n(0, .03))), round(max(40, att)), int(rup), t])
+        j += _d.timedelta(1)
+    v.close(); c.close()
+    with open("cartes.csv", "w", encoding="utf-8", newline="") as f:
+        W = csv.writer(f, delimiter=";", lineterminator="\\n"); W.writerow(["carte", "mois_inscription", "mois_achat", "achats"]); no = 1000
+        for m in range(1, 12):
+            for _ in range(round({3: 210, 9: 190}.get(m, 110) + n(0, 9))):
+                no += 1; h = g.random(); garde = (.90 if h > .45 else .62) - (.12 if m == 3 else 0)
+                for x in range(m, 12):
+                    if x > m and g.random() > garde: break
+                    W.writerow([no, f"2026-{m:02d}", f"2026-{x:02d}", 1 + int(g.expovariate(.28))])
+_nanette()
+%fin
+
+## Les mêmes nombres
+
+Ces quatre tableaux existent vraiment. Un statisticien britannique, Francis Anscombe, les a fabriqués en 1973 pour convaincre ses collègues de dessiner. Nous avons seulement ajouté la farine.
+
+\`\`\`python
+import pandas as pd
+
+x = [10, 8, 13, 9, 11, 14, 6, 4, 12, 7, 5]
+quatre = {
+    "A": (x, [8.04, 6.95, 7.58, 8.81, 8.33, 9.96, 7.24, 4.26, 10.84, 4.82, 5.68]),
+    "B": (x, [9.14, 8.14, 8.74, 8.77, 9.26, 8.10, 6.13, 3.10, 9.13, 7.26, 4.74]),
+    "C": (x, [7.46, 6.77, 12.74, 7.11, 7.81, 8.84, 6.08, 5.39, 8.15, 6.42, 5.73]),
+    "D": ([8] * 7 + [19] + [8] * 3, [6.58, 5.76, 7.71, 8.84, 8.47, 7.04, 5.25, 12.50, 5.56, 7.91, 6.89]),
+}
+for nom, (a, b) in quatre.items():
+    d = pd.DataFrame({"x": a, "y": b})
+    print(nom, " moyenne x", d["x"].mean(), " moyenne y", round(d["y"].mean(), 2),
+          " lien", round(d["x"].corr(d["y"]), 2))
+\`\`\`
+
+\`\`\`resultat
+A  moyenne x 9.0  moyenne y 7.5  lien 0.82
+B  moyenne x 9.0  moyenne y 7.5  lien 0.82
+C  moyenne x 9.0  moyenne y 7.5  lien 0.82
+D  moyenne x 9.0  moyenne y 7.5  lien 0.82
+\`\`\`
+
+Sur le papier, quatre jumeaux parfaits. Un rapport de quarante-deux pages en resterait là.
+
+## Quatre dessins
+
+\`\`\`python
+import matplotlib.pyplot as plt
+import numpy as np
+
+fig, axes = plt.subplots(2, 2, figsize=(6.4, 5), sharex=True, sharey=True)
+notes = ["un lien ordinaire", "une courbe", "une droite, et un intrus", "un seul point fait tout"]
+for ax, (nom, (a, b)), note in zip(axes.flat, quatre.items(), notes):
+    ax.scatter(a, b, color="#0b6fae", s=28)
+    ax.plot([3, 20], [3 + 0.5 * 3, 3 + 0.5 * 20], color="#e8141c", linewidth=1)
+    ax.set_title(f"{nom} : {note}", loc="left", fontsize=11)
+    ax.set_ylim(2, 14)
+plt.show()
+\`\`\`
+
+\`\`\`figure
+ia8/quatre_freres
+La droite rouge est la même partout. Les histoires, non.
+\`\`\`
+
+A est un nuage ordinaire. B n’est pas une droite du tout : la qualité monte, puis redescend. C serait parfait sans une livraison bizarre. D ne dit rien, sauf que quelqu’un a livré un jour dix-neuf sacs au lieu de huit.
+
+Quatre situations, quatre décisions : faire confiance, changer de modèle, appeler le livreur, ne rien conclure. Les nombres seuls ne les séparaient pas.
+
+!retenir Un résumé jette de l’information. Un dessin en garde davantage. On regarde toujours les points **avant** de croire une moyenne ou un lien.
+
+## Pourquoi le dessin va plus vite
+
+Un tableau se lit case par case. Un dessin se voit d’un bloc. L’œil est branché sur une grande partie du cerveau, qui sait repérer une pente, un trou, un intrus, sans qu’on le lui demande. Lire, au contraire, est un travail appris, et lent.
+
+| Le tableau est meilleur pour | Le dessin est meilleur pour |
+| Une valeur exacte | Une forme, une direction |
+| Quelques nombres | Des centaines de nombres |
+| Des unités mélangées | Une comparaison |
+| Vérifier | Découvrir |
+
+## Regarder pour soi, montrer aux autres
+
+On dessine dans deux buts, et l’on oublie souvent de les séparer.
+
+%flux Deux temps, deux graphiques : Explorer, vite et laid > Trouver l’idée > La redessiner pour quelqu’un
+
+Pour **explorer**, on fait vingt graphiques en dix minutes, sans titre, sans soin. Personne ne les verra. Pour **montrer**, on en garde un, et l’on y passe une heure. L’erreur classique consiste à montrer les vingt premiers.
+
+= Exploration : Phase où l’on dessine beaucoup de graphiques rapides pour comprendre des données.
+= Valeur aberrante : Valeur très éloignée des autres, à vérifier avant de l’écarter ou de la garder.
+
+? Deux séries ont la même moyenne, le même écart type et le même lien. Que peut-on en conclure ?
++ Rien de sûr sur leur forme, il faut les dessiner
+~ Elles sont identiques
+~ Elles viennent de la même source
+~ L’une est la copie de l’autre
+> Anscombe a construit ses quatre tableaux exactement pour cela.
+
+?! Dans le tableau C, retirez la livraison bizarre (x = 13, y = 12,74). Que devient le lien ? Faut-il la supprimer pour de bon ?
+> \`\`\`python
+> import pandas as pd
+> x = [10, 8, 13, 9, 11, 14, 6, 4, 12, 7, 5]
+> y = [7.46, 6.77, 12.74, 7.11, 7.81, 8.84, 6.08, 5.39, 8.15, 6.42, 5.73]
+> d = pd.DataFrame({"x": x, "y": y})
+> print("avec :", round(d["x"].corr(d["y"]), 2))
+> sans = d[d["y"] < 12]
+> print("sans :", round(sans["x"].corr(sans["y"]), 3))
+> \`\`\`
+> \`\`\`resultat
+> avec : 0.82
+> sans : 1.0
+> \`\`\`
+> Sans elle, les dix autres points sont alignés, à un cheveu près. Mais on ne supprime pas un point parce qu’il dérange. On cherche d’abord ce qui s’est passé : une erreur de balance, un camion mouillé, une autre farine. Si c’est une erreur prouvée, on la retire et on l’écrit. Sinon, elle reste, avec une note.
+
+!scene Ambroise regarde les quatre dessins. Il pose un doigt enfariné sur l’intrus du tableau C. « Ça, c’est le 13 mars. Le livreur avait mis le sac sous la pluie. » Il s’en souvient très bien. Il a fait des bretzels qui flottaient. Aucun écart type n’aurait pu raconter cela.
+
+!retenir Des résumés identiques peuvent cacher des formes très différentes. On explore avec beaucoup de dessins laids, on montre avec un seul dessin soigné, et l’on enquête sur les intrus avant de les jeter.
+
+# Ce que l’œil voit sans effort | 2
+
+Mme Zens parie qu’elle trouvera l’erreur dans le planning avant l’ordinateur. Le planning est un tableau de quatre-vingts cases. Elle perd. Hyacinthe colorie une seule case, et parie qu’elle la trouvera en moins d’une seconde. Elle gagne, et demande combien de cases elle peut faire colorier par semaine.
+
+## L’attention spontanée
+
+Certaines différences sautent aux yeux avant même que l’on cherche. Il suffit d’un quart de seconde. On les appelle **préattentives**. Il y en a peu, et elles valent de l’or.
+
+| Différence | Exemple dans un graphique |
+| Couleur | Une barre rouge parmi des grises |
+| Taille | Un nombre deux fois plus grand |
+| Position | Un point loin des autres |
+| Orientation | Une ligne qui descend quand les autres montent |
+| Épaisseur | Un trait gras |
+| Enfermement | Un groupe entouré ou sur fond pâle |
+
+\`\`\`python
+import matplotlib.pyplot as plt
+import random
+
+random.seed(3)
+points = [(random.random(), random.random()) for _ in range(70)]
+fig, axes = plt.subplots(1, 3, figsize=(7.2, 2.7))
+for ax, titre in zip(axes, ["une couleur", "une forme", "les deux à la fois"]):
+    for i, (x, y) in enumerate(points):
+        rond, bleu = True, True
+        if titre == "une couleur":
+            bleu = i != 12
+        elif titre == "une forme":
+            rond = i != 12
+        else:
+            rond = i % 2 == 0
+            bleu = rond if i != 12 else False
+        ax.scatter(x, y, marker="o" if rond else "s", s=26, color="#0b6fae" if bleu else "#e8141c")
+    ax.set_title(titre, loc="left", fontsize=11)
+    ax.set_xticks([])
+    ax.set_yticks([])
+    ax.spines[:].set_visible(True)
+plt.show()
+\`\`\`
+
+\`\`\`figure
+ia8/intrus
+Un intrus se cache dans chaque cadre. À gauche, on le voit tout de suite. Au milieu, presque. À droite, il faut chercher le rond rouge.
+\`\`\`
+
+La leçon est à droite. Quand **deux** différences se mélangent, la magie disparaît. L’œil doit examiner les points un par un. Un graphique avec des couleurs, des formes et des tailles qui changent en même temps ressemble au troisième cadre. Son auteur l’a trouvé riche. Le lecteur le trouve pénible.
+
+!retenir Une différence isolée se voit. Deux différences mêlées se cherchent. On garde donc un seul effet fort par graphique, pour une seule idée.
+
+## Ce qui va ensemble
+
+L’œil fait aussi des groupes, tout seul. Des psychologues allemands ont décrit ces habitudes il y a un siècle, sous le nom de **Gestalt**, qui veut dire « forme ».
+
+| L’œil regroupe… | Donc, dans un graphique… |
+| Ce qui est proche | Collez le nom à sa barre |
+| Ce qui se ressemble | Une couleur par famille |
+| Ce qui est relié par un trait | Ne reliez que ce qui se suit |
+| Ce qui est dans le même cadre | Un fond pâle réunit deux cartes |
+| Ce qui est aligné | Rangez tout sur les mêmes lignes invisibles |
+
+La **proximité** est la plus forte. Une légende loin du graphique viole cette règle. L’œil part à droite, retient « vert, c’est Esch », revient, a oublié, repart. Au bout de six allers et retours, il a fait de la gymnastique, pas de l’analyse.
+
+## La petite mémoire
+
+Nous gardons environ quatre éléments en tête. C’est pour cela que l’on coupe les numéros de téléphone en morceaux, et que l’on oublie la cinquième chose à acheter. Dans un graphique : quatre couleurs au maximum, quatre courbes, quatre cartes par ligne.
+
+!exemple Relisez le bandeau d’une chaîne d’information : une photo, un titre, un bandeau qui défile, l’heure, la météo, un logo qui tourne. Après deux minutes, essayez de dire ce que racontait le présentateur. Vous saurez la météo d’Arlon.
+
+= Attribut préattentif : Différence visuelle remarquée sans effort, comme une couleur ou une taille isolée.
+= Principe de proximité : Tendance de l’œil à voir ensemble les éléments placés près l’un de l’autre.
+
+? Pourquoi écrire le nom au bout de chaque courbe plutôt que dans une légende ?
++ L’œil relie tout de suite ce qui est proche
+~ La légende coûte plus cher à imprimer
+~ Les logiciels ne savent pas faire de légende
+~ Pour utiliser plus de couleurs
+> La proximité évite les allers et retours, et ménage la petite mémoire du lecteur.
+
+?! Un tableau de cent lignes liste des factures. Trois sont en retard de plus de soixante jours. Proposez deux façons de les faire voir en moins d’une seconde, dont une qui marche en noir et blanc.
+> Première façon : trier par retard, du plus grand au plus petit. Les trois factures sont en haut, et le noir et blanc n’y change rien. C’est souvent la meilleure idée, car la **position** est le signal le plus fort.
+> Deuxième façon : écrire en gras sur fond pâle les trois lignes, et mettre un signe « ▲ » devant. Le gras et le signe se voient sans couleur. Il faut résister à l’envie de colorier aussi les retards de trente jours en orange et ceux de dix jours en jaune : cent lignes de sapin de Noël, et plus rien ne se voit.
+
+!scene Mme Zens reçoit le nouveau planning. Tout est gris, sauf deux cases rouges : dimanche soir, personne à Belval ni à Esch. Elle décroche son téléphone avant même de s’asseoir. Hyacinthe regarde sa montre. Une demi-seconde. Il perd son deuxième pari, et il est ravi.
+
+!retenir L’œil repère sans effort une différence isolée, et il regroupe ce qui est proche, semblable ou aligné. On utilise un seul effet fort, on colle les noms aux formes, et l’on respecte une mémoire qui tient dans quatre tiroirs.
+
+# La longueur bat l’angle | 2
+
+Devinette du matin, à la gare. Voici deux parts de tarte. Laquelle est la plus grande ? La file discute. Sylvestre pose les mêmes quantités en deux piles de sucres. Tout le monde répond en même temps. Il a vendu onze cafés pendant le débat. Il recommencera demain.
+
+## Traduire un nombre en dessin
+
+Pour montrer une quantité, on la traduit en quelque chose de visible. Cette traduction s’appelle un **encodage**. Il en existe plusieurs, et ils ne se valent pas.
+
+| Rang | Encodage | Exemple | Précision |
+| 1 | Position sur une même règle | Des points alignés | Excellente |
+| 2 | Longueur | Des barres | Très bonne |
+| 3 | Pente, angle | Camembert, courbe | Moyenne |
+| 4 | Surface | Bulles | Faible |
+| 5 | Volume | Boîtes en relief | Très faible |
+| 6 | Nuance de couleur | Carte de chaleur | On voit l’ordre, pas l’écart |
+
+Ce classement vient d’expériences menées en 1984 par William Cleveland et Robert McGill, puis refaites plusieurs fois, y compris sur internet avec des centaines de personnes. L’ordre est resté le même.
+
+## Faites l’expérience
+
+Dans ce dessin, les cinq valeurs sont les mêmes trois fois. Cherchez la deuxième plus grande.
+
+\`\`\`python
+import matplotlib.pyplot as plt
+
+noms = ["Nature", "Beurre", "Fromage", "Cannelle", "Géant"]
+v = [21, 24, 19, 17, 19.8]
+bleus = ["#0b6fae"] * 5
+fig, axes = plt.subplots(1, 3, figsize=(7.2, 2.9))
+axes[0].pie(v, colors=["#0b6fae", "#e8141c", "#0f8f6f", "#c98500", "#7a4fb5"], startangle=70,
+            wedgeprops={"edgecolor": "white"})
+axes[0].set_title("des angles", fontsize=11)
+axes[1].scatter(range(5), [0] * 5, s=[x * 32 for x in v], color=bleus)
+axes[1].set_ylim(-1, 1)
+axes[1].set_xlim(-.8, 4.8)
+axes[1].set_title("des surfaces", fontsize=11)
+axes[1].axis("off")
+axes[2].bar(range(5), v, color=bleus, width=.65)
+axes[2].set_title("des longueurs", fontsize=11)
+axes[2].set_yticks([])
+axes[2].spines["left"].set_visible(False)
+for ax in axes[1:]:
+    ax.set_xticks([])
+plt.show()
+\`\`\`
+
+\`\`\`figure
+ia8/trois_encodages
+Cinq valeurs proches, dessinées trois fois. Avec les barres, le classement se lit. Avec les bulles, on renonce.
+\`\`\`
+
+Avec les angles, on hésite. Avec les bulles, on abandonne. Avec les barres, on répond. Et si l’on triait les barres, on ne réfléchirait même plus.
+
+## Les bulles trichent sans le vouloir
+
+Un cercle deux fois plus **large** est quatre fois plus **grand**. Un logiciel mal réglé, ou un graphiste pressé, peut donc quadrupler une différence du simple au double.
+
+| Valeur | Rayon proportionnel (faux) | Surface proportionnelle (juste) |
+| 1 | Surface 1 | Surface 1 |
+| 2 | Surface 4 | Surface 2 |
+| 3 | Surface 9 | Surface 3 |
+
+En relief, c’est pire. Un cube deux fois plus haut a huit fois plus de volume. Le magazine qui dessine deux bouteilles de vin, l’une deux fois plus haute que l’autre, vient d’annoncer huit fois plus de vin.
+
+!attention Même une bulle juste est mal lue. L’œil sous-estime les grandes surfaces. Si l’on garde des bulles, sur une carte par exemple, on écrit le nombre dedans.
+
+## Alors, jamais d’angle ni de couleur ?
+
+Si. Chaque encodage a son usage. La couleur, faible pour mesurer, est excellente pour **nommer** ou pour **attirer**. L’angle suffit pour dire « environ un quart ». La règle est simple : l’information principale prend le meilleur encodage. Les autres prennent les restes.
+
+%flux Répartir les rôles : La réponse principale > Position ou longueur > Le groupe > Couleur > Le détail > Texte
+
+= Encodage visuel : Traduction d’une valeur en une propriété visible : position, longueur, angle, surface ou couleur.
+= Graphique à bulles : Nuage de points où la surface de chaque cercle représente une troisième mesure.
+
+? Une valeur double. Que doit-il arriver à la bulle qui la représente ?
++ Sa surface double
+~ Son rayon double
+~ Son volume double
+~ Sa couleur double
+> Si le rayon double, la surface quadruple, et le graphique exagère.
+
+?! Un site montre la population de quatre villes par quatre silhouettes, chacune plus haute selon la population. Expliquez le défaut, puis proposez deux dessins meilleurs.
+> Une silhouette plus haute est aussi plus large. Une ville deux fois plus peuplée a une silhouette quatre fois plus grande. L’œil voit la surface, donc il voit quatre.
+> Premier dessin : quatre barres couchées, triées, avec le nombre au bout. Second dessin, si l’on tient aux silhouettes : une rangée de petits bonshommes identiques, chacun valant 10 000 habitants. On compte des bonshommes de même taille, donc on lit une longueur. Cela s’appelle un pictogramme en unités, et cela plaît beaucoup aux enfants. Et aux maires.
+
+!scene Sylvestre adopte les piles de sucres. Chaque matin, une pile par gare : le nombre de clients de la veille. Les habitués parient. Nanette constate que c’est le premier graphique de l’entreprise que des gens attendent avec impatience. Ambroise constate surtout qu’il manque du sucre.
+
+!retenir On lit bien une position ou une longueur, moyennement un angle, mal une surface, très mal un volume. La réponse principale reçoit le meilleur encodage. Une bulle double sa surface, pas son rayon.
+
+# Choisir selon la question | 2
+
+« Quel graphique est le plus moderne ? » demande Odon, qui a reçu un catalogue. Il y a des fleurs, des soleils, des tornades. Hyacinthe referme doucement le catalogue. « Que veux-tu savoir ? » Odon réfléchit. « Si Belval rattrape Bettembourg. » Deux lignes suffiront. La tornade attendra.
+
+## Sept questions, sept familles
+
+Presque toutes les questions de travail entrent dans l’une de ces familles.
+
+| La question commence par… | Famille | Dessin de base |
+| « Lequel est le plus grand ? » | Comparer | Barres triées |
+| « Comment ça évolue ? » | Suivre | Courbe |
+| « De quoi est-ce fait ? » | Composer | Barres empilées, camembert simple |
+| « Est-ce toujours pareil ? » | Répartir | Histogramme, boîte |
+| « Est-ce lié à… ? » | Relier | Nuage de points |
+| « Où ? » | Situer | Carte |
+| « Où en est-on du but ? » | Atteindre | Barre avec repère |
+
+Et une huitième, la plus oubliée : « Combien exactement ? » Réponse : un nombre, ou un tableau. Pas de dessin.
+
+## Le chemin de la décision
+
+\`\`\`processus
+titre Quel dessin pour ma question ?
+couloir Choix
+debut d 1 Ma question
+ou a 2 Le temps ?
+ou b 3 Un lien ?
+ou c 4 Un tout ?
+fin f 5 Barres triées
+fin t 2/2 Courbe
+fin n 3/2 Nuage
+fin p 4/2 Parts
+d > a
+a > b : non
+b > c : non
+c > f : non
+a > t : oui
+b > n : oui
+c > p : oui
+\`\`\`
+
+## La même donnée, trois questions
+
+Voici les mêmes ventes de 2026. Selon la question, le dessin change entièrement.
+
+\`\`\`python
+import pandas as pd
+import matplotlib.pyplot as plt
+
+ventes = pd.read_csv("ventes.csv", sep=";", parse_dates=["date"])
+an = ventes[ventes["date"].dt.year == 2026]
+fig, axes = plt.subplots(1, 3, figsize=(7.6, 2.9))
+k = an.groupby("kiosque")["vendus"].sum().sort_values() / 1000
+axes[0].barh(k.index, k, color="#0b6fae")
+axes[0].set_title("Qui vend le plus ?", loc="left", fontsize=10)
+m = an[an["date"] < "2026-12-01"].groupby(an["date"].dt.month)["vendus"].sum() / 1000
+axes[1].plot(m.index, m, color="#0b6fae", marker="o", markersize=3)
+axes[1].set_ylim(0)
+axes[1].set_xticks([1, 4, 7, 10], ["janv.", "avr.", "juil.", "oct."])
+axes[1].set_title("Quand ?", loc="left", fontsize=10)
+j = an.groupby("date")["vendus"].sum()
+axes[2].hist(j, bins=range(0, 3200, 200), color="#0b6fae", edgecolor="white")
+axes[2].set_title("Est-ce régulier ?", loc="left", fontsize=10)
+axes[2].set_xlabel("bretzels par jour")
+for ax in axes:
+    ax.tick_params(labelsize=8)
+plt.show()
+\`\`\`
+
+\`\`\`figure
+ia8/trois_questions
+Un seul fichier, trois réponses. En milliers de bretzels pour les deux premiers dessins.
+\`\`\`
+
+Aucun de ces dessins n’est « le bon graphique des ventes ». Il n’existe pas. Il existe le bon graphique d’une question.
+
+## Quatre phrases pour décider vite
+
+1. **Écrivez la question** au-dessus de la feuille, avec un point d’interrogation.
+2. **Soulignez le verbe** : comparer, suivre, composer, répartir, relier, situer, atteindre.
+3. **Prenez le dessin de base** de la famille. Il convient neuf fois sur dix.
+4. **Testez sur quelqu’un.** Cinq secondes, puis : « Qu’as-tu retenu ? » Si la réponse n’est pas la vôtre, le dessin est faux.
+
+!exemple Le test des cinq secondes ne coûte rien. Hyacinthe l’a fait avec le livreur de farine, qui n’avait rien demandé. « J’ai retenu que Luxembourg vend beaucoup, et que vous avez une tortue. » Le graphique est validé. La tortue aussi.
+
+## Les graphiques exotiques
+
+Radar, soleil, tornade, anneaux : ils ont l’air savants. Avant d’en choisir un, sachez que votre lecteur devra **apprendre** à le lire. Cela vaut parfois la peine, pour un écran que l’on regarde chaque semaine. Jamais pour une présentation de dix minutes.
+
+| Exotique | Son défaut | Remplaçant |
+| Radar | La surface dépend de l’ordre des branches | Barres, une par critère |
+| Double anneau | Compare des longueurs d’arc différentes | Deux barres empilées |
+| Jauge de voiture | Beaucoup de place pour un seul nombre | Barre avec repère |
+| Nuage de mots | La longueur du mot compte autant que son poids | Barres triées |
+
+= Famille de graphiques : Ensemble des dessins qui répondent à une même sorte de question.
+= Test des cinq secondes : Essai où l’on montre un dessin cinq secondes, puis où l’on demande ce qui a été retenu.
+
+? « Les clients qui attendent plus achètent-ils moins ? » Quelle famille ?
++ Relier, donc un nuage de points
+~ Composer, donc un camembert
+~ Situer, donc une carte
+~ Suivre, donc une courbe
+> On met en face deux mesures, l’attente et l’achat, pour chaque client ou chaque jour.
+
+?! Pour chacune de ces phrases, donnez la famille et le dessin. a) « La part du loyer grandit-elle dans nos charges ? » b) « Les salaires sont-ils homogènes ? » c) « Quel agent traite le plus de dossiers ? » d) « Avons-nous atteint les 700 000 bretzels ? »
+> a) Composer et suivre à la fois : des barres empilées à 100 %, une par année, avec le loyer en bas, en couleur. b) Répartir : un histogramme, ou des boîtes par métier. c) Comparer : des barres couchées, triées. Mais avant de le dessiner, demandez à quoi cela servira, car on montre des personnes. d) Atteindre : une seule barre de 670, avec un trait à 700. Ou la phrase : « 670 000 sur 700 000 ». C’est aussi bien, et c’est plus court.
+
+!scene Le catalogue de graphiques modernes trouve sa place. Il fait exactement deux centimètres d’épaisseur. Avec lui, la table de l’atelier ne penche plus du tout. « On devrait en commander un deuxième », dit Ambroise. La maison consomme beaucoup de documentation.
+
+!retenir On ne choisit pas un graphique, on choisit une question. Sept verbes suffisent : comparer, suivre, composer, répartir, relier, situer, atteindre. Le dessin de base convient presque toujours, et cinq secondes de test valent mieux qu’une heure de décoration.
+
+# La barre | 2
+
+Personne n’a jamais applaudi une barre. Elle est droite, elle est simple, elle fait son travail et rentre chez elle. Nanette la trouve un peu triste. Mme Zens, elle, la trouve reposante. « C’est la seule de la réunion qui ne me demande pas un effort. »
+
+## Couchée ou debout
+
+| Barres couchées | Barres debout |
+| Des noms : kiosques, métiers, causes | Du temps : semaines, mois, années |
+| Beaucoup de catégories, jusqu’à vingt | Peu de barres, une douzaine |
+| Noms longs lus sans pencher la tête | Noms courts |
+| Triées | Dans l’ordre du calendrier |
+
+\`\`\`graphe
+consigne Nanette veut savoir quel kiosque compte le plus. Aidez-la.
+titre Recettes 2026 par kiosque
+message Luxembourg pèse plus que les deux suivants réunis
+unité milliers d'euros
+types colonnes barres secteurs
+réglages type tri couleurs titre
+départ type=colonnes couleurs=toutes
+accent Luxembourg
+but type=barres tri=oui couleurs=accent,une titre=message
+bravo Des noms couchés, un classement, une phrase. Trois secondes de lecture.
+| Kiosque | Recettes |
+| Wasserbillig | 100 |
+| Esch | 376 |
+| Luxembourg | 800 |
+| Belval | 205 |
+| Ettelbruck | 274 |
+| Bettembourg | 233 |
+\`\`\`
+
+## Quatre détails qui changent tout
+
+1. **Zéro en bas.** Toujours. Une barre se lit par sa longueur. Le module suivant y consacre un chapitre entier, car la tentation est grande.
+2. **De l’air entre les barres.** L’espace fait environ la moitié d’une barre. Trop serrées, elles vibrent. Trop écartées, elles s’ignorent.
+3. **Le nombre au bout**, s’il y a moins de dix barres. Alors l’axe et la grille deviennent inutiles : enlevez-les.
+4. **Une seule couleur**, sauf si la couleur a un rôle.
+
+## Trier, regrouper, couper
+
+Trente causes de retard ? On trie, on garde les sept premières, et l’on regroupe le reste dans « Autres ». La barre « Autres » se met en bas, même si elle est longue, car elle n’est pas une vraie cause.
+
+\`\`\`python
+import pandas as pd
+import matplotlib.pyplot as plt
+
+causes = pd.Series({"Train en retard": 41, "Four trop froid": 9, "Vendeur malade": 14, "Clé oubliée": 6,
+                    "Livraison de farine": 17, "Neige": 4, "Panne de caisse": 23, "Réveil": 5,
+                    "Pigeon dans le kiosque": 2, "Tortue sur la route": 1, "Ascenseur": 3})
+tri = causes.sort_values(ascending=False)
+montre = pd.concat([tri[:5], pd.Series({"Autres (6 causes)": tri[5:].sum()})])[::-1]
+fig, ax = plt.subplots(figsize=(6.4, 3))
+ax.barh(montre.index, montre, color=["#b9c0ca"] + ["#9ccbe8"] * 3 + ["#0b6fae"] * 2, height=.66)
+for i, v in enumerate(montre):
+    ax.text(v + .6, i, str(v), va="center", fontweight="bold")
+ax.set_xticks([])
+ax.spines[["bottom", "left"]].set_visible(False)
+ax.tick_params(length=0)
+part = 100 * tri[:2].sum() / tri.sum()
+ax.set_title(f"Deux causes expliquent {part:.0f} % des ouvertures en retard", loc="left")
+plt.show()
+\`\`\`
+
+\`\`\`figure
+ia8/causes
+Kiosques ouverts en retard, 2026. Deux barres foncées portent le message, les autres donnent l'échelle.
+\`\`\`
+
+Quelques causes expliquent souvent la plupart des cas. On appelle cela le **principe de Pareto**. Il n’a rien de magique, et il ne fait pas toujours 80 et 20. Mais il dit par où commencer : les trains, puis la caisse. Le pigeon peut attendre.
+
+## Deux séries, ou trois
+
+Pour comparer deux années, deux barres côte à côte. Mettez l’année récente en couleur, l’ancienne en gris : l’ancienne est là pour **servir de repère**. À partir de quatre séries, le graphique devient un peigne. On passe alors à plusieurs petits dessins.
+
+\`\`\`graphe
+titre Bretzels vendus en novembre
+unité pièces
+types colonnes empile courbe
+réglages type valeurs
+| Kiosque | 2025 | 2026 |
+| Luxembourg | 22 628 | 21 365 |
+| Esch | 10 785 | 11 578 |
+| Ettelbruck | 8 381 | 7 599 |
+| Bettembourg | 6 596 | 7 140 |
+\`\`\`
+
+Essayez les barres empilées. Le total des deux années n’a aucun sens : personne n’a besoin de la somme de novembre 2025 et de novembre 2026. Avant d’empiler, demandez-vous si l’addition veut dire quelque chose.
+
+## Les cousines de la barre
+
+| Cousine | Quand |
+| Le point sur une ligne | Beaucoup de catégories, moins d’encre, et l’axe peut ne pas partir de zéro |
+| La sucette : un trait et un rond | Pour alléger de longues barres presque égales |
+| La barre des deux côtés de zéro | Pour des hausses et des baisses |
+
+= Principe de Pareto : Constat qu’un petit nombre de causes explique souvent la plus grande part des effets.
+= Graphique en points : Dessin où chaque catégorie est un point placé sur une ligne graduée.
+
+? Vous montrez dix-huit causes de réclamation. Quelle est la meilleure solution ?
++ Barres couchées, triées, les sept premières, puis « Autres »
+~ Dix-huit barres debout, noms en diagonale
+~ Un camembert de dix-huit parts
+~ Dix-huit couleurs et une légende
+> Le lecteur ne traitera pas dix-huit causes. Il en traitera deux.
+
+?! Un rapport montre les ventes de 2024, 2025 et 2026 pour huit magasins, en vingt-quatre barres de trois couleurs. Proposez deux versions plus claires, selon la question posée.
+> Si la question est « quel magasin progresse le plus ? », on dessine huit barres : l’écart entre 2024 et 2026, trié, avec les baisses à gauche de zéro. Si la question est « comment chacun évolue-t-il ? », on dessine huit petites courbes identiques, une par magasin, même axe.
+> Dans les deux cas, on a cessé de demander au lecteur de faire les soustractions de tête. C’était cela, le vrai défaut des vingt-quatre barres.
+
+!scene Nanette affiche le graphique des causes de retard. Le chef de gare s’arrête devant. Il lit : « Train en retard, 41. » Il rougit. « Et le pigeon ? » demande-t-il pour changer de sujet. « Le pigeon a été reconduit à la porte », répond Sylvestre. « À l’heure. »
+
+!retenir La barre compare par la longueur, donc depuis zéro. On couche les noms, on trie, on garde les plus importants, et l’on écrit les nombres au bout. Avant d’empiler, on vérifie que l’addition a un sens.
+
+# La courbe | 2
+
+Odon trace une ligne entre janvier et février, puis entre février et mars. Il a l’air content. Puis il en trace une entre « Nature » et « Beurre ». Hyacinthe lève les yeux. « Qu’y a-t-il entre Nature et Beurre ? » Odon cherche. « Un bretzel un peu gras ? »
+
+## Une ligne est une promesse
+
+Relier deux points affirme qu’entre eux, il s’est passé quelque chose de continu. Le temps est continu. La température aussi. Les sortes de bretzels, non.
+
+| Oui | Non |
+| Des mois, des jours, des heures | Des kiosques, des produits |
+| Une distance, un âge | Des réponses « oui », « non », « peut-être » |
+| Une dose et son effet | Un classement |
+
+## Une couleur, un décor
+
+\`\`\`graphe
+consigne Mettez le kiosque de Luxembourg en avant.
+titre Attente du matin, en semaine
+message À Luxembourg, l'attente a bondi en septembre
+unité secondes
+types courbe
+réglages couleurs noms titre
+départ type=courbe couleurs=toutes
+accent Luxembourg
+but couleurs=accent noms=bout titre=message
+bravo Le décor gris prouve que le problème est local. Il n'est pas inutile du tout.
+| Mois | Luxembourg | Esch | Belval |
+| Mai | 185 | 118 | 115 |
+| Juin | 188 | 120 | 121 |
+| Juil. | 175 | 113 | 116 |
+| Août | 169 | 112 | 110 |
+| Sept. | 286 | 122 | 117 |
+| Oct. | 291 | 125 | 119 |
+| Nov. | 291 | 118 | 119 |
+\`\`\`
+
+Les courbes grises ne sont pas là pour décorer. Elles répondent d’avance à la question : « Et ailleurs, c’est pareil ? » Non. Donc la cause est à Luxembourg.
+
+## Le rapport de forme
+
+La même courbe, étirée ou écrasée, change d’humeur.
+
+\`\`\`python
+import pandas as pd
+import matplotlib.pyplot as plt
+
+ventes = pd.read_csv("ventes.csv", sep=";", parse_dates=["date"])
+s = ventes[(ventes["kiosque"] == "Esch") & (ventes["date"] >= "2026-01-01")].groupby("date")["vendus"].sum()
+s = s.rolling(28).mean().dropna()
+fig, axes = plt.subplots(1, 2, figsize=(7.2, 3), gridspec_kw={"width_ratios": [1, 3.6]})
+for ax, titre in zip(axes, ["« Catastrophe ! »", "« Un été calme. »"]):
+    ax.plot(s.index, s, color="#0b6fae")
+    ax.set_title(titre, loc="left", fontsize=11)
+    ax.set_xticks([])
+axes[0].set_ylim(190, 440)
+axes[1].set_ylim(0, 900)
+plt.show()
+\`\`\`
+
+\`\`\`figure
+ia8/humeur
+Esch en 2026, moyenne sur 28 jours. Les mêmes nombres, deux cadres, deux réunions très différentes.
+\`\`\`
+
+Il n’existe pas de forme parfaite. Une bonne habitude : une largeur d’environ deux fois la hauteur, et des pentes qui restent près de 45 degrés. Surtout, gardez **la même forme** pour tous les graphiques que l’on compare.
+
+## L’axe peut-il partir d’ailleurs que zéro ?
+
+Oui, contrairement aux barres. On lit une pente, pas une longueur. Mais trois précautions s’imposent.
+
+1. Les nombres de l’axe sont **visibles**.
+2. Si le lecteur est pressé, on l’écrit : « axe de 190 à 440 ».
+3. On ne remplit pas la surface sous la courbe. Une surface pleine redevient une longueur.
+
+## Les accidents de la ligne
+
+| Accident | Mauvaise réponse | Bonne réponse |
+| Un jour sans donnée | Mettre zéro | Laisser un trou, et le dire |
+| Un mois en cours | Le tracer comme les autres | S’arrêter avant, ou pointillés |
+| Un changement de méthode | Continuer la ligne | Couper, et noter la date |
+| Des secousses chaque jour | Tout montrer en trait épais | Points pâles, moyenne mobile en gras |
+| Des dates irrégulières | Les espacer également | Respecter les vraies distances |
+
+La dernière ligne trompe beaucoup de monde. Si l’on a des mesures de 2015, 2020, 2024, 2025 et 2026, l’écart de cinq ans doit occuper cinq fois plus de place que l’écart d’un an. Les tableurs ne le font pas toujours tout seuls.
+
+= Surface sous la courbe : Zone remplie entre une courbe et l’axe, qui se lit comme une hauteur et doit partir de zéro.
+= Rapport de forme : Proportion entre la largeur et la hauteur d’un graphique.
+
+? Le mois en cours n’est pas terminé. Comment le montrer sur une courbe mensuelle ?
++ En pointillés jusqu’à une estimation, ou pas du tout
+~ Comme les autres mois
+~ En le mettant à zéro
+~ En rouge, pour prévenir
+> Un mois à moitié rempli dessine toujours une chute. Chaque début de mois, quelqu’un s’affole, et chaque fin de mois, on lui explique.
+
+?! On vous donne les entrées d’un musée, mois par mois, sur dix ans. Il a fermé de mars à juin 2020. La façon de compter a changé en janvier 2023. Décrivez votre courbe en cinq décisions.
+> Une : je trace la somme des douze derniers mois, pour effacer les saisons, avec les mois en gris pâle derrière. Deux : je laisse un vide de mars à juin 2020, avec la note « musée fermé ». Trois : je coupe la ligne en janvier 2023, avec la note « nouvelle façon de compter ». Quatre : j’arrête la courbe au dernier mois complet. Cinq : le titre dit la conclusion, par exemple « Le musée a retrouvé son public de 2019 en 2025 », et seulement si les deux façons de compter permettent de le dire. Sinon, je l’écris aussi.
+
+!scene Sylvestre montre sa courbe à la banque. Septembre, la marche, le terminal. Le conseiller regarde longtemps. « C’est notre terminal, ça ? » demande-t-il d’une petite voix. « C’est votre marche », dit Sylvestre. Le nouveau terminal arrive jeudi.
+
+!retenir Une courbe relie ce qui se suit. Une couleur pour le sujet, du gris pour la comparaison, le nom au bout du trait. Les trous, les ruptures et les mois incomplets se montrent. Et la forme du cadre reste la même d’un graphique à l’autre.
+
+# Les parts d’un tout | 2
+
+Ambroise aime les camemberts. Il les aime coulants, avec du pain. Quand Hyacinthe lui dit que le camembert est un mauvais graphique, il se vexe un peu. « Ça dépend de la part », répond-il. Il a parfaitement raison.
+
+## Trois conditions
+
+Un camembert fonctionne si l’on peut dire oui trois fois.
+
+1. Les parts font-elles **un tout** de 100 % ?
+2. Y en a-t-il **deux ou trois**, quatre au maximum ?
+3. Le message est-il **grossier** : « plus de la moitié », « un quart » ?
+
+Si l’une des réponses est non, des barres feront mieux.
+
+\`\`\`graphe
+consigne Cinq sortes, des parts proches. Trouvez un dessin où l'on voit tout de suite l'ordre.
+titre Ce que l'on achète chez Nanette
+unité part des recettes 2026, en %
+types secteurs barres colonnes
+réglages type tri valeurs couleurs
+départ type=secteurs couleurs=toutes
+accent Nature
+but type=barres tri=oui valeurs=oui couleurs=une,accent
+bravo Le fromage devance le géant de cinq points. Dans le camembert, qui l'aurait dit ?
+| Sorte | Part |
+| Beurre | 24,2 |
+| Géant | 13,4 |
+| Nature | 31,4 |
+| Cannelle | 12,4 |
+| Fromage | 18,7 |
+\`\`\`
+
+## Le tout, et ce qu’il devient
+
+Pour comparer des compositions, une barre empilée par groupe, toutes à 100 %.
+
+\`\`\`python
+import pandas as pd
+import matplotlib.pyplot as plt
+
+ventes = pd.read_csv("ventes.csv", sep=";", parse_dates=["date"])
+ventes["recettes"] = ventes["prix"] * ventes["vendus"]
+t = ventes.pivot_table(index=ventes["date"].dt.year, columns="produit", values="recettes", aggfunc="sum")
+t = 100 * t.div(t.sum(axis=1), axis=0)[["Géant", "Nature", "Beurre", "Fromage", "Cannelle"]]
+fig, ax = plt.subplots(figsize=(6.4, 2.4))
+gauche = pd.Series(0.0, index=t.index)
+for sorte, c in zip(t.columns, ["#e8141c", "#0b6fae", "#4f9dcc", "#9ccbe8", "#d3e6f3"]):
+    ax.barh(["2025", "2026"], t[sorte], left=gauche.values, color=c, edgecolor="white", height=.62)
+    for i, a in enumerate(t.index):
+        ax.text(gauche[a] + t.loc[a, sorte] / 2, i, f"{t.loc[a, sorte]:.0f}", ha="center", va="center",
+                color="white" if c in ("#e8141c", "#0b6fae") else "black", fontweight="bold")
+    ax.text(gauche[2026] + t.loc[2026, sorte] / 2, 1.42, sorte, ha="center", fontsize=9)
+    gauche += t[sorte]
+ax.set_xticks([])
+ax.spines[:].set_visible(False)
+ax.tick_params(length=0)
+ax.set_ylim(-.5, 1.7)
+ax.set_title("Le géant gagne deux points de recettes", loc="left", pad=12)
+plt.show()
+\`\`\`
+
+\`\`\`figure
+ia8/composition
+Part de chaque sorte dans les recettes, en %. La sorte dont on parle est à gauche, contre le bord.
+\`\`\`
+
+Le placement est un vrai choix. Seuls **le premier morceau et le dernier** touchent un bord droit. Ce sont les seuls que l’on compare facilement d’une barre à l’autre. On y met donc la vedette du titre.
+
+## Quand cela ne fait pas cent
+
+« 62 % achètent le matin, 38 % le soir, 21 % les deux. » Total : 121. Ces réponses se **recouvrent**. Un camembert les couperait en tranches qui n’existent pas. On prend des barres côte à côte, avec la note « plusieurs réponses possibles ».
+
+Autre piège : le tout qui grandit. Une part peut baisser alors que la quantité augmente. Le bretzel nature est passé de 33 % à 31 % des recettes. Pourtant, on en vend 35 000 de plus. Montrez les deux, ou précisez toujours : « en part » ou « en nombre ».
+
+## Le grand nombre
+
+Parfois, une seule part compte. Alors, pas de dessin.
+
+\`\`\`bord
+titre Le poids de Luxembourg
+carte Part des recettes | 40 % | 46 % en 2025
+note Un nombre, une comparaison. Un camembert n'aurait rien ajouté.
+\`\`\`
+
+## Beaucoup de morceaux : le pavage
+
+Quand un tout a vingt ou trente morceaux, rangés en familles, on utilise un **pavage** : un grand rectangle découpé en rectangles. La surface dit le poids. On lit mal les écarts, mais on voit les géants et les miettes. Il est utile pour un disque dur plein ou un budget. Pas pour six kiosques.
+
+= Barres à 100 % : Barres empilées de même longueur, qui comparent des compositions.
+= Pavage : Grand rectangle découpé en surfaces proportionnelles à chaque part.
+
+? Dans des barres empilées à 100 %, où placer la catégorie dont parle le titre ?
++ Contre un bord, au début ou à la fin
+~ Au milieu, bien visible
+~ Peu importe, il y a les couleurs
+~ Dans la légende
+> Au milieu, son départ change d’une barre à l’autre. Contre le bord, on compare une simple longueur.
+
+?! Un hôpital veut montrer l’âge des patients en 2016 et en 2026, en cinq tranches, pour dire que les plus de 80 ans sont deux fois plus nombreux. On vous propose deux camemberts. Répondez avec un autre dessin, et surveillez le mot « nombreux ».
+> « Deux fois plus nombreux » parle d’un **nombre**, pas d’une part. Si le total des patients a changé, les camemberts ne peuvent pas le montrer. Première solution : deux barres pour les plus de 80 ans, en nombre, 2016 et 2026. C’est tout le message.
+> Si l’on veut aussi la composition, on ajoute deux barres à 100 %, avec les plus de 80 ans contre le bord gauche, en couleur vive, les quatre autres tranches en dégradé pâle. Et l’on écrit les deux totaux au bout : 41 000 et 52 000 patients. Le lecteur a la part et le nombre.
+
+!scene Ambroise tient à avoir le dernier mot. À la pause, il pose un vrai camembert sur la table, coupé en quatre. « Deux parts pour moi, une pour Odon, une pour toi. » Hyacinthe calcule : la moitié, un quart, un quart. Total : cent. Trois personnes. Message grossier. C’est un excellent camembert.
+
+!retenir Le camembert marche avec un tout, trois parts et un message simple. Sinon, des barres triées. Pour comparer des compositions, des barres à 100 %, la vedette contre le bord. On vérifie que le total fait cent, et l’on dit « en part » ou « en nombre ».
+
+# Montrer comment c’est réparti | 2
+
+« En moyenne, un client de Luxembourg attend trois minutes et demie », annonce Odon. Dans la file, une dame rit. Elle attend cinq minutes. Un étudiant rit aussi. Il en a attendu deux, au printemps. Presque personne n’attend trois minutes et demie. La moyenne est une salle vide.
+
+## L’histogramme
+
+On découpe l’échelle en tranches égales, et l’on compte combien de valeurs tombent dans chacune. La hauteur dit « combien de fois ».
+
+\`\`\`python
+import pandas as pd
+import matplotlib.pyplot as plt
+
+caisse = pd.read_csv("caisse.csv", sep=";", parse_dates=["date"])
+lux = caisse[(caisse["kiosque"] == "Luxembourg") & (caisse["date"] >= "2026-01-01") & (caisse["date"].dt.dayofweek < 5)]
+fig, ax = plt.subplots(figsize=(6.4, 3.2))
+ax.hist(lux["attente"], bins=range(120, 345, 15), color="#0b6fae", edgecolor="white")
+m = lux["attente"].mean()
+ax.axvline(m, color="#e8141c")
+ax.text(m + 4, 33, f"moyenne : {m:.0f} s", color="#b30d13")
+ax.set_xlabel("Attente moyenne du jour, en secondes")
+ax.set_ylabel("Nombre de jours")
+ax.set_title("Deux bosses, et la moyenne tombe entre les deux", loc="left")
+plt.show()
+\`\`\`
+
+\`\`\`figure
+ia8/deux_bosses
+Kiosque de Luxembourg, jours de semaine de 2026. À gauche, avant septembre. À droite, après.
+\`\`\`
+
+Deux bosses veulent presque toujours dire **deux populations mélangées**. Ici, avant et après le terminal lent. Ailleurs : hommes et femmes, jour et nuit, deux machines. Quand on voit deux bosses, on cherche le tri qui les sépare.
+
+| Forme | Ce qu’elle suggère |
+| Une bosse au milieu | Beaucoup de petites causes, rien de spécial |
+| Deux bosses | Deux groupes mélangés |
+| Une longue queue à droite | Salaires, factures, durées : la médiane vaut mieux que la moyenne |
+| Un mur à gauche | Une limite naturelle, comme zéro |
+| Un pic tout seul au bout | Une valeur « fourre-tout », comme 999 |
+
+## La largeur des tranches
+
+Trop larges, tout se confond. Trop fines, le dessin devient une forêt de brins d’herbe. Il n’y a pas de bonne largeur unique : on en essaie trois, et l’on choisit des bornes rondes.
+
+\`\`\`python
+for largeur in (90, 15, 2):
+    n = pd.cut(lux["attente"], range(120, 345, largeur)).value_counts()
+    print(f"tranches de {largeur:2} s : {len(n):3} barres, la plus haute compte {n.max()} jours")
+\`\`\`
+
+\`\`\`resultat
+tranches de 90 s :   2 barres, la plus haute compte 150 jours
+tranches de 15 s :  14 barres, la plus haute compte 52 jours
+tranches de  2 s : 112 barres, la plus haute compte 12 jours
+\`\`\`
+
+Avec des tranches de 90 secondes, les deux bosses se touchent. Avec 2 secondes, on compte des grains de sel.
+
+## La boîte à moustaches
+
+Pour comparer plusieurs groupes, on résume chacun par une **boîte**. Elle tient en cinq nombres.
+
+%flux Lire une boîte : Bout de la moustache > Bord : un quart en dessous > Trait : la médiane > Bord : un quart au-dessus > Autre moustache
+
+La boîte contient donc la moitié des valeurs. Un point seul, au-delà des moustaches, est un jour bizarre.
+
+\`\`\`python
+import pandas as pd
+import matplotlib.pyplot as plt
+
+caisse = pd.read_csv("caisse.csv", sep=";", parse_dates=["date"])
+s = caisse[(caisse["date"] >= "2026-09-01") & (caisse["date"].dt.dayofweek < 5)]
+ordre = s.groupby("kiosque")["attente"].median().sort_values().index
+groupes = [s.loc[s["kiosque"] == k, "attente"] for k in ordre]
+fig, axes = plt.subplots(1, 2, figsize=(7.4, 3.2), sharey=True, sharex=True)
+b = axes[0].boxplot(groupes, orientation="horizontal", tick_labels=ordre, patch_artist=True, widths=.55,
+                    flierprops={"markersize": 3}, medianprops={"color": "#e8141c", "linewidth": 2})
+for boite in b["boxes"]:
+    boite.set(facecolor="#e3f1fa", edgecolor="#0b6fae")
+axes[0].set_title("Des boîtes", loc="left", fontsize=11)
+for i, g in enumerate(groupes, 1):
+    hauteur = [i + ((k * 37) % 41 - 20) / 80 for k in range(len(g))]
+    axes[1].scatter(g, hauteur, s=6, color="#0b6fae", alpha=.5, linewidths=0)
+axes[1].set_title("Les mêmes jours, un par un", loc="left", fontsize=11)
+for ax in axes:
+    ax.set_xlabel("attente (s)")
+plt.show()
+\`\`\`
+
+\`\`\`figure
+ia8/boites_clients
+Depuis septembre 2026. À gauche, le résumé. À droite, chaque jour est un point.
+\`\`\`
+
+La boîte est précise, mais elle demande un apprentissage. Devant un public qui ne la connaît pas, montrez les points. Tout le monde comprend un point : c’est un jour.
+
+!attention Une boîte cache les deux bosses. Elle dessine un beau rectangle là où il y a un trou. Avant de publier une boîte, regardez toujours l’histogramme.
+
+= Histogramme : Dessin qui compte combien de valeurs tombent dans chaque tranche d’une échelle.
+= Boîte à moustaches : Résumé d’une répartition par sa médiane, ses quarts et ses extrêmes.
+= Quartile : Valeur qui sépare un quart des observations des trois autres quarts.
+
+? Un histogramme montre deux bosses bien séparées. Que faites-vous d’abord ?
++ Chercher deux groupes mélangés dans les données
+~ Calculer la moyenne et la publier
+~ Élargir les tranches jusqu’à n’en voir qu’une
+~ Supprimer la bosse de droite
+> Les deux bosses sont l’information. Élargir les tranches la ferait disparaître.
+
+?! Une entreprise annonce un salaire moyen de 5 200 €. La médiane est de 3 900 €. Dessinez la répartition en une phrase, et dites quel dessin vous montreriez au personnel.
+> La moyenne dépasse nettement la médiane : il y a une longue queue à droite, quelques salaires très élevés. La plupart des gens gagnent moins que « la moyenne ».
+> Je montrerais un histogramme par tranches de 500 €, avec un seul trait, la médiane, et la phrase « la moitié du personnel gagne moins de 3 900 € ». Je regrouperais les plus hauts salaires dans une tranche « 10 000 € et plus », assez large pour que personne ne soit reconnu.
+
+!scene Odon réécrit son annonce. « Depuis septembre, à Luxembourg, un jour sur deux, l’attente dépasse quatre minutes quarante-cinq. » La dame de la file ne rit plus. Elle dit : « Merci. » C’est rare, dans une file.
+
+!retenir L’histogramme montre la forme, la boîte compare des groupes, les points montrent tout. Deux bosses veulent dire deux populations. On essaie plusieurs largeurs, et l’on regarde la forme avant de croire la moyenne.
+
+# Le nuage de points | 2
+
+« Quand il fait froid, on vend plus », affirme Ambroise. « Quand il fait chaud, les gens mangent des glaces. » C’est la sagesse du four, trente ans d’expérience. Hyacinthe la respecte beaucoup. Elle ouvre quand même le fichier des températures.
+
+## Deux mesures, un point par jour
+
+Un nuage met une mesure sur chaque axe. Chaque point est une observation : un jour, un client, un magasin.
+
+\`\`\`python
+import pandas as pd
+import matplotlib.pyplot as plt
+
+caisse = pd.read_csv("caisse.csv", sep=";", parse_dates=["date"])
+ventes = pd.read_csv("ventes.csv", sep=";", parse_dates=["date"])
+jour = ventes[ventes["kiosque"] == "Esch"].groupby("date")["vendus"].sum()
+d = caisse[(caisse["kiosque"] == "Esch") & (caisse["date"] >= "2026-01-01") & (caisse["date"].dt.dayofweek < 5)]
+d = d.set_index("date").assign(vendus=jour)
+aout = d.index.month == 8
+fig, ax = plt.subplots(figsize=(6.4, 3.6))
+ax.scatter(d.loc[~aout, "temperature"], d.loc[~aout, "vendus"], s=22, color="#0b6fae", alpha=.55, linewidths=0)
+ax.scatter(d.loc[aout, "temperature"], d.loc[aout, "vendus"], s=22, color="#e8141c", linewidths=0)
+ax.text(24.5, 262, "août", color="#b30d13", ha="right")
+ax.set_ylim(0)
+ax.set_xlabel("Température du matin (°C)")
+ax.set_ylabel("Bretzels vendus dans la journée")
+ax.set_title("La chaleur compte un peu, les vacances beaucoup", loc="left")
+plt.show()
+print("toute l'année :", round(d["temperature"].corr(d["vendus"]), 2))
+ecole = d[~d.index.month.isin([7, 8, 12])]
+print("sans juillet, août ni décembre :", round(ecole["temperature"].corr(ecole["vendus"]), 2))
+\`\`\`
+
+\`\`\`resultat
+toute l'année : -0.61
+sans juillet, août ni décembre : -0.42
+\`\`\`
+
+\`\`\`figure
+ia8/froid_ou_vacances
+Esch, jours de semaine de 2026. Les points rouges changent toute l'explication.
+\`\`\`
+
+Ambroise avait raison sur le chiffre : le lien existe. Il n’avait qu’une partie de la cause. En été, il fait chaud **et** les étudiants sont partis. Une fois les vacances retirées, il reste un lien, mais plus modeste.
+
+!retenir Dans un nuage, une troisième variable se cache souvent. Coloriez les points selon la saison, le lieu ou le type : l’explication apparaît parfois en rouge.
+
+## Lire la forme
+
+| Le nuage… | Se lit… |
+| Monte vers la droite | Les deux grandissent ensemble |
+| Descend | L’un grandit, l’autre diminue |
+| Est rond | Pas de lien visible |
+| Fait une courbe | Un lien, mais pas une droite : la corrélation le sous-estime |
+| Fait deux paquets | Deux groupes à séparer |
+| Est un éventail | La dispersion grandit avec la taille |
+
+La **corrélation** résume un lien droit par un nombre entre moins un et un. Zéro : aucun lien droit. Elle ne voit ni les courbes, ni les paquets, ni les intrus. Souvenez-vous des quatre frères.
+
+## Quand les points se cachent
+
+Avec des milliers de points, le nuage devient une tache. Trois remèdes.
+
+1. **La transparence.** Là où les points s’empilent, la couleur fonce.
+2. **Des points plus petits**, sans contour.
+3. **Des cases.** On découpe le plan en petits carrés, et l’on colorie selon le nombre de points. On obtient une carte de chaleur.
+
+Si les valeurs sont rondes, comme des notes de 1 à 5, tous les points tombent au même endroit. On les secoue alors un tout petit peu, au hasard. On l’écrit en note : « points légèrement décalés pour être visibles ».
+
+## Une droite au milieu
+
+On ajoute parfois une **droite de tendance**, celle qui passe au plus près des points. Elle aide l’œil, mais elle affirme. N’en mettez pas si le nuage est rond, si c’est une courbe, ou si un seul point la fait pencher. Et ne la prolongez jamais au-delà des données : à 60 degrés, on ne vend plus de bretzels. On vend de l’eau.
+
+= Nuage de points : Dessin où chaque observation est un point placé selon deux mesures.
+= Corrélation : Nombre entre moins un et un qui résume la force d’un lien en ligne droite.
+= Droite de tendance : Droite passant au plus près d’un nuage de points.
+
+? Dans un nuage, les points de juillet et d’août forment un paquet à part. Que faire ?
++ Les colorier et regarder le lien sans eux
+~ Les supprimer sans le dire
+~ Tracer une droite qui passe par tous
+~ Passer au camembert
+> Le paquet révèle une cause cachée. On la montre, on ne l’efface pas.
+
+?! Un hôpital trouve que plus un service a d’infirmières, plus il a de décès. Quel est le piège, et comment colorier le nuage pour le montrer ?
+> La troisième variable est la **gravité** des malades. Les soins intensifs ont beaucoup d’infirmières parce que les patients y sont très malades. Ce ne sont pas les infirmières qui causent les décès.
+> On colorie les points selon le type de service : urgences vitales, chirurgie, maternité. À l’intérieur de chaque couleur, on regarde si le lien existe encore. On s’attend à le voir s’annuler, voire s’inverser. Sans la couleur, quelqu’un aurait proposé de supprimer des postes pour sauver des vies.
+
+!scene Ambroise contemple les points rouges. « Donc, mon froid, c’était surtout le mois d’août. » Il retourne au four, un peu triste. Trente ans de sagesse. « Mais tu avais vu qu’il se passait quelque chose », dit Hyacinthe. « C’est la moitié du travail. » Il se redresse. L’autre moitié peut bien être faite par une machine.
+
+!retenir Le nuage montre un lien entre deux mesures. On lit sa forme avant de calculer la corrélation, on colorie pour trouver la variable cachée, et l’on ne prolonge pas une droite là où il n’y a plus de points.
+
+# La carte, quand le lieu compte | 2
+
+Odon veut une carte du Luxembourg, avec les kiosques dessus. « Pour quoi faire ? » demande Hyacinthe. « Pour voir où ils sont. » Elle désigne la fenêtre. Six kiosques, dont un en face. Il réfléchit encore. « Pour voir où il en manque. » Là, oui. Cela mérite une carte.
+
+## La carte répond à « où ? », et à rien d’autre
+
+Une carte séduit toujours. C’est son danger. Elle occupe la moitié de l’écran, et montre souvent que la capitale est au centre du pays, ce que tout le monde savait.
+
+| Utilisez une carte si… | Préférez des barres si… |
+| Les voisins se ressemblent, une tache apparaît | Vous voulez savoir qui est premier |
+| Vous cherchez un trou à combler | Il y a moins de dix lieux |
+| Le lecteur cherche **chez lui** | Les lieux ont des tailles très différentes |
+| La distance ou le trajet compte | Deux années sont à comparer |
+
+## Le grand canton vide
+
+La carte coloriée par zone a un vieux défaut : les grandes zones attirent l’œil, même si personne n’y habite. Au Luxembourg, les cantons du nord occupent beaucoup de papier. Le canton d’Esch-sur-Alzette, tout en bas, est petit et rempli de monde.
+
+Deux règles protègent le lecteur.
+
+1. **On colorie un taux, jamais un nombre.** « Clients pour 1 000 habitants », pas « clients ». Sinon, on dessine une carte de la population.
+2. **Pour un nombre, des ronds.** Un cercle posé sur chaque lieu, de surface proportionnelle.
+
+\`\`\`python
+import matplotlib.pyplot as plt
+
+lieux = {  # longitude, latitude, recettes 2026 en milliers d'euros (positions approchées)
+    "Luxembourg": (6.13, 49.61, 800), "Esch": (5.98, 49.50, 376), "Bettembourg": (6.10, 49.52, 233),
+    "Ettelbruck": (6.10, 49.85, 274), "Belval": (5.94, 49.485, 205), "Wasserbillig": (6.50, 49.71, 100)}
+ecart = {"Belval": (-.17, -.065), "Esch": (-.10, .075), "Bettembourg": (.07, -.05)}
+fig, ax = plt.subplots(figsize=(4.6, 5))
+for nom, (x, y, r) in lieux.items():
+    ax.scatter(x, y, s=r * 1.6, color="#0b6fae", alpha=.75, edgecolor="white", linewidth=1.5)
+    dx, dy = ecart.get(nom, (.10, .02))
+    ax.text(x + dx, y + dy, f"{nom}\\n{r} k€", va="center", fontsize=10)
+ax.set_xlim(5.70, 6.75)
+ax.set_ylim(49.38, 50.12)
+ax.set_aspect(1.54)
+ax.axis("off")
+ax.text(5.72, 50.03, "Rien au nord\\nd'Ettelbruck", color="#b30d13", fontsize=11, fontweight="bold")
+plt.show()
+\`\`\`
+
+\`\`\`figure
+ia8/carte_des_kiosques
+Un croquis suffit : six ronds, et une grande place vide. C'est elle, la réponse.
+\`\`\`
+
+La carte officielle, avec les frontières, viendra plus tard. Pour décider si l’on cherche un local dans le nord, ce croquis fait déjà le travail.
+
+## Colorier sans mentir
+
+| Choix | Bon réflexe |
+| Nombre de classes | Quatre ou cinq nuances, pas dix |
+| Bornes | Rondes, et écrites dans la légende |
+| Couleurs | Une seule teinte, du clair au foncé |
+| Autour d’un milieu, comme zéro | Deux teintes opposées et un gris au centre |
+| Pas de donnée | Une hachure ou un gris à part, **jamais** la couleur du zéro |
+
+Les bornes changent tout. Avec les mêmes chiffres, on fait une carte rassurante ou inquiétante en déplaçant une limite. Quand on lit la carte de quelqu’un d’autre, on commence donc par la légende.
+
+## Les petits détails du lieu
+
+Un même endroit s’écrit de vingt façons : « Esch », « Esch-sur-Alzette », « Esch/Alzette », « Esch-Uelzecht ». Il y a aussi Esch-sur-Sûre, qui n’a rien à voir. Avant toute carte, il faut un **code unique** par commune, venu d’une source officielle. Sinon, trois kiosques se retrouvent au bord d’un lac.
+
+!luxembourg Le portail public data.public.lu propose les limites des communes et des cantons, et le géoportail national permet de vérifier une position. Regardez la licence indiquée sur chaque fichier, et citez la source sous la carte.
+
+!attention Un point sur une carte peut désigner une **personne**. L’adresse d’un client, le domicile d’un patient : on n’affiche jamais cela. On regroupe par commune, et l’on cache les communes qui comptent moins de cinq ou dix cas.
+
+= Carte choroplèthe : Carte où chaque zone est coloriée selon une valeur, de préférence un taux.
+= Géocodage : Transformation d’une adresse en coordonnées.
+
+? On veut montrer le nombre de clients par canton. Quel dessin ?
++ Des ronds proportionnels, ou un taux si l’on colorie les zones
+~ Des zones coloriées selon le nombre
+~ Des zones coloriées au hasard, avec le nombre écrit
+~ Un camembert par canton
+> Colorier un nombre revient à dessiner la population et la surface des cantons.
+
+?! Une carte montre « les accidents par canton ». Luxembourg est rouge foncé, Vianden est très clair. Le journal titre : « La capitale, dangereuse. » Donnez deux objections, et le chiffre qu’il faudrait colorier.
+> Première objection : la capitale a bien plus d’habitants, et surtout des dizaines de milliers de personnes qui viennent y travailler chaque jour. Plus de monde, plus d’accidents. Seconde objection : Vianden est petit, donc son chiffre bouge énormément d’une année à l’autre. Un accident de plus peut le faire passer pour dangereux ou très sûr.
+> Le bon chiffre rapporte les accidents à l’**exposition** : le nombre pour un million de kilomètres parcourus, sur plusieurs années. S’il n’existe pas, on prend les accidents pour 1 000 personnes présentes, et on l’écrit.
+
+!scene Nanette punaise le croquis au mur. Elle regarde le vide, en haut. « Clervaux », dit-elle. « Troisvierges. » Odon calcule déjà un loyer. Tendance, elle, avance vers le nord de l’atelier, à son rythme. Elle y sera avant le permis de construire.
+
+!retenir La carte répond à « où ? ». On colorie un taux avec une seule teinte, on met des ronds pour un nombre, et l’on montre les données absentes. Pour un classement, des barres. Pour des personnes, on regroupe.
+
+# Le tableau bien fait | 2
+
+Mme Zens n’aime pas les graphiques. Elle aime les tableaux. Les siens ont des cadres, des doubles cadres, un fond jaune, un fond vert, et des centimes partout. « On dirait une grille de mots croisés tombée dans la peinture », dit Ambroise. Il y a pourtant une très bonne idée dessous.
+
+## Quand le tableau gagne
+
+On choisit un tableau quand le lecteur cherche **sa ligne**, quand il faut une **valeur exacte**, ou quand les colonnes ont des **unités différentes**. Un relevé de paie est un tableau. Un horaire de train aussi. Personne ne souhaite un camembert des départs.
+
+## Enlever d’abord
+
+Avant.
+
+\`\`\`feuille
+| KIOSQUE | RECETTES (EUR) | VAR. | Perte (taux) |
+| belval | 19086,9 | 0,4728 | 0,1457 |
+| Bettembourg | 21621,8 | 0,1595 | 0,0863 |
+| ESCH | 34818,3 | 0,1447 | 0,0775 |
+| Ettelbruck | 22990,8 | -0,0294 | 0,0291 |
+| Luxembourg | 64407,4 | 0,003 | 0,0589 |
+\`\`\`
+
+Après, avec huit gestes.
+
+| Kiosque | Recettes | Sur un an | Pertes |
+| Luxembourg | 64 400 € | = | 5,9 % |
+| Esch | 34 800 € | + 14 % | 7,7 % |
+| Ettelbruck | 23 000 € | − 3 % | **2,9 %** |
+| Bettembourg | 21 600 € | + 16 % | 8,6 % |
+| Belval | 19 100 € | + 47 % | **14,6 %** |
+
+1. **Triez** par la colonne la plus importante, pas par l’alphabet.
+2. **Alignez** les nombres à droite, les mots à gauche.
+3. **Arrondissez** : trois chiffres utiles suffisent presque toujours.
+4. **Écrivez l’unité** une seule fois, ou collée au nombre, mais toujours de la même façon.
+5. **Enlevez les traits** verticaux. L’espace sépare très bien.
+6. **Une ligne fine** sous les titres, une autre avant le total.
+7. **Mettez en gras** une ou deux cases, celles dont vous allez parler.
+8. **Écrivez une phrase** au-dessus : « Ettelbruck ne jette plus rien, Belval jette encore trop. »
+
+!retenir Dans un tableau, on compare en descendant une colonne, pas en traversant une ligne. Mettez donc dans une même **colonne** ce que l’on doit comparer.
+
+## Des dessins dans les cases
+
+Un tableau peut contenir de tout petits dessins. Une barre dans la case, une minuscule courbe au bout de la ligne. Cette courbe minuscule, sans axe, s’appelle une **courbe miniature**.
+
+\`\`\`bord
+titre Novembre 2026
+carte Esch, bretzels vendus | 11 578 | +7 % sur un an | bien | 11224 10456 10338 8884 6064 10996 11554 11578
+carte Ettelbruck, bretzels vendus | 7 599 | −9 % sur un an | mal | 8762 8365 6859 5821 5538 7304 7688 7599
+note Courbes d'avril à novembre 2026
+\`\`\`
+
+Elle ne sert pas à lire une valeur. Elle sert à répondre à : « C’est une habitude, ou un accident ? » Un nombre dit où l’on est. La petite courbe dit d’où l’on vient.
+
+## Le tableau que l’on fabrique en Python
+
+\`\`\`python
+import pandas as pd
+
+ventes = pd.read_csv("ventes.csv", sep=";", parse_dates=["date"])
+nov = ventes[ventes["date"].dt.month == 11].assign(ca=lambda t: t["prix"] * t["vendus"])
+t = nov.pivot_table(index="kiosque", columns=nov["date"].dt.year, values="ca", aggfunc="sum")
+t = t.sort_values(2026, ascending=False)
+
+def lisible(ligne):
+    ici, avant = ligne[2026], ligne[2025]
+    evolution = "nouveau" if pd.isna(avant) else f"{100 * (ici / avant - 1):+.0f} %"
+    return pd.Series({"recettes": f"{round(ici, -2):,.0f} €".replace(",", " "), "sur un an": evolution})
+
+print(t.apply(lisible, axis=1).to_string())
+\`\`\`
+
+\`\`\`resultat
+              recettes sur un an
+kiosque
+Luxembourg    64 400 €      +0 %
+Esch          34 800 €     +14 %
+Ettelbruck    23 000 €      -3 %
+Bettembourg   21 600 €     +16 %
+Belval        19 100 €     +47 %
+Wasserbillig  12 700 €   nouveau
+\`\`\`
+
+Remarquez Wasserbillig : « nouveau », et non une case vide, un zéro ou « NaN ». Une case vide pose une question au lecteur. Un mot y répond.
+
+## Le grand tableau
+
+Au-delà d’une quinzaine de lignes, prévoyez l’usage : titres qui restent en haut quand on descend, recherche, tri, et un bouton pour l’emporter dans un tableur. Au-delà de cent lignes, demandez-vous si l’on vous réclame un tableau, ou une liste d’exceptions.
+
+= Courbe miniature : Très petite courbe sans axe, placée dans une case ou à côté d’un nombre.
+= Chiffre significatif : Chiffre d’un nombre qui apporte une information utile au lecteur.
+
+? Pourquoi aligner les nombres à droite ?
++ Les unités, dizaines et centaines tombent les unes sous les autres
+~ Parce que l’on lit de droite à gauche
+~ Pour économiser de l’encre
+~ C’est une obligation légale
+> Un nombre plus long dépasse alors à gauche : on voit qu’il est plus grand avant même de le lire.
+
+?! Un tableau compare quatre fournisseurs, en lignes, sur huit critères, en colonnes, avec des notes sur 20 à deux décimales. Il servira à choisir l’un d’eux en réunion. Proposez cinq changements.
+> Un : je mets les fournisseurs en **colonnes** et les critères en lignes, car on compare les fournisseurs critère par critère. Attention : la règle dit de comparer en descendant, donc je peux aussi garder les lignes si l’on compare surtout les notes d’un même critère. Je teste les deux avec un collègue, et je garde celle où il répond le plus vite.
+> Deux : j’arrondis les notes à l’unité, 14 et non 14,37. Trois : je trie les critères par importance, et j’enlève ceux qui ne départagent personne. Quatre : je mets en gras la meilleure note de chaque critère. Cinq : j’ajoute une ligne « Prix » avec son unité, à part, car ce n’est pas une note. Et j’écris au-dessus la question : « Qui choisir ? »
+
+!scene Mme Zens présente son nouveau tableau. Blanc, trié, deux cases en gras. Un silence. Puis Evrard demande : « Pourquoi Ettelbruck est en gras ? » Il a trouvé la bonne question en trois secondes. Avec le fond jaune, il avait mis un an.
+
+!retenir Le tableau sert à trouver une valeur exacte. On trie, on aligne à droite, on arrondit, on enlève les cadres et l’on met en gras une ou deux cases. Une case vide s’explique toujours par un mot.
+
+# Les petits multiples | 2
+
+Six kiosques, douze mois, deux années. Hyacinthe met tout sur un graphique. Douze courbes. Évidemment, elles s’emmêlent. Ambroise tourne la feuille dans un sens, puis dans l’autre. « C’est une jolie nappe », dit-il gentiment.
+
+## Un dessin par groupe, tous pareils
+
+Le remède tient en une phrase : au lieu d’un graphique compliqué, plusieurs graphiques simples, **identiques**, rangés en grille. On les appelle des **petits multiples**. On apprend à lire le premier. Les autres sont gratuits.
+
+\`\`\`python
+import pandas as pd
+import matplotlib.pyplot as plt
+
+ventes = pd.read_csv("ventes.csv", sep=";", parse_dates=["date"])
+v = ventes[(ventes["date"] >= "2026-01-01") & (ventes["date"] < "2026-12-01")]
+m = v.pivot_table(index=v["date"].dt.month, columns="kiosque", values="vendus", aggfunc="sum")
+base = 100 * m / m.loc[4]
+fig, axes = plt.subplots(2, 3, figsize=(7.4, 4.2), sharex=True, sharey=True)
+for ax, k in zip(axes.flat, ["Luxembourg", "Esch", "Bettembourg", "Belval", "Ettelbruck", "Wasserbillig"]):
+    ax.plot(base.index, base, color="#d5dae0", linewidth=1)
+    ax.plot(base.index, base[k], color="#e8141c" if k == "Ettelbruck" else "#0b6fae", linewidth=2.2)
+    ax.set_title(k, loc="left", fontsize=11, fontweight="bold")
+    ax.set_xticks([1, 4, 7, 11], ["janv.", "avr.", "juil.", "nov."])
+axes[0, 0].set_ylim(0, 160)
+fig.suptitle("Ettelbruck décroche dès juin, avant les vacances", x=.02, ha="left", fontsize=12)
+fig.tight_layout()
+plt.show()
+\`\`\`
+
+\`\`\`figure
+ia8/petits_multiples
+Bretzels vendus, avril 2026 = 100. En gris, les cinq autres kiosques, pour comparer sans tourner la tête.
+\`\`\`
+
+Chaque case garde les autres kiosques en gris clair. On voit le sujet, et sa place dans le groupe.
+
+## Trois règles
+
+1. **Même axe partout.** Sinon, le petit kiosque a l’air aussi grand que le premier. Si l’on veut comparer des formes et non des tailles, on passe en base 100, comme ici.
+2. **Un ordre qui parle.** Par taille, par région, ou par urgence. Pas par alphabet.
+3. **Rien de répété.** Une seule légende, un seul nom d’axe, des titres courts. Le contenu a besoin de la place.
+
+| Nombre de groupes | Ce qui marche |
+| 1 à 4 | Un seul graphique, noms au bout des courbes |
+| 5 à 20 | Petits multiples |
+| Plus de 20 | Carte de chaleur, ou les cinq plus surprenants |
+
+## Même échelle, ou chacun la sienne ?
+
+C’est le seul vrai débat. Avec la même échelle, on compare les **tailles**. Avec des échelles libres, on compare les **formes**, mais on trompe le lecteur pressé. Compromis honnête : même échelle, et base 100. Si vous gardez des échelles libres, écrivez-le en toutes lettres sous le titre.
+
+## Aussi pour des barres, des cartes, des tableaux
+
+Le principe vaut pour tout. Douze petites cartes, une par mois, montrent une épidémie qui avance. Sept histogrammes, un par jour de la semaine, montrent l’heure de pointe. Le photographe anglais Eadweard Muybridge a fait des petits multiples avec un cheval au galop, vers 1878. On a enfin su si les quatre pieds quittaient le sol ensemble. Oui.
+
+= Petits multiples : Série de graphiques identiques, un par groupe, rangés en grille avec les mêmes axes.
+
+? Vous affichez neuf magasins en petits multiples avec des axes différents. Quel est le risque ?
++ Croire qu’un petit magasin vend autant qu’un grand
+~ Que le fichier soit trop lourd
+~ Que les couleurs manquent
+~ Aucun, c’est la règle
+> L’œil compare les hauteurs d’une case à l’autre. Si l’axe change, il compare n’importe quoi.
+
+?! Un lycée veut montrer les notes de douze classes en cinq matières. On vous propose un graphique de soixante barres. Imaginez deux grilles différentes, et dites quelle question chacune éclaire.
+> Première grille : **une case par matière**, douze barres triées dans chaque case, la même échelle de 0 à 20. Elle répond à « dans telle matière, quelles classes ont du mal ? ». Elle est utile au professeur de la matière.
+> Seconde grille : **une case par classe**, cinq barres dans chaque, toujours dans le même ordre de matières. Elle répond à « quel est le profil de telle classe ? ». Elle est utile au professeur principal. Même données, deux lecteurs, deux grilles. Dans les deux, je mets la moyenne du lycée en petit trait gris.
+
+!scene Ambroise suit du doigt la ligne rouge d’Ettelbruck. Avril, mai, juin. Elle tombe un mois avant les autres, et elle ne retrouve pas son niveau. « Il s’est passé quelque chose en juin », dit-il. Hyacinthe ne répond rien. Elle attend que le mot « prime » arrive tout seul. Il arrive.
+
+!retenir Quand un graphique est trop plein, on le découpe en plusieurs petits, identiques et bien rangés. Même axe pour tous, le reste du groupe en gris, et un ordre qui a du sens.
+
+# Avant, après, et l’écart | 2
+
+Nanette veut savoir ce qui a changé en un an. On lui montre deux séries de barres côte à côte. Elle regarde la première, la deuxième, la première, la deuxième. « On dirait un match de tennis », soupire-t-elle. Son cou fait mal.
+
+## Dessiner la différence
+
+La question est « qu’est-ce qui a changé ? ». Alors, on dessine le **changement**, et non les deux états.
+
+| Dessin | Montre bien | Limite |
+| Deux barres côte à côte | Les niveaux | Le lecteur fait la soustraction |
+| Barres d’écart | Le changement seul | On perd le niveau |
+| Haltère : deux points reliés | Les deux à la fois | Se lit moins vite |
+| Pente : deux colonnes de points reliés | Qui passe devant qui | Vite emmêlé au-delà de dix lignes |
+
+## L’haltère
+
+\`\`\`python
+import pandas as pd
+import matplotlib.pyplot as plt
+
+ventes = pd.read_csv("ventes.csv", sep=";", parse_dates=["date"])
+nov = ventes[ventes["date"].dt.month == 11]
+g = nov.groupby([nov["date"].dt.year, "kiosque"])[["vendus", "invendus"]].sum()
+taux = (100 * g["invendus"] / (g["vendus"] + g["invendus"])).unstack(0).dropna().sort_values(2026)
+fig, ax = plt.subplots(figsize=(6.4, 2.9))
+for i, (k, ligne) in enumerate(taux.iterrows()):
+    fort = k == "Ettelbruck"
+    ax.plot([ligne[2025], ligne[2026]], [i, i], color="#e8141c" if fort else "#b9c0ca", linewidth=3, zorder=1)
+    ax.scatter(ligne[2025], i, s=60, color="white", edgecolor="#5b616b", zorder=2)
+    ax.scatter(ligne[2026], i, s=60, color="#e8141c" if fort else "#0b6fae", zorder=3)
+ax.set_yticks(range(len(taux)), taux.index)
+ax.set_xlim(0, 17)
+ax.set_xlabel("Bretzels jetés, en % des bretzels cuits. Rond blanc : 2025. Rond plein : 2026.")
+ax.set_title("Seul Ettelbruck a vraiment changé", loc="left")
+plt.show()
+print(taux.round(1).to_string())
+\`\`\`
+
+\`\`\`resultat
+date         2025  2026
+kiosque
+Ettelbruck    9.3   2.9
+Luxembourg    6.1   5.9
+Esch          8.3   7.7
+Bettembourg   8.9   8.6
+Belval       15.4  14.6
+\`\`\`
+
+\`\`\`figure
+ia8/halteres
+Pertes de novembre, avant et après. La longueur de la barre dit l'effort, sa position dit le niveau.
+\`\`\`
+
+En un regard : Ettelbruck a fondu, les autres ont à peine bougé, et Belval reste loin à droite. Avec deux séries de barres, il aurait fallu cinq soustractions.
+
+## La pente
+
+Quand on s’intéresse aux **rangs**, on relie deux colonnes. Une pente qui croise les autres raconte un dépassement.
+
+\`\`\`graphe
+titre Bettembourg rattrape Ettelbruck
+unité bretzels vendus en novembre
+types courbe barres
+réglages couleurs noms type
+départ type=courbe couleurs=accent noms=bout
+accent Bettembourg
+| Année | Bettembourg | Ettelbruck | Belval |
+| 2025 | 6 596 | 8 381 | 4 603 |
+| 2026 | 7 140 | 7 599 | 6 311 |
+\`\`\`
+
+## Choisir l’écart : en nombre ou en pour cent ?
+
+Belval a gagné 1 708 bretzels en un an, soit 37 %. Esch en a gagné 793, soit 7 %. Qui a le mieux réussi ? Pour remplir le four, on regarde le **nombre**. Pour juger un effort, on regarde le **pourcentage**. Pour ne pas se tromper, on montre les deux, et l’on rappelle que Belval n’avait pas trois mois d’existence en novembre 2025.
+
+!attention « Plus 200 % » sur un tout petit nombre fait un titre magnifique et une décision idiote. Passer de deux à six clients, c’est plus 200 %. C’est aussi quatre personnes, dont peut-être la même famille.
+
+## Les hausses et les baisses
+
+Pour des écarts, le zéro est au **milieu**. Les baisses vont à gauche, les hausses à droite. Deux couleurs suffisent, et l’on ajoute le signe devant le nombre, car tout le monde ne voit pas les couleurs. Surtout, demandez-vous si une hausse est une **bonne nouvelle**. Des ventes qui montent, oui. Une attente qui monte, non. Dans ce cas, c’est la hausse qui doit être rouge.
+
+= Graphique en haltère : Dessin où deux points reliés montrent la même mesure à deux moments ou pour deux groupes.
+= Graphique en pente : Dessin où chaque ligne relie la valeur d’avant à la valeur d’après.
+
+? Vous voulez montrer quels services ont le plus réduit leurs retards. Quel dessin choisir ?
++ Des barres d’écart triées, ou des haltères
+~ Deux camemberts, avant et après
+~ Un seul nombre total
+~ Une carte
+> Le sujet de la phrase est la réduction. C’est elle qu’il faut dessiner.
+
+?! Un club de sport compare 2025 et 2026 : natation 400 puis 420 membres, escalade 60 puis 120, tennis 250 puis 235. Rédigez deux titres vrais qui racontent des histoires opposées, puis celui que vous choisiriez.
+> Titre A : « L’escalade double. » Titre B : « La natation reste, de loin, le premier sport. » Les deux sont vrais. Le premier parle du changement, le second du niveau.
+> Titre choisi : « Le club gagne 65 membres, presque tous à l’escalade. » Vérification : 420 + 120 + 235 = 775, contre 710, donc 65 de plus, dont 60 à l’escalade. Il donne le total, le changement et sa source. Un haltère par sport suffit à l’illustrer. Et le tennis mérite une question, pas encore une alarme.
+
+!scene Nanette regarde les haltères. Son cou reste droit. « Evrard ne jette presque plus rien », dit-elle. « C’est merveilleux. » Hyacinthe ouvre la bouche, la referme, puis dit : « Pour l’instant, c’est surtout étrange. » Elle a encore un graphique dans son sac : celui des kiosques vides à dix heures.
+
+!retenir Si la question porte sur un changement, on dessine le changement. Barres d’écart pour l’effet, haltères pour le niveau et l’effet, pentes pour les dépassements. On donne le nombre et le pourcentage, et l’on vérifie si une hausse est une bonne nouvelle.
+
+# Suivre un parcours, étape par étape | 2
+
+Nanette a ouvert la commande en ligne : on paie sur son téléphone, on prend son bretzel sans faire la queue. En novembre, dix mille personnes ont ouvert la page. Six cents ont mangé un bretzel. « Où sont passées les autres ? » demande Ambroise en regardant sous la table.
+
+## L’entonnoir des étapes
+
+Un parcours est une suite d’étapes. À chaque étape, des gens partent. On dessine le nombre de personnes restantes, étape par étape. La silhouette ressemble à un entonnoir, d’où son nom.
+
+\`\`\`python
+import pandas as pd
+import matplotlib.pyplot as plt
+
+etapes = pd.Series({"Ouvre la page": 10000, "Choisit un bretzel": 5200, "Choisit une heure": 4700,
+                    "Crée un compte": 1450, "Paie": 690, "Vient le chercher": 612})
+passe = 100 * etapes / etapes.shift()
+t = pd.DataFrame({"personnes": etapes, "passent": passe.round(0), "sur le total": (etapes / 100).round(1)})
+print(t.fillna("").to_string())
+r = etapes[::-1]
+pire = passe.idxmin()
+fig, ax = plt.subplots(figsize=(6.4, 3.2))
+ax.barh(r.index, r, color=["#e8141c" if e == pire else "#0b6fae" for e in r.index], height=.7)
+for i, (e, n) in enumerate(r.items()):
+    suite = "" if pd.isna(passe[e]) else f"   ({passe[e]:.0f} % passent)"
+    ax.text(n + 120, i, f"{n:,}".replace(",", " ") + suite, va="center")
+ax.set_xlim(0, 12800)
+ax.set_xticks([])
+ax.spines[["bottom", "left"]].set_visible(False)
+ax.tick_params(length=0)
+ax.set_title("Demander un compte fait fuir sept personnes sur dix", loc="left")
+plt.show()
+\`\`\`
+
+\`\`\`resultat
+                    personnes passent  sur le total
+Ouvre la page           10000                 100.0
+Choisit un bretzel       5200    52.0          52.0
+Choisit une heure        4700    90.0          47.0
+Crée un compte           1450    31.0          14.5
+Paie                      690    48.0           6.9
+Vient le chercher         612    89.0           6.1
+\`\`\`
+
+\`\`\`figure
+ia8/parcours
+La barre rouge n'est pas la plus petite. C'est celle où l'on perd la plus grande part.
+\`\`\`
+
+Attention à la lecture. L’étape la plus **courte** est toujours la dernière. L’étape la plus **grave** est celle où le taux de passage s’effondre. Ici, le compte. Le nombre brut accuse le comptoir. Le taux accuse le formulaire.
+
+!retenir Dans un entonnoir, on regarde le taux de passage d’une étape à la suivante. La réparation commence là où ce taux est le plus bas, à condition que beaucoup de gens y arrivent.
+
+## Le gain possible
+
+Avant de réparer, on calcule ce que l’on gagnerait. Si, sans compte obligatoire, 60 % des gens passaient au lieu de 31 %, et si la suite ne changeait pas, combien de bretzels en plus ?
+
+\`\`\`feuille
+| Étape | Aujourd'hui | Passage | Sans compte | Résultat |
+| Choisit une heure | 4700 | | | 4700 |
+| Crée un compte | 1450 | =B3/B2 {%} | 0,60 {%} | =E2*D3 |
+| Paie | 690 | =B4/B3 {%} | =C4 {%} | =E3*D4 |
+| Vient le chercher | 612 | =B5/B4 {%} | =C5 {%} | =E4*D5 |
+\`\`\`
+
+On passe de 612 à environ 1 190 bretzels. C’est une **estimation**, pas une promesse : les nouveaux arrivés seront peut-être moins décidés, et paieront moins. Elle suffit pourtant à dire que ce travail passe avant la nouvelle photo de la page d’accueil.
+
+## Les flux qui se séparent
+
+Quand un parcours se divise, on dessine des **rubans** dont l’épaisseur représente la quantité. On l’appelle diagramme de Sankey, du nom d’un ingénieur irlandais. Il est superbe pour l’énergie d’une maison ou le budget d’une commune.
+
+| Il marche si… | Il échoue si… |
+| Le total se conserve d’un bout à l’autre | Des choses apparaissent ou disparaissent sans explication |
+| Il y a moins de dix rubans | Les rubans se croisent partout |
+| Un ruban domine | Tous se ressemblent |
+
+Le plus célèbre raconte la campagne de Russie de Napoléon. L’ingénieur Charles Joseph Minard l’a dessiné en 1869. À l’aller, un ruban large. Au retour, un fil. Personne n’a besoin de légende pour avoir froid.
+
+## Compter des personnes, pas des clics
+
+Un même client qui ouvre la page quatre fois compte-t-il pour quatre ? Selon la réponse, le taux change du tout au tout. Décidez, écrivez-le, et tenez-vous-y. Décidez aussi du **délai** : quelqu’un qui paie trois jours plus tard a-t-il abandonné ?
+
+= Entonnoir de conversion : Suite d’étapes d’un parcours, avec le nombre de personnes qui restent à chacune.
+= Taux de passage : Part des personnes d’une étape qui atteignent l’étape suivante.
+= Diagramme de Sankey : Dessin où des rubans d’épaisseur proportionnelle relient des étapes ou des postes.
+
+? Étape 1 : 1 000 personnes. Étape 2 : 900. Étape 3 : 300. Étape 4 : 240. Où chercher d’abord ?
++ Entre l’étape 2 et l’étape 3
+~ À l’étape 4, la plus petite
+~ À l’étape 1
+~ Partout également
+> 900 vers 300 : une personne sur trois passe. Ailleurs, 90 % et 80 %.
+
+?! Une administration suit les demandes d’aide : 2 000 dossiers commencés, 1 700 envoyés, 1 650 complets, 1 600 acceptés, 1 580 payés. Le directeur est fier. Une assistante sociale dit que l’essentiel se passe avant. Que faut-il ajouter au dessin ?
+> Il manque la première barre : les personnes qui **ont droit** à l’aide. Si elles sont 9 000, l’étape la plus grave n’est dans aucun de ces chiffres : 7 000 personnes n’ont jamais commencé. On appelle cela le non-recours.
+> Un entonnoir commence toujours là où l’on a commencé à compter. Avant de le lire, demandez : « Qu’y a-t-il au-dessus ? » J’ajouterais donc une barre estimée, hachurée, avec sa source et le mot « estimation ».
+
+!scene « On enlève le compte », décide Nanette. Le prestataire proteste : sans compte, pas d’adresses, sans adresses, pas de lettre d’information. « Combien de gens lisent la lettre ? » Il cherche. « Quarante. » Nanette regarde la barre rouge. Trois mille personnes. « On enlève le compte », répète-t-elle.
+
+!retenir On suit un parcours avec un entonnoir, en regardant le taux de passage. On estime le gain avant de réparer, on compte des personnes, et l’on se demande toujours qui manque avant la première étape.
+
+# Objectif : où en est-on ? | 2
+
+Un magasin voisin a installé un cadran de voiture sur son écran. L’aiguille est dans le vert. Personne ne sait ce que veut dire le vert. « C’est rassurant », dit Odon. « C’est décoratif », dit Hyacinthe. Mme Zens demande où est la ceinture de sécurité.
+
+## La barre et son repère
+
+Pour comparer un résultat à un but, il faut trois choses : le résultat, le but, et une idée de ce qui est normal. Une seule barre peut porter les trois. On l’appelle **graphique à puce**, ou “bullet chart”. L’expert Stephen Few l’a proposé pour remplacer les cadrans.
+
+\`\`\`python
+import matplotlib.pyplot as plt
+
+lignes = [("Pertes (%)", 8.1, 6, 12, [6, 9, 12]), ("Attente à Luxembourg (s)", 291, 180, 360, [180, 240, 360]),
+          ("Recettes (milliers d'€)", 175.6, 170, 220, [130, 170, 220])]
+fig, axes = plt.subplots(3, 1, figsize=(6.6, 3.4))
+for ax, (nom, v, but, haut, zones) in zip(axes, lignes):
+    for z, c in zip(zones[::-1], ["#eef0f3", "#dfe3e8", "#cbd1d9"]):
+        ax.barh(0, z, color=c, height=.9)
+    rate = v > but if nom[0] in "PA" else v < but
+    ax.barh(0, v, color="#e8141c" if rate else "#0b6fae", height=.34)
+    ax.plot([but, but], [-.36, .36], color="black", linewidth=3)
+    ax.set_xlim(0, haut)
+    ax.set_yticks([])
+    ax.spines[:].set_visible(False)
+    ax.tick_params(length=0, labelsize=9)
+    ax.set_title(f"{nom} : {str(v).replace('.', ',')}", loc="left", fontsize=11)
+fig.tight_layout()
+plt.show()
+\`\`\`
+
+\`\`\`figure
+ia8/puces
+Novembre 2026. Barre : le résultat. Trait noir : l'objectif. Fonds gris : bien, moyen, mauvais.
+\`\`\`
+
+Trois objectifs dans la place d’un seul cadran. Le lecteur compare une longueur à un trait. C’est ce que l’œil fait le mieux.
+
+## Le sens du bien
+
+Pour les recettes, dépasser le trait est une bonne nouvelle. Pour l’attente, c’est l’inverse. Un tableau qui mélange les deux doit **le dire**. Trois façons, de la plus simple à la plus fine.
+
+1. Écrire l’objectif avec un mot : « au plus 180 secondes », « au moins 170 000 € ».
+2. Colorier selon la réussite, et non selon la hausse.
+3. Ajouter un signe : une coche, un point d’exclamation. Pour ceux qui ne voient pas la couleur.
+
+\`\`\`graphe
+consigne L'objectif est de rester sous 180 secondes. Montrez qui le tient, et qui ne le tient pas.
+titre Attente du matin, novembre 2026
+message Un seul kiosque dépasse trois minutes
+unité secondes
+types barres colonnes
+réglages repere tri couleurs titre
+départ type=barres couleurs=toutes
+repère 180 :: Objectif : 180 s
+accent Luxembourg
+but repere=oui tri=oui couleurs=accent titre=message
+bravo Le trait donne la règle, la couleur donne l'exception.
+| Kiosque | Attente |
+| Belval | 119 |
+| Bettembourg | 116 |
+| Luxembourg | 291 |
+| Ettelbruck | 122 |
+| Wasserbillig | 124 |
+| Esch | 118 |
+\`\`\`
+
+## En avance ou en retard ?
+
+On est le 10 du mois, et l’on a fait 30 % de l’objectif. Bien ou mal ? Un tiers du mois est passé. Mais si le mois a deux gros week-ends à la fin, tout va bien. Pour juger en cours de route, on compare au **rythme attendu**, pas à une règle de trois.
+
+\`\`\`python
+import pandas as pd
+
+ventes = pd.read_csv("ventes.csv", sep=";", parse_dates=["date"])
+def cumul(annee):
+    v = ventes[(ventes["date"].dt.year == annee) & (ventes["date"].dt.month == 11)]
+    return v.groupby(v["date"].dt.day)["vendus"].sum().cumsum()
+
+avant, ici, but = cumul(2025), cumul(2026), 60000
+print("jour   faits   règle de trois   rythme de 2025")
+for jour in (10, 20, 30):
+    attendu = but * avant[jour] / avant[30]
+    print(f"{jour:4} {ici[jour]:7} {but * jour / 30:16.0f} {attendu:16.0f}")
+\`\`\`
+
+\`\`\`resultat
+jour   faits   règle de trois   rythme de 2025
+  10   18685            20000            18206
+  20   39753            40000            40643
+  30   58226            60000            60000
+\`\`\`
+
+Le 10, la règle de trois annonce un retard de 1 300 bretzels. Le rythme de l’an dernier dit au contraire que l’on est **en avance** : les dix premiers jours de novembre contiennent la Toussaint et des week-ends. Le 20, le rythme de 2025 donne l’alerte, alors que la règle de trois ne voit presque rien. Le 30, il manquera bien 1 800 bretzels.
+
+## Choisir le but
+
+Un objectif sort rarement d’un calcul. Il sort d’une discussion. Demandez toujours : d’où vient ce nombre ? Est-il déjà arrivé ? Qui peut agir dessus ? Que se passe-t-il si on l’atteint par un mauvais chemin ? Le module précédent a raconté l’histoire de la prime d’Ettelbruck. Elle commençait par un très joli objectif.
+
+!exemple « 100 % de clients satisfaits » n’est pas un objectif. C’est un souhait d’anniversaire. « Neuf clients sur dix servis en moins de trois minutes, en semaine, avant fin mars » se dessine, se mesure et se discute.
+
+= Graphique à puce : Barre unique qui compare un résultat à un objectif et à des zones de qualité.
+= Rythme attendu : Part de l’objectif normalement atteinte à une date, d’après les périodes passées.
+
+? Pourquoi remplacer un cadran par une barre avec repère ?
++ On lit une longueur, et l’on en met plusieurs dans la même place
+~ Le cadran est interdit
+~ La barre a plus de couleurs
+~ Le cadran ne montre pas les nombres négatifs
+> Un angle se lit mal, et le cadran occupe beaucoup d’écran pour une seule valeur.
+
+?! Un service doit répondre à 95 % des demandes en deux jours. Il est à 91 %. Son écran est orange. Imaginez une carte de chiffre plus utile, avec trois éléments au maximum, et dites pourquoi vous ne mettez pas de cadran.
+> Je mets : le nombre, « 91 % en deux jours, objectif 95 % » ; une petite courbe des douze dernières semaines, pour savoir si l’on monte ou si l’on descend ; et une traduction en personnes : « 36 demandes en retard cette semaine ». C’est la dernière qui fait agir, car on peut aller les traiter.
+> Un cadran dirait « orange ». Orange depuis quand ? Vers où ? Combien de gens ? Il ne répond à aucune de ces questions, et il occupe la place de la réponse.
+
+!scene Nanette fait imprimer les trois barres. Elle les colle à la hauteur des yeux, entre le four et l’évier. Deux rouges, une bleue. En passant, Ambroise dit : « On ne regarde même plus, on voit. » Hyacinthe note la phrase. C’est exactement ce qu’elle essaie d’expliquer depuis le début du module.
+
+!retenir Un résultat se compare à un but avec une barre et un trait. On écrit « au plus » ou « au moins », on colorie selon la réussite, et l’on juge en cours de mois avec un rythme attendu, pas avec une règle de trois.
+
+# La carte de chaleur | 2
+
+Mme Zens prépare les horaires. Six kiosques, sept jours : quarante-deux nombres. Elle les entoure au stylo : rouge pour beaucoup, bleu pour peu. Hyacinthe regarde par-dessus son épaule. « Madame Zens, vous venez d’inventer la carte de chaleur. » Elle répond qu’elle fait cela depuis 1994.
+
+## Un tableau que l’on colorie
+
+Une **carte de chaleur** est un tableau dont chaque case prend une couleur selon sa valeur. Elle est imbattable pour voir un **motif** dans deux dimensions : jour et heure, produit et magasin, élève et matière.
+
+\`\`\`python
+import pandas as pd
+import matplotlib.pyplot as plt
+
+ventes = pd.read_csv("ventes.csv", sep=";", parse_dates=["date"])
+v = ventes[ventes["date"] >= "2026-09-01"]
+j = v.groupby(["kiosque", "date"])["vendus"].sum().reset_index()
+t = j.pivot_table(index="kiosque", columns=j["date"].dt.dayofweek, values="vendus")
+t = t.sort_values(0, ascending=False)
+part = t.div(t.max(axis=1), axis=0)
+fig, axes = plt.subplots(1, 2, figsize=(7.8, 3.1), sharey=True)
+for ax, donnees, titre in zip(axes, [t, part], ["En nombre", "En part du meilleur jour"]):
+    ax.imshow(donnees, cmap="Blues", vmin=0, aspect="auto")
+    haut = donnees.max().max()
+    for i in range(6):
+        for k in range(7):
+            x = donnees.iloc[i, k]
+            texte = f"{x:.0f}" if haut > 1 else f"{100 * x:.0f}"
+            ax.text(k, i, texte, ha="center", va="center", fontsize=8, color="white" if x > .6 * haut else "black")
+    ax.set_xticks(range(7), ["lun", "mar", "mer", "jeu", "ven", "sam", "dim"])
+    ax.set_yticks(range(6), t.index)
+    ax.spines[:].set_visible(False)
+    ax.tick_params(length=0)
+    ax.set_title(titre, loc="left", fontsize=11)
+fig.tight_layout()
+plt.show()
+\`\`\`
+
+\`\`\`figure
+ia8/chaleur_semaine
+Bretzels vendus par jour, depuis septembre 2026. À gauche, Luxembourg écrase tout. À droite, la semaine apparaît.
+\`\`\`
+
+À gauche, on apprend que Luxembourg est grand. Merci. À droite, chaque ligne est divisée par son meilleur jour. On découvre que tous les kiosques ont **la même semaine** : pleine jusqu’à vendredi, la moitié le samedi, un gros quart le dimanche. Un seul modèle d’horaires suffit.
+
+!retenir Avant de colorier, choisissez le dénominateur : le total, la ligne ou la colonne. Ce choix décide de ce que l’on verra.
+
+## Bien choisir la palette
+
+| Situation | Palette |
+| Du peu au beaucoup | Une teinte, du clair au foncé |
+| Au-dessus ou en dessous d’un milieu | Deux teintes, gris au centre |
+| Des catégories | Pas une carte de chaleur |
+| Arc-en-ciel | Jamais |
+
+L’arc-en-ciel fabrique de fausses frontières. Entre le vert et le jaune, l’œil voit une marche là où les nombres glissent doucement. En noir et blanc, le rouge et le bleu deviennent le même gris. Et beaucoup de gens confondent le rouge et le vert.
+
+## Écrire le nombre dans la case ?
+
+Oui, jusqu’à une centaine de cases. La couleur donne le motif, le nombre donne la valeur. Au-delà, la couleur seule, et le nombre au survol. Pensez au contraste : texte blanc sur les cases foncées, texte noir sur les claires. Les logiciels l’oublient souvent.
+
+## Ranger pour faire apparaître
+
+L’ordre des lignes change tout. Un tableau rangé par alphabet ressemble à de la neige de télévision. Le même, trié par la valeur, montre un escalier. Si les colonnes n’ont pas d’ordre naturel, triez-les aussi. Mais ne triez jamais les jours de la semaine. Personne ne vit dans l’ordre mardi, dimanche, jeudi.
+
+## Le calendrier
+
+Une forme très parlante : une case par jour, comme un calendrier mural. On y voit les fermetures, les fêtes, les lundis difficiles. Sur deux ans, elle remplace une courbe de sept cents points.
+
+= Carte de chaleur : Tableau dont chaque case est coloriée selon sa valeur.
+= Palette séquentielle : Suite de nuances d’une seule teinte, du clair au foncé, pour des valeurs croissantes.
+= Palette divergente : Deux teintes opposées autour d’un milieu neutre, pour des écarts en plus ou en moins.
+
+? Vous montrez l’écart au budget de vingt services sur douze mois. Quelle palette ?
++ Deux teintes autour d’un gris placé sur zéro
+~ Un arc-en-ciel
+~ Une seule teinte du clair au foncé
+~ Vingt couleurs, une par service
+> Le zéro est un vrai milieu : en dessous, au-dessus. La palette doit le montrer.
+
+?! Un collège suit les absences : trente classes en lignes, trente-six semaines en colonnes, en nombre d’élèves absents. Le principal ne voit « que des grandes classes ». Que changez-vous ? Que cherchez-vous ensuite ?
+> Je divise par le nombre d’élèves de la classe : on colorie un **taux**. Puis je trie les classes par niveau, pour voir si les troisièmes diffèrent des sixièmes.
+> Ensuite, je cherche des formes : une **colonne** foncée, c’est une semaine à grippe ou un pont. Une **ligne** foncée, c’est une classe en difficulté toute l’année. Une **case** isolée, c’est une sortie scolaire mal saisie. Trois formes, trois actions différentes. Et je ne descends pas jusqu’à l’élève : ce n’est pas la question, et ce sont des enfants.
+
+!scene Mme Zens compare son vieux tableau au stylo et l’écran de Hyacinthe. Les mêmes cases sont foncées. « Trente-deux ans de stylo », dit-elle. « Et vous arrivez avec un ordinateur. » Un temps. « Le vôtre est plus propre. » Venant d’elle, c’est une médaille.
+
+!retenir La carte de chaleur montre un motif dans un tableau. On choisit le bon dénominateur, une seule teinte ou deux autour d’un milieu, on écrit les nombres lisiblement et l’on range les lignes avec soin.
+
+# Montrer le doute | 2
+
+« Nous vendrons 62 312 bretzels en janvier », annonce l’assistant du logiciel. Soixante-deux mille trois cent douze. Pas treize. Ambroise est très impressionné. Hyacinthe lui demande de parier sa toque sur ce nombre. Il remet sa toque sur sa tête et recule d’un pas.
+
+## Un nombre trop précis est un mensonge poli
+
+Une prévision, un sondage, une estimation ont tous une **marge**. La cacher donne un air sérieux. La montrer rend service. Celui qui commande la farine a besoin de savoir s’il faut prévoir 59 000 ou 65 000, au pire.
+
+| Au lieu de… | Dites… |
+| « 62 312 » | « environ 62 000 » |
+| « 62 000 » | « entre 59 000 et 65 000 » |
+| « 82 % de satisfaits » | « 82 %, sur 50 réponses, soit entre 72 et 92 » |
+| « Ça va monter » | « Trois chances sur quatre que ça monte » |
+
+## D’où vient la fourchette ?
+
+La méthode la plus simple : regarder **de combien on s’est trompé** jusqu’ici. Voici une prévision très modeste. Pour chaque semaine, on prend la semaine d’avant. Puis on mesure l’erreur.
+
+\`\`\`python
+import pandas as pd
+import matplotlib.pyplot as plt
+
+ventes = pd.read_csv("ventes.csv", sep=";", parse_dates=["date"])
+s = ventes[(ventes["date"] >= "2026-09-07") & (ventes["date"] <= "2026-12-20")]
+s = s.set_index("date")["vendus"].resample("W").sum()
+prevu = s.shift().dropna()
+erreur = (s - prevu).dropna().abs().sort_values()
+marge = erreur.quantile(.8)
+print("erreurs :", *[int(e) for e in erreur])
+print("huit fois sur dix, on se trompe de moins de", int(marge))
+
+fig, ax = plt.subplots(figsize=(6.4, 3.2))
+x = list(range(len(s)))
+ax.plot(x, s, color="#0b6fae", marker="o", markersize=4)
+fin = len(s) - 1
+ax.fill_between([fin, fin + 1], [s.iloc[-1], s.iloc[-1] - marge], [s.iloc[-1], s.iloc[-1] + marge],
+                color="#9ccbe8", linewidth=0)
+ax.plot([fin, fin + 1], [s.iloc[-1]] * 2, color="#0b6fae", linestyle="--")
+ax.scatter([fin + 1], [11919], facecolor="white", edgecolor="#e8141c", linewidth=2, zorder=3)
+ax.text(fin + .7, 11919, "la vraie valeur : Noël", color="#b30d13", ha="right", va="center")
+ax.set_ylim(10000, 16000)
+ax.set_xlim(0, fin + 1.3)
+ax.set_xticks([0, 7, fin], ["début sept.", "fin oct.", "20 déc."])
+ax.set_title("Notre fourchette ne connaissait pas Noël", loc="left", fontsize=11)
+plt.show()
+\`\`\`
+
+\`\`\`resultat
+erreurs : 2 21 136 145 167 173 197 311 312 355 409 481 516 721
+huit fois sur dix, on se trompe de moins de 437
+\`\`\`
+
+\`\`\`figure
+ia8/zone_pale
+Bretzels vendus par semaine, axe de 10 000 à 16 000. Le pointillé est notre idée, la zone pâle est notre modestie.
+\`\`\`
+
+Et la semaine suivante est celle de Noël. Les ventes sont tombées à 11 919. Le rond rouge est très loin **hors de la zone**. La fourchette venait de semaines ordinaires. Elle ne connaissait pas Noël. Une marge ne protège que de ce que l’on a déjà vu.
+
+!attention Une fourchette de huit chances sur dix se trompe **deux fois sur dix**. C’est prévu. Si vos prévisions tombent toujours dedans, votre fourchette est trop large. Si elles en sortent une fois sur deux, elle est trop étroite.
+
+## Quatre façons de dessiner le doute
+
+| Dessin | Pour qui |
+| Une bande pâle autour d’une courbe | Tout le monde |
+| Une petite barre autour d’un point | Un public habitué : elle est souvent mal lue |
+| Plusieurs courbes possibles, en transparence | Pour faire sentir que l’avenir hésite |
+| Cent petits ronds, dont vingt colorés | Pour une probabilité : « vingt sur cent » |
+
+La dernière est la plus humaine. « 20 % de risque » reste abstrait. Cent bonshommes dont vingt rouges se comprennent à huit ans.
+
+## Combien de réponses ?
+
+Un sondage de 50 personnes donne 82 % de satisfaits. Quelle est la marge ? Il existe une formule. Il existe aussi une façon de le **sentir** : rejouer le sondage mille fois, au hasard.
+
+\`\`\`python
+import random
+
+random.seed(8)
+reponses = [1] * 41 + [0] * 9
+tirages = sorted(sum(random.choices(reponses, k=50)) * 2 for _ in range(1000))
+print("sondage :", 100 * 41 // 50, "%")
+print("95 tirages sur 100 tombent entre", tirages[25], "et", tirages[974], "%")
+\`\`\`
+
+\`\`\`resultat
+sondage : 82 %
+95 tirages sur 100 tombent entre 72 et 92 %
+\`\`\`
+
+Cette méthode de retirage s’appelle le “bootstrap”. Si le mois suivant donne 76 %, il ne s’est peut-être rien passé du tout. Écrire « la satisfaction chute de six points » serait une petite fable.
+
+## Les pointillés ont un sens
+
+Gardez toujours le même code : trait plein pour le **mesuré**, pointillés pour le **prévu**, hachures pour l’**estimé**. Écrivez-le une fois dans votre charte. Et ne mélangez jamais, sur une même ligne pleine, le passé que l’on connaît et l’avenir que l’on espère.
+
+= Marge d’erreur : Écart probable entre une estimation et la vraie valeur.
+= Fourchette de prévision : Intervalle où la valeur future a de bonnes chances de tomber.
+
+? Un sondage auprès de 40 clients passe de 80 % à 76 % en un mois. Que conclure ?
++ Rien de sûr, l’écart est plus petit que la marge
+~ La satisfaction baisse nettement
+~ Le questionnaire est faux
+~ Il faut licencier le vendeur
+> Avec 40 réponses, quatre points représentent une ou deux personnes.
+
+?! Un logiciel annonce : « Risque de panne du four : 37 %. » Ambroise demande s’il doit l’éteindre. Que faut-il ajouter à ce nombre pour qu’il serve ?
+> Trois choses. D’abord, **sur quelle durée** : 37 % demain, ou d’ici un an ? Ensuite, **par rapport à quoi** : un four de cet âge a-t-il d’habitude 5 % ou 40 % de risque ? Enfin, **quoi faire et à quel prix** : une révision coûte 180 €, une panne un samedi coûte 2 000 €.
+> On écrirait : « Environ une chance sur trois de panne d’ici six mois, deux fois plus que d’habitude pour ce modèle. Une révision à 180 € est conseillée. » Le nombre 37 a disparu. Personne ne le regrette, et le four est révisé.
+
+!scene Ambroise a gardé sa toque. En janvier, on vendra 60 900 bretzels, dira Odon. « Dans la fourchette ! » criera Hyacinthe. « À 1 412 près », dira l’assistant du logiciel, vexé. Mais nous n’en sommes pas là. Pour l’instant, la farine est commandée pour 65 000, et tout le monde dort bien.
+
+!retenir Un nombre trop précis trompe. On donne une fourchette, tirée des erreurs passées, on la dessine en zone pâle, et l’on se souvient qu’elle ne connaît que ce qu’elle a déjà vu. Trait plein pour le mesuré, pointillés pour le prévu.
+
+# Un graphique propre en Python | 2
+
+Hyacinthe fait douze graphiques par semaine. Au début, elle réglait tout à la main : la police, la grille, le rouge. Le treizième lundi, elle met une heure à retrouver **son** rouge. « Une recette », dit Ambroise. « Moi, je l’ai écrite une fois. Depuis, je la suis. »
+
+## Régler une fois pour toutes
+
+Matplotlib garde ses réglages dans un grand dictionnaire. On écrit les siens en haut du programme, ou dans un fichier de style que l’on partage.
+
+\`\`\`python
+import matplotlib.pyplot as plt
+
+ROUGE, BLEU, GRIS = "#e8141c", "#0b6fae", "#b9c0ca"
+MAISON = {
+    "figure.figsize": (6.4, 3.4),
+    "font.size": 11,
+    "axes.titlelocation": "left",
+    "axes.titlesize": 13,
+    "axes.titleweight": "bold",
+    "axes.spines.top": False,
+    "axes.spines.right": False,
+    "axes.grid": False,
+    "savefig.dpi": 200,
+    "savefig.bbox": "tight",
+}
+plt.rcParams.update(MAISON)
+print(len(MAISON), "réglages pris en compte")
+\`\`\`
+
+\`\`\`resultat
+10 réglages pris en compte
+\`\`\`
+
+## Une fonction par dessin de base
+
+Vous dessinez trois sortes de graphiques, toujours les mêmes. Écrivez trois fonctions. Celle-ci fait des barres triées, avec une vedette.
+
+\`\`\`python
+import pandas as pd
+
+def barres(serie, titre, vedette=None, unite="", source=""):
+    """Barres couchées, triées, une seule en couleur, nombres au bout."""
+    s = serie.sort_values()
+    fig, ax = plt.subplots(figsize=(6.4, .45 * len(s) + 1.1))
+    couleurs = [ROUGE if n == vedette else (GRIS if vedette else BLEU) for n in s.index]
+    ax.barh(s.index, s, color=couleurs, height=.68)
+    for i, v in enumerate(s):
+        texte = f"{v:,.0f}".replace(",", "\\u202f") + unite
+        ax.text(v + s.max() * .012, i, texte, va="center",
+                fontweight="bold" if s.index[i] == vedette else "normal")
+    ax.set_xticks([])
+    ax.spines[["left", "bottom"]].set_visible(False)
+    ax.tick_params(length=0)
+    ax.set_title(titre)
+    if source:
+        fig.text(.01, -.02, source, fontsize=8, color="#5b616b")
+    return fig, ax
+
+ventes = pd.read_csv("ventes.csv", sep=";", parse_dates=["date"])
+an = ventes[ventes["date"].dt.year == 2026]
+barres(an.groupby("produit")["invendus"].sum(), "Le nature est le plus jeté, car il est le plus cuit",
+       vedette="Nature", source="Source : caisses et pesées du soir, 1er janvier au 27 décembre 2026")
+plt.show()
+\`\`\`
+
+\`\`\`figure
+ia8/fonction_barres
+Une ligne de code par graphique, et toujours le même air de famille.
+\`\`\`
+
+Une fonction évite aussi les oublis. Personne ne rend plus un graphique sans source, puisque la source est demandée.
+
+## Penser au titre calculé
+
+Un titre écrit à la main ment dès que les données changent. Si le graphique est refait chaque semaine, calculez le titre, ou au moins vérifiez-le.
+
+\`\`\`python
+taux = an.groupby("kiosque")[["vendus", "invendus"]].sum()
+taux = 100 * taux["invendus"] / (taux["vendus"] + taux["invendus"])
+pire, bon = taux.idxmax(), taux.idxmin()
+print(f"{pire} jette {taux[pire] / taux[bon]:.1f} fois plus que {bon}".replace(".", ","))
+\`\`\`
+
+\`\`\`resultat
+Wasserbillig jette 3,0 fois plus que Luxembourg
+\`\`\`
+
+## Sauver pour chaque usage
+
+| Usage | Format | Réglage |
+| Site, courriel | PNG | 200 points par pouce, moins de 300 Ko |
+| Impression, PDF | SVG ou PDF | Vectoriel : net à toutes les tailles |
+| Diapositive | PNG large | Lettres de 18 au moins |
+| Écran interactif | Une bibliothèque web | Hors de matplotlib |
+
+Et pour ceux qui n’ont pas l’image, une phrase. Écrivez-la au même endroit que le graphique, sinon elle ne sera jamais écrite.
+
+\`\`\`python
+def decrire(serie, quoi):
+    s = serie.sort_values(ascending=False)
+    haut, bas = (f"{v:.1f} %".replace(".", ",") for v in (s.iloc[0], s.iloc[-1]))
+    return (f"Graphique en barres : {quoi}. {s.index[0]} arrive en tête avec {haut}, "
+            f"{s.index[-1]} ferme la marche avec {bas}.")
+
+import textwrap
+print(textwrap.fill(decrire(taux, "part des bretzels jetés, par kiosque, en 2026"), 60))
+\`\`\`
+
+\`\`\`resultat
+Graphique en barres : part des bretzels jetés, par kiosque,
+en 2026. Wasserbillig arrive en tête avec 17,1 %, Luxembourg
+ferme la marche avec 5,8 %.
+\`\`\`
+
+## D’autres outils que matplotlib
+
+| Outil | Son point fort |
+| Seaborn | Jolis graphiques statistiques en une ligne |
+| Plotly, Altair | Interactifs, dans une page web |
+| Excel, LibreOffice | Partout, pour tous, vite fait |
+| Datawrapper, Flourish | Publier un graphique soigné sans coder |
+
+L’outil compte peu. Les règles de ce module valent pour tous. Un mauvais graphique fait avec un outil cher reste un mauvais graphique. Il est seulement plus cher.
+
+= Texte alternatif : Phrase qui décrit une image pour ceux qui ne la voient pas.
+= Image vectorielle : Image faite de formes et non de points, nette à toutes les tailles.
+
+? Pourquoi mettre la source dans les paramètres de la fonction ?
++ Pour que personne ne l’oublie
+~ Pour que le code soit plus long
+~ Pour cacher les données
+~ Parce que Python l’exige
+> Une bonne fonction rend le bon geste automatique.
+
+?! Complétez la fonction \`barres\` pour qu’elle refuse plus de douze catégories et propose un regroupement. Écrivez aussi la phrase affichée à l’utilisateur.
+> \`\`\`python
+> import pandas as pd
+>
+> def preparer(serie, maximum=12):
+>     s = serie.sort_values(ascending=False)
+>     if len(s) <= maximum:
+>         return s
+>     garde = s.iloc[:maximum - 1].copy()
+>     reste = s.iloc[maximum - 1:]
+>     garde[f"Autres ({len(reste)})"] = reste.sum()
+>     print(f"{len(s)} catégories : les {len(reste)} plus petites sont regroupées.")
+>     return garde
+>
+> essai = pd.Series({f"cause {i}": 40 - 2 * i for i in range(16)})
+> print(preparer(essai).tail(3).to_string())
+> \`\`\`
+> \`\`\`resultat
+> 16 catégories : les 5 plus petites sont regroupées.
+> cause 9       22
+> cause 10      20
+> Autres (5)    70
+> \`\`\`
+> La fonction ne se contente pas de refuser. Elle aide, et elle dit ce qu’elle a fait. Un outil qui transforme les données en silence prépare une très longue réunion.
+
+!scene Le lundi suivant, les douze graphiques sortent en quatre minutes. Hyacinthe regarde l’heure. Il lui reste une matinée entière. Elle descend à l’atelier et demande à Ambroise pourquoi le nature est le plus jeté. C’est la première fois qu’elle a le temps de poser la question.
+
+!retenir Les réglages s’écrivent une fois, les dessins de base deviennent des fonctions, les titres se calculent ou se vérifient. On sauve au bon format, avec une source et une phrase de description. Le temps gagné sert à poser des questions.
+
+# Faire le point : quel dessin, déjà ? | 2
+
+Ambroise propose un jeu. Il lit une question, les autres crient un graphique. Le dernier fait la vaisselle. Tendance ne joue pas. Elle n’a jamais fait la vaisselle, et cela fait vingt-trois ans que cela dure.
+
+## Le grand tableau
+
+| Question | Dessin | Piège |
+| Lequel est le premier ? | Barres triées | L’axe coupé |
+| Comment ça évolue ? | Courbe | Le mois en cours |
+| De quoi est-ce fait ? | Barres à 100 % | Le total qui ne fait pas cent |
+| Est-ce toujours pareil ? | Histogramme | Les deux bosses |
+| Est-ce lié ? | Nuage de points | La variable cachée |
+| Où ? | Carte, ronds | Colorier un nombre |
+| Qu’est-ce qui a changé ? | Écarts, haltères | Le pourcentage d’un petit nombre |
+| Où perd-on les gens ? | Entonnoir | Ce qui précède la première étape |
+| Est-on au but ? | Barre et repère | Le sens du bien |
+| Quand, dans la semaine ? | Carte de chaleur | Le mauvais dénominateur |
+| Combien exactement ? | Un nombre, un tableau | Les centimes |
+
+## Le jeu
+
+? « Le nombre de repas servis par jour, sur trois ans. » Que crie-t-on ?
++ Courbe, avec une moyenne mobile sur sept jours
+~ Mille barres
+~ Camembert
+~ Nuage de mots
+> Le temps, donc une courbe. Mille points, donc une moyenne mobile pour voir la tendance.
+
+? « Les notes de satisfaction de 1 à 5, dans huit agences. »
++ Barres empilées à 100 %, une par agence, de 1 à 5
+~ Huit camemberts
+~ La moyenne seule, à deux décimales
+~ Une carte de l’Europe
+> Une moyenne de 3 peut cacher une moitié de 1 et une moitié de 5. La composition le montre.
+
+? « L’heure d’arrivée des appels, du lundi au dimanche. »
++ Carte de chaleur, jours et heures
+~ Entonnoir
+~ Haltère
+~ Barre avec repère
+> Deux dimensions qui se croisent, et un motif à trouver.
+
+? « Le budget de la commune, d’où vient l’argent et où il va. »
++ Diagramme de Sankey, ou deux barres empilées
+~ Boîte à moustaches
+~ Courbe
+~ Nuage de points
+> Un total qui se conserve et se partage : c’est un flux.
+
+## Un même fichier, sept dessins
+
+?! Voici un fichier de bibliothèque : date, lecteur, âge, commune, livre, catégorie, durée du prêt en jours. Écrivez sept questions, une par famille, et le dessin de chacune.
+> **Comparer** : quelles catégories sortent le plus ? Barres triées. **Suivre** : les prêts progressent-ils sur trois ans ? Courbe, somme sur douze mois. **Composer** : la part des moins de 18 ans augmente-t-elle ? Barres à 100 % par année. **Répartir** : combien de temps garde-t-on un livre ? Histogramme ; on attend un pic à 21 jours, la limite du prêt. **Relier** : les lecteurs assidus rendent-ils en retard ? Nuage, un point par lecteur, sans nom. **Situer** : quelles communes n’ont presque pas d’inscrits ? Carte en inscrits pour 1 000 habitants. **Atteindre** : a-t-on dépassé les 50 000 prêts ? Barre et repère.
+> Remarquez que chaque question demande un calcul différent avant de dessiner. Le dessin est la dernière étape, pas la première.
+
+## Corriger un cas réel
+
+\`\`\`graphe
+consigne Tout est faux dans ce graphique, ou presque. Vous avez six réglages.
+titre Causes de réclamation 2026
+message L'attente cause plus de la moitié des réclamations
+unité réclamations
+types secteurs barres colonnes
+réglages type tri couleurs valeurs titre grille
+départ type=secteurs couleurs=toutes
+accent Attente
+but type=barres tri=oui couleurs=accent valeurs=oui titre=message grille=non
+bravo Du camembert au message. Tendance elle-même a compris.
+| Cause | Nombre |
+| Froid | 31 |
+| Monnaie | 18 |
+| Attente | 128 |
+| Vendeur | 22 |
+| Trop salé | 27 |
+| Fade | 14 |
+\`\`\`
+
+## Dix gestes à garder
+
+1. Écrire la question avant d’ouvrir le logiciel.
+2. Regarder les points avant de croire la moyenne.
+3. Prendre le dessin de base de la famille.
+4. Trier tout ce qui n’a pas d’ordre naturel.
+5. Partir de zéro pour les barres.
+6. Mettre une seule couleur, puis une seule exception.
+7. Écrire les noms sur le dessin, pas dans une légende.
+8. Découper ce qui est trop plein.
+9. Montrer le doute et les trous.
+10. Tester cinq secondes sur quelqu’un.
+
+?! Prenez le dernier graphique que vous avez fabriqué ou reçu. Notez-le sur ces dix gestes, un point chacun. Corrigez le geste le moins coûteux.
+> Il n’y a pas de bonne réponse unique, mais il y a une habitude. La plupart des graphiques de bureau obtiennent entre 4 et 6. Le geste le moins coûteux est presque toujours le titre ou le tri : trente secondes, deux points gagnés. Le plus coûteux est le premier, car il oblige parfois à jeter le graphique. C’est aussi le plus utile.
+
+!scene Odon perd le jeu. Il a crié « camembert » onze fois, et il avait raison une seule fois. Il fait la vaisselle. Mais il a compris quelque chose : à la dernière question, il n’a pas crié. Il a demandé : « Pour qui ? » Hyacinthe pose son torchon. C’est exactement la question du module suivant.
+
+!retenir Une question, une famille, un dessin de base, un piège connu. Le dessin arrive après le calcul, et le lecteur passe avant l’auteur. Reste à rendre tout cela honnête, clair, et lisible par tout le monde.
+
+# L’axe coupé, ou l’art de grandir sans manger | 3
+
+Le concurrent, les Bagels de la Gare, publie un graphique. Leur barre est trois fois plus haute que celle de Nanette. Elle pâlit. Hyacinthe approche son nez de la page. En tout petit, en bas à gauche, l’axe commence à 90. « Ils sont à 96. Nous, à 92. » Nanette reprend des couleurs, et un bretzel.
+
+## Le même écart, deux vérités
+
+\`\`\`graphe
+consigne Rendez à cette barre sa vraie taille.
+titre Clients satisfaits, en %
+message Les deux enseignes se tiennent de près
+unité % de clients satisfaits
+types colonnes barres
+axe 90
+réglages axe titre valeurs
+départ type=colonnes couleurs=accent
+accent Bagels de la Gare
+but axe=zéro titre=message
+bravo Quatre points d'écart, et non trois fois plus. Nanette respire.
+| Enseigne | Satisfaits |
+| Bagels de la Gare | 96 |
+| Chez Nanette | 92 |
+\`\`\`
+
+Avec l’axe coupé à 90, la première barre mesure 6 et la seconde 2. L’œil calcule : trois fois plus. En réalité, 96 vaut 1,04 fois 92. Le rapport entre l’effet **vu** et l’effet **vrai** s’appelle le facteur de mensonge. L’idée vient du statisticien américain Edward Tufte.
+
+\`\`\`python
+def facteur_de_mensonge(a, b, depart):
+    vrai = a / b - 1
+    vu = (a - depart) / (b - depart) - 1
+    return vu / vrai
+
+for depart in (0, 50, 80, 90):
+    print(f"axe à {depart:2} : écart grossi {facteur_de_mensonge(96, 92, depart):4.0f} fois")
+\`\`\`
+
+\`\`\`resultat
+axe à  0 : écart grossi    1 fois
+axe à 50 : écart grossi    2 fois
+axe à 80 : écart grossi    8 fois
+axe à 90 : écart grossi   46 fois
+\`\`\`
+
+Un dessin honnête a un facteur proche de 1. Au-delà de 1,2, il exagère. Celui des Bagels grossit l’écart quarante-six fois.
+
+!attention Prévenir ne suffit pas. Des chercheurs ont montré ces barres coupées à plusieurs centaines de personnes, en expliquant le piège juste avant. La grande majorité des participants se sont quand même fait avoir. L’œil conclut avant la note de bas de page.
+
+## Quand a-t-on le droit de couper ?
+
+| Dessin | Couper l’axe ? | Pourquoi |
+| Barres, colonnes, surfaces | Jamais | On lit une longueur |
+| Courbe | Oui, en le disant | On lit une pente |
+| Points | Oui, en le disant | On lit une position |
+| Température en degrés | Le zéro n’a pas de sens particulier | Choisir une plage utile |
+
+Il existe des cas où partir de zéro **cache** l’information. La température d’un malade, de 36,8 à 39,5 : sur un axe qui part de zéro, on dirait une ligne plate et un patient en pleine forme. On prend alors des points ou une courbe, de 35 à 42, et tout le monde comprend.
+
+## Les autres façons d’étirer
+
+1. **Le zigzag.** Un petit éclair sur l’axe signale la coupure. Presque personne ne le remarque.
+2. **L’axe retourné.** Le zéro en haut, et une hausse qui ressemble à une chute.
+3. **Le bas invisible.** L’axe n’a pas de nombres du tout. Fuyez.
+4. **La photo.** Des pièces empilées en perspective, et la dernière pile, au premier plan, est la plus grande. Forcément, elle est plus près.
+
+## Si l’écart est petit mais important
+
+Un taux de panne passe de 99,2 à 99,8 % de bon fonctionnement. En barres depuis zéro, on ne voit rien. Pourtant, c’est énorme. La solution n’est pas de couper l’axe. C’est de changer de **mesure** : montrer les pannes. De 0,8 à 0,2 %, elles ont été divisées par quatre. Voilà quatre barres de haut contre une, en partant de zéro, et c’est vrai.
+
+!retenir Si l’écart ne se voit pas depuis zéro, deux possibilités. Soit il est petit, et le dessin dit la vérité. Soit vous dessinez la mauvaise mesure.
+
+= Facteur de mensonge : Rapport entre l’effet montré par un dessin et l’effet réel dans les données.
+= Axe tronqué : Axe qui ne commence pas à zéro.
+
+? Une barre va de 80 à 100 sur un axe qui commence à 80. Une autre va de 80 à 90. Quel rapport voit-on ? Quel est le vrai ?
++ On voit 2, le vrai est 1,11
+~ On voit 1,11, le vrai est 2
+~ On voit 10, le vrai est 20
+~ On voit 2, le vrai est 2
+> Longueurs vues : 20 et 10. Valeurs : 100 et 90, soit 1,11 fois.
+
+?! Un ministre montre la baisse du chômage : 5,9 % puis 5,7 %, en deux colonnes, axe de 5,6 à 6,0. L’opposition montre les mêmes colonnes depuis zéro, et parle de « stagnation ». Qui a raison ? Proposez un dessin qui aide un citoyen.
+> Le premier dessin est trompeur : la seconde colonne est trois fois plus petite, pour une baisse réelle de 3 %. Le second dessin est honnête, mais son mot ne l’est pas forcément. Une baisse de 0,2 point peut représenter plusieurs centaines de personnes, ou n’être qu’un hasard.
+> Je propose une **courbe** sur dix ans, avec un axe annoncé, et la marge d’erreur si elle existe. On voit d’un coup d’œil si 0,2 point est un petit frisson ou le début d’une pente. Et je l’accompagne du nombre de personnes. Deux points ne font jamais une tendance, dans aucun camp.
+
+!scene Nanette répond aux Bagels de la Gare par une affiche. Deux barres depuis zéro, presque égales, et cette phrase : « 92 % de clients satisfaits. Nous cherchons les 8 autres. » Le soir même, trois personnes se présentent au comptoir de Luxembourg. « Je fais partie des huit », dit la première.
+
+!retenir Une barre part de zéro, toujours. Une courbe ou des points peuvent partir d’ailleurs, si on l’annonce. Un écart invisible demande parfois une autre mesure, jamais un axe coupé.
+
+# Deux axes, deux histoires, zéro preuve | 3
+
+Odon a une révélation. Sur le même graphique, il a mis les ventes de bretzels à la cannelle et le nombre de pas de Tendance. Les deux courbes dansent ensemble. « La tortue fait vendre ! » Ambroise propose de la faire marcher davantage. Tendance rentre la tête.
+
+## Comment on fabrique un miracle
+
+Un graphique à **deux axes** a une échelle à gauche et une autre à droite. Chacune peut glisser et s’étirer librement. On peut donc rapprocher n’importe quelles courbes.
+
+\`\`\`python
+import pandas as pd
+import matplotlib.pyplot as plt
+
+ventes = pd.read_csv("ventes.csv", sep=";", parse_dates=["date"])
+v = ventes[(ventes["produit"] == "Cannelle") & (ventes["date"] >= "2026-01-01") & (ventes["date"] < "2026-12-01")]
+cannelle = v.groupby(v["date"].dt.month)["vendus"].sum() / 1000
+pas = pd.Series([212, 198, 226, 205, 210, 190, 178, 171, 204, 207, 209], index=range(1, 12))
+fig, axes = plt.subplots(1, 3, figsize=(7.8, 2.8))
+reglages = [("« La tortue fait vendre »", (3, 8.5), (140, 240)), ("« Rien à voir »", (0, 30), (165, 230)),
+            ("« Elle fuit les clients »", (2, 8.6), (260, 140))]
+for ax, (titre, g, d) in zip(axes, reglages):
+    ax.plot(cannelle.index, cannelle, color="#0b6fae")
+    ax.set_ylim(*g)
+    ax.set_yticks([])
+    droite = ax.twinx()
+    droite.plot(pas.index, pas, color="#e8141c")
+    droite.set_ylim(*d)
+    droite.set_yticks([])
+    droite.spines["right"].set_visible(True)
+    ax.set_xticks([1, 6, 11], ["janv.", "juin", "nov."])
+    ax.set_title(titre, loc="left", fontsize=10)
+plt.show()
+\`\`\`
+
+\`\`\`figure
+ia8/tortue_et_cannelle
+Trois fois les mêmes nombres. Bleu : bretzels à la cannelle. Rouge : pas de la tortue. Seuls les axes ont bougé.
+\`\`\`
+
+Trois conclusions, un seul fichier. Voilà pourquoi ce dessin ne prouve **rien**. Le croisement des deux courbes, surtout, n’a aucun sens : il dépend du réglage, pas du monde.
+
+## Que faire à la place ?
+
+| Votre intention | Le bon dessin |
+| Montrer deux évolutions | Deux graphiques, l’un au-dessus de l’autre, même axe du temps |
+| Comparer des rythmes | Une base 100 commune |
+| Montrer un lien | Un nuage de points |
+| Montrer un rapport | Le rapport lui-même : euros par client, minutes par dossier |
+
+\`\`\`graphe
+titre Clients et recettes à Luxembourg, base 100 en mai
+unité mai 2026 = 100
+types courbe
+réglages couleurs noms valeurs
+départ type=courbe noms=bout
+accent Recettes
+| Mois | Clients | Recettes |
+| Mai | 100 | 100 |
+| Juin | 99 | 99 |
+| Juil. | 83 | 82 |
+| Août | 80 | 80 |
+| Sept. | 102 | 102 |
+| Oct. | 104 | 104 |
+| Nov. | 93 | 94 |
+\`\`\`
+
+En base 100, une seule échelle, un vrai point de départ commun. Les clients et les recettes bougent ensemble. C’est normal : ce sont les mêmes personnes qui paient.
+
+## L’exception
+
+Un seul cas est acceptable : quand les deux axes mesurent **la même chose** dans deux unités. Des degrés Celsius à gauche, Fahrenheit à droite. Des euros et des milliers de dollars au même cours. Là, il n’y a qu’une seule courbe, et deux façons de la lire.
+
+!exemple Le site d’un étudiant américain collectionne les courbes qui se ressemblent par hasard : le fromage mangé et les gens étranglés par leurs draps, les diplômes et les machines à sous. Avec assez de séries, on trouve toujours un jumeau. On y reviendra au module 5.
+
+## Le diagramme de réunion
+
+Les logiciels de bureau proposent un bouton « graphique combiné » : des colonnes et une courbe, deux axes. Il plaît beaucoup, car il fait tenir deux idées en une image. C’est exactement le problème. Le lecteur ne sait plus quelle échelle appartient à quoi. Mettez-les l’un sous l’autre. Cela prend quatre centimètres de plus.
+
+= Double axe : Graphique où deux séries utilisent deux échelles différentes, réglables séparément.
+= Coïncidence trompeuse : Ressemblance de deux séries sans aucun lien entre elles.
+
+? Sur un graphique à deux axes, les courbes se croisent en juin. Que s’est-il passé en juin ?
++ Rien que l’on puisse dire, le croisement dépend des échelles
+~ L’une a dépassé l’autre
+~ Le marché s’est retourné
+~ Les deux valeurs étaient égales
+> Changez une échelle, et le croisement part en mars ou disparaît.
+
+?! Un directeur veut voir ensemble le chiffre d’affaires, en millions, et le nombre de salariés. Il tient à un seul dessin. Quelle question se cache derrière, et quel dessin lui répond ?
+> La question est sans doute : « Produit-on plus par personne ? » ou « Embauche-t-on trop vite ? ». Dans les deux cas, la réponse est un **rapport** : le chiffre d’affaires par salarié, année par année. Une seule courbe, un seul axe, une vraie unité.
+> S’il veut garder les deux séries, je lui propose la base 100 : si les ventes sont à 130 et l’effectif à 145, on voit que l’on a embauché plus vite que l’on n’a vendu. Et je lui montre, en une minute, comment deux axes auraient permis de prouver le contraire.
+
+!scene On fait tout de même marcher Tendance une semaine entière, avec de la salade au bout. Cannelle : aucun changement. Salade : trois pieds. Odon range son graphique. La tortue garde l’air de quelqu’un que l’on a accusé à tort.
+
+!retenir Deux axes différents permettent de montrer n’importe quoi. On préfère deux graphiques superposés, une base 100, un nuage ou un rapport. Une ressemblance entre deux courbes ne prouve pas un lien.
+
+# Le relief et autres déguisements | 3
+
+L’imprimeur propose une version « premium » : camembert en relief, ombre portée, reflet, une part qui s’envole. Ambroise est séduit. « On dirait une pâtisserie. » Hyacinthe mesure la part de devant : 24 %. Elle paraît plus grosse que celle de derrière, qui fait 31. La pâtisserie ment.
+
+## La perspective grossit ce qui est devant
+
+Quand on couche un disque, la part de devant s’élargit et montre sa tranche. Elle gagne de la surface. Celle du fond en perd. Personne n’a touché aux chiffres.
+
+\`\`\`python
+import matplotlib.pyplot as plt
+import numpy as np
+
+def pente(angle):
+    a = np.radians(np.linspace(angle[0], angle[1], 200))
+    return np.cos(a), np.sin(a)
+
+parts = [("Nature", 31.4, "#0b6fae"), ("Fromage", 18.7, "#0f8f6f"), ("Beurre", 24.2, "#e8141c"),
+         ("Cannelle", 12.4, "#c98500"), ("Géant", 13.3, "#7a4fb5")]
+fig, axes = plt.subplots(1, 2, figsize=(7.2, 3))
+for ax, (ecrase, epais, titre) in zip(axes, [(1, 0, "à plat"), (.42, .28, "« premium »")]):
+    debut = 25
+    for nom, v, c in parts:
+        fin = debut + 3.6 * v
+        x, y = pente((debut, fin))
+        if epais:
+            bas = y < .02
+            if bas.any():
+                ax.fill_between(x[bas], y[bas] * ecrase - epais, y[bas] * ecrase, color=c, alpha=.72, linewidth=0)
+        ax.fill(np.r_[0, x], np.r_[0, y * ecrase], color=c, edgecolor="white")
+        m = np.radians((debut + fin) / 2)
+        ax.text(.62 * np.cos(m), .62 * np.sin(m) * ecrase, nom, color="white", ha="center", va="center", fontsize=9)
+        debut = fin
+    ax.set_title(titre, fontsize=11)
+    ax.set_aspect(1)
+    ax.set_xlim(-1.05, 1.05)
+    ax.set_ylim(-1.05, 1.05)
+    ax.axis("off")
+plt.show()
+\`\`\`
+
+\`\`\`figure
+ia8/premium
+Nature vaut 31 %, beurre 24 %. À droite, combien de surface rouge voyez-vous ?
+\`\`\`
+
+Sur la version de droite, le rouge du beurre, devant, avec sa tranche, dépasse le bleu du nature, au fond. Il suffit de faire tourner le gâteau pour changer de gagnant.
+
+!retenir Toute dimension du dessin doit porter une information. Un relief qui ne mesure rien ajoute du bruit, et le bruit penche toujours d’un côté.
+
+## Le petit musée des déguisements
+
+| Déguisement | Effet |
+| Colonnes en relief | On ne sait plus où s’arrête le sommet |
+| Ombres et dégradés | Le bord devient flou, la lecture aussi |
+| Images à la place des barres | La hauteur double, la surface quadruple |
+| Part détachée | Elle semble plus grosse, même si elle est petite |
+| Fond photographique | Le contraste disparaît |
+| Animation d’ouverture | On attend, et l’on oublie la question |
+
+## L’encre utile
+
+Edward Tufte propose un test sévère. Regardez chaque trait. S’il disparaît, perd-on une information ? Non ? Enlevez-le. Il parle du **rapport entre l’encre utile et l’encre totale**. À force d’enlever, il ne reste que les données.
+
+Il ne faut pas en faire une religion. Un peu de gris pour guider l’œil, une ligne de zéro, un fond pâle qui groupe : ces traits ne sont pas des données, mais ils aident. La bonne question n’est pas « est-ce de l’encre ? », mais « est-ce que cela aide quelqu’un ? ».
+
+## Et la beauté ?
+
+Un graphique a le droit d’être beau. Mieux : il doit donner envie d’être regardé. La beauté vient de l’ordre, de l’espace, d’une couleur bien choisie, d’une police lisible. Pas d’un reflet. Des études ont aussi montré que certains dessins illustrés, avec un petit personnage, se **retiennent** mieux. Une illustration à côté du graphique ne déforme rien. Une illustration à la place des barres, si.
+
+!exemple Pour la brochure de la fête du bretzel, Hyacinthe garde des barres simples, bien rangées, et dessine à côté une petite tortue qui tient une pancarte. Tout le monde se souvient du graphique. C’est la tortue, mais personne n’est obligé de le savoir.
+
+= Encre utile : Partie d’un dessin qui porte une information.
+= Décor parasite : Élément graphique qui n’informe pas et gêne la lecture.
+
+? Pourquoi une part de camembert en relief, placée devant, paraît-elle plus grande ?
++ La perspective l’élargit et montre sa tranche
+~ Le logiciel arrondit vers le haut
+~ Parce qu’elle est rouge
+~ Parce qu’elle est mieux éclairée
+> On voit sa face et son épaisseur. La part du fond n’a ni l’une ni l’autre en entier.
+
+?! On vous remet un graphique de rapport annuel : colonnes en relief bleu métallique, fond dégradé, douze lignes de grille, valeurs à deux décimales au-dessus de chaque colonne, légende « Série 1 », logo en filigrane. Donnez l’ordre dans lequel vous nettoyez.
+> D’abord ce qui **trompe** : le relief. Ensuite ce qui **gêne** : le fond dégradé, le filigrane, la grille, inutile puisque les valeurs sont écrites. Puis ce qui est **vide** : la légende « Série 1 ». Puis ce qui est **trop précis** : les décimales.
+> Enfin, j’**ajoute** : un titre qui dit la conclusion, l’unité, la source, et une couleur vive sur la seule colonne dont parle le texte. Il ne reste que la moitié des traits, et deux fois plus d’information.
+
+!scene Ambroise mange la pâtisserie de l’imprimeur, car il en avait apporté une vraie, pour convaincre. « Elle, au moins, son relief sert à quelque chose. » Il en découpe une part. Celle de devant. Il jure qu’elle fait un huitième.
+
+!retenir Le relief, les ombres et les images déformées trompent ou gênent. On enlève ce qui n’aide personne, on garde ce qui guide l’œil. La beauté vient de l’ordre et de l’espace, pas des effets.
+
+# La couleur a un métier | 3
+
+L’écran de l’atelier affiche dix-huit couleurs. Hyacinthe demande à Nanette pourquoi le mardi est orange. « Parce que le lundi était vert. » C’est une réponse. Ambroise ajoute : « Le violet, c’est joli. » Aucune des dix-huit couleurs n’a de travail. Elles sont en vacances sur l’écran.
+
+## Quatre métiers, pas un de plus
+
+| Métier | La couleur dit… | Exemple | Règle |
+| Nommer | Qui c’est | Esch en ocre, partout | Toujours la même, cinq au plus |
+| Mesurer | Combien | Carte de chaleur | Une teinte, du clair au foncé |
+| Opposer | De quel côté | Hausse et baisse | Deux teintes, gris au milieu |
+| Alerter | Attention ici | Une barre rouge | Rare, sinon elle ne vaut rien |
+
+Le métier par défaut, c’est aucun : **gris**. Le gris est la couleur la plus utile de la boîte. Sans lui, rien ne ressort.
+
+## Une couleur, un sens, partout
+
+Si Esch est ocre sur la première page et bleu sur la deuxième, le lecteur se trompe sans le savoir. La couleur suit la **chose**, jamais son rang. Quand on filtre et qu’il ne reste que deux kiosques, ils gardent leurs couleurs. Beaucoup de logiciels font l’inverse : ils distribuent les couleurs dans l’ordre d’arrivée. Il faut le leur interdire.
+
+Et si le rouge veut dire « alerte », aucun kiosque n’est rouge. Même si c’est la couleur de son auvent. Un pauvre kiosque rouge aurait l’air en feu toute l’année.
+
+\`\`\`graphe
+consigne Cinq kiosques, cinq couleurs, aucune idée. Donnez un métier à la couleur.
+titre Pertes de novembre 2026
+message Belval jette encore un bretzel sur sept
+unité % des bretzels cuits
+types barres
+réglages couleurs tri titre
+départ type=barres couleurs=toutes
+accent Belval
+but couleurs=accent tri=oui titre=message
+bravo Une couleur, un message. Les quatre autres se reposent en gris.
+| Kiosque | Pertes |
+| Bettembourg | 8,6 |
+| Belval | 14,6 |
+| Ettelbruck | 2,9 |
+| Luxembourg | 5,9 |
+| Esch | 7,7 |
+\`\`\`
+
+## Le contraste se calcule
+
+Un gris très pâle sur blanc est élégant, et illisible. Le contraste entre deux couleurs se mesure par un nombre, de 1 à 21. Les règles internationales d’accessibilité, les WCAG, demandent au moins **4,5** pour un texte normal, et **3** pour les grandes lettres et les formes utiles d’un graphique.
+
+\`\`\`python
+def clarte(couleur):
+    rvb = [int(couleur[i:i + 2], 16) / 255 for i in (1, 3, 5)]
+    r, v, b = [c / 12.92 if c <= .04045 else ((c + .055) / 1.055) ** 2.4 for c in rvb]
+    return .2126 * r + .7152 * v + .0722 * b
+
+def contraste(a, b="#ffffff"):
+    clair, fonce = sorted((clarte(a), clarte(b)), reverse=True)
+    return (clair + .05) / (fonce + .05)
+
+for nom, c in {"gris pâle": "#c8ccd2", "gris moyen": "#8a8f98", "gris foncé": "#5b616b", "rouge vif": "#e8141c",
+               "bleu": "#0b6fae", "jaune citron": "#f7e017"}.items():
+    n = contraste(c)
+    avis = "texte et formes" if n >= 4.5 else "formes, grandes lettres" if n >= 3 else "décor seulement"
+    print(f"{nom:12} {n:5.1f}  {avis}")
+\`\`\`
+
+\`\`\`resultat
+gris pâle      1.6  décor seulement
+gris moyen     3.2  formes, grandes lettres
+gris foncé     6.2  texte et formes
+rouge vif      4.6  texte et formes
+bleu           5.4  texte et formes
+jaune citron   1.3  décor seulement
+\`\`\`
+
+Le jaune citron sur blanc est un classique des réunions. Personne ne l’a jamais lu. Retenez que la fonction ci-dessus tient en dix lignes : on peut tester toute une charte en une seconde.
+
+## Les couleurs ont une réputation
+
+En Europe, le rouge inquiète et le vert rassure. En bourse, en Chine, le rouge annonce une **hausse**. Le noir évoque le deuil ici, le blanc l’évoque ailleurs. Et le rose pour les filles, le bleu pour les garçons, c’est un cliché qui complique la lecture dès qu’un lecteur s’y attend et que vous faites l’inverse. Prenez deux couleurs sans histoire, et écrivez les mots.
+
+!attention Le vert, l’orange et le rouge des « feux » paraissent évidents. Ils posent deux problèmes : beaucoup de gens confondent le vert et le rouge, et personne ne sait où s’arrête l’orange. Ajoutez toujours un signe ou un mot.
+
+= Rapport de contraste : Nombre de 1 à 21 qui mesure l’écart de clarté entre deux couleurs.
+= Couleur d’accent : Seule couleur vive d’un dessin, réservée à ce dont parle le titre.
+
+? Un tableau de bord utilise le rouge pour le kiosque d’Esch et pour les alertes. Que se passe-t-il ?
++ Esch a l’air en alerte permanente, et les alertes se remarquent moins
+~ Rien, le lecteur s’adapte
+~ Esch vend davantage
+~ Les alertes deviennent plus fortes
+> Une couleur qui a deux métiers fait mal les deux.
+
+?! Une entreprise a trois couleurs officielles : jaune, orange, rouge. Elle veut des graphiques « à la charte ». Construisez une palette de données qui respecte la marque et le lecteur.
+> Je garde le rouge de la marque comme **accent**, pour la donnée du titre. Mais alors, il ne peut plus servir d’alerte : l’alerte aura un signe, « ▲ », et le mot « à traiter ».
+> Le jaune est illisible en trait fin sur blanc : je l’emploie en grande surface, avec un contour foncé, ou en fond pâle pour grouper. L’orange et le rouge se ressemblent trop pour nommer deux catégories. J’ajoute donc des gris, et une ou deux teintes froides, un bleu profond par exemple. La marque reste visible, dans le logo, le titre et l’accent. Le graphique reste lisible. Ce sont deux métiers différents, et la charte n’en avait prévu qu’un.
+
+!scene Le lendemain, l’écran de l’atelier est gris et blanc, avec un seul point rouge. Belval. Nanette entre, regarde, ressort, prend le train pour Belval. Dix-huit couleurs ne l’avaient jamais fait bouger de sa chaise.
+
+!retenir La couleur nomme, mesure, oppose ou alerte. Un métier par couleur, le gris par défaut, la même couleur pour la même chose partout. Le contraste se calcule, et une alerte porte toujours un signe ou un mot.
+
+# Un homme sur douze | 3
+
+Nanette a fait peindre deux boutons sur le nouveau four : un vert pour ouvrir, un rouge pour vider. Ambroise vide le four à neuf heures vingt, devant quarante bretzels à moitié cuits. « Ils sont pareils, tes boutons », dit-il calmement. C’est ainsi que l’atelier apprend que son chef confond le rouge et le vert.
+
+## Voir autrement
+
+Environ **un homme sur douze** et **une femme sur deux cents** distinguent mal certaines couleurs, le plus souvent le rouge et le vert. On parle de daltonisme. Dans une réunion de vingt-quatre hommes, ils sont deux en moyenne. Ils ne le disent pas toujours. Certains ne le savent pas.
+
+Ils ne voient pas en noir et blanc. Ils voient les verts, les rouges, les bruns et les oranges se ressembler, parfois jusqu’à se confondre.
+
+\`\`\`python
+import matplotlib.pyplot as plt
+
+def comme_ambroise(couleur):
+    """Vision sans le récepteur du rouge ni du vert bien réglé : approximation courante (deutéranopie)."""
+    r, v, b = [(int(couleur[i:i + 2], 16) / 255) ** 2.2 for i in (1, 3, 5)]
+    m = [(.367, .861, -.228), (.280, .673, .047), (-.012, .043, .969)]
+    sortie = [min(1, max(0, a * r + c * v + d * b)) ** (1 / 2.2) for a, c, d in m]
+    return "#" + "".join(f"{round(255 * x):02x}" for x in sortie)
+
+palettes = {"feu tricolore": ["#2e9e3f", "#d98a1f", "#d1322b"], "notre charte": ["#0b6fae", "#9ccbe8", "#e8141c"]}
+fig, axes = plt.subplots(2, 2, figsize=(6.8, 3.2))
+for ligne, (nom, p) in zip(axes, palettes.items()):
+    for ax, (qui, f) in zip(ligne, [("vous, peut-être", lambda c: c), ("Ambroise", comme_ambroise)]):
+        ax.bar(range(3), [5, 7, 6], color=[f(c) for c in p], width=.8)
+        ax.axis("off")
+        ax.set_title(f"{nom} : {qui}", loc="left", fontsize=10)
+fig.tight_layout()
+plt.show()
+print([comme_ambroise(c) for c in palettes["feu tricolore"]])
+\`\`\`
+
+\`\`\`resultat
+['#938647', '#b6a322', '#897b23']
+\`\`\`
+
+\`\`\`figure
+ia8/yeux_ambroise
+En haut à droite, trois bruns presque jumeaux. En bas à droite, trois couleurs que l'on distingue encore.
+\`\`\`
+
+Le calcul est une approximation, utile pour repérer un problème. La plupart des navigateurs proposent une simulation dans leurs outils pour développeurs. Le meilleur test reste une personne concernée.
+
+## Quatre parades
+
+1. **Doubler la couleur** par un signe, une forme, un mot ou une position. C’est la parade reine.
+2. **Jouer sur la clarté.** Un bleu foncé et un orange clair se distinguent même en gris.
+3. **Préférer bleu et orange**, ou bleu et rouge vif, à vert et rouge.
+4. **Écrire le nom** sur la forme, et non dans une légende colorée.
+
+| Au lieu de… | Faites… |
+| Point vert, point rouge | « ✓ En service » et « ✕ En panne » |
+| Courbe verte, courbe rouge | Deux couleurs de clarté différente, le nom au bout |
+| Case rouge | Case rouge, texte gras, signe « ▲ » |
+| « Voir les zones vertes » | « Voir les zones vertes, marquées A » |
+
+## Le test du photocopieur
+
+Imprimez votre graphique en noir et blanc. Est-il encore compréhensible ? Si oui, il l’est pour Ambroise, pour l’écran au soleil, pour le projecteur fatigué de la salle deux, et pour celui qui l’imprimera. Un seul test, quatre problèmes réglés.
+
+## D’autres yeux, d’autres besoins
+
+Après quarante-cinq ans, presque tout le monde lit moins bien les petites lettres, et le contraste baisse avec l’âge. Des gens ont la migraine devant un écran qui clignote. D’autres lisent très lentement. Concevoir pour eux ne rend pas le dessin moins bon pour les autres. C’est comme la rampe à l’entrée de la gare : elle a été faite pour les fauteuils, et tout le monde y pousse sa valise.
+
+!exemple Le trottoir abaissé, la télécommande, le sous-titre : trois inventions pensées pour quelques-uns, utilisées par tous. Le graphique lisible sans couleur appartient à la même famille.
+
+= Daltonisme : Particularité de la vue qui rend certaines couleurs difficiles à distinguer.
+= Double codage : Même information donnée par deux moyens, par exemple une couleur et un signe.
+
+? Quel couple de couleurs pose le plus souvent problème ?
++ Rouge et vert de même clarté
+~ Bleu foncé et orange clair
+~ Noir et blanc
+~ Bleu et jaune
+> Le daltonisme le plus courant touche l’axe rouge et vert. Deux clartés différentes aident déjà beaucoup.
+
+?! Une application affiche les bus : pastille verte à l’heure, orange en retard, rouge supprimé. Un usager daltonien se plaint. Le développeur propose « un mode daltonien dans les réglages ». Est-ce la bonne réponse ?
+> C’est mieux que rien, et ce n’est pas la bonne réponse. Il faut savoir que l’on est concerné, savoir que le mode existe, le trouver et l’activer. Et la personne qui lit l’écran d’arrêt, dans la rue, n’a aucun réglage.
+> La bonne réponse : l’information est dans le **texte**. « À l’heure », « + 6 min », « Supprimé », ce dernier barré. La pastille reste, avec trois formes différentes. Il n’y a plus qu’un seul mode, pour tout le monde, et il est plus clair que l’ancien. Le code est aussi plus simple.
+
+!scene Les boutons du four ont maintenant un mot : OUVRIR, VIDER. Et une forme : un rond, un carré. Ambroise est satisfait. « Et mes chaussettes ? » demande-t-il soudain. Un silence se fait. Personne n’avait jamais osé. « Elles vont très bien ensemble », dit Mme Zens. C’est son premier mensonge depuis 1994.
+
+!retenir Un homme sur douze distingue mal certaines couleurs. On ne donne jamais une information par la couleur seule : on ajoute un signe, un mot, une forme ou une position. Le test du photocopieur suffit à le vérifier.
+
+# Enlever, encore et encore | 3
+
+Hyacinthe imprime un graphique du vieux classeur. Elle prend un correcteur blanc. Un cadre : effacé. Un fond gris : effacé. Vingt lignes de grille : effacées. Ambroise regarde, inquiet, le blanc avancer. « Il va rester quelque chose ? » Elle souffle dessus pour sécher. « Oui. La réponse. »
+
+## Six passages de gomme
+
+\`\`\`graphe
+consigne Il reste trois décorations inutiles. Trouvez-les.
+titre Clients par kiosque, novembre 2026
+message Luxembourg sert plus d'un client sur trois
+unité clients
+types colonnes barres
+réglages type grille couleurs valeurs tri titre
+départ type=colonnes couleurs=toutes grille=oui
+accent Luxembourg
+but type=barres grille=non couleurs=accent valeurs=oui tri=oui titre=message
+bravo Moins de traits, plus de réponse.
+| Kiosque | Clients |
+| Belval | 4 465 |
+| Bettembourg | 5 001 |
+| Esch | 8 153 |
+| Ettelbruck | 5 338 |
+| Luxembourg | 14 971 |
+| Wasserbillig | 2 991 |
+\`\`\`
+
+| Passage | On enlève | Sauf si |
+| 1 | Le cadre et le fond | Le fond sert à grouper |
+| 2 | La grille | Il faut lire des valeurs sans nombres écrits |
+| 3 | L’axe des valeurs | Les nombres ne sont pas écrits au bout |
+| 4 | La légende | Les noms ne tiennent pas sur le dessin |
+| 5 | Les couleurs | Elles ont un métier |
+| 6 | Les mots en double | Jamais d’exception |
+
+## Écrire les nombres, ou garder l’axe
+
+Il faut choisir **l’un ou l’autre**. Les deux ensemble disent deux fois la même chose. Avec peu de barres, les nombres au bout. Avec beaucoup de points, un axe et une grille très pâle. Avec une courbe, le premier et le dernier nombre suffisent, avec parfois le plus haut.
+
+## Les mots aussi
+
+Un graphique est plein de mots endormis.
+
+| Avant | Après |
+| « Graphique représentant l’évolution des ventes » | « Les ventes doublent en deux ans » |
+| « Kiosque de Luxembourg », « Kiosque d’Esch »… | « Luxembourg », « Esch »… |
+| « Mois de janvier 2026 », « Mois de février 2026 »… | « janv. 2026 », « févr. », « mars »… |
+| « 1 200 000,00 EUR » | « 1,2 M€ » |
+| « N.B. : les données sont des données réelles » | Rien |
+
+## Le vide n’est pas du gaspillage
+
+L’espace blanc est un outil. Il sépare, il calme, il montre où commencer. Un tableau de bord tassé oblige l’œil à trier avant de lire. Laissez une marge autour de chaque dessin, et davantage entre deux groupes qu’à l’intérieur d’un groupe. C’est la règle de proximité, encore elle.
+
+## Quand s’arrêter
+
+On peut trop enlever. Sans unité, sans date, sans source, un beau dessin devient une énigme. Voici ce qui reste **toujours** :
+
+1. un titre qui dit la réponse ;
+2. l’unité et la période ;
+3. la source et la date des données ;
+4. un point de comparaison ;
+5. un nom pour chaque forme.
+
+!retenir On enlève tout ce que l’on peut enlever sans perdre une réponse. On garde le titre, l’unité, la période, la source, la comparaison et les noms.
+
+= Grille : Lignes de repère placées derrière un graphique pour aider à lire les valeurs.
+= Espace blanc : Vide laissé volontairement pour séparer, grouper et reposer l’œil.
+
+? Six barres portent leur valeur au bout. Que faire de l’axe gradué et de la grille ?
++ Les supprimer
+~ Les garder pour faire sérieux
+~ Les mettre en rouge
+~ Doubler les graduations
+> L’information est déjà écrite. L’axe la répète, moins précisément.
+
+?! Voici le contenu d’une carte sur un écran : « Indicateur de performance n° 4 : Taux de satisfaction client global (en pourcentage) : 91,847 % (contre 91,212 % au mois précédent, soit une variation de + 0,635 point) ». Réduisez-la à douze mots au plus, sans rien perdre d’utile.
+> « Clients satisfaits : 92 %. Stable depuis un mois. » Neuf mots environ. On a perdu les décimales, le numéro et le mot « indicateur ». On a **gagné** le mot « stable », qui est la vraie information : avec quelques centaines de réponses, 0,6 point est du hasard.
+> Si quelqu’un a besoin du détail, il le trouve en ouvrant la carte. Le détail existe, il n’est pas sur le front.
+
+!scene Il ne reste presque plus de blanc dans le flacon. Sur la feuille : six barres, six noms, six nombres, une phrase. Ambroise la pose à côté de l’original. « L’autre avait l’air plus savant. » Il réfléchit. « Celui-ci a l’air de vouloir m’aider. »
+
+!retenir On efface cadres, fonds, grilles et mots en double, puis l’on choisit entre l’axe et les nombres. Le vide sépare et repose. On s’arrête avant d’effacer le titre, l’unité, la date et la source.
+
+# Le titre dit la réponse | 3
+
+Sur la porte du bureau, Odon a affiché : « Évolution comparée des recettes mensuelles par point de vente, exercice 2026 ». Nanette passe devant depuis trois mois. « C’est l’horaire des bus ? » demande-t-elle un matin. Hyacinthe barre la phrase et écrit au feutre : « Ettelbruck perd des ventes depuis juin. » Nanette s’arrête net.
+
+## Un sujet, ou une réponse
+
+Le titre est la partie la plus lue d’un graphique. Souvent la seule. Il en existe deux sortes.
+
+| Titre sujet | Titre réponse |
+| « Attente par kiosque » | « On attend deux fois plus à Luxembourg qu’ailleurs » |
+| « Évolution des pertes » | « Les pertes ont cessé de baisser en juin » |
+| « Répartition des recettes » | « Luxembourg fait deux euros sur cinq » |
+| « Satisfaction 2026 » | « Neuf clients sur dix reviendraient » |
+
+Le titre réponse contient un **verbe**. C’est le test le plus simple. Pas de verbe, pas de réponse.
+
+\`\`\`graphe
+consigne Donnez à ce graphique un titre qui dit la réponse.
+titre Ventes mensuelles, Ettelbruck
+message Ettelbruck a perdu un bretzel sur cinq en un mois
+unité bretzels
+types courbe colonnes
+réglages titre repere
+départ type=courbe
+repère 8762 :: niveau d'avril
+but titre=message
+bravo Le dessin n'a pas changé. Le lecteur, si.
+| Mois | Ettelbruck |
+| Avr. | 8 762 |
+| Mai | 8 365 |
+| Juin | 6 859 |
+| Juil. | 5 821 |
+| Août | 5 538 |
+| Sept. | 7 304 |
+| Oct. | 7 688 |
+| Nov. | 7 599 |
+\`\`\`
+
+Vérifions, car un titre se vérifie : de 8 365 à 6 859, la baisse est de 18 %. « Un sur cinq » est juste, à peu près. Et l’on dit « en un mois », de mai à juin. On ne dit pas pourquoi. Le graphique ne le sait pas.
+
+## Trois étages
+
+1. **Le titre** : la réponse, en une phrase de moins de douze mots.
+2. **Le sous-titre** : ce que l’on mesure, l’unité, la période, le périmètre.
+3. **La note**, en bas : la source, la date des données, les exceptions.
+
+Le lecteur pressé lit le premier étage. Le curieux descend au deuxième. Le méfiant va au troisième, et il a raison.
+
+!retenir Écrivez le titre **en premier**. Si vous n’y arrivez pas, c’est que vous ne savez pas encore ce que montre votre graphique.
+
+## Ce qu’un titre n’a pas le droit de faire
+
+| Défaut | Exemple | Correction |
+| Exagérer | « Effondrement des ventes » pour − 3 % | « Les ventes reculent de 3 % » |
+| Deviner la cause | « La pluie fait fuir les clients » | « Les jours de pluie, on vend 12 % de moins » |
+| Cacher la moitié | « Belval bondit de 47 % » | « Belval bondit de 47 %, trois mois après l’ouverture » |
+| Poser une question | « Où va Ettelbruck ? » | Répondre |
+| Faire de l’esprit | « Le sel de la vie » | Le garder pour la fête |
+
+## Quand le sujet suffit
+
+Sur un écran qui se met à jour tout seul, un titre réponse écrit à la main devient faux dès lundi. On a alors trois solutions : un titre sujet court et précis, « Attente de la semaine, en minutes » ; un titre calculé, comme au chapitre sur Python ; ou une phrase ajoutée chaque semaine par une vraie personne. La troisième est la plus lue.
+
+Pour une exploration entre analystes, le sujet suffit aussi. Personne n’a encore la réponse.
+
+## Trois graphiques, trois phrases, un résumé
+
+Mettez bout à bout les titres d’une présentation. Lisez-les à voix haute, sans regarder les images. Si cela raconte une histoire, votre présentation tient debout. « On attend deux fois plus à Luxembourg. Les clients y partent. Un terminal neuf coûte moins cher que trois semaines de clients perdus. » On peut presque rentrer chez soi.
+
+= Titre réponse : Titre formé d’une phrase avec un verbe, qui énonce la conclusion du graphique.
+= Sous-titre : Ligne qui précise la mesure, l’unité, la période et le périmètre.
+
+? Quel titre est le meilleur pour une réunion ?
++ « Deux causes expliquent la moitié des retards »
+~ « Analyse des causes de retard »
+~ « Retards : la catastrophe »
+~ « Pourquoi tant de retards ? »
+> Un verbe, une réponse, un ordre de grandeur, sans drame.
+
+?! Rédigez un titre et un sous-titre pour ces données : prêts d’une bibliothèque, 2024 : 41 200 ; 2025 : 43 900 ; 2026 : 52 300. En 2026, la bibliothèque a ouvert le dimanche.
+> Calcul d’abord : + 6,6 % en 2025, puis + 19,1 % en 2026. Titre : « Les prêts ont bondi de 19 % en 2026, l’année de l’ouverture le dimanche. » Sous-titre : « Nombre de prêts par an, tous supports, 2024 à 2026. »
+> Le titre rapproche les deux faits sans affirmer que l’un cause l’autre. Pour le savoir, il faut compter les prêts **du dimanche**. S’ils représentent 8 000 prêts, on pourra écrire « grâce à ». En attendant, « l’année de » est honnête.
+
+!scene Odon a repris goût à l’écriture. Ses titres ont des verbes. Celui de vendredi : « Tendance a mangé 11 % de salade de plus que le mois dernier. » Sous-titre : « En pieds, atelier de Bettembourg, novembre 2026. » Source : « Odon, caché derrière le four. »
+
+!retenir Un bon titre est une phrase avec un verbe, vraie, vérifiée, sans exagération ni cause devinée. Le sous-titre dit ce que l’on mesure, la note dit d’où cela vient. On écrit le titre en premier.
+
+# Annoter : une flèche vaut une réunion | 3
+
+« Et là, c’est quoi ? » La question revient à chaque réunion, avec un doigt posé sur la même bosse. Le 15 mars. À chaque fois, Hyacinthe répond : « Le Bretzelsonndeg. » À la septième fois, elle l’écrit sur le graphique. La fois suivante, plus de doigt. On a gagné quatre minutes et une phalange propre.
+
+## Écrire la réponse à l’endroit de la question
+
+Une **annotation** est un petit texte posé sur le dessin, tout près de ce qu’il explique. Elle répond à la question que tout le monde va poser. Il y en a rarement plus de trois.
+
+\`\`\`python
+import pandas as pd
+import matplotlib.pyplot as plt
+
+ventes = pd.read_csv("ventes.csv", sep=";", parse_dates=["date"])
+s = ventes[(ventes["date"] >= "2026-01-05") & (ventes["date"] <= "2026-12-20")]
+s = s.set_index("date")["vendus"].resample("W").sum() / 1000
+fig, ax = plt.subplots(figsize=(7, 3.4))
+ax.plot(s.index, s, color="#0b6fae")
+ax.set_ylim(0, 21)
+ax.set_yticks([0, 5, 10, 15, 20])
+notes = [("2026-03-15", 18.2, "15 mars :\\nBretzelsonndeg", "left", 6),
+         ("2026-08-16", 5.6, "vacances d'été", "center", 0),
+         ("2026-09-06", 16.6, "1er septembre :\\nterminal lent à Luxembourg", "center", 10)]
+for date, y, texte, cote, jours in notes:
+    d = pd.Timestamp(date)
+    ax.text(d + pd.Timedelta(days=jours), y, texte, ha=cote, va="center", fontsize=9.5, color="#b30d13")
+ax.scatter([pd.Timestamp("2026-03-15")], [s["2026-03-15"]], color="#e8141c", zorder=3)
+mois = pd.to_datetime(["2026-01-15", "2026-04-15", "2026-07-15", "2026-10-15"])
+ax.set_xticks(mois, ["janv.", "avr.", "juil.", "oct."])
+ax.set_title("L'année suit le calendrier, sauf un dimanche", loc="left")
+ax.set_ylabel("milliers par semaine")
+plt.show()
+\`\`\`
+
+\`\`\`figure
+ia8/trois_notes
+Trois notes, et le graphique se lit sans Hyacinthe.
+\`\`\`
+
+!luxembourg Le Bretzelsonndeg est le quatrième dimanche du carême. La tradition veut qu’un garçon offre un bretzel à celle qu’il aime. Les années bissextiles, les rôles s’inversent. Dans une boulangerie, ce dimanche-là, personne n’est assis.
+
+## Les cinq sortes de notes
+
+| Note | Elle dit… | Exemple |
+| Événement | Ce qui s’est passé ce jour-là | « Nouveau terminal » |
+| Repère | À quoi comparer | « Objectif : 180 s » |
+| Valeur | Un nombre important | « 5 859, le record » |
+| Avertissement | Ce qu’il ne faut pas conclure | « Nouvelle façon de compter » |
+| Zone | Une période | Bande pâle « travaux en gare » |
+
+## Bien poser une note
+
+1. **Près** de ce qu’elle explique. Si l’on a besoin d’une longue flèche, c’est qu’elle est trop loin.
+2. **Courte.** Moins de huit mots. Le reste va dans la note du bas.
+3. **De la même couleur** que l’élément expliqué, un peu plus foncée pour rester lisible.
+4. **Horizontale.** Personne n’aime lire en penchant la tête.
+5. **Sans couvrir les données.** On déplace la note, jamais le point.
+
+## Le journal rend service
+
+Souvenez-vous du **journal des événements**, au module 1 : les travaux, les grèves, les changements de prix. C’est lui qui fournit les notes. Sans journal, dans deux ans, personne ne saura pourquoi octobre 2026 est bizarre. On inventera une explication. Elle sera fausse, mais très convaincante.
+
+!attention Une note peut suggérer une cause à tort. « Campagne d’affichage », posée juste avant une hausse, dit au lecteur : c’est grâce à elle. Si vous n’en êtes pas sûr, notez aussi ce qui s’est passé en même temps : « Campagne d’affichage, et retour des étudiants ».
+
+= Annotation : Court texte posé sur un graphique, près de l’élément qu’il explique.
+
+? Vous n’avez droit qu’à une seule annotation. Laquelle choisir ?
++ Celle qui répond à la question que tout le monde va poser
+~ La valeur du premier mois
+~ Le nom du logiciel
+~ La définition de la moyenne
+> On la trouve facilement : montrez le dessin à quelqu’un, et regardez où il pose le doigt.
+
+?! Voici une courbe d’attente aux urgences, par mois. Pics en février 2025 et en février 2026, chute brutale en juin 2026, puis remontée partielle. Vous savez : grippe chaque hiver, nouvelle salle ouverte en juin, et en juin aussi, on a commencé à compter l’attente à partir du triage et non de l’arrivée. Rédigez les notes.
+> Note 1, sur les deux pics : « Grippe ». Une seule fois suffit, avec deux petites marques. Note 2, en juin 2026, en gras : « Nouvelle façon de compter : l’attente avant le triage n’est plus incluse. » Note 3, au même endroit, plus discrète : « Ouverture de la salle B. »
+> La note 2 passe avant la note 3, car elle interdit la conclusion que tout le monde va tirer : « la nouvelle salle a réduit l’attente ». Peut-être. On ne peut pas le savoir avec cette courbe. Je coupe donc aussi la ligne en juin. Et je demande si l’on peut recalculer l’ancien chiffre pour quelques mois.
+
+!scene Le graphique annoté est affiché dans l’atelier. Un visiteur le lit tout seul, du début à la fin, sans poser une question. Hyacinthe, qui attendait à côté avec ses explications toutes prêtes, se sent un peu inutile. Puis elle comprend que c’est cela, réussir.
+
+!retenir Une note courte, posée à côté de la bosse, évite dix questions. Elle dit l’événement, le repère, la valeur ou l’avertissement. On en met trois au plus, et l’on se méfie de celles qui suggèrent une cause.
+
+# Trier, grouper, aligner | 3
+
+Chez Ambroise, chaque pot a sa place : farine en bas, épices à hauteur d’yeux, sel à portée de main. « Par ordre alphabétique, je serais mort de faim », dit-il. Hyacinthe regarde son graphique : Belval, Bettembourg, Esch, Ettelbruck… Par ordre alphabétique. Elle rougit.
+
+## L’ordre est un message
+
+L’alphabet n’aide que celui qui cherche **un nom**. Dans une liste de cent communes, il est parfait. Dans un graphique de huit barres, il détruit l’information.
+
+| Ordre | Quand | Exemple |
+| Par valeur | Presque toujours | Du plus long retard au plus court |
+| Naturel | L’ordre existe déjà | Mois, tailles S, M, L, notes de 1 à 5 |
+| Par groupe | Des familles parlent au lecteur | Classiques, garnis, sucrés |
+| Fixe | Le lecteur revient chaque semaine | Toujours les mêmes places |
+| Alphabétique | Longue liste où l’on cherche son nom | Annexe |
+
+La ligne « fixe » surprend. Sur un écran consulté chaque lundi, si les barres se trient toutes seules, Esch change de place sans arrêt. L’habitué perd ses repères. On garde alors un ordre stable, et la couleur signale ce qui a changé.
+
+## Grouper
+
+Douze barres à la suite fatiguent. Trois groupes de quatre se lisent. Le cerveau digère les groupes. Un petit espace entre eux suffit, avec un titre discret.
+
+\`\`\`python
+import pandas as pd
+
+ventes = pd.read_csv("ventes.csv", sep=";", parse_dates=["date"])
+kiosques = pd.read_csv("kiosques.csv", sep=";")
+v = ventes[ventes["date"].dt.year == 2026].merge(kiosques, on="kiosque")
+v["recettes"] = v["prix"] * v["vendus"]
+t = v.groupby(["region", "kiosque"])["recettes"].sum().round(-3)
+regions = t.groupby("region").sum().sort_values(ascending=False)
+for region, total in regions.items():
+    print(f"{region:8} {total / 1000:6.0f} k€")
+    for (_, k), x in t.loc[[region]].sort_values(ascending=False).items():
+        print(f"    {k:14}{x / 1000:5.0f} " + "■" * round(x / 40000))
+\`\`\`
+
+\`\`\`resultat
+Sud         814 k€
+    Esch            376 ■■■■■■■■■
+    Bettembourg     233 ■■■■■■
+    Belval          205 ■■■■■
+Centre      800 k€
+    Luxembourg      800 ■■■■■■■■■■■■■■■■■■■■
+Nord        274 k€
+    Ettelbruck      274 ■■■■■■■
+Est         100 k€
+    Wasserbillig    100 ■■
+\`\`\`
+
+Le tri se fait **deux fois** : les régions entre elles, puis les kiosques dans leur région. Une surprise apparaît : le Sud, à trois, pèse un peu plus que la capitale. En liste simple, on ne le voyait pas.
+
+## Aligner
+
+L’œil suit des lignes invisibles. Si six cartes d’un écran ont leurs titres à six hauteurs différentes, on ressent un malaise sans savoir pourquoi. Quatre réflexes.
+
+1. Les titres commencent tous au **même bord gauche**.
+2. Les graphiques superposés ont **le même axe du temps**, à la même largeur : janvier au-dessus de janvier.
+3. Les nombres s’alignent à droite, les unités aussi.
+4. Rien n’est « presque aligné ». Presque, c’est pire que pas du tout.
+
+!exemple Prenez une règle et posez-la verticalement sur votre écran. Combien de choses touche-t-elle ? Une page calme a trois ou quatre lignes verticales. Une page nerveuse en a quinze.
+
+## L’ordre des couleurs et de la légende
+
+Si une légende est indispensable, elle se range **dans le même ordre** que les formes. Dans des barres empilées, le premier nom de la légende est le morceau du haut. À droite d’un graphique en courbes, les noms suivent l’ordre des derniers points. Sinon, le lecteur joue au memory.
+
+= Ordre naturel : Ordre que les catégories possèdent déjà, comme les mois ou les tailles.
+= Grille de mise en page : Lignes invisibles sur lesquelles s’alignent les éléments d’une page.
+
+? Un sondage donne : très satisfait, satisfait, peu satisfait, pas du tout. Comment ranger les barres ?
++ Dans l’ordre des réponses, de très satisfait à pas du tout
+~ Par valeur décroissante
+~ Par ordre alphabétique
+~ Au hasard, pour ne pas influencer
+> Les réponses ont un ordre naturel. Le casser empêcherait de voir de quel côté penche l’ensemble.
+
+?! Un écran d’usine montre quatorze machines par numéro, de M01 à M14, avec leur taux d’arrêt. Le chef d’équipe connaît l’emplacement de chaque machine dans le hall. Quel ordre proposez-vous ? Et pour le rapport mensuel de la direction ?
+> Pour le chef d’équipe : l’ordre du **hall**, ou même un plan avec quatorze cases. Il pense en lieux. Une barre qui change de place chaque heure le ferait courir au mauvais endroit. La couleur signale les machines au-delà de 5 % d’arrêt.
+> Pour la direction : l’ordre des **pertes**, de la pire à la meilleure, en ne gardant que les cinq premières, plus « les neuf autres, ensemble ». La direction ne va pas dans le hall. Elle décide d’un budget de réparation. Même données, deux lecteurs, deux ordres.
+
+!scene Hyacinthe retourne à l’atelier et regarde les étagères. Elle remarque une chose : le sel est à portée de la main **droite**. Or l’apprenti est gaucher. Elle le dit. Ambroise reste muet, puis déplace le pot. « Trente ans, dit-il, et je l’avais rangé pour moi. »
+
+!retenir On trie par valeur, sauf si un ordre existe déjà ou si l’écran doit rester stable. On groupe par familles et l’on trie deux fois. On aligne vraiment, jamais presque. L’ordre appartient au lecteur, pas à l’auteur.
+
+# Arrondir sans mentir | 3
+
+« Il y a 66 millions d’années et trois ans, les dinosaures ont disparu », récite un guide de musée. « Comment le savez-vous ? » « J’ai commencé il y a trois ans. À l’époque, c’était 66 millions. » Odon ne rit pas. Il est en train d’écrire : « Temps moyen de service : 291,3846 secondes. »
+
+## Combien de chiffres garder ?
+
+Chaque chiffre affiché promet une précision. S’il n’est pas utile à la décision, il encombre. S’il n’est pas sûr, il ment.
+
+| Nombre brut | Ce qu’il faut écrire | Pourquoi |
+| 1 988 191,40 € | 2,0 M€ | On parle d’une année |
+| 17,1236 % | 17 % | L’échantillon ne permet pas mieux |
+| 291,38 s | 4 min 50 | On pense en minutes |
+| 0,00341 | 3 pour mille, ou 1 sur 300 | Personne ne se représente 0,00341 |
+| 12,99 € | 12,99 € | C’est un prix, on ne l’arrondit pas |
+
+Une bonne règle : **deux ou trois chiffres utiles**. 40 919 clients devient 41 000. Dans un même tableau, tout le monde garde le même nombre de décimales, sinon l’œil trébuche.
+
+!retenir On arrondit pour **montrer**, jamais pour **calculer**. Le calcul garde tous les chiffres jusqu’au bout. L’arrondi vient en dernier.
+
+## Quand les arrondis ne tombent pas juste
+
+\`\`\`python
+import pandas as pd
+
+ventes = pd.read_csv("ventes.csv", sep=";", parse_dates=["date"])
+v = ventes[ventes["date"].dt.year == 2026]
+parts = (v["prix"] * v["vendus"]).groupby(v["produit"]).sum()
+parts = 100 * parts / parts.sum()
+
+def arrondir_ensemble(s):
+    """Arrondit à l'entier en gardant un total de 100 : les plus grands restes gagnent."""
+    bas = s.astype(int)
+    manque = 100 - bas.sum()
+    gagnants = (s - bas).sort_values(ascending=False).index[:manque]
+    bas[gagnants] += 1
+    return bas
+
+t = pd.DataFrame({"exact": parts.round(2), "arrondi": parts.round().astype(int), "ensemble": arrondir_ensemble(parts)})
+print(t.to_string())
+print("totaux :", round(t["exact"].sum()), t["arrondi"].sum(), t["ensemble"].sum())
+\`\`\`
+
+\`\`\`resultat
+          exact  arrondi  ensemble
+produit
+Beurre    24.18       24        24
+Cannelle  12.40       12        13
+Fromage   18.67       19        19
+Géant     13.36       13        13
+Nature    31.38       31        31
+totaux : 100 99 100
+\`\`\`
+
+Arrondies une par une, ces parts font 99. Quelqu’un le remarquera, c’est certain. Deux solutions honnêtes. Une note : « Le total peut différer de 100 à cause des arrondis. » Ou la méthode des plus grands restes, celle que l’on utilise aussi pour distribuer des sièges après une élection. Dans les deux cas, on ne bricole pas au hasard.
+
+## Un écart d’arrondis
+
+Le mois dernier : 7,4 %, affiché 7. Ce mois : 7,6 %, affiché 8. Titre d’Odon : « Hausse d’un point. » En vrai : 0,2. Les écarts se calculent sur les valeurs **exactes**, puis s’arrondissent. Si l’affichage paraît alors bizarre, « 7 % puis 8 %, soit + 0,2 point », ajoutez une décimale aux deux.
+
+## Arrondir pour l’oreille
+
+Un nombre dit à voix haute doit être encore plus rond. « Un sur trois », « presque la moitié », « deux fois plus ». Comparez : « 36,6 % des clients » et « plus d’un client sur trois ». La seconde se répète dans l’ascenseur.
+
+| Pour cent | À l’oral |
+| 9,8 | Un sur dix |
+| 24 | Un quart |
+| 33 | Un tiers |
+| 48 | Presque la moitié |
+| 74 | Trois sur quatre |
+
+Attention au sens : « presque la moitié » et « moins de la moitié » décrivent le même 48. L’un encourage, l’autre refroidit. Choisissez le plus neutre, ou donnez le nombre à côté.
+
+## Les grands nombres ont besoin d’une échelle
+
+Deux millions d’euros, c’est quoi ? Rapporté à 670 000 bretzels, c’est environ trois euros par bretzel. Là, tout le monde comprend. Un grand nombre se rend humain par une **division** : par jour, par personne, par bretzel.
+
+= Arrondi : Remplacement d’un nombre par une valeur plus simple et proche.
+= Méthode des plus grands restes : Façon d’arrondir des parts en gardant un total exact.
+
+? On affiche 12 % puis 13 %. L’écart exact est 0,3 point. Que faire ?
++ Afficher 12,4 et 12,7, et écrire « + 0,3 point »
+~ Écrire « + 1 point »
+~ Écrire « hausse de 8 % »
+~ Ne rien changer
+> L’écart se calcule sur les valeurs exactes. Une décimale rend l’affichage cohérent.
+
+?! Une facture est calculée ainsi : trois lignes de 10,333 € HT, chacune arrondie à 10,33, puis la TVA à 17 %, puis le total. Le client, lui, arrondit seulement à la fin. Comparez, et dites ce qu’il faut faire.
+> En arrondissant chaque ligne : 3 × 10,33 = 30,99 ; TVA 5,2683, soit 5,27 ; total 36,26 €. En arrondissant à la fin : 3 × 10,333 = 30,999 ; × 1,17 = 36,26883, soit 36,27 €. Un centime d’écart.
+> Sur une facture, on n’est pas dans un graphique : on **choisit une règle**, on l’écrit, et le logiciel l’applique toujours. L’important est que le total soit la somme des lignes imprimées, sinon le client refait l’addition et téléphone. Sur mille factures, un centime devient un vrai sujet de conversation avec le comptable.
+
+!scene Odon efface ses décimales. « Un peu moins de cinq minutes. » Il recule pour juger. « C’est moins précis », dit-il à regret. « C’est plus vrai », répond Hyacinthe. Au fond de l’atelier, un minuteur sonne. Ambroise ouvre le four. Lui, il ne compte pas en décimales : il sent.
+
+!retenir On garde deux ou trois chiffres utiles, on arrondit à la fin du calcul, et l’on calcule les écarts sur les valeurs exactes. Un total de 99 s’explique ou se corrige avec méthode. Un grand nombre se comprend une fois divisé.
+
+# L’échelle qui multiplie | 3
+
+La vidéo de Tendance devant le four a été vue 40 fois le lundi. 80 le mardi. 160 le mercredi. « C’est gentil », dit Nanette. Hyacinthe calcule pour le vendredi de la semaine suivante. Plus de 80 000. « Il va falloir lui trouver un agent », conclut Ambroise.
+
+## Ce qui double sans cesse
+
+Certaines choses ne grandissent pas en **ajoutant**, mais en **multipliant** : une épidémie, des intérêts, une rumeur, une tortue célèbre. Sur un graphique ordinaire, on voit une ligne plate, puis un mur. Impossible de dire ce qui se passait au début.
+
+\`\`\`python
+import matplotlib.pyplot as plt
+
+jours = list(range(1, 15))
+vues = [40, 80, 160, 320, 640, 1280, 2560, 5120, 10240, 20480, 40960, 55000, 61000, 64000]
+fig, axes = plt.subplots(1, 2, figsize=(7.4, 3))
+for ax, titre in zip(axes, ["Axe ordinaire : un mur", "Axe logarithmique : un rythme"]):
+    ax.plot(jours, vues, color="#0b6fae", marker="o", markersize=4)
+    ax.set_title(titre, loc="left", fontsize=11)
+    ax.set_xlabel("jour")
+axes[1].set_yscale("log")
+axes[1].set_yticks([100, 1000, 10000, 100000], ["100", "1 000", "10 000", "100 000"])
+axes[1].annotate("ça ralentit ici", (11, 40960), (6.2, 60000), color="#b30d13",
+                 arrowprops={"arrowstyle": "-", "color": "#b30d13"}, va="center")
+axes[0].set_yticks([0, 20000, 40000, 60000], ["0", "20 000", "40 000", "60 000"])
+fig.tight_layout()
+plt.show()
+\`\`\`
+
+\`\`\`figure
+ia8/vues_de_la_tortue
+Les mêmes vues par jour. À droite, une droite veut dire « multiplié par le même nombre chaque jour ».
+\`\`\`
+
+Sur l’axe de droite, chaque marche **multiplie par dix**. On l’appelle échelle logarithmique. Une droite signifie une croissance régulière en pour cent. Quand la ligne se courbe, le rythme change. On le voit le jour 11. À gauche, on ne le voit que bien plus tard.
+
+## Quand s’en servir, quand s’en passer
+
+| Oui | Non |
+| Comparer des **rythmes** de croissance | Comparer des quantités |
+| Des valeurs de 10 à 10 millions | Des valeurs proches |
+| Un public habitué | Le grand public, sans explication |
+| Des courbes ou des points | Des **barres** : il n’y a pas de zéro |
+
+La dernière ligne est importante. Sur une échelle logarithmique, le zéro n’existe pas. Il est infiniment loin, en bas. Une barre n’a donc pas de longueur qui veuille dire quelque chose.
+
+!attention En 2020, beaucoup de journaux ont publié des courbes d’épidémie en échelle logarithmique. Des enquêtes ont montré que de nombreux lecteurs en tiraient une impression trop rassurante. La ligne monte moins, donc « ça va mieux ». Si vous l’utilisez, écrivez-le en clair : « chaque ligne vaut dix fois la précédente ».
+
+## Dire la même chose sans échelle spéciale
+
+Trois phrases remplacent souvent ce graphique.
+
+1. « Les vues **doublent chaque jour**. » Le temps de doublement parle à tout le monde.
+2. « Chaque jour compte **deux fois** les vues de la veille, jusqu’au jour 11. »
+3. Un graphique du **taux de croissance** : 100 %, 100 %, 100 %, 34 %, 11 %, 5 %.
+
+\`\`\`python
+vues = [40, 80, 160, 320, 640, 1280, 2560, 5120, 10240, 20480, 40960, 55000, 61000, 64000]
+taux = [round(100 * (b / a - 1)) for a, b in zip(vues, vues[1:])]
+print("croissance du 8e au 14e jour (%) :", *taux[6:])
+
+import math
+for p in (50, 10, 3):
+    print(f"à {p:3} % par période, on double en {math.log(2) / math.log(1 + p / 100):.0f} périodes")
+\`\`\`
+
+\`\`\`resultat
+croissance du 8e au 14e jour (%) : 100 100 100 100 34 11 5
+à  50 % par période, on double en 2 périodes
+à  10 % par période, on double en 7 périodes
+à   3 % par période, on double en 23 périodes
+\`\`\`
+
+Une recette de grand-mère, utile en réunion : divisez **70** par le taux, et vous avez le temps de doublement. À 3 % par an, 70 divisé par 3 : environ vingt-trois ans.
+
+## Rien ne double éternellement
+
+La courbe de la tortue finit par ralentir. Il n’y a pas une infinité de gens qui aiment les tortues, même si c’est dommage. Une croissance qui multiplie rencontre toujours une limite. Prolonger la droite au-delà des données, c’est prévoir que la Terre entière aura vu Tendance vingt fois avant Pâques.
+
+= Échelle logarithmique : Échelle où chaque graduation multiplie la précédente par le même nombre.
+= Croissance exponentielle : Croissance où la quantité est multipliée par le même facteur à chaque période.
+= Temps de doublement : Durée nécessaire pour qu’une quantité double.
+
+? Sur un axe logarithmique, deux courbes sont des droites parallèles. Que peut-on dire ?
++ Elles grandissent au même rythme, en pour cent
+~ Elles ont la même valeur
+~ Elles gagnent chaque jour le même nombre
+~ Elles vont se croiser
+> La pente représente le taux de croissance. L’écart entre elles représente un rapport constant.
+
+?! Un placement rapporte 3 % par an. Votre oncle vous dit : « En trente ans, 3 fois 30, tu gagnes 90 %. » A-t-il raison ? Et avec une hausse des prix de 2 % par an, que reste-t-il ?
+> Il oublie que les intérêts rapportent des intérêts : 1,03 multiplié trente fois par lui-même donne 2,43. Le placement a gagné **143 %**, pas 90.
+> Mais les prix ont aussi grandi : 1,02 multiplié trente fois donne 1,81. Le pouvoir d’achat a été multiplié par 2,43 / 1,81, soit 1,34. Il reste donc un vrai gain de **34 %** en trente ans. L’oncle avait tort deux fois, dans deux directions. Pour une décision réelle, on demande à un conseiller, et l’on regarde aussi les frais et les impôts.
+
+!scene Le deuxième dimanche, Tendance fait 64 000 vues, puis plafonne. Une marque de salade écrit. Nanette répond poliment que la tortue réfléchit. C’est vrai. Elle réfléchit depuis mardi. Elle n’a pas encore fini de tourner la tête vers la caméra.
+
+!retenir Ce qui se multiplie se lit sur une échelle logarithmique, où une droite signifie un rythme constant. On l’explique toujours, on ne l’utilise pas avec des barres, et l’on préfère souvent dire « double tous les… ». Rien ne double éternellement.
+
+# Le temps mal découpé | 3
+
+« Mars est un excellent mois ! » triomphe Odon. « 16 % de plus que février ! » Mme Zens lève les yeux au ciel, puis vers le calendrier. Vingt-huit jours. Trente et un jours. « Votre excellent mois a trois jours de plus, monsieur Odon. Comme tous les ans depuis Jules César. »
+
+## Les mois ne se valent pas
+
+\`\`\`python
+import pandas as pd
+
+ventes = pd.read_csv("ventes.csv", sep=";", parse_dates=["date"])
+esch = ventes[ventes["kiosque"] == "Esch"].groupby("date")["vendus"].sum()
+def mois(debut, fin):
+    s = esch[debut:fin]
+    return s.sum(), len(s), s.sum() / len(s)
+
+(a, na, ma), (b, nb, mb) = mois("2026-02-01", "2026-02-28"), mois("2026-03-01", "2026-03-31")
+print(f"février : {a} en {na} jours, {ma:.0f} par jour")
+print(f"mars    : {b} en {nb} jours, {mb:.0f} par jour")
+print(f"écart brut : {100 * (b / a - 1):+.0f} %, écart par jour : {100 * (mb / ma - 1):+.0f} %")
+\`\`\`
+
+\`\`\`resultat
+février : 11053 en 28 jours, 395 par jour
+mars    : 12792 en 31 jours, 413 par jour
+écart brut : +16 %, écart par jour : +5 %
+\`\`\`
+
+Les deux tiers de la hausse viennent du calendrier. Et le reste, en bonne partie, du Bretzelsonndeg. Mars n’a rien d’excellent. Il est long.
+
+| Piège | Remède |
+| Mois de 28 à 31 jours | Moyenne par jour, ou par jour ouvré |
+| Cinq samedis au lieu de quatre | Comparer des semaines entières |
+| Pâques en mars, puis en avril | Comparer mars et avril ensemble |
+| Jours fériés, ponts | Les noter, ou les comparer entre eux |
+| Mois en cours | Comparer « au même jour » |
+
+## Les semaines ont leur propre année
+
+Une semaine commence le lundi. La semaine 1 est celle qui contient le premier jeudi de janvier. Résultat : le 1er janvier appartient parfois à la semaine 53 de l’année **d’avant**. Beaucoup de tableaux de bord font n’importe quoi à cet endroit.
+
+\`\`\`python
+from datetime import date
+
+for d in (date(2026, 12, 27), date(2026, 12, 28), date(2027, 1, 3), date(2027, 1, 4)):
+    annee, semaine, jour = d.isocalendar()
+    print(f"{d:%d/%m/%Y} : semaine {semaine} de {annee}")
+\`\`\`
+
+\`\`\`resultat
+27/12/2026 : semaine 52 de 2026
+28/12/2026 : semaine 53 de 2026
+03/01/2027 : semaine 53 de 2026
+04/01/2027 : semaine 1 de 2027
+\`\`\`
+
+L’année 2026 a 53 semaines. Une comparaison « semaine 53 contre semaine 53 » n’aura donc pas d’équivalent en 2025, qui n’en avait que 52. On compare alors avec la semaine la plus proche, et l’on écrit laquelle.
+
+## Le grain du temps
+
+Le **grain** est la taille d’une case de temps : heure, jour, semaine, mois. Trop fin, on voit de la neige. Trop gros, on rate l’événement.
+
+| Grain | Montre | Cache |
+| Heure | L’heure de pointe | La tendance |
+| Jour | Les week-ends, les incidents | La saison |
+| Semaine | La tendance, sans les week-ends | Le jour de la panne |
+| Mois | La saison | La marche de septembre, le 1er ou le 15 ? |
+| Année | L’histoire longue | Tout le reste |
+
+Pour piloter, la **semaine** est souvent le meilleur compromis : toutes ont sept jours, un samedi et un dimanche.
+
+## Les heures aussi ont des pièges
+
+Le jour du changement d’heure dure 23 ou 25 heures. Un serveur en temps universel range la vente de 0 h 30 dans la veille. Une boulangerie qui ouvre à 5 h et ferme à minuit a des journées simples. Un bar, non : la soirée du samedi continue le dimanche. On définit alors une « journée d’exploitation », de 6 h à 6 h, et on l’écrit.
+
+## Comparer au bon passé
+
+« Par rapport à quand ? » a trois réponses courantes. **La période d’avant** : bien pour un effet immédiat, faussée par les saisons. **La même période de l’an dernier** : bien pour les saisons, faussée par les fêtes mobiles. **La somme de douze mois** : solide, mais lente à réagir. Un bon écran donne la deuxième, et garde la troisième pour la réunion du trimestre.
+
+= Grain : Taille de la plus petite case de temps ou de détail dans un tableau de données.
+= Semaine ISO : Semaine numérotée du lundi au dimanche, la première étant celle du premier jeudi de l’année.
+= Jour ouvré : Jour où l’entreprise travaille normalement.
+
+? Les ventes d’avril 2026 baissent de 10 % sur un an. En 2025, Pâques tombait le 20 avril, en 2026 le 5 avril. Que faire ?
++ Comparer mars et avril ensemble, sur les deux années
+~ Conclure à une crise
+~ Supprimer la semaine de Pâques
+~ Comparer avril 2026 et mars 2026
+> Les vacances et la fête ont bougé. En regroupant les deux mois, on compare des périodes équivalentes.
+
+?! Un site affiche « ventes du mois : 41 200 € ; mois dernier : 58 000 € ; − 29 % » en rouge, le 21 du mois. Expliquez le défaut, puis calculez une comparaison plus juste pour un mois de 30 jours. Que changez-vous à l’écran ?
+> On compare 21 jours à 30. Au même rythme, le mois finirait à 41 200 × 30 / 21, soit environ 58 900 €. C’est donc + 1,5 %, et non − 29 %.
+> À l’écran, je remplace la comparaison par « au 21 du mois dernier », en prenant les ventes réelles des 21 premiers jours. C’est mieux que la règle de trois, qui ignore les week-ends. Et le rouge disparaît. Combien de réunions ce rouge a-t-il déjà provoquées ? Une par mois, sans doute, toujours autour du 10.
+
+!scene Odon calcule maintenant tout « par jour ». Il découvre que février est, par jour, un mois magnifique et méprisé. Il veut lui rendre hommage dans le journal interne. Mme Zens relit l’article. Elle corrige une date, puis ajoute au crayon : « Enfin. »
+
+!retenir Les mois sont inégaux, les fêtes bougent, les semaines ont leur propre année. On compare par jour, par semaine entière ou au même jour, et l’on choisit un grain adapté à la décision. Un mois en cours ne se compare jamais à un mois fini.
+
+# Les données que l’on ne montre pas | 3
+
+Les Bagels de la Gare ont écrit : « Nos ventes ont augmenté de 40 % depuis août. » Nanette vérifie les siennes. Depuis août, les siennes ont augmenté de 46 %. Tout le monde, à la gare, vend plus en novembre qu’en août. En août, il n’y a personne. Même la pigeonne de la voie 3 est à la mer.
+
+## Mentir avec des chiffres vrais
+
+Aucun nombre n’est faux. Aucun axe n’est coupé. Et pourtant, le lecteur repart avec une idée fausse. L’astuce est dans **le choix** : le début, la fin, le groupe, la mesure.
+
+\`\`\`python
+import pandas as pd
+
+ventes = pd.read_csv("ventes.csv", sep=";", parse_dates=["date"])
+t = ventes.groupby(ventes["date"].dt.to_period("M"))["vendus"].sum()
+fin = t["2026-11"]
+for debut, histoire in [("2026-08", "Quel automne !"), ("2026-03", "Que se passe-t-il ?"), ("2026-10", "On stagne."),
+                        ("2025-11", "Belle année.")]:
+    print(f"{histoire:20} depuis {debut} : {100 * (fin / t[debut] - 1):+4.0f} %")
+\`\`\`
+
+\`\`\`resultat
+Quel automne !       depuis 2026-08 :  +46 %
+Que se passe-t-il ?  depuis 2026-03 :  -14 %
+On stagne.           depuis 2026-10 :   -4 %
+Belle année.         depuis 2025-11 :  +10 %
+\`\`\`
+
+Quatre phrases, toutes vraies, quatre humeurs. Une seule compare des périodes comparables : la dernière. Même celle-là mérite une note, car deux kiosques sont nouveaux, ou presque.
+
+## Les six cueillettes
+
+| Cueillette | Exemple | Question à poser |
+| Le bon départ | « Depuis août » | Et depuis un an ? |
+| La bonne fin | S’arrêter avant la chute | Et le mois suivant ? |
+| Le bon groupe | « Chez les moins de 25 ans du mardi » | Et tous les autres ? |
+| La bonne mesure | Les visites, pas les achats | Pourquoi celle-ci ? |
+| Le bon voisin | Se comparer au plus mauvais | Et à la moyenne ? |
+| Les survivants | « Nos clients de dix ans sont ravis » | Et ceux qui sont partis ? |
+
+La dernière porte un nom : le **biais du survivant**. Pendant la Seconde Guerre mondiale, on étudiait les impacts de balles sur les avions revenus, pour savoir où les renforcer. Le mathématicien Abraham Wald proposa de renforcer les endroits **sans** impact. Les avions touchés là n’étaient pas revenus.
+
+!retenir La question la plus utile devant un graphique n’est pas « est-ce vrai ? ». C’est « qu’est-ce qui n’est pas là ? ».
+
+## Se surveiller soi-même
+
+On cueille souvent sans le vouloir. On essaie dix découpages, l’un d’eux raconte une belle histoire, et l’on oublie les neuf autres. Trois protections.
+
+1. **Choisir la période avant** de regarder le résultat.
+2. **Dire combien d’essais** on a faits. « J’ai comparé vingt produits, un seul progresse » n’est pas la même phrase que « ce produit progresse ».
+3. **Montrer le contexte** : toute la série en gris, et la partie dont on parle en couleur.
+
+\`\`\`graphe
+titre Bretzels vendus par mois en 2026
+unité milliers de bretzels
+types courbe colonnes
+réglages type valeurs
+départ type=courbe
+| Mois | Vendus |
+| Janv. | 59,9 |
+| Févr. | 55,7 |
+| Mars | 67,4 |
+| Avr. | 60,1 |
+| Mai | 56,9 |
+| Juin | 55,1 |
+| Juil. | 46,8 |
+| Août | 39,9 |
+| Sept. | 58,3 |
+| Oct. | 60,4 |
+| Nov. | 58,2 |
+\`\`\`
+
+Avec toute l’année, plus personne ne peut crier « + 46 % depuis août » sans faire sourire.
+
+## Ce que l’on doit dire
+
+Un graphique honnête signale **ce qu’il laisse de côté** : « sans Wasserbillig, ouvert en mars », « jours de semaine seulement », « 312 réponses sur 4 000 envois ». Une ligne suffit, en bas, en petit. Celui qui la cherche doit la trouver.
+
+= Cueillette de données : Choix, volontaire ou non, des seules données qui appuient une idée.
+= Biais du survivant : Erreur qui consiste à n’étudier que ce qui est resté, en oubliant ce qui a disparu.
+
+? « 95 % de nos anciens élèves en poste se disent heureux. » Quelle question poser ?
++ Combien ne sont pas en poste, et combien ont répondu ?
+~ Quel est l’âge du directeur ?
+~ Pourquoi pas 96 % ?
+~ Aucune, le chiffre est clair
+> On n’a interrogé que ceux qui ont un emploi. Les autres ont disparu de la phrase.
+
+?! Un vendeur de logiciel montre trois clients qui ont gagné 30 %. Il en a deux cents. Préparez trois questions polies qui vous donneront la vraie image.
+> « Sur vos deux cents clients, quel est le résultat **médian** ? » « Combien ont arrêté la première année, et pourquoi ? » « Puis-je parler à un client de ma taille, que vous n’avez pas choisi parmi ces trois ? »
+> Un bon vendeur répondra. S’il hésite, on n’accuse personne : on note seulement que les cent quatre-vingt-dix-sept autres sont absents de la diapositive. C’est déjà une information.
+
+!scene Nanette prépare une contre-affiche : « Nous aussi, nous vendons plus qu’au mois d’août. » En dessous : « Le marchand de parapluies aussi. » Le patron des Bagels de la Gare la voit en arrivant. Il éclate de rire et lui apporte un bagel. Il est bon. Il ne faudra pas le dire à Ambroise.
+
+!retenir Des chiffres vrais peuvent donner une idée fausse par le choix du départ, du groupe ou de la mesure. On fixe la période avant, on montre le contexte, on dit ce que l’on a laissé de côté, et l’on cherche toujours les absents.
+
+# Ce que la loi et les règles demandent | 3
+
+Un courrier arrive à l’atelier. Une cliente aveugle ne peut pas commander sur le site : le choix des bretzels se fait en touchant des images sans nom. « Bouton, bouton, bouton, image, image », dit son téléphone. Nanette ferme les yeux et essaie. Au bout d’une minute, elle a commandé trente géants à la cannelle, qui n’existent pas.
+
+## Quatre principes
+
+Les règles internationales d’accessibilité du web s’appellent **WCAG**. Elles tiennent en quatre mots.
+
+| Principe | Pour un graphique |
+| Perceptible | On peut le comprendre sans voir les couleurs, ou sans voir l’image |
+| Utilisable | On peut le parcourir au clavier, pas seulement à la souris |
+| Compréhensible | Les mots sont simples, le fonctionnement est prévisible |
+| Robuste | Un lecteur d’écran sait le lire |
+
+Elles ont trois niveaux : A, AA et AAA. Le niveau **AA** est celui que l’on demande presque partout.
+
+## Qui est obligé ?
+
+!luxembourg Au Luxembourg, deux textes se complètent. La loi du 28 mai 2019 concerne les sites et applications du **secteur public**. La loi du 8 mars 2023 applique la directive européenne sur l’accessibilité à des produits et services du **secteur privé** depuis le 28 juin 2025 : commerce en ligne, banque, transport de voyageurs, livres numériques, entre autres. L’OSAPS, l’Office de la surveillance de l’accessibilité des produits et services, la contrôle.
+! Une micro-entreprise qui fournit des **services**, avec moins de dix personnes et au plus deux millions d’euros de chiffre d’affaires ou de bilan, est dispensée. Nanette emploie plus de dix personnes et vend en ligne : elle est concernée.
+
+Un tableau de bord interne n’entre pas dans cette liste. Mais l’employeur doit adapter le poste d’un salarié handicapé. Et surtout, un collègue qui ne peut pas lire l’écran ne peut pas faire son travail. Pour savoir ce qui s’applique à **votre** cas, relisez les textes officiels sur legilux.lu et demandez à l’autorité ou à un juriste.
+
+## La liste de contrôle d’un graphique
+
+| À vérifier | Niveau attendu |
+| Contraste du texte | Au moins 4,5 |
+| Contraste des barres, courbes et points utiles | Au moins 3 |
+| Information donnée par la couleur seule | Aucune |
+| Description en texte | Une phrase pour le message, un tableau pour les valeurs |
+| Taille des lettres agrandie deux fois | Rien n’est coupé |
+| Commandes au clavier | Ordre logique, position visible |
+| Mouvement automatique | On peut l’arrêter |
+
+## Écrire la phrase
+
+Le **texte alternatif** d’un graphique ne décrit pas les formes. Il donne le message, puis l’ordre de grandeur.
+
+| Mauvais | Bon |
+| « Graphique » | « Courbe de l’attente à Luxembourg en 2026 : environ 190 secondes jusqu’en août, puis 290 depuis septembre » |
+| « image2.png » | « Barres des pertes par kiosque : Belval 15 %, les autres sous 9 % » |
+| « Barres bleues et une barre rouge » | Le message, pas la couleur |
+
+Pour les valeurs, un vrai tableau, juste en dessous, que l’on peut ouvrir. Il sert à tout le monde : à la personne aveugle, au méfiant, et à celui qui veut copier trois nombres.
+
+\`\`\`python
+import pandas as pd
+
+caisse = pd.read_csv("caisse.csv", sep=";", parse_dates=["date"])
+l = caisse[(caisse["kiosque"] == "Luxembourg") & (caisse["date"] >= "2026-01-01") & (caisse["date"].dt.dayofweek < 5)]
+avant = l.loc[l["date"] < "2026-09-01", "attente"].mean()
+apres = l.loc[l["date"] >= "2026-09-01", "attente"].mean()
+phrase = (f"Attente à Luxembourg, 2026 : {avant:.0f} secondes jusqu'en août,\\n"
+          f"puis {apres:.0f} depuis septembre.")
+print(phrase)
+\`\`\`
+
+\`\`\`resultat
+Attente à Luxembourg, 2026 : 188 secondes jusqu'en août,
+puis 289 depuis septembre.
+\`\`\`
+
+La phrase est calculée. Elle ne vieillira pas en silence.
+
+= WCAG : Règles internationales pour rendre le web utilisable par tous, avec trois niveaux A, AA et AAA.
+= Lecteur d’écran : Logiciel qui lit une page à voix haute ou sur une plage en braille.
+
+? Quel est le contraste minimal demandé, au niveau AA, pour une courbe nécessaire à la compréhension ?
++ 3 pour 1
+~ 1,5 pour 1
+~ 10 pour 1
+~ Aucun, seul le texte compte
+> Les formes utiles demandent 3, le texte normal 4,5.
+
+?! Le site d’un club de sport de six salariés vend des cours en ligne et affiche les places libres par des carrés verts ou rouges. Est-il obligé de changer ? Et que feriez-vous ?
+> Six salariés, un service : s’il reste sous deux millions d’euros, il est probablement dispensé par la loi du 8 mars 2023. « Probablement », car il faut vérifier les conditions exactes, et si une commune ou un ministère le finance, d’autres règles peuvent s’ajouter.
+> Mais le bon geste coûte dix minutes : écrire « 4 places » ou « complet » dans le carré. Il aide la personne aveugle, la personne daltonienne, celle qui lit au soleil, et celle qui se demande si « vert » veut dire libre ou réservé. La loi fixe un minimum. Le client, lui, fixe le reste.
+
+!scene Le site est réparé. Chaque image porte un nom : « Bretzel nature, 2,30 € ». La cliente écrit de nouveau : « Merci. J’ai pris un nature. » Puis, un post-scriptum : « Votre téléphone lit aussi le nom de la tortue. Bonjour, Tendance. » Quelqu’un avait décrit la photo jusqu’au bout.
+
+!retenir Un graphique accessible se comprend sans la couleur, sans la souris et sans l’image. On vérifie le contraste, on ajoute une phrase qui dit le message et un tableau pour les valeurs. Selon l’activité, la loi l’exige ; le bon sens, toujours.
+
+# Le téléphone, la voix et le papier | 3
+
+Sylvestre reçoit le tableau de bord sur son téléphone, entre deux clients, avec un doigt plein de sel. Il voit un timbre-poste contenant douze graphiques. Il écarte les doigts. Il glisse. Il perd la légende. « C’est très beau, je suppose », répond-il à Hyacinthe.
+
+## Trois supports, trois lecteurs
+
+| Support | Situation | Conséquence |
+| Grand écran au mur | On passe à trois mètres | Un nombre énorme, pas de détail |
+| Ordinateur | Assis, dix minutes | Plusieurs graphiques, des filtres |
+| Téléphone | Debout, dix secondes | Une chose à la fois, de haut en bas |
+| Papier | En réunion, avec un stylo | Pas de survol, tout doit être écrit |
+| Voix | Dans la voiture, ou sans voir | Une phrase, puis un nombre |
+
+Un seul dessin ne convient pas à tous. On ne **rétrécit** pas, on **réorganise**.
+
+## Sur un petit écran
+
+1. **Une colonne.** Les cartes se rangent l’une sous l’autre, la plus importante en premier.
+2. **Des barres couchées.** Elles gardent des noms lisibles. Douze colonnes debout deviennent des cure-dents.
+3. **Pas de survol.** Un doigt ne survole pas, il touche. Toute information cachée sous la souris est perdue. Écrivez-la.
+4. **Des cibles larges.** Un bouton fait au moins la taille d’un bout de doigt, environ un centimètre.
+5. **Moins de points.** Une courbe de deux ans devient une courbe de douze semaines, avec un lien vers le reste.
+
+\`\`\`bord
+titre Sylvestre, ce matin
+carte Attente à 8 h | 4 min 50 | objectif : 3 min | mal | 285 291 288 294 290
+carte Bretzels restants | 212 | assez jusqu'à 9 h 30 | bien
+note Mis à jour à 8 h 05
+\`\`\`
+
+Deux cartes. Sylvestre a tout ce qu’il lui faut pour décider d’ouvrir la deuxième caisse. Les dix autres graphiques peuvent attendre qu’il soit assis.
+
+## À trois mètres
+
+Pour un écran mural, une règle de théâtre : ce qui n’est pas lisible du dernier rang n’existe pas. Comptez environ **un centimètre de hauteur de lettre pour trois mètres** de distance, et le double si l’on passe en marchant. Pas plus de cinq informations. Et testez l’écran à midi, quand le soleil entre.
+
+## Sur le papier
+
+Le papier a deux qualités oubliées. On peut **écrire dessus**, et il ne clignote pas. Pour l’imprimer : fond blanc, traits foncés, valeurs écrites, date et heure des données en bas de page, numéro de page. Vérifiez que les graphiques sombres ne vident pas la cartouche. Beaucoup d’écrans ont un beau « mode sombre » qui produit, à l’impression, un rectangle noir et un collègue fâché.
+
+## Pour la voix
+
+Un assistant lit : « Luxembourg, attente, quatre minutes cinquante, au-dessus de l’objectif de trois minutes. » L’ordre compte : le lieu, la mesure, la valeur, le jugement. Jamais plus de trois nombres d’affilée. À la quatrième valeur, l’auditeur pense à autre chose.
+
+!exemple Lisez votre tableau de bord à voix haute à quelqu’un qui ferme les yeux. S’il peut dire ce qui va mal, vos titres et vos cartes sont bons. S’il demande « attends, c’était quoi le premier ? », il y en a trop.
+
+= Mise en page adaptative : Page qui se réorganise selon la largeur de l’écran.
+= Mode sombre : Affichage clair sur fond foncé, reposant la nuit et coûteux à imprimer.
+
+? Un détail n’apparaît qu’au survol de la souris. Quel est le problème sur un téléphone ?
++ Il n’y a pas de survol, l’information est perdue
+~ Il s’affiche trop vite
+~ Il coûte des données mobiles
+~ Aucun problème
+> On écrit l’information utile, ou on l’affiche quand on touche l’élément.
+
+?! Une infirmière en chef consulte trois choses, à trois moments : au réveil sur son téléphone, dans le couloir sur l’écran mural, et le vendredi en réunion sur papier. Sujet : l’occupation des lits. Que mettez-vous à chaque fois ?
+> **Téléphone, au réveil** : « 3 lits libres ce matin, 5 entrées prévues. » Une phrase, un signe si cela coince. **Écran mural** : un plan simple des chambres, libres ou occupées, avec un signe et une couleur, l’heure de mise à jour en gros. Aucun nom de patient, puisque tout le monde passe.
+> **Papier, le vendredi** : une courbe de quatre semaines, les deux jours où l’on a refusé des entrées, annotés, et de la place pour écrire. Le même sujet, trois formes, parce qu’il y a trois décisions : m’organiser, trouver un lit, demander un renfort.
+
+!scene Lundi, 8 h 05. Le téléphone de Sylvestre vibre une fois. « Attente : 4 min 50. » Il ouvre la deuxième caisse. À 8 h 15 : « 2 min 40. » Il sourit et remet le téléphone dans sa poche, avec un peu de sel. Il n’a jamais ouvert les dix autres graphiques. Personne ne lui en veut.
+
+!retenir On réorganise pour chaque support : une carte à la fois sur le téléphone, un nombre géant au mur, tout écrit sur le papier, une phrase pour la voix. Rien d’important ne se cache sous le survol.
+
+# Une charte pour ne plus rediscuter | 3
+
+La réunion devait durer vingt minutes. Au bout de quarante, on discute toujours du bleu. Nanette préfère le bleu ciel. Odon trouve qu’il fait piscine. Mme Zens pose une question : « Combien de fois par an, cette conversation ? » On compte. Environ onze. « Écrivons-le une fois », dit-elle.
+
+## Une page suffit
+
+Une charte de graphiques est un accord écrit. Elle évite de rediscuter, et elle permet au lecteur de **ne plus réapprendre**. Un ocre est Esch. Un pointillé est une prévision. Partout, toujours.
+
+| Rubrique | Ce que l’on y écrit |
+| Couleurs | Une par kiosque, une pour l’accent, trois gris |
+| Signes | « ▲ » à traiter, « ✓ » atteint, pointillés pour le prévu |
+| Textes | Police, tailles, titre en phrase, sous-titre, source |
+| Nombres | Espace pour les milliers, virgule, décimales par type |
+| Dates | 28/12/2026, semaine du lundi, « janv. » et non « 01 » |
+| Dessins permis | Barres, courbe, histogramme, nuage, tableau, carte de chaleur |
+| Dessins interdits | Relief, double axe, camembert de plus de quatre parts |
+| Textes alternatifs | Une phrase par graphique |
+
+## La mettre dans les outils
+
+Une charte dans un classeur dort. Une charte dans un **fichier que les programmes lisent** travaille.
+
+\`\`\`json
+{
+  "accent": "#e8141c",
+  "texte": "#22262b",
+  "gris": ["#5b616b", "#8a8f98", "#d5dae0"],
+  "kiosques": {
+    "Luxembourg": "#0b6fae",
+    "Esch": "#c98500",
+    "Bettembourg": "#7a4fb5",
+    "Ettelbruck": "#0f8f6f",
+    "Belval": "#d9609c",
+    "Wasserbillig": "#1f9e9e"
+  },
+  "nombres": { "milliers": "espace fine", "decimale": "virgule" }
+}
+\`\`\`
+
+Les couleurs des kiosques sont aussi dans le fichier \`kiosques.csv\`. On peut donc contrôler la charte par le calcul : contraste sur fond blanc, et ressemblance entre deux couleurs.
+
+\`\`\`python
+import pandas as pd
+from itertools import combinations
+
+def lineaire(couleur):
+    rvb = [int(couleur[i:i + 2], 16) / 255 for i in (1, 3, 5)]
+    return [c / 12.92 if c <= .04045 else ((c + .055) / 1.055) ** 2.4 for c in rvb]
+
+def oklab(couleur):
+    """Coordonnées où une distance ressemble à la différence vue par l'œil."""
+    r, v, b = lineaire(couleur)
+    l = (.4122 * r + .5363 * v + .0515 * b) ** (1 / 3)
+    m = (.2119 * r + .6807 * v + .1074 * b) ** (1 / 3)
+    s = (.0883 * r + .2817 * v + .6300 * b) ** (1 / 3)
+    return (.2105 * l + .7936 * m - .0041 * s, 1.9780 * l - 2.4286 * m + .4506 * s, .0259 * l + .7828 * m - .8087 * s)
+
+k = pd.read_csv("kiosques.csv", sep=";").set_index("kiosque")["couleur"]
+for nom, c in k.items():
+    r, v, b = lineaire(c)
+    contraste = 1.05 / (.2126 * r + .7152 * v + .0722 * b + .05)
+    print(f"{nom:13} contraste {contraste:.1f}", "" if contraste >= 3 else "  trop pâle")
+ecarts = {(a, b): 100 * sum((x - y) ** 2 for x, y in zip(oklab(k[a]), oklab(k[b]))) ** .5 for a, b in combinations(k.index, 2)}
+(a, b), d = min(ecarts.items(), key=lambda e: e[1])
+print(f"les plus proches : {a} et {b}, distance {d:.0f}")
+\`\`\`
+
+\`\`\`resultat
+Luxembourg    contraste 5.4
+Esch          contraste 3.1
+Bettembourg   contraste 5.8
+Ettelbruck    contraste 4.1
+Belval        contraste 3.4
+Wasserbillig  contraste 3.3
+les plus proches : Ettelbruck et Wasserbillig, distance 7
+\`\`\`
+
+Une distance sous 15, environ, signale deux couleurs que l’œil confondra, surtout en petites surfaces. Ici, deux verts se ressemblent. On peut changer l’une des deux, ou décider que ces deux kiosques porteront **toujours** leur nom écrit. La machine signale. L’équipe choisit.
+
+## Faire vivre l’accord
+
+Une charte se respecte si elle est **plus facile à suivre qu’à ignorer**. Trois conditions : des modèles prêts à l’emploi, une personne qui répond aux questions, et une revue par an. On prévoit aussi l’exception : « On peut sortir de la charte, à condition d’écrire pourquoi. »
+
+!attention Une charte n’est pas un règlement esthétique. Chaque règle doit avoir une raison que l’on peut dire en une phrase. « Parce que c’est comme ça » ne survit pas au premier stagiaire.
+
+= Charte de graphiques : Accord écrit sur les couleurs, signes, textes et nombres utilisés dans tous les graphiques.
+= Modèle : Fichier prêt à remplir qui applique déjà la charte.
+
+? Pourquoi enregistrer la charte dans un fichier lu par les programmes ?
++ Les graphiques l’appliquent sans que l’on y pense
+~ Pour la protéger par un mot de passe
+~ Pour la rendre plus jolie
+~ Pour éviter d’avoir à choisir des couleurs
+> La règle la mieux suivie est celle qui se suit toute seule.
+
+?! Une association de vingt bénévoles veut une charte. Personne ne programme. Tout se fait dans un tableur. Écrivez une charte en huit lignes, et dites comment la rendre facile à suivre.
+> 1. Une couleur vive, le bleu de l’association ; tout le reste en gris. 2. Le rouge seulement pour « à traiter », avec le signe « ▲ ». 3. Barres couchées triées pour comparer, courbe pour le temps. 4. Barres depuis zéro. 5. Titre : une phrase avec un verbe. 6. Sous le titre : quoi, unité, période. 7. En bas : la source et la date. 8. Pas de relief, pas de camembert de plus de trois parts.
+> Pour la suivre : un fichier de tableur avec trois graphiques modèles, à copier. On remplace les données, le reste est déjà réglé. Et la charte est dans le premier onglet, pas dans un courriel de mars.
+
+!scene L’accord tient sur une page, signée par tout le monde. Ambroise y a ajouté une ligne à la main : « Tendance peut figurer sur un graphique si elle le souhaite. » Hyacinthe a hésité, puis coché. Toute règle doit avoir une raison. Celle-ci en avait une excellente.
+
+!retenir Une charte d’une page fixe couleurs, signes, textes, nombres et dessins permis. On la met dans les outils et dans des modèles, on vérifie les couleurs par le calcul, et chaque règle a une raison.
+
+# Critiquer sans blesser | 3
+
+Odon présente son premier graphique tout seul. Il y a passé son dimanche. Hyacinthe ouvre la bouche. Mme Zens lui marche sur le pied. « Dites d’abord ce qu’il montre », souffle-t-elle. Hyacinthe réfléchit. Il montre très bien que les samedis sont faibles. Elle le dit. Odon grandit de trois centimètres.
+
+## Une revue en quatre temps
+
+La critique porte sur le dessin, jamais sur la personne. Et elle suit un ordre. Si l’on commence par la couleur, on ne parlera jamais de la question.
+
+%flux Une revue de dix minutes : Je lis en silence > Je dis ce que j’ai compris > L’auteur dit ce qu’il voulait dire > On règle l’écart
+
+La deuxième étape est la plus précieuse. « J’ai compris que les samedis sont faibles, et que quelque chose est arrivé en juin. » Si l’auteur répond : « Je voulais montrer Belval », tout est dit. Personne n’a eu besoin de dire que c’était raté.
+
+## Les bonnes questions, dans le bon ordre
+
+| Ordre | Question | Si c’est non |
+| 1 | À quelle question répond-il ? | On s’arrête là, on y revient |
+| 2 | Les données sont-elles bonnes et complètes ? | On vérifie avant de dessiner |
+| 3 | Le dessin convient-il à la question ? | On change de famille |
+| 4 | Est-il honnête ? | On corrige l’axe, la période, les absents |
+| 5 | Le lit-on en cinq secondes ? | On enlève, on trie, on titre |
+| 6 | Tout le monde peut-il le lire ? | On ajoute signes et texte |
+| 7 | Est-il beau ? | On aligne, on aère |
+
+Beaucoup de réunions commencent par la septième ligne.
+
+## Des phrases qui aident
+
+| Au lieu de… | Dites… |
+| « C’est illisible » | « J’ai mis longtemps à trouver Belval » |
+| « Pourquoi du violet ? » | « Le violet veut-il dire quelque chose ? » |
+| « Il faut un camembert » | « Je cherche la part du total, et je ne la vois pas » |
+| « J’aurais fait autrement » | Rien, ou une proposition dessinée |
+| « Super ! » | « Le titre m’a donné la réponse tout de suite » |
+
+Même un compliment doit être précis. « Super » ne s’apprend pas. « Ton titre m’a tout dit » se refera la prochaine fois.
+
+## Critiquer un graphique de journal
+
+Un excellent entraînement : chaque semaine, prenez un graphique publié, et passez les sept questions. Trouvez **une** chose que vous lui volerez, et une que vous changeriez. Les bons journaux font d’ailleurs cet exercice en public, et expliquent leurs corrections.
+
+\`\`\`dialogue
+titre La revue d'Odon
++ Hyacinthe : J'ai compris que les samedis vendent moitié moins que les vendredis. C'est bien cela ?
+- Odon : Oui ! Et je voulais aussi montrer que Belval fait pareil que les autres.
++ Hyacinthe : Cela, je ne l'ai pas vu. Il est où ?
+- Odon : La ligne orange, là. Ah. Il y a deux oranges.
+- Mme Zens : Je propose Belval en rouge, et tous les autres en gris.
+- Odon : Alors, je change aussi le titre. « Belval vit déjà comme les autres. »
+- Ambroise : Ça, je le comprends d'ici. Et j'ai de la farine dans les yeux.
+\`\`\`
+
+Durée : quatre minutes. Le graphique est meilleur, et Odon en fera un autre dimanche prochain. C’est le deuxième résultat qui compte le plus.
+
+## Recevoir une critique
+
+C’est plus difficile. Trois aides. Écoutez jusqu’au bout sans expliquer : si vous devez expliquer, c’est que le dessin ne le fait pas. Notez tout, décidez plus tard. Et demandez : « Qu’as-tu regardé en premier ? » C’est la question la plus utile, et elle ne fait mal à personne.
+
+= Revue de graphique : Relecture organisée d’un dessin, de la question posée jusqu’à l’apparence.
+= Écart de lecture : Différence entre ce que l’auteur voulait dire et ce que le lecteur a compris.
+
+? Dans une revue, que fait-on juste après avoir lu en silence ?
++ On dit à l’auteur ce que l’on a compris
+~ On propose d’autres couleurs
+~ On demande qui l’a fait
+~ On vote
+> L’écart entre le message voulu et le message reçu est la seule mesure qui compte.
+
+?! Votre directrice vous montre fièrement un graphique à deux axes, en relief, qui sera projeté demain devant la banque. Vous avez cinq minutes. Que dites-vous ?
+> Je commence par ce que j’ai compris : « Je lis que les ventes et les clients montent ensemble. C’est bien le message ? » Elle confirme. Puis j’annonce un **risque**, au lieu d’un défaut : « Le banquier pourrait demander quelle échelle va avec quelle courbe, et l’on perdrait le fil. »
+> Je propose une solution **déjà prête** : « En dix minutes, je peux le séparer en deux, l’un sous l’autre, avec la même phrase en titre. Je vous montre les deux versions et vous choisissez. » Je n’ai parlé ni de relief, ni de mensonge. Le relief disparaîtra tout seul dans la nouvelle version. Et la décision reste la sienne.
+
+!scene Le soir, Hyacinthe avoue à Mme Zens : « J’allais lui dire qu’il y avait deux oranges. » « Je sais. » « Il l’a trouvé tout seul. » « C’est l’avantage du pied », dit Mme Zens en remettant sa chaussure.
+
+!retenir On critique dans l’ordre : la question, les données, le dessin, l’honnêteté, la lecture, l’accès, la beauté. On dit d’abord ce que l’on a compris. La couleur vient à la fin, et la personne jamais.
+
+# Faire le point : l’atelier de réparation | 3
+
+Nanette organise une journée portes ouvertes. Pas pour les bretzels : pour les graphiques. Chacun apporte le sien, malade ou blessé, et repart avec un graphique réparé. Le livreur de farine vient avec un camembert de dix-sept parts. Ambroise l’examine longuement. « Il faut opérer. »
+
+## Premier patient : l’exagéré
+
+\`\`\`graphe
+consigne L'affiche dit « Nos délais explosent ! ». Soignez-la.
+titre Délai de livraison moyen, en jours
+message Le délai a gagné trois heures en un an
+unité jours
+types colonnes courbe barres
+axe 4,8
+réglages axe type titre
+départ type=colonnes couleurs=une
+but axe=zéro titre=message
+bravo De 4,98 à 5,10 jours : trois heures de plus. Personne n'a explosé.
+| Trimestre | Délai |
+| T1 | 4,98 |
+| T2 | 5,02 |
+| T3 | 5,05 |
+| T4 | 5,10 |
+\`\`\`
+
+## Deuxième patient : l’arc-en-ciel
+
+\`\`\`graphe
+consigne Sept couleurs, un seul jour à problème.
+titre Pannes par jour de la semaine
+message Le lundi concentre un tiers des pannes
+unité pannes en 2026
+types secteurs colonnes barres
+réglages type couleurs tri titre
+départ type=secteurs couleurs=toutes
+accent Lundi
+but type=colonnes tri=non couleurs=accent titre=message
+bravo Les jours restent dans l'ordre du calendrier : on ne trie pas une semaine.
+| Jour | Pannes |
+| Lundi | 31 |
+| Mardi | 12 |
+| Mercredi | 14 |
+| Jeudi | 11 |
+| Vendredi | 13 |
+| Samedi | 8 |
+| Dimanche | 4 |
+\`\`\`
+
+31 sur 93, c’est bien un tiers. Et la réparation contient un piège : ici, il ne fallait **pas** trier.
+
+## Troisième patient : le spaghetti
+
+\`\`\`graphe
+consigne On veut voir la ligne du personnel.
+titre Dépenses par poste
+message Le personnel a grandi, le reste n'a presque pas bougé
+unité milliers d'euros
+types courbe
+réglages couleurs noms titre grille
+départ type=courbe couleurs=toutes
+accent Personnel
+but couleurs=accent noms=bout titre=message
+bravo Quatre lignes grises qui ne bougent pas : c'est aussi une information.
+| Année | Personnel | Farine | Loyers | Énergie | Divers |
+| 2022 | 310 | 142 | 118 | 61 | 34 |
+| 2023 | 342 | 151 | 121 | 72 | 36 |
+| 2024 | 389 | 148 | 124 | 66 | 33 |
+| 2025 | 431 | 150 | 129 | 64 | 37 |
+| 2026 | 498 | 156 | 137 | 65 | 35 |
+\`\`\`
+
+## Le carnet de santé
+
+Ces dix questions tiennent sur un marque-page. Un « non » suffit pour retourner à l’atelier.
+
+| N° | Question |
+| 1 | Le titre est-il une phrase avec un verbe ? |
+| 2 | Cette phrase est-elle vraie, chiffre à l’appui ? |
+| 3 | Les barres partent-elles de zéro ? |
+| 4 | N’y a-t-il qu’un seul axe des valeurs ? |
+| 5 | La période a-t-elle été choisie avant de voir le résultat ? |
+| 6 | Chaque couleur a-t-elle un métier ? |
+| 7 | Le comprend-on en noir et blanc ? |
+| 8 | L’unité, la date et la source sont-elles écrites ? |
+| 9 | Dit-on ce qui manque ? |
+| 10 | Quelqu’un d’autre l’a-t-il lu ? |
+
+## Mélange de fin de module
+
+? Une courbe va de 200 à 420, l’axe commence à 190. Est-ce malhonnête ?
++ Non, si l’axe est visible et annoncé
+~ Oui, toujours
+~ Non, jamais, quel que soit le dessin
+~ Oui, car les courbes sont interdites
+> Une courbe se lit par sa pente. La même coupure serait inacceptable pour des barres.
+
+? Quel défaut le test du photocopieur révèle-t-il ?
++ Une information donnée par la couleur seule
+~ Un axe coupé
+~ Une période mal choisie
+~ Une cause devinée
+> En noir et blanc, les couleurs de même clarté se confondent.
+
+? Votre titre est : « Grâce à la nouvelle affiche, les ventes montent ». Que manque-t-il ?
++ La preuve que l’affiche est la cause
+~ Un point d’exclamation
+~ Une couleur
+~ La moyenne
+> « Les ventes montent depuis la nouvelle affiche » est honnête. « Grâce à » demande une expérience.
+
+?! Le livreur a dix-sept parts : le nombre de sacs livrés à ses dix-sept clients. Il veut savoir s’il doit garder les plus petits. Réparez en trois gestes, et ajoutez la donnée qui manque.
+> Premier geste : des barres couchées, triées, avec le nombre de sacs. Deuxième : une ligne de cumul, ou deux couleurs, pour montrer que, par exemple, cinq clients font 80 % des sacs. Troisième : un titre avec un verbe.
+> La donnée qui manque : le **coût** de chaque arrêt. Un petit client sur la route ne coûte presque rien. Un client moyen à quarante kilomètres coûte cher. Le nombre de sacs ne répond donc pas à la question. Il faut dessiner la **marge par tournée**. On a réparé le graphique, puis découvert que ce n’était pas le bon. Cela arrive souvent, et c’est une excellente journée.
+
+!scene Le soir, dix-neuf graphiques sont repartis guéris. Un seul est resté : le premier camembert en relief d’Odon, celui de la part qui s’envole. On l’a encadré, au-dessus de l’évier. Dessous, une étiquette : « Ne pas nourrir. »
+
+!retenir Dix questions suffisent à soigner presque tous les graphiques. L’honnêteté d’abord, la clarté ensuite, et l’accès pour tous. Quand le dessin est guéri, on vérifie qu’il répond encore à la bonne question.
+
+# Qui regarde, et pour décider quoi ? | 4
+
+Nanette veut enfin son tableau de bord. « Un seul, pour tout le monde ! » On réunit les intéressés. Sylvestre veut savoir s’il ouvre la deuxième caisse. Odon veut le mois. Ambroise veut la farine de demain. Mme Zens veut les dimanches. Tendance veut sortir. Hyacinthe compte : cinq personnes, cinq tableaux. Ou alors, un seul, que personne n’ouvrira.
+
+## Partir de la décision
+
+Un **tableau de bord** est un écran qui aide une personne précise à prendre une décision qui revient. S’il n’y a pas de décision qui revient, il ne faut pas un tableau de bord : une analyse, une seule fois, suffit.
+
+%flux Remonter le fil : La décision > La question > L’indicateur > Le dessin > L’écran
+
+On commence à gauche. Beaucoup de projets commencent à droite, par l’écran, et cherchent ensuite à quoi il peut servir.
+
+## Trois familles
+
+| Famille | Qui | Rythme | Contenu |
+| Opérationnel | L’équipe, sur place | La minute, l’heure | Trois ou quatre nombres, une alerte |
+| De suivi | Un responsable | La semaine | Dix nombres au plus, comparaisons, causes |
+| Stratégique | La direction | Le mois, le trimestre | Objectifs, tendances longues, projets |
+
+Les mélanger est l’erreur la plus fréquente. La direction n’a pas besoin de la minute. Sylvestre n’a pas besoin du trimestre. Avec les deux sur le même écran, chacun cherche sa ligne dans les affaires de l’autre.
+
+## L’entretien de vingt minutes
+
+On ne demande pas « que voulez-vous voir ? ». Les gens répondent « tout », ou décrivent l’ancien rapport. On demande ce qu’ils **font**.
+
+\`\`\`dialogue
+titre Hyacinthe et Sylvestre, 9 h 40
++ Hyacinthe : Racontez-moi votre dernier lundi. À quel moment avez-vous dû choisir ?
+- Sylvestre : À huit heures. J'ai hésité à ouvrir la deuxième caisse.
++ Hyacinthe : Qu'est-ce qui vous a décidé ?
+- Sylvestre : La queue touchait la fleuriste.
++ Hyacinthe : Et si vous l'aviez su dix minutes plus tôt ?
+- Sylvestre : J'aurais appelé Fatima. Elle met huit minutes à arriver.
++ Hyacinthe : Qu'auriez-vous fait des recettes du mois, à ce moment-là ?
+- Sylvestre : Rien du tout. J'avais les deux mains dans le sel.
+\`\`\`
+
+En huit répliques, on a la décision, le délai utile, dix minutes, et un repère que tout le monde comprend : la fleuriste. Aucun formulaire n’aurait donné cela.
+
+## La fiche d’utilisateur
+
+| Rubrique | Sylvestre | Odon |
+| Décision | Ouvrir la deuxième caisse | Commander, embaucher, alerter |
+| Moment | 7 h à 9 h, debout | Lundi, 9 h, assis |
+| Temps disponible | Trois secondes | Dix minutes |
+| Support | Téléphone | Ordinateur |
+| Nombre de chiffres | Deux | Dix |
+| Fraîcheur utile | La minute | Le matin même |
+| Sait lire | Un nombre, une couleur | Une courbe, un tableau |
+
+Remplissez une fiche par personne. Si deux fiches se ressemblent, un seul écran suffit pour les deux. Sinon, non.
+
+!retenir Demandez « racontez-moi la dernière fois que vous avez dû choisir ». Ne demandez jamais « quels indicateurs voulez-vous ? ».
+
+## Dire non
+
+« Est-ce que l’on pourrait ajouter la température ? » On peut toujours. La bonne réponse est une question : « Que ferez-vous, si elle est de quatre degrés ? » Si la réponse est « rien, c’est pour savoir », on note la demande dans une liste d’idées. Trois mois plus tard, on relit la liste. En général, on sourit.
+
+= Tableau de bord : Écran qui réunit les quelques chiffres nécessaires à une décision qui revient.
+= Tableau de bord opérationnel : Écran utilisé sur le moment, par ceux qui agissent tout de suite.
+= Fiche d’utilisateur : Description courte d’une personne, de ses décisions et de ses conditions de lecture.
+
+? Que demander en premier à un futur utilisateur ?
++ De raconter la dernière décision difficile qu’il a prise
+~ Sa couleur préférée
+~ La liste de tous les chiffres qu’il aimerait
+~ S’il préfère les courbes ou les barres
+> La décision donne la question, la question donne le chiffre, le chiffre donne le dessin.
+
+?! Une piscine municipale veut « un tableau de bord ». Trouvez trois utilisateurs, une décision pour chacun, et dites combien d’écrans vous construisez.
+> Le **maître-nageur** : limiter les entrées ou ouvrir un bassin. Il lui faut le nombre de baigneurs présents et le maximum autorisé, à la minute, sur un écran près de l’entrée. Le **technicien** : ajouter un produit ou appeler. Il lui faut la température et la qualité de l’eau, avec une alerte. Le **directeur** : changer les horaires. Il lui faut une carte de chaleur des entrées par jour et par heure, chaque mois.
+> Les deux premiers sont opérationnels, mais ils n’ont ni le même lieu ni la même urgence : deux écrans. Le troisième est un suivi mensuel : une page. Donc trois objets très petits. Le grand écran unique aurait coûté plus cher, et le maître-nageur aurait cherché le nombre de baigneurs à côté du taux de chlore.
+
+!scene Sylvestre reçoit un écran avec deux nombres. Il le regarde, le retourne, cherche derrière. « C’est tout ? » « C’est tout », dit Hyacinthe. Huit heures sonnent. Le premier nombre devient rouge. Il appelle Fatima. Quand la fleuriste lève la tête, il n’y a plus de queue.
+
+!retenir Un tableau de bord sert une personne et une décision qui revient. On distingue l’opérationnel, le suivi et le stratégique, on interroge sur les gestes réels, et l’on répond aux demandes d’ajout par « que ferez-vous ? ».
+
+# Le crayon d’abord | 4
+
+Hyacinthe ouvre son ordinateur. Mme Zens le referme doucement, et pose à la place une feuille et un crayon. « Quand mon mari a construit le garage, il a commencé par la porte. Elle est très bien, cette porte. Nous n’avons toujours pas de garage. »
+
+## Pourquoi du papier ?
+
+Un dessin au crayon coûte cinq minutes. On le jette sans regret. Un écran presque fini a coûté trois semaines, et tout le monde a peur de le critiquer. Le papier attire les vraies remarques : « Cela ne me sert à rien. » L’écran attire les remarques de surface : « Et si le bleu était plus clair ? »
+
+| Étape | Temps | Ce que l’on apprend |
+| Croquis au crayon | 5 minutes | Est-ce la bonne question ? |
+| Maquette avec de faux nombres | 2 heures | Comprend-on l’écran ? |
+| Prototype avec de vrais nombres | 2 jours | Les données existent-elles ? |
+| Version utilisable | 2 semaines | Change-t-il quelque chose ? |
+
+Ces durées sont des ordres de grandeur. L’important est la progression : chaque étape coûte environ dix fois plus que la précédente. On corrige donc le plus possible au début.
+
+## Un croquis utile
+
+On dessine des rectangles. Dans chacun, on écrit **la question**, pas le graphique.
+
+\`\`\`texte
++--------------------------------------------------+
+|  Chez Nanette, semaine du 21 au 27 décembre      |
++----------------+----------------+----------------+
+| Vend-on plus   | Jette-t-on     | Attend-on trop |
+| que l'an       | moins ?        | longtemps ?    |
+| dernier ?      |                |                |
++----------------+----------------+----------------+
+| Quel kiosque s'écarte de l'habitude ?            |
+|                                                  |
++-------------------------+------------------------+
+| Depuis quand ?          | Que s'est-il passé ?   |
+|                         | (journal)              |
++-------------------------+------------------------+
+\`\`\`
+
+Lisez les questions dans l’ordre. Elles racontent une petite enquête : comment ça va, où ça coince, depuis quand, pourquoi. Le dessin de chaque case viendra ensuite, avec les réflexes du module 2.
+
+## Le jeu du faux tableau
+
+Posez la maquette devant l’utilisateur, avec des nombres inventés mais plausibles. Puis racontez une histoire : « On est lundi, neuf heures. Que faites-vous ? » Laissez-le parler. Trois signes sont excellents : il pose le doigt sur un nombre, il dit « donc, j’appelle… », il demande la suite. Un signe est mauvais : « C’est très joli. »
+
+!attention Écrivez « NOMBRES INVENTÉS » en gros sur la maquette. Sinon, dans six mois, quelqu’un citera 92 % dans un rapport, et personne ne saura d’où cela vient. C’est déjà arrivé partout.
+
+## Essayer avec des cas durs
+
+Une maquette montre toujours un beau lundi. Essayez-la avec un kiosque fermé, un nombre à sept chiffres, un nom très long, une donnée qui n’est pas arrivée, un résultat de zéro. Les écrans cassent toujours à ces endroits.
+
+| Cas dur | À décider avant |
+| Pas de donnée ce matin | Écrire « pas de données depuis hier 18 h », jamais 0 |
+| Un kiosque neuf | « Pas de comparaison » au lieu de « + infini % » |
+| Tout va bien | Le dire : « Rien à signaler » |
+| Tout va mal | Quelle est la première ligne ? |
+
+= Maquette : Dessin d’un écran, sans données réelles, qui sert à en discuter.
+= Prototype : Première version simple qui fonctionne avec de vraies données.
+= Cas limite : Situation rare ou extrême qui met un écran ou un calcul en difficulté.
+
+? Pourquoi montrer un croquis au crayon plutôt qu’un écran presque fini ?
++ On ose dire que cela ne sert à rien
+~ C’est plus joli
+~ Les ordinateurs tombent en panne
+~ Pour cacher le travail
+> Le papier invite à changer l’idée. L’écran fini invite à changer la couleur.
+
+?! Dessinez en mots un croquis pour le directeur de la piscine, réunion mensuelle, dix minutes. Quatre cases, une question par case, dans l’ordre d’une enquête.
+> 1. « Sommes-nous plus ou moins fréquentés que l’an dernier ? » : un nombre et une petite courbe de douze mois. 2. « À quelles heures refuse-t-on du monde, à quelles heures est-ce vide ? » : une carte de chaleur, jours et heures. 3. « Quel public manque ? » : barres par tranche d’âge, comparées à la population de la commune. 4. « Qu’est-ce qui s’est passé ce mois-ci ? » : trois lignes du journal, par exemple « bassin fermé du 4 au 9 ».
+> La décision au bout : changer un horaire. Si, après ces quatre cases, il ne peut pas en discuter, il manque une question. Peut-être : « Combien coûte une heure d’ouverture ? »
+
+!scene Le croquis passe de main en main. Odon barre une case. Sylvestre en ajoute une. Ambroise pose sa tasse dessus. Le rond de café tombe exactement sur « Que s’est-il passé ? ». Hyacinthe le garde. Dans la version finale, un petit cercle pâle entoure le journal. Tout le monde le trouve très élégant.
+
+!retenir On dessine au crayon, puis une maquette, puis un prototype. Chaque case contient une question. On fait jouer un vrai lundi à l’utilisateur, on essaie les cas durs, et l’on écrit bien en gros que les nombres sont inventés.
+
+# En haut à gauche | 4
+
+Dans l’atelier, le meilleur emplacement est à droite du four : il y fait chaud. C’est là que vit Tendance. Sur un écran, le meilleur emplacement est en haut à gauche. Le logo de l’entreprise y habite depuis des années, les pieds sur la table. « Qui paie son loyer ? » demande Hyacinthe.
+
+## Comment l’œil visite une page
+
+En français, on commence en haut à gauche, on va vers la droite, puis on descend. Les premières secondes suivent presque toujours ce chemin. La place la plus chère de l’écran est donc le coin supérieur gauche. On y met **la réponse la plus importante**, et non un logo, un bouton ou la date.
+
+| Place | Contenu |
+| En haut, de gauche à droite | Trois ou quatre cartes de chiffres |
+| Au milieu, large | Le graphique qui explique |
+| En bas | Le détail, le tableau, le journal |
+| Discret, dans un coin | Date des données, source, aide |
+
+Un journal est construit ainsi depuis deux siècles : le titre, le résumé, l’article. On peut arrêter de lire à tout moment, on a déjà l’essentiel. On appelle cela la **pyramide inversée**.
+
+%pyramide La pyramide inversée d’un écran : La réponse > Les raisons > Le détail
+
+## Une grille, et de l’air
+
+Découpez la largeur en **douze colonnes** invisibles. Une carte en prend trois ou quatre, un grand graphique huit ou douze. Tout tombe juste, et l’on s’adapte facilement au téléphone. Gardez le même espace partout entre les cartes, et un espace double entre deux sections.
+
+\`\`\`python
+import matplotlib.pyplot as plt
+from matplotlib.patches import Rectangle
+
+def bloc(ax, x, y, l, h, texte, fort=False):
+    ax.add_patch(Rectangle((x, y), l, h, color="#0b6fae" if fort else "#e3f1fa", linewidth=0))
+    ax.text(x + l / 2, y + h / 2, texte, ha="center", va="center", fontsize=8.5, color="white" if fort else "#22262b")
+
+fig, axes = plt.subplots(1, 2, figsize=(7.4, 3.6))
+for ax, titre in zip(axes, ["Chacun voulait sa place", "Une réponse, des raisons, un détail"]):
+    ax.set_xlim(0, 12)
+    ax.set_ylim(0, 8)
+    ax.axis("off")
+    ax.set_title(titre, loc="left", fontsize=11)
+a, b = axes
+bloc(a, 0, 6.6, 2.2, 1.4, "logo")
+bloc(a, 2.5, 7, 6, 1, "filtres")
+bloc(a, 8.9, 5.3, 3.1, 2.7, "météo")
+bloc(a, .3, 3.4, 3.4, 2.8, "camembert")
+bloc(a, 4, 4.2, 2.1, 2.4, "ventes", True)
+bloc(a, 6.4, 3.8, 2.2, 2.9, "carte")
+bloc(a, 4.1, .2, 4.6, 3.3, "tableau")
+bloc(a, 0, .1, 3.8, 3, "jauges")
+bloc(a, 9, .5, 3, 4.5, "actualités")
+for i, t in enumerate(["ventes", "pertes", "attente"]):
+    bloc(b, i * 4.1, 6.2, 3.8, 1.8, t, i == 0)
+bloc(b, 0, 2.7, 12, 3.2, "qui s'écarte de l'habitude ?")
+bloc(b, 0, .4, 7.9, 2, "depuis quand ?")
+bloc(b, 8.2, .4, 3.8, 2, "journal")
+plt.show()
+\`\`\`
+
+\`\`\`figure
+ia8/deux_ecrans
+À gauche, neuf voisins qui se disputent. À droite, trois étages. Les ventes ont changé d'adresse.
+\`\`\`
+
+## La taille dit l’importance
+
+Si tout est gros, rien n’est important. Choisissez **trois** tailles de texte : une grande pour les nombres clés, une moyenne pour les titres, une petite pour le reste. Même chose pour les cartes : la première peut être plus large. Le lecteur comprend l’ordre avant de lire.
+
+## Un écran, une page
+
+L’idéal est que l’essentiel tienne **sans faire défiler**. Ce n’est pas une loi. Sur un téléphone, on fait défiler, c’est naturel. Mais ce qui est tout en bas sera vu une fois sur dix. Rangez en conséquence, et n’y cachez pas l’alerte.
+
+!exemple Le logo déménage en bas à droite, en petit. Le directeur du marketing imaginaire de Nanette proteste. Puis on lui demande : « Vos employés oublient-ils souvent où ils travaillent ? »
+
+= Pyramide inversée : Ordre qui donne la conclusion d’abord, puis les raisons, puis le détail.
+= Hiérarchie visuelle : Ordre d’importance rendu visible par la taille, la place et le contraste.
+
+? Que placer en haut à gauche d’un tableau de bord ?
++ Le chiffre qui déclenche le plus souvent une décision
+~ Le logo
+~ Les filtres
+~ Le bouton « Imprimer »
+> C’est la première chose vue. Elle doit être la plus utile.
+
+?! Un tableau contient : logo, titre, sept filtres, nombre de dossiers en attente, carte du pays, liste des dossiers urgents, courbe sur cinq ans, bouton d’export, date de mise à jour. L’utilisateur est un chef de service qui répartit le travail chaque matin. Rangez.
+> En haut à gauche : **dossiers en attente**, avec la comparaison d’hier. Juste à côté : **la liste des urgents**, large, car c’est elle qui fait agir. En dessous : la répartition par agent, qui manquait, et qui est le vrai sujet du matin. La date de mise à jour sous le titre, en petit mais visible.
+> Deux filtres seulement, ceux qu’il utilise ; les autres dans un menu. La courbe sur cinq ans et la carte vont sur une autre page, pour la réunion annuelle. L’export en bas. Le logo, en miniature, tout au bout. Neuf éléments au départ, quatre à l’arrivée, dont un nouveau.
+
+!scene Tendance, installée à la droite du four, observe le déménagement du logo. Elle non plus ne voudrait pas quitter sa place. Mais elle, au moins, tient l’atelier au chaud. « Elle fait quoi, exactement ? » demande un stagiaire. « Elle prend les décisions », dit Ambroise. « Lentement. »
+
+!retenir La place en haut à gauche est la plus chère : on y met la réponse principale. Une grille, trois tailles, de l’air entre les groupes. L’essentiel tient sur le premier écran, et le logo paie son loyer ou déménage.
+
+# La carte de chiffre | 4
+
+Un nombre énorme au milieu de l’écran : 35 883. Ambroise l’admire. « C’est beaucoup ? » Personne ne sait. « C’est quoi ? » Odon croit que ce sont des euros. « De quand ? » Silence. Un nombre tout seul est comme un bretzel sans sel : il a la forme, il lui manque le goût.
+
+## Sept choses sur une petite carte
+
+\`\`\`bord
+titre Semaine du 21 au 27 décembre 2026
+carte Recettes de la semaine | 35 883 € | +21 % sur un an | bien | 41489 41832 41769 42241 41284 42622 42951 35883
+carte Part jetée | 8,2 % | objectif : 6 % | mal | 8.1 8.0 8.1 8.3 8.3 7.9 8.0 8.2
+carte Attente à Luxembourg | 4 min 42 | objectif : 3 min | mal | 288 293 287 296 286 296 291 282
+note Données arrêtées au dimanche 27 décembre, minuit
+\`\`\`
+
+| Élément | Répond à |
+| Le nom, en mots simples | C’est quoi ? |
+| Le nombre, arrondi, avec son unité | Combien ? |
+| La période | De quand ? |
+| La comparaison | Par rapport à quoi ? |
+| Le jugement, signe et couleur | C’est bien ou mal ? |
+| La petite courbe | Accident ou habitude ? |
+| Le chemin vers le détail | Et après ? |
+
+Les cinq premières sont obligatoires. La courbe aide beaucoup. Le chemin est un simple clic.
+
+## Deux comparaisons valent mieux qu’une
+
+La recette de cette semaine est inférieure de 16 % à celle d’avant. Elle est aussi supérieure de 21 % à la même semaine de 2025. Que dire ? C’est Noël. La comparaison avec l’an dernier est la bonne. La comparaison avec la semaine d’avant ferait peur pour rien. **L’auteur de la carte doit choisir**, et ne pas laisser cette énigme au lecteur.
+
+!retenir Une carte sans comparaison est une décoration. Une carte avec quatre comparaisons est une devinette. Choisissez-en une ou deux, les bonnes.
+
+## Écrire le nombre comme il faut
+
+Le programme doit mettre en forme sans se tromper : le bon espace, la bonne virgule, le bon signe, le bon jugement.
+
+\`\`\`python
+def nombre(x, decimales=0):
+    return f"{x:,.{decimales}f}".replace(",", " ").replace(".", ",")
+
+def carte(nom, valeur, avant, unite="", bon_si="monte", decimales=0, seuil=2):
+    if avant is None:
+        return f"{nom} : {nombre(valeur, decimales)}{unite}  (pas de comparaison)"
+    e = 100 * (valeur / avant - 1)
+    if abs(e) < seuil:
+        signe, avis = "=", "stable"
+    else:
+        signe = "▲" if e > 0 else "▼"
+        avis = "bien" if (e > 0) == (bon_si == "monte") else "à regarder"
+    return f"{nom} : {nombre(valeur, decimales)}{unite}  {signe} {nombre(abs(e))} %  {avis}"
+
+print(carte("Recettes", 35883, 29642, " €"))
+print(carte("Attente", 282, 170, " s", bon_si="descend"))
+print(carte("Part jetée", 8.2, 8.2, " %", bon_si="descend", decimales=1))
+print(carte("Wasserbillig", 2657, None, " €"))
+\`\`\`
+
+\`\`\`resultat
+Recettes : 35 883 €  ▲ 21 %  bien
+Attente : 282 s  ▲ 66 %  à regarder
+Part jetée : 8,2 %  = 0 %  stable
+Wasserbillig : 2 657 €  (pas de comparaison)
+\`\`\`
+
+Le paramètre \`bon_si\` évite l’erreur la plus courante des logiciels : peindre en vert toute hausse. Une attente qui monte n’est pas une victoire. Et le paramètre \`seuil\` évite de faire clignoter l’écran pour un demi pour cent.
+
+## Combien de cartes ?
+
+Trois ou quatre par ligne, une ou deux lignes. Au-delà de sept, plus personne ne retient la première. Si l’on vous en demande vingt, faites la liste et demandez : « Laquelle vous a fait changer quelque chose le mois dernier ? » On en garde cinq.
+
+= Carte de chiffre : Petit bloc qui présente un indicateur avec sa période, sa comparaison et son jugement.
+= Seuil de stabilité : Écart sous lequel on considère qu’il ne s’est rien passé.
+
+? Une carte affiche « Réclamations : 48 ▲ 20 % » en vert. Où est l’erreur ?
++ La hausse des réclamations n’est pas une bonne nouvelle
+~ Il manque des décimales
+~ Le triangle devrait être rond
+~ 48 est trop petit
+> Le jugement dépend du sens de l’indicateur, et non du sens de la flèche.
+
+?! Écrivez les sept éléments d’une carte pour « nouveaux inscrits » dans une bibliothèque, un lundi de septembre. Attention à la comparaison.
+> Nom : « Nouveaux inscrits ». Nombre : 184. Période : « semaine du 7 au 13 septembre ». Comparaison : « + 12 % par rapport à la **deuxième semaine de rentrée** de 2025 ». Jugement : « bien », avec le signe ▲. Courbe : les dix dernières semaines. Chemin : « voir par âge et par commune ».
+> Comparer à la semaine précédente donnerait + 300 %, à cause de la rentrée, et l’on ouvrirait le champagne pour rien. Comparer à la même semaine du calendrier serait presque juste, mais la rentrée change de date. On compare donc la même semaine **de rentrée**.
+
+!scene Nouvelle version de l’écran. Ambroise lit à voix haute : « Recettes de la semaine, trente-cinq mille huit cent quatre-vingt-trois euros, vingt et un pour cent de plus que l’an dernier. » Il se tourne vers les autres. « Donc, c’est beaucoup. » Voilà. Il aura suffi d’une phrase.
+
+!retenir Une carte donne le nom, le nombre, l’unité, la période, une comparaison choisie, un jugement et, si possible, une petite courbe. Le jugement suit le sens de l’indicateur. Sept cartes au plus.
+
+# L’étoile sous le capot | 4
+
+Odon demande les ventes par région. Deux heures. Puis par famille de produit. Deux heures. Puis par jour férié et par région. Hyacinthe pose la tête sur son clavier, ce qui écrit « jjjjjjjjj ». À la cinquième demande, elle range ses tables autrement. La sixième prend neuf secondes.
+
+## Des événements au centre, des descriptions autour
+
+La plupart des tableaux de bord reposent sur un même rangement, l’**étoile**. Au centre, une grande table d’événements : chaque vente. Autour, de petites tables qui décrivent : le jour, le kiosque, le produit.
+
+\`\`\`schema
+JOUR (_date, semaine, mois, annee, jour_semaine)
+KIOSQUE (_kiosque, region, ouverture, loyer)
+PRODUIT (_produit, famille, cout)
+VENTE (_idVente, prix, vendus, invendus, #date > JOUR, #kiosque > KIOSQUE, #produit > PRODUIT)
+\`\`\`
+
+Chaque question devient une phrase simple : « la somme de… », prise au centre, « par… », pris dans une branche. Par région, par famille, par jour de la semaine. On n’écrit plus un programme par question.
+
+## La construire et l’interroger
+
+\`\`\`python
+import sqlite3
+import pandas as pd
+
+base = sqlite3.connect(":memory:")
+ventes = pd.read_csv("ventes.csv", sep=";")
+ventes.to_sql("vente", base, index=False)
+pd.read_csv("kiosques.csv", sep=";").to_sql("kiosque", base, index=False)
+pd.read_csv("produits.csv", sep=";").to_sql("produit", base, index=False)
+j = pd.DataFrame({"date": sorted(ventes["date"].unique())})
+d = pd.to_datetime(j["date"])
+j["annee"], j["mois"], j["weekend"] = d.dt.year, d.dt.month, (d.dt.dayofweek >= 5).astype(int)
+j.to_sql("jour", base, index=False)
+
+question = """
+SELECT k.region, p.famille, ROUND(SUM(v.prix * v.vendus) / 1000) AS milliers
+FROM vente v
+JOIN jour j ON j.date = v.date
+JOIN kiosque k ON k.kiosque = v.kiosque
+JOIN produit p ON p.produit = v.produit
+WHERE j.annee = 2026 AND j.weekend = 1
+GROUP BY k.region, p.famille
+"""
+t = pd.read_sql(question, base)
+print(t.pivot(index="region", columns="famille", values="milliers").to_string())
+\`\`\`
+
+\`\`\`resultat
+famille  Classique  Garni  Sucré
+region
+Centre        67.0   39.0   15.0
+Est            8.0    5.0    2.0
+Nord          23.0   13.0    5.0
+Sud           68.0   39.0   15.0
+\`\`\`
+
+Recettes du week-end, par région et par famille. Trois branches, une seule requête. Pour la demande suivante, on change deux mots.
+
+## Le grain, encore
+
+Dans une table de faits, **une ligne représente une chose, et une seule**. Ici : un produit, dans un kiosque, un jour. C’est le grain. Si l’on y mélange des lignes « par jour » et des lignes « total du mois », toutes les sommes sont fausses, et rien ne prévient.
+
+!attention La table des clients, \`caisse\`, a un autre grain : un kiosque, un jour, sans produit. Si on la joint directement aux ventes, chaque jour de caisse est recopié cinq fois, une fois par produit. Le nombre de clients est multiplié par cinq. C’est l’erreur la plus coûteuse des tableaux de bord.
+
+\`\`\`python
+ventes = pd.read_csv("ventes.csv", sep=";")
+caisse = pd.read_csv("caisse.csv", sep=";")
+faux = ventes.merge(caisse, on=["date", "kiosque"])["clients"].sum()
+vrai = caisse["clients"].sum()
+print(f"clients avec la table jointe : {faux:,}".replace(",", " "))
+print(f"clients avec la table seule  : {vrai:,}".replace(",", " "))
+print("rapport :", faux / vrai)
+\`\`\`
+
+\`\`\`resultat
+clients avec la table jointe : 4 385 225
+clients avec la table seule  : 877 045
+rapport : 5.0
+\`\`\`
+
+Le remède : on **additionne chaque table séparément**, au même grain, puis on rapproche les totaux.
+
+## Une étoile, pas une toile d’araignée
+
+Évitez de découper les branches à l’infini : kiosque, puis ville, puis canton, puis région, chacun dans sa table. Mettez tout ce qui décrit un kiosque dans la table des kiosques. On répète un peu, c’est sans gravité, et tout le monde s’y retrouve.
+
+= Schéma en étoile : Rangement avec une table d’événements au centre et des tables de description autour.
+= Table de faits : Table centrale, où chaque ligne est un événement mesuré.
+= Dimension : Table qui décrit un angle d’analyse, comme le temps, le lieu ou le produit.
+
+? Une table de faits contient une ligne par ticket. On y joint une table qui a deux lignes par kiosque. Que deviennent les recettes ?
++ Elles doublent
+~ Elles sont divisées par deux
+~ Elles ne changent pas
+~ La requête refuse de tourner
+> Chaque ticket est recopié une fois par ligne trouvée. Une description doit être unique.
+
+?! Une clinique vétérinaire veut suivre ses consultations : durée, prix, par vétérinaire, espèce, jour. Dessinez l’étoile. Où mettez-vous le nombre d’heures travaillées par chaque vétérinaire ?
+> Au centre, \`consultation\` : une ligne par consultation, avec la durée, le prix, et trois clés : jour, vétérinaire, animal. Autour : \`jour\`, \`veterinaire\`, \`animal\` (espèce, âge). Le motif de la visite peut être une quatrième branche.
+> Les heures travaillées ont un autre grain : un vétérinaire, un jour. Elles forment une **deuxième table de faits**, \`presence\`, reliée aux mêmes branches \`jour\` et \`veterinaire\`. Pour calculer « consultations par heure », on additionne chaque table de son côté, puis on divise. Si on les joint d’abord, une journée de huit heures avec dix consultations en compte quatre-vingts.
+
+!scene Sixième demande d’Odon. « Les bretzels sucrés, dans le Sud, les samedis. » Neuf secondes. Il ouvre la bouche pour la septième. Rien ne vient. « Je n’ai plus de questions », dit-il, étonné. Hyacinthe relève la tête. Sur sa joue, on lit encore « jjj ».
+
+!retenir Une étoile range les événements au centre et les descriptions autour. Une ligne représente une seule chose. On ne joint jamais deux tables de grains différents sans les additionner d’abord. Alors, les questions deviennent des phrases.
+
+# Une mesure, une définition | 4
+
+Lundi matin. L’écran d’Odon dit 9,4 % de pertes. Celui de Nanette dit 8,1 %. Chacun accuse l’autre. Hyacinthe ouvre les deux fichiers. Même données. Même mois. Mais l’un fait la moyenne des kiosques, l’autre divise les totaux. « Vous avez raison tous les deux », dit-elle. Personne n’aime cette phrase.
+
+## Deux calculs, un seul nom
+
+\`\`\`python
+import pandas as pd
+
+ventes = pd.read_csv("ventes.csv", sep=";", parse_dates=["date"])
+nov = ventes[(ventes["date"] >= "2026-11-01") & (ventes["date"] < "2026-12-01")]
+g = nov.groupby("kiosque")[["vendus", "invendus"]].sum()
+taux = 100 * g["invendus"] / (g["vendus"] + g["invendus"])
+print("moyenne des taux      :", round(taux.mean(), 1), "%")
+total = g.sum()
+print("rapport des totaux    :", round(100 * total["invendus"] / (total["vendus"] + total["invendus"]), 1), "%")
+print("jetés / vendus        :", round(100 * total["invendus"] / total["vendus"], 1), "%")
+\`\`\`
+
+\`\`\`resultat
+moyenne des taux      : 9.4 %
+rapport des totaux    : 8.1 %
+jetés / vendus        : 8.8 %
+\`\`\`
+
+Trois formules, trois « taux de perte ». La moyenne des taux donne autant de poids au petit Wasserbillig qu’au grand Luxembourg. Pour l’entreprise, le **rapport des totaux** est le bon. Le troisième divise par les vendus au lieu des cuits : ce n’est pas faux, c’est une autre mesure, qui devrait porter un autre nom.
+
+!retenir On additionne d’abord, on divise ensuite. La moyenne de plusieurs pourcentages n’est presque jamais le bon pourcentage.
+
+## Écrire la définition une seule fois
+
+Si la formule vit dans douze fichiers, il y aura un jour douze formules. On la met donc à **un seul endroit**, que tous les écrans consultent. Cet endroit s’appelle une **couche sémantique**, ou « modèle de mesures ». Le nom fait peur, l’idée est celle de la fiche d’identité du module 1, mais lisible par les machines.
+
+\`\`\`yaml
+mesures:
+  taux_de_perte:
+    nom: "Part jetée"
+    phrase: "Bretzels jetés, sur tous les bretzels cuits"
+    calcul: "SUM(invendus) / (SUM(vendus) + SUM(invendus))"
+    unite: "%"
+    bon_si: "descend"
+    proprietaire: "Ambroise"
+  recettes:
+    nom: "Recettes"
+    phrase: "Prix payé par les clients, TVA comprise"
+    calcul: "SUM(prix * vendus)"
+    unite: "€"
+    bon_si: "monte"
+    proprietaire: "Odon"
+\`\`\`
+
+Les outils ont chacun leur version : les mesures DAX dans Power BI, les champs calculés de Tableau, les modèles de Metabase, les métriques de dbt. Le principe est le même.
+
+## S’en servir
+
+\`\`\`python
+import sqlite3
+
+MESURES = {
+    "taux_de_perte": "ROUND(100.0 * SUM(invendus) / (SUM(vendus) + SUM(invendus)), 1)",
+    "recettes": "ROUND(SUM(prix * vendus))",
+}
+base = sqlite3.connect(":memory:")
+ventes.assign(date=ventes["date"].dt.strftime("%Y-%m-%d")).to_sql("vente", base, index=False)
+
+def demander(mesure, par, debut, fin):
+    if mesure not in MESURES or par not in ("kiosque", "produit"):
+        raise ValueError("mesure ou découpage inconnu")
+    sql = f"SELECT {par}, {MESURES[mesure]} AS {mesure} FROM vente WHERE date BETWEEN ? AND ? GROUP BY {par}"
+    return pd.read_sql(sql, base, params=(debut, fin)).set_index(par)[mesure]
+
+print(demander("taux_de_perte", "produit", "2026-11-01", "2026-11-30").to_string())
+\`\`\`
+
+\`\`\`resultat
+produit
+Beurre      8.1
+Cannelle    8.1
+Fromage     7.9
+Géant       8.5
+Nature      8.1
+\`\`\`
+
+Remarquez deux choses. La fonction n’accepte que des noms connus : personne ne peut glisser n’importe quoi dans la requête. Et le taux est **recalculé** pour chaque découpage, à partir des sommes. On ne fait jamais la moyenne d’un résultat déjà divisé.
+
+## Les machines aussi en ont besoin
+
+Quand on pose une question à une IA, elle doit deviner ce que veut dire « perte ». Un éditeur, dbt Labs, a mesuré en 2026 la justesse de plusieurs modèles sur onze questions, répétées vingt fois. En écrivant la requête eux-mêmes, ils avaient juste dans 84 à 90 % des cas. En s’appuyant sur des mesures définies, dans 98 à 100 %. L’éditeur vend justement ce genre d’outil, et onze questions, c’est peu. Mais l’idée est solide : une définition claire aide autant une machine qu’un stagiaire.
+
+= Couche sémantique : Endroit unique où sont définies les mesures, utilisé par tous les écrans.
+= Mesure calculée : Formule recalculée pour chaque découpage, à partir des données de base.
+= Rapport des totaux : Taux obtenu en additionnant d’abord les numérateurs et les dénominateurs.
+
+? Trois agences ont des taux de satisfaction de 90, 80 et 40 %. L’agence à 40 % a dix fois moins de clients. Que faire pour le taux global ?
++ Additionner les satisfaits, additionner les réponses, puis diviser
+~ Faire la moyenne : 70 %
+~ Prendre le plus haut
+~ Prendre la médiane
+> La moyenne simple donnerait trop de poids à la petite agence.
+
+?! Deux services d’un hôpital annoncent une « durée moyenne de séjour » de 4,2 et 5,1 jours pour les mêmes patients. Trouvez trois définitions qui expliquent l’écart, et rédigez une définition commune.
+> L’écart peut venir : du **jour de sortie**, compté ou non ; des **séjours d’une seule journée**, inclus ou non ; des **patients encore présents**, ignorés ou comptés jusqu’à aujourd’hui. Il y a aussi les transferts entre services, comptés une ou deux fois.
+> Définition : « Nombre de nuits passées à l’hôpital, pour les patients **sortis** pendant le mois, transferts réunis en un seul séjour, hors séjours sans nuit. Total des nuits divisé par nombre de séjours. Responsable : le bureau des admissions. Valable depuis le 1er janvier 2027. » On garde l’ancien chiffre pendant trois mois, à côté, pour que personne ne croie à un miracle.
+
+!scene Le mardi, les deux écrans affichent 8,1 %. Odon et Nanette se regardent. Ils n’ont plus de sujet de dispute. « Et si l’on parlait des pertes elles-mêmes ? » propose Ambroise. C’est la première fois. La réunion dure douze minutes, et l’on commande un minuteur.
+
+!retenir Une mesure a une seule définition, écrite à un seul endroit, avec un propriétaire. On additionne avant de diviser, et l’on recalcule le taux pour chaque découpage. Deux chiffres différents viennent presque toujours de deux définitions.
+
+# Filtrer sans se perdre | 4
+
+Odon arrive, très pâle. « Les ventes ont disparu. Il reste huit bretzels. » Hyacinthe regarde son écran. En haut, tout petit : « Kiosque : Wasserbillig. Produit : Cannelle. Jour : dimanche. » Il avait réglé cela vendredi, et l’avait oublié. Huit bretzels, c’était d’ailleurs un très bon dimanche.
+
+## Un filtre oublié est un mensonge
+
+Un filtre cache une partie des données. C’est utile, à condition que l’on **voie** toujours ce qui est caché. Trois règles.
+
+1. **Dire l’état en toutes lettres**, dans le titre : « Recettes, Esch, semaine 52 ».
+2. **Un seul bouton** pour tout remettre à zéro.
+3. **Revenir au réglage normal** à chaque ouverture, sauf si l’utilisateur choisit de garder le sien.
+
+\`\`\`bord
+titre Ventes du dimanche, bretzel à la cannelle, Wasserbillig
+carte Vendus | 8 | 6 en moyenne le dimanche | neutre
+note 3 filtres actifs. Tout afficher : 11 919 bretzels cette semaine
+\`\`\`
+
+La dernière ligne rappelle l’ensemble. Odon n’aurait pas perdu ses couleurs.
+
+## Combien de filtres ?
+
+Chaque filtre multiplie les écrans possibles. Six kiosques, cinq produits, sept jours, vingt-quatre mois : comptons.
+
+\`\`\`python
+from math import prod
+
+choix = {"kiosque": 6, "produit": 5, "jour": 7, "mois": 24}
+total = 1
+for nom, n in choix.items():
+    total *= n + 1
+    print(f"avec {nom:8} : {total:6} vues possibles")
+lignes = 18420
+print("ventes par vue la plus fine :", round(lignes / prod(choix.values()), 1))
+\`\`\`
+
+\`\`\`resultat
+avec kiosque  :      7 vues possibles
+avec produit  :     42 vues possibles
+avec jour     :    336 vues possibles
+avec mois     :   8400 vues possibles
+ventes par vue la plus fine : 3.7
+\`\`\`
+
+Le « + 1 » compte le choix « tous ». Quatre filtres donnent déjà des milliers de vues. Presque toutes contiennent trop peu de données pour dire quelque chose. **Trois filtres**, c’est souvent assez.
+
+## Les bons réglages de départ
+
+| Filtre | Réglage de départ |
+| Période | La dernière semaine **complète** |
+| Lieu | Celui de l’utilisateur, sinon tous |
+| Produit | Tous |
+| Comparaison | La même période de l’an dernier |
+
+Huit personnes sur dix ne toucheront jamais aux filtres. Le réglage de départ **est** donc le tableau de bord. On le soigne plus que tout le reste.
+
+## Quel filtre touche quoi ?
+
+Sur un écran, l’utilisateur choisit « Esch ». Le graphique change. Les cartes aussi ? Le tableau ? S’il faut deviner, on se trompera. Règle simple : un filtre en haut de page touche **toute la page**. Un filtre qui ne touche qu’un graphique se place **dans** le cadre de ce graphique.
+
+Autre finesse. « La part d’Esch » a besoin du total. Si l’on filtre sur Esch, le total devient Esch, et sa part, 100 %. Les outils ont des réglages pour garder le total intact. Vérifiez toujours les pourcentages avec un filtre actif : c’est l’endroit où ils cassent.
+
+!attention Un filtre très fin finit par désigner une personne. « Kiosque : Ettelbruck. Mardi. Matin. » C’est Evrard. On prévoit donc un minimum, par exemple cinq personnes ou dix réponses, sous lequel l’écran affiche « trop peu de données ».
+
+= Filtre : Réglage qui ne garde qu’une partie des données d’un écran.
+= Réglage par défaut : Choix appliqué quand l’utilisateur ne touche à rien.
+
+? Un utilisateur choisit un filtre dans le coin d’un seul graphique. Que doit-il se passer ?
++ Seul ce graphique change
+~ Toute la page change
+~ Le tableau de bord se ferme
+~ Les autres pages changent
+> La place d’un filtre annonce sa portée. En haut de page, il vaudrait pour tout.
+
+?! Un site de suivi des écoles propose onze filtres. L’inspecteur dit qu’il n’en utilise que deux, mais « on ne sait jamais ». Que proposez-vous pour garder la paix et gagner en clarté ?
+> Je garde les deux filtres utiles en haut, toujours visibles. Je range les neuf autres derrière « Plus de filtres », avec un compteur : « 0 actif ». Ainsi, rien n’est perdu.
+> Puis je **mesure** pendant trois mois combien de fois chacun sert. Au bout du délai, je montre la liste : « Sept n’ont jamais été utilisés. » On décide ensemble. La mesure remplace la discussion. Et je vérifie le minimum : aucune combinaison ne doit laisser voir un seul élève.
+
+!scene On ajoute en haut de l’écran d’Odon une phrase qui commence toujours par « Vous regardez… ». Le lundi suivant : « Vous regardez toutes les ventes, tous les kiosques, la semaine dernière. » Il respire. Il la lit désormais à voix haute, chaque matin. C’est devenu une sorte de bonjour.
+
+!retenir Un filtre actif se lit en toutes lettres, s’efface d’un clic et ne survit pas à la fermeture. Trois filtres suffisent, le réglage de départ sert à presque tout le monde, et une vue trop fine doit refuser de s’afficher.
+
+# Du général au détail | 4
+
+« Les pertes montent. » Nanette le sait depuis dix secondes, et elle a déjà trois questions. Où ? Depuis quand ? Quel bretzel ? Sur l’ancien écran, chaque question demandait un courriel, et chaque réponse, deux jours. À la fin, elle avait oublié la première. Elle avait aussi oublié le four.
+
+## Trois marches
+
+Le chercheur Ben Shneiderman a résumé la bonne conduite en une phrase devenue célèbre dans le métier : d’abord l’ensemble, puis on zoome et l’on filtre, puis le détail à la demande. Chaque marche répond à la question qui suit naturellement la précédente.
+
+%flux L’escalier de Nanette : 8 % de pertes > À Belval surtout > Toutes les sortes, tous les jours > Donc on cuit trop > Voir les jours
+
+Descendre d’un cran s’appelle **forer**, “drill down” en anglais. Remonter doit être aussi facile que descendre.
+
+## L’escalier en Python
+
+On peut chercher automatiquement où regarder : pour chaque découpage, quelle case s’écarte le plus de la moyenne, **en quantité** ?
+
+\`\`\`python
+import pandas as pd
+
+ventes = pd.read_csv("ventes.csv", sep=";", parse_dates=["date"])
+v = ventes[ventes["date"] >= "2026-09-01"].copy()
+v["cuits"] = v["vendus"] + v["invendus"]
+v["jour"] = v["date"].dt.dayofweek.map(lambda d: "week-end" if d >= 5 else "semaine")
+global_ = v["invendus"].sum() / v["cuits"].sum()
+
+def ou_regarder(d, axe):
+    g = d.groupby(axe)[["invendus", "cuits"]].sum()
+    g["en trop"] = (g["invendus"] - global_ * g["cuits"]).round().astype(int)
+    g["taux"] = (100 * g["invendus"] / g["cuits"]).round(1)
+    return g[["taux", "en trop"]].sort_values("en trop", ascending=False)
+
+print(f"moyenne : {100 * global_:.1f} %")
+for axe in ("kiosque", "produit", "jour"):
+    print(ou_regarder(v, axe).head(2).to_string(), "\\n")
+\`\`\`
+
+\`\`\`resultat
+moyenne : 8.0 %
+              taux  en trop
+kiosque
+Belval        14.6     1854
+Wasserbillig  17.1     1737
+
+         taux  en trop
+produit
+Beurre    8.1       40
+Géant     8.2       26
+
+          taux  en trop
+jour
+semaine    8.1       28
+week-end   8.0      -28
+\`\`\`
+
+La colonne « en trop » compte les bretzels jetés au-delà de la moyenne. Elle évite un piège : un taux affreux sur une toute petite quantité. Wasserbillig a le pire taux, et de loin. C’est aussi un kiosque récent. Belval, ouvert depuis plus d’un an, en jette davantage en trop, et n’a plus d’excuse.
+
+Regardez aussi les deux autres tableaux : presque rien. Ni la sorte ni le jour n’expliquent les pertes. C’est une vraie réponse. À Belval, on ne cuit pas trop de géants ou trop le samedi : on cuit trop, tout simplement.
+
+!retenir On descend là où l’écart **pèse** le plus, et non là où le pourcentage est le plus laid.
+
+## Garder le fil
+
+Trois aides pour ne pas se perdre dans l’escalier.
+
+| Aide | Exemple |
+| Le fil d’Ariane | « Pertes, puis Belval, puis novembre » en haut de page |
+| Le même dessin à chaque marche | Une barre reste une barre, seul le découpage change |
+| Le rappel de l’ensemble | « Belval : 14,6 %. Moyenne : 8,0 %. » |
+
+Et une limite : **trois marches**. Si la réponse est au sixième étage, c’est que l’escalier ne part pas du bon endroit. On remonte alors cette information plus haut.
+
+## La dernière marche
+
+Tout en bas, il y a les lignes : ce mardi, ce kiosque, ces quarante bretzels. C’est là que l’on trouve le « pourquoi » : une panne, une erreur de saisie, une fête de quartier. Prévoyez toujours le chemin jusqu’aux lignes, avec les droits qu’il faut. Un chiffre dont on ne peut pas voir l’origine finit par ne plus être cru.
+
+!exemple En descendant jusqu’aux lignes, Hyacinthe trouve un mardi où Belval a cuit 400 bretzels au lieu de 250. Une note au stylo : « commande du lycée, annulée à midi ». Le lycée n’a rien payé. Depuis, une commande de plus de cent pièces demande un acompte. Voilà une décision née au troisième étage.
+
+= Forage : Passage d’un résultat général à un résultat plus détaillé.
+= Fil d’Ariane : Rappel du chemin suivi depuis la page d’accueil, avec retour possible à chaque étape.
+
+? Le taux de perte est de 40 % dans un kiosque qui cuit 10 bretzels par jour, et de 10 % dans un autre qui en cuit 900. Où regarder d’abord ?
++ Dans le second : l’écart y porte sur bien plus de bretzels
+~ Dans le premier : 40 % est plus grand
+~ Dans aucun des deux
+~ Dans les deux, au même moment
+> Avec une moyenne de 8 %, le premier jette 3 bretzels de trop, le second 18.
+
+?! Un hôpital voit monter le nombre de rendez-vous manqués. Décrivez trois marches, et la question à laquelle chacune répond. À quelle marche faut-il des droits particuliers ?
+> **Marche 1** : quels services sont touchés ? Barres triées, en nombre de rendez-vous manqués au-delà de la moyenne. **Marche 2** : pour le service choisi, quand ? Carte de chaleur, jours et heures. Peut-être le lundi matin. **Marche 3** : combien de temps avant avaient-ils été pris ? Histogramme. Un rendez-vous donné huit mois plus tôt s’oublie facilement.
+> Les droits : dès que l’on descend vers la **liste des patients**. Seules les personnes qui les rappellent y ont accès. La décision, elle, se prend à la marche 3 : envoyer un message la veille. Elle n’a besoin d’aucun nom.
+
+!scene Nanette descend l’escalier toute seule : pertes, Belval, novembre, mardi 17. Vingt secondes. Elle remonte, éteint l’écran, et regarde l’heure. Il est neuf heures cinq. D’habitude, à cette heure-ci, elle commençait à peine à écrire le premier courriel.
+
+!retenir On montre l’ensemble, puis l’on descend d’une marche par question, trois au plus. On suit l’écart qui pèse le plus. On garde toujours le chemin, le rappel de la moyenne et un accès aux lignes d’origine.
+
+# Choisir l’outil | 4
+
+Trois vendeurs sont passés cette semaine. Chacun a l’outil « numéro un ». Odon en conclut qu’il existe trois numéros un, ce qui le contrarie en tant que comptable. Ambroise tend un rouleau à pâtisserie au dernier. « Le mien aussi est numéro un. Il ne sait pas choisir la farine. »
+
+## Quatre familles
+
+| Famille | Exemples | Convient à |
+| Le tableur | Excel, Google Sheets, LibreOffice | Un petit suivi, une seule personne qui sait |
+| La plateforme d’analyse | Power BI, Tableau, Qlik | Une entreprise, des droits, beaucoup d’écrans |
+| L’outil léger du web | Metabase, Data Studio, Superset | Une équipe qui a une base de données propre |
+| Le code | Streamlit, Dash, Observable | Un besoin particulier, des gens qui programment |
+
+On appelle souvent les deux familles du milieu des outils de “business intelligence”, ou BI. En français : informatique décisionnelle.
+
+## Ce que cela coûte
+
+Voici des prix publics relevés en décembre 2026, hors taxes. Ils changent souvent : vérifiez avant de décider.
+
+| Outil | Prix affiché |
+| Power BI Pro | 12,10 € par personne et par mois |
+| Power BI Premium, par utilisateur | 20,80 € par personne et par mois |
+| Tableau, offre Standard | 75, 42 ou 15 $ selon le rôle |
+| Metabase, installé chez soi | Logiciel gratuit, serveur et temps à payer |
+| Metabase, hébergé | À partir de 100 $ par mois pour 5 personnes |
+| Data Studio (ex-Looker Studio) | Gratuit, version Pro payante |
+
+Le prix de la licence n’est que la partie visible.
+
+\`\`\`feuille
+| Coût sur trois ans | Plateforme | Outil libre |
+| Personnes | 12 | 12 |
+| Licence par mois et par personne | 12,10 | 0 |
+| Serveur par mois | 0 | 40 |
+| Jours d'installation | 6 | 12 |
+| Jours d'entretien par an | 6 | 12 |
+| Prix d'une journée | 480 | 480 |
+| Licences et serveur | =36*(B2*B3+B4) {€} | =36*(C2*C3+C4) {€} |
+| Travail | =B7*(B5+3*B6) {€} | =C7*(C5+3*C6) {€} |
+| Total | =B8+B9 {€} | =C8+C9 {€} |
+\`\`\`
+
+Le logiciel gratuit revient ici plus cher, à cause des jours de travail. Avec trois cents personnes au lieu de douze, le résultat s’inverse. **Refaites le calcul avec vos nombres** : c’est le nombre de personnes et le temps disponible qui décident, pas la publicité.
+
+## Dix questions avant de signer
+
+1. Où sont nos données aujourd’hui, et l’outil sait-il les lire ?
+2. Qui construira les écrans, et combien de temps faut-il pour apprendre ?
+3. Peut-on définir une mesure une seule fois ?
+4. Peut-on limiter ce que chacun voit, ligne par ligne ?
+5. Où les données sont-elles stockées, et sous quelle loi ?
+6. Les écrans fonctionnent-ils au clavier et avec un lecteur d’écran ?
+7. Peut-on revenir à la version d’hier ?
+8. Que paie-t-on si l’on double de taille ?
+9. Peut-on récupérer nos définitions si l’on part ?
+10. Qui répond au téléphone ?
+
+La neuvième est la plus oubliée. Les données se déplacent. Les deux cents mesures écrites dans le langage de l’outil, beaucoup moins.
+
+## L’essai qui tranche
+
+Ne comparez pas des listes de fonctions. Prenez **votre** cas, le plus pénible, et demandez à chaque outil de le faire en une journée. Avec vos données, votre personne la plus débutante, et votre plus vieil ordinateur. Vous verrez tout de suite la différence entre « c’est possible » et « nous savons le faire ».
+
+!attention Le meilleur outil est souvent celui que l’entreprise possède déjà. Un écran correct dans l’outil connu vaut mieux qu’un écran magnifique dans un outil que seul Hyacinthe comprend. Que se passe-t-il quand il part en vacances ?
+
+= Informatique décisionnelle : Ensemble des outils qui transforment des données en écrans et rapports pour décider.
+= Coût total de possession : Somme de toutes les dépenses liées à un outil, licences, serveurs et temps de travail.
+= Dépendance à un fournisseur : Difficulté de quitter un outil à cause de ce que l’on a construit dedans.
+
+? Un logiciel sans licence à payer est-il gratuit ?
++ Non, il faut l’installer, l’entretenir et le sécuriser
+~ Oui, par définition
+~ Oui, si l’on ne le dit à personne
+~ Non, car il est interdit en entreprise
+> Le temps de travail est souvent la plus grosse dépense.
+
+?! Une association de quinze personnes suit ses dons dans un tableur partagé. Un bénévole propose une grande plateforme. Donnez deux signes qui justifieraient le changement, et deux qui justifieraient de ne rien faire.
+> Changer se justifie si le fichier est **cassé chaque mois** par une mauvaise manipulation, ou si plusieurs sources doivent être rapprochées à la main : dons, adhésions, comptabilité. Ou encore si tout le monde voit les coordonnées des donateurs, ce qui est un vrai problème.
+> Ne rien faire se justifie si une seule personne regarde les chiffres, une fois par mois, et si le bénévole passionné part en juin. Dans ce cas, on améliore le tableur : une feuille protégée pour les données, une feuille propre pour les graphiques. Une après-midi, zéro euro.
+
+!scene L’essai a lieu le jeudi. Trois outils, le même cas, et la personne la plus débutante : Ambroise. Le premier outil lui demande un mot de passe de quatorze caractères. Le deuxième plante. Avec le troisième, il fait un graphique en onze minutes. Il imprime le graphique. Il est de travers. Il est à lui.
+
+!retenir On choisit l’outil d’après ses données, ses gens et son temps, pas d’après la publicité. On calcule le coût total sur trois ans, on essaie avec son propre cas, et l’on demande comment en sortir avant d’y entrer.
+
+# Un écran rapide | 4
+
+Sylvestre touche l’écran. Une roue tourne. Il sert un client. La roue tourne. Il en sert un deuxième. La roue tourne toujours. Quand le nombre arrive enfin, il décrit une file d’attente qui a pris le train depuis longtemps.
+
+## Combien de secondes ?
+
+| Temps | Ce que ressent l’utilisateur |
+| Moins d’une seconde | Il ne remarque rien, il continue sa pensée |
+| De une à trois | Il attend, sans se plaindre |
+| De trois à dix | Il regarde son téléphone |
+| Plus de dix | Il part, et ne revient pas |
+
+La vitesse n’est pas un luxe. Un écran lent **change les questions** : on n’ose plus filtrer, on ne vérifie plus, on garde sa première idée.
+
+## Le secret : calculer avant
+
+L’écran affiche trente nombres. Pourquoi relire toutes les ventes à chaque fois ? On prépare une petite table, une fois par nuit ou par heure, avec les totaux utiles. Cela s’appelle **pré-agréger**.
+
+\`\`\`python
+import pandas as pd
+
+ventes = pd.read_csv("ventes.csv", sep=";", parse_dates=["date"])
+ventes["recettes"] = ventes["prix"] * ventes["vendus"]
+semaine = (ventes.set_index("date").groupby(["kiosque", "produit"])[["vendus", "invendus", "recettes"]]
+           .resample("W").sum().reset_index())
+kiosque = semaine.groupby(["kiosque", "date"])[["vendus", "invendus", "recettes"]].sum().reset_index()
+for nom, t in [("ventes du jour", ventes), ("par semaine et produit", semaine), ("par semaine", kiosque)]:
+    print(f"{nom:24}{len(t):7} lignes, soit 1 pour {len(ventes) / len(t):.0f}")
+print("même total :", round(ventes["recettes"].sum()) == round(kiosque["recettes"].sum()))
+\`\`\`
+
+\`\`\`resultat
+ventes du jour            18420 lignes, soit 1 pour 1
+par semaine et produit     2640 lignes, soit 1 pour 7
+par semaine                 528 lignes, soit 1 pour 35
+même total : True
+\`\`\`
+
+La dernière table est trente-cinq fois plus petite, et donne le même total. Avec de vraies données, un milliard de lignes devient dix mille. La dernière ligne du programme est essentielle : **un contrôle** prouve que le résumé dit la même chose que l’original.
+
+## Les six autres remèdes
+
+1. **Demander moins.** N’afficher que douze semaines, et charger le reste à la demande.
+2. **Moins de graphiques.** Vingt graphiques, vingt requêtes. Six suffisent.
+3. **Garder les réponses en mémoire.** Si dix personnes ouvrent le même écran à neuf heures, on calcule une fois. C’est un **cache**.
+4. **Ranger par date.** La base ne lit que le bon tiroir.
+5. **Montrer d’abord les cartes**, puis les graphiques lourds.
+6. **Prévenir.** Si un calcul est long, dire combien de temps, et permettre d’annuler.
+
+| Lenteur | Cause probable | Remède |
+| La première ouverture seulement | Calcul complet | Préparer la nuit, garder en cache |
+| À chaque filtre | Requête sur toute la table | Pré-agréger |
+| Le lundi à neuf heures | Tout le monde à la fois | Cache |
+| Seulement sur le téléphone | Images trop lourdes | Alléger la page |
+
+## Mesurer, encore
+
+« C’est lent » est une plainte. « Neuf secondes à l’ouverture, le lundi, sur le téléphone » est un problème que l’on peut résoudre. Notez le temps d’ouverture, chaque jour, et regardez **les pires cas**, pas la moyenne. Vous avez reconnu le neuvième décile du module 1.
+
+!attention Un résumé préparé la nuit est rapide, mais il est **vieux** le soir. La vitesse et la fraîcheur tirent en sens contraire. Le chapitre suivant est là pour les réconcilier.
+
+= Pré-agrégation : Calcul des totaux à l’avance, pour les afficher sans relire les données de détail.
+= Cache : Mémoire qui garde une réponse déjà calculée pour la redonner tout de suite.
+
+? Un écran met huit secondes à chaque changement de filtre. Quel est le premier remède ?
++ Préparer une table de totaux au bon niveau de détail
+~ Acheter des ordinateurs plus grands
+~ Interdire les filtres
+~ Ajouter une musique d’attente
+> Le filtre relit tout le détail. Avec des totaux prêts, il n’a presque plus rien à lire.
+
+?! Un site public affiche la fréquentation des trains, avec un million de lignes par jour, sur trois ans. Le visiteur choisit une ligne et un mois. Quelles tables préparez-vous ? Que répondez-vous à celui qui veut « tout » ?
+> Je prépare une table « par ligne et par jour » : avec quarante lignes de train et mille jours, elle ne compte que 40 000 lignes, au lieu d’un milliard. Une deuxième, « par ligne, par heure et par jour de la semaine », sert à la carte de chaleur. Chaque nuit, je n’ajoute que la journée d’hier.
+> À celui qui veut tout, je propose un **fichier à télécharger**, préparé une fois par mois. Il est content, l’écran reste rapide, et personne ne relit un milliard de lignes parce qu’un visiteur a cliqué trop vite.
+
+!scene L’écran s’ouvre en six dixièmes de seconde. Sylvestre, qui avait déjà rangé son téléphone par habitude, le ressort, surpris. « Il est là », dit-il. Comme on parle d’un ami que l’on n’attendait plus.
+
+!retenir Au-delà de trois secondes, on perd l’utilisateur. On prépare les totaux à l’avance, on contrôle qu’ils disent la même chose, on garde les réponses communes en mémoire, et l’on mesure les pires cas.
+
+# De quand datent ces chiffres ? | 4
+
+« Pas de panique, l’attente est de deux minutes », annonce Odon, l’œil sur l’écran. Au téléphone, Sylvestre crie : « Il y a quarante personnes ! » Tous les deux ont raison. L’écran s’est arrêté dimanche à minuit. On est mardi. L’écran ne l’a dit à personne.
+
+## La date est une donnée
+
+Un tableau de bord qui n’affiche pas l’âge de ses chiffres est un yaourt sans date. Il est peut-être bon. On ne sait pas. La phrase « Données arrêtées au lundi 28 décembre, 7 h » coûte une ligne, et évite des décisions absurdes.
+
+Mieux encore : l’écran **se plaint** quand il vieillit.
+
+\`\`\`python
+from datetime import datetime, timedelta
+
+def fraicheur(derniere, maintenant, promis_h):
+    age = maintenant - derniere
+    heures = age / timedelta(hours=1)
+    quand = f"{derniere:%d/%m à %H h %M}"
+    if heures <= promis_h:
+        return f"Données du {quand}"
+    if heures <= 2 * promis_h:
+        return f"▲ Données du {quand}, en retard"
+    return f"✕ Ne pas utiliser : données du {quand}"
+
+maintenant = datetime(2026, 12, 29, 9, 0)
+for d in (datetime(2026, 12, 29, 6, 0), datetime(2026, 12, 27, 23, 59), datetime(2026, 12, 21, 6, 0)):
+    print(fraicheur(d, maintenant, promis_h=24))
+\`\`\`
+
+\`\`\`resultat
+Données du 29/12 à 06 h 00
+▲ Données du 27/12 à 23 h 59, en retard
+✕ Ne pas utiliser : données du 21/12 à 06 h 00
+\`\`\`
+
+La troisième situation est la plus importante. Un écran très en retard doit **cacher** ses nombres, ou les griser. Un vieux chiffre bien présenté est plus dangereux qu’un trou.
+
+## Quelle fraîcheur ?
+
+On demande toujours « le temps réel ». Demandez en retour : « En combien de temps agirez-vous ? »
+
+| Décision | Délai d’action | Fraîcheur utile |
+| Ouvrir une caisse | Dix minutes | La minute |
+| Cuire une fournée | Deux heures | Le quart d’heure |
+| Commander la farine | Deux jours | La nuit |
+| Changer un prix | Un mois | La semaine |
+
+Une règle simple : la donnée doit être environ **dix fois plus fraîche** que le délai d’action. Aller plus vite coûte cher, casse plus souvent, et ajoute de l’agitation. Un chiffre qui bouge toutes les secondes fascine. Il n’aide pas.
+
+!retenir La fraîcheur se choisit d’après la décision, se promet, s’affiche, et se surveille.
+
+## Les données qui arrivent en retard
+
+Le kiosque de Wasserbillig perd parfois son réseau. Ses ventes du lundi arrivent le mercredi. Le mardi, l’écran annonçait donc un lundi catastrophique. Trois précautions.
+
+1. **Compter les absents** : « 5 kiosques sur 6 ont envoyé leurs données ».
+2. **Refaire les derniers jours** chaque nuit, et pas seulement la veille.
+3. **Attendre** : le rapport de la semaine sort le mardi, pas le lundi à l’aube.
+
+Il faut aussi prévenir qu’un chiffre peut **changer**. « Provisoire jusqu’à mercredi » : trois mots, et l’on évite un procès en sorcellerie quand le total bouge.
+
+## Le contrôle du matin
+
+Avant que le premier utilisateur arrive, un petit programme vérifie : les fichiers sont là, les dates sont les bonnes, le nombre de lignes ressemble à d’habitude, le total colle avec la caisse. Si quelque chose cloche, il prévient Hyacinthe à six heures. Nanette, elle, ne reçoit rien, et ne découvre pas l’erreur la première.
+
+= Fraîcheur : Âge des données affichées, par rapport au moment où on les lit.
+= Donnée tardive : Donnée enregistrée à temps mais arrivée après le calcul.
+
+? Un écran promet des données chaque matin. Ce matin, elles manquent. Que doit-il afficher ?
++ Un avertissement clair, avec la date des dernières données
+~ Les chiffres d’hier, sans rien dire
+~ Des zéros
+~ Une moyenne inventée
+> Un ancien chiffre muet trompe. Un zéro aussi. L’avertissement laisse l’utilisateur décider.
+
+?! Un service de secours veut suivre en « temps réel » : a) les ambulances disponibles ; b) le stock de masques ; c) la durée moyenne d’intervention. Donnez à chacun une fraîcheur, et justifiez.
+> a) **La minute**, ou mieux : on envoie une équipe dans la minute, un retard peut coûter une vie. Prévoir aussi un moyen de secours si l’écran s’arrête : la radio. b) **La journée** : on commande une fois par semaine, et une alerte suffit quand il reste dix jours de réserve. c) **Le mois** : une moyenne bouge par hasard d’un jour à l’autre ; en temps réel, elle ne provoquerait que des soupirs.
+> Les trois demandes étaient « en temps réel ». Une seule en avait besoin. Tout l’argent va donc à la première.
+
+!scene Mardi, 9 h. L’écran d’Odon porte un grand triangle et une phrase : « Données du dimanche, en retard. » Il décroche le téléphone et appelle Sylvestre. « Combien de personnes ? » « Quarante ! » Pour la première fois, ils parlent de la même chose.
+
+!retenir On affiche l’âge des données, on le compare à ce qui était promis, et l’on cache les chiffres trop vieux. La fraîcheur dépend du délai d’action. Les retards arrivent : on compte les absents et l’on dit « provisoire ».
+
+# Qui a le droit de voir quoi ? | 4
+
+Evrard découvre un nouvel onglet. « Salaires ». Il clique. Il voit tout le monde. Il referme, rouge jusqu’aux oreilles. Il n’a rien dit, sauf à Sylvestre, à Fatima, à la fleuriste et au chef de gare. À midi, Mme Zens arrive dans l’atelier avec sa voix très calme. C’est la pire.
+
+## Fermé d’abord
+
+La règle de départ : **personne ne voit rien**, et l’on ouvre ce dont chacun a besoin. L’inverse, tout ouvert et l’on ferme les cas gênants, oublie toujours un onglet.
+
+| Niveau | Question | Exemple |
+| L’écran | A-t-il le droit d’ouvrir cette page ? | Salaires : Mme Zens et Nanette |
+| La ligne | Quelles lignes ? | Evrard voit Ettelbruck seulement |
+| La colonne | Quels champs ? | Tous voient les ventes, peu voient les marges |
+| Le détail | Jusqu’où descendre ? | Le total oui, la liste des clients non |
+
+On donne les droits à un **rôle**, « responsable de kiosque », et non à une personne. Quand Evrard change de poste, on change son rôle. Quand il part, on ferme son compte le jour même.
+
+## Les droits par ligne
+
+Le filtre doit être appliqué **dans la base**, pas à l’écran. Un filtre d’écran s’enlève. Une ligne jamais envoyée ne peut pas être lue.
+
+\`\`\`python
+import pandas as pd
+
+ventes = pd.read_csv("ventes.csv", sep=";")
+DROITS = {"Evrard": ["Ettelbruck"], "Sylvestre": ["Luxembourg"], "Nanette": sorted(ventes["kiosque"].unique())}
+
+def vues_par(personne):
+    permis = DROITS.get(personne, [])
+    return ventes[ventes["kiosque"].isin(permis)]
+
+for p in ("Evrard", "Sylvestre", "Nanette", "le stagiaire"):
+    d = vues_par(p)
+    print(f"{p:13}{len(d):6} lignes  {', '.join(d['kiosque'].unique()[:3]) or 'rien'}")
+\`\`\`
+
+\`\`\`resultat
+Evrard         3625 lignes  Ettelbruck
+Sylvestre      3625 lignes  Luxembourg
+Nanette       18420 lignes  Luxembourg, Esch, Bettembourg
+le stagiaire      0 lignes  rien
+\`\`\`
+
+Une personne inconnue ne voit rien. C’est \`DROITS.get(personne, [])\` qui le garantit : la liste vide est la réponse par défaut.
+
+## Les petits nombres parlent trop
+
+« Satisfaction de l’équipe de nuit : 2 sur 5. » L’équipe de nuit compte deux personnes. Ce n’est plus une statistique, c’est une dénonciation. On fixe un **seuil** : sous cinq, dix ou onze personnes selon le sujet, on n’affiche pas.
+
+Il y a plus malin. L’écran cache la valeur de l’équipe de nuit, mais affiche le total et toutes les autres équipes. Une soustraction, et l’on retrouve le nombre caché. Il faut donc cacher **aussi** une deuxième case, ou regrouper.
+
+\`\`\`python
+equipes = {"matin": 14, "après-midi": 11, "nuit": 2}
+total = sum(equipes.values())
+visible = {e: n for e, n in equipes.items() if n >= 5}
+print("affiché :", visible, "total :", total)
+print("retrouvé par soustraction :", total - sum(visible.values()))
+\`\`\`
+
+\`\`\`resultat
+affiché : {'matin': 14, 'après-midi': 11} total : 27
+retrouvé par soustraction : 2
+\`\`\`
+
+## Les personnes ont des droits
+
+Dès qu’un écran montre des données sur des **personnes**, le règlement général sur la protection des données s’applique : un but précis, le strict nécessaire, une durée limitée, une information claire. Si l’écran permet de surveiller des salariés, le Code du travail luxembourgeois ajoute des règles, que le module 5 détaille.
+
+!luxembourg La CNPD, Commission nationale pour la protection des données, publie des guides pratiques. Avant de mettre en ligne un écran qui parle de personnes, inscrivez-le dans votre registre des traitements, et parlez-en au délégué à la protection des données s’il y en a un.
+
+## La copie d’écran
+
+Aucun droit n’arrête une photo d’écran, ni un export envoyé à la mauvaise adresse. On limite donc les exports sensibles, on inscrit la date et le nom de l’utilisateur sur le document, et l’on garde une trace de qui a ouvert quoi. Surtout, on explique. La plupart des fuites viennent de gens gentils et pressés.
+
+= Moindre privilège : Principe qui donne à chacun seulement les accès nécessaires à son travail.
+= Droit par ligne : Règle qui limite les lignes de données visibles selon la personne.
+= Secret statistique : Règle qui interdit de publier un résultat permettant de reconnaître quelqu’un.
+
+? Où appliquer le filtre « Evrard ne voit qu’Ettelbruck » ?
++ Dans la base, avant l’envoi des données
+~ Dans le navigateur, avec un bouton caché
+~ Dans un courriel qui le lui demande
+~ Dans le titre du graphique
+> Ce qui n’est pas envoyé ne peut pas être vu. Un filtre d’écran se contourne.
+
+?! Une école publie la moyenne de chaque classe par sexe. En seconde B, il y a une seule fille. Le tableau affiche la moyenne des garçons et celle de la classe : 11,8 et 12,0, pour 25 élèves. Montrez que l’on retrouve la note de la jeune fille, et proposez une solution.
+> Total de la classe : 25 × 12,0 = 300. Total des 24 garçons : 24 × 11,8 = 283,2. Il reste 16,8 : c’est **sa** moyenne. À l’arrondi près, tout le monde la connaît.
+> Cacher la case « filles » ne suffisait donc pas. Il faut cacher aussi celle des garçons, ou ne publier que la moyenne de la classe, ou regrouper toutes les secondes. La règle générale : on ne publie un sous-groupe que si **lui et son complément** dépassent le seuil.
+
+!scene L’onglet a disparu. Mme Zens a retrouvé sa voix normale, un peu rauque. Elle a pris un rendez-vous avec chacun, a expliqué l’erreur, et s’est excusée au nom de la maison. Evrard aussi s’est excusé. Le chef de gare a déclaré qu’il avait déjà tout oublié. Il gagne un peu plus que Sylvestre, a-t-il ajouté.
+
+!retenir Tout est fermé au départ, on ouvre par rôle, par ligne et par colonne, dans la base. Les petits groupes et les soustractions révèlent des personnes : on fixe un seuil. Et l’on explique, car les fuites viennent souvent de gens pressés.
+
+# L’alerte qui sert, et celle qui agace | 4
+
+Hyacinthe a installé quarante alertes. Le lundi, Nanette en reçoit douze. Le mardi, neuf. Le mercredi, elle crée une règle dans sa messagerie : tout dans un dossier nommé « Cloches ». Le jeudi, le four d’Esch tombe en panne. L’alerte part, impeccable. Elle est toujours dans le dossier « Cloches ».
+
+## Une alerte est une demande
+
+Une bonne alerte dit quatre choses : **quoi**, **où**, **depuis quand**, **que faire**. Si personne ne doit rien faire, ce n’est pas une alerte. C’est une information, et elle peut attendre lundi.
+
+| Mauvaise | Bonne |
+| « Anomalie détectée (code 4) » | « Attente à Luxembourg : 6 min depuis 8 h 05. Ouvrir la caisse 2 ? » |
+| « Ventes : − 3 % » | Rien |
+| « Rapport disponible » | Un courriel le lundi, une fois |
+
+## Régler le seuil
+
+Trop bas, l’alerte sonne pour rien. Trop haut, elle dort. On règle le seuil sur le **passé** : combien de fois aurait-elle sonné, et combien de fois à raison ?
+
+\`\`\`python
+import pandas as pd
+
+caisse = pd.read_csv("caisse.csv", sep=";", parse_dates=["date"])
+l = caisse[(caisse["kiosque"] == "Luxembourg") & (caisse["date"] >= "2026-06-01")]
+l = l[l["date"].dt.dayofweek < 5].set_index("date")["attente"]
+vrai_probleme = l.index >= "2026-09-01"
+print("seuil  à raison  pour rien  manquées")
+for seuil in (170, 200, 230, 260, 290):
+    sonne = l > seuil
+    print(f"{seuil:5}{(sonne & vrai_probleme).sum():9}{(sonne & ~vrai_probleme).sum():11}"
+          f"{(~sonne & vrai_probleme).sum():10}")
+\`\`\`
+
+\`\`\`resultat
+seuil  à raison  pour rien  manquées
+  170       84         39         0
+  200       84          7         0
+  230       83          0         1
+  260       81          0         3
+  290       37          0        47
+\`\`\`
+
+Le problème, ici, a commencé le 1er septembre. Un seuil à 170 crie au loup tout l’été. Un seuil à 290 rate un jour sur deux. Entre les deux, à 230, il ne se trompe jamais pour rien, et ne manque presque aucun jour. Ce choix est un **équilibre**, que l’on discute avec celui qui recevra l’alerte.
+
+## Attendre la confirmation
+
+Un seul jour au-dessus du seuil peut être un hasard. On demande souvent « deux jours de suite », ou « trois fois en une heure ». On perd un peu de temps, on gagne beaucoup de confiance.
+
+\`\`\`python
+def deux_de_suite(serie, seuil):
+    haut = serie > seuil
+    return haut & haut.shift(fill_value=False)
+
+debut = deux_de_suite(l, 230)
+print("première alerte confirmée :", debut[debut].index[0].date())
+print("alertes si l'on répète chaque jour :", debut.sum())
+\`\`\`
+
+\`\`\`resultat
+première alerte confirmée : 2026-09-02
+alertes si l'on répète chaque jour : 82
+\`\`\`
+
+Et une fois l’alerte donnée, on ne la répète pas tous les matins jusqu’à Noël. On la donne une fois, on la garde **ouverte**, on rappelle après une semaine. Une alerte ouverte porte le nom de quelqu’un.
+
+!retenir Une alerte dit quoi, où, depuis quand et que faire. On règle son seuil sur le passé, on attend une confirmation, et l’on supprime celles qui n’ont servi à rien en trois mois.
+
+## Le courriel du lundi
+
+Tout le reste tient dans un message court, à heure fixe, qui se lit sans ouvrir l’écran.
+
+\`\`\`texte
+Objet : Semaine 52 : + 21 % sur un an, Luxembourg toujours lent
+
+1. Recettes : 35 883 €, + 21 % sur la même semaine de 2025.
+2. À traiter : attente de 4 min 42 à Luxembourg, objectif 3 min.
+   Sylvestre appelle la banque aujourd'hui.
+3. À noter : rupture de stock à Luxembourg le 25, jour férié.
+
+Le détail : tableau de bord, page « Semaine ».
+\`\`\`
+
+L’objet dit déjà la réponse. Trois points, un nom, une action. Si vous n’avez rien à dire, écrivez : « Semaine normale. » C’est une information, et elle repose.
+
+= Fausse alerte : Alerte déclenchée alors qu’il n’y a pas de problème.
+= Fatigue d’alerte : Perte d’attention causée par des alertes trop nombreuses.
+= Alerte manquée : Problème réel pour lequel aucune alerte n’a sonné.
+
+? Une alerte sonne quinze fois par semaine, et une seule fois à raison. Que risque-t-on ?
++ Que la bonne soit ignorée avec les autres
+~ Rien, mieux vaut trop que pas assez
+~ Une panne du serveur
+~ Une hausse des ventes
+> L’attention s’use. Quatorze fausses alertes en cachent une vraie.
+
+?! Une crèche surveille la température du réfrigérateur des repas : normale de 2 à 4 degrés, danger au-delà de 8 pendant deux heures. Chaque ouverture de porte la fait monter à 6 pendant dix minutes. Réglez les alertes.
+> Je ne mets **aucune** alerte à 5 ou 6 degrés : elle sonnerait à chaque biberon. Première alerte : au-delà de 6 degrés pendant **trente minutes**. Message : « Réfrigérateur à 6,8 °C depuis 30 min. La porte est-elle fermée ? » Elle va à la personne présente en cuisine.
+> Seconde alerte, plus grave : au-delà de 8 degrés pendant une heure, donc **avant** la limite des deux heures. Elle va à la directrice, avec une consigne : « Ne pas servir. Voir la fiche rouge. » Et je teste les deux une fois par mois, car un capteur dont la pile est morte n’envoie rien, et le silence ressemble à une bonne nouvelle.
+
+!scene Il reste quatre alertes sur quarante. Le vendredi, le téléphone de Nanette vibre. Une seule fois. « Four d’Esch : 140 degrés au lieu de 230, depuis 10 minutes. Appeler Ambroise. » Elle appelle Ambroise. Le dossier « Cloches » a été renommé. Il s’appelle maintenant « Musée ».
+
+!retenir Peu d’alertes, chacune avec une action et un nom. Le seuil se règle sur le passé, entre les fausses alertes et les alertes manquées. Le reste va dans un courriel du lundi, court, qui dit la réponse dans son objet.
+
+# Un tableau de bord en Python | 4
+
+« Et si nous le faisions nous-mêmes ? » propose Hyacinthe. Odon imagine des mois de travail. Elle imagine cinquante lignes. Ambroise imagine le goûter. Deux d’entre eux ont raison, et le goûter est à seize heures.
+
+## Un écran est une page avec trois morceaux
+
+Il faut des **calculs**, des **dessins** et une **page**. Commençons par un seul grand dessin, organisé comme un écran. Matplotlib sait partager une figure en cases.
+
+\`\`\`python
+import pandas as pd
+import matplotlib.pyplot as plt
+
+ventes = pd.read_csv("ventes.csv", sep=";", parse_dates=["date"])
+caisse = pd.read_csv("caisse.csv", sep=";", parse_dates=["date"])
+ventes["recettes"] = ventes["prix"] * ventes["vendus"]
+fin = pd.Timestamp("2026-12-27")
+debut = fin - pd.Timedelta(days=6)
+an = pd.Timedelta(days=364)
+
+def semaine(t, decalage=pd.Timedelta(0)):
+    return t[(t["date"] >= debut - decalage) & (t["date"] <= fin - decalage)]
+
+ici, avant = semaine(ventes), semaine(ventes, an)
+r, r0 = ici["recettes"].sum(), avant["recettes"].sum()
+perte = 100 * ici["invendus"].sum() / (ici["vendus"] + ici["invendus"]).sum()
+lux = semaine(caisse)
+lux = lux[(lux["kiosque"] == "Luxembourg") & (lux["date"].dt.dayofweek < 5)]["attente"].mean()
+
+fig, cases = plt.subplot_mosaic([["a", "b", "c"], ["k", "k", "t"]], figsize=(7.8, 4.6),
+                                height_ratios=[1, 2.3], width_ratios=[1, 1, 1.15])
+cartes = {"a": ("Recettes", f"{r:,.0f} €".replace(",", " "), f"{100 * (r / r0 - 1):+.0f} % sur un an", "#0b6fae"),
+          "b": ("Part jetée", f"{perte:.1f} %".replace(".", ","), "objectif : 6 %", "#b30d13"),
+          "c": ("Attente à Luxembourg", f"{lux // 60:.0f} min {lux % 60:02.0f}", "objectif : 3 min", "#b30d13")}
+for c, (nom, nombre, compare, couleur) in cartes.items():
+    cases[c].axis("off")
+    cases[c].text(0, .92, nom, fontsize=10, color="#5b616b", va="top")
+    cases[c].text(0, .62, nombre, fontsize=19, fontweight="bold", va="top")
+    cases[c].text(0, .12, compare, fontsize=10, color=couleur, va="top")
+g = ici.groupby("kiosque")[["vendus", "invendus"]].sum()
+p = (100 * g["invendus"] / g.sum(axis=1)).sort_values()
+cases["k"].barh(p.index, p, color=["#e8141c" if x > 10 else "#b9c0ca" for x in p], height=.66)
+for i, x in enumerate(p):
+    cases["k"].text(x + .2, i, f"{x:.1f}".replace(".", ","), va="center", fontsize=9)
+cases["k"].set_xticks([])
+cases["k"].spines[["bottom", "left"]].set_visible(False)
+cases["k"].tick_params(length=0)
+cases["k"].set_title("Part jetée par kiosque, en %", loc="left", fontsize=10)
+s = ventes[ventes["date"] > fin - pd.Timedelta(weeks=12)].set_index("date")["recettes"].resample("W").sum() / 1000
+cases["t"].plot(range(len(s)), s, color="#0b6fae", marker="o", markersize=3)
+cases["t"].set_ylim(0, 50)
+cases["t"].set_xticks([0, len(s) - 1], ["il y a 12 sem.", "Noël"])
+cases["t"].set_title("Recettes, en milliers d'€", loc="left", fontsize=10)
+fig.suptitle("Semaine de Noël : bonnes ventes, trop de pertes à l'est et à Belval", x=.02, ha="left", fontsize=12)
+fig.text(.02, .0, "Données arrêtées au dimanche 27 décembre 2026, minuit", fontsize=8, color="#5b616b")
+fig.tight_layout()
+plt.show()
+\`\`\`
+
+\`\`\`figure
+ia8/ecran_maison
+Trois cartes, une cause, une tendance, une date. Il part chaque lundi à 7 h dans la boîte de Nanette.
+\`\`\`
+
+Remarquez \`an = 364 jours\`, et non 365 : on compare un lundi avec un lundi.
+
+## De l’image à la page
+
+Pour une vraie page, on écrit un petit modèle avec des trous, et l’on remplit. Tout texte venu des données doit être **échappé**, pour qu’un nom contenant un signe spécial ne casse rien.
+
+\`\`\`python
+import html
+
+MODELE = """<!doctype html>
+<html lang="fr"><meta charset="utf-8"><title>{titre}</title>
+<h1>{titre}</h1>
+<ul>{cartes}</ul>
+<p>{date}</p></html>"""
+
+def page(titre, cartes, date):
+    lignes = "".join(f"<li><b>{html.escape(n)}</b> : {html.escape(v)} ({html.escape(c)})</li>" for n, v, c, _ in cartes)
+    return MODELE.format(titre=html.escape(titre), cartes=lignes, date=html.escape(date))
+
+resultat = page("Semaine 52", cartes.values(), "Données au 27/12/2026")
+print(len(resultat), "caractères")
+print(html.escape("Sel & <poivre>"))
+\`\`\`
+
+\`\`\`resultat
+315 caractères
+Sel &amp; &lt;poivre&gt;
+\`\`\`
+
+Une page de liste, sans image, se lit au téléphone, à la voix, et s’ouvre en un clin d’œil. On ajoute les images ensuite.
+
+## Avec une bibliothèque
+
+Pour des filtres et des boutons, des bibliothèques font le travail de la page. Voici l’allure d’un écran avec Streamlit. Ce code se lance sur votre ordinateur, avec la commande \`streamlit run ecran.py\`.
+
+\`\`\`python
+# À LIRE
+import streamlit as st
+import pandas as pd
+
+@st.cache_data(ttl=3600)               # garde les données une heure
+def charger():
+    return pd.read_csv("ventes.csv", sep=";", parse_dates=["date"])
+
+v = charger()
+k = st.selectbox("Kiosque", ["Tous"] + sorted(v["kiosque"].unique()))
+if k != "Tous":
+    v = v[v["kiosque"] == k]
+st.title(f"Vous regardez : {k}")
+st.metric("Bretzels vendus", f"{v['vendus'].sum():,}".replace(",", " "))
+st.bar_chart(v.groupby("produit")["vendus"].sum())
+st.caption(f"Données arrêtées au {v['date'].max():%d/%m/%Y}")
+\`\`\`
+
+Quatorze lignes, un filtre, une carte, un dessin, une date. Restent les droits, la sécurité, l’hébergement et la personne qui répond quand cela ne marche plus. C’est là que se trouve le vrai travail.
+
+## Python ou un outil du commerce ?
+
+| Plutôt Python | Plutôt un outil |
+| Un dessin que l’outil ne sait pas faire | Vingt écrans classiques |
+| Un modèle d’IA derrière l’écran | Des droits compliqués |
+| Une équipe qui programme déjà | Des utilisateurs qui veulent modifier eux-mêmes |
+| Un rapport envoyé chaque matin | Un support à appeler |
+
+= Modèle de page : Page avec des emplacements vides, remplis par un programme.
+= Échappement : Transformation des signes spéciaux d’un texte pour qu’ils s’affichent sans être exécutés.
+
+? Pourquoi décaler de 364 jours, et non 365, pour comparer à l’an dernier ?
++ 364 est un multiple de 7 : on compare les mêmes jours de la semaine
+~ Parce que l’année a 364 jours ouvrés
+~ Pour éviter les années bissextiles
+~ C’est plus rapide à calculer
+> 52 semaines exactement. Un lundi tombe sur un lundi.
+
+?! L’écran part chaque lundi à 7 h. Ajoutez, en mots, les quatre vérifications que le programme doit faire avant l’envoi, et ce qu’il fait si l’une échoue.
+> 1. La dernière date est bien **dimanche**. 2. Les **six** kiosques sont présents, sept jours chacun, sauf fermeture notée dans le journal. 3. Le total des recettes est **plausible** : entre la moitié et le double de la semaine moyenne. 4. Le total colle avec celui de la **caisse**, à 1 % près.
+> Si l’une échoue, le programme n’envoie pas l’écran. Il envoie à Nanette : « Le rapport aura du retard, nous vérifions », et à Hyacinthe le détail du contrôle manqué. Un rapport absent et expliqué coûte moins cher qu’un rapport faux et ponctuel.
+
+!scene Seize heures. Le premier envoi d’essai arrive dans toutes les boîtes. Odon compte les lignes de code : il y en a cinquante, à peu près. Ambroise coupe le gâteau. Il le partage en cases, avec le plus gros morceau en haut à gauche.
+
+!retenir Un écran, c’est des calculs, des dessins et une page. Python en fait un en cinquante lignes, à envoyer chaque matin, après contrôle. On compare à 364 jours, on échappe les textes, et l’on n’oublie pas qui l’entretiendra.
+
+# Tester avant d’ouvrir | 4
+
+La veille de l’ouverture, Hyacinthe relit tout. Les totaux tombent juste. Les couleurs aussi. Mme Zens passe, regarde, et demande : « Pourquoi Belval vend-il des bretzels en juillet 2025 ? Il n’était pas construit. » Hyacinthe devient très blanche. Presque aussi blanche que l’écran.
+
+## Deux sortes de tests
+
+Un tableau de bord peut être **faux**, ou **mal compris**. Le résultat est le même. On teste donc deux choses : les nombres, puis les gens.
+
+## Tester les nombres
+
+On écrit des contrôles simples, que la machine refait chaque jour. Chacun doit répondre oui ou non.
+
+\`\`\`python
+import pandas as pd
+
+ventes = pd.read_csv("ventes.csv", sep=";", parse_dates=["date"])
+caisse = pd.read_csv("caisse.csv", sep=";", parse_dates=["date"])
+kiosques = pd.read_csv("kiosques.csv", sep=";", parse_dates=["ouverture"])
+v = ventes.merge(kiosques, on="kiosque", how="left")
+
+controles = {
+    "aucune vente avant l'ouverture": (v["date"] >= v["ouverture"]).all(),
+    "aucun nombre négatif": (ventes[["prix", "vendus", "invendus"]] >= 0).all().all(),
+    "une seule ligne par jour, kiosque, produit": not ventes.duplicated(["date", "kiosque", "produit"]).any(),
+    "chaque kiosque est connu": v["region"].notna().all(),
+    "cinq produits par jour et par kiosque": (ventes.groupby(["date", "kiosque"]).size() == 5).all(),
+    "mêmes jours dans la caisse": set(zip(ventes["date"], ventes["kiosque"])) == set(zip(caisse["date"], caisse["kiosque"])),
+    "pas plus de 3 bretzels par client": (ventes.groupby("kiosque")["vendus"].sum()
+                                          / caisse.groupby("kiosque")["clients"].sum()).max() < 3,
+}
+for nom, ok in controles.items():
+    print("✓" if ok else "✕", nom)
+\`\`\`
+
+\`\`\`resultat
+✓ aucune vente avant l'ouverture
+✓ aucun nombre négatif
+✓ une seule ligne par jour, kiosque, produit
+✓ chaque kiosque est connu
+✓ cinq produits par jour et par kiosque
+✓ mêmes jours dans la caisse
+✓ pas plus de 3 bretzels par client
+\`\`\`
+
+Le dernier contrôle est d’un genre différent. Il ne vérifie pas une règle, mais la **vraisemblance**. Un client qui achète trois bretzels, cela arrive. Une moyenne de trois, non.
+
+Ensuite, on compare avec **une autre source** : le total de l’écran, et celui de la comptabilité. Un écart de quelques euros s’explique. Un écart de 17 % s’explique aussi : quelqu’un a oublié la TVA.
+
+## Tester les gens
+
+Cinq personnes suffisent pour trouver la plupart des problèmes. Installez-en une devant l’écran. Donnez-lui une **tâche**, pas une visite guidée. Puis taisez-vous. C’est très difficile.
+
+| Tâche | On mesure |
+| « Quel kiosque appelleriez-vous ce matin ? » | Bonne réponse ? En combien de secondes ? |
+| « De quand datent ces chiffres ? » | Où regarde-t-il ? |
+| « Les pertes vont-elles mieux qu’il y a un an ? » | Trouve-t-il la comparaison ? |
+| « Que veut dire ce triangle ? » | Ses mots, pas les vôtres |
+
+Demandez-lui de penser à voix haute. Quand il hésite, notez l’endroit. S’il se trompe, ce n’est jamais sa faute. Remerciez-le : il vient de vous éviter une réunion.
+
+!retenir Pendant un test, on ne défend pas son écran et l’on n’aide pas. Une hésitation de cinq secondes chez une personne sera un abandon chez cinquante autres.
+
+## Ouvrir doucement
+
+On n’ouvre pas à tout le monde un lundi à neuf heures. On ouvre à **deux personnes**, une semaine. Puis à dix. Pendant un mois, l’ancien rapport reste disponible, et l’on compare les deux. S’ils divergent, on cherche. Quand ils disent la même chose quatre semaines de suite, on éteint l’ancien. Vraiment.
+
+= Contrôle de vraisemblance : Vérification qu’un résultat reste dans des limites que l’expérience connaît.
+= Test d’utilisation : Observation d’une personne qui accomplit une tâche réelle, sans aide.
+
+? Un testeur ne trouve pas la date des données. Que faites-vous ?
++ Je note l’endroit où il cherche, et je déplacerai la date
+~ Je lui montre du doigt
+~ Je lui explique qu’il a mal regardé
+~ Je change de testeur
+> Vous ne serez pas à côté de chaque utilisateur pour montrer du doigt.
+
+?! Écrivez cinq contrôles automatiques pour le tableau de bord d’une piscine : entrées, température de l’eau, recettes.
+> 1. Le nombre de baigneurs présents n’est jamais **négatif**, et ne dépasse jamais le maximum autorisé. 2. Les entrées moins les sorties font **zéro** à la fermeture, à cinq près, car des gens ressortent par la porte de secours. 3. La température est entre 15 et 40 degrés ; en dehors, le capteur est en panne. 4. La température ne change pas de plus de 2 degrés en une heure. 5. Les recettes divisées par les entrées sont comprises entre le tarif enfant et le tarif adulte.
+> Le deuxième a une conséquence au-delà des chiffres. Si, à la fermeture, il reste quelqu’un dans le calcul, on ne corrige pas le calcul : on va d’abord voir **dans l’eau**.
+
+!scene Hyacinthe ajoute le contrôle « aucune vente avant l’ouverture ». Belval, en juillet 2025, ce n’était pas Belval : un vieux code de kiosque, réutilisé. Elle corrige. Puis elle ajoute Mme Zens à la liste des tests obligatoires. En rouge. Avec le signe « ▲ ».
+
+!retenir On teste les nombres avec des contrôles automatiques et une autre source, puis les gens avec des tâches et du silence. On ouvre à quelques personnes, on compare avec l’ancien rapport, et l’on éteint l’ancien quand tout concorde.
+
+# Ils ne l’ouvrent pas | 4
+
+L’écran est beau, juste, rapide, testé. Trois semaines plus tard, Hyacinthe regarde le compteur : deux ouvertures. Elle en a fait une. « Et l’autre ? » demande Ambroise. On vérifie. C’était Tendance, qui a marché sur la tablette.
+
+## Mesurer l’usage
+
+Un tableau de bord est aussi un produit, avec des utilisateurs. On suit donc trois nombres, sans espionner personne : combien de gens l’ouvrent, combien **reviennent**, et ce que cela a changé.
+
+\`\`\`python
+import pandas as pd
+
+ouvertures = pd.DataFrame({
+    "page": ["Semaine", "Attente", "Pertes", "Marges", "Carte", "Météo", "Cinq ans"],
+    "personnes": [9, 6, 5, 2, 7, 4, 1],
+    "reviennent": [8, 6, 4, 2, 1, 0, 0],
+    "decisions": [5, 11, 3, 1, 0, 0, 0],
+})
+ouvertures["retour"] = (100 * ouvertures["reviennent"] / ouvertures["personnes"]).round().astype(int)
+
+def avis(l):
+    if l["decisions"] >= 3:
+        return "garder"
+    if l["retour"] >= 80:
+        return "garder (fidèles)"
+    return "revoir ou fermer"
+
+ouvertures["avis"] = ouvertures.apply(avis, axis=1)
+print(ouvertures[["page", "personnes", "retour", "decisions", "avis"]].to_string(index=False))
+\`\`\`
+
+\`\`\`resultat
+    page  personnes  retour  decisions             avis
+ Semaine          9      89          5           garder
+ Attente          6     100         11           garder
+  Pertes          5      80          3           garder
+  Marges          2     100          1 garder (fidèles)
+   Carte          7      14          0 revoir ou fermer
+   Météo          4       0          0 revoir ou fermer
+Cinq ans          1       0          0 revoir ou fermer
+\`\`\`
+
+La page « Carte » est un cas classique. Sept curieux, un seul revient, aucune décision. Elle est jolie. La page « Marges » est l’inverse : deux personnes, toujours les mêmes, une grande décision. Le nombre de visiteurs ne dit pas l’utilité.
+
+## Pourquoi on n’ouvre pas
+
+| Raison | Ce que les gens disent | Remède |
+| Ils ne savent pas qu’il existe | « Quel écran ? » | Un courriel du lundi avec le lien |
+| Il est trop loin | « Il faut un mot de passe, puis un autre » | Un raccourci sur l’écran d’accueil |
+| Ils n’y croient pas | « Mes chiffres à moi sont bons » | Comparer ensemble, une fois |
+| Il ne répond pas à leur question | « C’est très bien fait » | Retourner à l’entretien |
+| Personne ne leur demande rien | « Pour quoi faire ? » | L’utiliser en réunion |
+| Il fait peur | « On va me surveiller » | Dire à quoi il sert, et à quoi il ne servira pas |
+
+La cinquième raison est la plus fréquente. Si la réunion du lundi se passe de l’écran, l’écran se passera de visiteurs.
+
+## Le mettre dans le chemin
+
+On n’attire pas les gens vers un écran. On met l’écran **là où ils sont déjà**. Dans la réunion, projeté pendant dix minutes. Dans le courriel, avec la réponse dans l’objet. Au mur, entre le four et l’évier. Dans le téléphone de Sylvestre, sous la forme d’un seul nombre.
+
+!retenir L’usage se crée par un rendez-vous, et non par une annonce. Un écran sans réunion est un écran sans lecteur.
+
+## La première semaine
+
+Prévoyez une demi-heure par personne. Pas une formation : une séance de travail avec **leur** question. Et choisissez un allié par équipe, quelqu’un que les autres écoutent. À l’atelier, ce n’est pas Odon. C’est Fatima. Quand elle a dit « moi, je le regarde le matin », les quatre autres ont demandé le lien.
+
+## Se méfier du succès
+
+Un écran très utilisé peut faire du mal. Si tout le monde ne regarde plus que lui, on oublie ce qu’il ne montre pas : la fatigue, l’ambiance, la vitre cassée. Une fois par mois, Nanette passe une matinée dans un kiosque, sans écran. Elle appelle cela « vérifier les données ».
+
+= Taux de retour : Part des visiteurs qui ouvrent de nouveau un écran après la première fois.
+= Allié : Personne écoutée par son équipe, qui montre l’usage d’un nouvel outil.
+
+? Une page a beaucoup de visiteurs différents, mais presque personne ne revient. Que penser ?
++ Elle attire la curiosité sans aider à décider
+~ C’est un grand succès
+~ Le serveur est en panne
+~ Il faut ajouter des graphiques
+> Une page utile fait revenir. La curiosité ne passe qu’une fois.
+
+?! Un maire a fait construire un écran de suivi des travaux de la commune. Aucun chef de service ne l’ouvre. Il veut l’imposer par une note. Que lui proposez-vous ?
+> D’abord, demander à **un** chef de service de raconter sa dernière décision difficile sur un chantier. On découvrira peut-être que l’écran donne le budget, alors qu’il lui faut la date d’arrivée des matériaux.
+> Ensuite, au lieu d’une note, changer **le rituel** : la réunion du mardi commence par l’écran, projeté, et l’on ne prépare plus de document à part. Les chefs de service corrigeront eux-mêmes les erreurs, car personne n’aime voir son chantier en rouge par erreur. L’usage viendra du temps gagné. Une note obligerait à ouvrir l’écran. Elle n’obligerait pas à le regarder.
+
+!scene Un mois plus tard, le compteur indique 214 ouvertures. Hyacinthe vérifie, méfiante, et exclut la tortue. 213. Elle descend l’annoncer à l’atelier. Fatima lui fait signe de se pousser : elle est devant l’écran.
+
+!retenir On mesure le retour et les décisions, pas seulement les visites. On met l’écran dans la réunion, le courriel ou le couloir, on trouve un allié, et l’on retourne voir le terrain sans écran de temps en temps.
+
+# Le grand ménage | 4
+
+Janvier approche. Mme Zens fait l’inventaire des armoires. Hyacinthe, par solidarité, fait celui des écrans. Il y en a trente-huit. Six s’appellent « Copie de Copie de Ventes ». Un autre, « Test Odon NE PAS TOUCHER ». On touche. Il contient une recette de gaufres.
+
+## Pourquoi trop d’écrans coûte cher
+
+Un écran oublié n’est pas gratuit. Il tourne la nuit, il contient des droits d’accès périmés, il affiche une vieille définition, et un jour quelqu’un le retrouve et le cite. Chaque écran doit être **entretenu ou fermé**. Il n’y a pas de troisième état.
+
+%flux La vie d’un écran : Demande > Construction > Usage > Revue annuelle > Garder, réunir ou fermer
+
+## L’inventaire
+
+\`\`\`python
+import pandas as pd
+
+ecrans = pd.DataFrame([
+    ("Semaine", "Nanette", 2, 61), ("Attente", "Sylvestre", 1, 118), ("Pertes", "Ambroise", 5, 24),
+    ("Copie de Ventes", None, 211, 0), ("Ventes 2025 v3", "Odon", 160, 0), ("Marges", "Odon", 12, 3),
+    ("Test Odon", "Odon", 340, 0), ("Carte", "Hyacinthe", 19, 1), ("Bilan annuel", "Odon", 330, 0),
+], columns=["ecran", "proprietaire", "jours", "visites"])   # jours sans visite, visites en 30 jours
+
+def sort(e):
+    if e["ecran"] == "Bilan annuel":
+        return "garder (une fois par an)"
+    if pd.isna(e["proprietaire"]):
+        return "fermer (sans propriétaire)"
+    if e["jours"] > 90:
+        return "demander, puis fermer"
+    return "garder" if e["visites"] >= 3 else "discuter"
+
+ecrans["sort"] = ecrans.apply(sort, axis=1)
+print(ecrans[["ecran", "jours", "visites", "sort"]].to_string(index=False))
+\`\`\`
+
+\`\`\`resultat
+          ecran  jours  visites                       sort
+        Semaine      2       61                     garder
+        Attente      1      118                     garder
+         Pertes      5       24                     garder
+Copie de Ventes    211        0 fermer (sans propriétaire)
+ Ventes 2025 v3    160        0      demander, puis fermer
+         Marges     12        3                     garder
+      Test Odon    340        0      demander, puis fermer
+          Carte     19        1                   discuter
+   Bilan annuel    330        0   garder (une fois par an)
+\`\`\`
+
+L’exception du bilan annuel est instructive. Un calcul seul l’aurait supprimé. La machine **propose**, une personne qui connaît la maison décide.
+
+## Fermer sans drame
+
+1. **Prévenir** le propriétaire, avec une date.
+2. **Couper l’accès**, sans rien effacer. Attendre un mois.
+3. Si personne n’a crié, **archiver** : une copie de la définition et des images.
+4. **Rediriger** l’ancienne adresse vers le bon écran.
+5. **Effacer** les données personnelles, tout de suite et pour de vrai.
+
+L’étape deux est la plus amusante. On craint une émeute. Il y a rarement plus d’un courriel.
+
+## La règle de l’étagère
+
+« Un nouvel écran entre, un ancien sort. » Mme Zens applique cette règle à ses armoires depuis 1994. Elle oblige à choisir, et elle évite l’inventaire géant tous les cinq ans.
+
+!attention Avant de fermer, cherchez les **dépendances**. Un rapport oublié alimente parfois un autre fichier, qui alimente la paie. On regarde qui lit ses données, on coupe un mardi et non un vendredi soir, et l’on sait comment revenir en arrière.
+
+## Dater les écrans vivants
+
+Chaque écran porte en bas : son propriétaire, sa date de création, la date de la prochaine revue. « Revu en janvier 2027 par Hyacinthe. Prochaine revue : janvier 2028. » Un visiteur sait à qui parler, et si l’on peut encore s’y fier.
+
+= Revue annuelle : Moment prévu où l’on décide de garder, réunir ou fermer chaque écran.
+= Archive : Copie conservée d’un écran fermé, qui n’est plus mise à jour.
+= Dépendance : Lien entre deux éléments, où l’un cesse de fonctionner si l’autre disparaît.
+
+? Un écran n’a aucune visite depuis onze mois. Que faire avant de le supprimer ?
++ Vérifier s’il sert une fois par an, ou s’il alimente autre chose
+~ Rien, on supprime tout de suite
+~ Le rendre obligatoire
+~ Le copier six fois
+> L’absence de visites est un indice, pas une preuve.
+
+?! Une mairie a 120 écrans, 14 mois sans revue, et personne ne sait qui a fait quoi. Vous avez deux jours. Donnez votre plan.
+> **Jour 1, le matin** : sortir la liste automatique, avec le nom de l’auteur, la dernière visite, les données personnelles ou non. **L’après-midi** : traiter en premier les écrans avec des **données personnelles** et sans propriétaire. On coupe leur accès tout de suite. C’est la vraie urgence.
+> **Jour 2** : envoyer à chaque service la liste de « ses » écrans, avec trois cases, garder, réunir, fermer, et une date limite. Sans réponse, on coupe l’accès, sans effacer. Puis nommer un propriétaire pour chaque écran gardé. On n’aura pas tout nettoyé en deux jours. Mais on saura ce que l’on a, et plus rien de dangereux ne sera ouvert.
+
+!scene Il reste onze écrans. La recette de gaufres a été sauvée, imprimée, et essayée dimanche. Odon avoue enfin : « NE PAS TOUCHER, c’était à cause de la cannelle. J’en mets beaucoup trop. » Personne n’avait osé le lui dire. Les données, elles, le savaient depuis 340 jours.
+
+!retenir Un écran s’entretient ou se ferme. On fait l’inventaire chaque année, la machine propose, une personne décide. On coupe avant d’effacer, on cherche les dépendances, et chaque écran vivant porte un nom et une date.
+
+# Le tableau de bord d’un modèle d’IA | 4
+
+L’atelier a un nouveau collègue : un modèle qui prévoit, chaque soir, combien de bretzels cuire le lendemain. Il ne prend pas de vacances. Il ne se plaint pas. C’est précisément ce qui inquiète Ambroise. « S’il se trompe, il le dit ? » Non. Il se trompe avec beaucoup d’assurance.
+
+## Un modèle vieillit
+
+Un modèle apprend sur le passé. Le monde change : un kiosque ouvre, un prix monte, un hiver se fait attendre. Le modèle, lui, reste le même. Ses prévisions se dégradent **sans message d’erreur**. Il lui faut donc son propre tableau de bord.
+
+| Question | Indicateur | Rythme |
+| Tourne-t-il ? | Prévision reçue, à l’heure | Chaque jour |
+| Se trompe-t-il plus qu’avant ? | Erreur moyenne sur 28 jours | Chaque semaine |
+| Penche-t-il toujours du même côté ? | Biais : prévu moins réel | Chaque semaine |
+| Le monde a-t-il changé ? | Données d’aujourd’hui, contre celles de l’apprentissage | Chaque mois |
+| Le suit-on ? | Part des prévisions modifiées par les gens | Chaque mois |
+| Combien coûte-t-il, et que rapporte-t-il ? | Euros | Chaque trimestre |
+
+## Voir l’erreur grandir
+
+Voici un petit modèle, appris au printemps : pour chaque jour de la semaine, il annonce la moyenne observée. Suivons-le ensuite, à Luxembourg.
+
+\`\`\`python
+import pandas as pd
+import matplotlib.pyplot as plt
+
+ventes = pd.read_csv("ventes.csv", sep=";", parse_dates=["date"])
+s = ventes[ventes["kiosque"] == "Luxembourg"].groupby("date")["vendus"].sum()
+appris = s["2026-04-01":"2026-06-30"]
+modele = appris.groupby(appris.index.dayofweek).mean()
+suite = s["2026-07-01":"2026-12-20"]
+prevu = pd.Series(suite.index.dayofweek, index=suite.index).map(modele)
+ecart = prevu - suite
+biais = ecart.rolling(28).mean()
+reference = (appris - pd.Series(appris.index.dayofweek, index=appris.index).map(modele)).abs().mean()
+
+fig, ax = plt.subplots(figsize=(6.8, 3.2))
+ax.axhspan(-reference, reference, color="#e3f1fa", linewidth=0)
+ax.plot(biais.index, biais, color="#e8141c", linewidth=2)
+ax.axhline(0, color="#8a8f98", linewidth=1)
+ax.text(pd.Timestamp("2026-12-21"), reference + 6, "erreur normale d'un seul jour", color="#0b6fae", fontsize=9, ha="right")
+ax.set_ylabel("bretzels en trop par jour")
+ax.set_xticks(pd.to_datetime(["2026-08-01", "2026-10-01", "2026-12-01"]), ["août", "oct.", "déc."])
+ax.set_title("Le modèle ignore l'été, puis les clients perdus", loc="left")
+plt.show()
+for m in (7, 8, 9, 10, 11):
+    e = ecart[ecart.index.month == m]
+    part = round(100 * e.sum() / suite[suite.index.month == m].sum())
+    print(f"mois {m:2} : prévu trop haut de {round(e.mean()):4}, soit {part:3} %")
+\`\`\`
+
+\`\`\`resultat
+mois  7 : prévu trop haut de  175, soit  29 %
+mois  8 : prévu trop haut de  157, soit  27 %
+mois  9 : prévu trop haut de   -3, soit   0 %
+mois 10 : prévu trop haut de   -2, soit   0 %
+mois 11 : prévu trop haut de   42, soit   6 %
+\`\`\`
+
+\`\`\`figure
+ia8/modele_vieillit
+Écart entre la prévision et la réalité, moyenne sur 28 jours. Au-dessus de zéro, on cuit pour rien.
+\`\`\`
+
+Deux histoires se suivent. En été, le modèle ignore les vacances : il n’en avait jamais vu. En septembre, tout rentre dans l’ordre. Puis, en novembre, un écart revient et s’installe. Les clients se lassent de la file, et il ne le sait pas. Vous objecterez que, cette fois, la courbe reste dans la zone pâle. Mais cette zone décrit l’erreur d’**un** jour. Une moyenne de vingt-huit jours devrait rester près de zéro, car les hausses et les baisses s’effacent. Ici, elles ne s’effacent plus. Le modèle **penche** toujours du même côté. Une erreur qui penche se corrige. Une erreur au hasard se supporte.
+
+!retenir Un modèle ne prévient pas quand il se dégrade. On suit son erreur, son biais et les données qu’il reçoit, et l’on fixe d’avance le seuil où l’on réapprend.
+
+## Pour une IA qui parle
+
+Pour un assistant qui répond à des clients, l’erreur ne se mesure pas avec une soustraction. On suit d’autres signes.
+
+| Signe | Comment |
+| Justesse | Cinquante réponses relues par une personne chaque semaine |
+| Refus et « je ne sais pas » | Leur part, et sur quels sujets |
+| Reprise par un humain | Part des conversations transmises |
+| Plaintes | Nombre et motif |
+| Coût et lenteur | Par conversation, et les pires cas |
+| Sujets nouveaux | Regrouper les questions, regarder ce qui grandit |
+
+Une mesure manque souvent : **les gens suivent-ils la machine ?** Si Ambroise corrige 90 % des prévisions, le modèle ne sert à rien, ou il est mal expliqué. S’il n’en corrige aucune, c’est peut-être pire : plus personne ne vérifie.
+
+## Le journal de bord
+
+On garde, pour chaque prévision : la date, la version du modèle, les données reçues, la réponse, et ce qui s’est passé ensuite. Sans cela, le jour où l’on demande « pourquoi 2 000 bretzels ce mardi ? », il n’y a que le silence. L’IA 7 a montré comment l’organiser. Ici, on le **regarde**.
+
+= Dérive : Dégradation d’un modèle quand la réalité s’éloigne de ce qu’il a appris.
+= Biais de prévision : Tendance d’un modèle à se tromper toujours du même côté.
+= Taux de reprise : Part des réponses ou décisions d’une machine corrigées par une personne.
+
+? Un modèle a une erreur moyenne stable, mais il prévoit toujours trop haut depuis un mois. Que faire ?
++ Chercher ce qui a changé, puis le corriger ou réapprendre
+~ Rien, l’erreur est stable
+~ Le supprimer
+~ Ajouter des décimales
+> Un biais se corrige. S’il s’installe, c’est que le monde a bougé.
+
+?! Une banque utilise un modèle pour trier les demandes de prêt. Proposez cinq cases pour son tableau de bord, dont une que l’équipe technique oubliera sans doute.
+> 1. **Volume** et part de demandes acceptées, par semaine. 2. **Justesse** : parmi les prêts accordés il y a un an, combien ne sont pas remboursés, comparé à ce qui était annoncé. 3. **Données** : le profil des demandeurs ressemble-t-il à celui de l’apprentissage ? 4. **Reprise** : combien de décisions modifiées par un conseiller, et dans quel sens.
+> 5. La case oubliée : **l’équité**. Le taux d’acceptation et le taux d’erreur, par groupe d’âge, par sexe, par quartier, regardés avec les juristes. Il y a aussi un angle mort que l’on écrit en note : on ne saura jamais si les demandes **refusées** auraient été remboursées. C’est le biais du survivant, version bancaire.
+
+!scene Ambroise a obtenu un bouton. Il s’appelle « Non ». Quand il appuie, il écrit pourquoi : « Match de football », « Il va neiger », « Je le sens ». Au bout de deux mois, on compare. Le match : raison neuf fois sur dix. La neige : sept. « Je le sens » : six. Hyacinthe ajoute le football au modèle. Pour le reste, on garde le bouton.
+
+!retenir Un modèle en service a besoin d’un écran : marche-t-il, se trompe-t-il plus, penche-t-il, le monde a-t-il changé, le suit-on ? On garde le journal de ses réponses, et un bouton « Non » avec une raison.
+
+# Demander à l’IA | 4
+
+Odon a découvert qu’il peut poser ses questions en français. Il tape : « Quel est le meilleur kiosque ? » La machine répond en deux secondes : « Wasserbillig. » Il court l’annoncer. Hyacinthe demande : « Meilleur en quoi ? » Il revient, essoufflé. En taux de croissance. De mars à novembre. Il avait ouvert en mars.
+
+## Ce que font ces assistants
+
+La plupart des outils d’analyse proposent désormais un assistant. On écrit une question, il la transforme en requête, il lit le résultat, il dessine. Il aide vraiment pour trouver un écran, écrire une première requête, proposer un graphique ou résumer une page. Il faut seulement savoir **où il peut glisser**.
+
+%flux Les quatre endroits où cela glisse : Comprendre la question > Choisir les colonnes > Calculer > Raconter
+
+| Glissade | Exemple | Garde-fou |
+| Mot flou | « Meilleur », « récent », « gros client » | Demander la définition retenue |
+| Mauvaise colonne | Prix catalogue au lieu du prix payé | Voir la requête |
+| Mauvais calcul | Moyenne de moyennes, jointure qui double | Contrôler avec un total connu |
+| Belle histoire | « grâce à la campagne » | Refuser toute cause non prouvée |
+
+## Poser une bonne question
+
+Une bonne question contient cinq choses : **la mesure, le découpage, la période, la comparaison, la forme**. Comparez.
+
+| Question floue | Question claire |
+| « Comment vont les ventes ? » | « Bretzels vendus par kiosque, en novembre 2026, comparés à novembre 2025, en tableau trié » |
+
+Et l’on fixe les règles une fois pour toutes.
+
+\`\`\`consigne
+titre Règles pour notre assistant d'analyse
+Tu aides l'équipe de Chez Nanette à lire ses chiffres.
+Utilise seulement les mesures définies dans le catalogue. Si la mesure demandée n'existe pas, dis-le.
+Si un mot est flou, comme « meilleur » ou « récent », pose une question avant de calculer.
+Donne toujours : la réponse en une phrase, la période, la définition utilisée, la requête.
+Si le groupe compte moins de 10 observations, préviens que c'est peu.
+N'explique jamais une cause. Tu peux proposer deux ou trois pistes à vérifier, en les appelant « pistes ».
+Si les données sont incomplètes ou en retard, commence par le dire.
+\`\`\`
+
+## Vérifier en une minute
+
+Trois contrôles rapides, dans l’ordre.
+
+1. **Le total connu.** Demandez d’abord un chiffre que vous savez : « Combien de bretzels en 2026 ? » S’il ne trouve pas 670 268, inutile d’aller plus loin.
+2. **La somme.** Les parties font-elles le tout ?
+3. **La question à l’envers.** « Quel kiosque a le plus baissé ? » doit être cohérent avec « lequel a le plus monté ? ».
+
+Le programme suivant joue le rôle de l’assistant, avec des réponses préparées, dont une fausse. Le contrôle, lui, est réel.
+
+\`\`\`python
+import pandas as pd
+
+ventes = pd.read_csv("ventes.csv", sep=";", parse_dates=["date"])
+v = ventes[ventes["date"].dt.year == 2026]
+reponses = {  # réponses préparées pour l'exercice
+    "total 2026": 670268,
+    "par kiosque": {"Luxembourg": 269658, "Esch": 126993, "Ettelbruck": 92406, "Bettembourg": 78451,
+                    "Belval": 69286, "Wasserbillig": 33474},
+    "vendus le dimanche": 78672,
+}
+vrai = v["vendus"].sum()
+print("total connu       :", "✓" if reponses["total 2026"] == vrai else "✕")
+print("somme des parties :", "✓" if sum(reponses["par kiosque"].values()) == vrai else "✕")
+dimanche = v.loc[v["date"].dt.dayofweek == 6, "vendus"].sum()
+r = reponses["vendus le dimanche"]
+print("dimanche          :", "✓" if r == dimanche else f"✕ {r} au lieu de {dimanche} ({r / dimanche:.1f} fois)")
+\`\`\`
+
+\`\`\`resultat
+total connu       : ✓
+somme des parties : ✓
+dimanche          : ✕ 78672 au lieu de 39336 (2.0 fois)
+\`\`\`
+
+Le dimanche a été compté deux fois. Le rapport de 2,0, tout rond, est la signature d’une **jointure qui double**. Vous l’avez apprise au chapitre de l’étoile. Une machine aussi peut s’y laisser prendre.
+
+## La place de l’assistant
+
+| Confiez-lui volontiers | Gardez pour vous |
+| Un premier brouillon de graphique | Le choix de la question |
+| Une requête à relire | La décision |
+| Une phrase de résumé à corriger | L’explication d’une cause |
+| La description d’une image | Ce qui touche une personne |
+
+!attention Une réponse fluide paraît juste. La forme ne prouve rien. Et ne copiez pas de données personnelles ou secrètes dans un assistant public : utilisez celui que l’entreprise a choisi et vérifié.
+
+= Question en langage courant : Demande écrite avec des mots ordinaires, transformée en requête par un assistant.
+= Contrôle par total connu : Vérification qui commence par un chiffre dont on est déjà sûr.
+
+? Un assistant répond : « Les ventes ont baissé à cause de la pluie. » Que demander ?
++ Sur quelles données il s’appuie, et si les autres causes ont été écartées
+~ De répéter la phrase
+~ Un graphique plus coloré
+~ Rien, il a toutes les données
+> La cause est une hypothèse. Elle se vérifie, elle ne se devine pas.
+
+?! Réécrivez cette demande pour qu’un assistant, ou un collègue, y réponde bien : « Tu peux me sortir les bons clients récents ? »
+> « Donne la liste des entreprises qui ont dépensé **plus de 500 €** chez nous **entre le 1er juillet et le 30 novembre 2026**, avec le montant hors taxes, le nombre de commandes et la date de la dernière. Trie par montant. Dis-moi combien d’entreprises tu as laissées de côté, et pourquoi. »
+> « Bon » est devenu 500 €. « Récent » est devenu une période. La dernière phrase est la plus utile : elle fait apparaître les choix invisibles, comme les clients sans adresse ou les commandes annulées. Et vous remarquerez que le collègue humain, lui aussi, avait besoin de tout cela.
+
+!scene Odon écrit maintenant des questions de quatre lignes. Les réponses sont bonnes. Un soir, par jeu, il tape : « Faut-il ouvrir à Clervaux ? » L’assistant répond : « Je peux vous montrer la population, les loyers et vos marges. La décision vous revient. » Odon relit deux fois. « Il a été bien élevé », dit-il. Hyacinthe rosit un peu.
+
+!retenir Un assistant glisse sur les mots flous, les colonnes, les calculs et les causes. On pose une question complète, on commence par un total connu, on demande la requête, et l’on garde pour soi la question, la cause et la décision.
+
+# Faire le point : construire de bout en bout | 4
+
+Une lettre arrive. La boulangerie Croûte que Croûte, à Remich, veut « le même écran que Chez Nanette ». Elle a deux boutiques, un vieux tableur et une patronne qui n’aime pas les ordinateurs. Hyacinthe prépare son sac : un crayon, vingt feuilles, une gomme. L’ordinateur reste à l’atelier.
+
+## Les douze étapes, dans l’ordre
+
+| N° | Étape | Preuve qu’elle est finie |
+| 1 | Trouver la personne et sa décision | Une fiche d’utilisateur |
+| 2 | Écrire les questions | Quatre à six, avec un point d’interrogation |
+| 3 | Définir les mesures | Une fiche par mesure, un propriétaire |
+| 4 | Dessiner au crayon | L’utilisateur a pris le crayon |
+| 5 | Vérifier les données | Contrôles écrits, premier total juste |
+| 6 | Construire l’étoile | Une ligne représente une seule chose |
+| 7 | Choisir les dessins | Un par question |
+| 8 | Régler les droits | Fermé par défaut |
+| 9 | Tester avec cinq personnes | La liste des hésitations |
+| 10 | Ouvrir à deux, puis à dix | Quatre semaines sans écart |
+| 11 | L’installer dans un rituel | Une réunion, un courriel |
+| 12 | Revoir chaque année | Une date en bas de l’écran |
+
+Combien de lignes de code avant l’étape 5 ? Aucune. C’est normal, et c’est là que tout se joue.
+
+## Le premier entretien à Remich
+
+\`\`\`dialogue
+titre Mme Kieffer et son vieux tableur
++ Hyacinthe : Racontez-moi la dernière fois que vous avez hésité.
+- Mme Kieffer : Hier. J'ai jeté quarante pains, et à Bech-Kleinmacher ils en manquaient.
++ Hyacinthe : Quand l'avez-vous su ?
+- Mme Kieffer : Le soir, en rentrant. Trop tard.
++ Hyacinthe : Et si vous l'aviez su à onze heures ?
+- Mme Kieffer : Mon neveu passe en camionnette à onze heures et demie.
++ Hyacinthe : Combien de chiffres vous faut-il, à onze heures ?
+- Mme Kieffer : Deux. Ce qui reste ici, ce qui reste là-bas.
+\`\`\`
+
+Deux nombres, à onze heures. Le « même écran que Chez Nanette » n’aurait servi à rien. Le bon écran tient dans un message.
+
+\`\`\`bord
+titre 11 h 00, pains restants
+carte Remich | 62 | 25 de trop | mal
+carte Bech-Kleinmacher | 9 | il en manque 20 | mal
+note Le neveu part à 11 h 30. Proposition : porter 20 pains
+\`\`\`
+
+## Mélange de fin de module
+
+? Que faut-il régler en premier pour un écran que l’on projette au mur d’un atelier ?
++ La taille des lettres et le nombre d’informations
+~ Les filtres
+~ L’export vers le tableur
+~ Les droits par colonne
+> On le lit debout, à trois mètres, sans toucher.
+
+? Un taux de perte est correct par kiosque, mais faux au total. Où chercher ?
++ Dans une moyenne de pourcentages
+~ Dans les couleurs
+~ Dans la date
+~ Dans le nom du kiosque
+> Le total doit être recalculé à partir des sommes, pas des taux.
+
+? L’écran montre des recettes doublées pour un seul kiosque. Première piste ?
++ Ce kiosque a deux lignes dans la table qui le décrit
+~ Il a deux caisses
+~ Les clients paient deux fois
+~ La police est trop grande
+> Une description en double recopie chaque vente. Le rapport exact de deux est un indice.
+
+? Que faire d’une demande « en temps réel » pour un rapport mensuel ?
++ Demander en combien de temps on agira
+~ L’accepter
+~ La refuser sans discuter
+~ Acheter un serveur
+> La fraîcheur utile dépend du délai d’action.
+
+## Le grand exercice
+
+?! Votre commune veut suivre l’éclairage public : 1 800 lampadaires, pannes signalées par les habitants, deux équipes de réparation. Décrivez l’utilisateur, deux questions, une mesure bien définie, l’étoile, l’alerte et le rituel.
+> **Utilisateur** : la responsable des équipes, chaque matin à 7 h 30, sur ordinateur, dix minutes. Décision : quelles rues traiter aujourd’hui. **Questions** : « Quelles pannes attendent depuis le plus longtemps ? » « Où sont-elles groupées, pour faire une seule tournée ? »
+> **Mesure** : « Délai de réparation : nombre de jours entre le premier signalement et la remise en service, pour les pannes réparées dans le mois. Médiane et neuvième décile. » On affiche à côté le nombre de pannes **encore ouvertes**, sinon les plus vieilles disparaissent du calcul. **Étoile** : une ligne par panne ; autour, le lampadaire (rue, type, âge), le jour, l’équipe.
+> **Alerte** : une panne de plus de cinq jours près d’une école ou d’un passage pour piétons. **Rituel** : la carte à 7 h 30, et une page par mois pour le conseil communal. Un point de prudence : les habitants des quartiers où l’on signale beaucoup paraîtront toujours les moins bien éclairés. On vérifie donc aussi par une tournée de nuit.
+
+!scene À Remich, le premier message part un jeudi à 11 h. Le neveu porte vingt pains. Le soir, Mme Kieffer n’en jette que six. Elle téléphone à Nanette. « Votre écran est formidable », dit-elle. « Il a combien de graphiques ? » demande Nanette. « Aucun. » À l’autre bout du fil, on entend quelqu’un poser un crayon.
+
+!retenir Un tableau de bord commence par une personne et finit par un rituel. Entre les deux : des questions, des définitions, un crayon, des contrôles, des droits, des tests. Et parfois, la meilleure réponse est un message avec deux nombres.
+
+# Le signal et le bruit | 5
+
+Chaque lundi, Odon commente. « Belval : 14,0 %, bravo ! » Le lundi suivant : « Belval : 14,8 %, attention ! » Puis : « 14,7, on se reprend. » Puis : « 15,3, c’est grave. » Le responsable de Belval n’a rien changé. Il a félicité, grondé et consolé quatre fois en un mois pour avoir fait exactement la même chose.
+
+## Tout bouge, tout le temps
+
+Un chiffre bouge toujours un peu, même quand rien ne se passe. C’est le **bruit**. Un vrai changement s’appelle un **signal**. Tout l’art du pilotage consiste à ne pas confondre les deux.
+
+| Erreur | Ce qui arrive |
+| Prendre le bruit pour un signal | On félicite et l’on gronde au hasard, on change ce qui marchait |
+| Prendre un signal pour du bruit | On laisse un vrai problème s’installer |
+
+## Une carte, trois lignes
+
+Dans les années 1920, un ingénieur américain, Walter Shewhart, a inventé une méthode que l’on peut faire à la main. On calcule la moyenne d’une période calme. On mesure de combien le chiffre saute d’une semaine à l’autre. On trace deux limites. Entre elles, c’est du bruit.
+
+1. **Le centre** : la moyenne de la période calme.
+2. **Le saut moyen** : la moyenne des écarts entre deux semaines voisines, sans signe.
+3. **Les limites** : le centre, plus ou moins **2,66 fois** le saut moyen.
+
+\`\`\`python
+import pandas as pd
+import matplotlib.pyplot as plt
+
+ventes = pd.read_csv("ventes.csv", sep=";", parse_dates=["date"])
+def pertes(kiosque, debut="2026-03-02", fin="2026-12-20"):
+    v = ventes[(ventes["kiosque"] == kiosque) & ventes["date"].between(debut, fin)]
+    s = v.set_index("date")[["vendus", "invendus"]].resample("W").sum()
+    return 100 * s["invendus"] / s.sum(axis=1)
+
+def limites(calme):
+    centre, saut = calme.mean(), calme.diff().abs().mean()
+    return centre, centre - 2.66 * saut, centre + 2.66 * saut
+
+fig, axes = plt.subplots(1, 2, figsize=(7.6, 3.1), sharex=True)
+for ax, k in zip(axes, ["Belval", "Ettelbruck"]):
+    s = pertes(k)
+    centre, bas, haut = limites(s.iloc[:13])
+    dehors = (s < bas) | (s > haut)
+    ax.axhspan(bas, haut, color="#e3f1fa", linewidth=0)
+    ax.axhline(centre, color="#8a8f98", linewidth=1)
+    ax.plot(s.index, s, color="#0b6fae", linewidth=1.3)
+    ax.scatter(s.index[dehors], s[dehors], color="#e8141c", s=16, zorder=3)
+    ax.set_xticks(pd.to_datetime(["2026-04-01", "2026-08-01", "2026-12-01"]), ["avr.", "août", "déc."])
+    ax.set_title(f"{k} : {'que du bruit' if not dehors.any() else 'un signal en juin'}", loc="left", fontsize=11)
+    print(f"{k} : centre {centre:.1f}, limites {bas:.1f} et {haut:.1f}, dehors : {dehors.sum()}")
+axes[0].set_ylim(10, 19)
+axes[1].set_ylim(0, 12)
+axes[0].set_ylabel("part jetée, en %")
+fig.tight_layout()
+plt.show()
+\`\`\`
+
+\`\`\`resultat
+Belval : centre 14.5, limites 12.9 et 16.2, dehors : 0
+Ettelbruck : centre 8.8, limites 7.7 et 9.9, dehors : 29
+\`\`\`
+
+\`\`\`figure
+ia8/bruit_et_signal
+Part jetée par semaine, en 2026. La bande vient des treize premières semaines. Rouge : hors des limites.
+\`\`\`
+
+À Belval, les quatre lundis d’Odon sont tous dans la bande. Il ne s’est **rien** passé. À Ettelbruck, la chute de juin est un signal éclatant. On ne commente pas Belval. On enquête à Ettelbruck.
+
+!retenir Dans les limites, on ne félicite pas, on ne gronde pas, on ne cherche pas de cause. Hors des limites, on cherche tout de suite, même si la nouvelle est bonne.
+
+## Les signaux plus discrets
+
+Un point dehors est le signe le plus clair. Il y en a deux autres, plus lents. **Huit points de suite** du même côté du centre : quelque chose a glissé. **Trois points sur quatre** très près d’une limite : quelque chose se prépare. Inutile d’en ajouter dix autres. Plus on a de règles, plus on trouve de faux signaux.
+
+## Améliorer un système qui ne bouge pas
+
+Belval est stable à 14,5 %. Stable ne veut pas dire bien. Pour descendre à 8 %, crier plus fort ne sert à rien : il faut changer **la façon de faire**. Cuire en deux fois, par exemple. Puis on regarde si la courbe sort de la bande par le bas. Si oui, on recalcule de nouvelles limites, et l’on fête cela.
+
+= Bruit : Variations normales d’un chiffre quand rien n’a changé.
+= Signal : Variation trop grande ou trop régulière pour être due au hasard.
+= Carte de contrôle : Courbe avec un centre et deux limites, qui sépare le bruit du signal.
+
+? Le chiffre de la semaine est mauvais, mais à l’intérieur des limites. Que fait le responsable ?
++ Rien de particulier : il ne cherche pas de cause à cette semaine-là
+~ Il convoque l’équipe
+~ Il change la méthode
+~ Il cache le chiffre
+> Une semaine dans la bande ressemble aux autres. Chercher sa cause, c’est interroger le hasard.
+
+?! Nombre d’appels par semaine : 52, 48, 55, 50, 47, 53, 49, 54, puis 66. Calculez le centre et les limites sur les huit premières, et dites si 66 est un signal.
+> \`\`\`python
+> appels = [52, 48, 55, 50, 47, 53, 49, 54]
+> centre = sum(appels) / len(appels)
+> saut = sum(abs(a - b) for a, b in zip(appels, appels[1:])) / (len(appels) - 1)
+> print(f"centre {centre:.1f}, saut moyen {saut:.1f}")
+> print(f"limites : {centre - 2.66 * saut:.1f} et {centre + 2.66 * saut:.1f}")
+> \`\`\`
+> \`\`\`resultat
+> centre 51.0, saut moyen 4.9
+> limites : 38.1 et 63.9
+> \`\`\`
+> 66 dépasse la limite haute : c’est un **signal**. On cherche ce que ces appels ont en commun : un même sujet, un même produit, un même jour. En revanche, 60 appels n’auraient rien voulu dire, même si c’était le record. Les semaines sautent beaucoup d’habitude, et la bande en tient compte. C’est tout l’intérêt du calcul : sans lui, on aurait peut-être crié à 58.
+
+!scene Le lundi suivant, Belval est à 14,5 %. Odon ouvre la bouche. Il regarde la bande bleue. Il la referme. Le responsable de Belval attend, les épaules hautes. « Rien à signaler », dit Odon. Les épaules descendent. À midi, le responsable propose de lui-même de cuire en deux fois.
+
+!retenir Un chiffre bouge toujours. Des limites, calculées sur une période calme, séparent le bruit du signal. On n’explique pas le bruit, on enquête sur le signal, et l’on améliore un système stable en changeant la façon de faire.
+
+# Pourquoi ça bouge ? | 5
+
+Novembre. Luxembourg a perdu mille clients. Ambroise accuse la concurrence. Odon, le prix. Mme Zens, le nouveau vendeur. Sylvestre, le terminal. Nanette écoute tout le monde, puis demande : « Et si nous étions des policiers, au lieu d’être des témoins ? »
+
+## Une enquête en six temps
+
+%flux L’enquête : Est-ce vrai ? > Où et quand ? > Qui n’est pas touché ? > Quelles pistes ? > Quelle preuve ? > Que fait-on ?
+
+1. **Est-ce vrai ?** Avant tout, vérifier les données. Un tiers des mystères sont des erreurs de fichier.
+2. **Où, quand, qui ?** On découpe jusqu’à trouver l’endroit précis.
+3. **Qui n’est pas touché ?** La question la plus puissante, et la plus oubliée.
+4. **Des pistes**, toutes notées, même celles que l’on n’aime pas.
+5. **Pour chaque piste, une preuve** qu’elle prédit et que l’on peut vérifier.
+6. **Agir**, puis regarder si le chiffre réagit.
+
+## Les suspects défilent
+
+Chaque piste prédit quelque chose. Si la **concurrence** est coupable, seuls certains kiosques souffrent, dès son ouverture. Si c’est le **prix**, tous souffrent, depuis avril. Si c’est le **terminal**, un seul souffre, quelque temps après le 1er septembre, et surtout aux heures de queue.
+
+\`\`\`python
+import pandas as pd
+
+caisse = pd.read_csv("caisse.csv", sep=";", parse_dates=["date"])
+def jour_moyen(annee, mois, jours):
+    c = caisse[(caisse["date"].dt.year == annee) & (caisse["date"].dt.month == mois)]
+    c = c[c["date"].dt.dayofweek.isin(jours)]
+    return c.groupby("kiosque")["clients"].median()          # la médiane ignore les jours fériés
+
+lignes = {}
+for mois, nom in ((5, "mai"), (9, "sept."), (11, "nov.")):
+    for jours, quand in ((range(5), "semaine"), ([5], "samedi")):
+        lignes[f"{nom} {quand}"] = 100 * (jour_moyen(2026, mois, jours) / jour_moyen(2025, mois, jours) - 1)
+t = pd.DataFrame(lignes).loc[["Luxembourg", "Esch", "Bettembourg"]]
+print(t.round(0).astype(int).T.to_string())
+\`\`\`
+
+\`\`\`resultat
+kiosque        Luxembourg  Esch  Bettembourg
+mai semaine             6     7            7
+mai samedi              2    -5            4
+sept. semaine           3     6            9
+sept. samedi            0     5            7
+nov. semaine           -9     6            9
+nov. samedi            -9    15            8
+\`\`\`
+
+C’est la variation du nombre de clients par jour, sur un an, en pour cent. Lisons les lignes « semaine ». En mai, un mois après la hausse des prix, les trois kiosques **grandissent**. Le prix a un alibi. En novembre, Esch et Bettembourg grandissent toujours. Luxembourg recule. La cause est donc locale, et elle est née entre les deux. Il reste deux suspects : le terminal et la concurrence.
+
+Et le samedi, où il n’y a pas de queue ? Hyacinthe s’attendait à un samedi intact. Regardez la dernière ligne : le samedi souffre autant. Sa prédiction est **fausse**. Elle l’écrit dans son cahier, au lieu de l’oublier.
+
+Elle cherche alors ce qui pourrait l’expliquer. Les Bagels de la Gare sont là depuis trois ans, et rien n’a changé chez eux en septembre. En revanche, les cartes de fidélité parlent : sur trente clients disparus du samedi, vingt-six venaient aussi en semaine. Ce sont les mêmes personnes. Celui qui change d’habitude le mardi la garde le samedi. Le terminal reste le suspect principal, et l’on a appris quelque chose : un client perdu l’est pour toute la semaine.
+
+!retenir Cherchez ceux qui **ne sont pas** touchés. Une bonne explication doit expliquer aussi pourquoi les autres vont bien.
+
+## Les cinq pourquoi
+
+Une fois la cause trouvée, on creuse. Les clients partent. Pourquoi ? L’attente a doublé. Pourquoi ? Le paiement prend neuf secondes de plus. Pourquoi ? Le terminal est ancien. Pourquoi ? La banque l’a échangé en août, et personne ne l’a essayé avant. Pourquoi ? Il n’existe pas de liste d’essais pour le matériel neuf.
+
+La première réponse donne une réparation. La dernière donne un **changement** : une liste d’essais, qui évitera dix autres pannes. Si vous arrivez à « parce que Sylvestre est distrait », vous vous êtes arrêté trop tôt.
+
+## Écrire l’enquête
+
+Une page suffit : la question, les faits, les pistes écartées et pourquoi, la cause probable, le degré de certitude, l’action, la date où l’on vérifiera. Le degré de certitude s’écrit avec des mots : « presque sûr », « probable », « possible ».
+
+!attention Attention à l’explication trop rapide. Le cerveau adore les histoires. En trois secondes, il en fabrique une, et ne cherche plus. Obligez-vous à écrire **au moins trois pistes** avant d’en vérifier une seule.
+
+= Hypothèse : Explication possible que l’on peut vérifier par une observation.
+= Cause profonde : Raison qui, une fois corrigée, empêche le problème de revenir.
+
+? Les ventes baissent dans un magasin sur dix. Quelle est la première question de l’enquêteur ?
++ Les données de ce magasin sont-elles justes et complètes ?
+~ Qui est le responsable ?
+~ Faut-il fermer ?
+~ Quelle couleur pour le graphique ?
+> On vérifie le fait avant de chercher la cause.
+
+?! Une école constate que les absences du vendredi ont doublé depuis octobre, seulement en classe de troisième. Trouvez trois pistes, et pour chacune ce qu’elle prédit.
+> **Piste 1 : l’emploi du temps.** En octobre, le cours du vendredi après-midi a été déplacé. Prédiction : les absences se concentrent l’après-midi, et pas le matin. **Piste 2 : le bus.** Un horaire a changé. Prédiction : seuls les élèves de certaines communes sont touchés, dans toutes les classes ; or seules les troisièmes le sont, donc la piste est faible. **Piste 3 : la saisie.** Un nouveau surveillant compte les retards comme des absences. Prédiction : le nombre de retards a baissé d’autant.
+> Je commence par la troisième, la moins chère à vérifier : deux minutes. Et je remarque que « les paresseux » n’est pas une piste. Elle ne prédit rien que l’on puisse contrôler, et ne dit pas pourquoi octobre.
+
+!scene Sylvestre sort innocenté, avec les félicitations du jury. « Je l’avais dit dès le début », soupire-t-il. « Oui, dit Nanette. Mais Ambroise aussi avait dit quelque chose dès le début. » Ambroise étudie le plafond avec attention. La prochaine fois, il apportera des preuves. Et des bretzels.
+
+!retenir Une enquête vérifie le fait, le localise, cherche les non-touchés, note plusieurs pistes et teste ce que chacune prédit. On creuse jusqu’à une cause que l’on peut changer, jamais jusqu’à une personne à gronder.
+
+# Ensemble ne veut pas dire à cause | 5
+
+Mme Zens a remarqué que les kiosques qui ont une plante verte vendent plus. Elle propose d’acheter des plantes. Hyacinthe regarde la liste. Les kiosques qui ont une plante sont les grands. Ils ont de la place pour une plante. « Donc, on n’achète pas de plantes ? » « Si, dit Hyacinthe. Mais parce que c’est joli. »
+
+## Quatre façons d’aller ensemble
+
+| Situation | Exemple |
+| A cause B | La file fait partir les clients |
+| B cause A | On met plus de vendeurs là où l’on vend plus |
+| C cause les deux | L’été fait monter les glaces et les coups de soleil |
+| Le hasard | La tortue et la cannelle |
+
+Un graphique ne sait pas distinguer ces quatre cas. Même avec un très beau nuage. Pour savoir, il faut **essayer**.
+
+## L’essai comparé
+
+On veut savoir si un présentoir près de la caisse fait vendre plus de cannelle. On ne le pose pas partout. On tire au sort : certains jours avec, certains jours sans. Le **tirage au sort** est toute la magie. Il répartit au hasard la pluie, les lundis et la bonne humeur, entre les deux groupes.
+
+\`\`\`python
+import random
+
+avec = [44, 39, 51, 47, 42, 49, 40, 53, 46, 48, 43, 50]
+sans = [41, 38, 45, 36, 43, 40, 47, 37, 42, 44, 39, 40]
+moyenne = lambda x: sum(x) / len(x)
+ecart = moyenne(avec) - moyenne(sans)
+print(f"avec : {moyenne(avec):.1f}   sans : {moyenne(sans):.1f}   écart : {ecart:.1f}")
+
+random.seed(5)
+tous, plus_grand = avec + sans, 0
+for _ in range(5000):
+    random.shuffle(tous)
+    if moyenne(tous[:12]) - moyenne(tous[12:]) >= ecart:
+        plus_grand += 1
+print(f"le hasard seul fait aussi bien {plus_grand} fois sur 5000, soit {100 * plus_grand / 5000:.1f} %")
+\`\`\`
+
+\`\`\`resultat
+avec : 46.0   sans : 41.0   écart : 5.0
+le hasard seul fait aussi bien 19 fois sur 5000, soit 0.4 %
+\`\`\`
+
+L’idée est très simple. On mélange les étiquettes « avec » et « sans » cinq mille fois. Si le présentoir ne servait à rien, l’écart observé arriverait souvent dans ces mélanges. Il n’arrive presque jamais. Le présentoir a donc probablement un effet. Ce pourcentage porte un nom savant : la **valeur p**.
+
+!attention Une valeur p de 1 % ne dit pas « 99 % de chances que cela marche ». Elle dit : « si cela ne marchait pas, un tel résultat serait rare ». Et si l’on essaie vingt présentoirs, l’un d’eux paraîtra marcher, par pur hasard.
+
+## Les règles d’un bon essai
+
+1. **Une seule chose change.** Pas le présentoir et le prix.
+2. **On tire au sort**, on ne choisit pas « les jours calmes ».
+3. **On fixe la durée avant**, et l’on ne s’arrête pas dès que le résultat plaît.
+4. **On choisit la mesure avant.** Une seule, avec un contrepoids.
+5. **On demande si c’est utile.** Cinq bretzels de plus par jour : le présentoir coûte-t-il moins ?
+
+La cinquième règle sépare un effet **réel** d’un effet **intéressant**. Avec beaucoup de données, un effet minuscule devient certain. Il reste minuscule.
+
+## Quand on ne peut pas essayer
+
+On ne tire pas au sort qui aura un accident. On ne monte pas les prix d’un kiosque sur deux sans raison. On cherche alors une **comparaison naturelle** : Luxembourg a reçu le nouveau terminal, Esch non. On compare l’évolution de l’un avec celle de l’autre, avant et après. C’est ce que l’on a fait au chapitre précédent. C’est moins solide qu’un tirage au sort, et bien plus qu’une impression.
+
+= Essai comparé : Expérience où l’on compare deux versions attribuées au hasard, appelée aussi test A/B.
+= Valeur p : Probabilité d’observer un écart au moins aussi grand si, en réalité, il n’y avait aucun effet.
+= Variable cachée : Cause commune, non montrée, qui fait bouger deux mesures ensemble.
+
+? Pourquoi tirer au sort les jours avec et sans présentoir ?
++ Pour que les autres causes se répartissent également entre les deux groupes
+~ Pour aller plus vite
+~ Parce que la loi l’impose
+~ Pour obtenir le résultat voulu
+> Sans tirage au sort, on placerait sans le vouloir le présentoir les bons jours.
+
+?! Un site essaie un bouton rouge et un bouton bleu. Le lundi soir, le rouge gagne avec 12 achats contre 7. Le chef dit : « Parfait, on arrête, rouge partout. » Que répondez-vous ?
+> Avec dix-neuf achats, le hasard suffit. Un pile ou face lancé dix-neuf fois donne 12 contre 7, ou pire encore, d’un côté ou de l’autre, plus d’une fois sur trois. Il faut continuer.
+> Et surtout, **on n’arrête pas quand cela arrange**. Si l’on regarde tous les soirs et que l’on s’arrête dès qu’un bouton mène, on trouvera presque toujours un gagnant, même entre deux boutons identiques. On fixe donc la durée avant de commencer, par exemple deux semaines entières, pour avoir tous les jours, week-ends compris. Le chef aura son bouton. Il l’aura dans treize jours.
+
+!scene Les plantes arrivent quand même. Mme Zens les pose elle-même, une par kiosque. Ventes : aucun effet mesurable. Clients qui sourient : non mesuré. Vendeurs qui arrosent : tous. Dans le dossier, à la rubrique « Décision », elle écrit : « Garder. »
+
+!retenir Deux choses vont ensemble parce que l’une cause l’autre, parce qu’une troisième les cause, ou par hasard. Seul un essai avec tirage au sort tranche vraiment. On fixe la durée et la mesure avant, et l’on demande si l’effet est utile.
+
+# Prévoir, un peu | 5
+
+« Combien de bretzels, la première semaine de janvier ? » Ambroise ferme les yeux, hume l’air et dit : « Quatorze mille. » Le logiciel calcule trois minutes et dit : « 14 874. » Hyacinthe additionne trois nombres sur un coin de table et dit : « Entre 13 900 et 15 400. » On note tout. On verra bien.
+
+## Commencer par le plus bête
+
+Avant tout modèle savant, on essaie deux ou trois recettes naïves. Elles servent de **barre à franchir**. Un modèle compliqué qui ne fait pas mieux que « comme la semaine dernière » ne mérite pas son électricité.
+
+| Recette | Bonne quand… |
+| Comme la semaine dernière | Rien ne bouge |
+| La moyenne des quatre dernières, même jour | Il y a du bruit |
+| Comme l’an dernier, plus la croissance | Il y a des saisons |
+
+## Les départager sur le passé
+
+On fait semblant d’être dans le passé. On prévoit une semaine que l’on connaît, sans tricher, et l’on mesure l’erreur. On recommence plusieurs fois.
+
+\`\`\`python
+import pandas as pd
+
+ventes = pd.read_csv("ventes.csv", sep=";", parse_dates=["date"])
+anciens = ["Luxembourg", "Esch", "Bettembourg", "Ettelbruck"]
+s = ventes[ventes["kiosque"].isin(anciens)].set_index("date")["vendus"].resample("W").sum()
+
+def essayer(debut, fin):
+    erreurs = {"semaine dernière": [], "moyenne de quatre": [], "an dernier + rythme": []}
+    for d in pd.date_range(debut, fin, freq="W"):
+        i = s.index.get_loc(d)
+        passe = s.iloc[:i]                                   # on ne voit que le passé
+        rythme = passe.iloc[-4:].sum() / passe.iloc[-56:-52].sum()
+        previsions = [passe.iloc[-1], passe.iloc[-4:].mean(), passe.iloc[-52] * rythme]
+        for nom, p in zip(erreurs, previsions):
+            erreurs[nom].append(100 * abs(p - s.iloc[i]) / s.iloc[i])
+    return pd.Series({n: sum(e) / len(e) for n, e in erreurs.items()}).round(1)
+
+t = pd.DataFrame({"automne": essayer("2026-10-04", "2026-11-29"),
+                  "été": essayer("2026-07-05", "2026-09-13"),
+                  "Noël": essayer("2026-12-27", "2026-12-27")})
+print("erreur moyenne, en %")
+print(t.to_string())
+\`\`\`
+
+\`\`\`resultat
+erreur moyenne, en %
+                     automne   été  Noël
+semaine dernière         1.6   5.7  20.4
+moyenne de quatre        2.4  11.8  17.8
+an dernier + rythme      2.9   2.9   7.2
+\`\`\`
+
+L’automne va d’octobre à novembre, l’été de juillet à mi-septembre. Aucune recette ne gagne partout. En période calme, la plus bête l’emporte : comme la semaine dernière. Pendant l’été et à Noël, celle qui regarde **l’an dernier** écrase les autres, car elle connaît les vacances. Voilà comment on choisit : non pas la plus moderne, mais celle qui s’est le moins trompée dans la situation qui nous attend.
+
+!retenir On compare toujours une prévision à une recette naïve, sur un passé qu’elle n’a pas vu. Et l’on garde celle qui se trompe le moins au moment où l’on en a besoin.
+
+## Donner une fourchette
+
+Pour la semaine du 4 au 10 janvier 2027, on applique la recette de l’an dernier. L’écart se tire des erreurs passées, comme au chapitre du doute.
+
+\`\`\`python
+i = len(s)
+cible = s.iloc[i - 51]                       # semaine du 5 au 11 janvier 2026
+rythme = s.iloc[-4:].sum() / s.iloc[-56:-52].sum()
+prevu = cible * rythme
+marge = .05
+print(f"semaine finie le {s.index[i - 51]:%d/%m/%Y} : {cible}, rythme : {rythme:.3f}")
+print(f"prévision : {prevu:.0f}, entre {prevu * (1 - marge):.0f} et {prevu * (1 + marge):.0f}")
+\`\`\`
+
+\`\`\`resultat
+semaine finie le 11/01/2026 : 12443, rythme : 0.971
+prévision : 12084, entre 11480 et 12688
+\`\`\`
+
+Ce total concerne les quatre kiosques anciens. L’histoire de Belval et de Wasserbillig est trop courte pour cette recette. On leur donne la moyenne de leurs quatre dernières semaines ordinaires : 1 550 et 1 006. Le total monte à 14 640, avec une fourchette de 13 900 à 15 400. Voilà d’où viennent les trois nombres de Hyacinthe. Une prévision honnête **dit** ce genre de bricolage.
+
+## Ce que la recette ignore
+
+Une prévision prolonge le passé. Elle ne sait pas que le nouveau terminal arrive jeudi, que la gare ferme deux jours, que le Bretzelsonndeg tombe le 7 mars en 2027 au lieu du 15. Ces choses-là, **les gens** les savent. On demande donc à l’équipe : « Qu’est-ce qui sera différent ? » On corrige à la main, et l’on note la correction, pour savoir plus tard si elle était bonne.
+
+| La machine sait | L’équipe sait |
+| Le rythme de la semaine | Le match de samedi |
+| La saison | Les travaux annoncés |
+| La croissance lente | Le nouveau concurrent |
+
+= Prévision naïve : Prévision très simple qui sert de point de comparaison.
+= Essai sur le passé : Vérification d’une recette de prévision sur des périodes connues, sans utiliser la suite.
+
+? Un modèle savant se trompe de 6 %, la recette « comme l’an dernier » de 5 %. Que faire ?
++ Garder la recette simple, et chercher pourquoi le modèle fait moins bien
+~ Garder le modèle, il est plus moderne
+~ Faire la moyenne des deux noms
+~ Ne plus rien prévoir
+> La complexité doit se payer en précision. Ici, elle coûte et n’apporte rien.
+
+?! Une bibliothèque veut prévoir ses visiteurs du mois de septembre. Elle dispose de cinq ans de données et vient d’agrandir la salle de lecture. Quelle recette, quel essai, et que demandez-vous à l’équipe ?
+> **Recette** : septembre de l’an dernier, multiplié par le rythme des mois récents, soit juin à août de cette année divisés par juin à août de l’an dernier. **Essai** : je fais semblant d’être en août 2024, puis en août 2025, et je mesure l’erreur sur les deux mois de septembre connus.
+> **À l’équipe** : la date de la rentrée, le nombre d’élèves annoncé, l’effet attendu de la salle, qui n’existe dans aucune donnée passée. Je donne donc deux nombres : la prévision « comme avant », et une hypothèse « avec la salle », clairement marquée comme une **idée** et non comme un calcul. En octobre, on compare, et l’effet de la salle devient enfin une donnée.
+
+!scene Sur le tableau, trois paris sont inscrits à la craie. Ambroise : 14 000. Le logiciel : 14 874. Hyacinthe : une fourchette. « Tu ne risques rien », proteste Ambroise. « Si, dit-elle. Si je sors de la fourchette, je paie le goûter. » Il réfléchit. « Et si tu l’élargis ? » « Alors tu ne sauras plus combien de farine commander. » Il hoche la tête. C’est honnête, une fourchette.
+
+!retenir On commence par une recette naïve, on l’essaie sur le passé, on garde celle qui se trompe le moins. On donne une fourchette, on demande à l’équipe ce qui va changer, et l’on compare après coup.
+
+# Et si… | 5
+
+Faut-il ouvrir une deuxième caisse à Luxembourg ? Sylvestre dit oui. Odon dit que cela coûte. Nanette a horreur de décider dans le brouillard. « Dites-moi seulement une chose, demande-t-elle. Combien de clients doivent revenir pour que cela en vaille la peine ? » Hyacinthe pose son crayon. C’est la meilleure question de l’année.
+
+## Le point où l’on ne perd rien
+
+On n’a pas besoin de connaître l’avenir pour décider. On cherche d’abord le **seuil** : à partir de quel résultat gagne-t-on ?
+
+\`\`\`feuille
+| Deuxième caisse, par mois | Valeur |
+| Clients perdus | 1029 |
+| Marge par client | 2,70 |
+| Heures par jour | 2 |
+| Jours ouvrés | 21 |
+| Coût d'une heure | 23 |
+| Terminal | 45 |
+| Coût total | =B4*B5*B6+B7 {€} |
+| Clients à faire revenir | =B8/B3 |
+| Soit une part de | =B9/B2 {%} |
+\`\`\`
+
+Environ 375 clients sur 1 029 perdus : un peu plus d’un sur trois. La question devient concrète : « Croyez-vous qu’un client sur trois reviendra si l’attente repasse sous trois minutes ? » Tout le monde a un avis utile là-dessus. Personne n’en avait sur « est-ce rentable ? ».
+
+## Trois avenirs, pas un
+
+| Scénario | Clients qui reviennent | Résultat par mois |
+| Prudent | 20 % | − 455 € |
+| Central | 50 % | + 378 € |
+| Heureux | 80 % | + 1 212 € |
+
+On ne choisit pas des scénarios « un peu mieux, un peu moins bien ». On choisit des histoires **possibles**. Le prudent raconte : « Les clients ont pris l’habitude des Bagels de la Gare. » On doit pouvoir vivre avec lui. Ici, on perd 455 € pendant un mois ou deux, puis on arrête. C’est supportable, donc on essaie.
+
+!retenir Une décision est bonne si l’on peut supporter le mauvais scénario, et non si le bon fait rêver.
+
+## Qu’est-ce qui compte vraiment ?
+
+On fait bouger chaque hypothèse, l’une après l’autre, entre une valeur basse et une valeur haute. Celle qui remue le plus le résultat mérite notre attention. Les autres peuvent rester approximatives.
+
+\`\`\`python
+import matplotlib.pyplot as plt
+
+def resultat(perdus=1029, reviennent=.5, marge=2.70, heures=2, salaire=23, jours=21, terminal=45):
+    return perdus * reviennent * marge - heures * salaire * jours - terminal
+
+bornes = {"clients qui reviennent": ("reviennent", .2, .8), "marge par client": ("marge", 2.4, 3.0),
+          "heures par jour": ("heures", 1.5, 3), "coût d'une heure": ("salaire", 21, 25), "terminal": ("terminal", 30, 60)}
+effets = {n: (resultat(**{p: a}), resultat(**{p: b})) for n, (p, a, b) in bornes.items()}
+effets = dict(sorted(effets.items(), key=lambda e: abs(e[1][1] - e[1][0])))
+centre = resultat()
+fig, ax = plt.subplots(figsize=(6.8, 3))
+for i, (nom, (a, b)) in enumerate(effets.items()):
+    ax.barh(i, max(a, b) - min(a, b), left=min(a, b), color="#e8141c" if i == len(effets) - 1 else "#9ccbe8", height=.6)
+ax.axvline(0, color="black", linewidth=1)
+ax.axvline(centre, color="#8a8f98", linestyle="--", linewidth=1)
+ax.set_yticks(range(len(effets)), effets)
+ax.spines["left"].set_visible(False)
+ax.tick_params(axis="y", length=0)
+ax.set_xlim(-600, 1300)
+ax.set_xlabel("résultat par mois, en euros")
+ax.set_title("Tout dépend du nombre de clients qui reviennent", loc="left")
+plt.show()
+print(f"scénario central : {centre:.0f} € par mois")
+\`\`\`
+
+\`\`\`resultat
+scénario central : 378 € par mois
+\`\`\`
+
+\`\`\`figure
+ia8/tornade
+Chaque barre montre le résultat quand une seule hypothèse bouge. À gauche du trait noir, on perd de l'argent.
+\`\`\`
+
+Ce dessin s’appelle une **tornade**. Il dit où chercher. Inutile de négocier le terminal pendant trois semaines. Ce qu’il faut savoir, c’est si les clients reviendront. Et cela, on peut l’**essayer** : deux semaines, avec une deuxième caisse louée.
+
+## Décider, et prévoir de changer d’avis
+
+Une bonne décision écrite tient en cinq lignes.
+
+| Ligne | Exemple |
+| Décision | Ouvrir la caisse 2, de 7 h à 9 h, jusqu’au 31 mars |
+| Pourquoi | Rentable si 36 % des clients perdus reviennent |
+| Ce que l’on regardera | Clients par jour, attente |
+| Quand | Le 1er lundi de chaque mois |
+| On arrête si | Moins d’un client sur trois est revenu fin mars |
+
+La dernière ligne s’écrit **avant**, à froid. Après trois mois d’efforts, personne n’a envie de dire que cela ne marche pas.
+
+= Seuil de rentabilité : Niveau à partir duquel un projet rapporte plus qu’il ne coûte.
+= Scénario : Avenir possible, décrit par un ensemble cohérent d’hypothèses.
+= Analyse de sensibilité : Étude de ce que devient un résultat quand on change une hypothèse à la fois.
+
+? Une hypothèse passe du simple au double sans presque changer le résultat. Que faire ?
++ Garder une valeur approximative et s’occuper des autres
+~ L’étudier pendant un mois
+~ La supprimer du calcul
+~ Changer de projet
+> L’effort de précision va là où le résultat est sensible.
+
+?! Un club de théâtre hésite à louer une grande salle : 1 200 € au lieu de 300 €. Billet à 12 €, petite salle de 80 places, grande de 250. D’habitude, 80 spectateurs, complet. Trouvez le seuil, deux scénarios, et la ligne « on arrête si ».
+> Petite salle, complète : 80 × 12 − 300 = 660 €. Pour faire aussi bien dans la grande, il faut (660 + 1 200) / 12 = **155 spectateurs**, soit presque deux fois plus qu’aujourd’hui.
+> Scénario prudent : 100 personnes, soit 1 200 − 1 200 = 0 €, et une salle plus qu’à moitié vide, ce qui est triste pour les acteurs. Scénario heureux : 200 personnes, 1 200 €. L’information qui manque : combien de gens a-t-on **refusés** les dernières fois ? Sans liste d’attente, on ne sait rien. Première décision, gratuite : tenir cette liste. « On loue la grande salle si 80 personnes ont été refusées. On revient à la petite si l’on vend moins de 120 billets une semaine avant. »
+
+!scene L’essai commence le lundi. Deuxième caisse, Fatima, sept heures. À huit heures vingt, un homme s’arrête devant le kiosque. Il a un sac des Bagels de la Gare à la main. Il hésite. Il regarde la file : trois personnes. Il s’avance. Sylvestre ne dit rien. Il trace un petit trait sur son carnet. Un.
+
+!retenir On cherche d’abord le seuil, puis trois avenirs possibles, puis l’hypothèse qui compte le plus. On essaie en petit ce que l’on ne sait pas. Et l’on écrit, avant de commencer, à quel moment on arrêtera.
+
+# La réunion de vingt minutes | 5
+
+La réunion du lundi commence à neuf heures. À neuf heures quarante, on parle encore du parking. À dix heures dix, quelqu’un ouvre enfin l’écran. À dix heures quinze, tout le monde doit partir. On a regardé les chiffres pendant cinq minutes, debout, la main sur la porte. « Même heure la semaine prochaine ? »
+
+## L’écran d’abord
+
+Une réunion de pilotage n’est pas une réunion d’information. On n’y **découvre** pas les chiffres : chacun les a reçus à sept heures. On y décide.
+
+| Minute | On fait | On ne fait pas |
+| 0 à 2 | Relire les décisions de la semaine passée | Lire les diapositives à voix haute |
+| 2 à 7 | Parcourir les cartes, s’arrêter seulement aux signaux | Commenter le bruit |
+| 7 à 15 | Une question, une seule, à fond | Faire le tour de table |
+| 15 à 18 | Décider : qui, quoi, pour quand | « Il faudrait que… » |
+| 18 à 20 | Écrire et lire les décisions à voix haute | Ajouter un sujet |
+
+Vingt minutes tiennent si une personne garde l’heure. Chez Nanette, c’est Ambroise, avec le minuteur du four. Quand il sonne, on s’arrête. Personne n’a jamais osé discuter avec un minuteur de four.
+
+## Le journal des décisions
+
+La seule trace utile d’une réunion est la liste de ce qui a été **décidé**. Quatre colonnes suffisent.
+
+| Date | Décision | Qui | Résultat attendu, et quand |
+| 30/11 | Essayer deux cuissons à Belval | Ambroise | Pertes sous 12 % avant fin janvier |
+| 7/12 | Demander un nouveau terminal | Sylvestre | Attente sous 3 min avant fin janvier |
+| 14/12 | Supprimer la prime « zéro invendu » | Nanette | Ruptures sous 10 % des jours en février |
+| 21/12 | Ne rien changer aux prix | Odon | Revoir en avril |
+
+La quatrième ligne compte autant que les autres. **Ne rien faire** est une décision, à condition de l’écrire.
+
+!retenir Chaque réunion commence par la liste de la précédente. Une décision sans nom, sans date et sans résultat attendu n’est qu’une phrase.
+
+## Trois rôles
+
+1. **Celui qui décide.** Un seul.
+2. **Celui qui montre.** Il ouvre l’écran, il répond sur les chiffres, il dit quand il ne sait pas.
+3. **Celui qui garde** l’heure et le journal.
+
+Et une règle pour tous : on parle du chiffre avant de parler des personnes. « Les pertes de Belval sont stables à 14,5 % » ouvre une conversation. « Belval ne fait pas attention » en ferme une.
+
+## Quand la réunion déraille
+
+| Signe | Phrase qui sauve |
+| « Mes chiffres disent autre chose » | « Notons l’écart. Hyacinthe et vous, mardi à dix heures. » |
+| Le sujet du parking | « Je l’écris pour jeudi. » |
+| Silence gêné | « Qu’est-ce qui vous étonne, sur cet écran ? » |
+| Cinq causes en une minute | « Laquelle peut-on vérifier d’ici lundi ? » |
+| Tout va bien | « Parfait. Fin de la réunion. » |
+
+La dernière est la plus difficile. On a réservé vingt minutes, alors on les remplit. Résistez.
+
+= Réunion de pilotage : Réunion courte et régulière où l’on décide à partir des indicateurs.
+= Journal des décisions : Liste datée de ce qui a été décidé, par qui, avec le résultat attendu.
+
+? Que faire si tous les indicateurs sont dans leurs limites ?
++ Relire les décisions passées, et finir plus tôt
+~ Chercher des causes au hasard
+~ Parler du parking
+~ Ajouter des indicateurs
+> Rien à signaler est une excellente nouvelle. Elle prend deux minutes.
+
+?! Une réunion mensuelle réunit quatorze personnes pendant deux heures, autour de soixante diapositives. Calculez ce qu’elle coûte par an, à 45 € de l’heure, puis proposez une autre organisation.
+> Quatorze personnes, deux heures, douze fois : 336 heures, soit **15 120 €** par an, sans compter la préparation des soixante diapositives. À deux jours de préparation par mois, ajoutez 24 jours.
+> Nouvelle organisation : un document de deux pages envoyé la veille, une réunion de trente minutes avec les **cinq** personnes qui décident, un seul sujet approfondi, choisi à l’avance. Les neuf autres reçoivent la liste des décisions. Coût : cinq personnes, une demi-heure, douze fois, soit 1 350 €. Et si l’un des neuf veut venir, la porte est ouverte. En général, il préfère la liste.
+
+!scene Le minuteur sonne. Vingt minutes. Trois décisions, trois noms. Odon n’en revient pas. « Que fait-on du reste de la matinée ? » Un silence étrange s’installe. Puis chacun retourne travailler. On appellera cela, plus tard, le miracle du lundi.
+
+!retenir Une réunion de pilotage dure vingt minutes : décisions passées, signaux, une question, une décision, une trace. Un seul décide, un montre, un garde l’heure. Et quand tout va bien, on part.
+
+# Raconter avec des chiffres | 5
+
+Hyacinthe présente son analyse à la banque. Elle est parfaite. Méthode, données, douze graphiques, conclusion. Le banquier regarde sa montre à la minute quatre. Sylvestre, qui l’accompagne, demande : « Je peux ? » Il commence : « Imaginez que vous avez faim, et un train à huit heures douze. » Le banquier pose sa montre.
+
+## Un début, une tension, une fin
+
+Une histoire n’est pas une décoration sur des chiffres. C’est leur **ordre**. Le cerveau retient une suite où quelque chose change et où quelqu’un veut quelque chose.
+
+%flux Quatre temps : La situation, connue de tous > Ce qui a changé > Ce que cela coûte > Ce que nous proposons
+
+| Temps | Pour la banque |
+| Situation | Chaque jour, 600 personnes achètent un bretzel dans la gare de Luxembourg |
+| Changement | Depuis le 1er septembre, payer prend neuf secondes de plus. La queue a doublé |
+| Coût | En novembre, mille clients de moins qu’un an plus tôt |
+| Proposition | Un terminal sans contact récent, avant le 15 janvier |
+
+Hyacinthe racontait **son travail**, dans l’ordre où elle l’avait fait. Sylvestre raconte **leur problème**, dans l’ordre où ils peuvent le comprendre. La méthode n’a pas disparu. Elle attend en annexe, pour celui qui la demande.
+
+## Commencer par la fin
+
+Devant une direction pressée, on inverse. On dit la conclusion d’abord : « Il nous faut un nouveau terminal avant le 15 janvier. Voici pourquoi, en trois raisons. » Si l’on est interrompu au bout d’une minute, l’essentiel est passé.
+
+| Public | Ordre |
+| Direction, client pressé | Réponse, raisons, détail |
+| Équipe qui doute | Situation, changement, preuve, proposition |
+| Grand public | Une personne, un problème, le chiffre, l’espoir |
+
+## Rendre un chiffre humain
+
+« Neuf secondes » ne fait peur à personne. Faites le calcul avec le public.
+
+\`\`\`python
+personnes = 100                   # clients entre 7 h 30 et 8 h 30
+secondes = 9
+print("temps perdu en une heure de pointe :", personnes * secondes // 60, "minutes")
+print("autrement dit :", round(personnes * secondes / 25), "clients que l'on ne peut pas servir")
+print("par mois de 21 jours :", 21 * round(personnes * secondes / 25))
+\`\`\`
+
+\`\`\`resultat
+temps perdu en une heure de pointe : 15 minutes
+autrement dit : 36 clients que l'on ne peut pas servir
+par mois de 21 jours : 756
+\`\`\`
+
+En comptant vingt-cinq secondes par client, neuf secondes perdues cent fois font trente-six clients de moins, chaque matin. Trente-six trains pris le ventre vide. Le chiffre a trouvé un visage. Et il est **vrai** : on montre le calcul.
+
+!attention Une histoire peut aussi tromper. Un seul client en colère, bien raconté, efface dix mille clients contents. Gardez l’ordre : le chiffre d’abord vérifié, puis l’exemple choisi parce qu’il est **typique**, et non parce qu’il est triste.
+
+## Le détail qui reste
+
+Un bon récit a un détail concret, un seul. « La queue touchait la fleuriste. » Personne ne se souviendra des 291 secondes. Tout le monde se souviendra de la fleuriste. Choisissez ce détail avec soin : il emportera votre message dans l’escalier.
+
+= Récit de données : Présentation où les chiffres suivent une situation, un changement, un enjeu et une proposition.
+= Exemple typique : Cas choisi parce qu’il ressemble à la plupart, et non parce qu’il frappe.
+
+? Vous avez une minute devant une directrice générale. Par quoi commencer ?
++ La décision que vous lui demandez
+~ La méthode de calcul
+~ L’historique du projet
+~ La liste des sources
+> Si elle n’entend qu’une phrase, ce doit être celle-là.
+
+?! Transformez ce paragraphe en récit de quatre phrases pour un conseil communal : « Le taux d’occupation moyen des places de la crèche est de 81 %, avec une dispersion importante, 97 % du lundi au jeudi et 17 % le vendredi. La liste d’attente comporte 34 enfants. »
+> « Trente-quatre familles attendent une place à la crèche. Pourtant, chaque vendredi, plus de quatre lits sur cinq restent vides. Du lundi au jeudi, tout est complet. Nous vous proposons d’ouvrir des contrats « vendredi seulement », et de demander aux trente-quatre familles, avant l’été, combien seraient intéressées. »
+> Vérification : 97 % sur quatre jours et 17 % sur un jour donnent bien (4 × 97 + 17) / 5 = 81 %. La moyenne de 81 % n’apparaît plus : elle cachait justement toute l’histoire. Et la proposition commence par une question, car on ne sait pas encore si une seule journée intéresse quelqu’un.
+
+!scene Le banquier a promis le terminal pour le 14 janvier. Sur le trajet du retour, Hyacinthe est silencieuse. « Mes douze graphiques… », finit-elle par dire. « Il a demandé à voir le troisième, répond Sylvestre. À la fin. Il voulait vérifier que je n’inventais pas. » Elle sourit. C’est à cela que servent les onze autres : à ne pas en avoir besoin.
+
+!retenir Situation, changement, coût, proposition : voilà un récit. Pour un public pressé, la conclusion d’abord. On rend le chiffre humain par un calcul visible et un détail concret, toujours typique et toujours vrai.
+
+# Une diapositive, une idée | 5
+
+Odon a tout mis sur une seule diapositive. « Comme cela, on gagne du temps. » Il y a trois graphiques, un tableau de quarante cases, onze puces et le logo. Du fond de la salle, Ambroise lève la main. « C’est un tapis ? » Odon se retourne et regarde l’écran. De loin, c’est assez ressemblant.
+
+## Le titre fait le travail
+
+Une diapositive porte **une** idée. Son titre est cette idée, en une phrase. Le reste de la page la prouve. Si le titre contient « et », il y a sans doute deux diapositives.
+
+| Avant | Après |
+| « Point pertes » | « Belval jette deux fois plus que la moyenne » |
+| « Analyse du terminal » | « Neuf secondes de trop font fuir mille clients par mois » |
+| « Prochaines étapes » | « Nous proposons d’essayer deux cuissons dès lundi » |
+
+## Le contenu d’une page
+
+1. Un titre, une phrase, deux lignes au plus.
+2. **Un** graphique, grand, avec ses mots écrits dessus.
+3. La source, en petit.
+4. Rien d’autre.
+
+Des lettres d’au moins **18 points**, 24 pour le texte principal. Essayez ceci : réduisez la diapositive à la taille d’un timbre. Lit-on encore le titre ? Comprend-on la forme du graphique ? Si oui, le fond de la salle suivra.
+
+## Montrer petit à petit
+
+Un graphique complet affiché d’un coup pousse les gens à lire au lieu d’écouter. Faites-le apparaître en trois temps : d’abord les axes, « voici les semaines, voici l’attente » ; puis la ligne grise, « voici les autres kiosques » ; enfin la ligne rouge, « et voici Luxembourg ». Vous guidez l’œil. Personne ne se perd.
+
+\`\`\`python
+import pandas as pd
+import matplotlib.pyplot as plt
+
+caisse = pd.read_csv("caisse.csv", sep=";", parse_dates=["date"])
+c = caisse[(caisse["date"] >= "2026-05-04") & (caisse["date"] <= "2026-12-18") & (caisse["date"].dt.dayofweek < 5)]
+s = c.pivot_table(index=c["date"].dt.to_period("W").dt.start_time, columns="kiosque", values="attente") / 60
+fig, axes = plt.subplots(1, 3, figsize=(8, 2.8), sharey=True, sharex=True)
+for etape, (ax, titre) in enumerate(zip(axes, ["1. Voici l'attente", "2. Cinq kiosques", "3. Et Luxembourg"])):
+    ax.set_ylim(0, 6)
+    ax.set_xlim(s.index[0], s.index[-1])
+    ax.set_xticks(pd.to_datetime(["2026-06-01", "2026-09-01", "2026-12-01"]), ["juin", "sept.", "déc."])
+    ax.set_title(titre, loc="left", fontsize=11)
+    if etape >= 1:
+        ax.plot(s.index, s.drop(columns="Luxembourg"), color="#c3c9d1", linewidth=1.2)
+    if etape == 2:
+        ax.plot(s.index, s["Luxembourg"], color="#e8141c", linewidth=2.4)
+axes[0].set_ylabel("minutes")
+fig.tight_layout()
+plt.show()
+\`\`\`
+
+\`\`\`figure
+ia8/trois_temps
+Trois diapositives, un seul graphique. À la troisième, plus personne ne cherche où regarder.
+\`\`\`
+
+## Un document n’est pas une présentation
+
+Une présentation se comprend **avec** vous. Un document se lit **sans** vous. Quand on envoie ses diapositives à un absent, il ne comprend rien. Quand on projette un document, tout le monde lit et personne n’écoute. Faites les deux : dix diapositives très simples, et deux pages écrites. Cela prend moins de temps qu’un seul objet qui rate les deux.
+
+!exemple Une entreprise célèbre de vente en ligne a longtemps interdit les diapositives dans ses réunions de direction. On y lit en silence un texte de six pages, puis l’on discute. Le silence des dix premières minutes surprend. La discussion, elle, va droit au but.
+
+## Accessible aussi
+
+Décrivez à voix haute ce que montre le graphique, pour celui qui le voit mal. « La ligne rouge saute de trois à cinq minutes début septembre, et n’est jamais redescendue. » Envoyez le fichier avant. Et ne dites pas « comme vous le voyez ici » en agitant un point lumineux : dites **où**, et **quoi**.
+
+= Dévoilement progressif : Affichage d’un graphique par étapes, pour guider l’attention.
+= Annexe : Pages de détail gardées à part, montrées seulement si on les demande.
+
+? Un titre de diapositive contient « et ». Que faire en général ?
++ Se demander s’il y a deux idées, donc deux diapositives
+~ Remplacer « et » par « & »
+~ Ajouter une troisième idée
+~ Réduire la police
+> Une page, une idée. Deux idées se gênent.
+
+?! Vous avez cinq minutes devant la banque. Écrivez les titres de quatre diapositives pour demander le terminal, puis lisez-les à la suite.
+> 1. « Six cents personnes achètent un bretzel dans la gare, chaque jour. » 2. « Depuis le 1er septembre, payer prend neuf secondes de plus. » 3. « Mille clients par mois ne viennent plus. » 4. « Un terminal récent avant le 15 janvier réglerait le problème. »
+> Lus à la suite, ils forment l’histoire entière, sans une seule image. C’est le meilleur test. Remarquez le conditionnel du dernier titre : « réglerait » est notre conviction, pas un résultat. En annexe, trois pages : le calcul des clients perdus, l’enquête sur les autres causes, le devis.
+
+!scene Odon recommence. Neuf diapositives, neuf phrases. La cinquième montre une seule barre rouge. Un silence se fait dans la salle, un vrai, celui où l’on comprend. Du fond, Ambroise lève la main. Odon se crispe. « Là, dit Ambroise, je vois. »
+
+!retenir Une diapositive porte une idée, dite dans son titre. Un grand graphique, des lettres lisibles, une source. On dévoile par étapes, on décrit à voix haute, et l’on ne confond pas la présentation avec le document.
+
+# Annoncer une mauvaise nouvelle | 5
+
+La prime « zéro invendu » était une idée de Nanette. Elle en était fière. Les chiffres sont là : des clients sans bretzel deux jours sur trois, des ventes en baisse. Il faut le lui dire. Tout le monde regarde Hyacinthe. Hyacinthe regarde Tendance. Tendance rentre la tête. Personne ne viendra l’aider.
+
+## Tôt, clair, complet
+
+Une mauvaise nouvelle vieillit mal. Plus on attend, plus on doit expliquer aussi **pourquoi l’on a attendu**. Trois règles.
+
+1. **Tôt.** Dès que l’on est raisonnablement sûr, et en disant ce qui reste incertain.
+2. **Clair.** Dans la première phrase, et non à la page douze.
+3. **Complet.** Avec l’ampleur, la cause probable, et une proposition.
+
+| Au lieu de… | Dites… |
+| « Il y a quelques points d’attention » | « La prime nous fait perdre des ventes » |
+| « Des ajustements seraient envisageables » | « Je propose de l’arrêter le 1er janvier » |
+| « On ne pouvait pas prévoir » | « Nous n’avons pas suivi les ruptures. C’est corrigé » |
+
+## Le poids des faits
+
+\`\`\`python
+import pandas as pd
+
+ventes = pd.read_csv("ventes.csv", sep=";", parse_dates=["date"])
+caisse = pd.read_csv("caisse.csv", sep=";", parse_dates=["date"])
+def bilan(kiosque, debut, fin):
+    v = ventes[(ventes["kiosque"] == kiosque) & ventes["date"].between(debut, fin)]
+    c = caisse[(caisse["kiosque"] == kiosque) & caisse["date"].between(debut, fin)]
+    return {"vendus": v["vendus"].sum(), "jetés": v["invendus"].sum(), "jours sans stock": 100 * c["rupture"].mean()}
+
+for k in ("Ettelbruck", "Bettembourg"):
+    a, b = bilan(k, "2025-09-01", "2025-11-30"), bilan(k, "2026-09-01", "2026-11-30")
+    print(f"{k}, automne 2026 contre automne 2025")
+    print(f"   vendus {100 * (b['vendus'] / a['vendus'] - 1):+.0f} %, jetés {b['jetés'] - a['jetés']:+}")
+    print(f"   jours sans stock : {a['jours sans stock']:.0f} %, puis {b['jours sans stock']:.0f} %")
+\`\`\`
+
+\`\`\`resultat
+Ettelbruck, automne 2026 contre automne 2025
+   vendus -10 %, jetés -1929
+   jours sans stock : 5 %, puis 62 %
+Bettembourg, automne 2026 contre automne 2025
+   vendus +5 %, jetés +24
+   jours sans stock : 13 %, puis 7 %
+\`\`\`
+
+On compare avec un kiosque voisin, qui n’a pas eu la prime. On évite ainsi l’objection : « C’est partout pareil. » On montre aussi ce qui a **réussi** : on jette beaucoup moins. La prime a fait exactement ce qu’on lui demandait. C’est la question qui était mal posée.
+
+## Séparer la personne et l’idée
+
+Nanette n’est pas la prime. On parle de la prime. « L’objectif était bon : jeter moins. Le moyen a un effet que nous n’avions pas vu. » Le « nous » est exact : Hyacinthe avait installé l’écran, et l’écran ne montrait pas les ruptures.
+
+\`\`\`dialogue
+titre Lundi, 9 h 02
++ Hyacinthe : La prime d'Ettelbruck nous coûte plus qu'elle ne rapporte. Je propose de l'arrêter.
+- Nanette : Mais ils ne jettent plus rien !
++ Hyacinthe : C'est vrai, et c'est la partie réussie. Mais deux jours sur trois, il n'y a plus de bretzels avant la fin.
+- Nanette : Depuis quand ?
++ Hyacinthe : Depuis juin. J'aurais dû le voir en juillet. L'écran ne montrait pas les ruptures.
+- Nanette : Et Evrard ?
++ Hyacinthe : Il a fait ce que l'on récompensait. Je propose une prime sur les deux : peu de pertes et peu de ruptures.
+- Nanette : Bon. Montrez-moi quand même le détail.
+\`\`\`
+
+Elle a dit la nouvelle en neuf secondes. Elle a reconnu sa part. Elle a protégé Evrard. Et elle avait une proposition dans la poche.
+
+!retenir La première phrase dit la nouvelle. La deuxième dit ce que l’on propose. L’explication vient après, et la recherche d’un coupable, jamais.
+
+## Quand c’est vous qui recevez
+
+Remerciez **celui qui apporte** la mauvaise nouvelle, même si elle vous fait mal. Si le premier messager se fait gronder, il n’y aura pas de deuxième. Les écrans resteront verts jusqu’au jour où le toit tombera. On appelle cela un tableau « pastèque » : vert dehors, rouge dedans.
+
+= Indicateur pastèque : Indicateur affiché en vert alors que la situation réelle est mauvaise.
+= Messager : Personne qui apporte une information désagréable, à protéger si l’on veut continuer à savoir.
+
+? Vous découvrez une erreur dans un rapport déjà envoyé. Que faire ?
++ Prévenir tout de suite, avec le bon chiffre et ce que cela change
+~ Attendre que quelqu’un la remarque
+~ La corriger en silence le mois suivant
+~ Accuser l’outil
+> La confiance survit à une erreur annoncée. Elle survit mal à une erreur découverte.
+
+?! Votre rapport annonçait 12 % d’économies d’énergie. Vous avez oublié un bâtiment : c’est 4 %. Le rapport a été cité dans le journal local. Écrivez le message à la direction, en cinq phrases.
+> « Notre rapport du 3 décembre contient une erreur : l’économie d’énergie est de 4 %, et non de 12 %. J’ai oublié le bâtiment des ateliers dans le calcul de 2026. L’économie reste réelle, mais les travaux seront remboursés en neuf ans environ, et non en trois. Je vous propose d’envoyer aujourd’hui une correction au journal, dont voici le texte. J’ai ajouté un contrôle qui vérifie désormais que tous les bâtiments sont présents. »
+> Une erreur, une cause, une conséquence, une action, une prévention. Pas d’excuses de trois paragraphes, et pas de « malheureusement ». Le plus dur est d’appuyer sur « envoyer ». Après, on dort mieux.
+
+!scene « Merci », dit Nanette. Elle le dit vite, en regardant ailleurs. Puis elle revient. « Non, vraiment. Merci. » Elle prend le journal des décisions et écrit elle-même la ligne. Derrière le four, une tête de tortue ressort prudemment. La voie est libre.
+
+!retenir On annonce tôt, dans la première phrase, avec l’ampleur et une proposition. On montre ce qui a réussi, on compare, on parle de l’idée et non de la personne. Et l’on remercie toujours le messager.
+
+# Quand le chiffre parle de personnes | 5
+
+Le vendeur d’un logiciel appelle. « Avec notre module, vous verrez les secondes par client de chaque vendeur, en direct ! » Odon trouve cela pratique. Mme Zens demande lentement : « Et le jour où Fatima aide une dame à compter ses pièces, votre module, il dit quoi ? » Il dit : « Lente. »
+
+## Un chiffre sur une personne change la personne
+
+Mesurer un four ne le vexe pas. Mesurer quelqu’un modifie son travail, son sommeil et ses relations. Il se met à soigner **le chiffre**. C’est la loi de Goodhart du module 1, avec un visage.
+
+| Question à se poser | Si la réponse est non |
+| A-t-on besoin de savoir **qui** ? | Regrouper |
+| La personne peut-elle agir sur ce chiffre ? | Ne pas le lui attribuer |
+| Le chiffre compare-t-il des situations égales ? | Ne pas comparer |
+| Le sait-elle, et peut-elle le voir ? | Ne pas le faire |
+| Accepterait-on d’être mesuré ainsi ? | Recommencer |
+
+Fatima travaille le matin, à l’heure de la queue. Son collègue, l’après-midi. Comparer leurs « secondes par client », c’est comparer deux heures de la journée.
+
+## Ce que dit la loi au Luxembourg
+
+!luxembourg Dès que des données concernent une personne, le règlement général sur la protection des données s’applique. S’il s’agit de **surveiller des salariés**, l’article L.261-1 du Code du travail ajoute des règles. Avant de commencer, l’employeur informe les personnes et leur délégation du personnel : le but, la façon de faire, la durée de conservation, et l’engagement de ne pas s’en servir pour autre chose.
+! La délégation, ou à défaut les salariés, peut demander un avis à la CNPD dans les quinze jours. La CNPD a un mois pour répondre, et la demande suspend le projet pendant ce temps. Dans certains cas, l’accord de la délégation est nécessaire. Le consentement d’un salarié, seul, ne suffit pas à rendre une surveillance légitime.
+
+Une décision qui touche fortement une personne ne peut pas être prise **par une machine seule**, sauf exceptions encadrées. Et le règlement européen sur l’intelligence artificielle classe parmi les systèmes à haut risque beaucoup d’outils qui évaluent ou trient des travailleurs. Avant de brancher le module du vendeur, on parle donc à un juriste et à la délégation. Pas après.
+
+## L’alternative utile
+
+La vraie question d’Odon était : « Peut-on servir plus vite ? » Elle n’a besoin d’aucun nom.
+
+| Au lieu de… | On mesure… |
+| Secondes par vendeur | Attente par kiosque et par quart d’heure |
+| Classement des vendeurs | Écart entre kiosques, puis visite sur place |
+| Erreurs de caisse par personne | Erreurs par type de paiement |
+| Absences individuelles sur un écran | Taux par trimestre, groupes d’au moins dix |
+
+On découvre alors que la lenteur vient du terminal. Avec les secondes par vendeur, on aurait grondé Fatima pendant trois mois.
+
+!retenir Avant de mesurer une personne, demandez si l’on peut mesurer le **travail** à la place. Presque toujours, c’est possible, plus juste, et plus utile.
+
+## Si l’on mesure tout de même
+
+Il existe de bonnes raisons : une formation, une prime choisie ensemble, la sécurité. Alors, on construit la règle **avec** les personnes, on la montre, on leur donne accès à leurs propres chiffres en premier, on prévoit une façon de contester, on efface après un délai fixé, et l’on vérifie au bout de six mois que cela n’a pas produit autre chose que prévu.
+
+= Finalité : But précis et annoncé pour lequel des données sur des personnes sont utilisées.
+= Proportionnalité : Principe selon lequel une mesure ne doit pas dépasser ce qui est nécessaire à son but.
+
+? Un employeur veut suivre la position de chaque livreur, en continu. Que fait-il d’abord ?
++ Définir le but, puis informer la délégation et les salariés avant tout démarrage
+~ Installer, puis prévenir
+~ Demander une signature à chacun et commencer
+~ Rien, le véhicule lui appartient
+> L’information préalable est obligatoire, et l’accord individuel ne suffit pas.
+
+?! Une directrice d’école veut un écran avec la moyenne des notes données par chaque professeur, « pour harmoniser ». Que risque-t-on ? Que proposez-vous ?
+> On risque trois choses. Les notes vont **se rapprocher** toutes seules, sans que les élèves apprennent mieux. Les professeurs des classes difficiles auront l’air sévères. Et personne ne parlera plus du vrai sujet : comment noter une même copie ?
+> Je propose un exercice **sans écran** : six copies anonymes, notées par tout le monde, puis comparées ensemble. On voit les écarts, sans noms, et l’on discute des critères. Si un suivi est nécessaire, on montre à chaque professeur, à lui seul, sa répartition à côté de celle de l’école. Le but, harmoniser, est atteint. Aucun classement n’est né.
+
+!scene Le vendeur rappelle. « Alors, pour le module ? » C’est Fatima qui a décroché. « Un instant, dit-elle, je compte des pièces avec une dame. » Elle pose le combiné sur le comptoir. Il attend quatre minutes et dix secondes. Personne n’a mesuré. Mais tout le monde s’en souvient.
+
+!retenir Mesurer une personne la change. On mesure le travail plutôt que les gens, on respecte le but annoncé et le droit luxembourgeois, on informe la délégation avant, et l’on ne laisse jamais une machine juger seule.
+
+# Répondre à un sujet, calmement | 5
+
+Hyacinthe passe un examen de certification samedi. La veille, elle relit tout, trois fois. Ambroise lui apporte un bretzel et une question : « Quand tu dois cuire six cents pièces, tu commences par la six centième ? » Non. « Alors ferme ce livre, et dis-moi par quoi tu commences demain. »
+
+## Ce que l’on vous demande
+
+Un sujet de visualisation et de pilotage ressemble à une vraie journée. On vous donne une entreprise, des données, un graphique douteux et un responsable qui se trompe un peu. On attend de vous quatre choses.
+
+| On attend | On n’attend pas |
+| Une question comprise | Une récitation de cours |
+| Un calcul juste et vérifié | Le calcul le plus savant |
+| Un dessin choisi et justifié | Dix dessins |
+| Une décision, avec sa limite | « Il faudrait plus de données » tout court |
+
+## Sept temps pour trois heures
+
+%flux Le plan : Lire > Chercher la décision > Explorer > Calculer > Dessiner > Conclure > Relire
+
+1. **Lire, 15 minutes.** Tout, y compris les questions, le stylo à la main. Soulignez qui parle, à qui, et ce qu’il doit décider.
+2. **Chercher la décision, 5 minutes.** Écrivez-la en haut du brouillon. Tout le reste doit la servir.
+3. **Explorer, 25 minutes.** Combien de lignes ? Quelles dates ? Quels trous ? Une vérification : un total que l’énoncé donne.
+4. **Calculer, 60 minutes.** Numérateur, dénominateur, périmètre. Une phrase après **chaque** nombre.
+5. **Dessiner, 35 minutes.** Au crayon d’abord, avec le titre écrit en premier.
+6. **Conclure, 25 minutes.** La réponse, les raisons, la limite, la proposition.
+7. **Relire, 15 minutes.** Les unités, les dates, les mots « grâce à » et « donc ».
+
+!retenir Une question commencée vaut des points, une question vide n’en vaut aucun. Gardez dix minutes pour écrire deux lignes honnêtes partout.
+
+## Une réponse bien construite
+
+Prenons une question courante : « Le responsable affirme que les ventes progressent. Qu’en pensez-vous ? » Voici un squelette qui marche presque toujours.
+
+| Phrase | Exemple |
+| Le fait | « Les ventes de novembre dépassent de 8 % celles d’octobre. » |
+| La vérification | « Mais octobre comptait une semaine de fermeture. Par jour ouvert, elles baissent de 2 %. » |
+| Le jugement | « L’affirmation est donc trompeuse. » |
+| Le dessin | « Je montrerais les ventes par jour ouvert, en courbe, sur deux ans. » |
+| La limite | « Deux mois ne suffisent pas pour parler de tendance. » |
+| La proposition | « Je suivrais ce chiffre par semaine, avec des limites. » |
+
+Six phrases. Un correcteur sait tout de suite ce que vous savez faire.
+
+## Les mots de l’énoncé
+
+| L’énoncé dit… | Il attend… |
+| « Critiquez » | Ce qui va, ce qui trompe, ce qui manque, une version corrigée |
+| « Proposez un indicateur » | Une fiche : nom, calcul, périmètre, seuil, propriétaire, contrepoids |
+| « Représentez » | Un dessin choisi, un titre avec un verbe, une phrase de justification |
+| « Interprétez » | Ce que cela veut dire **pour la personne**, et non la description du dessin |
+| « Recommandez » | Une décision, un coût, un risque, une date de vérification |
+
+« Interprétez » est le plus mal compris. « La courbe monte puis descend » ne vaut rien : le correcteur voit la courbe. « Le pic d’octobre vient des commandes scolaires : il ne reviendra pas avant un an » vaut tous les points.
+
+## Si le nombre semble faux
+
+Il vous arrivera de trouver 340 %. Ne barrez pas tout. Écrivez : « Ce résultat est impossible, car une part ne dépasse pas 100. L’erreur vient sans doute de la jointure. Faute de temps, je poursuis avec l’ordre de grandeur attendu, environ 34 %. » Un professionnel qui repère son erreur vaut mieux qu’un candidat qui ne la voit pas.
+
+= Barème : Répartition des points entre les questions d’un sujet.
+= Ordre de grandeur : Valeur approximative qui permet de juger si un résultat est possible.
+
+? L’énoncé dit : « Interprétez le graphique. » Que faut-il écrire ?
++ Ce que le résultat signifie pour la décision à prendre
+~ La couleur des courbes
+~ La liste de toutes les valeurs
+~ Le nom du logiciel
+> Décrire n’est pas interpréter. On dit la conséquence.
+
+?! Entraînez-vous : « Le taux de satisfaction passe de 88 % à 91 %. La direction veut verser une prime. » Rédigez les six phrases.
+> **Le fait** : le taux affiché gagne trois points. **La vérification** : je demande combien de réponses ; avec 120 réponses par mois, la marge est d’environ cinq à six points. **Le jugement** : la hausse n’est donc pas établie. **Le dessin** : une courbe des douze derniers mois, avec les limites calculées sur une période calme. **La limite** : le taux ne concerne que ceux qui répondent ; les mécontents partis ne répondent plus. **La proposition** : attendre trois mois avant de lier une prime à ce chiffre, et lui ajouter un contrepoids, par exemple le nombre de réclamations.
+
+!scene « Par la première fournée », répond enfin Hyacinthe. « Et la première fournée, c’est quoi, demain ? » « Lire. Puis chercher qui doit décider quoi. » Ambroise reprend le livre fermé et le pose sur l’étagère, entre la farine et le sel. « Voilà. Il est à sa place. Mange. »
+
+!retenir On lit tout, on cherche la décision, on vérifie un total, puis l’on calcule, dessine et conclut. Une réponse tient en six phrases : fait, vérification, jugement, dessin, limite, proposition. On écrit quelque chose partout.
+
+# Vingt erreurs que l’on ne fera plus | 5
+
+Ambroise garde un cahier de ses ratés depuis trente ans. « 4 mars : oublié la levure. 9 juin : sucre au lieu de sel, sur 200 pièces. » Il le relit chaque hiver. Hyacinthe ouvre le sien. Il n’a que deux mois, et déjà vingt lignes. « C’est un bon début », dit-il avec respect.
+
+## Choisir le chiffre
+
+| N° | L’erreur | Le remède |
+| 1 | Suivre ce qui est facile à compter | Partir de la décision |
+| 2 | Donner un taux sans dire « pour cent de quoi » | Écrire numérateur et dénominateur |
+| 3 | Se contenter de la moyenne | Regarder la médiane et la forme |
+| 4 | Comparer un mois entamé à un mois fini | Comparer au même jour |
+| 5 | Oublier ceux qui attendent encore | Compter aussi les dossiers ouverts |
+
+La cinquième est la plus sournoise. « Délai moyen des dossiers terminés : trois jours. » Les dossiers bloqués depuis deux mois ne sont pas terminés, donc ils ne comptent pas. Plus le service est bloqué, plus le chiffre est beau.
+
+## Dessiner
+
+| N° | L’erreur | Le remède |
+| 6 | Couper l’axe des barres | Zéro, toujours |
+| 7 | Mettre deux axes | Deux graphiques ou une base 100 |
+| 8 | Colorier parce que c’est joli | Un métier par couleur |
+| 9 | Écrire « Évolution de… » | Une phrase avec un verbe |
+| 10 | Tout mettre sur un seul dessin | Petits multiples |
+
+## Construire
+
+| N° | L’erreur | Le remède |
+| 11 | Commencer par l’outil | Commencer par la personne |
+| 12 | Faire la moyenne de pourcentages | Additionner, puis diviser |
+| 13 | Joindre deux tables de grains différents | Additionner chaque table avant |
+| 14 | Cacher un filtre actif | L’écrire dans le titre |
+| 15 | Ne pas dater les données | « Données arrêtées au… » |
+
+## Décider
+
+| N° | L’erreur | Le remède |
+| 16 | Commenter le bruit | Tracer des limites |
+| 17 | Dire « grâce à » sans preuve | « Depuis », ou un essai |
+| 18 | Récompenser un seul chiffre | Ajouter un contrepoids |
+| 19 | Mesurer les gens au lieu du travail | Regrouper, informer, demander |
+| 20 | Finir sans décision | Qui, quoi, pour quand |
+
+!retenir Les erreurs les plus chères ne sont pas celles du calcul. Ce sont la 1, la 5 et la 20 : le mauvais chiffre, les absents et l’absence de décision.
+
+## Trouver l’erreur
+
+?! Une phrase, une ou plusieurs erreurs. a) « Grâce au nouveau site, le délai des dossiers terminés baisse de 12 %. » b) « En moyenne, nos quatre agences ont 75 % de clients satisfaits. » c) « Les ventes de décembre s’effondrent : − 60 %. » Nous sommes le 12.
+> a) Trois erreurs. « Grâce à » (17), « dossiers terminés » qui oublie les dossiers en attente (5), et un pourcentage sans période ni base (2). b) Une moyenne de pourcentages (12) : les agences n’ont pas la même taille. c) Un mois entamé (4). Au 12 décembre, il est passé 39 % du mois. À ce rythme, les ventes sont à peu près normales. Et le mot « effondrent » ajoute la panique à l’erreur.
+
+?! Lequel de ces vingt remèdes appliquerez-vous dès lundi ? Écrivez-le avec un nom, une date et une façon de vérifier.
+> Exemple : « Lundi, je demande à Paul d’ajouter le nombre de dossiers encore ouverts, et leur âge, à côté du délai moyen. Je vérifie le 15 si la réunion en a parlé. » Un seul remède, mais appliqué. Vingt bonnes résolutions ne passent pas le mois de janvier.
+
+? Quelle erreur rend un indicateur d’autant plus beau que la situation est mauvaise ?
++ Ne compter que les dossiers terminés
+~ Couper l’axe
+~ Oublier la source
+~ Mettre deux couleurs
+> Les dossiers bloqués sortent du calcul. Le délai affiché s’améliore quand tout se bloque.
+
+!scene Ambroise feuillette le cahier de Hyacinthe. Il s’arrête à la ligne 7. « Accusé la tortue. » Il hoche la tête. Il sort son propre cahier, cherche une page de 2011, et la lui montre. « Accusé la tortue. » Ils se regardent. Près du four, quelqu’un mâche une feuille de salade avec une grande dignité.
+
+!retenir On note ses erreurs, on les relit, on en corrige une à la fois. Le mauvais chiffre, les absents oubliés et la réunion sans décision coûtent plus cher que toutes les fautes de calcul.
+
+# Dix-huit petits cas, première fournée | 5
+
+Le samedi, l’atelier ferme à midi. Chacun apporte une question entendue dans la semaine, chez un cousin, un voisin ou un client. On répond en cinq minutes, debout, un café à la main. Nanette appelle cela « la fournée des cas ». Il y en a dix-huit. Voici les neuf premiers.
+
+## Cas 1 : le fleuriste de la gare
+
+?! « Je vends 40 % de roses, 35 % de tulipes, 30 % de plantes. » Que lui répondez-vous ?
+> Total : 105 %. Soit les parts se recouvrent, par exemple un bouquet avec des roses et des tulipes compté deux fois, soit il y a une erreur. On demande : « Pour cent de quoi ? » S’il s’agit de clients qui achètent au moins une rose, le total peut dépasser 100, et l’on dessine des barres séparées, jamais un camembert.
+
+## Cas 2 : le cousin qui court
+
+?! Un coureur montre son temps moyen par mois : janvier 5,9 min au kilomètre, juin 5,4. Il annonce : « J’ai progressé de 10 % ! » Vérifiez.
+> 5,4 contre 5,9 : une baisse de 0,5, soit 8,5 % de temps en moins. En vitesse, il passe de 10,2 à 11,1 km/h, soit + 9,3 %. Les deux sont vrais, « 10 % » est un arrondi gourmand. Reste la vraie question : courait-il les mêmes parcours ? En janvier, il y avait peut-être de la neige et la côte de Grevenmacher.
+
+## Cas 3 : la copropriété
+
+?! Le syndic présente un camembert des charges : chauffage 38 %, entretien 22 %, ascenseur 14 %, assurance 11 %, eau 9 %, divers 6 %. Un voisin veut savoir ce qui a **augmenté**. Quel dessin ?
+> Le camembert montre la composition d’une seule année. Pour l’augmentation, il faut deux années et des **euros**. On dessine des barres d’écart : la différence, en euros par logement, poste par poste, triée. Le titre dira par exemple : « Le chauffage explique les trois quarts de la hausse. » Les parts peuvent même tromper : si tout augmente de 10 %, le camembert ne bouge pas d’un millimètre.
+
+## Cas 4 : l’auto-école
+
+?! « Notre taux de réussite est de 82 %, contre 74 % pour la moyenne nationale. » Deux questions avant de s’inscrire ?
+> Première : réussite **au premier essai**, ou au bout de plusieurs ? Seconde : combien d’élèves sont présentés, et combien n’ont jamais été autorisés à passer l’examen ? Une école qui ne présente que les meilleurs a un taux superbe. On demande donc aussi le nombre de leçons payées avant de réussir. C’est ce que l’élève veut vraiment savoir.
+
+## Cas 5 : la salle de sport
+
+?! Une salle a 1 200 abonnés. En janvier, 180 arrivent, 40 partent. En février, 60 arrivent, 95 partent. Le gérant suit « le nombre d’abonnés ». Quel indicateur ajouter ?
+> Fin janvier : 1 340. Fin février : 1 305. Le total ne bouge presque pas, et cache deux mouvements inverses. On ajoute la **rétention par mois d’arrivée** : parmi les 180 de janvier, combien sont encore là en mars, en juin ? C’est une étude de cohortes. Et l’on dessine une cascade : départ, arrivées, départs, arrivée.
+
+## Cas 6 : le potager partagé
+
+?! Douze parcelles, un tableau des récoltes en kilos. La parcelle 7 est première avec 61 kilos. On veut la récompenser. Une objection ?
+> Les parcelles ont-elles la même **surface**, le même soleil ? On compare des kilos par mètre carré, et l’on regarde aussi la culture : un kilo de potiron pousse plus vite qu’un kilo de framboises. Enfin, une seule année, c’est beaucoup de hasard. Récompensez plutôt une idée, par exemple le meilleur compost. Il sera partagé, lui.
+
+## Cas 7 : le conducteur de bus
+
+?! L’écran du dépôt affiche : « Ponctualité : 94 % », en vert. Les usagers se plaignent. Trouvez une explication qui rend tout le monde honnête.
+> Ponctualité mesurée **au départ**, alors que les usagers la vivent à leur arrêt. Ou calculée par bus : un bus vide à 14 h compte autant qu’un bus plein à 8 h. Si les 6 % de retards tombent sur les bus pleins, un voyageur sur quatre peut être en retard. On mesure donc la part des **voyageurs** arrivés à l’heure, aux arrêts principaux.
+
+## Cas 8 : la pharmacie
+
+?! Une pharmacienne veut une alerte quand un médicament manque. Elle propose : « stock inférieur à 10 boîtes ». Améliorez.
+> Dix boîtes d’un sirop vendu cinquante fois par jour, c’est deux heures. Dix boîtes d’un produit rare, c’est un an. On raisonne en **jours de stock** : le stock divisé par la vente moyenne par jour. L’alerte part quand ce nombre passe sous le délai de livraison, plus une réserve. Exemple : livraison en deux jours, alerte à quatre. Et pour les produits vitaux, une réserve plus grande, décidée par elle, pas par la formule.
+
+## Cas 9 : l’album photo
+
+?! Une grand-mère veut un graphique de sa famille : nombre de petits-enfants par année de naissance. Il y en a sept. Quel dessin ?
+> Aucun graphique. Sept enfants, ce sont sept **photos** sur une ligne du temps. Un dessin statistique sert à résumer ce que l’on ne peut pas montrer un par un. Ici, on peut. C’est le cas où l’on refuse poliment de faire une barre, et où l’on demande à voir les photos.
+
+!scene « Celui de la grand-mère est le meilleur », déclare Mme Zens en reposant sa tasse. « On ne lui a rien vendu, et elle est contente. » Ambroise acquiesce. Il a quatre photos dans son portefeuille, et il ne demande qu’à les montrer.
+
+!retenir Presque tous les cas se résolvent avec trois questions : pour cent de quoi, comparé à quoi, et qui manque ? Le dessin vient après, et parfois il ne vient pas.
+
+# Dix-huit petits cas, seconde fournée | 5
+
+Le café a refroidi, on en refait. Les neuf cas suivants sont un peu plus coriaces. Odon a sorti sa calculatrice. Fatima a sorti un paquet de biscuits, ce qui est aussi une forme de préparation.
+
+## Cas 10 : l’hôtel
+
+?! Un hôtel de 40 chambres : occupation 90 % à 80 € la nuit en 2025, 75 % à 100 € en 2026. Le directeur dit : « On perd des clients. » La propriétaire dit : « On gagne plus. » Qui a raison ?
+> Par chambre **disponible** : 0,90 × 80 = 72 €, puis 0,75 × 100 = 75 €. Les recettes montent de 4 %, avec moins de clients. Les deux ont raison. L’indicateur qui les réconcilie est la recette par chambre disponible. Il manque encore le ménage et les petits déjeuners, moins nombreux donc moins chers, et la satisfaction : à 100 €, on attend davantage. On surveille les avis et le taux de retour.
+
+## Cas 11 : l’effet volume
+
+?! Une crêperie vend 1 000 crêpes à 5 € en mars, 1 100 à 5,50 € en avril. Décomposez la hausse des recettes.
+> Mars : 5 000 €. Avril : 6 050 €. Hausse : 1 050 €. **Volume**, au prix de mars : 100 × 5 = 500 €. **Prix**, sur les quantités d’avril : 1 100 × 0,50 = 550 €. Total : 1 050, le compte est bon. Une cascade à quatre barres le montre. Attention : si les crêpes au chocolat, plus chères, ont pris la place des crêpes au sucre, une partie de l’effet « prix » est en réalité un **mélange**.
+
+## Cas 12 : le petit échantillon
+
+?! Deux boulangeries, 5 avis chacune : moyenne 4,8 et 4,2. Une troisième : 4,6 avec 900 avis. Où allez-vous ?
+> La troisième. Avec cinq avis, un seul client de mauvaise humeur, ou un cousin enthousiaste, change la note de plusieurs dixièmes. 4,6 sur 900 avis est une information solide. Une bonne page de classement afficherait le **nombre d’avis** à côté de la note, et rapprocherait les petites notes de la moyenne générale en attendant mieux. Après quoi, on va à la plus proche, parce que l’on a faim.
+
+## Cas 13 : le stagiaire et la carte
+
+?! Un stagiaire colorie les communes selon le nombre de clients. Luxembourg est tout foncé, le reste tout pâle. Donnez deux réparations.
+> Première : colorier un **taux**, les clients pour 1 000 habitants, avec quatre ou cinq nuances et des bornes rondes. Seconde : garder le nombre, mais avec des **ronds** posés sur les communes. Selon la question : « où sommes-nous bien implantés ? », c’est le taux ; « où sont nos clients ? », ce sont les ronds. Et l’on cache les communes de moins de cinq clients.
+
+## Cas 14 : l’usine et la moyenne
+
+?! Une machine doit remplir des sacs de 500 grammes. Moyenne : 500,1. Le chef est satisfait. Les clients se plaignent de sacs trop légers. Expliquez.
+> La moyenne est juste, la **dispersion** est grande : des sacs de 470, d’autres de 530. On dessine un histogramme avec deux repères, la tolérance basse et la tolérance haute, et l’on compte la part des sacs en dehors. L’indicateur utile n’est pas la moyenne, mais « sacs hors tolérance, pour 1 000 ». Les clients n’achètent pas un sac moyen.
+
+## Cas 15 : le tableau de quarante indicateurs
+
+?! Un directeur d’association a quarante indicateurs. Il en veut huit. Par quoi commencez-vous ?
+> Je lui demande, pour chacun : « Quand avez-vous changé quelque chose à cause de lui, la dernière fois ? » Une date : on garde. Un silence : on range. Il en reste souvent une dizaine. Puis je cherche les doublons : dons, donateurs et don moyen racontent la même histoire, deux suffisent. Enfin, je vérifie que chaque indicateur gardé a un propriétaire. Les autres ne sont pas supprimés : ils vont dans une annexe, que personne n’ouvrira.
+
+## Cas 16 : l’assistant trop sûr
+
+?! Un assistant d’IA répond : « Votre meilleur vendeur est Paul, avec 38 % de ventes en plus. » Trois vérifications ?
+> Un : plus que **qui**, et sur quelle période ? Deux : Paul a-t-il le même magasin et les mêmes horaires que les autres ? Un samedi au centre-ville n’est pas un mardi à la campagne. Trois : le total des ventes de tous les vendeurs correspond-il au total connu ? Et une question de principe : a-t-on le droit, et une bonne raison, de classer des personnes par leur nom ? Sinon, on ne pose même pas la première question.
+
+## Cas 17 : la courbe qui rassure
+
+?! Une école montre le nombre d’élèves en difficulté : 60 en 2024, 48 en 2025, 41 en 2026. « Nous progressons. » Quelle autre courbe demandez-vous ?
+> Celle du nombre **total** d’élèves. S’il est passé de 600 à 410, le taux est resté à 10 %. Rien n’a changé, l’école a seulement rétréci. Je demande aussi si la définition de « en difficulté » est la même, et ce que deviennent ceux qui sont partis. Une bonne nouvelle mérite les mêmes vérifications qu’une mauvaise. C’est même pour les bonnes que l’on oublie.
+
+## Cas 18 : la dernière minute
+
+?! Il est 8 h 50. La réunion est à 9 h. Votre écran affiche des ventes doublées depuis hier. Que faites-vous en dix minutes ?
+> Je ne cherche pas la cause, je **protège la décision**. 8 h 51 : je regarde si c’est exactement le double ; si oui, c’est presque sûrement un fichier chargé deux fois. 8 h 53 : je cache le chiffre et j’écris « donnée en cours de vérification, retour à 11 h ». 8 h 55 : je préviens celle qui dirige la réunion, de vive voix. 9 h : on travaille sur les autres points. À 10 h, je répare, et j’ajoute un contrôle qui aurait bloqué l’écran à six heures du matin.
+
+!scene Dix-huit cas, deux cafetières, un paquet de biscuits. Il est treize heures. « Et la réponse à tout ? » demande le livreur de farine, qui était resté. Ils cherchent une phrase. C’est Fatima qui la trouve, en ramassant les miettes : « Demander. Avant de dessiner. »
+
+!retenir Un bon analyste répond vite parce qu’il pose toujours les mêmes questions : le même périmètre, la même taille, la même période, la même définition ? Il protège la décision avant de défendre son écran.
+
+# Sujet 1 : l’Hôpital des Doudous, l’énoncé | 5
+
+À Esch, dans une rue en pente, une vitrine montre un ours en écharpe, sur un brancard. C’est l’Hôpital des Doudous. Mme Bobine y recoud les peluches depuis dix-neuf ans. Armel, son aide, tient les registres. Ce matin, il a l’air d’un ours lui aussi : quelqu’un vient de pleurer au téléphone. Trois heures, vingt points.
+
+%base
+# python
+%prepare
+import csv, datetime as _d, random
+def _doudous():
+    g = random.Random(11); n = g.gauss; fin = _d.date(2026, 12, 18)
+    S = {"couture": (.44, 3.0, 14), "rembourrage": (.25, 4.6, 19), "œil": (.19, 3.6, 12), "bain": (.12, 1.8, 9)}
+    A = ["ours", "lapin", "doudou plat", "chien", "autre"]
+    with open("patients.csv", "w", encoding="utf-8", newline="") as f:
+        W = csv.writer(f, delimiter=";", lineterminator="\\n"); W.writerow(["numero", "arrivee", "sortie", "animal", "soin", "entree", "prix", "note"])
+        j = _d.date(2026, 1, 5); no = 0
+        while j <= fin:
+            if j.weekday() < 6:
+                for _ in range(max(0, round((8.4 if j.weekday() < 5 else 5) * (1.18 if j.month in (9, 10, 11, 12) else 1) + n(0, 2)))):
+                    no += 1; r = g.random(); s = "couture"
+                    for k, (p, *_x) in S.items():
+                        if r < p: s = k; break
+                        r -= p
+                    d = max(0, round(S[s][1] * 2.718 ** n(-.1, .45)))
+                    if s == "œil" and j >= _d.date(2026, 9, 28): d = max(4, round(n(41, 13)))
+                    m = "poste" if g.random() < .28 else "comptoir"; d += (2 if m == "poste" else 0); z = j + _d.timedelta(d)
+                    if z.weekday() == 6: z += _d.timedelta(1)
+                    ok = z <= fin; note = max(1, min(5, round(5.1 - .085 * d + n(0, .7)))) if ok and g.random() < .55 else ""
+                    W.writerow([f"D{no:04d}", j, z if ok else "", g.choices(A, [38, 24, 20, 10, 8])[0], s, m, S[s][2], note])
+            j += _d.timedelta(1)
+_doudous()
+%fin
+
+## La situation
+
+L’atelier répare des peluches. On les dépose au comptoir ou on les envoie par la poste. Il y a quatre soins : couture, rembourrage, œil, bain. Mme Bobine reçoit chaque mois une feuille avec un seul chiffre : le **délai médian** des peluches rendues. Il est de quatre jours depuis janvier. Elle en est fière. Elle l’a écrit sur la vitrine : « Réparé en 4 jours ! »
+
+Depuis octobre, pourtant, les parents se plaignent. Mme Bobine veut comprendre avant le 24 décembre. Elle dit : « Les chiffres sont bons. Ce sont les gens qui sont pressés. »
+
+Nous sommes le **vendredi 18 décembre 2026**, au soir.
+
+## Les données
+
+Un fichier, \`patients.csv\`, une ligne par peluche arrivée depuis le 5 janvier 2026.
+
+| Colonne | Contenu |
+| numero | Numéro du bracelet |
+| arrivee | Date d’arrivée |
+| sortie | Date de sortie, vide si la peluche est encore là |
+| animal | Ours, lapin, doudou plat, chien, autre |
+| soin | Couture, rembourrage, œil, bain |
+| entree | Comptoir ou poste |
+| prix | Prix du soin, en euros |
+| note | Note des parents, de 1 à 5, vide si pas de réponse |
+
+\`\`\`python
+import pandas as pd
+
+p = pd.read_csv("patients.csv", sep=";", parse_dates=["arrivee", "sortie"])
+print(p.drop(columns=["entree", "prix"]).head(4).to_string(index=False))
+print(len(p), "peluches, dont", p["sortie"].isna().sum(), "encore à l'hôpital")
+\`\`\`
+
+\`\`\`resultat
+numero    arrivee     sortie      animal        soin  note
+ D0001 2026-01-05 2026-01-07       lapin        bain   5.0
+ D0002 2026-01-05 2026-01-09 doudou plat rembourrage   5.0
+ D0003 2026-01-05 2026-01-12       autre         œil   NaN
+ D0004 2026-01-05 2026-01-10        ours rembourrage   4.0
+2502 peluches, dont 88 encore à l'hôpital
+\`\`\`
+
+Et voici le graphique qu’Armel prépare pour la vitrine.
+
+\`\`\`bord
+titre Hôpital des Doudous, décembre 2026
+carte Délai médian | 4 jours | comme en janvier | bien | 4 4 4 4 4 4 4 4 4 4 4 4
+note Peluches rendues dans le mois
+\`\`\`
+
+## Les questions
+
+**Question 1, 3 points.** Le délai médian des peluches rendues est de quatre jours depuis janvier. Vérifiez-le. Puis expliquez, en quatre phrases au plus, pourquoi ce chiffre peut rester excellent alors que la situation se dégrade.
+
+**Question 2, 4 points.** Mesurez ce que la feuille ne montre pas : le nombre de peluches présentes à l’hôpital à la fin de chaque mois, et l’âge de celles qui attendent aujourd’hui. Représentez l’une de ces deux mesures par un dessin, avec un titre qui dit la réponse.
+
+**Question 3, 4 points.** Trouvez **où** et **depuis quand** le problème existe. Montrez aussi ce qui n’est pas touché. Citez deux causes possibles, et la façon de vérifier chacune.
+
+**Question 4, 3 points.** Remplissez la fiche d’identité d’un nouvel indicateur : nom, phrase, calcul, périmètre, seuil, propriétaire, contrepoids.
+
+**Question 5, 4 points.** Proposez un écran pour Mme Bobine, qui ouvre à neuf heures et dispose de deux minutes. Décrivez les cartes, un dessin, une alerte. Dites ce que vous refusez d’y mettre.
+
+**Question 6, 2 points.** Rédigez le message à envoyer ce soir aux parents dont la peluche attend un œil. Cinq phrases au plus.
+
+## Conseils
+
+Commencez par compter les lignes et par chercher les cases vides. Attention : une peluche rendue en décembre a pu arriver en octobre. « Par mois de sortie » et « par mois d’arrivée » ne racontent pas la même chose. Écrivez toujours laquelle des deux vous utilisez.
+
+!retenir La question cachée de ce sujet est celle des absents. Avant de calculer un délai, demandez qui n’est pas dans le calcul.
+
+?! Avant de lire le corrigé, écrivez au brouillon la décision que Mme Bobine doit prendre, en une phrase, et le nombre qui l’aiderait le plus.
+> Par exemple : « Doit-elle annoncer un autre délai pour les yeux, et trouver un autre fournisseur avant Noël ? » Le nombre utile : combien de peluches attendent un œil ce soir, et depuis combien de jours. Si votre phrase ressemble à cela, vous êtes sur la bonne route. Si elle parle de graphiques, relisez la situation.
+
+!scene Armel pose la feuille sur le comptoir, à côté d’un lapin qui n’a qu’un œil. Le lapin attend depuis le 30 octobre. Sur son bracelet : « S’appelle Monsieur Paul. Dort mal seul. » Armel regarde la vitrine. « Réparé en 4 jours ! » Il retourne la feuille.
+
+# Sujet 1 : l’Hôpital des Doudous, le corrigé | 5
+
+Prenez un stylo d’une autre couleur. Comptez vos points honnêtement, y compris les demis. Un corrigé ne sert pas à se gronder. Il sert à voir quelle question vous a échappé. Monsieur Paul, lui, attend toujours son œil. Ne traînons pas.
+
+## Question 1 : un beau chiffre, 3 points
+
+\`\`\`python
+import pandas as pd
+
+p = pd.read_csv("patients.csv", sep=";", parse_dates=["arrivee", "sortie"])
+fin = pd.Timestamp("2026-12-18")
+p["delai"] = (p["sortie"] - p["arrivee"]).dt.days
+rendues = p.dropna(subset=["sortie"])
+t = rendues.groupby(rendues["sortie"].dt.month)["delai"].agg(rendues="size", mediane="median", moyenne="mean")
+t["neuvieme_decile"] = rendues.groupby(rendues["sortie"].dt.month)["delai"].quantile(.9)
+print(t.loc[7:].round(1).to_string())
+\`\`\`
+
+\`\`\`resultat
+        rendues  mediane  moyenne  neuvieme_decile
+sortie
+7           211      4.0      4.2              7.0
+8           225      4.0      4.1              6.6
+9           202      4.0      4.0              7.0
+10          208      4.0      4.5              7.0
+11          222      4.0      7.8             24.8
+12          138      4.0     10.7             41.6
+\`\`\`
+
+La médiane est bien de quatre jours, tous les mois. **1 point** pour la vérification.
+
+Pourquoi reste-t-elle belle ? Premièrement, elle ne compte que les peluches **rendues** : celles qui sont bloquées n’y figurent pas. Deuxièmement, la médiane regarde le milieu : tant que la moitié des peluches sort vite, elle ne bouge pas. Troisièmement, la moyenne et le neuvième décile, eux, s’envolent depuis novembre. Plus on bloque, moins on compte. **2 points**, dont un pour les peluches non rendues.
+
+!attention Remplacer la médiane par la moyenne ne suffit pas. La moyenne aussi ignore les peluches qui attendent. Elle réagit avec deux mois de retard.
+
+## Question 2 : compter les présents, 4 points
+
+\`\`\`python
+import matplotlib.pyplot as plt
+
+def presentes(jour, soin=None):
+    q = p if soin is None else p[p["soin"] == soin]
+    return int(((q["arrivee"] <= jour) & (q["sortie"].isna() | (q["sortie"] > jour))).sum())
+
+jours = pd.date_range("2026-03-01", "2026-12-18", freq="W-FRI")
+oeil = [presentes(j, "œil") for j in jours]
+autres = [presentes(j) - o for j, o in zip(jours, oeil)]
+fig, ax = plt.subplots(figsize=(6.8, 3.4))
+ax.stackplot(jours, oeil, autres, colors=["#e8141c", "#d5dae0"])
+ax.text(jours[-1], oeil[-1] / 2, "un œil  ", ha="right", va="center", color="white", fontweight="bold")
+ax.text(jours[10], 12, "tous les autres soins", ha="center", color="#22262b")
+ax.set_xticks(pd.to_datetime(["2026-04-01", "2026-07-01", "2026-10-01", "2026-12-01"]), ["avr.", "juil.", "oct.", "déc."])
+ax.set_ylabel("peluches présentes")
+ax.set_title("Depuis octobre, l'hôpital se remplit d'yeux à poser", loc="left")
+plt.show()
+
+fins = pd.date_range("2026-07-31", "2026-11-30", freq="ME")
+print("présentes en fin de mois, de juillet à novembre :")
+print([presentes(f) for f in fins])
+attente = p[p["sortie"].isna()].assign(age=lambda d: (fin - d["arrivee"]).dt.days)
+g = attente.groupby(attente["soin"] == "œil")["age"].agg(["size", "median", "max"]).astype(int)
+g.index = ["autres soins", "œil"]
+print(g.to_string())
+\`\`\`
+
+\`\`\`resultat
+présentes en fin de mois, de juillet à novembre :
+[32, 19, 30, 67, 73]
+              size  median  max
+autres soins    31       1    7
+œil             57      22   63
+\`\`\`
+
+\`\`\`figure
+ia8/yeux_a_poser
+Peluches présentes chaque vendredi. La surface part de zéro, et la vedette est en bas.
+\`\`\`
+
+Le nombre de peluches présentes a presque triplé depuis la fin de septembre. Parmi celles qui attendent un œil, la moitié est là depuis plus de trois semaines, la plus ancienne depuis neuf. **2 points** pour les deux calculs, **2 points** pour le dessin : un seul message, un axe à zéro, un titre avec un verbe, l’unité.
+
+Une courbe simple du total valait aussi tous les points. Un histogramme de l’âge également. Un camembert des soins, non : il ne montre ni l’évolution, ni l’attente.
+
+## Question 3 : l’enquête, 4 points
+
+On passe aux mois d’**arrivée**, pour suivre des groupes complets. Et l’on compte les peluches encore présentes comme non rendues.
+
+\`\`\`python
+p["rendue_en_7"] = p["delai"] <= 7                       # faux si elle est encore là
+suivies = p[p["arrivee"] <= fin - pd.Timedelta(days=7)]     # sept jours au moins pour juger
+r = suivies.pivot_table(index=suivies["arrivee"].dt.month, columns="soin", values="rendue_en_7", aggfunc="mean")
+print("part rendue en sept jours, en %, par mois d'arrivée")
+print((100 * r.loc[7:]).round().astype(int).to_string())
+\`\`\`
+
+\`\`\`resultat
+part rendue en sept jours, en %, par mois d'arrivée
+soin     bain  couture  rembourrage  œil
+arrivee
+7         100       99           91   97
+8         100       98           81   95
+9         100       98           82   87
+10        100      100           85    0
+11        100       97           86    0
+12        100       98           88    6
+\`\`\`
+
+**Où** : l’œil, et lui seul. **Depuis quand** : les arrivées d’octobre, avec un début à la fin de septembre. Avant, presque tous les yeux étaient posés en une semaine. Depuis, presque aucun. **Qui n’est pas touché** : la couture, le rembourrage et le bain, qui sont stables. Cela écarte d’un coup les explications générales, comme un manque de personnel ou l’approche de Noël. **2 points.**
+
+Deux causes possibles, **1 point** chacune avec sa vérification.
+
+1. **Le fournisseur d’yeux** a changé ou manque de stock. Vérification : les factures et les bons de livraison de septembre. S’il est coupable, tous les animaux sont touchés de la même façon.
+2. **Un nouveau modèle d’yeux de sécurité** demande plus de temps. Vérification : demander à Mme Bobine combien de minutes elle passe par œil. S’il est coupable, le délai augmente, mais les peluches avancent régulièrement.
+
+« Les parents sont trop pressés » ne vaut rien : la phrase ne prédit pas pourquoi l’œil est seul touché.
+
+## Question 4 : la fiche d’identité, 3 points
+
+| Rubrique | Réponse |
+| Nom | Peluches qui attendent trop |
+| Phrase | Nombre de peluches présentes depuis plus de sept jours |
+| Calcul | Compter les lignes sans sortie, avec plus de sept jours depuis l’arrivée |
+| Périmètre | Tous les soins, comptoir et poste, chaque matin à neuf heures |
+| Seuil | De 0 à 2 : normal. Au-delà de 5 : agir dans la journée |
+| Propriétaire | Armel le calcule, Mme Bobine en répond |
+| Contrepoids | Peluches revenues dans le mois pour le même soin |
+
+Cet indicateur compte **les présents**. Il monte dès la deuxième semaine d’un blocage, sans attendre la sortie. Le contrepoids évite que l’on recouse trop vite. On garde aussi le délai, mais calculé par mois d’arrivée : « part rendue en sept jours ».
+
+Un point pour le calcul exact, un pour le seuil et le périmètre, un pour le contrepoids.
+
+## Question 5 : l’écran de neuf heures, 4 points
+
+\`\`\`bord
+titre Hôpital des Doudous, vendredi 18 décembre, 18 h
+carte Peluches présentes | 88 | 19 fin août | mal | 25 32 19 30 67 73 88
+carte Attendent depuis plus de 7 jours | 48 | normal : 2 au plus | mal | 1 0 0 1 33 43 48
+carte Yeux en stock | à compter | Armel, chaque matin
+note Les 5 plus anciennes : à appeler aujourd'hui
+\`\`\`
+
+Le stock d’yeux n’est pas dans le fichier. On ne l’invente pas : on demande à Armel de le compter. Sous les cartes, **un seul dessin** : les peluches présentes par soin, en barres couchées, avec un repère au niveau habituel. Puis **la liste des cinq plus anciennes**, avec le numéro du bracelet. C’est elle qui fait décrocher le téléphone.
+
+**Alerte** : « Plus de cinq peluches attendent depuis plus de sept jours. La plus ancienne : D2009, œil, 63 jours. Appeler le fournisseur ? » Elle part une fois, puis reste ouverte jusqu’à la livraison.
+
+**Ce que l’on refuse** : les recettes du mois, le classement des animaux, la météo, et le nom des enfants sur un écran visible du comptoir. Un point pour les cartes comparées, un pour le dessin, un pour l’alerte avec une action, un pour les refus justifiés.
+
+## Question 6 : le message, 2 points
+
+!exemple [Le message de ce soir] Bonjour. L’œil de Monsieur Paul n’est pas encore posé : notre fournisseur ne nous livre plus depuis octobre, et nous aurions dû vous prévenir plus tôt. Nous cherchons un autre fournisseur, sans pouvoir vous promettre une date avant Noël. Vous pouvez venir le reprendre dès demain, avec un petit pansement sur l’œil, et nous le rapporter en janvier. La réparation sera gratuite. Mme Bobine, qui s’occupe de lui.
+
+La nouvelle dans la première phrase, la cause, ce qui est incertain, une solution pour le soir de Noël, et une signature. Un point pour la clarté, un pour la solution. Si vous avez écrit « nous mettons tout en œuvre », retirez un demi-point, et effacez.
+
+!attention Dans ce message, on annonce une cause. Il faut l’avoir **vérifiée** avant de l’écrire. Dans votre copie, dites que vous l’avez supposée.
+
+## Votre score
+
+| Points | Ce que cela veut dire |
+| 16 à 20 | Vous voyez les absents. C’est le plus dur |
+| 12 à 15 | Le raisonnement est là, soignez les définitions |
+| 8 à 11 | Relisez les modules 1 et 5, puis refaites la question 3 |
+| Moins de 8 | Reprenez le sujet dans une semaine, sans le corrigé |
+
+?! Mme Bobine demande : « Que dois-je écrire sur la vitrine ? » Donnez une phrase vraie, courte, que vous oseriez signer.
+> « Couture, rembourrage, bain : neuf peluches sur dix rendues en une semaine. Yeux : demandez-nous la date avant de le déposer. » Elle est moins glorieuse que « Réparé en 4 jours ! ». Elle est vérifiable, et elle évite la seule chose qui fasse vraiment mal : une attente que personne n’avait annoncée.
+
+!scene Le samedi, une petite fille entre dans la boutique avec sa mère. Monsieur Paul sort du fond, un pansement sur l’œil gauche, une médaille en carton autour du cou. Elle le regarde longtemps. « Il est comme un pirate », dit-elle enfin. Armel se retourne très vite pour ranger des bobines qui n’en avaient pas besoin.
+
+!retenir Un délai calculé sur ce qui est terminé embellit quand tout se bloque. On compte les présents et leur âge, on cherche les non-touchés, on propose un indicateur avec un contrepoids, et l’on prévient les gens clairement.
+
+# Sujet 2 : les Nains de jardin de Vianden, l’énoncé | 5
+
+Au pied du château, un atelier fabrique des nains en terre cuite depuis 1931. Alaric dirige. Berthe peint les barbes. Ils ont rendez-vous mardi avec la banque, et l’agence qui refait leur site vient d’envoyer un rapport triomphant. Berthe ne dit rien. Elle a posé un nain sur le rapport. Le nain fait la grimace. Trois heures, vingt points.
+
+%base
+# python
+%prepare
+import csv, datetime as _d, random
+def _nains():
+    g = random.Random(25); n = g.gauss
+    with open("essai.csv", "w", encoding="utf-8", newline="") as f:
+        W = csv.writer(f, delimiter=";", lineterminator="\\n"); W.writerow(["date", "version", "appareil", "visites", "achats"])
+        for i in range(28):
+            j = _d.date(2026, 11, 2) + _d.timedelta(i); w = 1.3 if j.weekday() >= 5 else 1
+            for ap, base, part, ta, tb in (("ordinateur", 260, .7, .062, .054), ("téléphone", 520, .3, .025, .0215)):
+                for v, q, t in (("A", 1 - part, ta), ("B", part, tb)):
+                    x = round(base * q * w * (1 + n(0, .06))); W.writerow([j, v, ap, x, sum(g.random() < t for _ in range(x))])
+    M = {"Jardinier": (420, 29, 30, .97), "Pêcheur": (300, 34, 35, .95), "Rocker": (170, 49, 52, .90), "Dormeur": (230, 19, 19, 2.35)}
+    P = {"Luxembourg": .30, "Allemagne": .34, "France": .22, "Belgique": .14}
+    s = [.45, .55, .95, 1.55, 1.75, 1.35, 1.05, .80, .70, .60, .85, 1.40]
+    with open("commandes.csv", "w", encoding="utf-8", newline="") as f:
+        W = csv.writer(f, delimiter=";", lineterminator="\\n"); W.writerow(["mois", "modele", "pays", "quantite", "prix", "casses"])
+        for a in (2024, 2025, 2026):
+            for m in range(1, 13 if a < 2026 else 12):
+                for k, (b, p0, p1, c) in M.items():
+                    for y, r in P.items():
+                        q = max(1, round(b * r * s[m - 1] * (c if a == 2026 else 1 if a == 2025 else .93) * (1 + n(0, .06)))); t = {"Luxembourg": .01, "Allemagne": .03, "France": .075 if a == 2026 and m >= 5 else .03, "Belgique": .03}[y]
+                        W.writerow([f"{a}-{m:02d}", k, y, q, p1 if a == 2026 else p0, sum(g.random() < t for _ in range(q))])
+_nains()
+%fin
+
+## La situation
+
+L’atelier vend quatre modèles, dans quatre pays. En 2026, les prix de trois modèles ont augmenté en janvier. Le quatrième, le **Dormeur**, à 19 €, est devenu célèbre après la vidéo d’un nain qui ronfle.
+
+Alaric hésite sur deux choses : changer la page de son site, et embaucher un second peintre à partir de janvier 2027.
+
+L’agence écrit : « Pendant quatre semaines, nous avons montré l’ancienne page, A, ou la nouvelle, B, avec une vidéo. **La page B vend 28 % de plus.** Il faut l’adopter tout de suite. »
+
+Le comptable écrit : « Les recettes progressent de 16 % sur onze mois. Tout va bien. »
+
+## Les données
+
+\`essai.csv\` : une ligne par jour, version et appareil, du 2 au 29 novembre 2026. \`commandes.csv\` : une ligne par mois, modèle et pays, de janvier 2024 à novembre 2026.
+
+\`\`\`python
+import pandas as pd
+
+essai = pd.read_csv("essai.csv", sep=";")
+commandes = pd.read_csv("commandes.csv", sep=";")
+print(essai.head(4).to_string(index=False))
+print(commandes.head(3).to_string(index=False))
+print(len(essai), "lignes et", len(commandes), "lignes")
+\`\`\`
+
+\`\`\`resultat
+      date version   appareil  visites  achats
+2026-11-02       A ordinateur       70       4
+2026-11-02       B ordinateur      199      12
+2026-11-02       A  téléphone      362       9
+2026-11-02       B  téléphone      165       2
+   mois    modele       pays  quantite  prix  casses
+2024-01 Jardinier Luxembourg        56    29       1
+2024-01 Jardinier  Allemagne        61    29       0
+2024-01 Jardinier     France        39    29       0
+112 lignes et 560 lignes
+\`\`\`
+
+La colonne \`casses\` compte les nains arrivés cassés, remplacés gratuitement. Un nain cassé coûte environ 27 € à l’atelier, transport compris.
+
+L’agence a joint ce dessin.
+
+\`\`\`graphe
+titre La page B vend mieux !
+unité achats pour 100 visites
+types colonnes barres
+axe 2,5
+réglages axe type valeurs
+départ type=colonnes axe=coupé
+| Page | Achats pour 100 visites |
+| A | 3,26 |
+| B | 4,18 |
+\`\`\`
+
+## Les questions
+
+**Question 1, 5 points.** L’agence a-t-elle raison ? Refaites son calcul, puis découpez par appareil. Expliquez ce qui se passe à quelqu’un qui n’a jamais fait de statistiques. Critiquez aussi son dessin. Que recommandez-vous ?
+
+**Question 2, 5 points.** Le comptable a-t-il raison de dire que tout va bien ? Comparez les onze premiers mois de 2026 et de 2025. Décomposez l’évolution des recettes en effet volume, effet de mélange et effet prix. Représentez le résultat.
+
+**Question 3, 3 points.** Un problème de qualité se cache dans les commandes de 2026. Trouvez-le, chiffrez-le et proposez une vérification.
+
+**Question 4, 4 points.** Prévoyez les ventes de mai 2027, le plus gros mois. Donnez une méthode simple, un essai sur le passé et une fourchette. Un peintre peint 1 300 nains par mois. Berthe et Alaric, à deux, en font 2 200 au maximum. Faut-il embaucher ?
+
+**Question 5, 3 points.** Écrivez les titres de quatre diapositives pour la banque, et le texte alternatif de votre graphique de la question 2. Puis répondez à l’agence, qui propose d’installer une caméra « pour mesurer la vitesse des peintres ».
+
+!retenir Deux phrases du sujet sont vraies et trompeuses. Votre travail n’est pas de prouver que les gens mentent, mais de trouver ce que leur chiffre ne dit pas.
+
+?! Avant d’ouvrir le corrigé : la page B a-t-elle été montrée aux mêmes visiteurs que la page A ? Quelle colonne permet de le savoir, et en combien de lignes de code ?
+> La colonne \`appareil\`. Une seule ligne suffit : le total des visites par version et par appareil. Si B a reçu surtout des ordinateurs, et si les gens achètent plus facilement sur ordinateur, la comparaison est faussée avant même de commencer. C’est la première chose à vérifier dans n’importe quel essai.
+
+!scene Alaric relit le rapport de l’agence. « 28 % de plus, Berthe. Avec cela, on embauche deux peintres ! » Berthe retourne le nain grimaçant, trempe son pinceau et dit : « Demande-leur qui a vu quoi. » Elle n’a jamais fait de statistiques. Elle a élevé cinq enfants.
+
+# Sujet 2 : les Nains de jardin de Vianden, le corrigé | 5
+
+Berthe a posé cinq nains sur l’étagère, un par question. Chacun aura un bonnet de couleur selon votre score : bleu si c’est réussi, gris si c’est à revoir. Pas de rouge. Elle trouve que cela décourage les nains.
+
+## Question 1 : la page B, 5 points
+
+\`\`\`python
+import pandas as pd
+
+essai = pd.read_csv("essai.csv", sep=";")
+
+def taux(colonnes):
+    t = essai.groupby(colonnes)[["visites", "achats"]].sum()
+    t["pour 100"] = (100 * t["achats"] / t["visites"]).round(2)
+    return t.to_string()
+
+print(taux("version"), "\\n")
+print(taux(["appareil", "version"]))
+\`\`\`
+
+\`\`\`resultat
+         visites  achats  pour 100
+version
+A          13390     437      3.26
+B          10280     430      4.18
+
+                    visites  achats  pour 100
+appareil   version
+ordinateur A           2366     150      6.34
+           B           5527     318      5.75
+téléphone  A          11024     287      2.60
+           B           4753     112      2.36
+\`\`\`
+
+Au total, B gagne bien de 28 % : l’agence a fait le bon calcul. Mais **sur ordinateur, A gagne. Sur téléphone, A gagne aussi.** C’est le paradoxe de Simpson. La page B a été montrée surtout sur ordinateur, où l’on achète beaucoup plus. La page A, surtout sur téléphone. On n’a pas comparé deux pages. On a comparé des ordinateurs et des téléphones. **2 points.**
+
+Pour quelqu’un qui n’a jamais fait de statistiques : « Imaginez deux pêcheurs. L’un pêche surtout dans un étang plein, l’autre surtout dans un étang vide. Le premier rapporte plus de poissons. Est-ce sa canne qui est meilleure ? Mettez-les au bord du même étang, et regardez. » **1 point.**
+
+Le dessin : l’axe commence à 2,5. La barre de B paraît plus de deux fois plus haute que celle de A, pour un écart de 28 %. Et ce graphique montre un total qui mélange les appareils. **1 point.**
+
+**Recommandation, 1 point** : ne pas adopter B. L’écart en faveur de A est petit, et l’on ne peut pas affirmer que A soit nettement meilleure. Refaire l’essai, avec un tirage au sort **égal** sur chaque appareil, pendant quatre semaines, en fixant la durée d’avance.
+
+!attention Écrire « l’agence ment » coûte un point. Elle a sans doute réglé l’outil sans voir le déséquilibre. Un professionnel dit : « La répartition des appareils n’est pas la même dans les deux groupes. »
+
+## Question 2 : tout va-t-il bien ? 5 points
+
+\`\`\`python
+import matplotlib.pyplot as plt
+
+c = pd.read_csv("commandes.csv", sep=";")
+c["an"], c["m"] = c["mois"].str[:4].astype(int), c["mois"].str[5:].astype(int)
+d = c[c["m"] <= 11]
+q = d.pivot_table(index="modele", columns="an", values="quantite", aggfunc="sum")
+px = d.groupby(["modele", "an"])["prix"].first().unstack()
+r25, r26 = (q[2025] * px[2025]).sum(), (q[2026] * px[2026]).sum()
+moyen25 = r25 / q[2025].sum()
+volume = (q[2026].sum() - q[2025].sum()) * moyen25
+melange = (q[2026] * px[2025]).sum() - q[2026].sum() * moyen25
+prix = (q[2026] * (px[2026] - px[2025])).sum()
+print(q[[2025, 2026]].assign(evolution=(100 * (q[2026] / q[2025] - 1)).round().astype(int)).to_string())
+for nom, x in (("2025", r25), ("volume", volume), ("mélange", melange), ("prix", prix), ("2026", r26)):
+    print(f"{nom:8}{x:10.0f} €")
+print("contrôle :", round(r25 + volume + melange + prix - r26, 6) == 0)
+
+fig, ax = plt.subplots(figsize=(6.8, 3.3))
+pas = [("2025", 0, r25, "#5b616b"), ("Plus de nains", r25, volume, "#0b6fae"),
+       ("Des nains\\nmoins chers", r25 + volume, melange, "#e8141c"),
+       ("Prix relevés", r25 + volume + melange, prix, "#0b6fae"), ("2026", 0, r26, "#5b616b")]
+for i, (nom, bas, haut, couleur) in enumerate(pas):
+    ax.bar(i, haut / 1000, bottom=bas / 1000, color=couleur, width=.62)
+    signe = "" if i in (0, 4) else "+ " if haut > 0 else "− "
+    ax.text(i, max(bas, bas + haut) / 1000 + 8, f"{signe}{abs(haut) / 1000:.0f}", ha="center", fontweight="bold")
+ax.set_xticks(range(5), [n for n, *_ in pas])
+ax.set_yticks([])
+ax.spines["left"].set_visible(False)
+ax.set_ylim(0, 520)
+ax.set_title("On vend plus de nains, mais de moins en moins chers", loc="left")
+plt.show()
+\`\`\`
+
+\`\`\`resultat
+an         2025  2026  evolution
+modele
+Dormeur    2437  5697        134
+Jardinier  4476  4368         -2
+Pêcheur    3176  3040         -4
+Rocker     1828  1653        -10
+2025        373663 €
+volume       89081 €
+mélange     -43472 €
+prix         12367 €
+2026        431639 €
+contrôle : True
+\`\`\`
+
+\`\`\`figure
+ia8/nains_cascade
+Recettes de janvier à novembre, en milliers d'euros. La barre rouge dit ce que le Dormeur a changé.
+\`\`\`
+
+La phrase du comptable est juste, et incomplète. Les recettes montent parce que l’on vend beaucoup plus de nains. Mais **trois modèles sur quatre reculent**, et toute la croissance vient du moins cher. Les nains moins chers reprennent près de la moitié de ce que le volume rapporte. Berthe, elle, peint le même nombre de barbes pour 19 € que pour 52. **2 points** pour les calculs, **1** pour le contrôle du total, **2** pour le dessin et la lecture.
+
+Une phrase de prudence valait un bonus : le Dormeur a peut-être **remplacé** des Jardiniers. On ne peut pas le prouver ici. Il faudrait demander aux clients.
+
+## Question 3 : les nains cassés, 3 points
+
+\`\`\`python
+d = c[c["m"].between(5, 11)]
+g = d.groupby(["pays", "an"])[["quantite", "casses"]].sum()
+print("nains cassés, en % des envois, de mai à novembre")
+print((100 * g["casses"] / g["quantite"]).unstack().round(1).to_string())
+fr = d[(d["pays"] == "France") & (d["an"] == 2026)]
+trop = fr["casses"].sum() - .03 * fr["quantite"].sum()
+print(f"cassés en trop : {trop:.0f}, soit environ {27 * trop:.0f} €")
+\`\`\`
+
+\`\`\`resultat
+nains cassés, en % des envois, de mai à novembre
+an          2024  2025  2026
+pays
+Allemagne    3.3   3.0   2.7
+Belgique     1.9   3.2   3.4
+France       3.0   2.7   8.2
+Luxembourg   1.0   1.0   0.7
+cassés en trop : 113, soit environ 3039 €
+\`\`\`
+
+La **France**, depuis mai 2026 : presque trois fois le taux habituel. Les autres pays ne bougent pas. Cela écarte la terre cuite et l’emballage de l’atelier, qui sont les mêmes pour tous. On soupçonne le **transporteur** français. Vérification : les factures de transport d’avril et de mai, et vingt colis suivis avec un petit témoin de choc. **1 point** pour le lieu et la date, **1** pour le chiffrage, **1** pour la vérification.
+
+## Question 4 : faut-il un peintre ? 4 points
+
+\`\`\`python
+t = c.groupby(["an", "m"])["quantite"].sum()
+
+def rythme(an):
+    """Août à novembre, comparés aux mêmes mois un an plus tôt."""
+    return t[an].loc[8:11].sum() / t[an - 1].loc[8:11].sum()
+
+essai_mai = t[2025, 5] * rythme(2025)
+erreur = 100 * (essai_mai / t[2026, 5] - 1)
+print(f"essai sur mai 2026 : prévu {essai_mai:.0f}, réel {t[2026, 5]}, erreur {erreur:.0f} %")
+
+prevu = t[2026].loc[1:6] * rythme(2026)
+print(f"mai 2027 : {prevu[5]:.0f}, entre {.85 * prevu[5]:.0f} et {1.15 * prevu[5]:.0f}")
+
+for nom, k in (("central", 1), ("haut", 1.15)):
+    libre = (2200 - k * prevu.loc[1:3]).sum()
+    manque = (k * prevu.loc[4:6] - 2200).sum()
+    print(f"{nom} : {libre:.0f} places l'hiver, {manque:.0f} de trop au printemps")
+\`\`\`
+
+\`\`\`resultat
+essai sur mai 2026 : prévu 2179, réel 2412, erreur -10 %
+mai 2027 : 2991, entre 2542 et 3439
+central : 3227 places l'hiver, 1401 de trop au printemps
+haut : 2722 places l'hiver, 2601 de trop au printemps
+\`\`\`
+
+La méthode, essayée sur mai 2026, s’est trompée d’une dizaine de pour cent, **vers le bas** : elle ne pouvait pas deviner le succès du Dormeur. Pour mai 2027, une fourchette honnête est donc large, de 15 % de chaque côté : entre 2 500 et 3 400 nains, environ. **2 points** pour la méthode, l’essai et la fourchette.
+
+Mai 2027 dépassera presque sûrement 2 200 nains, la capacité actuelle. Avril et juin aussi. En 2026, l’atelier s’en est sorti en vidant ses étagères. Mais l’on peut peindre **en avance** : les nains ne moisissent pas. En janvier et en février, l’atelier tourne à moins de la moitié de ses moyens. Les places libres de l’hiver couvrent le trop-plein du printemps, et même, de justesse, dans le scénario haut.
+
+Trois réponses étaient acceptées, si elles étaient chiffrées : peindre du stock en hiver ; prendre un peintre **saisonnier** au printemps ; embaucher à l’année en montrant que cela se paie. Un peintre de plus, c’est environ 15 600 nains par an, pour 1 400 qui débordent. Recommandation du corrigé : pas d’embauche à l’année, du stock dès janvier, et un saisonnier d’avril à juin **si** les ventes de mars dépassent 1 800 nains. Le risque : que la mode du Dormeur passe. On peint donc d’abord les corps, et les bonnets de chaque modèle au dernier moment. **2 points.**
+
+## Question 5 : convaincre, 3 points
+
+**Les quatre titres, 1 point.** « L’atelier vend presque un quart de nains de plus qu’en 2025. » « Mais les trois modèles les plus chers reculent. » « En mai 2027, la demande dépassera ce que deux personnes peuvent peindre. » « Peindre dès l’hiver suffit, et un renfort reste prêt pour le printemps. » Lus à la suite, ils tiennent debout.
+
+**Le texte alternatif, 1 point.** « Graphique en cascade des recettes de janvier à novembre. On part de 374 000 € en 2025. Le volume ajoute 89 000 €, la vente de nains moins chers en retire 43 000, les hausses de prix en rapportent 12 000. On arrive à 432 000 € en 2026. »
+
+**La caméra, 1 point.** On refuse, avec des raisons. C’est une **surveillance de salariés** : au Luxembourg, il faut un but légitime, une information préalable des personnes et de leur délégation, et des moyens proportionnés. La vitesse d’une peintre ne répond à aucune des deux questions d’Alaric. Pour connaître la capacité, il suffit de compter les nains secs, le soir, sur l’étagère.
+
+## Votre score
+
+| Points | Bonnets |
+| 16 à 20 | Cinq bonnets bleus. Berthe vous offre un pinceau |
+| 12 à 15 | Trois ou quatre bleus, regardez où vous avez manqué de preuve |
+| 8 à 11 | Refaites la question 1 : c’est la plus fréquente dans la vraie vie |
+| Moins de 8 | Relisez Simpson, la cascade et la prévision, puis recommencez |
+
+?! L’agence répond : « Vous coupez les cheveux en quatre. Au total, B vend plus, c’est tout ce qui compte. » Répondez en trois phrases.
+> « Le total compare des ordinateurs avec des téléphones, pas deux pages. Sur chaque appareil, votre nouvelle page vend un peu moins : si nous l’adoptons partout, nous perdrons probablement des ventes. Refaisons l’essai à parts égales, et si B gagne, je serai le premier à la mettre en ligne. » Ferme sur le fait, ouvert sur la suite. L’agence reste une partenaire.
+
+!scene Mardi, la banque. Alaric montre quatre diapositives. À la troisième, le conseiller demande : « Et vos peintres, vous les surveillez ? » Alaric sort de son sac le nain qui fait la grimace et le pose sur la table. « C’est Berthe qui l’a peint, dit-il. En douze minutes. Elle me l’a dit. Je l’ai crue. » Le dossier est accepté.
+
+!retenir Un total peut mentir sur ses parties, une croissance peut cacher un recul, et une seule colonne suffit parfois à le voir. On découpe, on décompose, on contrôle le total, on prévoit avec une fourchette, et l’on propose la solution la moins lourde.
+
+# La fiche de la veille | 5
+
+Minuit approche. L’atelier est vide, le four ronronne à peine. Hyacinthe a une seule page devant elle. Tout le reste est sur l’étagère, entre la farine et le sel. Tendance la regarde, un œil ouvert. Elle n’a jamais passé d’examen de sa vie. Elle a vingt-trois ans, et tout le monde l’écoute.
+
+%base
+# python
+%fichier kiosques.csv
+kiosque;region;ouverture;loyer;couleur
+Luxembourg;Centre;2019-04-01;6200;#0b6fae
+Esch;Sud;2020-09-01;2900;#c98500
+Bettembourg;Sud;2021-03-01;1900;#7a4fb5
+Ettelbruck;Nord;2021-10-01;2100;#0f8f6f
+Belval;Sud;2025-09-01;2400;#d9609c
+Wasserbillig;Est;2026-03-02;1300;#1f9e9e
+%fichier produits.csv
+produit;famille;cout
+Nature;Classique;0.55
+Beurre;Classique;0.78
+Fromage;Garni;1.15
+Cannelle;Sucré;0.95
+Géant;Garni;1.60
+%prepare
+import csv, datetime as _d, random
+def _nanette():
+    g = random.Random(4); n = g.gauss; K = {"Luxembourg": (900, 6.1), "Esch": (420, 8.1), "Bettembourg": (260, 9.2), "Ettelbruck": (330, 9.4), "Belval": (230, 15.5), "Wasserbillig": (150, 18.5)}
+    P = {"Nature": (2.2, 2.3, .42), "Beurre": (2.9, 3.1, .24), "Fromage": (3.4, 3.6, .16), "Cannelle": (3.1, 3.3, .11), "Géant": (4.5, 4.7, .07)}
+    O = {"Belval": _d.date(2025, 9, 1), "Wasserbillig": _d.date(2026, 3, 2)}; fete = (_d.date(2025, 3, 30), _d.date(2026, 3, 15)); hausse = _d.date(2026, 4, 1)
+    v = open("ventes.csv", "w", encoding="utf-8", newline=""); c = open("caisse.csv", "w", encoding="utf-8", newline=""); V = csv.writer(v, delimiter=";", lineterminator="\\n"); C = csv.writer(c, delimiter=";", lineterminator="\\n")
+    V.writerow(["date", "kiosque", "produit", "prix", "vendus", "invendus"]); C.writerow(["date", "kiosque", "clients", "attente", "rupture", "temperature"])
+    j = _d.date(2025, 1, 2)
+    while j <= _d.date(2026, 12, 27):
+        import math
+        t = round(10.5 - 9 * math.cos((j.timetuple().tm_yday - 18) / 365 * 6.283) + n(0, 2.6), 1); w = j.weekday(); a26 = j.year == 2026; ferie = (j.month, j.day) in ((1, 1), (5, 1), (5, 9), (6, 23), (8, 15), (11, 1), (12, 25), (12, 26))
+        for k, (base, perte) in K.items():
+            if j < O.get(k, _d.date(2020, 1, 1)): continue
+            f = {5: .55, 6: .3}.get(w, 1) * (.35 if ferie else 1) * (.8 if j.month in (7, 8) else 1) * (1 - .006 * (t - 10)) * (1.04 if a26 else 1)
+            if j in fete: f = 2.6
+            if j.month == 8 and k in ("Esch", "Belval", "Bettembourg"): f *= .72
+            if k in O: f *= min(1, .55 + .45 * (j - O[k]).days / 150)
+            att = 95 + 70 * f * (k == "Luxembourg") + 25 * f + n(0, 14); rup = g.random() < .06; pe = perte * (.94 if a26 else 1)
+            if k == "Ettelbruck" and j >= _d.date(2026, 6, 1): f *= .84; pe = 2.9; rup = g.random() < .62
+            if k == "Luxembourg" and j >= _d.date(2026, 9, 1): att += 95 * (w < 5); f *= 1 - .16 * min(1, max(0, (j - _d.date(2026, 10, 5)).days / 40))
+            tot = 0
+            for p, (p0, p1, s) in P.items():
+                q = max(1, round(base * s * f * (1.35 if p == "Cannelle" and j.month in (11, 12) else 1) * (1.25 if p == "Géant" and a26 else 1) * (1 + n(0, .1)))); tot += q
+                V.writerow([j, k, p, p1 if j >= hausse else p0, q, max(0, round(q * pe / (100 - pe) * (1 + n(0, .22)) + g.random() - .5))])
+            C.writerow([j, k, round(tot / (1.42 + n(0, .03))), round(max(40, att)), int(rup), t])
+        j += _d.timedelta(1)
+    v.close(); c.close()
+    with open("cartes.csv", "w", encoding="utf-8", newline="") as f:
+        W = csv.writer(f, delimiter=";", lineterminator="\\n"); W.writerow(["carte", "mois_inscription", "mois_achat", "achats"]); no = 1000
+        for m in range(1, 12):
+            for _ in range(round({3: 210, 9: 190}.get(m, 110) + n(0, 9))):
+                no += 1; h = g.random(); garde = (.90 if h > .45 else .62) - (.12 if m == 3 else 0)
+                for x in range(m, 12):
+                    if x > m and g.random() > garde: break
+                    W.writerow([no, f"2026-{m:02d}", f"2026-{x:02d}", 1 + int(g.expovariate(.28))])
+_nanette()
+%fin
+
+## Le chemin, en une ligne
+
+%flux De la question à la décision : Décision > Question > Mesure > Dessin > Écran > Rituel > Décision
+
+## Dix réflexes
+
+1. Pour cent **de quoi** ?
+2. Comparé **à quoi** ?
+3. **Qui manque** dans ce calcul ?
+4. La moyenne cache-t-elle deux groupes ?
+5. Additionner d’abord, diviser ensuite.
+6. Les barres partent de zéro.
+7. Le titre est une phrase avec un verbe.
+8. Une couleur, un métier, et jamais seule.
+9. Est-ce un signal, ou du bruit ?
+10. Qui fait quoi, pour quand ?
+
+## Quel dessin ?
+
+| Verbe | Dessin |
+| Comparer | Barres triées |
+| Suivre | Courbe |
+| Composer | Barres à 100 % |
+| Répartir | Histogramme, boîte |
+| Relier | Nuage de points |
+| Situer | Carte, ronds |
+| Atteindre | Barre et repère |
+| Croiser deux axes | Carte de chaleur |
+
+## Les formules utiles
+
+| Nom | Calcul |
+| Évolution | Après divisé par avant, moins 1 |
+| Base 100 | 100 × valeur / valeur de départ |
+| Effet volume | Écart de quantité × ancien prix moyen |
+| Effet prix | Quantité nouvelle × écart de prix |
+| Limites du bruit | Centre ± 2,66 × saut moyen |
+| Temps de doublement | 70 / taux en % |
+| Seuil de rentabilité | Coûts fixes / marge par unité |
+
+## Les nombres à connaître
+
+| Sujet | Repère |
+| Contraste d’un texte | 4,5 |
+| Contraste d’une forme utile | 3 |
+| Hommes daltoniens | Environ 1 sur 12 |
+| Cartes sur un écran | 7 au plus |
+| Couleurs de catégories | 4 ou 5 |
+| Attente acceptable d’un écran | 3 secondes |
+| Testeurs pour trouver l’essentiel | 5 personnes |
+| Réunion de pilotage | 20 minutes |
+
+## Le droit, en quatre lignes
+
+!luxembourg Données sur des personnes : règlement général sur la protection des données, but précis, strict nécessaire, durée limitée. Surveillance de salariés : article L.261-1 du Code du travail, information préalable, avis possible de la CNPD. Accessibilité : loi du 28 mai 2019 pour le secteur public, loi du 8 mars 2023 pour certains produits et services privés, contrôlée par l’OSAPS. Dans le doute, on relit le texte officiel et l’on demande.
+
+## Le dernier essai
+
+Un dernier graphique à réparer, celui qui les contient tous.
+
+\`\`\`graphe
+consigne La dernière réparation. Vous n'avez plus besoin d'aide.
+titre Pertes par kiosque
+message Wasserbillig et Belval jettent bien plus que les autres
+unité % des bretzels cuits, automne 2026
+types secteurs colonnes barres
+axe 2
+réglages type axe tri couleurs titre
+départ type=colonnes axe=coupé couleurs=toutes
+accent Wasserbillig
+but type=barres axe=zéro tri=oui couleurs=une,accent titre=message
+bravo Voilà. Vous savez lire, dessiner et décider. Allez dormir.
+| Kiosque | Pertes |
+| Belval | 14,6 |
+| Bettembourg | 8,7 |
+| Ettelbruck | 2,9 |
+| Wasserbillig | 17,1 |
+| Esch | 7,7 |
+| Luxembourg | 5,8 |
+\`\`\`
+
+? Dernière question. On vous montre un très beau tableau de bord. Que demandez-vous ?
++ Quelle décision il a changée
+~ Avec quel outil il a été fait
+~ Combien de graphiques il contient
+~ Si l’on peut ajouter une jauge
+> Un écran que personne n’utilise pour décider est un poster. C’est joli aussi, un poster.
+
+?! Fermez le livre. Sur une feuille, écrivez de mémoire les dix réflexes. Combien en trouvez-vous ?
+> Six ou plus : vous êtes prêt. Moins de six : relisez-les une fois, à voix haute, puis recommencez dans dix minutes. Le réflexe que l’on oublie presque toujours est le troisième, « qui manque ? ». C’est logique : on oublie les absents. Écrivez-le en grand, et dormez.
+
+!scene Le matin, sur le quai, Hyacinthe attend le train de sept heures douze. Le kiosque est ouvert. Trois personnes dans la file, deux caisses. Sylvestre lui tend un bretzel nature sans qu’elle demande rien. « Alors, dit-il, l’attente ? » Elle regarde l’horloge, puis la fleuriste, tout au fond, bien tranquille. « Moins de trois minutes », dit-elle. Le train entre en gare. Il est à l’heure. Personne ne pense à le mesurer.
+
+!retenir Un bon chiffre commence par une question et finit par une décision. Entre les deux, on compte juste, on dessine simple, on dit la vérité, et l’on pense à ceux qui manquent.`,"juridictions-du-travail-et-controles-de-l-itm":`# Choisir la bonne aide | 1
 
 Tom a perdu 140 €. Il appelle l’ITM, écrit au tribunal et raconte tout à son voisin. Trois réponses arrivent. Aucune ne parle de la même chose.
 
