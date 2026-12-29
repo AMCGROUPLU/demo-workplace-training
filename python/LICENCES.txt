@@ -1,0 +1,11 @@
+Ce dossier contient des logiciels libres, recopiés sans changement.
+
+Pyodide 314.0.8 (https://pyodide.org) : Mozilla Public License 2.0. Code source : https://github.com/pyodide/pyodide
+Python 3.14.2 (https://www.python.org) : Python Software Foundation License.
+NumPy et pandas : licence BSD à trois clauses.
+Matplotlib : licence Matplotlib (fondée sur la licence PSF).
+tzdata (heures du monde, version de pypi.org) : licence Apache 2.0.
+python-dateutil, pytz, six, cycler, kiwisolver, contourpy, packaging, pyparsing, fonttools, Pillow : licences libres (BSD, MIT, Apache 2.0, HPND).
+
+Le texte complet de chaque licence se trouve dans le fichier .whl correspondant.
+Les sommes de contrôle de pyodide-lock.json sont celles des versions officielles.

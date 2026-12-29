@@ -105200,7 +105200,16497 @@ Vous savez ranger, demander, croiser, vérifier et protéger. Il reste à pratiq
 ~ Un tiers vaut zéro
 > Écrivez \`1.0 / 3\` pour garder les décimales.
 
-!retenir Trois tables, cinquante lignes, dix questions. Le reste du parcours met Python au travail sur les mêmes idées.`,"ia-strategie-et-modeles-economiques":`# L’escalier d’Ottilie | 1
+!retenir Trois tables, cinquante lignes, dix questions. Le reste du parcours met Python au travail sur les mêmes idées.`,"ia-python-pour-l-analyse-de-donnees":`%base
+# python
+%fin
+# Un rucher qui envoie des fichiers | 1
+
+Il est sept heures du matin à Berdorf. Apolline boit son café devant l’ordinateur. Quatre mille lignes viennent d’arriver : le poids de ses vingt-quatre ruches, jour après jour. Côme, son apprenti, regarde l’écran défiler et soupire : « Les abeilles, elles, elles dansent pour expliquer. » Apolline sourit. Elle sait qu’une réponse se cache là-dedans. Une de ses ruches a perdu deux kilos et demi en une seule journée. Laquelle, et pourquoi ?
+
+Ce manuel vous apprend à répondre à ce genre de question. Vous partez de zéro. À la fin, vous ouvrez un fichier, vous le réparez, vous le résumez, vous le dessinez, et vous savez dire si votre réponse tient debout.
+
+## Les Ruchers du Müllerthal
+
+Vous allez suivre une petite entreprise inventée, installée dans une vraie région de rochers et de forêts, à l’est du Luxembourg.
+
+| Qui | Son rôle | Ce qui l’agace |
+| Apolline | Elle dirige les ruchers | Décider sans savoir |
+| Côme | Apprenti apiculteur | Recopier des tableaux |
+| Mme Bourdon | Comptable, deux jours par semaine | Un centime qui manque |
+| Zélie | Elle tient le stand du samedi | Les règles d’écriture |
+| Cannelle | Ânesse, elle porte les cadres | La pluie |
+
+Les vingt-quatre ruches sont réparties sur quatre sites : Berdorf, Beaufort, Echternach et Consdorf. Chacune porte le nom d’une reine : Cléopâtre, Victoria, Zénobie. Sous chaque ruche, une balance mesure le poids. Dedans, un petit capteur mesure la chaleur.
+
+## Pourquoi un langage et pas un tableur ?
+
+Un tableur est un très bon outil. Pour une liste de courses ou un devis, gardez-le. Python devient utile quand l’une de ces choses arrive.
+
+| Situation | Avec un tableur | Avec Python |
+| Le même travail chaque lundi | On refait les clics | On relance le programme |
+| Quatre millions de lignes | Le tableur s’arrête avant | Cela passe |
+| Vingt fichiers à réunir | Vingt copier-coller | Trois lignes |
+| « Comment as-tu calculé ? » | Il faut ouvrir les cellules | Tout est écrit, dans l’ordre |
+| Une erreur découverte | On cherche où | On corrige, on relance |
+
+Le vrai avantage n’est pas la vitesse. C’est la **trace**. Un programme dit exactement ce qui a été fait. Un collègue peut le lire, le vérifier et le relancer.
+
+= Programme : Une suite d’ordres écrits, que l’ordinateur suit du premier au dernier.
+= Python : Langage de programmation créé par Guido van Rossum, publié en 1991, gratuit et ouvert.
+
+## Votre premier programme
+
+Le voici. Il tient en une ligne.
+
+\`\`\`python
+print("Bonjour les abeilles !")
+\`\`\`
+
+\`\`\`resultat
+Bonjour les abeilles !
+\`\`\`
+
+\`print\` veut dire « affiche ». Ce que l’on veut afficher se met entre parenthèses. Le texte se met entre guillemets.
+
+!attention [Essayez vraiment] Sous chaque morceau de code de ce livre, le bouton **Essayer** ouvre un vrai Python, dans la page. Le code est déjà écrit. Changez un mot, relancez, regardez. Vous ne pouvez rien abîmer : le bouton **Remettre** rend le texte de départ. La première fois, il faut quelques secondes, le temps que Python arrive.
+
+Un programme peut avoir plusieurs lignes. Python les lit de haut en bas, une par une.
+
+\`\`\`python
+print("Ruche Zénobie")
+print("Poids hier :", 47.0)
+print("Poids aujourd'hui :", 44.5)
+print("Différence :", 44.5 - 47.0)
+\`\`\`
+
+\`\`\`resultat
+Ruche Zénobie
+Poids hier : 47.0
+Poids aujourd'hui : 44.5
+Différence : -2.5
+\`\`\`
+
+Regardez la dernière ligne. Python a fait le calcul, puis il a affiché le résultat. La virgule sépare les choses à afficher, et \`print\` met un espace entre elles.
+
+? Que fait la ligne \`print("2 + 2")\` ?
++ Elle affiche 2 + 2, tel quel
+~ Elle affiche 4
+~ Elle provoque une erreur
+> Entre guillemets, c’est un texte : Python le recopie sans calculer. Sans guillemets, \`print(2 + 2)\` afficherait 4.
+
+## Un mot pour les humains
+
+Une ligne qui commence par \`#\` n’est pas exécutée. Elle est là pour les humains. On l’appelle un **commentaire**.
+
+\`\`\`python
+# Poids de la récolte de juin, en kilos
+print(14.7 + 11.0 + 17.8)
+\`\`\`
+
+\`\`\`resultat
+43.5
+\`\`\`
+
+Un bon commentaire ne répète pas le code. Il dit ce que l’on ne voit pas : l’unité, la raison, la source.
+
+## Comment ce livre est construit
+
+%flux Le chemin : Le langage > Les fichiers et les programmes > Les tableaux avec pandas > Nettoyer, décrire, montrer > La méthode et les sujets
+
+- **Module 1** : les mots du langage. Vous les réutilisez tout le temps.
+- **Module 2** : lire de vrais fichiers, écrire un vrai petit programme.
+- **Module 3** : pandas, la bibliothèque des tableaux. Le cœur du métier.
+- **Module 4** : réparer des données, les résumer, les dessiner.
+- **Module 5** : travailler proprement, puis deux sujets complets corrigés.
+
+?! Écrivez un programme de trois lignes qui affiche le nom d’une ruche, son site, puis le poids total de deux récoltes de 22,2 kg et 40,1 kg.
+> \`\`\`python
+> print("Ruche Guenièvre")
+> print("Site : Consdorf")
+> print("Récolte totale :", 22.2 + 40.1, "kg")
+> \`\`\`
+> \`\`\`resultat
+> Ruche Guenièvre
+> Site : Consdorf
+> Récolte totale : 62.3 kg
+> \`\`\`
+> Le nombre s’écrit avec un point, jamais avec une virgule. Le texte \`"kg"\` s’ajoute à la fin, après une virgule.
+
+!scene Côme relance le programme pour la dixième fois. « Il répond toujours pareil ! » Apolline lève les yeux : « Oui. C’est même pour cela qu’on l’a embauché. »
+
+!retenir Un programme est une suite d’ordres lus de haut en bas. Il se relance, se relit et se vérifie. \`print\` affiche, les guillemets entourent un texte, \`#\` écrit un mot pour les humains.
+
+# Où Python travaille | 1
+
+Côme veut commencer tout de suite, sur son propre ordinateur. Il cherche « Python » sur Internet et tombe sur dix pages, trois versions, deux logiciels au nom de serpent et une publicité pour des chaussures. « C’est normal, dit Mme Bourdon sans lever la tête. Rangez les chaussures. Pour le reste, il y a quatre endroits, et un seul à la fois suffit. »
+
+## Quatre endroits pour écrire
+
+| Où | Ce que c’est | Pour quoi |
+| Dans cette page | Un Python prêt à l’emploi | Apprendre, essayer |
+| Le terminal | Une fenêtre noire, une ligne à la fois | Un test de deux secondes |
+| Un éditeur | Un logiciel d’écriture pour le code | Un vrai programme |
+| Un carnet | Des cases de code et de texte mêlées | Explorer des données |
+
+Vous pouvez suivre tout ce livre sans rien installer. Le Python de la page est le vrai, pas une imitation. Il tourne **dans votre navigateur** : vos données ne partent nulle part.
+
+= Éditeur de code : Logiciel d’écriture qui colorie le code et souligne les fautes, comme Visual Studio Code.
+= Carnet : Document découpé en cases de code et de texte, où le résultat s’affiche sous chaque case.
+
+## Installer Python chez soi
+
+Le jour où vous voulez travailler sur votre machine, une seule adresse : le site officiel, \`python.org\`. Trois minutes suffisent.
+
+1. Ouvrez \`python.org\`, partie **Downloads**.
+2. Prenez la version proposée en premier : c’est la dernière version stable.
+3. Sous Windows, si une case propose d’ajouter Python au **PATH**, cochez-la.
+4. Ouvrez un terminal et tapez l’ordre ci-dessous. Sur Mac et Linux, écrivez \`python3\`.
+
+\`\`\`python
+# À LIRE : ceci se tape dans le terminal, pas dans la page
+python --version
+\`\`\`
+
+Si un numéro s’affiche, tout va bien.
+
+!attention [Le bon site] Ne téléchargez jamais Python sur un site trouvé dans une publicité. Au bureau, demandez d’abord au service informatique : il a souvent sa propre façon de l’installer, et ses propres règles.
+
+## Une version par an
+
+Une nouvelle version de Python sort chaque année, en octobre. La 3.14 est sortie en octobre 2025, la 3.15 en octobre 2026. Chacune est entretenue pendant cinq ans.
+
+Faut-il courir après la dernière ? Non. Les bases de ce livre sont les mêmes depuis longtemps. Dans la page, vous utilisez la 3.14. Chez vous, le numéro peut être différent. Un seul repère compte : évitez les vieux exemples écrits pour Python 2. Vous les reconnaissez tout de suite, car \`print\` y est écrit sans parenthèses.
+
+## Script, module, bibliothèque
+
+Trois mots reviennent sans cesse.
+
+- Un **script** est un fichier de code. Son nom finit par \`.py\`, comme \`recolte.py\`.
+- Un **module** est un fichier de code que l’on réutilise depuis un autre.
+- Une **bibliothèque** est un gros ensemble de modules, écrit par d’autres et prêt à servir.
+
+Python arrive avec un grand nombre de modules. Ensuite, on ajoute ce dont on a besoin. Pour les données, trois noms suffisent longtemps.
+
+| Bibliothèque | Son métier | Première rencontre |
+| NumPy | Calculer vite sur des milliers de nombres | Module 2 |
+| pandas | Manipuler des tableaux | Module 3 |
+| matplotlib | Dessiner | Module 4 |
+
+## Ce qui se passe quand vous lancez
+
+%flux De votre texte au résultat : Vous écrivez > Python lit tout le texte > Il cherche les fautes d’écriture > Il exécute ligne après ligne > Le résultat s’affiche
+
+Ce détail est utile. Si une parenthèse manque à la dernière ligne, **rien** ne s’exécute, pas même la première. Si le calcul de la ligne 4 est impossible, les lignes 1 à 3 ont déjà travaillé.
+
+\`\`\`python
+# ERREUR
+print("La première ligne travaille")
+print("La deuxième aussi")
+print(10 / 0)
+\`\`\`
+
+\`\`\`resultat
+La première ligne travaille
+La deuxième aussi
+ZeroDivisionError: division by zero
+\`\`\`
+
+Une division par zéro arrête tout, mais seulement au moment où Python y arrive.
+
+? Vous lancez un programme de 40 lignes. Une parenthèse manque à la ligne 38. Que se passe-t-il ?
++ Rien ne s’exécute, et un message signale la faute
+~ Les 37 premières lignes travaillent, puis le programme s’arrête
+~ Python ajoute la parenthèse tout seul
+> Python lit d’abord tout le texte. Une faute d’écriture l’empêche de commencer.
+
+?! Un collègue vous envoie un vieux script. Il contient la ligne \`print "Total"\`. Que lui répondez-vous, et comment corrigez-vous cette ligne ?
+> Ce script a été écrit pour Python 2, qui n’est plus entretenu depuis 2020. Il faut ajouter les parenthèses, puis vérifier le reste du programme.
+> \`\`\`python
+> print("Total")
+> \`\`\`
+> \`\`\`resultat
+> Total
+> \`\`\`
+
+!scene Le soir, l’ordinateur de Côme affiche enfin un numéro de version. Il le montre à Cannelle. L’ânesse éternue. « C’est bien la bonne », conclut Apolline.
+
+!retenir Pour apprendre, la page suffit. Pour travailler chez vous, prenez Python sur \`python.org\`. Python lit tout le texte avant de commencer : une faute d’écriture bloque tout, une erreur de calcul arrête en chemin.
+
+# Calculer | 1
+
+La balance de Cléopâtre indique 78 kilos avant la récolte et 49,4 après. Côme sort sa calculatrice, tape, se trompe, recommence. « Laissez cet objet tranquille, dit Apolline. Vous avez mieux sous les doigts. » Python est d’abord une excellente calculatrice, et celle-ci n’oublie pas ce qu’on lui a demandé.
+
+## Les opérations
+
+\`\`\`python
+print(78 - 49.4)
+print(24 * 7)
+print(695.5 / 24)
+print(2 ** 10)
+\`\`\`
+
+\`\`\`resultat
+28.6
+168
+28.979166666666668
+1024
+\`\`\`
+
+| Signe | Opération | Exemple | Résultat |
+| \`+\` | Ajouter | \`5 + 2\` | 7 |
+| \`-\` | Retirer | \`5 - 2\` | 3 |
+| \`*\` | Multiplier | \`5 * 2\` | 10 |
+| \`/\` | Diviser | \`5 / 2\` | 2.5 |
+| \`//\` | Diviser, garder l’entier | \`5 // 2\` | 2 |
+| \`%\` | Le reste de la division | \`5 % 2\` | 1 |
+| \`**\` | Puissance | \`5 ** 2\` | 25 |
+
+Les deux signes \`//\` et \`%\` vont ensemble. Ils répondent à des questions très concrètes. Apolline a 750 pots à ranger dans des cartons de 12.
+
+\`\`\`python
+pots = 750
+print("Cartons pleins :", pots // 12)
+print("Pots qui restent :", pots % 12)
+\`\`\`
+
+\`\`\`resultat
+Cartons pleins : 62
+Pots qui restent : 6
+\`\`\`
+
+Le reste sert aussi à savoir si un nombre est pair : dans ce cas, \`n % 2\` vaut 0.
+
+## L’ordre des calculs
+
+Python suit les règles de l’école : les puissances, puis les multiplications et les divisions, puis les additions et les soustractions. Les parenthèses passent avant tout.
+
+\`\`\`python
+print(10 + 2 * 3)
+print((10 + 2) * 3)
+\`\`\`
+
+\`\`\`resultat
+16
+36
+\`\`\`
+
+Dans le doute, mettez des parenthèses. Elles ne coûtent rien, et votre lecteur vous remercie.
+
+## Deux sortes de nombres
+
+= Entier : Nombre sans partie décimale, appelé \`int\` en Python.
+= Nombre décimal : Nombre avec un point, appelé \`float\` en Python, gardé avec une précision limitée.
+
+La fonction \`type\` dit à quoi l’on a affaire.
+
+\`\`\`python
+print(type(24))
+print(type(49.4))
+print(type(24 / 6))
+\`\`\`
+
+\`\`\`resultat
+<class 'int'>
+<class 'float'>
+<class 'float'>
+\`\`\`
+
+La division \`/\` rend toujours un nombre décimal, même quand elle tombe juste. Pour passer d’une sorte à l’autre, on utilise \`int\` et \`float\`.
+
+\`\`\`python
+print(int(49.9))
+print(float(24))
+\`\`\`
+
+\`\`\`resultat
+49
+24.0
+\`\`\`
+
+!attention \`int\` ne fait pas un arrondi. Il coupe. 49.9 devient 49.
+
+## La surprise des décimales
+
+La première de ces deux lignes surprend tout le monde, un jour ou l’autre.
+
+\`\`\`python
+print(0.1 + 0.2)
+print(14.7 + 11.0 + 17.8)
+\`\`\`
+
+\`\`\`resultat
+0.30000000000000004
+43.5
+\`\`\`
+
+La seconde tombe juste, la première non. Ce n’est pas une panne. L’ordinateur compte en base deux. Dans cette base, 0,1 ne s’écrit pas exactement, comme un tiers ne s’écrit pas exactement chez nous (0,3333…). L’erreur est minuscule. Elle devient gênante dans deux cas : quand on affiche, et quand on compare.
+
+Pour afficher, on arrondit.
+
+\`\`\`python
+print(round(0.1 + 0.2, 2))
+print(round(695.5 / 24, 1))
+\`\`\`
+
+\`\`\`resultat
+0.3
+29.0
+\`\`\`
+
+\`round\` prend deux choses : le nombre, puis combien de chiffres garder après le point.
+
+!attention [Un arrondi inattendu] \`round(2.5)\` donne 2, et \`round(3.5)\` donne 4. Quand on est pile au milieu, Python va vers le nombre **pair**. C’est voulu : sur des milliers d’arrondis, les erreurs se compensent. Pour l’argent, on fait autrement, et un chapitre entier y est consacré.
+
+## Les grands nombres
+
+Pour lire quarante mille ou un million d’un coup d’œil, glissez des traits bas. Python les ignore.
+
+\`\`\`python
+abeilles = 24 * 40_000
+print(abeilles)
+print(abs(-2.5), max(47.0, 44.5), min(47.0, 44.5))
+\`\`\`
+
+\`\`\`resultat
+960000
+2.5 47.0 44.5
+\`\`\`
+
+\`abs\` retire le signe moins. \`max\` et \`min\` rendent le plus grand et le plus petit.
+
+? Une fête accueille 75 visiteurs. Chaque visite prend 8 personnes au plus. Quel calcul donne le nombre de visites **complètes** ?
++ \`75 // 8\`
+~ \`75 / 8\`
+~ \`75 % 8\`
+> \`75 // 8\` donne 9 visites complètes. \`75 % 8\` donne les 3 personnes qui restent, et \`75 / 8\` donne 9.375.
+
+?! Une ruche pèse 65,7 kg le 2 juillet et 53,1 kg après la récolte du 10 août. On a retiré 37 kg de miel. Combien la ruche a-t-elle gagné entre les deux dates, si l’on ne compte pas la récolte ? Donnez le gain par jour, avec deux chiffres. Il s’est écoulé 39 jours.
+> Sans la récolte, la ruche pèserait 53,1 + 37 kg. On retire le poids de départ, puis on divise par le nombre de jours.
+> \`\`\`python
+> gain = 53.1 + 37 - 65.7
+> print(round(gain, 1))
+> print(round(gain / 39, 2))
+> \`\`\`
+> \`\`\`resultat
+> 24.4
+> 0.63
+> \`\`\`
+
+!scene Mme Bourdon regarde \`0.30000000000000004\` pendant une longue minute. « Je savais bien que les machines trichaient sur les centimes. » Elle note le chiffre dans son cahier, au feutre rouge.
+
+!retenir \`/\` divise, \`//\` compte les paquets pleins, \`%\` donne le reste. Les décimales ont une précision limitée : on arrondit avec \`round\` au moment d’afficher, pas avant.
+
+# Donner un nom | 1
+
+Sur l’étagère de l’atelier, il y a des bocaux. Celui de gauche contient des clous. Celui de droite aussi, mais l’étiquette dit « Vis ». Chaque semaine, Côme se trompe. « Le contenu ne pose pas de problème, remarque Apolline. C’est l’étiquette. » En programmation, c’est exactement pareil.
+
+## Une boîte et son étiquette
+
+\`\`\`python
+poids_hier = 47.0
+poids_aujourdhui = 44.5
+perte = poids_hier - poids_aujourdhui
+print(perte)
+\`\`\`
+
+\`\`\`resultat
+2.5
+\`\`\`
+
+= Variable : Nom donné à une valeur, pour la retrouver plus loin dans le programme.
+= Affectation : Action de donner une valeur à une variable, avec le signe \`=\`.
+
+Le signe \`=\` ne veut pas dire « est égal à ». Il veut dire « **prend la valeur** ». On le lit de droite à gauche : Python calcule ce qui est à droite, puis colle l’étiquette de gauche sur le résultat.
+
+C’est pour cela que la ligne suivante a un sens, alors qu’elle choquerait un professeur de mathématiques.
+
+\`\`\`python
+ruches = 24
+ruches = ruches + 2
+print(ruches)
+\`\`\`
+
+\`\`\`resultat
+26
+\`\`\`
+
+Python calcule \`24 + 2\`, puis déplace l’étiquette \`ruches\` sur 26. L’ancienne valeur est oubliée. Il existe un raccourci pour ce geste.
+
+| On écrit | Cela veut dire |
+| \`total += 5\` | \`total = total + 5\` |
+| \`total -= 5\` | \`total = total - 5\` |
+| \`total *= 2\` | \`total = total * 2\` |
+
+## Les règles d’un nom
+
+| Règle | Bon | Mauvais |
+| Lettres, chiffres, trait bas | \`poids_net\` | \`poids net\` |
+| Pas de chiffre au début | \`ruche2\` | \`2ruche\` |
+| Pas un mot du langage | \`site\` | \`for\` |
+| Minuscules par habitude | \`recolte\` | \`RECOLTE\` |
+
+Les accents sont autorisés, mais beaucoup d’équipes les évitent. Un clavier étranger ne les trouve pas facilement. Dans ce livre, les noms sont écrits sans accent.
+
+Python fait la différence entre majuscules et minuscules. \`Site\` et \`site\` sont deux boîtes différentes.
+
+## Un nom qui parle
+
+Comparez ces deux programmes. Ils font la même chose.
+
+\`\`\`python
+a = 592
+b = 0.5
+c = a * b
+print(c)
+\`\`\`
+
+\`\`\`resultat
+296.0
+\`\`\`
+
+\`\`\`python
+pots_vendus = 592
+kilos_par_pot = 0.5
+kilos_vendus = pots_vendus * kilos_par_pot
+print(kilos_vendus)
+\`\`\`
+
+\`\`\`resultat
+296.0
+\`\`\`
+
+Le second n’a pas besoin de commentaire. Dans six mois, vous le comprendrez encore. Une bonne habitude : mettre **l’unité** dans le nom quand on peut se tromper. \`duree_min\`, \`prix_ttc\`, \`poids_kg\`.
+
+!exemple Un programme mélangeait des grammes et des kilos. Personne ne l’avait vu, car la variable s’appelait \`p\`. Rebaptisée \`p_grammes\`, l’erreur a sauté aux yeux en deux minutes.
+
+## Voir ce qu’il y a dans la boîte
+
+Quand un programme surprend, le premier réflexe est d’afficher.
+
+\`\`\`python
+site = "Echternach"
+print(site)
+print(type(site))
+print(f"{site = }")
+\`\`\`
+
+\`\`\`resultat
+Echternach
+<class 'str'>
+site = 'Echternach'
+\`\`\`
+
+La dernière écriture est très pratique pour chercher une erreur : elle affiche le nom **et** la valeur. Vous verrez bientôt ce que signifie ce \`f\`.
+
+## Deux valeurs d’un coup
+
+On peut remplir plusieurs boîtes sur une ligne. On peut même échanger deux valeurs.
+
+\`\`\`python
+gauche, droite = "clous", "vis"
+gauche, droite = droite, gauche
+print(gauche, droite)
+\`\`\`
+
+\`\`\`resultat
+vis clous
+\`\`\`
+
+## L’erreur la plus fréquente
+
+Utiliser un nom qui n’existe pas encore, ou mal écrit.
+
+\`\`\`python
+# ERREUR
+recolte_juin = 208.0
+print(recolte_juim)
+\`\`\`
+
+\`\`\`resultat
+NameError: name 'recolte_juim' is not defined
+\`\`\`
+
+Python dit \`NameError\` : « je ne connais pas ce nom ». Neuf fois sur dix, c’est une lettre. Relisez le nom, lettre après lettre, et cherchez l’endroit où vous l’avez créé.
+
+? Après ces trois lignes, que vaut \`y\` ? \`x = 5\`, puis \`y = x\`, puis \`x = 8\`.
++ 5
+~ 8
+~ 13
+> \`y\` a reçu la valeur 5 à la deuxième ligne. Changer \`x\` ensuite déplace l’étiquette \`x\`, pas l’étiquette \`y\`.
+
+?! Un pot de miel de tilleul coûte 12,50 €. La TVA luxembourgeoise sur l’alimentation est de 3 %, déjà comprise dans le prix. Écrivez un programme avec des noms clairs qui affiche le prix hors taxe et la taxe, arrondis au centime.
+> On divise le prix par 1,03. La taxe est la différence.
+> \`\`\`python
+> prix_ttc = 12.50
+> taux_tva = 0.03
+> prix_ht = prix_ttc / (1 + taux_tva)
+> tva = prix_ttc - prix_ht
+> print("Hors taxe :", round(prix_ht, 2))
+> print("TVA :", round(tva, 2))
+> \`\`\`
+> \`\`\`resultat
+> Hors taxe : 12.14
+> TVA : 0.36
+> \`\`\`
+
+!scene Apolline a refait toutes les étiquettes de l’atelier. Côme ouvre le bocal « Vis » et trouve des vis. Il a l’air presque déçu.
+
+!retenir Une variable est une étiquette collée sur une valeur. \`=\` se lit « prend la valeur ». Un bon nom dit ce que c’est, et dans quelle unité.
+
+# Écrire et couper des textes | 1
+
+Le capteur de la ruche Zénobie envoie ses messages dans un drôle de format : \`ECH-R17-2026-05-17-44.5\`. Le site, la ruche, la date et le poids, tout collé. Côme veut les séparer à la main. Il y a quatre mille messages. Apolline lui prend doucement la souris.
+
+## Un texte est une suite de lettres
+
+= Chaîne de caractères : Un texte pour Python, entre guillemets, appelé \`str\`.
+
+On écrit un texte entre guillemets doubles ou simples. Les deux marchent. Les doubles sont plus pratiques en français, à cause de l’apostrophe.
+
+\`\`\`python
+nom = "Zénobie"
+phrase = "L'essaim s'est posé sur le pommier."
+print(len(nom))
+print(len(phrase))
+\`\`\`
+
+\`\`\`resultat
+7
+35
+\`\`\`
+
+\`len\` compte les caractères, espaces compris.
+
+## Coller et répéter
+
+\`\`\`python
+prenom = "Côme"
+print("Bonjour " + prenom + " !")
+print("bzz " * 3)
+\`\`\`
+
+\`\`\`resultat
+Bonjour Côme !
+bzz bzz bzz
+\`\`\`
+
+Attention : on ne peut pas coller un texte et un nombre.
+
+\`\`\`python
+# ERREUR
+print("Ruches : " + 24)
+\`\`\`
+
+\`\`\`resultat
+TypeError: can only concatenate str (not "int") to str
+\`\`\`
+
+Le message veut dire : « je sais coller un texte à un texte, pas un entier à un texte ». Il faut transformer le nombre en texte avec \`str(24)\`. Dans l’autre sens, \`int("24")\` et \`float("44.5")\` changent un texte en nombre.
+
+!attention [Le piège du faux nombre] \`"24"\` entre guillemets n’est pas un nombre. \`"24" * 2\` donne \`"2424"\`, sans la moindre erreur. C’est l’un des grands pièges des fichiers : tout y arrive sous forme de texte.
+
+## Chaque lettre a un numéro
+
+Python compte à partir de **zéro**. La première lettre porte le numéro 0.
+
+\`\`\`python
+code = "ECH-R17"
+print(code[0])
+print(code[4])
+print(code[-1])
+\`\`\`
+
+\`\`\`resultat
+E
+R
+7
+\`\`\`
+
+Un numéro négatif compte depuis la fin : \`-1\` est la dernière lettre.
+
+On prend un morceau avec deux points. Le premier numéro est compris, le second ne l’est **pas**.
+
+\`\`\`python
+message = "ECH-R17-2026-05-17-44.5"
+print(message[0:3])
+print(message[4:7])
+print(message[8:18])
+print(message[19:])
+\`\`\`
+
+\`\`\`resultat
+ECH
+R17
+2026-05-17
+44.5
+\`\`\`
+
+| On écrit | On obtient |
+| \`t[0:3]\` | Les trois premiers caractères |
+| \`t[:3]\` | La même chose |
+| \`t[3:]\` | Tout, à partir du quatrième |
+| \`t[-4:]\` | Les quatre derniers |
+
+Une astuce pour retenir : la longueur du morceau est la différence des deux numéros. \`t[4:7]\` a trois lettres, car 7 moins 4 font 3.
+
+## Couper avec un séparateur
+
+Compter les lettres est fragile. Si un site s’écrit avec quatre lettres, tout se décale. Mieux vaut couper **là où il y a un signe**.
+
+\`\`\`python
+ligne = "R17;2026-05-17;44.5;34.8"
+morceaux = ligne.split(";")
+print(morceaux)
+print(float(morceaux[2]) + 1)
+\`\`\`
+
+\`\`\`resultat
+['R17', '2026-05-17', '44.5', '34.8']
+45.5
+\`\`\`
+
+\`split\` rend une **liste** de textes. On prend celui que l’on veut avec son numéro. L’inverse s’appelle \`join\` : il recolle.
+
+\`\`\`python
+print(" / ".join(["Berdorf", "Beaufort", "Consdorf"]))
+\`\`\`
+
+\`\`\`resultat
+Berdorf / Beaufort / Consdorf
+\`\`\`
+
+## La boîte à outils du texte
+
+= Méthode : Fonction attachée à une valeur, que l’on appelle avec un point, comme \`nom.upper()\`.
+
+| Méthode | Ce qu’elle fait |
+| \`t.strip()\` | Enlève les espaces au début et à la fin |
+| \`t.lower()\`, \`t.upper()\` | Tout en minuscules, tout en majuscules |
+| \`t.title()\` | Une majuscule à chaque mot |
+| \`t.replace("a", "b")\` | Remplace tous les « a » par des « b » |
+| \`t.startswith("R")\` | Le texte commence-t-il par « R » ? |
+| \`t.count("e")\` | Combien de fois « e » ? |
+| \`t.find("-")\` | À quel numéro se trouve le tiret ? |
+
+\`\`\`python
+saisie = "   miel de TILLEUL  "
+propre = saisie.strip().lower()
+print(propre)
+print(propre.capitalize())
+print("tilleul" in propre)
+\`\`\`
+
+\`\`\`resultat
+miel de tilleul
+Miel de tilleul
+True
+\`\`\`
+
+On peut enchaîner : \`strip\` d’abord, \`lower\` ensuite. Le mot \`in\` demande si un texte en contient un autre.
+
+!attention Une méthode de texte ne change jamais le texte de départ. Elle en rend un **nouveau**. Écrire \`saisie.strip()\` seul sur une ligne ne sert à rien. Il faut garder la réponse : \`saisie = saisie.strip()\`.
+
+? Que donne \`"12,50".replace(",", ".")\` ?
++ Le texte 12.50
+~ Le nombre 12.5
+~ Une erreur, car il y a une virgule
+> \`replace\` rend toujours un texte. Pour calculer, il faut encore l’envelopper : \`float("12,50".replace(",", "."))\`.
+
+?! Zélie a noté : \`  Hydromel : 16,00 €\`. Écrivez les lignes qui en tirent le nom du produit et le prix, sous forme de nombre.
+> On coupe au signe « : ». On nettoie ensuite chaque morceau.
+> \`\`\`python
+> note = "  Hydromel : 16,00 €"
+> nom, prix = note.split(":")
+> nom = nom.strip()
+> prix = float(prix.replace("€", "").replace(",", ".").strip())
+> print(nom)
+> print(prix * 2)
+> \`\`\`
+> \`\`\`resultat
+> Hydromel
+> 32.0
+> \`\`\`
+
+!scene Les quatre mille messages sont découpés avant la fin du café. Côme demande ce qu’il va faire de sa matinée. Cannelle, elle, a une idée : elle regarde la brosse.
+
+!retenir Un texte se numérote à partir de zéro. \`split\` coupe, \`join\` recolle, \`strip\` enlève les espaces, \`replace\` remplace. Un nombre lu dans un fichier est un texte, tant que vous ne l’avez pas converti.
+
+# Des phrases à trous | 1
+
+Chaque lundi, Mme Bourdon reçoit le même courriel : « Cette semaine, la récolte est de… kilos, soit… euros. » Chaque lundi, Côme remplit les trous à la main. Lundi dernier, il a inversé les deux nombres. Mme Bourdon a cru pendant une heure que le miel se vendait trente centimes le kilo.
+
+## Le f devant les guillemets
+
+\`\`\`python
+kilos = 179.0
+site = "Berdorf"
+print(f"À {site}, la récolte est de {kilos} kg.")
+\`\`\`
+
+\`\`\`resultat
+À Berdorf, la récolte est de 179.0 kg.
+\`\`\`
+
+= Phrase f : Texte précédé de la lettre \`f\`, où chaque accolade est remplacée par la valeur qu’elle contient.
+
+Dans les accolades, on met un nom, mais aussi un calcul.
+
+\`\`\`python
+pots = 750
+print(f"{pots} pots font {pots // 12} cartons et {pots % 12} pots seuls.")
+\`\`\`
+
+\`\`\`resultat
+750 pots font 62 cartons et 6 pots seuls.
+\`\`\`
+
+Comparez avec l’ancienne façon : \`"À " + site + ", la récolte est de " + str(kilos) + " kg."\`. La phrase f se lit comme une phrase. C’est aujourd’hui l’écriture normale.
+
+## Choisir le nombre de décimales
+
+Après la valeur, deux points, puis un **format**.
+
+\`\`\`python
+moyenne = 695.5 / 24
+print(f"{moyenne}")
+print(f"{moyenne:.1f}")
+print(f"{moyenne:.0f}")
+\`\`\`
+
+\`\`\`resultat
+28.979166666666668
+29.0
+29
+\`\`\`
+
+\`.1f\` se lit : « un chiffre après le point ». La valeur gardée en mémoire ne change pas, seul l’affichage est arrondi.
+
+| Format | Effet | Exemple |
+| \`:.2f\` | Deux décimales | 1234.57 |
+| \`:,.2f\` | Et des milliers séparés | 1,234.57 |
+| \`:.0f\` | Aucune décimale | 1235 |
+| \`:.1%\` | Pourcentage | 48.2% |
+| \`:>10\` | Collé à droite, sur 10 signes | Pour aligner |
+| \`:03d\` | Un entier sur 3 chiffres | 007 |
+
+Le format \`%\` multiplie par cent tout seul. On lui donne une part, entre 0 et 1.
+
+\`\`\`python
+vendus, recoltes = 335.0, 695.5
+print(f"Part du miel vendue : {vendus / recoltes:.1%}")
+print(f"Ruche R{7:02d}")
+\`\`\`
+
+\`\`\`resultat
+Part du miel vendue : 48.2%
+Ruche R07
+\`\`\`
+
+## Des nombres à la française
+
+Python écrit les nombres à l’anglaise : une virgule pour les milliers, un point pour les décimales. Pour un courrier français, on échange les signes.
+
+\`\`\`python
+montant = 13730.5
+texte = f"{montant:,.2f}".replace(",", " ").replace(".", ",")
+print(texte + " €")
+\`\`\`
+
+\`\`\`resultat
+13 730,50 €
+\`\`\`
+
+L’ordre compte. Si l’on changeait d’abord le point en virgule, les deux signes seraient mélangés.
+
+## Aligner des colonnes
+
+Les signes \`<\`, \`>\` et \`^\` collent à gauche, à droite ou au centre.
+
+\`\`\`python
+print(f"{'Ruche':<12}{'Kilos':>8}")
+print(f"{'Guenièvre':<12}{59.9:>8.1f}")
+print(f"{'Néfertiti':<12}{3.6:>8.1f}")
+\`\`\`
+
+\`\`\`resultat
+Ruche          Kilos
+Guenièvre       59.9
+Néfertiti        3.6
+\`\`\`
+
+Remarquez les apostrophes simples à l’intérieur : elles évitent de se mélanger avec les guillemets de la phrase.
+
+## Un texte sur plusieurs lignes
+
+Trois guillemets ouvrent un texte qui peut aller à la ligne.
+
+\`\`\`python
+kilos, euros = 208.0, 4576
+message = f"""Bonjour Madame Bourdon,
+
+Récolte de juin : {kilos:.1f} kg.
+Valeur estimée : {euros} €.
+
+Apolline"""
+print(message)
+\`\`\`
+
+\`\`\`resultat
+Bonjour Madame Bourdon,
+
+Récolte de juin : 208.0 kg.
+Valeur estimée : 4576 €.
+
+Apolline
+\`\`\`
+
+Il existe aussi des signes spéciaux : \`\\n\` passe à la ligne, \`\\t\` pose une tabulation.
+
+!attention [Les chemins de Windows] Dans \`"C:\\notes"\`, Python lit \`\\n\` et passe à la ligne. Écrivez \`r"C:\\notes"\` avec un \`r\` devant, ou utilisez des barres normales : \`"C:/notes"\`.
+
+? \`part\` vaut 0.0731. Quelle écriture affiche 7.3% ?
++ \`f"{part:.1%}"\`
+~ \`f"{part:.1f}%"\`
+~ \`f"{part}%"\`
+> \`.1%\` multiplie par cent et ajoute le signe. La deuxième écriture donnerait 0.1%, la troisième 0.0731%.
+
+?! Écrivez une phrase f qui affiche, à partir de \`ruche = "Radegonde"\`, \`avant = 89.3\` et \`apres = 49.8\` : « Radegonde : 89.3 kg, puis 49.8 kg, soit -39.5 kg (-44.2%). »
+> Le premier calcul est une différence, le second une part.
+> \`\`\`python
+> ruche, avant, apres = "Radegonde", 89.3, 49.8
+> e = apres - avant
+> p = e / avant
+> print(f"{ruche} : {avant} kg, puis {apres} kg, soit {e:.1f} kg ({p:.1%}).")
+> \`\`\`
+> \`\`\`resultat
+> Radegonde : 89.3 kg, puis 49.8 kg, soit -39.5 kg (-44.2%).
+> \`\`\`
+
+!scene Le courriel du lundi part maintenant tout seul, avec les bons nombres dans les bons trous. Mme Bourdon répond en trois mots : « Enfin. Merci. Continuez. »
+
+!retenir Un \`f\` devant les guillemets, des accolades dans la phrase. Après deux points, le format : \`.2f\` pour deux décimales, \`.1%\` pour un pourcentage, \`>8\` pour aligner.
+
+# Vrai ou faux | 1
+
+« La ruche est-elle en danger ? » demande Apolline. Côme commence une longue phrase. Elle l’arrête : « Oui ou non ? » Un programme pose la même sorte de question, des milliers de fois. Il n’accepte que deux réponses.
+
+## Une question, deux réponses
+
+\`\`\`python
+poids = 44.5
+print(poids < 45)
+print(poids == 45)
+\`\`\`
+
+\`\`\`resultat
+True
+False
+\`\`\`
+
+= Booléen : Valeur qui ne peut être que \`True\` (vrai) ou \`False\` (faux).
+
+Le mot vient du mathématicien George Boole. \`True\` et \`False\` prennent une majuscule et pas de guillemets.
+
+| Signe | Question |
+| \`==\` | Est-ce égal ? |
+| \`!=\` | Est-ce différent ? |
+| \`<\` et \`<=\` | Plus petit ? Plus petit ou égal ? |
+| \`>\` et \`>=\` | Plus grand ? Plus grand ou égal ? |
+
+!attention \`=\` range une valeur. \`==\` pose une question. C’est la confusion la plus célèbre du métier.
+
+On peut encadrer une valeur, comme à l’école.
+
+\`\`\`python
+coeur = 34.8
+print(34 <= coeur <= 36)
+\`\`\`
+
+\`\`\`resultat
+True
+\`\`\`
+
+Le cœur d’une ruche en bonne santé reste autour de 35 degrés, là où grandissent les jeunes abeilles.
+
+## Comparer des textes
+
+\`\`\`python
+print("Berdorf" == "berdorf")
+print("Berdorf".lower() == "berdorf")
+print("Beaufort" < "Berdorf")
+\`\`\`
+
+\`\`\`resultat
+False
+True
+True
+\`\`\`
+
+Python voit une différence entre la majuscule et la minuscule. Avant de comparer deux textes venus de l’extérieur, nettoyez-les. Le signe \`<\` range par ordre alphabétique, avec un défaut : les majuscules passent avant les minuscules, et les lettres accentuées passent après toutes les autres.
+
+## Réunir plusieurs questions
+
+| Mot | Vrai quand | Exemple |
+| \`and\` | Les deux sont vraies | Légère **et** froide |
+| \`or\` | Au moins une est vraie | Légère **ou** froide |
+| \`not\` | La question est fausse | **Pas** malade |
+
+\`\`\`python
+poids, coeur, traitee = 33.0, 33.4, False
+print(poids < 35 and coeur < 34)
+print(poids < 30 or coeur < 34)
+print(not traitee)
+\`\`\`
+
+\`\`\`resultat
+True
+True
+True
+\`\`\`
+
+Quand vous mélangez \`and\` et \`or\`, mettez des parenthèses. Sans elles, \`and\` passe d’abord, et le résultat surprend.
+
+\`\`\`python
+samedi, soleil, vacances = False, False, True
+print(vacances or samedi and soleil)
+print((vacances or samedi) and soleil)
+\`\`\`
+
+\`\`\`resultat
+True
+False
+\`\`\`
+
+!exemple [La faute classique] On écrit parfois \`if site == "Berdorf" or "Beaufort"\`. C’est toujours vrai ! Python lit deux questions : « le site est-il Berdorf ? » et « le texte Beaufort est-il rempli ? ». Écrivez \`site == "Berdorf" or site == "Beaufort"\`, ou mieux, \`site in ["Berdorf", "Beaufort"]\`.
+
+## Le mot in
+
+\`in\` demande si une valeur se trouve dans un ensemble de valeurs.
+
+\`\`\`python
+site = "Consdorf"
+print(site in ["Berdorf", "Beaufort"])
+print(site not in ["Berdorf", "Beaufort"])
+\`\`\`
+
+\`\`\`resultat
+False
+True
+\`\`\`
+
+## Le vide vaut faux
+
+Dans une question, Python traite certaines valeurs comme fausses : \`0\`, un texte vide \`""\`, une liste vide \`[]\` et \`None\`.
+
+= None : Valeur spéciale qui veut dire « rien » ou « on ne sait pas ».
+
+\`\`\`python
+print(bool(0), bool(""), bool(None))
+print(bool(3), bool("non"), bool(" "))
+\`\`\`
+
+\`\`\`resultat
+False False False
+True True True
+\`\`\`
+
+Regardez la seconde ligne : le texte \`"non"\` est **vrai**, car il n’est pas vide. Python ne lit pas le français. Pour savoir si une valeur manque, posez la question exacte : \`poids is None\`.
+
+## Comparer des décimales
+
+\`\`\`python
+print(0.1 + 0.2 == 0.3)
+print(abs(0.1 + 0.2 - 0.3) < 0.001)
+\`\`\`
+
+\`\`\`resultat
+False
+True
+\`\`\`
+
+Vous vous rappelez la petite erreur des décimales. Entre deux nombres à virgule, on ne demande pas « est-ce égal ? », on demande « est-ce assez proche ? ».
+
+? \`poids = 40\`, \`coeur = 33\`. Que vaut \`poids > 35 and coeur > 34\` ?
++ \`False\`
+~ \`True\`
+~ Une erreur
+> La première question est vraie, la seconde est fausse. Avec \`and\`, une seule réponse fausse suffit à tout rendre faux.
+
+?! Une ruche est « à surveiller » si elle pèse moins de 35 kg, ou si son cœur est sous 34 degrés alors qu’elle n’est pas en travaux. Écrivez cette question avec \`poids = 41.0\`, \`coeur = 33.6\`, \`travaux = False\`.
+> On met des parenthèses autour de la seconde partie, même si Python n’en a pas besoin : le lecteur, lui, en a besoin.
+> \`\`\`python
+> poids, coeur, travaux = 41.0, 33.6, False
+> print(poids < 35 or (coeur < 34 and not travaux))
+> \`\`\`
+> \`\`\`resultat
+> True
+> \`\`\`
+
+!scene « Alors, elle est en danger ? » redemande Apolline. Côme regarde l’écran : \`True\`. Il attrape sa vareuse. Pour une fois, il n’a pas fait de phrase.
+
+!retenir Une comparaison rend \`True\` ou \`False\`. \`==\` compare, \`=\` range. On relie les questions avec \`and\`, \`or\` et \`not\`, et on protège l’ordre avec des parenthèses.
+
+# Si, alors, sinon | 1
+
+Chaque matin d’avril, Côme fait la tournée avec une fiche cartonnée. « Moins de 32 kilos : donner du sirop. Entre 32 et 36 : surveiller. Au-dessus : laisser tranquille. » Un matin, il lit la fiche à l’envers et nourrit la plus grosse ruche de Consdorf. Les abeilles sont ravies. Apolline, moins.
+
+## Une décision
+
+\`\`\`python
+poids = 31.2
+if poids < 32:
+    print("Donner du sirop")
+\`\`\`
+
+\`\`\`resultat
+Donner du sirop
+\`\`\`
+
+Trois choses comptent dans cette écriture.
+
+1. Le mot \`if\`, suivi d’une question.
+2. Les **deux points** au bout de la ligne.
+3. Le **décalage** de la ligne suivante, quatre espaces.
+
+= Indentation : Décalage d’une ligne vers la droite, qui montre qu’elle dépend de la ligne au-dessus.
+
+En Python, le décalage n’est pas de la décoration. C’est lui qui dit où commence et où finit la décision.
+
+\`\`\`python
+poids = 40
+if poids < 32:
+    print("Donner du sirop")
+    print("Noter la date")
+print("Ruche suivante")
+\`\`\`
+
+\`\`\`resultat
+Ruche suivante
+\`\`\`
+
+Les deux lignes décalées n’ont pas travaillé. La dernière n’est pas décalée : elle travaille dans tous les cas.
+
+## Sinon, et sinon si
+
+\`\`\`python
+poids = 34.5
+if poids < 32:
+    conseil = "donner du sirop"
+elif poids < 36:
+    conseil = "surveiller"
+else:
+    conseil = "laisser tranquille"
+print(f"{poids} kg : {conseil}")
+\`\`\`
+
+\`\`\`resultat
+34.5 kg : surveiller
+\`\`\`
+
+\`elif\` est la contraction de l’anglais « else if ». On peut en mettre autant que l’on veut. \`else\` ramasse tout le reste, et il est facultatif.
+
+%flux Python descend et s’arrête à la première porte ouverte : Moins de 32 ? > Moins de 36 ? > Tout le reste
+
+Comme Python s’arrête à la première réponse vraie, il est inutile d’écrire \`elif 32 <= poids < 36\`. Si l’on arrive à cette ligne, c’est que le poids est déjà d’au moins 32.
+
+## L’ordre fait tout
+
+Regardez ce programme. Il ne plante pas. Il est faux.
+
+\`\`\`python
+poids = 31.2
+if poids < 36:
+    print("surveiller")
+elif poids < 32:
+    print("donner du sirop")
+\`\`\`
+
+\`\`\`resultat
+surveiller
+\`\`\`
+
+La ruche a faim, mais la première porte était déjà ouverte. Rangez vos questions de la **plus stricte** à la plus large.
+
+!attention Les erreurs les plus chères ne font pas de bruit. Le programme tourne, affiche quelque chose, et se trompe. Testez toujours une décision avec une valeur de chaque côté de la limite, et avec la limite elle-même.
+
+| Poids testé | Réponse attendue | Pourquoi ce test |
+| 31.9 | Donner du sirop | Juste en dessous |
+| 32 | Surveiller | Pile sur la limite |
+| 35.9 | Surveiller | Juste en dessous |
+| 36 | Laisser tranquille | Pile sur la limite |
+
+## Une décision dans une décision
+
+\`\`\`python
+poids, mois = 30.8, 7
+if poids < 32:
+    if mois in [10, 11, 12, 1, 2]:
+        print("Urgent : pas de fleurs avant mars")
+    else:
+        print("Vérifier la reine")
+\`\`\`
+
+\`\`\`resultat
+Vérifier la reine
+\`\`\`
+
+Deux étages, cela va. À partir de trois, le lecteur se perd. Essayez alors de réunir les questions avec \`and\`, ou de traiter d’abord les cas simples.
+
+## La décision en une ligne
+
+Pour choisir entre deux valeurs, il existe une forme courte.
+
+\`\`\`python
+kilos = 1
+mot = "kilo" if kilos < 2 else "kilos"
+print(f"{kilos} {mot}")
+\`\`\`
+
+\`\`\`resultat
+1 kilo
+\`\`\`
+
+Elle se lit comme du français : « kilo **si** moins de deux, **sinon** kilos ». Gardez-la pour des choix simples.
+
+## Quand une valeur manque
+
+Une pesée peut être absente. La balance de Néfertiti a eu une panne de pile en juillet. Posez cette question en premier, sinon la comparaison échoue.
+
+\`\`\`python
+poids = None
+if poids is None:
+    print("Pas de mesure : aller voir sur place")
+elif poids < 32:
+    print("Donner du sirop")
+\`\`\`
+
+\`\`\`resultat
+Pas de mesure : aller voir sur place
+\`\`\`
+
+? \`note = 15\`. Le programme écrit : \`if note > 10: print("A")\`, puis, sur une ligne non décalée, \`if note > 12: print("B")\`. Que voit-on ?
++ A, puis B
+~ A seulement
+~ B seulement
+> Ce sont deux \`if\` séparés, pas un \`if\` et un \`elif\`. Chacun pose sa question. Avec \`elif\`, on ne verrait que A.
+
+?! Le stand du samedi accorde une remise : 10 % à partir de 6 pots, 15 % à partir de 12 pots. Calculez le prix de 12 pots à 11 €.
+> On commence par la condition la plus stricte.
+> \`\`\`python
+> pots, prix = 12, 11
+> if pots >= 12:
+>     remise = 0.15
+> elif pots >= 6:
+>     remise = 0.10
+> else:
+>     remise = 0
+> total = pots * prix * (1 - remise)
+> print(f"{total:.2f} €")
+> \`\`\`
+> \`\`\`resultat
+> 112.20 €
+> \`\`\`
+
+!scene Côme a jeté la fiche cartonnée. Le programme lit le poids et donne le conseil. La grosse ruche de Consdorf, elle, a repris l’habitude du sirop. Elle attend.
+
+!retenir \`if\`, \`elif\`, \`else\`, deux points, quatre espaces. Python prend la première porte ouverte : rangez les questions de la plus stricte à la plus large, et testez les limites.
+
+# Des valeurs à la file | 1
+
+Le jeudi, la ruche Zénobie pèse 46,8 kilos. Le vendredi 47,0. Le samedi 47,0. Le dimanche 44,5. Côme a créé quatre variables : \`poids1\`, \`poids2\`, \`poids3\`, \`poids4\`. « Et pour les six mois de l’été ? » demande Apolline. Il compte sur ses doigts, puis il efface tout.
+
+## Une liste
+
+\`\`\`python
+poids = [46.8, 47.0, 47.0, 44.5]
+print(poids)
+print(len(poids))
+\`\`\`
+
+\`\`\`resultat
+[46.8, 47.0, 47.0, 44.5]
+4
+\`\`\`
+
+= Liste : Suite de valeurs rangées dans l’ordre, entre crochets, appelée \`list\` en Python.
+
+Une liste peut contenir des nombres, des textes, et même d’autres listes. Elle peut être vide : \`[]\`.
+
+## Prendre une valeur
+
+Les règles sont les mêmes que pour les lettres d’un texte. On compte à partir de zéro.
+
+\`\`\`python
+sites = ["Berdorf", "Beaufort", "Echternach", "Consdorf"]
+print(sites[0])
+print(sites[-1])
+print(sites[1:3])
+\`\`\`
+
+\`\`\`resultat
+Berdorf
+Consdorf
+['Beaufort', 'Echternach']
+\`\`\`
+
+| Position | 0 | 1 | 2 | 3 |
+| Valeur | Berdorf | Beaufort | Echternach | Consdorf |
+| Depuis la fin | -4 | -3 | -2 | -1 |
+
+Demander une place qui n’existe pas provoque une erreur.
+
+\`\`\`python
+# ERREUR
+print(sites[4])
+\`\`\`
+
+\`\`\`resultat
+IndexError: list index out of range
+\`\`\`
+
+Il y a quatre valeurs, mais la dernière porte le numéro 3. C’est l’erreur de comptage la plus courante du métier. Elle a même un surnom : l’erreur « d’un cran ».
+
+## Les questions simples
+
+\`\`\`python
+recoltes = [42.3, 34.6, 47.1, 20.0, 6.7, 28.3]
+print("Total :", round(sum(recoltes), 1))
+print("Plus grande :", max(recoltes))
+print("Plus petite :", min(recoltes))
+print("Moyenne :", round(sum(recoltes) / len(recoltes), 1))
+\`\`\`
+
+\`\`\`resultat
+Total : 179.0
+Plus grande : 47.1
+Plus petite : 6.7
+Moyenne : 29.8
+\`\`\`
+
+Il n’y a pas de fonction « moyenne » toute prête parmi les mots de base, mais la somme divisée par le nombre suffit. Ce sont les six ruches de Berdorf. Regardez l’écart entre la plus forte et la plus faible.
+
+## Ranger dans l’ordre
+
+\`\`\`python
+print(sorted(recoltes))
+print(sorted(recoltes, reverse=True)[:3])
+\`\`\`
+
+\`\`\`resultat
+[6.7, 20.0, 28.3, 34.6, 42.3, 47.1]
+[47.1, 42.3, 34.6]
+\`\`\`
+
+\`sorted\` rend une **nouvelle** liste triée. La liste de départ n’a pas bougé. La seconde ligne se lit : « trie du plus grand au plus petit, puis garde les trois premiers ». C’est un podium en une ligne.
+
+## Chercher dans une liste
+
+\`\`\`python
+print("Consdorf" in sites)
+print(sites.index("Consdorf"))
+print([1, 2, 2, 3, 2].count(2))
+\`\`\`
+
+\`\`\`resultat
+True
+3
+3
+\`\`\`
+
+\`index\` donne la position de la première valeur trouvée. Si la valeur n’y est pas, \`index\` provoque une erreur. Demandez d’abord avec \`in\`.
+
+## Des découpes utiles
+
+\`\`\`python
+semaine = [44.4, 44.8, 45.4, 46.4, 46.8, 47.0, 47.0]
+print("Les trois derniers :", semaine[-3:])
+print("Un sur deux :", semaine[::2])
+print("À l'envers :", semaine[::-1])
+\`\`\`
+
+\`\`\`resultat
+Les trois derniers : [46.8, 47.0, 47.0]
+Un sur deux : [44.4, 45.4, 46.8, 47.0]
+À l'envers : [47.0, 47.0, 46.8, 46.4, 45.4, 44.8, 44.4]
+\`\`\`
+
+La troisième valeur entre crochets est le **pas**. Un pas de -1 lit la liste à l’envers.
+
+!exemple La progression d’une semaine se calcule sans boucle : \`semaine[-1] - semaine[0]\`. Ici, 47,0 moins 44,4 font 2,6 kg de nectar et de pollen rentrés en six jours.
+
+## Une liste de listes
+
+Chaque ligne d’un tableau peut être une liste.
+
+\`\`\`python
+tableau = [
+    ["Cléopâtre", "Berdorf", 42.3],
+    ["Guenièvre", "Consdorf", 59.9],
+    ["Néfertiti", "Beaufort", 3.6],
+]
+print(tableau[1])
+print(tableau[1][0], tableau[1][2])
+\`\`\`
+
+\`\`\`resultat
+['Guenièvre', 'Consdorf', 59.9]
+Guenièvre 59.9
+\`\`\`
+
+Le premier crochet choisit la ligne, le second choisit la case. Plus tard, pandas fera cela beaucoup mieux, avec des noms de colonnes. Mais l’idée est la même.
+
+? \`t = [5, 8, 13, 21]\`. Que vaut \`t[1:3]\` ?
++ \`[8, 13]\`
+~ \`[5, 8, 13]\`
+~ \`[8, 13, 21]\`
+> On part du numéro 1, donc de 8. On s’arrête **avant** le numéro 3.
+
+?! Voici sept températures du cœur d’une ruche : 34.8, 34.7, 33.4, 33.1, 34.6, 34.9, 34.8. Affichez la moyenne avec un chiffre, l’écart entre la plus haute et la plus basse, et les deux valeurs les plus basses.
+> \`sorted\` range du plus petit au plus grand : les deux premières valeurs sont les plus basses.
+> \`\`\`python
+> t = [34.8, 34.7, 33.4, 33.1, 34.6, 34.9, 34.8]
+> print(f"Moyenne : {sum(t) / len(t):.1f}")
+> print(f"Écart : {max(t) - min(t):.1f}")
+> print("Les plus basses :", sorted(t)[:2])
+> \`\`\`
+> \`\`\`resultat
+> Moyenne : 34.3
+> Écart : 1.8
+> Les plus basses : [33.1, 33.4]
+> \`\`\`
+
+!scene Les six mois de l’été tiennent dans une seule boîte. Côme a gardé ses dix doigts, et il lui reste même une main pour sa tartine au miel.
+
+!retenir Une liste garde des valeurs dans l’ordre, à partir du numéro 0. \`len\`, \`sum\`, \`min\`, \`max\` et \`sorted\` répondent aux questions simples. Une découpe s’arrête toujours avant le second numéro.
+
+# Modifier une liste | 1
+
+Zélie tient la liste des produits du stand sur une ardoise. Un samedi, elle efface l’hydromel, ajoute le pain d’épices, corrige le savon. Le soir, Apolline demande : « Il y avait quoi, ce matin ? » Zélie regarde l’ardoise. L’ardoise ne se souvient pas.
+
+## Ajouter
+
+\`\`\`python
+stand = ["tilleul", "hydromel", "savon"]
+stand.append("pain d'épices")
+stand.insert(1, "forêt")
+print(stand)
+\`\`\`
+
+\`\`\`resultat
+['tilleul', 'forêt', 'hydromel', 'savon', "pain d'épices"]
+\`\`\`
+
+\`append\` ajoute à la fin. \`insert\` ajoute à la place demandée et pousse les autres. Pour ajouter plusieurs valeurs d’un coup, on utilise \`extend\`, ou le signe \`+\`.
+
+\`\`\`python
+print(["cire", "savon"] + ["bougie"])
+\`\`\`
+
+\`\`\`resultat
+['cire', 'savon', 'bougie']
+\`\`\`
+
+## Retirer
+
+\`\`\`python
+stand.remove("hydromel")
+dernier = stand.pop()
+print(dernier)
+print(stand)
+\`\`\`
+
+\`\`\`resultat
+pain d'épices
+['tilleul', 'forêt', 'savon']
+\`\`\`
+
+| On écrit | Effet |
+| \`l.append(x)\` | Ajoute \`x\` à la fin |
+| \`l.insert(2, x)\` | Met \`x\` au numéro 2 |
+| \`l.remove(x)\` | Retire le premier \`x\` trouvé |
+| \`l.pop()\` | Retire le dernier et vous le rend |
+| \`l.pop(0)\` | Retire le premier et vous le rend |
+| \`l.clear()\` | Vide tout |
+| \`l.sort()\` | Range la liste elle-même |
+
+## Remplacer
+
+Contrairement à un texte, une liste se modifie sur place.
+
+\`\`\`python
+stand[2] = "savon au miel"
+print(stand)
+\`\`\`
+
+\`\`\`resultat
+['tilleul', 'forêt', 'savon au miel']
+\`\`\`
+
+= Modifiable : Se dit d’une valeur que l’on peut changer sans en créer une nouvelle. Une liste l’est, un texte ne l’est pas.
+
+## Le piège des deux étiquettes
+
+Voici le piège qui a fait perdre le plus d’heures aux débutants, et à bien d’autres.
+
+\`\`\`python
+matin = ["miel", "cire"]
+soir = matin
+soir.append("savon")
+print("Matin :", matin)
+\`\`\`
+
+\`\`\`resultat
+Matin : ['miel', 'cire', 'savon']
+\`\`\`
+
+On voulait garder la liste du matin. Elle a changé ! La ligne \`soir = matin\` n’a pas copié la liste. Elle a collé une **deuxième étiquette** sur la même liste.
+
+%flux Deux noms, une seule liste : matin > la liste en mémoire > soir
+
+Pour faire une vraie copie, il faut le demander.
+
+\`\`\`python
+matin = ["miel", "cire"]
+soir = matin.copy()
+soir.append("savon")
+print("Matin :", matin)
+print("Soir :", soir)
+\`\`\`
+
+\`\`\`resultat
+Matin : ['miel', 'cire']
+Soir : ['miel', 'cire', 'savon']
+\`\`\`
+
+!attention Avec des nombres et des textes, ce piège n’existe pas, car on ne peut pas les modifier sur place. Il existe avec les listes, les dictionnaires et les ensembles. Dans le doute, écrivez \`.copy()\`.
+
+## Deux façons de trier
+
+\`sorted(l)\` rend une nouvelle liste. \`l.sort()\` range la liste elle-même et ne rend **rien**.
+
+\`\`\`python
+poids = [47.0, 44.5, 46.8]
+resultat = poids.sort()
+print(resultat)
+print(poids)
+\`\`\`
+
+\`\`\`resultat
+None
+[44.5, 46.8, 47.0]
+\`\`\`
+
+Écrire \`poids = poids.sort()\` est une faute célèbre : on perd la liste, et l’on garde \`None\`. Quand vous hésitez, prenez \`sorted\`.
+
+## Ne pas scier la branche
+
+Ne retirez jamais des éléments d’une liste pendant que vous la parcourez. Python avance avec ses numéros, et la liste rétrécit sous ses pieds : il en saute. Construisez plutôt une nouvelle liste avec ce que vous gardez. Le chapitre sur les listes en une ligne vous montrera la façon élégante.
+
+? \`a = [1, 2]\`, puis \`b = a\`, puis \`b.append(3)\`. Que vaut \`a\` ?
++ \`[1, 2, 3]\`
+~ \`[1, 2]\`
+~ \`3\`
+> \`a\` et \`b\` désignent la même liste. Pour garder \`a\` intacte, il fallait écrire \`b = a.copy()\`.
+
+?! Partez de \`file = ["Cléopâtre", "Victoria", "Sissi"]\`, les ruches à visiter. Catherine est urgente et passe devant. Victoria est déjà faite. Anne s’ajoute à la fin. Affichez la file, puis retirez et affichez la première à visiter.
+> On utilise \`insert(0, …)\` pour passer devant, et \`pop(0)\` pour servir la première.
+> \`\`\`python
+> file = ["Cléopâtre", "Victoria", "Sissi"]
+> file.insert(0, "Catherine")
+> file.remove("Victoria")
+> file.append("Anne")
+> print(file)
+> print("À visiter :", file.pop(0))
+> print("Il reste :", len(file))
+> \`\`\`
+> \`\`\`resultat
+> ['Catherine', 'Cléopâtre', 'Sissi', 'Anne']
+> À visiter : Catherine
+> Il reste : 3
+> \`\`\`
+
+!scene Zélie photographie désormais l’ardoise chaque matin. « C’est ma méthode \`.copy()\` », explique-t-elle aux clients. Personne ne comprend, mais tout le monde achète du savon.
+
+!retenir Une liste se modifie sur place : \`append\`, \`insert\`, \`remove\`, \`pop\`. \`b = a\` ne copie pas, \`b = a.copy()\` copie. \`sort\` range et ne rend rien, \`sorted\` rend une nouvelle liste.
+
+# Répéter pour chacun | 1
+
+Vingt-quatre ruches, vingt-quatre étiquettes à imprimer. Côme a écrit la première : \`print("Ruche Cléopâtre")\`. Il la copie vingt-trois fois et change les noms. À la dix-septième, le téléphone sonne. Deux ruches s’appellent maintenant Zénobie.
+
+## La boucle for
+
+\`\`\`python
+for nom in ["Cléopâtre", "Victoria", "Aliénor"]:
+    print(f"Ruche {nom}")
+\`\`\`
+
+\`\`\`resultat
+Ruche Cléopâtre
+Ruche Victoria
+Ruche Aliénor
+\`\`\`
+
+= Boucle : Suite de lignes que Python répète.
+
+Cela se lit : « **pour** chaque nom **dans** cette liste, affiche… ». À chaque tour, la variable \`nom\` prend la valeur suivante. Le décalage montre ce qui se répète.
+
+\`\`\`python
+sites = ["Berdorf", "Consdorf"]
+for site in sites:
+    print("Je charge Cannelle")
+    print("Je vais à", site)
+print("Je rentre")
+\`\`\`
+
+\`\`\`resultat
+Je charge Cannelle
+Je vais à Berdorf
+Je charge Cannelle
+Je vais à Consdorf
+Je rentre
+\`\`\`
+
+La dernière ligne n’est pas décalée : elle ne travaille qu’une fois, après la boucle.
+
+## Le total au fil des tours
+
+C’est le geste le plus important du chapitre. On prépare une boîte **avant** la boucle, et on la remplit à chaque tour.
+
+\`\`\`python
+recoltes = [42.3, 34.6, 47.1, 20.0, 6.7, 28.3]
+total = 0
+for kilos in recoltes:
+    total = total + kilos
+print(round(total, 1))
+\`\`\`
+
+\`\`\`resultat
+179.0
+\`\`\`
+
+= Accumulateur : Variable préparée avant une boucle, et complétée à chaque tour.
+
+Suivez les tours un par un. C’est ainsi que l’on comprend une boucle, et que l’on trouve une erreur.
+
+| Tour | \`kilos\` | \`total\` après le tour |
+| Avant | rien | 0 |
+| 1 | 42.3 | 42.3 |
+| 2 | 34.6 | 76.9 |
+| 3 | 47.1 | 124.0 |
+| 6 | 28.3 | 179.0 |
+
+!attention Si vous écrivez \`total = 0\` **dans** la boucle, la boîte est vidée à chaque tour. Le résultat est alors la dernière valeur, 28.3. Le programme ne proteste pas.
+
+## Compter sous condition
+
+On met une décision dans une boucle.
+
+\`\`\`python
+faibles = 0
+for kilos in recoltes:
+    if kilos < 25:
+        faibles += 1
+print(f"{faibles} ruches sous 25 kg")
+\`\`\`
+
+\`\`\`resultat
+2 ruches sous 25 kg
+\`\`\`
+
+Remarquez les deux décalages : quatre espaces pour la boucle, huit pour la décision.
+
+## Construire une liste
+
+L’accumulateur peut aussi être une liste.
+
+\`\`\`python
+noms = ["Cléopâtre", "Victoria", "Aliénor", "Sissi", "Catherine", "Didon"]
+a_revoir = []
+for i in range(6):
+    if recoltes[i] < 25:
+        a_revoir.append(noms[i])
+print(a_revoir)
+\`\`\`
+
+\`\`\`resultat
+['Sissi', 'Catherine']
+\`\`\`
+
+\`range(6)\` fournit les numéros 0, 1, 2, 3, 4, 5. Le prochain chapitre montre une façon plus douce de parcourir deux listes ensemble.
+
+## Garder le meilleur
+
+\`max\` donne la plus grande valeur. Mais comment savoir **à qui** elle est ? On garde le champion provisoire.
+
+\`\`\`python
+meilleur, champion = 0, None
+for i in range(6):
+    if recoltes[i] > meilleur:
+        meilleur = recoltes[i]
+        champion = noms[i]
+print(champion, meilleur)
+\`\`\`
+
+\`\`\`resultat
+Aliénor 47.1
+\`\`\`
+
+C’est ainsi que l’on cherche le plus grand galet sur une plage : on en garde un dans la main, et l’on ne change que pour un plus gros.
+
+## Parcourir un texte
+
+Une boucle marche aussi sur un texte : elle avance lettre par lettre.
+
+\`\`\`python
+voyelles = 0
+for lettre in "hydromel":
+    if lettre in "aeiouy":
+        voyelles += 1
+print(voyelles)
+\`\`\`
+
+\`\`\`resultat
+3
+\`\`\`
+
+? Combien de fois ce programme affiche-t-il \`bzz\` ? \`for n in [3, 5, 8]:\` puis, décalé, \`print("bzz")\`.
++ Trois fois
+~ Seize fois
+~ Huit fois
+> La boucle fait un tour par valeur de la liste, quelle que soit la valeur. Il y a trois valeurs, donc trois tours.
+
+?! À partir de \`ventes = [12, 0, 7, 15, 0, 22]\`, les pots vendus chaque samedi, calculez le total, le nombre de samedis sans vente, et la moyenne des samedis **avec** vente.
+> On prépare deux accumulateurs. La moyenne ne se divise pas par six, mais par le nombre de samedis utiles.
+> \`\`\`python
+> ventes = [12, 0, 7, 15, 0, 22]
+> total, vides = 0, 0
+> for v in ventes:
+>     total += v
+>     if v == 0:
+>         vides += 1
+> print("Total :", total)
+> print("Samedis vides :", vides)
+> print("Moyenne :", total / (len(ventes) - vides))
+> \`\`\`
+> \`\`\`resultat
+> Total : 56
+> Samedis vides : 2
+> Moyenne : 14.0
+> \`\`\`
+
+!scene Les vingt-quatre étiquettes sortent de l’imprimante. Pas une faute. Côme rappelle la personne du téléphone, qui voulait seulement savoir s’il restait du savon.
+
+!retenir \`for x in liste:\` répète les lignes décalées, une fois par valeur. L’accumulateur se prépare avant la boucle et se remplit dedans. Pour comprendre une boucle, déroulez trois tours sur une feuille.
+
+# Compter les tours | 1
+
+« Les jours 1, 2 et 3, la ruche a gagné 0,4, 0,6 et 1,0 kilo », lit Apolline. Côme a bien la liste des gains. Mais quel jour est lequel ? Il lui faut la valeur **et** son numéro. Et demain, il lui faudra deux listes à la fois. Python a trois petits outils pour cela.
+
+## range, la machine à numéros
+
+\`\`\`python
+print(list(range(5)))
+print(list(range(1, 6)))
+print(list(range(0, 24, 6)))
+\`\`\`
+
+\`\`\`resultat
+[0, 1, 2, 3, 4]
+[1, 2, 3, 4, 5]
+[0, 6, 12, 18]
+\`\`\`
+
+| On écrit | On obtient |
+| \`range(5)\` | De 0 à 4 |
+| \`range(1, 6)\` | De 1 à 5 |
+| \`range(0, 24, 6)\` | De 0 à 23, de six en six |
+| \`range(3, 0, -1)\` | 3, 2, 1 |
+
+Comme pour les découpes, la fin n’est **jamais** comprise.
+
+\`\`\`python
+for n in range(3, 0, -1):
+    print(n)
+print("Partez !")
+\`\`\`
+
+\`\`\`resultat
+3
+2
+1
+Partez !
+\`\`\`
+
+## enumerate, la valeur et son numéro
+
+\`\`\`python
+gains = [0.4, 0.6, 1.0, 0.4]
+for jour, gain in enumerate(gains, start=1):
+    print(f"Jour {jour} : +{gain} kg")
+\`\`\`
+
+\`\`\`resultat
+Jour 1 : +0.4 kg
+Jour 2 : +0.6 kg
+Jour 3 : +1.0 kg
+Jour 4 : +0.4 kg
+\`\`\`
+
+\`enumerate\` donne deux choses à chaque tour, donc on écrit deux noms. \`start=1\` fait commencer le compte à un. Sans cette précision, il commence à zéro.
+
+## zip, deux listes ensemble
+
+= zip : Fonction qui avance dans plusieurs listes en même temps, comme les deux côtés d’une fermeture éclair.
+
+\`\`\`python
+noms = ["Cléopâtre", "Victoria", "Aliénor"]
+kilos = [42.3, 34.6, 47.1]
+for nom, k in zip(noms, kilos):
+    print(f"{nom:<10} {k:>5} kg")
+\`\`\`
+
+\`\`\`resultat
+Cléopâtre   42.3 kg
+Victoria    34.6 kg
+Aliénor     47.1 kg
+\`\`\`
+
+!attention \`zip\` s’arrête à la fin de la liste la **plus courte**, sans prévenir. Si une liste a 24 valeurs et l’autre 23, vous perdez une ruche en silence. Écrivez \`zip(noms, kilos, strict=True)\` : Python refuse alors deux longueurs différentes.
+
+\`\`\`python
+# ERREUR
+for nom, k in zip(noms, [42.3, 34.6], strict=True):
+    print(nom, k)
+\`\`\`
+
+\`\`\`resultat
+Cléopâtre 42.3
+Victoria 34.6
+ValueError: zip() argument 2 is shorter than argument 1
+\`\`\`
+
+## Sortir ou sauter
+
+\`break\` quitte la boucle. \`continue\` saute au tour suivant.
+
+\`\`\`python
+pesees = [44.4, None, 45.4, 47.0, 44.5, 44.9]
+avant = None
+for p in pesees:
+    if p is None:
+        continue
+    if avant is not None and p < avant - 2:
+        print(f"Alerte : {avant} puis {p}")
+        break
+    avant = p
+\`\`\`
+
+\`\`\`resultat
+Alerte : 47.0 puis 44.5
+\`\`\`
+
+Lisez calmement. Si la pesée manque, on passe à la suivante. Si elle a chuté de plus de deux kilos, on prévient et l’on s’arrête. Sinon, on retient cette pesée pour la comparer à la prochaine. Vous venez de trouver le jour où Zénobie a perdu ses abeilles.
+
+## Une boucle dans une boucle
+
+\`\`\`python
+for site in ["Berdorf", "Consdorf"]:
+    for saison in ["printemps", "été"]:
+        print(site, "/", saison)
+\`\`\`
+
+\`\`\`resultat
+Berdorf / printemps
+Berdorf / été
+Consdorf / printemps
+Consdorf / été
+\`\`\`
+
+Pour chaque site, la boucle du dedans fait **tous** ses tours. Deux sites et deux saisons donnent quatre lignes. Mille clients et mille produits donneraient un million de tours : quand une double boucle devient lente, il existe presque toujours un meilleur outil.
+
+## Lequel choisir ?
+
+| Vous voulez | Écrivez |
+| Chaque valeur | \`for x in liste\` |
+| La valeur et son numéro | \`for i, x in enumerate(liste)\` |
+| Deux listes ensemble | \`for a, b in zip(l1, l2, strict=True)\` |
+| Répéter dix fois | \`for _ in range(10)\` |
+
+Le trait bas \`_\` est un nom comme un autre. Par habitude, il veut dire : « je n’utilise pas cette valeur ».
+
+? Quels nombres donne \`range(2, 10, 3)\` ?
++ 2, 5, 8
+~ 2, 5, 8, 11
+~ 3, 6, 9
+> On part de 2 et l’on avance de 3. Après 8 viendrait 11, mais la fin est fixée avant 10.
+
+?! Avec \`poids = [46.4, 46.8, 47.0, 47.0, 44.5, 44.9]\`, affichez pour chaque jour, à partir du deuxième, l’écart avec la veille. Aidez-vous de \`zip\` et d’une découpe.
+> On avance dans la liste et dans la même liste décalée d’un cran. La deuxième est plus courte d’une valeur : c’est voulu, donc pas de \`strict\` ici.
+> \`\`\`python
+> poids = [46.4, 46.8, 47.0, 47.0, 44.5, 44.9]
+> for jour, (hier, ce_jour) in enumerate(zip(poids, poids[1:]), start=2):
+>     print(f"Jour {jour} : {ce_jour - hier:+.1f} kg")
+> \`\`\`
+> \`\`\`resultat
+> Jour 2 : +0.4 kg
+> Jour 3 : +0.2 kg
+> Jour 4 : +0.0 kg
+> Jour 5 : -2.5 kg
+> Jour 6 : +0.4 kg
+> \`\`\`
+> Le format \`+.1f\` écrit le signe, même quand le nombre est positif.
+
+!scene « Le 17 mai », dit Côme en posant le doigt sur l’écran. Apolline ouvre son carnet. Le 17 mai, elle a écrit : « Gros nuage d’abeilles au-dessus du verger, vers dix heures. » Zénobie avait essaimé : la moitié de la colonie était partie fonder une autre maison.
+
+!retenir \`range\` donne des numéros, \`enumerate\` donne la valeur et son numéro, \`zip\` avance dans deux listes. \`break\` sort, \`continue\` saute. La fin d’un \`range\` n’est jamais comprise.
+
+# Le dictionnaire | 1
+
+« Combien pèse Radegonde ? » demande Apolline. Côme parcourt la liste des noms, compte jusqu’à vingt, puis parcourt la liste des poids, compte jusqu’à vingt, et répond le poids de Christine. Il aurait dû ouvrir un dictionnaire. On ne lit jamais un dictionnaire depuis le début : on cherche un mot, on trouve sa définition.
+
+## Une clé, une valeur
+
+\`\`\`python
+poids = {"Cléopâtre": 48.8, "Zénobie": 41.3, "Radegonde": 49.2}
+print(poids["Radegonde"])
+print(len(poids))
+\`\`\`
+
+\`\`\`resultat
+49.2
+3
+\`\`\`
+
+= Dictionnaire : Ensemble de paires, une clé et sa valeur, entre accolades, appelé \`dict\`.
+= Clé : Ce que l’on cherche dans un dictionnaire. Elle est unique.
+
+Dans une liste, on cherche par **position**. Dans un dictionnaire, on cherche par **nom**. Et c’est très rapide, même avec un million de clés.
+
+## Ajouter, changer, retirer
+
+\`\`\`python
+poids["Victoria"] = 45.9
+poids["Zénobie"] = 41.0
+del poids["Cléopâtre"]
+print(poids)
+\`\`\`
+
+\`\`\`resultat
+{'Zénobie': 41.0, 'Radegonde': 49.2, 'Victoria': 45.9}
+\`\`\`
+
+La même écriture ajoute une clé nouvelle ou change une clé qui existe. Une clé ne peut pas être présente deux fois : la seconde valeur remplace la première.
+
+## La clé absente
+
+\`\`\`python
+# ERREUR
+print(poids["Cannelle"])
+\`\`\`
+
+\`\`\`resultat
+KeyError: 'Cannelle'
+\`\`\`
+
+Cannelle est une ânesse, pas une ruche. Pour éviter l’arrêt, deux solutions : demander d’abord avec \`in\`, ou utiliser \`get\`.
+
+\`\`\`python
+print("Cannelle" in poids)
+print(poids.get("Cannelle"))
+print(poids.get("Cannelle", "inconnue"))
+\`\`\`
+
+\`\`\`resultat
+False
+None
+inconnue
+\`\`\`
+
+\`get\` rend la valeur si la clé existe. Sinon, il rend \`None\`, ou la réponse de secours que vous lui donnez.
+
+!attention Ne prenez pas \`get\` par réflexe. Si la clé **devrait** exister, une erreur franche vaut mieux qu’un \`None\` qui se promène dans le programme et fait des dégâts trois pages plus loin.
+
+## Parcourir
+
+\`\`\`python
+sites = {"Berdorf": 6, "Beaufort": 6, "Echternach": 6, "Consdorf": 6}
+for site, nombre in sites.items():
+    print(f"{site} : {nombre} ruches")
+print("Total :", sum(sites.values()))
+\`\`\`
+
+\`\`\`resultat
+Berdorf : 6 ruches
+Beaufort : 6 ruches
+Echternach : 6 ruches
+Consdorf : 6 ruches
+Total : 24
+\`\`\`
+
+| On écrit | On parcourt |
+| \`for k in d\` | Les clés |
+| \`for v in d.values()\` | Les valeurs |
+| \`for k, v in d.items()\` | Les deux ensemble |
+
+Un dictionnaire garde l’ordre dans lequel on l’a rempli.
+
+## La fiche complète
+
+Un dictionnaire décrit très bien **une** chose avec plusieurs informations.
+
+\`\`\`python
+ruche = {
+    "nom": "Zénobie",
+    "site": "Echternach",
+    "installee": 2022,
+    "poids": [47.0, 47.0, 44.5],
+}
+print(ruche["nom"], "à", ruche["site"])
+print("Dernière pesée :", ruche["poids"][-1])
+\`\`\`
+
+\`\`\`resultat
+Zénobie à Echternach
+Dernière pesée : 44.5
+\`\`\`
+
+La valeur peut être un nombre, un texte, une liste, et même un autre dictionnaire. On lit alors de gauche à droite : \`ruche["poids"][-1]\` veut dire « la liste des poids, puis sa dernière valeur ».
+
+## Une liste de fiches
+
+C’est la forme la plus courante des données que l’on reçoit d’Internet.
+
+\`\`\`python
+ruches = [
+    {"nom": "Aliénor", "site": "Berdorf", "kilos": 47.1},
+    {"nom": "Guenièvre", "site": "Consdorf", "kilos": 59.9},
+    {"nom": "Marie", "site": "Consdorf", "kilos": 41.2},
+]
+for r in ruches:
+    if r["site"] == "Consdorf":
+        print(r["nom"], r["kilos"])
+\`\`\`
+
+\`\`\`resultat
+Guenièvre 59.9
+Marie 41.2
+\`\`\`
+
+Retenez cette image : une liste de dictionnaires, c’est un tableau. Chaque fiche est une ligne, chaque clé est une colonne.
+
+%flux Du plus simple au plus riche : Une valeur > Une liste de valeurs > Une fiche (dictionnaire) > Une liste de fiches = un tableau
+
+## Liste ou dictionnaire ?
+
+| Question | Liste | Dictionnaire |
+| L’ordre compte ? | Oui | Rarement |
+| On cherche par | Numéro | Nom |
+| Deux fois la même ? | Permis | Clé unique |
+| Bon exemple | Les pesées d’un mois | Le prix de chaque produit |
+
+? \`prix = {"savon": 6, "cire": 9}\`. Que fait \`prix["savon"] = 7\` ?
++ Le prix du savon passe à 7
+~ Un deuxième savon est ajouté
+~ Python refuse, car la clé existe déjà
+> Une clé est unique. La nouvelle valeur prend la place de l’ancienne.
+
+?! Voici les prix : miel 11, hydromel 16, savon 6. Un client prend 3 miels, 1 hydromel et 2 savons. Rangez les prix et le panier dans deux dictionnaires, puis calculez le total avec une boucle.
+> On parcourt le panier, et l’on va chercher le prix de chaque produit dans l’autre dictionnaire.
+> \`\`\`python
+> prix = {"miel": 11, "hydromel": 16, "savon": 6}
+> panier = {"miel": 3, "hydromel": 1, "savon": 2}
+> total = 0
+> for produit, nombre in panier.items():
+>     total += nombre * prix[produit]
+> print(f"Total : {total} €")
+> \`\`\`
+> \`\`\`resultat
+> Total : 61 €
+> \`\`\`
+
+!scene « Et Radegonde ? » redemande Apolline. La réponse arrive avant la fin du mot. Côme prend un air détaché. Il a répété ce geste quarante fois.
+
+!retenir Un dictionnaire relie une clé unique à une valeur. On lit avec \`d[cle]\`, on se protège avec \`d.get(cle, secours)\`, on parcourt avec \`d.items()\`. Une liste de fiches est déjà un tableau.
+
+# Compter et ranger par tas | 1
+
+La boîte aux lettres du rucher déborde de bons de commande. Mme Bourdon les étale sur la table et fait des tas : un par commune. Elle compte chaque tas. Elle écrit six nombres dans son cahier. Cela lui prend vingt minutes, et elle adore cela. Côme lui propose d’apprendre à Python à faire des tas. Elle hésite, puis elle dit : « Montrez. »
+
+## Compter avec un dictionnaire
+
+\`\`\`python
+bons = ["Mersch", "Trèves", "Mersch", "Berdorf", "Trèves", "Mersch"]
+tas = {}
+for commune in bons:
+    if commune not in tas:
+        tas[commune] = 0
+    tas[commune] += 1
+print(tas)
+\`\`\`
+
+\`\`\`resultat
+{'Mersch': 3, 'Trèves': 2, 'Berdorf': 1}
+\`\`\`
+
+Déroulons les trois premiers tours.
+
+| Tour | \`commune\` | Ce qui se passe | \`tas\` |
+| 1 | Mersch | Nouveau tas, puis 1 | Mersch 1 |
+| 2 | Trèves | Nouveau tas, puis 1 | Mersch 1, Trèves 1 |
+| 3 | Mersch | Le tas existe, plus 1 | Mersch 2, Trèves 1 |
+
+Avec \`get\`, les deux lignes du milieu disparaissent.
+
+\`\`\`python
+tas = {}
+for commune in bons:
+    tas[commune] = tas.get(commune, 0) + 1
+print(tas)
+\`\`\`
+
+\`\`\`resultat
+{'Mersch': 3, 'Trèves': 2, 'Berdorf': 1}
+\`\`\`
+
+Lisez : « prends l’ancien compte, ou zéro s’il n’y en a pas, et ajoute un ».
+
+## L’outil tout fait
+
+Ce geste est si courant que Python fournit un outil.
+
+\`\`\`python
+from collections import Counter
+
+tas = Counter(bons)
+print(tas)
+print(tas.most_common(2))
+print(tas["Vianden"])
+\`\`\`
+
+\`\`\`resultat
+Counter({'Mersch': 3, 'Trèves': 2, 'Berdorf': 1})
+[('Mersch', 3), ('Trèves', 2)]
+0
+\`\`\`
+
+= Counter : Dictionnaire spécialisé qui compte tout seul, fourni avec Python dans le module \`collections\`.
+
+La ligne \`from collections import Counter\` va chercher l’outil dans sa boîte. Une commune absente rend 0, sans erreur. Vous verrez les imports en détail au module 2.
+
+## Additionner par tas
+
+Compter ne suffit pas toujours. Mme Bourdon veut le **montant** par commune.
+
+\`\`\`python
+bons = [
+    ("Mersch", 22.0), ("Trèves", 13.5), ("Mersch", 45.0),
+    ("Berdorf", 11.0), ("Trèves", 32.0), ("Mersch", 6.0),
+]
+montants = {}
+for commune, euros in bons:
+    montants[commune] = montants.get(commune, 0) + euros
+print(montants)
+\`\`\`
+
+\`\`\`resultat
+{'Mersch': 73.0, 'Trèves': 45.5, 'Berdorf': 11.0}
+\`\`\`
+
+C’est le même geste, sauf que l’on ajoute le montant au lieu de 1.
+
+## Garder les éléments, pas seulement le compte
+
+Parfois, on veut garder le tas lui-même, pour y revenir.
+
+\`\`\`python
+par_commune = {}
+for commune, euros in bons:
+    par_commune.setdefault(commune, []).append(euros)
+print(par_commune["Mersch"])
+for commune, liste in par_commune.items():
+    print(f"{commune:<8} {len(liste)} bons, moyenne {sum(liste) / len(liste):.2f}")
+\`\`\`
+
+\`\`\`resultat
+[22.0, 45.0, 6.0]
+Mersch   3 bons, moyenne 24.33
+Trèves   2 bons, moyenne 22.75
+Berdorf  1 bons, moyenne 11.00
+\`\`\`
+
+\`setdefault(commune, [])\` se lit : « donne-moi le tas de cette commune, et s’il n’existe pas, crée une liste vide ». On ajoute ensuite le montant dedans.
+
+!retenir Séparer en tas, calculer sur chaque tas, rassembler les réponses. Ces trois gestes reviendront en une seule ligne avec pandas, sous le nom de \`groupby\`. Vous savez maintenant ce qu’il y a derrière.
+
+## Trier un dictionnaire par valeur
+
+\`\`\`python
+classement = sorted(montants.items(), key=lambda paire: paire[1], reverse=True)
+for commune, euros in classement:
+    print(f"{commune:<8} {euros:>6.2f} €")
+\`\`\`
+
+\`\`\`resultat
+Mersch    73.00 €
+Trèves    45.50 €
+Berdorf   11.00 €
+\`\`\`
+
+\`key\` dit sur quoi trier. Ici, sur le deuxième élément de chaque paire, le montant. Le mot \`lambda\` fabrique une mini fonction ; vous le retrouverez bientôt.
+
+%flux Le geste universel : Séparer en tas > Calculer dans chaque tas > Rassembler > Trier
+
+? \`d = {}\`, puis une boucle écrit \`d[x] = d.get(x, 0) + 1\` pour \`x\` dans \`["a", "b", "a"]\`. Que vaut \`d\` ?
++ \`{'a': 2, 'b': 1}\`
+~ \`{'a': 1, 'b': 1}\`
+~ \`{'a': 3}\`
+> Chaque valeur différente devient une clé. « a » passe deux fois, donc son compte vaut 2.
+
+?! Voici des ventes : \`[("miel", 2), ("savon", 1), ("miel", 6), ("cire", 3), ("savon", 4)]\`. Affichez les quantités par produit, de la plus grande à la plus petite.
+> On additionne par produit, puis on trie les paires sur la quantité.
+> \`\`\`python
+> ventes = [("miel", 2), ("savon", 1), ("miel", 6), ("cire", 3), ("savon", 4)]
+> total = {}
+> for produit, n in ventes:
+>     total[produit] = total.get(produit, 0) + n
+> for produit, n in sorted(total.items(), key=lambda p: p[1], reverse=True):
+>     print(produit, n)
+> \`\`\`
+> \`\`\`resultat
+> miel 8
+> savon 5
+> cire 3
+> \`\`\`
+
+!scene Mme Bourdon compare les six nombres de l’écran avec ceux de son cahier. Ils sont identiques. Elle referme le cahier avec douceur. « Je garde les bons du mardi, dit-elle. Pour le plaisir. »
+
+!retenir Pour compter : \`d[x] = d.get(x, 0) + 1\`, ou \`Counter\`. Pour additionner, on ajoute la valeur. Pour garder les éléments, \`setdefault(x, []).append(…)\`. C’est l’ancêtre de \`groupby\`.
+
+# Tuples et ensembles | 1
+
+Au petit matin, Côme note les ruches visitées : Sissi, Didon, Sissi, Berthe, Didon, Sissi. « Combien de ruches as-tu vues ? » demande Apolline. Il répond « six ». Elle répond « trois ». Ils ont raison tous les deux, et c’est exactement le problème.
+
+## Le tuple, une liste scellée
+
+\`\`\`python
+gps = (49.82, 6.35)
+latitude, longitude = gps
+print(latitude)
+print(len(gps))
+\`\`\`
+
+\`\`\`resultat
+49.82
+2
+\`\`\`
+
+= Tuple : Suite de valeurs entre parenthèses, que l’on ne peut plus modifier après sa création.
+
+On s’en sert pour des valeurs qui vont ensemble et ne changent pas : une position, une date en trois nombres, une paire « commune, montant ». Vous en avez déjà utilisé sans le savoir : \`zip\`, \`enumerate\` et \`items\` rendent des tuples.
+
+\`\`\`python
+# ERREUR
+gps[0] = 50
+\`\`\`
+
+\`\`\`resultat
+TypeError: 'tuple' object does not support item assignment
+\`\`\`
+
+Ce refus est une protection. Une position ne doit pas changer par accident. Et comme il ne change pas, un tuple peut servir de **clé** dans un dictionnaire, ce qu’une liste ne peut pas faire.
+
+\`\`\`python
+kilos = {("Berdorf", "juin"): 56.2, ("Berdorf", "août"): 122.8}
+print(kilos[("Berdorf", "août")])
+\`\`\`
+
+\`\`\`resultat
+122.8
+\`\`\`
+
+## L’ensemble, sans doublon
+
+\`\`\`python
+visites = ["Sissi", "Didon", "Sissi", "Berthe", "Didon", "Sissi"]
+uniques = set(visites)
+print(len(visites), "visites")
+print(len(uniques), "ruches")
+print(sorted(uniques))
+\`\`\`
+
+\`\`\`resultat
+6 visites
+3 ruches
+['Berthe', 'Didon', 'Sissi']
+\`\`\`
+
+= Ensemble : Collection sans doublon et sans ordre, entre accolades, appelée \`set\`.
+
+Un ensemble n’a pas de numéro : il n’y a pas de « premier » élément. Pour l’afficher proprement, passez-le dans \`sorted\`.
+
+!attention L’ensemble vide s’écrit \`set()\`. Les accolades vides \`{}\` créent un dictionnaire vide.
+
+## Comparer deux ensembles
+
+C’est là que l’ensemble devient précieux. Quelles ruches ont été vues ? Lesquelles manquent ? Y a-t-il un nom inconnu ?
+
+\`\`\`python
+prevues = {"Sissi", "Didon", "Berthe", "Yolande"}
+vues = {"Sissi", "Didon", "Berthe", "Bertha"}
+print("Oubliées :", prevues - vues)
+print("Inconnues :", vues - prevues)
+print("En commun :", sorted(prevues & vues))
+print("Toutes :", len(prevues | vues))
+\`\`\`
+
+\`\`\`resultat
+Oubliées : {'Yolande'}
+Inconnues : {'Bertha'}
+En commun : ['Berthe', 'Didon', 'Sissi']
+Toutes : 5
+\`\`\`
+
+| Signe | Nom | Il garde |
+| \`a & b\` | Intersection | Ce qui est dans les deux |
+| \`a \\| b\` | Union | Tout, sans doublon |
+| \`a - b\` | Différence | Ce qui est dans \`a\` seulement |
+| \`a ^ b\` | Différence symétrique | Ce qui n’est que d’un côté |
+
+Ce contrôle prend deux lignes et découvre une faute de frappe (« Bertha ») que personne n’aurait vue. Prenez l’habitude de le faire chaque fois que vous rapprochez deux fichiers : clients et commandes, salariés et badges, articles et stock.
+
+!exemple [Deux fichiers qui ne se parlent pas] Une caisse a 28 clients dans son fichier. Les commandes parlent de 26 clients. La différence des deux ensembles donne les deux clients qui n’ont jamais rien acheté : ce sont peut-être des doublons, ou des personnes à relancer.
+
+## Aller vite
+
+Demander \`x in liste\` oblige Python à lire la liste depuis le début. Demander \`x in ensemble\` donne une réponse immédiate, quelle que soit la taille. Pour vérifier cent mille numéros dans une liste de cent mille, la différence se compte en minutes contre une fraction de seconde.
+
+## Les quatre boîtes
+
+%matrice Quelle boîte choisir ? : Liste \`[ ]\` = de l’ordre, et on modifie > Tuple \`( )\` = de l’ordre, et on ne touche plus > Ensemble \`{ }\` = pas de doublon, pas d’ordre > Dictionnaire \`{ : }\` = une clé pour chaque valeur
+
+? Vous voulez savoir si une liste de numéros de facture contient un doublon. Quelle question suffit ?
++ \`len(numeros) != len(set(numeros))\`
+~ \`set(numeros) == numeros\`
+~ \`numeros[0] == numeros[1]\`
+> L’ensemble retire les doublons. Si les deux longueurs sont différentes, au moins un numéro est présent deux fois.
+
+?! La liste des membres payants est \`["Ana", "Luc", "Eva", "Tim"]\`. Les présents à l’assemblée sont \`["Eva", "Luc", "Zoran", "Eva"]\`. Affichez les membres absents, les visiteurs qui ne sont pas membres, et le nombre de personnes présentes.
+> On transforme les deux listes en ensembles. Eva a signé deux fois : l’ensemble ne la compte qu’une fois.
+> \`\`\`python
+> membres = set(["Ana", "Luc", "Eva", "Tim"])
+> presents = set(["Eva", "Luc", "Zoran", "Eva"])
+> print("Absents :", sorted(membres - presents))
+> print("Visiteurs :", sorted(presents - membres))
+> print("Présents :", len(presents))
+> \`\`\`
+> \`\`\`resultat
+> Absents : ['Ana', 'Tim']
+> Visiteurs : ['Zoran']
+> Présents : 3
+> \`\`\`
+
+!scene « Trois ruches, six visites », résume Côme. Apolline hoche la tête. Berthe, la seule à n’avoir reçu qu’une visite, a l’air vexée. C’est difficile à dire, avec une ruche.
+
+!retenir Un tuple ne change plus : parfait pour une paire ou une clé. Un ensemble retire les doublons et compare deux listes avec \`-\`, \`&\` et \`|\`. Pour savoir ce qui manque, faites une différence d’ensembles.
+
+# Écrire une fonction | 1
+
+Convertir le poids d’une récolte en nombre de pots : Côme écrit ce calcul chaque semaine, à quatre endroits différents. En juin, la taille des pots change. Il corrige trois endroits. Le quatrième, il l’oublie. Mme Bourdon, elle, ne l’oublie pas.
+
+## Une recette avec un nom
+
+\`\`\`python
+def nombre_de_pots(kilos):
+    return int(kilos / 0.5)
+
+print(nombre_de_pots(208.0))
+print(nombre_de_pots(14.7))
+\`\`\`
+
+\`\`\`resultat
+416
+29
+\`\`\`
+
+= Fonction : Morceau de programme qui porte un nom, reçoit des valeurs et rend une réponse.
+= Paramètre : Nom d’une valeur que la fonction attend, écrit entre les parenthèses de \`def\`.
+
+Trois mots suffisent.
+
+1. \`def\` annonce la fonction et lui donne un nom.
+2. Entre parenthèses, ce qu’elle a besoin de recevoir.
+3. \`return\` rend la réponse.
+
+%flux La vie d’un appel : On appelle la fonction avec 208.0 > \`kilos\` prend la valeur 208.0 > Le calcul se fait > \`return\` rend 416 > Le programme continue avec 416
+
+Écrire la fonction ne lance rien. C’est une recette posée sur la table. Il faut **l’appeler** pour cuisiner.
+
+## Plusieurs paramètres
+
+\`\`\`python
+def prix_ttc(prix_ht, taux):
+    return round(prix_ht * (1 + taux), 2)
+
+print(prix_ttc(100, 0.17))
+print(prix_ttc(12.14, 0.03))
+\`\`\`
+
+\`\`\`resultat
+117.0
+12.5
+\`\`\`
+
+Les valeurs sont données dans le même ordre que les paramètres. Au Luxembourg, le taux normal de la TVA est de 17 %, et celui de l’alimentation de 3 %.
+
+## return n’est pas print
+
+Voici la confusion la plus tenace.
+
+\`\`\`python
+def avec_print(a, b):
+    print(a + b)
+
+def avec_return(a, b):
+    return a + b
+
+x = avec_print(2, 3)
+y = avec_return(2, 3)
+print("x vaut", x)
+print("y vaut", y)
+\`\`\`
+
+\`\`\`resultat
+5
+x vaut None
+y vaut 5
+\`\`\`
+
+La première fonction **montre** 5 à l’écran, puis l’oublie : \`x\` vaut \`None\`. La seconde **rend** 5 au programme, qui peut s’en servir. Une fonction utile rend une valeur. L’affichage, lui, se fait dehors.
+
+!retenir \`print\` parle aux humains. \`return\` parle au programme.
+
+## Rendre plusieurs choses
+
+\`\`\`python
+def resume(valeurs):
+    return min(valeurs), max(valeurs), sum(valeurs) / len(valeurs)
+
+petit, grand, moyen = resume([42.3, 34.6, 47.1, 20.0, 6.7, 28.3])
+print(f"De {petit} à {grand}, moyenne {moyen:.1f}")
+\`\`\`
+
+\`\`\`resultat
+De 6.7 à 47.1, moyenne 29.8
+\`\`\`
+
+La fonction rend un tuple, que l’on range dans trois noms.
+
+## Sortir tôt
+
+\`return\` arrête la fonction immédiatement. On s’en sert pour traiter d’abord les cas simples.
+
+\`\`\`python
+def conseil(poids):
+    if poids is None:
+        return "aller voir sur place"
+    if poids < 32:
+        return "donner du sirop"
+    if poids < 36:
+        return "surveiller"
+    return "laisser tranquille"
+
+for p in [31.2, None, 34.5, 49.0]:
+    print(p, ":", conseil(p))
+\`\`\`
+
+\`\`\`resultat
+31.2 : donner du sirop
+None : aller voir sur place
+34.5 : surveiller
+49.0 : laisser tranquille
+\`\`\`
+
+Pas besoin de \`elif\` : dès qu’une réponse est rendue, la suite n’est pas lue.
+
+## Pourquoi s’en servir
+
+| Sans fonction | Avec une fonction |
+| Le calcul est recopié quatre fois | Il est écrit une fois |
+| Un changement, quatre corrections | Un changement, une correction |
+| Il faut relire le détail | Le nom dit l’essentiel |
+| Difficile à vérifier | On la teste toute seule |
+
+Une bonne fonction fait **une seule chose**, et son nom la décrit. Si vous avez besoin du mot « et » pour l’expliquer, coupez-la en deux.
+
+? Une fonction n’a pas de \`return\`. Que rend-elle ?
++ \`None\`
+~ \`0\`
+~ La dernière valeur affichée
+> Sans \`return\`, Python rend \`None\`. C’est souvent le signe que l’on a écrit \`print\` à la place de \`return\`.
+
+?! Écrivez une fonction \`gain_par_jour(debut, fin, jours)\` qui rend le gain moyen par jour, arrondi à deux chiffres. Si le nombre de jours est zéro, elle rend \`None\`. Testez-la avec 44.4, 47.0 et 6 jours, puis avec 0 jour.
+> On traite d’abord le cas qui poserait problème : on ne divise pas par zéro.
+> \`\`\`python
+> def gain_par_jour(debut, fin, jours):
+>     if jours == 0:
+>         return None
+>     return round((fin - debut) / jours, 2)
+>
+> print(gain_par_jour(44.4, 47.0, 6))
+> print(gain_par_jour(44.4, 47.0, 0))
+> \`\`\`
+> \`\`\`resultat
+> 0.43
+> None
+> \`\`\`
+
+!scene En juillet, les pots changent encore de taille. Côme corrige une seule ligne, une seule fois. Il attend une remarque de Mme Bourdon. Rien ne vient. C’est le plus beau compliment de l’été.
+
+!retenir \`def\` donne un nom à une recette, \`return\` rend la réponse. Une fonction fait une seule chose, et elle rend une valeur plutôt que de l’afficher. On écrit le calcul une fois, on l’appelle partout.
+
+# Une fonction bien réglée | 1
+
+Dans la miellerie, l’extracteur a deux boutons : vitesse et durée. Un post-it dit : « Sauf avis contraire, vitesse 3. » Personne ne touche au bouton, sauf pour le miel de forêt, plus épais. Une bonne fonction fonctionne comme cette machine : elle marche sans réglage, et elle accepte qu’on la règle.
+
+## Une valeur par défaut
+
+\`\`\`python
+def nombre_de_pots(kilos, taille=0.5):
+    return int(kilos / taille)
+
+print(nombre_de_pots(208))
+print(nombre_de_pots(208, 0.25))
+print(nombre_de_pots(208, taille=0.25))
+\`\`\`
+
+\`\`\`resultat
+416
+832
+832
+\`\`\`
+
+Sans précision, la taille vaut 0,5. La troisième écriture **nomme** le paramètre : elle est plus longue et beaucoup plus claire. Quand une fonction reçoit plusieurs réglages, nommez-les.
+
+!attention Les paramètres avec une valeur par défaut se placent toujours **après** les autres.
+
+## Nommer pour ne pas se tromper
+
+\`\`\`python
+def bon_de_livraison(client, commune, pots, urgent=False):
+    texte = f"{pots} pots pour {client}, {commune}"
+    return texte + " (URGENT)" if urgent else texte
+
+print(bon_de_livraison("Lopes", "Consdorf", 6))
+print(bon_de_livraison("Faber", pots=12, commune="Mersch", urgent=True))
+\`\`\`
+
+\`\`\`resultat
+6 pots pour Lopes, Consdorf
+12 pots pour Faber, Mersch (URGENT)
+\`\`\`
+
+Avec les noms, l’ordre n’a plus d’importance. Et l’on évite d’écrire \`bon("Faber", "Mersch", 12, True)\`, où personne ne devine ce que \`True\` veut dire.
+
+## Une notice dans la fonction
+
+\`\`\`python
+def densite(kilos, litres):
+    """Rend la densité du miel, en kilos par litre.
+
+    kilos : masse du miel
+    litres : volume du miel
+    """
+    return round(kilos / litres, 2)
+
+help(densite)
+\`\`\`
+
+\`\`\`resultat
+Help on function densite in module __main__:
+
+densite(kilos, litres)
+    Rend la densité du miel, en kilos par litre.
+
+    kilos : masse du miel
+    litres : volume du miel
+\`\`\`
+
+= Notice : Texte entre trois guillemets, placé juste sous \`def\`, que Python affiche avec \`help\`. En anglais, on dit « docstring ».
+
+\`help\` marche aussi sur les fonctions de Python et des bibliothèques : \`help(round)\`, \`help(sorted)\`. Le mode d’emploi est toujours à portée de main.
+
+On rencontre aussi des indications de type.
+
+\`\`\`python
+def densite(kilos: float, litres: float) -> float:
+    return round(kilos / litres, 2)
+
+print(densite(14, 10))
+\`\`\`
+
+\`\`\`resultat
+1.4
+\`\`\`
+
+\`kilos: float\` dit : « j’attends un nombre décimal ». \`-> float\` dit : « je rends un nombre décimal ». Python ne vérifie rien : c’est une information pour le lecteur et pour l’éditeur de code, qui souligne les erreurs.
+
+## Dedans et dehors
+
+Une variable créée dans une fonction n’existe que dans cette fonction.
+
+\`\`\`python
+def calculer():
+    brouillon = 12 * 7
+    return brouillon + 1
+
+print(calculer())
+\`\`\`
+
+\`\`\`resultat
+85
+\`\`\`
+
+\`\`\`python
+# ERREUR
+print(brouillon)
+\`\`\`
+
+\`\`\`resultat
+NameError: name 'brouillon' is not defined
+\`\`\`
+
+= Portée : Zone du programme où un nom existe. Un nom créé dans une fonction disparaît quand elle se termine.
+
+C’est une bonne nouvelle. Chaque fonction a sa table de travail, et l’on ne risque pas d’écraser les affaires du voisin.
+
+Une fonction **peut** lire une variable du dehors. Évitez de le faire : elle dépendrait d’une chose que l’on ne voit pas dans ses parenthèses. Tout ce dont elle a besoin doit entrer par la porte.
+
+| Fonction fragile | Fonction solide |
+| Lit une variable du dehors | Reçoit tout en paramètre |
+| Modifie une liste du dehors | Rend une nouvelle liste |
+| Affiche le résultat | Rend le résultat |
+| Fait trois choses | Fait une chose |
+
+## Le piège de la liste par défaut
+
+\`\`\`python
+def noter(ruche, liste=[]):
+    liste.append(ruche)
+    return liste
+
+print(noter("Sissi"))
+print(noter("Didon"))
+\`\`\`
+
+\`\`\`resultat
+['Sissi']
+['Sissi', 'Didon']
+\`\`\`
+
+On attendait \`['Didon']\`. La liste par défaut est créée **une seule fois**, au moment du \`def\`, puis partagée par tous les appels. La façon sûre :
+
+\`\`\`python
+def noter(ruche, liste=None):
+    if liste is None:
+        liste = []
+    return liste + [ruche]
+
+print(noter("Sissi"))
+print(noter("Didon"))
+\`\`\`
+
+\`\`\`resultat
+['Sissi']
+['Didon']
+\`\`\`
+
+## Les fonctions s’appellent entre elles
+
+\`\`\`python
+def en_pots(kilos, taille=0.5):
+    return int(kilos / taille)
+
+def en_cartons(kilos, taille=0.5, par_carton=12):
+    pots = en_pots(kilos, taille)
+    return pots // par_carton, pots % par_carton
+
+cartons, reste = en_cartons(313.7)
+print(f"{cartons} cartons et {reste} pots")
+\`\`\`
+
+\`\`\`resultat
+52 cartons et 3 pots
+\`\`\`
+
+Un gros problème devient une suite de petites fonctions. C’est ainsi que l’on construit un vrai programme : comme un mur, une brique après l’autre, et chaque brique a été testée.
+
+? On définit \`def f(a, b=2): return a * b\`. Que donne \`f(5)\` ?
++ 10
+~ Une erreur, il manque \`b\`
+~ 7
+> \`b\` a une valeur par défaut, 2. Donc \`f(5)\` calcule 5 fois 2.
+
+?! Écrivez une fonction \`prix_panier(pots, prix=11, remise=0)\` avec une notice d’une ligne. Elle rend le total arrondi au centime. Calculez le prix de 4 pots, puis de 12 pots à 12,50 € avec 15 % de remise.
+> La remise est une part : 0.15 veut dire 15 %.
+> \`\`\`python
+> def prix_panier(pots, prix=11, remise=0):
+>     """Rend le total en euros, remise déduite (0.15 pour 15 %)."""
+>     return round(pots * prix * (1 - remise), 2)
+>
+> print(prix_panier(4))
+> print(prix_panier(12, prix=12.5, remise=0.15))
+> \`\`\`
+> \`\`\`resultat
+> 44
+> 127.5
+> \`\`\`
+
+!scene Côme colle un nouveau post-it sur l’extracteur : \`extraire(cadres, vitesse=3, duree=8)\`. Zélie le lit, réfléchit, et demande si la machine rend la monnaie.
+
+!retenir Une valeur par défaut évite de tout préciser. On nomme les réglages à l’appel. Une notice explique. Tout entre par les paramètres et tout sort par \`return\` : rien ne passe par la fenêtre.
+
+# Quand Python se fâche | 1
+
+Un message rouge occupe tout l’écran. Côme lève les mains comme si on l’avait surpris en train de voler du miel. « Il est en colère. » Apolline s’assoit à côté de lui. « Non. Il vous explique. Mais il parle comme moi quand j’ai du miel dans les cheveux : vite, et en commençant par la fin. »
+
+## Lire un message d’erreur
+
+\`\`\`python
+# ERREUR
+def moyenne(valeurs):
+    return sum(valeurs) / len(valeurs)
+
+print(moyenne([]))
+\`\`\`
+
+\`\`\`resultat
+ZeroDivisionError: division by zero
+\`\`\`
+
+Un message complet contient trois informations.
+
+1. **Où** : le numéro de la ligne. Python remonte parfois plusieurs étages, de l’appel jusqu’à la vraie ligne fautive.
+2. **Quoi** : le nom de l’erreur, avant les deux points.
+3. **Pourquoi** : une petite phrase en anglais.
+
+Commencez toujours par la **dernière ligne**. Elle dit l’essentiel. Remontez ensuite vers le numéro de ligne le plus proche de votre code. Dans cette page, le bouton Essayer vous donne aussi l’explication en français.
+
+= Exception : Nom officiel d’une erreur qui arrive pendant l’exécution, avec un type et un message.
+
+## Les dix erreurs que vous verrez
+
+| Nom | Il veut dire | Cause habituelle |
+| \`SyntaxError\` | Je ne comprends pas la phrase | Parenthèse, guillemet, deux points |
+| \`IndentationError\` | Le décalage est faux | Espaces en trop ou en moins |
+| \`NameError\` | Je ne connais pas ce nom | Faute de frappe |
+| \`TypeError\` | Ces deux sortes ne vont pas ensemble | Texte plus nombre |
+| \`ValueError\` | La sorte est bonne, pas la valeur | \`int("douze")\` |
+| \`IndexError\` | Cette place n’existe pas | On a compté un cran de trop |
+| \`KeyError\` | Cette clé n’existe pas | Colonne ou nom mal écrit |
+| \`AttributeError\` | Cette chose n’a pas cet outil | \`None\` ou mauvaise sorte |
+| \`ZeroDivisionError\` | Division par zéro | Liste vide, compte nul |
+| \`FileNotFoundError\` | Je ne trouve pas ce fichier | Mauvais nom, mauvais dossier |
+
+Regardons-en deux de près.
+
+\`\`\`python
+# ERREUR
+prix = "12,50"
+print(float(prix))
+\`\`\`
+
+\`\`\`resultat
+ValueError: could not convert string to float: '12,50'
+\`\`\`
+
+Le message dit : « je n’arrive pas à changer ce texte en nombre décimal ». Et il montre le texte. La virgule saute aux yeux.
+
+\`\`\`python
+# ERREUR
+poids = [47.0, 44.5].sort()
+print(poids.count(47.0))
+\`\`\`
+
+\`\`\`resultat
+AttributeError: 'NoneType' object has no attribute 'count'
+\`\`\`
+
+« Un objet \`NoneType\` n’a pas d’outil \`count\`. » Traduction : la variable \`poids\` contient \`None\`. Remontez d’une ligne : \`sort\` ne rend rien, vous vous en souvenez.
+
+## La faute de frappe invisible
+
+\`\`\`python
+# ERREUR
+total = (12 + 7
+print(total)
+\`\`\`
+
+\`\`\`resultat
+SyntaxError: '(' was never closed
+\`\`\`
+
+Python signale que la parenthèse n’a jamais été fermée. Quand un message désigne une ligne qui vous semble parfaite, regardez **la ligne du dessus**. C’est souvent là que manque quelque chose.
+
+## La méthode en cinq gestes
+
+%flux Chercher une erreur : Lire la dernière ligne > Trouver la ligne du code > Afficher les variables juste avant > Réduire à un petit exemple > Corriger et relancer
+
+Le troisième geste est le plus utile. On place des \`print\` juste avant la ligne fautive.
+
+\`\`\`python
+ligne = "R17;2026-05-17;;34.8"
+morceaux = ligne.split(";")
+print("Morceaux :", morceaux)
+print("Le poids :", repr(morceaux[2]))
+\`\`\`
+
+\`\`\`resultat
+Morceaux : ['R17', '2026-05-17', '', '34.8']
+Le poids : ''
+\`\`\`
+
+\`repr\` montre le texte avec ses guillemets. Ici, on voit un texte vide : la pesée manque. Sans \`repr\`, on n’aurait vu… rien.
+
+Le quatrième geste sauve des heures. Copiez la ligne fautive avec une donnée minuscule que vous inventez. Si l’erreur disparaît, le problème vient des données. Si elle reste, il vient du code.
+
+## L’erreur qui ne dit rien
+
+La plus dangereuse n’a pas de message. Le programme affiche un nombre, et il est faux.
+
+\`\`\`python
+recoltes = {"juin": 208.0, "août": 487.5}
+total = 0
+for mois in recoltes:
+    total = recoltes[mois]
+print(f"Total de la saison : {total} kg")
+\`\`\`
+
+\`\`\`resultat
+Total de la saison : 487.5 kg
+\`\`\`
+
+Le total est faux : il fallait \`total += recoltes[mois]\`. Contre ces erreurs, une seule protection : savoir **à l’avance** à quoi le résultat devrait ressembler. 208 plus 487,5 font 695,5. Un ordre de grandeur sur un coin de papier vaut mieux que cent relectures.
+
+!attention Ne corrigez pas au hasard. Changer trois choses à la fois, c’est ne plus savoir laquelle comptait. Une hypothèse, un changement, un essai.
+
+? Le message est \`KeyError: 'Poids'\`. Que regardez-vous en premier ?
++ Les clés du dictionnaire, pour voir comment le mot est vraiment écrit
+~ Le nombre de lignes du fichier
+~ La version de Python
+> La clé demandée n’existe pas sous cette forme. C’est souvent une majuscule, un accent ou un espace de trop.
+
+?! Ce programme doit afficher la moyenne de trois poids saisis. Il échoue. Trouvez les **deux** problèmes et corrigez : \`saisies = ["44,5", "47.0", ""]\`, puis \`print(sum(saisies) / 3)\`.
+> Premier problème : les valeurs sont des textes, dont un avec une virgule. Second problème : une valeur est vide, et diviser par trois serait faux. On garde seulement les valeurs présentes.
+> \`\`\`python
+> saisies = ["44,5", "47.0", ""]
+> poids = []
+> for s in saisies:
+>     if s != "":
+>         poids.append(float(s.replace(",", ".")))
+> print(poids)
+> print(round(sum(poids) / len(poids), 2))
+> \`\`\`
+> \`\`\`resultat
+> [44.5, 47.0]
+> 45.75
+> \`\`\`
+
+!scene À la fin de la semaine, Côme lit les messages rouges à voix haute, avec l’accent anglais de son oncle de Londres. Apolline ne sait pas s’il a un oncle à Londres. Mais il corrige deux fois plus vite.
+
+!retenir Un message d’erreur se lit par la fin : le nom, la raison, puis la ligne. Affichez les variables juste avant, réduisez le problème, changez une seule chose à la fois. Et méfiez-vous surtout des erreurs sans message.
+
+# Une liste en une ligne | 1
+
+« Donne-moi les noms des ruches qui ont fait plus de quarante kilos. » En français, c’est une phrase. En Python, Côme écrit quatre lignes : une liste vide, une boucle, une condition, un ajout. Il y a une façon de l’écrire presque comme Apolline l’a dite.
+
+## La forme courte
+
+\`\`\`python
+recoltes = [42.3, 34.6, 47.1, 20.0, 6.7, 28.3]
+pots = [int(k / 0.5) for k in recoltes]
+print(pots)
+\`\`\`
+
+\`\`\`resultat
+[84, 69, 94, 40, 13, 56]
+\`\`\`
+
+= Liste en compréhension : Écriture courte qui construit une liste à partir d’une autre, en une ligne.
+
+Cela se lit : « le nombre de pots, **pour** chaque \`k\` **dans** les récoltes ». Voici les deux écritures côte à côte.
+
+\`\`\`python
+# La forme longue
+pots = []
+for k in recoltes:
+    pots.append(int(k / 0.5))
+
+# La forme courte
+pots = [int(k / 0.5) for k in recoltes]
+\`\`\`
+
+## Avec une condition
+
+\`\`\`python
+noms = ["Cléopâtre", "Victoria", "Aliénor", "Sissi", "Catherine", "Didon"]
+fortes = [n for n, k in zip(noms, recoltes) if k > 40]
+print(fortes)
+\`\`\`
+
+\`\`\`resultat
+['Cléopâtre', 'Aliénor']
+\`\`\`
+
+Trois morceaux, toujours dans cet ordre :
+
+| Morceau | Il répond à | Ici |
+| Au début | Que veut-on garder ? | \`n\` |
+| \`for … in …\` | Où le prend-on ? | Dans les deux listes |
+| \`if …\` à la fin | À quelle condition ? | Plus de 40 kilos |
+
+Un \`if\` avec \`else\` change de place. Il ne filtre plus, il **choisit** la valeur : il passe donc au début.
+
+\`\`\`python
+avis = ["bien" if k >= 25 else "à voir" for k in recoltes]
+print(avis)
+\`\`\`
+
+\`\`\`resultat
+['bien', 'bien', 'bien', 'à voir', 'à voir', 'bien']
+\`\`\`
+
+## Dictionnaires et ensembles aussi
+
+\`\`\`python
+par_ruche = {n: k for n, k in zip(noms, recoltes)}
+print(par_ruche["Aliénor"])
+initiales = {n[0] for n in noms}
+print(sorted(initiales))
+\`\`\`
+
+\`\`\`resultat
+47.1
+['A', 'C', 'D', 'S', 'V']
+\`\`\`
+
+Le même geste, avec des accolades. Une paire \`clé: valeur\` donne un dictionnaire. Une valeur seule donne un ensemble.
+
+## Compter et additionner sans liste
+
+\`sum\`, \`max\`, \`any\` et \`all\` acceptent cette écriture directement, sans crochets.
+
+\`\`\`python
+print(sum(k for k in recoltes if k < 25))
+print(sum(1 for k in recoltes if k < 25))
+print(any(k < 10 for k in recoltes))
+print(all(k > 5 for k in recoltes))
+\`\`\`
+
+\`\`\`resultat
+26.7
+2
+True
+True
+\`\`\`
+
+| Fonction | Question |
+| \`any(…)\` | Y en a-t-il **au moins un** ? |
+| \`all(…)\` | Est-ce vrai pour **tous** ? |
+
+Ces deux mots rendent les contrôles très lisibles : « tous les prix sont-ils positifs ? » devient \`all(p > 0 for p in prix)\`.
+
+## Une fonction sans nom
+
+= lambda : Petite fonction écrite sur une ligne, sans \`def\` et sans nom.
+
+\`\`\`python
+produits = [("miel", 11.0), ("savon", 6.0), ("coffret", 29.0)]
+print(sorted(produits, key=lambda p: p[1]))
+print(max(produits, key=lambda p: p[1]))
+\`\`\`
+
+\`\`\`resultat
+[('savon', 6.0), ('miel', 11.0), ('coffret', 29.0)]
+('coffret', 29.0)
+\`\`\`
+
+\`lambda p: p[1]\` se lit : « pour un produit \`p\`, rends \`p[1]\` », donc son prix. On s’en sert surtout avec \`key\`, pour dire sur quoi trier. Dès que le calcul devient long, revenez à un vrai \`def\`.
+
+## Savoir s’arrêter
+
+\`\`\`python
+tableau = [[14.7, 27.6], [11.0, 23.6], [17.8, 29.3]]
+aplati = [k for ligne in tableau for k in ligne if k > 15]
+print(aplati)
+\`\`\`
+
+\`\`\`resultat
+[27.6, 23.6, 17.8, 29.3]
+\`\`\`
+
+Deux \`for\` et un \`if\` sur une ligne : c’est la limite. Au-delà, écrivez la boucle longue. La question n’est pas « est-ce court ? ». La question est : « est-ce que Côme comprendra dans six mois ? »
+
+? Que donne \`[x * 2 for x in [1, 2, 3, 4] if x % 2 == 0]\` ?
++ \`[4, 8]\`
+~ \`[2, 4, 6, 8]\`
+~ \`[2, 4]\`
+> On garde d’abord les nombres pairs, 2 et 4. On les multiplie ensuite par deux.
+
+?! Partez de \`saisies = ["12,5", " 7 ", "", "abc", "9,75"]\`. En une ligne, gardez les textes non vides et sans espaces autour. En une deuxième ligne, changez en nombres ceux qui ne contiennent que des chiffres et une virgule.
+> \`strip\` retire les espaces. Pour reconnaître un nombre, on enlève la virgule et l’on demande \`isdigit\`, qui veut dire « uniquement des chiffres ».
+> \`\`\`python
+> saisies = ["12,5", " 7 ", "", "abc", "9,75"]
+> propres = [s.strip() for s in saisies if s.strip()]
+> nombres = [float(s.replace(",", ".")) for s in propres if s.replace(",", "").isdigit()]
+> print(propres)
+> print(nombres)
+> \`\`\`
+> \`\`\`resultat
+> ['12,5', '7', 'abc', '9,75']
+> [12.5, 7.0, 9.75]
+> \`\`\`
+
+!scene Côme relit sa ligne à voix haute : « les noms, pour chaque nom et chaque poids, si le poids dépasse quarante ». Apolline approuve : « Vous voyez. C’est exactement ce que j’avais demandé. »
+
+!retenir \`[ce que je garde for x in liste if condition]\`. Avec des accolades, on obtient un dictionnaire ou un ensemble. \`any\` et \`all\` posent une question à toute la liste. Quand la ligne devient difficile à lire, revenez à la boucle.
+
+# Faire le point : le langage | 1
+
+La nuit tombe sur Berdorf. Côme range les cadres vides. En trois semaines, il a appris une langue que ses parents ne parlent pas. Apolline lui tend un carnet : « Écrivez ce que vous savez. Pas pour moi. Pour celui que vous serez dans deux mois. »
+
+## Tout le module sur une page
+
+| Vous voulez | Vous écrivez |
+| Afficher une phrase avec un calcul | \`print(f"Total : {total:.2f} €")\` |
+| Changer un texte en nombre | \`float("12,5".replace(",", "."))\` |
+| Décider | \`if … elif … else\` |
+| Répéter pour chacun | \`for x in liste\` |
+| Répéter avec le numéro | \`for i, x in enumerate(liste)\` |
+| Deux listes ensemble | \`for a, b in zip(l1, l2, strict=True)\` |
+| Chercher par nom | \`prix["miel"]\` |
+| Compter par tas | \`d[x] = d.get(x, 0) + 1\` |
+| Enlever les doublons | \`set(liste)\` |
+| Ne pas se répéter | \`def nom(…)\` puis \`return\` |
+| Filtrer en une ligne | \`[x for x in liste if …]\` |
+
+%flux Lire un programme inconnu : Que reçoit-il ? > Que rend-il ? > Quelles sont les boîtes ? > Que se répète-t-il ? > Où sont les décisions ?
+
+## Les pièges du module
+
+- \`=\` range, \`==\` compare.
+- On compte à partir de zéro, et la fin n’est jamais comprise.
+- \`b = a\` ne copie pas une liste.
+- \`sort\` ne rend rien.
+- \`print\` montre, \`return\` rend.
+- Un nombre lu quelque part est un texte tant qu’on ne l’a pas converti.
+- 0,1 plus 0,2 n’est pas tout à fait 0,3.
+- Une erreur sans message est la pire.
+
+## Six questions pour vérifier
+
+? Que vaut \`"7" * 3\` ?
++ \`"777"\`
+~ \`21\`
+~ Une erreur
+> Un texte multiplié par un nombre est répété. Pour calculer, il faut \`int("7") * 3\`.
+
+? \`notes = [12, 9, 15]\`. Quelle ligne affiche 15 ?
++ \`print(notes[-1])\`
+~ \`print(notes[3])\`
+~ \`print(notes[1])\`
+> La dernière valeur porte le numéro 2, ou -1. Le numéro 3 n’existe pas.
+
+? Quel type de boîte choisir pour ranger le prix de chaque produit ?
++ Un dictionnaire
+~ Une liste
+~ Un ensemble
+> On cherche par nom de produit. Un dictionnaire relie chaque nom à son prix.
+
+? Une boucle contient \`if x < 0: break\`. Que se passe-t-il à la première valeur négative ?
++ La boucle s’arrête complètement
+~ On passe à la valeur suivante
+~ Le programme s’arrête
+> \`break\` quitte la boucle, et le programme continue après elle. Pour passer à la valeur suivante, on écrit \`continue\`.
+
+? Une fonction affiche le bon nombre, mais \`x = f(3)\` donne \`None\`. Pourquoi ?
++ Elle utilise \`print\` au lieu de \`return\`
+~ Elle a trop de paramètres
+~ Elle n’a pas de notice
+> L’affichage ne sert qu’à l’humain. Sans \`return\`, le programme reçoit \`None\`.
+
+? Quelle écriture demande « tous les poids dépassent-ils 30 ? »
++ \`all(p > 30 for p in poids)\`
+~ \`any(p > 30 for p in poids)\`
+~ \`poids > 30\`
+> \`all\` exige que la réponse soit vraie pour chaque valeur. \`any\` se contente d’une seule.
+
+## Exercice de synthèse
+
+?! Voici les pesées de trois ruches : \`{"Sissi": [34.0, 34.6, 35.1], "Zénobie": [47.0, 47.0, 44.5], "Berthe": [38.2, None, 39.0]}\`. Écrivez une fonction \`bilan(pesees)\` qui rend, pour une liste de pesées, l’écart entre la dernière et la première valeur connue. Puis affichez une ligne par ruche, avec la mention « ALERTE » si l’écart est négatif.
+> On retire d’abord les valeurs manquantes. La fonction rend un nombre, et la décision se prend dehors.
+> \`\`\`python
+> def bilan(pesees):
+>     """Écart entre la dernière et la première pesée connue."""
+>     connues = [p for p in pesees if p is not None]
+>     return round(connues[-1] - connues[0], 1)
+>
+> ruches = {
+>     "Sissi": [34.0, 34.6, 35.1],
+>     "Zénobie": [47.0, 47.0, 44.5],
+>     "Berthe": [38.2, None, 39.0],
+> }
+> for nom, pesees in ruches.items():
+>     ecart = bilan(pesees)
+>     alerte = "  ALERTE" if ecart < 0 else ""
+>     print(f"{nom:<8} {ecart:+.1f} kg{alerte}")
+> \`\`\`
+> \`\`\`resultat
+> Sissi    +1.1 kg
+> Zénobie  -2.5 kg  ALERTE
+> Berthe   +0.8 kg
+> \`\`\`
+
+!scene Côme ferme le carnet. Sur la couverture, il a écrit « Python, tome 1 ». Cannelle en a déjà mangé un coin. Il recopiera la page demain, avec une boucle.
+
+!retenir Une valeur, une liste, un dictionnaire, une décision, une boucle, une fonction : tout programme est un mélange de ces six choses. Vous les avez toutes. La suite consiste à les brancher sur de vrais fichiers.
+
+%base
+# python
+%prepare
+import random, math
+from datetime import date, timedelta
+random.seed(2026)
+def ecrire(nom, titre, lignes):
+    with open(nom, "w", encoding="utf-8") as f:
+        f.write(titre + "\\n")
+        for l in lignes: f.write(";".join("" if x is None else str(x) for x in l) + "\\n")
+noms = ["Cléopâtre","Victoria","Aliénor","Sissi","Catherine","Didon","Berthe","Ermesinde","Néfertiti","Élisabeth","Mathilde","Yolande","Clotilde","Blanche","Hatchepsout","Isabelle","Zénobie","Charlotte","Christine","Radegonde","Théodora","Guenièvre","Marie","Anne"]
+sites = ["Berdorf","Beaufort","Echternach","Consdorf"]
+ruches = []
+for i, n in enumerate(noms):
+    s = sites[i // 6]
+    ruches.append([f"R{i+1:02d}", n, s, date(2020 + (i * 5) % 6, 3 + (i * 7) % 4, 1 + (i * 11) % 27), "Warré" if i % 5 == 3 else "Dadant"])
+ecrire("ruches.csv", "ruche;nom;site;installee;modele", ruches)
+j0 = date(2026, 4, 1); jours = [j0 + timedelta(d) for d in range(183)]
+meteo = []; humeur = 0
+for k, j in enumerate(jours):
+    humeur = .7 * humeur + random.gauss(0, 1.6)
+    t = 13 + 11 * math.sin(math.pi * (k + 12) / 200) + humeur
+    p = round(max(0, random.gauss(-1.5 - .9 * humeur, 4.5)), 1)
+    meteo.append([j, round(t, 1), p])
+ecrire("meteo.csv", "jour;temperature;pluie", meteo)
+def saison(k):
+    return 1.35 * math.exp(-((k - 42) / 17) ** 2) + 1.7 * math.exp(-((k - 92) / 12) ** 2) + .55 * math.exp(-((k - 118) / 11) ** 2)
+bon = {"Berdorf": 1.0, "Beaufort": .82, "Echternach": .93, "Consdorf": 1.18}
+pesees = []; recoltes = []
+r1, r2 = 68, 131
+for i, (r, n, s, d, m) in enumerate(ruches):
+    force = random.uniform(.72, 1.22) * (.8 if m == "Warré" else 1)
+    if r == "R05": force *= .45
+    poids = random.uniform(31, 37)
+    for k, (j, t, p) in enumerate(meteo):
+        beau = max(0, min(1.25, (t - 9) / 11)) * (1 if p < 1 else .55 if p < 5 else .12)
+        poids += force * bon[s] * saison(k) * beau - .16 + random.gauss(0, .09)
+        if r == "R17" and k == 46: poids -= 2.7; force *= .55
+        if k in (r1, r2):
+            kg = round(max(0, (poids - 39.5) * random.uniform(.68, .8)), 1)
+            if kg >= 2: recoltes.append([r, j, kg, "printemps" if k == r1 else "tilleul" if s != "Consdorf" else "forêt"]); poids -= kg * 1.04
+        if k > 140: poids += .11
+        coeur = 34.8 + random.gauss(0, .18) - (1.4 if r == "R05" and k > 100 else 0)
+        hum = round(58 + p * 1.1 - humeur * 0 + random.gauss(0, 3))
+        pile = r == "R09" and 93 <= k <= 98
+        pesees.append([r, j, None if pile else round(poids, 1), None if pile else round(coeur, 1), None if pile or random.random() < .01 else hum])
+pesees.sort(key=lambda l: (l[1], l[0]))
+ecrire("pesees.csv", "ruche;jour;poids;coeur;humidite", pesees)
+recoltes.sort(key=lambda l: (l[1], l[0]))
+ecrire("recoltes.csv", "ruche;jour;kilos;miel", recoltes)
+produits = [["MP2","Miel de printemps 250 g","miel",6.5,2.6],["MP5","Miel de printemps 500 g","miel",11,4.4],["MT5","Miel de tilleul 500 g","miel",12.5,4.6],["MF5","Miel de forêt 500 g","miel",13.5,4.9],["HYD","Hydromel 75 cl","boisson",16,7.2],["BOU","Bougie en cire","maison",9,3.1],["SAV","Savon au miel","maison",6,2.1],["PAI","Pain d'épices","épicerie",7.5,3.4],["COF","Coffret découverte","cadeau",29,13.5],["VIS","Visite du rucher","visite",15,4]]
+ecrire("produits.csv", "code;produit;famille;prix;cout", produits)
+prenoms = ["Weydert","Lopes","Majerus","Kieffer","Santos","Hilbert","Nilles","Fautsch","Pires","Olinger","Brandt","Steffen","Goncalves","Wolter","Reuter","Bausch","Correia","Faber","Mangen","Schaack","Ries","Teixeira","Zimmer","Kayser","Pauly","Marx","Feltes","Moreira"]
+communes = ["Echternach","Berdorf","Beaufort","Consdorf","Mersch","Luxembourg","Diekirch","Trèves"]
+clients = [[f"C{i+1:02d}", n, communes[(i * 5 + i // 8) % 8], date(2022 + i % 5, 1 + (i * 5) % 12, 1 + (i * 13) % 28)] for i, n in enumerate(prenoms)]
+ecrire("clients.csv", "client;nom;commune;depuis", clients)
+cmd = []; poids_p = [9, 14, 12, 8, 5, 6, 7, 6, 4, 3]
+for j in [date(2026, 3, 1) + timedelta(d) for d in range(275)]:
+    n = 0
+    mois = {3: .7, 4: .9, 5: 1.1, 6: 1.3, 7: 1.5, 8: 1.4, 9: 1.2, 10: 1.1, 11: 1.9}[j.month]
+    for canal, chance in (("marché", 3.0 if j.weekday() == 5 else 0), ("boutique", 0 if j.weekday() in (0, 6) else .9), ("site", .55)):
+        x = chance * mois; q = int(x) + (random.random() < x - int(x))
+        for _ in range(q):
+            c = random.choices(produits, poids_p)[0][0]
+            while canal == "site" and c == "VIS" and j.month in (3, 11): c = random.choices(produits, poids_p)[0][0]
+            cl = random.choice(clients[:26])[0] if canal == "site" or (canal == "boutique" and random.random() < .5) else None
+            cmd.append([j, canal, cl, c, random.choices([1, 2, 3, 4, 6, 12], [40, 28, 12, 8, 8, 2 if canal != "marché" else 0])[0]])
+ecrire("commandes.csv", "numero;jour;canal;client;code;quantite", [[1001 + i] + l for i, l in enumerate(cmd)])
+visites = []
+for j, base in ((date(2026, 4, 20), 1.2), (date(2026, 6, 22), 3), (date(2026, 8, 24), 7)):
+    for r, n, s, d, m in ruches:
+        v = max(0, round(random.gauss(base, base * .35) * (2.6 if r == "R05" else 1.25 if s == "Beaufort" else 1)))
+        visites.append([r, j, v, "non" if random.random() < .12 else "oui"])
+ecrire("visites.csv", "ruche;jour;varroas;reine_vue", visites)
+%fichier journal.txt
+2026-05-14 Berdorf : six ruches vues, tout va bien
+2026-05-17 Echternach : essaim de Zénobie
+2026-05-18 Echternach : essaim installé dans une caisse
+
+2026-06-08 Récolte de printemps : 208 kg
+2026-07-03 Beaufort : balance de Néfertiti muette
+2026-07-09 Beaufort : pile changée
+2026-08-10 Récolte d'été : 487.5 kg
+%fichier samedi.csv
+produit;quantite;prix;note
+miel de tilleul;14;12.5;
+savon au miel;6;6;
+hydromel;3;16;"dernières bouteilles ; à recommander"
+bougie;2;9;
+%fichier capteur.json
+{
+  "ruche": "R17",
+  "nom": "Zénobie",
+  "pile": 0.82,
+  "alerte": true,
+  "derniere_visite": null,
+  "mesures": [
+    {"heure": "09:00", "poids": 47.1, "coeur": 34.9},
+    {"heure": "10:00", "poids": 46.9, "coeur": 35.0},
+    {"heure": "11:00", "poids": 44.5, "coeur": 34.8}
+  ]
+}
+%prepare
+with open("ancien.csv", "w", encoding="cp1252") as f:
+    f.write("ruche;fleur\\nZénobie;acacia\\nNéfertiti;bruyère\\n")
+%fin
+# Lire un fichier | 2
+
+Depuis dix ans, Apolline tient un journal. Une ligne par événement : une récolte, une panne, un essaim. Avant, c’était un cahier taché de cire. Maintenant, c’est un fichier, \`journal.txt\`. « Trouve-moi ce qui s’est passé à Beaufort », demande-t-elle. Côme ouvre le fichier avec Python. C’est la première fois qu’il lit autre chose que ses propres lignes.
+
+## Ouvrir, lire, refermer
+
+\`\`\`python
+with open("journal.txt", encoding="utf-8") as f:
+    texte = f.read()
+
+print(len(texte), "caractères")
+print(texte[:50])
+\`\`\`
+
+\`\`\`resultat
+312 caractères
+2026-05-14 Berdorf : six ruches vues, tout va bien
+\`\`\`
+
+Trois choses à remarquer.
+
+- \`open\` ouvre le fichier. Le premier texte est son nom.
+- \`encoding="utf-8"\` dit comment sont écrits les accents. Mettez-le toujours. Le prochain chapitre explique pourquoi.
+- \`with … as f:\` garantit que le fichier sera **refermé** à la fin du bloc, même en cas d’erreur.
+
+= Fichier texte : Fichier que l’on peut ouvrir et lire avec un simple éditeur, comme \`.txt\`, \`.csv\` ou \`.json\`.
+
+!attention [Où est mon fichier ?] Python cherche dans le **dossier de travail**. Si le fichier est ailleurs, donnez le chemin : \`"donnees/journal.txt"\`. Dans cette page, les fichiers du livre sont déjà posés au bon endroit. Vous les voyez sous l’éditeur du bouton Essayer.
+
+## Ligne par ligne
+
+On lit rarement tout d’un coup. On avance ligne par ligne, avec une boucle.
+
+\`\`\`python
+with open("journal.txt", encoding="utf-8") as f:
+    for ligne in f:
+        if "Beaufort" in ligne:
+            print(ligne.strip())
+\`\`\`
+
+\`\`\`resultat
+2026-07-03 Beaufort : balance de Néfertiti muette
+2026-07-09 Beaufort : pile changée
+\`\`\`
+
+\`strip\` est important : chaque ligne finit par un signe invisible, \`\\n\`, le passage à la ligne. Sans \`strip\`, \`print\` en ajouterait un deuxième, et l’on verrait des lignes blanches partout.
+
+Cette façon de lire a un grand avantage. Python ne garde qu’une ligne en mémoire à la fois. Un fichier de dix millions de lignes passe sans effort.
+
+## Sauter ce qui est vide
+
+\`\`\`python
+evenements = []
+with open("journal.txt", encoding="utf-8") as f:
+    for ligne in f:
+        ligne = ligne.strip()
+        if not ligne:
+            continue
+        evenements.append((ligne[:10], ligne[11:]))
+
+print(len(evenements), "événements")
+print(evenements[1])
+\`\`\`
+
+\`\`\`resultat
+7 événements
+('2026-05-17', 'Echternach : essaim de Zénobie')
+\`\`\`
+
+\`not ligne\` est vrai quand le texte est vide. On garde la date (dix caractères) et le reste, dans un tuple. Le journal est devenu une liste que l’on peut interroger.
+
+## Écrire un fichier
+
+On ajoute une lettre : \`"w"\`, comme « write ».
+
+\`\`\`python
+with open("beaufort.txt", "w", encoding="utf-8") as f:
+    f.write("Visites de Beaufort\\n")
+    for jour, quoi in evenements:
+        if quoi.startswith("Beaufort"):
+            f.write(f"{jour}\\n")
+
+with open("beaufort.txt", encoding="utf-8") as f:
+    print(f.read())
+\`\`\`
+
+\`\`\`resultat
+Visites de Beaufort
+2026-07-03
+2026-07-09
+\`\`\`
+
+\`write\` ne passe pas à la ligne tout seul : c’est à vous d’écrire \`\\n\`.
+
+| Mode | Nom | Effet |
+| \`"r"\` | Lire | Le mode normal |
+| \`"w"\` | Écrire | **Efface** le fichier, puis écrit |
+| \`"a"\` | Ajouter | Écrit à la suite |
+| \`"x"\` | Créer | Refuse si le fichier existe déjà |
+
+!attention Le mode \`"w"\` vide le fichier au moment où on l’ouvre, sans poser de question. N’écrivez jamais dans le fichier que vous êtes en train de lire. Gardez toujours l’original intact, et écrivez le résultat dans un **autre** fichier.
+
+## Le fichier introuvable
+
+\`\`\`python
+# ERREUR
+with open("Journal.csv", encoding="utf-8") as f:
+    print(f.read())
+\`\`\`
+
+\`\`\`resultat
+FileNotFoundError: [Errno 44] No such file or directory: 'Journal.csv'
+\`\`\`
+
+Le numéro entre crochets change selon l’ordinateur, le message reste le même : ce fichier n’existe pas. Vérifiez le nom, la fin du nom et le dossier. Sous Windows, les fins de nom comme \`.txt\` sont parfois cachées.
+
+Pour voir ce qu’il y a dans le dossier :
+
+\`\`\`python
+from pathlib import Path
+
+for chemin in sorted(Path(".").glob("*.csv")):
+    print(chemin.name)
+\`\`\`
+
+\`\`\`resultat
+ancien.csv
+clients.csv
+commandes.csv
+meteo.csv
+pesees.csv
+produits.csv
+recoltes.csv
+ruches.csv
+samedi.csv
+visites.csv
+\`\`\`
+
+\`glob("*.csv")\` trouve tous les fichiers qui finissent par \`.csv\`. L’étoile remplace n’importe quoi.
+
+? Vous ouvrez \`ventes.txt\` avec le mode \`"w"\`, puis vous n’écrivez rien. Que contient le fichier ?
++ Rien, il a été vidé
+~ Son ancien contenu
+~ Le mot None
+> Le mode « w » efface dès l’ouverture. Pour ajouter à la suite, il fallait le mode « a ».
+
+?! Dans le journal, additionnez les kilos des lignes qui contiennent le mot « Récolte ». Le nombre se trouve juste avant « kg », à la fin de la ligne.
+> On coupe la ligne en mots avec \`split()\`. Le dernier mot est « kg », l’avant-dernier est le nombre.
+> \`\`\`python
+> total = 0
+> with open("journal.txt", encoding="utf-8") as f:
+>     for ligne in f:
+>         if "Récolte" in ligne:
+>             total += float(ligne.split()[-2])
+> print(f"{total} kg")
+> \`\`\`
+> \`\`\`resultat
+> 695.5 kg
+> \`\`\`
+
+!scene Le journal de dix ans répond en un clin d’œil. Apolline cherche « pluie ». Elle trouve deux cent douze lignes. « Voilà, dit-elle à Cannelle. Tu avais raison de te plaindre. »
+
+!retenir \`with open(nom, encoding="utf-8") as f:\` puis une boucle sur les lignes. \`strip\` enlève la fin de ligne. Le mode « w » efface tout : on écrit toujours dans un autre fichier que l’original.
+
+# Les accents qui explosent | 2
+
+L’ancienne apicultrice a laissé un fichier de 2009. Côme l’ouvre : « ZÃ©nobie », « NÃ©fertiti ». On dirait que les reines ont pris froid. Mme Bourdon connaît cela par cœur : « C’est l’encodage. J’ai reçu des virements de Monsieur MÃ¼ller pendant toute l’année 2012. »
+
+## Un fichier ne contient que des nombres
+
+Un ordinateur ne range pas de lettres. Il range des nombres, de 0 à 255, appelés **octets**. Il faut donc un tableau qui dit : « 90 veut dire Z ». Ce tableau s’appelle l’encodage.
+
+= Octet : Plus petite boîte d’un fichier, elle contient un nombre de 0 à 255.
+= Encodage : Règle qui fait correspondre les lettres et les octets.
+
+Pour les lettres anglaises, tout le monde est d’accord depuis les années 1960. Pour les accents, chaque pays, puis chaque fabricant, a inventé son tableau.
+
+\`\`\`python
+print("Z".encode("utf-8"))
+print("é".encode("utf-8"))
+print("é".encode("cp1252"))
+\`\`\`
+
+\`\`\`resultat
+b'Z'
+b'\\xc3\\xa9'
+b'\\xe9'
+\`\`\`
+
+Le \`b\` devant le texte annonce des octets. En UTF-8, « é » prend **deux** octets. Dans l’ancien tableau de Windows, \`cp1252\`, il en prend un seul, et ce n’est pas le même.
+
+| Encodage | Où on le trouve | À retenir |
+| \`utf-8\` | Partout aujourd’hui | Le bon choix par défaut |
+| \`utf-8-sig\` | Fichiers sortis d’Excel | UTF-8 avec une marque au début |
+| \`cp1252\` | Vieux Windows d’Europe de l’Ouest | Un octet par lettre |
+| \`latin-1\` | Vieux systèmes | Presque pareil |
+
+## Les deux symptômes
+
+**Premier symptôme** : l’erreur franche. On lit un vieux fichier comme s’il était en UTF-8.
+
+\`\`\`python
+# ERREUR
+with open("ancien.csv", encoding="utf-8") as f:
+    print(f.read())
+\`\`\`
+
+\`\`\`resultat
+UnicodeDecodeError: 'utf-8' codec can't decode byte 0xe9 in position 13: invalid continuation byte
+\`\`\`
+
+Python refuse : cet octet n’a pas de sens dans ce tableau. On corrige en donnant le bon nom.
+
+\`\`\`python
+with open("ancien.csv", encoding="cp1252") as f:
+    print(f.read())
+\`\`\`
+
+\`\`\`resultat
+ruche;fleur
+Zénobie;acacia
+Néfertiti;bruyère
+\`\`\`
+
+**Second symptôme** : le texte abîmé. On lit un fichier UTF-8 avec un vieux tableau.
+
+\`\`\`python
+print("Zénobie".encode("utf-8").decode("cp1252"))
+\`\`\`
+
+\`\`\`resultat
+ZÃ©nobie
+\`\`\`
+
+Pas d’erreur, mais « Ã© » à la place de « é ». C’est plus dangereux : personne n’est prévenu, et les noms abîmés entrent dans la base de données.
+
+!retenir « Ã© » dans un texte veut presque toujours dire : c’est de l’UTF-8, lu avec un ancien tableau.
+
+## Réparer un texte abîmé
+
+Quand le mal est fait, on peut souvent revenir en arrière. On refait le chemin à l’envers.
+
+\`\`\`python
+abime = "NÃ©fertiti"
+print(abime.encode("cp1252").decode("utf-8"))
+\`\`\`
+
+\`\`\`resultat
+Néfertiti
+\`\`\`
+
+Cela marche si rien n’a été perdu en route. Si vous voyez des points d’interrogation à la place des accents, l’information a disparu : il faut retrouver le fichier d’origine.
+
+## Trouver le bon encodage
+
+Il n’existe pas de méthode magique. Voici l’ordre qui marche presque toujours.
+
+%flux Choisir l’encodage : Demander à celui qui a fait le fichier > Essayer \`utf-8\` > Si erreur, essayer \`cp1252\` > Regarder un mot avec accent > Convertir en UTF-8 une fois pour toutes
+
+\`\`\`python
+def lire(nom):
+    """Rend le texte et l'encodage qui a fonctionné."""
+    for code in ["utf-8-sig", "cp1252"]:
+        try:
+            with open(nom, encoding=code) as f:
+                return f.read(), code
+        except UnicodeDecodeError:
+            continue
+
+for nom in ["journal.txt", "ancien.csv"]:
+    texte, code = lire(nom)
+    print(nom, "->", code)
+\`\`\`
+
+\`\`\`resultat
+journal.txt -> utf-8-sig
+ancien.csv -> cp1252
+\`\`\`
+
+\`try\` et \`except\` veulent dire : « essaie, et si cette erreur arrive, fais autre chose ». Un chapitre leur est consacré. Remarquez l’ordre : on essaie UTF-8 d’abord, parce qu’il **refuse** les fichiers qui ne sont pas à lui. \`cp1252\`, lui, accepte presque tout, même à tort.
+
+!attention [Python 3.15] Depuis la version 3.15, Python lit et écrit en UTF-8 quand on ne précise rien. Avant, sous Windows, il prenait souvent l’ancien tableau du système. Écrivez \`encoding="utf-8"\` dans tous les cas : votre programme donnera le même résultat partout.
+
+## Et dans un tableur ?
+
+Quand vous envoyez un CSV à quelqu’un qui l’ouvrira avec Excel, écrivez-le en \`utf-8-sig\`. La marque invisible placée au début aide le tableur à reconnaître les accents.
+
+? Un fichier affiche « rÃ©colte ». Que s’est-il passé ?
++ Le fichier est en UTF-8 et on l’a lu avec un ancien tableau
+~ Le fichier contient un virus
+~ Le fichier est en cp1252 et on l’a lu en UTF-8
+> En UTF-8, « é » occupe deux octets. Un ancien tableau les lit comme deux lettres, « Ã » et « © ». Dans le cas inverse, Python aurait signalé une erreur.
+
+?! Convertissez \`ancien.csv\` en UTF-8 dans un nouveau fichier \`nouveau.csv\`, puis relisez-le pour vérifier la première ruche.
+> On lit avec l’ancien tableau, on écrit avec le nouveau. L’original n’est pas touché.
+> \`\`\`python
+> with open("ancien.csv", encoding="cp1252") as f:
+>     texte = f.read()
+> with open("nouveau.csv", "w", encoding="utf-8") as f:
+>     f.write(texte)
+> with open("nouveau.csv", encoding="utf-8") as f:
+>     print(f.read().split("\\n")[1])
+> \`\`\`
+> \`\`\`resultat
+> Zénobie;acacia
+> \`\`\`
+
+!scene Les reines ont retrouvé leurs accents. Mme Bourdon demande si l’on peut faire la même chose pour les virements de Monsieur Müller. « Pour 2012, dit Côme, il est trop tard. Il a déménagé. »
+
+!retenir Un fichier contient des octets, l’encodage dit quelles lettres ils représentent. Aujourd’hui, c’est UTF-8. « Ã© » trahit une lecture avec le mauvais tableau. On précise toujours \`encoding\`.
+
+# Les fichiers CSV | 2
+
+Le samedi soir, la caisse du marché envoie un petit fichier : \`samedi.csv\`. Une ligne par produit, des points-virgules entre les cases. Côme coupe chaque ligne avec \`split(";")\`. Tout va bien jusqu’à la troisième ligne. Zélie a écrit une note, et dans sa note, il y a… un point-virgule.
+
+## Un tableau dans un fichier texte
+
+= CSV : Fichier texte qui contient un tableau, une ligne par ligne, avec un séparateur entre les cases.
+
+Le nom vient de l’anglais « valeurs séparées par des virgules ». En Europe, la virgule sert déjà aux décimales, donc on utilise souvent le point-virgule.
+
+\`\`\`python
+with open("samedi.csv", encoding="utf-8") as f:
+    for ligne in f:
+        print(ligne.strip().split(";"))
+\`\`\`
+
+\`\`\`resultat
+['produit', 'quantite', 'prix', 'note']
+['miel de tilleul', '14', '12.5', '']
+['savon au miel', '6', '6', '']
+['hydromel', '3', '16', '"dernières bouteilles ', ' à recommander"']
+['bougie', '2', '9', '']
+\`\`\`
+
+La ligne de l’hydromel a **cinq** morceaux au lieu de quatre. La note était pourtant protégée par des guillemets, mais \`split\` ne connaît pas cette règle.
+
+## Le module csv
+
+Python a un outil qui connaît les règles.
+
+\`\`\`python
+import csv
+
+with open("samedi.csv", encoding="utf-8", newline="") as f:
+    lignes = list(csv.DictReader(f, delimiter=";"))
+
+print(len(lignes), "lignes")
+for colonne, valeur in lignes[2].items():
+    print(f"{colonne:<9} {valeur!r}")
+\`\`\`
+
+\`\`\`resultat
+4 lignes
+produit   'hydromel'
+quantite  '3'
+prix      '16'
+note      'dernières bouteilles ; à recommander'
+\`\`\`
+
+\`DictReader\` lit la première ligne comme les noms de colonnes. Chaque ligne suivante devient un dictionnaire. C’est la liste de fiches que vous connaissez déjà. Le \`!r\` dans la phrase f montre la valeur avec ses guillemets, comme \`repr\`.
+
+\`newline=""\` est demandé par la documentation du module : il laisse \`csv\` gérer lui-même les fins de ligne.
+
+!attention **Tout** est du texte. \`lignes[2]["quantite"]\` vaut \`"3"\`, pas 3. Un fichier CSV ne sait pas ce qu’est un nombre.
+
+## Calculer le total du samedi
+
+\`\`\`python
+total = 0
+for l in lignes:
+    montant = int(l["quantite"]) * float(l["prix"])
+    total += montant
+    print(f"{l['produit']:<16} {montant:>7.2f}")
+print(f"{'Total':<16} {total:>7.2f}")
+\`\`\`
+
+\`\`\`resultat
+miel de tilleul   175.00
+savon au miel      36.00
+hydromel           48.00
+bougie             18.00
+Total             277.00
+\`\`\`
+
+La conversion se fait une seule fois, à l’entrée. C’est une bonne règle : on nettoie à la porte, et l’on travaille ensuite avec de vrais nombres.
+
+## Écrire un CSV
+
+\`\`\`python
+resume = [
+    {"famille": "miel", "montant": 175.0},
+    {"famille": "reste", "montant": 102.0},
+]
+with open("resume.csv", "w", encoding="utf-8", newline="") as f:
+    sortie = csv.DictWriter(f, fieldnames=["famille", "montant"], delimiter=";")
+    sortie.writeheader()
+    sortie.writerows(resume)
+
+with open("resume.csv", encoding="utf-8") as f:
+    print(f.read())
+\`\`\`
+
+\`\`\`resultat
+famille;montant
+miel;175.0
+reste;102.0
+\`\`\`
+
+\`DictWriter\` ajoute les guillemets tout seul quand une case contient un séparateur. N’écrivez jamais un CSV en collant des textes à la main : le premier client qui s’appelle « Durand ; Fils » casserait le fichier.
+
+## Les cinq questions devant un CSV
+
+Ouvrez toujours un fichier inconnu dans un éditeur de texte avant de le donner à Python.
+
+| Question | Réponses courantes |
+| Quel séparateur ? | Point-virgule, virgule, tabulation |
+| Quel encodage ? | UTF-8, sinon cp1252 |
+| Une ligne de titres ? | Oui, ou trois lignes de blabla avant |
+| Quel signe décimal ? | Point ou virgule |
+| Comment sont écrites les dates ? | 2026-05-17 ou 17/05/2026 |
+
+Ces cinq questions reviendront avec pandas. Il les traite en une ligne, mais il faut lui donner les réponses.
+
+!exemple [Le fichier qui commence mal] Les relevés de banque commencent souvent par quelques lignes d’en-tête : nom du compte, période, solde. Il faut les sauter avant de lire les titres. Avec \`next(f)\`, on avance d’une ligne sans rien en faire.
+
+? Une case contient \`Lopes; Ana\`. Comment un CSV bien écrit protège-t-il cette case ?
++ Avec des guillemets autour de la case
+~ En remplaçant le point-virgule par un espace
+~ En passant à la ligne
+> Les guillemets disent : « ce qui est dedans forme une seule case ». Le module \`csv\` les ajoute et les retire tout seul.
+
+?! À partir de \`samedi.csv\`, affichez les produits vendus à plus de quatre exemplaires, puis le produit qui a rapporté le plus.
+> On lit les lignes, on convertit, puis on utilise une liste en une ligne et \`max\` avec \`key\`.
+> \`\`\`python
+> import csv
+> with open("samedi.csv", encoding="utf-8", newline="") as f:
+>     lignes = list(csv.DictReader(f, delimiter=";"))
+> print([l["produit"] for l in lignes if int(l["quantite"]) > 4])
+> meilleur = max(lignes, key=lambda l: int(l["quantite"]) * float(l["prix"]))
+> print("Le plus rentable :", meilleur["produit"])
+> \`\`\`
+> \`\`\`resultat
+> ['miel de tilleul', 'savon au miel']
+> Le plus rentable : miel de tilleul
+> \`\`\`
+
+!scene Apolline demande à Zélie de ne plus mettre de point-virgule dans ses notes. Zélie promet. Le samedi suivant, sa note contient un dessin de bouteille. Au feutre, sur l’écran.
+
+!retenir Un CSV est un tableau en texte. On le lit avec \`csv.DictReader\`, jamais avec \`split\`. Tout arrive sous forme de texte : on convertit à l’entrée. Avant d’ouvrir, on pose cinq questions.
+
+# Le JSON | 2
+
+La nouvelle balance de Zénobie parle directement à Internet. Elle n’envoie pas de tableau. Elle envoie un message plein d’accolades : \`capteur.json\`. Côme le regarde et sourit : « Mais… c’est un dictionnaire ! » Presque. Et cette ressemblance va lui faire gagner une heure.
+
+## Un format pour les échanges
+
+= JSON : Format de texte fait d’accolades et de crochets, utilisé par les sites et les appareils pour s’échanger des données.
+
+\`\`\`python
+with open("capteur.json", encoding="utf-8") as f:
+    print(f.read())
+\`\`\`
+
+\`\`\`resultat
+{
+  "ruche": "R17",
+  "nom": "Zénobie",
+  "pile": 0.82,
+  "alerte": true,
+  "derniere_visite": null,
+  "mesures": [
+    {"heure": "09:00", "poids": 47.1, "coeur": 34.9},
+    {"heure": "10:00", "poids": 46.9, "coeur": 35.0},
+    {"heure": "11:00", "poids": 44.5, "coeur": 34.8}
+  ]
+}
+\`\`\`
+
+Un tableau CSV est plat : des lignes, des colonnes. Le JSON peut s’emboîter : une ruche contient des mesures, chaque mesure contient une heure et un poids. C’est pour cela que les services en ligne l’utilisent.
+
+## Lire
+
+\`\`\`python
+import json
+
+with open("capteur.json", encoding="utf-8") as f:
+    capteur = json.load(f)
+
+print(type(capteur))
+print(capteur["nom"], capteur["alerte"], capteur["derniere_visite"])
+\`\`\`
+
+\`\`\`resultat
+<class 'dict'>
+Zénobie True None
+\`\`\`
+
+\`json.load\` traduit le message en valeurs de Python. Et cette fois, les nombres sont de **vrais** nombres : pas de conversion à faire.
+
+| En JSON | En Python |
+| \`{ }\` | Dictionnaire |
+| \`[ ]\` | Liste |
+| \`"texte"\` | Texte |
+| \`12\` ou \`12.5\` | Nombre |
+| \`true\`, \`false\` | \`True\`, \`False\` |
+| \`null\` | \`None\` |
+
+## Se déplacer dedans
+
+On descend étage par étage. À chaque étage, une question : est-ce une liste (on prend un numéro) ou un dictionnaire (on prend un nom) ?
+
+\`\`\`python
+mesures = capteur["mesures"]
+print(len(mesures), "mesures")
+print(mesures[0])
+print(mesures[-1]["poids"])
+\`\`\`
+
+\`\`\`resultat
+3 mesures
+{'heure': '09:00', 'poids': 47.1, 'coeur': 34.9}
+44.5
+\`\`\`
+
+%flux Descendre dans le message : \`capteur\` > \`["mesures"]\`, une liste > \`[-1]\`, la dernière > \`["poids"]\`, un nombre
+
+\`\`\`python
+avant = mesures[0]["poids"]
+for m in mesures[1:]:
+    ecart = m["poids"] - avant
+    if ecart < -1:
+        print(f"{capteur['nom']} : {ecart:.1f} kg avant {m['heure']}")
+    avant = m["poids"]
+\`\`\`
+
+\`\`\`resultat
+Zénobie : -2.4 kg avant 11:00
+\`\`\`
+
+La chute a eu lieu entre dix et onze heures. Le carnet d’Apolline disait « vers dix heures ». Le capteur et l’humain sont d’accord.
+
+## Écrire
+
+\`\`\`python
+alerte = {"ruche": "Zénobie", "perte": 2.4, "vu": False}
+print(json.dumps(alerte))
+print(json.dumps(alerte, ensure_ascii=False, indent=2))
+\`\`\`
+
+\`\`\`resultat
+{"ruche": "Z\\u00e9nobie", "perte": 2.4, "vu": false}
+{
+  "ruche": "Zénobie",
+  "perte": 2.4,
+  "vu": false
+}
+\`\`\`
+
+Sans précision, les accents deviennent des codes (\`\\u00e9\`). C’est correct, mais illisible pour un humain. \`ensure_ascii=False\` les garde, \`indent=2\` aère le message. Pour écrire dans un fichier, on utilise \`json.dump(alerte, f)\`, sans « s ».
+
+!attention [Le « s » qui change tout] \`load\` et \`dump\` travaillent avec un **fichier**. \`loads\` et \`dumps\` travaillent avec un **texte** (en anglais « string », d’où le « s »).
+
+## Le message mal formé
+
+Le JSON est strict : guillemets doubles obligatoires, pas de virgule après le dernier élément, pas de commentaire.
+
+\`\`\`python
+# ERREUR
+json.loads("{'nom': 'Zénobie'}")
+\`\`\`
+
+\`\`\`resultat
+JSONDecodeError: Expecting property name enclosed in double quotes: line 1 column 2 (char 1)
+\`\`\`
+
+Le message donne la position exacte de la faute. Ici, des guillemets simples : c’est du Python, pas du JSON.
+
+## Une clé peut manquer
+
+Un appareil n’envoie pas toujours tout. Avec des données venues d’ailleurs, \`get\` devient utile.
+
+\`\`\`python
+for m in [{"heure": "09:00", "poids": 47.1}, {"heure": "10:00"}]:
+    print(m["heure"], m.get("poids", "pas de mesure"))
+\`\`\`
+
+\`\`\`resultat
+09:00 47.1
+10:00 pas de mesure
+\`\`\`
+
+? Dans un JSON, \`"tags": ["bio", "local"]\`. Comment lit-on « local » si le message est dans \`d\` ?
++ \`d["tags"][1]\`
+~ \`d["tags"]["local"]\`
+~ \`d[1]["tags"]\`
+> \`d["tags"]\` donne une liste. Dans une liste, on prend un numéro : « local » est le deuxième, donc le numéro 1.
+
+?! À partir de \`capteur\`, construisez une liste de tuples \`(heure, poids)\`, puis affichez l’heure de la mesure la plus chaude au cœur de la ruche.
+> La première demande est une liste en une ligne. La seconde utilise \`max\` avec \`key\`.
+> \`\`\`python
+> paires = [(m["heure"], m["poids"]) for m in capteur["mesures"]]
+> print(paires)
+> print(max(capteur["mesures"], key=lambda m: m["coeur"])["heure"])
+> \`\`\`
+> \`\`\`resultat
+> [('09:00', 47.1), ('10:00', 46.9), ('11:00', 44.5)]
+> 10:00
+> \`\`\`
+
+!scene Côme veut maintenant tout mettre en JSON : la liste des courses, le planning, le menu du vendredi. Mme Bourdon lui rend le menu. « Il manque une accolade. On ne mangera pas. »
+
+!retenir Un JSON emboîte des dictionnaires et des listes. \`json.load\` le transforme en valeurs de Python, \`json.dump\` fait l’inverse. On descend étage par étage : un nom pour un dictionnaire, un numéro pour une liste.
+
+# Les dates | 2
+
+« Il s’est passé combien de jours entre l’essaim et la récolte ? » Côme compte sur le calendrier du garage, celui avec les tracteurs. Il saute le 31 mai. Il trouve vingt et un. Apolline trouve vingt-deux. Le tracteur du mois de juin ne prend pas parti.
+
+## Une date n’est pas un texte
+
+\`\`\`python
+from datetime import date
+
+essaim = date(2026, 5, 17)
+recolte = date(2026, 6, 8)
+ecart = recolte - essaim
+print(ecart)
+print(ecart.days)
+\`\`\`
+
+\`\`\`resultat
+22 days, 0:00:00
+22
+\`\`\`
+
+= Durée : Écart entre deux dates, appelé \`timedelta\` en Python.
+
+La différence de deux dates est une **durée**. Son nombre de jours se lit avec \`.days\`. Python connaît les mois de 30 et 31 jours, et les années bissextiles. Vous n’avez plus à les connaître.
+
+\`\`\`python
+from datetime import timedelta
+
+print(essaim + timedelta(days=21))
+print(essaim.year, essaim.month, essaim.day)
+print(essaim.weekday())
+\`\`\`
+
+\`\`\`resultat
+2026-06-07
+2026 5 17
+6
+\`\`\`
+
+Vingt et un jours, c’est le temps qu’il faut pour qu’un œuf devienne une ouvrière. \`weekday\` compte à partir du lundi, qui vaut 0. Le 6 est donc un dimanche.
+
+## Du texte vers la date
+
+Dans un fichier, une date arrive en texte. Le format idéal s’écrit année, mois, jour.
+
+\`\`\`python
+print(date.fromisoformat("2026-05-17"))
+\`\`\`
+
+\`\`\`resultat
+2026-05-17
+\`\`\`
+
+= Format ISO : Écriture internationale d’une date, année-mois-jour, comme 2026-05-17.
+
+Ce format a une qualité rare : rangé par ordre alphabétique, il est aussi rangé par ordre de temps. Utilisez-le partout, même dans les noms de fichiers.
+
+Pour les autres écritures, on décrit le modèle avec des codes.
+
+\`\`\`python
+from datetime import datetime
+
+a = datetime.strptime("17/05/2026", "%d/%m/%Y")
+b = datetime.strptime("17.05.26 10:42", "%d.%m.%y %H:%M")
+print(a.date())
+print(b)
+\`\`\`
+
+\`\`\`resultat
+2026-05-17
+2026-05-17 10:42:00
+\`\`\`
+
+| Code | Il veut dire | Exemple |
+| \`%d\` | Jour sur deux chiffres | 17 |
+| \`%m\` | Mois sur deux chiffres | 05 |
+| \`%Y\` | Année sur quatre chiffres | 2026 |
+| \`%y\` | Année sur deux chiffres | 26 |
+| \`%H:%M\` | Heure et minutes | 10:42 |
+
+!attention [Le mois et le jour] \`05/06/2026\`, est-ce le 5 juin ou le 6 mai ? En Europe, le 5 juin. Aux États-Unis, le 6 mai. Rien dans le texte ne permet de le savoir. Cherchez dans la colonne une ligne où le premier nombre dépasse 12 : elle vous donne la réponse.
+
+## De la date vers le texte
+
+\`\`\`python
+print(essaim.strftime("%d/%m/%Y"))
+print(f"{essaim:%d.%m.%y}")
+print(essaim.isoformat())
+\`\`\`
+
+\`\`\`resultat
+17/05/2026
+17.05.26
+2026-05-17
+\`\`\`
+
+Pour écrire le mois en toutes lettres et en français, le plus simple est un dictionnaire ou une liste à soi : le résultat ne dépendra pas du réglage de l’ordinateur.
+
+\`\`\`python
+MOIS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet",
+        "août", "septembre", "octobre", "novembre", "décembre"]
+print(f"{essaim.day} {MOIS[essaim.month - 1]} {essaim.year}")
+\`\`\`
+
+\`\`\`resultat
+17 mai 2026
+\`\`\`
+
+Le \`- 1\` est là parce qu’une liste commence à zéro, et que les mois commencent à un.
+
+## Comparer et parcourir
+
+Les dates se comparent avec les signes habituels.
+
+\`\`\`python
+jour = date(2026, 6, 6)
+fin = date(2026, 6, 28)
+while jour <= fin:
+    print(jour, end="  ")
+    jour += timedelta(days=7)
+\`\`\`
+
+\`\`\`resultat
+2026-06-06  2026-06-13  2026-06-20  2026-06-27
+\`\`\`
+
+= while : Boucle qui continue **tant que** sa question est vraie.
+
+Vous découvrez ici une deuxième sorte de boucle. \`for\` fait un tour par valeur. \`while\` continue tant que la réponse est oui. Il faut donc que quelque chose **change** à chaque tour. Sans la dernière ligne, la date n’avancerait jamais, et la boucle serait sans fin. Dans cette page, un programme qui tourne trop longtemps est arrêté automatiquement ; chez vous, il faut appuyer sur Ctrl et C.
+
+? Quelle écriture de date se range toute seule dans l’ordre du temps ?
++ 2026-05-17
+~ 17/05/2026
+~ 17 mai 2026
+> Avec l’année d’abord, puis le mois, puis le jour, l’ordre alphabétique et l’ordre du temps sont les mêmes.
+
+?! Mme Bourdon paie ses fournisseurs à 30 jours. Une facture est datée du \`"28/01/2026"\`. Affichez la date limite au format jour/mois/année, et dites si elle est dépassée le 1er mars 2026.
+> On lit la date, on ajoute la durée, puis on compare.
+> \`\`\`python
+> from datetime import datetime, date, timedelta
+> facture = datetime.strptime("28/01/2026", "%d/%m/%Y").date()
+> limite = facture + timedelta(days=30)
+> print(f"{limite:%d/%m/%Y}")
+> print("En retard :", date(2026, 3, 1) > limite)
+> \`\`\`
+> \`\`\`resultat
+> 27/02/2026
+> En retard : True
+> \`\`\`
+
+!scene Vingt-deux jours. Apolline avait raison. Côme décroche le calendrier du garage et propose de le garder « pour les tracteurs ». Proposition acceptée.
+
+!retenir On transforme les textes en vraies dates dès l’entrée. La différence de deux dates est une durée, avec \`.days\`. Le format année-mois-jour se range tout seul. \`while\` répète tant que la question est vraie, à condition que quelque chose change.
+
+# Prévoir l’accident | 2
+
+Un mardi, le programme du matin s’arrête à la ligne 214. Une seule pesée était écrite « panne » au lieu d’un nombre. Les 4 178 lignes suivantes n’ont pas été lues. « Un seul caillou, et toute la charrette s’arrête ? » demande Apolline. Une bonne charrette sait passer sur un caillou. Mais elle doit le signaler.
+
+## Essayer, et sinon
+
+\`\`\`python
+saisie = "panne"
+try:
+    poids = float(saisie)
+except ValueError:
+    poids = None
+print("Le programme continue, poids =", poids)
+\`\`\`
+
+\`\`\`resultat
+Le programme continue, poids = None
+\`\`\`
+
+- \`try\` : essaie ces lignes.
+- \`except ValueError\` : si **cette** erreur arrive, fais ceci.
+- Sinon, le programme passe simplement à la suite.
+
+= Attraper une erreur : Prévoir une réponse pour un type d’erreur précis, afin que le programme continue.
+
+## Garder une trace
+
+Remplacer un caillou par \`None\` ne suffit pas. Il faut savoir combien il y en avait, et où.
+
+\`\`\`python
+lignes = ["47.0", "46,8", "panne", "", "44.5"]
+poids, rejets = [], []
+for numero, texte in enumerate(lignes, start=1):
+    try:
+        poids.append(float(texte.replace(",", ".")))
+    except ValueError:
+        rejets.append((numero, texte))
+
+print("Lus :", poids)
+print("Rejetés :", rejets)
+\`\`\`
+
+\`\`\`resultat
+Lus : [47.0, 46.8, 44.5]
+Rejetés : [(3, 'panne'), (4, '')]
+\`\`\`
+
+Cette liste des rejets vaut de l’or. Elle dit quoi corriger, et elle empêche de croire que tout s’est bien passé.
+
+!attention Un programme qui avale les erreurs en silence est plus dangereux qu’un programme qui plante. Celui qui plante, on le répare. Celui qui se tait, on lui fait confiance.
+
+## Viser juste
+
+N’écrivez jamais \`except:\` tout court. Il attrape **tout**, même la faute de frappe dans votre propre code.
+
+\`\`\`python
+def convertir(texte):
+    try:
+        return flot(texte)
+    except:
+        return None
+
+print(convertir("47.0"))
+\`\`\`
+
+\`\`\`resultat
+None
+\`\`\`
+
+La fonction s’appelle \`float\`, pas \`flot\`. L’erreur \`NameError\` a été attrapée, et le programme rend toujours \`None\`. On peut chercher longtemps. Avec \`except ValueError\`, Python aurait dénoncé la faute tout de suite.
+
+| Écriture | Avis |
+| \`except ValueError:\` | Précis, à préférer |
+| \`except (ValueError, KeyError):\` | Deux erreurs prévues |
+| \`except ValueError as e:\` | On garde le message dans \`e\` |
+| \`except:\` | À éviter |
+
+\`\`\`python
+try:
+    int("douze")
+except ValueError as e:
+    print("Message :", e)
+\`\`\`
+
+\`\`\`resultat
+Message : invalid literal for int() with base 10: 'douze'
+\`\`\`
+
+## Refuser une mauvaise valeur
+
+Parfois, c’est à vous de crier. \`raise\` déclenche une erreur quand une règle n’est pas respectée.
+
+\`\`\`python
+# ERREUR
+def ajouter_recolte(kilos):
+    if kilos < 0:
+        raise ValueError(f"Une récolte ne peut pas être négative : {kilos}")
+    return kilos
+
+print(ajouter_recolte(-14.7))
+\`\`\`
+
+\`\`\`resultat
+ValueError: Une récolte ne peut pas être négative : -14.7
+\`\`\`
+
+Une erreur claire, tôt, avec la valeur fautive dans le message : c’est un cadeau pour celui qui cherchera. Souvent, ce sera vous.
+
+## else et finally
+
+\`\`\`python
+try:
+    f = open("journal.txt", encoding="utf-8")
+except FileNotFoundError:
+    print("Pas de journal")
+else:
+    print("Première ligne :", f.readline().strip())
+    f.close()
+finally:
+    print("Fin de l'essai")
+\`\`\`
+
+\`\`\`resultat
+Première ligne : 2026-05-14 Berdorf : six ruches vues, tout va bien
+Fin de l'essai
+\`\`\`
+
+\`else\` travaille seulement si tout s’est bien passé. \`finally\` travaille dans tous les cas. On les rencontre moins souvent, mais il faut savoir les lire.
+
+## Attraper ou laisser tomber ?
+
+%flux Devant une erreur possible : Sais-je quoi répondre ? > Oui : \`except\` avec un type précis > Je note le rejet > Non : je laisse l’erreur arrêter le programme
+
+| Accident | Bonne réaction |
+| Une case illisible sur mille | On note, on continue |
+| 300 cases illisibles sur mille | On arrête, le fichier est mauvais |
+| Le fichier n’existe pas | On arrête, avec un message clair |
+| Le service en ligne est lent | On réessaie, trois fois au plus |
+| Un calcul impossible imprévu | On laisse Python crier |
+
+? Pourquoi préférer \`except ValueError:\` à \`except:\` ?
++ Pour ne pas cacher une autre erreur, comme une faute de frappe
+~ Parce que c’est plus rapide
+~ Parce que \`except:\` n’existe pas
+> \`except:\` attrape tout, y compris ce que vous n’aviez pas prévu. On ne doit attraper que ce que l’on sait traiter.
+
+?! Écrivez une fonction \`lire_prix(texte)\` qui accepte \`"12,50 €"\`, \`"12.5"\` et \`" 9 "\`, et rend un nombre. Pour un texte illisible, elle rend \`None\`. Testez-la sur ces trois valeurs et sur \`"gratuit"\`. Affichez aussi le nombre de textes illisibles.
+> On nettoie d’abord, on convertit ensuite, dans le \`try\`.
+> \`\`\`python
+> def lire_prix(texte):
+>     try:
+>         return float(texte.replace("€", "").replace(",", ".").strip())
+>     except ValueError:
+>         return None
+>
+> prix = [lire_prix(t) for t in ["12,50 €", "12.5", " 9 ", "gratuit"]]
+> print(prix)
+> print("Illisibles :", prix.count(None))
+> \`\`\`
+> \`\`\`resultat
+> [12.5, 12.5, 9.0, None]
+> Illisibles : 1
+> \`\`\`
+
+!scene Le programme signale désormais : « 4 391 lignes lues, 1 rejetée, ligne 214 : panne ». Apolline va voir. La balance n’était pas en panne. Quelqu’un avait écrit le mot sur un papier, et l’avait collé dessus. Zélie étudie ses chaussures.
+
+!retenir \`try\` essaie, \`except ErreurPrécise\` répond. On note toujours ce que l’on rejette, et on compte. \`raise\` refuse une mauvaise valeur. On n’attrape que ce que l’on sait traiter.
+
+# Des outils tout faits | 2
+
+Côme a passé son dimanche à écrire une fonction qui calcule la médiane. Elle fait douze lignes et il en est très fier. Le lundi, Mme Bourdon lui montre une ligne : \`from statistics import median\`. Il y a un silence. « Votre dimanche n’est pas perdu, dit-elle. Vous savez ce qu’il y a dedans. »
+
+## Importer
+
+\`\`\`python
+import statistics
+
+recoltes = [42.3, 34.6, 47.1, 20.0, 6.7, 28.3]
+print(statistics.mean(recoltes))
+print(statistics.median(recoltes))
+\`\`\`
+
+\`\`\`resultat
+29.833333333333332
+31.450000000000003
+\`\`\`
+
+= Import : Ligne qui va chercher un module pour pouvoir s’en servir.
+
+Il existe trois écritures. On les rencontre toutes.
+
+| Écriture | On appelle ensuite |
+| \`import statistics\` | \`statistics.median(l)\` |
+| \`from statistics import median\` | \`median(l)\` |
+| \`import pandas as pd\` | \`pd.read_csv(…)\` |
+
+Le surnom de la troisième ligne est une habitude partagée par tout le métier : \`pd\` pour pandas, \`np\` pour NumPy, \`plt\` pour matplotlib. Gardez ces surnoms, vos lecteurs vous remercieront.
+
+!attention N’écrivez pas \`from statistics import *\`. L’étoile importe tout, et deux modules peuvent avoir une fonction du même nom. La seconde écrase la première, sans un mot.
+
+## La trousse fournie avec Python
+
+Ces modules sont là dès le départ. Rien à installer.
+
+| Module | Pour quoi | Exemple |
+| \`math\` | Racines, arrondis, pi | \`math.ceil(4.1)\` donne 5 |
+| \`statistics\` | Moyenne, médiane | \`median(l)\` |
+| \`random\` | Tirer au sort | \`random.choice(l)\` |
+| \`datetime\` | Dates et durées | \`date.today()\` |
+| \`collections\` | Compter | \`Counter(l)\` |
+| \`itertools\` | Combiner des listes | \`pairwise(l)\` |
+| \`pathlib\` | Fichiers et dossiers | \`Path("a.csv").exists()\` |
+| \`csv\`, \`json\` | Lire et écrire | \`json.load(f)\` |
+| \`re\` | Chercher un motif | \`re.findall(…)\` |
+| \`decimal\` | Compter l’argent | \`Decimal("0.10")\` |
+
+\`\`\`python
+import math
+from itertools import pairwise
+
+print(math.ceil(750 / 12))
+print(math.isclose(0.1 + 0.2, 0.3))
+print(list(pairwise([46.8, 47.0, 44.5])))
+\`\`\`
+
+\`\`\`resultat
+63
+True
+[(46.8, 47.0), (47.0, 44.5)]
+\`\`\`
+
+\`ceil\` arrondit vers le haut : il faut 63 cartons pour 750 pots, même si le dernier n’est pas plein. \`isclose\` compare deux décimales sans tomber dans le piège que vous connaissez. \`pairwise\` donne chaque valeur avec la suivante.
+
+## Le hasard, mais le même
+
+Apolline veut tirer au sort trois ruches à contrôler.
+
+\`\`\`python
+import random
+
+random.seed(7)
+ruches = [f"R{n:02d}" for n in range(1, 25)]
+print(random.sample(ruches, 3))
+\`\`\`
+
+\`\`\`resultat
+['R11', 'R05', 'R13']
+\`\`\`
+
+= Graine : Nombre de départ du hasard. Avec la même graine, on obtient toujours le même tirage.
+
+\`random.seed(7)\` fixe la graine. C’est indispensable quand un collègue doit pouvoir refaire votre travail. Relancez le programme : le tirage ne change pas. Changez la graine : il change.
+
+!attention Le module \`random\` ne convient pas pour les mots de passe. Pour la sécurité, Python a un autre module, \`secrets\`.
+
+## Des chemins qui marchent partout
+
+Windows écrit \`C:\\donnees\`, Mac et Linux écrivent \`/donnees\`. Avec \`pathlib\`, le même code marche partout.
+
+\`\`\`python
+from pathlib import Path
+
+dossier = Path("rapports")
+dossier.mkdir(exist_ok=True)
+fichier = dossier / "mai.txt"
+fichier.write_text("Essaim : Zénobie", encoding="utf-8")
+print(fichier.exists(), fichier.suffix, fichier.stem)
+print(fichier.read_text(encoding="utf-8"))
+\`\`\`
+
+\`\`\`resultat
+True .txt mai
+Essaim : Zénobie
+\`\`\`
+
+Le signe \`/\` colle un dossier et un nom. \`mkdir(exist_ok=True)\` crée le dossier, et ne se plaint pas s’il existe déjà.
+
+## Votre propre module
+
+Un fichier \`outils.py\` que vous avez écrit s’importe exactement comme les autres.
+
+\`\`\`python
+Path("outils.py").write_text("""
+def en_pots(kilos, taille=0.5):
+    return int(kilos / taille)
+""", encoding="utf-8")
+
+from outils import en_pots
+print(en_pots(695.5))
+\`\`\`
+
+\`\`\`resultat
+1391
+\`\`\`
+
+C’est ainsi que l’on arrête de recopier ses fonctions d’un projet à l’autre. On les range dans un fichier, on les importe.
+
+!attention N’appelez jamais votre fichier \`random.py\`, \`csv.py\` ou \`pandas.py\`. Python le trouverait avant le vrai module, et plus rien ne marcherait. C’est une panne classique et très déroutante.
+
+? Vous lisez \`import numpy as np\`. Comment appelle-t-on ensuite la fonction \`mean\` ?
++ \`np.mean(l)\`
+~ \`mean(l)\`
+~ \`numpy.mean(l)\`
+> Le surnom remplace le nom. Une fois \`as np\` écrit, c’est \`np\` qui est connu, pas \`numpy\`.
+
+?! Avec la graine 1, tirez au sort cinq ruches parmi les 24, sans répétition, et affichez-les dans l’ordre. Calculez ensuite combien de voyages il faut à Cannelle pour porter 45 cadres, à raison de 8 cadres par voyage.
+> \`sample\` tire sans répétition. \`ceil\` arrondit vers le haut : un voyage à moitié plein reste un voyage.
+> \`\`\`python
+> import math, random
+> random.seed(1)
+> ruches = [f"R{n:02d}" for n in range(1, 25)]
+> print(sorted(random.sample(ruches, 5)))
+> print("Voyages :", math.ceil(45 / 8))
+> \`\`\`
+> \`\`\`resultat
+> ['R03', 'R04', 'R05', 'R09', 'R19']
+> Voyages : 6
+> \`\`\`
+
+!scene Côme garde quand même sa fonction de douze lignes, imprimée, au-dessus de son lit. Chacun ses trophées.
+
+!retenir \`import\` va chercher un outil. La trousse de Python contient déjà les dates, les statistiques, le hasard et les fichiers. Une graine rend le hasard rejouable. Vos propres fonctions se rangent dans un fichier et s’importent aussi.
+
+# Installer une bibliothèque | 2
+
+Sur l’ordinateur de l’atelier, Côme tape \`import pandas\`. Réponse : \`ModuleNotFoundError\`. Il cherche « pandas » sur Internet et tombe sur des ours. Dans cette page, les bibliothèques sont déjà là. Chez soi, il faut les inviter. Et comme pour tout invité, on regarde d’abord qui sonne à la porte.
+
+## Le magasin et le livreur
+
+= PyPI : Magasin officiel des bibliothèques Python, sur Internet, gratuit et ouvert à tous.
+= pip : Outil fourni avec Python qui va chercher une bibliothèque sur PyPI et l’installe.
+
+Ces lignes se tapent dans le **terminal**, pas dans un programme.
+
+\`\`\`python
+# À LIRE : dans le terminal
+python -m pip install pandas matplotlib
+python -m pip list
+\`\`\`
+
+La première ligne installe, la seconde montre ce qui est installé. On écrit \`python -m pip\` plutôt que \`pip\` tout court : on est sûr de parler au bon Python, quand il y en a plusieurs sur la machine.
+
+## Une pièce par projet
+
+Le projet A a besoin d’une version de 2023. Le projet B veut la dernière. Dans une seule maison, ils se disputent. La solution : une pièce fermée pour chacun.
+
+= Environnement virtuel : Dossier qui contient les bibliothèques d’un seul projet, sans déranger les autres.
+
+\`\`\`python
+# À LIRE : dans le terminal, à l'intérieur du dossier du projet
+python -m venv .venv
+
+# Entrer dans la pièce, sous Windows :
+.venv\\Scripts\\activate
+# Entrer dans la pièce, sous Mac et Linux :
+source .venv/bin/activate
+
+python -m pip install pandas
+\`\`\`
+
+Quand vous êtes dans la pièce, le terminal affiche \`(.venv)\` au début de la ligne. Pour en sortir : \`deactivate\`.
+
+%flux Commencer un projet proprement : Créer le dossier > Créer la pièce \`.venv\` > Y entrer > Installer > Écrire la liste des bibliothèques
+
+## La liste des courses
+
+Un collègue doit pouvoir installer **les mêmes** versions que vous. On écrit la liste dans un fichier, \`requirements.txt\`.
+
+\`\`\`python
+# À LIRE : dans le terminal
+python -m pip freeze > requirements.txt
+
+# Chez le collègue :
+python -m pip install -r requirements.txt
+\`\`\`
+
+Le fichier contient des lignes comme \`pandas==3.0.2\`. Les trois nombres ont un sens.
+
+| Nombre | Quand il change | Exemple |
+| Le premier | Des choses peuvent casser | 2.3 vers 3.0 |
+| Le deuxième | Des nouveautés | 3.0 vers 3.1 |
+| Le troisième | Des réparations | 3.0.1 vers 3.0.2 |
+
+C’est une habitude, pas une promesse. Après un changement de version, relancez vos vérifications.
+
+!exemple [Un changement de premier numéro] pandas 3.0, sorti en janvier 2026, a changé deux choses importantes : les textes ont leur propre type, et modifier un morceau de tableau ne modifie plus jamais le tableau de départ. Des programmes de 2024 ont dû être corrigés. Vous apprenez ici directement la nouvelle façon.
+
+D’autres outils font le même travail plus vite, comme \`uv\`. Au bureau, suivez l’habitude de l’équipe. L’idée ne change pas : une pièce par projet, une liste des versions.
+
+## Qui sonne à la porte ?
+
+Installer une bibliothèque, c’est laisser entrer le code d’un inconnu. Il peut lire vos fichiers. Des voleurs publient des bibliothèques dont le nom ressemble à un nom célèbre, à une lettre près. Ils attendent la faute de frappe.
+
+| À vérifier | Bon signe |
+| Le nom, lettre par lettre | Il est copié depuis le site officiel |
+| La page sur PyPI | Un lien vers un vrai projet, une vraie équipe |
+| L’âge et les mises à jour | Plusieurs années, des versions récentes |
+| La licence | Écrite clairement |
+| Le besoin | La trousse de Python ne suffit pas |
+
+!attention Une intelligence artificielle invente parfois un nom de bibliothèque qui n’existe pas. Des voleurs le savent, et déposent un programme sous ce nom inventé. Vérifiez toujours qu’une bibliothèque conseillée existe **et** qu’elle est connue, avant de l’installer.
+
+? Votre programme marche chez vous, pas chez votre collègue : \`ModuleNotFoundError: No module named 'pandas'\`. Que manque-t-il ?
++ La bibliothèque n’est pas installée dans le Python de votre collègue
+~ Le fichier de données
+~ Une ligne \`import pandas\`
+> L’import est justement la ligne qui échoue. Il faut installer la bibliothèque, idéalement avec la liste \`requirements.txt\` du projet.
+
+?! Un stagiaire vous écrit : « J’ai installé \`panda\` et \`matplotlib2\` d’après un message trouvé en ligne, cela ne marche pas. » Que lui répondez-vous, en quatre points ?
+> - Les vrais noms sont \`pandas\` et \`matplotlib\`. Les noms installés sont inconnus de l’équipe : il ne faut plus lancer ce Python.
+> - Il prévient le service informatique, car un paquet inconnu a pu lire des fichiers.
+> - Il supprime l’environnement du projet et en crée un neuf : c’est l’avantage d’une pièce séparée.
+> - Il installe ensuite à partir du fichier \`requirements.txt\` du projet, jamais d’après un message.
+
+!scene Les pandas sont installés dans l’atelier. Côme en a dessiné un sur la porte, avec un voile d’apiculteur. Cannelle regarde le dessin avec méfiance.
+
+!retenir \`pip\` installe depuis PyPI. Un environnement par projet évite les disputes. \`requirements.txt\` garde la liste des versions. On vérifie le nom d’une bibliothèque lettre par lettre avant de l’inviter.
+
+# Vérifier son code | 2
+
+« Comment savez-vous que c’est juste ? » Mme Bourdon a posé la question gentiment. Côme montre l’écran : « Cela marche. » Elle secoue la tête : « Cela tourne. Ce n’est pas la même chose. » Un comptable ne croit pas un total parce qu’il est affiché. Il le vérifie par un autre chemin.
+
+## Une phrase qui doit être vraie
+
+\`\`\`python
+def en_pots(kilos, taille=0.5):
+    return int(kilos / taille)
+
+assert en_pots(10) == 20
+assert en_pots(0) == 0
+print("Tout va bien")
+\`\`\`
+
+\`\`\`resultat
+Tout va bien
+\`\`\`
+
+= Assertion : Phrase qui doit être vraie. Si elle est fausse, le programme s’arrête avec \`AssertionError\`.
+
+\`assert\` se lit : « je certifie que ». Si c’est vrai, il ne se passe rien. Si c’est faux, tout s’arrête.
+
+\`\`\`python
+# ERREUR
+assert en_pots(1, taille=0.1) == 10, en_pots(1, taille=0.1)
+assert en_pots(0.6, taille=0.1) == 6, en_pots(0.6, taille=0.1)
+\`\`\`
+
+\`\`\`resultat
+AssertionError: 5
+\`\`\`
+
+Surprise. Six cents grammes en pots de cent grammes, cela fait six pots. La fonction répond cinq. C’est la petite erreur des décimales : \`0.6 / 0.1\` donne 5.999…, et \`int\` coupe. Vous venez de trouver une vraie faute, dans une fonction que tout le monde croyait juste.
+
+\`\`\`python
+def en_pots(kilos, taille=0.5):
+    return int(round(kilos / taille, 6))
+
+assert en_pots(10) == 20
+assert en_pots(0.6, taille=0.1) == 6
+assert en_pots(14.7) == 29
+print("Corrigé, et vérifié")
+\`\`\`
+
+\`\`\`resultat
+Corrigé, et vérifié
+\`\`\`
+
+## Quels cas essayer ?
+
+| Cas | Pour \`en_pots\` | Ce qu’il découvre |
+| Le cas normal | 10 kg | Une erreur de formule |
+| Zéro ou vide | 0 kg | Une division, une liste vide |
+| La limite exacte | 0,5 kg donne 1 | Un cran de trop |
+| Juste en dessous | 0,49 kg donne 0 | Un mauvais arrondi |
+| L’absurde | Des kilos négatifs | Une règle oubliée |
+
+Trois ou quatre cas bien choisis valent mieux que cinquante cas faciles.
+
+## Un test, une fonction
+
+On range les vérifications dans des fonctions dont le nom commence par \`test_\`.
+
+\`\`\`python
+def test_cas_normal():
+    assert en_pots(10) == 20
+
+def test_limites():
+    assert en_pots(0.5) == 1
+    assert en_pots(0.49) == 0
+
+for test in [test_cas_normal, test_limites]:
+    test()
+    print("ok :", test.__name__)
+\`\`\`
+
+\`\`\`resultat
+ok : test_cas_normal
+ok : test_limites
+\`\`\`
+
+Cette habitude de nom n’est pas gratuite. Un outil très utilisé, \`pytest\`, cherche tout seul les fonctions qui commencent par \`test_\`, les lance toutes et fait le compte. Dans un vrai projet, on tape \`pytest\` dans le terminal, et l’on attend les points verts.
+
+%flux Corriger sans rien casser : Trouver l’erreur > Écrire le test qui échoue > Corriger le code > Le test passe > Relancer **tous** les tests
+
+## Vérifier un résultat, pas seulement une fonction
+
+Avec des données, on vérifie aussi des **totaux de contrôle**. Mme Bourdon fait cela depuis toujours.
+
+\`\`\`python
+import csv
+
+with open("recoltes.csv", encoding="utf-8", newline="") as f:
+    lignes = list(csv.DictReader(f, delimiter=";"))
+
+par_miel = {}
+for l in lignes:
+    par_miel[l["miel"]] = par_miel.get(l["miel"], 0) + float(l["kilos"])
+
+total = sum(float(l["kilos"]) for l in lignes)
+print({m: round(k, 1) for m, k in par_miel.items()})
+assert abs(sum(par_miel.values()) - total) < 0.01
+print("Total contrôlé :", round(total, 1))
+\`\`\`
+
+\`\`\`resultat
+{'printemps': 208.0, 'tilleul': 313.7, 'forêt': 173.8}
+Total contrôlé : 695.5
+\`\`\`
+
+La somme des tas doit être égale au total. Si une ligne s’est perdue en route, ce contrôle la trouve. Comparez ensuite ce total avec un nombre venu d’ailleurs : le journal d’Apolline dit 208 kg en juin et 487,5 kg en août, soit 695,5.
+
+!retenir Un contrôle compare deux chemins **différents** vers le même nombre. Refaire deux fois le même calcul ne prouve rien.
+
+? Un \`assert\` ne produit aucun message. Qu’est-ce que cela veut dire ?
++ La phrase était vraie
+~ Le test n’a pas été lancé
+~ La phrase était fausse
+> Pas de nouvelles, bonnes nouvelles. Une assertion fausse arrête le programme avec \`AssertionError\`.
+
+?! Écrivez une fonction \`remise(pots)\` : 15 % à partir de 12 pots, 10 % à partir de 6, sinon 0. Vérifiez-la avec cinq assertions qui testent chaque côté des limites.
+> Les cas intéressants sont 5, 6, 11, 12, et une petite valeur.
+> \`\`\`python
+> def remise(pots):
+>     if pots >= 12:
+>         return 0.15
+>     if pots >= 6:
+>         return 0.10
+>     return 0
+>
+> assert remise(1) == 0
+> assert remise(5) == 0
+> assert remise(6) == 0.10
+> assert remise(11) == 0.10
+> assert remise(12) == 0.15
+> print("Cinq vérifications passées")
+> \`\`\`
+> \`\`\`resultat
+> Cinq vérifications passées
+> \`\`\`
+
+!scene Mme Bourdon ajoute une étagère dans son armoire. Elle y colle une étiquette : « Assertions ». Elle n’a pas bien compris ce que Côme mettra dedans, mais elle approuve l’esprit.
+
+!retenir Un code qui tourne n’est pas un code juste. \`assert\` certifie une phrase. On essaie le cas normal, le zéro, les limites. Et l’on compare toujours un total avec un nombre venu d’un autre chemin.
+
+# L’argent au centime près | 2
+
+Vendredi, dix-huit heures. Mme Bourdon additionne les ventes de la semaine. Le programme de Côme trouve 1 284,29 euros. Sa calculatrice trouve 1 284,30. Il reste un centime. Côme propose de le mettre lui-même dans la caisse. Mme Bourdon enlève lentement ses lunettes. « Jeune homme. Ce n’est pas le centime. C’est le principe. »
+
+## Pourquoi les décimales trahissent
+
+\`\`\`python
+total = 0
+for _ in range(10):
+    total += 0.10
+print(total)
+print(total == 1.0)
+\`\`\`
+
+\`\`\`resultat
+0.9999999999999999
+False
+\`\`\`
+
+Dix pièces de dix centimes ne font pas un euro. Vous connaissez la raison : 0,1 ne s’écrit pas exactement en base deux. Sur une ligne, cela ne se voit pas. Sur dix mille lignes, un centime apparaît.
+
+Et l’arrondi ajoute sa propre surprise.
+
+\`\`\`python
+print(round(2.675, 2))
+print(round(0.125, 2))
+\`\`\`
+
+\`\`\`resultat
+2.67
+0.12
+\`\`\`
+
+On attendait 2,68 et 0,13. La première valeur est en réalité rangée un peu en dessous de 2,675. La seconde tombe pile au milieu, et Python va vers le chiffre pair.
+
+## Première solution : compter en centimes
+
+Un entier est toujours exact. On range donc des centimes, et l’on ne divise qu’à la fin, pour afficher.
+
+\`\`\`python
+prix_centimes = [1250, 650, 1100]
+total = sum(prix_centimes)
+print(f"{total // 100},{total % 100:02d} €")
+\`\`\`
+
+\`\`\`resultat
+30,00 €
+\`\`\`
+
+C’est simple, rapide, et beaucoup de systèmes de paiement travaillent ainsi.
+
+## Deuxième solution : Decimal
+
+= Decimal : Nombre décimal exact, calculé en base dix comme sur le papier, fourni par le module \`decimal\`.
+
+\`\`\`python
+from decimal import Decimal
+
+total = sum([Decimal("0.10")] * 10)
+print(total)
+print(total == 1)
+\`\`\`
+
+\`\`\`resultat
+1.00
+True
+\`\`\`
+
+!attention [Les guillemets comptent] Écrivez \`Decimal("0.10")\`, avec des guillemets. \`Decimal(0.10)\` recopierait fidèlement l’erreur de départ.
+
+\`\`\`python
+print(Decimal(0.1))
+\`\`\`
+
+\`\`\`resultat
+0.1000000000000000055511151231257827021181583404541015625
+\`\`\`
+
+Pour arrondir comme sur une facture, on dit à \`quantize\` combien de décimales garder et quelle règle suivre.
+
+\`\`\`python
+from decimal import ROUND_HALF_UP
+
+def centime(montant):
+    """Arrondit au centime, le milieu vers le haut."""
+    return montant.quantize(Decimal("0.01"), rounding=ROUND_HALF_UP)
+
+print(centime(Decimal("2.675")))
+print(centime(Decimal("0.125")))
+\`\`\`
+
+\`\`\`resultat
+2.68
+0.13
+\`\`\`
+
+Cette fois, le milieu monte toujours. C’est l’arrondi que l’on apprend à l’école.
+
+## Arrondir quand ?
+
+Une facture a trois lignes. Faut-il arrondir chaque ligne, ou seulement le total ? Les deux réponses peuvent différer.
+
+\`\`\`python
+lignes_ht = [Decimal("3.15"), Decimal("3.15"), Decimal("3.15")]
+taux = Decimal("0.17")
+
+par_ligne = sum(centime(x * taux) for x in lignes_ht)
+sur_total = centime(sum(lignes_ht) * taux)
+print("TVA ligne par ligne :", par_ligne)
+print("TVA sur le total :", sur_total)
+\`\`\`
+
+\`\`\`resultat
+TVA ligne par ligne : 1.62
+TVA sur le total : 1.61
+\`\`\`
+
+Un centime d’écart, et aucune des deux n’est une faute de calcul. Il faut **choisir une règle, l’écrire et s’y tenir**. Le logiciel de comptabilité a la sienne : demandez-la, et suivez-la.
+
+| Moment | Que faire |
+| Pendant les calculs | Ne pas arrondir |
+| Sur la ligne d’une facture | Selon la règle de la maison |
+| Au moment d’afficher | Arrondir à deux décimales |
+| Pour comparer deux totaux | Accepter un petit écart |
+
+## Le dernier centime
+
+On partage 100 euros entre trois ruchers. Cela fait 33,33 chacun, donc 99,99. Où va le dernier centime ?
+
+\`\`\`python
+def partager(centimes, nombre):
+    """Partage un montant sans perdre un centime."""
+    base, reste = centimes // nombre, centimes % nombre
+    return [base + 1] * reste + [base] * (nombre - reste)
+
+parts = partager(10_000, 3)
+print(parts)
+assert sum(parts) == 10_000
+\`\`\`
+
+\`\`\`resultat
+[3334, 3333, 3333]
+\`\`\`
+
+On donne le centime restant à la première part. L’important n’est pas qui le reçoit, mais que le total soit exact. L’assertion le garantit.
+
+## Faut-il toujours Decimal ?
+
+Non. Pour des statistiques, des moyennes et des graphiques, les nombres ordinaires suffisent largement. Pandas les utilise partout. Pour une **facture, une paie, une écriture comptable**, prenez des centimes ou \`Decimal\`.
+
+? Quelle écriture donne exactement 0,3 ?
++ \`Decimal("0.1") + Decimal("0.2")\`
+~ \`0.1 + 0.2\`
+~ \`Decimal(0.1) + Decimal(0.2)\`
+> Les guillemets font entrer le nombre exact. Sans guillemets, \`Decimal\` reçoit un nombre déjà abîmé.
+
+?! Quatre associés se partagent 1 284,30 €. Écrivez le partage au centime près, puis affichez chaque part en euros avec une virgule.
+> On travaille en centimes, on réutilise la fonction, et l’on affiche à la fin.
+> \`\`\`python
+> parts = partager(128_430, 4)
+> for p in parts:
+>     print(f"{p // 100},{p % 100:02d} €")
+> assert sum(parts) == 128_430
+> \`\`\`
+> \`\`\`resultat
+> 321,08 €
+> 321,08 €
+> 321,07 €
+> 321,07 €
+> \`\`\`
+
+!scene Le centime est retrouvé : il s’était caché dans un arrondi du jeudi. Mme Bourdon remet ses lunettes. Elle offre à Côme un caramel au miel. C’est le premier en quatre mois.
+
+!retenir Les décimales ordinaires conviennent aux statistiques, pas à la caisse. Pour l’argent : des centimes entiers, ou \`Decimal\` avec des guillemets. On fixe une règle d’arrondi, on l’écrit, et l’on vérifie le total.
+
+# Chercher un motif | 2
+
+Les vieux messages des capteurs sont mélangés à du bavardage. « ok ECH-R17-2026-05-17-44.5 fin ». « test test ». « BER-R03-2026-05-17-51.4 !! ». Côme ne connaît pas les mots à chercher. Il connaît leur **forme** : trois majuscules, un tiret, un R, deux chiffres. Il existe une langue pour décrire une forme.
+
+## Décrire une forme
+
+\`\`\`python
+import re
+
+message = "ok ECH-R17-2026-05-17-44.5 fin"
+print(re.findall(r"R\\d\\d", message))
+print(re.findall(r"\\d+", message))
+\`\`\`
+
+\`\`\`resultat
+['R17']
+['17', '2026', '05', '17', '44', '5']
+\`\`\`
+
+= Expression régulière : Description d’une forme de texte, écrite avec des signes spéciaux, pour chercher ou remplacer.
+
+\`\\d\` veut dire « un chiffre ». \`+\` veut dire « un ou plusieurs ». Le petit \`r\` devant les guillemets demande à Python de ne pas toucher aux barres obliques.
+
+| Signe | Il veut dire | Il trouve |
+| \`\\d\` | Un chiffre | 7 |
+| \`\\w\` | Une lettre, un chiffre ou \`_\` | é, B, 3 |
+| \`\\s\` | Un espace, une fin de ligne | Un blanc |
+| \`.\` | N’importe quel signe | x, 9, ! |
+| \`[A-Z]\` | Une majuscule sans accent | R |
+| \`[^;]\` | Tout, sauf un point-virgule | a, 7, - |
+| \`+\` | Un ou plusieurs | \`\\d+\` trouve 2026 |
+| \`*\` | Zéro ou plusieurs | \`u*\` trouve rien, u, uu |
+| \`?\` | Zéro ou un | \`kilos?\` trouve kilo |
+| \`{4}\` | Exactement quatre | \`\\d{4}\` |
+| \`^\` et \`$\` | Début et fin du texte | \`^R\` trouve R au début |
+
+## Extraire des morceaux
+
+Les parenthèses gardent une partie de ce que l’on trouve.
+
+\`\`\`python
+motif = r"([A-Z]{3})-(R\\d{2})-(\\d{4}-\\d{2}-\\d{2})-(\\d+\\.\\d)"
+trouve = re.search(motif, message)
+print(trouve.groups())
+site, ruche, jour, poids = trouve.groups()
+print(ruche, float(poids))
+\`\`\`
+
+\`\`\`resultat
+('ECH', 'R17', '2026-05-17', '44.5')
+R17 44.5
+\`\`\`
+
+\`re.search\` cherche la forme n’importe où dans le texte. S’il ne trouve rien, il rend \`None\`. Il faut donc poser la question avant de se servir de la réponse.
+
+\`\`\`python
+messages = ["ok ECH-R17-2026-05-17-44.5 fin", "test test", "BER-R03-2026-05-17-51.4 !!"]
+for m in messages:
+    t = re.search(motif, m)
+    if t:
+        print(t.group(2), t.group(4))
+    else:
+        print("ignoré :", m)
+\`\`\`
+
+\`\`\`resultat
+R17 44.5
+ignoré : test test
+R03 51.4
+\`\`\`
+
+## Donner un nom aux morceaux
+
+\`\`\`python
+motif = r"(?P<ruche>R\\d{2})-(?P<jour>\\d{4}-\\d{2}-\\d{2})-(?P<poids>\\d+\\.\\d)"
+print(re.search(motif, message).groupdict())
+\`\`\`
+
+\`\`\`resultat
+{'ruche': 'R17', 'jour': '2026-05-17', 'poids': '44.5'}
+\`\`\`
+
+\`?P<nom>\` baptise un morceau. On obtient directement un dictionnaire. C’est plus long à écrire, et beaucoup plus facile à relire.
+
+## Remplacer
+
+\`\`\`python
+texte = "Tél. 621 100 201 ou 691-200-302"
+print(re.sub(r"\\d{3}[ -]\\d{3}[ -]\\d{3}", "[numéro]", texte))
+print(re.sub(r"\\s+", " ", "trop     d'espaces   ici"))
+\`\`\`
+
+\`\`\`resultat
+Tél. [numéro] ou [numéro]
+trop d'espaces ici
+\`\`\`
+
+La première ligne cache des numéros de téléphone. C’est très utile avant d’envoyer un texte à l’extérieur. La seconde remplace toute suite d’espaces par un seul.
+
+## La forme entière
+
+\`re.fullmatch\` demande que **tout** le texte respecte la forme. C’est l’outil des contrôles.
+
+\`\`\`python
+for code in ["R17", "R7", "r17", "R17 "]:
+    print(repr(code), bool(re.fullmatch(r"R\\d{2}", code)))
+\`\`\`
+
+\`\`\`resultat
+'R17' True
+'R7' False
+'r17' False
+'R17 ' False
+\`\`\`
+
+Un chiffre manquant, une minuscule, un espace à la fin : trois refus, trois lignes à corriger.
+
+!attention [Rester raisonnable] Un motif de deux lignes devient illisible en une semaine. Si \`split\`, \`strip\` ou \`startswith\` suffisent, utilisez-les. Pour une adresse de courriel ou une date, demandez plutôt à un outil spécialisé. Et testez toujours votre motif avec des exemples qui **doivent** être refusés.
+! Certains motifs mal écrits peuvent aussi tourner très longtemps sur un texte fabriqué exprès. Ne laissez pas un inconnu choisir votre motif.
+
+? Que trouve \`re.findall(r"\\d{4}", "R17 2026-05-17")\` ?
++ \`['2026']\`
+~ \`['17', '2026', '05', '17']\`
+~ \`['2026', '0517']\`
+> \`{4}\` demande quatre chiffres de suite. Seul 2026 convient.
+
+?! Dans le texte \`"MP5 x3, HYD x1, BOU x12"\`, extrayez chaque code et sa quantité, puis affichez le nombre total d’articles.
+> Le code est fait de lettres et de chiffres, puis viennent un espace, un « x » et un nombre. Avec deux parenthèses, \`findall\` rend des paires.
+> \`\`\`python
+> import re
+> commande = "MP5 x3, HYD x1, BOU x12"
+> paires = re.findall(r"([A-Z0-9]{3}) x(\\d+)", commande)
+> print(paires)
+> print("Articles :", sum(int(n) for _, n in paires))
+> \`\`\`
+> \`\`\`resultat
+> [('MP5', '3'), ('HYD', '1'), ('BOU', '12')]
+> Articles : 16
+> \`\`\`
+
+!scene « C’est une langue de sorcier », murmure Zélie en lisant par-dessus son épaule. Côme lui montre comment trouver tous les prix d’une page. Elle en redemande. Le samedi suivant, ses notes ont toutes la même forme. Une victoire discrète.
+
+!retenir Une expression régulière décrit une forme : \`\\d\` un chiffre, \`+\` un ou plusieurs, \`{4}\` exactement quatre. \`search\` cherche, les parenthèses extraient, \`sub\` remplace, \`fullmatch\` contrôle. Un motif court, testé, et rien de plus.
+
+# Le programme de la semaine | 2
+
+Voici le moment d’assembler. Apolline veut un rapport chaque lundi matin : quelles ruches ont bien travaillé, lesquelles l’inquiètent, lesquelles se taisent. Côme prend une feuille blanche. Il a envie de taper tout de suite. Apolline pose la main sur le clavier : « D’abord, dites-le-moi en français. »
+
+## Dire avant d’écrire
+
+%flux Le programme en cinq phrases : Lire les pesées > Garder la semaine demandée > Calculer le gain de chaque ruche > Repérer les alertes > Écrire le rapport
+
+Chaque phrase deviendra une fonction. On décide aussi, avant de commencer, à quoi ressemblera la réponse.
+
+| Question | Décision |
+| Le gain d’une semaine, c’est quoi ? | Dernier poids moins premier poids |
+| Quand s’inquiéter ? | Une chute de plus de 1,5 kg en un jour |
+| Et une pesée absente ? | On la compte, on la signale |
+| Où va le rapport ? | Un fichier texte, avec la date dans le nom |
+
+Ces décisions sont celles d’Apolline, pas celles du programmeur. Côme les écrit et les fait valider. C’est la partie la plus importante du travail, et elle ne contient pas une ligne de code.
+
+## Première brique : lire
+
+\`\`\`python
+import csv
+from datetime import date, timedelta
+from itertools import pairwise
+
+def lire_noms(fichier):
+    """Rend un dictionnaire : code de la ruche -> nom."""
+    with open(fichier, encoding="utf-8", newline="") as f:
+        return {l["ruche"]: l["nom"] for l in csv.DictReader(f, delimiter=";")}
+
+def lire_semaine(fichier, debut):
+    """Rend un dictionnaire : code -> les sept pesées (None si absente)."""
+    fin = debut + timedelta(days=6)
+    pesees = {}
+    with open(fichier, encoding="utf-8", newline="") as f:
+        for l in csv.DictReader(f, delimiter=";"):
+            if debut <= date.fromisoformat(l["jour"]) <= fin:
+                poids = float(l["poids"]) if l["poids"] else None
+                pesees.setdefault(l["ruche"], []).append(poids)
+    return pesees
+
+semaine = lire_semaine("pesees.csv", date(2026, 5, 11))
+print(len(semaine), "ruches")
+print(semaine["R17"])
+\`\`\`
+
+\`\`\`resultat
+24 ruches
+[44.8, 45.4, 46.4, 46.8, 47.0, 47.0, 44.5]
+\`\`\`
+
+On essaie chaque brique tout de suite. Vingt-quatre ruches, sept pesées, et la chute de Zénobie au dernier jour : la première brique est bonne.
+
+## Deuxième brique : calculer
+
+\`\`\`python
+def bilan(pesees, seuil=1.5):
+    """Rend le gain de la semaine, les pesées absentes et les chutes."""
+    connues = [p for p in pesees if p is not None]
+    if len(connues) < 2:
+        return {"gain": None, "absentes": len(pesees) - len(connues), "chute": None}
+    chute = min(b - a for a, b in pairwise(connues))
+    return {
+        "gain": round(connues[-1] - connues[0], 1),
+        "absentes": len(pesees) - len(connues),
+        "chute": round(chute, 1) if chute < -seuil else None,
+    }
+
+assert bilan([40, 41, 42])["gain"] == 2
+assert bilan([47, 47, 44.5])["chute"] == -2.5
+assert bilan([None, None])["gain"] is None
+assert bilan([40, None, 41])["absentes"] == 1
+print(bilan(semaine["R17"]))
+\`\`\`
+
+\`\`\`resultat
+{'gain': -0.3, 'absentes': 0, 'chute': -2.5}
+\`\`\`
+
+Quatre assertions, quatre situations : normale, chute, tout manque, un trou. La fonction ne lit aucun fichier et n’affiche rien. C’est ce qui la rend si facile à vérifier.
+
+## Troisième brique : écrire
+
+\`\`\`python
+def rapport(semaine, noms, debut):
+    """Rend le texte du rapport."""
+    bilans = {noms[r]: bilan(p) for r, p in semaine.items()}
+    connus = [(n, b["gain"]) for n, b in bilans.items() if b["gain"] is not None]
+    connus.sort(key=lambda x: x[1], reverse=True)
+    texte = [f"Semaine du {debut:%d/%m/%Y}", ""]
+    texte += ["Les trois meilleures :"]
+    texte += [f"  {n:<12} {g:+.1f} kg" for n, g in connus[:3]]
+    texte += ["Les alertes :"]
+    alertes = [f"  {n:<12} chute de {-b['chute']} kg" for n, b in bilans.items() if b["chute"]]
+    alertes += [f"  {n:<12} {b['absentes']} pesées absentes" for n, b in bilans.items() if b["absentes"]]
+    texte += alertes or ["  aucune"]
+    return "\\n".join(texte)
+
+noms = lire_noms("ruches.csv")
+print(rapport(semaine, noms, date(2026, 5, 11)))
+\`\`\`
+
+\`\`\`resultat
+Semaine du 11/05/2026
+
+Les trois meilleures :
+  Guenièvre    +3.9 kg
+  Théodora     +3.7 kg
+  Radegonde    +3.4 kg
+Les alertes :
+  Zénobie      chute de 2.5 kg
+\`\`\`
+
+## L’assemblage
+
+Le programme final tient en quelques lignes, parce que chaque brique a un nom.
+
+\`\`\`python
+from pathlib import Path
+
+def principal(debut):
+    noms = lire_noms("ruches.csv")
+    semaine = lire_semaine("pesees.csv", debut)
+    assert len(semaine) == len(noms), "il manque des ruches"
+    sortie = Path(f"rapport-{debut}.txt")
+    sortie.write_text(rapport(semaine, noms, debut), encoding="utf-8")
+    return sortie
+
+fichier = principal(date(2026, 6, 29))
+print(fichier)
+print(fichier.read_text(encoding="utf-8"))
+\`\`\`
+
+\`\`\`resultat
+rapport-2026-06-29.txt
+Semaine du 29/06/2026
+
+Les trois meilleures :
+  Radegonde    +6.6 kg
+  Théodora     +6.5 kg
+  Guenièvre    +6.3 kg
+Les alertes :
+  Néfertiti    3 pesées absentes
+\`\`\`
+
+Une autre semaine, le même programme. Cette fois, il découvre la balance muette de Néfertiti. Personne ne lui avait parlé d’elle.
+
+= Fonction principale : Fonction qui appelle les autres dans l’ordre. On la nomme souvent \`principal\` ou \`main\`.
+
+!exemple [La ligne étrange] Dans les programmes des autres, vous verrez souvent \`if __name__ == "__main__":\` à la fin. Elle veut dire : « lance la fonction principale seulement si l’on exécute ce fichier, pas si on l’importe ».
+
+? Pourquoi la fonction \`bilan\` ne lit-elle pas elle-même le fichier ?
++ Pour pouvoir la vérifier avec de petites listes inventées
+~ Parce que Python l’interdit
+~ Pour gagner de la vitesse
+> Une fonction qui reçoit des valeurs et rend une valeur se teste en une ligne. Si elle lisait un fichier, il faudrait en fabriquer un pour chaque test.
+
+?! Apolline veut aussi le gain total des vingt-quatre ruches, à la fin du rapport. Écrivez une fonction \`gain_total(semaine)\` qui additionne les gains connus, puis affichez-le pour la semaine du 29 juin.
+> On réutilise \`bilan\`. On n’additionne que les gains qui existent.
+> \`\`\`python
+> def gain_total(semaine):
+>     gains = [bilan(p)["gain"] for p in semaine.values()]
+>     return round(sum(g for g in gains if g is not None), 1)
+>
+> s = lire_semaine("pesees.csv", date(2026, 6, 29))
+> print(f"Gain total : {gain_total(s)} kg")
+> \`\`\`
+> \`\`\`resultat
+> Gain total : 86.4 kg
+> \`\`\`
+
+!scene Lundi, sept heures. Le rapport est dans la boîte de réception d’Apolline. Elle le lit, debout, le café à la main. Puis elle demande à Côme ce qu’il compte faire de son lundi. Il a une réponse, cette fois : « Mieux. »
+
+!retenir D’abord des phrases en français, puis une fonction par phrase. On vérifie chaque brique avant de poser la suivante. La lecture, le calcul et l’écriture vivent dans des fonctions séparées.
+
+# Des objets, en deux mots | 2
+
+Côme lit le code d’un inconnu. Il tombe sur \`class\`, sur \`self\`, et sur un mot qui ressemble à « instance ». Il referme l’ordinateur et va brosser Cannelle. En passant, il lui dit : « Toi, tu es une ânesse. Tu as un nom, un âge, et tu sais porter. » Il s’arrête net. Il vient d’expliquer les objets.
+
+## Vous en utilisez déjà
+
+\`\`\`python
+nom = "zénobie"
+print(nom.upper())
+poids = [47.0, 44.5]
+poids.append(44.9)
+print(poids)
+\`\`\`
+
+\`\`\`resultat
+ZÉNOBIE
+[47.0, 44.5, 44.9]
+\`\`\`
+
+Un texte sait se mettre en majuscules. Une liste sait s’allonger. En Python, **tout** est un objet : une valeur qui porte ses données et ses outils.
+
+= Objet : Valeur qui réunit des données et les fonctions qui vont avec.
+= Classe : Modèle qui décrit un type d’objet, comme un moule.
+= Attribut : Donnée portée par un objet, lue avec un point et sans parenthèses.
+
+| Avec parenthèses | Sans parenthèses |
+| \`df.head()\` fait quelque chose | \`df.columns\` donne une information |
+| C’est une **méthode** | C’est un **attribut** |
+
+Cette différence vous servira chaque jour avec pandas. Oublier les parenthèses d’une méthode est une faute fréquente : Python affiche alors un étrange \`<bound method …>\`.
+
+## Fabriquer un moule
+
+\`\`\`python
+class Ruche:
+    def __init__(self, nom, site):
+        self.nom = nom
+        self.site = site
+        self.pesees = []
+
+    def peser(self, kilos):
+        self.pesees.append(kilos)
+
+    def gain(self):
+        return round(self.pesees[-1] - self.pesees[0], 1)
+
+z = Ruche("Zénobie", "Echternach")
+z.peser(47.0)
+z.peser(44.5)
+print(z.nom, z.site, z.gain())
+\`\`\`
+
+\`\`\`resultat
+Zénobie Echternach -2.5
+\`\`\`
+
+- \`class Ruche:\` décrit le moule.
+- \`__init__\` s’exécute quand on fabrique un objet. Il range les données de départ.
+- \`self\` veut dire « cet objet-ci ». Quand on écrit \`z.peser(47.0)\`, \`self\` est \`z\`.
+
+Chaque ruche a sa propre liste de pesées. On peut en créer vingt-quatre, elles ne se mélangent pas.
+
+## Le moule tout prêt
+
+Quand un objet sert surtout à ranger des données, Python écrit \`__init__\` à votre place.
+
+\`\`\`python
+from dataclasses import dataclass
+
+@dataclass
+class Produit:
+    nom: str
+    prix: float
+    stock: int = 0
+
+    def valeur(self):
+        return self.prix * self.stock
+
+miel = Produit("Miel de forêt", 13.5, stock=40)
+print(miel)
+print(miel.valeur())
+\`\`\`
+
+\`\`\`resultat
+Produit(nom='Miel de forêt', prix=13.5, stock=40)
+540.0
+\`\`\`
+
+La ligne qui commence par \`@\` s’appelle un **décorateur**. Elle ajoute un pouvoir à ce qui suit. Ici, elle fabrique le moule et un bel affichage.
+
+## En avez-vous besoin ?
+
+Pour analyser des données, rarement. Des fonctions et des tableaux suffisent dans la plupart des cas. Mais il faut savoir **lire** les objets, car toutes les bibliothèques en sont pleines.
+
+| Situation | Bon choix |
+| Un calcul sur des valeurs | Une fonction |
+| Une fiche avec cinq informations | Un dictionnaire ou une \`dataclass\` |
+| Dix mille lignes | Un tableau pandas |
+| Une chose qui garde un état et change | Une classe |
+
+Quand vous écrirez \`modele.fit(X, y)\` puis \`modele.predict(X)\` dans le cours suivant, vous saurez : \`modele\` est un objet, il apprend, il garde ce qu’il a appris, puis il répond.
+
+? \`tableau.shape\` affiche \`(4392, 5)\`, mais \`tableau.shape()\` provoque une erreur. Pourquoi ?
++ \`shape\` est un attribut, pas une méthode
+~ Le tableau est vide
+~ Il manque un paramètre entre les parenthèses
+> Une information se lit sans parenthèses. Une action s’appelle avec des parenthèses.
+
+?! Ajoutez à la classe \`Produit\` une méthode \`vendre(n)\` qui retire \`n\` du stock, et refuse la vente si le stock est trop petit. Vendez 15 pots, puis essayez d’en vendre 30.
+> On crie avec \`raise\` quand la règle n’est pas respectée, et l’on attrape l’erreur au moment de l’essai.
+> \`\`\`python
+> @dataclass
+> class Produit:
+>     nom: str
+>     prix: float
+>     stock: int = 0
+>
+>     def vendre(self, n):
+>         if n > self.stock:
+>             raise ValueError(f"Il reste {self.stock} pots")
+>         self.stock -= n
+>
+> miel = Produit("Miel de forêt", 13.5, stock=40)
+> miel.vendre(15)
+> print(miel.stock)
+> try:
+>     miel.vendre(30)
+> except ValueError as e:
+>     print("Refusé :", e)
+> \`\`\`
+> \`\`\`resultat
+> 25
+> Refusé : Il reste 25 pots
+> \`\`\`
+
+!scene Côme présente Cannelle à Mme Bourdon : « C’est un objet de la classe Ânesse, avec une méthode \`porter\`. » Mme Bourdon demande si elle a une méthode \`se_taire\`. La réponse vient du pré, très fort.
+
+!retenir Un objet réunit des données et des outils. Avec des parenthèses, il fait quelque chose. Sans parenthèses, il donne une information. Vous en utiliserez tout le temps, et vous en fabriquerez rarement.
+
+# NumPy, calculer d’un seul coup | 2
+
+Il faut retirer 0,3 kilo à chacune des 4 392 pesées : le poids d’une pierre posée sur les toits. Côme écrit une boucle. Elle marche. Apolline lui demande combien de fois Python a dû réfléchir. Quatre mille fois. « Et si je te donnais une pelle à la place de la petite cuillère ? »
+
+## Un tableau de nombres
+
+\`\`\`python
+import numpy as np
+
+poids = np.array([46.8, 47.0, 47.0, 44.5])
+print(poids - 0.3)
+print(poids * 2)
+print(poids.mean(), poids.max())
+\`\`\`
+
+\`\`\`resultat
+[46.5 46.7 46.7 44.2]
+[93.6 94.  94.  89. ]
+46.325 47.0
+\`\`\`
+
+= NumPy : Bibliothèque de calcul sur des tableaux de nombres, la base de pandas et de presque tous les outils de données.
+= Calcul vectorisé : Opération appliquée à tout un tableau d’un seul coup, sans écrire de boucle.
+
+Avec une liste, \`liste * 2\` recopie la liste deux fois. Avec un tableau NumPy, \`tableau * 2\` multiplie chaque valeur. Voilà toute l’idée.
+
+Pourquoi est-ce si rapide ? Une liste contient des objets rangés un peu partout. Un tableau contient des nombres **de la même sorte, côte à côte**. Le calcul se fait dans un langage plus proche de la machine. Sur de gros tableaux, le gain se compte souvent en dizaines de fois.
+
+## Fabriquer des tableaux
+
+\`\`\`python
+print(np.zeros(3))
+print(np.arange(0, 1, 0.25))
+print(np.linspace(0, 10, 5))
+\`\`\`
+
+\`\`\`resultat
+[0. 0. 0.]
+[0.   0.25 0.5  0.75]
+[ 0.   2.5  5.   7.5 10. ]
+\`\`\`
+
+\`arange\` ressemble à \`range\`, mais accepte les décimales. \`linspace\` donne un nombre fixé de points, bien répartis, **avec** la fin. C’est l’exception : ici, le dernier nombre est compris.
+
+## La forme
+
+\`\`\`python
+semaine = np.array([
+    [36.9, 34.5, 35.8],
+    [37.1, 34.6, 36.0],
+    [36.8, 34.2, 35.9],
+    [37.0, 34.4, 36.1],
+])
+print(semaine.shape)
+print(semaine[0])
+print(semaine[0, 2])
+print(semaine[:, 1])
+\`\`\`
+
+\`\`\`resultat
+(4, 3)
+[36.9 34.5 35.8]
+35.8
+[34.5 34.6 34.2 34.4]
+\`\`\`
+
+Quatre jours, trois ruches. \`shape\` donne d’abord les lignes, puis les colonnes. Entre crochets, la virgule sépare les deux : \`[ligne, colonne]\`. Les deux points tout seuls veulent dire « tout ». Donc \`[:, 1]\` se lit « toutes les lignes, colonne 1 ».
+
+## Calculer dans un sens ou dans l’autre
+
+\`\`\`python
+print(semaine.mean(axis=0).round(2))
+print(semaine.mean(axis=1).round(2))
+\`\`\`
+
+\`\`\`resultat
+[36.95 34.42 35.95]
+[35.73 35.9  35.63 35.83]
+\`\`\`
+
+| On écrit | Le calcul descend ou traverse | On obtient |
+| \`axis=0\` | Il descend le long des lignes | Un résultat par colonne |
+| \`axis=1\` | Il traverse les colonnes | Un résultat par ligne |
+
+Pour retenir : \`axis\` désigne ce qui **disparaît**. Avec \`axis=0\`, les lignes disparaissent, il reste les colonnes. Pandas utilise la même règle.
+
+## Des tableaux de tailles différentes
+
+\`\`\`python
+poids_vide = np.array([32.0, 30.0, 31.0])
+print((semaine - poids_vide).round(1))
+\`\`\`
+
+\`\`\`resultat
+[[4.9 4.5 4.8]
+ [5.1 4.6 5. ]
+ [4.8 4.2 4.9]
+ [5.  4.4 5.1]]
+\`\`\`
+
+NumPy a étendu la petite ligne à toutes les lignes du grand tableau. Chaque ruche a perdu le poids de sa caisse vide.
+
+= Diffusion : Règle qui étend un petit tableau pour l’adapter à un grand. En anglais, « broadcasting ».
+
+!attention Une seule sorte par tableau. \`np.array([1, "deux", 3])\` transforme tout en texte. Et un tableau d’entiers ne peut pas contenir une case vide : NumPy utilise pour cela une valeur spéciale, \`np.nan\`, qui est un nombre décimal.
+
+## La case vide
+
+\`\`\`python
+mesures = np.array([47.0, np.nan, 44.5])
+print(mesures.mean())
+print(np.nanmean(mesures))
+print(np.nan == np.nan)
+\`\`\`
+
+\`\`\`resultat
+nan
+45.75
+False
+\`\`\`
+
+= NaN : « Pas un nombre », la valeur qui marque une case vide dans un tableau de nombres.
+
+Une case vide contamine tout le calcul : la moyenne devient vide aussi. \`nanmean\` ignore les vides. Et la dernière ligne surprend tout le monde : NaN n’est égal à rien, **pas même à lui-même**. Pour le trouver, on utilise \`np.isnan\`.
+
+? \`t\` a la forme \`(12, 5)\` : douze mois, cinq magasins. Que donne \`t.sum(axis=0)\` ?
++ Cinq nombres, un total par magasin
+~ Douze nombres, un total par mois
+~ Un seul nombre
+> \`axis=0\` fait disparaître les lignes, donc les mois. Il reste une valeur par colonne, donc par magasin.
+
+?! Les pots vendus par trois produits (colonnes) pendant quatre samedis (lignes) sont \`[[14, 6, 3], [10, 8, 5], [0, 0, 0], [18, 4, 6]]\`. Les prix sont 12,5, 6 et 16. Calculez le chiffre d’affaires de chaque samedi, puis celui de chaque produit.
+> On multiplie le tableau par la ligne des prix, puis on additionne dans un sens, puis dans l’autre.
+> \`\`\`python
+> pots = np.array([[14, 6, 3], [10, 8, 5], [0, 0, 0], [18, 4, 6]])
+> prix = np.array([12.5, 6, 16])
+> montants = pots * prix
+> print("Par samedi :", montants.sum(axis=1))
+> print("Par produit :", montants.sum(axis=0))
+> \`\`\`
+> \`\`\`resultat
+> Par samedi : [259. 253.   0. 345.]
+> Par produit : [525. 108. 224.]
+> \`\`\`
+
+!scene Les pierres sont retirées de 4 392 pesées en moins de temps qu’il n’en faut pour le dire. Côme regarde sa petite cuillère. Elle servira pour le café.
+
+!retenir Un tableau NumPy calcule d’un seul coup sur toutes ses valeurs. \`shape\` donne lignes et colonnes. \`axis\` désigne ce qui disparaît. Une case vide s’appelle NaN et contamine les calculs qui ne la prévoient pas.
+
+# NumPy, filtrer et simuler | 2
+
+« Quels jours le cœur est-il descendu sous 34 degrés ? » « Combien de jours ? » « Et en moyenne, ces jours-là, il faisait combien ? » Apolline pose ses questions en rafale. Avec des boucles, il en faudrait trois. Avec un **masque**, il en faut une ligne chacune.
+
+## Le masque
+
+\`\`\`python
+import numpy as np
+
+coeur = np.array([34.8, 34.7, 33.4, 33.1, 34.6, 34.9, 33.8])
+froid = coeur < 34
+print(froid)
+print(coeur[froid])
+\`\`\`
+
+\`\`\`resultat
+[False False  True  True False False  True]
+[33.4 33.1 33.8]
+\`\`\`
+
+= Masque : Tableau de \`True\` et \`False\`, de la même taille que les données, qui sert à choisir.
+
+La comparaison se fait sur toutes les valeurs d’un coup. Le résultat est un masque. Posé entre crochets, il laisse passer les valeurs marquées \`True\`, comme un pochoir.
+
+\`\`\`python
+print("Nombre de jours :", froid.sum())
+print("Part des jours :", froid.mean().round(3))
+print("Moyenne de ces jours :", coeur[froid].mean().round(2))
+\`\`\`
+
+\`\`\`resultat
+Nombre de jours : 3
+Part des jours : 0.429
+Moyenne de ces jours : 33.43
+\`\`\`
+
+!retenir \`True\` compte pour 1 et \`False\` pour 0. Donc la **somme** d’un masque compte les cas, et la **moyenne** d’un masque donne leur part. Cette astuce sert tous les jours.
+
+## Réunir des masques
+
+\`\`\`python
+jours = np.arange(1, 8)
+print(jours[(coeur < 34) & (jours > 3)])
+print(jours[(coeur < 33.5) | (coeur > 34.8)])
+print(jours[~froid])
+\`\`\`
+
+\`\`\`resultat
+[4 7]
+[3 4 6]
+[1 2 5 6]
+\`\`\`
+
+| Avec des booléens simples | Avec des masques |
+| \`and\` | \`&\` |
+| \`or\` | \`\\|\` |
+| \`not\` | \`~\` |
+
+!attention Les **parenthèses** autour de chaque comparaison sont obligatoires. Sans elles, Python calcule dans le mauvais ordre et proteste, ou pire, se trompe.
+
+## Choisir selon le masque
+
+\`\`\`python
+print(np.where(coeur < 34, "froid", "bien"))
+print(np.clip(coeur, 33.5, 34.8))
+\`\`\`
+
+\`\`\`resultat
+['bien' 'bien' 'froid' 'froid' 'bien' 'bien' 'froid']
+[34.8 34.7 33.5 33.5 34.6 34.8 33.8]
+\`\`\`
+
+\`where\` se lit « si, alors, sinon », pour tout le tableau. \`clip\` ramène les valeurs trop petites ou trop grandes aux bornes que l’on donne.
+
+\`\`\`python
+print(np.argmin(coeur), jours[np.argmin(coeur)])
+print(np.argsort(coeur)[:3])
+\`\`\`
+
+\`\`\`resultat
+3 4
+[3 2 6]
+\`\`\`
+
+\`argmin\` ne rend pas la plus petite valeur, mais sa **place**. \`argsort\` rend les places dans l’ordre. On s’en sert pour retrouver le jour, le nom ou la ligne qui va avec.
+
+## Le hasard de NumPy
+
+\`\`\`python
+hasard = np.random.default_rng(42)
+print(hasard.integers(1, 7, size=5))
+print(hasard.normal(35, 0.2, size=3).round(2))
+print(hasard.permutation(["Berdorf", "Beaufort", "Echternach", "Consdorf"]))
+\`\`\`
+
+\`\`\`resultat
+[1 5 4 3 3]
+[35.19 34.61 34.74]
+['Berdorf' 'Consdorf' 'Beaufort' 'Echternach']
+\`\`\`
+
+\`default_rng(42)\` crée un générateur avec sa graine. Le premier tirage est celui d’un dé, de 1 à 6. Le deuxième fabrique des températures autour de 35 degrés. Le troisième mélange une liste : voilà l’ordre de la tournée.
+
+## Une expérience de dix mille samedis
+
+Voici à quoi sert vraiment le hasard : essayer avant de décider. Chaque samedi, Zélie vend en moyenne 20 pots, parfois plus, parfois moins. Combien faut-il en emporter pour ne pas en manquer plus d’un samedi sur vingt ?
+
+\`\`\`python
+hasard = np.random.default_rng(42)
+demandes = hasard.poisson(20, size=10_000)
+print("Moyenne :", demandes.mean().round(1))
+for stock in [20, 24, 28]:
+    rupture = (demandes > stock).mean()
+    print(f"{stock} pots : rupture {rupture:.1%} des samedis")
+\`\`\`
+
+\`\`\`resultat
+Moyenne : 20.0
+20 pots : rupture 44.4% des samedis
+24 pots : rupture 15.1% des samedis
+28 pots : rupture 3.4% des samedis
+\`\`\`
+
+= Simulation : Expérience répétée un grand nombre de fois par l’ordinateur, avec du hasard, pour voir ce qui peut arriver.
+
+Emporter la moyenne, 20 pots, c’est manquer de miel presque un samedi sur deux. La moyenne n’est pas une réserve. Avec 28 pots, il n’en manque que trois ou quatre samedis sur cent. Ce raisonnement, avec une ligne de masque, a évité bien des clients déçus.
+
+\`poisson\` imite le nombre de clients qui arrivent sans se concerter. C’est une hypothèse, à vérifier avec de vraies ventes.
+
+? \`m\` est un masque sur 200 jours. \`m.mean()\` donne 0.15. Combien de jours sont marqués ?
++ 30
+~ 15
+~ 185
+> La moyenne d’un masque est une part. 15 % de 200 jours font 30 jours, et \`m.sum()\` donnerait directement 30.
+
+?! Avec \`gains = np.array([0.4, 1.2, -0.1, 2.9, 0.0, -2.5, 0.8])\`, affichez : le nombre de jours de perte, la somme des jours positifs, et la place du plus mauvais jour. Remplacez ensuite les pertes par zéro.
+> Un masque pour compter, un masque pour choisir, \`argmin\` pour la place, \`clip\` ou \`where\` pour remplacer.
+> \`\`\`python
+> gains = np.array([0.4, 1.2, -0.1, 2.9, 0.0, -2.5, 0.8])
+> print((gains < 0).sum())
+> print(gains[gains > 0].sum().round(1))
+> print(np.argmin(gains))
+> print(np.where(gains < 0, 0, gains))
+> \`\`\`
+> \`\`\`resultat
+> 2
+> 5.3
+> 5
+> [0.4 1.2 0.  2.9 0.  0.  0.8]
+> \`\`\`
+
+!scene Zélie emporte 28 pots. À treize heures, il en reste six. Elle les regarde avec reproche : « Et vous, vous servez à quoi ? » Apolline répond à leur place : « À dormir tranquille. »
+
+!retenir Un masque choisit les valeurs, sa somme les compte, sa moyenne donne leur part. On réunit les masques avec \`&\` et \`|\`, entre parenthèses. Une simulation avec une graine permet d’essayer mille samedis avant le premier.
+
+# Faire le point : fichiers et programmes | 2
+
+Le rapport du lundi arrive tout seul depuis trois semaines. Côme a sa pièce \`.venv\`, son fichier \`outils.py\`, ses assertions. Il se sent un peu moins apprenti. Apolline ouvre un tiroir et en sort une clé USB marquée « ventes, tout ». « Avant d’ouvrir ça, dit-elle, vérifions que vous avez les bons gants. »
+
+## Tout le module sur une page
+
+| Vous voulez | Vous écrivez |
+| Lire un texte | \`with open(nom, encoding="utf-8") as f:\` |
+| Lire un CSV | \`csv.DictReader(f, delimiter=";")\` |
+| Lire un JSON | \`json.load(f)\` |
+| Changer un texte en date | \`date.fromisoformat("2026-05-17")\` |
+| Une date à la française | \`strptime(t, "%d/%m/%Y")\` |
+| Continuer malgré un caillou | \`try … except ValueError:\` |
+| Compter l’argent | \`Decimal("12.50")\` ou des centimes |
+| Trouver une forme | \`re.search(motif, t)\` |
+| Vérifier | \`assert …\` |
+| Calculer sur tout un tableau | \`np.array(…)\` |
+| Compter les cas | \`(t < 34).sum()\` |
+
+%flux Un fichier inconnu arrive : Garder l’original > Regarder dans un éditeur de texte > Séparateur, encodage, décimale, dates > Lire et convertir > Compter les lignes et les rejets
+
+## Les pièges du module
+
+- Le mode « w » efface dès l’ouverture.
+- « Ã© » veut dire : mauvais encodage.
+- Dans un CSV, tout est du texte.
+- \`except:\` tout court cache vos propres fautes.
+- 05/06/2026 n’a pas le même sens partout.
+- \`round\` va vers le chiffre pair quand on est au milieu.
+- NaN n’est égal à rien.
+- Les masques se réunissent avec \`&\` et des parenthèses.
+
+## Six questions pour vérifier
+
+? Pourquoi écrire \`with open(…) as f:\` plutôt que \`f = open(…)\` ?
++ Le fichier est refermé tout seul, même en cas d’erreur
+~ La lecture est plus rapide
+~ Le fichier devient modifiable
+> \`with\` garantit la fermeture à la sortie du bloc. C’est l’habitude à prendre.
+
+? Un CSV lu avec \`DictReader\` donne \`ligne["age"]\` égal à \`"12"\`. Que faut-il faire pour calculer ?
++ \`int(ligne["age"])\`
+~ Rien, c’est un nombre
+~ \`ligne.age\`
+> Un fichier CSV ne connaît que du texte. La conversion se fait à l’entrée.
+
+? Quel outil pour additionner les lignes d’une facture sans perdre un centime ?
++ \`Decimal\`, avec des guillemets
+~ \`float\`, puis \`round\`
+~ \`int(prix)\`
+> \`float\` a une précision limitée. \`int\` couperait les centimes. \`Decimal("12.50")\` est exact.
+
+? Que contient \`np.array([1, 2, 3]) * 2\` ?
++ 2, 4, 6
+~ 1, 2, 3, 1, 2, 3
+~ 12
+> Avec NumPy, l’opération s’applique à chaque valeur. Avec une liste simple, \`* 2\` l’aurait répétée.
+
+? Vous trouvez une bibliothèque conseillée par un message inconnu. Que faites-vous d’abord ?
++ Vous vérifiez son nom exact et son site officiel
+~ Vous l’installez dans un environnement pour essayer
+~ Vous la copiez dans votre projet
+> Installer, c’est déjà exécuter le code d’un inconnu. La vérification passe avant.
+
+? \`(retards > 5).mean()\` vaut 0.08. Que dites-vous ?
++ 8 % des livraisons ont plus de cinq jours de retard
+~ Le retard moyen est de 0,08 jour
+~ Huit livraisons sont en retard
+> La moyenne d’un masque est la part des valeurs qui respectent la condition.
+
+## Exercice de synthèse
+
+?! Dans \`commandes.csv\` (colonnes numero, jour, canal, client, code, quantite), comptez avec les seuls outils de ce module : le nombre de commandes par canal, la quantité totale vendue le samedi, et le nombre de commandes sans client connu.
+> On lit une fois, on range trois compteurs. \`weekday()\` vaut 5 pour un samedi. Une case vide arrive sous forme de texte vide.
+> \`\`\`python
+> import csv
+> from collections import Counter
+> from datetime import date
+>
+> canaux, samedi, sans_client = Counter(), 0, 0
+> with open("commandes.csv", encoding="utf-8", newline="") as f:
+>     for l in csv.DictReader(f, delimiter=";"):
+>         canaux[l["canal"]] += 1
+>         if date.fromisoformat(l["jour"]).weekday() == 5:
+>             samedi += int(l["quantite"])
+>         if not l["client"]:
+>             sans_client += 1
+> print(dict(canaux))
+> print("Vendus le samedi :", samedi)
+> print("Sans client :", sans_client)
+> assert sum(canaux.values()) == 537
+> \`\`\`
+> \`\`\`resultat
+> {'site': 182, 'boutique': 210, 'marché': 145}
+> Vendus le samedi : 480
+> Sans client : 248
+> \`\`\`
+> L’assertion vérifie que chaque ligne du fichier est entrée dans un compteur.
+
+!scene Apolline tend la clé USB. « Cinq cent trente-sept commandes. Dix produits. Vingt-huit clients. Et des questions, beaucoup de questions. » Côme demande si l’on peut les poser toutes en même temps. Il ne le sait pas encore, mais il vient de demander pandas.
+
+!retenir Vous savez faire entrer des données du monde réel, les convertir, survivre aux cailloux et prouver un total. Vous avez écrit un vrai programme. Le prochain module fait la même chose, en dix fois moins de lignes.
+
+%base
+# python
+%prepare
+import random, math
+from datetime import date, timedelta
+random.seed(2026)
+def ecrire(nom, titre, lignes):
+    with open(nom, "w", encoding="utf-8") as f:
+        f.write(titre + "\\n")
+        for l in lignes: f.write(";".join("" if x is None else str(x) for x in l) + "\\n")
+noms = ["Cléopâtre","Victoria","Aliénor","Sissi","Catherine","Didon","Berthe","Ermesinde","Néfertiti","Élisabeth","Mathilde","Yolande","Clotilde","Blanche","Hatchepsout","Isabelle","Zénobie","Charlotte","Christine","Radegonde","Théodora","Guenièvre","Marie","Anne"]
+sites = ["Berdorf","Beaufort","Echternach","Consdorf"]
+ruches = []
+for i, n in enumerate(noms):
+    s = sites[i // 6]
+    ruches.append([f"R{i+1:02d}", n, s, date(2020 + (i * 5) % 6, 3 + (i * 7) % 4, 1 + (i * 11) % 27), "Warré" if i % 5 == 3 else "Dadant"])
+ecrire("ruches.csv", "ruche;nom;site;installee;modele", ruches)
+j0 = date(2026, 4, 1); jours = [j0 + timedelta(d) for d in range(183)]
+meteo = []; humeur = 0
+for k, j in enumerate(jours):
+    humeur = .7 * humeur + random.gauss(0, 1.6)
+    t = 13 + 11 * math.sin(math.pi * (k + 12) / 200) + humeur
+    p = round(max(0, random.gauss(-1.5 - .9 * humeur, 4.5)), 1)
+    meteo.append([j, round(t, 1), p])
+ecrire("meteo.csv", "jour;temperature;pluie", meteo)
+def saison(k):
+    return 1.35 * math.exp(-((k - 42) / 17) ** 2) + 1.7 * math.exp(-((k - 92) / 12) ** 2) + .55 * math.exp(-((k - 118) / 11) ** 2)
+bon = {"Berdorf": 1.0, "Beaufort": .82, "Echternach": .93, "Consdorf": 1.18}
+pesees = []; recoltes = []
+r1, r2 = 68, 131
+for i, (r, n, s, d, m) in enumerate(ruches):
+    force = random.uniform(.72, 1.22) * (.8 if m == "Warré" else 1)
+    if r == "R05": force *= .45
+    poids = random.uniform(31, 37)
+    for k, (j, t, p) in enumerate(meteo):
+        beau = max(0, min(1.25, (t - 9) / 11)) * (1 if p < 1 else .55 if p < 5 else .12)
+        poids += force * bon[s] * saison(k) * beau - .16 + random.gauss(0, .09)
+        if r == "R17" and k == 46: poids -= 2.7; force *= .55
+        if k in (r1, r2):
+            kg = round(max(0, (poids - 39.5) * random.uniform(.68, .8)), 1)
+            if kg >= 2: recoltes.append([r, j, kg, "printemps" if k == r1 else "tilleul" if s != "Consdorf" else "forêt"]); poids -= kg * 1.04
+        if k > 140: poids += .11
+        coeur = 34.8 + random.gauss(0, .18) - (1.4 if r == "R05" and k > 100 else 0)
+        hum = round(58 + p * 1.1 - humeur * 0 + random.gauss(0, 3))
+        pile = r == "R09" and 93 <= k <= 98
+        pesees.append([r, j, None if pile else round(poids, 1), None if pile else round(coeur, 1), None if pile or random.random() < .01 else hum])
+pesees.sort(key=lambda l: (l[1], l[0]))
+ecrire("pesees.csv", "ruche;jour;poids;coeur;humidite", pesees)
+recoltes.sort(key=lambda l: (l[1], l[0]))
+ecrire("recoltes.csv", "ruche;jour;kilos;miel", recoltes)
+produits = [["MP2","Miel de printemps 250 g","miel",6.5,2.6],["MP5","Miel de printemps 500 g","miel",11,4.4],["MT5","Miel de tilleul 500 g","miel",12.5,4.6],["MF5","Miel de forêt 500 g","miel",13.5,4.9],["HYD","Hydromel 75 cl","boisson",16,7.2],["BOU","Bougie en cire","maison",9,3.1],["SAV","Savon au miel","maison",6,2.1],["PAI","Pain d'épices","épicerie",7.5,3.4],["COF","Coffret découverte","cadeau",29,13.5],["VIS","Visite du rucher","visite",15,4]]
+ecrire("produits.csv", "code;produit;famille;prix;cout", produits)
+prenoms = ["Weydert","Lopes","Majerus","Kieffer","Santos","Hilbert","Nilles","Fautsch","Pires","Olinger","Brandt","Steffen","Goncalves","Wolter","Reuter","Bausch","Correia","Faber","Mangen","Schaack","Ries","Teixeira","Zimmer","Kayser","Pauly","Marx","Feltes","Moreira"]
+communes = ["Echternach","Berdorf","Beaufort","Consdorf","Mersch","Luxembourg","Diekirch","Trèves"]
+clients = [[f"C{i+1:02d}", n, communes[(i * 5 + i // 8) % 8], date(2022 + i % 5, 1 + (i * 5) % 12, 1 + (i * 13) % 28)] for i, n in enumerate(prenoms)]
+ecrire("clients.csv", "client;nom;commune;depuis", clients)
+cmd = []; poids_p = [9, 14, 12, 8, 5, 6, 7, 6, 4, 3]
+for j in [date(2026, 3, 1) + timedelta(d) for d in range(275)]:
+    n = 0
+    mois = {3: .7, 4: .9, 5: 1.1, 6: 1.3, 7: 1.5, 8: 1.4, 9: 1.2, 10: 1.1, 11: 1.9}[j.month]
+    for canal, chance in (("marché", 3.0 if j.weekday() == 5 else 0), ("boutique", 0 if j.weekday() in (0, 6) else .9), ("site", .55)):
+        x = chance * mois; q = int(x) + (random.random() < x - int(x))
+        for _ in range(q):
+            c = random.choices(produits, poids_p)[0][0]
+            while canal == "site" and c == "VIS" and j.month in (3, 11): c = random.choices(produits, poids_p)[0][0]
+            cl = random.choice(clients[:26])[0] if canal == "site" or (canal == "boutique" and random.random() < .5) else None
+            cmd.append([j, canal, cl, c, random.choices([1, 2, 3, 4, 6, 12], [40, 28, 12, 8, 8, 2 if canal != "marché" else 0])[0]])
+ecrire("commandes.csv", "numero;jour;canal;client;code;quantite", [[1001 + i] + l for i, l in enumerate(cmd)])
+visites = []
+for j, base in ((date(2026, 4, 20), 1.2), (date(2026, 6, 22), 3), (date(2026, 8, 24), 7)):
+    for r, n, s, d, m in ruches:
+        v = max(0, round(random.gauss(base, base * .35) * (2.6 if r == "R05" else 1.25 if s == "Beaufort" else 1)))
+        visites.append([r, j, v, "non" if random.random() < .12 else "oui"])
+ecrire("visites.csv", "ruche;jour;varroas;reine_vue", visites)
+%fin
+# Un tableau qui répond | 3
+
+Côme branche la clé USB. Sept fichiers. Il ouvre celui des commandes et prépare sa boucle : ouvrir, lire, convertir, compter. Apolline lui tend une phrase écrite au crayon : « Quel produit rapporte le plus ? » Avec ce qu’il sait, il lui faut vingt lignes. Il en écrit trois, et il attend que quelque chose se casse. Rien ne se casse.
+
+\`\`\`python
+import pandas as pd
+
+commandes = pd.read_csv("commandes.csv", sep=";")
+commandes.groupby("code")["quantite"].sum()
+\`\`\`
+
+\`\`\`resultat
+code
+BOU     73
+COF     43
+HYD     95
+MF5    150
+MP2    158
+MP5    196
+MT5    246
+PAI    113
+SAV     91
+VIS     42
+Name: quantite, dtype: int64
+\`\`\`
+
+Trois lignes pour lire 537 commandes, faire dix tas et additionner dans chacun. Bienvenue dans pandas.
+
+## Ce qu’est pandas
+
+= pandas : Bibliothèque Python qui range les données dans des tableaux et sait les filtrer, les trier, les réunir et les résumer.
+= DataFrame : Tableau de pandas, avec des lignes, des colonnes nommées et un index.
+= Série : Une seule colonne d’un tableau pandas, avec son index. En anglais, « Series ».
+= Index : Étiquette de chaque ligne, affichée tout à gauche.
+
+pandas a été commencé en 2008 par Wes McKinney, qui travaillait dans la finance et en avait assez des tableurs. Son nom vient de « panel data », les données suivies dans le temps. Les ours sont arrivés après.
+
+Fabriquons un petit tableau à la main, à partir d’un dictionnaire de listes.
+
+\`\`\`python
+ruches = pd.DataFrame({
+    "nom": ["Aliénor", "Guenièvre", "Néfertiti"],
+    "site": ["Berdorf", "Consdorf", "Beaufort"],
+    "kilos": [47.1, 59.9, 3.6],
+})
+ruches
+\`\`\`
+
+\`\`\`resultat
+         nom      site  kilos
+0    Aliénor   Berdorf   47.1
+1  Guenièvre  Consdorf   59.9
+2  Néfertiti  Beaufort    3.6
+\`\`\`
+
+Chaque clé est devenue une colonne. À gauche, pandas a ajouté un index : 0, 1, 2.
+
+!attention [Pas de print] Quand la **dernière** ligne d’un programme est juste un nom ou un calcul, le résultat s’affiche tout seul. C’est l’habitude des carnets, et cette page fait pareil. Au milieu d’un programme, il faut toujours écrire \`print\`.
+
+## Une colonne
+
+\`\`\`python
+ruches["kilos"]
+\`\`\`
+
+\`\`\`resultat
+0    47.1
+1    59.9
+2     3.6
+Name: kilos, dtype: float64
+\`\`\`
+
+Une colonne est une **Série**. En bas, pandas rappelle son nom et sa sorte, le \`dtype\`. Une Série calcule d’un seul coup, comme un tableau NumPy. D’ailleurs, il y en a un à l’intérieur.
+
+\`\`\`python
+print(ruches["kilos"].sum())
+print(ruches["kilos"].mean().round(1))
+print((ruches["kilos"] * 2).tolist())
+\`\`\`
+
+\`\`\`resultat
+110.6
+36.9
+[94.2, 119.8, 7.2]
+\`\`\`
+
+## Les sortes de colonnes
+
+\`\`\`python
+ruches.dtypes
+\`\`\`
+
+\`\`\`resultat
+nom          str
+site         str
+kilos    float64
+dtype: object
+\`\`\`
+
+| Type | Contenu | Remarque |
+| \`int64\` | Entiers | Aucune case vide possible |
+| \`float64\` | Décimaux | Accepte les cases vides |
+| \`str\` | Textes | Nouveau depuis pandas 3 |
+| \`bool\` | Vrai ou faux | La réponse d’un filtre |
+| \`datetime64\` | Dates | À demander à la lecture |
+| \`category\` | Quelques valeurs répétées | Économise la mémoire |
+| \`object\` | N’importe quoi | Souvent un signe de désordre |
+
+!attention [Les vieux exemples] Avant pandas 3.0, sorti en janvier 2026, les textes portaient le type \`object\`. Beaucoup de pages sur Internet datent de cette époque. Les résultats sont les mêmes, seul le nom affiché change.
+
+## L’index n’est pas une position
+
+L’index est une étiquette. On peut le choisir.
+
+\`\`\`python
+ruches = ruches.set_index("nom")
+print(ruches.loc["Guenièvre"])
+print(ruches.loc["Guenièvre", "kilos"])
+\`\`\`
+
+\`\`\`resultat
+site     Consdorf
+kilos        59.9
+Name: Guenièvre, dtype: object
+59.9
+\`\`\`
+
+Avec les noms pour index, on retrouve une ligne par son nom, comme dans un dictionnaire. \`reset_index()\` fait le chemin inverse : l’index redevient une colonne ordinaire.
+
+%flux Du plus petit au plus grand : Une case > Une Série (une colonne) > Un DataFrame (des colonnes qui partagent le même index)
+
+? Dans \`df["ville"]\`, que reçoit-on ?
++ Une Série, la colonne « ville »
+~ Une ligne du tableau
+~ Une liste Python ordinaire
+> Un nom entre crochets choisit une colonne. Pour choisir une ligne par son étiquette, on utilise \`df.loc[…]\`.
+
+?! Fabriquez un tableau de trois produits : savon 6 €, bougie 9 €, hydromel 16 €, avec les quantités 91, 73 et 95. Ajoutez une colonne \`montant\`, puis affichez le tableau et le montant total.
+> Une nouvelle colonne se crée en lui donnant une valeur. Le calcul se fait pour toutes les lignes à la fois.
+> \`\`\`python
+> import pandas as pd
+> p = pd.DataFrame({
+>     "produit": ["savon", "bougie", "hydromel"],
+>     "prix": [6, 9, 16],
+>     "quantite": [91, 73, 95],
+> })
+> p["montant"] = p["prix"] * p["quantite"]
+> print(p)
+> print("Total :", p["montant"].sum())
+> \`\`\`
+> \`\`\`resultat
+>     produit  prix  quantite  montant
+> 0     savon     6        91      546
+> 1    bougie     9        73      657
+> 2  hydromel    16        95     1520
+> Total : 2723
+> \`\`\`
+
+!scene « Le miel de tilleul, dit Côme. MT5. » Apolline regarde sa montre. Elle avait prévu une pause pendant qu’il cherchait. Elle la prend quand même.
+
+!retenir Un DataFrame est un tableau, une Série est une colonne, l’index est l’étiquette des lignes. Les calculs s’appliquent à toute la colonne. La dernière ligne d’un programme s’affiche toute seule.
+
+# Ouvrir un fichier sans surprise | 3
+
+« Un fichier s’ouvre en une ligne », répète Côme. Il ouvre les pesées. Il demande l’écart entre deux dates. pandas répond qu’il ne sait pas soustraire deux textes. La ligne était bonne. Il lui manquait quelques mots, et chacun de ces mots évite une heure de réparations.
+
+## Les réponses à donner
+
+\`\`\`python
+import pandas as pd
+
+pesees = pd.read_csv("pesees.csv", sep=";", parse_dates=["jour"])
+print(pesees.shape)
+print(pesees.dtypes)
+\`\`\`
+
+\`\`\`resultat
+(4392, 5)
+ruche                  str
+jour        datetime64[us]
+poids              float64
+coeur              float64
+humidite           float64
+dtype: object
+\`\`\`
+
+Vous vous rappelez les cinq questions devant un CSV ? Voici où écrire les réponses.
+
+| Question | Réglage | Exemple |
+| Quel séparateur ? | \`sep\` | \`sep=";"\` |
+| Quel encodage ? | \`encoding\` | \`encoding="cp1252"\` |
+| Signe décimal ? | \`decimal\` | \`decimal=","\` |
+| Milliers ? | \`thousands\` | \`thousands=" "\` |
+| Quelles dates ? | \`parse_dates\` | \`parse_dates=["jour"]\` |
+| Jour en premier ? | \`date_format\` | \`date_format="%d/%m/%Y"\` |
+| Lignes à sauter ? | \`skiprows\` | \`skiprows=3\` |
+| Quelles colonnes ? | \`usecols\` | \`usecols=["ruche", "poids"]\` |
+| Quel type ? | \`dtype\` | \`dtype={"code": str}\` |
+| Quoi compte pour vide ? | \`na_values\` | \`na_values=["-", "panne"]\` |
+
+## Un fichier vraiment européen
+
+\`\`\`python
+from io import StringIO
+
+fichier = StringIO("""Export du 04/07/2026
+Stand du samedi
+date;article;code;total
+04/07/2026;Miel de forêt;007;1 214,50
+11/07/2026;Hydromel;012;-
+""")
+ventes = pd.read_csv(fichier, sep=";", skiprows=2, decimal=",",
+                     thousands=" ", na_values=["-"], dtype={"code": str},
+                     parse_dates=["date"], date_format="%d/%m/%Y")
+print(ventes)
+print(ventes.dtypes)
+\`\`\`
+
+\`\`\`resultat
+        date        article code   total
+0 2026-07-04  Miel de forêt  007  1214.5
+1 2026-07-11       Hydromel  012     NaN
+date       datetime64[us]
+article               str
+code                  str
+total             float64
+dtype: object
+\`\`\`
+
+\`StringIO\` fait passer un texte pour un fichier. C’est parfait pour essayer. Avec un vrai fichier, on met son nom.
+
+Regardez la colonne \`code\`. Sans \`dtype={"code": str}\`, \`007\` deviendrait \`7\`.
+
+!attention [Les zéros qui disparaissent] Codes postaux, numéros de sécurité sociale, numéros de téléphone, références : ce ne sont pas des nombres, car on ne les additionne jamais. Lisez-les en texte, avec \`dtype\`. Un zéro perdu à la lecture ne revient pas.
+
+## Lire seulement ce qu’il faut
+
+\`\`\`python
+petit = pd.read_csv("pesees.csv", sep=";", usecols=["ruche", "poids"], nrows=3)
+petit
+\`\`\`
+
+\`\`\`resultat
+  ruche  poids
+0   R01   36.9
+1   R02   34.5
+2   R03   35.8
+\`\`\`
+
+\`nrows=3\` ne lit que trois lignes. C’est le bon geste devant un énorme fichier : on regarde d’abord à quoi il ressemble, on règle les paramètres, puis on lit tout.
+
+## Les autres formats
+
+| Fichier | Fonction |
+| Classeur Excel | \`pd.read_excel("a.xlsx", sheet_name="Mai")\` |
+| JSON | \`pd.read_json("a.json")\` |
+| Page web avec un tableau | \`pd.read_html(adresse)\` |
+| Base de données | \`pd.read_sql(requete, connexion)\` |
+| Parquet | \`pd.read_parquet("a.parquet")\` |
+
+= Parquet : Format de fichier qui range les données colonne par colonne, plus petit et plus rapide que le CSV.
+
+Pour Excel, il faut installer en plus la bibliothèque \`openpyxl\`. Un fichier Parquet garde les types : les dates restent des dates. C’est le bon format pour garder vos propres résultats intermédiaires.
+
+## Le contrôle d’entrée
+
+Juste après la lecture, trois vérifications. Toujours les mêmes.
+
+\`\`\`python
+assert len(pesees) == 24 * 183, "il manque des lignes"
+assert pesees["ruche"].nunique() == 24
+print(pesees["jour"].min().date(), "au", pesees["jour"].max().date())
+\`\`\`
+
+\`\`\`resultat
+2026-04-01 au 2026-09-30
+\`\`\`
+
+Le bon nombre de lignes, le bon nombre de ruches, la bonne période. Si ces trois-là sont justes, on peut travailler.
+
+? Un fichier contient des prix écrits \`12,50\`. Vous oubliez \`decimal=","\`. Que se passe-t-il ?
++ La colonne est lue comme du texte, et les calculs échouent ou se trompent
+~ pandas devine tout seul
+~ Les prix sont multipliés par cent
+> Sans indication, \`12,50\` n’est pas un nombre pour pandas. Regardez \`dtypes\` juste après la lecture : un prix en \`str\` est une alarme.
+
+?! Lisez ce texte avec les bons réglages : \`"ref|poids|le\\n0042|1,5|2026-01-31\\n0107|?|2026-02-28"\`. Le poids doit être un nombre, la référence doit garder ses zéros, la date doit être une date. Affichez les types.
+> Le séparateur est une barre verticale. Le point d’interrogation veut dire « vide ».
+> \`\`\`python
+> from io import StringIO
+> t = StringIO("ref|poids|le\\n0042|1,5|2026-01-31\\n0107|?|2026-02-28")
+> d = pd.read_csv(t, sep="|", decimal=",", na_values=["?"],
+>                 dtype={"ref": str}, parse_dates=["le"])
+> print(d)
+> print(d.dtypes)
+> \`\`\`
+> \`\`\`resultat
+>     ref  poids         le
+> 0  0042    1.5 2026-01-31
+> 1  0107    NaN 2026-02-28
+> ref                 str
+> poids           float64
+> le       datetime64[us]
+> dtype: object
+> \`\`\`
+
+!scene Côme colle les cinq questions au-dessus de l’écran. Zélie les lit et demande si l’on peut les poser aussi aux clients. « Quel séparateur préférez-vous, Madame ? »
+
+!retenir \`read_csv\` a besoin de vos réponses : séparateur, décimale, dates, types, cases vides. Les références se lisent en texte. Juste après la lecture, on vérifie le nombre de lignes, les types et la période.
+
+# Le premier regard | 3
+
+Un médecin ne commence pas par opérer. Il regarde, il prend la température, il pose trois questions. Côme, lui, a déjà le scalpel à la main : il veut une moyenne. « Regardez d’abord le malade », dit Apolline. Le malade a 4 392 lignes, et il ne dit rien.
+
+## Les cinq gestes du premier regard
+
+\`\`\`python
+import pandas as pd
+
+pesees = pd.read_csv("pesees.csv", sep=";", parse_dates=["jour"])
+pesees.head()
+\`\`\`
+
+\`\`\`resultat
+  ruche       jour  poids  coeur  humidite
+0   R01 2026-04-01   36.9   34.8      61.0
+1   R02 2026-04-01   34.5   34.8      60.0
+2   R03 2026-04-01   35.8   34.4      61.0
+3   R04 2026-04-01   35.4   34.9      58.0
+4   R05 2026-04-01   34.8   35.0      60.0
+\`\`\`
+
+\`head()\` montre les cinq premières lignes, \`tail()\` les cinq dernières, \`sample(5)\` cinq lignes au hasard. Regardez les trois : le début d’un fichier est souvent plus propre que la fin.
+
+\`\`\`python
+pesees.info()
+\`\`\`
+
+\`\`\`resultat
+<class 'pandas.DataFrame'>
+RangeIndex: 4392 entries, 0 to 4391
+Data columns (total 5 columns):
+ #   Column    Non-Null Count  Dtype
+---  ------    --------------  -----
+ 0   ruche     4392 non-null   str
+ 1   jour      4392 non-null   datetime64[us]
+ 2   poids     4386 non-null   float64
+ 3   coeur     4386 non-null   float64
+ 4   humidite  4337 non-null   float64
+dtypes: datetime64[us](1), float64(3), str(1)
+memory usage: 154.5 KB
+\`\`\`
+
+\`info\` est le geste le plus utile. Il donne le nombre de lignes, le type de chaque colonne, et surtout le nombre de cases **remplies**. Ici, 4 392 lignes mais 4 386 poids : il en manque six. Et 55 humidités.
+
+\`\`\`python
+pesees[["poids", "coeur", "humidite"]].describe().round(1)
+\`\`\`
+
+\`\`\`resultat
+        poids   coeur  humidite
+count  4386.0  4386.0    4337.0
+mean     46.2    34.8      59.7
+std      11.7     0.3       3.9
+min      27.8    32.9      47.0
+25%      39.4    34.7      57.0
+50%      43.8    34.8      59.0
+75%      51.1    34.9      62.0
+max      91.6    35.4      74.0
+\`\`\`
+
+\`describe\` résume chaque colonne de nombres.
+
+| Ligne | Elle dit | Ce que l’on vérifie |
+| \`count\` | Cases remplies | Des vides ? |
+| \`mean\` | Moyenne | L’ordre de grandeur |
+| \`std\` | Écart type | Les valeurs bougent-elles ? |
+| \`min\`, \`max\` | Extrêmes | Une valeur impossible ? |
+| \`25%\`, \`50%\`, \`75%\` | Quarts | La moitié est entre 25 et 75 |
+
+Lisez toujours \`min\` et \`max\` en premier. Une ruche à 0 kilo ou à 900 kilos sauterait aux yeux. Ici, de 27,8 à 91,6 kg : c’est plausible.
+
+## Compter les valeurs
+
+Pour une colonne de textes, la bonne question est : quelles valeurs, et combien de chaque ?
+
+\`\`\`python
+commandes = pd.read_csv("commandes.csv", sep=";", parse_dates=["jour"])
+print(commandes["canal"].value_counts())
+print(commandes["canal"].value_counts(normalize=True).round(2))
+\`\`\`
+
+\`\`\`resultat
+canal
+boutique    210
+site        182
+marché      145
+Name: count, dtype: int64
+canal
+boutique    0.39
+site        0.34
+marché      0.27
+Name: proportion, dtype: float64
+\`\`\`
+
+\`normalize=True\` donne les parts. \`value_counts\` trahit immédiatement les fautes d’écriture : si « marché » et « Marché » apparaissent tous les deux, vous avez un nettoyage à faire.
+
+\`\`\`python
+print(commandes["client"].nunique(), "clients différents")
+print(commandes["client"].isna().sum(), "commandes sans client")
+\`\`\`
+
+\`\`\`resultat
+26 clients différents
+248 commandes sans client
+\`\`\`
+
+= Case vide : Donnée absente. pandas l’affiche \`NaN\`, ou \`NaT\` pour une date.
+
+Près de la moitié des commandes n’ont pas de client. Est-ce une erreur ? Non : au marché, on ne demande pas son nom à celui qui achète un savon. Seul le métier peut répondre à ce genre de question. Un fichier ne s’explique jamais tout seul.
+
+## Combien de lignes, de quoi ?
+
+La question la plus importante est la plus simple : **que représente une ligne ?**
+
+| Fichier | Une ligne, c’est |
+| \`ruches.csv\` | Une ruche |
+| \`pesees.csv\` | Une ruche, un jour |
+| \`recoltes.csv\` | Une récolte d’une ruche |
+| \`commandes.csv\` | Un produit commandé |
+| \`clients.csv\` | Un client |
+
+= Grain : Ce que représente une ligne d’un tableau, par exemple « une ruche, un jour ».
+
+Vérifiez que le grain est vrai. Si une ligne est « une ruche, un jour », ce couple ne doit jamais apparaître deux fois.
+
+\`\`\`python
+print(pesees.duplicated(["ruche", "jour"]).sum())
+\`\`\`
+
+\`\`\`resultat
+0
+\`\`\`
+
+Zéro doublon. Si l’on se trompe de grain, tous les comptes sont faux ensuite.
+
+%flux Le premier regard : \`head\`, \`tail\`, \`sample\` > \`info\` > \`describe\` > \`value_counts\` > Que représente une ligne ?
+
+? \`info()\` affiche « age : 980 non-null » pour un tableau de 1000 lignes. Que savez-vous ?
++ Vingt âges manquent
+~ 980 personnes ont le même âge
+~ Vingt lignes sont en double
+> « non-null » compte les cases remplies. 1000 moins 980 font 20 cases vides.
+
+?! Faites le premier regard sur \`visites.csv\` : nombre de lignes, types, plus grand nombre de varroas (un parasite des abeilles), répartition de la colonne \`reine_vue\`. Que représente une ligne ?
+> On affiche ce qu’il faut pour répondre, pas plus. Une ligne est la visite d’une ruche un certain jour.
+> \`\`\`python
+> visites = pd.read_csv("visites.csv", sep=";", parse_dates=["jour"])
+> print(len(visites), "visites")
+> print("Maximum de varroas :", visites["varroas"].max())
+> print(visites["reine_vue"].value_counts())
+> print("Doublons :", visites.duplicated(["ruche", "jour"]).sum())
+> \`\`\`
+> \`\`\`resultat
+> 72 visites
+> Maximum de varroas : 29
+> reine_vue
+> oui    66
+> non     6
+> Name: count, dtype: int64
+> Doublons : 0
+> \`\`\`
+
+!scene Le diagnostic tient sur un post-it : « six pesées absentes, 55 humidités absentes, rien d’impossible ». Apolline le colle sur le dossier. « Maintenant, vous pouvez opérer. »
+
+!retenir Avant tout calcul : \`head\`, \`info\`, \`describe\`, \`value_counts\`. On cherche les cases vides et les valeurs impossibles. Et l’on sait dire, en une phrase, ce que représente une ligne.
+
+# Choisir des colonnes | 3
+
+Le tableau des commandes a six colonnes. Mme Bourdon n’en veut que deux. « Le reste me fatigue les yeux », dit-elle. Côme pense qu’il faut effacer les autres. Pas du tout. Il suffit de demander celles que l’on veut, dans l’ordre que l’on veut.
+
+## Une ou plusieurs
+
+\`\`\`python
+import pandas as pd
+
+commandes = pd.read_csv("commandes.csv", sep=";", parse_dates=["jour"])
+print(commandes["quantite"].head(3))
+print(commandes[["jour", "code", "quantite"]].head(3))
+\`\`\`
+
+\`\`\`resultat
+0    1
+1    1
+2    1
+Name: quantite, dtype: int64
+        jour code  quantite
+0 2026-03-02  COF         1
+1 2026-03-03  MP5         1
+2 2026-03-05  MP5         1
+\`\`\`
+
+Un nom seul donne une Série. Une **liste** de noms donne un tableau. Voilà pourquoi il y a deux paires de crochets : la première choisit, la seconde fabrique la liste.
+
+| On écrit | On obtient |
+| \`df["a"]\` | Une Série |
+| \`df[["a"]]\` | Un tableau d’une colonne |
+| \`df[["b", "a"]]\` | Deux colonnes, dans cet ordre |
+
+On rencontre aussi \`df.quantite\`, avec un point. C’est court, mais cela ne marche pas si le nom contient un espace, ou s’il ressemble à une méthode. Un tableau avec une colonne \`count\` ou \`size\` vous jouera un tour. Préférez les crochets.
+
+## Voir et changer les noms
+
+\`\`\`python
+print(commandes.columns.tolist())
+propre = commandes.rename(columns={"code": "produit", "quantite": "nombre"})
+print(propre.columns.tolist())
+\`\`\`
+
+\`\`\`resultat
+['numero', 'jour', 'canal', 'client', 'code', 'quantite']
+['numero', 'jour', 'canal', 'client', 'produit', 'nombre']
+\`\`\`
+
+\`rename\` rend un nouveau tableau. \`commandes\` n’a pas changé.
+
+Quand un fichier arrive avec des noms compliqués, on les nettoie tous d’un coup. Les colonnes se transforment comme des textes.
+
+\`\`\`python
+brut = pd.DataFrame(columns=["Date Vente", " Prix TTC ", "Référence"])
+brut.columns = (brut.columns.str.strip().str.lower()
+                .str.replace(" ", "_").str.replace("é", "e"))
+print(brut.columns.tolist())
+\`\`\`
+
+\`\`\`resultat
+['date_vente', 'prix_ttc', 'reference']
+\`\`\`
+
+Des minuscules, pas d’espace, pas d’accent. Vous écrirez ces noms cent fois : autant qu’ils soient simples.
+
+## Retirer
+
+\`\`\`python
+print(commandes.drop(columns=["numero", "client"]).head(2))
+\`\`\`
+
+\`\`\`resultat
+        jour canal code  quantite
+0 2026-03-02  site  COF         1
+1 2026-03-03  site  MP5         1
+\`\`\`
+
+On retire quand il y a peu de colonnes à enlever, on choisit quand il y en a peu à garder.
+
+## Choisir par type ou par motif
+
+\`\`\`python
+pesees = pd.read_csv("pesees.csv", sep=";", parse_dates=["jour"])
+print(pesees.select_dtypes("number").columns.tolist())
+print(pesees.filter(like="oi").columns.tolist())
+\`\`\`
+
+\`\`\`resultat
+['poids', 'coeur', 'humidite']
+['poids']
+\`\`\`
+
+\`select_dtypes("number")\` garde les colonnes de nombres. \`filter(like="oi")\` garde celles dont le nom contient « oi ». Avec un fichier de cent colonnes, ces deux outils épargnent beaucoup de frappe.
+
+## Le nouveau tableau est-il une copie ?
+
+Oui. Depuis pandas 3.0, la règle est simple.
+
+!retenir Tout ce que vous tirez d’un tableau se comporte comme une **copie**. Modifier le morceau ne change jamais le tableau de départ.
+
+\`\`\`python
+mini = commandes[["code", "quantite"]].head(2)
+mini["quantite"] = 0
+print(mini)
+print(commandes["quantite"].head(2).tolist())
+\`\`\`
+
+\`\`\`resultat
+  code  quantite
+0  COF         0
+1  MP5         0
+[1, 1]
+\`\`\`
+
+Les quantités de \`mini\` sont à zéro, celles de \`commandes\` sont intactes.
+
+Dans les vieux exemples, vous verrez \`.copy()\` partout, pour éviter un avertissement célèbre. Avec pandas 3, ce n’est plus nécessaire. Ce n’est pas faux non plus.
+
+? Vous écrivez \`df["nom", "age"]\` et pandas répond \`KeyError\`. Pourquoi ?
++ Il manque la liste : il faut \`df[["nom", "age"]]\`
+~ Les colonnes doivent être dans l’ordre alphabétique
+~ On ne peut choisir qu’une colonne à la fois
+> Sans la seconde paire de crochets, pandas cherche une seule colonne dont le nom serait le couple « nom, age ».
+
+?! À partir de \`produits.csv\`, affichez un tableau avec les colonnes \`produit\`, \`prix\` et \`cout\`, renommées en « Produit », « Prix de vente » et « Coût », pour les trois premiers produits.
+> On choisit, on renomme, on garde trois lignes. L’ordre des deux premières étapes n’a pas d’importance.
+> \`\`\`python
+> produits = pd.read_csv("produits.csv", sep=";")
+> vue = produits[["produit", "prix", "cout"]].rename(columns={
+>     "produit": "Produit", "prix": "Prix de vente", "cout": "Coût"})
+> print(vue.head(3))
+> \`\`\`
+> \`\`\`resultat
+>                    Produit  Prix de vente  Coût
+> 0  Miel de printemps 250 g            6.5   2.6
+> 1  Miel de printemps 500 g           11.0   4.4
+> 2    Miel de tilleul 500 g           12.5   4.6
+> \`\`\`
+
+!scene Mme Bourdon a ses deux colonnes. Elle demande si l’on peut aussi retirer le lundi. Côme cherche dans la documentation. Il n’existe pas de \`drop(days=["lundi"])\`.
+
+!retenir Un nom donne une Série, une liste de noms donne un tableau. \`rename\` renomme, \`drop\` retire, \`select_dtypes\` trie par type. Un morceau tiré d’un tableau est une copie : le tableau de départ ne bouge pas.
+
+# loc et iloc | 3
+
+« Donnez-moi la troisième ruche », demande Zélie. « Laquelle ? répond Côme. Celle qui est troisième dans la rangée, ou celle qui porte le numéro 3 ? » Zélie pense qu’il se moque. Mais dans un tableau trié, la troisième ligne ne porte plus le numéro 3. pandas a donc deux mots, pour deux questions.
+
+## Par étiquette, ou par position
+
+\`\`\`python
+import pandas as pd
+
+ruches = pd.read_csv("ruches.csv", sep=";").set_index("ruche")
+print(ruches.loc["R03", "nom"])
+print(ruches.iloc[2, 0])
+\`\`\`
+
+\`\`\`resultat
+Aliénor
+Aliénor
+\`\`\`
+
+| Outil | Il cherche par | Exemple |
+| \`loc\` | Étiquette : le **nom** de la ligne et de la colonne | \`df.loc["R03", "nom"]\` |
+| \`iloc\` | Position : le **numéro**, à partir de zéro | \`df.iloc[2, 0]\` |
+
+= loc : Outil de pandas qui choisit par étiquette, d’abord la ligne, puis la colonne.
+= iloc : Outil de pandas qui choisit par position, à partir de zéro.
+
+Le « i » de \`iloc\` rappelle « integer », le nombre entier. Dans les deux cas, on donne **la ligne d’abord, la colonne ensuite**.
+
+## Plusieurs à la fois
+
+\`\`\`python
+print(ruches.loc[["R03", "R17"], ["nom", "site"]])
+print(ruches.loc["R05":"R07", "nom"])
+print(ruches.iloc[4:7, 0])
+\`\`\`
+
+\`\`\`resultat
+           nom        site
+ruche
+R03    Aliénor     Berdorf
+R17    Zénobie  Echternach
+ruche
+R05    Catherine
+R06        Didon
+R07       Berthe
+Name: nom, dtype: str
+ruche
+R05    Catherine
+R06        Didon
+R07       Berthe
+Name: nom, dtype: str
+\`\`\`
+
+Regardez bien les deux dernières lignes du programme. Elles donnent le même résultat, mais pas avec la même règle.
+
+!attention Avec \`loc\`, la **fin est comprise** : \`"R05":"R07"\` donne trois ruches. Avec \`iloc\`, la fin n’est pas comprise, comme partout en Python : \`4:7\` donne les positions 4, 5 et 6.
+
+La raison est de bon sens. Avec des étiquettes, on ne sait pas toujours ce qui vient après la dernière que l’on veut.
+
+## Tout prendre d’un côté
+
+\`\`\`python
+print(ruches.loc["R17"])
+print(ruches.loc[:, "site"].unique().tolist())
+\`\`\`
+
+\`\`\`resultat
+nom             Zénobie
+site         Echternach
+installee    2022-03-15
+modele           Dadant
+Name: R17, dtype: str
+['Berdorf', 'Beaufort', 'Echternach', 'Consdorf']
+\`\`\`
+
+Une ligne seule devient une Série, avec les noms de colonnes pour étiquettes. Les deux points veulent dire « tout ».
+
+## Modifier au bon endroit
+
+\`loc\` sert aussi à **écrire**. C’est même la seule bonne façon de corriger une case.
+
+\`\`\`python
+ruches.loc["R05", "nom"] = "Catherine II"
+ruches.loc[ruches["site"] == "Beaufort", "modele"] = "Voirnot"
+print(ruches.iloc[4:8])
+\`\`\`
+
+\`\`\`resultat
+                nom      site   installee   modele
+ruche
+R05    Catherine II   Berdorf  2022-03-18   Dadant
+R06           Didon   Berdorf  2021-06-02   Dadant
+R07          Berthe  Beaufort  2020-05-13  Voirnot
+R08       Ermesinde  Beaufort  2025-04-24  Voirnot
+\`\`\`
+
+La seconde ligne se lit : « là où le site est Beaufort, dans la colonne modèle, écris Voirnot ». Une condition, une colonne, une valeur.
+
+## Le piège des deux crochets
+
+Voici l’écriture que l’on voit dans d’innombrables vieux exemples.
+
+\`\`\`python
+ruches[ruches["site"] == "Berdorf"]["modele"] = "Langstroth"
+print(ruches["modele"].value_counts())
+\`\`\`
+
+\`\`\`resultat
+modele
+Dadant     14
+Voirnot     6
+Warré       4
+Name: count, dtype: int64
+\`\`\`
+
+Rien n’a changé ! Aucune trace de « Langstroth ». Le premier crochet a fabriqué une **copie**, le second a écrit dans cette copie, et la copie est partie à la poubelle. Depuis pandas 3, cette écriture ne marche plus jamais. pandas affiche un avertissement, \`ChainedAssignmentError\`, pour vous prévenir. Touchez « Essayer » pour le voir.
+
+!retenir Pour modifier, tout tient dans **un seul** \`loc\` : \`df.loc[condition, "colonne"] = valeur\`.
+
+## Quand l’index est un nombre
+
+\`\`\`python
+commandes = pd.read_csv("commandes.csv", sep=";")
+grandes = commandes[commandes["quantite"] == 12]
+print(grandes.index.tolist())
+print(grandes.iloc[0]["numero"])
+\`\`\`
+
+\`\`\`resultat
+[20, 139, 350, 376]
+1021
+\`\`\`
+
+Après un filtre, les étiquettes d’origine restent. La première ligne du nouveau tableau ne porte pas l’étiquette 0. \`grandes.loc[0]\` provoquerait une erreur, \`grandes.iloc[0]\` marche. Pour renuméroter, on écrit \`grandes.reset_index(drop=True)\`.
+
+? Un tableau trié a pour index 5, 2, 9. Que donne \`df.iloc[1]\` ?
++ La ligne d’étiquette 2
+~ La ligne d’étiquette 1
+~ La ligne d’étiquette 5
+> \`iloc\` compte les positions à partir de zéro. La position 1 est la deuxième ligne, celle qui porte l’étiquette 2.
+
+?! Avec le tableau \`ruches\` relu depuis le fichier et indexé par \`ruche\` : affichez le nom et le site des trois dernières ruches ; puis changez le site de R17 en « Berdorf » et vérifiez.
+> Les trois dernières lignes se prennent par position, avec un numéro négatif. La correction se fait avec \`loc\`.
+> \`\`\`python
+> ruches = pd.read_csv("ruches.csv", sep=";").set_index("ruche")
+> print(ruches.iloc[-3:][["nom", "site"]])
+> ruches.loc["R17", "site"] = "Berdorf"
+> print(ruches.loc["R17", ["nom", "site"]].tolist())
+> \`\`\`
+> \`\`\`resultat
+>              nom      site
+> ruche
+> R22    Guenièvre  Consdorf
+> R23        Marie  Consdorf
+> R24         Anne  Consdorf
+> ['Zénobie', 'Berdorf']
+> \`\`\`
+
+!scene « La troisième dans la rangée », précise finalement Zélie. Côme répond : « \`iloc[2]\`. » Zélie se tourne vers Apolline : « C’est grave ? » « Non, dit Apolline. Cela passe avec l’été. »
+
+!retenir \`loc\` cherche par étiquette, fin comprise. \`iloc\` cherche par position, fin non comprise. La ligne d’abord, la colonne ensuite. Pour corriger des cases : un seul \`loc\`, avec une condition et une colonne.
+
+# Filtrer | 3
+
+« Les grosses commandes de miel, au marché, en juillet. » Apolline a posé quatre conditions en une phrase, sans reprendre son souffle. Côme les note l’une sous l’autre. Chacune est une question à laquelle on répond par oui ou par non. Il se souvient alors du pochoir de NumPy.
+
+## Un masque, une ligne
+
+\`\`\`python
+import pandas as pd
+
+commandes = pd.read_csv("commandes.csv", sep=";", parse_dates=["jour"])
+grandes = commandes[commandes["quantite"] >= 12]
+grandes
+\`\`\`
+
+\`\`\`resultat
+     numero       jour     canal client code  quantite
+20     1021 2026-03-24  boutique    C02  MP2        12
+139    1140 2026-06-09      site    C21  MP5        12
+350    1351 2026-09-10      site    C09  MT5        12
+376    1377 2026-09-24  boutique    C08  VIS        12
+\`\`\`
+
+= Filtrer : Garder les lignes qui répondent à une condition, et laisser les autres.
+
+Lisez de l’intérieur vers l’extérieur. \`commandes["quantite"] >= 12\` donne un masque, vrai ou faux pour chaque ligne. Le crochet du dehors garde les lignes vraies.
+
+## Plusieurs conditions
+
+\`\`\`python
+marche = commandes["canal"] == "marché"
+juillet = commandes["jour"].dt.month == 7
+gros = commandes["quantite"] >= 6
+print(commandes[marche & juillet & gros])
+\`\`\`
+
+\`\`\`resultat
+     numero       jour   canal client code  quantite
+194    1195 2026-07-04  marché    NaN  MP5         6
+\`\`\`
+
+Donner un **nom** à chaque condition rend la phrase lisible. On relit presque la demande d’Apolline.
+
+!attention Comme avec NumPy : \`&\` pour « et », \`|\` pour « ou », \`~\` pour « non ». Et si vous écrivez tout sur une ligne, chaque comparaison prend ses parenthèses : \`df[(df["a"] > 1) & (df["b"] < 5)]\`.
+
+## Les conditions toutes prêtes
+
+\`\`\`python
+print(commandes[commandes["code"].isin(["MT5", "MF5"])].shape[0])
+print(commandes[commandes["quantite"].between(3, 6)].shape[0])
+print(commandes[commandes["client"].isna()].shape[0])
+print(commandes[~commandes["code"].str.startswith("M")].shape[0])
+\`\`\`
+
+\`\`\`resultat
+170
+152
+248
+210
+\`\`\`
+
+| Méthode | Elle garde |
+| \`isin([…])\` | Les valeurs présentes dans une liste |
+| \`between(a, b)\` | Les valeurs de \`a\` à \`b\`, bornes comprises |
+| \`isna()\` | Les cases vides |
+| \`notna()\` | Les cases remplies |
+| \`str.contains("miel")\` | Les textes qui contiennent un mot |
+| \`str.startswith("M")\` | Les textes qui commencent ainsi |
+
+\`shape[0]\` donne le nombre de lignes. \`len(df)\` donne la même chose.
+
+## Entre deux dates
+
+Les dates se comparent directement à un texte au format année-mois-jour.
+
+\`\`\`python
+ete = commandes[commandes["jour"].between("2026-07-01", "2026-08-31")]
+print(len(ete), "commandes entre", ete["jour"].min().date(), "et", ete["jour"].max().date())
+\`\`\`
+
+\`\`\`resultat
+145 commandes entre 2026-07-01 et 2026-08-31
+\`\`\`
+
+Le contrôle est dans la phrase : on affiche la première et la dernière date gardées.
+
+## L’écriture en phrase
+
+\`\`\`python
+print(commandes.query("canal == 'marché' and quantite >= 6 and code == 'COF'"))
+\`\`\`
+
+\`\`\`resultat
+     numero       jour   canal client code  quantite
+43     1044 2026-04-11  marché    NaN  COF         6
+379    1380 2026-09-26  marché    NaN  COF         6
+\`\`\`
+
+\`query\` accepte une phrase, avec \`and\` et \`or\` en toutes lettres. Beaucoup de gens la trouvent plus lisible. Pour utiliser une variable, on met \`@\` devant : \`query("quantite >= @seuil")\`.
+
+Avec \`query\`, une valeur vide ne provoque pas d’erreur : elle n’est simplement jamais gardée. C’est vrai pour toutes les comparaisons.
+
+## Attention aux vides
+
+\`\`\`python
+moyennes = commandes["client"] != "C07"
+print(moyennes.sum())
+print(commandes["client"].notna().sum())
+\`\`\`
+
+\`\`\`resultat
+527
+289
+\`\`\`
+
+La première ligne compte **toutes** les commandes qui ne sont pas de C07, y compris les 248 sans client. Un vide est « différent de C07 ». Est-ce ce que vous vouliez ? Peut-être pas. Demandez-vous toujours où sont passées les cases vides.
+
+## Compter avant et après
+
+!exemple [L’habitude de Mme Bourdon] « Je pars de 537 commandes. J’enlève les 248 sans client. Il doit en rester 289. » Dites le nombre à voix haute **avant** de lancer. Si le résultat est différent, vous avez appris quelque chose.
+
+\`\`\`python
+connus = commandes[commandes["client"].notna()]
+assert len(connus) == 537 - 248
+print(len(connus))
+\`\`\`
+
+\`\`\`resultat
+289
+\`\`\`
+
+? Quelle ligne garde les commandes de savon **ou** de bougie ?
++ \`df[df["code"].isin(["SAV", "BOU"])]\`
+~ \`df[df["code"] == "SAV" or "BOU"]\`
+~ \`df[(df["code"] == "SAV") & (df["code"] == "BOU")]\`
+> La troisième ligne ne garde rien : un code ne peut pas être deux choses à la fois. La deuxième provoque une erreur, car \`or\` ne sait pas travailler sur une colonne.
+
+?! Dans \`pesees.csv\`, trouvez les jours où le cœur d’une ruche était sous 33,2 degrés. Combien de lignes ? Quelles ruches sont concernées ?
+> On filtre, on compte, puis on demande les valeurs différentes de la colonne \`ruche\`.
+> \`\`\`python
+> pesees = pd.read_csv("pesees.csv", sep=";", parse_dates=["jour"])
+> froides = pesees[pesees["coeur"] < 33.2]
+> print(len(froides), "lignes")
+> print(froides["ruche"].unique().tolist())
+> print(froides["jour"].min().date(), "au", froides["jour"].max().date())
+> \`\`\`
+> \`\`\`resultat
+> 5 lignes
+> ['R05']
+> 2026-07-18 au 2026-09-28
+> \`\`\`
+
+!scene Une seule ruche. Toujours la même. R05, Catherine. Côme et Apolline se regardent. Depuis juillet, le cœur de Catherine est froid. Apolline prend sa vareuse. Il y a des données que l’on va lire à pied.
+
+!retenir Un filtre est un masque entre crochets. On relie les conditions avec \`&\` et \`|\`, entre parenthèses, ou on leur donne un nom. \`isin\`, \`between\` et \`isna\` évitent les longues phrases. On compte les lignes avant et après.
+
+# Trier | 3
+
+Le podium des ruches, tout le monde l’attend. Côme trie les récoltes. « Première : Guenièvre ! » Apolline félicite la ruche. Mme Bourdon demande : « Et les ex æquo ? » Personne n’y avait pensé. Dans un classement, les ennuis commencent toujours aux ex æquo.
+
+## Du plus petit au plus grand
+
+\`\`\`python
+import pandas as pd
+
+recoltes = pd.read_csv("recoltes.csv", sep=";", parse_dates=["jour"])
+print(recoltes.sort_values("kilos", ascending=False).head(4))
+\`\`\`
+
+\`\`\`resultat
+   ruche       jour  kilos     miel
+42   R22 2026-08-10   38.7    forêt
+40   R20 2026-08-10   37.9    forêt
+41   R21 2026-08-10   36.1    forêt
+23   R03 2026-08-10   29.3  tilleul
+\`\`\`
+
+\`sort_values\` range les lignes selon une colonne. \`ascending=False\` met le plus grand en haut. Les étiquettes de gauche voyagent avec leur ligne : elles ne sont plus dans l’ordre, et c’est normal.
+
+## Plusieurs critères
+
+\`\`\`python
+print(recoltes.sort_values(["miel", "kilos"], ascending=[True, False]).head(4))
+\`\`\`
+
+\`\`\`resultat
+   ruche       jour  kilos   miel
+42   R22 2026-08-10   38.7  forêt
+40   R20 2026-08-10   37.9  forêt
+41   R21 2026-08-10   36.1  forêt
+43   R23 2026-08-10   28.0  forêt
+\`\`\`
+
+On range d’abord par miel, de A à Z. À l’intérieur de chaque miel, par kilos, du plus grand au plus petit.
+
+!attention pandas range les lettres comme Python : les majuscules d’abord, les lettres accentuées à la fin. « Élisabeth » arrive donc après « Zénobie ». Pour une liste destinée à des lecteurs, on trie sur une version sans accent.
+
+\`\`\`python
+noms = pd.Series(["Zénobie", "Élisabeth", "Anne"])
+sans = lambda s: s.str.normalize("NFD").str.replace(r"[\\u0300-\\u036f]", "", regex=True)
+print(noms.sort_values().tolist())
+print(noms.sort_values(key=sans).tolist())
+\`\`\`
+
+\`\`\`resultat
+['Anne', 'Zénobie', 'Élisabeth']
+['Anne', 'Élisabeth', 'Zénobie']
+\`\`\`
+
+\`normalize("NFD")\` sépare la lettre et son accent, puis on retire l’accent. \`key\` dit : « trie d’après cette version-là, mais garde les vrais noms ».
+
+## Les premiers, directement
+
+\`\`\`python
+print(recoltes.nlargest(3, "kilos"))
+print(recoltes.nsmallest(2, "kilos"))
+\`\`\`
+
+\`\`\`resultat
+   ruche       jour  kilos   miel
+42   R22 2026-08-10   38.7  forêt
+40   R20 2026-08-10   37.9  forêt
+41   R21 2026-08-10   36.1  forêt
+   ruche       jour  kilos       miel
+15   R19 2026-06-08    3.2  printemps
+11   R15 2026-06-08    3.5  printemps
+\`\`\`
+
+\`nlargest\` et \`nsmallest\` disent exactement ce que l’on veut. Et en cas d’égalité ? Le réglage \`keep="all"\` garde tous les ex æquo, quitte à dépasser le nombre demandé.
+
+## Le rang
+
+\`\`\`python
+notes = pd.DataFrame({"nom": ["Ana", "Luc", "Eva", "Tim"], "points": [14, 17, 14, 11]})
+notes["rang"] = notes["points"].rank(ascending=False, method="min").astype(int)
+print(notes.sort_values("rang"))
+\`\`\`
+
+\`\`\`resultat
+   nom  points  rang
+1  Luc      17     1
+0  Ana      14     2
+2  Eva      14     2
+3  Tim      11     4
+\`\`\`
+
+= Rang : Place d’une valeur dans un classement.
+
+| \`method\` | Ex æquo à la 2e place | Suivant |
+| \`"min"\` | 2 et 2 | 4 (comme au sport) |
+| \`"dense"\` | 2 et 2 | 3 |
+| \`"average"\` | 2.5 et 2.5 | 4 |
+| \`"first"\` | 2 et 3 | 4 |
+
+Le réglage par défaut est \`"average"\`. Un classement avec une place « 2.5 » fait toujours sourire en réunion : choisissez \`"min"\`.
+
+## Trier un résumé
+
+La plupart du temps, on trie après avoir compté.
+
+\`\`\`python
+ruches = pd.read_csv("ruches.csv", sep=";")
+total = recoltes.groupby("ruche")["kilos"].sum()
+print(total.sort_values(ascending=False).head(3).round(1))
+\`\`\`
+
+\`\`\`resultat
+ruche
+R22    59.9
+R20    59.2
+R21    56.4
+Name: kilos, dtype: float64
+\`\`\`
+
+Le tri sur l’index se fait avec \`sort_index()\`. C’est utile pour remettre des dates ou des noms dans l’ordre après un calcul.
+
+## Trier n’est pas ranger sur place
+
+\`\`\`python
+recoltes.sort_values("kilos")
+print(recoltes["kilos"].head(3).tolist())
+\`\`\`
+
+\`\`\`resultat
+[14.7, 11.0, 17.8]
+\`\`\`
+
+Le tableau n’a pas bougé. Comme presque toutes les méthodes de pandas, \`sort_values\` rend un **nouveau** tableau. Il faut le garder : \`recoltes = recoltes.sort_values("kilos")\`.
+
+? Vous voulez les cinq clients qui ont dépensé le plus, ex æquo compris. Que choisissez-vous ?
++ \`df.nlargest(5, "total", keep="all")\`
+~ \`df.sort_values("total").head(5)\`
+~ \`df["total"].max(5)\`
+> Le deuxième choix trie du plus petit au plus grand : il donne les cinq plus faibles. Sans \`keep="all"\`, un ex æquo serait oublié.
+
+?! Affichez les cinq jours les plus chauds de \`meteo.csv\`, puis les trois jours les plus pluvieux rangés par **date**.
+> Pour la seconde question, on prend d’abord les trois plus pluvieux, et l’on trie ensuite par date. L’ordre des deux gestes compte.
+> \`\`\`python
+> meteo = pd.read_csv("meteo.csv", sep=";", parse_dates=["jour"])
+> print(meteo.nlargest(5, "temperature")[["jour", "temperature"]])
+> print(meteo.nlargest(3, "pluie").sort_values("jour")[["jour", "pluie"]])
+> \`\`\`
+> \`\`\`resultat
+>          jour  temperature
+> 77 2026-06-17         27.3
+> 69 2026-06-09         26.9
+> 76 2026-06-16         26.7
+> 79 2026-06-19         26.3
+> 82 2026-06-22         26.2
+>           jour  pluie
+> 49  2026-05-20    9.0
+> 105 2026-07-15    8.7
+> 159 2026-09-07   10.5
+> \`\`\`
+
+!scene Le podium est affiché dans la miellerie : Guenièvre, Radegonde, Théodora. Toutes trois de Consdorf. Les ruches d’Echternach ne disent rien. Mais le lendemain, Côme se fait piquer deux fois à Echternach.
+
+!retenir \`sort_values\` trie et rend un nouveau tableau. \`nlargest\` donne directement les premiers. \`rank(method="min")\` donne un classement de sport. Et l’on pense toujours aux ex æquo.
+
+# Créer des colonnes | 3
+
+« Il manque une colonne », dit Mme Bourdon. Le tableau a les quantités et les prix. Il n’a pas les montants. Dans un tableur, Côme écrirait une formule, puis tirerait la poignée jusqu’en bas en priant pour ne pas glisser. Ici, il n’y a ni poignée, ni bas.
+
+## Un calcul pour toutes les lignes
+
+\`\`\`python
+import pandas as pd
+
+produits = pd.read_csv("produits.csv", sep=";")
+produits["marge"] = produits["prix"] - produits["cout"]
+produits["taux"] = (produits["marge"] / produits["prix"]).round(3)
+print(produits[["code", "prix", "cout", "marge", "taux"]].head(4))
+\`\`\`
+
+\`\`\`resultat
+  code  prix  cout  marge  taux
+0  MP2   6.5   2.6    3.9  0.60
+1  MP5  11.0   4.4    6.6  0.60
+2  MT5  12.5   4.6    7.9  0.63
+3  MF5  13.5   4.9    8.6  0.64
+\`\`\`
+
+La nouvelle colonne se pose à droite. Si le nom existe déjà, la colonne est remplacée, sans question.
+
+= Marge : Différence entre le prix de vente et le coût d’un produit.
+
+## assign, pour enchaîner
+
+\`assign\` rend un nouveau tableau avec les colonnes en plus. L’ancien ne change pas.
+
+\`\`\`python
+p = pd.read_csv("produits.csv", sep=";")
+resultat = p.assign(
+    marge=lambda d: d["prix"] - d["cout"],
+    taux=lambda d: d["marge"] / d["prix"],
+)
+print(resultat.nlargest(3, "taux")[["produit", "taux"]].round(3))
+print("marge" in p.columns)
+\`\`\`
+
+\`\`\`resultat
+            produit  taux
+9  Visite du rucher  0.73
+5    Bougie en cire  0.66
+6     Savon au miel  0.65
+False
+\`\`\`
+
+\`lambda d\` veut dire : « prends le tableau tel qu’il est à ce moment ». C’est ce qui permet à \`taux\` d’utiliser \`marge\`, créée juste au-dessus.
+
+!exemple [L’écriture de pandas 3] Depuis la version 3.0, on peut écrire \`pd.col("prix")\` à la place de \`lambda d: d["prix"]\`. C’est plus court : \`p.assign(marge=pd.col("prix") - pd.col("cout"))\`. Les deux écritures existent, vous verrez les deux.
+
+\`\`\`python
+print(p.assign(marge=pd.col("prix") - pd.col("cout"))["marge"].head(3).tolist())
+\`\`\`
+
+\`\`\`resultat
+[3.9, 6.6, 7.9]
+\`\`\`
+
+## Selon une condition
+
+\`\`\`python
+import numpy as np
+
+p["gamme"] = np.where(p["prix"] >= 15, "cadeau", "courant")
+print(p["gamme"].value_counts())
+\`\`\`
+
+\`\`\`resultat
+gamme
+courant    7
+cadeau     3
+Name: count, dtype: int64
+\`\`\`
+
+Pour deux cas, \`np.where\` suffit. Pour plusieurs tranches, \`pd.cut\` est bien plus clair.
+
+\`\`\`python
+p["tranche"] = pd.cut(p["prix"], bins=[0, 8, 14, 100],
+                      labels=["petit", "moyen", "grand"])
+print(p[["code", "prix", "tranche"]].sort_values("prix").head(6))
+\`\`\`
+
+\`\`\`resultat
+  code  prix tranche
+6  SAV   6.0   petit
+0  MP2   6.5   petit
+7  PAI   7.5   petit
+5  BOU   9.0   moyen
+1  MP5  11.0   moyen
+2  MT5  12.5   moyen
+\`\`\`
+
+= Tranche : Intervalle dans lequel on range des nombres, comme « de 8 à 14 euros ».
+
+Les bornes \`[0, 8, 14, 100]\` donnent trois tranches. Chaque tranche contient sa borne de **droite**, pas celle de gauche : un produit à 8 € serait « petit ». Vérifiez toujours une valeur posée sur une borne.
+
+\`pd.qcut(p["prix"], 4)\` fait autre chose : il coupe en quatre groupes de **même taille**, quelles que soient les bornes.
+
+## Remplacer par une table
+
+\`\`\`python
+couleurs = {"miel": "or", "boisson": "ambre", "maison": "blanc"}
+p["etiquette"] = p["famille"].map(couleurs).fillna("gris")
+print(p[["famille", "etiquette"]].drop_duplicates())
+\`\`\`
+
+\`\`\`resultat
+    famille etiquette
+0      miel        or
+4   boisson     ambre
+5    maison     blanc
+7  épicerie      gris
+8    cadeau      gris
+9    visite      gris
+\`\`\`
+
+\`map\` cherche chaque valeur dans le dictionnaire. Une valeur absente donne une case vide, que \`fillna\` remplit. C’est le meilleur outil pour traduire des codes en mots.
+
+## Et apply ?
+
+\`apply\` lance une fonction sur chaque valeur, une par une.
+
+\`\`\`python
+def etiquette(nom):
+    return nom.split()[0].upper()[:6]
+
+print(p["produit"].apply(etiquette).tolist()[6:])
+\`\`\`
+
+\`\`\`resultat
+['SAVON', 'PAIN', 'COFFRE', 'VISITE']
+\`\`\`
+
+C’est très souple, et beaucoup plus lent : c’est une boucle cachée. Essayez dans cet ordre.
+
+%flux Quel outil d’abord ? : Un calcul sur les colonnes > \`np.where\` ou \`pd.cut\` > \`map\` avec un dictionnaire > Les méthodes \`.str\` et \`.dt\` > \`apply\` en dernier
+
+? \`df["prix"] * 1.03\` est écrit seul sur une ligne, au milieu d’un programme. Que devient \`df\` ?
++ Rien, le résultat est perdu
+~ Tous les prix augmentent de 3 %
+~ Une nouvelle colonne est créée
+> Le calcul rend une nouvelle Série. Sans \`df["prix"] = …\` ni nouveau nom, personne ne la garde.
+
+?! À partir de \`ruches.csv\`, créez une colonne \`age\` (en années pleines au 1er octobre 2026, simplement 2026 moins l’année d’installation), puis une colonne \`generation\` : « jeune » jusqu’à 2 ans, « adulte » jusqu’à 4 ans, « ancienne » au-delà. Comptez les ruches de chaque génération.
+> On lit la colonne comme une date, on prend l’année avec \`.dt.year\`, puis on coupe en tranches.
+> \`\`\`python
+> ruches = pd.read_csv("ruches.csv", sep=";", parse_dates=["installee"])
+> ruches["age"] = 2026 - ruches["installee"].dt.year
+> ruches["generation"] = pd.cut(ruches["age"], bins=[0, 2, 4, 20],
+>                               labels=["jeune", "adulte", "ancienne"])
+> print(ruches["generation"].value_counts().sort_index())
+> \`\`\`
+> \`\`\`resultat
+> generation
+> jeune       8
+> adulte      8
+> ancienne    8
+> Name: count, dtype: int64
+> \`\`\`
+
+!scene Mme Bourdon parcourt la colonne des taux. Elle s’arrête sur le savon : 65 %. Elle regarde le savon. Le savon ne se doutait de rien. Le lundi suivant, il a sa propre étagère, à l’entrée du magasin.
+
+!retenir Une colonne se crée en lui donnant un calcul. \`assign\` enchaîne sans toucher à l’original. \`np.where\` pour deux cas, \`pd.cut\` pour des tranches, \`map\` pour traduire. \`apply\` vient en dernier.
+
+# Les textes d’une colonne | 3
+
+Dans la colonne des produits, tout est écrit au même endroit : le nom, la fleur, la taille. « Miel de tilleul 500 g ». Pour comparer les tailles de pots, il faut séparer. Côme connaît \`split\`, \`strip\` et \`replace\`. Il ne va pas les réapprendre. Il va juste ajouter trois lettres.
+
+## Le mot magique : .str
+
+\`\`\`python
+import pandas as pd
+
+produits = pd.read_csv("produits.csv", sep=";")
+noms = produits["produit"]
+print(noms.str.upper().head(2).tolist())
+print(noms.str.len().head(4).tolist())
+print(noms.str.contains("Miel").sum())
+\`\`\`
+
+\`\`\`resultat
+['MIEL DE PRINTEMPS 250 G', 'MIEL DE PRINTEMPS 500 G']
+[23, 23, 21, 19]
+4
+\`\`\`
+
+Toutes les méthodes de texte que vous connaissez existent derrière \`.str\`. Elles s’appliquent à la colonne entière.
+
+| Sur un texte | Sur une colonne |
+| \`t.strip()\` | \`c.str.strip()\` |
+| \`t.lower()\` | \`c.str.lower()\` |
+| \`t.replace("a", "b")\` | \`c.str.replace("a", "b")\` |
+| \`t[:3]\` | \`c.str[:3]\` |
+| \`"miel" in t\` | \`c.str.contains("miel")\` |
+| \`re.search(…)\` | \`c.str.extract(…)\` |
+
+L’avantage est double : on n’écrit pas de boucle, et une case vide reste vide au lieu de provoquer une erreur.
+
+## Couper en colonnes
+
+\`\`\`python
+adresses = pd.Series(["Berdorf / R03", "Consdorf / R22", None])
+print(adresses.str.split(" / ", expand=True))
+\`\`\`
+
+\`\`\`resultat
+          0    1
+0   Berdorf  R03
+1  Consdorf  R22
+2       NaN  NaN
+\`\`\`
+
+\`expand=True\` range chaque morceau dans sa colonne. Sans lui, on obtient une colonne de listes, rarement pratique.
+
+## Extraire un motif
+
+\`\`\`python
+taille = noms.str.extract(r"(\\d+)\\s*(g|cl)")
+taille.columns = ["nombre", "unite"]
+print(taille.head(5))
+\`\`\`
+
+\`\`\`resultat
+  nombre unite
+0    250     g
+1    500     g
+2    500     g
+3    500     g
+4     75    cl
+\`\`\`
+
+Chaque paire de parenthèses donne une colonne. Si le motif n’est pas trouvé, la case reste vide. Donnez un nom aux morceaux avec \`(?P<nombre>\\d+)\`, et les colonnes seront baptisées toutes seules.
+
+\`\`\`python
+produits["grammes"] = pd.to_numeric(taille["nombre"].where(taille["unite"] == "g"))
+produits["prix_kilo"] = (produits["prix"] / produits["grammes"] * 1000).round(2)
+print(produits.loc[produits["grammes"].notna(), ["code", "grammes", "prix_kilo"]])
+\`\`\`
+
+\`\`\`resultat
+  code  grammes  prix_kilo
+0  MP2    250.0       26.0
+1  MP5    500.0       22.0
+2  MT5    500.0       25.0
+3  MF5    500.0       27.0
+\`\`\`
+
+\`extract\` rend du **texte**. \`pd.to_numeric\` le change en nombres. Et la réponse est là : pour le même miel de printemps, le petit pot revient à 26 € le kilo, et le grand à 22 €. Le client paie le verre et l’étiquette.
+
+## Remplacer proprement
+
+\`\`\`python
+tel = pd.Series(["621 100 201", "691-200-302", "+352 661.300.403"])
+net = tel.str.replace(r"\\D", "", regex=True).str[-9:]
+print(net.tolist())
+\`\`\`
+
+\`\`\`resultat
+['621100201', '691200302', '661300403']
+\`\`\`
+
+\`\\D\` veut dire « tout sauf un chiffre ». On enlève tout ce qui n’est pas un chiffre, puis on garde les neuf derniers.
+
+!attention \`regex=True\` est nécessaire quand le premier texte est un motif. Sans lui, pandas chercherait les deux signes \`\\D\` au pied de la lettre. Et un point, dans un motif, veut dire « n’importe quel signe ».
+
+## Contrôler une forme
+
+\`\`\`python
+codes = pd.Series(["R17", "R7", "r17", None])
+print(codes.str.fullmatch(r"R\\d{2}"))
+print(codes.str.fullmatch(r"R\\d{2}", na=False).sum(), "code correct")
+\`\`\`
+
+\`\`\`resultat
+0     True
+1    False
+2    False
+3    False
+dtype: bool
+1 code correct
+\`\`\`
+
+Avec pandas 3, une case vide répond \`False\`. Dans les versions plus anciennes, elle donnait une case vide, et le filtre qui suivait échouait. Écrire \`na=False\` rend la règle visible pour tout le monde.
+
+## Recoller
+
+\`\`\`python
+produits["fiche"] = produits["code"] + " : " + produits["prix"].astype(str) + " €"
+print(produits["fiche"].head(3).tolist())
+print(" + ".join(produits["code"].head(3)))
+\`\`\`
+
+\`\`\`resultat
+['MP2 : 6.5 €', 'MP5 : 11.0 €', 'MT5 : 12.5 €']
+MP2 + MP5 + MT5
+\`\`\`
+
+Pour coller un nombre et un texte, il faut d’abord changer le nombre en texte, avec \`astype(str)\`.
+
+? Vous écrivez \`df["ville"].strip()\` et pandas répond \`AttributeError\`. Que manque-t-il ?
++ \`.str\` : il faut \`df["ville"].str.strip()\`
+~ Des guillemets autour de strip
+~ Un import
+> Une colonne n’est pas un texte. Le mot \`.str\` ouvre la porte des méthodes de texte.
+
+?! La colonne contient \`["Lopes, Ana (Consdorf)", "Faber, Luc (Mersch)"]\`. Fabriquez un tableau avec trois colonnes : nom, prenom, commune. Utilisez \`extract\` avec des morceaux nommés.
+> Les parenthèses du texte doivent être protégées par une barre oblique, sinon elles font partie du motif.
+> \`\`\`python
+> c = pd.Series(["Lopes, Ana (Consdorf)", "Faber, Luc (Mersch)"])
+> motif = r"(?P<nom>\\w+), (?P<prenom>\\w+) \\((?P<commune>\\w+)\\)"
+> print(c.str.extract(motif))
+> \`\`\`
+> \`\`\`resultat
+>      nom prenom   commune
+> 0  Lopes    Ana  Consdorf
+> 1  Faber    Luc    Mersch
+> \`\`\`
+
+!scene « Le petit pot coûte plus cher au kilo », annonce Côme. « Je sais, dit Zélie. C’est celui que je conseille aux touristes. » Apolline n’a pas entendu. Ou elle a très bien fait semblant.
+
+!retenir \`.str\` ouvre toutes les méthodes de texte pour une colonne. \`split(expand=True)\` coupe en colonnes, \`extract\` prend un motif, \`replace\` nettoie. Ce qui en sort est du texte : \`pd.to_numeric\` le change en nombres.
+
+# Les dates d’une colonne | 3
+
+« Quel jour vend-on le plus ? » Zélie répond sans hésiter : « Le samedi. » Mme Bourdon hoche la tête. Tout le monde le sait. Côme vérifie quand même, pour s’entraîner. Le samedi est bien premier. Mais le deuxième jour, personne ne l’avait vu venir.
+
+## Le mot magique : .dt
+
+\`\`\`python
+import pandas as pd
+
+commandes = pd.read_csv("commandes.csv", sep=";", parse_dates=["jour"])
+print(commandes["jour"].dt.year.unique().tolist())
+print(commandes["jour"].dt.month.head(3).tolist())
+print(commandes["jour"].dt.day_name().head(3).tolist())
+\`\`\`
+
+\`\`\`resultat
+[2026]
+[3, 3, 3]
+['Monday', 'Tuesday', 'Thursday']
+\`\`\`
+
+Ce que \`.str\` fait pour les textes, \`.dt\` le fait pour les dates.
+
+| On écrit | On obtient |
+| \`.dt.year\`, \`.dt.month\`, \`.dt.day\` | Année, mois, jour |
+| \`.dt.dayofweek\` | De 0 (lundi) à 6 (dimanche) |
+| \`.dt.isocalendar().week\` | Numéro de semaine |
+| \`.dt.quarter\` | Trimestre |
+| \`.dt.hour\` | Heure |
+| \`.dt.strftime("%d/%m/%Y")\` | Un texte à la française |
+| \`.dt.normalize()\` | La date, remise à minuit |
+
+## Les jours en français
+
+Les noms sortent en anglais. Le plus sûr est de les traduire soi-même, avec un dictionnaire.
+
+\`\`\`python
+JOURS = ["lundi", "mardi", "mercredi", "jeudi", "vendredi", "samedi", "dimanche"]
+commandes["nom_jour"] = commandes["jour"].dt.dayofweek.map(dict(enumerate(JOURS)))
+print(commandes.groupby("nom_jour")["quantite"].sum().reindex(JOURS))
+\`\`\`
+
+\`\`\`resultat
+nom_jour
+lundi        47
+mardi       166
+mercredi    171
+jeudi       142
+vendredi    139
+samedi      480
+dimanche     62
+Name: quantite, dtype: int64
+\`\`\`
+
+\`reindex(JOURS)\` remet les jours dans l’ordre de la semaine. Sans lui, pandas les rangerait par ordre alphabétique : dimanche, jeudi, lundi… ce qui n’aide personne.
+
+Le samedi domine de loin. Derrière lui, le mercredi, juste devant le mardi. Le lundi et le dimanche, la boutique est fermée : seul le site travaille.
+
+## Calculer avec des dates
+
+\`\`\`python
+ruches = pd.read_csv("ruches.csv", sep=";", parse_dates=["installee"])
+fin = pd.Timestamp("2026-09-30")
+ruches["jours"] = (fin - ruches["installee"]).dt.days
+ruches["annees"] = (ruches["jours"] / 365.25).round(1)
+print(ruches[["nom", "installee", "jours", "annees"]].head(3))
+\`\`\`
+
+\`\`\`resultat
+         nom  installee  jours  annees
+0  Cléopâtre 2020-03-01   2404     6.6
+1   Victoria 2025-06-12    475     1.3
+2    Aliénor 2024-05-23    860     2.4
+\`\`\`
+
+La différence de deux dates est une durée. \`.dt.days\` en tire un nombre. \`pd.Timestamp\` est la date de pandas.
+
+\`\`\`python
+echeance = pd.Series(pd.to_datetime(["2026-01-31", "2026-02-28"]))
+print((echeance + pd.Timedelta(days=30)).dt.date.tolist())
+print((echeance + pd.DateOffset(months=1)).dt.date.tolist())
+\`\`\`
+
+\`\`\`resultat
+[datetime.date(2026, 3, 2), datetime.date(2026, 3, 30)]
+[datetime.date(2026, 2, 28), datetime.date(2026, 3, 28)]
+\`\`\`
+
+!attention Trente jours et un mois, ce n’est pas la même chose. \`Timedelta\` ajoute un nombre fixe de jours. \`DateOffset(months=1)\` avance d’un mois et s’arrête au dernier jour si le mois est trop court. Pour une échéance de contrat, lisez le contrat.
+
+## Du texte vers la date
+
+Quand la colonne est arrivée en texte, on la convertit.
+
+\`\`\`python
+textes = pd.Series(["17/05/2026", "08/06/2026", "bientôt"])
+print(pd.to_datetime(textes, format="%d/%m/%Y", errors="coerce"))
+\`\`\`
+
+\`\`\`resultat
+0   2026-05-17
+1   2026-06-08
+2          NaT
+dtype: datetime64[us]
+\`\`\`
+
+\`errors="coerce"\` transforme l’illisible en \`NaT\`, la case vide des dates, au lieu de tout arrêter. Comptez-les toujours ensuite : \`isna().sum()\`.
+
+!retenir Donnez toujours \`format\`. Sans lui, pandas devine, et 05/06/2026 peut devenir le 6 mai.
+
+## Le premier et le dernier
+
+\`\`\`python
+premiers = commandes.groupby("client")["jour"].agg(["min", "max", "count"])
+premiers["duree"] = (premiers["max"] - premiers["min"]).dt.days
+print(premiers.sort_values("duree", ascending=False).head(3))
+\`\`\`
+
+\`\`\`resultat
+              min        max  count  duree
+client
+C26    2026-03-05 2026-11-26     11    266
+C07    2026-03-02 2026-11-21     10    264
+C23    2026-03-06 2026-11-24     12    263
+\`\`\`
+
+La date la plus ancienne et la plus récente de chaque client : c’est la base de toutes les études de fidélité.
+
+? Une colonne de dates est encore en \`str\`. Vous écrivez \`df["d"].dt.month\`. Que se passe-t-il ?
++ Une erreur, car \`.dt\` ne marche que sur de vraies dates
+~ pandas convertit tout seul
+~ On obtient le texte du mois
+> Convertissez d’abord avec \`pd.to_datetime\`, ou dès la lecture avec \`parse_dates\`.
+
+?! À partir de \`commandes.csv\`, comptez les commandes par trimestre, puis trouvez la date de la commande la plus récente faite un dimanche. Que remarquez-vous ?
+> Un dimanche a pour numéro 6. On filtre, puis on prend le maximum.
+> \`\`\`python
+> print(commandes.groupby(commandes["jour"].dt.quarter)["numero"].count())
+> dimanches = commandes[commandes["jour"].dt.dayofweek == 6]
+> print(dimanches["jour"].max().date())
+> print(dimanches["canal"].unique().tolist())
+> \`\`\`
+> \`\`\`resultat
+> jour
+> 1     30
+> 2    156
+> 3    203
+> 4    148
+> Name: numero, dtype: int64
+> 2026-11-29
+> ['site']
+> \`\`\`
+> Le dimanche, tout passe par le site : la boutique est fermée. Le premier trimestre ne contient que le mois de mars, on ne peut donc pas le comparer aux autres.
+
+!scene « Le mercredi ! » annonce Côme. Il cherche déjà une explication : le boulanger fermé, les enfants, la lune. Mme Bourdon relit les nombres. « 171 articles contre 166 le mardi, en neuf mois. Ce n’est pas un jour, jeune homme. C’est un client qui avait faim. »
+
+!retenir \`.dt\` ouvre les méthodes de date. On traduit soi-même les jours, on remet l’ordre avec \`reindex\`. La différence de deux dates est une durée. On convertit avec un \`format\` explicite, et l’on compte les dates illisibles.
+
+# Faire des tas | 3
+
+Mme Bourdon pose les 537 bons de commande sur la grande table. Elle fait trois tas : marché, boutique, site. Elle additionne chaque tas. Elle écrit trois nombres. Elle a fait trois gestes, et ces trois gestes portent un nom en pandas. Un seul. C’est le mot le plus utile de tout ce livre.
+
+## groupby
+
+\`\`\`python
+import pandas as pd
+
+commandes = pd.read_csv("commandes.csv", sep=";", parse_dates=["jour"])
+commandes.groupby("canal")["quantite"].sum()
+\`\`\`
+
+\`\`\`resultat
+canal
+boutique    447
+marché      339
+site        421
+Name: quantite, dtype: int64
+\`\`\`
+
+= groupby : Méthode qui sépare un tableau en tas selon une colonne, pour calculer sur chaque tas.
+
+La phrase se lit de gauche à droite : « **par** canal, prends la quantité, fais la somme ».
+
+%flux Ce que pandas fait pour vous : Séparer en tas > Calculer sur chaque tas > Rassembler dans un petit tableau
+
+C’est exactement la boucle avec un dictionnaire du premier module. Elle tient maintenant en une ligne.
+
+## Quel calcul ?
+
+| Méthode | Elle donne |
+| \`sum()\` | La somme |
+| \`mean()\`, \`median()\` | La moyenne, la médiane |
+| \`count()\` | Le nombre de cases **remplies** |
+| \`size()\` | Le nombre de lignes |
+| \`nunique()\` | Le nombre de valeurs différentes |
+| \`min()\`, \`max()\` | Les extrêmes |
+| \`first()\`, \`last()\` | La première, la dernière |
+
+\`\`\`python
+print(commandes.groupby("canal").size())
+print(commandes.groupby("canal")["client"].count())
+\`\`\`
+
+\`\`\`resultat
+canal
+boutique    210
+marché      145
+site        182
+dtype: int64
+canal
+boutique    107
+marché        0
+site        182
+Name: client, dtype: int64
+\`\`\`
+
+La différence est spectaculaire. Au marché, il y a 145 commandes, et **zéro** client connu. \`size\` compte les lignes, \`count\` compte les cases remplies. Les confondre est l’une des erreurs les plus fréquentes en entreprise.
+
+## Plusieurs clés
+
+\`\`\`python
+t = commandes.groupby(["canal", "code"])["quantite"].sum()
+print(t.head(4))
+print(t.loc[("site", "MT5")])
+\`\`\`
+
+\`\`\`resultat
+canal     code
+boutique  BOU     19
+          COF     10
+          HYD     42
+          MF5     65
+Name: quantite, dtype: int64
+104
+\`\`\`
+
+Avec deux clés, l’index a deux étages : c’est un **index multiple**. Pour revenir à un tableau simple, on ajoute \`reset_index()\`, ou l’on écrit \`as_index=False\` dès le départ.
+
+\`\`\`python
+t = commandes.groupby(["canal", "code"], as_index=False)["quantite"].sum()
+print(t.nlargest(3, "quantite"))
+\`\`\`
+
+\`\`\`resultat
+       canal code  quantite
+26      site  MT5       104
+5   boutique  MP5        78
+6   boutique  MT5        76
+\`\`\`
+
+Cette forme plate est la plus facile à trier, à relier et à dessiner.
+
+## Une clé calculée
+
+La clé peut être un calcul, pas seulement une colonne.
+
+\`\`\`python
+print(commandes.groupby(commandes["jour"].dt.month)["quantite"].sum())
+\`\`\`
+
+\`\`\`resultat
+jour
+3      70
+4     107
+5     114
+6     137
+7     164
+8     151
+9     150
+10    127
+11    187
+Name: quantite, dtype: int64
+\`\`\`
+
+## Où sont passés les vides ?
+
+\`\`\`python
+par_client = commandes.groupby("client")["quantite"].sum()
+print(par_client.sum(), "sur", commandes["quantite"].sum())
+avec = commandes.groupby("client", dropna=False)["quantite"].sum()
+print(avec.sum())
+\`\`\`
+
+\`\`\`resultat
+656 sur 1207
+1207
+\`\`\`
+
+!attention \`groupby\` **oublie** les lignes dont la clé est vide, sans prévenir. Ici, il perd presque la moitié des ventes. Ajoutez \`dropna=False\` pour garder un tas des vides. Et prenez l’habitude de Mme Bourdon : la somme des tas doit être égale au total.
+
+## Le tas lui-même
+
+Pour regarder ce qu’il y a dans un tas :
+
+\`\`\`python
+for canal, tas in commandes.groupby("canal"):
+    print(canal, len(tas), tas["quantite"].max())
+\`\`\`
+
+\`\`\`resultat
+boutique 210 12
+marché 145 6
+site 182 12
+\`\`\`
+
+Chaque tour donne le nom du tas et un vrai tableau. C’est pratique pour comprendre, pour écrire un fichier par tas, ou pour dessiner un graphique par tas.
+
+? Un tableau a 100 lignes, dont 10 sans ville. Que vaut la somme de \`df.groupby("ville").size()\` ?
++ 90
+~ 100
+~ 10
+> Les lignes dont la clé est vide sont écartées. Avec \`dropna=False\`, on retrouverait 100.
+
+?! Avec \`recoltes.csv\` et \`ruches.csv\`, calculez la récolte totale par ruche, puis dites combien de ruches ont produit moins de 15 kg dans la saison.
+> On fait un tas par ruche, on additionne, puis on compte avec un masque.
+> \`\`\`python
+> recoltes = pd.read_csv("recoltes.csv", sep=";")
+> total = recoltes.groupby("ruche")["kilos"].sum()
+> print(total.nsmallest(3).round(1))
+> print((total < 15).sum(), "ruches sous 15 kg")
+> assert round(total.sum(), 1) == 695.5
+> \`\`\`
+> \`\`\`resultat
+> ruche
+> R09     3.6
+> R05     6.7
+> R10    11.4
+> Name: kilos, dtype: float64
+> 3 ruches sous 15 kg
+> \`\`\`
+
+!scene Mme Bourdon compare ses trois nombres avec ceux de l’écran. Identiques. Elle range la grande table. Puis elle la ressort : elle va lui servir pour les confitures.
+
+!retenir \`df.groupby(cle)[colonne].calcul()\` fait des tas, calcule, rassemble. \`size\` compte les lignes, \`count\` les cases remplies. Les clés vides sont écartées, sauf avec \`dropna=False\`. La somme des tas doit égaler le total.
+
+# Plusieurs calculs par tas | 3
+
+Apolline veut une fiche par site : combien de récoltes, le total, la moyenne, la meilleure. Côme lance quatre \`groupby\` et recopie les réponses dans un tableau. « Et si l’on demandait tout en une fois ? » suggère Mme Bourdon, qui n’aime pas que l’on recopie.
+
+## Une fiche complète avec agg
+
+\`\`\`python
+import pandas as pd
+
+ruches = pd.read_csv("ruches.csv", sep=";")
+recoltes = pd.read_csv("recoltes.csv", sep=";", parse_dates=["jour"])
+tout = recoltes.merge(ruches, on="ruche")
+
+fiche = tout.groupby("site").agg(
+    recoltes=("kilos", "count"),
+    total=("kilos", "sum"),
+    moyenne=("kilos", "mean"),
+    meilleure=("kilos", "max"),
+)
+print(fiche.round(1))
+\`\`\`
+
+\`\`\`resultat
+            recoltes  total  moyenne  meilleure
+site
+Beaufort          10  119.1     11.9       20.4
+Berdorf           11  179.0     16.3       29.3
+Consdorf          12  257.8     21.5       38.7
+Echternach        12  139.6     11.6       26.5
+\`\`\`
+
+= agg : Méthode qui fait plusieurs calculs sur chaque tas. Elle vient du mot « agréger », réunir.
+
+Chaque ligne se lit : « nouvelle colonne = (colonne de départ, calcul) ». On choisit donc les noms soi-même. La ligne \`merge\` a relié les récoltes et les ruches : c’est l’affaire de deux chapitres tout proches.
+
+Un calcul peut aussi être une petite fonction à soi.
+
+\`\`\`python
+print(tout.groupby("site").agg(
+    ecart=("kilos", lambda s: s.max() - s.min()),
+    ruches=("ruche", "nunique"),
+    sous_5_kg=("kilos", lambda s: (s < 5).sum()),
+))
+\`\`\`
+
+\`\`\`resultat
+            ecart  ruches  sous_5_kg
+site
+Beaufort     16.8       6          1
+Berdorf      24.3       6          0
+Consdorf     35.5       6          2
+Echternach   23.0       6          1
+\`\`\`
+
+La fonction reçoit la Série de chaque tas et rend une valeur. Les calculs dont on donne le nom entre guillemets sont plus rapides : gardez \`lambda\` pour ce qui n’existe pas.
+
+## Ramener le résultat sur chaque ligne
+
+Autre question : quelle **part** de la récolte de son site chaque ruche représente-t-elle ? Il faut le total du site, écrit en face de chaque ruche.
+
+\`\`\`python
+par_ruche = tout.groupby(["site", "nom"], as_index=False)["kilos"].sum()
+par_ruche["total_site"] = par_ruche.groupby("site")["kilos"].transform("sum")
+par_ruche["part"] = (par_ruche["kilos"] / par_ruche["total_site"]).round(3)
+print(par_ruche.nlargest(4, "part")[["site", "nom", "kilos", "part"]])
+\`\`\`
+
+\`\`\`resultat
+          site        nom  kilos  part
+19  Echternach  Charlotte   39.0  0.28
+6      Berdorf    Aliénor   47.1  0.26
+1     Beaufort  Ermesinde   30.7  0.26
+8      Berdorf  Cléopâtre   42.3  0.24
+\`\`\`
+
+Charlotte fait à elle seule plus du quart de la récolte d’Echternach.
+
+= transform : Calcul par tas dont le résultat est recopié en face de chaque ligne du tas.
+
+| Méthode | Lignes en sortie |
+| \`agg\` | Une par tas |
+| \`transform\` | Autant qu’au départ |
+| \`filter\` | Celles des tas que l’on garde |
+
+\`transform\` sert aussi à comparer chaque ligne à la moyenne de **son** groupe. C’est plus juste que de la comparer à la moyenne générale : on ne juge pas une ruche d’Echternach avec le miel de forêt de Consdorf.
+
+\`\`\`python
+par_ruche["ecart_site"] = (
+    par_ruche["kilos"] - par_ruche.groupby("site")["kilos"].transform("mean")
+).round(1)
+print(par_ruche.nsmallest(3, "ecart_site")[["site", "nom", "kilos", "ecart_site"]])
+\`\`\`
+
+\`\`\`resultat
+        site        nom  kilos  ecart_site
+13  Consdorf  Christine   17.4       -25.6
+7    Berdorf  Catherine    6.7       -23.1
+12  Consdorf       Anne   23.7       -19.3
+\`\`\`
+
+La plus en retard sur ses voisines est Christine, une petite ruche de modèle Warré à Consdorf. Juste derrière, Catherine, à Berdorf. Vous vous rappelez son cœur froid ? Les données commencent à raconter la même histoire.
+
+## Garder certains tas
+
+\`\`\`python
+gros = tout.groupby("ruche").filter(lambda t: t["kilos"].sum() > 55)
+print(gros["nom"].unique().tolist())
+\`\`\`
+
+\`\`\`resultat
+['Radegonde', 'Théodora', 'Guenièvre']
+\`\`\`
+
+\`filter\` garde ou écarte des tas **entiers**. C’est le \`HAVING\` de SQL, si vous l’avez déjà rencontré.
+
+## Le premier de chaque tas
+
+Question classique : la meilleure récolte de chaque site.
+
+\`\`\`python
+i = tout.groupby("site")["kilos"].idxmax()
+print(tout.loc[i, ["site", "nom", "kilos", "miel"]])
+\`\`\`
+
+\`\`\`resultat
+          site        nom  kilos     miel
+28    Beaufort  Ermesinde   20.4  tilleul
+23     Berdorf    Aliénor   29.3  tilleul
+42    Consdorf  Guenièvre   38.7    forêt
+38  Echternach  Charlotte   26.5  tilleul
+\`\`\`
+
+\`idxmax\` donne l’étiquette de la ligne où se trouve le maximum. \`loc\` va ensuite chercher la ligne entière. Pour les **deux** premiers de chaque tas, on trie d’abord, puis on prend \`groupby("site").head(2)\`.
+
+? Vous voulez ajouter à chaque commande le total des commandes de son client. Quel outil ?
++ \`transform("sum")\`
+~ \`agg("sum")\`
+~ \`filter\`
+> Il faut autant de lignes qu’au départ, avec le total recopié en face de chacune. C’est le métier de \`transform\`.
+
+?! À partir de \`visites.csv\`, faites une fiche par date de visite : nombre de ruches vues, moyenne des varroas arrondie à un chiffre, maximum, et nombre de ruches à plus de 10 varroas.
+> Trois calculs ont un nom, le quatrième demande une petite fonction.
+> \`\`\`python
+> visites = pd.read_csv("visites.csv", sep=";", parse_dates=["jour"])
+> print(visites.groupby("jour").agg(
+>     vues=("ruche", "count"),
+>     moyenne=("varroas", "mean"),
+>     maximum=("varroas", "max"),
+>     alerte=("varroas", lambda s: (s > 10).sum()),
+> ).round(1))
+> \`\`\`
+> \`\`\`resultat
+>             vues  moyenne  maximum  alerte
+> jour
+> 2026-04-20    24      1.5        3       0
+> 2026-06-22    24      3.4        8       0
+> 2026-08-24    24      7.5       29       3
+> \`\`\`
+
+!scene La fiche des sites remplace celle de Mme Bourdon. Elle la relit deux fois. « Il manque la signature », dit-elle. Côme ajoute une colonne.
+
+!retenir \`agg\` fait plusieurs calculs par tas, avec les noms que l’on choisit. \`transform\` recopie le résultat du tas en face de chaque ligne. \`filter\` garde des tas entiers. \`idxmax\` retrouve la ligne du champion.
+
+# Le tableau croisé | 3
+
+« Les canaux en colonnes, les familles en lignes, les montants dedans, et un total au bout. » Mme Bourdon a dessiné la grille sur une nappe en papier. C’est le tableau le plus demandé de toutes les entreprises du monde. Dans un tableur, il porte un nom qui fait un peu peur. Dans pandas aussi, mais il ne mord pas.
+
+## pivot_table
+
+\`\`\`python
+import pandas as pd
+
+commandes = pd.read_csv("commandes.csv", sep=";", parse_dates=["jour"])
+produits = pd.read_csv("produits.csv", sep=";")
+ventes = commandes.merge(produits, on="code")
+ventes["montant"] = ventes["quantite"] * ventes["prix"]
+
+grille = ventes.pivot_table(index="famille", columns="canal",
+                            values="montant", aggfunc="sum")
+print(grille)
+\`\`\`
+
+\`\`\`resultat
+canal     boutique  marché    site
+famille
+boisson      672.0   288.0   560.0
+cadeau       290.0   609.0   348.0
+maison       375.0   378.0   450.0
+miel        3043.0  2415.0  2825.0
+visite       285.0    60.0   285.0
+épicerie     367.5   232.5   247.5
+\`\`\`
+
+= Tableau croisé : Tableau qui place une information en lignes, une autre en colonnes, et un calcul dans chaque case. En anglais, « pivot table ».
+
+Quatre réglages, quatre questions.
+
+| Réglage | Question |
+| \`index\` | Que met-on en lignes ? |
+| \`columns\` | Que met-on en colonnes ? |
+| \`values\` | Que calcule-t-on ? |
+| \`aggfunc\` | Avec quel calcul ? |
+
+!attention Sans \`aggfunc\`, pandas calcule la **moyenne**. Beaucoup de rapports faux viennent de cet oubli : on croit lire un total, on lit une moyenne. Écrivez toujours \`aggfunc\`.
+
+## Avec les totaux
+
+\`\`\`python
+grille = ventes.pivot_table(index="famille", columns="canal", values="montant",
+                            aggfunc="sum", margins=True, margins_name="Total")
+print(grille)
+\`\`\`
+
+\`\`\`resultat
+canal     boutique  marché    site    Total
+famille
+boisson      672.0   288.0   560.0   1520.0
+cadeau       290.0   609.0   348.0   1247.0
+maison       375.0   378.0   450.0   1203.0
+miel        3043.0  2415.0  2825.0   8283.0
+visite       285.0    60.0   285.0    630.0
+épicerie     367.5   232.5   247.5    847.5
+Total       5032.5  3982.5  4715.5  13730.5
+\`\`\`
+
+Le total en bas à droite, 13 730,50 €, doit être celui de tout le tableau. Vérifiez-le.
+
+## En pourcentage
+
+\`\`\`python
+g = ventes.pivot_table(index="famille", columns="canal", values="montant", aggfunc="sum")
+parts = g / g.sum()
+print((parts * 100).round(1))
+print((parts.sum() * 100).round(1).tolist())
+\`\`\`
+
+\`\`\`resultat
+canal     boutique  marché  site
+famille
+boisson       13.4     7.2  11.9
+cadeau         5.8    15.3   7.4
+maison         7.5     9.5   9.5
+miel          60.5    60.6  59.9
+visite         5.7     1.5   6.0
+épicerie       7.3     5.8   5.2
+[100.0, 100.0, 100.0]
+\`\`\`
+
+\`g.sum()\` donne le total de chaque colonne, et la division s’applique à toute la grille. Chaque colonne fait 100. On lit : « au marché, le miel représente 60,6 % des ventes ».
+
+Les pourcentages par ligne répondent à une **autre** question : « où se vend le miel ? ».
+
+\`\`\`python
+print((g.div(g.sum(axis=1), axis=0) * 100).round(1).loc[["miel", "cadeau"]])
+\`\`\`
+
+\`\`\`resultat
+canal    boutique  marché  site
+famille
+miel         36.7    29.2  34.1
+cadeau       23.3    48.8  27.9
+\`\`\`
+
+!attention « 49 % des coffrets se vendent au marché » et « 15 % des ventes du marché sont des coffrets » sont deux phrases vraies, très différentes. Avant d’écrire un pourcentage, finissez la phrase : pourcentage **de quoi** ?
+
+## Quand une case est vide
+
+Si un couple n’existe pas, la case est vide. \`fill_value=0\` écrit zéro, à condition que « rien » veuille vraiment dire zéro. Une ruche sans mesure n’est pas une ruche à zéro kilo.
+
+\`\`\`python
+mois = ventes.assign(mois=ventes["jour"].dt.month)
+print(mois.pivot_table(index="mois", columns="famille", values="quantite",
+                       aggfunc="sum", fill_value=0)[["cadeau", "visite", "miel"]])
+\`\`\`
+
+\`\`\`resultat
+famille  cadeau  visite  miel
+mois
+3             6       0    57
+4             8       3    49
+5             2       4    72
+6             5       5    92
+7            11       4    99
+8             0      10   102
+9             9      14    90
+10            1       1    65
+11            1       1   124
+\`\`\`
+
+En mars, aucune visite : il fait froid. En août, aucun coffret, alors qu’il s’en est vendu onze en juillet. Rupture de stock ? Hasard ? Le tableau pose la question. C’est à Zélie d’y répondre : « Il n’y avait plus de boîtes. »
+
+## Compter des couples
+
+Pour compter simplement des lignes, \`crosstab\` est plus court.
+
+\`\`\`python
+print(pd.crosstab(ventes["famille"], ventes["canal"]))
+\`\`\`
+
+\`\`\`resultat
+canal     boutique  marché  site
+famille
+boisson         18      11    13
+cadeau           5       8     9
+maison          29      19    24
+miel           129      90   108
+visite           6       4     9
+épicerie        23      13    19
+\`\`\`
+
+? Dans un tableau croisé, vous lisez 24,5 dans une case, alors que vous attendiez environ 3000. Que soupçonnez-vous ?
++ L’oubli de \`aggfunc="sum"\` : la case contient une moyenne
+~ Un problème d’encodage
+~ Une colonne en double
+> Par défaut, \`pivot_table\` fait la moyenne. Une moyenne ressemble à **une** vente, pas à un total.
+
+?! Construisez la grille des récoltes : les sites en lignes, les miels en colonnes, les kilos au total, zéro quand il n’y a rien, avec une ligne et une colonne de total.
+> Il faut d’abord relier les récoltes et les ruches pour connaître le site.
+> \`\`\`python
+> r = pd.read_csv("recoltes.csv", sep=";").merge(
+>     pd.read_csv("ruches.csv", sep=";"), on="ruche")
+> print(r.pivot_table(index="site", columns="miel", values="kilos",
+>                     aggfunc="sum", fill_value=0,
+>                     margins=True, margins_name="Total").round(1))
+> \`\`\`
+> \`\`\`resultat
+> miel        forêt  printemps  tilleul  Total
+> site
+> Beaufort      0.0       29.1     90.0  119.1
+> Berdorf       0.0       56.2    122.8  179.0
+> Consdorf    173.8       84.0      0.0  257.8
+> Echternach    0.0       38.7    100.9  139.6
+> Total       173.8      208.0    313.7  695.5
+> \`\`\`
+
+!scene Mme Bourdon pose la nappe en papier à côté de l’écran. Les deux grilles sont identiques, sauf une tache de confiture. « La vôtre est plus propre », admet-elle.
+
+!retenir \`pivot_table\` croise deux informations et calcule dans chaque case. On écrit toujours \`aggfunc\`. Un pourcentage se lit par colonne ou par ligne, et ce ne sont pas les mêmes phrases. Le total général se vérifie.
+
+# Relier deux fichiers | 3
+
+Dans le fichier des commandes, il y a « MT5 ». Dans celui des produits, il y a « MT5, Miel de tilleul, 12,50 € ». Aucun des deux ne suffit pour calculer un montant. « Il faut les présenter l’un à l’autre », dit Apolline. En pandas, on appelle cela un \`merge\`. En SQL, une jointure. Au village, un bal.
+
+## Le lien entre deux tableaux
+
+\`\`\`python
+import pandas as pd
+
+commandes = pd.read_csv("commandes.csv", sep=";", parse_dates=["jour"])
+produits = pd.read_csv("produits.csv", sep=";")
+ventes = commandes.merge(produits, on="code")
+print(ventes[["numero", "code", "quantite", "produit", "prix"]].head(3))
+\`\`\`
+
+\`\`\`resultat
+   numero code  quantite                  produit  prix
+0    1001  COF         1       Coffret découverte  29.0
+1    1002  MP5         1  Miel de printemps 500 g  11.0
+2    1003  MP5         1  Miel de printemps 500 g  11.0
+\`\`\`
+
+= merge : Méthode qui relie deux tableaux grâce à une colonne commune, la clé.
+= Jointure : Mise en relation des lignes de deux tableaux qui portent la même clé.
+
+Pour chaque commande, pandas a cherché la ligne du produit qui porte le même code, et il a collé ses informations à droite.
+
+\`\`\`python
+ventes["montant"] = ventes["quantite"] * ventes["prix"]
+print(len(ventes), "lignes")
+print(f"{ventes['montant'].sum():.2f} €")
+\`\`\`
+
+\`\`\`resultat
+537 lignes
+13730.50 €
+\`\`\`
+
+Voilà le chiffre d’affaires de la saison. Il fallait deux fichiers pour le connaître.
+
+## Et si la clé manque ?
+
+Les commandes du marché n’ont pas de client. Que deviennent-elles quand on relie avec le fichier des clients ?
+
+\`\`\`python
+clients = pd.read_csv("clients.csv", sep=";")
+print(len(ventes.merge(clients, on="client")))
+print(len(ventes.merge(clients, on="client", how="left")))
+\`\`\`
+
+\`\`\`resultat
+289
+537
+\`\`\`
+
+Le premier \`merge\` a **perdu 248 commandes**. Sans précision, pandas ne garde que les lignes qui trouvent un partenaire. \`how\` choisit la règle du bal.
+
+| \`how\` | Qui reste |
+| \`"inner"\` (par défaut) | Seulement les couples |
+| \`"left"\` | Tout le tableau de gauche |
+| \`"right"\` | Tout le tableau de droite |
+| \`"outer"\` | Tout le monde |
+
+!retenir On part du tableau dont on ne veut perdre **aucune** ligne, on le met à gauche, et l’on écrit \`how="left"\`. C’est le bon choix neuf fois sur dix.
+
+\`\`\`python
+complet = ventes.merge(clients, on="client", how="left")
+par_commune = complet.groupby("commune", dropna=False)["montant"].sum()
+print(par_commune.sort_values(ascending=False))
+assert par_commune.sum() == ventes["montant"].sum()
+\`\`\`
+
+\`\`\`resultat
+commune
+NaN           6249.0
+Consdorf      1392.5
+Berdorf       1114.0
+Echternach     991.5
+Trèves         964.5
+Luxembourg     903.5
+Diekirch       799.0
+Beaufort       661.5
+Mersch         655.0
+Name: montant, dtype: float64
+\`\`\`
+
+Les ventes sans client sont visibles, sur leur propre ligne. Le total est le bon. Rien n’a disparu.
+
+## Des clés qui n’ont pas le même nom
+
+\`\`\`python
+sites = pd.DataFrame({"lieu": ["Berdorf", "Consdorf"], "km": [1, 9]})
+ruches = pd.read_csv("ruches.csv", sep=";")
+r = ruches.merge(sites, left_on="site", right_on="lieu", how="left")
+print(r[["nom", "site", "km"]].iloc[[0, 6, 18]])
+\`\`\`
+
+\`\`\`resultat
+          nom      site   km
+0   Cléopâtre   Berdorf  1.0
+6      Berthe  Beaufort  NaN
+18  Christine  Consdorf  9.0
+\`\`\`
+
+\`left_on\` et \`right_on\` donnent les deux noms. Beaufort n’est pas dans la petite table : la distance est vide, et la ruche reste.
+
+Quand les deux tableaux ont une colonne de même nom qui n’est pas la clé, pandas ajoute \`_x\` et \`_y\`. Choisissez plutôt des mots clairs : \`suffixes=("_commande", "_fiche")\`.
+
+## Relier sur deux clés
+
+\`\`\`python
+pesees = pd.read_csv("pesees.csv", sep=";", parse_dates=["jour"])
+recoltes = pd.read_csv("recoltes.csv", sep=";", parse_dates=["jour"])
+j = recoltes.merge(pesees, on=["ruche", "jour"], how="left")
+print(j[["ruche", "jour", "kilos", "poids"]].head(3))
+\`\`\`
+
+\`\`\`resultat
+  ruche       jour  kilos  poids
+0   R01 2026-06-08   14.7   44.9
+1   R02 2026-06-08   11.0   43.1
+2   R03 2026-06-08   17.8   43.7
+\`\`\`
+
+Le grain des pesées est « une ruche, un jour ». Il faut donc **les deux** colonnes pour trouver la bonne ligne. Avec \`ruche\` seulement, chaque récolte trouverait 183 partenaires.
+
+%flux Avant chaque merge : Quel est le grain à gauche ? > Quel est le grain à droite ? > Quelle est la clé ? > Combien de lignes doit-on obtenir ? > \`how="left"\`
+
+? Vous avez 200 factures et un fichier de clients. Trois factures ont un client inconnu. Combien de lignes donne \`factures.merge(clients, on="client", how="left")\`, si chaque client est unique ?
++ 200
+~ 197
+~ 203
+> Avec \`how="left"\`, chaque facture reste. Les trois factures inconnues ont des cases vides à droite. Avec \`inner\`, il en resterait 197.
+
+?! Trouvez les trois clients qui ont dépensé le plus, avec leur nom et leur commune.
+> On regroupe d’abord par client, puis on relie au fichier des clients. Dans cet ordre, il y a beaucoup moins de lignes à relier.
+> \`\`\`python
+> top = (ventes.groupby("client", as_index=False)["montant"].sum()
+>        .nlargest(3, "montant")
+>        .merge(clients, on="client", how="left"))
+> print(top[["nom", "commune", "montant"]])
+> \`\`\`
+> \`\`\`resultat
+>        nom     commune  montant
+> 0  Fautsch    Consdorf    545.0
+> 1     Ries    Diekirch    494.5
+> 2    Lopes  Luxembourg    483.0
+> \`\`\`
+
+!scene Le bal est fini. Chaque commande a trouvé son produit. Les commandes du marché dansent toutes seules, mais elles sont là. « L’important, dit Apolline, c’est que personne n’ait été oublié dehors. »
+
+!retenir \`gauche.merge(droite, on="cle", how="left")\` relie deux tableaux. Sans \`how\`, les lignes sans partenaire disparaissent. La clé doit désigner une seule ligne à droite. On vérifie le nombre de lignes et le total.
+
+# Les pièges du merge | 3
+
+Lundi matin, le chiffre d’affaires a doublé. Côme danse dans la miellerie. Mme Bourdon attend la fin de la danse, puis elle pose une question : « Avons-nous vendu deux fois plus de pots ? » Non. Alors les euros sont nés tout seuls. Et les euros qui naissent tout seuls finissent toujours par mourir devant un contrôleur.
+
+## Les lignes qui se multiplient
+
+\`\`\`python
+import pandas as pd
+
+ventes = pd.DataFrame({"code": ["MT5", "SAV", "MT5"], "quantite": [2, 1, 4]})
+tarif = pd.DataFrame({"code": ["MT5", "SAV", "MT5"], "prix": [12.5, 6.0, 12.0]})
+relie = ventes.merge(tarif, on="code")
+print(relie)
+print((relie["quantite"] * relie["prix"]).sum())
+\`\`\`
+
+\`\`\`resultat
+  code  quantite  prix
+0  MT5         2  12.5
+1  MT5         2  12.0
+2  SAV         1   6.0
+3  MT5         4  12.5
+4  MT5         4  12.0
+153.0
+\`\`\`
+
+Trois ventes, cinq lignes ! Le code MT5 est présent **deux fois** dans le tarif, avec l’ancien et le nouveau prix. Chaque vente a trouvé deux partenaires. Elle est donc comptée deux fois.
+
+!attention C’est l’erreur la plus coûteuse de l’analyse de données. Aucun message, un tableau d’apparence normale, un total faux.
+
+## La ceinture : validate
+
+\`\`\`python
+# ERREUR
+ventes.merge(tarif, on="code", validate="many_to_one")
+\`\`\`
+
+\`\`\`resultat
+MergeError: Merge keys are not unique in right dataset; not a many-to-one merge
+
+Duplicates in right:
+ code
+ MT5 ...
+\`\`\`
+
+\`validate\` annonce ce que l’on croit. Si c’est faux, pandas refuse.
+
+| \`validate\` | Il vérifie |
+| \`"many_to_one"\` | La clé est unique **à droite** |
+| \`"one_to_many"\` | La clé est unique à gauche |
+| \`"one_to_one"\` | Unique des deux côtés |
+
+Le cas normal, c’est \`"many_to_one"\` : beaucoup de ventes, une seule fiche par produit. Écrivez-le dans chaque \`merge\`. Cela coûte quelques lettres.
+
+Pour trouver les coupables :
+
+\`\`\`python
+print(tarif[tarif.duplicated("code", keep=False)])
+\`\`\`
+
+\`\`\`resultat
+  code  prix
+0  MT5  12.5
+2  MT5  12.0
+\`\`\`
+
+\`keep=False\` montre **toutes** les lignes en double, pas seulement les suivantes. Ensuite, c’est au métier de décider quel prix est le bon.
+
+## Les bretelles : indicator
+
+Deuxième piège : les lignes sans partenaire. \`indicator=True\` ajoute une colonne qui dit d’où vient chaque ligne.
+
+\`\`\`python
+commandes = pd.read_csv("commandes.csv", sep=";")
+clients = pd.read_csv("clients.csv", sep=";")
+m = commandes.merge(clients, on="client", how="outer", indicator=True)
+print(m["_merge"].value_counts())
+\`\`\`
+
+\`\`\`resultat
+_merge
+both          289
+left_only     248
+right_only      2
+Name: count, dtype: int64
+\`\`\`
+
+| Valeur | Sens |
+| \`both\` | Trouvé des deux côtés |
+| \`left_only\` | Commande sans client connu |
+| \`right_only\` | Client sans commande |
+
+## Trouver ceux qui manquent
+
+Qui n’a **jamais** commandé ?
+
+\`\`\`python
+muets = m.loc[m["_merge"] == "right_only", ["client", "nom", "commune"]]
+print(muets)
+\`\`\`
+
+\`\`\`resultat
+    client      nom     commune
+289    C27   Feltes  Luxembourg
+290    C28  Moreira    Beaufort
+\`\`\`
+
+= Anti-jointure : Recherche des lignes d’un tableau qui n’ont aucun partenaire dans l’autre.
+
+La même question s’écrit aussi avec \`isin\`, plus court quand une seule colonne compte.
+
+\`\`\`python
+print(clients[~clients["client"].isin(commandes["client"])]["nom"].tolist())
+\`\`\`
+
+\`\`\`resultat
+['Feltes', 'Moreira']
+\`\`\`
+
+## Deux clés qui ne se ressemblent pas
+
+Troisième piège : tout semble en ordre, mais presque rien ne se relie.
+
+\`\`\`python
+a = pd.DataFrame({"code": ["MT5 ", "sav", "HYD"], "n": [1, 2, 3]})
+b = pd.DataFrame({"code": ["MT5", "SAV", "HYD"], "prix": [12.5, 6.0, 16.0]})
+print(a.merge(b, on="code", how="left")["prix"].isna().sum(), "sans prix")
+a["code"] = a["code"].str.strip().str.upper()
+print(a.merge(b, on="code", how="left")["prix"].isna().sum(), "sans prix")
+\`\`\`
+
+\`\`\`resultat
+2 sans prix
+0 sans prix
+\`\`\`
+
+Un espace à la fin, une minuscule : pour l’ordinateur, ce sont d’autres mots. Nettoyez les clés **avant** de relier. Et si un côté contient le nombre 7 et l’autre le texte « 007 », pandas refuse carrément de relier. Mettez les deux en texte.
+
+## La check-list
+
+%flux Un merge sans accident : Nettoyer les clés > Vérifier qu’elles sont uniques à droite > \`how="left"\` et \`validate\` > Compter les lignes avant et après > Compter les cases vides créées
+
+\`\`\`python
+produits = pd.read_csv("produits.csv", sep=";")
+avant = len(commandes)
+v = commandes.merge(produits, on="code", how="left", validate="many_to_one")
+assert len(v) == avant
+assert v["prix"].notna().all()
+print("Merge contrôlé :", len(v), "lignes")
+\`\`\`
+
+\`\`\`resultat
+Merge contrôlé : 537 lignes
+\`\`\`
+
+? Vous reliez 500 commandes à un fichier de magasins avec \`how="left"\`. Vous obtenez 560 lignes. Pourquoi ?
++ Certains magasins sont présents plusieurs fois dans leur fichier
+~ Soixante commandes n’ont pas de magasin
+~ \`how="left"\` ajoute toujours des lignes
+> Un \`left\` garde toutes les lignes de gauche, mais il les répète quand la clé a plusieurs partenaires à droite.
+
+?! Un tarif contient \`code\`, \`prix\` et \`depuis\`. Deux codes ont changé de prix. Gardez pour chaque code le prix le plus récent, puis reliez avec \`validate\`. Tarif : MT5 à 12,0 depuis 2025-01-01, MT5 à 12,5 depuis 2026-01-01, SAV à 6,0 depuis 2025-01-01.
+> On range par date, et l’on garde la dernière ligne de chaque code. La clé est alors unique.
+> \`\`\`python
+> tarif = pd.DataFrame({
+>     "code": ["MT5", "MT5", "SAV"], "prix": [12.0, 12.5, 6.0],
+>     "depuis": pd.to_datetime(["2025-01-01", "2026-01-01", "2025-01-01"])})
+> actuel = tarif.sort_values("depuis").drop_duplicates("code", keep="last")
+> ventes = pd.DataFrame({"code": ["MT5", "SAV", "MT5"], "quantite": [2, 1, 4]})
+> r = ventes.merge(actuel, on="code", how="left", validate="many_to_one")
+> print(len(r), "lignes,", (r["quantite"] * r["prix"]).sum(), "€")
+> \`\`\`
+> \`\`\`resultat
+> 3 lignes, 81.0 €
+> \`\`\`
+
+!scene Côme range ses pas de danse. Le vrai chiffre est moins beau, mais il est vrai. Mme Bourdon lui dit : « Un jour, il doublera pour de bon. Ce jour-là, je danserai aussi. » Personne ne la croit. Tout le monde l’espère.
+
+!retenir Une clé répétée à droite multiplie les lignes et les euros. \`validate="many_to_one"\` l’empêche. \`indicator=True\` montre qui n’a pas de partenaire. On nettoie les clés avant, on compte les lignes après.
+
+# Empiler | 3
+
+Chaque samedi, un fichier. Mai, juin, juillet : treize samedis, treize fichiers. Côme ouvre le premier, copie, ouvre le deuxième, colle, ouvre le troisième… Au septième, il ne sait plus s’il a collé le sixième. Il pose sa souris. « Il doit y avoir une pelle. »
+
+## concat, l’un sous l’autre
+
+\`\`\`python
+import pandas as pd
+
+mai = pd.DataFrame({"produit": ["miel", "savon"], "quantite": [14, 6]})
+juin = pd.DataFrame({"produit": ["miel", "bougie"], "quantite": [18, 2]})
+print(pd.concat([mai, juin]))
+\`\`\`
+
+\`\`\`resultat
+  produit  quantite
+0    miel        14
+1   savon         6
+0    miel        18
+1  bougie         2
+\`\`\`
+
+= concat : Fonction qui empile plusieurs tableaux qui ont les mêmes colonnes.
+
+Regardez les étiquettes de gauche : 0, 1, 0, 1. Chaque tableau a gardé les siennes. Pour renuméroter :
+
+\`\`\`python
+print(pd.concat([mai, juin], ignore_index=True))
+\`\`\`
+
+\`\`\`resultat
+  produit  quantite
+0    miel        14
+1   savon         6
+2    miel        18
+3  bougie         2
+\`\`\`
+
+Ne confondez pas les deux grands gestes.
+
+| Geste | Outil | Le tableau devient |
+| Ajouter des **lignes** de même sorte | \`concat\` | Plus haut |
+| Ajouter des **informations** à chaque ligne | \`merge\` | Plus large |
+
+## Savoir d’où vient chaque ligne
+
+Après l’empilage, impossible de dire quelle vente date de mai. Il faut l’écrire **avant**.
+
+\`\`\`python
+tas = {"mai": mai, "juin": juin}
+tout = pd.concat(tas, names=["mois", "ligne"]).reset_index("mois")
+print(tout.reset_index(drop=True))
+\`\`\`
+
+\`\`\`resultat
+   mois produit  quantite
+0   mai    miel        14
+1   mai   savon         6
+2  juin    miel        18
+3  juin  bougie         2
+\`\`\`
+
+Avec un dictionnaire, les clés deviennent des étiquettes. \`reset_index("mois")\` en fait une vraie colonne.
+
+## Tous les fichiers d’un dossier
+
+Voici la recette complète. Fabriquons d’abord trois fichiers, comme si la caisse les avait envoyés.
+
+\`\`\`python
+from pathlib import Path
+
+dossier = Path("samedis")
+dossier.mkdir(exist_ok=True)
+for jour, n in [("2026-05-02", 21), ("2026-05-09", 17), ("2026-05-16", 26)]:
+    pd.DataFrame({"code": ["MT5", "SAV"], "quantite": [n, n // 4]}).to_csv(
+        dossier / f"vente-{jour}.csv", sep=";", index=False)
+
+morceaux = []
+for chemin in sorted(dossier.glob("vente-*.csv")):
+    m = pd.read_csv(chemin, sep=";")
+    m["jour"] = pd.to_datetime(chemin.stem.removeprefix("vente-"))
+    morceaux.append(m)
+
+ventes = pd.concat(morceaux, ignore_index=True)
+print(len(morceaux), "fichiers,", len(ventes), "lignes")
+print(ventes)
+\`\`\`
+
+\`\`\`resultat
+3 fichiers, 6 lignes
+  code  quantite       jour
+0  MT5        21 2026-05-02
+1  SAV         5 2026-05-02
+2  MT5        17 2026-05-09
+3  SAV         4 2026-05-09
+4  MT5        26 2026-05-16
+5  SAV         6 2026-05-16
+\`\`\`
+
+Le nom du fichier contient souvent une information : une date, un magasin. On la récupère et on la met dans une colonne. Le programme est le même pour trois fichiers ou pour trois cents.
+
+!attention Empilez **une seule fois**, à la fin, à partir d’une liste. Un \`concat\` à chaque tour recopie tout le tableau à chaque fois : avec trois cents fichiers, c’est très lent.
+
+## Des colonnes qui ne correspondent pas
+
+\`\`\`python
+juillet = pd.DataFrame({"produit": ["miel"], "quantité": [9]})
+mal = pd.concat([mai, juillet], ignore_index=True)
+print(mal)
+\`\`\`
+
+\`\`\`resultat
+  produit  quantite  quantité
+0    miel      14.0       NaN
+1   savon       6.0       NaN
+2    miel       NaN       9.0
+\`\`\`
+
+Une seule lettre accentuée, et pandas a créé une colonne de plus, pleine de trous. Il ne proteste pas. Vérifiez toujours les noms avant d’empiler.
+
+\`\`\`python
+attendu = ["produit", "quantite"]
+for nom, t in {"mai": mai, "juin": juin, "juillet": juillet}.items():
+    if list(t.columns) != attendu:
+        print(nom, "a des colonnes différentes :", list(t.columns))
+\`\`\`
+
+\`\`\`resultat
+juillet a des colonnes différentes : ['produit', 'quantité']
+\`\`\`
+
+## Vérifier l’empilage
+
+\`\`\`python
+ensemble = pd.concat([mai, juin], ignore_index=True)
+assert len(ensemble) == len(mai) + len(juin)
+assert ensemble["quantite"].sum() == mai["quantite"].sum() + juin["quantite"].sum()
+print("Empilage contrôlé")
+\`\`\`
+
+\`\`\`resultat
+Empilage contrôlé
+\`\`\`
+
+Et méfiez-vous du fichier présent deux fois : \`vente-2026-05-16.csv\` et \`vente-2026-05-16 (1).csv\`. Un \`duplicated\` sur le jour et le code le trouve.
+
+? Vous avez les clients du magasin A et ceux du magasin B, avec les mêmes colonnes. Vous voulez une seule liste. Quel outil ?
++ \`pd.concat\`
+~ \`merge\`
+~ \`groupby\`
+> Ce sont des lignes de même sorte : on empile. On garde une colonne « magasin » pour savoir d’où elles viennent.
+
+?! Fabriquez deux petits tableaux, \`berdorf\` et \`consdorf\`, avec les colonnes \`ruche\` et \`kilos\`. Empilez-les avec une colonne \`site\`, puis affichez le total par site.
+> \`assign\` ajoute la colonne juste avant l’empilage.
+> \`\`\`python
+> berdorf = pd.DataFrame({"ruche": ["R01", "R02"], "kilos": [42.3, 34.6]})
+> consdorf = pd.DataFrame({"ruche": ["R20", "R22"], "kilos": [59.2, 59.9]})
+> tout = pd.concat([berdorf.assign(site="Berdorf"),
+>                   consdorf.assign(site="Consdorf")], ignore_index=True)
+> print(tout.groupby("site")["kilos"].sum())
+> \`\`\`
+> \`\`\`resultat
+> site
+> Berdorf      76.9
+> Consdorf    119.1
+> Name: kilos, dtype: float64
+> \`\`\`
+
+!scene Les treize samedis sont empilés avant que l’eau du thé ne bouille. Côme découvre qu’il en manque un : le 13 juin. Zélie avoue. Ce jour-là, il pleuvait, et elle a tout vendu à une dame, sans rien noter.
+
+!retenir \`concat\` empile, \`merge\` élargit. On ajoute une colonne d’origine avant d’empiler. On lit tous les fichiers d’un dossier avec \`glob\`, on les range dans une liste, on empile une seule fois, et l’on vérifie les noms des colonnes.
+
+# Le temps qui passe | 3
+
+La courbe de poids de Zénobie ressemble à une montagne, avec une marche cassée au milieu de la pente. Apolline la connaît par cœur. Mais elle voudrait voir la **saison**, pas les petites bosses de chaque jour. « Fermez un peu les yeux, dit-elle à Côme. Voilà. C’est cela que je veux. »
+
+## Une date pour index
+
+\`\`\`python
+import pandas as pd
+
+pesees = pd.read_csv("pesees.csv", sep=";", parse_dates=["jour"])
+zenobie = pesees[pesees["ruche"] == "R17"].set_index("jour")["poids"]
+print(zenobie.loc["2026-05-15":"2026-05-18"])
+print(zenobie.loc["2026-06"].mean().round(1))
+\`\`\`
+
+\`\`\`resultat
+jour
+2026-05-15    47.0
+2026-05-16    47.0
+2026-05-17    44.5
+2026-05-18    44.9
+Name: poids, dtype: float64
+43.9
+\`\`\`
+
+= Série temporelle : Valeurs rangées dans l’ordre du temps, avec la date pour étiquette.
+
+Avec des dates dans l’index, on choisit une période avec un simple texte : un jour, un mois entier (\`"2026-06"\`), une année.
+
+## Changer de pas : resample
+
+\`\`\`python
+print(zenobie.resample("MS").mean().round(1))
+\`\`\`
+
+\`\`\`resultat
+jour
+2026-04-01    34.6
+2026-05-01    44.5
+2026-06-01    43.9
+2026-07-01    50.8
+2026-08-01    45.2
+2026-09-01    40.1
+Freq: MS, Name: poids, dtype: float64
+\`\`\`
+
+= resample : Méthode qui regroupe une série par périodes : jours, semaines, mois.
+
+C’est un \`groupby\` sur le calendrier. Le code dit la taille du paquet.
+
+| Code | Paquet |
+| \`"D"\` | Jour |
+| \`"W"\` | Semaine, finie le dimanche |
+| \`"W-MON"\` | Semaine, finie le lundi |
+| \`"MS"\`, \`"ME"\` | Mois, daté du premier ou du dernier jour |
+| \`"QS"\`, \`"YS"\` | Trimestre, année |
+
+Le calcul dépend de ce que l’on mesure. Des ventes s’**additionnent**. Un poids ou une température se **moyennent**, ou l’on prend la dernière valeur.
+
+\`\`\`python
+commandes = pd.read_csv("commandes.csv", sep=";", parse_dates=["jour"])
+par_semaine = commandes.resample("W", on="jour")["quantite"].sum()
+print(par_semaine.head(3))
+print("Semaines :", len(par_semaine))
+\`\`\`
+
+\`\`\`resultat
+jour
+2026-03-08     7
+2026-03-15    14
+2026-03-22    13
+Freq: W-SUN, Name: quantite, dtype: int64
+Semaines : 40
+\`\`\`
+
+\`on="jour"\` évite de changer l’index.
+
+!attention La première et la dernière période sont souvent **incomplètes**. Une dernière semaine de deux jours ressemble à une chute des ventes. Regardez toujours les deux bouts avant de crier au feu.
+
+## Lisser : rolling
+
+\`\`\`python
+lisse = zenobie.rolling(7).mean()
+print(lisse.loc["2026-04-05":"2026-04-08"].round(2))
+\`\`\`
+
+\`\`\`resultat
+jour
+2026-04-05      NaN
+2026-04-06      NaN
+2026-04-07    35.59
+2026-04-08    35.36
+Name: poids, dtype: float64
+\`\`\`
+
+= Moyenne mobile : Moyenne des dernières valeurs, recalculée chaque jour, qui efface les petites bosses.
+
+\`rolling(7)\` regarde les sept derniers jours. Les six premières valeurs sont vides : il n’y a pas encore sept jours. Le réglage \`min_periods=1\` accepte de commencer avec moins.
+
+\`\`\`python
+import matplotlib.pyplot as plt
+
+fig, ax = plt.subplots(figsize=(7, 3.6))
+ax.plot(zenobie.index, zenobie, color="#9cc9e3", label="Chaque jour")
+ax.plot(lisse.index, lisse, color="#0b6fa8", linewidth=2.4, label="Moyenne sur 7 jours")
+ax.set_title("Zénobie : l'essaim de mai et la récolte d'août")
+ax.set_ylabel("Poids, en kg")
+ax.legend(frameon=False)
+plt.show()
+\`\`\`
+
+\`\`\`figure
+ia4/zenobie
+La pesée de chaque jour, en clair, et la moyenne mobile sur sept jours, en foncé.
+\`\`\`
+
+La courbe foncée fait ce qu’Apolline demandait : elle ferme un peu les yeux. Remarquez son défaut : elle **arrive en retard**. Quand la récolte fait tomber le poids, elle met une semaine à l’apprendre. Pour raconter le passé, on la centre avec \`rolling(7, center=True)\`. Pour donner une alerte, on regarde la vraie valeur.
+
+## Combler les trous
+
+\`\`\`python
+nef = pesees[pesees["ruche"] == "R09"].set_index("jour")["poids"]
+trou = nef.loc["2026-07-02":"2026-07-09"]
+print(pd.DataFrame({"mesure": trou, "comble": nef.interpolate().loc[trou.index].round(1)}))
+\`\`\`
+
+\`\`\`resultat
+            mesure  comble
+jour
+2026-07-02    40.0    40.0
+2026-07-03     NaN    40.2
+2026-07-04     NaN    40.4
+2026-07-05     NaN    40.6
+2026-07-06     NaN    40.8
+2026-07-07     NaN    41.0
+2026-07-08     NaN    41.2
+2026-07-09    41.4    41.4
+\`\`\`
+
+\`interpolate\` trace une ligne droite entre les deux bords du trou. C’est raisonnable pour un poids qui varie doucement, sur six jours. Ce ne serait pas raisonnable pour des ventes, ni pour six semaines. Et l’on garde toujours une trace de ce que l’on a inventé.
+
+? Vous avez des températures toutes les dix minutes et vous voulez une valeur par jour. Que choisissez-vous ?
++ \`t.resample("D").mean()\`
+~ \`t.resample("D").sum()\`
+~ \`t.rolling(24).mean()\`
+> On regroupe par jour, avec la moyenne : additionner des températures n’a pas de sens. \`rolling\` garderait une valeur toutes les dix minutes.
+
+?! Avec \`meteo.csv\`, calculez pour chaque mois la température moyenne et la pluie **totale**. Quel mois a été le plus pluvieux ?
+> Deux colonnes, deux calculs différents : on utilise \`agg\` après \`resample\`.
+> \`\`\`python
+> meteo = pd.read_csv("meteo.csv", sep=";", parse_dates=["jour"])
+> mois = meteo.resample("MS", on="jour").agg({"temperature": "mean", "pluie": "sum"})
+> print(mois.round(1))
+> print("Le plus pluvieux :", mois["pluie"].idxmax().date())
+> \`\`\`
+> \`\`\`resultat
+>             temperature  pluie
+> jour
+> 2026-04-01         17.2   33.6
+> 2026-05-01         20.4   51.5
+> 2026-06-01         23.8   32.3
+> 2026-07-01         22.7   67.4
+> 2026-08-01         20.0   53.3
+> 2026-09-01         17.3   35.9
+> Le plus pluvieux : 2026-07-01
+> \`\`\`
+
+!scene Apolline regarde longtemps la courbe foncée. « Voilà, dit-elle. C’est exactement comme cela que je m’en souviens. » Les souvenirs font aussi une moyenne mobile.
+
+!retenir Avec des dates pour index, \`resample\` change de pas et \`rolling\` lisse. On additionne les ventes, on moyenne les poids. Attention aux périodes incomplètes et au retard de la moyenne mobile.
+
+# Comparer à la veille | 3
+
+« Quelles ruches ont perdu du poids d’un coup, cette saison ? » Apolline pose enfin la question du premier jour. Il y a 4 392 pesées. Il faudrait comparer chacune à la précédente, mais seulement à celle de **la même ruche**. Côme sourit. Il sait exactement quoi faire. Il va quand même se tromper une fois.
+
+## Décaler d’un cran
+
+\`\`\`python
+import pandas as pd
+
+s = pd.Series([46.8, 47.0, 47.0, 44.5], index=["jeu", "ven", "sam", "dim"])
+print(pd.DataFrame({"poids": s, "veille": s.shift(1), "ecart": s.diff().round(1)}))
+\`\`\`
+
+\`\`\`resultat
+     poids  veille  ecart
+jeu   46.8     NaN    NaN
+ven   47.0    46.8    0.2
+sam   47.0    47.0    0.0
+dim   44.5    47.0   -2.5
+\`\`\`
+
+\`shift(1)\` descend toutes les valeurs d’une ligne : en face de chaque jour, on lit la veille. \`diff()\` fait directement la soustraction. Le premier jour n’a pas de veille, donc la case est vide.
+
+| Méthode | Elle donne |
+| \`shift(1)\` | La valeur précédente |
+| \`shift(-1)\` | La valeur suivante |
+| \`diff()\` | L’écart avec la précédente |
+| \`pct_change()\` | L’écart en proportion |
+| \`cumsum()\` | Le total depuis le début |
+| \`cummax()\` | Le record jusqu’ici |
+
+## L’erreur de Côme
+
+\`\`\`python
+pesees = pd.read_csv("pesees.csv", sep=";", parse_dates=["jour"])
+pesees["ecart"] = pesees["poids"].diff()
+print(pesees[["ruche", "jour", "poids", "ecart"]].head(3))
+\`\`\`
+
+\`\`\`resultat
+  ruche       jour  poids  ecart
+0   R01 2026-04-01   36.9    NaN
+1   R02 2026-04-01   34.5   -2.4
+2   R03 2026-04-01   35.8    1.3
+\`\`\`
+
+Le programme a comparé Victoria (R02) avec Cléopâtre (R01) ! Les lignes se suivent par date, et toutes les ruches sont mélangées. Il faut comparer **à l’intérieur** de chaque tas.
+
+\`\`\`python
+pesees = pesees.sort_values(["ruche", "jour"])
+pesees["ecart"] = pesees.groupby("ruche")["poids"].diff().round(1)
+print(pesees[["ruche", "jour", "poids", "ecart"]].head(3))
+\`\`\`
+
+\`\`\`resultat
+   ruche       jour  poids  ecart
+0    R01 2026-04-01   36.9    NaN
+24   R01 2026-04-02   36.6   -0.3
+48   R01 2026-04-03   36.4   -0.2
+\`\`\`
+
+!retenir Avant \`diff\`, \`shift\` ou \`cumsum\` : on trie par date, et l’on passe par \`groupby\` si le tableau mélange plusieurs séries.
+
+## La réponse
+
+\`\`\`python
+chutes = pesees[pesees["ecart"] < -1.5]
+print(chutes["jour"].value_counts())
+\`\`\`
+
+\`\`\`resultat
+jour
+2026-08-10    24
+2026-06-08    21
+2026-05-17     1
+Name: count, dtype: int64
+\`\`\`
+
+Deux dates sautent aux yeux : le 8 juin et le 10 août. Ce sont les récoltes, on a retiré du miel. Rien d’inquiétant. Mais il reste une ligne, seule, le 17 mai.
+
+\`\`\`python
+recoltes = pd.read_csv("recoltes.csv", sep=";", parse_dates=["jour"])
+suspect = chutes[~chutes["jour"].isin(recoltes["jour"])]
+ruches = pd.read_csv("ruches.csv", sep=";")
+print(suspect.merge(ruches, on="ruche")[["nom", "site", "jour", "ecart"]])
+\`\`\`
+
+\`\`\`resultat
+       nom        site       jour  ecart
+0  Zénobie  Echternach 2026-05-17   -2.5
+\`\`\`
+
+Voilà. **Zénobie, à Echternach, le 17 mai, moins 2,5 kilos.** La question posée au premier chapitre a sa réponse, au milieu de quatre mille lignes. Et le journal d’Apolline la confirme : un essaim.
+
+!exemple [Ce que l’on vient de faire] Une question claire, un calcul par tas, un filtre, puis on écarte ce qui s’explique déjà. Ce qui reste mérite que l’on se déplace. Les banques cherchent des fraudes de cette façon, et les usines cherchent des machines qui s’usent.
+
+## Le total qui grandit
+
+\`\`\`python
+commandes = pd.read_csv("commandes.csv", sep=";", parse_dates=["jour"])
+mois = commandes.resample("MS", on="jour")["quantite"].sum()
+suivi = pd.DataFrame({
+    "articles": mois,
+    "cumul": mois.cumsum(),
+    "evolution": (mois.pct_change() * 100).round(1),
+})
+suivi.index = suivi.index.strftime("%m")
+print(suivi)
+\`\`\`
+
+\`\`\`resultat
+      articles  cumul  evolution
+jour
+03          70     70        NaN
+04         107    177       52.9
+05         114    291        6.5
+06         137    428       20.2
+07         164    592       19.7
+08         151    743       -7.9
+09         150    893       -0.7
+10         127   1020      -15.3
+11         187   1207       47.2
+\`\`\`
+
+= Cumul : Total depuis le début de la période, qui grandit à chaque ligne.
+
+Avril fait 52,9 % de mieux que mars. Attention, en mars il faisait froid et le stand ouvrait à peine. Un pourcentage calculé sur un petit nombre impressionne toujours.
+
+## Comparer à l’année d’avant
+
+Pour une activité qui dépend des saisons, comparer à la veille ou au mois d’avant n’a pas beaucoup de sens. On compare au **même mois de l’année précédente**, avec \`shift(12)\` sur des données mensuelles complètes.
+
+? Un tableau contient les ventes de cinq magasins, mélangées. Comment calculer l’écart avec la veille, magasin par magasin ?
++ On trie par date, puis \`df.groupby("magasin")["ventes"].diff()\`
+~ \`df["ventes"].diff()\`
+~ \`df["ventes"].pct_change(5)\`
+> Sans \`groupby\`, on compare un magasin avec un autre. Sans tri, on compare des jours au hasard.
+
+?! Trouvez pour chaque ruche son plus grand gain en un jour. Affichez les trois meilleures, avec le nom et la date.
+> On cherche la ligne du maximum de chaque ruche avec \`idxmax\`, puis on relie avec le fichier des ruches.
+> \`\`\`python
+> i = pesees.groupby("ruche")["ecart"].idxmax()
+> m = pesees.loc[i].nlargest(3, "ecart").merge(ruches, on="ruche")
+> print(m[["nom", "site", "jour", "ecart"]])
+> \`\`\`
+> \`\`\`resultat
+>          nom      site       jour  ecart
+> 0  Radegonde  Consdorf 2026-07-02    2.9
+> 1   Théodora  Consdorf 2026-07-02    2.9
+> 2  Guenièvre  Consdorf 2026-07-02    2.9
+> \`\`\`
+
+!scene « Le 17 mai », dit Côme pour la deuxième fois de ce livre. Cette fois, il ne l’a pas lu sur l’écran d’une seule ruche. Il l’a trouvé parmi quatre mille lignes, sans savoir ce qu’il cherchait. Apolline lui tend un pot. Sur l’étiquette : « Essaim de Zénobie, première récolte ».
+
+!retenir \`shift\` décale, \`diff\` soustrait, \`cumsum\` cumule, \`pct_change\` donne l’évolution. On trie d’abord, et l’on travaille à l’intérieur de chaque tas. Une chute qui ne s’explique pas mérite une visite.
+
+# Long ou large | 3
+
+Mme Bourdon veut une colonne par ruche. L’outil de graphiques veut une ligne par mesure. Chacun a raison, et chacun trouve que l’autre range à l’envers. Côme passe sa matinée à recopier des cases d’un sens dans l’autre. Un tableau a deux formes, et l’on passe de l’une à l’autre en une ligne.
+
+## Deux façons de dire la même chose
+
+La forme **longue** : une ligne par mesure.
+
+\`\`\`python
+import pandas as pd
+
+visites = pd.read_csv("visites.csv", sep=";")
+long = visites.loc[visites["ruche"].isin(["R01", "R05"]), ["ruche", "jour", "varroas"]]
+print(long)
+\`\`\`
+
+\`\`\`resultat
+   ruche        jour  varroas
+0    R01  2026-04-20        2
+4    R05  2026-04-20        3
+24   R01  2026-06-22        4
+28   R05  2026-06-22        8
+48   R01  2026-08-24       11
+52   R05  2026-08-24       29
+\`\`\`
+
+La forme **large** : une ligne par ruche, une colonne par date.
+
+\`\`\`python
+large = long.pivot(index="ruche", columns="jour", values="varroas")
+print(large)
+\`\`\`
+
+\`\`\`resultat
+jour   2026-04-20  2026-06-22  2026-08-24
+ruche
+R01             2           4          11
+R05             3           8          29
+\`\`\`
+
+= Format long : Tableau où chaque ligne est une seule mesure, avec des colonnes pour dire de quoi il s’agit.
+= Format large : Tableau où une même mesure occupe plusieurs colonnes, par exemple une par date.
+
+| | Long | Large |
+| Pour qui ? | L’ordinateur | L’œil humain |
+| Ajouter une date | Des lignes en plus | Une colonne en plus |
+| \`groupby\`, graphiques | Facile | Pénible |
+| Comparer deux dates | Pénible | Facile |
+
+!retenir On **travaille** en format long, on **présente** en format large.
+
+## Du long vers le large : pivot
+
+\`pivot\` demande que chaque couple soit unique. Sinon, il ne sait pas quelle valeur écrire, et il refuse.
+
+\`\`\`python
+# ERREUR
+double = pd.concat([long, long.head(1)])
+double.pivot(index="ruche", columns="jour", values="varroas")
+\`\`\`
+
+\`\`\`resultat
+ValueError: Index contains duplicate entries, cannot reshape
+\`\`\`
+
+Ce refus est un cadeau : il signale un doublon. Si plusieurs valeurs sont normales, utilisez \`pivot_table\`, qui les réunit avec un calcul.
+
+Une fois large, on compare facilement deux dates.
+
+\`\`\`python
+grille = visites.pivot(index="ruche", columns="jour", values="varroas")
+grille["hausse"] = grille["2026-08-24"] - grille["2026-04-20"]
+print(grille.nlargest(3, "hausse"))
+\`\`\`
+
+\`\`\`resultat
+jour   2026-04-20  2026-06-22  2026-08-24  hausse
+ruche
+R05             3           8          29      26
+R12             1           3          15      14
+R01             2           4          11       9
+\`\`\`
+
+Catherine encore : 26 varroas de plus en quatre mois. Un cœur froid, une petite récolte, beaucoup de parasites. Trois fichiers différents, la même ruche. Cette fois, on sait pourquoi elle va mal.
+
+## Du large vers le long : melt
+
+Beaucoup de fichiers arrivent larges, parce qu’un humain les a faits. Des mois en colonnes, par exemple.
+
+\`\`\`python
+budget = pd.DataFrame({
+    "poste": ["bocaux", "sucre"],
+    "janvier": [120, 40], "février": [80, 0], "mars": [200, 15],
+})
+print(budget.melt(id_vars="poste", var_name="mois", value_name="euros"))
+\`\`\`
+
+\`\`\`resultat
+    poste     mois  euros
+0  bocaux  janvier    120
+1   sucre  janvier     40
+2  bocaux  février     80
+3   sucre  février      0
+4  bocaux     mars    200
+5   sucre     mars     15
+\`\`\`
+
+= melt : Méthode qui « fait fondre » les colonnes d’un tableau large pour en faire des lignes.
+
+\`id_vars\` désigne ce qui ne fond pas. Toutes les autres colonnes deviennent deux colonnes : le nom, et la valeur. Une fois en long, un \`groupby("mois")\` donne le total de chaque mois.
+
+%flux Aller et retour : Tableau large > \`melt\` > Tableau long, on calcule > \`pivot\` > Tableau large, on présente
+
+## Le tableau bien rangé
+
+Un tableau est bien rangé quand :
+
+1. chaque **colonne** contient une seule sorte d’information ;
+2. chaque **ligne** contient une seule observation ;
+3. chaque **case** contient une seule valeur.
+
+« 37 kg / 34,8° » dans une case viole la troisième règle. Des colonnes \`mai\`, \`juin\`, \`juillet\` violent la première : le mois est une information, il devrait être dans une colonne. Mettre un fichier dans cette forme dès le départ rend tout le reste simple.
+
+? Un fichier a une ligne par élève et douze colonnes, une par mois. Vous voulez un graphique par mois. Que faites-vous d’abord ?
++ Un \`melt\` pour obtenir une ligne par élève et par mois
+~ Un \`pivot\`
+~ Un \`merge\`
+> Le fichier est large. Les outils de calcul et de dessin préfèrent la forme longue.
+
+?! Transformez ce tableau large en long, puis affichez le total de chaque site : \`{"site": ["Berdorf", "Consdorf"], "2024": [160, 240], "2025": [171, 233], "2026": [179, 257.8]}\`. Quelle est la meilleure année au total ?
+> Après \`melt\`, deux \`groupby\` donnent les deux réponses.
+> \`\`\`python
+> t = pd.DataFrame({"site": ["Berdorf", "Consdorf"], "2024": [160, 240],
+>                   "2025": [171, 233], "2026": [179, 257.8]})
+> l = t.melt(id_vars="site", var_name="annee", value_name="kilos")
+> print(l.groupby("site")["kilos"].sum())
+> print("Meilleure année :", l.groupby("annee")["kilos"].sum().idxmax())
+> \`\`\`
+> \`\`\`resultat
+> site
+> Berdorf     510.0
+> Consdorf    730.8
+> Name: kilos, dtype: float64
+> Meilleure année : 2026
+> \`\`\`
+
+!scene Mme Bourdon a sa colonne par ruche. L’outil de graphiques a sa ligne par mesure. Ils ne se parlent toujours pas, mais ils ne se plaignent plus. Apolline, elle, est partie soigner Catherine.
+
+!retenir Le format long sert à calculer, le format large sert à montrer. \`melt\` fait fondre des colonnes en lignes, \`pivot\` fait l’inverse. Une colonne par information, une ligne par observation, une valeur par case.
+
+# Écrire ses résultats | 3
+
+Le tableau est parfait. Côme l’envoie à Mme Bourdon. Elle l’ouvre : une colonne mystérieuse numérotée 0, 1, 2, des points à la place des virgules, et « épicerie » écrit « Ã©picerie ». Elle ne dit rien. Elle imprime la page, l’encadre et l’accroche au-dessus de la machine à café.
+
+## Un CSV pour un humain
+
+\`\`\`python
+import pandas as pd
+
+commandes = pd.read_csv("commandes.csv", sep=";")
+produits = pd.read_csv("produits.csv", sep=";")
+v = commandes.merge(produits, on="code", validate="many_to_one")
+v["montant"] = v["quantite"] * v["prix"]
+bilan = v.groupby("famille", as_index=False)["montant"].sum()
+
+bilan.to_csv("bilan.csv", index=False, sep=";", decimal=",", encoding="utf-8-sig")
+print(open("bilan.csv", encoding="utf-8-sig").read())
+\`\`\`
+
+\`\`\`resultat
+famille;montant
+boisson;1520,0
+cadeau;1247,0
+maison;1203,0
+miel;8283,0
+visite;630,0
+épicerie;847,5
+\`\`\`
+
+| Réglage | Pourquoi |
+| \`index=False\` | Pas de colonne mystérieuse 0, 1, 2 |
+| \`sep=";"\` | Le tableur européen ouvre directement les colonnes |
+| \`decimal=","\` | Les nombres sont reconnus |
+| \`encoding="utf-8-sig"\` | Les accents survivent dans Excel |
+| \`float_format="%.2f"\` | Deux décimales, toujours |
+
+Pour une **machine**, au contraire, restez simple : virgule ou point-virgule, point décimal, UTF-8, dates en année-mois-jour.
+
+## Un classeur Excel
+
+\`\`\`python
+# À LIRE : chez vous, après « pip install openpyxl »
+with pd.ExcelWriter("bilan.xlsx") as classeur:
+    bilan.to_excel(classeur, sheet_name="Familles", index=False)
+    v.to_excel(classeur, sheet_name="Détail", index=False)
+\`\`\`
+
+Deux feuilles dans le même classeur : le résumé et le détail. Le lecteur voit la réponse, et il peut vérifier. Un classeur s’arrête à 1 048 576 lignes par feuille.
+
+## Garder ses types
+
+Un CSV oublie tout : les dates redeviennent des textes. Pour vos fichiers intermédiaires, préférez Parquet.
+
+\`\`\`python
+# À LIRE : chez vous, après « pip install pyarrow »
+v.to_parquet("ventes.parquet")
+v = pd.read_parquet("ventes.parquet")   # les types sont intacts
+\`\`\`
+
+| Format | Pour qui | Types gardés ? | Taille |
+| CSV | Tout le monde | Non | Grande |
+| Excel | Un collègue | En partie | Moyenne |
+| Parquet | Vous et vos programmes | Oui | Petite |
+| JSON | Un site, une application | En partie | Grande |
+
+## Un tableau dans un message
+
+\`\`\`python
+t = bilan.sort_values("montant", ascending=False)
+t["part"] = (t["montant"] / t["montant"].sum()).map("{:.1%}".format)
+t["montant"] = t["montant"].map("{:.2f} €".format)
+print(t.to_string(index=False))
+\`\`\`
+
+\`\`\`resultat
+ famille   montant  part
+    miel 8283.00 € 60.3%
+ boisson 1520.00 € 11.1%
+  cadeau 1247.00 €  9.1%
+  maison 1203.00 €  8.8%
+épicerie  847.50 €  6.2%
+  visite  630.00 €  4.6%
+\`\`\`
+
+\`map("{:.2f} €".format)\` applique un format à chaque valeur. Attention, la colonne devient du texte : on le fait tout à la fin, sur un tableau destiné à être lu.
+
+!attention Ne formatez **jamais** les nombres avant d’avoir fini de calculer. « 8283.00 € » ne s’additionne pas.
+
+## Ce qu’il faut joindre à un fichier
+
+Un fichier sans explication devient une énigme en trois mois. Quatre lignes suffisent.
+
+!exemple [La note qui accompagne] « \`bilan.csv\` : ventes par famille, du 2 mars au 30 novembre 2026. Source : commandes et produits, export du 1er décembre. Montants en euros, TVA comprise. 537 commandes, 13 730,50 € au total. Fait par \`bilan.py\`. »
+
+On y trouve la période, la source, l’unité, le contrôle et le programme. Celui qui ouvrira ce fichier dans deux ans vous bénira.
+
+## Un nom de fichier qui se range
+
+| Mauvais | Bon |
+| \`bilan final v2 (vrai).csv\` | \`2026-12-01-bilan-ventes.csv\` |
+| \`Nouveau document.xlsx\` | \`2026-12-01-ventes-detail.xlsx\` |
+
+La date en premier, en année-mois-jour, sans espace ni accent. Les fichiers se rangent tout seuls.
+
+? Un collègue ouvre votre CSV et trouve une première colonne sans nom, avec 0, 1, 2, 3. Que manquait-il ?
++ \`index=False\`
+~ \`header=True\`
+~ \`encoding="utf-8"\`
+> Par défaut, pandas écrit aussi l’index. S’il ne contient que des numéros, il n’intéresse personne.
+
+?! Écrivez dans \`podium.csv\` les trois ruches qui ont le plus produit, avec leur nom, leur site et leurs kilos à une décimale, prêt pour un tableur européen. Relisez le fichier pour vérifier.
+> On regroupe, on relie, on écrit avec les bons réglages, puis on relit avec les **mêmes** réglages.
+> \`\`\`python
+> r = pd.read_csv("recoltes.csv", sep=";").groupby("ruche", as_index=False)["kilos"].sum()
+> p = r.nlargest(3, "kilos").merge(pd.read_csv("ruches.csv", sep=";"), on="ruche")
+> p[["nom", "site", "kilos"]].to_csv("podium.csv", index=False, sep=";",
+>     decimal=",", encoding="utf-8-sig", float_format="%.1f")
+> print(pd.read_csv("podium.csv", sep=";", decimal=","))
+> \`\`\`
+> \`\`\`resultat
+>          nom      site  kilos
+> 0  Guenièvre  Consdorf   59.9
+> 1  Radegonde  Consdorf   59.2
+> 2   Théodora  Consdorf   56.4
+> \`\`\`
+
+!scene Le nouveau fichier arrive. Mme Bourdon l’ouvre, regarde les virgules, les accents, les deux décimales. Elle se lève, décroche le cadre au-dessus de la machine à café, et le range dans un tiroir. « Pour vos petits-enfants. »
+
+!retenir Pour un humain : \`index=False\`, point-virgule, virgule décimale, \`utf-8-sig\`. Pour vos programmes : Parquet. On formate à la toute fin. On joint une note avec la période, la source, l’unité et un total de contrôle.
+
+# Une chaîne lisible | 3
+
+Côme retrouve un programme de septembre. Le sien. Il y a \`df\`, \`df2\`, \`df3\`, \`df_final\` et \`df_final2\`. Il ne sait plus lequel est le bon. Il se demande qui a écrit cela, et il espère que cette personne va bien.
+
+## Une étape par ligne
+
+La plupart des méthodes de pandas rendent un nouveau tableau. On peut donc les enchaîner, et lire le programme comme une recette.
+
+\`\`\`python
+import pandas as pd
+
+ventes = (
+    pd.read_csv("commandes.csv", sep=";", parse_dates=["jour"])
+    .merge(pd.read_csv("produits.csv", sep=";"), on="code", validate="many_to_one")
+    .assign(montant=lambda d: d["quantite"] * d["prix"])
+)
+top = (
+    ventes
+    .query("famille == 'miel'")
+    .groupby("produit", as_index=False)
+    .agg(pots=("quantite", "sum"), euros=("montant", "sum"))
+    .sort_values("euros", ascending=False)
+    .head(3)
+)
+print(top)
+\`\`\`
+
+\`\`\`resultat
+                   produit  pots   euros
+3    Miel de tilleul 500 g   246  3075.0
+2  Miel de printemps 500 g   196  2156.0
+0      Miel de forêt 500 g   150  2025.0
+\`\`\`
+
+= Chaîne : Suite de méthodes appelées l’une après l’autre, une par ligne, entre parenthèses.
+
+Les parenthèses du dehors permettent d’aller à la ligne. Chaque ligne est une étape : lis, relie, calcule ; puis garde le miel, fais des tas, résume, trie, garde trois lignes. On lit de haut en bas.
+
+%flux La recette : Lire > Relier > Calculer > Filtrer > Grouper > Trier > Garder
+
+## Regarder au milieu
+
+L’inconvénient d’une chaîne : on ne voit pas ce qui se passe entre deux étapes. \`pipe\` permet d’insérer sa propre fonction, par exemple une fonction qui regarde sans toucher.
+
+\`\`\`python
+def voir(d, etiquette):
+    """Affiche la taille du tableau et le rend tel quel."""
+    print(f"{etiquette:<10} {len(d):>5} lignes")
+    return d
+
+r = (
+    ventes
+    .pipe(voir, "départ")
+    .query("canal == 'boutique'")
+    .pipe(voir, "boutique")
+    .dropna(subset=["client"])
+    .pipe(voir, "connus")
+)
+\`\`\`
+
+\`\`\`resultat
+départ       537 lignes
+boutique     210 lignes
+connus       107 lignes
+\`\`\`
+
+= pipe : Méthode qui passe le tableau à votre fonction, au milieu d’une chaîne.
+
+On voit fondre le nombre de lignes à chaque étape. Si l’une d’elles en perd trop, on le sait tout de suite. Une fois le programme sûr, on retire les \`pipe(voir, …)\`, ou on les garde comme témoins.
+
+## Des étapes qui portent un nom
+
+Dès qu’une étape a un sens pour le métier, donnez-lui un nom.
+
+\`\`\`python
+def ajouter_marge(d):
+    return d.assign(marge=lambda x: x["quantite"] * (x["prix"] - x["cout"]))
+
+def resumer(d, cle):
+    return (d.groupby(cle)
+            .agg(ventes=("montant", "sum"), marge=("marge", "sum"))
+            .assign(taux=lambda x: (x["marge"] / x["ventes"]).round(3))
+            .sort_values("marge", ascending=False))
+
+print(ventes.pipe(ajouter_marge).pipe(resumer, "canal"))
+print(ventes.pipe(ajouter_marge).pipe(resumer, "famille").head(3))
+\`\`\`
+
+\`\`\`resultat
+          ventes   marge  taux
+canal
+boutique  5032.5  3067.9  0.61
+site      4715.5  2886.6  0.61
+marché    3982.5  2402.1  0.60
+         ventes   marge  taux
+famille
+miel     8283.0  5143.2  0.62
+boisson  1520.0   836.0  0.55
+maison   1203.0   785.6  0.65
+\`\`\`
+
+Le même \`resumer\` sert pour les canaux, les familles ou les mois. On pose une nouvelle question en changeant un mot.
+
+## Quand s’arrêter
+
+| Situation | Choix |
+| Des étapes simples, l’une après l’autre | Une chaîne |
+| Plus de huit ou dix lignes | Deux chaînes, avec un nom entre les deux |
+| Un résultat utile deux fois | Une variable avec un vrai nom |
+| Une étape compliquée | Une fonction et \`pipe\` |
+
+Et les noms : \`ventes\`, \`ventes_marche\`, \`bilan_mois\`. Jamais \`df2\`. Si vous ne trouvez pas de nom pour un tableau, c’est souvent que vous ne savez pas encore ce qu’il contient.
+
+!exemple [Relire à voix haute] Lisez votre chaîne à un collègue. Si vous devez dire « et là, en fait, je… », réécrivez l’étape. La phrase « en fait » est le bruit que fait un code obscur.
+
+? Dans une chaîne, \`.assign(taux=lambda d: d["marge"] / d["ventes"])\` utilise \`d\`. Que contient \`d\` ?
++ Le tableau tel qu’il est à cette étape de la chaîne
+~ Le tableau de départ, avant la chaîne
+~ Une seule ligne
+> C’est tout l’intérêt de \`lambda\` dans une chaîne : on parle du tableau « maintenant », avec les colonnes créées juste avant.
+
+?! En une seule chaîne à partir de \`recoltes.csv\` : reliez les ruches, gardez les récoltes d’août, calculez par site le nombre de récoltes et les kilos, triez du plus grand au plus petit.
+> Une étape par ligne. On contrôle ensuite avec le total d’août, 487,5 kg.
+> \`\`\`python
+> aout = (
+>     pd.read_csv("recoltes.csv", sep=";", parse_dates=["jour"])
+>     .merge(pd.read_csv("ruches.csv", sep=";"), on="ruche", validate="many_to_one")
+>     .query("jour.dt.month == 8")
+>     .groupby("site")
+>     .agg(recoltes=("kilos", "count"), kilos=("kilos", "sum"))
+>     .sort_values("kilos", ascending=False)
+>     .round(1)
+> )
+> print(aout)
+> print("Total :", round(aout["kilos"].sum(), 1))
+> \`\`\`
+> \`\`\`resultat
+>             recoltes  kilos
+> site
+> Consdorf           6  173.8
+> Berdorf            6  122.8
+> Echternach         6  100.9
+> Beaufort           6   90.0
+> Total : 487.5
+> \`\`\`
+
+!scene Côme réécrit le programme de septembre. \`df_final2\` s’appelle maintenant \`bilan_par_famille\`. Il a l’impression d’avoir rangé la chambre de quelqu’un d’autre.
+
+!retenir Une chaîne se lit comme une recette, une étape par ligne. \`pipe\` insère votre fonction, pour regarder ou pour nommer une étape. Un bon nom vaut mieux que \`df2\`, et une chaîne trop longue se coupe en deux.
+
+# Faire le point : pandas | 3
+
+Dimanche soir. Mme Bourdon a envoyé dix questions sur une feuille, « pour lundi, si vous avez le temps ». Côme les lit. Il se rend compte d’une chose étrange : pour chacune, il voit déjà la ligne de code. Il s’assoit, et il répond aux dix avant la fin du dîner.
+
+## Tout le module sur une page
+
+| Vous voulez | Vous écrivez |
+| Lire | \`pd.read_csv(f, sep=";", parse_dates=["jour"])\` |
+| Regarder | \`df.head()\`, \`df.info()\`, \`df.describe()\` |
+| Choisir des colonnes | \`df[["a", "b"]]\` |
+| Corriger des cases | \`df.loc[condition, "a"] = valeur\` |
+| Filtrer | \`df[(c1) & (c2)]\` |
+| Les plus grands | \`df.nlargest(5, "a")\` |
+| Une colonne calculée | \`df.assign(m=lambda d: d["q"] * d["p"])\` |
+| Résumer par tas | \`df.groupby("k").agg(n=("a", "sum"))\` |
+| Croiser | \`df.pivot_table(…, aggfunc="sum")\` |
+| Relier | \`a.merge(b, on="k", how="left", validate=…)\` |
+| Empiler | \`pd.concat(liste, ignore_index=True)\` |
+| Par mois | \`df.resample("MS", on="jour")["a"].sum()\` |
+| Écart avec la veille | \`df.groupby("k")["a"].diff()\` |
+| Écrire | \`df.to_csv(f, index=False)\` |
+
+%flux Répondre à une question : La dire en français > Quel est le grain ? > Quelles colonnes manquent ? > Quels tas ? > Quel calcul ? > Vérifier le total
+
+## De SQL à pandas
+
+Si vous avez suivi « Données et SQL », voici le dictionnaire. L’idée est la même, les mots changent.
+
+| SQL | pandas |
+| \`SELECT a, b\` | \`df[["a", "b"]]\` |
+| \`WHERE a > 3\` | \`df[df["a"] > 3]\` |
+| \`ORDER BY a DESC\` | \`df.sort_values("a", ascending=False)\` |
+| \`LIMIT 5\` | \`df.head(5)\` |
+| \`GROUP BY k\` | \`df.groupby("k")\` |
+| \`HAVING\` | Un filtre après \`agg\` |
+| \`LEFT JOIN\` | \`merge(…, how="left")\` |
+| \`UNION ALL\` | \`pd.concat\` |
+| \`LAG(a)\` | \`shift(1)\` |
+
+## Les pièges du module
+
+- Un filtre se fait avec \`&\` et des parenthèses, pas avec \`and\`.
+- \`df[…][…] = …\` n’écrit nulle part. Un seul \`loc\`.
+- \`groupby\` oublie les clés vides.
+- \`count\` compte les cases remplies, \`size\` compte les lignes.
+- \`pivot_table\` sans \`aggfunc\` fait une moyenne.
+- \`merge\` sans \`how\` perd des lignes, avec une clé répétée il en crée.
+- \`diff\` sans \`groupby\` compare des choses différentes.
+- La dernière période est souvent incomplète.
+
+## Sept questions pour vérifier
+
+? \`df.groupby("ville")["prix"].mean()\` rend :
++ Une Série, avec une ligne par ville
+~ Un seul nombre
+~ Le tableau de départ trié par ville
+> Un tas par ville, une moyenne par tas. La ville devient l’index.
+
+? Quelle écriture modifie vraiment le tableau ?
++ \`df.loc[df["a"] < 0, "a"] = 0\`
+~ \`df[df["a"] < 0]["a"] = 0\`
+~ \`df["a"].clip(lower=0)\`
+> La deuxième écrit dans une copie. La troisième rend une nouvelle Série que personne ne garde.
+
+? Après un \`merge\`, le tableau est passé de 1000 à 1040 lignes. Que cherchez-vous ?
++ Une clé répétée dans le tableau de droite
+~ Des cases vides
+~ Un problème d’encodage
+> Une ligne de gauche se répète autant de fois qu’elle trouve de partenaires.
+
+? Pour écrire en face de chaque vente la moyenne de son magasin, on utilise :
++ \`groupby("magasin")["vente"].transform("mean")\`
+~ \`groupby("magasin")["vente"].mean()\`
+~ \`rolling("magasin")\`
+> \`transform\` recopie le résultat du tas en face de chaque ligne.
+
+? Des ventes toutes les heures, une valeur par semaine. Quelle ligne ?
++ \`df.resample("W", on="heure")["vente"].sum()\`
+~ \`df.rolling(7)["vente"].sum()\`
+~ \`df["vente"].cumsum()\`
+> \`resample\` regroupe par période, et des ventes s’additionnent.
+
+? Un fichier a une colonne par mois. Pour calculer par mois, on commence par :
++ \`melt\`
+~ \`pivot\`
+~ \`sort_index\`
+> \`melt\` transforme les colonnes de mois en lignes. On peut alors regrouper par mois.
+
+? \`commandes["client"].isna().mean()\` vaut 0.46. Cela veut dire :
++ 46 % des commandes n’ont pas de client
+~ 46 commandes n’ont pas de client
+~ Le client moyen est vide
+> La moyenne d’un masque est une part. Ici, 248 commandes sur 537.
+
+## Exercice de synthèse
+
+?! La feuille de Mme Bourdon : « Pour chaque client connu, le nombre de commandes, le montant total, la date du dernier achat et le nombre de jours écoulés jusqu’au 30 novembre 2026. Donnez-moi ceux qui n’ont rien acheté depuis plus de 20 jours, du plus gros au plus petit montant, avec leur nom. »
+> Un tas par client, trois calculs, une durée, un filtre, un tri, une jointure. Dans cet ordre.
+> \`\`\`python
+> import pandas as pd
+>
+> ventes = (
+>     pd.read_csv("commandes.csv", sep=";", parse_dates=["jour"])
+>     .merge(pd.read_csv("produits.csv", sep=";"), on="code", validate="many_to_one")
+>     .assign(montant=lambda d: d["quantite"] * d["prix"])
+> )
+> fin = pd.Timestamp("2026-11-30")
+> relance = (
+>     ventes.groupby("client", as_index=False)
+>     .agg(n=("numero", "count"), total=("montant", "sum"), dernier=("jour", "max"))
+>     .assign(jours=lambda d: (fin - d["dernier"]).dt.days)
+>     .query("jours > 20")
+>     .merge(pd.read_csv("clients.csv", sep=";"), on="client", validate="one_to_one")
+>     .sort_values("total", ascending=False)
+> )
+> print(relance[["nom", "n", "total", "dernier", "jours"]].to_string(index=False))
+> \`\`\`
+> \`\`\`resultat
+>    nom  n  total    dernier  jours
+>  Pires 13  415.5 2026-10-19     42
+>  Faber 14  293.5 2026-11-09     21
+>  Pauly 10  268.5 2026-10-27     34
+> Bausch  8  198.5 2026-08-30     92
+> \`\`\`
+> Un client perdu de vue n’est pas forcément un client perdu. Mais c’est à lui qu’il faut écrire en premier.
+
+!scene Lundi, neuf heures. Les dix réponses sont sur le bureau de Mme Bourdon. Elle les lit, une par une, avec sa règle. À la dixième, elle prend son stylo rouge. Côme retient son souffle. Elle écrit en haut de la page : « Bien. »
+
+!retenir Une question devient une suite de gestes : choisir, filtrer, calculer, grouper, relier, trier. Vous les avez tous. Le reste est affaire de rigueur : le bon grain, les lignes comptées, le total vérifié.
+
+%base
+# python
+%prepare
+import random, math
+from datetime import date, timedelta
+random.seed(2026)
+def ecrire(nom, titre, lignes):
+    with open(nom, "w", encoding="utf-8") as f:
+        f.write(titre + "\\n")
+        for l in lignes: f.write(";".join("" if x is None else str(x) for x in l) + "\\n")
+noms = ["Cléopâtre","Victoria","Aliénor","Sissi","Catherine","Didon","Berthe","Ermesinde","Néfertiti","Élisabeth","Mathilde","Yolande","Clotilde","Blanche","Hatchepsout","Isabelle","Zénobie","Charlotte","Christine","Radegonde","Théodora","Guenièvre","Marie","Anne"]
+sites = ["Berdorf","Beaufort","Echternach","Consdorf"]
+ruches = []
+for i, n in enumerate(noms):
+    s = sites[i // 6]
+    ruches.append([f"R{i+1:02d}", n, s, date(2020 + (i * 5) % 6, 3 + (i * 7) % 4, 1 + (i * 11) % 27), "Warré" if i % 5 == 3 else "Dadant"])
+ecrire("ruches.csv", "ruche;nom;site;installee;modele", ruches)
+j0 = date(2026, 4, 1); jours = [j0 + timedelta(d) for d in range(183)]
+meteo = []; humeur = 0
+for k, j in enumerate(jours):
+    humeur = .7 * humeur + random.gauss(0, 1.6)
+    t = 13 + 11 * math.sin(math.pi * (k + 12) / 200) + humeur
+    p = round(max(0, random.gauss(-1.5 - .9 * humeur, 4.5)), 1)
+    meteo.append([j, round(t, 1), p])
+ecrire("meteo.csv", "jour;temperature;pluie", meteo)
+def saison(k):
+    return 1.35 * math.exp(-((k - 42) / 17) ** 2) + 1.7 * math.exp(-((k - 92) / 12) ** 2) + .55 * math.exp(-((k - 118) / 11) ** 2)
+bon = {"Berdorf": 1.0, "Beaufort": .82, "Echternach": .93, "Consdorf": 1.18}
+pesees = []; recoltes = []
+r1, r2 = 68, 131
+for i, (r, n, s, d, m) in enumerate(ruches):
+    force = random.uniform(.72, 1.22) * (.8 if m == "Warré" else 1)
+    if r == "R05": force *= .45
+    poids = random.uniform(31, 37)
+    for k, (j, t, p) in enumerate(meteo):
+        beau = max(0, min(1.25, (t - 9) / 11)) * (1 if p < 1 else .55 if p < 5 else .12)
+        poids += force * bon[s] * saison(k) * beau - .16 + random.gauss(0, .09)
+        if r == "R17" and k == 46: poids -= 2.7; force *= .55
+        if k in (r1, r2):
+            kg = round(max(0, (poids - 39.5) * random.uniform(.68, .8)), 1)
+            if kg >= 2: recoltes.append([r, j, kg, "printemps" if k == r1 else "tilleul" if s != "Consdorf" else "forêt"]); poids -= kg * 1.04
+        if k > 140: poids += .11
+        coeur = 34.8 + random.gauss(0, .18) - (1.4 if r == "R05" and k > 100 else 0)
+        hum = round(58 + p * 1.1 - humeur * 0 + random.gauss(0, 3))
+        pile = r == "R09" and 93 <= k <= 98
+        pesees.append([r, j, None if pile else round(poids, 1), None if pile else round(coeur, 1), None if pile or random.random() < .01 else hum])
+pesees.sort(key=lambda l: (l[1], l[0]))
+ecrire("pesees.csv", "ruche;jour;poids;coeur;humidite", pesees)
+recoltes.sort(key=lambda l: (l[1], l[0]))
+ecrire("recoltes.csv", "ruche;jour;kilos;miel", recoltes)
+produits = [["MP2","Miel de printemps 250 g","miel",6.5,2.6],["MP5","Miel de printemps 500 g","miel",11,4.4],["MT5","Miel de tilleul 500 g","miel",12.5,4.6],["MF5","Miel de forêt 500 g","miel",13.5,4.9],["HYD","Hydromel 75 cl","boisson",16,7.2],["BOU","Bougie en cire","maison",9,3.1],["SAV","Savon au miel","maison",6,2.1],["PAI","Pain d'épices","épicerie",7.5,3.4],["COF","Coffret découverte","cadeau",29,13.5],["VIS","Visite du rucher","visite",15,4]]
+ecrire("produits.csv", "code;produit;famille;prix;cout", produits)
+prenoms = ["Weydert","Lopes","Majerus","Kieffer","Santos","Hilbert","Nilles","Fautsch","Pires","Olinger","Brandt","Steffen","Goncalves","Wolter","Reuter","Bausch","Correia","Faber","Mangen","Schaack","Ries","Teixeira","Zimmer","Kayser","Pauly","Marx","Feltes","Moreira"]
+communes = ["Echternach","Berdorf","Beaufort","Consdorf","Mersch","Luxembourg","Diekirch","Trèves"]
+clients = [[f"C{i+1:02d}", n, communes[(i * 5 + i // 8) % 8], date(2022 + i % 5, 1 + (i * 5) % 12, 1 + (i * 13) % 28)] for i, n in enumerate(prenoms)]
+ecrire("clients.csv", "client;nom;commune;depuis", clients)
+cmd = []; poids_p = [9, 14, 12, 8, 5, 6, 7, 6, 4, 3]
+for j in [date(2026, 3, 1) + timedelta(d) for d in range(275)]:
+    n = 0
+    mois = {3: .7, 4: .9, 5: 1.1, 6: 1.3, 7: 1.5, 8: 1.4, 9: 1.2, 10: 1.1, 11: 1.9}[j.month]
+    for canal, chance in (("marché", 3.0 if j.weekday() == 5 else 0), ("boutique", 0 if j.weekday() in (0, 6) else .9), ("site", .55)):
+        x = chance * mois; q = int(x) + (random.random() < x - int(x))
+        for _ in range(q):
+            c = random.choices(produits, poids_p)[0][0]
+            while canal == "site" and c == "VIS" and j.month in (3, 11): c = random.choices(produits, poids_p)[0][0]
+            cl = random.choice(clients[:26])[0] if canal == "site" or (canal == "boutique" and random.random() < .5) else None
+            cmd.append([j, canal, cl, c, random.choices([1, 2, 3, 4, 6, 12], [40, 28, 12, 8, 8, 2 if canal != "marché" else 0])[0]])
+ecrire("commandes.csv", "numero;jour;canal;client;code;quantite", [[1001 + i] + l for i, l in enumerate(cmd)])
+visites = []
+for j, base in ((date(2026, 4, 20), 1.2), (date(2026, 6, 22), 3), (date(2026, 8, 24), 7)):
+    for r, n, s, d, m in ruches:
+        v = max(0, round(random.gauss(base, base * .35) * (2.6 if r == "R05" else 1.25 if s == "Beaufort" else 1)))
+        visites.append([r, j, v, "non" if random.random() < .12 else "oui"])
+ecrire("visites.csv", "ruche;jour;varroas;reine_vue", visites)
+%fichier marche.csv
+jour;produit;quantite;prix;paiement
+04/07/2026;Miel de tilleul;3;12,50;carte
+04/07/2026;miel de tilleul;1;12,50;espèces
+04/07/2026;Savon;2;6,00;espèces
+04/07/2026;Hydromel;1;16,00 €;carte
+04/07/2026;Bougie;1;9,00;CARTE
+04/07/2026;Miel de printemps;2;11,00;carte
+04/07/2026;Miel de printemps;2;11,00;carte
+04/07/2026;Pain d'épices;4;7,50;especes
+11/07/2026;Miel de tilleul ;2;12,50;carte
+11/07/2026;Miel tilleul;1;12,50;Carte
+11/07/2026;SAVON;3;6;espèces
+11/07/2026;Hydromel;;16,00;carte
+11/07/2026;Bougie;2;9,00;
+11/07/2026;Miel de printemps;120;11,00;carte
+11/07/2026;Pain d'épice;1;7,50;espèces
+2026-07-18;Miel de tilleul;4;12,50;carte
+2026-07-18;Savon;1;6,00;espèces
+2026-07-18;savon au miel;2;6,00;carte
+2026-07-18;Hydromel;2;16,00;carte
+2026-07-18;Miel de printemps;1;offert;
+2026-07-18;Miel de printemps;3;11,00;carte
+2026-07-18;Bougie;un;9,00;espèces
+2026-07-18;Pain d'épices;2;7,50;espèces
+25/07/2026;Miel de tilleul;5;12,50;carte
+25/07/2026;Miel de tilleul;5;12,50;carte
+25/07/2026;Miel de printemps;2;11,00;chèque
+25/07/2026;Hydromel;1;1600;carte
+25/07/2026;Savon;6;6,00;carte
+25/07/2026;Bougie;1;;espèces
+25/07/2026;Pain d'épices;3;7,50;carte
+TOTAL;;183;;
+01/08/2026;Miel de tilleul;2;12,50;carte
+01/08/2026;Miel de printemps;-1;11,00;carte
+01/08/2026;Hydromel;1;16,00;carte
+1 août 2026;Savon;2;6,00;espèces
+01/08/2026;Bougie;3;9,00;carte
+01/08/2026;Pain d'épices;2;7,50;espèces
+%prepare
+random.seed(14)
+with open("brut.csv", "w", encoding="utf-8") as f:
+    f.write("heure;poids\\n")
+    for h in range(96):
+        q = 66 + h * .035 + .45 * math.cos((h % 24 - 3) / 24 * 2 * math.pi) + random.gauss(0, .06)
+        if h in (35, 36): q += 11.8
+        if h in (20, 61): q = 0.0
+        if h == 74: q = 999.9
+        f.write(f"2026-07-{13 + h // 24} {h % 24:02d}:00;{q:.1f}\\n")
+%fin
+# Les six défauts | 4
+
+Le stand du samedi a sa propre caisse : une tablette, et Zélie. Cinq samedis de juillet et août dans un seul fichier, \`marche.csv\`. « Vous verrez, dit Apolline à Côme avec un drôle de sourire, c’est très vivant. » Côme demande le total des ventes. pandas répond qu’il ne sait pas additionner « 16,00 € », « offert » et « un ».
+
+## Regarder avant de juger
+
+\`\`\`python
+import pandas as pd
+
+brut = pd.read_csv("marche.csv", sep=";", dtype=str)
+print(brut.shape)
+print(brut.sample(6, random_state=3))
+\`\`\`
+
+\`\`\`resultat
+(37, 5)
+          jour        produit quantite   prix paiement
+4   04/07/2026         Bougie        1   9,00    CARTE
+26  25/07/2026       Hydromel        1   1600    carte
+18  2026-07-18       Hydromel        2  16,00    carte
+22  2026-07-18  Pain d'épices        2   7,50  espèces
+17  2026-07-18  savon au miel        2   6,00    carte
+36  01/08/2026  Pain d'épices        2   7,50  espèces
+\`\`\`
+
+\`dtype=str\` demande de tout lire en texte. C’est le bon geste devant un fichier sale : on voit les cases **exactement** comme elles ont été écrites. pandas ne convertit rien, donc il ne cache rien.
+
+## Les six défauts
+
+Presque tous les défauts d’un fichier entrent dans six familles.
+
+| Défaut | Dans notre fichier | Question |
+| Des **vides** | Une quantité absente | Pourquoi manque-t-elle ? |
+| Des **doublons** | Deux lignes identiques | Deux ventes, ou une erreur ? |
+| Des **types** faux | « 16,00 € », « un » | Quel nombre voulait-on ? |
+| Des **dates** mélangées | 04/07/2026 et 2026-07-18 | Quel est le bon jour ? |
+| Des **mots** variés | Savon, SAVON, savon au miel | Est-ce le même produit ? |
+| Des **extrêmes** | 120 pots d’un coup | Vrai, ou une faute de frappe ? |
+
+= Donnée sale : Donnée qui contient des erreurs d’écriture, des vides ou des doublons. Presque toutes le sont.
+
+Aucun de ces défauts ne se répare sans une **décision**. Un programme peut trouver 120 pots. Seule une personne du métier peut dire s’il s’agit de 12, ou d’un mariage.
+
+## Trouver chaque défaut
+
+\`\`\`python
+print("Cases vides :", brut.isna().sum().to_dict())
+print("Lignes en double :", brut.duplicated().sum())
+print("Produits :", brut["produit"].nunique())
+print(sorted(brut["produit"].dropna().unique()))
+print(brut[brut["produit"].isna()])
+\`\`\`
+
+\`\`\`resultat
+Cases vides : {'jour': 0, 'produit': 1, 'quantite': 1, 'prix': 2, 'paiement': 3}
+Lignes en double : 2
+Produits : 12
+['Bougie', 'Hydromel', 'Miel de printemps', 'Miel de tilleul', 'Miel de tilleul ', 'Miel tilleul', "Pain d'épice", "Pain d'épices", 'SAVON', 'Savon', 'miel de tilleul', 'savon au miel']
+     jour produit quantite prix paiement
+30  TOTAL     NaN      183  NaN      NaN
+\`\`\`
+
+Douze noms pour six produits. Et une ligne sans produit, avec le mot « TOTAL » à la place de la date. Quelqu’un a ajouté un total au milieu du fichier. Si on la laisse, presque tout est compté deux fois.
+
+\`\`\`python
+nombres = pd.to_numeric(brut["quantite"], errors="coerce")
+print(brut[nombres.isna() & brut["quantite"].notna()])
+prix = pd.to_numeric(brut["prix"].str.replace(",", "."), errors="coerce")
+print(brut[prix.isna() & brut["prix"].notna()])
+\`\`\`
+
+\`\`\`resultat
+          jour produit quantite  prix paiement
+21  2026-07-18  Bougie       un  9,00  espèces
+          jour            produit quantite     prix paiement
+3   04/07/2026           Hydromel        1  16,00 €    carte
+19  2026-07-18  Miel de printemps        1   offert      NaN
+\`\`\`
+
+Cette petite recette est précieuse : « montre-moi les cases **remplies** qui ne se laissent pas convertir ». Ce sont exactement celles qu’il faut lire.
+
+## La règle d’or
+
+!retenir On ne touche **jamais** au fichier d’origine. On écrit un programme qui part de lui et fabrique un fichier propre. Si l’on s’est trompé, on corrige le programme et l’on relance.
+
+%flux Le chemin d’une donnée : Fichier brut, intact > Programme de nettoyage > Fichier propre > Analyse
+
+Corriger à la main dans un tableur va plus vite la première fois. La deuxième fois, il faut tout refaire. Et personne ne saura jamais ce qui a été changé.
+
+## Combien de temps y passer ?
+
+Beaucoup d’analystes racontent que le nettoyage prend plus de temps que l’analyse. C’est normal, et ce n’est pas du temps perdu : c’est là que l’on apprend à connaître ses données. Mais on ne nettoie pas tout. On nettoie **ce dont la question a besoin**. Si Apolline demande les quantités, l’orthographe de « espèces » peut attendre.
+
+? Un fichier contient une ligne « Total » en bas. Pourquoi est-ce dangereux ?
++ Elle sera additionnée avec les autres, et le résultat sera doublé
+~ pandas ne peut pas lire le fichier
+~ Elle ralentit les calculs
+> Une ligne de total est déjà une somme. Dans un fichier de données, chaque ligne doit représenter la même chose.
+
+?! Sur \`brut\`, trouvez combien de façons d’écrire existent dans la colonne \`paiement\`, et combien de cases sont vides. Puis affichez la ligne du total.
+> \`value_counts\` avec \`dropna=False\` montre les vides en même temps que le reste.
+> \`\`\`python
+> print(brut["paiement"].value_counts(dropna=False))
+> print(brut[brut["jour"] == "TOTAL"].to_string())
+> \`\`\`
+> \`\`\`resultat
+> paiement
+> carte      20
+> espèces    10
+> NaN         3
+> CARTE       1
+> especes     1
+> Carte       1
+> chèque      1
+> Name: count, dtype: int64
+>      jour produit quantite prix paiement
+> 30  TOTAL     NaN      183  NaN      NaN
+> \`\`\`
+
+!scene « C’est vivant, en effet », dit Côme. Zélie passe la tête par la porte : « Vous parlez de ma caisse ? Le "un", c’est parce que la touche 1 collait. Du miel. »
+
+!retenir Six familles de défauts : vides, doublons, types, dates, mots, extrêmes. On lit tout en texte pour bien voir, on ne modifie jamais l’original, et l’on nettoie ce dont la question a besoin.
+
+# Pourquoi une case est vide | 4
+
+Six pesées manquent dans le fichier de Néfertiti. Un prix manque dans la caisse de Zélie. 248 commandes n’ont pas de client. Trois vides, qui se ressemblent comme trois gouttes d’eau. Pourtant, l’un vient d’une pile, l’autre d’un oubli, et le troisième n’est pas un problème du tout.
+
+## Compter les vides
+
+\`\`\`python
+import pandas as pd
+
+pesees = pd.read_csv("pesees.csv", sep=";", parse_dates=["jour"])
+print(pesees.isna().sum())
+print((pesees.isna().mean() * 100).round(2))
+\`\`\`
+
+\`\`\`resultat
+ruche        0
+jour         0
+poids        6
+coeur        6
+humidite    55
+dtype: int64
+ruche       0.00
+jour        0.00
+poids       0.14
+coeur       0.14
+humidite    1.25
+dtype: float64
+\`\`\`
+
+La première ligne compte, la seconde donne la part en pourcentage. Moins de 2 % d’humidités absentes : c’est peu. Mais il faut encore demander **où** elles se trouvent.
+
+\`\`\`python
+vides = pesees[pesees["poids"].isna()]
+print(vides.groupby("ruche")["jour"].agg(["min", "max", "count"]))
+par_ruche = pesees["humidite"].isna().groupby(pesees["ruche"]).sum()
+print("Humidité, vides par ruche : de", par_ruche.min(), "à", par_ruche.max())
+\`\`\`
+
+\`\`\`resultat
+             min        max  count
+ruche
+R09   2026-07-03 2026-07-08      6
+Humidité, vides par ruche : de 0 à 7
+\`\`\`
+
+Les six poids absents sont tous dans la même ruche, six jours de suite : une panne de pile. En dehors de cette panne, les vides d’humidité sont éparpillés un peu partout. Même symptôme, deux histoires.
+
+## Trois raisons d’être vide
+
+| Raison | Exemple | Danger |
+| **Par hasard** | Le réseau a sauté une fois | Faible |
+| **À cause d’une autre information** | La balance de Beaufort est vieille | Moyen, on peut en tenir compte |
+| **À cause de la valeur elle-même** | Les malades ne répondent pas au questionnaire sur la santé | Fort, le reste est trompeur |
+
+= Vide informatif : Case vide dont l’absence même apprend quelque chose, par exemple un revenu que l’on refuse de donner.
+
+La troisième raison est la plus sournoise. Si l’on demande aux clients leur note de satisfaction et que seuls les contents répondent, la moyenne est magnifique, et fausse. Aucun calcul ne peut le deviner. Il faut y penser.
+
+!exemple [Le capteur qui gèle] Un thermomètre s’arrête quand il fait trop froid. Le fichier contient des trous en hiver, et la température « moyenne » de l’année est trop haute. Les trous ne sont pas arrivés au hasard : ils sont arrivés **parce que** la valeur était basse.
+
+## Un vide peut se déguiser
+
+Tous les vides ne s’appellent pas NaN.
+
+| Déguisement | Ce qu’il voulait dire |
+| \`0\` | Pas mesuré |
+| \`-1\`, \`999\`, \`9999\` | Inconnu, dans les vieux systèmes |
+| \`"n/a"\`, \`"-"\`, \`"?"\` | Pas de réponse |
+| \`"  "\` | Un espace tapé par erreur |
+| \`01/01/1900\` | Date inconnue |
+
+\`\`\`python
+brut = pd.read_csv("brut.csv", sep=";", parse_dates=["heure"])
+print(brut["poids"].describe().round(1))
+print(brut[(brut["poids"] == 0) | (brut["poids"] > 500)])
+\`\`\`
+
+\`\`\`resultat
+count     96.0
+mean      76.2
+std       95.8
+min        0.0
+25%       66.9
+50%       67.7
+75%       68.6
+max      999.9
+Name: poids, dtype: float64
+                 heure  poids
+20 2026-07-13 20:00:00    0.0
+61 2026-07-15 13:00:00    0.0
+74 2026-07-16 02:00:00  999.9
+\`\`\`
+
+Voici la balance d’Aliénor, heure par heure, pendant quatre jours de juillet. Une ruche ne pèse ni 0 ni 999,9 kilos. Ce sont des vides déguisés, et la moyenne en souffre : 76,2 kilos, alors que la moitié des valeurs sont sous 67,7.
+
+\`\`\`python
+import numpy as np
+
+propre = brut["poids"].replace([0, 999.9], np.nan)
+print(round(brut["poids"].mean(), 1), "puis", round(propre.mean(), 1))
+\`\`\`
+
+\`\`\`resultat
+76.2 puis 67.9
+\`\`\`
+
+On remplace les faux nombres par de vrais vides. **C’est déjà nettoyer.** Pour les attraper dès la lecture : \`na_values=[999.9]\`.
+
+!attention Avant de décréter que 0 veut dire « pas mesuré », vérifiez. Zéro vente un lundi est une information. Zéro kilo pour une ruche est une panne.
+
+? Une enquête demande le salaire. 30 % des personnes n’ont pas répondu, surtout celles qui gagnent beaucoup. Que dire du salaire moyen calculé ?
++ Il est probablement trop bas
+~ Il est exact, car 70 % ont répondu
+~ Il suffit de le multiplier par 1,3
+> Les absents ne sont pas là par hasard : ce sont surtout des salaires élevés. Le calcul ne voit que les autres.
+
+?! Dans \`commandes.csv\`, montrez que l’absence de client dépend du canal. Donnez la part de commandes sans client pour chaque canal, en pourcentage. Que concluez-vous ?
+> On fait un masque des vides, on le regroupe par canal, et la moyenne d’un masque est une part.
+> \`\`\`python
+> c = pd.read_csv("commandes.csv", sep=";")
+> print((c["client"].isna().groupby(c["canal"]).mean() * 100).round(1))
+> \`\`\`
+> \`\`\`resultat
+> canal
+> boutique     49.0
+> marché      100.0
+> site          0.0
+> Name: client, dtype: float64
+> \`\`\`
+> Au marché, le client est toujours inconnu, et sur le site jamais. Ce vide n’est pas une erreur : c’est la façon de vendre qui l’explique. Il ne faut surtout pas « remplir » ces cases.
+
+!scene Apolline change la pile de Néfertiti. Côme change la touche 1 de la tablette. Mme Bourdon, elle, ne change rien : « Les clients du marché n’ont pas de nom, et ils paient très bien. »
+
+!retenir On compte les vides, on regarde où ils sont, et l’on cherche **pourquoi**. Un vide peut arriver par hasard ou à cause de la valeur elle-même. Méfiez-vous des vides déguisés en 0, en -1 ou en 999.
+
+# Que faire d’une case vide | 4
+
+« On n’a qu’à mettre la moyenne », propose Côme. C’est ce que tout le monde propose. Apolline lui demande : « Si tu ne sais pas l’âge d’un client, tu écris 43 ans ? » Il réfléchit. « Et si vingt clients sur cinquante n’ont pas d’âge, ils ont tous 43 ans ? » Il réfléchit encore.
+
+## Les cinq réponses possibles
+
+| Réponse | Quand | Outil |
+| Laisser vide | Les calculs savent l’ignorer | Rien |
+| Retirer la ligne | Peu de lignes, vide au hasard | \`dropna\` |
+| Remplir par une règle | La règle a un sens | \`fillna\` |
+| Prolonger ou relier | Une série dans le temps | \`ffill\`, \`interpolate\` |
+| Retourner à la source | Toujours, si c’est possible | Le téléphone |
+
+La dernière réponse est la meilleure et la plus oubliée. Zélie sait très bien combien coûte une bougie.
+
+## Laisser vide
+
+\`\`\`python
+import pandas as pd
+
+s = pd.Series([46.8, None, 47.0])
+print(s.sum(), s.mean(), s.count())
+\`\`\`
+
+\`\`\`resultat
+93.8 46.9 2
+\`\`\`
+
+pandas ignore les vides dans ses calculs. La moyenne porte sur deux valeurs, pas trois. C’est souvent le meilleur choix, à condition de **dire** combien de valeurs ont servi.
+
+## Retirer
+
+\`\`\`python
+pesees = pd.read_csv("pesees.csv", sep=";", parse_dates=["jour"])
+print(len(pesees), len(pesees.dropna()), len(pesees.dropna(subset=["poids"])))
+\`\`\`
+
+\`\`\`resultat
+4392 4337 4386
+\`\`\`
+
+\`dropna()\` tout court enlève une ligne dès qu’**une** case est vide. On perd 55 lignes à cause de l’humidité, dont personne ne parlait. Avec \`subset\`, on ne regarde que la colonne utile : six lignes en moins.
+
+!attention \`dropna()\` sans \`subset\` est un grand classique des rapports faux. Dans un fichier à cinquante colonnes, il peut effacer presque tout le monde.
+
+## Remplir
+
+\`\`\`python
+c = pd.read_csv("commandes.csv", sep=";")
+c["client"] = c["client"].fillna("anonyme")
+print(c["client"].value_counts().head(2))
+\`\`\`
+
+\`\`\`resultat
+client
+anonyme    248
+C21         15
+Name: count, dtype: int64
+\`\`\`
+
+Ici, on ne devine rien : « anonyme » dit la vérité. Pour un nombre, c’est plus délicat. Voyons ce que fait vraiment la moyenne.
+
+\`\`\`python
+ages = pd.Series([22, 25, 31, 58, 64, None, None, None])
+rempli = ages.fillna(ages.mean())
+print("Moyenne :", ages.mean(), "puis", rempli.mean())
+print("Écart type :", round(ages.std(), 1), "puis", round(rempli.std(), 1))
+print("Médiane :", ages.median(), "puis", rempli.median())
+\`\`\`
+
+\`\`\`resultat
+Moyenne : 40.0 puis 40.0
+Écart type : 19.6 puis 14.8
+Médiane : 31.0 puis 40.0
+\`\`\`
+
+La moyenne ne change pas, mais les écarts rétrécissent : on a créé trois personnes parfaitement ordinaires. Tout paraît plus régulier que dans la réalité. Une analyse qui cherche des différences en trouvera moins.
+
+= Imputation : Remplacement d’une case vide par une valeur calculée ou choisie.
+
+Quand on remplit, la bonne valeur est souvent celle du **groupe**. Le prix d’une bougie manque ? On prend le prix des bougies, pas le prix moyen de tout le stand.
+
+\`\`\`python
+prix = pd.DataFrame({"produit": ["bougie", "bougie", "miel", "miel"],
+                     "prix": [9.0, None, 12.5, 12.5]})
+prix["prix"] = prix["prix"].fillna(
+    prix.groupby("produit")["prix"].transform("median"))
+print(prix)
+\`\`\`
+
+\`\`\`resultat
+  produit  prix
+0  bougie   9.0
+1  bougie   9.0
+2    miel  12.5
+3    miel  12.5
+\`\`\`
+
+## Dans le temps
+
+\`\`\`python
+nef = pesees[pesees["ruche"] == "R09"].set_index("jour")["poids"]
+t = pd.DataFrame({"mesure": nef, "ffill": nef.ffill(), "droite": nef.interpolate()})
+print(t.loc["2026-07-02":"2026-07-05"].round(1))
+\`\`\`
+
+\`\`\`resultat
+            mesure  ffill  droite
+jour
+2026-07-02    40.0   40.0    40.0
+2026-07-03     NaN   40.0    40.2
+2026-07-04     NaN   40.0    40.4
+2026-07-05     NaN   40.0    40.6
+\`\`\`
+
+\`ffill\` répète la dernière valeur connue : bien pour un prix, un stock, un tarif. \`interpolate\` trace une droite : bien pour un poids ou une température. Aucune des deux n’invente un événement : si Néfertiti avait essaimé ce jour-là, nous ne le saurions pas.
+
+## Laisser une trace
+
+\`\`\`python
+pesees["poids_estime"] = pesees["poids"].isna()
+pesees["poids"] = pesees.sort_values("jour").groupby("ruche")["poids"].transform(
+    lambda s: s.interpolate())
+print(pesees["poids"].isna().sum(), "vide,", pesees["poids_estime"].sum(), "estimés")
+\`\`\`
+
+\`\`\`resultat
+0 vide, 6 estimés
+\`\`\`
+
+La colonne \`poids_estime\` garde la mémoire : ces six poids sont calculés, pas mesurés. Une analyse sérieuse peut alors refaire ses comptes sans eux et vérifier que la conclusion ne change pas.
+
+%flux Devant un vide : Puis-je demander la vraie valeur ? > Le calcul peut-il s’en passer ? > Une règle du métier existe-t-elle ? > Je remplis **et** je le note
+
+? Une colonne « remise » est vide pour 80 % des ventes. Quelle est la première chose à faire ?
++ Demander si « vide » veut dire « pas de remise »
+~ Remplir avec la remise moyenne
+~ Supprimer 80 % des lignes
+> Si vide veut dire zéro, \`fillna(0)\` est exact. Si vide veut dire « on ne sait pas », zéro serait un mensonge. Seul celui qui a rempli le fichier le sait.
+
+?! Avec \`t = pd.DataFrame({"site": ["A", "A", "B", "B", "B"], "kilos": [10, None, 30, 34, None]})\`, remplissez les vides par la médiane du site, gardez une colonne qui signale les valeurs estimées, et affichez le résultat.
+> On note d’abord, on remplit ensuite. Dans l’autre ordre, on ne saurait plus où étaient les vides.
+> \`\`\`python
+> t = pd.DataFrame({"site": ["A", "A", "B", "B", "B"],
+>                   "kilos": [10, None, 30, 34, None]})
+> t["estime"] = t["kilos"].isna()
+> t["kilos"] = t["kilos"].fillna(t.groupby("site")["kilos"].transform("median"))
+> print(t)
+> \`\`\`
+> \`\`\`resultat
+>   site  kilos  estime
+> 0    A   10.0   False
+> 1    A   10.0    True
+> 2    B   30.0   False
+> 3    B   34.0   False
+> 4    B   32.0    True
+> \`\`\`
+
+!scene « Et l’âge de Mme Bourdon ? » demande Zélie en remplissant le fichier du personnel. Il y a un silence. « Laissez vide », dit Mme Bourdon. C’est, dans ce cas précis, la meilleure méthode.
+
+!retenir D’abord demander la vraie valeur. Sinon : laisser vide, retirer avec \`subset\`, remplir par groupe, ou relier dans le temps. Une moyenne partout efface les différences. On garde toujours une colonne qui dit ce qui est estimé.
+
+# Les doublons | 4
+
+« Miel de printemps, deux pots, carte. » « Miel de printemps, deux pots, carte. » Deux lignes identiques dans la caisse de Zélie. Est-ce la même vente, tapée deux fois ? Ou deux clients qui ont acheté la même chose, l’un derrière l’autre ? L’ordinateur ne peut pas le savoir. Et malheureusement, Zélie non plus.
+
+## Trouver les jumeaux parfaits
+
+\`\`\`python
+import pandas as pd
+
+brut = pd.read_csv("marche.csv", sep=";", dtype=str)
+print(brut.duplicated().sum(), "lignes en trop")
+print(brut[brut.duplicated(keep=False)])
+\`\`\`
+
+\`\`\`resultat
+2 lignes en trop
+          jour            produit quantite   prix paiement
+5   04/07/2026  Miel de printemps        2  11,00    carte
+6   04/07/2026  Miel de printemps        2  11,00    carte
+23  25/07/2026    Miel de tilleul        5  12,50    carte
+24  25/07/2026    Miel de tilleul        5  12,50    carte
+\`\`\`
+
+\`duplicated()\` marque les lignes déjà vues plus haut. \`keep=False\` marque tous les exemplaires, ce qui permet de les comparer.
+
+| \`keep\` | Il marque comme doublon |
+| \`"first"\` (par défaut) | Tous, sauf le premier |
+| \`"last"\` | Tous, sauf le dernier |
+| \`False\` | Tous |
+
+## Que veut dire « le même » ?
+
+= Clé métier : Colonne, ou groupe de colonnes, qui désigne une chose de façon unique, comme un numéro de facture.
+
+Dans \`commandes.csv\`, chaque vente a un numéro. La question a donc une réponse sûre : deux fois le même numéro, c’est un doublon.
+
+\`\`\`python
+commandes = pd.read_csv("commandes.csv", sep=";")
+print("Numéros répétés :", commandes.duplicated("numero").sum())
+print("Lignes semblables sans le numéro :",
+      commandes.duplicated(["jour", "canal", "client", "code", "quantite"]).sum())
+\`\`\`
+
+\`\`\`resultat
+Numéros répétés : 0
+Lignes semblables sans le numéro : 9
+\`\`\`
+
+Neuf ventes ont une jumelle si l’on ne regarde pas le numéro. Sans lui, on les aurait supprimées à tort. La caisse de Zélie, elle, n’a pas de numéro. C’est là le vrai défaut du fichier, et la vraie correction : que la tablette numérote les ventes.
+
+!retenir Un doublon se définit par une **clé**, pas par une ressemblance. Pas de clé ? Demandez-en une.
+
+## Décider
+
+Pour la caisse, Apolline choisit une règle et l’écrit : « Le 4 juillet, les deux lignes se suivent et la caisse a eu un problème : c’est une seule vente. Le 25 juillet, deux clients sont venus ensemble : ce sont deux ventes. »
+
+\`\`\`python
+propre = brut.drop(index=6)
+print(len(brut), "puis", len(propre))
+\`\`\`
+
+\`\`\`resultat
+37 puis 36
+\`\`\`
+
+On retire **la** ligne concernée, avec son étiquette, et l’on écrit pourquoi dans un commentaire. \`drop_duplicates()\` aurait aussi supprimé la vraie vente du 25 juillet.
+
+## Retirer les doublons d’une table
+
+Pour des fiches, la règle est souvent « garder la plus récente ».
+
+\`\`\`python
+fiches = pd.DataFrame({
+    "client": ["C03", "C07", "C03"],
+    "commune": ["Mersch", "Trèves", "Diekirch"],
+    "mis_a_jour": pd.to_datetime(["2024-05-02", "2025-01-10", "2026-03-15"]),
+})
+print(fiches.sort_values("mis_a_jour").drop_duplicates("client", keep="last"))
+\`\`\`
+
+\`\`\`resultat
+  client   commune mis_a_jour
+1    C07    Trèves 2025-01-10
+2    C03  Diekirch 2026-03-15
+\`\`\`
+
+Le client C03 a déménagé. On trie par date, puis on garde la dernière fiche de chacun. **Le tri est indispensable** : sans lui, « la dernière » voudrait dire « celle du bas », et ce serait un hasard.
+
+## Les faux jumeaux
+
+Plus difficile : « Lopes Ana », « LOPES, Ana » et « Ana Lopès ». Pour l’ordinateur, trois personnes. On fabrique alors une **clé de comparaison**, débarrassée de ce qui ne compte pas.
+
+\`\`\`python
+def cle(nom):
+    """Sans accents, sans signes, en minuscules, mots dans l'ordre."""
+    s = nom.str.normalize("NFD").str.replace(r"[^\\w\\s]|[\\u0300-\\u036f]", "", regex=True)
+    return s.str.lower().str.split().map(lambda m: " ".join(sorted(m)))
+
+noms = pd.Series(["Lopes Ana", "LOPES, Ana", "Ana Lopès", "Anna Lopez"])
+print(cle(noms).tolist())
+print(cle(noms).duplicated(keep=False).tolist())
+\`\`\`
+
+\`\`\`resultat
+['ana lopes', 'ana lopes', 'ana lopes', 'anna lopez']
+[True, True, True, False]
+\`\`\`
+
+Trois jumeaux retrouvés. Et « Anna Lopez » ? Peut-être la même personne, peut-être sa cousine. Le programme propose, un humain décide. On ne fusionne **jamais** deux personnes sur une simple ressemblance : la facture de l’une arriverait chez l’autre.
+
+? Deux lignes de caisse sont identiques, sans numéro de vente. Que faites-vous ?
++ Vous demandez à la personne de la caisse, et vous écrivez la règle choisie
+~ Vous supprimez toujours la seconde
+~ Vous gardez toujours les deux
+> Les deux réponses automatiques peuvent être fausses. La règle se décide avec quelqu’un qui connaît le terrain, et elle s’écrit.
+
+?! Un fichier de contacts contient \`courriel\` et \`inscrit\` : \`"Ana@Ex.lu "\` le 2025-03-01, \`"ana@ex.lu"\` le 2024-01-15, \`"luc@ex.lu"\` le 2025-06-30. Gardez une ligne par adresse, avec la date d’inscription la plus **ancienne**.
+> On nettoie la clé d’abord, on trie du plus ancien au plus récent, et l’on garde la première.
+> \`\`\`python
+> f = pd.DataFrame({"courriel": ["Ana@Ex.lu ", "ana@ex.lu", "luc@ex.lu"],
+>                   "inscrit": pd.to_datetime(["2025-03-01", "2024-01-15", "2025-06-30"])})
+> f["courriel"] = f["courriel"].str.strip().str.lower()
+> print(f.sort_values("inscrit").drop_duplicates("courriel", keep="first"))
+> \`\`\`
+> \`\`\`resultat
+>     courriel    inscrit
+> 1  ana@ex.lu 2024-01-15
+> 2  luc@ex.lu 2025-06-30
+> \`\`\`
+
+!scene La tablette numérote maintenant les ventes. Zélie est fière du numéro 1. Elle l’a vendu à elle-même : un savon. Pour enlever le miel de la touche.
+
+!retenir Un doublon se reconnaît à une clé, pas à une ressemblance. On regarde avec \`keep=False\`, on décide avec le métier, on retire avec une règle écrite. Avant \`drop_duplicates(keep="last")\`, on trie.
+
+# Des nombres qui n’en sont pas | 4
+
+« 16,00 € », « 6 », « 1600 », « offert », « un ». Cinq façons d’écrire dans une colonne qui s’appelle « prix » ou « quantité ». Mme Bourdon lit la liste à voix haute, lentement, comme un poème triste. « Mon métier, dit-elle, c’est surtout de la traduction. »
+
+## Convertir en gardant l’œil ouvert
+
+\`\`\`python
+import pandas as pd
+
+brut = pd.read_csv("marche.csv", sep=";", dtype=str)
+brut = brut[brut["jour"] != "TOTAL"].drop(index=6)
+
+texte = (brut["prix"].str.replace("€", "").str.replace(",", ".").str.strip())
+brut["prix_net"] = pd.to_numeric(texte, errors="coerce")
+print(brut["prix_net"].isna().sum(), "prix illisibles ou absents")
+print(brut.loc[brut["prix_net"].isna(), ["jour", "produit", "prix"]])
+\`\`\`
+
+\`\`\`resultat
+2 prix illisibles ou absents
+          jour            produit    prix
+19  2026-07-18  Miel de printemps  offert
+28  25/07/2026             Bougie     NaN
+\`\`\`
+
+\`pd.to_numeric\` convertit toute la colonne. Son réglage \`errors\` décide du sort des cailloux.
+
+| \`errors\` | Devant « offert » |
+| \`"raise"\` (par défaut) | Il s’arrête et montre la valeur |
+| \`"coerce"\` | Il écrit une case vide |
+
+\`"coerce"\` est pratique et dangereux : l’information « offert » disparaît. On compte donc toujours ce qui est devenu vide, **et l’on lit les lignes**. Un pot offert vaut zéro euro. Une bougie sans prix vaut 9 euros. Ce ne sont pas les mêmes vides.
+
+## Réparer une par une, avec une règle
+
+\`\`\`python
+brut.loc[brut["prix"] == "offert", "prix_net"] = 0
+TARIF = {"bougie": 9.0}
+sans_prix = brut["prix_net"].isna()
+brut.loc[sans_prix, "prix_net"] = brut.loc[sans_prix, "produit"].str.lower().map(TARIF)
+print(brut["prix_net"].isna().sum())
+print(brut["prix_net"].describe().round(2))
+\`\`\`
+
+\`\`\`resultat
+0
+count      35.00
+mean       55.36
+std       268.80
+min         0.00
+25%         7.50
+50%        11.00
+75%        12.50
+max      1600.00
+Name: prix_net, dtype: float64
+\`\`\`
+
+Plus de vide. Mais le maximum est 1600 euros. Zélie a oublié la virgule. Un nombre peut être bien écrit et complètement faux.
+
+\`\`\`python
+trop = brut["prix_net"] > 100
+print(brut.loc[trop, ["jour", "produit", "prix"]])
+brut.loc[trop, "prix_net"] = brut.loc[trop, "prix_net"] / 100
+print(brut.loc[brut["produit"].str.contains("Hydromel"), "prix_net"].unique())
+\`\`\`
+
+\`\`\`resultat
+          jour   produit  prix
+26  25/07/2026  Hydromel  1600
+[16.]
+\`\`\`
+
+## Vérifier contre une référence
+
+La meilleure vérification compare avec une **liste de confiance**. Ici, les prix officiels du catalogue.
+
+\`\`\`python
+officiel = {"hydromel": 16.0, "bougie": 9.0}
+h = brut[brut["produit"].str.lower().isin(officiel)]
+assert (h["prix_net"] == h["produit"].str.lower().map(officiel)).all()
+print("Prix conformes au catalogue")
+\`\`\`
+
+\`\`\`resultat
+Prix conformes au catalogue
+\`\`\`
+
+= Donnée de référence : Liste de confiance, tenue à jour, qui sert à contrôler les autres : catalogue, liste des communes, codes officiels.
+
+## Les quantités
+
+\`\`\`python
+brut["n"] = pd.to_numeric(brut["quantite"], errors="coerce")
+print(brut.loc[brut["n"].isna() | (brut["n"] < 1) | (brut["n"] > 20),
+               ["jour", "produit", "quantite"]])
+\`\`\`
+
+\`\`\`resultat
+          jour            produit quantite
+11  11/07/2026           Hydromel      NaN
+13  11/07/2026  Miel de printemps      120
+21  2026-07-18             Bougie       un
+32  01/08/2026  Miel de printemps       -1
+\`\`\`
+
+Quatre cas, quatre histoires, et quatre décisions prises avec Zélie :
+
+| Valeur | Explication | Décision |
+| Vide | Une bouteille, elle s’en souvient | 1 |
+| « un » | La touche 1 collait | 1 |
+| 120 | Douze, et un zéro de trop | 12 |
+| -1 | Un pot rendu le samedi suivant | On garde -1 |
+
+\`\`\`python
+brut.loc[[11, 21], "n"] = 1
+brut.loc[13, "n"] = 12
+brut["n"] = brut["n"].astype(int)
+print(brut["n"].sum(), "articles")
+\`\`\`
+
+\`\`\`resultat
+84 articles
+\`\`\`
+
+!attention La quantité -1 est **normale** : c’est un retour. Effacer les valeurs négatives « parce qu’elles sont bizarres » ferait disparaître tous les remboursements. Bizarre ne veut pas dire faux.
+
+## Entiers et vides
+
+Une colonne d’entiers avec un vide devient décimale : 1, 2 et vide s’affichent 1.0, 2.0, NaN. pandas propose un type d’entier qui accepte les vides, avec une majuscule.
+
+\`\`\`python
+print(pd.Series([1, None, 3]).tolist())
+print(pd.Series([1, None, 3], dtype="Int64").tolist())
+\`\`\`
+
+\`\`\`resultat
+[1.0, nan, 3.0]
+[1, <NA>, 3]
+\`\`\`
+
+\`Int64\` avec un grand I évite les numéros de commande écrits « 1001.0 » dans vos fichiers de sortie.
+
+? \`pd.to_numeric(col, errors="coerce")\` a créé 12 vides de plus. Que faites-vous ?
++ Vous affichez les 12 valeurs d’origine pour les lire
+~ Vous les remplissez avec la moyenne
+~ Rien, c’est le but de \`coerce\`
+> Ces douze cases contenaient quelque chose. Tant que vous ne les avez pas lues, vous ne savez pas ce que vous perdez.
+
+?! Convertissez en nombres : \`["1 250,50", "3.200,00", "980", "n.c."]\`. Attention, la deuxième valeur utilise un point pour les milliers. Affichez les nombres et le compte des illisibles.
+> Si une virgule est présente, les points sont des séparateurs de milliers : on les enlève d’abord. Puis la virgule devient un point.
+> \`\`\`python
+> s = pd.Series(["1 250,50", "3.200,00", "980", "n.c."])
+> t = s.str.replace(" ", "").where(~s.str.contains(","),
+>     s.str.replace(r"[ .]", "", regex=True).str.replace(",", "."))
+> n = pd.to_numeric(t, errors="coerce")
+> print(n.tolist())
+> print("Illisibles :", n.isna().sum())
+> \`\`\`
+> \`\`\`resultat
+> [1250.5, 3200.0, 980.0, nan]
+> Illisibles : 1
+> \`\`\`
+
+!scene Mme Bourdon relit la colonne des prix. Plus une seule fausse note. Elle demande à Zélie pourquoi un pot était offert. « Il pleuvait, et la dame était triste. » Mme Bourdon cherche la bonne case dans son plan comptable. Elle finit par écrire : « Publicité ».
+
+!retenir \`to_numeric\` avec \`coerce\` montre les cailloux : on les compte et on les lit. Une valeur bien écrite peut être fausse, on la compare à une référence. Un nombre négatif a parfois une bonne raison d’exister.
+
+# Des dates dans tous les sens | 4
+
+« 04/07/2026 », « 2026-07-18 », « 1 août 2026 ». Zélie a changé trois fois le réglage de sa tablette en un mois. Pour elle, une date est une date. Pour l’ordinateur, le 4 juillet pourrait bien être le 7 avril. Côme a un frisson : au 7 avril, il n’y a pas encore de miel de printemps.
+
+## Voir les formes
+
+Avant de convertir, on regarde combien de **formes** existent. Une astuce : remplacer chaque chiffre par un 9.
+
+\`\`\`python
+import pandas as pd
+
+brut = pd.read_csv("marche.csv", sep=";", dtype=str)
+brut = brut[brut["jour"] != "TOTAL"].drop(index=6)
+formes = brut["jour"].str.replace(r"\\d", "9", regex=True)
+print(formes.value_counts())
+\`\`\`
+
+\`\`\`resultat
+jour
+99/99/9999     26
+9999-99-99      8
+9 août 9999     1
+Name: count, dtype: int64
+\`\`\`
+
+Trois formes. Cette astuce marche pour tout : téléphones, codes postaux, numéros de TVA. Elle montre en une ligne si une colonne est bien rangée.
+
+= Profil de forme : Résumé d’une colonne de textes où chaque chiffre est remplacé par un même signe, pour voir les façons d’écrire.
+
+## Convertir forme par forme
+
+\`\`\`python
+jour = pd.to_datetime(brut["jour"], format="%d/%m/%Y", errors="coerce")
+jour = jour.fillna(pd.to_datetime(brut["jour"], format="%Y-%m-%d", errors="coerce"))
+print(brut.loc[jour.isna(), "jour"].tolist())
+\`\`\`
+
+\`\`\`resultat
+['1 août 2026']
+\`\`\`
+
+On essaie la première forme. Les vides sont complétés avec la deuxième. Il reste une date écrite en toutes lettres. Pour celle-là, un dictionnaire de mois.
+
+\`\`\`python
+MOIS = {"janvier": 1, "février": 2, "mars": 3, "avril": 4, "mai": 5, "juin": 6,
+        "juillet": 7, "août": 8, "septembre": 9, "octobre": 10,
+        "novembre": 11, "décembre": 12}
+
+def en_lettres(texte):
+    j, m, a = texte.split()
+    return pd.Timestamp(int(a), MOIS[m.lower()], int(j))
+
+reste = jour.isna()
+jour[reste] = brut.loc[reste, "jour"].map(en_lettres)
+brut["jour"] = jour
+print(brut["jour"].isna().sum(), "date perdue")
+print(brut["jour"].dt.strftime("%d/%m").value_counts().sort_index())
+\`\`\`
+
+\`\`\`resultat
+0 date perdue
+jour
+01/08    6
+04/07    7
+11/07    7
+18/07    8
+25/07    7
+Name: count, dtype: int64
+\`\`\`
+
+!attention N’écrivez pas \`pd.to_datetime(col)\` tout court devant un mélange. pandas devine la forme à partir de la **première** ligne, puis échoue sur les suivantes, ou inverse le jour et le mois. Une forme annoncée vaut mieux qu’une forme devinée.
+
+## Les questions de bon sens
+
+Une date peut être bien écrite et impossible. On pose toujours ces trois questions.
+
+\`\`\`python
+assert brut["jour"].between("2026-07-01", "2026-08-31").all(), "hors période"
+print(brut["jour"].dt.dayofweek.unique().tolist())
+\`\`\`
+
+\`\`\`resultat
+[5]
+\`\`\`
+
+Toutes les dates sont dans la période, et toutes tombent un samedi (numéro 5). C’est le stand du samedi : si un mardi était apparu, on aurait trouvé une erreur de lecture. **Un contrôle qui vient du métier vaut dix contrôles techniques.**
+
+| Question | Ce qu’elle attrape |
+| Est-ce dans le futur ? | 2062 au lieu de 2026 |
+| Est-ce avant le début de l’activité ? | 1900, la date « inconnue » |
+| La fin vient-elle après le début ? | Deux colonnes inversées |
+| Le jour de la semaine est-il possible ? | Jour et mois inversés |
+| Y a-t-il trop de 1er janvier ? | Une date mise par défaut |
+
+## Le jour et le mois inversés
+
+Comment savoir si 04/07 est le 4 juillet ? On cherche dans la colonne un nombre supérieur à 12.
+
+\`\`\`python
+s = pd.Series(["04/07/2026", "11/07/2026", "25/07/2026"])
+a = s.str.split("/", expand=True).astype(int)
+print("Premier nombre, maximum :", a[0].max())
+print("Deuxième nombre, maximum :", a[1].max())
+\`\`\`
+
+\`\`\`resultat
+Premier nombre, maximum : 25
+Deuxième nombre, maximum : 7
+\`\`\`
+
+Le premier va jusqu’à 25 : ce ne peut pas être un mois. C’est donc jour, puis mois. Si les deux colonnes restent sous 12, rien n’est prouvé : il faut demander.
+
+## Les heures
+
+Deux pièges attendent ceux qui travaillent avec des heures : le passage à l’heure d’été, et les fuseaux. Deux appareils réglés différemment donnent deux histoires pour le même événement. On range les heures en temps universel, et l’on convertit seulement pour afficher.
+
+\`\`\`python
+h = pd.Series(pd.to_datetime(["2026-05-17 08:42"], utc=True))
+print(h.dt.tz_convert("Europe/Luxembourg").dt.strftime("%H:%M").iloc[0])
+\`\`\`
+
+\`\`\`resultat
+10:42
+\`\`\`
+
+= Temps universel : Heure de référence mondiale, notée UTC, qui ne change ni l’été ni l’hiver.
+
+? Une colonne contient \`03/04/2026\`, \`11/02/2026\` et \`07/09/2026\`. Peut-on savoir si le jour est en premier ?
++ Non, aucun nombre ne dépasse 12
+~ Oui, c’est toujours le jour en Europe
+~ Oui, grâce à l’année
+> Tous les nombres peuvent être un jour ou un mois. Il faut chercher d’autres lignes, ou demander d’où vient le fichier.
+
+?! Convertissez \`["17.05.2026", "2026/06/08", "10 août 2026", "?"]\` en dates. Affichez la liste des dates et le nombre d’illisibles.
+> Trois formes, donc trois essais. La fonction en lettres ne reçoit que ce qui ressemble à trois mots.
+> \`\`\`python
+> s = pd.Series(["17.05.2026", "2026/06/08", "10 août 2026", "?"])
+> d = pd.to_datetime(s, format="%d.%m.%Y", errors="coerce")
+> d = d.fillna(pd.to_datetime(s, format="%Y/%m/%d", errors="coerce"))
+> mots = d.isna() & (s.str.count(" ") == 2)
+> d[mots] = s[mots].map(en_lettres)
+> print(d.dt.date.tolist())
+> print("Illisibles :", d.isna().sum())
+> \`\`\`
+> \`\`\`resultat
+> [datetime.date(2026, 5, 17), datetime.date(2026, 6, 8), datetime.date(2026, 8, 10), NaT]
+> Illisibles : 1
+> \`\`\`
+
+!scene Cinq samedis, dans l’ordre. Zélie promet de ne plus toucher au réglage de la tablette. Le samedi suivant, elle est en chinois. « Je voulais voir », dit-elle.
+
+!retenir On regarde les formes en remplaçant les chiffres, on convertit forme par forme avec un \`format\` annoncé, on compte les pertes. Puis on pose des questions de bon sens : la période, le jour de la semaine, l’ordre des dates.
+
+# Une seule façon d’écrire | 4
+
+« Miel de tilleul », « miel de tilleul », « Miel de tilleul » avec un espace à la fin, « Miel tilleul ». Quatre produits pour pandas. Un seul pour les abeilles. Le classement des ventes place le miel de tilleul en troisième position. Apolline fronce les sourcils : il est premier depuis dix ans.
+
+## Du plus simple au plus fin
+
+\`\`\`python
+import pandas as pd
+
+brut = pd.read_csv("marche.csv", sep=";", dtype=str)
+brut = brut[brut["jour"] != "TOTAL"].drop(index=6)
+print(brut["produit"].nunique())
+p = brut["produit"].str.strip().str.lower()
+print(p.nunique())
+print(p.value_counts())
+\`\`\`
+
+\`\`\`resultat
+12
+9
+produit
+miel de tilleul      7
+miel de printemps    6
+savon                5
+hydromel             5
+bougie               5
+pain d'épices        4
+miel tilleul         1
+pain d'épice         1
+savon au miel        1
+Name: count, dtype: int64
+\`\`\`
+
+Deux méthodes, et l’on passe de onze noms à neuf. Commencez toujours par là : \`strip\` et \`lower\` règlent plus de la moitié des problèmes. Le reste demande une décision.
+
+## La table de correspondance
+
+\`\`\`python
+CORRESPONDANCE = {
+    "miel tilleul": "miel de tilleul",
+    "savon": "savon au miel",
+    "pain d'épice": "pain d'épices",
+}
+brut["produit"] = p.replace(CORRESPONDANCE)
+print(sorted(brut["produit"].unique()))
+\`\`\`
+
+\`\`\`resultat
+['bougie', 'hydromel', 'miel de printemps', 'miel de tilleul', "pain d'épices", 'savon au miel']
+\`\`\`
+
+= Table de correspondance : Liste qui associe chaque façon d’écrire à la bonne, et que l’on garde dans le projet.
+
+Cette table est un document. On la relit avec Zélie, on la complète, on la garde. Quand une nouvelle façon d’écrire apparaît, elle ne doit pas passer inaperçue.
+
+## Le garde-barrière
+
+\`\`\`python
+CONNUS = {"miel de tilleul", "miel de printemps", "savon au miel",
+          "bougie", "hydromel", "pain d'épices"}
+inconnus = set(brut["produit"]) - CONNUS
+assert not inconnus, f"produits inconnus : {inconnus}"
+print("Six produits, tous connus")
+\`\`\`
+
+\`\`\`resultat
+Six produits, tous connus
+\`\`\`
+
+Le jour où Zélie écrira « miele », le programme s’arrêtera et montrera le mot. C’est exactement ce que l’on veut.
+
+## Les mots abîmés
+
+Pour des noms saisis à la main, on peut demander à Python le mot le plus proche.
+
+\`\`\`python
+from difflib import get_close_matches
+
+for mot in ["echternch", "Bofort", "consdorff", "Paris"]:
+    print(mot, "->", get_close_matches(mot.lower(),
+          ["berdorf", "beaufort", "echternach", "consdorf"], n=1, cutoff=0.7))
+\`\`\`
+
+\`\`\`resultat
+echternch -> ['echternach']
+Bofort -> ['beaufort']
+consdorff -> ['consdorf']
+Paris -> []
+\`\`\`
+
+\`cutoff\` règle l’exigence, de 0 à 1. « Paris » ne ressemble à rien de connu : la réponse est vide, et c’est heureux. Utilisez cet outil pour **proposer** des corrections, puis relisez la liste. Trop généreux, il finirait par marier Mamer et Mersch.
+
+## Remettre une majuscule, sans casser les noms
+
+\`\`\`python
+noms = pd.Series(["DUPONT", "de la fontaine", "mac gregor", "MÜLLER"])
+print(noms.str.title().tolist())
+\`\`\`
+
+\`\`\`resultat
+['Dupont', 'De La Fontaine', 'Mac Gregor', 'Müller']
+\`\`\`
+
+« De La Fontaine » n’est pas correct, et « Mac Gregor » fait sursauter ses cousins. Les noms de personnes ne se corrigent pas au rouleau. Pour **comparer**, passez en minuscules. Pour **afficher**, gardez ce que la personne a écrit.
+
+## Le type category
+
+Quand une colonne ne contient que quelques valeurs, on peut la déclarer comme telle.
+
+\`\`\`python
+brut["paiement"] = (brut["paiement"].str.lower()
+                    .replace({"especes": "espèces"}).fillna("inconnu").astype("category"))
+print(brut["paiement"].value_counts())
+print(brut["paiement"].cat.categories.tolist())
+\`\`\`
+
+\`\`\`resultat
+paiement
+carte      21
+espèces    11
+inconnu     2
+chèque      1
+Name: count, dtype: int64
+['carte', 'chèque', 'espèces', 'inconnu']
+\`\`\`
+
+= Catégorie : Type de colonne pour quelques valeurs qui se répètent. Il prend moins de place et peut avoir un ordre.
+
+L’ordre est la vraie raison de l’utiliser. « Petit, moyen, grand » ne se range pas par ordre alphabétique.
+
+\`\`\`python
+taille = pd.Categorical(["grand", "petit", "moyen"],
+                        categories=["petit", "moyen", "grand"], ordered=True)
+print(pd.Series(taille).sort_values().tolist())
+print((pd.Series(taille) >= "moyen").tolist())
+\`\`\`
+
+\`\`\`resultat
+['petit', 'moyen', 'grand']
+[True, False, True]
+\`\`\`
+
+? Après \`strip\` et \`lower\`, il reste « lux », « luxembourg » et « luxembourg-ville ». Que faites-vous ?
++ Une table de correspondance, validée par quelqu’un qui connaît les adresses
+~ \`str.replace("lux", "luxembourg")\`
+~ \`drop_duplicates\`
+> Le remplacement aveugle donnerait « luxembourgembourg ». Et « Luxembourg » peut désigner la ville ou le pays : c’est une décision, pas un calcul.
+
+?! Une enquête contient \`["Oui", "oui ", "OUI", "o", "Non", "n", "nsp", None]\`. Ramenez tout à « oui », « non » ou « sans réponse », et comptez. Le programme doit s’arrêter si un mot inconnu apparaît.
+> On nettoie, on traduit avec \`map\`, et l’on contrôle les mots qui n’ont pas été traduits.
+> \`\`\`python
+> r = pd.Series(["Oui", "oui ", "OUI", "o", "Non", "n", "nsp", None])
+> net = r.str.strip().str.lower().fillna("nsp")
+> TRAD = {"oui": "oui", "o": "oui", "non": "non", "n": "non", "nsp": "sans réponse"}
+> assert set(net) <= set(TRAD), set(net) - set(TRAD)
+> print(net.map(TRAD).value_counts())
+> \`\`\`
+> \`\`\`resultat
+> oui             4
+> non             2
+> sans réponse    2
+> Name: count, dtype: int64
+> \`\`\`
+
+!scene Le classement est refait. Le miel de tilleul est premier. Apolline n’avait pas besoin de l’ordinateur pour le savoir. Mais l’ordinateur, lui, avait besoin d’elle pour s’en rendre compte.
+
+!retenir \`strip\` et \`lower\` d’abord, puis une table de correspondance écrite et relue. Un contrôle arrête le programme devant un mot inconnu. Pour comparer, on simplifie. Pour afficher un nom, on respecte ce qui a été écrit.
+
+# Les valeurs extrêmes | 4
+
+Le 14 juillet, à onze heures du matin, Aliénor a pris douze kilos d’un coup. À treize heures, elle les a rendus. Côme cherche une explication dans les livres d’apiculture. Apolline cherche dans la remise. « Tu n’aurais pas posé ta caisse à outils quelque part, par hasard ? »
+
+## Extrême ne veut pas dire faux
+
+= Valeur aberrante : Valeur très éloignée des autres. Elle peut être une erreur, ou la chose la plus intéressante du fichier.
+
+| Ce que l’on voit | Vrai ou faux ? | Pourquoi |
+| Une ruche à 0 kg | Faux | Le capteur est muet |
+| Une ruche à 91,6 kg | Vrai | Guenièvre, avant la récolte |
+| Moins 2,5 kg en un jour | Vrai | L’essaim de Zénobie |
+| 120 pots vendus d’un coup | À demander | Un zéro de trop, ou un mariage |
+
+Supprimer automatiquement « tout ce qui dépasse », c’est supprimer l’essaim de Zénobie. L’histoire de ce livre aurait disparu au premier chapitre.
+
+## Les bornes du bon sens
+
+D’abord, ce qui est **impossible**. Une ruche pèse entre 15 et 120 kilos. Une température au cœur est entre 0 et 45 degrés.
+
+\`\`\`python
+import pandas as pd
+import numpy as np
+
+brut = pd.read_csv("brut.csv", sep=";", parse_dates=["heure"]).set_index("heure")
+s = brut["poids"].where(brut["poids"].between(15, 120))
+print(s.isna().sum(), "valeurs impossibles")
+print(s.describe().round(1)[["min", "50%", "max"]])
+\`\`\`
+
+\`\`\`resultat
+3 valeurs impossibles
+min    66.0
+50%    67.7
+max    78.8
+Name: poids, dtype: float64
+\`\`\`
+
+\`where\` garde les valeurs qui respectent la condition et met un vide à la place des autres.
+
+## La règle des quarts
+
+Pour ce qui est **surprenant** sans être impossible, on regarde l’étalement normal.
+
+\`\`\`python
+commandes = pd.read_csv("commandes.csv", sep=";")
+q = commandes["quantite"]
+q1, q3 = q.quantile(0.25), q.quantile(0.75)
+haut = q3 + 1.5 * (q3 - q1)
+print("Du premier au troisième quart :", q1, "à", q3)
+print("Limite haute :", haut)
+print((q > haut).sum(), "commandes au-dessus")
+\`\`\`
+
+\`\`\`resultat
+Du premier au troisième quart : 1.0 à 3.0
+Limite haute : 6.0
+4 commandes au-dessus
+\`\`\`
+
+= Écart interquartile : Distance entre le premier et le troisième quart. La moitié du milieu tient dedans.
+
+La règle est célèbre : on regarde de près ce qui dépasse le troisième quart de plus d’une fois et demie cet écart. **Regarder**, pas supprimer. Ici, elle signale quatre commandes de douze articles. Elles sont parfaitement vraies : ce sont les plus belles ventes de l’année.
+
+!attention Cette règle suppose des valeurs réparties de façon à peu près régulière autour du milieu. Pour des ventes, des salaires ou des durées, il y a toujours une longue queue de grandes valeurs, et la règle crie trop souvent.
+
+## Comparer aux voisins
+
+Pour une mesure dans le temps, la bonne question est : « cette valeur ressemble-t-elle à celles d’avant et d’après ? »
+
+\`\`\`python
+voisins = s.rolling(7, center=True, min_periods=3).median()
+ecart = (s - voisins).abs()
+suspects = s[ecart > 3]
+print(suspects)
+\`\`\`
+
+\`\`\`resultat
+heure
+2026-07-14 11:00:00    78.8
+2026-07-14 12:00:00    78.7
+Name: poids, dtype: float64
+\`\`\`
+
+Voilà la caisse à outils : deux heures, douze kilos de trop. On compare à la **médiane** mobile et non à la moyenne, car une moyenne se laisse entraîner par la valeur bizarre. La médiane s’en moque.
+
+\`\`\`python
+import matplotlib.pyplot as plt
+
+fig, ax = plt.subplots(figsize=(7, 3.4))
+ax.plot(s.index, s, color="#0b6fa8", linewidth=1.8)
+ax.plot(suspects.index, suspects, "o", color="#d8232a", markersize=7)
+ax.annotate("la caisse à outils", (suspects.index[1], suspects.iloc[1]),
+            xytext=(12, -4), textcoords="offset points", color="#d8232a")
+ax.set_ylabel("Poids, en kg")
+ax.set_title("Aliénor, du 13 au 16 juillet")
+ax.xaxis.set_major_formatter(plt.matplotlib.dates.DateFormatter("%d/%m"))
+ax.xaxis.set_major_locator(plt.matplotlib.dates.DayLocator())
+plt.show()
+\`\`\`
+
+\`\`\`figure
+ia4/outils
+Deux points rouges, loin de leurs voisins : quelqu'un a posé quelque chose sur la ruche.
+\`\`\`
+
+Regardez aussi les petites vagues de la courbe. Chaque jour, la ruche s’allège quand les butineuses sortent, puis s’alourdit quand elles rentrent. Une ruche respire.
+
+## Décider, puis noter
+
+| Décision | Quand |
+| Corriger | On connaît la vraie valeur |
+| Mettre un vide | La valeur est fausse, la vraie est inconnue |
+| Garder | Elle est vraie, même si elle dérange |
+| Montrer avec et sans | On n’est pas sûr |
+
+\`\`\`python
+propre = s.mask(ecart > 3)
+print("Avec :", round(s.mean(), 2), " Sans :", round(propre.mean(), 2))
+\`\`\`
+
+\`\`\`resultat
+Avec : 67.91  Sans : 67.67
+\`\`\`
+
+La dernière ligne du tableau est la plus honnête. Quand la conclusion change selon que l’on garde ou non une valeur, il faut le **dire**. Cacher cette fragilité serait tromper.
+
+? Le revenu moyen d’un village a triplé en un an. Que cherchez-vous d’abord ?
++ Une seule valeur énorme, comme un nouvel habitant très riche
+~ Une erreur d’encodage
+~ Une hausse de tous les salaires
+> Une moyenne se laisse entraîner par une seule valeur. Regardez le maximum et la médiane avant de féliciter le village.
+
+?! Sur la série \`[12, 14, 13, 15, 14, 90, 13, 12]\`, calculez la limite haute avec la règle des quarts, affichez les valeurs au-dessus, puis la moyenne et la médiane avec et sans elles.
+> On applique la même recette, puis on compare.
+> \`\`\`python
+> v = pd.Series([12, 14, 13, 15, 14, 90, 13, 12])
+> q1, q3 = v.quantile([0.25, 0.75])
+> haut = q3 + 1.5 * (q3 - q1)
+> print("Limite :", haut, " Au-dessus :", v[v > haut].tolist())
+> n = v[v <= haut]
+> print("Moyenne :", round(v.mean(), 1), "puis", round(n.mean(), 1))
+> print("Médiane :", v.median(), "puis", n.median())
+> \`\`\`
+> \`\`\`resultat
+> Limite : 16.5  Au-dessus : [90]
+> Moyenne : 22.9 puis 13.3
+> Médiane : 13.5 puis 13.0
+> \`\`\`
+
+!scene La caisse à outils pèse onze kilos huit cents. Côme l’a vérifié sur la balance d’Aliénor. Une deuxième fois. « Pour la science », précise-t-il pendant qu’il court.
+
+!retenir On écarte l’impossible avec des bornes, on **regarde** le surprenant avec la règle des quarts ou une médiane mobile. Une valeur extrême est parfois la plus importante du fichier. Quand on hésite, on montre le résultat avec et sans.
+
+# La recette de nettoyage | 4
+
+Samedi prochain, il y aura un nouveau fichier. Et le samedi d’après aussi. Côme regarde ses quarante lignes de réparations, écrites dans le désordre. Mme Bourdon dit : « Une recette, cela s’écrit une fois. Avec les quantités. Et cela se goûte à la fin. »
+
+## Tout dans une fonction
+
+On rassemble les décisions des derniers chapitres. Les règles en haut, bien visibles. La fonction en dessous.
+
+\`\`\`python
+import pandas as pd
+
+PRODUITS = {"miel de tilleul": 12.5, "miel de printemps": 11.0, "savon au miel": 6.0,
+            "bougie": 9.0, "hydromel": 16.0, "pain d'épices": 7.5}
+MOTS = {"miel tilleul": "miel de tilleul", "savon": "savon au miel",
+        "pain d'épice": "pain d'épices"}
+QUANTITES = {11: 1, 13: 12, 21: 1}      # lignes corrigées avec Zélie, 3 août
+DOUBLONS = [6]                          # caisse bloquée le 4 juillet
+
+def lire_jour(s):
+    s = s.replace("1 août 2026", "2026-08-01")
+    j = pd.to_datetime(s, format="%d/%m/%Y", errors="coerce")
+    return j.fillna(pd.to_datetime(s, format="%Y-%m-%d", errors="coerce"))
+
+def lire_prix(s):
+    t = s.str.replace("€", "").str.replace(",", ".").str.strip().replace("offert", "0")
+    p = pd.to_numeric(t, errors="coerce")
+    return p.where(~(p > 100), p / 100)
+
+def nettoyer(brut):
+    """Rend la caisse propre. Le fichier de départ n'est pas modifié."""
+    d = brut[brut["jour"] != "TOTAL"].drop(index=DOUBLONS)
+    produit = d["produit"].str.strip().str.lower().replace(MOTS)
+    n = pd.to_numeric(d["quantite"], errors="coerce")
+    return pd.DataFrame({
+        "jour": lire_jour(d["jour"]),
+        "produit": produit,
+        "n": n.where(~n.index.isin(QUANTITES), n.index.map(QUANTITES.get)).astype(int),
+        "prix": lire_prix(d["prix"]).fillna(produit.map(PRODUITS)),
+        "paiement": d["paiement"].str.lower().replace({"especes": "espèces"})
+                    .fillna("inconnu"),
+    }).reset_index(drop=True)
+
+brut = pd.read_csv("marche.csv", sep=";", dtype=str)
+caisse = nettoyer(brut)
+print(caisse.head(4))
+\`\`\`
+
+\`\`\`resultat
+        jour          produit  n  prix paiement
+0 2026-07-04  miel de tilleul  3  12.5    carte
+1 2026-07-04  miel de tilleul  1  12.5  espèces
+2 2026-07-04    savon au miel  2   6.0  espèces
+3 2026-07-04         hydromel  1  16.0    carte
+\`\`\`
+
+Prenez le temps de lire. Chaque règle a un nom, chaque correction faite à la main porte une raison et une date. Un inconnu peut comprendre ce qui a été décidé, et le contester.
+
+## Goûter à la fin
+
+Une deuxième fonction vérifie que le résultat est vraiment propre.
+
+\`\`\`python
+def controler(d):
+    """S'arrête si une règle n'est pas respectée."""
+    assert d.notna().all().all(), "il reste des cases vides"
+    assert set(d["produit"]) <= set(PRODUITS), "produit inconnu"
+    assert (d["jour"].dt.dayofweek == 5).all(), "un jour n'est pas un samedi"
+    assert d["n"].between(-5, 30).all(), "quantité étrange"
+    ok = (d["prix"] == d["produit"].map(PRODUITS)) | (d["prix"] == 0)
+    assert ok.all(), "prix différent du catalogue"
+    return d
+
+caisse = nettoyer(brut).pipe(controler)
+print(len(caisse), "ventes propres")
+\`\`\`
+
+\`\`\`resultat
+35 ventes propres
+\`\`\`
+
+= Contrôle de qualité : Règles vérifiées automatiquement sur des données, à chaque passage du programme.
+
+Ces règles sont écrites en français dans les messages. Si l’une d’elles échoue un samedi, le programme s’arrête et dit laquelle. Mieux vaut un rapport en retard qu’un rapport faux.
+
+## Le journal des changements
+
+Combien de lignes a-t-on touchées ? Il faut pouvoir le dire.
+
+\`\`\`python
+journal = pd.Series({
+    "lignes reçues": len(brut),
+    "ligne de total retirée": (brut["jour"] == "TOTAL").sum(),
+    "doublons retirés": len(DOUBLONS),
+    "quantités corrigées": len(QUANTITES),
+    "prix complétés ou corrigés": 2,
+    "lignes gardées": len(caisse),
+})
+print(journal)
+assert journal["lignes reçues"] - 1 - len(DOUBLONS) == journal["lignes gardées"]
+\`\`\`
+
+\`\`\`resultat
+lignes reçues                 37
+ligne de total retirée         1
+doublons retirés               1
+quantités corrigées            3
+prix complétés ou corrigés     2
+lignes gardées                35
+dtype: int64
+\`\`\`
+
+Ce petit tableau accompagne le résultat. Il répond d’avance à la question de Mme Bourdon : « Où sont passées les deux lignes ? »
+
+## Enfin, la réponse
+
+\`\`\`python
+caisse["montant"] = caisse["n"] * caisse["prix"]
+print(caisse.groupby("produit")["montant"].sum().sort_values(ascending=False))
+print("Total :", caisse["montant"].sum(), "€")
+print(caisse.groupby(caisse["jour"].dt.strftime("%d/%m"))["montant"].sum())
+\`\`\`
+
+\`\`\`resultat
+produit
+miel de tilleul      287.5
+miel de printemps    198.0
+hydromel              96.0
+savon au miel         96.0
+pain d'épices         90.0
+bougie                72.0
+Name: montant, dtype: float64
+Total : 839.5 €
+jour
+01/08     84.0
+04/07    139.0
+11/07    229.0
+18/07    157.0
+25/07    230.5
+Name: montant, dtype: float64
+\`\`\`
+
+Une ligne \`groupby\`, et l’on a la réponse. Le nettoyage a pris neuf chapitres. L’analyse prend trois lignes. C’est à peu près la proportion habituelle.
+
+%flux La recette complète : Lire en texte > Nettoyer avec des règles écrites > Contrôler > Compter ce qui a changé > Écrire le fichier propre > Analyser
+
+? Un samedi, le programme s’arrête : « produit inconnu ». Quelle est la bonne réaction ?
++ Lire le mot, décider avec Zélie, compléter la table
+~ Supprimer le contrôle pour que le programme passe
+~ Supprimer la ligne
+> Le contrôle a fait son travail : il a attrapé une nouveauté. On ajoute la règle, et il protégera les prochains samedis.
+
+?! Ajoutez au contrôle une règle : aucune journée ne doit dépasser 600 €. Testez-la sur la caisse, puis montrez qu’elle s’arrête avec une limite de 200 €.
+> On groupe par jour, on additionne, on compare. L’erreur attendue est attrapée pour être affichée.
+> \`\`\`python
+> def controler_jour(d, limite=600):
+>     jours = (d["n"] * d["prix"]).groupby(d["jour"]).sum()
+>     trop = jours[jours > limite]
+>     assert trop.empty, f"journée trop forte : {trop.index[0]:%d/%m}, {trop.iloc[0]} €"
+>     return d
+>
+> controler_jour(caisse)
+> print("Limite de 600 € : respectée")
+> try:
+>     controler_jour(caisse, limite=200)
+> except AssertionError as e:
+>     print("Limite de 200 € :", e)
+> \`\`\`
+> \`\`\`resultat
+> Limite de 600 € : respectée
+> Limite de 200 € : journée trop forte : 11/07, 229.0 €
+> \`\`\`
+
+!scene Le samedi suivant, le nouveau fichier passe dans la recette en une seconde. Zélie, un peu déçue, demande si elle n’a vraiment fait aucune faute. Une seule, répond Côme. Elle a l’air soulagée.
+
+!retenir Une fonction nettoie, une autre contrôle, un journal compte ce qui a changé. Les règles sont en haut, avec leur raison. On relance sans peur, parce que l’original est intact et que les contrôles veillent.
+
+# Moyenne, médiane et compagnie | 4
+
+« Un client dépense en moyenne 25,57 euros », annonce Côme. Zélie éclate de rire. « Au stand, les gens prennent un pot et s’en vont. 12,50 euros. Je n’ai jamais vu personne payer 25,57. » Mme Bourdon lève les yeux de son livre de comptes : « Vous avez raison tous les deux. C’est bien le problème des moyennes. »
+
+## Trois façons de dire « d’habitude »
+
+\`\`\`python
+import pandas as pd
+
+commandes = pd.read_csv("commandes.csv", sep=";", parse_dates=["jour"])
+produits = pd.read_csv("produits.csv", sep=";")
+ventes = commandes.merge(produits, on="code")
+montant = ventes["quantite"] * ventes["prix"]
+
+print("Moyenne :", round(montant.mean(), 2))
+print("Médiane :", montant.median())
+print("Mode    :", montant.mode().iloc[0])
+\`\`\`
+
+\`\`\`resultat
+Moyenne : 25.57
+Médiane : 18.0
+Mode    : 12.5
+\`\`\`
+
+= Moyenne : Total divisé par le nombre de valeurs. Elle répond à : « et si tout était partagé également ? »
+= Médiane : Valeur du milieu quand on range tout dans l’ordre. La moitié est en dessous, la moitié au-dessus.
+= Mode : Valeur que l’on rencontre le plus souvent.
+
+Trois nombres différents, et aucun n’est faux. Un pot de miel de tilleul coûte 12,50 euros : c’est la commande la plus fréquente, celle que voit Zélie. La moitié des commandes ne dépassent pas 18 euros. Et si les 537 commandes étaient toutes égales, chacune vaudrait 25,57 euros.
+
+## Pourquoi la moyenne est-elle plus haute ?
+
+\`\`\`python
+print("Commandes au-dessus de la moyenne :", round((montant > montant.mean()).mean(), 2))
+print("La plus grosse :", montant.max())
+faute = montant.replace(180.0, 18000.0)
+print("Avec une faute de frappe, moyenne :", round(faute.mean(), 2))
+print("Avec une faute de frappe, médiane :", faute.median())
+\`\`\`
+
+\`\`\`resultat
+Commandes au-dessus de la moyenne : 0.34
+La plus grosse : 180.0
+Avec une faute de frappe, moyenne : 58.75
+Avec une faute de frappe, médiane : 18.0
+\`\`\`
+
+Un tiers seulement des commandes dépasse « la moyenne ». Quelques grosses ventes tirent tout vers le haut. Et si quelqu’un tape 18000 au lieu de 180, **une seule** ligne sur 537 fait plus que doubler la moyenne. La médiane, elle, ne bouge pas d’un centime.
+
+%flux La balançoire : Beaucoup de petites valeurs d’un côté > Quelques très grandes de l’autre > La moyenne glisse vers les grandes > La médiane reste au milieu
+
+| Question posée | Le bon nombre |
+| Combien vais-je encaisser avec 100 commandes ? | La moyenne : 100 fois 25,57 € |
+| Que dépense un client ordinaire ? | La médiane : 18 € |
+| Quelle commande préparer d’avance ? | Le mode : un pot à 12,50 € |
+
+!retenir La moyenne sert à **prévoir un total**. La médiane sert à **décrire quelqu’un d’ordinaire**. Quand les deux sont loin l’une de l’autre, donnez les deux et dites pourquoi.
+
+## Salaires, loyers, délais
+
+Les grandeurs qui ne descendent pas sous zéro et peuvent monter très haut ont presque toujours cette forme : salaires, prix des logements, durées d’attente, montants de factures. Pour elles, méfiez-vous du mot « moyen » dans un titre de journal. Demandez : moyenne, ou médiane ?
+
+!exemple [Le directeur entre dans la salle] Neuf employés gagnent 3 000 euros. Le salaire moyen est 3 000. Un dirigeant payé 33 000 euros entre : la moyenne passe à 6 000. Personne dans la salle ne gagne 6 000 euros. La médiane, elle, n’a pas bougé.
+
+## La moyenne qui pèse
+
+Deuxième piège : la moyenne des moyennes.
+
+\`\`\`python
+prix = ventes.groupby("canal").agg(commandes=("numero", "count"))
+prix["moyenne"] = montant.groupby(ventes["canal"]).mean()
+print(prix.round(2))
+print("Moyenne des trois moyennes :", round(prix["moyenne"].mean(), 2))
+juste = (prix["moyenne"] * prix["commandes"]).sum() / prix["commandes"].sum()
+print("Moyenne pondérée           :", round(juste, 2))
+\`\`\`
+
+\`\`\`resultat
+          commandes  moyenne
+canal
+boutique        210    23.96
+marché          145    27.47
+site            182    25.91
+Moyenne des trois moyennes : 25.78
+Moyenne pondérée           : 25.57
+\`\`\`
+
+= Moyenne pondérée : Moyenne où chaque valeur compte selon son importance, par exemple le nombre de commandes.
+
+La boutique a plus de commandes que le marché. Elle doit donc compter davantage. L’écart est petit ici, mais il devient énorme quand un groupe a mille lignes et l’autre dix.
+
+!attention Ne faites jamais la moyenne de pourcentages ou de moyennes sans regarder combien de lignes se cachent derrière. Revenez aux données de départ, ou pondérez.
+
+? Une école annonce : « Le temps de trajet moyen des élèves est de 40 minutes. » La médiane est de 15 minutes. Que se passe-t-il ?
++ Quelques élèves viennent de très loin
+~ La plupart des élèves mettent 40 minutes
+~ Il y a une erreur de calcul
+> Plus de la moitié met un quart d’heure ou moins. Quelques trajets très longs tirent la moyenne vers le haut.
+
+?! Calculez la moyenne et la médiane des kilos récoltés par ruche. Combien de ruches dépassent la moyenne ? Que choisiriez-vous pour dire à un débutant ce qu’il peut espérer ?
+> On additionne d’abord par ruche, car une ruche peut avoir deux récoltes.
+> \`\`\`python
+> k = pd.read_csv("recoltes.csv", sep=";").groupby("ruche")["kilos"].sum()
+> print("Moyenne :", round(k.mean(), 1), " Médiane :", round(k.median(), 1))
+> print("Au-dessus de la moyenne :", (k > k.mean()).sum(), "sur", len(k))
+> \`\`\`
+> \`\`\`resultat
+> Moyenne : 29.0  Médiane : 24.2
+> Au-dessus de la moyenne : 9 sur 24
+> \`\`\`
+> La médiane, environ 24 kilos. Quelques championnes tirent la moyenne vers 29. Annoncer 29 à un débutant, c’est le décevoir quinze fois sur vingt-quatre.
+
+!scene « Donc le client moyen n’existe pas ? » demande Zélie. « Il existe, dit Mme Bourdon. Il a 1,8 enfant et 0,6 chien. Il ne vient jamais au marché. »
+
+!retenir La moyenne partage tout également, la médiane montre le milieu, le mode montre le plus courant. Une grosse valeur entraîne la moyenne, pas la médiane. On ne fait pas la moyenne de moyennes sans tenir compte des effectifs.
+
+# Quarts, écarts, étalement | 4
+
+Deux sites, presque la même moyenne. À Beaufort, 19,8 kilos par ruche. À Echternach, 23,3. Apolline hoche la tête : « Pourtant, à Echternach, je dors bien. À Beaufort, je ne sais jamais à quoi m’attendre. » Elle vient de décrire l’écart type avec ses mots à elle.
+
+## Ce que la moyenne cache
+
+\`\`\`python
+import pandas as pd
+
+ruches = pd.read_csv("ruches.csv", sep=";")
+k = pd.read_csv("recoltes.csv", sep=";").groupby("ruche")["kilos"].sum()
+t = ruches.merge(k, on="ruche")
+print(t.groupby("site")["kilos"].agg(["mean", "std", "min", "max"]).round(1))
+\`\`\`
+
+\`\`\`resultat
+            mean   std   min   max
+site
+Beaufort    19.8  10.2   3.6  30.7
+Berdorf     29.8  14.9   6.7  47.1
+Consdorf    43.0  18.8  17.4  59.9
+Echternach  23.3   8.2  15.3  39.0
+\`\`\`
+
+= Étalement : Façon dont les valeurs s’écartent les unes des autres. On dit aussi dispersion.
+= Écart type : Écart habituel entre une valeur et la moyenne. Petit, les valeurs se ressemblent. Grand, elles sont dispersées.
+
+À Echternach, les récoltes s’écartent d’environ 8 kilos de la moyenne. À Beaufort, de 10, alors que la moyenne y est plus basse. À Consdorf, de presque 19 : le site des championnes est aussi celui des surprises.
+
+## Comment se calcule un écart type
+
+Trois étapes, que l’on fait une fois dans sa vie pour comprendre.
+
+\`\`\`python
+v = pd.Series([10, 12, 14, 20])
+ecarts = v - v.mean()
+print("Moyenne :", v.mean())
+print("Écarts :", ecarts.tolist())
+print("Au carré :", (ecarts ** 2).tolist())
+variance = (ecarts ** 2).sum() / (len(v) - 1)
+print("Variance :", round(variance, 2), " Écart type :", round(variance ** 0.5, 2))
+print("Avec pandas :", round(v.std(), 2))
+\`\`\`
+
+\`\`\`resultat
+Moyenne : 14.0
+Écarts : [-4.0, -2.0, 0.0, 6.0]
+Au carré : [16.0, 4.0, 0.0, 36.0]
+Variance : 18.67  Écart type : 4.32
+Avec pandas : 4.32
+\`\`\`
+
+On met les écarts au carré pour que les plus et les moins ne s’annulent pas. À la fin, on prend la racine carrée pour revenir aux kilos. On divise par \`len(v) - 1\` et non par \`len(v)\` : avec un petit échantillon, cela évite de sous-estimer l’étalement.
+
+!attention \`v.std()\` de pandas divise par le nombre moins un. \`numpy.std(v)\` divise par le nombre tout court. Deux programmes honnêtes donnent donc deux réponses. Sur mille valeurs, la différence disparaît.
+
+## Couper en tranches égales
+
+L’écart type a le même défaut que la moyenne : les grandes valeurs l’entraînent. Les **quantiles**, eux, comptent simplement des rangs.
+
+\`\`\`python
+commandes = pd.read_csv("commandes.csv", sep=";")
+produits = pd.read_csv("produits.csv", sep=";")
+v = commandes.merge(produits, on="code")
+montant = v["quantite"] * v["prix"]
+print(montant.quantile([0.10, 0.25, 0.50, 0.75, 0.90, 0.99]))
+\`\`\`
+
+\`\`\`resultat
+0.10      7.5
+0.25     12.5
+0.50     18.0
+0.75     32.0
+0.90     50.0
+0.99    108.8
+dtype: float64
+\`\`\`
+
+= Quantile : Valeur sous laquelle se trouve une part donnée des données. Le quantile 0,90 laisse 90 % des valeurs en dessous.
+
+Cela se lit très bien à voix haute : « Neuf commandes sur dix ne dépassent pas 50 euros. » Aucun mot de mathématiques, et tout est dit.
+
+| Nom | Part en dessous |
+| Premier quartile (Q1) | 25 % |
+| Médiane (Q2) | 50 % |
+| Troisième quartile (Q3) | 75 % |
+| Neuvième décile | 90 % |
+| Centile 99 | 99 % |
+
+Les services informatiques et les livreurs adorent le centile 95 : « 95 % des colis arrivent en moins de trois jours » est une promesse bien plus utile qu’un délai moyen.
+
+## Voir l’étalement d’un coup
+
+La **boîte à moustaches** dessine ces cinq nombres.
+
+\`\`\`python
+import matplotlib.pyplot as plt
+
+sites = ["Beaufort", "Echternach", "Berdorf", "Consdorf"]
+fig, ax = plt.subplots(figsize=(7, 3.4))
+ax.boxplot([t.loc[t["site"] == s, "kilos"] for s in sites], orientation="horizontal",
+           tick_labels=sites, widths=0.5, patch_artist=True,
+           boxprops=dict(facecolor="#9cc9e3", edgecolor="#0b6fa8"),
+           medianprops=dict(color="#d8232a", linewidth=2),
+           whiskerprops=dict(color="#0b6fa8"), capprops=dict(color="#0b6fa8"))
+ax.set_xlabel("Kilos par ruche, saison 2026")
+ax.set_title("À Consdorf, on récolte plus, mais on dort moins bien")
+plt.show()
+\`\`\`
+
+\`\`\`figure
+ia4/boites
+La boîte contient la moitié du milieu. Le trait rouge est la médiane. Les moustaches vont jusqu'aux valeurs encore ordinaires, et un rond signale une valeur isolée.
+\`\`\`
+
+Une boîte courte : les ruches se ressemblent. Une boîte longue : tout peut arriver. Avec six ruches par site, chaque point compte beaucoup : ce dessin raconte **cette** année, pas toutes les années.
+
+## Comparer des étalements
+
+Dix kilos d’écart, est-ce beaucoup ? Cela dépend de la moyenne. On divise l’un par l’autre.
+
+\`\`\`python
+g = t.groupby("site")["kilos"]
+print((g.std() / g.mean() * 100).round(0).sort_values())
+\`\`\`
+
+\`\`\`resultat
+site
+Echternach    35.0
+Consdorf      44.0
+Berdorf       50.0
+Beaufort      51.0
+Name: kilos, dtype: float64
+\`\`\`
+
+= Coefficient de variation : Écart type divisé par la moyenne, en pourcentage. Il permet de comparer des étalements de tailles différentes.
+
+Vu ainsi, Beaufort est le site le plus imprévisible : 51 % d’écart. Apolline le savait.
+
+? Deux lignes de bus ont 10 minutes de retard moyen. L’écart type est de 1 minute pour la première, et de 9 minutes pour la seconde. Laquelle préférez-vous ?
++ La première : son retard est prévisible
+~ La seconde : elle est parfois à l’heure
+~ Aucune différence
+> Avec la première, il suffit d’arriver dix minutes plus tard. Avec la seconde, on ne peut rien prévoir.
+
+?! Pour chaque canal, donnez la médiane des montants, le quantile 0,90, et l’écart entre les deux. Dans quel canal trouve-t-on les plus grosses commandes ?
+> \`agg\` accepte des fonctions : une petite \`lambda\` calcule le quantile.
+> \`\`\`python
+> f = montant.groupby(v["canal"]).agg(
+>     mediane="median", q90=lambda s: s.quantile(0.90))
+> f["ecart"] = f["q90"] - f["mediane"]
+> print(f.sort_values("ecart", ascending=False))
+> \`\`\`
+> \`\`\`resultat
+>           mediane   q90  ecart
+> canal
+> marché       19.5  54.0   34.5
+> boutique     15.0  48.0   33.0
+> site         19.5  50.0   30.5
+> \`\`\`
+> Le marché : une commande sur dix y dépasse 54 euros. Zélie sait vendre les coffrets.
+
+!scene « Et moi, demande Zélie, je suis dans quelle boîte ? » Côme regarde ses ventes du samedi. « Vous êtes un rond, tout au bout. » Zélie est ravie. Personne n’ose lui dire que c’était le jour de la fête du village.
+
+!retenir Une moyenne se donne toujours avec un étalement. L’écart type mesure l’écart habituel. Les quantiles comptent des rangs et ne craignent pas les grandes valeurs. « Neuf sur dix sont sous 50 euros » se comprend sans formule.
+
+# La forme d’une série | 4
+
+Un nombre résume. Un dessin montre. Côme a calculé la moyenne, la médiane, l’écart type et six quantiles des montants. Apolline écoute poliment. Puis elle demande : « Et ça ressemble à quoi ? » C’est la meilleure question de la journée.
+
+## Compter par tranches
+
+\`\`\`python
+import pandas as pd
+
+commandes = pd.read_csv("commandes.csv", sep=";")
+produits = pd.read_csv("produits.csv", sep=";")
+v = commandes.merge(produits, on="code")
+montant = v["quantite"] * v["prix"]
+
+tranches = pd.cut(montant, [0, 10, 20, 30, 40, 60, 100, 200])
+print(tranches.value_counts(sort=False))
+\`\`\`
+
+\`\`\`resultat
+(0, 10]        80
+(10, 20]      211
+(20, 30]      106
+(30, 40]       49
+(40, 60]       56
+(60, 100]      29
+(100, 200]      6
+Name: count, dtype: int64
+\`\`\`
+
+\`pd.cut\` range chaque valeur dans une tranche. La tranche \`(10, 20]\` se lit : plus de 10, jusqu’à 20 compris. Le crochet dit quel côté est inclus.
+
+= Distribution : Façon dont les valeurs se répartissent, de la plus petite à la plus grande.
+= Histogramme : Dessin d’une distribution. Chaque barre compte les valeurs d’une tranche.
+
+\`\`\`python
+import matplotlib.pyplot as plt
+
+fig, ax = plt.subplots(figsize=(7, 3.4))
+ax.hist(montant, bins=range(0, 185, 5), color="#9cc9e3", edgecolor="white")
+ax.axvline(montant.median(), color="#0b6fa8", linewidth=2, label="médiane : 18 €")
+ax.axvline(montant.mean(), color="#d8232a", linewidth=2, label="moyenne : 25,57 €")
+ax.legend(frameon=False)
+ax.set_xlim(0, 185)
+ax.set_xlabel("Montant de la commande, en euros")
+ax.set_ylabel("Nombre de commandes")
+ax.set_title("Beaucoup de petites commandes, quelques grandes")
+plt.show()
+\`\`\`
+
+\`\`\`figure
+ia4/montants
+Une montagne à gauche, une longue queue à droite : la forme de presque tous les fichiers de ventes.
+\`\`\`
+
+Le dessin dit en une seconde ce que neuf nombres disaient en une minute. Et il montre ce qu’aucun nombre ne disait : des pics isolés, là où tombent les prix d’un ou de deux pots.
+
+## Les quatre formes à reconnaître
+
+| Forme | Ce que l’on voit | Exemple |
+| Cloche | Une bosse au milieu, deux côtés pareils | Température au cœur de la ruche |
+| Longue queue | Une bosse, puis une traîne d’un côté | Montants, salaires, durées |
+| Deux bosses | Deux groupes mélangés | Tailles d’adultes et d’enfants |
+| Plate | Tout est aussi fréquent | Un dé bien équilibré |
+
+Deux bosses sont un message : **vous mélangez deux populations**. La moyenne tombe alors dans le creux, là où il n’y a personne.
+
+## La cloche
+
+\`\`\`python
+pesees = pd.read_csv("pesees.csv", sep=";")
+coeur = pesees.loc[pesees["ruche"] != "R05", "coeur"].dropna()
+m, e = coeur.mean(), coeur.std()
+print("Moyenne", round(m, 2), " Médiane", coeur.median(), " Écart type", round(e, 2))
+for n in (1, 2, 3):
+    print(n, "écart(s) type(s) :", round(coeur.between(m - n * e, m + n * e).mean() * 100, 1), "%")
+\`\`\`
+
+\`\`\`resultat
+Moyenne 34.81  Médiane 34.8  Écart type 0.18
+1 écart(s) type(s) : 59.4 %
+2 écart(s) type(s) : 94.8 %
+3 écart(s) type(s) : 99.8 %
+\`\`\`
+
+Quand la moyenne et la médiane se confondent et que la forme est une cloche, une règle très utile s’applique, à peu de chose près. Notre première ligne est un peu basse, car les capteurs arrondissent au dixième de degré.
+
+%barres Dans une cloche, part des valeurs proches de la moyenne : À 1 écart type 68 % > À 2 écarts types 95 % > À 3 écarts types 99,7 %
+
+= Loi normale : Nom de la forme en cloche, très fréquente pour les mesures de la nature.
+
+Une ruche qui s’éloigne de plus de trois écarts types mérite donc une visite. C’est ainsi que le cœur froid de Catherine aurait pu sonner l’alarme dès juillet.
+
+!attention Cette règle vaut **seulement** pour une cloche. Appliquée aux montants des commandes, elle annoncerait des commandes négatives. Regardez toujours la forme avant d’utiliser une règle.
+
+## Le choix des tranches
+
+Trop peu de tranches cachent tout. Trop de tranches montrent du bruit.
+
+\`\`\`python
+fig, axes = plt.subplots(1, 3, figsize=(7.5, 2.8), sharex=True)
+for ax, n in zip(axes, [3, 25, 150]):
+    ax.hist(montant, bins=n, color="#0b6fa8")
+    ax.set_title(f"{n} tranches")
+    ax.set_yticks([])
+    ax.set_xlabel("euros")
+plt.show()
+\`\`\`
+
+\`\`\`figure
+ia4/tranches
+Les mêmes 537 commandes. À gauche on ne voit rien, à droite on voit trop.
+\`\`\`
+
+Essayez-en plusieurs. Et choisissez des bornes rondes, comme 5 ou 10 euros : « entre 15 et 20 euros » se comprend mieux que « entre 14,63 et 19,27 ».
+
+## Des tranches qui ont du sens
+
+\`\`\`python
+tailles = pd.cut(montant, [0, 15, 40, 1000], labels=["petite", "moyenne", "grande"])
+r = pd.DataFrame({"n": tailles.value_counts(sort=False),
+                  "total": montant.groupby(tailles, observed=True).sum()})
+r["part_total"] = (r["total"] / r["total"].sum() * 100).round(0)
+print(r)
+\`\`\`
+
+\`\`\`resultat
+           n   total  part_total
+petite   252  2773.5        20.0
+moyenne  194  5056.0        37.0
+grande    91  5901.0        43.0
+\`\`\`
+
+Les grandes commandes sont peu nombreuses, mais elles pèsent très lourd dans la caisse. Voilà une découverte qui mérite une réunion.
+
+? L’histogramme des durées d’appel d’un service client montre deux bosses : une à 2 minutes, une à 15 minutes. Que faites-vous ?
++ Vous cherchez deux types d’appels et les étudiez séparément
+~ Vous annoncez une durée moyenne de 8 minutes
+~ Vous supprimez les appels longs
+> Presque personne n’appelle 8 minutes. Il y a sans doute des questions simples d’un côté, des pannes de l’autre.
+
+?! Rangez les 24 ruches selon leur récolte : « moins de 15 kg », « 15 à 30 kg », « 30 à 45 kg », « plus de 45 kg ». Affichez les effectifs, puis les noms des ruches de la dernière tranche.
+> \`labels\` donne un nom aux tranches. Il faut une borne de plus que de noms.
+> \`\`\`python
+> r = pd.read_csv("recoltes.csv", sep=";").groupby("ruche")["kilos"].sum()
+> t = pd.read_csv("ruches.csv", sep=";").merge(r, on="ruche")
+> t["tranche"] = pd.cut(t["kilos"], [0, 15, 30, 45, 200], right=False,
+>     labels=["moins de 15", "15 à 30", "30 à 45", "45 et plus"])
+> print(t["tranche"].value_counts(sort=False))
+> print(t.loc[t["tranche"] == "45 et plus", "nom"].tolist())
+> \`\`\`
+> \`\`\`resultat
+> tranche
+> moins de 15     3
+> 15 à 30        12
+> 30 à 45         5
+> 45 et plus      4
+> Name: count, dtype: int64
+> ['Aliénor', 'Radegonde', 'Théodora', 'Guenièvre']
+> \`\`\`
+
+!scene Apolline punaise l’histogramme au mur, à côté du calendrier des floraisons. « On dirait une colline avec un long jardin derrière », dit-elle. C’est la description officielle depuis ce jour-là.
+
+!retenir Avant tout calcul, regardez la forme : cloche, longue queue, deux bosses, ou plate. La règle des 68, 95 et 99,7 % ne vaut que pour la cloche. Deux bosses veulent dire deux populations. Choisissez des tranches rondes.
+
+# Deux grandeurs ensemble | 4
+
+« Quand il pleut, elles restent à la maison », dit Apolline. C’est une phrase d’apicultrice. Côme en fait une question de données : les jours de pluie, les ruches prennent-elles moins de poids ? Pour une fois, il espère que l’ordinateur va simplement donner raison à la patronne.
+
+## Préparer les deux colonnes
+
+\`\`\`python
+import pandas as pd
+
+p = pd.read_csv("pesees.csv", sep=";", parse_dates=["jour"]).sort_values("jour")
+p["gain"] = p.groupby("ruche")["poids"].diff()
+recolte = pd.to_datetime(["2026-06-08", "2026-08-10"])
+p = p[(p["ruche"] != "R17") & ~p["jour"].isin(recolte)]
+
+meteo = pd.read_csv("meteo.csv", sep=";", parse_dates=["jour"])
+jours = (p.groupby("jour")["gain"].mean().round(2).reset_index()
+         .merge(meteo, on="jour", validate="one_to_one"))
+mai = jours[jours["jour"].dt.month == 5]
+print(mai.head(4))
+print(len(mai), "jours")
+\`\`\`
+
+\`\`\`resultat
+         jour  gain  temperature  pluie
+30 2026-05-01  0.73         21.9    0.0
+31 2026-05-02  0.64         20.1    0.0
+32 2026-05-03  0.61         19.0    0.0
+33 2026-05-04  0.82         21.1    0.0
+31 jours
+\`\`\`
+
+Remarquez ce que l’on a écarté, et pourquoi : les jours de récolte, où l’apicultrice enlève le miel, et Zénobie, qui a perdu la moitié de ses habitantes. Ce ne sont pas des effets de la météo.
+
+## Le nuage de points
+
+Avant tout calcul, on **dessine**. Un point par jour.
+
+\`\`\`python
+import matplotlib.pyplot as plt
+
+fig, ax = plt.subplots(figsize=(7, 3.8))
+ax.scatter(mai["pluie"], mai["gain"], color="#0b6fa8", s=45, alpha=0.75, edgecolor="white")
+ax.axhline(0, color="#999999", linewidth=1)
+ax.set_xlabel("Pluie du jour, en mm")
+ax.set_ylabel("Gain moyen par ruche, en kg")
+ax.set_title("En mai, plus il pleut, moins les ruches s'alourdissent")
+plt.show()
+\`\`\`
+
+\`\`\`figure
+ia4/pluie
+Chaque point est un jour de mai. Les jours secs sont à gauche, les jours de grosse pluie à droite.
+\`\`\`
+
+= Nuage de points : Dessin où chaque point a deux mesures : l’une donne sa place à droite, l’autre sa hauteur.
+
+La pente se voit : les points descendent vers la droite. À partir de 8 millimètres, les ruches ne gagnent plus rien.
+
+## Un nombre pour la pente
+
+\`\`\`python
+print(mai[["gain", "pluie", "temperature"]].corr().round(2))
+\`\`\`
+
+\`\`\`resultat
+             gain  pluie  temperature
+gain         1.00  -0.79         0.41
+pluie       -0.79   1.00        -0.43
+temperature  0.41  -0.43         1.00
+\`\`\`
+
+= Corrélation : Nombre entre -1 et 1 qui dit si deux grandeurs varient ensemble, le long d’une droite.
+
+| Valeur | Lecture |
+| Proche de 1 | Elles montent ensemble |
+| Proche de -1 | L’une monte, l’autre descend |
+| Proche de 0 | Pas de lien **en ligne droite** |
+
+Ici, -0,79 entre la pluie et le gain : un lien net, vers le bas. Avec la température, 0,41 : les jours doux sont plutôt meilleurs, mais avec beaucoup d’exceptions.
+
+!attention Il n’existe pas de seuil magique. 0,4 peut être passionnant en médecine et ridicule en physique. Et ce nombre ne dit pas **de combien** ça change : seulement si les points sont bien alignés.
+
+## Le même calcul, sur toute la saison
+
+\`\`\`python
+print("Saison entière :", round(jours["gain"].corr(jours["pluie"]), 2))
+for debut, fin in [("2026-05-01", "2026-05-31"), ("2026-06-22", "2026-07-12"),
+                   ("2026-08-15", "2026-09-30")]:
+    z = jours[jours["jour"].between(debut, fin)]
+    print(debut, "au", fin, ":", round(z["gain"].corr(z["pluie"]), 2))
+\`\`\`
+
+\`\`\`resultat
+Saison entière : -0.25
+2026-05-01 au 2026-05-31 : -0.79
+2026-06-22 au 2026-07-12 : -0.83
+2026-08-15 au 2026-09-30 : -0.39
+\`\`\`
+
+Sur toute la saison, le lien semble presque disparaître. Pourquoi ? Parce qu’en avril et en septembre, il y a peu de fleurs : qu’il pleuve ou non, les ruches ne gagnent presque rien. En mélangeant des périodes différentes, on noie le phénomène.
+
+!retenir Un lien peut être fort dans un groupe et invisible dans le mélange. Cherchez les moments, ou les groupes, où il a une raison d’exister.
+
+## Zéro ne veut pas dire « rien »
+
+\`\`\`python
+import numpy as np
+
+x = pd.Series(np.arange(-5, 6))
+y = x ** 2
+print("Corrélation :", round(x.corr(y), 2))
+print(y.tolist())
+\`\`\`
+
+\`\`\`resultat
+Corrélation : 0.0
+[25, 16, 9, 4, 1, 0, 1, 4, 9, 16, 25]
+\`\`\`
+
+\`y\` dépend **entièrement** de \`x\`. Pourtant, la corrélation est nulle : la courbe descend, puis remonte. C’est pourquoi on dessine d’abord. Un exemple vécu : le miel et la température. Trop froid, les abeilles restent. Trop chaud, elles vont chercher de l’eau. Le meilleur est au milieu.
+
+## Quand un point fait tout
+
+\`\`\`python
+a = pd.DataFrame({"x": [1, 2, 3, 4, 5], "y": [3, 2, 3, 2, 3]})
+print("Cinq points :", round(a["x"].corr(a["y"]), 2))
+b = pd.concat([a, pd.DataFrame({"x": [30], "y": [30]})])
+print("Avec un sixième, très loin :", round(b["x"].corr(b["y"]), 2))
+rangs = b.rank()
+print("Par les rangs :", round(rangs["x"].corr(rangs["y"]), 2))
+\`\`\`
+
+\`\`\`resultat
+Cinq points : 0.0
+Avec un sixième, très loin : 0.99
+Par les rangs : 0.46
+\`\`\`
+
+Un seul point éloigné fabrique une corrélation presque parfaite. En comparant les **rangs** au lieu des valeurs, on se laisse moins impressionner : c’est la corrélation de Spearman. Quand les deux nombres sont très différents, regardez le dessin.
+
+? La corrélation entre l’âge et le temps passé à lire est de 0,02. Peut-on dire que l’âge n’a aucun effet ?
++ Non, le lien peut être en courbe : il faut regarder le nuage
+~ Oui, 0,02 est presque nul
+~ Oui, si l’on a beaucoup de données
+> Les enfants et les retraités lisent peut-être beaucoup, les adultes actifs moins. Une courbe en creux donne une corrélation proche de zéro.
+
+?! Le poids maximum d’une ruche avant la récolte du 10 août annonce-t-il la récolte ? Prenez le poids du 9 août de chaque ruche et ses kilos du 10 août, puis calculez la corrélation.
+> Deux petites tables, une ligne par ruche, reliées par la ruche.
+> \`\`\`python
+> poids = pd.read_csv("pesees.csv", sep=";")
+> avant = poids[poids["jour"] == "2026-08-09"][["ruche", "poids"]]
+> r = pd.read_csv("recoltes.csv", sep=";")
+> aout = r[r["jour"] == "2026-08-10"][["ruche", "kilos"]]
+> z = avant.merge(aout, on="ruche", validate="one_to_one")
+> print(len(z), "ruches, corrélation", round(z["poids"].corr(z["kilos"]), 2))
+> \`\`\`
+> \`\`\`resultat
+> 24 ruches, corrélation 0.99
+> \`\`\`
+> Presque 1. Rien d’étonnant : le miel pèse, et l’on récolte ce que la balance avait vu. La balance permet donc de prévoir la récolte sans ouvrir la ruche.
+
+!scene « Quand il pleut, elles restent à la maison », répète Apolline devant le nuage de points. Côme propose d’écrire : « Corrélation négative de 0,79 en période de miellée. » Ils gardent la première phrase, avec le dessin dessous.
+
+!retenir On dessine le nuage avant de calculer. La corrélation dit si les points s’alignent, pas de combien ça change, ni pourquoi. Un mélange de périodes la cache, un point éloigné la fabrique, une courbe la met à zéro.
+
+# Cause ou hasard | 4
+
+Les ruches du modèle Warré ont donné moins de miel que les Dadant : 17 kilos contre 32. Un vendeur de Dadant serait déjà en train d’imprimer l’affiche. Côme aussi, d’ailleurs. Apolline lui retire doucement la feuille des mains. « Avant d’accuser une boîte en bois, pose-toi trois questions. »
+
+## Les trois questions
+
+%flux Avant de dire « à cause de » : Est-ce le hasard ? > Est-ce autre chose, caché derrière ? > Est-ce dans l’autre sens ?
+
+| Lien observé | L’explication tentante | La vraie |
+| Glaces et coups de soleil | Les glaces brûlent la peau | Le soleil cause les deux |
+| Pompiers et dégâts | Les pompiers abîment tout | Les grands feux attirent plus de pompiers |
+| Clients qui appellent et départs | Le téléphone fait fuir | Les mécontents appellent, puis partent |
+
+= Variable cachée : Troisième grandeur, souvent oubliée, qui agit sur les deux autres et crée un lien entre elles.
+
+## Première question : le hasard
+
+Cinq Warré, dix-neuf Dadant. Et si les ruches étaient toutes pareilles, et que les cinq Warré avaient simplement manqué de chance ? On peut le **tester sans formule**. On mélange les étiquettes au hasard, comme des cartes, et l’on regarde si un tel écart arrive souvent.
+
+\`\`\`python
+import pandas as pd
+import numpy as np
+
+r = pd.read_csv("recoltes.csv", sep=";").groupby("ruche")["kilos"].sum()
+t = pd.read_csv("ruches.csv", sep=";").merge(r, on="ruche")
+m = t.groupby("modele")["kilos"].mean()
+vrai = m["Dadant"] - m["Warré"]
+print(m.round(1).to_dict(), " écart :", round(vrai, 1))
+
+hasard = np.random.default_rng(7)
+kilos = t["kilos"].to_numpy()
+ecarts = []
+for _ in range(5000):
+    melange = hasard.permutation(kilos)
+    ecarts.append(melange[5:].mean() - melange[:5].mean())
+print("Écarts aussi grands par hasard :", round((np.abs(ecarts) >= vrai).mean() * 100, 1), "%")
+\`\`\`
+
+\`\`\`resultat
+{'Dadant': 32.1, 'Warré': 17.1}  écart : 15.0
+Écarts aussi grands par hasard : 5.2 %
+\`\`\`
+
+= Test de permutation : On mélange les étiquettes au hasard des milliers de fois, pour voir si l’écart observé est rare.
+
+Le hasard tout seul fait aussi bien environ cinq fois sur cent. C’est peu, mais ce n’est pas rien. L’usage est de se méfier au-dessus de 5 %. Ici, on est juste sur la ligne : il faut plus de ruches, ou plus d’années, avant de conclure.
+
+= Valeur p : Probabilité d’obtenir un écart au moins aussi grand par le seul hasard, s’il n’y avait en réalité aucune différence.
+
+!attention Une valeur p de 5 % ne veut **pas** dire « 95 % de chances que ce soit vrai ». Elle dit : « si rien ne se passait, on verrait cela une fois sur vingt. » Et si l’on teste vingt idées, l’une d’elles sortira gagnante par pur hasard.
+
+## Deuxième question : autre chose
+
+Les modèles sont-ils répartis pareil entre les sites ?
+
+\`\`\`python
+print(pd.crosstab(t["site"], t["modele"]))
+t["moyenne_site"] = t.groupby("site")["kilos"].transform("mean")
+t["ecart"] = t["kilos"] - t["moyenne_site"]
+print(t.groupby("modele")["ecart"].mean().round(1))
+\`\`\`
+
+\`\`\`resultat
+modele      Dadant  Warré
+site
+Beaufort         5      1
+Berdorf          5      1
+Consdorf         4      2
+Echternach       5      1
+modele
+Dadant     3.9
+Warré    -14.7
+Name: ecart, dtype: float64
+\`\`\`
+
+Deux des cinq Warré sont à Consdorf, le **meilleur** site. Elles étaient donc plutôt avantagées. Quand on compare chaque ruche à ses voisines, l’écart ne disparaît pas : les Warré restent loin derrière. Le site n’explique pas leur retard.
+
+= Toutes choses égales : Comparer des cas qui ne diffèrent que par un seul point, pour isoler son effet.
+
+Reste une piste : une Warré est plus petite. Moins de place, moins de miel ? C’est possible. C’est même une cause très raisonnable. Mais ce fichier ne contient pas la taille des ruches. Un analyste honnête écrit : « Voici ce que j’observe, voici une explication possible, voici ce qu’il faudrait mesurer. »
+
+## Troisième question : le sens
+
+Les ruches très traitées contre le varroa sont en moins bonne santé. Faut-il arrêter de traiter ? Non : on traite **parce qu’**elles sont malades. La cause est dans l’autre sens. Même chose pour « les élèves qui prennent des cours particuliers ont de moins bonnes notes ».
+
+## La preuve : l’expérience
+
+Pour prouver une cause, le plus sûr est d’agir et de comparer.
+
+1. On prend des ruches semblables.
+2. On **tire au sort** celles qui reçoivent le nouveau nourrissement.
+3. On attend, en traitant tout le reste de la même façon.
+4. On compare les deux groupes.
+
+Le tirage au sort est le secret. Il répartit au hasard tout ce que l’on connaît et tout ce que l’on ignore.
+
+\`\`\`python
+tirage = np.random.default_rng(2027)
+noms = t["nom"].to_numpy()
+choisies = tirage.choice(noms, size=12, replace=False)
+print(sorted(choisies.tolist())[:6], "...")
+print(len(choisies), "ruches reçoivent le sirop,", len(noms) - len(choisies), "servent de témoin")
+\`\`\`
+
+\`\`\`resultat
+['Aliénor', 'Berthe', 'Catherine', 'Cléopâtre', 'Guenièvre', 'Isabelle'] ...
+12 ruches reçoivent le sirop, 12 servent de témoin
+\`\`\`
+
+= Groupe témoin : Groupe semblable qui ne reçoit pas le changement. Sans lui, on ne sait pas ce qui serait arrivé de toute façon.
+
+Les sites de vente font la même chose avec deux versions d’une page, l’une à gauche, l’autre à droite. On appelle cela un test A/B.
+
+## Une expérience pour rire
+
+\`\`\`python
+h = np.random.default_rng(3)
+bruit = pd.DataFrame(h.normal(size=(24, 40)))
+c = bruit.corrwith(t["kilos"]).abs().sort_values(ascending=False)
+print("Quarante colonnes de pur hasard. Meilleure corrélation :", round(c.iloc[0], 2))
+print("Colonnes au-dessus de 0,4 :", (c > 0.4).sum())
+\`\`\`
+
+\`\`\`resultat
+Quarante colonnes de pur hasard. Meilleure corrélation : 0.53
+Colonnes au-dessus de 0,4 : 5
+\`\`\`
+
+On a inventé quarante colonnes qui ne veulent rien dire. Certaines « expliquent » quand même la récolte. **Qui cherche assez longtemps trouve toujours quelque chose.** Décidez de la question avant de regarder la réponse.
+
+? Une ville constate que les quartiers avec le plus de médecins ont le plus de malades. Que penser ?
++ Les médecins s’installent sans doute là où il y a beaucoup de patients
+~ Les médecins rendent malade
+~ Il faut moins de médecins
+> La cause est probablement dans l’autre sens, ou bien la taille du quartier explique les deux.
+
+?! Les varroas du mois d’août sont-ils liés à la récolte ? Calculez la corrélation avec toutes les ruches, puis sans Catherine (R05). Que concluez-vous ?
+> Une seule ruche très malade peut créer un lien à elle toute seule.
+> \`\`\`python
+> vi = pd.read_csv("visites.csv", sep=";")
+> a = vi[vi["jour"] == "2026-08-24"].merge(t, on="ruche")
+> print("Toutes :", round(a["varroas"].corr(a["kilos"]), 2))
+> s = a[a["ruche"] != "R05"]
+> print("Sans Catherine :", round(s["varroas"].corr(s["kilos"]), 2))
+> \`\`\`
+> \`\`\`resultat
+> Toutes : -0.18
+> Sans Catherine : 0.1
+> \`\`\`
+> Le petit lien vers le bas venait de Catherine seule. Sans elle, il disparaît. On ne peut rien conclure sur les autres. Cela ne prouve pas que le varroa est sans danger : la visite a eu lieu **après** la récolte.
+
+!scene L’affiche du vendeur de Dadant ne sera pas imprimée. À la place, Apolline achète trois Warré et trois Dadant, et tire les emplacements au sort dans son chapeau. Côme note le tirage. Cannelle mange le chapeau.
+
+!retenir Un lien n’est pas une cause. Trois questions : le hasard, une variable cachée, le sens. Mélanger les étiquettes montre ce que le hasard sait faire. Seule une comparaison tirée au sort, avec un groupe témoin, prouve vraiment.
+
+# Le paradoxe des deux méthodes | 4
+
+Deux façons de préparer les ruches pour l’hiver. La méthode A : du sirop, une isolation, une journée de travail. La méthode B : un peu de sucre, dix minutes. Un cousin d’Apolline a noté deux cents ruches. Résultat : 66 % de survie avec A, 74 % avec B. « Vive le sucre ! » conclut Côme. C’est exactement le contraire qu’il fallait comprendre.
+
+## Le résultat global
+
+\`\`\`python
+import pandas as pd
+
+hiver = pd.DataFrame([
+    ("A", "forte", 20, 18), ("A", "faible", 80, 48),
+    ("B", "forte", 80, 64), ("B", "faible", 20, 10),
+], columns=["methode", "colonie", "ruches", "vivantes"])
+
+g = hiver.groupby("methode")[["ruches", "vivantes"]].sum()
+g["survie"] = (g["vivantes"] / g["ruches"] * 100).round(0)
+print(g)
+\`\`\`
+
+\`\`\`resultat
+         ruches  vivantes  survie
+methode
+A           100        66    66.0
+B           100        74    74.0
+\`\`\`
+
+Cent ruches de chaque côté, huit points d’écart. Cela semble clair.
+
+## Le même résultat, par groupe
+
+\`\`\`python
+hiver["survie"] = (hiver["vivantes"] / hiver["ruches"] * 100).round(0)
+print(hiver.pivot(index="colonie", columns="methode", values="survie"))
+\`\`\`
+
+\`\`\`resultat
+methode     A     B
+colonie
+faible   60.0  50.0
+forte    90.0  80.0
+\`\`\`
+
+Relisez lentement. Chez les colonies **fortes**, A est meilleure : 90 contre 80. Chez les colonies **faibles**, A est meilleure aussi : 60 contre 50. La méthode A gagne partout, et perd au total.
+
+= Paradoxe de Simpson : Situation où chaque groupe dit une chose, et le total dit le contraire.
+
+## Comment est-ce possible ?
+
+\`\`\`python
+print(hiver.pivot(index="colonie", columns="methode", values="ruches"))
+\`\`\`
+
+\`\`\`resultat
+methode   A   B
+colonie
+faible   80  20
+forte    20  80
+\`\`\`
+
+Voilà l’explication. Le cousin est un homme de bon sens : il a gardé la méthode longue, A, pour les ruches **faibles**, celles qui en avaient besoin. Il a mis B sur les fortes, qui auraient survécu de toute façon. La méthode A a donc hérité de presque tous les cas difficiles.
+
+%matrice Qui a reçu quoi ? : A et forte = 20 ruches, 90 % > B et forte = 80 ruches, 80 % > A et faible = 80 ruches, 60 % > B et faible = 20 ruches, 50 %
+
+C’est la même histoire que les hôpitaux. Le meilleur hôpital du pays peut avoir le plus de décès : on lui envoie les cas les plus graves.
+
+## Comparer à groupes égaux
+
+La solution : imaginer que les deux méthodes ont reçu le **même** mélange de ruches. Dans l’ensemble, il y a cent fortes et cent faibles, donc moitié moitié.
+
+\`\`\`python
+parts = hiver.groupby("colonie")["ruches"].sum() / hiver["ruches"].sum()
+grille = hiver.pivot(index="colonie", columns="methode", values="survie")
+print(parts)
+print("Survie à mélange égal :")
+print(grille.mul(parts, axis=0).sum())
+\`\`\`
+
+\`\`\`resultat
+colonie
+faible    0.5
+forte     0.5
+Name: ruches, dtype: float64
+Survie à mélange égal :
+methode
+A    75.0
+B    65.0
+dtype: float64
+\`\`\`
+
+= Standardisation : Recalculer des moyennes comme si tous les groupes avaient la même composition.
+
+A : 75 %. B : 65 %. Dix points d’écart, dans l’autre sens. C’est ce nombre-là qui répond à la question « quelle méthode choisir pour ma ruche ? ».
+
+## Le reconnaître dans la vraie vie
+
+| Situation | Le total dit | Le détail dit |
+| Salaires | Le salaire moyen baisse | Chacun a été augmenté, mais on a embauché des débutants |
+| Site internet | La conversion baisse | Elle monte sur téléphone et sur ordinateur, mais il y a plus de téléphones |
+| École | L’école X est moins bonne | Elle accueille plus d’élèves en difficulté |
+
+\`\`\`python
+paie = pd.DataFrame({"annee": [2025] * 3 + [2026] * 5,
+                     "poste": ["cadre", "cadre", "débutant"] + ["cadre", "cadre"] + ["débutant"] * 3,
+                     "salaire": [5000, 5000, 2800, 5200, 5200, 2900, 2900, 2900]})
+print(paie.groupby("annee")["salaire"].mean().round(0))
+print(paie.pivot_table(index="poste", columns="annee", values="salaire"))
+\`\`\`
+
+\`\`\`resultat
+annee
+2025    4267.0
+2026    3820.0
+Name: salaire, dtype: float64
+annee       2025    2026
+poste
+cadre     5000.0  5200.0
+débutant  2800.0  2900.0
+\`\`\`
+
+Tout le monde a été augmenté. Le salaire moyen baisse. Les deux phrases sont exactes. Celle que l’on choisit de publier dit beaucoup sur celui qui la publie.
+
+## Le réflexe
+
+1. Une moyenne a bougé : demandez si la **composition** a bougé.
+2. Coupez par les groupes qui comptent : site, âge, produit, taille.
+3. Si tous les groupes disent le contraire du total, montrez les groupes.
+4. Pour décider, comparez à mélange égal.
+
+!attention Couper en groupes n’est pas toujours la bonne réponse. Il faut couper selon quelque chose qui existait **avant** le choix, comme la force de la colonie en septembre. Pas selon ce qui a été causé par le choix.
+
+? Une boutique voit son panier moyen baisser de 30 à 26 €. Les paniers montent pourtant chez les habitués **et** chez les nouveaux clients. Pourquoi ?
++ Il y a beaucoup plus de nouveaux clients, qui achètent moins
+~ Il y a une erreur de calcul
+~ Les habitués dépensent moins
+> La part des petits paniers a augmenté. C’est même une bonne nouvelle : des nouveaux arrivent.
+
+?! Deux vendeurs. Rita : 9 ventes sur 10 clients simples, 30 sur 90 clients difficiles. Omar : 72 sur 90 simples, 2 sur 10 difficiles. Qui a le meilleur taux au total ? Et par type de client ?
+> On construit la table, puis on calcule les deux vues.
+> \`\`\`python
+> v = pd.DataFrame([("Rita", "simple", 10, 9), ("Rita", "difficile", 90, 30),
+>                   ("Omar", "simple", 90, 72), ("Omar", "difficile", 10, 2)],
+>                  columns=["qui", "type", "clients", "ventes"])
+> s = v.groupby("qui")[["clients", "ventes"]].sum()
+> print((s["ventes"] / s["clients"] * 100).round(0))
+> v["taux"] = (v["ventes"] / v["clients"] * 100).round(0)
+> print(v.pivot(index="type", columns="qui", values="taux"))
+> \`\`\`
+> \`\`\`resultat
+> qui
+> Omar    74.0
+> Rita    39.0
+> dtype: float64
+> qui        Omar  Rita
+> type
+> difficile  20.0  33.0
+> simple     80.0  90.0
+> \`\`\`
+> Omar semble presque deux fois meilleur. Rita fait mieux avec chaque type de client. On lui donne simplement tous les clients difficiles, et sans doute pas par hasard.
+
+!scene Le cousin d’Apolline reçoit un appel. Il garde sa journée de travail et son isolation. « Je savais bien que le sucre, c’était trop facile », dit-il. On entend quelqu’un ranger dix kilos de sucre.
+
+!retenir Un total peut dire le contraire de chacun de ses groupes, quand les groupes n’ont pas la même taille des deux côtés. Devant un écart, regardez la composition, montrez les groupes, et comparez à mélange égal.
+
+# Un échantillon et sa marge | 4
+
+« Combien donnera une ruche l’an prochain ? » demande la banquière à Apolline. « 29 kilos », répond Côme, qui a calculé la moyenne. « Entre 20 et 40, selon l’année, selon le bon Dieu et selon les tilleuls », corrige Apolline. La banquière note les deux réponses. Elle fait plus confiance à la seconde.
+
+## Une partie, pas le tout
+
+= Population : Ensemble complet auquel on s’intéresse, par exemple toutes les ruches de la région.
+= Échantillon : Partie que l’on a pu mesurer.
+
+Nos 24 ruches sont un échantillon. Avec 24 autres ruches, la moyenne aurait été un peu différente. De combien ? C’est la question de la **marge**.
+
+## Rejouer le tirage
+
+L’idée est magnifique de simplicité. On ne peut pas acheter 24 autres ruches. Mais on peut **tirer au sort 24 ruches parmi les nôtres**, en remettant chaque ruche dans le chapeau après l’avoir tirée. On recommence des milliers de fois, et l’on regarde comment la moyenne bouge.
+
+\`\`\`python
+import pandas as pd
+import numpy as np
+
+k = pd.read_csv("recoltes.csv", sep=";").groupby("ruche")["kilos"].sum().to_numpy()
+hasard = np.random.default_rng(11)
+
+un = hasard.choice(k, size=24, replace=True)
+print("Un tirage :", round(un.mean(), 1))
+
+moyennes = hasard.choice(k, size=(10000, 24), replace=True).mean(axis=1)
+bas, haut = np.quantile(moyennes, [0.025, 0.975])
+print("Moyenne mesurée :", round(k.mean(), 1))
+print("95 % des tirages :", round(bas, 1), "à", round(haut, 1))
+\`\`\`
+
+\`\`\`resultat
+Un tirage : 26.7
+Moyenne mesurée : 29.0
+95 % des tirages : 23.1 à 35.3
+\`\`\`
+
+= Rééchantillonnage : Tirer au sort, avec remise, dans ses propres données pour voir comment un résultat varie. En anglais, bootstrap.
+= Intervalle de confiance : Fourchette de valeurs plausibles pour le vrai nombre, compte tenu de la taille de l’échantillon.
+
+La bonne réponse à la banquière est donc : « environ 29 kilos en moyenne par ruche, plutôt entre 23 et 35 ». Et encore, cela ne parle que d’**une** année.
+
+\`\`\`python
+import matplotlib.pyplot as plt
+
+fig, ax = plt.subplots(figsize=(7, 3.2))
+ax.hist(moyennes, bins=50, color="#9cc9e3")
+for x in (bas, haut):
+    ax.axvline(x, color="#0b6fa8", linewidth=1.5, linestyle="--")
+ax.axvline(k.mean(), color="#d8232a", linewidth=2)
+ax.set_yticks([])
+ax.set_xlabel("Moyenne de 24 ruches tirées au sort, en kg")
+ax.set_title("Dix mille façons de tirer 24 ruches")
+plt.show()
+\`\`\`
+
+\`\`\`figure
+ia4/tirages
+Trait rouge : notre moyenne. Entre les deux traits bleus : 95 % des tirages.
+\`\`\`
+
+Regardez la forme : une belle cloche. Pourtant, les récoltes elles-mêmes n’en étaient pas une. Les moyennes de beaucoup de valeurs finissent presque toujours en cloche. C’est l’une des plus belles surprises des statistiques.
+
+## Plus on mesure, plus on est sûr
+
+\`\`\`python
+c = pd.read_csv("commandes.csv", sep=";").merge(pd.read_csv("produits.csv", sep=";"), on="code")
+montant = (c["quantite"] * c["prix"]).to_numpy()
+for n in (10, 40, 160, 640):
+    m = hasard.choice(montant, size=(4000, n)).mean(axis=1)
+    b, h = np.quantile(m, [0.025, 0.975])
+    print(f"{n:4} commandes : de {b:5.1f} à {h:5.1f}, largeur {h - b:4.1f}")
+\`\`\`
+
+\`\`\`resultat
+  10 commandes : de  14.6 à  42.5, largeur 28.0
+  40 commandes : de  19.4 à  33.5, largeur 14.2
+ 160 commandes : de  22.3 à  29.3, largeur  7.0
+ 640 commandes : de  23.8 à  27.4, largeur  3.6
+\`\`\`
+
+Quand la taille est multipliée par quatre, la largeur est divisée par **deux** seulement. La précision coûte cher : pour être deux fois plus précis, il faut quatre fois plus de données.
+
+%barres Largeur de la marge selon le nombre de commandes : 10 commandes 28 € > 40 commandes 14 € > 160 commandes 7 € > 640 commandes 3,6 €
+
+## Comparer deux groupes
+
+Un client du marché dépense-t-il plus qu’un client du site ?
+
+\`\`\`python
+marche = montant[c["canal"] == "marché"]
+site = montant[c["canal"] == "site"]
+print("Écart mesuré :", round(marche.mean() - site.mean(), 2), "€")
+d = (hasard.choice(marche, size=(5000, len(marche))).mean(axis=1)
+     - hasard.choice(site, size=(5000, len(site))).mean(axis=1))
+print("Fourchette :", np.quantile(d, [0.025, 0.975]).round(1).tolist())
+print("Le marché gagne dans", round((d > 0).mean() * 100), "% des tirages")
+\`\`\`
+
+\`\`\`resultat
+Écart mesuré : 1.56 €
+Fourchette : [-3.3, 6.7]
+Le marché gagne dans 73 % des tirages
+\`\`\`
+
+L’écart mesuré est de 1,56 euro. Mais la fourchette va d’environ -3 à +7 : elle contient **zéro**. On ne peut pas dire lequel dépense le plus. Le titre « Les clients du marché dépensent plus ! » serait faux, ou du moins jamais prouvé.
+
+!retenir Si la fourchette d’une différence contient zéro, on écrit : « pas de différence démontrée ». Ce n’est pas la même chose que « aucune différence ».
+
+## Ce que la marge ne dit pas
+
+La fourchette mesure **le hasard du tirage**, et rien d’autre. Elle ne corrige pas un mauvais échantillon.
+
+| Échantillon | Pourquoi il trompe |
+| Les clients qui ont répondu à l’enquête | Les autres ne sont pas pareils |
+| Les entreprises qui existent encore | Celles qui ont fermé sont absentes |
+| Les ventes de juillet | Décembre est un autre monde |
+| Les amis de Zélie | Ils aiment tous Zélie |
+
+= Biais de sélection : Défaut d’un échantillon qui ne ressemble pas à la population, parce qu’une partie avait moins de chances d’y être.
+
+Un million de réponses mal choisies valent moins que mille bien tirées au sort. Et 24 ruches bien suivies valent mieux que mille devinées.
+
+? Une enquête auprès de 100 personnes donne 52 % de oui. La fourchette va de 42 à 62 %. Que peut-on écrire ?
++ L’enquête ne permet pas de dire si le oui est majoritaire
+~ Le oui est majoritaire
+~ Le oui et le non sont à égalité
+> La fourchette contient 50 %. Avec si peu de réponses, les deux réponses restent possibles.
+
+?! Calculez la **médiane** des montants de commande et sa fourchette à 95 %, avec 5 000 tirages et \`np.random.default_rng(5)\`. Pourquoi le rééchantillonnage est-il si pratique ici ?
+> La même recette marche pour n’importe quel nombre : il suffit de remplacer \`mean\` par \`median\`.
+> \`\`\`python
+> g = np.random.default_rng(5)
+> t = np.median(g.choice(montant, size=(5000, len(montant))), axis=1)
+> print("Médiane :", np.median(montant))
+> print("Fourchette :", np.quantile(t, [0.025, 0.975]).tolist())
+> \`\`\`
+> \`\`\`resultat
+> Médiane : 18.0
+> Fourchette : [15.0, 19.5]
+> \`\`\`
+> Aucune formule à apprendre. On rejoue, on regarde. Cela marche pour une médiane, un quantile, un écart ou un rapport.
+
+!scene La banquière signe. « La plupart des gens me donnent un seul chiffre, dit-elle. Vous êtes les premiers à me dire de combien vous pouvez vous tromper. » Côme rougit. Apolline lui offre un pot. Entre 480 et 520 grammes.
+
+!retenir Un résultat calculé sur un échantillon se donne avec sa fourchette. On la trouve en rejouant le tirage. Quatre fois plus de données, deux fois plus de précision. Et aucune marge ne répare un échantillon mal choisi.
+
+# Un dessin, pièce par pièce | 4
+
+« Fais-moi un beau dessin des ventes », demande Apolline. Côme tape une ligne et obtient une courbe bleue sans titre, sans unité, avec des dates couchées les unes sur les autres. « C’est beau, dit Zélie, on dirait une radiographie. » Il est temps d’apprendre le nom des pièces.
+
+## La feuille et le cadre
+
+\`\`\`python
+import pandas as pd
+import matplotlib.pyplot as plt
+
+commandes = pd.read_csv("commandes.csv", sep=";", parse_dates=["jour"])
+produits = pd.read_csv("produits.csv", sep=";")
+ventes = commandes.merge(produits, on="code")
+ventes["montant"] = ventes["quantite"] * ventes["prix"]
+par_mois = ventes.groupby(ventes["jour"].dt.month)["montant"].sum()
+
+fig, ax = plt.subplots()
+ax.plot(par_mois.index, par_mois)
+plt.show()
+\`\`\`
+
+\`\`\`figure
+ia4/brut
+Le dessin le plus court possible. Il manque presque tout.
+\`\`\`
+
+= Figure : La feuille entière, avec sa taille. On l’appelle fig.
+= Axes : Un cadre de dessin posé sur la feuille, avec ses deux échelles. On l’appelle ax. Une feuille peut en contenir plusieurs.
+
+Presque toutes les instructions commencent par \`ax.\` : c’est dans le cadre que l’on dessine.
+
+## Habiller le cadre
+
+| Instruction | Ce qu’elle fait |
+| \`ax.set_title("…")\` | Le titre |
+| \`ax.set_xlabel("…")\` | Le nom de l’échelle du bas |
+| \`ax.set_ylabel("…")\` | Le nom de l’échelle de gauche |
+| \`ax.set_xticks(places, noms)\` | Les repères et leurs textes |
+| \`ax.set_ylim(bas, haut)\` | Les bornes |
+| \`ax.text(x, y, "…")\` | Un mot à un endroit précis |
+| \`ax.axhline(y)\` | Une ligne horizontale |
+
+\`\`\`python
+NOMS = ["mars", "avr.", "mai", "juin", "juil.", "août", "sept.", "oct.", "nov."]
+
+fig, ax = plt.subplots(figsize=(7, 3.6))
+ax.plot(par_mois.index, par_mois, color="#0b6fa8", linewidth=2, marker="o")
+ax.set_xticks(par_mois.index, NOMS)
+ax.set_ylim(0, 2300)
+ax.set_ylabel("Ventes, en euros")
+ax.set_title("Ventes des Ruchers du Müllerthal, mars à novembre 2026")
+sommet = par_mois.idxmax()
+ax.annotate(f"{par_mois.max():.0f} €", (sommet, par_mois.max()),
+            xytext=(0, 8), textcoords="offset points", ha="center")
+plt.show()
+\`\`\`
+
+\`\`\`figure
+ia4/habille
+Le même dessin, habillé : un titre, une unité, des mois lisibles, et une seule valeur écrite.
+\`\`\`
+
+Les deux dessins contiennent les mêmes neuf nombres. Le second se comprend sans explication. Voilà ce que l’on paie, en huit lignes.
+
+!retenir Trois choses sont obligatoires sur tout dessin : un **titre**, une **unité** sur les échelles, et la **période** ou la source.
+
+## Les quatre verbes du dessin
+
+| Verbe | Dessine | Exemple |
+| \`ax.plot(x, y)\` | Une ligne | Le poids d’une ruche |
+| \`ax.bar(noms, y)\`, \`ax.barh\` | Des barres | Les ventes par produit |
+| \`ax.scatter(x, y)\` | Des points | La pluie et le gain |
+| \`ax.hist(valeurs)\` | Une distribution | Les montants |
+
+## Écrire les nombres à la française
+
+\`\`\`python
+def euros(x, _=None):
+    return f"{x:,.0f} €".replace(",", " ")
+
+print(euros(1234567.8))
+top = ventes.groupby("famille")["montant"].sum().sort_values()
+
+fig, ax = plt.subplots(figsize=(7, 3.4))
+barres = ax.barh(top.index, top, color="#0b6fa8", height=0.6)
+ax.bar_label(barres, labels=[euros(x) for x in top], padding=4)
+ax.set_xticks([])
+ax.spines["bottom"].set_visible(False)
+ax.tick_params(length=0)
+ax.set_title("Ventes par famille, 2026")
+plt.show()
+\`\`\`
+
+\`\`\`resultat
+1 234 568 €
+\`\`\`
+
+\`\`\`figure
+ia4/familles
+Quand la valeur est écrite au bout de chaque barre, l'échelle du bas ne sert plus à rien.
+\`\`\`
+
+\`bar_label\` écrit les valeurs au bout des barres. On retire alors l’échelle : dire deux fois la même chose fatigue l’œil.
+
+## Enregistrer
+
+\`\`\`python
+fig.savefig("familles.png", dpi=200, bbox_inches="tight")
+fig.savefig("familles.svg", bbox_inches="tight")
+
+from pathlib import Path
+print(sorted(p.name for p in Path(".").glob("familles.*")))
+\`\`\`
+
+\`\`\`resultat
+['familles.png', 'familles.svg']
+\`\`\`
+
+| Format | Pour quoi |
+| PNG, 200 points | Un courriel, un document |
+| SVG ou PDF | L’impression : net à toutes les tailles |
+| JPG | Les photos, jamais les dessins |
+
+!attention \`plt.show()\` affiche, puis oublie le dessin dans certains outils. Appelez \`savefig\` **avant** \`show\`, sinon vous enregistrez une feuille blanche. C’est l’erreur de débutant la plus répandue de tout matplotlib.
+
+## Le raccourci de pandas
+
+\`par_mois.plot()\` dessine en un mot. C’est parfait pour **regarder** pendant que l’on travaille. Pour **montrer**, on revient à \`fig, ax\`, qui permet de tout régler. Les deux se marient : \`par_mois.plot(ax=ax)\`.
+
+? Vous ouvrez l’image enregistrée : elle est blanche. Quelle est la cause la plus probable ?
++ \`savefig\` a été écrit après \`show\`
+~ Le fichier est trop lourd
+~ La couleur choisie est le blanc
+> Une fois le dessin affiché, une nouvelle feuille vide prend sa place. On enregistre avant d’afficher.
+
+?! Dessinez les kilos récoltés par site, en barres horizontales, du plus petit au plus grand, avec la valeur au bout de chaque barre et un titre qui donne l’année.
+> On trie avant de dessiner : avec \`barh\`, la première barre est en bas.
+> \`\`\`python
+> r = pd.read_csv("recoltes.csv", sep=";").merge(
+>     pd.read_csv("ruches.csv", sep=";"), on="ruche")
+> s = r.groupby("site")["kilos"].sum().sort_values()
+> fig, ax = plt.subplots(figsize=(7, 2.8))
+> b = ax.barh(s.index, s, color="#0b6fa8", height=0.6)
+> ax.bar_label(b, labels=[f"{x:.0f} kg" for x in s], padding=4)
+> ax.set_xticks([])
+> ax.spines["bottom"].set_visible(False)
+> ax.set_title("Miel récolté par site en 2026")
+> plt.show()
+> \`\`\`
+> \`\`\`figure
+> ia4/sites
+> Consdorf en tête, avec plus du tiers de la récolte.
+> \`\`\`
+
+!scene Le deuxième dessin part au mur, à la place de la radiographie. « Maintenant, je comprends novembre, dit Zélie. Les gens font leurs réserves de miel pour l’hiver. » Elle a raison : 124 pots, le record de l’année. Et elle a trouvé toute seule. C’est à cela que l’on reconnaît un bon dessin.
+
+!retenir \`fig\` est la feuille, \`ax\` le cadre. On dessine avec \`plot\`, \`bar\`, \`scatter\` ou \`hist\`, puis on habille : titre, unités, repères lisibles. On enregistre avant d’afficher.
+
+# Le bon dessin pour la bonne question | 4
+
+Zélie adore les camemberts. « Et puis, c’est rond, c’est gentil. » Elle en a fait un pour les ventes, avec dix parts, dix couleurs et une légende de dix lignes. Apolline cherche le miel de tilleul pendant quarante secondes. Elle le trouve. Il est entre le savon et l’hydromel, ou bien c’est la bougie.
+
+## La question d’abord
+
+Un dessin répond à **une** question. C’est elle qui choisit la forme, jamais l’envie.
+
+| La question | Le dessin |
+| Comment cela change-t-il dans le temps ? | Une ligne |
+| Qui est plus grand que qui ? | Des barres, triées |
+| Comment les valeurs se répartissent-elles ? | Un histogramme, une boîte |
+| Deux grandeurs vont-elles ensemble ? | Un nuage de points |
+| Quelle part du total ? | Des barres, en pourcentage |
+| Avant et après ? | Deux points reliés |
+| Un seul nombre compte ? | Ce nombre, écrit en grand |
+
+La dernière ligne est la plus oubliée. « 13 730 euros de ventes » n’a pas besoin de graphique.
+
+## Pourquoi pas le camembert ?
+
+L’œil humain compare très bien des **longueurs**, et assez mal des **angles**. Voyez vous-même.
+
+\`\`\`python
+import matplotlib.pyplot as plt
+
+parts = {"A": 22, "B": 20, "C": 19, "D": 21, "E": 18}
+fig, (g, d) = plt.subplots(1, 2, figsize=(7.5, 3))
+g.pie(parts.values(), labels=parts.keys(),
+      colors=["#0b6fa8", "#4d9cc7", "#9cc9e3", "#c9d6de", "#7f97a6"],
+      wedgeprops=dict(edgecolor="white", linewidth=2))
+g.set_title("Qui est le deuxième ?")
+tri = sorted(parts.items(), key=lambda x: x[1])
+d.barh([k for k, _ in tri], [v for _, v in tri], color="#0b6fa8", height=0.6)
+d.set_title("Et maintenant ?")
+d.set_xlabel("%")
+plt.show()
+\`\`\`
+
+\`\`\`figure
+ia4/camembert
+Les mêmes cinq nombres. À gauche on hésite, à droite on lit.
+\`\`\`
+
+Un camembert reste acceptable dans un seul cas : deux ou trois parts, très différentes, avec leur nombre écrit dessus. Au-delà, des barres.
+
+## Le temps : une ligne
+
+\`\`\`python
+import pandas as pd
+
+p = pd.read_csv("pesees.csv", sep=";", parse_dates=["jour"])
+large = p.pivot(index="jour", columns="ruche", values="poids")
+
+fig, ax = plt.subplots(figsize=(7, 3.6))
+for ruche, nom, couleur in [("R22", "Guenièvre", "#0b6fa8"), ("R05", "Catherine", "#d8232a")]:
+    ax.plot(large.index, large[ruche], color=couleur, linewidth=2)
+    ax.text(large.index[-1] + pd.Timedelta(days=3), large[ruche].iloc[-1], nom,
+            color=couleur, va="center")
+ax.set_ylabel("Poids, en kg")
+ax.set_title("Deux ruches, un même été")
+ax.set_xticks([pd.Timestamp(2026, m, 1) for m in range(4, 10)],
+              ["avril", "mai", "juin", "juil.", "août", "sept."])
+plt.show()
+\`\`\`
+
+\`\`\`figure
+ia4/duo
+Le nom est écrit au bout de chaque ligne. Pas de légende à chercher.
+\`\`\`
+
+Une ligne relie des points qui se **suivent**. Relier par une ligne « Berdorf, Beaufort, Consdorf » n’aurait aucun sens : il n’y a rien entre deux villages, sauf des vaches.
+
+## Comparer : des barres, et triées
+
+Trois règles simples valent mieux qu’un long discours.
+
+1. Les barres partent de **zéro**. Toujours. Leur longueur est le message.
+2. Elles sont **triées** par taille, sauf si les noms ont un ordre naturel, comme les mois.
+3. Elles sont **horizontales** si les noms sont longs.
+
+\`\`\`python
+c = pd.read_csv("commandes.csv", sep=";").merge(pd.read_csv("produits.csv", sep=";"), on="code")
+s = (c["quantite"] * c["prix"]).groupby(c["produit"]).sum().sort_values()
+part = s / s.sum() * 100
+
+fig, ax = plt.subplots(figsize=(7, 4))
+b = ax.barh(part.index, part, color="#0b6fa8", height=0.65)
+ax.bar_label(b, labels=[f"{x:.0f} %" for x in part], padding=4)
+ax.set_xticks([])
+ax.spines["bottom"].set_visible(False)
+ax.tick_params(length=0)
+ax.set_title("Part de chaque produit dans les ventes de 2026")
+plt.show()
+\`\`\`
+
+\`\`\`figure
+ia4/parts
+Le camembert de Zélie, en mieux. Le miel de tilleul se trouve en une seconde.
+\`\`\`
+
+## Comparer deux moments
+
+Pour « avant et après », deux points reliés suffisent.
+
+\`\`\`python
+v = pd.read_csv("visites.csv", sep=";").pivot(index="ruche", columns="jour", values="varroas")
+juin, aout = v["2026-06-22"], v["2026-08-24"]
+noms = pd.read_csv("ruches.csv", sep=";").set_index("ruche")["nom"]
+haut = aout.nlargest(5).index[::-1]
+
+fig, ax = plt.subplots(figsize=(7, 3))
+for i, r in enumerate(haut):
+    ax.plot([juin[r], aout[r]], [i, i], color="#c3ced6", linewidth=3, zorder=1)
+ax.scatter(juin[haut], range(5), color="#9cc9e3", s=70, label="22 juin")
+ax.scatter(aout[haut], range(5), color="#d8232a", s=70, label="24 août")
+ax.set_yticks(range(5), noms[haut])
+ax.set_xlabel("Varroas comptés")
+ax.legend(frameon=False, loc="lower right")
+ax.set_title("Les cinq ruches les plus touchées")
+plt.show()
+\`\`\`
+
+\`\`\`figure
+ia4/varroas
+La longueur du trait gris montre la hausse. Catherine saute aux yeux.
+\`\`\`
+
+? Vous voulez montrer la part du loyer dans les dépenses de six ménages. Que choisissez-vous ?
++ Six barres horizontales triées, en pourcentage
+~ Six camemberts côte à côte
+~ Une ligne qui relie les six ménages
+> On compare des parts entre ménages : des longueurs côte à côte. Comparer des angles d’un rond à l’autre est presque impossible.
+
+?! Quel dessin pour chaque question ? 1) Le poids d’une ruche est-il monté au printemps ? 2) Les clients anciens dépensent-ils plus ? 3) Combien de commandes au total ? 4) Quels canaux vendent le plus ? 5) Les délais sont-ils réguliers ?
+> 1) Une ligne : c’est du temps.
+> 2) Un nuage de points : l’ancienneté en bas, la dépense à gauche.
+> 3) Un nombre écrit en grand, sans dessin.
+> 4) Des barres triées.
+> 5) Un histogramme ou une boîte : c’est une question d’étalement.
+
+!scene Zélie accepte les barres, à une condition. Côme cède : le fond du titre sera décoré d’une petite tranche de camembert. Un vrai. Il y a des limites à ce qu’un graphique peut enlever à une personne.
+
+!retenir La question choisit le dessin. Le temps : une ligne. Comparer : des barres triées, qui partent de zéro. Répartir : un histogramme. Relier deux grandeurs : un nuage. Et quand un seul nombre compte, on l’écrit en grand.
+
+# Un dessin que l’on lit d’un coup | 4
+
+Six ruches, six couleurs, une légende, un quadrillage, un fond gris, un titre qui dit « Poids ». Côme est fier. Apolline regarde, penche la tête, la penche de l’autre côté. « Tu veux me dire quoi ? » Il répond : « Que Catherine va mal. » Elle répond : « Alors, écris-le. »
+
+## Le titre dit le message
+
+| Titre qui décrit | Titre qui parle |
+| Poids des ruches | Catherine ne grossit presque plus depuis juillet |
+| Ventes par mois | Juillet et novembre sont nos deux grands mois |
+| Résultats de l’enquête | Neuf clients sur dix reviendraient |
+
+Si vous n’arrivez pas à écrire la phrase, c’est que vous n’avez pas encore trouvé ce que montre le dessin. Continuez à chercher. Le nom de la grandeur et l’unité vont dans une petite ligne en dessous, ou sur l’échelle.
+
+## La couleur montre du doigt
+
+\`\`\`python
+import pandas as pd
+import matplotlib.pyplot as plt
+
+p = pd.read_csv("pesees.csv", sep=";", parse_dates=["jour"])
+berdorf = ["R01", "R02", "R03", "R04", "R05", "R06"]
+large = p[p["ruche"].isin(berdorf)].pivot(index="jour", columns="ruche", values="poids")
+z = large.loc["2026-06-10":"2026-08-09"]
+z = z - z.iloc[0]
+
+fig, ax = plt.subplots(figsize=(7, 3.8))
+for r in berdorf[:4] + ["R06"]:
+    ax.plot(z.index, z[r], color="#c3ced6", linewidth=1.8)
+ax.plot(z.index, z["R05"], color="#d8232a", linewidth=2.8)
+fin = z.index[-1] + pd.Timedelta(days=1)
+ax.text(fin, z["R05"].iloc[-1], "Catherine", color="#d8232a", va="center", weight="bold")
+ax.text(fin, z["R03"].iloc[-1], "ses voisines", color="#6b7a85", va="center")
+ax.set_title("Cet été, Catherine est restée loin derrière ses voisines",
+             loc="left", weight="bold")
+ax.set_ylabel("Kilos gagnés depuis le 10 juin")
+ax.xaxis.set_major_locator(plt.matplotlib.dates.DayLocator(bymonthday=[10, 25]))
+ax.xaxis.set_major_formatter(plt.matplotlib.dates.DateFormatter("%d/%m"))
+plt.show()
+\`\`\`
+
+\`\`\`figure
+ia4/catherine
+Une seule ligne en couleur. Le regard y va tout seul.
+\`\`\`
+
+Cinq lignes en gris, une en rouge. Le gris ne supprime rien : il met en arrière-plan. La couleur devient un doigt pointé.
+
+!retenir Une couleur vive par dessin, pour ce dont on parle. Tout le reste en gris.
+
+## Ce que l’on enlève
+
+Un bon dessin est souvent un dessin auquel on a retiré quelque chose.
+
+| On enlève | Parce que |
+| Le cadre en haut et à droite | Il n’apprend rien |
+| La légende, si l’on peut écrire au bout des lignes | L’œil ne fait plus d’aller-retour |
+| Le quadrillage foncé | Il passe devant les données |
+| Les ombres, les effets 3D | Ils déforment les longueurs |
+| Une valeur sur chaque point | On n’en écrit que deux ou trois |
+
+## Pour tous les yeux
+
+Environ un homme sur douze distingue mal certaines couleurs, souvent le rouge et le vert. Quatre précautions suffisent.
+
+1. Préférez **bleu et orange**, ou bleu et rouge, à rouge et vert.
+2. Ne comptez pas sur la couleur seule : ajoutez un nom, un trait en pointillés, une forme.
+3. Vérifiez en noir et blanc : le dessin doit rester lisible une fois photocopié.
+4. Écrivez assez gros : un texte illisible au fond de la salle est absent.
+
+\`\`\`python
+def gris(hexa):
+    r, v, b = (int(hexa[i:i + 2], 16) for i in (1, 3, 5))
+    return round(0.299 * r + 0.587 * v + 0.114 * b)
+
+for nom, c in [("rouge", "#d62728"), ("vert", "#2ca02c"), ("bleu", "#0b6fa8"), ("ciel", "#9cc9e3")]:
+    print(f"{nom:6} {c}  gris {gris(c)} sur 255")
+\`\`\`
+
+\`\`\`resultat
+rouge  #d62728  gris 91 sur 255
+vert   #2ca02c  gris 112 sur 255
+bleu   #0b6fa8  gris 88 sur 255
+ciel   #9cc9e3  gris 191 sur 255
+\`\`\`
+
+Cette petite fonction calcule le gris que donnera une photocopieuse. Le bleu et le bleu ciel sont très éloignés : ils resteront distincts. Plus deux nombres sont proches, plus les deux couleurs se confondront.
+
+## Une fonction pour le style de la maison
+
+Pour que tous les dessins se ressemblent, on écrit le style une fois.
+
+\`\`\`python
+BLEU, CIEL, ROUGE, GRIS = "#0b6fa8", "#9cc9e3", "#d8232a", "#c3ced6"
+
+def cadre(titre, unite="", taille=(7, 3.4)):
+    """Une feuille aux couleurs de la maison."""
+    fig, ax = plt.subplots(figsize=taille)
+    ax.set_title(titre, loc="left", weight="bold")
+    ax.set_ylabel(unite)
+    ax.tick_params(length=0)
+    return fig, ax
+
+v = pd.read_csv("commandes.csv", sep=";", parse_dates=["jour"]).merge(
+    pd.read_csv("produits.csv", sep=";"), on="code")
+m = (v["quantite"] * v["prix"]).groupby(v["jour"].dt.month).sum()
+fig, ax = cadre("Juillet et novembre sont nos deux grands mois", "Ventes, en euros")
+ax.bar(range(len(m)), m, width=0.65, color=[ROUGE if x > 1900 else CIEL for x in m])
+ax.set_xticks(range(len(m)), ["mars", "avr.", "mai", "juin", "juil.", "août", "sept.", "oct.", "nov."])
+plt.show()
+\`\`\`
+
+\`\`\`figure
+ia4/novembre
+Une fonction de cinq lignes, et tous les dessins de la maison se ressemblent.
+\`\`\`
+
+Un rapport où chaque dessin a le même air inspire confiance. Le lecteur apprend à lire le premier, et connaît déjà les suivants.
+
+? Vous présentez douze départements, et le vôtre est le sujet. Combien de couleurs vives ?
++ Une, pour le vôtre, et du gris pour les onze autres
+~ Douze, une par département
+~ Aucune
+> Douze couleurs demandent une légende et un effort. Une seule montre du doigt.
+
+?! Améliorez ce dessin décrit en mots : barres verticales, dans l’ordre alphabétique, douze couleurs, titre « Données 2026 », échelle qui commence à 40. Citez cinq corrections.
+> 1) Trier les barres par taille.
+> 2) Les coucher à l’horizontale si les noms sont longs.
+> 3) Une seule couleur vive, le reste en gris.
+> 4) Un titre qui dit le message.
+> 5) Faire partir l’échelle de zéro : c’est la correction la plus importante, car l’ancienne échelle trompait.
+
+!scene Le nouveau dessin de Catherine tient en une phrase et une ligne rouge. Apolline le regarde deux secondes et met son chapeau. « Où allez-vous ? » demande Côme. « La soigner, pardi. » Un bon graphique fait lever les gens de leur chaise.
+
+!retenir Le titre dit le message. Une couleur vive pour le sujet, du gris pour le reste. On écrit les noms au bout des lignes, on enlève ce qui ne sert pas, et l’on vérifie que tout le monde peut lire.
+
+# Les dessins qui trompent | 4
+
+Le représentant d’une marque de sirop déroule une affiche. Une barre minuscule : « les autres ». Une barre géante : « nous ». Apolline met ses lunettes et lit l’échelle. Elle commence à 96. La géante vaut 98, la minuscule 96,5. « Joli papier », dit-elle en repliant l’affiche. « Il fera très bien sous le pot de peinture. »
+
+## L’échelle coupée
+
+\`\`\`python
+import matplotlib.pyplot as plt
+
+fig, (g, d) = plt.subplots(1, 2, figsize=(7.5, 3))
+for ax in (g, d):
+    ax.bar(["les autres", "nous"], [96.5, 98], color=["#c3ced6", "#0b6fa8"], width=0.55)
+    ax.set_ylabel("Satisfaction, en %")
+g.set_ylim(96, 98.2)
+g.set_title("Sur l'affiche")
+d.set_ylim(0, 100)
+d.set_title("En vrai")
+plt.show()
+\`\`\`
+
+\`\`\`figure
+ia4/affiche
+Deux fois les mêmes nombres : 96,5 et 98.
+\`\`\`
+
+Pour des **barres**, l’échelle part de zéro, sans exception : c’est la longueur qui parle. Pour une **ligne**, on peut couper, car c’est la pente qui parle. Mais on le montre clairement, et l’on n’exagère pas un frisson.
+
+## Deux échelles sur le même dessin
+
+La température à gauche, les ventes à droite, deux courbes qui se croisent « comme par magie ». En changeant une échelle, on les fait se croiser où l’on veut. Le lecteur voit un lien qui n’existe pas.
+
+\`\`\`python
+import pandas as pd
+
+meteo = pd.read_csv("meteo.csv", sep=";", parse_dates=["jour"])
+c = pd.read_csv("commandes.csv", sep=";", parse_dates=["jour"]).merge(
+    pd.read_csv("produits.csv", sep=";"), on="code")
+t = meteo.groupby(meteo["jour"].dt.month)["temperature"].mean()
+v = (c["quantite"] * c["prix"]).groupby(c["jour"].dt.month).sum().loc[4:9]
+MOIS = ["avr.", "mai", "juin", "juil.", "août", "sept."]
+
+fig, (h, b) = plt.subplots(2, 1, figsize=(7, 4.4), sharex=True)
+h.plot(range(6), t, color="#0b6fa8", marker="o")
+h.set_title("Température moyenne, en degrés", loc="left")
+h.set_ylim(0, 28)
+b.plot(range(6), v, color="#d8232a", marker="o")
+b.set_title("Ventes, en euros", loc="left")
+b.set_ylim(0, 2300)
+b.set_xticks(range(6), MOIS)
+plt.show()
+\`\`\`
+
+\`\`\`figure
+ia4/deux
+La bonne façon : deux cadres, l'un sous l'autre, avec le même calendrier.
+\`\`\`
+
+!attention Un graphique avec deux échelles différentes à gauche et à droite est presque toujours une mauvaise idée. Deux petits dessins superposés disent la même chose sans tricher.
+
+## La période bien choisie
+
+\`\`\`python
+p = pd.read_csv("pesees.csv", sep=";", parse_dates=["jour"])
+a = p[p["ruche"] == "R03"].set_index("jour")["poids"]
+print("Du 9 au 11 août   :", round(a["2026-08-11"] - a["2026-08-09"], 1), "kg")
+print("Du 12 juin au 9 août :", round(a["2026-08-09"] - a["2026-06-12"], 1), "kg")
+\`\`\`
+
+\`\`\`resultat
+Du 9 au 11 août   : -30.4 kg
+Du 12 juin au 9 août : 37.9 kg
+\`\`\`
+
+« Aliénor s’effondre » ou « Aliénor en pleine forme » ? Les deux sont exacts. La chute, c’est simplement la récolte du 10 août. Devant une courbe spectaculaire, demandez toujours : **et avant ? et après ?**
+
+## La petite galerie des astuces
+
+| Astuce | Comment la voir |
+| Échelle coupée | Lire le premier nombre de l’échelle |
+| Deux échelles | Chercher des nombres à gauche **et** à droite |
+| Période choisie | Demander l’année entière |
+| Dessins en volume | Le devant paraît plus grand |
+| Images grossies | Deux fois plus haut, c’est quatre fois plus de surface |
+| Pourcentage sans effectif | « 100 % de hausse » : de 1 à 2 clients |
+| Total cumulé | Une courbe cumulée monte toujours |
+
+La dernière mérite un exemple.
+
+\`\`\`python
+mois = pd.Series([90, 80, 60, 40, 20, 10], index=MOIS)
+print(pd.DataFrame({"nouveaux clients": mois, "depuis le début": mois.cumsum()}))
+\`\`\`
+
+\`\`\`resultat
+       nouveaux clients  depuis le début
+avr.                 90               90
+mai                  80              170
+juin                 60              230
+juil.                40              270
+août                 20              290
+sept.                10              300
+\`\`\`
+
+La deuxième colonne monte, monte, monte. La première raconte une entreprise qui ne trouve plus personne. Devant un graphique « cumulé », demandez les chiffres du mois.
+
+## Tromper sans le vouloir
+
+La plupart des dessins trompeurs ne viennent pas de menteurs. Ils viennent de réglages automatiques. matplotlib choisit lui-même les bornes d’une ligne : une variation de 0,1 degré remplit toute la page.
+
+\`\`\`python
+z = p[p["ruche"] == "R07"].set_index("jour")["coeur"].loc["2026-07-01":"2026-07-31"]
+fig, (g, d) = plt.subplots(1, 2, figsize=(7.5, 2.9))
+for ax in (g, d):
+    ax.plot(z.index.day, z, color="#0b6fa8")
+    ax.set_xlabel("jour de juillet")
+g.set_title("Panique ?")
+g.set_ylabel("Cœur de Berthe, en °C")
+d.set_ylim(30, 40)
+d.set_title("Tout va très bien")
+plt.show()
+\`\`\`
+
+\`\`\`figure
+ia4/panique
+À gauche, le réglage automatique. À droite, une échelle qui a un sens pour une ruche.
+\`\`\`
+
+Quelle est la bonne échelle ? Celle où une variation **importante pour le métier** se voit, et où un frisson reste un frisson.
+
+? Une affiche annonce : « Les accidents ont doublé ! » Que demandez-vous en premier ?
++ De combien à combien, et sur quelle période
+~ Qui a dessiné l’affiche
+~ Rien, doubler est toujours grave
+> De 1 à 2, ou de 1 000 à 2 000 ? Sur un mois, ou sur dix ans ? Un pourcentage sans effectif ne dit presque rien.
+
+?! Une entreprise montre : « Ventes : 2024, 200 ; 2025, 204 ; 2026, 207 », avec une échelle de 199 à 208. Calculez la hausse totale en pourcentage. Quel titre honnête proposez-vous ?
+> On calcule d’abord, on écrit ensuite.
+> \`\`\`python
+> hausse = (207 / 200 - 1) * 100
+> print(f"{hausse:.1f} % en deux ans")
+> \`\`\`
+> \`\`\`resultat
+> 3.5 % en deux ans
+> \`\`\`
+> Un titre honnête : « Les ventes progressent doucement : 3,5 % en deux ans ». Avec des barres partant de zéro, on verrait trois barres presque égales. C’est la vérité.
+
+!scene Le représentant revient la semaine suivante avec une nouvelle affiche. L’échelle part de zéro. Les deux barres se ressemblent comme deux gouttes de sirop. « Elle vend moins bien », avoue-t-il. Apolline lui achète un bidon. Pour l’honnêteté.
+
+!retenir Lisez l’échelle avant le dessin. Des barres partent de zéro. Pas deux échelles dans un cadre. Demandez l’avant, l’après et l’effectif. Et méfiez-vous des réglages automatiques : ce sont eux qui mentent le plus souvent.
+
+# Plusieurs petits dessins | 4
+
+Vingt-quatre ruches. Vingt-quatre lignes sur le même dessin. « On dirait mes cheveux le matin », commente Zélie. Côme essaie vingt-quatre couleurs. C’est pire. La solution est plus simple, et plus ancienne que l’ordinateur : vingt-quatre petits dessins, tous pareils.
+
+## La même forme, répétée
+
+= Petits multiples : Série de petits dessins identiques, un par groupe, avec les mêmes échelles, pour comparer d’un regard.
+
+\`\`\`python
+import pandas as pd
+import matplotlib.pyplot as plt
+
+p = pd.read_csv("pesees.csv", sep=";", parse_dates=["jour"])
+ruches = pd.read_csv("ruches.csv", sep=";")
+large = p.pivot(index="jour", columns="ruche", values="poids")
+sites = ["Berdorf", "Beaufort", "Echternach", "Consdorf"]
+
+fig, axes = plt.subplots(4, 6, figsize=(9, 6), sharex=True, sharey=True)
+for ligne, site in zip(axes, sites):
+    for ax, (_, r) in zip(ligne, ruches[ruches["site"] == site].iterrows()):
+        ax.plot(large.index, large[r["ruche"]], color="#0b6fa8", linewidth=1.3)
+        ax.set_title(r["nom"], fontsize=9)
+        ax.set_xticks([])
+        ax.tick_params(length=0, labelsize=8)
+    ligne[0].set_ylabel(site)
+plt.show()
+\`\`\`
+
+\`\`\`figure
+ia4/vingtquatre
+Vingt-quatre ruches, avril à septembre. Une ligne par site, la même échelle partout, en kilos.
+\`\`\`
+
+En cinq secondes, on voit les trois championnes de Consdorf, le petit accroc de Zénobie en mai, le trou de Néfertiti et la ligne trop plate de Catherine. Aucun tableau ne fait cela.
+
+## Le secret : sharex et sharey
+
+\`plt.subplots(4, 6)\` rend une grille de cadres. \`sharex=True\` et \`sharey=True\` leur donnent les **mêmes échelles**. Sans cela, chaque ruche remplirait son cadre, et la plus petite aurait l’air aussi grande que la plus grosse.
+
+| Réglage | Quand |
+| Mêmes échelles | Pour comparer des **tailles** |
+| Échelles libres | Pour comparer des **formes**, en le disant |
+
+## Remplir la grille sans se tromper
+
+\`axes\` est un tableau de cadres. \`axes.flat\` les donne l’un après l’autre. \`zip\` les associe aux groupes.
+
+\`\`\`python
+v = pd.read_csv("commandes.csv", sep=";", parse_dates=["jour"]).merge(
+    pd.read_csv("produits.csv", sep=";"), on="code")
+v["montant"] = v["quantite"] * v["prix"]
+t = v.pivot_table(index=v["jour"].dt.month, columns="canal", values="montant", aggfunc="sum")
+
+fig, axes = plt.subplots(1, 3, figsize=(8, 2.8), sharey=True)
+for ax, canal in zip(axes.flat, t.columns):
+    ax.bar(t.index, t[canal], color="#9cc9e3", width=0.7)
+    fort = t[canal].idxmax()
+    ax.bar(fort, t.loc[fort, canal], color="#d8232a", width=0.7)
+    ax.set_title(canal)
+    ax.set_xticks([3, 5, 7, 9, 11], ["mars", "mai", "juil.", "sept.", "nov."], fontsize=8)
+axes[0].set_ylabel("Ventes, en euros")
+plt.show()
+print(t.idxmax())
+\`\`\`
+
+\`\`\`resultat
+canal
+boutique    9
+marché      7
+site        7
+dtype: int32
+\`\`\`
+
+\`\`\`figure
+ia4/canaux
+Le meilleur mois de chaque canal est en rouge.
+\`\`\`
+
+## Garder tout le monde en fond
+
+Une astuce élégante : dans chaque cadre, on dessine **tous** les groupes en gris, puis le sien en couleur. Chacun est montré, et situé parmi les autres.
+
+\`\`\`python
+m = large.T.groupby(ruches.set_index("ruche")["site"]).mean().T
+fig, axes = plt.subplots(1, 4, figsize=(9, 2.7), sharex=True, sharey=True)
+for ax, site in zip(axes, sites):
+    ax.plot(m.index, m, color="#d5dde3", linewidth=1.2)
+    ax.plot(m.index, m[site], color="#0b6fa8", linewidth=2.2)
+    ax.set_title(site)
+    ax.set_xticks([])
+axes[0].set_ylabel("Poids moyen, en kg")
+plt.show()
+\`\`\`
+
+\`\`\`figure
+ia4/fond
+Chaque site en bleu, les trois autres en gris derrière lui. D'avril à septembre 2026.
+\`\`\`
+
+## Une carte de chaleur
+
+Quand il y a deux dimensions, comme le mois et le jour de la semaine, une **couleur par case** fait merveille.
+
+\`\`\`python
+j = v.pivot_table(index=v["jour"].dt.dayofweek, columns=v["jour"].dt.month,
+                  values="montant", aggfunc="sum", fill_value=0)
+print(j.shape)
+fig, ax = plt.subplots(figsize=(7.5, 3.4))
+image = ax.imshow(j, cmap="Blues", aspect="auto")
+ax.set_yticks(range(7), ["lundi", "mardi", "mercredi", "jeudi", "vendredi", "samedi", "dimanche"])
+ax.set_xticks(range(9), ["mars", "avr.", "mai", "juin", "juil.", "août", "sept.", "oct.", "nov."])
+for i in range(7):
+    for k in range(9):
+        x = j.iloc[i, k]
+        ax.text(k, i, f"{x:.0f}", ha="center", va="center", fontsize=8,
+                color="white" if x > j.to_numpy().max() * 0.55 else "#1f3540")
+ax.spines[:].set_visible(False)
+ax.tick_params(length=0)
+ax.set_title("Ventes par jour et par mois, en euros", loc="left")
+plt.show()
+\`\`\`
+
+\`\`\`resultat
+(7, 9)
+\`\`\`
+
+\`\`\`figure
+ia4/chaleur
+Plus la case est foncée, plus on a vendu. La ligne du samedi se voit de loin.
+\`\`\`
+
+= Carte de chaleur : Tableau dont chaque case est colorée selon sa valeur, du plus clair au plus foncé.
+
+Pour une quantité, on utilise **une seule teinte**, du clair au foncé. Un arc-en-ciel n’a pas d’ordre : personne ne sait si le violet vaut plus que le vert.
+
+? Vous comparez le chiffre d’affaires de neuf magasins sur douze mois. Quel dessin ?
++ Neuf petits dessins avec la même échelle
+~ Neuf lignes de couleurs différentes dans un cadre
+~ Neuf camemberts
+> Neuf lignes se croisent et se confondent. Neuf petits cadres se comparent d’un regard.
+
+?! Faites trois petits histogrammes des montants, un par canal, avec les mêmes tranches et les mêmes échelles.
+> Les mêmes \`bins\` partout, sinon la comparaison n’a pas de sens.
+> \`\`\`python
+> fig, axes = plt.subplots(1, 3, figsize=(8, 2.7), sharex=True, sharey=True)
+> for ax, (canal, g) in zip(axes, v.groupby("canal")):
+>     ax.hist(g["montant"], bins=range(0, 185, 10), color="#0b6fa8")
+>     ax.set_title(canal)
+>     ax.set_xlabel("euros")
+> axes[0].set_ylabel("Commandes")
+> plt.show()
+> \`\`\`
+> \`\`\`figure
+> ia4/troishisto
+> Trois canaux, une même forme : beaucoup de petites commandes, une longue queue.
+> \`\`\`
+
+!scene Les vingt-quatre petits dessins sont imprimés en grand et accrochés dans la miellerie. Chaque visiteur cherche « sa » ruche. Zélie a choisi Sissi. Mme Bourdon a choisi Élisabeth, « pour la rigueur ».
+
+!retenir Trop de lignes dans un cadre ? Un petit cadre par groupe, avec les mêmes échelles. Les autres en gris au fond donnent le contexte. Pour deux dimensions, une carte de chaleur, dans une seule teinte.
+
+# Raconter avec trois dessins | 4
+
+Samedi, Apolline présente la saison aux clients fidèles. Quinze minutes, un écran, des gâteaux au miel. Côme a préparé dix-neuf graphiques. Mme Bourdon compte les diapositives, puis les gâteaux. « Trois dessins, décide-t-elle. Après le troisième, ils regarderont le buffet. »
+
+## Une histoire en trois temps
+
+%pyramide De la question à l’action : Et maintenant, que fait-on ? > Que s’est-il passé, et pourquoi ? > De quoi parle-t-on ?
+
+| Temps | Rôle | Pour les Ruchers |
+| 1. La situation | Poser le décor en un dessin | La saison d’une ruche |
+| 2. La surprise | Montrer ce qui a changé | Quatre sites, quatre destins |
+| 3. La décision | Dire ce qu’on propose | Où poser les nouvelles ruches |
+
+On commence **par la conclusion** si l’on s’adresse à quelqu’un de pressé. On garde la surprise pour le milieu si l’on raconte à des amis.
+
+## Premier dessin : le décor
+
+\`\`\`python
+import pandas as pd
+import matplotlib.pyplot as plt
+
+p = pd.read_csv("pesees.csv", sep=";", parse_dates=["jour"])
+g = p[p["ruche"] == "R22"].set_index("jour")["poids"]
+
+fig, ax = plt.subplots(figsize=(7.5, 3.8))
+ax.plot(g.index, g, color="#0b6fa8", linewidth=2.2)
+for jour, texte, dx, dy in [("2026-05-20", "les acacias", -70, 25),
+                            ("2026-06-08", "1re récolte", 8, -28),
+                            ("2026-08-09", "2e récolte", 12, 0)]:
+    j = pd.Timestamp(jour)
+    ax.annotate(texte, (j, g[j]), xytext=(dx, dy), textcoords="offset points",
+                color="#33434d", arrowprops=dict(arrowstyle="-", color="#9aa8b2"))
+ax.set_ylabel("Poids de la ruche, en kg")
+ax.set_title("Six mois dans la vie de Guenièvre", loc="left", weight="bold")
+ax.xaxis.set_major_locator(plt.matplotlib.dates.MonthLocator())
+ax.xaxis.set_major_formatter(plt.matplotlib.dates.DateFormatter("%d/%m"))
+plt.show()
+\`\`\`
+
+\`\`\`figure
+ia4/histoire1
+Une courbe, trois mots posés dessus. Tout le monde a compris ce que fait une ruche.
+\`\`\`
+
+Les annotations font tout le travail. Une courbe sans mots est une montagne. Avec trois mots, c’est une vie.
+
+## Deuxième dessin : la surprise
+
+\`\`\`python
+r = pd.read_csv("recoltes.csv", sep=";").merge(pd.read_csv("ruches.csv", sep=";"), on="ruche")
+s = (r.groupby("site")["kilos"].sum() / 6).sort_values()
+
+fig, ax = plt.subplots(figsize=(7.5, 2.8))
+b = ax.barh(s.index, s, height=0.6,
+            color=["#d8232a" if x == s.max() else "#c3ced6" for x in s])
+ax.bar_label(b, labels=[f"{x:.0f} kg" for x in s], padding=5)
+ax.set_xticks([])
+ax.spines["bottom"].set_visible(False)
+ax.tick_params(length=0)
+ax.set_title("Une ruche de Consdorf donne deux fois plus qu'à Beaufort",
+             loc="left", weight="bold")
+plt.show()
+print(s.round(1).to_dict(), round(s.max() / s.min(), 1))
+\`\`\`
+
+\`\`\`resultat
+{'Beaufort': 19.8, 'Echternach': 23.3, 'Berdorf': 29.8, 'Consdorf': 43.0} 2.2
+\`\`\`
+
+\`\`\`figure
+ia4/histoire2
+Récolte moyenne par ruche en 2026. Le titre donne la phrase à retenir.
+\`\`\`
+
+## Troisième dessin : la décision
+
+\`\`\`python
+q = r.groupby(["site", "miel"])["kilos"].sum().unstack(fill_value=0)[["printemps", "tilleul", "forêt"]]
+q = q.loc[s.index]
+
+fig, ax = plt.subplots(figsize=(7.5, 3))
+gauche = 0
+for miel, couleur in zip(q.columns, ["#9cc9e3", "#0b6fa8", "#d8232a"]):
+    ax.barh(q.index, q[miel], left=gauche, color=couleur, height=0.6,
+            edgecolor="white", linewidth=2, label=miel)
+    gauche = gauche + q[miel]
+ax.legend(frameon=False, ncols=3, loc="upper center", bbox_to_anchor=(0.5, -0.12))
+ax.spines["bottom"].set_visible(False)
+ax.set_xticks([])
+ax.tick_params(length=0)
+ax.set_title("La différence se fait surtout en forêt", loc="left", weight="bold")
+plt.show()
+print(q)
+\`\`\`
+
+\`\`\`resultat
+miel        printemps  tilleul  forêt
+site
+Beaufort         29.1     90.0    0.0
+Echternach       38.7    100.9    0.0
+Berdorf          56.2    122.8    0.0
+Consdorf         84.0      0.0  173.8
+\`\`\`
+
+\`\`\`figure
+ia4/histoire3
+Kilos récoltés par site et par sorte de miel. Seul Consdorf est au bord de la forêt.
+\`\`\`
+
+Et la phrase qui l’accompagne : « L’an prochain, nous poserons quatre nouvelles ruches à la lisière de la forêt. » Un dessin, une décision.
+
+!attention Trois ans de prudence tiennent en une phrase : « Une seule saison, six ruches par site. Nous vérifierons l’an prochain. » Dites-la. Elle ne vous affaiblit pas, elle vous rend crédible.
+
+## Écrire le texte autour
+
+Chaque dessin a trois petits textes.
+
+| Texte | Question | Exemple |
+| Titre | Qu’est-ce que je dois voir ? | La différence se fait surtout en forêt |
+| Légende | Qu’est-ce que c’est ? | Kilos par site et par miel, 2026 |
+| Phrase orale | Et alors ? | Nous y poserons quatre ruches |
+
+Et un test imparable : montrez votre dessin **cinq secondes** à quelqu’un, cachez-le, demandez ce qu’il a retenu. S’il répond « il y avait du bleu », recommencez.
+
+## L’ordre de préparation
+
+1. Écrire la **phrase finale**, celle que le public répétera dans la voiture.
+2. Trouver les deux ou trois faits qui la soutiennent.
+3. Un dessin par fait. Pas un de plus.
+4. Garder les seize autres dans une annexe, pour les questions.
+
+? Vous avez dix minutes devant une direction pressée. Par quoi commencez-vous ?
++ Par la recommandation, puis les preuves
+~ Par la méthode de nettoyage des données
+~ Par le plan de la présentation
+> Une direction veut savoir ce que vous proposez. Si elle n’a que deux minutes, elle sera partie avec l’essentiel.
+
+?! Écrivez les trois titres d’une petite histoire sur les ventes 2026, à partir de ces faits : 13 730 € au total ; le miel fait 60 % des ventes ; juillet et novembre sont les deux meilleurs mois, presque à égalité ; 11 coffrets sur 43 partent en juillet, un seul en novembre. Terminez par une décision.
+> Une proposition parmi d’autres :
+> 1. « Le miel fait vivre la maison : 60 % des ventes. »
+> 2. « Novembre vaut juillet, presque sans aucun coffret. »
+> 3. « Cet hiver, nous proposerons un coffret de fêtes dès la fin d’octobre. »
+> Le deuxième titre crée la surprise, le troisième y répond. On n’a pas parlé de la moyenne ni de l’écart type : ils restent en annexe.
+
+!scene Quinze minutes, trois dessins, quarante-deux clients. À la fin, une dame demande : « Et Guenièvre, elle va bien ? » Personne n’a demandé l’écart type. Il ne reste aucun gâteau. Mme Bourdon considère que c’est un succès, à deux titres.
+
+!retenir Une présentation : une phrase finale, trois faits, trois dessins. Le titre dit quoi voir, les annotations racontent, une phrase dit ce que l’on fait ensuite. Le reste va en annexe.
+
+# Faire le point : nettoyer, décrire, montrer | 4
+
+Côme range son bureau. D’un côté, le fichier sale de Zélie, encadré comme une œuvre d’art. De l’autre, l’affiche aux trois dessins. Entre les deux, vingt-deux chapitres. « Finalement, dit-il, ce n’est pas l’ordinateur qui a trouvé la forêt. C’est la question. »
+
+## Le chemin complet
+
+%flux D’un fichier sale à une décision : Regarder les formes > Nettoyer avec des règles écrites > Contrôler > Décrire : centre, étalement, forme > Comparer avec prudence > Un dessin, un message
+
+## Les bons réflexes
+
+| Devant | Le réflexe |
+| Un fichier inconnu | \`dtype=str\`, puis les six défauts |
+| Une case vide | Demander pourquoi, avant de remplir |
+| Deux lignes pareilles | Chercher la clé, pas la ressemblance |
+| Une valeur énorme | La regarder, puis montrer avec et sans |
+| Une moyenne | Demander la médiane et l’étalement |
+| Un lien | Hasard, variable cachée, sens |
+| Un total surprenant | Regarder les groupes |
+| Un petit échantillon | Donner la fourchette |
+| Un graphique | Lire l’échelle d’abord |
+
+## Les outils à garder sous la main
+
+| Pour | Outil |
+| Convertir | \`to_numeric\`, \`to_datetime\`, avec \`errors="coerce"\` |
+| Compter les vides | \`isna().sum()\` |
+| Retirer, remplir | \`dropna(subset=…)\`, \`fillna\`, \`interpolate\` |
+| Doublons | \`duplicated(keep=False)\`, \`drop_duplicates\` |
+| Harmoniser | \`strip\`, \`lower\`, \`replace\`, \`map\` |
+| Résumer | \`median\`, \`quantile\`, \`std\`, \`cut\` |
+| Relier | \`corr\`, \`scatter\` |
+| Rejouer | \`default_rng\`, \`choice\`, \`permutation\` |
+| Dessiner | \`plt.subplots\`, \`plot\`, \`barh\`, \`hist\` |
+
+## Dix questions
+
+? Pourquoi lire un fichier sale avec \`dtype=str\` ?
++ Pour voir chaque case comme elle a été écrite
+~ Pour que le fichier prenne moins de place
+~ Pour corriger les fautes
+> pandas ne convertit rien, donc il ne cache rien.
+
+? \`dropna()\` sans \`subset\` retire…
++ Toute ligne qui a au moins une case vide, où que ce soit
+~ Seulement les lignes entièrement vides
+~ Les colonnes vides
+> Dans un fichier à beaucoup de colonnes, il peut presque tout effacer.
+
+? Une valeur extrême est repérée. Que fait-on ?
++ On cherche son explication avant de décider
+~ On la supprime
+~ On la remplace par la moyenne
+> Elle est peut-être une faute de frappe, ou l’essaim de Zénobie.
+
+? La moyenne des salaires est de 4 500 €, la médiane de 3 200 €. Que sait-on ?
++ Quelques salaires élevés tirent la moyenne vers le haut
+~ La moitié des gens gagnent 4 500 €
+~ Il y a une erreur
+> La moitié gagne 3 200 € ou moins.
+
+? Quelle forme annonce deux populations mélangées ?
++ Deux bosses
+~ Une cloche
+~ Une longue queue
+> La moyenne tombe alors dans le creux, là où il n’y a presque personne.
+
+? Une corrélation de 0 veut dire…
++ Pas de lien en ligne droite
+~ Aucun lien
+~ Une erreur dans les données
+> Une courbe en cloche ou en creux donne aussi zéro. On regarde le nuage.
+
+? Comment prouver qu’un nouveau sirop aide les ruches ?
++ Tirer au sort les ruches qui le reçoivent, et comparer au groupe témoin
+~ Comparer cette année à l’an dernier
+~ Le donner aux ruches faibles et regarder
+> L’année change aussi la météo et les fleurs. Seul le tirage au sort isole l’effet du sirop.
+
+? Chaque groupe progresse, mais le total baisse. Comment s’appelle ce phénomène ?
++ Le paradoxe de Simpson
+~ La loi normale
+~ Le rééchantillonnage
+> La composition a changé : le groupe le plus faible pèse davantage.
+
+? Pour des barres, l’échelle…
++ Part de zéro
+~ Part de la plus petite valeur
+~ N’a pas d’importance
+> La longueur est le message. Une échelle coupée la fausse.
+
+? Combien de couleurs vives dans un dessin qui a un seul sujet ?
++ Une
+~ Une par ligne
+~ Au moins trois
+> Le reste en gris. La couleur montre du doigt.
+
+## Un exercice complet
+
+?! Apolline veut savoir si les visites guidées marchent mieux l’été. Partez de \`commandes.csv\` et \`produits.csv\`. 1) Comptez les places vendues par mois pour la famille « visite ». 2) Comparez la moyenne des mois de juillet à septembre à celle des autres mois. 3) Faites un dessin avec un titre qui parle, les mois d’été en rouge. 4) Écrivez une phrase prudente.
+> Les mois sans visite doivent apparaître avec zéro : c’est le rôle de \`reindex\`.
+> \`\`\`python
+> import pandas as pd
+> import matplotlib.pyplot as plt
+>
+> v = pd.read_csv("commandes.csv", sep=";", parse_dates=["jour"]).merge(
+>     pd.read_csv("produits.csv", sep=";"), on="code", validate="many_to_one")
+> v = v[v["famille"] == "visite"]
+> n = v.groupby(v["jour"].dt.month)["quantite"].sum().reindex(range(3, 12), fill_value=0)
+> ete = n.loc[7:9]
+> reste = n.drop([7, 8, 9])
+> print(n.to_dict())
+> print("Été :", round(ete.mean(), 1), "par mois. Reste :", round(reste.mean(), 1))
+>
+> fig, ax = plt.subplots(figsize=(7, 3))
+> ax.bar(range(9), n, width=0.65,
+>        color=["#d8232a" if m in (7, 8, 9) else "#c3ced6" for m in n.index])
+> ax.set_xticks(range(9), ["mars", "avr.", "mai", "juin", "juil.", "août", "sept.", "oct.", "nov."])
+> ax.set_ylabel("Places vendues")
+> ax.set_title("Les visites se vendent surtout à la fin de l'été", loc="left", weight="bold")
+> plt.show()
+> \`\`\`
+> \`\`\`resultat
+> {3: 0, 4: 3, 5: 4, 6: 5, 7: 4, 8: 10, 9: 14, 10: 1, 11: 1}
+> Été : 9.3 par mois. Reste : 2.3
+> \`\`\`
+> \`\`\`figure
+> ia4/visites
+> Places de visite vendues par mois en 2026.
+> \`\`\`
+> Une phrase prudente : « En 2026, les visites se sont surtout vendues en août et en septembre. Les nombres sont petits, une seule famille change la barre d’un mois : à confirmer l’an prochain. »
+
+!scene Mme Bourdon relit la phrase prudente et sort son tampon « Vu ». C’est la première fois qu’elle l’utilise pour un graphique. Elle souffle sur l’encre. « Au module suivant, dit-elle, on apprend à ne pas perdre tout cela. »
+
+!retenir Nettoyer, décrire, montrer : trois métiers, une même honnêteté. Chaque choix est écrit, chaque nombre a sa fourchette, chaque dessin a son message. Il reste à travailler proprement, à plusieurs, et longtemps : c’est le module 5.
+
+%base
+# python
+%prepare
+import random, math
+from datetime import date, timedelta
+random.seed(2026)
+def ecrire(nom, titre, lignes):
+    with open(nom, "w", encoding="utf-8") as f:
+        f.write(titre + "\\n")
+        for l in lignes: f.write(";".join("" if x is None else str(x) for x in l) + "\\n")
+noms = ["Cléopâtre","Victoria","Aliénor","Sissi","Catherine","Didon","Berthe","Ermesinde","Néfertiti","Élisabeth","Mathilde","Yolande","Clotilde","Blanche","Hatchepsout","Isabelle","Zénobie","Charlotte","Christine","Radegonde","Théodora","Guenièvre","Marie","Anne"]
+sites = ["Berdorf","Beaufort","Echternach","Consdorf"]
+ruches = []
+for i, n in enumerate(noms):
+    s = sites[i // 6]
+    ruches.append([f"R{i+1:02d}", n, s, date(2020 + (i * 5) % 6, 3 + (i * 7) % 4, 1 + (i * 11) % 27), "Warré" if i % 5 == 3 else "Dadant"])
+ecrire("ruches.csv", "ruche;nom;site;installee;modele", ruches)
+j0 = date(2026, 4, 1); jours = [j0 + timedelta(d) for d in range(183)]
+meteo = []; humeur = 0
+for k, j in enumerate(jours):
+    humeur = .7 * humeur + random.gauss(0, 1.6)
+    t = 13 + 11 * math.sin(math.pi * (k + 12) / 200) + humeur
+    p = round(max(0, random.gauss(-1.5 - .9 * humeur, 4.5)), 1)
+    meteo.append([j, round(t, 1), p])
+ecrire("meteo.csv", "jour;temperature;pluie", meteo)
+def saison(k):
+    return 1.35 * math.exp(-((k - 42) / 17) ** 2) + 1.7 * math.exp(-((k - 92) / 12) ** 2) + .55 * math.exp(-((k - 118) / 11) ** 2)
+bon = {"Berdorf": 1.0, "Beaufort": .82, "Echternach": .93, "Consdorf": 1.18}
+pesees = []; recoltes = []
+r1, r2 = 68, 131
+for i, (r, n, s, d, m) in enumerate(ruches):
+    force = random.uniform(.72, 1.22) * (.8 if m == "Warré" else 1)
+    if r == "R05": force *= .45
+    poids = random.uniform(31, 37)
+    for k, (j, t, p) in enumerate(meteo):
+        beau = max(0, min(1.25, (t - 9) / 11)) * (1 if p < 1 else .55 if p < 5 else .12)
+        poids += force * bon[s] * saison(k) * beau - .16 + random.gauss(0, .09)
+        if r == "R17" and k == 46: poids -= 2.7; force *= .55
+        if k in (r1, r2):
+            kg = round(max(0, (poids - 39.5) * random.uniform(.68, .8)), 1)
+            if kg >= 2: recoltes.append([r, j, kg, "printemps" if k == r1 else "tilleul" if s != "Consdorf" else "forêt"]); poids -= kg * 1.04
+        if k > 140: poids += .11
+        coeur = 34.8 + random.gauss(0, .18) - (1.4 if r == "R05" and k > 100 else 0)
+        hum = round(58 + p * 1.1 - humeur * 0 + random.gauss(0, 3))
+        pile = r == "R09" and 93 <= k <= 98
+        pesees.append([r, j, None if pile else round(poids, 1), None if pile else round(coeur, 1), None if pile or random.random() < .01 else hum])
+pesees.sort(key=lambda l: (l[1], l[0]))
+ecrire("pesees.csv", "ruche;jour;poids;coeur;humidite", pesees)
+recoltes.sort(key=lambda l: (l[1], l[0]))
+ecrire("recoltes.csv", "ruche;jour;kilos;miel", recoltes)
+produits = [["MP2","Miel de printemps 250 g","miel",6.5,2.6],["MP5","Miel de printemps 500 g","miel",11,4.4],["MT5","Miel de tilleul 500 g","miel",12.5,4.6],["MF5","Miel de forêt 500 g","miel",13.5,4.9],["HYD","Hydromel 75 cl","boisson",16,7.2],["BOU","Bougie en cire","maison",9,3.1],["SAV","Savon au miel","maison",6,2.1],["PAI","Pain d'épices","épicerie",7.5,3.4],["COF","Coffret découverte","cadeau",29,13.5],["VIS","Visite du rucher","visite",15,4]]
+ecrire("produits.csv", "code;produit;famille;prix;cout", produits)
+prenoms = ["Weydert","Lopes","Majerus","Kieffer","Santos","Hilbert","Nilles","Fautsch","Pires","Olinger","Brandt","Steffen","Goncalves","Wolter","Reuter","Bausch","Correia","Faber","Mangen","Schaack","Ries","Teixeira","Zimmer","Kayser","Pauly","Marx","Feltes","Moreira"]
+communes = ["Echternach","Berdorf","Beaufort","Consdorf","Mersch","Luxembourg","Diekirch","Trèves"]
+clients = [[f"C{i+1:02d}", n, communes[(i * 5 + i // 8) % 8], date(2022 + i % 5, 1 + (i * 5) % 12, 1 + (i * 13) % 28)] for i, n in enumerate(prenoms)]
+ecrire("clients.csv", "client;nom;commune;depuis", clients)
+cmd = []; poids_p = [9, 14, 12, 8, 5, 6, 7, 6, 4, 3]
+for j in [date(2026, 3, 1) + timedelta(d) for d in range(275)]:
+    n = 0
+    mois = {3: .7, 4: .9, 5: 1.1, 6: 1.3, 7: 1.5, 8: 1.4, 9: 1.2, 10: 1.1, 11: 1.9}[j.month]
+    for canal, chance in (("marché", 3.0 if j.weekday() == 5 else 0), ("boutique", 0 if j.weekday() in (0, 6) else .9), ("site", .55)):
+        x = chance * mois; q = int(x) + (random.random() < x - int(x))
+        for _ in range(q):
+            c = random.choices(produits, poids_p)[0][0]
+            while canal == "site" and c == "VIS" and j.month in (3, 11): c = random.choices(produits, poids_p)[0][0]
+            cl = random.choice(clients[:26])[0] if canal == "site" or (canal == "boutique" and random.random() < .5) else None
+            cmd.append([j, canal, cl, c, random.choices([1, 2, 3, 4, 6, 12], [40, 28, 12, 8, 8, 2 if canal != "marché" else 0])[0]])
+ecrire("commandes.csv", "numero;jour;canal;client;code;quantite", [[1001 + i] + l for i, l in enumerate(cmd)])
+visites = []
+for j, base in ((date(2026, 4, 20), 1.2), (date(2026, 6, 22), 3), (date(2026, 8, 24), 7)):
+    for r, n, s, d, m in ruches:
+        v = max(0, round(random.gauss(base, base * .35) * (2.6 if r == "R05" else 1.25 if s == "Beaufort" else 1)))
+        visites.append([r, j, v, "non" if random.random() < .12 else "oui"])
+ecrire("visites.csv", "ruche;jour;varroas;reine_vue", visites)
+%fin
+# Ranger son projet | 5
+
+Côme ouvre son dossier « Bureau ». Il y trouve \`rapport.py\`, \`rapport2.py\`, \`rapport_final.py\`, \`rapport_final_VRAI.py\` et \`test_ne_pas_toucher.py\`. Apolline veut le chiffre du printemps. « Il est dans l’un des cinq », dit-il. Mme Bourdon se tait. C’est pire que si elle parlait.
+
+## Une maison avec des pièces
+
+Tous les projets de données ont la même maison. Quand on en connaît une, on se promène dans toutes les autres.
+
+\`\`\`python
+from pathlib import Path
+
+pieces = ["donnees/brutes", "donnees/propres", "code", "resultats"]
+for p in pieces:
+    Path("saison_2026", p).mkdir(parents=True, exist_ok=True)
+
+print("saison_2026")
+for d in sorted(Path("saison_2026").rglob("*")):
+    print("   " * (len(d.parts) - 1) + d.name)
+\`\`\`
+
+\`\`\`resultat
+saison_2026
+   code
+   donnees
+      brutes
+      propres
+   resultats
+\`\`\`
+
+| Pièce | Ce qu’on y met | La règle |
+| \`donnees/brutes\` | Les fichiers reçus | On ne les modifie **jamais** |
+| \`donnees/propres\` | Les fichiers nettoyés | Fabriqués par le code |
+| \`code\` | Les programmes | Numérotés dans l’ordre |
+| \`resultats\` | Tableaux et dessins | On peut tout effacer et refaire |
+
+= Donnée brute : Fichier tel qu’il a été reçu. On le lit, on ne le touche pas.
+
+La dernière colonne contient un test formidable. Effacez \`donnees/propres\` et \`resultats\`. Relancez le code. Tout revient ? Votre projet est sain. Quelque chose manque ? C’est une étape faite à la main et oubliée.
+
+## Des noms qui se rangent tout seuls
+
+| À éviter | Mieux | Pourquoi |
+| \`Rapport été.xlsx\` | \`rapport_ete.xlsx\` | Ni espace ni accent |
+| \`ventes 3-7-26.csv\` | \`2026-07-03_ventes.csv\` | L’année d’abord : le tri suit le temps |
+| \`final_VRAI.py\` | \`02_nettoyer.py\` | Le numéro donne l’ordre |
+| \`data.csv\` | \`pesees_2026.csv\` | On sait ce qu’il contient |
+
+\`\`\`python
+noms = ["ventes 3-7-26.csv", "ventes 12-6-26.csv", "ventes 25-6-26.csv"]
+print(*sorted(noms), sep="\\n")
+bons = ["2026-07-03_ventes.csv", "2026-06-12_ventes.csv", "2026-06-25_ventes.csv"]
+print(*sorted(bons), sep="\\n")
+\`\`\`
+
+\`\`\`resultat
+ventes 12-6-26.csv
+ventes 25-6-26.csv
+ventes 3-7-26.csv
+2026-06-12_ventes.csv
+2026-06-25_ventes.csv
+2026-07-03_ventes.csv
+\`\`\`
+
+Dans la première liste, le 3 juillet arrive en dernier **par hasard**, et le classement se casserait en août. Dans la seconde, l’ordre alphabétique est l’ordre du temps.
+
+## Le fichier LISEZ-MOI
+
+Un petit texte à l’entrée de la maison. Il répond à cinq questions, en dix lignes.
+
+\`\`\`python
+texte = """# Saison 2026
+But : suivre les 24 ruches et les ventes des Ruchers du Müllerthal.
+Données : balances (export du 1er octobre), caisse (export du 1er décembre).
+Pour tout refaire : lancer code/01, puis 02, puis 03.
+Attention : la ruche R09 n'a pas de mesures du 3 au 8 juillet.
+Contact : Côme.
+"""
+Path("saison_2026/LISEZMOI.md").write_text(texte, encoding="utf-8")
+print(Path("saison_2026/LISEZMOI.md").read_text(encoding="utf-8").splitlines()[0])
+\`\`\`
+
+\`\`\`resultat
+# Saison 2026
+\`\`\`
+
+= LISEZ-MOI : Texte court à la racine d’un projet, qui dit le but, les données, la façon de le lancer et les pièges. En anglais, README.
+
+Vous l’écrivez pour un inconnu. Cet inconnu, c’est vous, dans six mois.
+
+## Des chemins qui voyagent
+
+Un chemin comme \`C:\\Users\\Come\\Bureau\\ventes.csv\` ne marche que chez Côme. On part toujours du dossier du projet.
+
+\`\`\`python
+import shutil
+
+PROJET = Path("saison_2026")
+BRUTES = PROJET / "donnees" / "brutes"
+PROPRES = PROJET / "donnees" / "propres"
+
+shutil.copy("recoltes.csv", BRUTES / "recoltes.csv")
+print((BRUTES / "recoltes.csv").exists())
+print(BRUTES.as_posix())
+\`\`\`
+
+\`\`\`resultat
+True
+saison_2026/donnees/brutes
+\`\`\`
+
+Les trois lignes en majuscules sont écrites **une fois**, en haut du programme. Le projet peut déménager sur une clé, un serveur ou l’ordinateur d’Apolline : rien ne casse.
+
+!attention Un projet de données contient souvent des informations sur des personnes. Ne le laissez ni sur un bureau partagé, ni dans un courriel, ni sur une clé perdue dans la camionnette. Nous en reparlons dans quelques chapitres.
+
+? Où ranger le fichier envoyé par le comptable, que vous devez corriger ?
++ Dans \`donnees/brutes\`, intact, et la correction se fait dans le code
+~ Dans \`resultats\`, après l’avoir corrigé à la main
+~ À côté du programme
+> L’original reste intact. La version corrigée est fabriquée par un programme, dans \`donnees/propres\`.
+
+?! Renommez ces trois fichiers pour qu’ils se rangent dans l’ordre du temps, avec une fonction : \`"photo 5-8-26.jpg"\`, \`"photo 28-7-26.jpg"\`, \`"photo 1-12-26.jpg"\`. Affichez la liste triée.
+> On découpe le nom, puis on remonte la date à l’endroit, avec deux chiffres pour le mois et le jour.
+> \`\`\`python
+> def bon_nom(nom):
+>     mot, reste = nom.split(" ")
+>     date, fin = reste.split(".")
+>     j, m, a = (int(x) for x in date.split("-"))
+>     return f"20{a}-{m:02}-{j:02}_{mot}.{fin}"
+>
+> photos = ["photo 5-8-26.jpg", "photo 28-7-26.jpg", "photo 1-12-26.jpg"]
+> print(*sorted(bon_nom(n) for n in photos), sep="\\n")
+> \`\`\`
+> \`\`\`resultat
+> 2026-07-28_photo.jpg
+> 2026-08-05_photo.jpg
+> 2026-12-01_photo.jpg
+> \`\`\`
+
+!scene Le bureau de Côme est vide. Un seul dossier, quatre pièces, un LISEZ-MOI. Apolline demande le chiffre du printemps. Il répond en onze secondes. Mme Bourdon note l’heure, au cas où cela ne se reproduirait pas.
+
+!retenir Quatre pièces : brutes, propres, code, résultats. Les données brutes sont intouchables. Des noms sans espace, l’année d’abord. Un LISEZ-MOI de dix lignes. Et des chemins qui partent du projet, pas de votre ordinateur.
+
+# Carnet ou programme | 5
+
+Côme travaille dans un carnet, avec ses petites cases de code. Il l’envoie à Mathias, le neveu d’Apolline, qui étudie l’informatique. Réponse, deux minutes plus tard : « Ça plante à la troisième case. » Côme vérifie : chez lui, tout marche. Bien sûr. Il a effacé une case hier, mais l’ordinateur s’en souvient encore.
+
+## Deux façons de travailler
+
+Rappel : un **carnet** mélange du texte, du code et des résultats, en petites cases que l’on lance une par une. Un **programme** est un fichier \`.py\` que l’on lance d’un coup, du début à la fin.
+
+= Jupyter : Le plus connu des outils pour écrire des carnets. Il s’ouvre dans le navigateur, et il est gratuit.
+= Cellule : Une case d’un carnet, que l’on lance seule.
+
+| | Carnet | Programme |
+| Parfait pour | Chercher, essayer, montrer | Refaire, automatiser |
+| On le lance | Cellule par cellule | D’un seul coup |
+| On y voit | Les dessins au milieu du texte | Presque rien |
+| Son danger | L’ordre des cellules | On n’ose plus essayer |
+
+Les cadres de code de ce manuel ressemblent aux cellules d’un carnet : chacun se souvient de ceux du dessus.
+
+## Le piège de la mémoire
+
+Un carnet garde en mémoire ce que l’on a lancé, **même si la cellule a disparu**. Voici l’histoire de Côme, reconstituée.
+
+\`\`\`python
+prix = 12.5          # cellule 1
+quantite = 4         # cellule 2, que Côme effacera ensuite
+total = prix * quantite   # cellule 3
+print(total)
+\`\`\`
+
+\`\`\`resultat
+50.0
+\`\`\`
+
+Chez Côme, tout va bien : \`quantite\` est encore en mémoire. Chez Mathias, la cellule 2 n’existe plus.
+
+\`\`\`python
+# ERREUR
+del quantite
+total = prix * quantite
+\`\`\`
+
+\`\`\`resultat
+NameError: name 'quantite' is not defined
+\`\`\`
+
+!retenir Avant d’envoyer un carnet : **redémarrer et tout exécuter**. Le bouton existe dans tous les outils. Si le carnet va jusqu’au bout, il est bon. Sinon, vous venez d’éviter un message de Mathias.
+
+## Du carnet au programme
+
+On cherche dans un carnet. Quand on a trouvé, on range le code utile dans un fichier de fonctions. Le carnet devient alors court et lisible.
+
+\`\`\`python
+from pathlib import Path
+
+Path("miel.py").write_text('''"""Outils des Ruchers du Müllerthal."""
+import pandas as pd
+
+def charger_ventes(dossier="."):
+    """Les commandes, avec le produit et le montant."""
+    c = pd.read_csv(f"{dossier}/commandes.csv", sep=";", parse_dates=["jour"])
+    p = pd.read_csv(f"{dossier}/produits.csv", sep=";")
+    v = c.merge(p, on="code", validate="many_to_one")
+    v["montant"] = v["quantite"] * v["prix"]
+    return v
+
+if __name__ == "__main__":
+    print(charger_ventes()["montant"].sum(), "€")
+''', encoding="utf-8")
+
+import miel
+
+ventes = miel.charger_ventes()
+print(ventes.shape)
+\`\`\`
+
+\`\`\`resultat
+(537, 11)
+\`\`\`
+
+Remarquez les deux dernières lignes du fichier. Elles ne s’exécutent que si l’on lance \`miel.py\` directement. Quand on l’importe, comme ici, elles se taisent. Un même fichier sert donc d’outil **et** de programme.
+
+\`\`\`python
+import runpy
+_ = runpy.run_path("miel.py", run_name="__main__")
+\`\`\`
+
+\`\`\`resultat
+13730.5 €
+\`\`\`
+
+%flux La vie d’une idée : Essayer dans un carnet > Trouver > Ranger dans une fonction > L’importer partout > La lancer chaque semaine
+
+## Bien tenir un carnet
+
+1. Un titre et une phrase de but en haut.
+2. Toutes les importations dans la **première** cellule.
+3. Une idée par cellule, une phrase au-dessus pour dire laquelle.
+4. On efface les essais ratés avant d’envoyer.
+5. On redémarre et on exécute tout.
+
+!exemple [Le mot « final »] Un carnet de deux cents cellules qui se terminent par « ne pas relancer, long » n’est pas un carnet. C’est un grenier. Sortez-en trois fonctions utiles, et recommencez-en un propre.
+
+? Un collègue lance votre carnet et obtient \`NameError\` à la cinquième cellule. Pourquoi cela marche-t-il chez vous ?
++ Votre mémoire contient encore une variable créée par une cellule effacée ou déplacée
+~ Son ordinateur est trop vieux
+~ Il a une autre version de Python
+> Redémarrez et exécutez tout : vous verrez la même erreur que lui.
+
+?! Dans quel outil feriez-vous chaque travail ? 1) Découvrir un nouveau fichier. 2) Le rapport du lundi matin. 3) Présenter une analyse à une collègue qui code. 4) Une fonction utilisée dans six projets. 5) Choisir entre trois graphiques.
+> 1) Un carnet : on regarde, on essaie.
+> 2) Un programme : il doit tourner tout seul.
+> 3) Un carnet propre : texte, code et dessins ensemble.
+> 4) Un fichier \`.py\` que l’on importe.
+> 5) Un carnet : on compare d’un coup d’œil.
+
+!scene Mathias reçoit la nouvelle version. Dix cellules, une phrase au-dessus de chacune. Il répond : « Ça marche. C’est même joli. » Côme imprime le message. Il hésite à le faire encadrer.
+
+!retenir Le carnet pour chercher, le programme pour refaire. Un carnet se souvient de cellules disparues : on redémarre et on exécute tout avant d’envoyer. Ce qui sert deux fois va dans une fonction, dans un fichier que l’on importe.
+
+# Git, la machine à remonter le temps | 5
+
+Vendredi, dix-huit heures. Côme « améliore » le programme du rapport. Lundi, sept heures : plus rien ne marche. Il essaie de se rappeler ce qu’il a changé. Il ne s’en souvient pas. Mathias soupire au téléphone : « Tu n’as pas Git ? » Côme répond qu’il a eu la grippe, une fois.
+
+## Des photos du projet
+
+= Git : Outil gratuit qui garde l’histoire d’un dossier : qui a changé quoi, quand et pourquoi.
+= Commit : Photo du projet à un instant, avec un message. On peut toujours y revenir.
+= Dépôt : Dossier surveillé par Git.
+
+Sans Git, on copie des fichiers : \`v1\`, \`v2\`, \`final\`. Avec Git, il n’y a **qu’un** fichier, et toutes ses anciennes versions sont rangées derrière.
+
+%flux Le geste de tous les jours : Modifier un fichier > Choisir ce que l’on photographie > Prendre la photo avec un message > Envoyer au serveur
+
+## Les commandes de base
+
+Elles se tapent dans le terminal, à l’intérieur du dossier du projet.
+
+\`\`\`python
+# À LIRE : dans le terminal
+git init                        # une seule fois : surveiller ce dossier
+git status                      # qu'est-ce qui a changé ?
+git add code/02_nettoyer.py     # choisir ce fichier pour la photo
+git commit -m "Corrige les prix sans virgule"
+git log --oneline               # l'histoire, une ligne par photo
+\`\`\`
+
+| Commande | En français |
+| \`git status\` | Où en suis-je ? |
+| \`git diff\` | Montre-moi les lignes changées |
+| \`git add\` | Mets ce fichier dans la photo |
+| \`git commit\` | Prends la photo |
+| \`git push\` | Envoie les photos au serveur |
+| \`git pull\` | Récupère celles des autres |
+
+\`git status\` ne casse jamais rien. Dans le doute, tapez-la.
+
+## Lire une différence
+
+Git montre les lignes retirées avec un moins, les lignes ajoutées avec un plus. Python sait faire le même dessin.
+
+\`\`\`python
+import difflib
+
+avant = ["prix = lire(col)", "total = prix * n", "print(total)"]
+apres = ["prix = lire(col)", "prix = prix.fillna(0)", "total = prix * n", "print(round(total, 2))"]
+for ligne in difflib.unified_diff(avant, apres, "vendredi", "lundi", lineterm=""):
+    print(ligne)
+\`\`\`
+
+\`\`\`resultat
+--- vendredi
++++ lundi
+@@ -1,3 +1,4 @@
+ prix = lire(col)
++prix = prix.fillna(0)
+ total = prix * n
+-print(total)
++print(round(total, 2))
+\`\`\`
+
+Côme lit et comprend aussitôt : vendredi, il avait remplacé les prix manquants par zéro. D’où les ventes en chute libre. Sans cette vue, il aurait cherché tout le matin.
+
+## Un bon message
+
+| Message | Dans six mois |
+| « modifs » | Aucune idée |
+| « ça marche !!! » | Aucune idée, mais de bonne humeur |
+| « Corrige les prix sans virgule du 25 juillet » | Tout est clair |
+
+Un message dit **pourquoi**. Le « quoi » se voit dans la différence. Et l’on photographie souvent : une petite photo par idée, pas une énorme par semaine.
+
+## Revenir en arrière
+
+\`\`\`python
+# À LIRE : dans le terminal
+git restore code/02_nettoyer.py     # annule mes changements non photographiés
+git revert 4f2a91c                  # défait une photo, sans effacer l'histoire
+git switch -c essai-tilleul         # ouvre une branche pour essayer sans risque
+\`\`\`
+
+= Branche : Copie parallèle du projet, où l’on essaie une idée sans toucher à la version principale.
+
+!attention \`git restore\` efface **vraiment** vos changements qui n’ont pas été photographiés. Lisez \`git diff\` avant.
+
+## Ce que l’on ne met jamais dans Git
+
+Un fichier nommé \`.gitignore\` donne la liste de ce que Git ne doit pas regarder.
+
+\`\`\`python
+from pathlib import Path
+
+Path(".gitignore").write_text(""".venv/
+donnees/
+resultats/
+*.env
+""", encoding="utf-8")
+print(Path(".gitignore").read_text(encoding="utf-8"))
+\`\`\`
+
+\`\`\`resultat
+.venv/
+donnees/
+resultats/
+*.env
+\`\`\`
+
+| On met | On ne met pas |
+| Le code | Les données, surtout sur des personnes |
+| Le LISEZ-MOI | Les mots de passe et les clés |
+| \`requirements.txt\` | Le dossier \`.venv\` |
+| De petits fichiers d’exemple | Les gros résultats |
+
+!retenir Un mot de passe photographié par Git reste dans l’histoire, même effacé le lendemain. S’il est parti sur un serveur, considérez-le comme public : **changez-le** tout de suite.
+
+## Travailler à plusieurs
+
+Des sites comme GitHub ou GitLab gardent une copie du dépôt et permettent de travailler ensemble. Chacun ouvre une branche, propose ses changements, un collègue les relit, puis on les réunit. Cette relecture est l’une des meilleures écoles du métier : on y apprend autant en lisant qu’en étant lu.
+
+? Vous avez modifié trois fichiers pour deux idées différentes. Combien de photos ?
++ Deux, une par idée
+~ Une seule, c’est plus rapide
+~ Trois, une par fichier
+> Une photo raconte une idée. Si l’une des deux est mauvaise, on pourra la défaire sans perdre l’autre.
+
+?! Écrivez un bon message pour chacun de ces changements. 1) La fonction \`lire_prix\` accepte maintenant « offert ». 2) Le rapport affichait la moyenne, il affiche la médiane. 3) Le fichier \`.gitignore\` contient désormais \`donnees/\`.
+> 1) « Accepte les pots offerts dans la caisse (prix 0) »
+> 2) « Affiche la médiane, moins sensible aux grosses commandes »
+> 3) « Ne suit plus les données clients »
+> Chaque message dit la raison, en une ligne, avec un verbe.
+
+!scene Lundi, sept heures dix. Côme tape une commande, et le programme de jeudi revient. Il regarde l’écran avec émotion. Zélie passe : « On peut faire ça avec les gâteaux ? » Mathias réfléchit à la question depuis.
+
+!retenir Git garde des photos du projet avec un message. \`status\`, \`add\`, \`commit\`, tous les jours, une idée par photo. Une branche pour essayer. Jamais de données personnelles ni de mots de passe dans un dépôt.
+
+# Le même résultat partout | 5
+
+Le rapport de Côme annonce 13 730,50 euros. Celui de Mathias, avec le même code et les mêmes données : 13 730,50 euros. Mais le tirage au sort des ruches donne deux listes différentes. Et chez Mme Bourdon, le programme ne démarre même pas. « Sur ma machine, ça marche », dit Côme. C’est la phrase la plus célèbre de l’informatique. Et la moins utile.
+
+## Ce qui change d’une machine à l’autre
+
+| Ce qui change | Le remède |
+| Les versions des bibliothèques | \`requirements.txt\` |
+| La version de Python | L’écrire dans le LISEZ-MOI |
+| Les chemins | Partir du dossier du projet |
+| Le hasard | Fixer la graine |
+| L’encodage par défaut | Écrire \`encoding="utf-8"\` |
+| L’ordre des fichiers | Les trier |
+| L’heure et la date | Les passer en réglage |
+
+= Reproductible : Se dit d’un travail qu’une autre personne peut refaire et qui donne exactement le même résultat.
+
+## Le hasard apprivoisé
+
+L’ordinateur ne connaît pas le vrai hasard. Il calcule une suite de nombres à partir d’un point de départ : la **graine**, que vous connaissez déjà.
+
+= Pseudo-hasard : Suite de nombres qui a l’air tirée au sort, mais que l’on peut refaire à l’identique avec la même graine.
+
+\`\`\`python
+import numpy as np
+
+print(np.random.default_rng(2026).integers(1, 7, size=8))
+print(np.random.default_rng(2026).integers(1, 7, size=8))
+print(np.random.default_rng(1).integers(1, 7, size=8))
+\`\`\`
+
+\`\`\`resultat
+[6 2 1 4 3 3 1 3]
+[6 2 1 4 3 3 1 3]
+[3 4 5 6 1 1 5 6]
+\`\`\`
+
+Deux fois la graine 2026 : deux fois les mêmes dés. Pour une analyse, c’est parfait : n’importe qui peut vérifier. Pour une tombola, ce serait une très mauvaise idée.
+
+!attention Ne choisissez pas la graine qui donne le plus beau résultat. Prenez-en une d’avance, comme l’année, et n’y touchez plus. Et vérifiez qu’une autre graine raconte la même histoire.
+
+## La date du jour, ce piège
+
+\`\`\`python
+import pandas as pd
+
+def en_retard(commandes, aujourdhui):
+    """Commandes de plus de 60 jours. La date est un réglage."""
+    age = (pd.Timestamp(aujourdhui) - commandes["jour"]).dt.days
+    return int((age > 60).sum())
+
+c = pd.read_csv("commandes.csv", sep=";", parse_dates=["jour"])
+print(en_retard(c, "2026-11-30"))
+print(en_retard(c, "2026-12-15"))
+\`\`\`
+
+\`\`\`resultat
+389
+415
+\`\`\`
+
+Si la fonction appelait \`Timestamp.now()\` en cachette, le résultat changerait tous les matins, et personne ne pourrait refaire le rapport de novembre. La date entre donc **par la porte**, comme les autres réglages.
+
+## L’ordre n’est jamais garanti
+
+\`\`\`python
+from pathlib import Path
+
+for nom in ["mars.csv", "avril.csv", "mai.csv"]:
+    Path("mois_" + nom).write_text("x\\n1\\n", encoding="utf-8")
+
+fichiers = sorted(Path(".").glob("mois_*.csv"))
+print([f.name for f in fichiers])
+print(sorted({"tilleul", "forêt", "printemps"}))
+\`\`\`
+
+\`\`\`resultat
+['mois_avril.csv', 'mois_mai.csv', 'mois_mars.csv']
+['forêt', 'printemps', 'tilleul']
+\`\`\`
+
+\`glob\` peut rendre les fichiers dans un ordre différent selon la machine. Un ensemble aussi. Un \`sorted\` règle la question pour toujours.
+
+## Écrire les versions
+
+\`\`\`python
+import sys, matplotlib
+
+print("Python", ".".join(map(str, sys.version_info[:2])))
+for m in (pd, np, matplotlib):
+    print(m.__name__, m.__version__)
+\`\`\`
+
+\`\`\`resultat
+Python 3.14
+pandas 3.0.2
+numpy 2.4.6
+matplotlib 3.10.8
+\`\`\`
+
+Ces quatre lignes, à la fin d’un rapport, évitent des heures de recherche. En janvier 2026, pandas est passé de la version 2 à la version 3 : le type des textes a changé, et l’écriture en deux temps \`t[masque]["col"] = 1\` ne marche plus. Un programme de 2025 sans version écrite est une énigme.
+
+## Le grand test
+
+%flux Prouver qu’un travail est reproductible : Copier le projet dans un dossier vide > Créer un environnement neuf > Installer la liste > Tout lancer > Comparer les résultats
+
+Faites-le une fois par projet, avant de le remettre. Mieux : demandez à quelqu’un d’autre de le faire, sans l’aider. Chacune de ses questions est une ligne qui manque dans votre LISEZ-MOI.
+
+? Deux personnes lancent le même tirage au sort et trouvent deux listes différentes. Que manque-t-il ?
++ Une graine fixée dans le code
+~ Une version plus récente de Python
+~ Un fichier plus grand
+> Sans graine, chaque lancement part d’un endroit différent.
+
+?! Écrivez \`gagnants(noms, combien, graine)\` qui tire des gagnants sans remise. Montrez que la même graine donne la même liste, **même si** les noms arrivent dans un autre ordre.
+> Le secret : trier avant de tirer.
+> \`\`\`python
+> def gagnants(noms, combien, graine):
+>     g = np.random.default_rng(graine)
+>     return sorted(g.choice(sorted(noms), size=combien, replace=False).tolist())
+>
+> liste = ["Zélie", "Côme", "Apolline", "Mathias", "Mme Bourdon"]
+> print(gagnants(liste, 2, 2026))
+> print(gagnants(liste[::-1], 2, 2026))
+> \`\`\`
+> \`\`\`resultat
+> ['Apolline', 'Mme Bourdon']
+> ['Apolline', 'Mme Bourdon']
+> \`\`\`
+
+!scene Le programme démarre enfin chez Mme Bourdon. Même total, même liste, au dernier kilo. Elle imprime les deux rapports et les superpose devant la fenêtre. Ils coïncident. « Maintenant, dit-elle, je vous crois. »
+
+!retenir Un résultat que personne ne peut refaire n’est qu’une anecdote. On fixe les versions, la graine, les chemins, l’encodage, l’ordre et la date. Puis on teste dans un dossier vide.
+
+# Contrôler avant d’envoyer | 5
+
+Il est 17 h 55. Le rapport part à 18 h. Côme a le doigt sur la touche. « Attendez », dit Mme Bourdon sans lever la tête. « Les ventes de cadeaux dépassent celles de miel. » Il regarde. Elle n’a même pas vu l’écran : elle a entendu le chiffre. Voilà ce qu’il faut apprendre à un programme.
+
+## Quatre contrôles, toujours les mêmes
+
+| Contrôle | Question |
+| Le compte | Ai-je le bon nombre de lignes ? |
+| Le total | La somme est-elle la même qu’à la source ? |
+| Le possible | Les valeurs sont-elles plausibles ? |
+| Le voisin | Est-ce proche du mois dernier ? |
+
+\`\`\`python
+import pandas as pd
+
+c = pd.read_csv("commandes.csv", sep=";", parse_dates=["jour"])
+p = pd.read_csv("produits.csv", sep=";")
+v = c.merge(p, on="code", how="left", validate="many_to_one", indicator=True)
+v["montant"] = v["quantite"] * v["prix"]
+
+assert len(v) == len(c), "la réunion a changé le nombre de lignes"
+assert (v["_merge"] == "both").all(), "un code produit est inconnu"
+assert v["montant"].between(0, 500).all(), "un montant est impossible"
+assert v["numero"].is_unique, "un numéro de commande est en double"
+print("Quatre contrôles passés sur", len(v), "lignes")
+\`\`\`
+
+\`\`\`resultat
+Quatre contrôles passés sur 537 lignes
+\`\`\`
+
+## Retrouver le total par un autre chemin
+
+Un comptable ne vérifie jamais une addition en la refaisant dans le même ordre. Il prend un autre chemin.
+
+\`\`\`python
+par_produit = v.groupby("produit")["montant"].sum().sum()
+quantites = c.groupby("code")["quantite"].sum()
+par_prix = (quantites * p.set_index("code")["prix"]).sum()
+par_mois = v.set_index("jour").resample("MS")["montant"].sum().sum()
+print(par_produit, par_prix, par_mois)
+assert abs(par_produit - par_prix) < 0.01
+\`\`\`
+
+\`\`\`resultat
+13730.5 13730.5 13730.5
+\`\`\`
+
+= Rapprochement : Contrôle comptable qui compare un même total obtenu par deux chemins différents.
+
+Trois routes, un même village. Si l’une arrivait ailleurs, on aurait trouvé une erreur avant Mme Bourdon.
+
+## Un carnet de contrôle plutôt qu’un arrêt
+
+\`assert\` arrête tout à la première erreur. Pour un rapport, on préfère parfois une **liste** de tous les problèmes.
+
+\`\`\`python
+def inspecter(t):
+    """Une liste de phrases. Vide si tout va bien."""
+    soucis = []
+    if t["quantite"].le(0).any():
+        soucis.append(f"{t['quantite'].le(0).sum()} quantité(s) nulle(s) ou négative(s)")
+    if t["numero"].duplicated().any():
+        soucis.append(f"{t['numero'].duplicated().sum()} numéro(s) en double")
+    trous = t["jour"].drop_duplicates().sort_values().diff().dt.days.max()
+    if trous > 4:
+        soucis.append(f"un trou de {trous:.0f} jours sans aucune vente")
+    return soucis
+
+print(inspecter(v))
+abime = pd.concat([v, v.iloc[[3, 4]]])
+abime.loc[10, "quantite"] = -2
+abime = abime[~abime["jour"].between("2026-06-01", "2026-06-12")]
+for s in inspecter(abime):
+    print("-", s)
+\`\`\`
+
+\`\`\`resultat
+[]
+- 1 quantité(s) nulle(s) ou négative(s)
+- 2 numéro(s) en double
+- un trou de 13 jours sans aucune vente
+\`\`\`
+
+Chaque message dit **quoi** et **combien**. « Erreur dans les données » n’a jamais aidé personne.
+
+## Comparer au mois dernier
+
+Un chiffre peut être possible, et pourtant étrange. On le compare à ses voisins.
+
+\`\`\`python
+m = v.set_index("jour").resample("MS")["montant"].sum()
+evolution = (m.pct_change() * 100).round(0)
+alerte = evolution[evolution.abs() > 30]
+print(evolution.dropna().astype(int).tolist())
+print(alerte)
+\`\`\`
+
+\`\`\`resultat
+[64, 3, 22, 22, -9, 6, -22, 34]
+jour
+2026-04-01    64.0
+2026-11-01    34.0
+Name: montant, dtype: float64
+\`\`\`
+
+Deux mois bougent de plus de 30 %. En avril, c’est le retour des beaux samedis : le stand fait plus du double de mars. En novembre, ce sont les réserves d’hiver. On ne corrige rien, mais on a une **réponse prête** quand la question viendra.
+
+## Un journal plutôt que des print
+
+Un programme qui tourne la nuit, sans témoin, doit laisser une trace.
+
+\`\`\`python
+import logging
+
+logging.basicConfig(filename="rapport.log", encoding="utf-8", level=logging.INFO,
+                    format="%(levelname)s  %(message)s", force=True)
+logging.info("Début du rapport")
+logging.info("%d commandes lues", len(c))
+logging.warning("avril : hausse de 64 %")
+logging.shutdown()
+
+from pathlib import Path
+print(Path("rapport.log").read_text(encoding="utf-8"))
+\`\`\`
+
+\`\`\`resultat
+INFO  Début du rapport
+INFO  537 commandes lues
+WARNING  avril : hausse de 64 %
+\`\`\`
+
+= Journal : Fichier où un programme écrit ce qu’il fait, avec l’heure et la gravité. En anglais, log.
+
+| Niveau | Quand |
+| \`INFO\` | Tout va bien, voici où j’en suis |
+| \`WARNING\` | Étrange, mais je continue |
+| \`ERROR\` | Je n’ai pas pu faire quelque chose |
+
+## Le dernier regard est humain
+
+Le programme vérifie ce que l’on a pensé à lui demander. Avant d’envoyer, relisez à voix haute les trois chiffres principaux, à quelqu’un si possible. L’oreille attrape ce que l’œil laisse passer.
+
+? Votre total est juste, mais une ligne de produit a disparu et une autre est en double. Quel contrôle le montre ?
++ Le compte des lignes et l’unicité du numéro
+~ Le total seulement
+~ Aucun
+> Deux erreurs peuvent se compenser dans un total. C’est pour cela que l’on fait plusieurs contrôles différents.
+
+?! Écrivez une fonction \`rapprocher(a, b, nom)\` qui affiche « nom : d’accord » si deux totaux sont égaux à un centime près, et sinon l’écart. Testez-la sur les kilos par site et par sorte de miel, puis sur 100 et 100,5.
+> \`abs\` donne l’écart sans signe. Un centime de tolérance évite les faux problèmes d’arrondi.
+> \`\`\`python
+> def rapprocher(a, b, nom):
+>     ecart = round(a - b, 2)
+>     print(f"{nom} : " + ("d'accord" if abs(ecart) <= 0.01 else f"écart de {ecart}"))
+>
+> r = pd.read_csv("recoltes.csv", sep=";").merge(pd.read_csv("ruches.csv", sep=";"), on="ruche")
+> rapprocher(r.groupby("site")["kilos"].sum().sum(),
+>            r.groupby("miel")["kilos"].sum().sum(), "Récolte")
+> rapprocher(100, 100.5, "Essai")
+> \`\`\`
+> \`\`\`resultat
+> Récolte : d'accord
+> Essai : écart de -0.5
+> \`\`\`
+
+!scene 17 h 59. L’erreur était un tri mal placé. Le rapport part à l’heure. « Comment avez-vous su ? » demande Côme. « Trente ans, répond Mme Bourdon. Mais votre fonction \`inspecter\` apprend plus vite. »
+
+!retenir Quatre contrôles : le compte, le total, le possible, le voisin. On retrouve le total par un autre chemin. Les messages disent quoi et combien. Un journal garde la trace, et un humain lit les trois chiffres principaux à voix haute.
+
+# Un code que l’on relit avec plaisir | 5
+
+Mathias relit le code de Côme. Il s’arrête sur \`d2 = f(x, 1, 0, True)\`. « Ça fait quoi ? » Côme regarde l’écran, puis le plafond. Il l’a écrit en août. Un code s’écrit une fois et se lit dix fois. Souvent, le lecteur, c’est soi-même, et il n’est pas content.
+
+## Avant, après
+
+\`\`\`python
+import pandas as pd
+
+d = pd.read_csv("commandes.csv", sep=";")
+p = pd.read_csv("produits.csv", sep=";")
+d2 = d.merge(p, on="code")
+d2["x"] = d2["quantite"] * d2["prix"]
+d3 = d2[d2["x"] > 50]
+print(len(d3) / len(d2) * 100)
+\`\`\`
+
+\`\`\`resultat
+9.683426443202979
+\`\`\`
+
+Le résultat est juste. Mais que répond-il ? Voici la même chose, écrite pour être lue.
+
+\`\`\`python
+GROSSE_COMMANDE = 50  # euros, seuil fixé avec Apolline
+
+commandes = pd.read_csv("commandes.csv", sep=";")
+produits = pd.read_csv("produits.csv", sep=";")
+
+ventes = commandes.merge(produits, on="code", validate="many_to_one")
+ventes["montant"] = ventes["quantite"] * ventes["prix"]
+
+part_grosses = (ventes["montant"] > GROSSE_COMMANDE).mean()
+print(f"{part_grosses:.1%} des commandes dépassent {GROSSE_COMMANDE} €")
+\`\`\`
+
+\`\`\`resultat
+9.7% des commandes dépassent 50 €
+\`\`\`
+
+Aucune ligne de plus dans la tête du lecteur. Les noms racontent, le seuil a un nom et une raison, la phrase finale répond à une question.
+
+## Cinq habitudes
+
+| Habitude | Exemple |
+| Un nom dit ce que contient la boîte | \`ventes\`, pas \`d2\` |
+| Une fonction commence par un verbe | \`charger_ventes\`, \`nettoyer\` |
+| Un nombre important porte un nom | \`TVA = 0.03\` |
+| Une fonction fait une seule chose | Lire **ou** calculer **ou** écrire |
+| Une ligne reste courte | Moins de 90 signes |
+
+## Les commentaires
+
+Un bon commentaire dit **pourquoi**. Le « quoi » est déjà dans le code.
+
+| Commentaire | Avis |
+| \`# ajoute 1 à n\` | Inutile : cela se voit |
+| \`# la balance R09 est muette du 3 au 8 juillet\` | Précieux : le code ne le dit pas |
+| \`# à corriger plus tard\` | Dangereux : plus tard n’arrive jamais |
+| \`# ancien calcul, au cas où\` | À effacer : Git s’en souvient |
+
+## Le nombre magique
+
+= Nombre magique : Nombre posé au milieu du code, sans nom ni explication.
+
+\`\`\`python
+def cotisation(kilos):
+    return kilos * 0.12 if kilos > 300 else 0
+
+SEUIL_KILOS, TAUX_PAR_KILO = 300, 0.12   # règlement de l'association, 2026
+
+def cotisation_claire(kilos):
+    """Cotisation due à l'association, en euros. Rien sous le seuil."""
+    if kilos <= SEUIL_KILOS:
+        return 0
+    return kilos * TAUX_PAR_KILO
+
+print(cotisation(695.5), cotisation_claire(695.5))
+\`\`\`
+
+\`\`\`resultat
+83.46 83.46
+\`\`\`
+
+Le jour où le taux change, on modifie **une** ligne, en haut. Dans la première version, il faut chercher tous les 0,12 du programme, et deviner lesquels parlent de la cotisation.
+
+## Sortir tôt
+
+Des \`si\` dans des \`si\` dans des \`si\` donnent mal à la tête. On traite d’abord les cas simples, et l’on sort.
+
+\`\`\`python
+def avis(poids, varroas):
+    if poids is None:
+        return "balance muette"
+    if varroas > 10:
+        return "à traiter"
+    if poids < 25:
+        return "à nourrir"
+    return "tout va bien"
+
+print(avis(None, 2), "|", avis(40, 29), "|", avis(22, 3), "|", avis(44, 4))
+\`\`\`
+
+\`\`\`resultat
+balance muette | à traiter | à nourrir | tout va bien
+\`\`\`
+
+Chaque ligne règle une situation. On lit de haut en bas, comme une liste.
+
+## Les outils qui rangent pour vous
+
+Des programmes gratuits remettent le code en forme et signalent les maladresses : **Ruff** ou **Black**, par exemple. On les lance avant chaque photo Git. Plus personne ne discute des espaces, et l’on parle enfin du fond.
+
+\`\`\`python
+# À LIRE : dans le terminal
+python -m pip install ruff
+ruff format code/        # met en forme
+ruff check code/         # signale les importations inutiles, les noms oubliés
+\`\`\`
+
+!retenir Refaire le ménage ne veut pas dire changer le résultat. On vérifie avant et après, avec les mêmes tests. On ne nettoie jamais un code dont on ne sait pas s’il marche.
+
+? Quel nom choisiriez-vous pour une table des clients qui n’ont rien acheté depuis 60 jours ?
++ \`clients_a_relancer\`
+~ \`df_clients_2\`
+~ \`table_des_clients_qui_n_ont_rien_achete_depuis_60_jours\`
+> Le premier dit à quoi la table sert. Le deuxième ne dit rien. Le troisième dit tout, mais personne ne le tapera deux fois.
+
+?! Réécrivez cette fonction pour qu’elle se lise sans effort : \`def f(a, b): return a * 12.5 * 0.9 if b and a >= 6 else a * 12.5\`. Elle calcule le prix de pots de miel, avec une remise pour les habitués à partir de six pots.
+> Les trois nombres reçoivent un nom, la condition aussi.
+> \`\`\`python
+> PRIX_POT, REMISE, MINIMUM = 12.5, 0.10, 6
+>
+> def prix_pots(nombre, habitue):
+>     """Prix en euros. Remise pour un habitué à partir de six pots."""
+>     prix = nombre * PRIX_POT
+>     a_droit = habitue and nombre >= MINIMUM
+>     return prix * (1 - REMISE) if a_droit else prix
+>
+> print(prix_pots(6, True), prix_pots(6, False), prix_pots(5, True))
+> \`\`\`
+> \`\`\`resultat
+> 67.5 75.0 62.5
+> \`\`\`
+
+!scene Mathias relit la nouvelle version. Il ne pose aucune question. Il dit seulement : « Je comprends. » Dans ce métier, c’est une déclaration.
+
+!retenir On écrit pour celui qui relira. Des noms qui racontent, des nombres qui ont un nom, des fonctions qui font une seule chose, des commentaires qui disent pourquoi. On range sans changer le résultat, et on le vérifie.
+
+# Quand le fichier est trop gros | 5
+
+La coopérative régionale envoie les pesées de tous les ruchers : une mesure par minute, trois cents ruches, deux ans. L’ordinateur de Côme ouvre le fichier, réfléchit, souffle comme un vieux chien, puis affiche « mémoire insuffisante ». Zélie propose de lui donner du miel.
+
+## Combien pèse une table ?
+
+\`\`\`python
+import pandas as pd
+
+p = pd.read_csv("pesees.csv", sep=";")
+print(p.shape)
+print((p.memory_usage(deep=True) / 1000).round(0))
+print("Total :", round(p.memory_usage(deep=True).sum() / 1e6, 2), "Mo")
+\`\`\`
+
+\`\`\`resultat
+(4392, 5)
+Index         0.0
+ruche       123.0
+jour        154.0
+poids        35.0
+coeur        35.0
+humidite     35.0
+dtype: float64
+Total : 0.38 Mo
+\`\`\`
+
+pandas garde **tout** dans la mémoire vive, la table de travail de l’ordinateur. Elle est rapide, mais petite. Règle prudente : il faut plusieurs fois la taille de la table, car chaque calcul fabrique des copies.
+
+= Mémoire vive : Table de travail de l’ordinateur, rapide mais limitée. Tout disparaît quand on l’éteint.
+
+## Premier remède : ne lire que l’utile
+
+\`\`\`python
+leger = pd.read_csv("pesees.csv", sep=";", usecols=["ruche", "jour", "poids"],
+                    dtype={"ruche": "category", "poids": "float32"}, parse_dates=["jour"])
+print("Avant :", round(p.memory_usage(deep=True).sum() / 1000), "Ko")
+print("Après :", round(leger.memory_usage(deep=True).sum() / 1000), "Ko")
+\`\`\`
+
+\`\`\`resultat
+Avant : 382 Ko
+Après : 58 Ko
+\`\`\`
+
+| Réglage | Effet |
+| \`usecols=[…]\` | Ne lit que ces colonnes |
+| \`nrows=1000\` | Ne lit que le début, pour essayer |
+| \`dtype="category"\` | Un texte répété n’est écrit qu’une fois |
+| \`dtype="float32"\` | Des nombres moins précis, deux fois plus légers |
+
+Le nom \`R17\` était écrit 183 fois. En catégorie, il est écrit une fois, et chaque ligne ne garde qu’un petit numéro.
+
+!attention \`float32\` garde environ sept chiffres significatifs. Pour un poids de ruche, c’est parfait. Pour de l’argent, jamais.
+
+## Deuxième remède : par morceaux
+
+Pas besoin d’avoir toute la bibliothèque sur son bureau pour compter les livres. On lit un paquet, on compte, on le repose.
+
+\`\`\`python
+total, lignes = {}, 0
+for morceau in pd.read_csv("pesees.csv", sep=";", chunksize=1000):
+    lignes += len(morceau)
+    for ruche, maxi in morceau.groupby("ruche")["poids"].max().items():
+        total[ruche] = max(total.get(ruche, 0), maxi)
+
+print(lignes, "lignes lues par paquets de 1000")
+print(pd.Series(total).nlargest(3))
+\`\`\`
+
+\`\`\`resultat
+4392 lignes lues par paquets de 1000
+R22    91.6
+R21    90.5
+R20    89.3
+dtype: float64
+\`\`\`
+
+= Lecture par morceaux : Lire un grand fichier paquet par paquet, en ne gardant que les résultats de chacun.
+
+Cela marche pour les sommes, les comptes, les maximums. Pas pour une **médiane** : il faudrait voir toutes les valeurs ensemble.
+
+## Troisième remède : éviter les boucles
+
+La lenteur vient souvent de la façon d’écrire, pas de la taille.
+
+\`\`\`python
+import time
+
+def par_boucle(t):
+    r = []
+    for _, ligne in t.iterrows():
+        r.append(ligne["poids"] * 2.2)
+    return r
+
+t0 = time.perf_counter(); par_boucle(p.head(2000)); t1 = time.perf_counter()
+p["poids"].head(2000) * 2.2; t2 = time.perf_counter()
+print("La colonne entière est plus rapide :", (t2 - t1) < (t1 - t0) / 10)
+\`\`\`
+
+\`\`\`resultat
+La colonne entière est plus rapide : True
+\`\`\`
+
+Plus de dix fois plus rapide, et souvent plusieurs centaines. Avant d’acheter un ordinateur plus puissant, cherchez \`iterrows\` et \`apply(axis=1)\` dans votre code.
+
+## Quatrième remède : un autre format
+
+| Format | Pour quoi |
+| CSV | Échanger, lire avec les yeux |
+| Parquet | Garder de gros tableaux : plus petit, plus rapide, types conservés |
+| SQLite, DuckDB | Poser des questions en SQL sans tout charger |
+| Une base sur un serveur | Plusieurs personnes, tous les jours |
+
+\`\`\`python
+# À LIRE : demande la bibliothèque pyarrow
+pesees.to_parquet("pesees.parquet")
+poids = pd.read_parquet("pesees.parquet", columns=["ruche", "poids"])
+\`\`\`
+
+Parquet range les données **par colonnes** : lire deux colonnes sur quarante ne coûte presque rien.
+
+## À partir de quand change-t-on d’outil ?
+
+%flux Avant de changer d’outil : Lire moins de colonnes > Alléger les types > Supprimer les boucles > Lire par morceaux > Seulement alors, un autre outil
+
+Quelques millions de lignes ne font plus peur à un ordinateur ordinaire, si le code est bien écrit. Au-delà, on laisse la base de données calculer, et l’on ne ramène que le résultat. Les très grands volumes ont leur propre matière dans ce parcours.
+
+? Vous voulez la moyenne d’une colonne dans un fichier énorme de quarante colonnes. Que faire d’abord ?
++ Lire seulement cette colonne, avec \`usecols\`
+~ Acheter de la mémoire
+~ Faire une boucle sur les lignes
+> Trente-neuf colonnes inutiles ne coûtent rien si on ne les lit pas.
+
+?! Calculez le poids **moyen** par ruche en lisant par paquets de 700 lignes. Attention : on ne peut pas faire la moyenne des moyennes. Comparez avec le calcul direct pour \`R22\`.
+> On garde deux choses par ruche : la somme et le nombre. La division vient à la fin.
+> \`\`\`python
+> s = pd.Series(dtype=float); n = pd.Series(dtype=float)
+> for m in pd.read_csv("pesees.csv", sep=";", chunksize=700):
+>     g = m.groupby("ruche")["poids"]
+>     s = s.add(g.sum(), fill_value=0)
+>     n = n.add(g.count(), fill_value=0)
+> print("Par paquets :", round((s / n)["R22"], 3))
+> print("Direct      :", round(p.loc[p["ruche"] == "R22", "poids"].mean(), 3))
+> \`\`\`
+> \`\`\`resultat
+> Par paquets : 54.777
+> Direct      : 54.777
+> \`\`\`
+
+!scene Le fichier de la coopérative s’ouvre en quarante secondes, trois colonnes sur vingt-deux. L’ordinateur ne souffle plus. Zélie est un peu déçue. Elle avait déjà ouvert le pot.
+
+!retenir On lit moins de colonnes, on allège les types, on supprime les boucles, on lit par morceaux. Sommes et comptes se font par paquets, une médiane non. On change d’outil en dernier.
+
+# Les données des personnes | 5
+
+Une cliente écrit : « Je voudrais savoir ce que vous avez sur moi. » Côme ouvre \`clients.csv\` : un nom, une commune, une date. Puis il ouvre les commandes : elle achète du miel de tilleul le mardi, seule, jamais en août. Il se sent soudain très indiscret. « C’est une bonne sensation, dit Mme Bourdon. Gardez-la. »
+
+## Ce qui est personnel
+
+= Donnée personnelle : Toute information qui se rapporte à une personne que l’on peut identifier, directement ou en croisant plusieurs informations.
+
+Un nom, bien sûr. Mais aussi un numéro de client, une adresse, une plaque, une voix. Et surtout, un **croisement**.
+
+\`\`\`python
+import pandas as pd
+
+clients = pd.read_csv("clients.csv", sep=";")
+annee = clients["depuis"].str[:4].rename("annee")
+groupes = clients.groupby(["commune", annee]).size()
+print(len(groupes), "groupes, dont", (groupes == 1).sum(), "avec une seule personne")
+print(groupes.head(3))
+\`\`\`
+
+\`\`\`resultat
+25 groupes, dont 22 avec une seule personne
+commune   annee
+Beaufort  2023     1
+          2024     2
+          2025     1
+dtype: int64
+\`\`\`
+
+On n’a gardé que la commune et l’année d’inscription. Pas de nom. Et pourtant, presque chaque groupe ne contient qu’une personne : « la cliente de Beaufort inscrite en 2023 », tout le village sait qui c’est. Retirer la colonne \`nom\` ne suffit donc pas.
+
+## Les règles, en clair
+
+Dans toute l’Union européenne, le **RGPD** protège ces données. Au Luxembourg, c’est la **CNPD**, la Commission nationale pour la protection des données, qui veille à son respect.
+
+| Principe | En pratique, dans un fichier |
+| Une raison précise | Je sais pourquoi j’ai cette colonne |
+| Le strict nécessaire | Je n’ai pas la date de naissance « au cas où » |
+| Une durée limitée | J’efface après le délai prévu |
+| La sécurité | Le fichier n’est pas dans un courriel |
+| Les droits des personnes | Je sais retrouver et effacer quelqu’un |
+
+!luxembourg [En cas de fuite] Un fichier de clients perdu ou envoyé à la mauvaise personne est une violation de données. S’il y a un risque pour les personnes, l’entreprise doit prévenir la CNPD dans les **72 heures** après l’avoir découverte. Prévenez donc votre responsable tout de suite, même si vous êtes gêné.
+
+## Prendre moins
+
+\`\`\`python
+utile = pd.read_csv("clients.csv", sep=";", usecols=["client", "commune"])
+print(utile.columns.tolist())
+\`\`\`
+
+\`\`\`resultat
+['client', 'commune']
+\`\`\`
+
+Le nom n’est jamais entré dans la mémoire. Il ne peut donc pas en sortir par accident. C’est la meilleure protection, et la moins chère.
+
+= Minimisation : Ne collecter et n’utiliser que les données vraiment nécessaires.
+
+## Masquer : pseudonyme ou anonyme ?
+
+\`\`\`python
+import hashlib, hmac
+
+SECRET = b"exemple-a-garder-hors-du-code"
+
+def pseudo(identifiant):
+    return hmac.new(SECRET, identifiant.encode(), hashlib.sha256).hexdigest()[:8]
+
+t = clients.head(3).assign(code=lambda d: d["client"].map(pseudo))
+print(t[["code", "commune"]])
+print(pseudo("C01") == pseudo("C01"), pseudo("C01") == pseudo("C02"))
+\`\`\`
+
+\`\`\`resultat
+       code     commune
+0  425c65d4  Echternach
+1  51b4b711  Luxembourg
+2  6fa476aa    Beaufort
+True False
+\`\`\`
+
+Le même client reçoit toujours le même code. On peut donc compter ses achats sans connaître son nom. Celui qui possède le secret peut refaire le chemin.
+
+| | Pseudonyme | Anonyme |
+| Retrouver la personne | Possible avec la clé | Impossible, même en croisant |
+| Le RGPD s’applique | Oui | Non |
+| Exemple | \`a3f9c21b\`, tilleul, 12 € | 210 commandes en boutique |
+
+= Pseudonymisation : Remplacer l’identité par un code. Avec la clé, on peut revenir à la personne : les données restent personnelles.
+= Anonymisation : Rendre impossible de retrouver la personne, par quelque moyen raisonnable que ce soit.
+
+## Publier des groupes, pas des gens
+
+Avant de montrer un tableau, on vérifie que chaque case contient **assez** de monde. Qui boit de l’hydromel, commune par commune ?
+
+\`\`\`python
+c = pd.read_csv("commandes.csv", sep=";").dropna(subset=["client"])
+hydromel = c[c["code"] == "HYD"].merge(clients, on="client")
+t = hydromel.groupby("commune").agg(
+    clients=("client", "nunique"), bouteilles=("quantite", "sum"))
+MINIMUM = 3
+petites = t["clients"] < MINIMUM
+print(t[~petites])
+print("Regroupées dans « autres communes » :", petites.sum(),
+      "communes,", t.loc[petites, "bouteilles"].sum(), "bouteilles")
+\`\`\`
+
+\`\`\`resultat
+            clients  bouteilles
+commune
+Berdorf           3          12
+Consdorf          3          22
+Echternach        3          12
+Luxembourg        3           9
+Regroupées dans « autres communes » : 3 communes, 7 bouteilles
+\`\`\`
+
+À Beaufort, un seul client achète de l’hydromel. Une case avec une seule personne n’est pas une statistique. C’est un portrait. Le seuil dépend du sujet : pour la santé, on prend plus grand.
+
+## Répondre à la cliente
+
+\`\`\`python
+def dossier(client):
+    """Tout ce que nous avons sur une personne."""
+    fiche = clients[clients["client"] == client].iloc[0].to_dict()
+    achats = c[c["client"] == client]
+    fiche["commandes"] = len(achats)
+    fiche["premiere"] = achats["jour"].min()
+    return fiche
+
+for quoi, valeur in dossier("C08").items():
+    print(f"{quoi:10} {valeur}")
+\`\`\`
+
+\`\`\`resultat
+client     C08
+nom        Fautsch
+commune    Consdorf
+depuis     2024-12-08
+commandes  15
+premiere   2026-04-13
+\`\`\`
+
+Une entreprise doit savoir faire cela pour n’importe quel client, en principe en un mois. Si la réponse est éparpillée dans onze fichiers et trois téléphones, ce n’est pas un problème de droit. C’est un problème de rangement.
+
+!attention Ne collez jamais un fichier de clients, de patients ou de salariés dans un assistant en ligne « pour gagner du temps ». Demandez d’abord si l’outil est autorisé dans votre entreprise. Pour poser une question technique, inventez cinq lignes fausses.
+
+? On remplace le nom par un code, et l’on garde une table qui relie le code au nom. Les données sont-elles anonymes ?
++ Non, elles sont pseudonymes et le RGPD s’applique
+~ Oui, puisqu’on ne voit plus le nom
+~ Oui, si la table est dans un autre dossier
+> Tant que quelqu’un peut revenir à la personne, la donnée reste personnelle.
+
+?! On vous demande « le fichier des ventes » pour un stagiaire qui étudie les produits. Préparez une version adaptée : gardez le jour, le canal, le code du produit et la quantité, retirez le client, et affichez les trois premières lignes. Expliquez votre choix.
+> On part de ce dont il a besoin, pas de ce que l’on a.
+> \`\`\`python
+> v = pd.read_csv("commandes.csv", sep=";", usecols=["jour", "canal", "code", "quantite"])
+> print(v.head(3))
+> print("client" in v.columns)
+> \`\`\`
+> \`\`\`resultat
+>          jour     canal code  quantite
+> 0  2026-03-02      site  COF         1
+> 1  2026-03-03      site  MP5         1
+> 2  2026-03-05  boutique  MP5         1
+> False
+> \`\`\`
+> Pour étudier les produits, le client ne sert à rien. On retire aussi le numéro de commande, qui permettrait de retrouver la facture.
+
+!scene La cliente reçoit sa réponse en trois jours : une page, claire, polie. Elle rappelle. « Vous avez oublié que je déteste le miel de forêt. » Côme demande la permission de le noter.
+
+!retenir Une donnée est personnelle dès que l’on peut retrouver quelqu’un, même en croisant. On prend le strict nécessaire, on masque, on regroupe. Un pseudonyme n’est pas un anonyme. Et une fuite se signale tout de suite.
+
+# Travailler avec une IA | 5
+
+Côme demande à un assistant : « Fais-moi le total des ventes. » La réponse arrive en trois secondes : douze lignes de code, impeccables, élégantes. Il les lance. Le total est faux de 2 000 euros. L’assistant ne s’est pas trompé en Python. Il ne savait pas que le fichier contenait une ligne de total.
+
+## Un collègue très rapide et un peu myope
+
+Un assistant écrit du code vite et bien. Mais il ne voit ni vos fichiers, ni vos habitudes, ni la fête du village. Il **suppose**. Votre travail devient : dire, puis vérifier.
+
+| Il est très bon pour | Il est dangereux pour |
+| Expliquer un message d’erreur | Deviner ce que contient votre fichier |
+| Proposer une première version | Garantir que le résultat est juste |
+| Traduire du SQL en pandas | Connaître vos règles de métier |
+| Écrire des tests | Décider ce qui compte |
+| Améliorer des noms | Garder un secret |
+
+## Une demande bien écrite
+
+Une bonne demande contient cinq choses. Comparez.
+
+| Morceau | Exemple |
+| Le but | Total des ventes par mois |
+| Les données | Colonnes, types, deux lignes **inventées** |
+| Les règles | « offert » vaut 0, ne pas compter la ligne TOTAL |
+| Le résultat voulu | Une table avec mois et total |
+| Les contraintes | pandas 3, sans boucle, une fonction |
+
+!exemple [La demande de Côme, version 2] « Écris une fonction pandas 3 \`ventes_par_mois(t)\`. La table \`t\` a trois colonnes : \`jour\` (date), \`quantite\` (entier) et \`prix\` (texte comme "12,50" ou "offert"). "offert" vaut 0. Ignore les lignes où \`jour\` est vide. Rends une Série indexée par mois. Ajoute deux tests avec \`assert\`. »
+
+## Vérifier avec un cas que l’on connaît
+
+On ne lit pas seulement le code : on le lance sur un **petit exemple calculé à la main**.
+
+\`\`\`python
+import pandas as pd
+
+def ventes_par_mois(t):
+    t = t.dropna(subset=["jour"])
+    prix = pd.to_numeric(t["prix"].str.replace(",", ".").replace("offert", "0"))
+    return (t["quantite"] * prix).groupby(t["jour"].dt.month).sum()
+
+essai = pd.DataFrame({
+    "jour": pd.to_datetime(["2026-07-04", "2026-07-11", "2026-08-01", None]),
+    "quantite": [2, 1, 3, 99],
+    "prix": ["12,50", "offert", "6,00", "1,00"]})
+r = ventes_par_mois(essai)
+print(r.to_dict())
+assert r.loc[7] == 25.0 and r.loc[8] == 18.0
+\`\`\`
+
+\`\`\`resultat
+{7: 25.0, 8: 18.0}
+\`\`\`
+
+Deux fois 12,50 font 25. Trois fois 6 font 18. Quatre lignes suffisent, à condition d’y mettre un piège de chaque sorte.
+
+## Les erreurs qu’il fait souvent
+
+| Erreur | Comment la voir |
+| Une méthode qui n’existe pas | \`AttributeError\` au premier essai |
+| Une ancienne façon d’écrire | Un avertissement, ou une affectation sans effet |
+| Un nom de colonne inventé | \`KeyError\` |
+| Un \`merge\` sans contrôle | Le nombre de lignes a changé |
+| \`errors="coerce"\` partout | Des vides apparaissent en silence |
+| Un résultat plausible et faux | Rien ne se voit : il faut un cas connu |
+
+La dernière ligne est la plus grave. Un programme qui plante est honnête. Un programme qui rend un chiffre faux avec assurance peut rester des mois en place.
+
+\`\`\`python
+c = pd.read_csv("commandes.csv", sep=";")
+clients = pd.read_csv("clients.csv", sep=";")
+propose = c.merge(clients, on="client")          # proposition de l'assistant
+print("Commandes :", len(c), " après réunion :", len(propose))
+\`\`\`
+
+\`\`\`resultat
+Commandes : 537  après réunion : 289
+\`\`\`
+
+Le code est correct. Et il vient d’effacer 248 commandes sans prévenir, celles sans client connu. Avec \`how="left"\`, elles restent. **Vous seul saviez qu’elles existaient.**
+
+## La règle des trois questions
+
+1. Est-ce que je **comprends** chaque ligne ? Sinon, je demande une explication, ou je n’utilise pas.
+2. L’ai-je testé sur un **cas connu** ?
+3. Que se passe-t-il avec un vide, un doublon, un fichier d’une seule ligne ?
+
+!retenir Vous signez le résultat, pas l’assistant. « C’est l’IA qui l’a écrit » n’est pas une réponse que l’on peut donner à une cliente, à une comptable ou à un juge.
+
+## Ce que l’on n’envoie pas
+
+Pas de données de personnes, pas de mots de passe, pas de code confidentiel, sauf dans un outil validé par l’entreprise. Pour décrire un fichier, on envoie les **noms** des colonnes et des lignes inventées.
+
+\`\`\`python
+def faux_exemple(t, n=3):
+    """Même forme, mêmes types, aucune vraie valeur."""
+    return pd.DataFrame({
+        col: ([f"{col}_{i}" for i in range(1, n + 1)]
+              if not pd.api.types.is_numeric_dtype(t[col]) else range(1, n + 1))
+        for col in t.columns})
+
+print(faux_exemple(clients))
+\`\`\`
+
+\`\`\`resultat
+     client    nom    commune    depuis
+0  client_1  nom_1  commune_1  depuis_1
+1  client_2  nom_2  commune_2  depuis_2
+2  client_3  nom_3  commune_3  depuis_3
+\`\`\`
+
+## Apprendre quand même
+
+Si l’assistant fait tout, vous n’apprenez rien. Et le jour où il se trompe, vous ne le verrez pas. Essayez d’abord seul, dix minutes. Puis comparez. Demandez : « Quelle est la faiblesse de ma version ? » plutôt que « Fais-le ».
+
+? Un assistant vous donne un code qui marche du premier coup et rend 14 250 €. Que faites-vous ?
++ Vous vérifiez sur un petit exemple connu, et retrouvez le total par un autre chemin
+~ Vous l’envoyez : il marche
+~ Vous demandez à l’assistant s’il est sûr
+> « Il marche » veut dire qu’il ne plante pas. L’assistant répondra souvent qu’il est sûr, dans tous les cas.
+
+?! Un assistant propose, pour supprimer les doublons d’un fichier de ventes : \`ventes = ventes.drop_duplicates()\`. Écrivez les trois questions que vous posez avant d’accepter.
+> 1) Deux ventes identiques sont-elles forcément une erreur ? Au stand, deux clients peuvent acheter la même chose.
+> 2) Existe-t-il un numéro de vente ? Si oui, c’est lui qu’il faut utiliser : \`drop_duplicates("numero")\`.
+> 3) Combien de lignes vont disparaître ? Je compte avant et après, et je lis celles qui partent.
+
+!scene Côme garde l’assistant. Il lui a donné un nom : Bourdonneau. Quand le code est beau et le total étrange, il dit : « Bourdonneau a encore supposé. » Mme Bourdon fait semblant de ne pas avoir compris l’allusion.
+
+!retenir Un assistant écrit vite et suppose beaucoup. On lui donne le but, les colonnes, les règles et la forme du résultat. On teste sur un cas connu. On n’envoie pas de données personnelles. Et l’on signe ce que l’on comprend.
+
+# Aller chercher des données | 5
+
+Tous les matins, Côme ouvre un site de météo, copie trois nombres, les colle dans son fichier. Trois minutes. Mille minutes par an. Mathias regarde par-dessus son épaule : « Tu sais que ce site parle aussi aux ordinateurs ? » Il suffit de frapper à la bonne porte.
+
+## Le guichet
+
+= API : Guichet d’un service en ligne, fait pour les programmes. On pose une question précise, il répond par des données.
+
+%flux Une question à un guichet : Mon programme envoie une adresse avec des réglages > Le serveur vérifie qui demande > Il répond un code et du JSON > Mon programme lit la réponse
+
+| Morceau de l’adresse | Rôle |
+| \`https://api.exemple.lu\` | Le bâtiment |
+| \`/v1/mesures\` | Le guichet |
+| \`?ville=Berdorf&jours=3\` | Les réglages de la question |
+
+La page où vous lisez ce manuel n’a pas le droit d’appeler d’autres sites. Le premier programme est donc à lire, et à lancer chez vous, avec une vraie adresse.
+
+\`\`\`python
+# À LIRE : demande la bibliothèque requests, et une vraie adresse
+import requests
+
+r = requests.get(
+    "https://api.exemple.lu/v1/mesures",
+    params={"ville": "Berdorf", "jours": 3},
+    timeout=10,
+)
+r.raise_for_status()
+donnees = r.json()
+\`\`\`
+
+Trois lignes à ne jamais oublier. \`params\` écrit les réglages proprement. \`timeout\` évite d’attendre toute la nuit. \`raise_for_status\` s’arrête si le serveur a répondu par une erreur.
+
+## Les codes de réponse
+
+| Code | Sens | Que faire |
+| 200 | Voici | Lire |
+| 401 ou 403 | Qui êtes-vous ? | Vérifier la clé, les droits |
+| 404 | Rien à cette adresse | Relire l’adresse |
+| 429 | Trop de questions | Attendre, puis ralentir |
+| 500 et plus | Je suis malade | Réessayer plus tard |
+
+Ceux qui commencent par 4 sont presque toujours de **votre** faute. Ceux qui commencent par 5, de la leur.
+
+## Lire une réponse en JSON
+
+Voici une réponse telle qu’un tel service pourrait l’envoyer.
+
+\`\`\`python
+import json
+import pandas as pd
+
+reponse = json.loads("""{
+  "ville": "Berdorf",
+  "mesures": [
+    {"jour": "2026-07-13", "temp": {"min": 14.2, "max": 25.1}, "pluie": 0.0},
+    {"jour": "2026-07-14", "temp": {"min": 15.0, "max": 27.3}, "pluie": 1.2},
+    {"jour": "2026-07-15", "temp": {"min": 13.8, "max": 22.4}, "pluie": 6.5}
+  ],
+  "suite": null
+}""")
+print(list(reponse))
+t = pd.json_normalize(reponse["mesures"])
+print(t)
+\`\`\`
+
+\`\`\`resultat
+['ville', 'mesures', 'suite']
+         jour  pluie  temp.min  temp.max
+0  2026-07-13    0.0      14.2      25.1
+1  2026-07-14    1.2      15.0      27.3
+2  2026-07-15    6.5      13.8      22.4
+\`\`\`
+
+\`json_normalize\` met à plat les étages : \`temp\` contenait \`min\` et \`max\`, qui deviennent deux colonnes, \`temp.min\` et \`temp.max\`.
+
+\`\`\`python
+t = t.rename(columns={"temp.min": "froid", "temp.max": "chaud"})
+t["jour"] = pd.to_datetime(t["jour"])
+t["ville"] = reponse["ville"]
+print(t.dtypes)
+\`\`\`
+
+\`\`\`resultat
+jour     datetime64[us]
+pluie           float64
+froid           float64
+chaud           float64
+ville               str
+dtype: object
+\`\`\`
+
+## Page après page
+
+Un guichet ne donne pas dix mille lignes d’un coup. Il donne une page, puis l’adresse de la suivante.
+
+\`\`\`python
+PAGES = {1: {"lignes": [1, 2, 3], "suite": 2},
+         2: {"lignes": [4, 5, 6], "suite": 3},
+         3: {"lignes": [7], "suite": None}}
+
+def appeler(page):
+    """Fait semblant d'interroger un serveur."""
+    return PAGES[page]
+
+tout, page = [], 1
+while page is not None:
+    r = appeler(page)
+    tout.extend(r["lignes"])
+    page = r["suite"]
+print(tout)
+\`\`\`
+
+\`\`\`resultat
+[1, 2, 3, 4, 5, 6, 7]
+\`\`\`
+
+= Pagination : Découpage d’une longue réponse en pages que l’on demande l’une après l’autre.
+
+L’erreur classique : oublier la suite, et analyser fièrement les cent premières lignes d’un fichier qui en compte trente mille. Comparez toujours le nombre reçu avec le total annoncé.
+
+## Être poli
+
+1. Lire les conditions d’utilisation : certaines données ne peuvent pas être reprises.
+2. Ne pas demander cent fois la même chose : on **garde** la réponse dans un fichier.
+3. Faire une petite pause entre deux appels.
+4. Réessayer deux ou trois fois, en attendant de plus en plus longtemps, puis abandonner.
+
+\`\`\`python
+from pathlib import Path
+
+def avec_cache(nom, chercher):
+    """Lit le fichier s'il existe. Sinon, va chercher et garde."""
+    f = Path(nom)
+    if f.exists():
+        return json.loads(f.read_text(encoding="utf-8")), "du fichier"
+    d = chercher()
+    f.write_text(json.dumps(d), encoding="utf-8")
+    return d, "du serveur"
+
+print(avec_cache("berdorf.json", lambda: reponse["mesures"])[1])
+print(avec_cache("berdorf.json", lambda: reponse["mesures"])[1])
+\`\`\`
+
+\`\`\`resultat
+du serveur
+du fichier
+\`\`\`
+
+= Cache : Copie d’une réponse gardée près de soi, pour ne pas la redemander.
+
+## La clé du guichet
+
+Beaucoup de services donnent une **clé** : un long mot de passe pour programmes. Elle ne s’écrit jamais dans le code.
+
+\`\`\`python
+# À LIRE : la clé est rangée dans une variable de l'ordinateur
+import os
+cle = os.environ["METEO_CLE"]
+r = requests.get(adresse, headers={"Authorization": f"Bearer {cle}"}, timeout=10)
+\`\`\`
+
+!attention Une clé publiée par erreur dans un dépôt est souvent trouvée en quelques minutes par des robots. Si cela vous arrive : on la révoque sur le site du service, on en crée une autre, on prévient.
+
+!luxembourg [Des données ouvertes] Le portail national data.public.lu rassemble des milliers de fichiers publics du Luxembourg : transports, population, environnement, prix. Beaucoup sont en CSV, prêts pour \`read_csv\`. Regardez la licence de chaque jeu avant de le réutiliser.
+
+? Le serveur répond 429. Que signifie ce code ?
++ Vous posez trop de questions en peu de temps
+~ La page n’existe pas
+~ Votre clé est fausse
+> On attend, puis on ralentit. Insister ne fait qu’allonger la punition.
+
+?! Transformez cette réponse en table avec les colonnes \`ruche\`, \`site\`, \`poids\` : \`{"ruches": [{"id": "R03", "lieu": {"site": "Berdorf"}, "poids": 84.1}, {"id": "R22", "lieu": {"site": "Consdorf"}, "poids": 91.6}]}\`.
+> On aplatit la liste, puis on renomme.
+> \`\`\`python
+> r = {"ruches": [{"id": "R03", "lieu": {"site": "Berdorf"}, "poids": 84.1},
+>                 {"id": "R22", "lieu": {"site": "Consdorf"}, "poids": 91.6}]}
+> t = pd.json_normalize(r["ruches"]).rename(columns={"id": "ruche", "lieu.site": "site"})
+> print(t[["ruche", "site", "poids"]])
+> \`\`\`
+> \`\`\`resultat
+>   ruche      site  poids
+> 0   R03   Berdorf   84.1
+> 1   R22  Consdorf   91.6
+> \`\`\`
+
+!scene Le matin, la météo arrive toute seule dans le fichier. Côme a gagné trois minutes par jour. Il les utilise pour regarder le ciel par la fenêtre. Les deux sont d’accord, en général.
+
+!retenir Une API est un guichet pour programmes : une adresse, des réglages, un code, du JSON. On met un délai, on vérifie le code, on lit toutes les pages, on garde une copie. La clé ne s’écrit jamais dans le code.
+
+# SQL et Python, main dans la main | 5
+
+La coopérative ne veut plus envoyer de fichiers. « Tout est dans la base, connectez-vous. » Côme se souvient de ses leçons de SQL. Et il découvre une chose agréable : Python et SQL ne sont pas rivaux. L’un va chercher, l’autre transforme et dessine.
+
+## Une base dans un fichier
+
+Python contient une petite base de données, **SQLite**, sans rien installer. Rangeons-y nos tables.
+
+\`\`\`python
+import sqlite3
+import pandas as pd
+
+base = sqlite3.connect("ruchers.db")
+for nom in ["ruches", "recoltes", "commandes", "produits", "clients"]:
+    pd.read_csv(f"{nom}.csv", sep=";").to_sql(nom, base, index=False, if_exists="replace")
+
+print(pd.read_sql_query("SELECT name FROM sqlite_master WHERE type = 'table'", base))
+\`\`\`
+
+\`\`\`resultat
+        name
+0     ruches
+1   recoltes
+2  commandes
+3   produits
+4    clients
+\`\`\`
+
+= SQLite : Petite base de données contenue dans un seul fichier, fournie avec Python.
+
+## Poser une question, recevoir une table
+
+\`\`\`python
+q = """
+SELECT r.site, ROUND(SUM(c.kilos), 1) AS kilos, COUNT(DISTINCT r.ruche) AS ruches
+FROM recoltes AS c
+JOIN ruches AS r ON r.ruche = c.ruche
+GROUP BY r.site
+ORDER BY kilos DESC
+"""
+print(pd.read_sql_query(q, base))
+\`\`\`
+
+\`\`\`resultat
+         site  kilos  ruches
+0    Consdorf  257.8       6
+1     Berdorf  179.0       6
+2  Echternach  139.6       6
+3    Beaufort  119.1       6
+\`\`\`
+
+\`read_sql_query\` envoie la question et rend un DataFrame. La base fait le gros du travail. pandas reçoit quatre lignes, pas quatre millions.
+
+## Qui fait quoi ?
+
+| SQL | pandas |
+| \`SELECT a, b\` | \`t[["a", "b"]]\` |
+| \`WHERE x > 5\` | \`t.query("x > 5")\` |
+| \`JOIN … ON\` | \`t.merge(u, on=…)\` |
+| \`GROUP BY\` | \`t.groupby(…)\` |
+| \`HAVING\` | filtrer après le \`groupby\` |
+| \`ORDER BY … LIMIT 5\` | \`t.nlargest(5, …)\` |
+| \`UNION ALL\` | \`pd.concat\` |
+
+%flux Le partage du travail : SQL filtre, relie et additionne > pandas reçoit un petit tableau > pandas transforme et contrôle > matplotlib dessine
+
+La règle est simple : **réduire au plus tôt**. Laissez la base trier des millions de lignes. Elle est faite pour cela.
+
+## Mettre une valeur dans une question
+
+Côme veut choisir le site. Il a d’abord écrit ceci.
+
+\`\`\`python
+site = "Berdorf"
+q = f"SELECT COUNT(*) AS n FROM ruches WHERE site = '{site}'"
+print(pd.read_sql_query(q, base))
+
+site = "x' OR '1'='1"
+q = f"SELECT COUNT(*) AS n FROM ruches WHERE site = '{site}'"
+print(pd.read_sql_query(q, base))
+\`\`\`
+
+\`\`\`resultat
+   n
+0  6
+    n
+0  24
+\`\`\`
+
+La seconde demande aurait dû trouver zéro ruche. Elle les rend **toutes**. Un texte bizarre a changé la question elle-même. Avec un peu de malice, il pourrait lire toute la base.
+
+= Injection SQL : Attaque qui glisse un morceau de requête dans une valeur, pour changer la question posée à la base.
+
+La bonne façon : un point d’interrogation, et la valeur à part.
+
+\`\`\`python
+q = "SELECT COUNT(*) AS n FROM ruches WHERE site = ?"
+print(pd.read_sql_query(q, base, params=("Berdorf",))["n"].item())
+print(pd.read_sql_query(q, base, params=("x' OR '1'='1",))["n"].item())
+\`\`\`
+
+\`\`\`resultat
+6
+0
+\`\`\`
+
+La valeur reste une valeur, quoi qu’elle contienne. **Jamais de phrase à trous dans une requête**, même pour un petit programme, même « juste pour essayer ».
+
+## Écrire dans la base
+
+\`\`\`python
+note = pd.DataFrame({"ruche": ["R05"], "jour": ["2026-08-24"], "texte": ["traitée"]})
+note.to_sql("notes", base, index=False, if_exists="append")
+note.to_sql("notes", base, index=False, if_exists="append")
+print(pd.read_sql_query("SELECT * FROM notes", base))
+\`\`\`
+
+\`\`\`resultat
+  ruche        jour    texte
+0   R05  2026-08-24  traitée
+1   R05  2026-08-24  traitée
+\`\`\`
+
+| \`if_exists\` | Si la table existe déjà |
+| \`"fail"\` (par défaut) | Il refuse |
+| \`"append"\` | Il ajoute les lignes |
+| \`"replace"\` | Il **efface** la table, puis recommence |
+
+!attention On a lancé deux fois, on a deux notes. Et \`"replace"\` sur une table partagée efface le travail de tout le monde. Pour analyser, demandez un accès **en lecture seule** : on dort mieux.
+
+## Et les grandes bases ?
+
+Pour PostgreSQL, SQL Server ou Oracle, on installe la bibliothèque **SQLAlchemy** et le pilote de la base. Le reste ne change pas.
+
+\`\`\`python
+# À LIRE : la connexion change, read_sql_query reste
+from sqlalchemy import create_engine, text
+import os
+
+moteur = create_engine(os.environ["BASE_VENTES"])
+t = pd.read_sql_query(text("SELECT * FROM ventes WHERE an = :an"), moteur, params={"an": 2026})
+\`\`\`
+
+Enfin, on referme la porte en sortant.
+
+\`\`\`python
+base.close()
+\`\`\`
+
+? Une table contient 80 millions de lignes. Vous voulez le total par mois. Que faites-vous ?
++ Un \`GROUP BY\` en SQL, puis pandas reçoit les douze lignes
+~ \`SELECT *\`, puis \`groupby\` dans pandas
+~ Un export en CSV
+> La base additionne sur place. Rapatrier 80 millions de lignes pour en garder douze serait un déménagement inutile.
+
+?! Rouvrez la base. En une requête, donnez les trois clients qui ont dépensé le plus : nom, commune, total. Puis faites la même chose en pandas et vérifiez que les totaux sont égaux.
+> Trois tables à relier : les commandes, les produits pour le prix, les clients pour le nom.
+> \`\`\`python
+> base = sqlite3.connect("ruchers.db")
+> q = """
+> SELECT c.nom, c.commune, SUM(o.quantite * p.prix) AS total
+> FROM commandes AS o
+> JOIN produits AS p ON p.code = o.code
+> JOIN clients AS c ON c.client = o.client
+> GROUP BY c.client ORDER BY total DESC LIMIT 3
+> """
+> sql = pd.read_sql_query(q, base)
+> print(sql)
+> o, p, c = (pd.read_csv(f"{n}.csv", sep=";") for n in ("commandes", "produits", "clients"))
+> t = o.merge(p, on="code").merge(c, on="client")
+> t["total"] = t["quantite"] * t["prix"]
+> py = t.groupby("nom")["total"].sum().nlargest(3)
+> assert sql["total"].tolist() == py.tolist()
+> base.close()
+> \`\`\`
+> \`\`\`resultat
+>        nom     commune  total
+> 0  Fautsch    Consdorf  545.0
+> 1     Ries    Diekirch  494.5
+> 2    Lopes  Luxembourg  483.0
+> \`\`\`
+
+!scene La coopérative ouvre un accès en lecture. Côme pose une question, attend deux secondes, reçoit douze lignes. « C’est tout ? » demande Zélie. C’est tout. Quatre-vingts millions de pesées sont restées chez elles.
+
+!retenir SQL réduit, pandas affine, matplotlib montre. \`read_sql_query\` rend une table, \`to_sql\` en écrit une. Les valeurs passent par \`params\`, jamais par une phrase à trous. Pour analyser, un accès en lecture suffit.
+
+# La méthode en sept étapes | 5
+
+On demande à Côme combien de temps prendra « une petite analyse ». Autrefois, il disait : « Une heure. » Puis il passait la nuit. Maintenant, il prend une feuille, trace sept cases et répond : « Je vous dis ça dans dix minutes. » La feuille a changé sa vie. Et ses nuits.
+
+## Les sept cases
+
+%flux Une analyse, du début à la fin : 1. La question > 2. Les données > 3. Le premier regard > 4. Le nettoyage > 5. Les calculs > 6. Les contrôles > 7. La réponse
+
+| Étape | Ce que l’on produit | Part du temps |
+| 1. La question | Une phrase et une décision à prendre | Petite, mais décisive |
+| 2. Les données | La liste des fichiers et de leurs trous | Petite |
+| 3. Le premier regard | Tailles, types, vides, bornes | Petite |
+| 4. Le nettoyage | Des règles écrites, un journal | La plus grande |
+| 5. Les calculs | Trois ou quatre tableaux | Moyenne |
+| 6. Les contrôles | Un rapprochement réussi | Petite, jamais sautée |
+| 7. La réponse | Une phrase, un dessin, une limite | Moyenne |
+
+## 1. La question
+
+« Regarde les ventes » n’est pas une question. On la transforme avec trois autres.
+
+1. Quelle **décision** dépend de la réponse ?
+2. Que répondrait-on si le chiffre était **grand** ? Et s’il était **petit** ?
+3. Qui lira, et combien de temps a-t-il ?
+
+Si les deux réponses de la question 2 sont identiques, l’analyse ne sert à rien. Dites-le poliment.
+
+!exemple [De « regarde les ventes » à une vraie question] Apolline hésite à ouvrir la boutique le lundi. La question devient : « Combien un jour d’ouverture rapporte-t-il, et cela paierait-il quatre heures de présence le lundi ? »
+
+## 2 et 3. Les données et le premier regard
+
+On écrit ce que l’on a, et ce que l’on **n’a pas**. Puis on lance toujours les mêmes lignes.
+
+\`\`\`python
+import pandas as pd
+
+def premier_regard(t, nom):
+    print(f"--- {nom} : {len(t)} lignes, {t.shape[1]} colonnes")
+    print("vides :", {k: int(v) for k, v in t.isna().sum().items() if v} or "aucun")
+    print("doublons :", int(t.duplicated().sum()))
+    for col in t.select_dtypes("number"):
+        print(f"{col} : de {t[col].min()} à {t[col].max()}")
+
+v = pd.read_csv("commandes.csv", sep=";", parse_dates=["jour"])
+premier_regard(v, "commandes")
+print("période :", v["jour"].min().date(), "au", v["jour"].max().date())
+\`\`\`
+
+\`\`\`resultat
+--- commandes : 537 lignes, 6 colonnes
+vides : {'client': 248}
+doublons : 0
+numero : de 1001 à 1537
+quantite : de 1 à 12
+période : 2026-03-02 au 2026-11-30
+\`\`\`
+
+## 4 et 5. Nettoyer, puis calculer
+
+On nettoie ce dont la question a besoin, avec des règles écrites. Puis on calcule **du plus simple au plus fin**.
+
+\`\`\`python
+p = pd.read_csv("produits.csv", sep=";")
+v = v.merge(p, on="code", validate="many_to_one")
+v["montant"] = v["quantite"] * v["prix"]
+v["marge"] = v["quantite"] * (v["prix"] - v["cout"])
+
+JOURS = ["lundi", "mardi", "mercredi", "jeudi", "vendredi", "samedi", "dimanche"]
+b = v[v["canal"] == "boutique"]
+jours = b.groupby(b["jour"].dt.dayofweek).agg(
+    commandes=("numero", "count"), marge=("marge", "sum")).reindex(range(7), fill_value=0)
+jours.index = JOURS
+semaines = (v["jour"].max() - v["jour"].min()).days / 7
+jours["marge_par_semaine"] = (jours["marge"] / semaines).round(2)
+print(jours)
+\`\`\`
+
+\`\`\`resultat
+          commandes  marge  marge_par_semaine
+lundi             0    0.0               0.00
+mardi            44  621.3              15.93
+mercredi         46  749.6              19.22
+jeudi            40  607.9              15.59
+vendredi         39  521.1              13.36
+samedi           41  568.0              14.56
+dimanche          0    0.0               0.00
+\`\`\`
+
+Surprise : le lundi, il n’y a **rien**. Pas une petite vente, rien du tout. La boutique est fermée ce jour-là, et personne ne l’avait précisé. On ne peut donc pas mesurer le lundi. On peut seulement regarder ce que rapportent les autres jours.
+
+## 6. Contrôler
+
+\`\`\`python
+assert jours["commandes"].sum() == len(b)
+assert round(jours["marge"].sum(), 2) == round(b["marge"].sum(), 2)
+print("Rapprochement réussi sur", round(semaines, 1), "semaines")
+\`\`\`
+
+\`\`\`resultat
+Rapprochement réussi sur 39.0 semaines
+\`\`\`
+
+## 7. Répondre
+
+Une bonne réponse a quatre phrases : le **résultat**, ce qui le **soutient**, sa **limite**, la **proposition**.
+
+« Un jour d’ouverture rapporte entre 13 et 19 euros de marge à la boutique. Les cinq jours ouverts se ressemblent, sur neuf mois de 2026. La boutique n’ayant jamais ouvert le lundi, c’est une estimation, pas une mesure. Quatre heures de présence coûteraient bien plus : je propose de rester fermé, et d’essayer quatre lundis en juillet avec une affiche. »
+
+La limite n’est pas une excuse. C’est ce qui permet à Apolline de décider les yeux ouverts.
+
+## Quand s’arrêter ?
+
+Quand un calcul de plus ne changerait plus la décision. On peut toujours affiner. Mais entre « environ 16 euros » et « 15,74 euros par semaine », la boutique reste fermée.
+
+!attention Au bout d’une heure sans avancer, arrêtez-vous et écrivez en français ce que vous cherchez. Neuf fois sur dix, c’est la question qui n’est pas claire, pas le code.
+
+? Quelle étape saute-t-on le plus souvent, et regrette-t-on le plus ?
++ La question : à quoi servira la réponse
+~ Le choix des couleurs
+~ L’installation de Python
+> Une analyse parfaite qui répond à côté est du temps perdu pour tout le monde.
+
+?! Transformez ces demandes en vraies questions, avec la décision qui en dépend. 1) « Fais un truc sur les clients. » 2) « Est-ce que le site marche ? » 3) « Regarde les ruches de Beaufort. »
+> 1) « Quels clients fidèles n’ont rien acheté depuis deux mois, pour leur envoyer un mot ? » Décision : à qui écrire.
+> 2) « Le site rapporte-t-il plus que ce qu’il coûte, livraisons comprises ? » Décision : le garder, l’améliorer ou l’arrêter.
+> 3) « Les ruches de Beaufort donnent moins : est-ce l’endroit ou les colonies ? » Décision : déplacer des ruches ou changer des reines.
+
+!scene « Une heure et demie », annonce Côme en posant son crayon. Il finit en une heure vingt-cinq. Mme Bourdon regarde la pendule, puis Côme, puis la pendule. Elle ne trouve rien à redire. Elle en est toute retournée.
+
+!retenir Sept étapes, dans l’ordre : question, données, regard, nettoyage, calculs, contrôles, réponse. La réponse tient en quatre phrases : résultat, preuve, limite, proposition. Et l’on s’arrête quand la décision ne changerait plus.
+
+# Vingt erreurs, et leur remède | 5
+
+Mathias tient un cahier. Depuis le début, il y note les erreurs de Côme, « par affection ». Vingt lignes. Côme demande à le lire. Il sourit dès la troisième. À la dixième, il prend une photo. Voici le cahier, avec la permission des deux.
+
+## Le langage
+
+| N° | L’erreur | Le remède |
+| 1 | \`=\` au lieu de \`==\` dans une condition | \`==\` pose la question |
+| 2 | Additionner un nombre lu dans un texte | \`int\` ou \`float\` d’abord |
+| 3 | Croire que \`range(1, 5)\` contient 5 | Il s’arrête à 4 |
+| 4 | Modifier une liste pendant qu’on la parcourt | Construire une nouvelle liste |
+| 5 | \`b = a\` pour copier une liste | \`b = a.copy()\` |
+| 6 | Oublier \`return\` dans une fonction | Elle rend \`None\` |
+
+Les numéros 4 et 6 sont sournois : aucun message d’erreur. Voyez.
+
+\`\`\`python
+varroas = [3, 12, 15, 4, 11]
+for v in varroas:
+    if v > 10:
+        varroas.remove(v)
+print("Raté :", varroas)
+
+varroas = [3, 12, 15, 4, 11]
+print("Bon  :", [v for v in varroas if v <= 10])
+\`\`\`
+
+\`\`\`resultat
+Raté : [3, 15, 4]
+Bon  : [3, 4]
+\`\`\`
+
+Le 15 a survécu. En retirant 12, la liste a glissé d’une place, et la boucle a sauté le suivant.
+
+## Les fichiers et les textes
+
+| N° | L’erreur | Le remède |
+| 7 | Lire sans dire l’encodage | \`encoding="utf-8"\` |
+| 8 | Oublier \`sep=";"\` | Une seule colonne : c’est le signe |
+| 9 | Oublier \`decimal=","\` | Le nombre reste un texte |
+| 10 | Perdre les zéros de « 0042 » | \`dtype=str\` pour les codes |
+
+\`\`\`python
+import io
+import pandas as pd
+
+f = "code;prix\\n0042;12,50\\n0107;8,00\\n"
+print(pd.read_csv(io.StringIO(f), sep=";"))
+print(pd.read_csv(io.StringIO(f), sep=";", decimal=",", dtype={"code": str}))
+\`\`\`
+
+\`\`\`resultat
+   code   prix
+0    42  12,50
+1   107   8,00
+   code  prix
+0  0042  12.5
+1  0107   8.0
+\`\`\`
+
+Un code postal, un numéro de compte, un numéro de téléphone ne sont **pas** des nombres. On ne les additionne jamais. On les lit en texte.
+
+## pandas
+
+| N° | L’erreur | Le remède |
+| 11 | \`and\` entre deux masques | \`&\`, avec des parenthèses |
+| 12 | Écrire en deux temps \`t[m]["col"] = 1\` | \`t.loc[m, "col"] = 1\` |
+| 13 | \`merge\` sans contrôle | \`validate=\` et compter les lignes |
+| 14 | \`t.sort_values("x")\` tout seul | Garder le résultat : \`t = …\` |
+| 15 | \`x == None\` ou \`x == NaN\` | \`isna()\` |
+
+\`\`\`python
+t = pd.DataFrame({"nom": ["Sissi", "Didon"], "poids": [41.0, None]})
+print((t["poids"] == None).sum(), "vide trouvé avec ==")
+print(t["poids"].isna().sum(), "vide trouvé avec isna")
+\`\`\`
+
+\`\`\`resultat
+0 vide trouvé avec ==
+1 vide trouvé avec isna
+\`\`\`
+
+Un vide n’est égal à rien, même pas à un autre vide. C’est logique : deux inconnus ne sont pas forcément la même personne.
+
+## Le raisonnement
+
+| N° | L’erreur | Le remède |
+| 16 | Donner une moyenne sans étalement | Médiane, quantiles |
+| 17 | Faire la moyenne de moyennes | Pondérer, ou revenir aux lignes |
+| 18 | Lire une cause dans un lien | Hasard, variable cachée, sens |
+| 19 | Comparer un mois entier à un mois coupé | Même durée des deux côtés |
+| 20 | Chercher jusqu’à trouver ce que l’on espérait | Écrire la question avant |
+
+Le numéro 19 mérite un exemple, car tout le monde y passe.
+
+\`\`\`python
+c = pd.read_csv("commandes.csv", sep=";", parse_dates=["jour"])
+n = c["jour"].dt.month.value_counts().sort_index()
+partiel = c[c["jour"] <= "2026-07-12"]["jour"].dt.month.value_counts().sort_index()
+print("Vu le 12 juillet : juin", partiel[6], ", juillet", partiel[7])
+print("Vu en août       : juin", n[6], ", juillet", n[7])
+memes = c[(c["jour"].dt.day <= 12)]["jour"].dt.month.value_counts()
+print("Douze premiers jours : juin", memes[6], ", juillet", memes[7])
+\`\`\`
+
+\`\`\`resultat
+Vu le 12 juillet : juin 64 , juillet 31
+Vu en août       : juin 64 , juillet 78
+Douze premiers jours : juin 25 , juillet 31
+\`\`\`
+
+Le 12 juillet, un rapport pressé aurait annoncé un effondrement. En comparant les douze premiers jours des deux mois, on voit que juillet partait très bien.
+
+## Comment utiliser cette liste
+
+Avant de rendre un travail, relisez les vingt lignes. Trois minutes. La plupart des débutants reconnaissent la **même** erreur à chaque fois. Entourez la vôtre.
+
+? Vous écrivez \`t.dropna()\` et la ligne suivante montre encore des vides. Pourquoi ?
++ \`dropna\` rend une nouvelle table, que vous n’avez pas gardée
+~ \`dropna\` ne marche pas avec les nombres
+~ Il faut redémarrer Python
+> C’est l’erreur 14. Presque toutes les méthodes de pandas rendent un résultat et laissent la table intacte.
+
+?! Trouvez les trois erreurs de cet extrait, avec leur numéro dans le cahier. \`t = pd.read_csv("v.csv")\` puis \`t[t["canal"] == "site" and t["quantite"] > 2]\` puis \`t.sort_values("jour")\`. Le fichier contient des points-virgules.
+> 1) Il manque \`sep=";"\` : erreur 8.
+> 2) \`and\` entre deux masques : erreur 11. Il faut \`&\` et des parenthèses autour de chaque condition.
+> 3) Le tri n’est pas gardé : erreur 14.
+> \`\`\`python
+> t = pd.read_csv("commandes.csv", sep=";")
+> t = t[(t["canal"] == "site") & (t["quantite"] > 2)].sort_values("jour")
+> print(len(t))
+> \`\`\`
+> \`\`\`resultat
+> 56
+> \`\`\`
+
+!scene Côme rend le cahier. Il y a ajouté une vingt et unième ligne, à l’encre rouge : « Poser sa caisse à outils sur une balance en service. » Mathias la valide. Elle est originale.
+
+!retenir Vingt erreurs, quatre familles : le langage, les fichiers, pandas, le raisonnement. Les plus dangereuses ne donnent aucun message. Relisez la liste avant de rendre, et entourez la vôtre.
+
+# Neuf petits cas : fichiers et textes | 5
+
+Le vendredi après-midi, les voisins passent. Ils ont tous « une toute petite question ». Apolline a mis un tabouret à côté du bureau de Côme, et une boîte à pourboires. Neuf visiteurs, neuf petits problèmes. Essayez de répondre avant de regarder.
+
+\`\`\`python
+import pandas as pd
+import re
+from datetime import date, timedelta
+print("Le bureau est ouvert")
+\`\`\`
+
+\`\`\`resultat
+Le bureau est ouvert
+\`\`\`
+
+## Cas 1. La liste d’invités
+
+?! La boulangère a deux listes : \`matin = ["Ana", "Luc", "Zoé", "Tom"]\` et \`soir = ["Zoé", "Rita", "Ana"]\`. Qui vient deux fois ? Qui ne vient que le soir ? Combien de personnes en tout ?
+> Trois questions sur des listes sans doublon : ce sont des ensembles.
+> \`\`\`python
+> matin, soir = {"Ana", "Luc", "Zoé", "Tom"}, {"Zoé", "Rita", "Ana"}
+> print("Deux fois :", sorted(matin & soir))
+> print("Le soir seulement :", sorted(soir - matin))
+> print("En tout :", len(matin | soir))
+> \`\`\`
+> \`\`\`resultat
+> Deux fois : ['Ana', 'Zoé']
+> Le soir seulement : ['Rita']
+> En tout : 5
+> \`\`\`
+
+## Cas 2. Le parking
+
+?! Le gardien compte 2 € par heure commencée, avec un maximum de 12 € par jour. Écrivez \`parking(minutes)\` et testez 10, 60, 61 et 600 minutes.
+> Une heure **commencée** : on arrondit vers le haut. \`min\` pose le plafond.
+> \`\`\`python
+> import math
+>
+> def parking(minutes):
+>     return min(math.ceil(minutes / 60) * 2, 12)
+>
+> print([parking(m) for m in (10, 60, 61, 600)])
+> \`\`\`
+> \`\`\`resultat
+> [2, 2, 4, 12]
+> \`\`\`
+
+## Cas 3. Les numéros de téléphone
+
+?! Voici quatre numéros luxembourgeois : \`"621 123 456"\`, \`"+352 621123456"\`, \`"00352-621-123-456"\`, \`"691.98.76.54"\`. Mettez-les tous sous la forme \`+352621123456\`, puis comptez les numéros différents.
+> On enlève tout ce qui n’est pas un chiffre, puis le préfixe du pays s’il est là, et on le remet partout.
+> \`\`\`python
+> def tel(texte):
+>     chiffres = re.sub(r"\\D", "", texte)
+>     chiffres = re.sub(r"^(00352|352)", "", chiffres)
+>     return "+352" + chiffres
+>
+> n = ["621 123 456", "+352 621123456", "00352-621-123-456", "691.98.76.54"]
+> print(*[tel(x) for x in n], sep="\\n")
+> print(len({tel(x) for x in n}), "numéros différents")
+> \`\`\`
+> \`\`\`resultat
+> +352621123456
+> +352621123456
+> +352621123456
+> +352691987654
+> 2 numéros différents
+> \`\`\`
+
+## Cas 4. Le calendrier des poubelles
+
+?! La collecte passe tous les quatorze jours. La première a lieu le mardi 5 janvier 2027. Quelles sont les dates de mars 2027 ?
+> On avance de quatorze jours tant que l’on n’a pas dépassé mars.
+> \`\`\`python
+> d, mars = date(2027, 1, 5), []
+> while d <= date(2027, 3, 31):
+>     if d.month == 3:
+>         mars.append(d.strftime("%d/%m"))
+>     d += timedelta(days=14)
+> print(mars)
+> \`\`\`
+> \`\`\`resultat
+> ['02/03', '16/03', '30/03']
+> \`\`\`
+
+## Cas 5. Le partage de la note
+
+?! Trois amis ont payé pour un repas : Ana 60 €, Luc 0 €, Zoé 30 €. Chacun doit la même part. Combien chacun doit-il recevoir ou donner ?
+> On compare ce que chacun a payé à la part commune. Le total des écarts doit être zéro : c’est le contrôle.
+> \`\`\`python
+> paye = {"Ana": 60, "Luc": 0, "Zoé": 30}
+> part = sum(paye.values()) / len(paye)
+> solde = {nom: x - part for nom, x in paye.items()}
+> for nom, s in solde.items():
+>     print(f"{nom} {'reçoit' if s > 0 else 'donne'} {abs(s):.2f} €" if s else f"{nom} est quitte")
+> assert abs(sum(solde.values())) < 0.01
+> \`\`\`
+> \`\`\`resultat
+> Ana reçoit 30.00 €
+> Luc donne 30.00 €
+> Zoé est quitte
+> \`\`\`
+
+## Cas 6. Les noms mal rangés
+
+?! Un club a cette liste : \`["Dupont, Marie", "Paul Klein", "WAGNER, luc"]\`. Produisez une table avec deux colonnes, prénom et nom, bien écrites.
+> S’il y a une virgule, le nom est devant. Sinon, il est derrière.
+> \`\`\`python
+> def couper(texte):
+>     if "," in texte:
+>         nom, prenom = texte.split(",")
+>     else:
+>         prenom, nom = texte.split(" ", 1)
+>     return prenom.strip().title(), nom.strip().title()
+>
+> print(pd.DataFrame([couper(x) for x in ["Dupont, Marie", "Paul Klein", "WAGNER, luc"]],
+>                    columns=["prenom", "nom"]))
+> \`\`\`
+> \`\`\`resultat
+>   prenom     nom
+> 0  Marie  Dupont
+> 1   Paul   Klein
+> 2    Luc  Wagner
+> \`\`\`
+
+## Cas 7. Le mot de passe trop court
+
+?! Une association veut vérifier des mots de passe : au moins 12 signes, un chiffre, une majuscule. Écrivez \`defauts(mot)\` qui rend la liste de ce qui manque. Testez \`"abeille"\` et \`"Tilleul-2026-ok"\`.
+> Une règle par ligne. Une liste vide veut dire que tout va bien. On n’affiche jamais le mot de passe lui-même.
+> \`\`\`python
+> def defauts(mot):
+>     regles = {"12 signes": len(mot) >= 12,
+>               "un chiffre": any(c.isdigit() for c in mot),
+>               "une majuscule": any(c.isupper() for c in mot)}
+>     return [nom for nom, ok in regles.items() if not ok]
+>
+> print(defauts("abeille"))
+> print(defauts("Tilleul-2026-ok"))
+> \`\`\`
+> \`\`\`resultat
+> ['12 signes', 'un chiffre', 'une majuscule']
+> []
+> \`\`\`
+
+## Cas 8. Le carnet de recettes
+
+?! Une recette pour 4 personnes : \`{"farine": 250, "miel": 120, "oeufs": 3}\`. Écrivez \`pour(n)\` qui adapte les quantités. Les œufs s’arrondissent vers le haut.
+> Une règle de trois, avec une exception pour les œufs : on n’achète pas un demi-œuf.
+> \`\`\`python
+> import math
+>
+> RECETTE, BASE = {"farine": 250, "miel": 120, "oeufs": 3}, 4
+>
+> def pour(n):
+>     return {k: math.ceil(q * n / BASE) if k == "oeufs" else round(q * n / BASE)
+>             for k, q in RECETTE.items()}
+>
+> print(pour(6))
+> print(pour(10))
+> \`\`\`
+> \`\`\`resultat
+> {'farine': 375, 'miel': 180, 'oeufs': 5}
+> {'farine': 625, 'miel': 300, 'oeufs': 8}
+> \`\`\`
+
+## Cas 9. Le fichier coupé en deux
+
+?! Le facteur a noté ses tournées dans un texte : \`"L 42\\nMa 38\\nMe 55\\nJ 41\\nV 60"\`. Donnez le total, la moyenne, et le jour le plus chargé avec son nom entier.
+> Un dictionnaire traduit les lettres en jours.
+> \`\`\`python
+> texte = "L 42\\nMa 38\\nMe 55\\nJ 41\\nV 60"
+> NOMS = {"L": "lundi", "Ma": "mardi", "Me": "mercredi", "J": "jeudi", "V": "vendredi"}
+> t = {NOMS[a]: int(b) for a, b in (ligne.split() for ligne in texte.splitlines())}
+> print(sum(t.values()), "colis,", sum(t.values()) / len(t), "par jour")
+> print("Le plus chargé :", max(t, key=t.get))
+> \`\`\`
+> \`\`\`resultat
+> 236 colis, 47.2 par jour
+> Le plus chargé : vendredi
+> \`\`\`
+
+## Ce que ces neuf cas ont en commun
+
+| Cas | L’idée à retenir |
+| 1 | Comparer des listes : les ensembles |
+| 2, 8 | « Commencé » ou « entier » : arrondir vers le haut |
+| 3, 6 | Nettoyer, puis tout écrire sous une seule forme |
+| 4 | Les dates s’additionnent toutes seules |
+| 5 | Un total connu d’avance est un contrôle gratuit |
+| 7 | Une liste de défauts vaut mieux qu’un simple « non » |
+| 9 | Un dictionnaire traduit des abréviations |
+
+? Pourquoi écrire la règle de prix du parking dans une fonction plutôt que quatre fois ?
++ Le jour où le prix change, on ne corrige qu’un endroit
+~ Une fonction est plus rapide
+~ Python l’exige
+> Quatre copies d’une règle finissent toujours par être quatre règles différentes.
+
+!scene À dix-huit heures, la boîte à pourboires contient un pot de confiture, deux euros et un bon pour une place de parking gratuite. Le gardien a calculé la valeur du bon avec la nouvelle fonction : douze euros, au maximum.
+
+!retenir Un petit problème se résout comme un grand : comprendre, écrire une fonction, la tester avec des cas faciles et un cas limite. Et presque toujours, l’idée tient en une phrase avant de tenir en code.
+
+# Neuf petits cas : tables et décisions | 5
+
+Le vendredi suivant, la file va jusqu’au portail. La nouvelle s’est répandue. Cette fois, les visiteurs apportent des tableaux. Zélie vend du miel dans la file. Elle appelle cela « de la synergie ».
+
+\`\`\`python
+import pandas as pd
+import numpy as np
+print("Au suivant !")
+\`\`\`
+
+\`\`\`resultat
+Au suivant !
+\`\`\`
+
+## Cas 10. Le meilleur jour du café
+
+?! Le café a noté ses recettes : lundi 310 et 290, mardi 420 et 380, samedi 900 et 1100. Quel est le revenu moyen par jour de la semaine, et la part de chaque jour dans le total ?
+> Un \`groupby\`, puis une division par le total général.
+> \`\`\`python
+> t = pd.DataFrame({"jour": ["lundi", "lundi", "mardi", "mardi", "samedi", "samedi"],
+>                   "recette": [310, 290, 420, 380, 900, 1100]})
+> f = t.groupby("jour")["recette"].agg(["mean", "sum"])
+> f["part"] = (f["sum"] / f["sum"].sum() * 100).round(0)
+> print(f)
+> \`\`\`
+> \`\`\`resultat
+>           mean   sum  part
+> jour
+> lundi    300.0   600  18.0
+> mardi    400.0   800  24.0
+> samedi  1000.0  2000  59.0
+> \`\`\`
+
+## Cas 11. Le stock de la pharmacie
+
+?! Le stock de départ est 50 boîtes. Les mouvements : -8, -12, +30, -25, -20. Donnez le stock après chaque mouvement et dites s’il est passé sous le seuil de 20.
+> Le stock est une somme qui s’accumule : \`cumsum\`.
+> \`\`\`python
+> m = pd.Series([-8, -12, 30, -25, -20])
+> stock = 50 + m.cumsum()
+> print(stock.tolist())
+> print("Sous le seuil aux mouvements :", (stock[stock < 20].index + 1).tolist())
+> \`\`\`
+> \`\`\`resultat
+> [42, 30, 60, 35, 15]
+> Sous le seuil aux mouvements : [5]
+> \`\`\`
+
+## Cas 12. Les factures en retard
+
+?! Trois factures : F1 du 2 novembre, 500 €, payée le 20 novembre ; F2 du 10 octobre, 900 €, non payée ; F3 du 25 novembre, 300 €, non payée. Délai de paiement : 30 jours. Au 1er décembre 2026, lesquelles sont en retard, et de combien de jours ?
+> En retard : pas de date de paiement **et** échéance dépassée.
+> \`\`\`python
+> f = pd.DataFrame({"n": ["F1", "F2", "F3"],
+>                   "date": pd.to_datetime(["2026-11-02", "2026-10-10", "2026-11-25"]),
+>                   "montant": [500, 900, 300],
+>                   "payee": pd.to_datetime(["2026-11-20", None, None])})
+> auj = pd.Timestamp("2026-12-01")
+> f["retard"] = (auj - (f["date"] + pd.Timedelta(days=30))).dt.days
+> print(f[f["payee"].isna() & (f["retard"] > 0)][["n", "montant", "retard"]])
+> \`\`\`
+> \`\`\`resultat
+>     n  montant  retard
+> 1  F2      900      22
+> \`\`\`
+
+## Cas 13. Le sondage des parents
+
+?! Une école reçoit des notes de 1 à 5 : dix 5, deux 4, zéro 3, un 2, sept 1. La directrice veut annoncer « 3,4 sur 5, avis moyen ». Est-ce une bonne description ?
+> On regarde la forme avant de résumer.
+> \`\`\`python
+> notes = pd.Series([5] * 10 + [4] * 2 + [2] + [1] * 7)
+> print("Moyenne :", notes.mean(), " Médiane :", notes.median())
+> print(notes.value_counts().reindex(range(1, 6), fill_value=0).to_dict())
+> \`\`\`
+> \`\`\`resultat
+> Moyenne : 3.35  Médiane : 4.5
+> {1: 7, 2: 1, 3: 0, 4: 2, 5: 10}
+> \`\`\`
+> Personne n’a donné 3. Il y a deux groupes : douze parents contents, huit très mécontents. La bonne phrase : « Six parents sur dix sont satisfaits, quatre sur dix ne le sont pas du tout. » Et la bonne question : que s’est-il passé pour ces huit-là ?
+
+## Cas 14. Les deux boulangeries
+
+?! La boulangerie A a servi 200 clients, 180 contents. La B en a servi 10, tous contents. Un journal titre : « B est la meilleure ». Qu’en pensez-vous ?
+> On rejoue le tirage pour A. Pour B, dix réponses identiques ne donnent aucune variation : le rééchantillonnage ne peut rien montrer, il faut raisonner autrement.
+> \`\`\`python
+> g = np.random.default_rng(2026)
+> a = g.choice([1] * 180 + [0] * 20, size=(5000, 200)).mean(axis=1)
+> print("A :", np.quantile(a, [0.025, 0.975]).round(3).tolist())
+> print("Dix contents sur dix, si B valait A :", round(0.9 ** 10 * 100), "% de chances")
+> \`\`\`
+> \`\`\`resultat
+> A : [0.855, 0.94]
+> Dix contents sur dix, si B valait A : 35 % de chances
+> \`\`\`
+> Si B était exactement comme A, avec 90 % de clients contents, elle aurait quand même dix contents sur dix une fois sur trois. Le titre du journal n’est pas démontré.
+
+## Cas 15. La température et les glaces
+
+?! Le glacier a ces données : température \`[15, 18, 21, 24, 27, 30]\` et glaces \`[40, 55, 80, 95, 130, 150]\`. Calculez la corrélation, puis tracez une droite avec \`np.polyfit\` pour estimer les ventes à 25 degrés. Peut-on l’utiliser pour 45 degrés ?
+> \`polyfit\` avec 1 donne la pente et le point de départ de la meilleure droite.
+> \`\`\`python
+> t = np.array([15, 18, 21, 24, 27, 30]); g = np.array([40, 55, 80, 95, 130, 150])
+> pente, depart = np.polyfit(t, g, 1)
+> print("Corrélation :", round(np.corrcoef(t, g)[0, 1], 3))
+> print("Une glace de plus tous les", round(1 / pente, 2), "degré")
+> print("À 25 degrés :", round(pente * 25 + depart), "glaces")
+> \`\`\`
+> \`\`\`resultat
+> Corrélation : 0.993
+> Une glace de plus tous les 0.13 degré
+> À 25 degrés : 110 glaces
+> \`\`\`
+> À 45 degrés, non. On n’a rien mesuré au-dessus de 30. À 45, les clients restent chez eux. Une droite ne vaut que là où l’on a des points.
+
+## Cas 16. Le médecin et les rendez-vous
+
+?! Un cabinet a 12 % de rendez-vous manqués. Le lundi : 9 manqués sur 40. Les autres jours : 15 sur 160. Le lundi est-il vraiment pire, ou est-ce le hasard ?
+> On mélange les étiquettes : si le jour ne comptait pas, combien de fois aurait-on 9 manqués ou plus parmi 40 ?
+> \`\`\`python
+> g = np.random.default_rng(2026)
+> tous = np.array([1] * 24 + [0] * 176)
+> tirages = np.array([g.permutation(tous)[:40].sum() for _ in range(5000)])
+> print("Lundi :", 9 / 40 * 100, "%  Autres :", round(15 / 160 * 100, 1), "%")
+> print("Par hasard, 9 ou plus :", round((tirages >= 9).mean() * 100, 1), "% des fois")
+> \`\`\`
+> \`\`\`resultat
+> Lundi : 22.5 %  Autres : 9.4 %
+> Par hasard, 9 ou plus : 2.5 % des fois
+> \`\`\`
+> C’est rare par hasard. Le lundi mérite une enquête : rappel envoyé le vendredi, oublié pendant le week-end ? On propose un rappel le dimanche soir, et l’on mesure.
+
+## Cas 17. Le classement des vendeurs
+
+?! Trois vendeurs, ventes et heures : Ida 12 000 € en 160 h, Marc 9 000 € en 90 h, Lise 7 500 € en 80 h. Qui est le premier ? Préparez une table honnête.
+> Deux classements, deux questions différentes. On montre les deux.
+> \`\`\`python
+> t = pd.DataFrame({"nom": ["Ida", "Marc", "Lise"], "ventes": [12000, 9000, 7500],
+>                   "heures": [160, 90, 80]})
+> t["par_heure"] = t["ventes"] / t["heures"]
+> t["rang_total"] = t["ventes"].rank(ascending=False).astype(int)
+> t["rang_heure"] = t["par_heure"].rank(ascending=False).astype(int)
+> print(t)
+> \`\`\`
+> \`\`\`resultat
+>     nom  ventes  heures  par_heure  rang_total  rang_heure
+> 0   Ida   12000     160      75.00           1           3
+> 1  Marc    9000      90     100.00           2           1
+> 2  Lise    7500      80      93.75           3           2
+> \`\`\`
+> Ida vend le plus, Marc vend le plus vite. Avant de récompenser quelqu’un, on demande aussi quels jours chacun travaille.
+
+## Cas 18. La hausse, puis la baisse
+
+?! Un commerçant augmente ses prix de 20 %, puis fait « 20 % de remise pour revenir au prix d’avant ». Est-ce exact pour un article à 50 € ?
+> Les pourcentages se **multiplient**, ils ne s’ajoutent pas.
+> \`\`\`python
+> p = 50 * 1.20
+> print(p, "puis", p * 0.80)
+> print("Remise pour revenir à 50 € :", round((1 - 50 / p) * 100, 1), "%")
+> \`\`\`
+> \`\`\`resultat
+> 60.0 puis 48.0
+> Remise pour revenir à 50 € : 16.7 %
+> \`\`\`
+> On arrive à 48 €, pas à 50. Les 20 % de remise portent sur un prix plus grand.
+
+## Ce que ces neuf cas ont en commun
+
+| Cas | L’idée à retenir |
+| 10, 17 | Un total et un taux répondent à deux questions |
+| 11 | Un stock est une somme qui s’accumule |
+| 12 | Une date manquante peut être une information |
+| 13 | La forme avant la moyenne |
+| 14, 16 | Le hasard fait déjà beaucoup tout seul |
+| 15 | Une droite ne vaut que là où l’on a mesuré |
+| 18 | Les pourcentages se multiplient |
+
+? Un vendeur a 100 % de clients satisfaits. Quelle est votre première question ?
++ Combien de clients ?
+~ Quel est son secret ?
+~ Peut-on augmenter son objectif ?
+> Sur trois clients, 100 % ne veut presque rien dire. Un pourcentage ne voyage jamais sans son effectif.
+
+!scene La file est vide. Zélie a vendu trente et un pots. « Vendredi prochain, dit-elle, faites durer un peu les réponses. » Côme lui demande si c’est une demande ou une corrélation.
+
+!retenir Derrière chaque petite question se cache un piège connu : le taux ou le total, la forme, l’effectif, le hasard, les limites de la mesure. On calcule vite, puis on relit la question avant de répondre.
+
+%base
+# python
+%fichier contrats.csv
+contrat;formule;debut;prime
+P101;Confort;2023-11-27;530
+P102;Essentiel;2022-09-22;370
+P103;Essentiel;2021-02-02;360
+P104;Essentiel;2024-09-23;340
+P105;Essentiel;2021-03-24;370
+P106;Essentiel;2024-04-18;370
+P107;Essentiel;2023-06-16;350
+P108;Confort;2022-04-16;530
+P109;Confort;2024-10-13;550
+P110;Essentiel;2022-07-23;370
+P111;Sérénité;2021-04-26;760
+P112;Sérénité;2023-11-22;770
+P113;Essentiel;2023-06-21;360
+P114;Sérénité;2024-04-17;780
+P115;Confort;2023-11-07;550
+P116;Confort;2023-06-26;520
+P117;Essentiel;2022-03-12;340
+P118;Confort;2022-05-17;530
+P119;Essentiel;2024-05-10;360
+P120;Essentiel;2024-04-23;380
+P121;Confort;2021-08-19;540
+P122;Confort;2021-05-10;520
+P123;Confort;2022-01-10;520
+P124;Essentiel;2024-07-17;370
+P125;Confort;2024-12-13;560
+P126;Sérénité;2021-11-15;770
+P127;Confort;2023-08-16;540
+P128;Essentiel;2024-03-13;360
+P129;Essentiel;2024-09-14;380
+P130;Essentiel;2023-01-20;340
+P131;Confort;2023-05-15;520
+P132;Essentiel;2024-11-19;340
+P133;Confort;2021-10-03;540
+P134;Confort;2024-06-12;520
+P135;Confort;2023-10-28;540
+P136;Sérénité;2021-06-12;780
+P137;Essentiel;2022-02-15;360
+P138;Confort;2022-03-02;560
+P139;Essentiel;2024-10-10;350
+P140;Essentiel;2023-06-03;340
+P141;Sérénité;2023-03-06;770
+P142;Essentiel;2023-07-23;350
+P143;Sérénité;2021-08-19;770
+P144;Essentiel;2021-09-21;380
+P145;Sérénité;2024-04-07;760
+P146;Confort;2021-08-04;560
+P147;Essentiel;2024-01-03;350
+P148;Essentiel;2021-01-24;370
+P149;Essentiel;2023-08-15;360
+P150;Essentiel;2023-07-18;370
+P151;Confort;2021-04-17;530
+P152;Sérénité;2023-09-08;770
+P153;Essentiel;2021-11-22;380
+P154;Essentiel;2022-03-27;360
+P155;Essentiel;2022-05-12;340
+P156;Essentiel;2023-01-24;360
+P157;Essentiel;2021-09-07;370
+P158;Essentiel;2023-11-15;340
+P159;Sérénité;2024-04-04;760
+P160;Sérénité;2024-08-24;790
+P161;Essentiel;2024-12-14;340
+P162;Confort;2024-02-12;520
+P163;Confort;2022-02-21;550
+P164;Sérénité;2024-04-10;770
+P165;Sérénité;2023-12-09;780
+P166;Sérénité;2023-08-12;800
+P167;Essentiel;2023-04-26;380
+P168;Confort;2021-01-01;560
+P169;Essentiel;2022-10-27;380
+P170;Sérénité;2021-07-28;760
+P171;Confort;2021-04-24;540
+P172;Essentiel;2024-04-20;370
+P173;Essentiel;2024-12-25;360
+P174;Confort;2022-05-11;540
+P175;Sérénité;2022-02-21;770
+P176;Confort;2023-08-20;560
+P177;Essentiel;2024-03-13;360
+P178;Confort;2024-07-05;540
+P179;Confort;2022-01-27;520
+P180;Essentiel;2021-01-06;360
+P181;Confort;2021-06-26;550
+P182;Confort;2024-05-18;540
+P183;Confort;2024-09-03;540
+P184;Confort;2023-07-28;540
+P185;Essentiel;2021-10-15;350
+P186;Confort;2021-03-12;560
+P187;Essentiel;2024-03-04;350
+P188;Essentiel;2022-09-09;370
+P189;Essentiel;2023-02-23;350
+P190;Confort;2023-09-09;540
+P191;Essentiel;2021-03-10;360
+P192;Confort;2023-08-08;550
+P193;Sérénité;2024-05-24;800
+P194;Confort;2023-03-21;520
+P195;Essentiel;2021-09-22;350
+P196;Essentiel;2024-11-06;360
+P197;Essentiel;2021-12-01;340
+P198;Confort;2024-11-13;520
+P199;Confort;2022-07-05;520
+P200;Essentiel;2021-05-26;350
+P201;Essentiel;2021-06-10;370
+P202;Sérénité;2022-11-19;780
+P203;Confort;2024-04-18;540
+P204;Essentiel;2023-11-13;350
+P205;Essentiel;2021-03-22;350
+P206;Essentiel;2021-02-17;340
+P207;Essentiel;2021-03-10;340
+P208;Essentiel;2024-02-15;350
+P209;Confort;2023-10-05;550
+P210;Essentiel;2022-11-27;340
+P211;Sérénité;2022-08-26;760
+P212;Confort;2021-12-11;520
+P213;Confort;2022-12-14;540
+P214;Essentiel;2024-07-23;380
+P215;Sérénité;2024-01-07;760
+P216;Confort;2022-01-20;540
+P217;Sérénité;2022-07-14;780
+P218;Essentiel;2021-02-18;350
+P219;Confort;2022-09-28;540
+P220;Confort;2023-10-17;550
+P221;Essentiel;2022-03-10;340
+P222;Confort;2024-12-05;560
+P223;Confort;2021-09-03;540
+P224;Confort;2021-01-14;550
+P225;Confort;2023-07-10;550
+P226;Sérénité;2022-09-08;770
+P227;Sérénité;2024-01-14;760
+P228;Confort;2024-07-13;560
+P229;Sérénité;2023-06-28;760
+P230;Essentiel;2021-02-08;360
+P231;Essentiel;2023-01-17;370
+P232;Essentiel;2021-05-27;360
+%fichier sinistres.csv
+numero;contrat;type;survenu;declare;regle;montant
+S25001;P225;bris de glace;2025-01-15;2025-01-19;2025-01-30;410
+S25002;P159;bris de glace;2025-01-18;2025-01-20;2025-02-02;620
+S25003;P126;tempête;2025-01-21;2025-01-22;2025-03-14;4480
+S25004;P200;dégât des eaux;2025-02-03;2025-02-04;2025-03-21;2050
+S25005;P211;dégât des eaux;2025-02-04;2025-02-05;2025-03-08;1010
+S25006;P217;dégât des eaux;2025-01-30;2025-02-05;2025-03-10;1870
+S25007;P217;Bris de glace;2025-02-15;2025-02-15;2025-03-03;400
+S25008;P205;bris de glace;2025-02-28;2025-03-01;2025-03-13;280
+S25009;P102;vol;2025-03-03;2025-03-04;2025-04-06;780
+S25010;P232;vol;2025-03-04;2025-03-10;2025-04-16;1750
+S25011;P149;dégât des eaux;2025-03-11;2025-03-14;2025-04-30;2190
+S25012;P204;dégât des eaux;2025-03-24;2025-03-24;2025-04-29;1180
+S25013;P227;DÉGÂT DES EAUX;2025-03-30;2025-03-31;2025-05-18;1560
+S25014;P165;bris de glace;2025-04-17;2025-04-17;2025-04-30;440
+S25015;P144;vol;2025-05-07;2025-05-09;2025-06-04;1090
+S25016;P136;bris de glace;2025-05-30;2025-05-30;2025-06-11;400 €
+S25017;P214;bris glace;2025-06-02;2025-06-03;2025-06-12;290
+S25018;P141;bris de glace;2025-06-01;2025-06-03;2025-06-20;270
+S25019;P152;tempête;2025-06-05;2025-06-05;2025-07-28;1580
+S25020;P208;dégât des eaux;2025-06-26;2025-06-29;2025-08-05;1070
+S25021;P111;bris de glace;2025-06-28;2025-07-02;2025-07-20;560
+S25022;P126;TEMPÊTE;2025-07-01;2025-07-03;2025-09-02;4250
+S25023;P165;vol;2025-07-03;2025-07-04;2025-08-03;990
+S25024;P136;bris de glace;2025-07-16;2025-07-18;2025-07-27;520
+S25025;P170;vol;2025-08-02;2025-08-03;2025-08-28;850
+S25026;P152;bris de glace;2025-08-12;2025-08-16;2025-08-28;570
+S25027;P196;vol;2025-09-05;2025-09-06;2025-09-24;1680
+S25028;P124;dégât des eaux;2025-09-12;2025-09-18;2025-11-03;950
+S25029;P131;dégât des eaux;2025-09-18;2025-09-22;2025-11-08;1520
+S25030;P215;bris de glace;2025-09-24;2025-09-27;2025-10-12;460
+S25031;P120;vol;2025-10-02;2025-11-16;2025-10-04;470
+S25032;P213;dégât des eaux;2025-10-13;2025-10-14;2025-11-25;2010
+S25033;P217;bris de glace;2025-10-15;2025-10-16;2025-10-28;450
+S25034;P112;tempête;2025-10-14;2025-10-20;2025-12-14;1510
+S25035;P217;bris de glace;2025-10-26;2025-10-30;2025-11-11;260
+S25035;P217;bris de glace;2025-10-26;2025-10-30;2025-11-11;260
+S26001;P111;bris de glace;2026-01-27;2026-01-28;2026-02-05;450
+S26002;P180;bris de glace;2026-02-01;2026-02-01;2026-02-06;480
+S26003;P129;vol;2026-02-07;2026-02-07;2026-02-25;1740
+S26004;P202;tempête;2026-02-09;2026-02-10;2026-04-11;2400
+S26005;P187;tempête;2026-02-10;2026-02-10;2026-03-31;860
+S26006;P197; tempête;2026-02-09;2026-02-10;2026-03-29;920
+S26007;P193;tempête;2026-02-09;2026-02-11;2026-04-09;3870
+S26008;P184;tempête;2026-02-10;2026-02-11;2026-04-03;2760
+S26009;P126;tempête;2026-02-10;2026-02-11;2026-04-05;1400
+S26010;P124;tempête;2026-02-09;2026-02-11;2026-04-03;1850
+S26011;P121;tempête;2026-02-10;2026-02-12;2026-04-07;1350
+S26012;P176;tempête;2026-02-11;2026-02-12;2026-03-19;940
+S26013;P213;tempête;2026-02-10;2026-02-12;2026-03-30;1860
+S26014;P175;tempête;2026-02-09;2026-02-13;2026-03-18;3750
+S26015;P170;tempête;2026-02-11;2026-02-13;2026-04-05;3460
+S26016;P134;tempête;2026-02-10;2026-02-13;2026-04-13;2 450,00 €
+S26017;P149;tempête;2026-02-11;2026-02-13;2026-03-19;2650
+S26018;P103;tempête;2026-02-11;2026-02-14;2026-05-01;1060
+S26019;P159;tempête;2026-02-09;2026-02-15;2026-04-04;3280
+S26020;P219;tempête;2026-02-10;2026-02-16;2026-04-06;1680
+S26021;P126;vol;2026-02-13;2026-02-17;2026-03-08;1570
+S26022;P134;tempête;2026-02-11;2026-02-17;2026-04-20;1880
+S26023;P142;tempête;2026-02-11;2026-02-17;2026-04-05;2890
+S26024;P136;dégât des eaux;2026-02-22;2026-02-24;2026-03-23;1630
+S26023;P142;tempête;2026-02-11;2026-02-17;2026-04-05;2890
+S26025;P135;dégât des eaux;2026-03-10;2026-03-10;2026-04-19;2120
+S26026;P160;dégât des eaux;2026-03-09;2026-03-15;2026-04-14;1780
+S26027;P231;vol;2026-03-18;2026-03-18;2026-04-05;980
+S26028;P101;dégât des eaux;2026-03-20;2026-03-26;2026-04-18;99999
+S26029;P223;bris de glace;2026-04-01;2026-04-02;2026-04-12;340
+S26030;P216;vol;2026-04-20;2026-04-21;2026-05-19;1640
+S26031;P117;vol;2026-05-25;2026-05-28;2026-06-21;1740
+S26032;P174;dégât des eaux;2026-06-25;2026-06-25;2026-07-16;2250
+S26033;P145;bris glace;2026-07-14;2026-07-18;2026-07-30;400
+S26034;P223;bris de glace;2026-07-17;2026-07-18;2026-07-31;340
+S26035;P227;bris de glace;2026-07-18;2026-07-20;2026-07-29;670
+S26036;P227;vol;2026-07-20;2026-07-21;2026-07-29;1020
+S26037;P145;dégât des eaux;2026-08-09;2026-08-13;2026-08-28;2130
+S26038;P191;bris de glace;2026-08-16;2026-08-20;2026-08-27;480
+S26039;P169;bris de glace;2026-09-02;2026-09-05;2026-09-13;300
+S26040;P136;dégât des eaux;2026-09-04;2026-09-06;;2180
+S26041;P164;dégât des eaux;2026-09-29;2026-09-30;2026-11-01;560
+S26042;P225;dégât des eaux;2026-09-29;2026-10-02;2026-11-09;1860
+S26043;P160;bris de glace;2026-10-05;2026-10-06;;510
+S26044;P191;bris de glace;2026-10-17;2026-10-18;;470
+S26045;P205;bris de glace;2026-10-21;2026-10-23;;390
+%fin
+# Premier sujet : Assurances Parasol | 5
+
+Il est temps de travailler sans filet. Voici un sujet complet, comme en fin de formation. Prévoyez **trois heures**. Coupez le téléphone. Les données sont vraies pour de faux : l’entreprise n’existe pas, les défauts, si.
+
+## La situation
+
+Assurances Parasol assure des logements au Luxembourg. La directrice, Mme Ombelle, a reçu deux messages le même jour. Le premier vient du conseil d’administration : « Vos délais de remboursement s’allongent, c’est inacceptable. » Le second vient de l’équipe des sinistres : « Nous n’avons jamais été aussi rapides. » Elle vous demande qui a raison. Elle veut aussi savoir si ses trois formules sont au bon prix.
+
+= Sinistre : Événement couvert par une assurance, comme un vol ou un dégât des eaux.
+= Prime : Somme que le client paie chaque année pour être assuré.
+
+## Les fichiers
+
+| Fichier | Une ligne représente | Colonnes |
+| \`contrats.csv\` | Un contrat | contrat, formule, debut, prime (euros par an) |
+| \`sinistres.csv\` | Un sinistre | numero, contrat, type, survenu, declare, regle, montant |
+
+Tous les contrats ont commencé avant 2025 : chacun a donc payé deux primes, 2025 et 2026. La colonne \`regle\` est la date du remboursement. Vide, elle veut dire : dossier encore ouvert.
+
+\`\`\`python
+import pandas as pd
+
+contrats = pd.read_csv("contrats.csv", sep=";", parse_dates=["debut"])
+brut = pd.read_csv("sinistres.csv", sep=";", dtype=str)
+print(contrats.shape, brut.shape)
+print(brut.head(3).to_string())
+\`\`\`
+
+\`\`\`resultat
+(132, 4) (82, 7)
+   numero contrat           type     survenu     declare       regle montant
+0  S25001    P225  bris de glace  2025-01-15  2025-01-19  2025-01-30     410
+1  S25002    P159  bris de glace  2025-01-18  2025-01-20  2025-02-02     620
+2  S25003    P126        tempête  2025-01-21  2025-01-22  2025-03-14    4480
+\`\`\`
+
+## Le travail demandé
+
+| N° | Question | Points |
+| 1 | Examinez \`sinistres.csv\`. Listez les défauts trouvés, avec leur nombre | 3 |
+| 2 | Écrivez une fonction \`nettoyer(brut)\` et une fonction \`controler(t)\` | 5 |
+| 3 | Calculez le délai médian et moyen entre déclaration et remboursement, par année de survenue | 2 |
+| 4 | Refaites le calcul par type de sinistre. Qui a raison ? Prouvez-le | 4 |
+| 5 | Pour chaque formule : primes reçues en deux ans, montants remboursés, rapport entre les deux | 3 |
+| 6 | Un dessin et une réponse de huit lignes au plus pour Mme Ombelle | 3 |
+
+## Les règles données par l’entreprise
+
+- Un numéro de sinistre est unique.
+- Le montant \`99999\` a été tapé en attendant l’expertise : il veut dire « inconnu ».
+- Si la date de remboursement précède la déclaration, les deux dates ont été inversées à la saisie.
+- Les types officiels sont : bris de glace, dégât des eaux, vol, tempête.
+
+!attention Lisez toutes les questions avant de commencer. La question 4 change la réponse de la question 3. Si vous répondez à la directrice trop tôt, vous répondrez faux.
+
+## Quelques conseils
+
+1. Dix minutes de lecture et de premier regard, sans rien corriger.
+2. Une règle de nettoyage par défaut, écrite en français au-dessus.
+3. Comptez les lignes après chaque réunion de tables.
+4. Gardez vingt minutes pour la question 6. C’est la seule que Mme Ombelle lira.
+
+? Avant de commencer : pourquoi lire \`sinistres.csv\` avec \`dtype=str\` ?
++ Pour voir les montants et les dates exactement comme ils ont été tapés
+~ Parce que les dates sont trop longues
+~ Pour que le fichier s’ouvre plus vite
+> Un montant comme « 2 450,00 € » se repère tout de suite quand rien n’a été converti.
+
+?! Échauffement : combien de dossiers sont encore ouverts, et combien de numéros apparaissent deux fois ?
+> Un dossier ouvert n’a pas de date de remboursement.
+> \`\`\`python
+> print("Ouverts :", brut["regle"].isna().sum())
+> print("Numéros en double :", brut["numero"].duplicated().sum())
+> \`\`\`
+> \`\`\`resultat
+> Ouverts : 4
+> Numéros en double : 2
+> \`\`\`
+
+!scene Côme lit le sujet à voix haute. « Le conseil d’administration dit une chose, l’équipe dit le contraire. » Mme Bourdon pose son stylo. « Mettez vos moufles, dit-elle. Quand deux personnes sérieuses se contredisent, c’est qu’elles regardent deux paquets différents. »
+
+!retenir On lit tout le sujet, on regarde les données sans rien toucher, on écrit les règles, puis on code. La réponse finale compte autant que les calculs. À vous de jouer. Le corrigé est au chapitre suivant.
+
+# Premier sujet : le corrigé | 5
+
+Vous avez essayé ? Vraiment ? Alors comparez. Votre code peut être différent du nôtre et tout aussi bon. Ce qui doit être pareil, ce sont les **nombres** et le **raisonnement**.
+
+## Question 1. Les défauts
+
+\`\`\`python
+import pandas as pd
+
+contrats = pd.read_csv("contrats.csv", sep=";", parse_dates=["debut"])
+brut = pd.read_csv("sinistres.csv", sep=";", dtype=str)
+
+print("Vides :", {k: int(v) for k, v in brut.isna().sum().items() if v})
+print("Numéros en double :", brut["numero"].duplicated().sum())
+print(brut["type"].value_counts())
+m = pd.to_numeric(brut["montant"], errors="coerce")
+print("Montants mal écrits :", brut.loc[m.isna(), "montant"].tolist())
+print("Montants à 99999 :", (m == 99999).sum())
+print("Remboursés avant d'être déclarés :", (brut["regle"] < brut["declare"]).sum())
+\`\`\`
+
+\`\`\`resultat
+Vides : {'regle': 4}
+Numéros en double : 2
+type
+bris de glace     23
+tempête           22
+dégât des eaux    18
+vol               13
+bris glace         2
+Bris de glace      1
+DÉGÂT DES EAUX     1
+TEMPÊTE            1
+ tempête           1
+Name: count, dtype: int64
+Montants mal écrits : ['400 €', '2 450,00 €']
+Montants à 99999 : 1
+Remboursés avant d'être déclarés : 1
+\`\`\`
+
+La dernière ligne compare des **textes**. C’est permis ici, car les dates sont écrites année, mois, jour : l’ordre alphabétique est l’ordre du temps.
+
+| Défaut | Nombre | Décision |
+| Numéro en double | 2 | Garder le premier |
+| Type mal écrit | 6 | Minuscules, espaces, table de mots |
+| Montant avec € ou espace | 2 | Convertir |
+| Montant 99999 | 1 | Vide : inconnu |
+| Dates inversées | 1 | Échanger |
+| Dossier ouvert | 4 | Laisser vide : c’est une information |
+
+!retenir Un point sur trois se gagne avec la dernière ligne du tableau. Un dossier ouvert n’est pas un défaut. Le remplir avec une moyenne serait une faute.
+
+## Question 2. Nettoyer et contrôler
+
+\`\`\`python
+TYPES = {"bris de glace", "dégât des eaux", "vol", "tempête"}
+
+def nettoyer(brut):
+    """Sinistres propres. L'original n'est pas modifié."""
+    t = brut.drop_duplicates("numero").copy()
+    t["type"] = t["type"].str.strip().str.lower().replace({"bris glace": "bris de glace"})
+    texte = t["montant"].str.replace(r"[€\\s]", "", regex=True).str.replace(",", ".")
+    t["montant"] = pd.to_numeric(texte).replace(99999, float("nan"))
+    for col in ("survenu", "declare", "regle"):
+        t[col] = pd.to_datetime(t[col], format="%Y-%m-%d")
+    envers = t["regle"] < t["declare"]
+    t.loc[envers, ["declare", "regle"]] = t.loc[envers, ["regle", "declare"]].to_numpy()
+    t["annee"] = t["survenu"].dt.year
+    t["delai"] = (t["regle"] - t["declare"]).dt.days
+    return t.reset_index(drop=True)
+
+def controler(t):
+    assert t["numero"].is_unique, "numéro en double"
+    assert set(t["type"]) <= TYPES, f"type inconnu : {set(t['type']) - TYPES}"
+    assert t["contrat"].isin(contrats["contrat"]).all(), "contrat inconnu"
+    assert (t["declare"] >= t["survenu"]).all(), "déclaré avant d'arriver"
+    assert t["delai"].dropna().between(0, 200).all(), "délai impossible"
+    assert t["montant"].dropna().between(1, 20000).all(), "montant impossible"
+    return t
+
+sinistres = nettoyer(brut).pipe(controler)
+print(len(brut), "lignes reçues,", len(sinistres), "sinistres")
+print("Délais inconnus :", sinistres["delai"].isna().sum(),
+      " Montants inconnus :", sinistres["montant"].isna().sum())
+\`\`\`
+
+\`\`\`resultat
+82 lignes reçues, 80 sinistres
+Délais inconnus : 4  Montants inconnus : 1
+\`\`\`
+
+Deux pièges se cachaient ici. Le \`\\s\` de l’expression régulière enlève aussi les espaces insécables, invisibles à l’œil. Et l’échange des deux dates se fait avec \`.to_numpy()\` : sans lui, pandas remettrait chaque date dans sa colonne d’origine, et rien ne changerait.
+
+## Question 3. Le délai par année
+
+\`\`\`python
+print(sinistres.groupby("annee")["delai"].agg(["count", "mean", "median"]).round(1))
+\`\`\`
+
+\`\`\`resultat
+       count  mean  median
+annee
+2025      35  29.3    30.0
+2026      41  33.5    33.0
+\`\`\`
+
+Le conseil d’administration a donc raison : le délai moyen a augmenté de quatre jours. S’arrêter là aurait coûté quatre points, et peut-être son poste à quelqu’un.
+
+## Question 4. Par type de sinistre
+
+\`\`\`python
+grille = sinistres.pivot_table(index="type", columns="annee", values="delai",
+                               aggfunc=["mean", "count"]).round(1)
+print(grille)
+\`\`\`
+
+\`\`\`resultat
+                mean       count
+annee           2025  2026  2025 2026
+type
+bris de glace   12.9   9.0    14    8
+dégât des eaux  41.2  28.2    10    8
+tempête         55.0  50.6     4   19
+vol             30.3  19.2     7    6
+\`\`\`
+
+L’équipe a raison elle aussi : **chaque** type est remboursé plus vite. C’est un paradoxe de Simpson. En 2026, dix-neuf dossiers de tempête, les plus longs à traiter, contre quatre en 2025. Le mélange a changé.
+
+La preuve : le délai de 2026, si le mélange était resté celui de 2025.
+
+\`\`\`python
+moyennes = grille["mean"]
+poids = grille["count"][2025] / grille["count"][2025].sum()
+for an in (2025, 2026):
+    print(an, ":", round((moyennes[an] * poids).sum(), 1), "jours, au mélange de 2025")
+t = sinistres[sinistres["type"] == "tempête"]
+print(t["survenu"].dt.strftime("%d/%m/%Y").value_counts().head(3))
+\`\`\`
+
+\`\`\`resultat
+2025 : 29.3 jours, au mélange de 2025
+2026 : 21.3 jours, au mélange de 2025
+survenu
+10/02/2026    7
+09/02/2026    6
+11/02/2026    6
+Name: count, dtype: int64
+\`\`\`
+
+À mélange égal, le délai baisse de huit jours. Et la cause a une date : la tempête des 9, 10 et 11 février 2026.
+
+| Réponse à la question 4 | Points |
+| Calcul par type et par année | 1 |
+| Constater que chaque type s’améliore | 1 |
+| Expliquer par le nombre de tempêtes | 1 |
+| Prouver à mélange égal, ou par un raisonnement équivalent | 1 |
+
+## Question 5. Les formules
+
+\`\`\`python
+par_contrat = sinistres.groupby("contrat").agg(
+    sinistres=("numero", "count"), rembourse=("montant", "sum"))
+t = contrats.merge(par_contrat, on="contrat", how="left", validate="one_to_one")
+t[["sinistres", "rembourse"]] = t[["sinistres", "rembourse"]].fillna(0)
+
+f = t.groupby("formule").agg(contrats=("contrat", "count"), primes=("prime", "sum"),
+                             sinistres=("sinistres", "sum"), rembourse=("rembourse", "sum"))
+f["primes"] = f["primes"] * 2          # deux années
+f["rapport"] = (f["rembourse"] / f["primes"] * 100).round(0)
+print(f.astype(int))
+assert f["rembourse"].sum() == sinistres["montant"].sum()
+\`\`\`
+
+\`\`\`resultat
+           contrats  primes  sinistres  rembourse  rapport
+formule
+Confort          48   51820         17      25410       49
+Essentiel        60   42940         26      30590       71
+Sérénité         24   37060         37      54110      146
+\`\`\`
+
+Il fallait partir des **contrats**, avec \`how="left"\`. En partant des sinistres, on oublie tous les clients qui n’ont jamais rien déclaré, et leurs primes avec. Le rapport serait faux, et très effrayant.
+
+= Rapport sinistres à primes : Part des primes qui repart en remboursements. Au-dessus de 100 %, l’assureur rembourse plus qu’il n’encaisse.
+
+La formule Sérénité rembourse près d’une fois et demie ce qu’elle encaisse. Les deux autres se portent bien.
+
+## Question 6. Le dessin et la réponse
+
+\`\`\`python
+import matplotlib.pyplot as plt
+
+m = moyennes.sort_values(2025)
+fig, ax = plt.subplots(figsize=(7, 2.9))
+for i, (typ, r) in enumerate(m.iterrows()):
+    ax.plot([r[2025], r[2026]], [i, i], color="#c3ced6", linewidth=3, zorder=1)
+ax.scatter(m[2025], range(len(m)), color="#9cc9e3", s=80, label="2025")
+ax.scatter(m[2026], range(len(m)), color="#0b6fa8", s=80, label="2026")
+ax.set_yticks(range(len(m)), m.index)
+ax.set_xlim(0, 65)
+ax.set_xlabel("Délai moyen de remboursement, en jours")
+ax.set_title("Chaque type de sinistre est remboursé plus vite", loc="left", weight="bold")
+ax.legend(frameon=False, loc="lower right")
+plt.show()
+\`\`\`
+
+\`\`\`figure
+ia4/parasol
+Les quatre types s'améliorent. Seul le nombre de tempêtes a changé.
+\`\`\`
+
+Une réponse possible, en huit lignes :
+
+« Les deux messages disent vrai. Le délai moyen est passé de 29 à 34 jours, mais chaque type de sinistre est remboursé plus vite qu’en 2025. La raison : la tempête de février 2026 a apporté dix-neuf dossiers longs, contre quatre l’année d’avant. À mélange égal, le délai baisse d’environ huit jours. Je propose de publier désormais le délai par type. Pour les prix, la formule Sérénité rembourse 146 % des primes reçues : son tarif ou ses garanties sont à revoir. Limites : deux années, 80 sinistres, un montant encore inconnu et une tempête exceptionnelle. »
+
+## Se noter
+
+| Points | Lecture |
+| 17 à 20 | Vous pouvez travailler seul sur de vrais dossiers |
+| 13 à 16 | Très bien : relisez le chapitre où vous avez perdu le plus |
+| 9 à 12 | La base est là : refaites le nettoyage sans regarder |
+| Moins de 9 | Reprenez le module 4, puis revenez dans une semaine |
+
+? Pourquoi ne pas conclure « Sérénité perd de l’argent, supprimons-la » ?
++ Deux années et 24 contrats, c’est peu, et une tempête a pesé lourd
+~ Parce que la directrice n’aime pas les mauvaises nouvelles
+~ Parce que 146 % est un bon résultat
+> Le signal est sérieux, mais l’échantillon est petit. On propose de revoir le prix et les garanties, et de suivre l’évolution.
+
+?! Pour aller plus loin : le rapport de la formule Sérénité reste-t-il au-dessus de 100 % si l’on retire les sinistres de tempête ? Calculez-le pour les trois formules.
+> On refait le calcul sur une partie des sinistres. Les primes, elles, ne changent pas.
+> \`\`\`python
+> sans = sinistres[sinistres["type"] != "tempête"]
+> r = sans.merge(contrats, on="contrat").groupby("formule")["montant"].sum()
+> print((r / f["primes"] * 100).round(0))
+> \`\`\`
+> \`\`\`resultat
+> formule
+> Confort      24.0
+> Essentiel    47.0
+> Sérénité     65.0
+> dtype: float64
+> \`\`\`
+> Sans les tempêtes, toutes les formules passent sous 100 %. Sérénité reste de loin la plus chère à servir. La réponse à la directrice gagne une phrase : « Sans les tempêtes, Sérénité ne rembourserait que 65 % de ses primes. »
+
+!scene Mme Ombelle transmet la réponse au conseil et à l’équipe, la même, dans la même enveloppe. Chacun la lit et dit : « J’avais raison. » Pour une fois, tout le monde a raison.
+
+!retenir Un total qui monte peut cacher quatre progrès. On partait des contrats, pas des sinistres. Un dossier ouvert est une information. Et la réponse à la directrice tient en huit lignes, avec ses limites.
+
+%base
+# python
+%fichier entrees.csv
+jour;creneau;entrees
+01/07/2026;matin;24
+01/07/2026;midi;32
+01/07/2026;après-midi;101
+01/07/2026;soir;39
+02/07/2026;matin;21
+02/07/2026;midi;24
+02/07/2026;après-midi;80
+02/07/2026;soir;35
+03/07/2026;matin;18
+03/07/2026;midi;30
+03/07/2026;après-midi;65
+03/07/2026;soir;26
+04/07/2026;matin;24
+04/07/2026;midi;47
+04/07/2026;après-midi;139
+04/07/2026;soir;48
+05/07/2026;matin;10
+05/07/2026;midi;14
+05/07/2026;après-midi;52
+05/07/2026;soir;19
+06/07/2026;matin;11
+06/07/2026;midi;12
+06/07/2026;après-midi;38
+06/07/2026;soir;16
+07/07/2026;matin;13
+07/07/2026;midi;19
+07/07/2026;après-midi;50
+07/07/2026;soir;25
+08/07/2026;matin;15
+08/07/2026;midi;26
+08/07/2026;après-midi;86
+08/07/2026;soir;21
+09/07/2026;matin;23
+09/07/2026;midi;35
+09/07/2026;après-midi;96
+09/07/2026;Soir;32
+10/07/2026;matin;29
+10/07/2026;midi;44
+10/07/2026;après-midi;84
+10/07/2026;soir;38
+11/07/2026;matin;18
+11/07/2026;midi;25
+11/07/2026;après-midi;81
+11/07/2026;soir;22
+12/07/2026;matin;39
+12/07/2026;midi;45
+12/07/2026;après-midi;181
+12/07/2026;soir;60
+13/07/2026;matin;30
+13/07/2026;midi;38
+13/07/2026;après-midi;123
+13/07/2026;soir;51
+14/07/2026;matin;0
+14/07/2026;midi;0
+14/07/2026;après-midi;0
+14/07/2026;soir;0
+15/07/2026;matin;0
+15/07/2026;midi;0
+15/07/2026;après-midi;0
+15/07/2026;soir;0
+16/07/2026;matin;0
+16/07/2026;midi;0
+16/07/2026;après-midi;0
+16/07/2026;soir;0
+17/07/2026;matin;16
+17/07/2026;midi;22
+17/07/2026;après-midi;54
+17/07/2026;soir;24
+18/07/2026;matin;20
+18/07/2026;midi;28
+18/07/2026;après-midi;95
+18/07/2026;soir;28
+19/07/2026;matin;11
+19/07/2026;midi;14
+19/07/2026;après-midi;43
+19/07/2026;soir;13
+20/07/2026;matin;18
+20/07/2026;midi;23
+20/07/2026;après-midi;68
+20/07/2026;soir;30
+21/07/2026;matin;8
+21/07/2026;midi;12
+21/07/2026;après-midi;32
+21/07/2026;soir;15
+22/07/2026;matin;21
+22/07/2026;midi;29
+22/07/2026;après-midi;85
+22/07/2026;soir;34
+23/07/2026;matin;17
+23/07/2026;midi;
+23/07/2026;après-midi;57
+23/07/2026;soir;30
+24/07/2026;matin;20
+24/07/2026;midi;25
+24/07/2026;après-midi;72
+24/07/2026;soir;35
+25/07/2026;matin;19
+25/07/2026;midi;25
+25/07/2026;après-midi;90
+25/07/2026;soir;25
+26/07/2026;matin;29
+26/07/2026;midi;38
+26/07/2026;après-midi;136
+26/07/2026;soir;51
+27/07/2026;matin;16
+27/07/2026;midi;22
+27/07/2026;après-midi;57
+27/07/2026;soir;22
+28/07/2026;matin;20
+28/07/2026;midi;28
+28/07/2026;après-midi;63
+28/07/2026;soir;35
+29/07/2026;matin;22
+29/07/2026;midi;21
+29/07/2026;après-midi;89
+29/07/2026;soir;29
+30/07/2026;matin;11
+30/07/2026;midi;16
+30/07/2026;après-midi;37
+30/07/2026;soir;16
+31/07/2026;matin;10
+31/07/2026;midi;10
+31/07/2026;après-midi;32
+31/07/2026;soir;14
+01/08/2026;matin;29
+01/08/2026;midi;41
+01/08/2026;après-midi;121
+01/08/2026;soir;52
+02/08/2026;matin;36
+02/08/2026;midi;48
+02/08/2026;après-midi;138
+02/08/2026;soir;41
+03/08/2026;matin;27
+03/08/2026;midi;42
+03/08/2026;après-midi;103
+03/08/2026;soir;42
+04/08/2026;matin;35
+04/08/2026;midi;42
+04/08/2026;après-midi;131
+04/08/2026;soir;51
+05/08/2026;matin;34
+05/08/2026;midi;41
+05/08/2026;après-midi;131
+05/08/2026;soir;
+06/08/2026;matin;11
+06/08/2026;midi;18
+06/08/2026;après-midi;50
+06/08/2026;soir;24
+07/08/2026;matin;25
+07/08/2026;midi;39
+07/08/2026;après-midi;106
+07/08/2026;soir;53
+08/08/2026;matin;14
+08/08/2026;midi;20
+08/08/2026;après-midi;61
+08/08/2026;soir;18
+09/08/2026;matin;15
+09/08/2026;midi;17
+09/08/2026;après-midi;69
+09/08/2026;soir;20
+10/08/2026;matin;17
+10/08/2026;midi;26
+10/08/2026;après-midi;69
+10/08/2026;soir;31
+11/08/2026;matin;13
+11/08/2026;midi;20
+11/08/2026;après-midi;42
+11/08/2026;soir;26
+12/08/2026;matin ;13
+12/08/2026;midi;15
+12/08/2026;après-midi;59
+12/08/2026;soir;19
+13/08/2026;matin;16
+13/08/2026;midi;27
+13/08/2026;après-midi;63
+13/08/2026;soir;29
+14/08/2026;matin;25
+14/08/2026;midi;31
+14/08/2026;après-midi;72
+14/08/2026;soir;36
+15/08/2026;matin;12
+15/08/2026;midi;18
+15/08/2026;après-midi;60
+15/08/2026;soir;18
+16/08/2026;matin;37
+16/08/2026;midi;51
+16/08/2026;après-midi;146
+16/08/2026;soir;54
+17/08/2026;matin;13
+17/08/2026;midi;13
+17/08/2026;après-midi;36
+17/08/2026;soir;17
+18/08/2026;matin;23
+18/08/2026;midi;36
+18/08/2026;après-midi;78
+18/08/2026;soir;32
+19/08/2026;matin;21
+19/08/2026;midi;27
+19/08/2026;après-midi;1040
+19/08/2026;soir;35
+20/08/2026;matin;8
+20/08/2026;midi;12
+20/08/2026;après-midi;31
+20/08/2026;soir;13
+21/08/2026;matin;25
+21/08/2026;midi;30
+21/08/2026;après-midi;69
+21/08/2026;soir;41
+22/08/2026;matin;28
+22/08/2026;midi;41
+22/08/2026;après-midi;136
+22/08/2026;soir;54
+23/08/2026;matin;35
+23/08/2026;midi;43
+23/08/2026;après-midi;160
+23/08/2026;soir;54
+24/08/2026;matin;28
+24/08/2026;midi;49
+24/08/2026;après-midi;105
+24/08/2026;soir;49
+25/08/2026;matin;35
+25/08/2026;midi;37
+25/08/2026;après-midi;112
+25/08/2026;soir;53
+26/08/2026;matin;36
+26/08/2026;midi;51
+26/08/2026;après-midi;157
+26/08/2026;soir;54
+27/08/2026;matin;29
+27/08/2026;midi;42
+27/08/2026;après-midi;115
+27/08/2026;soir;49
+28/08/2026;matin;21
+28/08/2026;midi;25
+28/08/2026;après-midi;59
+28/08/2026;soir;27
+29/08/2026;matin;50
+29/08/2026;midi;60
+29/08/2026;après-midi;187
+29/08/2026;soir;77
+30/08/2026;matin;43
+30/08/2026;midi;70
+30/08/2026;après-midi;214
+30/08/2026;soir;78
+31/08/2026;matin;30
+31/08/2026;midi;37
+31/08/2026;après-midi;132
+31/08/2026;soir;56
+%fichier temps.csv
+jour;temperature;pluie
+2026-07-01;24.4;0
+2026-07-02;25.6;2.5
+2026-07-03;22.8;1.8
+2026-07-04;24.0;0
+2026-07-05;18.2;11.8
+2026-07-06;15;0
+2026-07-07;17.8;0
+2026-07-08;19.5;0
+2026-07-09;28.5;4.6
+2026-07-10;26.6;0
+2026-07-11;25.3;9.3
+2026-07-12;28.8;0
+2026-07-13;29.3;0
+2026-07-14;26.0;0
+2026-07-15;25.1;0
+2026-07-16;18.4;3.9
+2026-07-17;17.9;0
+2026-07-18;18.4;0
+2026-07-19;17.5;7.6
+2026-07-20;20.5;0
+2026-07-21;19.1;9.8
+2026-07-22;21.4;0
+2026-07-23;21.0;0
+2026-07-24;21.0;0
+2026-07-25;19.8;5.7
+2026-07-26;23.9;0
+2026-07-27;20.9;4.2
+2026-07-28;21.7;0
+2026-07-29;20.3;0
+2026-07-30;21.5;7.8
+2026-07-31;19.1;9.6
+2026-08-01;24.9;0
+2026-08-02;24.9;0
+2026-08-03;31.4;1.3
+2026-08-04;32.2;0
+2026-08-05;31.3;0
+2026-08-06;24.8;10.3
+2026-08-07;29.8;0
+2026-08-08;20.3;11.8
+2026-08-09;21.3;10.4
+2026-08-10;19.9;0
+2026-08-11;16.9;0
+2026-08-12;16.2;0
+2026-08-13;19.0;0
+2026-08-14;23.4;0
+2026-08-15;21.1;7.8
+2026-08-16;27.3;0
+2026-08-17;22.4;8.7
+2026-08-18;25.4;0
+2026-08-19;23.8;4.0
+2026-08-20;17.7;12.2
+2026-08-21;23.9;0
+2026-08-22;24.9;0
+2026-08-23;28.6;0
+2026-08-24;30.7;0
+2026-08-25;31.0;0
+2026-08-26;32.2;0
+2026-08-27;29.8;0
+2026-08-28;30.1;10.0
+2026-08-29;34;0
+2026-08-30;33.4;0
+2026-08-31;30.1;0
+%fin
+# Second sujet : la piscine des Grenouilles | 5
+
+Deuxième sujet. Il ressemble moins à un exercice et plus à un lundi matin : la demande est floue, les données sont trouées, et quelqu’un attend une décision avant midi. Prévoyez **deux heures et demie**.
+
+## La situation
+
+La piscine des Grenouilles est ouverte tout l’été. Le directeur, M. Têtard, organise la saison 2027. Il doit décider combien de maîtres-nageurs placer à chaque créneau. L’été dernier, il en mettait trois partout, tout le temps. Le matin, ils s’ennuyaient. Le dimanche après-midi, ils ne savaient plus où regarder.
+
+La règle interne de la piscine est simple : **un maître-nageur pour 40 entrées** dans le créneau, en arrondissant vers le haut, et jamais moins d’un.
+
+## Les fichiers
+
+| Fichier | Une ligne représente | Colonnes |
+| \`entrees.csv\` | Un créneau d’une journée | jour (jour/mois/année), creneau, entrees |
+| \`temps.csv\` | Une journée | jour (année-mois-jour), temperature, pluie en millimètres |
+
+Quatre créneaux par jour : matin, midi, après-midi, soir. Période : du 1er juillet au 31 août 2026.
+
+\`\`\`python
+import pandas as pd
+
+entrees = pd.read_csv("entrees.csv", sep=";")
+temps = pd.read_csv("temps.csv", sep=";", parse_dates=["jour"])
+print(entrees.head(4))
+print(temps.head(2))
+\`\`\`
+
+\`\`\`resultat
+         jour     creneau  entrees
+0  01/07/2026       matin     24.0
+1  01/07/2026        midi     32.0
+2  01/07/2026  après-midi    101.0
+3  01/07/2026        soir     39.0
+        jour  temperature  pluie
+0 2026-07-01         24.4    0.0
+1 2026-07-02         25.6    2.5
+\`\`\`
+
+## Ce que dit M. Têtard
+
+- « La pompe est tombée en panne du 14 au 16 juillet. On a fermé. »
+- « Le compteur saute parfois. Un jour, il a affiché mille et quelques. »
+- « Quand il pleut, il n’y a personne. Enfin, je crois. »
+
+## Le travail demandé
+
+| N° | Question | Points |
+| 1 | Nettoyez les deux fichiers et contrôlez-les. Expliquez vos choix pour les cases vides, les zéros et la grande valeur | 5 |
+| 2 | Donnez la fréquentation moyenne par jour de la semaine et par créneau, en carte de chaleur | 4 |
+| 3 | La température et la pluie sont-elles liées à la fréquentation ? Avec quelle prudence ? | 4 |
+| 4 | Proposez un nombre de maîtres-nageurs par créneau et par jour. Justifiez la mesure choisie | 5 |
+| 5 | Écrivez la réponse à M. Têtard, en huit lignes au plus | 2 |
+
+!attention La question 4 a un piège. Si vous prévoyez l’équipe pour un jour **moyen**, il manquera quelqu’un un jour sur deux.
+
+? Les 14, 15 et 16 juillet, le fichier indique zéro entrée. Que faites-vous de ces lignes ?
++ On les écarte : la piscine était fermée, ce n’est pas une fréquentation
+~ On les garde : zéro est une valeur
+~ On les remplace par la moyenne
+> Zéro voudrait dire « ouverte, et personne n’est venu ». Ici, personne ne **pouvait** venir.
+
+?! Échauffement : combien de lignes attend-on dans \`entrees.csv\` pour deux mois et quatre créneaux ? Vérifiez.
+> Juillet et août ont 31 jours chacun.
+> \`\`\`python
+> print("Attendu :", (31 + 31) * 4, " Reçu :", len(entrees))
+> print("Créneaux écrits :", entrees["creneau"].unique().tolist())
+> \`\`\`
+> \`\`\`resultat
+> Attendu : 248  Reçu : 248
+> Créneaux écrits : ['matin', 'midi', 'après-midi', 'soir', 'Soir', 'matin ']
+> \`\`\`
+
+!scene Zélie propose d’aller vérifier les chiffres sur place. Avec une serviette. « C’est une étude de terrain », précise-t-elle. Apolline signe l’autorisation, à condition de recevoir un rapport.
+
+!retenir On relit la demande : ici, la vraie question est « combien de personnes faut-il, et quand ? ». Le nettoyage, la carte et la corrélation servent à y répondre. Le corrigé vous attend au chapitre suivant.
+
+# Second sujet : le corrigé | 5
+
+Le rapport de Zélie est arrivé : « Eau bonne. Beaucoup de monde dimanche. » Voici le nôtre, un peu plus long.
+
+## Question 1. Nettoyer
+
+\`\`\`python
+import pandas as pd
+import numpy as np
+import matplotlib.pyplot as plt
+
+e = pd.read_csv("entrees.csv", sep=";")
+temps = pd.read_csv("temps.csv", sep=";", parse_dates=["jour"])
+
+e["jour"] = pd.to_datetime(e["jour"], format="%d/%m/%Y")
+e["creneau"] = e["creneau"].str.strip().str.lower()
+print(e["creneau"].value_counts().to_dict())
+print("Vides :", e["entrees"].isna().sum(), " Zéros :", (e["entrees"] == 0).sum())
+print(e.nlargest(3, "entrees"))
+\`\`\`
+
+\`\`\`resultat
+{'matin': 62, 'midi': 62, 'après-midi': 62, 'soir': 62}
+Vides : 2  Zéros : 12
+          jour     creneau  entrees
+198 2026-08-19  après-midi   1040.0
+242 2026-08-30  après-midi    214.0
+238 2026-08-29  après-midi    187.0
+\`\`\`
+
+La valeur de 1040 est dix fois trop grande pour un mercredi après-midi. Est-ce 104, avec un zéro de trop ? C’est vraisemblable. Mais personne ne peut le confirmer. Nous choisissons de la mettre à **vide** : une valeur sur 248, cela ne changera rien.
+
+\`\`\`python
+FERME = ("2026-07-14", "2026-07-16")
+e = e[~e["jour"].between(*FERME)].copy()
+e["entrees"] = e["entrees"].mask(e["entrees"] > 400)
+
+assert not e.duplicated(["jour", "creneau"]).any()
+assert e["jour"].nunique() == 59
+assert e["entrees"].dropna().between(1, 400).all()
+assert temps["jour"].is_unique and len(temps) == 62
+print(len(e), "créneaux ouverts,", e["entrees"].isna().sum(), "sans mesure")
+\`\`\`
+
+\`\`\`resultat
+236 créneaux ouverts, 3 sans mesure
+\`\`\`
+
+| Choix | Pourquoi |
+| Retirer les jours de fermeture | Zéro ne mesure pas l’envie de venir |
+| Laisser vides les deux cases vides | pandas les ignore, et elles sont rares |
+| Vider le 1040 | Faux à coup sûr, vraie valeur inconnue |
+
+Remplacer 1040 par 104 est accepté aussi, **si c’est écrit**.
+
+## Question 2. La carte de la semaine
+
+\`\`\`python
+CRENEAUX = ["matin", "midi", "après-midi", "soir"]
+JOURS = ["lundi", "mardi", "mercredi", "jeudi", "vendredi", "samedi", "dimanche"]
+
+carte = e.pivot_table(index=e["jour"].dt.dayofweek, columns="creneau",
+                      values="entrees", aggfunc="mean")[CRENEAUX]
+carte.index = JOURS
+print(carte.round(0).astype(int))
+
+fig, ax = plt.subplots(figsize=(6.4, 3.8))
+ax.imshow(carte, cmap="Blues", aspect="auto")
+ax.set_xticks(range(4), CRENEAUX)
+ax.set_yticks(range(7), JOURS)
+for i in range(7):
+    for j in range(4):
+        x = carte.iloc[i, j]
+        ax.text(j, i, f"{x:.0f}", ha="center", va="center",
+                color="white" if x > 75 else "#1f3540")
+ax.spines[:].set_visible(False)
+ax.tick_params(length=0)
+ax.set_title("Tout se joue l'après-midi", loc="left", weight="bold")
+plt.show()
+\`\`\`
+
+\`\`\`resultat
+creneau   matin  midi  après-midi  soir
+lundi        21    29          81    35
+mardi        21    28          73    34
+mercredi     23    30         101    33
+jeudi        17    25          66    28
+vendredi     21    28          68    33
+samedi       24    34         108    38
+dimanche     28    38         127    43
+\`\`\`
+
+\`\`\`figure
+ia4/piscine
+Entrées moyennes par créneau, juillet et août 2026.
+\`\`\`
+
+L’après-midi reçoit à lui seul à peu près autant de monde que les trois autres créneaux réunis. Le week-end est plus chargé, et le mercredi aussi, sans doute à cause des enfants. « Sans doute » : le fichier ne dit pas l’âge.
+
+## Question 3. Le temps qu’il fait
+
+\`\`\`python
+j = e.groupby("jour")["entrees"].sum(min_count=4).reset_index()
+j = j.merge(temps, on="jour", validate="one_to_one")
+print(len(j), "jours,", j["entrees"].notna().sum(), "complets")
+print(j[["entrees", "temperature", "pluie"]].corr().round(2))
+j["temps"] = np.where(j["pluie"] == 0, "sec", "pluie")
+print(j.groupby("temps")["entrees"].agg(["count", "median"]))
+\`\`\`
+
+\`\`\`resultat
+59 jours, 56 complets
+             entrees  temperature  pluie
+entrees         1.00         0.80  -0.58
+temperature     0.80         1.00  -0.28
+pluie          -0.58        -0.28   1.00
+       count  median
+temps
+pluie     19   113.0
+sec       37   196.0
+\`\`\`
+
+\`min_count=4\` est important : un jour où il manque un créneau aurait un total trop petit. On préfère un vide.
+
+\`\`\`python
+fig, ax = plt.subplots(figsize=(7, 3.6))
+for nom, couleur in [("sec", "#0b6fa8"), ("pluie", "#9cc9e3")]:
+    g = j[j["temps"] == nom]
+    ax.scatter(g["temperature"], g["entrees"], color=couleur, s=45, label=nom, edgecolor="white")
+ax.set_xlabel("Température du jour, en degrés")
+ax.set_ylabel("Entrées du jour")
+ax.set_ylim(0, None)
+ax.legend(frameon=False)
+ax.set_title("La chaleur remplit la piscine", loc="left", weight="bold")
+plt.show()
+\`\`\`
+
+\`\`\`figure
+ia4/chaleur_piscine
+Chaque point est une journée. À droite et en haut, les jours chauds et secs.
+\`\`\`
+
+M. Têtard « croit » que la pluie vide la piscine. C’est vrai en partie : il y a nettement moins de monde. Mais « personne », non. Et la chaleur compte davantage. Trois prudences à écrire :
+
+1. Les jours de pluie sont aussi plus **frais** : les deux effets se mélangent.
+2. Un seul été, 59 jours.
+3. Un lien aide à **prévoir**. Il ne dit pas tout sur les raisons.
+
+## Question 4. Combien de maîtres-nageurs ?
+
+La moyenne ne convient pas : la moitié des jours, ou presque, sont au-dessus. On prépare l’équipe pour **neuf jours sur dix** : le quantile 0,90.
+
+\`\`\`python
+def equipe(s):
+    return max(1, int(np.ceil(s.quantile(0.90) / 40)))
+
+plan = e.pivot_table(index=e["jour"].dt.dayofweek, columns="creneau",
+                     values="entrees", aggfunc=equipe)[CRENEAUX].astype(int)
+plan.index = JOURS
+print(plan)
+print("Créneaux de travail par semaine :", plan.to_numpy().sum(), "contre", 3 * 28, "aujourd'hui")
+\`\`\`
+
+\`\`\`resultat
+creneau   matin  midi  après-midi  soir
+lundi         1     2           4     2
+mardi         1     1           3     2
+mercredi      1     2           4     2
+jeudi         1     1           3     1
+vendredi      1     1           3     2
+samedi        1     2           4     2
+dimanche      1     2           5     2
+Créneaux de travail par semaine : 57 contre 84 aujourd'hui
+\`\`\`
+
+Il reste à **vérifier** ce plan sur l’été passé. Combien de fois aurait-il manqué quelqu’un ?
+
+\`\`\`python
+e["besoin"] = np.ceil(e["entrees"] / 40).clip(lower=1)
+e["prevu"] = [plan.loc[JOURS[d], c] for d, c in zip(e["jour"].dt.dayofweek, e["creneau"])]
+ouvert = e.dropna(subset=["entrees"])
+manque = ouvert["besoin"] > ouvert["prevu"]
+ancien = ouvert["besoin"] > 3
+print("Avec le plan :", manque.sum(), "créneaux en manque sur", len(ouvert))
+print("Avec trois partout :", ancien.sum())
+print(ouvert[manque].merge(temps, on="jour")["temperature"].describe()[["min", "mean"]].round(1))
+\`\`\`
+
+\`\`\`resultat
+Avec le plan : 9 créneaux en manque sur 233
+Avec trois partout : 15
+min     26.6
+mean    31.7
+Name: temperature, dtype: float64
+\`\`\`
+
+Le plan utilise bien moins de monde. Et il reste quelques créneaux en manque : ce sont des jours de forte chaleur. D’où une idée simple : une personne **d’astreinte** quand la météo annonce une journée très chaude.
+
+| Critère de la question 4 | Points |
+| Choisir un quantile élevé, et dire pourquoi | 2 |
+| Arrondir vers le haut, minimum un | 1 |
+| Un tableau par jour et par créneau | 1 |
+| Vérifier le plan sur les données | 1 |
+
+!attention La sécurité n’est pas une moyenne. Le nombre exact de surveillants d’une vraie piscine dépend aussi de la loi, du bassin, de la profondeur et du public. Votre calcul **éclaire** la décision. Il ne remplace ni le règlement, ni le responsable.
+
+## Question 5. La réponse
+
+« L’après-midi reçoit autant de monde que le reste de la journée, surtout le week-end et le mercredi. Trois maîtres-nageurs partout, c’est trop le matin et pas assez le dimanche après-midi. Je propose le tableau joint : un le matin, jusqu’à cinq le dimanche après-midi. Il demande environ un tiers de présences en moins. Appliqué à l’été passé, il aurait manqué quelqu’un dans 9 créneaux sur 233, contre 15 avec l’ancienne organisation. Les jours de forte chaleur, prévoyez une personne d’astreinte, car la fréquentation suit la température. Limites : un seul été, trois jours de panne, un compteur peu fiable. Ce plan doit être validé au regard des règles de sécurité. »
+
+? Pourquoi ne pas prévoir l’équipe pour le jour le plus chargé de l’été ?
++ Il faudrait payer du monde tout l’été pour un seul jour : une astreinte coûte moins
+~ Parce que le maximum est toujours une erreur
+~ Parce que la moyenne est plus juste
+> Pour la sécurité, on couvre presque tous les jours avec l’équipe normale, et l’on prévoit une solution pour les jours exceptionnels.
+
+?! Pour aller plus loin : donnez la fourchette à 95 % de la fréquentation moyenne du dimanche après-midi, avec 5 000 tirages et la graine 2026. Combien de dimanches avez-vous ?
+> On rejoue le tirage des dimanches.
+> \`\`\`python
+> d = e[(e["jour"].dt.dayofweek == 6) & (e["creneau"] == "après-midi")]["entrees"].dropna().to_numpy()
+> g = np.random.default_rng(2026)
+> m = g.choice(d, size=(5000, len(d))).mean(axis=1)
+> print(len(d), "dimanches, moyenne", round(d.mean()))
+> print("Fourchette :", np.quantile(m, [0.025, 0.975]).round(0).tolist())
+> \`\`\`
+> \`\`\`resultat
+> 9 dimanches, moyenne 127
+> Fourchette : [89.0, 161.0]
+> \`\`\`
+> Neuf dimanches seulement : la fourchette est large. C’est une raison de plus pour garder une marge.
+
+!scene M. Têtard affiche le tableau dans la salle des maîtres-nageurs. Applaudissements du matin, soulagement du dimanche. Zélie demande si l’étude de terrain doit continuer. Le rapport numéro deux est attendu pour lundi. Il sent déjà la crème solaire.
+
+!retenir On écarte ce qui n’est pas une mesure, on choisit un quantile plutôt qu’une moyenne quand il faut être prêt, et l’on teste son plan sur le passé. Une bonne réponse éclaire celui qui décide, sans décider à sa place.
+
+%base
+# python
+%prepare
+import random, math
+from datetime import date, timedelta
+random.seed(2026)
+def ecrire(nom, titre, lignes):
+    with open(nom, "w", encoding="utf-8") as f:
+        f.write(titre + "\\n")
+        for l in lignes: f.write(";".join("" if x is None else str(x) for x in l) + "\\n")
+noms = ["Cléopâtre","Victoria","Aliénor","Sissi","Catherine","Didon","Berthe","Ermesinde","Néfertiti","Élisabeth","Mathilde","Yolande","Clotilde","Blanche","Hatchepsout","Isabelle","Zénobie","Charlotte","Christine","Radegonde","Théodora","Guenièvre","Marie","Anne"]
+sites = ["Berdorf","Beaufort","Echternach","Consdorf"]
+ruches = []
+for i, n in enumerate(noms):
+    s = sites[i // 6]
+    ruches.append([f"R{i+1:02d}", n, s, date(2020 + (i * 5) % 6, 3 + (i * 7) % 4, 1 + (i * 11) % 27), "Warré" if i % 5 == 3 else "Dadant"])
+ecrire("ruches.csv", "ruche;nom;site;installee;modele", ruches)
+j0 = date(2026, 4, 1); jours = [j0 + timedelta(d) for d in range(183)]
+meteo = []; humeur = 0
+for k, j in enumerate(jours):
+    humeur = .7 * humeur + random.gauss(0, 1.6)
+    t = 13 + 11 * math.sin(math.pi * (k + 12) / 200) + humeur
+    p = round(max(0, random.gauss(-1.5 - .9 * humeur, 4.5)), 1)
+    meteo.append([j, round(t, 1), p])
+ecrire("meteo.csv", "jour;temperature;pluie", meteo)
+def saison(k):
+    return 1.35 * math.exp(-((k - 42) / 17) ** 2) + 1.7 * math.exp(-((k - 92) / 12) ** 2) + .55 * math.exp(-((k - 118) / 11) ** 2)
+bon = {"Berdorf": 1.0, "Beaufort": .82, "Echternach": .93, "Consdorf": 1.18}
+pesees = []; recoltes = []
+r1, r2 = 68, 131
+for i, (r, n, s, d, m) in enumerate(ruches):
+    force = random.uniform(.72, 1.22) * (.8 if m == "Warré" else 1)
+    if r == "R05": force *= .45
+    poids = random.uniform(31, 37)
+    for k, (j, t, p) in enumerate(meteo):
+        beau = max(0, min(1.25, (t - 9) / 11)) * (1 if p < 1 else .55 if p < 5 else .12)
+        poids += force * bon[s] * saison(k) * beau - .16 + random.gauss(0, .09)
+        if r == "R17" and k == 46: poids -= 2.7; force *= .55
+        if k in (r1, r2):
+            kg = round(max(0, (poids - 39.5) * random.uniform(.68, .8)), 1)
+            if kg >= 2: recoltes.append([r, j, kg, "printemps" if k == r1 else "tilleul" if s != "Consdorf" else "forêt"]); poids -= kg * 1.04
+        if k > 140: poids += .11
+        coeur = 34.8 + random.gauss(0, .18) - (1.4 if r == "R05" and k > 100 else 0)
+        hum = round(58 + p * 1.1 - humeur * 0 + random.gauss(0, 3))
+        pile = r == "R09" and 93 <= k <= 98
+        pesees.append([r, j, None if pile else round(poids, 1), None if pile else round(coeur, 1), None if pile or random.random() < .01 else hum])
+pesees.sort(key=lambda l: (l[1], l[0]))
+ecrire("pesees.csv", "ruche;jour;poids;coeur;humidite", pesees)
+recoltes.sort(key=lambda l: (l[1], l[0]))
+ecrire("recoltes.csv", "ruche;jour;kilos;miel", recoltes)
+produits = [["MP2","Miel de printemps 250 g","miel",6.5,2.6],["MP5","Miel de printemps 500 g","miel",11,4.4],["MT5","Miel de tilleul 500 g","miel",12.5,4.6],["MF5","Miel de forêt 500 g","miel",13.5,4.9],["HYD","Hydromel 75 cl","boisson",16,7.2],["BOU","Bougie en cire","maison",9,3.1],["SAV","Savon au miel","maison",6,2.1],["PAI","Pain d'épices","épicerie",7.5,3.4],["COF","Coffret découverte","cadeau",29,13.5],["VIS","Visite du rucher","visite",15,4]]
+ecrire("produits.csv", "code;produit;famille;prix;cout", produits)
+prenoms = ["Weydert","Lopes","Majerus","Kieffer","Santos","Hilbert","Nilles","Fautsch","Pires","Olinger","Brandt","Steffen","Goncalves","Wolter","Reuter","Bausch","Correia","Faber","Mangen","Schaack","Ries","Teixeira","Zimmer","Kayser","Pauly","Marx","Feltes","Moreira"]
+communes = ["Echternach","Berdorf","Beaufort","Consdorf","Mersch","Luxembourg","Diekirch","Trèves"]
+clients = [[f"C{i+1:02d}", n, communes[(i * 5 + i // 8) % 8], date(2022 + i % 5, 1 + (i * 5) % 12, 1 + (i * 13) % 28)] for i, n in enumerate(prenoms)]
+ecrire("clients.csv", "client;nom;commune;depuis", clients)
+cmd = []; poids_p = [9, 14, 12, 8, 5, 6, 7, 6, 4, 3]
+for j in [date(2026, 3, 1) + timedelta(d) for d in range(275)]:
+    n = 0
+    mois = {3: .7, 4: .9, 5: 1.1, 6: 1.3, 7: 1.5, 8: 1.4, 9: 1.2, 10: 1.1, 11: 1.9}[j.month]
+    for canal, chance in (("marché", 3.0 if j.weekday() == 5 else 0), ("boutique", 0 if j.weekday() in (0, 6) else .9), ("site", .55)):
+        x = chance * mois; q = int(x) + (random.random() < x - int(x))
+        for _ in range(q):
+            c = random.choices(produits, poids_p)[0][0]
+            while canal == "site" and c == "VIS" and j.month in (3, 11): c = random.choices(produits, poids_p)[0][0]
+            cl = random.choice(clients[:26])[0] if canal == "site" or (canal == "boutique" and random.random() < .5) else None
+            cmd.append([j, canal, cl, c, random.choices([1, 2, 3, 4, 6, 12], [40, 28, 12, 8, 8, 2 if canal != "marché" else 0])[0]])
+ecrire("commandes.csv", "numero;jour;canal;client;code;quantite", [[1001 + i] + l for i, l in enumerate(cmd)])
+visites = []
+for j, base in ((date(2026, 4, 20), 1.2), (date(2026, 6, 22), 3), (date(2026, 8, 24), 7)):
+    for r, n, s, d, m in ruches:
+        v = max(0, round(random.gauss(base, base * .35) * (2.6 if r == "R05" else 1.25 if s == "Beaufort" else 1)))
+        visites.append([r, j, v, "non" if random.random() < .12 else "oui"])
+ecrire("visites.csv", "ruche;jour;varroas;reine_vue", visites)
+%fin
+# La fiche de la veille | 5
+
+Demain, l’examen. Ou bien le premier jour dans un nouveau bureau. Côme a préparé un sac : un crayon, un pot de miel, et une feuille recto verso. « Tout tient là-dessus ? » demande Apolline. « Non, dit-il. Le reste est dans la tête. Ceci sert à le retrouver. »
+
+## Le langage
+
+| Je veux | J’écris |
+| Une phrase avec une valeur | \`f"{prix:.2f} €"\` |
+| Choisir | \`if … elif … else\` |
+| Répéter pour chacun | \`for x in liste:\` |
+| Une liste en une ligne | \`[x * 2 for x in liste if x > 0]\` |
+| Un dictionnaire | \`stock["miel"]\`, \`stock.get("cire", 0)\` |
+| Une fonction | \`def nom(a, b=1):\` puis \`return\` |
+| Attraper un accident | \`try … except ValueError\` |
+| Lire un texte | \`Path("f.txt").read_text(encoding="utf-8")\` |
+
+## pandas
+
+| Je veux | J’écris |
+| Lire | \`pd.read_csv("f.csv", sep=";", decimal=",")\` |
+| Regarder | \`shape\`, \`head()\`, \`info()\`, \`describe()\` |
+| Filtrer | \`t[(t["a"] > 5) & (t["b"] == "x")]\` |
+| Changer une case | \`t.loc[masque, "col"] = 1\` |
+| Faire des tas | \`t.groupby("a")["b"].sum()\` |
+| Croiser | \`t.pivot_table(index=…, columns=…, values=…)\` |
+| Relier | \`t.merge(u, on="cle", how="left", validate=…)\` |
+| Dates | \`pd.to_datetime(col, format="%d/%m/%Y")\` |
+| Vides | \`isna()\`, \`fillna()\`, \`dropna(subset=…)\` |
+| Écrire | \`t.to_csv("f.csv", sep=";", index=False)\` |
+
+## Les chiffres
+
+| Je me demande | Je regarde |
+| Le milieu | La médiane, puis la moyenne |
+| L’étalement | Les quantiles, l’écart type |
+| La forme | Un histogramme |
+| Un lien | Un nuage, puis la corrélation |
+| Est-ce le hasard ? | Je mélange les étiquettes |
+| De combien puis-je me tromper ? | Je rejoue le tirage |
+| Un total étrange | Je regarde les groupes |
+
+## Dix minutes d’échauffement
+
+Ces lignes contiennent presque tout le livre. Si vous comprenez chacune, dormez tranquille.
+
+\`\`\`python
+import pandas as pd
+
+ventes = (
+    pd.read_csv("commandes.csv", sep=";", parse_dates=["jour"])
+    .merge(pd.read_csv("produits.csv", sep=";"), on="code", validate="many_to_one")
+    .assign(montant=lambda t: t["quantite"] * t["prix"],
+            mois=lambda t: t["jour"].dt.month)
+)
+assert ventes["numero"].is_unique
+fiche = ventes.groupby("canal").agg(
+    commandes=("numero", "count"),
+    total=("montant", "sum"),
+    mediane=("montant", "median"),
+).sort_values("total", ascending=False)
+print(fiche)
+\`\`\`
+
+\`\`\`resultat
+          commandes   total  mediane
+canal
+boutique        210  5032.5     15.0
+site            182  4715.5     19.5
+marché          145  3982.5     19.5
+\`\`\`
+
+## Le jour venu
+
+%flux Le déroulé d’une épreuve : Tout lire > Regarder les données > Écrire les règles > Coder petit à petit > Contrôler > Répondre en français
+
+1. **Lisez tout** avant de taper. Les dernières questions éclairent souvent les premières.
+2. Commencez par ce que vous savez faire. Un point sûr vaut mieux qu’une demi-heure de lutte.
+3. Une erreur ? Lisez la **dernière** ligne du message, puis le numéro de ligne.
+4. Bloqué depuis dix minutes ? Écrivez en français ce que vous vouliez faire, et passez à la suite.
+5. Gardez du temps pour la phrase finale : résultat, preuve, limite, proposition.
+
+## Les cinq phrases à emporter
+
+- On ne touche jamais au fichier d’origine.
+- Je compte les lignes avant et après.
+- Une moyenne se donne avec son étalement.
+- Un lien n’est pas une cause.
+- Je signe ce que je comprends.
+
+? Il reste cinq minutes et un calcul ne marche pas. Que faites-vous ?
++ Vous écrivez la méthode prévue, en français, et relisez les réponses déjà données
+~ Vous recommencez tout depuis le début
+~ Vous inventez un résultat plausible
+> Une méthode claire vaut des points. Un nombre inventé en fait perdre, dans une copie comme dans une entreprise.
+
+?! Dernier exercice, sans aide : quel produit rapporte le plus de **marge** aux Ruchers, et quelle part de la marge totale représente-t-il ?
+> Prix moins coût, multiplié par la quantité, additionné par produit.
+> \`\`\`python
+> ventes["marge"] = ventes["quantite"] * (ventes["prix"] - ventes["cout"])
+> m = ventes.groupby("produit")["marge"].sum().sort_values(ascending=False)
+> print(m.head(3).round(1))
+> print(f"{m.index[0]} : {m.iloc[0] / m.sum():.0%} de la marge")
+> \`\`\`
+> \`\`\`resultat
+> produit
+> Miel de tilleul 500 g      1943.4
+> Miel de printemps 500 g    1293.6
+> Miel de forêt 500 g        1290.0
+> Name: marge, dtype: float64
+> Miel de tilleul 500 g : 23% de la marge
+> \`\`\`
+
+!scene Côme range la feuille dans le sac. Dehors, les ruches bourdonnent doucement, chacune sur sa balance. Aliénor, Guenièvre, Zénobie, et même Catherine, qui va mieux. Mme Bourdon éteint la lampe. « Bonne nuit, monsieur l’analyste. » C’est la première fois qu’elle l’appelle ainsi.
+
+!retenir Vous savez lire un fichier, le nettoyer, l’interroger, le dessiner et en parler. La suite du parcours apprend aux machines à prévoir. Elles auront besoin de vous : de vos questions, de vos contrôles et de votre honnêteté.`,"ia-strategie-et-modeles-economiques":`# L’escalier d’Ottilie | 1
 
 Au siège des Ascenseurs Pirouette, à Ettelbruck, il y a un très bel ascenseur. La directrice ne le prend jamais. Ottilie Marnach monte les quatre étages à pied, un carnet à la main. « Dans la cabine, on attend. Dans l’escalier, on pense. » Ce lundi, elle arrive en haut avec une phrase : « Il nous faut de l’IA. » Clotilde Weyrich, chargée d’innovation depuis neuf jours, note la phrase. Puis elle ajoute un point d’interrogation.
 
