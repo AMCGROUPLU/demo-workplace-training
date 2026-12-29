@@ -105200,7 +105200,7568 @@ Vous savez ranger, demander, croiser, vérifier et protéger. Il reste à pratiq
 ~ Un tiers vaut zéro
 > Écrivez \`1.0 / 3\` pour garder les décimales.
 
-!retenir Trois tables, cinquante lignes, dix questions. Le reste du parcours met Python au travail sur les mêmes idées.`,"juridictions-du-travail-et-controles-de-l-itm":`# Choisir la bonne aide | 1
+!retenir Trois tables, cinquante lignes, dix questions. Le reste du parcours met Python au travail sur les mêmes idées.`,"ia-strategie-et-modeles-economiques":`# L’escalier d’Ottilie | 1
+
+Au siège des Ascenseurs Pirouette, à Ettelbruck, il y a un très bel ascenseur. La directrice ne le prend jamais. Ottilie Marnach monte les quatre étages à pied, un carnet à la main. « Dans la cabine, on attend. Dans l’escalier, on pense. » Ce lundi, elle arrive en haut avec une phrase : « Il nous faut de l’IA. » Clotilde Weyrich, chargée d’innovation depuis neuf jours, note la phrase. Puis elle ajoute un point d’interrogation.
+
+Ce livre raconte l’année qui suit. Il ne vous apprendra pas à construire une intelligence artificielle. Il vous apprendra quelque chose de plus rare : savoir **s’il en faut une, laquelle, et qui la paiera**.
+
+## La maison Pirouette
+
+Pirouette entretient des ascenseurs. Elle ne les fabrique pas. Quand une cabine s’arrête entre deux étages, c’est elle qu’on appelle.
+
+| Carte de visite | Chiffre |
+| Ascenseurs entretenus | 1 800 |
+| Salariés | 54, dont 31 techniciens |
+| Ventes de l’année | 7 000 000 € |
+| Pannes par ascenseur et par an | 4,2 |
+| Coût moyen d’un déplacement | 130 € |
+| Pannes où il faut revenir une deuxième fois | 22 sur 100 |
+
+%barres D’où vient l’argent : Contrats d’entretien 51 % > Modernisation 31 % > Réparations hors contrat 18 %
+
+La moitié des ventes vient des contrats d’entretien, payés chaque mois. C’est calme, régulier, presque ennuyeux. Tous les directeurs financiers rêvent d’un tel ennui.
+
+Gardez deux nombres en tête. 1 800 ascenseurs qui tombent en panne 4,2 fois par an, cela fait **7 560 pannes**. Et 22 % de deuxièmes visites, cela fait **1 663 trajets** où l’on revient, la bonne pièce enfin sous le bras.
+
+## Les personnes
+
+- **Ottilie Marnach**, directrice. Elle décide vite, sauf quand l’escalier est court.
+- **Clotilde Weyrich**, chargée d’innovation. Elle pose des questions simples, ce qui met tout le monde mal à l’aise.
+- **Gustave Haas**, directeur financier. Il calcule au dos des enveloppes et lit les horaires de trains pour se détendre.
+- **Faustin Berg**, technicien depuis trente et un ans. Il reconnaît une panne à l’oreille, parfois avant d’entrer dans l’immeuble.
+- **Achille**, apprenti. Il a dix-huit ans et une idée par quart d’heure.
+- **Prosper**, commercial. Il a déjà vendu l’idée d’Achille.
+- **Mme Lisette**, 82 ans, habite au cinquième étage de la Résidence des Glycines. Elle tricote.
+- **Nestor**, l’ascenseur de la même résidence. Il s’arrête au troisième, même quand personne ne le demande.
+
+En face, il y a **Grand Étage**, une multinationale, et **Tictac**, une jeune entreprise qui vend un petit capteur.
+
+? Pourquoi la chargée d’innovation ajoute-t-elle un point d’interrogation après « Il nous faut de l’IA » ?
++ Parce que la phrase donne une solution sans dire le problème
+~ Parce qu’elle n’aime pas la technique
+~ Parce que la directrice s’est trompée de mot
+> « Il nous faut de l’IA » ressemble à « il nous faut une perceuse ». Personne ne veut une perceuse. On veut un trou, et même, le plus souvent, un cadre accroché au mur.
+
+## Le chemin du livre
+
+%flux Cinq étapes : Voir venir > Comprendre les gens > Choisir sa voie > Gagner sa vie > Convaincre
+
+1. **Voir venir.** Organiser une veille, vérifier un chiffre, lire un brevet, distinguer la mode de la tendance.
+2. **Comprendre les gens.** Savoir qui paie, qui utilise, qui décide, et mesurer un marché.
+3. **Choisir sa voie.** Faire un diagnostic, trier les projets, construire ou acheter.
+4. **Gagner sa vie.** Bâtir un modèle économique, fixer un prix, calculer une rentabilité.
+5. **Convaincre.** Défendre un projet, puis s’entraîner avec des cas complets et corrigés.
+
+Vous aurez besoin d’une calculatrice, jamais de programmation. Chaque calcul est refait pas à pas. Les feuilles grises sont de vrais tableurs : changez un nombre, tout le reste suit.
+
+!scene [Quatrième étage] « Donc, on achète quoi ? » demande Prosper. « Rien, dit Clotilde. On commence par écouter. » Gustave Haas lève la tête de son horaire de trains. Une chargée d’innovation qui commence par ne rien acheter : il décide de l’aimer bien.
+
+?! Prenez votre entreprise, ou une entreprise que vous connaissez. Écrivez sa carte de visite en six lignes : ce qu’elle vend, à combien de clients, avec combien de personnes, pour combien de ventes, et deux petits chiffres qui racontent son quotidien.
+> **Exemple, un salon de coiffure.** Coupes et couleurs. 1 100 clients réguliers. Quatre personnes. 310 000 euros de ventes. Et deux petits chiffres : 9 % de rendez-vous oubliés, et 14 minutes d’attente en moyenne le samedi.
+> Les deux derniers sont les plus précieux. Un projet utile commence presque toujours par un petit chiffre qui agace.
+
+!retenir On ne part pas de l’outil, on part de ce qui coince. Chez Pirouette, 1 663 trajets de trop par an. Cherchez le vôtre avant de tourner la page.
+
+# Choisir, c’est renoncer | 1
+
+Le comité de direction se réunit. Chacun a apporté ses idées. Il y en a dix-neuf, dont une cabine qui raconte des blagues et un robot pour graisser les poulies. « Nous les ferons toutes », annonce Ottilie. Gustave compte les personnes disponibles : deux, dont une à mi-temps. Il écrit sur son enveloppe : 19 divisé par 1,5. Le résultat a une virgule et beaucoup de tristesse.
+
+## Trois mots que tout le monde mélange
+
+| Mot | La question | Chez Pirouette |
+| Mission | Pourquoi existons-nous ? | Que personne ne reste bloqué |
+| Vision | Où voulons-nous être dans dix ans ? | Un ascenseur qui prévient avant de s’arrêter |
+| Stratégie | Que choisissons-nous pour y aller ? | Les lieux où une panne fait mal, d’abord |
+| Objectif | Combien, et pour quand ? | 14 % de deuxièmes visites en décembre |
+
+Une **stratégie** est un choix qui tient dans la durée. Elle répond à trois questions.
+
+1. **Pour qui ?** Pas « tout le monde ».
+2. **Avec quel avantage ?** Ce que l’on fait mieux, et qui compte pour ces clients.
+3. **À quoi renonçons-nous ?** La question que l’on oublie toujours.
+
+## Le test du contraire
+
+Voici un moyen rapide de reconnaître une fausse stratégie. Dites le contraire. Si le contraire est absurde, la phrase ne choisissait rien.
+
+| Phrase | Le contraire | Verdict |
+| « Nous voulons satisfaire nos clients » | « Nous voulons les décevoir » | Absurde, donc phrase vide |
+| « Nous misons sur la qualité » | « Nous misons sur le médiocre » | Phrase vide |
+| « Nous servons les maisons de soins avant les bureaux » | « Les bureaux avant les maisons de soins » | Possible, donc vrai choix |
+| « Nous refusons les ascenseurs de chantier » | « Nous les acceptons » | Vrai choix |
+
+Une vraie stratégie peut donc être **fausse**. C’est même à cela qu’on la reconnaît. Elle prend un risque.
+
+? « Notre stratégie : devenir une entreprise innovante, humaine et durable. » Que donne le test du contraire ?
++ La phrase est vide : personne ne veut devenir vieillot, inhumain et jetable
+~ La phrase est excellente : elle contient trois qualités
+~ La phrase est fausse : une entreprise ne peut pas être humaine
+> Trois adjectifs ne font pas un choix. Demandez : « Humaine avec qui, et au prix de quel renoncement ? »
+
+## Trois étages
+
+%pyramide De la direction au terrain : Stratégie, pour qui et avec quel avantage > Modèle économique, comment on est payé > Projets, ce que l’on fait cette année
+
+L’intelligence artificielle se trouve à l’étage des projets. Elle est un **moyen**. Elle peut aussi rendre possible un nouveau modèle économique, et vous le verrez au module 4. Mais elle ne dit jamais pour qui vous travaillez.
+
+!exemple En 1962, le fabricant de moteurs Rolls-Royce a proposé de faire payer ses clients à l’**heure de vol**, à un coût fixe, au lieu de vendre des pièces et des réparations. Le métal n’avait pas changé. La façon d’être payé, oui. Désormais, le client et le fabricant voulaient la même chose : un moteur qui tourne.
+
+## Dix-neuf idées, deux projets
+
+Clotilde colle les dix-neuf idées au mur. Elle pose à chacune trois questions : est-ce pour nos clients choisis ? cela renforce-t-il notre avantage ? avons-nous les bras ?
+
+- Quatorze idées tombent à la première question.
+- Trois tombent à la deuxième.
+- Il en reste **deux** : apporter la bonne pièce au premier passage, et prévoir les pannes dans les lieux sensibles.
+
+Les dix-sept autres ne vont pas à la poubelle. Elles vont dans une **liste d’attente**, chacune avec une phrase : « Non, parce que… » et une date de relecture. Un « non, parce que » se comprend. Un « on verra » se rumine.
+
+!scene [Après la réunion] « Vous avez tué mon robot graisseur », murmure Prosper. « Non, dit Clotilde. Il dort jusqu’en septembre. » Prosper regarde la carte. Il est écrit : non, parce que Faustin graisse mieux. C’est vrai. C’est même le problème de presque tous les robots.
+
+?! Le café du coin veut une stratégie. Le patron propose : « Bien accueillir tout le monde, avec de bons produits, au bon prix. » Faites le test du contraire, puis écrivez une vraie stratégie en trois lignes, avec un renoncement.
+> **Test.** Le contraire serait « mal accueillir, avec de mauvais produits, trop cher ». Personne ne choisirait cela. La phrase est vide.
+> **Une vraie stratégie possible.** Pour qui : les gens qui travaillent dans le quartier, de 7 à 15 heures. Avantage : un repas chaud servi en six minutes. Renoncement : fermé le soir et le week-end, pas de cocktails.
+> Le renoncement paie l’avantage : sans soirées, l’équipe du matin est complète, et les six minutes tiennent.
+
+= Stratégie : Choix durable d’un public, d’un avantage et de renoncements.
+= Mission : Raison d’être d’une organisation, qui change rarement.
+= Vision : Image de l’endroit où l’on veut être dans plusieurs années.
+
+!retenir Pour qui, avec quel avantage, à quoi renonçons-nous. Si le contraire de votre phrase est absurde, vous n’avez encore rien choisi.
+
+# Regarder pour décider | 1
+
+Ottilie reçoit quarante lettres d’information par semaine. Elle les range dans un dossier appelé « À lire ». Ce matin, il contient 6 214 messages. « Je fais de la veille », explique-t-elle. Clotilde ouvre le plus ancien. Il annonce pour l’an prochain un produit qui a disparu depuis.
+
+Ranger n’est pas veiller. La **veille stratégique** est l’habitude organisée de regarder ce qui change, **pour décider à temps**. Tout est dans la fin de la phrase.
+
+## Six étapes
+
+%flux Le tour de la veille : Question > Sources > Tri > Vérification > Note > Décision
+
+| Étape | On fait | Erreur classique |
+| Question | On écrit ce que l’on veut savoir | « Tout sur l’IA » |
+| Sources | On choisit cinq à dix endroits | S’abonner à tout |
+| Tri | On garde ce qui répond à la question | Tout garder, au cas où |
+| Vérification | On retrouve l’origine | Croire le premier article |
+| Note | Une page, avec un avis | Transférer vingt liens |
+| Décision | Agir, attendre ou oublier | Dire « intéressant » |
+
+La dernière erreur est la plus répandue. Le mot « intéressant » est l’endroit où les informations vont mourir.
+
+## Quatre fenêtres
+
+On regarde dehors par quatre fenêtres. La plupart des entreprises n’en ouvrent qu’une.
+
+%matrice Quatre fenêtres sur le monde : Technique = ce qui devient possible > Concurrence = ce que font les autres > Clients = ce qu’ils demandent et ce qu’ils taisent > Droit et argent = ce qui devient obligatoire ou aidé
+
+Chez Pirouette, chaque fenêtre a un gardien. Achille regarde la technique, Prosper la concurrence, Faustin les clients, Gustave le droit et les aides. Chacun a **trente minutes par mois**. Pas une de plus : Achille en demanderait trois cents.
+
+? Une entreprise connaît tous les nouveaux modèles d’IA, mais découvre une loi le jour où elle s’applique. Que lui conseiller ?
++ Ouvrir la fenêtre du droit et nommer quelqu’un pour la regarder
+~ S’abonner à dix lettres techniques de plus
+~ Arrêter toute veille
+> Une fenêtre sans gardien reste fermée. Et une loi ne sonne pas à la porte : elle entre.
+
+## Combien coûte une veille ?
+
+Quatre personnes, trente minutes par mois, une réunion d’une heure tous les deux mois. Gustave calcule.
+
+\`\`\`feuille
+titre Le prix de la veille de Pirouette, par an
+| Poste | Heures | Coût de l’heure | Total |
+| Lecture, 4 × 0,5 h × 12 | 24 | 56,20 € | =B2*C2 {€} |
+| Réunions, 4 × 1 h × 6 | 24 | 56,20 € | =B3*C3 {€} |
+| Notes, 1 h × 12 | 12 | 56,20 € | =B4*C4 {€} |
+| Total | =SOMME(B2:B4) | 56,20 € | =SOMME(D2:D4) {€} |
+\`\`\`
+
+Environ 3 400 euros par an. C’est moins que le stand du dernier salon, où Prosper a surtout distribué des stylos. Le coût d’une heure vient d’une statistique officielle : au Luxembourg, une heure de travail coûtait en moyenne 56,20 euros à l’employeur en 2025. C’est le chiffre le plus élevé de l’Union européenne, dont la moyenne était de 34,70.
+
+## Un rendez-vous, pas une envie
+
+Une veille « quand on a le temps » n’existe pas. Elle se met à l’agenda : premier lundi du mois, neuf heures, trente minutes, café compris. À la fin, chacun écrit **une seule ligne** : « Ce mois-ci, je propose que… » ou « Rien ce mois-ci ».
+
+« Rien ce mois-ci » est une excellente réponse. Elle prouve que l’on trie.
+
+!scene [Premier lundi] Achille arrive avec dix-huit nouveautés. « Une seule », rappelle Clotilde. Il souffre. Il hésite. Il garde un capteur qui coûte deux fois moins cher qu’il y a trois ans. « Et les dix-sept autres ? » « Si elles sont importantes, dit Faustin, elles reviendront. Comme les pannes. »
+
+?! Dessinez la veille de votre organisation sur une demi-page : une question, trois sources, un gardien par fenêtre, un rendez-vous. Calculez son coût annuel.
+> **Modèle, une pharmacie de six personnes.** Question : « Quels services pourrons-nous proposer sans ordonnance l’an prochain ? » Sources : le journal officiel, le syndicat des pharmaciens, un fabricant sérieux.
+> Gardiens : la titulaire pour le droit, un préparateur pour les clients, une autre pour la concurrence. Rendez-vous : le deuxième mardi, vingt minutes avant l’ouverture.
+> Coût : 3 personnes × 20 minutes × 11 mois = 11 heures. À 56,20 euros, cela fait environ 618 euros.
+
+= Veille stratégique : Habitude organisée de regarder ce qui change, au service d’une décision.
+= Gardien de veille : Personne chargée de surveiller un domaine et d’en parler à date fixe.
+
+!retenir Une question, quelques sources, un gardien, un rendez-vous, une décision. Le reste est du rangement.
+
+# Poser la bonne question | 1
+
+« Alors, quoi de neuf dans l’intelligence artificielle ? » demande Ottilie. Achille inspire profondément. Quarante minutes plus tard, il expire. Il a parlé de tout. Personne n’a rien retenu, sauf Mme Lisette, venue déposer une écharpe, qui a trouvé cela « très vivant ».
+
+Une mauvaise question produit une mauvaise veille, même avec les meilleures sources du monde.
+
+## Une question qui mérite une réponse
+
+Une bonne question de veille a quatre qualités. Elle est **précise**, **datée**, **reliée à une décision**, et l’on peut lui **répondre**.
+
+| Question floue | Question utile |
+| Quoi de neuf dans l’IA ? | Quel outil peut reconnaître une pièce sur une photo, dès cette année ? |
+| Que fait la concurrence ? | Grand Étage baisse-t-il ses prix quand il pose un capteur ? |
+| Et la loi ? | À partir de quelle date un client peut-il exiger les données de son ascenseur ? |
+| Y a-t-il de l’argent ? | Quelle aide couvre un projet de 20 000 euros, et quand la demander ? |
+
+Remarquez que chaque question utile contient un détail qui la rend un peu moins belle, et beaucoup plus commode.
+
+## Le test de la réponse imaginaire
+
+Avant de chercher, imaginez deux réponses opposées. Puis demandez : « Ferions-nous quelque chose de différent ? »
+
+Question : « Combien d’articles parlent d’ascenseurs intelligents ? » Réponse A : 200. Réponse B : 20 000. Dans les deux cas, Pirouette ne change rien. On abandonne la question.
+
+Question : « Un capteur coûte-t-il moins de 200 euros posé ? » Si oui, on fait un essai. Si non, on attend. Voilà une question qui travaille.
+
+%flux Trier ses questions : Écrire la question > Imaginer deux réponses > Comparer les décisions > Garder ou jeter
+
+? Laquelle passe le test de la réponse imaginaire ?
++ « Nos clients accepteraient-ils un micro dans la cabine ? »
+~ « Combien de sociétés d’IA existe-t-il dans le monde ? »
+~ « L’IA est-elle plus intelligente qu’un chat ? »
+> Si oui, on peut écouter les bruits. Si non, il faudra un autre capteur. La troisième question est passionnante, mais Pirouette ne vend pas de chats.
+
+## Trois familles de questions
+
+- **Les questions qui protègent** : « Qu’est-ce qui pourrait nous faire perdre cent clients d’ici deux ans ? »
+- **Les questions qui ouvrent** : « Que pourrions-nous vendre à nos clients actuels, que nous ne vendons pas ? »
+- **Les questions qui obligent** : « Quelle règle nous concernera l’an prochain ? »
+
+Une bonne liste contient au moins une question de chaque famille. Si vous n’avez que des questions qui ouvrent, vous rêvez. Si vous n’avez que des questions qui protègent, vous dormez mal.
+
+| Les cinq questions de Pirouette | Famille | Relue le |
+| Les prix de Grand Étage avec capteur | Protège | 1er mars |
+| Un outil qui reconnaît une pièce en photo | Ouvre | 1er mars |
+| L’accès des clients à leurs données | Oblige | 1er avril |
+| Une aide pour un projet de 20 000 euros | Ouvre | 1er février |
+| Le départ à la retraite des techniciens du pays | Protège | 1er juin |
+
+Cinq questions, pas davantage. Chacune a une date. À cette date, on y répond, on la garde ou on la remplace.
+
+## Des mots pour la machine
+
+Une question ne se tape pas telle quelle dans un moteur de recherche. On en tire des **mots-clés**, en français et en anglais, car la technique se publie surtout en anglais.
+
+| Idée | Français | Anglais |
+| Prévoir une panne | maintenance prévisionnelle | “predictive maintenance” |
+| Ascenseur | ascenseur, monte-charge | “lift”, “elevator” |
+| Pièce reconnue en photo | reconnaissance d’image | “visual part recognition” |
+| Contrat au résultat | garantie de disponibilité | “outcome-based contract” |
+
+Attention au mot « lift ». Les Britanniques parlent d’ascenseurs, les médecins parlent de rides, et les publicitaires parlent de ventes. Clotilde a passé une matinée entière chez les médecins.
+
+!scene [Dans l’escalier] Ottilie s’arrête au deuxième. « Ma question, c’est : allons-nous disparaître ? » Clotilde réfléchit une marche entière. « Elle est importante. Mais je ne peux pas la taper. Disons plutôt : combien de clients nous ont quittés pour un ascenseur connecté, cette année ? » Il y en a sept. Ottilie repart, un peu plus légère.
+
+?! Transformez ces trois questions floues en questions de veille utiles. a) « L’IA va-t-elle changer la comptabilité ? » b) « Que veulent les jeunes ? » c) « Faut-il avoir peur des robots ? »
+> **a)** « Quelles tâches de saisie nos trois logiciels font-ils déjà sans aide, et lesquelles nos clients voudront-ils moins payer dès l’an prochain ? »
+> **b)** « Nos clients de moins de 30 ans prennent-ils rendez-vous autrement que par téléphone ? »
+> **c)** « Un entrepôt de notre taille a-t-il réduit ses accidents avec des chariots automatiques, et pour quel coût ? »
+> Dans les trois cas, on a ajouté un lieu, une date ou une taille. La question a perdu son panache et gagné une réponse.
+
+= Question de veille : Question précise et datée, dont la réponse peut changer une décision.
+
+!retenir Précise, datée, reliée à une décision. Imaginez deux réponses contraires : si vous feriez la même chose, changez de question.
+
+# Cinq bonnes sources | 1
+
+Prosper a une source sûre : son beau-frère. Son beau-frère a une source sûre : un ami. L’ami a lu un titre. À la fin de la chaîne, Pirouette apprend que « les ascenseurs auront bientôt disparu ». Faustin demande par quoi on les remplacera au quinzième étage. Le beau-frère n’a pas précisé.
+
+## De la source au robinet
+
+Une information voyage. À chaque étape, elle perd un détail et gagne un adjectif.
+
+%flux La vie d’un chiffre : Étude > Communiqué > Article > Reprise > Conversation
+
+On distingue deux familles.
+
+- La **source primaire** a produit l’information : une statistique officielle, un texte de loi, les comptes d’une société, un brevet, un client qui raconte sa panne.
+- La **source secondaire** en parle : un journal, un blog, un consultant, un résumé d’IA.
+
+La seconde est utile pour **découvrir**. La première est obligatoire pour **citer**. On lit le journal, puis on remonte à la source, comme un saumon, en moins mouillé.
+
+## Où regarder ?
+
+| Fenêtre | Sources primaires | Pour repérer vite |
+| Technique | Brevets, articles de recherche, notices | Presse spécialisée, salons |
+| Concurrence | Comptes publiés, catalogues, sites officiels | Presse économique |
+| Clients | Entretiens, appels, réclamations | Réseaux sociaux, avis |
+| Droit | Journal officiel, sites publics | Lettres de cabinets d’avocats |
+| Argent | Pages officielles des aides | Chambres professionnelles |
+
+Une règle simple : **au moins une source primaire par fenêtre**. Avec cinq fenêtres, cela fait cinq bonnes sources. Tout le reste est du dessert.
+
+!luxembourg Pour une entreprise du pays : Legilux publie les lois, Guichet.lu explique les démarches et les aides, le STATEC donne les statistiques, et le registre de commerce et des sociétés permet de consulter les comptes déposés. Luxinnovation suit la recherche et l’innovation.
+
+## Les sources que l’on oublie
+
+Les meilleures informations sur Pirouette ne sont pas sur Internet.
+
+1. **La camionnette.** Un technicien entre dans dix immeubles par semaine. Il voit les capteurs des concurrents, il entend les gardiens.
+2. **Le téléphone.** La personne qui répond aux pannes connaît les colères du mois.
+3. **Les fournisseurs.** Le vendeur de poulies sait qui en achète moins.
+4. **Les offres d’emploi.** Une société qui recrute trois ingénieurs en données prépare quelque chose, et l’écrit elle-même.
+5. **Les clients perdus.** Ils n’ont plus de raison d’être polis.
+
+Prosper n’avait jamais rappelé un client perdu. Il l’a fait, avec courage et un sablé. Sur sept clients partis, quatre ont cité la même chose : « On ne savait jamais quand vous alliez venir. » Aucun n’a parlé d’intelligence artificielle.
+
+? Un article dit : « Selon une étude, 70 % des immeubles auront un ascenseur connecté en 2030. » Que faire avant de citer ce chiffre ?
++ Chercher l’étude elle-même, et lire comment le chiffre a été obtenu
+~ Citer l’article, c’est suffisant
+~ Demander à un assistant d’IA si c’est vrai
+> L’article est une source secondaire. L’assistant aussi, avec moins de scrupules. Seule l’étude dit qui a compté quoi.
+
+## Un petit nombre, bien rangé
+
+Pour chaque source, Clotilde tient une ligne : nom, fenêtre, fréquence, dernière chose utile. Deux fois par an, elle regarde la dernière colonne. Une source qui n’a rien appris en six mois est remerciée.
+
+| Source | Fenêtre | On la lit | Dernière chose utile |
+| Comptes annuels de Grand Étage | Concurrence | 1 fois par an | 40 % d’appareils connectés |
+| Réunion des techniciens | Clients | 1 fois par mois | Deux clients parlent de Tictac |
+| Pages officielles des aides | Argent | 1 fois par mois | 70 % jusqu’à 25 000 € |
+| Base des brevets | Technique | 2 fois par an | Un micro qui écoute les roulements |
+| Beau-frère de Prosper | Toutes | Le dimanche | Aucune |
+
+!scene [À table] « On supprime mon beau-frère ? » s’inquiète Prosper. « Comme source, oui, dit Clotilde. Comme beau-frère, c’est vous qui voyez. »
+
+?! Pour une question de votre choix, trouvez deux sources primaires et une source secondaire. Pour chacune, écrivez ce qu’elle sait vraiment, et ce qu’elle ne peut pas savoir.
+> **Question : « Nos clients veulent-ils être livrés le soir ? » (un fleuriste).**
+> **Primaire 1, nos commandes** : elles montrent l’heure demandée. Elles ne disent rien de ceux qui n’ont pas commandé, faute de créneau.
+> **Primaire 2, huit appels de clients** : ils racontent leur dernière commande. Huit personnes ne représentent pas tout le monde.
+> **Secondaire, un article sur les livraisons du soir** : il dit que la pratique existe ailleurs. Il ne dit pas si elle est rentable chez un fleuriste.
+
+= Source primaire : Source qui a produit elle-même l’information.
+= Source secondaire : Source qui parle d’une information produite par d’autres.
+
+!retenir On découvre dans les secondaires, on cite les primaires. Et l’on interroge la camionnette avant Internet.
+
+# Donner une note à une source | 1
+
+Deux feuilles sur le bureau de Gustave. Première feuille : « 37 % des entreprises voient l’IA améliorer leur résultat. » Deuxième feuille : « 89 % des dirigeants ne constatent aucun effet sur la productivité. » Gustave aime les trains parce qu’ils arrivent à une seule heure. « Laquelle ment ? » Clotilde prend une loupe. Les deux disent vrai.
+
+## Lire la petite ligne
+
+| Étude de 2026 | Qui a répondu | La question | Le résultat |
+| McKinsey | 1 719 personnes, 97 pays | L’IA a-t-elle amélioré le résultat d’exploitation ? | 37 % oui |
+| NBER | Près de 6 000 dirigeants, 4 pays | L’IA a-t-elle changé la productivité du travail en trois ans ? | 89 % non |
+
+Ce ne sont ni les mêmes personnes, ni la même question, ni la même mesure. Et un détail les réconcilie : chez McKinsey, **6 %** seulement des répondants attribuent à l’IA une part importante de leur résultat. La même histoire, racontée de deux fenêtres : beaucoup d’essais, peu de gros gains.
+
+La première étude vient d’un cabinet qui vend du conseil sur l’IA. La seconde, de chercheurs qui n’ont rien à vendre. Cela ne rend pas la première fausse. Cela invite à lire sa méthode deux fois.
+
+## La grille à cinq notes
+
+Pour chaque source, notez de 0 à 2.
+
+| Critère | 0 | 1 | 2 |
+| Origine | Inconnue | Citée | On peut l’ouvrir |
+| Intérêt de l’auteur | Il vend la réponse | Il vend autre chose | Aucun intérêt visible |
+| Méthode | Rien | Quelques mots | Nombre, date, question exacte |
+| Date | Plus de trois ans | Un à trois ans | Moins d’un an |
+| Confirmation | Seule | Une autre, proche | Une autre, d’une famille différente |
+
+Le total va de 0 à 10. Chez Pirouette, on cite à partir de **7**. Entre 4 et 6, on écrit « à vérifier ». En dessous, on offre à Prosper pour son beau-frère.
+
+\`\`\`feuille
+titre La note de trois sources
+| Source | Origine | Intérêt | Méthode | Date | Confirmation | Total |
+| Étude NBER | 2 | 2 | 2 | 2 | 1 | =SOMME(B2:F2) |
+| Blog d’un vendeur de capteurs | 0 | 0 | 0 | 2 | 0 | =SOMME(B3:F3) |
+| Comptes de Grand Étage | 2 | 1 | 2 | 2 | 1 | =SOMME(B4:F4) |
+\`\`\`
+
+## Les quatre pièges du chiffre
+
+1. **Le pourcentage sans total.** « 50 % de clients en plus » : de 2 à 3, ou de 2 000 à 3 000 ?
+2. **La moyenne qui cache.** 4,2 pannes par ascenseur : beaucoup en ont une, Nestor en a dix-neuf.
+3. **Le « jusqu’à ».** « Jusqu’à 40 % de temps gagné » veut dire : une personne, une fois, un bon jour.
+4. **Le projet pris pour un résultat.** « 60 % des entreprises prévoient de… » décrit une intention. J’ai moi-même l’intention de courir demain, dit Faustin depuis 1996.
+
+!exemple En 2025, un rapport a fait le tour du monde : 95 % des essais d’IA générative ne rapporteraient rien. Des spécialistes ont critiqué sa méthode, car on ne savait pas bien comment ce chiffre avait été établi. Le même rapport contenait une observation plus modeste et plus utile : les outils achetés ou bâtis avec un partenaire arrivaient en service environ deux fois plus souvent que ceux construits seul. Le gros titre a voyagé. L’idée utile est restée à la maison.
+
+? « Notre solution réduit les pannes jusqu’à 70 %. » Quelle est la meilleure question ?
++ « Combien en moyenne, chez combien de clients, par rapport à quoi ? »
+~ « Pourquoi pas 80 % ? »
+~ « 70 % de quoi, la solution est-elle rouge ? »
+> « Jusqu’à » donne le meilleur cas. La moyenne et le groupe de comparaison donnent la vérité.
+
+## Croiser sans se tromper
+
+Trois journaux qui recopient le même communiqué font **une** source, pas trois. Pour croiser vraiment, changez de famille : une statistique publique, un client, un document de concurrent.
+
+Exemple. « Les grandes entreprises adoptent l’IA plus vite. » Eurostat, pour le Luxembourg, en 2026 : 46,2 % des entreprises de 10 à 49 salariés, 62,2 % de celles de 50 à 249, 74,1 % des plus grandes. Une enquête de Luxinnovation et de la FEDIL, la même année, décrit les mêmes freins : manque de compétences, coûts, données. Deux familles, une seule direction. Là, on peut écrire.
+
+%barres Luxembourg 2026, entreprises qui utilisent l’IA : De 10 à 49 salariés 46 % > De 50 à 249 salariés 62 % > 250 salariés et plus 74 %
+
+!scene [Le lendemain] Gustave a acheté une loupe. Il lit la petite ligne de la publicité du boulanger. « Croissants, prix choc. » Choc par rapport à quoi ? Le boulanger ne sait pas. Gustave achète quand même un croissant. La méthode a ses limites.
+
+?! Notez cette source avec la grille : « D’après une enquête menée en 2022 auprès de nos clients, 92 % sont satisfaits de notre logiciel (source : site du vendeur). »
+> **Origine : 1.** L’enquête est citée, mais on ne peut pas l’ouvrir.
+> **Intérêt : 0.** Le vendeur interroge ses propres clients et vend la réponse.
+> **Méthode : 0.** On ignore combien ont répondu, et la question posée. Les clients partis ne figurent pas dans l’enquête.
+> **Date : 0.** Plus de trois ans.
+> **Confirmation : 0.**
+> **Total : 1 sur 10.** On ne cite pas. On demande plutôt trois numéros de téléphone de clients.
+
+= Méthode d’une étude : Façon dont on a choisi les personnes, posé la question et compté les réponses.
+
+!retenir Origine, intérêt, méthode, date, confirmation. Sept sur dix pour citer. Et deux chiffres contraires peuvent être vrais tous les deux.
+
+# Les petits bruits | 1
+
+Rue des Tanneurs, Faustin colle l’oreille à une porte d’ascenseur. « Il va lâcher. » « Quand ? » demande Achille. « Bientôt. » « Comment tu le sais ? » « Il fait tic, puis il réfléchit. » Neuf jours plus tard, la cabine s’arrête. Faustin n’a rien dit. Il a seulement levé un sourcil, ce qui était pire.
+
+Une entreprise peut aussi écouter les petits bruits. On les appelle des **signaux faibles**.
+
+## Tic, puis il réfléchit
+
+Un signal faible est un petit fait, isolé, un peu étrange, qui annonce **peut-être** un grand changement. Le mot important est « peut-être ».
+
+| Signal | Ce qu’il pourrait annoncer | Ou bien |
+| Trois gérants demandent leurs données de panne le même mois | Un nouveau service de comparaison | Un article dans leur revue |
+| Un technicien de 29 ans quitte la maison pour Tictac | Une guerre des talents | Un trajet plus court |
+| Un assureur demande combien de pannes nous évitons | Des primes liées à l’entretien | Un stagiaire curieux |
+| Un hôtel compare notre message à celui de son livreur de pizzas | Les clients veulent suivre l’intervention | Il avait faim |
+
+La troisième colonne est aussi importante que la deuxième. Sans elle, on ne fait plus de la veille, on lit dans le marc de café.
+
+## Reconnaître un vrai signal
+
+Trois indices, comme pour une panne.
+
+1. **Il surprend.** Il ne colle pas avec ce que l’on croit.
+2. **Il vient du bord.** D’un client bizarre, d’un autre métier, d’un pays voisin, d’un apprenti.
+3. **Il revient.** Deux ou trois fois, par des gens qui ne se connaissent pas.
+
+Un bruit qui ne revient pas est un bruit. Un bruit qui revient est un message.
+
+%flux Du bruit au message : Noter avec la date > Attendre le retour > Chercher une autre famille > Décider
+
+## Le carnet des bizarreries
+
+Chez Pirouette, chaque technicien a dans sa camionnette un petit carnet jaune. Il y écrit **une bizarrerie par semaine**. Pas une analyse. Une phrase, une date, un lieu.
+
+« 4 mars, Diekirch. La gardienne filme l’ascenseur avec son téléphone pour nous montrer le bruit. »
+« 11 mars, Mersch. Un client demande si l’on peut venir quand l’électricité est la moins chère. »
+« 18 mars, Ettelbruck. Une dame demande si l’ascenseur peut prévenir sa fille qu’elle est bien descendue. »
+
+Une fois par mois, Clotilde lit les carnets à voix haute. En avril, l’histoire du téléphone est revenue cinq fois. Les clients **filment déjà** leurs pannes. Personne n’avait pensé à leur demander de les envoyer.
+
+? Quel est le meilleur moment pour agir sur un signal faible ?
++ Quand il est revenu plusieurs fois et qu’une source d’une autre famille le confirme
+~ Dès la première phrase entendue, pour être le premier
+~ Quand tous les journaux en parlent
+> Trop tôt, on poursuit une ombre. Trop tard, on fait la queue. On peut toutefois faire tout de suite une chose gratuite : demander.
+
+## Petit essai, gros bruit
+
+Entre « j’ignore » et « j’investis », il existe une marche : **l’essai à dix euros**. Clotilde fait imprimer une étiquette pour trente cabines : « Un bruit étrange ? Filmez-le et envoyez-le à ce numéro. » Coût : 41 euros. En un mois, elle reçoit 58 vidéos. Quatorze montrent une panne qui allait arriver. Une montre un chat.
+
+Personne n’a acheté d’intelligence artificielle. Mais Pirouette possède maintenant ce que Tictac n’a pas : des bruits, avec leur suite. Vous verrez au module 3 pourquoi c’est précieux.
+
+!attention Une vidéo peut montrer des visages et des voix. Clotilde a écrit sur l’étiquette à quoi elle servirait, et efface les images au bout de trois mois. Un signal faible ne dispense pas du règlement sur les données personnelles.
+
+## Le musée des signaux ratés
+
+En 1975, un jeune ingénieur de Kodak, Steven Sasson, a construit un appareil photo sans pellicule. L’entreprise, qui vivait de la pellicule, a trouvé l’objet amusant. Elle a tardé à en tirer les conséquences, et a demandé la protection de la justice contre ses créanciers en 2012. Le signal n’était pas faible. Il était **gênant**.
+
+C’est le piège principal. On n’ignore pas un signal parce qu’il est petit. On l’ignore parce qu’il dérange ce qui nous fait vivre.
+
+!scene [Réunion d’avril] « Et si les ascenseurs se réparaient tout seuls ? » lit Clotilde dans un carnet. Silence. Trente et un techniciens regardent leurs chaussures. « Qui a écrit cela ? » « Moi, dit Faustin. J’ai soixante ans. Je peux me permettre d’y penser. »
+
+?! Tenez un carnet de bizarreries pendant une semaine. Notez trois phrases entendues qui vous ont surpris. Pour chacune, écrivez ce que cela annonce peut-être, une autre explication, et un essai à dix euros.
+> **Exemple dans une bibliothèque.** Phrase : « Vous prêtez aussi des perceuses ? » **Peut-être** : les gens veulent emprunter autre chose que des livres. **Ou bien** : il a confondu avec le magasin d’à côté.
+> **Essai à dix euros** : une affiche à l’entrée, « Qu’aimeriez-vous emprunter ? », avec un crayon au bout d’une ficelle. On compte les réponses au bout de deux semaines. On remplace le crayon trois fois.
+
+= Signal faible : Petit indice isolé qui annonce peut-être un grand changement.
+
+!retenir Il surprend, il vient du bord, il revient. On le note, on le vérifie, on l’essaie pour dix euros. Et l’on se méfie surtout de ceux qui dérangent.
+
+# Une machine pour lire à ma place | 1
+
+Achille a une idée. « L’IA lit les quarante lettres d’Ottilie, et lui fait un résumé. » Ottilie est ravie. Le premier résumé arrive : clair, poli, bien rangé. Il annonce que Grand Étage a racheté Pirouette. Gustave s’assoit. Vérification faite, l’article parlait d’une société de manèges appelée Pirouette, au Danemark.
+
+La machine peut lire beaucoup. Elle ne sait pas ce qui **compte**, et elle peut se tromper avec aplomb.
+
+## Ce qu’on peut lui confier
+
+| Tâche | Confier ? | Pourquoi |
+| Repérer les nouveautés d’une page officielle | Oui | Travail répétitif, facile à vérifier |
+| Traduire un article allemand ou néerlandais | Oui | On garde l’original à côté |
+| Trier 400 titres par thème | Oui | Une erreur coûte peu |
+| Résumer un texte de loi | Avec prudence | Un « sauf si » oublié change tout |
+| Dire si un chiffre est vrai | Non | Il faut ouvrir la source |
+| Décider ce que Pirouette doit faire | Non | Personne ne pourra lui en vouloir |
+
+La règle : la machine **propose**, avec un lien. L’humain **ouvre le lien** avant de décider.
+
+## Un petit montage simple
+
+%flux La veille assistée : Sources choisies > Collecte > Tri par la machine > Lecture humaine > Note
+
+Voici la consigne qu’Achille a écrite, après quatre essais.
+
+\`\`\`
+Tu aides une société d’entretien d’ascenseurs au Luxembourg.
+Voici 60 titres et leurs premières lignes.
+Garde seulement ceux qui répondent à l’une de ces cinq questions : (liste).
+Pour chacun, donne : le titre exact, le lien, la question concernée,
+et une phrase tirée du texte, entre guillemets.
+Si aucun titre ne convient, écris « Rien cette semaine ».
+N’ajoute aucune information qui n’est pas dans le texte.
+\`\`\`
+
+Trois détails font la différence. On donne les **questions**, pas un thème vague. On demande une **phrase exacte**, que l’on peut retrouver. Et l’on autorise la réponse **« Rien »**. Sans cette permission, la machine trouve toujours quelque chose, comme un invité qui n’ose pas dire qu’il n’a pas faim.
+
+? Pourquoi exiger une phrase tirée du texte et le lien ?
++ Pour pouvoir vérifier en quelques secondes que l’information existe vraiment
+~ Pour que la réponse soit plus longue
+~ Parce que la loi interdit les résumés
+> Une phrase exacte se cherche dans la page avec deux touches. Si elle n’y est pas, tout le résumé devient suspect.
+
+## Mesurer le lecteur
+
+Avant de lui faire confiance, on l’examine. Clotilde prend 100 titres et les trie **elle-même**. Douze sont utiles. Puis la machine trie les mêmes.
+
+| Résultat | Nombre |
+| Utiles et gardés | 10 |
+| Utiles et oubliés | 2 |
+| Inutiles et gardés | 7 |
+| Inutiles et écartés | 81 |
+
+Sur 12 titres utiles, elle en trouve 10. C’est le **rappel** : 10 ÷ 12, soit 83 %. Sur 17 titres gardés, 10 sont utiles. C’est la **précision** : 10 ÷ 17, soit 59 %.
+
+Est-ce assez ? Cela dépend. Pour un article de salon, oui. Pour une loi, deux oublis sur douze, c’est beaucoup. Clotilde garde donc la lecture humaine pour la fenêtre du droit, et la machine pour les trois autres.
+
+## Ce que cela coûte, ce que cela rapporte
+
+Avant : quatre personnes, trente minutes par mois, et le dossier « À lire » qui grossit. Après : la machine trie 400 titres par semaine, et chacun lit une page. Le coût des calculs est de quelques euros par mois. Le vrai coût est ailleurs : **six heures** pour écrire les questions, essayer la consigne et l’examiner.
+
+Et le vrai gain n’est pas le temps. Les gardiens passent toujours trente minutes. Simplement, ils les passent à **discuter** ce qui compte, au lieu de fouiller.
+
+!attention N’envoyez pas de document confidentiel à un outil gratuit. Et vérifiez les conditions de chaque site : certains interdisent la collecte automatique. Une veille se fait par la porte.
+
+!scene [Vendredi] Le résumé de la semaine tient en trois mots : « Rien cette semaine. » Ottilie le lit deux fois. « C’est le premier message que j’ai envie d’encadrer. » Elle supprime le dossier « À lire ». Le bâtiment, dit-on, a paru plus léger.
+
+?! Une machine a trié 200 offres. 20 étaient utiles. Elle en a gardé 30, dont 16 utiles. Calculez le rappel et la précision, puis dites si vous lui confieriez la recherche d’offres importantes.
+> **Rappel** : 16 trouvées sur 20 utiles, soit 80 %. **Précision** : 16 utiles sur 30 gardées, soit environ 53 %.
+> Elle oublie **quatre** offres utiles sur vingt. Si chaque offre vaut cher, c’est trop. On peut lui demander d’être plus généreuse : garder 60 titres, en oublier un seul, et lire un peu plus.
+> Le bon réglage dépend du prix d’un oubli comparé au prix d’une lecture inutile.
+
+= Veille assistée : Veille où une machine collecte et trie, et où une personne vérifie et décide.
+
+!retenir La machine propose, avec un lien et une phrase exacte. Elle a le droit de dire « Rien ». On l’examine avant de lui faire confiance, et l’on garde la loi pour soi.
+
+# Lire une courbe sans tomber | 1
+
+Prosper entre avec un graphique et un grand sourire. « Les demandes d’ascenseurs connectés ont doublé ! » La courbe monte comme une fusée. Gustave met ses lunettes. En janvier, deux demandes. En février, quatre. « C’est le double », insiste Prosper. « C’est surtout quatre », dit Gustave.
+
+Une veille produit des chiffres. Il faut savoir y voir une **tendance**, c’est-à-dire une direction qui dure, et ne pas la confondre avec une secousse.
+
+## Trois mouvements dans une courbe
+
+%courbes Appels de pannes chez Pirouette :: appels par mois
+| Mois | Appels | Moyenne sur 3 mois |
+| 1 | 690 | 672 |
+| 2 | 655 | 655 |
+| 3 | 620 | 625 |
+| 4 | 600 | 598 |
+| 5 | 575 | 588 |
+| 6 | 590 | 595 |
+| 7 | 620 | 603 |
+| 8 | 600 | 602 |
+| 9 | 585 | 597 |
+| 10 | 605 | 618 |
+| 11 | 665 | 675 |
+| 12 | 755 | 700 |
+
+- La **tendance** : la direction générale, sur plusieurs années.
+- La **saison** : un mouvement qui revient. L’hiver, le froid et les sapins de Noël coincés dans les portes.
+- Le **bruit** : les petites secousses sans raison.
+
+Comparer décembre à novembre raconte la saison. Pour voir la tendance, on compare **décembre à décembre**.
+
+## Lisser
+
+La **moyenne mobile** remplace chaque mois par la moyenne de ce mois et de ses voisins. Les secousses s’effacent, la direction reste.
+
+\`\`\`feuille
+titre Une moyenne mobile sur trois mois
+| Mois | Appels | Moyenne |
+| Octobre | 605 | 618 |
+| Novembre | 665 | =ARRONDI(MOYENNE(B2:B4);0) |
+| Décembre | 755 | 700 |
+\`\`\`
+
+En novembre : (605 + 665 + 755) ÷ 3 = 675. Changez décembre : la moyenne bouge trois fois moins que lui. C’est tout l’intérêt.
+
+## Pourcentages : attention à la marche
+
+| Situation | On dit | On devrait dire |
+| 2 demandes, puis 4 | « + 100 % » | « Deux de plus » |
+| 40 %, puis 44 % | « + 4 % » | « + 4 points », soit + 10 % |
+| − 20 %, puis + 20 % | « Retour au départ » | « Encore 4 % en dessous » |
+
+Vérifiez la dernière ligne : 100, puis 80, puis 80 × 1,2 = 96. Un escalier ne se remonte pas avec le même nombre de marches que l’on croit.
+
+Quant aux « points », ils se soustraient : de 40 % à 44 %, on gagne 4 **points**. Mais 4 rapporté à 40, c’est une hausse de 10 %. Les deux phrases sont justes. Une seule plaît à Prosper.
+
+? Les ventes baissent de 50 %, puis montent de 50 %. Où en est-on, par rapport au départ ?
++ À 75 %
+~ À 100 %
+~ À 50 %
+> 100, puis 50, puis 50 × 1,5 = 75. La hausse s’applique à une somme plus petite.
+
+## Prolonger la ligne ?
+
+La tentation est grande : on prend une règle, on prolonge. Le nombre de demandes a doublé en un mois. À ce rythme, dans un an, Pirouette recevrait 8 192 demandes par mois, pour un pays qui compte environ 9 000 ascenseurs. Gustave encadre la feuille : « L’an prochain, tout le monde achètera deux fois. »
+
+%flux Avant de prolonger : Est-ce assez long ? > Est-ce assez grand ? > Y a-t-il une limite ? > Qu’est-ce qui pousse ?
+
+1. **Assez long ?** Deux ans pour voir une saison, pas deux mois.
+2. **Assez grand ?** Sous trente événements, une seule personne change la courbe.
+3. **Une limite ?** Un marché, une ville, une journée de 24 heures.
+4. **Quelle force ?** Une courbe sans explication est une coïncidence en attente.
+
+!exemple Le prix des réponses d’IA montre bien l’importance de la question posée. À **niveau égal**, il a été divisé par environ 13 chaque année depuis 2023, selon l’institut Epoch AI. Mais les modèles les **plus puissants**, eux, coûtent de plus en plus cher à faire tourner. Une courbe descend, l’autre monte. Dites toujours laquelle vous montrez.
+
+!scene [Tableau d’affichage] Prosper a refait son graphique : 24 mois, une moyenne mobile, une phrase de prudence. La fusée est devenue une petite colline. « C’est moins beau », soupire-t-il. « C’est plus haut que l’an dernier, dit Gustave. Et cette fois, je vous crois. » Prosper encadre la phrase.
+
+?! Une salle de sport compte : janvier 420 inscriptions, février 210, mars 190. Le patron conclut : « Nous perdons la moitié de nos clients, c’est la fin. » Répondez-lui en trois phrases, et dites quelle donnée vous demandez.
+> « Janvier est le mois des bonnes résolutions : il est toujours très haut. Il faut comparer mars à mars de l’an dernier, pas mars à janvier. Si mars dernier comptait 160 inscriptions, vous progressez de 19 %. »
+> **Donnée à demander** : les inscriptions des mêmes mois, sur deux ou trois ans. Et le nombre de personnes qui viennent encore en juin, bien plus parlant que les inscriptions.
+
+= Tendance : Direction générale d’une mesure, une fois effacées la saison et les secousses.
+= Moyenne mobile : Moyenne d’une valeur et de ses voisines, qui adoucit une courbe.
+= Point de pourcentage : Écart entre deux pourcentages, obtenu par soustraction.
+
+!retenir On compare décembre à décembre, on lisse, on dit « points » quand on soustrait. Et l’on ne prolonge jamais une ligne sans chercher ce qui la pousse et ce qui l’arrêtera.
+# La courbe des modes | 1
+
+Dans un salon, un jeune homme en baskets présente à Ottilie un ascenseur « agentique, émotionnel et quantique ». Il parle vite, sans respirer, avec des mots qui brillent. « Et il monte ? » demande Ottilie. Le jeune homme cherche dans ses diapositives. Ce point n’y figure pas.
+
+Toute nouveauté technique traverse une période où l’on en parle plus qu’on ne s’en sert. La société de conseil Gartner en a tiré une courbe célèbre.
+
+## Cinq étapes
+
+| Étape | On entend | On devrait |
+| L’étincelle | « Avez-vous vu cela ? » | Noter |
+| Le sommet des illusions | « Il nous en faut un ! » | Essayer petit |
+| Le creux des déceptions | « C’était du vent » | Relire ses notes |
+| La pente | « Pour ceci, cela marche » | Acheter pour cet usage |
+| Le plateau | Plus rien, tout le monde s’en sert | Négocier le prix |
+
+%flux La vie d’une mode : Étincelle > Sommet > Creux > Pente > Plateau
+
+Le meilleur moment pour **apprendre** est le sommet : tout le monde explique tout. Le meilleur moment pour **acheter** est la pente : les prix ont baissé, les vendeurs fragiles ont disparu, et l’on sait à quoi l’outil sert.
+
+En 2026, Gartner place les **agents d’IA** au sommet : 17 % des organisations interrogées en avaient déployé, et plus de 60 % comptaient le faire en moins de deux ans. Entre les 17 et les 60, il y a beaucoup de réunions.
+
+## Une image, pas une loi
+
+La courbe est utile et très critiquée. Trois limites à connaître.
+
+1. **Tout ne finit pas au plateau.** Beaucoup de nouveautés meurent dans le creux, sans fleurs ni couronnes.
+2. **La durée change.** Deux ans pour l’une, vingt pour l’autre.
+3. **Elle vient d’un avis d’experts**, pas d’une mesure. Deux experts placent parfois le même objet à deux endroits.
+
+Le chercheur américain Roy Amara a résumé la chose en une idée que l’on cite souvent : nous surestimons l’effet d’une technique à court terme, et nous le sous-estimons à long terme. Autrement dit, l’an prochain sera décevant, et dans dix ans nous serons surpris.
+
+? L’outil est au « creux des déceptions ». Un concurrent abandonne ses essais. Que faire ?
++ Relire pourquoi les essais ont échoué, et chercher l’usage précis où l’outil fonctionne
+~ Tout abandonner aussi
+~ Acheter en grande quantité
+> Le creux trie. Ceux qui y restent avec une bonne question trouvent souvent la pente avant les autres.
+
+## Le coût de l’ambiance
+
+Une mode a un prix invisible. Clotilde a relevé, dans trois offres reçues au printemps, le même service sous deux noms.
+
+| Service | Nom d’hier | Nom d’aujourd’hui | Écart de prix |
+| Alerte quand un nombre dépasse un seuil | « Alarme » | « Agent prédictif » | + 60 % |
+| Réponses toutes faites | « Questions fréquentes » | « Assistant conversationnel » | + 85 % |
+| Classement automatique des messages | « Filtre » | « Tri cognitif » | + 40 % |
+
+Dans les trois cas, le service était utile. Le nom coûtait cher. Elle a demandé les trois anciens produits. Deux existaient encore au catalogue, à la dernière page.
+
+## Trois tests en deux minutes
+
+- **Le test du voisin.** Une entreprise de votre taille s’en sert-elle depuis un an ? Peut-on lui téléphoner ?
+- **Le test du mot retiré.** Enlevez « IA » de la phrase. Reste-t-il un service ? « Une solution IA pour vos ascenseurs » devient « une solution pour vos ascenseurs ». Laquelle ?
+- **Le test de l’ennui.** Quand plus personne n’en parlera, en aurez-vous encore besoin ?
+
+Le troisième est le meilleur. La bonne pièce au premier passage sera toujours utile, même quand le mot « IA » aura rejoint le mot « multimédia » au musée des mots neufs.
+
+? « Notre plateforme IA révolutionne l’expérience verticale. » Après le test du mot retiré, que reste-t-il ?
++ Rien de précis : on ignore ce que fait la plateforme
+~ Une très bonne plateforme
+~ La preuve que l’outil est ancien
+> « Notre plateforme révolutionne l’expérience verticale. » On ne sait toujours pas si elle répare la porte.
+
+!scene [Fin de salon] Le jeune homme en baskets rattrape Ottilie : « Il ne reste que deux places au tarif fondateur, jusqu’à vendredi ! » Elle lui serre la main. « Installez-le chez un client. Dans un an, donnez-moi son numéro. » Il note. Un an plus tard, il rappellera. Il aura changé de baskets, de société et de produit.
+
+?! Choisissez une nouveauté dont on parle beaucoup aujourd’hui. Placez-la sur la courbe, passez les trois tests, et écrivez ce que votre organisation devrait faire dans les trois prochains mois.
+> **Exemple : la visite de bureaux en lunettes virtuelles (une agence immobilière).** Place : dans la pente. On en parle moins, et quelques agences s’en servent pour les biens lointains.
+> **Voisin** : oui, une agence de la région, depuis deux ans. **Mot retiré** : « visiter sans se déplacer », le service existe. **Ennui** : oui, pour les clients qui vivent à l’étranger.
+> **Trois mois** : louer deux paires de lunettes, les essayer avec dix clients de l’étranger, et compter ceux qui évitent un voyage. Pas d’achat avant ce compte.
+
+= Courbe des modes : Image en cinq étapes de l’enthousiasme pour une nouveauté, publiée par Gartner.
+= Loi d’Amara : Idée selon laquelle on surestime une technique à court terme et on la sous-estime à long terme.
+
+!retenir Au sommet, on apprend. Sur la pente, on achète. Voisin, mot retiré, ennui : trois tests avant de signer.
+
+# Vert ou mûr ? | 1
+
+« Il marche ! » crie Achille dans l’atelier. Son boîtier reconnaît le bruit d’un roulement usé. Tout le monde accourt. Faustin tape dans ses mains, et le boîtier annonce un roulement usé. Il n’a peut-être pas tort : Faustin a mal au poignet.
+
+Entre « il marche sur ma table » et « il marche chez le client », il y a une route. On la mesure avec une échelle.
+
+## Une échelle de 1 à 9
+
+L’échelle **TRL** vient de la NASA. Les lettres signifient en anglais “technology readiness level”, le niveau de maturité d’une technique. L’Union européenne s’en sert dans ses programmes de recherche.
+
+| Niveau | Cela veut dire | Le boîtier d’Achille |
+| 1 à 2 | Une idée, un principe | « Un roulement usé fait un bruit » |
+| 3 | Un premier essai | Il reconnaît un son enregistré |
+| 4 | Il marche à l’atelier | Neuf fois sur dix, sur la table |
+| 5 à 6 | Il marche dans un lieu réel | Accroché dans Nestor, une semaine |
+| 7 | Un prototype complet en service | Dix immeubles, trois mois |
+| 8 | Un produit terminé et contrôlé | Notice, garantie, conformité |
+| 9 | Des clients s’en servent tous les jours | Tictac en vend 6 000 |
+
+Achille est au niveau 4. Ce n’est pas une critique. C’est une adresse.
+
+## La vallée
+
+Entre 4 et 7, beaucoup de projets meurent. Les chercheurs ont fini leur travail, les vendeurs n’ont pas commencé le leur, et il faut soudain des vis, des notices, un certificat et une personne qui répond le samedi. On appelle cet endroit la **vallée de la mort**. Le nom est exagéré. L’ambiance, non.
+
+%flux La route d’Achille : Idée > Atelier > Vallée > Immeuble réel > Produit
+
+Combien coûte chaque marche ? Clotilde demande un ordre de grandeur à deux fabricants.
+
+| Pour passer | Il faut surtout | Ordre de prix |
+| De 1 à 4 | Du temps et de la curiosité | 3 000 € |
+| De 4 à 6 | Des essais dans de vrais lieux | 25 000 € |
+| De 6 à 8 | Des contrôles, des moules, des notices | 180 000 € |
+| De 8 à 9 | Des vendeurs et un service après-vente | 250 000 € |
+
+Les quatre premiers niveaux coûtent moins de 1 % du total. C’est pourquoi il y a tant de démonstrations, et si peu de produits.
+
+? Un fournisseur montre une vidéo parfaite de son robot. À quel niveau peut-on être sûr qu’il se trouve ?
++ On ne peut pas savoir : une vidéo prouve tout au plus un essai réussi une fois
+~ Niveau 9, puisque la vidéo est belle
+~ Niveau 1, car il s’agit d’une vidéo
+> On demande un lieu, une date et un client. Le niveau se prouve par l’usage, pas par la musique.
+
+## Acheter à quel niveau ?
+
+Cela dépend de qui l’on est.
+
+- **Une petite entreprise** achète à 8 ou 9. Elle veut un service, pas une aventure.
+- **Une entreprise qui a une équipe technique** peut entrer à 6 ou 7, en échange d’un prix bas et d’une influence sur le produit.
+- **Un laboratoire** vit entre 1 et 5. C’est son métier.
+
+Le danger est de croire que l’on achète un 9 et de recevoir un 5. On devient alors le terrain d’essai de quelqu’un, en payant l’entrée. Trois questions protègent : « Combien de clients l’utilisent aujourd’hui ? », « Depuis combien de temps ? », « Puis-je en appeler deux, que **je** choisis dans la liste ? »
+
+## Mûr pour qui ?
+
+Une même technique peut être mûre pour un usage et verte pour un autre. Reconnaître la parole dans un bureau calme : niveau 9. Reconnaître la parole de Faustin, en luxembourgeois, avec un tournevis entre les dents, dans une cage d’ascenseur : niveau 4, selon les jours.
+
+L’échelle se lit donc toujours avec un **lieu** et une **tâche**. « L’IA est mûre » ne veut rien dire. « Cet outil lit nos notices en allemand avec 97 % de bonnes réponses sur 200 questions » veut dire beaucoup.
+
+!scene [Atelier, 18 heures] « Niveau 4, c’est nul », boude Achille. Faustin pose la main sur le boîtier. « Tu sais à quel niveau était l’ascenseur quand Otis l’a montré à New York, en 1854 ? Il est monté sur la plateforme et il a fait couper la corde. Le frein a tenu. » « Et alors ? » « Alors, trois ans plus tard, un magasin en a installé un pour ses clients. Toi, tu as la corde. Il te manque le magasin. »
+
+?! Donnez le niveau de ces trois offres et une question à poser. a) « Notre lecteur de factures traite deux millions de pages par mois pour 340 cabinets. » b) « Nos étudiants ont prouvé que l’on peut détecter une fuite d’eau par le son. » c) « Quatre communes testent notre poubelle connectée depuis janvier. »
+> **a)** Niveau 9. Question : « Puis-je appeler deux cabinets de ma taille ? »
+> **b)** Niveau 3 ou 4. Question : « Dans combien de vrais immeubles l’avez-vous essayé, et pendant combien de temps ? »
+> **c)** Niveau 7. Question : « Qui répond quand elle tombe en panne, et que se passe-t-il à la fin du test ? »
+
+= Échelle TRL : Note de 1 à 9 qui mesure la maturité d’une technique pour un usage donné.
+= Vallée de la mort : Passage difficile entre un prototype qui marche et un produit que l’on vend.
+
+!retenir De 1 à 9, avec un lieu et une tâche. Une petite entreprise achète à 8 ou 9, et appelle un client qu’elle a choisi elle-même.
+
+# Regarder les autres sans tricher | 1
+
+Prosper propose un plan. Il se ferait passer pour un gérant d’immeuble, appellerait Grand Étage et noterait leurs prix, leurs marges et le code de la porte. Il a déjà choisi un faux nom et une fausse moustache. Clotilde confisque la moustache.
+
+Connaître ses concurrents est normal. Mentir pour y parvenir ne l’est pas, et peut coûter un procès.
+
+## Ce que tout le monde peut voir
+
+| On veut savoir | On regarde | Gustave a trouvé |
+| Leur santé | Les comptes déposés | Des ventes en hausse, une marge stable |
+| Leurs projets | Les offres d’emploi | Trois ingénieurs en données recherchés |
+| Leurs prix | Leurs offres dans les marchés publics, quand elles sont publiées | 148 € par mois avec capteur |
+| Leurs points faibles | Les avis des clients | « Rapides, mais jamais la même personne » |
+| Leurs inventions | Les brevets | Un frein qui se teste tout seul |
+| Leur discours | Leur site, leurs salons | « Le futur de la mobilité verticale » |
+
+Tout cela est public, gratuit et légal. Une matinée suffit. La plupart des entreprises ne la prennent jamais.
+
+La mobilité verticale, précise Faustin, c’est quand ça monte.
+
+## La ligne rouge
+
+%matrice Peut-on le faire ? : Lire un site public = oui > Appeler en disant qui l’on est = oui > Mentir sur son identité = non, déloyal > Recopier un fichier confidentiel = non, interdit
+
+Au Luxembourg, la loi du 26 juin 2019 protège les **secrets d’affaires**. Une information est protégée si elle est vraiment secrète, si elle a de la valeur parce qu’elle est secrète, et si l’entreprise a pris des mesures raisonnables pour la garder. L’obtenir en trichant, ou l’utiliser en sachant d’où elle vient, expose à des poursuites.
+
+Le cas le plus courant est banal : un nouveau collègue arrive de chez le concurrent, avec une clé USB et beaucoup d’enthousiasme. La bonne phrase est courte : « Garde ta clé dans ta poche, et ton expérience dans ta tête. » L’expérience appartient à la personne. Le fichier, non.
+
+? Un ancien technicien de Tictac rejoint Pirouette. Il propose d’apporter la liste des clients de Tictac. Que répond Ottilie ?
++ Non, et elle l’écrit : personne n’apporte de fichier de son ancien employeur
+~ Oui, si la liste est ancienne
+~ Oui, mais sans le dire à Clotilde
+> Une liste de clients est souvent un secret d’affaires et contient des données personnelles. Deux problèmes pour une seule clé.
+
+## Les quatre sortes de concurrents
+
+Quand on demande à Ottilie qui sont ses concurrents, elle cite trois sociétés d’ascenseurs. C’est un peu court.
+
+- **Le direct** : il vend la même chose aux mêmes personnes. Grand Étage.
+- **L’indirect** : il répond au même besoin autrement. Tictac prévient de la panne et laisse le client appeler qui il veut.
+- **Le nouvel arrivant** : il n’est pas encore là. Un fabricant de caméras, une compagnie d’assurances, un géant du numérique.
+- **Rien du tout** : le client ne fait rien. Il prend l’escalier.
+
+Le quatrième est le plus fort de tous. Il est gratuit, connu de tous et n’a jamais de panne.
+
+## Un tableau qui sert
+
+On compare sur les critères qui comptent **pour le client**, pas sur ceux dont on est fier.
+
+| Critère du client | Poids | Pirouette | Grand Étage | Tictac |
+| Vite réparé | 4 | 4 | 3 | 1 |
+| On me prévient | 3 | 2 | 4 | 5 |
+| Toujours la même personne | 2 | 5 | 2 | 1 |
+| Prix | 3 | 3 | 4 | 4 |
+
+\`\`\`feuille
+titre La note pondérée, de 1 à 5
+| Critère | Poids | Pirouette | Grand Étage | Tictac |
+| Vite réparé | 4 | 4 | 3 | 1 |
+| On me prévient | 3 | 2 | 4 | 5 |
+| Même personne | 2 | 5 | 2 | 1 |
+| Prix | 3 | 3 | 4 | 4 |
+| Note | =SOMME(B2:B5) | =ARRONDI((B2*C2+B3*C3+B4*C4+B5*C5)/B6;2) | =ARRONDI((B2*D2+B3*D3+B4*D4+B5*D5)/B6;2) | =ARRONDI((B2*E2+B3*E3+B4*E4+B5*E5)/B6;2) |
+\`\`\`
+
+Pirouette obtient 3,42, Grand Étage 3,33 et Tictac 2,75. L’écart est mince. Surtout, une ligne saute aux yeux : « On me prévient ». C’est là que Pirouette perd des clients, et la réponse peut être un simple message, bien avant d’être un algorithme.
+
+D’où viennent les poids ? De vingt appels à des clients, pas d’une réunion. Des poids inventés donnent un résultat inventé, avec deux chiffres après la virgule.
+
+!scene [Couloir] Prosper a appelé Grand Étage sous son vrai nom. « Bonjour, je suis votre concurrent, je peux avoir votre brochure ? » La personne a ri, puis l’a envoyée. Il est un peu déçu pour la moustache. Il la met au casier, avec le robot graisseur.
+
+?! Faites le tableau des quatre sortes de concurrents pour un cinéma de quartier. Donnez un exemple pour chacune, et dites laquelle vous inquiète le plus.
+> **Direct** : le grand cinéma de la zone commerciale. **Indirect** : les films à la maison, par abonnement. **Nouvel arrivant** : une salle de jeux vidéo qui organise des soirées. **Rien** : le canapé et la fatigue.
+> Le plus inquiétant est souvent « rien ». Les gens ne choisissent pas un autre film, ils restent chez eux. La réponse n’est donc pas un meilleur écran, mais une bonne raison de sortir : rencontrer quelqu’un, dîner sur place, faire garder les enfants.
+
+= Secret d’affaires : Information secrète, qui a de la valeur parce qu’elle est secrète, et que l’on protège raisonnablement.
+= Concurrent indirect : Celui qui répond au même besoin avec un autre produit.
+
+!retenir Tout ce qui est public se lit, tout ce qui se vole se paie. Et n’oubliez jamais votre plus grand concurrent : ne rien faire.
+
+# Lire un brevet en dix minutes | 1
+
+« J’ai trouvé un brevet de quarante-trois pages ! » annonce Achille. Il a lu la première. « L’invention concerne un dispositif selon la revendication 1, caractérisé en ce que… » Il s’est endormi là. Le brevet n’est pas fait pour être lu dans l’ordre. Comme une grille de mots croisés, il a une entrée.
+
+## Une bibliothèque ouverte à tous
+
+Un **brevet** est un échange. L’inventeur explique tout, en public. En retour, il est seul à pouvoir exploiter son invention, pendant vingt ans au plus, dans les pays où il a payé. Les brevets forment donc la plus grande bibliothèque technique du monde. Le site **Espacenet**, de l’Office européen des brevets, en propose gratuitement plus de 160 millions de documents.
+
+Pour une entreprise, elle sert à trois choses.
+
+1. **Savoir ce qui existe**, avant de réinventer la poulie.
+2. **Savoir ce que préparent les autres**, puisqu’une demande est en général publiée dix-huit mois après son dépôt.
+3. **Vérifier qu’on ne marche pas sur le terrain de quelqu’un.**
+
+## Les cinq endroits à lire
+
+| Où | On y trouve | Temps |
+| Le résumé | De quoi il s’agit | 1 minute |
+| Les dessins | Comment cela marche | 3 minutes |
+| La revendication 1 | Ce qui est vraiment protégé | 4 minutes |
+| Le titulaire et la date | À qui, depuis quand | 1 minute |
+| L’état juridique | Encore valable, et où ? | 1 minute |
+
+Les **revendications** sont les barrières du terrain. Tout le reste est le jardin. Si votre appareil fait tout ce que dit la revendication 1, vous êtes dedans. S’il lui manque un seul élément, vous êtes probablement dehors, et un spécialiste doit le confirmer.
+
+## Un exemple, simplifié
+
+Voici une revendication inventée pour l’exercice, dans le style du genre.
+
+« 1. Système de surveillance d’un ascenseur, comprenant (a) un microphone placé sur le toit de la cabine, (b) un calculateur qui compare le son reçu à des sons enregistrés de pannes, (c) un émetteur qui envoie une alerte avant l’arrêt de la cabine, **caractérisé en ce que** (d) la comparaison n’a lieu que lorsque la cabine monte à vide. »
+
+%flux Lire une revendication : Couper en morceaux > Cocher ce que l’on fait > Chercher le morceau absent > Demander l’avis
+
+| Morceau | Le boîtier d’Achille |
+| (a) Micro sur le toit | Oui |
+| (b) Comparaison avec des pannes | Oui |
+| (c) Alerte envoyée avant l’arrêt | Oui |
+| (d) Seulement à vide, en montée | Non, tout le temps |
+
+Il manque (d). Achille est sans doute hors du terrain. S’il ajoute un jour cette règle, qui est d’ailleurs une bonne idée, il y entre. Les mots « caractérisé en ce que » annoncent ce que l’inventeur a trouvé de vraiment nouveau. Lisez toujours ce qui les suit.
+
+? Un brevet décrit un frein, un micro et une lampe. La revendication 1 ne parle que du frein. Que protège-t-il ?
++ Le frein décrit dans la revendication
+~ Le frein, le micro et la lampe
+~ Toutes les lampes d’ascenseur
+> Ce qui est décrit mais pas revendiqué n’est pas protégé. C’est même devenu public : l’inventeur l’a offert à la bibliothèque.
+
+## Chercher sans se perdre
+
+Chaque brevet porte un **code de classement**, comme un livre porte une cote. Les ascenseurs et les escaliers mécaniques sont rangés sous **B66B**. Taper ce code avec un mot évite les millions de documents hors sujet.
+
+La méthode d’Achille, en vingt minutes :
+
+1. Chercher deux mots en anglais avec le code : “microphone” et B66B.
+2. Regarder seulement les dessins des trente premiers résultats.
+3. Garder trois documents, lire leur résumé et leur revendication 1.
+4. Noter le nom des sociétés qui reviennent.
+
+Résultat : un nom revient quatre fois. Celui d’un petit fabricant autrichien que personne ne connaissait. Clotilde lui téléphone. C’est ainsi que Pirouette trouvera son futur partenaire, dans une bibliothèque.
+
+!attention Un brevet déposé au Japon seulement n’empêche rien au Luxembourg. Un brevet dont les taxes ne sont plus payées non plus. Mais ces vérifications ont des pièges : avant de vendre un produit, on demande une étude à un conseil en brevets.
+
+!scene [Atelier] « Quelqu’un a breveté un ascenseur pour chats », dit Achille, les yeux brillants. Mme Lisette, venue pour une boucle de porte, demande si le chat paie les charges. Faustin répond que non, mais qu’il assiste aux assemblées.
+
+?! Voici une revendication simplifiée : « Distributeur de café comprenant (a) un réservoir, (b) un capteur qui reconnaît la tasse, (c) un réglage de la quantité selon la tasse, caractérisé en ce que (d) la quantité est réduite après 17 heures. » Votre machine a un réservoir, reconnaît la tasse, règle la quantité, et ne change rien le soir. Êtes-vous sur le terrain protégé ?
+> On coche : (a) oui, (b) oui, (c) oui, (d) non. Il manque un élément, donc la machine est probablement **hors** du terrain de cette revendication.
+> Il reste à lire les autres revendications indépendantes et à vérifier si le brevet est en vigueur dans vos pays. Ce travail-là se confie à un spécialiste.
+> La mauvaise idée serait de copier la réduction du soir parce qu’elle a l’air pratique.
+
+= Revendication : Phrase d’un brevet qui fixe exactement ce qui est protégé.
+= Espacenet : Base gratuite de l’Office européen des brevets, avec plus de 160 millions de documents.
+
+!retenir Résumé, dessins, revendication 1, titulaire, validité. On coupe la revendication en morceaux et l’on cherche celui qui manque.
+
+# Protéger ce que l’on invente | 1
+
+Achille a inventé un crochet. Un petit crochet de rien, qui empêche la porte de grincer. Son doigt est posé sur le bouton « Publier la vidéo ». Clotilde traverse l’atelier en courant. Personne ne l’avait jamais vue courir. Elle non plus.
+
+Une invention publiée n’est plus nouvelle. Même par son auteur. Même pour montrer à sa grand-mère, si la grand-mère est sur Internet.
+
+## Cinq serrures
+
+| Serrure | Elle protège | Il faut | Durée |
+| Brevet | Une invention technique et nouvelle | Déposer | 20 ans au plus |
+| Droit d’auteur | Un texte, une image, un programme | Rien, il naît avec l’œuvre | 70 ans après la mort de l’auteur |
+| Marque | Un nom, un logo | Déposer | 10 ans, renouvelables sans fin |
+| Dessin ou modèle | Une forme, un aspect | Déposer | 25 ans au plus |
+| Secret | Une recette, une méthode, une base | Garder le silence, vraiment | Tant qu’il tient |
+
+Pour le crochet, le brevet est possible : l’objet est technique, nouveau, et pas évident pour un spécialiste. Le crochet peut aussi porter une marque. Achille propose « Le Crochet ». Clotilde propose d’attendre.
+
+!luxembourg Un brevet luxembourgeois dure vingt ans au plus. Sans rapport de recherche, il est limité à six ans. Le dépôt lui-même coûte peu : 40 euros de taxe, et 450 euros si l’on demande la recherche (tarifs vus fin 2026 sur Guichet.lu). On dispose ensuite de douze mois pour demander la protection dans d’autres pays. Le plus cher est ailleurs : la rédaction par un spécialiste, puis les pays et les années.
+
+## Et l’IA, comment la protéger ?
+
+Une intelligence artificielle se compose de plusieurs choses. Chacune a sa serrure.
+
+| Morceau | Serrure la plus utile |
+| Le code écrit par l’équipe | Droit d’auteur |
+| La méthode de calcul, toute seule | Le secret : un calcul pur ne se brevette pas |
+| Un procédé technique qui utilise ce calcul | Brevet possible |
+| La base de pannes de Pirouette | Secret, et droit sur les bases de données |
+| Les consignes et les tests | Secret |
+| Le nom du service | Marque |
+
+L’Office européen des brevets refuse un modèle mathématique pris tout seul. Il accepte une invention où l’IA produit un **effet technique**, par exemple freiner une cabine plus doucement. « Un calcul qui trie des clients » ne passe pas. « Un calcul qui évite que la porte ne claque » peut passer.
+
+? Pirouette possède trente ans de fiches de pannes. Quelle est la meilleure protection ?
++ Le secret, avec des accès limités et des contrats clairs
+~ Un brevet sur les fiches
+~ Une marque sur les fiches
+> Des fiches ne sont pas une invention. Elles ont de la valeur parce que les autres ne les ont pas. On protège donc leur rareté.
+
+## Garder un secret, vraiment
+
+La loi protège un secret à condition que l’on ait pris des **mesures raisonnables**. Un fichier nommé « secret » posé sur un disque partagé avec tout l’immeuble n’est pas une mesure. C’est une invitation.
+
+- Dire **ce qui** est secret, par écrit.
+- Limiter les accès aux personnes qui en ont besoin.
+- Faire signer un **accord de confidentialité** aux partenaires, **avant** la première réunion.
+- Préciser dans le contrat des fournisseurs qu’ils n’ont pas le droit d’entraîner leurs modèles avec vos données.
+- Reprendre les accès le jour d’un départ.
+
+La quatrième ligne est récente, et beaucoup de contrats l’oublient. On relit la page des conditions, même longue, même grise.
+
+## Et l’idée elle-même ?
+
+Mauvaise nouvelle : une idée ne se protège pas. « Prévoir les pannes avec des capteurs » appartient à tout le monde. On protège sa **réalisation**, ses données, son nom, son avance.
+
+Bonne nouvelle : c’est vrai aussi des idées des autres. Et l’expérience montre qu’une idée volée sert rarement au voleur. Il lui manque les 1 663 détails qui l’ont fait naître.
+
+%flux Avant de montrer : Est-ce nouveau ? > Faut-il déposer ? > Faire signer > Montrer
+
+!scene [Atelier, dix minutes plus tard] « Et si je dépose un brevet, je deviens riche ? » demande Achille. « Un brevet donne le droit d’interdire, dit Clotilde. Pas celui de vendre. » Faustin accroche le prototype à la porte de Nestor. Elle ne grince plus. Mme Lisette, au cinquième, lève les yeux de son tricot : quelque chose manque.
+
+?! Une boulangerie crée une application qui prévoit le nombre de pains du lendemain. Citez quatre choses à protéger, et la serrure de chacune.
+> **Le programme** : droit d’auteur, sans démarche. Il faut pourtant un contrat : s’il a été écrit par un prestataire, les droits doivent être cédés par écrit.
+> **Les ventes passées, jour par jour** : secret, avec un accès limité.
+> **Le nom de l’application** : marque, à déposer si l’on veut la vendre.
+> **La méthode de prévision** : secret. Un calcul seul ne se brevette pas.
+> Et l’idée de prévoir le pain ? Elle est à tout le monde, depuis le premier boulanger.
+
+= Accord de confidentialité : Contrat par lequel une personne s’engage à garder une information secrète.
+= Effet technique : Résultat concret sur le monde physique ou sur une machine, exigé pour breveter une invention qui utilise un calcul.
+
+!retenir On dépose avant de montrer. Le code a le droit d’auteur, les données ont le secret, l’effet technique peut avoir un brevet. L’idée, elle, est libre.
+
+# La loi qui arrive | 1
+
+Une lettre recommandée arrive chez Pirouette. Gustave l’ouvre avec un coupe-papier, comme on désamorce une bombe. Un client demande « l’ensemble des données produites par son ascenseur ». Gustave cherche où elles sont. Dans la camionnette de Faustin, dans un cahier, et dans Faustin.
+
+La quatrième fenêtre, celle du droit, a une qualité que les autres n’ont pas : elle **annonce ses dates**. Une loi européenne se voit venir deux ou trois ans à l’avance.
+
+## Le voyage d’une règle européenne
+
+%flux De l’idée à l’obligation : Proposition > Négociation > Vote > Publication > Application par étapes
+
+Trois mots à connaître.
+
+- Un **règlement** s’applique directement dans tous les pays de l’Union.
+- Une **directive** fixe un but. Chaque pays écrit ensuite sa propre loi pour l’atteindre.
+- Une **proposition** n’oblige personne. On la surveille, on ne la craint pas encore.
+
+L’erreur la plus fréquente consiste à confondre la première et la troisième. Un article titre « L’Europe impose… », et le texte dit « propose d’imposer, peut-être, en 2029 ».
+
+## L’agenda de Pirouette
+
+Voici les règles qui touchent une société d’ascenseurs qui veut utiliser des capteurs et de l’IA. État à la fin de décembre 2026.
+
+| Règle | Ce qu’elle demande, en une ligne | Date |
+| Données personnelles (RGPD) | Une raison, une information, une durée | Déjà en vigueur |
+| Règlement européen sur les données | Le client accède aux données de son appareil connecté | Depuis septembre 2025, et pour la conception des produits mis en vente après le 12 septembre 2026 |
+| Règlement sur l’IA | Dire que l’on parle à une machine | Depuis août 2026 |
+| Même texte, usages à haut risque | Dossier, contrôle humain, qualité | 2 décembre 2027, puis 2 août 2028 pour les produits |
+| Cybersécurité des produits | Signaler vite une faille exploitée | Depuis le 11 septembre 2026 |
+| Même texte, le reste | Concevoir un produit sûr et le tenir à jour | 11 décembre 2027 |
+
+Ces textes changent encore. Certaines dates ont déjà bougé en 2026. D’où la règle de Gustave : dans tout document, on écrit **la date à laquelle on a vérifié**.
+
+## Le règlement sur les données, cousu main
+
+Le **règlement sur les données**, souvent appelé “Data Act”, touche Pirouette au cœur. Un ascenseur équipé d’un capteur est un produit connecté. Le client qui l’utilise peut demander les données qu’il produit. Il peut aussi demander qu’on les transmette à quelqu’un d’autre. Par exemple à Grand Étage.
+
+Deux façons de recevoir la nouvelle.
+
+| La peur | L’occasion |
+| « On va nous prendre nos données » | « On peut demander celles des ascenseurs de Grand Étage, si le client le veut » |
+| « Les clients vont partir » | « Ceux des autres peuvent venir, avec leur historique » |
+| « Il faut tout cacher » | « Soyons les premiers à montrer un carnet de santé clair » |
+
+La même loi ouvre la porte dans les deux sens. Celui qui rend l’accès facile gagne la confiance, et reçoit les clients de celui qui traîne des pieds.
+
+? Une règle européenne est au stade de la « proposition ». Que faire ?
++ La noter, évaluer son effet possible, et la relire dans six mois
+~ L’appliquer tout de suite
+~ L’ignorer jusqu’au recommandé
+> On ne construit pas sur un texte qui va changer. On évite seulement de signer pour dix ans dans la mauvaise direction.
+
+## La fiche réglementaire
+
+Pour chaque règle, une fiche de six lignes. Pas un mémoire.
+
+| Ligne | Exemple |
+| Le texte | Règlement européen sur les données |
+| Sommes-nous concernés ? | Oui, dès le premier capteur posé |
+| Ce que l’on doit faire | Donner au client un accès simple à ses données |
+| Pour quand | Dès l’installation des nouveaux capteurs |
+| Qui s’en occupe | Clotilde, avec le fabricant |
+| Vérifié le | 29 décembre 2026, source officielle |
+
+!scene [Le recommandé] Clotilde répond au client en trois jours : un tableau de ses pannes sur cinq ans, avec les dates, les causes et les pièces. Le client rappelle, stupéfait. « Je n’en demandais pas tant. Vous faites cela pour tout le monde ? » Clotilde regarde Gustave. Gustave regarde Clotilde. Le « carnet de santé » vient de naître, d’une lettre qui faisait peur.
+
+?! Choisissez une règle qui arrive dans votre métier. Remplissez les six lignes, puis écrivez une phrase « peur » et une phrase « occasion ».
+> **Exemple : la facture électronique, pour un artisan français.** Texte : réforme de la facturation entre entreprises. Concerné : oui. À faire : émettre ses factures par une plateforme agréée. Pour quand : 1er septembre 2027 pour les petites entreprises. Qui : l’artisan, avec son comptable. Vérifié : décembre 2026.
+> **Peur** : « Encore un logiciel. » **Occasion** : « Je saurai enfin, sans téléphoner, si ma facture a été reçue. »
+
+= Règlement européen : Texte qui s’applique directement dans tous les pays de l’Union.
+= Directive : Texte européen qui fixe un but, que chaque pays atteint par sa propre loi.
+= Règlement sur les données : Texte européen qui ouvre au client l’accès aux données de ses appareils connectés. En anglais, « Data Act ».
+
+!retenir Une loi annonce ses dates : on les note. Proposition ne veut pas dire obligation. Et derrière chaque obligation, cherchez le service que vos clients aimeraient recevoir.
+
+# Le temps qu’il fera | 1
+
+Ottilie veut savoir à quoi ressemblera le métier dans dix ans. Prosper dessine des cabines volantes. Gustave prolonge les dix dernières années à la règle. Mme Lisette, invitée parce qu’elle avait apporté un cake, dit : « Moi, dans dix ans, j’aurai 92 ans et toujours cinq étages. » C’est la seule prévision solide de la matinée.
+
+On ne prédit pas l’avenir. On s’y **prépare**, en regardant les vents qui soufflent déjà.
+
+## Six vents
+
+Une grille aide à n’en oublier aucun. Elle s’appelle **PESTEL**, avec les premières lettres de six mots.
+
+| Vent | Pour les ascenseurs |
+| Politique | Villes qui veulent plus de logements en hauteur |
+| Économique | Taux d’intérêt, prix de l’acier, main-d’œuvre chère |
+| Social | Une population qui vieillit et reste chez elle |
+| Technique | Capteurs bon marché, modèles qui lisent les notices |
+| Écologique | Moteurs sobres, réparer plutôt que remplacer |
+| Légal | Accès aux données, sécurité des appareils connectés |
+
+La grille ne vaut rien si l’on s’arrête là. Beaucoup de PESTEL finissent en papier peint. Il faut ajouter **deux colonnes** : est-ce que cela nous touche fort ? est-ce certain ou incertain ?
+
+## Trier les vents
+
+%matrice Quels vents surveiller ? : Fort et certain = on agit maintenant > Fort et incertain = on prépare deux plans > Faible et certain = on s’adapte sans bruit > Faible et incertain = on oublie
+
+- **Fort et certain** : la population vieillit. Une panne au cinquième étage devient plus grave chaque année. On agit.
+- **Fort et incertain** : les fabricants vont-ils enfermer leurs ascenseurs neufs dans leur propre logiciel, pour garder l’entretien ? On prépare deux plans.
+- **Faible et certain** : les ampoules changent de norme. On s’adapte.
+- **Faible et incertain** : les cabines volantes. On remercie Prosper.
+
+## Des scénarios, pas des prophéties
+
+Prenez les deux incertitudes les plus fortes. Croisez-les. Vous obtenez quatre mondes possibles.
+
+| Quatre mondes | Appareils ouverts | Appareils fermés |
+| Clients qui paient pour la tranquillité | Le carnet de santé | Le garage du fabricant |
+| Clients qui veulent le moins cher | Le grand bazar | Le désert |
+
+Chaque monde reçoit un nom et une petite histoire. Puis l’on pose une seule question : « Dans ce monde, de quoi serions-nous contents d’avoir pris soin ? »
+
+- **Le carnet de santé** : contents d’avoir nos trente ans de fiches.
+- **Le garage du fabricant** : contents d’avoir un accord avec un fabricant.
+- **Le grand bazar** : contents d’avoir réduit nos déplacements inutiles.
+- **Le désert** : contents d’avoir vendu à temps, ou d’avoir gardé les vieux ascenseurs que personne d’autre ne sait réparer.
+
+Une réponse revient dans trois mondes sur quatre : des fiches propres et moins de trajets inutiles. On appelle cela un choix **sans regret**. On peut le faire dès aujourd’hui, sans savoir quel temps il fera.
+
+? Qu’est-ce qu’un choix sans regret ?
++ Un choix utile dans presque tous les avenirs possibles
+~ Un choix qui ne coûte rien
+~ Un choix que l’on fait en vacances
+> Il peut coûter cher. Mais quel que soit le monde, on sera content de l’avoir fait.
+
+## Les clignotants
+
+Pour chaque monde, on choisit un signe qui dirait : « Nous y allons. » Par exemple, pour le garage du fabricant : « Deux fabricants refusent de nous vendre un outil de diagnostic. » Ces signes rejoignent les questions de veille. La boucle est fermée : la veille nourrit les scénarios, les scénarios nourrissent la veille.
+
+!attention Un scénario n’a pas à être probable. Il doit être **possible** et **différent**. Si vos quatre mondes se ressemblent, vous avez écrit quatre fois le même, avec des rideaux différents.
+
+!scene [Fin de matinée] Achille vote pour les cabines volantes. « Et les gens qui ont le vertige ? » demande Mme Lisette en coupant le cake. Silence. « Alors un ascenseur », conclut Achille. L’avenir vient de perdre une révolution et de gagner une habitante du cinquième étage.
+
+?! Pour une école de musique, choisissez deux incertitudes fortes, dessinez les quatre mondes, donnez un nom à chacun et trouvez un choix sans regret.
+> **Incertitudes** : les familles auront-elles plus ou moins d’argent pour les loisirs ? Les élèves apprendront-ils surtout en salle ou surtout à la maison avec une application ?
+> **Quatre mondes** : « L’orchestre » (argent, salle), « Le professeur dans l’écran » (argent, maison), « La chorale du samedi » (peu d’argent, salle), « Tout seul » (peu d’argent, maison).
+> **Sans regret** : organiser davantage de moments où l’on joue **ensemble**. Cela plaît dans les trois premiers mondes, et c’est ce qui manque dans le quatrième.
+
+= PESTEL : Grille de six domaines pour décrire ce qui entoure une entreprise : politique, économique, social, technique, écologique, légal.
+= Scénario : Histoire d’un avenir possible, qui sert à préparer ses choix.
+= Choix sans regret : Décision utile dans presque tous les avenirs imaginés.
+
+!retenir Six vents, deux questions : fort ? certain ? On croise les deux grandes incertitudes, et l’on commence par ce qui servira dans tous les mondes.
+
+# La note d’une page | 1
+
+Achille a rendu sa première note de veille : onze pages, quatre polices de caractères et un dessin de satellite. Ottilie l’a pesée dans sa main. « Résume-moi cela le temps d’un étage. » Un étage, chez Pirouette, dure sept secondes. Achille ouvre la bouche. La porte aussi.
+
+Une veille qui n’arrive pas jusqu’à une décision n’a servi à personne. La **note de veille** est le dernier mètre. Elle tient sur **une page**.
+
+## Six blocs
+
+| Bloc | Longueur | Question |
+| Titre | 1 ligne | Quel est le fait ? |
+| Ce qui se passe | 3 lignes | Qui, quoi, depuis quand ? |
+| Ce que cela change pour nous | 3 lignes | Combien, chez qui ? |
+| Ce que l’on ignore | 2 lignes | Qu’est-ce qui peut nous tromper ? |
+| Proposition | 2 lignes | Que fait-on, qui, pour quand ? |
+| Sources | 2 lignes | Où vérifier ? |
+
+Le titre dit **le fait**, pas le sujet. « Les capteurs » est un sujet. « Un capteur posé coûte désormais 200 euros » est un fait. On lit le second et l’on sait déjà quelque chose.
+
+## Avant et après
+
+**Avant.** « Évolution du marché des solutions connectées. Dans un contexte de transformation digitale accélérée, il semble pertinent de s’interroger sur les opportunités offertes par les capteurs… »
+
+**Après.**
+
+| Bloc | La note de Clotilde |
+| Titre | Tictac prévient les gérants avant nous, pour 29 € par mois |
+| Ce qui se passe | Tictac pose un capteur sur n’importe quel ascenseur. Une alerte part quand la cabine vibre trop. Il ne répare pas. |
+| Pour nous | 7 clients sur 1 800 l’ont installé. Ils nous appellent avec un diagnostic que nous n’avons pas. |
+| On ignore | Combien d’alertes sont fausses. Un gérant parle d’une sur trois. |
+| Proposition | Louer deux capteurs Tictac pour Nestor et la rue des Tanneurs, trois mois, 174 €. Faustin compare. Réponse le 30 juin. |
+| Sources | Site de Tictac, consulté le 3 mars. Appels à trois gérants. |
+
+Environ cent mots. Une directrice peut les lire entre deux étages et répondre « oui ».
+
+? Quel titre est le meilleur pour une note de veille ?
++ « L’aide de 70 % couvre les projets jusqu’à 25 000 euros, si l’on demande avant »
+~ « Point sur les aides »
+~ « Aides publiques : enjeux et perspectives »
+> Le premier contient l’information, le montant et le piège. Les deux autres demandent de lire la suite, et personne ne lit la suite.
+
+## Le bloc que l’on oublie
+
+« Ce que l’on ignore » fait peur. On craint d’avoir l’air incompétent. C’est l’inverse. Celui qui écrit « je ne sais pas combien d’alertes sont fausses » prouve qu’il a cherché. Et il montre par où commencer.
+
+%flux De la note à l’action : Fait > Effet > Doute > Proposition > Oui ou non
+
+La proposition doit pouvoir recevoir trois réponses : **oui**, **non**, **plus tard, le…** Une proposition qui ne peut recevoir que « intéressant » est à réécrire.
+
+## Le classeur des décisions
+
+Clotilde garde chaque note, avec la réponse d’Ottilie et, six mois après, ce qui s’est vraiment passé.
+
+| Note | Décision | Six mois après |
+| Capteurs Tictac en essai | Oui | 38 % de fausses alertes ; Nestor alerte toutes les nuits |
+| Robot d’accueil en cabine | Non | Le vendeur a fermé |
+| Vidéos de bruits | Oui | 58 en un mois, 14 pannes évitées |
+| Aide de 70 % | Oui | Dossier accepté |
+
+Ce classeur est le vrai trésor de la veille. Il montre qui voit juste, qui s’emballe, et combien coûtent les « on verra ». Au bout d’un an, on y apprend plus que dans n’importe quel salon.
+
+!scene [Dans l’escalier, enfin] Deuxième essai d’Achille. « Tictac nous devance de trois jours sur les pannes. Je propose d’en louer deux et de comparer. 174 euros. » Un étage et demi. Ottilie n’a pas ralenti. « Oui. » Achille reste sur la marche, étonné. Il avait préparé la page deux.
+
+?! Transformez ce paragraphe en note de six blocs : « Un collègue a vu dans un magasin concurrent une caisse où l’on pose tous ses articles d’un coup et où le prix s’affiche. Les gens avaient l’air contents, même s’il y avait la queue. Cela doit coûter cher. Il paraît que cela marche avec des étiquettes à radio. »
+> **Titre.** Un concurrent encaisse un panier entier en une fois, grâce à des étiquettes à radio.
+> **Ce qui se passe.** Chaque article porte une étiquette que la caisse lit à distance. Vu le 12 mai dans un magasin.
+> **Pour nous.** Nos clients attendent en moyenne six minutes le samedi. L’étiquette pourrait aussi aider l’inventaire.
+> **On ignore.** Le prix d’une étiquette, le nombre d’erreurs, et la raison de la queue observée.
+> **Proposition.** Demander deux prix et observer la caisse une heure, un samedi. Maud, avant le 15 juin.
+> **Sources.** Visite d’un collègue. Aucune source écrite pour l’instant.
+
+= Note de veille : Page unique qui relie un fait extérieur à une décision à prendre.
+
+!retenir Un titre qui dit le fait, un effet chiffré, un doute avoué, une proposition avec un nom et une date. Si l’on ne peut pas répondre oui, on recommence.
+
+# Faire le point : voir venir | 1
+
+Premier trimestre terminé. Dans la salle du quatrième, Clotilde a accroché trois feuilles : ce que nous savons, ce que nous croyons, ce que nous ignorons. La troisième est la plus longue. Gustave la trouve la plus honnête. Mme Lisette a ajouté en bas, au crayon : « Et Nestor ? »
+
+## Le module sur une page
+
+| Chapitre | L’idée à garder |
+| Choisir | Pour qui, avec quel avantage, à quoi renonçons-nous |
+| Veiller | Une question, une décision au bout |
+| Questionner | Imaginer deux réponses avant de chercher |
+| Sources | On découvre dans les secondaires, on cite les primaires |
+| Noter | Origine, intérêt, méthode, date, confirmation |
+| Petits bruits | Il surprend, il vient du bord, il revient |
+| Machine | Elle propose, avec un lien et une phrase exacte |
+| Courbes | On compare décembre à décembre |
+| Mode | Au sommet on apprend, sur la pente on achète |
+| Maturité | De 1 à 9, avec un lieu et une tâche |
+| Concurrents | Ne rien faire est le plus fort |
+| Brevets | On cherche le morceau qui manque |
+| Protéger | On dépose avant de montrer |
+| Droit | Il annonce ses dates |
+| Scénarios | On commence par le choix sans regret |
+| Note | Un fait, un effet, un doute, une proposition |
+
+## Ce que Pirouette a trouvé
+
+%flux Trois mois de veille : Sept clients partis > « On ne savait jamais quand vous veniez » > Un message avant l’IA
+
+1. **Les clients partent pour un silence**, pas pour une absence d’IA. Quatre sur sept l’ont dit avec presque les mêmes mots.
+2. **Tictac prévient, mais se trompe.** 38 % de fausses alertes pendant l’essai. Et il ne répare pas.
+3. **Pirouette possède des bruits, des fiches et Faustin.** Personne d’autre n’a les trois.
+4. **La loi ouvre les données.** On peut la subir ou en faire un service.
+5. **Une aide existe** pour un petit projet, à condition de la demander avant de dépenser.
+
+Rien de tout cela n’est spectaculaire. Mais aucune des cinq lignes n’était connue en janvier.
+
+## Sept questions pour vérifier
+
+? « Notre stratégie est d’être les meilleurs. » Pourquoi est-ce une phrase vide ?
++ Parce que personne ne choisirait le contraire
+~ Parce qu’elle est trop courte
+~ Parce qu’elle est fausse
+> Une stratégie prend un risque : elle refuse quelque chose que d’autres accepteraient.
+
+? Une veille se termine par…
++ Une décision : agir, attendre jusqu’à une date, ou oublier
+~ Un dossier bien rangé
+~ Une liste de liens
+> Le rangement est un plaisir. La décision est le but.
+
+? Une loi est publiée sous forme de directive européenne. Que faut-il encore regarder ?
++ La loi que votre pays a prise pour l’appliquer
+~ Rien, elle s’applique partout de la même façon
+~ L’avis du beau-frère
+> Un règlement s’applique directement. Une directive passe par une loi de chaque pays.
+
+? Une source a la note 5 sur 10. Que peut-on en faire ?
++ L’utiliser comme piste, avec la mention « à vérifier »
+~ La citer dans le dossier d’investissement
+~ La jeter sans la lire
+> Une piste mène parfois à une bonne source. Elle ne la remplace pas.
+
+? Les réclamations passent de 10 % à 12 %. Laquelle de ces phrases est juste ?
++ Elles ont augmenté de 2 points, soit de 20 %
+~ Elles ont augmenté de 2 %
+~ Elles ont augmenté de 12 points
+> 12 − 10 = 2 points. 2 rapporté à 10 donne 20 %.
+
+? À quel niveau de maturité une petite entreprise achète-t-elle le plus sagement ?
++ 8 ou 9, quand des clients comparables s’en servent déjà
+~ 1 ou 2, pour être la première
+~ 4, quand la démonstration est jolie
+> Entre 4 et 7 s’étend la vallée où beaucoup de projets se perdent.
+
+? Que protège un brevet ?
++ Ce que disent ses revendications, dans les pays où il est en vigueur
+~ Tout ce qui est décrit dans le document
+~ L’idée générale, partout dans le monde
+> Les revendications sont les barrières. Le reste est offert au public.
+
+?! Relisez le portrait de votre entreprise écrit au premier chapitre. Rédigez votre première note de veille sur un sujet qui la touche, en six blocs et cent vingt mots au plus.
+> **Modèle, le salon de coiffure.** **Titre** : Un salon voisin a réduit ses rendez-vous oubliés de moitié avec un message la veille.
+> **Ce qui se passe** : le message part tout seul à 18 heures et permet de changer de date. En place depuis janvier.
+> **Pour nous** : 9 % de rendez-vous oubliés, soit environ 40 par mois et près de 1 600 euros de ventes perdues.
+> **On ignore** : combien de places libérées seraient reprises.
+> **Proposition** : essai d’un mois sur les rendez-vous du samedi, 25 euros, Nadège s’en occupe. Bilan le 1er avril.
+> **Sources** : conversation avec le salon voisin, notre agenda des six derniers mois.
+
+!scene [Quatrième étage] « Alors, il nous faut de l’IA ? » demande Ottilie. Clotilde montre la première ligne : quatre clients sur sept attendaient simplement un message. « Il nous faut d’abord un téléphone. » Ottilie rit. Puis elle redevient sérieuse. « Et ensuite ? » « Ensuite, on va voir Mme Lisette. »
+
+!retenir On a regardé dehors. Il est temps d’aller frapper aux portes : le prochain module parle des gens.
+# Trois personnes dans un ascenseur | 2
+
+Résidence des Glycines. Nestor s’arrête au troisième étage, par habitude. À l’intérieur, sur un pliant, Mme Lisette tricote. « J’ai fini une écharpe en novembre, dit-elle à Clotilde. Grâce à vous. » Clotilde rougit. Elle sort son carnet et écrit la question la plus utile du trimestre : « Qui est notre client ? »
+
+La réponse semble évidente. Elle est triple.
+
+## Utiliser, décider, payer
+
+| Rôle | Aux Glycines | Son souci |
+| Utilise | Mme Lisette et 23 autres foyers | Monter chez soi sans aventure |
+| Décide | Mme Wagener, gestionnaire de 84 immeubles | Un téléphone qui sonne moins |
+| Paie | Les copropriétaires | La facture de décembre |
+
+Trois rôles, trois soucis, trois langues. Un dépliant qui parle de « maintenance prédictive » n’intéresse aucun des trois.
+
+Le cas est général. Dans une école, l’élève utilise, la directrice décide, la commune paie. Dans un jouet, l’enfant utilise, le grand-parent décide, et le grand-parent paie en faisant semblant d’avoir choisi. Dans une entreprise, un logiciel d’IA est utilisé par l’équipe, décidé par un directeur, payé par un autre, et maudit par un quatrième, qui doit l’installer.
+
+? Une commune achète un assistant qui aide les élèves à lire. Qui utilise, qui décide, qui paie ?
++ Les élèves et l’institutrice utilisent, l’école ou la commune décide, les impôts paient
+~ Les élèves font les trois
+~ La commune utilise, puisqu’elle signe
+> Et les parents ? Ils ne font aucun des trois, mais ils peuvent tout arrêter. Ce sont des personnes influentes.
+
+## Ceux qui n’achètent pas mais qui comptent
+
+Autour du client, d’autres personnes ont leur mot à dire.
+
+- **L’influent** : le gardien, que tout le monde écoute. S’il dit « moi, je n’en voudrais pas », c’est fini.
+- **Le portier** : l’assistante qui filtre les appels, le service informatique qui filtre les outils.
+- **Le bloqueur** : celui dont le travail change, et à qui personne n’a rien demandé.
+- **L’allié** : celui qui a le problème, en souffre et en parle. Cherchez-le en premier.
+
+On les place sur une carte, selon deux questions : quel **pouvoir** ont-ils ? quel **intérêt** ont-ils au projet ?
+
+%matrice La carte des personnes : Fort pouvoir, fort intérêt = travailler avec, Mme Wagener > Fort pouvoir, faible intérêt = satisfaire vite, les copropriétaires > Faible pouvoir, fort intérêt = informer et écouter, Mme Lisette > Faible pouvoir, faible intérêt = laisser tranquilles, les visiteurs
+
+Attention à la troisième case. Mme Lisette n’a pas de pouvoir sur le papier. Mais elle prend le café avec quatre copropriétaires, et son écharpe rouge est connue dans tout le quartier. La carte se dessine au crayon.
+
+## Une phrase pour chacun
+
+On écrit une promesse par personne, dans ses mots.
+
+| À qui | Ce qui marche | Ce qui ne marche pas |
+| Mme Lisette | « Si la cabine s’arrête, quelqu’un vous répond tout de suite » | « Notre plateforme connectée » |
+| Mme Wagener | « Vous saurez avant 8 heures quoi répondre » | « Un tableau de bord complet » |
+| Les copropriétaires | « 13 euros de plus par mois, à partager entre 24 foyers : 54 centimes chacun » | « Un investissement d’avenir » |
+
+Le même service. Trois phrases. Et la dernière contient une division, ce qui change tout : 13 euros semblent un supplément, 54 centimes ressemblent à une politesse.
+
+!exemple Un éditeur avait conçu un excellent assistant pour les infirmières. Elles l’aimaient. L’hôpital ne l’a pas acheté : la direction informatique n’avait jamais été consultée, et l’outil envoyait des données hors d’Europe. Il manquait une personne sur la carte. C’était celle qui tenait la porte.
+
+!scene [Dans la cabine] « Et Nestor, il décide de quelque chose ? » demande Achille. Nestor s’arrête au troisième. Personne n’avait appuyé. « Il participe », dit Mme Lisette sans lever les yeux.
+
+?! Un fabricant propose à une maison de soins des lits qui signalent quand un résident se lève la nuit. Dressez la carte : utilise, décide, paie, influence, peut bloquer. Écrivez une phrase pour deux d’entre eux.
+> **Utilise** : l’équipe de nuit, et le résident, qui est surveillé. **Décide** : la directrice. **Paie** : la maison de soins, en partie grâce aux forfaits. **Influence** : les familles, le médecin. **Peut bloquer** : la déléguée à la protection des données, et le personnel s’il reçoit trente fausses alertes par nuit.
+> **À l’équipe de nuit** : « Vous entrez dans la chambre quand il le faut, et vous laissez dormir les autres. »
+> **À la famille** : « Votre père est aidé dès qu’il se lève. Personne ne le filme. »
+
+= Acheteur : Personne qui paie ou qui engage la dépense, et qui n’est pas toujours celle qui utilise.
+= Carte des parties prenantes : Schéma qui place chaque personne concernée selon son pouvoir et son intérêt.
+
+!retenir Celui qui utilise, celui qui décide, celui qui paie, et ceux qui peuvent dire non. Une phrase pour chacun, dans sa langue.
+
+# Écouter Mme Lisette | 2
+
+Clotilde prépare son premier entretien. Question une : « Aimeriez-vous un ascenseur intelligent ? » Elle la pose à douze personnes. Douze oui. Elle revient triomphante. « Et combien achètent ? » demande Gustave. Aucune. Elle n’a pas mesuré un besoin. Elle a mesuré la bonne éducation de douze personnes.
+
+Un entretien n’est pas une vente déguisée. C’est une leçon, et c’est **vous** l’élève.
+
+## Le passé plutôt que le futur
+
+Personne ne connaît son futur soi. Le futur soi se lève tôt, fait du sport et lit les notices. Le passé, lui, a laissé des traces.
+
+| Au lieu de | Demandez |
+| « Achèteriez-vous ce service ? » | « Qu’avez-vous essayé la dernière fois ? Combien cela a-t-il coûté ? » |
+| « Est-ce un gros problème ? » | « Quand est-ce arrivé pour la dernière fois ? » |
+| « Cette fonction vous plairait-elle ? » | « Comment faites-vous aujourd’hui ? » |
+| « Combien paieriez-vous ? » | « Que payez-vous déjà pour éviter cela ? » |
+
+Si une personne n’a **rien** essayé pour régler son problème, c’est que le problème ne la gêne pas tant que cela. Elle vous le dira rarement. Elle dira : « Ah oui, c’est embêtant », et parlera de ses vacances.
+
+## Un entretien en cinq temps
+
+%flux Trente minutes : Accueil > La dernière fois > Les détails > Le silence > Et sinon ?
+
+1. **L’accueil** (3 minutes). « Je ne vends rien. Je veux comprendre. Puis-je prendre des notes ? »
+2. **La dernière fois** (10 minutes). « Racontez-moi la dernière panne, depuis le début. »
+3. **Les détails** (10 minutes). « Et ensuite ? » « Qui avez-vous appelé ? » « Montrez-moi. »
+4. **Le silence** (5 fois 4 secondes). On se tait après la réponse. La phrase la plus intéressante arrive souvent juste après.
+5. **Et sinon ?** (3 minutes). « Qu’est-ce que j’aurais dû vous demander ? » « Qui d’autre devrais-je voir ? »
+
+Quatre secondes de silence paraissent une éternité. Comptez les étages dans votre tête.
+
+## L’entretien avec Mme Lisette
+
+Voici un extrait, noté mot pour mot.
+
+« La dernière panne ? Mardi. J’avais mes courses. Un poireau, du lait, six bouteilles d’eau. » « Et ensuite ? » « J’ai attendu vingt minutes en bas. Je ne savais pas si c’était pour cinq minutes ou pour la journée. » « Et ensuite ? » « J’ai laissé l’eau chez le voisin du premier. Je suis montée. Trois pauses. » Silence. Quatre secondes. « Vous savez, la panne, je m’y fais. C’est de **ne pas savoir** qui fatigue. »
+
+Clotilde repose son stylo. La phrase vaut tout le trimestre. Le besoin n’est pas « moins de pannes ». C’est « savoir ».
+
+? Après cette phrase, quelle idée devient la plus intéressante ?
++ Un message ou un affichage qui dit combien de temps durera la panne
+~ Un ascenseur qui parle de la météo
+~ Une carte de fidélité pour les pannes
+> Le message coûte peu, et répond exactement à la douleur. Réduire les pannes reste utile, mais ce n’est plus la seule réponse.
+
+## Les pièges de l’oreille
+
+- **Le compliment.** « Quelle bonne idée ! » ne pèse rien. Un compliment est une façon aimable de changer de sujet.
+- **La généralité.** « En général, je… » Demandez : « Et hier ? »
+- **La promesse.** « J’achèterais tout de suite. » Répondez : « Très bien, qui dois-je voir pour un essai lundi ? » La suite vous renseignera.
+- **La confirmation.** On entend surtout ce que l’on espère. Faites relire vos notes par quelqu’un qui n’aime pas votre idée. Gustave est parfait dans ce rôle.
+
+Un signe ne trompe pas : la personne donne quelque chose. Son temps, un nom, un document, de l’argent, sa réputation. Tant qu’elle ne donne rien, elle est polie.
+
+## Combien d’entretiens ?
+
+Pour **comprendre**, comptez cinq à douze entretiens par type de personne. Au septième, vous finirez les phrases à la place des gens : c’est le moment d’arrêter. Pour **compter**, il faudra un questionnaire et beaucoup plus de réponses. C’est l’affaire d’un prochain chapitre.
+
+N’écrivez jamais « 75 % des clients » après huit entretiens. Écrivez « six personnes sur huit nous ont raconté… » C’est moins impressionnant et plus vrai.
+
+!scene [Sur le palier] « Vous revenez quand ? » demande Mme Lisette. « Je ne sais pas encore. » Elle la regarde par-dessus ses lunettes. « Vous voyez. C’est exactement cela. » Clotilde sort son agenda. « Jeudi, dix heures. » « Bien. Je ferai un cake. »
+
+?! Corrigez ces quatre questions d’entretien. a) « Notre application est simple, non ? » b) « Seriez-vous prêt à changer de fournisseur ? » c) « Faites-vous souvent des sauvegardes ? » d) « Que pensez-vous de l’IA ? »
+> **a)** « Pouvez-vous me montrer comment vous réserveriez une salle ? Je ne vous aide pas. »
+> **b)** « Avez-vous déjà changé de fournisseur ? Racontez-moi pourquoi, et ce qui a été difficile. »
+> **c)** « Quand avez-vous fait la dernière sauvegarde ? Pouvez-vous l’ouvrir ? »
+> **d)** « Quelle tâche avez-vous confiée à un outil d’IA cette semaine ? Qu’avez-vous fait de la réponse ? »
+> À chaque fois, on remplace un avis par un fait, et un « souvent » par une date.
+
+= Entretien utilisateur : Conversation préparée où l’on fait raconter une expérience passée, sans rien vendre.
+
+!retenir La dernière fois, les détails, le silence. Un compliment ne pèse rien, un geste pèse tout. Et le besoin se cache souvent dans la phrase d’après.
+
+# Une journée dans la camionnette | 2
+
+Six heures cinquante. Clotilde monte dans la camionnette de Faustin avec un thermos, un carnet et l’interdiction de donner des conseils. « Je regarde, c’est tout. » « Tant mieux, dit Faustin. La dernière personne qui m’a donné des conseils tenait la lampe à l’envers. »
+
+L’entretien dit ce que les gens **racontent**. L’observation montre ce qu’ils **font**. Entre les deux, il y a les habitudes, que plus personne ne voit.
+
+## La panne de la rue des Tanneurs
+
+| Heure | Ce qui se passe | Durée |
+| 9 h 20 | Le bureau appelle : « Il est bloqué. » Rien de plus | 5 min |
+| 9 h 25 | Route | 30 min |
+| 9 h 55 | Diagnostic : une roue de porte usée | 10 min |
+| 10 h 05 | La pièce n’est pas dans la camionnette | 5 min |
+| 10 h 10 | Recherche de la notice dans un classeur | 30 min |
+| 10 h 40 | Retour au dépôt, une autre urgence, le repas | 3 h 50 |
+| 14 h 30 | Deuxième visite, réparation | 12 min |
+
+La réparation prend **douze minutes**. L’immeuble a attendu plus de cinq heures. Pour l’habitant, la panne a duré une demi-journée. Pour le logiciel de Pirouette, « 22 minutes d’intervention ». Les deux chiffres sont justes. Un seul est vécu.
+
+%barres Une panne, vue de l’immeuble : Réparer et comprendre 22 min > Chercher la notice 30 min > Rouler 30 min > Attendre 230 min
+
+## Ce que Faustin n’a pas dit
+
+À midi, Clotilde relit ses notes. Trois choses ne figuraient dans aucun entretien.
+
+1. **Le classeur.** Trente minutes de recherche. « C’est normal », dit Faustin.
+2. **Le retour au dépôt.** « C’est normal. »
+3. **Le mot « divers ».** Le soir, il doit choisir la cause de la panne dans une liste de 140 lignes, sur un écran grand comme un biscuit. Il choisit « divers ». « Tout le monde fait ça. C’est normal. »
+
+**Normal** est le mot préféré de celui qui cherche des idées. Il signale une gêne si ancienne qu’elle fait partie des meubles. Une panne sur huit est notée « divers » chez Pirouette. Aucun modèle d’IA n’apprendra quoi que ce soit d’un « divers ».
+
+? Faustin dit : « Chercher la notice, c’est normal. » Que fait Clotilde ?
++ Elle mesure le temps perdu, puis cherche combien de fois cela arrive chez les autres
+~ Elle raye le sujet, puisque personne ne s’en plaint
+~ Elle explique à Faustin qu’il a tort
+> Une gêne devenue invisible reste une gêne. Il faut la compter, pas la juger.
+
+## Observer sans déranger
+
+- **Prévenir**, dire pourquoi, promettre que l’on ne note pas la personne mais le travail.
+- **Écrire l’heure** de chaque geste. Les durées surprennent toujours.
+- **Noter les bricolages** : le mot de passe sur un papier, la photo de la notice, la pince à linge qui tient un capteur. Un bricolage est une invention qui attend son budget.
+- **Demander « pourquoi » à la fin**, pas pendant.
+- **Rester jusqu’au bout.** Le plus intéressant arrive au moment où l’on range.
+
+%flux Du geste à l’idée : Observer > Compter > Demander pourquoi > Écrire le problème > Chercher une solution
+
+La phrase magique : « Faites comme si je n’étais pas là, et parlez tout haut. » Faustin s’y est mis avec enthousiasme. Il chante, aussi.
+
+## Du geste au problème
+
+Une observation devient utile quand on l’écrit comme un **problème**, sans solution cachée dedans.
+
+| Mal écrit | Bien écrit |
+| « Il manque une tablette avec IA » | « Le technicien ignore quelle pièce emporter avant de partir » |
+| « Il faut numériser les classeurs » | « Trouver la bonne page prend trente minutes » |
+| « La liste des causes est nulle » | « Une panne sur huit n’a pas de cause connue » |
+
+La colonne de gauche ferme la porte : elle contient déjà la réponse. Celle de droite en ouvre plusieurs. Pour la pièce manquante, on peut poser deux questions de plus au téléphone, demander une photo, mieux remplir la camionnette, ou bâtir un assistant. L’IA n’est qu’une réponse parmi quatre. Au chapitre du choix, elle devra battre les trois autres.
+
+!scene [18 h 10] La dernière panne est réparée. Faustin s’essuie les mains. « Alors, tu as appris quelque chose ? » « Que vous passez plus de temps à chercher qu’à réparer. » Il se tait un moment. « Tu sais, en trente et un ans, tu es la première qui regarde sa montre pour moi, et pas contre moi. »
+
+?! Observez une tâche ordinaire pendant vingt minutes : quelqu’un qui prépare une commande, remplit un formulaire ou cherche un document. Notez les heures, un bricolage, et un « c’est normal ». Écrivez ensuite un problème sans solution.
+> **Exemple, l’accueil d’un cabinet médical.** 8 h 00 : trois appels en attente. 8 h 04 : la secrétaire note un rendez-vous sur un papier, car l’agenda est lent. 8 h 11 : elle recopie quatre papiers. 8 h 15 : l’un d’eux est tombé.
+> **Bricolage** : une boîte à chaussures marquée « à recopier ». **« C’est normal »** : l’agenda met neuf secondes à s’ouvrir.
+> **Problème** : « Aux heures d’affluence, un rendez-vous sur vingt est noté sur papier et risque d’être oublié. »
+
+= Observation : Étude d’une personne pendant son vrai travail, sans intervenir.
+= Contournement : Bricolage inventé par quelqu’un pour éviter une difficulté de son outil.
+
+!retenir On note l’heure, les bricolages et le mot « normal ». Puis on écrit le problème sans y glisser la solution.
+
+# Le portrait de Mme Wagener | 2
+
+Prosper a fait un portrait de la cliente idéale. Elle s’appelle Sophie, elle a 35 ans, elle aime la technologie, le yoga et les ascenseurs. Il l’a trouvée dans une banque d’images. Clotilde pose à côté la photo de Mme Wagener : deux téléphones, un sandwich, un regard vers l’horloge. « Laquelle signe nos contrats ? »
+
+Un **persona** est le portrait d’un client type. Il aide toute une équipe à penser à la même personne. À condition que cette personne existe.
+
+## Une carte, pas un roman
+
+| Rubrique | Mme Wagener |
+| Qui | 47 ans, gère 84 immeubles et 60 ascenseurs |
+| Sa journée | Commence à 7 h 40, au téléphone |
+| Ce qu’elle veut réussir | Que personne ne l’appelle pour un ascenseur |
+| Ce qui la gêne | Elle apprend les pannes par les locataires |
+| Ce qu’elle craint | Une assemblée où l’on crie |
+| Ses mots | « Je veux savoir quoi répondre à 8 h 10 » |
+| Ce qu’elle refuse | Un mot de passe de plus |
+
+Le yoga n’y figure pas. On n’écrit que ce qui **change une décision**. Si l’âge ne change rien, il peut disparaître aussi.
+
+La ligne la plus précieuse s’appelle « Ses mots ». C’est une vraie phrase, entendue, entre guillemets. On ne la polit pas.
+
+## Comment il naît
+
+%flux Du terrain au portrait : Rencontrer sept personnes > Chercher ce qui se répète > Regrouper > Écrire la carte > La montrer à une vraie cliente
+
+Clotilde a rencontré sept gestionnaires. Elle a écrit chaque phrase sur un papier, puis a regroupé les papiers qui se ressemblaient. Trois tas sont apparus.
+
+| Tas | Phrases entendues | Personnes |
+| « Je suis prévenue trop tard » | 11 | 6 sur 7 |
+| « Je ne sais pas quoi répondre » | 9 | 6 sur 7 |
+| « La facture est incompréhensible » | 4 | 3 sur 7 |
+| « Je voudrais des statistiques » | 1 | 1 sur 7 |
+
+Le quatrième tas ne contient qu’un papier. C’est pourtant lui qui avait inspiré le projet de départ : un beau portail plein de statistiques. Une seule personne l’avait demandé. Elle parlait fort.
+
+? Une seule cliente sur sept demande des statistiques, avec insistance. Que faire ?
++ Le noter, et construire d’abord ce que six personnes sur sept ont raconté
+~ Construire le portail, car elle insiste
+~ Ne plus jamais parler à cette cliente
+> La voix la plus forte n’est pas la plus nombreuse. On garde le papier, il servira peut-être un jour.
+
+## Un, deux, trois portraits
+
+Pirouette en a gardé **trois** : Mme Wagener, qui gère beaucoup d’immeubles ; M. Isidore, directeur technique d’une maison de soins ; et Mme Eulalie, bénévole, qui s’occupe de sa petite copropriété le dimanche soir.
+
+Ils ne veulent pas la même chose.
+
+| Question | Mme Wagener | M. Isidore | Mme Eulalie |
+| Une panne, c’est | Dix appels | Des repas à porter | Une honte devant les voisins |
+| Elle ou il paie pour | Du silence | Une garantie | Une explication simple |
+| Son outil | Le téléphone | Un logiciel d’entretien | Un cahier |
+
+Au-delà de quatre portraits, plus personne ne s’en souvient. Une équipe qui a douze personas n’en a aucun.
+
+## Le faux portrait écrit par une machine
+
+Achille a demandé à un assistant : « Décris-moi une gestionnaire d’immeubles. » Le résultat était fluide, crédible, et ressemblait… à Sophie. Une machine produit la moyenne de ce qui a été écrit. Elle ignore la phrase de 8 h 10.
+
+On peut l’utiliser pour **préparer** : quelles questions poser, quels métiers oublier de rencontrer, comment regrouper cent phrases. On ne l’utilise pas pour **remplacer** la rencontre. Interroger un client imaginaire a un grand avantage, il est toujours d’accord, et un grand défaut, il ne paie jamais.
+
+!attention Un persona décrit des besoins, pas des préjugés. « Les personnes âgées n’aiment pas la technique » n’est pas un besoin. Mme Lisette envoie des photos de ses écharpes à ses onze petits-enfants.
+
+!scene [Bureau de Mme Wagener] Clotilde lui montre la carte. Elle lit, sourcils froncés. « 7 h 40 ? Non. » Clotilde pâlit. « 7 h 30. » Elle rend la carte. « Le reste, c’est moi. C’est un peu effrayant. Votre concurrent m’a envoyé une plaquette avec une dame qui fait du yoga. »
+
+?! Vous aidez un marché de fruits et légumes à dessiner deux portraits de clients. Vous disposez de ces phrases : « Je viens avant 9 heures, après c’est la foule. » « Je n’achète que ce que je sais cuisiner. » « Je demande toujours une recette. » « Je veux être sorti en dix minutes. » « J’aime qu’on m’appelle par mon nom. » « Je commande la veille par message. » Regroupez-les et rédigez deux cartes de quatre lignes.
+> **Tas 1, les pressés** : avant 9 heures ; sorti en dix minutes ; commande la veille. **Tas 2, les curieux** : une recette ; ce que je sais cuisiner ; être appelé par son nom.
+> **Carte 1.** Veut : repartir vite. Gêne : la file. Mots : « Je veux être sorti en dix minutes. » Refuse : une discussion.
+> **Carte 2.** Veut : bien cuisiner sans se tromper. Gêne : un légume inconnu. Mots : « Je demande toujours une recette. » Refuse : un sac préparé d’avance.
+> Le même étal, deux services : un comptoir de retrait, et une ardoise avec la recette du jour.
+
+= Persona : Portrait d’un client type, construit avec de vrais entretiens.
+= Regroupement par affinités : Méthode qui consiste à écrire chaque observation sur un papier, puis à rapprocher ceux qui se ressemblent.
+
+!retenir Une carte, sept personnes rencontrées, une vraie phrase entre guillemets. Trois portraits au plus. Et pas de yoga, sauf s’il change une décision.
+
+# Le voyage d’une panne | 2
+
+Clotilde déroule sur la table un papier peint, à l’envers. Elle y dessine une ligne : l’histoire d’une panne, vue par Mme Wagener, minute par minute. Au-dessus de chaque étape, un petit visage. Il y a beaucoup de visages tristes. Faustin remarque que le papier peint, à l’endroit, avait des canards.
+
+Un **parcours client** raconte tout ce que vit une personne, du premier souci jusqu’à la fin. Il fait apparaître les trous entre nos services, là où personne ne regarde.
+
+## Le papier peint
+
+| Étape | Ce que fait Mme Wagener | Ce qu’elle ressent | Que fait Pirouette ? |
+| 7 h 40 | Un locataire l’appelle | Surprise | Rien, on ne sait pas encore |
+| 7 h 45 | Elle nous appelle | Agacée | On note « bloqué » |
+| 8 h 10 | Trois locataires rappellent | Impuissante | Rien, on cherche un technicien |
+| 9 h 00 | Elle nous rappelle | Fâchée | « On s’en occupe » |
+| 10 h 40 | Le technicien repart sans réparer | Furieuse | Rien, elle l’apprend par un locataire |
+| 14 h 42 | Réparé | Épuisée | Rien, elle l’apprend le lendemain |
+| Fin du mois | Facture | Méfiante | Une ligne : « intervention » |
+
+Regardez la dernière colonne. Le mot « Rien » y figure **quatre fois**. Pirouette travaille très bien, et se tait très bien aussi.
+
+%courbes Le moral de Mme Wagener :: note de 0 à 10
+| Heures écoulées | Moral |
+| 0 | 6 |
+| 0,5 | 4 |
+| 1,3 | 3 |
+| 3 | 1 |
+| 7 | 5 |
+| 24 | 4 |
+! 3 :: deuxième trajet
+
+Le point le plus bas n’est pas la panne. C’est le moment où le technicien **repart** sans avoir réparé et sans le dire.
+
+## Trois sortes de moments
+
+- **Les moments de douleur** : le creux de la courbe. On les soigne d’abord.
+- **Les moments de vérité** : ceux où le client décide de rester ou de partir. Ici, 8 h 10 : a-t-elle une réponse à donner ?
+- **Les moments oubliés** : la fin. On se souvient surtout du pire instant et du dernier. Une fin en silence gâche une bonne réparation.
+
+? Un client garde surtout deux souvenirs d’un service. Lesquels ?
++ Le moment le plus intense et la fin
+~ La première seconde et la publicité
+~ La moyenne exacte de tous les moments
+> D’où l’intérêt d’un message final : « Réparé à 14 h 42. Une roue de porte était usée. Bon après-midi. » Quinze mots, et l’histoire finit bien.
+
+## Du trou à l’idée
+
+Sous chaque trou, on colle une idée, **avec son prix**.
+
+| Trou | Idée simple | Idée avec IA |
+| Appel trop vague | Trois questions fixes au téléphone | Un assistant qui pose les questions et propose une cause |
+| Silence à 8 h 10 | Un message type, envoyé à la main | Un message envoyé tout seul, avec une heure estimée |
+| Deuxième trajet | Une caisse de vingt pièces fréquentes | La pièce probable, d’après l’historique |
+| Fin muette | Un message « Réparé » | Un résumé clair, écrit d’après la fiche du technicien |
+
+La colonne du milieu peut commencer **lundi**. Elle coûte presque rien. Elle montrera aussi si l’idée plaît, avant de payer la colonne de droite. Clotilde appelle cela « l’escalier d’Ottilie » : une marche à la fois.
+
+## Les coulisses
+
+On ajoute parfois une ligne **sous** le parcours : ce que le client ne voit pas. Qui reçoit l’appel ? Où l’écrit-on ? Qui choisit le technicien ? On découvre alors que l’information « le technicien repart sans réparer » existe bien. Faustin la note dans son cahier. Le cahier reste dans la camionnette. La camionnette ne parle pas à Mme Wagener.
+
+%flux Où l’information s’arrête : Faustin sait > Le cahier sait > La camionnette roule > Mme Wagener ignore
+
+La plupart des mauvais services ne viennent pas d’un manque d’effort. Ils viennent d’une information qui s’est assise en chemin.
+
+!scene [Trois semaines plus tard] Pirouette envoie désormais quatre messages, à la main. Mme Wagener appelle. « Il y a un problème ? » s’inquiète Prosper. « Non, dit-elle. Justement. Je voulais savoir ce que l’on ressent en appelant sans être fâchée. »
+
+?! Dessinez le parcours d’un client qui achète un vélo d’occasion en ligne : au moins six étapes, un moment de douleur, un moment de vérité, et une idée simple pour l’un des trous.
+> **Étapes** : cherche un vélo ; compare trois annonces ; écrit au vendeur ; attend ; se déplace ; essaie ; paie ; rentre ; découvre un frein usé.
+> **Douleur** : l’attente de la réponse du vendeur. **Vérité** : l’essai, où il décide. **Fin** : le frein usé, le dernier souvenir.
+> **Idée simple** : une liste de cinq vérifications à faire avant de payer, affichée au moment du rendez-vous. Aucune IA, une feuille.
+
+= Parcours client : Récit étape par étape de ce que vit une personne avec un service.
+= Moment de vérité : Instant où le client décide de rester, d’acheter ou de partir.
+
+!retenir On déroule l’histoire, on cherche le creux, on soigne la fin. Et sous chaque trou, on colle d’abord l’idée simple.
+
+# La perceuse et le trou | 2
+
+Dans un vieil immeuble de bureaux, raconte Faustin, les gens se plaignaient de l’attente. « Trop lent ! » On a demandé un devis pour des moteurs plus rapides. Très cher. Puis quelqu’un a posé de grands miroirs à côté des portes. Les plaintes ont presque cessé. Les gens se regardaient. L’ascenseur, lui, n’avait pas gagné une seconde.
+
+L’histoire circule dans les écoles de commerce depuis des dizaines d’années, sans que l’on sache bien où elle a commencé. Vraie ou embellie, elle pose la bonne question : **quel travail le client nous confie-t-il ?**
+
+## Embaucher un produit
+
+L’idée a été popularisée par le professeur Clayton Christensen, de Harvard. Un client n’achète pas un produit. Il l’**embauche** pour faire un travail. Quand le travail est mal fait, il licencie le produit.
+
+| Produit | On croit vendre | Travail confié |
+| Miroir à côté de l’ascenseur | De la décoration | Occuper l’attente |
+| Message avant 8 heures | Une notification | Avoir quelque chose à répondre |
+| Contrat d’entretien | Des visites | Ne plus y penser |
+| Horaire de trains, pour Gustave | Des renseignements | Se détendre |
+
+Un travail a trois faces.
+
+- **La face pratique** : faire monter 90 plateaux à midi.
+- **La face émotionnelle** : ne pas avoir peur que cela lâche.
+- **La face sociale** : ne pas passer pour quelqu’un de négligent devant les familles.
+
+Une offre qui ne parle que de la face pratique laisse les deux autres au concurrent.
+
+## La phrase du travail
+
+On l’écrit avec un moule simple.
+
+« Quand **(la situation)**, je veux **(l’action)**, pour **(le résultat)**. »
+
+- Quand un locataire m’appelle à 7 h 40, je veux connaître l’heure de la réparation, pour lui répondre sans rappeler.
+- Quand je prépare l’assemblée, je veux un résumé des pannes de l’année, pour justifier la dépense.
+- Quand je monte chez moi avec des courses, je veux savoir si la cabine marche, pour choisir entre l’eau et le poireau.
+
+Aucune de ces phrases ne contient le nom d’un outil. C’est bon signe. Le travail reste, les outils passent. On voulait déjà monter des charges il y a deux mille ans.
+
+? Quelle phrase décrit un travail à accomplir ?
++ « Quand je pars en intervention, je veux avoir la bonne pièce, pour réparer du premier coup »
+~ « Je veux une application avec un assistant »
+~ « Je veux de l’IA prédictive »
+> Les deux autres demandent un outil. On ignore encore pourquoi.
+
+## Les vrais concurrents
+
+Quand on connaît le travail, la liste des concurrents change. Pour « avoir quelque chose à répondre à 8 h 10 », les rivaux de Pirouette sont : un collègue débrouillard, une phrase toute faite (« le technicien est prévenu »), et l’absence de réponse.
+
+Pour « ne plus y penser », le rival le plus dangereux est la confiance que Mme Wagener accorde déjà à quelqu’un d’autre.
+
+%flux Remonter au travail : Je veux une perceuse > Pour faire un trou > Pour accrocher un cadre > Pour me sentir chez moi
+
+On remonte en demandant « pour quoi faire ? » trois ou quatre fois. Attention à ne pas monter trop haut : à la dixième question, tout le monde veut être heureux, et l’on ne sait plus quoi fabriquer. On s’arrête à l’étage où l’on peut **agir**.
+
+## Et l’IA ?
+
+Beaucoup de projets d’IA échouent parce qu’ils commencent par la perceuse. « Nous avons un modèle de langue, à quoi pourrait-il servir ? » C’est la question à l’envers. Elle donne des démonstrations.
+
+La question à l’endroit : « Quel travail est mal fait aujourd’hui, et pourquoi ? » Puis seulement : « Un modèle le ferait-il mieux, plus vite ou moins cher que les autres moyens ? »
+
+| À l’envers | À l’endroit |
+| « Mettons un assistant sur notre site » | « Les clients ne trouvent pas l’horaire. Peut-on l’écrire en gros ? » |
+| « Analysons nos données » | « On apporte la mauvaise pièce une fois sur cinq. Que savons-nous avant de partir ? » |
+
+!scene [Hall de Pirouette] Prosper a fait poser un miroir dans le hall. Les visiteurs attendent mieux. Prosper aussi. Ottilie, qui prend l’escalier, est la seule à ne jamais le voir. On le lui raconte.
+
+?! Écrivez le travail confié à chacun de ces produits, avec le moule « Quand…, je veux…, pour… ». a) Un parapluie de réception. b) Un robot qui résume les réunions. c) Une assurance voyage.
+> **a)** Quand il pleut à la sortie d’un rendez-vous, je veux rester sec, pour arriver présentable chez le client suivant.
+> **b)** Quand je sors de la quatrième réunion de la journée, je veux retrouver qui doit faire quoi, pour ne rien oublier. Remarquez que le travail n’est pas « lire un résumé ». Trois lignes de décisions suffisent.
+> **c)** Quand je réserve un voyage six mois avant, je veux pouvoir annuler sans perdre l’argent, pour réserver sans angoisse.
+
+= Travail à accomplir : Résultat pour lequel une personne « embauche » un produit ou un service. En anglais, « job to be done ».
+
+!retenir On n’achète pas une perceuse, ni même un trou : on accroche un cadre. Quand…, je veux…, pour… Et l’on demande à l’IA de battre le miroir.
+
+# Trois cercles à la craie | 2
+
+« Tout le monde prend l’ascenseur, dit Clotilde. Notre marché est immense. » Gustave ne répond pas. Il retourne une enveloppe et sort son crayon. Quand Gustave retourne une enveloppe, l’heure est grave. Achille va fermer la porte.
+
+Mesurer un marché, c’est répondre à une question simple : **combien de clients, à quel prix, avec quelle chance de les obtenir ?**
+
+## Du plus grand au plus petit
+
+%pyramide Les trois cercles : Marché total, tous les acheteurs imaginables > Marché servi, ceux à qui l’offre convient > Marché visé, ceux que l’on peut obtenir en trois ans
+
+En anglais, on les appelle **TAM, SAM et SOM**. Voici le contrat Disponibilité, vendu 45 euros de plus par mois et par ascenseur.
+
+\`\`\`feuille
+titre Le marché du contrat Disponibilité
+| Cercle | Ascenseurs | Prix par mois | Valeur par an |
+| Total | 9 000 | 45 € | =B2*C2*12 {€} |
+| Servi | 1 890 | 45 € | =B3*C3*12 {€} |
+| Visé en trois ans | 190 | 45 € | =B4*C4*12 {€} |
+\`\`\`
+
+Le premier chiffre, 4 860 000 euros, fait rêver Ottilie. Le dernier, 102 600 euros, paie les salaires. Gustave ne regarde que le dernier.
+
+## D’où viennent les nombres ?
+
+**9 000 ascenseurs.** Aucune statistique publique récente ne donne ce nombre pour le Luxembourg. Interrogé par une députée ou un député en 2026, le gouvernement a répondu ne pas disposer de statistiques sur les pannes. Clotilde a donc estimé par trois chemins.
+
+| Chemin | Calcul | Résultat |
+| Notre part | 1 800 ascenseurs, environ un sur cinq d’après nos fournisseurs | 9 000 |
+| Les immeubles | Immeubles de plus de trois étages dans dix communes, étendus au pays | 8 200 |
+| L’avis de deux contrôleurs | « Un peu moins de dix mille » | 9 800 |
+
+Elle écrit : « environ 9 000, entre 8 000 et 10 000, estimation de décembre 2026 ». Trois chemins qui arrivent au même village rassurent. Un seul chemin ne prouve rien.
+
+**1 890 ascenseurs servis.** Ceux pour qui une panne est vraiment grave : maisons de soins, hôpitaux, hôtels, grandes résidences avec des habitants âgés. Environ 21 % du total.
+
+**190 visés.** 120 chez les clients actuels de Pirouette, 70 chez de nouveaux. Pourquoi 190 ? Parce que Prosper peut mener deux rendez-vous sérieux par semaine, qu’un sur trois aboutit, et qu’un client a en moyenne deux ascenseurs. En trois ans, avec les vacances et les imprévus, cela fait 190. Le marché visé dépend autant de **vos bras** que des clients.
+
+## Par le haut ou par le bas ?
+
+- **Par le haut** : « Le marché mondial de l’ascenseur vaut des dizaines de milliards. Avec 1 % seulement… » Ce 1 % n’a jamais appelé personne. Il n’a ni nom, ni téléphone.
+- **Par le bas** : « Voici 63 maisons de soins et hôtels. J’en ai appelé 20. Six veulent un essai. »
+
+%flux Compter par le bas : Liste de vrais clients > Prix réel > Part qui accepte > Total
+
+On présente parfois les deux. Quand ils se ressemblent, tant mieux. Quand ils diffèrent de cent fois, on croit celui du bas.
+
+? « Il y a 6 millions de chats en ville. Si 1 % achètent notre litière connectée, nous sommes riches. » Quel est le défaut ?
++ Le 1 % n’a aucune raison derrière lui : personne n’a été interrogé
+~ Les chats sont trop nombreux
+~ Il fallait prendre 2 %
+> De plus, les chats utilisent mais ne paient pas. Ce sont d’ailleurs des utilisateurs très exigeants.
+
+## Un marché bouge
+
+Trois questions de plus évitent de photographier un train en marche.
+
+1. **Grandit-il ?** La population vieillit, donc les lieux sensibles augmentent.
+2. **Qui y entre ?** Grand Étage propose déjà un capteur dans 40 % de ses contrats.
+3. **Combien de temps reste-t-il ?** Un avantage qui dure deux ans doit se rembourser en un.
+
+!attention Un grand marché attire de grands concurrents. Un petit marché mal servi, où l’on vous connaît par votre prénom, vaut souvent mieux qu’un immense marché où personne ne vous attend.
+
+!scene [L’enveloppe] Au dos, Gustave a écrit 102 600, puis l’a souligné deux fois. « C’est petit ? » demande Clotilde, inquiète. « C’est vrai, dit-il. On peut construire sur du vrai. Sur 4 860 000, on ne peut construire qu’une présentation. »
+
+?! Une école de langues veut proposer des cours de luxembourgeois avec un assistant vocal, à 25 euros par mois. Estimez les trois cercles par le bas, avec des hypothèses écrites. Données : 40 000 personnes prennent un cours de langue dans la région, 30 % en luxembourgeois ; l’école compte 600 élèves, dont 240 en luxembourgeois ; sur 20 élèves interrogés, 5 ont versé un acompte.
+> **Total** : 40 000 × 25 × 12 = 12 000 000 €. Il ne sert à rien, sauf à remplir la première case.
+> **Servi** : 40 000 × 30 % = 12 000 personnes, soit 12 000 × 25 × 12 = 3 600 000 €.
+> **Visé** : 5 élèves sur 20 ont payé, soit 25 %. Sur 240 élèves, cela ferait 60 personnes. Soit 60 × 25 × 12 = 18 000 € par an.
+> **Prudence** : vingt personnes, c’est peu. On écrit « entre 30 et 90 élèves », donc entre 9 000 et 27 000 €. Et l’on n’embauche pas trois ingénieurs.
+
+= Marché total : Valeur de toutes les ventes possibles si chaque client imaginable achetait. En anglais, TAM.
+= Marché servi : Partie du marché à laquelle l’offre convient vraiment. En anglais, SAM.
+= Marché visé : Partie que l’on peut obtenir avec ses moyens, dans un temps donné. En anglais, SOM.
+
+!retenir Trois cercles, comptés par le bas, avec une fourchette et une date. On dépense selon le plus petit.
+
+# Dix jours pour comprendre un marché | 2
+
+« Une étude de marché ? Six mois et 60 000 euros », annonce le consultant. Il a de belles chaussures. Gustave le raccompagne avec une grande politesse, jusqu’à l’ascenseur. Puis il se tourne vers Clotilde : « Vous avez dix jours et un forfait de téléphone. »
+
+Une **étude de marché** répond à quatre questions : qui sont les clients, que veulent-ils, qui les sert déjà, à quel prix. On peut y répondre sérieusement en deux semaines. On y répondra encore mieux plus tard.
+
+## Le plan des dix jours
+
+| Jour | On fait | On obtient |
+| 1 | Écrire les questions et ce que l’on croit | Une page |
+| 2 et 3 | Lire ce qui existe déjà | Des chiffres, avec leurs sources |
+| 4 à 7 | Appeler et rencontrer douze personnes | Des histoires, des phrases |
+| 8 | Comparer les concurrents | Un tableau |
+| 9 | Compter les trois cercles | Une fourchette |
+| 10 | Écrire la conclusion | Deux pages et une décision |
+
+On commence par ce que l’on **croit**, car on cherchera malgré soi à le confirmer. Une fois écrit, c’est plus facile à attraper. Clotilde croyait que les hôtels seraient les meilleurs clients. Elle l’a écrit. Elle s’est trompée, et la page l’a prouvé.
+
+## Lire ce qui existe
+
+Deux jours, pas davantage. On cherche des **données déjà là**.
+
+- Dans la maison : les contrats, les pannes, les réclamations, les devis refusés. Les devis refusés sont un trésor : chacun contient un prix et un non.
+- Chez les autres : statistiques publiques, comptes des concurrents, annuaires, permis de construire.
+- Dans la presse du métier : ce que l’on y vend, ce dont on s’y plaint.
+
+Pirouette trouve dans ses propres tiroirs 212 devis refusés en trois ans. Motif noté : « prix » pour 190 d’entre eux. Prosper en rappelle vingt. Pour onze, la vraie raison était le **délai**. « Prix » était la case la plus facile à cocher.
+
+## Douze conversations
+
+On choisit des personnes **différentes** : des clients heureux, des clients partis, des gens qui n’ont jamais été clients. Interroger seulement ses clients fidèles, c’est demander à sa grand-mère si l’on est beau.
+
+| Type | Nombre | Ce qu’ils ont appris à Clotilde |
+| Clients actuels | 4 | Ils veulent surtout être prévenus |
+| Clients partis | 3 | Le silence les a fait partir |
+| Jamais clients, maisons de soins | 3 | Une panne coûte deux aides pour la journée |
+| Jamais clients, hôtels | 2 | Les clients prennent l’escalier et râlent peu |
+
+Voilà pourquoi les hôtels ont perdu la première place. Une panne y gêne. Dans une maison de soins, elle bloque : un résident ne descend plus, 90 repas montent à bras.
+
+? Vous étudiez un marché en interrogeant vos dix meilleurs clients. Quel est le risque ?
++ Croire que tout le monde pense comme eux
+~ Les déranger pendant le repas
+~ Aucun, ce sont les meilleurs
+> On ajoute ceux qui sont partis et ceux qui ne sont jamais venus. Ils savent ce que les fidèles ont oublié.
+
+## Le tableau des offres
+
+On relève pour chaque concurrent : ce qu’il promet, ce qu’il fait vraiment, son prix, ses clients mécontents.
+
+| Offre | Promesse | Prix par mois | Ce que disent les clients |
+| Pirouette Essentiel | Entretien et dépannage | 165 € | « Compétents, mais muets » |
+| Grand Étage connecté | « Zéro surprise » | 148 € | « Rapides, jamais la même personne » |
+| Tictac | Une alerte avant la panne | 29 €, sans réparation | « Trop de fausses alertes » |
+| Ne rien changer | Aucune | 0 € | « On a l’habitude » |
+
+Les trous du tableau comptent autant que les cases. **Personne ne promet de résultat.** Tous promettent des visites, des capteurs ou des alertes. Aucun ne dit : « Votre ascenseur marchera, ou nous vous remboursons. » C’est une place libre.
+
+## Deux pages, une décision
+
+La conclusion tient en quatre phrases.
+
+« Environ 1 890 ascenseurs se trouvent dans des lieux où une panne est grave. Dans les maisons de soins, une journée de panne coûte environ 720 euros. Aucun concurrent ne garantit un résultat. Nous proposons de vendre une disponibilité garantie à 190 ascenseurs en trois ans, en commençant par trois maisons de soins. »
+
+%flux L’étude en une ligne : Un besoin fort > Mal servi > Assez de clients > Un premier essai
+
+Une étude de marché n’est pas une preuve. C’est une **bonne raison d’essayer**. La preuve viendra des clients qui paient.
+
+!scene [Dixième jour] Clotilde pose deux pages sur le bureau de Gustave. Coût total : 486 euros, dont un parking très cher à Luxembourg-Ville. Il lit, tourne la feuille, cherche le reste. « C’est tout ? » « C’est tout. » Il range l’enveloppe. Il n’en a pas eu besoin.
+
+?! Vous voulez ouvrir un atelier de réparation de téléphones dans une petite ville. Écrivez le plan de votre étude en dix jours : trois choses que vous croyez, trois sources existantes, le profil des douze personnes, et la phrase qui vous ferait renoncer.
+> **Je crois** : les gens préfèrent réparer que remplacer ; ils viennent pour l’écran ; ils acceptent d’attendre une journée.
+> **Sources** : le nombre d’habitants et leur âge ; les prix affichés des trois ateliers les plus proches ; les avis laissés par leurs clients.
+> **Douze personnes** : quatre qui ont réparé cette année, quatre qui ont remplacé, deux commerçants, deux élèves.
+> **Je renonce si** : moins de trois personnes sur douze ont cassé leur téléphone et cherché à le réparer dans les douze derniers mois.
+
+= Étude de marché : Travail organisé pour connaître les clients, leurs besoins, les concurrents et les prix.
+= Offre : Ensemble de ce que l’on promet, de ce que l’on fait et du prix demandé.
+
+!retenir Dix jours, douze personnes différentes, les tiroirs avant Internet. On écrit d’abord ce que l’on croit, pour pouvoir le voir tomber.
+
+# Combien de personnes interroger ? | 2
+
+Prosper a interrogé dix personnes à la sortie de la boulangerie. Sept aiment les ascenseurs. « 70 % des Luxembourgeois ! » Gustave demande combien il y avait de personnes devant la boulangerie. Onze. La onzième avait la bouche pleine.
+
+Pour comprendre, quelques entretiens suffisent. Pour **compter**, il faut un **échantillon** : un petit groupe que l’on interroge à la place de tous les autres. La question est : à quel point le petit groupe ressemble-t-il au grand ?
+
+## La cuillère et la soupe
+
+On goûte une soupe avec une cuillère, pas avec une casserole. Deux conditions : que la soupe soit bien **remuée**, et que la cuillère ne soit pas trop **petite**.
+
+- Remuée : on choisit les personnes au hasard, pas parmi ses amis.
+- Assez grande : plus le groupe est grand, plus le hasard se calme.
+
+La taille de la casserole compte étonnamment peu. La même cuillère goûte aussi bien une marmite qu’une assiette.
+
+## La marge d’erreur
+
+Une règle simple donne l’ordre de grandeur, pour un pourcentage proche de 50 et une confiance de 95 % : **divisez 1 par la racine carrée du nombre de réponses**.
+
+\`\`\`feuille
+titre La marge d’erreur, à peu près
+| Réponses | Racine | Marge |
+| 10 | =RACINE(A2) | =1/B2 {%} |
+| 100 | =RACINE(A3) | =1/B3 {%} |
+| 400 | =RACINE(A4) | =1/B4 {%} |
+| 1 000 | =RACINE(A5) | =1/B5 {%} |
+| 2 500 | =RACINE(A6) | =1/B6 {%} |
+\`\`\`
+
+Avec 10 réponses, la marge dépasse 30 points. Les « 70 % » de Prosper veulent donc dire : « entre 40 et 100 ». Autrement dit, il a appris que des gens aiment les ascenseurs.
+
+Avec 400 réponses, on est à 5 points près. Pour diviser la marge par deux, il faut **quatre fois** plus de réponses. C’est pourquoi les sondages s’arrêtent souvent vers mille : ensuite, chaque point coûte une fortune.
+
+? Une enquête donne 52 % de oui sur 400 réponses. Peut-on dire que la majorité est pour ?
++ Pas avec certitude : le vrai chiffre peut se trouver entre 47 et 57 %
+~ Oui, 52 est plus grand que 50
+~ Non, car 400 est toujours trop petit
+> 5 points de marge dans chaque sens. Il faudrait au moins 55 % pour être tranquille.
+
+## Quand la casserole est petite
+
+Pirouette a 1 800 ascenseurs, gérés par 640 clients. Faut-il vraiment 400 réponses ? Non. Quand on interroge une grande part de la population, la marge diminue. Pour 640 clients et 5 points de marge, il suffit d’environ **240** réponses. Et si l’on accepte 10 points, une petite centaine suffit.
+
+Mieux encore : avec 640 clients, on peut écrire à **tous**. Le problème change alors de nature. Ce n’est plus « combien en interroger ? », mais « **qui répond ?** »
+
+## Le vrai danger
+
+Clotilde écrit à 640 clients. 96 répondent, soit 15 %. Parmi eux, 71 % sont mécontents. Catastrophe ? Pas forcément. Qui répond à une enquête ? Les très contents et les très fâchés. Les autres ont autre chose à faire.
+
+%flux Quatre façons de fausser une enquête : Choisir ses amis > N’écouter que ceux qui répondent > Poser une question qui penche > S’arrêter quand le chiffre plaît
+
+| Défaut | Exemple | Remède |
+| Choix facile | La sortie de la boulangerie | Tirer au hasard dans la liste |
+| Volontaires | 15 % de réponses | Rappeler 30 silencieux |
+| Question qui penche | « Êtes-vous gêné par nos retards ? » | « Comment s’est passée la dernière visite ? » |
+| Arrêt opportun | On cesse à 70 % | Fixer le nombre avant |
+
+Elle rappelle trente silencieux tirés au hasard. Vingt-deux répondent. Neuf sont mécontents, soit 41 %. Loin des 71 %. La vérité se trouve sans doute plus près de 45 que de 71, et c’est déjà beaucoup.
+
+Un petit échantillon bien choisi bat un grand échantillon mal choisi. Un million de réponses de mécontents restent un million de réponses de mécontents.
+
+!attention Pas de prénom, pas d’adresse, sauf si l’on en a vraiment besoin. On dit à quoi servent les réponses et combien de temps on les garde. Une enquête anonyme est aussi plus sincère.
+
+!scene [Boulangerie, samedi] Prosper est revenu avec un dé. Il interroge une personne sur trois, quelle que soit sa tête. À la fin de la matinée, il a 60 réponses, une marge de 13 points et deux kilos de brioche. « Cette fois, c’est scientifique. » « La brioche aussi ? » demande Gustave en se servant.
+
+?! Une cantine de 900 élèves veut connaître la part de ceux qui aimeraient un repas sans viande par semaine. La directrice propose d’interroger les 25 élèves de l’atelier jardinage. Que lui dites-vous ? Proposez une méthode et calculez la marge.
+> Les jardiniers aiment sans doute les légumes plus que la moyenne : la soupe n’est pas remuée. Et 25 réponses donnent une marge de 1 ÷ 5 = 20 points.
+> **Méthode** : tirer au hasard 100 élèves dans la liste, toutes classes mêlées, avec une question neutre : « Parmi ces quatre menus, lequel choisirais-tu mardi ? » Marge : environ 10 points, un peu moins puisque l’on interroge un élève sur neuf.
+> **Encore mieux** : servir le repas un mardi sur deux pendant un mois, et compter les assiettes vides. Une assiette ne cherche pas à faire plaisir.
+
+= Marge d’erreur : Écart probable entre le résultat d’un échantillon et la vérité, dû au hasard.
+= Représentatif : Se dit d’un échantillon qui ressemble à l’ensemble que l’on veut connaître.
+
+!retenir Remuer la soupe d’abord, choisir la cuillère ensuite. Un divisé par la racine carrée. Et toujours demander qui n’a pas répondu.
+
+# Couper le marché en morceaux | 2
+
+Prosper vend la même offre à tout le monde. Même dépliant, même prix, même sourire. Un gérant de parking lui a demandé en quoi le contrat protégeait les personnes âgées. Prosper a improvisé. Ce fut long.
+
+Un marché n’est pas une foule. C’est plusieurs petits groupes, serrés les uns contre les autres. Les séparer s’appelle **segmenter**.
+
+## Un bon morceau
+
+Un **segment** réunit des clients qui ont le même besoin et réagissent de la même façon. Il doit réussir quatre examens.
+
+| Examen | Question | Exemple raté |
+| Semblable | Les membres veulent-ils la même chose ? | « Les immeubles » |
+| Mesurable | Peut-on les compter ? | « Les gens pressés » |
+| Atteignable | Sait-on où les trouver ? | « Ceux qui ont peur du noir » |
+| Assez grand | Vaut-il un effort à part ? | « Les phares habités » |
+
+## Avec quel couteau ?
+
+On peut couper de plusieurs façons.
+
+- **Qui ils sont** : la taille, le métier, le lieu. Facile à trouver, peu bavard.
+- **Ce qu’ils font** : nombre de pannes, appels, retards de paiement. Déjà dans vos fichiers.
+- **Ce qu’ils veulent** : du silence, une garantie, un prix bas. Le plus utile, et le plus long à découvrir.
+
+%flux Le bon ordre : Écouter les besoins > Trouver ce qui les annonce > Compter
+
+La méthode : on part du besoin, puis on cherche un signe **visible** qui permet de le deviner. « Une panne y est grave » est un besoin. « C’est une maison de soins » est un signe. On trouve les maisons de soins dans un annuaire. On ne trouve pas « les gens inquiets » dans un annuaire, sauf peut-être chez les assureurs.
+
+## Les cinq morceaux de Pirouette
+
+| Segment | Ascenseurs | Pannes par an, chacun | Ce qu’ils veulent |
+| Petites résidences | 980 | 3,1 | Payer peu, comprendre la facture |
+| Grandes résidences | 370 | 5,4 | Moins d’appels de locataires |
+| Bureaux et commerces | 270 | 4,9 | Réparer hors des heures d’ouverture |
+| Maisons de soins, hôpitaux | 110 | 7,8 | Ne jamais s’arrêter |
+| Hôtels | 70 | 5,1 | Que le client ne voie rien |
+
+Total : 1 800. La moyenne de 4,2 pannes n’existe nulle part dans la colonne. C’est souvent le cas : le client moyen est une personne que personne n’a jamais rencontrée. (Le total de la feuille s’écarte un peu des 7 560 pannes, car les moyennes sont arrondies.)
+
+\`\`\`feuille
+titre La moyenne cache cinq histoires
+| Segment | Ascenseurs | Pannes chacun | Total |
+| Petites résidences | 980 | 3,1 | =B2*C2 {n} |
+| Grandes résidences | 370 | 5,4 | =B3*C3 {n} |
+| Bureaux et commerces | 270 | 4,9 | =B4*C4 {n} |
+| Soins et hôpitaux | 110 | 7,8 | =B5*C5 {n} |
+| Hôtels | 70 | 5,1 | =B6*C6 {n} |
+| Ensemble | =SOMME(B2:B6) {n} | =ARRONDI(D7/B7;1) | =SOMME(D2:D6) {n} |
+\`\`\`
+
+Les maisons de soins ont 6 % des ascenseurs et 11 % des pannes : on y monte et descend toute la journée, avec des lits et des chariots.
+
+? Pourquoi « les propriétaires qui aiment la technologie » est-il un mauvais segment ?
++ On ne peut ni les compter ni les trouver, et l’on ignore ce qu’ils veulent
+~ Ils sont trop riches
+~ Ils n’ont pas d’ascenseur
+> Un goût n’est pas une adresse. Cherchez plutôt un comportement visible : « ceux qui ont déjà installé des caméras ».
+
+## Et si une machine coupait ?
+
+Une méthode de calcul peut regrouper toute seule les clients qui se ressemblent. Vous l’avez rencontrée dans « Comprendre l’IA » : on ne donne pas d’étiquettes, la machine propose des groupes. Clotilde lui confie quatre colonnes : nombre d’étages, trajets par jour, pannes par an, délai de paiement.
+
+La machine rend quatre groupes. Trois ressemblent à ceux que l’on connaissait. Le quatrième surprend : **38 immeubles** avec peu d’étages, beaucoup de pannes et des paiements très rapides. Personne ne comprend. Faustin regarde la liste. « Ce sont les cabinets médicaux. Les patients retiennent la porte. »
+
+La machine a vu le groupe. Faustin lui a donné un **nom**. Sans le nom, on avait des points sur un écran. Avec le nom, on a une offre : une porte qui se referme plus doucement.
+
+!attention On ne segmente pas n’importe comment. Couper selon l’origine, la santé ou la religion est interdit dans la plupart des cas, et indigne dans tous. Et un prix différent selon la personne doit pouvoir s’expliquer à voix haute.
+
+!scene [Bureau de Prosper] Il a maintenant cinq dépliants. Il entre chez un gérant de parking. Il cherche. Les cinq parlent d’autre chose. « Nous n’avons rien pour vous, dit-il enfin. Je suis désolé. » Le gérant lui serre la main longtemps. C’est la première fois qu’un vendeur lui fait gagner une heure.
+
+?! Un club de natation a 800 membres : 300 enfants, 200 adultes du matin, 180 adultes du soir et 120 personnes de plus de 65 ans. Le club envoie à tous la même lettre : « Améliorez vos performances ! » Proposez trois segments utiles, un besoin et une phrase pour chacun.
+> **Parents des enfants** : ils veulent la sécurité et un horaire qui tombe bien. « Votre enfant nage seul en dix-huit séances, avec le même maître-nageur. »
+> **Adultes du matin et du soir** : même besoin, ne pas perdre de temps. « Une ligne libre garantie, quarante minutes, douche comprise. » Ils forment un seul segment, malgré l’horaire.
+> **Plus de 65 ans** : bouger sans se faire mal et voir du monde. « De l’eau à 30 degrés, et un café après. »
+> Personne n’a parlé de performances. La lettre s’adressait à un neuvième groupe, celui de l’entraîneur.
+
+= Segment : Groupe de clients qui ont le même besoin et réagissent de la même façon.
+= Segmentation : Découpage d’un marché en groupes que l’on peut servir différemment.
+
+!retenir Le besoin d’abord, le signe visible ensuite. Le client moyen n’existe pas. La machine trouve les groupes, les gens du métier leur donnent un nom.
+# Choisir sa cible | 2
+
+Cinq segments au mur, une seule fléchette. Prosper propose de la lancer. Achille propose de viser entre les cinq. Ottilie enlève la fléchette. « On ne tire pas une cible au sort. On ne vise pas non plus le mur. »
+
+Une fois le marché coupé en morceaux, il faut en choisir **un pour commencer**. Pas pour toujours. Pour commencer.
+
+## Cinq critères
+
+| Critère | Question | Note de 1 à 5 |
+| Douleur | Le problème coûte-t-il cher au client ? | 5 : très cher |
+| Argent | Peut-il payer, et décider vite ? | 5 : oui, seul |
+| Accès | Savons-nous lui parler ? | 5 : déjà client |
+| Avantage | Sommes-nous meilleurs pour lui ? | 5 : nettement |
+| Exemple | Les autres le regardent-ils ? | 5 : tout le monde |
+
+Le dernier critère surprend. Certains clients en apportent d’autres. Une maison de soins connue vaut dix publicités : les directrices se téléphonent.
+
+## Le calcul de Clotilde
+
+\`\`\`feuille
+titre Quel segment en premier ?
+| Critère | Petites résidences | Grandes résidences | Bureaux | Soins | Hôtels |
+| Douleur | 2 | 3 | 3 | 5 | 2 |
+| Argent | 1 | 3 | 4 | 4 | 4 |
+| Accès | 4 | 4 | 3 | 3 | 2 |
+| Avantage | 3 | 3 | 2 | 5 | 3 |
+| Exemple | 1 | 2 | 2 | 5 | 4 |
+| Total | =SOMME(B2:B6) | =SOMME(C2:C6) | =SOMME(D2:D6) | =SOMME(E2:E6) | =SOMME(F2:F6) |
+\`\`\`
+
+Les soins obtiennent 22 sur 25. Les hôtels et les grandes résidences suivent avec 15. Le résultat paraît évident. Il ne l’était pas en janvier, quand Clotilde rêvait d’hôtels avec des tapis épais.
+
+Une note seule peut tromper. Vérifiez deux choses. Y a-t-il un **zéro caché** ? Un segment parfait qui n’a pas le droit d’acheter vaut zéro, même avec 24 points. Et les notes viennent-elles de **faits** ? À côté de chaque chiffre, Clotilde a écrit une source : une facture, un appel, une phrase.
+
+? Un segment obtient la meilleure note, mais la loi lui interdit d’envoyer ses données à l’extérieur, et notre service l’exige. Que faire ?
++ L’écarter pour l’instant, ou adapter le service avant de le viser
+~ Le garder, car il a la meilleure note
+~ Baisser sa note de deux points
+> Un critère éliminatoire ne se compense pas. C’est une porte fermée, pas un petit défaut.
+
+## Commencer petit, et y être le premier
+
+On conseille souvent de commencer par une **tête de pont** : un petit groupe où l’on peut devenir le choix évident. Trois qualités.
+
+1. **Il se parle.** Un client content le dit à un autre client du même groupe.
+2. **Il souffre assez** pour essayer une nouveauté imparfaite.
+3. **Il ouvre une porte.** Après les maisons de soins viennent les hôpitaux, puis les grandes résidences avec beaucoup de personnes âgées.
+
+%flux L’ordre de Pirouette : Trois maisons de soins > Toutes les maisons de soins du sud > Hôpitaux > Grandes résidences
+
+Avoir 30 % d’un petit groupe vaut mieux que 0,3 % d’un grand. Dans le premier cas, on parle de vous à la cantine. Dans le second, personne ne sait que vous existez, sauf votre comptable.
+
+## Dire non poliment
+
+Choisir une cible, c’est aussi décevoir. Un grand hôtel appelle Pirouette en février. Il veut quarante capteurs, tout de suite, avec un écran doré. Le chèque est gros. Prosper vibre.
+
+Clotilde compte. Quarante capteurs prendraient trois mois à toute l’équipe. Les trois maisons de soins attendraient l’automne. L’écran doré ne servirait à personne d’autre.
+
+La réponse d’Ottilie : « Nous ne sommes pas prêts à bien vous servir cette année. Nous vous appellerons en janvier, avec des preuves. » L’hôtel a été surpris. Puis il a attendu. Un « non » bien fait est une carte de visite.
+
+!attention Une cible n’est pas un mépris des autres. Pirouette continue d’entretenir les 980 petites résidences, avec le même soin. Elle ne leur vend simplement pas un service dont elles n’ont pas besoin.
+
+!scene [Sous le tableau] « Et moi, je suis dans quel segment ? » demande Mme Lisette, qui a apporté des gants à Faustin. « Grandes résidences. » « Combien de points ? » « Quinze. » Elle réfléchit. « Ajoutez-en trois pour le cake. » Gustave ajoute trois points. Personne ne le verra plus jamais tricher.
+
+?! Un artisan fabrique des paniers à vélo sur mesure. Trois segments : les familles avec un vélo cargo, les livreurs à vélo, les touristes. Notez-les de 1 à 5 sur les cinq critères, choisissez, et dites ce qui pourrait vous faire changer d’avis.
+> **Familles** : douleur 4 (rien ne tient), argent 4, accès 3 (une association locale), avantage 5, exemple 5 (tout le monde regarde le vélo devant l’école). Total **21**.
+> **Livreurs** : douleur 5, argent 2, accès 3, avantage 3, exemple 3. Total **16**.
+> **Touristes** : douleur 1, argent 3, accès 2, avantage 2, exemple 1. Total **9**.
+> **Choix** : les familles, en commençant par une seule école. **Je change d’avis si** moins de deux familles sur dix versent un acompte en un mois.
+
+= Cible : Segment que l’on choisit de servir en premier.
+= Tête de pont : Petit groupe de départ, où l’on peut vite devenir le meilleur choix.
+
+!retenir Douleur, argent, accès, avantage, exemple. On cherche le zéro caché, on commence petit, et l’on apprend à dire non avec une date.
+
+# Une promesse que l’on peut tenir | 2
+
+Premier essai de dépliant : « Pirouette, l’ascension augmentée par l’intelligence. » Mme Lisette le lit deux fois, puis le retourne. « C’est pour les fusées ? » Prosper le reprend, un peu froissé. Le dépliant aussi.
+
+Une **proposition de valeur** dit ce que le client gagne et pourquoi chez vous. Si on doit l’expliquer, elle n’est pas finie.
+
+## Deux moitiés qui s’emboîtent
+
+D’un côté, le client. De l’autre, l’offre. On remplit d’abord le côté du client. Toujours.
+
+| Le client : M. Isidore, maison de soins | Notre réponse |
+| **Son travail** : faire vivre 90 résidents sur quatre étages | Surveiller l’ascenseur jour et nuit |
+| **Sa douleur** : porter 90 repas par l’escalier | Réparer en moins de trois heures |
+| **Sa douleur** : ne pas savoir quand cela reviendra | Un message avec l’heure de fin |
+| **Son gain espéré** : dormir le week-end | Un remboursement automatique si nous échouons |
+
+Chaque ligne de droite doit répondre à une ligne de gauche. Une ligne de droite toute seule est une décoration. L’équipe avait ajouté « cabine qui change de couleur selon la météo ». On a cherché en face. Rien. Elle est partie.
+
+Une ligne de gauche toute seule est au contraire un aveu. M. Isidore a aussi dit : « Je dois prouver aux familles que l’ascenseur est sûr. » Personne n’avait de réponse. On a inventé un certificat simple, à afficher près de la cabine. Coût : une feuille.
+
+## La phrase à trous
+
+« Pour **(qui)**, qui **(ont ce problème)**, **(notre offre)** **(apporte ce résultat)**. Contrairement à **(l’autre choix)**, nous **(la différence)**. »
+
+« Pour les maisons de soins, qui ne peuvent pas se passer d’ascenseur, le contrat Disponibilité garantit un appareil en marche 99,5 % du temps. Contrairement aux contrats habituels, nous vous remboursons si nous n’y arrivons pas. »
+
+Le mot IA n’y est pas. On peut le chercher, il est au sous-sol, avec les capteurs, où il travaille. Un client achète un ascenseur qui marche. **Comment** nous y arrivons est notre affaire, sauf s’il pose la question, et alors on répond franchement.
+
+? Quelle promesse est la plus claire pour un cabinet dentaire ?
++ « Un rendez-vous manqué est proposé en une heure à un autre patient »
+~ « Une solution intelligente de gestion de la patientèle »
+~ « L’agenda réinventé par l’IA »
+> On comprend ce qui se passe, pour qui, et en combien de temps. On peut même vérifier.
+
+## Que veut dire 99,5 % ?
+
+Une promesse chiffrée se vérifie. Gustave fait le compte.
+
+Une année compte 8 760 heures. 0,5 % d’arrêt, cela fait **43,8 heures par an**. Aujourd’hui, une maison de soins subit 7,8 pannes par an, d’environ 5 heures chacune : 39 heures. Pirouette tiendrait donc déjà sa promesse **en moyenne**. En moyenne seulement.
+
+\`\`\`feuille
+titre La promesse passée au tamis
+| Maison | Pannes par an | Durée moyenne | Heures d’arrêt | Disponibilité |
+| Les Tilleuls | 5 | 4 | =B2*C2 | =1-D2/8760 {%} |
+| Le Belvédère | 8 | 5 | =B3*C3 | =1-D3/8760 {%} |
+| Sainte-Cécile | 11 | 7 | =B4*C4 | =1-D4/8760 {%} |
+\`\`\`
+
+Sainte-Cécile dépasse la limite : 77 heures. La garantie coûterait un remboursement. Deux moyens d’y remédier : moins de pannes, grâce aux capteurs, ou des pannes plus courtes, grâce à la bonne pièce. Faire passer la durée de sept à trois heures suffit : 11 × 3 = 33 heures. Voilà où l’IA rejoint la promesse.
+
+## Les quatre questions du sceptique
+
+Avant d’imprimer, on lit la promesse à quelqu’un de difficile.
+
+1. **« Et alors ? »** Si la réponse est longue, la valeur n’est pas claire.
+2. **« Prouvez-le. »** Un chiffre, un client, une garantie.
+3. **« Tout le monde dit pareil. »** Où est la différence ?
+4. **« Pourquoi maintenant ? »** Que coûte l’attente ?
+
+%flux Une promesse solide : Un problème réel > Un résultat clair > Une preuve > Une différence
+
+!scene [Deuxième dépliant] « Votre ascenseur marche, ou nous vous remboursons. » Mme Lisette le lit une fois. « Ça, je comprends. » Elle le plie et le glisse dans son sac à tricot. « C’est pour qui ? » « Pour les maisons de soins. » « Ah. » Elle regarde Nestor, longuement. « Et pour lui, il y a un âge minimum ? »
+
+?! Écrivez la phrase à trous pour une cordonnerie qui récupère les chaussures au bureau le matin et les rapporte le soir. Faites passer les quatre questions du sceptique.
+> « Pour les personnes qui travaillent loin d’un cordonnier, notre service vient chercher vos chaussures au bureau à 9 heures et les rapporte réparées à 17 heures. Contrairement à un magasin, vous ne vous déplacez pas. »
+> **Et alors ?** Je garde mon samedi. **Prouvez-le** : « 212 paires rendues le soir même en mars, 4 en retard, réparées gratuitement. » **Tout le monde dit pareil ?** Personne d’autre ne vient au bureau. **Pourquoi maintenant ?** Un talon usé abîme la semelle : 12 euros aujourd’hui, 60 dans un mois.
+
+= Proposition de valeur : Phrase qui dit pour qui, quel problème, quel résultat et quelle différence.
+= Disponibilité : Part du temps pendant laquelle un appareil fonctionne.
+
+!retenir Le client à gauche, l’offre à droite, et chaque ligne trouve sa partenaire. Une bonne promesse se vérifie, et se comprend dès la première lecture.
+
+# Une place dans la tête des gens | 2
+
+Clotilde demande à dix personnes : « Pirouette, cela vous évoque quoi ? » Sept répondent : « Les camionnettes rouges. » Deux : « Mon ascenseur est en panne. » Une : « Un cirque ? » Clotilde rapporte les réponses. Ottilie regarde longtemps par la fenêtre, où passe une camionnette rouge.
+
+Le **positionnement** est la place que l’on occupe dans la tête des clients, par rapport aux autres. On ne la décrète pas. On la gagne, une camionnette à la fois.
+
+## Une carte à deux routes
+
+On choisit deux qualités qui comptent **pour le client**, et l’on place chacun.
+
+%matrice La carte des sociétés d’ascenseurs : Prévient, et prend la responsabilité = place libre > Prévient, sans s’engager = Grand Étage et Tictac > Muet, mais fiable = Pirouette > Muet et lent = trois petits concurrents
+
+La carte montre un coin vide : prévenir **et** s’engager sur le résultat. Un coin vide a deux explications possibles. Soit personne n’y a pensé. Soit personne n’en veut. L’étude de marché a donné la réponse : trois maisons de soins sur trois ont demandé quand cela commençait.
+
+Deux erreurs à éviter. Choisir deux qualités liées, comme « cher » et « haut de gamme » : tout le monde se retrouve sur une ligne. Et choisir des qualités dont on est fier, comme « créé en 1961 ». Les clients n’ont rien contre. Ils ne savent pas quoi en faire.
+
+## La phrase de position
+
+Elle ressemble à la promesse, avec un mot de plus : la **catégorie**.
+
+« Pirouette est **l’entreprise d’entretien** qui **s’engage sur le résultat**, pour les lieux où une panne n’est pas une option. »
+
+La catégorie compte énormément. Si Pirouette dit « start-up de l’ascenseur connecté », on la compare à Tictac, on attend une application et l’on paie 29 euros. Si elle dit « entretien garanti », on la compare à un contrat, et l’on paie 210 euros. Même service, autre tiroir dans la tête.
+
+? Un cabinet propose des bilans comptables expliqués en vidéo. Quelle catégorie choisir pour vendre un service à 2 000 euros ?
++ « Expertise comptable qui s’explique »
+~ « Chaîne de vidéos »
+~ « Application gratuite »
+> On compare un comptable à un comptable. On compare une vidéo à une vidéo, et une vidéo est gratuite.
+
+## Cinq façons de se distinguer
+
+| Position | On dit | Risque |
+| Le moins cher | « 148 € » | Un autre fera 139 |
+| Le plus simple | « Un seul numéro » | Être copié |
+| Le spécialiste | « Seulement les lieux de soins » | Un petit marché |
+| Le garant | « Ça marche ou on rembourse » | Il faut tenir |
+| Le proche | « À vingt minutes de chez vous » | Grandir sans s’éloigner |
+
+Pirouette choisit le garant, avec une pointe de proche. Elle abandonne « le moins cher » à Grand Étage, qui a de plus grosses épaules. On ne tient bien **qu’une** position. Deux, c’est déjà un discours. Cinq, c’est un brouillard.
+
+## Le test de l’ami
+
+Un bon positionnement se répète facilement. Demandez à un client : « Si un ami vous demandait qui nous sommes, que diriez-vous ? » Sa phrase est votre vrai positionnement. Si elle ne vous plaît pas, changez ce que vous faites avant de changer ce que vous dites.
+
+%flux De la parole à la réputation : Promettre une chose > La faire > La prouver > La répéter longtemps
+
+Cela prend du temps. Une réputation se construit en années et se perd en une vidéo.
+
+## Et l’IA dans tout cela ?
+
+« Entreprise augmentée par l’IA » n’est plus une position. En 2026, au Luxembourg, près d’une entreprise de dix salariés ou plus sur deux utilise l’IA. Le dire, c’est annoncer que l’on a l’électricité. Dites plutôt ce qu’elle **change** pour le client : « Nos techniciens arrivent avec la bonne pièce. » On la croira d’autant mieux que Faustin tiendra la pièce à la main.
+
+!scene [Un an plus tard, avec un peu d’avance] Clotilde repose sa question à dix personnes. Cinq disent : « Les camionnettes rouges. » Quatre : « Ceux qui remboursent. » Une : « Un cirque ? » C’est la même personne. Elle habite au rez-de-chaussée.
+
+?! Dessinez la carte de position de quatre lieux où l’on peut déjeuner près de chez vous. Choisissez deux qualités qui comptent vraiment, repérez un coin vide et dites pourquoi il l’est peut-être.
+> **Qualités** : servi vite ou lentement ; repas léger ou copieux. **Placement** : la boulangerie (vite, copieux), la brasserie (lent, copieux), le bar à salades (vite, léger), un quatrième lieu, un restaurant japonais (lent, léger).
+> Aucun coin vide. Je change donc une qualité : « peut-on s’asseoir seul sans être gêné ? » Un coin apparaît : vite, assis seul, au calme.
+> **Pourquoi vide ?** Une personne seule occupe une table pour deux. La solution est un comptoir face à la fenêtre, avec une prise.
+
+= Positionnement : Place occupée dans l’esprit des clients par rapport aux autres choix.
+= Catégorie : Famille de produits à laquelle le client compare spontanément le vôtre.
+
+!retenir Deux qualités qui comptent, un coin vide que l’on explique, une seule position tenue longtemps. Et la bonne catégorie, car c’est elle qui fixe à quoi l’on vous compare.
+
+# Ce qui ravit, ce qui manque | 2
+
+Achille présente son idée : en cas de blocage, la cabine joue du jazz. « Pour détendre. » Mme Lisette réfléchit honnêtement. « Au début, ce serait gentil. Au bout de quarante minutes, je frapperais le saxophone. »
+
+Toutes les qualités ne se valent pas. Un professeur japonais, Noriaki **Kano**, l’a montré en 1984.
+
+## Trois familles
+
+| Famille | Si elle manque | Si elle est là | Dans l’ascenseur |
+| Attendue | Le client part | Il ne remarque rien | La porte s’ouvre |
+| Proportionnelle | Il râle | Il apprécie | Le délai de réparation |
+| Surprise | Il ne remarque rien | Il en parle | Le message avant la panne |
+
+Il existe deux autres familles, plus discrètes. Les fonctions **indifférentes**, que personne ne remarque dans aucun cas, comme la météo dans la cabine. Et les fonctions **gênantes**, qui dérangent quand elles sont là, comme le saxophone.
+
+Personne n’écrit jamais : « Bravo, la porte s’est ouverte. » Mais ne soignez pas la surprise avant l’attendu. Un ascenseur en panne qui joue du jazz est surtout en panne.
+
+## Le questionnaire à deux faces
+
+Comment savoir à quelle famille appartient une idée ? On pose **deux** questions.
+
+1. « Si nous le faisons, que ressentez-vous ? »
+2. « Si nous ne le faisons pas, que ressentez-vous ? »
+
+Pour chacune, cinq réponses : cela me plaît ; c’est normal ; cela m’est égal ; je le supporte ; cela me déplaît.
+
+| Si on le fait | Si on ne le fait pas | Famille |
+| C’est normal | Cela me déplaît | Attendue |
+| Cela me plaît | Cela me déplaît | Proportionnelle |
+| Cela me plaît | Cela m’est égal | Surprise |
+| Cela m’est égal | Cela m’est égal | Indifférente |
+| Cela me déplaît | Cela me plaît | Gênante |
+
+Clotilde interroge quarante clients sur cinq idées. Elle compte les familles.
+
+| Idée | Attendue | Proport. | Surprise | Indifférente | Gênante |
+| Répondre au téléphone en une minute | 31 | 7 | 0 | 2 | 0 |
+| Réparer en trois heures | 9 | 26 | 3 | 2 | 0 |
+| Message avant la panne | 2 | 8 | 24 | 6 | 0 |
+| Certificat affiché | 3 | 5 | 11 | 21 | 0 |
+| Jazz en cas de blocage | 0 | 0 | 4 | 13 | 23 |
+
+On lit la case la plus haute de chaque ligne. Le téléphone est attendu : si l’on ne décroche pas, tout le reste est inutile. Le certificat laisse la plupart indifférents, sauf les maisons de soins, qui sont onze. Le jazz est officiellement gênant. Achille demande un nouveau comptage.
+
+? Une fonction est classée « attendue ». Faut-il dépenser beaucoup pour la rendre exceptionnelle ?
++ Non : il faut qu’elle marche toujours, sans défaut, et investir ailleurs
+~ Oui, plus elle est belle, plus le client est heureux
+~ Non, on peut même la supprimer
+> Une porte qui s’ouvre deux fois mieux ne rend personne deux fois plus heureux. Une porte qui ne s’ouvre pas ruine tout.
+
+## Le temps use les surprises
+
+Une surprise vieillit. Le message avant l’arrivée du livreur étonnait il y a quinze ans. Aujourd’hui, on s’énerve quand il manque.
+
+%flux La vie d’une bonne idée : Surprise > Proportionnelle > Attendue
+
+Deux conséquences. Une avance ne dure pas : on doit préparer la surprise suivante. Et ce que font les livreurs de pizzas aujourd’hui, les clients l’attendront demain de leur réparateur d’ascenseur. Regardez les autres métiers : ils élèvent votre plancher.
+
+Pour l’IA, le mouvement est rapide. Un assistant qui répond en trois secondes ravissait en 2023. En 2026, on lui reproche déjà sa deuxième phrase.
+
+## Que faire du résultat ?
+
+1. Toutes les fonctions **attendues** d’abord. Aucune exception.
+2. Une ou deux **proportionnelles**, choisies parmi celles où l’on peut être le meilleur.
+3. **Une** surprise, peu coûteuse.
+4. Aucune indifférente, même jolie. Aucune gênante, même avec un très bon saxophoniste.
+
+!scene [Atelier] « Treize indifférents, vingt-trois gênés », relit Achille. « Et quatre surpris. » « Qui sont les quatre ? » demande Faustin. « Mme Lisette, trois fois. » « Trois fois ? » « Elle a rempli celui de ses voisines. »
+
+?! Un hôtel hésite entre quatre idées : une eau chaude immédiate, un enregistrement en deux minutes, un petit mot écrit à la main, un miroir qui affiche les cours de la Bourse. Classez-les, puis dites dans quel ordre agir.
+> **Eau chaude** : attendue. **Enregistrement rapide** : proportionnelle, chaque minute gagnée plaît. **Mot à la main** : surprise, elle coûte trente secondes. **Miroir boursier** : indifférente, et gênante pour qui vient se reposer.
+> **Ordre** : réparer l’eau chaude dans toutes les chambres ; réduire l’attente à l’accueil ; écrire les mots. Le miroir reste chez le marchand.
+
+= Modèle de Kano : Méthode qui classe les qualités d’un produit selon l’effet de leur présence et de leur absence.
+= Qualité attendue : Qualité que l’on remarque seulement quand elle manque.
+
+!retenir L’attendu d’abord, puis une qualité où l’on est le meilleur, puis une petite surprise. Et l’on range le saxophone.
+
+# D’abord, ensuite, jamais | 2
+
+Trente et un papiers sur le mur : ce sont les fonctions du futur assistant de Faustin. Il y a de l’argent pour sept. Chacun trouve les siennes indispensables. À 18 heures, il reste trente et un papiers et plus de café.
+
+Il faut une règle. En voici deux, qui se complètent.
+
+## MoSCoW : quatre tas
+
+Les initiales anglaises donnent un nom de ville. Ne cherchez pas la neige.
+
+| Tas | Sens | Pour l’assistant |
+| **Must** | Sans cela, on ne lance pas | Les trois pièces probables ; la bonne page de la notice |
+| **Should** | Important, mais on survit un mois sans | La photo de la pièce ; l’historique de l’appareil |
+| **Could** | Si le temps le permet | La dictée vocale ; le choix de la langue |
+| **Won’t** | Pas cette fois | Le jazz ; les blagues ; la météo |
+
+Deux règles pour que cela fonctionne.
+
+1. Le premier tas ne dépasse pas **60 %** du temps disponible. Le reste absorbe les surprises, et il y en a toujours.
+2. Le dernier tas est **écrit et affiché**. Il ne dit pas « jamais ». Il dit « pas cette fois », ce qui évite d’en reparler chaque mardi.
+
+La question pour trier : « Si nous lançons lundi **sans** cette fonction, que se passe-t-il ? » Si la réponse est « on ne peut pas travailler », c’est un Must. Si c’est « ce serait dommage », non.
+
+? Dans une liste de 31 fonctions, l’équipe en classe 27 en « Must ». Que faut-il faire ?
++ Reposer la question : « Que se passe-t-il si nous lançons sans ? », fonction par fonction
+~ Demander 27 fois plus de budget
+~ Lancer les 27, c’est la règle
+> Quand tout est indispensable, on n’a pas trié. On a seulement recopié la liste avec de l’enthousiasme.
+
+## RICE : quatre nombres
+
+MoSCoW range. RICE **classe**. On calcule une note avec quatre nombres.
+
+- **Portée** : combien de fois par mois cela sert-il ?
+- **Effet** : à quel point cela aide-t-il ? 3 énorme, 2 fort, 1 moyen, 0,5 faible.
+- **Confiance** : en est-on sûr ? 100 % mesuré, 80 % entretiens, 50 % intuition.
+- **Effort** : combien de semaines de travail ?
+
+Note = portée × effet × confiance ÷ effort.
+
+\`\`\`feuille
+titre RICE, les fonctions de l’assistant
+| Fonction | Portée | Effet | Confiance | Effort | Note |
+| Pièces probables | 630 | 3 | 80 % | 6 | =ARRONDI(B2*C2*D2/E2;0) |
+| Bonne page de la notice | 420 | 2 | 100 % | 3 | =ARRONDI(B3*C3*D3/E3;0) |
+| Photo de la pièce | 300 | 1 | 80 % | 2 | =ARRONDI(B4*C4*D4/E4;0) |
+| Dictée vocale | 630 | 0,5 | 50 % | 5 | =ARRONDI(B5*C5*D5/E5;0) |
+| Blagues | 630 | 0,5 | 10 % | 1 | =ARRONDI(B6*C6*D6/E6;0) |
+\`\`\`
+
+La bonne page de la notice arrive **première** avec 280. Les pièces probables suivent avec 252. Surprise pour l’équipe : on commence donc par la notice. Trois semaines de travail, une aide immédiate, et pas besoin d’historique propre.
+
+Les 630 viennent d’un calcul : 7 560 pannes divisées par 12 mois.
+
+## Se méfier de la note
+
+Regardez les blagues. Avec une confiance de 10 %, elles obtiennent 32, autant que la dictée vocale. Un calcul ne remplace pas le bon sens. Il **montre où l’on n’est pas d’accord**.
+
+Quand deux personnes donnent des notes différentes, la discussion devient utile. « Pourquoi mets-tu 3 d’effet ? » « Parce que mardi, j’ai perdu quatre heures. » On ne discute plus de goûts. On discute de mardi.
+
+%flux Trier sans se fâcher : Chacun note seul > On compare les écarts > On parle des écarts > On classe
+
+Chacun note **seul** d’abord. Sinon, tout le monde recopie la personne la mieux payée. Les Américains ont un nom pour cela, l’avis de l’hippopotame : “HiPPO”, l’opinion de la personne la mieux payée de la pièce.
+
+## Le tri de Faustin
+
+Faustin n’aime pas les tableaux. Il pose les trente et un papiers par terre, imagine sa prochaine panne, et ne ramasse que ceux dont il se sert. Il en ramasse cinq. Quatre sont les mêmes que ceux du tableau. Le cinquième dit : « Que ça marche sans réseau. » Dans une cage d’ascenseur, au deuxième sous-sol, il n’y a pas d’Internet. Personne n’y avait pensé.
+
+La fonction n’avait pas de papier. Elle devient un Must.
+
+!scene [20 heures] Sept papiers sur le mur. Vingt-quatre dans une enveloppe marquée « Septembre ». Achille embrasse discrètement le papier du jazz avant de le glisser dedans. Clotilde l’a vu. Elle ne dit rien. Elle a fait pareil avec les hôtels.
+
+?! Une mairie prépare un site de rendez-vous. Classez ces fonctions en quatre tas : choisir une date ; recevoir une confirmation ; annuler ; payer en ligne ; changer la couleur du site ; un assistant qui répond la nuit. Puis calculez la note RICE de « annuler » (portée 200, effet 2, confiance 80 %, effort 1) et de « l’assistant de nuit » (portée 60, effet 1, confiance 50 %, effort 8).
+> **Must** : choisir une date, recevoir une confirmation. **Should** : annuler. **Could** : payer en ligne. **Won’t** : la couleur, l’assistant de nuit.
+> **Annuler** : 200 × 2 × 0,8 ÷ 1 = **320**. **Assistant de nuit** : 60 × 1 × 0,5 ÷ 8 = **3,75**.
+> Annuler vaut 85 fois plus. Et si l’on n’a pas de bouton « annuler », les gens ne préviennent pas : la place est perdue. On peut défendre de le mettre en Must.
+
+= MoSCoW : Tri en quatre tas : indispensable, important, possible, pas cette fois.
+= RICE : Note de priorité, égale à portée × effet × confiance ÷ effort.
+
+!retenir Quatre tas, dont un pour dire « pas cette fois ». Quatre nombres, pour savoir où l’on n’est pas d’accord. Et l’on demande à Faustin d’imaginer sa prochaine panne.
+
+# Nos paris cachés | 2
+
+Clotilde relit le projet. Une phrase l’arrête : « Les techniciens consulteront l’assistant avant chaque départ. » Qui l’a dit ? Personne. Qui le croit ? Tout le monde. Qui l’a demandé à Faustin ? Silence. Elle entoure la phrase en rouge et écrit à côté : « pari ».
+
+Tout projet repose sur des **hypothèses** : des choses que l’on tient pour vraies sans les avoir vérifiées. Le danger n’est pas d’en avoir. C’est de les prendre pour des faits.
+
+## Quatre familles de paris
+
+| Famille | La question | Le pari de Pirouette |
+| Désirable | En veulent-ils ? | Les techniciens feront confiance à la liste |
+| Faisable | Savons-nous le faire ? | Nos fiches permettent de deviner la pièce |
+| Rentable | Cela paie-t-il ? | Les deuxièmes visites baisseront de 22 à 14 % |
+| Acceptable | Est-ce permis, est-ce juste ? | Rien de confidentiel ne sort de la maison |
+
+Une équipe technique vérifie d’abord la deuxième ligne, parce que c’est amusant. Or beaucoup de projets meurent de la **première** : l’outil marche, et personne ne s’en sert.
+
+## Écrire un pari
+
+Une bonne hypothèse peut **perdre**. Elle contient une personne, une action, un nombre et une date.
+
+- Vague : « Les techniciens aimeront l’outil. »
+- Nette : « Dans deux mois, dix techniciens sur douze ouvriront l’assistant avant au moins huit départs sur dix. »
+
+La seconde fait un peu peur. C’est bon signe.
+
+? Laquelle est une vraie hypothèse, que l’on peut tester ?
++ « Au moins 8 maisons de soins sur 20 accepteront un rendez-vous après un seul appel »
+~ « Notre service est innovant »
+~ « Les clients veulent de la qualité »
+> Elle a un nombre et une action. À la fin de la semaine, on saura si l’on a gagné ou perdu.
+
+## Lequel tester en premier ?
+
+On place chaque pari selon deux questions : **est-il grave s’il est faux ?** et **qu’en savons-nous déjà ?**
+
+%matrice La carte des paris : Grave et inconnu = tester cette semaine > Grave et connu = garder la preuve > Pas grave et inconnu = plus tard > Pas grave et connu = oublier
+
+Clotilde a écrit quatorze paris. Trois tombent dans la première case.
+
+1. Nos fiches de pannes sont assez propres pour deviner la pièce.
+2. Les techniciens regarderont la liste avant de partir.
+3. La bonne pièce se trouve au dépôt le matin.
+
+Le troisième est arrivé tard, grâce à Gustave. À quoi bon deviner la bonne pièce si l’on ne l’a pas ? Il compte : sur les cent dernières deuxièmes visites, la pièce manquait au dépôt **neuf fois**. Le pari tient, à 91 %. Il fallait regarder.
+
+## Le test le moins cher
+
+Pour chaque pari, on cherche l’essai le plus petit capable de le faire tomber.
+
+| Pari | Essai | Coût | Règle fixée avant |
+| Les fiches suffisent | Faustin lit 100 vieux appels et devine la pièce | 1 jour | Moins de 60 sur 100 : on nettoie d’abord les fiches |
+| Ils regarderont la liste | Clotilde envoie chaque matin une liste à la main, à trois techniciens | 2 semaines | Moins de 7 lectures sur 10 : on change la forme |
+| La pièce est au dépôt | Compter les cent derniers cas | 2 heures | Moins de 80 : on revoit le stock |
+
+Aucun de ces essais ne demande une ligne de code. Le premier est même une petite merveille : si Faustin, avec trente et un ans de métier, ne devine pas la pièce en lisant l’appel, une machine n’y arrivera pas non plus. L’information n’y est pas.
+
+Résultat : Faustin trouve **71 fois sur 100**. Et il dit pourquoi il échoue : « On ne me donne jamais l’étage où ça bloque. » Une question de plus au téléphone, et il monte à 80. Avant même d’exister, l’IA vient de s’améliorer.
+
+%flux Un pari, un essai : Écrire le pari > Écrire la règle > Essayer au plus petit > Lire le résultat > Décider
+
+!attention On écrit la règle **avant** l’essai. Après, on trouve toujours une raison de continuer. L’être humain est très créatif quand il s’agit de ne pas s’arrêter.
+
+!scene [Dépôt, 7 heures] « Tu me fais passer un examen ? » demande Faustin devant les cent appels. « Pas à vous. À nos fiches. » Il s’assoit, met ses lunettes, et lit le premier à voix haute. « “Ça fait clac.” Roue de porte. Suivant. »
+
+?! Un restaurant veut ouvrir le lundi soir. Écrivez trois paris, dont un par famille au choix, placez-les sur la carte et inventez un essai peu coûteux pour le plus dangereux, avec sa règle.
+> **Désirable** : au moins 25 personnes viendront un lundi. **Faisable** : deux cuisiniers acceptent de travailler le lundi. **Rentable** : chaque client dépense au moins 28 euros.
+> Le plus grave et le moins connu est le premier. **Essai** : annoncer quatre lundis avec un menu unique et des réservations, en changeant un autre jour de fermeture. **Règle** : si la moyenne est inférieure à 20 couverts, on n’ouvre pas.
+> On ne signe aucun nouveau contrat de travail avant le quatrième lundi.
+
+= Hypothèse critique : Supposition qui, si elle est fausse, fait tomber tout le projet.
+
+!retenir Désirable, faisable, rentable, acceptable. On teste d’abord ce qui est grave et inconnu, avec une règle écrite avant.
+
+# Du carton au logiciel | 2
+
+Prosper veut une cabine qui bavarde, pour rassurer les passagers. Devis : 80 000 euros. Clotilde demande une semaine, un interphone et une chaise. Elle s’installe au sous-sol des Glycines et répond elle-même, d’une voix de robot. Gustave signe la note de frais sans discuter : une chaise, c’est raisonnable.
+
+Avant de construire, on **fait semblant**. Honnêtement.
+
+## L’échelle des prototypes
+
+| Essai | Le principe | Durée | On apprend |
+| Papier | Des écrans dessinés, que l’on montre | 1 jour | Si l’on comprend |
+| Fausse porte | Un bouton « Je le veux », puis « bientôt » | 3 jours | Si l’on veut |
+| Magicien d’Oz | Une personne joue la machine | 1 semaine | Si le service plaît |
+| Concierge | On rend le service à la main | 2 semaines | De quoi l’on a vraiment besoin |
+| Prototype | Un outil simple, assemblé vite | 1 mois | Si l’on sait s’en servir |
+| Pilote | L’outil réel, dans un seul lieu | 2 à 3 mois | Si cela tient au quotidien |
+
+On monte marche par marche, et l’on s’arrête dès que l’on a la réponse. Commencer par le pilote, c’est prendre l’ascenseur alors que la question se trouvait au premier étage.
+
+## La cabine bavarde
+
+Une affiche prévient : « Essai d’une voix d’accueil. Une personne écoute, rien n’est enregistré. » Règle fixée avant : au-dessus de 30 % de passagers qui répondent, on continue.
+
+Pendant cinq jours, Clotilde dit « Bonjour, quel étage ? » et « Belle écharpe ». Sur **211 trajets**, **19** passagers répondent. Un monsieur prend l’escalier. Une dame s’excuse auprès du bouton. Mme Lisette reste quarante minutes et repart avec une recette.
+
+19 ÷ 211 = 9 %. En dessous de 30. L’idée s’arrête. Coût : 640 euros, au lieu de 80 000. Prosper est triste pendant deux jours, puis il calcule sa part de l’économie. Cela va mieux.
+
+? Pourquoi faut-il une affiche pendant un magicien d’Oz ?
++ Parce que l’on teste un service, pas la naïveté des gens
+~ Pour décorer la cabine
+~ Parce que l’affiche améliore le résultat
+> On peut jouer la machine à condition de dire que c’est un essai et qu’une personne écoute. Sinon, on perd plus que 640 euros : la confiance.
+
+## Trois mots souvent confondus
+
+- La **preuve de concept** répond à « est-ce possible ? ». Elle se fait à l’atelier, avec de vraies données et une limite de temps.
+- Le **prototype** répond à « est-ce utilisable ? ». On le met entre des mains.
+- Le **produit minimum viable** répond à « est-ce utile, pour de vrai ? ». Il est petit, mais il rend un **vrai** service.
+
+Pour aller de la maison à la gare, une seule roue ne sert à rien. Une trottinette, oui. Elle est modeste, elle roule, et l’on apprend où sont les trous de la route.
+
+Le produit minimum viable de Pirouette n’a rien de spectaculaire. Une boîte de messages où Faustin écrit la panne, et reçoit trois pièces probables et une page de notice. Pas de compte, pas de menu, pas de couleur. Il a été prêt en trois semaines.
+
+%flux Le bon escalier : Papier > Magicien ou concierge > Preuve de concept > Produit minimum > Pilote
+
+## L’IA rend la démonstration trop facile
+
+Autrefois, un prototype prenait un mois. Avec un assistant qui programme, Achille en fabrique un en un après-midi. C’est merveilleux, et c’est un piège. Une démonstration fonctionne sur les **dix exemples** que l’on a choisis. Le service doit fonctionner sur le onzième, celui de Mme Lisette, un dimanche.
+
+| Une démonstration | Un service |
+| Dix exemples choisis | Tous les cas, même absurdes |
+| Quelqu’un explique | Personne n’explique |
+| L’erreur fait sourire | L’erreur coûte un trajet |
+| Finie en un jour | Entretenue pendant des années |
+
+La règle de Clotilde : devant une belle démonstration, demander « **montrez-moi un cas où cela échoue** ». Si l’on vous répond « il n’y en a pas », c’est que l’on n’a pas cherché.
+
+!scene [Sous-sol des Glycines] Cinquième jour. Clotilde range la chaise. L’interphone grésille : « Mademoiselle le robot, demain, vous serez là ? » « Non, madame. L’essai est terminé. » « Dommage, dit Mme Lisette. Vous étiez plus aimable que l’ancien. » « Quel ancien ? » « Le silence. »
+
+?! Une librairie veut un assistant qui conseille des romans. Proposez trois essais, du moins cher au plus cher, avec ce que chacun apprend et une règle d’arrêt.
+> **1. Concierge, deux semaines** : une affiche « Dites-nous le dernier livre aimé », une libraire répond par message. On apprend quelles questions posent les gens. Règle : moins de 15 demandes, on arrête.
+> **2. Magicien d’Oz, une semaine** : un écran dans la boutique, la libraire répond derrière, et c’est écrit sur l’écran. On apprend si les gens osent. Règle : moins d’un visiteur sur vingt, on arrête.
+> **3. Prototype, un mois** : un assistant relié au vrai stock, 50 demandes réelles, comparées aux conseils de la libraire. Règle : moins de 7 bons conseils sur 10, on n’installe rien.
+> Il est probable que l’essai 1 suffise : les gens veulent parler à la libraire.
+
+= Magicien d’Oz : Essai où une personne joue le rôle de la future machine, en prévenant les participants.
+= Produit minimum viable : Plus petite version qui rend un vrai service et permet d’apprendre.
+= Pilote : Mise en service réelle, limitée à un lieu ou à un groupe.
+
+!retenir On fait semblant avant de construire, et on le dit. On monte l’escalier marche par marche. Et devant une belle démonstration, on demande à voir l’échec.
+
+# Lire un essai sans se mentir | 2
+
+« Les pannes ont baissé de 24 % ! » Prosper débouche une bouteille. Sur les 120 ascenseurs équipés de capteurs, on est passé de 2,1 à 1,6 panne en six mois. Gustave repousse son verre. « Et sur les autres ? » Les autres aussi ont baissé : de 2,1 à 2,0. L’hiver avait été doux.
+
+Un essai mal lu coûte plus cher que pas d’essai du tout, car il donne de l’assurance.
+
+## Le groupe témoin
+
+Pour connaître l’effet d’un outil, il faut savoir ce qui se serait passé **sans lui**. On compare donc deux groupes semblables. L’un reçoit l’outil, l’autre non : c’est le **témoin**.
+
+| Groupe | Avant | Après | Différence |
+| 120 équipés | 2,1 | 1,6 | − 0,5 |
+| 120 témoins | 2,1 | 2,0 | − 0,1 |
+
+La baisse du témoin vient du temps doux. On la **retire** : 0,5 − 0,1 = 0,4. Rapporté à 2,1, cela fait **19 %**, pas 24. Les pannes évitées ne sont pas inventées. Elles sont simplement moins nombreuses que dans la bouteille de Prosper.
+
+%courbes Pannes par ascenseur, cumulées sur six mois :: pannes
+| Mois | Équipés | Témoins |
+| 1 | 0,3 | 0,3 |
+| 2 | 0,6 | 0,7 |
+| 3 | 0,8 | 1,0 |
+| 4 | 1,1 | 1,3 |
+| 5 | 1,3 | 1,7 |
+| 6 | 1,6 | 2,0 |
+
+## Quatre façons de se mentir
+
+1. **Choisir les bons élèves.** On pose les capteurs sur les appareils les plus récents, et l’on s’étonne qu’ils tombent moins en panne. Il fallait tirer au sort.
+2. **S’arrêter au bon moment.** On regarde chaque lundi, et l’on conclut le lundi où cela brille.
+3. **Changer de mesure.** « Les pannes n’ont pas baissé, mais regardez les sourires ! »
+4. **Oublier la nouveauté.** Tout le monde fait plus attention pendant un essai. Faustin graissait deux fois plus les appareils équipés, « pour leur faire plaisir ».
+
+Le remède tient sur un papier, écrit **avant** : quelle mesure, quels groupes, combien de temps, quel seuil.
+
+? Deux groupes de magasins : 10 avec un nouvel écran, 10 sans. Les ventes montent de 8 % dans les premiers et de 6 % dans les autres. Quel est l’effet probable de l’écran ?
++ Environ 2 points
+~ 8 %
+~ 14 %
+> Les 6 % seraient arrivés sans l’écran. Et 2 points sur dix magasins, c’est peut-être aussi le hasard : on prolonge.
+
+## Hasard ou effet ?
+
+Avec trois ascenseurs, on ne sait rien : une cabine capricieuse change tout. Avec 120, le hasard se calme sans disparaître. Trois questions suffisent dans la plupart des cas.
+
+- **L’écart est-il grand** par rapport aux variations habituelles ? Ici, d’une année à l’autre, les pannes bougent de 5 % environ. 19 % dépassent nettement.
+- **Se répète-t-il** dans les sous-groupes ? Oui, dans les bureaux comme dans les résidences.
+- **Dure-t-il** ? Oui, les six mois vont dans le même sens.
+
+Si vous hésitez, une personne qui connaît les statistiques fera un test plus rigoureux. Demandez-lui **avant** l’essai combien d’appareils équiper. Après, elle ne pourra que vous présenter ses condoléances.
+
+## Un résultat vrai, une décision à prendre
+
+L’effet existe : 0,4 panne en six mois, donc **0,8 par an** et par ascenseur. Une panne évitée fait gagner 130 euros. Donc 0,8 × 130 = **104 euros par an**. Or le capteur coûte 200 euros à poser et 8 euros par mois, soit 96 euros par an. Il reste **8 euros**.
+
+Voilà un essai réussi et une mauvaise affaire, du moins sous cette forme. « Cela marche » et « cela vaut la peine » sont deux phrases différentes. Les séparer est l’objet du module 4, où ce même capteur connaîtra un destin inattendu.
+
+%flux Trois questions dans l’ordre : L’effet est-il réel ? > Est-il assez grand ? > Vaut-il son prix ?
+
+!scene [Autour de la bouteille] « On ne peut pas la reboucher », dit Prosper. « Alors buvons au témoin », propose Clotilde. Gustave lève son verre aux 120 ascenseurs qui n’ont rien reçu, et sans lesquels tout le monde se serait trompé. C’est la première fois que l’on trinque à un groupe de contrôle.
+
+?! Un centre d’appels essaie un assistant auprès de 20 volontaires. En un mois, la durée d’un appel passe de 6 min 00 à 4 min 48 chez eux, et de 6 min 00 à 5 min 42 chez les 180 autres. Calculez l’effet, donnez deux raisons de se méfier et proposez un meilleur essai.
+> Volontaires : − 72 secondes, soit − 20 %. Les autres : − 18 secondes, soit − 5 %. **Effet apparent** : − 54 secondes, soit 15 % de la durée de départ.
+> **Se méfier** : les volontaires aiment les outils et sont peut-être plus rapides de nature. Et un mois mesure aussi l’enthousiasme.
+> **Mieux** : tirer au sort 60 personnes, en équiper 30, durer trois mois, et mesurer aussi les rappels. Un appel plus court qui oblige à rappeler n’est pas un progrès.
+
+= Groupe de comparaison : Groupe semblable qui ne reçoit pas la nouveauté, et montre ce qui serait arrivé sans elle.
+
+!retenir On retire ce qui serait arrivé de toute façon. On écrit la mesure et le seuil avant. Puis on pose la dernière question : cela vaut-il son prix ?
+
+# Faire le point : comprendre les gens | 2
+
+Fin du deuxième trimestre. Le papier peint aux canards couvre maintenant tout un mur, à l’envers. On y lit des phrases, des heures, des visages tristes et un poireau. Ottilie le parcourt en silence. Arrivée au bout, elle dit : « Je dirige cette maison depuis onze ans. Je ne savais pas que l’on attendait trente minutes une page de notice. »
+
+## Le module sur une page
+
+| Chapitre | L’idée à garder |
+| Trois personnes | Utiliser, décider, payer, et pouvoir dire non |
+| Entretien | La dernière fois, les détails, le silence |
+| Observation | L’heure, les bricolages, le mot « normal » |
+| Portrait | Une carte, une vraie phrase |
+| Parcours | Chercher le creux, soigner la fin |
+| Travail | Quand…, je veux…, pour… |
+| Marché | Trois cercles, comptés par le bas |
+| Étude | Dix jours, douze personnes différentes |
+| Échantillon | Remuer la soupe avant de goûter |
+| Segments | Le besoin d’abord, le signe visible ensuite |
+| Cible | Commencer petit, chercher le zéro caché |
+| Promesse | Elle se comprend d’un coup, elle se vérifie |
+| Position | Une seule, dans la bonne catégorie |
+| Kano | L’attendu avant la surprise |
+| Tri | « Pas cette fois » s’écrit et s’affiche |
+| Paris | Grave et inconnu d’abord |
+| Prototypes | Faire semblant, honnêtement |
+| Essais | Retirer ce que montre le témoin |
+
+## Ce que Pirouette a trouvé
+
+%flux Le deuxième trimestre : Ils veulent savoir > Les soins veulent une garantie > La bonne pièce raccourcit tout
+
+1. **Le vrai besoin est de savoir**, plus encore que de ne jamais avoir de panne. Quatre messages écrits à la main ont suffi à changer l’humeur de Mme Wagener.
+2. **Les maisons de soins** ont la douleur la plus forte et l’argent pour la soigner.
+3. **Le temps se perd avant et après la réparation**, pas pendant.
+4. **La page de la notice** est la première fonction à construire, même si elle n’a rien de spectaculaire.
+5. **Les capteurs marchent**, mais ne se paient pas tout seuls.
+6. **La cabine bavarde est morte** pour 640 euros. Qu’elle repose en paix.
+
+## Neuf questions pour vérifier
+
+? Dans une crèche, qui utilise un logiciel de présence, et qui le paie ?
++ L’équipe et les parents l’utilisent, la commune ou l’association paie
+~ Les bébés l’utilisent et le paient
+~ La directrice fait les deux
+> Quand les rôles se séparent, il faut une phrase pour chacun.
+
+? Quelle question apporte un fait ?
++ « Que s’est-il passé la dernière fois ? »
+~ « Seriez-vous intéressé ? »
+~ « Trouvez-vous cela utile ? »
+> Les deux autres mesurent la politesse.
+
+? Un employé garde un papier avec dix codes collé sous son clavier. Que voyez-vous ?
++ Un contournement, donc un besoin mal servi
+~ Une faute à punir
+~ Un détail sans intérêt
+> Il a inventé un outil parce que l’autre ne convient pas. La sécurité s’améliore en réglant la cause.
+
+? Un marché de 1 200 clients possibles paie 20 euros par mois. Vous pensez en obtenir 5 %. Combien par an ?
++ 14 400 euros
+~ 1 200 euros
+~ 288 000 euros
+> 1 200 × 5 % = 60 clients. 60 × 20 × 12 = 14 400.
+
+? Avec 2 500 réponses tirées au hasard, quelle est la marge d’erreur, à peu près ?
++ 2 points
+~ 25 points
+~ 0,02 point
+> La racine de 2 500 est 50. Un divisé par 50 fait 2 %.
+
+? Selon Kano, une fonction « gênante »…
++ Déplaît quand elle est présente
+~ Déplaît quand elle est absente
+~ Ne change rien
+> On la retire, même si son auteur l’aime beaucoup.
+
+? Dans une note RICE, que se passe-t-il si l’effort double ?
++ La note est divisée par deux
+~ La note double
+~ Rien
+> L’effort se trouve sous la barre de division.
+
+? Quel pari faut-il tester en premier ?
++ Celui dont l’erreur ferait tomber le projet, et dont on ne sait rien
+~ Le plus facile
+~ Le plus amusant
+> Les autres peuvent attendre. Celui-là décide de la suite.
+
+? Une équipe présente une démonstration sans aucun échec. Que demander ?
++ « Montrez-moi un cas où cela ne marche pas »
+~ « Quand signe-t-on ? »
+~ « Peut-on changer la couleur ? »
+> Un outil dont on ne connaît pas les limites n’a pas été examiné.
+
+?! Prenez l’idée que vous suivez depuis le premier module. Écrivez : la promesse en une phrase, la cible de départ, le pari le plus dangereux, l’essai le moins cher et sa règle d’arrêt. Cent mots au plus.
+> **Modèle, le salon de coiffure.** **Promesse** : pour les clients pressés, une place libérée est proposée dans l’heure à ceux qui l’attendent.
+> **Cible** : les 180 clients du samedi. **Pari** : une place annulée la veille trouve preneur.
+> **Essai** : pendant un mois, Nadège envoie elle-même un message aux cinq premiers d’une liste d’attente. **Règle** : si moins d’une place sur deux est reprise, on arrête.
+> **Coût** : zéro euro, et vingt minutes par semaine.
+
+!scene [Couloir] Mme Lisette tend une enveloppe à Clotilde. À l’intérieur, sa facture d’eau minérale : le voisin du premier a bu deux bouteilles en gardant ses courses. « Vous vouliez savoir ce que coûte une panne », dit-elle. Gustave insiste pour rembourser. Puis il note, au dos : « Coût caché, une bouteille d’eau par arrêt. » Il n’a pas tout à fait tort.
+
+!retenir On sait qui, pourquoi et combien. Il reste à choisir par où passer. Le prochain module ouvre la carte.
+# Faustin ferme les yeux | 3
+
+Avant de réparer, Faustin écoute. Il pose la main sur la paroi, ferme les yeux et dit : « Poulie. » Achille, lui, sort trois appareils de mesure, allume une lampe et ouvre une application. Au bout de vingt minutes, l’application dit : « Poulie probable. » Faustin est déjà en train de la changer.
+
+Une entreprise s’écoute aussi avant qu’on y touche. Cela s’appelle un **diagnostic**.
+
+## Quatre cases
+
+La grille la plus connue du monde se nomme **SWOT**. Quatre initiales anglaises pour quatre cases, et deux questions pour les remplir : est-ce **chez nous** ou **dehors** ? est-ce que cela **aide** ou **gêne** ?
+
+%matrice Le diagnostic de Pirouette : Forces = trente ans de fiches, 31 techniciens connus par leur prénom > Faiblesses = 22 % de deuxièmes visites, une seule informaticienne > Occasions = les clients veulent leurs données, les capteurs baissent > Menaces = Grand Étage 17 euros moins cher, Tictac chez les gestionnaires
+
+L’erreur classique est de mélanger. « Les clients aiment être prévenus » n’est pas une force : c’est dehors, donc une occasion. « Nous prévenons les clients » serait une force, si c’était vrai.
+
+## Des faits, pas des compliments
+
+Première version du comité, un vendredi soir :
+
+| Case | Version du vendredi | Version de Clotilde |
+| Forces | « Notre expertise » | Trente ans de fiches sur 1 800 appareils |
+| Forces | « Notre proximité » | Une camionnette à moins de vingt minutes de chaque client du centre |
+| Faiblesses | « Peut-être un peu de communication » | Quatre silences pendant chaque panne |
+| Occasions | « L’IA » | Une aide de 70 % pour les petits projets |
+| Menaces | « La crise » | Sept techniciens partent à la retraite d’ici cinq ans |
+
+Pour chaque ligne, Gustave demande : « **Prouve-le.** » Si la preuve ne tient pas dans une phrase, la ligne sort. « Nous sommes innovants » est sortie par la fenêtre. Elle reviendra le jour où quelqu’un aura innové.
+
+? Dans quelle case va « un concurrent vient de perdre son directeur technique » ?
++ Occasions : cela se passe dehors et cela nous aide
+~ Forces : c’est bon pour nous
+~ Menaces : il pourrait se venger
+> Une force est à nous. Ici, la porte s’ouvre dehors, et elle ne restera pas ouverte longtemps.
+
+## Là où tout le monde s’arrête
+
+Remplir quatre cases prend une heure. On prend une photo du tableau, on mange un biscuit, et l’on n’en reparle plus. Le SWOT finit dans un dossier, à côté du plan stratégique précédent.
+
+Or le travail commence **après**, quand on **croise** les cases deux à deux.
+
+| Croiser | Question | Réponse de Pirouette |
+| Force et occasion | Comment en profiter ? | Nos fiches plus l’envie de savoir : dire la cause et l’heure |
+| Force et menace | Comment résister ? | La confiance contre Tictac : notre propre suivi, avec un nom et un visage |
+| Faiblesse et occasion | Que rattraper ? | Peu d’informaticiens, mais des outils du commerce : acheter |
+| Faiblesse et menace | Où sommes-nous en danger ? | Deux visites face à un concurrent moins cher : réparer du premier coup |
+
+Quatre croisements, quatre idées. La dernière est la plus urgente : c’est là que l’on peut perdre. La première est la plus belle : c’est là que l’on peut gagner. Un bon plan contient au moins une de chaque.
+
+%flux Du diagnostic au choix : Remplir avec des faits > Prouver > Croiser > Garder deux idées
+
+## Trois précautions
+
+1. **Deux ou trois lignes par case.** Au-delà, on n’a pas choisi.
+2. **Une date.** Un SWOT vieillit comme du poisson. Celui de l’an dernier ignorait Tictac.
+3. **Quelqu’un du dehors.** Demandez à un client de remplir la case « Faiblesses ». Mme Wagener a mis quatre minutes et n’a pas eu besoin d’y réfléchir.
+
+!attention Une force peut devenir une faiblesse. « Faustin sait tout » est une force aujourd’hui. Le jour de sa retraite, c’est un trou. Pour chaque force, demandez : « Où est-elle rangée ? » Si la réponse est « dans une tête », il y a du travail.
+
+!scene [Atelier] « Et moi, je suis une force ou une faiblesse ? » demande Achille. Faustin l’observe, la main sur l’épaule, les yeux fermés. « Occasion », dit-il.
+
+?! Faites le SWOT d’une petite épicerie de village, avec deux faits par case, puis deux croisements.
+> **Forces** : ouverte le dimanche ; la patronne connaît 300 clients. **Faiblesses** : prix 12 % plus hauts ; aucun suivi du stock. **Occasions** : un lotissement de 80 maisons ouvre au printemps ; la poste cherche un point de retrait. **Menaces** : un supermarché livre à domicile ; le loyer augmente en juin.
+> **Force et occasion** : accueillir les nouveaux habitants avec un panier du dimanche. **Faiblesse et menace** : suivre les cinquante produits qui se vendent le plus, pour jeter moins et baisser quelques prix visibles.
+> Le point de retrait de la poste ferait aussi entrer des gens. On note : « à calculer ».
+
+= SWOT : Grille de quatre cases : forces, faiblesses, occasions et menaces.
+= Diagnostic stratégique : État des lieux de ce qui aide et de ce qui gêne, avant de choisir une voie.
+
+!retenir Chez nous ou dehors, cela aide ou cela gêne. On prouve chaque ligne, puis on croise. Un tableau que l’on n’a pas croisé est une décoration murale.
+
+# Cinq forces autour d’une cabine | 3
+
+« Notre concurrent, c’est Grand Étage », dit Ottilie. « Un seul ? » demande Clotilde. Elle dessine une cabine et cinq personnages qui la poussent, chacun de son côté. Achille ajoute un sixième personnage, un chat. On lui explique que le modèle n’en prévoit que cinq.
+
+En 1979, le professeur Michael **Porter** a proposé une idée simple. Ce que gagne un métier ne dépend pas seulement des rivaux. Cinq forces se partagent la valeur.
+
+## Les cinq
+
+| Force | Question | Chez Pirouette |
+| Les rivaux | Se bat-on sur les prix ? | Grand Étage : 148 € contre 165 € |
+| Les nouveaux venus | Est-il facile d’entrer ? | Tictac est arrivé sans un seul technicien |
+| Les clients | Peuvent-ils imposer leurs conditions ? | Mme Wagener part avec 60 ascenseurs |
+| Les fournisseurs | Peuvent-ils nous serrer ? | Deux fabricants de capteurs, un fournisseur de modèles d’IA |
+| Les remplaçants | Peut-on se passer de nous ? | Une rampe, une livraison à la porte, un rez-de-chaussée |
+
+Plus une force est grande, moins il reste d’argent dans la cabine. Un métier où les cinq poussent fort nourrit mal ses entreprises, même excellentes.
+
+## Mesurer la poussée
+
+On note chaque force de 1 (faible) à 5 (forte), aujourd’hui et dans trois ans. L’écart raconte l’avenir.
+
+\`\`\`feuille
+titre La poussée des cinq forces
+| Force | Aujourd’hui | Dans trois ans | Écart |
+| Rivaux | 3 | 4 | =C2-B2 |
+| Nouveaux venus | 2 | 4 | =C3-B3 |
+| Clients | 3 | 3 | =C4-B4 |
+| Fournisseurs | 2 | 4 | =C5-B5 |
+| Remplaçants | 1 | 1 | =C6-B6 |
+| Total | =SOMME(B2:B6) | =SOMME(C2:C6) | =C7-B7 |
+\`\`\`
+
+De 11 à 16 sur 25. Le métier se durcit. Et l’on voit d’où vient le vent : les **nouveaux venus** et les **fournisseurs**.
+
+## Ce que l’IA change aux forces
+
+- **Elle ouvre la porte aux nouveaux.** Autrefois, il fallait des années de recherche pour prévoir une panne. Aujourd’hui, on loue un modèle au mois. Tictac a commencé à trois, dans un garage, avec une cafetière.
+- **Elle crée un nouveau fournisseur puissant.** Celui du modèle. S’il change ses prix ou ferme, on le sent.
+- **Elle arme les clients.** Mme Wagener compare trois contrats en dix minutes avec un assistant.
+- **Elle peut devenir le remplaçant.** Pour un ascenseur, non. Pour une traduction, un logo ou une lettre type, oui.
+
+La dernière ligne mérite un silence. Les entreprises qui vendent des **mots**, des **images** ou des **réponses** doivent se demander si le remplaçant n’est pas déjà là, gratuit, sur le téléphone du client. Vous étudierez au module 5 une agence de traduction à qui cela arrive.
+
+? Pour une école de conduite, quelle force représenterait une voiture qui conduit toute seule ?
++ Un remplaçant : plus besoin d’apprendre
+~ Un rival : elle donne des leçons
+~ Un fournisseur : l’école l’achète
+> Le remplaçant ne fait pas mieux votre métier. Il le rend inutile. C’est pourquoi on l’aperçoit si tard.
+
+## Se protéger de chaque côté
+
+| Contre | Une parade | Pirouette |
+| Les rivaux | Ne pas jouer sur le même terrain | Vendre un résultat, pas un prix |
+| Les nouveaux | Avoir ce qui prend du temps | Trente ans de fiches, 31 techniciens |
+| Les clients | Être difficile à remplacer | Le carnet de santé de chaque appareil |
+| Les fournisseurs | Pouvoir en changer | Deux modèles testés, un an de contrat |
+| Les remplaçants | Remonter au besoin | Aider les gens à rester chez eux |
+
+La dernière ligne ouvre une fenêtre. Si le métier n’est pas « réparer des ascenseurs », mais « permettre de vivre au cinquième étage à 82 ans », beaucoup d’autres services deviennent imaginables.
+
+%flux Lire un métier : Qui pousse ? > D’où vient l’écart ? > Quelle parade ? > Que devient notre métier ?
+
+!attention Une note de 1 à 5 est une opinion bien rangée. Faites noter trois personnes séparément, puis discutez les écarts. Prosper avait mis 5 partout. C’était un lundi.
+
+!scene [Tableau blanc] « Et le chat ? » insiste Achille. Clotilde cède et le dessine dans un coin. Le lendemain, une inconnue appelle : la gérante d’un refuge, qui voudrait une chatière motorisée. « Le chat était un client », constate Faustin. On ajoute une sixième flèche, au crayon.
+
+?! Notez les cinq forces pour un taxi dans une grande ville, aujourd’hui et dans cinq ans, et proposez une parade contre la plus forte.
+> **Aujourd’hui** : rivaux 4, nouveaux 4 (applications), clients 3, fournisseurs 3 (l’application qui apporte les courses prend une commission), remplaçants 3 (vélos, trams). Total 17.
+> **Dans cinq ans** : rivaux 4, nouveaux 5 (véhicules sans conducteur), clients 3, fournisseurs 4, remplaçants 3. Total 19.
+> **Parade** : choisir des trajets où la personne compte plus que la route : accompagner un patient jusqu’au guichet, aider avec les bagages, rouler pour une école. Une voiture sans conducteur ne porte pas les valises.
+
+= Cinq forces de Porter : Rivaux, nouveaux venus, clients, fournisseurs et remplaçants, qui se partagent la valeur d’un métier.
+= Produit de remplacement : Produit différent qui répond au même besoin et peut rendre le vôtre inutile.
+
+!retenir Cinq forces, deux dates, un écart. L’IA fait entrer des nouveaux, crée un fournisseur puissant et, parfois, remplace le métier. Regardez de ce côté-là en premier.
+
+# Suivre la pièce | 3
+
+Une roue de porte coûte 38 euros. Elle arrive un mardi au dépôt. Clotilde décide de la suivre. La roue attend neuf jours sur une étagère, monte dans une camionnette, redescend, remonte, visite Mersch, et finit rue des Tanneurs, un jeudi, à 14 h 30. Prix facturé au client avec la pose : 210 euros. Où sont passés les 172 euros d’écart ?
+
+Suivre une pièce, c’est suivre la valeur. Porter a appelé cela la **chaîne de valeur**, en 1985.
+
+## Les maillons
+
+%flux De l’appel à la facture : Vendre > Recevoir l’appel > Préparer > Rouler > Réparer > Rendre compte > Facturer
+
+En dessous de ces maillons visibles, il y a ceux qui les soutiennent : les achats, l’informatique, la paie, la formation.
+
+Pour chaque maillon, trois questions : que coûte-t-il ? que voit le client ? qui est le meilleur ?
+
+| Maillon | Coût moyen par panne | Le client le voit ? |
+| Recevoir l’appel | 6 € | Oui |
+| Préparer | 9 € | Non |
+| Rouler | 48 € | Non, il attend |
+| Chercher et comprendre | 34 € | À moitié |
+| Réparer | 19 € | Oui |
+| Rendre compte, facturer | 14 € | Mal |
+
+Total : **130 euros**. On reconnaît le coût moyen d’un déplacement. La réparation elle-même n’en représente que 19. Le reste est autour.
+
+%barres Où vont les 130 euros : Rouler 48 € > Chercher et comprendre 34 € > Réparer 19 € > Rendre compte 14 € > Préparer 9 € > Recevoir 6 €
+
+## Où l’IA peut-elle aider ?
+
+On passe la chaîne au peigne, maillon par maillon.
+
+| Maillon | L’IA pourrait | Sans IA, on pourrait |
+| Recevoir | Poser les bonnes questions | Trois questions sur une fiche |
+| Préparer | Deviner la pièce | Une caisse de vingt pièces fréquentes |
+| Rouler | Choisir le trajet et le technicien | Deux dépôts au lieu d’un |
+| Comprendre | Trouver la page de la notice | Des notices bien classées |
+| Rendre compte | Écrire le message au client | Un message type |
+| Facturer | Lire les bons de pièces | Un code à scanner |
+
+Toujours remplir les **deux** colonnes. La seconde coûte moins cher et sert de concurrente à la première. Si l’IA ne bat pas la caisse de vingt pièces, on prend la caisse.
+
+Une remarque encore : les deux maillons les plus chers, rouler et comprendre, se touchent. Une meilleure **préparation**, qui coûte 9 euros, réduit les deux. Le bon endroit pour agir est souvent **juste avant** le maillon qui fait mal.
+
+? Le maillon « Rouler » est le plus coûteux. Faut-il forcément commencer par optimiser les trajets ?
++ Non : une meilleure préparation évite des trajets entiers
+~ Oui, on commence toujours par le plus cher
+~ Oui, avec des camionnettes plus rapides
+> Le trajet le moins cher est celui que l’on ne fait pas.
+
+## Ce qui fait la différence
+
+Tous les maillons ne se valent pas pour gagner un client. On distingue ceux où il faut être **aussi bon que les autres**, comme la facturation, et ceux où il faut être **meilleur**, comme la réparation du premier coup.
+
+- Là où l’on doit être aussi bon : on achète un outil courant.
+- Là où l’on doit être meilleur : on investit, on mesure, on protège.
+
+Personne n’a jamais choisi Pirouette pour la beauté de ses factures. Quoique. Mme Eulalie, qui gère sa copropriété le dimanche soir, a quitté le concurrent parce qu’elle ne comprenait pas les siennes. Il faut demander.
+
+## Un maillon peut partir
+
+Quand une technique rend un maillon très bon marché, il peut se détacher et devenir un métier. Tictac a pris le maillon « surveiller » et l’a vendu seul. Les agences de voyages ont vu partir le maillon « réserver ». Les traducteurs voient partir « traduire un premier jet ».
+
+La question stratégique devient : **si un maillon part, sur lequel restons-nous indispensables ?** Pour Pirouette, la réponse a deux bras et une caisse à outils.
+
+!scene [Dépôt] Clotilde a collé une étiquette sur la roue de porte : « Racontez-moi votre voyage. » Les techniciens y ont écrit les dates. Quelqu’un a ajouté : « Mersch est très joli au printemps. » La roue y est passée trois fois.
+
+?! Dessinez la chaîne de valeur d’une photographe de mariage, de la première rencontre à la livraison de l’album. Estimez le temps de chaque maillon, repérez celui où l’IA aide, et celui qu’il ne faut surtout pas lui confier.
+> **Chaîne et heures** : rencontrer les mariés 2, préparer 2, photographier 10, trier 3 000 images 6, retoucher 14, monter l’album 5, livrer 1. Total 40 heures.
+> **L’IA aide** : le premier tri (écarter les images floues et les yeux fermés) et les retouches simples. Gain possible : 10 à 12 heures sur 20.
+> **À ne pas confier** : la rencontre, et le choix final des images qui font pleurer la grand-mère. C’est pour cela que l’on paie.
+
+= Chaîne de valeur : Suite des activités qui transforment une demande en service rendu, avec le coût et la valeur de chacune.
+= Maillon : Activité de la chaîne de valeur.
+
+!retenir On suit une pièce, on pèse chaque maillon, on remplit deux colonnes : avec IA et sans IA. Et l’on agit souvent juste avant l’endroit qui fait mal.
+
+# Vos données valent-elles de l’or ? | 3
+
+« Nous sommes assis sur une mine d’or ! » annonce Prosper. Gustave regarde son fauteuil. C’est un fauteuil. Prosper précise : « Nos données ! » Clotilde l’emmène aux archives. Trente ans de fiches, dont onze dans des cartons, dont deux mouillés. « L’or, dit-elle, il faut le laver. »
+
+Toutes les données ne sont pas un trésor. Beaucoup sont du gravier. Certaines sont même des dettes.
+
+## Quatre questions
+
+On juge un tas de données avec quatre questions, empruntées à une méthode d’analyse des ressources d’une entreprise.
+
+| Question | Fiches de pannes | Adresses des clients | Bruits filmés |
+| Utile pour décider ? | Oui | Un peu | Oui |
+| Rare ? | Oui | Non | Oui |
+| Difficile à copier ? | Oui, trente ans | Non | Oui, avec leur suite |
+| Savons-nous nous en servir ? | Pas encore | Oui | Pas encore |
+
+- Si la première réponse est non, ce n’est pas un avantage, c’est un placard.
+- Utile mais **pas rare** : on est au niveau des autres.
+- Utile et rare mais **facile à copier** : on a une avance de quelques mois.
+- Quatre fois oui : on a un **avantage durable**.
+
+Pirouette a trois oui et un « pas encore ». C’est la meilleure situation possible pour une année de travail.
+
+## La même photo, trois valeurs
+
+Une photo de roulement usé vaut presque rien. La même photo, avec le modèle d’ascenseur, vaut un peu plus. Avec le modèle, la date, la réparation faite **et le résultat trois mois après**, elle vaut beaucoup.
+
+La valeur vient du **lien** : la situation, l’action, la suite. Une banque d’images possède des millions de roulements. Elle ne possède pas la suite.
+
+%pyramide La valeur d’une fiche : Une photo > Avec l’appareil et la date > Avec la réparation > Avec le résultat après trois mois
+
+Regardez vos fichiers avec cette question : « Sait-on **comment l’histoire finit** ? » Beaucoup de bases s’arrêtent au milieu du film.
+
+## Ce que coûte un tas de données
+
+Une donnée n’est pas gratuite, même quand elle dort.
+
+- Il faut la **stocker**, la **protéger** et la **mettre à jour**.
+- Il faut répondre aux clients qui demandent la leur.
+- Une fuite coûte cher, en argent et en réputation.
+- Une vieille donnée fausse trompe tout le monde avec sérieux.
+
+D’où une règle qui surprend : garder **moins**, mais mieux. Clotilde a jeté 40 000 lignes de positions de camionnettes, vieilles de six ans. Personne ne s’en servait. Elles racontaient seulement où Faustin déjeunait.
+
+? Quelles données ont le plus de valeur pour prévoir les pannes ?
++ Des fiches qui relient les symptômes, la réparation et le résultat
+~ Dix millions de photos d’ascenseurs trouvées sur Internet
+~ La liste des clients par ordre alphabétique
+> Les photos d’Internet, le concurrent les a aussi. Et elles ne disent pas si la réparation a tenu.
+
+## Combien valent-elles, en euros ?
+
+Trois façons de l’estimer, aucune n’est parfaite.
+
+| Méthode | Calcul pour les fiches | Résultat |
+| Le coût pour les refaire | 60 000 fiches × 4 minutes × 56,20 € l’heure | 224 800 € |
+| Ce qu’elles rapportent | Le gain annuel du projet de la bonne pièce | 78 650 € par an |
+| Ce qu’un autre paierait | Trois indépendants intéressés | À tester |
+
+La première méthode dit combien on perd si le bâtiment brûle. Elle a décidé Ottilie à faire enfin une copie de sauvegarde. La deuxième dit pourquoi l’on s’en occupe. La troisième appartient à l’avenir.
+
+!attention Les données des clients ne sont pas « à nous » parce qu’elles dorment chez nous. Les informations sur une personne se traitent selon le règlement sur les données personnelles. Celles d’un appareil connecté peuvent être demandées par le client. L’or le plus sûr est celui que l’on partage volontiers : l’**analyse**.
+
+!scene [Archives] Dans le carton mouillé, Achille trouve une fiche de 1997. « Ascenseur bloqué, cause : perruche. » Signée : F. Berg. « C’est vrai ? » « La perruche allait bien, dit Faustin. L’ascenseur, moins. » Achille crée une nouvelle catégorie dans la base. Elle ne servira qu’une fois. Il y tient.
+
+?! Un club de lecture garde depuis dix ans les notes de ses membres sur 2 400 livres. Posez les quatre questions. Est-ce un trésor ? Que manque-t-il pour en faire un avantage ?
+> **Utile** : oui, pour conseiller un livre. **Rare** : un peu, les grands sites ont des millions de notes, mais pas celles de ce club. **Difficile à copier** : oui, dix ans. **Savons-nous nous en servir** : non, elles sont dans des cahiers.
+> **Il manque** : le lien. Une note de 4 sur 5 ne dit pas pourquoi. Ajouter une phrase (« J’ai pleuré dans le train ») et ce que la personne avait aimé avant.
+> **Verdict** : un petit trésor local. Il ne vaut pas une fortune, il vaut une très bonne soirée par mois.
+
+= Avantage durable : Atout utile, rare, difficile à copier, et que l’on sait utiliser.
+= Dette de données : Coût caché de données mal rangées, anciennes ou fausses, que l’on paiera plus tard.
+
+!retenir Utile, rare, difficile à copier, et l’on sait s’en servir. Une donnée vaut par son lien avec la fin de l’histoire. Le reste est du gravier bien classé.
+
+# La boucle qui tourne | 3
+
+L’assistant propose : « Roue de porte, 74 %. » Faustin lit, grogne, et appuie sur « Non ». Une petite fenêtre lui demande pourquoi, avec onze lignes à remplir. Il referme l’appareil. Le lendemain, l’assistant propose encore une roue de porte. Faustin aussi grogne encore. La machine n’a rien appris. L’homme, si : à ne plus répondre.
+
+Une **boucle de données** est une roue où chaque usage améliore l’outil. Elle tourne à une condition : que corriger soit plus facile que se taire.
+
+## Quatre temps
+
+%flux La boucle : L’outil propose > La personne confirme ou corrige > La fiche s’améliore > L’outil propose mieux
+
+Quand la boucle tourne, un avantage grandit tout seul. Plus on s’en sert, meilleur il devient, plus on s’en sert. Un concurrent peut louer le même modèle d’IA que Pirouette. Il ne peut pas louer ses 7 560 corrections annuelles.
+
+## Le maillon fragile
+
+C’est toujours le deuxième. Clotilde a essayé trois formes de correction, deux semaines chacune.
+
+| Forme | Durée | Réponses reçues |
+| Un formulaire de onze lignes | 3 min | 6 sur 100 |
+| Une liste de 140 causes | 50 s | 41 sur 100 |
+| Trois gros boutons : « Oui », « Non, c’était… », « Je ne sais pas » | 4 s | 88 sur 100 |
+
+%barres Fiches corrigées selon l’effort demandé : Trois boutons 88 % > Liste de 140 causes 41 % > Formulaire de onze lignes 6 %
+
+Le troisième bouton, « Je ne sais pas », paraît inutile. Il est précieux. Sans lui, les gens pressés cliquent au hasard, et une réponse au hasard est pire qu’un silence.
+
+Après « Non, c’était… », le technicien peut dicter trois mots. Les douze causes les plus fréquentes couvrent 91 % des pannes. La liste de 140 a été mise à la retraite, avec un pot de départ.
+
+? Pourquoi garder un bouton « Je ne sais pas » ?
++ Pour ne pas forcer des réponses fausses, qui abîmeraient les données
+~ Pour repérer les mauvais techniciens
+~ Pour faire joli
+> Une base apprend de ce qu’on lui donne. Une fausse certitude y fait plus de dégâts qu’un blanc.
+
+## Quand la boucle tourne à l’envers
+
+Une boucle peut aussi amplifier une erreur. Trois dangers.
+
+1. **La paresse.** L’outil propose, le technicien confirme sans regarder. La machine apprend alors… ses propres réponses. Parade : une fois sur vingt, l’outil ne propose rien et demande d’abord l’avis de la personne.
+2. **L’oubli des rares.** Les pannes fréquentes sont bien apprises, les rares jamais. Parade : compter à part les cas rares, et laisser Faustin les raconter.
+3. **La surveillance.** Si les corrections servent à noter les techniciens, plus personne ne corrigera. Parade : l’écrire, le dire, et tenir parole. Au Luxembourg, un outil qui permet de surveiller des salariés est soumis à des règles strictes, avec information du personnel et de sa délégation.
+
+La troisième parade est la plus importante. Une boucle de données est d’abord une boucle de **confiance**.
+
+## Mesurer la roue
+
+Trois nombres, chaque mois.
+
+\`\`\`feuille
+titre La roue tourne-t-elle ?
+| Mois | Propositions | Corrigées | Part | Bonne pièce |
+| Mars | 180 | 97 | =C2/B2 {%} | 61 % |
+| Avril | 240 | 178 | =C3/B3 {%} | 69 % |
+| Mai | 410 | 353 | =C4/B4 {%} | 78 % |
+\`\`\`
+
+Si la part corrigée baisse, la roue ralentit, et la qualité baissera deux mois plus tard. C’est un voyant d’avance, comme le petit bruit que Faustin entend avant la panne.
+
+## Et les effets de réseau ?
+
+On confond souvent la boucle de données avec l’**effet de réseau**. Un téléphone vaut plus quand vos amis en ont un : chaque personne ajoute de la valeur **pour les autres**. Dans une boucle de données, l’usage améliore **l’outil**, et les autres en profitent ensuite.
+
+Les deux ont une limite. Après quelques milliers d’exemples, chaque fiche de plus apprend moins que la précédente. L’avantage est immense au début, puis il plafonne. La suite se joue ailleurs : dans la vitesse, le service, la confiance.
+
+!scene [Rue des Tanneurs, en mai] L’assistant propose : « Roue de porte, 78 %. » Faustin ouvre la porte, regarde, et appuie sur « Oui ». Puis il murmure à l’appareil : « Tu vois, quand tu écoutes. » L’appareil n’écoutait pas, il était en mode silencieux. Mais l’intention y était.
+
+?! Une boulangerie utilise un outil qui propose chaque soir le nombre de pains du lendemain. Dessinez la boucle, repérez le maillon fragile, et proposez une correction qui prend moins de dix secondes.
+> **Boucle** : l’outil propose 140 pains ; la boulangère en cuit 150 ; on note les invendus et l’heure de la rupture ; l’outil propose mieux.
+> **Maillon fragile** : noter l’heure de la rupture. À 11 h 40, il y a la queue, et personne n’écrit.
+> **Correction** : un gros bouton rouge près de la caisse, « Plus de pain ! ». L’heure s’enregistre toute seule. Le soir, on tape un seul nombre : les invendus.
+> Sans l’heure de rupture, l’outil croirait que 150 pains suffisaient. Il ne voit pas les clients repartis les mains vides.
+
+= Boucle de données : Cercle où chaque usage améliore les données, donc l’outil, donc l’usage.
+= Effet de réseau : Situation où chaque nouvel utilisateur rend le service plus utile aux autres.
+
+!retenir L’outil propose, la personne corrige en quatre secondes, la fiche s’améliore. La boucle tourne avec de la confiance, et ralentit avec un formulaire.
+
+# À quelle marche sommes-nous ? | 3
+
+Achille veut un modèle qui prévoit les pannes par vibration, relié en temps réel à une carte du pays. « Et où sont les fiches ? » demande Clotilde. « Dans les cartons. » On ne pose pas une antenne sur une maison sans toit. Achille descend aux archives. Il en ressort avec de la poussière et de l’humilité.
+
+La **maturité** dit de quoi une organisation est capable **aujourd’hui**. Elle évite deux erreurs : viser trop haut, et se croire trop petit.
+
+## Cinq marches
+
+| Marche | On reconnaît | L’étape suivante |
+| 1. Curieuse | Des essais isolés, chacun son outil | Écrire une règle d’usage |
+| 2. Organisée | Une liste d’outils permis, des données repérées | Mener un vrai projet jusqu’au bout |
+| 3. Utile | Un projet mesuré, qui sert tous les jours | Recommencer plus vite |
+| 4. Régulière | Plusieurs projets, une méthode, un suivi | Repenser des façons de travailler |
+| 5. Transformée | De nouveaux services, une autre façon de gagner sa vie | Ne pas s’endormir |
+
+On ne saute pas de marche. Ceux qui essaient passent deux ans à redescendre.
+
+## Cinq rampes à vérifier
+
+La maturité n’est pas la même partout. On note cinq domaines, de 1 à 5.
+
+\`\`\`feuille
+titre Pirouette au mois d’avril
+| Domaine | Note | Preuve |
+| Données | 2 | Fiches en partie numérisées, une sur huit « divers » |
+| Personnes | 2 | Une informaticienne, une chargée d’innovation |
+| Outils | 3 | Téléphones récents, logiciel de fiches |
+| Méthode | 2 | Des essais avec une règle d’arrêt |
+| Règles | 1 | Pas encore de charte d’usage |
+| La plus basse | =MIN(B2:B6) | Elle décide de la marche |
+\`\`\`
+
+La note qui compte n’est pas la moyenne. C’est la **plus basse**. Un escalier avec une marche cassée ne vaut pas quatre marches sur cinq. Il vaut une chute. Pour Pirouette, la charte d’usage passe donc avant le modèle à vibrations. Clotilde l’écrit en un après-midi : une page, sept règles.
+
+? Une entreprise a d’excellents outils (5), de bonnes données (4), mais personne pour s’en servir (1). Quel est le premier investissement ?
++ Former ou recruter
+~ Acheter un outil encore meilleur
+~ Faire la moyenne : 3,3, tout va bien
+> Le domaine le plus faible bloque les autres. Un piano magnifique dans une maison sans pianiste est un meuble.
+
+## Ce que disent les entreprises du pays
+
+Une enquête menée en 2026 par Luxinnovation et la FEDIL auprès de 136 entreprises luxembourgeoises donne les freins les plus cités.
+
+%barres Ce qui freine les entreprises en 2026 : Manque de compétences 43 % > Coûts 42 % > Données 39 % > Retour incertain 35 %
+
+Un an plus tôt, le manque de compétences était cité par 71 % des entreprises, et le coût par 21 %. Les gens se forment, et découvrent alors le prix. C’est le passage de la marche 2 à la marche 3 : on ne se demande plus « comment ça marche ? », mais « est-ce que ça vaut la peine ? ». C’est exactement le sujet de votre prochain module.
+
+Dans la même enquête, 48 % disent avoir des règles écrites. Plus d’une sur deux n’en a donc pas.
+
+## Choisir un projet de sa taille
+
+| Marche | Un bon projet | Un mauvais projet |
+| 1 | Résumer des comptes rendus, traduire, chercher dans des notices | Un agent qui décide seul |
+| 2 | Un assistant pour une équipe, avec contrôle | Dix projets en même temps |
+| 3 | Un outil branché sur les logiciels de la maison | Refaire tout le système informatique |
+| 4 | Un service vendu aux clients | Copier le concurrent |
+
+Pirouette est entre 1 et 2. Son projet, trouver la bonne page et la bonne pièce, demande la marche 2. C’est juste au-dessus. C’est la bonne hauteur : on lève le pied, on ne saute pas.
+
+%flux Monter d’une marche : Trouver le point le plus bas > Le réparer > Choisir un projet juste au-dessus > Mesurer > Recommencer
+
+!attention Les questionnaires de maturité des vendeurs concluent souvent qu’il vous manque exactement leur produit. Remplissez-en un gratuit pour les questions, et gardez vos propres réponses.
+
+!scene [Affichage] La charte d’usage est punaisée près de la machine à café. Règle 4 : « On ne colle jamais le code d’entrée d’un immeuble dans un outil public. » Faustin la lit. « Et dans ma tête, j’ai le droit ? » « Oui, dit Clotilde. Mais ne la prêtez pas. »
+
+?! Notez votre organisation, ou un club que vous connaissez, sur les cinq domaines, avec une preuve par note. Trouvez le point le plus bas et proposez une action de moins d’une semaine.
+> **Exemple, un club de judo.** Données 2 (une feuille de calcul des membres). Personnes 3 (un trésorier à l’aise). Outils 2. Méthode 1 (personne ne note ce que l’on essaie). Règles 1 (des photos d’enfants dans une messagerie).
+> **Point le plus bas** : les règles. **Action** : une page sur les photos et les données des enfants, une autorisation des parents, et le retrait des anciennes images. Trois soirées.
+> Le bel outil qui prévoit les présences attendra l’automne.
+
+= Maturité numérique : Niveau de préparation réelle d’une organisation pour réussir un projet.
+
+!retenir Cinq marches, cinq domaines, une preuve par note. Le plus bas décide. On choisit un projet juste au-dessus, pas au grenier.
+
+# Le plan des tuyaux | 3
+
+Avant d’ouvrir un mur, un plombier demande le plan des tuyaux. Chez Pirouette, Clotilde demande le plan des données. Gustave lui montre une armoire, Prosper son téléphone, Faustin un cahier à spirale. Elle s’assoit par terre avec du papier et commence à dessiner. Vers midi, elle a treize boîtes et quatre flèches. Il devrait y avoir plus de flèches.
+
+Une **stratégie de données** répond à une question simple : **quelles données faut-il, dans quel état, pour réussir nos deux projets ?** Pas « toutes les données ». Celles des deux projets.
+
+## Partir du projet
+
+Pour deviner la bonne pièce, il faut quatre choses.
+
+| Donnée | Où dort-elle ? | État | Il faut |
+| La description de l’appel | Le logiciel du standard | Trois mots, souvent « bloqué » | Trois questions fixes |
+| Le modèle de l’ascenseur | Une feuille de calcul | Bon à 96 % | Corriger 72 lignes |
+| La pièce changée | Les fiches | Une sur huit sans cause | Trois boutons |
+| La page de notice | 3 400 notices, dont des scans penchés | Moyen | Lire et ranger |
+
+Le tableau fait apparaître le vrai travail. Il ne s’agit pas de « collecter des données ». Il s’agit de corriger 72 lignes, de poser trois questions et de redresser des scans. C’est moins noble, et cela se termine.
+
+## Offense et défense
+
+Une bonne stratégie de données joue des deux côtés.
+
+- **La défense** : protéger, respecter la loi, garder une version unique, sauvegarder. Elle évite les catastrophes.
+- **L’offense** : prévoir, conseiller, vendre un service. Elle fait gagner.
+
+Une banque met beaucoup sur la défense. Une jeune entreprise met tout sur l’offense, puis découvre la défense par la presse. Pirouette vise l’équilibre : on ne lance pas l’assistant avant d’avoir une sauvegarde qui marche. Clotilde l’a testée en effaçant volontairement un fichier. Gustave a dû s’asseoir. Le fichier est revenu.
+
+? Une entreprise achète un outil de prévision, mais personne ne sait où se trouve la version juste de la liste des clients. Par quoi commencer ?
++ Choisir une version de référence et nommer quelqu’un qui en est responsable
+~ Lancer la prévision sur les trois versions
+~ Prendre la plus longue
+> Sans version unique, l’outil rendra trois résultats, et l’on votera. On ne vote pas une addition.
+
+## Une personne par donnée
+
+Une donnée sans responsable pourrit, comme un frigo de bureau. On écrit un nom en face de chaque boîte.
+
+| Donnée | Responsable | Elle répond de |
+| Liste des ascenseurs | Mme Josette Thines, à l’accueil | Une seule version, à jour |
+| Causes de pannes | Faustin | Douze causes claires |
+| Notices | Achille | Une page retrouvée en dix secondes |
+| Contrats | Gustave | Prix et dates exacts |
+
+Remarquez : aucune n’est informaticienne. Le responsable d’une donnée est celui qui **la connaît**. L’informatique tient les tuyaux. Le métier tient l’eau.
+
+## Un nettoyage qui a une fin
+
+Nettoyer trente ans de fiches prendrait deux ans. Clotilde ne nettoie que ce qui sert.
+
+\`\`\`feuille
+titre Combien coûte un nettoyage utile ?
+| Tâche | Quantité | Minutes chacune | Coût |
+| Corriger les modèles | 72 | 5 | =B2*C2/60*56,2 {€} |
+| Relire des fiches récentes | 500 | 3 | =B3*C3/60*56,2 {€} |
+| Redresser les notices utiles | 640 | 4 | =B4*C4/60*56,2 {€} |
+| Total | =SOMME(B2:B4) {n} | =ARRONDI(D5/56,2*60/B5;1) | =SOMME(D2:D4) {€} |
+\`\`\`
+
+Environ 4 100 euros de temps. Pourquoi 500 fiches ? Pour voir si cela suffit. Si le résultat s’améliore encore nettement entre 400 et 500, on continue. S’il ne bouge plus, on s’arrête. On nettoie **jusqu’à ce que cela ne serve plus**, pas jusqu’à la perfection.
+
+Et 640 notices sur 3 400, parce que ces 640 couvrent 90 % des appareils en service. Les autres décrivent des ascenseurs partis à la ferraille avant la naissance d’Achille.
+
+%flux Le bon ordre : Choisir le projet > Lister ses données > Nommer un responsable > Nettoyer juste assez > Mesurer
+
+!luxembourg Pour un projet qui touche des données de clients ou de salariés, vérifiez tôt trois points : la raison légale, l’information des personnes, la durée de conservation. Le registre des traitements est obligatoire dans la plupart des entreprises. L’autorité du pays est la Commission nationale pour la protection des données.
+
+!scene [Accueil] Mme Thines a trouvé deux ascenseurs portant le même numéro. L’un est à Diekirch, l’autre n’existe pas. Pirouette l’entretenait depuis 2011, au moins sur le papier. « Il n’est jamais tombé en panne », fait remarquer Achille. C’est l’appareil le plus fiable de toute l’histoire de la maison.
+
+?! Une agence de location de vélos veut prévoir les pannes de freins. Listez quatre données utiles, dites où elles dorment sans doute, leur défaut probable et la personne responsable.
+> **Kilomètres de chaque vélo** : dans l’application de location ; estimés, pas mesurés ; responsable, la gérante. **Dernier changement de freins** : dans un cahier d’atelier ; sans numéro de vélo ; le mécanicien.
+> **Plaintes des clients** : dans les messages ; « il freine bizarre » ; l’accueil. **Modèle du vélo et des freins** : sur les factures d’achat ; à recopier ; la comptable.
+> **Première action** : écrire le numéro du vélo dans le cahier. Sans ce lien, les trois autres données ne se parlent pas.
+
+= Stratégie de données : Choix des données utiles aux projets, de leur qualité, de leurs responsables et de leur protection.
+= Responsable de donnée : Personne du métier qui répond de l’exactitude d’une donnée.
+
+!retenir On part du projet, on liste quatre données, on écrit un nom en face de chacune, on nettoie juste assez. Et l’on teste la sauvegarde avant d’en avoir besoin.
+
+# Trois horizons | 3
+
+Prosper veut vendre l’outil au monde entier. Faustin veut que la porte de la rue des Tanneurs ferme. Ottilie doit les écouter tous les deux. Elle monte un étage en pensant à Prosper, un autre en pensant à Faustin. Arrivée au quatrième, elle a trouvé : « Pas en même temps. »
+
+Un portefeuille de projets ressemble à un potager. Il faut des radis pour ce printemps, des tomates pour l’été, et un pommier pour plus tard. Rien que des radis, on s’ennuie. Rien que des pommiers, on a faim.
+
+## Améliorer, étendre, explorer
+
+| Horizon | On fait | Quand cela paie | Chez Pirouette |
+| 1. Améliorer | Mieux le métier d’aujourd’hui | Moins d’un an | La bonne pièce au premier passage |
+| 2. Étendre | Un nouveau service à des clients proches | Un à deux ans | Le contrat Disponibilité |
+| 3. Explorer | Un métier nouveau | Trois ans ou plus | Louer l’outil à d’autres réparateurs |
+
+Le premier horizon **paie** les deux autres. Le troisième **empêche** la maison de disparaître. Le deuxième fait le pont.
+
+Une répartition que l’on cite souvent est **70, 20 et 10 %** de l’effort. C’est un repère, pas une loi. Une entreprise en danger mettra plus sur le premier. Une entreprise dont le métier s’éteint mettra plus sur le troisième, et vite.
+
+## Compter ses radis
+
+\`\`\`feuille
+titre L’effort d’innovation de Pirouette, en jours par an
+| Horizon | Jours | Part |
+| Améliorer | 210 | =B2/B5 {%} |
+| Étendre | 65 | =B3/B5 {%} |
+| Explorer | 25 | =B4/B5 {%} |
+| Total | =SOMME(B2:B4) | =SOMME(C2:C4) {%} |
+\`\`\`
+
+Faites ce compte pour de vrai, avec les agendas. La plupart des dirigeants annoncent 70, 20 et 10. Les agendas répondent 98, 2 et 0. Ou l’inverse, chez les passionnés : beaucoup d’exploration, et la porte de la rue des Tanneurs qui grince toujours.
+
+## Des règles différentes
+
+Le piège est de juger un pommier comme un radis.
+
+| Question | Améliorer | Étendre | Explorer |
+| On demande | « Combien de gain cette année ? » | « Combien de clients payants ? » | « Qu’avons-nous appris ? » |
+| On mesure | Des euros | Des contrats | Des paris vérifiés |
+| On arrête si | Le gain n’arrive pas | Personne ne paie | Le grand pari est faux |
+| Équipe | Le métier | Une petite équipe mêlée | Deux personnes curieuses |
+
+Si l’on demande un retour en six mois à un projet du troisième horizon, on le tue. Si l’on accepte « nous apprenons beaucoup » d’un projet du premier, on se fait avoir.
+
+? Un projet du premier horizon ne rapporte rien depuis un an. L’équipe dit : « Nous apprenons énormément. » Que répondre ?
++ « Bravo, mais ce projet devait faire gagner de l’argent cette année : on corrige ou on s’arrête »
+~ « Continuez, l’apprentissage est une richesse »
+~ « Passez-le dans le troisième horizon, on n’en parlera plus »
+> La troisième réponse est la plus tentante. C’est ainsi que l’on remplit un potager de mauvaises herbes très instruites.
+
+## Les horizons se touchent
+
+Le plus beau est ce qui passe de l’un à l’autre.
+
+%flux Une seule racine : Fiches propres > Bonne pièce > Garantie de disponibilité > Outil loué à d’autres
+
+Les fiches nettoyées pour l’horizon 1 rendent possible la garantie de l’horizon 2. L’outil éprouvé pendant deux ans à l’horizon 2 devient un produit à l’horizon 3. On ne mène pas trois projets : on fait pousser une plante.
+
+Méfiez-vous au contraire d’un horizon 3 qui ne partage aucune racine avec les autres. Le robot d’accueil pour centres commerciaux, proposé par un ami de Prosper, n’utilisait ni les fiches, ni les techniciens, ni les clients. C’était un autre potager, dans un autre village.
+
+!exemple Le fabricant KONE, l’un des plus grands du monde, a réalisé en 2025 plus de 11 milliards d’euros de ventes. L’entretien et la réparation en sont devenus la première activité, devant la vente d’ascenseurs neufs. Et plus de 40 % des appareils qu’il entretient sont connectés. L’horizon 2 d’hier est l’horizon 1 d’aujourd’hui.
+
+!scene [Potager de Mme Lisette, au rez-de-chaussée] « Le pommier, vous l’avez planté quand ? » demande Clotilde. « À 71 ans. » « Vous n’aviez pas peur que ce soit trop tard ? » Mme Lisette lui tend une pomme. « Trop tard pour quoi ? »
+
+?! Rangez ces cinq projets d’une petite brasserie dans les trois horizons, calculez la part d’effort de chacun (jours entre parenthèses), et dites ce qui vous inquiète. Prévoir les commandes (30) ; vendre aux restaurants d’Allemagne (40) ; une bière sans alcool (50) ; louer la salle pour des mariages (20) ; un jeu vidéo sur le houblon (60).
+> **Améliorer** : prévoir les commandes, 30 jours. **Étendre** : l’Allemagne, la bière sans alcool, la location, 110 jours. **Explorer** : le jeu vidéo, 60 jours.
+> Total 200 jours : 15 %, 55 % et 30 %.
+> **Inquiétude** : presque rien pour le métier d’aujourd’hui, et 30 % sur un jeu sans aucune racine commune avec la bière. On peut craindre que quelqu’un, dans l’équipe, préfère les jeux vidéo au houblon.
+
+= Trois horizons : Répartition des projets entre améliorer l’existant, étendre l’offre et explorer un métier nouveau.
+= Portefeuille de projets : Ensemble des projets que l’on suit et que l’on équilibre.
+
+!retenir Des radis, des tomates, un pommier. Chaque horizon a ses questions. Et les meilleurs projets partagent la même racine.
+
+# La carte au trésor | 3
+
+Après trois mois d’écoute, Clotilde a une boîte à chaussures. Dedans, cinquante-deux papiers. Chacun commence par « Et si… ». Achille en a écrit trente. L’un d’eux dit : « Et si on supprimait les lundis ? » Il est rangé dans « Personnes ».
+
+Une boîte n’est pas une carte. Pour choisir, il faut **voir** les idées les unes à côté des autres.
+
+## Écrire chaque idée de la même façon
+
+D’abord, on remet chaque idée dans le même moule. Sinon on compare des poires et des violons.
+
+« **Qui** fait **quoi**, **combien de fois**, et qu’est-ce qui **change** ? »
+
+| Avant | Après |
+| « Un truc pour les notices » | Un technicien cherche une page, 5 000 fois par an ; 30 minutes deviennent 1 |
+| « L’IA pour les clients » | Un gérant attend une réponse, 7 560 fois par an ; il reçoit l’heure de réparation |
+| « Optimiser les tournées » | Le bureau choisit le technicien, 9 200 fois par an ; 6 kilomètres de moins par trajet |
+
+Sur cinquante-deux papiers, onze n’ont pas pu entrer dans le moule. Ce n’étaient pas des idées, mais des humeurs.
+
+## Deux axes
+
+En haut : la **valeur**, ce que cela rapporte ou évite. À droite : la **facilité**, avec nos données et nos gens d’aujourd’hui.
+
+%matrice La carte des idées : Forte valeur, difficile = à préparer, la garantie de disponibilité > Forte valeur, facile = à faire maintenant, la bonne page et la bonne pièce > Faible valeur, difficile = à oublier, la carte en temps réel > Faible valeur, facile = si l’on a une heure, traduire les affiches
+
+Voici les huit premières, chiffrées à la louche.
+
+| Idée | Valeur par an | Facilité, de 1 à 5 |
+| La bonne pièce au premier passage | 78 000 € | 4 |
+| La bonne page de la notice | Du temps, chaque jour | 5 |
+| Le message automatique au gérant | 7 clients gardés, 3 900 € | 5 |
+| La garantie de disponibilité | 62 000 € | 2 |
+| De meilleures tournées | 31 000 € | 2 |
+| La lecture des factures d’achat | 6 000 € | 4 |
+| L’aide aux réponses d’appels d’offres | 9 000 € | 3 |
+| La carte en temps réel | 0 € | 1 |
+
+« À la louche » veut dire : à 30 % près, avec le calcul écrit derrière le papier. Le message, par exemple : 7 clients × 564 euros de marge annuelle = 3 948 euros. Personne ne demande la virgule. On demande **d’où cela sort**.
+
+? Une idée a une forte valeur, mais il faudrait deux ans de données que l’on n’a pas. Où la placer ?
++ Dans « à préparer » : on commence à recueillir les données dès maintenant
+~ Dans « à faire maintenant », car elle rapporte
+~ À la corbeille
+> Commencer à noter ne coûte presque rien. Dans deux ans, on aura le choix. Sinon, on aura seulement deux ans de plus.
+
+## La valeur n’est pas toujours en euros
+
+Quatre sortes de valeur, à ne pas mélanger dans une même addition.
+
+- **De l’argent** qui entre, ou qui ne sort plus.
+- **Du temps**, à condition de dire ce que l’on en fait.
+- **Du risque** en moins : un accident, une amende, un client perdu.
+- **De la qualité de vie** : ne plus chercher une page à quatre pattes dans une cage d’ascenseur.
+
+La quatrième compte. Elle garde les gens. Un technicien qui part coûte des mois de recherche. Mais on l’écrit dans sa propre colonne, sans la déguiser en euros. Un faux euro discrédite tous les vrais.
+
+## Les idées qui en ouvrent d’autres
+
+Certaines idées rapportent peu et **débloquent** les suivantes. Relier la fiche de panne au modèle de l’appareil ne fait gagner aucun euro. Sans ce lien, trois autres idées sont impossibles. On les marque d’une petite clé.
+
+%flux Une clé, trois portes : Lier panne et modèle > Bonne pièce > Garantie > Conseil d’achat
+
+!attention Quand toutes les idées tombent dans la case « à faire maintenant », c’est que les notes sont trop gentilles. Demandez à deux personnes qui feront vraiment le travail de noter la facilité. Leurs chiffres sont plus bas, et plus justes.
+
+!scene [Boîte à chaussures] Au fond, Clotilde trouve un papier d’une écriture fine : « Et si la cabine attendait dix secondes de plus au cinquième ? Mes genoux. » Coût : un réglage, trois minutes. Valeur : immense, pour une personne. Faustin y va le soir même. Il n’y a pas eu de matrice.
+
+?! Remettez ces trois idées dans le moule, puis placez-les sur la carte. Un cabinet d’avocats propose : « un robot juridique », « ranger les modèles de contrats », « prédire les jugements ».
+> **Robot juridique** : trop flou. Une version possible : « Une assistante répond à “où en est mon dossier ?”, 60 fois par semaine ; 6 minutes deviennent 1. » Valeur moyenne, facilité 4 si la réponse est relue.
+> **Ranger les modèles** : « Un avocat cherche un modèle, 25 fois par semaine ; 12 minutes deviennent 1. » Environ 4 heures et demie par semaine. Facile, et c’est une **clé** pour la suite.
+> **Prédire les jugements** : forte valeur rêvée, très difficile, données rares, et des règles strictes. À oublier pour l’instant.
+> On commence par ranger.
+
+= Carte des cas d’usage : Schéma qui place chaque idée selon sa valeur et sa facilité.
+= Projet clé : Projet qui rapporte peu lui-même, mais rend possibles plusieurs autres.
+
+!retenir Qui fait quoi, combien de fois, et qu’est-ce qui change. Valeur en haut, facilité à droite, une clé sur celles qui ouvrent les autres. Et un réglage de trois minutes n’attend pas la matrice.
+
+# Choisir pour de bon | 3
+
+Il reste six idées et de l’argent pour deux. Le comité se tait. Chacun regarde celle de l’autre avec tendresse et un peu de pitié. « Votons », propose Prosper, qui a apporté des biscuits pour tout le monde. Clotilde refuse les biscuits jusqu’au vote. Gustave la regarde avec un respect nouveau.
+
+Choisir demande une méthode, parce que l’amitié et le sucre en sont une aussi.
+
+## Trois tamis
+
+%flux Du tas aux deux projets : Tamis des interdits > Tamis des notes > Tamis du bon sens
+
+**Premier tamis : les interdits.** Une seule réponse négative et l’idée sort, quelle que soit sa note.
+
+| Question éliminatoire | Exemple d’idée qui tombe |
+| Est-ce permis par la loi ? | Noter les locataires d’après leurs trajets |
+| Pouvons-nous l’expliquer à voix haute ? | Un prix secret selon la richesse du quartier |
+| Une erreur peut-elle blesser quelqu’un sans contrôle ? | Laisser une IA remettre en marche une cabine arrêtée |
+
+La troisième est non négociable dans un métier de sécurité. Un assistant **propose** une pièce. Il ne **redémarre** jamais un ascenseur.
+
+**Deuxième tamis : les notes.** On choisit quatre ou cinq critères, on leur donne un poids **avant** de noter, puis chacun note seul.
+
+\`\`\`feuille
+titre Le choix du comité, notes de 1 à 5
+| Critère | Poids | Bonne pièce | Garantie | Tournées | Factures |
+| Gain attendu | 4 | 4 | 4 | 3 | 1 |
+| Données prêtes | 3 | 4 | 2 | 3 | 5 |
+| Lien avec la stratégie | 3 | 5 | 5 | 2 | 1 |
+| Envie des équipes | 2 | 4 | 3 | 1 | 4 |
+| Effort raisonnable | 2 | 4 | 3 | 2 | 4 |
+| Note sur 70 | =SOMME(B2:B6) | =C2*$B$2+C3*$B$3+C4*$B$4+C5*$B$5+C6*$B$6 | =D2*$B$2+D3*$B$3+D4*$B$4+D5*$B$5+D6*$B$6 | =E2*$B$2+E3*$B$3+E4*$B$4+E5*$B$5+E6*$B$6 | =F2*$B$2+F3*$B$3+F4*$B$4+F5*$B$5+F6*$B$6 |
+\`\`\`
+
+La bonne pièce obtient 59, la garantie 49, les factures 38, les tournées 33.
+
+**Troisième tamis : le bon sens.** On regarde le résultat et l’on se demande : « Est-ce que cela nous surprend ? » Si oui, on cherche pourquoi. Parfois la note a raison et notre goût avait tort. Parfois un critère manque.
+
+## Essayer d’autres poids
+
+Changez un poids dans la feuille. Mettez 5 à l’envie des équipes. L’ordre bouge-t-il ? Si le premier reste premier avec trois jeux de poids différents, le choix est **solide**. S’il change à chaque fois, c’est que les idées se valent, et l’on peut prendre celle qui fait plaisir. Même Gustave l’admet.
+
+? Deux projets obtiennent 48 et 47 sur 70. Que peut-on dire ?
++ Ils sont à égalité : on discute de ce que la note ne voit pas
+~ Le premier est meilleur, le calcul le prouve
+~ Il faut ajouter un critère jusqu’à ce que l’écart grandisse
+> Les notes sont des avis. Un point d’écart est dans l’épaisseur du trait. Et la troisième réponse s’appelle tricher, avec un tableur.
+
+## Pourquoi deux projets ?
+
+Pirouette aurait pu en lancer quatre. Voici le calcul que Clotilde montre au comité.
+
+| Projets en même temps | Temps par projet | Durée de chacun |
+| 1 | 100 % | 4 mois |
+| 2 | 45 % chacun | 9 mois |
+| 4 | 17 % chacun | 24 mois |
+
+À quatre, les pourcentages ne font plus cent : 68. Le reste part dans les réunions, les reprises et la phrase « où en étions-nous ? ». Ces chiffres sont ceux de Pirouette, d’après ses anciens projets. Dans votre maison, ils seront différents, mais ils pencheront du même côté.
+
+Deux projets, dont un seul en pleine vitesse. Les autres attendent avec une date.
+
+## Le papier de la décision
+
+On écrit, le jour même, cinq lignes. Dans un an, on aura oublié pourquoi.
+
+« Le 14 avril, nous avons choisi la bonne pièce au premier passage, puis la garantie de disponibilité. Nous avons écarté les tournées, car un nouveau logiciel arrive en octobre. Notre pari principal : les techniciens s’en serviront. Nous changerons d’avis si moins de 70 propositions sur 100 sont bonnes en mai. Décision prise par Ottilie Marnach. »
+
+La dernière phrase compte. Un comité discute. Une **personne** décide. Une décision prise par tout le monde n’est défendue par personne.
+
+!scene [Après le vote] Clotilde ouvre enfin la boîte de biscuits. Prosper a perdu : ses tournées sont quatrièmes. Il en prend trois. « La prochaine fois, je ferai des macarons », dit-il. « La prochaine fois, je pèserai les macarons », répond Gustave.
+
+?! Une piscine municipale hésite entre trois projets. Notez-les de 1 à 5 sur trois critères (gain, poids 3 ; données prêtes, poids 2 ; sécurité, poids 5) et passez les trois tamis. A : prévoir l’affluence. B : une caméra qui repère un nageur en danger, sans maître-nageur. C : une caméra qui repère un nageur en danger et alerte le maître-nageur.
+> **Premier tamis** : B tombe. Une erreur peut coûter une vie, et personne ne contrôle.
+> **Notes** : A : gain 3, données 5, sécurité 2 : 9 + 10 + 10 = **29**. C : gain 3, données 2, sécurité 5 : 9 + 4 + 25 = **38**.
+> **Bon sens** : C arrive en tête, mais il demande un matériel certifié et une étude sur la protection des données. A peut démarrer lundi avec les entrées de l’an dernier. On prépare C, on lance A, et l’on garde les maîtres-nageurs.
+
+= Critère d’exclusion : Condition qui écarte une idée quelle que soit sa note.
+= Pondération : Poids donné à chaque critère avant de noter.
+
+!retenir Les interdits d’abord, les notes ensuite, le bon sens à la fin. Deux projets au plus. Une personne décide, et l’écrit le jour même.
+# Fabriquer, acheter, s’associer | 3
+
+Lundi matin, Achille pose un ordinateur sur le bureau de Clotilde. Pendant le week-end, avec un assistant de programmation, il a fabriqué l’outil. Il marche. Il a même une icône : une petite poulie qui sourit. « Pourquoi acheter ? » demande-t-il. Clotilde regarde l’icône, puis le calendrier de juillet. « Et qui le répare, la semaine où tu es à la plage ? »
+
+Trois chemins mènent à un outil. Chacun a son péage.
+
+## Le péage de chaque chemin
+
+| Chemin | On gagne | On paie |
+| Construire | Un outil à sa mesure, un savoir qui reste | L’entretien, chaque semaine, tant que l’outil vit |
+| Acheter | Du temps, un service éprouvé | Un abonnement, moins de liberté |
+| S’associer | Un expert, un risque partagé | Une part du contrôle, un contrat soigné |
+
+Le mot important est « entretien ». Un logiciel n’est pas une chaise. Il ressemble plutôt à un chien : l’adopter prend une journée, s’en occuper prend douze ans.
+
+## Trois questions dans l’ordre
+
+%flux Choisir son chemin : Est-ce notre avantage ? > Savons-nous l’entretenir ? > Qui le ferait avec nous ?
+
+1. **Est-ce ce qui nous distingue ?** Si non, on **achète**. Personne ne choisit Pirouette pour son logiciel de paie.
+2. **Savons-nous le faire et l’entretenir** pendant cinq ans ? Si oui, on **construit**.
+3. **Sinon, qui sait ?** On **s’associe**, et l’on garde les données et les tests.
+
+Un vrai projet mélange souvent les trois. Voici l’assistant des techniciens, coupé en tranches.
+
+| Tranche | Chemin | Raison |
+| Le modèle de langue | Acheter à l’usage | Le construire coûterait des millions |
+| La base qui relie appareil, panne et pièce | Construire | C’est notre avantage |
+| L’assemblage et l’écran | S’associer | Une société du pays sait le faire |
+| Les cinquante questions de contrôle | Construire | Personne ne connaît mieux nos pannes |
+
+? Une chaîne de fleuristes veut un outil de comptabilité. Quel chemin prendre ?
++ Acheter : la comptabilité ne la distingue pas, et les règles changent souvent
+~ Construire, pour que l’outil ait la couleur des tulipes
+~ S’associer avec un autre fleuriste
+> On garde son énergie pour ce que les clients remarquent. Aucun n’a jamais humé un grand livre.
+
+## Construire coûte moins cher qu’avant, entretenir non
+
+Les agents de programmation changent la question. Dans une enquête de McKinsey publiée en août 2026, 32 % des répondants disent que leur entreprise a renoncé à acheter au moins un logiciel, parce qu’elle pouvait le construire ainsi. C’est nouveau, et c’est important.
+
+Mais le prix de départ n’est qu’une partie de l’histoire.
+
+\`\`\`feuille
+titre Construire ou acheter, sur trois ans
+| Poste | Construire | Acheter |
+| Mise en place | 9 000 € | 15 000 € |
+| Licences, par an | 0 € | 7 440 € |
+| Entretien et sécurité, par an | 21 000 € | 4 000 € |
+| Remplacer une personne partie | 8 000 € | 0 € |
+| Total sur trois ans | =B2+3*(B3+B4)+B5 {€} | =C2+3*(C3+C4)+C5 {€} |
+\`\`\`
+
+Construire semblait moins cher : 9 000 contre 15 000. Sur trois ans : 80 000 contre 49 320. L’entretien est la partie de l’iceberg qui ne se voit pas dans la démonstration du lundi matin.
+
+Le résultat s’inverse parfois. Si les licences augmentent avec le nombre d’utilisateurs, si l’on a déjà une équipe, ou si l’outil acheté couvre la moitié du besoin, construire peut gagner. Changez les nombres, et voyez.
+
+!exemple Un rapport de 2025, très discuté pour d’autres chiffres, observait que les outils achetés ou bâtis avec un partenaire arrivaient jusqu’à l’usage réel dans environ deux cas sur trois, contre un sur trois pour ceux que l’on construisait entièrement seul. À prendre comme un indice, pas comme une loi.
+
+## Que fait-on du prototype d’Achille ?
+
+On ne le jette surtout pas. Il a trois usages.
+
+- Il **montre** ce que l’on veut, mieux que quarante pages.
+- Il **teste** les paris avec trois techniciens.
+- Il sert à **juger** les fournisseurs : « Faites mieux que ceci. »
+
+La poulie qui sourit est restée. Le partenaire l’a trouvée charmante. Il a tout refait derrière.
+
+!scene [Le partenaire, première visite] Mahaut, l’ingénieure de la petite société choisie, ouvre le code d’Achille. Elle lit en silence, longtemps. « C’est toi qui as fait cela en deux jours ? » « Oui. » « Alors dans dix ans, tu feras quelque chose de bien. » Achille ne sait pas s’il doit être fier. Faustin lui dit que oui.
+
+?! Pour chacun de ces besoins d’un camping, choisissez un chemin et donnez la raison : la réservation en ligne ; un guide audio sur l’histoire du lieu, raconté par la propriétaire ; un robot qui répond aux courriels en quatre langues ; la prévision du nombre de baguettes.
+> **Réservation** : acheter. Tous les campings ont ce besoin, et le paiement exige de la sécurité.
+> **Guide audio** : construire. La voix et les histoires de la propriétaire ne s’achètent nulle part.
+> **Réponses en quatre langues** : acheter, avec les réponses types écrites par l’équipe, et une relecture humaine pour les réclamations.
+> **Baguettes** : ni l’un ni l’autre pour commencer. Une feuille de calcul avec le jour, la météo et le nombre de clients suffit.
+
+= Coût d’entretien : Dépense annuelle nécessaire pour qu’un outil continue à fonctionner et à rester sûr.
+= Prototype : Première version faite pour apprendre et pour montrer, pas pour durer.
+
+!retenir On achète le banal, on construit ce qui distingue, on s’associe quand on ne sait pas seul. Et l’on compte trois ans, pas un week-end.
+
+# Bien choisir son fournisseur | 3
+
+Quatre vendeurs, quatre présentations, quatre fois le même dessin d’un cerveau bleu. Tous sont « leaders ». Tous sont « uniques ». Clotilde les remercie et leur donne à chacun une enveloppe. Dedans : cinquante pannes de Pirouette, avec les questions, sans les réponses. Le premier vendeur range son cerveau.
+
+On ne choisit pas un fournisseur sur ce qu’il **montre**. On le choisit sur ce qu’il **fait avec nos cas**.
+
+## Le cahier des besoins
+
+Avant d’appeler qui que ce soit, deux pages.
+
+1. **Qui nous sommes** et le problème, avec ses chiffres.
+2. **Le résultat voulu** : « la bonne pièce dans 75 cas sur 100 ».
+3. **Les limites** : le budget, la date, les données qui ne doivent pas sortir.
+4. **Ce que l’on fournira** : 500 fiches propres, 640 notices, un technicien une demi-journée par semaine.
+5. **Comment nous choisirons** : les critères et leur poids.
+
+On décrit le **résultat**, pas la solution. « Il nous faut un outil qui propose la pièce » laisse chacun imaginer. « Il nous faut une base vectorielle avec tel composant » interdit une meilleure idée, et prouve que quelqu’un a lu un article dans le train.
+
+## L’enveloppe
+
+Chaque candidat reçoit les **mêmes** cinquante cas et trois jours. On connaît les bonnes réponses. Lui, non.
+
+| Fournisseur | Justes | Fausses et sûres d’elles | « Je ne sais pas » |
+| A | 38 | 9 | 3 |
+| B | 35 | 2 | 13 |
+| C | 24 | 21 | 5 |
+| D | N’a pas renvoyé | N’a pas renvoyé | « Le cerveau est en mise à jour » |
+
+A semble gagner : 38 bonnes réponses contre 35. Regardez la troisième colonne. A se trompe **neuf fois avec assurance**. Chaque fois, un technicien part avec la mauvaise pièce. B se trompe deux fois, et avoue treize fois qu’il ne sait pas.
+
+Quand une erreur coûte 130 euros et qu’un « je ne sais pas » coûte un coup de téléphone à 6 euros :
+
+\`\`\`feuille
+titre Le prix des erreurs
+| Fournisseur | Fausses | Ne sait pas | Coût sur 50 pannes |
+| A | 9 | 3 | =B2*130+C2*6 {€} |
+| B | 2 | 13 | =B3*130+C3*6 {€} |
+| C | 21 | 5 | =B4*130+C4*6 {€} |
+\`\`\`
+
+A coûte 1 188 euros, B 338. Pirouette choisit B.
+
+? Pourquoi donner les mêmes cas à tous les fournisseurs ?
++ Pour comparer des résultats sur notre travail, et non des présentations
+~ Pour les faire travailler gratuitement
+~ Parce que la loi l’exige
+> Un essai court et identique dit plus que dix démonstrations. S’il demande beaucoup de travail, il est normal de le payer.
+
+## Les questions qui dérangent
+
+- « Combien de clients vous ont quittés l’an dernier, et pourquoi ? »
+- « Où sont nos données, et qui peut les lire ? »
+- « Vous servez-vous de nos données pour entraîner vos modèles ? »
+- « Quel modèle utilisez-vous, et que se passe-t-il s’il disparaît ? »
+- « Quand nous partirons, que nous rendrez-vous, et sous quelle forme ? »
+- « Qui répond un samedi ? Puis-je l’appeler maintenant ? »
+
+La dernière est la préférée de Faustin. Il a appelé B un samedi, à 11 heures. Mahaut a décroché. Elle était au marché. Elle a répondu entre deux tomates.
+
+## Lire sous le prix
+
+| Ligne du devis | À demander |
+| « À partir de 20 € par mois » | Par personne ? Minimum combien ? |
+| « Installation offerte » | Que comprend-elle, exactement ? |
+| « Usage raisonnable inclus » | Combien de questions ? Et au-delà ? |
+| « Tarif garanti » | Pendant combien de temps ? |
+| « Assistance » | En combien d’heures, dans quelle langue ? |
+
+%flux Un choix solide : Deux pages de besoins > Même essai pour tous > Deux clients appelés > Contrat relu > Trois mois d’essai
+
+On commence par trois mois, avec une porte de sortie. Si tout va bien, on aura perdu un peu de remise. Si tout va mal, on aura gagné trois ans.
+
+!attention Vérifiez aussi la santé du fournisseur. Une jeune société peut fermer. Ce n’est pas une raison de la refuser, c’est une raison d’avoir une copie de ses propres données, chaque mois, dans un format que l’on sait ouvrir.
+
+!scene [Couloir] Le vendeur C demande un retour. « Votre outil a proposé une pièce de machine à laver », dit Clotilde. « C’est une question d’apprentissage. » « Oui, répond-elle gentiment. Pour nous aussi. »
+
+?! Un hôpital de jour compare deux assistants qui trient les messages des patients. Sur 100 messages, X en classe 92 bien, dont aucun « urgent » oublié. Y en classe 96 bien, mais oublie 2 urgences sur 10. Lequel choisir ? Quelle question poser ensuite aux deux ?
+> **X.** Y a une meilleure moyenne, mais une urgence oubliée est beaucoup plus grave qu’un message mal rangé. Sur ce critère, Y rate 20 % des cas.
+> **Question suivante** : « Sur combien d’urgences avez-vous mesuré ? » Dix, c’est peu. On demande un nouvel essai avec cent messages urgents anciens, rendus anonymes.
+> Et une infirmière relit tout pendant les trois premiers mois.
+
+= Cahier des besoins : Document court qui décrit le problème, le résultat voulu et les limites, sans imposer la solution.
+= Essai comparatif : Même épreuve donnée à plusieurs fournisseurs, sur nos propres cas.
+
+!retenir Le résultat voulu, pas la solution. Les mêmes cinquante cas pour tous. On compte les erreurs sûres d’elles, on appelle un samedi, et l’on commence par trois mois.
+
+# La clé de la porte de sortie | 3
+
+Un jeudi, le fournisseur de la messagerie double ses prix. « On change ! » déclare Ottilie. Trois semaines plus tard, on cherche encore comment sortir les messages. Le bouton « Exporter » existe. Il est gris. « Nous sommes libres, résume Gustave, comme dans une cabine arrêtée entre deux étages. »
+
+La **dépendance** n’est pas un défaut. Nous dépendons tous du boulanger. Le défaut, c’est de ne pas pouvoir en changer.
+
+## Cinq verrous
+
+| Verrou | Comment il se ferme | La clé |
+| Les données | On ne peut pas les sortir | Une copie mensuelle, dans un format ouvert |
+| Les habitudes | Tout le monde connaît l’outil | Des modes d’emploi à nous |
+| Les liens | Vingt logiciels branchés directement | Une prise unique entre l’outil et le reste |
+| Le contrat | Il se renouvelle en silence | Une date dans l’agenda, trois mois avant |
+| Les consignes | Elles sont réglées pour un seul modèle | Un jeu de tests qui nous appartient |
+
+Le cinquième est propre à l’IA. On passe des semaines à trouver les bonnes formulations pour **un** modèle. Le jour où le fournisseur le remplace, les réponses changent, parfois en mieux, parfois en étrange.
+
+## Cinquante questions dans un coffre
+
+La parade est simple et presque personne ne la prépare : un **jeu de tests**. Cinquante pannes réelles, avec la bonne réponse, rangées chez nous.
+
+%flux Changer de modèle sans trembler : Brancher le nouveau > Relancer les 50 questions > Comparer > Garder ou refuser
+
+| Modèle | Bonnes | Fausses sûres d’elles | Coût pour 1 000 questions |
+| L’actuel | 39 | 3 | 16 € |
+| Le nouveau du même fournisseur | 41 | 6 | 11 € |
+| Un modèle ouvert, hébergé au pays | 36 | 3 | 14 € |
+
+Il a fallu une heure et quelques centimes. Sans le jeu de tests, il aurait fallu un mois de discussions, et Prosper aurait gagné, car il parle fort.
+
+Que choisir ? Le nouveau est meilleur et moins cher, mais il se trompe deux fois plus souvent avec aplomb. On garde l’actuel, on règle les consignes du nouveau, on relance. Le modèle devient ce qu’il doit être : une **pièce de rechange**.
+
+? Qu’est-ce qui doit absolument rester chez vous quand vous louez un modèle d’IA ?
++ Vos données, vos consignes et vos tests
+~ Le modèle lui-même
+~ Le mot de passe du directeur du fournisseur
+> Avec ces trois choses, on déménage en une semaine. Sans elles, on recommence de zéro.
+
+## La prise unique
+
+Si chacun de vos logiciels appelle directement le modèle, changer oblige à les modifier tous. On place donc **un** petit programme au milieu : tous lui parlent, et lui seul parle au modèle. Changer de fournisseur revient à changer une ligne.
+
+Les électriciens ont trouvé cela avant nous. On ne soude pas la lampe au mur. On met une prise.
+
+## La loi aide un peu
+
+Le règlement européen sur les données facilite le changement de service de nuage. Les frais facturés pour partir doivent disparaître à partir du **12 janvier 2027**, avec quelques exceptions prévues par le texte. Fin 2026, des modifications de ce règlement étaient en discussion à Bruxelles : vérifiez l’état du texte avant de négocier.
+
+La loi supprime des **frais**. Elle ne supprime pas l’**effort**. Déménager un piano reste lourd, même quand le camion est gratuit.
+
+## Combien vaut la liberté ?
+
+Tout rendre remplaçable coûte aussi du temps. On mesure donc l’effort au risque.
+
+| Outil | Si on le perd | Effort raisonnable |
+| Sondages internes | On hausse les épaules | Aucun |
+| Messagerie | Une semaine difficile | Copie mensuelle, date dans l’agenda |
+| Assistant des techniciens | On travaille comme avant, plus lentement | Tests, prise unique, copie |
+| Base des appareils | On ne travaille plus | Tout cela, et un exercice de panne par an |
+
+L’exercice de panne est instructif. Un mardi de juin, Clotilde a coupé l’assistant pendant une matinée, en prévenant la veille. Les techniciens ont retrouvé leurs classeurs. Sauf deux, qui ne savaient plus où ils étaient. On a rangé un classeur dans chaque camionnette.
+
+!attention Le renouvellement silencieux est le verrou le plus bête et le plus courant. Notez aujourd’hui, pour chaque contrat, la **date limite** pour dire non. Gustave les a mises dans son horaire de trains. Il ne les ratera jamais.
+
+!scene [Vendredi soir] Les messages sont enfin sortis, dans un fichier de 11 gigaoctets. Le premier date de 2009. Ottilie écrivait : « Bienvenue dans notre nouvel outil, simple et définitif. » Elle le relit, puis demande à Gustave d’encadrer le mot « définitif ».
+
+?! Choisissez un service en ligne dont vous dépendez. Passez les cinq verrous en revue et écrivez une action pour chacun, puis décidez lesquelles valent la peine.
+> **Exemple : le service qui garde les photos d’une famille.** Données : télécharger une copie sur un disque, chaque trimestre. Habitudes : aucune action. Liens : la tablette y est branchée, on note comment la débrancher. Contrat : renouvelé le 3 mars, rappel le 3 décembre. Consignes : sans objet.
+> **À faire vraiment** : la copie et la date. Vingt minutes par trimestre, pour quinze ans de photos.
+
+= Dépendance à un fournisseur : Situation où changer de fournisseur coûte trop cher ou prend trop de temps.
+= Format ouvert : Façon d’enregistrer des données que plusieurs logiciels savent lire.
+= Jeu de tests : Liste de cas avec leurs bonnes réponses, gardée chez soi pour juger un outil.
+
+!retenir Copie, prise unique, tests, date dans l’agenda. On vérifie la porte de sortie avant d’entrer, et l’on fait un exercice une fois par an.
+
+# Où dorment les données ? | 3
+
+« Dans le nuage », répond Prosper. Mme Lisette regarde par la fenêtre. Il fait grand soleil. « Aujourd’hui, elles doivent être à l’étroit. » Clotilde pose la question autrement : dans quel pays, dans quel bâtiment, sous quelle loi, et qui a la clé ?
+
+La **souveraineté** numérique est un grand mot pour quatre petites questions.
+
+## Quatre questions
+
+| Question | Pour les notices | Pour les codes d’accès des immeubles |
+| Où sont les données ? | Peu importe | Dans l’Union européenne |
+| Quelle loi s’y applique ? | Peu importe | La nôtre, et si possible elle seule |
+| Qui peut les lire ? | Tout le monde | Quatre personnes, avec une trace |
+| Qui peut couper le service ? | Peu grave | Très grave |
+
+Tout ne mérite pas un coffre. Traiter une liste de roulements comme un secret d’État coûte cher et n’impressionne personne. Laisser des codes d’entrée dans un outil gratuit coûte bien plus.
+
+%pyramide Trois tiroirs : Secret, codes et santé des personnes > Interne, contrats et fiches de pannes > Public, notices et horaires
+
+On range d’abord les données dans les trois tiroirs. Ensuite seulement, on choisit un service pour chacun.
+
+## L’adresse ne suffit pas
+
+Une donnée peut dormir à Bissen et dépendre d’une loi lointaine. Une loi américaine de 2018 permet, sous certaines conditions, à la justice des États-Unis de demander des données à une société américaine, même si elles sont stockées en Europe. Les fournisseurs concernés proposent des protections : chiffrement dont le client garde la clé, équipes séparées, contrats particuliers. On les lit.
+
+Donc deux questions, pas une : **où dort la donnée** et **à qui appartient l’hôtel**.
+
+En juin 2026, la Commission européenne a proposé un texte sur le nuage et l’IA, avec quatre niveaux de souveraineté pour les services utilisés par les administrations. Fin 2026, ce n’est encore qu’une **proposition**. On la suit, on ne construit pas dessus.
+
+? Un hébergeur écrit : « Vos données restent au Luxembourg. » Que demander de plus ?
++ À quelle société il appartient, qui peut y accéder, et qui garde les clés de chiffrement
+~ La marque des serveurs
+~ Rien, l’adresse règle tout
+> Le lieu est une bonne nouvelle. Il ne dit pas qui possède la porte.
+
+## L’ordre de grandeur
+
+Pourquoi parle-t-on tant de ce sujet ? À cause de la taille. Pour 2026, quatre grandes sociétés américaines du nuage ont annoncé environ **725 milliards de dollars** d’investissements. Du côté de l’IA, l’investissement privé de 2025 atteignait 286 milliards de dollars aux États-Unis, 21 en Europe et 12 en Chine, selon l’université Stanford.
+
+%barres Investissement privé dans l’IA en 2025 : États-Unis 286 milliards > Europe 21 milliards > Chine 12 milliards
+
+Un petit réparateur d’ascenseurs n’y peut rien. Mais il peut choisir **où** il est dépendant, et de combien.
+
+## Trois niveaux de réponse
+
+| Besoin | Solution courante | Effort |
+| Données publiques ou internes simples | Un grand service, avec un bon contrat | Faible |
+| Données de clients | Un service hébergé dans l’Union, sans réutilisation pour l’entraînement | Moyen |
+| Données secrètes | Un modèle ouvert, chez un hébergeur choisi ou dans la maison | Élevé |
+
+Le troisième niveau est devenu raisonnable : des modèles ouverts, de taille modeste, savent lire une notice. Ils demandent une machine, une personne et de l’entretien. Pour les fiches de pannes, Pirouette a choisi le deuxième niveau. Pour les codes d’accès, elle a choisi mieux : **ne pas les envoyer du tout**. L’assistant n’a pas besoin de savoir ouvrir la porte pour deviner la pièce.
+
+C’est souvent la meilleure protection. Une donnée que l’on n’envoie pas ne fuit pas.
+
+!luxembourg Le pays compte de nombreux centres de données et une AI Factory publique, liée au superordinateur du pays, qui oriente et accompagne les entreprises. Pour une petite société, la première porte reste Luxinnovation ou la House of Entrepreneurship : un appel évite souvent un mauvais contrat.
+
+%flux Décider où dorment les données : Ranger dans trois tiroirs > Retirer ce qui est inutile > Choisir un service par tiroir > Écrire les réponses
+
+!scene [Chez Mme Lisette] « Et mon tricot, il est dans quel tiroir ? » « Public », dit Clotilde. Mme Lisette se penche et baisse la voix. « Le point du bord, non. C’est ma mère qui l’a inventé. » Clotilde ouvre son carnet, écrit « secret », et n’ajoute rien.
+
+?! Un cabinet dentaire utilise un assistant pour : traduire ses affiches, rappeler les rendez-vous, résumer les dossiers des patients. Rangez les données dans les trois tiroirs et proposez une solution pour chaque usage.
+> **Affiches** : public. N’importe quel bon service convient.
+> **Rappels** : interne et personnel. Un service hébergé dans l’Union, avec un contrat de sous-traitance ; le message ne dit pas la raison du soin.
+> **Dossiers** : secret, ce sont des données de santé. Un outil prévu pour la santé, avec un hébergement adapté, ou rien. On ne colle jamais un dossier dans un outil grand public, même « pour essayer ».
+
+= Souveraineté numérique : Capacité de choisir où sont ses données, sous quelle loi et sous le contrôle de qui.
+= Classification des données : Rangement des données selon le tort que causerait leur fuite.
+
+!retenir Trois tiroirs, quatre questions. L’adresse et le propriétaire comptent tous les deux. Et la donnée la mieux protégée est celle que l’on n’envoie pas.
+
+# Le marché couvert | 3
+
+Un réparateur indépendant de Wiltz appelle Clotilde. Son collègue de Remich aussi. Ils ont entendu parler de l’assistant. « On pourrait l’utiliser chez nous ? » Prosper calcule déjà. Ottilie, elle, pense à la place du marché, le samedi. Celui qui gagne le plus tranquillement n’est aucun des marchands. C’est la commune, qui loue les étals.
+
+Une **plateforme** met en relation des gens qui ont besoin les uns des autres. Elle ne fabrique pas l’échange. Elle le rend facile.
+
+## Produit, service ou plateforme ?
+
+| Forme | On vend | Exemple |
+| Produit | Un objet | Un capteur |
+| Service | Un travail | Un entretien |
+| Logiciel loué | Un accès | L’assistant, au mois |
+| Plateforme | Une rencontre | Un lieu où réparateurs et vendeurs de pièces se trouvent |
+
+La plateforme fait rêver, car elle grandit sans embaucher autant. Le réveil est rude, car elle ne vaut **rien** tant qu’il n’y a personne.
+
+## L’œuf, la poule et le marché vide
+
+Pas de vendeurs sans acheteurs, pas d’acheteurs sans vendeurs. C’est le problème du **démarrage à froid**. On le résout rarement avec de la publicité.
+
+1. **Être utile à un seul côté d’abord.** Offrir aux réparateurs un outil qui sert même sans personne en face : retrouver une page de notice.
+2. **Commencer tout petit.** Une ville, un type de pièce, dix réparateurs.
+3. **Jouer soi-même un côté.** Au début, le vendeur de pièces, c’est Pirouette, avec son stock.
+4. **Soigner la confiance.** Des avis vérifiés, un paiement sûr, quelqu’un au téléphone.
+
+%flux Démarrer un marché : Un outil utile tout seul > Dix habitués d’un côté > Trois vendeurs de l’autre > Des règles claires > Grandir
+
+? Une nouvelle place de marché pour nounous n’a ni nounous, ni parents. Quel premier pas est le plus sûr ?
++ Un outil gratuit utile aux nounous d’une seule ville, comme un contrat type et un suivi des heures
+~ Une grande campagne nationale
+~ Attendre que les gens arrivent
+> On donne à un côté une bonne raison de venir, même quand la place est vide.
+
+## Combien prendre ?
+
+La plateforme se paie souvent par une **commission** sur chaque échange. Trop basse, elle ne vit pas. Trop haute, les gens se rencontrent sur la place, puis font affaire derrière l’église.
+
+\`\`\`feuille
+titre Une place de marché de pièces, première année
+| Hypothèse | Nombre |
+| Réparateurs | 40 |
+| Commandes par mois et par réparateur | 6 |
+| Panier moyen | 85 € |
+| Commission | 7 % |
+| Recettes par an | =B2*B3*12*B4*B5 {€} |
+| Coût de la plateforme | 48 000 € |
+| Résultat | =B6-B7 {€} |
+\`\`\`
+
+17 136 euros de recettes pour 48 000 de coûts : l’affaire perd près de 31 000 euros. Il faudrait 113 réparateurs pour équilibrer. Clotilde en a trouvé une vingtaine dans tout le pays. Voilà une plateforme qui a l’air magnifique sur une nappe et qui n’existera pas.
+
+## Le choix de Pirouette
+
+Clotilde propose plus modeste : **louer l’outil**. Les réparateurs indépendants paient 390 euros par mois, gardent leurs clients, et chacun garde ses fiches. Trois se disent prêts à essayer. À trois, cela rapporte 14 040 euros par an. Ce n’est pas une révolution, c’est un pommier.
+
+Deux questions délicates restent, et on les pose avant de signer.
+
+- **Aidons-nous nos concurrents ?** Un peu. Mais ils travaillent dans des vallées où Pirouette ne va pas, et ils ont le même adversaire : Grand Étage.
+- **Peut-on mélanger les fiches de tous ?** Oui, si chacun est d’accord, si le contrat le dit, si rien ne permet de reconnaître un client. Et chacun peut repartir avec les siennes. Entre concurrents, on n’échange ni prix, ni clients : le droit de la concurrence l’interdit.
+
+!attention Une plateforme qui grandit dicte ses règles à ceux qui en vivent. Si c’est vous qui dépendez d’une grande place de marché, gardez toujours un chemin direct vers vos clients : une adresse, un numéro, un prénom.
+
+!scene [Marché du samedi] Le réparateur de Wiltz goûte un fromage. « Vous me loueriez votre outil, à moi ? Je vous ai pris deux clients en mars. » « Je sais, dit Ottilie. Vous les avez rappelés le jour même. C’est ce que j’aurais dû faire. » Il paie le fromage pour deux.
+
+?! Une commune veut créer une plateforme de prêt d’outils entre voisins. Décrivez les deux côtés, le premier outil utile à un seul côté, une règle de confiance, et la façon de payer les coûts.
+> **Deux côtés** : ceux qui ont une perceuse, ceux qui ont un cadre à accrocher. **Utile tout seul** : un petit inventaire de ses propres outils, avec la date du dernier entretien.
+> **Confiance** : une photo au départ et une au retour, et une caution. **Coûts** : pas de commission entre voisins. La commune paie 900 euros par an, moins cher qu’un camion de déchets.
+> **Démarrage** : une seule rue, avec vingt outils prêtés par l’atelier communal.
+
+= Plateforme : Service qui met en relation plusieurs groupes et facilite leurs échanges.
+= Commission : Part d’un échange gardée par l’intermédiaire.
+
+!retenir Une plateforme vide ne vaut rien. On sert un côté d’abord, tout petit. Et l’on vérifie sur la nappe combien de personnes il faudrait, puis combien il en existe.
+
+# Des bras, des peurs et des habitudes | 3
+
+L’assistant est prêt. Clotilde l’annonce par un beau message, un vendredi à 17 h 50. Lundi, deux techniciens sur trente et un l’ont ouvert. L’un cherchait la météo. « Ils résistent au changement », dit Prosper. « Non, répond Faustin. Ils résistent aux messages du vendredi à 17 h 50. »
+
+La technique est la partie facile. Le reste se passe dans des camionnettes, à sept heures, avec des gens qui ont froid aux mains.
+
+## Repenser le travail, pas seulement l’outiller
+
+Dans l’enquête de McKinsey d’août 2026, près des trois quarts des entreprises qui tirent le plus de l’IA ont **repensé leur façon de travailler**. Chez les autres, à peine un quart.
+
+Poser un moteur sur une charrette donne une charrette bruyante. Il faut redessiner la voiture.
+
+| Avant | Outil ajouté | Travail repensé |
+| Le standard note « bloqué » | Le standard note « bloqué » | Trois questions, dont l’étage |
+| Le technicien part | Il part, puis consulte l’outil | Il lit la pièce probable **avant** de partir |
+| Il manque la pièce | Il manque la pièce | Le dépôt l’a préparée la veille au soir |
+| Il remplit onze lignes | Il en remplit douze | Il appuie sur un bouton |
+
+La colonne du milieu est la plus fréquente, et la plus décevante : on paie l’outil **et** l’ancien travail.
+
+## Ce que les gens entendent
+
+Quand on dit « assistant », on entend parfois autre chose.
+
+- « On va me surveiller. »
+- « On va me remplacer. »
+- « On va montrer que je me trompe. »
+- « Encore un mot de passe. »
+
+Ces peurs sont raisonnables. On y répond avec des **engagements écrits**, pas avec un sourire. Ottilie a signé trois phrases : aucun poste de technicien ne sera supprimé à cause de l’outil ; les corrections ne serviront jamais à noter une personne ; le temps libéré remplacera les sous-traitants, pas les collègues. Elle les a lues devant tout le monde. Au Luxembourg, la délégation du personnel doit être informée, et parfois consultée, quand un outil change le travail ou permet de surveiller. Clotilde l’a invitée **au début**, pas à la fin.
+
+? Quelle annonce donne le plus envie d’essayer ?
++ « Trois collègues l’utilisent depuis un mois. Faustin vous montre, jeudi, dans l’atelier, avec du café »
+~ « La transformation IA est obligatoire à partir de lundi »
+~ « Un tutoriel de 94 minutes est disponible »
+> Un collègue respecté, un lieu familier, une heure précise, du café. Aucun de ces ingrédients n’est numérique.
+
+## Les premiers et les derniers
+
+Dans un groupe, tout le monde n’adopte pas une nouveauté au même moment. Le sociologue Everett Rogers a décrit cinq familles, avec des proportions souvent observées.
+
+%barres Qui essaie quand : Pionniers 2,5 % > Premiers convaincus 13,5 % > Première majorité 34 % > Seconde majorité 34 % > Derniers 16 %
+
+Sur 31 techniciens, cela fait à peu près **un** pionnier (Achille), **quatre** premiers convaincus, dix ou onze dans chaque majorité, et **cinq** derniers.
+
+Le secret : la majorité n’écoute pas les pionniers. Achille adore tout, il ne prouve rien. Elle écoute les **premiers convaincus**, ceux que l’on respecte. D’où l’importance de Faustin. Il a dit non pendant trois semaines, puis « peut-être », puis « ça m’a évité Mersch ». Cette phrase a convaincu onze personnes.
+
+## Se servir des « non »
+
+Le collègue qui refuse sait souvent quelque chose. Marcel, le plus ancien après Faustin, refusait net. On lui a demandé de **chercher des erreurs**, avec un petit prix pour chaque trouvaille. En deux semaines, il en a trouvé dix-neuf, dont une grave : l’outil confondait deux freins de la même marque. Il est devenu le meilleur contrôleur de la maison. Il refuse toujours, par principe. Mais il ouvre l’outil avant tout le monde.
+
+%flux Faire entrer un outil : Écouter les peurs > S’engager par écrit > Trois volontaires respectés > Montrer > Corriger > Élargir
+
+## Apprendre pour de vrai
+
+| Formation | Résultat observé chez Pirouette |
+| Une vidéo de 94 minutes | 3 personnes l’ont finie |
+| Une salle, un après-midi | Utile, oublié en un mois |
+| Vingt minutes, dans la camionnette, sur une vraie panne | 26 sur 31 s’en servent encore |
+
+La troisième coûte plus de temps à Faustin et rapporte plus à tout le monde. Le règlement européen sur l’IA demande d’ailleurs aux entreprises de veiller aux connaissances de ceux qui utilisent ces outils. Une camionnette est une salle de classe tout à fait acceptable.
+
+!scene [Atelier, jeudi, avec café] Faustin montre l’outil. Il tape « clac au troisième ». L’outil propose une roue de porte. « Et si c’est faux ? » demande Marcel. « Alors tu gagnes un biscuit », dit Clotilde en posant la boîte. Marcel s’assoit. Il a tout son temps, soudain.
+
+?! Un magasin veut confier les commandes de rayon à un outil de prévision. Les six chefs de rayon le font aujourd’hui à la main. Écrivez trois peurs probables, trois engagements, et votre premier mois.
+> **Peurs** : perdre la main, être jugé, perdre son poste. **Engagements** : l’outil propose et le chef valide ; les écarts servent à corriger l’outil, pas à noter les gens ; le temps gagné va au conseil des clients, et cela est écrit.
+> **Premier mois** : semaine 1, regarder comment chacun commande. Semaine 2, l’outil propose en silence et l’on compare. Semaines 3 et 4, deux volontaires valident ses propositions au rayon fruits, où ils connaissent tout. On compte les pertes et les ruptures.
+
+= Repenser le travail : Changer l’ordre et le partage des tâches autour d’un outil, au lieu de l’ajouter à l’existant.
+= Courbe d’adoption : Ordre dans lequel les personnes d’un groupe adoptent une nouveauté.
+
+!retenir On redessine la charrette. On écrit ses engagements. On convainc ceux que l’on respecte, on paie en biscuits ceux qui cherchent les erreurs. Et jamais un vendredi à 17 h 50.
+
+# L’horaire des trains | 3
+
+Gustave ouvre l’horaire de la gare d’Ettelbruck. Chaque train a une heure, une voie et une gare. « Votre projet, demande-t-il à Clotilde, il part de quelle voie ? » Elle montre un beau dessin avec des flèches. « C’est une voie sans gare », dit-il doucement. Ils s’assoient et recommencent.
+
+Une **feuille de route** dit ce que l’on fait, dans quel ordre, et à quelles conditions on continue.
+
+## L’horaire de Pirouette
+
+| Quand | On fait | La porte |
+| Janvier, deux semaines | Relire 500 fiches | La cause est lisible dans 80 cas sur 100 |
+| Mars | Six techniciens essaient | La bonne pièce est proposée 75 fois sur 100 |
+| Mai | Douze techniciens | Moins de 18 % de deuxièmes visites |
+| Septembre | Tout le monde | On vise 14 % en décembre |
+
+Chaque ligne a une date, un petit nombre de personnes, et une **porte**. Une porte est une question à laquelle on répond par oui ou par non, avec un chiffre écrit **à l’avance**.
+
+%courbes Deuxièmes visites, au fil de l’année :: pour 100 pannes
+| Mois | Prévu | Réel |
+| 1 | 22 | 22 |
+| 3 | 21 | 22 |
+| 5 | 18 | 17,5 |
+| 7 | 17 | 17 |
+| 9 | 16 | 15,8 |
+| 12 | 14 | 14 |
+
+## La porte de mars
+
+En mars, la bonne pièce n’est proposée que **61 fois sur 100**. La porte demande 75. Prosper plaide : « Lançons quand même, pour garder l’élan ! » Trois réponses sont possibles.
+
+1. **Ouvrir quand même.** Six techniciens déçus en parleront à vingt-cinq autres.
+2. **Fermer pour toujours.** On jette ce que l’on vient d’apprendre.
+3. **Chercher la cause.** On regarde les 39 erreurs, une par une.
+
+Clotilde prend la troisième. Vingt-deux des trente-neuf erreurs viennent de fiches notées « divers ». Trois semaines de nettoyage, un nouvel essai : **78 sur 100**. La porte s’ouvre. Le retard est de vingt et un jours, et le projet est sauvé.
+
+Une porte fermée n’est pas un échec. C’est une information achetée bon marché.
+
+? Une porte demande 75. On obtient 74. Que faire ?
++ Regarder les erreurs et décider en l’écrivant : ouvrir avec une réserve, ou corriger d’abord
+~ Arrondir à 75
+~ Abaisser la porte à 70 pour la prochaine fois
+> Un point est dans le hasard, surtout sur cent essais. Mais la décision et sa raison s’écrivent. Sinon, la porte devient un rideau.
+
+## Quatre outils pour un bon horaire
+
+- **Des étapes courtes.** Deux semaines à trois mois. Au-delà, on ne sait plus si l’on avance.
+- **Des dépendances visibles.** On ne peut pas essayer en mars si les fiches ne sont pas propres en février.
+- **Une marge.** On ajoute un quart du temps. Les retards, eux, n’ont pas besoin d’invitation.
+- **Un rythme.** Une réunion toutes les deux semaines, quinze minutes, trois questions : fait ? bloqué ? prochaine porte ?
+
+%flux Une étape complète : But > Date > Personnes > Porte > Décision écrite
+
+La méthode complète pour conduire un projet d’IA, avec ses surprises, est l’objet d’un autre cours de ce parcours. Ici, on retient l’essentiel : une stratégie sans horaire est une conversation.
+
+## Montrer la route à Ottilie
+
+Ottilie n’a pas besoin des quarante tâches. Elle a besoin de **trois lignes** : où en sommes-nous, qu’est-ce qui menace la prochaine porte, de quoi avons-nous besoin ? Clotilde les affiche dans l’escalier, entre le deuxième et le troisième étage. Ottilie les lit chaque matin, en marchant. C’est le seul tableau de bord du monde qui muscle les mollets.
+
+!exemple Une feuille de route n’est pas un contrat avec l’avenir. En IA, un outil peut devenir deux fois moins cher en six mois. Relisez la route à chaque trimestre, et demandez : « Si nous commencions aujourd’hui, ferions-nous encore cela ? » Si la réponse est non, dites-le avant que quelqu’un ne pose des rails.
+
+!scene [Gare, un samedi] Gustave a emmené Clotilde voir passer l’express. Il arrive avec quatre minutes de retard. Gustave regarde sa montre, sort un carnet, et note la raison annoncée. « Vous notez toutes les raisons ? » « Depuis 1994. Le retard ne m’intéresse pas. C’est la raison qui revient qui m’intéresse. »
+
+?! Écrivez la feuille de route d’un musée qui veut proposer un guide vocal en six langues : quatre étapes, avec une date, un groupe et une porte chiffrée.
+> **Février** : écrire dix fiches d’œuvres avec la conservatrice. Porte : elle signe les dix textes sans correction de fond.
+> **Avril** : essai en deux langues avec 30 visiteurs. Porte : 20 sur 30 écoutent au moins cinq œuvres.
+> **Juin** : quatre langues de plus, relues chacune par une personne dont c’est la langue. Porte : moins de deux erreurs par fiche.
+> **Septembre** : tout le musée. Porte de décembre : un visiteur sur quatre l’utilise, sinon on garde deux langues.
+
+= Feuille de route : Suite d’étapes datées qui mène d’une décision à un résultat.
+= Porte de décision : Moment prévu où un chiffre dit si l’on continue, corrige ou arrête.
+
+!retenir Une date, un groupe, un chiffre écrit à l’avance. Devant une porte fermée, on regarde les erreurs une par une. Et l’on note la raison qui revient.
+
+# Savoir s’arrêter | 3
+
+Prosper a dépensé 6 000 euros pour une cabine témoin en forme de fusée. Personne n’est venu la voir en quatre mois. « On ne peut pas arrêter maintenant, dit-il, on a déjà mis 6 000 euros ! » Gustave pose sa main sur la fusée. « Les 6 000 euros, eux, sont déjà partis. La question est : voulez-vous en envoyer d’autres les rejoindre ? »
+
+Arrêter est une décision stratégique. C’est même souvent la meilleure de l’année.
+
+## Les coûts perdus
+
+Un **coût perdu** est une somme que l’on ne récupérera pas, quoi que l’on fasse. Elle ne doit donc pas peser dans la décision. Une seule chose compte : **à partir d’aujourd’hui**, que coûte la suite, et que rapporte-t-elle ?
+
+| Question | Fusée de Prosper |
+| Déjà dépensé | 6 000 € (perdu dans tous les cas) |
+| Continuer un an coûte | 4 800 € de loyer |
+| Continuer rapporte | Au mieux un contrat, 564 € par an |
+| Arrêter rapporte | 900 € de matériaux revendus |
+
+Le calcul est vite fait. Le cœur est plus lent. Pour l’aider, on pose la question du nouveau venu : « Si j’arrivais aujourd’hui et que l’on m’offrait ce projet, le prendrais-je ? »
+
+? On a dépensé 80 000 euros. Finir coûterait 30 000 et rapporterait 20 000. Que faire ?
++ Arrêter : la suite perd 10 000 euros de plus
+~ Finir, pour ne pas gaspiller les 80 000
+~ Dépenser 60 000, pour aller plus vite
+> Les 80 000 sont partis. On compare 30 000 et 20 000. Le passé est cher, mais il ne vote pas.
+
+## Trois histoires vraies
+
+**Zillow, États-Unis, 2021.** Le site immobilier estimait le prix des maisons avec un modèle. Il s’est mis à en **acheter** lui-même, par milliers, d’après ses estimations. Le marché a tourné, le modèle a suivi avec retard, et la société a payé trop cher. Fin 2021, elle a fermé cette activité, annoncé 569 millions de dollars de dépréciations et supprimé un quart de ses emplois. L’outil d’estimation n’était pas mauvais. On lui avait confié un métier où chaque petite erreur coûtait environ 30 000 dollars par maison.
+
+**Builder.ai, Royaume-Uni, 2025.** La société promettait de fabriquer des applications grâce à l’IA, presque sans effort. Elle avait levé plus de 500 millions de dollars. Puis on a découvert que ses ventes de 2024 n’étaient pas de 220 millions, mais d’environ 55. Elle a fait faillite. Personne n’avait posé la question de Gustave : « D’où vient ce chiffre ? »
+
+**Klarna, Suède, 2024 et 2025.** L’entreprise de paiement a annoncé que son assistant faisait le travail de 700 personnes au service client. L’outil marchait. Un an plus tard, son patron expliquait vouloir aussi proposer de parler à un **humain**, comme un service de qualité. Klarna n’a pas arrêté l’IA. Elle a corrigé la dose. C’est une troisième voie, entre s’obstiner et tout jeter.
+
+%matrice Que faire d’un projet qui souffre ? : Le pari est faux = arrêter > Le pari est bon, l’outil est mauvais = changer d’outil > Tout marche, trop vite = ralentir > On ne sait pas = un petit essai, avec une date
+
+## Les signes qui ne trompent pas
+
+- La date de la prochaine étape recule **pour la troisième fois**.
+- On ne montre plus de chiffres, mais des « avancées ».
+- L’utilisateur principal a cessé de venir aux réunions.
+- On change la mesure au moment où elle déplaît.
+- La personne qui y croyait le plus demande une autre mission.
+
+Deux signes ensemble : on se réunit. Trois : on prépare l’arrêt.
+
+## Bien enterrer un projet
+
+1. **Dire pourquoi**, en une phrase, sans chercher un coupable.
+2. **Garder ce qui sert** : les entretiens, les données propres, les tests.
+3. **Écrire ce que l’on sait maintenant** et que l’on ignorait avant.
+4. **Prévenir les clients** qui participaient, et les remercier.
+5. **Fêter.** Oui. Une équipe qui sait que l’arrêt n’est pas une punition osera dire la vérité plus tôt la prochaine fois.
+
+Chez Pirouette, on appelle cela « la crémaillère à l’envers ». La cabine bavarde a eu droit à un discours. Mme Lisette y a lu un poème. Il était court, et un peu triste.
+
+%flux Décider d’arrêter : Oublier le passé > Compter la suite > Écouter le nouveau venu > Garder les leçons > Fêter
+
+!scene [Démontage] La fusée est coupée en morceaux. Faustin récupère les panneaux pour l’atelier. Prosper regarde. « J’ai appris quoi, pour 6 000 euros ? » Clotilde lui tend une feuille : « Que les gestionnaires ne se déplacent pas : c’est à nous d’aller chez eux. » Il l’accroche au-dessus de son bureau. Il signera onze contrats dans l’année, chez les gens.
+
+?! Une association a dépensé 14 000 euros pour une application de covoiturage. 60 personnes l’utilisent. Il faut 9 000 euros pour la terminer et 3 000 euros par an ensuite. Un groupe de messages gratuit, avec 45 personnes, rend à peu près le même service. Que conseillez-vous ? Écrivez aussi l’annonce de l’arrêt en quatre lignes.
+> **Conseil** : arrêter. Les 14 000 euros sont perdus dans tous les cas. La suite coûterait 9 000 puis 3 000 par an, pour un service que le groupe gratuit rend presque.
+> **À garder** : la liste des trajets, les règles de sécurité, les 60 adresses avec leur accord.
+> **Annonce** : « Nous arrêtons l’application de covoiturage le 30 juin. Elle fonctionnait, mais un simple groupe de messages rend le même service sans frais. Merci aux soixante personnes qui l’ont essayée : vos trajets sont déjà dans le nouveau groupe. Rendez-vous vendredi pour fêter vos 2 300 kilomètres partagés. »
+
+= Coût perdu : Dépense que l’on ne peut plus récupérer et qui ne doit pas influencer la suite.
+
+!retenir Le passé est cher, mais il ne vote pas. On compte la suite, on garde les leçons, on fête l’arrêt. Et parfois, il suffit de changer la dose.
+
+# Faire le point : choisir sa voie | 3
+
+Sur la porte du bureau de Clotilde, une feuille : « Deux projets. » En dessous, en petit : « Dix-sept autres dorment. Ne pas réveiller. » Chaque matin, quelqu’un y ajoute un dessin de lit. Il y en a seize. Le dix-septième est un hamac, signé Achille.
+
+## Le module sur une page
+
+| Chapitre | L’idée à garder |
+| Diagnostic | Quatre cases prouvées, puis croisées |
+| Cinq forces | D’où viendra la poussée dans trois ans |
+| Chaîne de valeur | Agir juste avant l’endroit qui fait mal |
+| Trésor | Utile, rare, difficile à copier, utilisé |
+| Boucle | Corriger en quatre secondes |
+| Maturité | Le point le plus bas décide |
+| Données | Un projet, quatre données, un nom en face |
+| Horizons | Radis, tomates, pommier |
+| Carte | Valeur, facilité, et les clés |
+| Choisir | Interdits, notes, bon sens |
+| Chemins | Acheter le banal, construire la différence |
+| Fournisseur | Les mêmes cinquante cas pour tous |
+| Sortie | Copie, prise unique, tests, date |
+| Souveraineté | Trois tiroirs, et l’on n’envoie pas tout |
+| Plateforme | Vide, elle ne vaut rien |
+| Personnes | Redessiner la charrette |
+| Route | Une date, un chiffre, une porte |
+| Arrêt | Le passé ne vote pas |
+
+## Ce que Pirouette a décidé
+
+%flux Le troisième trimestre : Deux projets > Un partenaire > Une boucle de quatre secondes > Quatre portes
+
+1. **Premier projet** : la bonne page et la bonne pièce, avant de partir.
+2. **Deuxième projet** : un contrat garanti pour les lieux où une panne fait mal.
+3. **Modèle loué, base construite, assemblage partagé** avec la société de Mahaut.
+4. **Une prise unique et cinquante tests**, pour changer de modèle en une semaine.
+5. **Trois engagements signés** devant toute l’équipe.
+6. **Un pommier** : louer l’outil à trois réparateurs indépendants, l’an prochain.
+
+Il manque une chose, et Gustave la réclame depuis le début du chapitre. Combien ?
+
+## Neuf questions pour vérifier
+
+? « Nos techniciens sont formés chaque année. » Dans quelle case du SWOT, et avec quelle preuve ?
++ Force, avec le nombre d’heures et le nombre de personnes
+~ Occasion, sans preuve
+~ Menace pour les concurrents
+> C’est chez nous et cela aide. Mais sans chiffre, Gustave ouvre la fenêtre.
+
+? Un nouvel outil gratuit écrit des logos. Pour un graphiste, c’est surtout…
++ Un remplaçant
+~ Un fournisseur
+~ Un client
+> Il répond au même besoin, autrement. La parade est de remonter au besoin : aider une entreprise à être reconnue.
+
+? Quel maillon faut-il améliorer en premier ?
++ Celui qui réduit le plus de coûts ou de peine, souvent juste avant le point douloureux
+~ Le plus joli
+~ Toujours le dernier
+> Une bonne préparation à 9 euros évite un trajet à 48.
+
+? Quel bouton manque souvent dans un outil de correction ?
++ « Je ne sais pas »
+~ « Imprimer »
+~ « Partager »
+> Sans lui, les gens pressés inventent, et l’outil apprend leurs inventions.
+
+? Une idée a 68 points sur 70, mais une erreur pourrait blesser quelqu’un sans contrôle humain. Que faire ?
++ L’écarter, ou la refaire avec un contrôle humain
+~ La lancer, elle a la meilleure note
+~ Baisser sa note de cinq points
+> Un critère éliminatoire ne se marchande pas.
+
+? Le fournisseur X donne 40 bonnes réponses et 8 erreurs sûres d’elles. Y donne 37 bonnes réponses et 1 erreur. Une erreur coûte 200 euros. Lequel choisir ?
++ Y : ses erreurs coûtent 200 euros, celles de X 1 600
+~ X : 40 est plus grand que 37
+~ Peu importe
+> On pèse les erreurs, on ne compte pas seulement les réussites.
+
+? Que doit-on garder chez soi pour changer de modèle sans douleur ?
++ Les données, les consignes et le jeu de tests
+~ La facture du fournisseur
+~ Une photo du serveur
+> Le modèle se remplace. Ces trois-là, non.
+
+? Dans une feuille de route, à quoi sert un chiffre écrit à l’avance ?
++ À décider sans se raconter d’histoires au moment venu
+~ À décorer la réunion
+~ À punir l’équipe
+> Après l’essai, on trouve toujours une bonne raison. Avant, on est honnête.
+
+? Un projet a déjà coûté 50 000 euros. Quelle question compte ?
++ « Que coûte et que rapporte la suite ? »
+~ « Comment récupérer les 50 000 ? »
+~ « À qui la faute ? »
+> Le passé est payé. Seul l’avenir se choisit.
+
+?! Pour votre idée, écrivez en douze lignes : une force et une menace, le chemin choisi (construire, acheter, s’associer) tranche par tranche, le verrou le plus dangereux et sa clé, et les deux premières portes avec leurs chiffres.
+> **Modèle, le salon de coiffure.** **Force** : 1 100 clients connus par leur nom. **Menace** : un salon voisin répond déjà par message.
+> **Chemins** : le service de messages s’achète, 25 euros par mois ; la liste d’attente avec les préférences de chacun se construit dans une feuille ; aucun partenaire.
+> **Verrou** : l’historique des clients reste dans l’outil loué. **Clé** : une copie le premier de chaque mois.
+> **Porte 1**, 1er avril : une place libérée sur deux est reprise, à la main. **Porte 2**, 1er juillet : moins de 5 % de rendez-vous oubliés, contre 9 % aujourd’hui. Sinon, on garde le téléphone.
+
+!scene [Quatrième étage, 17 heures] Ottilie descend pour une fois au bureau de Clotilde. Elle regarde les lits, le hamac, les deux projets. « C’est peu », dit-elle. « C’est ce que nous pouvons finir. » Ottilie hoche la tête. Derrière elle, Gustave sort trois enveloppes neuves. « Alors maintenant, dit-il avec gourmandise, comptons. »
+
+!retenir On sait quoi faire, avec qui, dans quel ordre, et quand s’arrêter. Reste la question de la porte : par où entre l’argent ?
+# Par où entre l’argent ? | 4
+
+Achille dessine l’avenir de Pirouette sur la nappe de la cantine. Il y a des flèches, des étoiles, une fusée et un petit personnage qui salue. Gustave s’approche, mange un cornichon, et pose l’index au milieu. « Et l’argent, il entre par où ? » Achille cherche. La fusée n’a pas de porte.
+
+Un **modèle économique** répond à une question en trois morceaux : quelle valeur crée-t-on, comment la livre-t-on, et comment en garde-t-on une part ?
+
+## Même objet, autre destin
+
+Au module précédent, un essai a montré que les capteurs évitent 0,8 panne par an et par ascenseur. Voici deux façons d’en vivre. L’objet est identique. L’intelligence artificielle est identique.
+
+| Question | Capteurs partout | Contrat Disponibilité |
+| Pour qui ? | Les 1 800 ascenseurs | 190 lieux où une panne fait mal |
+| Que paie le client ? | Rien de plus | 45 € de plus par mois |
+| Que gagne Pirouette ? | Des pannes évitées | Des pannes évitées et un supplément |
+| Mise de départ | 405 000 € | 83 000 € |
+| Gain net par an | 62 160 € | 62 720 € |
+
+Le gain annuel est presque le même. La mise est cinq fois plus grande dans le premier cas. L’un est une très mauvaise affaire, l’autre une bonne. Vous ferez le calcul complet dans quelques chapitres. Retenez déjà ceci : **la technique décide de ce qui est possible, le modèle économique décide de ce qui est raisonnable.**
+
+## Créer, livrer, garder
+
+%flux Trois verbes : Créer de la valeur > La livrer > En garder une part
+
+- **Créer** : le client gagne quelque chose. Une maison de soins évite deux journées sans ascenseur par an.
+- **Livrer** : cela arrive jusqu’à lui, chaque jour, sans héroïsme. Des capteurs, des techniciens, un message.
+- **Garder** : on est payé, et le prix dépasse le coût.
+
+On peut rater n’importe lequel des trois. Beaucoup de projets d’IA créent de la valeur, la livrent très bien, et n’en gardent rien : c’est le client, ou le fournisseur du modèle, qui emporte tout.
+
+? Un site aide gratuitement des millions de personnes à rédiger leurs lettres. Chaque lettre lui coûte 1 centime. Il n’a ni abonnement ni publicité. Quel verbe manque ?
++ Garder : il crée et livre de la valeur, sans aucune recette
+~ Créer : personne ne s’en sert
+~ Livrer : les lettres n’arrivent pas
+> Et plus il réussit, plus il perd. À un million de lettres par jour, le succès coûte 10 000 euros par jour.
+
+## Cinq questions pour un modèle
+
+| Question | Pour le contrat Disponibilité |
+| Qui paie ? | La maison de soins |
+| Pour quoi, exactement ? | Un ascenseur en marche 99,5 % du temps |
+| Combien, et quand ? | 210 € par mois, au début du mois |
+| Combien cela nous coûte-t-il ? | Environ 27 € de plus par mois et par appareil |
+| Pourquoi resteront-ils ? | Parce que l’ascenseur marche, et que l’historique est clair |
+
+Une bonne réponse tient sur une ligne. Si vous avez besoin d’un paragraphe pour expliquer **qui paie**, c’est probablement que personne ne paie.
+
+## Le mot qui trompe
+
+« Modèle » désigne deux choses dans ce livre. Le **modèle d’IA** est un calcul qui prédit ou qui écrit. Le **modèle économique** est une façon de gagner sa vie. Les deux se rencontrent dans les réunions et créent des malentendus délicieux. Un jour, Prosper a annoncé que « le modèle était rentable ». Achille a compris que l’outil marchait. Gustave a compris qu’il y avait de l’argent. Ils avaient tort tous les deux : Prosper parlait d’une maquette de fusée.
+
+!exemple On associe volontiers le changement de modèle économique au numérique. Il est plus ancien. Au dix-neuvième siècle, le fabricant de machines à coudre Singer a fait connaître la vente à crédit : on payait un peu chaque mois. La machine était la même. Les familles qui pouvaient l’acheter, beaucoup plus nombreuses.
+
+!scene [La nappe] Achille ajoute une porte à la fusée. Puis une sonnette. Puis un petit panneau : « Entrée : 45 euros par mois ». Gustave reprend un cornichon. « Voilà, dit-il. Maintenant, c’est un projet. »
+
+?! Trois entreprises ont le même outil d’IA, qui prévoit la quantité de repas à préparer. La première le garde pour sa cantine. La deuxième le vend aux autres cantines. La troisième l’offre aux cantines et vend des légumes. Pour chacune, dites qui paie, pour quoi, et le principal risque.
+> **La première** : personne ne paie l’outil, elle jette moins de nourriture. Risque : l’économie est limitée à sa propre taille.
+> **La deuxième** : les cantines paient un abonnement. Risque : il faut des vendeurs, une assistance et des mises à jour, un métier qu’elle ne connaît pas.
+> **La troisième** : les cantines paient les légumes. L’outil attire et retient. Risque : si les légumes sont chers ou moyens, l’outil gratuit devient une dépense.
+> Même calcul, trois métiers.
+
+= Modèle économique : Façon dont une organisation crée de la valeur, la livre et en garde une part.
+
+!retenir Créer, livrer, garder. La technique rend possible, le modèle économique rend raisonnable. Et l’on cherche toujours la porte de l’argent.
+
+# La nappe à neuf cases | 4
+
+La cantine a changé la nappe. Clotilde la remplace par une grande feuille divisée en neuf cases. « C’est un jeu de l’oie ? » demande Mme Lisette. « Presque. Si l’on tombe sur la case “coûts” sans être passé par la case “clients”, on retourne au départ. »
+
+Le **canevas du modèle économique** vient d’Alexander Osterwalder et d’Yves Pigneur, qui l’ont popularisé en 2010. Il tient sur une page, et c’est sa plus grande qualité.
+
+## Les neuf cases
+
+| Case | La question | Contrat Disponibilité |
+| Clients | Pour qui ? | Maisons de soins d’abord, puis hôpitaux et hôtels |
+| Promesse | Quel résultat ? | Un ascenseur en marche, ou un remboursement |
+| Canaux | Par où les touche-t-on ? | Visites de Clotilde, recommandations entre directrices |
+| Relation | Comment les garde-t-on ? | Un interlocuteur, un message par mois |
+| Revenus | Comment paient-ils ? | 210 € par mois, dont 45 de supplément |
+| Ressources | De quoi a-t-on besoin ? | Capteurs, fiches, techniciens |
+| Activités | Que fait-on chaque jour ? | Surveiller, prévenir, réparer |
+| Partenaires | Qui nous aide ? | Un fabricant autrichien, la société de Mahaut |
+| Coûts | Que paie-t-on ? | 45 000 € au départ, 200 € par appareil, une équipe |
+
+À droite de la feuille, le client. À gauche, le travail. En bas, l’argent. On commence **toujours par la droite**. Ceux qui commencent par la gauche ont une solution et cherchent un malheureux à qui l’appliquer.
+
+## Des cases qui se tiennent la main
+
+Une case seule ne dit rien. On vérifie les **liens**.
+
+| Lien | Question | Exemple qui grince |
+| Clients et promesse | Est-ce leur vrai souci ? | Une garantie pour un immeuble de deux étages |
+| Promesse et activités | Savons-nous la tenir ? | Réparer en trois heures avec un seul technicien |
+| Revenus et coûts | Ont-ils la même forme ? | Un prix unique et un entretien éternel |
+| Canaux et clients | Sont-ils là ? | Une publicité en ligne pour des gens sans écran |
+
+Le troisième lien est le piège des projets d’IA. Le client paie une fois, et le service coûte **à chaque usage**. Tant que le client est content, on perd de l’argent. On connaît des entreprises ruinées par leur meilleur client.
+
+%flux Remplir la nappe : Clients > Promesse > Canaux et relation > Revenus > Activités et ressources > Partenaires > Coûts > Vérifier les liens
+
+? Une application est vendue 20 euros, une seule fois. Elle appelle un modèle d’IA qui coûte 1 euro par mois et par client. Que se passe-t-il après deux ans ?
++ Chaque client fidèle fait perdre de l’argent
+~ Rien, le prix a été payé
+~ Le modèle devient gratuit
+> 24 euros de coûts pour 20 de recettes. Un coût qui dure demande un revenu qui dure.
+
+## Trois couleurs
+
+Sur la nappe, Clotilde écrit en trois couleurs.
+
+- **En noir** : ce que l’on sait, avec une preuve.
+- **En bleu** : ce que l’on croit.
+- **En rouge** : ce que l’on n’a jamais vérifié et qui ferait tout tomber.
+
+La première version comptait quatre mots noirs et vingt-trois bleus. Trois mois plus tard, dix-neuf noirs. Une nappe qui reste bleue est un rêve bien organisé.
+
+Le rouge, chez Pirouette : « une maison de soins accepte de payer 45 euros de plus ». Les appels de l’étude ont donné envie. Ils n’ont pas donné de **signature**. On testera le prix dans quelques pages.
+
+## Ce que l’IA déplace
+
+Quand l’IA entre dans une nappe, trois cases bougent presque toujours.
+
+1. **La promesse** : ce que l’on sait prévoir, on peut le garantir.
+2. **Les coûts** : une nouvelle ligne, qui grandit avec l’usage.
+3. **Les partenaires** : un fournisseur de modèle, dont on dépend.
+
+Si aucune case ne bouge, l’IA est un outil de bureau. C’est très bien aussi. Ce n’est simplement pas une révolution, et l’on peut éviter le communiqué.
+
+!attention Le canevas décrit **une** offre pour **un** type de client. Pirouette en a trois : l’entretien simple, le contrat garanti, et un jour l’outil loué. Trois nappes. Tout mettre sur la même donne un dessin où plus personne ne trouve la porte.
+
+!scene [Cantine] Mme Lisette suit les flèches du doigt. « Et moi, je suis où ? » Clotilde montre la case « Promesse ». « Vous êtes la personne qui descend. » Elle réfléchit. « Et je ne paie pas ? » « Non. » « Alors ce jeu est très bien fait. »
+
+?! Remplissez les neuf cases pour un cours de cuisine en ligne avec un assistant qui répond aux questions pendant que l’on cuisine. Marquez en rouge l’hypothèse la plus dangereuse.
+> **Clients** : jeunes parents pressés. **Promesse** : un vrai repas en trente minutes, même si l’on rate. **Canaux** : les crèches, les réseaux de parents. **Relation** : un message le jeudi avec trois idées. **Revenus** : 9 euros par mois.
+> **Ressources** : 60 recettes filmées, un assistant relié à ces recettes. **Activités** : créer, répondre, corriger. **Partenaires** : une cheffe, un fournisseur de modèle. **Coûts** : le tournage, et environ 60 centimes de questions par abonné et par mois.
+> **En rouge** : « Les parents gardent l’abonnement après le deuxième mois. » C’est là que tout se joue, bien plus que dans l’assistant.
+
+= Canevas du modèle économique : Feuille de neuf cases qui décrit une offre, ses clients, son travail et son argent.
+
+!retenir La droite d’abord, puis la gauche, l’argent en bas. Une couleur pour ce que l’on sait, une autre pour ce que l’on croit. Et un coût qui dure demande un revenu qui dure.
+
+# Neuf façons de faire payer | 4
+
+« Un ascenseur, à l’intérieur, c’est gratuit, remarque Mme Lisette. Il faudrait un tourniquet. » Tout le monde rit, sauf Gustave, qui note. Le soir, il a calculé : à dix centimes le trajet, Nestor rapporterait 1 900 euros par an. Et une émeute.
+
+La façon de faire payer change le comportement du client. Avant de fixer un prix, on choisit donc **ce que l’on compte**.
+
+## Le menu
+
+| Façon | Le client paie | Convient quand |
+| À l’unité | Une fois, pour posséder | L’objet vit sans vous |
+| Abonnement | Chaque mois | Le service est régulier |
+| À l’usage | Ce qu’il consomme | Vos coûts suivent l’usage |
+| Au résultat | Seulement si cela marche | Le résultat se mesure |
+| Gratuit, puis payant | D’abord rien | Un client gratuit coûte presque rien |
+| Commission | Une part de l’échange | Vous faites se rencontrer |
+| Licence | Le droit d’utiliser une invention | Vous avez un savoir protégé |
+| Accès aux données | Le droit d’interroger | Vos données sont rares |
+| Publicité | Rien, un autre paie | Il y a énormément de visiteurs |
+
+Presque personne n’en choisit une seule. Une enquête de juillet 2026 auprès de 305 dirigeants de sociétés qui fabriquent des produits d’IA donne ce classement.
+
+%barres Comment les produits d’IA se font payer en 2026 : Abonnement 57 % > À l’usage 42 % > Au résultat 23 %
+
+Le total dépasse 100, car les entreprises combinent en moyenne 1,7 façon. L’abonnement rassure le client, l’usage protège le vendeur. Ensemble, ils font un bon mariage.
+
+## Ce que chaque façon encourage
+
+| Façon | Le client est tenté de | Le vendeur est tenté de |
+| Abonnement | Oublier qu’il paie | Oublier qu’il doit servir |
+| À l’usage | Utiliser moins | Faire utiliser plus |
+| Au résultat | Discuter le résultat | Choisir les cas faciles |
+| Gratuit | Rester gratuit | Rendre le gratuit un peu triste |
+
+Regardez la deuxième ligne. Un prix à l’usage peut décourager l’emploi d’un outil utile. Faustin, à qui l’on avait dit que chaque question coûtait « quelque chose », a cessé d’en poser pendant deux semaines. Il voulait faire des économies. Il a économisé 21 centimes et provoqué quatre retours au dépôt.
+
+## Le bon compteur
+
+Le **compteur** est l’unité que l’on facture. Un bon compteur a trois qualités : il **grandit quand le client gagne**, il est **facile à comprendre**, et il est **difficile à contester**.
+
+| Compteur possible pour Pirouette | Grandit avec le gain ? | Clair ? | Verdict |
+| Par alerte envoyée | Non, le client n’en veut pas | Oui | Mauvais |
+| Par visite | Non, il en veut moins | Oui | Mauvais |
+| Par ascenseur suivi | Oui | Oui | Bon |
+| Par heure de marche | Oui | Un peu | Bon, mais compliqué |
+
+Le compteur « par visite » récompense les pannes. Un réparateur payé à la visite n’a aucun intérêt à réparer pour de bon. C’est tout le problème des contrats anciens, et tout l’intérêt du contrat Disponibilité.
+
+? Un logiciel est vendu par utilisateur. Grâce à lui, le client passe de vingt à huit utilisateurs. Que se passe-t-il ?
++ Meilleur est l’outil, moins l’éditeur gagne : le compteur est mauvais
+~ L’éditeur gagne davantage
+~ Le client doit réembaucher
+> C’est l’une des raisons pour lesquelles les produits d’IA quittent le prix « par personne » pour le prix à l’usage ou au résultat.
+
+## Choisir pour Pirouette
+
+- **Entretien** : abonnement, 165 euros par ascenseur et par mois.
+- **Contrat garanti** : abonnement plus élevé, avec remboursement. C’est un prix au résultat déguisé en abonnement.
+- **Modernisation** : à l’unité, sur devis.
+- **Outil loué aux autres** : un forfait mensuel avec un nombre de diagnostics compris, puis un petit prix par diagnostic.
+
+%flux Choisir sa façon de faire payer : Qu’est-ce que le client gagne ? > Quel compteur suit ce gain ? > Nos coûts suivent-ils ce compteur ? > Le client peut-il prévoir sa facture ?
+
+La dernière question fait souvent échouer l’usage pur. Un responsable d’achat déteste les surprises. On ajoute alors un **plafond**, et tout le monde dort.
+
+!scene [Hall des Glycines] Achille a fabriqué un faux tourniquet en carton. Mme Lisette le franchit avec dignité et tend une pièce. « Gardez la monnaie, jeune homme. » Il garde la pièce. C’est, à ce jour, la première recette de l’innovation.
+
+?! Proposez deux façons de faire payer pour chacun de ces services et choisissez la meilleure avec une raison : un outil qui relit des contrats pour des avocats ; une application qui aide à arrêter de fumer ; un robot qui tond des terrains de football.
+> **Relecture** : par contrat relu, ou par mois avec cinquante contrats compris. Le forfait gagne : l’avocat peut prévoir et refacturer.
+> **Arrêter de fumer** : par mois, ou au résultat. Un abonnement a un défaut étrange : l’éditeur perd son client quand il réussit. Un prix unique pour un programme de trois mois est plus honnête.
+> **Tonte** : par mètre carré tondu, ou par terrain et par mois avec une hauteur d’herbe garantie. Le second : le club ne veut pas des mètres carrés, il veut jouer samedi.
+
+= Compteur de facturation : Unité que l’on compte pour établir la facture.
+= Gratuit puis payant : Offre de base gratuite, avec des fonctions avancées payantes. En anglais, « freemium ».
+
+!retenir On choisit d’abord ce que l’on compte. Un bon compteur grandit quand le client gagne, se comprend d’un coup, et ne se discute pas.
+
+# Payé seulement si ça marche | 4
+
+« Votre ascenseur marche, ou nous vous remboursons. » La phrase est imprimée sur le dépliant. Gustave la relit pour la onzième fois. « Et “marche”, dit-il, ça veut dire quoi ? » Clotilde ouvre la bouche. Elle la referme. Ils passeront trois jours sur ce mot de six lettres.
+
+Vendre un **résultat** est la façon la plus séduisante de faire payer. C’est aussi celle qui demande le meilleur stylo.
+
+## Qui porte le risque ?
+
+%pyramide Du plus risqué au moins risqué pour le client : Il achète l’objet et espère > Il paie des visites > Il paie un abonnement > Il paie un résultat
+
+En montant vers le résultat, le risque **passe du client au vendeur**. Le vendeur demande donc un prix plus élevé, comme un assureur. S’il sait réduire le risque, il gagne sur les deux tableaux. C’est ici que la prévision devient de l’or : elle ne sert pas à faire joli, elle sert à **oser promettre**.
+
+| Exemple | Résultat payé | Prix public observé |
+| Un assistant de service client, Intercom | Une demande résolue | 0,99 dollar |
+| Le même métier, chez HubSpot | Une conversation résolue | 0,50 dollar depuis avril 2026, contre 1 dollar par conversation auparavant |
+| Moteurs d’avion Rolls-Royce | Une heure de vol | Un coût fixe par heure, depuis 1962 |
+
+## Définir le mot
+
+Voici ce que Clotilde et Gustave ont écrit, après trois jours et une boîte de réglisse.
+
+| Point | La règle |
+| « En marche » | La cabine répond à un appel et s’arrête au bon étage |
+| Mesuré par | Le capteur, chaque minute ; le client voit la même courbe |
+| Objectif | 99,5 % des heures de l’année, soit au plus 43,8 heures d’arrêt |
+| Ne compte pas | L’entretien prévu, une coupure de courant, un acte volontaire |
+| Compensation | Un mois de supplément rendu par tranche de 10 heures entamée au-delà |
+| Plafond | Six mois de supplément par an |
+| Désaccord | Un contrôleur extérieur tranche |
+
+Chaque ligne correspond à une dispute évitée. « Ne compte pas » en évite dix. Sans plafond, une seule année noire peut emporter la maison.
+
+Exemple. La maison Sainte-Cécile subit 77 heures d’arrêt. Elle dépasse de 77 − 43,8 = 33,2 heures, soit quatre tranches entamées. On rend 4 × 45 = **180 euros**, sans que la cliente ait à le demander. Le remboursement **automatique** est la partie la plus importante. Une garantie qu’il faut réclamer est une garantie qui espère qu’on l’oublie.
+
+? Un assistant est payé « par demande résolue ». La demande compte comme résolue si le client ne réécrit pas dans les 24 heures. Quel est le piège ?
++ Un client découragé se tait aussi
+~ Un client content réécrit toujours
+~ 24 heures, c’est trop long
+> Le silence n’est pas un merci. On vérifie chaque mois vingt dossiers au hasard, et l’on demande à quelques clients.
+
+## Combien provisionner ?
+
+Gustave estime le coût moyen des remboursements.
+
+\`\`\`feuille
+titre Combien rembourserons-nous ?
+| Année | Part des ascenseurs | Mois rendus | Coût moyen |
+| Bonne, sous 43,8 h | 60 % | 0 | =B2*C2*45 {€} |
+| Un peu au-dessus | 20 % | 2 | =B3*C3*45 {€} |
+| Mauvaise | 15 % | 4 | =B4*C4*45 {€} |
+| Très mauvaise | 5 % | 6 | =B5*C5*45 {€} |
+| Total | =SOMME(B2:B5) {%} | en moyenne | =SOMME(D2:D5) {€} |
+\`\`\`
+
+Un peu moins de 60 euros par ascenseur et par an. Il retient 60. Le supplément annuel est de 540. La garantie coûte donc environ un neuvième de ce qu’elle rapporte.
+
+## Quand il ne faut pas le faire
+
+1. **On ne maîtrise pas le résultat.** Un vendeur de tableaux noirs ne promet pas les notes des élèves.
+2. **Il se mesure mal.** « Des équipes plus motivées » finira devant un juge.
+3. **Il arrive trop tard.** Payé dans trois ans, on mange quoi en attendant ?
+4. **Le client peut le faire échouer.** S’il coupe l’électricité tous les soirs, la garantie n’a plus de sens.
+
+%flux Vendre un résultat : Le définir > Le mesurer à deux > Exclure ce qui ne dépend pas de nous > Plafonner > Rembourser sans attendre
+
+!attention Un prix au résultat pousse à choisir les clients faciles. Si vous ne prenez que les ascenseurs neufs, vos chiffres seront magnifiques et les maisons de soins resteront seules avec leurs vieux appareils. Prévoyez un prix pour les cas difficiles, plutôt qu’un refus discret.
+
+!scene [Premier remboursement] La directrice de Sainte-Cécile appelle. « J’ai reçu 180 euros. Je n’avais rien demandé. » « C’est le contrat », dit Clotilde. Un silence. « Vous savez ce que je vais faire ? Je vais en parler à toutes mes collègues. » Gustave, qui écoutait, range l’enveloppe des remboursements dans la case « publicité ».
+
+?! Une société de nettoyage veut vendre « des bureaux propres » au lieu d’heures de ménage. Écrivez les règles : définition, mesure, exclusions, compensation, plafond.
+> **Définition** : huit points visibles (sols, bureaux libres, poubelles, sanitaires, vitres intérieures, poignées, cuisine, odeur). Un étage est « propre » avec sept points sur huit.
+> **Mesure** : dix étages tirés au sort chaque mois, regardés à deux, à 8 heures. **Exclusions** : travaux, fêtes, bureaux couverts de papiers.
+> **Compensation** : 5 % de la facture par étage manqué. **Plafond** : 25 %.
+> Remarquez l’effet : la société a désormais intérêt à conseiller des poubelles mieux placées. Avec un prix à l’heure, elle avait intérêt à ne rien dire.
+
+= Paiement au résultat : Prix dû seulement quand l’effet promis est constaté.
+= Provision pour remboursement : Somme mise de côté pour les garanties que l’on devra probablement honorer.
+
+!retenir Le risque change de mains, le prix aussi. On définit chaque mot, on mesure à deux, on plafonne, et l’on rembourse avant qu’on le demande.
+
+# Vendre ce que l’on sait | 4
+
+Un cabinet d’architectes écrit à Pirouette : « Combien de trajets par jour fait un ascenseur dans un immeuble de vingt-quatre logements ? » Faustin répond de mémoire : « Beaucoup le matin, encore plus le samedi, et Mme Lisette. » L’architecte aimerait des chiffres. Il propose de payer. Prosper se redresse sur sa chaise comme un tournesol.
+
+Des données peuvent devenir un **produit**. C’est tentant, parfois utile, et plein de portes qu’il ne faut pas ouvrir.
+
+## Quatre étages de valeur
+
+| On vend | Exemple | Prix possible |
+| Des données brutes | Un fichier de trajets | Faible, et risqué |
+| Une information | « 160 trajets par jour ouvré, 210 le samedi » | Moyen |
+| Un conseil | « Pour 24 logements, prévoyez 630 kg et une porte large » | Élevé |
+| Une décision suivie | « Nous vérifions avec vous après un an » | Le plus élevé |
+
+%pyramide Plus on monte, plus cela vaut : Décision suivie > Conseil > Information > Données brutes
+
+Les données brutes sont le produit le plus facile à livrer et le plus mauvais à vendre. Une fois copiées, elles vivent leur vie. Un conseil, lui, a besoin de vous.
+
+## Le carnet de santé
+
+Souvenez-vous de la lettre recommandée. Pirouette a donné à un client l’historique de son ascenseur. Il était ravi. Clotilde en a fait une offre.
+
+| Version | Contenu | Prix |
+| Accès | Toutes les données de l’appareil, à télécharger | Gratuit, c’est un droit pour les appareils connectés |
+| Carnet simple | Un résumé clair, une fois par an | Compris dans Sérénité |
+| Carnet conseil | Trois travaux à prévoir, avec dates et coûts | 180 € par immeuble |
+
+La première ligne n’est pas une concession commerciale. Pour un appareil connecté, la loi européenne donne à celui qui l’utilise un droit d’accès à ses données. On ne vend pas un droit. On vend ce que l’on **comprend** à sa place.
+
+Mme Wagener a acheté 31 carnets conseils avant la saison des assemblées. Elle y a trouvé de quoi répondre à la question qui l’épuise chaque année : « Pourquoi si cher ? »
+
+? Pirouette veut vendre à une société de publicité les horaires de passage des habitants. Que répondre ?
++ Non : ces données racontent la vie de personnes, qui n’ont rien demandé
+~ Oui, si le prix est bon
+~ Oui, si l’on enlève les noms
+> Sans les noms, « la personne du cinquième qui descend à 7 h 12 » reste reconnaissable. Et le jour où cela se sait, on perd bien plus que la recette.
+
+## La règle des trois feux
+
+Avant de vendre quoi que ce soit, trois feux doivent être au vert.
+
+1. **Le droit.** Est-ce que cela parle d’une personne, même sans la nommer ? Le client est-il d’accord ? Le contrat le permet-il ?
+2. **L’intérêt.** L’acheteur pourrait-il s’en servir contre nos clients ? Un assureur qui augmente les primes, par exemple.
+3. **La voix haute.** Serions-nous à l’aise si Mme Lisette lisait l’annonce ?
+
+L’étude pour les architectes passe les trois feux, à une condition : des **moyennes** sur au moins trente immeubles, sans adresse. On ne reconnaît plus personne. Le chiffre reste utile.
+
+## Combien demander ?
+
+\`\`\`feuille
+titre Une étude pour les architectes
+| Ligne | Montant |
+| Préparer les moyennes, 5 jours | 2 250 € |
+| Rédiger et illustrer | 900 € |
+| Prix d’une étude | 480 € |
+| Études vendues la première année | 9 |
+| Recettes | =B4*B5 {€} |
+| Résultat | =B6-B2-B3 {€} |
+\`\`\`
+
+1 170 euros la première année. La deuxième, presque sans frais, tout serait bénéfice. Ce n’est pas une fortune. Mais neuf architectes connaissent maintenant Pirouette **avant** que l’immeuble n’existe. Gustave appelle cela « semer dans le béton ».
+
+%flux De la donnée au produit : Une question entendue > Trois feux verts > Une moyenne qui protège > Un conseil signé > Un premier acheteur
+
+!attention « Anonyme » est un mot sérieux. Retirer les noms ne suffit pas, si l’on peut retrouver la personne en croisant avec autre chose. Dans le doute, on agrège davantage, ou l’on renonce.
+
+!scene [Bureau de Prosper] Il regarde la liste des acheteurs. « Neuf ! Et si l’on vendait aussi l’heure à laquelle Faustin arrive ? » Faustin passe la tête. « Elle est publique. Tout l’immeuble m’attend à la porte. »
+
+?! Une chaîne de six boulangeries connaît ses ventes heure par heure depuis dix ans. Proposez un produit pour chacun des quatre étages de valeur, passez les trois feux, et choisissez.
+> **Brut** : le fichier des ventes. **Information** : « La baguette se vend 40 % de plus la veille d’un jour férié. » **Conseil** : « Pour une ouverture dans ce quartier, commencez avec 180 pièces. » **Décision suivie** : aider un nouveau boulanger pendant six mois.
+> **Feux** : le droit est au vert si l’on n’utilise pas les cartes de fidélité. L’intérêt est à l’orange : un concurrent voisin pourrait s’en servir. La voix haute est au vert.
+> **Choix** : le conseil aux nouveaux boulangers, dans d’autres villes. On vend son expérience, on garde son fichier.
+
+= Produit de données : Information ou conseil tiré de données, préparé pour quelqu’un qui en a besoin.
+= Agrégation : Regroupement de nombreuses données en une moyenne ou un total, qui ne montre plus les cas particuliers.
+
+!retenir Plus on s’éloigne du fichier brut, plus on vend cher et mieux on protège. Droit, intérêt, voix haute : trois feux verts, ou l’on reste garé.
+
+# Le compteur caché derrière la prise | 4
+
+Mahaut explique comment l’outil de Pirouette pourrait servir à d’autres logiciels : « On ouvre une API. » Prosper note : « Acheter une hache pays. » On lui explique. Une API est une **prise** : un autre programme s’y branche, pose une question, reçoit une réponse. Prosper raye. Il écrit : « Prise. Combien le courant ? »
+
+Vendre par une API, c’est vendre du courant. Il y a une centrale, un compteur et des clients qui laissent la lumière allumée.
+
+## Ce que l’on vend à travers une prise
+
+| Service | On envoie | On reçoit |
+| Une carte | Une adresse | Un itinéraire |
+| Un paiement | Un montant | « Accepté » |
+| Un modèle de langue | Un texte | Un texte |
+| Le diagnostic de Pirouette | « Clac au troisième, modèle X » | Trois pièces probables |
+
+Le client ne voit pas Pirouette. Il voit son propre logiciel, devenu plus malin. C’est la beauté d’une prise, et son danger : on oublie facilement qui fournit le courant.
+
+## Trois prix pour une prise
+
+- **À l’appel** : 5 centimes par diagnostic. Simple, mais la facture danse.
+- **Au forfait** : 390 euros par mois, 300 diagnostics compris, puis 80 centimes l’unité.
+- **Par palier** : gratuit jusqu’à 30, puis trois tailles.
+
+Comparons les deux premiers pour un réparateur indépendant qui suit 200 ascenseurs. Il connaît 200 × 4,2 ÷ 12 = **70 pannes par mois**.
+
+\`\`\`feuille
+titre Combien paierait le réparateur de Wiltz ?
+| Façon | Diagnostics par mois | Prix unitaire | Total par mois |
+| À l’appel, prix technique | 70 | 0,05 € | =B2*C2 {€2} |
+| Ce que cela lui rapporte | 70 | 10,40 € | =B3*C3 {€2} |
+| Au forfait | 70 | 390 € | =C4 {€2} |
+\`\`\`
+
+À 5 centimes, on lui facture **3,50 euros** par mois. Or le service évite 8 deuxièmes visites sur 100 pannes, à 130 euros l’une. Par panne, cela fait 0,08 × 130 = 10,40 euros. Par mois, **728 euros**.
+
+Voilà l’erreur la plus fréquente des vendeurs d’API : partir de ce que coûte un appel, au lieu de ce qu’il **rapporte**. À 390 euros, le réparateur garde plus de 300 euros de gain, et Pirouette peut payer l’assistance. À 3,50 euros, elle ne peut même pas payer le timbre de la facture.
+
+? Un appel coûte 1 centime au vendeur et fait gagner 10 euros au client. Quel prix par appel semble raisonnable ?
++ Quelque part entre les deux, et nettement plus près de quelques euros que de 1 centime
+~ 1,1 centime, soit 10 % de marge
+~ 12 euros
+> En dessous de 1 centime, le vendeur perd. Au-dessus de 10 euros, le client part. Entre les deux, on partage.
+
+## Les robinets de sécurité
+
+Une prise ouverte jour et nuit doit se protéger.
+
+1. **Un quota** : tant d’appels par minute. Un programme mal réglé peut en lancer dix mille par erreur.
+2. **Un plafond de dépense**, avec une alerte à 80 %.
+3. **Une clé par client**, que l’on peut couper.
+4. **Une page d’état** publique : « tout va bien », ou « nous réparons ».
+5. **Une promesse de stabilité** : on prévient six mois avant de changer la forme de la réponse.
+
+Le premier essai de Pirouette a duré onze minutes. Le logiciel du partenaire de Remich posait la même question en boucle. 14 000 appels plus tard, le quota a coupé. Facture évitée : environ 220 euros. Gustave a offert une pâtisserie au quota.
+
+%flux Une prise bien faite : Une question claire > Une réponse stable > Un quota > Un prix lié au gain > Une page d’état
+
+## Vivre sur la prise d’un autre
+
+L’inverse est encore plus courant : **votre** service est construit sur l’API d’un grand fournisseur. S’il augmente ses prix, votre marge fond. S’il lance le même service que vous, vos clients peuvent partir chez lui.
+
+La question qui sauve : « Qu’est-ce que nous ajoutons, que la prise seule ne donne pas ? » Pour Pirouette : trente ans de fiches, douze causes claires et un technicien qui vient. Pour une société qui a seulement repeint l’écran d’un modèle connu, la réponse fait parfois un long silence.
+
+!scene [Mardi, 6 h 40] Le réparateur de Wiltz branche son logiciel. Il écrit : « clac au troisième ». Réponse : « Roue de porte, 78 %. » Il appelle Clotilde. « Elle parle comme Faustin, votre prise. » « C’est normal, dit-elle. C’est un peu lui. »
+
+?! Un vétérinaire a créé un outil qui reconnaît une boiterie chez un cheval à partir d’une vidéo. Un appel lui coûte 30 centimes. Un centre équestre fait 25 analyses par mois, et chacune évite en moyenne une visite sur cinq, à 90 euros. Proposez un prix, un quota et une phrase de prudence.
+> **Gain du client** : 0,2 × 90 = 18 euros par analyse, soit 450 euros par mois. **Coût** : 25 × 0,30 = 7,50 euros.
+> **Prix** : un forfait de 150 euros par mois, 40 analyses comprises, puis 4 euros. Le centre garde les deux tiers du gain.
+> **Quota** : 100 analyses par jour et par client. **Prudence** : « Cet outil aide à décider s’il faut appeler un vétérinaire. Il ne remplace pas un examen. En cas de douleur visible, appelez. »
+
+= Tarif à l’appel : Prix payé pour chaque question envoyée à un service par une API.
+= Quota : Nombre maximal d’appels permis pendant une durée.
+
+!retenir Une prise se vend au prix du gain, pas au prix du courant. Un quota, un plafond, une page d’état. Et si l’on vit sur la prise d’un autre, on sait ce que l’on ajoute.
+
+# Combien coûte une réponse ? | 4
+
+Achille est fier : l’assistant répond. Gustave est inquiet : « Et chaque question, c’est combien ? » Achille regarde Mahaut. Mahaut regarde son ordinateur. « Cela dépend. » Gustave s’assoit et retire son capuchon de stylo. « J’ai tout mon temps. Et vous allez voir, cela ne dépend jamais longtemps. »
+
+Un modèle de langue se paie au **jeton**, ce petit morceau de mot que vous connaissez depuis le premier cours. On paie ce que l’on **envoie** et ce que l’on **reçoit**.
+
+## Le calcul de base
+
+Coût = jetons envoyés × prix d’entrée + jetons reçus × prix de sortie, le tout divisé par un million.
+
+Les prix de ce chapitre sont des **exemples** : 2 euros le million en entrée, 8 euros en sortie. Les vrais changent plusieurs fois par an et varient d’un modèle à l’autre, de quelques centimes à plusieurs dizaines d’euros. Lisez toujours la page officielle du fournisseur le jour du calcul.
+
+\`\`\`feuille
+titre Le prix d’une question de technicien
+| Élément | Jetons | Prix du million | Coût |
+| Consignes | 1 500 | 2 € | =B2*C2/1000000 {€4} |
+| Trois pages de notice | 4 200 | 2 € | =B3*C3/1000000 {€4} |
+| La question et l’historique | 300 | 2 € | =B4*C4/1000000 {€4} |
+| La réponse | 500 | 8 € | =B5*C5/1000000 {€4} |
+| Total | =SOMME(B2:B5) {n} | par question | =SOMME(D2:D5) {€4} |
+\`\`\`
+
+**0,016 euro.** Moins de deux centimes. Avec trois questions par panne et 7 560 pannes, cela fait 22 680 questions et environ **363 euros par an**. Gustave remet le capuchon.
+
+Regardez les lignes. La question du technicien représente 300 jetons sur 6 500. On paie surtout ce que l’on **ajoute autour** : les consignes et les pages. C’est donc là que l’on économise.
+
+## L’agent, ce grand bavard
+
+Un **agent** ne répond pas une fois. Il cherche, lit, réfléchit, vérifie, recommence. À chaque tour, il **renvoie tout ce qu’il a déjà lu**. Pour la même panne : 60 000 jetons envoyés, 4 000 reçus.
+
+| Façon | Coût d’une question | Coût d’une année |
+| Réponse simple | 0,016 € | 363 € |
+| Agent qui cherche seul | 0,152 € | 3 447 € |
+
+Presque dix fois plus. Ici, c’est supportable, si l’agent trouve mieux. Avec deux millions de questions par an, la différence dépasserait 270 000 euros, et la conversation changerait de ton.
+
+? Pourquoi un agent coûte-t-il plus cher qu’une réponse simple ?
++ Il fait plusieurs tours et relit à chaque fois ce qui précède
+~ Il parle plus poliment
+~ Il travaille la nuit
+> Dix tours avec un texte qui grandit coûtent bien plus que dix fois le premier.
+
+## Cinq façons de payer moins
+
+1. **Envoyer moins.** Une bonne page plutôt que trois moyennes. C’est le travail de la recherche, pas du modèle.
+2. **Prendre un petit modèle quand il suffit.** Si 70 questions sur 100 vont vers un modèle dix fois moins cher, le coût moyen passe de 0,016 à 0,006 euro. On vérifie avec les cinquante tests.
+3. **Ne pas relire ce qui ne change pas.** Beaucoup de fournisseurs font payer moins cher un début de texte déjà vu, comme les consignes et la notice.
+4. **Garder les réponses fréquentes.** « Où se trouve l’interrupteur d’arrêt du modèle X ? » a été demandé 212 fois. La réponse n’a pas bougé.
+5. **Mettre un plafond.** Un budget par jour, une alerte à 80 %, un arrêt propre à 100 %.
+
+%flux Avant de payer plus : Envoyer moins > Petit modèle > Garder le début > Garder les réponses > Plafonner
+
+## Pourquoi les factures montent quand les prix baissent
+
+L’institut Epoch AI a mesuré qu’à **niveau de qualité égal**, le prix d’une réponse a été divisé par environ 13 chaque année depuis 2023. On s’attendrait à des factures minuscules. Or, dans l’enquête de McKinsey de 2026, une entreprise sur cinq dit freiner son usage de l’IA à cause de son coût. Pourquoi ?
+
+- On ne garde pas le même niveau : on prend le modèle le plus récent, plus cher à faire tourner.
+- On pose davantage de questions, partout.
+- On laisse le modèle réfléchir plus longtemps.
+
+Quand les ampoules sont devenues bon marché, on n’a pas éteint : on a éclairé les jardins. C’est humain. On surveille donc **la facture**, et pas seulement le prix du jeton.
+
+%courbes Prix divisé par quatre chaque année, usage multiplié par six :: indice, première année = 100
+| Année | Prix d’une question | Usage | Facture |
+| 1 | 100 | 100 | 100 |
+| 2 | 25 | 600 | 150 |
+| 3 | 6 | 3600 | 216 |
+
+!attention Un modèle « gratuit » que l’on héberge chez soi ne l’est pas. Il faut une machine puissante, de l’électricité, et quelqu’un qui se lève quand elle s’arrête. En dessous d’un gros volume, louer coûte souvent moins cher.
+
+!scene [Fin de journée] « Une question coûte moins de deux centimes », répète Gustave. Il fait un autre calcul, sur l’enveloppe. Une minute de Faustin coûte 94 centimes. « Donc, si l’outil lui fait gagner deux secondes, il est payé. » Il regarde l’enveloppe longtemps, comme un beau coucher de soleil.
+
+?! Un assistant résume des réunions. Il reçoit 14 000 jetons et en rend 900. Avec les prix d’exemple (2 et 8 euros), calculez le coût d’un résumé, puis celui de 40 personnes qui en demandent 5 par semaine pendant 46 semaines. Proposez une économie.
+> **Un résumé** : 14 000 × 2 ÷ 1 000 000 = 0,028, plus 900 × 8 ÷ 1 000 000 = 0,0072. Total : **0,0352 euro**.
+> **Une année** : 40 × 5 × 46 = 9 200 résumés, soit environ **324 euros**.
+> **Économie** : un seul résumé par réunion, partagé, au lieu d’un par participant. Si cinq personnes assistent à chaque réunion, on divise par cinq. Et l’on évite cinq versions différentes de la même décision.
+
+= Prix d’entrée : Prix des jetons envoyés au modèle.
+= Prix de sortie : Prix des jetons écrits par le modèle, presque toujours plus élevé.
+= Mise en cache : Conservation d’un texte ou d’une réponse déjà vus, pour ne pas les recalculer au prix fort.
+
+!retenir On paie ce que l’on envoie et ce que l’on reçoit, surtout ce que l’on ajoute autour. Envoyer moins, choisir petit, plafonner. Et regarder la facture, pas l’étiquette.
+
+# La marge qui fond | 4
+
+Prosper propose l’assistant à dix réparateurs : 30 euros par mois, « illimité ». Dix signatures en une semaine. Le 28 du mois, Gustave reçoit la facture du modèle. L’un des dix, un passionné de Clervaux, a fait analyser par la machine toutes les photos d’ascenseurs prises depuis 1988. Il a coûté 210 euros. Il écrit d’ailleurs qu’il est « absolument enchanté ».
+
+Bienvenue dans un monde où chaque client coûte.
+
+## Fixe et variable
+
+- Un **coût fixe** ne dépend pas du nombre de clients : l’équipe, le bureau, le développement.
+- Un **coût variable** grandit avec chaque client ou chaque usage : les jetons, la commission de paiement, le capteur.
+
+Un logiciel classique a presque uniquement des coûts fixes. Le millième client est quasi gratuit. Un service d’IA ressemble davantage à un restaurant : chaque assiette coûte.
+
+La **marge brute** est ce qui reste d’une vente après les coûts variables. On la donne souvent en pourcentage du prix.
+
+\`\`\`feuille
+titre Dix clients à 30 euros, tout compris
+| Client | Recette | Coût du modèle | Marge |
+| Huit clients ordinaires | 240 € | 24 € | =B2-C2 {€} |
+| Un client curieux | 30 € | 22 € | =B3-C3 {€} |
+| Le passionné de Clervaux | 30 € | 210 € | =B4-C4 {€} |
+| Total | =SOMME(B2:B4) {€} | =SOMME(C2:C4) {€} | =SOMME(D2:D4) {€} |
+| Marge en % | la marge | ÷ la recette | =D5/B5 {%} |
+\`\`\`
+
+Sans le passionné, la marge serait de 83 %. Avec lui, elle tombe à **15 %**. Un client sur dix a mangé la marge des neuf autres. Et il est enchanté.
+
+## Où en sont les produits d’IA ?
+
+Une enquête de juillet 2026 auprès de 305 dirigeants donne la marge brute moyenne des produits d’IA.
+
+%barres Marge brute moyenne des produits d’IA : 2025 45 % > 2026, prévue 53 % > 2027, prévue 59 %
+
+Un logiciel classique dépasse souvent 70 %. L’écart se réduit, sans avoir disparu. Et 92 % de ces dirigeants disent avoir du mal à **prévoir** le coût de l’IA dans leurs produits. Vous n’êtes donc pas seul avec votre enveloppe.
+
+? Un service est vendu 50 euros par mois. Il coûte 5 euros de paiement et 15 euros de modèle. Quelle est la marge brute ?
++ 30 euros, soit 60 %
+~ 45 euros, soit 90 %
+~ 20 euros, soit 40 %
+> On retire tous les coûts qui dépendent du client : 50 − 5 − 15 = 30.
+
+## Cinq pansements
+
+| Pansement | Exemple | Effet |
+| Un usage compris, puis un prix | 400 questions, puis 5 centimes | Le passionné paie sa passion |
+| Un usage raisonnable, écrit en chiffres | « Jusqu’à 1 000 par mois » | On sait où est le mur |
+| Le petit modèle d’abord | 70 % des questions | Le coût baisse de plus de moitié |
+| Une vitesse réduite au-delà d’un seuil | La nuit, en file d’attente | Personne n’est coupé |
+| Une offre pour gros usages | 250 € par mois | Le passionné devient un bon client |
+
+Le mot « illimité » ne figure dans aucun. « Illimité, dans la limite d’un usage raisonnable » est une phrase qui rougit toute seule.
+
+Le cinquième pansement est le plus beau. Clotilde a appelé Clervaux. Le passionné, un ancien ingénieur, tenait le musée privé de l’ascenseur. Il a pris l’offre à 250 euros, puis a donné ses photos classées à la base commune. Le plus mauvais client est devenu un partenaire.
+
+%flux Réparer une marge : Calculer client par client > Trouver celui qui déborde > Lui parler > Changer l’offre
+
+## Ce que la moyenne cache
+
+En moyenne, un client coûtait 25,60 euros. Aucun client ne coûtait 25,60 euros. Neuf en coûtaient de 3 à 22, un seul 210. La distribution des usages d’IA ressemble presque toujours à cela : beaucoup de petits, un géant.
+
+La règle de Gustave : ne jamais fixer un prix sur la **moyenne**, mais regarder les dix clients les plus gourmands, chaque mois, par leur nom.
+
+!attention Une marge qui dépend du fournisseur du modèle peut bouger sans prévenir. Refaites le calcul avec un prix d’entrée doublé. Si vous passez en négatif, votre offre tient sur un seul pied.
+
+!scene [Musée de Clervaux] Le passionné fait visiter. Derrière une vitre, une manivelle de 1911. « Vous savez, mademoiselle, au début, c’était un homme qui tournait. » « Combien coûtait-il ? » demande Gustave. « Il était payé à l’étage. » Gustave s’arrête, bouleversé. Un prix à l’usage. En 1911.
+
+?! Un site propose un correcteur de textes à 12 euros par mois. Répartition : 80 % des abonnés coûtent 0,50 euro, 15 % coûtent 4 euros, 5 % coûtent 60 euros. Calculez le coût moyen, la marge, et proposez une offre qui répare.
+> **Coût moyen** : 0,8 × 0,5 + 0,15 × 4 + 0,05 × 60 = 0,40 + 0,60 + 3 = **4 euros**. **Marge** : 8 euros, soit 67 %.
+> 5 % des abonnés portent les trois quarts du coût. **Offre** : 12 euros jusqu’à 200 pages par mois, 39 euros jusqu’à 1 500 pages.
+> Si la moitié des gros usagers passe à 39 euros et que l’autre moitié réduit son usage à 4 euros, le coût moyen descend à environ 2,60 euros et la recette monte à 12,68. Personne d’autre n’a rien vu.
+
+= Coût variable : Coût qui augmente avec chaque client ou chaque usage.
+= Coût fixe : Coût qui ne dépend pas du nombre de clients.
+= Marge brute : Prix de vente moins les coûts variables du service rendu.
+
+!retenir Avec l’IA, chaque assiette coûte. On calcule la marge client par client, on bannit « illimité », et l’on téléphone au géant avant de le couper.
+
+# Plancher et plafond | 4
+
+Combien vaut le contrat garanti ? Prosper dit : « Cent euros de plus ! » Achille dit : « Cinq, comme un magazine. » Ottilie dit : « Comme les autres. » Gustave ne dit rien. Il a trouvé trois méthodes dans un livre et constate, non sans plaisir, que chacun vient d’en illustrer une, en se trompant.
+
+## Trois points de départ
+
+| Méthode | Elle part de | Elle donne | Elle oublie |
+| Les coûts | Ce que cela nous coûte | Le plancher | Le client |
+| La concurrence | Ce que font les autres | Un repère | Notre différence |
+| La valeur | Ce que le client gagne | Le plafond | Nos coûts |
+
+On calcule **les trois**, puis on choisit entre le plancher et le plafond.
+
+## Le plancher
+
+Pour un ascenseur sous contrat garanti, chaque mois :
+
+\`\`\`feuille
+titre Le plancher du supplément, par mois
+| Poste | Calcul | Montant |
+| Abonnement du capteur | fournisseur | 8 € |
+| Provision pour remboursements | 60 € par an | 5 € |
+| Équipe de surveillance | 30 000 € pour 180 appareils | =ARRONDI(30000/180/12;0) {€} |
+| Plancher | somme | =SOMME(C2:C4) {€} |
+\`\`\`
+
+**27 euros.** En dessous, chaque nouveau client aggrave la perte. Gustave a compté 180 appareils et non 190, par prudence. « On se rattrapera sur la quantité » est une phrase que l’on retrouve souvent dans les dossiers de liquidation.
+
+Attention à une subtilité. L’équipe coûte 30 000 euros, qu’il y ait 50 ou 190 clients : c’est un coût fixe, réparti. Le coût **variable** d’un client de plus n’est que de 13 euros. Le premier nombre sert à fixer un prix durable. Le second sert à décider, un jour de discussion serrée, jusqu’où l’on peut descendre pour **un** client sans perdre d’argent sur lui.
+
+## Le plafond
+
+Que gagne une maison de soins ? On ne devine pas. On demande.
+
+La directrice de Sainte-Cécile ouvre son planning. Une journée sans ascenseur : deux aides supplémentaires, environ 720 euros. Elle en subit deux par an. 720 × 2 = 1 440 euros, soit **120 euros par mois**. Elle ajoute : « Et mon dos. » Le dos ne se chiffre pas, mais on le note.
+
+Pour une petite résidence de deux étages, le même calcul donne presque zéro. Le plafond **change avec le client**. C’est pourquoi l’on segmente avant de fixer un prix.
+
+%barres Le supplément mensuel, du plancher au plafond : Coût 27 € > Tictac, sans réparation 29 € > Notre prix 45 € > Valeur pour le client 120 €
+
+? Le coût est de 27 euros, la valeur pour le client de 120. Pourquoi ne pas demander 115 euros ?
++ Le client n’aurait presque rien à gagner : il ne prendrait pas la peine de changer
+~ Parce que la loi l’interdit
+~ Parce que 115 est un nombre laid
+> Un repère courant : laisser au client l’essentiel du gain au début, surtout pour une nouveauté non prouvée. La confiance se paie d’avance.
+
+## Se partager le gain
+
+Entre 27 et 120, il y a 93 euros à partager. À 45 euros, Pirouette en prend 18 et la cliente en garde 75. Trop généreux ? Trois raisons de l’accepter.
+
+1. La promesse est neuve. Personne ne l’a encore vue tenue.
+2. Les directrices comparent avec Tictac, à 29 euros.
+3. Un prix monte plus facilement avec des preuves. « 99,7 % l’an dernier » vaut bien 5 euros.
+
+L’inverse est vrai aussi : partir trop bas est difficile à réparer. Un client pardonne une panne. Il pardonne moins 60 % d’augmentation.
+
+## Les prix qui dépendent de la personne
+
+Faire payer plus cher la maison de soins que la petite résidence, est-ce juste ? Oui, si le **service** est différent et si les conditions sont **affichées**. Non, si l’on cache un prix parce que le client a l’air riche, ou parce qu’un algorithme a deviné qu’il était pressé.
+
+Le droit européen de la consommation demande d’ailleurs d’informer un particulier quand un prix a été **personnalisé** par une décision automatisée. Entre entreprises, la règle est plus souple. La réputation, elle, ne l’est pas : les directrices se téléphonent.
+
+%flux Fixer un prix : Calculer le plancher > Demander la valeur > Regarder les voisins > Choisir > Écrire pourquoi
+
+!scene [Bureau d’Ottilie] « 45 », dit Clotilde. « Pourquoi pas 50 ? C’est rond. » « Parce qu’à 50, on discute du nombre. À 45, on discute de l’ascenseur. » Ottilie regarde Gustave. Il hausse les épaules : « Ce n’est pas dans mon livre. Mais je la crois. »
+
+?! Une société propose à des restaurants un outil qui prévoit les réservations manquées. Il coûte 14 euros par mois et par restaurant. Un restaurant type perd 6 tables par mois, à 55 euros de marge chacune, et l’outil en sauve la moitié. Un concurrent vend un simple rappel à 19 euros. Donnez le plancher, le plafond, un prix, et la phrase qui le justifie.
+> **Plancher** : 14 euros. **Plafond** : 3 × 55 = **165 euros**. **Repère** : 19 euros.
+> **Prix** : 49 euros. Le restaurant garde 116 euros, plus des deux tiers du gain. L’éditeur gagne 35 euros.
+> **Phrase** : « Un rappel prévient le client. Nous, nous vous disons quelles tables garder pour les gens qui attendent dehors. Une seule table sauvée paie le mois. »
+
+= Prix par la valeur : Prix fixé d’après ce que le client gagne, et non d’après le coût.
+= Prix plancher : Prix en dessous duquel chaque vente fait perdre de l’argent.
+
+!retenir Le coût donne le plancher, la valeur donne le plafond, les voisins donnent un repère. On calcule les trois, on partage le gain, et l’on affiche les règles.
+
+# Trois étages de prix | 4
+
+« Vous le prenez, ou pas ? » demande Prosper à une cliente. Elle dit non. Le lendemain, il propose trois contrats sur une feuille. Elle demande : « Quelle est la différence entre le deuxième et le troisième ? » Prosper sourit. Personne ne parle plus de ne rien prendre.
+
+Une **grille tarifaire** change la question du client. On passe de « oui ou non » à « lequel ».
+
+## La grille de Pirouette
+
+| Contrat | Prix par mois | Pour qui | Ce qu’il ajoute |
+| Essentiel | 165 € | Petites résidences | Entretien et dépannage |
+| Sérénité | 178 € | Gérants de plusieurs immeubles | Quatre messages, un carnet de santé par an |
+| Disponibilité | 210 € | Lieux où une panne fait mal | Capteur, réparation en trois heures, remboursement |
+
+Chaque colonne compte. « Pour qui » est la plus oubliée. Sans elle, le client se demande lequel est le meilleur. Avec elle, il se demande lequel est **le sien**.
+
+## Pourquoi trois ?
+
+Une seule offre oblige à dire oui ou non. Deux offres opposent la pauvre et la riche. Cinq offres fatiguent. Trois forment un escalier : on se situe d’un coup d’œil.
+
+La plupart des gens choisissent le milieu. Il paraît raisonnable : ni avare, ni fou. Placez donc au milieu l’offre que vous souhaitez vendre **au plus grand nombre**, et assurez-vous qu’elle est vraiment bonne pour eux.
+
+? Une offre du haut existe seulement pour faire paraître celle du milieu bon marché. Personne ne la livre vraiment. Qu’en penser ?
++ C’est un leurre : le jour où un client la choisit, la confiance s’effondre
+~ C’est excellent, tout le monde le fait
+~ Cela n’a aucun effet
+> Une offre haute est légitime si elle rend un vrai service à quelques clients. Un leurre est un mensonge avec un prix dessus.
+
+## Que mettre à quel étage ?
+
+On reprend les familles du professeur Kano.
+
+- Les qualités **attendues** figurent dans **les trois** contrats. On ne vend pas la sécurité en option. Jamais.
+- Les qualités **proportionnelles** montent avec le prix : la vitesse, la garantie.
+- Les **surprises** servent à faire passer d’un étage à l’autre.
+
+La première règle est morale autant que commerciale. Pirouette ne propose pas de contrat « moins sûr ». Tous les freins sont vérifiés pareil. Ce qui change, c’est le confort et l’engagement.
+
+## Combien choisiront ?
+
+Gustave estime la répartition et le revenu moyen.
+
+\`\`\`feuille
+titre Le revenu selon la répartition, pour 1 800 contrats
+| Contrat | Prix | Part prévue | Contrats | Recette par mois |
+| Essentiel | 165 € | 62 % | =1800*C2 {n} | =B2*D2 {€} |
+| Sérénité | 178 € | 28 % | =1800*C3 {n} | =B3*D3 {€} |
+| Disponibilité | 210 € | 10 % | =1800*C4 {n} | =B4*D4 {€} |
+| Total | =ARRONDI(E5/D5;2) {€2} | =SOMME(C2:C4) {%} | =SOMME(D2:D4) {n} | =SOMME(E2:E4) {€} |
+\`\`\`
+
+Le prix moyen passe de 165 à **173,14 euros**. Cela paraît peu : 8 euros. Sur 1 800 contrats et douze mois, cela fait près de **176 000 euros par an**. Sans un client de plus. Les petites différences sur un abonnement sont des gouttes qui remplissent des lacs.
+
+Le contrat Sérénité mérite un regard. Quatre messages et un carnet coûtent environ 2 euros par mois. Il rapporte 13. C’est la meilleure marge de la maison, et il ne contient presque pas d’IA. Il contient de l’attention.
+
+## Présenter la grille
+
+| À faire | À éviter |
+| Trois lignes par contrat | Quarante lignes avec des coches |
+| Le mot du client : « prévenu avant 8 heures » | Le mot du vendeur : « notifications avancées » |
+| Le prix visible | « Contactez-nous » partout |
+| Une phrase « pour vous si… » | « Notre best-seller » |
+| Changer de contrat facilement | Une pénalité pour descendre |
+
+La dernière ligne effraie Prosper. « Et s’ils descendent tous ? » L’expérience répond : un client qui sait pouvoir redescendre monte plus volontiers. Sur la première année, onze sont montés, deux sont redescendus.
+
+%flux Une bonne grille : Trois offres > Un « pour qui » chacune > La sécurité partout > Le milieu soigné > La porte ouverte
+
+!scene [Chez Mme Eulalie, dimanche soir] Elle étale les trois feuilles sur la toile cirée. « Je prends celui du milieu. » « Pourquoi ? » demande Clotilde, curieuse. « Celui du bas, mes voisins diront que je néglige. Celui du haut, que je gaspille. » Elle repose ses lunettes. « Le vrai prix d’un contrat, mademoiselle, c’est ce que je dois expliquer dans l’escalier. »
+
+?! Un professeur de guitare donne des cours à 35 euros. Construisez une grille de trois offres mensuelles, avec un « pour qui », un prix, et une chose identique dans les trois.
+> **Découverte**, 70 euros : deux cours. Pour celui qui essaie. **Régulier**, 135 euros : quatre cours, et une vidéo de réponse à une question entre les cours. Pour celui qui veut jouer à Noël. **Scène**, 220 euros : quatre cours, deux répétitions en groupe et un petit concert. Pour celui qui veut jouer devant des gens.
+> **Identique** : le même professeur, préparé, et un cours reporté sans frais si l’on prévient la veille.
+> Le milieu coûte 5 euros de moins que quatre cours séparés, et la vidéo prend quatre minutes.
+
+= Grille tarifaire : Présentation de plusieurs offres avec leurs prix et leur public.
+= Offre leurre : Offre placée seulement pour influencer le choix, sans intention de la vendre.
+
+!retenir Trois offres, un « pour qui », la sécurité dans toutes. Le milieu pour le plus grand nombre. Et une porte ouverte vers le bas, qui aide à monter.
+
+# Proposer, compter, choisir | 4
+
+« Combien paieriez-vous ? » demande Prosper à douze directrices. Moyenne des réponses : 61 euros. Il court l’annoncer. Clotilde demande combien ont signé. « On n’en est pas là ! » « Alors ce ne sont pas des prix, dit-elle. Ce sont des compliments chiffrés. »
+
+On ne connaît un prix qu’en le **proposant**.
+
+## Trois niveaux de preuve
+
+| Ce que fait la personne | Ce que cela vaut |
+| Elle dit un nombre | Presque rien |
+| Elle choisit entre deux offres | Un indice |
+| Elle signe, ou verse un acompte | Une preuve |
+
+Entre les trois, un outil utile et bon marché : **quatre questions** imaginées par l’économiste Peter van Westendorp. À quel prix serait-ce trop cher ? Cher, mais envisageable ? Une bonne affaire ? Si bon marché que vous vous méfieriez ? On obtient une fourchette. Pour les directrices : entre 29 et 70 euros. En dessous de 20, elles se méfient : « Une garantie à ce prix, vous la tiendrez comment ? » Trop bas fait peur aussi.
+
+## Le test de Clotilde
+
+Trente maisons, tirées au sort en trois groupes. À chacune, la même visite, la même feuille, un seul prix différent. On compte les signatures.
+
+\`\`\`feuille
+titre Trois prix, trente visites
+| Prix | Signatures sur 10 | Recette | Marge, coût complet 27 € | Marge, coût variable 13 € |
+| 39 € | 6 | =A2*B2 {€} | =(A2-27)*B2 {€} | =(A2-13)*B2 {€} |
+| 45 € | 5 | =A3*B3 {€} | =(A3-27)*B3 {€} | =(A3-13)*B3 {€} |
+| 59 € | 2 | =A4*B4 {€} | =(A4-27)*B4 {€} | =(A4-13)*B4 {€} |
+\`\`\`
+
+Trois colonnes, et une leçon.
+
+- La **recette** préfère 39 euros : 234 contre 225.
+- La **marge** préfère 45 euros, que l’on compte tous les coûts (90 contre 72) ou seulement les coûts variables (160 contre 156).
+
+La recette flatte, la marge nourrit. On garde 45.
+
+Mais soyons honnêtes : dix visites par prix, c’est très peu. Six signatures contre cinq, c’est une directrice qui avait mal dormi. Le test donne une **direction**, pas une vérité. Il écarte 59 avec une bonne confiance. Il ne départage pas vraiment 39 et 45. La décision s’appuie aussi sur les trois méthodes du chapitre précédent, qui disent la même chose.
+
+? À 20 euros, on obtient 100 clients, à 25 euros, 85. Chaque client coûte 12 euros. Quel prix choisir ?
++ 25 euros : la marge est de 1 105 euros, contre 800
+~ 20 euros : il y a plus de clients
+~ Les deux se valent
+> 100 × 8 = 800. 85 × 13 = 1 105. Quinze clients de moins, et plus d’argent pour bien servir les autres.
+
+## La sensibilité au prix
+
+Quand le prix monte de 10 %, de combien baissent les ventes ? De 3 % ? Le client y tient. De 30 % ? Il a d’autres choix. Les économistes appellent cela l’**élasticité**.
+
+| Signe que le client est peu sensible | Signe qu’il est très sensible |
+| Une panne lui coûte cher | Il peut attendre |
+| Peu d’autres choix | Dix sites comparent les prix |
+| Quelqu’un d’autre paie | Il paie de sa poche |
+| Le prix est petit dans son budget | C’est sa plus grosse dépense |
+
+Une maison de soins coche toute la colonne de gauche. Une petite copropriété, celle de droite.
+
+## Rester propre
+
+Tester des prix peut vite devenir déloyal. Quatre règles.
+
+1. **Prévenir** que l’offre est un lancement, avec un prix qui peut évoluer.
+2. **Ne pas choisir** le prix d’après la tête du client. Le hasard décide.
+3. **Rattraper** ensuite : ceux qui ont signé à 59 sont passés à 45, avec un mot d’excuse et deux mois offerts.
+4. **S’arrêter** vite. Un test dure un mois, pas un an.
+
+La règle 3 a coûté 180 euros. L’une des deux directrices a raconté l’histoire à la réunion régionale. Quatre appels en ont suivi.
+
+## Augmenter sans fâcher
+
+Un prix n’est pas éternel. Pour le monter : prévenir trois mois avant, dire **pourquoi** en une phrase vraie, montrer ce qui a été tenu, et laisser un choix.
+
+« Votre ascenseur a marché 99,7 % du temps. À partir d’avril, le contrat passe de 210 à 216 euros, car le coût du travail a augmenté. Vous pouvez aussi passer au contrat Sérénité. Votre interlocuteur reste Faustin. »
+
+Quatre phrases, et la plus convaincante est la dernière.
+
+%flux Tester un prix : Trois groupes au hasard > Une seule différence > Compter les signatures > Regarder la marge > Rattraper
+
+!scene [Réunion régionale] La directrice lève la main. « Ils m’ont rendu de l’argent parce que j’avais payé trop cher. » Un murmure parcourt la salle. Au fond, un représentant de Grand Étage note quelque chose, puis raye.
+
+?! Un club de sport teste deux abonnements dans deux salles semblables. Salle A : 29 euros, 62 inscriptions. Salle B : 35 euros, 55 inscriptions. Un membre coûte 9 euros par mois. Calculez recette et marge, concluez, et citez deux raisons de rester prudent.
+> **A** : recette 62 × 29 = 1 798 euros ; marge 62 × 20 = 1 240 euros. **B** : recette 55 × 35 = 1 925 euros ; marge 55 × 26 = 1 430 euros.
+> **Conclusion** : 35 euros rapporte plus, sur les deux colonnes.
+> **Prudence** : les deux quartiers se ressemblent-ils vraiment ? Et combien partiront après trois mois ? Un prix se juge aussi sur ceux qui restent. On refait le point en juin.
+
+= Élasticité : Mesure de la baisse des ventes quand le prix augmente.
+= Test de prix : Essai où des groupes tirés au hasard reçoivent la même offre à des prix différents.
+
+!retenir On propose, on ne demande pas. On regarde la marge, pas la recette. On rattrape ceux qui ont payé plus. Et l’on se méfie de dix visites, même quand elles font plaisir.
+# Gagner un client, le garder | 4
+
+Prosper revient d’un salon. Bilan : 4 200 euros de stand, trois cents stylos offerts, un nouveau client. « Il est content ! » Gustave aussi, d’une certaine façon : il a trouvé un sujet de réunion. « Un client à 4 200 euros. J’espère qu’il restera longtemps. »
+
+Deux nombres racontent la santé commerciale d’une maison : ce que **coûte** un client, et ce qu’il **vaut**.
+
+## Ce qu’il coûte
+
+Le **coût d’acquisition** est la dépense commerciale divisée par les nouveaux clients. Il faut tout y mettre : salaires, salons, publicité, déplacements, stylos.
+
+Pirouette dépense 76 500 euros par an et signe 90 ascenseurs. 76 500 ÷ 90 = **850 euros** par ascenseur.
+
+Mais tous les chemins n’ont pas le même prix.
+
+\`\`\`feuille
+titre Le coût d’un ascenseur gagné, chemin par chemin
+| Chemin | Dépense par an | Ascenseurs signés | Coût |
+| Salons | 21 000 € | 9 | =ARRONDI(B2/C2;0) {€} |
+| Publicité | 18 500 € | 14 | =ARRONDI(B3/C3;0) {€} |
+| Visites de Prosper | 34 000 € | 40 | =ARRONDI(B4/C4;0) {€} |
+| Recommandations | 3 000 € | 27 | =ARRONDI(B5/C5;0) {€} |
+| Ensemble | =SOMME(B2:B5) {€} | =SOMME(C2:C5) | =ARRONDI(B6/C6;0) {€} |
+\`\`\`
+
+Les recommandations coûtent 111 euros, les salons 2 333. La moyenne de 850 cachait deux mondes. Prosper propose de supprimer les salons. Clotilde propose d’abord de demander aux neuf clients comment ils ont **vraiment** connu Pirouette. Quatre avaient été recommandés, puis avaient dit bonjour au stand. La vérité sur l’origine d’un client est toujours un peu brouillée.
+
+## Ce qu’il vaut
+
+Un contrat Essentiel laisse chaque année :
+
+| Ligne | Montant |
+| Contrat, 165 € × 12 | 1 980 € |
+| Pannes, 4,2 × 130 € | − 546 € |
+| Visites d’entretien et pièces | − 570 € |
+| Assurance, gestion | − 300 € |
+| Marge annuelle | **564 €** |
+
+Combien de temps reste-t-il ? Chaque année, 6 % des clients partent. La durée moyenne est de 1 ÷ 0,06, soit environ dix-sept ans.
+
+**Valeur d’un client = marge annuelle ÷ taux de départ** = 564 ÷ 0,06 = **9 400 euros**.
+
+C’est une estimation simple. Elle suppose que rien ne change pendant dix-sept ans, ce qui n’arrive jamais. Certains retiennent seulement cinq ans, par prudence : 564 × 5 = 2 820 euros. Les deux chiffres dépassent largement 850.
+
+On compare : 9 400 ÷ 850 = **11**. Un repère courant demande au moins 3. Et il faut 850 ÷ 564 = 1,5 an pour récupérer la dépense. Pendant dix-huit mois, un nouveau client coûte. Voilà pourquoi une entreprise qui grandit vite peut manquer d’argent.
+
+? Un client coûte 1 200 euros à gagner et rapporte 900 euros dans toute sa vie. Que se passe-t-il si l’on double les ventes ?
++ On double la perte
+~ On devient rentable grâce à la quantité
+~ La perte disparaît
+> Chaque client fait perdre 300 euros. Grandir aggrave le problème. On répare d’abord l’offre ou le chemin.
+
+## Le trou dans le seau
+
+Essayons deux améliorations.
+
+| Action | Effet sur la valeur d’un client |
+| Augmenter la marge de 5 % | 9 400 devient 9 870 € |
+| Passer de 6 % à 5 % de départs | 9 400 devient 11 280 € |
+
+Garder ses clients vaut souvent mieux que tout le reste. Remplir un seau percé est une activité sportive, pas une stratégie.
+
+Pour voir le trou, on suit des **cohortes** : tous les clients arrivés la même année, et ce qu’il en reste ensuite.
+
+%courbes Sur 100 clients, combien restent ? :: clients
+| Années | Arrivés par salon | Arrivés par recommandation |
+| 0 | 100 | 100 |
+| 1 | 86 | 98 |
+| 2 | 75 | 95 |
+| 3 | 67 | 93 |
+| 4 | 60 | 91 |
+
+Les clients recommandés coûtent moins cher **et** restent plus longtemps. Ils arrivent en sachant à quoi s’attendre.
+
+## Prévoir les départs, puis téléphoner
+
+Un modèle peut repérer les clients qui risquent de partir : trois pannes semblables, un retard de paiement inhabituel, un changement de gestionnaire. Chez Pirouette, il en signale vingt. Prosper veut leur envoyer 10 % de remise. Clotilde les **appelle**. Neuf parlent de la même panne qui revient.
+
+Une remise sur une panne reste une panne. On répare, on explique, on rappelle un mois plus tard. Dix-sept sur vingt sont restés. Personne n’a parlé du prix.
+
+%flux Garder un client : Repérer > Appeler > Réparer la cause > Rappeler > Noter
+
+!attention Un score de « risque de départ » est une information sur une personne ou une entreprise. On s’en sert pour mieux la servir. S’en servir pour compliquer sa résiliation est interdit dans bien des cas, et mesquin dans tous.
+
+!scene [Réunion du lundi] « Et le client à 4 200 euros ? » demande Gustave. « Il a recommandé sa sœur, son dentiste et une école », dit Prosper. Gustave refait la division, par quatre. 1 050 euros. Il note en marge : « Les stylos ont peut-être servi. »
+
+?! Une application de méditation coûte 6 euros par mois et laisse 4 euros de marge. 8 % des abonnés partent chaque mois. Un abonné coûte 45 euros à gagner. Calculez la durée, la valeur, le rapport, puis proposez une action.
+> **Durée** : 1 ÷ 0,08 = 12,5 mois. **Valeur** : 4 ÷ 0,08 = 50 euros. **Rapport** : 50 ÷ 45 = 1,1. C’est trop faible.
+> Si les départs tombent à 4 %, la valeur double : 100 euros, et le rapport passe à 2,2.
+> **Action** : regarder le premier mois. Les gens qui méditent trois fois la première semaine restent-ils davantage ? Si oui, tout l’effort va vers ces trois fois, et non vers la publicité.
+
+= Coût d’acquisition : Ce que l’on dépense en moyenne pour gagner un client.
+= Valeur d’un client : Marge totale attendue pendant tout le temps où il reste.
+= Taux de départ : Part des clients qui partent pendant une période. En anglais, « churn ».
+= Cohorte : Groupe de clients arrivés à la même période, que l’on suit dans le temps.
+
+!retenir Dépenses ÷ nouveaux clients. Marge ÷ taux de départ. On bouche le seau avant d’ouvrir le robinet, et l’on téléphone au lieu d’envoyer une remise.
+
+# À partir de combien ? | 4
+
+Clotilde colle un petit papier jaune sur son écran. Dessus, un seul nombre : 62. Achille croit que c’est son âge de retraite. Prosper croit que c’est un mot de passe. C’est le nombre d’ascenseurs garantis à partir duquel elle dormira.
+
+Le **seuil de rentabilité** est le point où l’on cesse de perdre. En dessous, on paie pour travailler. Au-dessus, on commence à gagner.
+
+## La formule
+
+Seuil = coûts fixes ÷ marge laissée par chaque client.
+
+Chaque ascenseur garanti laisse par an :
+
+| Ligne | Montant |
+| Supplément, 45 € × 12 | + 540 € |
+| Pannes évitées, 0,8 × 130 € | + 104 € |
+| Abonnement du capteur, 8 € × 12 | − 96 € |
+| Provision pour remboursements | − 60 € |
+| Marge par ascenseur | **488 €** |
+
+L’équipe de surveillance coûte 30 000 euros par an. 30 000 ÷ 488 = 61,5. Il en faut donc **62**.
+
+\`\`\`feuille
+titre Le gain net selon le nombre d’abonnés
+| Ascenseurs | Marge totale | Équipe | Gain net |
+| 30 | =A2*488 {€} | 30 000 € | =B2-C2 {€} |
+| 62 | =A3*488 {€} | 30 000 € | =B3-C3 {€} |
+| 120 | =A4*488 {€} | 30 000 € | =B4-C4 {€} |
+| 190 | =A5*488 {€} | 30 000 € | =B5-C5 {€} |
+\`\`\`
+
+%courbes Le gain net annuel du contrat garanti :: euros
+| Ascenseurs | Gain net |
+| 0 | -30000 |
+| 40 | -10480 |
+| 80 | 9040 |
+| 120 | 28560 |
+| 160 | 48080 |
+| 200 | 67600 |
+! 62 :: seuil
+
+La droite part de **moins** 30 000. C’est normal : avant le premier client, l’équipe existe déjà.
+
+## Deux seuils
+
+Le 62 couvre les dépenses de l’**année**. Il ne rembourse pas les 45 000 euros de départ, ni les capteurs. Pour tout rembourser en quatre ans, avec un taux de 8 %, il faut **102** ascenseurs. Vous verrez d’où vient ce taux dans deux chapitres.
+
+Clotilde ajoute donc un second papier jaune. 62 : on tient. 102 : cela valait la peine. 190 : on ouvre une bouteille, et cette fois Gustave boira.
+
+? Une activité a 20 000 euros de coûts fixes. Chaque client paie 700 euros et coûte 300 euros. Combien en faut-il pour l’équilibre ?
++ 50
+~ 29
+~ 67
+> La marge est de 400 euros, pas de 700. 20 000 ÷ 400 = 50. L’erreur classique est de diviser par le prix.
+
+## La marge de sécurité
+
+Si l’on prévoit 190 et que le seuil est à 62, on peut se tromper de beaucoup. L’écart s’appelle la **marge de sécurité** : (190 − 62) ÷ 190 = **67 %**. On pourrait perdre les deux tiers des clients prévus sans perdre d’argent dans l’année.
+
+| Marge de sécurité | On peut penser |
+| Plus de 50 % | On dort |
+| De 20 à 50 % | On surveille chaque mois |
+| Moins de 20 % | On dort mal, on cherche à baisser les coûts fixes |
+
+## Déplacer le seuil
+
+Quatre leviers, du plus rapide au plus lent.
+
+1. **Le prix.** À 50 euros au lieu de 45, la marge passe à 548 et le seuil à 55.
+2. **Le coût variable.** Un capteur à 6 euros par mois au lieu de 8 : marge 512, seuil 59.
+3. **Le coût fixe.** Partager l’équipe avec le standard : 22 000 euros, seuil 46.
+4. **Le mélange.** Vendre surtout aux maisons de soins, qui ont plus de pannes à éviter.
+
+Le troisième est ici le plus puissant. Un coût fixe plus bas est une assurance contre l’erreur. C’est pourquoi l’on conseille aux projets jeunes de **louer** plutôt qu’acheter, et de **partager** plutôt qu’embaucher.
+
+L’IA agit sur les deux côtés. Elle peut abaisser un coût variable, par exemple la réponse à une question. Elle ajoute souvent un coût fixe : quelqu’un doit la surveiller. Le seuil peut donc **monter** avec un outil qui fait des économies. On refait le calcul à chaque fois.
+
+%flux Utiliser le seuil : Séparer fixe et variable > Calculer la marge > Diviser > Comparer au nombre prévu > Bouger un levier
+
+!attention Le seuil suppose que l’équipe reste la même. À 400 ascenseurs, une personne ne suffira plus. Les coûts fixes montent alors d’une marche, et le seuil avec eux. Un coût n’est fixe que jusqu’à la prochaine embauche.
+
+!scene [Le soixante-deuxième] Un mardi de novembre, la maison Les Tilleuls signe. Clotilde décolle le premier papier jaune. Elle le regarde, le plie, et le range dans son agenda. « C’était un mot de passe ? » demande Prosper. « Oui, dit-elle. En quelque sorte. »
+
+?! Un food truck paie 2 400 euros par mois de coûts fixes. Un plat se vend 11 euros et coûte 4,50 euros. Calculez le seuil par mois et par jour (22 jours). Puis dites ce que devient le seuil si un assistant de prévision à 90 euros par mois fait baisser le coût du plat à 4,10 euros.
+> **Marge** : 6,50 euros. **Seuil** : 2 400 ÷ 6,50 = 369,2, donc **370 plats**, soit 17 par jour.
+> **Avec l’outil** : coûts fixes 2 490, marge 6,90. Seuil : 2 490 ÷ 6,90 = 360,9, donc **361 plats**. Le seuil baisse un peu.
+> Au-delà, le gain grandit : à 600 plats, on gagne 600 × 0,40 − 90 = 150 euros de plus par mois. L’outil vaut la peine, s’il fait vraiment ce qu’il annonce.
+
+= Seuil de rentabilité : Nombre de ventes à partir duquel on ne perd plus d’argent.
+= Marge de sécurité : Écart, en pourcentage, entre les ventes prévues et le seuil de rentabilité.
+
+!retenir Coûts fixes ÷ marge, jamais ÷ prix. Un seuil pour l’année, un seuil pour rembourser. Et un papier jaune, bien en vue.
+
+# L’iceberg de Gustave | 4
+
+Le devis de l’assistant tient sur une page : 7 440 euros de licences par an. Prosper le trouve « tout à fait digeste ». Gustave dessine un iceberg. En haut, au-dessus de l’eau, il écrit 7 440. Puis il continue vers le bas, longtemps. Il doit ajouter une feuille.
+
+Le **coût complet** réunit tout ce qu’un projet coûtera pendant sa vie, et pas seulement ce que le vendeur imprime.
+
+## Sous la surface
+
+\`\`\`feuille
+titre L’assistant des techniciens, sur trois ans
+| Poste | Au départ | Chaque année | Sur trois ans |
+| Préparer les notices et les fiches | 22 000 € | 0 € | =B2+3*C2 {€} |
+| Assembler l’outil | 15 000 € | 0 € | =B3+3*C3 {€} |
+| Former 31 techniciens | 7 000 € | 0 € | =B4+3*C4 {€} |
+| Licences, 31 × 20 € × 12 | 0 € | 7 440 € | =B5+3*C5 {€} |
+| Usage du modèle | 0 € | 400 € | =B6+3*C6 {€} |
+| Entretien et contrôle | 0 € | 10 160 € | =B7+3*C7 {€} |
+| Total | =SOMME(B2:B7) {€} | =SOMME(C2:C7) {€} | =SOMME(D2:D7) {€} |
+\`\`\`
+
+**98 000 euros** sur trois ans, contre 22 320 pour les seules licences. Le devis montrait moins d’un quart de l’iceberg.
+
+%barres Où vont les 98 000 euros : Entretien et contrôle 30 480 € > Licences 22 320 € > Notices et fiches 22 000 € > Assemblage 15 000 € > Formation 7 000 € > Usage du modèle 1 200 €
+
+L’intelligence artificielle elle-même coûte 1 200 euros sur 98 000. À peine plus de 1 %. Le reste est du travail humain très ordinaire : ranger, brancher, expliquer, vérifier.
+
+## Les cinq postes que l’on oublie
+
+1. **Le temps des gens de la maison.** Faustin a passé 14 jours sur le projet. Personne ne l’avait écrit. À 450 euros la journée : 6 300 euros, rangés ici dans les notices et la formation.
+2. **Le contrôle.** Chaque mois, on relit cinquante réponses. C’est une demi-journée, pour toujours.
+3. **Les mises à jour.** De nouveaux ascenseurs arrivent, avec de nouvelles notices.
+4. **La sécurité et le droit.** Une analyse, une page d’information, un registre à tenir.
+5. **La sortie.** Récupérer ses données, former à l’outil suivant.
+
+Un sixième se cache mieux encore : la **baisse au démarrage**. Pendant trois semaines, on travaille plus lentement, car on apprend. Pirouette a compté 60 heures perdues au printemps. Il vaut mieux le dire avant que quelqu’un ne s’en étonne.
+
+? Un projet coûte 10 000 euros au départ et 6 000 euros par an. Combien coûte-t-il sur quatre ans ?
++ 34 000 euros
+~ 16 000 euros
+~ 64 000 euros
+> 10 000 + 4 × 6 000. Les coûts qui reviennent dépassent presque toujours ceux du départ. Ce sont eux qu’il faut négocier.
+
+## Ce que l’on ne doit pas compter
+
+- **Les coûts perdus** : ce qui est déjà dépensé, quoi que l’on décide.
+- **Ce que l’on paierait de toute façon** : le salaire de Clotilde si elle reste chargée d’innovation avec ou sans ce projet. En revanche, si elle doit abandonner autre chose, ce que l’on perd compte.
+- **Le même coût deux fois** : le temps de Faustin, à la fois dans « formation » et dans « notices ».
+
+La question juste : « **Qu’est-ce qui change** si nous faisons ce projet ? » On ne compte que cela.
+
+## Comparer deux offres
+
+Une seconde société propose le même outil avec des licences à 12 euros au lieu de 20. Prosper est conquis. On met les deux icebergs côte à côte.
+
+| Poste | Offre de Mahaut | Offre à 12 € |
+| Départ | 44 000 € | 52 000 € |
+| Licences par an | 7 440 € | 4 464 € |
+| Contrôle et entretien par an | 10 560 € | 15 000 € |
+| Total sur trois ans | **98 000 €** | **110 392 €** |
+
+La licence moins chère cachait un outil sans contrôle intégré, qu’il fallait surveiller à la main. Moins cher en haut, plus gros en dessous. (La ligne « contrôle et entretien » comprend ici l’usage du modèle.)
+
+%flux Dessiner l’iceberg : Le devis > Le temps des gens > Le contrôle > Les mises à jour > La sortie > Multiplier par les années
+
+!attention On oublie aussi le coût de **ne rien faire**. 1 663 deuxièmes visites par an à 130 euros : 216 190 euros. Ce n’est pas un argument pour dire oui à tout. C’est la ligne de départ à laquelle chaque projet se compare.
+
+!scene [Cantine] Achille trempe un biscuit dans son thé. La partie sèche dépasse. « C’est comme ton iceberg », dit-il à Gustave. Le biscuit cède et sombre. Gustave regarde le fond de la tasse. « Oui, dit-il. Et voilà ce qui arrive quand on oublie l’entretien. »
+
+?! Une école achète 30 tablettes à 320 euros. Faites la liste des coûts sur quatre ans et calculez le coût complet par tablette et par an. Hypothèses : coque 25 euros ; logiciels 18 euros par an ; une personne règle les pannes 2 heures par semaine, 38 semaines, à 40 euros l’heure ; 5 tablettes cassées remplacées.
+> **Départ** : 30 × 345 = 10 350 euros. **Remplacements** : 5 × 345 = 1 725 euros.
+> **Logiciels** : 30 × 18 × 4 = 2 160 euros. **Pannes** : 2 × 38 × 40 × 4 = 12 160 euros.
+> **Total** : 26 395 euros, soit environ **220 euros par tablette et par an**.
+> Le prix d’achat représente moins de 40 % du total. La personne qui règle les pannes coûte plus cher que toutes les tablettes : c’est elle qui fait que le projet fonctionne.
+
+= Coût total de possession : Somme de toutes les dépenses liées à un outil pendant toute sa durée d’utilisation.
+= Coût de l’inaction : Ce que coûte le fait de ne rien changer.
+
+!retenir Le devis est la pointe de l’iceberg. On compte le temps des gens, le contrôle, les mises à jour et la sortie. Et l’on ne compte que ce qui change.
+
+# Une minute n’est pas un euro | 4
+
+« L’outil fait gagner dix minutes par jour à 54 personnes ! » Prosper a déjà multiplié : dix minutes, 54 personnes, 220 jours, 56,20 euros l’heure. Total : 111 276 euros par an. Il pose la feuille devant Gustave comme un chat pose une souris. Gustave la lit. « Bravo. Où sont-ils ? » « Quoi donc ? » « Les 111 276 euros. »
+
+Le calcul est juste. La conclusion est fausse. C’est l’erreur la plus répandue de tous les dossiers d’IA.
+
+## Que devient une minute gagnée ?
+
+| Elle devient | Vaut-elle de l’argent ? |
+| Un poste que l’on ne remplace pas | Oui, à la date du départ |
+| Une dépense extérieure supprimée | Oui, tout de suite |
+| Des ventes en plus | Oui, s’il y a des clients qui attendent |
+| Un travail mieux fait | Peut-être, si le client le voit |
+| Une pause plus longue | Non, mais les gens restent plus volontiers |
+| Rien de visible | Non |
+
+Dix minutes par jour, éparpillées sur 54 personnes, deviennent rarement autre chose que les deux dernières lignes. On ne vend pas dix minutes. On ne supprime pas un neuvième de déplacement.
+
+## Le cas de Pirouette
+
+Le projet de la bonne pièce libère 605 trajets d’une heure cinquante : **1 109 heures** par an. Sont-elles de l’argent ? Ici, oui, et voici pourquoi. Pirouette paie chaque année environ 1 100 heures à des sous-traitants, à 72 euros l’heure, parce que ses équipes débordent. Les heures libérées **remplacent** cette facture.
+
+\`\`\`feuille
+titre Le gain, vérifié par un autre chemin
+| Chemin | Quantité | Prix | Total |
+| Par le coût d’un déplacement | 605 | 130 € | =B2*C2 {€} |
+| Par la sous-traitance évitée | 1 100 | 72 € | =B3*C3 {€} |
+\`\`\`
+
+78 650 par le premier chemin, 79 200 par le second. Deux calculs indépendants qui arrivent presque au même endroit : Gustave garde le plus petit, et sourit.
+
+Sans sous-traitants, le raisonnement s’écroulerait. Les techniciens auraient plus de temps, les clients seraient mieux servis, tout le monde serait content. Mais le compte en banque n’aurait pas bougé. On aurait alors écrit « confort » et « qualité », pas « 78 650 euros ».
+
+? Un cabinet gagne deux heures par semaine et par comptable. Quand cela devient-il de l’argent ?
++ Quand il s’en sert pour servir de nouveaux clients qui attendaient, ou pour ne pas remplacer un départ
+~ Dès que l’outil est installé
+~ Jamais
+> Le temps est une matière première. Il faut encore le transformer.
+
+## Quatre colonnes, jamais une seule
+
+On présente les gains dans quatre colonnes séparées.
+
+| Argent sûr | Argent possible | Temps et qualité | Risque évité |
+| Sous-traitance : 78 650 € | Clients gardés : 3 900 € | 5 000 recherches de page en moins | Moins de portes mal réparées |
+| Calculé | Estimé | Décrit | Décrit |
+
+La décision se prend sur la **première** colonne. Les trois autres font pencher la balance quand elle hésite. Mélanger les quatre donne un très gros nombre que personne ne croit.
+
+## L’effet du reste du monde
+
+Une étude universitaire de 2026 a interrogé près de 6 000 dirigeants dans quatre pays. 69 % utilisent l’IA. Et 89 % ne voient **aucun effet** sur la productivité de leur entreprise depuis trois ans. Comment est-ce possible, quand chacun raconte ses minutes gagnées ?
+
+En partie pour la raison de Gustave. Les minutes existent. Elles se sont évaporées avant d’arriver au bilan, faute de quelqu’un pour décider **à quoi elles serviraient**. Les entreprises qui réussissent ne gagnent pas plus de minutes. Elles leur donnent un emploi.
+
+%flux De la minute à l’euro : Gagner du temps > Le regrouper > Décider de son usage > Mesurer la dépense qui disparaît
+
+L’étape « regrouper » est essentielle. Dix minutes par jour chez Faustin ne servent à rien. Une demi-journée par semaine lui permet de former un jeune. On change donc l’**organisation** : une tournée de moins le vendredi.
+
+!attention Quand un gain repose sur un poste supprimé, dites-le franchement, à la bonne personne et au bon moment. Un dossier qui écrit « optimisation des ressources » pour ne pas dire « deux licenciements » sera lu par les intéressés. Ils savent traduire.
+
+!scene [Couloir] Prosper a refait sa feuille. Quatre colonnes. La première contient un zéro, la troisième contient : « 54 personnes moins énervées. » « Combien cela vaut-il ? » demande-t-il. Gustave réfléchit sincèrement. « Beaucoup, dit-il. Mais ne mettez pas de chiffre. Vous l’abîmeriez. »
+
+?! Un hôpital installe un outil qui rédige les comptes rendus. Chaque médecin gagne 40 minutes par jour. Il y a 25 médecins, 210 jours, et 90 euros l’heure. Calculez le chiffre du vendeur, puis écrivez ce que l’on peut vraiment annoncer dans deux situations.
+> **Chiffre du vendeur** : 25 × 210 × 40 ÷ 60 × 90 = **315 000 euros**.
+> **Situation 1**, des patients attendent trois mois. 40 minutes regroupées font deux consultations de plus par jour. À 25 médecins, environ 10 500 consultations par an. C’est un gain réel pour les patients, et une recette si l’hôpital est payé à l’acte.
+> **Situation 2**, l’agenda est déjà adapté. Les médecins rentrent chez eux 40 minutes plus tôt. On annonce : « moins de fatigue, moins de départs », et l’on suit le nombre de démissions. Pas d’euros, mais une excellente raison d’acheter.
+
+= Gain net réel : Argent qui disparaît vraiment des dépenses ou qui s’ajoute aux recettes, une fois tous les coûts retirés.
+= Gain de confort : Amélioration utile qui ne change pas les comptes.
+
+!retenir Une minute devient un euro quand on lui donne un emploi. Quatre colonnes, une seule pour l’argent sûr. Et l’on vérifie par un deuxième chemin.
+
+# Quand reverra-t-on nos sous ? | 4
+
+Gustave sort trois enveloppes neuves. « Une par projet. » Clotilde retient son souffle. Dans le couloir, Ottilie aussi, mais c’est à cause de l’escalier. Sur la première enveloppe, il écrit deux nombres : 44 000 et 60 650. Puis il tire un trait de fraction, lentement, avec un soin d’horloger.
+
+Deux calculs simples répondent à deux questions de bon sens. **Quand** retrouve-t-on sa mise ? **Combien** rapporte un euro ?
+
+## Le délai de récupération
+
+Délai = mise de départ ÷ gain net par an.
+
+Pour la bonne pièce : 78 650 euros de gain, moins 18 000 de coûts annuels, soit 60 650 euros nets. 44 000 ÷ 60 650 = 0,73 an, environ **neuf mois**.
+
+Trois avantages : on le calcule de tête, tout le monde le comprend, et il mesure la **prudence**. Plus vite la mise revient, moins l’avenir a le temps de mal tourner.
+
+Un grand défaut : il ne dit rien de ce qui se passe **après**.
+
+| Projet | Délai | Durée de vie | Total gagné au bout |
+| Feu de paille | 9 mois | 1 an | Presque rien |
+| La bonne pièce | 9 mois | 3 ans au moins | 137 950 € |
+
+Même délai, destins opposés.
+
+## Le retour sur investissement
+
+Retour = (total des gains nets − mise) ÷ mise.
+
+Sur trois ans : (3 × 60 650 − 44 000) ÷ 44 000 = 137 950 ÷ 44 000 = **314 %**. Pour un euro placé, on récupère son euro, plus 3,14 euros.
+
+On l’appelle souvent **ROI**, d’après l’anglais. Prosper le prononce comme un titre de noblesse. Il faut toujours préciser **sur combien d’années**. 314 % en trois ans et 314 % en vingt ans ne sont pas la même famille royale.
+
+\`\`\`feuille
+titre Délai et retour, trois projets
+| Projet | Mise | Gain net par an | Années | Délai en années | Retour |
+| Bonne pièce | 44 000 € | 60 650 € | 3 | =ARRONDI(B2/C2;2) | =(C2*D2-B2)/B2 {%} |
+| Contrat garanti, 190 | 83 000 € | 62 720 € | 4 | =ARRONDI(B3/C3;2) | =(C3*D3-B3)/B3 {%} |
+| Capteurs partout | 405 000 € | 62 160 € | 4 | =ARRONDI(B4/C4;2) | =(C4*D4-B4)/B4 {%} |
+\`\`\`
+
+Le contrat garanti récupère sa mise en 1,32 an, soit seize mois. Les capteurs posés partout la récupèrent en 6,52 ans. Un capteur vit environ cinq ans. Vous voyez le problème : il part à la retraite avant d’avoir remboursé son achat. Son retour sur quatre ans est **négatif** : on perd 39 % de sa mise.
+
+? Un projet coûte 12 000 euros et rapporte 8 000 euros nets par an pendant deux ans. Quel est son retour sur deux ans ?
++ 33 %
+~ 67 %
+~ 133 %
+> (16 000 − 12 000) ÷ 12 000 = 0,33. On retire toujours la mise avant de diviser.
+
+## Les pièges du retour
+
+1. **Oublier les coûts de chaque année.** Avec 78 650 au lieu de 60 650, le retour monterait à 436 %. C’est faux, et c’est la version que l’on voit dans beaucoup de brochures.
+2. **Choisir la durée qui arrange.** Sur dix ans, tout est rentable. Restez en dessous de la durée de vie de l’outil. En IA, trois ans est déjà ambitieux.
+3. **Comparer des tailles différentes.** 500 % sur 200 euros font 1 000 euros. 40 % sur 100 000 en font 40 000.
+4. **Supposer que tout commence le premier jour.** Les techniciens adoptent peu à peu. La première année ne vaut pas les suivantes.
+
+Le quatrième piège attrape même les gens sérieux. Si la première année n’apporte que la moitié du gain, la bonne pièce rapporte 39 325 − 18 000 = 21 325 euros au lieu de 60 650. Le délai passe de neuf à **dix-sept mois** environ. Le projet reste bon. L’annonce devient honnête.
+
+%flux Deux questions simples : Combien de mise ? > Combien de net par an ? > Quand revient-elle ? > Combien pour un euro ?
+
+!exemple Une règle que l’on rencontre souvent : pour un premier projet d’IA dans une petite entreprise, un délai inférieur à dix-huit mois. Au-delà, trop de choses changent : les prix, les modèles, les gens. Ce n’est pas une loi, c’est un bon parapluie.
+
+!scene [Deuxième enveloppe] « Capteurs partout : on récupère dans six ans et demi. » Gustave repose son crayon. « Et combien de temps vit un capteur ? » demande Achille. « Cinq ans. » Achille compte sur ses doigts. Il refait le compte. « Donc on les rembourse à titre posthume. » Gustave le regarde avec tendresse. Le petit apprend.
+
+?! Un camping installe une borne d’accueil automatique : 9 500 euros, puis 1 200 euros par an. Elle évite une embauche d’été de 5 800 euros. Calculez le délai, le retour sur quatre ans, puis refaites les deux si la première année n’apporte que 60 % de l’économie.
+> **Net par an** : 5 800 − 1 200 = 4 600 euros. **Délai** : 9 500 ÷ 4 600 = 2,07 ans, environ 25 mois. **Retour** : (18 400 − 9 500) ÷ 9 500 = **94 %**.
+> **Première année à 60 %** : 3 480 − 1 200 = 2 280 euros. Total sur quatre ans : 2 280 + 3 × 4 600 = 16 080. Retour : **69 %**. Délai : après un an, il reste 7 220 ; 7 220 ÷ 4 600 = 1,57. Donc 2,57 ans, environ 31 mois.
+> Question à poser quand même : que deviennent les vacanciers qui arrivent à minuit avec une question sur les moustiques ?
+
+= Délai de récupération : Temps nécessaire pour que les gains nets remboursent la mise.
+= Retour sur investissement : Gain net rapporté à la mise, sur une durée donnée. En anglais, ROI.
+
+!retenir Mise ÷ net annuel pour le délai. Total net moins la mise, ÷ mise, pour le retour. Toujours avec une durée, toujours après les coûts, toujours en pensant à la première année.
+
+# Cent euros dans trois ans | 4
+
+« Je vous dois cent euros, dit Prosper à Gustave. Je vous les rends aujourd’hui, ou dans trois ans ? » Gustave ne répond même pas. Il tend la main. Par ce geste, sans un mot, il vient d’expliquer la **valeur actuelle nette**.
+
+Cent euros dans trois ans valent moins que cent euros ce soir. On aurait pu les placer. Et d’ici là, Prosper aura peut-être déménagé.
+
+## Ramener à aujourd’hui
+
+Supposons que Pirouette exige 8 % par an de ses projets. C’est le **taux d’actualisation**. Il réunit deux idées : ce que l’argent rapporterait ailleurs, et le risque pris.
+
+À 8 %, 100 euros placés aujourd’hui deviennent 108 dans un an. À l’envers, 100 euros reçus **dans un an** valent aujourd’hui 100 ÷ 1,08 = 92,59 euros.
+
+| Reçu dans | On divise par | Valeur d’aujourd’hui de 100 € |
+| 1 an | 1,08 | 92,59 € |
+| 2 ans | 1,08 × 1,08 = 1,1664 | 85,73 € |
+| 3 ans | 1,2597 | 79,38 € |
+| 10 ans | 2,1589 | 46,32 € |
+
+Dans dix ans, plus de la moitié s’est évaporée. C’est pourquoi les promesses lointaines pèsent si peu dans un bon calcul.
+
+## La VAN pas à pas
+
+La **valeur actuelle nette**, ou VAN, est la somme de tous les gains ramenés à aujourd’hui, moins la mise.
+
+\`\`\`feuille
+titre La VAN de la bonne pièce
+| Taux | 8 % | à modifier | essayez 20 % |
+| Année | Somme | On divise par | Valeur d’aujourd’hui |
+| 0 | -44 000 € | =(1+$B$1)^A3 | =B3/C3 {€} |
+| 1 | 60 650 € | =(1+$B$1)^A4 | =B4/C4 {€} |
+| 2 | 60 650 € | =(1+$B$1)^A5 | =B5/C5 {€} |
+| 3 | 60 650 € | =(1+$B$1)^A6 | =B6/C6 {€} |
+| VAN | on additionne | la colonne D | =SOMME(D3:D6) {€} |
+\`\`\`
+
+Résultat : environ **112 300 euros**. Comment le lire ? « Ce projet rapporte 112 300 euros **de plus** que si nous avions placé l’argent à 8 %. »
+
+- VAN **positive** : le projet fait mieux que le taux exigé. On peut y aller.
+- VAN **nulle** : il fait exactement pareil.
+- VAN **négative** : il fait moins bien, même s’il gagne un peu d’argent.
+
+Mettez 20 % à la place de 8 % dans la feuille. La VAN descend, et reste largement positive. Le projet est robuste.
+
+## Le même capteur, deux destins
+
+Voici le moment promis depuis le début du module. Durée : quatre ans. Taux : 8 %.
+
+\`\`\`feuille
+titre Deux façons de vivre du même capteur
+| Somme | Capteurs partout | Contrat garanti |
+| Taux | 8 % | 8 % |
+| Mise | -405 000 € | -83 000 € |
+| Année 1 | 62 160 € | 62 720 € |
+| Année 2 | 62 160 € | 62 720 € |
+| Année 3 | 62 160 € | 62 720 € |
+| Année 4 | 62 160 € | 62 720 € |
+| VAN | =VAN(B2;B4:B7)+B3 {€} | =VAN(C2;C4:C7)+C3 {€} |
+| Taux de rentabilité | =TRI(B3:B7) {%} | =TRI(C3:C7) {%} |
+\`\`\`
+
+À gauche, environ **− 199 100 euros**. À droite, **+ 124 700 euros**. Le même objet, la même intelligence artificielle, les mêmes techniciens. D’un côté, on détruit de la valeur en équipant tout le monde sans rien demander. De l’autre, on équipe ceux pour qui cela compte, et on le leur vend.
+
+Si vous ne deviez retenir qu’une page de ce livre, ce serait celle-ci.
+
+? Une VAN de − 5 000 euros à 8 % veut dire que…
++ Le projet rapporte moins de 8 % par an
+~ On perd forcément de l’argent sur le compte
+~ Il faut doubler la mise
+> Il peut encaisser plus qu’il ne dépense et rester un moins bon placement que les autres.
+
+## Le tableur a des fonctions pour cela
+
+- \`VAN(taux; gains)\` additionne les gains futurs actualisés. **Attention** : la mise de départ n’est pas dedans. On l’ajoute à part. C’est l’erreur la plus fréquente avec cette fonction, dans le monde entier.
+- \`TRI(sommes)\` cherche le **taux** pour lequel la VAN serait nulle. On l’appelle taux de rentabilité interne. Le contrat garanti donne environ 65 %. Au-dessus du taux exigé, le projet est bon.
+
+Le TRI est séduisant, car il ressemble à un taux de placement. Il a deux défauts : il ne dit pas la **taille** du gain, et il s’affole quand les sommes changent plusieurs fois de signe. On décide avec la VAN. On illustre avec le TRI.
+
+## Quel taux choisir ?
+
+| Projet | Taux souvent retenu |
+| Remplacer une machine connue | 5 à 8 % |
+| Nouveau service à des clients connus | 8 à 12 % |
+| Nouveau métier | 15 à 25 % |
+
+Plus c’est incertain, plus on demande. Ce ne sont que des repères. L’important est d’utiliser **le même taux** pour des projets de même risque, et de l’écrire avant de calculer.
+
+!scene [Couloir] Prosper rend ses cent euros. « Avec trois ans d’avance ! » « Alors vous m’en devez encore 26 », dit Gustave. Prosper cherche une erreur. Il n’y en a pas : à 8 %, cent euros d’aujourd’hui en valent 126 dans trois ans. Il paie le café. Gustave considère l’affaire comme soldée.
+
+?! Une menuiserie hésite entre deux machines. A : 20 000 euros, puis 9 000 euros nets par an pendant trois ans. B : 20 000 euros, puis 2 000, 8 000 et 18 000 euros. Total encaissé : 27 000 pour A, 28 000 pour B. Calculez les deux VAN à 8 % et concluez.
+> **A** : 9 000 × 2,5771 = 23 194. VAN = **3 194 euros**.
+> **B** : 2 000 ÷ 1,08 = 1 852 ; 8 000 ÷ 1,1664 = 6 859 ; 18 000 ÷ 1,2597 = 14 289. Somme : 23 000. VAN = **3 000 euros**, à quelques euros près.
+> B encaisse 1 000 euros de plus, mais plus tard. A est légèrement meilleure, et moins risquée, puisque l’argent revient tôt.
+
+= Valeur actuelle nette : Somme des gains futurs ramenés à leur valeur d’aujourd’hui, moins la mise. En abrégé, VAN.
+= Taux d’actualisation : Taux qui sert à ramener une somme future à sa valeur d’aujourd’hui.
+= Taux de rentabilité interne : Taux pour lequel la valeur actuelle nette est nulle. En abrégé, TRI.
+
+!retenir On divise l’avenir, on retire la mise. Positive, on y va. Négative, on garde son argent. Et le même outil peut ruiner ou enrichir, selon la façon de le vendre.
+
+# Et si tu te trompes ? | 4
+
+« Et si tu te trompes ? » demande Ottilie. C’est la meilleure question du mois. Clotilde ouvre un tableau à trois colonnes. Depuis la cabine bavarde, elle n’en ouvre plus jamais à une seule. Une prévision à une colonne n’est pas une prévision. C’est une carte postale.
+
+## Trois scénarios
+
+On garde les mêmes règles, et l’on change ce que l’on ne maîtrise pas. Pour la bonne pièce : jusqu’où baisseront les deuxièmes visites ?
+
+\`\`\`feuille
+titre La bonne pièce, dans trois mondes
+| Ligne | Prudent | Normal | Heureux |
+| Deuxièmes visites évitées, sur 100 | 4 | 8 | 11 |
+| Visites évitées par an | =ARRONDI(7560*B2/100;0) | =ARRONDI(7560*C2/100;0) | =ARRONDI(7560*D2/100;0) |
+| Gain | =B3*130 {€} | =C3*130 {€} | =D3*130 {€} |
+| Net par an | =B4-18000 {€} | =C4-18000 {€} | =D4-18000 {€} |
+| Délai en mois | =ARRONDI(44000/B5*12;1) | =ARRONDI(44000/C5*12;1) | =ARRONDI(44000/D5*12;1) |
+| VAN, 3 ans, 8 % | =B5*2,5771-44000 {€} | =C5*2,5771-44000 {€} | =D5*2,5771-44000 {€} |
+\`\`\`
+
+Le nombre 2,5771 est la somme 1 ÷ 1,08 + 1 ÷ 1,08² + 1 ÷ 1,08³. Il évite de tout réécrire quand les trois années se ressemblent.
+
+| Monde | Net par an | Délai | VAN |
+| Prudent | 21 260 € | 25 mois | 10 789 € |
+| Normal | 60 650 € | 9 mois | 112 301 € |
+| Heureux | 90 160 € | 6 mois | 188 351 € |
+
+Regardez **d’abord la colonne prudente**. Elle reste positive, de peu. Voilà un projet solide : même déçu, on ne perd pas. Un projet bon seulement dans le monde heureux est un billet de loterie avec un logo.
+
+## Prudent n’est pas catastrophique
+
+Le scénario prudent n’est pas la fin du monde. C’est celui que vous défendriez devant quelqu’un qui n’aime pas votre idée. Il faut parfois ajouter une quatrième colonne, le **désastre** : personne ne s’en sert. On perd alors 44 000 euros de départ, et l’on s’arrête la première année.
+
+La question devient : pouvons-nous **survivre** à 44 000 euros perdus ? Pour une maison qui en vend sept millions, oui. Pour un salon de coiffure, non. Le même projet peut être raisonnable pour l’un et fou pour l’autre.
+
+? Un projet a une VAN de 300 000 euros dans le monde heureux et de − 250 000 dans le monde prudent. Que faire ?
++ Chercher un petit essai qui dira dans quel monde on se trouve
+~ Faire la moyenne : 25 000, donc oui
+~ Montrer seulement le premier nombre
+> La moyenne cache un risque de ruine, et suppose que les deux mondes ont la même chance. On achète d’abord une information à 5 000 euros.
+
+## Quelle hypothèse fait trembler ?
+
+On change **une seule** ligne à la fois, et l’on regarde la VAN. Cela s’appelle une **analyse de sensibilité**.
+
+| On change | De | À | La VAN devient |
+| Le prix du modèle | 400 € | 4 000 € par an | 103 000 € |
+| Le coût de départ | 44 000 € | 57 200 € (+ 30 %) | 99 100 € |
+| Le coût d’un déplacement | 130 € | 100 € | 65 500 € |
+| Les visites évitées | 8 | 4 sur 100 | 10 800 € |
+
+%barres Ce que chaque erreur coûte à la VAN : Deux fois moins de visites évitées 101 500 € > Déplacement à 100 € 46 800 € > Départ 30 % plus cher 13 200 € > Modèle dix fois plus cher 9 300 €
+
+Le prix du modèle d’IA, dont tout le monde parle, est le **moins** important. Le plus important tient dans une question : les techniciens s’en serviront-ils, et la pièce sera-t-elle la bonne ? C’est donc là que Clotilde met ses efforts, ses biscuits et ses cinquante tests.
+
+## Le point qui bascule
+
+On peut aussi chercher la valeur qui annule la VAN. Combien de visites faut-il éviter, au minimum ?
+
+Il faut un net annuel de 44 000 ÷ 2,5771 = 17 073 euros. Donc un gain de 35 073 euros, soit 270 visites, soit **3,6 sur 100 pannes**. Tant que l’on passe de 22 à moins de 18,4 %, le projet vaut la peine.
+
+Cette phrase est la plus utile de tout le dossier. Ottilie n’a pas besoin de croire à 14. Elle doit seulement croire que l’on fera mieux que 18,4.
+
+%flux Se préparer à l’erreur : Trois mondes > Une hypothèse à la fois > Le point de bascule > Un essai sur ce point
+
+!attention Les scénarios ne protègent pas de ce que l’on n’a pas imaginé. Ajoutez une ligne : « Ce qui pourrait nous surprendre », et laissez-la un peu vide. L’honnêteté se voit aussi dans les blancs.
+
+!scene [Quatrième étage] Ottilie lit : « 18,4 %. » Elle appelle Faustin. « Vous croyez que nous pouvons descendre sous 18,4 ? » Faustin se gratte la joue avec un tournevis. « En oubliant l’outil et en notant juste l’étage au téléphone, on fait déjà 19. » Ottilie raccroche et signe. Elle n’a même pas lu la colonne heureuse.
+
+?! Une librairie veut un site de réservation : 6 000 euros au départ, 900 euros par an. Chaque réservation laisse 5 euros de marge en plus. Prudent : 500 réservations par an ; normal : 900 ; heureux : 1 500. Calculez le net, le délai et le nombre de réservations qui rembourse la mise en trois ans, sans actualiser.
+> **Prudent** : 2 500 − 900 = 1 600 euros ; délai 3,75 ans. **Normal** : 4 500 − 900 = 3 600 ; délai 1,67 an, soit vingt mois. **Heureux** : 7 500 − 900 = 6 600 ; délai 0,9 an, soit onze mois.
+> **Bascule** : il faut 6 000 ÷ 3 + 900 = 2 900 euros de marge par an, soit **580 réservations**.
+> Le prudent est en dessous. **Essai** : pendant deux mois, prendre les réservations par simple message. Si l’on dépasse 100, on est sur la bonne pente.
+
+= Analyse de sensibilité : Calcul où l’on change une hypothèse à la fois pour voir laquelle pèse le plus.
+= Point de bascule : Valeur d’une hypothèse à partir de laquelle la décision change.
+
+!retenir Trois mondes, et l’on lit d’abord le prudent. Une hypothèse à la fois. Puis la phrase qui décide : « Cela vaut la peine tant que… »
+
+# Le plan sur une page | 4
+
+« Il nous faut un plan d’affaires », dit la banque. Prosper imagine un classeur de quatre-vingts pages avec des photos de poignées de main. Gustave prend une feuille, la plie en quatre, et la déplie. « Quatre cases suffisent. Les poignées de main viendront après, si les cases tiennent debout. »
+
+Un **plan d’affaires** raconte la même histoire deux fois : une fois en mots, une fois en chiffres. Si les deux ne se ressemblent pas, on croit les chiffres.
+
+## Le temps de grandir
+
+Jusqu’ici, on a compté 190 ascenseurs garantis dès le premier jour. C’est pratique et c’est faux. Dans la vraie vie, on signe peu à peu. Voici la **montée en charge**.
+
+\`\`\`feuille
+titre Le contrat garanti, année par année
+| Ligne | Départ | Année 1 | Année 2 | Année 3 | Année 4 |
+| Ascenseurs, en moyenne | 0 | 40 | 110 | 170 | 190 |
+| Marge, 488 € chacun | 0 € | =C2*488 {€} | =D2*488 {€} | =E2*488 {€} | =F2*488 {€} |
+| Équipe | 0 € | -30 000 € | -30 000 € | -30 000 € | -30 000 € |
+| Outil et capteurs | -57 000 € | -14 000 € | -12 000 € | 0 € | 0 € |
+| Somme de l’année | =SOMME(B3:B5) {€} | =SOMME(C3:C5) {€} | =SOMME(D3:D5) {€} | =SOMME(E3:E5) {€} | =SOMME(F3:F5) {€} |
+| Total depuis le début | =B6 {€} | =B7+C6 {€} | =C7+D6 {€} | =D7+E6 {€} | =E7+F6 {€} |
+| Valeur d’aujourd’hui, à 8 % | =B6 {€} | =C6/1,08 {€} | =D6/1,08^2 {€} | =E6/1,08^3 {€} | =F6/1,08^4 {€} |
+| VAN, qui s’accumule | =B8 {€} | =B9+C8 {€} | =C9+D8 {€} | =D9+E8 {€} | =E9+F8 {€} |
+\`\`\`
+
+La VAN se lit en bas à droite. Elle passe de 124 700 à environ **18 500 euros**. Le délai, de seize mois à **plus de trois ans**. Le même projet, les mêmes prix, les mêmes clients au bout. Seulement un peu de réalité.
+
+Gustave pose son stylo. « Il reste bon. » Il reste bon, oui. Mais il n’est plus question d’ouvrir une bouteille la première année.
+
+%courbes Le contrat garanti, argent cumulé :: euros
+| Année | Rêve | Réalité |
+| 0 | -83000 | -57000 |
+| 1 | -20280 | -81480 |
+| 2 | 42440 | -69800 |
+| 3 | 105160 | -16840 |
+| 4 | 167880 | 45880 |
+
+Le point le plus bas de la courbe s’appelle le **besoin de financement**. Ici, **81 480 euros**, à la fin de la première année. C’est la somme qu’il faut trouver. Pas 57 000, pas 83 000 : le fond du creux.
+
+? Un projet est rentable sur quatre ans. Peut-il quand même mettre l’entreprise en faillite ?
++ Oui, si l’argent manque pendant le creux de la courbe
+~ Non, puisqu’il est rentable
+~ Seulement s’il pleut
+> Une entreprise ne meurt pas d’un mauvais calcul, mais d’un compte vide un vendredi. On prévoit donc aussi **quand** l’argent entre et sort.
+
+## Les quatre cases de Gustave
+
+| Case | Ce qu’on y écrit | Une phrase suffit |
+| 1. Le problème et le client | Qui souffre, de quoi, combien | « Une panne coûte 720 euros par jour à une maison de soins » |
+| 2. L’offre et la preuve | Ce que l’on vend, ce que l’on a vérifié | « Cinq signatures sur dix visites à 45 euros » |
+| 3. Les chiffres | Trois scénarios, le creux, le seuil | « 81 480 euros à trouver, 102 ascenseurs pour que cela vaille la peine » |
+| 4. L’équipe et la route | Qui, quand, quelles portes | « Trois maisons en janvier, dix en juin » |
+
+Les banquiers et les associés lisent souvent dans l’ordre 4, 2, 3, 1. Ils veulent d’abord savoir **à qui** ils prêtent. Écrivez donc la case 4 avec autant de soin que les autres : des prénoms, des expériences, des trous avoués.
+
+## Trois tableaux derrière la page
+
+Si l’on vous demande le détail, trois tableaux doivent exister.
+
+1. Le **compte de résultat prévu** : recettes moins dépenses, par année. Gagne-t-on de l’argent ?
+2. Le **plan de trésorerie** : entrées et sorties, par mois. Reste-t-il de l’argent sur le compte ?
+3. Le **plan de financement** : de quoi a-t-on besoin, et qui l’apporte ?
+
+Le deuxième est le plus oublié et le plus vital. Un client qui paie à soixante jours, une TVA à avancer, une aide versée après coup : tout cela creuse le compte pendant que le résultat sourit.
+
+%flux De l’idée à la page : Montée en charge > Creux > Seuil > Trois mondes > Une page
+
+## Les phrases qui font fermer le dossier
+
+- « Nous n’avons pas de concurrent. »
+- « Il suffit de prendre 1 % du marché. »
+- « Les ventes doublent chaque année pendant cinq ans. »
+- « Les charges restent stables. »
+- « L’IA fera le reste. »
+
+Chacune prouve que l’on n’a pas cherché. Remplacez-les par un fait, même modeste. « Quatre maisons ont signé, une a refusé parce que son ascenseur est neuf » vaut mieux que toutes les poignées de main.
+
+!attention Un plan d’affaires est faux dès le premier mois. C’est normal. Son utilité est de dire **ce qui** ne se passe pas comme prévu, et de combien. On le relit chaque trimestre, crayon en main. Un plan jamais corrigé est un plan jamais lu.
+
+!scene [La banque] La conseillère lit la feuille, recto, puis cherche le verso. « C’est tout ? » « Les trois tableaux sont dans l’enveloppe », dit Gustave. Elle pointe le doigt sur 81 480. « D’habitude, les gens oublient ce nombre. » Elle décapsule son stylo. Gustave reconnaît le modèle. C’est le même que le sien.
+
+?! Un atelier de poterie veut proposer des cours. Départ : 8 000 euros. Chaque élève laisse 22 euros de marge par mois. Le loyer supplémentaire est de 400 euros par mois. Élèves : 5 le premier mois, puis 5 de plus chaque mois, jusqu’à 40. Calculez le résultat mensuel, le mois du seuil, et le creux approximatif.
+> **Résultat mensuel** : 22 × élèves − 400. Mois 1 : − 290. Mois 2 : − 180. Mois 3 : − 70. Mois 4 (20 élèves) : + 40. Mois 8 (40 élèves) : + 480.
+> **Seuil** : 400 ÷ 22 = 18,2, donc 19 élèves, atteint au quatrième mois.
+> **Creux** : 8 000 + 290 + 180 + 70 = **8 540 euros**, à la fin du troisième mois.
+> Remboursement : les mois 4 à 8 apportent 40 + 150 + 260 + 370 + 480 = 1 300. Il reste 7 240 euros, à 480 par mois : environ 15 mois de plus. En tout, à peu près deux ans.
+
+= Plan d’affaires : Document qui présente un projet en mots et en chiffres pour convaincre et pour piloter.
+= Montée en charge : Progression du nombre de clients ou de l’usage entre le lancement et le régime normal.
+= Besoin de financement : Somme maximale à avancer avant que les recettes ne prennent le relais.
+
+!retenir On signe peu à peu, alors on compte peu à peu. Le nombre à trouver est le fond du creux. Une page devant, trois tableaux derrière, et aucune phrase magique.
+
+# Qui paie le début ? | 4
+
+« Qui paie ? » demande Ottilie. Tout le monde regarde Gustave. Gustave regarde le plafond. Au plafond, pour une raison que personne n’a élucidée, est collée une affiche de Luxinnovation. « Tiens », dit-il.
+
+Un bon projet a besoin d’argent **avant** d’en rapporter. Il existe cinq portes, et l’on peut en pousser plusieurs.
+
+## Cinq portes
+
+| Porte | On reçoit | On donne | Convient pour |
+| Sa propre caisse | Tout de suite | Rien, sauf la tranquillité | Un petit projet |
+| Les clients | Un acompte | Une remise, une place de pionnier | Un service déjà désiré |
+| La banque | Un prêt | Des intérêts, une garantie | Un projet prévisible |
+| Des associés | Du capital | Une part de la maison | Un projet risqué qui peut grandir |
+| L’aide publique | Une part des coûts, après | Des preuves, de la patience | Un projet utile et bien décrit |
+
+La deuxième porte est la plus négligée. Trois maisons de soins ont accepté de payer six mois d’avance contre deux mois offerts. Cela a apporté peu d’argent et beaucoup de **certitude**. Un client qui paie d’avance est la meilleure lettre de recommandation pour les quatre autres portes.
+
+## Les aides du Luxembourg
+
+Situation vérifiée en décembre 2026. Les conditions changent : consultez les pages officielles avant toute demande.
+
+| Aide | Pour quoi | Combien |
+| SME Package AI | Un petit projet, de 3 000 à 25 000 € hors TVA | 70 % des coûts acceptés |
+| Fit 4 AI | Un diagnostic et un plan avec un consultant, six mois au plus | 50 % ; devis de 10 000 à 50 000 € (petites) ou 100 000 € (moyennes) |
+| Bonification d’impôt pour la transformation digitale | Un projet de trois exercices au plus | 18 % des dépenses acceptées, à déduire de l’impôt |
+| Crédit d’impôt start-up | Une personne qui investit dans une jeune entreprise innovante | 20 % de la somme, de 10 000 à 100 000 € par an, sous conditions |
+
+Avec 54 salariés, Pirouette n’est plus une petite entreprise au sens européen, mais une **moyenne**. Le seuil est de 50 salariés. Les règles changent souvent à cette marche : on vérifie sa taille avant de remplir quoi que ce soit.
+
+!luxembourg Pour la bonification d’impôt, il faut d’abord une attestation du ministère de l’Économie, **avant** les dépenses, puis un certificat chaque année. Si l’impôt de l’année est trop faible, le reste peut être reporté, dans la limite de dix ans. Les bonnes portes d’entrée sont la House of Entrepreneurship, Luxinnovation et Guichet.lu.
+
+## La règle qui coûte le plus cher
+
+**On demande avant de dépenser.** Une aide récompense une décision future. Une facture datée de la veille de la demande, et tout s’envole.
+
+%flux Dans cet ordre, jamais un autre : Écrire le projet > Demander > Attendre l’accord > Signer et dépenser > Prouver > Recevoir
+
+? Pirouette signe le devis le 3 mars et dépose sa demande d’aide le 10 mars. Que risque-t-elle ?
++ De tout perdre : le projet a commencé avant la demande
+~ Rien, sept jours ne comptent pas
+~ Un petit retard
+> Sept jours suffisent. Gustave a rangé son stylo dans un tiroir fermé à clé jusqu’à l’accord.
+
+## Ce que change une aide
+
+Pirouette présente un premier lot : l’essai avec six techniciens, un projet complet en lui-même, pour 20 000 euros hors taxe. Il est accepté à 70 %, soit 14 000 euros.
+
+\`\`\`feuille
+titre La bonne pièce, avec et sans aide
+| Ligne | Sans aide | Avec aide |
+| Mise | 44 000 € | =B2-14000 {€} |
+| Net par an | 60 650 € | 60 650 € |
+| Délai en mois | =ARRONDI(B2/B3*12;1) | =ARRONDI(C2/C3*12;1) |
+| Net prudent | 21 260 € | 21 260 € |
+| Délai prudent en mois | =ARRONDI(B2/B5*12;1) | =ARRONDI(C2/C5*12;1) |
+\`\`\`
+
+Dans le monde normal, le délai passe de neuf à six mois. Dans le monde prudent, de vingt-cinq à dix-sept. L’aide protège surtout **contre la malchance**.
+
+Mais elle est versée **après** : il faut avancer les 44 000 euros. Une aide améliore la rentabilité, elle ne remplit pas la caisse en janvier.
+
+On ne découpe pas un gros projet en faux petits morceaux pour obtenir plusieurs aides. L’administration le voit, et elle a raison de ne pas aimer cela. De même, la même dépense ne peut en général pas être aidée deux fois. Avant de cumuler, on demande une réponse **écrite**.
+
+## Le piège du cadeau
+
+Prosper a trouvé une aide pour une « salle immersive ». 14 000 euros ! « Ce serait dommage de la perdre. » Gustave calcule : il resterait 6 000 euros à payer, pour un objet dont personne n’a besoin, plus vingt heures de dossier.
+
+La règle : **un projet se juge d’abord sans aide**. S’il est bon, l’aide le rend meilleur. S’il est mauvais, elle le rend moins cher, ce qui est très différent.
+
+!scene [Bureau d’Ottilie] L’accord arrive un matin, par courrier. Gustave ouvre le tiroir, sort le stylo, retire le capuchon. Il signe le devis de Mahaut. La date est lisible. Il la relit. Il fait une photo. Puis il fait une photo de la photo.
+
+?! Une brasserie de 12 personnes veut un outil de prévision à 18 000 euros hors taxe, qui rapporterait 7 000 euros nets par an. Calculez le délai sans aide et avec une aide de 70 %, dites combien il faut avancer, et écrivez les étapes dans le bon ordre.
+> **Sans aide** : 18 000 ÷ 7 000 = 2,6 ans, environ 31 mois. **Avec aide** : reste 5 400 euros ; délai 0,77 an, environ neuf mois.
+> **À avancer** : 18 000 euros, plus la TVA que l’on récupère plus tard. L’aide de 12 600 euros arrive après les preuves.
+> **Ordre** : écrire le projet ; vérifier les conditions du moment avec un conseiller ; déposer ; attendre l’accord ; signer ; payer ; envoyer factures et preuves ; recevoir.
+> Sans aide, le projet est lent mais défendable. Avec elle, il devient bon. Il ne dépend donc pas du cadeau.
+
+= Effet incitatif : Principe selon lequel une aide publique se demande avant de commencer le projet.
+= Apport en capital : Argent donné à une entreprise en échange d’une part de sa propriété.
+
+!retenir Cinq portes, dont celle des clients. On demande avant de signer, on avance l’argent, on est remboursé après. Et l’on juge toujours un projet sans son cadeau.
+
+# Faire le point : gagner sa vie | 4
+
+Sur le mur de Gustave, trois enveloppes encadrées. Capteurs partout : − 199 100. Contrat garanti : + 18 500, « avec de la réalité ». Bonne pièce : + 112 300. En dessous, une petite plaque : « Le même outil peut ruiner ou enrichir. » Prosper trouve que cela manque de fusées.
+
+## Le module sur une page
+
+| Chapitre | L’idée à garder |
+| Modèle économique | Créer, livrer, garder |
+| Canevas | Neuf cases qui se tiennent la main |
+| Faire payer | Choisir ce que l’on compte |
+| Résultat | Définir chaque mot, plafonner |
+| Données | Vendre le conseil, pas le fichier |
+| Prise | Le prix du gain, pas celui du courant |
+| Réponse | On paie l’envoyé et le reçu |
+| Marge | Regarder le client le plus gourmand |
+| Trois méthodes | Plancher, repère, plafond |
+| Grille | Trois offres, un « pour qui » |
+| Test | On propose, on ne demande pas |
+| Client | Boucher le seau d’abord |
+| Seuil | Coûts fixes ÷ marge |
+| Coût complet | L’iceberg |
+| Valeur | Une minute n’est pas un euro |
+| Délai et retour | Toujours avec une durée |
+| VAN | On divise l’avenir, on retire la mise |
+| Scénarios | « Cela vaut la peine tant que… » |
+| Plan | Le fond du creux |
+| Financement | Demander avant de signer |
+
+## Les formules sur une carte
+
+| Nom | Formule |
+| Coût d’une réponse | (envoyés × prix d’entrée + reçus × prix de sortie) ÷ 1 000 000 |
+| Marge brute en % | (prix − coûts variables) ÷ prix |
+| Coût d’acquisition | dépenses commerciales ÷ nouveaux clients |
+| Valeur d’un client | marge annuelle ÷ taux de départ |
+| Seuil | coûts fixes ÷ marge par client |
+| Délai | mise ÷ net annuel |
+| Retour | (total net − mise) ÷ mise |
+| Valeur d’aujourd’hui | somme ÷ (1 + taux) puissance années |
+| VAN | somme des valeurs d’aujourd’hui − mise |
+
+## Dix calculs pour vérifier
+
+Prenez une calculatrice. Les réponses suivent chaque question.
+
+? 8 000 jetons envoyés à 3 euros le million, 1 000 reçus à 15 euros le million. Coût ?
++ 0,039 euro
+~ 0,39 euro
+~ 0,024 euro
+> 0,024 + 0,015 = 0,039.
+
+? Un service vendu 80 euros coûte 28 euros par client. Marge brute ?
++ 65 %
+~ 35 %
+~ 52 %
+> (80 − 28) ÷ 80 = 0,65.
+
+? 24 000 euros de dépenses commerciales, 60 nouveaux clients. Coût d’acquisition ?
++ 400 euros
+~ 40 euros
+~ 1 440 euros
+> 24 000 ÷ 60.
+
+? Marge annuelle de 200 euros, 10 % de départs. Valeur d’un client ?
++ 2 000 euros
+~ 20 euros
+~ 220 euros
+> 200 ÷ 0,10.
+
+? Coûts fixes 45 000 euros, prix 120, coût variable 30. Seuil ?
++ 500 ventes
+~ 375 ventes
+~ 1 500 ventes
+> 45 000 ÷ 90 = 500.
+
+? Mise 36 000 euros, net annuel 24 000. Délai ?
++ 18 mois
+~ 8 mois
+~ 15 mois
+> 1,5 an.
+
+? Même projet, sur trois ans. Retour ?
++ 100 %
+~ 200 %
+~ 67 %
+> (72 000 − 36 000) ÷ 36 000.
+
+? Que valent aujourd’hui 1 000 euros reçus dans deux ans, à 10 % ?
++ Environ 826 euros
+~ 800 euros
+~ 1 210 euros
+> 1 000 ÷ 1,21.
+
+? Une aide de 70 % sur 15 000 euros hors taxe. Combien reste-t-il à payer, au bout du compte ?
++ 4 500 euros
+~ 10 500 euros
+~ 1 050 euros
+> 15 000 × 30 %.
+
+? Un projet a coûté 9 000 euros et ne marche pas. Le finir coûte 4 000 et rapporterait 3 000. Que faire ?
++ L’arrêter
+~ Le finir, pour les 9 000
+~ Attendre
+> 3 000 − 4 000 = − 1 000. Le passé ne vote pas.
+
+?! Reprenez votre idée. Donnez sa façon de se faire payer ou d’économiser, son coût complet sur trois ans, son net annuel dans deux scénarios, son délai et la phrase « Cela vaut la peine tant que… ».
+> **Modèle, le salon de coiffure.** Pas de nouvelle recette : des rendez-vous sauvés. **Coût complet** : 200 euros de réglage, puis 25 euros par mois, soit 200 + 3 × 300 = 1 100 euros sur trois ans.
+> **Prudent** : 6 places reprises par mois, à 28 euros de marge, soit 168 euros par mois ; net 143 euros par mois, 1 716 par an. **Normal** : 15 places, net 395 euros par mois, 4 740 par an.
+> **Délai prudent** : 200 ÷ 143, moins de deux mois.
+> **Cela vaut la peine tant que** l’on sauve au moins deux places par mois : 56 euros de marge pour 25 euros d’abonnement. À ce niveau, la note de décision peut être courte.
+
+!scene [Bureau de Gustave, le soir] Clotilde regarde les trois enveloppes. « Vous gardez aussi la mauvaise ? » « Surtout la mauvaise, dit-il. Elle nous a coûté une feuille de papier. Si nous l’avions signée, elle nous aurait coûté l’année. » Il éteint la lampe. « C’est l’enveloppe la plus rentable de la maison. »
+
+!retenir Les comptes sont faits. Il reste à les raconter à quelqu’un qui n’a que quarante et une secondes. Direction l’ascenseur.
+# Nous sommes en décembre et tout a raté | 5
+
+Clotilde réunit l’équipe un matin d’avril. « Fermez les yeux. Nous sommes le 15 décembre. Le projet est un désastre. Que s’est-il passé ? » Silence. Puis tout le monde parle en même temps, avec un enthousiasme légèrement inquiétant. Achille a déjà rempli deux feuilles.
+
+Ce jeu s’appelle l’**autopsie anticipée**. Le psychologue Gary Klein l’a fait connaître en 2007. L’idée est simple. Demandez « quels sont les risques ? », et chacun reste poli. Dites « c’est raté, racontez », et chacun devient romancier. On ose enfin dire ce que l’on sait.
+
+## Ce que l’équipe a raconté
+
+- Marcel : « Personne ne l’ouvrait. On avait les mains pleines de graisse. »
+- Achille : « L’outil disait toujours “galet”. Même pour une ampoule. »
+- Mme Thines : « Les nouvelles notices n’étaient jamais ajoutées. »
+- Gustave : « Le fournisseur a été racheté. Le prix a triplé. »
+- Faustin : « Un gars a suivi l’écran au lieu de regarder la machine. »
+
+Le dernier est le plus grave. Le silence qui a suivi l’était aussi.
+
+## Donner un poids à chaque peur
+
+On note deux choses de 1 à 5 : la **chance** que cela arrive, et la **gravité** si cela arrive. On multiplie.
+
+\`\`\`feuille
+titre Les risques de la bonne pièce
+| Risque | Chance | Gravité | Note | Notre parade |
+| Personne ne s’en sert | 3 | 5 | =B2*C2 | Faustin forme, l’accueil lit la réponse au téléphone |
+| La pièce proposée est fausse | 4 | 3 | =B3*C3 | Le technicien confirme, on suit les erreurs |
+| Les notices vieillissent | 4 | 3 | =B4*C4 | Une personne nommée, un jour par mois |
+| Le fournisseur change tout | 2 | 4 | =B5*C5 | Export testé, préavis de six mois |
+| On croit l’écran plutôt que la machine | 2 | 5 | =B6*C6 | Aucune consigne de sécurité par l’outil |
+| Le prix du modèle double | 3 | 1 | =B7*C7 | Rien, 400 € de plus |
+\`\`\`
+
+La note range. Elle ne décide pas. Un risque de gravité 5 garde toujours sa place en haut de la liste, même s’il est rare. On ne compense pas une blessure par une faible probabilité.
+
+%matrice Que faire d’un risque ? : Fréquent et grave = On change le projet > Rare et grave = On prévient et on prépare un plan de secours > Fréquent et léger = On améliore petit à petit > Rare et léger = On l’accepte et on l’écrit
+
+? L’outil risque d’inventer une consigne de sécurité. La chance est faible, 1 sur 5. La gravité est maximale. Que faire ?
++ Interdire à l’outil de donner ce type de consigne, et renvoyer vers la fiche officielle
+~ Rien, la note n’est que de 5
+~ Ajouter un message d’excuse
+> La parade la plus sûre supprime la situation. Un avertissement que personne ne lit n’est pas une parade.
+
+## Quatre réponses possibles
+
+| Réponse | Chez Pirouette |
+| **Éviter** : ne pas faire la partie dangereuse | L’outil ne parle jamais de sécurité électrique |
+| **Réduire** : rendre moins probable ou moins grave | Cinquante réponses relues chaque mois |
+| **Partager** : contrat, assurance, associé | Pénalité si l’outil est arrêté plus de deux jours |
+| **Accepter** : l’écrire, et vivre avec | Le prix du modèle peut doubler |
+
+« Accepter » est une vraie réponse, à condition qu’elle soit signée. Un risque dont personne n’a parlé n’est pas accepté. Il est caché.
+
+## Mettre un risque dans les comptes
+
+Un risque a aussi un prix moyen : **chance × coût**. Clotilde estime à 15 % la probabilité que personne n’utilise l’outil. On perdrait 44 000 euros. 0,15 × 44 000 = **6 600 euros**. On peut l’ajouter au coût du projet, comme une petite provision. Le net de la première année baisse, et le dossier gagne en sérieux.
+
+Mais un prix moyen ne suffit pas quand la perte peut tuer. Personne ne joue sa maison à pile ou face, même si le calcul moyen est favorable.
+
+%flux Traiter un risque : Imaginer l’échec > Noter > Choisir une réponse > Nommer quelqu’un > Relire chaque mois
+
+!attention Une parade sans nom et sans date est un souhait. « Il faudra faire attention aux notices » ne protège personne. « Mme Thines, le premier lundi du mois » protège tout le monde.
+
+!scene [Fin de réunion] Prosper n’a rien dit. « Et toi, qu’est-ce qui a raté ? » demande Clotilde. Il hésite. « J’avais promis aux clients que ça marcherait dès mai. Pour les faire patienter. » On ajoute une septième ligne au tableau. C’est la seule que l’on peut régler tout de suite, et Prosper prend son téléphone.
+
+?! Faites l’autopsie anticipée d’un robot de réponse aux élèves dans une école de musique : cinq causes d’échec, une note, une parade et un responsable pour les deux pires.
+> **Causes** : donne un mauvais horaire (4 × 3 = 12) ; répond à un enfant en détresse sans prévenir personne (1 × 5 = 5, mais gravité maximale) ; n’est pas à jour pendant les vacances (4 × 2 = 8) ; les parents préfèrent le téléphone (3 × 3 = 9) ; coûte plus cher que prévu (2 × 2 = 4).
+> **Première à traiter** : l’enfant en détresse, malgré sa note. Parade : mots d’alerte, message fixe qui propose de parler à un adulte, appel à la directrice le jour même. Responsable : la directrice.
+> **Deuxième** : le mauvais horaire. Parade : l’outil lit le planning officiel, il ne rédige rien de mémoire. Responsable : la secrétaire, vérification chaque lundi.
+
+= Autopsie anticipée : Exercice où l’on imagine que le projet a échoué pour en trouver les causes à l’avance.
+= Parade : Action décidée à l’avance pour éviter un risque ou en limiter l’effet.
+= Risque résiduel : Risque qui reste une fois les parades en place, et que l’on accepte par écrit.
+
+!retenir C’est raté, racontez. Une chance, une gravité, une parade, un nom. Et la gravité 5 reste en haut, même quand elle est rare.
+
+# Qui tient le volant ? | 5
+
+L’assistant a proposé une mauvaise pièce. Rien de grave : un trajet pour rien. Mais Ottilie pose une question toute bête. « Qui s’occupe de cela, chez nous ? » Clotilde regarde Mahaut. Mahaut regarde Faustin. Faustin regarde l’assistant. L’assistant propose un galet.
+
+Un projet sans responsable ressemble à une voiture avec six passagers et personne au volant. Tout va bien dans la ligne droite.
+
+## Quatre rôles, pas plus
+
+Pour chaque tâche importante, on écrit qui **décide**, qui **fait**, qui **donne son avis**, et qui est **prévenu**.
+
+| Tâche | Décide | Fait | Donne son avis | Est prévenu |
+| Ajouter une notice | Mme Thines | Mme Thines | Faustin | Les techniciens |
+| Relire 50 réponses par mois | Faustin | Marcel | Achille | Clotilde |
+| Changer de modèle d’IA | Clotilde | Mahaut | Faustin, Gustave | Ottilie |
+| Arrêter l’outil en urgence | Celui qui voit le danger | Mme Thines | Personne | Tout le monde |
+
+Deux règles. Dans la colonne « Décide », **un seul nom**. Deux personnes qui décident ensemble sont deux personnes qui s’attendent. Et la dernière ligne ne demande l’avis de personne : dans une urgence, on arrête d’abord.
+
+## Cinq nombres sur un mur
+
+Une fois l’outil installé, on suit peu de choses, mais toujours les mêmes.
+
+| Nombre | Aujourd’hui | Alerte si |
+| Usage : pannes préparées avec l’outil | 81 sur 100 | moins de 60 |
+| Qualité : bonne pièce proposée | 79 sur 100 | moins de 75 |
+| Résultat : deuxièmes visites | 17,5 sur 100 | plus de 20 |
+| Coût : par mois, tout compris | 1 480 € | plus de 1 900 € |
+| Surprise : réponses signalées | 6 | plus de 15 |
+
+L’ordre compte. Si le **résultat** baisse, on remonte la liste : la qualité a-t-elle baissé ? L’usage ? On trouve presque toujours la réponse avant la fin du café.
+
+? Le taux de deuxièmes visites remonte à 21. La qualité reste à 79. L’usage est tombé à 48. Que faire ?
++ Aller voir pourquoi les techniciens n’ouvrent plus l’outil
+~ Changer de modèle d’IA
+~ Acheter plus de pièces
+> La qualité n’a pas bougé. Le problème est humain ou pratique. Ce mois-là, une mise à jour demandait un mot de passe à chaque ouverture. Avec des gants.
+
+## Le rythme
+
+- **Chaque semaine, dix minutes** : qu’est-ce qui a surpris ?
+- **Chaque mois, une demi-heure** : les cinq nombres, les cinquante réponses relues, une correction.
+- **Chaque trimestre, le comité** : continue-t-on, agrandit-on, arrête-t-on ?
+- **Chaque année, la grande question** : si nous ne l’avions pas, l’achèterions-nous aujourd’hui ?
+
+Le quatrième rendez-vous évite les outils fantômes. On les reconnaît à trois signes : ils coûtent chaque mois, personne ne les ouvre, et tout le monde croit que quelqu’un d’autre s’en sert.
+
+## Les limites écrites
+
+Une page suffit. Pirouette a écrit la sienne en une heure, à la cantine.
+
+1. L’outil propose, une personne décide.
+2. Jamais de consigne de sécurité.
+3. Jamais de nom de client dans une question.
+4. On peut toujours demander d’où vient une réponse.
+5. On signale une erreur sans être puni.
+6. Le mot « arrêt » appartient à tout le monde.
+
+Une étude de 2026 auprès d’entreprises luxembourgeoises indique que 48 % ont des règles écrites pour l’IA. Les autres ont des règles aussi, mais elles sont dans la tête de chacun, et elles ne sont pas les mêmes.
+
+%flux Du nombre à l’action : Regarder > Comparer à l’alerte > Remonter la liste > Corriger > Écrire
+
+!attention Mesurer l’outil n’est pas surveiller les gens. « Marcel l’ouvre deux fois moins que les autres » n’a rien à faire sur un mur. On affiche des totaux, et l’on va voir Marcel avec un café. Au Luxembourg, un suivi individuel des salariés touche à des règles précises du Code du travail et à la protection des données.
+
+!scene [Atelier] La feuille des six limites est affichée au-dessus de l’établi. Quelqu’un a ajouté une septième ligne au crayon. « 7. L’outil ne fait pas le café. » Une autre main a répondu : « Pas encore. » L’écriture ressemble beaucoup à celle d’Ottilie.
+
+?! Une crèche utilise un outil qui rédige le petit mot du soir pour les parents. Remplissez les quatre rôles pour deux tâches, choisissez quatre nombres à suivre avec une alerte, et écrivez trois limites.
+> **Relire le mot avant l’envoi** : décide et fait, l’éducatrice du groupe ; donne son avis, personne ; est prévenue, la directrice en cas de blessure ou de maladie. **Changer le modèle de texte** : décide, la directrice ; fait, le prestataire ; donnent leur avis, deux éducatrices et deux parents ; sont prévenues, toutes les familles.
+> **Nombres** : mots relus avant envoi (alerte sous 100 sur 100) ; minutes gagnées par soir (sous 10) ; corrections par mot (plus de 2) ; plaintes de parents (plus de 1 par mois).
+> **Limites** : jamais de photo dans l’outil ; jamais d’information de santé ; une chute ou une fièvre se dit de vive voix.
+
+= Responsable unique : Personne dont le nom figure seul en face d’une décision.
+= Seuil d’alerte : Valeur, choisie à l’avance, à partir de laquelle on agit.
+= Outil fantôme : Logiciel payé chaque mois que plus personne n’utilise.
+
+!retenir Un seul nom par décision, cinq nombres sur un mur, une page de limites. Et tout le monde a le droit de dire « arrêt ».
+
+# La page qui décide | 5
+
+Clotilde a rendu un dossier de quarante-deux pages. Gustave l’a pesé. « 310 grammes. » Ottilie l’a posé dans l’escalier, entre le premier et le deuxième, pour caler une porte. Il y a rendu de grands services. Mais personne n’a décidé quoi que ce soit.
+
+La **note de décision** tient sur une page. Elle n’explique pas tout. Elle contient ce qu’il faut pour répondre **oui**, **non** ou **pas encore**.
+
+## Huit lignes
+
+| Ligne | La question du lecteur | Longueur |
+| 1. Demande | Que voulez-vous de moi ? | 1 phrase |
+| 2. Problème | Qu’est-ce qui ne va pas, combien de fois ? | 2 phrases |
+| 3. Solution | Que faites-vous ? | 2 phrases |
+| 4. Preuve | Qu’avez-vous déjà vérifié ? | 2 phrases |
+| 5. Argent | Combien, combien, quand ? | 1 petit tableau |
+| 6. Risques | Qu’est-ce qui peut rater ? | 3 lignes |
+| 7. Autres choix | Qu’avez-vous écarté, pourquoi ? | 2 lignes |
+| 8. Suite | Qui, quand, quelle porte ? | 3 lignes |
+
+La demande est en **premier**. Le lecteur sait ainsi pourquoi il lit. L’annoncer à la fin, c’est le faire marcher les yeux bandés, puis enlever le bandeau devant la facture.
+
+## La note de Pirouette, en entier
+
+**Demande.** 24 000 euros et douze techniciens jusqu’au 15 juin, pour l’étape 2 du projet « la bonne pièce ».
+
+**Problème.** Pour 22 pannes sur 100, nous revenons une deuxième fois. Cela fait 1 663 trajets par an, à 130 euros, soit 216 190 euros (relevé des fiches, douze derniers mois).
+
+**Solution.** Avant le départ, un assistant propose la cause probable, la pièce à emporter et la page de la notice. Le technicien décide.
+
+**Preuve.** Six techniciens l’ont essayé en mars. La bonne pièce sortait 61 fois sur 100. Après nettoyage des fiches notées « divers », 78 fois.
+
+**Argent.**
+
+| Scénario | Mise totale | Net par an | Délai | VAN, 3 ans, 8 % |
+| Prudent, 18 % | 44 000 € | 21 260 € | 25 mois | 10 789 € |
+| Normal, 14 % | 44 000 € | 60 650 € | 9 mois | 112 301 € |
+
+La mise comprend les 20 000 euros déjà accordés pour l’essai. Le projet vaut la peine tant que nous passons sous 18,4 %.
+
+**Risques.** Les techniciens ne l’ouvrent pas : Faustin forme par groupes de quatre. La pièce est fausse : relecture de cinquante réponses par mois. L’outil parle de sécurité : c’est bloqué.
+
+**Autres choix.** Plus de stock dans les camionnettes : 96 000 euros par an, écarté. Fabriquer l’outil nous-mêmes : 80 000 euros sur trois ans contre 49 320, écarté.
+
+**Suite.** Mai : douze techniciens. Porte au 15 juin : moins de 18 % de deuxièmes visites. Sinon, nous arrêtons et nous gardons les fiches propres. Responsable : Clotilde Weyrich.
+
+Comptez : environ deux cent trente mots. Une page, avec de l’air.
+
+? Où placer la phrase « Le projet vaut la peine tant que nous passons sous 18,4 % » ?
++ Juste après l’argent, car elle dit ce qu’il faut croire pour dire oui
+~ En note de bas de page
+~ Nulle part, elle montre une faiblesse
+> C’est la phrase la plus utile. Le lecteur n’a pas à croire à tout votre dossier. Une seule chose suffit.
+
+## Écrire court prend du temps
+
+Trois passages.
+
+1. **Écrire** tout ce qui vient. Deux pages.
+2. **Rayer** ce que le lecteur sait déjà, ce qui rassure l’auteur, et les adverbes.
+3. **Faire lire** à quelqu’un d’extérieur, sans parler. Il doit pouvoir dire à voix haute : la demande, le montant, la date.
+
+Mme Thines est la lectrice officielle de la maison. Son test est sévère : « Si je dois relire une phrase, elle est mauvaise. »
+
+| Avant | Après |
+| « Il conviendrait d’envisager la mise en œuvre d’une solution » | « Nous proposons un outil » |
+| « Des gains significatifs sont attendus » | « 60 650 euros par an » |
+| « À court terme » | « Le 15 juin » |
+| « Un accompagnement au changement » | « Faustin forme quatre personnes par semaine » |
+
+%flux De quarante-deux pages à une : Écrire > Rayer > Faire lire > Corriger > Demander
+
+!attention Ne trichez pas avec la taille des lettres. Une page en caractères minuscules est un dossier de trois pages qui se cache. Les détails vont dans une annexe, que l’on annonce et que l’on tient prête.
+
+!scene [Escalier] Le dossier de quarante-deux pages est toujours là, sous la porte. Clotilde en retire discrètement la page 17 : elle contenait le bon tableau. La porte ne bouge pas. « Quarante et une suffisaient donc », constate Gustave derrière elle.
+
+?! Écrivez les lignes 1, 2, 5 et 8 d’une note pour une boulangerie qui jette 90 euros de pain par jour et veut un outil de prévision (1 400 euros au départ, 60 euros par mois). Hypothèse prudente : un quart de pertes en moins. 300 jours d’ouverture.
+> **Demande** : 1 400 euros et l’accord pour suivre la prévision du lundi au jeudi, pendant six semaines.
+> **Problème** : nous jetons 90 euros de pain par jour, soit 27 000 euros par an (pesée de chaque soir, quatre semaines).
+> **Argent** : prudent, 27 000 × 25 % = 6 750 euros, moins 720 euros d’abonnement, soit **6 030 euros nets**. Délai : 1 400 ÷ 6 030 × 12 = 2,8 mois, donc environ trois mois.
+> **Suite** : du 1er mars au 12 avril. Porte : pertes sous 68 euros par jour en moyenne, **sans** rupture avant 17 heures. Responsable : la gérante.
+> Remarquez la double porte. Réduire les pertes est facile : il suffit de faire trop peu de pain.
+
+= Note de décision : Page unique qui contient tout ce qu’il faut pour répondre oui, non ou pas encore.
+= Annexe : Document séparé qui garde les détails pour ceux qui veulent vérifier.
+
+!retenir La demande d’abord. Huit lignes, un tableau, une phrase de bascule. Et un dossier qui ne cale pas les portes.
+
+# Raconter avant de montrer | 5
+
+Achille présente l’outil à sa grand-mère. Il commence par les vecteurs. Elle continue à éplucher ses pommes de terre. Il recommence. « Mamie, tu sais, hier, Faustin a dû aller deux fois réparer la même porte. » Le couteau s’arrête. « Deux fois ? Et pourquoi donc ? » Voilà. La présentation vient de commencer.
+
+Un cerveau retient mal les listes et bien les histoires. Ce n’est pas un truc de vendeur. C’est la forme que prend une explication quand elle a une personne dedans.
+
+## Cinq moments
+
+| Moment | Il répond à | Chez Pirouette |
+| Quelqu’un | De qui parle-t-on ? | Faustin, un mardi à Diekirch |
+| Un obstacle | Qu’est-ce qui coince ? | La pièce est restée au dépôt |
+| Un essai | Qu’a-t-on tenté ? | Six techniciens, un premier résultat décevant |
+| Un tournant | Qu’a-t-on compris ? | Les fiches « divers » trompaient l’outil |
+| Une porte ouverte | Que peut-on faire maintenant ? | Douze techniciens jusqu’en juin |
+
+Le troisième moment est le plus négligé. On raconte l’idée, puis le succès. On oublie la partie où cela n’a pas marché. C’est pourtant elle qui rend le reste **croyable**. Une histoire sans difficulté est une publicité.
+
+## Un nombre, et il doit se voir
+
+Une histoire a besoin d’un nombre, pas de dix. Choisissez celui que l’on répétera à la cantine. Puis traduisez-le.
+
+« 1 663 deuxièmes visites par an. » Bien. Un trajet fait 45 kilomètres en moyenne, aller et retour. 1 663 × 45 = 74 835 kilomètres. Le tour de la Terre en fait 40 000 environ. « Chaque année, nous faisons presque **deux fois le tour de la Terre** pour aller chercher des pièces oubliées. » On s’en souvient encore le lendemain.
+
+| Nombre brut | Traduit |
+| 216 190 euros | Le prix de quatre camionnettes neuves, chaque année |
+| 22 pannes sur 100 | Plus d’une sur cinq |
+| 1 109 heures | Une personne pendant huit mois |
+| 8,7 mois | Avant Noël |
+
+La traduction doit être **juste**. « Quatre camionnettes » suppose 54 000 euros pièce : on l’a vérifié. Une comparaison fausse se raconte aussi très bien, mais en riant de vous.
+
+? Vous avez un seul nombre à placer dans une histoire devant des élus. Lequel ?
++ Celui qui dit combien de personnes sont touchées, traduit dans leur vie quotidienne
+~ La précision du modèle à la deuxième décimale
+~ Le nombre de lignes de code
+> On choisit le nombre pour celui qui écoute. La décimale peut attendre l’annexe.
+
+## Adapter sans déformer
+
+La même histoire, pour quatre publics. Les faits ne changent pas. L’entrée change.
+
+| Public | On entre par | On insiste sur |
+| Ottilie | La décision du 15 juin | La porte et l’arrêt possible |
+| Gustave | 130 euros par trajet | Le calcul et sa source |
+| Les techniciens | La porte de Diekirch | Qui décide, qui est surveillé (personne) |
+| Mme Lisette | « Vous n’attendrez plus deux fois » | Rien d’autre, elle a des cakes au four |
+
+Vérifiez une chose : si les quatre publics se retrouvaient dans la même cabine, vos quatre versions tiendraient-elles ensemble ? Si vous dites « aucun poste supprimé » aux uns et « des économies de personnel » aux autres, l’ascenseur s’arrêtera au troisième.
+
+%flux Construire son histoire : Quelqu’un > Un obstacle > Un essai > Un tournant > Une porte ouverte
+
+!attention N’inventez jamais un client, une phrase ou une larme. Si Faustin n’est pas allé rue des Tanneurs, on ne le dit pas. Demandez aussi l’accord des personnes citées. Mme Lisette a accepté, à condition que l’on précise que ses cakes sont au citron.
+
+!scene [Cuisine] La grand-mère d’Achille repose l’épluche-légumes. « Et maintenant, il y va une seule fois ? » « Pas toujours. Quatre-vingt-deux fois sur cent. » « C’est mieux que ton grand-père avec les courses », dit-elle. Achille note la comparaison. Il ne l’utilisera pas devant le comité. Peut-être.
+
+?! Racontez en cinq moments, et moins de 120 mots, le projet d’une pharmacie qui utilise un outil pour éviter les ruptures de médicaments. Ajoutez un nombre traduit.
+> **Quelqu’un** : samedi, une dame est venue chercher le sirop de son fils. **Obstacle** : il n’y en avait plus. Elle a fait trois pharmacies avec un enfant fiévreux. **Essai** : en janvier, nous avons laissé un outil proposer les commandes. Il commandait trop de crème solaire. **Tournant** : nous lui avons donné les semaines d’école et la météo. Les ruptures sont passées de 14 à 6 par semaine. **Porte ouverte** : nous voulons l’essayer sur tout le rayon enfant jusqu’à Pâques.
+> **Nombre traduit** : 14 ruptures par semaine, c’est deux familles par jour qui repartent les mains vides.
+
+= Récit de projet : Présentation d’un projet sous la forme d’une histoire vraie, avec une personne et un obstacle.
+= Nombre traduit : Chiffre exact présenté avec une comparaison de la vie quotidienne.
+
+!retenir Quelqu’un, un obstacle, un essai raté, un tournant, une porte ouverte. Un seul nombre, traduit et vérifié. Et jamais de vecteurs avant les pommes de terre.
+
+# Quarante et une secondes | 5
+
+Achille tient le chronomètre. Clotilde monte avec Ottilie, exceptionnellement, dans la cabine des Glycines. Rez-de-chaussée, cinquième étage : 41 secondes. « Partez ! » Clotilde ouvre la bouche. Au deuxième, elle en est encore à remercier.
+
+Un **pitch** est une présentation très courte qui a un seul but : obtenir la suite. Pas la signature. La suite.
+
+## Combien de mots ?
+
+On parle clairement à environ 150 mots par minute. En 41 secondes, cela fait un peu plus de cent mots.
+
+\`\`\`feuille
+titre Combien de mots dans mon trajet ?
+| Durée en secondes | Mots par minute | Mots possibles |
+| 41 | 150 | =ARRONDI(A2*B2/60;0) |
+| 60 | 150 | =ARRONDI(A3*B3/60;0) |
+| 180 | 140 | =ARRONDI(A4*B4/60;0) |
+\`\`\`
+
+Cent trois mots. C’est peu. Chaque mot inutile prend la place d’un mot utile.
+
+## Le pitch de Clotilde
+
+« Hier, Faustin est allé deux fois rue des Tanneurs pour la même porte. Il lui manquait une pièce à douze euros. Cela nous arrive pour 22 pannes sur 100 : chaque année, deux fois le tour de la Terre. Nous avons un assistant qui dit, avant le départ, quelle pièce emporter. À l’essai, il a raison 78 fois sur 100. Le risque, c’est que personne ne l’ouvre. Alors Faustin formera ses collègues lui-même. Donnez-nous douze techniciens jusqu’au 15 juin. Au-dessus de 18 deuxièmes visites sur 100, nous arrêtons. »
+
+Quatre-vingt-sept mots : il reste de quoi respirer. Relisez et cherchez ce qui n’y est pas : intelligence artificielle, révolution, solution innovante, transformation. Rien n’a été caché. Si Ottilie veut savoir comment cela marche, elle demandera. Et une question vaut mieux qu’une explication.
+
+## Le squelette
+
+| Moment | Secondes | Piège |
+| Une personne, un problème | 8 | Commencer par se présenter |
+| Le nombre | 6 | En donner trois |
+| La solution, en une phrase | 7 | Expliquer la technique |
+| La preuve | 5 | Dire « ça marche super bien » |
+| Le risque et la parade | 7 | L’oublier par politesse |
+| La demande | 8 | Finir par « voilà » |
+
+? Les portes s’ouvrent, il vous reste cinq secondes et vous n’avez pas fait la demande. Que dites-vous ?
++ « Douze techniciens jusqu’au 15 juin. Je passe vous voir à onze heures ? »
+~ « Je vous enverrai un document »
+~ « Attendez, je n’ai pas parlé de l’architecture »
+> La demande est la seule phrase que l’on ne coupe jamais. Apprenez-la par cœur. Le reste peut varier.
+
+## S’entraîner sans devenir un robot
+
+1. **Écrivez** le texte, puis lisez-le à voix haute. Ce qui accroche en bouche est à changer.
+2. **Apprenez** la première et la dernière phrase. Seulement elles.
+3. **Dites-le** à quelqu’un qui n’y connaît rien. Il doit pouvoir répéter la demande.
+4. **Faites-le** avec une panne : quelqu’un vous coupe, un téléphone sonne, Nestor s’arrête au troisième.
+5. **Raccourcissez**, puis respirez dans l’espace gagné.
+
+Un outil d’IA peut vous aider ici. Demandez-lui de jouer un directeur pressé et de poser trois questions gênantes. Il ne se vexe pas, et il a tout son temps. En revanche, ne lui laissez pas **écrire** votre pitch : il aime les mots que tout le monde utilise déjà.
+
+%flux Un pitch en cinq soirs : Écrire > Lire à voix haute > Faire répéter > Se faire couper > Raccourcir
+
+!anglais “Elevator pitch” désigne exactement cela : une présentation le temps d’un trajet en ascenseur.
+! “What do you need from me?” est la meilleure réponse que l’on puisse recevoir. Ayez la vôtre prête.
+
+!attention Un pitch n’est pas une occasion d’exagérer parce que c’est court. « Il a toujours raison » tient en quatre mots et vous poursuivra quatre ans.
+
+!scene [Cinquième étage] Nestor s’est arrêté au troisième. Vingt-neuf secondes de plus. Clotilde a fini, il reste du silence. Elle ne le remplit pas. Ottilie regarde les boutons. « Douze, dit-elle enfin. Et si cela ne passe pas sous 18, vous arrêtez vraiment ? » « Vraiment. » Les portes s’ouvrent. Mme Lisette attend avec un cake. Elle avait entendu la cabine.
+
+?! Voici un mauvais pitch : « Bonjour, je suis Lucas, passionné de technologie. Notre plateforme innovante exploite l’IA pour optimiser l’expérience de lecture. Nous sommes leaders. Voilà, si vous avez des questions… » Le produit réel : un outil qui propose un livre aux enfants qui n’aiment pas lire, essayé dans deux bibliothèques. Réécrivez-le en 90 mots au plus.
+> « Mia a neuf ans et déteste lire. Elle a rendu quatre livres sans les ouvrir. Dans nos deux bibliothèques d’essai, quatre enfants sur dix font pareil. Nous leur posons trois questions, dont “quel est ton animal le plus bizarre ?”, et nous proposons trois livres. Sur 60 enfants, 34 ont fini le leur, contre 19 avant. Nous ne savons pas encore si l’effet dure. Pour le savoir, il nous faut six bibliothèques, de février à juin. Voulez-vous être la troisième ? »
+> Une enfant, un nombre, une solution, une preuve, un doute honnête, une demande.
+
+= Pitch : Présentation très courte dont le but est d’obtenir la suite, souvent un rendez-vous ou un essai.
+= Demande : Dernière phrase d’une présentation, qui dit ce que l’on veut, combien et jusqu’à quand.
+
+!retenir Cent mots, une personne, un nombre, un risque, une demande. On apprend la première et la dernière phrase. Et l’on sait se taire quand les portes s’ouvrent.
+
+# Dix images, pas une de plus | 5
+
+Prosper a préparé les diapositives. Il y en a soixante-trois. La première montre une fusée. La neuvième aussi, mais de dos. Gustave compte à voix basse. « À deux minutes l’une, nous finirons demain. » « Il y a des transitions très courtes », plaide Prosper.
+
+Une présentation aide des gens à décider. Tout ce qui ne sert pas à cela est de la décoration.
+
+## Dix diapositives, dix phrases
+
+| N° | Le titre, qui est une phrase | On montre |
+| 1 | Nous demandons douze techniciens jusqu’au 15 juin | La demande, rien d’autre |
+| 2 | Une panne sur cinq nous fait revenir | Faustin, la porte, un nombre |
+| 3 | Revenir nous coûte 216 000 euros par an | Un calcul en trois lignes |
+| 4 | Un assistant propose la pièce avant le départ | Un écran, en grand |
+| 5 | À l’essai, il a raison 78 fois sur 100 | Deux barres : 61, puis 78 |
+| 6 | Le projet se rembourse en neuf mois, vingt-cinq si nous sommes déçus | Un tableau, deux lignes |
+| 7 | Tout dépend d’une chose : que l’on s’en serve | Le point de bascule, 18,4 % |
+| 8 | Voici les trois risques et nos parades | Trois lignes, trois noms |
+| 9 | Nous avons écarté deux autres solutions | Deux lignes, deux raisons |
+| 10 | Dites oui aujourd’hui, nous commençons le 4 mai | La demande, encore, et la porte |
+
+Faites maintenant le **test des titres**. Lisez seulement la colonne du milieu, de haut en bas. Comprend-on toute l’histoire ? Oui. Alors les images peuvent tomber en panne, la présentation tient debout.
+
+## Un titre est une phrase
+
+| Titre qui dort | Titre qui parle |
+| « Contexte » | « Une panne sur cinq nous fait revenir » |
+| « Résultats » | « La bonne pièce sort 78 fois sur 100 » |
+| « Analyse financière » | « Remboursé en neuf mois » |
+| « Prochaines étapes » | « Nous commençons le 4 mai si vous dites oui » |
+
+Un titre-phrase a un avantage caché : il **vous oblige à savoir** ce que vous voulez dire. Si vous n’arrivez pas à l’écrire, la diapositive n’a pas de raison d’exister.
+
+? Votre graphique montre douze courbes. Que faire ?
++ N’en garder qu’une ou deux, celles qui prouvent le titre
+~ Agrandir l’écran
+~ Ajouter une légende en couleurs
+> Un graphique répond à une question. Les dix autres courbes répondent à des questions que personne n’a posées.
+
+## Montrer un nombre
+
+- **Une barre** pour comparer deux ou trois choses.
+- **Une courbe** pour montrer un changement dans le temps.
+- **Un tableau** pour des montants précis, cinq lignes au plus.
+- **Un grand chiffre seul** pour ce que l’on doit retenir.
+
+%barres Deux barres suffisent pour la diapositive 5 : Premier essai 61 % > Après nettoyage des fiches 78 %
+
+L’axe d’une barre commence à **zéro**. Le couper à 60 ferait croire que l’outil est devenu dix-huit fois meilleur. Gustave, qui a découvert un jour un axe coupé dans un journal, leur a écrit. Deux fois.
+
+## Douze minutes
+
+Le comité donne vingt minutes. Clotilde en prépare douze. Les huit autres appartiennent aux questions, et les questions sont le vrai rendez-vous.
+
+Elle garde aussi des **diapositives de secours**, après la dixième : le détail des coûts, l’exemple d’une erreur, le contrat. On ne les montre que si quelqu’un demande. Quand la question tombe et que la réponse s’affiche en deux secondes, toute la salle se détend.
+
+Prévoyez enfin la panne. Une feuille imprimée par personne, avec les dix titres et le tableau de l’argent. Le jour où l’écran refusera, vous aurez l’air très organisé.
+
+%flux Préparer une présentation : Écrire les dix titres > Les lire à la suite > Chercher une image par titre > Répéter en douze minutes > Imprimer une page
+
+!attention Les outils d’IA fabriquent des diapositives en quelques secondes. Elles sont jolies, et elles se ressemblent toutes. Donnez-leur vos dix titres, vérifiez chaque nombre, et enlevez les images qui ne prouvent rien. Une poignée de main devant un cerveau bleu n’a jamais convaincu un directeur financier.
+
+!scene [Bureau de Prosper] Il reste dix diapositives. Prosper contemple la corbeille de son ordinateur, où dorment cinquante-trois autres. « Même la fusée de dos ? » « Même elle », dit Clotilde. Il réfléchit. « Et en diapositive de secours ? » Elle soupire. La fusée devient la vingt-deuxième. Personne ne l’a jamais demandée. Il garde espoir.
+
+?! Écrivez les dix titres d’une présentation pour une bibliothèque qui veut acheter un outil de sous-titres automatiques pour ses conférences. Données : 24 conférences par an ; 900 spectateurs, dont 70 malentendants ; essai : 94 mots justes sur 100, 98 après relecture ; 2 100 euros par an.
+> 1. Nous demandons 2 100 euros par an pour sous-titrer nos 24 conférences.
+> 2. Mme Hoffmann est partie au bout de dix minutes : elle n’entendait pas.
+> 3. Soixante-dix personnes sont dans son cas chaque année.
+> 4. Un outil affiche les paroles sur un écran, en direct.
+> 5. À l’essai, 94 mots sur 100 sont justes, 98 après relecture.
+> 6. Cela coûte 30 euros par an et par personne aidée. (2 100 ÷ 70)
+> 7. Tout dépend du micro : sans bon son, le texte devient drôle.
+> 8. Trois risques : un nom écorché, un orateur opposé, une panne ; trois réponses.
+> 9. Nous avons écarté un interprète à chaque fois : 11 000 euros.
+> 10. Dites oui aujourd’hui, la conférence du 6 mars sera sous-titrée.
+
+= Titre-phrase : Titre de diapositive qui énonce l’idée au lieu d’annoncer un thème.
+= Diapositive de secours : Diapositive cachée à la fin, montrée seulement si une question l’appelle.
+
+!retenir Dix phrases, puis dix images. Les titres racontent tout seuls. Douze minutes pour parler, huit pour écouter, et la fusée en secours.
+
+# Les questions qui fâchent | 5
+
+La veille du comité, Faustin s’assied en face de Clotilde, croise les bras et prend une voix de directeur. « Et si on ne fait rien ? » Elle bafouille. « Et vos 130 euros, ils sortent d’où ? » Elle cherche. « Et ma fille, elle peut faire pareil avec son téléphone ? » « Tu as une fille ? » « Non, mais Ottilie en a une. »
+
+Les questions sont un cadeau. Celui qui interroge envisage de dire oui. Celui qui se tait a déjà la tête ailleurs.
+
+## Dix questions, dix réponses courtes
+
+| Question | Réponse de Clotilde |
+| « D’où vient ce nombre ? » | « Une heure cinquante à 56,20 euros, plus 27 euros de véhicule » |
+| « Et si cela se trompe ? » | « Un trajet de trop, comme aujourd’hui. Le technicien décide » |
+| « Et si nous ne faisons rien ? » | « 216 000 euros par an, et des clients qui se taisent puis partent » |
+| « Pourquoi pas plus de stock ? » | « 96 000 euros par an. Nous l’avons calculé » |
+| « Et les emplois ? » | « Moins de sous-traitance. Aucun poste ici. C’est écrit » |
+| « Pourquoi ce fournisseur ? » | « Meilleur à l’essai : 35 bonnes réponses sur 50, 2 inventées » |
+| « Et s’il disparaît ? » | « Nous avons testé l’export. Six mois de préavis » |
+| « Où vont nos données ? » | « En Europe. Sans nom de client » |
+| « Qui l’a demandé ? » | « Faustin. Il est là » |
+| « Vous êtes sûre ? » | « Non. C’est pourquoi nous demandons six semaines » |
+
+Chaque réponse tient en dix secondes. Si l’on veut plus, on demandera. Une réponse de trois minutes à une question de cinq mots donne l’impression que l’on cache quelque chose au milieu.
+
+## Quatre gestes
+
+1. **Laisser finir.** La vraie question est souvent dans les trois derniers mots.
+2. **Redire** en une phrase, si la question est longue. « Vous demandez si l’on peut arrêter en juin ? »
+3. **Répondre d’abord**, expliquer ensuite. « Oui. Le contrat le prévoit, à l’article 7. »
+4. **Vérifier.** « Est-ce que cela répond ? »
+
+? On vous pose une question dont vous ne connaissez pas la réponse. Que dites-vous ?
++ « Je ne sais pas. Je vous réponds demain avant midi »
+~ « C’est une excellente question », puis on parle d’autre chose
+~ Un nombre au hasard, avec assurance
+> « Je ne sais pas » une fois, avec une heure précise, augmente la confiance. Un nombre inventé la détruit toute, y compris pour les nombres vrais.
+
+## Reconnaître la question sous la question
+
+| On entend | On peut comprendre |
+| « C’est bien compliqué, tout cela » | « J’ai peur de ne pas suivre et que cela se voie » |
+| « On a déjà essayé en 2019 » | « J’ai été déçu, protégez-moi » |
+| « Nos techniciens sont-ils prêts ? » | « Mes techniciens m’en veulent déjà » |
+| « Le concurrent l’a-t-il ? » | « Aurai-je l’air en avance ou en retard ? » |
+
+On ne répond pas « Vous avez peur ». On répond à la peur, avec un fait. Pour « On a déjà essayé en 2019 » : « Oui, et j’ai lu le bilan. L’outil demandait douze minutes de saisie par panne. Celui-ci en demande zéro. »
+
+## L’adversaire honnête
+
+Dans chaque salle, quelqu’un est contre. Cherchez-le **avant**. Clotilde est allée voir Marcel, qui trouvait l’outil inutile. Elle lui a demandé de noter toutes les erreurs. Il en a trouvé onze, dont deux graves. Elle les a corrigées et l’a dit en réunion : « Marcel a trouvé onze erreurs. » Il est devenu le meilleur défenseur du projet, sur un ton de reproche.
+
+%flux Une réponse complète : Écouter jusqu’au bout > Redire > Répondre > Expliquer > Vérifier
+
+!attention Ne demandez jamais à un allié de poser une fausse question préparée. Cela se voit toujours, surtout quand l’allié s’appelle Prosper et qu’il lit la question sur sa main.
+
+!scene [Répétition, dix-neuf heures] « Dernière question, dit Faustin. Pourquoi vous ? » Clotilde réfléchit. « Parce que j’ai déjà raté une fois. La cabine bavarde. J’ai gardé la liste de tout ce que je n’avais pas demandé. » Faustin décroise les bras. « Gardez celle-là pour la fin », dit-il.
+
+?! Vous proposez un outil qui transcrit les réunions du conseil d’une association. Préparez les cinq questions les plus gênantes et une réponse de vingt-cinq mots au plus pour chacune.
+> **« Tout ce que je dis sera gardé ? »** Non. Le son est effacé après relecture du compte rendu, sous sept jours. Chacun peut demander une coupure.
+> **« Qui a accès ? »** Le secrétaire et la présidente. Personne d’autre, ni le fournisseur pour entraîner ses outils : c’est dans le contrat.
+> **« Et si quelqu’un refuse ? »** On n’enregistre pas. On prend des notes, comme avant.
+> **« Est-ce fiable ? »** À l’essai, quatre erreurs par page, surtout des noms. Une personne relit toujours.
+> **« Combien ? »** 14 euros par mois. Le secrétaire gagne trois heures par réunion.
+
+= Reformulation : Redire la question de l’autre avec ses propres mots pour vérifier que l’on a compris.
+= Objection : Raison donnée contre une proposition ; elle indique ce qui manque pour convaincre.
+
+!retenir On répond d’abord, on explique ensuite, en dix secondes. « Je ne sais pas, demain avant midi » est une bonne réponse. Et l’on va voir Marcel la veille.
+
+# Le comité du 14 avril | 5
+
+Quatorze avril, neuf heures. Salle du deuxième. Ottilie arrive par l’escalier, Gustave avec une enveloppe vide, Prosper avec une cravate à petites fusées. Achille distribue la feuille des dix titres. Voici ce qui s’est dit, presque mot pour mot. Lisez-le deux fois : une fois comme une pièce de théâtre, une fois avec un crayon.
+
+## La première minute
+
+**Clotilde.** « Nous demandons 24 000 euros et douze techniciens jusqu’au 15 juin. Voici pourquoi. Hier, Faustin est allé deux fois rue des Tanneurs… »
+
+**Ottilie.** « Hier ? »
+
+**Faustin.** « Hier. Un contacteur. Il était dans l’autre camionnette. »
+
+**Remarque.** Le fait est vrai, daté, et son témoin est dans la salle. Personne n’écoute plus son téléphone.
+
+## Le milieu
+
+**Gustave.** « 130 euros par trajet. Vous comptez le salaire. Mais je le paie de toute façon. »
+
+**Clotilde.** « C’est juste. Voilà pourquoi j’ai refait le calcul autrement. Nous achetons 1 100 heures de sous-traitance par an, à 72 euros. Le projet en libère 1 109. Cela donne 79 200 euros, contre 78 650 par l’autre chemin. J’ai gardé le plus petit. »
+
+**Gustave**, après un temps. « Continuez. »
+
+**Remarque.** C’était la question la plus dure de la journée. Elle avait été préparée pendant deux jours. Elle a duré vingt secondes.
+
+**Prosper.** « Avec les capteurs partout, on ferait encore mieux ! »
+
+**Clotilde.** « On perdrait 199 000 euros sur quatre ans. Le détail est à la page 2. En revanche, avec le contrat Disponibilité, le même capteur devient rentable. Je vous propose d’en parler en juin. »
+
+**Remarque.** Elle ne dit pas « mauvaise idée ». Elle donne le nombre, puis une place à l’idée. Prosper note « juin » avec soulagement.
+
+## Le moment difficile
+
+**Ottilie.** « En mars, vous étiez à 61. Vous aviez promis 75. »
+
+**Clotilde.** « Oui. Nous avons fermé la porte. Vingt-deux erreurs sur trente-neuf venaient de nos propres fiches. Nous les avons nettoyées, cela a pris vingt et un jours, et nous sommes à 78. »
+
+**Ottilie.** « Et si vous êtes à 19 en juin ? »
+
+**Clotilde.** « Alors nous arrêtons, et vous gardez des fiches propres. Nous aurons perdu 44 000 euros. »
+
+**Ottilie.** « Vous l’écrivez ? »
+
+**Clotilde.** « C’est écrit, à la dernière ligne. »
+
+? Pourquoi Clotilde dit-elle elle-même que l’on peut perdre 44 000 euros ?
++ Parce qu’Ottilie doit connaître le pire pour décider, et que l’entendre de Gustave serait plus gênant
+~ Par manque de confiance
+~ Parce que la loi l’y oblige
+> Le pire, annoncé calmement avec une sortie, rassure plus qu’un « tout ira bien ».
+
+## La décision
+
+**Ottilie.** « Faustin, vous le voulez, cet outil ? »
+
+**Faustin.** « Je l’ai déjà. Les autres le veulent. Sauf Marcel, qui veut surtout qu’on l’écoute. »
+
+**Ottilie.** « Bien. Oui pour douze techniciens. Oui pour 24 000 euros. Deux conditions. La porte est à 18, pas à 18 virgule quelque chose. Et Marcel est dans les douze. »
+
+Elle se lève. La réunion a duré dix-neuf minutes. Mme Thines écrit la décision **tout de suite**, la lit à voix haute, et chacun hoche la tête.
+
+| Ce qui est écrit | Exactement |
+| Décision | Étape 2 acceptée |
+| Moyens | 24 000 €, douze techniciens, dont Marcel |
+| Porte | Le 15 juin, moins de 18 deuxièmes visites sur 100 |
+| Si la porte est fermée | Arrêt, on garde les fiches |
+| Responsable | Clotilde Weyrich |
+| Prochain sujet | Contrat Disponibilité, en juin |
+
+## Ce qu’il faut observer
+
+1. La **demande** est dite trois fois : au début, à la fin, et sur le papier.
+2. Chaque chiffre a une **source** prête.
+3. L’échec de mars a été raconté **avant** d’être reproché, dans la note.
+4. Une idée écartée reçoit une **date**, pas une gifle.
+5. La décision est **écrite et lue** avant que l’on se lève.
+
+%flux Après un oui : Écrire > Lire à voix haute > Envoyer le jour même > Commencer la première tâche
+
+!attention Et si la réponse est non ? Demandez une seule chose : « Que faudrait-il pour que ce soit oui ? » La réponse est soit une liste de travail, soit un vrai non. Dans les deux cas, vous gagnez trois mois.
+
+!scene [15 juin, dix-huit heures] Achille lit le nombre. 17,5. Personne ne crie. Faustin regarde Marcel. « Une demi-panne de marge », dit Marcel. « J’ai tout noté. Il y a encore quatre erreurs. » Il sort sa liste. Ottilie passe la tête par la porte, voit le nombre, et redescend. On l’entend siffler dans l’escalier jusqu’au rez-de-chaussée.
+
+?! Rejouez la scène à trois ou quatre. Chacun reçoit un rôle : la personne qui demande, celle qui tient l’argent, celle qui décide, celle qui est contre. Le projet : un outil qui répond aux courriels d’une mairie (15 000 euros au départ, 5 000 par an, 30 % de courriels traités plus vite). Écrivez ensuite la décision en six lignes.
+> **Exemple de décision.** Décision : essai accepté, uniquement pour les questions d’horaires et de documents. Moyens : 5 000 euros sur les 15 000, deux agents volontaires, huit semaines. Porte : 9 réponses justes sur 10 et aucun courriel envoyé sans relecture. Si la porte est fermée : arrêt, on garde les réponses types. Responsable : la cheffe de l’accueil. Prochain sujet : les autres langues, en septembre.
+> Regardez ce que la personne « contre » a obtenu : la relecture obligatoire. Son objection a amélioré le projet.
+
+= Compte rendu de décision : Trace écrite de ce qui a été décidé, avec les moyens, la date et le responsable.
+= Décision sous condition : Accord valable seulement si un résultat fixé à l’avance est atteint.
+
+!retenir On annonce le pire avant les autres. On donne une date aux idées écartées. On écrit la décision avant de se lever. Et l’on siffle après, jamais avant.
+# Trois heures et quatorze pages | 5
+
+Achille passe un examen blanc. Le sujet fait quatorze pages : un texte, sept tableaux, une photo de tomate. Il commence par la photo. Une heure plus tard, il a colorié ses notes en quatre couleurs et n’a rien écrit. « J’ai tout surligné, dit-il. Maintenant, c’est comme si je n’avais rien surligné. »
+
+Une **étude de cas** vous donne une entreprise, des documents, et une question qui ressemble à la vraie vie : trop d’informations, et pas celle qu’il faut. On n’attend pas de vous une récitation. On attend une **décision défendue**.
+
+## Cinq temps
+
+| Temps | Durée sur 3 heures | Ce que l’on produit |
+| 1. Lire les questions, puis le texte | 25 minutes | Une liste : qui, quoi, combien |
+| 2. Trier et faire le plan | 20 minutes | Une demi-page |
+| 3. Calculer | 45 minutes | Des tableaux propres |
+| 4. Rédiger | 70 minutes | La copie |
+| 5. Relire | 20 minutes | Des unités, des titres, une décision |
+
+On lit **les questions d’abord**. Ensuite, chaque page du dossier vient répondre à quelque chose. Sinon, on tombe amoureux de la tomate.
+
+## Trier : utile, décor, piège
+
+- **Utile** : un nombre ou un fait qui sert à une question.
+- **Décor** : l’année de fondation, la couleur des camions.
+- **Piège** : un nombre qui a l’air utile et qui trompe.
+
+Voici les pièges les plus fréquents.
+
+| Piège | Comment le voir |
+| Un chiffre par mois à côté d’un chiffre par an | On écrit l’unité à côté de chaque nombre |
+| Un prix TTC mélangé à des prix hors taxe | On remet tout hors taxe |
+| Une moyenne qui cache deux mondes | On cherche le détail |
+| Une dépense déjà faite | On la barre |
+| L’avis d’un vendeur présenté comme un fait | On note « source : vendeur » |
+| Un gain en minutes | On demande ce que l’on en fait |
+
+? Le sujet précise que l’entreprise a déjà dépensé 30 000 euros pour un logiciel abandonné. Où va ce nombre ?
++ Dans le diagnostic, jamais dans le calcul du nouveau projet
+~ Dans la mise de départ
+~ On le retire des gains
+> C’est de l’argent perdu. Il raconte une histoire, il ne change pas le calcul.
+
+## Répondre comme on décide
+
+Pour chaque question, quatre morceaux.
+
+1. **La réponse**, en une phrase.
+2. **Le calcul ou le fait** qui la prouve.
+3. **La limite** : ce que l’on ne sait pas.
+4. **La conséquence** : donc, on fait quoi ?
+
+Le quatrième morceau vaut souvent la moitié des points. Un tableau SWOT sans « donc » est un tableau de musée.
+
+%flux Une réponse complète : Je réponds > Je prouve > Je limite > J’en tire une action
+
+## Une hypothèse se déclare
+
+Il manque toujours un nombre. Vous avez le droit de le supposer, à trois conditions : l’**écrire**, le **justifier** en une ligne, et dire **ce qui change** si vous vous trompez. « Je suppose que 60 % des techniciens utiliseront l’outil la première année, car c’est le taux constaté lors de l’essai. À 40 %, le délai passe à deux ans. »
+
+Le correcteur ne cherche pas votre nombre. Il cherche votre raisonnement.
+
+## La dernière demi-heure
+
+Relisez avec ces cinq questions.
+
+- Chaque nombre a-t-il une unité ?
+- Chaque tableau a-t-il un titre et un commentaire ?
+- Ai-je utilisé les mots du sujet, et les noms des personnes ?
+- Ai-je dit ce que je **refuse** de faire ?
+- La dernière phrase est-elle une décision ?
+
+!attention S’il vous reste cinq minutes et deux questions, écrivez les réponses en une phrase chacune, avec la formule que vous auriez utilisée. Une phrase juste rapporte des points. Une page blanche ne rapporte que du regret.
+
+!scene [Deuxième examen blanc] Achille lit les questions. Puis il plie la page de la tomate en deux et la range. Deux heures cinquante plus tard, il écrit : « Je recommande de ne pas acheter le robot. » Il pose son stylo, puis le reprend, et ajoute : « Avant quatre ans. » Faustin, qui surveille, trouve cela très bien dit.
+
+?! Classez ces informations en utile, décor ou piège, pour la question : « Faut-il acheter un outil de prévision des ventes ? » L’entreprise est née en 1962. Elle jette 8 % de sa production. Le vendeur annonce 40 % de gaspillage en moins. Le gérant aime la voile. Les ventes par jour existent depuis 2021. Un ancien logiciel a coûté 12 000 euros. Le loyer est de 3 000 euros par mois.
+> **Utile** : 8 % de pertes ; ventes par jour depuis 2021 (les données existent).
+> **Piège** : 40 % annoncé par le vendeur (à tester) ; 12 000 euros déjà dépensés (perdus, mais utiles pour comprendre la méfiance) ; le loyer, qui ne change pas avec ce projet.
+> **Décor** : 1962 et la voile. Sauf si le gérant part naviguer pendant l’installation.
+
+= Étude de cas : Sujet qui présente une entreprise et des documents, et qui demande une décision défendue.
+= Hypothèse déclarée : Nombre supposé, écrit et justifié, dont on dit l’effet s’il est faux.
+
+!retenir Les questions avant le texte. Utile, décor, piège. Je réponds, je prouve, je limite, j’agis. Et la dernière phrase est une décision.
+
+# Six petits cas : regarder | 5
+
+Faustin a rempli un bocal de papiers pliés. Sur chacun, un petit cas. « Dix minutes par papier. Tu tires, tu écris, on compare. » Achille plonge la main dedans. « Et si je tire deux fois le même ? » « Alors tu verras si tu as progressé. »
+
+Prenez une feuille. Répondez **avant** de lire la correction. Une réponse fausse écrite vaut dix réponses justes seulement pensées.
+
+## 1. Le glacier qui veut tout
+
+Givre & Fils vend des glaces dans trois villes. Le gérant écrit : « Notre stratégie : être les meilleurs, utiliser l’IA et plaire à tout le monde. » Il a 40 parfums, dont 28 font 9 % des ventes. Un tiers des clients vient pour les glaces sans lait. Personne d’autre n’en fait dans la région.
+
+?! Expliquez en deux phrases pourquoi ce n’est pas une stratégie. Proposez-en une, avec un renoncement. Puis donnez une question à laquelle l’IA pourrait répondre.
+> **Pourquoi** : elle ne choisit ni public ni avantage, et personne ne dirait le contraire. Une stratégie sans renoncement est un vœu.
+> **Proposition** : « Devenir la glace de ceux qui ne digèrent pas le lait, dans nos trois villes, avec 15 parfums. Nous arrêtons 25 parfums et nous n’ouvrons pas de quatrième boutique cette année. »
+> **Question pour l’IA** : combien de bacs de chaque parfum préparer demain, selon la météo et le jour ? Elle sert le choix : moins de parfums, jamais de rupture sur les bons.
+
+## 2. Deux études se disputent
+
+Une étude annonce : « 62 % des restaurants utilisent l’IA. » Une autre : « 8 % des restaurants utilisent l’IA. » La première a interrogé 210 lecteurs d’un magazine de technologie, en ligne. La seconde a tiré au sort 3 000 restaurants et demandait : « Payez-vous un outil d’IA pour votre établissement ? »
+
+?! Laquelle croyez-vous, pour quoi faire ? Peuvent-elles être vraies toutes les deux ? Écrivez la phrase à mettre dans une note de veille.
+> La **seconde** représente mieux les restaurants : tirage au sort, grand nombre, question précise. La première décrit des lecteurs déjà intéressés, qui ont répondu volontairement.
+> Elles peuvent être **vraies ensemble** : « utiliser » peut vouloir dire demander une recette à son téléphone. « Payer un outil » est un geste plus fort.
+> **Phrase** : « Environ un restaurant sur douze paie un outil d’IA (tirage au sort, 3 000 établissements). L’usage personnel des équipes est sans doute plus fréquent, mais nous n’avons pas de mesure fiable. »
+
+## 3. Le camping et ses nuits
+
+Nuits réservées au camping du Moulin, cette année puis l’an dernier.
+
+| Mois | Cette année | L’an dernier |
+| Avril | 120 | 110 |
+| Mai | 180 | 150 |
+| Juin | 240 | 220 |
+| Juillet | 420 | 430 |
+| Août | 450 | 470 |
+| Septembre | 210 | 160 |
+
+Le propriétaire dit : « Août est notre meilleur mois, il faut miser sur août. »
+
+?! Calculez la moyenne mobile sur trois mois, de mai à août, pour cette année. Comparez les deux années mois par mois. Que conseillez-vous ?
+> **Moyennes mobiles** : mai 180, juin 280, juillet 370, août 360.
+> **Comparaison** : total 1 620 contre 1 540, soit **+ 5 %**. Mais juillet recule de 2 % et août de 4 %. Mai gagne 20 %, septembre **31 %**.
+> **Conseil** : l’été est plein et ne grandit plus. La saison s’allonge. On soigne avril, mai et septembre : chauffage du bloc sanitaire, offre pour retraités et télétravail. Et l’on vérifie l’an prochain : deux années ne font pas encore une tendance.
+
+## 4. L’arrosoir breveté
+
+Achille a inventé un arrosoir qui prévient quand la plante a assez bu. Il l’a montré sur une vidéo publique il y a quatre mois. Il trouve un brevet européen dont la première revendication dit : « Récipient d’arrosage comprenant un capteur d’humidité **et** un bec dont l’ouverture se ferme automatiquement. » L’arrosoir d’Achille allume seulement une lampe.
+
+?! Achille peut-il encore déposer un brevet ? L’autre brevet le bloque-t-il ? Que lui conseillez-vous ?
+> **Déposer** : en Europe, sa propre vidéo publique détruit en principe la nouveauté. C’est très probablement trop tard. (Un conseil en propriété industrielle peut le confirmer.)
+> **L’autre brevet** : la revendication demande un capteur **et** un bec qui se ferme. L’arrosoir d’Achille n’a pas de bec automatique. À première lecture, il n’entre pas dedans. Un professionnel doit vérifier, et regarder si le brevet est encore payé dans le pays visé.
+> **Conseil** : protéger autrement. Déposer un nom et un dessin, garder secret le réglage du capteur, et vendre vite. La prochaine fois : d’abord le dépôt, ensuite la vidéo.
+
+## 5. Le robot qui plie le linge
+
+Un fabricant propose à un hôtel un robot plieur. En laboratoire, il plie 95 serviettes sur 100, toutes de la même marque. Dans un hôtel d’essai, pendant deux semaines, il en a plié 61 sur 100, et le personnel repassait derrière. Prix : 85 000 euros. L’hôtel plie 900 serviettes par jour.
+
+?! Placez le robot sur l’échelle de maturité de 1 à 9. Que faut-il demander avant d’acheter ? Quelle décision pour cette année ?
+> **Maturité** : environ **6**. Il a été montré dans un environnement réel, mais il n’y est pas fiable. On est loin de 9, qui veut dire « utilisé tous les jours, par des clients qui paient ».
+> **À demander** : trois hôtels clients à appeler ; un essai d’un mois avec **nos** serviettes ; le nombre de reprises à la main ; le délai de réparation ; le prix si l’on loue.
+> **Décision** : ne pas acheter. Proposer d’être hôtel pilote, gratuitement, avec une porte à 92 serviettes sur 100. Relire dans douze mois.
+
+## 6. Trois petits bruits
+
+Une pharmacienne note trois choses en un mois. Deux clients ont montré une ordonnance expliquée par un assistant d’IA, avec une erreur de dose. Un grossiste propose des commandes automatiques. Un collègue a fermé son rayon cosmétique.
+
+?! Pour chaque bruit, dites s’il mérite d’être suivi et comment. Puis écrivez une note de veille en cinq lignes sur le plus important.
+> **Ordonnances** : oui, d’urgence. Il touche à la santé et peut grandir vite. Suivi : compter les cas chaque semaine. **Commandes automatiques** : oui, sans hâte ; demander un essai. **Rayon fermé** : à noter ; un seul cas ne dit rien.
+> **Note.** Question : nos clients suivent-ils des conseils de dose donnés par une IA ? Fait : deux cas en un mois, une erreur de dose. Source : nos propres observations, à compter dès lundi. Ce que cela change : le comptoir doit demander « Où avez-vous lu cela ? ». Décision proposée : une affiche et une phrase pour toute l’équipe, bilan dans deux mois.
+
+? Vous avez raté trois cas sur six. Que faites-vous demain ?
++ Je relis les chapitres concernés, puis je refais ces trois cas sans regarder
+~ Je relis tout le livre depuis le début
+~ Je passe à la suite
+> On apprend là où l’on s’est trompé. Relire ce que l’on sait est agréable et inutile.
+
+!scene [Le bocal] Achille repose le papier du glacier. « Quinze parfums. Il va pleurer. » « Il pleurait déjà, dit Faustin. En jetant vingt-huit bacs. »
+
+= Cas court : Petit problème résolu en dix minutes pour entraîner un seul geste.
+
+!retenir Un vœu n’est pas une stratégie, une moyenne cache des mois, une vidéo peut tuer un brevet. Et l’on écrit sa réponse avant de lire l’autre.
+
+# Six petits cas : écouter et choisir | 5
+
+Deuxième bocal. Celui-ci a contenu des cornichons, et cela se sent. « Ici, dit Faustin, il y a des gens dans les papiers. » Achille renifle le premier. « Des gens au vinaigre. »
+
+Ces six cas portent sur les clients, les essais et les choix. Même règle : dix minutes, une réponse écrite, puis la correction.
+
+## 1. La cantine et ses trois publics
+
+Une société vend un outil qui prévoit le nombre de repas dans les écoles. Elle a envoyé la même brochure à tout le monde. Titre : « Précision de 94 %. » Personne n’a répondu.
+
+?! Qui utilise, qui paie, qui profite ? Écrivez une phrase d’accroche pour chacun.
+> **Utilise** : la cuisinière. « Sachez à neuf heures combien d’enfants mangeront à midi. »
+> **Paie** : la commune. « 11 repas jetés sur 100 aujourd’hui, 5 à l’essai : 18 000 euros par an pour quatre écoles. » (Les nombres viennent de l’essai, jamais de l’imagination.)
+> **Profitent** : les enfants et les parents. « Moins de restes, et l’argent retourne dans l’assiette. »
+> « 94 % » ne parle à personne. Pire, on se demande ce qui arrive aux 6 % restants. Restent-ils sans dessert ?
+
+## 2. Les questions qui soufflent la réponse
+
+Un étudiant prépare des entretiens avec des coiffeurs. Ses questions : « Aimeriez-vous gagner du temps ? » ; « Seriez-vous prêt à payer 30 euros pour une super application ? » ; « Vous perdez beaucoup de clients, non ? »
+
+?! Dites ce qui ne va pas, puis réécrivez les trois.
+> Les trois **soufflent** la réponse, et deux parlent d’un avenir imaginaire. Tout le monde répond oui, puis personne n’achète.
+> 1. « Racontez-moi votre journée de samedi dernier. Qu’est-ce qui vous a le plus agacé ? »
+> 2. « Pour quels outils payez-vous aujourd’hui ? Combien ? Lequel avez-vous arrêté, et pourquoi ? »
+> 3. « Le dernier client qui n’est pas venu : que s’est-il passé ensuite ? »
+> On demande du passé et des faits. Puis on se tait, ce qui est la partie difficile.
+
+## 3. Trois cercles pour une guitare
+
+Une application écoute les débutants et corrige leurs accords, en français et en luxembourgeois. Prix : 7 euros par mois. Hypothèses : environ 680 000 habitants au Luxembourg (à vérifier au Statec le jour de l’étude), 4 % jouent de la guitare, 35 % d’entre eux sont débutants et parlent une des deux langues. Deux écoles de musique partenaires comptent 900 élèves, et l’on espère en convaincre un sur cinq. L’équipe coûte 60 000 euros par an.
+
+?! Calculez les trois marchés en personnes et en euros par an. Le projet peut-il vivre ainsi ? Que proposez-vous ?
+> **Total** : 680 000 × 4 % = 27 200 personnes, × 84 euros = **2 284 800 euros**.
+> **Servi** : 35 % = 9 520 personnes, soit **799 680 euros**.
+> **Visé** : 900 ÷ 5 = 180 personnes, soit **15 120 euros**.
+> **Non**, 15 120 euros ne paient pas une équipe de 60 000. Il faudrait 715 abonnés avant même les coûts variables.
+> **Pistes** : ajouter l’allemand, l’anglais et le portugais ; viser la Grande Région ; vendre aux **écoles** plutôt qu’aux élèves. Les écoles servent alors de tête de pont, pas de marché final.
+
+## 4. Les chats du refuge
+
+Un refuge fait réécrire ses annonces par une IA pour 40 chats. En un mois, 55 % sont adoptés, contre 35 % le mois d’avant. Pour 40 autres chats, aux annonces inchangées, le taux est passé de 36 à 48 %. Le bénévole annonce : « + 20 points grâce à l’IA ! »
+
+?! Quel est l’effet réel ? Pourquoi les autres chats ont-ils progressé ? Est-ce prouvé ?
+> **Effet** : (55 − 35) − (48 − 36) = 20 − 12 = **8 points**, et non 20.
+> **Pourquoi** : c’était décembre, il y a eu un article dans le journal, ou les vacances. Quelque chose a touché **tous** les chats.
+> **Prouvé ?** Pas encore. 8 points sur 40 chats, cela fait trois chats. Le hasard peut faire autant. On continue deux mois, avec un tirage au sort des annonces, puis on conclut.
+> En attendant, on ne risque rien à garder les nouvelles annonces, si elles restent vraies. « Dort beaucoup » ne doit pas devenir « tempérament contemplatif ».
+
+## 5. L’hôtel et ses trois idées
+
+L’hôtel des Trois Ponts note ses idées de 1 à 5. Poids : gain × 3, facilité × 2, données × 2, sécurité × 1.
+
+\`\`\`feuille
+titre Trois idées pour un hôtel
+| Idée | Gain | Facilité | Données | Sécurité | Total |
+| Réponses aux avis | 2 | 5 | 5 | 4 | =B2*3+C2*2+D2*2+E2 |
+| Prévision des repas | 4 | 3 | 4 | 4 | =B3*3+C3*2+D3*2+E3 |
+| Réceptionniste vocal | 4 | 2 | 2 | 2 | =B4*3+C4*2+D4*2+E4 |
+\`\`\`
+
+?! Deux idées arrivent à égalité, avec 30 points. Comment décider sans tirer à pile ou face ? Que faire de la troisième ?
+> On **change un poids** pour voir. Avec le gain à 4, la prévision obtient 34 et les avis 32. Avec la facilité à 3, les avis repassent devant, 35 contre 33. Le classement dépend donc de ce que l’hôtel cherche cette année.
+> **Décision** : les avis tout de suite, en deux semaines, pour apprendre à peu de frais. La prévision des repas ensuite, car c’est elle qui rapporte.
+> **Réceptionniste vocal** : pas cette année. Les données manquent et l’erreur est très visible. On note ce qu’il faudrait pour y revenir : mille questions de clients écrites et classées.
+
+## 6. Taxis Margot
+
+Taxis Margot veut un outil qui attribue les courses aux 26 voitures. **Fabriquer** : 35 000 euros, puis 12 000 euros par an. **Acheter** : 4 000 euros, puis 1 100 euros par mois.
+
+?! Comparez sur trois et cinq ans. Au bout de combien d’années fabriquer devient-il moins cher ? Que choisissez-vous, et quelles trois lignes ajoutez-vous au contrat ?
+> **Trois ans** : fabriquer 71 000 euros, acheter 4 000 + 39 600 = **43 600 euros**. **Cinq ans** : 95 000 contre 70 000.
+> **Croisement** : l’écart de départ est de 31 000 euros. Acheter coûte 1 200 euros de plus par an. 31 000 ÷ 1 200 = 25,8 ans. Les voitures rouleront sans doute toutes seules avant.
+> **Choix** : acheter. Attribuer des courses n’est pas ce qui rend Margot différente. Son avantage, ce sont ses chauffeurs qui portent les valises.
+> **Contrat** : export de toutes les courses dans un format ouvert, essayé une fois par an ; préavis de trois mois ; hausse de prix plafonnée.
+
+? Dans quel cas Margot devrait-elle fabriquer ?
++ Si l’attribution des courses devenait la raison pour laquelle on la choisit
+~ Si un cousin sait programmer
+~ Dès qu’elle a 35 000 euros
+> On fabrique ce qui nous rend différents. On achète le reste. Le cousin peut quand même venir manger dimanche.
+
+!scene [Le bocal, suite] Il ne reste qu’un papier au fond. Achille le déplie. « Bravo. Va te laver les mains. » C’est l’écriture de Faustin.
+
+= Effet net d’un essai : Progrès du groupe essayé, moins le progrès du groupe de comparaison.
+
+!retenir Trois publics, trois phrases. Du passé, pas des promesses. Le progrès des autres se retire. Et l’on fabrique seulement ce qui nous rend différents.
+
+# Six petits cas : compter | 5
+
+Le troisième bocal appartient à Gustave. Il est propre, étiqueté, et les papiers sont numérotés. « Une calculatrice, une feuille, pas de musique. » Achille retire un écouteur. « C’était un podcast sur les intérêts composés », tente-t-il. Gustave manque de sourire.
+
+Dix minutes par cas. Posez les calculs, écrivez les unités, et finissez toujours par une phrase qui décide.
+
+## 1. L’assistant de recettes
+
+Une application répond à des questions de cuisine. Chaque question envoie 3 500 jetons et en reçoit 700. Tarif : 1 euro le million envoyé, 5 euros le million reçu. Abonnement : 5 euros par mois. Autres coûts par client : 0,35 euro de paiement, 0,25 euro d’hébergement. Un client moyen pose 60 questions par mois. Mme Roussin, passionnée, en pose 900.
+
+?! Calculez le coût d’une question, la marge brute sur un client moyen et sur Mme Roussin. À partir de combien de questions perd-on de l’argent ? Que proposez-vous ?
+> **Une question** : 0,0035 + 0,0035 = **0,007 euro**.
+> **Client moyen** : 60 × 0,007 = 0,42 ; total 1,02 euro ; marge 3,98 euros, soit **80 %**.
+> **Mme Roussin** : 6,30 + 0,60 = 6,90 euros ; on perd **1,90 euro** par mois.
+> **Limite** : (5 − 0,60) ÷ 0,007 = 628 questions.
+> **Proposition** : 300 questions comprises, puis un petit supplément, ou un modèle moins cher pour les questions simples. Et inviter Mme Roussin à écrire des recettes : elle en sait visiblement long.
+
+## 2. Le détecteur de fuites
+
+Un boîtier surveille l’eau d’un immeuble. Il coûte 6 euros par mois, plus 5 euros de part d’équipe. Le concurrent vend 24 euros. Dans un immeuble ordinaire, une fuite grave arrive 3 fois sur 100 par an et coûte 4 200 euros. L’assureur accorde 90 euros de remise par an.
+
+?! Trouvez le plancher, le repère et le plafond. Quel prix proposez-vous ? Que change un immeuble ancien, où la fuite arrive 8 fois sur 100 ?
+> **Plancher** : 11 euros. **Repère** : 24 euros. **Plafond** : 4 200 × 3 % = 126 euros par an, plus 90, soit 216 euros par an, donc **18 euros par mois**.
+> Surprise : le plafond est **sous** le prix du concurrent. À 24 euros, l’immeuble ordinaire paie plus que ce qu’il y gagne en moyenne. On proposerait 14 euros.
+> **Immeuble ancien** : 4 200 × 8 % = 336, plus 90, soit 426 euros par an, donc **35,50 euros par mois**. Un prix de 22 euros laisse à chacun une bonne part.
+> **Décision** : commencer par les immeubles anciens. La cible fixe le prix autant que le produit.
+
+## 3. La boîte de plantes
+
+Chaque mois, les abonnés reçoivent une plante. Prix : 26 euros, coûts : 15 euros. 10 % partent chaque mois. Gagner un abonné coûte 75 euros. Un conseiller d’IA, « Pourquoi ma fougère boude », coûterait 0,30 euro par mois et par abonné. À l’essai, les départs tombent à 7 %.
+
+?! Calculez la valeur d’un abonné, le rapport avec son coût et le délai pour récupérer la dépense. Refaites avec le conseiller. Que décidez-vous ?
+> **Sans** : marge 11 euros ; valeur 11 ÷ 0,10 = **110 euros** ; rapport 110 ÷ 75 = 1,5 ; récupération 75 ÷ 11 = 6,8 mois.
+> **Avec** : marge 10,70 euros ; valeur 10,70 ÷ 0,07 = **153 euros** ; rapport 2,0 ; récupération 7 mois.
+> **Décision** : oui au conseiller, il ajoute 43 euros de valeur pour quelques centimes. Mais 2,0 reste sous le repère de 3. Il faut aussi trouver des abonnés moins chers : offrir une bouture à celui qui amène un ami, par exemple.
+> **Limite** : l’essai a-t-il comparé deux groupes, sur combien de mois ? À vérifier avant de fêter la fougère.
+
+## 4. La laverie
+
+Coûts fixes : 3 100 euros par mois. Un lavage : 6 euros, dont 1,70 euro de coûts. On en vend 900 par mois. Un outil prévient avant les pannes : 120 euros par mois, et chaque lavage coûte 0,15 euro de moins.
+
+?! Calculez le seuil et la marge de sécurité, sans l’outil puis avec. L’outil vaut-il la peine ?
+> **Sans** : marge 4,30 ; seuil 3 100 ÷ 4,30 = **721 lavages** ; sécurité (900 − 721) ÷ 900 = 20 % ; résultat 900 × 4,30 − 3 100 = 770 euros.
+> **Avec** : marge 4,45 ; seuil 3 220 ÷ 4,45 = **724 lavages** ; résultat 900 × 4,45 − 3 220 = 785 euros.
+> **Conclusion** : 15 euros de mieux par mois. C’est l’épaisseur du trait. L’outil ne se justifie que s’il évite des machines **arrêtées**. Trente lavages sauvés par mois ajoutent 133 euros, et la réponse devient oui. Il faut donc compter les heures d’arrêt avant de décider.
+
+## 5. Deux machines à relier
+
+Un atelier de reliure choisit entre deux machines à 30 000 euros. A rapporte 14 000 euros nets par an, trois ans de suite. B rapporte 6 000, puis 14 000, puis 25 000 euros, si un gros contrat est signé la troisième année.
+
+?! Calculez les deux VAN à 8 %. Refaites B avec 20 000 euros la troisième année. Que recommandez-vous ?
+> **A** : 14 000 × 2,5771 − 30 000 = **6 079 euros**.
+> **B** : 5 556 + 12 003 + 19 846 − 30 000 = **7 405 euros**.
+> **B prudente** : 5 556 + 12 003 + 15 877 − 30 000 = **3 436 euros**.
+> **Recommandation** : A. B ne gagne que si le contrat arrive, avec 1 300 euros d’avance seulement. On change d’avis si le client signe **avant** l’achat.
+
+## 6. L’auberge et le coup de pouce
+
+Une auberge de jeunesse de 22 salariés veut un outil de réservation et de prévision. Mise : 24 000 euros hors taxe. Coûts : 4 000 euros par an. Gains : prudent 9 000, normal 16 000, heureux 22 000 euros par an. Une aide de 70 % est possible.
+
+?! Calculez le net et la VAN sur trois ans à 8 % dans les trois mondes, sans puis avec l’aide. Quelle phrase écrivez-vous à la direction ?
+> **Net** : 5 000, 12 000 et 18 000 euros.
+> **VAN sans aide** : − 11 115, + 6 925, + 22 388 euros.
+> **Aide** : 16 800 euros, il reste 7 200 euros. **VAN avec aide** : + 5 685, + 23 725, + 39 188 euros (en comptant l’aide dès le départ, ce qui est un peu flatteur).
+> **Phrase** : « Le projet est bon dans le cas normal, même sans aide. L’aide nous protège si les résultats déçoivent. Nous déposons la demande, nous attendons l’accord, et nous avançons 24 000 euros. Aucune signature d’ici là. »
+
+? Quel est le point commun des six corrections ?
++ Elles se terminent par une décision, pas par un nombre
+~ Elles utilisent toutes la VAN
+~ Elles sont toutes positives
+> Un nombre sans phrase laisse le travail au lecteur. Et le lecteur est pressé.
+
+!scene [Bureau de Gustave] Achille rend sa feuille. Gustave la parcourt, un crayon à la main. Il ne corrige rien. Au bas de la page, il dessine une toute petite locomotive. Achille la montrera à sa grand-mère. C’est la plus haute note de la maison.
+
+= Phrase de décision : Dernière ligne d’un calcul, qui dit ce que l’on fait grâce au résultat.
+
+!retenir Une unité par nombre, une phrase par résultat. Le client gourmand, la cible, le seuil, l’année qui manque : les pièges sont toujours aux mêmes endroits.
+
+# Sujet : Traductions Babelou | 5
+
+Trois heures, calculatrice autorisée, dictionnaire inutile. Joséphine Babelou dirige une agence de traduction à Luxembourg. Sur son bureau, un perroquet en bois et une lettre de son meilleur client. La lettre commence par « Suite à vos excellents services » et finit par « moins vingt-cinq pour cent ».
+
+Installez-vous comme pour l’examen. Lisez les **questions**, puis les documents. La correction est au chapitre suivant. Elle attendra.
+
+## La situation
+
+Traductions Babelou existe depuis 1994. Elle emploie **24 traducteurs** et neuf autres personnes. Elle travaille en onze langues pour des banques, des études de notaires, des industriels et des sites de vente. Son chiffre d’affaires est de **3,6 millions d’euros**.
+
+Depuis deux ans, les commandes de textes simples fondent. Les clients utilisent des outils d’IA, souvent gratuits. Certains rappellent ensuite, un peu gênés. Une banque a envoyé à 12 000 clients une lettre où « intérêts à taux variable » était devenu « passions qui changent ».
+
+Célestin, traducteur de contrats, trente ans de maison et trente dictionnaires, résume : « La machine traduit très bien ce qui n’a pas d’importance. »
+
+## Document 1 : les ventes
+
+| Textes | Mots par an | Prix du mot | Ventes | Évolution par an |
+| Courants : sites, notices, courriels | 16 000 000 | 0,10 € | 1 600 000 € | − 25 % |
+| Techniques et financiers | 7 000 000 | 0,18 € | 1 260 000 € | − 4 % |
+| Juridiques et assermentés | 2 000 000 | 0,37 € | 740 000 € | + 3 % |
+| Total | 25 000 000 | 0,144 € en moyenne | 3 600 000 € | − 17 % en mots |
+
+## Document 2 : les dépenses
+
+| Dépense | Par an |
+| 24 traducteurs | 1 488 000 € |
+| Traducteurs indépendants, 10 millions de mots courants à 0,06 € | 600 000 € |
+| Bureaux, gestion, vente, outils | 1 150 000 € |
+| Total | 3 238 000 € |
+
+## Document 3 : ce que disent douze clients
+
+- « Pour nos notices, l’outil gratuit suffit. Presque. »
+- « Je ne peux pas mettre un contrat secret dans un outil inconnu. »
+- « Nous avons traduit nous-mêmes, puis payé un avocat pour réparer. »
+- « Ce que je vous achète, c’est quelqu’un à qui téléphoner si c’est faux. »
+- « Votre délai de quatre jours est devenu très long. »
+
+Neuf clients sur douze parlent de **secret** ou de **responsabilité**. Deux parlent de prix.
+
+## Document 4 : les atouts cachés
+
+L’agence possède 31 ans de traductions validées : 40 millions de phrases en deux langues, rangées par client. Les contrats autorisent l’usage de ces phrases **pour le client concerné**, et pour lui seul.
+
+## Document 5 : le projet « Trois sceaux »
+
+Joséphine imagine trois offres. **Sceau blanc** : traduction par une machine, dans un espace privé, sans relecture. **Sceau bleu** : machine, puis relecture par un traducteur. **Sceau rouge** : traduction signée, avec responsabilité et assurance.
+
+| Donnée | Départ | Année 1 | Année 2 | Année 3 |
+| Mise | 180 000 € | 0 € | 0 € | 0 € |
+| Coûts de l’outil et du contrôle | 0 € | 66 000 € | 66 000 € | 66 000 € |
+| Mots bleus | 0 | 3 000 000 | 5 000 000 | 6 000 000 |
+| Mots rouges en plus | 0 | 200 000 | 600 000 | 1 000 000 |
+
+Marge par mot : 0,035 euro pour le bleu, 0,16 euro pour le rouge supplémentaire. Le sceau blanc est vendu à prix coûtant pour attirer. Taux : 8 %.
+
+## Les questions
+
+| N° | Question | Points |
+| 1 | Que deviennent les ventes dans trois ans si rien ne change ? Commentez. | 5 |
+| 2 | Faites un diagnostic en quatre cases, avec un « donc ». | 6 |
+| 3 | À quelle cible et avec quelle promesse Babelou doit-elle parler ? | 5 |
+| 4 | Décrivez le modèle économique des trois sceaux. | 6 |
+| 5 | Calculez le délai, la VAN et le point de bascule du projet. | 8 |
+| 6 | Quels sont les trois risques principaux, et vos parades ? | 5 |
+| 7 | Rédigez la note de décision, en une page. | 5 |
+
+? Avant de commencer : quel document allez-vous relire deux fois ?
++ Le document 3, car il dit pourquoi les clients paient encore
+~ Le document 1, car il a le plus de chiffres
+~ Aucun, on a le temps
+> Les ventes racontent la chute. Les clients racontent la sortie. Le reste de la copie dépend de cette page.
+
+!attention Un piège se cache dans le document 4. Un autre dans la baisse moyenne du document 1. Si vous ne les voyez pas maintenant, vous les verrez dans la correction, ce qui est moins agréable.
+
+?! Rédigez votre copie complète avant de tourner la page. Notez l’heure de début et l’heure de fin.
+> Votre copie doit contenir au moins : trois tableaux, six « donc », deux hypothèses déclarées, une VAN, un point de bascule et une demande datée. Si l’un d’eux manque, il vous reste peut-être dix minutes.
+
+= Assermenté : Qualité d’un traducteur qui a prêté serment devant une autorité et dont la traduction a une valeur officielle.
+
+!scene [Bureau de Joséphine] Célestin entre avec un dictionnaire sous chaque bras. « Alors, on nous remplace ? » Joséphine tourne la lettre du client entre ses doigts. « Une partie de nous. Reste à choisir laquelle avant qu’on ne choisisse pour nous. »
+
+!retenir Les questions d’abord, les clients ensuite, les calculs après. Et l’on n’ouvre pas la correction avant d’avoir écrit la dernière phrase.
+
+# Corrigé : Traductions Babelou | 5
+
+Joséphine lit les copies. Elle en pose une à part. L’auteur a écrit : « Babelou ne vend pas des mots. Elle vend quelqu’un à qui téléphoner. » Célestin la relit deux fois. « Celui-là, dit-il, je veux bien qu’il me remplace. »
+
+Comparez votre copie, question par question. Comptez vos points **sans pitié**, puis relisez les passages manqués le lendemain.
+
+## Question 1 : si rien ne change (5 points)
+
+\`\`\`feuille
+titre Babelou dans trois ans, sans rien faire
+| Textes | Aujourd’hui | Évolution | Année 1 | Année 2 | Année 3 |
+| Courants | 1 600 000 € | -25 % | =B2*(1+$C2) {€} | =D2*(1+$C2) {€} | =E2*(1+$C2) {€} |
+| Techniques | 1 260 000 € | -4 % | =B3*(1+$C3) {€} | =D3*(1+$C3) {€} | =E3*(1+$C3) {€} |
+| Juridiques | 740 000 € | 3 % | =B4*(1+$C4) {€} | =D4*(1+$C4) {€} | =E4*(1+$C4) {€} |
+| Total | =SOMME(B2:B4) {€} | ensemble | =SOMME(D2:D4) {€} | =SOMME(E2:E4) {€} | =SOMME(F2:F4) {€} |
+\`\`\`
+
+Les ventes passent de 3 600 000 à environ **2 598 000 euros**, soit **− 28 %**.
+
+%courbes Les ventes si rien ne change :: milliers d’euros
+| Année | Courants | Techniques | Juridiques |
+| 0 | 1600 | 1260 | 740 |
+| 1 | 1200 | 1210 | 762 |
+| 2 | 900 | 1161 | 785 |
+| 3 | 675 | 1115 | 809 |
+
+**Le piège** : appliquer − 17 % à tout. On obtiendrait 2 058 000 euros, et surtout la mauvaise conclusion. La moyenne cache un métier qui s’effondre, un qui résiste et un qui **grandit**. **Donc** on ne sauve pas « la traduction ». On choisit laquelle.
+
+Le résultat actuel est de 3 600 000 − 3 238 000 = 362 000 euros. Les ventes perdraient un million. Les 600 000 euros d’indépendants baisseraient aussi, mais pas les bureaux ni les salaires. **La maison perdrait de l’argent dès la deuxième année**, à moins d’agir.
+
+## Question 2 : le diagnostic (6 points)
+
+| Case | Les faits du dossier |
+| Forces | Textes juridiques en hausse ; 31 ans de phrases validées ; des traducteurs qui signent |
+| Faiblesses | 44 % des ventes dans les textes courants ; délai de quatre jours |
+| Opportunités | Neuf clients sur douze cherchent le secret et un responsable |
+| Menaces | Outils gratuits ; − 25 % par an ; clients qui traduisent eux-mêmes |
+
+**Donc** : utiliser la force (des gens qui signent) sur l’opportunité (la peur de l’erreur). Et sortir calmement des textes courants, au lieu de baisser les prix. Une baisse de 30 % coûterait 480 000 euros sur ce rayon, plus que tout le bénéfice.
+
+L’agence a-t-elle des concurrents nouveaux ? Oui, et le plus dangereux est le **client lui-même**, avec un outil gratuit. C’est un produit de remplacement, au sens de Porter.
+
+## Question 3 : cible et promesse (5 points)
+
+**Cible principale** : études de notaires, avocats, banques, assurances du Luxembourg. Elles ont des textes secrets, des délais courts et beaucoup à perdre. **Cible refusée** : les sites de vente, qui cherchent seulement le prix.
+
+**Promesse** : « Pour les études et les banques qui signent en plusieurs langues, Babelou traduit vite et dans un espace fermé. Quand c’est important, un traducteur signe et répond de chaque mot. »
+
+**Preuves à préparer** : l’assurance professionnelle, l’hébergement en Europe, un délai de 24 heures mesuré, trois clients d’accord pour témoigner.
+
+## Question 4 : le modèle des trois sceaux (6 points)
+
+| Sceau | On paie quoi ? | Rôle dans la maison |
+| Blanc | L’accès à une machine privée, à prix coûtant | Faire venir, remplacer l’outil gratuit |
+| Bleu | Le mot relu | Garder les textes techniques, vite |
+| Rouge | La signature et la responsabilité | Gagner sa vie |
+
+On attendait trois remarques.
+
+1. Le blanc **ne rapporte rien** et coûte à chaque usage. Il faut une limite par client, sinon il devient une fuite.
+2. Le bleu a besoin de traducteurs qui **relisent**. C’est un autre métier. Il fatigue, il se paie et il s’apprend.
+3. Les phrases du document 4 améliorent la machine **pour le client à qui elles appartiennent**. Les vendre ou les mélanger entre clients est interdit par contrat. C’était le second piège. Beaucoup de copies ont vendu les phrases dès la première page.
+
+## Question 5 : les comptes (8 points)
+
+\`\`\`feuille
+titre Le projet « Trois sceaux »
+| Ligne | Départ | Année 1 | Année 2 | Année 3 |
+| Mots bleus | 0 | 3 000 000 | 5 000 000 | 6 000 000 |
+| Mots rouges en plus | 0 | 200 000 | 600 000 | 1 000 000 |
+| Marge | 0 € | =C2*0,035+C3*0,16 {€} | =D2*0,035+D3*0,16 {€} | =E2*0,035+E3*0,16 {€} |
+| Coûts | -180 000 € | -66 000 € | -66 000 € | -66 000 € |
+| Somme | =B4+B5 {€} | =C4+C5 {€} | =D4+D5 {€} | =E4+E5 {€} |
+| Cumul | =B6 {€} | =B7+C6 {€} | =C7+D6 {€} | =D7+E6 {€} |
+| Valeur à 8 % | =B6 {€} | =C6/1,08 {€} | =D6/1,08^2 {€} | =E6/1,08^3 {€} |
+| VAN, qui s’accumule | =B8 {€} | =B9+C8 {€} | =C9+D8 {€} | =D9+E8 {€} |
+\`\`\`
+
+- **Sommes** : 71 000, 205 000, puis 304 000 euros.
+- **Délai** : après un an, il reste 109 000 euros à couvrir. 109 000 ÷ 205 000 = 0,53. Donc **1,5 an**, environ dix-huit mois.
+- **VAN** : environ **302 800 euros**.
+
+**Le point de bascule.** Les marges valent aujourd’hui 652 900 euros. Il faut couvrir 180 000 + 66 000 × 2,5771 = 350 100 euros. 350 100 ÷ 652 900 = **54 %**. « Cela vaut la peine tant que nous vendons au moins 54 % de ce qui est prévu. »
+
+Avec la **moitié** des ventes, la VAN devient − 23 600 euros. Le projet est bon, mais il n’est pas à l’épreuve de tout. **Donc** on essaie avant de tout dépenser.
+
+? Une copie annonce : « VAN de 400 000 euros ». D’où vient l’erreur ?
++ Elle a additionné les sommes sans les ramener à aujourd’hui
+~ Elle a oublié la mise
+~ Elle a utilisé 8 % deux fois
+> 71 000 + 205 000 + 304 000 − 180 000 = 400 000. C’est le total, pas la VAN. Deux points perdus pour une division.
+
+## Question 6 : trois risques (5 points)
+
+| Risque | Parade |
+| Une erreur part sous sceau rouge | Double lecture, liste de mots sensibles, assurance vérifiée |
+| Les traducteurs partent, ou relisent sans attention | Les associer au choix de l’outil, limiter les heures de relecture, payer le métier |
+| Un texte secret sort de la maison | Espace fermé, contrat sans entraînement, un client à la fois |
+
+On accepte aussi : la dépendance au fournisseur, ou des clients qui restent au sceau blanc.
+
+## Question 7 : la note (5 points)
+
+**Demande.** 45 000 euros et six traducteurs volontaires, du 1er février au 30 avril, pour essayer les sceaux bleu et rouge avec huit études et deux banques.
+
+**Problème.** Nos textes courants perdent 25 % par an. Sans rien faire, nous vendrons 28 % de moins dans trois ans.
+
+**Solution.** Trois sceaux : une machine privée, une machine relue, une traduction signée.
+
+**Preuve.** Neuf clients sur douze paient pour le secret ou la responsabilité. Il nous manque la preuve qu’ils paieront le **rouge** plus souvent. C’est le but de l’essai.
+
+**Argent.** Mise totale 180 000 euros, retour en dix-huit mois, VAN de 302 800 euros. Avec la moitié des ventes : − 23 600 euros. Bascule : 54 %.
+
+**Risques.** Erreur signée, fatigue des relecteurs, fuite d’un texte. Chacun a sa parade et son responsable.
+
+**Autres choix.** Baisser les prix de 30 % : 480 000 euros perdus. Vendre nos phrases : interdit. Ne rien faire : voir plus haut.
+
+**Porte, le 30 avril.** 250 000 mots bleus et 20 000 mots rouges vendus, aucune erreur grave. Sinon, nous arrêtons et gardons l’outil privé pour nous.
+
+%flux Le raisonnement de la bonne copie : Trois métiers, pas un > Un public qui a peur de l’erreur > Trois sceaux > 54 % > Un essai
+
+?! Donnez-vous une note sur 40, puis écrivez trois phrases : ce que j’ai bien fait, ce que j’ai oublié, ce que je ferai autrement au prochain sujet.
+> Plus de 32 : passez au sujet suivant dès demain. Entre 20 et 32 : refaites la question la plus faible, sans regarder. Moins de 20 : relisez le chapitre de méthode, puis refaites ce sujet dans une semaine. Il n’aura pas bougé. Vous, si.
+
+= Relecture d’une traduction automatique : Correction par une personne d’un texte traduit par une machine. En anglais, « post-editing ».
+
+!scene [Bureau de Joséphine] Elle répond au meilleur client. Pas de remise. Trois sceaux, et une phrase : « Pour vos notices, le blanc suffit. Pour vos contrats, vous aurez mon numéro. » Il rappelle le soir même. « Le rouge, dit-il. Et… pour les passions qui changent, c’était nous. » « Je sais », dit-elle.
+
+!retenir On ne sauve pas une moyenne, on choisit un métier. On vérifie à qui appartiennent les données. Et la VAN se raconte avec son point de bascule.
+# Sujet : les Serres du Kiischpelt | 5
+
+Félicien cultive des tomates sous verre, dans le nord du pays, là où l’hiver ne plaisante pas. Il leur parle. « Elles ne répondent pas, mais elles rougissent », dit-il à chaque visiteur. Personne n’a jamais trouvé quoi répondre non plus. Ce matin, trois vendeurs l’attendent dans la cour, avec trois brochures.
+
+Second sujet complet. Trois heures. Il est différent du premier : ici, on ne transforme pas un métier. On **choisit entre trois investissements**, avec peu d’argent.
+
+## La situation
+
+Les Serres du Kiischpelt emploient **18 personnes** sur deux hectares de verre. Elles produisent 1 040 tonnes de tomates par an, vendues 1,55 euro le kilo à quatre chaînes de magasins et à des cantines. Ventes : 1 612 000 euros. Résultat : 71 000 euros. La caisse contient 110 000 euros, dont 40 000 doivent toujours rester disponibles.
+
+Trois soucis reviennent.
+
+- **La prévision.** Chaque lundi, Félicien annonce aux magasins la récolte de la semaine suivante. Il se trompe de 18 % en moyenne. S’il annonce trop peu, des tomates restent. S’il annonce trop, il doit acheter ailleurs pour tenir parole.
+- **Le chauffage.** Les serres consomment 5 600 mégawattheures par an, à 62 euros. Cela fait 347 200 euros, un cinquième des ventes.
+- **Les bras.** De mars à octobre, il manque toujours quatre personnes pour cueillir.
+
+## Document 1 : les pertes de l’année
+
+| Ligne | Quantité | Prix | Montant |
+| Tomates perdues, 7 % de la récolte | 72,8 tonnes | 1,55 €/kg | 112 840 € |
+| Achats de dépannage | 45 tonnes | 2,40 €/kg | 108 000 € |
+| Revente de ces achats | 45 tonnes | 1,55 €/kg | 69 750 € |
+
+## Document 2 : trois offres
+
+| Projet | Mise | Coûts par an | Promesse du vendeur |
+| A. Prévision par caméras et météo | 52 000 € | 14 500 € | Pertes de 7 à 4 % ; dépannage divisé par deux |
+| B. Chauffage réglé par une IA | 95 000 € | 9 000 € | 11 % d’énergie en moins |
+| C. Robot de cueillette | 420 000 € | 22 000 € | 96 000 € de travail de saison en moins |
+
+## Document 3 : ce que l’on sait des promesses
+
+- **A** : essai de huit semaines sur un quart de serre. L’erreur de prévision passe de 18 à 9 %. Sur le reste, elle est restée à 17 %.
+- **B** : aucun essai. Le vendeur cite deux serres aux Pays-Bas, modernes et mieux isolées.
+- **C** : démonstration filmée. 72 tomates sur 100 cueillies sans marque. Une personne en réussit 97.
+
+## Document 4 : ce qui entoure
+
+- Félicien note tout depuis **six ans** dans des cahiers : récolte, température, maladies. Balthazar, son neveu, en a recopié deux.
+- Les capteurs de la serre appartiennent à un fournisseur. Les données sont visibles, mais pas exportées.
+- Le prix de l’énergie a varié de 41 à 118 euros le mégawattheure en quatre ans.
+- Une chaîne de magasins cherche un producteur dont les livraisons sont « justes à 10 % près ». Elle prendrait 60 tonnes de plus.
+- Un vendeur précise : « Signez ce soir, on demandera l’aide de l’État après. »
+
+## Les questions
+
+| N° | Question | Points |
+| 1 | Quel est le vrai problème ? Reformulez-le en une phrase. | 4 |
+| 2 | Quelle confiance accorder à chaque promesse ? | 6 |
+| 3 | Calculez le net, le délai et la VAN sur 4 ans, à 8 %, des trois projets. | 9 |
+| 4 | Que devient le projet B si le prix de l’énergie change ? | 5 |
+| 5 | Quelles questions de données et de droit faut-il régler ? | 5 |
+| 6 | Comment financer ? Que répondre au vendeur pressé ? | 5 |
+| 7 | Écrivez la décision et sa feuille de route. | 6 |
+
+Pour la question 3, la somme 1 ÷ 1,08 + … sur quatre ans vaut **3,3121**.
+
+? Combien coûte vraiment un kilo acheté en dépannage ?
++ 0,85 euro, car on le revend 1,55 euro
+~ 2,40 euros
+~ 3,95 euros
+> 2,40 − 1,55. C’est l’un des deux pièges du document 1. Beaucoup de copies comptent 108 000 euros au lieu de 38 250.
+
+!attention Relisez la dernière phrase du document 4. Puis relisez-la avec la voix de Gustave.
+
+?! Rédigez votre copie. Notez vos hypothèses dans la marge.
+> Vérifiez avant de tourner la page : un tableau comparatif à trois colonnes ; un prix de l’énergie qui fait basculer le projet B ; une réponse au vendeur en deux phrases ; une décision pour **chacun** des trois projets, même si c’est « pas maintenant ».
+
+= Mégawattheure : Unité d’énergie ; mille kilowattheures, l’unité de votre facture.
+
+!scene [La cour] Balthazar photographie les cahiers de son oncle, page après page. « Pourquoi as-tu noté “pluie, mauvaise humeur” ? » « La mienne ou celle des tomates ? » demande Félicien. Il vérifie la date. « Ah. Les deux. »
+
+!retenir Trois brochures ne sont pas trois preuves. On cherche le problème, on teste la promesse, et l’on fait varier ce que personne ne maîtrise.
+
+# Corrigé : les Serres du Kiischpelt | 5
+
+Félicien a lu toutes les copies aux tomates, à voix haute, un dimanche. Elles n’ont pas pris parti. Lui, si. Il a retenu celle qui commençait par : « Le problème n’est pas la tomate. C’est la phrase du lundi. »
+
+## Question 1 : le vrai problème (4 points)
+
+Trois soucis, une racine. Félicien **promet le lundi** ce qu’il ne connaît pas encore. De là viennent les tomates perdues, les achats de dépannage, et un client refusé.
+
+**Reformulation** : « Comment annoncer chaque lundi une récolte juste à 10 % près, pour jeter moins, acheter moins et vendre 60 tonnes de plus ? »
+
+Le chauffage est un vrai coût, mais un autre sujet. La main-d’œuvre aussi. Une bonne copie le dit au lieu de tout mélanger.
+
+## Question 2 : la confiance (6 points)
+
+| Promesse | Preuve | Confiance |
+| A. Erreur divisée par deux | Huit semaines, avec un groupe de comparaison | Bonne, à confirmer sur une saison |
+| B. 11 % d’énergie en moins | Deux serres différentes, citées par le vendeur | Faible |
+| C. 96 000 € de travail en moins | Une vidéo | Très faible |
+
+L’effet réel de A est (18 − 9) − (18 − 17) = **8 points**. Le reste de la serre avait gagné un point tout seul.
+
+Attention : l’essai mesure l’**erreur de prévision**, pas les pertes. Que la perte passe de 7 à 4 % reste une hypothèse. On le note, et l’on prépare un scénario prudent.
+
+Pour C, 72 tomates sur 100 sans marque veut dire 28 abîmées. Sur 1 040 tonnes, le « gain » de travail se paierait en sauce.
+
+## Question 3 : les comptes (9 points)
+
+**Projet A.** Pertes évitées : 3 % de 1 612 000 = 48 360 euros. Dépannage évité : 22,5 tonnes × 850 euros = 19 125 euros. Gain : 67 485 euros.
+
+\`\`\`feuille
+titre Trois projets sous la serre, sur quatre ans
+| Ligne | A. Prévision | B. Chauffage | C. Robot |
+| Mise | 52 000 € | 95 000 € | 420 000 € |
+| Gain par an | =0,03*1612000+22,5*850 {€} | =0,11*5600*62 {€} | 96 000 € |
+| Coûts par an | 14 500 € | 9 000 € | 22 000 € |
+| Net par an | =B3-B4 {€} | =C3-C4 {€} | =D3-D4 {€} |
+| Délai en années | =ARRONDI(B2/B5;1) | =ARRONDI(C2/C5;1) | =ARRONDI(D2/D5;1) |
+| VAN sur 4 ans, 8 % | =B5*3,3121-B2 {€} | =C5*3,3121-C2 {€} | =D5*3,3121-D2 {€} |
+\`\`\`
+
+| Projet | Net par an | Délai | VAN |
+| A | 52 985 € | 12 mois | + 123 500 € |
+| B | 29 192 € | 3,3 ans | + 1 700 € |
+| C | 74 000 € | 5,7 ans | − 174 900 € |
+
+C a le plus grand net annuel. C’est aussi le **pire** projet. Voilà pourquoi l’on ne s’arrête jamais à la ligne « gain par an ». Même sur huit ans, sa VAN dépasse à peine zéro : + 5 300 euros, pour un robot qui aura huit ans.
+
+**Prudent, pour A.** Pertes de 7 à 5,5 %, dépannage réduit d’un quart : gain 33 743 euros, net 19 243 euros, délai 2,7 ans, VAN **+ 11 700 euros**. Le projet tient encore debout.
+
+Les 60 tonnes de plus ne sont **pas** comptées. C’est volontaire. On les cite à part : « Et si la chaîne signe, c’est un bonus. »
+
+## Question 4 : le prix de l’énergie (5 points)
+
+L’économie de B est une quantité fixe : 616 mégawattheures par an. Sa valeur dépend du prix.
+
+\`\`\`feuille
+titre Le chauffage, selon le prix de l’énergie
+| Prix du mégawattheure | Gain | Net | VAN sur 4 ans |
+| 45 € | =616*A2 {€} | =B2-9000 {€} | =C2*3,3121-95000 {€} |
+| 62 € | =616*A3 {€} | =B3-9000 {€} | =C3*3,3121-95000 {€} |
+| 80 € | =616*A4 {€} | =B4-9000 {€} | =C4*3,3121-95000 {€} |
+\`\`\`
+
+À 45 euros, on perd 33 000 euros. À 80, on en gagne 38 400. La bascule se trouve vers **61 euros**, juste sous le prix d’aujourd’hui. Autrement dit : signer B, c’est **parier sur l’énergie**. Et ce pari s’ajoute à une promesse jamais testée.
+
+Une bonne copie ajoute : si l’économie est de 8 % au lieu de 11, la VAN devient négative même à 62 euros. Net : 448 × 62 − 9 000 = 18 776 euros ; VAN : − 32 800 euros.
+
+? Félicien pense que l’énergie va monter. Doit-il acheter B ?
++ Pas encore : il demande d’abord un essai sur un hectare pendant un hiver
+~ Oui, sans hésiter
+~ Non, jamais
+> S’il a raison pour le prix mais que l’outil n’économise que 5 %, il perd quand même. On teste ce que l’on peut tester.
+
+## Question 5 : données et droit (5 points)
+
+1. **Les cahiers.** Six ans de notes sont un trésor, mais seuls deux sont recopiés. Les recopier d’abord. Prévoir trois semaines pour Balthazar.
+2. **Les capteurs.** Les données viennent d’un appareil que Félicien utilise. Le règlement européen sur les données lui donne en principe le droit d’y accéder et de les transmettre. On envoie une demande écrite au fournisseur.
+3. **Le contrat de A.** Qui possède les images et les prévisions ? Peut-on les exporter en partant ? Le vendeur peut-il les montrer à un concurrent ?
+4. **Les personnes.** Les caméras regardent les tomates. Si des salariés passent devant, la protection des données et le Code du travail s’appliquent. On oriente les caméras, on informe l’équipe, on ne garde pas les visages.
+5. **La dépendance.** Si l’outil tombe en panne un lundi, Félicien doit encore savoir estimer. Il garde ses cahiers, et son œil.
+
+## Question 6 : financer (5 points)
+
+La caisse peut donner 110 000 − 40 000 = **70 000 euros**. A passe. A et B ensemble, non. C, jamais.
+
+Une aide existe pour les petits projets d’IA des petites et moyennes entreprises : 70 % de 3 000 à 25 000 euros hors taxe. Un premier lot complet, la prévision sur **un hectare**, à 25 000 euros, pourrait recevoir 17 500 euros. À vérifier avant : les conditions du moment, et si une exploitation horticole y a droit ou relève d’une autre aide, propre à l’agriculture.
+
+**Réponse au vendeur** : « Merci. Une signature ce soir nous ferait perdre l’aide, qui se demande avant. Je vous écris dès que j’ai l’accord. »
+
+Trois copies ont proposé un emprunt pour le robot. Félicien les a lues aux tomates avec une voix triste.
+
+## Question 7 : la décision (6 points)
+
+**A : oui, en deux temps. B : pas maintenant. C : non.**
+
+| Quand | On fait | La porte |
+| Janvier | Recopier les cahiers, demander les données et l’aide | 6 ans utilisables ; accord écrit |
+| Mars à mai | Prévision sur un hectare | Erreur sous 10 % huit lundis sur dix |
+| Juin | Les deux hectares, contact avec la chaîne | Pertes sous 5 % en octobre |
+| Hiver | Essai de B sur un hectare, prix négocié | 9 % d’énergie en moins, mesurée |
+| Dans deux ans | Relire C | 92 tomates sur 100 sans marque |
+
+« Nous demandons à la famille 52 000 euros, dont 25 000 au printemps. Le pire, si tout rate au premier lot : 7 500 euros après l’aide, ou 25 000 si elle est refusée. Le projet vaut la peine tant que nous gagnons 30 200 euros par an, moins de la moitié de ce que l’essai laisse espérer. »
+
+Vérifions cette dernière phrase. 52 000 ÷ 3,3121 = 15 700, plus 14 500 de coûts : **30 200 euros**. Et 30 200 ÷ 67 485 = 45 %. Oui.
+
+%flux Le raisonnement de la bonne copie : La phrase du lundi > Une seule promesse testée > A oui, B attend, C non > Un hectare d’abord > La porte d’octobre
+
+?! Un cousin de Félicien vous dit : « Le robot rapporte 74 000 euros par an, l’autre seulement 53 000. Vous vous êtes trompé. » Répondez en trois phrases, sans employer « VAN ».
+> « Le robot coûte huit fois plus cher au départ. Il faudrait presque six ans pour retrouver l’argent, contre un an pour la prévision, et il abîme encore 28 tomates sur 100. Avec la prévision, nous aurons récupéré la mise au printemps prochain, et nous pourrons reparler du robot avec de l’argent en caisse. »
+
+= Investissements exclusifs : Projets entre lesquels il faut choisir, parce que l’argent ou la place manque pour tout faire.
+
+!scene [Premier lundi de juin] Félicien téléphone aux magasins. « Vingt et une tonnes. » « Comme d’habitude, à peu près ? » demande l’acheteur. « Non, dit Félicien. Vingt et une tonnes. » Il raccroche, un peu grisé. Derrière lui, deux hectares de tomates rougissent. De fierté, assure-t-il.
+
+!retenir Le plus grand gain annuel peut être le pire projet. Un prix que l’on ne maîtrise pas est un pari. Et l’on répond aux vendeurs pressés avec une phrase polie et un calendrier.
+
+# Le dossier de la bonne pièce | 5
+
+Décembre. Sur le bureau d’Ottilie, le dossier « À lire » ne contient plus qu’un document. Elle l’emporte dans l’escalier et s’assied sur une marche. C’est le dossier complet du projet, tel que Clotilde l’a rangé. Vous pouvez le lire comme une histoire, ou comme un **modèle** à recopier avec vos nombres.
+
+## 1. D’où nous partons
+
+Ascenseurs Pirouette, Ettelbruck. 1 800 ascenseurs, 54 personnes dont 31 techniciens, sept millions d’euros de ventes. Deux concurrents nous serrent : Grand Étage, qui connecte tout, et Tictac, qui promet des capteurs à 29 euros sans réparer.
+
+**Notre stratégie** : « Réparer du premier coup, et le garantir à ceux pour qui un arrêt fait mal. » Nous refusons : le moins cher, les gratte-ciel, et les cabines qui parlent.
+
+## 2. Le problème
+
+Pour 22 pannes sur 100, nous revenons. 1 663 trajets par an, 216 190 euros, et des clients qui partent sans rien dire. Sept sont partis l’an dernier, dont quatre à cause de notre silence.
+
+## 3. Les gens
+
+| Qui | Rôle | Ce qui compte |
+| Faustin, Marcel et 29 autres | Utilisent | Ne pas porter la mauvaise pièce au cinquième |
+| Ottilie, avec Gustave | Décide et paie | Un nombre vrai, une porte de sortie |
+| Mme Wagener, M. Isidore | Clients | Savoir quand cela remarche |
+| Mme Lisette | Attend sur le palier | Que Nestor arrive jusqu’en haut |
+
+## 4. Le choix
+
+Quatre projets notés sur 70. La bonne pièce 59, la garantie de disponibilité 49, la lecture des factures 38, les tournées 33. Trois fournisseurs essayés sur 50 pannes vraies. Le deuxième gagne avec 35 bonnes réponses et 2 inventées. Fabriquer nous-mêmes aurait coûté 80 000 euros sur trois ans, contre 49 320.
+
+## 5. Les comptes
+
+| Ligne | Prudent | Normal | Heureux |
+| Deuxièmes visites | 18 % | 14 % | 11 % |
+| Net par an | 21 260 € | 60 650 € | 90 160 € |
+| Délai | 25 mois | 9 mois | 6 mois |
+| VAN, 3 ans, 8 % | 10 789 € | 112 301 € | 188 351 € |
+
+Mise : 44 000 euros. Coûts : 18 000 euros par an. Coût complet sur trois ans : 98 000 euros. Aide reçue pour le premier lot : 14 000 euros. **Point de bascule : 18,4 %.**
+
+## 6. Ce qui s’est passé
+
+%courbes Deuxièmes visites pour 100 pannes :: prévu et réel
+| Mois | Prévu | Réel |
+| 1 | 22 | 22 |
+| 3 | 21 | 22 |
+| 5 | 18 | 17,5 |
+| 7 | 17 | 17 |
+| 9 | 16 | 15,8 |
+| 12 | 14 | 14 |
+
+- **Janvier.** 500 fiches relues. 80 lisibles sur 100.
+- **Mars.** 61 bonnes pièces sur 100. Porte fermée. Vingt et un jours de nettoyage. 78.
+- **14 avril.** Oui du comité, à deux conditions.
+- **15 juin.** 17,5. Porte ouverte d’une demi-panne.
+- **Septembre.** Tout le monde. Marcel contrôle les réponses.
+- **Décembre.** 14.
+
+## 7. Ce que nous avons raté
+
+1. Nous avons cru que les fiches étaient bonnes. Une sur huit disait « divers ».
+2. Prosper a promis trop tôt. Trois clients ont attendu pour rien.
+3. Une mise à jour demandait un mot de passe à chaque ouverture. L’usage est tombé à 48 sur 100 en une semaine.
+4. Le premier formulaire d’avis avait douze questions. 6 % de réponses. Avec trois boutons : 88 %.
+
+Cette page est la plus lue du dossier. Elle fait gagner trois mois au projet suivant.
+
+## 8. Et maintenant
+
+Le contrat Disponibilité a démarré. 45 euros par mois de plus que l’Essentiel, 3 maisons de soins en janvier, 62 ascenseurs garantis en novembre. Le même capteur, posé partout sans rien demander, nous aurait coûté 199 000 euros. Vendu comme une promesse, il devrait rapporter.
+
+? Quelle partie de ce dossier recopieriez-vous en premier pour votre projet ?
++ Le problème, avec un nombre et sa source
+~ Les comptes, avec les nombres de Pirouette
+~ La courbe, elle est jolie
+> Sans problème mesuré, les sept autres parties flottent. Et les nombres de Pirouette ne sont pas les vôtres.
+
+%flux Le dossier en huit parties : Départ > Problème > Gens > Choix > Comptes > Faits > Ratés > Suite
+
+!attention La plupart des dossiers s’arrêtent à la partie 5, le jour de la décision. Les parties 6 et 7 s’écrivent **après**. Ce sont elles qui transforment un projet en expérience.
+
+!scene [Marche numéro onze] Ottilie referme le dossier. Elle sort un crayon et écrit sur la couverture : « Lu. » Puis, après réflexion : « Et approuvé. » Il ne reste rien dans « À lire ». Elle regarde le dossier vide avec une vague inquiétude. Le téléphone sonne. C’est Nestor.
+
+?! Ouvrez une page blanche et écrivez les huit titres. Remplissez les parties 1 à 5 pour votre idée, en cinq lignes au plus chacune. Laissez les parties 6, 7 et 8 vides, mais datées.
+> **Exemple, cabinet vétérinaire de campagne.** **1.** Quatre personnes, 2 300 animaux suivis ; nous voulons rester les seuls à nous déplacer à la ferme. **2.** 31 rappels de vaccin oubliés par mois (agenda, six mois), à 48 euros : 1 488 euros. **3.** L’assistante utilise, les deux associés paient, les vaches s’en moquent. **4.** Acheter un service de rappel plutôt que créer une application. **5.** 600 euros, puis 45 euros par mois. Prudent : 10 rappels sauvés, 480 − 45 = 435 euros nets par mois ; délai : six semaines.
+> **6.** À remplir le 1er mai. **7.** Le 1er juillet. **8.** Le 1er septembre.
+> Trois dates vides sur une page donnent très envie de les remplir.
+
+= Bilan d’expérience : Page écrite après un projet, qui dit ce qui a marché, ce qui a raté et ce que l’on refera.
+
+!retenir Huit parties, dont une pour les ratés. On garde ses nombres, leurs sources et ses dates. Et l’on ose écrire « lu et approuvé », même assis dans l’escalier.
+
+# Dix erreurs qui coûtent cher | 5
+
+Dans l’atelier, Faustin a cloué une planche. Dessus sont vissées dix pièces cassées, avec une étiquette chacune. « Un galet monté à l’envers, 2009. » « Une vis trop longue, 1997. » C’est le musée des erreurs. On y emmène les apprentis avant de leur montrer le moindre outil neuf.
+
+Voici la planche de ce livre. Chaque erreur a déjà coûté de l’argent à quelqu’un.
+
+## La planche
+
+| N° | L’erreur | Le remède |
+| 1 | Partir de l’outil | Partir d’une personne et d’un problème compté |
+| 2 | Appeler « stratégie » une liste de souhaits | Écrire ce que l’on refuse |
+| 3 | Croire une étude sans regarder qui a répondu | Lire la question et le nombre |
+| 4 | Demander « Achèteriez-vous ? » | Demander ce qu’ils ont fait la dernière fois |
+| 5 | Oublier le groupe de comparaison | Retirer le progrès des autres |
+| 6 | Diviser par le prix | Diviser par la marge |
+| 7 | Vendre des minutes comme des euros | Décider de leur emploi |
+| 8 | Montrer une seule colonne | Prudent, normal, heureux |
+| 9 | Signer avant de demander l’aide | Demander, attendre, signer |
+| 10 | Continuer parce que l’on a déjà payé | Écrire la porte à l’avance |
+
+## Trois entreprises, trois numéros
+
+Vous avez croisé Zillow, Builder.ai et Klarna dans le chapitre « Savoir s’arrêter ». Cachez la colonne de droite et cherchez le numéro de l’erreur.
+
+| Entreprise | Ce qui s’est passé | Erreur |
+| Zillow | Elle achetait des maisons en croyant un seul scénario de prix | N° 8 |
+| Builder.ai | On a cru des ventes annoncées sans aller les vérifier | N° 3 |
+| Klarna | On a découvert tard ce que veulent les clients quand cela va mal | N° 4 |
+
+Aucune de ces trois erreurs n’est technique. Les modèles faisaient ce qu’on leur avait demandé. C’est la demande qui était bancale.
+
+? Votre projet présente les erreurs 1, 6 et 8. Laquelle corrigez-vous d’abord ?
++ La 1 : si le problème n’existe pas, les calculs ne servent à rien
+~ La 6 : c’est la plus rapide
+~ La 8 : il suffit d’ajouter deux colonnes
+> On répare les fondations avant de refaire les comptes. Sinon, on calcule très bien quelque chose d’inutile.
+
+## Les phrases qui doivent vous réveiller
+
+- « Tout le monde le fait. »
+- « On verra pour les données plus tard. »
+- « Le vendeur garantit 40 %. »
+- « Ce sont surtout des économies de temps. »
+- « On ne va pas s’arrêter maintenant. »
+- « C’est gratuit pendant six mois. »
+
+Quand vous en entendez une, posez votre stylo et demandez : « Qu’est-ce qui nous ferait changer d’avis ? » S’il n’y a pas de réponse, il n’y a pas de décision. Il y a un élan.
+
+## Le bon usage d’une erreur
+
+1. La **raconter** vite, à voix haute, sans chercher un coupable.
+2. Écrire **ce que l’on a cru** à ce moment-là. C’est plus utile que ce que l’on a fait.
+3. Changer **une** règle, pas dix.
+4. La **clouer** sur la planche.
+
+%flux De l’erreur au musée : Raconter > Dire ce que l’on croyait > Changer une règle > Accrocher
+
+!attention Une équipe qui n’a aucune erreur à montrer n’est pas parfaite. Elle a peur. Demandez-lui plutôt : « Qu’est-ce qui a failli mal tourner cette semaine ? » On répond plus volontiers à cette question-là.
+
+!scene [Atelier] Prosper apporte une petite fusée en plastique, celle du salon de 2023. Il demande une vis. Faustin lui tend la planche. Prosper écrit l’étiquette lui-même : « Promis trop tôt, avril. » Il recule d’un pas. « Elle est bien, là », dit-il. Elle est très bien, là.
+
+?! Voici un projet : « Notre salle de sport va installer des miroirs intelligents, car la concurrence en a. Un vendeur promet 30 % d’abonnés en plus. 200 membres ont dit que c’était une bonne idée. Cela coûte 60 000 euros, déjà payés à moitié. Les gains couvriront tout en un an. » Trouvez au moins six erreurs et écrivez la première question à poser.
+> **1** : on part de l’outil. **3** : 30 % annoncés par le vendeur. **4** : « bonne idée » n’est pas un achat. **5** : aucun essai comparé. **8** : une seule colonne, « un an ». **10** : « déjà payés à moitié ». On peut ajouter la **2** : copier la concurrence n’est pas un choix.
+> **Première question** : « Pourquoi nos membres partent-ils ? » Demandons aux vingt derniers. S’ils répondent « les douches sont froides », nous venons d’économiser 30 000 euros.
+
+= Musée des erreurs : Endroit où une équipe garde la trace de ses échecs pour ne pas les refaire.
+
+!retenir On part d’une personne, on divise par la marge, on montre trois colonnes, on écrit la porte. Et l’on cloue ses erreurs là où tout le monde les voit.
+
+# La fiche de poche | 5
+
+Le soir de la fête de Noël, Achille offre à chacun un petit carton plié en quatre, imprimé des deux côtés. « Pour la poche de la veste. » Ottilie le lit dans l’escalier, Gustave le range dans une enveloppe, Prosper cherche la fusée. Il y en a une, minuscule, en bas à droite.
+
+## Côté pile : les questions
+
+| Moment | La question |
+| Avant tout | Qui a mal, et combien de fois ? |
+| Stratégie | Qu’allons-nous refuser ? |
+| Veille | Quelle décision cette information peut-elle changer ? |
+| Client | Qu’avez-vous fait la dernière fois ? |
+| Choix | Est-ce ce qui nous rend différents ? |
+| Essai | Avec quoi compare-t-on ? |
+| Modèle | Que compte-t-on, qui paie, pourquoi restera-t-il ? |
+| Argent | Que se passe-t-il si nous sommes déçus ? |
+| Risque | Nous sommes en décembre, c’est raté : pourquoi ? |
+| Décision | Que voulez-vous de moi, et jusqu’à quand ? |
+
+## Côté face : les nombres
+
+| Calcul | Formule |
+| Marge | prix − coûts variables |
+| Seuil | coûts fixes ÷ marge |
+| Délai | mise ÷ net annuel |
+| Retour | (total net − mise) ÷ mise |
+| Valeur d’aujourd’hui | somme ÷ (1 + taux) puissance années |
+| VAN | valeurs d’aujourd’hui − mise |
+| Client | marge annuelle ÷ taux de départ |
+| Effet d’un essai | progrès du groupe − progrès des autres |
+| Réponse d’IA | envoyés × prix + reçus × prix |
+
+## La semaine avant l’examen
+
+- **Lundi** : les dix questions du côté pile, sans regarder.
+- **Mardi** : six petits cas, premier bocal.
+- **Mercredi** : deuxième bocal.
+- **Jeudi** : troisième bocal, avec Gustave dans la tête.
+- **Vendredi** : un sujet complet, en trois heures.
+- **Samedi** : sa correction, puis une vraie promenade.
+- **Dimanche** : les cartes mémo, et l’on se couche tôt.
+
+## Douze questions pour finir
+
+? Une stratégie contient toujours…
++ Un renoncement
+~ Une technologie
+~ Un budget de cinq ans
+> Choisir, c’est renoncer.
+
+? Un signal faible mérite d’abord…
++ D’être compté
+~ D’être annoncé au comité
+~ D’être oublié
+> On compte, puis on décide.
+
+? Celui qui paie, celui qui utilise et celui qui profite sont…
++ Souvent trois personnes différentes
+~ Toujours la même personne
+~ Sans importance
+> Trois personnes, trois phrases.
+
+? Marché total, servi, visé. Lequel met-on dans le plan d’affaires ?
++ Le marché visé
+~ Le marché total
+~ 1 % du marché total
+> On met les clients que l’on peut nommer.
+
+? Un essai montre + 12 points. Sans l’outil, l’autre groupe gagne 7 points. Effet ?
++ 5 points
+~ 12 points
+~ 19 points
+> On retire le progrès des autres.
+
+? On fabrique soi-même quand…
++ Cela nous rend différents des autres
+~ On a un bon développeur
+~ C’est moins cher la première année
+> Le reste s’achète.
+
+? Vos données ont de la valeur si…
++ Elles sont utiles, propres, rares, et si vous avez le droit de vous en servir
+~ Elles sont nombreuses
+~ Elles sont anciennes
+> Un grenier plein n’est pas un trésor.
+
+? Le paiement au résultat demande avant tout…
++ Une définition précise du résultat
+~ Un logo
+~ Une remise
+> Et un plafond.
+
+? Un projet affiche un gros gain annuel et une VAN négative. Que faire ?
++ Le refuser, ou réduire sa mise
+~ L’accepter pour le gain
+~ Allonger la durée jusqu’à ce que ce soit positif
+> La mise est trop lourde pour ce qu’elle rapporte.
+
+? Le nombre à financer est…
++ Le fond du creux
+~ La mise du premier jour
+~ Le chiffre d’affaires
+> On cherche le point le plus bas de la courbe.
+
+? Une bonne présentation commence par…
++ Une personne
+~ Un plan
+~ Une définition de l’IA
+> Et elle finit par une demande.
+
+? La porte est à 18. On obtient 19. Que fait-on ?
++ Ce que l’on avait écrit
+~ On déplace la porte
+~ On recompte jusqu’à 18
+> C’est pour ce jour-là qu’on l’avait écrit.
+
+## Et après ?
+
+Vous savez choisir un projet et dire ce qu’il vaut. La suite du parcours vous apprend à le construire. Les données avec SQL, puis Python. Ensuite, les modèles qui apprennent, ceux qui parlent, la mise en service, les tableaux de bord, la conduite du projet, la sécurité et le droit. À chaque étape, gardez votre dossier ouvert. Il a déjà cinq parties, et trois dates vides.
+
+%flux Un an chez Pirouette : Un escalier > Une question > Un client > Un essai > Une enveloppe > Un oui
+
+?! Écrivez au dos de votre carton la phrase que vous voulez retrouver dans un an. Une seule. Datez-la.
+> Celles de la maison. Ottilie : « Le silence fait partir plus vite que la panne. » Gustave : « L’enveloppe refusée est la plus rentable. » Prosper : « Ne rien promettre avant juin. » Marcel : « Personne ne m’avait demandé. » Achille : « Commencer par les pommes de terre. »
+> Il n’y a pas de mauvaise réponse, sauf « utiliser l’IA ».
+
+= Fiche de poche : Résumé très court que l’on garde sur soi, avec les questions avant les réponses.
+
+!scene [Résidence des Glycines, le 24 décembre] Nestor monte. Premier. Deuxième. Troisième. Mme Lisette ferme les yeux. Quatrième. Cinquième. Les portes s’ouvrent. Dans la cabine, il y a Faustin, un tournevis dans la poche et un cake au citron dans les mains. « C’est à vous, dit-il. On vous l’avait emprunté en mars, pour la recette. » Elle regarde les boutons. « Il ne s’est pas arrêté au troisième. » « Non, dit Faustin. On lui a demandé pourquoi il le faisait. »
+
+!retenir Une personne d’abord, un nombre ensuite, une porte toujours. Le reste, c’est de la mécanique. Et la mécanique, cela s’apprend.`,"juridictions-du-travail-et-controles-de-l-itm":`# Choisir la bonne aide | 1
 
 Tom a perdu 140 €. Il appelle l’ITM, écrit au tribunal et raconte tout à son voisin. Trois réponses arrivent. Aucune ne parle de la même chose.
 
