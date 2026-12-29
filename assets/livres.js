@@ -19074,7 +19074,11012 @@ Le printemps est revenu. L’hôtel est rempli à 74 %. Les oreillers se taisent
 
 M. Auber s’arrête devant. « Au fond, dit-il, votre métier, ce n’est pas de compter. » Mila attend la suite. « C’est de nous aider à regarder. »
 
-!retenir Un contrôleur de gestion n’a pas toujours la réponse. Il a toujours la bonne question, et le chiffre qui va avec.`,"dcg-ue-2-droit-des-affaires":`# Une personne que l’on ne croise jamais | 1
+!retenir Un contrôleur de gestion n’a pas toujours la réponse. Il a toujours la bonne question, et le chiffre qui va avec.`,"dcg-ue-12-anglais-des-affaires":`# L’épreuve, le programme et la bouilloire | 1
+
+Quand Louison Perret a annoncé qu’elle partait un an en Angleterre pour préparer l’UE 12, sa grand-mère a demandé : « Et tu vas y manger quoi ? » Son professeur, lui, a demandé : « Et tu vas y écrire quoi ? » C’est la bonne question. L’épreuve d’anglais du DCG n’est pas une conversation. C’est une épreuve d’**écriture**. Tout ce manuel y prépare.
+
+## Ce que l’on vous demande
+
+L’épreuve dure trois heures. Vous n’avez ni dictionnaire, ni téléphone, ni chat pour vous aider. Elle compte pour 14 crédits ECTS, avec un coefficient de 1. Le dossier contient en général quatre documents : trois articles de presse et un dessin.
+
+| Travail demandé | Langue | Longueur | Points |
+| Synthèse des documents | français | 250 mots | 10 |
+| Commentaire du dessin | anglais | 150 mots | 5 |
+| Document professionnel | anglais | 150 mots | 5 |
+
+Les longueurs sont données à 10 % près. Vous écrivez vous-même le nombre de mots à la fin de chaque texte. Depuis la réforme, le texte officiel permet aussi de demander une traduction ou d’autres combinaisons. Lisez donc toujours la consigne comme si vous ne l’aviez jamais vue.
+
+!attention [Le compte est bon, ou il coûte cher] Une copie trop longue ou trop courte perd des points. Un total faux, écrit pour tromper le correcteur, peut être traité comme une fraude. « Can’t » compte pour deux mots.
+
+%barres Les points de l’épreuve : Synthèse en français 10 points > Commentaire en anglais 5 points > Document professionnel 5 points
+
+## Le niveau attendu : B2
+
+Le niveau **B2** ne veut pas dire « parfait ». Il veut dire que vous comprenez l’essentiel d’un article sur un sujet connu, et que vous écrivez un texte clair avec des erreurs qui n’empêchent pas de comprendre.
+
+En 2026, la moyenne nationale était de 10,4 sur 20, et 53,8 % des candidats ont eu au moins 10. Ces deux chiffres disent la même chose : l’épreuve est à votre portée, mais elle ne se donne pas.
+
+%barres Candidats qui ont obtenu la moyenne : Session 2023 44,9 % > Session 2024 60,7 % > Session 2025 56,3 % > Session 2026 53,8 %
+
+Le rapport du jury répète quelques conseils simples. Les voici, avec nos mots.
+
+| Ce que le jury regrette | Ce que vous ferez |
+| Des documents résumés l’un après l’autre | Un plan par idées |
+| Des mots français déguisés en anglais | Une explication simple |
+| Un dessin décrit sans être compris | Le message, puis la nuance |
+| Une forme oubliée (objet, salut, fin) | Un modèle appris par cœur |
+| Des abréviations partout | Des mots entiers |
+
+## Les huit thèmes
+
+Les documents tournent toujours autour de huit thèmes. Ce manuel les suit dans l’ordre, après une première partie consacrée aux outils de la langue.
+
+| Thème officiel | Module du livre |
+| The company and its stakeholders | 2 |
+| Corporate social responsibility | 3 |
+| Corporate culture and working conditions | 3 |
+| Communication and differentiation strategies | 4 |
+| The digital revolution | 4 |
+| Energy and the environment | 5 |
+| Globalisation and development | 5 |
+| Social policies | 5 |
+
+%flux Le chemin de ce manuel : Les outils > L’entreprise > Le travail > Le numérique > Le monde > Les écrits > L’épreuve
+
+Un sujet mélange souvent deux thèmes. L’intelligence artificielle au travail, tombée en 2024 et en 2025, appartient à la fois au thème 5 et au thème 3. En 2026, l’écoblanchiment reliait le thème 2 et le thème 4.
+
+? Un sujet parle des mensonges écologiques dans la publicité. Quels thèmes croise-t-il ?
++ La responsabilité sociale et la communication
+~ L’énergie et les retraites
+~ La mondialisation et la culture d’entreprise
+> Un mensonge écologique est une faute de responsabilité, commise par la communication. Les thèmes se touchent sans cesse.
+
+## Comment lire ce livre
+
+Les explications sont en français. Les textes, eux, sont en **anglais**, dans des encadrés bleus. Touchez « Écouter » : une voix anglaise les lit. Dans les listes de mots, touchez le mot anglais pour l’entendre. Lisez à voix haute après elle. Votre voisin s’habituera.
+
+!anglais [Your first text] My name is Louison Perret. I am twenty-three and I come from Grenoble. I have just joined Pemberton Kettles, a family business in Saltmere, on the English coast. I work in the accounts department with Priya, two colleagues and a cat called Overdraft. My boss is kind. My desk is small. My tea is cold, because I talk too much.
+
+Tous les textes anglais de ce livre ont été écrits pour lui. Les journaux cités, comme “The Saltmere Herald”, n’existent pas. Les personnages non plus, hélas. En revanche, quand un texte donne un fait réel, une loi ou un chiffre, il a été vérifié fin décembre 2026.
+
+?! Présentez-vous en anglais, en 50 à 65 mots : nom, âge, ville, études, projet.
+> **Modèle.** My name is Karim Bensaïd and I am twenty-one. I live in Metz with my brother and an old bicycle. I am studying accounting and I hope to get my degree next year. After that, I would like to work for an audit firm in Luxembourg. In my free time, I play the drums, so my neighbours are looking forward to my departure.
+> **À remarquer.** “I am twenty-one” : l’âge se dit avec “be”, jamais avec “have”. “I am studying” : c’est en cours. “I would like to” : un souhait poli.
+
+!retenir Trois textes en trois heures : une synthèse en français, un commentaire et un document professionnel en anglais. Huit thèmes, un niveau B2, et le vrai nombre de mots écrit à la fin.
+
+# Une visite de l’usine | 1
+
+Il pleut à l’horizontale. Dolly Quint, à l’accueil, tend à Louison un casque et une paire de bottes trop grandes. « Every accountant should see a kettle being born », dit-elle. La visite commence. Ce chapitre vous donne les mots des lieux, des métiers et des gestes : la base de tous les textes d’entreprise.
+
+## Où l’on travaille
+
+!anglais [The tour] We are in the main building. On the ground floor, you can see the workshop, where thirty-two people assemble the kettles. The warehouse is behind it. That is where we store the finished goods before they are shipped.
+! Upstairs, on the first floor, you will find the offices: sales, accounts and human resources. The boardroom is at the end of the corridor. The canteen is downstairs, next to the loading bay. If you follow the smell of toast, you cannot miss it.
+
+| Anglais | Français |
+| the workshop | l’atelier |
+| the warehouse | l’entrepôt |
+| the headquarters | le siège |
+| the boardroom | la salle du conseil |
+| the loading bay | le quai |
+| a plant, a factory | une usine |
+| the ground floor | le rez-de-chaussée |
+
+!attention [Les étages] Au Royaume-Uni, “the first floor” est le premier étage. Aux États-Unis, c’est le rez-de-chaussée ! Un visiteur américain qui vous attend “on the first floor” est donc en bas, avec son café.
+
+“**Headquarters**” prend toujours un “s”, même s’il n’y en a qu’un. Et une usine se dit “a factory” ou “a plant”, jamais “a **fabric**”, qui est un tissu.
+
+## Qui fait quoi
+
+| Anglais | Son travail |
+| chief executive officer (CEO) | dirige l’entreprise |
+| finance director | tient l’argent et les comptes |
+| accountant | enregistre, contrôle, explique |
+| human resources director | recrute, forme, accompagne |
+| sales manager | dirige les ventes |
+| warehouse worker | prépare et range les colis |
+| receptionist | accueille et sait tout |
+| trainee | apprend le métier |
+
+Pour dire son métier, l’anglais demande un article : “I am **an** accountant.” Pour dire où l’on travaille : “I work **for** Pemberton” (mon employeur) ou “I work **in** the accounts department” (mon service).
+
+Pour dire de quoi l’on s’occupe, trois formules suffisent.
+
+| Anglais | Français |
+| I am in charge of payroll. | Je m’occupe de la paie. |
+| I am responsible for suppliers. | Je suis responsable des fournisseurs. |
+| I report to Priya. | Priya est ma supérieure. |
+
+“To **report to**” ne veut pas dire faire un reportage. C’est la manière la plus courante de dire qui est votre chef.
+
+? Que veut dire “Tobias reports to the CEO” ?
++ Le PDG est le supérieur direct de Tobias
+~ Tobias dénonce le PDG
+~ Tobias écrit des articles sur le PDG
+> Dans un organigramme, “report to” suit la ligne vers le haut.
+
+## Du métal à la bouilloire
+
+Le présent simple passif décrit très bien une fabrication. On ne dit pas qui agit, on dit ce qui arrive au produit.
+
+!anglais [How a kettle is made] First, steel sheets are cut into circles. Then the circles are pressed into shape and polished. After that, the handle and the heating element are fitted. Every kettle is filled with water and tested for leaks. Finally, it is packed in a recycled box and sent to the warehouse.
+
+| Anglais | Français |
+| to cut | couper |
+| to fit | monter, installer |
+| to test | essayer |
+| to pack | emballer |
+| to ship | expédier |
+| a leak | une fuite |
+
+Regardez les petits mots qui rangent les étapes : **first, then, after that, finally**. Ils suffisent pour décrire n’importe quel processus, d’une bouilloire à une clôture de comptes.
+
+?! Décrivez en anglais, en quatre à six phrases, le chemin d’une facture fournisseur dans un service comptable. Utilisez le passif et first, then, after that, finally.
+> **Modèle.** First, the invoice is received by email. Then it is checked against the purchase order. After that, it is recorded in the accounting software and approved by the finance director. Finally, it is paid within thirty days and filed.
+> **À remarquer.** “To check something against something” : comparer deux documents. “To record” : enregistrer. “To file” : classer.
+
+? Quel mot anglais correspond à « entrepôt » ?
++ a warehouse
+~ a workshop
+~ a store room car
+> “A workshop” est un atelier. “A store” est un magasin aux États-Unis.
+
+!scene [Le casque] À la sortie, Louison rend ses bottes. « Well? » demande Dolly. Louison cherche ses mots : « It is… very hot, very noisy, and very beautiful. » Dolly hoche la tête. « Subject, verb, adjective. You will do fine. »
+
+= Warehouse : Entrepôt où l’on garde les marchandises.
+= Headquarters : Siège d’une entreprise. Toujours avec un « s ».
+= To report to : Avoir pour supérieur direct.
+
+!retenir Workshop, warehouse, headquarters, boardroom. I am in charge of, I report to. Pour décrire une fabrication : le passif et first, then, after that, finally.
+
+# La phrase simple, brique après brique | 1
+
+Louison a un défaut charmant : elle pense en français et traduit en marchant. Résultat, ses phrases arrivent essoufflées. Priya lui donne une règle : « One idea, one sentence. Then a full stop. The full stop is free. » Le point est gratuit. Servez-vous.
+
+## L’ordre des mots
+
+L’anglais a perdu, il y a mille ans, la plupart de ses terminaisons. C’est donc la **place** du mot qui dit son rôle. “The cat chases the dog” et “The dog chases the cat” ont les mêmes mots, mais pas la même victime.
+
+%flux La phrase anglaise : Sujet > Verbe > Complément > Manière > Lieu > Temps
+
+| Place | Exemple | Rôle |
+| 1 | Our Ohio partner | qui ? |
+| 2 | sold | fait quoi ? |
+| 3 | 4,000 kettles | quoi ? |
+| 4 | easily | comment ? |
+| 5 | in Cleveland | où ? |
+| 6 | last month | quand ? |
+
+Le temps peut passer en tête, suivi d’une virgule : “Last month, our Ohio partner sold 4,000 kettles.” C’est même élégant. Mais **rien** ne se glisse entre le verbe et son complément.
+
+| Faux | Juste |
+| She likes very much tea. | She likes tea very much. |
+| We sent yesterday the letter. | We sent the letter yesterday. |
+| He opened slowly the box. | He opened the box slowly. |
+
+## Le verbe a toujours un sujet
+
+En français, on dit « il pleut », « il faut », « il y a ». L’anglais aussi a ses sujets de façade.
+
+| En français | Anglais |
+| Il pleut. | It is raining. |
+| Il est important de vérifier. | It is important to check. |
+| Il y a une erreur. | There is a mistake. |
+| Il y a trois erreurs. | There are three mistakes. |
+| Il faut agir. | We must act. |
+
+“**There is**” annonce que quelque chose existe. Le verbe s’accorde avec ce qui suit : “there **are** three mistakes”. “**It is**” décrit ou juge. “It is a mistake” répond à « qu’est-ce que c’est ? ». “There is a mistake” répond à « qu’y a-t-il ? ».
+
+!attention [Il faut] « Il faut » n’a pas de traduction directe. Cherchez toujours **qui** doit agir : “Companies must adapt”, “You need to sign here”, “The government should help”.
+
+? Comment dites-vous « Il y a beaucoup de risques » ?
++ There are many risks.
+~ It is many risks.
+~ They are many risks there.
+> « Il y a » : there is ou there are. “Risks” est au pluriel, donc “are”.
+
+## Où mettre les petits adverbes ?
+
+Les adverbes de fréquence, comme “always”, “often”, “never”, aiment se placer **juste avant le verbe**. Avec “be”, ils passent **après**. Avec un auxiliaire, ils se mettent entre l’auxiliaire et le verbe.
+
+| Situation | Exemple en anglais |
+| verbe simple | We often work late. |
+| avec be | She is never late. |
+| avec un auxiliaire | They have always paid on time. |
+| avec un modal | You should never share it. |
+
+## Une phrase trop longue se casse en deux
+
+!anglais [Before] Our company, which was founded in 1921 by the grandfather of the present chair, and which sells kettles in twelve countries, although it has had some difficult years, especially during the crisis, is now growing again thanks to a new model that can be repaired by the customers themselves.
+
+!anglais [After] Our company was founded in 1921. It sells kettles in twelve countries. The crisis years were difficult, but we are growing again. The reason is simple: customers can repair our new model themselves.
+
+Le second texte dit la même chose. Il est plus facile à lire, et surtout plus facile à écrire sans faute. Comptez : quarante-sept mots d’un seul souffle d’un côté, quatre phrases courtes de l’autre.
+
+?! Cassez cette phrase en trois phrases anglaises simples : « Notre fournisseur, qui est situé en Suède et avec lequel nous travaillons depuis 1998, a augmenté ses prix de 8 % à cause du coût de l’énergie. »
+> **Modèle.** Our supplier is based in Sweden. We have worked together since 1998. This year, it has raised its prices by 8% because of energy costs.
+> **À remarquer.** “To be based in” : être situé à. “Since 1998” demande “have worked”. “To raise its prices **by** 8%”.
+
+?! Remettez les mots dans l’ordre. 1. sells / in twelve countries / kettles / Pemberton. 2. often / on Mondays / is / late / the train. 3. a problem / there / with the invoice / is.
+> 1. Pemberton sells kettles in twelve countries.
+> 2. The train is often late on Mondays.
+> 3. There is a problem with the invoice.
+
+? Quelle phrase est bien construite ?
++ We always check the figures carefully.
+~ We check always carefully the figures.
+~ Always we the figures check carefully.
+> “Always” avant le verbe, le complément collé au verbe, la manière à la fin.
+
+!retenir Une idée, une phrase, un point. Sujet, verbe, complément, puis comment, où, quand. There is pour l’existence, it is pour décrire. Always et often se placent avant le verbe, après be.
+
+# Questionner et nier sans trembler | 1
+
+« You have the keys? » demande Louison. Gareth cherche dans ses poches, puis comprend. « Oh, it was a question! » Pour un Français, il suffit de lever la voix. En anglais, la question se construit. Elle a même un ouvrier attitré.
+
+## L’ouvrier s’appelle do
+
+Dans une affirmation, il dort. Dès que l’on nie ou que l’on questionne, il se lève et prend sur lui la marque du temps et de la personne.
+
+| Affirmation | Négation | Question |
+| They sell tea. | They do not sell tea. | Do they sell tea? |
+| She sells tea. | She does not sell tea. | Does she sell tea? |
+| He sold tea. | He did not sell tea. | Did he sell tea? |
+
+Le verbe, lui, redevient nu. “She does not **sell**”, “did he **sell**”. Mettre deux marques est une faute classique : “she does not sells”, “did he sold”.
+
+## Ceux qui se débrouillent seuls
+
+“**Be**”, “**have**” quand il aide un participe, et tous les **modaux** n’ont pas besoin de do. Ils passent devant le sujet pour questionner, et prennent “not” derrière eux pour nier.
+
+| Affirmation | Question | Négation |
+| It is ready. | Is it ready? | It is not ready. |
+| They have paid. | Have they paid? | They have not paid. |
+| We can help. | Can we help? | We cannot help. |
+| You should wait. | Should you wait? | You should not wait. |
+
+“**Cannot**” s’écrit en un seul mot. C’est le seul : “should not”, “must not”, “do not” s’écrivent en deux.
+
+## Les mots qui ouvrent une question
+
+| Anglais | Français |
+| who | qui |
+| what | que, quoi |
+| which | lequel, quel (choix limité) |
+| when | quand |
+| where | où |
+| why | pourquoi |
+| how | comment |
+| how much | combien (non comptable) |
+| how many | combien (comptable) |
+| how long | combien de temps |
+| how often | à quelle fréquence |
+
+%flux Bâtir une question : Mot en wh- > Auxiliaire > Sujet > Verbe > Le reste
+
+“**When** | **does** | the shop | open | on Sunday?” “**Why** | **did** | they | leave?” “**How much** | **does** | it | cost?”
+
+!attention [Quand who est le sujet] “Who **paid** the bill?” : « qui a payé ? ». Ici, “who” est lui-même le sujet, donc pas de do. Mais “Who **did** you **pay**?” : « qui avez-vous payé ? ». Le sens change complètement.
+
+? Que veut dire “Who did the auditor call?” ?
++ Qui l’auditeur a-t-il appelé ?
+~ Qui a appelé l’auditeur ?
+~ L’auditeur a-t-il appelé quelqu’un ?
+> Il y a “did”, donc le sujet est “the auditor”. « Qui a appelé l’auditeur ? » se dirait “Who called the auditor?”
+
+## La question polie
+
+Dans un courriel, la question directe peut sembler brusque. On l’enveloppe, et l’ordre des mots redevient celui d’une phrase normale.
+
+| Directe | Enveloppée |
+| Where is the file? | Could you tell me where the file is? |
+| When will it arrive? | I would like to know when it will arrive. |
+| Is it possible? | I was wondering if it is possible. |
+
+!anglais [Three polite questions] Could you tell me how much the delivery costs? I would also like to know when the goods will be shipped. Finally, I was wondering if you offer a discount for large orders.
+
+!exemple [L’erreur à ne pas faire] « Could you tell me where **is** the file? » Deux questions l’une dans l’autre : une de trop. On questionne une seule fois, au début.
+
+## Répondre court
+
+“Do you agree?” “Yes, I **do**.” “Has she left?” “No, she **has not**.” On reprend l’auxiliaire. Un simple “no” claque comme une porte. Et pour adoucir : “I am afraid not.”
+
+?! Transformez ces questions directes en questions polies, comme dans un courriel. 1. When is the meeting? 2. How many people work there? 3. Can you deliver before Friday?
+> 1. Could you tell me when the meeting is?
+> 2. I would like to know how many people work there.
+> 3. I was wondering if you could deliver before Friday.
+> **À remarquer.** Dans les trois réponses, le sujet repasse devant le verbe : “the meeting is”, “people work”, “you could deliver”.
+
+?! Mettez à la forme négative. 1. The supplier delivers on Saturdays. 2. They sent the contract. 3. We can accept this price. 4. The figures are correct.
+> 1. The supplier does not deliver on Saturdays.
+> 2. They did not send the contract.
+> 3. We cannot accept this price.
+> 4. The figures are not correct.
+
+? Quelle question est correcte ?
++ How long does it take to repair a kettle?
+~ How long takes it to repair a kettle?
+~ How long does it takes to repair a kettle?
+> Mot en wh-, puis does, puis le sujet, puis le verbe nu.
+
+!retenir Do, does, did pour nier et questionner. Le verbe reste nu. Be, have et les modaux se passent de do. Dans une question polie, on revient à l’ordre normal.
+
+# Le présent : ce qui est vrai, ce qui bouge | 1
+
+Le journal du matin titre : “Prices rise”. Dolly lit à voix haute et ajoute : “Prices **are rising**, love. I saw them move.” Elle a tout compris. Les journaux aiment le présent simple dans les titres. Dans une phrase, une évolution demande “-ing”.
+
+## Le présent simple
+
+Il dit une vérité, une habitude, un horaire, un sentiment. Il ne dit pas ce que l’on est en train de faire.
+
+| Usage | Exemple en anglais |
+| un fait | The company employs 140 people. |
+| une habitude | We close the books in January. |
+| un horaire | The train leaves at 6:42. |
+| un état | I agree with you. |
+
+À la troisième personne du singulier, le “s” prend parfois un “e” : “she watch**es**”, “he go**es**”, “it do**es**”. Après une consonne, “y” devient “ies” : “the firm suppl**ies**”, “she stud**ies**”. Après une voyelle, rien ne change : “he pays”, “she employs”.
+
+!attention [Le sujet caché] “The number of customers **is** growing”. Le vrai sujet est “the number”, au singulier. “Each of our shops **has** a manager.” Le sujet est “each”. Avant d’écrire un verbe, cherchez toujours le vrai sujet, même s’il est loin.
+
+? Complétez : “The price of raw materials ___ every year.”
++ rises
+~ rise
+~ are rising
+> Le sujet est “the price”, au singulier. “Raw materials” ne fait que le préciser.
+
+## Le présent en -ing
+
+**Be + verbe + -ing** : l’action est en cours, provisoire, ou elle évolue.
+
+| Usage | Exemple en anglais |
+| en ce moment | She is talking to a client. |
+| provisoire | I am staying with a friend. |
+| une évolution | The market is changing fast. |
+| un projet fixé | We are meeting them on Friday. |
+| un agacement | He is always losing his keys! |
+
+Orthographe : “make, mak**ing**” perd son “e”. “Cut, cut**ting**”, “plan, plan**ning**” doublent la consonne. “Lie, **lying**” et “die, **dying**” changent tout.
+
+## Les verbes qui restent simples
+
+Certains verbes ne se mettent presque jamais en “-ing”, car ils disent un état.
+
+| Famille | Verbes en anglais |
+| savoir | know, understand, believe |
+| vouloir | want, need, prefer |
+| posséder | own, belong to, have |
+| sembler | seem, look, appear |
+| coûter | cost, contain, depend on |
+
+“**Think**” a deux vies. “I **think** it is a good idea” : c’est mon avis. “I **am thinking** about a new job” : je suis en train d’y réfléchir. “**Have**” aussi : “I have a car”, mais “We are having lunch”.
+
+## Le présent dans vos copies
+
+Vous l’utiliserez partout, avec une règle très simple.
+
+| Vous parlez… | Temps |
+| de l’article | The article explains that… |
+| du dessin | The cartoon shows… |
+| d’un personnage qui agit | A man is carrying a sign. |
+| d’une évolution | More and more firms are leaving. |
+| d’un fait général | Water boils at 100 degrees. |
+
+!anglais [Reading the news] Inflation affects everybody, but it does not affect everybody equally. Rich families spend a small part of their income on food. Poor families spend much more. At the moment, food prices are rising faster than wages. As a result, more people are asking for help, and charities are running out of supplies.
+
+| Anglais | Français |
+| income | le revenu |
+| wages | les salaires |
+| to spend on | dépenser pour |
+| to run out of | manquer de |
+| a charity | une association d’aide |
+
+? Pourquoi “are running out” et pas “run out” ?
++ C’est une situation qui évolue en ce moment
+~ C’est une vérité éternelle
+~ C’est une question
+> “At the moment” et l’idée d’une dégradation appellent la forme en “-ing”.
+
+?! Présent simple ou en -ing ? 1. We (look for) a new supplier this month. 2. Our supplier (own) three factories. 3. The board (meet) every quarter. 4. Overdraft (sleep) on your report right now. 5. I (not understand) this figure.
+> 1. We are looking for a new supplier this month.
+> 2. Our supplier owns three factories.
+> 3. The board meets every quarter.
+> 4. Overdraft is sleeping on your report right now.
+> 5. I do not understand this figure.
+
+?! Traduisez. 1. De plus en plus de clients achètent en ligne. 2. L’article traite du télétravail. 3. Ce modèle coûte 79 livres. 4. Le personnage du dessin tient une valise vide.
+> 1. More and more customers are buying online.
+> 2. The article deals with remote work.
+> 3. This model costs £79.
+> 4. The character in the cartoon is holding an empty suitcase.
+
+!retenir Présent simple : faits, habitudes, états, contenu d’un article. Présent en -ing : action en cours, évolution, projet fixé. Le verbe s’accorde avec le vrai sujet, même s’il se cache.
+
+# Le passé fini : preterite | 1
+
+Au premier étage, une galerie de portraits raconte la famille Pemberton. Sous chaque tableau, une petite plaque au passé. « He was born in 1890. He invented. He argued. He died. » Winifred commente : « In my family, we argued a lot. »
+
+## Une porte fermée
+
+Le preterite parle d’une action **terminée**, à un moment **passé** que l’on connaît ou que l’on devine. La porte est fermée derrière elle.
+
+| Repère | Exemple en anglais |
+| in 1921 | He opened a shop in 1921. |
+| last year | Sales fell last year. |
+| two days ago | I called you two days ago. |
+| yesterday | We met yesterday. |
+| when… | When I was a child, I hated tea. |
+
+Pour les verbes réguliers, on ajoute **-ed** à toutes les personnes. Aucun “s”, aucune variation : “I worked, she worked, they worked”. Orthographe : “plan, plan**ned**”, “stop, stop**ped**”, “supply, suppl**ied**”, “decide, decide**d**”.
+
+## “Be” et ses deux formes
+
+“I, he, she, it **was**” ; “you, we, they **were**”. C’est le seul verbe qui change selon la personne au passé. “The figures **were** wrong.” “The board **was** furious.”
+
+## Quarante irréguliers pour l’épreuve
+
+Ils ne sont pas si nombreux, et ils reviennent sans cesse. Apprenez-en cinq par jour, à voix haute, avec le bouton de lecture.
+
+| Anglais | Français |
+| become, became, become | devenir |
+| begin, began, begun | commencer |
+| break, broke, broken | casser |
+| bring, brought, brought | apporter |
+| build, built, built | construire |
+| buy, bought, bought | acheter |
+| choose, chose, chosen | choisir |
+| come, came, come | venir |
+| cost, cost, cost | coûter |
+| cut, cut, cut | couper, réduire |
+| do, did, done | faire |
+| draw, drew, drawn | dessiner, tirer |
+| fall, fell, fallen | tomber, baisser |
+| feel, felt, felt | ressentir |
+| find, found, found | trouver |
+| forget, forgot, forgotten | oublier |
+| get, got, got | obtenir |
+| give, gave, given | donner |
+| go, went, gone | aller |
+| grow, grew, grown | croître |
+
+| Anglais | Français |
+| hold, held, held | tenir |
+| keep, kept, kept | garder |
+| know, knew, known | savoir |
+| lead, led, led | mener |
+| leave, left, left | quitter |
+| lose, lost, lost | perdre |
+| make, made, made | faire, fabriquer |
+| mean, meant, meant | signifier |
+| meet, met, met | rencontrer |
+| pay, paid, paid | payer |
+| put, put, put | mettre |
+| rise, rose, risen | augmenter |
+| run, ran, run | courir, diriger |
+| say, said, said | dire |
+| sell, sold, sold | vendre |
+| send, sent, sent | envoyer |
+| speak, spoke, spoken | parler |
+| spend, spent, spent | dépenser |
+| take, took, taken | prendre |
+| think, thought, thought | penser |
+
+!attention [Rise et raise] “To **rise**, rose, risen” : augmenter tout seul. “Prices **rose**.” “To **raise**, raised, raised” : augmenter quelque chose. “We **raised** our prices.” Le premier n’a pas de complément, le second en a toujours un.
+
+? Quelle phrase est juste ?
++ The bank raised its rates and unemployment rose.
+~ The bank rose its rates and unemployment raised.
+~ The bank rised its rates and unemployment raised.
+> La banque augmente **ses taux** : raise. Le chômage augmente **tout seul** : rise.
+
+## Une petite histoire au passé
+
+!anglais [The pedal kettle] In 1938, Arthur Pemberton had an unusual idea. He wanted people to boil water without gas or electricity, so he designed a kettle with pedals. You sat on a small chair, you pedalled for twenty minutes, and you got a cup of warm water.
+! He bought a full page in a newspaper and sold four kettles. One of the customers was his mother. The company lost a lot of money that year. Arthur never spoke about it again, but he kept the prototype. Today it is in the attic, next to the Christmas decorations.
+
+| Anglais | Français |
+| to design | concevoir |
+| to boil | faire bouillir |
+| the attic | le grenier |
+| a prototype | un prototype |
+
+? Combien de bouilloires Arthur a-t-il vendues ?
++ Quatre
+~ Vingt
+~ Aucune
+> “He sold four kettles.” Dont une à sa mère, ce qui aide peu.
+
+?! Mettez au preterite. 1. We (send) the goods on Monday. 2. The company (not make) a profit. 3. Why (they / close) the factory? 4. Costs (rise) sharply. 5. The bank (lend) us £50,000.
+> 1. We sent the goods on Monday.
+> 2. The company did not make a profit.
+> 3. Why did they close the factory?
+> 4. Costs rose sharply.
+> 5. The bank lent us £50,000.
+
+?! Racontez en anglais, au passé, l’histoire d’une petite entreprise inventée, en 60 mots environ : création, difficulté, solution.
+> **Modèle.** In 2015, two sisters opened a bakery in Lyon. At first, nobody came, because the street was closed for six months. They nearly gave up. Then they bought an old van and sold their bread in front of offices. Workers loved it. Two years later, they had three vans and eleven employees, and they never paid rent again.
+> **À remarquer.** “At first” : au début. “Then” : ensuite. “Two years later” : deux ans plus tard. Ces trois repères tiennent toute l’histoire.
+
+!retenir Date finie, porte fermée : preterite. -ed pour les réguliers, le cœur pour les autres. Did prend la marque du passé, le verbe reste nu. Rise monte seul, raise fait monter.
+
+# Le present perfect : le passé qui frappe à la porte | 1
+
+« J’ai fini ! » dit Louison. “**I have finished**”, traduit-elle. Bravo. « J’ai fini hier », ajoute-t-elle. “I have finished yesterday.” Overdraft lève une oreille. Même le chat a entendu la faute.
+
+## Have + participe passé
+
+Ce temps ressemble au passé composé français. Il ne s’emploie pourtant pas comme lui. Il parle du passé pour dire quelque chose du **présent**.
+
+| Raison | Exemple en anglais |
+| résultat visible | I have lost my badge. |
+| bilan, sans date | We have opened two shops. |
+| expérience | She has never been to Asia. |
+| nouvelle fraîche | The CEO has just resigned. |
+| ça dure encore | He has worked here for years. |
+
+“I **have lost** my badge” veut dire : je ne l’ai pas, laissez-moi entrer. “I **lost** my badge yesterday” raconte un fait d’hier. Dans le premier cas, vous êtes à la porte. Dans le second, vous racontez votre journée.
+
+## Le test de la date
+
+%flux Quel temps choisir ? : Y a-t-il une date finie ? > Si oui, preterite > Si non, est-ce lié à aujourd’hui ? > Si oui, present perfect
+
+| Preterite | Present perfect |
+| yesterday | already, yet |
+| last month | recently |
+| in 2020 | since 2020 |
+| ten years ago | for ten years |
+| when I was young | so far, until now |
+
+? Complétez : “The government ___ a new law last week.”
++ passed
+~ has passed
+~ passes
+> “Last week” est une date finie. Sans elle, on écrirait “has passed a new law”.
+
+## Depuis, pendant, il y a
+
+C’est le nid à fautes préféré des francophones.
+
+| En français | Anglais |
+| depuis 2010 (et encore) | since 2010, avec have |
+| depuis dix ans (et encore) | for ten years, avec have |
+| pendant dix ans (fini) | for ten years, avec le preterite |
+| il y a dix ans | ten years ago, avec le preterite |
+
+!anglais [Three lives] Dolly has worked here for thirty-one years. She started in 1995. Her husband worked for a bank for six years, then he became a gardener. He left the bank twenty years ago and he has never worn a tie since.
+
+Lisez bien : “has worked **for** thirty-one years”, elle y est encore. “worked for a bank **for** six years”, c’est fini.
+
+? Que veut dire “He worked in London for five years” ?
++ Il a travaillé cinq ans à Londres, et il n’y travaille plus
+~ Il travaille à Londres depuis cinq ans
+~ Il travaillera à Londres pendant cinq ans
+> Preterite : la porte est fermée. S’il y était encore : “He has worked in London for five years.”
+
+## Already, yet, just, ever, never
+
+| Anglais | Français | Place |
+| already | déjà (affirmation) | have already paid |
+| yet | déjà ? pas encore | fin de phrase |
+| just | venir de | have just arrived |
+| ever | déjà, un jour | Have you ever… ? |
+| never | jamais | have never seen |
+
+« Je viens de recevoir votre lettre » : “I **have just received** your letter.” « Nous n’avons pas encore décidé » : “We **have not decided yet**.”
+
+## Have been + -ing
+
+Pour insister sur la durée d’une **activité** qui continue : “We **have been waiting** for two hours.” “Prices **have been rising** since January.” Le résultat compte moins que le temps passé. Dans une copie, une ou deux de ces formes font très bon effet.
+
+!anglais [A trend in one paragraph] Remote work has grown since 2020. Before the pandemic, it was rare. During the lockdowns, millions of people worked from their kitchens. Since then, most firms have chosen a mixed solution. The office has not disappeared, but it has changed: people now go there to meet, not to type.
+
+?! Preterite ou present perfect ? 1. Our costs (double) since 2022. 2. The minister (resign) on Monday. 3. We (not receive) your payment yet. 4. How long (you / know) this client? 5. They (sign) the contract two weeks ago.
+> 1. Our costs have doubled since 2022.
+> 2. The minister resigned on Monday.
+> 3. We have not received your payment yet.
+> 4. How long have you known this client?
+> 5. They signed the contract two weeks ago.
+
+?! Traduisez. 1. L’entreprise existe depuis plus de cent ans. 2. Nous avons ouvert notre premier magasin en 1987. 3. Avez-vous déjà travaillé à l’étranger ? 4. Le nombre de cyberattaques augmente depuis plusieurs années.
+> 1. The company has existed for more than a hundred years.
+> 2. We opened our first shop in 1987.
+> 3. Have you ever worked abroad?
+> 4. The number of cyberattacks has been rising for several years.
+> **À remarquer.** Phrase 4 : le français est au présent, l’anglais ne l’est pas. “For several years” appelle “has been rising”.
+
+!retenir Date finie : preterite. Lien avec maintenant : have + participe. Since pour le point de départ, for pour la durée. Jamais de present perfect avec yesterday, last ou ago.
+
+# Raconter avec du relief | 1
+
+Le comité attend le récit de la panne de mardi. Louison commence : « The machine stopped. We called the technician. The oil leaked. » Tout est au même niveau, plat comme la Beauce. Qui a fui avant qui ? Une histoire a besoin de profondeur. L’anglais a deux temps pour cela.
+
+## Le décor : was / were + -ing
+
+Le **past continuous** peint l’arrière-plan. Quelque chose était en train de se passer. Le preterite fait entrer l’événement.
+
+!anglais [Tuesday, 10:40] It was raining. Thirty people were working on the line and the radio was playing an old song. Suddenly, the lights went out. Everybody stopped. Gareth, who was carrying a tray of cups, did not see the cat.
+
+| Décor (en cours) | Événement (arrive) |
+| It was raining | the lights went out |
+| We were talking | the phone rang |
+| He was carrying cups | he fell |
+
+Deux petits mots relient les deux : “**while**” (pendant que) devant le décor, “**when**” (quand) devant l’événement. “**While** we **were talking**, the phone rang.” “We were talking **when** the phone **rang**.”
+
+## L’avant de l’avant : had + participe
+
+Le **past perfect** recule d’un cran. Il dit ce qui s’était passé **avant** un moment déjà passé.
+
+!anglais [The cause] When the technician arrived, the machine had already stopped. The oil had leaked onto the floor. Nobody had checked the tank since May.
+
+%flux Trois profondeurs : had leaked (d’abord) > stopped (ensuite) > we called (enfin)
+
+“When she arrived, the meeting **started**” : ils l’attendaient. “When she arrived, the meeting **had started**” : elle est en retard. Un seul mot, deux réputations.
+
+? Que veut dire “When the police arrived, the thieves had left” ?
++ Les voleurs étaient partis avant l’arrivée de la police
+~ Les voleurs sont partis à la vue de la police
+~ Les voleurs partaient tranquillement
+> “Had left” : partis avant. Avec “left” tout court, ils partiraient à ce moment-là.
+
+## Used to : ce qui n’est plus
+
+« Avant, on fabriquait tout ici. » L’imparfait français des habitudes perdues se dit “**used to**”.
+
+| Anglais | Français |
+| We used to make our own cables. | Avant, nous fabriquions nos câbles. |
+| People used to write letters. | Les gens écrivaient des lettres. |
+| Did you use to smoke? | Est-ce que vous fumiez ? |
+
+!attention [Deux used to] “I **used to** work late” : avant, je travaillais tard. “I **am used to working** late” : j’ai l’habitude de travailler tard. Dans le second cas, “to” est une préposition, donc “-ing”.
+
+## Quel temps français pour quel temps anglais ?
+
+| En français | Souvent, en anglais |
+| J’ai signé hier | I signed (preterite) |
+| J’ai signé, c’est bon | I have signed (present perfect) |
+| Je signais quand… | I was signing |
+| Je signais tous les jours | I used to sign, I signed |
+| J’avais signé | I had signed |
+
+Ne traduisez pas un temps, traduisez une **situation**. Le passé composé et l’imparfait n’ont pas d’équivalent fixe.
+
+## Un compte rendu d’incident
+
+!anglais [Incident report] On Tuesday 9 March at 10:40, the main line stopped for two hours. The staff were assembling the last boxes of an American order.
+! The cause was simple. Oil had leaked from the tank during the night, and the safety system cut the power. Nobody was hurt.
+! We called the technician at 10:50. He had replaced the part by 12:30, and production started again at 12:45.
+! We lost about 180 kettles. To avoid a similar problem, the tank will now be checked every Monday.
+
+Ce modèle peut servir pour n’importe quel incident : **what happened, why, what we did, what we will change**. Quatre temps, quatre petites parties.
+
+?! Écrivez les verbes au bon temps. While the accountants (close) the books, they (notice) a strange payment. Somebody (pay) the same invoice twice. They (call) the bank at once.
+> While the accountants **were closing** the books, they **noticed** a strange payment. Somebody **had paid** the same invoice twice. They **called** the bank at once.
+> **À remarquer.** Décor : were closing. Événement : noticed, called. Avant : had paid.
+
+?! Écrivez un compte rendu de 70 à 90 mots : un colis important a été livré à la mauvaise adresse vendredi. Suivez les quatre parties du modèle.
+> **Modèle.** On Friday 12 March, a box of forty kettles was delivered to the wrong address. The customer, a hotel in Bath, was waiting for it before a wedding.
+> The driver had received an old list, because nobody had updated the file. We called the hotel at 3 p.m. and apologised. A second van left Saltmere at 3:20 and arrived at 7.
+> The wedding guests had tea on time. From now on, the sales department will update addresses every Friday morning.
+> Ce modèle fait 80 mots.
+
+? Quelle phrase dit « Avant, nous vendions des théières » ?
++ We used to sell teapots.
+~ We are used to selling teapots.
+~ We use to sell teapots every day.
+> “Used to” + verbe : une habitude passée et finie.
+
+!retenir Was + -ing pour le décor, preterite pour l’événement, had + participe pour l’avant. Used to pour une habitude disparue. On traduit une situation, pas un temps.
+
+# Parler de demain | 1
+
+« Tomorrow I send the budget », écrit Louison. Rupert répond : « Is it a train? » Car le présent simple, pour l’avenir, sert surtout aux horaires. Les budgets, eux, ne partent jamais à l’heure exacte.
+
+## Quatre futurs, quatre intentions
+
+| Forme | Intention | Exemple en anglais |
+| will | annonce, promesse | We will refund you. |
+| be going to | projet ou signe visible | It is going to rain. |
+| be + -ing | rendez-vous fixé | I am seeing the bank on Monday. |
+| présent simple | horaire officiel | The plane leaves at 9:15. |
+
+Pour l’épreuve, “**will**” suffit dans neuf cas sur dix. Il est court, invariable et toujours correct pour une annonce : “The shop **will** open on 3 May.” “This measure **will** reduce costs.”
+
+La négation est “**will not**”. La forme courte “won’t” appartient à la conversation.
+
+## La règle de when et de if
+
+En français : « quand je **recevrai** la lettre, je répondrai ». Deux futurs. En anglais, un seul : le verbe qui suit “when” reste au présent.
+
+| Anglais | Français |
+| When we receive the goods, we will pay. | Quand nous recevrons… |
+| As soon as he calls, I will tell you. | Dès qu’il appellera… |
+| We will not start until you sign. | …tant que vous n’aurez pas signé |
+| Before you leave, please close the window. | Avant de partir… |
+
+!attention [Une exception qui n’en est pas une] “I do not know when he **will** come.” Ici, “when” introduit une question cachée, pas un moment. « Je ne sais pas quand il viendra. » Le futur est donc normal.
+
+? Complétez : “We will send the contract as soon as the board ___ it.”
++ approves
+~ will approve
+~ approved
+> “As soon as” se comporte comme “when” : le présent derrière lui.
+
+## Prévoir sans jurer
+
+Personne ne connaît l’avenir. Une copie qui affirme trop perd en crédit. L’anglais aime les futurs prudents.
+
+%pyramide Du plus sûr au plus fragile : will certainly > will probably > is likely to > may > might > is unlikely to
+
+| Anglais | Français |
+| It is likely to rise. | Cela va sans doute augmenter. |
+| It is unlikely to last. | Il est peu probable que cela dure. |
+| It could change. | Cela pourrait changer. |
+| It is bound to happen. | Cela arrivera forcément. |
+
+“**Likely**” est un adjectif, pas un adverbe : “prices **are likely to** rise”. Cette construction est un petit bijou de copie : elle est simple, elle nuance, et peu de candidats l’utilisent.
+
+!anglais [Tomorrow’s kettle] Kettles will not disappear, but they are likely to change. In ten years, most of them will probably be repaired rather than replaced. Some may talk to your phone. A few might even make the tea. However, they are unlikely to wash the cup, and that, I am afraid, is the real problem.
+
+## Vouloir, espérer, compter
+
+| Anglais | Français |
+| We plan to hire ten people. | Nous comptons embaucher… |
+| We hope to break even in May. | Nous espérons atteindre l’équilibre… |
+| We expect sales to grow. | Nous nous attendons à ce que… |
+| We intend to appeal. | Nous avons l’intention de… |
+| The meeting is due to start at 10. | La réunion doit commencer à… |
+
+“To **expect**” se construit avec un nom puis “to” : “We expect **demand to** fall.” Ne dites pas “we expect that demand will fall” : ce n’est pas faux, mais plus lourd.
+
+?! Complétez avec la bonne forme. 1. When the new model (be) ready, we (launch) it in Ohio. 2. I (call) you if I (have) any news. 3. Interest rates (be likely / fall) next year. 4. The office (close) for the holidays from 24 December.
+> 1. When the new model is ready, we will launch it in Ohio.
+> 2. I will call you if I have any news.
+> 3. Interest rates are likely to fall next year.
+> 4. The office will be closed for the holidays from 24 December.
+
+?! Écrivez trois phrases prudentes sur l’avenir du télétravail, avec likely, may et unlikely.
+> **Modèle.** Hybrid work is likely to remain common in offices. Some firms may ask their staff to come back more often. However, a full return to five days in the office is unlikely.
+
+? Quelle phrase est correcte ?
++ When you arrive, ask for Dolly.
+~ When you will arrive, ask for Dolly.
+~ When you are arriving, will ask for Dolly.
+> Pas de “will” après “when” quand il dit le moment.
+
+!retenir Will annonce et promet. Après when, if, as soon as, until : le présent. Is likely to, may et might rendent la prévision prudente. Plan to, hope to, expect somebody to.
+
+# Devoir, pouvoir, conseiller | 1
+
+Winifred a fait encadrer un panneau trouvé dans un train : “Passengers must not talk to the driver. The driver must not talk to passengers. Lunch may be taken in silence.” « Everything about England, dit-elle, is in the modal verbs. »
+
+## Une famille à part
+
+Les **modaux** sont can, could, may, might, must, shall, should, will, would. Ils ont trois règles communes. Pas de “s”. Pas de “do”. Pas de “to” derrière eux.
+
+| Anglais | Ce qu’il exprime |
+| must | obligation forte, ou quasi-certitude |
+| should | conseil, attente |
+| can | capacité, permission |
+| could | possibilité, demande polie |
+| may | possibilité, permission formelle |
+| might | possibilité faible |
+| would | condition, politesse |
+
+## L’obligation et son absence
+
+%matrice Obliger, interdire, libérer : must = Vous êtes obligé. You must sign. > must not = C’est interdit. You must not copy it. > do not have to = Ce n’est pas obligatoire. You do not have to stay. > should = C’est conseillé. You should ask first.
+
+“**Must**” sent l’autorité de celui qui parle, ou la loi. “**Have to**” sent la contrainte extérieure : “I have to leave at five, my train is waiting.” Et “have to” se met à tous les temps, ce que “must” ne sait pas faire : “we **had to** close”, “you **will have to** wait”.
+
+!attention [Must n’a pas de passé] « Nous avons dû fermer le magasin » : “We **had to** close the shop”. “We must closed” n’existe pas.
+
+? Quelle phrase dit « Vous n’êtes pas obligé de répondre » ?
++ You do not have to reply.
+~ You must not reply.
+~ You should not reply.
+> “Must not” interdit. “Should not” déconseille. “Do not have to” libère.
+
+## Le reproche et le regret
+
+“**Should have** + participe” : on aurait dû. “**Could have** + participe” : on aurait pu.
+
+| Anglais | Français |
+| We should have checked. | Nous aurions dû vérifier. |
+| They could have warned us. | Ils auraient pu nous prévenir. |
+| It must have been expensive. | Cela a dû coûter cher. |
+| He may have forgotten. | Il a peut-être oublié. |
+
+Ces formes sont parfaites dans une réclamation, ou pour commenter la décision d’une entreprise. “The company **should have told** its customers earlier.”
+
+## La déduction
+
+“**Must**” et “**can’t be**” servent aussi à deviner. “She **must be** tired” : elle est sûrement fatiguée. “It **cannot be** true” : ce n’est pas possible. Dans un commentaire de dessin, c’est l’outil idéal : “The man **must be** the manager, because he **is wearing** a suit.”
+
+!anglais [House rules, by Dolly] You must sign in at reception. You must not feed the cat after 4 p.m. You do not have to wear a tie, but you should wear shoes. You may use my kettle. You might even like my scones. And if you break the photocopier, you could at least pretend to be sorry.
+
+? Selon Dolly, que peut-on faire sans y être obligé ?
++ Porter une cravate
+~ Signer le registre
+~ Nourrir le chat à 17 heures
+> “You do not have to wear a tie.” Le registre est obligatoire, le chat est interdit de goûter.
+
+## Shall : rare mais utile
+
+“**Shall we** begin?” : si nous commencions ? “**Shall I** send you a copy?” : voulez-vous que je… ? Dans les contrats, “shall” crée une obligation : “The buyer **shall pay** within 30 days.” En dehors de ces cas, oubliez-le.
+
+## La politesse au conditionnel
+
+| Direct | Poli |
+| I want a meeting. | I would like a meeting. |
+| Can you help? | Could you help? |
+| Is Friday OK? | Would Friday suit you? |
+| Pay now. | Would you mind paying today? |
+
+“Would you **mind** + -ing” : « cela vous dérangerait-il de… ». La bonne réponse est donc “**not at all**” (pas du tout), et non “yes”.
+
+?! Exprimez en anglais. 1. Vous devriez engager un avocat. 2. Il est interdit de photographier l’atelier. 3. Nous avons dû annuler la commande. 4. Vous n’avez pas besoin d’imprimer ce document. 5. Ils auraient dû nous prévenir.
+> 1. You should hire a lawyer.
+> 2. You must not take photographs in the workshop.
+> 3. We had to cancel the order.
+> 4. You do not have to print this document.
+> 5. They should have warned us.
+
+?! Écrivez cinq règles de bon usage de la messagerie dans votre bureau, avec must, must not, should, do not have to et may.
+> **Modèle.** You must use a strong password. You must not forward confidential files to your private address. You should answer clients within one day. You do not have to read your emails at the weekend. You may call the IT team if you need help.
+
+!retenir Pas de s, pas de do, pas de to. Must not interdit, do not have to libère. Had to pour le passé. Should have + participe : on aurait dû. Would et could adoucissent.
+
+# Si, et seulement si | 1
+
+« If I will have time, I will help you », promet Louison. Priya soupire. « Si un jour tu veux être riche, vends les “will” que tu mets en trop. » Le mot **if** ouvre trois portes : le possible, l’imaginaire et le regret.
+
+## Trois portes
+
+| Porte | Après if | L’autre moitié |
+| possible | présent | will + verbe |
+| imaginaire | preterite | would + verbe |
+| regret | had + participe | would have + participe |
+
+!anglais [Three doors] If the bank agrees, we will buy the machine. That is possible: we are waiting for an answer.
+! If we had a million pounds, we would buy three machines. That is a dream: we do not have a million pounds.
+! If we had bought the machine in 2019, we would have saved a fortune. That is a regret: it is too late.
+
+%flux Du possible au regret : If we win, we will celebrate > If we won, we would celebrate > If we had won, we would have celebrated
+
+Remarquez le glissement : à chaque porte, on **recule d’un temps**. Plus le temps recule, moins la chose est réelle.
+
+? Que comprend-on dans “If we had more staff, we would open on Sundays” ?
++ Ils n’ont pas assez de personnel et n’ouvrent pas le dimanche
+~ Ils vont bientôt ouvrir le dimanche
+~ Ils ont ouvert le dimanche l’an dernier
+> Le preterite après “if” ne parle pas du passé. Il parle d’une situation imaginaire, maintenant.
+
+## If I were you
+
+Pour conseiller, l’anglais se met à votre place : “If I **were** you, I would check the figures.” On utilise “were” à toutes les personnes. “If I was” s’entend souvent, mais “were” est plus soigné, et vous êtes à un examen.
+
+## D’autres façons de dire si
+
+| Anglais | Français |
+| unless | à moins que, sauf si |
+| provided that | à condition que |
+| as long as | tant que, du moment que |
+| in case | au cas où |
+| whether… or not | si oui ou non |
+| otherwise | sinon |
+
+“We will cancel the order **unless** you deliver by Friday” : sauf si vous livrez. “**Unless**” contient déjà la négation. N’ajoutez pas “not”.
+
+“**Whether**” remplace “if” quand on hésite entre deux réponses : “We do not know **whether** the tax will increase.” Après une préposition, lui seul est possible : “the debate **about whether** AI destroys jobs”.
+
+!attention [Would n’habite pas derrière if] “If we **would** have money” est faux. “Would” se place dans l’autre moitié : “If we **had** money, we **would** invest.”
+
+## Négocier avec des si
+
+Les affaires vivent de conditions. En négociation, on pose sa condition d’abord, son cadeau ensuite.
+
+!anglais [A small negotiation] “If you ordered 500 units, we could offer you 8 per cent.” “And if we paid within ten days?” “If you paid within ten days, I would be able to add free delivery.” “Then we have a deal, as long as the boxes arrive before Easter.”
+
+Pourquoi le preterite dans “if you **ordered**” ? Parce que c’est plus poli : on imagine, on ne force pas la main du client.
+
+? Complétez : “Provided that you ___ before May, the training is free.”
++ register
+~ will register
+~ would register
+> “Provided that” se comporte comme “if” : le présent derrière lui.
+
+?! Mettez les verbes au bon temps. 1. If the price (be) lower, we would buy more. 2. If you (send) the form today, you will get an answer on Monday. 3. If they had tested the product, nobody (complain). 4. We will not sign unless you (change) this clause.
+> 1. If the price were lower, we would buy more.
+> 2. If you send the form today, you will get an answer on Monday.
+> 3. If they had tested the product, nobody would have complained.
+> 4. We will not sign unless you change this clause.
+
+?! Donnez trois conseils à une entreprise qui veut réduire ses déchets. Commencez chaque phrase par If I were you, If you, Unless.
+> **Modèle.** If I were you, I would start by measuring the waste. If you sold products in bulk, you would use fewer boxes. Unless you involve the staff, nothing will really change.
+> **À remarquer.** “In bulk” : en vrac. “To involve somebody” : associer quelqu’un.
+
+!retenir Possible : présent et will. Imaginaire : preterite et would. Regret : had + participe et would have. Jamais will ni would juste après if. Unless veut dire sauf si.
+
+# Le passif, ou l’art de ne pas accuser | 1
+
+Le vase de Winifred gît en morceaux. « It **was broken** », annonce Louison avec prudence. « By whom? » demande la vieille dame. Et voilà tout le passif : il dit ce qui est arrivé, et laisse la question du coupable en suspens.
+
+## Be + participe passé
+
+Le complément de la phrase active devient le sujet. “The team **repairs** the kettles” donne “The kettles **are repaired** by the team”.
+
+| Temps | Passif en anglais |
+| présent | Orders are packed here. |
+| présent en -ing | The roof is being repaired. |
+| preterite | Two people were injured. |
+| present perfect | The price has been reduced. |
+| futur | You will be paid on Friday. |
+| modal | This must be signed. |
+| infinitif | The file needs to be updated. |
+
+Pour réussir un passif, posez deux questions. À quel temps est **be** ? Quel est le **participe** du verbe ? Tout le reste suit.
+
+## Quand le choisir ?
+
+%matrice Quatre bonnes raisons : On ne sait pas qui = The money was stolen. > Tout le monde le sait = He was elected in May. > Cela n’a pas d’importance = Kettles are tested twice. > On préfère se taire = A mistake was made.
+
+Les textes officiels, les rapports et la presse l’adorent. Dans votre synthèse, repérez-le : “**Measures were taken**” se traduit bien par « on a pris des mesures » ou « des mesures ont été prises ».
+
+? “It was decided that the canteen would be closed.” Que sait-on ?
++ La cantine fermera, mais on ne sait pas qui l’a décidé
+~ La cantine a décidé de fermer elle-même
+~ Personne n’a rien décidé
+> Un passif sans “by” cache l’auteur. Parfois exprès.
+
+## Traduire « on »
+
+| En français | Anglais |
+| On m’a dit que… | I was told that… |
+| On nous a demandé de… | We were asked to… |
+| On dit que l’entreprise… | The company is said to… |
+| On construit une usine | A factory is being built |
+| Ici, on parle français | French is spoken here |
+
+“**One** must adapt” existe, mais sonne comme une duchesse. Préférez un passif, “people”, “we” ou “you” selon le cas.
+
+!attention [Des verbes sans passif] “To happen”, “to rise”, “to fall”, “to appear”, “to disappear” n’ont jamais de passif. “The accident **happened** on Monday”, et non “was happened”. “Prices **have risen**”, et non “were risen”.
+
+## Un passif bien particulier
+
+Quand un verbe a deux compléments, la **personne** devient souvent le sujet. “They gave **her** a prize” devient “**She was given** a prize”. « On lui a offert un poste » : “She **was offered** a job.” Cette tournure impressionne, et elle est simple.
+
+!anglais [The new line] The new production line was ordered in January. It was built in Germany and it was delivered in September. While it was being installed, the old one was sold to a museum. Forty employees have been trained to use it. If all goes well, 2,000 kettles a day will be produced next spring. The vase, however, has never been found out.
+
+La dernière phrase contient une faute volontaire. “**Found out**” s’emploie pour une vérité : “The truth has never been found out.” Pour le vase cassé, on écrira : “The person who broke the vase **has never been found**.”
+
+?! Mettez au passif, sans dire qui agit. 1. Somebody stole the laptop. 2. They will announce the results tomorrow. 3. We have cancelled the meeting. 4. You must keep receipts for six years. 5. They are redesigning the website.
+> 1. The laptop was stolen.
+> 2. The results will be announced tomorrow.
+> 3. The meeting has been cancelled.
+> 4. Receipts must be kept for six years.
+> 5. The website is being redesigned.
+
+?! Traduisez. 1. On nous a demandé de réduire les coûts. 2. Le contrat a été signé à Londres. 3. On lui a proposé un poste aux États-Unis. 4. Des mesures doivent être prises.
+> 1. We were asked to cut costs.
+> 2. The contract was signed in London.
+> 3. She was offered a job in the United States.
+> 4. Measures must be taken.
+
+? Quelle phrase est correcte ?
++ Unemployment has fallen since June.
+~ Unemployment was fallen since June.
+~ Unemployment has been fallen since June.
+> “To fall” n’a pas de passif. Et “since” appelle have.
+
+!retenir Be au bon temps, puis le participe. Le passif traduit souvent « on ». Rise, fall et happen n’ont pas de passif. She was offered a job : la personne en sujet.
+
+# A, an, the, ou le vide | 1
+
+Le docteur Hart, à la retraite, corrige les menus du pub au stylo rouge. Dimanche, il a barré le “the” de “We love **the** nature”. « Nature needs no article, Miss, dit-il à Louison. And no plastic straws either. »
+
+## La question à se poser
+
+%flux Choisir son article : Peut-on demander « lequel ? » > Oui, et on le sait : the > Oui, mais un parmi d’autres : a, an > Non, c’est en général : rien
+
+| Cas | Exemple en anglais |
+| connu ou unique | the invoice on your desk |
+| un parmi d’autres | an invoice |
+| en général, pluriel | Invoices are boring. |
+| en général, singulier abstrait | Patience is a virtue. |
+
+## Les noms abstraits et les groupes
+
+C’est ici que se perdent le plus de points. En français, on met « le » ou « la » partout. En anglais, une **idée générale** se promène sans article.
+
+| En français | Anglais |
+| la mondialisation | globalisation |
+| le changement climatique | climate change |
+| la concurrence | competition |
+| la technologie | technology |
+| les consommateurs | consumers |
+| la société (tous) | society |
+| le travail | work |
+| l’éducation | education |
+
+!attention [Le piège du « of »] Dès que vous précisez, “the” revient. “**Competition** is healthy”, mais “**the competition between** the two shops”. “**Education** costs money”, mais “**the education of** my children”.
+
+## Les toujours avec the
+
+“**The** environment, the economy, the climate, the government, the internet, the media, the press, the public, the future, the past.” Et les pays au pluriel ou composés : “**the** United Kingdom, **the** United States, **the** Netherlands”.
+
+Avec un adjectif qui désigne un groupe : “**the** rich, **the** poor, **the** unemployed”. Avec un superlatif : “**the** cheapest”. Avec un rang : “**the** first”.
+
+## Les toujours sans
+
+Les pays simples : “France, Britain, China”. Les langues : “English is easy”. Les repas : “We had lunch.” Les titres suivis d’un nom : “President Lincoln”, “Queen Victoria”. Les sociétés : “Pemberton”, “Marks & Spencer”. Et quelques lieux quand on y va pour leur but : “go to **work**, to **school**, to **bed**, to **hospital**” au Royaume-Uni.
+
+| Avec the | Sans article |
+| the UK | Britain |
+| the government | Parliament |
+| the EU | Europe |
+| the internet | social media |
+
+? Complétez : “___ inflation is a problem for ___ poor.”
++ (rien), the
+~ The, (rien)
+~ The, the
+> L’inflation en général : pas d’article. “The poor” : tout un groupe désigné par un adjectif.
+
+## A ou an ? L’oreille décide
+
+On ne regarde pas la lettre, on écoute le **son**. “**An** hour” (le h est muet), “**an** MBA” (on prononce « em »). “**A** university”, “**a** European company”, “**a** one-year contract” : le premier son est « you » ou « wa ».
+
+A et an disent aussi « par » : “twice **a** week”, “£20 **an** hour”.
+
+!anglais [Spot the articles] Technology changes the way we work. In a small office, an assistant can now answer a hundred emails an hour. The assistant is a machine, of course. It never asks for a coffee break. But people still prefer the voice of a human being, and the French trainee still prefers a real cup of tea.
+
+?! Barrez les « the » inutiles, ajoutez ceux qui manquent. 1. The globalisation has created the winners and the losers. 2. United States is richest country in world. 3. She is accountant in the London. 4. The young people care about the climate change. 5. Government should protect environment.
+> 1. Globalisation has created winners and losers.
+> 2. The United States is the richest country in the world.
+> 3. She is an accountant in London.
+> 4. Young people care about climate change.
+> 5. The government should protect the environment.
+
+?! Traduisez. 1. La confiance est essentielle dans les affaires. 2. La confiance des clients a baissé. 3. Il gagne 15 livres de l’heure. 4. Les salariés veulent de la reconnaissance.
+> 1. Trust is essential in business.
+> 2. The trust of customers has fallen, ou plus naturel : Customer trust has fallen.
+> 3. He earns £15 an hour.
+> 4. Employees want recognition.
+
+? Quelle phrase est juste ?
++ Society has changed since the internet arrived.
+~ The society has changed since internet arrived.
+~ The society has changed since the internet arrived.
+> La société en général : sans article. L’internet : toujours avec.
+
+!retenir En général, rien. Connu, unique ou précisé, the. Un parmi d’autres, a ou an. L’environnement, l’économie et les États-Unis prennent the. Le changement climatique, non.
+
+# Les noms : ceux qu’on compte et les autres | 1
+
+Louison demande à Imogen « an advice ». Imogen lui en donne trois, tous gratuits : « Eat breakfast. Learn your nouns. Never lend your umbrella. » Trois conseils, mais un seul mot : **advice**. Il ne se compte pas. Il se partage.
+
+## Le pluriel en général, et les rebelles
+
+On ajoute “s”. Après “s, x, ch, sh”, on ajoute “es” : “taxes, branches”. “Company” donne “compan**ies**”, “supply” donne “supplies”. Quelques rebelles :
+
+| Singulier | Pluriel |
+| a man, a woman | men, women |
+| a child | children |
+| a person | people |
+| a foot | feet |
+| a crisis | crises |
+| a phenomenon | phenomena |
+| a criterion | criteria |
+| a half | halves |
+
+“**People**” est un pluriel : “people **are** worried”, “many people **think**”. Jamais “people is”, jamais “peoples”, sauf pour parler des peuples.
+
+## Les indénombrables qui coûtent cher
+
+L’anglais les voit comme de l’eau ou du sable. On ne peut pas en prendre « un ». On en prend un **morceau**.
+
+| Anglais | Français |
+| advice | des conseils |
+| information | des informations |
+| news | des nouvelles |
+| evidence | des preuves |
+| research | des recherches |
+| progress | des progrès |
+| training | de la formation |
+| equipment | du matériel |
+| luggage | des bagages |
+| furniture | des meubles |
+| work | du travail |
+| waste | des déchets |
+| money | de l’argent |
+| traffic | la circulation |
+
+Pour en compter une unité : “a **piece of** advice”, “an **item of** news”. Pour rester vague : “**some** advice”, “**a lot of** information”. Et le verbe est au singulier : “the information **is** useful”, “the news **is** good”.
+
+!attention [Work et job] “**Work**” ne se compte pas. “**A job**” se compte. « J’ai trouvé un travail » : “I found **a job**”. « J’ai beaucoup de travail » : “I have a lot of **work**”. Et “works” désigne des œuvres, ou une usine dans de vieux textes.
+
+? Quelle phrase est correcte ?
++ The research shows that people are tired.
+~ The researches show that people is tired.
+~ The research show that peoples are tired.
+> Research est singulier, donc “shows”. People est pluriel, donc “are”.
+
+## Les noms toujours pluriels, ou qui le semblent
+
+“**Economics**, politics, statistics” se terminent par “s” mais sont des matières au singulier : “Economics **is** difficult.” À l’inverse, “goods” (marchandises), “savings” (épargne), “earnings” (gains), “premises” (locaux) et “headquarters” gardent toujours leur “s”.
+
+“**Staff**”, “the police”, “the government” peuvent être vus comme un groupe de gens : au Royaume-Uni, on écrit volontiers “the staff **are**”. Les Américains préfèrent le singulier. “The police **are**”, en revanche, est toujours pluriel.
+
+## La possession : le petit s qui possède
+
+“The **manager’s** office” : un responsable. “The **managers’** office” : plusieurs. “**Children’s** rights” : pluriel sans “s”, donc ’s normal.
+
+On l’emploie pour les personnes, les entreprises, les pays et le temps : “the company**’s** results”, “Britain**’s** economy”, “today**’s** meeting”, “two weeks**’** notice” (un préavis de deux semaines). Pour les choses, on préfère “of” ou un nom collé : “the end **of** the year”, “the **office** door”.
+
+## Coller les noms comme des briques
+
+L’anglais empile les noms. On lit à l’envers : le dernier est le vrai sujet.
+
+| Anglais | Français |
+| a price increase | une hausse de prix |
+| a tax cut | une baisse d’impôt |
+| a job interview | un entretien d’embauche |
+| a customer complaint | une réclamation de client |
+| a supply chain manager | un responsable de la chaîne |
+| a five-year plan | un plan sur cinq ans |
+
+Le premier nom reste **au singulier**, même s’il y en a beaucoup : “a **shoe** shop”, “a **ten-page** report”.
+
+? Que veut dire “a job creation programme” ?
++ Un programme de création d’emplois
+~ Un emploi de créateur de programmes
+~ Une création d’un programme de travail
+> On part de la fin : programme, de création, d’emplois.
+
+!anglais [Too much luggage] The sales team travelled to Ohio with a lot of equipment. The airline lost half of their luggage. After three days of phone calls, they finally got some information: their kettles were in Oslo. The good news is that the Norwegians loved them. A customer order arrived a week later.
+
+?! Corrigez les fautes. 1. I need some informations about your trainings. 2. The news are bad. 3. He gave me a good advice. 4. Many peoples wants to change of work. 5. A three-weeks holiday.
+> 1. I need some information about your training courses.
+> 2. The news is bad.
+> 3. He gave me some good advice.
+> 4. Many people want to change jobs.
+> 5. A three-week holiday.
+
+?! Traduisez en collant les noms. 1. une hausse de salaire. 2. un contrat de deux ans. 3. les résultats de l’entreprise. 4. un service clients. 5. la réunion de demain.
+> 1. a pay rise
+> 2. a two-year contract
+> 3. the company’s results
+> 4. a customer service department
+> 5. tomorrow’s meeting
+
+!retenir Advice, information, news, evidence, research, training : jamais de s, jamais de a. People est pluriel. On empile les noms et on lit depuis la fin. Le premier nom reste au singulier.
+
+# Beaucoup, peu, assez : les quantités | 1
+
+Concours de scones. Dolly en a fait soixante. « Too many? » demande Louison. « There is no such thing, dear. There are only **too few** guests. » Compter, c’est aussi une affaire de grammaire.
+
+## Many ou much ?
+
+%matrice Compter ou mesurer : beaucoup (on compte) = many customers > beaucoup (on ne compte pas) = much time > peu (on compte) = few customers > peu (on ne compte pas) = little time
+
+“**A lot of**” convient aux deux et sauve toutes les hésitations : “a lot of customers, a lot of time”. Dans un texte formel, on écrit aussi “**a great deal of** money”, “**a large number of** firms”.
+
+| Avec un nom qui se compte | Avec un nom qui ne se compte pas |
+| many employees | much money |
+| few shops | little progress |
+| fewer accidents | less waste |
+| too many emails | too much paper |
+| how many days? | how much work? |
+
+!attention [Less ou fewer] “**Less** water” mais “**fewer** bottles”. Beaucoup de Britanniques se trompent aussi. Dans une copie, “fewer jobs” et non “less jobs” montre que vous savez.
+
+## Few et a few, little et a little
+
+Un tout petit “a” change l’humeur de la phrase.
+
+| Sans a : presque rien | Avec a : quand même un peu |
+| Few people came. | A few people came. |
+| We have little hope. | We have a little hope. |
+
+“**Few** people came” : la fête est triste. “**A few** people came” : la fête a eu lieu.
+
+? Un article dit : “Few companies have a clear AI policy.” Que comprend-on ?
++ Presque aucune entreprise n’a de règles claires sur l’IA
+~ Quelques entreprises ont des règles, tout va bien
+~ Toutes les entreprises en ont
+> “Few” sans “a” souligne le manque. C’est une critique, à garder dans une synthèse.
+
+## Some, any, no
+
+| Anglais | Emploi |
+| some | affirmation, offre : some tea? |
+| any | question, négation : no news, any news? |
+| any (affirmatif) | n’importe quel : any bank will help |
+| no + nom | aucun : we have no choice |
+| none | aucun, tout seul : none of them |
+
+“We do **not** have **any** money” et “we have **no** money” disent la même chose. Mais jamais “we do not have no money”.
+
+## Tout, chaque, la plupart
+
+| Anglais | Français |
+| all companies | toutes les entreprises |
+| every company | chaque entreprise (verbe au singulier) |
+| each of them | chacune d’elles |
+| most companies | la plupart des entreprises |
+| most of the companies here | la plupart de celles d’ici |
+| both options | les deux options |
+| neither option | aucune des deux |
+| several reasons | plusieurs raisons |
+
+« **La plupart des** gens » : “**most** people”, sans “of” ni “the”. C’est une faute quasi générale : “most of people” n’existe pas.
+
+## Des fractions et des parts
+
+| Anglais | Français |
+| half of the staff | la moitié du personnel |
+| a third of voters | un tiers des électeurs |
+| two thirds | deux tiers |
+| three quarters | trois quarts |
+| one in ten | un sur dix |
+| twice as many | deux fois plus (qui se comptent) |
+| the majority of | la majorité de |
+
+!anglais [Who drinks what] Most people in our survey drink tea at work. About a quarter prefer coffee. Few drink water, although every doctor recommends it. One in ten drinks hot water with nothing in it. We have asked them to explain. None of them could.
+
+Citer “**one in ten**” est souvent plus vivant que “ten per cent”. Dans une copie, alternez.
+
+?! Many, much, few, little, fewer ou less ? 1. We have too ___ meetings. 2. There is ___ evidence that it works (presque aucune). 3. This car uses ___ petrol. 4. ___ young people read a printed newspaper (presque aucun). 5. We received ___ complaints than last year.
+> 1. We have too many meetings.
+> 2. There is little evidence that it works.
+> 3. This car uses less petrol.
+> 4. Few young people read a printed newspaper.
+> 5. We received fewer complaints than last year.
+
+?! Traduisez. 1. La plupart des entreprises utilisent un logiciel. 2. Un salarié sur cinq est syndiqué. 3. Aucun des fournisseurs n’a répondu. 4. Nous avons deux fois plus de clients qu’en 2020.
+> 1. Most companies use software.
+> 2. One employee in five is a union member.
+> 3. None of the suppliers has replied.
+> 4. We have twice as many customers as in 2020.
+
+!retenir Many et fewer se comptent, much et less ne se comptent pas. Few : presque aucun. A few : quelques-uns. Most people, sans of the. One in ten : une part qui se voit.
+
+# Comparer sans se tromper | 1
+
+« Our kettle is more good », affirme Louison au téléphone. À l’autre bout, Hank rit si fort que son chapeau tombe. « It’s **better**, kid. And it’s getting better and better. Like your English. »
+
+## Court ou long ?
+
+Un mot **court** prend “-er” et “-est”. Un mot **long** prend “more” et “the most”.
+
+| Mot | Plus… que | Le plus… |
+| cheap | cheaper than | the cheapest |
+| big | bigger than | the biggest |
+| easy | easier than | the easiest |
+| expensive | more expensive than | the most expensive |
+| efficient | more efficient than | the most efficient |
+
+Les mots de deux syllabes en “-y” font comme les courts : “easy, eas**ier**”, “busy, bus**ier**”. “Big, bi**gg**er”, “hot, ho**tt**er” doublent leur consonne.
+
+| Irrégulier | Comparatif | Superlatif |
+| good | better | the best |
+| bad | worse | the worst |
+| far | further | the furthest |
+| little | less | the least |
+| many, much | more | the most |
+
+!attention [Une seule marque] “More cheaper” et “the most cheapest” sont faux. On choisit “-er” **ou** “more”, jamais les deux.
+
+## Moins et autant
+
+“**Less** … **than**” : “less noisy than”. “**As** … **as**” : “as strong as”. “**Not as** … **as**” : “This model is **not as** expensive **as** the old one.” Cette dernière forme est la plus naturelle pour dire « moins cher que ».
+
+## Des écarts, petits ou grands
+
+| Anglais | Français |
+| slightly cheaper | un peu moins cher |
+| much cheaper | bien moins cher |
+| far more dangerous | nettement plus dangereux |
+| twice as fast as | deux fois plus vite que |
+| by far the best | de loin le meilleur |
+| cheaper and cheaper | de moins en moins cher |
+| more and more complex | de plus en plus complexe |
+
+“**Much**” ou “**far**” renforcent un comparatif, jamais “very” : “much better”, pas “very better”.
+
+## Plus… plus…
+
+« Plus on attend, plus c’est cher. » En anglais : “**The longer** we wait, **the more expensive** it becomes.” Le “the” se répète, et chaque moitié garde son sujet et son verbe.
+
+| Anglais | Français |
+| The bigger, the better. | Plus c’est gros, mieux c’est. |
+| The less we use, the more we save. | Moins on consomme, plus on économise. |
+| The sooner, the better. | Le plus tôt sera le mieux. |
+
+? Traduisez : « Plus les prix montent, moins les gens achètent. »
++ The more prices rise, the less people buy.
+~ More prices rise, less people buy.
+~ The most prices rise, the least people buy.
+> Les deux “the” sont obligatoires. Et aucun superlatif ici.
+
+## Comparer deux pays, deux idées
+
+Pour une copie, il faut surtout savoir opposer proprement.
+
+| Anglais | Français |
+| compared with | par rapport à |
+| unlike | contrairement à |
+| like | comme |
+| similar to | semblable à |
+| different from | différent de |
+| whereas, while | alors que |
+| both… and… | à la fois… et… |
+
+“**Compared with** France, Britain has more flexible contracts.” “**Unlike** the British, most Americans pay for health insurance.” “**Both** countries face the same question.”
+
+!anglais [Two kettles] The Classic is heavier than the Aurora, but it lasts much longer. The Aurora is quicker and slightly cheaper. It is also more fragile. Unlike the Aurora, the Classic can be repaired at home. The older it gets, the more people love it. It is not as modern as its little sister, but it is by far our best seller.
+
+? D’après le texte, quel est le défaut de l’Aurora ?
++ Elle est plus fragile
+~ Elle est plus lente
+~ Elle est plus lourde
+> “More fragile”. Pour la vitesse, elle gagne.
+
+?! Mettez au comparatif ou au superlatif. 1. This year was (bad) than last year. 2. It is (reliable) supplier we have ever had. 3. Trains are (clean) than planes. 4. The problem is becoming (serious) every month. 5. She works (hard) than anyone.
+> 1. This year was worse than last year.
+> 2. It is the most reliable supplier we have ever had.
+> 3. Trains are cleaner than planes.
+> 4. The problem is becoming more serious every month, ou more and more serious.
+> 5. She works harder than anyone.
+
+?! Comparez en 50 à 65 mots le travail au bureau et le travail à la maison.
+> **Modèle.** Working from home is quieter and cheaper than working in an office, because you do not commute. However, it can be lonelier. In the office, it is easier to ask a question and to learn from others. Unlike home, the office has a clear end: you close the door. For many people, the best solution is a mix of both.
+> Ce modèle fait 60 mots.
+
+!retenir Court : -er, -est. Long : more, the most. Jamais les deux. Not as… as pour « moins que ». The more…, the less… : deux fois the. Unlike, whereas et both servent à comparer deux pays.
+
+# Relier deux idées avec who, which, that | 1
+
+« The man works here. The man wears a hat. The man is my boss. » Trois phrases justes, un petit marteau dans la tête. Les **pronoms relatifs** servent à coller les morceaux : “The man **who** wears a hat is my boss.”
+
+## Choisir le bon mot
+
+| Anglais | Pour | Exemple en anglais |
+| who | une personne | the client who called |
+| which | une chose | the machine which broke |
+| that | les deux | the client that called |
+| whose | dont (possession) | a firm whose sales fall |
+| where | un lieu | the town where I live |
+| when | un moment | the year when it began |
+| what | ce que, ce qui | what we need is time |
+
+“**That**” remplace “who” et “which” dans les phrases où l’information est indispensable. Il ne le peut jamais après une virgule.
+
+## La virgule qui change tout
+
+“The employees **who smoke** must go outside.” Seuls les fumeurs sortent. “The employees, **who smoke**, must go outside.” Ils fument tous !
+
+Sans virgule : l’information **choisit** de qui on parle. Avec virgules : elle **ajoute** un détail, et l’on pourrait l’enlever.
+
+? “The shops, which are in London, made a profit.” Que comprend-on ?
++ Tous les magasins sont à Londres, et ils ont fait un bénéfice
+~ Seuls les magasins de Londres ont fait un bénéfice
+~ Les magasins ont quitté Londres
+> Les virgules ajoutent un détail sur tous les magasins.
+
+## Which reprend toute une idée
+
+« Les ventes ont baissé, **ce qui** a inquiété la banque » : “Sales fell, **which** worried the bank.” Ici, “which” reprend toute la phrase précédente, avec une virgule. N’écrivez pas “what worried the bank”.
+
+« **Ce que** les clients veulent, c’est la simplicité » : “**What** customers want is simplicity.” Là, “what” ouvre l’idée.
+
+%flux Ce qui, ce que : Il reprend une phrase ? > Oui : virgule + which > Il ouvre une phrase ? > Oui : what
+
+## Tout supprimer
+
+Quand le pronom est **complément**, on peut l’effacer. “The report **that** we sent” devient “the report we sent”. C’est très courant. Mais s’il est **sujet**, il reste : “the report **that** explains the problem”.
+
+Et la préposition va souvent à la fin : “the bank we work **with**”, “the subject we talked **about**”. La version formelle, “the bank **with which** we work”, est juste aussi, mais un peu raide.
+
+## Dont, le mot sans jumeau
+
+| En français | Anglais |
+| le client dont j’ai le numéro | the client whose number I have |
+| le projet dont je parle | the project I am talking about |
+| trois candidats, dont deux femmes | three candidates, including two women |
+| la façon dont il travaille | the way he works |
+| dix fournisseurs, dont la moitié… | ten suppliers, half of which… |
+
+Cinq « dont », cinq solutions. Demandez-vous toujours quel verbe se cache derrière.
+
+!anglais [A portrait] Hank Brewster, who runs our American partner, is a man whose voice arrives before him. He lives in a town where everyone knows his truck. What he likes most is a good argument, which he usually wins. The only person he has never beaten is Winifred, whom he calls “the General”.
+
+“**Whom**” est la forme complément de “who” dans l’anglais soigné. On le croise après une préposition : “the person **to whom** I wrote”.
+
+?! Reliez les deux phrases avec un relatif. 1. We hired a woman. She speaks five languages. 2. The firm has closed. Its products were dangerous. 3. This is the office. I started here. 4. Costs rose by 20%. This surprised nobody.
+> 1. We hired a woman who speaks five languages.
+> 2. The firm whose products were dangerous has closed.
+> 3. This is the office where I started.
+> 4. Costs rose by 20%, which surprised nobody.
+
+?! Traduisez. 1. Ce que je veux dire est simple. 2. Les salariés qui travaillent la nuit sont mieux payés. 3. C’est un sujet dont tout le monde parle. 4. Cinq pays, dont la France, ont signé.
+> 1. What I mean is simple.
+> 2. Employees who work at night are better paid.
+> 3. It is a subject everyone is talking about.
+> 4. Five countries, including France, have signed.
+
+? Quelle phrase est correcte ?
++ The company closed two plants, which angered the unions.
+~ The company closed two plants, what angered the unions.
+~ The company closed two plants, that angered the unions.
+> Virgule, puis “which”, pour reprendre toute l’idée.
+
+!retenir Who pour les gens, which pour les choses, whose pour « dont » de possession. Deux virgules ajoutent, zéro virgule choisit. « , ce qui » : which. « Ce que » en tête : what. « Dont » pour citer : including.
+
+# To, -ing, ou rien : ce qui suit le verbe | 1
+
+« I suggest to eat », propose Louison à midi. « I want eating », répond Rupert, qui se moque. Entre deux verbes, l’anglais place parfois “to”, parfois “-ing”, parfois rien. Il y a une logique. Elle est modeste, mais elle existe.
+
+## Trois familles
+
+| Suivi de… | Verbes en anglais |
+| to + verbe | want, need, decide, agree, refuse, hope, plan, offer, manage, promise |
+| verbe en -ing | avoid, suggest, enjoy, consider, finish, risk, keep, involve |
+| verbe nu | must, can, should, let, make |
+
+Une idée pour retenir : “**to**” regarde souvent **devant** soi, vers un projet : “decide to, hope to, plan to”. “**-ing**” parle souvent d’une activité **réelle ou envisagée** : “enjoy working, avoid paying, consider moving”.
+
+!attention [Après une préposition, toujours -ing] “**Before** sign**ing**”, “**without** ask**ing**”, “**by** reduc**ing**”, “**instead of** buy**ing**”, “thank you **for** com**ing**”. C’est la règle la plus sûre de tout ce chapitre.
+
+## Le faux « to »
+
+Dans quelques expressions, “to” est une **préposition**. Il demande donc “-ing” ou un nom.
+
+| Anglais | Français |
+| to look forward to meeting | se réjouir de rencontrer |
+| to be committed to reducing | s’engager à réduire |
+| to be used to working | avoir l’habitude de travailler |
+| to object to paying | s’opposer au fait de payer |
+| in addition to selling | en plus de vendre |
+
+Un test : peut-on mettre un nom derrière ? “I look forward to **the meeting**.” Oui. Alors c’est une préposition.
+
+? Complétez : “We are looking forward to ___ with you.”
++ working
+~ work
+~ worked
+> “To” est ici une préposition. “-ing” obligatoire.
+
+## Faire faire quelque chose à quelqu’un
+
+| Structure | Exemple en anglais |
+| want somebody to do | I want you to check it. |
+| ask somebody to do | We asked them to wait. |
+| tell somebody to do | She told him to stop. |
+| allow somebody to do | It allows us to save time. |
+| help somebody (to) do | It helps people save money. |
+| let somebody do | They let us try it. |
+| make somebody do | The rule makes firms pay. |
+
+« Je veux **que** vous vérifiiez » : “I want **you to** check”. Jamais “I want that you check”. C’est l’une des dix fautes les plus fréquentes.
+
+“This **allows** companies **to** grow” : il faut toujours quelqu’un après “allow”. “It allows to grow” est faux. Si vous n’avez personne à nommer, écrivez “It **makes it possible to** grow”.
+
+? Quelle phrase est correcte ?
++ This tool allows accountants to work faster.
+~ This tool allows to work faster.
+~ This tool allows that accountants work faster.
+> “Allow” + quelqu’un + “to” + verbe.
+
+## Suggest et recommend
+
+“I suggest **meeting** on Monday.” “I suggest **that we meet** on Monday.” Deux solutions, et jamais “suggest to”. “Recommend” se comporte de la même façon.
+
+## Un même verbe, deux sens
+
+| Avec to | Avec -ing |
+| I stopped to smoke. | I stopped smoking. |
+| Remember to call. | I remember calling. |
+| We regret to say… | We regret saying it. |
+
+“He stopped **to** smoke” : il s’est arrêté pour fumer. “He stopped **smoking**” : ses poumons vous remercient. “Please **remember to** lock the door” : n’oubliez pas. “I **remember locking** it” : je me souviens de l’avoir fait.
+
+## Pour, afin de
+
+Le but se dit avec “**to**” tout simple : “We closed one shop **to** save money.” Plus formel : “**in order to** save money”. À la négative : “**in order not to** lose clients” ou “**so as not to**”. N’écrivez jamais “for to” ni “for save”.
+
+« **Pour + nom** » : “for”. “A solution **for** small firms.” « **Servir à** » : “It is used **to** cut steel” ou “**for** cutting steel”.
+
+!anglais [Overdraft’s plan] Overdraft wants to sleep on the printer. He enjoys lying on warm things. Priya has asked him to leave. She has tried closing the door. She even considered buying a second printer. In the end, she decided to put a cushion on the radiator. Without saying a word, Overdraft moved. Now the reports smell of cat, but at least they are printed.
+
+?! Mettez le verbe à la bonne forme. 1. We decided (close) the shop. 2. They avoid (use) plastic. 3. She is good at (explain) figures. 4. I would like (you / call) him. 5. The law makes companies (publish) their results. 6. You save energy by (boil) less water.
+> 1. We decided to close the shop.
+> 2. They avoid using plastic.
+> 3. She is good at explaining figures.
+> 4. I would like you to call him.
+> 5. The law makes companies publish their results.
+> 6. You save energy by boiling less water.
+
+?! Traduisez. 1. Nous voulons que nos fournisseurs soient honnêtes. 2. Cela permet aux salariés de se former. 3. Je vous propose de reporter la réunion. 4. Ils ont réussi à réduire les coûts sans licencier.
+> 1. We want our suppliers to be honest.
+> 2. It allows employees to train.
+> 3. I suggest postponing the meeting.
+> 4. They managed to cut costs without laying anybody off.
+
+!retenir Want, decide, agree : to. Avoid, suggest, enjoy : -ing. Après une préposition, toujours -ing. Want somebody to do. Allow somebody to do. Suggest n’aime pas to.
+
+# Les prépositions, ces petites pestes | 1
+
+« I am in the train, on the station, at a meeting », écrit Louison. Elle n’est nulle part. Les prépositions sont minuscules, illogiques, et partout. Bonne nouvelle : cent expressions suffisent pour l’année. En voici le cœur.
+
+## Le temps : at, on, in
+
+%pyramide Du plus précis au plus large : at 9:30, at noon > on Monday, on 5 May > in May, in 2027, in the morning
+
+| Anglais | Français |
+| at the end of the month | à la fin du mois |
+| on time | à l’heure prévue |
+| in time | à temps, avant qu’il soit trop tard |
+| by Friday | au plus tard vendredi |
+| until Friday | jusqu’à vendredi |
+| within ten days | dans un délai de dix jours |
+| during the crisis | pendant la crise |
+| for two years | pendant deux ans |
+
+“**During**” accompagne un nom : “during the meeting”. “**For**” accompagne une durée chiffrée : “for two hours”. “**While**” accompagne une phrase : “while we were talking”.
+
+## Le lieu : at, on, in, to
+
+“**At** the office, **at** the airport” : un point. “**On** the desk, **on** page 4, **on** the website” : une surface. “**In** London, **in** a box, **in** the report” : un espace qui entoure. “**To** London” : un mouvement. On va “**to** a meeting”, on est “**at** a meeting”.
+
+!attention [Arriver] “To arrive **in** London” (une ville, un pays), “to arrive **at** the station” (un lieu précis). Jamais “arrive to”.
+
+## Les verbes et leur préposition
+
+C’est ici que le français vous trahit : il en met une autre, ou pas du tout.
+
+| Anglais | Français |
+| to depend on | dépendre de |
+| to rely on | compter sur |
+| to deal with | traiter de, s’occuper de |
+| to apply for | postuler à |
+| to pay for | payer (une chose) |
+| to wait for | attendre |
+| to look for | chercher |
+| to listen to | écouter |
+| to invest in | investir dans |
+| to succeed in | réussir à |
+| to result in | aboutir à |
+| to consist of | se composer de |
+| to focus on | se concentrer sur |
+| to agree with | être d’accord avec |
+| to complain about | se plaindre de |
+| to provide somebody with | fournir à quelqu’un |
+
+À l’inverse, certains verbes n’ont **rien** : “to **answer** a question”, “to **enter** a market”, “to **discuss** a problem”, “to **ask** somebody”, “to **reach** a goal”, “to **meet** a client”.
+
+? Quelle phrase est correcte ?
++ We discussed the budget.
+~ We discussed about the budget.
+~ We discussed of the budget.
+> “To discuss” se passe de préposition. “A discussion **about**” en demande une. Injuste, mais vrai.
+
+## Les noms et les adjectifs
+
+| Anglais | Français |
+| an increase in prices | une hausse des prix |
+| the reason for | la raison de |
+| a solution to | une solution à |
+| the impact on | l’effet sur |
+| a demand for | une demande de |
+| access to | l’accès à |
+| responsible for | responsable de |
+| interested in | intéressé par |
+| aware of | conscient de |
+| good at, bad at | bon en, mauvais en |
+| similar to | semblable à |
+| different from | différent de |
+
+« Une hausse **des** prix **de** 5 % » : “an increase **in** prices **of** 5%”, ou plus simple : “a 5% increase in prices”.
+
+## Les expressions qui font un bon texte
+
+| Anglais | Français |
+| according to the author | selon l’auteur |
+| on the contrary | au contraire |
+| in the long run | à long terme |
+| at the expense of | aux dépens de |
+| in spite of, despite | malgré |
+| on behalf of | au nom de |
+| in terms of | en matière de |
+| at stake | en jeu |
+| on average | en moyenne |
+| at least | au moins |
+
+“**Despite**” est suivi d’un nom, sans “of” : “despite the crisis”. “**In spite of**” a déjà le sien.
+
+!attention [According to me] “According to the report” : selon le rapport. Mais « selon moi » se dit “**in my opinion**”. “According to me” fait sourire tous les correcteurs.
+
+!anglais [Small words] The success of a company depends on its people. According to our survey, staff complain about noise, not about money. We have applied for a grant and we are looking for a solution to the problem. At the end of the year, we will invest in quieter machines. In the meantime, Dolly provides everybody with earplugs and biscuits.
+
+?! Ajoutez la préposition, ou rien. 1. We entered ___ the Asian market in 2012. 2. They are responsible ___ safety. 3. The project succeeded ___ creating 40 jobs. 4. Sales have fallen ___ average by 3%. 5. We must answer ___ this letter. 6. He insisted ___ paying.
+> 1. We entered the Asian market in 2012.
+> 2. They are responsible for safety.
+> 3. The project succeeded in creating 40 jobs.
+> 4. Sales have fallen on average by 3%.
+> 5. We must answer this letter.
+> 6. He insisted on paying.
+
+?! Traduisez. 1. L’économie dépend du pétrole. 2. Malgré la hausse des coûts, nous avons gardé nos prix. 3. Selon l’article, l’accès à l’eau est en jeu. 4. Merci de répondre dans un délai de dix jours.
+> 1. The economy depends on oil.
+> 2. Despite the increase in costs, we have kept our prices.
+> 3. According to the article, access to water is at stake.
+> 4. Please reply within ten days.
+
+? Que veut dire “within a week” ?
++ En moins d’une semaine
+~ Dans une semaine exactement
+~ Pendant toute une semaine
+> « Dans une semaine » se dit “in a week”.
+
+!retenir At, on, in : du point à l’espace. Depend on, deal with, apply for, invest in. Discuss, answer, enter et reach n’ont pas de préposition. Selon moi : in my opinion.
+
+# Les mots de liaison : la colle du raisonnement | 1
+
+Louison a découvert “however”. Elle en met neuf dans un courriel de dix lignes. « It reads like a man who keeps changing his mind at a crossroads », observe Rupert. Un mot de liaison montre un tournant. Neuf tournants, c’est un rond-point.
+
+## Un mot, une fonction
+
+| Fonction | Mots en anglais |
+| ajouter | moreover, in addition, also, besides |
+| opposer | however, but, yet, on the other hand |
+| concéder | although, even though, despite |
+| comparer | whereas, while, similarly |
+| expliquer | because, since, as, because of |
+| conclure | therefore, as a result, thus |
+| illustrer | for example, for instance, such as |
+| ranger | first, second, finally |
+| préciser | in other words, that is to say |
+| résumer | to conclude, all in all, in short |
+
+## Trois constructions à ne pas mélanger
+
+%matrice La grammaire des liens : entre deux phrases = Costs rose. However, sales held. > dans une seule phrase = Although costs rose, sales held. > devant un nom = Despite rising costs, sales held. > au milieu, léger = Costs rose, but sales held.
+
+“**However**” commence une nouvelle phrase, avec une virgule derrière. “**Although**” relie deux moitiés dans la même phrase. “**Despite**” veut un nom ou “-ing”. La même idée, trois charpentes. C’est aussi trois façons de ne pas se répéter.
+
+!attention [But… and…] Évitez de commencer une phrase par “And”. “But” en tête est accepté par la presse, mais “However” convient mieux à un devoir.
+
+? Quelle phrase est bien construite ?
++ Although the product is expensive, it sells well.
+~ Although the product is expensive, but it sells well.
+~ However the product is expensive, it sells well.
+> “Although” suffit : on n’ajoute pas “but”. “However” a besoin d’un point avant lui.
+
+## Expliquer une cause
+
+| Suivi d’une phrase | Suivi d’un nom |
+| because demand is weak | because of weak demand |
+| since the law changed | due to the new law |
+| as nobody replied | owing to a lack of time |
+| so that everybody can see | thanks to your help |
+
+“**Thanks to**” est positif, “**because of**” neutre ou négatif, “**due to**” formel. “**Since**” et “**as**” veulent dire « puisque » en tête de phrase.
+
+## Le « so » à double fond
+
+“**So**” conclut : “It was late, **so** we left.” Il est un peu familier. “**Therefore**” et “**as a result**” sont mieux dans un devoir. “**So that**” dit le but : “Speak slowly **so that** everybody can follow.” Et “**so … that**” mesure : “It was **so** cold **that** the tea froze.”
+
+## Un paragraphe avant et après
+
+!anglais [Before] Many firms use artificial intelligence. It saves time. It makes mistakes. Staff must check the results. Some employees are worried. The company should train them.
+
+!anglais [After] Many firms use artificial intelligence because it saves time. However, it also makes mistakes. Staff must therefore check the results. As some employees are worried, the company should train them.
+
+Trois liens ont suffi pour transformer six pierres en un mur. Personne n’en demande quinze.
+
+?! Reliez avec le mot proposé. 1. Energy is expensive. We are moving to LED lights. (since) 2. The weather was bad. The event was a success. (despite) 3. Online sales grew. Shop sales fell. (whereas) 4. The part was missing. We could not deliver. (as a result)
+> 1. Since energy is expensive, we are moving to LED lights.
+> 2. Despite the bad weather, the event was a success.
+> 3. Online sales grew, whereas shop sales fell.
+> 4. The part was missing. As a result, we could not deliver.
+
+?! Écrivez un paragraphe de 60 mots sur la publicité en ligne, avec for example, however et therefore.
+> **Modèle.** Online advertising reaches millions of people at a low price. For example, a small bakery can show its cakes to its whole town for a few pounds a day. However, users see so many adverts that they no longer look at them. Companies should therefore spend less on quantity and more on ideas. One funny video can beat a hundred banners.
+> Ce modèle fait 61 mots.
+
+? “Yet” en tête de phrase veut dire…
++ pourtant
+~ déjà
+~ encore une fois
+> À la fin d’une question ou d’une négation, il veut dire « déjà » ou « encore ». En tête, « pourtant ».
+
+!retenir However : nouvelle phrase et virgule. Although : une seule phrase, sans but. Despite : un nom. Because devant une phrase, because of devant un nom. Un lien par tournant, pas plus.
+
+# Dire ce que l’auteur dit | 1
+
+« The journalist says, he says, he says too, and then he says. » Louison relit son brouillon. Le journaliste semble avoir le hoquet. L’anglais a des dizaines de verbes pour rapporter une idée, et chacun donne votre analyse en un seul mot.
+
+## Des verbes qui pensent à votre place
+
+| Anglais | Français |
+| to explain | expliquer |
+| to point out | faire remarquer |
+| to highlight | mettre en lumière |
+| to claim | affirmer (sans preuve certaine) |
+| to argue | soutenir, défendre |
+| to admit | reconnaître |
+| to warn | mettre en garde |
+| to deny | nier |
+| to criticise | critiquer |
+| to blame | rendre responsable |
+| to praise | faire l’éloge de |
+| to wonder | se demander |
+| to suggest | suggérer |
+| to conclude | conclure |
+
+“The company **claims** that its products are green” laisse planer un doute. “The company **proves**” n’en laisse aucun. Choisir “claim”, c’est déjà commenter.
+
+%pyramide De la prudence à la certitude : suggests > claims > argues > shows > proves
+
+? Un industriel parle de ses efforts, sans donner de chiffre. Quel verbe convient ?
++ He claims that his factory is clean.
+~ He proves that his factory is clean.
+~ He denies that his factory is clean.
+> “To claim” : affirmer sans preuve suffisante. “To deny” : nier.
+
+## Say et tell
+
+“**Say** something **to** somebody.” “**Tell** somebody something.” On dit donc “She **said** that…” et “She **told us** that…”. “She said us” et “she told that” sont faux.
+
+“**To tell** the truth, a lie, a story” : ces expressions se passent de personne.
+
+## Rapporter au passé
+
+Quand le verbe introducteur est au passé, le reste recule d’un temps.
+
+| Paroles | Rapportées |
+| “I am tired.” | She said she was tired. |
+| “We will pay.” | They said they would pay. |
+| “I have finished.” | He said he had finished. |
+| “We can help.” | They said they could help. |
+
+Dans vos copies, tout est plus simple : vous parlez d’un article **au présent**. “The author **says** that firms **are** slow.” Rien ne bouge. Restez au présent, et vous éviterez la moitié des ennuis.
+
+## Rapporter une question ou un ordre
+
+“Why did you leave?” devient “She asked him **why he had left**.” L’ordre normal revient, le point d’interrogation s’en va. “Close the door” devient “She asked him **to** close the door.” “Do not smoke” : “She told them **not to** smoke.”
+
+## Présenter une source
+
+| Anglais | Français |
+| This article, published in…, deals with | cet article, publié dans…, traite de |
+| The author’s main point is that | l’idée principale de l’auteur est que |
+| He gives the example of | il donne l’exemple de |
+| She takes a different view | elle voit les choses autrement |
+| Both documents agree that | les deux documents s’accordent pour dire |
+| Document 2 goes further | le document 2 va plus loin |
+
+!anglais [Four voices on one question] Should shops close on Sundays? The mayor argues that families need one quiet day. The shop owners deny that Sunday work is a problem and point out that it is well paid. A cashier admits that she needs the money, but warns that she never sees her son’s matches. The journalist wonders whether anyone has asked the customers.
+
+? Que fait la caissière dans ce texte ?
++ Elle reconnaît avoir besoin d’argent, mais met en garde contre le prix à payer
+~ Elle nie avoir besoin d’argent
+~ Elle félicite le maire
+> “Admits” et “warns” suffisent à résumer sa position. Deux verbes, tout un portrait.
+
+?! Remplacez “says” par un verbe plus précis. 1. The minister says that he made a mistake. 2. The scientist says that the ice will melt by 2050 if nothing changes. 3. The firm says it did not know. 4. The author says that part-time workers are forgotten by the law.
+> 1. The minister admits that he made a mistake.
+> 2. The scientist warns that the ice will melt by 2050 if nothing changes.
+> 3. The firm denies knowing about it, ou claims that it did not know.
+> 4. The author points out that part-time workers are forgotten by the law.
+
+?! Rapportez au passé. 1. “I am leaving the company,” he said. 2. “We will not raise prices,” the CEO promised. 3. “Where is the report?” she asked. 4. “Please wait,” Dolly told us.
+> 1. He said that he was leaving the company.
+> 2. The CEO promised that they would not raise prices.
+> 3. She asked where the report was.
+> 4. Dolly told us to wait.
+
+!retenir Claim met un doute, argue défend, admit reconnaît, warn met en garde, point out fait remarquer. Say something, tell somebody. Pour parler d’un article, restez au présent.
+
+# Chiffres, dates et courbes | 1
+
+Rupert lit au téléphone : « Our loss is one point five million. » En face, le banquier entend « one hundred and five million ». Long silence. Très long silence. Bien dire un chiffre évite des arrêts du cœur.
+
+## Lire et écrire un nombre
+
+| On écrit | On dit en anglais |
+| 0.5 | nought point five (UK), zero point five |
+| 3.25 | three point two five |
+| 640 | six hundred and forty |
+| 12,400 | twelve thousand four hundred |
+| 2,500,000 | two and a half million |
+| £1.2bn | one point two billion pounds |
+| 1/4 | a quarter |
+| 1998 | nineteen ninety-eight |
+| 2027 | twenty twenty-seven |
+
+Après la virgule, on dit les chiffres un par un : “three point two five”, jamais “twenty-five”. Le symbole de la monnaie se place **devant** : “£40, $15, €9”.
+
+!attention [Billion et trillion] “A billion” : 1 000 000 000, un milliard. “A trillion” : mille milliards. En français, « un billion » vaut mille milliards. Le faux ami le plus cher du monde.
+
+## Hundred, thousand, million
+
+Avec un nombre devant : pas de “s”. “**Three hundred** people”, “**two million** pounds”. Sans nombre, et avec “of” : “**hundreds of** people”, “**millions of** customers”.
+
+? Comment écrivez-vous « 3 millions de clients » ?
++ three million customers
+~ three millions customers
+~ three millions of customers
+> Le nombre est là, donc pas de “s” et pas de “of”.
+
+## Pour cent, et points
+
+“**Per cent**” (Royaume-Uni) ou “percent” (États-Unis). “**Percentage**” désigne la part en général : “a high percentage of”. Quand un taux passe de 4 % à 6 %, il a gagné **deux points** : “it rose by two **percentage points**”. Il a pourtant augmenté de **50 %**. Les journaux se trompent souvent. Pas vous.
+
+?! Un taux de chômage passe de 5 % à 6 %. Écrivez une phrase juste, en anglais, puis expliquez la faute à éviter.
+> **Phrase juste.** Unemployment rose by one percentage point, from 5% to 6%.
+> **Faute à éviter.** “Unemployment rose by 1%” : 1 % de 5 %, ce serait 5,05 %. En proportion, la hausse est de 20 %.
+
+## Décrire un mouvement
+
+| Anglais | Français |
+| to increase, to rise, to go up | augmenter |
+| to grow | croître |
+| to soar, to surge | s’envoler |
+| to decrease, to fall, to drop | baisser |
+| to plummet, to collapse | s’effondrer |
+| to level off | se stabiliser |
+| to recover | se redresser |
+| to peak at | culminer à |
+| to double, to halve | doubler, réduire de moitié |
+| to account for | représenter |
+
+| La force | La vitesse |
+| slightly : un peu | gradually : peu à peu |
+| significantly : nettement | steadily : régulièrement |
+| sharply : fortement | suddenly : d’un coup |
+
+%courbes Visiteurs du site de Pemberton en 2026 :: milliers
+| Mois | Visiteurs |
+| 1 | 42 |
+| 3 | 45 |
+| 5 | 71 |
+| 7 | 68 |
+| 9 | 50 |
+| 11 | 88 |
+! 5 :: une vidéo drôle
+
+!anglais [A year in one paragraph] In January, our website had 42,000 visitors. Traffic rose slightly in March, then soared in May, when a video of Overdraft went viral. It fell steadily during the summer and reached 50,000 in September. In November, it recovered and peaked at 88,000, just before Christmas. Over the year, the number of visitors more than doubled.
+
+? Que veut dire “more than doubled” ?
++ A plus que doublé
+~ A presque doublé
+~ A doublé en décembre
+> De 42 à 88 : un peu plus du double. “Almost doubled” : presque doublé.
+
+## Les dates
+
+Écrivez le mois en lettres. “5 March 2027” (Royaume-Uni), “March 5, 2027” (États-Unis). À l’oral : “the fifth of March”. Mois et jours prennent une majuscule. “In the **1990s**” : dans les années 1990, sans apostrophe. “The **first quarter**” : le premier trimestre, souvent écrit Q1.
+
+?! Écrivez trois phrases sur ces données : prix du gaz pour l’usine, 100 en 2023, 104 en 2024, 78 en 2025, 79 en 2026.
+> **Modèle.** Gas prices rose slightly in 2024. In 2025, they fell sharply, by 25 per cent. They have remained stable since then.
+> **Vérifiez.** De 104 à 78, la baisse est de 26 sur 104, soit 25 %.
+
+!retenir Point pour les décimales, virgule pour les milliers. Three million, millions of. Un taux gagne des points, pas des pour cent. Soar, plummet, level off, recover : quatre verbes pour toutes les courbes.
+
+# Majuscules, virgules et orthographe | 1
+
+« On monday, the french accountant spoke english », écrit Louison. Le docteur Hart attrape son stylo rouge. Trois minuscules, trois duels. En anglais, les jours, les nationalités et les langues portent toujours un chapeau.
+
+## Les chapeaux
+
+| Avec majuscule | Exemple en anglais |
+| jours, mois | on Monday, in May |
+| langues, nationalités | English, a French firm |
+| pays et adjectifs | the American market |
+| titres devant un nom | President Adams, Mr Bell |
+| le mot « je » | I think |
+| fêtes | Christmas, Easter |
+
+Pas de majuscule pour les saisons (“in spring”), ni pour les métiers seuls (“she is an accountant”). Dans une lettre, on écrit “Finance Director” sous une signature.
+
+## La virgule anglaise
+
+On met une virgule après un mot de liaison en tête : “**However,** …”, “**In 2024,** …”. On en met entre les mots d’une liste : “tea, milk and sugar”. On n’en met **pas** entre deux phrases complètes : “Sales fell, we closed the shop” est une faute appelée “comma splice”. Mettez un point, ou “and”, “so”, “because”.
+
+!attention [Deux points, point-virgule] En anglais, on ne met **pas d’espace** avant “:”, “;”, “?” et “!”. Dans vos textes manuscrits, cela se voit peu. À l’ordinateur, si.
+
+? Quelle phrase est bien ponctuée ?
++ In 2025, sales fell, so we closed one shop.
+~ In 2025 sales fell, we closed one shop.
+~ In 2025, sales fell ; we closed one shop
+> Un lien, “so”, évite les deux phrases collées par une simple virgule.
+
+## Les guillemets et les titres
+
+Les paroles se mettent entre “ ”. Le titre d’un journal s’écrit normalement en italique. À la main, on le **souligne** : “The Economist”. Un titre d’article se met entre guillemets.
+
+## L’orthographe qui trébuche
+
+Ces mots ressemblent au français, à une lettre près. Ils coûtent un quart de point chacun.
+
+| Anglais | Français |
+| address | adresse |
+| apartment | appartement |
+| comfortable | confortable |
+| committee | comité |
+| connection | connexion |
+| development | développement |
+| environment | environnement |
+| example | exemple |
+| government | gouvernement |
+| language | langue |
+| literature | littérature |
+| marriage | mariage |
+| personal | personnel (adjectif) |
+| personnel | le personnel |
+| professional | professionnel |
+| responsible | responsable |
+| responsibility | responsabilité |
+| traffic | trafic |
+
+“**Environment**” a un seul “n” au milieu et finit en “-ment”. “**Responsible**” prend un “i”. “**Development**” n’a qu’un “p”. Copiez ces trois mots dix fois, puis oubliez que je vous l’ai demandé.
+
+## Les paires qui se ressemblent
+
+| Anglais | Français |
+| then / than | ensuite / que (comparaison) |
+| there / their | là / leur |
+| its / it is | son, sa / c’est |
+| whose / who is | dont / qui est |
+| loose / lose | lâche / perdre |
+| quite / quiet | assez / calme |
+| advice / advise | un conseil / conseiller |
+| effect / affect | un effet / toucher |
+| principal / principle | principal / principe |
+
+“This will **affect** jobs” (verbe) : cela touchera l’emploi. “It will have an **effect** on jobs” (nom). “A” pour l’action, “E” pour l’effet.
+
+!anglais [A letter to correct] deer Mr bell, their is a problem with you’re order of 3 may. It is more then a week late and are Customers are loosing patience. I would apreciate a quick awnser.
+
+?! Corrigez la lettre ci-dessus. Il y a onze fautes.
+> Dear Mr Bell, there is a problem with your order of 3 May. It is more than a week late and our customers are losing patience. I would appreciate a quick answer.
+> **Les onze.** Dear, Bell, there, your, May, than, our, customers, losing, appreciate, answer.
+
+?! Ponctuez et mettez les majuscules : however the german company which was founded in 1950 did not sign the contract on friday
+> However, the German company, which was founded in 1950, did not sign the contract on Friday.
+> **Pourquoi deux virgules ?** L’année de création est un détail ajouté : on pourrait l’enlever.
+
+? Quel mot complète “This tax will ___ small firms” ?
++ affect
+~ effect
+~ afect
+> Le verbe est “affect”. Le nom est “an effect”.
+
+!retenir Jours, mois, langues et nationalités prennent une majuscule. Virgule après however. Jamais deux phrases collées par une virgule. Environment, responsible, development : trois mots à savoir écrire les yeux fermés.
+
+# Dire les mots que l’on écrit | 1
+
+L’épreuve est écrite. Pourquoi parler de sons ? Parce que la mémoire a des oreilles. Un mot que l’on sait **dire** revient plus vite sous la plume. Et puis, un jour, un client appellera. Louison l’a appris le matin où elle a demandé « a sheet of paper » avec un son trop court.
+
+## Long ou court : une affaire de tact
+
+| Son court | Son long |
+| ship (navire) | sheep (mouton) |
+| to live (vivre) | to leave (partir) |
+| to fill (remplir) | to feel (ressentir) |
+| a bin (poubelle) | a bean (haricot) |
+| full (plein) | a fool (un idiot) |
+
+“I want to **leave** here” et “I want to **live** here” ne préparent pas la même soirée.
+
+## Les lettres muettes
+
+Elles s’écrivent, elles ne se disent pas. Le savoir aide à ne pas les oublier.
+
+| Anglais | Lettre muette |
+| debt | b |
+| receipt | p |
+| answer | w |
+| listen | t |
+| island | s |
+| knowledge | k |
+| column | n |
+| foreign | g |
+| half | l |
+
+“**Debt**” rime avec “bet”. “**Receipt**” rime avec “seat”. Deux mots que tout comptable écrit chaque jour, et que beaucoup prononcent mal.
+
+## L’accent tonique
+
+En français, toutes les syllabes se valent. En anglais, une seule monte sur la scène. Si vous éclairez la mauvaise, on ne vous comprend plus.
+
+| Mot | Syllabe forte |
+| de**VE**lopment | la deuxième |
+| **MA**nagement | la première |
+| e**CO**nomy | la deuxième |
+| eco**NO**mic | la troisième |
+| ac**COUN**tant | la deuxième |
+| **IN**teresting | la première |
+
+Un même mot change parfois de place quand il change de rôle. “An **IN**crease” (nom), “to in**CREASE**” (verbe). “An **EX**port”, “to ex**PORT**”. “A **RE**cord”, “to re**CORD**”.
+
+? Dans “We need to reCORD every payment”, que signifie le mot en majuscules ?
++ enregistrer
+~ un disque
+~ un exploit
+> L’accent est sur la deuxième syllabe : c’est le verbe.
+
+## Trois terminaisons du passé
+
+“**-ed**” se prononce de trois manières. Après “t” ou “d”, on ajoute une syllabe : “want**ed**”, “need**ed**”. Après un son sourd, on dit « t » : “work**ed**”, “stopp**ed**”. Ailleurs, « d » : “call**ed**”, “open**ed**”. Jamais « worki-ède ».
+
+## Au téléphone
+
+| Anglais | Français |
+| Who is calling, please? | Qui est à l’appareil ? |
+| Could you spell that, please? | Pouvez-vous épeler ? |
+| Hold the line, please. | Ne quittez pas. |
+| Could you speak more slowly? | Pourriez-vous parler plus lentement ? |
+| I will put you through. | Je vous passe la personne. |
+| Can I take a message? | Puis-je prendre un message ? |
+| Sorry, I did not catch that. | Pardon, je n’ai pas saisi. |
+
+!anglais [A phone call] Good morning, Pemberton Kettles, Louison speaking. How can I help you? I am afraid Mr Ashdown is in a meeting. Can I take a message? Could you spell your name, please? B, E, double L. Thank you, Mr Bell. He will call you back before noon. Goodbye.
+
+Écoutez ce texte, puis lisez-le à voix haute en même temps que la voix. Cet exercice s’appelle “**shadowing**” : suivre comme une ombre. Cinq minutes par jour changent une oreille en trois mois.
+
+## Les lettres qui se confondent
+
+“**A**” se dit « é-i », “**E**” se dit « i », “**I**” se dit « aï ». “**G**” se dit « dji » et “**J**” se dit « djé ». Pour épeler sans malheur, donnez un mot : “G for George, J for John”.
+
+?! Épelez à voix haute, avec les mots, le nom PERRET, puis écrivez ce que vous diriez.
+> P for Peter, E for Edward, double R for Robert, E for Edward, T for Tommy.
+> **À remarquer.** Deux lettres identiques : “double R”.
+
+?! Dites à voix haute, puis écrivez en lettres : 1. £3.40. 2. 07700 900 123. 3. 2.5%.
+> 1. Three pounds forty.
+> 2. Oh double seven double oh, nine double oh, one two three.
+> 3. Two point five per cent.
+
+? Quel mot ne contient pas de lettre muette ?
++ budget
+~ debt
+~ receipt
+> “Budget” se dit comme il s’écrit, à l’accent près : BUdget.
+
+!retenir Live et leave, ship et sheep : la longueur change le sens. Debt et receipt cachent une lettre. L’accent tonique distingue le nom du verbe. Lire à voix haute aide à écrire.
+
+# Les trente fautes à laisser à la douane | 1
+
+Avant de quitter la grammaire, Louison fait sa valise. Priya l’arrête à la porte : « Anything to declare? » Trente fautes françaises, bien pliées. Elles reviennent dans toutes les copies. On les confisque une par une.
+
+## Les fautes de construction
+
+| Faux | Juste |
+| I am agree | I agree |
+| I have 23 years | I am 23 |
+| She explained me | She explained to me |
+| It depends of | It depends on |
+| We discussed about it | We discussed it |
+| I want that you come | I want you to come |
+| It allows to save | It allows us to save |
+| He suggested to wait | He suggested waiting |
+| the people is | people are |
+| since two years | for two years |
+
+## Les fautes de temps
+
+| Faux | Juste |
+| I work here since May | I have worked here since May |
+| I have seen him yesterday | I saw him yesterday |
+| When I will know | When I know |
+| If I would be rich | If I were rich |
+| He did not came | He did not come |
+| Prices are increased | Prices have increased |
+
+## Les fautes de noms et d’articles
+
+| Faux | Juste |
+| informations | information |
+| an advice | some advice |
+| a good news | good news |
+| the most of people | most people |
+| the climate change | climate change |
+| two millions pounds | two million pounds |
+| importants changes | important changes |
+| a three-years plan | a three-year plan |
+
+## Les fautes de vocabulaire
+
+| Faux | Juste |
+| to make a party | to throw a party |
+| to do a mistake | to make a mistake |
+| actually (actuellement) | currently |
+| to assist to a meeting | to attend a meeting |
+| a benefit (bénéfice) | a profit |
+| according to me | in my opinion |
+
+?! Corrigez ce courriel. Il contient douze fautes de la liste ou proches d’elle.
+> Le texte à corriger : « Dear Mrs Cole, I am agree with your proposition. I work in this company since two years and I have never seen a such good offer. Most of people here wants to sign. It allows to save two millions pounds. I have spoken with the CEO yesterday. When he will be back, he will explain you the informations. »
+> **Corrigé.** Dear Mrs Cole, I agree with your proposal. I have worked in this company for two years and I have never seen such a good offer. Most people here want to sign. It allows us to save two million pounds. I spoke to the CEO yesterday. When he is back, he will explain the information to you.
+> **Les douze.** agree, proposal, have worked, for two years, such a, most people, want, allows us, million, spoke, is back, explain… to you. Et “information” sans “s”, en prime.
+
+## Un test d’entrée dans le monde des thèmes
+
+?! Traduisez ces dix phrases. Elles reprennent toute la partie 1. 1. L’entreprise existe depuis 1921. 2. Les ventes ont baissé de 3 % l’an dernier. 3. On nous a demandé de réduire les déchets. 4. Si nous avions plus de temps, nous formerions tout le monde. 5. La plupart des clients préfèrent la qualité. 6. Le changement climatique nous concerne tous. 7. Plus nous attendons, plus ce sera cher. 8. Nous voulons que nos fournisseurs respectent la loi. 9. L’usine dont vous parlez a fermé il y a deux ans. 10. Dès que nous recevrons votre paiement, nous expédierons les marchandises.
+> 1. The company has existed since 1921.
+> 2. Sales fell by 3% last year.
+> 3. We were asked to reduce waste.
+> 4. If we had more time, we would train everyone.
+> 5. Most customers prefer quality.
+> 6. Climate change concerns all of us.
+> 7. The longer we wait, the more expensive it will be.
+> 8. We want our suppliers to respect the law.
+> 9. The factory you are talking about closed two years ago.
+> 10. As soon as we receive your payment, we will ship the goods.
+
+| Votre score | Conseil |
+| 9 ou 10 | Passez à la partie 2, le sourire aux lèvres |
+| 6 à 8 | Relisez les chapitres des phrases manquées |
+| moins de 6 | Reprenez un chapitre par jour, à voix haute |
+
+? Quelle phrase passe la douane ?
++ I have worked here for two years and I agree with you.
+~ I work here since two years and I am agree with you.
+~ I am working here since two years and I agree to you.
+> “For” avec une durée, “have worked” parce que cela dure, et “agree” est un verbe.
+
+!scene [Rien à déclarer] Priya referme la valise. « Lighter, isn’t it? » Louison la soulève. Elle ne pèse presque plus rien. Au fond, il reste une dernière faute, toute petite, qu’elle a cachée. Tout le monde en garde une.
+
+!retenir I agree, I am 23, it depends on, for two years. Have worked, jamais work since. Most people, some advice, good news. Avant chaque remise de copie, cette page se relit en trois minutes.
+
+# Cinq portes d’entrée : les formes britanniques | 2
+
+Le premier matin, Louison photographie la façade : « Pemberton Kettles Ltd ». Elle demande à Dolly si Ltd est le prénom du fils. Dolly rit si fort que Overdraft quitte la pièce. « Limited, dear. If we go bust, nobody can take Winifred’s teapot. »
+
+Ce chapitre ouvre le thème 1 du programme : l’entreprise et ses parties prenantes. On y apprend à nommer les formes d’entreprise du Royaume-Uni.
+
+## L’idée qui change tout
+
+**Limited liability** : la responsabilité est limitée. Les associés risquent l’argent apporté, pas leur maison. Le Parlement britannique a généralisé cette idée en 1855 et 1856. Elle a permis à des inconnus de placer de l’argent dans une affaire sans y risquer leur toit.
+
+En 1897, un marchand de bottes nommé Salomon a gagné un procès resté célèbre. Les juges ont dit que la société et son fondateur sont deux personnes différentes. En anglais : “a company is **a separate legal entity**”. Une société peut donc signer, devoir, être attaquée en justice, et même survivre à tous ses fondateurs.
+
+| Anglais | Français | Responsabilité |
+| sole trader | entrepreneur seul | illimitée |
+| partnership | associés sans écran | illimitée |
+| LLP | cabinet protégé | limitée |
+| Ltd | société fermée | limitée |
+| plc | société ouverte au public | limitée |
+
+!attention [Public ne veut pas dire « de l’État »] Une “public limited company” vend ses actions au public. Une entreprise de l’État se dit “a **state-owned** company”. Le secteur public se dit “the public **sector**”. Trois expressions, trois mondes.
+
+## Du plus simple au plus grand
+
+%pyramide De la rue à la Bourse : sole trader, seul maître à bord > partnership, on partage tout > Ltd, un écran entre vous et les dettes > plc, le public peut entrer
+
+Pour devenir **sole trader**, il suffit de se déclarer au fisc. Tout est simple, et tout est à vous : les bénéfices comme les dettes. Pour créer une **Ltd**, on s’enregistre à **Companies House**, le registre des sociétés. Il faut au moins un administrateur et un associé. Ils peuvent être la même personne. Une **plc** demande davantage : au moins deux administrateurs, un secrétaire qualifié et un capital de 50 000 livres.
+
+| | Ltd | plc |
+| Administrateurs | un au moins | deux au moins |
+| Capital minimum | aucun en pratique | £50,000 |
+| Actions vendues au public | non | oui |
+| Comptes publiés | oui | oui, plus vite |
+
+? Une plc doit-elle être cotée en Bourse ?
++ Non, elle peut l’être, mais rien ne l’y oblige
+~ Oui, toujours
+~ Non, c’est interdit
+> Le statut ouvre la porte. Une plc cotée est dite “listed” ou “quoted”.
+
+## Lire un texte
+
+!anglais [Ltd, three letters that saved a family] In 1931, Arthur Pemberton lost his largest customer. The factory owed money to everyone in Saltmere, including the baker. If Arthur had been a sole trader, the bank would have taken his house. However, he had turned his workshop into a private limited company five years earlier. The company nearly died, but the family kept its home. Today, his daughter Winifred still tells the story to young entrepreneurs. “Setting up a company costs little,” she says. “Not setting one up can cost you everything.” She then adds a warning. Limited liability is a shield, not a magic trick. Banks often ask the director of a small company to give a personal guarantee. In that case, the shield has a hole in it, and the hole is exactly the size of a house.
+
+| Anglais | Français |
+| to owe | devoir (de l’argent) |
+| a workshop | un atelier |
+| to set up a company | créer une société |
+| a shield | un bouclier |
+| a personal guarantee | une caution personnelle |
+
+? Pourquoi le bouclier a-t-il parfois un trou ?
++ Parce que la banque demande au dirigeant de se porter caution
+~ Parce que la loi de 1931 l’a supprimé
+~ Parce que le boulanger a refusé de payer
+> Avec une “personal guarantee”, le dirigeant promet de payer lui-même si la société ne le fait pas.
+
+## Des chiffres pour vos copies
+
+Début 2026, le Royaume-Uni comptait 5,6 millions d’entreprises privées.
+
+%barres Formes d’entreprise au Royaume-Uni : sole proprietorships 55 % > companies 39 % > partnerships 6 %
+
+Près de trois sur quatre n’ont **aucun salarié**. Les petites et moyennes entreprises, **SMEs**, forment plus de 99 % du total. Elles font 60 % des emplois du privé.
+
+?! Traduisez. 1. Les associés ne perdent que l’argent qu’ils ont apporté. 2. La plupart des entreprises britanniques n’ont aucun salarié. 3. Elle a créé sa société il y a trois ans. 4. Cette entreprise publique perd de l’argent.
+> 1. The owners only lose the money they have put in.
+> 2. Most British businesses have no employees.
+> 3. She set up her company three years ago.
+> 4. This state-owned company is losing money.
+
+?! Votre ami britannique ouvre un atelier de vélos avec un gros emprunt. Conseillez-lui une forme, en 60 à 80 mots.
+> **Modèle.** If I were you, I would set up a private limited company. As a sole trader, you would be liable for all the debts of the business, including the loan. With a company, you would only risk the money you have invested. However, the bank may ask you for a personal guarantee, so you should read the contract carefully. Registering at Companies House is cheap and only takes a day or two.
+> Ce modèle fait 72 mots.
+
+= Limited liability : responsabilité limitée. L’associé ne perd que son apport.
+= Sole trader : entrepreneur individuel au Royaume-Uni.
+= Companies House : registre britannique des sociétés.
+
+!retenir Ltd : société fermée, associés protégés. Plc : ouverte au public, mais pas publique au sens français. LLP : associés de cabinet protégés. Sole trader : seul, libre et responsable de tout.
+
+# Inc., LLC et le petit Delaware | 2
+
+Dans le catalogue des clients, Louison trouve une adresse américaine : « Brewster & Dunn Inc., a Delaware corporation, Willow Bend, Ohio ». Ohio ou Delaware ? « Both », dit Priya. « They live in Ohio, but their birth certificate is from Delaware. »
+
+## Cinquante États, cinquante guichets
+
+Aux États-Unis, une société naît dans un **État**, pas à Washington. Chaque État a son droit et ses tarifs. On peut naître dans l’un et travailler dans l’autre.
+
+| Anglais | À rapprocher de |
+| sole proprietorship | l’entreprise individuelle |
+| general partnership | la société sans écran |
+| LLC | la société souple, protégée |
+| corporation (Inc., Corp.) | la société par actions |
+| nonprofit | l’organisme sans but lucratif |
+
+**LLC** veut dire “limited liability company”. Elle protège ses membres et reste simple. Souvent, elle ne paie pas elle-même l’impôt sur les bénéfices : ce sont ses membres qui le paient. On dit “pass-through taxation”. La **corporation** paie son impôt, au taux fédéral de 21 %, puis l’actionnaire paie le sien sur les dividendes. On parle alors de “double taxation”.
+
+? Une société américaine s’appelle « Lakeside Bakery LLC ». Que savez-vous ?
++ Ses membres ont une responsabilité limitée
+~ Elle est cotée à New York
+~ Elle appartient à l’État
+> “Limited liability company” : le nom dit déjà l’essentiel.
+
+## Pourquoi le Delaware ?
+
+C’est l’un des plus petits États. Pourtant, environ deux grandes sociétés américaines sur trois y sont enregistrées. Ce n’est pas pour ses plages. Le Delaware a un tribunal spécialisé, la “Court of Chancery”, sans jury, avec des juges qui ne font que du droit des sociétés. On y trouve donc des réponses rapides et prévisibles. En anglais : “**predictable** rules attract business”.
+
+Depuis quelques années, d’autres États lui font concurrence, surtout le Texas et le Nevada. Des entreprises célèbres ont déménagé leur acte de naissance.
+
+!anglais [The busiest little building in America] There is a plain, one-storey building in Wilmington, Delaware. Hundreds of thousands of companies have their legal address there. Few of their employees have ever seen it. For supporters, this is simply good law at work: judges are experts, decisions are quick, and investors know what to expect. Critics take a different view. They argue that some firms choose the state in order to hide their owners or to pay less tax elsewhere. Meanwhile, rival states are trying to attract companies with new business courts and friendlier rules. “It is like a beauty contest,” says Hank Brewster, whose own firm was born in Delaware. “Except that the winner is the state with the best judges, and nobody has to wear a swimsuit.”
+
+| Anglais | Français |
+| one-storey | d’un seul étage |
+| to attract | attirer |
+| meanwhile | pendant ce temps |
+| a rival state | un État concurrent |
+| a beauty contest | un concours de beauté |
+
+? Que reprochent les critiques au système ?
++ Certaines sociétés y cacheraient leurs propriétaires
+~ Les juges y seraient trop lents
+~ Les bâtiments y seraient trop grands
+> “In order to hide their owners” : pour cacher leurs propriétaires.
+
+!attention [Storey, story] Un étage se dit “storey” au Royaume-Uni (pluriel “storeys”) et “story” aux États-Unis. Une histoire se dit “story” partout. “A three-story building” n’a donc rien d’un roman.
+
+## Les mots qui changent de rive
+
+| Royaume-Uni | États-Unis |
+| Ltd, plc | Inc., Corp. |
+| shareholder | stockholder ou shareholder |
+| share | stock, share |
+| articles of association | articles of incorporation, bylaws |
+| annual general meeting | annual meeting |
+| managing director | president, CEO |
+
+Ne dites pas « Brewster & Dunn est une Ltd ». Dites “a corporation”. Le correcteur saura que vous connaissez les deux pays.
+
+## Main Street et Wall Street
+
+Les journaux américains opposent souvent deux rues. “**Main Street**” : les petits commerces, les gens ordinaires. “**Wall Street**” : la finance. Une phrase comme “Good for Wall Street, bad for Main Street” résume tout un débat en sept mots. Au Royaume-Uni, on dit “**the High Street**” pour les commerces du centre-ville et “**the City**” pour la finance londonienne.
+
+?! Traduisez. 1. Cette société a été créée dans le Delaware, mais elle travaille dans l’Ohio. 2. Les règles prévisibles attirent les investisseurs. 3. Les petits commerces ont souffert plus que les banques.
+> 1. This company was set up in Delaware, but it operates in Ohio.
+> 2. Predictable rules attract investors.
+> 3. Small shops suffered more than banks. On peut aussi écrire : Main Street suffered more than Wall Street.
+
+?! Expliquez à un ami français, en anglais et en 60 à 80 mots, la différence entre une LLC et une corporation.
+> **Modèle.** Both an LLC and a corporation protect their owners, who only risk the money they have invested. The main difference is tax. A corporation pays tax on its profits, and its shareholders pay again when they receive dividends. In an LLC, the profits usually go straight to the members, who pay tax only once. An LLC is therefore simple and popular with small firms, whereas a corporation is better if you need many investors.
+> Ce modèle fait 74 mots.
+
+= Corporation : société par actions américaine, notée Inc. ou Corp.
+= LLC : société américaine souple dont les membres sont protégés.
+= The High Street : au Royaume-Uni, les commerces du centre-ville.
+
+!retenir Une société américaine naît dans un État. LLC : souple et protégée. Inc. : société par actions. Delaware : petit État, grands juges. Main Street et High Street désignent le petit commerce, Wall Street et the City la finance.
+
+# La vie d’une société, de l’acte de naissance aux adieux | 2
+
+Au grenier, Louison trouve une boîte : l’acte de naissance de Pemberton Kettles, 1926. Le papier sent la suie. « Five years after the first kettle », dit Winifred. « My father wanted to be sure it would boil. »
+
+## Naître
+
+En France, on rédige des statuts. Au Royaume-Uni, on parle des “**articles of association**” : ils disent qui décide, comment on vote, comment on vend ses parts. Le registre délivre ensuite un “certificate of **incorporation**”. L’inscription en ligne coûte 100 livres depuis février 2026.
+
+%flux Créer une société au Royaume-Uni : choose a name > appoint a director > issue shares > register at Companies House > open a bank account
+
+| Anglais | Français |
+| to register | enregistrer, immatriculer |
+| to found, founded | fonder, fondé |
+| to appoint | nommer |
+| to issue shares | émettre des actions |
+| registered office | siège social |
+| a director | un administrateur |
+
+!attention [To found, to find] “To find, found, found” : trouver. “To found, founded, founded” : fonder. “She **founded** a company” l’a créée. “She **found** a company” l’a trouvée, peut-être sous un canapé.
+
+## Grandir
+
+| Anglais | Français |
+| to expand | s’agrandir |
+| to hire, to recruit | embaucher |
+| to open a subsidiary | ouvrir une filiale |
+| to take over | prendre le contrôle de |
+| to merge with | fusionner avec |
+| a branch | une succursale |
+| to go public | entrer en Bourse |
+
+“**Subsidiary**” : la filiale, une société à part. “**Branch**” : la succursale, un simple bras de la maison. “**Parent company**” : la société mère. Une filiale a donc un parent, et des “sister companies”. La famille est au complet.
+
+? Que signifie “The group has just taken over a small rival” ?
++ Le groupe vient de prendre le contrôle d’un petit concurrent
+~ Le groupe a dépassé un petit concurrent en voiture
+~ Le groupe a quitté un petit concurrent
+> “To take over” : prendre le contrôle. Le nom est “a takeover”.
+
+## Un texte sur les mariages d’entreprises
+
+!anglais [Why do so many mergers fail?] On paper, a merger looks easy. Two companies join forces, share their costs and become stronger. In real life, the wedding is often happier than the marriage. The numbers are rarely the problem. The people are. When Hart Insurance bought a small rival in 2019, both firms sold the same policies to the same kind of customers. Yet one team wore suits and the other brought dogs to work. Nobody had talked about it. Within a year, a third of the smaller team had left, and their clients had followed them. “We had bought a list of names,” Edwin Hart admits, “and we had lost the people who knew them.” Experts recommend three simple steps: explain the reasons, listen to both sides, and keep the best habits of each house, even the dogs.
+
+| Anglais | Français |
+| to join forces | unir ses forces |
+| a policy | une police d’assurance, une politique |
+| within a year | en moins d’un an |
+| a habit | une habitude |
+
+? Pourquoi ce rachat a-t-il déçu ?
++ Les cultures des deux équipes n’ont pas été prises en compte
+~ Les deux entreprises vendaient des produits trop différents
+~ Le prix payé était trop bas
+> “The people are” : ce sont les gens qui posent problème, pas les chiffres.
+
+## Partir
+
+Une société en bonne santé peut fermer parce que son fondateur part à la retraite : “to **close down**, to **wind up**”. Une société qui ne peut plus payer est “**insolvent**”. Un chapitre lui est réservé un peu plus loin.
+
+| Anglais | Français |
+| to wind up a company | liquider une société |
+| to sell the business | vendre l’affaire |
+| to hand over to | transmettre à |
+| a family business | une entreprise familiale |
+| the next generation | la génération suivante |
+
+“To wind up” se prononce « ouaïnd-eup », comme remonter une horloge. Rien à voir avec le vent.
+
+?! Racontez la vie de Pemberton Kettles en 70 à 90 mots : 1921, premier atelier ; 1926, société ; 1960, cinq boutiques ; 1998, vente des boutiques ; aujourd’hui, 140 salariés.
+> **Modèle.** Arthur Pemberton made his first kettle in a small workshop in 1921. Five years later, he turned the workshop into a private limited company. The business grew steadily and, by 1960, it had opened five shops. However, the shops were expensive to run. The company sold them in 1998 in order to focus on what it did best, which was making kettles. Today, it employs 140 people and is still owned by the family.
+> Ce modèle fait 74 mots.
+
+?! Traduisez. 1. Le groupe a deux filiales et une succursale à Dublin. 2. Elle a transmis l’entreprise à ses enfants. 3. Les deux sociétés ont fusionné l’an dernier.
+> 1. The group has two subsidiaries and a branch in Dublin.
+> 2. She handed the business over to her children.
+> 3. The two companies merged last year.
+
+= Subsidiary : filiale, société contrôlée par une autre.
+= Takeover : prise de contrôle d’une société par une autre.
+= Merger : fusion de deux sociétés.
+
+!retenir Found, founded : fonder. Subsidiary : filiale. Branch : succursale. To merge : fusionner. To take over : prendre le contrôle. To wind up : liquider. Les fusions échouent plus souvent par les gens que par les chiffres.
+
+# Stake ou share ? Toute la famille autour de la table | 2
+
+La réunion porte sur le toit de l’usine, qui fuit. Rupert parle des “shareholders”. Tobias parle des “stakeholders”. Louison note le même mot deux fois, puis comprend, à la tête de Tobias, qu’il y a trois lettres de différence et un monde entre les deux.
+
+## Les deux mots-clés du thème
+
+Un **shareholder** possède une **share**, une part. Un **stakeholder** a un **stake**, un intérêt en jeu. “To be **at stake**” veut dire « être en jeu ». L’actionnaire est donc aussi une partie prenante, mais une seule parmi beaucoup d’autres.
+
+%matrice Qui est autour de la table ? : À l’intérieur, propriétaires = shareholders, family, funds > À l’intérieur, au travail = staff, managers, unions > À l’extérieur, en affaires = customers, suppliers, banks > À l’extérieur, société = neighbours, the state, the planet
+
+| Qui (en anglais) | Ce qu’il attend (en anglais) |
+| shareholders | dividends, growth |
+| employees | fair pay, safety, respect |
+| customers | quality, a fair price |
+| suppliers | orders, payment on time |
+| lenders | interest, repayment |
+| neighbours | clean air, jobs, no noise |
+| the government | taxes, compliance |
+
+“**Compliance**” : le respect des règles. “To **comply with** the law” : respecter la loi. Vous verrez ce mot dans un sujet sur deux.
+
+? Lequel n’est pas forcément un shareholder ?
++ Un fournisseur d’acier
+~ Une nièce qui possède 5 % des parts
+~ Un fonds qui a acheté des actions
+> Le fournisseur a un intérêt, “a stake”, mais pas de part.
+
+## Quand les intérêts se cognent
+
+| Décision | Contents | Mécontents |
+| ouvrir le dimanche | clients | une partie du personnel |
+| baisser les prix | clients | actionnaires, parfois fournisseurs |
+| installer un filtre | voisins | direction financière |
+| payer à 30 jours | fournisseurs | trésorerie |
+
+En anglais, on dit “to **balance** interests”, équilibrer des intérêts, ou “to find a **trade-off**”, trouver un compromis où l’on cède un peu d’un côté pour gagner de l’autre. “Trade-off” est un mot précieux : il résume une dissertation.
+
+!anglais [The leaking roof] The board of a small factory has £300,000 to spend. Its shareholders have not received a dividend for two years. Its roof has been leaking since October, and three workers now wear hats indoors. What should the directors do? The finance director suggests paying the dividend because the family may otherwise sell its shares. The union representative argues that nobody can do good work under an umbrella. The neighbours have their own request: a quieter fan. In the end, the chair proposes a trade-off. The roof will be repaired this year, a small dividend will be paid next spring, and the fan will be turned off at night. Nobody leaves the meeting delighted. Nobody leaves it angry either. That, she says, is what a good decision usually feels like.
+
+| Anglais | Français |
+| to leak | fuir |
+| indoors | à l’intérieur |
+| otherwise | sinon |
+| a fan | un ventilateur |
+| delighted | ravi |
+
+? Comment la présidente définit-elle une bonne décision ?
++ Une décision où personne n’est ravi, mais personne n’est en colère
+~ Une décision qui plaît d’abord à la famille
+~ Une décision prise sans réunion
+> C’est la dernière phrase du texte. Les conclusions se cachent souvent à la fin.
+
+## La loi britannique choisit le milieu
+
+La loi de 2006 sur les sociétés, le **Companies Act 2006**, demande à l’administrateur d’agir pour le succès de la société au profit de tous ses associés. Mais il doit aussi **tenir compte** (“to **have regard to**”) du long terme, des salariés, des fournisseurs, des clients, des habitants et de l’environnement. On appelle parfois cette idée “enlightened shareholder value”, l’intérêt éclairé de l’actionnaire.
+
+!attention [Staff] “Staff” désigne tout le personnel. Pas de “s”, et souvent un verbe au pluriel au Royaume-Uni : “Our staff **are** proud.” Un seul salarié se dit “a **member of staff**”. Et “stuff” veut dire « des trucs ».
+
+?! Traduisez. 1. L’emploi de 200 personnes est en jeu. 2. L’entreprise doit respecter la loi. 3. Il faut équilibrer les intérêts des salariés et ceux des clients. 4. Les fournisseurs veulent être payés à l’heure.
+> 1. 200 jobs are at stake.
+> 2. The company must comply with the law.
+> 3. We must balance the interests of employees and those of customers.
+> 4. Suppliers want to be paid on time.
+
+?! « Une entreprise devrait-elle demander l’avis de ses voisins ? » Répondez en 80 à 100 mots, avec un exemple et une nuance.
+> **Modèle.** A factory cannot ask its neighbours to vote on every decision. However, it should listen to them when a project affects their daily lives. For example, a new night shift means lorries, lights and noise. If people learn about it from the newspaper, they will feel cheated and may go to court. A simple meeting, with coffee and honest answers, often prevents years of conflict. Neighbours are stakeholders too: they breathe the same air as the company. In the long run, being a good neighbour is cheaper than hiring a good lawyer.
+> Ce modèle fait 92 mots.
+
+= Shareholder : actionnaire, propriétaire d’une part de la société.
+= Stakeholder : partie prenante, toute personne touchée par l’activité.
+= Compliance : respect des lois et des règles.
+= Trade-off : compromis où l’on cède un point pour en gagner un autre.
+
+!retenir Share : une part. Stake : un intérêt en jeu. Tout shareholder est un stakeholder, pas l’inverse. Balance interests, find a trade-off, comply with the law : trois formules pour vos copies.
+
+# À quoi sert une entreprise ? | 2
+
+« To make kettles », répond Dolly. « To make money », répond Rupert. « To make tea possible », répond Winifred. Trois réponses, trois écoles. Le sujet revient sans cesse à l’examen, sous des habits différents.
+
+## Le duel Friedman et Freeman
+
+En 1970, l’économiste américain **Milton Friedman** publie un article célèbre dans un grand journal de New York. Son idée : la responsabilité sociale de l’entreprise est d’augmenter ses profits, dans le respect des règles du jeu. Le dirigeant travaille pour les propriétaires. S’il veut donner, qu’il donne son propre argent.
+
+En 1984, **R. Edward Freeman**, professeur américain, répond avec un livre. L’entreprise doit créer de la valeur pour tous ceux qui la touchent. Un patron qui oublie ses salariés ou ses clients finit par nuire aussi à ses actionnaires.
+
+| | Friedman | Freeman |
+| Date | 1970 | 1984 |
+| Qui compte ? | les propriétaires | toutes les parties |
+| Horizon | le profit | la valeur dans le temps |
+| Nom en anglais | shareholder theory | stakeholder theory |
+
+!attention [Ne caricaturez pas] Friedman ne dit pas « tous les coups sont permis ». Il parle de concurrence libre, sans tromperie ni fraude. Une copie qui le note montre une vraie culture.
+
+? Quelle phrase résume le mieux l’idée de Friedman ?
++ A company should increase its profits while obeying the rules.
+~ A company should make profits even if it breaks the law.
+~ A company should give its profits to charity.
+> “While obeying the rules” : dans le respect des règles.
+
+## La raison d’être à la mode
+
+Depuis vingt ans, on parle beaucoup de “**purpose**”. Le “purpose” d’une entreprise, c’est sa raison d’être, au-delà de l’argent. En 2019, près de deux cents grands patrons américains, réunis dans la “Business Roundtable”, ont signé un texte : une entreprise doit servir ses clients, ses salariés, ses fournisseurs, ses voisins et ses actionnaires. Les sceptiques ont demandé, avec un sourire, ce qui avait changé le lendemain.
+
+| Anglais | Français |
+| purpose | raison d’être |
+| a mission statement | une déclaration de mission |
+| values | valeurs |
+| to walk the talk | faire ce que l’on dit |
+| lip service | belles paroles sans actes |
+| a B Corp | entreprise certifiée pour ses engagements |
+
+“To **pay lip service to**” : soutenir une idée du bout des lèvres. “To **walk the talk**” : joindre le geste à la parole. Ces deux images valent de l’or dans un commentaire.
+
+!anglais [Profit is like breathing] Ask a hundred people why companies exist, and most will answer: to make money. They are not wrong, but they are not completely right either. A business without profit soon dies, just as a person without air does. Yet nobody gets up in the morning in order to breathe. We breathe so that we can do something else. In the same way, profit allows a company to pay its staff, to invent better products and to survive bad years. The danger appears when leaders forget the difference between the fuel and the journey. The opposite danger exists too. A firm with beautiful values and empty pockets helps no one for very long. The best companies seem to understand both lessons: they count their money carefully, and they know what it is for.
+
+? Quelle image l’auteur utilise-t-il pour le profit ?
++ La respiration : nécessaire, mais pas un but
+~ Un voyage que l’on gagne
+~ Une poche vide
+> “Nobody gets up in the morning in order to breathe.” Le profit est le carburant, “the fuel”, pas le voyage.
+
+## Construire une réponse nuancée
+
+%flux Un paragraphe qui tient debout : idée > raison > exemple > limite > phrase de sortie
+
+| Étape | Exemple en anglais |
+| idée | Profit remains essential. |
+| raison | Without it, a firm cannot pay its staff. |
+| exemple | For instance, a bakery must cover its rent. |
+| limite | However, profit alone does not motivate people. |
+| sortie | A company needs both money and meaning. |
+
+Cette recette fonctionne pour les huit thèmes. Écrivez-la sur un marque-page.
+
+?! « Is making a profit the only purpose of a company? » Écrivez 120 à 150 mots.
+> **Modèle.** Making a profit is clearly necessary. Without it, a company cannot pay its employees, repay its loans or invest in new machines. As Milton Friedman argued in 1970, managers work for the owners, who have risked their money. However, profit is not the only thing that matters. A firm that ignores its workers, its customers or its neighbours will sooner or later lose their trust. For example, a clothing brand that uses unsafe factories may earn more this year, but one scandal can destroy its image overnight. Edward Freeman therefore suggests creating value for all stakeholders. To my mind, the two ideas are less opposed than they seem. Profit keeps the company alive, whereas purpose gives people a reason to work for it and to buy from it. A good leader looks after both.
+> Ce modèle fait 134 mots.
+
+?! Traduisez. 1. Le profit est un moyen, pas une fin. 2. Beaucoup d’entreprises soutiennent l’écologie du bout des lèvres. 3. Il est temps de joindre le geste à la parole.
+> 1. Profit is a means, not an end.
+> 2. Many companies pay lip service to green issues.
+> 3. It is time to walk the talk.
+
+= Purpose : raison d’être d’une entreprise, au-delà du profit.
+= Lip service : soutien de façade, fait de paroles sans actes.
+
+!retenir Friedman, 1970 : le profit, dans le respect des règles. Freeman, 1984 : la valeur pour tous. Purpose : la raison d’être. Un bon paragraphe : idée, raison, exemple, limite, sortie.
+
+# Qui tient le volant ? Le conseil et la cloche | 2
+
+Winifred préside le conseil avec une petite cloche en argent. Au bout de trois minutes de discours, elle sonne. Rupert a été coupé onze fois en un matin. « That is corporate governance », souffle Priya. « Checks, balances and a bell. »
+
+## Deux fauteuils à ne pas confondre
+
+| | The chair | The CEO |
+| Dirige | le conseil | l’entreprise |
+| Rythme | quelques réunions | chaque jour |
+| Rôle | contrôle, conseille | décide, exécute |
+| Chez Pemberton | Winifred | Rupert |
+
+**CEO** : “chief executive officer”. On disait autrefois “chairman”. On préfère aujourd’hui “**chair**”, plus neutre. Au Royaume-Uni, les règles des sociétés cotées recommandent de séparer les deux postes. Aux États-Unis, une même personne les occupe encore souvent. C’est un bon sujet de comparaison.
+
+!attention [Director] “A **director**” est le plus souvent un **administrateur**, membre du conseil. Le directeur d’un service se dit “head of sales, sales manager”. Un “company director” n’est donc pas forcément dans un bureau tous les jours.
+
+## Les mots du conseil
+
+| Anglais | Français |
+| the board of directors | le conseil d’administration |
+| an executive director | un administrateur dirigeant |
+| a non-executive director | un administrateur extérieur |
+| the audit committee | le comité d’audit |
+| to be accountable to | rendre des comptes à |
+| to appoint, to dismiss | nommer, révoquer |
+| to step down, to resign | se retirer, démissionner |
+| a vote, to vote for | un vote, voter pour |
+| the AGM | l’assemblée générale annuelle |
+
+“**Accountable**” n’a rien de comptable. Il veut dire « qui doit rendre des comptes ». “**Accountability**” est un mot-clé de tout le thème.
+
+%flux Qui rend des comptes à qui ? : managers > the CEO > the board > the shareholders
+
+? Que fait un administrateur “non-executive” ?
++ Il surveille et conseille, sans diriger au quotidien
+~ Il remplace le CEO le week-end
+~ Il exécute les décisions du personnel
+> Il vient de l’extérieur et pose les questions gênantes. C’est même son métier.
+
+## Le débat des salaires
+
+En 2025/26, le patron médian des cent plus grandes sociétés cotées à Londres a gagné environ 5 millions de livres. C’est 130 fois le salaire médian d’un salarié à temps plein. Aux États-Unis, le rapport dépasse 300 pour les grands groupes. Les Anglais parlent des “**fat cats**”, les gros chats. Overdraft ne se sent pas visé.
+
+!anglais [How much is a boss worth?] Every January, British newspapers publish the same story. By lunchtime on the third working day of the year, the average top boss has already earned more than a typical worker will earn in twelve months. Is it unfair? Supporters of high pay say that talented leaders are rare. A good decision at the top can save thousands of jobs, and rival firms are ready to pay more. Opponents reply that success is a team effort. They also point out that some executives receive a bonus even when results are poor. Shareholders can now vote on pay at the annual meeting, and large companies must publish the gap between the boss and the staff. Transparency does not close the gap. It does, however, make it harder to explain.
+
+| Anglais | Français |
+| to be worth | valoir |
+| rival firms | des entreprises concurrentes |
+| a bonus | une prime |
+| the gap | l’écart |
+| a team effort | un travail d’équipe |
+
+? Que pense l’auteur de la transparence ?
++ Elle ne supprime pas l’écart, mais oblige à le justifier
+~ Elle a supprimé l’écart
+~ Elle devrait être interdite
+> “It does, however, make it harder to explain.” Une phrase nuancée, comme on les aime.
+
+## Rendre la gouvernance meilleure
+
+| Mesure | Exemple en anglais |
+| équilibre | More women now sit on boards. |
+| indépendance | Non-executives ask hard questions. |
+| transparence | Pay gaps must be published. |
+| voix des salariés | A worker can join the board. |
+
+En 2026, les femmes occupent 43 % des sièges dans les conseils des 350 plus grandes sociétés cotées à Londres. Mais elles ne dirigent que 8 % de ces sociétés. “There is still a long way to go” : il reste du chemin.
+
+?! Traduisez. 1. Le conseil a nommé une nouvelle directrice générale. 2. Les dirigeants doivent rendre des comptes aux actionnaires. 3. Il a démissionné après le scandale. 4. Les actionnaires ont voté contre la prime.
+> 1. The board has appointed a new CEO.
+> 2. Managers must be accountable to the shareholders.
+> 3. He stepped down after the scandal, ou resigned.
+> 4. The shareholders voted against the bonus.
+
+?! « Should employees sit on the board? » Répondez en 100 à 120 mots.
+> **Modèle.** Having employees on the board offers several advantages. They know the shop floor, they can spot a bad idea early, and their presence helps staff trust difficult decisions. Germany has done this for decades in its large companies, and its industry has not collapsed. However, there are risks. An employee may feel torn between two roles: defending colleagues and defending the company as a whole. Some information must also remain confidential, which can be uncomfortable at lunch. In my opinion, the benefits are greater than the drawbacks, provided that these directors receive proper training. A board that only hears managers is like a driver who never looks in the mirror. The road ahead matters, but so does what is behind.
+> Ce modèle fait 120 mots.
+
+= Board of directors : conseil d’administration.
+= Accountability : obligation de rendre des comptes.
+= Non-executive director : administrateur extérieur qui contrôle sans diriger.
+
+!retenir The chair préside le conseil, the CEO dirige l’entreprise. A director est un administrateur. Accountable : qui rend des comptes. Appoint, dismiss, step down : les verbes des fauteuils.
+
+# Deux scandales pour vos copies | 2
+
+« Never trust a set of accounts that smiles », dit le docteur Hart. Il a collectionné toute sa vie les articles sur les faillites. Louison lui demande si c’est triste. « It is very educational, and other people paid for the lessons. »
+
+## Enron, ou l’art de cacher les dettes
+
+Enron vendait de l’énergie à Houston, au Texas. Dans les années 1990, elle passait pour l’une des entreprises les plus inventives des États-Unis. En réalité, elle cachait ses dettes dans des sociétés créées pour cela. En décembre 2001, elle s’est effondrée. Des milliers de salariés ont perdu leur emploi et leur épargne retraite, placée en actions de l’entreprise. Son auditeur, Arthur Andersen, l’un des cinq plus grands cabinets du monde, a disparu à son tour.
+
+En 2002, le Congrès a voté la loi **Sarbanes-Oxley**, surnommée SOX. Le patron et le directeur financier doivent **signer** eux-mêmes les comptes. Un organisme public surveille les auditeurs.
+
+%flux L’affaire Enron : debts are hidden > profits look great > a whistleblower warns > the company collapses > a new law is passed
+
+## Carillion, ou l’optimisme sans frein
+
+Carillion construisait des hôpitaux et des routes, et nettoyait des écoles britanniques. En janvier 2018, elle a fait faillite avec des milliards de livres de dettes. Elle avait pourtant versé des dividendes l’année précédente. Des milliers de sous-traitants n’ont pas été payés. Des députés ont dénoncé un conseil trop confiant et des auditeurs trop polis.
+
+| | Enron | Carillion |
+| Pays | États-Unis | Royaume-Uni |
+| Date | décembre 2001 | janvier 2018 |
+| Métier | énergie | travaux, services |
+| Le problème | dettes cachées | contrats trop optimistes |
+| Les victimes | salariés, épargnants | sous-traitants, retraités |
+| La suite | loi SOX, 2002 | débat sur l’audit |
+
+? Quel point commun retenir ?
++ Des comptes flatteurs, un conseil et des auditeurs trop peu critiques
+~ Les deux vendaient de l’énergie
+~ Les deux ont été sauvées par l’État
+> C’est une phrase toute faite pour une copie sur la gouvernance.
+
+## Le vocabulaire du scandale
+
+| Anglais | Français |
+| fraud | la fraude |
+| to cook the books | truquer les comptes |
+| a whistleblower | un lanceur d’alerte |
+| to cover up | étouffer |
+| to collapse | s’effondrer |
+| to go bankrupt | faire faillite |
+| a loophole | une faille dans la loi |
+| red flags | des signaux d’alarme |
+| to turn a blind eye to | fermer les yeux sur |
+
+“To **cook the books**” : cuisiner les livres. L’anglais a le sens de la recette. “To **blow the whistle**” : siffler, comme un arbitre qui a vu la faute.
+
+!anglais [The man who asked one question] For six years, a firm of builders in the Midlands published wonderful results. Its boss drove a silver car and gave money to the local football team. Then a trainee accountant asked why the same lorry appeared three times in the list of assets. Her manager told her not to worry. She asked again. The company had, in fact, one lorry, two photographs and a very large bank loan. Three months later, the police came. The young woman was not thanked at once. Some colleagues blamed her for the loss of their jobs, although the jobs had been lost long before she spoke. Whistleblowers often pay a high price for telling the truth. Laws now protect them, but courage still cannot be written into a law.
+
+? Pourquoi certains collègues lui en ont-ils voulu ?
++ Ils l’ont rendue responsable de la perte de leur emploi
+~ Elle avait volé le camion
+~ Elle avait menti à la police
+> “Blamed her for the loss of their jobs.” L’auteur corrige aussitôt : ces emplois étaient déjà perdus.
+
+!attention [Un titre qui trompe] Le titre dit “the man”, le texte parle d’une femme. L’auteur joue avec nos idées toutes faites : on imagine un héros, c’est une stagiaire. Quand un titre et un texte ne disent pas la même chose, dites-le dans votre commentaire. C’est un détail qui rapporte.
+
+## Utiliser un scandale dans un devoir
+
+Une allusion suffit : un nom, une date, une leçon. Trois modèles de phrases.
+
+| Exemple en anglais |  Usage |
+| As the Enron scandal showed in 2001, … | ouvrir un argument |
+| The collapse of Carillion is a reminder that… | illustrer |
+| Rules matter, but culture matters more. | conclure |
+
+?! Écrivez 80 à 100 mots : « Can laws prevent corporate scandals? »
+> **Modèle.** Laws can make fraud harder. After the Enron scandal in 2001, the United States passed the Sarbanes-Oxley Act, and chief executives now have to sign their accounts personally. This certainly makes them think twice. However, no law can stop a determined liar. The collapse of Carillion in 2018 is a reminder that problems may stay hidden in spite of strict rules. What companies need, in addition to laws, is a culture where a junior employee can ask an awkward question without fear. Rules catch the careless; culture catches the rest.
+> Ce modèle fait 90 mots.
+
+?! Traduisez. 1. Les auditeurs ont fermé les yeux sur les signaux d’alarme. 2. La lanceuse d’alerte a perdu son emploi. 3. L’entreprise s’est effondrée en quelques semaines.
+> 1. The auditors turned a blind eye to the red flags.
+> 2. The whistleblower lost her job.
+> 3. The company collapsed within a few weeks.
+
+= Whistleblower : lanceur d’alerte.
+= Loophole : faille d’une loi que l’on exploite.
+= Red flag : signal d’alarme.
+
+!retenir Enron, 2001 : dettes cachées, puis loi SOX en 2002. Carillion, 2018 : contrats trop optimistes et sous-traitants impayés. To cook the books, to blow the whistle. Dans une copie : un nom, une date, une leçon.
+
+# Le procès-verbal, ou la mémoire du conseil | 2
+
+« Louison, you will take the minutes. » Elle regarde sa montre. Combien de minutes doit-elle prendre, et à qui ? Tobias se penche : « Minutes means the written record of the meeting. Not the clock. » Ouf. Elle prend un stylo, et onze pages de notes.
+
+## Un document professionnel possible
+
+“**The minutes**” : le compte rendu, le procès-verbal. Toujours au pluriel. L’épreuve peut demander un texte de ce genre. Il suit des règles simples.
+
+| Règle | Exemple en anglais |
+| le passé | The board discussed the budget. |
+| la troisième personne | Ms Nair explained that… |
+| les décisions en clair | It was decided to repair the roof. |
+| qui fait quoi | T. Okafor will contact three firms. |
+| ni blagues, ni disputes | Members expressed different views. |
+
+%flux Le squelette d’un compte rendu : heading > present and absent > decisions > actions > next meeting
+
+## Avant et après la réunion
+
+| Anglais | Français |
+| the agenda | l’ordre du jour |
+| to attend a meeting | assister à une réunion |
+| apologies for absence | excuses des absents |
+| to approve the minutes | approuver le compte rendu |
+| an item | un point |
+| any other business (AOB) | questions diverses |
+| to postpone | reporter |
+| to bring forward | avancer |
+| the meeting closed at | la réunion a pris fin à |
+
+!attention [Agenda et diary] “The **agenda**” : l’ordre du jour. Votre agenda, avec les rendez-vous, c’est “a **diary**” (Royaume-Uni) ou “a planner, a calendar” (États-Unis). Et “to **assist**” veut dire aider : on “**attends**” a meeting.
+
+? “The meeting has been brought forward to Tuesday.” La réunion prévue jeudi est donc…
++ avancée à mardi
+~ reportée au mardi suivant
+~ annulée
+> “To bring forward” : avancer. “To postpone, to put off” : reporter. “To cancel” : annuler.
+
+## Un modèle complet
+
+!anglais [Minutes of the board meeting] Pemberton Kettles Ltd. Minutes of the board meeting held on 4 March 2027 at 10 a.m. Present: W. Pemberton (chair), R. Ashdown, P. Nair, I. Hale. Apologies: E. Hart. In attendance: L. Perret (minutes). 1. Minutes of the last meeting. The minutes of 7 January were approved. 2. Factory roof. Ms Nair presented three quotes. The board agreed to accept the second one, for £86,000. Work will start in April. Action: P. Nair. 3. Flexible hours. Ms Hale reported that 70 per cent of staff were in favour of a trial. Mr Ashdown was concerned about deliveries. It was decided to run a three-month trial in the offices only. Action: I. Hale. 4. Any other business. There was none. The next meeting will be held on 6 May. The meeting closed at 11.15 a.m.
+
+Regardez ce qui **manque** : la cloche, les onze interruptions, la colère de Rupert. Un compte rendu garde les décisions. Il oublie le reste, avec élégance.
+
+? Comment le texte dit-il que Rupert n’était pas d’accord ?
++ Mr Ashdown was concerned about deliveries.
+~ Mr Ashdown shouted at Ms Hale.
+~ Mr Ashdown was wrong.
+> “To be concerned about” : s’inquiéter de. Une façon polie de dire « il a râlé ».
+
+## Les formules qui servent partout
+
+| Anglais | Français |
+| It was agreed that | il a été convenu que |
+| It was decided to | il a été décidé de |
+| The board noted that | le conseil a pris acte que |
+| Mr Lund raised the question of | M. Lund a soulevé la question de |
+| Ms Reed is to report back by | Mme Reed doit rendre compte avant |
+| The proposal was rejected | la proposition a été rejetée |
+
+Le passif, vu en partie 1, trouve ici son royaume. On dit ce qui a été décidé, sans dire qui a crié.
+
+?! Rédigez en 90 à 110 mots le compte rendu de cette réunion. 12 mai 2027. Présents : Priya, Tobias, Imogen. Sujet : ampoules de l’usine. Tobias propose des LED, 9 000 livres, économie prévue de 3 000 livres par an. Priya demande un second devis. Décision : attendre ce devis jusqu’au 1er juin. Prochaine réunion : 3 juin.
+> **Modèle.** Minutes of the meeting held on 12 May 2027.
+> Present: P. Nair, T. Okafor, I. Hale.
+> 1. Factory lighting. Mr Okafor suggested replacing the old bulbs with LED lights. The work would cost £9,000 and should save about £3,000 a year, so the investment would pay for itself in three years. Ms Nair supported the idea but asked for a second quote. It was agreed that Mr Okafor would obtain one by 1 June.
+> 2. Any other business. Ms Hale reminded everyone that the fire drill would take place on 20 May.
+> The next meeting will be held on 3 June 2027.
+> Ce modèle fait 102 mots.
+
+?! Transformez ces phrases de réunion en phrases de compte rendu. 1. « OK, let’s buy the van! » 2. « I hate this logo », dit Mr Bell. 3. « We’ll talk about it next time. »
+> 1. It was decided to buy the van.
+> 2. Mr Bell expressed doubts about the logo.
+> 3. The discussion was postponed until the next meeting.
+
+= Minutes : compte rendu écrit d’une réunion.
+= Agenda : ordre du jour d’une réunion.
+= Quote : devis. Le mot désigne aussi une citation.
+
+!retenir The minutes : le compte rendu. The agenda : l’ordre du jour. To attend : assister à. Passé, troisième personne, décisions et responsables. It was agreed that, it was decided to.
+
+# Emprunter sans y laisser sa chemise | 2
+
+Le vieux four de l’usine a rendu l’âme avec un bruit de tuba. Il en faut un neuf : 400 000 livres. Priya et Louison mettent leur plus belle veste et vont voir la banque. « Never tell a banker you need money », souffle Priya. « Tell them you have a project. »
+
+## Les mots du prêt
+
+| Anglais | Français |
+| to borrow from | emprunter à |
+| to lend to | prêter à |
+| a loan | un prêt |
+| the lender | le prêteur |
+| the borrower | l’emprunteur |
+| the interest rate | le taux d’intérêt |
+| to repay, repayment | rembourser, remboursement |
+| collateral | la garantie, le bien mis en gage |
+| to default on a loan | ne plus rembourser |
+| an overdraft | un découvert |
+| a mortgage | un prêt immobilier |
+
+!attention [Borrow et lend] “You **borrow** money **from** a bank. The bank **lends** money **to** you.” Le français « prêter » et « emprunter » sont deux mots, l’anglais aussi. Mais tout le monde s’y trompe. Astuce : “**l**end” comme « **l**âcher », l’argent part.
+
+? Quelle phrase est juste ?
++ We borrowed £400,000 from the bank.
+~ We lent £400,000 from the bank.
+~ The bank borrowed us £400,000.
+> C’est l’entreprise qui reçoit : “borrow from”. La banque, elle, “lends to”.
+
+## Ce que la banque regarde
+
+%flux Le regard du banquier : past accounts > cash flow > the project > collateral > the people
+
+Une banque ne partage pas vos rêves. Elle veut être remboursée. Elle préfère une entreprise calme à une entreprise brillante. On parle de “**creditworthiness**”, la qualité d’emprunteur, et de “**credit rating**”, la note donnée à un emprunteur.
+
+| Avantages de la dette | Inconvénients |
+| on reste maître chez soi | il faut rembourser, même en hiver |
+| le coût est connu | la banque prend une garantie |
+| les intérêts réduisent l’impôt | trop de dette fait peur |
+
+## Un texte sur la dette
+
+!anglais [The oven and the umbrella] There is an old joke about banks: they lend you an umbrella when the sun is shining and ask for it back when it starts to rain. Small firms do not always laugh. When business is good, offers of credit arrive every week. When sales drop, the same lenders become shy. Ms Reed, who runs the Saltmere branch of a large bank, sees things differently. “We lend other people’s savings,” she explains. “If I say yes to a business that cannot repay, a pensioner pays for my kindness.” She advises owners to ask for money before they need it, to share bad news early, and never to finance a long-term machine with an overdraft. An oven that lasts fifteen years deserves a loan that lasts seven, not a debt that must be repaid on Friday.
+
+| Anglais | Français |
+| shy | timide |
+| savings | l’épargne |
+| a pensioner | un retraité |
+| to last | durer |
+| to deserve | mériter |
+
+? Quel est le conseil sur la durée ?
++ Un achat durable se finance par un prêt long, pas par un découvert
+~ Un four doit être remboursé vendredi
+~ Il vaut mieux emprunter quand il pleut
+> L’accord entre la durée du bien et celle du prêt est une règle d’or, en anglais comme en français.
+
+## D’autres portes que la banque
+
+| Anglais | Français |
+| leasing | la location avec option |
+| factoring | l’affacturage |
+| trade credit | le délai accordé par le fournisseur |
+| a grant | une subvention |
+| crowdfunding | le financement participatif |
+| a bond | une obligation |
+
+“**Trade credit**” : le fournisseur attend son argent trente ou soixante jours. C’est un prêt gratuit. Gratuit pour vous, pas pour lui. En anglais, les retards de paiement se disent “**late payments**”. Ils tuent chaque année beaucoup de petites entreprises saines.
+
+?! Traduisez. 1. Nous avons emprunté 50 000 livres à la banque sur cinq ans. 2. Le taux d’intérêt est de 6 % par an. 3. S’ils ne remboursent pas, la banque prendra l’entrepôt. 4. Les retards de paiement mettent les petits fournisseurs en danger.
+> 1. We have borrowed £50,000 from the bank over five years.
+> 2. The interest rate is 6 per cent a year.
+> 3. If they do not repay the loan, the bank will take the warehouse.
+> 4. Late payments put small suppliers in danger.
+
+?! Écrivez à Ms Reed un courriel de 90 à 110 mots. Demandez un rendez-vous pour un prêt de 400 000 livres. Présentez le four, l’économie d’énergie et la garantie proposée.
+> **Modèle.** Dear Ms Reed,
+> I am writing on behalf of Pemberton Kettles Ltd, a customer of your branch since 1926. We are planning to replace our main oven, which is thirty years old. The new model costs £400,000 and uses 40 per cent less energy, which would save us around £70,000 a year.
+> We would like to borrow the full amount over seven years. Our warehouse, which we own, could serve as collateral.
+> Would you be available for a meeting next week? I would be happy to send you our latest accounts and a cash flow forecast beforehand.
+> Yours sincerely,
+> Louison Perret
+> Ce modèle fait 101 mots.
+
+= Collateral : bien donné en garantie d’un prêt.
+= Overdraft : découvert bancaire. Et aussi le chat de Pemberton.
+= Creditworthiness : capacité d’un emprunteur à rembourser.
+= Trade credit : délai de paiement accordé par un fournisseur.
+
+!retenir Borrow from, lend to. A loan, an interest rate, collateral, to repay, to default. On finance un achat long avec un prêt long. The lender prête, the borrower emprunte.
+
+# Ouvrir la porte à un associé | 2
+
+Le même soir, un certain Mr Bell propose un million à Winifred. En échange, il veut le quart de l’entreprise et une place près de la cloche. Winifred lui sert un thé, puis un deuxième. Au troisième, elle dit : « It is a lovely offer. What will you want on Tuesdays? »
+
+## L’argent qui ne se rembourse pas
+
+La dette se rembourse. Le capital, non. En échange, on cède une part du gâteau, et un droit de parole. En anglais : “**equity**”.
+
+| | Debt | Equity |
+| On rend l’argent ? | oui | non |
+| On partage le pouvoir ? | non | oui |
+| En cas de perte | on paie quand même | l’associé perd aussi |
+| Ce que l’on donne | interest | dividends, a say |
+
+“To **have a say in**” : avoir son mot à dire. “To **give up** 25% of the company” : céder 25 %.
+
+## Qui apporte du capital ?
+
+| Anglais | Français |
+| family and friends | la famille et les amis |
+| a business angel | un particulier qui investit et conseille |
+| venture capital (VC) | le capital-risque |
+| private equity | l’investissement dans des sociétés non cotées |
+| a stake of 20% | une participation de 20 % |
+| to raise funds | lever des fonds |
+| return on investment | le retour sur investissement |
+
+%flux La vie financière d’une jeune pousse : savings > friends > business angel > venture capital > stock market or sale
+
+Le fonds de capital-risque prend de gros risques. Sur dix entreprises, plusieurs échouent, quelques-unes survivent, une seule peut tout rembourser. Il cherche donc des entreprises qui peuvent grandir **très** vite. Une bonne boulangerie ne l’intéresse pas, même délicieuse.
+
+? Pourquoi un fonds de “venture capital” refuse-t-il une bonne boulangerie ?
++ Parce qu’elle ne peut pas grandir assez vite et assez fort
+~ Parce que le pain est interdit aux investisseurs
+~ Parce qu’elle gagne de l’argent
+> Le modèle repose sur quelques très grands succès qui paient les échecs.
+
+!anglais [Four minutes in front of the angels] Marisol Vega has pitched her idea forty-one times. She wants to make lunch boxes from corn. On a Tuesday evening in Columbus, she stands before six investors with a box, a spoon and four minutes. The first question is not about corn. It is about her. Why does she care? What did she do when her first supplier disappeared? Angels, one of them explains, bet on the rider rather than the horse. Ideas change; character does not. Marisol leaves with a cheque for $150,000 and a new problem. Two of the six investors now ring her every Monday morning. “They are kind and clever, and they never stop,” she sighs. “Nobody told me that money had a telephone.” She does not regret it, though. One of those calls brought her first big customer.
+
+| Anglais | Français |
+| to pitch an idea | présenter une idée pour convaincre |
+| to bet on | parier sur |
+| the rider | le cavalier |
+| rather than | plutôt que |
+| to sigh | soupirer |
+| to regret | regretter |
+
+? Que veut dire “They bet on the rider rather than the horse” ?
++ Ils misent sur la personne plus que sur l’idée
+~ Ils investissent dans l’élevage
+~ Ils préfèrent les idées aux personnes
+> Une métaphore à garder pour toute copie sur l’entrepreneuriat.
+
+## Comparer avec élégance
+
+Un commentaire compare souvent deux solutions. Voici un kit de phrases.
+
+| Exemple en anglais | Usage |
+| Unlike a loan, equity does not have to be repaid. | opposer |
+| On the one hand… On the other hand… | peser |
+| This comes at a price. | annoncer un défaut |
+| It all depends on how fast the firm wants to grow. | nuancer |
+
+?! Winifred hésite : prêt de la banque ou million de Mr Bell ? Conseillez-la en 100 à 120 mots.
+> **Modèle.** Dear Winifred,
+> Both offers have their merits. Mr Bell’s million would never have to be repaid, and his contacts could open new markets. However, this comes at a price: he would own a quarter of the company and would have a say in every important decision. With a loan, you would keep full control of the business your father founded. The repayments would be regular and predictable, and our profits are high enough to cover them.
+> Since we only need £400,000 for the oven, I would recommend the loan. We could still invite Mr Bell to tea once a year. If we decide to expand abroad one day, his offer may become more attractive.
+> Kind regards,
+> Louison
+> Ce modèle fait 118 mots.
+
+?! Traduisez. 1. Ils ont levé deux millions d’euros en six mois. 2. Elle a cédé 20 % de son entreprise. 3. Contrairement à un prêt, le capital ne se rembourse pas.
+> 1. They raised two million euros in six months.
+> 2. She gave up 20 per cent of her company, ou gave away a 20 per cent stake.
+> 3. Unlike a loan, equity does not have to be repaid.
+
+= Equity : capital apporté par les propriétaires, qui ne se rembourse pas.
+= Business angel : particulier qui investit dans une jeune entreprise et la conseille.
+= Venture capital : capital-risque, pour des entreprises à très forte croissance.
+= To pitch : présenter un projet en peu de temps pour convaincre.
+
+!retenir Debt : on rembourse. Equity : on partage. Business angel : une personne. Venture capital : un fonds pressé. To raise funds, to give up a stake, to have a say.
+
+# La Bourse, ses taureaux et ses ours | 2
+
+Winifred montre à Louison un vieux journal. Un seul mot est entouré : “Crash”. « 1929 », dit-elle. « My father had no shares. He had kettles. Kettles do not crash, unless you drop them. »
+
+## Des bancs de café à l’écran
+
+La Bourse de Londres est née dans des cafés, à la fin du XVIIe siècle. Des marchands y affichaient les prix. Celle de New York est née en 1792, quand vingt-quatre courtiers ont signé un accord sous un platane, dit-on, dans Wall Street. En anglais : “the **stock exchange**” ou “the **stock market**”.
+
+| Repère | Ce que c’est |
+| FTSE 100 | les cent plus grandes sociétés cotées à Londres |
+| Dow Jones | trente grandes sociétés américaines |
+| S&P 500 | cinq cents grandes sociétés américaines |
+| Nasdaq | Bourse de New York riche en technologie |
+
+FTSE se prononce « foutsi ». Prononcez-le ainsi, et la City vous ouvrira ses portes, ou au moins son café.
+
+## Entrer en Bourse
+
+“To **go public**, to **float** a company, to be **listed**.” Le nom : “an **IPO**”, initial public offering. Le mouvement inverse, “to **go private**”, consiste à quitter la Bourse.
+
+| Pour | Contre |
+| lever beaucoup d’argent | coût, règles, papiers |
+| se faire connaître | pression des résultats trimestriels |
+| vendre ses parts facilement | risque de rachat hostile |
+
+“**Short-termism**” : la dictature du court terme. On reproche aux marchés de juger une entreprise tous les trois mois. C’est un argument classique des sujets sur la gouvernance.
+
+## Le zoo de la finance
+
+| Anglais | Français |
+| a bull market | un marché qui monte |
+| a bear market | un marché qui baisse |
+| a bubble | une bulle |
+| a crash | un krach |
+| shares, stocks | des actions |
+| a bond | une obligation |
+| a broker | un courtier |
+| to trade | échanger, négocier |
+| volatile | qui bouge beaucoup |
+
+Le taureau frappe de bas en haut, avec ses cornes. L’ours frappe de haut en bas, avec sa patte. Voilà pourquoi le premier monte et le second descend.
+
+? “After ten bullish years, the market turned bearish.” Que s’est-il passé ?
++ Le marché montait, puis il s’est mis à baisser
+~ Le marché baissait, puis il est monté
+~ Les zoos ont acheté des actions
+> “Bullish” : optimiste, à la hausse. “Bearish” : pessimiste, à la baisse.
+
+%courbes Une action imaginaire pendant une bulle :: pence
+| Mois | Cours |
+| 1 | 100 |
+| 4 | 130 |
+| 7 | 210 |
+| 10 | 390 |
+| 12 | 120 |
+| 15 | 95 |
+! 10 :: le sommet
+
+!anglais [Tulips, trains and websites] Bubbles are older than stock markets themselves. In the 1630s, some Dutch merchants paid the price of a house for a single tulip bulb. In the 1840s, British families put their savings into railways that were never built. In the late 1990s, investors rushed to buy shares in websites that had no customers, no profits and, in some cases, no idea. Each time, the story was the same. Something truly new appeared. Early buyers became rich, and their neighbours could not bear it. Prices rose because prices were rising. Then, one morning, somebody asked a simple question, and nobody had an answer. Bubbles are not only made of stupidity, however. The railways and the internet survived the crash and changed the world. The money was lost, but the tracks remained.
+
+| Anglais | Français |
+| a tulip bulb | un bulbe de tulipe |
+| to rush | se précipiter |
+| to bear | supporter |
+| the tracks | les rails, les traces |
+| to remain | rester |
+
+? Quelle nuance l’auteur apporte-t-il à la fin ?
++ Une bulle peut laisser derrière elle quelque chose d’utile
+~ Les bulles n’existent plus
+~ Les tulipes valent encore une maison
+> “The money was lost, but the tracks remained.” Beaucoup posent aujourd’hui la même question sur l’intelligence artificielle.
+
+?! « Are stock markets good for companies? » Répondez en 80 à 100 mots, avec un avantage, un risque et une conclusion.
+> **Modèle.** Stock markets allow companies to raise large sums of money without borrowing. A firm that wants to build a factory or develop a new drug may need more than any bank would lend. In addition, listed companies must publish clear accounts, which builds trust. The danger lies in short-termism. If investors judge a firm every three months, its managers may cut training or research just to please them. Stock markets are therefore a powerful tool, but not every company needs one. A family firm that values its independence may sleep better without a share price.
+> Ce modèle fait 95 mots.
+
+?! Traduisez. 1. La société est entrée en Bourse en 2021. 2. Le cours de l’action a doublé en un an, puis s’est effondré. 3. Les investisseurs s’inquiètent d’une bulle.
+> 1. The company went public in 2021.
+> 2. The share price doubled in one year and then collapsed.
+> 3. Investors are worried about a bubble.
+
+= IPO : introduction en Bourse, de l’anglais initial public offering.
+= Bull market : marché orienté à la hausse.
+= Bear market : marché orienté à la baisse.
+= Short-termism : habitude de ne regarder que le court terme.
+
+!retenir Go public, float, be listed : entrer en Bourse. Bull monte, bear descend. Bubble : la bulle. Short-termism : l’argument à placer dans une copie sur la gouvernance.
+
+# Se jeter à l’eau : l’entrepreneur | 2
+
+Dolly a un secret. Le samedi, elle vend ses scones au marché, sous le nom de “Scone with the Wind”. En trois mois, elle a gagné plus que son salaire. « Am I an entrepreneur? » demande-t-elle, de la farine sur le nez. Louison goûte. « Definitely. »
+
+## Le mot est français, l’accent ne l’est plus
+
+“**Entrepreneur**” se prononce « on-tre-pre-NEUR ». Le reste du vocabulaire est anglais jusqu’au bout.
+
+| Anglais | Français |
+| to start up, a start-up | se lancer, une jeune entreprise |
+| to be self-employed | travailler à son compte |
+| to be one’s own boss | être son propre patron |
+| a business plan | un plan d’affaires |
+| a side hustle | une activité à côté de son emploi |
+| to break even | atteindre l’équilibre |
+| a gap in the market | un besoin que personne ne sert |
+| to scale up | changer d’échelle |
+| an incubator | une pépinière d’entreprises |
+| a serial entrepreneur | quelqu’un qui crée entreprise sur entreprise |
+
+“To **break even**” : ni perte ni profit. “The **break-even point**” : le seuil de rentabilité, vieil ami du comptable.
+
+## Ce qu’il faut pour réussir
+
+%matrice Quatre ingrédients : An idea = a gap in the market > Money = savings, loan, angel > People = a team, a mentor > Resilience = to fail and try again
+
+“**Resilience**” : la capacité de se relever. Un mot très aimé des articles américains.
+
+? “She spotted a gap in the market.” Que veut dire la phrase ?
++ Elle a repéré un besoin auquel personne ne répond
+~ Elle est tombée dans un trou au marché
+~ Elle a vendu du tissu
+> “To spot” : repérer. “A gap” : un vide.
+
+!anglais [Scone with the Wind] Dolly Quint is sixty-one, and she has never read a business plan. She simply noticed that nobody at Saltmere market sold anything warm. Her first Saturday was a disaster: she forgot the sugar. On the second, she sold forty scones in an hour. By June, there was a queue. Friends now advise her to rent a shop, to hire staff and to open a website. She is not so sure. “I like Saturdays,” she says. “If I have seven of them, they become Mondays.” Economists often measure success by growth. Yet most small businesses do not want to conquer the world. They want to pay the bills, serve good food and close at five. Perhaps we should stop asking entrepreneurs how fast they are growing, and start asking them how well they sleep.
+
+| Anglais | Français |
+| to notice | remarquer |
+| a queue | une file d’attente |
+| to rent | louer (prendre en location) |
+| to conquer | conquérir |
+| to pay the bills | payer les factures |
+
+? Quelle idée reçue l’auteur critique-t-il ?
++ Une entreprise ne réussit que si elle grandit
+~ Les entrepreneurs dorment trop
+~ Il faut toujours un plan d’affaires
+> “Economists often measure success by growth. Yet…” Le “yet” annonce la critique.
+
+## Pourquoi certains osent
+
+| Ce qui pousse (push) | Ce qui attire (pull) |
+| un licenciement | la liberté |
+| un patron insupportable | une passion |
+| aucun emploi dans la région | l’envie de gagner plus |
+
+Les Anglais parlent de “**push** and **pull factors**”. Cette paire sert aussi pour l’immigration, le télétravail et les retours d’usines. Un seul outil, quatre thèmes.
+
+!attention [Risk] “To **take** a risk”, prendre un risque. “To **risk losing**” : risquer de perdre. “**Risky**” : risqué. Un entrepreneur sage prend des “**calculated** risks”, des risques calculés.
+
+?! « Should schools teach children how to start a business? » Écrivez 100 à 120 mots.
+> **Modèle.** Teaching children about business would have clear benefits. Running a small project, such as a cake stall or a school magazine, teaches them to count, to speak in public and to work as a team. It also shows them that failing is not shameful, provided that you learn from it. However, schools already have a great deal to do. Reading, science and history should not disappear to make room for sales techniques. Besides, not everyone dreams of being their own boss, and society needs nurses as much as founders. The best solution may be a short project every year rather than a new subject. Children would discover the taste of enterprise without swallowing the whole cookbook.
+> Ce modèle fait 116 mots.
+
+?! Traduisez. 1. Il travaille à son compte depuis 2020. 2. Nous atteindrons l’équilibre l’an prochain. 3. Elle a repéré un besoin que personne ne servait. 4. Il faut du courage pour se lancer.
+> 1. He has been self-employed since 2020.
+> 2. We will break even next year.
+> 3. She spotted a gap in the market.
+> 4. It takes courage to start a business.
+
+= To break even : atteindre l’équilibre, sans perte ni profit.
+= Side hustle : activité menée à côté de son emploi.
+= Resilience : capacité à se relever après un choc.
+
+!retenir Self-employed : à son compte. Break even : à l’équilibre. A gap in the market : un besoin à servir. Push and pull factors : ce qui pousse et ce qui attire. It takes courage to : il faut du courage pour.
+
+# Tomber, se relever, recommencer | 2
+
+Avant les bouilloires, Arthur Pemberton a vendu des parapluies en papier. L’affaire a tenu jusqu’à la première averse. Winifred garde encore un exemplaire, sous verre. « He was very proud of that failure », dit-elle. « It was the last time he ignored the weather. »
+
+## Deux pays, deux regards
+
+Aux États-Unis, on raconte volontiers ses échecs. Dans les conférences, un fondateur ruiné deux fois reçoit des applaudissements. En Europe, l’échec garde plus longtemps une odeur de honte. En anglais : “the **stigma** of failure”. Le sujet peut tomber : il mêle culture, droit et économie.
+
+| Anglais | Français |
+| a failure | un échec |
+| to fail | échouer |
+| to go bust | faire faillite (familier) |
+| insolvent | qui ne peut plus payer |
+| bankruptcy | la faillite |
+| liquidation | la liquidation |
+| creditors | les créanciers |
+| to restructure | restructurer |
+| a second chance | une seconde chance |
+
+!attention [Bankrupt ou insolvent] Au Royaume-Uni, “**bankruptcy**” vise une **personne**. Une société est “**insolvent**”, puis part en “administration” ou en “liquidation”. Aux États-Unis, “bankruptcy” sert pour les deux.
+
+## Les procédures à reconnaître
+
+| | Royaume-Uni | États-Unis |
+| Essayer de sauver | administration | Chapter 11 |
+| Fermer et vendre | liquidation | Chapter 7 |
+
+Avec le “**Chapter 11**”, l’entreprise continue de travailler pendant qu’elle négocie avec ses créanciers. De très grandes compagnies aériennes y sont passées, puis ont redécollé. “To **file for** Chapter 11” : demander cette protection.
+
+? Une compagnie aérienne américaine “files for Chapter 11”. Vos billets sont-ils perdus ?
++ Pas forcément : elle continue souvent de voler pendant la négociation
+~ Oui, elle ferme le jour même
+~ Non, car l’État l’a achetée
+> “Chapter 11” protège une entreprise qui veut se redresser. “Chapter 7” la ferme.
+
+!anglais [In praise of paper umbrellas] Visitors to a small museum in Sweden can admire some of the greatest failures in business: a sweet drink for dogs, a perfume made by a motorcycle brand, a pen designed only for women. People laugh, then become thoughtful. Behind each object stood a serious team, a budget and a meeting where everyone nodded. Failure is rarely the result of one stupid idea. More often, somebody had doubts and kept quiet. That is why some firms now hold “pre-mortems”. Before launching a product, they imagine that it has already failed and ask everyone to explain why. The exercise is cheap, quick and a little rude. It works because it gives people permission to be honest. Nobody can avoid failure completely. We can, however, try to fail earlier, more cheaply, and for new reasons each time.
+
+| Anglais | Français |
+| in praise of | éloge de |
+| to nod | hocher la tête |
+| to launch | lancer |
+| rude | impoli |
+| thoughtful | pensif |
+
+? Pourquoi le “pre-mortem” fonctionne-t-il ?
++ Il donne à chacun le droit de dire ses doutes
+~ Il empêche tout échec
+~ Il coûte cher, donc on y fait attention
+> “It gives people permission to be honest.”
+
+## Tirer une leçon, en bon anglais
+
+| Exemple en anglais | Usage |
+| to learn from one’s mistakes | apprendre de ses erreurs |
+| Failure is a stepping stone to success. | l’échec est une marche |
+| to bounce back | rebondir |
+| to cut one’s losses | arrêter les frais |
+| Better late than never. | mieux vaut tard que jamais |
+
+?! « We learn more from failure than from success. » Commentez en 120 à 150 mots, avec un exemple.
+> **Modèle.** There is some truth in this idea. Success can make us lazy, because we do not ask ourselves why things went well. Failure, on the other hand, forces us to stop and think. Arthur Pemberton, for instance, lost his savings selling paper umbrellas. This taught him to test a product in real conditions before selling it, and his kettles have never leaked since. However, the statement should be handled with care. Failure only teaches those who can afford the lesson. A founder with rich parents may try again next year, whereas a single mother who has lost her house may never dare. Besides, some people repeat the same mistake for a lifetime. What matters is not failure itself, but the honest conversation that follows it. Governments can help by giving entrepreneurs a real second chance, and by making sure that one mistake does not become a life sentence.
+> Ce modèle fait 148 mots.
+
+?! Traduisez. 1. Trois restaurants sur dix ferment avant leur troisième anniversaire. 2. L’entreprise ne peut plus payer ses fournisseurs. 3. Il a rebondi après sa faillite. 4. Mieux vaut arrêter les frais.
+> 1. Three restaurants out of ten close before their third birthday.
+> 2. The company can no longer pay its suppliers.
+> 3. He bounced back after his bankruptcy.
+> 4. We had better cut our losses.
+
+= Insolvent : incapable de payer ses dettes.
+= Chapter 11 : aux États-Unis, procédure pour se redresser sous la protection d’un juge.
+= To bounce back : rebondir après un coup dur.
+
+!retenir Royaume-Uni : administration ou liquidation. États-Unis : Chapter 11 pour se relever, Chapter 7 pour fermer. Stigma of failure, second chance, bounce back : trois expressions pour nuancer.
+
+# Lire des comptes britanniques | 2
+
+Le docteur Hart pose les comptes 2026 sur la table. Louison cherche le « résultat net ». Elle trouve “profit for the year”. Elle cherche les « stocks ». Elle trouve “stock” dans une note, “inventories” dans une autre, et une photo de Overdraft assis dans un carton. « Assets », dit le docteur. « Mostly. »
+
+Vous connaissez déjà ces documents en français. Il ne manque que les mots. C’est le chapitre où un futur comptable marque des points faciles.
+
+## Les trois états
+
+| Royaume-Uni | Français |
+| profit and loss account, income statement | compte de résultat |
+| balance sheet, statement of financial position | bilan |
+| cash flow statement | tableau des flux de trésorerie |
+| notes to the accounts | annexe |
+
+%flux Les étages du résultat : turnover > gross profit > operating profit > profit before tax > profit for the year
+
+## Le compte de résultat de Pemberton
+
+| Year 2026 | £ million |
+| Turnover | 12.40 |
+| Cost of sales | (7.10) |
+| Gross profit | 5.30 |
+| Distribution costs | (1.60) |
+| Administrative expenses | (2.30) |
+| Operating profit | 1.40 |
+| Interest | (0.15) |
+| Profit before tax | 1.25 |
+| Tax at 25% | (0.31) |
+| Profit for the year | 0.94 |
+
+Les parenthèses remplacent le signe moins. “(7.10)” veut dire que l’on retire 7,10. Les Anglo-Saxons classent les charges **par fonction** : fabriquer, livrer, administrer. Le modèle français classique les classe par nature : achats, salaires, impôts.
+
+!attention [Turnover] “**Turnover**” : le chiffre d’affaires au Royaume-Uni. Mais “**staff turnover**” : la rotation du personnel. Aux États-Unis, on dit plutôt “revenue” ou “sales”. Et “a **benefit**” n’est jamais un bénéfice : c’est un avantage ou une aide sociale. Le bénéfice se dit “**profit**”.
+
+? Le “gross profit” représente quelle part du “turnover” ?
++ Environ 43 %
+~ Environ 11 %
+~ Environ 75 %
+> 5,30 / 12,40 = 42,7 %. On dit “a gross margin of 42.7 per cent”.
+
+## Le bilan
+
+| Anglais | Français |
+| fixed assets, non-current assets | actif immobilisé |
+| current assets | actif circulant |
+| stock, inventories | stocks |
+| trade debtors, trade receivables | créances clients |
+| cash at bank | banque |
+| creditors, trade payables | dettes fournisseurs |
+| share capital | capital |
+| reserves, retained earnings | réserves, résultats gardés |
+| provisions | provisions |
+
+| At 31 December 2026 | £ million |
+| Fixed assets | 5.20 |
+| Stock | 1.90 |
+| Debtors | 1.60 |
+| Cash | 0.40 |
+| Total assets | 9.10 |
+| Creditors due within one year | (2.40) |
+| Creditors due after one year | (1.80) |
+| Net assets | 4.90 |
+
+Beaucoup de bilans britanniques se lisent de haut en bas, comme celui-ci. On part de l’actif, on retire les dettes, et il reste “**net assets**”, l’actif net, égal aux “shareholders’ funds”.
+
+!anglais [How to read accounts in ten minutes] Do not start with the first page. The first page contains a photograph and an optimist. Go straight to the notes at the end, where companies hide what they would rather not discuss. Then look at three lines. Is turnover growing? Is operating profit growing at the same speed? Is there more cash in the bank than last year? If sales rise while cash falls, ask why. Perhaps customers are slow to pay, or the warehouse is full of kettles that nobody wants. Next, compare the figures with those of a rival. A margin of five per cent is poor for software and excellent for a supermarket. Finally, read the auditor’s report. It is short, it is grey, and it is the only page written by someone who does not work for the company.
+
+? Où regarder si les ventes montent mais que l’argent baisse ?
++ Du côté des clients qui tardent à payer ou des stocks trop pleins
+~ Dans la photographie de la première page
+~ Dans le nom de l’auditeur
+> “Customers are slow to pay, or the warehouse is full.” En français : le besoin en fonds de roulement.
+
+?! Présentez à l’oral, en 80 à 100 mots écrits, l’année 2026 de Pemberton à partir des deux tableaux.
+> **Modèle.** In 2026, Pemberton Kettles achieved a turnover of £12.4 million. After deducting the cost of sales, the company made a gross profit of £5.3 million, which represents a margin of about 43 per cent. Operating profit reached £1.4 million and profit for the year was just under £1 million. The balance sheet is healthy: net assets amount to £4.9 million. However, cash is limited to £0.4 million, while customers owe the company £1.6 million. Collecting these debts faster should therefore be a priority next year.
+> Ce modèle fait 85 mots.
+
+?! Traduisez. 1. Le chiffre d’affaires a augmenté de 8 %. 2. L’actif net s’élève à 4,9 millions de livres. 3. Les stocks sont trop élevés. 4. La rotation du personnel est faible.
+> 1. Turnover rose by 8 per cent.
+> 2. Net assets amount to £4.9 million.
+> 3. Stock levels are too high.
+> 4. Staff turnover is low.
+
+= Turnover : chiffre d’affaires au Royaume-Uni. Staff turnover : rotation du personnel.
+= Net assets : actif net, ce qui reste après avoir retiré les dettes.
+= Retained earnings : bénéfices gardés dans l’entreprise.
+
+!retenir Turnover, gross profit, operating profit, profit for the year. Assets, liabilities, net assets. Debtors doivent, creditors attendent. Les parenthèses disent moins. A benefit n’est pas un bénéfice.
+
+# Comptes américains et ratios qui parlent | 2
+
+Hank Brewster envoie ses comptes. « Our inventory is up and our receivables are down! » Rupert lit la phrase deux fois. « Is he happy? » Priya traduit de l’américain vers l’anglais : « More stock, fewer debtors. I am not sure he should be. »
+
+## Même métier, autres mots
+
+| Royaume-Uni | États-Unis |
+| turnover | revenue, sales |
+| profit | net income, earnings |
+| stock | inventory |
+| debtors | accounts receivable |
+| creditors | accounts payable |
+| share premium | additional paid-in capital |
+| profit and loss account | income statement |
+| financial year | fiscal year |
+| bill (à payer) | check, invoice |
+
+“The **bottom line**” : la dernière ligne du compte de résultat, donc le bénéfice net. Par image, “the bottom line is…” veut dire « l’essentiel, c’est que… ». “**Top line**” : le chiffre d’affaires.
+
+## Deux familles de règles
+
+| | US GAAP | IFRS |
+| Où ? | États-Unis | plus de 140 pays |
+| Qui écrit ? | FASB | IASB, à Londres |
+| Méthode LIFO | permise | interdite |
+| Esprit | règles détaillées | grands principes |
+
+“**LIFO**” : last in, first out. Dernier entré, premier sorti. “**FIFO**” : first in, first out. Les entreprises cotées de l’Union européenne publient leurs comptes consolidés en IFRS. Au Royaume-Uni, une société non cotée comme Pemberton suit le plus souvent des normes nationales, le “UK GAAP”.
+
+? Un groupe américain évalue ses stocks en LIFO. Pourrait-il le faire en IFRS ?
++ Non, les IFRS interdisent cette méthode
+~ Oui, c’est même obligatoire
+~ Oui, mais seulement en hiver
+> C’est la différence la plus connue entre les deux familles.
+
+## Les ratios en anglais
+
+| Anglais | Calcul |
+| net margin | profit / turnover |
+| current ratio | current assets / current liabilities |
+| gearing (UK), leverage (US) | debt / equity |
+| return on equity (ROE) | profit / equity |
+| earnings per share (EPS) | profit / number of shares |
+| price-earnings ratio (P/E) | share price / EPS |
+
+Appliquons-les à Pemberton. Actif circulant : 1,90 + 1,60 + 0,40 = 3,90. Dettes à moins d’un an : 2,40. “Current ratio” : 3,90 / 2,40 = **1,63**. On dit : “For every pound owed this year, the company has £1.63.”
+
+“Return on equity” : 0,94 / 4,90 = **19,2 %**. “Net margin” : 0,94 / 12,40 = **7,6 %**.
+
+%barres Trois ratios de Pemberton en 2026 : Gross margin 42,7 % > Return on equity 19,2 % > Net margin 7,6 %
+
+!attention [Gearing] “A **highly geared** company” est très endettée. L’image vient des vitesses : une petite poussée fait un grand effet, dans les deux sens.
+
+!anglais [Hank explains everything] Friends, let me give you the good news first. Our revenue went up nine percent this year. Our inventory went up too, because we bought twelve thousand kettles before the new tariffs. Now for the bad news. Those kettles are still in the warehouse, and the bank charges us interest on every one of them. Our net income is therefore down, from $610,000 to $480,000. The bottom line is simple: we guessed right about the tariffs and wrong about the customers. In the next fiscal year, we will order less, more often, and we will offer a discount on the older models. I also plan to stop buying things because I am afraid. Fear is a terrible purchasing manager.
+
+| Anglais | Français |
+| tariffs | droits de douane |
+| to charge interest | faire payer des intérêts |
+| to guess right | deviner juste |
+| a discount | une remise |
+| purchasing manager | responsable des achats |
+
+? Pourquoi le bénéfice de Hank a-t-il baissé alors que ses ventes montent ?
++ Il paie des intérêts sur un stock trop gros
+~ Il a payé des droits de douane deux fois
+~ Il a vendu ses bouilloires à perte
+> Il a acheté douze mille bouilloires d’avance, et la banque compte les jours.
+
+?! De combien, en pour cent, le “net income” de Hank a-t-il baissé ? Répondez par une phrase en anglais.
+> **Calcul.** (610 000 - 480 000) / 610 000 = 21,3 %.
+> **Phrase.** Net income fell by just over 21 per cent, from $610,000 to $480,000.
+
+?! Traduisez la phrase de Rupert et corrigez-la pour Hank : « Notre chiffre d’affaires a baissé, mais nos créances clients et nos stocks aussi. » Donnez la version britannique, puis l’américaine.
+> **Royaume-Uni.** Our turnover has fallen, but so have our debtors and our stock.
+> **États-Unis.** Our revenue has fallen, but so have our receivables and our inventory.
+> **À noter.** “So have” : nos créances aussi.
+
+= Bottom line : bénéfice net, et par image l’essentiel d’une question.
+= Inventory : stock, aux États-Unis.
+= Gearing : niveau d’endettement, au Royaume-Uni. Leverage aux États-Unis.
+= Earnings per share : bénéfice par action.
+
+!retenir Stock, debtors, turnover au Royaume-Uni. Inventory, receivables, revenue aux États-Unis. US GAAP aime les règles, IFRS les principes. The bottom line is : l’essentiel, c’est que.
+
+# Auditeurs et comptables : le métier en anglais | 2
+
+« What do you do, exactly? » demande un voisin à Louison, au pub. Elle réfléchit. « I am an accountant. » Silence poli. « I find missing teapots. » Aussitôt, tout le bar se rapproche. Savoir parler de son métier est un métier.
+
+## Qui fait quoi ?
+
+| Anglais | Français |
+| a bookkeeper | un teneur de comptes |
+| an accountant | un comptable |
+| a chartered accountant (UK) | un expert-comptable |
+| a certified public accountant, CPA (US) | l’équivalent américain |
+| an auditor | un auditeur, un commissaire aux comptes |
+| a management accountant | un contrôleur de gestion |
+| a tax adviser | un fiscaliste |
+| a trainee | un stagiaire, un débutant en formation |
+| an accounting firm | un cabinet comptable |
+
+Au Royaume-Uni, plusieurs ordres délivrent des titres reconnus : **ICAEW** en Angleterre et au pays de Galles, **ICAS** en Écosse, **ACCA** dans le monde entier. Aux États-Unis, chaque État accorde la licence de **CPA**, après un examen national.
+
+“The **Big Four**” : les quatre plus grands réseaux, Deloitte, PwC, EY et KPMG. Avant la chute d’Arthur Andersen, ils étaient cinq.
+
+? Un “chartered accountant” britannique est proche…
++ d’un expert-comptable
+~ d’un caissier
+~ d’un avocat fiscaliste
+> “Chartered” vient de la charte royale qui a créé l’ordre.
+
+## Les mots de la mission d’audit
+
+| Anglais | Français |
+| to audit the accounts | contrôler les comptes |
+| evidence | des preuves (sans « s ») |
+| a true and fair view | une image fidèle |
+| an unqualified opinion | une opinion sans réserve |
+| a qualified opinion | une opinion avec réserve |
+| internal control | le contrôle interne |
+| a sample | un échantillon |
+| material | significatif |
+| misstatement | anomalie dans les comptes |
+
+!attention [Qualified] Une “**qualified** accountant” a son diplôme : bravo. Une “**qualified** opinion” contient une réserve : aïe. Le même adjectif fait plaisir à la personne et peur à l’entreprise. “**Material**” ne parle pas de matière : une erreur “material” est assez grosse pour tromper un lecteur.
+
+%flux Une mission d’audit : understand the business > assess the risks > test controls > gather evidence > give an opinion
+
+Avec 140 salariés et 9,1 millions de livres d’actif, Pemberton dépasse deux des trois seuils britanniques des petites sociétés, fixés depuis avril 2025 à 50 salariés, 7,5 millions de bilan et 15 millions de chiffre d’affaires. Un audit y est donc obligatoire.
+
+!anglais [Will robots do our accounts?] For thirty years, experts have announced the death of the accountant. First came the spreadsheet, then online banking, then artificial intelligence. Each time, the profession survived and changed its clothes. Software now reads invoices, matches payments and finds odd figures in seconds. Nobody misses typing numbers at midnight in January. What remains is the part that clients value most: explaining, warning, deciding. A program can see that a customer pays later every month. It cannot call him, hear the worry in his voice and suggest a plan. Young accountants therefore need two languages. They must understand data, and they must understand people. Those who only speak to computers may well be replaced by one. Those who can speak to both will be busy for a long time.
+
+| Anglais | Français |
+| a spreadsheet | un tableur |
+| to match | rapprocher |
+| odd | bizarre, impair |
+| to value | apprécier |
+| may well | pourrait bien |
+
+? Quelles sont les “two languages” du jeune comptable ?
++ Les données et les relations humaines
+~ L’anglais et le français
+~ Le tableur et la calculatrice
+> “They must understand data, and they must understand people.”
+
+?! Présentez-vous en 80 à 100 mots pour un stage dans un cabinet de Leeds : études, qualités, motivation.
+> **Modèle.** My name is Camille Roussel and I am in my final year of a degree in accounting and management in France. I have already spent two months in a small firm, where I prepared VAT returns and helped with three audits. I am careful, curious, and not afraid of asking simple questions. I would like to join your firm in order to discover British accounting standards and to improve my professional English. I am available from June to August. In my spare time, I keep the accounts of a rowing club, which owns more debts than boats.
+> Ce modèle fait 97 mots.
+
+?! Traduisez. 1. Les comptes donnent une image fidèle. 2. Les auditeurs ont émis une réserve. 3. Nous avons contrôlé un échantillon de cent factures. 4. Le cabinet recrute dix stagiaires.
+> 1. The accounts give a true and fair view.
+> 2. The auditors issued a qualified opinion.
+> 3. We tested a sample of one hundred invoices.
+> 4. The firm is recruiting ten trainees.
+
+= Chartered accountant : expert-comptable britannique.
+= CPA : expert-comptable américain, licencié par un État.
+= Qualified opinion : opinion d’audit avec réserve.
+= True and fair view : image fidèle des comptes.
+
+!retenir Chartered accountant au Royaume-Uni, CPA aux États-Unis. True and fair view : image fidèle. Qualified opinion : réserve. Material : significatif. Evidence n’a pas de pluriel.
+
+# Dossier de presse : la bouilloire ou le dividende ? | 2
+
+« Tomorrow, the board votes », annonce Winifred. « Tonight, you read. » Elle pose trois feuilles devant Louison. Pour la première fois, il faut lire vite, comparer, et résumer en français. C’est la synthèse de l’examen, en version de poche.
+
+Ce chapitre termine le thème 1. Il vous entraîne à la première partie de l’épreuve, avec trois textes au lieu de quatre et 150 mots au lieu de 250.
+
+## Les trois documents
+
+!anglais [Document 1. Shareholders are not villains] From “The City Compass”, an imaginary newspaper, 3 February 2027. It has become fashionable to blame shareholders for everything. Yet who are they? In many cases, they are teachers and bus drivers whose pensions depend on dividends. When a company keeps all its profits, these people wait longer for a decent retirement. Dividends also have a useful side effect: they force managers to be careful. A boss with too much spare cash soon starts dreaming of a private jet. Of course, no firm should pay its owners while its roof is falling in. But a business that never rewards those who take the risk will one day find that nobody is willing to take it.
+
+!anglais [Document 2. The roof comes first] From “The Saltmere Herald”, an imaginary newspaper, 10 February 2027. When the Lund paper mill closed last month, 90 families lost an income. Three years earlier, its owners had received the largest dividend in the history of the company. The machines, meanwhile, dated from 1988. “We asked for new ones every spring,” says Gareth Llewellyn, who represents workers in the area. “Every spring, we were told that money was tight.” A study by the local college compared forty factories over ten years. Those that had invested at least a third of their profits were twice as likely to be still open. Loyal shareholders, it turns out, also earned more in the end. Patience, for once, paid better than speed.
+
+!anglais [Document 3. A letter to the editor] From “The Saltmere Herald”, 17 February 2027. Sir, I read your article on the paper mill with interest. As a small shareholder in several local firms, I would gladly receive less today if I knew why. My problem is not the size of the dividend. It is the silence. Annual reports are written in a language no human being speaks. I have never been invited to visit a factory whose shares I own. If directors explained their choices clearly, many of us would support them. We are not only wallets. Some of us can even repair a roof. Yours faithfully, Agnes Foster.
+
+## Lire comme pour l’examen
+
+%flux Lire trois textes en quinze minutes : source and date > main idea in one line > two arguments > links between texts > plan
+
+| | Idée principale | Argument à garder |
+| Doc 1 | le dividende est légitime | il paie des retraites et discipline les dirigeants |
+| Doc 2 | investir d’abord | usines qui investissent : deux fois plus de chances de durer |
+| Doc 3 | expliquer les choix | des actionnaires accepteraient moins s’ils savaient pourquoi |
+
+? Quel point commun relie les documents 2 et 3 ?
++ Des actionnaires patients et bien informés peuvent y gagner
+~ Les actionnaires doivent être exclus des décisions
+~ Les retraites des chauffeurs de bus sont trop élevées
+> Doc 2 : les actionnaires fidèles ont gagné plus. Doc 3 : la lectrice accepterait d’attendre si on lui expliquait.
+
+? Que signifie “money was tight” ?
++ L’argent manquait
+~ L’argent était serré dans un coffre
+~ L’argent était bien placé
+> “Tight” : serré. “A tight budget” : un budget serré.
+
+## Construire le plan
+
+Ne résumez pas les textes un par un. **Croisez-les**. Deux idées suffisent ici.
+
+| Partie | Contenu | Documents |
+| 1 | Rémunérer ceux qui prennent le risque est légitime, dans certaines limites | 1, 2 |
+| 2 | Investir et expliquer sert tout le monde à long terme | 2, 3 |
+
+?! Rédigez en français la synthèse des trois documents, en 150 mots ± 10 %. Restez neutre et citez les documents par leur numéro.
+> **Modèle.** Ces trois documents de février 2027 s’interrogent sur le partage du bénéfice entre actionnaires et investissement.
+> Verser un dividende paraît d’abord légitime. Il finance en partie les retraites de gens modestes et oblige les dirigeants à gérer avec prudence (doc. 1). Encore faut-il que l’entreprise soit en bon état. Une papeterie a versé un dividende record, puis fermé trois ans plus tard avec des machines d’un autre âge, laissant 90 familles sans revenu (doc. 2).
+> À long terme, les intérêts se rejoignent pourtant. Selon une étude locale, les usines qui réinvestissent au moins un tiers de leurs profits ont deux fois plus de chances de survivre, et leurs actionnaires fidèles gagnent davantage (doc. 2). Une petite actionnaire se dit d’ailleurs prête à recevoir moins, si les dirigeants expliquent clairement leurs choix (doc. 3).
+> Le vrai remède semble donc être la confiance, nourrie par la transparence.
+> Ce modèle fait 150 mots.
+
+| Vérifiez votre synthèse | Oui ou non ? |
+| Une phrase d’introduction avec le thème et les dates | |
+| Deux parties qui croisent les textes | |
+| Aucun avis personnel | |
+| Aucun mot anglais oublié | |
+| Entre 135 et 165 mots, compte écrit au bas de la copie | |
+
+?! En anglais, répondez à la lettre d’Agnes Foster au nom de Pemberton, en 90 à 110 mots. Remerciez, expliquez le choix du toit, invitez.
+> **Modèle.** Dear Ms Foster,
+> Thank you for your letter in “The Saltmere Herald”, which we read aloud at our last meeting.
+> You are right: directors should explain their choices. This year, we have decided to repair the factory roof, which costs £86,000. As a result, the dividend will be smaller than expected. We believe that a dry factory, safe workers and modern machines are the best protection for your investment.
+> We would be delighted to show you the difference. Please join us for a visit on Friday 14 May at 2 p.m. Tea will be served, and you may bring your tools.
+> Yours sincerely,
+> Winifred Pemberton
+> Ce modèle fait 105 mots.
+
+!scene [Le vote] Le lendemain, le conseil vote. Le toit d’abord, un petit dividende ensuite. Winifred sonne la cloche. « Minutes, please », dit-elle à Louison. Cette fois, Louison ne regarde pas sa montre.
+
+!retenir Une synthèse croise les documents, reste neutre et cite les numéros. Une ligne par texte, deux parties, 150 mots ici, 250 à l’examen. Money is tight : l’argent manque. It turns out that : il s’avère que.
+
+# RSE : gagner sa vie sans abîmer la planète | 3
+
+Tobias Okafor est responsable du développement durable. Son bureau contient un vélo, trois plantes et une bouilloire de 1958 qui marche encore. « This is my annual report », dit-il en montrant la bouilloire. « Sixty-nine years, no waste. »
+
+## Trois lettres, trois piliers
+
+**CSR** : “corporate social responsibility”, la responsabilité sociale de l’entreprise. L’idée : une entreprise répond de ses effets sur les gens et sur la nature, pas seulement de ses comptes.
+
+En 1994, le Britannique John Elkington propose une image pour comptables : la “**triple bottom line**”. Trois dernières lignes au lieu d’une.
+
+%pyramide Triple bottom line : People, les personnes > Planet, la nature > Profit, le résultat
+
+| Pilier | Exemple en anglais |
+| People | safe jobs, fair wages, training |
+| Planet | less waste, clean energy |
+| Profit | a business that can last |
+
+“**Sustainable**” veut dire « qui peut durer ». “Sustainable development” : le développement durable. Le nom : “**sustainability**”. Ne le confondez pas avec “sustained”, « soutenu, continu ».
+
+? Que contient la “triple bottom line” ?
++ Les personnes, la planète et le profit
+~ Trois bénéfices différents
+~ Trois années de comptes
+> “People, planet, profit” : les trois P. Faciles à retenir, utiles partout.
+
+## Pourquoi s’y mettre ?
+
+| Raison | Exemple en anglais |
+| la conviction | It is the right thing to do. |
+| les clients | Buyers care about ethics. |
+| les talents | Graduates want meaningful jobs. |
+| la loi | New rules require it. |
+| l’argent | Saving energy cuts costs. |
+| le risque | One scandal can ruin a brand. |
+
+En classe, on distingue la carotte et le bâton : “**carrots and sticks**”. Une subvention est une carotte, une amende un bâton. Cette paire marche pour l’écologie, le management et les impôts.
+
+!anglais [The kettle that refused to die] In 1958, a woman in Yorkshire received a Pemberton kettle as a wedding present. Last winter, her granddaughter sent it back to the factory with a note: “The handle is loose. Could you please repair it? It has boiled water every day for sixty-eight years.” The staff put the kettle on a shelf and gathered around it, as if it were a famous guest. Rupert Ashdown was moved, but also worried. If every kettle lasted that long, whom would he sell to? Tobias Okafor saw things differently. He asked for a photograph, a new handle and the old lady’s permission to tell her story. In three weeks, the story brought more orders than two years of advertising. Durability, it seems, is not the enemy of sales. It may even be the best salesman a company can have.
+
+| Anglais | Français |
+| loose | desserré, lâche |
+| to gather | se rassembler |
+| to be moved | être ému |
+| durability | la solidité dans le temps |
+| advertising | la publicité |
+
+? Pourquoi Rupert est-il inquiet ?
++ Des produits trop durables pourraient réduire les ventes
+~ La bouilloire est dangereuse
+~ Il n’a plus de poignées
+> “If every kettle lasted that long, whom would he sell to?” L’argument de la peur, démenti ensuite.
+
+## La RSE en bonnes phrases
+
+| Exemple en anglais | Français |
+| to be committed to reducing waste | s’engager à réduire les déchets |
+| to reduce its carbon footprint | réduire son empreinte carbone |
+| to give back to the community | rendre à la collectivité |
+| to source materials locally | acheter les matières près d’ici |
+| to set targets | fixer des objectifs |
+| to report on progress | rendre compte des progrès |
+
+?! Traduisez. 1. L’entreprise s’est engagée à diviser ses émissions par deux d’ici 2035. 2. La RSE n’est pas seulement une question d’image. 3. Les jeunes diplômés cherchent un travail qui a du sens.
+> 1. The company is committed to halving its emissions by 2035.
+> 2. CSR is not only a matter of image.
+> 3. Young graduates are looking for meaningful work.
+
+?! « Is CSR a cost or an investment? » Écrivez 100 à 120 mots.
+> **Modèle.** At first sight, CSR looks like a cost. Installing filters, training staff or choosing honest suppliers is rarely free, and shareholders see the bill long before they see the results. In the longer term, however, it often behaves like an investment. Using less energy reduces costs every year. Treating people well lowers staff turnover. Moreover, a company with a good record is less likely to be hit by a scandal, a boycott or a fine. The real question is therefore one of time. A firm that only thinks about the next quarter will call it a cost. A firm that hopes to be here in thirty years will call it common sense.
+> Ce modèle fait 112 mots.
+
+= Triple bottom line : bilan en trois volets, personnes, planète et profit.
+= Sustainability : capacité à durer sans épuiser les ressources.
+= Carbon footprint : empreinte carbone.
+
+!retenir CSR : corporate social responsibility. People, planet, profit : Elkington, 1994. To be committed to + -ing. Carrots and sticks : récompenses et sanctions. Coût à court terme, investissement à long terme.
+
+# Repeint en vert : le greenwashing | 3
+
+Un concurrent vend « the greenest kettle on Earth ». Elle est verte, en effet. Peinte en vert. Tobias la retourne : plastique, trois langues, aucune explication. « It is honest in one respect », dit-il. « It is definitely green. »
+
+## Définir et reconnaître
+
+“**Greenwashing**” vient de “whitewash”, le lait de chaux qui cache les taches d’un mur. L’entreprise se donne une image écologique que ses actes ne justifient pas.
+
+| Ruse | Exemple en anglais |
+| le mot vague | “eco-friendly”, “natural” |
+| le détail qui cache le reste | recycled lid, plastic body |
+| l’image trompeuse | a forest on a bottle of bleach |
+| la promesse lointaine | carbon neutral by 2060 |
+| la fausse étiquette | a home-made green logo |
+| la comparaison sans base | 50% greener (than what?) |
+
+? “Our new bottle is 50% greener.” Quelle question poser d’abord ?
++ Greener than what, and measured how?
+~ Is green a nice colour?
+~ Where can I buy it?
+> Une comparaison sans point de comparaison ne veut rien dire.
+
+## Ce que dit la loi
+
+Depuis avril 2025, l’autorité britannique de la concurrence, la **CMA**, peut infliger elle-même une amende allant jusqu’à **10 % du chiffre d’affaires mondial** d’une entreprise qui trompe les consommateurs. Dans l’Union européenne, une directive applicable depuis le 27 septembre 2026 interdit les promesses écologiques vagues qui ne reposent sur aucune preuve. Aux États-Unis, une agence fédérale publie des “Green Guides” et les tribunaux font le reste.
+
+%flux Une promesse verte solide : a precise claim > a measurement > evidence > an independent check > a clear label
+
+| Anglais | Français |
+| a claim | une affirmation, une promesse |
+| evidence | des preuves |
+| misleading | trompeur |
+| to mislead, misled | tromper, trompé |
+| a fine | une amende |
+| to back up | étayer, appuyer |
+| a label | une étiquette |
+
+!attention [Fine] “A **fine**” : une amende. “I am **fine**” : je vais bien. “The company was **fined** £2 million” : elle a été condamnée à une amende de 2 millions. Si vous écrivez “the company was fine”, vous l’avez acquittée.
+
+!anglais [Ninety per cent of a good idea] A chain of coffee shops proudly announced that its cups were now made of 90 per cent paper. Customers applauded. Few of them asked about the remaining 10 per cent, a thin layer of plastic that makes the cup almost impossible to recycle. Was the company lying? Not exactly. Each word on the poster was true. The impression it created was not. This is how modern greenwashing works. The crude lie has become rare, because it is easy to check. Instead, brands choose one good fact and shine a strong light on it, hoping that nobody will look into the dark corners. Regulators have understood the trick. They now judge the overall message, not only the sentences. As for the coffee shop, it has quietly launched a real solution: a mug, and a sink to wash it in.
+
+| Anglais | Français |
+| a thin layer | une fine couche |
+| crude | grossier |
+| the overall message | le message d’ensemble |
+| a sink | un évier |
+| quietly | discrètement |
+
+? Comment fonctionne le greenwashing moderne, selon le texte ?
++ Il met en lumière un fait vrai et laisse le reste dans l’ombre
+~ Il invente des chiffres faciles à vérifier
+~ Il interdit les gobelets
+> “Choose one good fact and shine a strong light on it.”
+
+## Une phrase pour trois niveaux
+
+| Prudence | Exemple en anglais |
+| doute | The brand claims to be green. |
+| critique | Its message is misleading. |
+| accusation | The firm lied to its customers. |
+
+Dans un commentaire, restez entre le premier et le deuxième niveau. Accuser demande une preuve que vous n’avez pas.
+
+?! Réécrivez ces slogans pour les rendre honnêtes. 1. “Our kettle saves the planet!” 2. “100% natural soap.” 3. “Carbon neutral delivery.”
+> 1. Our kettle uses 20 per cent less electricity than our 2020 model, according to our own tests.
+> 2. Our soap contains olive oil, water and salt. Nothing else.
+> 3. We deliver by electric van in Saltmere. We are working on the rest of the country.
+> **La méthode.** Un chiffre, une base de comparaison, une limite avouée.
+
+?! « Are consumers right to be suspicious of green advertising? » Écrivez 120 à 150 mots.
+> **Modèle.** Consumers have good reasons to be suspicious. For years, some brands have used vague words such as “natural” or “eco-friendly” without giving any evidence. A bottle of bleach with a forest on its label does not protect the forest. As a result, many shoppers no longer know what to believe. However, being suspicious of everything would be a mistake. If honest companies are treated like liars, they will stop making efforts, or at least stop talking about them. The solution lies in clear rules and simple proof. Since April 2025, the British authorities have been able to fine a company up to ten per cent of its turnover if it misleads its customers. Shoppers also have a role to play: they can ask one short question, “compared with what?”, and reward the brands that are able to answer it.
+> Ce modèle fait 139 mots.
+
+= Greenwashing : image écologique que les actes ne justifient pas.
+= Misleading : trompeur, sans être forcément faux.
+= Evidence : preuves. Le mot n’a pas de pluriel.
+
+!retenir Greenwashing : le vert de façade. Compared with what? La question à poser. CMA : jusqu’à 10 % du chiffre d’affaires mondial. To mislead, misleading, a claim, evidence. Un fait vrai peut donner une impression fausse.
+
+# Se taire de peur : le greenhushing | 3
+
+Pemberton a réduit ses déchets d’un tiers. Tobias veut l’annoncer. Rupert pâlit. « What if someone finds one bag we forgot? » Résultat : silence complet. Louison découvre un mot délicieux pour décrire cette situation.
+
+## Le contraire du greenwashing
+
+“**Greenhushing**” vient de “hush”, « chut ». L’entreprise fait des efforts, mais n’en parle pas. Elle craint d’être accusée de mentir, d’être moquée, ou d’être attaquée par ceux qui n’aiment pas l’écologie.
+
+%matrice Faire et dire : Fait et le dit = walks the talk > Fait et se tait = greenhushing > Ne fait pas et le dit = greenwashing > Ne fait pas et se tait = business as usual
+
+Cette matrice suffit pour analyser la moitié des dessins de presse sur le sujet.
+
+? Une marque a réduit son eau de 40 % et cache l’information. C’est…
++ greenhushing
+~ greenwashing
+~ business as usual
+> Elle fait et se tait. “Hush” : chut.
+
+## Pourquoi c’est un problème
+
+| Effet du silence | Exemple en anglais |
+| pas d’exemple à suivre | Rivals cannot copy good ideas. |
+| clients mal informés | Buyers cannot reward efforts. |
+| pas de contrôle | Nobody can check the targets. |
+| découragement | Staff feel their work is ignored. |
+
+Le silence protège, à court terme. À long terme, il freine tout le monde. “Silence is not neutral” : voilà une phrase de conclusion prête à servir.
+
+!anglais [The factory that whispered] When a journalist asked a large food company about its recycling programme, the press officer lowered her voice. “It is going very well,” she said. “Please do not print that.” The company had cut its packaging by a quarter. It had also calculated that announcing it would bring three days of praise and three months of angry questions. Why only a quarter? What about the lorries? So it said nothing. One can understand the temptation. In a world where every word is examined, the safest message is no message at all. The result, though, is absurd. Those who do nothing are left in peace, while those who try are afraid to speak. Perhaps the public should change its tone as well. A little less “not enough”, a little more “what comes next?”, and the whispering might stop.
+
+| Anglais | Français |
+| to whisper | murmurer |
+| packaging | l’emballage |
+| praise | des louanges |
+| to be left in peace | être laissé tranquille |
+| though | pourtant |
+
+? Que propose l’auteur au public ?
++ Être un peu moins sévère et demander la suite
+~ Ne plus lire les journaux
+~ Punir les entreprises qui parlent
+> “A little less not enough, a little more what comes next?”
+
+## La bonne distance : dire, prouver, avouer
+
+| Étape | Exemple en anglais |
+| dire | We have cut our waste by a third. |
+| prouver | An independent firm checked the figures. |
+| avouer | Our packaging still contains plastic. |
+| promettre peu | We aim to remove it by 2030. |
+
+“**We aim to**” promet un effort. “**We will**” promet un résultat. Choisissez avec soin : un avocat peut relire.
+
+?! Écrivez l’annonce de Pemberton sur les déchets, en 70 à 90 mots : un tiers en moins en deux ans, chiffre vérifié, il reste le plastique des emballages, objectif 2030.
+> **Modèle.** Over the past two years, Pemberton Kettles has cut its waste by a third. An independent firm has checked the figure, which you can find in full on our website. We are pleased with this result, but we are not finished. Our packaging still contains too much plastic, and we have not yet found a cheap alternative. We aim to remove it completely by 2030. If you have an idea, please write to us. The best one wins a kettle.
+> Ce modèle fait 80 mots.
+
+?! Commentez en 100 mots : « Some companies prefer to hide their good actions. » Expliquez pourquoi, puis dites ce que vous en pensez.
+> **Modèle.** It may sound strange, but some companies keep quiet about their efforts. This is called greenhushing. They fear that journalists or activists will accuse them of not doing enough, or of trying to improve their image. In some countries, they also fear being criticised by politicians who dislike green policies. Although this caution is understandable, I believe that silence has a cost. Competitors cannot learn from good ideas, and customers cannot support them. A modest and precise message, supported by figures, would be a far better answer. Companies should not shout, but they should not whisper either.
+> Ce modèle fait 97 mots.
+
+= Greenhushing : silence d’une entreprise sur ses propres efforts écologiques.
+= Packaging : emballage. Le mot n’a pas de pluriel.
+
+!retenir Hush : chut. Greenhushing : faire sans dire. Greenwashing : dire sans faire. Bonne méthode : dire, prouver, avouer ce qui manque. We aim to promet un effort, we will un résultat.
+
+# Trois lettres qui divisent : ESG | 3
+
+Au téléphone, Hank est rouge. Cela s’entend. « Down here, if I say ESG, half my customers leave. If I don’t say it, the other half leave. » Priya propose un compromis : « Say “less waste, lower bills”. Everybody votes for lower bills. »
+
+## CSR, ESG : ne mélangez pas
+
+La **CSR** est une démarche de l’entreprise. L’**ESG** est une grille pour **investisseurs** : “environmental, social and governance”. On note l’entreprise, et l’on décide d’investir ou non.
+
+| Lettre | Ce que l’on regarde |
+| E, environmental | climat, eau, déchets, énergie |
+| S, social | salariés, fournisseurs, clients |
+| G, governance | conseil, salaires des dirigeants, corruption |
+
+“**Ethical investing**”, “responsible investing”, “impact investing” : investir selon ses valeurs. Certains fonds excluent le tabac, les armes ou le charbon. On dit “to **screen out**”, filtrer.
+
+? À qui sert surtout une note ESG ?
++ Aux investisseurs
+~ Aux douaniers
+~ Aux clients d’un restaurant
+> La note aide à choisir où placer l’argent.
+
+## Le retour de bâton
+
+“**Backlash**” : retour de bâton. Aux États-Unis, plusieurs États dirigés par les républicains ont adopté des lois contre l’investissement ESG. Leur argument : un fonds de retraite doit rapporter de l’argent, pas défendre une cause. D’autres États, démocrates, vont dans le sens inverse. Entre les deux, les entreprises marchent sur des œufs : “they are **walking on eggshells**”.
+
+| Pour | Contre |
+| un risque climatique est un risque financier | les notes varient d’une agence à l’autre |
+| les scandales coûtent cher | mesurer le social est difficile |
+| l’épargne suit les valeurs | la politique s’en mêle |
+
+!anglais [Two teachers and a pension fund] Ruth and Carol have taught in the same Ohio school for twenty years. They share a desk, a coffee machine and a pension fund. When the fund decided to sell its coal shares, Ruth was delighted. “I teach children,” she said. “I would like them to have a planet.” Carol was furious. “I also teach children,” she replied, “and I would like to stop one day.” Who is right? Studies do not agree. Over some periods, responsible funds do better than others; over other periods, they do worse. Ratings do not help much either, since two agencies can give the same company an excellent mark and a terrible one. Perhaps the most honest answer is that no fund is neutral. Holding coal is a choice, and selling it is another. What teachers can demand, whatever they believe, is to know which choice has been made in their name.
+
+| Anglais | Français |
+| to share | partager |
+| a pension fund | un fonds de retraite |
+| a rating, a mark | une note |
+| whatever they believe | quoi qu’ils croient |
+| on someone’s behalf | au nom de quelqu’un |
+
+? Sur quoi les deux enseignantes devraient-elles tomber d’accord, selon l’auteur ?
++ Le droit de savoir quel choix est fait en leur nom
+~ La vente de toutes les actions
+~ La fermeture du fonds
+> Il ne tranche pas entre elles, il demande la transparence. C’est un modèle de conclusion.
+
+## Présenter un débat sans prendre parti trop tôt
+
+| Exemple en anglais | Usage |
+| Supporters argue that… | donner la parole aux pour |
+| Opponents reply that… | donner la parole aux contre |
+| Studies are inconclusive. | dire que rien n’est prouvé |
+| The truth probably lies somewhere in between. | conclure avec mesure |
+
+!attention [Inconclusive] “**Inconclusive**” : qui ne permet pas de conclure. À préférer à “not clear”. Mais n’en abusez pas : le jury attend aussi votre avis, à la fin.
+
+?! Traduisez. 1. Les investisseurs tiennent compte de critères environnementaux et sociaux. 2. Cette politique a provoqué un retour de bâton. 3. Les deux agences ne sont pas d’accord sur la note.
+> 1. Investors take environmental and social criteria into account.
+> 2. This policy caused a backlash.
+> 3. The two agencies disagree about the rating.
+
+?! « Should pension funds avoid polluting companies? » Écrivez 120 à 150 mots, en donnant la parole aux deux camps.
+> **Modèle.** The question divides both savers and politicians. Supporters argue that polluting companies are a bad bet: new laws, lawsuits and falling demand may reduce their value. They add that a pension is meant for the future, and that it makes little sense to finance the destruction of that future. Opponents reply that a fund has one duty, which is to pay pensions. If it refuses profitable companies, retired people may receive less, and somebody else will buy the shares anyway. The evidence is inconclusive, as results depend on the period studied. In my view, funds should not sell everything overnight. They can use their votes to push polluters to change, and sell only if nothing happens. Above all, they should tell savers clearly what they are doing. It is, after all, their money.
+> Ce modèle fait 133 mots.
+
+= ESG : critères environnementaux, sociaux et de gouvernance pour investisseurs.
+= Backlash : retour de bâton, réaction hostile à une évolution.
+= Pension fund : fonds de retraite.
+
+!retenir CSR : la démarche de l’entreprise. ESG : la grille des investisseurs. Backlash : retour de bâton. Supporters argue, opponents reply, studies are inconclusive : le trio du débat équilibré.
+
+# Derrière l’étiquette | 3
+
+L’étiquette du tablier de Dolly dit “Made in England”. Tobias tire un fil. Coton cultivé au Texas, filé en Inde, teint en Turquie, cousu à Leicester. « My apron has travelled more than I have », dit Dolly, un peu jalouse.
+
+## La chaîne, maillon par maillon
+
+“**Supply chain**” : la chaîne d’approvisionnement. L’image est juste. Une chaîne vaut ce que vaut son maillon le plus faible : “a chain is only as strong as its **weakest link**”.
+
+%flux Le voyage d’un tablier : cotton farm > spinning mill > dye works > sewing factory > port > warehouse > shop
+
+| Anglais | Français |
+| a supplier | un fournisseur |
+| a subcontractor | un sous-traitant |
+| raw materials | les matières premières |
+| to source from | s’approvisionner en, auprès de |
+| traceability | la traçabilité |
+| working conditions | les conditions de travail |
+| a sweatshop | un atelier où l’on exploite les gens |
+| an audit | un contrôle |
+
+Les grandes marques connaissent leurs fournisseurs directs, “**tier 1**”. Elles connaissent moins bien les fournisseurs de leurs fournisseurs, “tier 2”, puis “tier 3”. C’est là que se cachent les mauvaises surprises.
+
+## Le 24 avril 2013
+
+Ce jour-là, près de Dacca, au Bangladesh, un immeuble de huit étages s’effondre. Il s’appelait **Rana Plaza**. Plus de 1 100 personnes meurent, surtout des couturières. La veille, on avait vu des fissures dans les murs. On leur avait demandé de revenir travailler. Dans les décombres, on a retrouvé des étiquettes de marques occidentales.
+
+Après le drame, des marques, des syndicats et des organisations ont signé un accord sur la sécurité des bâtiments. Des milliers d’usines ont été contrôlées. En anglais, on parle d’un “**wake-up call**”, un réveil brutal.
+
+? Que signifie “Rana Plaza was a wake-up call for the industry” ?
++ Le drame a obligé le secteur à ouvrir les yeux
+~ L’industrie a reçu un appel téléphonique
+~ Les usines ouvrent plus tôt
+> “A wake-up call” : un réveil par téléphone à l’hôtel, et par image une prise de conscience.
+
+!anglais [The third supplier] Every brand has a story about its first supplier. There are photographs, smiles and a certificate on the wall. The second supplier is mentioned in a footnote. Nobody ever talks about the third. When a British shoe company tried to find out where its leather really came from, the search took fourteen months. Its supplier bought from a trader, who bought from another trader, who kept his list in a drawer. In the end, two of the eleven farms turned out to be on land where a forest had recently been cut down. The company could have looked away. Instead, it published the full list, including the two farms, and gave them a year to change. Sales did not fall. A few customers even wrote to say that, for once, they had learnt something from a shoe box.
+
+| Anglais | Français |
+| a footnote | une note de bas de page |
+| leather | le cuir |
+| a trader | un négociant |
+| a drawer | un tiroir |
+| to look away | détourner les yeux |
+
+? Quel choix de l’entreprise l’auteur salue-t-il ?
++ Avoir publié toute la liste, même les deux fermes en faute
+~ Avoir cessé de vendre des chaussures
+~ Avoir caché la liste dans un tiroir
+> “Instead, it published the full list, including the two farms.”
+
+## Trois réponses possibles à un mauvais fournisseur
+
+| Réponse | Avantage | Risque |
+| to cut ties, rompre | message clair | les ouvriers perdent leur emploi |
+| to engage, accompagner | vrais progrès | cela prend du temps |
+| to ignore, ignorer | aucun effort | scandale, et complicité |
+
+Un bon devoir remarque que rompre brutalement peut punir les victimes. Voilà une nuance que peu de copies apportent.
+
+?! Traduisez. 1. Nous ne connaissons pas les fournisseurs de nos fournisseurs. 2. Les conditions de travail se sont améliorées depuis 2013. 3. Le coton vient du Texas. 4. Une chaîne vaut ce que vaut son maillon le plus faible.
+> 1. We do not know our suppliers’ suppliers.
+> 2. Working conditions have improved since 2013.
+> 3. The cotton comes from Texas.
+> 4. A chain is only as strong as its weakest link.
+
+?! Écrivez à un fournisseur un courriel de 100 à 120 mots : un contrôle a trouvé une issue de secours bloquée. Demandez des explications, un délai et une preuve, avec fermeté et respect.
+> **Modèle.** Subject: Fire exit at your Leicester workshop
+> Dear Mr Lund,
+> Thank you for welcoming our inspector on 6 April. Most of her report is positive. However, she found that the fire exit on the second floor was blocked by boxes.
+> As you know, our code of conduct requires all exits to remain clear at all times. We take this seriously: lives may be at stake.
+> Could you please explain how this happened and what you intend to do? We expect the exit to be cleared today, and would like to receive a photograph by tomorrow evening. We will visit the workshop again in May.
+> We value our partnership and hope to solve this matter quickly.
+> Yours sincerely,
+> Tobias Okafor
+> Ce modèle fait 119 mots.
+
+= Supply chain : chaîne d’approvisionnement, de la matière au client.
+= Traceability : possibilité de suivre un produit à chaque étape.
+= Sweatshop : atelier où l’on travaille dans des conditions indignes.
+= Wake-up call : événement qui oblige à ouvrir les yeux.
+
+!retenir Rana Plaza, 24 avril 2013 : plus de 1 100 morts. Tier 1, tier 2, tier 3 : plus on descend, moins on voit. Weakest link : le maillon faible. Rompre vite peut punir les ouvriers : une nuance à écrire.
+
+# Le devoir de regarder : lois et vigilance | 3
+
+« Is it legal not to know? » demande Louison. Le docteur Hart range ses lunettes. « It used to be. These days, not knowing is becoming rather expensive. »
+
+## Des lois qui obligent à regarder
+
+Le **Modern Slavery Act 2015** oblige les grandes entreprises actives au Royaume-Uni, à partir de 36 millions de livres de chiffre d’affaires, à publier chaque année ce qu’elles font contre le travail forcé dans leur chaîne. La loi n’impose pas de résultat. Elle impose de parler. Ses critiques la trouvent trop douce : “it **lacks teeth**”, elle manque de dents.
+
+La France a voté dès 2017 une loi sur le **devoir de vigilance**. L’Union européenne a adopté en 2024 une directive sur le même sujet, puis l’a allégée et retardée, après des critiques sur son coût. Le débat reste ouvert : protéger les gens, ou alléger les papiers ?
+
+| Anglais | Français |
+| due diligence | la vigilance, les vérifications préalables |
+| forced labour | le travail forcé |
+| child labour | le travail des enfants |
+| human rights | les droits humains |
+| red tape | la paperasse |
+| to enforce a law | faire appliquer une loi |
+| a loophole | une faille |
+
+!attention [Red tape] “**Red tape**” : le ruban rouge, qui fermait autrefois les dossiers officiels. Par image, la paperasse. “To cut red tape” : simplifier. Ce mot trahit souvent le camp de l’auteur : on dit “red tape” quand on n’aime pas la règle, “safeguards” quand on l’aime.
+
+? Un article parle de “yet more red tape from Brussels”. Que devinez-vous de l’auteur ?
++ Il trouve ces règles pesantes
+~ Il les trouve utiles et modernes
+~ Il vend des rubans
+> Le choix des mots révèle le point de vue. C’est un argument à écrire dans un commentaire.
+
+## Vérifier, étape par étape
+
+%flux Une démarche de vigilance : map the chain > find the risks > talk to suppliers > fix problems > publish the results
+
+| Question | Exemple en anglais |
+| où ? | Where are our suppliers based? |
+| qui ? | Who actually makes our products? |
+| quel âge ? | Are all workers over the legal age? |
+| quel salaire ? | Can they live on their wages? |
+| quelle voix ? | Can they complain safely? |
+
+“**A living wage**” : un salaire qui permet de vivre décemment. Il est souvent plus élevé que le “minimum wage” légal.
+
+!anglais [The questionnaire] A small spice company in Bristol buys pepper from two hundred farmers in southern India. Last year, one of its customers, a large supermarket, sent it a questionnaire of 94 pages. Question 61 asked whether each farm had a fire extinguisher. Most of the farms do not have a building. The owner spent three weeks answering, and three weeks is a long time in a company of five people. “I agree with every single principle,” she says. “I have known these families for years, and I visit them every winter. But the supermarket did not ask me about them. It asked me about extinguishers.” Her story shows the limits of ticking boxes. Good rules make companies look. Bad forms make them look at the form.
+
+| Anglais | Français |
+| spice, pepper | épice, poivre |
+| a fire extinguisher | un extincteur |
+| every single principle | chaque principe, sans exception |
+| to tick a box | cocher une case |
+| a form | un formulaire |
+
+? Que critique le texte ?
++ Des contrôles qui oublient l’essentiel pour remplir des cases
+~ Le principe de protéger les agriculteurs
+~ Le goût du poivre
+> Elle “agrees with every single principle”. C’est la méthode qui pose problème.
+
+?! « Should companies be responsible for the actions of their suppliers? » Écrivez 130 à 150 mots.
+> **Modèle.** A company cannot control every workshop in the world. It may have hundreds of suppliers, who themselves work with hundreds of others. Making it responsible for everything would seem unfair, especially for small firms with few employees. Nevertheless, a brand that enjoys low prices should ask why they are so low. After the Rana Plaza disaster in 2013, nobody could claim that the risks were unknown. Laws such as the Modern Slavery Act 2015 therefore ask large companies to say what they are doing. In my opinion, this is a good start, but reporting is not enough. Large firms, which have power over their suppliers, should be required to act when they find a problem, whereas small ones should receive simple rules and practical help. Responsibility, in short, should grow with size. The more power you have, the harder it is to say that you did not know.
+> Ce modèle fait 148 mots.
+
+?! Traduisez. 1. Cette loi manque de moyens de sanction. 2. Les petites entreprises se plaignent de la paperasse. 3. Le travail des enfants recule, mais n’a pas disparu.
+> 1. This law lacks teeth.
+> 2. Small businesses complain about red tape.
+> 3. Child labour is declining, but it has not disappeared.
+
+= Due diligence : vérifications qu’une entreprise sérieuse doit mener.
+= Red tape : paperasse, lourdeurs administratives.
+= Living wage : salaire qui permet de vivre décemment.
+
+!retenir Modern Slavery Act 2015 : publier ce que l’on fait contre le travail forcé, dès 36 millions de livres. It lacks teeth : une loi sans sanction. Red tape contre safeguards : le mot choisi trahit le camp. The more power, the more responsibility.
+
+# La chemise à cinq livres | 3
+
+Edwin Hart montre fièrement son achat : une chemise à cinq livres. « A bargain! » Tobias regarde la couture. « Somebody paid the rest of the price », dit-il. Edwin cherche le nom de cette personne sur l’étiquette. Il n’y est pas.
+
+## Aller vite, jeter plus vite encore
+
+“**Fast fashion**” : la mode à petit prix, renouvelée sans cesse. “**Ultra-fast fashion**” : la même, en ligne, avec des milliers de nouveaux modèles par jour. Le prix est bas, car quelqu’un d’autre règle la note : une couturière, une rivière, une décharge.
+
+| Anglais | Français |
+| a bargain | une bonne affaire |
+| a garment | un vêtement |
+| the textile industry | l’industrie textile |
+| to dye | teindre |
+| a landfill | une décharge |
+| second-hand | d’occasion |
+| a charity shop, a thrift store (US) | une boutique solidaire |
+| to mend | raccommoder |
+| disposable | jetable |
+
+En 2022, le Royaume-Uni a produit environ 1,45 million de tonnes de textiles usagés. Près de la moitié est partie avec les ordures ordinaires.
+
+%barres Textiles usagés au Royaume-Uni, 2022 : thrown away with rubbish 49 % > reused, recycled or other 51 %
+
+## Un cercle à briser
+
+%flux Le cercle de la mode rapide : low price > impulse buying > few wears > rubbish bin > empty wardrobe feeling > low price
+
+“**Impulse buying**” : l’achat sur un coup de tête. “I have nothing to wear”, dit-on devant une armoire pleine. La phrase existe dans toutes les langues riches.
+
+? “This dress is only worn twice before being thrown away.” Que critique la phrase ?
++ La courte durée de vie des vêtements
+~ La couleur de la robe
+~ Le prix trop élevé
+> “Disposable fashion” : la mode jetable.
+
+!anglais [My year without new clothes] It began as a bet. For one year, Imogen Hale would not buy a single new garment. The first month was easy. In the second, she discovered that she had eleven black jumpers and no idea why. In April, a button fell off her favourite coat, and she had to ask Winifred Pemberton how to sew. By summer, half the office was bringing holes to the lunch table. They called it “the mending club”. Imogen does not pretend that she has saved the planet. “My jumpers have not changed the climate,” she laughs. What has changed is her idea of a bargain. A shirt that costs £5 and lasts a month is expensive. A coat that costs £150 and lasts twenty years is almost free. Accountants, she says, should have told us long ago.
+
+| Anglais | Français |
+| a bet | un pari |
+| a jumper (UK), a sweater (US) | un pull |
+| a button | un bouton |
+| to sew | coudre |
+| to pretend | faire semblant, prétendre |
+
+!attention [Pretend] “To **pretend**” : faire semblant. « Prétendre que » se dit “to **claim** that”. “He pretends to be ill” : il joue la comédie. “He claims to be ill” : il le dit, et vous avez un doute.
+
+? Faites le calcul d’Imogen : combien coûte par an le manteau à 150 livres qui dure vingt ans ?
++ £7.50 a year
+~ £30 a year
+~ £20 a year
+> 150 / 20 = 7,50. La chemise à 5 livres, remplacée chaque mois, coûte 60 livres par an. “Cost per wear” est le mot à la mode.
+
+## Qui doit agir ?
+
+| Acteur | Ce qu’il peut faire (en anglais) |
+| brands | make clothes that last |
+| governments | tax waste, ban false claims |
+| consumers | buy less, repair, swap |
+| influencers | wear the same dress twice |
+
+?! « Who is responsible for fast fashion: brands or consumers? » Écrivez 120 à 150 mots.
+> **Modèle.** Brands clearly bear a large part of the responsibility. They launch thousands of new models, use aggressive advertising and sell clothes that fall apart after a few washes. They also know much more than their customers about the way these clothes are made. Yet nobody is forced to buy a £5 shirt every weekend. Consumers have some power, and each purchase sends a signal. Still, it would be unfair to blame a student or a large family with a small income for choosing low prices. This is why public rules matter. A small tax on throwaway clothes, or a duty to repair and recycle, would change the behaviour of brands far more quickly than speeches about good habits. Responsibility is shared, but it is not shared equally: those who design the system can change it, whereas those who shop in it can only choose from the shelf.
+> Ce modèle fait 147 mots.
+
+?! Traduisez. 1. Ce pull a été porté deux fois, puis jeté. 2. Les vêtements d’occasion sont de plus en plus populaires. 3. Une bonne affaire n’en est pas toujours une.
+> 1. This jumper was worn twice and then thrown away.
+> 2. Second-hand clothes are becoming more and more popular.
+> 3. A bargain is not always a bargain.
+
+= Fast fashion : mode à bas prix, renouvelée très vite.
+= Landfill : décharge où l’on enterre les déchets.
+= Impulse buying : achat sur un coup de tête.
+
+!retenir Fast fashion : vite acheté, vite jeté. A bargain : une bonne affaire. To pretend : faire semblant, to claim : prétendre. Responsabilité partagée, mais pas à parts égales.
+
+# Donner, partager, entreprendre pour les autres | 3
+
+Chaque Noël, Winifred offre une bouilloire à la maison de retraite. Rupert suggère de le faire savoir. Winifred lève un sourcil. « My father used to say that a gift with a photographer is an advertisement. »
+
+## Du chèque à l’entreprise solidaire
+
+| Anglais | Français |
+| a charity | une association caritative |
+| to donate, a donation | donner, un don |
+| a donor | un donateur |
+| a volunteer | un bénévole |
+| to raise money for | collecter de l’argent pour |
+| a fundraiser | une collecte, un collecteur |
+| a foundation | une fondation |
+| a social enterprise | une entreprise à but social |
+| philanthropy | la philanthropie |
+
+La “**charity**” tient une grande place dans la vie britannique : courses à pied, ventes de gâteaux, boutiques solidaires dans chaque rue commerçante. Aux États-Unis, la tradition est encore plus forte. Les impôts y sont plus bas, et les grands donateurs donnent leur nom à des hôpitaux et à des bibliothèques. Andrew Carnegie, roi de l’acier, a fait construire plus de 2 500 bibliothèques. Il disait en substance qu’un homme qui meurt riche meurt dans la honte.
+
+En 2010, Warren Buffett, Bill Gates et Melinda French Gates ont lancé le “**Giving Pledge**” : des milliardaires promettent de donner plus de la moitié de leur fortune.
+
+!attention [Volunteer] “A **volunteer**” : un bénévole. « Être volontaire pour » se dit “to volunteer to do something”. « Bénévolat » : “voluntary work” ou “volunteering”. Et “benevolent” veut dire bienveillant.
+
+## L’entreprise à but social
+
+Une “**social enterprise**” vend des biens ou des services, comme les autres. Mais elle réinvestit ses bénéfices dans une mission : loger, former, soigner, réinsérer. En 2006, l’économiste bangladais **Muhammad Yunus** a reçu le prix Nobel de la paix pour ses minuscules prêts aux plus pauvres, surtout à des femmes. On parle de “**microcredit**”.
+
+| | Charity | Social enterprise | Company |
+| Ressources | dons | ventes | ventes |
+| But | une cause | une cause | un profit |
+| Bénéfices | pour la cause | pour la cause | pour les associés |
+
+? Un café emploie d’anciens détenus et réinvestit tous ses bénéfices dans leur formation. C’est…
++ a social enterprise
+~ a charity shop
+~ a public limited company
+> Il vit de ses ventes, comme une entreprise, au service d’une cause.
+
+!anglais [The café with second chances] At “The Open Door”, the cappuccino is excellent and the waiter has spent four years in prison. Nobody hides it. The café was opened in 2018 by a former judge who was tired of seeing the same faces return to her court. She noticed that most of them had one thing in common: no job had been waiting for them outside. Today, the café employs fourteen people. Three quarters of those who have worked there have found another job and stayed out of trouble. The business makes a small profit, which pays for reading lessons upstairs. “We are not a charity,” the judge insists. “A charity gives you a coffee. We teach you how to make one.” Customers keep coming back, and not out of pity. Pity, she says, lasts a week. Good coffee lasts for years.
+
+| Anglais | Français |
+| a former judge | une ancienne juge |
+| to stay out of trouble | ne plus avoir d’ennuis |
+| to insist | affirmer avec force |
+| out of pity | par pitié |
+| upstairs | à l’étage |
+
+? Pourquoi la juge refuse-t-elle le mot “charity” ?
++ Le café apprend un métier et vit de ses ventes
+~ Elle n’aime pas le café
+~ Les clients ne paient pas
+> “A charity gives you a coffee. We teach you how to make one.”
+
+?! « Is philanthropy a good way to reduce inequality? » Écrivez 120 à 150 mots.
+> **Modèle.** Philanthropy can achieve remarkable things. In the United States, Andrew Carnegie paid for more than 2,500 libraries, and private foundations have helped to fight several diseases. Donors can act quickly, take risks and support projects that governments forget. However, philanthropy also raises difficult questions. It allows a few very rich people to decide what matters for everybody else, without any vote. A donor may prefer a new opera house to a repaired school. Gifts can also stop overnight, whereas a hospital needs money every single day. In my opinion, philanthropy should complement public services, not replace them. Fair taxes, decided by citizens, remain the best tool against inequality. Generosity can then add what taxes cannot easily buy: speed, imagination and a personal touch. A society should thank its donors, but it should not have to depend on them.
+> Ce modèle fait 138 mots.
+
+?! Traduisez. 1. Elle fait du bénévolat le week-end. 2. Ils ont collecté 5 000 livres pour l’hôpital. 3. Cette entreprise réinvestit tous ses bénéfices dans la formation.
+> 1. She does voluntary work at weekends.
+> 2. They raised £5,000 for the hospital.
+> 3. This company reinvests all its profits in training.
+
+= Charity : association caritative.
+= Social enterprise : entreprise qui met ses bénéfices au service d’une cause.
+= Microcredit : très petit prêt accordé à des personnes pauvres.
+
+!retenir Charity vit de dons, social enterprise vit de ses ventes. A volunteer : un bénévole. To raise money for : collecter pour. La philanthropie complète l’impôt, elle ne le remplace pas.
+
+# « Ici, on fait comme ça » : la culture d’entreprise | 3
+
+Chez Pemberton, personne ne s’assoit sur la chaise près du radiateur. Louison s’y assoit. Silence. « It is Overdraft’s », murmure Dolly. Aucun règlement ne le dit. C’est cela, une culture d’entreprise : ce que tout le monde sait et que personne n’écrit.
+
+## La partie cachée
+
+%pyramide L’iceberg de la culture : ce que l’on voit, bureaux, tenues, horaires > ce que l’on dit, valeurs, slogans > ce que l’on croit sans le dire, peurs, habitudes, tabous
+
+| Anglais | Français |
+| corporate culture | la culture d’entreprise |
+| shared values | des valeurs partagées |
+| a dress code | un code vestimentaire |
+| unwritten rules | des règles non écrites |
+| to fit in | s’intégrer |
+| to feel at home | se sentir chez soi |
+| team spirit | l’esprit d’équipe |
+| a toxic workplace | un milieu de travail toxique |
+| water-cooler chat | les bavardages près de la fontaine à eau |
+
+On cite souvent une phrase : “**Culture eats strategy for breakfast**.” La culture dévore la stratégie au petit-déjeuner. On l’attribue au professeur Peter Drucker, sans preuve solide. Écrivez donc “as the saying goes”, comme dit le proverbe.
+
+? “She found it hard to fit in.” Que veut dire la phrase ?
++ Elle a eu du mal à s’intégrer
+~ Elle a eu du mal à entrer dans le bureau
+~ Elle a trouvé une chaise dure
+> “To fit in” : trouver sa place dans un groupe.
+
+## Une bonne culture, une mauvaise culture
+
+| Signe | Exemple en anglais |
+| bon | People admit their mistakes. |
+| bon | Newcomers ask questions freely. |
+| mauvais | Nobody dares to disagree. |
+| mauvais | E-mails are sent at midnight. |
+| mauvais | Good people leave first. |
+
+!anglais [The company with the ping-pong table] The brochure showed a ping-pong table, a fruit basket and a dog. Three hundred graduates applied. Six months later, one of them wrote an anonymous review. The table, she explained, was used to store boxes. The fruit arrived on Mondays and was gone by ten. The dog belonged to the boss, who was also the only person allowed to leave before eight in the evening. The company was not lying: it had confused objects with culture. A culture is not what stands in the hall. It is what happens when somebody makes a mistake, falls ill or says no. You cannot buy it, and you cannot photograph it either. Interviewers often ask candidates if they have any questions. Here is a good one: “When did somebody last disagree with you, and what happened next?”
+
+| Anglais | Français |
+| a graduate | un jeune diplômé |
+| to apply | poser sa candidature |
+| a review | un avis |
+| to confuse with | confondre avec |
+| to fall ill | tomber malade |
+
+? Quelle question révèle le mieux la culture d’une entreprise, selon l’auteur ?
++ Quand quelqu’un vous a-t-il contredit, et que s’est-il passé ensuite ?
+~ Combien de fruits recevez-vous ?
+~ Où est la table de ping-pong ?
+> “What happened next” : la réaction dit tout.
+
+## Deux continents au bureau
+
+| Situation | Royaume-Uni | États-Unis |
+| une critique | très enrobée | plus directe, après un compliment |
+| « not bad » | souvent un vrai compliment | un peu déçu |
+| « with all due respect » | attention, désaccord | attention, désaccord |
+| « quite good » | assez bien, sans plus | très bien |
+
+Quand un Anglais dit “**That is an interesting idea**”, l’idée est peut-être enterrée. Quand il dit “I might join you later”, il ne viendra pas.
+
+?! Traduisez. 1. Les règles non écrites sont souvent les plus fortes. 2. Personne n’ose contredire le patron. 3. Une fusion échoue quand les deux cultures s’opposent.
+> 1. Unwritten rules are often the strongest.
+> 2. Nobody dares to disagree with the boss.
+> 3. A merger fails when the two cultures clash.
+
+?! « What makes a good workplace? » Écrivez 100 à 120 mots.
+> **Modèle.** A good workplace is not necessarily a beautiful one. Of course, natural light, silence and decent coffee help. What matters most, however, is the way people treat each other. In a healthy company, employees can ask a question without looking foolish, and they can admit a mistake without being afraid. Managers say thank you, and they also explain their decisions. Fair pay and predictable hours are essential too, because nobody can be enthusiastic when they are worried about the rent. By contrast, a ping-pong table does not compensate for a boss who shouts. I would choose a small, shabby office with honest colleagues over a glass tower where everybody whispers.
+> Ce modèle fait 110 mots.
+
+= Corporate culture : manières de penser et d’agir partagées dans une entreprise.
+= Unwritten rules : règles que tous connaissent et que personne n’écrit.
+
+!retenir Corporate culture : ce que l’on fait quand personne ne regarde. To fit in : s’intégrer. To clash : s’opposer. As the saying goes : comme dit le proverbe. Au Royaume-Uni, interesting n’est pas toujours un compliment.
+
+# Commander, convaincre, faire confiance | 3
+
+Rupert veut savoir pourquoi le rapport est en retard. Il passe toutes les dix minutes. Le rapport prend donc encore plus de retard. « Shall we tell him? » demande Louison. « He asked us to put it in a report », répond Priya.
+
+## Quatre façons de diriger
+
+%matrice Styles de direction : Autocratic = I decide, you do it > Democratic = we discuss, then I decide > Laissez-faire = you decide, call me > Coaching = I help you grow
+
+| Anglais | Français |
+| a leader, leadership | un meneur, l’art d’entraîner |
+| to manage | gérer, encadrer |
+| to delegate | déléguer |
+| to supervise | encadrer, surveiller |
+| to micromanage | tout contrôler, dans les détails |
+| to empower | donner du pouvoir d’agir |
+| feedback | un retour, une appréciation |
+| the line manager | le supérieur direct |
+| a subordinate | un subordonné |
+
+“**Micromanagement**” : la surveillance de chaque virgule. “**Empowerment**” : l’inverse, on donne aux gens les moyens de décider. Ce second mot plaît beaucoup aux correcteurs, à condition de savoir ce qu’il veut dire.
+
+!attention [To manage to] “She **manages** a team” : elle dirige une équipe. “She **managed to** finish” : elle a réussi à finir. Deux sens, une seule orthographe.
+
+? “My boss reads every e-mail I send.” Quel mot convient ?
++ micromanagement
+~ empowerment
+~ delegation
+> Tout contrôler dans le détail, c’est “to micromanage”.
+
+## Manager ou leader ?
+
+On oppose souvent les deux. Le “manager” organise, planifie, contrôle. Le “leader” donne une direction et de l’envie. Dans la vraie vie, une équipe a besoin des deux, et parfois de la même personne à des heures différentes.
+
+| Manager | Leader |
+| does things right | does the right things |
+| looks at the next month | looks at the next ten years |
+| gives instructions | gives reasons |
+
+!anglais [The day the boss disappeared] In March, Ms Reed had to leave the bank for five weeks without warning. Her team of nine expected chaos. During the first week, everyone waited for an e-mail that did not come. In the second, a cashier named Joe suggested opening the counter an hour earlier. Nobody could say no, so they tried it. Queues vanished. By the fourth week, the team had changed the rota, cleaned the archives and solved a problem with the printer that had lasted since 2021. When Ms Reed returned, she was welcomed with cake and a slightly awkward silence. She was wise enough to ask a question rather than give an order: “What should I stop doing?” The list had seven lines. She keeps it in her drawer, next to the key that nobody had needed.
+
+| Anglais | Français |
+| without warning | sans prévenir |
+| to expect | s’attendre à |
+| the counter | le guichet |
+| to vanish | disparaître |
+| the rota (UK), the schedule (US) | le planning |
+| awkward | gêné, embarrassant |
+
+? Qu’a compris Ms Reed à son retour ?
++ Son équipe travaillait mieux avec moins de contrôle
+~ Il fallait renvoyer Joe
+~ La clé avait été volée
+> “What should I stop doing?” Elle a su poser la bonne question.
+
+## Un avantage, une limite
+
+| Style | Pratique quand | Dangereux quand |
+| autoritaire | il y a le feu | l’équipe en sait plus que le chef |
+| participatif | la décision engage tout le monde | il faut décider vite |
+| laisser-faire | l’équipe est experte | personne ne connaît le but |
+
+“**It depends on the situation**” n’est pas une réponse faible, si vous donnez ensuite les situations. C’est même la meilleure réponse.
+
+?! Donnez un conseil à Rupert, en 60 à 80 mots. Utilisez “should”, “instead of” et “trust”.
+> **Modèle.** Dear Rupert, you should stop visiting the accounts office every ten minutes. Each visit costs us five minutes of concentration, so the report moves backwards. Instead of checking every page, you could agree on a date and let us work. If there is a problem, we will tell you at once, I promise. People do their best work when they feel that you trust them. Overdraft may continue to visit, as he never asks questions.
+> Ce modèle fait 75 mots.
+
+?! Traduisez. 1. Un bon chef sait déléguer. 2. Elle a réussi à convaincre l’équipe. 3. Les salariés veulent des retours clairs, pas des ordres. 4. Il devrait faire confiance à ses collègues.
+> 1. A good leader knows how to delegate.
+> 2. She managed to convince the team.
+> 3. Employees want clear feedback, not orders.
+> 4. He should trust his colleagues.
+
+= Micromanagement : contrôle excessif des moindres détails.
+= Empowerment : fait de donner aux gens le pouvoir d’agir.
+= Feedback : retour sur le travail accompli. Le mot n’a pas de pluriel.
+
+!retenir Autocratic, democratic, laissez-faire, coaching. Micromanage : tout contrôler. Empower : donner du pouvoir. To manage to : réussir à. Le bon style dépend de la situation, à condition de dire laquelle.
+
+# Pourquoi se lever le lundi ? La motivation | 3
+
+Rupert colle une affiche : « Employee of the Month ». Premier gagnant : Overdraft, élu à l’unanimité. « He is always here, never complains, and brings his own lunch », lit Dolly. L’affiche disparaît le lendemain. La question, elle, reste.
+
+## L’argent, et puis ?
+
+| Anglais | Français |
+| to motivate | motiver |
+| a reward | une récompense |
+| a pay rise (UK), a raise (US) | une augmentation |
+| perks | des avantages, des à-côtés |
+| job satisfaction | la satisfaction au travail |
+| recognition | la reconnaissance |
+| a sense of purpose | le sentiment d’être utile |
+| boredom | l’ennui |
+| to be fed up with | en avoir assez de |
+
+Le psychologue **Frederick Herzberg** distingue deux familles. Certaines choses évitent la colère : un salaire correct, des locaux propres, des règles justes. D’autres donnent de l’élan : réussir, être reconnu, apprendre. Un bon salaire empêche de râler. Il ne suffit pas pour chanter.
+
+%pyramide Les besoins selon Maslow : be the best you can > feel respected > belong to a group > feel safe > eat and rest
+
+**Abraham Maslow** a décrit ces besoins en 1943. La pyramide elle-même a été dessinée plus tard, par d’autres. Et la réalité est moins sage : on peut avoir faim **et** vouloir du respect.
+
+? Selon Herzberg, que fait surtout un salaire correct ?
++ Il évite le mécontentement
+~ Il rend passionné
+~ Il remplace la reconnaissance
+> Les “hygiene factors” évitent la colère. Les “motivators” donnent envie.
+
+## Le désengagement a un nom
+
+Dans les grandes enquêtes internationales, seul un salarié sur cinq environ se dit vraiment engagé dans son travail. Les journaux inventent un mot par an pour le dire.
+
+| Mot | Ce qu’il décrit |
+| quiet quitting | faire son travail, rien de plus |
+| the Great Resignation | la vague de démissions de 2021 et 2022 |
+| presenteeism | être là, même malade, sans rien produire |
+| absenteeism | être souvent absent |
+
+!attention [Quiet quitting] “To quit” : démissionner. Le “quiet quitter” n’a pourtant pas démissionné. Il a cessé d’en faire trop. Pour les uns, c’est de la paresse. Pour les autres, c’est simplement respecter son contrat. Deux points de vue, un bon commentaire.
+
+!anglais [Two words on a yellow note] In a Leeds call centre, a manager had a budget of £20,000 to improve motivation. She bought headphones, chairs and a machine that made excellent hot chocolate. Six months later, a survey showed no change at all. Then, by accident, something happened. She started leaving yellow notes on desks. Each note contained one precise sentence: “You were very patient with the man who had lost his wife’s photographs.” She wrote five a day, and they cost her twenty minutes. Within a season, fewer people were leaving. Some had stuck the notes on their fridge at home. The hot chocolate machine, meanwhile, had broken down, and nobody had asked for a new one. Money matters, and it would be dishonest to pretend otherwise. But being seen, it seems, matters just as much, and it is far cheaper.
+
+| Anglais | Français |
+| headphones | un casque |
+| a survey | une enquête |
+| by accident | par hasard |
+| to stick, stuck | coller, collé |
+| to break down | tomber en panne |
+
+? Pourquoi les petits mots jaunes ont-ils marché ?
++ Ils étaient précis et montraient que le travail était vu
+~ Ils étaient en papier recyclé
+~ Ils remplaçaient les salaires
+> “One precise sentence.” Un merci précis vaut mieux qu’un bravo général.
+
+?! « Is money the best way to motivate employees? » Écrivez 120 à 150 mots.
+> **Modèle.** Money obviously matters. People work first of all to pay their rent and feed their families, and an unfair salary quickly destroys goodwill. A company that offers cakes instead of a pay rise will not keep its staff for long. However, once people earn enough to live decently, more money does not always mean more energy. The psychologist Frederick Herzberg noted that a good salary prevents anger rather than creating enthusiasm. What makes people proud is success, learning and recognition. In addition, big bonuses can have harmful effects: they may push salespeople to lie, or colleagues to compete instead of helping each other. I would therefore argue that fair pay is the foundation of motivation, but not the whole house. Employers should pay properly first, and then offer what cannot be printed on a payslip: trust, progress and a sincere thank you.
+> Ce modèle fait 142 mots.
+
+?! Traduisez. 1. Il en a assez de travailler sans reconnaissance. 2. Elle a demandé une augmentation. 3. La satisfaction au travail compte autant que le salaire.
+> 1. He is fed up with working without any recognition.
+> 2. She asked for a pay rise.
+> 3. Job satisfaction matters as much as pay.
+
+= Perks : avantages qui s’ajoutent au salaire.
+= Quiet quitting : fait de s’en tenir strictement à son travail.
+= Presenteeism : présence au travail sans efficacité, souvent malgré la maladie.
+
+!retenir Pay rise au Royaume-Uni, raise aux États-Unis. Herzberg : le salaire évite la colère, la reconnaissance donne l’élan. Quiet quitting : rien de plus que le contrat. Fair pay first, then trust.
+
+# Horaires : la semaine de quatre jours | 3
+
+Imogen propose un essai : quatre jours de travail, payés cinq. Rupert avale son thé de travers. « And on Friday, who answers the phone? » Tout le monde regarde Overdraft. Il est déjà en semaine de zéro jour.
+
+## Les mots du temps
+
+| Anglais | Français |
+| working hours | les horaires de travail |
+| full-time, part-time | à temps plein, à temps partiel |
+| flexible hours, flexitime | des horaires souples |
+| overtime | les heures supplémentaires |
+| a shift, night shift | une équipe, une équipe de nuit |
+| a break | une pause |
+| paid leave, annual leave | des congés payés |
+| parental leave | le congé parental |
+| a deadline | une date limite |
+| work-life balance | l’équilibre entre travail et vie privée |
+
+| Droit | Royaume-Uni | États-Unis |
+| Congés payés minimum | 28 jours, fériés compris | aucun au niveau fédéral |
+| Semaine | 48 h en moyenne, sauf accord écrit | pas de limite, mais 50 % de plus après 40 h |
+| Congé de naissance | payé en partie | 12 semaines sans salaire, pas pour tous |
+
+Le salarié britannique peut signer un papier pour dépasser 48 heures. On dit “to **opt out**”, choisir de sortir de la règle. Aux États-Unis, beaucoup d’entreprises offrent des congés, mais aucune loi fédérale ne les y oblige.
+
+? “He has opted out of the 48-hour limit.” Qu’a-t-il fait ?
++ Il a accepté par écrit de pouvoir travailler davantage
+~ Il a quitté son emploi
+~ Il a refusé toute heure supplémentaire
+> “To opt out” : se retirer d’une règle. “To opt in” : y adhérer.
+
+## Un essai grandeur nature
+
+En 2022, 61 entreprises britanniques, environ 2 900 salariés, ont testé la semaine de quatre jours pendant six mois. Même salaire, 80 % du temps, 100 % du résultat attendu : le modèle “**100-80-100**”. Presque toutes ont poursuivi après l’essai. Les salariés se disaient moins épuisés, et le chiffre d’affaires n’avait pas baissé en moyenne.
+
+%flux Le modèle 100-80-100 : 100% of the pay > 80% of the time > 100% of the output
+
+Une copie prudente ajoute une limite : ces entreprises étaient **volontaires**. Celles qui n’y croyaient pas n’ont pas participé. En anglais : “the sample was **self-selected**”.
+
+!anglais [What happened to Friday] The first Friday was strange. Imogen Hale woke up at seven, put on her suit, and remembered. For six weeks, the offices of Pemberton Kettles had been testing a shorter week. Meetings now lasted twenty minutes instead of sixty. People had stopped copying the whole company into their e-mails. Not everything was perfect, though. The orders team had to work in turns so that customers could still ring on Fridays, and two employees admitted that they were more tired, because five days of work had been squeezed into four. The factory, where a machine makes the same number of kettles per hour whatever happens, was not included at all. “It is unfair, and I know it,” says Imogen. “A free Friday is easy to give to people who type. We still have to invent one for people who weld.”
+
+| Anglais | Français |
+| to wake up | se réveiller |
+| in turns | à tour de rôle |
+| to squeeze | comprimer |
+| whatever happens | quoi qu’il arrive |
+| to weld | souder |
+
+? Quelle injustice Imogen reconnaît-elle ?
++ Les ouvriers de l’usine ne profitent pas de l’essai
+~ Les clients paient plus cher le vendredi
+~ Les réunions durent plus longtemps
+> “A free Friday is easy to give to people who type.” Un argument de justice sociale, rare dans les copies.
+
+?! « Would you support a four-day week in your company? » Écrivez 120 à 150 mots.
+> **Modèle.** The four-day week is an attractive idea. When 61 British companies tested it in 2022, most of them decided to continue, and employees said that they felt less exhausted. A shorter week also forces firms to ask a healthy question: which meetings are really useful? However, I would be careful before applying it everywhere. The companies in this trial had volunteered, so their success does not prove that every business can do the same. A nurse, a driver or a factory worker cannot simply work faster on Thursday. Unless more people are hired, somebody has to do the missing hours. If I ran a company, I would start with a six-month trial, measure the results honestly and discuss them with all the staff, including those who do not work at a desk. A free Friday should not become the privilege of those who already have the most comfortable jobs.
+> Ce modèle fait 149 mots.
+
+?! Traduisez. 1. Les heures supplémentaires sont payées 50 % de plus. 2. Elle travaille à temps partiel depuis la naissance de son fils. 3. La loi fédérale n’accorde aucun congé payé. 4. La date limite est vendredi à midi.
+> 1. Overtime is paid 50 per cent more.
+> 2. She has worked part-time since her son was born.
+> 3. Federal law does not provide any paid leave.
+> 4. The deadline is Friday at noon.
+
+= Work-life balance : équilibre entre travail et vie privée.
+= Overtime : heures supplémentaires.
+= Annual leave : congés payés annuels, au Royaume-Uni. On dit vacation aux États-Unis.
+
+!retenir Full-time, part-time, overtime, shift, annual leave. Royaume-Uni : 28 jours de congés. États-Unis : aucun minimum fédéral. 100-80-100 : même salaire, moins de temps, même résultat. L’essai de 2022 : 61 entreprises, toutes volontaires.
+
+# Au bureau, à la maison, entre les deux | 3
+
+Visioconférence du mardi. Rupert parle dix minutes, micro coupé. Personne n’ose le lui dire. « You are on mute », écrit enfin Priya. Il recommence tout. C’est moins bien. Le travail à distance a créé de nouveaux silences.
+
+## Trois manières de travailler
+
+| Anglais | Français |
+| remote work, working from home (WFH) | le télétravail |
+| hybrid work | le travail hybride |
+| on site, in the office | sur place |
+| to commute | faire le trajet domicile-travail |
+| a commuter | un navetteur, une navetteuse |
+| to return to the office | revenir au bureau |
+| a video call | un appel vidéo |
+| to be on mute | avoir le micro coupé |
+
+Au début de 2025, 28 % des actifs britanniques travaillaient de façon hybride. Mais tout le monde n’a pas la même chance.
+
+%barres Travail hybride au Royaume-Uni, début 2025 : Degree holders 41 % > All workers 28 % > Earning under £20,000 8 % > No qualifications 4 %
+
+Le télétravail suit le diplôme et le salaire. Une caissière, un maçon ou une infirmière ne travaillent pas depuis leur cuisine. Cette phrase, chiffrée, vaut un paragraphe : “Remote work is **a privilege of the qualified**.”
+
+? Quel argument ce graphique permet-il ?
++ Le télétravail profite surtout aux plus diplômés
+~ Le télétravail a disparu
+~ Les salaires baissent avec les diplômes
+> 41 % des diplômés contre 4 % des personnes sans diplôme : dix fois plus.
+
+## Le pour et le contre
+
+| Advantages | Drawbacks |
+| no commute | loneliness |
+| fewer interruptions | blurred boundaries |
+| wider choice of jobs | fewer chance meetings |
+| lower office costs | harder for newcomers |
+
+“**Blurred boundaries**” : des frontières floues entre vie privée et travail. “The **right to disconnect**” : le droit à la déconnexion. La France l’a inscrit dans la loi en 2017, l’Australie en 2024.
+
+!anglais [Learning by listening] When Louison Perret joined Pemberton Kettles, her manager worked from home three days a week. On paper, nothing was missing: she had a laptop, a password and a list of tasks. What she did not have was the sound of other people working. In an office, a beginner learns by accident. She hears how a colleague calms an angry customer, or why an invoice is refused. At home, she must first know what to ask, and that is precisely what beginners do not know. After a month, she suggested a simple rule. On Tuesdays, everyone comes in, and nobody holds a video call. The rest of the week, people work where they work best. Since then, the kettle has been boiling non-stop every Tuesday, and so have the conversations. Not all of them are about accounts. That, Louison says, is the point.
+
+| Anglais | Français |
+| a laptop | un ordinateur portable |
+| to calm | calmer |
+| precisely | justement |
+| non-stop | sans arrêt |
+| that is the point | c’est tout l’intérêt |
+
+? Pourquoi le télétravail est-il plus difficile pour une débutante ?
++ Elle ne sait pas encore quelles questions poser
+~ Elle n’a pas d’ordinateur
+~ Elle déteste le thé
+> “She must first know what to ask, and that is precisely what beginners do not know.”
+
+## Le bras de fer du retour
+
+Depuis 2023, plusieurs grands groupes américains ont exigé un retour au bureau, parfois cinq jours sur cinq. On parle de “**return-to-office mandates**”. Les patrons invoquent la créativité et l’esprit d’équipe. Les salariés répondent par les trajets, les enfants, et parfois la démission.
+
+?! Écrivez une note de 100 à 120 mots au personnel de bureau : à partir du 1er avril 2027, tout le monde vient le mardi, deux autres jours au choix, retour d’expérience en juin.
+> **Modèle.** To: Office staff
+> From: Imogen Hale, Human Resources
+> Date: 8 March 2027
+> Subject: New rules for hybrid work
+> From 1 April 2027, office staff will be able to work from home two days a week.
+> Tuesday will be our common day: everyone is expected to come in, so that teams can meet and new colleagues can learn from others. You may choose two more office days with your line manager.
+> Please send me your choice by 22 March. If you have a personal constraint, such as childcare, let me know and we will find a solution.
+> We will review these rules together in June. Until then, your comments are welcome at any time.
+> Thank you for your cooperation.
+> Ce modèle fait 118 mots.
+
+?! « Does working from home make us lonely? » Donnez votre avis en 100 à 120 mots.
+> **Modèle.** Working from home saves time and money, and many people concentrate better without colleagues around them. Parents can also have dinner with their children instead of sitting on a train. Nevertheless, there is a hidden price. A video call is useful for sharing information, but it rarely creates friendship. Jokes, advice and small acts of kindness tend to happen between two meetings, near the coffee machine. People who live alone may go a whole day without hearing a real voice. In my view, the answer is balance rather than nostalgia. Two or three days together, with real conversations instead of silent screens, seem enough to keep a team alive and its members sane.
+> Ce modèle fait 113 mots.
+
+= Hybrid work : travail partagé entre le bureau et la maison.
+= Commuter : personne qui fait chaque jour le trajet entre son domicile et son travail.
+= Right to disconnect : droit de ne pas répondre hors du temps de travail.
+
+!retenir Remote, hybrid, on site. To commute : faire la navette. Royaume-Uni, début 2025 : 28 % d’hybrides, 41 % des diplômés, 4 % des sans-diplôme. Le télétravail aide ceux qui savent déjà, moins ceux qui débutent.
+
+# Contrats : de la vie entière à l’heure près | 3
+
+Le cousin de Dolly livre des repas à vélo. Il n’a ni patron, ni bureau, ni salaire fixe. « I am my own boss », dit-il. Puis son téléphone sonne : une application lui donne deux minutes pour accepter une course. « Well, almost. »
+
+## Du plus stable au plus fragile
+
+%pyramide La stabilité de l’emploi : permanent contract > fixed-term contract > temporary agency work > zero-hours contract > gig work
+
+| Anglais | Français |
+| a permanent contract | un CDI |
+| a fixed-term contract | un CDD |
+| a temp, temp agency | un intérimaire, une agence d’intérim |
+| a zero-hours contract | un contrat sans heures garanties |
+| the gig economy | l’économie des petits boulots en ligne |
+| a freelancer | un indépendant |
+| job security | la sécurité de l’emploi |
+| precarious work | le travail précaire |
+| to make ends meet | joindre les deux bouts |
+
+Avec un “**zero-hours contract**”, l’employeur ne garantit aucune heure. En août 2026, un record a été relevé au Royaume-Uni : environ **1,24 million** de personnes ont un contrat de ce type. Une loi de 2025 prévoit, à partir de 2027, le droit de se voir proposer des heures garanties après une période régulière.
+
+? “I never know how many hours I will get next week.” Quel contrat a cette personne ?
++ a zero-hours contract
+~ a permanent full-time contract
+~ a fixed-term contract
+> Zéro heure garantie. Certaines semaines, trente. D’autres, aucune.
+
+## Salarié, indépendant, ou ni l’un ni l’autre ?
+
+En février 2021, la **Cour suprême** britannique a jugé que des chauffeurs d’**Uber** étaient des “**workers**”, et non de vrais indépendants. Ils avaient donc droit au salaire minimum et aux congés payés. Le droit britannique connaît en effet trois cases, là où beaucoup de pays n’en ont que deux.
+
+| Statut | Protection |
+| employee | complète, dont le licenciement abusif |
+| worker | salaire minimum, congés payés |
+| self-employed | presque aucune, mais grande liberté |
+
+!attention [Employment at will] Aux États-Unis, dans presque tous les États, l’employeur peut mettre fin au contrat à tout moment, sans motif, sauf discrimination. Le salarié aussi peut partir sur-le-champ. On dit “employment **at will**”. Au Royaume-Uni, la protection contre le licenciement abusif commence après six mois, depuis le 1er janvier 2027.
+
+!anglais [Boss for two minutes] Ravi delivers dinners in Leeds. The app calls him a “partner”. He pays for his bicycle, his phone and his raincoat. On a good Friday, he earns £90. On a sunny Monday, when people cook in their gardens, he earns £11. He likes the freedom: he can study in the morning, and no one asks why he is late. What he fears is silence. When he broke his wrist in November, the app did not sack him. It simply stopped ringing. No sick pay arrived, because partners do not fall ill. Supporters of the gig economy say that it opens doors to students, parents and newcomers. Its critics answer that the risk has moved from the company to the cyclist. Both are describing Ravi. He would like to keep the open door, he says, and add a roof.
+
+| Anglais | Français |
+| to deliver | livrer |
+| to sack (UK), to fire (US) | renvoyer |
+| to fear | redouter |
+| sick pay | les indemnités de maladie |
+| a wrist | un poignet |
+
+? Que veut dire la dernière image, “keep the open door and add a roof” ?
++ Garder la liberté, mais avec une protection
+~ Acheter une maison à Leeds
+~ Quitter l’application
+> La porte ouverte : l’accès facile au travail. Le toit : la protection sociale. Expliquer une image rapporte des points.
+
+?! « Is the gig economy an opportunity or a trap for young workers? » Écrivez 130 à 150 mots.
+> **Modèle.** For a student, delivering meals can be a real opportunity. There is no interview, no timetable and no boss looking over your shoulder. You can work on Friday night and revise on Saturday morning. The gig economy also helps people who are often rejected elsewhere, such as newcomers who do not speak the language well. However, this freedom has a price. Gig workers usually have no guaranteed income and no sick pay, and an app can stop sending them orders without explanation. What is acceptable for a few months may become a trap after a few years, when you want to rent a flat or start a family. I believe that the solution is not to ban these jobs but to protect the people who do them. In 2021, the UK Supreme Court gave Uber drivers the right to a minimum wage. It was a step in the right direction.
+> Ce modèle fait 150 mots.
+
+?! Traduisez. 1. Elle a enfin obtenu un CDI. 2. Beaucoup de familles ont du mal à joindre les deux bouts. 3. Il a été licencié sans raison. 4. Ces livreurs n’ont pas droit aux indemnités de maladie.
+> 1. She has finally got a permanent contract.
+> 2. Many families struggle to make ends meet.
+> 3. He was dismissed for no reason.
+> 4. These delivery riders are not entitled to sick pay.
+
+= Zero-hours contract : contrat qui ne garantit aucune heure de travail.
+= Gig economy : économie des missions courtes, souvent confiées par une application.
+= Employment at will : aux États-Unis, contrat que chacun peut rompre à tout moment.
+
+!retenir Permanent, fixed-term, temporary, zero-hours, gig. Royaume-Uni : 1,24 million de contrats zéro heure en 2026. Uber, 2021 : les chauffeurs sont des workers. To make ends meet : joindre les deux bouts. To be entitled to : avoir droit à.
+
+# Combien vaut une heure ? Salaires et écarts | 3
+
+Deux affiches côte à côte au pub : « Cook wanted, £13 an hour » et « Cook wanted, competitive salary ». Dolly traduit la seconde pour Louison. « Competitive means they would rather not say. »
+
+## Le vocabulaire de la paie
+
+| Anglais | Français |
+| a wage, wages | un salaire à l’heure ou à la semaine |
+| a salary | un salaire annuel |
+| gross pay, net pay | salaire brut, salaire net |
+| a payslip | une fiche de paie |
+| take-home pay | ce qui reste vraiment |
+| the minimum wage | le salaire minimum |
+| a pay gap | un écart de salaire |
+| a pay freeze | un gel des salaires |
+| the cost of living | le coût de la vie |
+
+Les Anglais annoncent un salaire **par an** : “She earns £32,000 a year.” Les Américains aussi, sauf pour les emplois payés à l’heure. Annoncer un salaire mensuel surprend. Pensez à convertir.
+
+## Deux pays, deux planchers
+
+| | Royaume-Uni | États-Unis |
+| Nom | National Living Wage | federal minimum wage |
+| Montant | £12.71, puis £13.21 en avril 2027 | $7.25 |
+| Dernière hausse | chaque année en avril | 24 juillet 2009 |
+| Exception | taux plus bas avant 21 ans | 30 États paient davantage |
+
+Le minimum fédéral américain n’a pas bougé depuis 2009. Avec la hausse des prix, il achète donc chaque année un peu moins. Trente États ont fixé un plancher plus élevé. Le reste du pays regarde.
+
+? Pourquoi dit-on que le minimum fédéral américain “has been shrinking” ?
++ Le montant ne bouge pas, mais les prix montent
+~ Le Congrès le baisse chaque année
+~ Il est payé en petites pièces
+> “To shrink” : rétrécir. En pouvoir d’achat, “purchasing power”, il rétrécit.
+
+## L’écart entre les femmes et les hommes
+
+En avril 2026, l’écart de salaire horaire médian au Royaume-Uni était de **12,3 %** pour l’ensemble des salariés, et de **6,8 %** pour les temps pleins. La différence entre les deux chiffres raconte quelque chose : les femmes travaillent plus souvent à temps partiel, et ces emplois sont moins bien payés.
+
+%barres Écart de salaire femmes-hommes au Royaume-Uni, avril 2026 : All employees 12,3 % > Full-time employees 6,8 %
+
+!attention [Pay gap, equal pay] “**Equal pay**” : à travail égal, salaire égal. C’est la loi depuis 1970 au Royaume-Uni. “**Gender pay gap**” : la différence moyenne entre toutes les femmes et tous les hommes. Une entreprise peut respecter la première et afficher un grand écart, si ses chefs sont des hommes et ses assistantes des femmes. “The **glass ceiling**” : le plafond de verre.
+
+!anglais [Three percentage points and a pram] When Ellen and Mark left university, they earned exactly the same salary. Ten years later, he earns £9,000 more. Nobody ever decided it. There was no meeting, no letter and no villain. First, their daughter was born, and Ellen took nine months off. Then she came back three days a week, because the nursery closed at six. The interesting projects went to people who could stay until seven. When a manager’s job became free, she was told that it was “not really a part-time role”. Mark, who had become a father on the very same day, was congratulated and promoted. Economists have a name for this: the motherhood penalty. Laws on equal pay cannot do much about it, since no law was broken. Nurseries, longer leave for fathers and managers who dare to share a job might do more. So would a simple question: why not him?
+
+| Anglais | Français |
+| a pram | un landau |
+| a nursery | une crèche |
+| a villain | un méchant |
+| to be promoted | être promu |
+| the motherhood penalty | la pénalité liée à la maternité |
+
+? Selon le texte, pourquoi la loi sur l’égalité salariale ne suffit-elle pas ?
++ L’écart vient de petites décisions, dont aucune n’est illégale
+~ La loi n’existe pas au Royaume-Uni
+~ Ellen a refusé un poste
+> “No law was broken.” L’écart se construit pas à pas.
+
+?! « How can companies reduce the gender pay gap? » Écrivez 130 à 150 mots.
+> **Modèle.** The first step is to measure the gap honestly. In the United Kingdom, companies with at least 250 employees have had to publish their figures since 2017, and nobody likes to be last in the class. However, publishing is not enough. In April 2026, the gap was still 12.3 per cent for all employees, mainly because many women work part-time in badly paid jobs. Firms should therefore look at the moments when careers separate. They could offer senior positions on a part-time basis, encourage fathers to take longer leave, and check that people who come back after a birth are offered interesting projects. Clear salary scales would also help, as those who dare not negotiate are often the ones who lose. None of these measures is expensive. What they require is attention, year after year, and leaders who are ready to be judged on the results.
+> Ce modèle fait 146 mots.
+
+?! Traduisez. 1. Le coût de la vie augmente plus vite que les salaires. 2. Elle gagne 36 000 livres par an. 3. Le salaire minimum fédéral n’a pas bougé depuis 2009. 4. L’écart s’est réduit, mais il n’a pas disparu.
+> 1. The cost of living is rising faster than wages.
+> 2. She earns £36,000 a year.
+> 3. The federal minimum wage has not changed since 2009.
+> 4. The gap has narrowed, but it has not disappeared.
+
+= Take-home pay : somme qui reste au salarié après les retenues.
+= Gender pay gap : écart moyen de salaire entre les femmes et les hommes.
+= Glass ceiling : barrière invisible qui bloque l’accès aux postes élevés.
+
+!retenir Wage à l’heure, salary à l’année. Royaume-Uni : £12.71, puis £13.21 en avril 2027. États-Unis : $7.25 depuis 2009. Pay gap : 12,3 % au total, 6,8 % à temps plein. Equal pay est une règle, pay gap une moyenne.
+
+# Recruter : CV, entretien et poignée de main | 3
+
+Imogen reçoit 140 candidatures pour un poste. L’une est écrite au dos d’un menu. Une autre commence par « Dear Sir or Madman ». Louison relit aussitôt sa propre lettre, rangée dans un tiroir, avec une sueur froide.
+
+## Du besoin au premier jour
+
+%flux Le chemin d’un recrutement : job description > advert > applications > shortlist > interviews > offer > first day
+
+| Anglais | Français |
+| a vacancy | un poste à pourvoir |
+| a job advert | une offre d’emploi |
+| to apply for a job | postuler |
+| an applicant, a candidate | un candidat |
+| a CV (UK), a résumé (US) | un CV |
+| a cover letter | une lettre de motivation |
+| to shortlist | présélectionner |
+| a job interview | un entretien d’embauche |
+| skills | des compétences |
+| a degree | un diplôme universitaire |
+| a probation period | une période d’essai |
+| references | des recommandations |
+
+!attention [Formation, experience] « Une formation » se dit “**training**” ou “a course”, jamais “a formation”. « De l’expérience » : “**experience**”, sans “s” et sans article. “Experiences”, au pluriel, ce sont des aventures vécues.
+
+## Un CV sans photo
+
+Au Royaume-Uni et aux États-Unis, on ne met **ni photo, ni âge, ni situation de famille** sur un CV. Ces informations pourraient conduire à une discrimination. Depuis l’**Equality Act 2010**, le droit britannique protège neuf caractéristiques, dont l’âge, le sexe, l’origine, la religion et le handicap.
+
+| À faire | À éviter |
+| deux pages au plus, une seule aux États-Unis | une photo souriante |
+| des verbes d’action : led, created, reduced | « I am a perfectionist » |
+| des résultats chiffrés | « good level in English » |
+| le nom des diplômes traduit | des sigles français |
+
+? Quelle ligne de CV est la plus convaincante ?
++ Reduced invoicing errors by 30% in six months.
+~ I am motivated and dynamic.
+~ I was responsible of invoices.
+> Un verbe d’action, un chiffre, une durée. Et l’on dit “responsible **for**”.
+
+!anglais [The interview question nobody expects] Large companies now receive so many applications that a computer often reads them first. It looks for keywords, gives a score and moves on. Candidates have learnt to reply with the same weapon, and artificial intelligence writes perfect letters for perfect strangers. As a result, recruiters are going back to an old-fashioned tool: conversation. Imogen Hale has a favourite question. “Tell me about something you know how to repair.” Some candidates talk about a bicycle. Others describe a friendship, a budget or a recipe. There is no right answer, but there is always a story, and no machine has prepared it. Last year, she hired a young man who had once repaired an accordion with a kettle spring. He had never worked in a factory. He has not yet met a problem that frightened him.
+
+| Anglais | Français |
+| a keyword | un mot-clé |
+| a weapon | une arme |
+| old-fashioned | démodé, à l’ancienne |
+| a spring | un ressort |
+| to frighten | effrayer |
+
+? Pourquoi les recruteurs reviennent-ils à la conversation ?
++ Les lettres écrites par l’IA se ressemblent toutes
+~ Les ordinateurs sont en panne
+~ Les accordéons sont à la mode
+> “Artificial intelligence writes perfect letters for perfect strangers.”
+
+## Les questions classiques
+
+| Exemple en anglais | Ce que l’on veut savoir |
+| Tell me about yourself. | savez-vous résumer ? |
+| What are your strengths and weaknesses? | vous connaissez-vous ? |
+| Why should we hire you? | avez-vous compris le poste ? |
+| Where do you see yourself in five years? | allez-vous rester ? |
+
+?! Rédigez une offre d’emploi de 90 à 110 mots pour Pemberton : aide-comptable, temps plein, français souhaité, 28 000 livres par an, candidatures avant le 30 avril 2027.
+> **Modèle.** Accounts assistant, full-time, Saltmere
+> Pemberton Kettles has been making kettles since 1921. We are looking for an accounts assistant to join our friendly finance team of four.
+> You will process invoices, contact customers about late payments and help to prepare the monthly accounts. You are accurate, curious and comfortable with spreadsheets. Previous experience would be welcome, but we provide full training. A good level of French would be an advantage.
+> We offer a salary of £28,000 a year, 28 days of holiday and excellent scones on Thursdays.
+> To apply, please send your CV and a short letter to Imogen Hale by 30 April 2027.
+> Ce modèle fait 104 mots.
+
+?! « Should companies use artificial intelligence to choose candidates? » Écrivez 100 à 120 mots.
+> **Modèle.** When a firm receives thousands of applications, software can save a great deal of time. It never gets tired, and it treats the first letter and the last in the same way. However, a program learns from the past. If a company has mainly hired men for thirty years, the machine may conclude that men are better, and nobody will notice. Moreover, unusual candidates, who often bring fresh ideas, rarely use the expected keywords. In my opinion, AI can help to sort simple information, such as a required licence, but a human being should always make the final decision and be able to explain it. Being rejected is unpleasant. Being rejected by a machine without any reason is worse.
+> Ce modèle fait 119 mots.
+
+= Shortlist : liste des candidats retenus pour un entretien.
+= Cover letter : lettre de motivation.
+= Skills : compétences.
+
+!retenir Apply for a job, be shortlisted, attend an interview, be hired. Ni photo ni âge sur un CV anglais. Training, pas formation. Experience sans s. Des verbes d’action et des chiffres.
+
+# Tous différents, tous à table : la diversité | 3
+
+Photo de groupe pour le site : huit hommes en costume gris devant une bouilloire. Imogen demande : « Do you notice anything? » Rupert regarde longtemps. « The kettle is crooked? »
+
+## Trois mots, trois idées
+
+| Mot | Image |
+| diversity | tout le monde est invité à la fête |
+| equity | chacun reçoit de quoi s’y rendre |
+| inclusion | chacun est invité à danser |
+
+“**Equality**” : la même chose pour tous. “**Equity**” : ce qu’il faut à chacun pour arriver au même endroit. Attention, en finance, “equity” veut dire capitaux propres. Le contexte vous sauvera.
+
+| Anglais | Français |
+| a bias, unconscious bias | un préjugé, un biais inconscient |
+| to discriminate against | discriminer |
+| a disability, disabled | un handicap, handicapé |
+| a minority | une minorité |
+| a role model | un modèle à suivre |
+| to level the playing field | donner à tous les mêmes chances |
+| a quota | un quota |
+| affirmative action (US) | la discrimination positive |
+| tokenism | la diversité de façade |
+
+“**Tokenism**” : on nomme une seule personne différente pour faire joli sur la photo. C’est le greenwashing de la diversité. La comparaison est bienvenue dans une copie.
+
+? “She was the token woman on the board.” Que laisse entendre la phrase ?
++ Elle avait été nommée pour l’image, sans réel pouvoir
+~ Elle présidait le conseil
+~ Elle payait avec des jetons
+> “A token” : un jeton, un symbole. “A token gesture” : un geste symbolique.
+
+## Un débat américain, un débat britannique
+
+Aux États-Unis, la “**DEI**” (diversity, equity and inclusion) a connu une forte poussée après 2020, puis un reflux. En juin 2023, la Cour suprême a interdit de tenir compte de l’origine dans l’admission à l’université. En janvier 2025, le président Trump a mis fin aux programmes de DEI de l’administration fédérale. Plusieurs grands groupes ont ensuite réduit ou rebaptisé les leurs. D’autres ont continué.
+
+Au Royaume-Uni, l’**Equality Act 2010** reste la base. Dans les conseils des 350 plus grandes sociétés cotées, les femmes occupent 43 % des sièges, mais 8 % seulement des postes de CEO.
+
+%barres Femmes dans les 350 grandes sociétés de Londres, 2026 : On boards 43 % > As chairs 17 % > As CEOs 8 %
+
+!anglais [Behind the curtain] In the 1950s, almost all the musicians in the great American orchestras were men. Conductors swore that they simply chose the best. Then some orchestras tried something new. Candidates played behind a curtain, on a carpet, so that nobody could hear the sound of high heels. Over the following decades, the number of women rose sharply. How much of this was due to the curtain is still discussed, because more women were also studying music. The idea has nevertheless travelled. Today, some companies remove names and addresses from CVs before reading them. It is a simple trick with a limit: sooner or later, the curtain opens. A person who has been chosen fairly must also be welcomed fairly. Opening the door takes a morning. Making sure that people want to stay takes much longer.
+
+| Anglais | Français |
+| a curtain | un rideau |
+| a conductor | un chef d’orchestre |
+| to swear, swore, sworn | jurer |
+| high heels | des talons hauts |
+| sooner or later | tôt ou tard |
+
+? Quelle limite du rideau l’auteur souligne-t-il ?
++ Il aide à recruter justement, mais pas à bien accueillir
+~ Il abîme les instruments
+~ Il ne sert qu’aux hommes
+> “A person who has been chosen fairly must also be welcomed fairly.”
+
+?! « Are quotas a good way to promote diversity? » Écrivez 130 à 150 mots, en restant nuancé.
+> **Modèle.** Quotas have one great advantage: they work quickly. When a country requires a certain share of women on company boards, the figures change within a few years, whereas goodwill alone may take half a century. Quotas also force recruiters to look beyond their usual friends, and they discover talented people who had always been there. However, this solution has drawbacks. Those who are appointed may be suspected of owing their job to a rule rather than to their skills, which is both unfair and unpleasant. Besides, changing the board does not always change the workshop. In Britain, women hold 43 per cent of the seats on the boards of the largest companies, but only 8 per cent of these firms are led by a woman. I would say that quotas can open a door that has been closed for too long. They should remain temporary, and come with proper training.
+> Ce modèle fait 150 mots.
+
+?! Traduisez. 1. Il est illégal de discriminer une personne à cause de son âge. 2. Nos préjugés sont souvent inconscients. 3. Les équipes variées prennent parfois de meilleures décisions.
+> 1. It is illegal to discriminate against someone because of their age.
+> 2. Our biases are often unconscious.
+> 3. Diverse teams sometimes make better decisions.
+
+= Bias : préjugé ou penchant qui fausse un jugement.
+= Tokenism : diversité de façade, limitée à un symbole.
+= DEI : aux États-Unis, politiques de diversité, d’équité et d’inclusion.
+
+!retenir Diversity : être invité. Inclusion : être écouté. Equality donne la même chose, equity ce qu’il faut. Equality Act 2010. États-Unis : arrêt de 2023, reflux de la DEI depuis 2025. Tokenism : la diversité pour la photo.
+
+# Parler d’une seule voix : les syndicats | 3
+
+Gareth Llewellyn a une voix de basse et un carnet rouge. Il représente les ouvriers depuis vingt-six ans. Rupert et lui se disputent chaque mois, puis regardent le rugby ensemble. « We are on opposite sides of the table », explique Gareth, « but it is the same table. »
+
+## Les mots du dialogue social
+
+| Anglais | Français |
+| a trade union (UK), a labor union (US) | un syndicat |
+| a union representative, a shop steward | un délégué syndical |
+| to join a union | adhérer à un syndicat |
+| membership | l’adhésion, le nombre de membres |
+| collective bargaining | la négociation collective |
+| to reach an agreement | parvenir à un accord |
+| a grievance | une réclamation |
+| management | la direction |
+| the workforce | l’ensemble des salariés |
+
+!attention [Syndicate] “A **syndicate**” n’est pas un syndicat. C’est un groupement d’entreprises ou de personnes, parfois mafieux. “The crime syndicate asked for a pay rise” : une phrase à ne pas écrire par erreur.
+
+## De Tolpuddle à aujourd’hui
+
+En 1834, six ouvriers agricoles de **Tolpuddle**, un village anglais, sont envoyés au bagne en Australie. Leur crime : avoir juré de se défendre ensemble. L’indignation est si forte qu’on finit par les gracier. On les appelle les “Tolpuddle Martyrs”.
+
+Au XXe siècle, les syndicats britanniques deviennent très puissants. Dans les années 1980, **Margaret Thatcher** réduit leur pouvoir. La longue grève des mineurs de 1984 et 1985 se termine par leur défaite. Aux États-Unis, la loi **Taft-Hartley** de 1947 a permis à chaque État d’adopter des règles dites “right-to-work” : personne n’est obligé de cotiser au syndicat de son entreprise.
+
+%barres Salariés syndiqués aujourd’hui : UK public sector 48,5 % > UK all employees 22,4 % > UK private sector 12,1 % > US all employees 10,0 %
+
+? Que montre surtout ce graphique ?
++ Le syndicalisme résiste dans le secteur public et reste faible ailleurs
+~ Les syndicats américains sont les plus forts
+~ Tous les salariés privés sont syndiqués
+> Près d’un agent public britannique sur deux, contre un salarié du privé sur huit environ.
+
+!anglais [Why the young are knocking again] For forty years, trade unions seemed to belong in a museum, next to the coal lamp and the typewriter. Then something changed. In 2021 and 2022, workers at a coffee chain in Buffalo and at a huge warehouse in New York voted to form unions, to the surprise of their employers and, frankly, of everybody else. Many of the organisers were under thirty. They had degrees, student debt and unpredictable hours. They did not sing old songs; they made short videos. Has the tide turned? Not yet. Winning a vote is one thing, and signing a contract is another: companies have good lawyers and plenty of time. In both Britain and America, membership is still far below its peak. Yet the young have rediscovered an old piece of arithmetic. One person who complains is a problem. A thousand people who complain are a negotiation.
+
+| Anglais | Français |
+| to belong in | avoir sa place dans |
+| frankly | franchement |
+| an organiser | un militant, un organisateur |
+| the tide has turned | le vent a tourné |
+| the peak | le sommet |
+
+? Quelle nuance l’auteur ajoute-t-il à l’enthousiasme ?
++ Le nombre de membres reste loin de son sommet
+~ Les jeunes détestent les vidéos
+~ Les avocats soutiennent les salariés
+> “Has the tide turned? Not yet.”
+
+?! « Do we still need trade unions in the 21st century? » Écrivez 130 à 150 mots.
+> **Modèle.** Some think that trade unions belong to the past. Factories have closed, laws protect employees, and many young graduates prefer to negotiate alone. The figures seem to confirm this view: only 22 per cent of British employees and 10 per cent of American workers are union members today. However, new jobs have created new problems. A delivery rider who is managed by an app has nobody to talk to, and a cleaner on a zero-hours contract will rarely dare to complain. For them, speaking with one voice remains the only way to be heard. Unions must nevertheless adapt. They should use modern tools, welcome freelancers and accept that not every disagreement requires a strike. In my opinion, a company also has something to gain, since a clear agreement with an honest representative is better than silent anger. The table is still useful, even if the people around it have changed.
+> Ce modèle fait 150 mots.
+
+?! Traduisez. 1. La direction et les syndicats sont parvenus à un accord. 2. Un salarié britannique sur cinq environ est syndiqué. 3. Le nombre d’adhérents baisse depuis les années 1980.
+> 1. Management and unions have reached an agreement.
+> 2. About one British employee in five is a union member.
+> 3. Membership has been falling since the 1980s.
+
+= Trade union : syndicat de salariés, au Royaume-Uni. Labor union aux États-Unis.
+= Collective bargaining : négociation menée au nom de tous les salariés.
+= Shop steward : délégué syndical élu par ses collègues.
+
+!retenir Trade union au Royaume-Uni, labor union aux États-Unis. Syndicate est un faux ami. Royaume-Uni : 22,4 %, dont 48,5 % dans le public. États-Unis : 10 %. Collective bargaining, to reach an agreement.
+
+# La grève, puis la poignée de main | 3
+
+Un matin, un piquet devant l’usine. Il pleut. Winifred sort avec une bouilloire et douze tasses. « You may be on strike », dit-elle à Gareth, « but nobody at my gate goes without tea. » Rupert soupire. On négocie mieux au chaud.
+
+## Quand on ne s’entend plus
+
+| Anglais | Français |
+| a strike, to go on strike | une grève, faire grève |
+| a walkout | un débrayage |
+| industrial action | un mouvement social |
+| a ballot | un vote à bulletin secret |
+| a picket line | un piquet de grève |
+| to call off a strike | annuler une grève |
+| a stoppage | un arrêt de travail |
+| a dispute | un conflit |
+| a deadlock | une impasse |
+| demands | des revendications |
+
+Au Royaume-Uni, un syndicat ne peut pas appeler à la grève sur un simple coup de colère. Il doit d’abord organiser un **vote par bulletin** et prévenir l’employeur. En France, le droit de grève est individuel et figure dans la Constitution. Une comparaison simple, qui plaît.
+
+!attention [Strike] “To strike, struck, struck” : frapper. “To strike a deal” : conclure un accord. “A striking example” : un exemple frappant. “A strike” peut aussi être une frappe militaire. Regardez toujours les voisins du mot.
+
+? “The union has called off Friday’s strike.” Que se passe-t-il vendredi ?
++ Rien : la grève est annulée
+~ La grève commence
+~ La grève est reportée d’une semaine
+> “To call off” : annuler. “To call for” : appeler à.
+
+## Négocier, une danse en cinq pas
+
+%flux Vers l’accord : listen > find common ground > make an offer > make a concession > shake hands
+
+| Exemple en anglais | Français |
+| We are prepared to offer… | nous sommes prêts à offrir… |
+| That is out of the question. | c’est hors de question. |
+| What if we…? | et si nous… ? |
+| Let us meet halfway. | coupons la poire en deux. |
+| We have reached a deadlock. | nous sommes dans l’impasse. |
+| It is a win-win situation. | tout le monde y gagne. |
+
+Une bonne négociation cherche les **intérêts** derrière les **positions**. Position : « nous voulons 6 % ». Intérêt : « les loyers ont augmenté ». Une fois l’intérêt connu, plusieurs solutions apparaissent : une prime de logement, un autre calendrier, un parking gratuit.
+
+!anglais [Eleven days in October] It started with a clock. Pemberton Kettles had bought a new machine that counted every pause to the second. On the first evening, a welder discovered that he had “lost” four minutes in the toilet. By Friday, three quarters of the factory staff had voted to strike. Management said that the machine was only there to improve safety. The union said that it was there to humiliate people. Both, perhaps, believed it. For eleven days, no kettles left Saltmere, and nobody earned a penny. Then the chair invited each side to her kitchen, separately at first. Management feared delays; workers feared being watched. Once this had been said aloud, the solution was almost boring. The clock now counts the machine’s pauses, not the people’s. “It cost us £200,000,” says Priya Nair, “to learn that we should have asked before we bought it.”
+
+| Anglais | Français |
+| to humiliate | humilier |
+| a welder | un soudeur |
+| aloud | à voix haute |
+| to be watched | être surveillé |
+| a delay | un retard |
+
+? Quel était le véritable intérêt des ouvriers ?
++ Ne pas être surveillés comme des machines
+~ Obtenir une nouvelle horloge
+~ Travailler dans une cuisine
+> “Workers feared being watched.” Derrière la position, un intérêt.
+
+!attention [Delay] “A **delay**” : un retard. « Un délai » se dit “a **deadline**” (la date limite) ou “a **period of time**”. “We apologise for the delay” : veuillez excuser ce retard.
+
+?! Rédigez, en 90 à 110 mots, la note qui annonce la fin de la grève à tout le personnel : accord signé le 16 octobre, reprise le lundi 19, le compteur ne mesure plus les personnes, comité de suivi avec deux ouvriers.
+> **Modèle.** To: All staff
+> From: Winifred Pemberton, Chair
+> Date: 16 October
+> Subject: End of the strike
+> I am pleased to announce that management and the union signed an agreement this morning. Work will start again on Monday 19 October.
+> From now on, the new clock will only measure the machine’s pauses. It will no longer record any information about individuals. A small committee, including two factory workers, will check how the system is used and will report every three months.
+> These eleven days have been difficult for all of us. Thank you to everyone who kept talking. Tea and scones will be served in the canteen at 8 a.m.
+> Ce modèle fait 109 mots.
+
+?! Traduisez. 1. Les conducteurs font grève depuis trois jours. 2. Le syndicat demande une hausse de 5 %. 3. Les négociations sont dans l’impasse. 4. Les deux camps ont fait des concessions.
+> 1. The drivers have been on strike for three days.
+> 2. The union is asking for a 5 per cent rise.
+> 3. The talks have reached a deadlock.
+> 4. Both sides have made concessions.
+
+= Industrial action : mouvement social, grève ou ralentissement.
+= Ballot : vote à bulletin secret.
+= Deadlock : impasse dans une négociation.
+= Common ground : points sur lesquels deux camps peuvent s’entendre.
+
+!retenir To go on strike, to call off a strike. Un vote est obligatoire au Royaume-Uni. Deadlock : impasse. Common ground : terrain d’entente. A delay : un retard, a deadline : une date limite. Chercher l’intérêt derrière la position.
+
+# Quand le travail fait mal : stress et burn-out | 3
+
+Priya répond à un courriel à 23 h 40, puis à 5 h 50. Dolly pose une tasse devant elle, sans un mot, et ferme l’ordinateur. « The e-mails will still be there tomorrow, dear. Will you? »
+
+## Les mots de la fatigue
+
+| Anglais | Français |
+| stress, to be stressed | le stress, être stressé |
+| the workload | la charge de travail |
+| pressure | la pression |
+| burnout, to burn out | l’épuisement professionnel, s’épuiser |
+| anxiety | l’anxiété |
+| mental health | la santé mentale |
+| well-being | le bien-être |
+| sick leave | le congé de maladie |
+| to be off sick | être en arrêt maladie |
+| to cope with | faire face à |
+| harassment, bullying | le harcèlement, les brimades |
+
+En 2025/26, **891 000** travailleurs de Grande-Bretagne ont souffert de stress, de dépression ou d’anxiété liés au travail. Ces troubles ont coûté 18,2 millions de jours. C’est un peu moins que l’année d’avant, mais davantage qu’avant la pandémie de 2020.
+
+? “I can’t cope any more.” Que dit cette personne ?
++ Je n’y arrive plus
+~ Je ne copie plus
+~ Je n’ai plus de manteau
+> “To cope with” : faire face à. Une phrase à prendre au sérieux.
+
+## Les causes, les remèdes
+
+| Cause | Remède possible (en anglais) |
+| too much work | hire or remove tasks |
+| no control | let people organise their day |
+| no support | train managers to listen |
+| constant messages | set clear hours |
+| fear for one’s job | communicate early |
+
+%flux Le cercle de l’épuisement : more work > longer days > less sleep > more mistakes > even more work
+
+Un remède qui change le **travail** vaut mieux qu’un remède qui change la **personne**. Offrir un cours de yoga à quelqu’un qui fait le travail de trois personnes, c’est distribuer des parapluies sous une cascade.
+
+!anglais [The yoga mat] The e-mail was cheerful. “We care about you! Join our free yoga class on Wednesday at 6 p.m.” Tom read it at his desk, at 6.20 p.m., while finishing the work of a colleague who had burnt out in September. He laughed for the first time that month, though not very happily. Wellness has become an industry. Companies buy apps that teach breathing, posters that recommend water, and mindfulness sessions with a man called Sky. Some employees enjoy them, and there is no harm in that. The trouble begins when these gifts replace a harder conversation about workload. Research keeps finding the same unexciting truth: people fall ill when they have too much to do and too little say in how to do it. A mat costs £15. A new colleague costs £30,000. It is easy to see why the mat arrived first.
+
+| Anglais | Français |
+| cheerful | joyeux |
+| mindfulness | la pleine conscience |
+| there is no harm in that | il n’y a pas de mal à cela |
+| unexciting | peu excitant |
+| too little say in | trop peu son mot à dire sur |
+
+? Quelle est la critique centrale du texte ?
++ Les gadgets de bien-être évitent de parler de la charge de travail
+~ Le yoga abîme le dos
+~ Tom devrait respirer mieux
+> “The trouble begins when these gifts replace a harder conversation about workload.”
+
+!attention [Sensible] “**Sensible**” veut dire raisonnable. « Sensible » se dit “**sensitive**”. “She is a sensible manager” : elle a les pieds sur terre. “This is a sensitive subject” : c’est un sujet délicat.
+
+?! Écrivez à une collègue un courriel de 80 à 100 mots. Elle travaille trop. Dites votre inquiétude, proposez une aide précise, restez simple.
+> **Modèle.** Dear Priya,
+> I hope you will not mind this message. I have noticed that you have been working very late recently, and I am a little worried about you.
+> The year-end accounts are not a one-person job. I could take care of the supplier invoices this week, and Joe has offered to help with the bank files. Would that be useful?
+> Perhaps we could talk about it over lunch tomorrow, away from our screens. You often look after the rest of us. Please let us return the favour.
+> See you tomorrow,
+> Louison
+> Ce modèle fait 92 mots.
+
+?! « Whose job is it to prevent burnout: the company’s or the employee’s? » Écrivez 110 à 130 mots.
+> **Modèle.** Employees can obviously do something to protect themselves. They can switch off their phones in the evening, take their holidays and say no from time to time. But this advice is easier to give than to follow. It takes a great deal of courage to refuse a task when your contract ends in June. The main responsibility therefore lies with the employer, who decides on the workload, the staff and the deadlines. A breathing app will not help someone who is doing three jobs. Managers should be trained to spot the first signs, such as unusual mistakes or messages sent at midnight, and they should have the power to remove tasks. Preventing burnout is also good business: replacing an exhausted expert costs far more than listening to one in time.
+> Ce modèle fait 130 mots.
+
+= Workload : charge de travail.
+= Burnout : épuisement professionnel.
+= Bullying : harcèlement, brimades répétées.
+
+!retenir Workload, burnout, to cope with, sick leave. Grande-Bretagne 2025/26 : 891 000 personnes touchées, 18,2 millions de jours perdus. Changer le travail avant de changer la personne. Sensible : raisonnable ; sensitive : sensible.
+
+# Quatre générations autour d’une bouilloire | 3
+
+Winifred a 81 ans. Le stagiaire en a 17. Elle écrit au stylo-plume, il parle à son téléphone. Ce matin, il lui a appris à envoyer un cœur. Elle lui a appris à lire un bilan. « Fair exchange », dit-elle, en envoyant onze cœurs à la banque.
+
+## Des étiquettes à manier avec prudence
+
+| Nom | Nés environ entre |
+| baby boomers | 1946 et 1964 |
+| Generation X | 1965 et 1980 |
+| millennials, Gen Y | 1981 et 1996 |
+| Gen Z | 1997 et 2012 |
+
+Ces étiquettes amusent, puis elles enferment. Un jeune de 22 ans n’est pas toujours rapide. Une femme de 60 ans n’est pas toujours perdue devant un écran. Écrivez “**some** young people **tend to**…”, jamais “young people are…”.
+
+| Anglais | Français |
+| a stereotype | un stéréotype |
+| ageism | la discrimination par l’âge |
+| to tend to | avoir tendance à |
+| the workforce is ageing | la population active vieillit |
+| to retire, retirement | prendre sa retraite, la retraite |
+| to pass on skills | transmettre des compétences |
+| a mentor, reverse mentoring | un mentor, le mentorat inversé |
+| tech-savvy | à l’aise avec la technologie |
+
+“**Reverse mentoring**” : le plus jeune forme le plus âgé. L’inverse du chemin habituel.
+
+? Quelle phrase évite le stéréotype ?
++ Some older employees tend to prefer phone calls.
+~ Old people hate computers.
+~ Young people are all lazy.
+> “Some” et “tend to” : deux petits mots qui rendent une généralité acceptable.
+
+## Travailler plus vieux
+
+Au Royaume-Uni, l’âge de la pension d’État passe de 66 à **67 ans** entre avril 2026 et 2028. En 2026, 13,4 % des plus de 65 ans travaillaient, un record depuis 1984. Certains par plaisir, d’autres par nécessité. C’est toute la question.
+
+%flux Pourquoi l’on travaille plus vieux : better health > longer lives > fewer young workers > higher pension age > new needs at work
+
+!anglais [The apprentice who was sixty-three] When the coal depot closed, Barry had thirty years of experience and no diploma. The job centre suggested gardening. He suggested welding. At sixty-three, he became the oldest apprentice in the history of Pemberton Kettles. His trainer, Aisha, was twenty-four. During the first weeks, neither of them was comfortable. She did not dare to correct him, and he did not dare to say that he could not read the small print. A pair of glasses solved the second problem. The first one solved itself the day he burnt his sleeve and she shouted at him, very loudly, like a real boss. Employers often fear that older recruits will be slow, expensive or stubborn. Barry has not missed a day in two years. He also knows by heart the birthday of every person in the workshop, which no training programme has ever taught.
+
+| Anglais | Français |
+| an apprentice | un apprenti |
+| small print | les petits caractères |
+| a sleeve | une manche |
+| stubborn | têtu |
+| to know by heart | savoir par cœur |
+
+? Quel préjugé l’histoire de Barry combat-elle ?
++ Les recrues âgées seraient lentes et têtues
+~ Les jeunes ne savent pas former
+~ Les lunettes ne servent à rien
+> “Employers often fear that older recruits will be slow, expensive or stubborn.” Puis les faits le contredisent.
+
+?! « Working with several generations is a strength for a company. » Commentez en 120 à 140 mots.
+> **Modèle.** Having several generations under one roof can be a real strength. Older employees know the customers, the machines and the mistakes that should not be repeated. Younger ones often bring new tools and ask questions that nobody dares to ask any more. When they work together, knowledge travels in both directions, as Barry and his young trainer discovered. However, this does not happen by magic. If each group stays in its corner, stereotypes grow quickly: the young are said to be lazy, and the old are said to be slow. Managers therefore need to mix the teams, organise mentoring and offer training at every age. We should also remember that people of the same age can be very different. A company that sees individuals rather than generations will probably get the best out of both.
+> Ce modèle fait 135 mots.
+
+?! Traduisez. 1. La population active vieillit. 2. Certains jeunes ont tendance à changer d’emploi plus souvent. 3. Elle prendra sa retraite à 67 ans. 4. Il faut transmettre ces compétences avant qu’il soit trop tard.
+> 1. The workforce is ageing.
+> 2. Some young people tend to change jobs more often.
+> 3. She will retire at 67.
+> 4. These skills must be passed on before it is too late.
+
+= Ageism : discrimination liée à l’âge.
+= Reverse mentoring : formation d’un collègue âgé par un plus jeune.
+= Retirement : retraite.
+
+!retenir Some, tend to : les deux gardiens contre le stéréotype. Ageism : discrimination par l’âge. Royaume-Uni : pension d’État de 66 à 67 ans entre 2026 et 2028. To retire, to pass on skills, to know by heart.
+
+# Dossier de presse : un dessin sur le bien-être | 3
+
+Tobias a découpé un dessin dans le journal et l’a collé sur la machine à café. Tout le monde rit, sauf Rupert, qui demande si c’est lui. À l’examen, un dessin peut accompagner les articles. Il faut le faire parler. Voici l’entraînement.
+
+## Le dessin, décrit
+
+!exemple [Un dessin imaginaire de « The Saltmere Herald », mars 2027] Une immense vague de papiers s’élève au-dessus d’un petit bureau. Un employé, les cheveux en l’air, s’accroche à son clavier. Devant lui, une femme en tailleur, sèche et souriante, tient un ballon de plage. Sur le ballon, on lit “WELL-BEING”. Dans sa bulle : “Good news! You can play with it after 8 p.m.” Au mur, une affiche : “WE CARE”.
+
+## Quatre marches pour commenter un dessin
+
+%flux Lire un dessin : describe > explain the joke > name the target > give your opinion
+
+| Étape | Exemple en anglais |
+| décrire | The cartoon shows an employee under a huge wave of paper. |
+| situer | In the foreground, a manager is holding a beach ball. |
+| expliquer | The humour comes from the contrast between the wave and the ball. |
+| viser | The cartoonist criticises companies that offer gadgets instead of help. |
+| juger | The point is well made, although it is a little exaggerated. |
+
+| Anglais | Français |
+| a cartoon | un dessin humoristique |
+| the cartoonist | le dessinateur |
+| in the foreground | au premier plan |
+| in the background | à l’arrière-plan |
+| on the left, on the right | à gauche, à droite |
+| a speech bubble | une bulle |
+| the caption | la légende |
+| to make fun of | se moquer de |
+| to stand for, to symbolise | représenter |
+
+!attention [Présent en -ing] Pour décrire une image, on emploie le présent en “-ing” : “A woman **is holding** a ball.” Pour dire ce que l’image signifie, le présent simple : “The wave **stands for** the workload.”
+
+? Que représente la vague de papiers ?
++ The workload
+~ The holidays
+~ The pay rise
+> “The wave stands for the workload.” L’eau submerge, comme le travail.
+
+? Pourquoi l’affiche “WE CARE” est-elle ironique ?
++ Le message affiché contredit la situation montrée
+~ L’affiche est mal écrite
+~ Le dessinateur aime les affiches
+> “There is a gap between what the company says and what it does.” Une phrase à réutiliser pour presque tous les dessins.
+
+## La statistique qui l’accompagne
+
+| Great Britain, 2025/26 | |
+| Workers suffering from work-related stress, depression or anxiety | 891,000 |
+| Working days lost | 18.2 million |
+
+Un dessin donne l’émotion, un tableau donne la taille du problème. Le commentaire gagne à relier les deux : “The figures confirm that this is not only a joke.”
+
+?! Quelle est la moyenne de jours perdus par personne touchée ? Écrivez une phrase en anglais.
+> **Calcul.** 18 200 000 / 891 000 = 20,4 jours.
+> **Phrase.** On average, each person affected lost about 20 working days.
+
+?! En 150 mots ± 10 %, commentez ce dessin et donnez votre avis sur la question qu’il pose.
+> **Modèle.** This cartoon, published in March 2027, shows an employee who is about to disappear under a huge wave of paper. In front of him, a smiling manager is holding a beach ball with the word “well-being” on it. She adds that he may play with it after 8 p.m. The humour comes from the contrast between the size of the problem and the size of the solution. The cartoonist is criticising companies that offer pleasant gadgets instead of reducing the workload.
+> The point is slightly exaggerated, but the figures suggest that it is fair. In 2025/26, almost 900,000 British workers suffered from stress, depression or anxiety caused by their jobs. A yoga class or an app can certainly help some of them. However, nobody can relax while three people’s work is waiting on the desk. In my view, a poster saying “We care” means nothing unless it is followed by new colleagues, realistic deadlines and a manager who listens.
+> Ce modèle fait 160 mots.
+
+| Vérifiez votre commentaire | Oui ou non ? |
+| Le dessin est décrit en deux ou trois phrases | |
+| L’humour est expliqué | |
+| La cible est nommée | |
+| Mon avis est donné, avec une raison | |
+| Le nombre de mots est écrit, entre 135 et 165 | |
+
+!retenir Décrire au présent en -ing, expliquer au présent simple. In the foreground, a speech bubble, to stand for. The humour comes from the contrast between… La cible, puis votre avis. Relier l’image à un chiffre.
+
+# Se distinguer ou disparaître | 4
+
+Au supermarché, Louison compte quarante et une bouilloires sur la même étagère. Quarante sont en plastique blanc. La dernière est rouge, ronde et chante en bouillant. C’est l’Aurora de Pemberton. Un enfant la montre du doigt. Quarante concurrents viennent de perdre un client.
+
+Ce chapitre ouvre le thème 4 du programme : la communication et les stratégies de différenciation.
+
+## Deux grandes routes
+
+Un professeur américain, **Michael Porter**, a décrit en 1980 deux grandes façons de gagner. On peut être le **moins cher**. On peut être **différent**. Rester entre les deux, dit-il, c’est risquer d’être “**stuck in the middle**”, coincé au milieu.
+
+%matrice Où se placer ? : Low price, wide market = supermarket own brand > High price, wide market = famous phone > Low price, niche = second-hand toys > High price, niche = hand-made kettle
+
+| Anglais | Français |
+| a competitor, a rival | un concurrent |
+| competition | la concurrence |
+| a competitive advantage | un avantage concurrentiel |
+| to stand out | se démarquer |
+| a niche market | un marché de niche |
+| a unique selling point (USP) | ce que vous seul proposez |
+| to target | viser |
+| a market leader | un leader du marché |
+| market share | la part de marché |
+
+? “Our USP is that every kettle can be repaired.” Que dit cette phrase ?
++ C’est ce qui nous rend uniques face aux autres
+~ C’est notre plus gros défaut
+~ C’est notre adresse
+> “Unique selling point” : l’argument que personne d’autre ne peut utiliser.
+
+## Se distinguer, mais par quoi ?
+
+| Levier | Exemple en anglais |
+| le produit | It sings when the water boils. |
+| le service | Free repairs for ten years. |
+| l’histoire | Made in Saltmere since 1921. |
+| le design | You recognise it across the room. |
+| les valeurs | Nothing goes to landfill. |
+| l’expérience | Customers can visit the factory. |
+
+Une bonne différence est **visible**, **utile** et **difficile à copier**. Une bouilloire en or est différente. Elle n’est pas plus utile.
+
+!anglais [The barber who sold silence] There are nineteen barbers in the centre of Leeds. Eighteen of them play loud music, offer free beer and ask about your holidays. In 2024, a former librarian opened the nineteenth. On the window, two words: “Quiet cuts”. Customers choose their haircut on a card, sit down and hear nothing but scissors. Friends told him that he would be closed by Christmas. Instead, there is a three-week waiting list. His prices are twenty per cent higher than those of his neighbours, and his costs are lower, since silence is free. The lesson goes beyond hair. Most businesses try to do the same thing as their rivals, only slightly better. It is exhausting and nobody notices. Sometimes it is wiser to look at what everyone offers, and to remove it. The hard part is not finding the idea. It is keeping quiet about it.
+
+| Anglais | Français |
+| a barber | un coiffeur pour hommes |
+| scissors | des ciseaux |
+| a waiting list | une liste d’attente |
+| to go beyond | aller au-delà de |
+| wise, wiser | sage, plus sage |
+
+? Quelle stratégie le coiffeur a-t-il choisie ?
++ Se différencier en retirant ce que tous les autres offrent
+~ Être le moins cher de la ville
+~ Copier ses dix-huit voisins
+> “Look at what everyone offers, and remove it.” Ses prix sont plus élevés, donc ce n’est pas une stratégie de coût.
+
+?! Traduisez. 1. Notre principal concurrent a baissé ses prix. 2. Il est difficile de se démarquer sur ce marché. 3. Nous avons 12 % de part de marché. 4. Leur avantage, c’est un service rapide.
+> 1. Our main competitor has cut its prices.
+> 2. It is difficult to stand out in this market.
+> 3. We have a 12 per cent market share.
+> 4. Their competitive advantage is fast service.
+
+?! « Is it better to be cheaper or to be different? » Écrivez 100 à 120 mots.
+> **Modèle.** Being the cheapest is a simple message, and it attracts many customers, especially when money is tight. However, it is a dangerous race. There will always be a larger competitor who can cut prices further, and small margins leave little room for good wages or new ideas. Being different protects a company better. The barber in Leeds who sells silence charges more than his neighbours, yet people wait three weeks for an appointment. Of course, a difference must be useful, and customers must understand it at once. In my opinion, small firms should therefore avoid price wars. They cannot win by being cheap, but they can win by being the only one of their kind.
+> Ce modèle fait 115 mots.
+
+= Unique selling point : ce qu’une offre est seule à proposer.
+= Competitive advantage : ce qui rend une entreprise plus forte que ses rivales.
+= Niche market : petit marché très précis.
+= Market share : part des ventes d’un marché faite par une entreprise.
+
+!retenir Porter, 1980 : moins cher ou différent, jamais coincé au milieu. To stand out : se démarquer. USP : ce que vous seul proposez. Une bonne différence est visible, utile et difficile à copier.
+
+# Fixer un prix, raconter une valeur | 4
+
+Rupert veut vendre l’Aurora 49,99 livres. « Why not fifty? » demande Louison. « Because of the penny », répond-il. « Nobody buys the penny. Everybody buys the forty-nine. »
+
+## Les mots du prix
+
+| Anglais | Français |
+| to charge | faire payer |
+| affordable | abordable |
+| expensive, overpriced | cher, trop cher |
+| a discount | une remise |
+| the sales | les soldes |
+| on sale (US), for sale | en solde (US), à vendre |
+| value for money | un bon rapport qualité-prix |
+| a price war | une guerre des prix |
+| a premium brand | une marque haut de gamme |
+| a loss leader | un produit d’appel vendu à perte |
+
+!attention [Prix, price, prize] “A **price**” : un prix à payer. “A **prize**” : un prix à gagner. “The Nobel **Prize**” n’est donc pas en vente. “**Priceless**” : si précieux qu’on ne peut pas l’acheter. “Worthless” : sans valeur.
+
+## Six façons de fixer un prix
+
+| Stratégie | Idée |
+| cost-plus pricing | coût plus une marge |
+| penetration pricing | très bas au lancement |
+| price skimming | très haut au lancement, puis baisse |
+| dynamic pricing | le prix bouge avec la demande |
+| subscription | un abonnement chaque mois |
+| freemium | gratuit, puis payant pour le reste |
+
+Avec le “**dynamic pricing**”, un billet d’avion change de prix dix fois par jour. C’est accepté pour les avions, beaucoup moins pour les concerts. En 2024, des amateurs du groupe Oasis ont vu le prix des billets grimper pendant qu’ils faisaient la queue en ligne. L’autorité britannique de la concurrence s’en est mêlée.
+
+? Un café offre l’application gratuite et fait payer les recettes rares. C’est…
++ freemium
+~ price skimming
+~ a price war
+> “Free” + “premium” : l’essentiel gratuit, le meilleur payant.
+
+## Quand le paquet maigrit
+
+“**Shrinkflation**” vient de “shrink” et “inflation”. Le prix ne bouge pas, mais le paquet maigrit. Votre tablette de chocolat perd deux carrés, et personne ne vous a écrit.
+
+!anglais [The case of the missing biscuits] Dolly Quint has bought the same packet of biscuits every Monday since 1994. She is therefore the best detective in Saltmere. “There used to be twenty,” she says, placing the evidence on the desk. “Then eighteen. Now there are sixteen, and the box is taller.” The price has not changed, and that is precisely the point. Shoppers notice a price that goes up; they rarely count biscuits. Manufacturers defend themselves. Cocoa, energy and wages all cost more, they explain, and customers would be furious if prices rose every month. That may be true, but a silent change feels like a trick. In some countries, shops must now warn people when a product has become smaller. Dolly supports the idea. In the meantime, she has written a letter, sixteen lines long. “It used to be twenty,” she added at the bottom, “but I have costs too.”
+
+| Anglais | Français |
+| there used to be | il y avait autrefois |
+| a manufacturer | un fabricant |
+| cocoa | le cacao |
+| a trick | une ruse |
+| in the meantime | en attendant |
+
+? Pourquoi les fabricants choisissent-ils cette méthode ?
++ Les clients voient le prix monter, mais comptent rarement les biscuits
+~ Les boîtes plus hautes coûtent plus cher
+~ La loi les y oblige
+> “Shoppers notice a price that goes up; they rarely count biscuits.”
+
+?! Répondez à Dolly au nom de la biscuiterie, en 90 à 110 mots : remerciez, avouez, expliquez le cacao, annoncez une étiquette claire dès juin, offrez un geste.
+> **Modèle.** Dear Mrs Quint,
+> Thank you for your letter and for your loyalty since 1994. You have counted correctly: our packet now contains sixteen biscuits instead of twenty.
+> The price of cocoa has risen sharply over the past three years. We chose to reduce the size of the packet rather than increase the price. However, we should have told you, and we are sorry that we did not.
+> From June, a clear label will appear on every box whenever its content changes.
+> Please find enclosed four biscuits, which we believe we owe you.
+> Yours sincerely,
+> Clive Crumb
+> Customer Relations
+> Ce modèle fait 98 mots.
+
+?! Traduisez. 1. Ce restaurant offre un bon rapport qualité-prix. 2. Ils nous ont fait payer la livraison. 3. Le prix n’a pas changé, mais le paquet est plus petit. 4. Les soldes commencent en janvier.
+> 1. This restaurant is good value for money.
+> 2. They charged us for delivery.
+> 3. The price has not changed, but the packet is smaller.
+> 4. The sales start in January.
+
+= Dynamic pricing : prix qui change selon la demande.
+= Shrinkflation : baisse de la quantité vendue sans baisse du prix.
+= Loss leader : produit vendu à perte pour attirer les clients.
+
+!retenir A price se paie, a prize se gagne. Value for money : bon rapport qualité-prix. Dynamic pricing : le prix bouge. Shrinkflation : le paquet maigrit. There used to be : il y avait autrefois.
+
+# La marque, une promesse avec un visage | 4
+
+Un designer propose à Winifred un nouveau logo : un cercle gris. « It is modern », dit-il. « It is a plate », répond Winifred. L’ancien logo montre une bouilloire qui fume. Il restera jusqu’en 2090.
+
+## Ce qu’est une marque
+
+Un produit se fabrique dans une usine. Une **marque** se fabrique dans la tête des gens. Elle tient en trois mots : un nom, une promesse, une confiance.
+
+| Anglais | Français |
+| a brand | une marque |
+| a trademark | une marque déposée |
+| brand awareness | la notoriété |
+| brand loyalty | la fidélité à une marque |
+| brand image | l’image de marque |
+| an own brand (UK), a private label | une marque de distributeur |
+| a household name | un nom connu de tous |
+| to rebrand | changer d’image |
+| a logo, a slogan | un logo, un slogan |
+| reputation | la réputation |
+
+“**Goodwill**” : la bonne volonté dans la vie courante. En comptabilité, c’est l’écart d’acquisition : ce que l’on paie en plus pour un nom et des clients. Un même mot, deux métiers. Vous avez l’avantage de connaître les deux.
+
+? “Hoover has become a household name.” Que veut dire la phrase ?
++ Tout le monde connaît cette marque
+~ La marque vend des maisons
+~ La marque a changé de nom
+> Au Royaume-Uni, “to hoover” signifie même passer l’aspirateur.
+
+## Quand la marque change de visage
+
+%flux Un changement d’image réussi : listen to customers > keep the heart > change the look > explain why > test, then launch
+
+En 2010, une grande chaîne américaine de vêtements, Gap, a changé son logo. Les clients ont protesté en ligne. L’ancien est revenu au bout d’une semaine environ. La leçon tient en une phrase : “**A brand belongs to its customers too.**”
+
+!anglais [Do not touch my bottle] When a small Welsh dairy replaced its glass bottles with cartons, it expected thanks. Cartons are lighter, safer and cheaper to transport. The dairy received 600 angry letters. “My grandmother left a note for the milkman in the neck of that bottle,” one man wrote. “Where shall I leave mine?” Marketing experts have a cold phrase for this warm feeling: emotional attachment. People do not only buy milk. They buy a sound on the doorstep, a gesture, a piece of childhood. The dairy could have answered with a lecture on costs. It chose to bring back the bottles, at a slightly higher price, and to collect and wash them. Within a year, sales had recovered, and younger families had joined the queue for a new reason: glass can be used again. A memory, it turned out, was also a good idea.
+
+| Anglais | Français |
+| a dairy | une laiterie |
+| a carton | une brique en carton |
+| the milkman | le laitier |
+| the doorstep | le pas de la porte |
+| childhood | l’enfance |
+
+? Pourquoi les clients étaient-ils en colère ?
++ La bouteille portait des souvenirs et des gestes
+~ Le lait avait changé de goût
+~ Le carton était plus cher
+> “They buy a sound on the doorstep, a gesture, a piece of childhood.”
+
+## Mesurer une marque
+
+| Question | Exemple en anglais |
+| connue ? | How many people recognise the name? |
+| aimée ? | Would they recommend it? |
+| crue ? | Do they trust what it says? |
+| suivie ? | Do they come back? |
+
+?! « Why do people pay more for a famous brand? » Écrivez 100 à 120 mots.
+> **Modèle.** Two T-shirts may come from the same factory and yet cost £8 and £80. The first reason is trust: a well-known name reassures buyers, who expect good quality and a real after-sales service. The second reason is social. Wearing a certain logo tells others who we are, or who we would like to be. Brands understand this perfectly and sell stories as much as objects. There is nothing wrong with paying for pleasure. However, the price does not always reflect the quality, and some teenagers feel excluded because they cannot afford the right shoes. In my view, a sensible customer should ask one question before paying: would I still want it if the logo disappeared?
+> Ce modèle fait 115 mots.
+
+?! Traduisez. 1. Cette marque est connue dans le monde entier. 2. Les clients fidèles pardonnent plus facilement. 3. L’entreprise a changé de logo l’an dernier. 4. Une réputation se construit en vingt ans et se perd en cinq minutes.
+> 1. This brand is known all over the world.
+> 2. Loyal customers forgive more easily.
+> 3. The company changed its logo last year.
+> 4. It takes twenty years to build a reputation and five minutes to lose it.
+
+= Brand loyalty : fidélité d’un client à une marque.
+= Household name : nom connu de tous.
+= Goodwill : bonne volonté ; en comptabilité, écart d’acquisition.
+
+!retenir A brand : une promesse. A trademark : une marque déposée. Loyalty, awareness, reputation. Rebrand : changer d’image, avec prudence. Goodwill a un sens pour la vie et un autre pour le bilan.
+
+# La publicité, ou l’art de se faire remarquer | 4
+
+Hank a loué un panneau géant au bord de l’autoroute : « KETTLES. BIG ONES. » Les ventes doublent. Rupert, qui a payé une agence six mois, étudie la photo en silence.
+
+## Les mots du métier
+
+| Anglais | Français |
+| advertising | la publicité, en général |
+| an advertisement, an advert, an ad | une publicité |
+| to advertise | faire de la publicité pour |
+| a campaign | une campagne |
+| a billboard | un panneau d’affichage |
+| a commercial | un spot à la télévision |
+| a banner | une bannière en ligne |
+| a leaflet, a flyer | un prospectus |
+| the target audience | le public visé |
+| a catchy slogan | un slogan qui reste en tête |
+
+!attention [Publicity] “**Publicity**” n’est pas une publicité payée. C’est l’attention du public, gratuite, bonne ou mauvaise. “There is no such thing as bad publicity”, dit-on : l’important serait qu’on parle de vous. Les entreprises en crise ne sont pas d’accord.
+
+? “The scandal gave the brand a lot of publicity.” La marque a-t-elle payé ?
++ Non : on a beaucoup parlé d’elle à cause du scandale
+~ Oui : elle a acheté des affiches
+~ Oui : elle a offert des bouilloires
+> “Publicity” : attention du public. “Advertising” : publicité payée.
+
+## La recette classique
+
+Les Américains résument une publicité en quatre lettres : **AIDA**.
+
+%flux Le modèle AIDA : Attention > Interest > Desire > Action
+
+| Étape | L’Aurora de Pemberton (en anglais) |
+| Attention | Your kettle does not sing? Ours does. |
+| Interest | It boils a cup in 40 seconds. |
+| Desire | Imagine Sunday morning. |
+| Action | Order before Friday, free delivery. |
+
+Au début du XXe siècle, un marchand de Philadelphie, John Wanamaker, aurait plaisanté : la moitié de sa publicité ne servait à rien, mais il ne savait pas laquelle. La publicité en ligne a promis de répondre. Elle compte les clics, les achats, les secondes. Elle compte aussi ce que vous ne lui avez pas dit.
+
+!anglais [An advert for nobody] The shoes followed Edwin Hart for six weeks. He had looked at them once, for a friend. From then on, they appeared beside the weather, above his bank account and between two articles about the war. He had, in the meantime, bought another pair in an actual shop, from an actual person. The machine did not know. Targeted advertising promises to show the right product to the right person at the right time. It is often two weeks late and slightly out of breath. Some companies have made an experiment: they stopped their online ads for a month in a few towns. In several cases, sales hardly moved. This does not prove that advertising is useless. A new product needs to be seen, and a funny film can be loved for years. It does suggest that being followed is not the same thing as being convinced.
+
+| Anglais | Français |
+| from then on | à partir de ce moment |
+| targeted | ciblé |
+| out of breath | essoufflé |
+| hardly moved | a à peine bougé |
+| to be convinced | être convaincu |
+
+? Que veut dire “sales hardly moved” ?
++ Les ventes ont à peine bougé
+~ Les ventes ont bougé avec force
+~ Les ventes ont été dures
+> “Hard” : dur, fort. “**Hardly**” : à peine. Un piège célèbre.
+
+## Qui surveille les publicités ?
+
+Au Royaume-Uni, l’**Advertising Standards Authority** (ASA) vérifie que les annonces soient “legal, decent, honest and truthful” : légales, décentes, honnêtes et vraies. Elle peut faire retirer une affiche. Aux États-Unis, la **FTC** protège les consommateurs au niveau fédéral.
+
+?! Écrivez une publicité de 60 à 80 mots pour l’Aurora, avec la méthode AIDA et une preuve.
+> **Modèle.** Does your kettle ever sing to you? Ours does. The new Aurora boils one cup of water in only forty seconds and uses 20 per cent less electricity than our 2020 model. It is made in Saltmere, by people who will also repair it for the next ten years. Imagine Sunday morning, a warm kitchen and a small red friend that hums. Order yours before Friday on our website, and delivery is free.
+> Ce modèle fait 73 mots.
+
+?! « Should advertising to children be banned? » Écrivez 110 à 130 mots.
+> **Modèle.** Young children do not always understand that an advert is trying to sell them something. A cartoon tiger on a box of cereal looks like a friend, not like a salesman. Companies know this, and they also know that a tired parent often gives in at the checkout. For these reasons, many people would like to ban all advertising to children. However, a total ban would be difficult to apply, since children now watch videos made for everyone. It might also deprive some good programmes of money. I would suggest a middle way: a strict ban on unhealthy food and on hidden adverts in games, combined with lessons at school. Learning to ask “Who paid for this?” is a skill that lasts a lifetime.
+> Ce modèle fait 124 mots.
+
+= Target audience : public visé par un message.
+= AIDA : attention, interest, desire, action, les quatre temps d’une publicité.
+= Publicity : attention du public, gratuite, bonne ou mauvaise.
+
+!retenir Advertising se paie, publicity arrive toute seule. AIDA : attention, intérêt, désir, action. Hardly : à peine. ASA au Royaume-Uni, FTC aux États-Unis. Être suivi n’est pas être convaincu.
+
+# Le voisin, l’ami et l’influenceuse | 4
+
+Une vidéo d’Overdraft endormi sur une bouilloire atteint deux millions de vues. Rupert convoque une réunion : « Can he do it again on Thursday? » Imogen consulte le chat. Il dort. C’est peut-être un oui.
+
+## Du bouche-à-oreille au téléphone
+
+Depuis toujours, on croit davantage un ami qu’une affiche. “**Word of mouth**” : le bouche-à-oreille. Les réseaux ont simplement donné un mégaphone à la bouche.
+
+| Anglais | Français |
+| social media | les réseaux sociaux |
+| an influencer | un influenceur, une influenceuse |
+| a follower | un abonné |
+| to go viral | se répandre à toute vitesse |
+| to post, a post | publier, une publication |
+| a review | un avis |
+| fake reviews | de faux avis |
+| an endorsement | le soutien d’une personne connue |
+| a paid partnership | un partenariat payé |
+| word of mouth | le bouche-à-oreille |
+
+“Social media” est un pluriel à l’origine : “social media **are**” ou, très souvent, “**is**”. Les deux passent. Mais jamais “medias”.
+
+? “This post is a paid partnership.” Que doit comprendre le lecteur ?
++ La personne est payée pour parler du produit
+~ La personne a payé le produit
+~ La publication est gratuite
+> Au Royaume-Uni, le mot “ad” doit être visible sur ce genre de message.
+
+## Grand ou petit ?
+
+| | Star | Micro-influencer |
+| Abonnés | des millions | quelques milliers |
+| Coût | énorme | modeste |
+| Lien avec le public | lointain | proche, presque amical |
+| Risque | scandale mondial | petite portée |
+
+Beaucoup de marques préfèrent aujourd’hui dix petites voix sincères à une grande voix fatiguée. On parle de “**authenticity**”, l’authenticité. Le mot est devenu si à la mode qu’il sonne parfois faux.
+
+!anglais [Ten thousand people who trust Maud] Maud is seventy-four and knits in front of a camera. Ten thousand people watch her every Sunday. Last spring, a wool company offered her £3,000 to say that its new yarn was wonderful. She tried it. It scratched. She said so, on camera, with great kindness, and held up a red elbow. The company was horrified for about a day. Then the orders arrived, not for the scratchy yarn but for the old one, which Maud had praised in the same video. Her followers believed the compliment because they had just heard the criticism. Advertising agencies now talk a great deal about authenticity, and some even write scripts for it. They have missed the point. Trust is not a style. It is what remains when someone could have lied to you, had a good reason to do so, and did not.
+
+| Anglais | Français |
+| to knit | tricoter |
+| yarn | la laine à tricoter |
+| to scratch | gratter |
+| an elbow | un coude |
+| to miss the point | passer à côté de l’essentiel |
+
+? Pourquoi la critique de Maud a-t-elle aidé l’entreprise ?
++ Elle a rendu son compliment crédible
+~ Elle a fait baisser les prix
+~ Elle a caché son coude
+> “Her followers believed the compliment because they had just heard the criticism.”
+
+## Les faux avis
+
+Depuis avril 2025, le droit britannique interdit expressément de publier ou de commander de faux avis. Aux États-Unis, une règle fédérale de 2024 va dans le même sens. Comment en repérer un ?
+
+| Indice | Exemple en anglais |
+| trop parfait | Best product ever!!! |
+| vague | Great quality, great service. |
+| la même date | twenty reviews in one hour |
+| aucun détail vécu | nothing about real use |
+
+?! « Can we trust influencers? » Écrivez 110 à 130 mots.
+> **Modèle.** Influencers often seem closer to us than traditional advertising. They show their kitchens, their mistakes and their children, and we end up thinking of them as friends. A sincere person who really tests products can be very useful, especially for small brands that cannot afford television. However, many influencers live on paid partnerships. Even when the word “ad” appears on the screen, young followers do not always see it, and few creators criticise the company that pays their rent. I would therefore trust some of them, but not all, and never blindly. A good sign is an influencer who sometimes says no. Before buying anything, we should also look at independent reviews, wait one night and ask ourselves whether we needed it yesterday.
+> Ce modèle fait 123 mots.
+
+?! Traduisez. 1. La vidéo est devenue virale en quelques heures. 2. Le bouche-à-oreille est la meilleure publicité. 3. Elle a été payée pour vanter ce produit. 4. Trois avis sur quatre étaient faux.
+> 1. The video went viral within a few hours.
+> 2. Word of mouth is the best form of advertising.
+> 3. She was paid to praise this product.
+> 4. Three reviews out of four were fake.
+
+= Word of mouth : bouche-à-oreille.
+= Endorsement : soutien public d’une personne connue à un produit.
+= To go viral : se répandre très vite sur les réseaux.
+
+!retenir Word of mouth, influencer, followers, paid partnership. Une critique honnête rend le compliment crédible. Faux avis : interdits au Royaume-Uni depuis avril 2025. Jamais « medias » en anglais.
+
+# Connaître ses clients avant de leur parler | 4
+
+Rupert croit savoir qui achète ses bouilloires : « Housewives, aged fifty. » Priya ouvre le fichier. Première catégorie : des étudiants. Deuxième : des musiciens. « Musicians? » « It hums in B flat », lit-elle.
+
+## Demander, observer, compter
+
+| Anglais | Français |
+| market research | les études de marché |
+| a survey, a questionnaire | une enquête, un questionnaire |
+| a sample | un échantillon |
+| a focus group | un petit groupe interrogé |
+| a trend | une tendance |
+| consumer behaviour | le comportement des consommateurs |
+| customer needs | les besoins des clients |
+| to segment a market | découper un marché |
+| a customer segment | un groupe de clients semblables |
+| to tailor to | adapter à |
+
+%flux Une étude en cinq temps : a clear question > a good sample > simple questions > analysis > a decision
+
+“**Quantitative**” compte : combien de personnes, quel pourcentage. “**Qualitative**” écoute : pourquoi, comment, avec quels mots. L’une sans l’autre boite.
+
+!attention [Trend et trendy] “A **trend**” : une tendance, à la hausse ou à la baisse. “**Trendy**” : à la mode. “The upward trend is trendy” ne veut presque rien dire, mais Hank l’a déjà écrit dans un rapport.
+
+? Une entreprise interroge huit clients pendant deux heures autour d’une table. C’est…
++ a focus group
+~ a survey of the whole country
+~ a trade fair
+> Huit personnes, une longue discussion : du qualitatif.
+
+!anglais [What people say, what people do] In a famous sort of experiment, a company shows two mugs to a group of volunteers. One is yellow and cheerful; the other is black. “We need more colour in our lives,” everyone agrees. They praise the yellow one for an hour. On the way out, they are invited to take a mug home as a present. Nearly all of them choose the black one. Were they lying? Not at all. They were describing the person they would like to be. This is the central problem of market research. People are polite, forgetful and fond of their own image. They claim to eat vegetables, to read instructions and to ignore advertising. Good researchers therefore ask fewer questions and watch more hands. “What did you buy last week?” is worth ten times “What would you like to buy?”
+
+| Anglais | Français |
+| a mug | une grande tasse |
+| on the way out | en sortant |
+| forgetful | étourdi |
+| to be fond of | aimer beaucoup |
+| to be worth | valoir |
+
+? Quelle question l’auteur recommande-t-il ?
++ What did you buy last week?
+~ What would you like to buy?
+~ Do you like yellow?
+> Interroger les actes, pas les intentions.
+
+## Quatre découpages
+
+| Critère | Exemple en anglais |
+| géographique | customers in northern towns |
+| démographique | families with young children |
+| style de vie | people who love camping |
+| comportement | people who buy twice a year |
+
+?! Rédigez en anglais cinq questions simples pour savoir comment les clients utilisent leur bouilloire. Aucune question ne doit influencer la réponse.
+> 1. How often do you use your kettle?
+> 2. How old is your current kettle?
+> 3. What did you do with the previous one?
+> 4. When you last bought a kettle, what mattered most to you?
+> 5. Is there anything you would like to change about yours?
+> **À éviter.** “Don’t you think that our wonderful kettle is beautiful?” La réponse est dans la question. On dit “a **leading** question”.
+
+?! À partir de ces données, écrivez un paragraphe de 70 à 90 mots. Clients de Pemberton en 2026 : étudiants 34 %, musiciens 21 %, familles 25 %, autres 20 %. En 2020, les étudiants étaient 15 %.
+> **Modèle.** Contrary to what we believed, students are now our largest group of customers. They represent 34 per cent of buyers, compared with only 15 per cent in 2020. Families come second with a quarter of our sales, closely followed by musicians, who account for 21 per cent. The share of students has therefore more than doubled in six years. As a result, we should adapt our prices and our messages to a younger audience, without forgetting the musicians, who are extremely loyal.
+> Ce modèle fait 82 mots.
+
+= Market research : étude d’un marché et de ses clients.
+= Focus group : petit groupe de personnes interrogées ensemble.
+= Leading question : question qui souffle la réponse.
+
+!retenir Quantitative : combien. Qualitative : pourquoi. A survey, a sample, a focus group, a trend. Ce que les gens font vaut mieux que ce qu’ils disent. Jamais de leading question.
+
+# Quand ça brûle : parler dans la tempête | 4
+
+Un lundi, une bouilloire Aurora siffle trop fort et fend une vitrine à Bath. Personne n’est blessé. La vidéo a déjà un titre : « Killer Kettle ». Rupert veut attendre. Winifred enfile son manteau. « We shall say it before they do. »
+
+## Le modèle de 1982
+
+À Chicago, en 1982, sept personnes meurent après avoir pris du **Tylenol**, un médicament très courant. Quelqu’un avait empoisonné des boîtes en magasin. Le fabricant, Johnson & Johnson, n’y est pour rien. Il retire pourtant 31 millions de flacons, prévient tout le pays et invente un emballage sûr. Un an plus tard, la marque a retrouvé l’essentiel de ses clients. Tous les cours de communication de crise commencent par cette histoire.
+
+%flux Les premières heures : check the facts > protect people > speak first > say what you know > say what comes next
+
+| Anglais | Français |
+| a product recall | un rappel de produit |
+| to recall a product | rappeler un produit |
+| faulty, defective | défectueux |
+| a statement | une déclaration |
+| a press release | un communiqué de presse |
+| a spokesperson | un porte-parole |
+| to apologise for | s’excuser de |
+| to take responsibility | assumer |
+| a refund | un remboursement |
+| damage control | la limitation des dégâts |
+
+## S’excuser vraiment
+
+| Fausse excuse | Vraie excuse |
+| We are sorry if anyone was upset. | We are sorry that our kettle broke your window. |
+| Mistakes were made. | We made a mistake. |
+| Our lawyers are studying the question. | We will repair the window this week. |
+
+“**Mistakes were made**” : le passif cache le coupable. Les politiciens l’adorent. Les lecteurs l’ont repéré.
+
+? Pourquoi “We are sorry if anyone was upset” est-elle une mauvaise excuse ?
++ Le “if” met en doute la gêne et n’avoue rien
+~ Elle est trop longue
+~ Elle contient un futur
+> Une excuse honnête dit ce que l’on a fait, sans “if”.
+
+!anglais [Press release: precautionary recall of the Aurora kettle] Saltmere, 9 March 2027. Pemberton Kettles is recalling 1,200 Aurora kettles sold between 1 and 28 February 2027. In rare cases, the whistle may break under pressure and cause a small piece of metal to fly off. One shop window in Bath has been damaged. Nobody has been hurt. If the number under your kettle starts with AU27, please stop using it immediately. You can return it to any shop for a full refund or a free repair, with or without a receipt. “We are sorry for the worry this has caused,” says Winifred Pemberton, chair of the company. “We found the fault on Monday, we stopped production on Tuesday, and we will publish the results of our investigation by the end of the month.” For more information, please ring our free helpline, which is open every day from 8 a.m. to 8 p.m.
+
+| Anglais | Français |
+| precautionary | par précaution |
+| the whistle | le sifflet |
+| to fly off | être projeté |
+| a receipt | un ticket de caisse |
+| an investigation | une enquête |
+
+? Quelle information vient en premier dans le communiqué ?
++ Quels produits sont rappelés, et de quelles dates
+~ L’histoire de l’entreprise
+~ L’opinion de Winifred
+> Le communiqué répond d’abord à quoi, quand, où et que faire. Les émotions viennent après.
+
+!attention [Eventually, investigation] “**Investigation**” : une enquête (“an inquiry” aussi). “A survey” : une enquête par questionnaire. “**Eventually**” : finalement. Il ne veut pas dire « éventuellement », qui se dit “possibly”.
+
+?! Le lendemain, une boutique de Bath vous écrit : la vitrine a coûté 640 livres. Répondez en 90 à 110 mots : excuses, remboursement sous cinq jours, facture à envoyer, invitation à l’usine.
+> **Modèle.** Dear Ms Cole,
+> I am very sorry that one of our kettles broke your shop window last Monday, and I am relieved to hear that nobody was hurt.
+> We will of course pay for the full cost of the repair. Could you please send me a copy of the invoice for £640? You will receive the money within five working days.
+> We have found the cause of the problem, and all the kettles from the same series are being recalled.
+> I would also be glad to welcome you to our factory, so that you can see how we test our products.
+> Yours sincerely,
+> Rupert Ashdown
+> Ce modèle fait 105 mots.
+
+?! « Honesty is the best policy in a crisis. » Commentez en 100 à 120 mots.
+> **Modèle.** When something goes wrong, the first instinct of many companies is to keep silent. Lawyers advise caution, and managers hope that the story will disappear. It rarely does. In the age of social media, a customer’s video travels faster than any press release. If a company hides the truth, it will be judged twice: once for the mistake and once for the lie. In 1982, Johnson & Johnson withdrew 31 million bottles of Tylenol, although it was not guilty, and its customers came back. Honesty has a cost, since it may lead to refunds or lawsuits. Yet trust is even more expensive to rebuild. Speaking early, clearly and without excuses remains the wisest choice.
+> Ce modèle fait 114 mots.
+
+= Product recall : rappel d’un produit déjà vendu.
+= Press release : communiqué de presse.
+= Spokesperson : porte-parole.
+
+!retenir Protéger les gens, parler le premier, dire ce que l’on sait. A recall, a refund, a statement, a spokesperson. Une vraie excuse n’a pas de if. Tylenol, 1982 : 31 millions de flacons retirés. Eventually : finalement.
+
+# Inventer : de l’étincelle à l’étagère | 4
+
+Hugo, l’ingénieur, a mis au point une bouilloire qui prépare aussi les œufs. Le thé a un goût d’œuf. « Innovation is not an idea », dit Priya en reposant sa tasse. « It is an idea that somebody wants to buy twice. »
+
+## Invention ou innovation ?
+
+Une **invention** crée quelque chose de nouveau. Une **innovation** réussit à l’installer dans la vie des gens. L’histoire est pleine d’inventions géniales qui prennent la poussière.
+
+| Anglais | Français |
+| research and development (R&D) | la recherche et le développement |
+| a breakthrough | une percée |
+| a prototype | un prototype |
+| to launch a product | lancer un produit |
+| an early adopter | un acheteur de la première heure |
+| cutting-edge | de pointe |
+| to be outdated, obsolete | être dépassé |
+| disruption, disruptive | un bouleversement, qui bouleverse |
+| trial and error | l’essai et l’erreur |
+
+%flux De l’idée au rayon : idea > prototype > test > launch > improvement
+
+## La destruction créatrice
+
+En 1942, l’économiste **Joseph Schumpeter** décrit la “**creative destruction**”. Le neuf remplace l’ancien : la voiture chasse la calèche, le téléphone chasse le télégramme. Des emplois meurent, d’autres naissent. Mais rarement au même endroit, ni pour les mêmes personnes. Cette dernière phrase fait la différence entre une copie moyenne et une bonne copie.
+
+L’exemple le plus connu reste **Kodak**. En 1975, un jeune ingénieur de la maison fabrique un appareil photo sans pellicule. Les dirigeants trouvent l’objet « mignon », mais la pellicule rapporte des fortunes. Ils ne l’enterrent pas tout à fait, ils tardent. En janvier 2012, Kodak se place sous la protection du “Chapter 11”.
+
+? Quelle leçon tirer de Kodak ?
++ On peut inventer l’avenir et refuser de le vendre
+~ Les ingénieurs coûtent trop cher
+~ La photo a disparu
+> Le danger venait de l’intérieur : la peur d’abîmer un métier rentable.
+
+!anglais [The most successful product nobody wanted] In the early 1990s, engineers at several telephone companies added a small function to their mobiles. Users could send short messages of up to 160 characters. The managers were not impressed. Who would type on a tiny keyboard when he could simply speak? The service was hardly advertised. Then teenagers discovered it. It was cheap, it was silent, and parents could not hear it. Within a few years, billions of messages were crossing the planet every month. The story of the text message is a lesson in modesty. Experts are good at improving what exists; they are less good at guessing what people will do with it. A company cannot plan such surprises. What it can do is leave a door open, watch how customers use its products in the wrong way, and have the courage to call it the right way.
+
+| Anglais | Français |
+| to be impressed | être impressionné |
+| a keyboard | un clavier |
+| tiny | minuscule |
+| to guess | deviner |
+| modesty | la modestie |
+
+? Qui a fait le succès du SMS ?
++ Les adolescents, d’une manière que personne n’avait prévue
+~ Les directeurs des compagnies
+~ Une grande campagne de publicité
+> “Then teenagers discovered it.” L’usage a été inventé par les clients.
+
+## Phrases utiles sur l’innovation
+
+| Exemple en anglais | Usage |
+| Necessity is the mother of invention. | la nécessité fait trouver |
+| to think outside the box | sortir des habitudes |
+| to be ahead of its time | être en avance sur son temps |
+| to keep up with technology | rester à jour |
+| a double-edged sword | une arme à double tranchant |
+
+“**A double-edged sword**” est la formule idéale pour introduire un “however”.
+
+?! « Does innovation always mean progress? » Écrivez 120 à 140 mots.
+> **Modèle.** Innovation has changed our lives for the better in countless ways. Vaccines, washing machines and railways have saved lives, time and energy. Without risk-takers, we would still be reading by candlelight. However, new does not automatically mean better. Some innovations only create needs that nobody had, such as a fridge that sends messages. Others are a double-edged sword: social media connects families across the world, but it also spreads lies and anxiety. In addition, as Schumpeter explained in 1942, each innovation destroys old jobs, and the people who lose them are rarely those who get the new ones. I would say that innovation becomes progress when it answers a real need and when society helps those who pay the price. An invention is only a tool. What matters is the hand that holds it.
+> Ce modèle fait 134 mots.
+
+?! Traduisez. 1. L’entreprise dépense 6 % de son chiffre d’affaires en recherche. 2. Ce modèle est dépassé. 3. Ils ont lancé leur produit trop tôt. 4. Il est difficile de rester à jour.
+> 1. The company spends 6 per cent of its turnover on R&D.
+> 2. This model is outdated.
+> 3. They launched their product too early.
+> 4. It is difficult to keep up.
+
+= Breakthrough : percée, progrès décisif.
+= Creative destruction : remplacement de l’ancien par le neuf, selon Schumpeter.
+= Disruption : bouleversement d’un marché par une offre nouvelle.
+= Double-edged sword : arme à double tranchant.
+
+!retenir Invention : l’idée. Innovation : l’idée adoptée. Schumpeter, 1942. Kodak : 1975, puis 2012. To launch, outdated, cutting-edge. A double-edged sword annonce une nuance.
+
+# Protéger ses idées | 4
+
+Hank découvre au marché de Columbus une “Penderton Kettle”, à neuf dollars. Même forme, même couleur, un « d » en trop. Elle fond au premier usage. « I would sue them », dit-il, « but they seem to be based in a parking lot. »
+
+## Quatre protections
+
+| Outil | Ce qu’il protège | Durée habituelle |
+| a patent | une invention | 20 ans |
+| a trademark | un nom, un logo | 10 ans, renouvelables |
+| copyright | un texte, une musique, un logiciel | la vie de l’auteur, plus 70 ans |
+| a trade secret | une recette, une méthode | tant que l’on se tait |
+
+“**Intellectual property**” (IP) : la propriété intellectuelle. Pour obtenir un brevet, il faut **révéler** l’invention. C’est le marché passé avec la société : vous expliquez, elle vous protège vingt ans, puis tout le monde peut s’en servir. Le secret suit la route inverse. La recette du Coca-Cola n’est pas brevetée : le brevet serait mort depuis un siècle.
+
+? Pourquoi une entreprise choisit-elle parfois le secret plutôt que le brevet ?
++ Le brevet oblige à révéler l’invention et finit par expirer
+~ Le secret est obligatoire
+~ Le brevet est réservé aux Américains
+> “A patent expires after twenty years.” Un secret bien gardé n’expire pas.
+
+| Anglais | Français |
+| to infringe a patent | violer un brevet |
+| to sue somebody | poursuivre en justice |
+| a lawsuit | un procès |
+| counterfeit goods, fakes | des contrefaçons |
+| piracy | le piratage d’œuvres |
+| a licence (UK), a license (US) | une licence |
+| royalties | des redevances |
+| to file a patent | déposer un brevet |
+
+!attention [To sue, to pursue] “To **sue**” : poursuivre devant un juge. “To **pursue**” : poursuivre un but, une carrière. “She sued her dream” est une phrase triste.
+
+!anglais [The three-million-dollar spoon] A designer from Oregon spent eight years perfecting a spoon for people whose hands shake. She filed a patent, borrowed money and sold 5,000 spoons. Then a cheaper copy appeared online, with her own photographs. She had the law on her side. What she did not have was three million dollars, which is roughly what a patent trial can cost in America. Her lawyer advised her to smile and move on. Patents were created to protect small inventors against large companies. In practice, they sometimes protect large companies against everybody else, because a right that you cannot afford to defend is only a certificate. Not everything ended badly. A hospital group heard about the case, placed a large order and paid her a licence fee. “The copy shook more than my patients did,” its buyer explained. Quality, too, can be a form of protection.
+
+| Anglais | Français |
+| to shake | trembler |
+| roughly | à peu près |
+| a trial | un procès, un essai |
+| to move on | passer à autre chose |
+| a licence fee | un droit de licence |
+
+? Quel problème du système le texte montre-t-il ?
++ Défendre un brevet peut coûter plus que ce que possède l’inventeur
+~ Les cuillères ne peuvent pas être brevetées
+~ Les hôpitaux copient les inventeurs
+> “A right that you cannot afford to defend is only a certificate.”
+
+## Un débat : les médicaments
+
+| Pour des brevets forts | Contre |
+| la recherche coûte des milliards | des malades meurent faute d’argent |
+| sans protection, plus d’innovation | la recherche publique a payé une partie |
+| après 20 ans, le générique arrive | certains brevets sont prolongés par ruse |
+
+“**A generic drug**” : un médicament générique. Ce débat relie l’innovation, la justice et la santé. Il peut servir dans plusieurs thèmes.
+
+?! Écrivez un courriel de 80 à 100 mots au site qui vend la fausse bouilloire : retrait immédiat, preuve de la marque déposée, délai de cinq jours, suite judiciaire.
+> **Modèle.** Dear Sir or Madam,
+> We have noticed that your website is selling a product called “Penderton Kettle”. Its name, shape and colours are clearly copied from our own model.
+> “Pemberton” has been a registered trademark since 1948, and you will find the certificate attached. Moreover, this product melts when it is heated, which is dangerous for buyers.
+> We must ask you to remove it from your website within five days. If you fail to do so, we will have no choice but to take legal action.
+> Yours faithfully,
+> Priya Nair
+> Finance Director
+> Ce modèle fait 92 mots.
+
+?! « Do patents encourage innovation or slow it down? » Écrivez 100 à 120 mots.
+> **Modèle.** Patents were invented to reward creators. Without them, a rival could copy a new medicine in a few weeks, and nobody would pay for ten years of research. In exchange for protection, inventors must publish their idea, so that others can learn from it. However, the system has weaknesses. Some large firms file hundreds of patents simply to block their competitors, and small inventors can rarely afford a trial. Meanwhile, patients may wait years for a cheaper generic drug. On balance, I believe that patents encourage innovation, provided that they are granted for real inventions only and that they end on time. A wall should protect the garden, not the whole valley.
+> Ce modèle fait 112 mots.
+
+= Patent : brevet qui protège une invention pendant vingt ans.
+= Trade secret : information gardée secrète parce qu’elle a de la valeur.
+= Counterfeit : contrefaçon.
+= Royalties : redevances payées pour utiliser une création.
+
+!retenir Patent : invention, 20 ans. Trademark : nom et logo. Copyright : œuvre, vie plus 70 ans. Trade secret : le silence. To sue : poursuivre en justice. Un droit trop cher à défendre protège mal.
+
+# Du magasin au clic | 4
+
+La grande rue de Saltmere avait vingt-six boutiques en 2000. Il en reste onze, dont quatre vendent des cigarettes électroniques. Dolly y fait ses courses quand même. « The website never asks about my knee. »
+
+## Acheter sans bouger
+
+| Anglais | Français |
+| e-commerce, online shopping | la vente en ligne |
+| a brick-and-mortar shop | un magasin en dur |
+| a marketplace | une place de marché |
+| a shopping cart (US), basket (UK) | un panier |
+| to check out | passer à la caisse |
+| delivery, shipping | la livraison, l’expédition |
+| a return, to return an item | un retour, renvoyer un article |
+| the last mile | le dernier kilomètre |
+| a retailer | un détaillant |
+| footfall | la fréquentation d’un magasin |
+
+“**Click and collect**” : on achète en ligne, on retire en boutique. Un compromis entre les deux mondes.
+
+%courbes Boutiques ouvertes dans la grande rue de Saltmere :: boutiques
+| Année | Boutiques |
+| 2000 | 26 |
+| 2005 | 25 |
+| 2010 | 20 |
+| 2015 | 18 |
+| 2020 | 13 |
+| 2026 | 11 |
+! 2008 :: faillite de Woolworths
+
+Fin 2008, la chaîne **Woolworths** a fait faillite au Royaume-Uni. Plus de 800 magasins ont fermé en quelques semaines. Beaucoup de Britanniques en parlent encore comme d’un voisin disparu.
+
+? “Footfall has dropped by a third.” Que se passe-t-il ?
++ Un tiers de visiteurs en moins dans les magasins
+~ Un tiers des clients sont tombés
+~ Le football n’est plus à la mode
+> “Footfall” : le nombre de pas qui entrent, donc de visiteurs.
+
+## Ce que coûte un clic
+
+!anglais [Free returns are not free] Marisol Vega ordered three dresses in order to keep one. The other two travelled back through four warehouses, two lorries and a sorting centre. One was sold again. The other, it seems, was cheaper to throw away than to unpack, check and iron. Free returns helped online shops to win our confidence. Buying shoes without trying them on used to sound crazy; a free return made it reasonable. But habits followed. Some shoppers now order the same coat in three sizes and turn their bedroom into a fitting room. Several large brands have therefore started to charge a small fee, and the number of returns has fallen. Customers complained for a week. Shopkeepers in the High Street were not surprised. They have always known that somebody pays for the hanger, the light and the kind person who says, “Perhaps not in yellow.”
+
+| Anglais | Français |
+| a sorting centre | un centre de tri |
+| to try on | essayer (un vêtement) |
+| to iron | repasser |
+| a fitting room | une cabine d’essayage |
+| a hanger | un cintre |
+
+? Quel effet ont eu les frais de retour ?
++ Le nombre de retours a baissé
+~ Les ventes ont doublé
+~ Les cabines d’essayage ont fermé
+> “The number of returns has fallen.” Un petit prix change une habitude.
+
+## La boutique peut-elle survivre ?
+
+| Atout du magasin | Exemple en anglais |
+| toucher | You can feel the fabric. |
+| conseil | Someone knows your name. |
+| tout de suite | You take it home today. |
+| lien | It is a place to meet. |
+
+“**Showrooming**” : on essaie en magasin, puis on achète en ligne, moins cher. Les libraires connaissent bien.
+
+?! « Is online shopping killing our town centres? » Écrivez 120 à 140 mots.
+> **Modèle.** Walking through many British towns, one sees empty windows where there used to be butchers, bookshops and shoe shops. Online shopping is partly responsible. It is quick, it is open at midnight, and prices are often lower because a warehouse costs less than a shop in the centre. However, the internet is not the only cause. High rents, expensive parking and large shopping centres had already weakened the High Street long before. Some shops also resist remarkably well: hairdressers, cafés and repair shops offer something that no website can deliver. In my opinion, town centres will survive if they become places to meet rather than simply places to buy. Local councils could help by lowering rents and planting a few trees. As customers, we vote as well, every time we choose between a click and a walk.
+> Ce modèle fait 137 mots.
+
+?! Traduisez. 1. La livraison est gratuite à partir de 50 livres. 2. Les petits commerçants ne peuvent pas rivaliser avec ces prix. 3. Un colis sur quatre est renvoyé. 4. Elle a essayé la robe en magasin, puis l’a achetée en ligne.
+> 1. Delivery is free on orders over £50.
+> 2. Small shopkeepers cannot compete with these prices.
+> 3. One parcel in four is returned.
+> 4. She tried the dress on in a shop and then bought it online.
+
+= Brick-and-mortar : se dit d’un commerce qui a de vrais murs.
+= Footfall : nombre de visiteurs d’un magasin ou d’une rue.
+= Last mile : dernière étape d’une livraison, la plus chère.
+
+!retenir Brick-and-mortar contre e-commerce. A retailer, delivery, a return, footfall. Un petit prix change une habitude. Internet n’est pas seul coupable : loyers et centres commerciaux aussi. To try on : essayer un vêtement.
+
+# L’attention est la monnaie | 4
+
+Rupert pose son téléphone à 20 heures pour « cinq minutes ». Il le repose à 23 h 10. Il a vu quarante recettes, un combat de homards et un ancien collègue déguisé en radis. « I only wanted the weather. »
+
+## Le client ou le produit ?
+
+On dit souvent : “If you are not paying for the product, **you are the product**.” Les réseaux gratuits vendent votre attention à des annonceurs. Plus vous restez, plus ils gagnent.
+
+| Anglais | Français |
+| the attention economy | l’économie de l’attention |
+| a platform | une plateforme |
+| an algorithm | un algorithme |
+| a feed | un fil d’actualité |
+| to scroll | faire défiler |
+| screen time | le temps d’écran |
+| addictive | qui rend dépendant |
+| to be hooked on | être accro à |
+| cyberbullying | le harcèlement en ligne |
+| fake news, misinformation | de fausses nouvelles |
+| an echo chamber | une chambre d’écho |
+
+%flux Le moteur d’un réseau gratuit : attention > data > targeted ads > money > more attention
+
+“**Misinformation**” : une erreur que l’on partage de bonne foi. “**Disinformation**” : un mensonge fabriqué exprès. La nuance vaut un point.
+
+? “We live in an echo chamber.” Que veut dire l’image ?
++ Nous n’entendons que des avis semblables aux nôtres
+~ Nous vivons dans une grotte
+~ Nous parlons trop fort
+> L’algorithme nous montre ce que nous aimons déjà.
+
+## Protéger les plus jeunes
+
+Depuis le 10 décembre 2025, l’**Australie** interdit les principaux réseaux sociaux aux moins de 16 ans. Ce sont les plateformes, et non les enfants, qui risquent l’amende. Plusieurs pays observent l’expérience. Au Royaume-Uni, l’**Online Safety Act** de 2023 oblige les sites à protéger les mineurs, sous peine de lourdes amendes.
+
+!anglais [The café without wi-fi] A sign on the door says: “No wi-fi. Talk to each other. Pretend it is 1995.” Inside, a mother and her teenage son look at the menu as if it were a difficult exam. For the first ten minutes, he touches his pocket every thirty seconds. Then he asks what people used to do in 1995. She explains telephone boxes. He does not believe her. The owner did not plan a social experiment; he simply could not pay for a better connection. Yet his café is full every afternoon. Scientists still disagree about how much screens harm young people, and it would be wrong to blame a telephone for every sad teenager. However, few parents need a study to know what an uninterrupted conversation is worth. The boy left his number on the table, in pen, for a girl who had been drawing near the window. She called. On a landline.
+
+| Anglais | Français |
+| a sign | un panneau |
+| to pretend | faire semblant |
+| a telephone box | une cabine téléphonique |
+| to harm | nuire à |
+| a landline | un téléphone fixe |
+
+? Quelle prudence l’auteur montre-t-il ?
++ Les scientifiques ne sont pas d’accord sur l’ampleur du mal
+~ Il interdit les téléphones
+~ Il préfère les cabines
+> “It would be wrong to blame a telephone for every sad teenager.”
+
+?! « Should social media be banned for under-16s? » Écrivez 130 à 150 mots.
+> **Modèle.** Since December 2025, Australia has banned the main social media for children under 16, and many parents elsewhere would like to follow its example. Their fears are understandable. Some teenagers sleep less, compare themselves with perfect strangers and suffer from bullying that no longer stops at the school gate. A ban gives parents a simple answer: “It is the law.” However, it raises practical problems. How can a website check the age of its users without collecting even more personal data? Clever teenagers will also find ways around the rule, perhaps on more dangerous sites. Moreover, young people who feel isolated sometimes find real support online. In my opinion, a ban for the youngest makes sense, but it cannot replace education. Schools should teach pupils how algorithms work, and platforms should be punished when they design tools that make children unable to stop.
+> Ce modèle fait 143 mots.
+
+?! Traduisez. 1. Les fausses nouvelles se répandent plus vite que les vraies. 2. Elle passe trois heures par jour à faire défiler des vidéos. 3. Les plateformes gagnent de l’argent grâce à notre attention.
+> 1. Fake news spreads faster than real news.
+> 2. She spends three hours a day scrolling through videos.
+> 3. Platforms make money from our attention.
+
+= Attention economy : économie où l’on vend le temps et le regard des gens.
+= Disinformation : mensonge fabriqué exprès pour tromper.
+= Echo chamber : espace où l’on n’entend que des avis semblables au sien.
+
+!retenir You are the product. Attention, données, publicité ciblée, argent. Misinformation se trompe, disinformation ment. Australie : interdit aux moins de 16 ans depuis le 10 décembre 2025. News est singulier : fake news spreads.
+
+# L’IA au travail : collègue ou concurrente ? | 4
+
+Le nouvel assistant de Pemberton rédige les courriels. Le premier commence ainsi : « Dear valued banana ». Il avait mal lu un bon de commande de fruits. Priya le garde. « It writes faster than Rupert, and makes the same number of mistakes. »
+
+Ce thème, le numéro 5, est tombé en 2024 et en 2025. Il reviendra sous d’autres formes. Apprenez ce chapitre avec soin.
+
+## Le vocabulaire indispensable
+
+| Anglais | Français |
+| artificial intelligence (AI) | l’intelligence artificielle |
+| generative AI | l’IA qui produit des textes, des images |
+| a chatbot | un robot conversationnel |
+| machine learning | l’apprentissage automatique |
+| to automate, automation | automatiser, l’automatisation |
+| to replace | remplacer |
+| to assist, to support | aider, épauler |
+| repetitive tasks | des tâches répétitives |
+| to retrain, upskilling | se reconvertir, la montée en compétences |
+| job losses, job cuts | des pertes, des suppressions d’emploi |
+| to threaten, a threat | menacer, une menace |
+| productivity gains | des gains de productivité |
+
+## La peur est ancienne
+
+Entre 1811 et 1816, des ouvriers anglais du textile brisent les métiers à tisser qui les remplacent. On les appelle les **Luddites**, du nom d’un chef sans doute imaginaire, Ned Ludd. Aujourd’hui encore, “a **Luddite**” est quelqu’un qui refuse la technique. Les historiens rappellent pourtant qu’ils ne haïssaient pas les machines. Ils refusaient les salaires qui venaient avec.
+
+%flux Deux siècles de machines : Luddites, 1811 > assembly line, 1913 > computers, 1980s > internet, 1990s > generative AI, 2020s
+
+? À qui le mot “Luddite” s’applique-t-il aujourd’hui ?
++ À une personne hostile aux nouvelles technologies
+~ À un fabricant de robots
+~ À un amateur de loterie
+> Un mot de culture générale, bien placé, fait briller une copie.
+
+## Ce que l’on observe
+
+Parmi les entreprises britanniques d’au moins dix salariés, l’usage de l’IA est passé d’environ 12 % à l’automne 2023 à 35 % en juin 2026. Parmi celles qui s’en servent, la moitié environ disent que rien n’a changé pour l’effectif.
+
+%barres Entreprises britanniques d’au moins dix salariés qui utilisent l’IA : Autumn 2023 12 % > June 2026 35 %
+
+%matrice Tâche ou métier ? : Routine and digital = AI often does it > Routine and physical = robots, slowly > Creative or legal = AI drafts, humans decide > Human contact = AI rarely helps
+
+L’IA remplace plus souvent des **tâches** que des **métiers**. “AI replaces **tasks**, not **jobs**” : une phrase courte, utile, et vraie le plus souvent. Ajoutez “so far”, jusqu’ici.
+
+!anglais [The colleague who never sneezes] When the accounts office of Pemberton Kettles began to use an AI assistant, there was a secret bet on who would be replaced first. Nobody was. The assistant reads 300 invoices before breakfast and never sneezes on them. It also once paid a supplier for a wedding, because the word “reception” appeared on the bill. Louison now spends less time typing and more time asking questions. That is progress for her. She learnt her trade, however, by typing thousands of invoices, and by noticing slowly what a strange one looks like. Tomorrow’s beginners will start where the machine stops, on the difficult cases. How will they learn to swim if the shallow end has been closed? Economists count the jobs that disappear. Perhaps they should also count the first rungs of the ladder, because it is hard to climb when the ladder starts at the fourth.
+
+| Anglais | Français |
+| to sneeze | éternuer |
+| a bet | un pari |
+| a trade | un métier |
+| the shallow end | le petit bain |
+| a rung, a ladder | un barreau, une échelle |
+
+? Quelle inquiétude originale ce texte exprime-t-il ?
++ Les débutants risquent de perdre les tâches simples où l’on apprend
+~ Les machines vont éternuer
+~ Les factures vont disparaître
+> Les images du petit bain et des barreaux de l’échelle disent la même chose.
+
+?! « Is artificial intelligence a threat to employees? » Écrivez 135 à 165 mots, comme à l’examen.
+> **Modèle.** Every new machine has frightened workers, from the looms broken by the Luddites to the first computers. Artificial intelligence is no exception, and some fears are justified. Software can already write simple letters, answer customers and sort invoices. Employees who only perform repetitive tasks, and beginners who learn by performing them, are therefore at risk. Nevertheless, the picture is more balanced than headlines suggest. In June 2026, about a third of British firms with at least ten employees used AI, and roughly half of the users said that it had not changed the size of their workforce. The technology replaces tasks more often than whole jobs. It also makes mistakes that only an experienced person can spot. The real threat may be inequality. Those who are trained to use these tools will become more valuable, while the others will be left behind. Companies should consequently invest as much in people as in software. A good assistant deserves a good boss.
+> Ce modèle fait 160 mots.
+
+?! Traduisez. 1. L’IA remplace des tâches plutôt que des métiers. 2. Les salariés craignent de perdre leur emploi. 3. Il faudra former des millions de personnes. 4. Ces outils font gagner un temps précieux.
+> 1. AI replaces tasks rather than jobs.
+> 2. Employees are afraid of losing their jobs.
+> 3. Millions of people will have to be trained.
+> 4. These tools save precious time.
+
+= Generative AI : intelligence artificielle qui produit du texte, des images ou du son.
+= Upskilling : montée en compétences.
+= Luddite : personne hostile aux nouvelles technologies.
+= Automation : remplacement d’un geste humain par une machine.
+
+!retenir AI replaces tasks more often than jobs. Luddites, 1811. Royaume-Uni : 12 % des entreprises d’au moins dix salariés en 2023, 35 % en 2026. Craindre pour les débutants : un argument original. To save time, to be left behind.
+
+# Peut-on croire la machine ? | 4
+
+Edwin Hart demande à un robot la biographie de son père. Réponse superbe : il aurait gagné deux courses de chameaux et inventé la moutarde. « It is completely wrong », dit Edwin, songeur. « But Father would have loved it. »
+
+## Se tromper avec aplomb
+
+Une IA générative ne cherche pas la vérité. Elle calcule la suite la plus probable. Quand elle invente, on dit qu’elle a une “**hallucination**”. Le ton reste sûr, et c’est bien le danger.
+
+| Anglais | Français |
+| reliable, unreliable | fiable, peu fiable |
+| accurate, accuracy | exact, l’exactitude |
+| to make something up | inventer quelque chose |
+| a deepfake | un faux très réaliste, son ou image |
+| biased | qui a un parti pris |
+| to cheat, plagiarism | tricher, le plagiat |
+| human oversight | le contrôle humain |
+| to double-check | vérifier deux fois |
+| accountable | qui doit rendre des comptes |
+
+Des avocats, aux États-Unis comme au Royaume-Uni, ont été sanctionnés pour avoir cité devant un juge des affaires qui n’existaient pas. Le robot les avait inventées, avec dates et numéros.
+
+? “The chatbot made it up.” Que veut dire la phrase ?
++ Il a inventé l’information
+~ Il a maquillé l’écran
+~ Il a rattrapé son retard
+> “To make up” : inventer. “To catch up” : rattraper son retard.
+
+## Qui est responsable ?
+
+%flux En cas d’erreur, qui répond ? : the designer > the seller > the company that uses it > the person who signs
+
+Une règle simple se dégage : la machine propose, **l’humain signe**. Un comptable qui dépose une déclaration fausse ne peut pas répondre « c’est le logiciel ». En anglais : “You can delegate the task, but not **the responsibility**.”
+
+| Pays | Approche |
+| Union européenne | une loi, l’AI Act de 2024, appliquée par étapes selon le risque |
+| Royaume-Uni | des principes, suivis par chaque autorité de contrôle |
+| États-Unis | peu de règles fédérales, des lois dans certains États |
+
+!anglais [A letter from the headmistress] Dear parents, last month, a history teacher received twenty-six essays on the same subject. Twenty-four were excellent, and strangely alike. All of them praised the courage of Queen Matilda the Brave, who, as far as we know, never lived. We could forbid artificial intelligence. Our pupils would then use it under the table, as we once read comics. We have therefore chosen another path. From now on, pupils may ask a machine for help, provided that they say so, keep its answer, and correct it in red ink. The first lesson took place on Friday. One boy found eleven errors and has never looked so proud. A mistake made by a confident machine, he told me, is easier to see than one’s own. I do not know whether this method will work. I do know that a tool which cannot be questioned is not a tool, but a master.
+
+| Anglais | Français |
+| a headmistress | une directrice d’école |
+| alike | semblables |
+| as far as we know | à notre connaissance |
+| to forbid, forbade, forbidden | interdire |
+| provided that | à condition que |
+
+? Quel est le choix de la directrice ?
++ Autoriser l’outil à condition de le citer et de le corriger
+~ L’interdire totalement
+~ Faire écrire la reine Matilda
+> “Provided that they say so, keep its answer, and correct it in red ink.”
+
+?! Rédigez un mémo de 100 à 120 mots au service comptable sur l’usage de l’IA : aucun nom de client, tout vérifier, dire quand on s’en sert, questions à Priya.
+> **Modèle.** To: Accounts department
+> From: Priya Nair, Finance Director
+> Date: 15 March 2027
+> Subject: Using AI tools safely
+> AI tools can help us to write, translate and sort documents. They can also be wrong, so please follow four simple rules.
+> First, never enter a customer’s name, a bank account number or a salary. Second, check every figure against the original document. Third, tell the reader when a text has been written with the help of AI. Finally, remember that whoever signs a document is responsible for it, whatever the software says.
+> A short training session will be held on 22 March at 10 a.m. If you are unsure about anything, please ask me before you press the button.
+> Ce modèle fait 118 mots.
+
+?! « Should artificial intelligence be regulated? » Écrivez 110 à 130 mots.
+> **Modèle.** Every powerful technology has eventually been regulated. Cars need brakes, and medicines are tested before they are sold. Artificial intelligence should not be an exception, because it now influences who gets a loan, a job or a medical appointment. When a machine is wrong, someone must be able to explain and repair the mistake. Critics argue that strict rules will slow down innovation and help foreign rivals. Their concern is reasonable, especially for small firms that cannot employ ten lawyers. That is why the European approach is interesting: it depends on the level of risk. A program that recommends songs does not require the same control as one that reads X-rays. Rules of this kind do not stop progress. They make it possible for people to trust it.
+> Ce modèle fait 128 mots.
+
+= Hallucination : réponse inventée par une IA, donnée avec assurance.
+= Deepfake : image, son ou vidéo truqués et très réalistes.
+= Human oversight : contrôle exercé par une personne sur une machine.
+
+!retenir Hallucination : l’IA invente avec aplomb. To make up, to double-check, reliable, accurate. La machine propose, l’humain signe. Europe : une loi par niveau de risque. Provided that : à condition que.
+
+# Vos données valent de l’or | 4
+
+Pour recevoir un bon de réduction de 50 pence, Dolly a donné son nom, son adresse, sa date de naissance et la pointure de son mari. « It was a very good biscuit », plaide-t-elle.
+
+## Ce que l’on sème derrière soi
+
+| Anglais | Français |
+| personal data | les données personnelles |
+| privacy | la vie privée |
+| to collect, to store | collecter, conserver |
+| to track | suivre à la trace |
+| consent | le consentement |
+| a cookie | un témoin de connexion |
+| a digital footprint | une empreinte numérique |
+| surveillance | la surveillance |
+| to share with third parties | partager avec des tiers |
+| to delete | effacer |
+
+“**Data**” : le mot est un pluriel latin, mais l’anglais courant dit souvent “the data **is**”. Dans un texte soigné, “the data **show**” reste élégant. Choisissez, puis ne changez plus.
+
+## La loi européenne et ses cousines
+
+Le **GDPR** (general data protection regulation), le RGPD en français, s’applique depuis mai 2018. Le Royaume-Uni a gardé sa propre version après le Brexit. Les amendes peuvent atteindre 4 % du chiffre d’affaires mondial. Aux États-Unis, il n’existe pas de grande loi fédérale équivalente. La **Californie** a la sienne, et plusieurs États l’ont suivie.
+
+| Droit | Exemple en anglais |
+| savoir | What do you know about me? |
+| corriger | My address is wrong. |
+| effacer | Please delete my account. |
+| refuser | I do not want your e-mails. |
+
+? Un client écrit : “Please delete everything you have about me.” Quel droit exerce-t-il ?
++ the right to be forgotten
+~ the right to disconnect
+~ the right to strike
+> “The right to be forgotten” ou “right to erasure” : le droit à l’effacement.
+
+## Surveiller les salariés
+
+Certains logiciels comptent les frappes au clavier, prennent des captures d’écran ou suivent les camions. Les salariés parlent parfois de “**bossware**”. Où s’arrête la sécurité, où commence l’espionnage ?
+
+%pyramide De la confiance à la surveillance : results are discussed > working hours are recorded > e-mails are read > every key is counted > the camera is always on
+
+!anglais [The lorry that knew too much] After an accident in 2025, a transport company installed cameras in its lorries. One looks at the road, and nobody objects to it. The other looks at the driver. It counts yawns. After the third, a voice advises him to stop. Drivers were furious at first. Then one of them, a father of four, was woken by the voice at 3 a.m. on a motorway in the rain. He has not complained since. His colleague Denise takes another view. The same camera, she points out, knows when she cries, sings or phones her daughter during a break. Who watches these films, and for how long? Management promised that they would be deleted after seven days. In March, a manager quoted one that was five months old. A good reason had opened the door, and other reasons had quietly followed it in.
+
+| Anglais | Français |
+| to yawn, a yawn | bâiller, un bâillement |
+| a motorway (UK), a highway (US) | une autoroute |
+| to object to | s’opposer à |
+| to point out | faire remarquer |
+| to quote | citer |
+
+? Que montre la fin du texte ?
++ Un outil installé pour la sécurité peut servir ensuite à autre chose
+~ Les caméras ne fonctionnent pas
+~ Denise chante faux
+> Les Anglais appellent cela “**function creep**”, le glissement d’usage.
+
+?! « If you have nothing to hide, you have nothing to fear. » Discutez en 120 à 140 mots.
+> **Modèle.** This sentence sounds reasonable. Cameras help to catch thieves, and a phone company needs our address to send a bill. Most of us have never committed a crime. Yet the argument is weaker than it seems. We all close the bathroom door, not because we are guilty, but because privacy is part of a normal life. Moreover, we cannot know how our data will be used tomorrow. A harmless fact, such as a medical appointment, may interest an insurer or an employer in ten years’ time. Those who collect data also make mistakes, and it is hard to correct a file that we have never seen. I would therefore answer that we have nothing to hide, but a great deal to protect. Security matters, provided that it has limits, a clear purpose and someone who guards the guards.
+> Ce modèle fait 138 mots.
+
+?! Traduisez. 1. Ce site partage vos données avec des tiers. 2. Vous pouvez retirer votre accord à tout moment. 3. Les entreprises doivent effacer les données dont elles n’ont plus besoin.
+> 1. This website shares your data with third parties.
+> 2. You can withdraw your consent at any time.
+> 3. Companies must delete the data they no longer need.
+
+= Privacy : vie privée, droit de ne pas être observé.
+= GDPR : règlement européen sur les données personnelles, appliqué depuis mai 2018.
+= Function creep : glissement d’un outil vers un usage qui n’était pas prévu.
+
+!retenir Personal data, privacy, consent, to track, to delete. GDPR : mai 2018, jusqu’à 4 % du chiffre d’affaires mondial. États-Unis : pas de loi fédérale générale, mais des lois d’États. Nothing to hide, but a great deal to protect.
+
+# Le hameçon et le cadenas | 4
+
+Courriel de Rupert à Louison, un vendredi à 17 h 58 : « Buy £2,000 of gift cards at once. Do not ring me. » Louison l’appelle. Il est chez le dentiste, la bouche pleine de coton. « Hon hon », dit-il. Ce n’était pas lui.
+
+## Les armes du pirate
+
+| Anglais | Français |
+| a cyberattack | une cyberattaque |
+| a hacker | un pirate informatique |
+| phishing | l’hameçonnage |
+| malware | un logiciel malveillant |
+| ransomware, a ransom | un rançongiciel, une rançon |
+| a data breach, a leak | une fuite de données |
+| identity theft | le vol d’identité |
+| a password | un mot de passe |
+| two-factor authentication | la double vérification |
+| a backup | une sauvegarde |
+| to encrypt | chiffrer |
+
+“**Phishing**” se prononce comme “fishing”, pêcher. Le pirate lance mille hameçons. Il lui suffit d’un poisson pressé, un vendredi soir.
+
+%flux Une attaque ordinaire : a fake e-mail > one click > a stolen password > a silent visit > files locked > a ransom note
+
+? Quel détail aurait dû alerter Louison en premier ?
++ L’urgence et l’interdiction d’appeler
+~ Le prix en livres
+~ Le jour de la semaine
+> “At once”, “do not ring me” : la hâte et le secret sont les deux signatures de la fraude.
+
+## Une facture à neuf chiffres
+
+En avril 2025, la chaîne britannique **Marks & Spencer** a subi une cyberattaque. Ses ventes en ligne se sont arrêtées pendant des semaines. Elle a estimé la perte à environ 300 millions de livres. Les pirates étaient entrés en trompant des personnes, pas en forçant une machine. On parle de “**social engineering**”, la manipulation des gens.
+
+!anglais [The strongest lock in Saltmere] The bank has a steel door, three cameras and a guard called Bruno. Last year, criminals stole £80,000 from it without meeting any of them. They rang the front desk, very politely. The caller knew the manager’s name, the brand of the printer and the birthday of a cashier, which she had posted herself, with a photograph of the cake. He said that he was from the IT department and that he needed her password for two minutes. He was charming. Security experts repeat that people are the weakest link. Ms Reed, who runs the branch, dislikes the expression. “People are not the weakest link,” she says. “They are the only link that can become stronger.” Since then, staff have been trained to do something very un-British when a charming stranger asks for a favour. They hang up.
+
+| Anglais | Français |
+| to steal, stole, stolen | voler |
+| the IT department | le service informatique |
+| un-British | peu britannique |
+| a favour | un service |
+| to hang up | raccrocher |
+
+? Pourquoi Ms Reed n’aime-t-elle pas l’expression “the weakest link” ?
++ Elle pense que les personnes formées deviennent la meilleure défense
+~ Elle trouve Bruno trop faible
+~ Elle préfère les portes en acier
+> “They are the only link that can become stronger.”
+
+## Cinq gestes
+
+| Geste | Exemple en anglais |
+| vérifier | Ring the person who asked. |
+| compliquer | Use a long password for each site. |
+| doubler | Turn on two-factor authentication. |
+| copier | Back up your files every day. |
+| parler | Report a mistake at once, without shame. |
+
+?! Rédigez un mémo de 110 à 130 mots à tout le personnel après la tentative de fraude : ce qui s’est passé, trois règles, qui prévenir, aucun reproche.
+> **Modèle.** To: All staff
+> From: Priya Nair, Finance Director
+> Date: 12 April 2027
+> Subject: Fraudulent e-mails, please be careful
+> Last Friday, a member of staff received an e-mail that seemed to come from our CEO. It asked her to buy gift cards worth £2,000 and not to ring him. She rang him anyway, and we lost nothing. Thank you, Louison.
+> More messages of this kind will arrive. Please remember three rules. Never send money or a password because of an e-mail. Always check by phone, using a number you already know. Be suspicious when someone asks for speed or secrecy.
+> If you click on a strange link, tell the IT team immediately. Nobody will be blamed for reporting a mistake. Silence is the only thing that would worry us.
+> Ce modèle fait 128 mots.
+
+?! Traduisez. 1. Les pirates ont exigé une rançon. 2. Les données de 40 000 clients ont été volées. 3. Faites une sauvegarde de vos fichiers. 4. Méfiez-vous des messages urgents.
+> 1. The hackers demanded a ransom.
+> 2. The data of 40,000 customers were stolen, ou was stolen.
+> 3. Back up your files.
+> 4. Be suspicious of urgent messages.
+
+= Phishing : hameçonnage, faux message destiné à voler des informations.
+= Ransomware : logiciel qui bloque des fichiers contre une rançon.
+= Social engineering : manipulation des personnes pour entrer dans un système.
+= Data breach : fuite de données.
+
+!retenir Phishing, ransomware, data breach, backup. Marks & Spencer, avril 2025 : environ 300 millions de livres perdus. Urgence plus secret égale fraude. To hang up : raccrocher. Signaler vite, sans honte.
+
+# Deux milliards de personnes sans réseau | 4
+
+« Book online », dit la mairie. « Book online », dit le médecin. Agnes, 79 ans, n’a pas d’ordinateur. Elle vient donc chaque mardi à l’accueil de l’usine, où Dolly prend ses rendez-vous. « I am the internet », dit Dolly. « Page one. »
+
+## La fracture en chiffres
+
+“**The digital divide**” : la fracture numérique. En 2026, 6,3 milliards de personnes sont en ligne, soit 76 % de l’humanité. Deux milliards ne le sont pas.
+
+%barres Population en ligne en 2026 : High-income countries 93 % > Cities 82 % > World 76 % > Countryside 63 % > Low-income countries 32 %
+
+| Anglais | Français |
+| to have access to | avoir accès à |
+| broadband | le haut débit |
+| coverage | la couverture du réseau |
+| affordable | abordable |
+| digital literacy | la maîtrise des outils numériques |
+| to be left behind | être laissé de côté |
+| remote areas | des régions isolées |
+| the elderly, older people | les personnes âgées |
+| a device | un appareil |
+
+%matrice Les quatre causes : No network = remote areas > No money = expensive devices > No skills = nobody taught me > No trust = fear of fraud
+
+? Quelle statistique montre le mieux l’inégalité entre pays ?
++ 93 % en ligne dans les pays riches, 32 % dans les pays pauvres
+~ 82 % dans les villes
+~ 76 % dans le monde
+> La comparaison riches et pauvres va du simple au triple, ou presque.
+
+!attention [Actually, literacy] “**Actually**” : en fait. « Actuellement » se dit “currently”. “**Literacy**” : le fait de savoir lire et écrire. “Digital literacy” : savoir se servir du numérique. “Illiterate” : illettré.
+
+!anglais [The bus with twelve computers] Every Thursday, an old school bus stops in a village of 300 people in West Virginia. The seats are gone. In their place, twelve computers hum quietly. A miner’s widow learns to video-call her grandson. A farmer checks the price of hay. A seventeen-year-old applies to university, one line at a time, because the page takes forever to load at home. The bus costs $90,000 a year, and some officials find it expensive. Why not simply give everyone a tablet? The driver has seen the answer in kitchen drawers all over the county: tablets still in their boxes. A machine without a teacher, he says, is just a very smooth tray. Connecting villages requires cables, and governments like cables because they can be photographed. Patience is harder to photograph. Yet it is patience, two hours every Thursday, that turns a user name into a user.
+
+| Anglais | Français |
+| a widow | une veuve |
+| hay | le foin |
+| to load | charger |
+| a county | un comté |
+| a tray | un plateau |
+
+? Que démontre l’exemple des tablettes dans les tiroirs ?
++ L’équipement ne suffit pas sans apprentissage
+~ Les tiroirs sont trop petits
+~ Les fermiers préfèrent le foin
+> “A machine without a teacher is just a very smooth tray.”
+
+?! « Should all public services be available online only? » Écrivez 110 à 130 mots.
+> **Modèle.** Online services have obvious advantages. They are open day and night, they save paper, and a busy parent can renew a passport from the kitchen. Governments also save money, which can be used elsewhere. However, going “online only” would exclude those who need help the most. Many older people, families on low incomes and people with disabilities struggle with websites that change every year. A person who cannot fill in a form may lose a benefit or miss a medical appointment. Besides, some situations need a human ear, not a drop-down menu. I believe that services should be digital by choice, not by force. Keeping a telephone line and a desk in every town is expensive, but a democracy should not ask citizens for a password before listening to them.
+> Ce modèle fait 130 mots.
+
+?! Traduisez. 1. Un tiers des foyers n’a pas accès au haut débit. 2. Les personnes âgées ne doivent pas être laissées de côté. 3. Internet n’est pas abordable partout.
+> 1. A third of households do not have access to broadband.
+> 2. Older people must not be left behind.
+> 3. The internet is not affordable everywhere.
+
+= Digital divide : fracture numérique, écart d’accès et de compétences.
+= Digital literacy : capacité à se servir des outils numériques.
+= Broadband : internet à haut débit.
+
+!retenir 2026 : 6,3 milliards en ligne, 2 milliards hors ligne. Riches 93 %, pauvres 32 %. Quatre causes : réseau, argent, compétences, confiance. Digital by choice, not by force. Actually : en fait ; currently : actuellement.
+
+# Dossier de presse : la caisse sans caissière | 4
+
+Le supermarché de Saltmere a remplacé six caissières sur neuf par des machines. Dolly boycotte. Hugo adore. Ils sont mariés. L’usine entière suit le débat, et le journal local aussi. Trois textes, puis un document professionnel : vous voilà au travail.
+
+## Les trois documents
+
+!anglais [Document 1. Faster, simpler, cheaper] From “The City Compass”, an imaginary newspaper, 12 January 2027. Self-service checkouts were once a curiosity. Today, in many supermarkets, they handle more than half of all purchases. The reasons are easy to understand. Customers with three items no longer wait behind a family of six. Shops save on wages at a time when margins are thin, and they can stay open later. Fears about mass unemployment have not come true, either. Many cashiers have moved to other tasks, such as preparing online orders. “Nobody dreams of scanning tins for thirty years,” says a retail consultant. New machines, which recognise a product by its shape, will soon make the experience even smoother.
+
+!anglais [Document 2. Unexpected item in the bagging area] From “The Saltmere Herald”, an imaginary newspaper, 20 January 2027. Mrs Quint does not like being told off by a machine. “I have been buying cabbages for forty years,” she says, “and it calls me an unexpected item.” She is not alone. According to a survey carried out by the local college, 61 per cent of shoppers over 65 prefer a human cashier, and one in five said that the person at the till was sometimes the only one they spoke to that day. The savings are not so clear either. Theft tends to rise when nobody is watching. Several chains have quietly brought some cashiers back. A supermarket in the next town has even opened a “slow lane”, where chatting is allowed. It is always full.
+
+!exemple [Document 3. Dessin imaginaire, février 2027] Une vieille dame, manteau et chapeau, tient un bouquet de fleurs devant une caisse automatique. Sur l’écran de la machine, un grand cœur et ces mots : “PLEASE PLACE YOUR FEELINGS IN THE BAGGING AREA”. Derrière elle, une longue file de clients regarde son téléphone. Au fond, une caissière de chair et d’os porte un carton où l’on lit “MY DESK”.
+
+| Anglais | Français |
+| a checkout, a till | une caisse |
+| self-service | en libre-service |
+| to tell off | gronder |
+| theft | le vol |
+| the bagging area | la zone où l’on pose ses achats |
+| smooth | fluide, lisse |
+
+## Croiser les documents
+
+| Question | Doc 1 | Doc 2 | Doc 3 |
+| Pour qui est-ce utile ? | clients pressés, magasins | peu les personnes âgées | personne, semble-t-il |
+| L’emploi | on change de poste | on rappelle des caissières | la caissière part |
+| Le lien humain | absent du texte | essentiel | remplacé par une machine |
+
+? Sur quel point le document 1 garde-t-il le silence ?
++ Le lien humain entre caissière et client
+~ Le temps gagné
+~ Le coût des salaires
+> Ce qu’un texte tait est souvent aussi intéressant que ce qu’il dit.
+
+? Que représente le carton “MY DESK” ?
++ La caissière a perdu son emploi
+~ Elle déménage dans un bureau plus grand
+~ Elle vend des meubles
+> “Holding a box with her belongings” : l’image classique d’un licenciement.
+
+?! Synthèse en français des trois documents : 180 mots ± 10 %.
+> **Modèle.** Ces documents de janvier et février 2027, deux articles et un dessin, s’interrogent sur les caisses automatiques des supermarchés.
+> Leurs avantages sont réels. Elles traitent souvent plus de la moitié des achats, évitent l’attente aux clients pressés et réduisent les charges de magasins aux marges faibles. L’emploi résisterait, puisque des caissières préparent désormais les commandes en ligne (doc. 1).
+> Ce bilan optimiste mérite toutefois d’être corrigé. Le dessin montre une caissière qui part, ses affaires dans un carton (doc. 3). Les économies sont discutables, car les vols augmentent sans surveillance, au point que des enseignes rappellent du personnel (doc. 2).
+> Surtout, une caisse n’est pas qu’un lieu de paiement. Selon une enquête locale, 61 % des clients de plus de 65 ans préfèrent une personne. Pour un sur cinq, c’est parfois la seule conversation du jour (doc. 2). Le dessinateur s’en amuse avec tristesse : une vieille dame offre des fleurs à une machine, dans l’indifférence générale (doc. 3).
+> La file lente d’un magasin voisin, toujours pleine, suggère une solution : laisser le choix.
+> Ce modèle fait 181 mots.
+
+?! En anglais, 150 mots ± 10 % : commentez le dessin et donnez votre avis.
+> **Modèle.** The cartoon shows an old lady who is offering flowers to a self-service checkout. The machine answers with a heart and a cold instruction: “Please place your feelings in the bagging area.” Behind her, the other customers are staring at their phones, while a real cashier is leaving with her belongings in a box. The humour comes from the confusion between a machine and a person, but the picture is rather sad. The cartoonist suggests that we are saving time and losing company.
+> I partly agree. Self-service is convenient when you are in a hurry, and shops need to control their costs. However, for some elderly people, a few words with a cashier may be the only conversation of the day. Supermarkets should therefore offer both options, as some of them already do with a slow lane. Efficiency is useful, but a shop is also a place where people meet. No screen has ever asked about anyone’s knee.
+> Ce modèle fait 159 mots.
+
+?! Document professionnel, 150 mots ± 10 %. Vous êtes Helen Marsh, directrice du supermarché de Saltmere. Répondez à Dolly, qui a écrit pour se plaindre : remerciez, expliquez, annoncez une file lente dès le 1er mars avec deux caissières, proposez une aide aux machines, invitez-la à l’ouverture.
+> **Modèle.** Dear Mrs Quint,
+> Thank you for your letter of 21 January. I am sorry that our new checkouts have made your visits less pleasant, and I apologise on behalf of the machine for its remark about your cabbage.
+> We introduced self-service because many customers were tired of waiting, especially at lunchtime. However, your letter and several others have shown us that we went too far. A shop should not only be fast; it should also be friendly.
+> I am therefore happy to announce that, from 1 March, a “slow lane” will be open every day from 9 a.m. to 6 p.m. Two cashiers, whom you know well, will be there, and conversation will be encouraged. In addition, a member of staff will help anyone who wishes to try the machines.
+> We would be delighted if you could join us for the opening. There will be tea, and somebody to ask about your knee.
+> Yours sincerely,
+> Helen Marsh
+> Store Manager
+> Ce modèle fait 159 mots.
+
+!retenir Croiser, repérer les silences, relier le dessin aux articles. Synthèse : neutre, en français. Commentaire : décrire, expliquer, juger. Lettre : remercier, reconnaître, expliquer, proposer. To be in a hurry, on behalf of, in addition.
+
+# D’où vient l’électricité du thé ? | 5
+
+À la mi-temps des grands matchs, des millions de Britanniques allument leur bouilloire en même temps. Les ingénieurs du réseau appellent cela “TV pickup”. Rupert, lui, appelle cela « le plus beau moment de l’année ».
+
+Ce chapitre ouvre le thème 6 du programme : l’énergie et l’environnement.
+
+## Les sources
+
+| Anglais | Français |
+| fossil fuels: coal, oil, gas | les énergies fossiles : charbon, pétrole, gaz |
+| renewable energy, renewables | les énergies renouvelables |
+| wind power, a wind turbine | l’énergie éolienne, une éolienne |
+| solar power, a solar panel | l’énergie solaire, un panneau solaire |
+| hydropower, a dam | l’énergie hydraulique, un barrage |
+| nuclear power | l’énergie nucléaire |
+| a power station, a power plant | une centrale |
+| the grid | le réseau électrique |
+| a blackout, a power cut | une panne de courant |
+| energy bills | les factures d’énergie |
+
+En anglais, “**power**” veut dire à la fois pouvoir et courant électrique. “Power to the people” peut donc venir d’un militant ou d’un électricien.
+
+## Deux pays, deux mélanges
+
+Le 30 septembre 2024, le Royaume-Uni a fermé sa dernière centrale à charbon, 142 ans après avoir ouvert la première à Londres. En 2025, plus de la moitié de son électricité, un peu plus de 52 %, venait de sources renouvelables, surtout du vent. Aux États-Unis, le gaz domine.
+
+%barres Électricité américaine en 2025 : Gas 41 % > Renewables 24 % > Nuclear 18 % > Coal 17 %
+
+? Quelle phrase est juste ?
++ In 2025, coal still produced about a sixth of American electricity.
+~ In 2025, coal produced half of British electricity.
+~ In 2025, renewables were the main source in the USA.
+> 17 % : environ un sixième. Au Royaume-Uni, le charbon a disparu du réseau.
+
+!attention [Fuel] “**Fuel**” désigne tout combustible : essence, gaz, bois. “Petrol” (Royaume-Uni) et “gas” (États-Unis) : l’essence. Le gaz se dit “gas” ou “natural gas”. Un Américain qui “runs out of gas” est donc en panne d’essence, pas forcément de souffle.
+
+!anglais [Half-time] In the summer of 1990, England played Germany for a place in the final. When the match ended, millions of people stood up, sighed and put the kettle on. In a few minutes, demand jumped by an amount equal to more than a million kettles. For decades, engineers prepared for such moments with a television guide on the desk. Today, their problem has changed. It is no longer the tea that surprises them, but the weather. Wind turbines work beautifully on a stormy night, when nobody needs much electricity, and rest on a frozen, windless evening, when everybody does. Storing power, sharing it between countries and asking factories to wait an hour have become as important as producing it. The old question was: have we got enough? The new one is: have we got it now?
+
+| Anglais | Français |
+| to sigh | soupirer |
+| demand | la demande |
+| stormy, windless | orageux, sans vent |
+| to store | stocker |
+| frozen | gelé |
+
+? Quel est le nouveau problème des ingénieurs ?
++ Produire et stocker l’électricité au bon moment
+~ Trouver un guide de télévision
+~ Vendre plus de bouilloires
+> “The new one is: have we got it now?”
+
+## Le trilemme
+
+%matrice Trois exigences, un seul budget : Secure = no blackout > Affordable = fair bills > Clean = low carbon > The hard part = all three at once
+
+On parle d’“**energy trilemma**”. Le charbon était bon marché et sûr, mais sale. Le vent est propre et peu coûteux, mais irrégulier. Le gaz est souple, mais il pollue, et il faut souvent l’importer. L’expression montre au jury que vous savez peser.
+
+?! Décrivez en 80 à 100 mots l’électricité américaine de 2025 et comparez-la avec celle du Royaume-Uni.
+> **Modèle.** In 2025, natural gas was by far the main source of electricity in the United States, with 41 per cent of the total. Renewables came second, at 24 per cent, ahead of nuclear power, at 18 per cent. Coal still accounted for 17 per cent. The situation is very different in the United Kingdom, which closed its last coal-fired power station in September 2024. Renewable sources, mainly wind, produced more than half of British electricity in 2025. However, both countries still need gas when the wind drops and the sun goes down.
+> Ce modèle fait 92 mots.
+
+?! Traduisez. 1. Les factures d’énergie ont fortement augmenté en 2022. 2. Le pays dépend moins du charbon. 3. Il est difficile de stocker l’électricité. 4. Une panne a touché 10 000 foyers.
+> 1. Energy bills rose sharply in 2022.
+> 2. The country is less dependent on coal.
+> 3. Electricity is difficult to store.
+> 4. A power cut affected 10,000 homes.
+
+= Fossil fuels : énergies fossiles, charbon, pétrole et gaz.
+= Energy trilemma : difficulté d’avoir une énergie sûre, propre et abordable à la fois.
+= Grid : réseau électrique.
+
+!retenir Royaume-Uni : fin du charbon le 30 septembre 2024, plus de 52 % de renouvelable en 2025. États-Unis : gaz 41 %, renouvelables 24 %. Trilemma : secure, affordable, clean. Power : pouvoir et courant.
+
+# Oui aux éoliennes, mais pas chez moi | 5
+
+Un projet : douze éoliennes sur la colline de Saltmere. Réunion à la salle des fêtes. Tout le monde adore le vent. Tout le monde propose la colline du village voisin. Dans la salle du village voisin, au même moment, on propose Saltmere.
+
+## Nimby, Yimby
+
+“**NIMBY**” : “not in my back yard”, pas dans mon jardin. Le mot désigne une personne qui approuve un projet, à condition qu’il se fasse ailleurs. Son contraire, plus récent, est “**YIMBY**”. On les entend à propos des éoliennes, des logements, des prisons et des centres de données.
+
+| Anglais | Français |
+| a wind farm, a solar farm | un parc éolien, un parc solaire |
+| offshore, onshore | en mer, à terre |
+| a pylon | un pylône |
+| planning permission | le permis de construire |
+| local residents | les habitants |
+| to oppose, to object to | s’opposer à |
+| the landscape | le paysage |
+| an eyesore | une horreur, quelque chose de laid |
+| the energy transition | la transition énergétique |
+
+? “She supports wind power but campaigns against the turbines near her house.” C’est…
++ a NIMBY attitude
+~ a YIMBY attitude
+~ a blackout
+> D’accord sur le principe, pas à côté de chez elle.
+
+## Les arguments, sans caricature
+
+| Pour | Contre |
+| no fuel to import | intermittent, no wind, no power |
+| low running costs | changes the landscape |
+| jobs in the region | new pylons are needed |
+| no smoke, little carbon | effects on some birds |
+
+%flux Un projet accepté : early information > real listening > shared profits > a fair design > regular news
+
+Quand les habitants touchent une part des bénéfices ou paient moins cher leur courant, l’opposition baisse souvent. “**Community ownership**” : le projet appartient en partie aux habitants.
+
+!anglais [The hill that voted] Saltmere counted its votes on a rainy Thursday: 412 for the turbines, 398 against. Fourteen votes, or roughly one bus queue, decided the future of the hill. The campaign had not been elegant. One poster showed a dead owl; another showed a flooded village. Friends stopped speaking at the baker’s. What changed the result, according to most people, was neither the owl nor the flood. It was a table of figures. The company had offered to give the village five per cent of its income every year. Somebody worked out that this would pay for the swimming pool, which had been closed since 2019. Were the voters thinking of the planet or of their Sunday swim? Probably both. Purists may find that sad. But a transition that asks people to choose between their values and their interests will be slow. One that puts them on the same side might just be quick enough.
+
+| Anglais | Français |
+| an owl | une chouette |
+| flooded | inondé |
+| an income | un revenu |
+| to work out | calculer |
+| a purist | un puriste |
+
+? Qu’est-ce qui a fait basculer le vote ?
++ La part de revenus promise au village
+~ L’affiche de la chouette
+~ La pluie
+> “It was a table of figures.”
+
+?! « Why do people oppose projects that are good for the environment? » Écrivez 120 à 140 mots.
+> **Modèle.** Most people say that they want clean energy, yet many protest when a wind farm is planned near their village. It would be easy to call them selfish. In fact, their reasons deserve attention. They bear the noise, the traffic and the pylons, while the electricity and the profits travel somewhere else. They may also learn about the project when everything has already been decided. This attitude is often called “not in my back yard”, or NIMBY. However, if every village refuses, nothing will ever be built, and everyone will suffer from climate change. I think that the answer lies in fairness. When residents are informed early and receive a share of the income, for example through lower bills or a new school, their opinion often changes. People rarely reject progress itself. They reject progress that forgets them.
+> Ce modèle fait 138 mots.
+
+?! Traduisez. 1. Les habitants s’opposent au projet. 2. Le parc éolien fournira de l’électricité à 9 000 foyers. 3. Beaucoup trouvent les pylônes affreux. 4. Le permis de construire a été refusé.
+> 1. Local residents object to the project, ou oppose the project.
+> 2. The wind farm will provide electricity for 9,000 homes.
+> 3. Many people think that pylons are an eyesore.
+> 4. Planning permission was refused.
+
+= NIMBY : personne favorable à un projet, mais pas près de chez elle.
+= Offshore : en mer. Dans un autre contexte, à l’étranger.
+= Planning permission : permis de construire.
+
+!retenir Onshore à terre, offshore en mer. NIMBY : oui, mais ailleurs. An eyesore : une horreur. L’argument solide : partager les bénéfices avec les habitants. To object to + nom ou -ing.
+
+# Le climat, mots et chiffres | 5
+
+Saltmere, février : 17 degrés. Dolly sert le thé glacé. « Lovely weather », dit un client. Tobias regarde par la fenêtre une abeille perdue. « It is lovely », répond-il. « That is what worries me. »
+
+## Causes et effets
+
+| Anglais | Français |
+| climate change, global warming | le changement climatique, le réchauffement |
+| greenhouse gases | les gaz à effet de serre |
+| carbon emissions | les émissions de carbone |
+| a heatwave | une canicule |
+| a drought | une sécheresse |
+| a flood, flooding | une inondation, les inondations |
+| a wildfire | un feu de forêt |
+| sea levels | le niveau des mers |
+| extreme weather events | des phénomènes météo extrêmes |
+| deforestation | le déboisement |
+
+%flux La chaîne du réchauffement : burning fossil fuels > greenhouse gases > higher temperatures > melting ice, floods, droughts > people and crops at risk
+
+!attention [Climate change, sans the] “**Climate change**” ne prend pas d’article. “The climate” en prend un : “Climate change is changing **the** climate.” Les effets : “the effects **of** climate change **on** farming”.
+
+## Où en est-on ?
+
+L’**accord de Paris**, signé en 2015, vise à garder le réchauffement nettement sous 2 °C, et si possible sous 1,5 °C, par rapport à l’époque d’avant l’industrie. L’année 2024 a été la première à dépasser 1,5 °C. Novembre 2026 a été le premier **mois** à dépasser 2 °C. Un mois n’est pas une moyenne de vingt ans, et l’objectif se juge sur le long terme. Le signal n’en est pas moins sérieux.
+
+? “November 2026 was the first month on record above 2°C.” L’accord de Paris est-il déjà officiellement manqué ?
++ Non : il se juge sur une moyenne de long terme
+~ Oui, dès le premier mois
+~ Oui, car il interdit l’hiver
+> Une copie précise ne confond pas un mois et une tendance.
+
+## Deux verbes, deux stratégies
+
+“**Mitigation**” : réduire les causes. Moins d’émissions. “**Adaptation**” : se préparer aux effets. Des digues, des arbres, d’autres cultures. Un pays a besoin des deux, comme un marin qui bouche le trou **et** vide l’eau.
+
+| Mitigation | Adaptation |
+| wind farms | sea walls |
+| electric cars | trees in cities |
+| insulated homes | crops that need less water |
+
+“**Net zero**” : on n’émet pas plus que ce que l’on retire de l’atmosphère. Le Royaume-Uni a inscrit ce but dans la loi en 2019, pour **2050**. Il fut la première grande économie à le faire.
+
+!anglais [A letter from 2050] Dear Grandmother, you asked me to describe our summers. We get up at five, because by eleven the streets are empty. The school has thick white walls and a garden on its roof. I like it better than the photographs of yours. We still have strawberries, but they grow in April. Uncle Tom’s village has moved. It did not happen in one night, as in your films. First the insurance became too expensive, then the shop closed, and one day nobody bought the houses. You always ask whether we are angry with you. Sometimes we are. Our teacher says that in your time everybody knew and most people were busy. But she also shows us the trees along the canal, which somebody planted in 2027 without being sure that they would live. They did. It is ten degrees cooler underneath. We eat our lunch there. Thank you for those. Love, Ada
+
+| Anglais | Français |
+| thick | épais |
+| insurance | l’assurance |
+| to plant | planter |
+| underneath | en dessous |
+| cool, cooler | frais, plus frais |
+
+? Quel est le ton de cette lettre ?
++ Un mélange de reproche et de gratitude
+~ Une colère sans nuance
+~ Une totale indifférence
+> “Sometimes we are” (angry), puis “Thank you for those”.
+
+?! « Who should act first against climate change: governments, companies or individuals? » Écrivez 135 à 165 mots.
+> **Modèle.** Individuals are often told that they hold the key. Eating less meat, taking the train or repairing a kettle certainly helps, and millions of small gestures can change a market. Yet nobody can take a train that does not exist. Companies also have a duty to act, as they decide how products are made, packed and transported. Some of them have made real efforts. Others prefer slogans, and many fear that a greener product will simply make them more expensive than their rivals. This is why governments should, in my opinion, move first. They can build railways, tax pollution, help poor families insulate their homes and set the same rules for every firm. Since the Paris Agreement of 2015, however, promises have often been larger than results. Voters must therefore remind their leaders of what they signed. In the end, the three levels depend on each other: citizens push governments, governments guide companies, and companies change what we buy.
+> Ce modèle fait 159 mots.
+
+?! Traduisez. 1. Les inondations deviennent plus fréquentes. 2. Le pays s’est engagé à atteindre la neutralité carbone d’ici 2050. 3. Le réchauffement menace les récoltes. 4. Il faut réduire les émissions et se préparer aux canicules.
+> 1. Floods are becoming more frequent.
+> 2. The country is committed to reaching net zero by 2050.
+> 3. Global warming threatens crops.
+> 4. We must cut emissions and prepare for heatwaves.
+
+= Greenhouse gases : gaz à effet de serre.
+= Net zero : équilibre entre les émissions et ce que l’on retire de l’atmosphère.
+= Mitigation : réduction des causes du changement climatique.
+
+!retenir Climate change sans article. Accord de Paris, 2015 : bien moins de 2 °C, si possible 1,5 °C. Mitigation : agir sur les causes. Adaptation : se préparer. Net zero au Royaume-Uni : 2050, dans la loi depuis 2019.
+
+# Autour de la table : les COP et la justice climatique | 5
+
+Tobias explique les COP à la cantine. « Imagine two hundred neighbours who must agree on one recipe. Some have eaten all the cake. Some have never tasted it. And one has just left the kitchen. »
+
+## Trente ans de réunions
+
+“**COP**” : “Conference of the Parties”. Chaque année, presque tous les pays du monde négocient sur le climat.
+
+| Date | Étape |
+| 1992 | Rio : les pays décident d’agir ensemble |
+| 1997 | Kyoto : premiers engagements chiffrés de pays riches |
+| 2015 | Paris : tous les pays promettent un effort |
+| 2023 | Dubaï : on parle enfin de sortir des énergies fossiles |
+| 2026 | Antalya : le texte principal est rejeté |
+
+Les **États-Unis** ont quitté l’accord de Paris une première fois en 2020, sont revenus en 2021, puis sont repartis en janvier 2026. En novembre 2026, à **Antalya**, en Turquie, les délégués n’ont pas adopté le texte général de la **COP31**. Plusieurs décisions ont été renvoyées à la COP32, prévue en Éthiopie en novembre 2027.
+
+| Anglais | Français |
+| to reach a deal | parvenir à un accord |
+| to pledge, a pledge | s’engager, une promesse |
+| binding | contraignant |
+| to phase out | abandonner peu à peu |
+| a developing country | un pays en développement |
+| to withdraw from | se retirer de |
+| climate finance | l’argent pour le climat |
+| loss and damage | les pertes et dommages |
+| a target | un objectif |
+
+“To phase **out** fossil fuels” : en sortir. “To phase **down**” : les réduire. En 2021, à Glasgow, un seul petit mot, “down” au lieu de “out”, a occupé la dernière nuit pour le charbon. Preuve que les prépositions changent le monde.
+
+? “The agreement is not legally binding.” Que risque un pays qui ne tient pas sa promesse ?
++ Aucune sanction juridique directe
+~ Une amende automatique
+~ La prison
+> “Binding” : qui oblige en droit. Sans cela, il reste la pression et la réputation.
+
+## Qui doit payer ?
+
+Les pays riches ont brûlé le plus de charbon et de pétrole depuis deux siècles. Les pays pauvres en subissent souvent les premiers effets. C’est la question de la “**climate justice**”.
+
+%matrice Pollué et touché : Rich, big polluters = should pay more, say critics > Emerging, fast growing = want time to grow > Poor, small polluters = hit first and hardest > Oil producers = fear for their income
+
+!anglais [The island at the microphone] The delegate from a small Pacific island had been given three minutes. She did not speak about percentages. She described her school. It has six classes, a mango tree and a line painted on the wall, which shows how high the water came in March. Her country has almost no factories. Its total emissions are smaller than those of a single large airport. “You often call us vulnerable,” she said. “We are not vulnerable by nature. We have been made vulnerable, by things that we did not do.” The room applauded for a long time. Then the delegates went back to a sentence about whether countries “should” or “shall” act. It was two in the morning. On the way out, a journalist asked her if such meetings were useless. She thought for a moment. “If I am not at the table,” she answered, “I will be on the menu.”
+
+| Anglais | Français |
+| a delegate | un délégué |
+| vulnerable | vulnérable, exposé |
+| on the way out | en sortant |
+| useless | inutile |
+| to applaud | applaudir |
+
+? Que veut dire la dernière phrase ?
++ Si elle n’est pas là pour se défendre, d’autres décideront à ses dépens
+~ Elle a faim après la réunion
+~ Elle préfère le restaurant
+> “If you are not at the table, you are on the menu.” Un dicton politique connu. Expliquez-le toujours en une phrase.
+
+!attention [Shall, should] Dans un traité ou un contrat, “**shall**” oblige : « doit ». “**Should**” conseille : « devrait ». Une nuit entière peut se jouer entre les deux.
+
+?! « Are international climate conferences useful? » Écrivez 120 à 140 mots.
+> **Modèle.** Climate conferences are easy to mock. Thousands of delegates fly across the world to discuss emissions, and they often leave with a text that pleases nobody. In November 2026, the meeting in Antalya even failed to adopt its main declaration. Yet it would be a mistake to give up. The Paris Agreement of 2015 was born in one of these conferences, and it still guides laws, investments and court decisions. These meetings are also one of the few places where a small island can speak to a great power on equal terms. The real weakness lies elsewhere: promises are rarely binding, and nobody is punished for breaking them. Conferences should therefore be shorter, more precise and followed by public controls. They will not save the climate alone, but without them each country would simply wait for its neighbour to begin.
+> Ce modèle fait 140 mots.
+
+?! Traduisez. 1. Les États-Unis se sont retirés de l’accord. 2. Les pays riches ont promis de financer la transition. 3. Aucun accord n’a été trouvé cette nuit. 4. Les plus pauvres sont touchés en premier.
+> 1. The United States has withdrawn from the agreement.
+> 2. Rich countries have pledged to finance the transition.
+> 3. No deal was reached last night.
+> 4. The poorest are hit first.
+
+= To phase out : abandonner peu à peu.
+= Climate justice : idée que ceux qui ont le plus pollué doivent aider ceux qui en souffrent.
+= Binding : contraignant en droit.
+
+!retenir Paris, 2015 ; Antalya, 2026 : texte rejeté ; COP32 en Éthiopie, 2027. États-Unis : sortis de nouveau en janvier 2026. Phase out : sortir ; phase down : réduire. Shall oblige, should conseille.
+
+# Faire payer la fumée | 5
+
+Priya reçoit une facture d’un genre nouveau : une ligne « carbon ». Rupert proteste. « We are paying for smoke! » Priya acquiesce. « We always were. Now it is on the invoice. »
+
+## Le prix de ce qui ne coûtait rien
+
+Quand une usine pollue une rivière, le dégât ne figure pas dans ses comptes. Quelqu’un d’autre paie. Les économistes parlent d’“**externality**”, un effet sur autrui que le prix oublie. L’idée des taxes vertes : remettre ce coût dans le prix. “**The polluter pays**” : le pollueur paie.
+
+| Outil | Comment ça marche |
+| a carbon tax | on paie chaque tonne émise |
+| cap and trade | un plafond, et des permis que l’on échange |
+| a subsidy | une aide à ceux qui font mieux |
+| a ban | on interdit |
+| a deposit scheme | une consigne que l’on récupère |
+
+Depuis janvier 2026, l’Union européenne fait payer le carbone de certains produits importés, comme l’acier ou le ciment. C’est le mécanisme d’ajustement aux frontières, **CBAM** en anglais. Le Royaume-Uni lance le sien le 1er janvier 2027. But : éviter le “**carbon leakage**”, la fuite des usines vers des pays moins stricts.
+
+? À quoi sert un “carbon border tax” ?
++ À éviter que les usines partent polluer ailleurs
+~ À vendre du charbon aux douaniers
+~ À fermer les frontières
+> Sans cela, l’acier local paie son carbone et l’acier importé n’en paie pas.
+
+## La voiture, champ de bataille
+
+| Anglais | Français |
+| an electric vehicle (EV) | un véhicule électrique |
+| a petrol car, a diesel car | une voiture à essence, au diesel |
+| a charging point | une borne de recharge |
+| range anxiety | la peur de tomber en panne de batterie |
+| public transport | les transports en commun |
+| a congestion charge | un péage urbain |
+| to phase in | introduire peu à peu |
+
+Au Royaume-Uni, les voitures électriques ont représenté 34,3 % des ventes neuves en novembre 2026, un record. Depuis le début de l’année, la part était de 27,2 %. L’objectif fixé aux constructeurs pour 2026 était de 33 %.
+
+%barres Voitures électriques neuves au Royaume-Uni en 2026 : November 34,3 % > Target for the year 33 % > January to November 27,2 %
+
+!anglais [The nurse and the green zone] Carol drives to the hospital at 5 a.m., when there are no buses. Her car is fourteen years old, and it now costs her £12.50 a day to enter the city. She understands why. She works in the children’s ward, and she has seen what dirty air does to small lungs. She still finds it strange that the surgeon, whose new electric car cost £70,000, pays nothing at all. Green taxes work: when pollution becomes expensive, people change their habits. They also hurt most those who cannot change. Economists have a solution. The money collected should be given back, as help to buy a cleaner car or as a cheque sent to every household. Where this has been done clearly, protest has been weaker. “I am in favour of clean air,” says Carol. “I would just like it to be paid for by everybody’s lungs, not only by mine.”
+
+| Anglais | Français |
+| a ward | un service d’hôpital |
+| lungs | les poumons |
+| a surgeon | un chirurgien |
+| a household | un ménage, un foyer |
+| to be in favour of | être favorable à |
+
+? Que propose l’article pour rendre ces taxes plus justes ?
++ Rendre l’argent aux ménages, sous forme d’aide ou de chèque
+~ Supprimer l’hôpital
+~ Faire payer les enfants
+> “The money collected should be given back.”
+
+?! « Are green taxes fair? » Écrivez 120 à 140 mots.
+> **Modèle.** The principle of green taxes seems fair: whoever pollutes should pay. For a long time, factories and drivers left the bill to others, in the form of illness, floods and dirty rivers. A tax puts this hidden cost back into the price, and it encourages people to look for alternatives. In practice, however, the burden is not shared equally. A nurse who drives an old car to work at 5 a.m. has no real choice, whereas a wealthy driver can simply buy an electric vehicle. If the poorest feel punished, they will reject the whole transition. Governments should therefore give the money back, for instance by improving buses or helping families to replace old boilers. A green tax is fair when it changes behaviour, not when it merely collects money from people who have no other solution.
+> Ce modèle fait 137 mots.
+
+?! Traduisez. 1. Les pollueurs devraient payer. 2. Les ventes de voitures électriques ont atteint un niveau record. 3. Cette taxe pèse surtout sur les ménages modestes. 4. Il n’y a pas assez de bornes de recharge.
+> 1. Polluters should pay.
+> 2. Sales of electric cars have reached a record level.
+> 3. This tax mainly affects low-income households.
+> 4. There are not enough charging points.
+
+= Externality : effet d’une activité sur d’autres personnes, absent du prix.
+= Carbon leakage : départ des usines vers des pays aux règles plus souples.
+= Cap and trade : plafond d’émissions et marché de permis.
+= Subsidy : aide publique versée à une activité.
+
+!retenir The polluter pays. Carbon tax, cap and trade, subsidy, ban. CBAM : Europe en 2026, Royaume-Uni en 2027. Royaume-Uni : 34,3 % de voitures électriques en novembre 2026. Une taxe verte juste rend l’argent à ceux qui n’ont pas le choix.
+
+# Réparer, réutiliser, recommencer | 5
+
+Chaque premier samedi du mois, l’atelier de Pemberton ouvre ses portes. On y apporte grille-pain, lampes et cœurs brisés. Barry répare les deux premiers. Pour les troisièmes, il y a les scones.
+
+## La ligne et le cercle
+
+Notre économie est souvent une **ligne** : on prend, on fabrique, on jette. En anglais : “**take, make, waste**”. L’économie **circulaire** referme la boucle.
+
+%flux L’économie circulaire : design to last > use > repair > reuse > recycle > new product
+
+| Anglais | Français |
+| the circular economy | l’économie circulaire |
+| waste | les déchets, le gaspillage |
+| to throw away | jeter |
+| to reuse, to refill | réutiliser, remplir de nouveau |
+| to recycle | recycler |
+| planned obsolescence | l’obsolescence programmée |
+| spare parts | des pièces détachées |
+| the right to repair | le droit à la réparation |
+| single-use plastic | le plastique à usage unique |
+| to upcycle | transformer en mieux |
+
+L’ordre compte. “**Reduce, reuse, recycle**” : réduire d’abord, réutiliser ensuite, recycler en dernier. Recycler demande de l’énergie et abîme souvent la matière. C’est la roue de secours, pas le volant.
+
+? Quel geste vient en premier ?
++ Reduce
+~ Recycle
+~ Upcycle
+> Le meilleur déchet est celui que l’on ne crée pas.
+
+!attention [Waste] “**Waste**” : déchets, sans “s”. “To waste time” : perdre du temps. “A waste **of** money” : de l’argent gaspillé. “Rubbish” (Royaume-Uni), “garbage” ou “trash” (États-Unis) : les ordures.
+
+## Fait pour casser ?
+
+En 1924, les grands fabricants d’ampoules se sont entendus pour limiter la durée des lampes à environ 1 000 heures. On les appelle le **cartel Phœbus**. C’est l’exemple historique de la “planned obsolescence”. Plus récemment, on discute des téléphones collés, des vis impossibles et des mises à jour qui ralentissent les vieux appareils. L’Union européenne a adopté en 2024 une directive sur le **droit à la réparation**.
+
+!anglais [The toaster with eleven screws] Barry has a theory about screws. A product made to be repaired has four of them, and you can see them all. A product made to be replaced has eleven, two of which are hidden under a sticker that says “Do not open”. Last Saturday, a retired teacher brought him a toaster that had stopped working after thirteen months. The guarantee lasted twelve. Inside, everything was perfect except for a plastic clip, worth perhaps three pence. The manufacturer does not sell it. Barry made one from a coffee spoon. “It is not a miracle,” he said. “It is a clip.” Repair cafés like this one will not empty the landfills. They do something quieter. A person who has once seen the inside of a toaster buys the next one differently. She turns it over in the shop, and she counts the screws.
+
+| Anglais | Français |
+| a screw | une vis |
+| a sticker | un autocollant |
+| a guarantee | une garantie |
+| a toaster | un grille-pain |
+| worth | d’une valeur de |
+
+? Quel est le vrai effet d’un atelier de réparation, selon l’auteur ?
++ Il change la façon d’acheter
+~ Il vide les décharges
+~ Il vend des cuillères
+> “A person who has once seen the inside of a toaster buys the next one differently.”
+
+## L’intérêt de l’entreprise
+
+| Modèle | Exemple en anglais |
+| louer au lieu de vendre | We rent the machine and repair it. |
+| reprendre l’ancien | Bring back your old kettle. |
+| vendre des pièces | Handles cost £4. |
+| remettre à neuf | refurbished phones, with a guarantee |
+
+“**Refurbished**” : remis à neuf. Le marché des téléphones “refurbished” grandit chaque année : moins cher pour l’acheteur, rentable pour le vendeur, meilleur pour la mine de cobalt.
+
+?! « Should companies be forced to make products that can be repaired? » Écrivez 120 à 140 mots.
+> **Modèle.** Many of us have thrown away a toaster because a tiny piece of plastic was broken and could not be bought anywhere. This waste is expensive for families and harmful to the planet. Forcing companies to sell spare parts and to use ordinary screws would therefore make sense. Products would last longer, and small repair shops would create local jobs. Manufacturers reply that repairable phones would be thicker, less waterproof and more expensive. There is some truth in this, but the same industry has solved far more difficult problems. A law would also be fair, since every competitor would have to follow the same rules. I would support it, with one condition: customers must do their part. A right to repair is useless if we still replace a phone every two years simply because the new one is blue.
+> Ce modèle fait 139 mots.
+
+?! Traduisez. 1. Cet appareil est moins cher à remplacer qu’à réparer. 2. C’est un gaspillage d’énergie. 3. Les pièces détachées ne sont plus vendues. 4. Le plastique à usage unique est interdit.
+> 1. This device is cheaper to replace than to repair.
+> 2. It is a waste of energy.
+> 3. Spare parts are no longer sold.
+> 4. Single-use plastic is banned.
+
+= Circular economy : économie où les produits et matières servent plusieurs fois.
+= Planned obsolescence : fabrication d’objets faits pour s’user vite.
+= Refurbished : remis à neuf avant d’être revendu.
+
+!retenir Take, make, waste contre reduce, reuse, recycle. Waste n’a pas de pluriel. Cartel Phœbus, 1924 : 1 000 heures par ampoule. The right to repair. Le meilleur déchet est celui que l’on ne crée pas.
+
+# Nourrir, boire, partager la Terre | 5
+
+À la cantine, Tobias pèse les restes d’une semaine : 31 kilos. Il les expose dans une grande boîte de verre, avec une pancarte. L’appétit de tous en souffre un peu. Le gaspillage aussi : 12 kilos la semaine suivante.
+
+## À table
+
+| Anglais | Français |
+| food waste | le gaspillage alimentaire |
+| a crop, to grow crops | une récolte, cultiver |
+| farming, a farmer | l’agriculture, un agriculteur |
+| livestock, cattle | le bétail, les bovins |
+| organic food | la nourriture biologique |
+| locally grown | cultivé dans la région |
+| food miles | les kilomètres parcourus par les aliments |
+| a shortage | une pénurie |
+| hunger, starvation | la faim, la famine |
+| biodiversity | la biodiversité |
+
+Un tiers environ de la nourriture produite dans le monde est perdu ou jeté. En même temps, des centaines de millions de personnes ne mangent pas à leur faim. La phrase est rude, et c’est pourquoi elle ouvre bien une copie.
+
+!attention [Biological] “**Organic**” : bio. “A biological tomato” fait penser à un laboratoire. Et “**chemicals**” : des produits chimiques.
+
+? “This lettuce is organic but has flown 9,000 kilometres.” Quel problème la phrase soulève-t-elle ?
++ Un produit bio peut avoir une forte empreinte à cause du transport
+~ La salade n’aime pas l’avion
+~ Le bio est interdit
+> “Food miles” : les kilomètres alimentaires. Le bon exemple d’une nuance.
+
+## L’eau, l’or de demain
+
+%barres Eau sur Terre : Salt water 97,5 % > Fresh water 2,5 %
+
+Et l’essentiel de l’eau douce est pris dans les glaces ou enfoui dans le sol. “**Water stress**” : un pays manque d’eau à certaines saisons. L’agriculture en consomme de loin la plus grande part, environ 70 % de l’eau prélevée.
+
+Au Royaume-Uni, le sujet est aussi politique. L’eau d’Angleterre et du pays de Galles a été **privatisée** en 1989. Les rejets d’eaux usées dans les rivières et les dettes de certaines compagnies ont provoqué une grande colère. Thames Water, la plus grosse, a frôlé la faillite.
+
+!anglais [The strawberry in December] It sits on a cake in a London window, red, shiny and completely lost. Two weeks earlier, it was growing under plastic in a dry region of Spain, where farmers dig deeper wells each year. It has crossed two countries in a cold lorry. It tastes, honestly, of water, which is what it is made of. Should we be ashamed of it? The question is less simple than it looks. The people who picked it needed the job. A British strawberry grown in a heated greenhouse in December could be worse for the climate than one that has travelled by road. The easiest answer is also the oldest. For thousands of years, people ate strawberries in June and thought about them the rest of the time. Waiting costs nothing, uses no water and has an additional advantage. In June, they taste of strawberry.
+
+| Anglais | Français |
+| shiny | brillant |
+| a well | un puits |
+| to be ashamed of | avoir honte de |
+| to pick | cueillir |
+| a greenhouse | une serre |
+
+? Quel est le conseil de l’auteur ?
++ Manger les fraises à la bonne saison
+~ Ne plus jamais manger de fraises
+~ Les cultiver en hiver sous serre chauffée
+> “Waiting costs nothing.” Et la nuance : la serre chauffée locale peut être pire que le camion.
+
+?! Rédigez un mémo de 110 à 130 mots au personnel de la cantine de Pemberton : résultats de la pesée, trois mesures dès le 3 mai 2027, but de diviser les restes par deux.
+> **Modèle.** To: Canteen staff and users
+> From: Tobias Okafor, Sustainability Manager
+> Date: 26 April 2027
+> Subject: Less food in the bin
+> Last month, we weighed our leftovers for one week. The result was 31 kilos, which represents about 60 full meals.
+> From 3 May, we will try three simple measures. First, you will be able to choose between a small and a large plate, at different prices. Second, bread will be served on request only. Third, any remaining meals will be offered at £1 after 2 p.m.
+> Our aim is to halve our food waste by the end of June. We will publish the figure every Friday next to the menu.
+> Your ideas are welcome. Please leave them in the red box near the tea urn.
+> Ce modèle fait 125 mots.
+
+?! Traduisez. 1. Un tiers de la nourriture est jeté. 2. Les agriculteurs manquent d’eau. 3. Ces légumes sont cultivés dans la région. 4. La sécheresse a provoqué une pénurie de blé.
+> 1. A third of all food is thrown away.
+> 2. Farmers are short of water.
+> 3. These vegetables are grown locally.
+> 4. The drought caused a shortage of wheat.
+
+= Food miles : distance parcourue par un aliment jusqu’à l’assiette.
+= Water stress : manque d’eau régulier dans une région.
+= Shortage : pénurie.
+
+!retenir Organic : bio. A shortage, a drought, a crop. Un tiers de la nourriture perdu. Eau privatisée en 1989 en Angleterre et au pays de Galles. Le local n’est pas toujours meilleur : tout dépend de la saison et du chauffage.
+
+# La boîte qui a rétréci le monde | 5
+
+Dans la cour, un conteneur bleu. Dedans : 9 000 bouilloires pour l’Ohio. Louison en fait le tour. Une simple boîte en acier. « That box », dit Priya, « did more for world trade than any politician. »
+
+Ce chapitre ouvre le thème 7 : la mondialisation et le développement.
+
+## Une boîte, une révolution
+
+Le 26 avril 1956, un transporteur américain, **Malcom McLean**, charge 58 conteneurs sur un vieux pétrolier. Avant lui, des dockers portaient sacs et caisses un par un pendant des jours. Avec la boîte, une grue suffit, et quelques heures. Le prix du transport s’effondre. Fabriquer loin devient rentable.
+
+%flux Comment le monde a rétréci : steamships > containers > cheap flights > the internet > global brands
+
+| Anglais | Français |
+| globalisation | la mondialisation |
+| a container ship | un porte-conteneurs |
+| to ship goods | expédier des marchandises |
+| imports, exports | les importations, les exportations |
+| trade | le commerce, les échanges |
+| overseas, abroad | outre-mer, à l’étranger |
+| a trading partner | un partenaire commercial |
+| emerging countries | les pays émergents |
+| worldwide | dans le monde entier |
+
+“**Good**” : bon. “**Goods**” : des marchandises, toujours au pluriel. “**Freight**” : le fret, les marchandises transportées.
+
+? Pourquoi le conteneur a-t-il changé le commerce ?
++ Il a rendu le transport rapide et bon marché
+~ Il a rendu les bateaux plus jolis
+~ Il a supprimé les ports
+> Quand le transport coûte presque rien, on peut fabriquer loin.
+
+## Gagnants et perdants
+
+| Gains | Losses |
+| cheaper products | factory closures in rich countries |
+| jobs in emerging countries | poor working conditions |
+| new markets for exporters | pollution from transport |
+| shared ideas and technology | similar shops everywhere |
+
+Depuis 1990, la mondialisation a aidé des centaines de millions de personnes, surtout en Asie, à sortir de la grande pauvreté. Dans le même temps, des villes industrielles d’Angleterre et d’Amérique se sont vidées. On appelle “**Rust Belt**”, la ceinture de rouille, l’ancienne région industrielle du nord-est des États-Unis. L’Ohio de Hank en fait partie.
+
+!anglais [Six days in the canal] On 23 March 2021, a ship as long as four football pitches turned sideways in the Suez Canal and stopped. For six days, nobody could get past. More than 300 vessels waited, carrying coffee, sheep, garden furniture and parts for cars that would not be finished that month. The internet laughed at the tiny digger that was sent to free the giant. Then the laughter faded, as people understood what they were seeing. About twelve per cent of world trade used that narrow strip of water. A gust of wind had closed it. For thirty years, companies had learnt to keep almost nothing in stock and to order everything just in time. It was clever, cheap and fragile. After the canal came other shocks: a pandemic, a war, new tariffs. “Just in time” has now met its careful cousin. It is called “just in case”.
+
+| Anglais | Français |
+| sideways | de travers |
+| a vessel | un navire |
+| a digger | une pelleteuse |
+| a strip | une bande |
+| a gust of wind | une rafale de vent |
+
+? Quelle est la différence entre “just in time” et “just in case” ?
++ Livrer au dernier moment, ou garder du stock par prudence
+~ Livrer en retard, ou ne pas livrer
+~ Un bateau rapide, ou un bateau lent
+> “Just in case” : au cas où. Le stock revient à la mode.
+
+?! « Has globalisation done more good than harm? » Écrivez 135 à 165 mots.
+> **Modèle.** Globalisation has brought remarkable benefits. Thanks to cheap transport and open markets, hundreds of millions of people, especially in Asia, have escaped extreme poverty since 1990. Consumers in rich countries can buy clothes, phones and fruit at prices that their grandparents could not have imagined. Ideas, music and medicines also travel faster than ever. However, these gains have not been shared equally. In the American Rust Belt or in northern England, whole towns lost their factories and did not find new ones. Low prices sometimes hide unsafe workshops, and goods that cross the planet leave a trail of carbon behind them. Recent shocks, from the blocked Suez Canal to the pandemic, have also shown that a world without stocks is fragile. On balance, I would say that globalisation has done more good than harm, but that it has been badly managed. Those who won should have helped those who lost. It is not too late to start.
+> Ce modèle fait 157 mots.
+
+?! Traduisez. 1. Nous exportons la moitié de notre production. 2. Les marchandises sont expédiées par bateau. 3. La mondialisation a créé des gagnants et des perdants. 4. L’usine a été transférée à l’étranger.
+> 1. We export half of our production.
+> 2. The goods are shipped by sea.
+> 3. Globalisation has created winners and losers.
+> 4. The factory was moved abroad.
+
+= Globalisation : mondialisation, intégration des économies du monde.
+= Rust Belt : ancienne région industrielle du nord-est des États-Unis.
+= Just in time : production sans stock, livrée au dernier moment.
+
+!retenir McLean, 1956 : le conteneur. Goods : marchandises. Rust Belt : l’Amérique des usines fermées. Suez, mars 2021 : six jours de blocage. Just in time est bon marché et fragile, just in case plus cher et plus sûr.
+
+# Droits de douane : le mur et la porte | 5
+
+Hank a commandé 12 000 bouilloires avant la hausse des droits. Puis la Cour suprême les a annulés. Puis d’autres sont arrivés. « I have stopped reading the news », dit-il. « I just ring the harbour. »
+
+## Ouvrir ou fermer
+
+| Anglais | Français |
+| free trade | le libre-échange |
+| protectionism | le protectionnisme |
+| a tariff, a customs duty | un droit de douane |
+| a quota | une quantité maximale |
+| a trade barrier | un obstacle au commerce |
+| a trade deal | un accord commercial |
+| a trade war | une guerre commerciale |
+| to retaliate, retaliation | riposter, des représailles |
+| to impose, to lift | imposer, lever |
+| the trade deficit | le déficit commercial |
+| domestic products | les produits nationaux |
+
+!attention [Domestic, tariff] “**Domestic**” : national, intérieur. “A domestic flight” reste dans le pays. “**A tariff**” n’est pas un tarif au sens de prix : c’est un droit de douane. Un tarif se dit “a price list” ou “rates”.
+
+## Deux écoles
+
+En 1817, l’économiste anglais **David Ricardo** explique que chaque pays gagne à se spécialiser là où il est, comparativement, le meilleur. C’est la théorie de l’**avantage comparatif**. En face, les protectionnistes veulent protéger des usines, des emplois, ou l’indépendance du pays.
+
+| Pour des droits de douane | Contre |
+| protègent des emplois locaux | font monter les prix |
+| donnent du temps à une jeune industrie | provoquent des représailles |
+| rapportent à l’État | rendent les usines paresseuses |
+| réduisent la dépendance | gênent les exportateurs |
+
+? Qui paie d’abord un droit de douane américain sur une bouilloire anglaise ?
++ L’importateur américain
+~ Le roi d’Angleterre
+~ L’usine anglaise, à la frontière
+> L’importateur paie la douane de son pays. Ensuite, il relève son prix, réduit sa marge ou demande un rabais au fournisseur.
+
+## Le feuilleton américain
+
+%flux Les droits de douane des États-Unis, 2025 et 2026 : April 2025, broad tariffs > February 2026, Supreme Court strikes them down > February to July 2026, temporary 10% surcharge > since then, new tariffs under other laws
+
+Le 20 février 2026, la **Cour suprême** a jugé que le président ne pouvait pas utiliser une loi d’urgence de 1977 pour créer ces droits généraux. L’administration en a aussitôt pris d’autres, sur d’autres bases. Pour une entreprise, le pire n’est pas toujours le taux. C’est l’**incertitude**, “uncertainty”.
+
+!anglais [The kettle that crossed four tariffs] When the ship left Liverpool, the tariff on British kettles was ten per cent. In the middle of the Atlantic, it was announced that it might double. Off Newfoundland, the decision was postponed. In Baltimore, an officer looked at the forms, scratched his head and rang somebody. Hank Brewster followed all this from his warehouse in Ohio, with a calculator in one hand and a sandwich in the other. Supporters of tariffs promise that factories will return to towns like his. Some may. Hank would love to buy American kettles, but nobody has made one like the Aurora within 500 miles since 1987. In the meantime, his customers pay four dollars more. “I can live with a high tariff,” he says, “and I can live with a low one. What I cannot do is print a catalogue.”
+
+| Anglais | Français |
+| off Newfoundland | au large de Terre-Neuve |
+| to be postponed | être reporté |
+| to scratch one’s head | se gratter la tête |
+| in the meantime | entre-temps |
+| a catalogue (UK), a catalog (US) | un catalogue |
+
+? De quoi Hank se plaint-il surtout ?
++ De règles qui changent sans cesse
+~ Du goût du sandwich
+~ De la qualité des bouilloires
+> “What I cannot do is print a catalogue.” Sans règle stable, pas de prix.
+
+?! « Do tariffs protect jobs? » Écrivez 120 à 140 mots.
+> **Modèle.** Tariffs can certainly protect some jobs. When foreign steel becomes more expensive, a local steelworks may win new orders and hire again. Governments also argue that a country should be able to make its own medicines or chips in case of a crisis. However, the full picture is less attractive. Factories that buy steel must pay more, and they sometimes employ many more people than those that produce it. Shoppers face higher prices, and trading partners usually retaliate, which hurts farmers and exporters. In addition, constant changes make it impossible to plan. In my view, tariffs may be useful for a limited time and in a few strategic sectors. As a general policy, they protect the jobs that we can see at the expense of many others that we cannot. Training workers would be slower, but far more effective.
+> Ce modèle fait 139 mots.
+
+?! Traduisez. 1. Le gouvernement a imposé un droit de 25 % sur l’acier. 2. L’Europe a menacé de riposter. 3. Les prix ont augmenté pour les consommateurs. 4. Les deux pays ont signé un accord commercial.
+> 1. The government has imposed a 25 per cent tariff on steel.
+> 2. Europe has threatened to retaliate.
+> 3. Prices have risen for consumers.
+> 4. The two countries have signed a trade deal.
+
+= Tariff : droit de douane.
+= Protectionism : politique qui protège les producteurs du pays contre l’étranger.
+= Comparative advantage : avantage d’un pays là où il est, relativement, le plus efficace.
+= Retaliation : représailles.
+
+!retenir A tariff : un droit de douane. Domestic : national. Ricardo, 1817 : l’avantage comparatif. 20 février 2026 : la Cour suprême annule les droits généraux, d’autres suivent. L’importateur paie, le client souvent aussi. L’incertitude coûte autant que le taux.
+
+# Partir : l’usine prend le bateau | 5
+
+En 1999, Rupert, alors jeune consultant, a proposé de fabriquer les bouilloires en Asie. Winifred l’a écouté jusqu’au bout. Puis elle l’a emmené dans l’atelier. « Tell them », a-t-elle dit. Il n’a rien dit. Elle l’a embauché.
+
+## Les mots qui se ressemblent
+
+| Anglais | Français |
+| to outsource | confier à une autre entreprise |
+| to offshore | déplacer à l’étranger |
+| to relocate | déménager une activité |
+| labour costs | le coût du travail |
+| a skilled workforce | une main-d’œuvre qualifiée |
+| to lay off, a layoff | licencier pour raison économique |
+| to be made redundant (UK) | être licencié économique |
+| a plant closure | une fermeture d’usine |
+| unemployment | le chômage |
+| to undercut | vendre moins cher que |
+
+%matrice Externaliser ou délocaliser ? : Inside the firm, at home = the classic factory > Inside the firm, abroad = offshoring > Another firm, at home = outsourcing > Another firm, abroad = both
+
+? Une banque de Londres confie son ménage à une société de Londres. C’est…
++ outsourcing
+~ offshoring
+~ reshoring
+> Une autre entreprise, mais le même pays : on externalise sans délocaliser.
+
+!attention [Licencier, trois verbes] “To **fire**, to **sack**” : renvoyer pour une faute. “To **lay off**, to **make redundant**” : licencier parce que le poste disparaît. “To **dismiss**” : le mot du droit. Un “redundant worker” n’est pas inutile, c’est son poste qui l’est devenu.
+
+## Pourquoi partir, pourquoi hésiter
+
+| Raisons de partir | Coûts cachés |
+| lower wages | travel and delays |
+| closer to new customers | quality problems |
+| fewer rules | bad publicity |
+| tax advantages | loss of know-how |
+
+“**Know-how**” : le savoir-faire. Une usine que l’on ferme emporte des gestes que personne n’a écrits.
+
+!anglais [The whistle went at four] For ninety years, the people of Millbrook did not need clocks. The whistle of the glove factory told them when to get up, when to eat and when to put the children to bed. On 30 June 2004, it went for the last time. The gloves were moved to a country where wages were eight times lower. The owners were not cruel. Their largest customer had simply asked for a cheaper glove, and somebody else would have made it. What followed was slow. First, the café closed, then the cinema, then the maternity ward. Economists explained that the country as a whole was richer, and the figures proved it. But people do not live in a country as a whole. They live in Millbrook. Twenty years later, some of them still wake up at six, with no whistle and nowhere to go.
+
+| Anglais | Français |
+| a glove | un gant |
+| cruel | cruel |
+| as a whole | dans son ensemble |
+| the maternity ward | la maternité |
+| nowhere to go | nulle part où aller |
+
+? Quelle opposition fait la force du texte ?
++ Le pays s’enrichit, mais la ville meurt
+~ Les gants sont trop chers
+~ Le sifflet dérange les enfants
+> “People do not live in a country as a whole. They live in Millbrook.”
+
+?! En 100 à 120 mots, rédigez le courriel de Rupert au conseil : il présente deux avantages et deux risques d’une fabrication en Asie, puis recommande de rester.
+> **Modèle.** Dear all,
+> As agreed, I have studied the possibility of making our kettles in Asia.
+> There are two clear advantages. Labour costs would fall by about 60 per cent, and we would be closer to a market that is growing quickly.
+> However, I also see two serious risks. First, a problem in quality would take weeks to correct, whereas today it takes a morning. Second, our customers choose us because we are made in Saltmere. Moving would save money and destroy the reason why people pay more for an Aurora.
+> I therefore recommend that we stay, and that we invest the money in the new oven instead.
+> I would be happy to answer your questions on Thursday.
+> Kind regards,
+> Rupert
+> Ce modèle fait 120 mots.
+
+?! Traduisez. 1. L’entreprise a supprimé 300 emplois. 2. Elle a été licenciée lorsque l’usine a fermé. 3. Le service client a été confié à une société extérieure. 4. Les salaires y sont trois fois plus bas.
+> 1. The company has cut 300 jobs.
+> 2. She was made redundant when the factory closed.
+> 3. Customer service has been outsourced.
+> 4. Wages are three times lower there.
+
+= Offshoring : transfert d’une activité à l’étranger.
+= Outsourcing : fait de confier une activité à une autre entreprise.
+= Redundancy : licenciement économique, au Royaume-Uni.
+= Know-how : savoir-faire.
+
+!retenir Outsource : une autre entreprise. Offshore : un autre pays. Lay off, make redundant : le poste disparaît. Sack, fire : une faute. As a whole : dans son ensemble. Un pays peut gagner et une ville perdre.
+
+# Revenir : l’usine rentre à la maison | 5
+
+Le concurrent en plastique blanc rapatrie sa production du Vietnam. Titre du journal : « Kettles come home ». Dolly est émue. Puis elle lit la suite : 4 robots, 11 emplois. « Well », dit-elle. « The robots are local. »
+
+Ce sujet est tombé à l’examen en 2023, avec l’exemple des États-Unis.
+
+## Trois façons de se rapprocher
+
+| Anglais | Idée |
+| reshoring | revenir dans son pays |
+| nearshoring | s’installer dans un pays voisin |
+| friendshoring | choisir des pays alliés |
+
+%flux Pourquoi revenir ? : higher wages in Asia > expensive transport > pandemic and wars > new tariffs > automation at home
+
+L’automatisation change tout. Quand une machine fait le travail, le salaire local pèse moins. Mais le retour crée alors **moins d’emplois** que le départ n’en a détruit. Voilà la nuance qui distingue une bonne copie.
+
+| Anglais | Français |
+| to bring back jobs | ramener des emplois |
+| a supply shock | un choc d’offre |
+| resilient, resilience | solide, la capacité à résister |
+| to diversify suppliers | varier les fournisseurs |
+| made in the USA | fabriqué aux États-Unis |
+| a tax break | un avantage fiscal |
+| a chip, a semiconductor | une puce, un semi-conducteur |
+| a skills shortage | un manque de main-d’œuvre qualifiée |
+
+En 2022, les États-Unis ont adopté le **CHIPS Act** : des dizaines de milliards de dollars pour fabriquer des puces chez eux. L’argument n’est plus seulement économique. Il est stratégique : “national security”.
+
+? “Reshoring brings back factories, but not always jobs.” Pourquoi ?
++ Les nouvelles usines sont très automatisées
+~ Les ouvriers préfèrent l’étranger
+~ La loi interdit d’embaucher
+> 4 robots, 11 emplois : l’exemple de Dolly.
+
+!anglais [Welcome back, sort of] The ribbon was red, the mayor was happy, and the band played slightly out of tune. After eighteen years abroad, a furniture maker had returned to North Carolina. In the crowd stood Dale, who had lost his job there in 2006. He had kept his old badge. The new building was magnificent, bright and almost empty. Where 400 people used to work, there would be 65, most of them engineers. The company was hiring, a smiling woman explained, but candidates needed to know how to program a cutting arm. Dale knows wood. He can tell an oak from an ash with his eyes closed. He took the leaflet about evening classes, folded it carefully and put it next to the badge. He is fifty-eight. “They have come back,” he told his wife. “Now it is my turn to catch up with them.”
+
+| Anglais | Français |
+| a ribbon | un ruban |
+| out of tune | faux (en musique) |
+| to tell X from Y | distinguer X de Y |
+| an oak, an ash | un chêne, un frêne |
+| to catch up with | rattraper |
+
+? Quel obstacle empêche Dale de retrouver son emploi ?
++ L’usine cherche de nouvelles compétences
+~ Il a perdu son badge
+~ Il habite trop loin
+> “Candidates needed to know how to program a cutting arm.” Le métier a changé pendant l’absence de l’usine.
+
+## Une phrase qui résume tout
+
+“**The factories are coming back; the old jobs are not.**” Apprenez-la, puis construisez votre propre version. Le jury préfère vos mots aux nôtres.
+
+?! « Is reshoring good news for workers? » Écrivez 135 à 165 mots.
+> **Modèle.** When a factory comes home, politicians cut ribbons and newspapers celebrate. There are good reasons to be pleased. New plants bring orders to local suppliers, reduce the distance travelled by goods and make a country less dependent on a single region of the world. The pandemic showed how dangerous it is to import every mask from the other side of the planet. Nevertheless, workers should not expect the past to return. Companies often come back precisely because robots have made wages less important. A plant that used to employ 400 people may now need 65, and most of them must be able to program a machine. Those who lost their jobs twenty years ago rarely have these skills. Reshoring is therefore good news only if it is combined with training. I would even make public aid depend on it: a company that receives money to come home should teach a trade to the people who stayed there. Factories can move. Towns cannot.
+> Ce modèle fait 162 mots.
+
+?! Traduisez. 1. Beaucoup d’entreprises rapatrient leur production. 2. Il vaut mieux avoir plusieurs fournisseurs. 3. L’usine reçoit une aide publique de deux millions. 4. On manque de soudeurs qualifiés.
+> 1. Many companies are bringing production back home.
+> 2. It is better to have several suppliers.
+> 3. The factory receives two million pounds of public aid.
+> 4. There is a shortage of skilled welders.
+
+= Reshoring : retour d’une production dans son pays d’origine.
+= Nearshoring : installation d’une production dans un pays proche.
+= Friendshoring : choix de fournisseurs situés dans des pays alliés.
+= Skills shortage : manque de travailleurs qualifiés.
+
+!retenir Reshoring : revenir. Nearshoring : se rapprocher. Friendshoring : choisir ses alliés. CHIPS Act, 2022. Les usines reviennent, les anciens emplois non : il faut former. To catch up with : rattraper.
+
+# Brexit : divorcer et rester voisins | 5
+
+Avant 2021, une bouilloire partait pour Lille avec une facture. Depuis, elle part avec une facture, une déclaration, un code et une prière. Priya a encadré le premier formulaire. « It is modern art », explique-t-elle. « Nobody understands it. »
+
+## Le film en six images
+
+| Date | Événement |
+| 1973 | le Royaume-Uni rejoint la Communauté européenne |
+| 23 juin 2016 | référendum : 51,9 % pour partir |
+| 31 janvier 2020 | sortie officielle |
+| 1er janvier 2021 | sortie du marché unique et de l’union douanière |
+| mai 2025 | nouveau départ : accord de rapprochement |
+| 2027 | retour prévu dans le programme Erasmus+ |
+
+| Anglais | Français |
+| to leave, to remain | partir, rester |
+| the single market | le marché unique |
+| the customs union | l’union douanière |
+| paperwork | la paperasse |
+| border checks | des contrôles à la frontière |
+| sovereignty | la souveraineté |
+| freedom of movement | la libre circulation |
+| a referendum | un référendum |
+| a close neighbour | un proche voisin |
+
+Le slogan des partisans du départ tenait en trois mots : “**Take back control**”. Celui du camp d’en face en trois autres : “Stronger in Europe”. Comparez leur force : un verbe d’action contre un adjectif.
+
+? Depuis 2021, que faut-il pour vendre une bouilloire anglaise en France ?
++ Des formalités de douane, même si l’accord évite en général les droits
+~ Un permis de travail
+~ Rien du tout
+> L’accord supprime en principe les droits de douane, pas les papiers. Et il faut prouver l’origine du produit.
+
+## Et l’économie ?
+
+L’Union reste de loin le premier partenaire. Sur un an, à fin juin 2026, elle a reçu environ **41 %** des exportations britanniques et fourni **49 %** des importations. La plupart des économistes pensent que le Brexit a freiné les échanges et l’investissement. Mesurer l’effet exact est difficile, car la pandémie et la guerre en Ukraine sont arrivées en même temps.
+
+%barres Commerce du Royaume-Uni avec l’Union européenne, à fin juin 2026 : Share of imports 49 % > Share of exports 41 %
+
+!anglais [Two sisters and a cheese] Joan voted to leave and Margaret voted to remain. They have not spoken about it since 2016, which is remarkable, because they run a cheese shop together. Joan wanted her country to make its own laws. She still does, and she is tired of being told that she did not understand the question. Margaret wanted to go on selling Cheddar to Belgium without filling in eleven pages. She has stopped selling it. A customer once asked them who had been right. The sisters looked at each other. “We are poorer,” said Margaret. “We are free,” said Joan. “We are open until six,” they added together. Ten years after the referendum, polls suggest that many Britons regret the decision, but few want to go through the whole debate again. Like most families after a quarrel, they are looking for something practical to talk about. Cheese will do.
+
+| Anglais | Français |
+| a poll | un sondage |
+| to go on doing | continuer à faire |
+| to regret | regretter |
+| a quarrel | une dispute |
+| will do | fera l’affaire |
+
+? Quelle est l’attitude de l’auteur envers les deux sœurs ?
++ Il présente les deux avis avec respect et humour
+~ Il se moque seulement de Joan
+~ Il demande un nouveau vote
+> Il donne une phrase forte à chacune. Un modèle d’équilibre.
+
+?! « Was Brexit a mistake? » Donnez les deux points de vue, puis le vôtre, en 135 à 165 mots.
+> **Modèle.** For many economists, leaving the European Union has weakened the British economy. Small exporters now have to fill in customs forms, some of them have given up, and companies have hesitated to invest. The Union is nevertheless still the country’s main partner: it buys about 41 per cent of British exports. Those who voted to leave see things differently. For them, the question was not mainly economic. They wanted laws to be made in London, and they felt ignored by leaders who lived far from their towns. These feelings were real, and laughing at them explains nothing. It is also hard to separate the effects of Brexit from those of the pandemic. My own view is that the divorce has cost more than its supporters had promised and less than its opponents had feared. The most useful task today is to rebuild practical links, in trade, science and education, instead of fighting the battle of 2016 all over again.
+> Ce modèle fait 160 mots.
+
+?! Traduisez. 1. Les électeurs ont choisi de quitter l’Union européenne. 2. Les formalités découragent les petites entreprises. 3. L’Europe reste notre premier partenaire commercial.
+> 1. Voters chose to leave the European Union.
+> 2. The paperwork discourages small businesses.
+> 3. Europe is still our largest trading partner.
+
+= Single market : espace où biens, services, capitaux et personnes circulent librement.
+= Customs union : union douanière, avec un même tarif extérieur.
+= Sovereignty : souveraineté, pouvoir de décider ses propres lois.
+
+!retenir 23 juin 2016, 51,9 %. Sortie le 31 janvier 2020. L’Union reçoit 41 % des exportations et fournit 49 % des importations. Leave et remain : deux camps, deux logiques. Paperwork : la paperasse.
+
+# Géants sans frontières | 5
+
+Le café du coin de Saltmere a payé 4 200 livres d’impôt sur les bénéfices. La grande chaîne d’en face, douze fois plus grosse, 900. « They must make very bad coffee », dit Dolly. « No », répond Priya. « Very good accountants. »
+
+## Les multinationales
+
+| Anglais | Français |
+| a multinational company | une multinationale |
+| a parent company | une société mère |
+| to operate in 60 countries | être présent dans 60 pays |
+| corporate tax | l’impôt sur les sociétés |
+| a tax haven | un paradis fiscal |
+| tax avoidance | l’optimisation fiscale, légale |
+| tax evasion | la fraude fiscale, illégale |
+| transfer pricing | les prix entre filiales d’un groupe |
+| a loophole | une faille |
+| fair share | juste part |
+
+!attention [Avoidance, evasion, haven] “**Tax avoidance**” joue avec les règles, sans les violer. “**Tax evasion**” les viole : on ment, on cache. L’une finit dans un cabinet, l’autre au tribunal. Et “**haven**” veut dire havre, port. Ce n’est pas “heaven”, le ciel. Un paradis fiscal est donc un « port fiscal ».
+
+%flux Comment un bénéfice voyage : sale in London > fee paid to a sister company > profit appears on an island > almost no tax
+
+? Un commerçant cache la moitié de ses ventes au fisc. C’est…
++ tax evasion
+~ tax avoidance
+~ a tax break
+> Il ment : c’est illégal.
+
+## Un plancher mondial
+
+En 2021, plus de 130 pays ont accepté le principe d’un impôt minimum de **15 %** sur les bénéfices des très grands groupes, ceux qui dépassent 750 millions d’euros de chiffre d’affaires. L’Union européenne et le Royaume-Uni l’appliquent. En janvier 2026, un compromis a permis aux groupes américains de suivre surtout les règles de leur propre pays. Beaucoup y voient un affaiblissement de l’accord.
+
+Le taux de l’impôt sur les sociétés est de **25 %** au Royaume-Uni pour les bénéfices élevés, et de **21 %** au niveau fédéral aux États-Unis.
+
+!anglais [An island with more companies than people] The brass plate at number 7, Harbour Street, is about the size of a book. It carries the names of 312 companies. Inside, there is one desk, one plant and one lady called Yvonne, who answers the telephone 312 different ways. None of this is illegal. The companies own ships, songs, patents and other companies. Their profits spend a short holiday here, where the sun is hot and the tax is low, before going back to work elsewhere. Those who defend the system say that competition between countries keeps taxes reasonable. Those who attack it say that somebody still has to pay for the roads, the schools and the police that these same companies use. Yvonne prefers not to comment. Her own salary, she remarks, is taxed at source. It has never been on holiday anywhere.
+
+| Anglais | Français |
+| a brass plate | une plaque en laiton |
+| to own | posséder |
+| elsewhere | ailleurs |
+| to remark | faire remarquer |
+| taxed at source | imposé à la source |
+
+? Quelle ironie termine le texte ?
++ La salariée paie tous ses impôts, contrairement aux sociétés qu’elle représente
+~ Yvonne part en vacances
+~ Les plantes ne sont pas arrosées
+> “It has never been on holiday anywhere” : son salaire, lui, ne voyage pas.
+
+?! « Should multinational companies pay more tax? » Écrivez 135 à 165 mots.
+> **Modèle.** Large international groups use roads, courts and schools in every country where they operate. It seems normal that they should help to pay for them. Yet some of them manage to pay less than the café across the street, simply by moving their profits to a subsidiary on a sunny island. This is usually legal, but it makes small businesses and employees feel cheated. Companies reply that they create jobs, invest billions and respect the law. If taxes are too high in one place, they may leave. This threat is real, and that is precisely why countries need to act together. The minimum tax of 15 per cent, agreed by more than 130 countries in 2021, was a good beginning, although it has been weakened since then. In my opinion, the priority is not a higher rate but fewer holes. A moderate tax that everybody pays is worth more than a high one that only the baker cannot avoid.
+> Ce modèle fait 159 mots.
+
+?! Traduisez. 1. Ce groupe est présent dans quarante pays. 2. L’optimisation fiscale est légale, la fraude ne l’est pas. 3. Chacun devrait payer sa juste part.
+> 1. This group operates in forty countries.
+> 2. Tax avoidance is legal; tax evasion is not.
+> 3. Everyone should pay their fair share.
+
+= Tax avoidance : optimisation fiscale, qui reste dans la loi.
+= Tax evasion : fraude fiscale.
+= Tax haven : pays où l’impôt est très faible et le secret souvent bien gardé.
+= Transfer pricing : fixation des prix entre sociétés d’un même groupe.
+
+!retenir Avoidance : légal. Evasion : illégal. Haven n’est pas heaven. Impôt minimum mondial : 15 %, accord de 2021. Royaume-Uni 25 %, États-Unis 21 %. Fair share : la juste part.
+
+# Sortir de la pauvreté | 5
+
+Imogen porte un collier acheté au Kenya. « One pound goes to the woman who made it. » Edwin Hart demande où vont les neuf autres. Bonne question. Tout un chapitre tient dans ces neuf livres.
+
+## Mesurer le manque
+
+La Banque mondiale appelle “**extreme poverty**” le fait de vivre avec moins de **3 dollars** par jour. En 2026, cela concernait environ **811 millions** de personnes, une sur dix. Près de la moitié de l’humanité, 3,7 milliards de personnes, vivait avec moins de 8,30 dollars. En 1990, plus d’une personne sur trois était dans l’extrême pauvreté. Le progrès est immense. Il a beaucoup ralenti.
+
+| Anglais | Français |
+| extreme poverty | l’extrême pauvreté |
+| to live on less than $3 a day | vivre avec moins de 3 dollars par jour |
+| a developing country | un pays en développement |
+| the Global South | les pays du Sud |
+| foreign aid | l’aide au développement |
+| an NGO | une ONG |
+| fair trade | le commerce équitable |
+| debt relief | l’allègement de la dette |
+| literacy rate | le taux d’alphabétisation |
+| life expectancy | l’espérance de vie |
+
+!attention [Les pauvres] “**The poor**” : les pauvres, en général. Pas de “s”. “Poor people” est plus doux. Une expression comme “people living in poverty” l’est encore davantage. On évite “the Third World”, vieilli.
+
+? “One person in ten lives in extreme poverty.” Quelle phrase dit la même chose ?
++ Ten per cent of the world’s population is extremely poor.
+~ Ten people are extremely poor.
+~ One country in ten is poor.
+> Un sur dix, dix pour cent, un dixième : trois façons de le dire.
+
+## Donner, prêter, commercer
+
+| Voie | Force | Faiblesse |
+| foreign aid | rapide en cas de crise | peut créer une dépendance |
+| microcredit | donne confiance | intérêts parfois élevés |
+| fair trade | meilleur prix au producteur | petite part du marché |
+| trade and industry | beaucoup d’emplois | conditions parfois dures |
+| education | effet durable | lent |
+
+Le slogan “**trade, not aid**” résume une école : mieux vaut acheter que donner. Beaucoup répondent qu’il faut les deux. En 2025, les États-Unis ont fermé leur grande agence d’aide, **USAID**. Le Royaume-Uni réduit la sienne à 0,3 % du revenu national en 2027. Les ONG s’inquiètent.
+
+!anglais [Grace buys a fridge] Grace sells fish in a town on Lake Victoria. For years, she had to sell everything before noon, because after noon the fish belonged to the flies. Buyers knew it, and they waited. In 2019, she borrowed $180 and bought a second-hand fridge. Nothing in her life looks like a success story on a poster. She still gets up at four. The roof still leaks. But she can now say a word that changes everything in business: “tomorrow”. Buyers no longer decide her prices, and her eldest daughter has gone back to school. Grace is wary of visitors with cameras. One of them asked her what poor people need most. She gave him the look that she reserves for customers who press the fish. “It depends on who they are,” she said. “I needed a fridge.”
+
+| Anglais | Français |
+| a fly | une mouche |
+| the eldest | l’aînée |
+| to be wary of | se méfier de |
+| to press | appuyer sur |
+| to reserve for | réserver à |
+
+? Quelle leçon tirer de la dernière réplique ?
++ Il n’existe pas de solution unique pour tous les pauvres
+~ Tout le monde a besoin d’un réfrigérateur
+~ Les photographes aident peu
+> “It depends on who they are.” L’aide efficace commence par une question.
+
+?! « What is the best way to help poor countries? » Écrivez 130 à 150 mots.
+> **Modèle.** There is no single answer, because poor countries are very different from one another. After an earthquake or a war, aid is essential, and it must arrive quickly. In the longer term, however, people need opportunities rather than gifts. Trade can create thousands of jobs, provided that wages are decent and that rich countries open their markets. Small loans have helped many women to start a business, although they are not a miracle and some of them are too expensive. In my view, education, especially for girls, remains the best investment of all. A woman who can read, count and choose will improve the life of her whole family. Finally, we should ask people what they need instead of deciding for them. As Grace, a fish seller, explains in the text, she did not need a speech; she needed a fridge. Listening is cheap, and it prevents many expensive mistakes.
+> Ce modèle fait 150 mots.
+
+?! Traduisez. 1. 811 millions de personnes vivent avec moins de trois dollars par jour. 2. L’espérance de vie a augmenté. 3. Le commerce équitable garantit un prix minimum aux producteurs.
+> 1. 811 million people live on less than three dollars a day.
+> 2. Life expectancy has increased.
+> 3. Fair trade guarantees producers a minimum price.
+
+= Extreme poverty : vie avec moins de 3 dollars par jour, selon la Banque mondiale.
+= Fair trade : commerce équitable.
+= Foreign aid : aide au développement versée par un pays à un autre.
+= NGO : organisation non gouvernementale, ONG.
+
+!retenir Moins de 3 dollars par jour : 811 millions de personnes en 2026, une sur dix. Trade, not aid : un slogan, pas une loi. The poor sans s. To live on : vivre avec. Une aide utile commence par une question.
+
+# Partir travailler ailleurs | 5
+
+À la chaîne d’émaillage, on parle anglais, polonais, ourdou et gallois. Le gallois gagne quand Gareth est en colère. Louison, elle, compte toujours en français. « Everyone counts in the language of their mother », dit Aisha.
+
+## Les mots, avec soin
+
+| Anglais | Français |
+| migration | les migrations |
+| an immigrant, an emigrant | qui arrive, qui part |
+| a migrant worker | un travailleur migrant |
+| a refugee | un réfugié |
+| an asylum seeker | un demandeur d’asile |
+| a work permit, a visa | un permis de travail, un visa |
+| net migration | le solde migratoire |
+| the brain drain | la fuite des cerveaux |
+| remittances | l’argent envoyé au pays |
+| to integrate | s’intégrer |
+| a labour shortage | un manque de bras |
+
+Un “**refugee**” fuit un danger, et son statut est reconnu. Un “**asylum seeker**” attend la réponse. Un “migrant” change de pays pour toutes sortes de raisons. Ne les confondez pas : le correcteur, lui, ne les confond pas.
+
+%flux Push and pull : war or poverty > the journey > jobs and safety > a new life > money sent home
+
+? Une ingénieure indienne s’installe à Londres pour un meilleur poste. Pour l’Inde, c’est…
++ a brain drain
+~ a labour shortage in London
+~ an asylum request
+> La fuite des cerveaux pour l’un est un gain pour l’autre : “brain gain”.
+
+## Un chiffre qui a fondu
+
+Au Royaume-Uni, le solde migratoire a dépassé 900 000 personnes sur un an en 2023. Il est tombé à **77 000** sur l’année close en juin 2026 : 738 000 arrivées, 661 000 départs. Hors Covid, c’est le plus bas depuis 1997. Moins de visas de travail et d’étudiants expliquent une grande partie de la chute.
+
+%barres Royaume-Uni, année close en juin 2026, en milliers : Arrivals 738 > Departures 661 > Difference 77
+
+Les uns s’en réjouissent. D’autres, dans les hôpitaux, les champs et les maisons de retraite, se demandent qui viendra travailler.
+
+!anglais [The night shift] At 3 a.m., Rosewood House belongs to Blessing. She checks thirty-one bedrooms, turns those who cannot turn alone, and sits with Mr Hopkins, who is afraid of the dark and used to be a boxer. She came from Zimbabwe in 2022 with a nursing degree, a visa and a very thin coat. Half of what she earns goes home. It has paid for a well, a roof and a brother’s studies. Since the rules changed, no new colleagues have arrived from abroad, and local applicants are rare: the pay is close to the minimum wage. Politicians say that the sector should train and pay British workers better. Blessing agrees with every word. She only wonders who will turn Mr Hopkins in the meantime. On television, in the empty lounge, two people are shouting about numbers. She lowers the volume. Someone is calling from room twelve.
+
+| Anglais | Français |
+| to be afraid of the dark | avoir peur du noir |
+| a well | un puits |
+| an applicant | un candidat |
+| in the meantime | en attendant |
+| the lounge | le salon |
+
+? Que montre la scène de la télévision ?
++ Le débat public parle de chiffres, Blessing s’occupe de personnes
+~ Blessing regarde trop la télévision
+~ Mr Hopkins veut dormir
+> “Two people are shouting about numbers.” Puis : “Someone is calling.” L’auteur ne commente pas, il montre.
+
+?! « Does immigration benefit the economy of the host country? » Écrivez 135 à 165 mots.
+> **Modèle.** Many sectors could not work without foreign employees. Hospitals, farms, building sites and care homes all rely on them, and most migrants are of working age, so they pay taxes and help to finance pensions in countries where the population is getting older. Some of them also start companies. However, the benefits are not felt everywhere in the same way. When many people arrive in one area in a short time, housing, schools and doctors may come under pressure, and residents have the right to say so. Employers may also be tempted to hire abroad instead of improving wages. Overall, most studies find a small positive effect on the economy. In my opinion, the debate should be calmer. A country needs clear rules, quick decisions for asylum seekers and serious investment in language and training. It should also remember that behind each number there is a person, who may one day look after us.
+> Ce modèle fait 154 mots.
+
+?! Traduisez. 1. Le solde migratoire est tombé à 77 000. 2. Elle envoie la moitié de son salaire à sa famille. 3. Les hôpitaux manquent de personnel. 4. Les réfugiés fuient la guerre.
+> 1. Net migration has fallen to 77,000.
+> 2. She sends half of her salary to her family.
+> 3. Hospitals are short of staff.
+> 4. Refugees are fleeing war.
+
+= Net migration : arrivées moins départs sur une année.
+= Brain drain : départ des personnes les plus diplômées vers l’étranger.
+= Remittances : argent envoyé par les travailleurs migrants à leur famille.
+= Asylum seeker : personne qui demande une protection et attend la réponse.
+
+!retenir Immigrant arrive, emigrant part. Refugee, asylum seeker, migrant : trois mots distincts. Royaume-Uni, année à juin 2026 : 77 000 de solde. Brain drain, brain gain. Restez calme, précis et humain.
+
+# Du berceau à la tombe : la protection sociale britannique | 5
+
+Winifred est née en 1945. Sa mère a payé le médecin avec deux poulets et une théière. Trois ans plus tard, son petit frère est né gratuitement. « He never let us forget it », dit Winifred. « He called himself the first free Pemberton. »
+
+Ce chapitre ouvre le thème 8 du programme : les politiques sociales.
+
+## Cinq géants à abattre
+
+En novembre 1942, en pleine guerre, l’économiste **William Beveridge** publie un rapport. Il y nomme cinq géants : le besoin, la maladie, l’ignorance, la misère des logements et l’inactivité. En anglais : “**Want, Disease, Ignorance, Squalor and Idleness**”. Après 1945, le gouvernement travailliste de Clement Attlee bâtit l’“**welfare state**”, l’État-providence. Il doit protéger “from the cradle to the grave”, du berceau à la tombe.
+
+%flux La naissance de l’État-providence : 1942, Beveridge report > 1945, Labour wins > 1946, National Insurance > 1948, the NHS opens
+
+| Anglais | Français |
+| the welfare state | l’État-providence |
+| a benefit | une allocation |
+| National Insurance | les cotisations sociales britanniques |
+| free at the point of use | gratuit au moment des soins |
+| a GP (general practitioner) | un médecin généraliste |
+| a waiting list | une liste d’attente |
+| Universal Credit | la principale allocation aux revenus modestes |
+| to be on benefits | percevoir des aides |
+| a food bank | une banque alimentaire |
+| a safety net | un filet de sécurité |
+
+## Le NHS, une religion nationale
+
+Le **National Health Service** ouvre le 5 juillet 1948. Il est payé surtout par l’impôt. Voir un médecin ou être opéré ne coûte rien au patient. L’Écosse, le pays de Galles et l’Irlande du Nord ont chacun leur service.
+
+Le NHS est aimé, et fatigué. Fin octobre 2026, l’Angleterre comptait **7,4 millions** de soins hospitaliers en attente, pour environ 6,3 millions de patients. L’objectif est de soigner 92 % des gens en 18 semaines. On en était à 65,8 %.
+
+%barres Patients traités dans les 18 semaines, Angleterre, octobre 2026 : Target 92 % > Reality 65,8 %
+
+? Que veut dire “free at the point of use” ?
++ Le patient ne paie pas au moment où il est soigné
+~ Le service ne coûte rien à personne
+~ Il faut payer d’avance
+> Le service est financé par l’impôt. Rien n’est gratuit, mais personne ne sort sa carte à l’hôpital.
+
+!attention [Benefit, encore] “**A benefit**” : un avantage, ou une allocation. “Child Benefit” : l’allocation familiale. Et toujours pas un bénéfice, qui se dit “a profit”. Trois sens à démêler, un seul mot.
+
+!anglais [Four hundred and twelve days] Peter plays the trombone, or rather he did. In September 2025, his hip gave up. His doctor saw him the same week, for free, and put him on the list. Then nothing happened, slowly. He waited through a winter, a spring and the entire brass band season. A private clinic offered to operate within a fortnight for £15,000. Peter drives a school bus. In the end, he was operated on after 412 days by a team that he describes as angels in blue pyjamas. The bill was zero. “I cried twice,” he says. “Once because it took so long, and once because it cost nothing.” Britons often feel both emotions at the same time. They will complain about the NHS from morning to night. They will also fight anyone who tries to take it away.
+
+| Anglais | Français |
+| a hip | une hanche |
+| to give up | abandonner, lâcher |
+| a fortnight | quinze jours |
+| a bill | une facture |
+| from morning to night | du matin au soir |
+
+? Pourquoi Peter a-t-il pleuré deux fois ?
++ À cause de l’attente, puis de la gratuité
+~ À cause de la douleur et du trombone
+~ Parce que la clinique était chère
+> Une phrase pour deux émotions. Elle résume l’attachement des Britanniques au NHS.
+
+?! « Should healthcare be free for everyone? » Écrivez 135 à 165 mots, avec l’exemple du NHS.
+> **Modèle.** When the National Health Service opened in 1948, it was based on a simple idea: illness should not make people poor. Nobody chooses to have cancer, and a child should be treated in the same way whether her parents are bankers or cleaners. A free system also encourages people to see a doctor early, which often costs less in the end. However, free care is never really free, since taxpayers finance it. Demand grows every year as the population gets older, and the money does not always follow. At the end of October 2026, 7.4 million treatments were still waiting in England. Those who can afford it go to private clinics, which creates a two-speed system. I still believe that basic healthcare should be free for all. But a promise that takes more than a year to be kept is only half a promise. Governments must therefore invest in staff as well as in speeches.
+> Ce modèle fait 155 mots.
+
+?! Traduisez. 1. Les soins sont financés par l’impôt. 2. Elle attend une opération depuis un an. 3. Sept millions de personnes sont sur la liste d’attente. 4. Ils perçoivent des allocations.
+> 1. Healthcare is funded by taxes.
+> 2. She has been waiting for an operation for a year.
+> 3. Seven million people are on the waiting list.
+> 4. They receive benefits, ou they are on benefits.
+
+= Welfare state : État-providence.
+= NHS : service national de santé britannique, ouvert en 1948.
+= Safety net : filet de sécurité, ensemble des aides en cas de coup dur.
+= Food bank : banque alimentaire.
+
+!retenir Beveridge, 1942 ; NHS, 5 juillet 1948. Free at the point of use. Octobre 2026 : 7,4 millions d’attentes, 65,8 % en 18 semaines pour un objectif de 92 %. A benefit : une allocation. From the cradle to the grave.
+
+# Joindre les deux bouts | 5
+
+Au fond de l’église, le samedi, des bénévoles remplissent des sacs : pâtes, soupe, couches. Winifred y vient depuis dix ans. Elle ajoute toujours une boîte de thé. « One can be poor », dit-elle, « but one cannot be without tea. »
+
+## Pauvreté dans un pays riche
+
+En 2025, le principal réseau de banques alimentaires britanniques, Trussell, a distribué plus de **2,6 millions** de colis, soit 12 % de moins que l’année d’avant. C’est mieux, et c’est encore énorme.
+
+| Anglais | Français |
+| the cost-of-living crisis | la crise du coût de la vie |
+| to make ends meet | joindre les deux bouts |
+| to be broke | être fauché |
+| to be in debt | avoir des dettes |
+| heating or eating | se chauffer ou manger |
+| the working poor | les travailleurs pauvres |
+| child poverty | la pauvreté des enfants |
+| a deprived area | un quartier défavorisé |
+| means-tested | versé sous condition de revenus |
+| universal | versé à tous |
+
+Beaucoup de gens aidés **travaillent**. Leur salaire ne suffit pas. D’où l’expression “**in-work poverty**”.
+
+? Une aide “means-tested” est versée…
++ seulement si les revenus sont assez bas
+~ à tout le monde
+~ après un examen écrit
+> “Means” : les moyens, les ressources. “Universal” : pour tous.
+
+## Pour tous, ou pour ceux qui en ont besoin ?
+
+| | Universal | Means-tested |
+| Avantage | simple, sans honte | l’argent va aux plus pauvres |
+| Défaut | on aide aussi les riches | formulaires, erreurs, honte |
+
+Un vieil argument revient souvent : aider trop découragerait de travailler. On parle de “**benefit trap**”, le piège des aides : si je travaille plus, je perds mes allocations. En réponse, le système doit laisser à chacun une part de ce qu’il gagne en plus. “**Work should pay**” : le travail doit payer.
+
+!anglais [The tin of peaches] The volunteer who opened the door was called Sheila, and Karen recognised her at once. They had been at school together. For a second, both of them looked at the floor. Karen is a teaching assistant. She works thirty hours a week, and she had never imagined that she would one day hold a voucher in this corridor. Then her car broke down, her rent went up, and the washing machine died, all in the same month. Three small stones can sink a small boat. Sheila did not say that she was sorry. She held up two tins and asked, very seriously, “Peaches or pears?” Karen still remembers that question. She had come expecting pity, and she had been offered a choice. Two years later, on Saturdays, it is Karen who opens the door. She has learnt to look people in the eye, and to ask about the peaches first.
+
+| Anglais | Français |
+| a volunteer | une bénévole |
+| a voucher | un bon |
+| to break down | tomber en panne |
+| to sink, sank, sunk | couler |
+| pity | la pitié |
+
+? Pourquoi la question sur les pêches est-elle si importante ?
++ Elle offre un choix, donc de la dignité
+~ Les poires sont trop chères
+~ Karen déteste les pêches
+> “She had come expecting pity, and she had been offered a choice.”
+
+?! Écrivez, en 100 à 120 mots, une lettre de Winifred aux entreprises de Saltmere : la banque alimentaire manque de produits, trois façons d’aider, collecte le 5 juin 2027.
+> **Modèle.** Dear neighbours,
+> Every Saturday, our food bank helps about seventy families in Saltmere. Many of them work, but their wages no longer cover the rent and the shopping. In April, for the first time, our shelves were empty before noon.
+> Your company can help in three ways. You can give food that keeps, such as pasta, soup or tinned fruit. You can lend us a van on Friday evenings. You can also let one of your employees spend two hours a month with us.
+> A collection will take place on Saturday 5 June 2027, from 9 a.m. to 1 p.m., in front of the town hall.
+> Please do not forget the tea.
+> Yours sincerely,
+> Winifred Pemberton
+> Ce modèle fait 116 mots.
+
+?! « Is it the role of charities or of the state to help the poor? » Écrivez 120 à 140 mots.
+> **Modèle.** Charities do things that no ministry can do. They know people by name, they act within a day, and they offer a smile together with a tin of soup. Volunteers also gain something, as helping others gives meaning to a Saturday. But a charity depends on generosity, which changes with the weather and the news. A family cannot plan its life around donations. Besides, if food banks become permanent, governments may be tempted to do less. In my opinion, the state must guarantee the basics: a decent income, a roof and medical care. These are rights, not gifts. Charities should then add what the state does badly, namely time, attention and imagination. When a country of this wealth needs millions of food parcels, something in the first part of the system has clearly failed.
+> Ce modèle fait 134 mots.
+
+= Means-tested : versé seulement sous un certain niveau de revenus.
+= In-work poverty : pauvreté de personnes qui ont un emploi.
+= Cost of living : coût de la vie.
+
+!retenir Trussell, 2025 : plus de 2,6 millions de colis, 12 % de moins qu’en 2024. Means-tested : sous condition. Universal : pour tous. The working poor : pauvres malgré un emploi. Work should pay. Le choix rend la dignité.
+
+# Le filet américain : à trous ou à la carte ? | 5
+
+Hank s’est cassé le doigt. Il n’est pas allé aux urgences. Il a d’abord appelé son assurance, puis son comptable, puis sa sœur, qui est vétérinaire. « She did a great job », écrit-il. « I only had to wear the cone for a week. »
+
+## Une autre histoire
+
+L’Amérique s’est construite sur l’idée de **se débrouiller seul** : “**self-reliance**”. L’État y a longtemps peu aidé. Puis vint la crise de 1929. En 1935, le président **Franklin Roosevelt** signe le **Social Security Act**. En 1965, **Lyndon Johnson** crée deux programmes de santé. En 2010, **Barack Obama** fait voter l’Affordable Care Act.
+
+%flux Quatre dates américaines : 1935, Social Security > 1965, Medicare and Medicaid > 1996, welfare reform > 2010, Affordable Care Act
+
+| Programme | Pour qui ? |
+| Social Security | les retraités et les invalides |
+| Medicare | les plus de 65 ans, pour la santé |
+| Medicaid | les plus modestes, pour la santé |
+| SNAP, “food stamps” | l’aide alimentaire |
+| unemployment insurance | les chômeurs, souvent 26 semaines au plus |
+
+!attention [Social Security] Aux États-Unis, “**Social Security**” désigne la **retraite** publique, pas l’assurance maladie. Un Français qui écrit « l’Amérique n’a pas de Sécurité sociale » se trompe donc de mot. Pour se rappeler les deux autres : “**Medicare**” prend soin des anciens (care), “**Medicaid**” aide les pauvres (aid).
+
+? Une Américaine de 70 ans est opérée. Quel programme paie surtout ?
++ Medicare
+~ Medicaid
+~ SNAP
+> Plus de 65 ans : Medicare. Revenus faibles : Medicaid. Certaines personnes ont droit aux deux.
+
+## La santé, première inquiétude
+
+La plupart des Américains sont assurés **par leur employeur**. Perdre son emploi, c’est donc risquer de perdre son assurance. En 2026, environ **29,8 millions** de personnes n’en avaient aucune, soit 8,8 %. La fin, au 31 décembre 2025, d’aides renforcées pour payer l’assurance privée explique une partie de la hausse.
+
+| Anglais | Français |
+| health insurance | l’assurance santé |
+| to be uninsured | ne pas être assuré |
+| a premium | une prime, une cotisation |
+| a deductible | une franchise |
+| medical debt | des dettes médicales |
+| to go bankrupt | faire faillite |
+| an emergency room (ER) | les urgences |
+| to be covered | être couvert |
+
+!anglais [The price of a broken arm] When seven-year-old Tyler fell out of an apple tree, his mother did three things in the following order. She checked that he could move his fingers. She looked for her insurance card. Then she drove past the nearest hospital to reach another one, eleven miles away, because the first was “out of network”. Tyler watched it go by through the window. The arm was treated beautifully, by excellent doctors, with a green cast. Four letters arrived later: one from the hospital, one from the doctor, one from the laboratory and one that said “This is not a bill”, which was the only good news. The family paid $2,900, although they were insured. Americans have some of the best medicine in the world. They also have a sentence that few Europeans have ever needed to say to a child in pain: “Just a little further, honey.”
+
+| Anglais | Français |
+| to fall out of | tomber de |
+| out of network | hors du réseau de l’assurance |
+| a cast | un plâtre |
+| in pain | qui a mal |
+| further | plus loin |
+
+? Pourquoi la mère passe-t-elle devant le premier hôpital sans s’arrêter ?
++ Son assurance ne le couvre pas bien
+~ Il est fermé
+~ Tyler préfère le plâtre vert
+> “Out of network” : hors réseau. La facture aurait été bien plus élevée.
+
+?! Comparez en 135 à 165 mots l’accès aux soins au Royaume-Uni et aux États-Unis.
+> **Modèle.** The British and American health systems are built on opposite principles. In the United Kingdom, the National Health Service, created in 1948, is funded by taxes and free at the point of use. Nobody receives a bill after an operation. In the United States, most people are insured through their employer. Medicare covers those over 65 and Medicaid helps people on low incomes, but about 30 million Americans had no insurance at all in 2026. Each system has its own weakness. British patients do not fear the bill; they fear the waiting list, which included 7.4 million treatments in England in October 2026. Well-insured Americans are often treated quickly, but an illness can leave a family with heavy debts. One country makes people wait, whereas the other makes them pay. If I had to choose, I would prefer the British model, because time is lost by everybody, while money is lacking only for some. The ideal would be to combine American speed with British fairness.
+> Ce modèle fait 165 mots.
+
+?! Traduisez. 1. Près de 30 millions d’Américains n’ont pas d’assurance santé. 2. Medicaid aide les familles modestes. 3. Elle a perdu son assurance en perdant son emploi. 4. Beaucoup s’endettent pour se soigner.
+> 1. Nearly 30 million Americans do not have health insurance.
+> 2. Medicaid helps low-income families.
+> 3. She lost her insurance when she lost her job.
+> 4. Many people go into debt to pay for medical care.
+
+= Social Security : aux États-Unis, pension publique de retraite ou d’invalidité.
+= Medicare : assurance santé publique des plus de 65 ans aux États-Unis.
+= Medicaid : aide publique à la santé pour les Américains modestes.
+= Self-reliance : idée que chacun doit compter sur ses propres forces.
+
+!retenir Social Security : la retraite. Medicare : les anciens. Medicaid : les modestes. 1935, 1965, 2010. 29,8 millions sans assurance en 2026. Le Royaume-Uni fait attendre, les États-Unis font payer : une formule à nuancer.
+
+# Vieillir : qui paiera les retraites ? | 5
+
+Edwin Hart a calculé la date exacte de sa retraite. Elle recule d’un an chaque fois qu’il s’en approche. « It is like the horizon », dit-il, « but with more paperwork. »
+
+## Le problème en une image
+
+%flux Une société qui vieillit : people live longer > fewer babies are born > more pensioners > fewer workers to pay > difficult choices
+
+| Anglais | Français |
+| an ageing population | une population vieillissante |
+| the birth rate | le taux de natalité |
+| life expectancy | l’espérance de vie |
+| the state pension | la pension d’État |
+| a private pension | une retraite privée |
+| a pension scheme | un régime de retraite |
+| to contribute, contributions | cotiser, les cotisations |
+| the retirement age | l’âge de la retraite |
+| a carer | un aidant |
+| a care home | une maison de retraite |
+
+Trois leviers seulement : cotiser plus, travailler plus longtemps, ou toucher moins. Chacun fâche quelqu’un. Un quatrième existe : plus de travailleurs, donc plus d’emploi des seniors ou d’immigration.
+
+## Au Royaume-Uni
+
+La pension d’État est modeste. Le taux plein est de **241,30 livres par semaine** en 2026-27. Il passe à **250,70 livres** en avril 2027. Elle suit le “**triple lock**” : chaque année, elle augmente du plus fort de trois chiffres, l’inflation, la hausse des salaires ou 2,5 %. Cette garantie coûte de plus en plus cher. L’âge passe de 66 à 67 ans entre avril 2026 et 2028.
+
+Depuis 2012, les employeurs inscrivent aussi leurs salariés à une retraite complémentaire, sauf refus de ces derniers. C’est l’“**auto-enrolment**”.
+
+? Que garantit le “triple lock” ?
++ La hausse de la pension selon le plus élevé de trois indices
+~ Trois pensions par personne
+~ Trois serrures à la banque
+> Inflation, salaires ou 2,5 % : on prend le plus haut.
+
+%courbes Pension d’État à taux plein au Royaume-Uni :: £ par semaine
+| Année | Pension |
+| 2024 | 221,2 |
+| 2025 | 230,3 |
+| 2026 | 241,3 |
+| 2027 | 250,7 |
+
+Aux États-Unis, la pension de “Social Security” augmentera de **3,6 %** en 2027. L’âge pour la toucher en entier est de 67 ans pour ceux qui sont nés à partir de 1960. Beaucoup d’Américains comptent aussi sur un plan d’épargne de l’entreprise, le “**401(k)**”.
+
+!anglais [Two tickets to Wales] When Doris was born, in 1931, a baby girl could expect to live for about sixty years. She is ninety-five, she does the crossword in ink, and she has been receiving a pension for thirty-five years. She paid contributions for thirty. Nobody would dream of blaming her. Her great-grandson Liam, who is twenty-six, pays rent, a student loan and contributions, and does not believe that there will be anything left for him. They discuss it every Sunday, without anger. Last month, they made a table. On one side, what she had received; on the other, what she had given: two children, a war without bananas, eleven years of caring for her mother, free of charge. The sums did not balance, or perhaps they were not the right sums. Liam put his pen down. Doris had two train tickets to Wales in her purse. “My pension,” she said. “It is your turn to carry the bag.”
+
+| Anglais | Français |
+| in ink | à l’encre |
+| a great-grandson | un arrière-petit-fils |
+| a student loan | un prêt étudiant |
+| free of charge | gratuitement |
+| to carry | porter |
+
+? Que montrent les deux colonnes du tableau ?
++ Une solidarité qui ne se mesure pas seulement en argent
+~ Une erreur de calcul de Liam
+~ Le prix des billets
+> “Perhaps they were not the right sums.” Le débat entre générations dépasse les cotisations.
+
+?! « Should people work longer? » Écrivez 135 à 165 mots.
+> **Modèle.** People live much longer than they did when state pensions were created. If they stop working at the same age as their grandparents, fewer and fewer workers will have to pay for more and more pensioners. Working a little longer therefore seems logical, and many older people enjoy it: in 2026, more than 13 per cent of Britons over 65 had a job, which was a record. Nevertheless, not all jobs are the same. A lawyer can continue at 68, whereas a roofer’s knees will not agree. Life expectancy also depends on income, so a single age for everyone favours the richest. Finally, those who lose their job at 60 often struggle to find another one. I think that the pension age can rise slowly, provided that hard jobs are treated differently and that companies stop judging applicants by their date of birth. Otherwise, working longer will simply mean being unemployed for longer.
+> Ce modèle fait 154 mots.
+
+?! Traduisez. 1. La population vieillit et la natalité baisse. 2. Il cotise depuis trente ans. 3. L’âge de la retraite passera à 67 ans. 4. Elle s’occupe de son père.
+> 1. The population is ageing and the birth rate is falling.
+> 2. He has been contributing for thirty years.
+> 3. The retirement age will rise to 67.
+> 4. She looks after her father, ou she cares for her father.
+
+= Triple lock : règle britannique qui fait suivre à la pension le plus élevé de trois indices.
+= State pension : pension versée par l’État.
+= Auto-enrolment : inscription automatique des salariés à une retraite d’entreprise.
+= Birth rate : taux de natalité.
+
+!retenir Trois leviers : cotiser plus, travailler plus longtemps, toucher moins. Royaume-Uni : 241,30 £ par semaine, puis 250,70 £ en avril 2027 ; 67 ans en 2028. Triple lock. États-Unis : + 3,6 % en 2027. Un âge unique favorise ceux qui vivent le plus longtemps.
+
+# Un toit : le logement | 5
+
+Louison cherche un studio. Première annonce : « Cosy ». Elle visite. Le lit touche les quatre murs. « Cosy means small », traduit Dolly. « Charming means old. Lively means above a pub. »
+
+## Les mots de la porte d’entrée
+
+| Anglais | Français |
+| housing | le logement |
+| a landlord, a tenant | un propriétaire, un locataire |
+| the rent, to rent | le loyer, louer |
+| a deposit | un dépôt, un apport |
+| a mortgage | un prêt immobilier |
+| a first-time buyer | un premier acheteur |
+| social housing, council housing | le logement social |
+| to evict, an eviction | expulser, une expulsion |
+| homeless, homelessness | sans abri, le fait d’être sans abri |
+| a flat (UK), an apartment (US) | un appartement |
+| property prices | les prix de l’immobilier |
+
+“**The housing ladder**” : l’échelle du logement. “To get on the ladder” : acheter son premier bien. Beaucoup de jeunes regardent le premier barreau d’en bas.
+
+## Combien d’années de salaire ?
+
+En 2025, une maison anglaise médiane coûtait 300 000 livres, soit **7,6 fois** un salaire annuel médian à temps plein. Au pays de Galles, 6 fois. Dans le quartier londonien de Kensington et Chelsea, 25 fois.
+
+%barres Prix d’un logement en années de salaire, 2025 : Kensington 25,2 > England 7,6 > Wales 6,0 > Hull 4,1
+
+Dans les années 1980, **Margaret Thatcher** a permis aux locataires de logements sociaux d’acheter leur maison avec une remise : le “**Right to Buy**”. Près de deux millions de logements ont été vendus au fil du temps. Beaucoup n’ont pas été remplacés. Un même fait, deux lectures : liberté pour les uns, pénurie pour les autres.
+
+? Que veut dire “houses cost 7.6 times earnings” ?
++ Il faut 7,6 années de salaire entier pour payer la maison
+~ La maison coûte 7,6 % du salaire
+~ On peut acheter 7,6 maisons
+> Sans manger, sans se chauffer, sans impôts. En vrai, il faut donc bien plus longtemps.
+
+## Dormir dehors
+
+Une nuit de janvier 2025, on a compté environ **745 600** personnes sans domicile aux États-Unis, dont plus d’un tiers dehors. C’était la première baisse depuis 2016.
+
+%matrice Pourquoi perd-on son toit ? : Money = job loss, high rent > Health = illness, addiction > Family = separation, violence > System = too few homes, slow help
+
+!anglais [The key first] For decades, the ladder out of the street had many steps. Stop drinking, see a doctor, find a job, and then, perhaps, you would deserve a room. Most people fell off somewhere around the second step. In the 1990s, a psychologist in New York turned the ladder upside down. He gave people a key first, without conditions, and offered help afterwards. Critics called it naive. The results surprised them: most of the tenants were still in their flats a year later. Finland copied the idea and cut homelessness sharply. The method is not cheap, it requires actual flats, and it does not cure every illness. Yet it rests on something that anyone who has ever slept badly can understand. It is hard to look for a job, or to stop drinking, or simply to think, when you do not know where you will put your bag down tonight.
+
+| Anglais | Français |
+| to deserve | mériter |
+| upside down | à l’envers |
+| naive | naïf |
+| to cure | guérir |
+| to rest on | reposer sur |
+
+? Quelle est l’idée de “Housing First” ?
++ Donner un logement d’abord, l’aide ensuite
+~ Trouver un emploi avant le logement
+~ Vendre des clés
+> “He gave people a key first, without conditions.”
+
+?! « How can governments make housing affordable again? » Écrivez 135 à 165 mots.
+> **Modèle.** In England, an average home now costs almost eight years of full salary, and many people in their thirties still share a kitchen with strangers. The first cause is simple: too few homes are built where people want to live. Governments should therefore make planning permission faster and build more social housing, as they did after the Second World War. Local residents often object, so new projects should come with schools, trees and buses. Secondly, tenants need protection. A family cannot plan its life if it may be evicted at any moment, and unfair rent increases should be limited. However, very strict rules may push landlords to sell, which would reduce the number of flats to rent. Finally, empty buildings should be used. Thousands of offices have been half empty since the pandemic. In my view, no single measure will be enough, but doing nothing already has a price: a generation that cannot get on the ladder.
+> Ce modèle fait 157 mots.
+
+?! Traduisez. 1. Les loyers ont augmenté plus vite que les salaires. 2. Le propriétaire a expulsé les locataires. 3. Les jeunes ont du mal à acheter leur premier logement. 4. Il manque des logements sociaux.
+> 1. Rents have risen faster than wages.
+> 2. The landlord evicted the tenants.
+> 3. Young people struggle to buy their first home.
+> 4. There is a shortage of social housing.
+
+= Mortgage : prêt immobilier garanti par le logement.
+= Tenant : locataire.
+= Landlord : propriétaire qui loue un logement.
+= Housing ladder : image de l’achat d’un premier logement puis de plus grands.
+
+!retenir Landlord loue, tenant paie. Angleterre 2025 : 7,6 années de salaire. États-Unis : 745 600 sans-abri une nuit de janvier 2025. Right to Buy : liberté ou pénurie. Housing First : la clé d’abord. Cosy veut dire petit.
+
+# Le prix d’un diplôme | 5
+
+Aisha, la formatrice, a fini de rembourser son prêt étudiant ? Non. Elle a 24 ans et doit 47 000 livres. « It is like having an invisible flatmate », dit-elle. « He eats every month and never does the dishes. »
+
+## Étudier, à quel prix ?
+
+| Anglais | Français |
+| higher education | l’enseignement supérieur |
+| tuition fees | les frais de scolarité |
+| a student loan | un prêt étudiant |
+| a scholarship, a grant | une bourse |
+| a degree, a graduate | un diplôme, un diplômé |
+| to drop out | abandonner ses études |
+| an apprenticeship | un apprentissage |
+| lifelong learning | la formation tout au long de la vie |
+| a state school (UK) | une école publique |
+| a public school (UK) | une école privée prestigieuse |
+| social mobility | la mobilité sociale |
+
+!attention [Public school] En Angleterre, “**a public school**” est une école **privée**, chère et ancienne, comme Eton. L’école publique se dit “a **state school**”. Aux États-Unis, “a public school” est bien publique. Trois mots, deux pays, un piège parfait.
+
+En Angleterre, l’université peut demander jusqu’à **9 790 livres** par an en 2026/27, puis 10 050 livres en 2027/28. L’étudiant emprunte. Il ne rembourse qu’au-dessus d’un certain salaire, et la dette est effacée au bout de plusieurs dizaines d’années. En **Écosse**, les étudiants écossais ne paient pas ces frais. Aux **États-Unis**, les prix varient énormément. L’ensemble des dettes étudiantes y dépasse 1 700 milliards de dollars.
+
+? Un Anglais qui gagne peu après ses études…
++ ne rembourse son prêt qu’à partir d’un certain salaire
+~ doit tout rembourser en un an
+~ va en prison
+> Le remboursement dépend du revenu. Certains y voient une sorte d’impôt sur les diplômés.
+
+## Le diplôme vaut-il encore le prix ?
+
+| Oui | Non, ou pas toujours |
+| higher salaries on average | heavy debt |
+| more choices | some degrees lead nowhere |
+| culture, friends, maturity | skilled trades pay well too |
+
+!anglais [The plumber and the poet] They grew up in the same street and share a birthday. At eighteen, Jade went to university to study literature. Kyle became an apprentice plumber. At twenty-eight, he owns a van, a small house and a company with two employees. She owes £52,000 and works for a publisher who pays her in enthusiasm. At family dinners, an uncle always asks which of them made the better choice. The question annoys them both. Jade would not give back a single page of what she read. Kyle, for his part, has begun to read the books she leaves in his van, and regrets that nobody at school ever suggested that he might like them. Teachers sent the “clever ones” to university and the others to work, as if hands and heads belonged to different people. Last week, Jade’s kitchen pipe burst. He repaired it. She paid him with a sonnet. He has put it up in the van.
+
+| Anglais | Français |
+| a plumber | un plombier |
+| a publisher | un éditeur |
+| for his part | pour sa part |
+| a pipe | un tuyau |
+| to burst, burst, burst | éclater |
+
+? Que critique surtout l’auteur ?
++ L’école qui sépare les « têtes » et les « mains »
+~ Le prix des tuyaux
+~ La poésie
+> “As if hands and heads belonged to different people.”
+
+?! « Should university be free? » Écrivez 135 à 165 mots.
+> **Modèle.** Free university looks like a fair idea. A young person’s future should depend on talent and work, not on the savings of their parents. The fear of a £50,000 debt may discourage students from modest families, and a country needs doctors, engineers and teachers. In Scotland, students do not pay tuition fees, and nobody finds it shocking. However, free courses are not really free: taxpayers finance them, including those who never went to university and who often earn less than graduates. The English system tries to answer this by asking graduates to repay only when their salary is high enough. In my opinion, the best solution lies between the two. Fees should be low, grants should cover the cost of living for those who need help, and apprenticeships should receive the same attention and money as degrees. After all, society needs plumbers as much as it needs poets, and some people could happily be both.
+> Ce modèle fait 156 mots.
+
+?! Traduisez. 1. Les frais de scolarité atteindront 10 050 livres. 2. Elle a obtenu une bourse. 3. Il a abandonné ses études à vingt ans. 4. L’apprentissage devient plus populaire.
+> 1. Tuition fees will reach £10,050.
+> 2. She was awarded a scholarship.
+> 3. He dropped out at the age of twenty.
+> 4. Apprenticeships are becoming more popular.
+
+= Tuition fees : frais de scolarité.
+= Social mobility : possibilité de changer de milieu social.
+= Apprenticeship : apprentissage, formation avec un employeur.
+= Scholarship : bourse d’études, souvent au mérite.
+
+!retenir Angleterre : 9 790 £ par an en 2026/27, 10 050 £ en 2027/28. Écosse : gratuit pour les Écossais. États-Unis : plus de 1 700 milliards de dettes. Public school est privée en Angleterre. Drop out : abandonner.
+
+# Le rêve américain, encore debout ? | 5
+
+Marisol raconte ses débuts : un vol, deux valises, trois emplois. Hank lève sa tasse. « The American dream! » Marisol sourit. « Yes. I was too tired to sleep, so I had it standing up. »
+
+## Une idée, une date
+
+L’expression “**American Dream**” a été rendue célèbre par l’historien **James Truslow Adams**, en 1931, en pleine crise. L’idée : chacun doit pouvoir réussir selon son mérite, quelle que soit sa naissance. En trois mots : “**from rags to riches**”, des haillons à la richesse.
+
+| Anglais | Français |
+| equal opportunities | l’égalité des chances |
+| a self-made man, a self-made woman | qui a réussi tout seul |
+| to climb the social ladder | gravir l’échelle sociale |
+| the wealthy, the rich | les riches |
+| the middle class | la classe moyenne |
+| the gap between rich and poor | l’écart entre riches et pauvres |
+| to widen, to narrow | se creuser, se réduire |
+| income, wealth | le revenu, le patrimoine |
+| inequality | l’inégalité |
+
+“**Income**” : ce qui entre chaque mois. “**Wealth**” : ce que l’on possède. Le patrimoine est toujours bien plus inégal que le revenu.
+
+## Quelques chiffres
+
+En 2025, le ménage américain médian gagnait **87 460 dollars** par an. La pauvreté officielle touchait **10,2 %** des habitants, soit 34,5 millions de personnes. C’est l’un des taux les plus bas jamais mesurés. Mais dans les grandes sociétés, le patron gagnait en moyenne 312 fois plus que ses salariés.
+
+%matrice Deux Amériques sous le même drapeau : Good news = record household income > Good news = low official poverty > Bad news = CEO pay 312 to 1 > Bad news = 30 million uninsured
+
+? “The gap is widening.” Que veut dire la phrase ?
++ L’écart se creuse
+~ L’écart se réduit
+~ Le fossé est large de dix mètres
+> “To widen” : s’élargir. “To narrow” : se resserrer.
+
+!anglais [Elevator to the top floor] In the lobby of a tower in Chicago, there is a photograph of its owner at the age of nine, selling newspapers in the snow. Visitors love it. Beside the photograph works a man called Emmanuel, who opens the door 700 times a day. He too had a job at nine. He too gets up at five, works on Sundays and has never been late. The owner believes, sincerely, that hard work took him to the top floor. No doubt it did. But he also had an uncle with a printing press, a good year and a bank manager who liked baseball. The American dream is true often enough to be believed, and rarely enough to make the news. Emmanuel does not complain. He has a daughter in law school. When people ask him if he believes in the dream, he holds the door open and answers: “I am not on that elevator. I am paying for hers.”
+
+| Anglais | Français |
+| the lobby | le hall |
+| an elevator (US), a lift (UK) | un ascenseur |
+| a printing press | une presse à imprimer |
+| sincerely | sincèrement |
+| law school | la faculté de droit |
+
+? Qu’est-ce que le propriétaire oublie de dire ?
++ La chance et l’aide qu’il a reçues
+~ Le prix de la tour
+~ Le nom du photographe
+> L’oncle, la bonne année, le banquier : le travail ne suffit pas toujours.
+
+?! « Is the American dream still alive? » Écrivez 135 à 165 mots.
+> **Modèle.** The American dream promises that anyone who works hard can succeed, whatever their background. It has inspired millions of immigrants, and it is not only a legend. Many companies in Silicon Valley were founded by people born abroad, and in 2025 the income of the typical American household was higher than ever. However, the ladder is harder to climb than it used to be. University is expensive, an illness can ruin a family, and children of the rich usually stay rich. The heads of the largest companies earned 312 times as much as their employees in 2025. The danger of the dream is that it can turn into a reproach: if success depends only on effort, then the poor must be lazy, which is false and cruel. I would therefore say that the dream is alive, but unevenly distributed. It needs good schools, affordable healthcare and a little luck. A country should not promise everyone the top floor. It should at least repair the lift.
+> Ce modèle fait 165 mots.
+
+?! Traduisez. 1. L’écart entre riches et pauvres se creuse. 2. Il est parti de rien. 3. Tout le monde n’a pas les mêmes chances. 4. La réussite dépend aussi de la chance.
+> 1. The gap between rich and poor is widening.
+> 2. He started from scratch.
+> 3. Not everyone has the same opportunities.
+> 4. Success also depends on luck.
+
+= American Dream : idée que chacun peut réussir par son travail, quelle que soit sa naissance.
+= Wealth : patrimoine, ensemble de ce que l’on possède.
+= Self-made : qui a réussi par ses propres moyens.
+
+!retenir James Truslow Adams, 1931. From rags to riches. Income : ce qui entre ; wealth : ce que l’on a. 2025 : 87 460 dollars de revenu médian, 10,2 % de pauvreté, 312 pour 1. Opportunities : des chances ; luck : la chance.
+
+# Dossier de presse : la fabrique revient, et après ? | 5
+
+Un groupe d’électroménager veut rouvrir l’ancienne papeterie Lund, à Saltmere. Le conseil municipal hésite : l’entreprise demande deux millions de livres d’aide publique. Tobias, Rupert et Dolly ont lu les mêmes articles. Ils n’ont pas lu la même chose.
+
+## Les trois documents
+
+!anglais [Document 1. Good morning, Saltmere] From “The City Compass”, an imaginary newspaper, 4 May 2027. For the first time in thirty years, trains leaving the port carry machines in the right direction: inland. After producing its kitchen appliances in Vietnam since 2003, the Norland group plans to bring half of them back to Britain. Wages in Asia have risen, sea transport has become unpredictable, and robots now do the heavy work at the same cost everywhere. “When you add everything up, home is no longer more expensive,” says its chief executive. The new plant would employ 180 people and use electricity from the wind farm on the hill. Each kettle would travel 9,000 miles less. Economists speak of a turning point. After the age of the cheapest, they say, comes the age of the safest.
+
+!anglais [Document 2. Two million pounds, 180 jobs, one question] From “The Saltmere Herald”, an imaginary newspaper, 11 May 2027. Let us do the sum. Two million pounds for 180 jobs is over £11,000 per job. This might be reasonable if the jobs were for us. But the group is looking for robot technicians, and the local college closed its engineering course in 2019. In the next county, a similar factory opened three years ago with ribbons and music. Two thirds of its staff drive in from the city, more than an hour away. Nobody here is against the factory. We remember what silence sounds like. However, the council should ask for something in return: a training centre, apprentices and a promise to repay the money if the company leaves within ten years. Generosity without conditions is not a policy. It is a tip.
+
+!exemple [Document 3. Dessin imaginaire, mai 2027] Un énorme panneau “WELCOME HOME!” à l’entrée d’une usine flambant neuve. Une longue file de robots, une petite valise à la main, passe la porte en souriant. À côté, derrière une barrière, trois habitants en casquette tiennent une banderole “WELCOME HOME” et un gâteau. L’un d’eux demande : “Do they eat cake?”
+
+| Anglais | Français |
+| inland | vers l’intérieur des terres |
+| a turning point | un tournant |
+| an appliance | un appareil ménager |
+| in return | en échange |
+| a tip | un pourboire |
+| the council | le conseil municipal |
+
+## Lire vite, relier juste
+
+| | Doc 1 | Doc 2 | Doc 3 |
+| Ton | enthousiaste | prudent, critique | ironique |
+| Idée | rentrer devient rentable | l’aide doit avoir des conditions | les robots prennent les places |
+| Chiffre utile | 180 emplois, 9 000 miles | plus de 11 000 £ par emploi | aucun |
+
+? Qu’est-ce que le document 2 reproche au projet ?
++ Des emplois peu accessibles aux habitants et une aide sans condition
+~ Le retour d’une usine
+~ L’électricité du parc éolien
+> “Nobody here is against the factory.” La critique porte sur les conditions.
+
+? Quel document le dessin appuie-t-il le plus ?
++ Le document 2
+~ Le document 1
+~ Aucun
+> Le dessin se moque d’un retour sans les habitants. Il rejoint l’argument des emplois pour techniciens de robots.
+
+?! Synthèse en français, 200 mots ± 10 %.
+> **Modèle.** Le retour des usines tient-il ses promesses ? Deux articles et un dessin de mai 2027 abordent la question à partir du projet d’un groupe d’électroménager à Saltmere.
+> Produire de nouveau au Royaume-Uni redevient intéressant. Les salaires asiatiques augmentent, le transport maritime est devenu imprévisible et les robots coûtent le même prix partout (doc. 1). S’y ajoute un avantage écologique, avec une électricité locale et 9 000 miles de moins par bouilloire. Le groupe annonce 180 emplois. La sécurité remplacerait ainsi la recherche du coût le plus bas (doc. 1).
+> Pourtant, les habitants pourraient rester à la porte. L’entreprise cherche des techniciens, alors que la formation locale a fermé en 2019. Dans un comté voisin, les deux tiers du personnel viennent de la ville (doc. 2). Le dessinateur résume cette crainte : les bienvenus sont des robots, sous les yeux de voisins venus avec un gâteau (doc. 3).
+> Faut-il alors verser deux millions de livres, soit plus de 11 000 livres par emploi ? Le journal local n’est pas opposé au projet, mais réclame des contreparties : un centre de formation, des apprentis et un remboursement en cas de départ avant dix ans (doc. 2).
+> Rapatrier une usine ne suffit donc pas ; il reste à former ceux qui l’attendent.
+> Ce modèle fait 209 mots.
+
+?! Commentaire du dessin en anglais, 150 mots ± 10 %.
+> **Modèle.** This cartoon, dated May 2027, deals with factories that come back to their country of origin. A line of cheerful robots is walking into a brand new plant, under a sign that says “Welcome home!” Behind a barrier, three local people have prepared a banner and a cake. One of them asks, “Do they eat cake?” The joke lies in the misunderstanding: the residents were expecting jobs, but they are only allowed to watch.
+> The cartoonist exaggerates, of course. A modern factory still needs technicians, drivers and accountants, and local shops also benefit. Nevertheless, the warning is useful. Reshoring is often possible precisely because machines have replaced workers. If nobody trains the inhabitants, the new jobs will go to people from elsewhere. In my opinion, public money should therefore pay for skills before it pays for walls. That way, at the next opening, the people of Saltmere will be on the right side of the barrier, and somebody will eat the cake.
+> Ce modèle fait 162 mots.
+
+?! Document professionnel, 150 mots ± 10 %. Vous travaillez à la mairie de Saltmere. Rédigez un mémo au conseil : présentez l’offre de Norland, un avantage, un risque, et recommandez une aide sous trois conditions.
+> **Modèle.** To: Members of the council
+> From: Joan Whitby, Economic Development
+> Date: 17 May 2027
+> Subject: Norland project, recommendation
+> Norland plans to open a kitchen appliance factory on the site of the former Lund paper mill. The company would create 180 jobs and is asking the council for £2 million.
+> The project would bring life back to an empty site and orders to local suppliers. However, there is a serious risk: most of the jobs require skills that our residents do not have at present.
+> I therefore recommend that we support the project on three conditions. First, Norland should help to finance a training centre at the college from September. Second, it should hire at least thirty local apprentices within two years. Third, the money should be repaid if the factory closes within ten years.
+> If you agree, I will send this proposal to the company before the end of the month. The question is on the agenda for 24 May.
+> Ce modèle fait 160 mots.
+
+!retenir Donner le ton de chaque document, relever un chiffre, relier le dessin à un texte. Mémo : contexte, avantage, risque, recommandation. On condition that, in return, a turning point. Une aide sans condition est un pourboire.
+
+# Le document professionnel : ce que l’on attend de vous | 6
+
+« Write it as if I were busy, tired and slightly deaf », conseille Priya. Louison relit son courriel de deux pages. Elle garde trois phrases. Priya répond dans la minute. Miracle, dit Dolly. « No », dit Priya. « Method. »
+
+À l’examen, la seconde partie demande un document professionnel de 150 mots environ, sur 5 points. C’est souvent la partie la plus facile à réussir, à condition de respecter les règles du jeu. Cette partie 6 vous les donne une par une.
+
+## Cinq questions avant d’écrire
+
+%flux Avant le premier mot : who writes? > who reads? > why? > what must they do? > which tone?
+
+| Question | Pourquoi elle compte |
+| Qui écrit ? | votre nom, votre poste, votre pouvoir |
+| Qui lit ? | un client, un chef, une équipe |
+| Pourquoi ? | informer, convaincre, refuser, s’excuser |
+| Que doit faire le lecteur ? | répondre, payer, venir, choisir |
+| Quel ton ? | chaleureux, ferme, neutre |
+
+Le sujet donne toujours ces informations. Soulignez-les. Un candidat sur trois oublie **le rôle** qu’on lui a donné et signe de son propre nom. Ne le faites jamais : la copie est anonyme.
+
+## Les documents possibles
+
+| Document | Ce qui le distingue |
+| e-mail | un objet, une formule d’appel, une signature |
+| letter | des adresses, une date, une formule finale |
+| memo | To, From, Date, Subject, pas de formule |
+| short report | des titres, des faits, une recommandation |
+| minutes | le passé, les décisions, les responsables |
+| press release | l’essentiel d’abord, une citation |
+| notice, post | très court, très visible |
+
+? Quel document ne comporte ni “Dear” ni “Yours sincerely” ?
++ a memo
+~ a letter
+~ an e-mail to a client
+> Le mémo commence par quatre lignes : To, From, Date, Subject.
+
+## Trois registres
+
+| Trop familier | Juste | Trop pompeux |
+| Hi there! | Dear Ms Cole, | Most honoured lady, |
+| We want… | We would like… | We should be infinitely obliged… |
+| Sorry about that. | We apologise for the delay. | We prostrate ourselves. |
+| Get back to me. | Please let me know. | Kindly condescend to reply. |
+
+En anglais professionnel, on écrit simplement et poliment. Les phrases font quinze mots en moyenne. On évite les contractions : “do not” plutôt que “don’t”. C’est plus soigné, et le compteur de l’examen compte de toute façon “don’t” pour deux mots.
+
+!anglais [The same news, twice] Version one. “Further to our previous correspondence, and with reference to the aforementioned incident, it is with considerable regret that we find ourselves obliged to inform you that delivery will not be effected on the date originally envisaged.” Version two. “I am sorry, but your order will arrive on Friday instead of Wednesday.” The first version contains thirty-six words and one fact. The second contains thirteen words and two facts. Many people think that long sentences sound professional. They usually sound like someone hiding behind a curtain. Readers are busy. They want to know what happened, what it means for them and what they should do next. If you can tell them this in three short sentences, you are not being childish. You are being kind.
+
+? Que manque-t-il à la première version ?
++ La nouvelle date de livraison
+~ Une formule de politesse
+~ Un mot savant
+> Trente-six mots pour ne pas dire quand. La seconde version donne le jour prévu et le nouveau jour.
+
+## La grille du correcteur
+
+| Critère | Question à se poser |
+| consigne | ai-je traité chaque point demandé ? |
+| forme | reconnaît-on le document au premier regard ? |
+| ton | est-il adapté au lecteur ? |
+| langue | verbes, « s », articles, orthographe |
+| longueur | entre 135 et 165 mots, écrits au bas du texte |
+
+?! Réécrivez simplement. 1. “We are in receipt of your esteemed letter.” 2. “At this moment in time, we are not in a position to provide a refund.” 3. “Please do not hesitate to revert to the undersigned.”
+> 1. Thank you for your letter.
+> 2. We cannot give you a refund at present.
+> 3. Please contact me if you have any questions.
+
+?! Pour ce sujet, répondez aux cinq questions, sans rédiger : « You are Imogen Hale. Staff have complained about the new car park rules. Write a memo to explain them and announce a meeting. »
+> **Qui écrit ?** Imogen Hale, responsable des ressources humaines.
+> **Qui lit ?** Tout le personnel.
+> **Pourquoi ?** Expliquer les règles et calmer.
+> **Que doivent-ils faire ?** Venir à la réunion, dont vous inventez la date et le lieu.
+> **Quel ton ?** Clair, ouvert, sans reproche.
+
+= Register : niveau de langue, du familier au très formel.
+= Undersigned : le soussigné, mot de juriste à éviter dans un courriel.
+
+!retenir Qui écrit, qui lit, pourquoi, que faire, quel ton. Une phrase, une idée. Pas de contractions. Signer du nom donné par le sujet, jamais du sien. 135 à 165 mots, compte écrit.
+
+# Le courriel, de l’objet à la signature | 6
+
+Rupert envoie un courriel à toute l’usine. Objet : « Hi ». Contenu : « See attached. » Pièce jointe : oubliée. Il reçoit cent trente-neuf réponses. La plus courte dit simplement : « See what? »
+
+## Sept étages
+
+%flux Un bon courriel : subject > greeting > reason > details > request > polite ending > name and job
+
+| Étage | Exemple en anglais |
+| Subject | Meeting on 4 May: new time |
+| Greeting | Dear Mr Lund, |
+| Reason | I am writing to confirm our meeting. |
+| Details | It will now start at 10 a.m. |
+| Request | Could you please bring the plans? |
+| Ending | I look forward to seeing you. |
+| Signature | Kind regards, Louison Perret, Accounts |
+
+## Commencer
+
+| Lecteur | Exemple en anglais |
+| une personne connue | Dear Priya, |
+| un client nommé | Dear Ms Cole, |
+| un inconnu | Dear Sir or Madam, |
+| une équipe | Dear all, ou Dear colleagues, |
+
+“**Mr**” pour un homme, “**Ms**” pour une femme, sans se demander si elle est mariée. “Mrs” seulement si elle signe ainsi. Pas de prénom après “Mr” : “Dear Mr Lund”, jamais “Dear Mr Peter”. Si vous ne connaissez pas le genre, écrivez le nom complet : “Dear Sam Taylor”.
+
+!attention [Majuscule après la virgule] “Dear Mr Lund**,**” puis, à la ligne, une **majuscule** : “**T**hank you for…” En français, on écrit une minuscule. En anglais, une majuscule. Les Américains mettent parfois deux points après le nom dans une lettre formelle.
+
+## Dire pourquoi l’on écrit
+
+| Exemple en anglais | Usage |
+| I am writing to inform you that… | annoncer |
+| I am writing to ask whether… | demander |
+| Thank you for your e-mail of 3 May. | répondre |
+| Further to our conversation yesterday, | donner suite |
+| Please find attached the invoice. | joindre un document |
+| I am writing on behalf of Ms Nair. | écrire au nom de quelqu’un |
+
+? Quelle première phrase est la meilleure ?
++ I am writing to ask whether you could deliver the order on Monday.
+~ My name is Louison and I like trains and I have a question.
+~ I write you for ask the delivery.
+> Le but arrive tout de suite. Et l’on dit “to write **to** someone **to** ask”.
+
+## Finir
+
+| Appel | Fin au Royaume-Uni |
+| Dear Ms Cole | Yours sincerely ou Kind regards |
+| Dear Sir or Madam | Yours faithfully |
+| Dear Priya | Kind regards ou Best wishes |
+
+Aux États-Unis : “Sincerely” ou “Sincerely yours”. Juste avant, une phrase polie : “I look forward to hearing from you.” “Please let me know if you have any questions.” “Thank you in advance for your help.”
+
+!anglais [Subject: Visit on 18 May, final programme] Dear Mr Brewster, Thank you for your e-mail of 26 April. We are delighted that you and Ms Vega will visit our factory on Tuesday 18 May. A car will meet you at Leeds station at 9.30 a.m. You will see the enamel workshop first, then the new oven. Lunch will be served at one o’clock, and we have booked a room for our meeting at 2 p.m. Could you please let me know by 12 May whether either of you has any food allergies? You will also need flat shoes, as the workshop floor can be slippery. Overdraft, our cat, will probably attend the meeting. He rarely votes. We look forward to welcoming you to Saltmere. Kind regards, Louison Perret, Accounts Department
+
+? Quelle action le courriel demande-t-il au lecteur ?
++ Signaler d’éventuelles allergies avant le 12 mai
+~ Réserver une salle
+~ Nourrir le chat
+> “Could you please let me know by 12 May whether…” Une demande, une date limite.
+
+?! Rédigez en 90 à 110 mots le courriel de Louison à Ms Reed, à la banque : le rendez-vous du 11 juin doit être déplacé, Priya est malade. Proposez deux dates, excusez-vous, demandez une réponse avant vendredi.
+> **Modèle.** Subject: Meeting on 11 June: request for a new date
+> Dear Ms Reed,
+> I am writing on behalf of Priya Nair, who is unwell and will not be able to attend our meeting on 11 June. We are very sorry for this late change.
+> Would you be available on Tuesday 15 June at 2 p.m. or on Thursday 17 June at 10 a.m.? The meeting should last about an hour. In the meantime, I will send you the cash flow forecast that you asked for.
+> Could you please let me know by Friday which date suits you best?
+> Thank you for your understanding.
+> Kind regards,
+> Louison Perret
+> Accounts Department
+> Ce modèle fait 109 mots.
+
+?! Corrigez les huit fautes de ce courriel : « Dear Mister Peter, i write you for to confirm the meeting of monday. I join the plan. I am looking forward to see you. Best regard. »
+> Dear Mr Lund, I am writing to confirm the meeting on Monday. Please find attached the plan. I am looking forward to seeing you. Best regards.
+> **Les huit.** Mr, le nom de famille, I, am writing, to confirm, on Monday, attached, seeing. Et “regards” prend un “s”, en prime.
+
+= Subject line : objet d’un courriel.
+= Attachment : pièce jointe.
+
+!retenir Objet précis, raison dès la première phrase, une demande, une date. Dear Ms Cole : Yours sincerely. Dear Sir or Madam : Yours faithfully. To look forward to + -ing. Majuscule après la virgule d’appel.
+
+# La lettre, en tenue du dimanche | 6
+
+Winifred n’envoie pas de courriels. Elle écrit des lettres, à la plume, et les poste elle-même. La banque répond toujours dans la journée. « A letter », dit-elle, « is an e-mail that has dressed for dinner. »
+
+## Où placer quoi
+
+| Élément | Place au Royaume-Uni |
+| adresse de l’expéditeur | en haut |
+| date | dessous |
+| adresse du destinataire | à gauche, sous la date |
+| appel | Dear Ms Foster, |
+| objet | facultatif, en gras ou souligné |
+| corps | trois ou quatre paragraphes |
+| formule finale | Yours sincerely, |
+| signature | nom et fonction |
+
+À l’examen, inventez des adresses courtes, ou suivez celles du sujet. Elles ne comptent en général pas dans les mots, sauf consigne contraire. Écrivez-les lisiblement : elles prouvent que vous savez ce qu’est une lettre.
+
+!attention [Dates] “5 June 2027” au Royaume-Uni, “June 5, 2027” aux États-Unis. Jamais “05/06/2027” : à Londres, c’est le 5 juin, à New York, le 6 mai. Une commande de glaces en souffrirait.
+
+## Quatre paragraphes, quatre tâches
+
+%flux Le corps de la lettre : why I am writing > the facts > what we propose > what happens next
+
+| Tâche | Exemple en anglais |
+| pourquoi | I am writing about your order of 2 May. |
+| faits | Unfortunately, two kettles were damaged in transit. |
+| proposition | We will replace them free of charge. |
+| suite | They will arrive before 20 May. |
+
+? À quel paragraphe annonce-t-on une nouvelle date de livraison ?
++ Au dernier : what happens next
+~ Au premier, toujours
+~ Dans l’adresse
+> Le lecteur doit finir la lettre en sachant ce qui va se passer.
+
+!anglais [A formal letter] Pemberton Kettles Ltd, 12 Foundry Lane, Saltmere. 7 June 2027. Hart Insurance, 3 Market Street, Saltmere. Dear Mr Hart, Claim for water damage, 1 June 2027. I am writing to inform you that our warehouse was damaged by heavy rain on the night of 1 June. About 400 kettles and a large quantity of cardboard were affected. We took photographs the next morning and moved the remaining stock to a dry room. According to our first estimate, the loss amounts to £11,200. A detailed list is enclosed, together with two quotes for the repair of the roof. Could you please send an expert before 15 June? We would like to start the repairs as soon as possible. Thank you for your help. I look forward to hearing from you. Yours sincerely, Priya Nair, Finance Director.
+
+| Anglais | Français |
+| a claim | une déclaration de sinistre, une demande |
+| damage | des dégâts (sans « s ») |
+| enclosed | ci-joint, dans l’enveloppe |
+| an estimate | une estimation |
+| the remaining stock | le reste du stock |
+
+“**Enclosed**” : joint dans l’enveloppe. “**Attached**” : joint au courriel. “**Damage**” ne prend pas de “s” au sens de dégâts. “**Damages**” : des dommages et intérêts, chez le juge.
+
+? Le plafond a coulé sur le stock. Quelle phrase est juste ?
++ The rain caused a lot of damage.
+~ The rain caused many damages.
+~ The rain has damaged a lot of damages.
+> “Damage” est indénombrable.
+
+?! Vous êtes Edwin Hart. Répondez à Priya, en 100 à 120 mots : visite d’expert le 10 juin à 9 h, garder les bouilloires abîmées, réponse définitive sous dix jours, réparation d’urgence autorisée.
+> **Modèle.** Dear Ms Nair,
+> Your claim of 7 June 2027
+> Thank you for your letter. I was sorry to hear about the damage to your warehouse.
+> Our expert, Ms Walsh, will visit you on 10 June at 9 a.m. She will need about two hours. Please do not throw away any of the damaged kettles, as she will have to examine them.
+> As the roof is still open, you may start emergency repairs immediately. Simply keep the invoices and take photographs before and after the work.
+> We will send you our final decision within ten days of the visit. If you have any questions, please ring me directly.
+> Yours sincerely,
+> Edwin Hart
+> Director
+> Ce modèle fait 112 mots.
+
+?! Écrivez en anglais britannique, puis américain : « le 4 juillet 2027 » et la fin d’une lettre à une dame nommée Vega.
+> **Royaume-Uni.** 4 July 2027. Dear Ms Vega, … Yours sincerely,
+> **États-Unis.** July 4, 2027. Dear Ms. Vega: … Sincerely,
+> **Détail.** Les Américains mettent un point après “Mr.” et “Ms.”, les Britanniques souvent non.
+
+= Enclosed : joint à une lettre, dans la même enveloppe.
+= Claim : demande d’indemnisation ; dans un autre contexte, affirmation.
+
+!retenir Adresse, date en lettres, appel, objet, quatre paragraphes, formule. Enclosed dans l’enveloppe, attached dans le courriel. Damage sans s. Finir par ce qui va se passer.
+
+# Le mémo : pour les collègues, sans fioritures | 6
+
+Un mémo est affiché sur le réfrigérateur : « TO: The person who eats my yoghurt. FROM: Barry. SUBJECT: I know. » Le yaourt n’a plus jamais disparu. C’est, de l’avis général, le meilleur mémo de l’année.
+
+## Quatre lignes, puis droit au but
+
+| En-tête | Exemple en anglais |
+| To | All staff |
+| From | Imogen Hale, Human Resources |
+| Date | 14 June 2027 |
+| Subject | New car park rules from 1 July |
+
+Pas de “Dear”, pas de “Yours sincerely”. On peut terminer par “Thank you for your cooperation.” Le mémo sert à **informer**, **rappeler**, **demander** ou **recommander**.
+
+%flux Le corps d’un mémo : the decision > the reason > the practical details > the contact
+
+Commencez par la **décision**. Le lecteur pressé s’arrêtera là, et il aura l’essentiel.
+
+| Pour dire | Exemple en anglais |
+| une règle | Staff are required to wear a badge. |
+| une interdiction | Bicycles must not block the exit. |
+| une permission | You may use the side gate until June. |
+| un début | As of 1 July, … |
+| un rappel | Please remember that… |
+| un contact | For further information, contact Imogen. |
+
+“**As of** 1 July” et “**with effect from** 1 July” : à compter du 1er juillet. Deux formules idéales pour un mémo.
+
+? Quelle phrase ouvre le mieux un mémo sur le parking ?
++ As of 1 July, the north car park will be closed for repairs.
+~ Cars have existed since the 19th century.
+~ Dear friends, how are you?
+> La décision d’abord, avec sa date.
+
+!anglais [Memo] To: All staff. From: Tobias Okafor, Sustainability Manager. Date: 14 June 2027. Subject: Closing of the north car park. The north car park will be closed from 1 July to 31 August. Solar panels will be installed above it. They should produce a fifth of the electricity we use, and they will keep your cars dry. During the work, please use the south car park. As it has only 60 spaces, we encourage you to share cars or to come by bicycle. A list of colleagues who live near you is available at reception. Dolly Quint will help you to find a partner, for the journey only. Disabled drivers will keep their usual spaces near the main door. If the new arrangement causes you serious difficulties, please contact me before 25 June. Thank you for your patience.
+
+| Anglais | Français |
+| to install | installer |
+| a space | une place |
+| the usual | habituel |
+| an arrangement | une organisation |
+| serious difficulties | de grosses difficultés |
+
+? Pourquoi le mémo mentionne-t-il que les voitures resteront au sec ?
++ Pour donner au lecteur un avantage personnel
+~ Pour vendre des parapluies
+~ Par erreur
+> Un bon mémo répond à « et moi, qu’est-ce que j’y gagne ? ».
+
+## Recommander
+
+Certains mémos ne donnent pas un ordre, mais un **conseil** à un chef.
+
+| Étape | Exemple en anglais |
+| but | This memo compares two printers. |
+| faits | Printer A costs £900, printer B £1,400. |
+| analyse | However, B uses half as much ink. |
+| avis | I therefore recommend printer B. |
+
+?! Mémo de 135 à 165 mots. Vous êtes Louison. Recommandez à Priya l’un des deux logiciels de facturation : Blue, 2 400 livres par an, simple, aide par courriel seulement ; Red, 3 600 livres, aide au téléphone, relie la banque, deux jours de formation. Vous conseillez Red.
+> **Modèle.** To: Priya Nair, Finance Director
+> From: Louison Perret, Accounts
+> Date: 21 June 2027
+> Subject: Choice of invoicing software
+> As requested, I have tested two invoicing programs over the past month. I recommend Red.
+> Blue is the cheaper option, at £2,400 a year. It is easy to use, and nobody would need any training. However, it cannot be connected to our bank, and customer support is only available by e-mail. During my test, I waited three days for an answer.
+> Red costs £3,600 a year and requires two days of training. On the other hand, it matches payments and invoices automatically, which would save us about five hours a week. Help is available by telephone every working day.
+> In my view, the time saved is worth far more than the difference of £1,200. If you agree, we could start in August, when business is quiet. I would be happy to organise the training.
+> Please let me know if you would like to see a demonstration.
+> Ce modèle fait 164 mots.
+
+= Memo : note interne, avec To, From, Date et Subject.
+= As of : à compter de, à partir de.
+
+!retenir To, From, Date, Subject. La décision en premier. As of 1 July : à compter du 1er juillet. Pas de Dear, pas de Yours sincerely. Dire ce que le lecteur y gagne. Pour conseiller : but, faits, analyse, avis.
+
+# Le ton : dire non en souriant | 6
+
+Courriel de Louison à un fournisseur : « Send the kettles now. You are late. » Réponse : rien, pendant six jours. Priya corrige : « Would it be possible to receive the kettles by Friday? » Réponse : « Of course! » en onze minutes.
+
+## Adoucir sans mollir
+
+L’anglais professionnel préfère la question à l’ordre, et le conditionnel au présent.
+
+%pyramide De l’ordre à la demande polie : Send it. > Please send it. > Could you send it? > Would you mind sending it? > I would be grateful if you could send it.
+
+| Trop direct | Mieux |
+| You must pay now. | We would appreciate payment by Friday. |
+| I want a refund. | I would like to ask for a refund. |
+| You made a mistake. | There seems to be a mistake in the invoice. |
+| No. | Unfortunately, this is not possible. |
+| Why are you late? | Could you let us know the reason for the delay? |
+| Your idea is bad. | I am not sure that this would work. |
+
+? Comment signaler une erreur sans accuser ?
++ There seems to be an error in the total.
+~ You cannot count.
+~ Your total is stupid.
+> “There seems to be…” : il semble y avoir. On montre l’erreur, pas la personne.
+
+## Trois outils
+
+| Outil | Exemple en anglais |
+| le conditionnel | We would prefer a later date. |
+| l’atténuateur | a little, slightly, a few concerns |
+| la négation douce | It is not entirely clear. |
+
+Les Anglais poussent cet art très loin. “**We have a slight problem**” peut décrire une inondation. Avec un Américain, soyez un peu plus direct : trop d’adoucissement, et il croira que tout va bien.
+
+!attention [Would you mind] “**Would you mind** closing the door?” veut dire : cela vous gênerait-il ? Pour accepter, on répond donc “**No**, not at all”. Répondre “Yes” signifie « oui, cela me gêne ». Des portes sont restées ouvertes pour moins que cela.
+
+!anglais [Reading between the British lines] An American visitor spent a week at Pemberton Kettles and took notes. When people said, “I hear what you say,” he understood that they agreed. They did not. When they said, “With the greatest respect,” he felt flattered. He should have run. “I’m sure it’s my fault” turned out to mean “It is your fault.” “Quite good” was a disappointment, and “not bad at all” was a triumph. On Friday, he presented his ideas for a new catalogue. There was a pause. “That is a very brave proposal,” said the chair. He rang his wife that evening, delighted. It was Dolly who explained it to him gently, over a cup of tea. “Brave, dear, is what we say about people who climb mountains in sandals.” He rewrote the catalogue over the weekend. On Monday, it was “not bad”. He nearly cried.
+
+| Anglais | Français |
+| to be flattered | être flatté |
+| to turn out to mean | s’avérer vouloir dire |
+| a pause | un silence |
+| brave | courageux |
+| sandals | des sandales |
+
+? Que voulait dire “a very brave proposal” ?
++ Une très mauvaise idée, risquée
+~ Une idée géniale
+~ Une idée de montagnard
+> “Brave” ou “courageous”, dans une réunion britannique, sent l’orage.
+
+## Rester positif
+
+| Négatif | Positif |
+| We are closed until 10. | We open at 10. |
+| You forgot to sign. | Please sign on page 2. |
+| We cannot deliver before May. | We can deliver from 2 May. |
+
+?! Rendez ces phrases polies et professionnelles. 1. Answer quickly. 2. Your product is broken again. 3. I don’t understand your report. 4. We don’t want your offer.
+> 1. I would be grateful for a quick reply.
+> 2. I am afraid that we have had another problem with your product.
+> 3. Could you please explain a few points in your report?
+> 4. Thank you for your offer. Unfortunately, we are unable to accept it at the moment.
+
+?! Écrivez à Mr Lund un courriel ferme mais courtois, 80 à 100 mots : cartons livrés en retard pour la troisième fois, conséquences, demande d’une solution durable avant le 30 juin.
+> **Modèle.** Dear Mr Lund,
+> I am sorry to have to write to you again about our boxes. Yesterday’s delivery arrived four days late, and this is the third delay since April.
+> As a result, we had to stop the packing line for a whole morning, and two of our own customers were affected.
+> We value your work and would like to continue our partnership. However, we need to be able to rely on the dates that we agree. Could you please tell me by 30 June what you intend to change?
+> Kind regards,
+> Louison Perret
+> Ce modèle fait 95 mots.
+
+= Understatement : art britannique d’en dire moins que ce que l’on pense.
+
+!retenir Could you, would you mind, I would be grateful if. There seems to be : montrer l’erreur, pas la personne. No, not at all : j’accepte. Dire ce qui est possible plutôt que ce qui ne l’est pas. Brave, au Royaume-Uni, est rarement un compliment.
+
+# Se plaindre avec talent | 6
+
+Dolly a acheté un parapluie « garanti à vie ». Il a vécu onze minutes. Sa première lettre comportait surtout des points d’exclamation. La seconde, relue par Louison, lui a rapporté deux parapluies et des excuses.
+
+## La recette
+
+%flux Une plainte efficace : what I bought > what went wrong > the consequence > what I want > by when
+
+| Étape | Exemple en anglais |
+| les faits | On 3 May, I bought an umbrella in your shop. |
+| le problème | It broke the first time I used it. |
+| la conséquence | I arrived at a wedding completely wet. |
+| la demande | I would like a full refund. |
+| le délai | I hope to hear from you within ten days. |
+
+| Anglais | Français |
+| to complain about | se plaindre de |
+| to make a complaint | faire une réclamation |
+| faulty, damaged | défectueux, abîmé |
+| to replace | remplacer |
+| to be unhappy with | être mécontent de |
+| the order number | le numéro de commande |
+| a proof of purchase | une preuve d’achat |
+| compensation | une indemnité |
+| as advertised | comme dans la publicité |
+
+!attention [Complain, claim] “To **complain**” : se plaindre. “A **complaint**” : une plainte, une réclamation. Le nom finit par un “t”. “A complain” n’existe pas.
+
+? Pourquoi donner un délai ?
++ Sans date, le lecteur peut remettre sa réponse à plus tard
+~ C’est la loi en anglais
+~ Pour allonger la lettre
+> “Within ten days”, “by 30 June” : une date transforme un souhait en demande.
+
+## Ferme et poli
+
+| Colère | Efficacité |
+| This is a scandal! | I was very disappointed. |
+| You are thieves. | This is not what I had paid for. |
+| I will tell everybody! | If I do not hear from you, I will contact… |
+
+!anglais [Letter of complaint] Dear Sir or Madam, On 3 May 2027, I bought a “Lifetime” umbrella in your Leeds shop, for £34.99. A copy of the receipt is enclosed. I used it for the first time on 8 May. After eleven minutes, two of its ribs broke and the handle came off in my hand. The wind, according to the weather service, was light. As a result, I arrived at my niece’s wedding completely wet, and I appear in all the photographs as if I had been rescued from a river. Your advertisement promises that this product will “last a lifetime”. I am sixty-one and in excellent health, so I had expected more. I would therefore like a full refund or a replacement of better quality. I hope to receive your answer within ten days. Yours faithfully, Dolly Quint
+
+| Anglais | Français |
+| the ribs | les baleines (d’un parapluie) |
+| to come off | se détacher |
+| to be rescued from | être sauvé de |
+| a lifetime | toute une vie |
+
+? Quelle demande précise Dolly formule-t-elle ?
++ Un remboursement ou un meilleur parapluie
+~ Une nouvelle cérémonie de mariage
+~ Une photo
+> “A full refund or a replacement of better quality.” Claire, chiffrable, raisonnable.
+
+?! Vous êtes responsable des achats de l’hôtel Seaview. Vous avez commandé 60 bouilloires blanches, numéro SV-204 ; vous en avez reçu 48, rouges. Ouverture de la saison le 1er juillet. Écrivez la réclamation en 135 à 165 mots.
+> **Modèle.** Subject: Order SV-204: wrong colour and missing kettles
+> Dear Ms Nair,
+> I am writing about our order SV-204, placed on 12 May for sixty white Classic kettles.
+> The delivery arrived this morning. Unfortunately, it does not match our order. First, there are only 48 kettles instead of 60. Second, they are all red, whereas your confirmation clearly mentions white. I have attached a photograph and a copy of that document.
+> This puts us in a difficult position. Our hotel opens for the season on 1 July, and each of our sixty bedrooms must have a kettle that matches the decoration.
+> Could you please send us sixty white kettles before 25 June, at no extra cost, and collect the red ones on the same day? We have been satisfied customers since 2019, and I am sure that we can solve this problem quickly. If the date is not possible, please ring me tomorrow.
+> Kind regards,
+> Martin Doyle
+> Purchasing Manager, Seaview Hotel
+> Ce modèle fait 160 mots.
+
+?! Traduisez. 1. Je suis très déçu par votre service. 2. L’article est arrivé cassé. 3. Je vous serais reconnaissant de me rembourser. 4. Sans réponse de votre part, je m’adresserai à une association de consommateurs.
+> 1. I am very disappointed with your service.
+> 2. The item arrived broken.
+> 3. I would be grateful if you could refund me.
+> 4. If I do not hear from you, I will contact a consumer association.
+
+= Complaint : réclamation.
+= Compensation : dédommagement ; dans une entreprise américaine, aussi la rémunération.
+= Proof of purchase : preuve d’achat.
+
+!retenir Faits, problème, conséquence, demande, délai. To complain, a complaint. I was very disappointed vaut mieux que this is a scandal. Toujours une demande précise et une date.
+
+# Répondre à une plainte et s’excuser | 6
+
+Le fabricant de parapluies a répondu à Dolly. Il s’excuse, il rembourse, il joint un parapluie de golf. Dolly est conquise. Elle en a racheté trois. « A good apology », note Priya, « is the cheapest advertising in the world. »
+
+## Cinq temps pour retourner une colère
+
+%flux La réponse qui apaise : thank > apologise > explain briefly > repair > reassure
+
+| Temps | Exemple en anglais |
+| remercier | Thank you for bringing this to our attention. |
+| s’excuser | We are very sorry for the inconvenience. |
+| expliquer | A label was put on the wrong box. |
+| réparer | We will send the right kettles today. |
+| rassurer | We have changed the way we check orders. |
+
+L’**explication** tient en une phrase. Au-delà, elle devient une excuse, au mauvais sens du mot. Et la **réparation** doit être précise : quoi, quand, à quel prix.
+
+| Anglais | Français |
+| to apologise for the delay | s’excuser du retard |
+| to apologise to somebody | s’excuser auprès de quelqu’un |
+| the inconvenience | la gêne, le désagrément |
+| to look into the matter | examiner la question |
+| to make up for | compenser |
+| a goodwill gesture | un geste commercial |
+| a voucher | un bon d’achat |
+| to reassure | rassurer |
+| to ensure that | faire en sorte que |
+
+!attention [Inconvenient, inconvenience] « Un inconvénient » se dit “a **drawback**” ou “a disadvantage”. “**Inconvenience**” : la gêne causée. “We apologise for any inconvenience caused” : la phrase la plus affichée des gares britanniques.
+
+? Quelle phrase est juste ?
++ We apologise for the delay.
+~ We apologise the delay.
+~ We excuse us for the delay.
+> “To apologise **for** something **to** someone.” Au Royaume-Uni avec un “s”, aux États-Unis avec un “z”.
+
+!anglais [Reply to the Seaview Hotel] Dear Mr Doyle, Thank you for your e-mail of 14 June and for the photograph. You are quite right: you ordered sixty white kettles and received forty-eight red ones. I am very sorry about this mistake. I have looked into the matter this morning. Two orders were ready at the same time, and the labels were swapped. Your white kettles are at present with a very surprised school in Cornwall. Sixty new ones will leave our factory tomorrow and reach you on 18 June, well before your opening. Our driver will collect the red ones on the same day. You will of course have nothing to pay for the transport. As a goodwill gesture, we are adding two tea sets for your reception desk. We now check every label twice. Thank you for your loyalty since 2019, and we wish you an excellent season. Kind regards, Priya Nair, Finance Director
+
+| Anglais | Français |
+| to swap | échanger |
+| at present | en ce moment |
+| well before | bien avant |
+| a tea set | un service à thé |
+
+? Combien de phrases sont consacrées à l’explication ?
++ Deux ou trois, très courtes
+~ La moitié de la lettre
+~ Aucune
+> L’étiquette, l’échange, l’école de Cornouailles. Puis vite, la solution.
+
+?! Répondez à la lettre de Dolly au nom du fabricant de parapluies, en 120 à 140 mots. Remboursement, parapluie de golf offert, explication : une série de baleines trop fines, retirée de la vente.
+> **Modèle.** Dear Mrs Quint,
+> Thank you for your letter of 10 May. We were very sorry to learn that your umbrella broke after eleven minutes, and on such an important day.
+> You are not the only person to have had this problem. We have discovered that the ribs of the umbrellas made in March were too thin. All of them have now been removed from our shops.
+> We have refunded the £34.99 to your card, and you should see the money within three days. In addition, please accept the golf umbrella that you will find in this parcel. It has been tested on a Scottish beach, in January, and it came back in one piece.
+> We hope that you will give us a second chance, and that your niece will be very happy.
+> Yours sincerely,
+> Oliver Rain
+> Customer Relations
+> Ce modèle fait 138 mots.
+
+?! Un client accuse Pemberton à tort : il a mis sa bouilloire électrique au lave-vaisselle. Répondez en 90 à 110 mots, sans l’humilier : compassion, règle rappelée, remise de 20 % sur une neuve.
+> **Modèle.** Dear Mr Finch,
+> Thank you for your message. I am sorry that your Aurora no longer works, especially as you had owned it for only two months.
+> Our workshop has examined it with care. Water has entered the electrical part, which usually happens when a kettle is washed in a dishwasher. As page 3 of the guide explains, it should only be cleaned with a damp cloth. The guarantee does not unfortunately cover this kind of damage.
+> We would nevertheless like to help. You will find enclosed a voucher for 20 per cent off a new kettle.
+> Yours sincerely,
+> Louison Perret
+> Ce modèle fait 101 mots.
+
+= Goodwill gesture : geste commercial pour garder la confiance d’un client.
+= Inconvenience : gêne causée à quelqu’un.
+
+!retenir Thank, apologise, explain, repair, reassure. To apologise for something to someone. Une phrase d’explication, une solution datée. A drawback : un inconvénient ; an inconvenience : une gêne. Goodwill gesture : le geste commercial.
+
+# Refuser sans fermer la porte | 6
+
+Le cirque de Leeds demande à Pemberton 400 bouilloires gratuites, « pour les éléphants ». Rupert écrit : « No. » Louison ajoute trente mots. Le cirque remercie et invite toute l’usine. Trente mots, cent quarante billets.
+
+## Le sandwich
+
+Un refus se glisse entre deux tranches de courtoisie.
+
+%flux Le refus en sandwich : thank > say no clearly > give one reason > offer an alternative > wish well
+
+| Étape | Exemple en anglais |
+| merci | Thank you for thinking of us. |
+| non | Unfortunately, we are unable to help this time. |
+| raison | Our budget for 2027 has already been spent. |
+| autre idée | We could lend you ten kettles for a week. |
+| souhait | We wish you every success with your show. |
+
+Le “non” doit être **clair**. “We will think about it” quand on a déjà décidé fait perdre du temps à tout le monde. En anglais : “to give false hope”, donner de faux espoirs.
+
+| Anglais | Français |
+| to turn down an offer | décliner une offre |
+| to decline an invitation | décliner une invitation |
+| unfortunately, regrettably | malheureusement |
+| I am afraid that… | je crains que… |
+| we are unable to | nous ne pouvons pas |
+| at this stage | à ce stade |
+| an alternative | une autre solution |
+| to keep on file | garder dans ses dossiers |
+
+? Que veut dire “She turned down the job” ?
++ Elle a refusé le poste
+~ Elle a baissé le son
+~ Elle a obtenu le poste
+> “To turn down the volume” : baisser le son. “To turn down an offer” : la refuser.
+
+!attention [One reason] Donnez **une seule** raison. Trois raisons ressemblent à des excuses, et le lecteur en trouvera toujours une de fausse.
+
+!anglais [A letter that was kept for years] Dear Ms Osei, Thank you for coming to Saltmere last Thursday. We enjoyed meeting you, and your questions about our stock were the best we had heard for a long time. We have decided, however, to offer the position to another candidate, who has already used our software for several years. It was a close decision. I would like to add something that is not usual in this kind of letter. You told us that you were “not really a numbers person”. We disagree. You found an error in our example that three of our accountants had missed. We expect to have another vacancy in the autumn. With your permission, we will keep your application on file and contact you in September. Whatever you decide, please go on asking questions. We wish you every success. Yours sincerely, Imogen Hale, Human Resources
+
+| Anglais | Français |
+| to miss | ne pas voir, manquer |
+| a close decision | une décision serrée |
+| with your permission | avec votre accord |
+| whatever you decide | quoi que vous décidiez |
+
+? Pourquoi cette lettre de refus est-elle réussie ?
++ Le refus est clair, la raison unique, et la porte reste vraiment ouverte
+~ Elle cache le refus à la fin
+~ Elle promet un emploi certain
+> “We have decided, however, to offer the position to another candidate.” Puis un compliment précis, puis une date.
+
+?! Le maire vous invite à parler à l’inauguration du 3 juillet 2027. Vous êtes Winifred, vous serez au mariage de votre petite-nièce. Déclinez en 80 à 100 mots et proposez Tobias.
+> **Modèle.** Dear Mayor Harker,
+> Thank you for inviting me to speak at the opening of the new library on 3 July. It is an honour, and the library is a splendid project.
+> Unfortunately, I will be in Wales on that day for my great-niece’s wedding, and I have promised to bring the cake.
+> May I suggest Tobias Okafor, our Sustainability Manager, in my place? He learnt to read in your old library, and he tells the story far better than I could.
+> I wish you a sunny day and many readers.
+> Yours sincerely,
+> Winifred Pemberton
+> Ce modèle fait 95 mots.
+
+?! Un client important demande 30 % de remise. Vous pouvez aller jusqu’à 10 % à partir de 500 pièces. Répondez en 100 à 120 mots.
+> **Modèle.** Dear Mr Bell,
+> Thank you for your enquiry about 500 Classic kettles. We are delighted that our products interest you.
+> I am afraid that we cannot offer a discount of 30 per cent. Our kettles are made by hand in Saltmere, and such a price would not cover our costs.
+> However, for an order of 500 pieces or more, we would be happy to give you 10 per cent off the list price. We could also engrave your logo free of charge and store part of the goods until you need them.
+> This offer is valid until 31 July. If it suits you, I will send you a contract.
+> I look forward to working with you.
+> Kind regards,
+> Louison Perret
+> Ce modèle fait 120 mots.
+
+= To turn down : refuser une offre ou un candidat.
+= Vacancy : poste à pourvoir ; dans un hôtel, chambre libre.
+
+!retenir Merci, non, une raison, une autre idée, un souhait. Unfortunately, I am afraid that, we are unable to. To turn down : refuser. Un non clair vaut mieux qu’un faux espoir. Une seule raison.
+
+# Réclamer son argent, sans perdre le client | 6
+
+Le café The Copper Spoon doit 1 860 livres depuis onze semaines. Rupert propose d’y envoyer Barry, qui mesure deux mètres. Louison propose un courriel. Le café paie le soir même. Barry y va quand même, pour le gâteau.
+
+## Trois lettres, trois températures
+
+Un futur comptable écrira ce genre de courriel toute sa vie. En anglais, on parle de “**chasing payments**”, courir après les paiements.
+
+%flux Trois relances : friendly reminder, day 7 > firm reminder, day 21 > final notice, day 45
+
+| Relance | Exemple en anglais |
+| amicale | This may have slipped your mind. |
+| ferme | The invoice is now three weeks overdue. |
+| finale | We will have to take further action. |
+
+| Anglais | Français |
+| an invoice | une facture |
+| overdue, past due | échu, en retard |
+| outstanding | impayé (et aussi : remarquable) |
+| the due date | la date d’échéance |
+| payment terms | les conditions de paiement |
+| a reminder | un rappel, une relance |
+| a bank transfer | un virement |
+| to pay in instalments | payer en plusieurs fois |
+| late payment interest | des intérêts de retard |
+| a bad debt | une créance irrécouvrable |
+
+!attention [Outstanding] “An **outstanding** student” : un étudiant remarquable. “An **outstanding** invoice” : une facture impayée. Si l’on vous dit que votre dette est “outstanding”, ce n’est pas un compliment.
+
+? “Your account is overdue.” Que doit faire le lecteur ?
++ Payer : l’échéance est passée
+~ Attendre l’échéance
+~ Ouvrir un compte
+> “Due” : dû, attendu. “Overdue” : en retard, comme un livre de bibliothèque.
+
+!anglais [First reminder] Dear Mr Costa, I hope that business is going well at The Copper Spoon. I am writing about our invoice number 4417, dated 2 April, for £1,860. Payment was due on 2 May, and according to our records, we have not received it yet. This may simply have slipped your mind. If you have already paid, please ignore this message and accept our thanks. If not, could you please make a bank transfer by 21 May? You will find a copy of the invoice and our bank details attached. If there is a problem with the order, or if you need a little more time, please ring me. We would much rather talk about it than send you a second letter. Kind regards, Louison Perret, Accounts Department
+
+| Anglais | Français |
+| according to our records | d’après nos dossiers |
+| to slip one’s mind | sortir de l’esprit |
+| to ignore | ne pas tenir compte de |
+| we would rather talk | nous préférerions parler |
+| bank details | les coordonnées bancaires |
+
+? Pourquoi écrire “If you have already paid, please ignore this message” ?
++ Pour ne pas vexer un client qui vient de payer
+~ Pour annuler la dette
+~ Pour gagner des mots
+> Les courriels se croisent. Une phrase évite une dispute.
+
+?! Écrivez la deuxième relance, trois semaines plus tard, en 90 à 110 mots : ton ferme, rappel des faits, proposition de payer en trois fois, réponse avant le 18 juin.
+> **Modèle.** Subject: Invoice 4417, second reminder
+> Dear Mr Costa,
+> I wrote to you on 12 May about our invoice number 4417 for £1,860. Unfortunately, we have received neither a payment nor an answer. The invoice is now five weeks overdue.
+> We understand that a small business can go through difficult months. If this is the case, you may pay in three monthly instalments of £620, starting on 1 July.
+> Please let me know by 18 June which solution you prefer. Until then, we will not be able to deliver any new orders.
+> I look forward to your reply.
+> Yours sincerely,
+> Louison Perret
+> Accounts Department
+> Ce modèle fait 103 mots.
+
+?! Le client répond qu’il traverse une période difficile et accepte les trois versements. Confirmez en 60 à 80 mots, avec les dates et une phrase d’encouragement.
+> **Modèle.** Dear Mr Costa,
+> Thank you for your honest reply. I am pleased to confirm that you may pay invoice 4417 in three instalments of £620, on 1 July, 1 August and 1 September.
+> No interest will be added. As soon as we receive the first payment, we will start delivering again.
+> We hope that the summer will be a busy one. Our colleagues speak very highly of your carrot cake.
+> Kind regards,
+> Louison Perret
+> Ce modèle fait 74 mots.
+
+= Overdue : en retard, dont l’échéance est dépassée.
+= Instalment : versement partiel d’une somme payée en plusieurs fois.
+= Bad debt : créance que l’on ne récupérera pas.
+
+!retenir Rappel amical, relance ferme, dernier avis. Overdue : échu. Outstanding : impayé, ou remarquable. According to our records. To pay in instalments : payer en plusieurs fois. Toujours une date et une issue.
+
+# Négocier par écrit : devis, offres, contre-offres | 6
+
+Un grand hôtel de Bath veut 800 bouilloires. Son directeur écrit : « Price? » Un mot, un point d’interrogation. Louison inspire. Entre ce mot et un contrat, il faudra quatre courriels et beaucoup de politesse.
+
+## Les étapes d’une vente
+
+%flux De la question au contrat : enquiry > quote > counter-offer > agreement > order > invoice
+
+| Anglais | Français |
+| an enquiry (UK), an inquiry (US) | une demande de renseignements |
+| a quote, a quotation | un devis |
+| the list price | le prix catalogue |
+| a bulk discount | une remise pour grosse quantité |
+| terms and conditions | les conditions générales |
+| delivery time | le délai de livraison |
+| valid until | valable jusqu’au |
+| to place an order | passer une commande |
+| to sign a contract | signer un contrat |
+| subject to | sous réserve de |
+
+“**Subject to** availability” : sous réserve de disponibilité. “Subject to contract” : tant que le contrat n’est pas signé, rien n’est promis. Deux petits mots qui protègent.
+
+? “We can offer you £31 per kettle, provided that you order at least 800.” Quelle est la condition ?
++ Commander au moins 800 bouilloires
+~ Payer 800 livres
+~ Attendre 31 jours
+> “Provided that” : à condition que. “At least” : au moins.
+
+## Donner pour recevoir
+
+En négociation, on ne lâche rien sans rien demander. La structure est toujours la même : “**If you…, we could…**”
+
+| Exemple en anglais | Ce que l’on échange |
+| If you ordered 1,000, we could offer 12%. | quantité contre remise |
+| If you paid within ten days, we could deliver free of charge. | vitesse contre transport |
+| If you signed for two years, we could freeze the price. | durée contre stabilité |
+
+Le conditionnel est ici un bouclier. Il propose sans promettre.
+
+!anglais [The quote] Dear Ms Lacey, Thank you for your enquiry of 2 June about 800 Aurora kettles for your bedrooms. We are pleased to send you the following offer. The list price is £45 per kettle. For an order of 800, we can offer a bulk discount of 15 per cent, which brings the price down to £38.25 each, or £30,600 in total, excluding VAT. Delivery to Bath is included. The kettles can be delivered in two lots, on 1 September and 1 October. We would ask for a deposit of 20 per cent when the order is placed, and the balance within thirty days of the final delivery. This offer is valid until 30 June 2027. If you signed a two-year maintenance contract, we could also repair any kettle free of charge. I would be happy to show you a sample. Kind regards, Louison Perret
+
+| Anglais | Français |
+| the following offer | l’offre suivante |
+| excluding VAT | hors TVA |
+| in two lots | en deux fois |
+| the balance | le solde |
+| a sample | un échantillon |
+
+? Vérifiez le calcul : 800 bouilloires à 45 livres, moins 15 %.
++ £30,600
+~ £36,000
+~ £5,400
+> 800 × 45 = 36 000. Moins 15 %, soit 5 400 : 30 600. Le comptable vérifie avant d’envoyer.
+
+?! Ms Lacey accepte, mais demande 20 % de remise et un paiement à 60 jours. Vous acceptez 18 % si elle verse un acompte de 40 %, mais refusez les 60 jours. Répondez en 110 à 130 mots.
+> **Modèle.** Dear Ms Lacey,
+> Thank you for your quick answer. We are delighted that the Aurora has won over your team.
+> I have discussed your two requests with our finance director. As far as the price is concerned, we could increase the discount to 18 per cent, provided that you pay a deposit of 40 per cent when you place the order. The price would then be £36.90 per kettle, that is to say £29,520 for the whole order.
+> I am afraid that we cannot accept payment within sixty days, as our own suppliers have to be paid within thirty. I hope you will understand.
+> This offer remains valid until 30 June. If you agree, I will send you the contract tomorrow.
+> Kind regards,
+> Louison Perret
+> Ce modèle fait 125 mots.
+
+?! Traduisez. 1. Nous vous remercions de votre demande. 2. Ce devis est valable trente jours. 3. Le prix comprend la livraison. 4. Nous pourrions baisser le prix si vous commandiez davantage.
+> 1. Thank you for your enquiry.
+> 2. This quote is valid for thirty days.
+> 3. The price includes delivery.
+> 4. We could lower the price if you ordered more.
+
+= Enquiry : demande de renseignements avant un achat.
+= Bulk discount : remise accordée pour une grande quantité.
+= Subject to : sous réserve de.
+= Deposit : acompte, ou dépôt de garantie.
+
+!retenir Enquiry, quote, order, invoice. If you ordered more, we could : je donne si tu donnes. Provided that, subject to, valid until. Excluding VAT : hors TVA. Vérifier le calcul avant d’envoyer.
+
+# Se présenter : CV et lettre de motivation | 6
+
+Camille a envoyé trente lettres identiques. Une seule réponse, d’un cabinet de Leeds : « Dear Camille, we are not Barclays. » Le nom de la banque était resté dans la première ligne. La trente et unième lettre commence par une vraie question.
+
+## Une lettre qui parle d’eux
+
+Une mauvaise lettre dit « moi, moi, moi ». Une bonne lettre dit : « voici ce dont vous avez besoin, et voici pourquoi je peux aider ».
+
+%flux La lettre de motivation : the job > why this company > what I have done > what I can bring > a meeting
+
+| Partie | Exemple en anglais |
+| le poste | I would like to apply for the position of… |
+| la source | …which I saw on your website. |
+| pourquoi eux | Your work with small charities interests me. |
+| la preuve | Last year, I helped a club to… |
+| l’apport | I would bring care and curiosity. |
+| la suite | I would welcome the opportunity to meet you. |
+
+| Anglais | Français |
+| to apply for a position | postuler à un poste |
+| the requirements | les exigences du poste |
+| a background in | une expérience, une formation en |
+| to be in charge of | être chargé de |
+| team player | qui aime travailler en équipe |
+| reliable | fiable |
+| to meet deadlines | respecter les délais |
+| to be fluent in | parler couramment |
+| an internship (US), a placement (UK) | un stage |
+| to be available from | être disponible à partir de |
+
+!attention [Stage, formation, experience] “**A stage**” est une scène de théâtre. Un stage en entreprise : “an **internship**”, “a **work placement**”. « J’ai fait un stage » : “I **did** an internship”. « DCG » : gardez le sigle et expliquez, “the DCG, a French degree in accounting and management”.
+
+? Quelle phrase prouve vraiment une qualité ?
++ I reorganised 2,000 invoices in three weeks, before the deadline.
+~ I am very organised.
+~ My mother says I am organised.
+> Un fait, un chiffre, une date. Le recruteur conclura lui-même.
+
+!anglais [Application for a summer internship] Dear Ms Hale, I would like to apply for the summer internship in your accounts department, which I saw on your website. I am in the final year of the DCG, a French degree in accounting and management. What attracts me to Pemberton Kettles is your free repair service. I would love to understand how a company can afford to be generous, and what this looks like in its accounts. Last summer, I spent eight weeks in a small firm in Lyon, where I prepared VAT returns and found a supplier who had been paid twice. I also keep the books of a rowing club, whose members are stronger than they are organised. I am accurate and patient, and I speak French and Spanish. I am available from 1 June to 31 August. I would welcome the opportunity to talk to you, by video call if necessary. Yours sincerely, Camille Roussel
+
+| Anglais | Français |
+| to attract | attirer |
+| to keep the books | tenir les comptes |
+| a VAT return | une déclaration de TVA |
+| if necessary | si nécessaire |
+| accurate | rigoureux, exact |
+
+? Quel détail montre que la lettre a été écrite pour cette entreprise ?
++ La question sur le service de réparation gratuite
+~ La date de disponibilité
+~ Les langues parlées
+> Impossible d’envoyer cette phrase à une autre usine. C’est le but.
+
+## Le CV en verbes
+
+| Verbe | Exemple en anglais |
+| led | Led a team of four volunteers |
+| reduced | Reduced late payments by 20% |
+| created | Created a budget file for the club |
+| checked | Checked 300 invoices a week |
+
+?! Écrivez votre propre lettre de 135 à 165 mots pour l’annonce suivante : « Junior auditor, Hart & Walsh, Bristol. Curious, organised, good French. Start: September 2027. » Voici un modèle pour comparer.
+> **Modèle.** Dear Ms Walsh,
+> I am writing to apply for the position of junior auditor advertised on your website.
+> I will complete the DCG, a French degree in accounting and management, in June. Audit has attracted me since a teacher asked us to find the missing cow in the accounts of a farm. It took me a week, and I have wanted to do this job ever since.
+> During an eight-week placement in Lyon, I checked supplier accounts and discovered that one of them had been paid twice. This experience taught me to be patient, and to be polite when asking awkward questions. I have also learnt to organise my time, as I work in a bakery every weekend.
+> Your firm has several French clients. As a native speaker, I could talk to them directly and prepare documents in both languages.
+> I will be available from 1 September and would be delighted to meet you. Thank you for considering my application.
+> Yours sincerely,
+> Camille Roussel
+> Ce modèle fait 164 mots.
+
+= Internship : stage, surtout aux États-Unis. Au Royaume-Uni, on dit aussi placement.
+= Requirements : exigences d’un poste ou d’un cahier des charges.
+
+!retenir Parler d’eux avant de parler de soi. To apply for a position. Internship, placement, jamais stage. Prouver par un fait et un chiffre. I would welcome the opportunity to meet you.
+
+# Le rapport court : éclairer une décision | 6
+
+Tobias remet à Winifred un rapport de quarante pages sur les ampoules. Elle le soupèse. « What does it say? » « Change them. » « Then write that », dit-elle. « On one page. And tell me why on the same page. »
+
+## Cinq titres
+
+%flux Un rapport court : purpose > findings > conclusion > recommendations > date and name
+
+| Titre | Contenu |
+| Purpose | la question posée |
+| Findings | les faits, avec des chiffres |
+| Conclusion | ce que les faits montrent |
+| Recommendations | ce qu’il faut faire, numéroté |
+
+Le rapport est **impersonnel** : “It was found that…”, “The survey shows that…”. Les titres aident le lecteur, et ils comptent dans les mots. À l’examen, trois titres suffisent.
+
+| Anglais | Français |
+| the aim of this report is to | ce rapport a pour but de |
+| the findings | les résultats, les constats |
+| to carry out a survey | mener une enquête |
+| the majority of | la majorité de |
+| it appears that | il apparaît que |
+| to outweigh | peser plus que, dépasser |
+| in the light of | à la lumière de |
+| it is recommended that | il est conseillé de |
+| the main drawback | le principal inconvénient |
+
+“The benefits **outweigh** the costs” : les avantages dépassent les coûts. Une phrase taillée pour les conclusions.
+
+? Dans quelle partie met-on “62% of staff would use the bicycle shelter” ?
++ Findings
+~ Purpose
+~ Recommendations
+> C’est un fait issu de l’enquête. La recommandation vient ensuite.
+
+!anglais [Report on factory lighting] Purpose. The aim of this report is to decide whether Pemberton Kettles should replace its 600 light bulbs with LED lamps. Findings. The present bulbs use 96,000 kWh a year, which costs about £21,000. LED lamps would use 60 per cent less electricity and last five times longer. The work would cost £9,000 and could be done over two weekends. In a survey of 90 employees, 71 said that they found the present light tiring. Conclusion. The investment would save about £12,600 a year and would therefore pay for itself in less than nine months. It would also make work more comfortable. Recommendations. 1. Replace all the bulbs in August, when the factory is closed. 2. Send the old ones to a recycling centre. 3. Measure the electricity used in October and publish the result. Tobias Okafor, 5 July 2027
+
+? Vérifiez l’économie annoncée : 60 % de 21 000 livres.
++ £12,600
+~ £8,400
+~ £21,600
+> 21 000 × 0,60 = 12 600. Et 9 000 / 12 600 = 0,71 an, soit environ huit mois et demi.
+
+## Décrire une enquête
+
+| Sur 90 personnes | Exemple en anglais |
+| 71 | nearly four fifths of staff |
+| 45 | half of the employees |
+| 30 | one third, one in three |
+| 9 | only one in ten |
+
+?! Rapport de 135 à 165 mots. Faut-il ouvrir la cantine le soir pour l’équipe de nuit ? Données : 24 personnes de nuit, 19 y mangeraient, coût 380 livres par semaine, repas vendus 5 livres, distributeur actuel souvent en panne. Recommandez un essai.
+> **Modèle.** Opening the canteen at night
+> Purpose
+> The aim of this report is to decide whether the canteen should open for the night shift.
+> Findings
+> At present, the 24 employees who work at night can only use a vending machine, which is often out of order. In a survey, 19 of them said that they would buy a hot meal at £5. If each of them came five times a week, sales would reach £475. Opening from 1 a.m. to 2.30 a.m. would cost about £380 a week, including one cook.
+> Conclusion
+> The project could cover its costs and would show respect for colleagues who are often forgotten. However, the real number of meals may be lower than expected.
+> Recommendations
+> 1. Open the canteen at night for a trial period of three months from 1 September.
+> 2. Count the meals every week and ask for comments.
+> 3. Decide in December, in the light of the results.
+> Louison Perret, 12 July 2027
+> Ce modèle fait 160 mots.
+
+= Findings : résultats, constats d’une étude ou d’un audit.
+= To outweigh : peser plus lourd que, l’emporter sur.
+
+!retenir Purpose, findings, conclusion, recommendations. Des faits d’abord, un avis ensuite. The aim of this report is to. The benefits outweigh the costs. Recommandations numérotées, avec un verbe d’action.
+
+# Annoncer, inviter, féliciter | 6
+
+L’affiche de Dolly pour la fête de l’usine : « PARTY!!! Friday!!! Bring something!!! » Trente personnes apportent des œufs durs. L’année suivante, Louison relit l’affiche. Elle précise le lieu, l’heure et le mot « dessert ».
+
+## Tout ce qu’une annonce doit dire
+
+| Question | Exemple en anglais |
+| What? | The summer party of Pemberton Kettles |
+| Who? | All staff and their families |
+| When? | Friday 9 July, from 5 p.m. |
+| Where? | In the courtyard, or in the canteen if it rains |
+| How? | Please reply by 1 July. |
+
+Les cinq questions du journaliste, “**the five Ws**” : who, what, when, where, why. Vérifiez-les pour chaque annonce, chaque communiqué, chaque invitation.
+
+| Anglais | Français |
+| to invite somebody to | inviter quelqu’un à |
+| you are warmly invited to | vous êtes cordialement invité à |
+| to attend | assister à |
+| to take place, to be held | avoir lieu |
+| RSVP | réponse souhaitée |
+| a guest | un invité |
+| to celebrate an anniversary | fêter un anniversaire (d’événement) |
+| to congratulate somebody on | féliciter quelqu’un de |
+| to retire | prendre sa retraite |
+
+!attention [Birthday, anniversary] “**Birthday**” : l’anniversaire d’une personne. “**Anniversary**” : celui d’un mariage, d’une entreprise, d’une bataille. Pemberton fête un “anniversary”, Winifred un “birthday”.
+
+? “The meeting will be held in room 4.” Que signifie “will be held” ?
++ aura lieu
+~ sera tenue en main
+~ sera annulée
+> “To hold a meeting” : tenir une réunion. “To be held” : avoir lieu.
+
+!anglais [Invitation] Dear Gareth, It is a pleasure to invite you and your wife to a very special tea on Saturday 25 September 2027, at 3 p.m., in the courtyard of the factory. We will be celebrating two events. Pemberton Kettles is one hundred and six years old, which is not a round number, but Winifred says that she has never cared about roundness except in kettles. We will also be saying goodbye to the old workbench of the repair shop, which is retiring after forty-one years of service. There will be music, a short speech (Winifred will bring her bell) and rather a lot of scones. Children are welcome. Please let Dolly know by 15 September how many of you will come, and whether anyone has a food allergy. If it rains, we will move indoors and pretend that this was the plan. We look forward to seeing you. Kind regards, Imogen Hale
+
+? À qui faut-il répondre, et avant quand ?
++ À Dolly, avant le 15 septembre
+~ À Imogen, le 25 septembre
+~ À Barry, avant sa retraite
+> “Please let Dolly know by 15 September.”
+
+## Féliciter, remercier
+
+| Exemple en anglais | Occasion |
+| Congratulations on your promotion! | une promotion |
+| Well done on passing your exam. | une réussite |
+| Thank you for all your hard work. | un effort d’équipe |
+| We are deeply grateful for your help. | un grand service |
+| Please accept our condolences. | un deuil |
+
+“Congratulations” finit toujours par un “s”, et se construit avec “**on**”.
+
+?! Publiez une annonce de 70 à 90 mots sur le réseau professionnel de Pemberton : prix de l’entreprise la plus réparable remporté à Manchester le 2 juillet 2027 ; remerciez l’atelier ; annoncez une journée portes ouvertes le 18 septembre.
+> **Modèle.** We are proud to announce that Pemberton Kettles received the “Most Repairable Product” award in Manchester on 2 July. The prize belongs to the seven people of our workshop, who mended 2,300 kettles last year and refused to give up on a single one. Congratulations to all of them! Would you like to see how they do it? Join us in Saltmere on Saturday 18 September for our open day. Bring your old kettle. We will supply the tea, the tools and the patience.
+> Ce modèle fait 84 mots.
+
+?! Écrivez un court message de 50 à 70 mots pour féliciter Aisha, qui vient d’obtenir son diplôme d’ingénieure en cours du soir.
+> **Modèle.** Dear Aisha,
+> Congratulations on your engineering degree! Four years of evening classes, after a full day in the workshop, is a remarkable achievement. Everyone here is very proud of you.
+> You have also shown our apprentices that it is never too late to learn. Cake will be served in your honour on Friday at 4 p.m.
+> With our warmest wishes,
+> Imogen and the whole team
+> Ce modèle fait 65 mots.
+
+= Five Ws : les cinq questions who, what, when, where, why.
+= RSVP : réponse demandée avant une date.
+= Achievement : réussite, exploit. Achievement ne veut pas dire achèvement.
+
+!retenir What, who, when, where, how. To be held, to take place : avoir lieu. Birthday pour une personne, anniversary pour un événement. Congratulations on, toujours avec un s.
+
+# Les faux amis du comptable | 6
+
+« Our benefits have increased and we have actually realised a good exercise », annonce fièrement un visiteur français. Silence. « He goes to the gym? » murmure Dolly. Voici les mots qui vous trahiront le plus volontiers.
+
+## Au bureau des comptes
+
+| Mot anglais | Il veut dire | Le mot français se dit |
+| benefit | avantage, allocation | profit |
+| exercise | exercice physique ou scolaire | financial year |
+| balance | solde, équilibre | scales (balance) |
+| society | la société en général | company |
+| societies | des associations, des sociétés humaines | companies |
+| charge | frais, faire payer | expense |
+| to realise | se rendre compte | to achieve, to carry out |
+| provision | provision comptable, clause | supplies (provisions) |
+| ancient | antique | old, former |
+| global | mondial | total, overall |
+
+« Une ancienne comptable » : “a **former** accountant”. “An **ancient** accountant” a connu les pharaons.
+
+? « L’exercice 2026 a été bon » se dit…
++ The 2026 financial year was good.
+~ The 2026 exercise was good.
+~ The exercise of 2026 was benefit.
+> “Financial year” (Royaume-Uni), “fiscal year” (États-Unis).
+
+## Dans la vie de l’entreprise
+
+| Mot anglais | Il veut dire | Le mot français se dit |
+| actually | en fait | currently |
+| eventually | finalement | possibly |
+| to assist | aider | to attend |
+| to demand | exiger | to ask for |
+| delay | retard | time limit, deadline |
+| to resume | reprendre | to sum up |
+| to control | maîtriser, commander | to check |
+| sensible | raisonnable | sensitive |
+| important (somme) | qui compte | large, significant |
+| candid | franc | naive |
+| comprehensive | complet | understanding |
+| to propose | proposer (formel), demander en mariage | to suggest, to offer |
+| library | bibliothèque | bookshop |
+| location | lieu | rental |
+| engaged | fiancé, occupé | committed |
+
+« Une perte **importante** » : “a **heavy** loss, a **large** loss”. “An important loss” est une perte qui compte pour vous, comme celle d’un chat.
+
+!attention [To control, to check] « Contrôler les factures » : “to **check** the invoices”. “To **control**” : avoir le pouvoir sur, maîtriser. Un auditeur “checks”. Un dictateur “controls”. Sauf dans “internal control”, l’expression consacrée du contrôle interne.
+
+!anglais [Eleven false friends walk into a bar] Dear Priya, I assisted to the meeting yesterday. The director resumed the situation and demanded us to control the charges. Actually, our society realises an important benefit, but he is very sensible to delays. Eventually, we could propose a location in Leeds. Best regards, Louison.
+
+Lue par une Britannique, cette lettre dit à peu près ceci : « J’ai aidé la réunion. Le directeur a repris la situation après une pause et a exigé que nous maîtrisions les frais. En fait, l’humanité se rend compte d’un avantage qui compte… » On s’arrête là, par charité.
+
+?! Réécrivez la lettre ci-dessus dans un anglais correct.
+> Dear Priya, I attended the meeting yesterday. The director summed up the situation and asked us to check the expenses. At present, our company is making a large profit, but he is very sensitive to delays. We could possibly suggest a rental in Leeds. Best regards, Louison.
+> **À noter.** “Delay” était juste s’il s’agissait de retards. Pour des délais à respecter, on écrirait “deadlines”.
+
+## Les demi-amis américains
+
+| Mot | Royaume-Uni | États-Unis |
+| to table a proposal | la mettre à l’ordre du jour | la reporter |
+| a billion | un milliard | un milliard |
+| the first floor | le premier étage | le rez-de-chaussée |
+| pants | un slip | un pantalon |
+
+“To **table**” : en 1942, dit-on, des officiers britanniques et américains se sont longtemps disputés avant de comprendre qu’ils voulaient la même chose. Les mots coûtent parfois une matinée de guerre.
+
+?! Traduisez sans tomber dans le piège. 1. Nous contrôlons actuellement les comptes de l’exercice 2026. 2. Une ancienne salariée assistera à la réunion. 3. La société a réalisé un bénéfice important. 4. Il est sensible au bruit.
+> 1. We are currently checking the accounts for the 2026 financial year.
+> 2. A former employee will attend the meeting.
+> 3. The company made a large profit.
+> 4. He is sensitive to noise.
+
+?! Trouvez le bon sens. 1. “We eventually found the mistake.” 2. “This guide is comprehensive.” 3. “The line is engaged.” 4. “She resumed work on Monday.”
+> 1. Nous avons fini par trouver l’erreur.
+> 2. Ce guide est complet.
+> 3. La ligne est occupée.
+> 4. Elle a repris le travail lundi.
+
+= Financial year : exercice comptable, au Royaume-Uni.
+= Former : ancien, qui n’exerce plus.
+
+!retenir Profit, company, financial year, expense, to check, to attend. Actually : en fait. Eventually : finalement. Former : ancien. Sensible : raisonnable. A heavy loss : une perte importante. Relisez toujours en cherchant ces mots.
+
+# Deux pays séparés par la même langue | 6
+
+Hank arrive à Saltmere. On lui indique l’ascenseur : “the lift”. On lui propose des “chips” avec son poisson, et ce sont des frites. On lui dit que son pantalon est très élégant, et il s’effondre : “Nice pants”, avait-il dit le premier. Dolly en pleure encore de rire.
+
+## L’orthographe
+
+| Règle | Royaume-Uni | États-Unis |
+| -our, -or | colour, labour | color, labor |
+| -re, -er | centre, metre | center, meter |
+| -ise, -ize | organise | organize |
+| -ogue, -og | catalogue | catalog |
+| ll, l | travelled | traveled |
+| -ce, -se | defence, licence | defense, license |
+| -mme, -m | programme | program |
+| divers | cheque, tyre, grey | check, tire, gray |
+
+!attention [Une seule rive à la fois] À l’examen, les deux orthographes sont acceptées. Mais **choisissez** et tenez bon. “The colour of the new center” trahit un nageur au milieu de l’Atlantique.
+
+## Le vocabulaire
+
+| Royaume-Uni | États-Unis | Français |
+| lift | elevator | ascenseur |
+| flat | apartment | appartement |
+| ground floor | first floor | rez-de-chaussée |
+| holiday | vacation | vacances |
+| shop | store | magasin |
+| queue | line | file d’attente |
+| lorry | truck | camion |
+| petrol | gas | essence |
+| rubbish | garbage, trash | ordures |
+| autumn | fall | automne |
+| post, postcode | mail, zip code | courrier, code postal |
+| mobile phone | cell phone | portable |
+| current account | checking account | compte courant |
+| VAT | sales tax (autre système) | TVA |
+
+La “**sales tax**” américaine n’est pas une TVA. Elle se paie une seule fois, à la caisse, et change selon l’État et la ville. Le prix affiché ne la comprend pas. Voilà pourquoi un article à 10 dollars en coûte 10,73.
+
+? Un Américain vous donne rendez-vous au “first floor”. Où allez-vous ?
++ Au rez-de-chaussée
+~ Au premier étage
+~ Au sous-sol
+> Aux États-Unis, on compte à partir du sol : “first floor”. Au Royaume-Uni, “ground floor”.
+
+## La grammaire, un peu
+
+| Royaume-Uni | États-Unis |
+| Have you got a pen? | Do you have a pen? |
+| I have just eaten. | I just ate. |
+| at the weekend | on the weekend |
+| The team are happy. | The team is happy. |
+| Monday to Friday | Monday through Friday |
+
+!anglais [Hank writes home] Dear family, England is great. My apartment is a flat, although it has stairs. I live on the first floor, which is the second. This morning I ordered chips and received fries; when I asked for chips, they brought me crisps, which are chips. People stand in line for everything, but they call it a queue and spell it with four letters too many. They say sorry when I step on their feet. Yesterday a gentleman told me that my presentation was “quite good”. I was so happy that I bought everybody lunch. Dolly has since explained that “quite” goes up in America and down in Britain, like an elevator, or indeed a lift. I have never felt so foreign in my own language. I have also never laughed so much at work. Please send peanut butter. Love, Hank
+
+| Anglais | Français |
+| crisps (UK), chips (US) | des chips |
+| chips (UK), fries (US) | des frites |
+| to step on | marcher sur |
+| indeed | en effet |
+| foreign | étranger |
+
+? “Quite good” dit par un Américain veut plutôt dire…
++ très bien
+~ assez moyen
+~ mauvais
+> Aux États-Unis, “quite” renforce. Au Royaume-Uni, il tempère souvent.
+
+?! Passez du britannique à l’américain. 1. The lift in our Paris centre is broken. 2. We have organised a holiday programme for autumn. 3. The lorry needs petrol. 4. I live in a flat on the ground floor.
+> 1. The elevator in our Paris center is broken.
+> 2. We have organized a vacation program for the fall.
+> 3. The truck needs gas.
+> 4. I live in an apartment on the first floor.
+
+?! Une cliente de l’Ohio reçoit ce message : « Please pop your cheque in the post, or do a transfer from your current account. Our holidays start on 05/07. » Réécrivez-le pour elle, avec une date sans piège : le 5 juillet.
+> Please mail us your check, or make a transfer from your checking account. Our vacation starts on July 5.
+> **Le piège.** “05/07” se lit le 7 mai aux États-Unis.
+
+= Sales tax : taxe américaine payée une seule fois, à la caisse.
+= Current account : compte courant au Royaume-Uni. Checking account aux États-Unis.
+= Ground floor : rez-de-chaussée britannique. Les Américains disent first floor.
+
+!retenir Colour ou color, mais pas les deux dans la même copie. Lift, elevator ; flat, apartment ; queue, line. Sales tax n’est pas la TVA. Écrivez le mois en lettres. Quite monte en Amérique et descend en Angleterre.
+
+# La boîte à phrases | 6
+
+Au-dessus de son bureau, Louison a punaisé quarante phrases. « Isn’t that cheating? » demande le stagiaire. « It is a toolbox », répond Barry. « Nobody makes a new hammer every morning. »
+
+Choisissez deux phrases par tableau. Apprenez-les. Elles vous serviront à chaque épreuve et dans toute votre carrière.
+
+## Ouvrir et fermer
+
+| Exemple en anglais | Français |
+| I am writing to let you know that… | je vous écris pour vous informer que |
+| Thank you for getting in touch. | merci de nous avoir contactés |
+| Further to our telephone conversation, | suite à notre conversation |
+| Please find attached… | vous trouverez ci-joint |
+| Should you need any further details, | s’il vous faut d’autres détails |
+| I look forward to hearing from you. | dans l’attente de votre réponse |
+
+## Expliquer et prouver
+
+| Exemple en anglais | Français |
+| This is mainly due to… | cela tient surtout à |
+| As the figures show, … | comme le montrent les chiffres |
+| In other words, … | autrement dit |
+| This means that… | cela signifie que |
+| As far as the price is concerned, … | en ce qui concerne le prix |
+
+? Quelle phrase convient pour introduire un détail sur le prix ?
++ As far as the price is concerned, …
+~ As long as the price…
+~ So far, the price…
+> “As far as X is concerned” : en ce qui concerne X. “As long as” : tant que. “So far” : jusqu’ici.
+
+## Proposer et décider
+
+| Exemple en anglais | Français |
+| I would suggest that we… | je propose que nous… |
+| We could either… or… | nous pourrions soit… soit… |
+| It would be wise to… | il serait sage de |
+| On balance, I recommend… | tout bien pesé, je recommande |
+| We have decided to… | nous avons décidé de |
+| Please make sure that… | veuillez vous assurer que |
+
+## Nuancer dans un commentaire
+
+| Exemple en anglais | Français |
+| To some extent, this is true. | dans une certaine mesure |
+| It would be naive to think that… | il serait naïf de croire que |
+| The situation is more complex. | la situation est plus complexe |
+| This raises the question of… | cela pose la question de |
+| It remains to be seen whether… | reste à savoir si |
+| All things considered, … | tout bien considéré |
+
+!attention [Les phrases pour dormir] Fuyez “Since the dawn of time”, “In our modern society”, “There are pros and cons”. Le correcteur les lit deux cents fois par an. Une phrase simple et précise vaut mieux qu’un grand rideau.
+
+!anglais [Borrowed sentences] A young writer once complained that everything had already been said. His grandmother, who was a cook, laughed at him. “Everything has already been cooked too,” she said, “and people are still hungry.” Useful phrases work like flour and eggs. Nobody admires them for themselves, and nobody bakes without them. “To some extent”, “on the other hand” and “this is mainly due to” belong to all of us. What belongs to you is the filling: the example you chose, the figure you remembered, the doubt you dared to express. Learners are sometimes afraid of using ready-made sentences because they want to be original. They are looking for originality in the wrong place. Learn your phrases by heart, so that your mind is free on the day of the exam. It will need all its strength for the filling.
+
+| Anglais | Français |
+| flour | la farine |
+| the filling | la garniture |
+| ready-made | tout fait |
+| to dare to | oser |
+| by heart | par cœur |
+
+? Que faut-il apprendre par cœur, et que faut-il inventer ?
++ Les phrases-outils par cœur, les idées et exemples soi-même
+~ Tout par cœur
+~ Rien par cœur
+> “What belongs to you is the filling.”
+
+?! Complétez avec une phrase de la boîte. 1. ___, the delay is our supplier’s fault, but we should have called you. 2. ___ customers will accept a higher price. 3. ___ the rise in energy costs. 4. ___, I recommend the first offer.
+> 1. To some extent, the delay is our supplier’s fault, but we should have called you.
+> 2. It remains to be seen whether customers will accept a higher price.
+> 3. This is mainly due to the rise in energy costs.
+> 4. On balance, I recommend the first offer, ou All things considered.
+
+?! Écrivez un paragraphe de 60 à 80 mots sur les courses en ligne avec trois expressions de ce chapitre.
+> **Modèle.** Online grocery shopping saves time, especially for parents and older people. To some extent, it also reduces waste, because we buy fewer things on impulse. However, it would be naive to think that it has no drawbacks. Drivers are often badly paid, and a tired customer never sees another human face. On balance, I use it when I am ill or in a hurry, and I go to the market when I want to remember what a tomato smells like.
+> Ce modèle fait 80 mots.
+
+= To some extent : dans une certaine mesure.
+= On balance : tout bien pesé.
+
+!retenir Deux phrases par tableau, sues par cœur. As far as X is concerned, on balance, to some extent, it remains to be seen whether. Pas de Since the dawn of time. Les outils sont à tous, la garniture est à vous.
+
+# Trois documents contre la montre | 6
+
+Imogen pose un minuteur en forme de bouilloire. « Forty minutes per document. When it whistles, you put down your pen. » Louison demande ce qui se passe en cas de retard. « Nothing. But Overdraft will look at you. »
+
+Voici trois sujets complets, comme à l’examen. Écrivez **avant** de lire le modèle. Puis corrigez-vous avec la grille.
+
+| Critère | Points |
+| Tous les éléments de la consigne sont traités | 1,5 |
+| La forme et le ton conviennent | 1 |
+| La langue est correcte et variée | 2 |
+| La longueur est respectée et indiquée | 0,5 |
+
+Ce barème est le nôtre. L’examen peut répartir les points autrement.
+
+## Sujet A. Le courriel de crise
+
+?! You are Imogen Hale, head of Human Resources at Pemberton Kettles. The company will test a new badge system from 6 September 2027. Several employees fear that they will be watched all day. Write an e-mail to all staff (150 words ± 10%). Explain what the badges record, what they do not record, how long the data will be kept, and invite staff to a question session.
+> **Modèle.** Subject: New badges from 6 September: what they do and what they do not do
+> Dear colleagues,
+> Some of you have told me that you are worried about the new badges. I would like to give you a clear answer.
+> The badges will open the main doors and record the time when you arrive and leave. This will make our pay slips more accurate, especially for overtime. They will not record your breaks, your movements inside the building or the time that you spend near the kettle.
+> The information will be kept for three months and then deleted. Only two people will have access to it, Priya Nair and myself. A union representative will check the system twice a year.
+> A question session will be held in the canteen on Thursday 26 August at 4 p.m. If you cannot attend, please send me your questions beforehand. No question is too small.
+> Thank you for your trust.
+> Kind regards,
+> Imogen Hale
+> Head of Human Resources
+> Ce modèle fait 164 mots.
+
+## Sujet B. La lettre qui convainc
+
+?! You are Tobias Okafor. A primary school in Saltmere would like its pupils to visit the factory, but the insurance company thinks it is too dangerous. Write a letter to Edwin Hart, of Hart Insurance (150 words ± 10%). Explain why the visit matters, describe three safety measures, and ask him to change his mind before 1 October 2027.
+> **Modèle.** Pemberton Kettles Ltd, Saltmere
+> 13 September 2027
+> Dear Mr Hart,
+> Visit of Saltmere Primary School
+> Thank you for your letter of 8 September. I understand your concern: a factory is not a playground.
+> However, this visit matters to us. Most children in Saltmere have never seen how an object is made, although many of their grandparents worked here. We also need to find our future welders somewhere.
+> We are ready to take three measures. First, the ovens and the heavy machines will be switched off during the visit. Second, the pupils will come in groups of eight, each with a teacher and one of our employees. Third, everyone will wear a helmet, glasses and a yellow jacket, which the children will be allowed to keep.
+> Would you be willing to reconsider your decision before 1 October? You would be most welcome to walk through the workshop with me beforehand. We have a helmet in your size.
+> Yours sincerely,
+> Tobias Okafor
+> Sustainability Manager
+> Ce modèle fait 162 mots.
+
+## Sujet C. Le mémo qui tranche
+
+?! You are Priya Nair. Some employees order personal items with the company card and pay the money back later. Write a memo to the sales team (150 words ± 10%). Remind them of the rule, explain two risks, announce a new procedure, and keep a friendly tone.
+> **Modèle.** To: Sales team
+> From: Priya Nair, Finance Director
+> Date: 20 September 2027
+> Subject: Company cards are for company expenses only
+> Over the past few months, we have found several personal purchases on the company cards, including a birthday cake and a tent. Everyone paid the money back, and nobody is suspected of anything. However, this practice must stop.
+> It creates two risks. First, personal expenses may appear in our accounts, which could cause problems with the auditors and the tax authorities. Second, honest people may be accused if a payment is forgotten.
+> From 1 October, each payment will have to be explained in the expenses app within five days, with a photograph of the receipt. If you use the wrong card by mistake, simply tell Louison on the same day. It happens to all of us.
+> A ten-minute demonstration will be given on Monday 27 September at 9 a.m., in the sales office. The birthday cake, incidentally, was excellent.
+> Thank you for your cooperation.
+> Ce modèle fait 164 mots.
+
+? Quel point commun relie les trois modèles ?
++ Chaque élément de la consigne reçoit au moins une phrase
+~ Ils commencent tous par “Dear”
+~ Ils contiennent un chat
+> Le mémo n’a pas de “Dear”. Mais tous répondent, point par point, à ce qui est demandé.
+
+!scene [Le sifflet] La bouilloire siffle. Louison pose son stylo. Il lui restait une phrase, elle ne l’écrira pas. Elle compte ses mots : 158. Overdraft bâille, ce qui, chez lui, vaut une mention.
+
+!retenir Écrire avant de lire le modèle. Cocher chaque élément de la consigne. 40 minutes par document pour commencer, 30 à la fin de l’année. Compter les mots, écrire le nombre. Le ton décide de la note autant que la grammaire.
+
+# Trois heures, une théière et un stylo | 7
+
+Veille d’examen blanc à Saltmere. Louison a prévu trois heures d’écriture. Dolly a prévu trois heures de thé. À la fin, l’une a rendu une copie sans conclusion, l’autre une théière sans thé. « You see », dit Dolly, « I planned mine. »
+
+Beaucoup de candidats connaissent assez d’anglais pour réussir. Ce qui leur manque, c’est du temps au bon endroit. Ce chapitre vous donne un **plan de vol**. Vous le suivrez d’abord avec raideur, puis avec souplesse.
+
+## Le plan de vol
+
+%flux Les trois heures : lire > synthèse > commentaire > document > relire
+
+| Étape | Durée | Fin à |
+| Lire les consignes et les documents | 25 min | 0 h 25 |
+| Plan et brouillon de la synthèse | 25 min | 0 h 50 |
+| Rédaction de la synthèse | 30 min | 1 h 20 |
+| Commentaire du dessin | 35 min | 1 h 55 |
+| Document professionnel | 40 min | 2 h 35 |
+| Relecture et comptage | 20 min | 2 h 55 |
+| Réserve | 5 min | 3 h 00 |
+
+La synthèse vaut dix points, soit la moitié de la note. Elle reçoit quatre-vingts minutes avec la lecture. Les deux textes anglais valent cinq points chacun : ils méritent un temps presque égal.
+
+%barres Où vont les 180 minutes : Lecture 25 min > Synthèse 55 min > Commentaire 35 min > Document 40 min > Relecture 20 min > Réserve 5 min
+
+? Il est 1 h 40. Votre synthèse n’est pas finie. Que faites-vous ?
++ J’écris une conclusion d’une phrase et je passe au commentaire
+~ Je la recommence, car elle vaut dix points
+~ Je supprime le commentaire
+> Une synthèse perfectible et deux textes anglais complets valent mieux qu’une synthèse parfaite et une page blanche.
+
+## Dans quel ordre écrire ?
+
+Certains préfèrent commencer par l’anglais, quand la tête est fraîche. C’est possible, à une condition : avoir **lu tous les documents d’abord**. Les articles vous donnent des mots et des idées pour le commentaire.
+
+| Si vous êtes… | Commencez par |
+| lent pour résumer | la synthèse |
+| inquiet en anglais | la synthèse, pour vous rassurer |
+| très à l’aise en anglais | le document professionnel |
+| du genre à trop écrire | la synthèse, montre sur la table |
+
+Choisissez votre ordre **avant** le mois de mai, pas le jour de l’épreuve.
+
+## Lire la consigne comme un contrat
+
+!anglais [A typical task] You work for Pemberton Kettles as an assistant in the Human Resources department. The company is going to open a room where employees can rest after lunch. Write a memo to all staff (150 words ± 10%). Present the project, give two reasons for it, explain how to book the room and mention one rule.
+
+Soulignez cinq choses.
+
+| À repérer | Dans cet exemple |
+| Qui écrit ? | un assistant des RH |
+| À qui ? | tout le personnel |
+| Quelle forme ? | un mémo |
+| Quels éléments ? | projet, 2 raisons, réservation, 1 règle |
+| Quelle longueur ? | 135 à 165 mots |
+
+Cochez les éléments à mesure que vous les traitez. Dans la correction, chacun d’eux rapporte des points. Aucun n’est décoratif.
+
+!attention [Votre nom reste dehors] La copie est anonyme. Ne signez jamais de votre vrai nom, et ne citez ni votre ville, ni votre lycée. Utilisez le nom donné par le sujet, ou une fonction : “The HR Assistant”.
+
+? La consigne demande “two reasons”. Vous en avez quatre excellentes. Que faites-vous ?
++ J’en choisis deux et je les développe
+~ Je donne les quatre
+~ J’en donne une, très longue
+> “Two” veut dire deux. Le respect de la consigne se note.
+
+?! Rédigez le mémo demandé ci-dessus (150 mots ± 10 %).
+> **Modèle.** To: All staff
+> From: HR Assistant
+> Date: 4 May 2027
+> Subject: A quiet room, from 17 May
+> From Monday 17 May, a quiet room will be available on the first floor, next to the library. It has five comfortable chairs, soft light and no telephone.
+> We have two reasons for opening it. First, in our last survey, more than half of you said that you felt tired in the early afternoon. A short rest improves concentration and reduces mistakes. Second, some of you have no peaceful place to go to, especially in the workshop.
+> To book a chair, please use the calendar on the staff website. Each person may reserve twenty minutes a day between noon and 3 p.m.
+> There is only one rule: silence. Phones must be switched off, and conversations should continue in the canteen.
+> If you have any questions or suggestions, please contact the Human Resources department.
+> Sleep well, but not too long.
+> Ce modèle fait 156 mots.
+
+## La feuille d’entraînement
+
+Notez vos temps à chaque sujet blanc. En trois essais, vous verrez où fuient vos minutes.
+
+| Étape | Essai 1 | Essai 2 | Essai 3 |
+| Lecture | … min | … min | … min |
+| Synthèse | … min | … min | … min |
+| Commentaire | … min | … min | … min |
+| Document | … min | … min | … min |
+
+= Source text : texte de départ, sur lequel on travaille.
+= Time slot : créneau, plage horaire.
+
+!retenir 25 minutes pour lire, 55 pour la synthèse, 35 pour le commentaire, 40 pour le document, 20 pour relire. La consigne est un contrat : qui, à qui, quelle forme, quels éléments, combien de mots. Une copie anonyme, un ordre choisi d’avance.
+
+# Lire quatre documents sans se noyer | 7
+
+Overdraft a mangé la moitié du dossier de presse. Louison doit deviner la fin des articles. Surprise : avec le titre, la première phrase et la dernière, elle y arrive. « The cat has invented fast reading », conclut Barry.
+
+## Trois lectures valent mieux qu’une
+
+| Lecture | Ce que l’on cherche | Temps |
+| 1. Survol | le sujet, le ton, la date | 5 min |
+| 2. Fouille | idées, chiffres, exemples | 15 min |
+| 3. Liens | accords et désaccords | 5 min |
+
+En anglais, survoler se dit “to **skim**”, et chercher un détail, “to **scan**”. Les deux gestes sont différents. Le premier regarde la forêt. Le second cherche un écureuil.
+
+? Vous cherchez une date dans un article d’une page. Vous êtes en train de…
++ scan the text
+~ skim the text
+~ slim the text
+> “To scan” : chercher un renseignement précis. “To skim” : parcourir pour l’idée générale.
+
+## Ce que cache un titre
+
+Les titres anglais, “**headlines**”, suivent une grammaire à part. Ils mangent les articles et l’auxiliaire “be”.
+
+| Titre | Phrase complète |
+| Factory to close | The factory is going to close. |
+| Workers hit by price rise | Workers have been hit by a price rise. |
+| Boss quits | The boss has quit. |
+| Union, bank in talks | The union and the bank are in talks. |
+
+| Mot de titre | Français |
+| to axe | supprimer |
+| to boost | stimuler |
+| to slam | critiquer vivement |
+| to back | soutenir |
+| a row | une dispute |
+| a bid | une tentative, une offre |
+| to soar | monter en flèche |
+| to plunge | chuter |
+
+? “Council to axe 40 jobs.” Que va-t-il se passer ?
++ Le conseil municipal va supprimer quarante postes
+~ Le conseil a créé quarante postes
+~ Le conseil cherche quarante bûcherons
+> “To + verbe” dans un titre annonce l’avenir. “To axe” : supprimer.
+
+## Deviner un mot inconnu
+
+Vous ne connaîtrez pas tous les mots. Personne ne les connaît tous. Voici quatre clés.
+
+| Clé | Exemple |
+| le contexte | “It was **scorching**; people fainted in the heat.” Donc : brûlant. |
+| la famille | “strong, **strengthen**” : rendre fort |
+| le préfixe | “**mis**understand” : mal comprendre |
+| le ton | bonne ou mauvaise nouvelle ? |
+
+| Préfixe | Sens | Exemple |
+| over- | trop | overpaid |
+| under- | pas assez | understaffed |
+| mis- | mal | miscount |
+| out- | dépasser | outnumber |
+| re- | de nouveau | rethink |
+| un-, in-, dis- | contraire | unfair |
+
+!attention [Un mot inconnu n’est pas un mur] Si le mot n’est pas répété, sautez-le. S’il revient trois fois, il est important, et les autres phrases l’expliquent presque toujours.
+
+?! Devinez le sens des mots en gras. 1. “The shop was **understaffed**: one cashier for two hundred customers.” 2. “Prices **soared** from £2 to £9 in a month.” 3. “She **outlived** three husbands and a parrot.” 4. “The figures were **misleading**: they left out the losses.”
+> 1. En sous-effectif : trop peu de personnel.
+> 2. Ont bondi.
+> 3. A vécu plus longtemps que.
+> 4. Trompeurs. Le verbe “leave out” (omettre) aidait.
+
+## Les trois couleurs et le tableau
+
+Une couleur pour les **causes**, une pour les **effets**, une pour les **solutions**. Puis un petit tableau, dès la deuxième lecture.
+
+| | Doc 1 | Doc 2 | Doc 3 | Doc 4 |
+| Sujet | | | | |
+| Causes | | | | |
+| Effets | | | | |
+| Solutions | | | | |
+| Ton | | | | |
+
+Une ligne remplie dans trois colonnes devient une **partie** de votre synthèse. Une case remplie toute seule est peut-être un détail.
+
+!anglais [An article to practise on] Village shop, three owners, one bell. When the last shop in Lower Marsham closed, its two hundred and forty residents had to drive nine miles for a pint of milk. For the older ones, it meant asking a neighbour, or doing without. So the village bought the shop. A hundred and sixty people put in at least ten pounds each and became its owners. Volunteers serve in the morning, a paid manager runs the rest. “We are not trying to beat the supermarket,” says Edith Crane, 74, who weighs the cheese. “The supermarket sells food. We sell news as well.” After four years, the shop makes a small profit, which pays for a minibus. Not everything is easy. Volunteers grow older, and young families still order online. But last winter, when snow cut the road for three days, nobody in Lower Marsham went without bread.
+
+| Anglais | Français |
+| a pint | environ un demi-litre |
+| to do without | se passer de |
+| to put in | investir, mettre |
+| to run | gérer |
+| to grow older | vieillir |
+
+?! Remplissez la colonne de cet article : sujet, cause, effet, solution, limite, ton. Une demi-ligne par case.
+> **Sujet.** Des habitants rachètent leur épicerie.
+> **Cause.** Le dernier magasin avait fermé, à neuf miles du suivant.
+> **Effet.** Les plus âgés dépendaient des autres.
+> **Solution.** 160 petits propriétaires, des bénévoles, un gérant payé.
+> **Limite.** Des bénévoles vieillissants, des jeunes qui achètent en ligne.
+> **Ton.** Chaleureux, un peu admiratif, mais lucide.
+
+= To skim : parcourir un texte pour en saisir l’idée générale.
+= To scan : balayer un texte pour y trouver un détail.
+= Headline : gros titre d’un article.
+
+!retenir Survoler, fouiller, relier. Titre au “to + verbe” : l’avenir. Over, under, mis, out : des préfixes qui parlent. Trois couleurs, un tableau. Une ligne pleine devient une partie.
+
+# La synthèse : faire dialoguer les documents | 7
+
+Quatre invités à table : un ministre, une ouvrière, un professeur et un dessinateur. Dolly prend des notes. Chez elle, on ne lit pas : « Le ministre a parlé, puis l’ouvrière a parlé. » On lit : « Tous veulent des trains. Personne ne veut les payer. » Dolly vient d’inventer la synthèse.
+
+## Ce qu’elle est, ce qu’elle n’est pas
+
+| Une synthèse… | …n’est pas |
+| en français | une traduction |
+| organisée par idées | quatre petits résumés |
+| neutre | un avis personnel |
+| avec vos mots | un collage de citations |
+| fidèle | un exposé avec vos connaissances |
+
+Le jury le répète chaque année : l’erreur la plus fréquente consiste à résumer les documents **l’un après l’autre**. Un plan par idées règle ce problème en une fois.
+
+%flux Du dossier à la synthèse : tableau > idées communes > plan > phrases > comptage
+
+## Trois plans qui marchent
+
+| Plan | Quand ? | Parties |
+| Causes, effets, solutions | un problème | 3 |
+| Avantages, limites, conditions | une nouveauté | 3 |
+| Constat, débat | une controverse | 2 |
+
+Un plan en deux ou trois parties suffit. Avec 250 mots, une partie fait environ 70 à 90 mots.
+
+%barres Le budget des 250 mots : Introduction 45 mots > Partie 1 85 mots > Partie 2 85 mots > Conclusion 35 mots
+
+## L’introduction en trois phrases
+
+Une accroche courte, la **présentation du dossier**, la question.
+
+| Phrase | Exemple |
+| Accroche | Les petits commerces de village ferment un à un. |
+| Dossier | Trois articles et un dessin, publiés en 2027, abordent ce sujet. |
+| Question | Comment garder un service là où le marché s’en va ? |
+
+L’annonce du plan peut tenir dans la question elle-même. À l’examen, donnez les sources avec précision, surtout les dates et les noms de journaux. Ils comptent dans les mots. Restez bref.
+
+## Citer sans alourdir
+
+« (doc. 2) » à la fin de l’idée suffit. Deux documents d’accord ? « (doc. 1 et 3) ». C’est d’ailleurs la meilleure preuve que vous faites dialoguer les textes.
+
+| Pour… | Écrivez |
+| un accord | De même, comme le confirme le doc. 3 |
+| un désaccord | À l’inverse, le doc. 2 soutient que |
+| une nuance | Le doc. 4 tempère cet optimisme |
+| un exemple | Ainsi, dans l’Ohio (doc. 2) |
+| le dessin | Le dessinateur illustre ce paradoxe |
+
+!attention [Pas de je] Ni « je pense », ni « il est scandaleux que ». Attribuez les opinions à leurs auteurs : « le journaliste déplore », « l’entreprise affirme ». Votre avis aura sa place dans le commentaire en anglais.
+
+? Quelle phrase appartient à une vraie synthèse ?
++ Si les habitants saluent le service rendu (doc. 1 et 2), son financement reste fragile (doc. 3).
+~ Le document 1 parle d’un magasin. Le document 2 parle aussi d’un magasin.
+~ Je trouve que les villages ont raison.
+> La première relie trois documents en une idée. C’est exactement ce qui est noté.
+
+## Du tableau au paragraphe
+
+Voici trois notes prises dans un dossier sur les magasins de village.
+
+| Doc | Note |
+| 1 | 160 habitants copropriétaires ; petit bénéfice |
+| 2 | sur dix magasins repris, deux ont fermé, faute de bénévoles |
+| 3 | dessin : une dame de 90 ans à la caisse, “Trainee” sur son badge |
+
+?! Écrivez un paragraphe de synthèse de 60 à 80 mots à partir de ces notes.
+> **Modèle.** Ces commerces reposent toutefois sur des forces fragiles. Certes, 160 habitants ont su racheter leur épicerie et dégager un petit bénéfice (doc. 1). Mais l’engagement s’use avec l’âge : sur dix magasins repris, deux ont fermé, faute de volontaires (doc. 2). Le dessinateur s’en amuse, en plaçant à la caisse une nonagénaire présentée comme stagiaire (doc. 3). La relève devient donc la vraie question.
+> Ce modèle fait 67 mots.
+
+Relisez la première phrase : elle annonce l’idée. La dernière mène à la partie suivante. Entre les deux, trois documents, une seule histoire.
+
+?! Transformez ces deux résumés en une phrase de synthèse. « Le doc. 1 dit que le télétravail fait gagner du temps. Le doc. 2 dit que le télétravail isole les jeunes salariés. »
+> Si le télétravail fait gagner du temps (doc. 1), il isole les salariés les plus jeunes (doc. 2).
+
+= Bullet point : tiret d’une liste, idée courte présentée en ligne.
+= Summary : résumé. Une synthèse de documents se dit plutôt synthesis.
+
+!retenir Une synthèse range par idées, jamais par documents. Introduction, deux ou trois parties, conclusion. Les numéros entre parenthèses. Pas de je, pas de connaissances ajoutées. Deux documents dans la même phrase : c’est le signe que cela marche.
+
+# Raccourcir sans blesser | 7
+
+La synthèse de Louison fait 341 mots. Elle supprime la conclusion. Priya la remet en place et retire dix adjectifs, trois exemples et un « il est à noter que ». 262. « You don’t cut the legs », explique Priya. « You cut the hair. »
+
+## Compter comme le jury
+
+La fourchette va de 225 à 275 mots pour 250, et de 135 à 165 pour 150. En français, on compte ainsi.
+
+| Expression | Mots |
+| l’entreprise | 2 |
+| aujourd’hui | 1 |
+| 2 000 000 | 1 |
+| 45 % | 1 |
+| Royaume-Uni | 1, parfois 2 |
+| c’est-à-dire | 2, parfois 4 |
+
+Le trait d’union divise les correcteurs. Visez donc le **milieu** de la fourchette, entre 240 et 260. Personne ne vous cherchera des poux pour un mot composé.
+
+!attention [Sur Workplace] Quand vous rédigez un exercice sur le site, un compteur affiche le nombre de mots et la fourchette. Le jour de l’examen, comptez par lignes : dix lignes pleines, une moyenne par ligne, une multiplication.
+
+? Votre écriture tient environ onze mots par ligne. Combien de lignes pour 250 mots ?
++ Environ 23
+~ Environ 11
+~ Environ 40
+> 250 divisé par 11 donne 22,7. Préparez votre repère avant l’examen.
+
+## Sept ciseaux
+
+| Long | Court | Mots gagnés |
+| Il est à noter que les prix montent | Les prix montent | 5 |
+| dans le but de réduire | pour réduire | 3 |
+| un grand nombre de salariés | beaucoup de salariés | 2 |
+| les personnes qui sont au chômage | les chômeurs | 4 |
+| en raison du fait que | parce que | 3 |
+| de manière progressive | peu à peu | 0 |
+| à l’heure actuelle | aujourd’hui | 3 |
+
+L’avant-dernière ligne est un piège : « peu à peu » n’est pas plus court. Il est simplement plus joli.
+
+## Fusionner
+
+Deux phrases avec le même sujet n’en font qu’une.
+
+| Avant | Après |
+| Les loyers augmentent. Cette hausse touche surtout les jeunes. | La hausse des loyers touche surtout les jeunes. |
+| L’usine a fermé. Elle employait 200 personnes. | L’usine fermée employait 200 personnes. |
+
+La **nominalisation**, qui change un verbe en nom, est l’arme française par excellence : « les prix ont baissé » devient « la baisse des prix ». L’anglais aime moins cela. Gardez l’arme pour la synthèse.
+
+?! Réduisez ce paragraphe d’au moins la moitié, sans perdre une idée. « Il convient de remarquer que, depuis un certain nombre d’années, les entreprises britanniques rencontrent des difficultés de plus en plus importantes pour recruter des personnes qui possèdent des compétences techniques. Cette situation s’explique par le fait que les jeunes gens choisissent de moins en moins souvent de suivre un apprentissage. Il en résulte que certaines usines se voient dans l’obligation de refuser des commandes. »
+> **Modèle.** Depuis plusieurs années, les entreprises britanniques peinent à recruter des techniciens, car les jeunes boudent l’apprentissage. Certaines usines doivent donc refuser des commandes.
+> **Le compte.** De 67 à 24 mots, avec toutes les idées : durée, difficulté, cause, conséquence.
+
+## Allonger, quand il manque des mots
+
+Moins fréquent, mais plus inquiétant : 190 mots. Il ne faut pas gonfler, il faut **nourrir**.
+
+| Il manque… | Ajoutez |
+| un document | une idée du document oublié |
+| un exemple | un chiffre du dossier |
+| un lien | « à l’inverse », « ainsi » |
+| le dessin | une phrase sur sa cible |
+
+## Et en anglais ?
+
+| Long | Court |
+| due to the fact that | because |
+| in order to | to |
+| at the present moment | now |
+| a large number of | many |
+| has the ability to | can |
+| in my own personal opinion | in my opinion |
+
+?! Raccourcissez. 1. “At the present moment, a large number of employees have the ability to work from home.” 2. “Due to the fact that sales fell, the shop closed in order to save money.”
+> 1. Now, many employees can work from home.
+> 2. Because sales fell, the shop closed to save money.
+
+= Word count : nombre de mots d’un texte.
+= Range : fourchette, étendue entre deux valeurs, ou gamme de produits.
+
+!retenir Viser le milieu : 250, 150. Couper les formules creuses, fusionner, changer un verbe en nom. Ne jamais couper la conclusion ni un document. S’il manque des mots, nourrir avec une idée du dossier. Because plutôt que due to the fact that.
+
+# Un dessin, un détective, une loupe | 7
+
+Le dessin du jour montre un éléphant en costume, assis sur une chaise minuscule, dans une salle de réunion. Tout le monde parle du temps qu’il fait. Hugo décrit la chaise. Dolly soupire. « Hugo, darling. The elephant. »
+
+Vous avez rencontré les quatre marches du commentaire dans le dossier du module 3. Cette fois, on apprend à **voir**.
+
+## Où regarder ?
+
+%flux Le parcours de l’œil : la légende > les personnages > les objets > les mots > le contraste
+
+| Indice | La question à poser |
+| La taille | Qui est immense, qui est minuscule ? |
+| Les vêtements | Patron, ouvrier, client ? |
+| Les visages | Qui sourit, qui a peur ? |
+| Les pancartes | Disent-elles la vérité ? |
+| La bulle | Que ne comprend pas celui qui parle ? |
+| La date | Que se passait-il alors ? |
+
+## Les six machines à faire rire
+
+Presque tous les dessins de presse utilisent un ou deux de ces procédés.
+
+| Procédé | Exemple | Anglais |
+| L’exagération | un PDG grand comme un immeuble | exaggeration |
+| L’ironie | “WE CARE” sur un mur en feu | irony |
+| La métaphore | un bateau qui coule : l’économie | metaphor |
+| Le jeu de mots | “cut the workforce”, avec des ciseaux | a pun |
+| Le malentendu | “Do they eat cake?” | a misunderstanding |
+| Le renversement | l’employé interroge le recruteur | role reversal |
+
+? Un robot reçoit une montre en or pour son départ à la retraite, après deux jours de travail. Quel procédé domine ?
++ L’exagération, avec un renversement des rôles
+~ Le jeu de mots
+~ La description neutre
+> Deux jours au lieu de quarante ans : c’est l’exagération. Un robot à la place d’un humain : c’est le renversement.
+
+## L’éléphant est un idiome
+
+“**The elephant in the room**” : un problème énorme dont personne n’ose parler. Le dessin de Hugo n’avait besoin d’aucune légende. Les dessinateurs adorent prendre les expressions au pied de la lettre.
+
+| Expression | Sens |
+| to pull the plug | débrancher, arrêter |
+| to tighten one’s belt | se serrer la ceinture |
+| to climb the ladder | gravir les échelons |
+| a golden parachute | une prime de départ énorme |
+| a drop in the ocean | une goutte d’eau dans la mer |
+| to be on thin ice | être en terrain dangereux |
+| to sweep under the carpet | cacher un problème |
+| to pass the buck | rejeter la responsabilité |
+
+? Sur un dessin, un ministre balaie de la poussière sous un tapis où l’on lit “POLLUTION FIGURES”. Que fait-il ?
++ Il cache des chiffres gênants
+~ Il nettoie les données
+~ Il vend un tapis
+> “To sweep something under the carpet” : cacher ce qui dérange.
+
+## Les phrases du détective
+
+| Idée | Exemple en anglais |
+| composition | The scene is set in a meeting room. |
+| contraste | There is a striking contrast between… and… |
+| cible | The cartoonist is targeting companies that… |
+| sous-entendu | The cartoon implies that… |
+| procédé | The humour is based on exaggeration. |
+| symbole | The elephant represents the company’s debt. |
+
+!attention [Décrire n’est pas commenter] Une description complète du dessin peut remplir 150 mots et rapporter très peu. Deux ou trois phrases suffisent. Les points sont dans l’explication et dans la discussion.
+
+## Trois dessins à faire parler
+
+!exemple [Dessin A] Un petit poisson en costume tend un contrat à un gros poisson à la gueule ouverte. Le gros dit : “Trust me. It’s a merger of equals.”
+
+!exemple [Dessin B] Dans un bureau, dix employés tapent à la machine, le dos courbé. Au mur, un écran indique : “WELL-BEING SCORE: 98%”. Un homme avec un fouet et un sourire : “You all clicked ‘very happy’, didn’t you?”
+
+!exemple [Dessin C] Une famille regarde un ours polaire à la porte de sa maison. L’ours tient une valise et une petite clé. “Is this still available on your website?”
+
+?! Pour chaque dessin, donnez en une phrase anglaise la cible, puis le procédé.
+> **A.** The cartoonist is targeting takeovers that are presented as friendly mergers. The humour is based on irony, because the small fish is about to be eaten.
+> **B.** The cartoon criticises companies which measure happiness instead of creating it. It uses exaggeration, with the whip, and irony, with the score on the screen.
+> **C.** The cartoon reminds us that global warming is destroying the bears’ habitat. The humour comes from role reversal: the animal is looking for a room, like a tourist.
+
+?! Choisissez le dessin A et écrivez la première moitié d’un commentaire (60 à 80 mots) : description et explication.
+> **Modèle.** In this cartoon, a small fish in a suit is handing a contract to a much bigger one, whose mouth is already wide open. “Trust me,” says the big fish. “It’s a merger of equals.” The humour lies in the irony of the word “equals”: the reader can see at once who is going to be dinner. The cartoonist is targeting large companies which swallow their competitors while speaking of partnership.
+> Ce modèle fait 72 mots.
+
+= Pun : jeu de mots.
+= Elephant in the room : gros problème que tout le monde voit et que personne ne nomme.
+= Role reversal : renversement des rôles.
+= Golden parachute : indemnité de départ très élevée d’un dirigeant.
+
+!retenir Taille, visages, pancartes, bulle, date. Six procédés : exagération, ironie, métaphore, jeu de mots, malentendu, renversement. The cartoonist is targeting, the cartoon implies that. Deux phrases pour décrire, tout le reste pour comprendre et discuter.
+
+# Du dessin à l’opinion : le commentaire | 7
+
+« I agree with the cartoonist. The end. » Aisha lit le commentaire de Louison et compte. « Seven words. You have one hundred and forty-three left. What would the cartoonist’s mother say? And his boss? » C’est ainsi que l’on fabrique un paragraphe.
+
+## Un commentaire en trois étages
+
+%pyramide Les trois étages du commentaire : Discuss > Explain > Describe
+
+| Étage | Mots | Contenu |
+| Describe | 40 | la scène, les personnages, la bulle |
+| Explain | 45 | l’humour, la cible, le contexte |
+| Discuss | 65 | une nuance, un exemple, votre avis |
+
+Vous avez le droit d’employer des **idées du dossier**, avec vos mots. Vous avez aussi le droit d’y ajouter vos connaissances : un scandale, une loi, un chiffre appris dans ce manuel. C’est même la grande différence avec la synthèse.
+
+## Une opinion qui se tient
+
+Un avis nu ne vaut rien. Un avis habillé porte trois vêtements : une **raison**, un **exemple**, une **limite**.
+
+| Vêtement | Exemple en anglais |
+| avis | In my opinion, the cartoonist is right. |
+| raison | because many firms prefer gadgets to real change |
+| exemple | For instance, some offer yoga but refuse to hire. |
+| limite | However, not all companies behave like this. |
+
+!anglais [From naked to dressed] Naked: I think that advertising is bad. With a coat: In my opinion, advertising can be harmful, because it makes children want things that their parents cannot afford. With a hat and gloves: In my opinion, advertising can be harmful, because it makes children want things that their parents cannot afford. For instance, before Christmas, toy commercials seem to follow them from one screen to the next. It would nevertheless be unfair to blame advertisers for everything: they also pay for newspapers, sports clubs and free websites. The question is therefore not whether we should ban it, but how we can teach people to laugh at it.
+
+| Anglais | Français |
+| harmful | nuisible |
+| cannot afford | ne peuvent pas payer |
+| to blame somebody for | reprocher à quelqu’un |
+| a commercial | une publicité télévisée |
+| to ban | interdire |
+
+? Dans ce paragraphe, quel mot introduit la limite ?
++ nevertheless
+~ for instance
+~ therefore
+> “Nevertheless” : néanmoins. “Therefore” : donc, et “for instance” : par exemple.
+
+## Trois façons de conclure
+
+| Fin | Exemple en anglais |
+| une question | But who will pay for it? |
+| une condition | It will only work if managers set the example. |
+| une image | The elephant will not leave by itself. |
+
+!attention [Répondez au dessin, pas au sujet] Un commentaire qui oublie le dessin après la deuxième phrase devient une dissertation. Revenez-y au moins une fois à la fin.
+
+## Un commentaire, trois notes
+
+Le dessin B du chapitre précédent : l’homme au fouet et le score de bien-être de 98 %.
+
+!anglais [Version 1, weak] On this picture we can see ten employees. They works very hard. There is a man with a whip. There is a screen. It is written 98%. It’s funny. Personally I think it’s important to be happy at work, because if you are not happy you are sad. In conclusion, happiness is important.
+
+| Défaut | Correction |
+| On this picture | In this cartoon |
+| They works | They are working |
+| It is written 98% | The screen says 98% |
+| It’s funny | expliquer pourquoi |
+| une évidence | un exemple, une nuance |
+
+?! Écrivez une version forte de ce commentaire (150 mots ± 10 %).
+> **Modèle.** This cartoon is set in an office where ten employees are typing with bent backs. A smiling manager is holding a whip, while a screen on the wall displays a well-being score of 98 per cent. “You all clicked ‘very happy’, didn’t you?” he asks.
+> The humour comes from the contrast between the figure and the scene. The staff have obviously given the only answer that was safe. The cartoonist is targeting companies which measure happiness instead of creating it.
+> The whip is an exaggeration, but the problem is real. When a survey is not anonymous, or when nobody acts on the results, people soon learn to lie politely. On the other hand, a serious survey can be useful. It may reveal, for example, that one team is exhausted.
+> In my opinion, a good manager needs fewer screens and more conversations. If the man in the cartoon put down his whip, he might hear a very different score.
+> Ce modèle fait 159 mots.
+
+? Où ce commentaire revient-il au dessin ?
++ Dans la dernière phrase, avec le fouet
+~ Nulle part
+~ Seulement dans la première phrase
+> La boucle est bouclée : le lecteur a l’impression d’un texte voulu, pas d’un texte interrompu par la montre.
+
+= Commentary : commentaire écrit d’un document.
+= Caption : légende d’une image ou d’un dessin.
+
+!retenir Décrire en 40 mots, expliquer en 45, discuter en 65. Un avis avec raison, exemple et limite. In this cartoon, jamais on this picture. Revenir au dessin à la fin. Les connaissances personnelles sont les bienvenues ici, et seulement ici.
+
+# Et si l’on vous demande une traduction ? | 7
+
+Hugo traduit la notice d’une bouilloire avec son téléphone. « Ne pas immerger » devient “Do not emigrate”. Marisol en reste songeuse. Le règlement de l’épreuve permet désormais de demander une traduction. Mieux vaut ne pas émigrer.
+
+## Deux sens, deux réflexes
+
+Traduire vers le français s’appelle une **version**. Vers l’anglais, un **thème**.
+
+| | Version | Thème |
+| Le danger | un français bizarre | une grammaire fausse |
+| Le réflexe | relire sans l’original | simplifier d’abord |
+| La faute chère | un contresens | un temps faux |
+
+%flux Traduire proprement : lire tout > repérer les verbes > phrase par phrase > relire à voix basse
+
+## Ce qui bouge toujours
+
+| Anglais | Français |
+| a five-year plan | un plan sur cinq ans |
+| He swam across the river. | Il traversa la rivière à la nage. |
+| She was given a rise. | On lui a accordé une augmentation. |
+| I have been here for ten years. | Je suis ici depuis dix ans. |
+| the company’s biggest customer | le plus gros client de l’entreprise |
+| Prices rose by 5%. | Les prix ont augmenté de 5 %. |
+
+? “She has worked here since 2019.” Quelle traduction est juste ?
++ Elle travaille ici depuis 2019.
+~ Elle a travaillé ici depuis 2019.
+~ Elle travaillait ici en 2019.
+> Le present perfect avec “since” se rend par un présent français : l’action continue.
+
+## Une version pas à pas
+
+!anglais [To be translated] The owner of a small hotel in Wales has found an unusual way of keeping her staff. Every winter, when the guests have gone, she closes for six weeks and continues to pay everyone. “People told me I was mad,” she says. “But I used to spend a fortune on recruitment. Now nobody leaves.” Her accountant, who was one of those people, has since changed his mind.
+
+| Difficulté | Choix |
+| an unusual way of keeping | un moyen original de garder |
+| when the guests have gone | une fois les clients partis |
+| I used to spend | autrefois, je dépensais |
+| to change one’s mind | changer d’avis |
+
+?! Traduisez ce texte en français.
+> La propriétaire d’un petit hôtel gallois a trouvé un moyen original de garder son personnel. Chaque hiver, une fois les clients partis, elle ferme pendant six semaines et continue de payer tout le monde. « On m’a dit que j’étais folle, raconte-t-elle. Mais autrefois, je dépensais une fortune en recrutement. Désormais, personne ne s’en va. » Son comptable, qui était du nombre, a depuis changé d’avis.
+
+Remarquez « on » pour “people”, et le passé composé « a changé » pour “has since changed”. Remarquez aussi que « personnel » reste au singulier.
+
+## Un thème sans trembler
+
+Le secret : **simplifier la phrase française** avant de passer à l’anglais.
+
+| Phrase française | D’abord |
+| L’entreprise s’est vu refuser un prêt. | La banque a refusé un prêt à l’entreprise. |
+| Force est de constater que les ventes stagnent. | Les ventes n’augmentent pas. |
+| Il lui a fallu trois ans pour réussir. | Il a mis trois ans à réussir. |
+
+?! Traduisez en anglais. 1. La banque a refusé un prêt à l’entreprise la semaine dernière. 2. Les ventes n’augmentent pas depuis six mois. 3. Il a mis trois ans à réussir. 4. On nous a demandé d’attendre. 5. Plus le client attend, plus il se fâche.
+> 1. Last week, the bank refused to lend money to the company, ou The bank turned down the company’s loan application last week.
+> 2. Sales have not increased for six months.
+> 3. It took him three years to succeed.
+> 4. We were asked to wait.
+> 5. The longer the customer waits, the angrier they get.
+
+!attention [Un trou n’est pas permis] Un mot inconnu ? Ne laissez pas un blanc, et n’inventez pas un mot français déguisé. Contournez : « un tire-bouchon » devient “a tool for opening wine bottles”. Le correcteur sourit, et vous gardez des points.
+
+?! Contournez ces mots avec une explication simple en anglais : une écharde, un parapluie, une facture d’acompte.
+> **Une écharde.** A very small piece of wood stuck in your finger.
+> **Un parapluie.** An object that keeps you dry when it rains. Mais “umbrella” mérite d’être appris, surtout à Saltmere.
+> **Une facture d’acompte.** An invoice for the first part of the payment.
+
+= Paraphrase : dire la même idée avec d’autres mots.
+= Loan application : demande de prêt.
+
+!retenir Version : relire sans l’original. Thème : simplifier d’abord. Since et for avec le present perfect, présent en français. We were asked to : on nous a demandé de. Jamais de blanc : une explication simple rapporte toujours quelque chose.
+
+# Se relire : la chasse de vingt minutes | 7
+
+Dolly a trouvé dans un courriel de Hugo : “Dear Mr Lund, thank you for your massage.” Mr Lund a répondu qu’il n’y était pour rien, mais que c’était gentil. Une lettre, un seul “a”, et tout un déjeuner de commentaires.
+
+## Relire n’est pas relire
+
+Si vous relisez « pour voir », vous ne verrez rien. Votre cerveau corrige en silence. Il faut **chasser** un gibier à la fois.
+
+| Passage | Gibier | Temps |
+| 1 | les verbes : sujet, temps, “s” | 5 min |
+| 2 | les noms : pluriels, articles | 4 min |
+| 3 | les faux amis, les mots français | 3 min |
+| 4 | la forme : objet, date, signature | 2 min |
+| 5 | la synthèse : accents, accords, numéros | 4 min |
+| 6 | les mots, comptés et écrits | 2 min |
+
+Pour le passage 1, posez le doigt sur chaque verbe et demandez : « Qui ? Quand ? » C’est lent, et c’est le passage le mieux payé.
+
+## Vos vingt gibiers
+
+| Faute | Correction |
+| he work | he works |
+| people is | people are |
+| an advice | a piece of advice |
+| informations | information |
+| I am agree | I agree |
+| since three years | for three years |
+| more cheap | cheaper |
+| the most of people | most people |
+| depend of | depend on |
+| in 2025 sales have risen | in 2025 sales rose |
+| a five years plan | a five-year plan |
+| explain me | explain to me |
+| the Trump’s policy | Trump’s policy |
+| it exists many | there are many |
+| on the other side | on the other hand |
+| I look forward to meet | I look forward to meeting |
+| he said me | he told me |
+| the news are | the news is |
+| according to me | in my opinion |
+| too much people | too many people |
+
+? Quelle phrase ne contient aucune faute ?
++ Most people agree that the news was bad.
+~ The most of people are agree that the news were bad.
+~ Most of people agree the news were bad.
+> “Most people” sans “of” ni “the”. “Agree” est un verbe. “News” est singulier.
+
+?! Quinze fautes se cachent dans ce courriel. Trouvez-les toutes. « Dear Miss Reed, I write you about the informations that you have sent me yesterday. I am agree with the most of your remarks, but I look forward to discuss about one point. Our society have grow since three years and we need an advice. It exists many solutions. Could you explain me the more cheap? Cordially, Louison. »
+> **Version corrigée.** Dear Ms Reed, I am writing about the information that you sent me yesterday. I agree with most of your remarks, but I look forward to discussing one point. Our company has been growing for three years and we need some advice. There are many solutions. Could you explain the cheapest one to me? Kind regards, Louison.
+> **Le compte.** 1. Miss. 2. I write you. 3. informations. 4. have sent. 5. am agree. 6. the most of. 7. to discuss. 8. about. 9. society. 10. have grow. 11. since. 12. an advice. 13. it exists. 14. explain me. 15. the more cheap. La formule finale “Cordially” n’est pas une faute, mais “Kind regards” est plus naturel.
+
+## Deux yeux neufs
+
+| Astuce | Pourquoi |
+| lire de la fin au début | chaque phrase est vue seule |
+| lire à voix basse, lèvres fermées | l’oreille entend un “s” absent |
+| pointer du doigt | l’œil ne saute plus |
+| commencer par le dernier texte écrit | c’est le plus fatigué |
+
+!anglais [The most expensive comma] In 2017, a court in Maine had to decide whether some lorry drivers should be paid for overtime. The answer depended on a comma. The law gave a list of activities which did not deserve extra pay, and ended with “packing for shipment or distribution of” certain foods. Because there was no comma before “or”, nobody could be sure whether distribution was a separate activity or a part of packing. The drivers distributed food; they did not pack it. The judges sided with them, and the dairy company agreed to pay five million dollars in 2018. Lawyers, teachers and people who love commas still celebrate. So before you hand in your paper, look at the small things. They do not look like much. Neither did that one.
+
+| Anglais | Français |
+| a comma | une virgule |
+| a court | un tribunal |
+| to deserve | mériter |
+| to side with | donner raison à |
+| a dairy | une laiterie |
+
+? Pourquoi les chauffeurs ont-ils gagné ?
++ Une virgule absente rendait la loi ambiguë
+~ Ils emballaient les produits
+~ La loi avait été perdue
+> “Nobody could be sure whether distribution was a separate activity.” Le doute a profité aux salariés.
+
+?! Corrigez ces six phrases. 1. The team work since two hours. 2. Every employees must wears a badge. 3. She suggested me to call. 4. The datas are secrets. 5. He succeeded to repair it. 6. How is called this tool?
+> 1. The team has been working for two hours.
+> 2. Every employee must wear a badge.
+> 3. She suggested that I should call, ou She suggested calling.
+> 4. The data are secret, ou The data is secret.
+> 5. He succeeded in repairing it, ou He managed to repair it.
+> 6. What is this tool called?
+
+= Typo : faute de frappe, coquille.
+= Proofreading : relecture pour corriger les fautes.
+
+!retenir Un gibier par passage : verbes, noms, faux amis, forme, synthèse, mots. Le doigt sous chaque verbe. Most people, the news is, for three years, I agree. Écrire le nombre de mots. Et message prend un e.
+
+# Dix-huit cas éclairs, première moitié | 7
+
+Priya a rempli une bouilloire de petits papiers. Sur chacun, une question de dix minutes. « Pick one with your tea », propose-t-elle. Au bout de deux semaines, tout le service pioche, même Barry, qui répond uniquement par des soupirs.
+
+Prenez un cas par jour. Écrivez d’abord, lisez ensuite. Chaque cas tient en dix minutes.
+
+## Cas 1. Le courriel sans pitié
+
+Hugo a écrit à un fournisseur : “Send me the catalogue. Fast. You forgot it.”
+
+?! Réécrivez ce message en 35 à 50 mots, avec un ton poli mais clair.
+> **Modèle.** Dear Ms Dale,
+> Thank you for our conversation last week. I do not seem to have received the catalogue that you kindly offered to send. Could you please forward it to me by Thursday, as we are placing our orders on Friday?
+> Kind regards,
+> Hugo
+> Ce modèle fait 45 mots.
+> **La clé.** “I do not seem to have received” : on décrit une absence, on n’accuse personne.
+
+## Cas 2. Une courbe à raconter
+
+%barres Visiteurs du musée de la bouilloire : 2023 4 000 > 2024 6 000 > 2025 6 100 > 2026 9 150
+
+?! Décrivez ce graphique en anglais, en 50 à 70 mots, avec trois verbes de mouvement différents et un calcul.
+> **Modèle.** The chart shows the number of visitors to the kettle museum between 2023 and 2026. In 2024, attendance rose by half, from 4,000 to 6,000. It then remained almost stable for a year. In 2026, however, it soared to 9,150, that is to say 50 per cent more than in 2025. In three years, the number of visitors has more than doubled.
+> Ce modèle fait 62 mots.
+> **Les calculs.** (6 000 - 4 000) / 4 000 = 50 %. (9 150 - 6 100) / 6 100 = 50 %. Et 9 150 / 4 000 = 2,29.
+
+## Cas 3. Trois phrases, un paragraphe
+
+Reliez ces phrases avec des mots de liaison : “Remote work saves time. Some employees feel lonely. Many firms now ask staff to come in twice a week.”
+
+?! Écrivez une ou deux phrases fluides.
+> Although remote work saves time, some employees feel lonely. As a result, many firms now ask their staff to come in twice a week.
+
+? Quel mot remplacerait “As a result” sans changer le sens ?
++ Therefore
+~ Nevertheless
+~ Whereas
+> “Therefore” et “consequently” annoncent une conséquence. “Nevertheless” annoncerait une opposition.
+
+## Cas 4. Le vrai du faux ami
+
+?! Traduisez : « Actuellement, notre société contrôle les frais de déplacement, car ils ont augmenté de façon importante pendant l’exercice. »
+> At the moment, our company is checking travel expenses, because they increased significantly during the financial year.
+> **Les pièges.** actuellement : at the moment. Société : company. Contrôler : to check. Importante : significantly. Exercice : financial year.
+
+## Cas 5. Une phrase de synthèse
+
+| Doc | Idée |
+| 1 | Les clients disent vouloir des vêtements durables. |
+| 2 | Les ventes de mode jetable progressent encore. |
+| 3 | Dessin : une cliente porte un sac “I love the planet” rempli de chemises à deux livres. |
+
+?! Reliez les trois documents en une ou deux phrases françaises.
+> Alors que les clients affirment vouloir des vêtements durables (doc. 1), les ventes de mode jetable progressent encore (doc. 2), une contradiction que le dessinateur résume par un sac militant rempli de chemises à deux livres (doc. 3).
+
+## Cas 6. Refuser une idée
+
+Le stagiaire propose une bouilloire connectée qui publie une photo de chaque tasse.
+
+?! Répondez-lui en anglais, en 50 à 70 mots : remerciez, refusez avec une raison, encouragez.
+> **Modèle.** Thank you for your idea, which made the whole team smile. After some discussion, we have decided not to develop it, because most of our customers told us that they would rather drink their tea in private. However, we loved your drawing of the handle, and our engineers would like to see it. Please keep sending us your suggestions. The next one might be the right one.
+> Ce modèle fait 67 mots.
+
+## Cas 7. Le chiffre qui parle
+
+En 2026, 13,4 % des Britanniques de 65 ans et plus avaient un emploi, un record depuis 1984.
+
+?! Écrivez deux phrases anglaises : une pour donner le chiffre, une pour l’interpréter avec prudence.
+> In 2026, 13.4 per cent of people aged 65 and over had a job in the United Kingdom, the highest rate since 1984. This may mean that people are healthier, but it could also suggest that some of them cannot afford to retire.
+
+? Pourquoi écrire “may mean” et non “means” ?
++ Le chiffre n’explique pas sa propre cause
+~ C’est plus poli
+~ “Means” est une faute
+> Un chiffre constate. L’interprétation reste une hypothèse. “May”, “could” et “might” le disent en deux lettres ou presque.
+
+## Cas 8. Le dessin en trois phrases
+
+!exemple [Dessin] Un énorme bateau de croisière s’arrête dans une minuscule ruelle de Venise. Une passagère, au balcon, crie à une vieille dame à sa fenêtre : “Could you move? You’re in my photo!”
+
+?! Trois phrases anglaises : la scène, l’humour, la cible.
+> The cartoon shows a gigantic cruise ship in a tiny street in Venice, where a passenger is asking an old lady to leave her own window. The humour comes from role reversal, as the visitor behaves as if the city belonged to her. The cartoonist is targeting mass tourism, which can push residents out of the places that everybody comes to admire.
+
+## Cas 9. L’objet qui ouvre la porte
+
+?! Trouvez un meilleur objet pour chaque courriel. 1. “Hello” (réunion déplacée du 3 au 5 juin). 2. “Problem” (la facture 208 contient une erreur). 3. “URGENT!!!” (le parking ferme samedi).
+> 1. Meeting moved from 3 June to 5 June
+> 2. Invoice 208: a small error to correct
+> 3. Car park closed on Saturday 12 June
+
+= Attendance : fréquentation, présence.
+
+!retenir Dix minutes par cas, un cas par jour. Décrire une absence plutôt qu’accuser. May et could pour interpréter un chiffre. Une phrase de synthèse relie trois documents. Un objet contient un fait et une date.
+
+# Dix-huit cas éclairs, seconde moitié | 7
+
+La bouilloire à questions est à moitié vide. Barry a enfin parlé : il a pioché le mot “apologise” et a répondu “No.” Louison lui explique que c’était une consigne, pas une question.
+
+## Cas 10. S’excuser sans s’écrouler
+
+Une cliente a reçu une bouilloire rose au lieu d’une bouilloire rouge.
+
+?! Écrivez une réponse de 60 à 80 mots : excuses, solution, délai.
+> **Modèle.** Dear Mrs Ogden,
+> I am very sorry that you received a pink kettle instead of the red one you had ordered. The mistake is entirely ours.
+> A red kettle will leave our warehouse today, and you should receive it by Thursday. You do not need to return the pink one. Perhaps a friend would enjoy it.
+> Please accept our apologies for the trouble.
+> Kind regards,
+> Louison Perret
+> Ce modèle fait 67 mots.
+
+## Cas 11. Du français de bureau à l’anglais simple
+
+?! Traduisez en simplifiant : « Nous nous permettons de revenir vers vous afin de savoir si vous seriez en mesure de nous faire parvenir le contrat signé dans les meilleurs délais. »
+> Could you please send us the signed contract as soon as possible?
+> **La leçon.** Vingt-six mots français, douze mots anglais. L’anglais professionnel aime les lignes droites.
+
+## Cas 12. Passer au passif
+
+?! Mettez au passif quand l’auteur n’intéresse personne. 1. Someone stole the cash box. 2. They will open a new factory in Leeds. 3. People speak French in Luxembourg. 4. The committee has cancelled the party.
+> 1. The cash box was stolen.
+> 2. A new factory will be opened in Leeds.
+> 3. French is spoken in Luxembourg.
+> 4. The party has been cancelled. Mais l’actif reste utile si l’on veut nommer le coupable.
+
+## Cas 13. Un argument, une limite
+
+?! Défendez puis nuancez, en deux phrases anglaises, l’idée suivante : « Il faut interdire la publicité pour les vols en avion. »
+> Banning advertisements for flights would remind people that the cheapest ticket has a price for the planet. However, it would do little for travellers who have no other way of visiting their families, unless trains become faster and more affordable.
+
+? Quel mot introduit une condition négative dans ce modèle ?
++ unless
+~ however
+~ than
+> “Unless” : à moins que. On n’ajoute pas de négation après lui.
+
+## Cas 14. Lire un titre
+
+?! Expliquez ces titres en français. 1. “Tech giant to axe 900 jobs”. 2. “Mayor slams rail bosses”. 3. “Tea sales soar as winter bites”. 4. “Bank in row over fees”.
+> 1. Un géant de la technologie va supprimer 900 emplois.
+> 2. Le maire critique vivement les dirigeants du rail.
+> 3. Les ventes de thé bondissent alors que l’hiver se fait mordant.
+> 4. Une banque au centre d’une dispute sur ses frais.
+
+## Cas 15. Le compte rendu express
+
+Notes de réunion : « Bruit atelier trop fort. Aisha : casques, 24 £ pièce, 40 personnes. Rupert d’accord. Livraison 10 juin. »
+
+?! Transformez ces notes en un paragraphe de compte rendu de 45 à 65 mots, au passé.
+> **Modèle.** Aisha Rahman reported that the noise level in the workshop was too high. She suggested buying ear defenders for all forty employees, at £24 each, for a total of £960. Rupert Ashdown approved the expense. It was agreed that the ear defenders would be delivered on 10 June and that their use would be compulsory from that day.
+> Ce modèle fait 58 mots.
+> **Le calcul.** 24 × 40 = 960 livres. Un compte rendu donne le total, pas seulement le prix à l’unité.
+
+## Cas 16. L’invitation à refuser
+
+?! Refusez en 40 à 60 mots une invitation à dîner d’un fournisseur, car le règlement interdit les cadeaux de plus de 30 livres.
+> **Modèle.** Dear Mr Finch,
+> Thank you very much for inviting me to dinner at the Grand Hotel. It is very kind of you. Unfortunately, our company policy does not allow us to accept gifts worth more than £30 from suppliers. May I suggest a cup of tea in our canteen instead? The scones are on us.
+> Kind regards,
+> Louison Perret
+> Ce modèle fait 59 mots.
+
+? “The scones are on us.” Que veut dire cette phrase ?
++ Les scones sont offerts par la maison
+~ Les scones sont tombés sur nous
+~ Les scones parlent de nous
+> “It’s on me” : c’est moi qui paie. “It’s on the house” : c’est offert par la maison.
+
+## Cas 17. Le contresens
+
+Un camarade a lu “Sales failed to meet expectations” et a écrit : « Les ventes ont échoué à une réunion d’attentes. »
+
+?! Corrigez, puis traduisez : “The company failed to answer.” et “Without fail, she rang at eight.”
+> Les ventes ont été inférieures aux prévisions, ou ont déçu.
+> L’entreprise n’a pas répondu.
+> Elle téléphonait à huit heures sans faute.
+> **La clé.** “To fail to do” signifie souvent « ne pas faire », sans idée d’effort raté.
+
+## Cas 18. La phrase de fin
+
+Un commentaire se termine ainsi : “In conclusion, there are advantages and disadvantages, and everyone can think what they want.”
+
+?! Proposez une fin plus nette pour un dessin sur les livraisons à domicile, où un livreur épuisé apporte une pizza à un client en pyjama.
+> The pizza arrived hot, but the cartoon leaves us with a cold question: how much are we really prepared to pay for not getting off the sofa?
+> **La clé.** Elle revient au dessin (la pizza, le canapé) et laisse une question précise.
+
+!scene [Le dernier papier] Au fond de la bouilloire, il reste un papier plié en huit. Louison l’ouvre. C’est l’écriture de Priya : “If you have answered the other eighteen, you are ready. If you have only read the answers, please put them back.”
+
+= Compulsory : obligatoire.
+= Ear defenders : casque ou protection contre le bruit.
+
+!retenir L’anglais professionnel aime les lignes droites. To fail to do : ne pas faire. Unless : à moins que, sans négation. Un compte rendu donne le total. Une fin revient au dessin et pose une vraie question.
+
+# Trente questions pour le quai de la gare | 7
+
+Le train de 7 h 42 a dix-neuf minutes de retard, comme hier. Dolly et Louison se posent des questions. Un voyageur répond à leur place. Au bout d’une semaine, tout le quai révise l’UE 12, et le chef de gare connaît le subjonctif.
+
+Cachez la colonne de droite. Répondez à voix haute. En dessous de 24 sur 30, retournez au module indiqué.
+
+## La langue
+
+| Question | Réponse |
+| « Depuis trois ans » avec une action qui continue ? | for three years, present perfect |
+| « Depuis 2020 » ? | since 2020 |
+| Pluriel de “information” ? | aucun : pieces of information |
+| “If I ___ rich” (être) ? | were |
+| “I look forward to ___ you” (rencontrer) ? | meeting |
+| “He suggested ___ a taxi” (prendre) ? | taking |
+| « Un quart des clients » ? | a quarter of the customers |
+| “Twice as ___ as” (cher) ? | twice as expensive as |
+| « On m’a dit que » ? | I was told that |
+| “12,500” : douze et demi ou douze mille cinq cents ? | douze mille cinq cents |
+
+## L’entreprise et le travail
+
+| Question | Réponse |
+| « Chiffre d’affaires » au Royaume-Uni ? | turnover, revenue |
+| “Stock” aux États-Unis, ce sont des marchandises ? | non, des actions |
+| Qui préside un conseil d’administration ? | the chair |
+| « Licencié pour raison économique » ? | made redundant |
+| “Fired” ou “made redundant” après un vol ? | fired, dismissed |
+| « Démissionner » ? | to resign |
+| Le salaire minimum légal britannique des adultes ? | the National Living Wage |
+| “Greenwashing” en une phrase ? | se dire plus vert qu’on ne l’est |
+| « Une grève » ? | a strike |
+| « Préavis » ? | notice |
+
+## Le monde et le numérique
+
+| Question | Réponse |
+| “Offshoring” ou “reshoring” quand l’usine revient ? | reshoring |
+| « Droits de douane » ? | tariffs, customs duties |
+| “A data breach” ? | une fuite de données |
+| “Fossil fuels” : trois exemples ? | coal, oil, gas |
+| “The welfare state” ? | la protection sociale par l’État |
+| “Means-tested” ? | soumis à condition de ressources |
+| “The NHS” ? | le service de santé britannique |
+| “Medicare” : pour qui, surtout ? | les 65 ans et plus |
+| « Le seuil de pauvreté » ? | the poverty line |
+| “Net zero” ? | autant de CO₂ retiré qu’émis |
+
+? “She was made redundant.” Que s’est-il passé ?
++ Son poste a été supprimé
+~ Elle a démissionné
+~ Elle s’est répétée
+> “Redundant” veut aussi dire « superflu ». Au travail, c’est le poste qui disparaît, sans faute du salarié.
+
+? Un journal américain écrit “stocks fell sharply”. Qu’est-ce qui a chuté ?
++ Les actions en Bourse
+~ Les marchandises en magasin
+~ Les prix des loyers
+> Aux États-Unis, “stock” désigne une action, et “inventory” les marchandises.
+
+## Le défi du quai
+
+!anglais [The eight-minute speech] If your train is late, choose a stranger with a kind face and try this exercise. Pick one theme out of the eight. Give yourself one minute to say what the problem is, one minute to explain why it exists, one minute to say who suffers from it and one minute to suggest what could be done. Then do it again, faster. The first time, you will be looking for every word. The second time, the words will be looking for you. If no stranger is available, a wall will do. Dolly once explained the triple lock to a vending machine. It gave her a chocolate bar, although it is not clear whether the two events were connected. Speaking prepares you for writing, because a sentence that your tongue has already said is a sentence that your pen will not refuse.
+
+| Anglais | Français |
+| a stranger | un inconnu |
+| to suffer from | souffrir de |
+| will do | fera l’affaire |
+| a vending machine | un distributeur |
+| connected | liés |
+
+?! Faites le défi sur le thème 4, la communication, et écrivez vos quatre phrases en anglais.
+> **The problem.** Customers no longer believe what brands say about themselves.
+> **The cause.** They have seen too many false promises and too many paid reviews.
+> **The victims.** Honest firms suffer, because nobody listens to them either.
+> **The solution.** Companies should publish facts that can be checked, and admit what they have not done yet.
+
+?! Recommencez avec le thème 6, l’énergie et l’environnement.
+> **The problem.** We need more and more electricity, but nobody wants a pylon next door.
+> **The cause.** Heating, cars and data centres are all switching to electric power.
+> **The victims.** Families with small incomes, who spend a larger share of their money on energy.
+> **The solution.** Residents could own a part of the wind farm that they see from their kitchen.
+
+= Pylon : pylône électrique.
+= Customs duties : droits de douane, synonyme de tariffs.
+
+!retenir Trente questions, vingt-quatre bonnes réponses au moins. Turnover, stock, redundant : trois mots à double fond. Quatre minutes par thème : problème, cause, victimes, solution. Ce que la langue a déjà dit, la plume ne le refuse pas.
+
+# Sujet complet n° 1 : la facture du nuage | 7
+
+« Where is the cloud? » demande Winifred. « In a building in Slough, mostly », répond Tobias. « And what does it eat? » « Electricity. » « Then it isn’t a cloud », dit Winifred. « It’s a cow. »
+
+Installez-vous. Trois heures, un stylo, aucun dictionnaire. Le corrigé attend au chapitre suivant. Il ne s’envolera pas.
+
+## Consignes
+
+| Partie | Travail | Points |
+| 1 | Synthèse des quatre documents, en français, 250 mots ± 10 % | 10 |
+| 2 | Commentaire du document 4, en anglais, 150 mots ± 10 % | 5 |
+| 3 | Document professionnel, en anglais, 150 mots ± 10 % | 5 |
+
+**Partie 3.** You are Tobias Okafor, Sustainability Manager at Pemberton Kettles Ltd. A company called Cloudberry Data wants to build a data centre on the field next to your factory. It is offering free heat to its neighbours. Write a letter to Ms Nadia Frost, Development Director. Thank her for the offer, ask three precise questions, and suggest a public meeting in Saltmere. Date: 14 June 2027.
+
+Les journaux, les villes de Saltmere et de Willow Bend et leurs habitants sont imaginaires. En revanche, les chiffres du document 1 sont ceux de l’Agence internationale de l’énergie, vérifiés fin décembre 2026.
+
+## Document 1
+
+!anglais [The cloud has a plug] From “The City Compass”, an imaginary newspaper, 3 May 2027. Every time you save a photograph, stream a film or ask a chatbot for a recipe, a machine wakes up in a very large, very cold room. There are thousands of these rooms around the world, and they are hungry. According to the International Energy Agency, data centres used about 485 terawatt-hours of electricity in 2025, 17 per cent more than the year before. In the centres which specialise in artificial intelligence, consumption rose by half in twelve months.
+! By 2030, the total could reach 950 terawatt-hours, or around three per cent of all the electricity in the world. Put like that, it does not sound dramatic. Factories, cars and heating use far more. The trouble is that data centres are not spread evenly. They gather in the same places, close to cables, customers and other data centres, where they may take a huge share of the local supply.
+! The industry replies that it is part of the solution. Its giants have become some of the biggest buyers of wind and solar power on the planet, and each new generation of chips does more work with less energy. That is true. But economists have known since the nineteenth century that when something becomes more efficient, people often use more of it. We did not drive less when cars started to need less petrol.
+! “Nobody is asking you to stop sending pictures of your cat,” says an energy analyst in London. “We are asking companies to publish what they consume, and governments to plan. You cannot manage a meter that nobody is allowed to read.”
+
+## Document 2
+
+!anglais [Our town said yes. Now it is reading the small print.] From “The Ohio Ledger”, an imaginary newspaper, 20 May 2027. Willow Bend, Ohio. When the men in clean boots came to the town hall two years ago, they brought doughnuts and a slide show. A data center would replace the empty car-parts factory. There would be jobs, taxes and a new roof for the school. The council voted yes in forty minutes.
+! The building is now finished. It is as long as six football fields, and it hums. During construction, twelve hundred workers filled the motels. Today, fifty-four people have a permanent job there, and most of them come from out of state. The tax bill was cut for fifteen years, as part of the deal. The school got its roof.
+! What nobody mentioned was the electricity bill. To feed the site, the power company had to build a new line, and it has asked all its customers to help pay for it. “My bill has gone up by nineteen dollars a month,” says Loretta Pike, who runs the laundromat. “I don’t even own a computer.” Farmers are also asking how much water the cooling system will need in August, when the river is low. The company says that the figure is confidential.
+! Not everybody is angry. The motel owner has repainted, and the mayor points out that the old factory paid no taxes at all, since it was a ruin. But he admits that he would do things differently now. “I would ask three questions before I touched the doughnuts,” he says. “How much power? How much water? Who pays?”
+
+## Document 3
+
+!anglais [The swimming pool that is heated by e-mails] From “The Saltmere Herald”, an imaginary newspaper, 2 June 2027. The water in the pool at Lower Marsham is 29 degrees, and the children in it have no idea that they owe this pleasure to other people’s holiday photos. Two years ago, the pool was about to close because of its gas bill. Then a small local firm proposed to put a data centre the size of a garden shed in the basement.
+! Computers produce heat. Normally, companies spend money to get rid of it. Here, the machines are bathed in oil, which carries the heat to the pool. The firm pays for the electricity and saves on cooling. The pool has cut its gas consumption by more than half. “It is the first time that a computer has done something for my back,” says Roy, 77, who swims every morning.
+! Could this work everywhere? Engineers are careful. Heat does not travel well, so the computers must be close to homes, greenhouses or hospitals, whereas most big centres are built in the middle of nowhere. In Scandinavia, some towns already use this heat in their district heating systems, because the pipes were there before the computers.
+! There is also a wider lesson. The same technology that swallows electricity can help to save it, by predicting the wind, spotting leaks or telling a factory when to switch on its machines. “A computer is like a teenager,” says the manager of the pool. “It eats a great deal and it can be very useful. But you have to ask, and you have to be precise.”
+
+## Document 4
+
+!exemple [Dessin imaginaire de « The City Compass », juin 2027] La nuit. À gauche, une petite maison plongée dans le noir. Par la fenêtre, on voit une grand-mère emmitouflée dans trois écharpes. Elle tricote à la lueur d’une bougie et parle à son téléphone : “How can I use less electricity?” À droite, un bâtiment gigantesque, sans fenêtres, brille de mille lumières. Sur sa façade : “DATA CENTRE”. De ses haut-parleurs sort une bulle immense, si grande qu’elle recouvre la lune : “Great question! Here are 100 tips!”
+
+## Avant de tourner la page
+
+| Votre feuille de route | Fait ? |
+| Tableau des quatre documents rempli | Oui ou non |
+| Un plan par idées, en deux ou trois parties | Oui ou non |
+| Les quatre documents cités | Oui ou non |
+| Le dessin relié à un article | Oui ou non |
+| Trois questions précises dans la lettre | Oui ou non |
+| Trois nombres de mots écrits | Oui ou non |
+
+? Avant d’écrire : quelle est la question commune aux quatre documents ?
++ Qui profite des centres de données, et qui paie leur énergie ?
+~ Comment choisir un ordinateur ?
+~ Pourquoi les piscines ferment-elles ?
+> Le premier document mesure, le deuxième compte les perdants, le troisième trouve un usage à la chaleur, le dessin montre l’injustice.
+
+= Small print : petits caractères d’un contrat.
+= Chip : puce électronique. En cuisine britannique, une frite.
+= To cool : refroidir.
+= District heating : chauffage urbain, par un réseau de tuyaux.
+
+!retenir Quatre documents, une question commune. Lire les consignes avant les textes. Trois heures montre en main, puis seulement le corrigé. How much power, how much water, who pays ?
+
+# Corrigé du sujet n° 1 | 7
+
+Louison pose sa copie sur le bureau de Priya. Overdraft s’assoit dessus. « He always starts with the introduction », dit Priya. Dix minutes plus tard, le chat se lève. Il manque une virgule, et le numéro du document 3.
+
+## Étape 1. Le tableau
+
+| | Doc 1 | Doc 2 | Doc 3 | Doc 4 |
+| Ton | mesuré | critique | amusé, positif | ironique |
+| Constat | 485 TWh en 2025, 950 en 2030 | 54 emplois, factures en hausse | piscine chauffée | la mamie dans le noir |
+| Responsable | concentration, essor de l’IA | accord trop vite signé | | géants qui donnent des leçons |
+| Solution | publier, planifier | poser trois questions | réutiliser la chaleur | |
+
+Trois lignes se remplissent bien : le **poids** de ces centres, les **perdants** locaux, les **solutions**. Voilà le plan.
+
+%flux Plan retenu : un appétit qui grandit > des riverains qui paient > des solutions à condition de les exiger
+
+? Où ranger l’argument « les puces consomment moins » ?
++ Dans la première partie, avec sa limite : on les utilise davantage
+~ Nulle part, c’est faux
+~ Dans la conclusion seulement
+> Le document 1 reconnaît le progrès, puis le nuance avec l’exemple des voitures. Une bonne synthèse garde les deux.
+
+## Étape 2. La synthèse
+
+?! Partie 1. Synthèse en français, 250 mots ± 10 %.
+> **Modèle.** Derrière le mot « nuage » se cachent des bâtiments très gourmands. Trois articles et un dessin de presse, publiés en mai et juin 2027, posent une question simple : qui profite des centres de données, et qui en paie l’énergie ?
+> Leur appétit grandit vite. Ils ont utilisé 485 térawattheures en 2025, 17 % de plus en un an, et pourraient atteindre 950 en 2030, soit environ 3 % de l’électricité mondiale (doc. 1). Les puces progressent, mais, comme pour les voitures plus sobres, l’usage augmente aussitôt. Surtout, ces centres se regroupent aux mêmes endroits et y pèsent lourd sur le réseau (doc. 1).
+> Les riverains en supportent alors le coût. À Willow Bend, dans l’Ohio, 54 emplois durables seulement ont remplacé les promesses, tandis qu’une nouvelle ligne électrique alourdit la facture de tous. La consommation d’eau, elle, reste secrète (doc. 2). Le dessinateur dénonce la même injustice : un centre illuminé donne des conseils d’économie à une grand-mère qui tricote à la bougie (doc. 4).
+> Des solutions existent pourtant. Près de Saltmere, un petit centre chauffe une piscine et a réduit de plus de moitié sa consommation de gaz. Le numérique aide aussi à prévoir le vent ou à repérer les fuites (doc. 3). Mais la chaleur voyage mal, et les grands sites sont isolés. Il faut donc exiger la publication des consommations, planifier (doc. 1) et poser les bonnes questions avant de signer (doc. 2).
+> Le nuage peut rendre service à ses voisins, pourvu que ceux-ci lisent les petits caractères.
+> Ce modèle fait 253 mots.
+
+| Grille de la synthèse | Points |
+| Introduction : dossier et question | 1,5 |
+| Idées essentielles, exactes | 4 |
+| Quatre documents reliés | 2 |
+| Conclusion, neutralité | 1 |
+| Français clair et correct | 1,5 |
+
+Cette grille est la nôtre. Elle sert à vous entraîner, l’examen peut répartir autrement.
+
+!attention [Les pièges de ce sujet] Le dessin ne dit pas que la grand-mère a tort d’économiser. Le document 2 ne dit pas que l’usine était mieux : c’était une ruine. Et 3 % est une **prévision pour 2030**, pas un chiffre d’aujourd’hui.
+
+## Étape 3. Le commentaire
+
+?! Partie 2. Commentaire du dessin, 150 mots ± 10 %.
+> **Modèle.** In this night scene, an elderly woman wrapped in scarves is knitting by candlelight. She asks her phone how she could use less electricity. The answer comes from an enormous data centre next door, whose lights are so bright that nobody could sleep: “Here are 100 tips!”
+> The humour is based on irony. The adviser wastes in a second what the customer saves in a year. The cartoonist is targeting technology giants which present themselves as green while they consume more and more power. The speech bubble, which hides the moon, suggests that we no longer see the obvious.
+> The drawing is unfair in one respect, because computers can also help to save energy, for example by finding leaks. Nevertheless, it raises a real question. Should families turn off their lamps while companies refuse to publish their consumption? In my view, good advice should start at home, even when home is as long as six football fields.
+> Ce modèle fait 157 mots.
+
+| Ce qui rapporte | Dans le modèle |
+| Décrire en peu de mots | trois phrases |
+| Nommer le procédé | “The humour is based on irony” |
+| Lire un détail | la bulle cache la lune |
+| Nuancer | “unfair in one respect” |
+| Revenir au dessin | “good advice should start at home” |
+
+? Quel détail du dessin le modèle interprète-t-il, au lieu de seulement le décrire ?
++ La bulle qui cache la lune
+~ Les trois écharpes
+~ Le téléphone
+> “suggests that we no longer see the obvious” : on passe de l’image à l’idée. C’est là que sont les points.
+
+## Étape 4. La lettre
+
+?! Partie 3. Lettre de Tobias Okafor, 150 mots ± 10 %.
+> **Modèle.** Pemberton Kettles Ltd, Saltmere
+> 14 June 2027
+> Dear Ms Frost,
+> Your data centre project in Saltmere
+> Thank you for your letter of 7 June and for your generous offer. Free heat would be most welcome in our workshop, where winters are long.
+> Before we can give you an answer, I would be grateful if you could answer three questions. First, how much electricity would the site use each year, and who would pay for the new power line? Second, how much water would you need in summer, when our river is low? Third, what noise level should our neighbours expect at night?
+> As this project concerns the whole town, I would also like to suggest a public meeting. The school hall is available on Tuesday 6 July at 7 p.m. Residents would appreciate the chance to see your figures and to ask their own questions.
+> I look forward to hearing from you.
+> Yours sincerely,
+> Tobias Okafor
+> Sustainability Manager
+> Ce modèle fait 158 mots.
+
+| Élément demandé | Où ? |
+| Remercier | 1er paragraphe |
+| Trois questions | First, second, third |
+| Réunion publique | lieu, date, heure |
+| Forme de la lettre | date, titre, Dear, Yours sincerely |
+
+!attention [Dear Ms Frost, donc Yours sincerely] Le destinataire a un nom : “**Yours sincerely**”. Avec “Dear Sir or Madam”, ce serait “Yours faithfully”.
+
+?! Votre copie est différente ? Vérifiez trois autres questions possibles, et écrivez-les correctement en anglais : le nombre d’emplois pour les habitants ; l’origine de l’électricité ; ce que deviendra le bâtiment après vingt ans.
+> How many permanent jobs would be open to local residents?
+> Where would the electricity come from?
+> What would happen to the building in twenty years’ time?
+
+= Resident : habitant, riverain.
+= In one respect : sur un point, à un égard.
+
+!retenir Tableau, plan, synthèse, comptage. Garder l’idée et sa limite. Une prévision n’est pas un constat. Interpréter un détail du dessin vaut mieux que le décrire en entier. Lettre avec un nom : Yours sincerely. Chaque élément de la consigne a sa phrase.
+
+# Sujet complet n° 2 : encore cinq minutes, monsieur le bourreau | 7
+
+Barry a soixante-cinq ans, deux genoux en désaccord et un cadeau de départ déjà choisi : une canne à pêche. « Two more years », annonce la lettre de l’État. Il relit la lettre. Il regarde la canne. La canne, elle, a tout son temps.
+
+Même règle que pour le premier sujet : trois heures, sans aide, puis le corrigé.
+
+## Consignes
+
+| Partie | Travail | Points |
+| 1 | Synthèse des quatre documents, en français, 250 mots ± 10 % | 10 |
+| 2 | Commentaire du document 4, en anglais, 150 mots ± 10 % | 5 |
+| 3 | Document professionnel, en anglais, 150 mots ± 10 % | 5 |
+
+**Partie 3.** You are Imogen Hale, head of Human Resources at Pemberton Kettles Ltd. From 1 October 2027, employees aged 60 and over will be able to reduce their hours before they retire. Write a memo to all managers. Explain how the scheme works, give one advantage for the company, reassure managers about workload, and tell them what to do before 15 September. Date: 23 August 2027.
+
+Les journaux et les personnes sont imaginaires. Les chiffres du document 1 et la hausse de la pension américaine citée dans le document 3 sont réels, vérifiés fin décembre 2026.
+
+## Document 1
+
+!anglais [Sixty-seven is the new sixty-six] From “The City Compass”, an imaginary newspaper, 12 April 2027. Britain is moving the finishing line. Since April 2026, the age at which people can claim their state pension has been rising little by little from 66 to 67. The change will be complete in 2028. If you were born in the summer of 1960, a few weeks may decide whether you garden or commute.
+! The reason is simple arithmetic. We live longer, we have fewer children, and pensions are paid today by the people who work today. Since the triple lock was introduced, the state pension has also grown faster than many wages. This month, it went up by 3.9 per cent, to 250.70 pounds a week for those who receive the full rate. Nobody would call it a fortune, but there are millions of them.
+! Meanwhile, something else has been happening quietly. Older people have stopped waiting for permission. In 2026, 13.4 per cent of those aged 65 and over had a job, the highest rate since records began in 1984. Among people who are exactly 65, the proportion has jumped from 28 to nearly 47 per cent in ten years, as the pension age itself moved up.
+! “There are two very different people behind this figure,” warns an economist. “One is still working because she loves her job. The other is still working because of his rent. A single law treats them as if they were the same person.”
+
+## Document 2
+
+!anglais [Knees do not read government reports] From “The Saltmere Herald”, an imaginary newspaper, 28 April 2027. Len Hobbs has carried other people’s furniture for forty-four years. He has moved pianos, wardrobes and, once, a stuffed bear. He is 64, and he can no longer tie his own shoes in the morning. “They say people live longer,” he smiles. “I’d like to know which part of me they examined.”
+! In this newspaper’s office, we sit down all day. We could probably go on until 70, with a good chair and stronger glasses. Len cannot. He is not lazy, he is worn out. In poorer towns, people not only do harder jobs; they also die several years earlier than in rich ones. When you raise the pension age for everyone, you take one year from a long retirement, and one year from a very short one. It is not the same year.
+! Could Len do something else? He has tried. He applied for eleven jobs last winter, in shops, offices and a call centre. Four employers replied. One of them asked whether he was “comfortable with a young and dynamic atmosphere”. He said that he had once carried a grand piano up three floors with a twenty-year-old, and that the twenty-year-old had needed to lie down.
+! We do not ask for miracles. We ask for a system which looks at people’s backs as well as their birthdays: an earlier pension after decades of physical work, and real training at fifty, not at sixty-four.
+
+## Document 3
+
+!anglais [Grandma is back in the office] From “The Ohio Ledger”, an imaginary newspaper, 6 May 2027. Six months after her farewell party, Sheila Kowalski, 68, walked back into the insurance company where she had spent thirty-one years. She had learned to paint. She had painted everything. “My husband asked me to stop before I got to the dog,” she says.
+! There is a new word for people like Sheila: they “unretire”. Some miss the company of others. Many miss the money. Social Security checks rose by 3.6 percent this year, but so did a lot of bills, and medicine is expensive. In the United States, where a pension often depends on what you saved yourself, a bad decade on the stock market can turn a long holiday into a short one.
+! Employers have discovered that they need them. When a wave of experienced staff left at the same time, phones rang and nobody knew the answers. Now Sheila works three days a week. Every young recruit spends a month beside her. She has taught them how to calm down an angry caller; they have taught her how to turn off her microphone. Her manager, who is 34, calls the arrangement “the best deal in the building”.
+! It is not a miracle cure. Sheila sits on a comfortable chair, in good health, and she can leave whenever she wants. “That’s the secret,” she says. “Work is wonderful when you’re free to stop.”
+
+## Document 4
+
+!exemple [Dessin imaginaire de « The City Compass », mai 2027] Une salle de réunion décorée de ballons et d’une banderole : “HAPPY RETIREMENT, RON!” Un vieil homme en cardigan s’apprête à souffler ses bougies. Il y en a tant que le gâteau ressemble à un incendie. Un jeune patron, tout sourire, lui tend une superbe montre en or : “It’s a gift from all of us. And it has an alarm. See you on Monday at eight!” Derrière eux, un petit homme efface un nombre sur un tableau : 66, 67, 68…
+
+## Avant de tourner la page
+
+? Quel mot anglais résume le mieux la différence entre Len et Sheila ?
++ choice
+~ age
+~ holiday
+> “Work is wonderful when you’re free to stop.” Sheila choisit, Len subit. C’est probablement l’axe de votre synthèse.
+
+? Quel document apporte surtout des chiffres nationaux ?
++ Le document 1
+~ Le document 2
+~ Le document 4
+> Le document 2 raconte une vie, le document 3 un retour, et le dessin une crainte.
+
+= To claim a pension : demander le versement de sa pension.
+= Worn out : usé, épuisé.
+= Farewell party : pot de départ.
+= To unretire : reprendre un travail après avoir pris sa retraite.
+
+!retenir Trois heures, quatre documents. Chercher la différence entre ceux qui choisissent et ceux qui subissent. Un chiffre national, deux portraits, un dessin. Le corrigé attend la fin de la troisième heure.
+
+# Corrigé du sujet n° 2 | 7
+
+« How did it go? » demande Barry. Louison lui tend sa synthèse. Il ne lit pas le français, mais il hoche la tête au mot « genoux ». « That bit is good », dit-il. Il avait raison, c’était la meilleure phrase.
+
+## Étape 1. Le tableau
+
+| | Doc 1 | Doc 2 | Doc 3 | Doc 4 |
+| Constat | 66 à 67 ans, record d’emploi | corps usé à 64 ans | retour au bureau | départ impossible |
+| Causes | vie longue, peu d’enfants | métiers durs, refus d’embauche | argent, solitude | âge qui recule |
+| Solution | | départ anticipé, formation à 50 ans | temps partiel, transmission | |
+| Ton | mesuré | engagé | chaleureux, lucide | ironique |
+
+? Quel plan évite le mieux de résumer document par document ?
++ Pourquoi l’on travaille plus tard, pourquoi c’est inégal, comment faire mieux
+~ L’Angleterre, puis l’Amérique, puis le dessin
+~ Doc 1, doc 2, doc 3, doc 4
+> Le plan par pays paraît sérieux. Il sépare pourtant des idées qui se répondent : Len et Sheila doivent se rencontrer dans votre copie.
+
+%flux Plan retenu : travailler plus tard, un mouvement général > une épreuve inégale > adapter plutôt qu’imposer
+
+## Étape 2. La synthèse
+
+?! Partie 1. Synthèse en français, 250 mots ± 10 %.
+> **Modèle.** Faut-il travailler plus longtemps ? Trois articles et un dessin de presse, parus en avril et mai 2027 au Royaume-Uni et aux États-Unis, montrent que la réponse dépend surtout de la liberté de choisir.
+> Le mouvement est général. La vie s’allonge, les naissances reculent et les actifs financent les pensions : l’âge britannique passe donc de 66 à 67 ans d’ici à 2028. Les seniors n’ont pas attendu la loi, puisque 13,4 % des plus de 65 ans occupaient un emploi en 2026, un record (doc. 1). Outre-Atlantique, certains retraités reprennent même le travail, par besoin d’argent ou de compagnie (doc. 3).
+> Mais l’effort n’est pas le même pour tous. Un déménageur de 64 ans, usé par quarante-quatre ans de métier, ne peut ni continuer ni se faire embaucher ailleurs (doc. 2). Dans les villes pauvres, où l’on meurt plus tôt, une année de plus pèse davantage. Un économiste regrette aussi qu’une seule règle s’applique à deux réalités opposées, l’envie et le loyer (doc. 1). Le dessinateur résume cette crainte : la montre offerte à Ron sonnera lundi à huit heures (doc. 4).
+> Mieux vaudrait donc adapter que contraindre. Le deuxième article réclame un départ anticipé après un travail physique et une formation dès cinquante ans. L’expérience de l’Ohio est encourageante : trois jours par semaine, une ancienne forme les recrues, à la satisfaction générale (doc. 3).
+> Allonger la vie active est possible, à condition que chacun puisse encore décider du jour où il souffle ses bougies.
+> Ce modèle fait 255 mots.
+
+| Vérifier dans votre copie | Fait ? |
+| Les deux pays apparaissent | Oui ou non |
+| Len et Sheila sont opposés | Oui ou non |
+| Un chiffre au moins, exact | Oui ou non |
+| Les solutions des doc. 2 et 3 | Oui ou non |
+| Aucun « je » | Oui ou non |
+
+!attention [Les pièges de ce sujet] “State pension” : la pension de base, pas toute la retraite. “Nearly 47 per cent” concerne les personnes qui ont **exactement 65 ans**, et non tous les seniors. Et “claim” veut dire « demander », pas « réclamer bruyamment ».
+
+## Étape 3. Le commentaire
+
+?! Partie 2. Commentaire du dessin, 150 mots ± 10 %.
+> **Modèle.** The scene looks like a perfect retirement party: there are balloons, a banner and a cake with so many candles that somebody should call the fire brigade. A cheerful young boss is giving Ron a gold watch. Unfortunately, it has an alarm, because Ron is expected at work on Monday at eight.
+> A watch is the traditional symbol of free time after a long career. Here, it becomes a tool for getting up. This reversal makes us laugh, but the man who keeps changing the number on the board explains the real target, a pension age that moves away as we come closer.
+> Reality is less cruel, since many people over 65 have chosen to stay, and enjoy it. However, choice is precisely what Ron has lost. I believe that older workers should be allowed to leave gradually, especially after a physically demanding job. A good present would not be a watch, but a say in the matter.
+> Ce modèle fait 158 mots.
+
+| Expression à voler | Français |
+| is expected at work | est attendu au travail |
+| a tool for getting up | un outil pour se lever |
+| the real target | la vraie cible |
+| physically demanding | physiquement éprouvant |
+| a say in the matter | son mot à dire |
+
+? Pourquoi la montre est-elle une bonne trouvaille du dessinateur ?
++ Elle devait mesurer le temps libre et elle rappelle l’heure du travail
+~ Elle coûte cher
+~ Ron en avait déjà une
+> Un même objet, deux sens opposés. Expliquer ce retournement, c’est expliquer le dessin.
+
+## Étape 4. Le mémo
+
+?! Partie 3. Mémo d’Imogen Hale aux responsables, 150 mots ± 10 %.
+> **Modèle.** To: All managers
+> From: Imogen Hale, Head of Human Resources
+> Date: 23 August 2027
+> Subject: Shorter hours before retirement, from 1 October
+> From 1 October 2027, employees aged 60 and over will be able to work three or four days a week until they retire. Their pay will be adjusted to their hours, but the company will continue to pay full pension contributions.
+> This scheme will help us to keep skills that are difficult to replace. In exchange for shorter weeks, each participant will spend half a day training a younger colleague.
+> I understand that some of you are worried about workload. Two new apprentices will join us in September, and no request will be accepted before we have agreed on a plan with the team concerned.
+> Before 15 September, please talk to the members of your team who are over 60, and send me the names of those who are interested. Nobody should feel pushed: the scheme is voluntary.
+> Thank you for your help.
+> Ce modèle fait 165 mots.
+
+| Élément demandé | Dans le modèle |
+| Fonctionnement | 3 ou 4 jours, salaire, cotisations |
+| Un avantage | garder les compétences |
+| Rassurer sur la charge | deux apprentis, un plan par équipe |
+| Avant le 15 septembre | parler, envoyer les noms |
+
+!attention [Un mémo ne dit pas Dear] To, From, Date, Subject. Pas de “Dear”, pas de “Yours sincerely”. Une copie qui ajoute les deux confond le mémo et la lettre.
+
+!scene [Le lendemain] Barry lit le mémo devant la machine à café. « Three days a week », dit-il. Il compte sur ses doigts, qui sont grands. « That’s four days of fishing. » Aisha, qui lui a appris à souder, lui rappelle qu’il devra former quelqu’un à son tour. « Me? » demande Barry. « With words? »
+
+= To adjust : adapter, ajuster.
+= Voluntary : volontaire, facultatif. Voluntary work est le bénévolat.
+= To have a say : avoir son mot à dire.
+
+!retenir Plan par idées, jamais par pays ni par document. Faire se rencontrer Len et Sheila. Un objet à deux sens explique un dessin. Mémo : To, From, Date, Subject, sans Dear. Vérifier à qui s’applique chaque pourcentage.
+
+# Le carnet de mots, première poche | 7
+
+Louison a cousu deux poches à son manteau. Dans celle de gauche, les mots de l’entreprise. Dans celle de droite, ceux du monde. Un jour, elle se trompe et paie son café avec “shareholder value”. La serveuse lui rend “goodwill”.
+
+Voici le carnet des thèmes 1 à 4. Pas des mots seuls, mais des **mots qui vont ensemble**. L’anglais appelle cela des “**collocations**”. Touchez un mot anglais pour l’entendre.
+
+## Thème 1. L’entreprise et ses parties prenantes
+
+| Anglais | Français |
+| to set up a business | créer une entreprise |
+| to run a company | diriger une entreprise |
+| to go public | entrer en Bourse |
+| to go bankrupt | faire faillite |
+| to raise capital | lever des fonds |
+| to make a profit, a loss | faire un bénéfice, une perte |
+| to meet demand | répondre à la demande |
+| to pay a dividend | verser un dividende |
+| to hold a meeting | tenir une réunion |
+| to reach an agreement | parvenir à un accord |
+
+**La phrase à garder.** “A company cannot please its shareholders for long if it forgets everybody else.”
+
+## Thème 2. La responsabilité sociale
+
+| Anglais | Français |
+| to take responsibility for | assumer la responsabilité de |
+| to cut emissions | réduire les émissions |
+| to meet a target | atteindre un objectif |
+| to keep a promise | tenir une promesse |
+| to mislead consumers | tromper les consommateurs |
+| to comply with the law | respecter la loi |
+| to raise awareness | sensibiliser |
+| to make a donation | faire un don |
+| ethical sourcing | des achats responsables |
+| to set an example | montrer l’exemple |
+
+**La phrase à garder.** “A promise without a date and a figure is only a slogan.”
+
+? “The firm failed to comply with the law.” Que s’est-il passé ?
++ Elle n’a pas respecté la loi
+~ Elle a échoué à un examen de droit
+~ Elle a compliqué la loi
+> “To comply with” : se conformer à. “To fail to” : ne pas faire.
+
+## Thème 3. Culture d’entreprise et conditions de travail
+
+| Anglais | Français |
+| to hire, to fire | embaucher, renvoyer |
+| to hand in one’s notice | donner sa démission |
+| to work flexible hours | avoir des horaires souples |
+| to take a day off | prendre un jour de congé |
+| to be promoted | obtenir une promotion |
+| to go on strike | se mettre en grève |
+| to feel valued | se sentir reconnu |
+| to meet a deadline | respecter un délai |
+| to be under pressure | être sous pression |
+| to close the gap | combler l’écart |
+
+**La phrase à garder.** “People join a company, but they leave a manager.” C’est un proverbe de bureau, pas une loi scientifique. Présentez-le ainsi : “As the saying goes”.
+
+## Thème 4. Communiquer et se différencier
+
+| Anglais | Français |
+| to launch a product | lancer un produit |
+| to stand out from | se distinguer de |
+| to build trust | créer la confiance |
+| to target teenagers | viser les adolescents |
+| to carry out a survey | faire une enquête |
+| to damage a reputation | nuire à une réputation |
+| to charge a high price | pratiquer un prix élevé |
+| to win back customers | reconquérir des clients |
+| to issue an apology | présenter des excuses publiques |
+| value for money | un bon rapport qualité-prix |
+
+**La phrase à garder.** “A brand is a promise that customers have the right to check.”
+
+!attention [Make ou do ?] On **makes** a profit, a decision, a mistake, an effort, a promise, a phone call. On **does** business, a job, research, one’s best, harm. Pas de règle, seulement de l’habitude et un peu de chant.
+
+?! Complétez avec “make” ou “do”, au bon temps. 1. We ___ business with Japan since 2015. 2. She ___ a mistake yesterday. 3. This law could ___ harm to small shops. 4. They ___ a decision tomorrow. 5. I ___ my best at the moment.
+> 1. We have been doing business with Japan since 2015.
+> 2. She made a mistake yesterday.
+> 3. This law could do harm to small shops.
+> 4. They will make a decision tomorrow.
+> 5. I am doing my best at the moment.
+
+?! Écrivez quatre phrases, une par thème, avec une expression de chaque tableau.
+> She set up a business with £500 and a borrowed van.
+> We must cut emissions before we print another green leaf on our boxes.
+> He handed in his notice because he did not feel valued.
+> A repair service helps us to stand out from cheaper competitors.
+
+= Collocation : mots qui vont naturellement ensemble, comme to make a mistake.
+= Value for money : bon rapport entre la qualité et le prix.
+
+!retenir Apprendre des groupes de mots, pas des mots seuls. To set up, to run, to go bankrupt. To meet a target, a deadline, demand. Make a decision, do business. Une phrase à garder par thème, avec vos exemples.
+
+# Le carnet de mots, seconde poche | 7
+
+Dans la poche de droite, Louison retrouve “climate change”, un ticket de caisse et la moitié d’un scone. Elle mange le scone. Le climat, lui, demandera plus de temps.
+
+## Thème 5. La révolution numérique
+
+| Anglais | Français |
+| to rely on technology | dépendre de la technologie |
+| to collect personal data | recueillir des données personnelles |
+| to be hacked | être piraté |
+| to spread false news | répandre de fausses nouvelles |
+| to replace workers | remplacer des salariés |
+| to keep up with | suivre le rythme de |
+| to train staff | former le personnel |
+| to raise concerns | susciter des inquiétudes |
+| to be left behind | être laissé de côté |
+| a powerful tool | un outil puissant |
+
+**La phrase à garder.** “The question is not what the machine can do, but who decides what it should do.”
+
+## Thème 6. Énergie et environnement
+
+| Anglais | Français |
+| to tackle climate change | s’attaquer au changement climatique |
+| to switch to electric cars | passer aux voitures électriques |
+| to run out of water | manquer d’eau |
+| to throw away | jeter |
+| to insulate homes | isoler les logements |
+| to generate electricity | produire de l’électricité |
+| to waste energy | gaspiller l’énergie |
+| to phase out coal | abandonner peu à peu le charbon |
+| to bear the cost | supporter le coût |
+| future generations | les générations futures |
+
+**La phrase à garder.** “Everybody wants clean energy, but nobody wants the bill or the pylon.”
+
+? “Poor countries often bear the cost of pollution.” Que font-ils ?
++ Ils en supportent le coût
+~ Ils élèvent des ours
+~ Ils refusent de payer
+> “To bear, bore, borne” : porter, supporter. L’ours, “a bear”, n’a rien demandé.
+
+## Thème 7. Mondialisation et développement
+
+| Anglais | Français |
+| to move production abroad | délocaliser la production |
+| to bring jobs back | rapatrier des emplois |
+| to lift out of poverty | sortir de la pauvreté |
+| to impose tariffs | imposer des droits de douane |
+| to open up new markets | ouvrir de nouveaux marchés |
+| to depend on imports | dépendre des importations |
+| to disrupt supply chains | perturber l’approvisionnement |
+| to widen inequalities | creuser les inégalités |
+| to send money home | envoyer de l’argent au pays |
+| a developing country | un pays en développement |
+
+**La phrase à garder.** “Globalisation has lowered prices for many and raised worries for others.”
+
+## Thème 8. Les politiques sociales
+
+| Anglais | Français |
+| to be entitled to benefits | avoir droit à des allocations |
+| to make ends meet | joindre les deux bouts |
+| to live below the poverty line | vivre sous le seuil de pauvreté |
+| to claim a pension | demander sa pension |
+| to afford a home | avoir les moyens de se loger |
+| to be on a waiting list | être sur une liste d’attente |
+| to pay into a scheme | cotiser à un régime |
+| to look after a relative | s’occuper d’un proche |
+| free at the point of use | gratuit au moment des soins |
+| equal opportunities | l’égalité des chances |
+
+**La phrase à garder.** “You can judge a society by what happens to people on their worst day.”
+
+!attention [Sans copier les formules des autres] Ces phrases sont les nôtres. Vous pouvez les adapter. Si votre voisin a le même manuel, changez l’exemple : le correcteur aime les bonnes idées, il se lasse des jumelles.
+
+## Cinq prépositions qui comptent
+
+| Anglais | Français |
+| to depend **on** | dépendre de |
+| to consist **of** | se composer de |
+| to be responsible **for** | être responsable de |
+| to be aware **of** | être conscient de |
+| to have an impact **on** | avoir un effet sur |
+
+?! Traduisez avec les expressions du carnet. 1. Beaucoup de familles n’arrivent pas à joindre les deux bouts. 2. Nous dépendons trop des importations. 3. Les pays riches devraient supporter une plus grande part du coût. 4. Cette technologie suscite des inquiétudes. 5. Elle s’occupe de sa mère, qui est sur une liste d’attente.
+> 1. Many families cannot make ends meet.
+> 2. We depend too much on imports.
+> 3. Rich countries should bear a larger share of the cost.
+> 4. This technology is raising concerns, ou raises concerns.
+> 5. She looks after her mother, who is on a waiting list.
+
+?! Choisissez un thème et écrivez un paragraphe de 60 à 80 mots avec quatre expressions soulignées.
+> **Modèle.** Artificial intelligence is a powerful tool, but it raises concerns in many offices. Some employees are afraid that it will replace them, others simply struggle to keep up with it. In my opinion, companies should train their staff before they buy the software, not six months later. Otherwise, the oldest and the least qualified will be left behind, and the machine will spend its time answering questions that nobody dared to ask a colleague.
+> Ce modèle fait 74 mots.
+
+= To insulate : isoler contre le froid ou le bruit.
+= To be entitled to : avoir droit à.
+= To tackle : s’attaquer à un problème.
+
+!retenir To tackle, to bear the cost, to lift out of poverty, to be entitled to, to make ends meet, to raise concerns. Depend on, responsible for, aware of, impact on. Quatre expressions du thème suffisent pour un bon paragraphe.
+
+# Les chiffres dans la manche | 7
+
+Au concours de quiz du pub, l’équipe de Pemberton gagne grâce à une seule réponse : 13,4 %. « How on earth did you know that? » demande l’animateur. « She’s an accountant », répond Dolly. « She collects them, like stamps. »
+
+Un chiffre juste, cité au bon moment, donne du poids à un commentaire. Trois ou quatre suffisent. Choisissez vos préférés. Tous ont été vérifiés fin décembre 2026, et tous **vieilliront**. Donnez donc toujours l’année.
+
+## Royaume-Uni
+
+| Sujet | Chiffre | Année |
+| Entreprises privées | 5,6 millions, dont 74 % sans salarié | 2026 |
+| Salaire minimum adulte | 12,71 £, puis 13,21 £ en avril 2027 | 2026 |
+| Salariés syndiqués | 22,4 % | 2025 |
+| Écart femmes-hommes, tous salariés | 12,3 % | 2026 |
+| Femmes dans les conseils (FTSE 350) | 43 % | 2026 |
+| Femmes à la tête (FTSE 350) | 8 % | 2026 |
+| Contrats zéro heure | 1,24 million | 2026 |
+| Électricité renouvelable | plus de 52 % | 2025 |
+| Emploi après 65 ans | 13,4 % | 2026 |
+| Prix d’un logement, Angleterre | 7,6 fois le salaire annuel | 2025 |
+
+## États-Unis
+
+| Sujet | Chiffre | Année |
+| Salaire minimum fédéral | 7,25 $, depuis 2009 | 2026 |
+| Salariés syndiqués | 10,0 % | 2025 |
+| Sans assurance santé | 29,8 millions, 8,8 % | 2026 |
+| Taux de pauvreté | 10,2 % | 2025 |
+| Revenu médian d’un ménage | 87 460 $ | 2025 |
+| Patron et salarié (S&P 500) | 312 pour 1 | 2025 |
+
+## Le monde
+
+| Sujet | Chiffre | Année |
+| Personnes en ligne | 6,3 milliards, 76 % | 2026 |
+| Vie avec moins de 3 $ par jour | 811 millions, une sur dix | 2026 |
+| Électricité des centres de données | 485 TWh | 2025 |
+
+%barres Écart de rémunération, combien de salariés pour un patron ? : États-Unis, S&P 500 312 fois > Royaume-Uni, FTSE 100 130 fois
+
+Attention, ces deux barres ne se comparent pas exactement. L’indice américain donne une **moyenne**, l’indice britannique une **médiane**. Un comptable le signale. Un politicien l’oublie.
+
+? Pourquoi écrire “according to figures published in 2026” ?
++ Pour dater le chiffre et montrer qu’il peut changer
+~ Pour gagner six mots
+~ Parce que 2026 est l’année de l’examen
+> Un chiffre sans date est un fruit sans date : on ne sait pas s’il est encore bon.
+
+## Glisser un chiffre dans une phrase
+
+| Exemple en anglais | Usage |
+| In 2025, only one in ten American employees belonged to a union. | constat |
+| The gap has narrowed, but it still stands at 12.3 per cent. | nuance |
+| Data centres used 17 per cent more electricity than a year earlier. | hausse |
+| About one person in ten lives on less than three dollars a day. | choc |
+
+!attention [Un chiffre oublié vaut mieux qu’un chiffre inventé] Vous ne savez plus si c’est 8 ou 18 % ? Écrivez “very few” ou “a small minority”. Personne ne vous reprochera d’être prudent. Un faux chiffre, lui, se voit.
+
+!anglais [The man who loved decimals] Mr Peabody never said that he was tired; he said that he was at 34 per cent. He knew the length of his garden in inches and the number of steps between his bed and the kettle. When his niece asked him whether he was happy, he went upstairs to fetch a graph. She looked at it politely. The line went up in 1989, when he had met his wife, and down in 2016, when she died. Since then it had been flat, except for one small peak every Sunday. “What is that?” she asked. Mr Peabody took off his glasses. “That,” he said, “is you.” Figures are not cold. They are only waiting for someone to ask what they mean. In your paper, never leave a number alone in the dark. Say where it comes from, and then say why it matters.
+
+| Anglais | Français |
+| a niece | une nièce |
+| to fetch | aller chercher |
+| a peak | un pic |
+| flat | plat, stable |
+| it matters | c’est important |
+
+? Que représentent les petits pics du graphique ?
++ Les visites de sa nièce, chaque dimanche
+~ Le prix du thé
+~ Ses comptes en banque
+> “That is you.” Le chiffre avait besoin d’une explication.
+
+?! Écrivez une phrase anglaise pour chacun de ces chiffres : 43 % et 8 % (femmes au conseil et à la tête du FTSE 350) ; 7,25 dollars ; 7,6 fois le salaire.
+> In 2026, women held 43 per cent of board seats in the largest British listed companies, but only 8 per cent of chief executives were women.
+> The federal minimum wage has been stuck at $7.25 an hour since 2009, although many states have set a higher one.
+> In 2025, a typical home in England cost 7.6 times the typical annual salary, which explains why so many young people still rent.
+
+= To narrow : se réduire, en parlant d’un écart.
+= Listed company : société cotée en Bourse.
+
+!retenir Trois ou quatre chiffres sûrs, avec leur année. Moyenne et médiane ne se comparent pas. One in ten, 7.6 times, 17 per cent more than. Un doute : a small minority. Un nombre ne reste jamais seul : d’où vient-il, pourquoi compte-t-il ?
+
+# Dix erreurs, une veille et une dernière tasse | 7
+
+Le train de Louison part à 9 h 14. Sur le quai de Saltmere, il y a Priya, Barry, Dolly, un panier de scones et un chat dans un carton marqué “NOT A CAT”. Avant de monter, Louison relit une feuille pliée en quatre. La voici.
+
+## Dix erreurs qui coûtent cher
+
+| Erreur | Remède |
+| 1. Résumer document par document | un plan par idées |
+| 2. Donner son avis dans la synthèse | attribuer chaque opinion |
+| 3. Oublier un document | cocher les quatre numéros |
+| 4. Décrire le dessin sans l’expliquer | l’humour, la cible, la nuance |
+| 5. Oublier la forme | objet, date, salut, fin |
+| 6. Sauter un élément de la consigne | les souligner, les cocher |
+| 7. Écrire français avec des mots anglais | une phrase plus simple |
+| 8. Mélanger preterite et present perfect | une date finie : preterite |
+| 9. Dépasser ou oublier le nombre de mots | viser 250 et 150 |
+| 10. Ne pas relire | vingt minutes, un gibier à la fois |
+
+? Laquelle de ces erreurs se corrige sans savoir un mot d’anglais de plus ?
++ Presque toutes
+~ Aucune
+~ Seulement la dixième
+> Sept ou huit d’entre elles relèvent de la méthode. C’est une excellente nouvelle.
+
+## Les six dernières semaines
+
+%flux Le compte à rebours : semaine 6, deux thèmes > semaine 5, deux thèmes > semaine 4, deux thèmes > semaine 3, deux thèmes > semaine 2, sujet n° 1 > semaine 1, sujet n° 2
+
+| Chaque jour | Temps |
+| Écouter un texte du manuel, puis le lire à voix haute | 10 min |
+| Dix collocations | 5 min |
+| Un cas éclair | 10 min |
+| Un article de presse, seulement le titre et le premier paragraphe | 5 min |
+
+Trente minutes par jour battent quatre heures le dimanche. La langue est un muscle, et un muscle ne lit pas les plannings.
+
+## La veille
+
+| À faire | À ne pas faire |
+| relire vos modèles de forme | ouvrir un nouveau chapitre |
+| relire vos vingt gibiers | faire un sujet entier |
+| préparer convocation, pièce d’identité, stylos, montre | chercher un surligneur à 7 h |
+| écouter un texte anglais en marchant | comparer vos révisions |
+| dormir | compter les mots des moutons |
+
+!attention [Une montre qui ne fait que l’heure] Les montres connectées sont interdites, comme les téléphones. Prenez une montre simple. Vérifiez aussi la date, l’heure et le lieu sur votre **convocation** : elle seule fait foi. Pour la session 2027, l’épreuve de l’UE 12 est prévue le 1er juin.
+
+## La feuille pliée en quatre
+
+À recopier sur le brouillon, dès la première minute.
+
+- 25, 55, 35, 40, 20 minutes
+- Synthèse : idées, numéros, pas de « je »
+- Dessin : décrire, expliquer, discuter, revenir
+- Lettre : un nom, donc “Yours sincerely”
+- Mémo : To, From, Date, Subject
+- Verbes : qui ? quand ?
+
+?! Fermez ce livre et récitez : le début d’une lettre à une personne dont vous ignorez le nom, la fin de cette lettre, trois mots de liaison d’opposition, deux façons de dire « à mon avis ».
+> Dear Sir or Madam, puis Yours faithfully.
+> However, nevertheless, on the other hand.
+> In my opinion, in my view. Jamais “according to me”.
+
+!anglais [On platform two] “Do you remember your first e-mail?” asks Priya. Louison does. She had written to a customer in Leeds that she was “very exciting to assist at his meeting”. He had kept it. He had, in fact, framed it. A year has passed. She has made four hundred mistakes, and she could tell you what each of them taught her. Barry gives her a small, heavy parcel. It is a kettle handle, the first one that he ever welded, at the age of sixty-three. “It’s crooked,” he says. “It holds.” The train comes in. Nobody knows what to say, in any language, so Dolly says what she always says. “You’ve got time for a cup of tea.” There is no time for a cup of tea. They have one anyway, on a suitcase, out of a flask, while the guard looks at his watch and pretends that it has stopped.
+
+| Anglais | Français |
+| to frame | encadrer |
+| a parcel | un paquet |
+| to weld | souder |
+| crooked | tordu, de travers |
+| to hold, held, held | tenir |
+| a flask | une bouteille isotherme |
+
+Tordue, mais solide : c’est tout ce que l’on demande à votre anglais. Il n’a pas besoin d’être celui d’un lord. Il doit tenir l’eau chaude.
+
+?! Écrivez à Louison une carte postale de 50 à 70 mots, en anglais, pour lui raconter ce que vous avez appris dans ce livre.
+> **Modèle.** Dear Louison,
+> I have just finished the last chapter, and I already miss Saltmere. I have learnt to disagree politely, to read a cartoon like a detective, and never to write “informations” again. My exam is in three weeks. I am still nervous, but I know what to do with my first five minutes. Please say hello to the box that is not a cat.
+> Best wishes,
+> Karim
+> Ce modèle fait 68 mots.
+
+!scene [La dernière tasse] Le contrôleur siffle. La bouilloire, là-bas, à l’usine, siffle aussi, un ton plus haut. Winifred lève sa cloche à la fenêtre du deuxième étage. On ne l’entend pas, mais on la voit très bien. Bonne chance. Or, as they say in Saltmere: “Mind the step, and mind your verbs.”
+
+= Countdown : compte à rebours.
+= Platform : quai de gare, ou plateforme numérique.
+
+!retenir Presque toutes les erreurs chères sont des erreurs de méthode. Trente minutes par jour. La veille : modèles, vingt gibiers, sommeil. Le brouillon commence par cinq durées. Un anglais tordu mais solide fait très bien l’affaire.`,"dcg-ue-2-droit-des-affaires":`# Une personne que l’on ne croise jamais | 1
 
 Elle signe des contrats, possède des camions, paie des impôts et va au tribunal. Pourtant, personne ne l’a jamais croisée dans un couloir. Elle n’a ni visage ni anniversaire surprise. Cette personne, c’est la société. Le droit l’a inventée, et le monde des affaires ne s’en est jamais remis.
 
