@@ -13343,9 +13343,23 @@ Le dernier chapitre se lit debout, dans le couloir, avant d’entrer. Il tient d
 
 !retenir Votre copie a un seul lecteur, fatigué et bienveillant. Donnez-lui la forme de la société, la règle, les faits, la réponse. Il vous suivra.`,"dcg-ue-3-droit-social":`# Une histoire de force et de protection | 1
 
-En 1841, une loi française interdit de faire travailler les enfants de moins de huit ans dans les grandes usines. Huit ans. La loi choque les patrons de l’époque : on touche à leur liberté. Presque tout le droit du travail est là. D’un côté, celui qui possède la machine et commande. De l’autre, celui qui a besoin du salaire pour vivre. Entre les deux, une règle, parce que la force n’est pas égale.
+En 1841, une loi française interdit de faire travailler les enfants de moins de huit ans dans les grandes usines. Huit ans. La loi choque les patrons de l’époque : on touche à leur liberté. Presque tout le droit social est là. D’un côté, celui qui possède la machine et commande. De l’autre, celui qui a besoin du salaire pour vivre. Entre les deux, une règle, parce que la force n’est pas égale.
 
-!attention [Droit français] Ce livre suit les règles françaises vérifiées en décembre 2026. Les règles luxembourgeoises sont différentes : période d’essai, préavis, congés, salaire minimum. Ne mélangez pas les deux. Le jour de l’épreuve, on applique le droit en vigueur au 1er janvier de l’année.
+!attention [Droit français] Ce manuel suit les règles françaises vérifiées en décembre 2026 et le programme de l’UE 3 applicable à la session 2027. Les règles luxembourgeoises sont différentes : période d’essai, préavis, congés, salaire minimum. Ne mélangez pas les deux. Le jour de l’épreuve, on applique le droit en vigueur au 1er janvier de l’année.
+
+## Votre guide : la Jardinerie Les Tilleuls
+
+Près de Tours, une jardinerie emploie 52 salariés. Vous allez y passer tout ce livre.
+
+| Personne | Rôle |
+| **Claire** | Directrice. Elle a repris l’affaire de son grand-père et décide vite, parfois trop |
+| **Bilal** | Gestionnaire de paie et des ressources humaines. Il a une calculatrice et de la patience |
+| **Sonia** | Vendeuse au rayon des plantes |
+| **Marc** | Cariste : il conduit un chariot élévateur |
+| **Youssef** | Gardien de nuit |
+| **Nadège** | Élue du personnel et déléguée syndicale. Elle lit tout, même les notes de bas de page |
+
+À chaque chapitre, une histoire arrive. Une règle répond. Vous apprenez à dire laquelle.
 
 ## Sept dates pour comprendre
 
@@ -13360,6 +13374,22 @@ En 1841, une loi française interdit de faire travailler les enfants de moins de
 
 Chaque date a laissé une couche. Le Code du travail ressemble à une vieille maison : on a ajouté des pièces sans jamais tout refaire. C’est pour cela qu’il est si épais.
 
+## Deux droits sous le même toit
+
+Le **droit social** réunit deux matières.
+
+| | Droit du travail | Droit de la protection sociale |
+| La question | Que se doivent l’employeur et le salarié ? | Qui m’aide quand la vie dérape ? |
+| Exemples | Contrat, horaires, congés, licenciement | Maladie, accident, retraite, chômage |
+| Le livre | Code du travail | Code de la sécurité sociale |
+| L’acteur principal | L’employeur | La caisse |
+
+Les deux se croisent sans cesse. Une chute dans l’entrepôt touche le contrat, l’indemnité de la caisse, la sécurité et parfois le tribunal.
+
+### Individuel ou collectif ?
+
+Le droit du travail a lui aussi deux étages. Les **relations individuelles** lient un salarié et son employeur : un contrat, un salaire, un licenciement. Les **relations collectives** concernent le groupe : un syndicat, un accord, une grève. Pourquoi ce second étage ? Parce qu’un salarié seul pèse peu. Ensemble, ils négocient.
+
 ## Trois principes qui reviennent partout
 
 1. **On protège le plus faible.** En cas de doute sur une faute, le doute profite au salarié.
@@ -13370,24 +13400,37 @@ Si vous oubliez une règle le jour de l’épreuve, revenez à ces trois phrases
 
 !exemple [Le sac à main] Un magasin veut fouiller les sacs chaque soir. Est-ce permis ? La raison : des vols répétés. La mesure : une fouille visuelle, avec l’accord de la personne, qui peut demander un témoin. La limite : pas de fouille permanente « au cas où ». Raison, proportion : la réponse est trouvée sans apprendre un article.
 
-## Le travail et la vie
+## L’ordre public social
 
-Le **droit du travail** s’occupe de la relation avec l’employeur. Le **droit de la sécurité sociale** s’occupe des accidents de la vie. Les deux se croisent sans cesse : une chute dans l’entrepôt touche le contrat, l’indemnité de la caisse, la sécurité et parfois le tribunal.
+En droit des contrats, deux adultes peuvent presque tout prévoir. Pas ici. Le droit du travail pose un **minimum** auquel personne ne peut renoncer. On l’appelle l’**ordre public social**. On peut donner plus au salarié. On ne peut pas lui donner moins.
 
 ? Un salarié et son employeur sont tous deux d’accord pour renoncer aux congés payés, contre une prime. Est-ce valable ?
 + Non, le droit aux congés est d’ordre public
 ~ Oui, puisque les deux sont d’accord
 ~ Oui, si la prime est plus élevée
-> Le droit du travail protège le salarié, même contre son propre accord.
+> Le droit du travail protège le salarié, même contre son propre accord. Sans cette règle, chacun « accepterait » de renoncer le jour de l’embauche.
 
+## À qui s’applique ce droit ?
+
+Aux employeurs de droit privé et à leurs salariés, quelle que soit la taille de l’entreprise. Les **fonctionnaires**, eux, ont un statut à part : ils ne signent pas un contrat de travail. Certaines entreprises publiques mélangent les deux.
+
+?! Classez ces cinq situations : droit du travail individuel, droit du travail collectif, ou protection sociale. 1 : Sonia conteste son solde de congés. 2 : la caisse refuse de rembourser une cure. 3 : trois syndicats négocient l’ouverture du dimanche. 4 : Marc demande une rente après une blessure. 5 : Youssef reçoit un avertissement.
+> **1.** Individuel : un salarié et son employeur.
+> **2.** Protection sociale : le différend oppose un assuré et une caisse.
+> **3.** Collectif : la négociation concerne le groupe.
+> **4.** Protection sociale pour la rente. Le droit du travail revient si l’on parle de la sécurité de l’entrepôt.
+> **5.** Individuel : le pouvoir de sanctionner s’exerce sur une personne.
+
+= Droit social : Ensemble formé par le droit du travail et le droit de la protection sociale.
 = Ordre public social : Minimum de protection auquel personne ne peut renoncer.
 = Proportionnalité : Idée qu’une limite ne doit pas dépasser ce qui est nécessaire.
+= Relations collectives : Rapports entre l’employeur et le groupe des salariés, souvent par les syndicats et les élus.
 
 !retenir Protéger, regarder les faits, justifier et proportionner. Tout le reste est du détail, mais le détail rapporte des points.
 
 # Qui est vraiment mon patron ? | 1
 
-À la Jardinerie Les Tilleuls, près de Tours, cinq personnes arrosent, vendent et conseillent. Toutes portent le même tablier vert. Pourtant, elles n’ont pas le même statut. Claire, la directrice, le sait. Le juge, lui, regardera sous le tablier.
+À la jardinerie, cinq personnes arrosent, vendent et conseillent. Toutes portent le même tablier vert. Pourtant, elles n’ont pas le même statut. Claire le sait. Le juge, lui, regardera sous le tablier.
 
 ## Cinq tabliers verts
 
@@ -13398,25 +13441,54 @@ Le **droit du travail** s’occupe de la relation avec l’employeur. Le **droit
 | Karl, envoyé par une agence | Vient pour deux mois | Intérimaire, salarié de l’agence |
 | Rémi, « partenaire » | Un seul client, planning imposé, rappels à l’ordre | À requalifier ? |
 
-Rémi est le cas intéressant. Il facture chaque mois. Mais il n’a rien d’un chef d’entreprise : pas de clients, pas de choix, pas de risque.
+## Les trois morceaux du contrat de travail
 
-## Peser les indices
+Le Code du travail ne définit pas le contrat de travail. Ce sont les juges qui l’ont fait. Il faut trois éléments, **réunis**.
+
+%pyramide Les trois éléments : Subordination > Rémunération > Prestation de travail
+
+**Une prestation de travail.** On fait quelque chose pour l’autre : vendre, conduire, écrire, jouer la comédie. Même un jeu télévisé peut être du travail : en 2009, la Cour de cassation a jugé que des participants à une émission de téléréalité étaient salariés.
+
+**Une rémunération.** De l’argent, ou un avantage : un logement, des repas. Son nom importe peu.
+
+**Un lien de subordination.** C’est l’élément qui fait la différence. En 1996, la Cour de cassation l’a défini : travailler sous l’autorité d’un employeur qui a le pouvoir de donner des **ordres**, d’en **contrôler** l’exécution et de **sanctionner** les manquements.
+
+Ordres, contrôle, sanction. Trois mots à écrire dans chaque copie.
+
+## Le faisceau d’indices
+
+Personne n’écrit « je suis subordonné » sur son front. Le juge ramasse des **indices** et regarde ce qu’ils disent ensemble.
 
 %matrice La balance du juge : Ordres et sanctions = Indice très fort de salariat > Horaires imposés = Indice fort, surtout avec des contrôles > Un seul client = Indice faible, à compléter > Inscription au registre = Présomption d’indépendance, que les faits renversent
 
-## Le cas des plateformes
+| Indice de salariat | Indice d’indépendance |
+| Horaires et lieu imposés | Choix de son organisation |
+| Matériel fourni | Ses propres outils |
+| Rappels à l’ordre, sanctions | Discussion d’égal à égal |
+| Interdiction de se faire remplacer | Possibilité d’envoyer quelqu’un |
+| Paiement fixe à l’heure | Prix négocié, risque de perte |
+| Intégration dans une équipe | Plusieurs clients |
+
+Travailler dans un **service organisé** par quelqu’un d’autre est un indice, à condition que cette personne fixe seule les conditions de travail.
+
+## Le juge peut changer l’étiquette
+
+Le juge n’est pas lié par le nom donné au contrat. Il peut le **requalifier**.
+
+%flux Une requalification en cinq temps : Des faits > Une demande au juge > Un faisceau d’indices > Une décision > Salaires, congés, cotisations
+
+Qui peut la demander ? Le travailleur, devant les prud’hommes. L’Urssaf, pour réclamer les cotisations. Le procureur, pour travail dissimulé.
+
+| Conséquence de la requalification | Pour qui ? |
+| Rappel de salaires, heures supplémentaires, congés | Le travailleur |
+| Rupture jugée comme un licenciement sans cause | Le travailleur |
+| Indemnité de six mois de salaire si le travail a été volontairement dissimulé | Le travailleur |
+| Cotisations et majorations | L’Urssaf |
+| Amende, prison dans les cas graves | L’État |
+
+### Le cas des plateformes
 
 Un livreur à vélo choisit ses heures sur une application. Est-il libre ? La Cour de cassation a répondu en 2018, puis en 2020 : quand la plateforme suit le livreur en temps réel et peut le sanctionner, ou fixe seule les prix et les trajets, il peut s’agir d’un contrat de travail. Le mot « algorithme » n’efface pas la subordination. Il la rend seulement plus discrète.
-
-## Le dirigeant peut-il être salarié ?
-
-Oui, s’il remplit trois conditions : un **vrai travail** distinct de sa fonction de direction, un **salaire** séparé, et une **subordination** réelle. C’est impossible pour celui qui possède la majorité et décide de tout : on ne se commande pas soi-même.
-
-!exemple [Le directeur technique] Une SAS a un président et une directrice technique, associée à 10 %. Elle conçoit les produits, reçoit des consignes et rend des comptes. Elle peut avoir un contrat de travail pour ce poste. Si elle devient présidente et seule à décider, son contrat est en général suspendu.
-
-## Quand la frontière bouge
-
-%flux Une requalification en cinq temps : Des faits > Une demande aux prud’hommes > Un faisceau d’indices > Une décision > Salaires, congés, cotisations
 
 ? Aline, la paysagiste, travaille surtout pour la jardinerie cette année, mais elle refuse des missions et négocie ses tarifs. Quel est son statut le plus probable ?
 + Indépendante
@@ -13424,88 +13496,550 @@ Oui, s’il remplit trois conditions : un **vrai travail** distinct de sa foncti
 ~ Stagiaire
 > La dépendance économique ne suffit pas. Elle garde sa liberté d’organisation.
 
-?! Rémi demande au juge de reconnaître un contrat de travail. Rédigez l’application de la règle, en quatre lignes.
-> Rémi fournit un travail et reçoit un paiement. Reste la subordination.
-> Il reçoit un planning imposé : l’entreprise organise son temps. Il a reçu des rappels à l’ordre : elle contrôle et sanctionne. Il n’a aucun autre client.
-> Réunis, ces indices caractérisent un lien de subordination.
-> La relation doit être requalifiée en contrat de travail, malgré les factures et l’inscription au registre.
+?! Rémi facture chaque mois la jardinerie. Il reçoit son planning le dimanche soir. Quand il refuse un samedi, Claire lui envoie un « dernier rappel ». Il porte le tablier, utilise les outils de la maison et n’a pas d’autre client. Il est inscrit comme micro-entrepreneur. Rédigez l’application de la règle.
+> **Les deux premiers éléments.** Rémi fournit un travail et reçoit un paiement. Reste la subordination.
+> **Les ordres.** Il reçoit un planning imposé : l’entreprise organise son temps.
+> **Le contrôle et la sanction.** Le « dernier rappel » après un refus montre qu’elle surveille et menace.
+> **Les indices complémentaires.** Matériel fourni, tablier commun, un seul client. Aucun ne suffit seul, mais tous vont dans le même sens.
+> **L’inscription.** Elle crée une présomption d’indépendance, que ces faits renversent.
+> **Conclusion.** Le contrat doit être requalifié en contrat de travail.
 
+?! Un professeur de yoga vient trois heures par semaine dans une salle de sport. Il choisit ses exercices, fixe son tarif, se fait remplacer quand il veut et donne des cours dans quatre autres salles. La salle impose l’horaire, car elle doit remplir son planning. Est-il salarié ?
+> **Travail et rémunération.** Oui.
+> **Subordination.** L’horaire est imposé, mais il vient du planning de la salle, pas d’un pouvoir de direction. Il garde le contenu, le prix, le remplacement et sa clientèle. Aucune sanction n’est évoquée.
+> **Conclusion.** Les indices d’indépendance dominent. Il n’est pas salarié, sauf si d’autres faits montrent un contrôle réel.
+
+= Contrat de travail : Accord par lequel une personne travaille pour une autre, sous son autorité, contre une rémunération.
+= Subordination : Situation de celui qui reçoit des ordres, est contrôlé et peut être sanctionné.
 = Faisceau d’indices : Ensemble de faits qui, réunis, prouvent une situation.
+= Requalification : Décision du juge qui rend à un contrat son vrai nom.
+
+!retenir La question n’est jamais « comment s’appelle le contrat ? », mais « qui donne les ordres, qui contrôle, qui sanctionne ? ».
+
+# Ni vraiment dedans, ni vraiment dehors | 1
+
+Le samedi, Mme Lefort vient arroser les orchidées, « pour le plaisir ». Elle a 71 ans et ne demande rien. Un jour, Claire lui donne un planning et un badge. Bilal lève les yeux de ses bulletins. « Attention. Le plaisir vient d’avoir des horaires. »
+
+## Le bénévole
+
+Le **bénévole** aide sans être payé et sans être obligé. On le trouve dans les associations. Il peut être remboursé de ses frais **réels**, avec des justificatifs.
+
+Il devient un salarié déguisé si deux choses apparaissent : une contrepartie, même appelée « petit merci », et des ordres. Dans une entreprise commerciale, le vrai bénévolat est presque impossible : elle gagne de l’argent grâce à ce travail.
+
+## Le prestataire de services
+
+Le **prestataire** indépendant vend un résultat. Il facture. Il paie ses propres cotisations. S’il perd de l’argent, c’est son problème. La loi présume son indépendance quand il est inscrit à un registre, mais les faits peuvent renverser cette présomption.
+
+| | Salarié | Prestataire | Bénévole |
+| Qui organise le travail ? | L’employeur | Lui-même | Lui-même, dans un cadre |
+| Que reçoit-il ? | Un salaire | Un prix | Rien, sauf ses frais |
+| Quel document ? | Un bulletin de paie | Une facture | Aucun, ou une charte |
+| Quelle protection ? | Code du travail et régime général | Le contrat et son propre régime | L’assurance de l’association |
+
+L’épreuve demande de les **distinguer** du salarié. Leur statut détaillé n’est pas au programme.
+
+## Le stagiaire
+
+Tom a une **convention** signée par trois : lui, son école, la jardinerie. Il est là pour apprendre, pas pour remplacer Sonia. À partir de deux mois de présence, il reçoit une **gratification** minimale. S’il occupe un poste de travail comme un salarié, seul à la caisse tout l’été, le contrat peut être requalifié.
+
+## Le dirigeant peut-il être salarié ?
+
+Oui, s’il remplit trois conditions :
+
+1. un **vrai travail** technique, distinct de sa fonction de direction ;
+2. un **salaire** séparé ;
+3. une **subordination** réelle envers la société.
+
+C’est impossible pour celui qui possède la majorité et décide de tout : on ne se commande pas soi-même.
+
+!exemple [La directrice technique] Une SAS a un président et une directrice technique, associée à 10 %. Elle conçoit les produits, reçoit des consignes et rend des comptes. Elle peut avoir un contrat de travail pour ce poste. Si elle devient présidente et seule à décider, son contrat est en général suspendu.
+
+## Le travail en famille
+
+Un conjoint qui aide régulièrement dans l’entreprise doit choisir un statut : salarié, associé ou **conjoint collaborateur**. Rester « celui qui donne un coup de main » pendant vingt ans ne crée ni salaire ni retraite. La loi veut éviter ces fins amères.
+
+Entre parents et amis, l’**entraide** ponctuelle reste permise. Aider son frère à déménager son magasin un dimanche n’est pas un contrat de travail. Tenir sa caisse tous les samedis, si.
+
+## Le salarié à deux maisons
+
+Karl, l’intérimaire, travaille aux Tilleuls mais son employeur est l’**agence**. Trois personnes, deux contrats. Le chapitre 48 l’explique, avec un cousin : le **portage salarial**.
+
+? Une association verse chaque mois 300 € « de remerciement » à un entraîneur qui suit un planning obligatoire et peut être écarté en cas d’absence. Quel est le risque ?
++ La requalification en contrat de travail
+~ Aucun, c’est une association
+~ Aucun, la somme est faible
+> Travail, rémunération, ordres et sanction : les trois éléments sont réunis. La nature de l’employeur ne change rien.
+
+?! Claire veut continuer à recevoir Mme Lefort le samedi. Que peut-elle faire, et que doit-elle éviter ?
+> **Le danger.** La jardinerie est une entreprise commerciale. Un planning, un badge et des consignes créent une subordination. Une remise sur ses achats pourrait être vue comme une rémunération.
+> **À éviter.** Lui confier un poste, des horaires, des ordres. Même si elle est d’accord : on ne renonce pas au Code du travail.
+> **Les solutions.** L’embaucher à temps partiel, en vérifiant les règles de sa retraite. Ou lui laisser son plaisir de cliente : elle regarde, elle conseille ses amies, mais elle n’arrose plus.
+
+?! Hugo, étudiant, fait un « stage » de cinq mois dans un hôtel. Il tient l’accueil seul la nuit, comme les autres réceptionnistes. Sa convention parle de « découverte des métiers ». Il reçoit la gratification minimale. Que peut-il demander ?
+> **Règle.** Un stage sert à la formation. Il ne peut pas servir à exécuter une tâche régulière correspondant à un poste permanent.
+> **Application.** Hugo travaille seul, la nuit, comme les salariés : il occupe un poste. Personne ne le forme pendant ces heures.
+> **Conclusion.** Il peut demander la requalification en contrat de travail, avec un rappel de salaire sur la base du salaire des réceptionnistes, les majorations de nuit et les congés.
+
+= Bénévole : Personne qui aide librement, sans être payée.
+= Prestataire : Professionnel indépendant qui vend un service et facture.
+= Gratification de stage : Somme minimale due à un stagiaire au-delà de deux mois.
 = Mandat social : Fonction de dirigeant, différente d’un contrat de travail.
+= Conjoint collaborateur : Statut de l’époux qui participe régulièrement à l’entreprise sans salaire.
 
-!retenir La question n’est jamais « comment s’appelle le contrat ? », mais « qui décide, chaque matin, de ce que je fais ? ».
+!retenir Remercier quelqu’un ne coûte rien. Lui donner un planning, un badge et des ordres, c’est l’embaucher.
 
-# La sécurité sociale de poche | 1
+# La grande tirelire commune | 1
 
-Sonia se réveille avec 39 °C de fièvre. Trois jours plus tard, Marc se coince le pied sous une palette. Même absence, douze jours chacun. Mais pas le même argent. Bilal, le gestionnaire de paie, explique la différence avec une calculatrice.
+1945. La France est en ruines. Un haut fonctionnaire, Pierre Laroque, reçoit une mission : créer une protection pour tous. Son idée tient dans une phrase : chacun verse selon ses moyens, chacun reçoit selon ses besoins. Quatre-vingts ans plus tard, la carte verte dans votre poche vient de là.
 
-## Deux salaires, un même calcul
+## Trois mots en U
 
-Sonia et Marc gagnent 2 190 € brut par mois.
+| Principe | L’idée de 1945 | La réalité d’aujourd’hui |
+| **Unité** | Une seule organisation pour tous | Plusieurs régimes ont survécu |
+| **Universalité** | Couvrir toute la population | Presque atteinte pour la santé et la famille |
+| **Uniformité** | Les mêmes prestations pour tous | Des différences restent, surtout pour la retraite |
 
-## Sonia, maladie ordinaire
+Un quatrième mot les tient ensemble : la **solidarité**. Les bien portants paient pour les malades, les actifs pour les retraités, les célibataires pour les familles.
 
-| Étape | Calcul | Résultat |
-| Salaire journalier | 3 × 2 190 ÷ 91,25 | 72,00 € |
-| Indemnité de la caisse | 50 % de 72 | 36,00 € par jour |
-| Jours payés | 12 − 3 jours de carence | 9 jours |
-| **Versé par la caisse** | 9 × 36 | **324 €** |
-| Complément de l’employeur, dès le 8e jour | 5 × (90 % × 72 − 36) | 144 € |
+## Les risques couverts
 
-Avec un an d’ancienneté, elle touche donc 468 € pour douze jours. Beaucoup de conventions collectives sont plus généreuses.
+Un **risque social** est un événement qui prive une personne de revenus ou augmente ses dépenses.
 
-## Marc, accident du travail
+| Branche | Risques | Qui s’en occupe ? |
+| **Maladie** | Maladie, maternité, invalidité, décès | Caisse nationale et caisses primaires, les CPAM |
+| **Accidents du travail** | Accident, trajet, maladie professionnelle | Les mêmes caisses |
+| **Vieillesse** | Retraite de base | Assurance retraite |
+| **Famille** | Enfants, logement | Caisses d’allocations familiales |
+| **Autonomie** | Grand âge, handicap | Créée en 2020 |
+| Recouvrement | Encaisser les cotisations | **Urssaf** |
 
-| Étape | Calcul | Résultat |
-| Salaire journalier | 2 190 ÷ 30,42 | 71,99 € |
-| Indemnité, 28 premiers jours | 60 % | 43,19 € par jour |
-| Jours payés | Pas de carence | 12 jours |
-| **Versé par la caisse** | 12 × 43,19 | **518,28 €** |
+Et le **chômage** ? Il ne fait pas partie de la sécurité sociale. Il est né d’un accord entre patrons et syndicats en 1958. L’Unédic fixe et gère, France Travail verse. Même logique d’assurance, autre maison.
 
-À partir du 29e jour, l’indemnité passe à 80 %. Et Marc ne peut pas être licencié pour cette absence.
+## Les régimes
 
-!attention [Du nouveau] Depuis le 1er septembre 2026, un premier arrêt maladie ne dépasse pas 31 jours en principe, et chaque prolongation 62 jours. Pour un accident survenu à partir du 1er janvier 2027, les indemnités sont limitées à quatre ans.
+Le régime dépend du **métier**, pas du choix de la personne.
 
-## Pourquoi la définition d’un accident compte
+%matrice Quatre grandes familles : Régime général = Les salariés du privé > Assimilés salariés = Présidents de SAS, gérants minoritaires de SARL > Régime agricole = La MSA, pour l’agriculture > Indépendants = Artisans, commerçants, libéraux
 
-Un **accident du travail** est un événement soudain, arrivé à cause ou à l’occasion du travail, qui cause une lésion. S’il arrive au temps et au lieu du travail, il est **présumé** professionnel. C’est la caisse ou l’employeur qui doit prouver le contraire.
+Les **assimilés salariés** ne sont pas salariés au sens du Code du travail. Mais la loi les rattache au régime général. Ils ont la maladie et la retraite. Ils n’ont pas l’assurance chômage.
 
-L’**accident de trajet** arrive entre la maison et le travail. Il donne les mêmes soins et indemnités, mais pas la même protection contre le licenciement.
+### S’affilier
 
-La **maladie professionnelle** s’installe avec le temps. Elle figure dans un tableau officiel, ou se prouve au cas par cas.
+L’affiliation au régime général est **obligatoire** pour toute personne qui travaille sous l’autorité de quelqu’un, quels que soient l’âge, la nationalité, le montant ou la forme de la rémunération. L’employeur s’en occupe : c’est le rôle de la **déclaration préalable à l’embauche**, faite avant que le salarié prenne son poste.
 
-## La faute inexcusable
+Depuis 2016, la **protection universelle maladie** garantit la prise en charge des soins à toute personne qui travaille ou réside en France de façon stable. Perdre son emploi ne fait plus perdre la carte verte.
 
-Si l’employeur connaissait le danger, ou aurait dû le connaître, et n’a rien fait, il commet une **faute inexcusable**. La victime reçoit une rente plus forte et une réparation plus complète. L’employeur finit par payer.
+## Qui paie ?
 
-? Sonia glisse dans l’escalier de la jardinerie, à 10 h, en portant un pot. Qui doit prouver que l’accident est lié au travail ?
-+ Personne : il est présumé, car il arrive au temps et au lieu du travail
-~ Sonia, avec deux témoins
-~ L’employeur, avant de déclarer
-> La présomption protège la victime. L’employeur peut émettre des réserves, mais il déclare.
+%barres Trois sources, dans l’esprit : Cotisations sur les salaires 50 % > CSG 20 % > Impôts et taxes 30 %
 
-## Quand la mutuelle entre en jeu
+Ces parts sont arrondies et varient chaque année. Retenez l’ordre d’idée : les cotisations ne suffisent plus, l’impôt a pris une grande place. Chaque automne, le Parlement vote une **loi de financement de la sécurité sociale**.
 
-La caisse rembourse une partie des soins. La **mutuelle** complète. L’entreprise doit la proposer et en payer au moins la moitié. Le salarié qui part la garde gratuitement pendant un temps, au plus douze mois, s’il touche le chômage. On parle de **portabilité**.
+| Prélèvement | Qui le paie ? | Sert à |
+| Cotisations salariales | Le salarié, retenues sur son salaire | Retraite surtout |
+| Cotisations patronales | L’employeur, en plus du salaire | Maladie, famille, retraite, accidents |
+| **CSG** et CRDS | Presque tous les revenus | Financer la protection de tous et la dette |
 
-?! Un salarié gagne 1 825 € brut par mois depuis plusieurs mois. Il est malade dix jours. Calculez l’indemnité totale de la caisse.
-> Salaire journalier : 3 × 1 825 ÷ 91,25 = 60 €.
-> Indemnité : 50 % de 60 = 30 € par jour.
-> Trois jours de carence : 7 jours payés. Total : 210 €.
+La cotisation **accidents du travail** est particulière : elle est payée par l’employeur seul, et son taux dépend du danger du métier et du nombre d’accidents. Une entreprise prudente paie moins.
 
-= Accident de trajet : Accident entre le domicile et le lieu de travail.
-= Faute inexcusable : Faute de l’employeur qui connaissait le danger et n’a pas agi.
-= Portabilité : Maintien gratuit et temporaire de la mutuelle après le départ.
+!exemple [Le plafond] Certaines cotisations ne se calculent que sur une partie du salaire. Cette limite est le **plafond de la sécurité sociale** : 48 900 € par an en 2027, soit 4 075 € par mois. Il sert aussi à limiter des indemnités. Vous le croiserez souvent.
 
-!retenir Maladie : trois jours sans rien, puis la moitié. Accident du travail : tout de suite, 60 % puis 80 %.
+? Un président de SAS rémunéré perd son mandat. À quoi a-t-il droit ?
++ À la couverture maladie, mais pas à l’assurance chômage
+~ Au chômage, puisqu’il cotise au régime général
+~ À rien
+> Il est assimilé salarié pour la sécurité sociale. L’assurance chômage suppose un contrat de travail.
+
+?! Un restaurateur dit à un serveur étudiant : « Tu as la mutuelle de tes parents et tu ne viens que deux soirs par semaine. Pas besoin de te déclarer. » Corrigez les trois erreurs.
+> **La durée.** L’affiliation est obligatoire dès la première heure travaillée sous l’autorité d’un employeur. Deux soirs suffisent.
+> **La mutuelle.** Elle complète la sécurité sociale. Elle ne la remplace pas et ne couvre pas un accident du travail comme la caisse.
+> **La déclaration.** Elle est faite avant la prise de poste. Son absence volontaire est du travail dissimulé.
+> **Le risque.** Si le serveur se brûle en cuisine, la caisse le soignera et se retournera contre le restaurateur.
+
+= Risque social : Événement qui fait perdre un revenu ou augmente les dépenses d’une personne.
+= Assimilé salarié : Dirigeant rattaché au régime général sans être titulaire d’un contrat de travail.
+= Urssaf : Organisme qui encaisse les cotisations et les contrôle.
+= Plafond de la sécurité sociale : Montant de référence qui limite certaines cotisations et prestations.
+= CSG : Contribution payée sur presque tous les revenus pour financer la protection sociale.
+
+!retenir Unité, universalité, uniformité : l’idéal. Régime général, assimilés, agricoles, indépendants : la réalité. Et l’on s’affilie parce que l’on travaille, pas parce que l’on veut.
+
+# La deuxième couche | 1
+
+Sonia casse ses lunettes entre deux bacs de lavande. Prix : 240 €. La sécurité sociale rembourse quelques centimes. « C’est tout ? » Bilal sourit et sort un autre papier. « Ça, c’est la première couche. Il y en a une deuxième. »
+
+## Trois couches de protection
+
+%pyramide Du bas vers le haut : Épargne personnelle > Complémentaires > Régimes de base
+
+1. Les **régimes de base** : obligatoires pour tous.
+2. Les **complémentaires** : certaines obligatoires, d’autres facultatives.
+3. L’**épargne personnelle** : chacun fait comme il peut.
+
+## La complémentaire santé
+
+On dit souvent « la mutuelle ». Depuis 2016, tout employeur du secteur privé doit proposer une **couverture collective** des frais de santé à ses salariés, quelle que soit la taille de l’entreprise.
+
+| Point | Règle |
+| Qui est couvert ? | Tous les salariés, dès l’embauche |
+| Qui paie ? | L’employeur au moins **la moitié** |
+| Que couvre-t-elle ? | Au moins un panier minimal : soins, hôpital, dentaire, optique |
+| Peut-on refuser ? | Oui, dans certains cas : déjà couvert par son conjoint, contrat court, temps très partiel |
+| Comment la met-on en place ? | Accord collectif, vote des salariés, ou décision écrite de l’employeur |
+
+Le refus se fait **par écrit**. Un salarié qui ne répond rien est couvert.
+
+## La prévoyance
+
+La complémentaire santé paie des soins. La **prévoyance** remplace un revenu : arrêt long, invalidité, décès. Elle n’est pas obligatoire pour tout le monde. Mais elle l’est souvent par la convention collective, et pour les **cadres**, l’employeur doit financer une garantie, en priorité pour le décès.
+
+!attention [Ce que risque l’employeur] Un employeur qui oublie de mettre en place une prévoyance prévue par sa branche prend la place de l’assureur. En cas de décès, il peut devoir payer lui-même le capital à la famille. Pour une petite entreprise, c’est la faillite.
+
+## La retraite complémentaire
+
+La retraite de base ne suffit pas à garder son niveau de vie. Tous les salariés du privé cotisent aussi, **obligatoirement**, à l’**Agirc-Arrco**. Ce régime fonctionne par **points** : chaque cotisation en achète. Le jour de la retraite, on multiplie les points par la valeur du point.
+
+| | Retraite de base | Retraite complémentaire |
+| Obligatoire ? | Oui | Oui |
+| Comment compte-t-on ? | En trimestres et en salaire moyen | En points |
+| Qui gère ? | L’Assurance retraite | Les syndicats et les patrons, ensemble |
+
+Certaines entreprises ajoutent une troisième couche : la **retraite supplémentaire**. Elle est facultative.
+
+## La portabilité
+
+Un salarié quitte l’entreprise et touche le chômage. Il garde gratuitement la complémentaire santé et la prévoyance pendant la durée de son indemnisation, au plus la durée de son dernier contrat, dans la limite de **douze mois**. On appelle cela la **portabilité**. Une exception : la faute lourde.
+
+| Durée du dernier contrat | Portabilité au plus |
+| Cinq mois | Cinq mois |
+| Trois ans | Douze mois |
+
+? Marc quitte la jardinerie après sept mois de contrat, par une rupture conventionnelle, et touche le chômage. Combien de temps garde-t-il la mutuelle gratuitement ?
++ Sept mois au plus
+~ Douze mois
+~ Il la perd le jour du départ
+> La durée suit celle du dernier contrat, sans dépasser douze mois, et s’arrête si le chômage s’arrête.
+
+?! Une entreprise de 6 salariés n’a pas de complémentaire santé. Le patron dit : « Nous sommes trop petits. Et de toute façon, Léa est couverte par son mari. » Que lui répondez-vous ?
+> **La taille.** L’obligation vise tous les employeurs privés, dès le premier salarié.
+> **Léa.** Elle peut demander par écrit à être dispensée, si elle est couverte comme ayant droit par un contrat collectif obligatoire. Mais c’est à elle de choisir, pas au patron. Et les cinq autres salariés restent sans protection.
+> **Le risque.** Un salarié peut demander aux prud’hommes le remboursement des frais qui auraient été pris en charge, et l’Urssaf peut vérifier le dispositif.
+> **Le conseil.** Mettre vite en place un contrat par une décision écrite remise à chacun, avec au moins la moitié payée par l’employeur.
+
+?! Sonia, qui travaille à la jardinerie depuis deux ans, est licenciée. Elle touche le chômage pendant cinq mois, puis retrouve un emploi. Pendant combien de temps profite-t-elle de la portabilité ? Et si elle avait démissionné sans droit au chômage ?
+> **Règle.** Le maintien dure autant que l’indemnisation du chômage, au plus la durée du dernier contrat, et douze mois au maximum.
+> **Application.** Deux ans de contrat : plafond de douze mois. Mais l’indemnisation s’arrête après cinq mois.
+> **Conclusion.** Cinq mois. Sans droit au chômage, pas de portabilité : elle pourrait seulement demander à garder un contrat individuel, en le payant.
+
+= Complémentaire santé : Contrat qui paie ce que la sécurité sociale ne rembourse pas.
+= Prévoyance : Garantie qui remplace un revenu en cas d’arrêt long, d’invalidité ou de décès.
+= Agirc-Arrco : Régime obligatoire de retraite complémentaire des salariés du privé, par points.
+= Portabilité : Maintien gratuit et temporaire des garanties après le départ.
+= Panier minimal : Liste des soins que toute complémentaire collective doit au moins couvrir.
+
+!retenir La sécurité sociale rembourse, la complémentaire complète, la prévoyance remplace. L’employeur paie au moins la moitié de la deuxième.
+
+# D’où viennent les règles ? | 1
+
+Nadège, la déléguée syndicale, pose cinq livres sur la table de réunion. Une charte européenne, le Code du travail, une grosse convention collective, un accord d’entreprise de huit pages, et le contrat de Sonia. « Lequel est le bon ? » demande Claire. « Tous. »
+
+## La pyramide
+
+%pyramide Du plus fort au plus proche : Constitution et traités > Lois et règlements > Conventions et accords > Règles de l’entreprise > Contrat de travail
+
+L’image aide, mais elle trompe un peu. En droit du travail, le texte du bas peut parfois passer devant celui du haut. Le chapitre 9 dira quand.
+
+## Les sources internationales
+
+### L’Organisation internationale du travail
+
+L’**OIT** réunit des États, des employeurs et des syndicats. Elle écrit des **conventions**. Un pays qui les ratifie doit les respecter. En 2008, la France a dû abandonner un contrat spécial de deux ans pour les petites entreprises : on pouvait y licencier sans motif, et la Cour de cassation l’a jugé contraire à une convention de l’OIT.
+
+### L’Europe, deux fois
+
+| | Union européenne | Conseil de l’Europe |
+| Les textes | Règlements et **directives** | Convention des droits de l’homme, Charte sociale |
+| Le juge | Cour de justice, à **Luxembourg** | Cour européenne des droits de l’homme, à **Strasbourg** |
+| Ce qu’elle apporte | Congés, durée maximale, égalité, transferts d’entreprise | Vie privée, liberté d’expression, procès équitable |
+
+Un **règlement** s’applique directement. Une **directive** fixe un but : chaque pays la traduit dans sa loi.
+
+!exemple [La directive en retard] Une directive européenne sur la **transparence des salaires** devait être traduite avant le 7 juin 2026. À la fin de l’année 2026, le projet de loi français était encore au Sénat. Il prévoit d’interdire de demander à un candidat son ancien salaire, et de lui annoncer une fourchette. Regardez où il en est avant votre épreuve.
+
+La directive sur le temps de travail a déjà changé la vie de Sonia. Grâce à elle, les juges puis la loi du 22 avril 2024 ont reconnu que l’on gagne des congés pendant un arrêt maladie.
+
+## Les sources nationales
+
+### La Constitution
+
+Son préambule cite le droit de **grève**, la liberté **syndicale**, le droit de participer, par ses délégués, à la gestion de l’entreprise.
+
+### La loi et le règlement
+
+La **loi** fixe les principes. Le **décret** donne les détails : combien d’heures, quel délai. Dans le Code du travail, les articles commencent par **L** pour la loi, **R** ou **D** pour les décrets.
+
+### La jurisprudence
+
+La **chambre sociale** de la Cour de cassation dit comment comprendre la loi. Elle compte beaucoup ici : c’est elle qui a défini la subordination ou la clause de non-concurrence. Un arrêt peut changer une paie du jour au lendemain.
+
+!attention [Lire une décision] « Soc., 10 septembre 2025, n° 23-14.455 » se lit ainsi : chambre sociale, date, numéro du dossier. Le jour de l’épreuve, on ne vous demande pas le numéro. On vous demande la règle, le raisonnement et la portée.
+
+## Les sources professionnelles
+
+Elles sont écrites par ceux qui travaillent, et non par l’État.
+
+- La **convention collective** traite de toutes les conditions d’emploi d’un secteur.
+- L’**accord collectif** traite d’un ou de quelques sujets.
+- L’**usage**, l’**engagement unilatéral** et le **règlement intérieur** naissent dans l’entreprise.
+
+Le chapitre suivant ouvre ces trois derniers.
+
+## Le contrat
+
+C’est la source la plus proche. Il peut améliorer la situation du salarié. Il ne peut pas descendre sous le minimum.
+
+? Une directive européenne n’a pas été traduite à temps en droit français. Un salarié d’une entreprise privée veut l’utiliser directement contre son employeur. Que faut-il savoir ?
++ En principe, il ne peut pas l’opposer directement à une personne privée, mais le juge lit la loi française à sa lumière
+~ Il peut toujours l’appliquer directement
+~ Une directive ne sert à rien
+> Une directive s’adresse aux États. Le juge interprète donc la loi française dans son sens. C’est ainsi que les congés payés ont évolué.
+
+?! Pour chaque règle, dites d’où elle vient probablement. 1 : le droit de grève. 2 : la durée du préavis d’un cadre du commerce, quatre mois. 3 : la fermeture à 16 heures la veille de Noël, sans texte. 4 : la définition de la subordination. 5 : onze heures de repos entre deux jours de travail. 6 : 2 190 € brut pour Sonia.
+> **1.** La Constitution, dans son préambule.
+> **2.** Une convention collective de branche : la loi ne prévoit que deux mois.
+> **3.** Un usage de l’entreprise.
+> **4.** La jurisprudence de la Cour de cassation.
+> **5.** La loi, qui traduit une directive européenne.
+> **6.** Le contrat, au-dessus du minimum légal et de celui de la branche.
+
+= Directive : Texte européen qui fixe un but, que chaque État traduit dans sa loi.
+= OIT : Organisation internationale du travail, qui écrit des conventions sur les droits des travailleurs.
+= Convention collective : Texte négocié qui règle l’ensemble des conditions de travail d’un secteur.
+= Chambre sociale : Partie de la Cour de cassation qui juge les affaires de travail et de sécurité sociale.
+
+!retenir L’Europe donne l’élan, la loi pose le minimum, la branche adapte, l’entreprise précise, le contrat améliore. Et le juge explique.
+
+# Les règles nées dans l’entreprise | 1
+
+Depuis douze ans, chaque vendredi avant Pâques, la jardinerie ferme à 16 heures, sans perte de salaire. Personne ne l’a jamais écrit. Cette année, Claire veut rester ouverte jusqu’à 19 heures. « C’était un cadeau de mon grand-père. J’arrête quand je veux. » Bilal toussote.
+
+## L’usage
+
+Un **usage** est un avantage donné régulièrement, sans texte. Il devient obligatoire s’il réunit trois qualités.
+
+| Qualité | Question | La fermeture de Pâques |
+| **Généralité** | Pour tous, ou pour une catégorie entière ? | Oui, tout le magasin |
+| **Constance** | Plusieurs fois, régulièrement ? | Oui, douze ans |
+| **Fixité** | Selon une règle stable, sans caprice ? | Oui, toujours 16 heures |
+
+Une prime versée deux fois, de montants différents, selon l’humeur du patron, n’est pas un usage.
+
+## L’engagement unilatéral
+
+L’employeur annonce lui-même un avantage : une note de service, une déclaration devant le CSE. « Chaque salarié recevra un bon de 50 € à Noël. » Il s’est engagé seul. Il est tenu.
+
+L’**accord atypique** lui ressemble. C’est un texte signé avec des élus qui n’avaient pas le pouvoir de signer un vrai accord collectif. Les juges le traitent comme un engagement unilatéral.
+
+## Mettre fin à un avantage
+
+On ne coupe pas un usage du jour au lendemain. C’est la **dénonciation**, en trois étapes.
+
+%flux Dénoncer un usage : Informer le CSE > Écrire à chaque salarié concerné > Laisser un délai suffisant pour négocier > L’avantage disparaît
+
+Si une étape manque, l’usage continue. Claire devra donc fermer à 16 heures cette année encore, si elle s’y prend une semaine avant.
+
+Combien de temps ? La loi ne le dit pas. Trois mois est une durée souvent admise. Le délai dépend de l’importance de l’avantage.
+
+Si un **accord collectif** est signé sur le même sujet, il remplace l’usage, sans dénonciation.
+
+Un usage n’entre pas dans le contrat de travail. Le salarié ne peut donc pas dire : « C’est dans mon contrat, vous avez besoin de mon accord. »
+
+## Le règlement intérieur
+
+C’est le seul texte que l’employeur écrit seul et qui s’impose à tous comme une loi. Il est **obligatoire** dès que l’entreprise a **50 salariés** pendant douze mois de suite. En dessous, il est possible.
+
+### Ce qu’il doit contenir
+
+- Les mesures de **santé** et de **sécurité**.
+- Les règles de **discipline** : nature et échelle des **sanctions**.
+- Le rappel des **droits de la défense** du salarié.
+- Les règles sur le **harcèlement** moral et sexuel et les agissements sexistes.
+- L’existence de la protection des **lanceurs d’alerte**.
+
+### Ce qu’il ne peut pas contenir
+
+| Clause | Valable ? |
+| « Fouille des sacs à tout moment » | Non, trop large |
+| « Interdiction de discuter en rayon » | Non, atteinte excessive |
+| « Retenue de 20 € par retard » | Non, les amendes sont interdites |
+| « Test d’alcool pour les caristes » | Oui, si le poste est dangereux et si l’on peut contester |
+| « Embauche réservée aux moins de 40 ans » | Non, discrimination |
+| « Neutralité politique et religieuse au contact des clients » | Oui, sous conditions strictes : règle générale, justifiée et proportionnée |
+
+Toute limite à une liberté doit être **justifiée** par la tâche et **proportionnée** au but. Le conseil est toujours le même.
+
+### La procédure
+
+1. Consulter le **CSE**.
+2. Transmettre le texte à l’**inspection du travail**, qui peut demander de retirer une clause.
+3. Le porter à la connaissance des salariés.
+4. Attendre **un mois** après ces formalités avant de l’appliquer.
+
+Avant mai 2026, il fallait aussi le déposer au greffe des prud’hommes. La loi de simplification du 26 mai 2026 a supprimé cette étape.
+
+Un règlement qui n’a pas suivi cette procédure ne peut pas servir à punir.
+
+### Et les notes de service ?
+
+Une note qui crée des obligations générales et permanentes sur la discipline ou la sécurité est une **annexe** du règlement intérieur. Elle suit la même procédure. Changer la couleur du papier ne change pas la règle.
+
+? Une entreprise de 80 salariés n’a pas de règlement intérieur. Elle met Marc à pied trois jours. La sanction est-elle valable ?
++ Non, une mise à pied doit être prévue par le règlement, avec sa durée maximale
+~ Oui, le directeur a toujours ce pouvoir
+~ Oui, si Marc reconnaît les faits
+> Dans une entreprise qui doit avoir un règlement, seule une sanction prévue par ce texte est possible. Le licenciement, lui, vient de la loi.
+
+?! Chaque année depuis 2015, les vendeurs, et eux seuls, reçoivent une prime de juin égale à 40 % de leur salaire de mai. En avril 2027, la direction annonce à l’oral, lors d’un pot de départ, que « la prime, c’est fini ». Marc, cariste, réclame aussi la prime. Répondez aux deux camps.
+> **Les vendeurs.** Général : toute une catégorie. Constant : chaque année depuis 2015. Fixe : toujours 40 % du salaire de mai. C’est un usage obligatoire.
+> **La suppression.** Il fallait informer le CSE, écrire à chaque vendeur et laisser un délai suffisant. Une annonce à un pot de départ, deux mois avant, ne remplit aucune des conditions. La prime de juin 2027 est due.
+> **Marc.** L’usage vise les vendeurs. Il ne peut pas l’invoquer directement. Mais il peut demander pourquoi : une différence entre salariés doit reposer sur des raisons objectives liées au travail. Si la direction n’en donne aucune, il a un argument.
+
+= Usage : Avantage général, constant et fixe donné sans texte, qui devient obligatoire.
+= Engagement unilatéral : Promesse de l’employeur, faite seul, qui l’oblige.
+= Dénonciation : Procédure par laquelle on met fin à un usage ou à un accord.
+= Règlement intérieur : Texte écrit par l’employeur sur la sécurité et la discipline.
+= Note de service : Document interne qui, s’il crée une règle permanente, suit le régime du règlement intérieur.
+
+!retenir Général, constant, fixe : le cadeau devient une dette. Et pour l’arrêter, on informe, on écrit, on attend.
+
+# La vie d’un accord collectif | 1
+
+Un accord collectif a une vie, comme nous. Il naît d’une signature, il grandit quand on l’étend, il change d’avis, il vieillit. Et quand on veut le tuer, il survit encore quinze mois. Suivons celui de la jardinerie, né un mardi de novembre, entre deux cafés froids.
+
+## Trois étages
+
+| Niveau | Nom | Qui signe ? |
+| National | **ANI**, accord national interprofessionnel | Grandes confédérations de patrons et de syndicats |
+| Secteur | Accord de **branche**, convention collective | Organisations de la profession |
+| Maison | Accord d’**entreprise**, de groupe ou d’établissement | Employeur et syndicats de l’entreprise |
+
+Un ANI sert souvent de brouillon à la loi. La rupture conventionnelle est née d’un ANI de janvier 2008. L’entretien de parcours professionnel, d’un accord repris par une loi d’octobre 2025.
+
+## Naître : les conditions de validité
+
+| Niveau | Il faut… |
+| **Branche** et ANI | Des syndicats représentant au moins **30 %** des voix, sans opposition de syndicats majoritaires |
+| **Entreprise** | Des syndicats représentant **plus de 50 %** des voix ; ou 30 % et un vote des salariés |
+
+Le chapitre 14 fera les calculs pour l’entreprise.
+
+L’accord est **écrit**, en français, signé. Il est **déposé** en ligne et aux prud’hommes, puis publié sans les noms. Il contient un préambule, une durée, un calendrier de suivi. Sans précision, il dure **cinq ans**.
+
+## S’appliquer : à qui ?
+
+### Dans la branche
+
+Une convention de branche s’applique d’abord aux entreprises dont l’organisation patronale a **signé**. Et les autres ? Le ministre du Travail peut l’**étendre**.
+
+| Mécanisme | Effet |
+| **Extension** | L’accord devient obligatoire pour toutes les entreprises du secteur |
+| **Élargissement** | L’accord d’une branche s’applique à une autre, qui n’arrive pas à négocier |
+
+La plupart des grandes conventions sont étendues.
+
+### Laquelle est la mienne ?
+
+La convention dépend de l’**activité principale** réelle de l’entreprise. Pas du code APE, qui n’est qu’un indice. Une jardinerie qui vend surtout des plantes n’applique pas la convention de la restauration parce qu’elle a ouvert un petit café.
+
+Elle s’applique à **tous** les salariés, syndiqués ou non. Son nom figure sur le bulletin de paie et dans l’information remise à l’embauche.
+
+## Changer : la révision
+
+Les parties peuvent modifier l’accord par un **avenant**. Il se substitue à l’ancien texte, dès son dépôt. Les salariés n’ont pas leur mot à dire individuellement : ce qu’un accord donne, un accord peut le reprendre.
+
+## Mourir : la dénonciation
+
+Un accord à durée **indéterminée** peut être dénoncé par une partie.
+
+%flux La longue fin d’un accord : Dénonciation > Préavis de trois mois > Survie de douze mois au plus > Nouvel accord, ou disparition
+
+Pendant ces quinze mois, l’accord continue. On doit ouvrir une négociation si une partie le demande.
+
+Et ensuite, sans nouvel accord ? Les avantages disparaissent. Mais la **rémunération** est protégée : le salarié ne peut pas toucher moins, sur l’année, que pendant les douze derniers mois.
+
+Un accord à durée **déterminée** s’arrête à sa date. Il ne se dénonce pas.
+
+### La mise en cause
+
+Parfois, personne ne dénonce, mais le monde change : l’entreprise est rachetée, elle change d’activité. L’ancien accord est **mis en cause**. Le même délai s’applique : trois mois, puis douze.
+
+? Un accord d’entreprise à durée indéterminée est dénoncé le 1er février 2027. Aucun nouvel accord n’est signé. Quand cesse-t-il de s’appliquer ?
++ Le 1er mai 2028
+~ Le 1er mai 2027
+~ Le 1er février 2027
+> Trois mois de préavis, jusqu’au 1er mai 2027. Puis douze mois de survie, jusqu’au 1er mai 2028.
+
+?! L’entreprise Pétale vend des fleurs, 80 % de son chiffre d’affaires, et tient un salon de thé, 20 %. Elle applique la convention des fleuristes. Lou, serveuse, demande la convention des cafés et restaurants, « parce que c’est mon métier ». L’organisation patronale à laquelle Pétale adhère n’a pas signé la convention des fleuristes, mais celle-ci est étendue. Que décidez-vous ?
+> **Convention applicable.** Elle dépend de l’activité principale de l’entreprise, pas du métier de la salariée. L’activité principale est la vente de fleurs.
+> **Signature.** Peu importe que Pétale n’ait pas signé : l’extension rend le texte obligatoire pour tout le secteur.
+> **Exception.** Si le salon de thé formait un centre d’activité vraiment autonome, avec son personnel et sa gestion propres, la question se poserait. Avec 20 % et une équipe commune, ce n’est pas le cas.
+> **Conclusion.** Lou relève de la convention des fleuristes.
+
+= ANI : Accord national interprofessionnel, négocié pour toutes les professions.
+= Branche : Ensemble des entreprises d’un même secteur d’activité.
+= Extension : Décision du ministre qui rend un accord obligatoire pour toute la branche.
+= Élargissement : Application d’un accord à un autre secteur.
+= Avenant : Texte qui modifie un accord ou un contrat existant.
+= Mise en cause : Fin d’un accord provoquée par un changement de l’entreprise.
+
+!retenir On signe, on dépose, on étend, on révise. Et quand on dénonce, il reste trois mois, puis douze.
 
 # Trois textes, une réponse | 1
 
 « Prime de fin d’année : 500 € », dit la branche. « 400 € », dit l’accord de la jardinerie. « 600 € », dit le contrat de Sonia. Qui a raison ? Tout le monde peut l’emporter. Il faut poser les questions dans le bon ordre.
 
+## La vieille règle et la nouvelle
+
+Longtemps, la réponse était simple : le texte **le plus favorable** au salarié gagnait. On l’appelait le principe de faveur. Il existe encore, mais il n’est plus roi. Depuis 2016 et surtout les ordonnances de septembre 2017, l’accord d’**entreprise** a souvent la priorité, même s’il est moins généreux que la branche.
+
+## Entre la loi et l’accord
+
+Dans plusieurs parties du Code du travail, chaque sujet se lit en trois étages.
+
+| Étage | Sens | Exemple : les heures supplémentaires |
+| **Ordre public** | Personne n’y touche | Elles sont payées plus cher |
+| **Négociation** | L’accord décide | Le taux, à partir de 10 % |
+| **Texte de secours** | Sans accord, la loi décide | 25 % puis 50 % |
+
+On appelle le dernier étage « dispositions supplétives ».
+
+## Entre la branche et l’entreprise : trois blocs
+
+%matrice Qui l’emporte ? : Bloc 1 = La branche, sauf garanties au moins équivalentes > Bloc 2 = La branche, si elle l’a écrit > Bloc 3 = L’entreprise, pour tout le reste > Et le contrat ? = Il gagne s’il est plus favorable
+
+### Le bloc 1 : treize sujets gardés par la branche
+
+Les principaux : les **salaires minimaux**, les **classifications**, l’égalité entre femmes et hommes, la mutualisation de certains fonds, certaines garanties de prévoyance, la durée minimale du temps partiel, des règles sur les contrats courts et la période d’essai.
+
+L’entreprise peut faire autrement si elle offre des **garanties au moins équivalentes**. On compare un ensemble de garanties sur le même sujet, pas ligne par ligne.
+
+### Le bloc 2 : quatre sujets que la branche peut verrouiller
+
+La prévention des risques professionnels, l’insertion des personnes handicapées, l’effectif et le parcours des délégués syndicaux, les primes pour travaux **dangereux** ou insalubres. Il faut une phrase expresse dans l’accord de branche.
+
+### Le bloc 3 : tout le reste
+
+Primes, congés pour événements, organisation du temps de travail. L’accord d’entreprise l’emporte, qu’il soit plus ou moins favorable. S’il n’y a pas d’accord d’entreprise, la branche s’applique.
+
+## Entre l’accord et le contrat
+
+Le contrat de travail plus **favorable** l’emporte sur l’accord. C’est le dernier bastion du principe de faveur. Il existe une exception : l’accord de performance collective, au chapitre 33.
+
 ## L’arbre de décision
 
 %flux Devant deux règles : Est-ce d’ordre public ? > Quel bloc ? > Branche ou entreprise ? > Le contrat est-il plus favorable ? > Conclusion
+
+Revenons à Sonia.
 
 1. **Ordre public ?** Une prime de fin d’année ne l’est pas.
 2. **Quel bloc ?** Les primes relèvent du bloc 3, sauf travaux dangereux.
@@ -13514,25 +14048,11 @@ La caisse rembourse une partie des soins. La **mutuelle** complète. L’entrepr
 
 Beaucoup de candidats s’arrêtent à l’étape 3. La dernière vaut pourtant un point entier.
 
-## Le bloc 1, pour de vrai
+## Deux avantages, un seul gagnant
 
-La branche fixe les salaires minimaux, les classifications, la mutualisation de certains fonds, l’égalité, certaines règles des contrats courts et du temps partiel. L’entreprise peut s’en écarter si ses garanties sont **au moins équivalentes**. On compare thème par thème, pas ligne par ligne.
+Deux textes donnent chacun un avantage. Peut-on les additionner ? Non, quand ils ont la **même cause** ou le même objet. La Cour de cassation l’a rappelé le 4 novembre 2026 : on compare, et l’on garde le plus favorable.
 
-## Négocier à la baisse, est-ce possible ?
-
-Oui, dans les limites de la loi. C’est le grand changement de 2017.
-
-!exemple [Un accord moins favorable] La jardinerie et ses syndicats signent un accord : les heures supplémentaires sont majorées de 12 % au lieu de 25 %. En échange, les horaires d’été finissent à 13 heures le samedi. L’accord est valable. La loi laisse aux négociateurs le soin de juger si l’échange est bon.
-
-## L’usage, cet accord silencieux
-
-Chaque vendredi avant Pâques, la jardinerie ferme à 16 heures, sans perte de salaire. Depuis douze ans. C’est général, constant, fixe : un **usage**. Pour revenir à 18 heures, Claire doit informer le CSE, écrire à chacun et laisser un délai suffisant.
-
-Un **engagement unilatéral** lui ressemble : l’employeur promet quelque chose par écrit, sans négocier. Il s’y tient, et suit les mêmes étapes pour y mettre fin.
-
-## Et si la loi change ?
-
-Une loi nouvelle s’applique tout de suite aux contrats en cours, en principe. Mais elle n’efface pas ce qui est déjà acquis. Un accord collectif, lui, peut être **dénoncé** : il survit encore quinze mois au plus, le temps d’en négocier un autre.
+!exemple [Un accord moins favorable] La jardinerie et ses syndicats signent un accord : les heures supplémentaires sont majorées de 12 % au lieu de 25 %. En échange, le samedi d’été finit à 13 heures. L’accord est valable. La loi laisse aux négociateurs le soin de juger si l’échange est bon.
 
 ? La branche fixe un salaire minimal de 1 980 € pour un poste. L’accord d’entreprise prévoit 1 930 €, plus une prime de 60 € versée à tous chaque mois. Que faut-il vérifier ?
 + Si les garanties de l’entreprise sont au moins équivalentes à celles de la branche
@@ -13545,60 +14065,350 @@ Une loi nouvelle s’applique tout de suite aux contrats en cours, en principe. 
 > Après une dénonciation, l’accord continue pendant le préavis de trois mois, puis au plus douze mois, le temps de négocier.
 > En mars, Marc a donc toujours droit à deux jours.
 
-= Engagement unilatéral : Promesse de l’employeur, sans négociation, qui l’oblige.
-= Dénonciation : Décision de mettre fin à un accord collectif, avec un préavis.
+?! Voici trois questions posées à Bilal. 1 : la branche classe les caristes au niveau 3, l’accord d’entreprise au niveau 2, sans rien offrir en échange. 2 : la branche prévoit une prime de port de charges dangereuses de 30 € et écrit que l’entreprise ne peut pas y déroger ; l’accord d’entreprise dit 20 €. 3 : la branche paie le dimanche 100 % de plus, l’accord d’entreprise 60 %, et le contrat de Youssef 80 %. Que paie-t-on ?
+> **1.** Les classifications sont dans le bloc 1. Sans garantie équivalente, la branche l’emporte : niveau 3.
+> **2.** Bloc 2 : la branche a verrouillé ce sujet. Elle l’emporte : 30 €.
+> **3.** Bloc 3 : l’accord d’entreprise écarte la branche, donc 60 %. Mais le contrat est plus favorable : Youssef reçoit 80 %, ses collègues 60 %.
 
-!retenir Ordre public, bloc, entreprise, contrat. Quatre marches, et l’on ne saute aucune marche.
+= Principe de faveur : Idée que le texte le plus favorable au salarié s’applique.
+= Garanties équivalentes : Protection d’ensemble au moins aussi bonne que celle de la branche.
+= Dispositions supplétives : Règles qui s’appliquent seulement si aucun accord n’a été conclu.
+= Bloc : Groupe de sujets pour lesquels la loi dit qui l’emporte.
+
+!retenir Ordre public, bloc, entreprise, contrat. Quatre marches, et l’on n’en saute aucune.
+
+# Ensemble, on parle plus fort | 2
+
+En 1884, un ouvrier qui adhérait à un syndicat risquait encore, la veille du vote de la loi, de finir devant un juge. Aujourd’hui, Nadège colle une affiche dans la salle de pause de la jardinerie, entre le micro-ondes et le planning. Personne ne peut l’enlever. Entre les deux scènes, cent quarante ans de lutte, et une question : qui a le droit de parler au nom des autres ?
+
+## La liberté syndicale
+
+Un **syndicat** est un groupement qui défend les droits et les intérêts, matériels et moraux, des personnes d’un même métier ou de métiers proches. Il défend **uniquement** ces intérêts : un parti politique déguisé en syndicat serait annulé.
+
+La liberté a deux faces.
+
+| Face collective | Face individuelle |
+| On peut créer un syndicat sans autorisation | On peut adhérer, ou ne pas adhérer |
+| Il s’organise comme il veut | On peut partir quand on veut |
+| Il agit en justice pour la profession | Personne ne peut être puni pour son choix |
+
+L’employeur doit rester **neutre**. Il ne peut pas demander à un candidat s’il est syndiqué. Il ne peut pas prélever la cotisation sur le salaire. Il ne peut pas aider un syndicat contre un autre.
+
+!attention [Une discrimination coûteuse] Refuser une prime, ralentir une carrière ou écarter une candidature à cause d’une activité syndicale est une **discrimination**. La mesure est nulle. Les juges comparent la carrière de l’élu à celle de collègues entrés au même moment, avec le même diplôme. L’écart parle tout seul.
+
+## La représentativité : qui peut signer ?
+
+N’importe quel syndicat existe librement. Mais tous n’ont pas les mêmes pouvoirs. Pour négocier un accord qui engage tout le monde, il faut être **représentatif**.
+
+Depuis la loi du 20 août 2008, ce titre se gagne. Il faut remplir **sept critères**, tous ensemble.
+
+1. Le respect des valeurs républicaines.
+2. L’indépendance, surtout face à l’employeur.
+3. La transparence financière.
+4. Une ancienneté d’au moins **deux ans** dans la profession et la région.
+5. L’**audience**, mesurée par les élections.
+6. L’influence, par l’activité et l’expérience.
+7. Les effectifs d’adhérents et les cotisations.
+
+Le cinquième critère fait souvent la différence.
+
+| Niveau | Score nécessaire |
+| Entreprise, établissement, groupe | **10 %** des voix |
+| Branche | **8 %** |
+| National, toutes professions | **8 %**, avec une présence dans les grands secteurs |
+
+Quelles voix ? Celles du **premier tour** des dernières élections des **titulaires** au CSE, quel que soit le nombre de votants. Le second tour ne compte jamais. Beaucoup de copies l’oublient.
+
+La mesure se refait à chaque élection. On peut perdre le titre.
+
+!exemple [Un score à relire] À la jardinerie, le premier tour a donné 41 % à l’Entente, 33 % à l’Avenir et 26 % au Collectif. Les trois dépassent 10 %. Si leurs autres critères sont remplis, les trois sont représentatifs.
+
+## Et les patrons ?
+
+Les employeurs ont aussi leurs organisations. Leur représentativité se mesure depuis 2017 : elles doivent réunir au moins 8 % des entreprises adhérentes, ou 8 % des salariés de ces entreprises.
+
+## Ce qu’un syndicat peut faire
+
+%matrice Quatre pouvoirs : Négocier = Seulement s’il est représentatif > Présenter des candidats = Au premier tour des élections > Agir en justice = Pour l’intérêt de la profession > Informer = Affiches, tracts, réunions
+
+**Agir en justice** mérite une phrase de plus. Un syndicat peut demander au juge de faire respecter la règle pour tous : le repos du dimanche, par exemple. Dans certains cas, il peut aussi agir à la place d’un salarié, s’il l’a prévenu et si celui-ci ne s’y oppose pas. Pour une même discrimination touchant plusieurs personnes, il existe l’**action de groupe**.
+
+? Un syndicat obtient 7 % au premier tour et 14 % au second. Est-il représentatif dans l’entreprise ?
++ Non, seul le premier tour compte
+~ Oui, il a dépassé 10 % au second tour
+~ Oui, car la moyenne est de 10,5 %
+> L’audience se mesure au premier tour des titulaires. Avec 7 %, le seuil n’est pas atteint.
+
+?! Une nouvelle organisation, l’Élan, a été créée il y a huit mois. Elle publie ses comptes, défend les salariés et a obtenu 22 % au premier tour des élections de la jardinerie. Peut-elle signer un accord ? Que peut-elle faire en attendant ?
+> **Règle.** La représentativité suppose sept critères réunis, dont une ancienneté de deux ans et 10 % des voix au premier tour des titulaires.
+> **Application.** Avec 22 %, l’audience est largement suffisante, et les comptes sont publiés. Mais l’Élan n’a que huit mois. Il manque un critère.
+> **Conclusion.** L’Élan n’est pas encore représentatif et ne peut pas signer d’accord.
+> **En attendant.** Il peut créer une section syndicale s’il a au moins deux adhérents, s’il respecte les valeurs républicaines et s’il est indépendant, mais là encore la loi demande deux ans d’existence. Il lui reste donc surtout à recruter des adhérents et à patienter.
+
+= Syndicat : Groupement qui défend les intérêts professionnels de ses membres.
+= Représentativité : Capacité reconnue à parler et à signer au nom de tous les salariés.
+= Audience : Part des voix obtenue au premier tour des élections du CSE.
+= Action de groupe : Procès mené par une organisation pour plusieurs personnes dans la même situation.
+
+!retenir Sept critères réunis, 10 % dans l’entreprise, 8 % dans la branche. Et toujours le premier tour.
+
+# Trois badges, trois rôles | 2
+
+Dans le couloir, un nouveau salarié demande à Bilal : « Nadège, elle est déléguée, élue ou syndicaliste ? » Bilal réfléchit. « Les trois. Mais pas en même temps, et pas avec la même casquette. » Le jour de l’épreuve, cette différence vaut des points.
+
+## La section syndicale
+
+Avant d’avoir un représentant, il faut une équipe. Un syndicat peut créer une **section** dans l’entreprise dès qu’il a au moins **deux adhérents**. Deux portes sont possibles :
+
+- il est représentatif dans l’entreprise, ou affilié à un syndicat représentatif au niveau national ;
+- ou il respecte les valeurs républicaines, est indépendant, existe depuis deux ans et couvre la profession et le lieu.
+
+La section n’a pas de personnalité juridique : c’est le syndicat qui agit. Mais elle a des moyens.
+
+| Moyen | Règle |
+| Affichage | Panneaux réservés, distincts de ceux du CSE |
+| Tracts | Dans l’entreprise, aux heures d’entrée et de sortie |
+| Réunion | Une fois par mois, hors du temps de travail |
+| Local | Partagé dès 200 salariés, un par section représentative dès 1 000 |
+| Intranet et courriels | Selon un accord ; sinon, une page accessible sur l’intranet |
+
+## Le délégué syndical
+
+Le **délégué syndical**, ou DS, représente son syndicat face à l’employeur. Son pouvoir principal : **négocier** et signer les accords.
+
+%flux Pour désigner un délégué : 50 salariés pendant douze mois > Un syndicat représentatif avec une section > Un candidat ayant obtenu 10 % des voix > Une lettre à l’employeur
+
+Dans le détail :
+
+1. L’entreprise compte au moins **50 salariés** pendant douze mois de suite.
+2. Le syndicat est **représentatif** dans l’entreprise et y a une section.
+3. La personne désignée a été **candidate** et a obtenu elle-même **10 %** au premier tour. Si plus personne ne remplit cette condition, le syndicat peut choisir un autre candidat, puis un adhérent.
+4. Elle a 18 ans et un an d’ancienneté.
+
+Son mandat s’arrête au plus tard au premier tour des élections suivantes. Il dispose d’un temps payé : 12 heures par mois jusqu’à 150 salariés, 18 heures jusqu’à 499, 24 heures ensuite.
+
+Dans une entreprise de **moins de 50 salariés**, un syndicat représentatif peut désigner comme DS un membre élu du CSE.
+
+!exemple [Personne ne le demande] La loi ne dit pas : « Une entreprise de 50 salariés doit avoir un délégué syndical. » Elle dit qu’elle **peut** en avoir un, si un syndicat le désigne. L’employeur n’a rien à organiser. À l’inverse, le CSE est une obligation de l’employeur.
+
+## Le représentant de la section
+
+Un syndicat qui n’est **pas encore** représentatif veut se faire connaître. Il peut désigner un **représentant de la section syndicale**, ou RSS, dans une entreprise d’au moins 50 salariés.
+
+Il a les mêmes droits que le DS, sauf un : il ne **négocie pas** les accords, en principe. Il dispose de quatre heures par mois. Et son mandat est un pari. Si le syndicat n’atteint pas 10 % aux prochaines élections, le mandat tombe.
+
+## Le grand tableau
+
+| | Membre du CSE | Délégué syndical | Représentant de section |
+| Qui le choisit ? | Les salariés, par un vote | Un syndicat représentatif | Un syndicat non représentatif |
+| À partir de quel effectif ? | 11 | 50 | 50 |
+| Sa mission | Exprimer les demandes, être consulté | Revendiquer et négocier | Animer la section, préparer les élections |
+| Peut-il signer un accord ? | Non, sauf s’il n’y a pas de DS | Oui | Non, en principe |
+| Est-il protégé ? | Oui | Oui | Oui |
+
+Une même personne peut porter deux badges. Nadège est élue au CSE **et** DS de l’Entente. Quand elle donne un avis sur les caméras, elle parle pour les salariés. Quand elle négocie la prime, elle parle pour son syndicat.
+
+## Au-dessus : la branche et le pays
+
+Hors de l’entreprise, les organisations négocient des conventions, gèrent ensemble des caisses comme l’Agirc-Arrco ou l’Unédic, et proposent des juges aux prud’hommes. On appelle cette gestion à deux le **paritarisme**.
+
+? Une entreprise de 34 salariés a un CSE. Un syndicat représentatif veut un délégué syndical. Est-ce possible ?
++ Oui, en désignant un membre élu du CSE
+~ Non, il faut 50 salariés dans tous les cas
+~ Oui, en désignant n’importe quel salarié
+> Sous 50 salariés, la loi permet de donner ce mandat à un élu titulaire du CSE, pour la durée de son mandat.
+
+?! Le Bloc obtient 8 % au premier tour des élections dans une entreprise de 140 salariés. Il compte douze adhérents et existe depuis cinq ans. Il écrit : « Nous désignons M. Sorel comme délégué syndical. Il participera à la négociation des salaires. » L’employeur refuse. A-t-il raison ?
+> **Règle.** Seul un syndicat représentatif, avec 10 % au premier tour des titulaires, peut désigner un délégué syndical dans une entreprise d’au moins 50 salariés.
+> **Application.** Avec 8 %, le Bloc n’est pas représentatif, malgré ses adhérents et son ancienneté. M. Sorel ne peut pas être délégué syndical ni négocier.
+> **Nuance.** Le Bloc a une section valable : plus de deux adhérents, cinq ans d’existence. Il peut désigner M. Sorel comme représentant de la section, avec quatre heures par mois.
+> **Procédure.** L’employeur ne doit pas simplement ignorer la lettre. Il conteste la désignation devant le tribunal judiciaire dans les **quinze jours**. Passé ce délai, elle ne peut plus être attaquée.
+
+= Section syndicale : Groupe des adhérents d’un syndicat dans une entreprise.
+= Délégué syndical : Représentant d’un syndicat représentatif, qui négocie les accords.
+= Représentant de la section syndicale : Représentant d’un syndicat pas encore représentatif.
+= Paritarisme : Gestion à égalité par des représentants de salariés et d’employeurs.
+= Heures de délégation : Temps payé donné aux représentants pour leur mission.
+
+!retenir L’élu est choisi par les salariés, le délégué par un syndicat. L’un est consulté, l’autre négocie.
+
+# Le jour du vote | 2
+
+Une urne transparente, deux enveloppes, quarante-trois salariés sur cinquante-deux. Claire regarde les bulletins comme on regarde un examen. « Et si personne ne se présente ? » demande-t-elle. « On fait un papier qui dit que l’on a essayé », répond Bilal. Ce papier vaut de l’or.
+
+## Quand faut-il un CSE ?
+
+Le **comité social et économique**, ou CSE, est obligatoire dès que l’entreprise compte **11 salariés** pendant **douze mois consécutifs**. C’est à l’employeur d’organiser les élections. Personne n’a besoin de le demander.
+
+Il disparaît au renouvellement si l’effectif reste sous 11 pendant douze mois.
+
+## Compter les salariés
+
+| Contrat | Compte pour… |
+| CDI à temps plein | 1 |
+| CDI à temps partiel | Horaire écrit ÷ 35 |
+| CDD, intérim | Leur temps de présence sur les douze derniers mois |
+| CDD qui remplace un absent | 0 |
+| Apprenti, contrat de professionnalisation | 0 |
+
+!exemple [Le compte de la boulangerie] Neuf CDI à temps plein, deux CDI à 21 heures, un CDD de six mois pour surcroît, un remplaçant et un apprenti. Calcul : 9 + 2 × 21 ÷ 35 + 6 ÷ 12 = 9 + 1,2 + 0,5 = **10,7**. Le seuil de 11 n’est pas atteint.
+
+## Le calendrier
+
+%flux Les élections, pas à pas : Informer les salariés > Inviter les syndicats > Négocier le protocole > Premier tour > Second tour si nécessaire
+
+1. L’employeur **informe** le personnel. Le premier tour doit avoir lieu dans les **90 jours**.
+2. Il **invite** les syndicats à négocier un **protocole d’accord préélectoral** : nombre de sièges, collèges, dates, vote par correspondance ou électronique. Entre 11 et 20 salariés, il n’invite les syndicats que si un salarié s’est porté candidat dans les 30 jours.
+3. Au **premier tour**, seuls les **syndicats** présentent des listes.
+4. Un **second tour**, ouvert à tous, a lieu dans les quinze jours si moins de la **moitié** des inscrits a voté, si aucun syndicat ne s’est présenté, ou s’il reste des sièges.
+
+Pour voter : 16 ans et trois mois d’ancienneté. Pour être élu : 18 ans, un an d’ancienneté, et ne pas être de la famille proche de l’employeur. Les listes respectent la part de femmes et d’hommes du collège.
+
+### Personne ne se présente
+
+L’employeur dresse un **procès-verbal de carence**, l’affiche et l’envoie à l’administration. Sans ce papier, il est en faute. Et il en paie le prix : un licenciement économique ou une dénonciation d’usage sans CSE ni procès-verbal devient irrégulier.
+
+## Qui siège ?
+
+Le CSE réunit :
+
+- l’**employeur**, qui préside, accompagné de trois personnes au plus ;
+- les **élus** : autant de suppléants que de titulaires ;
+- éventuellement, des représentants syndicaux, avec une voix consultative.
+
+| Effectif | Titulaires | Heures par mois et par titulaire |
+| 11 à 24 | 1 | 10 |
+| 25 à 49 | 2 | 10 |
+| 50 à 74 | 4 | 18 |
+| 100 à 124 | 6 | 21 |
+
+Le suppléant ne vient qu’en l’absence du titulaire. Le mandat dure **quatre ans**, ou deux à quatre ans par accord. Avant, on ne pouvait pas faire plus de trois mandats de suite. Une loi d’octobre 2025 a supprimé cette limite.
+
+Dès 50 salariés, le comité a la **personnalité morale** : il signe des contrats, possède un compte, va en justice. Il choisit un secrétaire et un trésorier parmi ses titulaires.
+
+## Contester
+
+| Que conteste-t-on ? | Délai | Juge |
+| La liste des électeurs | Trois jours | Tribunal judiciaire |
+| La régularité du vote ou l’élection d’une personne | Quinze jours | Tribunal judiciaire |
+
+? À la jardinerie, 52 salariés sont inscrits. Au premier tour, 24 votent valablement. Que se passe-t-il ?
++ Un second tour, car le quorum de la moitié n’est pas atteint
+~ Les candidats en tête sont élus
+~ L’élection est annulée et l’on attend quatre ans
+> La moitié de 52 est 26. Avec 24 votants, il faut un second tour ouvert à tous. Mais les voix du premier tour comptent quand même pour la représentativité.
+
+?! Un magasin emploie depuis dix-huit mois 12,4 salariés en équivalent temps plein. Aucune élection n’a été organisée. « Personne ne m’a rien demandé », dit le gérant. En mars, il licencie une salariée pour motif économique. Quelles sont les conséquences ?
+> **L’obligation.** Le seuil de 11 est dépassé depuis plus de douze mois. L’employeur devait organiser les élections de lui-même.
+> **La faute.** Ne pas le faire est une entrave à la mise en place du comité, un délit. Les salariés subissent aussi un préjudice, car ils sont privés de représentants.
+> **Le licenciement économique.** Le CSE aurait dû être consulté pour un licenciement collectif. Même pour une seule personne, l’absence de comité sans procès-verbal de carence rend la procédure irrégulière : la salariée a droit à une indemnité d’au moins un mois de salaire.
+> **Le conseil.** Lancer le processus tout de suite, et garder les preuves de chaque étape.
+
+= CSE : Comité social et économique, qui réunit l’employeur et les élus du personnel.
+= Protocole d’accord préélectoral : Accord avec les syndicats sur l’organisation du vote.
+= Collège : Groupe d’électeurs, par exemple les ouvriers et employés, ou les cadres.
+= Quorum : Nombre minimal de votants pour que le premier tour suffise.
+= Procès-verbal de carence : Document qui constate l’absence de candidats.
+
+!retenir Onze salariés, douze mois, quatre ans de mandat. L’employeur organise, même si personne ne demande.
 
 # Une année avec le CSE | 2
 
 La jardinerie vient de franchir le seuil de 50 salariés pendant douze mois. « Rien ne change, on reste une famille », dit Claire. Bilal ouvre un classeur neuf. Il y a déjà douze intercalaires.
 
-## Ce que déclenche le 50e salarié
+## Deux comités en un
 
-| Obligation | En pratique |
-| CSE renforcé | Consultations, budgets, base de données |
-| Règlement intérieur | Sécurité, discipline, harcèlement |
-| Participation | Une part du bénéfice, avec un délai pour se mettre en règle |
-| Négociation obligatoire | S’il y a un délégué syndical |
-| Égalité femmes et hommes | Un index publié chaque année, une négociation ou un plan |
+| De 11 à 49 salariés | À partir de 50 |
+| Présenter les réclamations : salaires, horaires, règles | Tout cela, plus : |
+| Veiller à la santé et à la sécurité | Être **consulté** sur la marche de l’entreprise |
+| Enquêter après un accident grave | Recevoir des informations chiffrées |
+| Alerter en cas de danger ou d’atteinte aux personnes | Alerter sur la situation économique |
+| Aucun budget obligatoire | Deux budgets |
 
-La loi laisse du temps. Le seuil doit être franchi pendant douze mois, et certaines obligations ne démarrent qu’après un délai de plus. Personne ne passe de 49 à 50 et se retrouve en faute le lundi suivant.
+Les missions élargies ne commencent que **douze mois** après le franchissement du seuil. Personne ne passe de 49 à 50 et se retrouve en faute le lundi suivant.
 
-## Les rendez-vous de l’année
+## Les trois grands rendez-vous
 
-%flux Un an de CSE : Janvier, stratégie > Avril, situation économique > Juin, politique sociale > Toute l’année, projets importants > Tous les trois mois, santé et sécurité
+%flux Chaque année, sauf accord différent : Les orientations stratégiques > La situation économique et financière > La politique sociale
 
-Un accord peut déplacer ces rendez-vous. Sans accord, ils reviennent chaque année.
+À ces consultations **récurrentes** s’ajoutent les consultations **ponctuelles**, avant toute décision importante :
+
+- une réorganisation, une réduction du personnel, un licenciement économique collectif ;
+- un changement de la durée ou de l’organisation du travail ;
+- une nouvelle technologie, un moyen de contrôle ;
+- le règlement intérieur ;
+- le reclassement d’un salarié déclaré inapte ;
+- la vente de l’entreprise.
 
 ## Une vraie consultation
 
 !scene [La réunion ratée] Claire annonce : « Nous installons des caméras à la réserve la semaine prochaine. »
-! Une élue lève la main : « Vous nous informez, ou vous nous consultez ? »
+! Nadège lève la main : « Vous nous informez, ou vous nous consultez ? »
 ! « C’est pareil, non ? »
 ! « Non. Consulter, c’est nous donner les documents, nous laisser le temps, répondre à nos questions, puis écouter notre avis. Avant de décider. »
 ! Claire range les catalogues de caméras. La décision attendra un mois.
 
-L’élue a raison. Sans réponse, le CSE est réputé avoir donné un avis négatif après **un mois**, ou deux mois si un expert intervient. Mais le délai ne court que si les informations ont été données.
+Nadège a raison. L’avis vient **avant** la décision. Il ne lie pas l’employeur : il peut dire non au non. Mais il doit avoir écouté.
 
-## Le droit d’alerte
+Si le comité ne répond pas, il est réputé avoir donné un avis **négatif** après **un mois**, ou **deux mois** si un expert intervient. Le délai ne court que si les informations ont été données.
 
-%matrice Quatre sonnettes d’alarme : Danger grave et imminent = Enquête immédiate avec l’employeur > Atteinte aux personnes = Harcèlement, discrimination, libertés > Situation économique inquiétante = Questions, puis rapport, dès 50 salariés > Recours abusif aux contrats courts = Saisine possible de l’inspection
+## La base de données
 
-## Deux budgets, deux poches
+Dès 50 salariés, l’employeur tient une **base de données économiques, sociales et environnementales**, la **BDESE**. Elle rassemble, sur plusieurs années, les chiffres utiles.
 
-La masse salariale est de 1 400 000 €. Le budget de fonctionnement est de 0,20 %, soit **2 800 €**. Il paie des formations, un expert, de la documentation. Les fêtes et les bons d’achat viennent de l’**autre** budget, celui des activités sociales, fixé par accord ou par l’habitude. On ne mélange pas les poches, sauf une petite partie du reste annuel.
+| Thème | Exemple |
+| Investissements | Embauches, formation, machines |
+| Égalité entre femmes et hommes | Écarts de salaire, promotions |
+| Fonds propres et dettes | Emprunts, impôts |
+| Rémunérations | Salaires, dirigeants |
+| Activités sociales | Budget du comité |
+| Rémunération des financeurs | Dividendes |
+| Aides reçues, sous-traitance | Subventions, contrats |
+| Environnement | Déchets, énergie |
+
+Un accord peut changer la liste, mais pas faire disparaître les thèmes essentiels. Les élus gardent le **secret** sur ce qui est présenté comme confidentiel.
+
+## Les moyens des élus
+
+- Des **heures de délégation**, payées comme du travail. Elles sont réputées bien utilisées : l’employeur paie d’abord, conteste ensuite.
+- Un **local** aménagé.
+- La liberté de **circuler** dans l’entreprise et d’en sortir.
+- Des **formations** : cinq jours sur la santé et la sécurité, cinq jours sur l’économie dès 50 salariés.
+- Des **réunions** : une par mois, ou une tous les deux mois entre 50 et 299 salariés. Quatre par an au moins parlent de santé et de sécurité.
+- L’aide d’un **expert**. L’employeur paie tout pour la situation économique, la politique sociale, un licenciement collectif ou un risque grave. Pour la stratégie ou une nouvelle technologie, le comité paie 20 %.
+
+### Deux budgets, deux poches
+
+La masse salariale de la jardinerie est de 1 400 000 €.
+
+Le budget de **fonctionnement** est de 0,20 %, soit **2 800 €**. Il paie des formations, un expert, de la documentation. Au-delà de 2 000 salariés, le taux est de 0,22 %.
+
+Les fêtes et les bons d’achat viennent de l’**autre** budget, celui des **activités sociales et culturelles**, fixé par accord ou par l’habitude. On ne mélange pas les poches, sauf 10 % au plus de ce qui reste en fin d’année.
 
 !attention [Un critère à retirer] Un CSE ne peut pas réserver ses avantages aux salariés ayant six mois d’ancienneté. La Cour de cassation l’a jugé en 2024. Les comités avaient jusqu’à la fin de l’année 2026 pour corriger leurs règles.
+
+## Quatre sonnettes d’alarme
+
+%matrice Les droits d’alerte : Danger grave et imminent = Enquête immédiate avec l’employeur > Atteinte aux personnes = Harcèlement, discrimination, libertés > Situation économique inquiétante = Questions puis rapport, dès 50 salariés > Risque pour la santé publique ou l’environnement = Note écrite dans un registre
+
+Dès **300 salariés**, une commission spécialisée, la **CSSCT**, prépare le travail sur la santé, la sécurité et les conditions de travail. Elle existe aussi dans les usines dangereuses, quelle que soit leur taille.
 
 ? L’employeur a oublié de consulter le CSE sur un nouveau logiciel qui mesure la vitesse des caissières. Que peut obtenir le CSE ?
 + La suspension du logiciel par le juge, jusqu’à la consultation
 ~ Rien, un logiciel n’est pas un projet important
 ~ Le remplacement de la directrice
-> Une nouvelle technologie de contrôle change les conditions de travail. L’oubli est une entrave.
+> Une nouvelle technologie de contrôle change les conditions de travail. L’oubli est aussi une entrave.
 
-= Base de données économiques, sociales et environnementales : Dossier où l’employeur range les chiffres utiles aux élus.
+?! Le 3 mars, une entreprise de 90 salariés présente au CSE un projet de déménagement à 40 kilomètres. Les élus reçoivent une page et demie, sans calendrier ni budget. Le 4 avril, faute d’avis, la direction signe le bail. Les élus protestent. Ont-ils des arguments ?
+> **Règle.** Le comité est consulté avant toute décision importante touchant l’organisation et les conditions de travail. Il a un mois pour rendre son avis. Le silence vaut avis négatif. Mais ce délai suppose des informations précises et écrites.
+> **Application.** Un déménagement à 40 kilomètres concerne tout le personnel. Un mois a passé. La direction semble dans les temps. Pourtant, une page et demie sans budget ni calendrier ne permet pas de donner un avis éclairé.
+> **Conclusion.** Les élus peuvent soutenir que le délai n’a pas couru. Ils auraient dû saisir le président du tribunal judiciaire **avant** la fin du mois pour obtenir les documents : c’est leur point faible. L’employeur, lui, risque une action pour entrave.
+
+= BDESE : Base de données où l’employeur range les chiffres utiles aux élus.
+= Consultation : Demande d’avis, avec des informations et un délai, avant la décision.
 = Expertise : Étude demandée par le CSE à un spécialiste, payée en tout ou partie par l’employeur.
+= Activités sociales et culturelles : Avantages proposés aux salariés et à leur famille par le comité.
+= CSSCT : Commission du CSE chargée de la santé, de la sécurité et des conditions de travail.
 
 !retenir Informer, c’est parler. Consulter, c’est écouter avant de décider. Le CSE a droit aux deux.
 
@@ -13606,7 +14416,23 @@ La masse salariale est de 1 400 000 €. Le budget de fonctionnement est de 0,20
 
 Trois syndicats sont présents à la jardinerie. L’Entente a 41 % des voix, l’Avenir 33 %, le Collectif 26 %. Le sujet du jour : ouvrir le dimanche au printemps. Chacun a un stylo. Qui peut faire naître un accord ?
 
-## Faire les comptes avant de parler
+## Quand faut-il négocier ?
+
+Dans une entreprise où un syndicat représentatif a une section et un délégué, l’employeur doit **ouvrir** des négociations.
+
+| Sujet | Fréquence sans accord |
+| Salaires, temps de travail, partage de la valeur | Chaque année |
+| Égalité entre femmes et hommes, qualité de vie au travail | Chaque année |
+| Gestion des emplois et des parcours, dès **300** salariés | Tous les trois ans |
+| Emploi des salariés expérimentés, dès **300** salariés | Tous les trois ans |
+
+Un accord peut espacer ces rendez-vous, jusqu’à **quatre ans**. L’obligation est de **négocier**, pas de réussir. Mais oublier la négociation sur les salaires peut coûter une part d’allègements de cotisations. Ne rien faire pour l’égalité peut coûter jusqu’à 1 % de la masse salariale.
+
+## La règle de majorité
+
+%flux Un accord d’entreprise est-il valable ? : Plus de 50 % : oui > Plus de 30 % : vote possible des salariés > Moins de 30 % : non
+
+On compte les voix du premier tour, mais **seulement** celles des syndicats représentatifs.
 
 | Signataires | Total | Résultat |
 | Entente et Collectif | 67 % | Accord valable |
@@ -13617,13 +14443,13 @@ Trois syndicats sont présents à la jardinerie. L’Entente a 41 % des voix, l�
 
 La négociatrice prudente fait ce tableau **avant** la première réunion. Elle sait alors à qui parler, et ce que vaut chaque signature.
 
-## Le vote des salariés
+### Le vote des salariés
 
-Si l’Avenir signe seul, il peut demander une consultation dans le mois. Les autres syndicats ont huit jours pour rejoindre la signature. Sinon, on vote. L’accord est validé s’il obtient la **majorité des suffrages exprimés**. Les absents ne comptent pas.
+Si l’Avenir signe seul, il peut demander une consultation dans le mois. Les autres syndicats ont huit jours pour rejoindre la signature. Sinon, on vote dans les deux mois. L’accord est validé s’il obtient la **majorité des suffrages exprimés**. Les absents ne comptent pas.
 
 !exemple [Le compte est bon ?] 52 salariés sont inscrits, 38 votent. 20 disent oui, 16 non, 2 votent blanc. Suffrages exprimés : 36. La majorité est à 19. Avec 20 oui, l’accord passe.
 
-## Les étapes d’une négociation loyale
+## Négocier loyalement
 
 1. Inviter **tous** les syndicats représentatifs. En oublier un fait tomber l’accord.
 2. Fixer un calendrier et la liste des informations à remettre.
@@ -13631,19 +14457,18 @@ Si l’Avenir signe seul, il peut demander une consultation dans le mois. Les au
 4. Écrire un texte clair, avec un préambule, une durée et un suivi.
 5. Signer, notifier, déposer en ligne, informer les salariés.
 
-## Le contenu d’un bon accord
+Pendant la négociation, l’employeur ne peut pas prendre seul des décisions sur les mêmes sujets, sauf urgence.
 
-| Question | Exemple |
-| Pour qui ? | Les vendeurs volontaires |
-| Combien de temps ? | Trois printemps |
-| Quelle contrepartie ? | Salaire doublé et un repos dans la semaine |
-| Que faire en cas de désaccord ? | Une commission de suivi, deux fois par an |
+Si l’on échoue, on écrit un **procès-verbal de désaccord**, avec les dernières propositions. L’employeur reprend alors sa liberté, dans la limite de la loi.
 
-Sans durée écrite, un accord vaut **cinq ans**.
+## Sans délégué syndical
 
-## Quand on ne trouve pas d’accord
+| Effectif | Avec qui signer ? | Condition |
+| Moins de 11, ou 11 à 20 sans élu | Directement avec les salariés | Vote aux **deux tiers** du personnel |
+| 11 à 49 | Des élus, ou un salarié mandaté par un syndicat | Élus représentant plus de la moitié des voix ; vote si un mandaté non élu signe |
+| 50 et plus | D’abord des élus mandatés, puis des élus, puis des mandatés | Règles plus strictes, sujets parfois limités |
 
-L’employeur dresse un **procès-verbal de désaccord**, avec les dernières propositions. Il reprend alors sa liberté de décider, dans la limite de la loi. L’obligation était de négocier, pas de réussir.
+La plupart des entreprises françaises sont petites. Le vote aux deux tiers est donc très utile.
 
 ? Une direction négocie avec l’Entente dans un café, sans prévenir les deux autres syndicats, puis réunit tout le monde pour signer. Quel est le risque ?
 + L’accord peut être annulé, car la négociation n’a pas été loyale
@@ -13656,43 +14481,305 @@ L’employeur dresse un **procès-verbal de désaccord**, avec les dernières pr
 > On ne garde que les suffrages des syndicats représentatifs : 48 + 43 = 91.
 > Part d’Alpha : 48 ÷ 91 = 52,7 %. C’est plus de 50 % : l’accord est valable.
 
+?! Un cabinet de 8 salariés veut passer de 35 à 37 heures avec des jours de repos. Il n’a ni élu ni syndicat. L’employeur envoie un projet et organise un vote quinze jours plus tard : 5 oui, 2 non, 1 absent. L’accord est-il valable ?
+> **Règle.** Sous 11 salariés, l’employeur peut proposer un projet d’accord. Il est valable s’il est approuvé par les deux tiers du **personnel**, au moins quinze jours après sa communication.
+> **Application.** Deux tiers de 8 font 5,33 : il faut 6 oui. On compte le personnel, pas les votants. L’absent pèse donc comme un non.
+> **Conclusion.** Avec 5 oui, le projet est rejeté, même si 5 votants sur 7 l’approuvent. Il peut être modifié et soumis de nouveau.
+
+= Négociation obligatoire : Discussion que l’employeur doit ouvrir à dates régulières.
 = Suffrages exprimés : Votes valables, sans les absents ni les bulletins blancs.
 = Procès-verbal de désaccord : Document qui constate l’échec d’une négociation.
+= Salarié mandaté : Salarié qui reçoit d’un syndicat le pouvoir de négocier un accord.
 
 !retenir Avant de négocier, comptez. Pendant, informez. Après, écrivez.
 
-# Le contrôle, le conflit, le juge | 2
+# Un bouclier pour les représentants | 2
 
-Mars. L’inspectrice du travail visite la réserve. Avril. L’Urssaf annonce un contrôle. Mai. Un ancien gardien saisit les prud’hommes. Claire soupire. Bilal sort trois chemises de couleur. « Trois visiteurs, trois langages. »
+Nadège a défendu un collègue avec énergie, trop d’énergie au goût de Claire. Le lendemain, la directrice demande à Bilal une lettre de licenciement. Il ne prend pas de stylo. Il prend le téléphone. « Il me faut d’abord l’accord de quelqu’un qui ne travaille pas ici. »
 
-## La visite de l’inspectrice
+## Pourquoi un bouclier ?
 
-Elle demande le document unique, les horaires affichés, le registre du personnel. Elle remarque un rayonnage qui penche. Un danger grave et immédiat : elle peut faire **arrêter** le travail dans cette allée, tout de suite. Pour le reste, elle laisse un délai.
+Celui qui parle pour les autres dérange. Sans protection, il suffirait de le renvoyer. La loi ne protège donc pas la personne, mais sa **mission**. Elle n’interdit pas de licencier Nadège. Elle demande qu’une autorité neutre vérifie pourquoi.
+
+## Qui est protégé, et jusqu’à quand ?
+
+| Représentant | Après la fin du mandat |
+| Élu du CSE, titulaire ou suppléant | Six mois |
+| Candidat aux élections, même battu | Six mois à partir de la candidature |
+| Délégué syndical, RSS | Douze mois, s’il a exercé un an |
+| Premier salarié qui demande des élections | Six mois, si un syndicat reprend sa demande |
+| Conseiller prud’homal, conseiller du salarié | Pendant le mandat, puis six ou douze mois |
+
+La protection commence même un peu **avant** la candidature, si l’employeur savait qu’elle allait arriver. Pas de licenciement éclair la veille du dépôt des listes.
+
+## La procédure
+
+%flux Licencier un salarié protégé : Entretien préalable > Avis du CSE pour un élu > Demande à l’inspection du travail > Enquête contradictoire > Autorisation ou refus
+
+L’inspecteur vérifie quatre choses.
+
+1. La procédure est-elle régulière ?
+2. Les faits sont-ils **réels** et assez **graves** ?
+3. Y a-t-il un **lien** avec le mandat ?
+4. Existe-t-il une raison d’intérêt général pour refuser, comme la disparition de toute représentation ?
+
+Il a deux mois. Son silence vaut **refus**. Sa décision peut être contestée devant le ministre ou le tribunal **administratif**, dans les deux mois.
+
+L’autorisation est nécessaire pour **toute** rupture voulue par l’employeur : licenciement personnel ou économique, mise à la retraite, fin d’un CDD dans certains cas. Elle l’est aussi pour une **rupture conventionnelle** : l’inspecteur l’**autorise**, au lieu de l’homologation habituelle. En novembre 2026, la Cour de cassation a rappelé qu’un salarié protégé peut contester pendant douze mois une rupture conventionnelle simplement homologuée.
+
+En cas de faute grave, l’employeur peut mettre à pied tout de suite, à titre conservatoire. Si l’inspecteur refuse, la mise à pied est effacée et le salaire est dû.
+
+## Et si l’on s’en passe ?
+
+La rupture sans autorisation est **nulle**. Le salarié choisit.
+
+**Il veut revenir.** Il obtient :
+
+- la réintégration dans son poste ;
+- les salaires perdus depuis le départ.
+
+**Il ne veut pas revenir.** Il obtient :
+
+- les salaires jusqu’à la fin de la protection, trente mois au plus ;
+- les indemnités de rupture ;
+- au moins six mois de salaire pour rupture illicite.
+
+!exemple [Une colère à 60 000 €] Un magasin renvoie un élu à 2 000 € par mois, sans autorisation, alors qu’il restait 20 mois de protection. Le salarié ne veut pas revenir. Il obtient 20 × 2 000 = 40 000 €, plus au moins 12 000 € pour la rupture illicite, plus le préavis et l’indemnité de licenciement. La directrice « n’avait pas le temps » de demander.
+
+## Même les petits changements
+
+Un salarié protégé peut refuser une simple modification de ses **conditions de travail** : un horaire décalé, un autre rayon. Pour les autres salariés, ce serait une faute. Pour lui, l’employeur doit renoncer, ou demander à l’inspecteur l’autorisation de licencier.
+
+## L’entrave
+
+L’**entrave** est un délit. Elle consiste à gêner la mise en place ou le travail des représentants.
+
+| Exemple d’entrave | Peine possible |
+| Ne pas organiser les élections | Un an de prison et 7 500 € d’amende |
+| Ne pas consulter le CSE, refuser les documents | 7 500 € d’amende |
+| Gêner l’exercice du droit syndical | Un an de prison et 3 750 € d’amende |
+
+Pour une société, l’amende est multipliée par cinq. L’inspection dresse un procès-verbal, et le CSE ou un syndicat peut demander réparation. Le programme ne vous demande pas de détailler les éléments pénaux de l’infraction. Il vous demande de la **reconnaître**.
+
+? Un suppléant du CSE, dont le mandat s’est terminé il y a quatre mois, commet une faute grave. Que faut-il faire pour le licencier ?
++ Demander l’autorisation de l’inspection du travail
+~ Rien de spécial, son mandat est fini
+~ Demander l’accord du CSE
+> Les anciens élus restent protégés six mois. Un suppléant est protégé comme un titulaire.
+
+?! Le 10 mai, Marc écrit à Claire qu’il sera candidat aux élections de juin. Le 12 mai, Claire le convoque pour des retards qui durent depuis un an. Le 28 mai, elle le licencie sans autre démarche. La liste où figure Marc est déposée le 20 mai. Que peut-il demander ?
+> **Règle.** Le candidat est protégé pendant six mois. La protection joue aussi si l’employeur connaissait l’imminence de la candidature au moment de la convocation.
+> **Application.** Marc a écrit le 10 mai. Claire l’a convoqué le 12, en connaissant sa candidature. Il était donc protégé, même si la liste n’a été déposée que le 20.
+> **Conséquence.** Le licenciement sans autorisation est nul. Marc peut demander sa réintégration avec ses salaires, ou des indemnités.
+> **Remarque.** Les retards sont peut-être réels. Peu importe à ce stade : l’inspecteur devait en juger, pas Claire. La date de la convocation fait aussi soupçonner une discrimination.
+
+= Salarié protégé : Représentant dont la rupture du contrat doit être autorisée par l’inspection du travail.
+= Entrave : Délit qui consiste à gêner la mise en place ou l’action des représentants du personnel.
+= Autorisation administrative : Accord de l’inspecteur du travail avant de licencier.
+= Réintégration : Retour du salarié dans l’entreprise après une rupture annulée.
+
+!retenir On protège la mission, pas la personne. Sans autorisation, la rupture est nulle, même si la faute est vraie.
+
+# Le contrôle frappe à la porte | 2
+
+Mars. L’inspectrice du travail visite la réserve. Avril. L’Urssaf annonce un contrôle. Claire soupire. Bilal sort deux chemises de couleur. « Deux visiteurs, deux langages. »
+
+## L’inspection du travail
+
+L’inspecteur fait respecter le Code du travail et les accords. Il est **indépendant** : une convention de l’OIT de 1947 le garantit. Il conseille, contrôle, enquête et peut concilier.
+
+| Pouvoir | Limite |
+| Entrer sans prévenir, de jour comme de nuit | Pas dans un domicile sans accord |
+| Se faire montrer les documents obligatoires | Pas de fouille |
+| Interroger seul à seul | Il garde secrète l’origine d’une plainte |
+| Demander une vérification technique | Aux frais de l’entreprise |
+
+### Que se passe-t-il après la visite ?
+
+%pyramide Du plus sévère au plus léger : Procès-verbal au procureur > Arrêt des travaux ou saisie du juge > Amende administrative > Mise en demeure > Lettre d’observations
+
+L’inspectrice remarque un rayonnage qui penche. Un danger grave et immédiat : elle peut faire **arrêter** le travail dans cette allée, tout de suite. Pour le reste, elle laisse un délai.
+
+L’**amende administrative** est proposée par l’inspecteur et décidée par son directeur régional. Elle va jusqu’à **4 000 €** par salarié concerné, et le double en cas de répétition. Elle punit le non-respect des durées maximales, des repos, du SMIC, de l’hygiène. Depuis le 27 juin 2026, elle punit aussi l’absence du **document unique** sur les risques, ou de sa mise à jour.
+
+Refuser l’entrée à un inspecteur ou lui mentir est un délit.
 
 La bonne attitude : accompagner, répondre, noter. La mauvaise : cacher. Un document manquant se produit plus tard. Un mensonge reste.
 
-## Le contrôle de l’Urssaf
+## L’Urssaf
+
+L’Urssaf **encaisse** les cotisations et vérifie qu’elles sont justes.
+
+%flux Un contrôle, du courrier au juge : Avis, 30 jours avant > Visite et documents > Lettre d’observations > Réponse sous 30 jours > Mise en demeure > Commission de recours > Tribunal judiciaire
 
 | Point contrôlé | Erreur fréquente |
 | Repas et déplacements | Remboursés sans justificatif |
 | Voiture de fonction | Avantage oublié sur le bulletin |
 | Heures supplémentaires | Payées en « prime », sans les écrire |
 | Stagiaires | Gratification trop élevée, sans cotisations |
+| Indemnités de rupture | Part imposable oubliée |
 
 La lettre d’observations chiffre chaque erreur. On répond point par point : la règle, le document, le calcul. Une bonne réponse fait souvent baisser la note.
 
-## Le gardien et ses heures
+Le contrôle remonte sur les **trois** dernières années, plus l’année en cours. En cas de travail dissimulé, sur **cinq** ans. Et dans ce cas, l’Urssaf arrive sans prévenir.
 
-Youssef a quitté l’entreprise. Il réclame 180 heures supplémentaires. Son dossier : un carnet, rempli chaque nuit.
+!exemple [Poser la question avant] Un doute sur une prime ? L’employeur peut demander à l’Urssaf une réponse écrite, le **rescrit social**. Elle engage l’organisme. C’est gratuit, et c’est la question la moins chère de l’année.
 
-!scene [Devant le bureau de jugement] « Votre carnet a été écrit après coup », dit l’avocat de la jardinerie.
-! « Il est précis, daté, et il indique les rondes », répond Youssef.
-! La présidente se tourne vers Claire : « Avez-vous un relevé des horaires ? »
-! Silence. L’employeur doit pouvoir montrer les heures faites. Sans relevé, le carnet pèse lourd.
+## Le travail dissimulé
 
-Le juge ne demande pas une preuve parfaite. Il demande au salarié des éléments **assez précis** pour que l’employeur puisse répondre. Puis il compare.
+On dit « travail au noir ». La loi vise deux comportements volontaires.
 
-## Trop tard, ou pas ?
+**Cacher une activité :**
+
+- ne pas s’inscrire, ne pas déclarer ses recettes ;
+- se dire à l’étranger alors que l’on travaille en France.
+
+**Cacher un emploi salarié :**
+
+- ne pas faire la déclaration avant l’embauche ;
+- ne pas remettre de bulletin, ou y écrire moins d’heures ;
+- déguiser un salarié en indépendant.
+
+Attention aux heures oubliées sur le bulletin. En novembre 2026, la Cour de cassation l’a redit : inscrire volontairement moins d’heures que les heures faites est du travail dissimulé, même si l’employeur corrige plus tard.
+
+### Le prix
+
+- Jusqu’à **trois ans** de prison et 45 000 € d’amende, 225 000 € pour une société.
+- Les cotisations, avec de fortes majorations, et la perte d’allègements.
+- Le remboursement d’aides publiques, une fermeture temporaire, l’exclusion des marchés publics. Une loi du 25 juin 2026 a durci ces mesures.
+- Pour le salarié, si le contrat est rompu : **six mois de salaire**, en plus du reste.
+
+### Le client aussi
+
+Un donneur d’ordre qui confie une prestation d’au moins **5 000 €** hors taxes doit demander à son sous-traitant, à la signature puis tous les six mois, une attestation de l’Urssaf. S’il oublie, il peut payer à sa place.
+
+? L’Urssaf envoie une lettre d’observations le 1er juin. L’employeur pense que le calcul est faux. Quelle est la première démarche utile ?
++ Répondre par écrit, point par point, dans le délai de trente jours
+~ Saisir directement la Cour de cassation
+~ Ne rien faire et attendre l’huissier
+> La période contradictoire sert à cela. Ensuite viennent la mise en demeure, la commission de recours amiable dans les deux mois, puis le tribunal judiciaire.
+
+?! Le café d’à côté emploie Nora. Son contrat prévoit 24 heures, son bulletin aussi. Elle en fait 35, et le reste est payé en espèces, « pour l’arranger ». Qualifiez la situation et dites ce que risque chacun.
+> **Règle.** Mentionner volontairement sur le bulletin un nombre d’heures inférieur aux heures réelles constitue une dissimulation d’emploi salarié.
+> **Application.** Onze heures par semaine manquent. Le paiement en espèces montre que l’employeur le sait : l’intention est claire. L’accord de Nora ne change rien, car la règle est d’ordre public.
+> **L’employeur** risque des poursuites pénales, un redressement sur cinq ans, le remboursement d’aides, et six mois de salaire à Nora si le contrat est rompu.
+> **Nora** perd déjà quelque chose sans le voir : ses droits à la retraite, au chômage et aux indemnités de maladie sont calculés sur 24 heures.
+
+= Inspection du travail : Service de l’État qui contrôle l’application du droit du travail.
+= Mise en demeure : Ordre écrit de se mettre en règle dans un délai.
+= Lettre d’observations : Document où l’Urssaf décrit et chiffre les erreurs trouvées.
+= Rescrit social : Réponse écrite de l’Urssaf qui l’engage sur une question précise.
+= Travail dissimulé : Fait de cacher volontairement une activité ou un emploi salarié.
+
+!retenir L’inspecteur protège les personnes, l’Urssaf protège la caisse. Pour les deux, la seule défense tient en trois mots : écrit, daté, complet.
+
+# À chaque litige, son juge | 2
+
+Un même mardi, quatre courriers arrivent. Un ancien vendeur réclame des congés. Un syndicat conteste une élection. La caisse refuse un accident. Le tribunal de police convoque Claire. « Quel est le tribunal du travail ? » demande-t-elle. Il n’y en a pas un. Il y en a cinq.
+
+## La question qui trie
+
+%flux Trois questions pour trouver le juge : Qui s’oppose à qui ? > Individuel ou collectif ? > Quelle décision attaque-t-on ? > Le juge
+
+| Litige | Juge |
+| Un salarié contre son employeur, à propos du contrat | **Conseil de prud’hommes** |
+| Élections, désignation d’un délégué, accord collectif, CSE, grève | **Tribunal judiciaire** |
+| Un assuré ou un employeur contre une caisse ou l’Urssaf | **Tribunal judiciaire**, pôle social |
+| Une décision de l’inspecteur ou du ministre | **Tribunal administratif** |
+| Une infraction : accident, travail dissimulé, entrave | **Juge pénal** |
+
+## Le juge civil
+
+Les prud’hommes jugent l’individuel. Le chapitre suivant leur est consacré. Le **tribunal judiciaire** juge presque tout le reste.
+
+Son **pôle social** traite les litiges de sécurité sociale : refus de reconnaître un accident, taux d’incapacité, cotisations, faute inexcusable. Avant d’y aller, un passage est obligatoire.
+
+%flux Contester une décision de la caisse : Décision > Commission de recours amiable, dans les deux mois > Réponse, ou silence de deux mois > Pôle social, dans les deux mois
+
+Pour les questions médicales, la commission est composée de médecins : c’est la commission **médicale** de recours amiable.
+
+## Le juge pénal
+
+Il ne répare pas d’abord : il **punit**. Il juge au nom de la société, sur poursuite du procureur.
+
+| Infraction | Exemple | Tribunal |
+| Contravention | Bulletin de paie non remis, document unique absent | Tribunal de police |
+| Délit | Harcèlement, travail dissimulé, entrave, blessures involontaires | Tribunal correctionnel |
+
+La victime peut se joindre au procès et demander réparation : elle est **partie civile**. En matière d’accident du travail, sa réparation passe pourtant en principe par la caisse et le pôle social.
+
+## Le juge administratif
+
+Quand une **administration** décide, son juge est le tribunal administratif. Il contrôle l’autorisation de licencier un salarié protégé, l’homologation d’un plan de sauvegarde de l’emploi, une amende de l’inspection.
+
+Un piège apparaît. L’inspecteur autorise le licenciement de Nadège. Elle conteste cette **autorisation** devant le juge administratif, pas devant les prud’hommes. Les prud’hommes ne peuvent pas dire que la cause n’était pas sérieuse, si l’inspecteur a dit le contraire.
+
+## Les étages au-dessus
+
+%pyramide Faire rejuger : Cour de cassation ou Conseil d’État > Cour d’appel > Premier juge
+
+- La **cour d’appel** rejuge les faits et le droit. Le délai est d’un mois en général après la notification. Pour les prud’hommes, l’appel n’est ouvert que si la demande dépasse **5 000 €**.
+- La **Cour de cassation** ne rejuge pas les faits. Elle vérifie que la règle a été bien appliquée. Le délai est de deux mois.
+- Le **Conseil d’État** joue ce rôle pour les juges administratifs.
+
+Trois autres juges répondent à des questions posées pendant un procès : le **Conseil constitutionnel**, la **Cour de justice de l’Union européenne** et, à la fin, la **Cour européenne des droits de l’homme**.
+
+## Un même fait, plusieurs juges
+
+!exemple [Une chute, quatre dossiers] Un intérimaire tombe d’un toit. La caisse refuse d’abord la prise en charge : **pôle social**. L’inspecteur dresse un procès-verbal : **tribunal correctionnel**. Le salarié réclame des heures non payées : **prud’hommes**. L’entreprise conteste l’arrêt du chantier : **juge administratif**. Un même matin, quatre salles.
+
+? Un salarié veut faire reconnaître la faute inexcusable de son employeur après un accident. Quel juge saisir ?
++ Le pôle social du tribunal judiciaire
+~ Le conseil de prud’hommes
+~ Le tribunal administratif
+> La faute inexcusable relève du droit de la sécurité sociale. En juillet 2026, la Cour de cassation a encore rejeté une demande portée devant les prud’hommes pour un manquement à la sécurité lié à un accident du travail.
+
+?! Trouvez le juge compétent dans ces six cas. 1 : Sonia conteste un avertissement. 2 : l’Avenir demande l’annulation de l’élection du CSE. 3 : la jardinerie conteste un redressement. 4 : l’inspecteur refuse le licenciement d’un élu, et Claire n’est pas d’accord. 5 : une apprentie n’a pas été payée. 6 : le procureur poursuit pour travail dissimulé.
+> **1.** Conseil de prud’hommes : litige individuel sur le contrat.
+> **2.** Tribunal judiciaire, dans les quinze jours.
+> **3.** Commission de recours amiable d’abord, puis pôle social du tribunal judiciaire.
+> **4.** Recours devant le ministre du Travail ou tribunal administratif, dans les deux mois.
+> **5.** Conseil de prud’hommes, et même sa formation de **référé** : la créance n’est pas sérieusement contestable.
+> **6.** Tribunal correctionnel : c’est un délit.
+
+= Pôle social : Partie du tribunal judiciaire qui juge les litiges de sécurité sociale.
+= Commission de recours amiable : Étape obligatoire avant de saisir le juge contre une caisse.
+= Partie civile : Victime qui demande réparation devant le juge pénal.
+= Pourvoi : Recours devant la Cour de cassation ou le Conseil d’État.
+
+!retenir Individuel : prud’hommes. Collectif et caisse : tribunal judiciaire. Administration : juge administratif. Infraction : juge pénal.
+
+# Un matin aux prud’hommes | 2
+
+Neuf heures. Une salle un peu froide. Derrière la table, une chef d’entreprise de peinture et un comptable syndicaliste. Pas de robe. Ils sont juges, pourtant. Devant eux, Youssef, l’ancien gardien, serre un carnet à spirale. Il réclame 180 heures supplémentaires.
+
+## Un tribunal pas comme les autres
+
+Le **conseil de prud’hommes** est **paritaire** : autant de conseillers salariés que de conseillers employeurs. Ils sont proposés par les syndicats et les organisations patronales, et nommés pour quatre ans. Ils jugent des litiges **individuels** nés d’un contrat de travail ou d’apprentissage de droit privé.
+
+Il compte cinq sections : industrie, commerce, agriculture, activités diverses, encadrement. Les **cadres** vont tous dans la dernière.
+
+Quel conseil ? Celui du lieu où le salarié travaille. S’il travaille chez lui ou sur les routes, celui de son domicile. Il peut aussi choisir le lieu de l’embauche ou celui du siège.
+
+## Le chemin
+
+%flux De la requête au jugement : Requête > Bureau de conciliation et d’orientation > Mise en état > Bureau de jugement > Départage si égalité > Jugement
+
+1. **La requête.** Elle dit qui demande, contre qui, quoi et pourquoi. Depuis le 1er mars 2026, une contribution de **50 €** est à payer, sauf pour ceux qui ont l’aide juridictionnelle. Depuis le 1er octobre 2026, on joint la liste des pièces : les pièces elles-mêmes s’échangent entre les parties.
+2. **La conciliation.** Un conseiller de chaque camp. On cherche un accord, en privé. Pour un licenciement contesté, un barème donne une somme indicative : par exemple dix mois de salaire entre huit et douze ans d’ancienneté. Un accord met fin au procès.
+3. **La mise en état.** On échange arguments et preuves.
+4. **Le jugement.** Quatre conseillers, deux de chaque camp.
+5. **Le départage.** À deux contre deux, un juge professionnel vient trancher.
+
+Le salarié peut venir seul. Il peut se faire aider par un avocat, un **défenseur syndical**, un collègue, son époux ou son partenaire.
+
+### Quand on ne peut pas attendre
+
+La formation de **référé** agit en quelques semaines : salaire impayé, bulletin non remis, trouble évident. Elle prend des mesures provisoires.
+
+## Combien de temps pour agir ?
+
+%barres Les délais, en mois : Rupture du contrat 12 > Exécution du contrat 24 > Salaires 36 > Discrimination et harcèlement 60
 
 Youssef est parti le 30 juin 2026. Il saisit le conseil le 15 mai 2027.
 
@@ -13700,31 +14787,90 @@ Youssef est parti le 30 juin 2026. Il saisit le conseil le 15 mai 2027.
 - **Réclamer des salaires :** trois ans. Il peut remonter trois ans avant la rupture du contrat.
 - **Demander réparation pour un manque de repos :** deux ans.
 
-%barres Les délais pour agir, en mois : Rupture du contrat 12 > Exécution du contrat 24 > Salaires 36 > Discrimination et harcèlement 60
+## Qui doit prouver ?
 
-## Se mettre d’accord
+En général, celui qui demande doit prouver. En droit du travail, la charge est souvent **partagée**.
 
-Avant le jugement, une **conciliation** est possible. Pour un licenciement contesté, un barème donne une somme indicative, selon l’ancienneté. L’accord met fin au procès. Hors du tribunal, une **transaction** joue le même rôle : chacun fait une concession. Elle ne se signe jamais avant la rupture.
+| Sujet | Le salarié | L’employeur |
+| Heures faites | Présente des éléments assez précis | Répond avec ses relevés |
+| Discrimination, harcèlement | Présente des faits qui font penser que… | Prouve une raison étrangère |
+| Faute grave | Rien à prouver | Prouve la faute |
+| Cause d’un licenciement | Pas de charge particulière | Pas de charge particulière : le doute profite au salarié |
+
+!scene [Devant le bureau de jugement] « Ce carnet a été écrit après coup », dit l’avocat de la jardinerie.
+! « Il est précis, daté, et il indique les rondes », répond Youssef.
+! La présidente se tourne vers Claire : « Avez-vous un relevé des horaires ? »
+! Silence. L’employeur doit pouvoir montrer les heures faites. Sans relevé, le carnet pèse lourd.
+
+### Et les preuves obtenues en secret ?
+
+Un enregistrement caché, une caméra non déclarée. Longtemps, le juge civil les jetait. Depuis le 22 décembre 2023, l’Assemblée plénière de la Cour de cassation a changé la règle. Une preuve **déloyale** ou illicite peut être admise si deux conditions sont réunies : elle est **indispensable**, et l’atteinte est **proportionnée** au but. Si un autre moyen existait, elle est écartée.
+
+## Se mettre d’accord sans juge
+
+Une **transaction** est un contrat : chacun fait une **concession**, et le litige s’arrête. Elle ne peut être signée qu’**après** la rupture définitive du contrat. Avant, le salarié n’est pas libre.
 
 ? Une salariée signe une transaction la veille de son licenciement. Que vaut-elle ?
 + Rien : elle doit être conclue après la rupture
 ~ Elle est valable, elle est signée
 ~ Elle est valable si l’indemnité est élevée
-> Avant la rupture, le salarié n’est pas libre. Une transaction trop tôt est nulle.
+> Avant la rupture, le salarié est encore sous l’autorité de l’employeur. Une transaction trop tôt est nulle.
 
 ?! Un salarié présente un tableau de ses heures, jour par jour. L’employeur répond : « Il ne prouve rien. » Que fera le juge ?
 > Le salarié n’a pas à tout prouver. Il présente des éléments assez précis : un tableau journalier suffit.
 > L’employeur doit répondre avec ses propres éléments : plannings, badges, relevés.
 > Faute de réponse sérieuse, le juge se forge une conviction et peut accorder tout ou partie des heures.
 
+?! Une aide-comptable, licenciée le 14 février 2026, écrit au conseil de prud’hommes le 3 mars 2027. Elle conteste la cause du licenciement, réclame une prime contractuelle de décembre 2024 et des dommages pour un harcèlement subi en 2023. Que peut-elle encore demander ?
+> **La rupture.** Le délai est de douze mois après la notification. Il a pris fin le 14 février 2027. Sa demande est trop tardive.
+> **La prime.** C’est un salaire : trois ans. Décembre 2024 est dans le délai. Sa demande est recevable.
+> **Le harcèlement.** Cinq ans pour demander réparation. Les faits de 2023 sont dans le délai. Elle peut même soutenir que le licenciement est nul s’il est lié au harcèlement, car cette action échappe au délai de douze mois.
+> **La leçon.** Une même personne, trois demandes, trois délais. On les traite toujours séparément.
+
+= Conseil de prud’hommes : Juge paritaire des litiges individuels du travail.
+= Départage : Intervention d’un juge professionnel quand les conseillers sont à égalité.
+= Référé : Procédure rapide pour des mesures urgentes ou évidentes.
+= Prescription : Délai après lequel on ne peut plus agir en justice.
 = Transaction : Accord écrit qui met fin à un litige, avec des concessions de chaque côté.
-= Relevé d’heures : Document qui prouve la durée du travail de chaque salarié.
 
-!retenir Trois visiteurs, une seule défense : des documents à jour, datés, complets.
+!retenir Douze mois pour la rupture, deux ans pour l’exécution, trois ans pour le salaire, cinq pour le harcèlement. Et l’on écrit tout, tout de suite.
 
-# Embaucher Sonia | 3
+# Choisir sans exclure | 3
 
-Avril approche. Il faut une vendeuse pour le rayon des plantes. Claire veut quelqu’un « de jeune et de dynamique ». Bilal rature la phrase avant qu’elle ne parte à l’imprimerie. Suivons l’embauche de Sonia, de l’annonce au premier matin.
+Avril approche. Il faut une vendeuse pour le rayon des plantes. Claire écrit : « Cherchons jeune femme dynamique, sans enfant, disponible. » Bilal lit la phrase deux fois. Il compte quatre erreurs en sept mots. Il rature avant que l’annonce ne parte à l’imprimerie.
+
+## Une liberté avec des bornes
+
+L’employeur choisit librement ses collaborateurs. Mais quatre bornes l’entourent.
+
+%matrice Les limites à l’embauche : Interdire = Enfants, étrangers sans autorisation > Réserver = Travailleurs handicapés, 6 % dès 20 salariés > Donner la priorité = Anciens licenciés économiques > Ne pas discriminer = Tous les postes, toutes les étapes
+
+### Certaines personnes ne peuvent pas être embauchées
+
+- Les mineurs de moins de **16 ans**, sauf exceptions : stage scolaire, apprentissage à la fin du collège, travaux légers pendant la moitié des vacances dès 14 ans, avec l’autorisation de l’inspecteur.
+- Les **étrangers** sans autorisation de travail. Les citoyens de l’Union européenne n’en ont pas besoin. L’employeur vérifie le titre auprès de la préfecture au moins deux jours ouvrables avant l’embauche.
+
+### Certaines personnes ont une priorité
+
+- Dès **20 salariés**, l’entreprise doit employer **6 %** de travailleurs handicapés, ou payer une contribution.
+- Un salarié licencié pour motif économique a une **priorité de réembauche** pendant un an, s’il la demande.
+- Un salarié à temps partiel qui veut un temps plein passe avant un candidat extérieur, à compétence égale.
+
+## La discrimination
+
+**Discriminer**, c’est traiter une personne moins bien qu’une autre à cause d’un **critère interdit** par la loi. Il y en a plus de vingt : origine, sexe, âge, grossesse, situation de famille, santé, handicap, religion, opinions, syndicat, orientation sexuelle, apparence physique, lieu de résidence, nom de famille…
+
+| Discrimination directe | Discrimination indirecte |
+| « Pas de femme pour ce poste » | « Taille minimale : 1,80 m », sans raison |
+| Le critère interdit est écrit | Le critère semble neutre, mais il écarte un groupe |
+
+Une différence est permise si une **exigence essentielle du métier** la justifie : une actrice pour jouer une reine. Le goût des clients n’est pas une exigence essentielle.
+
+### La preuve en deux temps
+
+%flux Discrimination, qui prouve quoi ? : Le candidat présente des faits > Le juge y voit un indice sérieux > L’employeur prouve une raison étrangère > Le juge décide
+
+La décision discriminatoire est **nulle**. C’est aussi un délit : trois ans de prison et 45 000 € d’amende au plus. Le **Défenseur des droits** aide gratuitement les victimes.
 
 ## L’annonce
 
@@ -13733,107 +14879,527 @@ Avril approche. Il faut une vendeuse pour le rayon des plantes. Claire veut quel
 | « Vendeuse » | « Vendeur ou vendeuse » | Le sexe aussi |
 | « Sans enfant, disponible » | « Travail un samedi sur deux » | On décrit le poste, pas la vie de la personne |
 
+L’annonce est en français, datée, et n’est pas mensongère. Une offre fantôme, qui sert seulement à remplir un fichier de CV, est interdite.
+
 ## L’entretien
 
-On demande : l’expérience, les diplômes utiles, la disponibilité pour les horaires du poste. On évite : la santé, la famille, la religion, le logement, le syndicat. Un test est permis s’il est annoncé et utile au poste. Le candidat peut demander ses résultats.
+Une question est permise si elle a un **lien direct et nécessaire** avec le poste.
 
-## La promesse
+| On peut demander | On ne peut pas demander |
+| L’expérience, les diplômes utiles | La grossesse, un projet d’enfant |
+| La disponibilité pour les horaires du poste | La religion, les opinions |
+| Le permis, pour un poste de livreur | L’état de santé : c’est l’affaire du médecin du travail |
+| Les langues parlées, si elles servent | L’adhésion à un syndicat |
 
-Claire envoie un courriel : « Je vous confirme votre embauche comme vendeuse à partir du 5 avril, pour 2 190 € brut par mois. » L’emploi, le salaire, la date : tout y est, et le ton est ferme. C’est une **promesse unilatérale**. Si Claire change d’avis avant la réponse de Sonia, le contrat est quand même formé. La rupture coûterait un licenciement sans cause.
+Les tests sont permis s’ils sont utiles et **annoncés**. Le candidat peut demander ses résultats. Un logiciel qui trie les CV suit les mêmes règles : une machine peut discriminer sans le savoir, et c’est l’employeur qui répond.
 
-## Le contrat, ligne par ligne
+Le candidat, lui, doit répondre **de bonne foi**. S’il ment sur un diplôme indispensable, son contrat peut être annulé. Mais il peut se taire sur une question interdite. Une candidate enceinte n’a jamais à le dire.
+
+? Un restaurant refuse un serveur parce que « les clients préfèrent les jeunes ». Est-ce justifié ?
++ Non, la préférence des clients n’est pas une exigence essentielle du métier
+~ Oui, le client est roi
+~ Oui, si le restaurant l’écrit dans l’annonce
+> L’âge est un critère interdit. Écrire le motif ne le rend pas légal : il devient seulement plus facile à prouver.
+
+?! Une jardinerie concurrente reçoit deux candidates. Mona a dix ans d’expérience. Elle mentionne qu’elle rentre de congé de maternité. Le poste va à une débutante sans enfant. Le courriel de refus dit : « Nous cherchons quelqu’un de plus disponible. » Mona peut-elle agir, et comment ?
+> **Règle.** Aucune personne ne peut être écartée d’un recrutement en raison de son sexe, de sa maternité ou de sa situation de famille. La preuve est aménagée : des faits laissant supposer la discrimination suffisent pour que l’employeur doive se justifier.
+> **Application.** Trois faits : l’expérience bien supérieure de Mona, la mention du congé de maternité, et le mot « disponible » alors qu’elle n’a refusé aucun horaire. Ils font penser à une discrimination. L’employeur doit prouver une raison objective : un test, une compétence précise.
+> **Juge et délai.** Conseil de prud’hommes, dans les cinq ans. Elle peut aussi saisir le Défenseur des droits ou porter plainte.
+> **Conclusion.** Sans raison objective, elle obtiendra réparation.
+
+= Discrimination : Traitement défavorable fondé sur un critère interdit par la loi.
+= Discrimination indirecte : Règle neutre en apparence qui désavantage un groupe sans raison valable.
+= Priorité de réembauche : Droit, pendant un an, d’être informé des postes disponibles après un licenciement économique.
+= Défenseur des droits : Autorité indépendante qui aide gratuitement les victimes de discrimination.
+
+!retenir Décrivez le poste, jamais la personne. Si une question n’aide pas à faire le travail, elle ne se pose pas.
+
+# Du oui au premier matin | 3
+
+Lundi, 18 h 04. Claire envoie un courriel à Sonia : « Je vous confirme votre embauche comme vendeuse à partir du 5 avril, pour 2 190 € brut par mois. » Mardi, 9 h 12, un autre candidat la fait changer d’avis. Trop tard ? Tout dépend de cinq mots.
+
+## Offre ou promesse ?
+
+En septembre 2017, la Cour de cassation a séparé deux choses que l’on confondait.
+
+| | Offre de contrat | Promesse unilatérale |
+| Ce que l’on écrit | Une proposition : emploi, salaire, date, et l’idée d’être lié si l’autre accepte | Un engagement ferme : le candidat n’a plus qu’à dire oui |
+| Avant la réponse, l’employeur peut-il changer d’avis ? | Oui, si le candidat n’a pas encore reçu l’offre, ou après le délai prévu | Non |
+| S’il se rétracte quand même | Des dommages et intérêts, pas de contrat | Le contrat est **formé** : la rupture est un licenciement sans cause |
+
+Le courriel de Claire dit « je vous confirme votre embauche ». L’emploi, le salaire et la date y figurent. C’est une promesse. Se rétracter coûterait cher.
+
+## Quatre conditions de fond
+
+Le contrat de travail est d’abord un contrat.
+
+1. Un **consentement** libre, sans erreur, sans mensonge, sans menace.
+2. La **capacité** : 18 ans, ou un accord des parents pour un mineur.
+3. Un **contenu** licite et certain.
+4. Un **but** licite.
+
+## La forme
+
+Le **CDI à temps plein** n’exige pas d’écrit. Deux personnes qui se serrent la main forment un contrat. Mais la convention collective l’impose souvent, et la prudence toujours.
+
+L’écrit est **obligatoire** pour tous les autres : CDD, intérim, temps partiel, apprentissage, professionnalisation. Sans lui, le contrat est présumé être un CDI à temps plein.
+
+Depuis novembre 2023, l’employeur doit en plus remettre des **informations écrites** : identité, lieu, titre du poste, date, salaire, durée du travail, essai dans les **sept jours** ; congés, formation, préavis, convention collective dans le **mois**.
+
+## Les formalités
+
+%flux Autour de l’embauche : Déclaration à l’Urssaf, avant > Contrat et informations > Registre du personnel, le jour même > Consignes de sécurité > Visite de prévention, dans les trois mois
+
+La **déclaration préalable à l’embauche** se fait au plus tôt huit jours avant, au plus tard **avant** la prise de poste. Une seule déclaration sert à tout : immatriculation, chômage, médecine du travail. L’oubli coûte une pénalité, et peut devenir du travail dissimulé.
+
+La visite de prévention est faite **avant** l’embauche pour les postes dangereux, le travail de nuit et les mineurs. Marc, cariste, a besoin d’une **autorisation de conduite** ; Youssef, gardien de nuit, voit un professionnel de santé avant de commencer.
+
+## Le contrat de Sonia, ligne par ligne
 
 | Clause | Texte simple | À vérifier |
 | Emploi | Vendeuse, niveau 2 de la branche | Le niveau fixe le salaire minimal |
 | Durée | 35 heures par semaine | Les horaires peuvent bouger, pas la durée |
-| Lieu | Tours et communes voisines | Une zone précise |
+| Lieu | Tours | Simple information, sauf si le contrat dit « exclusivement » |
 | Essai | Deux mois, renouvelable une fois | Permis par la branche ? |
 | Salaire | 2 190 € brut par mois | Au-dessus du SMIC et du minimum de branche |
-| Convention | Celle du commerce de détail concerné | Elle doit être citée |
+| Convention | Celle du commerce concerné | Elle doit être citée |
 
-!exemple [Le piège du renouvellement] Le 31 mai, Claire dit à Sonia : « On prolonge l’essai de deux mois. » Sonia sourit et continue à travailler. Est-ce suffisant ? Non. Il faut un accord **clair et écrit**, donné avant la fin du premier essai. Sans lui, l’essai est terminé et le CDI est définitif.
+Le contrat est rédigé en **français**. Un salarié étranger peut demander une traduction. Si les deux textes se contredisent, il choisit celui qui lui est favorable.
 
-## Le premier matin
-
-1. Déclaration faite avant l’arrivée : oui, la veille.
-2. Contrat signé et remis : oui.
-3. Registre du personnel rempli : oui.
-4. Équipements et consignes de sécurité : dans l’heure.
-5. Rendez-vous de prévention : dans les trois mois.
-
-? L’employeur a oublié la déclaration préalable. Que risque-t-il ?
+? L’employeur a oublié la déclaration préalable et la fait dix jours après l’arrivée du salarié. Que risque-t-il ?
 + Une pénalité, et le soupçon de travail dissimulé
-~ Rien s’il déclare à la fin du mois
+~ Rien, le mois n’est pas fini
 ~ Une simple remarque
-> La déclaration doit être faite avant l’arrivée. Un oubli volontaire est un délit.
+> La déclaration doit être faite avant l’arrivée. Un retard volontaire est un délit.
 
-?! Une candidate cache sa grossesse. L’employeur l’apprend un mois après l’embauche et rompt l’essai « pour manque de confiance ». Qu’en pensez-vous ?
-> La candidate n’avait pas à révéler sa grossesse, et son silence n’est pas une faute.
-> La rupture de l’essai est libre, sauf motif interdit. Ici, la date et les mots font penser à la grossesse.
-> La salariée présente ces faits. L’employeur doit prouver une raison étrangère. Sinon, la rupture est nulle.
+?! Le 2 mars, un hôtel écrit à Zoé : « Nous avons le plaisir de vous proposer un poste de réceptionniste, à 2 050 € brut, à compter du 1er avril. Merci de nous répondre avant le 12 mars. » Le 6 mars, il écrit : « Le poste est supprimé. » Zoé avait refusé un autre emploi. Elle répond « J’accepte » le 7 mars. Quels sont ses droits ?
+> **Qualification.** Le courriel contient l’emploi, le salaire et la date, et montre la volonté d’être lié si Zoé accepte. Mais il lui « propose » le poste et attend sa réponse : c’est une **offre**, pas une promesse qui formerait déjà le contrat.
+> **Règle.** L’offre ne peut pas être retirée avant la fin du délai fixé. Le retrait empêche la formation du contrat, mais engage la responsabilité de l’auteur.
+> **Application.** Le délai courait jusqu’au 12 mars. Le retrait du 6 mars est fautif. Le contrat n’est pas formé : l’acceptation du 7 arrive trop tard.
+> **Conclusion.** Zoé peut demander des dommages et intérêts pour son préjudice, par exemple la perte de l’autre emploi. Elle ne peut pas réclamer les indemnités d’un licenciement.
 
+= Offre de contrat : Proposition précise qui forme le contrat si l’autre l’accepte à temps.
 = Promesse unilatérale : Engagement ferme d’embaucher, qui forme le contrat même si l’employeur se rétracte.
+= Déclaration préalable à l’embauche : Déclaration faite à l’Urssaf avant l’arrivée du salarié.
 = Registre du personnel : Liste obligatoire des salariés, dans l’ordre d’embauche.
 
-!retenir Décrire le poste, jamais la personne. Écrire l’essai, jamais le supposer. Déclarer avant, jamais après.
+!retenir Une offre se retire mal. Une promesse ne se retire pas. Et l’on déclare avant, jamais après.
+
+# Le temps de s’essayer | 3
+
+Le 31 mai, à la pause, Claire dit à Sonia : « On prolonge l’essai de deux mois, d’accord ? » Sonia sourit et retourne à ses géraniums. Le 20 juin, Claire veut arrêter l’essai. Bilal secoue la tête. Un sourire n’est pas une signature.
+
+## À quoi sert l’essai ?
+
+La **période d’essai** permet à l’employeur de juger les compétences, et au salarié de voir si le travail lui convient. Pendant ce temps, chacun peut partir presque librement : pas de motif, pas d’indemnité.
+
+Elle ne se **présume pas**. Elle doit être écrite dans le contrat ou la lettre d’engagement, dès le départ. Un essai annoncé après deux semaines de travail n’existe pas.
+
+## Les durées
+
+| Catégorie, en CDI | Durée maximale | Avec un renouvellement |
+| Ouvriers et employés | **2 mois** | 4 mois |
+| Techniciens et agents de maîtrise | **3 mois** | 6 mois |
+| Cadres | **4 mois** | 8 mois |
+
+Le contrat peut prévoir moins. Pas plus.
+
+En **CDD**, l’essai dure un jour par semaine de contrat, dans la limite de **deux semaines** si le contrat fait six mois ou moins, et d’**un mois** au-delà.
+
+!exemple [Compter juste] Un CDD de dix semaines : dix jours d’essai. Un CDD de cinq mois, environ 21 semaines : la limite de deux semaines s’applique. Un CDD de neuf mois : un mois.
+
+## Renouveler
+
+Trois conditions, ensemble :
+
+1. un **accord de branche étendu** le permet ;
+2. le contrat le **prévoit** ;
+3. le salarié donne un accord **clair**, par écrit, **avant** la fin de la première période.
+
+Pour Sonia, la troisième manque. L’essai s’est terminé le 4 juin. Elle est définitivement en CDI. Toute rupture sera un licenciement.
+
+## Ce qui prolonge l’essai
+
+L’essai sert à observer le travail. S’il est suspendu, par une maladie ou des congés, il est **prolongé** d’autant. Une semaine d’absence, une semaine de plus.
+
+Le temps d’un **stage** de dernière année, suivi d’une embauche dans les trois mois, est déduit de l’essai, jusqu’à la moitié. Si le poste correspond aux tâches du stage, il est déduit en entier.
+
+## Rompre l’essai
+
+Pas de motif à donner. Mais un **délai de prévenance** à respecter.
+
+| Présence dans l’entreprise | L’employeur prévient | Le salarié prévient |
+| Moins de 8 jours | 24 heures avant | 24 heures avant |
+| 8 jours à 1 mois | 48 heures | 48 heures |
+| Plus d’1 mois | 2 semaines | 48 heures |
+| Plus de 3 mois | 1 mois | 48 heures |
+
+Ce délai ne prolonge pas l’essai. S’il manque du temps, l’employeur paie une indemnité.
+
+## Les limites
+
+%flux La rupture est-elle permise ? : L’essai existe-t-il ? > Est-il en cours ? > Le motif est-il lié aux compétences ? > Un critère interdit apparaît-il ?
+
+- Une rupture **discriminatoire** est nulle : grossesse, santé, syndicat.
+- Une rupture **abusive** ouvre droit à réparation : arrêter l’essai pour une raison étrangère aux compétences, comme la suppression du poste, ou après trois jours sans rien donner à faire.
+- Si l’employeur reproche une **faute**, il doit suivre la procédure disciplinaire.
+
+? Un cadre a un essai de quatre mois. Il est malade trois semaines pendant le deuxième mois. Que devient l’essai ?
++ Il est prolongé de trois semaines
+~ Il se termine à la date prévue
+~ Il recommence à zéro
+> L’essai sert à juger le travail. Les absences le prolongent de leur durée.
+
+?! Une candidate embauchée le 1er février annonce sa grossesse le 10 mars. Le 12 mars, l’employeur rompt l’essai « pour manque de confiance ». L’essai devait finir le 31 mars. Qu’en pensez-vous ?
+> **Règle.** Pendant l’essai, la rupture est libre et sans motif, sauf si elle repose sur un critère interdit. La grossesse en est un. La preuve est aménagée.
+> **Application.** L’annonce date du 10, la rupture du 12. La proximité des dates et le mot « confiance », qui ne parle pas de compétence, font supposer un lien. L’employeur doit prouver une raison étrangère : des erreurs précises, déjà signalées.
+> **Conclusion.** À défaut, la rupture est nulle. La salariée peut demander à revenir, ou la réparation de tout son préjudice. Les juges rappellent que les indemnités de licenciement ne s’appliquent pas pendant l’essai.
+
+?! Léo, agent de maîtrise, a un contrat signé le 1er mars avec un essai de trois mois renouvelable. La branche, par un accord étendu, permet le renouvellement. Le 25 mai, il signe un papier : « Je suis d’accord pour renouveler mon essai de trois mois. » Le 10 août, l’employeur lui annonce la fin de l’essai pour le 24 août. Est-ce régulier ?
+> **Le renouvellement.** Les trois conditions sont remplies : accord étendu, clause, accord clair donné avant la fin. L’essai va jusqu’au 31 août. La durée totale de six mois est permise.
+> **La prévenance.** Léo est présent depuis plus de trois mois : l’employeur doit prévenir un mois avant. Il n’a laissé que quatorze jours.
+> **Conséquence.** La rupture reste valable, car elle intervient avant le 31 août. Mais Léo a droit à une indemnité pour la partie du délai non respectée, soit les salaires jusqu’au 10 septembre.
+
+= Période d’essai : Temps du début du contrat où chacun peut partir sans motif.
+= Délai de prévenance : Temps à respecter entre l’annonce et la fin de l’essai.
+= Renouvellement : Seconde période d’essai, sous trois conditions.
+
+!retenir Écrit au départ, renouvelé par écrit, rompu avec un délai. Un essai supposé n’existe pas.
+
+# Les petites lignes | 3
+
+Le contrat de Sonia compte neuf pages. Elle a lu les deux premières. La page 6 dit : « La salariée accepte toute mutation. » La page 7 : « Elle consacre l’exclusivité de son activité à l’entreprise. » Elle anime un atelier de bouquets le dimanche. A-t-elle un problème ?
+
+## La méthode pour toute clause
+
+Une clause qui limite une liberté est valable à trois conditions : elle protège un **intérêt légitime** de l’entreprise, elle est **justifiée** par la tâche, elle est **proportionnée**. Vous reconnaissez la petite musique du premier chapitre.
+
+## La clause de mobilité
+
+Elle prévoit d’avance un changement de lieu.
+
+| Valable | Nulle |
+| « Dans les départements d’Indre-et-Loire et du Loiret » | « Partout où l’entreprise s’installera » |
+| Zone précise, connue le jour de la signature | Zone que l’employeur peut agrandir seul |
+
+Même valable, elle s’utilise **de bonne foi**. Muter un père isolé du jour au lendemain, sans besoin réel, est un abus. Un changement qui touche aussi le salaire ou la vie de famille de façon excessive demande un accord.
+
+Sans clause, le juge regarde le **secteur géographique**. Dans le même secteur, l’employeur peut changer le lieu. Au-delà, il faut l’accord du salarié.
+
+## La clause d’exclusivité
+
+Elle interdit tout autre travail. Elle est admise si elle est vraiment indispensable, par exemple pour un directeur commercial. Pour un **temps partiel**, elle est presque toujours nulle : il faut bien vivre.
+
+Sans clause, le salarié peut avoir un second emploi. Mais il reste **loyal** : pas de concurrence à son employeur pendant le contrat, et pas plus que les durées maximales de travail.
+
+L’atelier de Sonia ? Une vendeuse à 2 190 €, une activité du dimanche, sans concurrence sérieuse : la clause est disproportionnée. Elle peut continuer ses bouquets.
+
+## La clause de dédit-formation
+
+L’entreprise paie une formation chère. Le salarié promet de rester, ou de rembourser. Elle est valable si :
+
+1. elle est signée **avant** la formation, avec la date, la nature, la durée et le **coût réel** ;
+2. la dépense dépasse ce que la loi ou la branche impose ;
+3. la durée d’engagement et la somme sont raisonnables, avec une baisse au fil du temps.
+
+Elle ne joue pas si c’est l’employeur qui rompt sans faute du salarié.
+
+!exemple [Le permis de Marc] La jardinerie paie à Marc une formation de grutier de 6 000 €, facultative pour elle. Il s’engage trois ans, avec un tiers de moins par an. Il démissionne après quatorze mois. Une année est effacée : il rembourse 6 000 × 2/3 = **4 000 €**.
+
+## La clause d’objectifs
+
+Une part du salaire dépend des résultats. C’est un sujet très aimé des examens : il était encore dans le sujet de 2026.
+
+%matrice Pour réclamer un objectif : Réaliste = Le salarié peut l’atteindre avec les moyens donnés > En français = Sinon, il ne lui est pas opposable > Annoncé à temps = Au début de la période > Loyal = Même règle pour tous ceux du même poste
+
+Qui fixe les objectifs ? Si le contrat dit « d’un commun accord », il faut les deux. S’il dit « fixés par la direction », l’employeur décide seul, et peut les changer chaque année.
+
+Si les objectifs ne sont pas fixés, ou trop tard, la prime est due **en entier**.
+
+Ne pas atteindre l’objectif n’est pas, en soi, un motif de licenciement. Le juge vérifie que l’objectif était réaliste et que l’échec vient d’une **insuffisance** du salarié, pas de la météo ni du marché.
+
+## Les clauses interdites
+
+- La clause de **célibat**, ou qui interdit d’avoir des enfants.
+- La clause qui **indexe** le salaire sur le SMIC ou l’inflation.
+- La clause qui prévoit d’avance ce qui sera une **faute grave**, ou une rupture automatique.
+- L’**amende** ou la retenue pour faute.
+- La clause qui envoie un litige à un autre juge que les prud’hommes, avant tout litige.
+
+La clause nulle disparaît. Le reste du contrat continue.
+
+? Le contrat d’un commercial prévoit une prime « selon des objectifs fixés chaque année ». En 2026, personne ne lui en a fixé. Que peut-il demander ?
++ La prime maximale prévue
+~ Rien, faute d’objectif
+~ La moitié de la prime
+> L’employeur ne peut pas profiter de son propre oubli. Sans objectif annoncé en début de période, la prime est due en totalité.
+
+?! Nour est cheffe de produit, payée 2 800 € par mois, plus une prime annuelle pouvant atteindre 4 000 €. Ses objectifs sont fixés par la direction. Pour 2026, elle les reçoit le 15 septembre, en anglais : « increase sales by 40 % ». L’année précédente, le meilleur résultat de l’équipe était de 6 %. En décembre, elle a fait 9 %. La direction refuse la prime et parle de licenciement. Conseillez-la.
+> **Validité des objectifs.** L’employeur pouvait les fixer seul, car le contrat le permet. Mais ils doivent être portés à la connaissance du salarié en début de période, en français, et être réalistes.
+> **Application.** Reçus en septembre pour toute l’année : trop tard. En anglais : non opposables, sauf si le document vient de l’étranger ou s’adresse à un étranger. À 40 %, quand le meilleur a fait 6 % : irréalistes. Trois défauts.
+> **La prime.** Elle est due en entier : 4 000 €.
+> **Le licenciement.** Ne pas atteindre un objectif irréaliste ne prouve aucune insuffisance. Nour a même dépassé le meilleur résultat passé. Un licenciement serait sans cause réelle et sérieuse.
+
+= Clause de mobilité : Clause par laquelle le salarié accepte d’avance de changer de lieu, dans une zone précise.
+= Clause d’exclusivité : Clause qui interdit d’exercer une autre activité.
+= Dédit-formation : Engagement de rester après une formation payée, ou de rembourser.
+= Clause d’objectifs : Clause qui lie une part du salaire à des résultats.
+= Obligation de loyauté : Devoir de ne pas nuire à son employeur pendant le contrat.
+
+!retenir Une clause se juge comme une clôture : elle doit protéger le jardin, pas enfermer le jardinier.
+
+# Après le départ, la concurrence | 3
+
+Hector, chef du rayon rosiers, connaît chaque client, chaque fournisseur et le prix de chaque pot. Il démissionne. Trois semaines plus tard, un panneau s’allume à deux kilomètres : « Les Roses d’Hector ». Claire court chercher son contrat dans l’armoire.
+
+## Pendant et après
+
+**Pendant** le contrat, le salarié doit être loyal. Il ne peut pas concurrencer son employeur, même sans clause.
+
+**Après**, il redevient libre. Il peut travailler où il veut, même en face, tant qu’il reste honnête. Pour l’en empêcher, il faut une **clause de non-concurrence**.
+
+## Quatre conditions, plus une
+
+La loi n’en parle presque pas. La Cour de cassation a écrit les règles le 10 juillet 2002. Les conditions sont **cumulatives**.
+
+%matrice La clause est valable si : Intérêt légitime = Protéger une vraie clientèle ou un savoir-faire > Temps et espace = Une durée et une zone limitées > Emploi possible = Le salarié peut encore exercer son métier > Argent = Une contrepartie financière
+
+1. Elle est indispensable à la protection des **intérêts légitimes** de l’entreprise.
+2. Elle est limitée dans le **temps** et dans l’**espace**.
+3. Elle tient compte des **particularités** de l’emploi : le salarié doit pouvoir retravailler selon sa formation.
+4. Elle prévoit une **contrepartie financière**, versée après le départ, et pas ridicule.
+
+La convention collective peut ajouter des conditions : durée maximale, montant minimal.
+
+!exemple [Quatre clauses au banc d’essai] « Deux ans, dans toute la France, pour une caissière » : aucun intérêt légitime, nulle. « Un an, en Indre-et-Loire, pour le chef des rosiers, 30 % du salaire » : valable. « Un an, sans contrepartie » : nulle. « Un an, contrepartie de 3 % » : le juge la dira **dérisoire**, donc nulle.
+
+## Ce que l’on doit à qui
+
+| Le salarié respecte la clause | Il reçoit sa contrepartie, quelle que soit la cause du départ |
+| Le salarié viole la clause | Il perd la contrepartie, rembourse les mois de violation et peut devoir des dommages |
+| La clause est nulle | Il est libre ; il peut demander réparation s’il prouve un préjudice |
+| L’employeur ne paie pas | Le salarié est libéré |
+
+La contrepartie est due même après une faute grave. Une clause qui la supprime en cas de faute, ou la divise en cas de démission, est réputée non écrite sur ce point. Elle a la nature d’un **salaire** : cotisations, congés payés en plus.
+
+## Renoncer
+
+L’employeur peut libérer le salarié, et ne pas payer, si le contrat ou la convention le prévoit, dans le délai prévu. S’il ne fait pas travailler le préavis, il doit renoncer **au plus tard** le jour du départ. Le salarié doit savoir tout de suite s’il est libre. En cas de rupture conventionnelle, la limite est la date de fin fixée par la convention.
+
+%flux Un départ, trois gestes : Relire la clause > Décider : garder ou libérer > Écrire dans le délai
+
+### Et sans clause ?
+
+Il reste la **concurrence déloyale**. L’ancien salarié peut ouvrir en face, mais pas copier le fichier des clients, dénigrer ou vider l’équipe. Ce litige-là touche au droit commercial et à la responsabilité civile, vue en UE 1.
+
+? Une clause valable prévoit une contrepartie « seulement en cas de licenciement ». Hector démissionne et respecte la clause. A-t-il droit à quelque chose ?
++ Oui, la contrepartie est due quelle que soit la façon de partir
+~ Non, il a démissionné
+~ Non, la clause devient nulle et il ne reçoit rien
+> La Cour de cassation refuse que la contrepartie dépende du mode de rupture. Cette limite est écartée.
+
+?! Le contrat d’Hector, 2 900 € brut par mois, contient cette clause : « Pendant douze mois, M. Hector n’exercera pas d’activité de vente de rosiers dans un rayon de 30 kilomètres. Il recevra chaque mois 25 % de son salaire. L’employeur peut renoncer dans les quinze jours qui suivent la rupture. » Il a quitté l’entreprise le 31 mars, après son préavis. Claire n’a rien écrit. Il ouvre sa boutique le 20 avril à deux kilomètres. Analysez.
+> **Validité.** Intérêt légitime : Hector connaît clients et fournisseurs. Temps : douze mois. Espace : 30 kilomètres. Emploi : seuls les rosiers sont visés, il peut vendre d’autres plantes ou aller plus loin. Contrepartie : 25 %, soit 725 € par mois, ce qui n’est pas dérisoire. La clause est valable.
+> **Renonciation.** Claire n’a pas renoncé dans les quinze jours. La clause s’applique aux deux.
+> **Violation.** La boutique, à deux kilomètres, vend des rosiers : Hector viole la clause à partir du 20 avril.
+> **Conséquences.** Il a droit à la contrepartie jusqu’au 19 avril seulement. Claire peut demander au juge des référés de faire cesser l’activité, et des dommages et intérêts si elle prouve une perte.
+
+= Clause de non-concurrence : Clause qui limite l’activité du salarié après son départ, contre de l’argent.
+= Contrepartie financière : Somme versée après le départ à celui qui respecte la clause.
+= Renonciation : Décision de l’employeur de libérer le salarié de la clause.
+= Concurrence déloyale : Comportement malhonnête pour prendre des clients.
+
+!retenir Intérêt, temps, espace, emploi possible, argent. Une seule absence, et la clause tombe.
+
+# Qu’est-ce qu’une heure de travail ? | 3
+
+Marc arrive à 7 h 50. Il enfile sa combinaison, ses chaussures, son casque. Il pointe à 8 heures. À midi, il mange son sandwich dans la cabine du chariot, une oreille sur la radio : « Marc, une palette ! » Combien de minutes a-t-il travaillé ? La réponse n’est pas sur la pointeuse.
+
+## Trois mots à connaître par cœur
+
+Le **temps de travail effectif** est le temps pendant lequel le salarié est **à la disposition** de l’employeur, se conforme à ses **directives**, et ne peut pas **vaquer librement à ses occupations personnelles**.
+
+Trois morceaux. On les vérifie un par un.
+
+| Situation | Travail effectif ? | Pourquoi |
+| Pause libre, on peut sortir | Non | On fait ce que l’on veut |
+| Repas pris au poste, en restant joignable | **Oui** | On répond aux ordres |
+| Trajet entre la maison et le travail | Non | Mais une compensation est due s’il est plus long que d’habitude |
+| Trajet entre deux clients | **Oui** | On est au service de l’employeur |
+| Visite médicale du travail | Oui | La loi le dit |
+| Formation demandée par l’employeur | Oui | La loi le dit |
+
+Le sandwich de Marc est du travail.
+
+## Trois cas particuliers
+
+### L’habillage
+
+Se changer n’est pas du travail effectif. Mais si la tenue est **obligatoire** et si l’on doit se changer **sur place**, l’employeur doit une **contrepartie**, en repos ou en argent.
+
+### L’astreinte
+
+Le salarié est chez lui, mais doit pouvoir intervenir. Le temps d’attente n’est pas du travail : il donne droit à une **compensation**. L’intervention, trajet compris, est du travail effectif. Si les contraintes sont si fortes que l’on ne peut rien faire d’autre, le juge peut dire que toute l’astreinte est du travail.
+
+### Les trajets inhabituels
+
+Marc va une semaine en formation à deux heures de route. Le trajet dépasse son temps normal : il a droit à une compensation, sans que ce soit du temps de travail.
+
+## Les bornes de la journée et de la semaine
+
+%pyramide Les limites, de la plus courte à la plus longue : 6 h : pause de 20 min > 10 h par jour > 48 h par semaine > 44 h en moyenne sur 12 semaines
+
+| Limite | Règle | Exception |
+| Pause | 20 minutes de suite dès six heures de travail | Un accord peut faire mieux |
+| Journée | **10 heures** | 12 heures avec un accord ou une autorisation |
+| Semaine | **48 heures** | Jusqu’à 60 heures, autorisation exceptionnelle |
+| Moyenne sur 12 semaines | **44 heures** | 46 heures avec un accord |
+| Repos entre deux jours | **11 heures** de suite | 9 heures avec un accord, dans certains cas |
+| Repos par semaine | **35 heures** de suite : 24 + 11 | Rares |
+
+Ces règles protègent la santé. Payer davantage ne les efface **jamais**. Depuis 2022, la Cour de cassation considère que le seul dépassement de la durée maximale cause un préjudice : le salarié n’a pas à prouver sa fatigue.
+
+!exemple [La moyenne qui fâche] Pendant douze semaines, Marc alterne : six semaines à 47 heures, six à 42 heures. Moyenne : (6 × 47 + 6 × 42) ÷ 12 = 44,5 heures. Aucune semaine ne dépasse 48 heures, mais la moyenne dépasse 44. C’est interdit, sauf accord ou autorisation.
+
+## 35 heures : ni un minimum, ni un maximum
+
+La **durée légale** est de **35 heures** par semaine, soit 151,67 heures par mois ou 1 607 heures par an. C’est un **repère** : au-delà, on parle d’heures supplémentaires. Une entreprise peut fixer 32 ou 39 heures.
+
+Les cadres dirigeants, très autonomes et très bien payés, échappent à presque toutes ces règles. Les autres, non.
+
+L’employeur doit pouvoir **compter** les heures de chacun. Si tous suivent le même horaire, il l’affiche. Sinon, il tient un relevé quotidien.
+
+? Marc commence à 6 heures et finit à 14 heures, sans pause. Quelle règle est violée ?
++ La pause de 20 minutes après six heures de travail
+~ La durée de 10 heures par jour
+~ Le repos de 11 heures
+> Dès six heures de travail, une pause d’au moins 20 minutes de suite est due.
+
+?! Une vétérinaire salariée ferme la clinique à 21 h 30 le lundi et reprend à 7 h 30 le mardi. Du mardi au samedi, elle travaille 9 h 30 par jour. Le dimanche, elle est d’astreinte chez elle ; elle se déplace de 15 heures à 17 heures. Cherchez les problèmes. Le lundi, elle a travaillé 8 heures.
+> **Repos quotidien.** De 21 h 30 à 7 h 30 : dix heures. Il en faut onze, sauf accord.
+> **Journée.** 9 h 30 : sous la limite de dix heures.
+> **Semaine.** 8 + 5 × 9,5 = 55,5 heures : la limite de 48 heures est dépassée.
+> **Dimanche.** L’attente n’est pas du travail. L’intervention de deux heures, trajet compris, en est. Elle porte le total à 57,5 heures et interrompt le repos hebdomadaire de 35 heures, qui doit être donné en entier après l’intervention, sauf s’il avait déjà été pris.
+> **Conclusion.** Trois règles d’ordre public sont touchées. Un accord entre elle et la clinique n’y changerait rien. Elle peut demander réparation, en plus du paiement des heures supplémentaires.
+
+= Temps de travail effectif : Temps où l’on est à la disposition de l’employeur, sans pouvoir s’occuper de ses affaires.
+= Astreinte : Période où l’on est chez soi, mais prêt à intervenir.
+= Durée légale : 35 heures par semaine, point de départ des heures supplémentaires.
+= Amplitude : Temps entre le début et la fin de la journée, pauses comprises.
+
+!retenir À la disposition, sous les ordres, sans liberté : c’est du travail. Dix heures, quarante-huit, quarante-quatre : ce sont les murs.
 
 # La semaine de Marc | 3
 
-Marc conduit un chariot élévateur. Il est payé 15 € brut de l’heure. Trois semaines, trois calculs. Prenez une feuille : c’est le chapitre qui fait gagner le plus de points.
+Marc est payé 15 € brut de l’heure. Trois semaines, trois calculs. Prenez une feuille : c’est le chapitre qui fait gagner le plus de points.
 
-## Semaine 1 : 44 heures
+## Qu’est-ce qu’une heure supplémentaire ?
+
+C’est une heure de travail effectif au-delà de **35 heures** dans la semaine civile, du lundi 0 heure au dimanche 24 heures. Un accord peut choisir une autre période de sept jours.
+
+Elle est faite à la **demande** de l’employeur, ou avec son accord, même **implicite**. En juin 2026, la Cour de cassation l’a encore rappelé : si les tâches confiées rendaient ces heures nécessaires, elles sont dues. Le salarié ne peut pas les refuser sans raison, dans la limite de la loi.
+
+## La majoration
+
+| Rang de l’heure | Sans accord | Avec un accord |
+| De la 36e à la 43e | **25 %** | Au moins **10 %** |
+| À partir de la 44e | **50 %** | Au moins 10 % |
+
+Un accord d’entreprise peut descendre à 10 %, même si la branche prévoit 25 %. C’est le bloc 3.
+
+### Semaine 1 : 44 heures
 
 | Heures | Calcul | Montant |
-| 35 heures normales | 35 × 15 | 525,00 |
-| De la 36e à la 43e | 8 × 18,75 | 150,00 |
-| La 44e | 1 × 22,50 | 22,50 |
-| **Total** | | **697,50** |
+| 35 heures normales | 35 × 15 | 525,00 € |
+| De la 36e à la 43e | 8 × 18,75 | 150,00 € |
+| La 44e | 1 × 22,50 | 22,50 € |
+| **Total** | | **697,50 €** |
 
-## Semaine 2 : un jour de congé
+### Semaine 2 : un jour de congé
 
 Marc prend son lundi en congé payé. Il travaille ensuite 32 heures, du mardi au vendredi. A-t-il fait des heures supplémentaires ?
 
-Jusqu’en 2025, la réponse était non : 32 heures, c’est moins que 35. Depuis, la Cour de cassation compte le jour de congé, 7 heures. Total : 39 heures. Il a donc **4 heures supplémentaires**, soit 4 × 18,75 = 75 €.
+Jusqu’en 2025, la réponse était non : 32 heures, c’est moins que 35. Le 10 septembre 2025, la Cour de cassation a changé d’avis, pour suivre le droit européen. Elle compte le jour de congé, 7 heures. Total : 39 heures. Il a donc **4 heures supplémentaires**, soit 4 × 18,75 = 75 €.
 
-## Semaine 3 : 50 heures
+### Semaine 3 : 50 heures
 
-Le printemps est fou, Claire demande 50 heures. Impossible : le maximum est de **48 heures** par semaine, et de 44 heures en moyenne sur douze semaines. Payer ne suffit pas. Même majorées, ces deux heures seraient illégales.
-
-!exemple [La moyenne qui fâche] Pendant douze semaines, Marc alterne : six semaines à 47 heures, six à 42 heures. Moyenne : (6 × 47 + 6 × 42) ÷ 12 = 44,5 heures. Aucune semaine ne dépasse 48 heures, mais la moyenne dépasse 44. C’est interdit, sauf accord ou autorisation.
+Le printemps est fou, Claire demande 50 heures. Impossible : le maximum est de **48 heures**. Même majorées, ces deux heures seraient illégales.
 
 ## Payer ou reposer
 
 Un accord peut remplacer l’argent par du repos. Une heure majorée à 25 % vaut 1 h 15 de repos. Les 8 heures de la semaine 1 donnent 10 heures de repos. La 44e heure, à 50 %, donne 1 h 30.
 
-## Youssef, la nuit
+## Le contingent
 
-Le travail de nuit commence au plus tôt à 21 heures et finit au plus tard à 7 heures. Il reste une **exception**, justifiée par la continuité de l’activité ou l’utilité sociale. Le travailleur de nuit fait en principe huit heures par jour au plus. Il reçoit un repos en compensation, et un suivi médical particulier.
+Chaque salarié a un compteur annuel : le **contingent**. Un accord le fixe. Sinon, il est de **220 heures**.
 
-## Claire a-t-elle droit au forfait en jours ?
+| Position | Conséquence |
+| Dans le contingent | Majoration, information du CSE |
+| Au-delà | Majoration, **avis** du CSE, et un repos obligatoire en plus |
 
-Une cheffe de rayon organise seule son temps. Un accord de branche le permet, une convention écrite le prévoit : 218 jours par an. Trois mots font tenir l’édifice : **accord, écrit, suivi**. Chaque trimestre, on parle de la charge de travail. Sans ce rendez-vous, la cheffe pourrait réclamer des heures supplémentaires sur trois ans.
+Ce **repos obligatoire** vaut 50 % des heures au-delà du contingent si l’entreprise a 20 salariés ou moins, 100 % au-dessus.
 
-? Marc commence à 6 h et finit à 14 h, sans pause. Quelle règle est violée ?
-+ La pause de 20 minutes après six heures de travail
-~ La durée de 10 heures par jour
-~ Le repos de 11 heures
-> Dès six heures de travail, une pause d’au moins 20 minutes de suite est due.
+!exemple [Le compteur de décembre] Marc a déjà fait 220 heures supplémentaires dans l’année. Il en fait six de plus. La jardinerie a 52 salariés. En plus du paiement majoré, il gagne 6 heures de repos. Une heure compensée entièrement par du repos ne compte pas dans le contingent.
+
+## Un forfait mensuel ?
+
+On peut écrire un salaire pour 39 heures par semaine : c’est un **forfait en heures**. L’accord du salarié est nécessaire. Le bulletin montre le nombre d’heures. Le salaire doit être au moins égal au minimum, plus les majorations.
+
+Et la phrase « votre salaire comprend toutes les heures supplémentaires » ? Elle ne vaut rien si le nombre d’heures n’est pas écrit.
+
+## Prouver ses heures
+
+Le salarié présente des éléments **assez précis** : agenda, courriels, tableau. L’employeur répond avec ses relevés. Le juge forme sa conviction. Il n’a pas besoin d’une preuve parfaite. Les salaires se réclament pendant **trois ans**.
+
+? Un accord d’entreprise prévoit une majoration de 12 % pour toutes les heures supplémentaires. La branche prévoit 25 %. Un salarié à 14 € fait 37 heures. Que reçoit-il pour ses deux heures ?
++ 31,36 €
+~ 35,00 €
+~ 28,00 €
+> L’accord d’entreprise l’emporte et respecte le minimum de 10 %. 2 × 14 × 1,12 = 31,36 €.
 
 ?! Un vendeur à 12,80 € de l’heure a travaillé 42 heures. Un accord d’entreprise fixe une majoration de 15 %. Calculez son salaire brut de la semaine.
 > Heures normales : 35 × 12,80 = 448 €.
 > Heures supplémentaires : 7 × 12,80 × 1,15 = 103,04 €.
 > Total : 551,04 €.
 
+?! Une cuisinière à 16 € de l’heure travaille cette semaine : lundi en congé payé, mardi 10 heures, mercredi 9 heures, jeudi 10 heures, vendredi 9 heures, samedi 5 heures. Aucun accord. Calculez ses heures, vérifiez les limites et son salaire, congé compris pour 7 heures.
+> **Travail effectif.** 10 + 9 + 10 + 9 + 5 = 43 heures. Par jour : dix heures au plus, c’est la limite. Par semaine : 43, sous 48.
+> **Décompte.** On ajoute le congé, 7 heures : 50 heures pour le calcul des majorations. Les limites de santé, elles, se vérifient sur le travail effectif.
+> **Calcul.** 35 × 16 = 560 €. De la 36e à la 43e : 8 × 20 = 160 €. De la 44e à la 50e : 7 × 24 = 168 €.
+> **Total.** 888 €, dont le salaire du jour de congé.
+
+= Heure supplémentaire : Heure au-delà de 35 heures par semaine, demandée ou acceptée par l’employeur.
+= Contingent : Nombre annuel d’heures supplémentaires, 220 sans accord.
 = Repos compensateur : Repos donné à la place ou en plus du paiement d’heures supplémentaires.
-= Travailleur de nuit : Salarié qui travaille régulièrement la nuit, avec des protections particulières.
+= Forfait en heures : Salaire prévu pour un nombre d’heures supérieur à la durée légale.
 
 !retenir On compte les heures, puis les limites, puis l’argent. L’argent n’achète jamais une limite.
 
-# Absent, malade, parent | 3
+# Cinq semaines, et des surprises | 3
 
-Le tableau des absences de Bilal est un arc-en-ciel. Bleu pour les congés, jaune pour la maladie, rose pour les naissances. Chaque couleur a son compteur, son argent et sa protection.
+Le tableau des absences de Bilal est un arc-en-ciel. Bleu pour les congés, jaune pour la maladie, rose pour les naissances. Longtemps, le jaune ne donnait droit à rien. Puis une cour, à Luxembourg, a changé la couleur du tableau.
 
-## Le compteur de Sonia
+## Gagner des congés
+
+Tout salarié gagne **2,5 jours ouvrables** par mois de travail, soit **30 jours** par an : cinq semaines. Dès le premier mois, quel que soit le contrat.
+
+| On compte en… | Ce que cela veut dire | Une année complète |
+| Jours **ouvrables** | Tous les jours sauf le repos et les jours fériés : six par semaine | 30 jours |
+| Jours **ouvrés** | Les jours travaillés dans l’entreprise : cinq en général | 25 jours |
+
+On peut choisir les jours ouvrés, si le salarié n’y perd pas.
+
+### Les absences qui comptent
+
+| Absence | Congés gagnés |
+| Congés payés, maternité, paternité, heures de délégation | 2,5 jours par mois |
+| Accident du travail, maladie professionnelle | 2,5 jours par mois |
+| **Maladie ordinaire** | **2 jours** par mois, 24 par an au plus |
+| Grève, absence injustifiée, congé sabbatique | Rien |
+
+La ligne en gras est récente. En septembre 2023, la Cour de cassation a appliqué le droit européen : un malade gagne des congés. La loi du **22 avril 2024** a écrit la règle, avec deux jours par mois.
+
+### Le compteur de Sonia
 
 Du 1er juin au 31 mai, Sonia a travaillé dix mois et a été malade deux mois.
 
@@ -13841,73 +15407,672 @@ Du 1er juin au 31 mai, Sonia a travaillé dix mois et a été malade deux mois.
 - Maladie : 2 × 2 = 4 jours.
 - Total : **29 jours ouvrables**.
 
-Avant 2024, elle n’en aurait eu que 25. C’est la règle européenne qui a changé la loi française.
+## Prendre ses congés
+
+%flux De l’acquisition au départ : Période d’acquisition, du 1er juin au 31 mai > Période de prise, du 1er mai au 31 octobre au moins > Ordre des départs, un mois avant > Départ
+
+L’**employeur** fixe les dates, après avis du CSE. Il tient compte de la famille, de l’ancienneté, d’un second emploi. Il ne peut plus les changer dans le **mois** qui précède le départ, sauf circonstances exceptionnelles.
+
+Le **congé principal** dure de 12 à 24 jours ouvrables de suite. La cinquième semaine se prend à part. Si une partie du congé principal est prise hors de la période du 1er mai au 31 octobre, le salarié gagne un ou deux jours de **fractionnement**, sauf accord contraire.
+
+On ne remplace pas un congé par de l’argent. Une seule exception : la **fin du contrat**. Les jours non pris sont alors payés : c’est l’**indemnité compensatrice**, due même après une faute lourde.
+
+L’employeur doit permettre de prendre les congés et pouvoir le prouver. S’il n’a rien fait, les jours ne sont pas perdus.
+
+## Malade avant, malade pendant
+
+| Situation | Que deviennent les jours ? |
+| Malade **avant** le départ | Ils sont reportés |
+| Malade **pendant** les congés, avec un arrêt envoyé | Ils sont reportés, depuis un arrêt de septembre 2025 |
+| Retour après une longue maladie | L’employeur informe du nombre de jours ; on a **quinze mois** pour les prendre |
+
+Sonia est en congé du 2 au 21 août. Elle tombe malade le 10. Elle envoie son arrêt, valable jusqu’au 15. Les jours de maladie ne sont plus des congés : elle les récupère plus tard.
 
 ## Combien vaut une semaine ?
 
-Sonia a gagné 24 600 € brut dans l’année de référence. Elle prend 6 jours ouvrables.
+On compare deux méthodes et l’on verse la **plus élevée**. Sonia a gagné 24 600 € brut dans l’année de référence. Elle prend 6 jours ouvrables sur ses 29.
 
 | Méthode | Calcul | Indemnité |
-| Dixième | 2 460 × 6 ÷ 29 | 508,97 € |
+| Dixième | 2 460 × 6 ÷ 29 | **508,97 €** |
 | Maintien | 2 190 × 6 ÷ 26 jours ouvrables du mois | 505,38 € |
 
-On compare et l’on verse la plus élevée : **508,97 €**.
+## Les autres congés
 
-## Malade à la plage
+| Événement | Durée minimale |
+| Mariage ou PACS | 4 jours |
+| Mariage d’un enfant | 1 jour |
+| Naissance | 3 jours |
+| Décès d’un enfant | 12 jours, ou 14 dans certains cas, plus un congé de deuil de 8 jours |
+| Décès du conjoint, d’un parent, d’un frère, d’une sœur | 3 jours |
+| Annonce d’un handicap ou d’une maladie grave d’un enfant | 5 jours |
 
-Sonia est en congé du 2 au 21 août. Elle tombe malade le 10. Elle envoie son arrêt de travail, valable jusqu’au 15. Les jours de maladie ne sont plus des congés : elle les récupère plus tard. Sans arrêt envoyé, elle les perd.
+Ils sont payés et comptent comme du travail.
 
-## Un bébé arrive
-
-Le compagnon de Sonia travaille aussi à la jardinerie.
-
-%flux Autour de la naissance : Trois jours de congé de naissance > Vingt-cinq jours de paternité et d’accueil > Un ou deux mois de congé supplémentaire > Retour au même poste
-
-Le **congé supplémentaire de naissance** existe depuis le 1er juillet 2026. Chaque parent peut prendre un ou deux mois, en plusieurs fois. La sécurité sociale verse une partie du salaire.
-
-## Quand le retour est impossible
-
-Le médecin du travail examine Marc après un long arrêt : « inapte à la conduite, apte à un poste assis ». L’employeur doit chercher un **reclassement**, avec l’avis du CSE.
-
-| Situation | Suite |
-| Un poste adapté existe et Marc accepte | Le contrat continue |
-| Aucun poste, recherche sérieuse | Licenciement pour inaptitude |
-| Un mois passe sans solution | L’employeur reprend le paiement du salaire |
-
-Si l’inaptitude vient du travail, l’indemnité légale est **doublée**.
-
-? Un salarié est absent depuis sept mois pour maladie. L’employeur écrit : « Licencié pour maladie prolongée ». Est-ce valable ?
-+ Non : il faut une désorganisation de l’entreprise et un remplacement définitif nécessaire
-~ Oui, après six mois
-~ Oui, avec une indemnité
-> La santé est un critère interdit. Seules les conséquences sur l’entreprise peuvent justifier la rupture, sous conditions strictes.
+? Un salarié travaille depuis cinq mois. Combien de jours ouvrables a-t-il gagnés ?
++ 12,5, arrondis à 13
+~ 10
+~ Aucun avant un an
+> 5 × 2,5 = 12,5. Quand le résultat n’est pas entier, on arrondit au nombre supérieur.
 
 ?! Une vendeuse a travaillé huit mois, puis a été en congé de maternité quatre mois. Combien de jours ouvrables a-t-elle gagnés ?
 > Le congé de maternité est assimilé à du travail.
 > 12 × 2,5 = 30 jours ouvrables, soit cinq semaines.
 
+?! Karim, comptable, est malade du 1er juin 2025 au 31 mai 2026. Il revient le 1er juin 2026. Il gagne 2 600 € par mois. Combien de jours ouvrables a-t-il acquis ? Jusqu’à quand peut-il les prendre, si l’employeur l’informe le 15 juin 2026 ? Et s’il démissionne le 30 septembre 2026 sans en avoir pris un seul, à quoi a-t-il droit pour cette période ?
+> **Acquisition.** Maladie non professionnelle : 2 jours par mois, donc 24 jours ouvrables.
+> **Report.** L’employeur informe le salarié dans le mois de la reprise. Le délai de quinze mois part de cette information : jusqu’au 15 septembre 2027.
+> **Départ.** Les congés non pris sont payés. Par la méthode du maintien, avec 26 jours ouvrables par mois : 2 600 × 24 ÷ 26 = 2 400 € brut. Il faudra ajouter les jours gagnés depuis juin 2026 : 4 × 2,5 = 10 jours, soit 1 000 €.
+
 = Année de référence : Période de douze mois pendant laquelle on gagne ses congés, du 1er juin au 31 mai en général.
-= Congé supplémentaire de naissance : Un ou deux mois pour chaque parent, depuis le 1er juillet 2026.
+= Jours ouvrables : Tous les jours de la semaine, sauf le jour de repos et les jours fériés chômés.
+= Jours ouvrés : Jours réellement travaillés dans l’entreprise.
+= Indemnité compensatrice de congés payés : Somme versée à la fin du contrat pour les congés non pris.
+= Fractionnement : Jours en plus quand une partie du congé principal est prise hors saison.
 
-!retenir Chaque absence a trois questions : gagne-t-on des congés, qui paie, est-on protégé ?
+!retenir 2,5 jours en travaillant, 2 jours en étant malade. Et l’on compare toujours le dixième et le maintien.
 
-# Prévenir, enquêter, sanctionner | 3
+# Le repos, les fêtes et le dimanche | 3
+
+Premier dimanche d’avril. Le parking de la jardinerie déborde. Une cliente s’étonne : « Vous avez le droit d’ouvrir ? » Sonia hausse les épaules. « Les tulipes n’attendent pas le lundi. » Elle ne croit pas si bien dire : le Code du travail a une ligne pour les jardineries.
+
+## Un jour par semaine
+
+Il est interdit de faire travailler un salarié plus de **six jours** par semaine. Le repos dure au moins 24 heures, collées aux 11 heures quotidiennes : **35 heures** de suite.
+
+Le septième jour existe pour la santé. Le choix du jour est une autre question.
+
+## Pourquoi le dimanche ?
+
+« Dans l’intérêt des salariés, le repos hebdomadaire est donné le dimanche. » C’est la règle depuis 1906. Elle a beaucoup d’exceptions. L’épreuve vous demande de **connaître leur existence**, pas leur régime complet.
+
+| Exception | Exemples |
+| Permanente, de plein droit | Restaurants, hôpitaux, hôtels, fleuristes, **jardineries**, musées |
+| Commerces alimentaires | Le dimanche jusqu’à 13 heures |
+| Selon le lieu | Zones touristiques, commerciales, internationales, certaines gares |
+| Par le préfet | Si la fermeture nuit au public ou à l’entreprise |
+| Par le maire | Jusqu’à douze dimanches par an |
+| Par un accord | Équipes de fin de semaine, travail continu dans l’industrie |
+
+La jardinerie ouvre donc tous les dimanches de l’année, sans demander d’autorisation. Le repos est donné **par roulement**.
+
+### Volontaire et payé double ?
+
+Pas toujours. Le doublement du salaire est prévu par la loi pour les « dimanches du maire ». Dans les zones touristiques ou commerciales, un **accord** fixe les contreparties et le travail est volontaire. Pour les exceptions de plein droit, la loi ne prévoit pas de salaire majoré : c’est l’accord de branche ou d’entreprise qui décide.
+
+Voilà pourquoi les syndicats de la jardinerie négocient. Leur accord dit : volontaires seulement, salaire doublé, un repos de plus dans la semaine.
+
+## Les jours fériés
+
+Il y en a **onze** par an. Un seul est obligatoirement **chômé** et payé : le **1er mai**.
+
+| | 1er mai | Les dix autres |
+| Travaille-t-on ? | Non, sauf activités qui ne peuvent s’arrêter | L’accord ou l’employeur décide |
+| Si l’on ne travaille pas | Salaire maintenu | Salaire maintenu après trois mois d’ancienneté |
+| Si l’on travaille | Salaire **doublé** | Salaire normal, sauf accord |
+
+Les moins de 18 ans ne travaillent pas les jours fériés, sauf dans certains métiers.
+
+!attention [Le muguet devant le juge] Ouvrir un commerce le 1er mai avec ses salariés est en principe interdit, même un fleuriste. En 2026, le gouvernement a présenté un projet de loi pour les boulangers et les fleuristes **artisans** : accord de branche, volontariat écrit, salaire doublé. Vérifiez avant l’épreuve s’il a été adopté. Une jardinerie de 52 salariés n’est pas visée.
+
+### Le jour férié tombe un jour de repos
+
+Le salarié ne gagne rien, sauf accord plus favorable. S’il tombe pendant les congés et que l’entreprise le chôme, il n’est pas décompté.
+
+### La journée de solidarité
+
+Une fois par an, chacun travaille **sept heures** sans salaire en plus, pour financer l’autonomie des personnes âgées ou handicapées. L’accord ou l’employeur choisit le jour. Le lundi de Pentecôte est fréquent, pas obligatoire.
+
+## Le pont
+
+Le vendredi après l’Ascension, l’entreprise ferme. C’est un **pont**. L’employeur peut faire **récupérer** ces heures, dans les douze mois, une heure par jour et huit heures par semaine au plus. Elles ne sont pas des heures supplémentaires. Les heures perdues à cause d’un jour férié, elles, ne se récupèrent jamais.
+
+? Un magasin de meubles situé hors zone ouvre un dimanche autorisé par le maire. Que doit-il aux salariés volontaires ?
++ Un salaire au moins doublé et un repos équivalent
+~ Le salaire normal
+~ Une majoration de 25 %
+> Pour les dimanches du maire, la loi prévoit elle-même le doublement et un repos compensateur, avec un accord écrit du salarié.
+
+?! Sonia, 2 190 € par mois pour 151,67 heures, travaille le 1er mai 2027 : un camion de plantes fragiles doit être arrosé toutes les deux heures. Elle fait 5 heures. Combien reçoit-elle en plus ? Et si Claire lui avait demandé de tenir la caisse ce jour-là ?
+> **Le taux horaire.** 2 190 ÷ 151,67 = 14,44 €.
+> **Le calcul.** Son salaire mensuel comprend déjà le jour férié. Elle reçoit en plus une indemnité égale au salaire du travail fait : 5 × 14,44 = **72,20 €**.
+> **La caisse.** Le 1er mai est chômé, sauf dans les établissements qui, en raison de la nature de leur activité, ne peuvent pas interrompre le travail. Arroser des plantes vivantes peut se défendre. Vendre des salons de jardin, non : c’est une infraction, avec une amende de 750 € par salarié concerné.
+
+= Repos hebdomadaire : Au moins 35 heures de suite sans travailler, chaque semaine.
+= Roulement : Organisation où chacun prend son repos un jour différent.
+= Jour chômé : Jour où l’on ne travaille pas.
+= Journée de solidarité : Sept heures de travail par an, sans salaire en plus, pour financer l’autonomie.
+= Récupération : Heures travaillées plus tard pour remplacer des heures perdues.
+
+!retenir Le repos est obligatoire, le dimanche est la règle, l’exception est fréquente. Et le 1er mai est le seul jour férié que la loi ferme à clé.
+
+# Que contient un salaire ? | 3
+
+Le bulletin de Marc fait deux pages. Il le plie toujours en quatre sans le lire. Cette fois, Bilal l’arrête : « Trouve-moi la ligne qui n’a rien à faire là. » Marc cherche. Entre la prime de froid et le panier-repas, un mot le dérange : « retenue casse, 35 € ».
+
+## Tout ce qui compose la rémunération
+
+Le **salaire** est la contrepartie du travail. La **rémunération** est plus large : tout ce que l’employeur donne en échange, en argent ou autrement.
+
+| Élément | Exemple | Obligatoire ? |
+| Salaire de base | 2 190 € par mois | Oui, fixé par le contrat |
+| Heures supplémentaires | 8 heures à 125 % | Oui, si elles sont faites |
+| Prime prévue par un texte | Prime d’ancienneté de la branche | Oui |
+| **Gratification** bénévole | 200 € donnés une fois, sans règle | Non, tant qu’elle ne devient pas un usage |
+| **Avantage en nature** | Voiture, repas, logement | Oui, s’il est promis ; il compte comme du salaire |
+| **Pourboire** | Argent laissé par les clients | Il appartient aux salariés en contact avec la clientèle |
+
+Les **frais professionnels** sont à part. Le train pour un rendez-vous, les chaussures de sécurité : ce ne sont pas des revenus, mais des dépenses faites pour l’entreprise. L’employeur les rembourse. Il ne peut pas dire : « C’est compris dans ton salaire. »
+
+## Le plancher : le SMIC
+
+Le **SMIC** est le salaire horaire minimal. Depuis le 1er décembre 2026, il est de **12,51 €** brut de l’heure, soit **1 897,35 €** par mois pour 35 heures. Il augmente chaque 1er janvier, et en cours d’année dès que les prix montent de plus de 2 %.
+
+La **branche** a aussi ses minima, par niveau d’emploi. On respecte les deux : le plus élevé gagne.
+
+### Que compte-t-on pour vérifier ?
+
+| On compte | On ne compte pas |
+| Salaire de base | Heures supplémentaires et leurs majorations |
+| Avantages en nature | Remboursements de frais |
+| Primes liées au travail : rendement, objectifs | Primes d’ancienneté ou d’assiduité |
+| Pourboires | Participation, intéressement |
+
+!exemple [Le test du SMIC] Un ouvrier reçoit 1 700 € de base, 150 € de prime de rendement, 60 € d’avantage en nature et 80 € de prime d’ancienneté. Total du bulletin : 1 990 €. Total **comparable** : 1 700 + 150 + 60 = **1 910 €**. Le SMIC mensuel est de 1 897,35 € : c’est juste, mais c’est bon.
+
+Payer moins que le SMIC est puni d’une amende par salarié. Les jeunes de moins de 18 ans, avec moins de six mois de métier, peuvent recevoir 10 ou 20 % de moins.
+
+## Trois interdictions
+
+%matrice Le salaire a ses gardes : Pas d’indexation = On ne lie pas un salaire au SMIC ou aux prix > Pas d’amende = Aucune retenue pour punir > Pas de discrimination = Égalité pour un travail égal > Pas de silence = Un bulletin à chaque paie
+
+**Pas d’indexation.** Une clause « le salaire augmentera comme l’inflation » est nulle. L’idée : éviter que les prix et les salaires se poursuivent sans fin. Le SMIC est la seule grande exception.
+
+**Pas d’amende.** La « retenue casse » de Marc est interdite. Une erreur se traite par une sanction disciplinaire, jamais par une retenue. Pour réclamer de l’argent, l’employeur doit prouver une **faute lourde**, avec l’intention de nuire, devant un juge.
+
+## Quand et comment paie-t-on ?
+
+- Une fois par **mois** au moins.
+- Par virement ou chèque au-dessus de 1 500 €, sur un compte au nom du salarié.
+- Un **acompte** : au bout de quinze jours, le salarié peut demander la moitié du mois déjà travaillée. L’employeur ne peut pas refuser.
+- Une **avance** : un prêt sur un travail à venir. L’employeur peut refuser. S’il accepte, il récupère au plus un dixième de chaque salaire net.
+
+## Le salaire protégé des créanciers
+
+Un créancier peut faire **saisir** une partie du salaire. Pas tout. Un barème laisse une part intouchable, qui dépend du salaire et des personnes à charge. Dans tous les cas, il reste au moins le montant du RSA pour une personne seule. Depuis juillet 2025, un commissaire de justice s’en occupe, sans passer d’abord devant un juge.
+
+Et si l’entreprise fait faillite ? L’**AGS**, une assurance payée par les employeurs, avance les salaires impayés, dans une limite.
+
+? Le contrat de Sonia prévoit : « Le salaire augmente chaque année du même pourcentage que le SMIC. » Que vaut cette phrase ?
++ Elle est nulle : l’indexation sur le SMIC est interdite
+~ Elle est valable, elle est plus favorable
+~ Elle est valable si l’employeur l’a signée
+> C’est une règle d’ordre public économique. On peut négocier une hausse chaque année, pas la rendre automatique.
+
+?! Un livreur est payé 1 780 € de base, 90 € de prime d’ancienneté, 110 € de prime « qualité des livraisons », et 160 € de remboursement de téléphone et d’essence. Il travaille 35 heures. L’employeur affirme : « Avec 2 140 €, vous êtes loin du SMIC. » A-t-il raison ? Combien doit-il ?
+> **Règle.** Pour comparer au SMIC, on retient le salaire de base et les compléments liés au travail. On exclut l’ancienneté et les frais.
+> **Application.** 1 780 + 110 = 1 890 €. Les 90 € d’ancienneté et les 160 € de frais ne comptent pas.
+> **Comparaison.** SMIC mensuel depuis le 1er décembre 2026 : 1 897,35 €. Il manque 7,35 € par mois.
+> **Conclusion.** L’employeur a tort. Il doit 7,35 € brut par mois depuis décembre, et plus tôt si l’ancien SMIC n’était pas atteint. Il risque aussi une amende. Petite somme, vraie infraction.
+
+= SMIC : Salaire minimum légal, par heure de travail.
+= Avantage en nature : Bien ou service fourni gratuitement ou à prix réduit, compté comme du salaire.
+= Gratification : Somme donnée librement par l’employeur, sans obligation.
+= Acompte : Paiement anticipé d’un travail déjà fait.
+= Avance : Prêt de l’employeur sur un travail à venir.
+= AGS : Assurance qui paie les salaires quand l’entreprise est en faillite.
+
+!retenir Un salaire se compose, se compare et se protège. Il ne s’indexe pas, et il ne se punit pas.
+
+# À travail égal | 3
+
+Pause déjeuner. Rita, vendeuse au rayon mobilier, découvre que Paul gagne 510 € de plus. Même rayon, même mission. « C’est parce qu’il a négocié », dit Claire. La phrase est honnête. Elle est aussi une très mauvaise défense.
+
+## Le principe
+
+**À travail égal, salaire égal.** La Cour de cassation l’a posé pour tous en 1996. L’employeur doit payer de la même façon des salariés placés dans une situation **identique** ou de **valeur égale**.
+
+La valeur égale se mesure à quatre choses : les connaissances, l’expérience, les responsabilités, l’effort. Deux métiers différents peuvent donc être de valeur égale. Une directrice des ressources humaines a ainsi été comparée à ses collègues directeurs de finance et de vente.
+
+## Les raisons acceptées
+
+%flux Un écart de salaire est-il permis ? : Même travail ou valeur égale ? > Une raison objective ? > Vérifiable ? > Écart accepté ou rattrapage
+
+| Raison | Acceptée ? |
+| L’ancienneté, si aucune prime ne la paie déjà | Oui |
+| Un diplôme utile au poste | Oui |
+| Une expérience particulière | Oui, le jour de l’embauche |
+| La qualité du travail, prouvée par des évaluations | Oui |
+| Une pénurie de candidats au moment de l’embauche | Oui, si elle est prouvée |
+| « Il a mieux négocié » | **Non** |
+| « Elle revient de congé de maternité » | **Non**, discrimination |
+
+Quand la différence vient d’un **accord collectif**, elle est présumée justifiée : les syndicats l’ont signée. C’est au salarié de démontrer le contraire.
+
+La salariée présente des faits : deux bulletins, deux fiches de poste. L’employeur doit expliquer. Une salariée peut même obtenir du juge les bulletins de ses collègues, si c’est indispensable pour prouver l’inégalité, en cachant ce qui n’est pas utile.
+
+## Les femmes et les hommes
+
+Les entreprises d’au moins **50 salariés** doivent :
+
+- calculer et publier chaque année, le 1er mars, un **index** sur 100 points ;
+- corriger la situation s’il est sous **75** points, sous peine d’une pénalité allant jusqu’à 1 % de la masse salariale ;
+- négocier un accord ou établir un plan d’action.
+
+L’épreuve vous demande de savoir **pourquoi** l’index existe et ce qu’il déclenche. Pas de le calculer.
+
+Au retour d’un congé de **maternité**, la salariée reçoit les augmentations accordées pendant son absence.
+
+## La transparence arrive
+
+Une directive européenne du 10 mai 2023 veut rendre les salaires plus visibles. La France devait la traduire avant le 7 juin 2026. Fin décembre 2026, le projet de loi est encore au Parlement. Il contient trois idées fortes.
+
+1. Annoncer le salaire, ou une fourchette, **avant** l’entretien.
+2. Ne plus demander au candidat son **ancien** salaire.
+3. Permettre au salarié de connaître la moyenne de ceux qui font un travail de même valeur, par sexe.
+
+Aujourd’hui déjà, un salarié est libre de parler de son salaire avec ses collègues. L’interdire serait une atteinte excessive.
+
+## Le bulletin de paie
+
+Il est remis à chaque paie, sur papier ou en version électronique, sauf si le salarié refuse l’électronique. Accepter un bulletin sans rien dire ne veut pas dire que l’on renonce à réclamer.
+
+| Il contient | Il ne contient jamais |
+| L’employeur, la convention collective | L’exercice du droit de **grève** |
+| L’emploi et la classification | Les heures de **délégation** |
+| Les heures, avec les supplémentaires à part | |
+| Le brut, les cotisations, le net à payer | |
+| Le **montant net social** | |
+| L’impôt prélevé à la source | |
+
+Le **montant net social** sert à demander certaines aides, comme la prime d’activité. L’employeur garde un double **cinq ans**. Le salarié, lui, garde ses bulletins toute sa vie : ils prouvent ses droits à la retraite.
+
+!exemple [Rita et Paul] Paul a neuf ans d’ancienneté, Rita trois. Une prime d’ancienneté existe déjà dans la branche. L’ancienneté ne peut donc pas expliquer deux fois l’écart. Claire cherche une autre raison : Paul forme les nouveaux et gère les commandes des professionnels. C’est écrit dans sa fiche de poste, et vérifiable. Une partie de l’écart tient. Le reste devra être rattrapé.
+
+? Un employeur justifie 300 € d’écart entre deux comptables par une phrase : « Il a mieux négocié son arrivée. » Que répond le juge ?
++ Ce n’est pas une raison objective, sauf preuve d’une vraie pénurie de candidats ce jour-là
+~ C’est la liberté du contrat
+~ L’écart est permis sous 500 €
+> Savoir négocier ne mesure ni le travail ni la compétence au poste.
+
+?! Amina et Bruno sont chefs de projet, même niveau, embauchés la même année. Bruno gagne 3 100 €, Amina 2 750 €. L’employeur avance trois raisons : Bruno a un master alors qu’Amina a une licence ; il « encadre plus » ; Amina a eu deux congés de maternité. Elle prouve que le poste n’exige pas de master et que chacun suit deux assistants. Que peut-elle demander ?
+> **Comparaison.** Même fonction, même niveau, même ancienneté : ils sont dans une situation identique. L’écart est de 350 € par mois. L’employeur doit le justifier par des raisons objectives et vérifiables.
+> **Le diplôme.** Il ne justifie un écart que s’il est utile au poste. Ce n’est pas prouvé.
+> **L’encadrement.** Deux assistants chacun : la raison est fausse.
+> **Les congés de maternité.** Ce n’est pas seulement une mauvaise raison : c’est une discrimination, qui aggrave le cas de l’employeur.
+> **Conclusion.** Amina peut réclamer un rappel de salaire sur trois ans, soit 350 × 36 = 12 600 € plus les congés payés, l’alignement pour l’avenir, et des dommages pour discrimination, avec un délai de cinq ans.
+
+= Travail de valeur égale : Travaux qui demandent des connaissances, une expérience, des responsabilités et un effort comparables.
+= Index d’égalité : Note sur 100 qui mesure les écarts entre femmes et hommes dans une entreprise.
+= Montant net social : Revenu net figurant sur le bulletin, utilisé pour demander certaines aides.
+= Bulletin de paie : Document remis avec le salaire, qui en détaille le calcul.
+
+!retenir Une différence de salaire n’est pas interdite. Une différence inexpliquée l’est.
+
+# Partager le gâteau | 3
+
+Bonne année à la jardinerie : 210 000 € de bénéfice. Claire veut remercier l’équipe. Bilal pose cinq moules sur la table : participation, intéressement, prime, plan d’épargne, plan retraite. « Même gâteau, cinq moules. Et l’un des cinq est obligatoire. »
+
+## Deux idées à séparer
+
+%matrice Quatre outils : Participation = Une part du bénéfice, obligatoire dès 50 salariés > Intéressement = Une prime liée à des objectifs, facultative > Prime de partage = Une décision simple, facultative > Plans d’épargne = Le coffre où l’on place ces sommes
+
+Ces sommes ne sont **pas du salaire**. Elles ne peuvent pas le remplacer. Pour décourager l’échange, la loi impose en général un délai de douze mois entre la fin d’une prime et son remplacement.
+
+En contrepartie, elles paient moins de cotisations, et pas d’impôt pour le salarié s’il les bloque.
+
+## La participation
+
+Elle est **obligatoire** dans les entreprises d’au moins **50 salariés** qui font assez de bénéfice. Le seuil doit être atteint pendant **cinq années civiles de suite**. La jardinerie a donc du temps devant elle.
+
+La loi donne une formule. L’épreuve ne vous demande pas de retenir son calcul, mais elle vous montre l’idée : on retire du bénéfice une part normale pour les actionnaires, puis on partage la moitié du reste selon la place des salaires dans la richesse créée. Un accord peut faire mieux, jamais moins.
+
+| Question | Réponse |
+| Comment la mettre en place ? | Un accord : avec les syndicats, avec le CSE, ou par un vote aux deux tiers |
+| Et sans accord ? | Le régime d’**autorité** : formule légale, sommes bloquées **huit ans** |
+| Qui en profite ? | Tous les salariés ; on peut exiger trois mois d’ancienneté au plus |
+| Comment répartir ? | Selon le salaire, le temps de présence, à égalité, ou un mélange |
+| Quand la toucher ? | Tout de suite, si on le demande sous **quinze jours**, ou après **cinq ans** |
+
+Voilà le fameux « accord ou régime d’autorité » du sujet de 2026. La différence tient en trois points : la formule, la durée de blocage, la souplesse.
+
+## L’intéressement
+
+Il est **facultatif**, collectif et **incertain**. Il récompense un résultat ou une performance : moins de déchets, plus de ventes, moins d’accidents. S’il n’y a pas de résultat, il n’y a rien.
+
+- Il est ouvert à **toutes** les entreprises.
+- Il est mis en place par un accord d’un à cinq ans, signé avant la moitié de la première période de calcul. Dans une entreprise de moins de 50 salariés sans élu ni délégué, l’employeur peut décider seul.
+- Un critère personnel, comme « le meilleur vendeur », est interdit : l’intéressement est **collectif**.
+
+## La prime de partage de la valeur
+
+L’employeur décide seul, après avis du CSE, ou par accord. La prime est exonérée de cotisations jusqu’à **3 000 €** par salarié et par an, ou **6 000 €** s’il existe un accord d’intéressement ou, selon la taille, de participation. Deux versements au plus par an.
+
+On peut faire varier le montant selon le salaire, la classification, l’ancienneté, la présence. Pas selon le caprice.
+
+### Les entreprises de 11 à 49 salariés
+
+Depuis 2025, et à titre d’essai jusqu’en 2028, celles qui ont fait un bénéfice d’au moins 1 % de leur chiffre d’affaires **trois années de suite** doivent choisir un dispositif : participation, intéressement, prime ou versement dans un plan.
+
+## Les plans d’épargne
+
+| | Plan d’épargne d’entreprise, PEE | Plan collectif de retraite, PERECO |
+| But | Un projet à moyen terme | La retraite |
+| Blocage | **5 ans** | Jusqu’à la **retraite** |
+| L’employeur peut ajouter | Jusqu’à trois fois le versement, dans une limite de 8 % du plafond | Même idée, limite de 16 % du plafond |
+| Sortie avant l’heure | Mariage, troisième enfant, divorce, achat du logement, départ de l’entreprise, voiture propre… | Achat du logement, invalidité, fin du chômage indemnisé, surendettement… |
+
+L’ajout de l’employeur s’appelle l’**abondement**.
+
+!exemple [Le petit coup de pouce] Sonia place 300 € sur le PEE. L’accord prévoit un abondement de 100 %. L’employeur ajoute 300 €, moins la CSG et la CRDS. Elle a placé 300 € et en possède presque 600. Aucun livret ne fait cela.
+
+? Une entreprise de 38 salariés n’a pas de syndicat. Elle n’est pas obligée de verser une participation. Peut-elle proposer un intéressement ?
++ Oui, il est ouvert à toutes les entreprises
+~ Non, il faut 50 salariés
+~ Non, il faut un délégué syndical
+> L’intéressement est facultatif et sans seuil. Sous 50 salariés, sans élu ni délégué, l’employeur peut même le décider seul.
+
+?! Une société de 74 salariés atteint le seuil de 50 depuis six ans. Elle a fait 380 000 € de bénéfice et n’a jamais parlé de participation. Son directeur propose : « Supprimons la prime de vacances, prévue par le contrat, et versons un intéressement du même montant. Personne ne perdra. » Répondez sur les deux points.
+> **La participation.** Le seuil de 50 salariés est atteint depuis plus de cinq années civiles : elle est obligatoire si le bénéfice le permet. L’entreprise doit négocier un accord. Un an après la fin de l’exercice, sans accord, l’inspecteur du travail le constate et le régime d’autorité s’applique : formule légale et blocage de huit ans, avec des intérêts élevés. Un accord permettrait un blocage de cinq ans et une répartition choisie.
+> **La substitution.** L’intéressement ne peut pas remplacer un élément de salaire. La prime de vacances, contractuelle, est un salaire. La supprimer exige l’accord de chacun, et il faudrait attendre douze mois avant de la remplacer. Sinon, l’Urssaf réclame les cotisations.
+> **Conseil.** Garder la prime de vacances, négocier la participation, puis ajouter un intéressement lié à un vrai objectif.
+
+= Participation : Part du bénéfice versée aux salariés, obligatoire dès 50 salariés.
+= Intéressement : Prime collective et incertaine liée aux résultats ou aux performances.
+= Régime d’autorité : Règles appliquées quand aucun accord de participation n’est signé.
+= PEE : Plan d’épargne d’entreprise, bloqué cinq ans.
+= PERECO : Plan d’épargne retraite collectif de l’entreprise.
+= Abondement : Somme ajoutée par l’employeur au versement du salarié.
+
+!retenir La participation partage le bénéfice, l’intéressement récompense un effort commun. L’une s’impose, l’autre se choisit. Aucune ne remplace un salaire.
+
+# Apprendre toute sa vie | 3
+
+Marc a peur de l’ordinateur qui arrive à l’entrepôt. Il conduit depuis dix-neuf ans avec un carnet et un crayon. « Je suis trop vieux pour ça », grogne-t-il. Il a 46 ans et vingt ans de travail devant lui. Qui doit l’aider : lui-même, ou son employeur ?
+
+## Le devoir de l’employeur
+
+L’employeur assure l’**adaptation** des salariés à leur poste. Il veille aussi à leur **capacité à occuper un emploi**, face aux changements de métier et de technique.
+
+Ce n’est pas une politesse. Un salarié licencié après dix-neuf ans sans une seule formation peut demander réparation. Et un licenciement pour insuffisance, sans formation avant, tombe souvent.
+
+En échange, le salarié ne peut pas refuser une formation décidée par l’employeur pendant le temps de travail. Ce serait une faute.
+
+## Qui décide ?
+
+%flux Deux chemins : L’employeur décide : plan de développement des compétences > Le salarié décide : CPF, transition professionnelle, validation des acquis
+
+### Le plan de développement des compétences
+
+L’employeur y inscrit les formations qu’il prévoit, après avis du CSE. Il les paie. Les formations **obligatoires**, comme la conduite d’un chariot, ont lieu pendant le temps de travail. Les autres peuvent se faire en partie en dehors, avec l’accord écrit du salarié, dans la limite de trente heures par an sans accord collectif.
+
+Un accord collectif peut-il dire autre chose ? Oui, sur les heures hors temps de travail et leurs contreparties.
+
+### Le compte personnel de formation
+
+Le **CPF** appartient à la personne. Il la suit d’un emploi à l’autre, jusqu’à la retraite.
+
+| | Salarié en général | Salarié peu diplômé ou handicapé |
+| Par an | 500 € | 800 € |
+| Plafond | 5 000 € | 8 000 € |
+
+L’employeur ne peut pas obliger à l’utiliser. Pendant le temps de travail, il faut son accord ; en dehors, non. Le salarié paie une petite part, un peu plus de 100 € en 2026, sauf s’il est demandeur d’emploi ou si l’employeur ajoute de l’argent.
+
+### Changer de métier
+
+Le **projet de transition professionnelle** permet de suivre une formation longue, avec un congé et un salaire maintenu en grande partie. Il faut en général 24 mois d’activité, dont 12 dans l’entreprise.
+
+Depuis 2026, une **période de reconversion** permet aussi de se former à un nouveau métier, dans l’entreprise ou dans une autre, de 150 à 450 heures en général sur douze mois. Le contrat est maintenu ou suspendu.
+
+### Faire reconnaître son expérience
+
+La **validation des acquis de l’expérience**, ou VAE, donne un diplôme à celui qui sait déjà faire. Un congé de 48 heures aide à préparer le dossier.
+
+Le **bilan de compétences** aide à faire le point, en 24 heures au plus. Il faut toujours l’accord du salarié, et le résultat lui appartient.
+
+## Le rendez-vous à ne pas oublier
+
+L’**entretien de parcours professionnel** parle de l’avenir du salarié, pas de ses résultats. Une loi du 24 octobre 2025 a changé son calendrier.
+
+| Quand ? | Quoi ? |
+| Dans la première année | Premier entretien |
+| Tous les **quatre ans** | Entretien : compétences, souhaits, formation |
+| Tous les **huit ans** | Bilan écrit |
+| Autour de 45 ans | Entretien de mi-carrière, avec la visite médicale |
+| Dans les deux ans avant 60 ans | Entretien sur la fin de carrière, le temps partiel, la retraite progressive |
+| Après un long congé | Entretien au retour, sauf s’il est récent |
+
+Dans une entreprise d’au moins 50 salariés, si le salarié n’a eu ni ses entretiens ni une formation non obligatoire en huit ans, l’employeur verse **3 000 €** sur son CPF.
+
+Le salarié qui demande en plus des dommages doit prouver son préjudice. La Cour de cassation l’a jugé le 4 novembre 2026.
+
+!attention [Entretien et évaluation] Ce sont deux rendez-vous. L’**évaluation** juge le travail, avec des critères objectifs et connus. L’entretien de parcours prépare l’avenir. On ne les mélange pas dans le même document.
+
+? Un employeur ordonne à Sonia d’utiliser son CPF pour suivre une formation à la caisse. Peut-il l’exiger ?
++ Non, le CPF ne s’utilise qu’à la demande du salarié
+~ Oui, c’est utile à l’entreprise
+~ Oui, si la formation a lieu pendant le travail
+> S’adapter au poste relève du plan de l’employeur, à ses frais. Le refus d’utiliser le CPF n’est jamais une faute.
+
+?! Une entreprise de 120 salariés licencie Joël, 51 ans, préparateur de commandes depuis 2008, pour « incapacité à utiliser le nouveau logiciel ». Il a reçu une notice de quatre pages. Depuis son embauche, il a suivi une seule formation : les gestes de premiers secours, obligatoire. Il n’a eu qu’un entretien, en 2019. Que peut-il demander ?
+> **Le devoir d’adaptation.** L’employeur doit adapter le salarié à son poste. Une notice de quatre pages n’est pas une formation. L’insuffisance vient donc de l’employeur : le licenciement est sans cause réelle et sérieuse.
+> **Le manquement à la formation.** Une seule formation obligatoire en plus de quinze ans : l’employeur n’a pas veillé à sa capacité à occuper un emploi. Joël peut demander une réparation distincte, en montrant son préjudice : difficulté à retrouver un poste, par exemple.
+> **L’abondement.** Plus de 50 salariés, pas d’entretiens réguliers, pas de formation non obligatoire : 3 000 € sont dus sur son compte de formation.
+> **Délais.** Douze mois pour la rupture, deux ans pour l’exécution.
+
+= Plan de développement des compétences : Liste des formations décidées et payées par l’employeur.
+= CPF : Compte personnel de formation, en euros, attaché à la personne.
+= VAE : Validation des acquis de l’expérience, pour obtenir un diplôme grâce à son travail.
+= Entretien de parcours professionnel : Rendez-vous sur l’avenir du salarié, tous les quatre ans.
+= Projet de transition professionnelle : Congé pour se former à un nouveau métier.
+
+!retenir L’employeur adapte, le salarié évolue. Le plan appartient à l’un, le compte à l’autre.
+
+# Un chef, mais pas chez moi | 3
+
+Deux heures du matin. Youssef fait sa ronde. Son téléphone vibre : « Pourquoi êtes-vous resté huit minutes devant la serre ? » Le badge, la caméra et le téléphone racontent chacun un morceau de sa nuit. Il se demande s’il garde la jardinerie, ou si la jardinerie le garde.
+
+## Le pouvoir de direction
+
+L’employeur dirige. Il organise, donne des ordres, évalue, contrôle. Le salarié doit exécuter un ordre légal, qui entre dans son contrat. Mais il laisse sa force de travail à l’entrée, pas sa personne.
+
+Une phrase du Code du travail règle tout le chapitre. Nul ne peut limiter les droits des personnes et les libertés si cela n’est pas **justifié** par la nature de la tâche et **proportionné** au but recherché.
+
+## Surveiller
+
+%flux Un moyen de contrôle est licite si : But légitime > Moyen proportionné > CSE consulté > Salariés informés > Données protégées
+
+| Outil | Ce qui est permis | Ce qui ne l’est pas |
+| Caméra | Entrées, réserve, caisse sous conditions | Vestiaires, salle de pause, un salarié filmé sans cesse |
+| Badge | Compter les heures | Compter les minutes aux toilettes |
+| Géolocalisation | Sécurité, suivi de tournées | Contrôler le temps de travail s’il existe un autre moyen ; suivre un salarié libre de s’organiser |
+| Ordinateur | Fichiers et courriels, présumés professionnels | Ouvrir seul un dossier marqué « personnel » |
+| Fouille | Avec une raison, l’accord et un témoin | Surprise, générale et répétée |
+| Empreinte, visage | Presque jamais | Pour pointer |
+
+Un contrôle caché est illicite. Reste la preuve : vous l’avez vu au chapitre 18, le juge peut l’accepter si elle était indispensable et l’atteinte proportionnée.
+
+## La vie privée
+
+En dehors du travail, le salarié fait ce qu’il veut. Un fait de sa **vie personnelle** ne peut pas, en principe, justifier une **sanction**. Deux exceptions :
+
+- il viole aussi une obligation du contrat : un chauffeur qui perd son permis, un comptable qui vole le client de l’entreprise le dimanche ;
+- il cause un **trouble caractérisé** dans l’entreprise. Alors une rupture est possible, mais pas comme une punition.
+
+### Le vêtement et la religion
+
+On peut imposer une tenue pour l’hygiène, la sécurité ou l’image, si c’est proportionné. Pour les signes religieux, une entreprise privée peut prévoir une règle de **neutralité** dans son règlement intérieur : générale, qui vise toutes les convictions, limitée aux personnes en contact avec les clients, et répondant à un vrai besoin. Sans règle écrite, la plainte d’un client ne suffit pas.
+
+## S’exprimer
+
+Le salarié a une **liberté d’expression**, dans l’entreprise et dehors. Il peut critiquer. La limite classique est l’**abus** : propos injurieux, diffamatoires ou excessifs.
+
+En janvier 2026, la Cour de cassation a affiné sa méthode. Le juge doit regarder les mots, le contexte, leur portée, leurs effets et peser : la sanction était-elle nécessaire et proportionnée ? Un licenciement qui punit un usage normal de cette liberté est **nul**.
+
+Il existe aussi un droit d’expression **collectif**, dans des réunions sur le travail. Ce que l’on y dit ne peut pas être puni, sauf abus.
+
+## Alerter
+
+Le **lanceur d’alerte** signale de bonne foi, sans contrepartie financière directe, un crime, un délit, ou une menace pour l’intérêt général. Il est protégé : aucune sanction, aucun licenciement. Il peut s’adresser à son employeur ou directement à une autorité extérieure. Il ne va voir la presse qu’en dernier, ou en cas de danger grave et imminent.
+
+Dès **50 salariés**, l’entreprise doit avoir une procédure pour recevoir ces signalements.
+
+## Se déconnecter
+
+Répondre à un courriel à 23 heures n’est pas une obligation. Le **droit à la déconnexion** se négocie avec les syndicats ou se fixe dans une charte.
+
+? Un employeur ouvre, en l’absence du salarié, un fichier nommé « budget-avril » sur l’ordinateur de l’entreprise. En a-t-il le droit ?
++ Oui, un fichier non marqué « personnel » est présumé professionnel
+~ Non, il doit toujours demander
+~ Oui, et il peut aussi ouvrir le dossier « personnel »
+> Le fichier créé avec l’outil de l’entreprise est présumé professionnel. Un dossier marqué « personnel » s’ouvre en présence du salarié, ou après l’avoir appelé, sauf risque particulier.
+
+?! Un vol a eu lieu à la jardinerie. Le chef de sécurité installe une caméra dans le vestiaire, sans en parler. Il filme un salarié qui met deux sécateurs dans son sac. Peut-on licencier sur la base de cette vidéo ?
+> **Licéité.** Un contrôle doit être porté à la connaissance des salariés et du CSE, justifié et proportionné. Un vestiaire touche à l’intimité : la caméra est illicite.
+> **Recevabilité.** Une preuve illicite n’est plus écartée automatiquement. Le juge vérifie qu’elle était indispensable et que l’atteinte était proportionnée au but.
+> **Application.** D’autres moyens existaient : inventaire, surveillance de la sortie. L’atteinte est forte.
+> **Conclusion.** La vidéo risque d’être rejetée, et le licenciement avec elle, s’il ne repose que sur cette image.
+
+?! Une employée écrit sur un réseau professionnel : « Dans mon entreprise, les horaires changent la veille, et l’on nous dit de sourire. » Elle ne cite aucun nom. Le message est vu 200 fois. Elle est licenciée pour faute grave. Rédigez l’analyse.
+> **Règle.** Le salarié jouit d’une liberté d’expression. Le juge contrôle que la mesure prise est justifiée et proportionnée, en regardant les termes, le contexte, la portée et les conséquences.
+> **Application.** Les mots sont critiques, mais ni injurieux ni mensongers. Ils parlent des conditions de travail, un sujet qui la concerne. L’audience est limitée. Rien ne montre un dommage pour l’entreprise.
+> **Conclusion.** La salariée n’a pas abusé. Le licenciement, qui punit l’exercice d’une liberté fondamentale, est nul : elle peut demander à revenir, ou au moins six mois de salaire.
+
+= Pouvoir de direction : Pouvoir de l’employeur d’organiser le travail et de donner des ordres.
+= Trouble caractérisé : Effet réel et grave, dans l’entreprise, d’un fait de la vie personnelle.
+= Lanceur d’alerte : Personne qui signale de bonne foi un fait grave et que la loi protège.
+= Droit à la déconnexion : Droit de ne pas répondre en dehors du temps de travail.
+= Neutralité : Règle qui interdit tout signe visible de conviction, sous des conditions strictes.
+
+!retenir L’employeur commande le travail, pas la personne. Pour chaque contrôle : but, proportion, information.
+
+# Changer les règles en cours de route | 3
+
+« À partir de lundi, tu passes au rayon outillage, tu commences à 7 heures au lieu de 8, et ton salaire devient fixe à la place des primes. » Marc compte trois changements dans la même phrase. Il a le droit d’en refuser un. Lequel ?
+
+## La grande distinction
+
+| Conditions de travail | Contrat de travail |
+| L’employeur change **seul** | Il faut l’**accord** du salarié |
+| Refuser est en principe une **faute** | Refuser est un **droit** |
+| C’est le pouvoir de direction | C’est la force du contrat |
+
+Tout le chapitre consiste à ranger chaque changement dans la bonne colonne.
+
+### Ce qui touche toujours au contrat
+
+- La **rémunération**, son montant et sa façon d’être calculée. Même si le nouveau calcul est plus avantageux.
+- La **durée** du travail, si elle baisse ou augmente durablement.
+- La **qualification** et les responsabilités essentielles.
+- Ce que le contrat a voulu rendre fixe : un lieu « exclusif », des horaires garantis.
+
+### Ce qui touche en général aux conditions de travail
+
+- Une **tâche** nouvelle qui correspond à la qualification.
+- Les **horaires**, si la durée reste la même. Mais passer du jour à la nuit, ou du continu au discontinu, touche au contrat.
+- Le **lieu**, dans le même secteur géographique.
+
+Même pour un simple changement, l’employeur agit de bonne foi. Il ne doit pas porter une atteinte excessive à la vie familiale ou au repos.
+
+Marc range les siens. L’outillage : même qualification, il doit accepter. 7 heures au lieu de 8 : il doit accepter. Le salaire fixe : il peut **refuser**.
+
+## Demander l’accord
+
+%flux Modifier un contrat : Écrire une proposition > Laisser un délai > Le salarié accepte : avenant > Il refuse : renoncer, ou licencier pour la raison d’origine
+
+| Raison du changement | Comment proposer ? | Et le silence ? |
+| **Économique** | Lettre recommandée, délai de réflexion d’**un mois** (quinze jours si l’entreprise est en redressement) | Il vaut **acceptation** |
+| **Personnelle** | Délai raisonnable | Il vaut **refus** |
+
+Continuer à travailler sans rien dire ne vaut pas accord, dans le second cas.
+
+Si le salarié refuse, l’employeur renonce ou licencie. Mais le refus n’est **pas** une cause de licenciement. La cause, c’est la raison du changement : une difficulté économique, une insuffisance. Si cette raison n’est pas sérieuse, le licenciement tombe.
+
+!exemple [La nuit de Youssef] La jardinerie ferme son poste de nuit et propose à Youssef le même salaire, le jour. Il perd ses majorations et change de rythme : c’est une modification du contrat. Il a un mois pour répondre, car la raison est économique. S’il oublie, il est réputé avoir accepté.
+
+## Et un salarié protégé ?
+
+Il peut refuser **tout**, même un simple changement d’horaire.
+
+## L’accord de performance collective
+
+Voici l’exception annoncée au chapitre 9 : un accord collectif qui passe **devant** le contrat.
+
+L’entreprise signe avec les syndicats majoritaires un **accord de performance collective**, ou APC, pour préserver l’emploi ou répondre aux besoins de son fonctionnement. Il peut toucher à :
+
+- la durée et l’organisation du travail ;
+- la rémunération, sans descendre sous les minima ;
+- la mobilité, géographique ou professionnelle.
+
+%flux Après la signature d’un APC : Chaque salarié est informé > Un mois pour refuser par écrit > Accord : le contrat s’adapte > Refus : licenciement possible sous deux mois
+
+Le refus constitue ici une **cause réelle et sérieuse** de licenciement. Ce n’est ni un motif personnel ni un motif économique : une cause à part. Le salarié a droit au préavis, à l’indemnité, au chômage, et à au moins 3 000 € ajoutés à son compte de formation si l’accord ne prévoit rien de mieux.
+
+Même si beaucoup de salariés refusent, l’accord n’est pas frauduleux pour cette seule raison. La Cour de cassation l’a dit le 10 novembre 2026. Le juge peut toutefois vérifier que l’accord répond vraiment aux besoins de l’entreprise.
+
+| | Avenant individuel | Accord de performance collective |
+| Qui accepte ? | Chaque salarié | Les syndicats majoritaires, puis chaque salarié |
+| Refus | Aucune conséquence en soi | Cause de licenciement |
+| Faut-il des difficultés ? | Selon le motif | Non |
+
+? Un employeur propose un nouveau calcul de commission « plus avantageux ». Le commercial refuse. Est-ce une faute ?
++ Non, la rémunération est un élément du contrat, même si le changement est favorable
+~ Oui, il y gagnait
+~ Oui, après un mois de silence
+> Le mode de calcul du salaire ne peut jamais être changé sans accord. Le juge n’a pas à dire si c’est mieux.
+
+?! Une imprimerie veut déplacer Inaya, assistante, de Lille à Roubaix, à 12 kilomètres, dans la même agglomération, avec un tramway direct. Son contrat dit : « Lieu de travail : Lille. » L’employeur ajoute un passage de 35 à 32 heures, avec une baisse de salaire. Elle refuse les deux. L’employeur la licencie pour faute. Qu’en pensez-vous ?
+> **Le lieu.** La mention du lieu dans un contrat est une simple information, sauf clause claire disant que le travail se fait exclusivement là. Lille et Roubaix sont dans le même secteur géographique. C’est un changement des conditions de travail : elle devait en principe l’accepter.
+> **La durée et le salaire.** Baisser les heures et la paie modifie le contrat. Elle pouvait refuser.
+> **Le licenciement.** Son refus portait sur une proposition en bloc, dont une partie touchait au contrat. On ne peut pas lui reprocher d’avoir refusé l’ensemble. Le licenciement pour faute est sans cause réelle et sérieuse.
+> **Conseil.** L’employeur aurait dû séparer les deux décisions : une note pour le lieu, une proposition écrite d’avenant pour la durée.
+
+= Modification du contrat : Changement d’un élément essentiel, impossible sans l’accord du salarié.
+= Changement des conditions de travail : Changement que l’employeur peut décider seul.
+= Accord de performance collective : Accord majoritaire qui s’impose au contrat, sauf refus du salarié.
+= Secteur géographique : Zone où un déplacement du lieu de travail ne modifie pas le contrat.
+
+!retenir Salaire, durée, qualification : le salarié dit oui ou non. Tâches, horaires, lieu proche : l’employeur décide.
+
+# Quand le travail fait mal | 3
 
 Un matin, une cliente trouve une vendeuse en larmes derrière les orchidées. Claire a une heure pour bien réagir. Son grand-père aurait dit : « Ça passera. » La loi, elle, dit autre chose.
 
-## Le document que l’on lit vraiment
+## Trois comportements interdits
 
-Un document unique de 80 pages, rangé dans une armoire, ne protège personne. Celui de la jardinerie tient sur quelques feuilles.
+| | Harcèlement moral | Harcèlement sexuel | Agissement sexiste |
+| Quoi ? | Des actes **répétés** qui dégradent les conditions de travail | Propos ou gestes à connotation sexuelle ou sexiste répétés ; ou **une seule** pression grave pour obtenir un acte sexuel | Un acte lié au sexe d’une personne, qui porte atteinte à sa dignité |
+| Exemple | Critiques publiques, isolement, tâches absurdes | Blagues, messages, regards insistants ; chantage | « Pour une femme, tu conduis bien » |
+| Faut-il l’intention ? | **Non** | Non, devant les prud’hommes | Non |
 
-| Lieu | Risque | Note sur 10 | Action | Avant le |
-| Réserve | Chute de palettes | 9 | Fixer les rayonnages, marquer les allées | 15 mars |
-| Serre | Chaleur | 6 | Horaires avancés, eau fraîche | 1er juin |
-| Caisse | Insultes de clients | 5 | Formation, bouton d’appel | 1er avril |
-| Bureau | Écrans, stress | 3 | Pauses, écran réglable | 1er mai |
+Pour le harcèlement moral, trois éléments : des agissements **répétés**, une **dégradation** des conditions de travail, une atteinte **possible** aux droits, à la dignité, à la santé ou à l’avenir professionnel. Possible : on n’attend pas que la personne tombe malade.
 
-On note la gravité et la fréquence. On commence par la note la plus haute.
+Un collègue, un chef, un subordonné, parfois un client peuvent en être l’auteur.
 
-## L’heure qui suit le signalement
+### Le harcèlement par la méthode
+
+Un tableau affiche chaque heure le nom du « plus lent ». Personne n’est visé en particulier. Le 25 novembre 2026, la Cour de cassation l’a confirmé : des **méthodes de gestion** peuvent constituer un harcèlement moral, même sans viser une personne précise.
+
+!attention [Ce qui n’est pas du harcèlement] Un reproche justifié, dit calmement. Un ordre désagréable. Un conflit entre deux personnes qui s’affrontent d’égal à égal. Une mauvaise journée. Le mot est grave : on le réserve aux faits qui répondent à la définition.
+
+## Prouver
+
+%flux La preuve partagée : Le salarié présente des faits > Pris ensemble, ils font penser au harcèlement > L’employeur prouve une raison étrangère > Le juge conclut
+
+Le juge regarde **tous** les faits ensemble, y compris les certificats médicaux. Il ne les écarte pas un par un.
+
+## Protéger
+
+Celui qui subit, refuse, témoigne ou raconte ne peut pas être puni. Un licenciement qui a ce motif est **nul**. Une seule limite : la **mauvaise foi**, c’est-à-dire savoir que les faits sont faux. Se tromper n’est pas mentir.
+
+En juin 2026, la Cour de cassation a précisé que la nullité suppose un **lien** entre le harcèlement et la rupture.
+
+Les auteurs risquent deux ans de prison et 30 000 € d’amende, trois ans et 45 000 € si un chef abuse de son autorité. Dans l’entreprise, l’employeur doit les sanctionner.
+
+## Prévenir et réagir
+
+L’employeur a une obligation de **sécurité**. Il informe, forme, affiche. Le CSE désigne un **référent** contre le harcèlement sexuel. Dès 250 salariés, l’employeur en désigne un aussi.
+
+### L’heure qui suit le signalement
 
 1. Écouter la vendeuse, dans un lieu calme, et noter ses mots.
 2. Éloigner les deux personnes, sans punir la victime.
@@ -13917,26 +16082,192 @@ On note la gravité et la fréquence. On commence par la note la plus haute.
 
 !attention L’éloignement ne doit jamais pénaliser celle qui parle. La changer de rayon « pour son bien » peut devenir une seconde faute.
 
-## Une enquête en règle
+### Une enquête en règle
 
-On entend la personne qui se plaint, celle qui est mise en cause, puis les témoins. On pose des questions ouvertes. On garde les écrits. Le rapport cite des **faits**, pas des opinions. Une enquête sans contradiction parfaite reste une preuve : le juge l’apprécie. Mais une enquête bâclée se retourne contre l’employeur.
+On entend la personne qui se plaint, celle qui est mise en cause, puis les témoins. On pose des questions ouvertes. On garde les écrits. Le rapport cite des **faits**, pas des opinions.
 
-## Choisir la bonne sanction
+Avant une sanction, l’employeur dit à la personne ce qu’on lui reproche. Il n’est pas obligé de lui remettre tout le dossier ni le nom des témoins dès l’entretien préalable : la Cour de cassation l’a jugé le 21 octobre 2026. Devant le juge, en revanche, tout se discutera.
 
-%pyramide L’échelle des sanctions : Licenciement pour faute > Rétrogradation ou mutation > Mise à pied > Avertissement
+Une enquête bâclée se retourne contre l’employeur. Ne **pas** enquêter est un manquement, même si le harcèlement n’est pas prouvé à la fin.
 
-Trois questions fixent le barreau : la gravité des faits, le passé du salarié, ce que l’on a décidé dans des cas proches.
+## Les risques qui ne se voient pas
 
-!exemple [Deux retards, deux mesures] Une caissière arrive dix minutes en retard pour la première fois : une remarque. Un cariste arrive pour la cinquième fois en retard, après deux avertissements : une mise à pied d’un jour, prévue par le règlement. Même faute, passé différent, réponse différente.
+Stress, surcharge, isolement, épuisement : ce sont les **risques psychosociaux**. Ils entrent dans le document unique comme une chute de palettes. On les réduit en agissant sur l’organisation, pas seulement en offrant un cours de relaxation.
+
+? Un chef humilie un salarié devant l’équipe, une seule fois, avec des insultes graves. Est-ce un harcèlement moral ?
++ Non, il faut des agissements répétés, mais l’employeur doit sanctionner et le salarié peut demander réparation
+~ Oui, car c’est grave
+~ Non, donc rien n’est possible
+> La répétition manque. La faute existe quand même, sous un autre nom : injure, manquement à la sécurité. Une seule pression grave suffit seulement pour le harcèlement sexuel.
+
+?! Lise, assistante, reçoit en deux mois : quatorze courriels de son chef après 22 heures, trois remarques publiques sur sa « lenteur », le retrait de son bureau et un dossier donné le vendredi soir pour le lundi. Son médecin parle d’« anxiété liée au travail ». Le chef répond qu’il « secoue tout le monde pareil ». Elle est licenciée trois semaines après sa plainte, pour « ambiance dégradée ». Analysez.
+> **Règle.** Le harcèlement moral suppose des actes répétés qui dégradent les conditions de travail et peuvent atteindre la santé ou la dignité. L’intention n’est pas nécessaire. La preuve est partagée.
+> **Les faits.** Courriels tardifs, remarques publiques, bureau retiré, délais intenables, certificat : pris ensemble, ils font penser à un harcèlement.
+> **La réponse du chef.** Traiter tout le monde ainsi n’est pas une raison étrangère au harcèlement : c’est peut-être une méthode de gestion qui en est un elle-même.
+> **Le licenciement.** Il suit la plainte de trois semaines et reproche une « ambiance » que Lise a dénoncée. Le lien apparaît. Sauf mauvaise foi prouvée, il est nul : retour dans l’entreprise ou au moins six mois de salaire, sans plafond, en plus de la réparation du harcèlement.
+
+= Harcèlement moral : Actes répétés qui dégradent les conditions de travail et peuvent atteindre la dignité ou la santé.
+= Harcèlement sexuel : Propos ou gestes à connotation sexuelle ou sexiste imposés, ou pression grave.
+= Agissement sexiste : Acte lié au sexe d’une personne qui porte atteinte à sa dignité.
+= Référent harcèlement : Personne chargée d’informer et d’orienter les salariés.
+= Risques psychosociaux : Risques pour la santé mentale liés au travail, comme le stress ou la surcharge.
+
+!retenir On écoute, on protège, on enquête, on sanctionne. Et l’on n’attend jamais que « ça passe ».
+
+# Prévoir l’accident | 3
+
+L’inspectrice demande le document unique. Bilal sort un classeur de quatre-vingts pages, encore sous plastique. « Vous l’avez lu ? » demande-t-elle. Il regarde le plastique. Il regarde ses chaussures. Celui de l’année suivante tiendra sur trois feuilles, et tout le monde le connaîtra.
+
+## Une obligation de sécurité
+
+L’employeur prend les mesures nécessaires pour assurer la **sécurité** et protéger la **santé** physique **et mentale** des travailleurs. Trois familles d’actions : prévenir, informer et former, organiser.
+
+Longtemps, le moindre accident suffisait à le condamner. Depuis un arrêt du 25 novembre 2015, il peut se défendre : il doit prouver qu’il a pris **toutes** les mesures de prévention prévues par la loi. La barre reste haute.
+
+## Les principes de prévention
+
+%pyramide Dans cet ordre : Équipement individuel > Protection collective > Remplacer le dangereux > Éviter le risque
+
+On commence par le bas. Supprimer l’échelle vaut mieux que la réparer. La réparer vaut mieux que donner un casque.
+
+## Le document unique
+
+Le **document unique d’évaluation des risques professionnels**, ou DUERP, est obligatoire dès le **premier** salarié. Il liste les risques de chaque unité de travail et les actions prévues.
+
+| Règle | Détail |
+| Mise à jour | Chaque année dès 11 salariés, et à chaque changement important |
+| Consultation du CSE | Sur le document et ses mises à jour |
+| Actions | Une liste sous 50 salariés, un programme annuel détaillé au-dessus |
+| Conservation | **40 ans** pour chaque version |
+| Accès | Salariés, anciens salariés, élus, inspection, médecins |
+
+Depuis le 27 juin 2026, son absence peut coûter une amende **administrative** allant jusqu’à 4 000 € par salarié concerné, en plus de l’amende pénale.
+
+Celui de la jardinerie tient sur quelques feuilles.
+
+| Lieu | Risque | Note sur 10 | Action | Avant le |
+| Réserve | Chute de palettes | 9 | Fixer les rayonnages, marquer les allées | 15 mars |
+| Serre | Chaleur | 6 | Horaires avancés, eau fraîche | 1er juin |
+| Caisse | Insultes de clients | 5 | Formation, bouton d’appel | 1er avril |
+| Bureau | Écrans, stress | 3 | Pauses, écran réglable | 1er mai |
+
+On note la gravité et la fréquence. On commence par la note la plus haute.
+
+## Ceux qui aident
+
+- Le **CSE**, et sa commission **CSSCT** dès 300 salariés : ils inspectent, enquêtent, proposent.
+- Le **service de prévention et de santé au travail**, avec le **médecin du travail**. Il est indépendant. Il n’est ni le médecin de l’employeur ni celui du salarié.
+- La **caisse**, CPAM et caisse régionale : elle conseille, aide à payer des équipements, et peut augmenter les cotisations d’une entreprise dangereuse.
+- L’**inspection du travail**.
+
+### Les visites médicales
+
+| Visite | Quand ? |
+| Information et prévention | Dans les trois mois après l’embauche, puis tous les cinq ans au plus |
+| Suivi renforcé | **Avant** l’embauche, pour les postes à risques |
+| Mi-carrière | Vers 45 ans |
+| Reprise | Après une maternité, une maladie professionnelle, 30 jours d’accident du travail, **60 jours** de maladie |
+| À la demande | Du salarié, de l’employeur, du médecin |
+
+Le médecin ne révèle jamais la maladie à l’employeur. Il écrit seulement : apte, apte avec aménagement, inapte.
+
+## Les responsabilités
+
+| Civile | Pénale |
+| Réparer | Punir |
+| Prud’hommes ou pôle social | Tribunal de police ou correctionnel |
+| L’entreprise paie | L’entreprise et le **dirigeant** peuvent être condamnés |
+
+Le dirigeant peut transmettre une partie de sa responsabilité pénale par une **délégation de pouvoirs**. Il faut trois choses chez la personne choisie : la **compétence**, l’**autorité** et les **moyens**. Déléguer à quelqu’un sans budget ne protège personne.
+
+Le salarié a aussi un devoir : prendre soin de sa sécurité et de celle des autres. Ôter son casque malgré les rappels est une faute.
+
+## Partir devant le danger
+
+Le **droit de retrait** permet au salarié de quitter son poste s’il a un **motif raisonnable** de penser à un danger **grave et imminent** pour sa vie ou sa santé.
+
+%flux Le retrait : Prévenir l’employeur tout de suite > Se mettre à l’abri > Ne pas créer un danger pour les autres > Reprendre quand le danger est écarté
+
+Il n’a pas à avoir raison à la fin : il suffit que sa crainte ait été raisonnable. Aucune retenue, aucune sanction. À l’inverse, un retrait sans motif raisonnable justifie une retenue.
+
+? Une entreprise de sept salariés n’a pas de document unique. « C’est pour les grandes », dit le patron. Que répondez-vous ?
++ Il est obligatoire dès le premier salarié
+~ Il est obligatoire dès 11 salariés
+~ Il est obligatoire dès 50 salariés
+> Le seuil de 11 ne concerne que la mise à jour **annuelle**. Le document lui-même est dû dès le premier salarié.
+
+?! Une salariée refuse d’entrer dans la serre à 45 °C. Son chef veut la sanctionner. Répondez.
+> Un salarié peut se retirer s’il a un motif raisonnable de croire à un danger grave et imminent pour sa santé.
+> Une chaleur de 45 °C peut provoquer un malaise rapide. Le motif est raisonnable.
+> Aucune sanction ni retenue n’est possible. L’employeur doit adapter les horaires, l’eau et la ventilation.
+
+?! Le directeur d’une usine de 160 salariés a signé une « délégation de sécurité » à un chef d’équipe. Celui-ci signale trois fois, par écrit, qu’une presse n’a plus de protection. Il ne peut pas engager de dépense sans l’accord du siège, qui ne répond pas. Une ouvrière se blesse. Qui répond, et de quoi ?
+> **La délégation.** Elle n’est valable que si le délégué a la compétence, l’autorité et les moyens. Sans pouvoir de dépense ni pouvoir d’arrêter la presse, le chef d’équipe n’a pas les moyens. La délégation est sans effet : le directeur reste responsable pénalement, avec la société.
+> **L’obligation de sécurité.** L’employeur connaissait le danger par trois écrits et n’a rien fait. Il ne peut pas prouver qu’il a pris toutes les mesures.
+> **La réparation.** L’ouvrière est prise en charge comme victime d’un accident du travail. Comme l’employeur avait conscience du danger, elle peut demander la reconnaissance d’une faute inexcusable devant le pôle social.
+
+= Obligation de sécurité : Devoir de l’employeur de protéger la santé physique et mentale des salariés.
+= DUERP : Document unique où l’employeur écrit les risques et les actions de prévention.
+= Droit de retrait : Droit de quitter un poste devant un danger grave et imminent.
+= Délégation de pouvoirs : Acte par lequel un dirigeant confie une mission et la responsabilité pénale qui va avec.
+= Suivi renforcé : Suivi médical particulier pour les postes dangereux.
+
+!retenir Éviter, remplacer, protéger, équiper. Et un document unique que personne ne lit ne protège que son classeur.
+
+# Punir avec mesure | 3
+
+Marc arrive en retard pour la cinquième fois. Claire est furieuse : « Trois jours sans salaire, une amende de 50 €, et s’il recommence, dehors ! » Bilal reprend la phrase au ralenti. La première idée est peut-être possible. La deuxième est interdite. La troisième dépend de la première.
+
+## Qu’est-ce qu’une sanction ?
+
+Une **sanction** est une mesure, autre qu’une remarque orale, prise parce que l’employeur considère un comportement comme **fautif**, qu’elle touche ou non la présence, la fonction, la carrière ou le salaire.
+
+Une **faute** est un comportement volontaire ou négligent. Ne pas savoir faire n’est pas une faute : c’est une insuffisance.
+
+%pyramide L’échelle des sanctions : Licenciement pour faute > Rétrogradation ou mutation > Mise à pied > Avertissement ou blâme
+
+Trois questions fixent le barreau : la **gravité** des faits, le **passé** du salarié, ce que l’on a décidé dans des **cas proches**.
+
+## Ce qui est interdit
+
+- L’**amende**, sous toutes ses formes.
+- La **double** sanction pour les mêmes faits.
+- La sanction **discriminatoire** ou qui punit l’usage normal d’un droit.
+- La sanction fondée sur un avertissement de plus de **trois ans**.
+- Dans une entreprise qui doit avoir un règlement intérieur, une sanction que celui-ci **ne prévoit pas**.
+
+## Deux chronomètres
+
+%barres Les délais, en jours environ : Engager la procédure après avoir connu les faits 60 > Notifier après l’entretien 30
+
+L’employeur a **deux mois** pour engager la procédure, à partir du jour où il a eu une connaissance **exacte** des faits. Après, la faute est effacée, sauf si le même comportement continue.
+
+Puis il a **un mois** après l’entretien pour notifier la sanction. Un jour de trop, et elle tombe.
+
+## La procédure
+
+| Sanction légère | Sanction lourde |
+| Avertissement : aucun effet sur la présence, le salaire, la carrière | Mise à pied, mutation, rétrogradation, licenciement |
+| Lettre qui dit les faits | Convocation, **entretien**, lettre motivée |
+| Pas d’entretien, sauf règle plus favorable | Le salarié peut venir **accompagné** par un collègue |
+
+Pour une rétrogradation, il y a un piège : elle change la qualification et le salaire. C’est une **modification du contrat**. Le salarié peut refuser. L’employeur choisit alors une autre sanction, qui peut être un licenciement.
 
 ## La mise à pied, faux jumeaux
 
 | Disciplinaire | Conservatoire |
 | C’est une **sanction** | C’est une **attente**, le temps de la procédure |
-| Durée fixée d’avance | Dure jusqu’à la décision |
+| Durée fixée d’avance, prévue par le règlement | Dure jusqu’à la décision |
 | On ne peut plus licencier pour les mêmes faits | Elle prépare souvent un licenciement pour faute grave |
+| Pas de salaire | Pas de salaire si la faute grave est retenue ; salaire dû sinon |
 
 Confondre les deux est fatal : celui qui a déjà puni ne peut pas punir encore.
+
+## Le contrôle du juge
+
+Le juge vérifie la procédure, la réalité des faits, leur caractère fautif et la **proportion**. Si un doute subsiste, il profite au **salarié**. Il peut **annuler** une sanction irrégulière, injustifiée ou trop lourde. Mais il ne peut pas la remplacer par une autre, et il n’annule pas un licenciement disproportionné : il le déclare sans cause.
+
+!exemple [Deux retards, deux mesures] Une caissière arrive dix minutes en retard pour la première fois : une remarque. Un cariste arrive pour la cinquième fois en retard, après deux avertissements : une mise à pied d’un jour, prévue par le règlement. Même faute, passé différent, réponse différente.
 
 ? Claire met un salarié à pied trois jours « pour l’exemple », puis le licencie pour les mêmes faits. Que dit le juge ?
 + Le licenciement est sans cause : la faute avait déjà été sanctionnée
@@ -13944,87 +16275,930 @@ Confondre les deux est fatal : celui qui a déjà puni ne peut pas punir encore.
 ~ Le salarié doit être payé trois jours, et c’est tout
 > Une même faute ne se punit qu’une fois.
 
-?! Une salariée refuse d’entrer dans la serre à 45 °C. Son chef veut la sanctionner. Répondez.
-> Un salarié peut se retirer s’il a un motif raisonnable de croire à un danger grave et imminent pour sa santé.
-> Une chaleur de 45 °C peut provoquer un malaise rapide. Le motif est raisonnable.
-> Aucune sanction ni retenue n’est possible. L’employeur doit adapter les horaires, l’eau et la ventilation.
+?! Le 5 janvier, un contrôle interne révèle avec précision que Denis, magasinier, a sorti du matériel sans bon. Le 12 mars, il est convoqué. L’entretien a lieu le 20 mars. Le 26 avril, il reçoit une mise à pied de cinq jours. Le règlement intérieur prévoit « une mise à pied ». Trouvez trois raisons d’annuler la sanction.
+> **La prescription.** L’employeur connaissait exactement les faits le 5 janvier. Il avait jusqu’au 5 mars pour convoquer Denis. Le 12 mars est trop tard.
+> **La notification.** Elle doit arriver dans le mois qui suit l’entretien, au plus tard le 20 avril. Le 26 avril est trop tard aussi.
+> **Le règlement intérieur.** Il doit préciser la durée **maximale** de la mise à pied. « Une mise à pied », sans durée, ne suffit pas.
+> **Conclusion.** Chacune des trois raisons suffit. Le conseil de prud’hommes annule la sanction et l’employeur paie les cinq jours.
 
+?! Claire vous demande quoi faire pour le cinquième retard de Marc, de vingt-cinq minutes, le 3 mai. Il a reçu deux avertissements, en 2025 et en 2026. Le règlement prévoit une mise à pied de cinq jours au plus. Proposez une démarche datée.
+> **Choix.** Une mise à pied d’un ou deux jours : les faits sont répétés, déjà signalés, mais peu graves. L’amende est interdite. Le licenciement serait disproportionné.
+> **Convocation.** Au plus tôt et avant le 3 juillet, par lettre remise ou recommandée, avec l’objet, la date, l’heure, le lieu et le droit d’être assisté.
+> **Entretien.** Le 12 mai, par exemple. Claire expose les faits et écoute : peut-être un train supprimé, un enfant malade.
+> **Notification.** Au moins deux jours ouvrables après, au plus tard le 12 juin. La lettre dit les faits, les deux avertissements, la date de la mise à pied et le montant retenu.
+> **Conseil.** Proposer un horaire décalé de trente minutes si le service le permet. Une solution coûte moins cher qu’un procès.
+
+= Sanction disciplinaire : Mesure prise par l’employeur en réponse à une faute.
 = Mise à pied conservatoire : Mise à l’écart immédiate, en attendant la décision.
-= Référent harcèlement : Personne chargée d’informer et d’orienter les salariés.
+= Prescription des faits fautifs : Délai de deux mois pour engager une procédure disciplinaire.
+= Rétrogradation : Sanction qui donne un poste moins élevé, avec l’accord du salarié.
 
-!retenir On protège d’abord, on enquête ensuite, on sanctionne à la fin. Jamais dans un autre ordre.
+!retenir Deux mois pour agir, un mois pour décider, une seule sanction par faute. Et jamais d’amende.
 
-# Quatre départs, quatre dossiers | 4
+# Une cause réelle et sérieuse | 4
 
-Paul gagne 2 700 € brut par mois. Il a neuf ans d’ancienneté. Un jour, il partira. Mais comment ? Bilal ouvre quatre dossiers et calcule. Le résultat surprend tout le monde, Paul le premier.
+« Je ne le sens plus », dit Claire en parlant de Paul. Bilal pose son stylo. Neuf ans d’ancienneté, trois augmentations, aucun reproche. « Je ne le sens plus » est une phrase vraie, sans doute. Ce n’est pas une cause de licenciement. Il faut des faits, et des faits qui pèsent.
 
-## Le tableau des quatre portes
+## Une règle née en 1973
 
-| Départ | Indemnité minimale | Préavis | Chômage |
-| Démission | 0 € | Oui, travaillé en général | Non, en principe |
-| Rupture conventionnelle | 6 075 € | Non, date choisie | Oui, 15 mois au plus avant 55 ans |
-| Licenciement personnel | 6 075 € | Deux mois | Oui |
-| Licenciement pour faute grave | 0 € | Non | Oui |
+Avant 1973, un patron pouvait rompre presque sans explication. Depuis, tout licenciement doit reposer sur une **cause réelle et sérieuse**.
 
-Calcul de l’indemnité : 2 700 × 1/4 × 9 = 6 075 €.
+| Mot | Sens | Le test |
+| **Réelle** | Les faits existent, sont précis et sont la vraie raison | Peut-on les dater, les compter, les vérifier ? |
+| **Sérieuse** | Ils sont assez graves pour rendre la rupture nécessaire | Une autre mesure suffisait-elle ? |
 
-## Ce que cela coûte à l’entreprise
+« Perte de confiance », « mésentente », « manque de motivation » : ces mots ne prouvent rien seuls. Il faut les **faits** derrière.
 
-**Rupture conventionnelle.** 6 075 € d’indemnité, plus une contribution de 40 %, soit 2 430 €. Total : **8 505 €**.
+## Deux grandes familles
 
-**Licenciement personnel, sans faire travailler le préavis.** 6 075 € d’indemnité, plus 5 400 € de préavis. Total : **11 475 €**, avant cotisations. Et un risque : si la cause n’est pas valable, le barème prévoit entre 3 et 9 mois de salaire pour neuf ans d’ancienneté, soit 8 100 à 24 300 €.
+%flux Pourquoi licencier ? : La raison tient à la personne : motif personnel > La raison tient à l’entreprise : motif économique
+
+Ce chapitre et les deux suivants traitent du motif **personnel**. Il peut être fautif, ou pas.
+
+### Sans faute
+
+- L’**insuffisance professionnelle** : le salarié n’arrive pas à faire son travail, malgré la formation et les moyens donnés.
+- L’**insuffisance de résultats**, si les objectifs étaient réalistes et si l’échec vient de lui.
+- L’**inaptitude** constatée par le médecin du travail, quand le reclassement est impossible.
+- L’absence prolongée ou répétée pour maladie, si elle **désorganise l’entreprise** et oblige à un **remplacement définitif**. La maladie elle-même n’est jamais une cause.
+- Le refus d’une modification, pour la raison qui l’a motivée.
+
+### Avec faute
+
+%pyramide Trois degrés, trois effets : Faute lourde > Faute grave > Faute sérieuse
+
+| Degré | Définition | Préavis | Indemnité de licenciement |
+| Faute **sérieuse** | Justifie la rupture, mais pas un départ immédiat | Oui | Oui |
+| Faute **grave** | Rend **impossible** le maintien dans l’entreprise | Non | Non |
+| Faute **lourde** | Faute grave avec **intention de nuire** à l’employeur | Non | Non, et l’on peut demander des dommages au salarié |
+
+Dans les trois cas, les **congés non pris** sont payés et le **chômage** est ouvert.
+
+La faute grave appelle une réaction rapide. Attendre six semaines pour agir, c’est avouer que le maintien était possible.
 
 !exemple [Le prix d’une mauvaise raison] Le directeur d’un magasin voisin a licencié pour « faute grave » un salarié qui avait oublié de fermer une porte. Le juge a répondu : un oubli unique, après neuf ans sans reproche, n’est pas une faute grave. L’employeur a payé le préavis, l’indemnité de licenciement et des dommages. Il pensait tout économiser.
 
-## La rupture conventionnelle, jour par jour
+## Les causes interdites
 
-| Étape | Date en 2027 |
-| Entretien | Lundi 5 avril |
-| Signature | Jeudi 8 avril |
-| Fin du délai de réflexion | Vendredi 23 avril |
-| Envoi de la demande | Samedi 24 avril |
-| Réponse de l’administration | 15 jours ouvrables après réception |
-| Départ | Au plus tôt le lendemain de l’homologation |
+Certaines raisons ne rendent pas seulement le licenciement injuste : elles le rendent **nul**. Il est effacé, comme s’il n’avait jamais existé.
 
-Le piège classique : envoyer la demande avant la fin des 15 jours. Elle est alors refusée.
+%matrice Un licenciement est nul s’il : Discrimine = Âge, santé, grossesse, syndicat, origine… > Punit un droit = Grève, alerte, témoignage, action en justice > Suit un harcèlement = La victime ou le témoin > Oublie une protection = Élu, maternité, accident du travail
 
-## Le départ économique
+## La preuve
 
-Paul travaille au rayon mobilier de jardin, qui perd de l’argent depuis un an. Avant de supprimer son poste, Claire doit répondre oui à trois questions.
+Personne ne porte seul la charge de la preuve de la cause réelle et sérieuse. Chacun apporte ses éléments, le juge forme sa conviction, et **le doute profite au salarié**. Exception : la faute **grave** ou lourde, que l’employeur doit prouver.
 
-1. La baisse dure-t-elle assez longtemps ? Avec 52 salariés, il faut **trois trimestres**.
-2. A-t-elle cherché à former et à reclasser Paul ?
-3. A-t-elle appliqué les critères d’ordre entre les vendeurs de même catégorie ?
+? Un salarié est absent depuis sept mois pour maladie. L’employeur écrit : « Licencié pour maladie prolongée ». Est-ce valable ?
++ Non : il faut une désorganisation de l’entreprise et un remplacement définitif nécessaire
+~ Oui, après six mois
+~ Oui, avec une indemnité
+> La santé est un critère interdit. Seules les conséquences sur l’entreprise peuvent justifier la rupture, sous conditions strictes.
 
-Un « non » suffit pour perdre le procès.
+?! Qualifiez chaque fait : aucune cause, insuffisance, faute sérieuse, grave ou lourde. 1 : une comptable se trompe sur 30 factures en un mois, après deux formations. 2 : un vendeur vole un téléphone à un client. 3 : un magasinier refuse un ordre normal, pour la deuxième fois, sans violence. 4 : un cadre envoie le fichier des clients à un concurrent « pour les couler ». 5 : une caissière est « moins souriante » depuis Noël.
+> **1.** Insuffisance professionnelle : des erreurs mesurées, malgré les formations. Pas de faute sans mauvaise volonté.
+> **2.** Faute grave : le maintien est impossible, même pour un premier fait et une petite valeur, car la confiance des clients est touchée.
+> **3.** Faute sérieuse. Le refus répété justifie la rupture, mais le préavis peut être travaillé.
+> **4.** Faute lourde : la phrase montre l’intention de nuire.
+> **5.** Aucune cause. C’est une impression, pas un fait daté et mesuré.
 
-## Les mots d’une bonne lettre
+= Cause réelle et sérieuse : Raison vraie, précise et assez importante pour justifier un licenciement.
+= Faute grave : Faute qui rend impossible le maintien du salarié dans l’entreprise.
+= Faute lourde : Faute grave commise avec l’intention de nuire à l’employeur.
+= Insuffisance professionnelle : Incapacité à faire son travail correctement, sans volonté de mal faire.
+= Licenciement nul : Licenciement effacé par le juge, avec un droit à revenir.
+
+!retenir Une cause se date, se compte et se vérifie. Une impression ne se plaide pas.
+
+# Cinq jours, deux jours, un mois | 4
+
+Mercredi 7 avril 2027, Claire remet une lettre à Paul. Elle voudrait le recevoir le lendemain. « Autant en finir. » Bilal prend le calendrier du mur et compte sur ses doigts, en sautant les dimanches. « Pas avant mercredi prochain. » Deux jours de trop ou de moins, et le dossier s’abîme.
+
+## Les étapes
+
+%flux Un licenciement personnel : Convocation > Cinq jours ouvrables pleins > Entretien > Deux jours ouvrables pleins > Lettre de licenciement > Préavis > Fin du contrat
+
+### 1. La convocation
+
+Lettre recommandée ou remise en main propre. Elle contient :
+
+- l’**objet** : un licenciement est envisagé ;
+- la date, l’heure et le lieu ;
+- le droit d’être **assisté** par une personne de l’entreprise ;
+- sans représentant du personnel, le droit de venir avec un **conseiller du salarié**, et l’adresse où trouver la liste.
+
+Entre la présentation de la lettre et l’entretien, il faut **cinq jours ouvrables** entiers. On ne compte ni le jour de la remise, ni celui de l’entretien, ni le dimanche, ni les jours fériés.
+
+!exemple [Le calendrier de Paul] Remise le mercredi 7 avril. On compte jeudi 8, vendredi 9, samedi 10, lundi 12, mardi 13. L’entretien peut avoir lieu à partir du **mercredi 14 avril**.
+
+### 2. L’entretien
+
+L’employeur dit les raisons et **écoute**. Rien n’est encore décidé. Dire « de toute façon, c’est fini » est un licenciement verbal, donc sans cause. Le salarié peut ne pas venir : la procédure continue.
+
+### 3. La lettre
+
+Elle part au moins **deux jours ouvrables** après l’entretien. Pour une faute, au plus **un mois** après.
+
+Elle fixe les limites du litige : le juge n’examine que les raisons **écrites**.
 
 | Mauvaise lettre | Bonne lettre |
-| « Pour raison économique » | « Le chiffre d’affaires du rayon a baissé de 22 % sur trois trimestres consécutifs. Votre poste de vendeur est donc supprimé. » |
+| « Pour raison économique » | « Le chiffre d’affaires a baissé de 22 % sur trois trimestres consécutifs. Votre poste de vendeur est donc supprimé. » |
 | « Pour insuffisance » | « Malgré deux formations, 14 commandes sur 60 ont été mal enregistrées entre janvier et mars. » |
+| « Vous savez pourquoi » | « Le 3 mars à 14 heures, vous avez quitté votre poste sans prévenir, laissant la caisse ouverte. » |
 
-Une lettre cite des dates, des chiffres, des faits.
+Dans les quinze jours, le salarié peut demander des **précisions**. L’employeur peut aussi en donner de lui-même. Si le salarié n’a rien demandé, une lettre trop vague ne rend plus, à elle seule, le licenciement sans cause : il a droit à un mois de salaire au plus.
+
+### 4. Le préavis
+
+| Ancienneté | Préavis minimal |
+| Moins de 6 mois | Convention ou usage |
+| 6 mois à 2 ans | **1 mois** |
+| 2 ans et plus | **2 mois** |
+| Cadres | Souvent 3 mois, par la convention |
+
+Il commence le jour où la lettre est **présentée**. Le salarié continue à travailler. Si l’employeur l’en dispense, il paie quand même : c’est l’**indemnité compensatrice**. Si c’est le salarié qui le demande et que l’employeur accepte, rien n’est dû.
+
+La maladie ne prolonge pas le préavis. Les congés déjà fixés, si.
+
+## Les papiers de fin
+
+L’employeur remet le certificat de travail, le reçu pour solde de tout compte et l’attestation pour France Travail. Le chapitre 45 y revient.
+
+## Et si l’on s’est trompé ?
+
+| Erreur | Conséquence |
+| La procédure seule | Au plus **un mois** de salaire |
+| Pas de cause réelle et sérieuse | Le barème, au chapitre suivant |
+| Les deux | Le barème seulement |
+| Cause interdite | Nullité |
+
+? Paul est convoqué par lettre remise le lundi. L’entretien peut-il avoir lieu le samedi de la même semaine ?
++ Non, il manque un jour ouvrable plein
+~ Oui, cinq jours sont passés
+~ Oui, si Paul est d’accord
+> Mardi, mercredi, jeudi, vendredi : quatre jours pleins. Le samedi serait le cinquième. L’entretien peut avoir lieu à partir du lundi suivant. Le salarié ne peut pas y renoncer d’avance.
+
+?! Une société sans représentant du personnel envoie une convocation présentée le jeudi 4 mars 2027. L’entretien a lieu le mercredi 10 mars. La lettre ne parle pas du conseiller du salarié. L’employeur dit pendant l’entretien : « La décision est prise. » La lettre de licenciement part le 11 mars : « insuffisance de résultats ». Relevez les erreurs et leurs effets.
+> **Le délai.** On compte vendredi 5, samedi 6, lundi 8, mardi 9, mercredi 10 : cinq jours ouvrables. L’entretien ne pouvait avoir lieu qu’à partir du jeudi 11. Irrégularité.
+> **Le conseiller.** Sans représentant du personnel, la lettre doit indiquer ce droit et les adresses utiles. Irrégularité.
+> **La décision annoncée.** Dire que tout est décidé montre que l’entretien n’a servi à rien, et peut prouver un licenciement verbal, sans cause.
+> **La lettre.** Elle part le lendemain, alors qu’il faut deux jours ouvrables pleins. Elle ne donne aucun fait vérifiable.
+> **Effets.** Les erreurs de forme valent un mois de salaire au plus. Mais si le licenciement était décidé avant, ou si les résultats ne sont pas démontrés, il est sans cause : c’est le barème qui s’applique, et l’indemnité de procédure ne s’y ajoute pas.
+
+= Entretien préalable : Rencontre obligatoire avant la décision de licencier.
+= Conseiller du salarié : Personne extérieure et bénévole qui assiste le salarié s’il n’y a pas de représentants.
+= Préavis : Temps entre l’annonce de la rupture et la fin du contrat.
+= Indemnité compensatrice de préavis : Salaire du préavis que l’employeur ne fait pas travailler.
+
+!retenir Cinq jours avant l’entretien, deux jours avant la lettre, un mois au plus pour une faute. Et l’on n’annonce jamais la fin avant la fin.
+
+# Le prix d’un départ | 4
+
+Paul gagne 2 700 € brut par mois. Il a neuf ans d’ancienneté. Claire demande : « Combien ? » Bilal répond par une autre question : « Combien si vous avez raison, ou combien si vous avez tort ? » Les deux additions n’ont rien à voir.
+
+## Si le licenciement est justifié
+
+### L’indemnité légale
+
+Elle est due dès **huit mois** d’ancienneté sans interruption, sauf faute grave ou lourde.
+
+| Ancienneté | Calcul |
+| Jusqu’à 10 ans | **1/4** de mois de salaire par année |
+| Après 10 ans | **1/3** de mois par année en plus |
+
+Le **salaire de référence** est le plus élevé des deux : la moyenne des **douze** derniers mois, ou celle des **trois** derniers, avec les primes annuelles comptées au prorata.
+
+Les mois incomplets comptent en proportion. L’ancienneté se compte jusqu’à la **fin** du préavis pour le montant, mais on regarde le jour de la notification pour savoir si le droit existe.
+
+La convention collective peut être plus généreuse. On compare, et l’on verse la meilleure des deux.
+
+!exemple [Le calcul de Paul] 2 700 × 1/4 × 9 = **6 075 €**. Avec 12 ans et 6 mois : 2 700 × 1/4 × 10 = 6 750 €, plus 2 700 × 1/3 × 2,5 = 2 250 €. Total : 9 000 €.
+
+### L’addition complète
+
+| Somme | Paul, licencié pour une cause sérieuse, sans travailler son préavis |
+| Indemnité de licenciement | 6 075 € |
+| Préavis de deux mois | 5 400 € |
+| Congés payés sur préavis, un dixième | 540 € |
+| Congés non pris, 8 jours ouvrables | 2 700 × 8 ÷ 26 = 830,77 € |
+| **Total** | **12 845,77 €** |
+
+## Si le licenciement est sans cause
+
+Le juge peut proposer un **retour**. Si l’un des deux refuse, il accorde une indemnité comprise entre un minimum et un maximum : c’est le **barème** de 2017.
+
+| Ancienneté complète | Minimum, 11 salariés et plus | Maximum |
+| Moins d’1 an | Aucun | 1 mois |
+| 1 an | 1 mois | 2 mois |
+| 2 ans | 3 mois | 3,5 mois |
+| 5 ans | 3 mois | 6 mois |
+| 9 ans | 3 mois | 9 mois |
+| 10 ans | 3 mois | 10 mois |
+| 20 ans | 3 mois | 15,5 mois |
+| 29 ans et plus | 3 mois | **20 mois** |
+
+Sous 11 salariés, le minimum est plus bas les dix premières années.
+
+Pour Paul : entre 8 100 € et 24 300 €. En plus de son indemnité et de son préavis.
+
+En mai 2022, la Cour de cassation a jugé que ce barème respecte les textes internationaux et que le juge ne peut pas l’écarter au cas par cas.
+
+Dans une entreprise d’au moins 11 salariés, pour un salarié de deux ans d’ancienneté ou plus, l’employeur rembourse aussi à France Travail jusqu’à **six mois** de chômage.
+
+## Si le licenciement est nul
+
+Le barème ne s’applique **pas**.
+
+%flux Le salarié choisit : Revenir dans l’entreprise, avec ses salaires perdus > Ne pas revenir : au moins six mois de salaire, sans plafond
+
+Voilà pourquoi un avocat cherche d’abord une nullité : harcèlement, discrimination, liberté fondamentale, protection oubliée. Le plafond disparaît.
+
+## Le tableau des trois fautes, en euros
+
+| Situation de Paul | Indemnité | Préavis payé | Dommages |
+| Faute grave prouvée | 0 € | 0 € | 0 € |
+| Cause réelle et sérieuse | 6 075 € | 5 400 € | 0 € |
+| Sans cause | 6 075 € | 5 400 € | 8 100 à 24 300 € |
+| Nul | 6 075 € | 5 400 € | Au moins 16 200 € |
+
+? Une salariée de quatre ans d’ancienneté, 2 000 € de salaire, est licenciée sans cause par une entreprise de 60 personnes. Le maximum du barème est de cinq mois. Elle demande 15 000 €. Que peut accorder le juge ?
++ Entre 6 000 € et 10 000 €
+~ 15 000 €, si son préjudice est grand
+~ 4 000 € au plus
+> Le minimum est de trois mois, le maximum de cinq. Le juge ne sort pas du barème, sauf nullité.
+
+?! Nadia, cadre, a été embauchée le 1er mars 2015. Elle est licenciée par une lettre présentée le 1er décembre 2026, avec trois mois de préavis. Ses douze derniers mois donnent une moyenne de 3 600 €, primes comprises. Ses trois derniers : 3 750 €. La convention prévoit « un quart de mois par année jusqu’à cinq ans, quatre dixièmes de mois par année au-delà ». Calculez les deux indemnités et choisissez.
+> **Ancienneté.** Du 1er mars 2015 au 1er mars 2027, fin du préavis : 12 ans.
+> **Salaire de référence.** Le plus élevé : 3 750 €.
+> **Légale.** 3 750 × 1/4 × 10 = 9 375 €. Puis 3 750 × 1/3 × 2 = 2 500 €. Total : 11 875 €.
+> **Conventionnelle.** 3 750 × 1/4 × 5 = 4 687,50 €. Puis 3 750 × 4/10 × 7 = 10 500 €. Total : 15 187,50 €.
+> **Conclusion.** On verse la plus favorable : **15 187,50 €**. Les deux ne s’additionnent pas.
+
+= Indemnité légale de licenciement : Somme minimale due au salarié licencié, sauf faute grave ou lourde.
+= Salaire de référence : Moyenne la plus favorable entre les douze et les trois derniers mois.
+= Barème : Tableau légal qui fixe le minimum et le maximum de l’indemnité en cas de licenciement sans cause.
+
+!retenir Un quart, puis un tiers. Trois mois au moins, vingt au plus. Et la nullité fait sauter le plafond.
+
+# Quand l’entreprise va mal | 4
+
+Le rayon mobilier perd de l’argent depuis un an. Les parasols dorment sous leur film plastique. Claire veut supprimer trois postes. « C’est économique, donc c’est permis. » Bilal soupire. Entre le premier mot et le second, la loi a placé une dizaine de marches.
+
+## La définition
+
+Un licenciement **économique** a une raison qui **ne tient pas à la personne**. Il faut deux étages, l’un sur l’autre.
+
+%flux La cause et l’effet : Une cause économique > Une conséquence sur l’emploi : suppression, transformation ou modification refusée
+
+### Quatre causes
+
+%matrice La cause économique : Difficultés = Baisse durable des ventes, pertes, trésorerie > Mutations technologiques = Une machine, un logiciel changent le travail > Réorganisation = Nécessaire pour sauver la compétitivité > Cessation = L’entreprise ferme pour de bon
+
+Vouloir gagner **plus** n’est pas une cause. Vouloir **survivre** en est une.
+
+### Mesurer la baisse
+
+La loi donne une règle simple pour les commandes ou le chiffre d’affaires. On compare chaque trimestre avec le même trimestre de l’année précédente.
+
+| Effectif | Baisse significative pendant au moins |
+| Moins de 11 salariés | Un trimestre |
+| 11 à 49 | Deux trimestres de suite |
+| 50 à 299 | **Trois** trimestres de suite |
+| 300 et plus | Quatre trimestres de suite |
+
+Où regarde-t-on ? Au niveau de l’**entreprise**. Si elle appartient à un groupe, au niveau du **secteur d’activité** commun, en **France**.
+
+!exemple [Le piège du rayon] Le mobilier de la jardinerie baisse de 30 %. Mais les plantes montent et le chiffre d’affaires total ne bouge pas. La difficulté s’apprécie sur toute la jardinerie, pas sur un rayon. À ce stade, Claire n’a pas de cause économique.
+
+## Avant de licencier : adapter et reclasser
+
+Le licenciement n’est possible que si **tous** les efforts de formation et d’adaptation ont été faits, et si le **reclassement** est impossible.
+
+- On cherche dans l’entreprise et dans les sociétés du groupe en **France**, avec lesquelles on peut échanger du personnel.
+- On cherche d’abord un poste de même catégorie, puis, avec l’accord du salarié, un poste inférieur.
+- Les offres sont écrites et **précises** : poste, lieu, horaires, salaire, classification. On peut envoyer une offre personnelle ou diffuser une liste à tous.
+
+En novembre 2026, la Cour de cassation a rappelé qu’une liste mise à jour doit être communiquée à **tous** les salariés concernés, chaque fois.
+
+L’oubli du reclassement rend le licenciement **sans cause réelle et sérieuse**, même si les pertes sont énormes.
+
+## Qui part ? L’ordre des licenciements
+
+L’employeur ne choisit pas « celui qu’il aime le moins ». Il applique des critères à tous ceux d’une même **catégorie professionnelle**, après avis du CSE.
+
+1. Les **charges de famille**, surtout des parents isolés.
+2. L’**ancienneté**.
+3. Les difficultés à retrouver un emploi : **âge**, **handicap**.
+4. Les **qualités professionnelles**, mesurées objectivement.
+
+On doit tenir compte de tous. On peut donner plus de poids à l’un.
+
+| Vendeur | Ancienneté | Enfants | Points |
+| Paul | 9 ans | 2 | 15 |
+| Rita | 3 ans | 1 | 8 |
+| Ivan | 12 ans | 0 | 13 |
+| Léna | 1 an | 3 | 9 |
+| Oscar | 2 ans | 0 | 5 |
+
+Les moins protégés ont le moins de points : Oscar, Rita et Léna. Le salarié peut demander par écrit les critères appliqués.
+
+## Trois questions avant de signer
+
+1. La baisse dure-t-elle assez longtemps, au bon niveau ?
+2. A-t-on cherché à former et à reclasser ?
+3. A-t-on appliqué les critères d’ordre entre salariés de même catégorie ?
+
+Un « non » aux deux premières rend le licenciement injuste. Un « non » à la troisième donne droit à une réparation à part.
+
+? Une société de 30 salariés fait des bénéfices records. Elle ferme un service pour « augmenter la rentabilité ». Le licenciement économique est-il fondé ?
++ Non, chercher à gagner plus n’est pas une cause économique
+~ Oui, c’est une réorganisation
+~ Oui, si le CSE est d’accord
+> Une réorganisation doit être nécessaire à la sauvegarde de la compétitivité. Une simple recherche de profit ne suffit pas.
+
+?! Un cabinet d’architectes de 14 salariés a vu ses commandes évoluer ainsi, par rapport au même trimestre de l’année précédente : premier trimestre 2026, + 2 % ; deuxième, − 18 % ; troisième, − 21 % ; quatrième, − 4 %. En janvier 2027, il supprime le poste de Mila, dessinatrice. Un poste d’assistante, moins payé, est libre. On ne lui en a pas parlé, « pour ne pas la vexer ». Que vaut le licenciement ?
+> **Règle.** De 11 à 49 salariés, la difficulté est caractérisée par une baisse significative d’au moins deux trimestres consécutifs. L’employeur doit reclasser, y compris sur un poste inférieur avec l’accord du salarié.
+> **La cause.** Deuxième et troisième trimestres : deux baisses fortes et consécutives. La condition est remplie, même si le quatrième est meilleur. Il faudra toutefois montrer que la difficulté existe encore au jour du licenciement.
+> **Le reclassement.** Un poste était libre. Il devait être proposé par écrit, même moins payé. C’est à Mila de dire non.
+> **Conclusion.** Le manquement au reclassement rend le licenciement sans cause réelle et sérieuse. La délicatesse de l’employeur lui coûtera le barème.
+
+= Licenciement économique : Rupture dont la raison ne tient pas à la personne du salarié.
+= Reclassement : Recherche d’un autre poste avant de licencier.
+= Catégorie professionnelle : Salariés dont les fonctions sont de même nature et demandent une formation commune.
+= Critères d’ordre : Règles qui désignent les salariés concernés par un licenciement économique.
+= Compétitivité : Capacité d’une entreprise à résister à ses concurrents.
+
+!retenir Une cause, un effet, un reclassement, un ordre. On protège l’entreprise en danger, pas le bénéfice en plus.
+
+# Partir à plusieurs | 4
+
+Trois postes à la jardinerie, c’est un petit collectif. Dans l’usine voisine, ils sont quarante-deux. Même mot, « économique ». Mais l’usine a loué une salle, fait venir un expert et envoyé un dossier de trois cents pages à l’administration. Plus on est nombreux à partir, plus la loi marche lentement.
+
+## Compter sur trente jours
+
+| Nombre de licenciements sur 30 jours | Procédure |
+| **Un seul** | Entretien, lettre, information de l’administration |
+| **2 à 9** | La même, plus la consultation du CSE |
+| **10 et plus**, moins de 50 salariés | Deux réunions du CSE, contrôle de l’administration |
+| **10 et plus**, 50 salariés et plus | **Plan de sauvegarde de l’emploi** |
+
+Découper pour rester sous dix ne marche pas longtemps : la loi additionne les départs sur trois mois et sur l’année.
+
+## Un seul, ou deux à neuf
+
+%flux Pour la jardinerie : Avis du CSE > Convocation > Entretien et proposition d’aide au reclassement > Sept jours ouvrables au moins > Lettre motivée > Information de l’administration sous huit jours
+
+Le délai est de **sept** jours ouvrables après l’entretien, **quinze** pour un cadre licencié seul. La lettre indique la raison économique **et** son effet sur l’emploi, plus la **priorité de réembauche** : pendant un an, le salarié qui le demande est informé des postes libres qui lui conviennent.
+
+## Le plan de sauvegarde de l’emploi
+
+Le **PSE** a un but : éviter des licenciements, ou en limiter le nombre et les effets.
+
+| Mesure possible | Exemple |
+| Reclassement interne | Liste de postes en France |
+| Baisse du temps de travail | Partage des heures |
+| Création d’activité | Aide à ceux qui ouvrent une entreprise |
+| Formation | Budget par personne |
+| Reclassement externe | Cabinet, visites d’entreprises voisines |
+
+Il est écrit de deux façons.
+
+%flux Deux routes vers l’administration : Accord majoritaire : validation sous 15 jours > Document de l’employeur : homologation sous 21 jours
+
+L’administration contrôle davantage un document écrit par l’employeur seul. Sans sa décision, les licenciements sont **nuls**. Son juge est le tribunal **administratif**.
+
+Le CSE est consulté sur le projet et ses raisons, sur le nombre de postes, sur la santé et la sécurité, pendant deux à quatre mois selon l’ampleur.
+
+## Aider à rebondir
+
+| | Contrat de sécurisation professionnelle | Congé de reclassement |
+| Entreprises | Moins de **1 000** salariés, ou en faillite | **1 000** et plus |
+| Principe | Le contrat est rompu, France Travail accompagne | Le contrat continue pendant 4 à 12 mois |
+| Délai de réflexion | 21 jours | 8 jours |
+| Ce que l’on reçoit | Une allocation plus élevée que le chômage, pendant 12 mois au plus | Le salaire du préavis, puis au moins 65 % |
+
+Au programme, ces deux dispositifs se traitent **à partir de documents**. Retenez à quoi ils servent et la frontière de 1 000.
+
+!attention [Une date à vérifier] La convention qui organise le contrat de sécurisation professionnelle allait jusqu’au 31 décembre 2026. Au moment où ces lignes sont écrites, sa suite n’était pas publiée. L’obligation de le proposer, elle, figure toujours dans le Code du travail. Regardez la règle en vigueur avant l’épreuve.
+
+Un salarié qui accepte le contrat de sécurisation peut quand même contester la cause économique. Il a **douze mois**.
+
+## Sans licencier
+
+Une entreprise peut aussi signer un accord de **rupture conventionnelle collective** : des départs **volontaires**, sans motif économique à démontrer, validés par l’administration. Personne ne peut être forcé.
+
+## Les sanctions
+
+| Manquement | Effet |
+| Pas de cause ou pas de reclassement | Barème |
+| Ordre non respecté | Réparation selon le préjudice |
+| Priorité de réembauche oubliée | Au moins un mois de salaire |
+| PSE absent ou refusé par l’administration | **Nullité** : retour, ou six mois au moins |
+| CSE non consulté | Réparation selon le préjudice, et entrave |
+
+? Une entreprise de 200 salariés supprime 9 postes le 3 mars et 6 postes le 28 mars, pour la même raison. Que doit-elle faire ?
++ Un plan de sauvegarde de l’emploi, car il y a 15 licenciements sur 30 jours
+~ Deux procédures de moins de dix
+~ Rien de particulier, les dates sont différentes
+> On compte les licenciements sur une même période de trente jours. À partir de dix, dans une entreprise de 50 salariés ou plus, le plan est obligatoire.
+
+?! La jardinerie, 52 salariés, sans groupe, a vu son chiffre d’affaires **total** baisser de 12 %, 15 % et 11 % sur les trois derniers trimestres. Elle veut supprimer trois postes de vendeur. Écrivez la liste des étapes, dans l’ordre, pour Claire.
+> **1. Vérifier la cause.** De 50 à 299 salariés : trois trimestres consécutifs de baisse significative. C’est le cas, au niveau de l’entreprise.
+> **2. Chercher à éviter.** Formation, postes libres, offres écrites et précises à tous les vendeurs concernés.
+> **3. Consulter le CSE** sur le projet et sur les critères d’ordre, avec des documents, avant toute décision.
+> **4. Appliquer les critères** aux cinq vendeurs de la catégorie : Oscar, Rita et Léna ont le moins de points.
+> **5. Convoquer** chacun, cinq jours ouvrables avant l’entretien.
+> **6. Remettre** pendant l’entretien les documents sur l’accompagnement, si le dispositif est en vigueur. Le salarié a 21 jours pour répondre.
+> **7. Envoyer la lettre** au moins sept jours ouvrables après l’entretien : cause, effet sur le poste, priorité de réembauche.
+> **8. Informer l’administration** dans les huit jours. Pas de plan de sauvegarde : trois licenciements seulement.
+
+= PSE : Plan de sauvegarde de l’emploi, obligatoire dès dix licenciements dans une entreprise de 50 salariés et plus.
+= Contrat de sécurisation professionnelle : Accompagnement renforcé après un licenciement économique dans une entreprise de moins de 1 000 salariés.
+= Congé de reclassement : Congé payé pour chercher un emploi, dans une entreprise de 1 000 salariés et plus.
+= Homologation : Validation par l’administration d’un document ou d’une convention.
+= Rupture conventionnelle collective : Accord qui organise des départs volontaires.
+
+!retenir On compte sur trente jours. Sous dix, le CSE et des lettres. À dix, dès 50 salariés, un plan et l’administration.
+
+# Claquer la porte | 4
+
+Paul a trouvé mieux ailleurs. Rita n’en peut plus. Oscar ne vient plus depuis onze jours et ne répond pas. Trois chaises vides à la réunion du lundi. Pour Claire, ce sont trois démissions. Pour le juge, ce sont trois histoires différentes.
+
+## Démissionner
+
+La **démission** est la décision du salarié de quitter un CDI. Pas besoin de raison ni de forme. Mais la volonté doit être **claire et non équivoque**.
+
+| Ceci est une démission | Ceci n’en est pas une |
+| « Je quitte mon poste le 31 mai » | « J’en ai assez ! », crié dans un couloir |
+| Une lettre calme et datée | Une lettre dictée par l’employeur |
+| Un courriel réfléchi | Une absence, un silence |
+
+Le salarié doit un **préavis**, fixé par la convention ou l’usage. Il ne reçoit pas d’indemnité. En général, il n’a pas droit au chômage. Mais une quinzaine de raisons **légitimes** ouvrent ce droit : suivre son conjoint, ne pas être payé, partir pour un projet de reconversion validé après cinq ans d’activité…
+
+Démissionner pour nuire est un abus : tout un service qui part le même matin pour rejoindre un concurrent.
+
+### L’abandon de poste
+
+Depuis 2023, le salarié qui abandonne son poste et ne revient pas après une **mise en demeure** est **présumé** avoir démissionné.
+
+%flux Présumer une démission : Absence sans justification > Mise en demeure écrite de revenir > Au moins quinze jours > Silence : présomption de démission
+
+La lettre doit dire ce que risque le salarié. Il peut répondre par un motif légitime : maladie, danger, grève, refus d’un ordre illégal, modification imposée du contrat. Et il peut saisir le juge, qui statue vite.
+
+## Partir en accusant : la prise d’acte
+
+Le salarié écrit : « Vous ne me payez plus depuis deux mois. Je considère que mon contrat est rompu, par votre faute. » C’est une **prise d’acte**.
+
+Le contrat est rompu **tout de suite**, le jour où l’employeur est prévenu. La Cour de cassation l’a redit le 1er juillet 2026. On ne peut plus revenir en arrière. Puis le juge regarde les reproches.
+
+%flux Le pari de la prise d’acte : Le salarié rompt et accuse > Le juge examine les faits > Assez graves : licenciement sans cause, ou nul > Pas assez graves : démission
+
+| Assez grave, en général | Pas assez, en général |
+| Salaire non payé | Une erreur de paie corrigée |
+| Harcèlement non traité | Un différend sur les dates de congé |
+| Modification imposée du salaire | Un reproche désagréable |
+| Danger pour la santé | Des faits très anciens, acceptés longtemps |
+
+Le manquement doit **empêcher la poursuite** du contrat. Si le salarié perd, il a démissionné, et peut même devoir le préavis.
+
+Une **démission** donnée avec des reproches, ou dans un contexte de conflit proche, peut être requalifiée en prise d’acte.
+
+## Rester et demander au juge
+
+La **résiliation judiciaire** est plus prudente. Le salarié **continue à travailler** et demande au juge de rompre le contrat aux torts de l’employeur.
+
+| | Prise d’acte | Résiliation judiciaire |
+| Le contrat | Rompu tout de suite | Continue jusqu’au jugement |
+| Le risque du salarié | Fort : il peut perdre emploi et indemnités | Faible : s’il perd, il reste |
+| Les faits regardés | Ceux d’avant la rupture | Jusqu’au jour du jugement |
+| S’il gagne | Effets d’un licenciement sans cause ou nul | Les mêmes |
+
+Seul le salarié peut utiliser ces deux voies. L’employeur mécontent, lui, a le licenciement.
+
+## La force majeure
+
+Un incendie détruit tout, sans espoir de reprise. L’événement est **imprévisible**, **irrésistible** et échappe au contrôle de l’employeur. Le contrat prend fin sans préavis. Si la cause est un sinistre, les salariés en CDI reçoivent quand même l’équivalent des indemnités de préavis et de licenciement. C’est très rare. Une crise économique n’est jamais un cas de force majeure.
 
 ? Paul démissionne parce que son salaire n’est plus payé depuis deux mois. Que peut-il demander au juge ?
 + De requalifier sa démission en prise d’acte, aux torts de l’employeur
 ~ Rien, une démission est définitive
 ~ Un simple rappel de salaire
-> Il a reproché des faits graves à l’employeur. La rupture peut produire les effets d’un licenciement sans cause.
+> Il reproche des faits graves à l’employeur. La rupture peut produire les effets d’un licenciement sans cause.
 
-?! Une salariée de 57 ans, avec 20 ans d’ancienneté et 3 000 € de salaire, négocie une rupture conventionnelle. Calculez l’indemnité minimale et le coût total pour l’employeur.
+?! Oscar est absent depuis le 1er juin. Le 14 juin, la jardinerie envoie une lettre recommandée, reçue le 16 : « Revenez avant le 25 juin, sinon vous serez licencié. » Il ne répond pas. Le 26, Bilal veut écrire « démission » sur ses papiers. Est-ce possible ?
+> **Règle.** La présomption de démission suppose une mise en demeure de reprendre le travail et de justifier l’absence, avec un délai d’au moins quinze jours, et l’information claire sur la conséquence : être considéré comme démissionnaire.
+> **Application.** Du 16 au 25 juin, il n’y a que neuf jours. Et la lettre parle de licenciement, pas de démission.
+> **Conclusion.** La présomption ne joue pas. Bilal doit envoyer une nouvelle mise en demeure correcte, ou engager un licenciement disciplinaire, dans les deux mois.
+> **Le bon réflexe.** Appeler d’abord. Onze jours de silence peuvent aussi être un accident.
+
+?! Rita gagne 2 190 €. Depuis janvier, Claire a remplacé, sans son accord, sa prime de vente, environ 300 € par mois, par « un bon d’achat ». Rita a protesté deux fois. En avril, elle hésite entre prendre acte de la rupture et demander la résiliation. Conseillez-la.
+> **Le manquement.** La rémunération est au cœur du contrat. La changer seul est une faute de l’employeur. Une perte de près de 14 % par mois, malgré deux protestations, est sérieuse et actuelle.
+> **La prise d’acte.** Elle serait probablement justifiée. Mais Rita perdrait son salaire tout de suite, et n’aurait pas le chômage immédiatement. Si le juge trouvait le fait insuffisant, elle serait démissionnaire.
+> **La résiliation judiciaire.** Rita garde son emploi, demande le rappel des primes et la rupture aux torts de l’employeur. Le risque est faible.
+> **Conseil.** Commencer par un référé ou une demande de rappel de salaire, avec une demande de résiliation. Garder la prise d’acte pour une situation devenue impossible.
+
+= Démission : Décision claire du salarié de quitter son emploi.
+= Prise d’acte : Rupture immédiate décidée par le salarié à cause des fautes de l’employeur.
+= Résiliation judiciaire : Rupture du contrat prononcée par le juge à la demande du salarié.
+= Démission équivoque : Démission donnée sous la pression ou à cause de fautes de l’employeur.
+= Force majeure : Événement imprévisible et irrésistible qui met fin au contrat.
+
+!retenir Démissionner, c’est vouloir. Prendre acte, c’est parier. Demander la résiliation, c’est attendre à l’abri.
+
+# Se quitter d’un commun accord | 4
+
+Claire et Paul boivent un café. Cette fois, personne ne crie. Il veut ouvrir un gîte, elle veut réduire l’équipe. « On signe et c’est fini demain ? » Bilal sort une feuille et trace une ligne avec sept dates. Se quitter en bons termes prend au moins cinq semaines.
+
+## Le principe
+
+La **rupture conventionnelle** met fin à un **CDI** par un accord. Ce n’est ni une démission ni un licenciement. Elle existe depuis 2008. Personne ne peut l’imposer.
+
+| Ce que gagne le salarié | Ce que gagne l’employeur |
+| Une indemnité, au moins égale à l’indemnité légale de licenciement | Pas de motif à prouver |
+| Le chômage | Une date choisie |
+| Du temps pour réfléchir | Un risque de procès plus faible |
+
+Depuis le 1er septembre 2026, le chômage après une rupture conventionnelle dure moins longtemps : **15 mois** au plus avant 55 ans, **20,5 mois** à partir de 55 ans.
+
+## Jour par jour
+
+| Étape | Exemple en 2027 |
+| Un ou plusieurs **entretiens** | Lundi 5 avril |
+| **Signature** de la convention, un exemplaire à chacun | Jeudi 8 avril |
+| **15 jours calendaires** pour se rétracter | Jusqu’au vendredi 23 avril |
+| Envoi à l’administration, en ligne | Lundi 26 avril |
+| **15 jours ouvrables** d’instruction | Jusqu’au mardi 18 mai |
+| Le silence vaut **homologation** | |
+| Fin du contrat, au plus tôt le lendemain | Mercredi 19 mai |
+
+Pourquoi le 18 mai ? On saute les dimanches, le 1er mai, l’Ascension, le 8 mai et le lundi de Pentecôte. Avril et mai sont de mauvais mois pour les gens pressés.
+
+Le piège classique : envoyer la demande avant la fin des quinze jours. Elle est alors refusée.
+
+Pour un salarié **protégé**, il faut l’**autorisation** de l’inspecteur, et non une homologation.
+
+## Combien cela coûte ?
+
+Pour Paul, 2 700 € et neuf ans :
+
+- indemnité minimale : 2 700 × 1/4 × 9 = 6 075 € ;
+- contribution de l’employeur : **40 %** de la part exonérée de cotisations, soit 2 430 € ;
+- total : **8 505 €**.
+
+%barres Ce que paie l’employeur, en euros, sans les congés : Rupture conventionnelle 8505 > Licenciement avec préavis payé 11475
+
+La comparaison est honnête si elle ajoute le **risque**. Un licenciement sans cause coûterait en plus entre 8 100 et 24 300 €.
+
+!attention [Une règle en mouvement] La loi de financement de la sécurité sociale pour 2027, votée le 18 décembre 2026, réduit la part des indemnités qui échappe aux cotisations : un plafond annuel, au lieu de deux. Au moment où ces lignes sont écrites, elle n’était pas encore publiée au Journal officiel.
+
+## Quand le consentement manque
+
+Le contrôle porte surtout sur la **liberté** de chacun.
+
+| Situation | La convention tient-elle ? |
+| Un différend existe entre les deux | Oui, ce n’est pas interdit |
+| Le salarié signe sous la menace d’un licenciement pour faute, ou harcelé | **Non**, son consentement est vicié |
+| Il n’a pas reçu son exemplaire | **Non** |
+| Aucun entretien n’a eu lieu | **Non** |
+| Il est en arrêt maladie | Oui, sauf fraude ou pression |
+| L’employeur a caché un plan de licenciements en préparation | **Non**, si cela a trompé le salarié |
+
+En juin 2026, la Cour de cassation a jugé qu’une rupture conventionnelle signée pendant un arrêt maladie ne fait pas, à elle seule, présumer une discrimination.
+
+Le délai pour agir est de **douze mois** à partir de l’homologation. L’annulation produit les effets d’un licenciement sans cause, et le salarié rend l’indemnité reçue. Si c’est le salarié qui a trompé l’employeur, elle produit les effets d’une démission.
+
+## Rompre et transiger, deux choses
+
+La rupture conventionnelle met fin au **contrat**. La transaction met fin au **litige**. On ne signe pas une transaction pour faire taire quelqu’un le jour de la rupture conventionnelle. Elle ne vaut que si elle est conclue après l’homologation, sur un différend qui porte sur l’exécution du contrat.
+
+? Le salarié signe le 8 avril et change d’avis le 20 avril. Que se passe-t-il ?
++ La convention est abandonnée, sans raison à donner
+~ Il doit payer une indemnité
+~ Trop tard, il a signé
+> Chacun a quinze jours calendaires pour se rétracter, par un écrit qui prouve sa date. Le contrat continue comme avant.
+
+?! Une salariée de 57 ans, avec 20 ans d’ancienneté et 3 000 € de salaire, négocie une rupture conventionnelle. Calculez l’indemnité minimale et le coût total pour l’employeur. Combien de temps peut-elle être indemnisée par le chômage ?
 > Dix premières années : 3 000 × 1/4 × 10 = 7 500 €. Dix suivantes : 3 000 × 1/3 × 10 = 10 000 €. Total : 17 500 €.
 > Contribution : 17 500 × 40 % = 7 000 €.
-> Coût total : 24 500 €. La salariée aura droit à 20,5 mois de chômage au plus.
+> Coût total : 24 500 €. La salariée aura droit à 20,5 mois de chômage au plus, si elle a assez travaillé.
 
-= Barème : Tableau légal qui fixe le minimum et le maximum de l’indemnité en cas de licenciement sans cause.
-= Démission équivoque : Démission donnée sous la pression ou à cause de fautes de l’employeur.
+?! Le 2 mars, le directeur d’un garage dit à Théo : « Soit tu signes, soit je te licencie pour vol, et tu ne trouveras plus rien. » Aucun vol n’est établi. Théo signe le jour même, après cinq minutes. Il ne reçoit pas d’exemplaire. L’administration homologue le 10 avril. En novembre, il consulte. Que lui dites-vous ?
+> **Délai.** Il a douze mois à partir de l’homologation : jusqu’au 10 avril de l’année suivante. Il est à temps.
+> **Le consentement.** Une menace de licenciement pour une faute inventée, avec un avenir bouché, est une violence morale. Son accord n’était pas libre.
+> **L’exemplaire.** Sans exemplaire de la convention, il ne pouvait ni demander l’homologation ni se rétracter en connaissance de cause. C’est une seconde cause de nullité.
+> **Effets.** La rupture produit les effets d’un licenciement sans cause réelle et sérieuse. Théo peut demander l’indemnité du barème, le préavis et l’indemnité de licenciement, moins la somme déjà reçue.
+> **Preuves.** Courriels, témoins, messages envoyés à un proche ce soir-là.
 
-!retenir Avant de choisir une porte, on écrit son prix, sa durée et son risque.
+= Rupture conventionnelle : Fin d’un CDI par un accord écrit et homologué.
+= Rétractation : Droit de changer d’avis pendant quinze jours calendaires.
+= Vice du consentement : Accord donné par erreur, sous la menace ou après une tromperie.
 
-# Le temps des saisons | 4
+!retenir Entretien, signature, quinze jours calendaires, quinze jours ouvrables. Et deux libertés, sans lesquelles rien ne tient.
 
-Au printemps, la jardinerie double ses ventes. En novembre, on entend pousser l’herbe. Il faut des bras en avril, pas en décembre. Le droit propose plusieurs outils. Aucun ne sert à tout.
+# L’heure de la retraite | 4
+
+Josiane, caissière aux Tilleuls depuis 1996, a un petit carnet où elle compte ses trimestres. Elle est née en mars 1966. « J’en ai 156. Il m’en faut combien ? » Claire voudrait la garder. Bilal voudrait lui répondre juste. La réponse a changé cette année.
+
+## Quand peut-on partir ?
+
+La réforme de 2023 devait amener l’âge légal à 64 ans, trois mois de plus par génération. La loi de financement de la sécurité sociale pour 2026 a **ralenti** cette marche. Voici le calendrier appliqué depuis le 1er septembre 2026.
+
+| Année de naissance | Âge minimal | Trimestres pour le taux plein |
+| 1964 | 62 ans et 9 mois | 170 |
+| Janvier à mars 1965 | 62 ans et 9 mois | 170 |
+| Avril à décembre 1965 | 63 ans | 171 |
+| **1966** | **63 ans et 3 mois** | **172** |
+| 1967 | 63 ans et 6 mois | 172 |
+| 1968 | 63 ans et 9 mois | 172 |
+| 1969 et après | 64 ans | 172 |
+
+À **67 ans**, tout le monde a le **taux plein**, même avec peu de trimestres. Certains partent plus tôt : ceux qui ont commencé à travailler très jeunes, les personnes handicapées ou usées par un métier pénible.
+
+Un **trimestre** ne se compte pas en jours. On en valide un, quatre par an au plus, chaque fois que l’on gagne 150 fois le SMIC horaire. Le chômage, la maladie, la maternité et les enfants en donnent aussi.
+
+## Combien touche-t-on ?
+
+La retraite de base suit une formule à trois morceaux.
+
+**Pension annuelle = salaire annuel moyen × taux × (trimestres validés ÷ trimestres demandés)**
+
+| Morceau | Ce que c’est |
+| **Salaire annuel moyen** | Moyenne des **25 meilleures années**, dans la limite du plafond |
+| **Taux** | **50 %** au maximum. Il baisse de 1,25 % de sa valeur par trimestre manquant : c’est la **décote** |
+| **Durée** | Trimestres validés sur trimestres demandés, sans dépasser 1 |
+
+Travailler plus longtemps que nécessaire augmente la pension : c’est la **surcote**, 1,25 % par trimestre.
+
+!exemple [Le calcul de Josiane] Son salaire annuel moyen est de 26 000 €. À 63 ans et 3 mois, en juin 2029, elle aura 166 trimestres. Il en manquera 6. Décote : 6 × 1,25 = 7,5 %. Taux : 50 × (1 − 0,075) = 46,25 %. Pension : 26 000 × 46,25 % × 166 ÷ 172 = **11 605,52 €** par an, soit environ 967 € par mois. En travaillant un an et demi de plus, elle aurait 172 trimestres : 26 000 × 50 % = 13 000 €, soit 1 083 €.
+
+À cela s’ajoute la retraite **complémentaire** Agirc-Arrco : nombre de points multiplié par la valeur du point.
+
+Le conjoint survivant peut recevoir une partie de la retraite : c’est la pension de **réversion**.
+
+## Partir, ou être mis à la retraite
+
+| | Départ volontaire | Mise à la retraite |
+| Qui décide ? | Le salarié | L’employeur |
+| À partir de quand ? | L’âge minimal | **70 ans** sans demander ; dès 67 ans avec l’accord du salarié |
+| Préavis | Un à deux mois selon l’ancienneté | Le même |
+| Indemnité | Petite : voir ci-dessous | Au moins l’indemnité **légale de licenciement** |
+
+Entre 67 et 70 ans, l’employeur interroge par écrit le salarié, trois mois avant son anniversaire. S’il refuse, on ne lui pose plus la question pendant un an. Une mise à la retraite sans respecter ces règles est un **licenciement**, et souvent une discrimination liée à l’âge.
+
+| Ancienneté au départ volontaire | Indemnité légale |
+| 10 ans | Un demi-mois |
+| 15 ans | Un mois |
+| 20 ans | Un mois et demi |
+| 30 ans | Deux mois |
+
+Une autre voie existe : le **contrat de valorisation de l’expérience**, créé en 2025. C’est un CDI proposé à un demandeur d’emploi de 60 ans ou plus, que l’employeur pourra mettre à la retraite quand il aura droit au taux plein.
+
+## Partir doucement
+
+La **retraite progressive** permet, dès **60 ans** et avec 150 trimestres, de passer à temps partiel et de toucher une partie de sa pension. L’employeur ne peut refuser que par écrit, avec une raison.
+
+? Un employeur annonce à un salarié de 68 ans : « Vous partez à la retraite le mois prochain. » Le salarié ne veut pas. Que vaut cette décision ?
++ C’est un licenciement, car il faut son accord avant 70 ans
+~ Elle est valable, il a plus de 67 ans
+~ Elle est valable si l’indemnité est versée
+> Entre 67 et 70 ans, l’employeur propose et le salarié accepte ou refuse. Imposer revient à licencier, avec un soupçon de discrimination.
+
+?! Josiane, 30 ans et 4 mois d’ancienneté, 2 050 € brut par mois, demande : « Si je pars moi-même, que me donne la loi ? Et si Claire attendait mes 70 ans pour me mettre à la retraite ? » Calculez sur la base de l’ancienneté actuelle. Quel conseil donner sur la pension ?
+> **Départ volontaire.** 30 ans : deux mois de salaire, soit 4 100 €.
+> **Mise à la retraite.** Au moins l’indemnité légale de licenciement. Dix premières années : 2 050 × 1/4 × 10 = 5 125 €. Les 20 ans et 4 mois suivants : 2 050 × 1/3 × 20,33 = 13 894 € environ. Total : environ 19 019 €. La convention peut prévoir mieux.
+> **Pension.** Partir dès l’âge minimal, avec 166 trimestres, réduit deux fois la pension : par le taux et par la durée. Six trimestres de plus suppriment les deux réductions.
+> **Conseil.** Demander à l’Assurance retraite une estimation officielle, vérifier les trimestres oubliés, et penser à la retraite progressive : elle a plus de 60 ans et plus de 150 trimestres.
+
+= Trimestre : Unité qui mesure la durée d’assurance pour la retraite, quatre par an au plus.
+= Taux plein : Taux maximal de 50 % pour la retraite de base du privé.
+= Décote : Baisse de la pension pour trimestres manquants.
+= Surcote : Hausse de la pension pour trimestres en plus.
+= Mise à la retraite : Rupture décidée par l’employeur à cause de l’âge, sous conditions.
+= Réversion : Part de la retraite d’un défunt versée à son conjoint survivant.
+
+!retenir Un âge, un nombre de trimestres, une moyenne de 25 ans. Le salarié part, l’employeur propose, et il attend 70 ans pour décider.
+
+# Le dernier bulletin et l’après | 4
+
+Léna rend son badge, son sécateur et la clé du vestiaire. Bilal lui remet une enveloppe avec trois feuilles. « Gardez-les précieusement. » Elle les glisse dans un livre de cuisine. Deux mois plus tard, elle retournera la maison pour les retrouver.
+
+## Trois documents, plus un
+
+| Document | À quoi sert-il ? | Le détail qui compte |
+| **Certificat de travail** | Prouver l’emploi : dates, postes | Aucune critique, ni compliment obligatoire |
+| **Reçu pour solde de tout compte** | Lister les sommes versées | S’il est signé, on a **six mois** pour le contester ; sinon, les délais normaux |
+| **Attestation pour France Travail** | Ouvrir les droits au chômage | Envoyée en ligne par l’employeur |
+| Relevé d’épargne salariale | Retrouver ses plans | Si l’entreprise en a |
+
+Les remettre en retard peut causer un préjudice. Le juge peut les exiger sous **astreinte**, une somme par jour de retard.
+
+Le reçu pour solde de tout compte ne bloque que ce qui est **écrit et chiffré** dedans. Une phrase générale, « je n’ai plus rien à réclamer », ne vaut rien.
+
+## L’assurance chômage
+
+Elle verse l’**allocation d’aide au retour à l’emploi**, l’ARE. L’épreuve demande **qui** y a droit et **pourquoi**, pas le calcul.
+
+%flux Quatre conditions : Être privé d’emploi sans l’avoir voulu > Avoir assez travaillé > Être inscrit et chercher un emploi > Être apte, et ne pas avoir droit à une retraite à taux plein
+
+### Perdre son emploi sans l’avoir voulu
+
+| Oui | Non, en principe |
+| Licenciement, même pour faute grave ou lourde | Démission sans motif légitime |
+| Fin d’un CDD ou d’une mission | Abandon de poste présumé démission |
+| Rupture conventionnelle | Départ à la retraite |
+| Démission légitime ou pour un projet validé | Refus de deux CDI en un an après des CDD, sur le même poste |
+| Prise d’acte reconnue par le juge | |
+
+### Avoir assez travaillé
+
+Il faut au moins **six mois** de travail, soit 130 jours ou 910 heures, dans les **24 derniers mois**, ou les 36 derniers à partir de 55 ans. Pour les travailleurs saisonniers et ceux qui demandent le chômage pour la première fois, cinq mois suffisent.
+
+La durée d’indemnisation dépend du temps travaillé. Elle est limitée.
+
+| Âge à la fin du contrat | Durée maximale | Après une rupture conventionnelle |
+| Moins de 55 ans | 18 mois | 15 mois |
+| 55 et 56 ans | 22,5 mois | 20,5 mois |
+| 57 ans et plus | 27 mois | 20,5 mois |
+
+L’allocation ne commence pas toujours le lendemain. Il y a une attente de sept jours, plus un décalage si l’on a reçu des congés payés ou une grosse indemnité.
+
+### Garder ses droits
+
+Il faut s’inscrire à France Travail, actualiser sa situation chaque mois, chercher vraiment et suivre son contrat d’engagement. Refuser deux offres **raisonnables** peut faire suspendre l’allocation.
+
+!exemple [Qui paie ?] L’assurance chômage est financée par les **employeurs**, sur les salaires, et par une part de la CSG. Dans certains secteurs, les entreprises qui multiplient les contrats très courts paient plus : c’est le **bonus-malus**. Le salarié, lui, ne voit plus de cotisation chômage sur son bulletin.
+
+## Après l’ARE
+
+Celui qui a épuisé ses droits peut demander l’**allocation de solidarité spécifique**, puis le **RSA**. Ce n’est plus de l’assurance : c’est de la solidarité, payée par l’impôt.
+
+## Ce que l’on garde en partant
+
+- La **mutuelle** et la prévoyance, jusqu’à douze mois, si l’on est indemnisé par le chômage.
+- Le **CPF**.
+- L’épargne salariale, que l’on peut débloquer.
+- Le secret : le salarié reste tenu de ne pas divulguer les informations confidentielles de l’entreprise.
+
+? Un salarié est licencié pour faute lourde. A-t-il droit au chômage ?
++ Oui, s’il a assez travaillé
+~ Non, il a commis une faute
+~ Oui, mais la moitié seulement
+> L’assurance chômage regarde la perte d’emploi, pas la morale. Même la faute lourde est une perte involontaire d’emploi.
+
+?! Voici trois anciens salariés. Léna, 26 ans, a travaillé quatorze mois et a été licenciée pour motif économique. Ivan, 58 ans, a signé une rupture conventionnelle après douze ans, en octobre 2026. Sam, 22 ans, premier emploi, a fait un CDD de cinq mois et demi. Ont-ils droit à l’ARE ? Pendant combien de temps au plus ?
+> **Léna.** Perte involontaire, quatorze mois sur 24 : elle a droit à l’ARE. La durée suit son temps de travail, dans la limite de 18 mois.
+> **Ivan.** La rupture conventionnelle ouvre le droit. Il a 58 ans : sans elle, la limite serait de 27 mois. Comme elle est postérieure au 1er septembre 2026, elle est de 20,5 mois.
+> **Sam.** La fin d’un CDD est une perte involontaire. Il n’a pas six mois, mais il demande le chômage pour la première fois : cinq mois suffisent depuis avril 2026. Il y a droit, pour une durée proche de son temps de travail.
+> **Point commun.** Tous trois doivent s’inscrire et chercher un emploi.
+
+= ARE : Allocation d’aide au retour à l’emploi, versée par l’assurance chômage.
+= Reçu pour solde de tout compte : Liste des sommes versées à la fin du contrat.
+= Certificat de travail : Document qui prouve les dates et les emplois occupés.
+= Bonus-malus : Taux de cotisation chômage qui varie selon le nombre de contrats courts.
+= Astreinte judiciaire : Somme à payer par jour de retard pour forcer quelqu’un à obéir.
+
+!retenir Trois feuilles, six mois pour contester un reçu signé, et le chômage pour celui qui n’a pas choisi de partir.
+
+# Le contrat qui a une fin | 4
+
+Au printemps, la jardinerie double ses ventes. En novembre, on entend pousser l’herbe. Il faut des bras en avril, pas en décembre. « Un CDD, et voilà ! » dit Claire. Bilal demande : « Pour quelle raison ? » Elle le regarde, surprise. Il faut donc une raison.
+
+## La règle d’or
+
+Le **CDI** est la forme **normale** du contrat. Le **contrat à durée déterminée** est une exception. Il ne peut avoir ni pour objet ni pour effet de pourvoir **durablement** un emploi lié à l’activité **normale et permanente** de l’entreprise.
+
+Une tâche précise et **temporaire**, et un motif prévu par la loi. Sinon, c’est un CDI déguisé.
+
+## Les motifs permis
+
+| Motif | Exemple | Durée maximale |
+| **Remplacer** un salarié absent, en congé ou passé à temps partiel | Le congé de maternité de Sonia | 18 mois, ou jusqu’au retour |
+| Attendre l’arrivée d’un salarié en CDI | Le nouveau chef arrive en septembre | 9 mois |
+| **Accroissement temporaire** d’activité | Commande de 400 sapins | 18 mois |
+| Travaux **urgents** de sécurité | Une toiture menace de tomber | 9 mois |
+| Emploi **saisonnier** | Vente des plants d’avril à juin | En pratique, 8 mois par an |
+| **Usage** du secteur | Spectacle, hôtellerie, sondages | Pas de durée fixe |
+| Départ d’un salarié avant la suppression du poste | Fermeture prévue dans l’année | 24 mois |
+| Commande exceptionnelle à l’**exportation** | Un gros client étranger | 24 mois |
+| Mission à l’**étranger** | Un chantier au Canada | 24 mois |
+| **Objet défini**, pour un ingénieur ou un cadre | Un projet de recherche, si un accord le permet | 18 à 36 mois |
+| Politique de l’emploi | Demandeur d’emploi de 57 ans et plus | Selon le cas |
+
+Une **saison** revient chaque année à peu près à la même date, avec le rythme de la nature ou des habitudes. Le printemps des plantes en est une. « Le mois de septembre est toujours chargé au bureau » n’en est pas une.
+
+## Les interdictions
+
+%matrice Jamais de CDD pour : Remplacer un gréviste = La grève perdrait son poids > Certains travaux dangereux = Amiante, produits toxiques listés > Refaire un poste supprimé = Dans les six mois d’un licenciement économique, pour un surcroît > Un besoin permanent = Le CDI est fait pour cela
+
+## Un contrat écrit, et complet
+
+Le CDD est toujours **écrit**. Il est remis au salarié dans les **deux jours ouvrables** qui suivent l’embauche. Il contient :
+
+- le **motif** précis, et le nom et la qualification de la personne remplacée ;
+- la date de **fin**, ou la durée **minimale** si la fin est incertaine ;
+- le poste, le salaire et ses éléments ;
+- l’essai éventuel ;
+- la convention collective, la caisse de retraite complémentaire et de prévoyance.
+
+Pas de contrat écrit, pas de motif : le CDD est réputé être un **CDI**. S’il est seulement remis en retard, le salarié a droit à un mois de salaire au plus.
+
+## Renouveler ou recommencer
+
+Un CDD à date fixe peut être **renouvelé deux fois**, dans la limite de la durée maximale, par un avenant signé avant la fin.
+
+Pour en signer un **autre** sur le même poste, il faut attendre.
+
+| Durée du premier contrat, renouvellements compris | Attente |
+| 14 jours ou plus | Un **tiers** de cette durée |
+| Moins de 14 jours | La **moitié** |
+
+On compte en jours d’**ouverture** de l’entreprise. Un contrat de 90 jours impose donc 30 jours d’attente.
+
+Le délai ne s’applique pas à un nouveau remplacement, à une saison, à un usage, à des travaux urgents. Une branche peut fixer d’autres règles pour la durée, le nombre de renouvellements et l’attente.
+
+## Le même salarié que les autres
+
+Même salaire que celui d’un salarié en CDI de même qualification, même cantine, mêmes congés, mêmes protections. L’ancienneté compte depuis le premier jour si le contrat continue en CDI.
+
+? Un cabinet comptable recrute chaque année, de février à mai, un CDD « saisonnier » pour les bilans. Le motif est-il valable ?
++ Il est très discutable : la charge vient de l’organisation et du calendrier fiscal, pas d’une saison ; l’accroissement temporaire serait plus sûr
+~ Oui, cela revient chaque année
+~ Non, un CDD est interdit aux cabinets
+> La saison dépend du rythme de la nature ou des modes de vie collectifs. Pour un pic d’activité, le motif d’accroissement temporaire convient mieux, avec l’indemnité de fin de contrat.
+
+?! Une clinique signe avec Jade : « CDD du 1er mars au 31 août, pour faire face aux besoins du service. » Elle est renouvelée jusqu’au 28 février, puis signe un troisième contrat le 1er mars, sur le même poste. Relevez les irrégularités. Que peut-elle demander ?
+> **Le motif.** « Les besoins du service » ne correspond à aucun cas prévu par la loi. L’absence de motif précis entraîne la requalification en CDI.
+> **Le délai d’attente.** Après douze mois de contrat, il fallait attendre un tiers, soit quatre mois. Le troisième contrat est signé le lendemain. Deuxième raison de requalifier.
+> **Le besoin.** Le même poste pendant plus d’un an, sans raison temporaire : l’emploi paraît lié à l’activité normale de la clinique.
+> **Les demandes.** Requalification en CDI depuis le 1er mars, avec une indemnité d’au moins un mois de salaire. Si la clinique ne la garde pas, la rupture est un licenciement sans cause. Le conseil de prud’hommes doit statuer dans le **mois**.
+
+= CDD : Contrat de travail avec une fin prévue, permis seulement dans certains cas.
+= Accroissement temporaire d’activité : Hausse limitée dans le temps du travail habituel.
+= CDD saisonnier : Contrat lié à une activité qui revient chaque année à la même période.
+= Délai de carence entre contrats : Attente obligatoire avant un nouveau CDD sur le même poste.
+= Terme : Date ou événement qui met fin au contrat.
+
+!retenir Un motif, un écrit, une limite, une attente. Un besoin qui dure toute l’année s’appelle un CDI.
+
+# La fin d’un CDD | 4
+
+Le 30 juin, Inès range son tablier. Elle a travaillé trois mois à 1 950 € brut. Sur son dernier bulletin, deux lignes qu’elle n’attendait pas. Elle croit à une erreur en sa faveur et n’ose rien dire. Bilal rit : « Non, non. C’est à toi. »
+
+## Le terme arrive
+
+Le contrat s’arrête **tout seul**. Pas de lettre, pas de motif. Si Inès continue à travailler le lendemain, sans nouveau contrat, elle est en **CDI**.
+
+### L’indemnité de fin de contrat
+
+Elle compense la **précarité**. Elle est égale à **10 %** de la rémunération brute totale, ou 6 % si un accord offre en échange un accès à la formation.
+
+Pour Inès, en surcroît d’activité du 1er avril au 30 juin :
+
+- Indemnité de fin de contrat : 3 × 1 950 × 10 % = **585 €**.
+- Congés non pris : 10 % de 5 850 + 585, soit **643,50 €**.
+
+L’indemnité est due après un **remplacement** ou un **accroissement d’activité**. Elle n’est pas due dans cinq cas :
+
+- un emploi **saisonnier** ou d’usage, sauf accord ;
+- un jeune qui travaille pendant ses vacances scolaires ;
+- un salarié qui **refuse** un CDI pour le même poste, au même salaire ;
+- une embauche en CDI juste après ;
+- une rupture par le salarié, une faute grave, une force majeure.
+
+Le motif change donc le prix. Il doit être vrai.
+
+!attention [Le CDI refusé] Si l’employeur propose un CDI à la fin d’un CDD, sur le même poste ou un poste semblable, il l’écrit et laisse un délai de réflexion. En cas de refus, il prévient France Travail. Deux refus en douze mois peuvent faire perdre le droit au chômage.
+
+## Rompre avant la fin
+
+Un CDD est une **promesse de durée**. Après l’essai, on ne la rompt que dans des cas précis.
+
+%matrice Un CDD se rompt avant la fin si : Les deux sont d’accord = Par écrit > Faute grave = Procédure disciplinaire > Embauche en CDI ailleurs = Le salarié donne un préavis court > Force majeure ou inaptitude = Cas strictement contrôlés
+
+Hors de ces cas :
+
+| Celui qui rompt à tort | Ce qu’il doit |
+| L’**employeur** | Au moins **tous les salaires** jusqu’à la fin prévue, plus l’indemnité de fin de contrat |
+| Le **salarié** | Des dommages, selon le préjudice de l’employeur |
+
+Une démission n’existe donc pas en CDD. Un licenciement économique non plus.
+
+!scene [La mauvaise surprise] Inès reçoit une offre en CDI chez un fleuriste. « Je peux partir ? »
+! « Oui, répond Bilal. Un jour de préavis par semaine de contrat, deux semaines au plus. »
+! « Et mon indemnité de fin ? »
+! « Non, car c’est toi qui romps. Mais tes congés te seront payés. »
+
+## La requalification
+
+Seul le **salarié** peut la demander.
+
+%flux Du CDD au CDI, par le juge : Une règle essentielle est violée > Le salarié saisit les prud’hommes > Décision sous un mois > CDI depuis le premier contrat irrégulier
+
+| Il obtient… |
+| Une indemnité de requalification d’au moins **un mois** de salaire |
+| Si le travail a cessé : préavis, indemnité de licenciement, barème |
+| Son ancienneté depuis le premier contrat irrégulier |
+
+Les périodes **entre** deux contrats sont payées s’il prouve qu’il restait à la disposition de l’employeur.
 
 ## Le bon outil pour le bon besoin
 
@@ -14035,89 +17209,1092 @@ Au printemps, la jardinerie double ses ventes. En novembre, on entend pousser l�
 | Caisse du samedi, toute l’année | CDI à temps partiel | Le besoin est permanent |
 | Former un futur chef de rayon | Apprentissage | L’école et l’entreprise se partagent la formation |
 
-## Le CDD d’Inès
-
-Inès est embauchée en CDD pour un surcroît d’activité, du 1er avril au 30 juin, à 1 950 € brut.
-
-- Indemnité de fin de contrat : 3 × 1 950 × 10 % = **585 €**.
-- Congés non pris : 10 % de 5 850 + 585, soit **643,50 €**.
-
-Avec un contrat **saisonnier**, l’indemnité de fin de contrat ne serait pas due, sauf si la branche la prévoit. Le motif change donc le prix. Il doit être vrai.
-
-## Le délai entre deux contrats
-
-Après un CDD sur un poste, il faut attendre avant d’en signer un autre sur le **même** poste.
-
-| Durée du premier contrat | Attente |
-| 14 jours ou plus | Un tiers de sa durée |
-| Moins de 14 jours | La moitié |
-
-Un contrat de 90 jours impose 30 jours d’attente, comptés en jours d’ouverture de l’entreprise. Le délai ne s’applique pas à un nouveau remplacement, à une saison ni à certains cas urgents.
-
-## Rompre avant la fin
-
-%matrice Un CDD se rompt avant la fin si : Les deux sont d’accord = Par écrit > Faute grave = Procédure disciplinaire > Embauche en CDI ailleurs = Le salarié donne un préavis court > Force majeure ou inaptitude = Cas strictement contrôlés
-
-Sinon, l’employeur qui rompt doit payer les salaires jusqu’au bout.
-
-!scene [La mauvaise surprise] Inès reçoit une offre en CDI chez un fleuriste. « Je peux partir ? »
-! « Oui, répond Bilal. Un jour de préavis par semaine de contrat, deux semaines au plus. »
-! « Et mon indemnité de fin ? »
-! « Non, car c’est toi qui romps. Mais tes congés te seront payés. »
-
-## L’intérimaire, un salarié à deux maisons
-
-Karl travaille aux Tilleuls et reçoit son bulletin de l’agence. Il a droit au même salaire qu’un salarié du poste, au même vestiaire, à la même cantine. S’il se blesse, la jardinerie doit prévenir l’agence sous 24 heures.
-
 ? Un grand magasin emploie la même caissière avec 14 CDD successifs pour « surcroît d’activité ». Que dit la règle ?
 + Le besoin est durable : le contrat peut être requalifié en CDI
 ~ C’est permis si chaque contrat est écrit
 ~ C’est permis si l’indemnité est versée
 > L’écrit et l’indemnité ne remplacent pas le motif temporaire.
 
+?! Malik a un CDD de remplacement du 1er février au 31 juillet, à 2 100 € brut. Le 15 avril, la personne remplacée annonce qu’elle rentre plus tôt. L’employeur dit à Malik : « Vous partez vendredi. » Calculez ce que l’employeur doit au minimum, pour simplifier au 15 avril, sans les congés.
+> **Règle.** Un CDD à date précise ne peut être rompu avant sa fin que par accord, faute grave, force majeure, inaptitude, ou embauche du salarié en CDI ailleurs. Le retour anticipé de l’absent n’est pas dans la liste, puisque le contrat a une date fixe.
+> **Les salaires.** Du 15 avril au 31 juillet : trois mois et demi, soit 3,5 × 2 100 = 7 350 €. C’est un minimum.
+> **L’indemnité de fin de contrat.** Elle se calcule sur toute la durée prévue : six mois × 2 100 = 12 600 €, soit 1 260 €.
+> **Total.** 8 610 €. La leçon : pour un remplacement, écrire plutôt « jusqu’au retour de la salariée, avec une durée minimale de… ». Le contrat s’arrête alors au retour.
+
+= Indemnité de fin de contrat : 10 % des salaires bruts versés à la fin d’un CDD, sauf exceptions.
+= Rupture anticipée : Fin d’un CDD avant sa date, permise dans quelques cas.
+= Terme imprécis : Fin liée à un événement, comme le retour d’un absent, avec une durée minimale.
+= Indemnité de requalification : Au moins un mois de salaire quand un CDD devient un CDI.
+
+!retenir Le terme met fin au contrat. L’oublier en fait un CDI. Le rompre sans raison coûte tous les salaires restants.
+
+# Trois personnes, deux contrats | 4
+
+Karl décharge des sapins avec le tablier vert de la jardinerie. Son bulletin de paie, lui, porte le logo bleu d’une agence de Tours. Il a un chef ici et un employeur là-bas. Quand il glisse sur une branche, une question glisse avec lui : qui doit appeler qui ?
+
+## Le triangle de l’intérim
+
+%flux Qui signe avec qui ? : Entreprise de travail temporaire > Contrat de mission avec le salarié > Contrat de mise à disposition avec l’entreprise cliente
+
+| | Contrat de **mission** | Contrat de **mise à disposition** |
+| Entre | L’agence et le salarié | L’agence et la jardinerie |
+| Nature | Contrat de travail | Contrat commercial |
+| Délai | Remis sous deux jours ouvrables | Écrit sous deux jours ouvrables |
+
+Les motifs, les interdictions, les durées et les délais d’attente ressemblent à ceux du CDD : remplacement, accroissement, saison. Jamais un besoin permanent, jamais un gréviste.
+
+### Qui fait quoi ?
+
+| L’agence, l’**employeur** | La jardinerie, l’**utilisatrice** |
+| Paie le salaire et les cotisations | Donne les ordres du jour |
+| Fait la déclaration d’embauche | Est responsable de la durée du travail, du repos, de la sécurité |
+| Peut sanctionner | Forme au poste ; fournit l’équipement, sauf exceptions |
+| Suit la santé au travail | Prévient l’agence d’un accident sous **24 heures** |
+
+Karl a droit au même **salaire** qu’un salarié de même qualification dans la jardinerie, au même vestiaire, à la même cantine.
+
+À la fin : une **indemnité de fin de mission** de 10 %, et l’indemnité de congés. L’agence paie. Si elle fait faillite, une garantie financière obligatoire prend le relais.
+
+Si l’utilisatrice viole les règles essentielles, Karl peut demander un **CDI chez elle**. S’il continue à travailler après la mission, sans contrat, il est en CDI avec elle.
+
+Il existe aussi un **CDI intérimaire** : l’agence garde le salarié entre deux missions et lui verse un salaire minimal garanti.
+
+## Le portage salarial
+
+Une consultante veut trouver ses clients seule, mais garder la protection d’une salariée. C’est l’idée du **portage**.
+
+%flux Le portage, dans l’autre sens : Le salarié porté trouve le client > La société de portage l’embauche > Le client paie la société > Elle verse un salaire
+
+| Point | Règle |
+| Qui peut l’utiliser ? | Une personne assez **autonome** : diplôme de niveau bac + 2 ou trois ans d’expérience |
+| Le contrat | CDI ou CDD avec la société de portage |
+| Chez un même client | **36 mois** au plus |
+| Salaire minimal | Fixé par la branche : 2 517,13 € brut par mois en 2026 pour un temps plein |
+| Ce qui est interdit | Les services à la personne ; remplacer un gréviste |
+
+Différence clé avec l’intérim : c’est le **salarié** qui cherche le client et négocie son prix.
+
+## Le prêt de personnel
+
+Une entreprise peut prêter un salarié à une autre, sans faire de **bénéfice** : elle refacture seulement le salaire et les charges. Il faut l’accord du salarié, une convention, un avenant. Faire payer plus, hors intérim et portage, est un délit : le **prêt illicite de main-d’œuvre**. Si cela prive les salariés de leurs droits, c’est du **marchandage**.
+
+!exemple [Une prestation trop belle] Une société « loue » trois caissières à un supermarché, 28 € de l’heure. Le chef du supermarché fait leurs plannings et leurs reproches. Il n’y a pas de vraie prestation, seulement des bras. C’est un prêt illicite, malgré le mot « service » sur la facture.
+
+? Karl se blesse le lundi à 10 heures à la jardinerie. Qui déclare l’accident à la caisse ?
++ L’agence, prévenue par la jardinerie sous 24 heures
+~ La jardinerie seule
+~ Karl seul
+> L’employeur est l’agence. L’utilisatrice l’informe, et informe aussi l’inspection du travail et le service de prévention de la caisse.
+
+?! Une société d’événements emploie depuis deux ans et trois mois la même intérimaire, Mei, à l’accueil, avec 31 missions pour « accroissement temporaire ». Le standard fonctionne toute l’année. Mei gagne 1 920 € ; les salariées en CDI au même poste, 2 060 €. Que peut-elle demander, et à qui ?
+> **Le motif.** L’accueil fait partie de l’activité normale et permanente. Trente et une missions en plus de deux ans montrent un besoin durable. Mei peut demander la requalification en CDI **auprès de l’entreprise utilisatrice**, depuis la première mission irrégulière.
+> **L’argent.** Au moins un mois de salaire pour la requalification ; si la relation est terminée, préavis, indemnité de licenciement et barème.
+> **L’égalité.** Même qualification, même poste : même salaire. L’écart est de 140 € par mois. Elle peut réclamer un rappel, sur trois ans au plus, à l’agence, son employeur. L’utilisatrice, qui a donné une fausse information sur le salaire de référence, peut devoir garantir l’agence.
+> **Le juge.** Conseil de prud’hommes, qui statue dans le mois sur la requalification.
+
+= Contrat de mission : Contrat de travail entre l’intérimaire et l’agence.
+= Contrat de mise à disposition : Contrat commercial entre l’agence et l’entreprise cliente.
+= Entreprise utilisatrice : Entreprise où l’intérimaire travaille.
+= Portage salarial : Contrat où un professionnel autonome devient salarié d’une société qui facture ses clients.
+= Marchandage : Fourniture de main-d’œuvre dans un but lucratif qui nuit aux salariés.
+
+!retenir L’agence paie, l’entreprise commande. En intérim, l’agence cherche la mission. En portage, c’est le salarié.
+
+# Moins d’heures, ou en apprenant | 4
+
+Samedi, la caisse est tenue par Lou, 19 ans, douze heures par semaine. Au rayon, Amir, 17 ans, apprend à tailler les rosiers. Il sera chef un jour, dit-il. Claire les appelle « les petits contrats ». Bilal corrige : « Il n’y a pas de petit contrat. Il y a des contrats avec plus de règles. »
+
+## Le temps partiel
+
+C’est un temps de travail inférieur à **35 heures** par semaine, ou à la durée appliquée dans l’entreprise si elle est plus courte.
+
+Le contrat est **écrit**. Il indique la durée, la **répartition** entre les jours de la semaine, la façon de communiquer les horaires, les cas où l’on peut les changer, et la limite des heures en plus. Sans écrit, il est présumé à temps plein. Pour Lou, sans planning fixe, obligée d’être toujours disponible, le rappel de salaire porterait sur 35 heures par semaine.
+
+### Le plancher de 24 heures
+
+La règle est de **24 heures** par semaine au moins. Il existe quatre exceptions :
+
+- une demande écrite et motivée du salarié ;
+- un étudiant de moins de **26 ans** ;
+- un contrat de sept jours au plus, ou un CDD de remplacement ;
+- une durée différente prévue par la branche.
+
+Lou est étudiante, elle a moins de 26 ans : douze heures sont permises.
+
+### Les heures complémentaires
+
+On ne parle pas d’heures supplémentaires, mais **complémentaires**.
+
+| Tranche | Majoration sans accord de branche |
+| Jusqu’à **un dixième** de la durée du contrat | **10 %** |
+| Au-delà, jusqu’à **un tiers** si un accord le permet | **25 %** |
+
+Et une limite absolue : ne **jamais** atteindre 35 heures. Une seule semaine à 35 heures peut transformer le contrat en temps plein.
+
+Le salarié est prévenu trois jours avant. Si, pendant douze semaines, l’horaire dépasse en moyenne de deux heures celui du contrat, le contrat s’aligne, sauf refus du salarié.
+
+Un salarié à temps partiel a les mêmes droits que les autres, en proportion pour le salaire. Ses congés, eux, durent cinq semaines entières.
+
+## Les contrats pour apprendre
+
+| | Apprentissage | Professionnalisation |
+| Pour qui ? | **16 à 29 ans**, plus dans certains cas | 16 à 25 ans, demandeurs d’emploi de 26 ans et plus |
+| But | Un diplôme ou un titre | Une qualification reconnue par la branche |
+| Durée | 6 mois à 3 ans, ou un CDI qui commence par l’apprentissage | 6 à 12 mois, jusqu’à 36 pour certains, ou CDI |
+| Encadrement | Un **maître d’apprentissage** | Un **tuteur** |
+| Salaire | Un pourcentage du SMIC selon l’âge et l’année | Un pourcentage du SMIC selon l’âge et le diplôme |
+| Rupture libre | Pendant les **45 premiers jours** en entreprise | Pendant l’essai |
+
+Le temps passé au centre de formation est du **temps de travail**. Un mineur ne travaille pas plus de 35 heures, sauf exception, et pas la nuit.
+
+Après 45 jours, un contrat d’apprentissage se rompt par accord, pour faute grave, inaptitude, force majeure, ou à l’initiative de l’apprenti, après avoir vu un **médiateur** et respecté un préavis.
+
+L’État aide les petites et moyennes entreprises qui prennent un apprenti. Les montants changent souvent : vérifiez-les avant de signer.
+
+## Le CDI de chantier
+
+Un architecte veut embaucher pour la durée d’un seul grand projet, sans savoir quand il finira. Le **CDI de chantier ou d’opération** est possible si un accord de **branche** le prévoit, ou si c’est l’habitude du métier, comme dans le bâtiment. La fin du chantier est alors une **cause réelle et sérieuse** de licenciement. Le salarié reçoit une indemnité et peut toucher le chômage.
+
+C’est un CDI, donc il n’y a pas d’indemnité de fin de contrat. C’est là que beaucoup se trompent.
+
+? Un salarié a un contrat de 30 heures par semaine. Aucun accord ne parle des heures complémentaires. Combien peut-il en faire au plus ?
++ 3 heures
+~ 5 heures
+~ 10 heures
+> Sans accord, la limite est d’un dixième : 30 ÷ 10 = 3 heures. Avec un accord, un tiers, soit 10 heures, mais sans jamais atteindre 35 heures : 4,9 heures au plus environ.
+
 ?! Un salarié à temps partiel, 28 heures par semaine, 14 € de l’heure, fait 32 heures cette semaine. Un accord permet un tiers d’heures en plus. Calculez les majorations et le montant de ces heures.
 > Un dixième de 28 heures : 2,8 heures à 14 × 1,10 = 15,40 €, soit 43,12 €.
 > Au-delà : 1,2 heure à 14 × 1,25 = 17,50 €, soit 21,00 €.
 > Total : 64,12 €. Avec 32 heures, il reste sous 35 heures : c’est permis.
 
-= CDD saisonnier : Contrat lié à une activité qui revient chaque année à la même période.
-= Délai de carence entre contrats : Attente obligatoire avant un nouveau CDD sur le même poste.
+?! Un salon de coiffure propose à Élise, 34 ans, un contrat oral de « quinze heures à peu près, on verra selon les semaines ». Elle reçoit ses horaires chaque dimanche soir par message. Au bout de six mois, elle a fait en moyenne 19 heures par semaine, payées au tarif normal. Analysez sa situation.
+> **L’écrit.** Le temps partiel exige un contrat écrit, avec la durée et la répartition. Sans lui, le contrat est présumé à temps plein. L’employeur peut combattre cette présomption s’il prouve la durée exacte convenue **et** qu’Élise n’était pas obligée de rester à sa disposition. « À peu près, on verra » et des horaires du dimanche soir rendent la preuve impossible.
+> **La durée minimale.** Quinze heures, c’est moins que 24. Élise n’a rien demandé par écrit et n’est pas étudiante. Une exception de branche devrait être vérifiée.
+> **La prévenance.** Un changement de répartition s’annonce sept jours avant, sauf accord. La veille est trop tard.
+> **Conclusion.** Elle peut demander la requalification à temps plein et un rappel : 35 − 19 = 16 heures par semaine depuis six mois, plus les majorations.
 
-!retenir Le motif d’abord, l’écrit ensuite, le calcul à la fin. Un besoin qui dure toute l’année s’appelle un CDI.
+= Temps partiel : Durée de travail inférieure à la durée légale ou à celle de l’entreprise.
+= Heures complémentaires : Heures faites au-delà du contrat par un salarié à temps partiel.
+= Apprentissage : Contrat qui alterne école et entreprise pour obtenir un diplôme.
+= Contrat de professionnalisation : Contrat en alternance pour obtenir une qualification utile à un métier.
+= CDI de chantier : CDI dont la fin d’un chantier peut justifier la rupture.
 
-# Le sujet complet : la Jardinerie Les Tilleuls | 5
+!retenir Vingt-quatre heures au moins, trente-cinq jamais. Et celui qui apprend travaille aussi.
 
-Trois heures devant vous. Voici un sujet inventé, dans l’esprit de l’épreuve. Écrivez vos réponses avant d’ouvrir les corrigés. Le contexte : la jardinerie emploie **52 salariés** depuis plus d’un an. Elle a un CSE et un délégué syndical.
+# Malade, mais toujours salarié | 4
 
-## Dossier 1 : le seuil
+Lundi, 7 h 40. Sonia tousse au téléphone : « Je ne viens pas, j’ai de la fièvre. » Bilal note l’heure, lui souhaite un bon repos et ouvre deux fenêtres sur son écran : la caisse et la paie. Une fièvre de douze jours, deux payeurs, trois calculs.
+
+## Ce que doit faire le salarié
+
+%flux Les 48 premières heures : Prévenir l’employeur vite > Voir un médecin > Envoyer l’arrêt sous 48 heures à la caisse et à l’employeur > Rester joignable et respecter les heures de sortie
+
+Depuis le 1er septembre 2026, un premier arrêt ne peut pas dépasser **31 jours**, et chaque prolongation 62 jours, sauf raison médicale écrite.
+
+Le contrat est **suspendu**. Sonia ne travaille plus, l’employeur ne paie plus le travail. Mais elle reste salariée : elle garde son ancienneté selon les textes, gagne deux jours de congé par mois, et reste **loyale**. Elle ne peut pas travailler pour un concurrent.
+
+## Qui paie ?
+
+### Premier payeur : la caisse
+
+Les **indemnités journalières** valent **50 %** du salaire journalier, après **trois jours** sans rien : la **carence**.
+
+Il faut avoir assez travaillé : 150 heures en trois mois, par exemple, pour un arrêt court. Le salaire pris en compte est limité à **1,4 SMIC**.
+
+!exemple [L’arrêt de Sonia] Salaire de 2 190 € brut. Salaire journalier : 2 190 × 3 ÷ 91,25 = 72 €. Indemnité : 36 € par jour. Arrêt de douze jours : 12 − 3 = 9 jours payés. Total : 9 × 36 = **324 €**.
+
+### Second payeur : l’employeur
+
+Après **un an** d’ancienneté, la loi oblige l’employeur à compléter, à partir du **8e jour**.
+
+| Ancienneté | 90 % du brut pendant | Puis les deux tiers pendant |
+| 1 à 5 ans | 30 jours | 30 jours |
+| 6 à 10 ans | 40 jours | 40 jours |
+| 11 à 15 ans | 50 jours | 50 jours |
+| 31 ans et plus | 90 jours | 90 jours |
+
+Le complément **s’ajoute** aux indemnités pour atteindre ce niveau. Beaucoup de conventions font mieux : dès le premier jour, à 100 %.
+
+Pour Sonia, deux ans d’ancienneté : salaire brut journalier de 72 €, soit 90 % = 64,80 €. Moins 36 € de la caisse : 28,80 € par jour. Du 8e au 12e jour : 5 × 28,80 = **144 €**.
+
+En échange, l’employeur peut envoyer un médecin vérifier : c’est la **contre-visite**.
+
+## Peut-on licencier un malade ?
+
+**Pas** à cause de sa maladie. Ce serait nul. On peut le licencier :
+
+- pour une **autre** raison, réelle et sérieuse, comme une faute d’avant l’arrêt ou un motif économique ;
+- si ses absences **désorganisent l’entreprise** et rendent nécessaire son **remplacement définitif**, en CDI. Certaines conventions garantissent l’emploi pendant plusieurs mois.
+
+## Revenir
+
+| Durée de l’absence | Au retour |
+| Moins de 60 jours | Reprise directe |
+| **60 jours** et plus, maladie ordinaire | **Visite de reprise** dans les huit jours |
+| Plus de 30 jours | Une visite de **pré-reprise** est possible pendant l’arrêt |
+
+Le **temps partiel thérapeutique** permet de reprendre doucement : un salaire réduit, des indemnités en complément.
+
+Tant que la visite de reprise n’a pas eu lieu, le contrat reste suspendu. C’est à l’employeur de l’organiser.
+
+? Un salarié, trois mois d’ancienneté, est arrêté dix jours pour une grippe. Que reçoit-il, sans convention plus favorable ?
++ Sept jours d’indemnités de la caisse, s’il a assez travaillé, et rien de l’employeur
+~ Dix jours de salaire complet
+~ Rien du tout
+> Trois jours de carence, puis la caisse. Le complément de l’employeur demande un an d’ancienneté.
+
+?! Marc, dix-neuf ans d’ancienneté, est absent huit mois pour une dépression. L’entreprise l’a remplacé par un CDD, puis par deux intérimaires. Le 9 janvier, elle le licencie : « Votre absence prolongée désorganise le service des expéditions et nous oblige à vous remplacer. » En mars, elle embauche un cariste en CDD. Le licenciement tient-il ?
+> **Règle.** La maladie n’est jamais une cause. Deux conditions sont exigées ensemble : une désorganisation de **l’entreprise**, ou d’un service essentiel, et la nécessité d’un remplacement **définitif**, par un CDI, à une date proche.
+> **La désorganisation.** La lettre parle d’un service. Il faut montrer que ce service est essentiel et que toute l’entreprise en souffre. Or des CDD et des intérimaires ont tenu le poste pendant huit mois.
+> **Le remplacement.** Il est fait par un CDD : il n’est donc pas définitif.
+> **Conclusion.** Sans ces conditions, le licenciement est au moins sans cause réelle et sérieuse. Si la vraie raison est l’état de santé, il est nul pour discrimination. Il faut aussi vérifier que l’employeur n’est pas à l’origine de la dépression.
+
+= Suspension du contrat : Pause pendant laquelle le contrat existe sans être exécuté.
+= Indemnités journalières : Somme versée par la caisse pendant un arrêt de travail.
+= Carence : Jours sans indemnité au début d’un arrêt maladie.
+= Contre-visite : Contrôle médical demandé par l’employeur qui complète le salaire.
+= Visite de reprise : Examen par le médecin du travail après une longue absence.
+
+!retenir Quarante-huit heures pour prévenir, trois jours sans rien, puis la caisse et l’employeur. Et la maladie n’est jamais une faute.
+
+# Un bébé dans le planning | 4
+
+Sonia pose une petite chaussette sur le bureau de Bilal, sans un mot. Il met quatre secondes à comprendre. Puis il sort un calendrier de couleur rose et un autre vert. « Le vert, c’est pour le papa. Et cette année, il y a une couleur de plus. »
+
+## Protéger la grossesse
+
+Sonia n’a pas à annoncer sa grossesse à une date précise. Mais dès que l’employeur la connaît, un bouclier se met en place.
+
+| Droit | Détail |
+| Absences payées | Examens obligatoires ; le conjoint a droit à trois absences |
+| Changement de poste | Si le travail est dangereux ou de nuit, sans perte de salaire |
+| Départ libre | Elle peut démissionner sans préavis |
+| Non-discrimination | Toute décision liée à la grossesse est nulle |
+
+## Le congé de maternité
+
+| Situation | Avant | Après | Total |
+| Premier ou deuxième enfant | 6 semaines | 10 semaines | **16 semaines** |
+| Troisième enfant et plus | 8 semaines | 18 semaines | 26 semaines |
+| Jumeaux | 12 semaines | 22 semaines | 34 semaines |
+
+Huit semaines sont **interdites** au travail, dont six après la naissance, même si la mère veut revenir.
+
+La caisse verse une indemnité journalière proche du salaire net, dans la limite du plafond de la sécurité sociale, à celles qui sont affiliées depuis **six mois** et ont assez travaillé. Le congé compte comme du travail pour les congés payés, l’ancienneté et la participation.
+
+Au retour : le **même emploi** ou un emploi semblable, au moins le même salaire, les augmentations données aux autres, un entretien sur son parcours.
+
+## Licencier une femme enceinte ?
+
+%flux Deux niveaux de protection : Grossesse et dix semaines après le retour : protection forte > Congé de maternité : protection totale
+
+| Période | L’employeur peut-il licencier ? |
+| Pendant la **grossesse** et les **10 semaines** après le congé | Seulement pour une **faute grave** sans lien avec la grossesse, ou une **impossibilité** de maintenir le contrat |
+| Pendant le **congé** lui-même | **Jamais** : aucune lettre ne peut être envoyée ni prendre effet |
+
+Si l’employeur ne savait pas, la salariée a **quinze jours** après la lettre pour envoyer un certificat. Le licenciement est alors annulé.
+
+## Le second parent
+
+%flux Autour de la naissance : Trois jours de congé de naissance > Vingt-cinq jours de paternité et d’accueil > Un ou deux mois de congé supplémentaire > Retour au même poste
+
+- Trois jours de **naissance**, payés par l’employeur.
+- **25 jours calendaires** de congé de **paternité et d’accueil de l’enfant**, 32 pour des jumeaux. Quatre jours sont obligatoires, juste après les trois premiers. Le reste se prend dans les six mois, en une ou deux fois. La caisse paie.
+- Il est protégé contre le licenciement pendant **dix semaines** après la naissance.
+
+## La nouveauté de 2026
+
+Le **congé supplémentaire de naissance** existe depuis le 1er juillet 2026. Il s’ajoute aux autres.
+
+| Question | Réponse |
+| Pour qui ? | **Chaque** parent, une fois ses autres congés de naissance pris |
+| Combien ? | Un ou deux mois, en une ou deux fois |
+| Quand ? | Dans les **neuf mois** après la naissance |
+| Qui paie ? | La caisse : 70 % du salaire net le premier mois, 60 % le second, dans la limite du plafond |
+| Comment ? | Prévenir un mois avant ; quinze jours si le congé suit directement celui de paternité ou d’adoption |
+
+L’employeur ne peut pas refuser. Le contrat est suspendu et protégé.
+
+? Une salariée en congé de maternité commet une faute grave découverte pendant ce congé. L’employeur peut-il lui envoyer une lettre de licenciement ?
++ Non, il doit attendre la fin du congé
+~ Oui, la faute grave le permet toujours
+~ Oui, avec l’accord du CSE
+> Pendant le congé, la protection est absolue. L’employeur ne peut même pas préparer la décision. Il peut agir après, dans les délais.
+
+?! Le 3 mai, une entreprise licencie Fatou, assistante, « pour insuffisance professionnelle ». Le 12 mai, elle envoie un certificat : elle est enceinte de dix semaines. L’employeur répond : « Nous ne savions pas, la décision est maintenue. » Qui a raison ?
+> **Règle.** La salariée enceinte ne peut être licenciée que pour une faute grave sans lien avec la grossesse ou une impossibilité de maintenir le contrat. Si elle envoie un certificat dans les quinze jours de la notification, le licenciement est annulé.
+> **Application.** Neuf jours seulement ont passé. L’insuffisance professionnelle n’est ni une faute grave ni une impossibilité étrangère. L’ignorance de l’employeur ne change rien.
+> **Conclusion.** Le licenciement est nul. L’employeur doit proposer vite la réintégration. S’il refuse, Fatou obtient les salaires de toute la période de protection, plus au moins six mois de salaire et ses indemnités de rupture.
+
+?! Le compagnon de Sonia, 1 950 € net par mois, veut rester le plus longtemps possible avec le bébé, né le 10 mars 2027. Faites son calendrier et calculez l’indemnité du congé supplémentaire.
+> **Naissance.** Trois jours ouvrables, à partir de la naissance ou du premier jour ouvrable qui suit.
+> **Paternité.** Vingt-cinq jours calendaires, dont quatre tout de suite après. S’il les prend d’un bloc, il s’absente jusque vers le 7 avril.
+> **Congé supplémentaire.** Deux mois au plus, avant le 10 décembre 2027. S’il suit directement le congé de paternité, il prévient quinze jours avant.
+> **Indemnité.** Premier mois : 1 950 × 70 % = 1 365 €. Second mois : 1 950 × 60 % = 1 170 €. Total : 2 535 €, avant prélèvements.
+> **Conseil.** La mère a le même droit après son congé de maternité. En se relayant, ils peuvent gagner jusqu’à quatre mois.
+
+= Congé de maternité : Arrêt de travail protégé autour de la naissance, de 16 semaines en général.
+= Congé de paternité et d’accueil : Vingt-cinq jours pour le second parent.
+= Congé supplémentaire de naissance : Un ou deux mois pour chaque parent, depuis le 1er juillet 2026.
+= Protection absolue : Période où aucune lettre de licenciement ne peut être envoyée.
+
+!retenir Pendant le congé, jamais. Autour du congé, presque jamais. Et l’ignorance de l’employeur ne protège que quinze jours.
+
+# L’accident et la maladie du métier | 4
+
+23 heures. Youssef soulève un sac de terreau de quarante litres. Un claquement dans le dos. Personne autour. Le lendemain matin, il prévient son chef. « Personne n’a rien vu. On ne déclare rien, d’accord ? » Le chef croit rendre service. Il vient de commettre trois erreurs en deux phrases.
+
+## Trois événements, trois définitions
+
+| | Accident du travail | Accident de trajet | Maladie professionnelle |
+| Quoi ? | Un événement **soudain**, à une date certaine, **par le fait ou à l’occasion** du travail | Un accident entre le travail et la maison, ou le lieu du repas | Une maladie causée par l’exposition habituelle à un risque |
+| Exemple | Chute, malaise, choc émotionnel | Glissade sur le verglas du trottoir | Tendinite, surdité, cancer de l’amiante |
+| Preuve | **Présumé** professionnel au temps et au lieu du travail | Le trajet normal est à prouver | Présumée si un **tableau** est rempli |
+
+### La présomption
+
+Youssef était à son poste, à son horaire. L’accident est **présumé** professionnel. C’est à l’employeur ou à la caisse de prouver qu’une cause **totalement étrangère** au travail l’a provoqué. L’absence de témoin ne suffit pas.
+
+Le télétravail suit la même règle, pendant les heures de travail.
+
+### Le trajet
+
+Le parcours doit être le plus direct. Un petit **détour** est permis pour une nécessité de la vie courante : déposer un enfant, acheter du pain, covoiturer. Une soirée chez un ami interrompt le trajet.
+
+### Les tableaux
+
+Un tableau de maladie professionnelle a trois colonnes : la **maladie**, le **délai** entre la fin de l’exposition et les premiers signes, la liste des **travaux**.
+
+%flux Reconnaître une maladie professionnelle : Tableau entièrement rempli : reconnaissance automatique > Une condition manque : un comité cherche un lien direct > Aucun tableau : lien direct et essentiel, et état grave
+
+## Déclarer
+
+| Qui ? | Quoi ? | Délai |
+| Le salarié victime d’un accident | Prévient l’employeur | 24 heures |
+| L’**employeur** | Déclare à la caisse et remet la feuille d’accident | **48 heures** |
+| L’employeur qui doute | Envoie des **réserves** motivées | 10 jours |
+| Le salarié atteint d’une maladie professionnelle | Déclare **lui-même** à la caisse | 2 ans |
+| La caisse | Répond, ou ouvre une enquête | 30 jours, puis jusqu’à 90 jours |
+
+Trois erreurs du chef : l’accident est présumé même sans témoin ; il doit le déclarer ; faire taire une victime est une faute. Si l’employeur ne déclare pas, le salarié peut le faire pendant deux ans.
+
+## Être indemnisé
+
+La victime est mieux traitée qu’un malade ordinaire.
+
+- Les **soins** sont payés à 100 %, sans avance.
+- Pas de **carence** : l’employeur paie le jour de l’accident, la caisse la suite.
+- L’**indemnité journalière** vaut **60 %** du salaire journalier pendant 28 jours, puis **80 %**.
+
+!exemple [Le calcul de Youssef] Son salaire mensuel est de 2 433,60 €. Salaire journalier : 2 433,60 ÷ 30,42 = 80 €. Arrêt de 40 jours : 28 × 48 € = 1 344 €, puis 12 × 64 € = 768 €. Total : **2 112 €**. Le salaire pris en compte a un plafond : 108,62 € par jour pour les accidents survenus depuis le 1er novembre 2026.
+
+### Quand il reste des séquelles
+
+La caisse fixe un taux d’**incapacité permanente**. Une réforme s’applique aux victimes dont l’état est stabilisé depuis le 1er novembre 2026. L’indemnisation a maintenant **deux parts** :
+
+| Part professionnelle | Part fonctionnelle |
+| Perte de gains et de carrière | Douleur, gêne dans la vie de tous les jours |
+| **Capital** sous 10 %, **rente** à partir de 10 % | Calculée avec des points et l’âge |
+
+En cas de décès, les proches reçoivent une rente.
+
+## Le contrat pendant l’arrêt
+
+Pendant un arrêt pour accident du travail ou maladie professionnelle, la rupture est **nulle**, sauf faute **grave** ou impossibilité étrangère à l’accident. Toute la durée compte pour l’ancienneté et les congés. Un accident de **trajet** ne donne pas cette protection spéciale.
+
+## Qui finance ?
+
+Les **employeurs** seuls. Le taux de cotisation suit la sinistralité.
+
+| Effectif | Taux |
+| Moins de 20 salariés | Collectif, celui du métier |
+| 20 à 149 | **Mixte** |
+| 150 et plus | **Individuel**, selon ses propres accidents |
+
+La jardinerie, avec 52 salariés, a un taux mixte. Chaque accident évité lui fait aussi gagner de l’argent.
+
+? Une comptable fait un malaise en réunion, à 10 h 15. L’employeur pense à une maladie de cœur ancienne. Que doit-il faire ?
++ Déclarer dans les 48 heures, avec des réserves motivées s’il le souhaite
+~ Ne rien déclarer, ce n’est pas le travail
+~ Attendre l’avis du médecin de famille
+> Le malaise au temps et au lieu du travail est présumé être un accident du travail. L’employeur déclare toujours. C’est la caisse qui décide.
+
+?! En rentrant du travail, Lou s’arrête à la boulangerie, sur son chemin. En sortant, elle est renversée par un vélo. Le même soir, Amir quitte le travail à 18 heures, dîne chez un copain à l’autre bout de la ville, et tombe de scooter à 23 heures en rentrant. Sont-ils couverts ?
+> **Règle.** L’accident de trajet se produit sur le parcours normal entre le travail et la maison, dans un temps normal. Une interruption ou un détour ne le fait pas perdre s’il est motivé par les nécessités essentielles de la vie courante.
+> **Lou.** Acheter du pain est une nécessité courante, sur le chemin, pour quelques minutes. L’accident est un accident de trajet.
+> **Amir.** Le dîner amical, pendant cinq heures et loin du parcours, a mis fin au trajet. Sa chute relève de l’assurance maladie ordinaire.
+> **Conséquences pour Lou.** Soins et indemnités comme pour un accident du travail, mais sans la protection spéciale contre le licenciement, et sans faute inexcusable possible.
+
+= Accident du travail : Événement soudain survenu par le fait ou à l’occasion du travail.
+= Accident de trajet : Accident sur le chemin normal entre le travail et la maison ou le repas.
+= Maladie professionnelle : Maladie causée par le travail, reconnue par un tableau ou un comité.
+= Présomption d’imputabilité : Idée qu’un accident au temps et au lieu du travail vient du travail.
+= Incapacité permanente : Séquelles qui restent quand l’état de la victime est stabilisé.
+= Réserves motivées : Doutes précis écrits par l’employeur sur les circonstances.
+
+!retenir On déclare d’abord, on discute ensuite. Quarante-huit heures, zéro carence, soixante puis quatre-vingts pour cent.
+
+# Inapte, et parfois mal protégé | 4
+
+Marc revient après onze mois d’arrêt. Le dos est réparé, pas comme neuf. Le médecin du travail écrit : « Inapte à la conduite d’engins. Apte à un poste assis, sans port de charges. » Marc regarde Claire. « Et maintenant ? » Claire regarde Bilal. « Maintenant, on cherche. Vraiment. »
+
+## L’inaptitude
+
+Seul le **médecin du travail** peut déclarer un salarié **inapte**. Pas le médecin de famille, pas la caisse.
+
+%flux Avant l’avis : Examen du salarié > Étude du poste et des conditions > Échange avec l’employeur > Second examen sous 15 jours si besoin > Avis écrit
+
+Celui qui conteste l’avis saisit les prud’hommes, en procédure accélérée, dans les **quinze jours**.
+
+### Chercher un autre poste
+
+L’employeur propose un emploi **adapté**, aussi proche que possible de l’ancien, avec l’avis du **CSE**. Il regarde dans l’entreprise et le groupe en France. Il aménage : horaires, siège, formation.
+
+Il est dispensé de chercher si l’avis dit que tout maintien serait gravement nuisible à la santé, ou que l’état de santé empêche tout reclassement.
+
+| Situation | Suite |
+| Un poste adapté existe et le salarié accepte | Le contrat continue |
+| Le salarié refuse une offre sérieuse et conforme | Licenciement possible |
+| Aucun poste, après une vraie recherche | Licenciement pour inaptitude |
+| **Un mois** passe sans solution | L’employeur **reprend** le paiement du salaire |
+
+### Combien ?
+
+| Origine de l’inaptitude | Indemnité de licenciement | Préavis |
+| Non professionnelle | Légale ou conventionnelle | Non payé |
+| **Professionnelle** | Le **double** de l’indemnité légale | Une somme égale au préavis légal |
+
+!exemple [Le calcul de Marc] 19 ans d’ancienneté, salaire de référence 2 400 €. Indemnité légale : 2 400 × 1/4 × 10 = 6 000 €, plus 2 400 × 1/3 × 9 = 7 200 €, soit 13 200 €. L’inaptitude vient de l’accident : le double, **26 400 €**, plus 4 800 € pour deux mois.
+
+Un licenciement sans recherche de reclassement est sans cause ; pour une origine professionnelle, le minimum est de six mois de salaire. Et si l’inaptitude vient d’un manquement de l’employeur à la sécurité, le licenciement est lui aussi sans cause.
+
+## La faute inexcusable de l’employeur
+
+En échange de la présomption et de la prise en charge automatique, la victime ne peut pas, en principe, demander plus à son employeur. C’est le **compromis de 1898**. Une exception ouvre la porte : la **faute inexcusable**.
+
+Deux conditions :
+
+1. l’employeur **avait ou aurait dû avoir conscience** du danger ;
+2. il n’a **pas pris** les mesures nécessaires pour en protéger le salarié.
+
+C’est à la victime de le prouver. Mais la faute est **présumée** si elle-même ou un élu avait signalé le risque, ou si un intérimaire ou un CDD affecté à un poste dangereux n’a pas reçu de formation renforcée.
+
+%matrice Ce que la victime obtient en plus : Rente ou capital augmentés = Jusqu’au maximum légal > Souffrances = Douleur physique et morale > Préjudice esthétique et d’agrément = Cicatrices, loisirs perdus > Autres pertes = Carrière, logement ou véhicule à adapter
+
+La caisse avance l’argent, puis le réclame à l’**employeur**. Une assurance peut couvrir ce risque. Pour les victimes dont l’état est stabilisé depuis novembre 2026, la gêne dans la vie quotidienne est déjà dans la part fonctionnelle, que la faute inexcusable peut porter jusqu’au double.
+
+Délai : **deux ans**. Juge : le **pôle social** du tribunal judiciaire.
+
+## Les autres fautes
+
+| Faute | Effet |
+| Inexcusable de la **victime** : volontaire, d’une gravité exceptionnelle, sans raison | La rente peut être réduite |
+| **Intentionnelle** de la victime | Pas d’indemnités, seulement les soins |
+| **Intentionnelle** de l’employeur ou d’un collègue | Réparation complète, selon le droit commun, devant le juge ordinaire |
+
+? Une secrétaire est inapte à tout poste dans l’entreprise. Le médecin écrit : « Tout maintien dans un emploi serait gravement préjudiciable à sa santé. » Que doit faire l’employeur ?
++ Il peut la licencier pour inaptitude, sans chercher de reclassement
+~ Il doit proposer au moins trois postes
+~ Il doit la garder un an
+> Cette mention, inscrite dans l’avis, dispense de recherche. L’employeur suit quand même la procédure de licenciement.
+
+?! Un carreleur de 48 ans a une maladie des genoux, reconnue comme professionnelle. Pendant neuf ans, il a travaillé à genoux, sans protections. Le CSE avait écrit trois fois pour demander des genouillères et des pauses. Le document unique ne parle pas de ce risque. Peut-il obtenir plus que la rente ?
+> **Règle.** L’employeur commet une faute inexcusable quand il avait ou aurait dû avoir conscience du danger et n’a pas pris les mesures nécessaires.
+> **La conscience.** Trois demandes écrites du CSE signalaient le risque. La loi présume alors la faute inexcusable. De plus, travailler à genoux est un risque connu et décrit par un tableau de maladies professionnelles.
+> **Les mesures.** Ni protections, ni pauses, ni évaluation du risque : rien n’a été fait.
+> **Conclusion.** La faute inexcusable sera reconnue. Il obtiendra la majoration de son indemnisation et la réparation de ses souffrances, de ses loisirs perdus et d’autres préjudices. La caisse avance, l’employeur rembourse.
+> **Procédure.** Demande à la caisse pour une tentative de conciliation, puis pôle social, dans les deux ans qui suivent la reconnaissance de la maladie.
+
+= Inaptitude : Impossibilité, constatée par le médecin du travail, d’occuper son poste.
+= Obligation de reclassement : Devoir de chercher un autre poste adapté.
+= Faute inexcusable : Manquement de l’employeur qui connaissait ou devait connaître le danger et n’a pas agi.
+= Compromis de 1898 : Échange entre une réparation automatique et une réparation limitée.
+= Indemnité spéciale de licenciement : Double de l’indemnité légale en cas d’inaptitude d’origine professionnelle.
+
+!retenir Inapte ne veut pas dire inutile : on cherche d’abord. Conscience du danger et rien fait : la faute est inexcusable.
+
+# Travailler autrement | 4
+
+Youssef travaille quand les autres dorment. La cheffe des rayons, Hélène, n’a pas d’horaire du tout. L’équipe des serres fait 42 heures au printemps et 28 en hiver, avec le même salaire toute l’année. Trois façons de sortir de la semaine de 35 heures. Trois portes, trois clés.
+
+## La nuit
+
+| Notion | Définition |
+| **Travail de nuit** | Au moins neuf heures de suite comprenant minuit à 5 heures, entre 21 heures et 7 heures |
+| Sans accord | De 21 heures à 6 heures |
+| **Travailleur de nuit** | Trois heures de nuit au moins, deux fois par semaine, ou le nombre d’heures fixé par accord ; 270 heures par an sinon |
+
+Le travail de nuit est **exceptionnel**. Il doit être justifié par la **continuité** de l’activité ou l’**utilité sociale**, et prévu par un accord, ou une autorisation de l’inspecteur.
+
+- Huit heures par jour au plus, quarante heures par semaine en moyenne sur douze semaines, sauf accord.
+- Une **contrepartie en repos** obligatoire. Une majoration de salaire n’est pas prévue par la loi : c’est l’accord qui la donne.
+- Un suivi **médical** particulier, et une **priorité** pour revenir au jour.
+- Interdit aux mineurs, sauf exceptions.
+
+## Répartir sur l’année
+
+L’activité monte et descend ? On peut compter les heures sur une période plus longue que la semaine.
+
+%flux L’aménagement du temps de travail : Un accord fixe la période, un an en général > Des semaines hautes et basses > Un salaire égal chaque mois > Un compte à la fin
+
+| Avec un accord | Sans accord |
+| Jusqu’à un an, trois ans si la branche le permet | Neuf semaines sous 50 salariés, quatre au-dessus |
+| Heures supplémentaires au-delà de **1 607 heures** par an, ou de la limite haute fixée par l’accord | Au-delà de 39 heures dans la semaine, et de 35 heures en moyenne |
+
+Le salarié est prévenu d’un changement **sept jours** avant, sauf accord différent. Les limites de 10 heures, 48 heures et 44 heures en moyenne restent.
+
+!exemple [Les serres] Vingt semaines à 42 heures et vingt-cinq semaines à 28 heures : 840 + 700 = 1 540 heures. En ajoutant la journée de solidarité, sept heures, on arrive à 1 547. On reste sous 1 607 : aucune heure supplémentaire n’est due à la fin de l’année.
+
+## Les forfaits
+
+Un **forfait** fixe d’avance un nombre d’heures ou de jours, et un salaire.
+
+| | Forfait en heures par semaine ou par mois | Forfait en heures par an | Forfait en **jours** par an |
+| Pour qui ? | Tout salarié | Cadres et salariés autonomes | Autonomes, dont on ne peut pas fixer l’horaire |
+| Accord collectif ? | Non | Oui | **Oui** |
+| Écrit ? | Oui | Oui | Oui |
+| Limite | Durées maximales | Celle de l’accord | **218 jours** |
+
+### Le forfait en jours
+
+Hélène organise seule son temps. Elle ne compte plus ses heures, mais ses **jours** : 218 par an au plus.
+
+%matrice Quatre conditions : Autonomie réelle = On choisit ses horaires, pas seulement ses tâches > Accord collectif = Qui garantit la santé et le repos > Convention écrite = Signée par le salarié > Suivi = Charge, repos, entretien chaque année
+
+Les durées maximales de 10 et 48 heures ne s’appliquent pas. Mais les **repos**, 11 heures et 35 heures, restent. L’employeur vérifie que la charge est **raisonnable**. Un accord collectif trop vague ne suffit pas : en novembre 2026, la Cour de cassation l’a encore rappelé.
+
+Un salarié **non cadre** peut-il signer un forfait en jours ? Oui, si la durée de son travail ne peut pas être fixée d’avance et s’il est vraiment autonome. Un agent de maîtrise qui suit le planning des équipes ne l’est pas. Cette question était posée en 2026.
+
+| Problème | Conséquence |
+| Pas d’accord collectif, ou accord insuffisant | Forfait **nul** |
+| Pas d’écrit | Forfait nul |
+| Pas de suivi | Forfait **privé d’effet** |
+| Dans tous les cas | Retour à 35 heures, et heures supplémentaires sur **trois ans** |
+
+Le salarié rend alors les jours de repos reçus grâce au forfait. Avec l’accord de l’employeur, il peut aussi travailler plus de 218 jours, contre une majoration d’au moins 10 %.
+
+? Un vendeur suit un planning affiché chaque semaine. Son contrat prévoit un forfait de 218 jours. Que vaut-il ?
++ Rien : il n’a pas d’autonomie dans son emploi du temps
+~ Il est valable, il a signé
+~ Il est valable s’il gagne plus que le minimum
+> Sans autonomie réelle, le forfait en jours est nul. Le vendeur relève des 35 heures et des heures supplémentaires.
+
+?! Un accord d’entreprise permet le forfait en jours aux « cadres et agents de maîtrise autonomes ». Il prévoit « un entretien annuel sur la charge de travail » et un relevé mensuel des jours. Karim, agent de maîtrise, dirige une équipe de caisse. Il ouvre le magasin à 8 h 30 et le ferme à 19 h 30, quatre jours sur cinq, selon un planning. Il a signé un forfait de 218 jours. Aucun entretien en trois ans. Analysez.
+> **La catégorie.** Un agent de maîtrise peut signer un forfait en jours si sa durée de travail ne peut être fixée d’avance et s’il dispose d’une réelle autonomie.
+> **L’autonomie.** Karim ouvre et ferme selon un planning. Son horaire est imposé et connu : l’autonomie manque. Le forfait ne lui est pas applicable.
+> **Le suivi.** Aucun entretien en trois ans. Même s’il était autonome, le forfait serait privé d’effet. On peut aussi discuter la qualité de l’accord : un seul entretien annuel et un simple relevé garantissent mal un repos réel.
+> **Les effets.** Retour aux 35 heures. Quatre journées de onze heures d’amplitude : il peut réclamer des heures supplémentaires sur trois ans, avec un tableau assez précis. Il rendra les jours de repos liés au forfait.
+> **Et les repos.** De 19 h 30 à 8 h 30, il y a treize heures : le repos quotidien est respecté.
+
+= Travailleur de nuit : Salarié qui travaille régulièrement la nuit, avec des protections particulières.
+= Aménagement du temps de travail : Répartition des heures sur une période plus longue que la semaine.
+= Forfait en jours : Convention qui compte des jours de travail, 218 par an au plus, au lieu d’heures.
+= Lissage : Salaire égal chaque mois, même si les heures changent.
+
+!retenir La nuit doit se justifier, l’année doit se négocier, le forfait doit se suivre. Accord, écrit, suivi.
+
+# Quand l’activité s’arrête | 4
+
+Une tornade a couché deux serres. Les plantes sont mortes, les commandes aussi. Onze salariés n’ont plus rien à faire avant six semaines. Claire a la gorge serrée : « Je dois les licencier ? » Bilal ouvre un site du ministère. « Non. On met l’entreprise en pause, et l’État nous tient la main. »
+
+## L’idée
+
+L’**activité partielle**, l’ancien « chômage partiel », évite des licenciements pendant une période difficile et **temporaire**. L’entreprise réduit les heures, ou ferme un moment. Les contrats sont suspendus pendant les heures perdues, mais pas rompus.
+
+| Raisons acceptées | Exemples |
+| La conjoncture économique | Chute des commandes |
+| Des difficultés d’approvisionnement | Plus de bois, plus d’énergie |
+| Un **sinistre** ou des intempéries exceptionnelles | La tornade |
+| Une transformation de l’entreprise | Changement de machines |
+| Une autre circonstance exceptionnelle | Épidémie |
+
+## Le chemin
+
+%flux Demander l’activité partielle : Consulter le CSE > Demander l’autorisation en ligne > Réponse sous 15 jours, silence égale accord > Réduire les heures > Payer les salariés > Se faire rembourser
+
+En cas de sinistre, l’entreprise a **trente jours** pour faire la demande. Sinon, elle demande **avant** de réduire. L’autorisation dure trois mois au plus, renouvelables dans la limite de six mois sur douze. Le compteur est limité à 1 000 heures par salarié et par an.
+
+La mesure est **collective** : un service, un atelier, toute l’entreprise. Les salariés ne peuvent pas refuser. Un salarié protégé non plus, en principe, quand toute l’équipe est concernée et que la baisse est autorisée.
+
+## Qui paie combien ?
+
+| | Le salarié reçoit | L’employeur récupère |
+| Taux | Au moins **60 %** du salaire brut par heure perdue | **36 %** |
+| Limite | Calculé sur 4,5 SMIC au plus | Même limite |
+| Plancher | Une somme minimale par heure | Une somme minimale par heure |
+
+Le reste, environ 24 %, est à la charge de l’employeur. Un accord ou une convention peut faire mieux. L’indemnité n’est pas un salaire : pas de cotisations ordinaires, mais de la CSG.
+
+!exemple [Onze salariés, six semaines] Chacun gagne 15 € brut de l’heure et perd 35 heures par semaine pendant six semaines : 210 heures. Indemnité par personne : 210 × 15 × 60 % = 1 890 €. Pour onze : 20 790 €. L’employeur récupère 210 × 15 × 36 % × 11 = 12 474 €. Il lui reste à payer 8 316 €, au lieu de 34 650 € de salaires, sans compter les cotisations.
+
+## Pendant la pause
+
+- Les heures perdues comptent pour les **congés payés**.
+- Le salarié peut suivre une formation, ou travailler ailleurs s’il prévient son employeur et reste loyal.
+- Un licenciement économique reste possible, mais une entreprise aidée peut devoir rembourser si elle n’a pas tenu ses engagements.
+- Faire travailler quelqu’un pendant des heures déclarées chômées est une **fraude** : remboursement, interdiction d’aides, poursuites.
+
+## Et pour plus longtemps ?
+
+Pour une baisse durable, un dispositif de **longue durée** permet, avec un accord et des engagements sur l’emploi, une réduction plus longue et mieux payée. Il est encadré dans le temps : vérifiez s’il est ouvert.
+
+D’autres outils existent : placer des congés, moduler l’année, prêter du personnel, ou signer un accord de performance collective.
+
+%matrice Choisir selon la durée : Quelques jours = Congés, récupération > Quelques semaines = Activité partielle > Plusieurs mois = Longue durée, accord > Toujours = Réorganisation, licenciement en dernier
+
+? Une entreprise veut réduire les heures d’une seule salariée, dont le poste l’ennuie, grâce à l’activité partielle. Est-ce possible ?
++ Non, la mesure est collective
+~ Oui, si elle est d’accord
+~ Oui, avec l’avis du médecin
+> L’activité partielle vise un établissement, un atelier, un service, une unité. Elle ne sert pas à écarter une personne.
+
+?! Un garage de 9 salariés perd son principal client. Du 1er au 30 juin, trois mécaniciens passent de 35 à 21 heures par semaine, soit 60 heures perdues chacun dans le mois. Ils gagnent 16 € de l’heure. Le patron veut « payer 60 % de tout le salaire ». Corrigez-le et faites les comptes.
+> **L’erreur.** Les heures **travaillées** sont payées à 100 %. Les 60 % ne concernent que les heures perdues.
+> **Par mécanicien.** Le salaire mensuel pour 151,67 heures est de 2 426,72 €. Heures travaillées : 91,67 × 16 = 1 466,72 €. Heures perdues : 60 × 16 × 60 % = 576 €. Total : 2 042,72 €.
+> **Pour l’employeur.** Il avance 3 × 576 = 1 728 €. Il récupère 3 × 60 × 16 × 36 % = 1 036,80 €. Reste à sa charge : 691,20 €.
+> **Formalités.** Pas de CSE à neuf salariés : il informe les salariés. Il demande l’autorisation avant le 1er juin, car il ne s’agit pas d’un sinistre.
+
+= Activité partielle : Baisse temporaire d’activité avec une indemnité pour les heures perdues.
+= Allocation d’activité partielle : Somme que l’État et l’assurance chômage remboursent à l’employeur.
+= Conjoncture : Situation économique du moment.
+
+!retenir On garde les contrats, on réduit les heures. Soixante pour cent au salarié, trente-six rendus à l’employeur.
+
+# Bras croisés | 4
+
+Jeudi, 9 heures. Devant la grille de la jardinerie, vingt-trois salariés et une banderole : « Des salaires, pas des salades ». Claire veut appeler la police, l’intérim et son avocat, dans cet ordre. Nadège lui tend une feuille avec trois demandes. « On peut aussi commencer par lire », propose Bilal.
+
+## Un droit constitutionnel
+
+La **grève** est inscrite dans la Constitution depuis 1946. La loi ne la définit pas. Les juges l’ont fait : une cessation **collective**, **concertée** et **totale** du travail, pour appuyer des revendications **professionnelles**.
+
+| Élément | Question à poser | Limites |
+| Cessation **totale** | A-t-on arrêté le travail, même dix minutes ? | Ralentir n’est pas faire grève |
+| **Collective** | Au moins deux personnes ? | Seul, on peut suivre un appel national, ou être le seul salarié |
+| **Concertée** | La volonté est-elle commune ? | Pas besoin d’un syndicat |
+| Revendications **professionnelles** | Salaire, emploi, conditions de travail ? | Une grève purement politique est illicite |
+
+Dans le **secteur privé**, aucun **préavis** n’est exigé. L’employeur doit seulement connaître les demandes au moment où le travail s’arrête. Il n’est pas nécessaire qu’il les ait déjà refusées. Une convention collective ne peut pas imposer un préavis aux salariés.
+
+Dans les services publics, un syndicat représentatif dépose un préavis de cinq jours.
+
+## Trois situations à ne pas confondre
+
+%flux Licite, illicite, abusif : Tous les éléments sont réunis : grève > Un élément manque : mouvement illicite > Grève licite, mais conduite de façon anormale : abus
+
+### Le mouvement illicite
+
+Ce n’est pas une grève. Le salarié n’est pas protégé.
+
+- La grève **perlée** : on travaille lentement ou mal, sans s’arrêter.
+- Refuser une seule **obligation**, comme l’astreinte du dimanche, et faire le reste.
+- Un mouvement purement politique ou qui défend seulement une faute personnelle.
+
+### L’abus
+
+La grève gêne la **production**. C’est normal, c’est son but. Elle devient abusive si elle désorganise **l’entreprise elle-même** : la met en danger pour longtemps, détruit, empêche la sécurité. Des arrêts courts et répétés, ou la grève tournante, sont permis, sauf intention de désorganiser l’entreprise.
+
+## Les effets
+
+| Le gréviste | Le non-gréviste |
+| Contrat **suspendu** | Contrat en cours |
+| Pas de salaire, en **proportion** exacte | Salaire dû, sauf si l’employeur ne peut vraiment pas fournir de travail |
+| Pas d’accident du travail pendant la grève | Protégé normalement |
+| Aucune mention de la grève sur le bulletin | |
+
+Une prime d’**assiduité** peut être réduite pour grève seulement si toutes les absences ont le même effet. En novembre 2026, la Cour de cassation a jugé discriminatoire une retenue plus forte pour une grève que pour une maladie.
+
+### Sanctionner ?
+
+Aucun salarié ne peut être puni ou licencié pour une grève normale. Une seule porte : la **faute lourde**, personnelle. Exemples : violences, séquestration, dégradation, empêcher les autres d’entrer. Toute rupture sans faute lourde est **nulle**.
+
+## Que peut faire l’employeur ?
+
+| Permis | Interdit |
+| Demander à des non-grévistes d’aider, avec leur accord s’il faut modifier leur contrat | Remplacer un gréviste par un **CDD** ou un **intérimaire** |
+| Faire appel à une autre entreprise | Offrir une prime à ceux qui ne font pas grève |
+| Saisir le juge en référé pour libérer l’entrée | Appeler soi-même à la force |
+| Réorganiser le travail | Punir |
+
+En novembre 2026, la Cour de cassation l’a rappelé : l’employeur peut réorganiser, mais pas contourner l’interdiction des contrats précaires.
+
+### Le lock-out
+
+Fermer l’entreprise pour faire pression ou punir, c’est le **lock-out**. Il est en principe **illicite** : les salaires sont dus. La fermeture n’est admise que si une situation **contraignante** l’impose : impossibilité de travailler, sécurité qui n’est plus assurée.
+
+## Sortir du conflit
+
+%pyramide Trois mains tendues : Arbitrage : un tiers décide > Médiation : un tiers propose > Conciliation : un tiers rapproche
+
+La grève se termine souvent par un **protocole de fin de conflit**. Signé par des syndicats majoritaires, il vaut accord collectif. Sinon, c’est un engagement de l’employeur. On y écrit les hausses, le paiement éventuel des jours, l’absence de sanctions.
+
+? Trois salariés d’un atelier continuent à travailler, mais produisent volontairement la moitié des pièces pour obtenir une prime. Est-ce une grève ?
++ Non, l’arrêt n’est pas total : c’est une exécution fautive du travail
+~ Oui, la demande est professionnelle
+~ Oui, ils sont trois
+> La grève perlée n’est pas une grève. L’employeur peut sanctionner, selon la gravité, sans avoir besoin d’une faute lourde.
+
+?! Pendant la grève de la jardinerie, cinq événements. 1 : les grévistes arrêtent le travail deux heures chaque matin, trois jours de suite. 2 : deux d’entre eux enchaînent la grille et empêchent les autres d’entrer pendant six heures. 3 : Claire embauche trois intérimaires pour la caisse. 4 : elle offre 150 € à ceux qui travaillent. 5 : elle ferme le magasin deux semaines « pour leur apprendre ». Jugez chacun.
+> **1.** Licite. Des arrêts courts et répétés restent une grève, sauf volonté de désorganiser l’entreprise elle-même.
+> **2.** Abus. L’atteinte à la liberté du travail des autres peut être une faute lourde, mais seulement pour les deux personnes concernées.
+> **3.** Interdit, si ces intérimaires remplacent des grévistes. Amende et contrats irréguliers.
+> **4.** Interdit. Une prime réservée aux non-grévistes est une discrimination : les grévistes pourraient la réclamer.
+> **5.** Lock-out illicite. Les salariés non grévistes, et tous après la fin de la grève, doivent être payés.
+
+= Grève : Arrêt collectif, concerté et total du travail pour des demandes professionnelles.
+= Grève perlée : Travail ralenti ou mal fait, qui n’est pas une grève.
+= Lock-out : Fermeture de l’entreprise par l’employeur à cause d’un conflit.
+= Protocole de fin de conflit : Texte signé pour terminer une grève.
+= Arbitrage : Règlement d’un conflit par un tiers dont la décision s’impose.
+
+!retenir Collectif, concerté, total, professionnel. Il manque un mot ? Ce n’est plus une grève. Tous y sont ? Seule la faute lourde se punit.
+
+# Le patron change, pas le contrat | 4
+
+« J’ai vendu le rayon animalerie à une enseigne, annonce Claire. Vous serez quatre à changer de tablier lundi. » Rita, qui a rejoint l’animalerie cet hiver, lève la main : « Et si je ne veux pas ? » Un silence. « Et mon ancienneté ? » Deuxième silence. Bilal sort un article qui tient en une phrase et qui répond aux deux.
+
+## Une seule phrase
+
+Quand la **situation juridique de l’employeur** change, tous les contrats de travail **en cours** ce jour-là continuent avec le **nouvel employeur**.
+
+La loi cite des exemples : **succession**, **vente**, **fusion**, **transformation** du fonds, **mise en société**. La liste n’est pas fermée : une location-gérance ou une scission comptent aussi. L’idée vient de 1928, et une directive européenne la protège.
+
+## Deux conditions
+
+%flux Le transfert est-il automatique ? : Une entité économique autonome > Qui garde son identité > Et dont l’activité continue ou reprend > Alors les contrats suivent
+
+1. Il existe une **entité économique autonome** : un ensemble organisé de personnes et de moyens, qui poursuit un but propre.
+2. Elle **garde son identité** et l’activité est **poursuivie ou reprise**.
+
+| Cas | Transfert ? |
+| Vente de l’animalerie avec ses clients, ses stocks, ses quatre salariés | Oui |
+| Vente de deux aquariums et d’un comptoir | Non : ce sont des objets |
+| Changement d’actionnaires de la société | Rien ne change : l’employeur est la même société |
+| Perte d’un marché de nettoyage au profit d’un concurrent | Non, en principe ; mais la convention de branche prévoit souvent la reprise du personnel |
+
+En juillet 2026, la Cour de cassation a encore rappelé que tout dépend de l’existence de cette entité autonome, regardée concrètement.
+
+## Les effets sur le contrat
+
+Le transfert est **automatique** et d’**ordre public**. Ni l’ancien patron, ni le nouveau, ni le salarié ne peuvent s’y opposer.
+
+| Ce qui suit le salarié | Ce qui peut changer |
+| L’**ancienneté** | Le lieu ou l’horaire, comme dans tout contrat |
+| La **qualification** | Le salaire, mais avec l’accord du salarié |
+| La **rémunération** | Les usages, après une dénonciation régulière |
+| Le contrat et ses clauses | |
+
+Rita refuse de partir ? Son refus vaut **démission**, sauf si le nouvel employeur modifie son contrat. Un licenciement prononcé pour **éviter** le transfert est privé d’effet : elle peut demander au nouvel employeur de poursuivre son contrat, ou à l’ancien une réparation.
+
+Les **dettes** de salaire d’avant suivent aussi : le salarié peut les réclamer au nouvel employeur, qui se retournera vers l’ancien.
+
+## Et les accords collectifs ?
+
+L’accord d’entreprise de la jardinerie est **mis en cause**.
+
+%flux Le sort de l’ancien accord : Vente > Trois mois de préavis > Douze mois de survie au plus > Accord de substitution, ou garantie de rémunération
+
+Pendant quinze mois au plus, les salariés transférés gardent leurs avantages. Ils peuvent profiter en même temps de l’accord du nouvel employeur, s’il est meilleur sur un sujet.
+
+## Informer
+
+- Le **CSE** est consulté avant la vente, avec du temps et des documents.
+- Le cadre a changé en 2026 pour les petites et moyennes entreprises : une loi du 26 mai 2026 a réorganisé l’information des salariés avant une vente. Dès 50 salariés, elle passe par la consultation du comité.
+
+L’épreuve vous demande les cas **légaux** de transfert et leurs effets sur les contrats. Le sort des mandats des élus n’est pas au programme.
+
+## Hors de la loi
+
+Deux entreprises peuvent décider d’appliquer ces règles alors que la loi ne les impose pas. C’est un transfert **volontaire**. Alors l’accord **exprès** de chaque salarié est nécessaire. Se taire et continuer à travailler ne suffit pas.
+
+? Une société de sécurité perd le contrat d’un centre commercial. Un concurrent le reprend, sans personnel ni matériel. Les agents sont-ils transférés par la loi ?
++ Non, la perte d’un marché ne suffit pas, mais la convention de branche peut organiser la reprise
+~ Oui, toujours
+~ Oui, si les agents le demandent
+> Sans transfert d’un ensemble organisé de moyens, la loi ne joue pas. Certaines branches ont écrit leurs propres règles.
+
+?! Rita, 3 ans d’ancienneté, 2 190 € et une prime de fin d’année de 400 € prévue par l’accord de la jardinerie, est transférée le 1er février 2027. Le nouvel employeur lui écrit : « Votre ancienneté repart à zéro, votre salaire sera de 2 050 €, et la prime n’existe pas chez nous. » Répondez point par point.
+> **Le transfert.** L’animalerie a ses clients, son stock et son équipe, et l’activité continue : c’est une entité économique autonome. Le contrat de Rita est transféré de plein droit.
+> **L’ancienneté.** Elle est conservée : trois ans.
+> **Le salaire.** Il fait partie du contrat. Le passer à 2 050 € est une modification, qui demande son accord. Elle peut refuser.
+> **La prime.** Elle vient d’un accord d’entreprise. Il est mis en cause, mais continue pendant trois mois de préavis et douze mois au plus, soit jusqu’au 1er mai 2028. La prime de décembre 2027 est donc due.
+> **Après.** Sans accord de substitution, la prime disparaît comme avantage, mais la rémunération annuelle de Rita ne peut pas tomber sous celle des douze derniers mois.
+
+?! Un mois avant la vente, l’ancien employeur licencie deux salariés de l’animalerie pour « réorganisation ». L’acheteur avait écrit : « Nous reprenons l’activité à quatre, pas à six. » Que peuvent demander les deux salariés ?
+> **Règle.** Le licenciement prononcé à l’occasion d’un transfert pour y faire échec est privé d’effet.
+> **Application.** Les dates sont proches et l’écrit de l’acheteur montre que le but est de réduire l’équipe avant la vente, pas de répondre à une vraie difficulté économique.
+> **Choix.** Ils peuvent demander au nouvel employeur de poursuivre leur contrat, ou obtenir réparation comme pour un licenciement sans cause, de l’ancien, et du nouveau s’il y a eu entente entre eux.
+
+= Transfert d’entreprise : Changement d’employeur où les contrats de travail continuent.
+= Entité économique autonome : Ensemble organisé de personnes et de moyens avec un but propre.
+= Accord de substitution : Nouvel accord négocié après un transfert.
+
+!retenir L’activité part, le contrat la suit. Ancienneté, qualification, salaire : tout monte dans le camion.
+
+# Trois heures bien employées | 5
+
+La salle est froide, l’horloge fait du bruit. Le sujet compte neuf pages. Votre voisine écrit déjà. Vous, non : vous lisez. Dans dix minutes, vous saurez où sont les points. Elle, dans une heure, découvrira qu’elle a oublié la page 7.
+
+## L’épreuve en bref
+
+| Point | Ce qu’il faut savoir |
+| Durée | **3 heures** |
+| Coefficient | 1 |
+| Forme | Des situations pratiques, souvent quatre dossiers indépendants, avec des documents |
+| On vous demande de | Qualifier, trouver la règle, l’appliquer, calculer parfois, analyser un document ou une décision |
+| Droit applicable | Celui du 1er janvier de l’année de l’examen |
+| Matériel | Suivez la convocation. Le Code du travail n’est pas fourni : les articles utiles sont en annexe |
+
+En 2026, le sujet portait sur la rémunération et le partage de la valeur, le forfait en jours, une clause d’objectifs, la représentativité et une maladie professionnelle avec faute inexcusable. La moyenne était de **8,3 sur 20**, et un peu plus d’un candidat sur trois a eu la moyenne.
+
+Ce chiffre n’est pas là pour faire peur. Il dit une chose : la différence se fait sur la **méthode**, et elle s’apprend.
+
+## Ce que le jury reproche
+
+| Le reproche | Le remède |
+| Raconter les faits pendant une demi-page | Les utiliser dans l’application, jamais avant |
+| Répondre sans donner la règle | Toujours la règle d’abord, même si elle semble évidente |
+| Donner la moitié des conditions | Les numéroter dans sa tête : une clause de non-concurrence en a quatre |
+| Ignorer les documents | Les citer : « selon l’article 4 de l’accord… » |
+| Impasse sur la sécurité sociale ou le collectif | Un quart du temps de révision pour chacun |
+| Pas de phrase de conclusion | Une ligne qui répond exactement à la question |
+| Réciter une décision sans l’analyser | Dire le raisonnement du juge, puis ce qu’il change |
+
+## Le raisonnement en quatre temps
+
+%flux Une réponse complète : Le problème de droit > La règle, avec ses conditions > L’application, condition par condition > La conclusion
+
+1. **Le problème** en une question générale. Pas « Claire peut-elle renvoyer Paul ? », mais « L’employeur peut-il licencier sans avoir cherché un reclassement ? ».
+2. **La règle.** D’abord le principe, puis les exceptions. Loi, accord, jurisprudence. Le numéro de l’article n’est pas exigé s’il n’est pas dans l’annexe.
+3. **L’application.** « En l’espèce… » Chaque condition rencontre un fait.
+4. **La conclusion.** Elle répond, et donne une conséquence ou un conseil.
+
+### Le même devoir, deux copies
+
+!exemple [Copie fragile] « Hector a signé une clause. Il ne respecte pas son contrat, il est donc en faute et devra payer. De plus, il est à deux kilomètres, ce qui est très près. »
+
+!exemple [Copie solide] « Une clause de non-concurrence est valable si elle protège un intérêt légitime, si elle est limitée dans le temps et l’espace, si elle tient compte de l’emploi et si elle prévoit une contrepartie financière. En l’espèce, Hector connaît les clients et les fournisseurs ; la clause dure douze mois, couvre trente kilomètres, ne vise que les rosiers et prévoit 25 % du salaire. Les conditions sont réunies : la clause est valable. En ouvrant à deux kilomètres, il la viole. L’entreprise peut demander l’arrêt de l’activité et des dommages et intérêts. »
+
+La seconde n’est pas plus savante. Elle est dans l’ordre.
+
+## Analyser une décision
+
+Quand le sujet donne un arrêt, suivez cinq questions.
+
+1. **Qui** s’oppose à qui, et sur quoi ?
+2. Que demandait le salarié ? Qu’avait dit la **cour d’appel** ?
+3. Quelle est la **question** de droit ?
+4. Que répond la Cour, et **pourquoi** ?
+5. Quelle est la **portée** : confirme-t-elle, change-t-elle une règle ? Que doit faire une entreprise maintenant ?
+
+La cinquième question est celle que tout le monde oublie. C’est la mieux payée.
+
+## Le plan de bataille
+
+| Temps | Action |
+| 0 h 00 à 0 h 15 | Lire tout le sujet, entourer les dates, les effectifs, les anciennetés, noter les points par question |
+| 0 h 15 à 2 h 40 | Traiter les dossiers, en commençant par le plus sûr ; environ sept minutes par point |
+| 2 h 40 à 2 h 55 | Relire : une règle, une application, une conclusion à chaque fois |
+| 2 h 55 à 3 h 00 | Numéroter les pages et les questions |
+
+Un dossier à huit points mérite une heure. Un dossier à quatre points, une demi-heure. Si vous dépassez, laissez un blanc et avancez.
+
+## Les réflexes qui sauvent
+
+| L’énoncé parle de… | Pensez tout de suite à… |
+| Un effectif | Les seuils : 11, 50, 300 |
+| Une date de rupture | Les délais : 12 mois, 2 ans, 3 ans |
+| Un élu, un délégué | L’autorisation de l’inspecteur |
+| Un certificat médical | La protection, la nullité |
+| Un accord et une branche | Les blocs 1, 2, 3 |
+| Un horaire | Les limites, puis les majorations |
+| Une ancienneté et un salaire | L’indemnité : 1/4 puis 1/3 |
+| Un « prestataire » avec un seul client | La requalification |
+
+## Six semaines de révision
+
+| Semaine | Modules | Chaque jour, 40 minutes |
+| 1 | Sources, contrat de travail, protection sociale | Un chapitre, ses questions, trois définitions de mémoire |
+| 2 | Représentants, négociation, juges | Un calcul de majorité par jour |
+| 3 | Embauche, clauses, temps de travail | Une semaine de travail à calculer |
+| 4 | Rémunération, santé, discipline | Un cas rédigé en vingt minutes |
+| 5 | Ruptures, retraite, chômage | Une indemnité et un calendrier par jour |
+| 6 | Contrats particuliers, grève, transfert, puis deux sujets complets | Un sujet en trois heures, puis sa correction |
+
+Une veille est utile : dix minutes par semaine sur un site officiel. Le droit social bouge plus vite que tous les autres. Une règle nouvelle, citée avec justesse, montre au correcteur que vous êtes déjà dans le métier.
+
+? Un dossier vaut 5 points. Combien de temps lui donnez-vous environ ?
++ 35 à 40 minutes
+~ Une heure et demie
+~ 10 minutes
+> Environ sept minutes par point, une fois retirés le temps de lecture et celui de relecture.
+
+= Syllogisme juridique : Raisonnement en trois pas : la règle, les faits, la conclusion.
+= Portée d’un arrêt : Ce qu’une décision change ou confirme pour l’avenir.
+= Annexe : Document joint au sujet, à utiliser et à citer.
+
+!retenir Lire, régler, appliquer, conclure. Une copie simple et complète bat une copie brillante et trouée.
+
+# Dix-huit cas pour s’entraîner | 5
+
+Voici dix-huit petites histoires. Chacune prend dix à quinze minutes. Écrivez votre réponse avant d’ouvrir la correction. Un cas raté aujourd’hui est un point gagné en mai.
+
+## Travailler, mais sous quel statut ?
+
+?! **Cas 1. La correctrice.** Ida corrige des romans chez elle pour un éditeur. Elle choisit ses heures, refuse des textes, travaille pour deux autres maisons et facture à la page. L’éditeur lui impose des délais et une charte d’orthographe. Est-elle salariée ?
+> **Règle.** Le contrat de travail suppose un travail, une rémunération et une subordination : ordres, contrôle, sanction. Le juge regarde un faisceau d’indices.
+> **Application.** Le délai et la charte décrivent le résultat attendu : tout client en fixe. Ida garde ses heures, son droit de refus, ses clients. Aucune sanction n’apparaît.
+> **Conclusion.** Pas de subordination : elle est indépendante. La réponse changerait si l’éditeur lui imposait des horaires et la punissait en cas de refus.
+
+?! **Cas 2. Le coup de main.** Le frère de Claire tient la caisse tous les samedis depuis un an. « C’est la famille », dit-elle. Il reçoit des plantes en cadeau, environ 80 € par semaine, et un planning. L’Urssaf passe un samedi. Que peut-elle dire ?
+> **Règle.** L’entraide familiale est occasionnelle, spontanée et gratuite. Dès qu’il y a travail régulier, contrepartie et subordination, il s’agit d’un emploi salarié, même en famille.
+> **Application.** Tous les samedis pendant un an, avec un planning et un avantage en nature : les trois éléments sont réunis. Aucune déclaration n’a été faite.
+> **Conclusion.** L’Urssaf peut retenir un travail dissimulé et réclamer les cotisations sur cinq ans au plus. L’intention se déduira facilement de la régularité.
+
+## Quelle règle s’applique ?
+
+?! **Cas 3. Le ticket disparu.** Depuis 2016, chaque salarié d’une agence de 28 personnes reçoit en décembre un chèque-cadeau de 90 €. Aucun texte. En novembre 2026, le directeur annonce au CSE la fin du cadeau. Le 24 décembre, les salariés protestent. Ont-ils raison ?
+> **Règle.** Un avantage général, constant et fixe est un usage. Pour y mettre fin, il faut informer le CSE, prévenir chaque salarié par écrit et laisser un délai suffisant.
+> **Application.** Tous les salariés, dix années, 90 € : l’usage existe. Le CSE a été informé, mais pas chaque salarié, et le délai est très court.
+> **Conclusion.** La dénonciation est irrégulière. Le chèque de décembre 2026 est dû. Il le restera tant que la procédure n’aura pas été refaite.
+
+?! **Cas 4. Les trois primes.** La branche prévoit une prime de nuit de 15 %. L’accord d’entreprise, signé par des syndicats qui pèsent 54 %, prévoit 10 %. Le contrat de Youssef dit 12 %. La branche n’a rien verrouillé. Quel taux appliquer à Youssef et à son collègue Ben, dont le contrat est muet ?
+> **Règle.** Hors des sujets du bloc 1 et de ceux verrouillés dans le bloc 2, l’accord d’entreprise valable l’emporte sur la branche, même moins favorable. Le contrat plus favorable l’emporte sur l’accord.
+> **Application.** Avec 54 %, l’accord est majoritaire. La prime de nuit relève du bloc 3. Ben : 10 %. Youssef : son contrat est meilleur que l’accord d’entreprise, donc 12 %. La branche, écartée, ne revient pas.
+> **Conclusion.** Youssef 12 %, Ben 10 %.
+
+## Représenter et négocier
+
+?! **Cas 5. Les comptes du premier tour.** Dans une société de 210 salariés, le premier tour des titulaires donne : Cap 38 %, Boussole 31 %, Sextant 22 %, Dérive 9 %. Cap et Dérive signent un accord sur les congés. Est-il valable ? Que peut faire Cap ?
+> **Représentativité.** Il faut 10 % : Dérive est écartée. Restent 38 + 31 + 22 = 91.
+> **Poids de Cap.** 38 ÷ 91 = 41,8 %. Boussole : 34,1 %. Sextant : 24,2 %.
+> **Validité.** La signature de Dérive ne compte pas. Cap seule dépasse 30 % sans atteindre plus de 50 %. L’accord n’est pas encore valable.
+> **Suite.** Cap peut demander, dans le mois, une consultation des salariés. Pendant huit jours, Boussole ou Sextant peuvent encore signer. Sinon, l’accord passe s’il obtient la majorité des suffrages exprimés.
+
+?! **Cas 6. Le candidat battu.** Rosa s’est présentée aux élections du 10 juin et n’a pas été élue. La liste avait été envoyée à l’employeur le 26 mai. Le 18 octobre, il la convoque et la licencie le 4 novembre pour insuffisance, sans autorisation. Que vaut la rupture ?
+> **Règle.** Un candidat au CSE est protégé six mois à partir de l’envoi de sa candidature à l’employeur. La protection s’apprécie le jour de l’envoi de la convocation à l’entretien.
+> **Application.** Du 26 mai au 26 novembre. La convocation du 18 octobre tombe dans cette période. L’autorisation de l’inspecteur était nécessaire.
+> **Conclusion.** Le licenciement est nul. Rosa peut revenir, ou demander ses salaires jusqu’à la fin de la protection et au moins six mois de salaire.
+
+## Embaucher
+
+?! **Cas 7. L’essai trop long.** Un employé en CDI a un contrat avec « une période d’essai de trois mois, renouvelable ». L’employeur le remercie à la fin de la onzième semaine, sans motif, en le prévenant deux semaines avant. Est-ce régulier ?
+> **Règle.** L’essai d’un employé est de deux mois au plus. La clause qui dépasse la durée légale est ramenée au maximum. Le renouvellement demande un accord de branche étendu et l’accord écrit du salarié pendant l’essai.
+> **Application.** Après deux mois, rien n’a été renouvelé. L’essai était fini depuis environ deux semaines quand le contrat a été rompu.
+> **Conclusion.** C’est un licenciement sans motif ni procédure, donc sans cause réelle et sérieuse. Avec moins d’un an d’ancienneté, le barème prévoit un mois de salaire au plus.
+
+?! **Cas 8. La clause voyageuse.** Le contrat d’un formateur prévoit : « Le lieu de travail est Rennes. Le salarié accepte toute mutation dans les établissements de l’entreprise, présents ou futurs. » Il refuse un poste à Dijon. L’employeur le licencie pour faute. Qu’en dites-vous ?
+> **Règle.** Une clause de mobilité définit précisément sa zone géographique dès la signature. L’employeur ne peut pas l’étendre seul.
+> **Application.** « Présents ou futurs » : la zone est inconnue et peut grandir. La clause est nulle. Sans clause, Dijon n’est pas dans le même secteur géographique que Rennes : la mutation modifie le contrat.
+> **Conclusion.** Le refus n’est pas une faute. Le licenciement est sans cause réelle et sérieuse.
+
+## Travailler et être payé
+
+?! **Cas 9. La semaine d’Ana.** Ana gagne 13 € de l’heure. Lundi férié chômé. Mardi 9 heures, mercredi 10, jeudi 9, vendredi 10, samedi 4. Aucun accord. Calculez ses heures supplémentaires. Le jour férié chômé compte-t-il ?
+> **Règle.** Sont des heures supplémentaires les heures de travail effectif au-delà de 35. Un jour férié chômé n’est pas du travail effectif. La décision de 2025 porte sur les congés payés.
+> **Application.** 9 + 10 + 9 + 10 + 4 = 42 heures de travail. Heures supplémentaires : 7, à 25 %.
+> **Calcul.** 7 × 13 × 1,25 = 113,75 €, en plus du salaire de base, qui comprend le jour férié.
+> **Limites.** Dix heures par jour au plus et 42 heures : respectées. Ana ne travaille pas plus de six jours : respecté.
+
+?! **Cas 10. Le salaire de Yann.** Yann reçoit 1 820 € de base pour 35 heures, 55 € de prime de rendement, 70 € de prime d’ancienneté et 40 € d’avantage repas. Le SMIC est de 1 897,35 €. Son employeur respecte-t-il la loi ? S’il paie Yann depuis trois mois avec ce SMIC, que doit-il ?
+> **Règle.** On compare au SMIC le salaire de base, les avantages en nature et les primes liées au travail. L’ancienneté est exclue.
+> **Application.** 1 820 + 55 + 40 = 1 915 €. C’est plus que 1 897,35 €.
+> **Conclusion.** Le SMIC est respecté, avec 17,65 € d’avance. Rien n’est dû. Il faut encore vérifier le minimum de la branche, où les règles de comparaison peuvent être différentes.
+
+?! **Cas 11. Les vacances de Nils.** Nils a acquis 30 jours ouvrables. Du 2 au 28 août, il est en congé. Le 12, il se casse le bras et envoie un arrêt jusqu’au 25. L’employeur dit : « Tant pis, vous étiez en vacances. » Combien de jours ouvrables récupère-t-il, si le 15 août est férié et tombe un samedi, comme en 2026 ?
+> **Règle.** Depuis un arrêt de septembre 2025, le salarié malade pendant ses congés a droit au report des jours qui coïncident avec l’arrêt, s’il l’a envoyé à l’employeur.
+> **Application.** Du mercredi 12 au mardi 25 août 2026 : quatorze jours calendaires. On retire les dimanches 16 et 23, et le samedi 15 août, férié. Reste **onze** jours ouvrables.
+> **Conclusion.** Nils récupère onze jours, à prendre dans les quinze mois après l’information de l’employeur.
+
+## Santé et sanction
+
+?! **Cas 12. Le message de trop.** Un chef envoie à une stagiaire, un soir, un seul message : « Dîne avec moi et ton rapport sera excellent. » Elle refuse et en parle. L’employeur répond : « Un seul message, ce n’est pas du harcèlement. » Corrigez-le.
+> **Règle.** Est assimilée au harcèlement sexuel toute pression grave, même **non répétée**, exercée dans le but réel ou apparent d’obtenir un acte de nature sexuelle. Les stagiaires sont protégés comme les salariés.
+> **Application.** Une note contre un dîner, de la part de celui qui évalue : la pression est grave et son but apparaît.
+> **Conclusion.** Un seul message suffit. L’employeur doit protéger la stagiaire, enquêter et sanctionner l’auteur. Son inaction serait un manquement à l’obligation de sécurité.
+
+?! **Cas 13. Deux fois puni.** Un livreur renverse une palette le 3 mars. Le 5, il reçoit une lettre : « Nous vous reprochons votre négligence. Toute nouvelle erreur aura des conséquences. » Le 20, son chef découvre le coût, 4 000 €, et le met à pied trois jours. Est-ce possible ?
+> **Règle.** Une même faute ne peut pas être punie deux fois. Une lettre qui reproche des faits et invite à changer est un avertissement, même si elle ne porte pas ce nom.
+> **Application.** La lettre du 5 mars est une sanction. Le coût, connu plus tard, n’est pas une nouvelle faute.
+> **Conclusion.** La mise à pied sera annulée et le salaire rendu. Aucune retenue ne peut être faite pour la palette, sauf faute lourde.
+
+## Se séparer
+
+?! **Cas 14. Les bonnes additions.** Farid, 2 400 € brut, 14 ans et 6 mois d’ancienneté, est licencié pour insuffisance professionnelle, sans travailler son préavis. Calculez son indemnité légale et le préavis. Le juge dit ensuite qu’il n’y avait pas de cause : pour 14 ans, le barème va de 3 à 12 mois. Que gagne-t-il en plus ?
+> **Indemnité.** 2 400 × 1/4 × 10 = 6 000 €. 2 400 × 1/3 × 4,5 = 3 600 €. Total : 9 600 €.
+> **Préavis.** Deux mois : 4 800 €, plus 480 € de congés payés.
+> **Sans cause.** Entre 7 200 € et 28 800 €, qui s’ajoutent aux 14 880 € déjà dus.
+
+?! **Cas 15. L’incendie et l’ordinateur.** Un cabinet de 30 personnes installe un logiciel qui fait le travail de deux secrétaires. L’entreprise est prospère. Elle licencie Odile, l’une d’elles, pour motif économique, sans lui proposer de formation au logiciel. Le motif existe-t-il ?
+> **Règle.** Les mutations technologiques sont une cause économique, même si l’entreprise va bien. Mais l’employeur doit d’abord adapter le salarié et chercher à le reclasser.
+> **Application.** Le logiciel transforme bien le travail. La cause existe. Mais aucune formation ni aucun poste n’a été proposé à Odile.
+> **Conclusion.** Le licenciement est sans cause réelle et sérieuse, à cause du manquement à l’adaptation et au reclassement.
+
+?! **Cas 16. La signature du dimanche.** Une salariée et son employeur signent une rupture conventionnelle le dimanche 7 mars 2027. Il envoie la demande le lundi 22 mars. Que se passe-t-il ?
+> **Règle.** Chacun a quinze jours calendaires pour se rétracter, à compter du lendemain de la signature. La demande ne peut être envoyée qu’après la fin de ce délai.
+> **Application.** Le délai part du 8 mars. Le quinzième jour est le lundi 22 mars. Il court jusqu’à minuit. L’envoi du 22 est trop tôt d’un jour.
+> **Conclusion.** L’administration refusera la demande. Il faut la renvoyer à partir du mardi 23 mars.
+
+## Contrats, conflits, changements
+
+?! **Cas 17. Le remplaçant du remplaçant.** Pendant une grève, une usine de biscuits signe un CDD « pour remplacer M. Prat, absent ». M. Prat est gréviste. Un syndicat l’apprend. Conséquences ?
+> **Règle.** Il est interdit de conclure un CDD ou un contrat d’intérim pour remplacer un salarié dont le contrat est suspendu par un conflit collectif.
+> **Application.** « Absent » cache la vraie raison. Le motif est illicite.
+> **Conclusion.** Le contrat est réputé être un CDI. L’usine risque une amende. Le syndicat peut agir au nom de l’intérêt collectif de la profession et saisir le juge en référé.
+
+?! **Cas 18. La boulangerie vendue.** M. Aubin vend sa boulangerie le 1er mars : four, clients, bail, trois salariés. L’acheteur refuse de reprendre Simon, en arrêt pour accident du travail depuis janvier. « Je ne le connais pas. » Peut-il ?
+> **Règle.** En cas de vente du fonds, les contrats en cours, même suspendus, sont transférés de plein droit au nouvel employeur. Pendant un arrêt pour accident du travail, la rupture est nulle, sauf faute grave ou impossibilité étrangère à l’accident.
+> **Application.** L’activité continue avec ses moyens et sa clientèle : il y a transfert. Le contrat de Simon est suspendu, donc en cours. « Je ne le connais pas » n’est ni une faute ni une impossibilité.
+> **Conclusion.** Simon est le salarié de l’acheteur depuis le 1er mars, avec toute son ancienneté. Le refuser serait un licenciement nul.
+
+!retenir Dix-huit histoires, une seule méthode. Recommencez dans deux semaines les cas ratés : la mémoire aime les rendez-vous.
+
+# Sujet complet : la Jardinerie Les Tilleuls | 5
+
+Trois heures devant vous. Voici un sujet inventé, dans l’esprit de l’épreuve. Écrivez vos réponses avant d’ouvrir les corrigés.
+
+!scene [Le contexte] La jardinerie Les Tilleuls, près de Tours, est une société qui n’appartient à aucun groupe. Elle emploie **52 salariés** depuis plus d’un an. Elle a un CSE et une déléguée syndicale, Nadège. Nous sommes en 2027. Bilal, gestionnaire des ressources humaines, vous confie cinq dossiers.
+
+| Dossier | Thème | Points |
+| 1 | Le seuil et les règles internes | 3 |
+| 2 | Le temps de travail | 4 |
+| 3 | La preuve et la discipline | 4 |
+| 4 | Trois postes en moins | 5 |
+| 5 | L’accident de Youssef | 4 |
+
+## Dossier 1 : le seuil (3 points)
 
 ?! La directrice affirme : « Le règlement intérieur est une option, et l’avis du CSE une politesse. » Corrigez-la.
-> Dès 50 salariés pendant douze mois, le règlement intérieur est obligatoire. Il traite de la santé, de la sécurité, de la discipline, du harcèlement.
-> Le CSE doit être consulté avant son adoption. Son avis ne lie pas l’employeur, mais l’oublier est une entrave et empêche le règlement de s’appliquer aux salariés.
-> Le texte est transmis à l’inspection du travail et porté à la connaissance de tous. Depuis mai 2026, il n’est plus déposé au conseil de prud’hommes. Il s’applique un mois après ces formalités.
+> **Règle.** Dès que l’entreprise compte 50 salariés pendant douze mois consécutifs, le règlement intérieur est obligatoire. Il traite de la santé, de la sécurité, de la discipline, des droits de la défense, du harcèlement et de la protection des lanceurs d’alerte.
+> **Procédure.** Le CSE est consulté avant son adoption. Le texte est transmis à l’inspection du travail et porté à la connaissance de tous. Depuis mai 2026, il n’est plus déposé au conseil de prud’hommes. Il s’applique un mois au plus tôt après ces formalités.
+> **Application.** Avec 52 salariés depuis plus d’un an, la jardinerie est concernée. L’avis du CSE ne lie pas l’employeur, mais l’oublier est une entrave et empêche d’opposer le règlement aux salariés.
+> **Conclusion.** Les deux affirmations sont fausses. Sans règlement régulier, aucune mise à pied ne pourra être prononcée.
 
-## Dossier 2 : la semaine du 1er mai
+## Dossier 2 : le printemps de Marc (4 points)
 
-En 2027, Marc, à 15 € de l’heure, travaille 9 heures par jour du lundi au vendredi. Aucun accord ne traite des heures supplémentaires.
+Marc est payé 15 € de l’heure. Une semaine d’avril, il travaille 9 heures par jour du lundi au vendredi. La semaine suivante, il prend son lundi en congé payé et travaille 8 heures par jour du mardi au vendredi. Aucun accord ne traite des heures supplémentaires.
 
-?! Calculez son salaire brut de la semaine et vérifiez les durées maximales.
-> Total : 5 × 9 = 45 heures. Par jour : 9 heures, sous la limite de 10. Par semaine : 45, sous la limite de 48.
-> Heures normales : 35 × 15 = 525 €.
-> De la 36e à la 43e : 8 × 18,75 = 150 €. Les 44e et 45e : 2 × 22,50 = 45 €.
-> Total : **720 €**. Il faudra veiller à la moyenne de 44 heures sur douze semaines.
+?! Calculez son salaire brut de la première semaine et vérifiez les durées maximales. Puis dites s’il a fait des heures supplémentaires la seconde semaine, et combien elles rapportent.
+> **Règle.** Les heures au-delà de 35 par semaine sont majorées de 25 % pour les huit premières, de 50 % ensuite. Limites : 10 heures par jour, 48 heures par semaine, 44 heures en moyenne sur douze semaines.
+> **Première semaine.** Total : 5 × 9 = 45 heures. Les limites par jour et par semaine sont respectées.
+> Heures normales : 35 × 15 = 525 €. De la 36e à la 43e : 8 × 18,75 = 150 €. Les 44e et 45e : 2 × 22,50 = 45 €. Total : **720 €**. Il faudra veiller à la moyenne sur douze semaines.
+> **Seconde semaine.** Quatre fois 8 heures : 32 heures de travail. Depuis un arrêt du 10 septembre 2025, le jour de congé payé, 7 heures, entre dans le décompte des heures supplémentaires. Total : 39 heures.
+> **Calcul.** Quatre heures à 25 % : 4 × 18,75 = **75 €**. Beaucoup de logiciels de paie n’ont pas encore été corrigés : vérifiez le vôtre.
 
-## Dossier 3 : la caméra et le vestiaire
+## Dossier 3 : la caméra et le vestiaire (4 points)
 
-Un vol a eu lieu. Le chef de sécurité installe une caméra dans le vestiaire, sans en parler. Il filme un salarié qui met deux sécateurs dans son sac.
+Un vol a eu lieu. Le chef de sécurité installe une caméra dans le vestiaire, sans en parler. Il filme Oscar, vendeur, qui met deux sécateurs dans son sac. Le même jour, une collègue raconte qu’elle l’a vu passer la sortie avec ces sécateurs. Claire veut le licencier pour faute grave.
 
-?! Le salarié peut-il être licencié sur la base de cette vidéo ?
-> Un contrôle doit être porté à la connaissance des salariés et du CSE, justifié et proportionné. Un vestiaire touche à l’intimité : la caméra est illicite.
-> Une preuve illicite n’est plus écartée automatiquement. Le juge vérifie qu’elle était indispensable et que l’atteinte était proportionnée au but.
-> Ici, d’autres moyens existaient : inventaire, surveillance de la sortie. L’atteinte est forte. La vidéo risque d’être rejetée, et le licenciement avec elle, s’il ne repose que sur cette image.
+?! La vidéo peut-elle servir ? Le licenciement peut-il réussir ? Quelle procédure conseillez-vous ?
+> **La vidéo.** Un moyen de contrôle doit être justifié, proportionné et porté à la connaissance des salariés et du CSE. Un vestiaire touche à l’intimité : la caméra est illicite. Le juge peut admettre une preuve illicite si elle est indispensable et si l’atteinte est proportionnée au but.
+> **Application.** Il existe un témoin direct, et l’on pouvait contrôler la sortie. La vidéo n’est pas indispensable, et l’atteinte est forte. Elle sera probablement écartée.
+> **Le licenciement.** L’employeur doit prouver la faute grave. Le témoignage, daté et précis, est une preuve licite. Un vol peut être une faute grave même pour une petite valeur ; le juge regardera l’ancienneté et le passé d’Oscar.
+> **La procédure.** Mise à pied conservatoire tout de suite, convocation avec un délai de cinq jours ouvrables, entretien, lettre au moins deux jours ouvrables après et au plus un mois après, avec les faits, la date et l’heure. Fonder la lettre sur le témoignage, pas sur la vidéo. Retirer la caméra le jour même.
 
-## Dossier 4 : trois postes en moins
+## Dossier 4 : trois postes en moins (5 points)
 
-Le rayon mobilier baisse depuis trois trimestres. Claire veut supprimer trois postes.
+Le rayon mobilier perd 30 % de son chiffre d’affaires depuis trois trimestres. Celui de **toute** la jardinerie a évolué ainsi : − 1 %, + 2 %, − 1 %. Claire veut supprimer trois postes de vendeur sur cinq. Elle a choisi « les moins souriants ».
 
 | Vendeur | Ancienneté | Enfants à charge | Points |
 | Paul | 9 ans | 2 | 15 |
@@ -14126,70 +18303,200 @@ Le rayon mobilier baisse depuis trois trimestres. Claire veut supprimer trois po
 | Léna | 1 an | 3 | 9 |
 | Oscar | 2 ans | 0 | 5 |
 
-?! Le motif est-il fondé ? Quelle procédure suivre ? Qui est concerné ?
-> **Motif.** De 50 à 299 salariés, une baisse significative du chiffre d’affaires pendant trois trimestres consécutifs caractérise la difficulté. Elle s’apprécie au niveau de l’entreprise, et du secteur du groupe s’il existe. Une baisse limitée à un seul rayon ne suffit donc pas forcément : il faut regarder toute la jardinerie.
-> **Avant.** L’employeur doit adapter et reclasser, avec des offres écrites et précises.
-> **Procédure.** De deux à neuf licenciements sur 30 jours : consultation du CSE, entretiens individuels, information de l’administration, proposition du contrat de sécurisation professionnelle, lettres motivées. Pas de plan de sauvegarde.
-> **Personnes.** Les moins protégés ont le moins de points : Oscar (5), Rita (8) et Léna (9).
+?! Le motif est-il fondé ? Si la baisse avait touché toute l’entreprise, qui serait concerné et selon quelle procédure ?
+> **Le motif.** De 50 à 299 salariés, une baisse significative du chiffre d’affaires pendant trois trimestres consécutifs caractérise la difficulté. Elle s’apprécie au niveau de l’**entreprise**, puisqu’il n’y a pas de groupe. Ici, le chiffre d’affaires total est stable. La baisse d’un rayon ne suffit pas. Claire devrait démontrer qu’une réorganisation est nécessaire pour sauver la compétitivité, ce que rien ne montre.
+> **Conclusion.** En l’état, les licenciements seraient sans cause réelle et sérieuse.
+> **Dans l’autre hypothèse, avant.** Adapter, former, reclasser, avec des offres écrites et précises.
+> **Les personnes.** « Les moins souriants » n’est pas un critère. L’ordre tient compte des charges de famille, de l’ancienneté, des difficultés à retrouver un emploi et des qualités professionnelles mesurées. Les moins protégés ont le moins de points : Oscar (5), Rita (8), Léna (9).
+> **La procédure.** De deux à neuf licenciements sur trente jours : consultation du CSE, convocations, entretiens, information sur l’accompagnement, lettres motivées sept jours ouvrables au moins après l’entretien, information de l’administration dans les huit jours. Pas de plan de sauvegarde.
 
-## Dossier 5 : la protection sociale
+## Dossier 5 : la chute de Youssef (4 points)
 
-Youssef se blesse au dos en soulevant un sac de terreau, à 23 heures, seul. Il prévient le lendemain matin. Son chef refuse de déclarer : « Personne n’a rien vu. »
+Youssef se blesse au dos en soulevant un sac de terreau, à 23 heures, seul. Il prévient le lendemain matin. Son chef refuse de déclarer : « Personne n’a rien vu. » Dans le document unique, une ligne ajoutée l’an dernier à la demande du CSE signale : « port de charges la nuit, travail isolé, action à prévoir ». Rien n’a été fait.
 
-?! Rédigez la note que Bilal adresse au chef.
+?! Rédigez la note que Bilal adresse au chef. Puis expliquez à Claire le risque d’une faute inexcusable.
 > **Objet :** déclaration de l’accident de Youssef.
-> **Règle.** Un accident au temps et au lieu du travail est présumé professionnel. L’employeur le déclare dans les 48 heures. Il peut joindre des réserves motivées, dans les dix jours.
-> **Application.** Youssef était à son poste, à son horaire. Il a prévenu dans la journée. L’absence de témoin n’empêche pas la déclaration : c’est à la caisse de décider.
-> **Conséquences.** Ne pas déclarer expose à une sanction et prive le salarié d’indemnités sans carence. Le contrat est protégé pendant l’arrêt.
-> **Conseil.** Déclarer aujourd’hui, remettre la feuille d’accident, et revoir le document unique : port de charges, travail isolé la nuit.
+> **Règle.** Un accident au temps et au lieu du travail est présumé professionnel. L’employeur le déclare à la caisse dans les 48 heures. Il peut joindre des réserves motivées, dans les dix jours.
+> **Application.** Youssef était à son poste, à son horaire. Il a prévenu dans les 24 heures. L’absence de témoin n’empêche pas la déclaration : c’est à la caisse de décider.
+> **Conséquences.** Ne pas déclarer expose à une amende et prive le salarié d’indemnités sans carence. Son contrat est protégé pendant l’arrêt.
+> **La faute inexcusable.** Elle existe quand l’employeur avait ou aurait dû avoir conscience du danger et n’a pas pris les mesures nécessaires. Ici, le danger était écrit, et le CSE l’avait signalé : la loi présume alors la faute. Youssef pourrait obtenir une indemnisation plus forte, que la caisse réclamerait à la jardinerie.
+> **Conseil.** Déclarer aujourd’hui, remettre la feuille d’accident, puis agir : diable de transport, sacs moins lourds, interdiction de porter seul la nuit.
 
 !retenir Dans chaque dossier, la même musique : la règle complète, chaque condition vérifiée, puis un conseil utile.
 
-# Le carnet des repères | 5
+# Second sujet : les Cycles Courlis | 5
 
-Deux pages à relire la veille. Le reste, vous le savez déjà.
+Un autre jour, une autre entreprise. Réglez votre minuteur sur trois heures.
+
+!scene [Le contexte] Les **Cycles Courlis** fabriquent des vélos-cargos à Vannes. La société emploie **118 salariés** depuis six ans. Elle relève d’une convention de branche étendue. Son directeur, Goran, est ingénieur. « Je connais les roulements, pas les règlements », dit-il à Anouk, la nouvelle responsable des ressources humaines. Vous êtes son assistant.
+
+| Dossier | Thème | Points |
+| 1 | Le livreur et les contrats courts | 5 |
+| 2 | La prime, le forfait et la participation | 6 |
+| 3 | Les élections et l’accord | 4 |
+| 4 | Le départ de Solène | 3 |
+| 5 | Une décision à commenter | 2 |
+
+## Dossier 1 : le livreur et les contrats courts (5 points)
+
+**Document 1.** Djibril livre des vélos depuis quatorze mois. Il est inscrit comme micro-entrepreneur. La société lui fournit la camionnette et une application qui fixe l’ordre des livraisons, enregistre sa position et lui attribue des « étoiles ». Sous trois étoiles, le compte est suspendu une semaine. Il n’a pas d’autre client : « pas le temps ». Il facture 1 900 € par mois.
+
+**Document 2.** Mélina a signé un CDD de six mois, du 1er juillet au 31 décembre 2026, « pour accroissement temporaire d’activité : commande exceptionnelle de 300 vélos de la ville de Quimper ». Salaire : 2 000 € brut. Le contrat est écrit et remis le jour même. Le 1er janvier 2027, elle signe un second CDD de quatre mois sur le même poste, avec le même motif. La commande a été livrée le 15 décembre.
+
+?! **Question 1.** Djibril peut-il obtenir la requalification de sa relation en contrat de travail ? Quelles seraient les conséquences ?
+> **Problème.** Un travailleur inscrit comme indépendant peut-il être reconnu salarié ?
+> **Règle.** Le contrat de travail suppose une prestation, une rémunération et un lien de subordination : pouvoir de donner des ordres, de contrôler, de sanctionner. L’inscription à un registre crée une présomption d’indépendance, que les faits peuvent renverser. Le nom choisi par les parties ne lie pas le juge.
+> **Application.** Djibril livre et reçoit 1 900 € par mois. Les ordres : l’application fixe la tournée. Le contrôle : elle suit sa position. La sanction : une semaine de suspension sous trois étoiles. S’y ajoutent la camionnette fournie et un client unique.
+> **Conclusion.** Le lien de subordination est établi : la relation est un contrat de travail depuis quatorze mois.
+> **Conséquences.** Congés payés, heures supplémentaires, rappel de salaire selon la branche. Si la relation est rompue, les règles du licenciement s’appliquent. L’Urssaf peut réclamer les cotisations, et une dissimulation volontaire coûterait six mois de salaire à la société en cas de rupture, en plus des sanctions pénales.
+
+?! **Question 2.** Les deux contrats de Mélina sont-ils réguliers ? Que lui doit-on au 31 décembre 2026, congés mis à part ?
+> **Premier contrat.** Le motif, une commande exceptionnelle, est précis et temporaire. L’écrit est remis à temps. La durée est sous 18 mois. Il est régulier.
+> **Second contrat.** La commande est livrée depuis le 15 décembre : le motif n’existe plus. De plus, sur le même poste, il fallait attendre un tiers de la durée du premier contrat, soit environ deux mois, pour un nouveau CDD d’accroissement.
+> **Conclusion.** Le second contrat peut être requalifié en CDI, avec une indemnité d’au moins un mois de salaire.
+> **Au 31 décembre.** L’indemnité de fin de contrat vaut 10 % des salaires bruts : 6 × 2 000 × 10 % = **1 200 €**. Elle reste acquise même si le contrat suivant est requalifié.
+
+## Dossier 2 : la prime, le forfait et la participation (6 points)
+
+**Document 3.** Contrat de Tristan, technicien, agent de maîtrise : « Prime annuelle de 3 000 € si les objectifs fixés par la direction sont atteints. » Les objectifs de 2026 lui ont été remis le 2 février 2026 : réduire de 5 % les pannes en atelier. Il a réussi à 4 %. L’année précédente, l’équipe avait gagné 4,5 %. La machine principale a été arrêtée deux mois par décision de Goran.
+
+**Document 4.** Accord d’entreprise, article 7 : « Le forfait de 218 jours est ouvert aux cadres et aux agents de maîtrise dont la durée du travail ne peut être prédéterminée et qui disposent d’une réelle autonomie. Un document mensuel suit les jours et les repos. Un entretien a lieu deux fois par an sur la charge. Une alerte est traitée sous huit jours. » Tristan suit les horaires de l’atelier, de 7 h 30 à 15 h 30, mais a signé un forfait en jours en 2024.
+
+**Document 5.** Bénéfice de 2026 : 640 000 €. Aucun accord de participation n’a jamais été signé.
+
+?! **Question 3.** Tristan peut-il réclamer sa prime ?
+> **Règle.** Quand le contrat le prévoit, l’employeur fixe seul les objectifs. Ils doivent être réalistes, rédigés en français et portés à la connaissance du salarié en début de période. L’employeur doit donner les moyens de les atteindre et agir de bonne foi.
+> **Application.** Annoncés le 2 février, ils sont connus en début d’exercice : c’est tardif, mais défendable. Un objectif de 5 % est proche des 4,5 % de l’année passée : il est réaliste. Mais la machine principale a été arrêtée deux mois par décision de la direction. Tristan n’a pas eu les moyens normaux d’y arriver, et il a tout de même obtenu 4 %.
+> **Conclusion.** Il a de bons arguments pour obtenir la prime : l’échec vient d’une décision de l’employeur. Le juge appréciera, et peut en fixer le montant.
+
+?! **Question 4.** Le forfait en jours de Tristan est-il valable ? Que risque la société ?
+> **Règle.** Le forfait en jours exige un accord collectif qui garantit des durées raisonnables et des repos, une convention écrite, et un salarié autonome dont la durée du travail ne peut être fixée d’avance. Les non-cadres peuvent être concernés à cette condition.
+> **Application.** L’accord organise un suivi mensuel, deux entretiens et une alerte : il paraît assez protecteur. L’écrit existe. Mais Tristan suit les horaires de l’atelier. Son temps de travail est connu d’avance : il n’est pas autonome.
+> **Conclusion.** Le forfait est nul. Il relève des 35 heures. De 7 h 30 à 15 h 30, avec une pause à vérifier, il fait jusqu’à 40 heures par semaine. Il peut réclamer les heures supplémentaires sur trois ans, et devra rendre les jours de repos liés au forfait.
+
+?! **Question 5.** Goran dit : « La participation ? On verra quand les syndicats la demanderont. » Que lui répondez-vous ? Faut-il signer un accord ?
+> **Règle.** La participation est obligatoire dès que l’entreprise emploie au moins 50 salariés pendant cinq années civiles consécutives et réalise un bénéfice suffisant.
+> **Application.** 118 salariés depuis six ans, 640 000 € de bénéfice : la condition d’effectif est remplie, et une réserve est probablement due. Personne n’a besoin de la demander.
+> **Accord ou régime d’autorité.** Sans accord dans l’année qui suit la fin de l’exercice, le régime d’autorité s’applique : formule légale, blocage de huit ans. Un accord permet un blocage de cinq ans, une répartition choisie et une formule plus favorable.
+> **Conseil.** Ouvrir tout de suite la négociation. L’accord peut être signé avec les délégués syndicaux, avec le CSE à la majorité, ou approuvé par deux tiers du personnel.
+
+## Dossier 3 : les élections et l’accord (4 points)
+
+**Document 6.** Premier tour des titulaires : inscrits 118, votants 71, suffrages exprimés 68. Le Moyeu : 31 voix. La Roue libre : 20 voix. Le Guidon : 11 voix. La Selle : 6 voix. Le Moyeu et le Guidon ont signé un accord qui porte la majoration des heures supplémentaires à 15 %, alors que la branche prévoit 25 %.
+
+?! **Question 6.** Un second tour était-il nécessaire ? Quels syndicats sont représentatifs ? L’accord est-il valable et s’applique-t-il malgré la branche ?
+> **Le second tour.** Il a lieu si les votants sont moins de la moitié des inscrits. La moitié de 118 est 59. Avec 68 suffrages valables, le quorum est atteint. Un second tour n’est utile que s’il reste des sièges.
+> **La représentativité.** Il faut 10 % des suffrages exprimés au premier tour, entre autres critères. Moyeu : 31 ÷ 68 = 45,6 %. Roue libre : 29,4 %. Guidon : 16,2 %. Selle : 8,8 %. La Selle n’est pas représentative.
+> **La majorité.** On ne garde que les voix des syndicats représentatifs : 31 + 20 + 11 = 62. Moyeu et Guidon : 42 ÷ 62 = **67,7 %**. C’est plus de 50 % : l’accord est valable, une fois déposé.
+> **La branche.** La majoration des heures supplémentaires appartient au bloc 3 : l’accord d’entreprise l’emporte, même moins favorable. Le minimum légal de 10 % est respecté.
+> **Conclusion.** Les heures supplémentaires sont majorées de 15 %, sauf contrat plus favorable.
+
+## Dossier 4 : le départ de Solène (3 points)
+
+**Document 7.** Solène, soudeuse, 2 350 € brut, 11 ans d’ancienneté, a été brûlée à la main par un poste défectueux. Après sept mois d’arrêt pour accident du travail, le médecin du travail l’a déclarée « inapte à la soudure, apte à un travail de contrôle ou de bureau ». Un poste de contrôleuse est vacant. Anouk n’en a pas parlé, car il est payé 80 € de moins. Six semaines ont passé, Solène ne touche rien.
+
+?! **Question 7.** Quelles sont les obligations de la société ? À combien aurait droit Solène en cas de licenciement régulier pour inaptitude ?
+> **Le reclassement.** L’employeur doit proposer un emploi adapté aux conclusions du médecin, après avis du CSE. Un poste de contrôle correspond exactement. Il doit être proposé par écrit, même moins payé : c’est à Solène de choisir. Licencier sans l’avoir proposé serait sans cause réelle et sérieuse, avec au moins six mois de salaire puisque l’origine est professionnelle.
+> **Le salaire.** Un mois après l’avis, l’employeur reprend le paiement du salaire s’il n’a ni reclassé ni licencié. Il doit donc déjà deux semaines.
+> **Le calcul.** Indemnité légale : 2 350 × 1/4 × 10 = 5 875 €, plus 2 350 × 1/3 × 1 = 783,33 €, soit 6 658,33 €. Origine professionnelle : le double, **13 316,67 €**. S’ajoute une somme égale à deux mois de préavis : 4 700 €.
+> **À surveiller.** Le poste était défectueux. Si la société le savait ou devait le savoir, Solène peut aussi demander la reconnaissance d’une faute inexcusable.
+
+## Dossier 5 : une décision à commenter (2 points)
+
+**Document 8.** Extrait d’une décision **inventée pour l’exercice** : « La cour d’appel, qui a constaté que la salariée produisait un tableau de ses heures établi pour les besoins du procès, et que l’employeur ne versait aucun relevé, ne pouvait rejeter la demande au motif que ce tableau n’était pas confirmé par des témoins. »
+
+?! **Question 8.** Expliquez le raisonnement et la portée de cette décision pour les Cycles Courlis.
+> **Les faits et la question.** Une salariée réclame des heures supplémentaires avec un tableau fait après coup. La cour d’appel a refusé, faute de témoins. La question : que doit apporter le salarié ?
+> **Le raisonnement.** La preuve des heures est partagée. Le salarié présente des éléments assez précis pour permettre à l’employeur de répondre. L’employeur, qui doit contrôler le temps de travail, fournit les siens. En exigeant des témoins, la cour a fait peser toute la preuve sur la salariée.
+> **La portée.** La décision confirme une règle constante : un tableau établi pour le procès peut suffire s’il est précis.
+> **Pour l’entreprise.** Il faut tenir un relevé fiable pour chaque salarié, en particulier pour Tristan, dont le forfait risque de tomber.
+
+!retenir Huit questions, un seul geste : règle, conditions, faits, réponse. Comptez maintenant vos points, puis relisez les chapitres des deux questions les plus faibles.
+
+# La fiche de la veille | 5
+
+Quelques pages à relire la veille, avec un thé. Le reste, vous le savez déjà.
 
 ## Les effectifs
 
 | Salariés | Ce qui devient obligatoire |
-| 1 | Document unique, affichage, déclaration d’embauche |
+| 1 | Document unique, déclaration d’embauche, complémentaire santé |
 | 11 | CSE, mise à jour annuelle du document unique |
-| 50 | Règlement intérieur, participation, consultations, délégué syndical possible, index d’égalité |
-| 250 | Référent contre le harcèlement sexuel dans l’entreprise |
+| 20 | 6 % de travailleurs handicapés |
+| 50 | Règlement intérieur, consultations du CSE, BDESE, index d’égalité, délégué syndical possible, participation après cinq ans, plan de sauvegarde dès dix licenciements |
+| 250 | Référent contre le harcèlement sexuel choisi par l’employeur |
 | 300 | Commission santé et sécurité, négociation sur les emplois |
-| 1 000 | Congé de reclassement au lieu du contrat de sécurisation |
+| 1 000 | Congé de reclassement |
 
 ## Les délais
 
 | Délai | Pour quoi ? |
 | 24 heures à 1 mois | Prévenir avant la fin d’un essai |
-| 48 heures | Déclarer un accident du travail |
+| 48 heures | Déclarer un accident du travail ; envoyer un arrêt maladie |
 | 2 jours ouvrables | Entre l’entretien et la lettre |
 | 5 jours ouvrables | Entre la convocation et l’entretien |
+| 7 jours ouvrables | Entre l’entretien et la lettre, licenciement économique |
 | 15 jours calendaires | Se rétracter d’une rupture conventionnelle |
-| 1 mois | Refuser une modification pour motif économique |
-| 2 mois | Agir contre une faute, saisir la commission de recours amiable |
+| 1 mois | Notifier une sanction ; répondre à une modification économique ; avis du CSE ; reprise du salaire après une inaptitude |
+| 2 mois | Agir contre une faute ; saisir la commission de recours amiable |
 | 12 mois | Contester une rupture |
-| 3 ans | Réclamer un salaire |
+| 15 mois | Survie d’un accord dénoncé ; report des congés après une maladie |
+| 2, 3 et 5 ans | Exécution du contrat ; salaires ; discrimination et harcèlement |
 
 ## Les nombres
 
-- SMIC : 12,51 € de l’heure, depuis le 1er décembre 2026.
-- Temps de travail : 10 heures, 48 heures, 44 heures en moyenne.
-- Heures supplémentaires : 25 % puis 50 %, 10 % au moins avec un accord.
-- Congés : 2,5 jours par mois, 2 en cas de maladie.
-- Indemnité de licenciement : 1/4, puis 1/3 après dix ans.
-- CDD : 18 mois, deux renouvellements, 10 %.
-- Temps partiel : 24 heures, 10 % puis 25 %.
+| Sujet | À retenir |
+| SMIC | 12,51 € de l’heure, 1 897,35 € par mois, depuis le 1er décembre 2026 |
+| Plafond de la sécurité sociale 2027 | 48 900 € par an, 4 075 € par mois |
+| Temps de travail | 10 heures, 48 heures, 44 heures en moyenne ; repos de 11 et 35 heures |
+| Heures supplémentaires | 25 % puis 50 %, 10 % au moins avec un accord ; contingent de 220 heures |
+| Congés | 2,5 jours par mois, 2 en cas de maladie |
+| Essai en CDI | 2, 3 et 4 mois |
+| Indemnité de licenciement | 1/4, puis 1/3 après dix ans |
+| Barème | 3 mois au moins dès deux ans, 20 mois au plus |
+| CDD | 18 mois, deux renouvellements, 10 % |
+| Temps partiel | 24 heures ; 10 % puis 25 % |
+| Forfait en jours | 218 jours |
+| Accident du travail | 60 %, puis 80 % après 28 jours |
+| Activité partielle | 60 % pour le salarié, 36 % rendus à l’employeur |
+| Chômage | 6 mois de travail sur 24 ; 18, 22,5 ou 27 mois au plus |
 
-## Les six erreurs qui coûtent cher
+## Les conditions à réciter
+
+%matrice Quatre listes qui rapportent : Contrat de travail = Travail, rémunération, subordination > Non-concurrence = Intérêt, temps et espace, emploi, contrepartie > Usage = Général, constant, fixe > Grève = Collective, concertée, totale, professionnelle
+
+- **Représentativité** : sept critères, dont 10 % au premier tour.
+- **Accord d’entreprise** : plus de 50 %, ou plus de 30 % et un vote.
+- **Forfait en jours** : autonomie, accord, écrit, suivi.
+- **Licenciement économique** : cause, effet sur l’emploi, adaptation, reclassement, ordre.
+- **Faute inexcusable** : conscience du danger, absence de mesures.
+- **Transfert** : entité économique autonome, identité gardée, activité poursuivie.
+- **Preuve illicite** : indispensable et proportionnée.
+
+## Ce qui est nouveau
+
+| Depuis | Changement |
+| 10 septembre 2025 | Les jours de congé comptent pour les heures supplémentaires de la semaine |
+| 24 octobre 2025 | Entretien de parcours tous les quatre ans ; plus de limite de mandats au CSE |
+| 1er mars 2026 | 50 € pour saisir les prud’hommes |
+| 26 mai 2026 | Le règlement intérieur n’est plus déposé aux prud’hommes |
+| 27 juin 2026 | Amende administrative si le document unique manque |
+| 1er juillet 2026 | Congé supplémentaire de naissance |
+| 1er septembre 2026 | Nouveau calendrier des retraites ; chômage plus court après une rupture conventionnelle ; arrêts maladie limités à 31 jours |
+| 1er novembre 2026 | Incapacité permanente en deux parts ; plafond plus bas pour les indemnités d’accident |
+
+Trois règles étaient encore en attente fin décembre 2026 : la transparence des salaires, le régime des indemnités de rupture en 2027, la suite du contrat de sécurisation professionnelle. Une minute de vérification sur service-public.gouv.fr vaut un point.
+
+## Les huit erreurs qui coûtent cher
 
 1. Répondre « oui » ou « non » sans règle.
 2. Oublier la moitié des conditions.
-3. Confondre CSE et délégué syndical.
+3. Confondre le CSE et le délégué syndical.
 4. Appliquer la règle la plus favorable entre branche et entreprise, alors que le bloc 3 dit autre chose.
 5. Confondre jours ouvrables, ouvrés et calendaires.
-6. Laisser de côté la question de protection sociale.
+6. Compter les voix du second tour.
+7. Confondre un licenciement **nul** et un licenciement **sans cause**.
+8. Laisser de côté la question de protection sociale.
 
 ## Une phrase pour chaque début
 
@@ -14204,11 +18511,11 @@ Deux pages à relire la veille. Le reste, vous le savez déjà.
 + Vérifier le seuil : à 48 salariés, elle n’est pas obligatoire
 ~ Calculer la participation
 ~ Demander le bénéfice
-> Le seuil est de 50 salariés. L’entreprise peut toutefois choisir un dispositif, et de 11 à 49 salariés, certaines doivent en mettre un en place.
+> Le seuil est de 50 salariés pendant cinq ans. L’entreprise peut toutefois choisir un dispositif, et de 11 à 49 salariés, celles qui font un bénéfice régulier doivent en mettre un en place.
 
 !exemple [La copie qui respire] Une idée par paragraphe. La règle soulignée. Un trait entre deux dossiers. Le correcteur lit des dizaines de copies par jour. Celle qui respire lui fait du bien, et il le rend.
 
-!retenir Le droit social n’est pas une liste. C’est une question posée cent fois : comment protéger sans empêcher de travailler ?`,"dcg-ue-4-droit-fiscal":`# Pourquoi payons-nous des impôts ? | 1
+!retenir Le droit social n’est pas une liste. C’est une question posée cent fois : comment protéger sans empêcher de travailler ? Dormez bien.`,"dcg-ue-4-droit-fiscal":`# Pourquoi payons-nous des impôts ? | 1
 
 Un matin, une rue est réparée. Une ambulance arrive en huit minutes. Une école ouvre ses portes. Personne ne sort sa carte bancaire. Pourtant, quelqu’un a payé. L’impôt, c’est cela : une caisse commune, remplie selon des règles que chacun peut lire. Le métier du fiscaliste commence ici : connaître les règles, et les appliquer sans en ajouter ni en cacher.
 
