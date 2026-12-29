@@ -13637,15 +13637,15 @@ Si vous savez dire cela simplement, vous savez aussi l’écrire en débit et en
 
 Au Grand Hôtel de la Source, à Vichy, une chambre vide ne fait pas de bruit. Elle ne se plaint pas. Elle ne tombe pas en panne. Et pourtant, c’est elle qui coûte le plus cher de la maison. Mila, la nouvelle contrôleuse de gestion, la salue chaque matin.
 
-!attention [Programme 2027] Ce livre suit le programme du DCG applicable depuis la rentrée 2026. Certaines notions des anciens manuels, comme la loi de Poisson, le diagramme de Gantt ou les moyennes mobiles, n’y figurent plus. Les chiffres de l’hôtel sont inventés pour l’exercice.
+!attention [Programme 2027] Ce livre suit le programme du DCG applicable depuis la rentrée 2026. Certaines notions des anciens manuels n’y figurent plus : la loi de Poisson, le diagramme de Gantt, les moyennes mobiles, la méthode du simplexe. Les entreprises et leurs chiffres sont inventés.
 
 ## Une nuit ne se met pas au frigo
 
-Une usine peut stocker ses vélos. Un hôtel ne peut pas stocker une nuit. Celle d’hier est perdue pour toujours. C’est ce qui rend le contrôle de gestion d’un service si particulier.
+Une usine peut stocker ses savons. Un hôtel ne peut pas stocker une nuit. Celle d’hier est perdue pour toujours. C’est ce qui rend le contrôle de gestion d’un service si particulier.
 
 - On fabrique et on vend **au même moment**.
 - Le client participe : il attend, il râle, il félicite.
-- L’essentiel des charges est **fixe** : que l’hôtel soit plein ou vide, il faut le chauffer.
+- L’essentiel des charges est **fixe** : plein ou vide, l’hôtel se chauffe.
 
 ## Trois chiffres pour prendre le pouls
 
@@ -13664,17 +13664,75 @@ Le troisième est le plus malin. Il baisse si l’hôtel est vide, et aussi si l
 ~ On ne peut pas comparer
 > 90 % × 72 = 64,80 €. Un hôtel plein peut gagner moins qu’un hôtel calme.
 
+## Que fait un contrôleur de gestion ?
+
+Le mot « contrôle » fait penser à un policier. En anglais, « to control » veut dire **maîtriser**, comme on maîtrise un vélo. Le **contrôle de gestion** aide les responsables à atteindre leurs objectifs avec les moyens dont ils disposent.
+
+%flux Le métier en une boucle : On fixe un objectif > On prévoit les moyens > On agit > On mesure > On comprend l’écart > On corrige
+
+Mila n’a pas de pouvoir sur la cuisine, le ménage ou le spa. Elle éclaire ceux qui décident.
+
 ## Ce que Mila fait de ses journées
 
 %barres Une semaine de Mila : Comprendre et expliquer 40 % > Rassembler les données 25 % > Réunions avec les équipes 25 % > Urgences du directeur 10 %
 
 Il y a dix ans, la deuxième barre était la plus grande. Les outils ont pris une partie du travail. Il reste ce qu’aucun logiciel ne fait : descendre en cuisine et demander pourquoi.
 
+## Les personnages de ce livre
+
+| Qui ? | Quoi ? |
+| **Mila** | Contrôleuse de gestion du groupe Auber |
+| **M. Auber** | Directeur, adore les idées, déteste attendre |
+| **Josiane** | Gouvernante, sait plier un drap en quatre secondes |
+| **Ravi** | Chef de cuisine, n’aime pas les tableaux |
+| **Tiago** | Réceptionniste, dit oui à tout le monde |
+| **Nadège** | Directrice de la **Savonnerie Auber**, la petite usine du groupe |
+
+L’hôtel montre le contrôle de gestion d’un **service**. La savonnerie montre celui d’une **industrie**. L’examen aime les deux.
+
+?! Un café de quartier a 30 places assises et ouvre dix heures par jour. Hier, il a servi 120 clients, restés en moyenne une heure, pour 900 €. Proposez trois indicateurs inspirés de l’hôtel et calculez-les. Que remarquez-vous ?
+> **Capacité.** 30 places × 10 heures = 300 heures de place.
+> **Taux d’occupation.** 120 ÷ 300 = 40 %.
+> **Dépense moyenne.** 900 ÷ 120 = 7,50 €.
+> **Revenu par heure de place disponible.** 900 ÷ 300 = 3 €.
+> **Remarque.** Les places sont souvent vides. Attirer du monde l’après-midi rapporterait plus que d’augmenter le prix du café.
+
+= Contrôle de gestion : Démarche qui aide les responsables à atteindre leurs objectifs avec les bons moyens.
+= Taux d’occupation : Part des chambres vendues sur les chambres disponibles.
+= Revenu par chambre disponible : Recette des chambres divisée par toutes les chambres, vides ou pleines.
+
 !retenir Le contrôle de gestion transforme un chiffre en question, une question en décision, et une décision en résultat à vérifier.
 
-# Ravi n’aime pas les tableaux | 1
+# Copilote, pas gendarme | 1
 
-Ravi, le chef de cuisine, a accueilli Mila avec une phrase aimable : « Vous venez compter mes carottes ? » Trois mois plus tard, il l’appelle avant de changer la carte. Voici comment.
+Ravi, le chef de cuisine, a accueilli Mila avec une phrase aimable : « Vous venez compter mes carottes ? » Trois mois plus tard, il l’appelle avant de changer la carte. Entre les deux, il a compris qu’elle n’était pas là pour le surveiller.
+
+## Trois étages de contrôle
+
+%pyramide Du plus lointain au plus proche : Contrôle stratégique, où allons-nous dans cinq ans ? > Contrôle de gestion, atteindrons-nous l’objectif de l’année ? > Contrôle opérationnel, la chambre 27 est-elle prête ?
+
+| Étage | Horizon | Exemple à l’hôtel |
+| **Stratégique** | Plusieurs années | Faut-il ouvrir un deuxième hôtel ? |
+| **De gestion** | L’année, le mois | Le restaurant tiendra-t-il son budget ? |
+| **Opérationnel** | Le jour, l’heure | Le linge arrive-t-il avant midi ? |
+
+Le contrôle de gestion fait l’**ascenseur** : il traduit la stratégie en objectifs concrets, et fait remonter les problèmes du terrain.
+
+## Les cousins que l’on confond
+
+| Métier | Sa question | Son moment |
+| **Contrôle de gestion** | Avance-t-on vers l’objectif ? | Tout le temps |
+| **Contrôle interne** | Les règles protègent-elles la maison ? | Tout le temps |
+| **Audit interne** | Le contrôle interne marche-t-il ? | De temps en temps |
+| **Audit externe** | Les comptes sont-ils justes ? | Une fois par an |
+
+Exemple avec la caisse du restaurant. Le contrôle **interne** exige deux signatures pour vider la caisse. L’**audit** vérifie que les deux signatures existent vraiment. Le contrôle de **gestion** demande pourquoi le ticket moyen a baissé.
+
+? Un chef de service a signé seul un achat de 20 000 €, alors que la règle demande deux signatures. Quel contrôle a échoué ?
++ Le contrôle interne
+~ Le contrôle de gestion
+~ L’audit externe
+> La règle existait, mais rien n’a empêché de la contourner. L’audit interne proposera de bloquer le paiement sans la deuxième signature.
 
 ## Trois manières de contrôler
 
@@ -13685,6 +13743,17 @@ Ravi, le chef de cuisine, a accueilli Mila avec une phrase aimable : « Vous ven
 
 En cuisine, Mila suit la marge et les pertes. L’hygiène suit des règles strictes. Et la générosité des assiettes repose sur la confiance.
 
+## Où ranger le contrôleur ?
+
+| Place dans l’entreprise | Avantage | Risque |
+| Près du **directeur général** | Neutre, écouté | Vu comme l’œil du patron |
+| Dans la **direction financière** | Données proches, langage commun | Enfermé dans les chiffres |
+| Au milieu des **équipes** | Connaît le terrain | Peut perdre sa distance |
+
+Dans une grande entreprise, on combine : un contrôleur central et des contrôleurs dans chaque division. Ces derniers ont deux chefs, un sur place et un au siège. C’est pratique, et parfois inconfortable.
+
+Dans une petite entreprise, le métier existe sans le nom : c’est souvent le comptable, ou l’expert-comptable, qui prépare le budget et suit la marge.
+
 ## Le même métier ailleurs
 
 ?! Trois amis de Mila font le même métier. Proposez à chacun deux indicateurs vraiment utiles. A : une piscine municipale. B : une association qui livre des repas aux personnes âgées. C : un petit cabinet comptable qui conseille des artisans.
@@ -13693,9 +13762,62 @@ En cuisine, Mila suit la marge et les pertes. L’hygiène suit des règles stri
 > **C, le cabinet.** Pour l’artisan : la trésorerie du mois prochain et la marge par chantier. Deux chiffres qu’il comprend en une minute.
 > **Le point commun.** On part de la mission, pas du logiciel.
 
-## Des données propres
+= Contrôle interne : Ensemble des règles qui protègent l’entreprise contre les erreurs et les fraudes.
+= Audit interne : Vérification, par une équipe de l’entreprise, que les règles existent et fonctionnent.
+= Contrôle stratégique : Suivi des grands choix de l’entreprise sur plusieurs années.
 
-Le logiciel de réservation dit 1 736 nuits. Celui du ménage dit 1 702. Lequel ment ? Aucun. Certaines nuits sont payées mais non dormies : le client a annulé trop tard.
+!retenir Le gendarme regarde le passé et punit. Le copilote regarde la route et prévient.
+
+# D’où viennent les chiffres ? | 1
+
+Le logiciel de réservation dit 1 736 nuits. Celui du ménage dit 1 702. Tiago accuse Josiane, Josiane accuse Tiago. Mila sourit : « Personne ne ment. Vous ne comptez pas la même chose. »
+
+## Deux comptabilités sous le même toit
+
+| | Comptabilité **financière** | Comptabilité **de gestion** |
+| Pour qui ? | Banques, associés, État | Les responsables de l’entreprise |
+| Obligatoire ? | Oui | Non |
+| Règles | Le plan comptable | Celles que l’entreprise choisit |
+| Classement | Par **nature** : salaires, énergie | Par **destination** : la nuit, le repas, le savon |
+| Rythme | Souvent l’année | Le mois, la semaine, le jour |
+| Regard | Le passé | Le passé pour préparer demain |
+
+Les deux partent des mêmes factures. La première demande « Combien a-t-on dépensé en électricité ? » La seconde : « Combien d’électricité dans une nuit ? »
+
+## Les charges qui changent de route
+
+Entre les deux comptabilités, trois retouches.
+
+| Retouche | Exemple | Effet |
+| Charge **non incorporable** | Une amende, un événement exceptionnel | On l’enlève des coûts |
+| Charge **supplétive** | Le travail du dirigeant non payé, la rémunération des capitaux propres | On l’ajoute, même si elle n’est pas dans les comptes |
+| Charge **calculée** autrement | Un amortissement selon l’usage réel et la valeur actuelle | On la remplace |
+
+La Savonnerie a 412 000 € de charges en comptabilité financière. Parmi elles, 4 000 € d’amende et 30 000 € d’amortissements. Pour les coûts, Nadège préfère compter 36 000 € d’usure et 12 000 € pour la rémunération des capitaux propres.
+
+412 000 − 4 000 + (36 000 − 30 000) + 12 000 = **426 000 €** de charges pour les coûts.
+
+? Pourquoi compter une rémunération pour des capitaux propres qui ne coûtent rien en comptabilité ?
++ L’argent des associés pourrait rapporter ailleurs : ne pas le compter ferait croire à une activité moins chère qu’elle ne l’est
+~ Pour payer moins d’impôt
+~ Parce que le plan comptable l’exige
+> C’est une question de comparaison. Deux usines, l’une endettée, l’autre non, doivent pouvoir comparer leurs coûts.
+
+## Au-delà de la comptabilité
+
+La plupart des réponses utiles viennent d’ailleurs.
+
+| Source | Ce qu’elle apprend |
+| Réservations | Qui vient, quand, à quel prix |
+| Planning des équipes | Heures prévues et faites |
+| Stocks | Quantités, pertes, ruptures |
+| Avis des clients | Ce qui plaît, ce qui fâche |
+| Compteurs d’eau et d’énergie | Consommation par étage, par jour |
+| Extérieur : météo, tourisme, concurrents | Ce qui explique le reste |
+
+## La bonne donnée au bon endroit
+
+Revenons aux nuits. Certaines sont payées mais pas dormies : le client a annulé trop tard. Donc 1 736 nuits **vendues** et 1 702 chambres **nettoyées**.
 
 ? Quel chiffre utiliser pour calculer le coût du ménage par chambre nettoyée ?
 + 1 702, les chambres vraiment nettoyées
@@ -13703,13 +13825,683 @@ Le logiciel de réservation dit 1 736 nuits. Celui du ménage dit 1 702. Lequel 
 ~ La moyenne des deux
 > On choisit la donnée qui correspond à la question. Une donnée exacte, utilisée au mauvais endroit, devient fausse.
 
-= Taux d’occupation : Part des chambres vendues sur les chambres disponibles.
+Une bonne donnée est :
 
-!retenir Avant de demander un chiffre à quelqu’un, offrez-lui-en un qui l’aide.
+- **exacte** : elle mesure bien ce qu’elle dit mesurer ;
+- **fraîche** : elle arrive avant la décision ;
+- **comparable** : même définition partout, mois après mois ;
+- **lisible** : on sait d’où elle vient ;
+- **juste assez chère** : elle ne coûte pas plus que ce qu’elle rapporte.
+
+!exemple [La température au dixième près] Un responsable demande un rapport quotidien, à l’unité près, sur les capsules de café. Il coûte une heure par jour, soit 6 000 € par an. Les pertes de capsules valent 400 €. Le rapport a été supprimé. Personne ne l’a remarqué.
+
+?! Une entreprise de livraison a 890 000 € de charges, dont 15 000 € liés à une tempête exceptionnelle, et 60 000 € d’amortissements sur des camions déjà vieux. Le dirigeant n’est pas payé ; un remplaçant coûterait 45 000 €. Pour l’usage réel des camions, on retient 74 000 €. Elle a fait 58 000 livraisons. Calculez les charges à retenir et le coût moyen d’une livraison. Comparez avec le calcul « brut ».
+> **Charges.** 890 000 − 15 000 + (74 000 − 60 000) + 45 000 = 934 000 €.
+> **Coût d’une livraison.** 934 000 ÷ 58 000 = 16,10 €.
+> **Calcul brut.** 890 000 ÷ 58 000 = 15,34 €.
+> **La phrase.** En oubliant le travail du dirigeant et l’usure réelle, on croit livrer 0,76 € moins cher. Un client facturé 15,80 € semblerait rentable, et ne l’est pas.
+
+= Comptabilité de gestion : Calculs libres, faits pour les responsables, afin de connaître les coûts et de décider.
+= Charge supplétive : Charge ajoutée dans les coûts, bien qu’elle n’existe pas en comptabilité financière.
+= Charge non incorporable : Charge laissée hors des coûts, car elle n’est pas liée à l’activité normale.
+
+!retenir Une donnée n’est ni bonne ni mauvaise. Elle répond, ou non, à la question posée.
+
+# Qui répond de quoi ? | 1
+
+Le 3 juin, le spa affiche une perte. M. Auber convoque Lila, sa responsable. « Mais c’est le siège qui a triplé mon loyer ! » répond-elle. M. Auber regarde Mila. Mila regarde ses chaussures. Peut-on juger quelqu’un sur ce qu’il ne décide pas ?
+
+## Le centre de responsabilité
+
+Un **centre de responsabilité** est une équipe avec un **chef**, des **objectifs**, des **moyens** et une part de liberté. On ne demande à chacun de répondre que de ce qu’il **contrôle**.
+
+| Type de centre | Il décide de… | On le juge sur… | À l’hôtel |
+| Centre de **coûts** | Ses dépenses, pour un travail mesurable | L’écart avec le coût prévu | Le ménage, la blanchisserie |
+| Centre de **dépenses discrétionnaires** | L’usage d’un budget, sans lien direct avec un volume | Le respect du budget **et** la qualité du service rendu | La communication, le siège |
+| Centre de **recettes** | Les ventes | Le chiffre d’affaires, les quantités | La réception, le service commercial |
+| Centre de **profit** | Les recettes **et** les dépenses | La marge, le résultat | Le restaurant, le spa |
+| Centre d’**investissement** | Tout, et aussi les achats durables | La rentabilité du capital | L’hôtel entier, la savonnerie |
+
+%flux Choisir le bon type : Décide-t-il de ses prix ? > Décide-t-il de ses dépenses ? > Décide-t-il de ses investissements ? > Trois oui, centre d’investissement
+
+## Le cas de Lila
+
+| Élément | Prévu | Réel | Lila le contrôle ? |
+| Recettes | 17 000 | 18 200 | Oui |
+| Produits et serviettes | 4 100 | 4 000 | Oui |
+| Salaires de l’équipe | 6 200 | 6 300 | Oui, en partie |
+| **Résultat contrôlable** | **6 700** | **7 900** | |
+| Loyer interne | 3 000 | 9 000 | Non |
+| **Résultat du centre** | **3 700** | **− 1 100** | |
+
+Lila a fait **mieux** que prévu : 1 200 € de plus. C’est la décision du siège qui a changé le résultat. Deux lignes, deux jugements : un pour la personne, un pour l’activité.
+
+? Pour décider si le spa mérite de rester ouvert, quel chiffre regarder ?
++ Un résultat qui tient compte de ce que le spa coûte vraiment à l’hôtel, loyer compris s’il pourrait servir à autre chose
+~ Seulement le résultat contrôlable de Lila
+~ Seulement ses recettes
+> On juge une personne sur ce qu’elle contrôle. On juge une activité sur tout ce qu’elle change.
+
+## Donner de la liberté
+
+Découper une entreprise en centres, c’est **décentraliser**.
+
+| Ce que l’on gagne | Ce que l’on risque |
+| Des décisions rapides, près du client | Chacun pour soi |
+| Des équipes motivées | Des services en double |
+| Un directeur libre pour la stratégie | Des querelles de prix entre collègues |
+
+Quatre conditions pour que cela marche : des objectifs **clairs**, des moyens **suffisants**, une information **partagée**, et le droit de se tromper une fois.
+
+!scene [Tiago] « Si j’accorde 10 % à un client fâché, c’est grave ? » Mila secoue la tête. « Tu as 200 € par mois pour ça. Utilise-les bien, et raconte-moi. » Tiago insiste : « Et si je dépasse ? » Elle sourit. « Alors tu me racontes avant. »
+
+?! Classez ces cinq équipes et proposez pour chacune un critère principal : un atelier de réparation interne ; une boutique d’un réseau, dont les prix sont imposés par le siège ; le service juridique ; une filiale étrangère qui choisit ses machines ; un magasin franchisé qui fixe ses prix et ses achats.
+> **Atelier.** Centre de coûts : coût d’une réparation, comparé au coût prévu, et délai.
+> **Boutique.** Elle ne fixe pas les prix, mais elle peut agir sur les quantités et sur ses frais : centre de recettes, ou de profit si elle gère son personnel. Critère : ventes et marge après frais propres.
+> **Service juridique.** Dépenses discrétionnaires : budget respecté, et satisfaction des services aidés.
+> **Filiale.** Centre d’investissement : rentabilité du capital utilisé.
+> **Magasin franchisé.** Centre de profit : marge et résultat.
+
+= Centre de responsabilité : Équipe avec un chef, des objectifs, des moyens et une part de liberté.
+= Centre de profit : Centre jugé sur la différence entre ses recettes et ses dépenses.
+= Centre de dépenses discrétionnaires : Centre qui reçoit un budget, sans lien simple entre l’argent dépensé et le travail rendu.
+= Contrôlabilité : Principe selon lequel on ne juge un responsable que sur ce qu’il peut changer.
+
+!retenir On juge une personne sur ce qu’elle décide, et une activité sur tout ce qu’elle provoque.
+
+# Le voyage d’un savon | 1
+
+Dans la boutique de l’hôtel, un savon à l’eau de source se vend 6 €. L’huile, la soude et le parfum valent 0,70 €. M. Auber se frotte les mains : « 5,30 € de bénéfice ! » Nadège lui propose de suivre le savon, de l’usine jusqu’à la baignoire.
+
+## La chaîne de valeur
+
+Une entreprise est une suite d’activités. Chacune **coûte** quelque chose, et chacune devrait **ajouter** quelque chose que le client accepte de payer. Cette idée, popularisée par Michael Porter, s’appelle la **chaîne de valeur**.
+
+| Activités **principales** | Activités de **soutien** |
+| Recevoir et ranger les matières | Direction, finance, qualité |
+| Fabriquer | Ressources humaines |
+| Livrer | Recherche et technologie |
+| Vendre et faire connaître | Achats |
+| Servir le client après l’achat | |
+
+## La facture du voyage
+
+| Étape | Coût par savon | Ce que le client y gagne |
+| Matières | 0,70 | Une peau douce |
+| Fabrication | 1,10 | Un savon régulier, sûr |
+| Emballage | 0,80 | Un joli cadeau |
+| Transport et stockage | 0,45 | Il le trouve sur place |
+| Vente et publicité | 1,05 | Il le connaît |
+| Réclamations, invendus | 0,30 | **Rien** |
+| Direction et soutien | 0,60 | Une entreprise qui dure |
+| **Total** | **5,00** | |
+
+Il reste 1 €, pas 5,30 €. Et une ligne attire l’œil : 0,30 € pour des réclamations. Le client ne paiera jamais de bon cœur pour nos erreurs.
+
+%barres Où part l’argent d’un savon à 6 € : Fabrication 18 % > Vente et publicité 18 % > Bénéfice 17 % > Emballage 13 % > Matières 12 % > Direction 10 % > Transport 7 % > Erreurs 5 %
+
+## À quoi sert cette carte ?
+
+Elle aide à répondre à trois questions.
+
+1. **Où sommes-nous meilleurs que les autres ?** Le savon plaît grâce à l’eau de source et à l’emballage. On protège ces deux étapes.
+2. **Où dépensons-nous sans que le client le voie ?** Les invendus, les doubles contrôles, les réunions à douze.
+3. **Que pourrait-on confier à un autre ?** Le transport, peut-être. La recette, sûrement pas.
+
+!attention [Des liens invisibles] Les étapes se tiennent par la main. Une huile moins chère coûte 0,05 € de moins, mais le savon casse au démoulage. Un euro gagné au début peut en coûter trois à la fin.
+
+## La chaîne sort de l’entreprise
+
+Avant l’usine, il y a le producteur d’huile. Après, il y a la boutique et la salle de bains. Regarder toute la **filière** montre d’autres pistes : commander à un producteur proche réduit le transport **et** les émissions de carbone.
+
+? Une entreprise de meubles découvre que le montage chez le client coûte 45 € et que les clients adorent ce service. Que conclure ?
++ L’activité crée de la valeur : on peut la garder, et peut-être la faire mieux payer
+~ Il faut la supprimer, car elle coûte cher
+~ Elle ne compte pas, car elle arrive après la vente
+> Le coût seul ne dit rien. On le compare toujours à la valeur pour le client.
+
+?! Un traiteur vend un plateau-repas 18 €. Coûts : produits 5,20 € ; cuisine 3,60 € ; emballage en trois boîtes 1,90 € ; livraison 3,10 € ; commandes prises au téléphone 1,40 € ; repas jetés 0,90 € ; soutien 1,20 €. Calculez la marge. Citez une étape à protéger, une à supprimer, une à revoir.
+> **Coût.** 17,30 €. **Marge.** 0,70 €, soit 3,9 % du prix.
+> **À protéger.** Les produits et la cuisine : c’est pour eux que l’on commande.
+> **À supprimer.** Les repas jetés : 0,90 €, plus que la marge entière. On peut demander les commandes la veille.
+> **À revoir.** Le téléphone : une commande en ligne coûterait moins. L’emballage : deux boîtes au lieu de trois.
+> **La phrase.** En évitant la moitié des pertes et en économisant 0,60 € sur le téléphone, la marge passerait de 0,70 € à 1,75 €. Elle ferait plus que doubler, sans toucher au goût.
+
+= Chaîne de valeur : Suite d’activités qui créent de la valeur pour le client.
+= Activité de soutien : Activité qui aide les autres sans toucher directement le client.
+
+!retenir Pour chaque étape, deux questions : que coûte-t-elle, et qui la paierait volontiers ?
+
+# Valeur, utilité, performance | 1
+
+Au bar de l’hôtel, trois clients discutent. « Ce cocktail vaut ses 14 €. » « Pour moi, il ne vaut rien, je ne bois pas d’alcool. » « Moi, j’en prendrais bien deux. » Même verre, trois valeurs. Avant de mesurer la performance, il faut savoir de quoi l’on parle.
+
+## Trois mots, trois idées
+
+| Mot | Sens | Avec le cocktail |
+| **Utilité** | La satisfaction que l’on tire d’une chose | Elle change selon la personne et le moment |
+| **Valeur** | Ce que quelqu’un accepte de donner pour l’avoir | 14 €, ou 0 € |
+| **Coût** | Ce qu’il a fallu dépenser pour l’offrir | 3,20 € |
+
+Le deuxième verre procure moins de plaisir que le premier. Le cinquième, un mal de tête. On dit que l’utilité **diminue** à chaque unité.
+
+L’entreprise crée de la valeur quand son client accepte de payer plus que le coût. Mais elle en crée aussi pour d’autres : un salaire pour l’équipe, un impôt pour la ville, un dividende pour les associés.
+
+## La performance, au carrefour
+
+Être **performant**, c’est atteindre un objectif, en utilisant bien ses moyens. Deux mots se cachent dans cette phrase.
+
+| Mot | Question | Calcul typique |
+| **Efficacité** | A-t-on atteint l’objectif ? | Résultat ÷ objectif |
+| **Efficience** | A-t-on bien utilisé les moyens ? | Résultat ÷ moyens |
+| **Économie** | A-t-on payé les moyens au bon prix ? | Prix payé ÷ prix du marché |
+
+%matrice Quatre journées de ménage : 60 chambres prêtes, 30 heures = Efficace et efficient > 60 chambres prêtes, 50 heures = Efficace, pas efficient > 40 chambres prêtes, 20 heures = Efficient, pas efficace > 40 chambres prêtes, 40 heures = Ni l’un ni l’autre
+
+L’objectif était de 60 chambres. Le temps prévu : 30 minutes par chambre.
+
+?! Trois équipes de vente avaient chacune un objectif de 200 contrats. Nord : 210 contrats, 84 000 € de frais. Centre : 180 contrats, 54 000 €. Sud : 200 contrats, 90 000 €. Calculez l’efficacité et l’efficience de chacune. Qui félicitez-vous ?
+> **Efficacité.** Nord : 105 %. Centre : 90 %. Sud : 100 %.
+> **Efficience, coût par contrat.** Nord : 400 €. Centre : 300 €. Sud : 450 €.
+> **La phrase.** Nord dépasse l’objectif à un coût raisonnable. Centre ne l’atteint pas, mais dépense très peu : avec 6 000 € de plus, il y arriverait peut-être. Sud atteint l’objectif au prix fort.
+> **Avant de féliciter.** On regarde aussi la difficulté du territoire et la durée des contrats.
+
+## Une performance pour qui ?
+
+| Partie intéressée | Sa définition d’une bonne année |
+| Associés | Un dividende, une valeur qui monte |
+| Salariés | Un salaire juste, un emploi sûr, un métier qui a du sens |
+| Clients | Une bonne nuit, un prix honnête |
+| Banque | Des remboursements à l’heure |
+| Ville | Des emplois, peu de bruit, peu de déchets |
+
+Ces demandes se contredisent parfois. **Piloter**, c’est choisir un équilibre et l’expliquer.
+
+## Mesurer ce qui ne se compte pas facilement
+
+Un accueil chaleureux ne se pèse pas. On peut pourtant l’approcher.
+
+| Ce que l’on veut savoir | Une mesure possible | Sa faiblesse |
+| L’accueil est-il chaleureux ? | Le nombre d’avis qui citent l’équipe | Tout le monde n’écrit pas |
+| Le cuisinier est-il créatif ? | Le nombre de plats nouveaux redemandés | Un classique peut être meilleur |
+| Le service comptable est-il utile ? | Une petite enquête auprès des autres services | On note parfois la sympathie |
+
+Aucune de ces mesures n’est parfaite. Mais une approximation honnête, suivie chaque mois, vaut mieux qu’un grand silence.
+
+## La définition piège
+
+La performance n’est pas le **résultat** seul. Un hôtel peut gagner beaucoup une année en supprimant l’entretien et en épuisant l’équipe. L’année suivante, la note arrive.
+
+? Une usine produit 1 000 pièces par jour, son objectif, mais en jette 80. Que dire ?
++ Elle est efficace en quantité, pas efficiente, et sa qualité est à revoir
+~ Elle est parfaitement performante
+~ Elle est efficiente, car elle travaille vite
+> Les 80 pièces ont coûté des matières, du temps et de l’énergie. Un seul indicateur aurait caché le problème.
+
+= Utilité : Satisfaction qu’une personne tire d’un bien ou d’un service.
+= Efficacité : Capacité à atteindre un objectif.
+= Efficience : Capacité à atteindre un résultat avec peu de moyens.
+= Performance : Atteinte d’un objectif avec un bon usage des moyens.
+
+!retenir Efficace : on arrive. Efficient : on arrive sans gaspiller. Performant : on arrive, sans gaspiller, et l’on peut recommencer demain.
+
+# Trois jambes pour marcher | 1
+
+Une journaliste visite l’hôtel. « Votre bénéfice augmente de 12 %. Bravo. Et votre consommation d’eau ? » M. Auber cherche. « Et les départs de salariés ? » M. Auber cherche encore. Mila tend une feuille. La performance a trois jambes. Sur une seule, on saute, mais pas longtemps.
+
+## La performance globale
+
+| Jambe | Question | Exemple à l’hôtel |
+| **Économique** | Gagne-t-on de quoi durer ? | Résultat, trésorerie |
+| **Sociale** | Les personnes vont-elles bien ? | Accidents, départs, formation, égalité |
+| **Environnementale** | Que laisse-t-on derrière soi ? | Eau, énergie, déchets, carbone |
+
+Le **développement durable** répond aux besoins d’aujourd’hui sans empêcher les générations suivantes de répondre aux leurs. Dans l’entreprise, on parle aussi de **responsabilité sociétale** : tenir compte des effets de ses décisions sur les gens et sur la nature.
+
+## Quand les jambes s’aident
+
+Josiane propose de ne changer les serviettes que si le client les pose par terre.
+
+| Effet | Par an |
+| Eau économisée | 900 000 litres |
+| Linge en moins | 14 000 kilos |
+| Coût évité, 2 € par kilo | 28 000 € |
+| Temps gagné pour l’équipe | 350 heures |
+
+Économie, repos et nature : trois jambes avancent ensemble.
+
+## Quand elles tirent dans des sens opposés
+
+M. Auber veut chauffer la piscine extérieure en hiver. Les clients adorent. Coût : 38 000 €. Recettes attendues : 55 000 €. Émissions : 60 tonnes de carbone, soit un tiers de plus pour tout l’hôtel.
+
+%matrice Que peut-on faire ? : Le faire quand même = On gagne 17 000 €, on oublie la promesse faite aux clients > Y renoncer = On garde la promesse, on perd une recette > Réduire = Ouvrir seulement les week-ends, avec une couverture > Changer = Chauffer avec la chaleur perdue de la blanchisserie
+
+La dernière case demande un investissement, mais elle réconcilie les trois jambes. Le rôle de Mila n’est pas de choisir. C’est de montrer **toutes** les conséquences, pas seulement les 17 000 €.
+
+## Les initiales à connaître
+
+| Initiales | Sens |
+| **RSE** | Responsabilité sociétale des entreprises |
+| **ESG** | Environnement, social, gouvernance : les trois familles de critères regardées par les investisseurs |
+| **ODD** | Les 17 objectifs de développement durable des Nations unies |
+
+La **gouvernance**, c’est la façon dont on décide : qui a le pouvoir, qui contrôle, qui parle.
+
+## Une performance qui dure
+
+Un pêcheur qui prend tous les poissons bat un record… une fois. La **durabilité** ajoute le temps à la performance : pourra-t-on faire aussi bien dans dix ans ?
+
+!exemple [Le verdissement de façade] Un hôtel affiche « Sauvons la planète » et change les serviettes tous les jours. Ses clients le remarquent. Une promesse sans mesure s’appelle de l’**écoblanchiment**. Un indicateur modeste, publié chaque année, vaut mieux qu’un grand poster.
+
+? Quel indicateur montre le mieux un progrès réel sur l’eau ?
++ Les litres d’eau par nuit vendue, suivis chaque mois
+~ Le nombre d’affiches sur l’économie d’eau
+~ La facture d’eau en euros
+> La facture dépend aussi du prix. Le total dépend du nombre de clients. Le ratio par nuit isole l’effort de l’équipe.
+
+?! Un restaurant gagne 40 000 € par an. Il jette 6 tonnes de nourriture, et neuf employés sur quinze sont partis dans l’année. Un concurrent gagne 31 000 €, jette 2 tonnes et a perdu un seul employé sur quinze. Lequel est le plus performant ? Répondez en cinq lignes.
+> À court terme, le premier gagne 9 000 € de plus. Mais remplacer neuf personnes coûte cher : si un départ vaut 3 000 €, cela représente 27 000 €, en partie cachés. Les 4 tonnes jetées en plus sont aussi des produits payés pour rien. Le second construit une équipe et une réputation. Sur trois ans, il a de bonnes chances de passer devant. La performance globale oblige à regarder plus loin que le dernier résultat.
+
+= Performance globale : Réussite économique, sociale et environnementale, ensemble.
+= Développement durable : Développement qui répond aux besoins d’aujourd’hui sans abîmer ceux de demain.
+= Gouvernance : Manière dont une organisation décide, partage le pouvoir et se contrôle.
+= Écoblanchiment : Discours écologique que les actes ne confirment pas.
+
+!retenir Un résultat raconte une année. Les trois jambes racontent si l’on pourra marcher longtemps.
+
+# Rendre compte ou piloter ? | 1
+
+Le lundi, M. Auber reçoit un document de soixante-quatre pages. Il lit la première, pose sa tasse dessus, et décide au feeling. Le mardi, Josiane consulte un petit tableau blanc : dix chambres à finir, deux absents, un évier qui fuit. Elle agit en trente secondes. Lequel des deux pilote ?
+
+## Deux outils voisins
+
+| | **Reporting** | **Tableau de bord** |
+| Direction | Vers le haut : on rend compte | Pour soi : on agit |
+| Lecteur | La hiérarchie, le siège | Le responsable et son équipe |
+| Contenu | Résultats, surtout financiers | Quelques indicateurs choisis, de toutes sortes |
+| Rythme | Mois, trimestre | Jour, semaine, mois |
+| Regard | Ce qui s’est passé | Ce qui se passe, et ce qui arrive |
+
+Le reporting permet au siège de comparer des centres et d’additionner leurs chiffres. Il demande donc des définitions **identiques** partout. Le tableau de bord, lui, ressemble à son utilisateur.
+
+## Piloter, c’est quoi ?
+
+**Piloter**, c’est garder un œil sur l’objectif et l’autre sur la route, puis tourner le volant à temps.
+
+%flux Le pilotage d’une activité : Un but > Des actions choisies > Des signaux à surveiller > Une décision rapide > Un nouveau regard
+
+Un bon signal arrive **avant** le problème. Les réservations du mois prochain sont un signal en avance. Le bénéfice du mois dernier est un signal en retard.
+
+| Signal **en avance** | Signal **en retard** |
+| Réservations à trente jours | Chiffre d’affaires du mois |
+| Heures supplémentaires de l’équipe | Nombre de démissions |
+| Petites pannes | Arrêt de la chaudière |
+| Avis à trois étoiles | Clients qui ne reviennent plus |
+
+? Quel signal aide le plus Ravi à éviter une rupture de poisson samedi ?
++ Les réservations du restaurant pour samedi, connues jeudi
+~ Le nombre de poissons vendus samedi dernier
+~ La marge du trimestre
+> Le passé donne une habitude. Seule la réservation permet d’agir avant.
+
+## Le rôle du contrôleur dans la décision
+
+Le contrôleur ne décide pas à la place des autres. Il les accompagne avant, pendant et après.
+
+| Moment | Ce que Mila apporte |
+| **Avant** | Une question claire, des scénarios chiffrés, les hypothèses |
+| **Pendant** | Des signaux simples, une alerte à temps |
+| **Après** | Un écart expliqué, une leçon pour la prochaine fois |
+
+## Du chiffre à la cause
+
+Un indicateur dit **qu’il y a** un problème. Rarement **pourquoi**. La méthode la plus simple consiste à demander « pourquoi ? » plusieurs fois.
+
+1. Pourquoi la note des clients baisse-t-elle ? Les chambres sont prêtes tard.
+2. Pourquoi ? Le linge arrive à quatorze heures.
+3. Pourquoi ? La machine s’arrête chaque matin.
+4. Pourquoi ? Le filtre est bouché.
+5. Pourquoi ? Personne n’est chargé de le nettoyer.
+
+La solution n’est pas « demander à l’équipe de se dépêcher ». C’est un nom, sur une feuille, à côté du mot « filtre ».
+
+?! Le siège demande à dix hôtels un reporting mensuel de 90 lignes. Préparer ce document prend deux jours par hôtel et par mois. Une journée coûte 260 €. Le siège utilise vraiment douze lignes. Chiffrez le coût, puis proposez une amélioration en gardant ce qui est utile.
+> **Coût.** 10 × 12 × 2 × 260 = 62 400 € par an.
+> **Proposition.** Garder les douze lignes utiles, avec une définition écrite et commune. Les tirer automatiquement des logiciels. Ajouter trois lignes libres où chaque hôtel explique un écart.
+> **Gain.** Si la préparation tombe à une demi-journée, on économise 46 800 € et l’on gagne quinze jours de travail par hôtel et par an.
+> **Attention.** Avant de supprimer une ligne, demander qui s’en sert, et pour quelle décision.
+
+= Reporting : Rapport régulier sur les résultats, envoyé aux responsables.
+= Tableau de bord : Petit ensemble d’indicateurs choisis pour agir.
+= Pilotage : Action de suivre un objectif et de corriger la route à temps.
+
+!retenir Le reporting raconte. Le tableau de bord réveille. Et un chiffre sans « pourquoi » ne guérit rien.
+
+# Un métier qui apprend toujours | 1
+
+Le premier contrôleur de gestion de l’hôtel, en 1987, avait une calculatrice à rouleau et un crayon rouge. Le deuxième avait un tableur. Mila a un assistant qui lit dix mille avis de clients en une minute. Le crayon rouge, elle l’a gardé.
+
+## Quatre générations d’outils
+
+| Époque | Outil | Ce que cela change |
+| Papier | Fiches de coût | On calcule tard, on calcule peu |
+| Tableur | Modèles, simulations | On essaie plusieurs scénarios, on fait aussi des erreurs de cellule |
+| Logiciel intégré | Une seule base pour tous les services | La même donnée ne se tape qu’une fois |
+| Données massives et intelligence artificielle | Prévisions, alertes, lecture de textes | On voit des liens invisibles, et l’on doit vérifier davantage |
+
+Un **progiciel de gestion intégré** relie les ventes, les achats, les stocks, la paie et la comptabilité. Quand Tiago enregistre une nuit, la facture, le ménage et la statistique le savent.
+
+## Ce que la machine fait bien, et moins bien
+
+%matrice Confier ou garder ? : Rassembler et nettoyer les données = À confier, avec des contrôles > Repérer une anomalie parmi mille lignes = À confier, puis à vérifier > Comprendre une dispute entre deux services = À garder > Décider et assumer = À garder
+
+!exemple [Une prévision trop sûre] L’outil annonce 95 % d’occupation pour le 14 juillet. Il a appris sur dix ans. Il ne sait pas que le pont de la ville sera fermé ce jour-là. Mila, si : elle a lu le journal en buvant son café.
+
+Trois réflexes avant d’utiliser une réponse automatique :
+
+1. **D’où vient la donnée ?** Une erreur à l’entrée ressort plus grosse.
+2. **Quelle est l’hypothèse ?** L’outil pense souvent que demain ressemble à hier.
+3. **Ai-je le droit ?** Les données des clients et des salariés sont protégées.
+
+## Les qualités du métier
+
+| Savoir | Savoir-faire | Savoir-être |
+| Comptabilité et coûts | Construire un modèle | Écouter |
+| Le métier de l’entreprise | Raconter un chiffre | Dire non avec le sourire |
+| Un peu de statistique | Vérifier une source | Rester discret |
+| Les enjeux durables | Animer une réunion | Rester curieux |
+
+? Un responsable demande à Mila de « présenter les chiffres autrement » pour cacher une perte. Que fait-elle ?
++ Elle refuse de cacher la perte, et propose de l’expliquer avec un plan d’action
+~ Elle change l’échelle du graphique, ce n’est pas un mensonge
+~ Elle supprime la ligne et espère que personne ne demandera
+> Sans confiance, un contrôleur ne sert plus à rien. On peut choisir la façon de dire, jamais ce qui est vrai.
+
+## Les différentes maisons
+
+| Organisation | Ce qui change pour le contrôle |
+| Grande **industrie** | Beaucoup de coûts à suivre, des stocks, des ateliers |
+| **Service** | Pas de stock, des charges surtout fixes, la satisfaction au centre |
+| **Commerce** | Marge par rayon, rotation, démarque |
+| **Petite entreprise** | Peu de temps : cinq indicateurs et la trésorerie |
+| **Service public** | Pas de bénéfice : coût, qualité, accès pour tous |
+| **Association** | Usage des dons, bénévoles, mission |
+
+?! Un ami ouvre une petite librairie avec deux employés. Il vous demande : « J’ai besoin d’un contrôleur de gestion ? » Répondez en six lignes, avec trois indicateurs.
+> « Tu n’as pas besoin de la personne, mais tu as besoin de la démarche. Une heure par semaine suffit. Suis d’abord ta **trésorerie** à deux mois, car une librairie paie ses livres avant de les vendre. Suis ensuite ta **marge** par rayon : les livres neufs laissent peu, la papeterie un peu plus. Suis enfin la **durée** pendant laquelle un livre reste sur l’étagère. Si l’un de ces trois chiffres te surprend, cherche pourquoi. Et demande à ton expert-comptable de regarder avec toi une fois par trimestre. »
+
+= Progiciel de gestion intégré : Logiciel qui réunit tous les services autour d’une seule base de données.
+= Savoir-être : Manière de se comporter dans son travail : écoute, honnêteté, calme.
+
+!retenir L’outil calcule de mieux en mieux. Il reste au contrôleur la question, le doute et la phrase juste.
+
+# Une page qui fait décider | 1
+
+M. Auber demande : « Faut-il garder le petit-déjeuner en chambre ? » Mila a trois jours, onze tableaux et un trac fou. Elle écrit neuf pages. Puis elle les jette, et recommence sur une seule. C’est la page que le directeur lira debout, entre deux portes.
+
+## Pourquoi l’écrit pèse si lourd
+
+Au DCG, chaque dossier de contrôle de gestion se termine par une question du type « Rédigez une analyse », « Conseillez le dirigeant », « Présentez vos arguments ». Le jury répète que ces questions font la différence, et que trop de copies se contentent de **répéter les calculs avec des mots**.
+
+| Décrire | Analyser |
+| « Le coût est de 11,40 € et le prix de 9 €. » | « Chaque petit-déjeuner servi en chambre perd 2,40 €. » |
+| « La marge a baissé de 8 %. » | « La marge baisse surtout parce que les clients choisissent le menu le moins rentable. » |
+| « L’écart est défavorable. » | « L’équipe a mis plus de temps, sans doute à cause de deux débutants. » |
+
+## Le plan en cinq briques
+
+%flux Une page qui fait décider : La réponse, tout de suite > Deux ou trois chiffres qui comptent > L’explication > La limite du calcul > La prochaine action
+
+## La page de Mila
+
+!scene [La note] **Objet : petit-déjeuner en chambre.** Je propose de le garder, mais de le facturer 5 € au lieu de l’offrir. Il coûte 11,40 € par personne, dont 3,20 € de service à l’étage ; le client n’en paie que 9 €, compris dans la chambre. En 2026, 6 200 petits-déjeuners ont ainsi coûté près de 15 000 € de plus qu’ils n’ont rapporté. Une enquête auprès de 90 clients montre pourtant que 60 % l’aiment et que la moitié paierait un supplément. Ce calcul suppose que l’équipe du matin resterait la même. Je suggère un essai en mars, puis un bilan sur la note des clients et les quantités.
+
+Comptez : la réponse arrive à la **première** ligne. Les chiffres sont au nombre de quatre, pas quarante. La limite est dite. La suite est prête.
+
+6 200 × (11,40 − 9) = 14 880 €. On écrit « près de 15 000 € » : un directeur retient les nombres ronds.
+
+## Les mots qui lient
+
+| Pour… | On écrit… |
+| Donner une cause | « parce que », « ce qui s’explique par » |
+| Opposer | « en revanche », « pourtant » |
+| Nuancer | « à condition que », « ce calcul suppose que » |
+| Conseiller | « je propose », « il serait prudent de » |
+| Conclure | « au total », « la priorité est donc » |
+
+## Écrire pour le bon lecteur
+
+À Josiane, on parle d’heures et de chambres. À la banque, de remboursements. À M. Auber, de clients et d’euros. Le même tableau devient trois pages différentes.
+
+? Quelle phrase ouvre le mieux une note de conseil ?
++ « Je conseille de fermer l’atelier le samedi : il perd 900 € chaque semaine ce jour-là. »
+~ « Dans un premier temps, nous rappellerons la définition d’un coût. »
+~ « Veuillez trouver ci-dessous onze tableaux. »
+> Le lecteur sait dès la première seconde ce qu’on lui propose, et pourquoi.
+
+?! Transformez cette réponse faible en analyse : « Le produit A a une marge de 12 € et le produit B de 20 €. B est meilleur. » On sait que A demande une heure de machine, B deux heures, et que la machine est occupée toute la semaine.
+> « À première vue, B semble meilleur : il laisse 20 € contre 12 €. Mais la machine manque. A rapporte 12 € par heure de machine, B seulement 10 €. Tant que la machine reste saturée, chaque heure donnée à A rapporte donc 2 € de plus. Je conseille de servir d’abord les clients de A, puis d’utiliser le reste du temps pour B. Cette conclusion changerait si l’on achetait une seconde machine, ou si les clients de A demandaient aussi des produits B. »
+
+= Note de conseil : Page courte qui propose une décision, ses raisons et ses limites.
+= Hypothèse : Condition supposée vraie pour que le calcul ait un sens.
+
+!retenir Répondre, prouver, expliquer, nuancer, proposer. Cinq briques, une page, une décision.
+
+# Ce qui bouge, ce qui reste | 2
+
+En février, l’hôtel est à moitié vide. M. Auber éteint des lumières et soupire : « Moitié moins de clients, on devrait dépenser moitié moins, non ? » Mila ouvre le grand livre. Le savon, le café et le linge ont bien diminué. Le loyer, le directeur et la chaudière, pas du tout.
+
+## Deux tempéraments
+
+| | Charge **variable** | Charge **fixe** |
+| Elle suit l’activité ? | Oui | Non, tant que la capacité ne change pas |
+| À l’hôtel | Petit-déjeuner, produits d’accueil, commission | Bâtiment, direction, assurance |
+| À la savonnerie | Huile, parfum, emballage | Usine, machines, chef d’atelier |
+| Au total | Monte et descend | Reste plate |
+| Par unité | **Reste la même** | **Baisse** quand l’activité monte |
+
+La dernière ligne surprend toujours. Une charge fixe de 1 000 € pèse 10 € par nuit avec cent nuits, et 5 € avec deux cents.
+
+!attention [Fixe ne veut pas dire éternelle] Une charge est fixe pour une période et une capacité données. À long terme, on peut vendre l’usine : tout devient variable. Et si l’hôtel dépasse 85 % d’occupation, il faut une équipe de plus : la charge monte d’une **marche d’escalier**.
+
+## Les charges à deux visages
+
+L’énergie de la savonnerie chauffe les bureaux **et** les cuves. Une part est fixe, l’autre suit les savons. On les sépare avec la méthode des **points extrêmes** : on compare le mois le plus fort et le mois le plus calme.
+
+| Mois | Savons | Énergie |
+| Janvier, le plus fort | 40 000 | 9 200 € |
+| Juillet, le plus calme | 22 000 | 6 500 € |
+| **Écart** | **18 000** | **2 700 €** |
+
+- Part variable : 2 700 ÷ 18 000 = **0,15 €** par savon.
+- Part fixe : 9 200 − 40 000 × 0,15 = **3 200 €** par mois.
+- Vérification : 3 200 + 22 000 × 0,15 = 6 500 €.
+
+On peut donc prévoir l’énergie d’avril avec 30 000 savons : 3 200 + 4 500 = 7 700 €.
+
+La méthode est rapide, mais elle fait confiance à deux mois seulement. Si janvier était glacial, le calcul est faussé. Plus tard, une droite tracée avec **tous** les mois fera mieux.
+
+## Un second tri
+
+| | Charge **directe** | Charge **indirecte** |
+| Question | Sait-on à quel produit elle appartient ? | Faut-il la partager entre plusieurs ? |
+| Exemple | L’huile du savon « Lavande » | Le salaire de Nadège |
+
+Les deux tris se croisent. Une charge peut être fixe **et** directe : la machine qui ne fabrique que des sels de bain.
+
+%matrice Où ranger chaque charge ? : Variable et directe = L’huile, le parfum > Variable et indirecte = L’électricité des cuves communes > Fixe et directe = Une machine réservée aux sels de bain > Fixe et indirecte = Le salaire de la directrice
+
+? Un vendeur reçoit 1 600 € par mois, plus 3 % des ventes. Comment classer ce salaire ?
++ Une part fixe et une part variable : on les sépare
+~ Fixe, car c’est un salaire
+~ Variable, car il touche des primes
+> Beaucoup de charges sont mixtes. Un sujet d’examen les cache souvent derrière une phrase tranquille.
+
+?! Un garage note : 300 réparations, 21 500 € de charges d’atelier ; 180 réparations, 16 700 €. Trouvez la part variable et la part fixe. Prévoyez 250 réparations. Puis dites pourquoi il faut se méfier d’une prévision pour 600 réparations.
+> **Variable.** (21 500 − 16 700) ÷ (300 − 180) = 4 800 ÷ 120 = 40 € par réparation.
+> **Fixe.** 21 500 − 300 × 40 = 9 500 € par mois.
+> **Prévision.** 9 500 + 250 × 40 = 19 500 €.
+> **Méfiance.** À 600 réparations, il faudrait sans doute un deuxième pont et un mécanicien de plus. La charge fixe monterait d’une marche. Une relation n’est valable que dans la zone que l’on a observée.
+
+= Charge variable : Charge dont le total suit le niveau d’activité.
+= Charge fixe : Charge qui ne change pas avec l’activité, pour une capacité donnée.
+= Charge directe : Charge que l’on attribue à un produit sans calcul de partage.
+= Charge indirecte : Charge commune à plusieurs produits, qu’il faut partager.
+= Charge semi-variable : Charge composée d’une part fixe et d’une part qui suit l’activité.
+
+!retenir Au total, la charge fixe reste, la variable bouge. Par unité, c’est exactement le contraire.
+
+# La marge qui paie la maison | 2
+
+La savonnerie vend ses savons 4 € aux boutiques. Nadège pose une pièce de 4 € imaginaire sur la table. « Sur cette somme, 1,75 € repart tout de suite : huile, parfum, papier, électricité des cuves. Il me reste 2,25 €. C’est avec ça que je paie l’usine. »
+
+## La marge sur coût variable
+
+Marge sur coût variable = ventes − charges variables.
+
+C’est le **gâteau** qui sert d’abord à payer les charges fixes, puis à faire du bénéfice.
+
+| Savonnerie Auber, année | Par savon | Total | En % |
+| Ventes, 240 000 savons | 4,00 | 960 000 | 100 % |
+| Charges variables | 1,75 | 420 000 | 43,75 % |
+| **Marge sur coût variable** | **2,25** | **540 000** | **56,25 %** |
+| Charges fixes | | 432 000 | |
+| **Résultat** | | **108 000** | **11,25 %** |
+
+Ce tableau s’appelle un compte de résultat **différentiel**. Il classe les charges selon leur comportement, pas selon leur nature. Il est donc fait pour poser la question « Et si ? »
+
+## Et si… ?
+
+| Question | Calcul | Nouveau résultat |
+| On vend 10 % de savons en plus | 24 000 × 2,25 = + 54 000 | 162 000 |
+| On vend 10 % de moins | − 54 000 | 54 000 |
+| Le prix baisse de 0,20 € | 240 000 × 0,20 = − 48 000 | 60 000 |
+| L’huile augmente de 0,10 € par savon | − 24 000 | 84 000 |
+| Le loyer augmente de 12 000 € | − 12 000 | 96 000 |
+
+Regardez les deux premières lignes. Les ventes changent de 10 % et le résultat change de **50 %**. Ce grand écart a un nom, le levier. Nous le retrouverons bientôt.
+
+Regardez aussi la troisième. Baisser le prix de 5 % coûte presque autant que perdre 9 % des clients. Une remise n’est jamais petite.
+
+## Le taux, un raccourci précieux
+
+Le **taux** de marge sur coût variable vaut 540 000 ÷ 960 000 = 56,25 %. Chaque euro vendu laisse donc 56,25 centimes. Si l’on espère 100 000 € de ventes de plus, on gagne 56 250 € de marge. Pas besoin de compter les savons.
+
+Le taux reste le même tant que le **prix** et le **coût variable par unité** restent les mêmes.
+
+? Une librairie a 40 % de taux de marge sur coût variable. Ses ventes augmentent de 25 000 €. Ses charges fixes ne changent pas. De combien le résultat augmente-t-il ?
++ 10 000 €
+~ 25 000 €
+~ On ne peut pas savoir sans les charges fixes
+> 25 000 × 40 % = 10 000 €. Les charges fixes sont déjà payées, et elles ne bougent pas.
+
+## Attention aux mots
+
+| Mot | Ce que l’on retire des ventes |
+| Marge **commerciale** | Le coût d’achat des marchandises vendues |
+| Marge **sur coût variable** | Toutes les charges variables |
+| Marge **sur coût direct** | Toutes les charges directes |
+| **Résultat** | Tout |
+
+Une « bonne marge » sans autre précision ne veut rien dire. Écrivez toujours **sur quoi** elle est calculée.
+
+?! Une fleuriste vend pour 180 000 €. Fleurs : 81 000 €. Papier et rubans : 9 000 €. Loyer, salaire et divers : 72 000 €. Dressez son tableau. Elle pense baisser tous ses prix de 5 % pour faire plaisir. Que devient le résultat si elle vend autant de bouquets ? Combien de bouquets en plus faudrait-il pour s’en sortir pareil ?
+> **Aujourd’hui.** Marge : 180 000 − 90 000 = 90 000 €, soit 50 %. Résultat : 18 000 €.
+> **Avec la baisse.** Ventes : 171 000 €. Les fleurs coûtent toujours 90 000 €. Marge : 81 000 €. Résultat : 9 000 €. Il est divisé par deux.
+> **Pour compenser.** Il faut retrouver 9 000 € de marge. Chaque lot de bouquets laisse maintenant 81 000 € pour 100 % des quantités. 9 000 ÷ 81 000 = 11,1 % de bouquets en plus.
+> **La phrase.** Un cadeau de 5 % demande 11 % de travail supplémentaire, juste pour revenir au point de départ.
+
+= Marge sur coût variable : Ventes moins charges variables. Elle paie les charges fixes, puis fait le bénéfice.
+= Compte de résultat différentiel : Tableau qui sépare les charges variables et les charges fixes.
+= Taux de marge sur coût variable : Part de chaque euro vendu qui reste après les charges variables.
+
+!retenir La marge sur coût variable paie d’abord la maison. Ce qui reste s’appelle le bénéfice.
 
 # Quand la maison se paie toute seule | 2
 
-M. Auber, le directeur, adore une question : « À partir de quel jour travaille-t-on pour nous ? » Mila lui répond avec trois activités à la fois.
+M. Auber adore une question : « À partir de quel jour travaille-t-on pour nous ? » Avant ce jour, chaque client aide à payer les murs. Après, il paie les projets. Mila entoure une date sur le calendrier.
+
+## Le seuil de profitabilité
+
+Le **seuil de profitabilité** est le niveau de ventes où le résultat est exactement **nul**. La marge sur coût variable est alors égale aux charges fixes.
+
+| Seuil… | Formule | Savonnerie |
+| En **quantité** | Charges fixes ÷ marge par unité | 432 000 ÷ 2,25 = **192 000 savons** |
+| En **valeur** | Charges fixes ÷ taux de marge | 432 000 ÷ 56,25 % = **768 000 €** |
+
+Vérification : 192 000 × 4 € = 768 000 €. Les deux chemins se rejoignent.
+
+| Savons vendus | Marge | Charges fixes | Résultat |
+| 100 000 | 225 000 | 432 000 | − 207 000 |
+| 192 000 | 432 000 | 432 000 | **0** |
+| 240 000 | 540 000 | 432 000 | 108 000 |
+| 300 000 | 675 000 | 432 000 | 243 000 |
+
+%courbes Là où les deux droites se croisent :: en milliers d’euros
+| Savons vendus, en milliers | Ventes | Coût total |
+| 0 | 0 | 432 |
+| 100 | 400 | 607 |
+| 192 | 768 | 768 |
+| 240 | 960 | 852 |
+| 300 | 1 200 | 957 |
+! 192 :: seuil
+
+À gauche du croisement, la droite des coûts est au-dessus : on perd. À droite, elle passe dessous : on gagne. La droite des coûts ne part pas de zéro, car les charges fixes existent avant le premier savon.
+
+## Le point mort : une date
+
+Si les ventes sont **régulières** toute l’année :
+
+768 000 ÷ 960 000 × 12 = 9,6 mois. Neuf mois entiers mènent à fin septembre. Il reste 0,6 × 30 = 18 jours. Le seuil est atteint le **18 octobre**.
+
+## Quand les saisons s’en mêlent
+
+L’hôtel a 1 440 000 € de charges fixes et un taux de marge moyen de 72 %. Seuil : 2 000 000 €. Mais à Vichy, on vient surtout l’été. Diviser par douze n’a pas de sens. On **additionne** les ventes, mois après mois.
+
+| Fin de mois | Ventes cumulées |
+| Mars | 380 000 |
+| Juin | 1 050 000 |
+| Août | 1 890 000 |
+| Septembre | 2 160 000 |
+
+Le seuil tombe en septembre. Il manque 110 000 € fin août, et septembre en apporte 270 000 : 110 ÷ 270 × 30 = 12,2 jours. Le 13 septembre, M. Auber ouvre une bouteille.
+
+## Viser plus haut que zéro
+
+Le seuil répond à « quand arrête-t-on de perdre ? » On peut poser une question plus ambitieuse. Nadège veut 135 000 € de résultat, pour acheter une nouvelle cuve.
+
+(432 000 + 135 000) ÷ 2,25 = **252 000 savons**. Il suffit d’ajouter l’objectif aux charges fixes.
+
+## L’indice de sécurité
+
+La **marge de sécurité** mesure la distance entre les ventes et le seuil : 960 000 − 768 000 = 192 000 €. L’**indice de sécurité** la compare aux ventes : 192 000 ÷ 960 000 = **20 %**.
+
+Lecture : les ventes peuvent baisser de 20 % avant que la savonnerie perde de l’argent.
+
+? Une boutique a un indice de sécurité de 5 %. Que faut-il en penser ?
++ Elle est fragile : une petite baisse des ventes la fait passer dans le rouge
+~ Elle est très rentable
+~ Elle a dépassé son seuil de 95 %
+> Avec 5 %, un mois de travaux dans la rue suffit à effacer le bénéfice de l’année.
+
+?! Un traiteur vend ses repas 32 €. Coût variable : 14 €. Charges fixes : 126 000 € par an. Il prévoit 8 400 repas, répartis régulièrement. Calculez le résultat, le seuil en repas et en euros, la date, l’indice de sécurité, puis le nombre de repas pour gagner 36 000 €. Terminez par une phrase au traiteur.
+> **Marge.** 18 € par repas, soit 56,25 %. **Résultat.** 151 200 − 126 000 = 25 200 €.
+> **Seuil.** 126 000 ÷ 18 = 7 000 repas, soit 224 000 €.
+> **Date.** 7 000 ÷ 8 400 × 12 = 10 mois : fin octobre.
+> **Indice de sécurité.** 1 400 ÷ 8 400 = 16,7 %.
+> **Objectif.** (126 000 + 36 000) ÷ 18 = 9 000 repas.
+> **La phrase.** « Vous travaillez dix mois pour payer votre cuisine et deux mois pour vous. Il vous faut 600 repas de plus, environ douze par semaine, pour atteindre votre objectif. »
+
+= Seuil de profitabilité : Niveau de ventes où le résultat est nul.
+= Point mort : Date où le seuil de profitabilité est atteint.
+= Marge de sécurité : Différence entre les ventes et le seuil de profitabilité.
+= Indice de sécurité : Marge de sécurité divisée par les ventes.
+
+!retenir Avant le seuil, chaque client paie les murs. Après, il paie l’avenir.
+
+# Un panier, plusieurs seuils | 2
+
+« Si l’on vend deux millions et demi, on gagne 360 000 €. Donc l’an prochain, avec les mêmes ventes, pareil ! » M. Auber range son stylo. Mila le lui rend. « Les mêmes ventes de quoi ? »
 
 ## Le seuil d’une maison qui vend de tout
 
@@ -13719,11 +14511,7 @@ M. Auber, le directeur, adore une question : « À partir de quel jour travaille
 | Spa | 200 000 | 70 % | 140 000 |
 | **Total** | **2 500 000** | **72 %** | **1 800 000** |
 
-Les charges fixes sont de 1 440 000 €. Le seuil se calcule avec le taux moyen : 1 440 000 ÷ 72 % = **2 000 000 €**.
-
-- Résultat : 1 800 000 − 1 440 000 = 360 000 €.
-- Indice de sécurité : 500 000 ÷ 2 500 000 = 20 %.
-- Levier : 1 800 000 ÷ 360 000 = 5.
+Charges fixes : 1 440 000 €. On utilise le taux **moyen** : 1 440 000 ÷ 72 % = 2 000 000 €.
 
 ## Le piège du panier
 
@@ -13733,73 +14521,172 @@ L’année suivante, les ventes totales ne bougent pas : 2 500 000 €. Mais les
 > **Marge.** 1 800 000 × 80 % + 500 000 × 35 % + 200 000 × 70 % = 1 755 000 €.
 > **Résultat.** 1 755 000 − 1 440 000 = 315 000 €, soit 45 000 € de moins.
 > **La phrase.** À ventes égales, le résultat baisse de 12,5 %, car un euro de repas laisse moins de marge qu’un euro de chambre.
-> **Le seuil bouge aussi.** Le taux moyen passe à 70,2 %. Un seuil calculé avec plusieurs produits suppose que le panier reste le même.
+> **Le seuil bouge aussi.** Le taux moyen passe à 70,2 %. Le seuil monte à 2 051 000 € environ.
 
-## Le point mort d’une ville d’eau
+Un seuil calculé avec plusieurs produits suppose donc que le **panier** garde les mêmes proportions. Écrivez cette hypothèse sur votre copie : elle vaut souvent un point.
 
-À Vichy, on vient surtout l’été. Diviser l’année par douze n’a pas de sens. On additionne.
+## Les marches d’escalier
 
-| Fin de mois | Ventes cumulées |
-| Mars | 380 000 |
-| Juin | 1 050 000 |
-| Août | 1 890 000 |
-| Septembre | 2 160 000 |
+La savonnerie peut fabriquer 260 000 savons par an. Au-delà, il faut une seconde ligne : 81 000 € de charges fixes en plus.
 
-Le seuil de 2 000 000 € tombe en septembre. Il manque 110 000 € fin août, et septembre en apporte 270 000 : 110 ÷ 270 × 30 = 12,2. Le 13 septembre, M. Auber ouvre une bouteille.
+| Zone | Charges fixes | Seuil calculé | Est-il dans la zone ? |
+| Jusqu’à 260 000 savons | 432 000 | 192 000 | Oui |
+| Au-delà | 513 000 | 228 000 | Non, il tombe dans la première zone |
 
-## Les charges fixes ne le sont pas toujours
+La seconde ligne ne fait donc jamais perdre d’argent. Mais est-elle intéressante ? À 260 000 savons, le résultat est de 260 000 × 2,25 − 432 000 = 153 000 €. Avec la nouvelle ligne, il faut vendre (513 000 + 153 000) ÷ 2,25 = **296 000 savons** pour faire aussi bien.
 
-Au-delà de 85 % d’occupation, il faut une équipe de ménage de plus : 90 000 € par an. La marge par nuit est de 80 €.
+Entre 260 000 et 296 000 savons, on travaille plus pour gagner **moins**. Avant d’acheter, il faut donc être sûr de sauter la marche entière.
 
-? Combien de nuits supplémentaires faut-il pour payer cette équipe ?
-+ 1 125
-~ 900
-~ 90
-> 90 000 ÷ 80 = 1 125 nuits. Entre le moment où l’on embauche et la 1 125e nuit, on gagne moins en travaillant plus.
+Même histoire à l’hôtel : au-delà de 85 % d’occupation, une équipe de ménage de plus coûte 90 000 €. Avec 80 € de marge par nuit, il faut 1 125 nuits pour la payer.
+
+## Choisir entre deux solutions
+
+Pour emballer un nouveau coffret, Nadège hésite.
+
+| | Machine simple | Machine automatique |
+| Charges fixes par an | 60 000 | 96 000 |
+| Coût variable par coffret | 1,80 | 1,20 |
+
+Le **point d’indifférence** est la quantité où les deux coûtent pareil : (96 000 − 60 000) ÷ (1,80 − 1,20) = **60 000 coffrets**.
+
+- En dessous : la machine simple.
+- Au-dessus : la machine automatique.
+
+? Nadège prévoit 62 000 coffrets, sans en être sûre. Que conseiller ?
++ La machine simple : l’avantage de l’autre est minuscule, et son risque plus grand si les ventes déçoivent
+~ L’automatique, puisque 62 000 dépasse 60 000
+~ Aucune, il faut attendre
+> À 62 000, l’automatique fait gagner 1 200 €. À 45 000, elle fait perdre 9 000 €. Le calcul donne un seuil. Le jugement ajoute l’incertitude.
+
+?! Un petit cinéma vend 90 000 billets à 8 €, dont la moitié va au distributeur du film. Chaque spectateur dépense en moyenne 3 € au comptoir, où le taux de marge est de 80 %. Charges fixes : 480 000 €. Calculez le résultat et le seuil en nombre de spectateurs. Un directeur propose d’offrir le pop-corn pour attirer du monde. Que lui dites-vous ?
+> **Marge par spectateur.** 4 € de billet et 3 × 80 % = 2,40 € au comptoir. Total : 6,40 €.
+> **Résultat.** 90 000 × 6,40 − 480 000 = 96 000 €.
+> **Seuil.** 480 000 ÷ 6,40 = 75 000 spectateurs.
+> **Pop-corn offert.** On perd au moins 2,40 € de marge par personne, plus le coût du pop-corn. Même sans compter ce coût, la marge tombe à 4 € : il faudrait 120 000 spectateurs pour ne rien perdre.
+> **La phrase.** Le comptoir n’est pas un détail : il apporte plus du tiers de la marge.
+
+= Point d’indifférence : Quantité pour laquelle deux solutions ont le même coût ou le même résultat.
+= Palier : Zone d’activité où les charges fixes restent les mêmes, avant une nouvelle marche.
+= Taux de marge moyen : Marge totale divisée par les ventes totales de plusieurs produits.
 
 !retenir Un seuil est une photo : un panier, un prix, une équipe. Changez l’un des trois, reprenez la photo.
 
-# Le prix qui danse | 2
+# La cloche | 2
 
-Dans l’avion, votre voisin a payé deux fois moins que vous. À l’hôtel, c’est pareil. Ce n’est pas de la magie, c’est de l’élasticité.
+Nadège prévoit 240 000 savons. Exactement ? Non, bien sûr. Peut-être 230 000, peut-être 255 000. Plus rarement 150 000. Si l’on dessinait toutes les années possibles, on verrait apparaître une colline bien ronde. Les statisticiens l’appellent la loi **normale**. Les enfants y verraient une cloche.
 
-## Baisser de dix euros ?
+## Deux nombres pour une colline
 
-Un mardi de novembre, 48 chambres sont vendues à 100 €. Le coût variable est de 16 €. À 90 €, on en vendrait 56.
+| Nombre | Ce qu’il dit | Pour la savonnerie |
+| La **moyenne** | Où se trouve le sommet | 240 000 savons |
+| L’**écart type** | Si la colline est large ou étroite | 40 000 savons |
 
-| Prix | Chambres | Ventes | Marge |
-| 100 | 48 | 4 800 | 4 032 |
-| 90 | 56 | 5 040 | 4 144 |
+%courbes La colline des ventes possibles :: hauteur de la colline, 100 au sommet
+| Savons vendus, en milliers | Chances |
+| 120 | 1,1 |
+| 130 | 2,3 |
+| 140 | 4,4 |
+| 150 | 8 |
+| 160 | 13,5 |
+| 170 | 21,6 |
+| 180 | 32,5 |
+| 190 | 45,8 |
+| 200 | 60,7 |
+| 210 | 75,5 |
+| 220 | 88,2 |
+| 230 | 96,9 |
+| 240 | 100 |
+| 250 | 96,9 |
+| 260 | 88,2 |
+| 270 | 75,5 |
+| 280 | 60,7 |
+| 290 | 45,8 |
+| 300 | 32,5 |
+| 310 | 21,6 |
+| 320 | 13,5 |
+| 330 | 8 |
+| 340 | 4,4 |
+| 350 | 2,3 |
+| 360 | 1,1 |
+! 192 :: seuil
+! 240 :: moyenne
 
-L’élasticité vaut + 16,7 % ÷ − 10 % = − 1,67. La marge gagne 112 €. C’est mieux, mais de peu. Et il faut nettoyer huit chambres de plus.
+Tout ce qui se trouve à droite du seuil est une année avec bénéfice. Trois repères à connaître par cœur :
 
-## Deux clients, deux ressorts
+- environ **68 %** des cas se trouvent à moins d’un écart type de la moyenne ;
+- environ **95 %** à moins de deux, ou plus exactement 1,96 ;
+- presque tous à moins de trois.
 
-?! En semaine, les clients viennent pour le travail : élasticité − 0,4. Le week-end, ils viennent pour le plaisir : − 2. Aujourd’hui, le prix est de 100 € pour tous : 50 chambres vendues en semaine, 40 le week-end. Que se passe-t-il avec 110 € en semaine et 90 € le week-end ?
-> **Semaine.** Prix + 10 %, quantité − 4 % : 48 chambres. Marge : 48 × 94 = 4 512 €, contre 50 × 84 = 4 200 €.
-> **Week-end.** Prix − 10 %, quantité + 20 % : 48 chambres. Marge : 48 × 74 = 3 552 €, contre 40 × 84 = 3 360 €.
-> **Conclusion.** On gagne 312 € par nuit de semaine et 192 € par nuit de week-end. Un seul prix aurait raté les deux.
+Donc, 95 années sur 100, les ventes seraient entre 240 000 − 78 400 = 161 600 et 240 000 + 78 400 = 318 400 savons.
 
-!attention [La limite] Des clients qui découvrent un prix trop différent se sentent trompés. On explique : réservation tôt, annulation possible, petit-déjeuner compris. Et l’on ne change jamais un prix selon la personne, sa nationalité ou son nom.
+## Transformer pour lire la table
 
-## Le concert, la grève et le voisin
+Il existe une seule table, celle de la cloche standard : moyenne 0, écart type 1. On ramène chaque question à cette table.
 
-| Événement | Effet sur l’hôtel | Élasticité croisée |
-| Le voisin augmente ses prix | Des clients arrivent | Positive |
-| Le train augmente | Des clients renoncent au voyage | Négative |
-| Le prix du beurre monte | Rien sur les réservations | Proche de zéro |
+t = (valeur − moyenne) ÷ écart type
 
-? L’hôtel est complet samedi. Le voisin baisse ses prix. Faut-il baisser aussi ?
-+ Non, on ne vendrait pas une chambre de plus
-~ Oui, il faut toujours suivre
-~ Oui, pour rester poli
-> Une élasticité ne sert que s’il reste quelque chose à vendre.
+%flux Quatre pas pour une probabilité : Écrire la question avec des mots > Calculer t > Lire la table > Répondre avec une phrase
 
-!retenir Le bon prix n’est ni haut ni bas. C’est celui qui convient à ce client, ce jour-là, sans le tromper.
+Voici un extrait de la table. À gauche, la valeur de t. À droite, la probabilité d’être **au-dessous**, notée P(T < t).
+
+| t | P(T < t) |
+| 0,30 | 0,6179 |
+| 0,67 | 0,7486 |
+| 1,00 | 0,8413 |
+| 1,20 | 0,8849 |
+| 1,33 | 0,9082 |
+| 1,50 | 0,9332 |
+| 1,65 | 0,9505 |
+| 1,96 | 0,9750 |
+
+Deux astuces remplacent toutes les formules :
+
+- **Au-dessus** : P(T > t) = 1 − P(T < t).
+- **Négatif** : P(T < − t) = 1 − P(T < t). La cloche est symétrique.
+
+## La savonnerie fera-t-elle un bénéfice ?
+
+Elle gagne de l’argent au-dessus de 192 000 savons.
+
+- t = (192 000 − 240 000) ÷ 40 000 = − 1,2.
+- P(T > − 1,2) = P(T < 1,2) = 0,8849.
+
+**La phrase :** la savonnerie a environ **88 chances sur 100** de faire un bénéfice, et 12 de faire une perte.
+
+Et la nouvelle cuve ? Il faut 252 000 savons. t = 0,3. P(T > 0,3) = 1 − 0,6179 = 0,3821. Seulement 38 chances sur 100. On ne signe pas encore le bon de commande.
+
+## Regarder directement le résultat
+
+Si les ventes suivent une cloche, le résultat aussi, car il s’en déduit par une simple règle : résultat = 2,25 × savons − 432 000.
+
+| | Savons | Résultat |
+| Moyenne | 240 000 | 2,25 × 240 000 − 432 000 = 108 000 |
+| Écart type | 40 000 | 2,25 × 40 000 = **90 000** |
+
+Les charges fixes déplacent la colline. Elles ne changent pas sa largeur. On retrouve t = (0 − 108 000) ÷ 90 000 = − 1,2.
+
+? L’écart type des ventes double, mais la moyenne reste la même. Que devient la probabilité de faire un bénéfice ?
++ Elle baisse : le seuil est plus proche, en nombre d’écarts types
+~ Elle ne change pas, puisque la moyenne est la même
+~ Elle monte, car il y a plus de grandes ventes
+> t passe de − 1,2 à − 0,6. La probabilité tombe à environ 73 %. Une même moyenne peut cacher deux risques très différents.
+
+?! Un camion-restaurant vend en moyenne 1 200 repas par mois, écart type 150, loi normale. Marge sur coût variable : 9 € par repas. Charges fixes : 9 000 €. Quelle est la probabilité de ne pas perdre d’argent ? De gagner entre 0 et 2 700 € ?
+> **Seuil.** 9 000 ÷ 9 = 1 000 repas. t = (1 000 − 1 200) ÷ 150 = − 1,33.
+> **Pas de perte.** P(T > − 1,33) = P(T < 1,33) = 0,9082, soit environ 91 %.
+> **2 700 € de résultat.** (9 000 + 2 700) ÷ 9 = 1 300 repas. t = 0,67. P(T < 0,67) = 0,7486.
+> **Entre les deux.** 0,7486 − (1 − 0,9082) = 0,7486 − 0,0918 = 0,6568, soit environ 66 %.
+> **La phrase.** Neuf mois sur dix environ, le camion ne perd pas d’argent, et deux mois sur trois, il gagne moins de 2 700 €.
+
+= Loi normale : Courbe en cloche qui décrit beaucoup de phénomènes.
+= Écart type : Mesure de la dispersion autour de la moyenne.
+= Variable centrée réduite : Valeur transformée pour avoir une moyenne de 0 et un écart type de 1.
+
+!retenir On ne prévoit pas l’avenir. On mesure la largeur de la colline, et l’on dit combien de chances on a.
 
 # Additionner des hasards | 2
 
-« Et s’il pleut tout l’été ? » M. Auber pose cette question chaque printemps. Mila a appris à répondre avec une cloche.
+« Et s’il pleut tout l’été ? » M. Auber pose cette question chaque printemps. Mila a appris à répondre avec une cloche, puis avec deux, puis avec douze.
 
 ## Du mois à l’année
 
@@ -13810,6 +14697,11 @@ Chaque mois, l’hôtel vend environ 1 500 nuits, avec un écart type de 120. Qu
 
 Pourquoi ? Parce qu’un mauvais mois est souvent compensé par un bon. Les hasards se disputent entre eux.
 
+| Opération | Moyenne | Écart type |
+| On ajoute un nombre fixe | On l’ajoute | Ne change pas |
+| On multiplie par un nombre | On multiplie | On multiplie |
+| On additionne deux hasards **indépendants** | On additionne | Racine de la somme des carrés |
+
 ?! Quelle est la probabilité de vendre au moins 17 300 nuits dans l’année ?
 > **Valeur t.** (17 300 − 18 000) ÷ 416 = − 1,68.
 > **Lecture.** P(T > − 1,68) = P(T < 1,68) = 0,9535.
@@ -13818,14 +14710,21 @@ Pourquoi ? Parce qu’un mauvais mois est souvent compensé par un bon. Les hasa
 
 ## Ne pas mettre tous ses œufs à Vichy
 
-Le groupe possède un deuxième hôtel, à la montagne. Résultats en milliers d’euros :
+Le groupe pense acheter un deuxième hôtel, à la montagne. Résultats possibles, en milliers d’euros :
 
 | Hôtel | Résultat moyen | Écart type |
 | La Source | 360 | 300 |
 | Les Cimes | 340 | 400 |
 | **Les deux** | **700** | **500** |
 
-√(300² + 400²) = 500, et non 700. L’un vit de l’été, l’autre de la neige.
+√(300² + 400²) = √(90 000 + 160 000) = 500, et non 700. L’un vit de l’été, l’autre de la neige.
+
+| Probabilité de perdre de l’argent | t | Résultat |
+| La Source seule | − 1,2 | 11,5 % |
+| Les Cimes seules | − 0,85 | 19,8 % |
+| Les deux ensemble | − 1,4 | **8,1 %** |
+
+Ajouter une activité **risquée** a rendu l’ensemble **moins** risqué. C’est l’idée de la diversification.
 
 ? Pourquoi l’écart type total est-il plus petit que la somme ?
 + Les deux hôtels ont rarement une mauvaise année en même temps
@@ -13833,32 +14732,421 @@ Le groupe possède un deuxième hôtel, à la montagne. Résultats en milliers d
 ~ C’est une erreur de calcul
 > Si les deux dépendaient de la même saison, la compensation disparaîtrait.
 
+## Quand le hasard touche deux produits
+
+?! La savonnerie vend des savons et des sels de bain. Marge annuelle des savons : moyenne 540 000 €, écart type 90 000 €. Marge des sels : moyenne 150 000 €, écart type 40 000 €. Charges fixes des deux : 560 000 €. Les deux marchés sont indépendants. Calculez la probabilité de bénéfice. Comparez avec les savons seuls, qui avaient 88 %.
+> **Moyenne.** 540 000 + 150 000 − 560 000 = 130 000 €.
+> **Écart type.** √(90 000² + 40 000²) = 98 489 €. Les charges fixes ne comptent pas.
+> **Valeur t.** (0 − 130 000) ÷ 98 489 = − 1,32. P(T < 1,32) = 0,9066.
+> **La phrase.** Avec les sels, la probabilité de bénéfice passe d’environ 88 % à 91 %. Le second produit gagne peu, mais il aide à mieux dormir.
+
+## Un écart type, ça se calcule comment ?
+
+On prend les ventes de plusieurs années et l’on mesure leur distance à la moyenne.
+
+| Année | Savons, en milliers | Écart à la moyenne | Carré de l’écart |
+| 1 | 200 | − 40 | 1 600 |
+| 2 | 260 | + 20 | 400 |
+| 3 | 210 | − 30 | 900 |
+| 4 | 290 | + 50 | 2 500 |
+| **Moyenne** | **240** | **0** | **1 350** |
+
+La racine de 1 350 donne environ 37 milliers de savons. On élève au carré pour que les écarts négatifs ne mangent pas les écarts positifs. Avec si peu d’années, on arrondit prudemment à 40 000.
+
+## Trois limites à écrire
+
+1. La cloche est une **supposition**. Des ventes très irrégulières ne la suivent pas.
+2. L’écart type vient souvent du **passé**. Un nouveau concurrent change tout.
+3. La table ne connaît pas les **catastrophes** : une inondation, une épidémie.
+
+= Variables indépendantes : Phénomènes dont l’un n’influence pas l’autre.
+= Diversification : Choix de plusieurs activités pour réduire le risque de l’ensemble.
+
 !retenir Les moyennes s’additionnent. Les risques se compensent en partie, à condition de ne pas dépendre du même nuage.
 
-# Le vrai prix d’une nuit | 3
+# Le levier | 2
 
-« Une nuit coûte 16 € », affirme la réception. Draps, savon, café. Josiane, la gouvernante, lève un sourcil : « Et moi, je travaille gratuitement ? »
+Deux restaurants gagnent 100 000 € chacun. L’hiver suivant, une route est fermée et les ventes chutent de 20 % partout. Le premier gagne encore 50 000 €. Le second perd 40 000 €. Pourtant, ils servaient la même soupe.
 
-## Deux services qui s’aident
+## Même résultat, deux squelettes
 
-La blanchisserie lave les tenues de l’équipe de maintenance. La maintenance répare les machines de la blanchisserie.
+| | Chez **Souple** | Chez **Fixe** |
+| Ventes | 1 000 000 | 1 000 000 |
+| Charges variables | 750 000 | 300 000 |
+| Marge sur coût variable | 250 000 | 700 000 |
+| Charges fixes | 150 000 | 600 000 |
+| **Résultat** | **100 000** | **100 000** |
+| Avec 20 % de ventes en moins | 50 000 | **− 40 000** |
+| Avec 20 % de ventes en plus | 150 000 | **240 000** |
 
-| Service | Charges directes | Reçoit de l’autre |
-| Maintenance | 74 000 | 5 % de la blanchisserie |
-| Blanchisserie | 104 000 | 20 % de la maintenance |
+Chez Souple, on loue la salle à la journée et l’on prend des extras. Chez Fixe, on a acheté les murs et embauché tout le monde.
+
+## Le levier opérationnel
+
+Le **levier opérationnel** dit de combien de pour cent change le résultat quand les ventes changent de 1 %.
+
+Levier = marge sur coût variable ÷ résultat
+
+| | Calcul | Levier |
+| Souple | 250 000 ÷ 100 000 | **2,5** |
+| Fixe | 700 000 ÷ 100 000 | **7** |
+| Savonnerie | 540 000 ÷ 108 000 | **5** |
+| Hôtel | 1 800 000 ÷ 360 000 | **5** |
+
+Chez Fixe, 20 % de ventes en moins donnent 20 % × 7 = 140 % de résultat en moins. Plus de bénéfice, et une perte de 40 % de l’ancien résultat.
+
+%flux Pourquoi le levier est grand : Beaucoup de charges fixes > La marge sert surtout à les payer > Le résultat est un petit reste > Un petit mouvement des ventes devient un grand mouvement du résultat
+
+## Le levier et la sécurité, dos à dos
+
+Levier = 1 ÷ indice de sécurité. Pour la savonnerie : 1 ÷ 20 % = 5. Plus on est proche du seuil, plus l’indice est petit et plus le levier est grand.
+
+| Distance au seuil | Indice de sécurité | Levier |
+| Très loin | 50 % | 2 |
+| Confortable | 25 % | 4 |
+| Près du bord | 10 % | 10 |
+| Sur le fil | 2 % | 50 |
+
+Le levier n’est donc pas une caractéristique fixe de l’entreprise. Il change dès que les ventes changent.
+
+!attention [Un levier fort n’est pas un défaut] Il amplifie dans les **deux** sens. Une jeune entreprise en pleine croissance profite de ses charges fixes. Une entreprise dont les ventes baissent en souffre. La bonne question est : dans quel sens iront les ventes ?
+
+? Le levier d’une société est de 4. Les ventes baissent de 5 %. Que devient un résultat de 60 000 € ?
++ 48 000 €
+~ 57 000 €
+~ 40 000 €
+> 5 % × 4 = 20 % de baisse. 60 000 × 80 % = 48 000 €.
+
+## Quatre indicateurs de risque, une seule histoire
+
+| Indicateur | Question à laquelle il répond |
+| Seuil de profitabilité | À partir de combien gagne-t-on ? |
+| Indice de sécurité | De combien peut-on tomber ? |
+| Levier | De combien le résultat réagit-il ? |
+| Probabilité de perte | Quelle chance a-t-on d’arriver là ? |
+
+?! Une entreprise de menuiserie vend pour 640 000 €. Charges variables : 45 % des ventes. Charges fixes : 264 000 €. Calculez le résultat, le seuil, l’indice de sécurité et le levier. Prévoyez le résultat avec 10 % de ventes en moins, de deux façons. Rédigez deux phrases d’analyse.
+> **Marge.** 640 000 × 55 % = 352 000 €. **Résultat.** 88 000 €.
+> **Seuil.** 264 000 ÷ 55 % = 480 000 €. **Indice de sécurité.** 160 000 ÷ 640 000 = 25 %.
+> **Levier.** 352 000 ÷ 88 000 = 4, soit 1 ÷ 25 %.
+> **Avec le levier.** 10 % × 4 = 40 % de baisse : 88 000 × 60 % = 52 800 €.
+> **Par le tableau.** 576 000 × 55 % − 264 000 = 52 800 €.
+> **Analyse.** L’entreprise peut perdre un quart de ses ventes avant d’être en perte, ce qui est rassurant. Mais son résultat réagit quatre fois plus fort que ses ventes : la perte d’un seul gros client se verrait tout de suite.
+
+= Levier opérationnel : Sensibilité du résultat à une variation des ventes.
+= Risque d’exploitation : Danger que le résultat baisse ou devienne négatif quand l’activité diminue.
+
+!retenir Les charges fixes sont un ressort. Il pousse quand ça monte, il pique quand ça descend.
+
+# Le prix qui danse | 2
+
+Dans l’avion, votre voisin a payé deux fois moins que vous. À l’hôtel, c’est pareil. Ce n’est pas de la magie, c’est de l’élasticité : la façon dont les clients réagissent quand le prix bouge.
+
+## Mesurer une réaction
+
+Élasticité = variation des quantités en % ÷ variation du prix en %
+
+| Élasticité | Réaction | Exemples |
+| Proche de 0 | Les clients ne bougent pas | Un médicament, l’essence du matin |
+| Entre 0 et − 1 | Ils bougent un peu | Une chambre pour un voyage d’affaires |
+| Plus forte que − 1 | Ils bougent beaucoup | Un week-end de loisirs, une marque parmi dix |
+
+Le signe est négatif : quand le prix monte, les ventes baissent. Dans quelques cas rares, un prix plus haut attire, parce qu’il semble promettre du luxe.
+
+## Baisser de dix euros ?
+
+Un mardi de novembre, 48 chambres sont vendues à 100 €. Le coût variable est de 20 €. À 90 €, on en vendrait 56.
+
+| Prix | Chambres | Ventes | Marge |
+| 100 | 48 | 4 800 | 3 840 |
+| 90 | 56 | 5 040 | 3 920 |
+
+L’élasticité vaut + 16,7 % ÷ − 10 % = − 1,67. Les ventes gagnent 240 €. La **marge** ne gagne que 80 €. Et il faut nettoyer huit chambres de plus.
+
+!attention [Ventes ou marge ?] Avec une élasticité plus forte que − 1, baisser le prix augmente toujours les **ventes**. Mais pas toujours la **marge**, car il faut aussi servir ces clients nouveaux. C’est la marge qui paie les murs.
+
+## Augmenter, même avec des clients sensibles
+
+Les boutiques qui achètent les savons ont une élasticité de − 1,5. Nadège pense passer de 4 € à 4,20 €, soit + 5 %.
+
+| | Aujourd’hui | Après |
+| Prix | 4,00 | 4,20 |
+| Quantité | 240 000 | 222 000 |
+| Ventes | 960 000 | 932 400 |
+| Marge par savon | 2,25 | 2,45 |
+| **Marge totale** | **540 000** | **543 900** |
+
+Les quantités baissent de 7,5 %, les ventes reculent, et pourtant la marge monte de 3 900 €. L’usine travaille moins pour gagner autant.
+
+## Deux clients, deux ressorts
+
+?! En semaine, les clients viennent pour le travail : élasticité − 0,4. Le week-end, ils viennent pour le plaisir : − 2. Aujourd’hui, le prix est de 100 € pour tous : 50 chambres vendues en semaine, 40 le week-end. Coût variable : 20 €. Que se passe-t-il avec 110 € en semaine et 90 € le week-end ?
+> **Semaine.** Prix + 10 %, quantité − 4 % : 48 chambres. Marge : 48 × 90 = 4 320 €, contre 50 × 80 = 4 000 €.
+> **Week-end.** Prix − 10 %, quantité + 20 % : 48 chambres. Marge : 48 × 70 = 3 360 €, contre 40 × 80 = 3 200 €.
+> **Conclusion.** On gagne 320 € par nuit de semaine et 160 € par nuit de week-end. Un seul prix aurait raté les deux.
+
+!attention [La limite] Des clients qui découvrent un prix trop différent se sentent trompés. On explique : réservation tôt, annulation possible, petit-déjeuner compris. Et l’on ne change jamais un prix selon l’origine, l’âge ou le nom d’une personne.
+
+## Le concert, la grève et le voisin
+
+L’élasticité **croisée** mesure l’effet du prix d’un produit sur les ventes d’un autre.
+
+| Événement | Effet sur l’hôtel | Élasticité croisée |
+| Le voisin augmente ses prix | Des clients arrivent | Positive : produits **concurrents** |
+| Le train augmente | Des clients renoncent au voyage | Négative : produits **complémentaires** |
+| Le prix du beurre monte | Rien sur les réservations | Proche de zéro : produits **indépendants** |
+
+? L’hôtel est complet samedi. Le voisin baisse ses prix. Faut-il baisser aussi ?
++ Non, on ne vendrait pas une chambre de plus
+~ Oui, il faut toujours suivre
+~ Oui, pour rester poli
+> Une élasticité ne sert que s’il reste quelque chose à vendre.
+
+## D’où vient ce nombre ?
+
+On l’observe : deux prix, deux périodes, deux quantités. Mais entre les deux, la météo, la mode et les vacances ont changé aussi. L’élasticité est donc une **estimation**. Elle est solide pour de petits changements de prix, fragile pour les grands.
+
+= Élasticité-prix : Réaction des quantités vendues quand le prix change.
+= Élasticité croisée : Réaction des ventes d’un produit quand le prix d’un autre produit change.
+= Produits complémentaires : Produits que l’on achète ensemble, comme le train et l’hôtel.
+
+!retenir Le bon prix n’est ni haut ni bas. C’est celui qui laisse la meilleure marge, ce jour-là, sans tromper personne.
+
+# Dormir tranquille | 2
+
+Trois heures du matin. Nadège ne dort pas. « Et si le plus gros client part ? » Elle a son seuil, son levier, sa probabilité. Ce qui lui manque, c’est une liste de choses à **faire**.
+
+## Trois portes de sortie
+
+%flux Réduire le risque d’exploitation : Baisser les charges fixes > Augmenter la marge de chaque vente > Rendre les ventes plus régulières
+
+| Porte | Idées concrètes | Prix à payer |
+| **Moins de charges fixes** | Louer au lieu d’acheter, sous-traiter, partager un atelier | On gagne moins quand tout va bien |
+| **Plus de marge** | Monter en gamme, réduire les pertes, négocier l’huile | Il faut du temps, des preuves |
+| **Des ventes régulières** | Abonnements, contrats annuels, deuxième saison, nouveaux clients | Des remises, des efforts commerciaux |
+
+## Sous-traiter l’emballage ?
+
+Aujourd’hui, l’emballage interne coûte 90 000 € par an, plus 0,10 € par savon. Un sous-traitant demande 0,50 € par savon, tout compris.
+
+| | En interne | Sous-traité |
+| Charges fixes de la savonnerie | 432 000 | 342 000 |
+| Coût variable par savon | 1,75 | 2,15 |
+| Marge par savon | 2,25 | 1,85 |
+| Seuil, en savons | 192 000 | 184 865 |
+| Résultat à 180 000 savons | − 27 000 | **− 9 000** |
+| Résultat à 240 000 savons | **108 000** | 102 000 |
+| Résultat à 300 000 savons | **243 000** | 213 000 |
+| Levier à 240 000 | 5,0 | 4,4 |
+| Probabilité de bénéfice | 88,5 % | 91,6 % |
+
+Le point d’indifférence est 90 000 ÷ 0,40 = **225 000 savons**. Les ventes prévues sont au-dessus.
+
+%matrice Que choisir ? : Ventes solides, en hausse = Garder l’emballage à l’intérieur > Ventes incertaines = Sous-traiter, et dormir > Emballage au cœur du succès = Garder, même si c’est plus cher > Sous-traitant unique, loin = Se méfier : on échange un risque contre un autre
+
+? Pourquoi le résultat moyen est-il plus faible avec la sous-traitance, alors que la probabilité de bénéfice est plus forte ?
++ On paie une sorte d’assurance : un peu moins de gain en moyenne, contre moins de risque
+~ C’est une erreur de calcul
+~ Le sous-traitant vole l’entreprise
+> 6 000 € de résultat en moins, contre trois points de probabilité en plus. À chacun de dire si l’assurance vaut son prix.
+
+## Les autres risques à regarder
+
+| Risque | Signal | Réponse |
+| Un client trop gros | Un client pèse plus de 25 % des ventes | En chercher d’autres, signer pour plusieurs années |
+| Une matière capricieuse | Le prix de l’huile change de 30 % en un an | Contrat à prix fixe, deux fournisseurs |
+| Une saison unique | La moitié du résultat en deux mois | Offres d’hiver, séminaires, cures |
+| Une équipe rigide | Heures vides en hiver, manque en été | Métiers polyvalents, horaires annualisés, avec l’accord des salariés |
+
+## Changer de prix ou de structure ?
+
+Un même problème peut avoir deux réponses. L’hôtel est vide en février. On peut **baisser le prix**, si les clients sont sensibles. On peut aussi **fermer un étage**, pour économiser l’énergie. Ou vendre l’étage à des congressistes. Mila chiffre les trois, puis demande à Josiane laquelle est possible avec l’équipe présente. Le tableur ne sait pas que Josiane part en vacances en février.
+
+?! Une école de cuisine a 300 élèves à 900 €. Coût variable : 300 € par élève. Charges fixes : 150 000 €. La directrice craint de perdre un cinquième des élèves. Un organisme propose de louer la cuisine à l’année et de la relouer à l’école pour 260 € par élève : les charges fixes tomberaient à 72 000 €. Comparez les deux solutions à 300 et à 240 élèves. Calculez les leviers. Conseillez-la.
+> **Aujourd’hui.** Marge : 600 €. À 300 élèves : 180 000 − 150 000 = 30 000 €. À 240 : 144 000 − 150 000 = − 6 000 €. Levier : 6.
+> **Avec la location.** Marge : 340 €. À 300 élèves : 102 000 − 72 000 = 30 000 €. À 240 : 81 600 − 72 000 = 9 600 €. Levier : 3,4.
+> **Indifférence.** 78 000 ÷ 260 = 300 élèves. Au-dessus, garder la cuisine est mieux.
+> **Conseil.** Si elle craint vraiment une baisse, la location protège l’école : elle resterait bénéficiaire. Si une hausse est possible, elle renonce à une partie du gain. Elle doit aussi vérifier que la cuisine restera libre aux heures des cours.
+
+= Sous-traitance : Confier à une autre entreprise une partie de la production.
+= Polyvalence : Capacité d’une personne à tenir plusieurs postes.
+
+!retenir On ne supprime pas le risque. On choisit lequel on garde, et combien on paie pour les autres.
+
+# Un coût, pour quoi faire ? | 3
+
+« Combien coûte une nuit ? » Tiago répond 20 €. Josiane dit 22. L’expert-comptable annonce 73. M. Auber s’énerve : « Vous vous moquez de moi ? » Mila secoue la tête. « Non. Vous avez posé trois questions sans le savoir. »
+
+## Un coût répond à une question
+
+Un **coût**, c’est l’addition de charges autour de quelque chose : un produit, un service, un client, une commande, un atelier. Selon les charges que l’on choisit d’additionner, on obtient des coûts différents, tous exacts.
+
+| Question | Coût utile | Réponse pour une nuit |
+| Puis-je accepter un client ce soir à 45 € ? | Coût **variable** | 20 € |
+| Le ménage et le linge coûtent-ils trop ? | Coût de ces deux activités | 22 € |
+| Quel prix moyen faut-il sur toute l’année ? | Coût **complet** | 73 € |
+| Faut-il fermer le troisième étage ? | Coût **évitable** | On cherche ce qui disparaît vraiment |
+
+## Deux grandes familles
+
+%matrice Quatre manières de compter : Coût complet par centres = Toutes les charges, partagées par service > Coût complet par activités = Toutes les charges, partagées selon les gestes > Coût variable = Seulement ce qui suit l’activité > Coût spécifique ou direct = Ce qui appartient au produit
+
+| | Coûts **complets** | Coûts **partiels** |
+| On y met | Tout | Une partie seulement |
+| Force | Fixer un prix qui paie tout, évaluer un stock | Décider vite, juger un produit |
+| Faiblesse | Le partage des charges communes est toujours discutable | On peut oublier de payer la maison |
+
+## Trois niveaux d’un coût complet
+
+Dans une usine, le coût grandit en avançant.
+
+%flux Du quai à la boutique : Coût d’achat, la matière arrive et se range > Coût de production, elle devient un produit > Coût de revient, le produit est vendu et livré
+
+Pour un commerce, il n’y a que l’achat et la vente. Pour un hôtel, on fabrique et on vend en même temps : on passe directement au coût de revient.
+
+## Le danger d’un seul chiffre
+
+Une année, l’hôtel voisin a appliqué une règle simple : « Jamais une nuit en dessous de 73 €. » En février, il a refusé des groupes à 50 €. Chaque chambre vide lui a fait perdre 30 € de marge, celle qu’il aurait eue avec un coût variable de 20 €. À l’inverse, un troisième hôtel acceptait tout à partir de 25 €, toute l’année. Il était plein, et il a fermé.
+
+!attention [Le coût qui aide et le coût qui trompe] À court terme, avec des chambres vides, le coût variable est un bon plancher. Sur l’année entière, seul le coût complet garantit que la maison est payée.
+
+? Une compagnie aérienne vend 39 € la dernière place d’un avion qui va décoller. Le coût complet d’une place est de 110 €. Est-ce absurde ?
++ Non : la place vide rapporterait zéro, et ce passager ne coûte presque rien de plus
+~ Oui, elle perd 71 €
+~ Oui, il est interdit de vendre sous son coût
+> Le calcul ne tient que pour quelques places, vendues à la fin. Si tous les passagers payaient 39 €, l’avion resterait au sol.
+
+?! Un imprimeur donne ces chiffres pour 10 000 brochures : papier 1 200 €, encre 300 €, électricité liée au tirage 100 €, salaire fixe de l’atelier 900 €, part de direction 500 €. Calculez le coût variable et le coût complet d’une brochure. Un client demande 2 000 brochures de plus à 0,24 € pièce, un jour où la machine est libre. Acceptez-vous ?
+> **Variable.** 1 600 ÷ 10 000 = 0,16 €. **Complet.** 3 000 ÷ 10 000 = 0,30 €.
+> **Commande.** Chaque brochure laisse 0,24 − 0,16 = 0,08 €. Gain : 160 €.
+> **Réponse.** Oui, si trois conditions sont remplies : la machine est vraiment libre, les autres clients ne demandent pas le même prix, et la commande reste une exception.
+
+= Coût : Somme de charges regroupées autour d’un produit, d’un service, d’un client ou d’une activité.
+= Coût complet : Coût qui comprend toutes les charges, directes et indirectes, variables et fixes.
+= Coût partiel : Coût qui ne comprend qu’une partie des charges, choisie selon la décision à prendre.
+= Coût de revient : Coût total d’un produit vendu.
+
+!retenir Il n’existe pas de « vrai » coût. Il existe un coût adapté à la question.
+
+# Partager l’addition | 3
+
+À Cusset, tout près de l’hôtel, la **Cirerie Morel** fabrique deux bougies : la Petite Flamme et la Grande Flamme. Son patron, Yves Morel, sait combien de cire il met dans chacune. Mais qui paie l’électricité, le chef d’atelier et la réparation du toit ? Nadège lui prête Mila pour la journée.
+
+## Le principe des centres d’analyse
+
+Les charges **directes** vont droit au produit. Les charges **indirectes** font un détour par des **centres d’analyse** : des morceaux de l’entreprise où l’on regroupe les dépenses.
+
+%flux Le détour des charges indirectes : Répartir entre les centres > Vider les centres auxiliaires dans les autres > Diviser par le nombre d’unités d’œuvre > Donner à chaque produit sa part
+
+| Centre **auxiliaire** | Centre **principal** |
+| Travaille pour les autres centres | Travaille pour les produits |
+| Entretien, informatique, chauffage | Achats, atelier, emballage, vente |
+
+## Première étape : répartir
+
+En octobre, la cirerie a 36 000 € de charges indirectes. Des **clés** les partagent : l’énergie selon les compteurs, les salaires selon les heures, les amortissements selon les machines.
+
+| Charges | Entretien | Achats | Atelier | Emballage | Vente |
+| Énergie, 8 000 | 800 | 400 | 4 800 | 1 200 | 800 |
+| Salaires, 20 000 | 4 000 | 2 000 | 7 000 | 4 000 | 3 000 |
+| Usure, 6 000 | 600 | 300 | 3 300 | 1 200 | 600 |
+| Divers, 2 000 | 600 | 300 | 400 | 200 | 500 |
+| **Total, 36 000** | **6 000** | **3 000** | **15 500** | **6 600** | **4 900** |
+
+« Achats » désigne le centre d’approvisionnement, « Atelier » la fabrication et « Vente » la distribution.
+
+C’est la **répartition primaire**.
+
+## Deuxième étape : vider l’entretien
+
+L’entretien ne fabrique pas de bougies. Il aide les autres. On partage donc ses 6 000 € selon les heures passées chez chacun.
+
+| | Achats | Atelier | Emballage | Vente |
+| Après la première étape | 3 000 | 15 500 | 6 600 | 4 900 |
+| Part de l’entretien | 10 % : 600 | 60 % : 3 600 | 20 % : 1 200 | 10 % : 600 |
+| **Total** | **3 600** | **19 100** | **7 800** | **5 500** |
+
+C’est la **répartition secondaire**. Contrôle : 3 600 + 19 100 + 7 800 + 5 500 = 36 000 €. Rien ne s’est perdu en route.
+
+## Troisième étape : trouver l’unité d’œuvre
+
+L’**unité d’œuvre** mesure le travail du centre. Une bonne unité bouge **avec** les dépenses du centre.
+
+| Centre | Unité d’œuvre | Nombre | Coût de l’unité |
+| Approvisionnement | Le kilo de cire acheté | 3 600 | **1,00 €** |
+| Fabrication | L’heure de machine | 382 | **50,00 €** |
+| Emballage | La bougie emballée | 26 000 | **0,30 €** |
+| Distribution | 100 € de ventes | 1 100 | **5,00 €** |
+
+Pour la distribution, on ne trouve pas toujours une unité physique. On utilise alors un **taux** : 5 € pour 100 € vendus, soit 5 %.
+
+? Un centre « Informatique » coûte 12 000 €. Quelle unité semble la plus juste ?
++ Le nombre d’heures d’assistance demandées par chaque service
+~ Le chiffre d’affaires de chaque service
+~ La surface des bureaux
+> L’assistance déclenche le travail des informaticiens. Le chiffre d’affaires et la surface n’ont rien à voir avec leurs heures.
+
+## Des choix, pas des vérités
+
+Pourquoi partager les salaires selon les heures et pas selon le nombre de personnes ? Parce que cela semble plus juste. Un autre contrôleur choisirait peut-être autrement, et la Grande Flamme coûterait cinq centimes de plus. Un coût complet est donc une **estimation raisonnable**. On garde les mêmes clés d’un mois sur l’autre, et on les relit une fois par an.
+
+?! Un garage a trois centres : Administration, auxiliaire, 9 000 € ; Mécanique, 24 000 € ; Carrosserie, 15 000 €. L’administration travaille pour 60 % au profit de la mécanique et pour 40 % de la carrosserie. La mécanique fait 490 heures, la carrosserie 310. Calculez le coût d’une heure de chaque atelier. Une réparation demande 3 heures de mécanique et 2 de carrosserie : quelles charges indirectes supporte-t-elle ?
+> **Mécanique.** 24 000 + 5 400 = 29 400 €. 29 400 ÷ 490 = 60 € l’heure.
+> **Carrosserie.** 15 000 + 3 600 = 18 600 €. 18 600 ÷ 310 = 60 € l’heure.
+> **Réparation.** 5 heures × 60 = 300 €.
+> **À noter.** Les deux taux sont égaux ce mois-ci. Le mois prochain, ils pourraient se séparer : on les recalcule toujours.
+
+= Centre d’analyse : Partie de l’entreprise où l’on regroupe des charges indirectes.
+= Centre auxiliaire : Centre qui travaille pour les autres centres, comme l’entretien.
+= Répartition primaire : Partage des charges indirectes entre tous les centres.
+= Répartition secondaire : Partage des centres auxiliaires entre les centres principaux.
+= Unité d’œuvre : Mesure de l’activité d’un centre.
+= Clé de partage : Règle choisie pour distribuer une charge commune.
+
+!retenir Répartir, vider, diviser, distribuer. Quatre gestes, et une vérification : le total ne change jamais.
+
+# Deux services qui s’entraident | 3
+
+À l’hôtel, la blanchisserie lave les bleus de travail de l’équipe de maintenance. La maintenance répare les machines de la blanchisserie. Pour connaître le coût de l’une, il faut celui de l’autre. Le serpent se mord la queue. Heureusement, le serpent connaît l’algèbre.
+
+## Le problème
+
+| Service | Charges propres | Reçoit de l’autre |
+| Maintenance, M | 74 000 | 5 % de la blanchisserie |
+| Blanchisserie, B | 104 000 | 20 % de la maintenance |
+
+On ne peut pas vider M avant B, ni B avant M. On parle de **prestations réciproques**.
+
+## Deux équations, deux inconnues
+
+- M = 74 000 + 0,05 B
+- B = 104 000 + 0,20 M
+
+%flux La méthode en quatre pas : Écrire les deux équations > Remplacer l’une dans l’autre > Isoler la première inconnue > Calculer la seconde et vérifier
 
 ?! Trouvez le coût total de chaque service.
-> **Équations.** M = 74 000 + 0,05 B et B = 104 000 + 0,20 M.
 > **On remplace.** M = 74 000 + 0,05 × (104 000 + 0,20 M) = 79 200 + 0,01 M.
 > **On isole.** 0,99 M = 79 200, donc M = 80 000 €.
-> **On termine.** B = 104 000 + 16 000 = 120 000 €.
+> **On termine.** B = 104 000 + 0,20 × 80 000 = 120 000 €.
+> **Vérification.** 74 000 + 5 % de 120 000 = 80 000 €. C’est juste.
 
-## Du seau à la clé
+Ces totaux dépassent la somme des charges propres : 200 000 € au lieu de 178 000 €. C’est normal. Une partie est comptée deux fois, le temps du calcul. Elle disparaît quand on partage vers les autres services.
+
+| | Maintenance | Blanchisserie |
+| Total trouvé | 80 000 | 120 000 |
+| Rendu à l’autre | 16 000 | 6 000 |
+| **Donné aux centres principaux** | **64 000** | **114 000** |
+
+64 000 + 114 000 = **178 000 €**. Tout est retombé sur ses pieds.
+
+## Le vrai prix d’une nuit
+
+L’an dernier, l’hôtel a vendu 20 000 nuits. Voici les quatre centres principaux, après partage.
 
 | Centre | Coût de l’année | Unité d’œuvre | Nombre | Coût unitaire |
 | Réception | 180 000 | Nuit vendue | 20 000 | 9 € |
 | Ménage | 320 000 | Chambre nettoyée | 20 000 | 16 € |
-| Blanchisserie | 120 000 | Kilo de linge | 60 000 | 2 € |
+| Linge | 120 000 | Kilo lavé | 60 000 | 2 € |
 | Bâtiment et énergie | 580 000 | Nuit vendue | 20 000 | 29 € |
 
 ?! Une nuit utilise trois kilos de linge, un petit-déjeuner à 8 € et 5 € de savon, d’eau et de commission. Quel est son coût complet, avant les frais de direction ?
@@ -13866,23 +15154,478 @@ La blanchisserie lave les tenues de l’équipe de maintenance. La maintenance r
 > **La phrase.** Une nuit vendue 100 € laisse 27 € pour payer la direction et le bénéfice.
 > **Le détail qui tue.** Le bâtiment pèse 29 € parce que l’hôtel vend 20 000 nuits. À 25 000 nuits, il pèserait 23,20 €. Le coût complet dépend du remplissage.
 
-## Rendre à l’hôtel vide ce qui est à l’hôtel vide
+## Et si l’on simplifiait ?
+
+Beaucoup d’entreprises négligent le plus petit des deux échanges. Ici, on oublierait les 5 % de linge. On viderait la maintenance d’abord : 74 000 €, dont 14 800 € pour la blanchisserie, qui passerait à 118 800 €. L’erreur est faible, 1 %. À l’examen, si le sujet donne les deux sens, faites le calcul exact.
+
+? Les centres A et B s’entraident. On trouve A = 50 000 € et B = 30 000 €, alors que leurs charges propres sont de 45 000 € et 25 000 €. Est-ce forcément faux, puisque 80 000 dépasse 70 000 ?
++ Non : les prestations réciproques sont comptées deux fois, avant d’être partagées
+~ Oui, il y a 10 000 € d’erreur
+~ Oui, il faut réduire les deux de 5 000 €
+> La vérification se fait sur ce qui part vers les centres principaux : là, on doit retrouver 70 000 €.
+
+?! Dans une clinique, l’informatique a 38 000 € de charges propres et reçoit 10 % du chauffage. Le chauffage a 20 000 € de charges propres et reçoit 20 % de l’informatique. Trouvez les totaux, puis la somme donnée aux services de soins.
+> **Équations.** I = 38 000 + 0,10 C et C = 20 000 + 0,20 I.
+> **Remplacement.** I = 38 000 + 2 000 + 0,02 I, donc 0,98 I = 40 000 et I = 40 816 €.
+> **Chauffage.** C = 20 000 + 8 163 = 28 163 €.
+> **Aux soins.** 40 816 × 80 % + 28 163 × 90 % = 32 653 + 25 347 = 58 000 €. C’est bien 38 000 + 20 000.
+
+= Prestations réciproques : Services que deux centres se rendent l’un à l’autre.
+
+!retenir Quand deux centres s’entraident, on écrit deux équations. La preuve se trouve à la sortie : le total retrouvé est celui du départ.
+
+# Suivre une bougie | 3
+
+Yves Morel aligne deux bougies sur l’établi. « Dites-moi combien elles coûtent, jusqu’au dernier centime. » Mila prend un tablier. On part du quai de livraison et l’on marche jusqu’au camion.
+
+## Les données d’octobre
+
+| | Petite Flamme | Grande Flamme |
+| Bougies fabriquées | 16 000 | 10 000 |
+| Bougies vendues | 15 000 | 10 000 |
+| Prix de vente | 4,00 € | 5,00 € |
+| Cire utilisée | 2 000 kg | 1 800 kg |
+| Mèches et parfum, par bougie | 0,20 € | 0,15 € |
+| Main-d’œuvre directe, 22 € l’heure | 200 h | 160 h |
+| Machine | 192 h | 190 h |
+
+La cirerie a acheté 3 600 kg de cire à 3 €. Elle en avait déjà 400 kg, d’une valeur de 1 440 €.
+
+## Premier arrêt : le coût d’achat
+
+| Élément | Calcul | Montant |
+| Prix payé | 3 600 × 3,00 | 10 800 |
+| Centre approvisionnement | 3 600 × 1,00 | 3 600 |
+| **Coût d’achat** | | **14 400** |
+
+Avec le stock de départ : (1 440 + 14 400) ÷ (400 + 3 600) = **3,96 €** le kilo en moyenne.
+
+## Deuxième arrêt : le coût de production
+
+On compte ce que l’on a **fabriqué**, pas ce que l’on a vendu.
+
+| Élément | Petite Flamme | Grande Flamme |
+| Cire, à 3,96 € | 7 920 | 7 128 |
+| Mèches et parfum | 3 200 | 1 500 |
+| Main-d’œuvre directe | 4 400 | 3 520 |
+| Fabrication, 50 € l’heure | 9 600 | 9 500 |
+| Emballage, 0,30 € | 4 800 | 3 000 |
+| **Total** | **29 920** | **24 648** |
+| **Par bougie** | **1,87** | **2,46** |
+
+## Troisième arrêt : le coût de revient et le résultat
+
+Cette fois, on compte ce que l’on a **vendu**.
+
+| Élément | Petite Flamme | Grande Flamme |
+| Coût de production des bougies vendues | 15 000 × 1,87 = 28 050 | 24 648 |
+| Distribution, 5 % des ventes | 3 000 | 2 500 |
+| **Coût de revient** | **31 050** | **27 148** |
+| Ventes | 60 000 | 50 000 |
+| **Résultat** | **28 950** | **22 852** |
+| Résultat par bougie | 1,93 | 2,29 |
+
+Il reste 1 000 Petites Flammes dans la réserve : 1 870 €. Elles attendent. Elles ne sont ni une perte, ni une charge du mois.
+
+%flux La règle des quantités : On achète, quantités achetées > On fabrique, quantités fabriquées > On vend, quantités vendues
+
+!attention [L’erreur la plus fréquente] Diviser le coût de production par les bougies **vendues**. Ici : 29 920 ÷ 15 000 = 1,99 €, au lieu de 1,87 €. Le stock aurait disparu, et la bougie semblerait plus chère qu’elle ne l’est.
+
+? Pourquoi la distribution ne figure-t-elle pas dans la valeur du stock ?
++ Les bougies en réserve n’ont pas encore été distribuées
+~ Parce que ce montant est trop petit
+~ Parce qu’elle est variable
+> Un stock s’arrête au coût de production. Les frais de vente naissent avec la vente.
+
+## Que dire à M. Morel ?
+
+« Vos deux bougies gagnent de l’argent. La Grande rapporte 0,36 € de plus. La machine est le premier coût : presque un tiers de la Petite Flamme, et près de 40 % de la Grande. Avant de négocier la cire, regardons les heures de machine. »
+
+?! Une fabrique de confitures donne pour le mois : 5 000 pots produits, 4 600 vendus à 4,20 €. Fruits utilisés : 6 400 €. Main-d’œuvre : 90 heures à 20 €. Cuisson : 70 heures à 40 €. Mise en pot : 0,20 € par pot. Distribution : 0,35 € par pot vendu. Calculez le coût de production d’un pot, le résultat du mois et la valeur du stock final, s’il n’y avait rien au début.
+> **Production.** 6 400 + 1 800 + 2 800 + 1 000 = 12 000 €, soit 2,40 € par pot.
+> **Revient.** 4 600 × (2,40 + 0,35) = 12 650 €. **Ventes.** 19 320 €. **Résultat.** 6 670 €, soit 1,45 € par pot.
+> **Stock.** 400 × 2,40 = 960 €.
+
+= Coût d’achat : Prix d’une matière plus les frais pour la recevoir et la ranger.
+= Coût de production : Coût d’achat des matières plus tout ce qu’il faut pour fabriquer.
+= Main-d’œuvre directe : Travail que l’on rattache à un produit précis.
+
+!retenir Acheté, fabriqué, vendu : trois quantités, trois coûts. Ne les mélangez jamais.
+
+# Quel kilo a brûlé ? | 3
+
+Dans la cuve de M. Morel, la cire achetée 3,60 € se mélange à celle de 4,13 €. Quand il en prend un seau, laquelle utilise-t-il ? La cire ne porte pas d’étiquette. Il faut donc une règle, et la garder.
+
+## Le mois de la cire
+
+| Date | Mouvement | Quantité | Coût d’achat au kilo |
+| 1er octobre | Stock | 400 | 3,60 |
+| 5 octobre | Entrée | 2 000 | 3,90 |
+| 10 octobre | Sortie | 2 100 | À trouver |
+| 20 octobre | Entrée | 1 600 | 4,125 |
+| 25 octobre | Sortie | 1 700 | À trouver |
+
+## Trois règles
+
+**1. Le coût moyen à la fin du mois.** On attend le 31 et on fait un seul calcul : 15 840 ÷ 4 000 = 3,96 €. C’est la règle du chapitre précédent.
+
+**2. Le coût moyen après chaque entrée.** On recalcule à chaque livraison.
+
+- Le 5 : (1 440 + 7 800) ÷ 2 400 = **3,85 €**. Sortie du 10 : 8 085 €. Il reste 300 kg, soit 1 155 €.
+- Le 20 : (1 155 + 6 600) ÷ 1 900 = **4,08 €**. Sortie du 25 : 6 939 €. Il reste 816 €.
+
+**3. Premier entré, premier sorti.** On imagine une file d’attente.
+
+- Le 10 : 400 kg à 3,60 et 1 700 kg à 3,90 : 8 070 €.
+- Le 25 : 300 kg à 3,90 et 1 400 kg à 4,125 : 6 945 €. Il reste 200 kg à 4,125 : 825 €.
+
+| Règle | Cire consommée | Stock final | Total |
+| Moyenne du mois | 15 048 | 792 | 15 840 |
+| Moyenne après chaque entrée | 15 024 | 816 | 15 840 |
+| Premier entré, premier sorti | 15 015 | 825 | 15 840 |
+
+Le total est toujours le même. Seul le partage entre « brûlé » et « restant » change.
+
+## Laquelle choisir ?
+
+| Règle | Avantage | Inconvénient |
+| Moyenne du mois | Un seul calcul, coût stable | On connaît le coût trop tard |
+| Moyenne après chaque entrée | Coût connu tout de suite | Beaucoup de calculs, faciles pour un logiciel |
+| Premier entré, premier sorti | Le stock final est proche des prix récents | Le coût bouge à chaque lot |
+
+Quand les prix **montent**, la troisième règle donne une consommation plus faible, donc un bénéfice un peu plus haut. Quand ils baissent, c’est l’inverse.
+
+? Les prix de la cire baissent toute l’année. Quelle règle donne le coût de production le plus élevé ?
++ Premier entré, premier sorti : on consomme d’abord la cire ancienne, plus chère
+~ La moyenne, toujours
+~ Elles donnent toutes le même coût
+> La vieille cire chère passe en premier. Le stock final, lui, est évalué au prix récent, plus bas.
+
+## La fiche et le placard
+
+Une fiche de stock dit ce qui **devrait** rester : 200 kg. Le 31, M. Morel pèse : 190 kg. Il manque 10 kg, soit 39,60 €. C’est une **différence d’inventaire**.
+
+| Cause possible | Que faire ? |
+| Une sortie oubliée | Corriger l’habitude, noter tout de suite |
+| Une perte normale, comme l’évaporation | La prévoir dans le coût |
+| Un vol, une fuite | Chercher |
+| Une erreur de pesée | Vérifier la balance |
+
+Une petite différence est normale. Une différence qui grandit chaque mois raconte quelque chose.
+
+?! Un torréfacteur a 100 kg de café à 8 €. Il reçoit 300 kg à 9 € le 4, consomme 250 kg le 9, reçoit 200 kg à 9,60 € le 16, et consomme 280 kg le 24. Évaluez les sorties et le stock final avec la moyenne du mois, puis avec la règle du premier entré, premier sorti. Commentez.
+> **Total.** 800 + 2 700 + 1 920 = 5 420 € pour 600 kg.
+> **Moyenne.** 9,0333 € le kilo. Sorties : 530 kg, soit 4 787,67 €. Stock : 70 kg, soit 632,33 €.
+> **File d’attente, le 9.** 100 × 8 + 150 × 9 = 2 150 €. **Le 24.** 150 × 9 + 130 × 9,60 = 2 598 €. Total : 4 748 €. Stock : 70 × 9,60 = 672 €.
+> **Commentaire.** Les prix montent. La file d’attente donne une consommation plus basse de 40 € et un stock plus proche du prix actuel. L’écart est faible : le choix compte moins que la constance.
+
+= Coût moyen pondéré : Prix moyen d’un stock, qui tient compte des quantités.
+= Premier entré, premier sorti : Règle où les articles les plus anciens sont supposés sortir d’abord.
+= Inventaire permanent : Suivi du stock après chaque entrée et chaque sortie.
+= Différence d’inventaire : Écart entre le stock calculé et le stock compté.
+
+!retenir La règle change le partage, jamais le total. Choisissez-en une, et gardez-la.
+
+# Ce qui tombe de la table | 3
+
+Quand la savonnerie coupe ses pains de savon, des copeaux tombent. Longtemps, on les jetait. Un jour, une employée en a rempli un bocal pour sa machine à laver. Aujourd’hui, ce bocal est un produit. Le voisin menuisier, lui, paie encore pour que l’on emporte sa sciure.
+
+## Trois sortes de restes
+
+| Reste | Définition | Traitement |
+| **Déchet** sans valeur | Personne n’en veut | Le coût pour l’évacuer **augmente** le coût du produit |
+| Déchet **vendable** | On le vend tel quel | Le prix obtenu **diminue** le coût du produit |
+| **Sous-produit** | Il demande encore un peu de travail, puis se vend | On lui attribue un coût, retiré du produit principal |
+
+## Le calcul à rebours
+
+Le coût d’un sous-produit ne se calcule pas en avançant : on ne sait pas quelle part de la cuve est « pour les copeaux ». On part donc de son **prix de vente** et l’on remonte.
+
+%flux Remonter le temps : Prix de vente du sous-produit > Moins le bénéfice espéré > Moins les frais de vente > Moins le travail après la séparation > Égale son coût à la sortie de l’atelier
+
+Ce mois-ci, l’atelier a dépensé 48 000 € pour 20 000 savons et 1 000 kg de copeaux.
+
+| Pour un kilo de copeaux | Montant |
+| Prix de vente | 3,00 |
+| Bénéfice espéré, 10 % | − 0,30 |
+| Frais de vente | − 0,20 |
+| Mise en sachet | − 0,60 |
+| **Coût à la sortie de l’atelier** | **1,90** |
+
+L’atelier a aussi payé 400 € pour évacuer des eaux usées.
+
+?! Quel est le coût de production d’un savon ? Quel serait-il si l’on jetait les copeaux sans frais ?
+> **Total à donner aux savons.** 48 000 + 400 − 1 000 × 1,90 = 46 500 €.
+> **Par savon.** 46 500 ÷ 20 000 = 2,325 €.
+> **Copeaux jetés.** 48 400 ÷ 20 000 = 2,42 €.
+> **La phrase.** Le bocal de copeaux réduit le coût de chaque savon de près de dix centimes, et laisse en plus 300 € de bénéfice.
+
+## Des restes qui parlent
+
+Un déchet est aussi un **signal**. S’il y a plus de copeaux que d’habitude, la lame est usée, le moule est mal réglé ou un nouvel employé apprend. On suit donc un **taux de rebut** : matière perdue ÷ matière utilisée.
+
+| Mois | Savon produit, kg | Copeaux, kg | Taux |
+| Janvier | 2 400 | 100 | 4,0 % |
+| Février | 2 350 | 118 | 4,8 % |
+| Mars | 2 300 | 150 | 6,1 % |
+
+Le taux se calcule sur le total : 150 ÷ 2 450 = 6,1 %. La courbe monte. Vendre les copeaux ne doit pas faire oublier qu’au kilo, un savon se vend plus de dix fois le prix de ses copeaux.
+
+? Une boulangerie vend son pain d’hier en chapelure. Comment appeler cette chapelure ?
++ Un sous-produit : elle demande un travail, puis elle se vend
+~ Un déchet sans valeur
+~ Un produit principal
+> Le pain reste l’activité. La chapelure récupère une partie de ce qui serait perdu.
+
+## La planète compte aussi
+
+La loi et les clients demandent de moins en moins de déchets. Le meilleur reste est celui que l’on n’a pas produit. On réfléchit donc dans cet ordre : **éviter**, réutiliser, recycler, et seulement après, évacuer.
+
+?! Une scierie dépense 90 000 € dans le mois. Elle obtient 300 m³ de planches, 40 tonnes de sciure et des écorces. La sciure se vend 25 € la tonne, après 5 € de mise en sac et 2 € de transport, sans bénéfice espéré. Évacuer les écorces coûte 600 €. Trouvez le coût d’un mètre cube de planches. Un voisin propose d’emporter gratuitement les écorces pour son jardin : que change cette offre ?
+> **Sciure.** 25 − 5 − 2 = 18 € la tonne, soit 720 €.
+> **Planches.** 90 000 + 600 − 720 = 89 880 €. Par mètre cube : 299,60 €.
+> **Avec le voisin.** Les 600 € disparaissent : 89 280 ÷ 300 = 297,60 €. On gagne 2 € par mètre cube, et un voisin content.
+
+= Déchet : Reste de fabrication, sans valeur ou vendu tel quel.
+= Sous-produit : Produit secondaire, né de la fabrication du produit principal.
+= Taux de rebut : Part de la matière ou des produits perdue pendant la fabrication.
+
+!retenir Un déchet inutile coûte, un déchet vendu soulage, un sous-produit se calcule à l’envers.
+
+# L’usine à moitié vide | 3
+
+En juillet, la savonnerie ne fabrique que 12 000 savons, au lieu de 20 000. Le coût d’un savon bondit de 3,55 € à 4,75 €. Un vendeur panique : « Il faut augmenter les prix ! » En plein mois calme ? Voilà comment on finit avec 8 000 savons.
+
+## Un coût qui a la fièvre
+
+Charges fixes : 36 000 € par mois. Coût variable : 1,75 € par savon.
+
+| Mois | Savons | Fixes par savon | Coût complet |
+| Janvier | 24 000 | 1,50 | **3,25** |
+| Mars | 20 000 | 1,80 | **3,55** |
+| Juillet | 12 000 | 3,00 | **4,75** |
+
+%courbes Moins on fabrique, plus chaque savon porte lourd :: en euros par savon
+| Savons du mois, en milliers | Coût complet | Coût variable |
+| 4 | 10,75 | 1,75 |
+| 8 | 6,25 | 1,75 |
+| 12 | 4,75 | 1,75 |
+| 16 | 4 | 1,75 |
+| 20 | 3,55 | 1,75 |
+| 24 | 3,25 | 1,75 |
+
+L’équipe a travaillé aussi bien en juillet qu’en janvier. C’est le **volume** qui a changé. Le coût complet mélange donc deux histoires : le travail et le remplissage.
+
+## L’imputation rationnelle
+
+On ne donne au produit que la part des charges fixes qui correspond à l’activité **réelle**, comparée à une activité **normale**.
+
+Charges fixes imputées = charges fixes × activité réelle ÷ activité normale
+
+L’activité normale de la savonnerie est de 20 000 savons par mois.
+
+| | Janvier | Mars | Juillet |
+| Coefficient | 1,2 | 1,0 | 0,6 |
+| Charges fixes réelles | 36 000 | 36 000 | 36 000 |
+| Charges fixes **imputées** | 43 200 | 36 000 | 21 600 |
+| Par savon | 1,80 | 1,80 | 1,80 |
+| **Coût rationnel** | **3,55** | **3,55** | **3,55** |
+| **Écart** | Gain de 7 200 | 0 | Perte de 14 400 |
+
+Le savon coûte 3,55 € toute l’année. Et la **sous-activité** de juillet, 14 400 €, apparaît sur sa propre ligne : c’est le prix des machines à l’arrêt.
+
+%flux Lire l’écart : Activité réelle plus faible que la normale > Des charges fixes restent sans produit > Coût de sous-activité > On cherche des commandes, ou on réduit la capacité
+
+## Et à l’hôtel ?
 
 L’activité normale est de 23 200 nuits. Coût fixe du bâtiment : 580 000 €.
 
-? Avec l’imputation rationnelle, combien coûte le bâtiment pour une nuit vendue ?
+? Avec l’imputation rationnelle, combien coûte le bâtiment pour une nuit vendue, quand on en vend 20 000 ?
 + 25 €
 ~ 29 €
 ~ 0 €
 > 580 000 ÷ 23 200 = 25 €. Les 4 € restants sont le prix des chambres vides : 20 000 × 4 = 80 000 € de sous-activité.
 
-!retenir Le client paie sa nuit. Les chambres vides, c’est l’hôtel qui les paie. On sépare les deux lignes.
+Avec cette méthode, le client paie sa nuit. Les chambres vides, c’est l’hôtel qui les regarde en face.
+
+## Qu’est-ce qu’une activité « normale » ?
+
+| Choix | Avantage | Danger |
+| La capacité maximale | Simple | Personne n’y arrive jamais : on se croit toujours en faute |
+| La moyenne des dernières années | Réaliste | On s’habitue à la médiocrité |
+| Le budget de l’année | Lié aux objectifs | Il change selon l’humeur |
+
+On retient souvent la capacité théorique moins les arrêts **inévitables** : congés, entretien, réglages.
+
+## Là où la comptabilité est d’accord
+
+En comptabilité financière aussi, un stock ne doit pas contenir le coût de la sous-activité. Les 8 000 savons que l’on n’a **pas** fabriqués ne peuvent pas rendre les autres plus précieux.
+
+?! Dans un atelier, les charges d’un centre sont de 12 000 € fixes et 8 000 € variables pour 800 heures de travail. Activité normale : 1 000 heures. Calculez le coût d’une heure sans, puis avec imputation rationnelle, et le coût de sous-activité. Le mois suivant, l’atelier fait 1 100 heures, avec 11 000 € de charges variables : que se passe-t-il ?
+> **Sans.** 20 000 ÷ 800 = 25 €.
+> **Avec.** Fixes imputées : 12 000 × 0,8 = 9 600 €. Total : 17 600 ÷ 800 = 22 €. **Sous-activité.** 2 400 €.
+> **Mois suivant.** Fixes imputées : 12 000 × 1,1 = 13 200 €. Total : 24 200 ÷ 1 100 = 22 €. Gain de suractivité : 1 200 €.
+> **La phrase.** L’heure coûte 22 € dans les deux cas : l’équipe n’a pas changé d’efficacité. Seul le remplissage a bougé.
+> **À surveiller.** Une suractivité longue fatigue les gens et les machines.
+
+= Imputation rationnelle : Méthode qui donne aux produits la part des charges fixes correspondant à l’activité réelle.
+= Activité normale : Activité attendue dans des conditions habituelles.
+= Coût de sous-activité : Part des charges fixes payée pour une capacité restée vide.
+
+!retenir Le client paie son savon. La machine à l’arrêt a sa propre facture. On sépare les deux.
+
+# Suivre les gestes | 3
+
+La savonnerie vend un savon « Classique » par palettes, et un savon « Sur mesure » avec le logo d’un hôtel ou le prénom des mariés. Selon les comptes, le Sur mesure est une mine d’or. Pourtant, chaque fois qu’on en vend, l’atelier soupire. Mila décide d’écouter les soupirs.
+
+## Quand le partage ment
+
+Les charges indirectes, 180 000 €, étaient partagées selon les heures de travail : 15 € l’heure.
+
+| Par savon | Classique | Sur mesure |
+| Quantité | 200 000 | 20 000 |
+| Coût direct | 1,60 | 2,20 |
+| Charges indirectes, 0,05 h et 0,10 h | 0,75 | 1,50 |
+| **Coût** | **2,35** | **3,70** |
+| Prix | 4,00 | 7,50 |
+| **Marge** | **1,65** | **3,80** |
+
+Mais une palette de 5 000 savons Classiques demande **un** réglage. Cent savons pour un mariage demandent aussi **un** réglage. L’heure de travail ne voit pas cette différence.
+
+## La méthode des activités
+
+%flux Les activités consomment les ressources, les produits consomment les activités : Lister les gestes de l’atelier > Donner un coût à chaque geste > Trouver ce qui le déclenche > Compter les déclencheurs de chaque produit
+
+On l’appelle souvent **ABC**, pour « Activity Based Costing », le calcul des coûts par activités.
+
+| Activité | Coût | **Inducteur** | Nombre | Coût d’un inducteur |
+| Régler les machines | 48 000 | Le lot lancé | 240 | **200 €** |
+| Commander les matières | 27 000 | La commande | 180 | **150 €** |
+| Contrôler la qualité | 36 000 | Le contrôle | 600 | **60 €** |
+| Emballer | 33 000 | Le savon | 220 000 | **0,15 €** |
+| Livrer | 36 000 | La livraison | 450 | **80 €** |
+| **Total** | **180 000** | | | |
+
+Un **inducteur** n’est pas choisi parce qu’il est pratique. Il est choisi parce qu’il **cause** la dépense.
+
+## La consommation de chacun
+
+| Inducteur | Classique | Montant | Sur mesure | Montant |
+| Lots | 80 | 16 000 | 160 | 32 000 |
+| Commandes | 60 | 9 000 | 120 | 18 000 |
+| Contrôles | 200 | 12 000 | 400 | 24 000 |
+| Savons emballés | 200 000 | 30 000 | 20 000 | 3 000 |
+| Livraisons | 150 | 12 000 | 300 | 24 000 |
+| **Total** | | **79 000** | | **101 000** |
+| **Par savon** | | **0,395** | | **5,05** |
+
+79 000 + 101 000 = 180 000 €. Le total n’a pas changé. Le partage, si.
+
+| Par savon | Classique | Sur mesure |
+| Coût direct | 1,60 | 2,20 |
+| Activités | 0,395 | 5,05 |
+| **Coût** | **1,995** | **7,25** |
+| **Marge** | **2,005** | **0,25** |
+
+La mine d’or était une mine de travail.
+
+## La subvention cachée
+
+Le Classique payait 0,355 € de trop par savon : 200 000 × 0,355 = **71 000 €**. Le Sur mesure payait 3,55 € de moins : 20 000 × 3,55 = **71 000 €**. L’un finançait l’autre sans le savoir. On parle de **subventions croisées**.
+
+? Quel type de produit une méthode ancienne, basée sur les heures, fait-elle paraître trop bon marché ?
++ Un produit compliqué, fabriqué en petites séries
+~ Un produit simple, fabriqué en masse
+~ Tous les produits, de la même façon
+> Les petites séries déclenchent autant de réglages et de livraisons que les grandes, pour très peu d’heures.
+
+?! Un traiteur a 60 000 € de charges indirectes : préparer un devis, 12 000 € pour 300 devis ; installer une réception, 30 000 € pour 100 réceptions ; cuisiner, 18 000 € pour 9 000 repas. Les « Mariages » : 200 devis, 40 réceptions, 4 000 repas. Les « Entreprises » : 100 devis, 60 réceptions, 5 000 repas. Calculez la charge indirecte par repas de chaque famille. Comparez avec un partage simple par repas.
+> **Inducteurs.** Devis : 40 €. Réception : 300 €. Repas : 2 €.
+> **Mariages.** 8 000 + 12 000 + 8 000 = 28 000 €, soit 7 € par repas.
+> **Entreprises.** 4 000 + 18 000 + 10 000 = 32 000 €, soit 6,40 €.
+> **Partage simple.** 60 000 ÷ 9 000 = 6,67 € pour tous.
+> **Commentaire.** L’écart existe, mais il est modeste. Le vrai enseignement est ailleurs : deux cents devis pour quarante mariages. Quatre devis sur cinq ne servent à rien.
+
+= Activité : Ensemble de gestes qui servent un même but, comme livrer ou facturer.
+= Inducteur de coût : Facteur qui déclenche la dépense d’une activité.
+= Subvention croisée : Partage de coûts où un produit paie pour un autre.
+
+!retenir On ne demande plus « combien d’heures ? », mais « qui a déclenché ce geste ? »
+
+# Que faire de la vérité ? | 3
+
+Nadège regarde le tableau. Le Sur mesure ne gagne que 25 centimes. « On arrête ? » Mila lève la main. « Pas si vite. Un coût par activités ne dit pas : arrêtez. Il dit : regardez ici. »
+
+## Le coût d’un petit lot
+
+Un lot moyen de Sur mesure compte 125 savons. Il déclenche un réglage, trois quarts de commande, deux contrôles et demi, et presque deux livraisons.
+
+| Pour un lot | Calcul | Montant |
+| Réglage | 1 × 200 | 200,00 |
+| Commandes | 0,75 × 150 | 112,50 |
+| Contrôles | 2,5 × 60 | 150,00 |
+| Livraisons | 1,875 × 80 | 150,00 |
+| **Coût fixe d’un lot** | | **612,50** |
+
+Chaque savon ajoute 2,20 € de coût direct et 0,15 € d’emballage : 2,35 €. Au prix de 7,50 €, il laisse 5,15 €.
+
+- Lot minimum pour ne rien perdre : 612,50 ÷ 5,15 = **119 savons**.
+- Avec 500 savons, le coût tombe à 612,50 ÷ 500 + 2,35 = **3,58 €**.
+
+La vérité n’est donc pas « le Sur mesure est mauvais ». Elle est : « **les petits lots** sont mauvais ».
+
+## Quatre leviers d’action
+
+%matrice Agir sur les activités : Moins souvent = Une commande minimum de 200 savons > Moins cher = Un réglage rapide, préparé la veille > Autrement = Une livraison par semaine, pas une par lot > Mieux payé = Un forfait de 150 € pour toute personnalisation
+
+La première idée ne demande aucun investissement. La quatrième dit la vérité au client : personnaliser a un prix.
+
+## Quatre familles d’inducteurs
+
+| Niveau | Ce qui déclenche | Exemple |
+| L’**unité** | Chaque produit | Emballer un savon |
+| Le **lot** | Chaque série | Régler, contrôler, livrer |
+| Le **produit** | L’existence même du modèle | Dessiner un moule |
+| La **maison** | Rien de précis | Le toit, la direction |
+
+Le dernier niveau reste difficile à partager. La méthode par activités ne supprime pas toutes les discussions. Elle réduit la part que l’on partage au hasard.
+
+## Comparer les deux méthodes
+
+| | Centres d’analyse | Activités |
+| Découpage | Par service | Par geste, à travers les services |
+| Partage | Unité d’œuvre, souvent un volume | Inducteur, une cause |
+| Bien adaptée quand | Peu de produits, semblables | Beaucoup de produits, séries variées, services |
+| Coût de la méthode | Modéré | Plus élevé : enquêtes, comptages |
+| Aide à agir | Un peu | Beaucoup |
+
+!attention [L’excès de détail] Une grande banque avait défini 900 activités. Trois ans plus tard, plus personne ne mettait le modèle à jour. Vingt bonnes activités valent mieux que neuf cents abandonnées.
+
+? Une entreprise fabrique un seul produit, toujours de la même façon. Doit-elle passer à la méthode des activités pour connaître son coût ?
++ Ce n’est pas utile pour le calcul du coût : tout va au même produit
+~ Oui, c’est toujours plus précis
+~ Oui, la loi l’impose
+> Elle pourrait quand même étudier ses activités pour trouver des gaspillages. Mais aucun partage n’est à corriger.
+
+?! Le client « Château des Pins » commande 60 savons à son nom, dix fois par an. Prix : 7,50 €. Proposez trois offres possibles, chiffrées, en gardant 612,50 € de coût fixe par lot et 2,35 € par savon.
+> **Aujourd’hui, par an.** Ventes : 600 × 7,50 = 4 500 €. Coût : 10 × 612,50 + 600 × 2,35 = 7 535 €. Perte : 3 035 €.
+> **Offre 1, deux lots de 300.** Coût : 1 225 + 1 410 = 2 635 €. Gain : 1 865 €. Il faut stocker chez lui ou chez nous.
+> **Offre 2, garder dix lots, au juste prix.** Pour ne rien perdre : 7 535 ÷ 600 = 12,56 € le savon.
+> **Offre 3, savon Classique avec un joli ruban imprimé.** Coût proche de 2,30 €, prix de 5 € : gain d’environ 1 600 €.
+> **Conseil.** Proposer l’offre 1 avec une petite remise de 5 % : le client gagne 225 €, la savonnerie encore 1 640 €. Tout le monde sourit.
+
+= Coût par lot : Coût qui ne dépend pas du nombre d’unités, mais du nombre de séries lancées.
+= Management par activités : Usage de l’analyse des activités pour améliorer le travail, pas seulement pour calculer.
+
+!retenir Un coût par activités montre où frapper. Il ne remplace pas la négociation, ni le bon sens.
 
 # Trois clients, trois histoires | 3
 
 Dans le hall : un consultant pressé, un couple amoureux et Mme Vidal, en cure pour dix-huit nuits. Lequel rapporte le plus ? Le consultant paie le plus cher. Attention.
 
-## Suivre les gestes
+## La méthode des activités, au service des clients
+
+On peut calculer le coût d’un produit. On peut aussi calculer celui d’un **client**. C’est même la question posée à l’examen de 2026 : deux clients d’une même entreprise, l’un en apparence excellent, l’autre moins.
 
 | Activité | Ce qui la déclenche | Coût |
 | Traiter une réservation | Une réservation | 10 € |
@@ -13911,13 +15654,178 @@ Le consultant paie 40 € de plus que Mme Vidal par nuit. Il rapporte 1,28 € d
 ?! M. Auber voulait supprimer le tarif cure : « 70 €, c’est donné ! » Que lui répondez-vous en trois phrases ?
 > Une nuit de cure laisse 51,72 € de marge, presque autant qu’une nuit d’affaires. Elle remplit l’hôtel en hiver, quand la chambre resterait vide. Je propose de garder ce tarif de novembre à mars et de le limiter en été.
 
+## Classer ses clients
+
+%matrice Prix payé et coût servi : Paie bien, coûte peu = À choyer, à fidéliser > Paie bien, coûte cher = À simplifier : moins de factures, moins de changements > Paie peu, coûte peu = À garder, surtout hors saison > Paie peu, coûte cher = À renégocier, ou à laisser partir
+
+Avant de laisser partir un client, on pose trois questions. Apporte-t-il d’autres clients ? Remplit-il des périodes creuses ? Va-t-il grandir ? Mme Vidal amène chaque année deux amies.
+
 ? Quelle idée réduit vraiment le coût du couple ?
 + L’inviter à réserver en direct la prochaine fois
 ~ Supprimer son petit-déjeuner sans le dire
 ~ Refuser les plateformes demain matin
 > 42,75 € de commission : c’est la plus grosse ligne modifiable. Un petit mot au départ coûte peu.
 
+## Deux distributeurs, une surprise
+
+?! La savonnerie sert deux distributeurs. « Biovie » achète 40 000 savons à 3,80 €, en 10 livraisons, avec 10 factures et 2 réclamations. « Petits Bonheurs » achète 30 000 savons à 4,10 €, en 150 livraisons, avec 150 factures et 60 réclamations. Coût d’un savon à la sortie de l’usine : 2,60 €. Livraison : 80 €. Facture : 12 €. Réclamation : 90 €. Calculez la marge de chacun. Rédigez un avis court pour Nadège.
+> **Biovie.** 40 000 × 1,20 = 48 000 €. Moins 800, 120 et 180 : 46 900 €. Soit 1,17 € par savon.
+> **Petits Bonheurs.** 30 000 × 1,50 = 45 000 €. Moins 12 000, 1 800 et 5 400 : 25 800 €. Soit 0,86 € par savon.
+> **Avis.** « Petits Bonheurs paie 30 centimes de plus par savon, mais nous coûte bien davantage. Ses 150 petites livraisons absorbent à elles seules 12 000 €. Je propose un minimum de 1 000 savons par livraison, soit trente livraisons au lieu de 150 : nous gagnerions 9 600 € de transport et 1 440 € de factures. Il faut aussi comprendre les soixante réclamations. Si elles viennent de l’emballage, le client n’y est pour rien. »
+
+= Coût d’un client : Somme des activités déclenchées par un client précis.
+= Rentabilité d’un client : Marge laissée par un client après tout ce qu’il a fallu faire pour lui.
+
 !retenir Le prix affiché ment souvent. Suivez les gestes, ils disent la vérité.
+
+# Garder ou arrêter ? | 3
+
+« Les huiles de massage perdent 40 000 € par an. On arrête. » M. Auber a déjà rayé la ligne. Nadège pâlit : dans cette ligne, il y a Farid et sa petite presse. Mila demande une heure. Elle sait qu’un tableau peut condamner un innocent.
+
+## Le tableau qui accuse
+
+| En milliers d’euros | Savons | Sels | Huiles | Total |
+| Ventes | 960 | 240 | 120 | 1 320 |
+| Charges variables | 420 | 90 | 66 | 576 |
+| **Marge sur coût variable** | **540** | **150** | **54** | **744** |
+| Charges fixes propres | 180 | 70 | 40 | 290 |
+| **Marge sur coût spécifique** | **360** | **80** | **14** | **454** |
+| Charges communes, selon la surface | 252 | 54 | 54 | 360 |
+| **Résultat** | **108** | **26** | **− 40** | **94** |
+
+Les 360 000 € de charges **communes** sont le toit, la direction, la comptabilité. Elles existent avec ou sans huiles.
+
+## Le coût spécifique
+
+Le **coût spécifique** d’un produit réunit ses charges variables et les charges fixes qui n’existent que **pour lui**. Si le produit disparaît, elles disparaissent.
+
+Marge sur coût spécifique = ce que le produit apporte pour payer la maison commune.
+
+Les huiles apportent **+ 14 000 €**. Si on les arrête, on perd ces 14 000 €, et les 54 000 € de charges communes retombent sur les épaules des savons et des sels. Le résultat total passerait de 94 000 à **80 000 €**.
+
+%flux Faut-il arrêter un produit ? : Sa marge sur coût variable est-elle positive ? > Sa marge sur coût spécifique est-elle positive ? > Que ferait-on de la place libérée ? > Les autres produits en souffriraient-ils ?
+
+? Un produit a une marge sur coût variable de 30 000 € et des charges fixes propres de 45 000 €, que l’on peut supprimer. Que faire ?
++ L’arrêter, si l’on ne peut ni augmenter ses ventes ni réduire ses frais
+~ Le garder, car sa marge sur coût variable est positive
+~ Le garder, car il aide à payer les charges communes
+> Il coûte 45 000 € pour en apporter 30 000. Il ne paie même pas ses propres frais. Il n’aide personne.
+
+## Avant de tuer un produit
+
+Même une marge spécifique négative ne suffit pas toujours.
+
+| Question | Exemple |
+| Attire-t-il d’autres ventes ? | Le client d’huile achète aussi trois savons |
+| Est-il jeune ? | Une deuxième année est rarement bénéficiaire |
+| Ses charges fixes disparaîtraient-elles vraiment ? | Un bail court encore trois ans |
+| Que deviendrait l’équipe ? | Farid pourrait passer aux sels |
+| Un meilleur produit attend-il la place ? | Une gamme pour bébé, à 30 000 € de marge |
+
+La dernière question renverse la décision : si la petite presse pouvait rapporter 30 000 € avec un autre produit, garder les huiles **coûterait** 16 000 €.
+
+## Fermer le restaurant de l’hôtel ?
+
+Le restaurant a 140 000 € de marge sur coût variable et 155 000 € de charges fixes propres. Il perd donc 15 000 €. M. Auber ressort son stylo rouge.
+
+? Une enquête dit que 8 % des clients ne viendraient plus sans restaurant. L’hôtel vend 19 000 nuits, avec 80 € de marge chacune. Que devient le calcul ?
++ Fermer ferait gagner 15 000 € et perdre 121 600 €
+~ Fermer ferait gagner 15 000 €, c’est tout
+~ Fermer ferait gagner 155 000 €
+> 19 000 × 8 % × 80 = 121 600 €. Le restaurant ne vend pas des repas. Il vend des nuits.
+
+?! Une salle de sport a trois activités. Musculation : marge sur coût variable 90 000 €, frais propres 40 000 €. Cours collectifs : 60 000 € et 35 000 €. Piscine : 45 000 € et 62 000 €. Charges communes : 50 000 €. Calculez le résultat, puis celui obtenu sans la piscine. Une enquête montre que 15 % des clients des deux autres activités partiraient. Conseillez la direction.
+> **Aujourd’hui.** 50 000 + 25 000 − 17 000 − 50 000 = 8 000 €.
+> **Sans la piscine, clients fidèles.** 25 000 €.
+> **Avec 15 % de départs.** La marge des autres baisse de 150 000 × 15 % = 22 500 €. Résultat : 2 500 €.
+> **Conseil.** Fermer la piscine n’améliore rien si l’enquête dit vrai. Avant d’agir, vérifier ce chiffre, car le point d’équilibre est à 17 000 ÷ 150 000 = 11,3 % de départs. En attendant, réduire l’énergie, la première dépense de la piscine, ou la louer le matin à une école.
+
+= Coût spécifique : Coût variable plus charges fixes propres au produit.
+= Charges communes : Charges partagées par plusieurs produits, qui restent si l’un d’eux disparaît.
+= Marge sur coût spécifique : Contribution d’un produit au paiement des charges communes.
+
+!retenir Une perte sur le papier peut nourrir la maison. Avant de couper une branche, regardez ce qu’elle porte.
+
+# Le savon de plus | 3
+
+Nadège peut lancer un, deux, trois lots de savons de luxe par semaine. Le deuxième coûte moins que le premier. Le troisième encore moins. Au cinquième, l’équipe fait des heures supplémentaires et la machine chauffe. Quand faut-il s’arrêter ?
+
+## Le coût marginal
+
+Le **coût marginal** est le coût de la **dernière** unité ou du dernier lot. On le trouve par différence.
+
+| Lots | Coût total | Coût **marginal** | Coût **moyen** |
+| 1 | 3 000 | 3 000 | 3 000 |
+| 2 | 4 400 | 1 400 | 2 200 |
+| 3 | 5 400 | 1 000 | 1 800 |
+| 4 | 6 800 | 1 400 | **1 700** |
+| 5 | 9 000 | 2 200 | 1 800 |
+| 6 | 12 300 | 3 300 | 2 050 |
+
+Au début, la charge fixe se partage et l’équipe trouve son rythme : le coût moyen baisse. Puis la fatigue, les heures supplémentaires et les pannes arrivent : il remonte.
+
+%courbes La courbe qui descend, puis remonte :: coût d’un lot en euros
+| Lots par semaine | Coût marginal | Coût moyen | Prix de vente |
+| 1 | 3 000 | 3 000 | 2 500 |
+| 2 | 1 400 | 2 200 | 2 500 |
+| 3 | 1 000 | 1 800 | 2 500 |
+| 4 | 1 400 | 1 700 | 2 500 |
+| 5 | 2 200 | 1 800 | 2 500 |
+| 6 | 3 300 | 2 050 | 2 500 |
+
+Tant que le coût marginal reste **sous** le coût moyen, il le tire vers le bas. Dès qu’il passe **au-dessus**, il le tire vers le haut. Ils se croisent donc près du point le plus bas.
+
+## Deux sommets à ne pas confondre
+
+Un lot se vend 2 500 €.
+
+| Lots | Ventes | Coût total | Résultat |
+| 3 | 7 500 | 5 400 | 2 100 |
+| 4 | 10 000 | 6 800 | 3 200 |
+| 5 | 12 500 | 9 000 | **3 500** |
+| 6 | 15 000 | 12 300 | 2 700 |
+
+| | Optimum **technique** | Optimum **économique** |
+| Question | Quand le coût moyen est-il le plus bas ? | Quand le résultat est-il le plus grand ? |
+| Réponse | 4 lots | **5 lots** |
+| Règle | Coût moyen = coût marginal | Coût marginal = **recette marginale** |
+
+Le cinquième lot coûte 2 200 € et rapporte 2 500 € : on le fait. Le sixième coûte 3 300 € : on s’arrête.
+
+!exemple [La dernière part de gâteau] Votre plaisir total est le plus grand quand la prochaine bouchée ne vous apporte plus rien. Pas quand la bouchée **moyenne** est la meilleure. Sinon, on s’arrêterait après la première.
+
+## Avec une formule
+
+Parfois, le coût total s’écrit avec une fonction. Pour un atelier, C(q) = 0,5 q² + 20 q + 800, et le prix est de 100 €.
+
+- Le coût marginal est la **dérivée** : q + 20.
+- Optimum économique : q + 20 = 100, donc q = **80**. Résultat : 8 000 − (3 200 + 1 600 + 800) = 2 400 €.
+- Coût moyen : 0,5 q + 20 + 800 ÷ q. Il est le plus bas quand il égale le coût marginal : 0,5 q = 800 ÷ q, donc q² = 1 600 et q = **40**. Coût moyen : 60 €.
+
+La dérivée mesure simplement la pente : de combien le coût monte si l’on ajoute un tout petit peu.
+
+? Le coût marginal d’un produit est de 14 €, son coût moyen de 18 €, et son prix de 16 €. Faut-il en fabriquer un de plus ?
++ Oui, il ajoute 2 € au résultat
+~ Non, il est vendu sous son coût moyen
+~ Non, car l’entreprise est en perte
+> L’unité de plus rapporte 16 € et coûte 14 €. L’entreprise perd peut-être de l’argent au total, mais elle en perdra moins.
+
+## Quand le coût marginal est égal au coût variable
+
+Si la capacité est libre, si l’équipe est là et si les matières ne changent pas de prix, une unité de plus coûte seulement son coût variable. C’est le cas de la chambre vide. Dès qu’il faut une machine, une personne ou des heures plus chères, le coût marginal comprend **aussi** cette marche.
+
+?! Une boulangerie fabrique 400 baguettes par nuit pour 300 €. Pour en faire 500, elle dépenserait 345 €. Pour 600, il faudrait un apprenti deux heures : 432 €. La baguette se vend 0,60 € aux restaurants. Calculez les coûts marginaux par baguette, les coûts moyens et la bonne quantité.
+> **De 400 à 500.** 45 € pour 100 : 0,45 €. **De 500 à 600.** 87 € pour 100 : 0,87 €.
+> **Coûts moyens.** 0,75 €, 0,69 €, 0,72 €.
+> **Décision.** Les cent premières rapportent 0,15 € chacune : oui. Les cent suivantes perdent 0,27 € : non. On s’arrête à 500.
+> **À noter.** Ici, le coût moyen le plus bas tombe aussi à 500. C’est un hasard, pas une règle.
+
+= Coût marginal : Coût d’une unité ou d’un lot supplémentaire.
+= Optimum technique : Quantité où le coût moyen est le plus bas.
+= Optimum économique : Quantité où le résultat est le plus grand.
+= Recette marginale : Recette apportée par une unité supplémentaire.
+
+!retenir Tant que le suivant rapporte plus qu’il ne coûte, on continue. Dès qu’il coûte plus, on range les outils.
 
 # Dire oui, dire non | 3
 
@@ -13928,41 +15836,277 @@ Un club de marche appelle : 30 chambres, deux nuits, 55 € la nuit. Tiago, à l
 En semaine, il resterait assez de chambres, sauf pour 12 clients que l’on devrait refuser chaque nuit.
 
 | Élément | Calcul | Montant |
-| Marge du groupe | 30 × 2 × (55 − 16) | 2 340 |
-| Repas du groupe | | 480 |
-| **Total** | | **2 820** |
-| Clients refusés | 12 × 2 × (100 − 16) | 2 016 |
-| **Gain** | | **804** |
+| Marge du groupe | 30 × 2 × (55 − 20) | 2 100 |
+| Marge des repas du groupe | | 480 |
+| **Total** | | **2 580** |
+| Clients refusés | 12 × 2 × (100 − 20) | 1 920 |
+| **Gain** | | **660** |
 
-Ce que l’on perd en disant oui s’appelle le **coût d’opportunité**. Il n’est écrit nulle part.
+Ce que l’on perd en disant oui s’appelle le **coût d’opportunité**. Il n’est écrit nulle part. Aucune facture ne le rappelle.
 
 ?! Le même groupe veut venir un week-end de juillet. Il faudrait refuser 25 clients par nuit. Que répondre ?
-> **Clients refusés.** 25 × 2 × 84 = 4 200 €.
-> **Groupe.** 2 820 €.
-> **Décision.** Non, on perdrait 1 380 €. Mais on peut proposer un mardi, ou un prix de 78 € la nuit.
-> **Vérification du prix.** À 78 €, la marge du groupe est de 30 × 2 × 62 + 480 = 4 200 €. C’est le prix où l’hôtel est indifférent.
+> **Clients refusés.** 25 × 2 × 80 = 4 000 €. **Groupe.** 2 580 €.
+> **Décision.** Non, on perdrait 1 420 €. Mais on peut proposer un mardi, ou un prix plus haut.
+> **Prix d’équilibre.** (4 000 − 480) ÷ 60 + 20 = 78,67 € la nuit. À ce prix, l’hôtel est indifférent.
 
-## Fermer le restaurant ?
+## Une commande exceptionnelle à l’usine
 
-Le restaurant a 140 000 € de marge sur coût variable et 155 000 € de charges fixes propres. Il perd donc 15 000 €. M. Auber sort son stylo rouge.
+Un supermarché demande 10 000 savons à 2,60 €. Le coût complet est de 3,55 €. Nadège veut raccrocher.
 
-? Une enquête dit que 8 % des clients ne viendraient plus sans restaurant. L’hôtel vend 19 000 nuits, avec 80 € de marge chacune. Que devient le calcul ?
-+ Fermer ferait gagner 15 000 € et perdre 121 600 €
-~ Fermer ferait gagner 15 000 €, c’est tout
-~ Fermer ferait gagner 155 000 €
-> 19 000 × 8 % × 80 = 121 600 €. Le restaurant ne vend pas des repas. Il vend des nuits.
+| | Capacité libre | Usine déjà pleine |
+| Prix | 2,60 | 2,60 |
+| Coût qui apparaît vraiment | 1,75 | 1,75, **plus** 2,25 de marge perdue sur un client normal |
+| Effet par savon | **+ 0,85** | **− 1,40** |
+| Effet total | + 8 500 | − 14 000 |
+
+Le même prix est bon un jour, mauvais un autre. Tout dépend de ce que l’on aurait fait sans cette commande.
+
+%flux Cinq questions avant de dire oui : La capacité est-elle libre ? > Quels coûts vont vraiment naître ? > Qui devra-t-on refuser ? > Les autres clients l’apprendront-ils ? > Est-ce une fois, ou le début d’une habitude ?
+
+La quatrième question fait peur aux commerçants. Si les boutiques découvrent les mêmes savons à moitié prix au supermarché, elles demanderont la même chose. On change alors la forme, l’emballage ou la marque.
+
+## Faire ou faire faire ?
+
+La savonnerie fabrique ses boîtes en carton : 0,38 € pièce, dont 0,22 € de coûts variables, 0,06 € de charges fixes propres et 0,10 € de charges communes. Un fournisseur propose 0,30 €. Besoin : 100 000 boîtes.
+
+| | Garder | Acheter |
+| Coûts variables | 22 000 | |
+| Charges fixes propres, évitables | 6 000 | |
+| Achat | | 30 000 |
+| Charges communes | 10 000 | 10 000 |
+| **Total** | **38 000** | **40 000** |
+
+Comparer 0,38 € et 0,30 € faisait croire à une économie. En réalité, les 0,10 € de charges communes ne partiront pas. On garde l’atelier… sauf si l’on trouve une meilleure idée pour sa place.
+
+? Dans une décision, que fait-on d’une dépense déjà payée et impossible à récupérer ?
++ On l’ignore : elle est la même dans tous les cas
+~ On l’ajoute au coût de la nouvelle solution
+~ On la partage en deux
+> On parle de **coût perdu**. Il fait mal, mais il ne doit pas décider à notre place. Continuer un mauvais projet « parce qu’on a déjà payé » coûte deux fois.
+
+?! Une entreprise de nettoyage a une équipe libre le samedi. Un théâtre propose 380 € pour quatre heures. Coûts : produits 25 €, prime de samedi 120 €, camionnette, 15 € d’essence et 30 € d’assurance déjà payée à l’année. Accepter obligerait à annuler, un samedi sur quatre, une mission qui laisse 260 € de marge. Que décider ?
+> **Marge d’un samedi.** 380 − 25 − 120 − 15 = 220 €. L’assurance ne compte pas : elle est payée de toute façon.
+> **Coût d’opportunité moyen.** 260 ÷ 4 = 65 € par samedi.
+> **Gain moyen.** 155 € par samedi.
+> **Décision.** Oui. Mieux encore : négocier trois samedis sur quatre, et garder l’autre mission. On gagnerait 220 € par samedi au théâtre sans rien perdre.
 
 = Coût d’opportunité : Gain auquel on renonce en choisissant une solution.
+= Coût perdu : Dépense déjà faite, que l’on ne récupérera pas, quelle que soit la décision.
+= Coût évitable : Coût qui disparaît si l’on arrête une activité.
+= Commande exceptionnelle : Commande unique, en dehors des clients et des prix habituels.
 
-!retenir Une décision se juge sur ce qui change partout, pas seulement dans le service qui la prend.
+!retenir Une décision se juge sur ce qui change : ce qui apparaît, ce qui disparaît, et ce à quoi l’on renonce.
 
-# Deviner juillet | 4
+# La bonne clé pour la bonne porte | 3
 
-La boule de cristal de l’hôtel est un tableur. Elle a un avantage : elle explique ses erreurs.
+Mila ouvre sa boîte à outils devant M. Auber. Six méthodes, six étiquettes. « Laquelle est la meilleure ? » demande-t-il. « Laquelle de vos chaussures est la meilleure ? » répond-elle. « Pour aller où ? »
 
-## Prévoir avec autre chose que le temps
+## Le grand tableau
 
-Mila remarque que les nuits suivent le nombre de curistes aux thermes voisins, connu dès février grâce aux inscriptions.
+| Question du dirigeant | Méthode | Le chiffre à regarder |
+| À quel prix moyen vendre toute l’année ? | Coût complet | Coût de revient, plus une marge |
+| Que vaut notre stock ? | Coût complet, avec activité normale | Coût de production |
+| Le mois est-il mauvais à cause de l’équipe ou du volume ? | Imputation rationnelle | Écart de sous-activité |
+| Nos petites séries sont-elles rentables ? | Activités | Coût d’un lot, d’un client |
+| Faut-il arrêter un produit ? | Coût spécifique | Marge sur coût spécifique |
+| À partir de quand gagne-t-on ? | Coût variable | Seuil de profitabilité |
+| Faut-il accepter cette commande ? | Coût marginal et coût d’opportunité | Ce qui change |
+
+%flux Choisir en trois questions : Court terme ou long terme ? > Une décision ponctuelle ou un prix durable ? > Des produits semblables ou très différents ?
+
+## Le même produit sous six lumières
+
+Reprenons le savon Classique, vendu 4 €.
+
+| Lumière | Coût | Marge | On conclut… |
+| Coût variable | 1,75 | 2,25 | Chaque savon aide à payer l’usine |
+| Coût complet, mois calme | 4,75 | − 0,75 | À lire avec prudence : c’est surtout du vide |
+| Coût rationnel | 3,55 | 0,45 | À activité normale, le savon est rentable |
+
+Trois chiffres, aucun faux. Celui qui n’en montre qu’un peut faire dire n’importe quoi au savon.
+
+## Retrouver le résultat des comptes
+
+Les coûts sont calculés librement. À la fin, il faut pourtant retomber sur le résultat de la comptabilité financière. On fait un tableau de **concordance**. Voici celui de la Cirerie Morel en octobre.
+
+| Élément | Montant |
+| Résultat Petite Flamme | 28 950,00 |
+| Résultat Grande Flamme | 22 852,00 |
+| **Résultat des coûts** | **51 802,00** |
+| Charges supplétives, comptées dans les coûts seulement | + 1 200,00 |
+| Charges non incorporables, absentes des coûts | − 900,00 |
+| Cire manquante à l’inventaire | − 39,60 |
+| **Résultat comptable** | **52 062,40** |
+
+Si les deux chiffres ne se rejoignent pas, une charge a été oubliée ou comptée deux fois. Cette vérification prend dix minutes. Elle évite des mois d’erreur.
+
+? La cirerie a ajouté 1 200 € pour le travail non payé de Mme Morel. Pourquoi les **ajouter** au résultat des coûts pour retrouver celui des comptes ?
++ Parce qu’ils avaient diminué le résultat des coûts, alors qu’ils n’existent pas en comptabilité
+~ Parce que Mme Morel doit être payée
+~ Parce que ce sont des recettes
+> On défait ce que l’on avait fait. Les coûts étaient plus lourds que les comptes de 1 200 €.
+
+## Présenter un coût sans mentir
+
+Trois phrases à écrire près de chaque coût :
+
+1. « Ce coût comprend… et ne comprend pas… »
+2. « Il est calculé pour une activité de… »
+3. « Il répond à la question… »
+
+?! Un directeur d’école privée vous dit : « Un élève nous coûte 6 400 € par an, et nous demandons 6 000 €. Chaque nouvel élève nous fait donc perdre 400 €. » L’école a 300 élèves pour 360 places. Coûts : 1 500 000 € fixes et 420 000 € variables. Répondez-lui avec des chiffres.
+> **Le calcul du directeur.** (1 500 000 + 420 000) ÷ 300 = 6 400 €. Il est exact.
+> **Coût variable.** 420 000 ÷ 300 = 1 400 € par élève.
+> **Un élève de plus.** Il rapporte 6 000 € et coûte 1 400 €. Il améliore le résultat de 4 600 €.
+> **Résultat actuel.** 300 × 4 600 − 1 500 000 = − 120 000 €. **Seuil.** 1 500 000 ÷ 4 600 = 326,1, soit 327 élèves.
+> **La réponse.** « Ce n’est pas l’élève de plus qui vous coûte, ce sont les 60 places vides. Vingt-sept inscriptions suffisent pour sortir de la perte. »
+
+= Concordance : Rapprochement entre le résultat des coûts et le résultat de la comptabilité financière.
+
+!retenir On choisit sa méthode comme ses chaussures : d’après le chemin. Et l’on dit toujours lesquelles on porte.
+
+# Une promesse chiffrée | 4
+
+Octobre. M. Auber déplie une carte de France. « Cette année, nous irons ici ! » Il pointe la mer. « Avec quel argent, quel train et combien de sandwichs ? » demande Mila. Un rêve devient un projet le jour où quelqu’un compte les sandwichs.
+
+## Trois horizons
+
+%pyramide Du rêve au lundi matin : La stratégie, cinq ans, « devenir l’hôtel de cure le plus durable d’Auvergne » > Le plan, trois ans, « rénover trois étages, former tout le monde » > Le budget, un an, « vendre 19 400 nuits, dépenser 60 000 € de linge »
+
+Le **budget** traduit un objectif en chiffres, pour une période, un service et un responsable. Il répond à quatre questions : quoi, combien, quand, qui ?
+
+| Un budget **est** | Un budget **n’est pas** |
+| Une promesse que l’on peut vérifier | Une boule de cristal |
+| Un moyen de coordonner les services | Une enveloppe que l’on doit vider |
+| Une base pour comprendre les écarts | Un outil pour punir |
+
+## Un budget en entraîne un autre
+
+On commence presque toujours par les **ventes**. Le reste suit, comme des dominos.
+
+%flux La chaîne des budgets : Ventes, combien de clients ? > Production, combien fabriquer ? > Achats, quelles matières et quand ? > Équipe et charges, qui et avec quoi ? > Investissements, faut-il une machine ? > Résultat prévu
+
+Si l’usine est petite et la demande immense, on commence par la **production**. On part toujours de ce qui **limite**.
+
+## Le budget de production de la savonnerie
+
+Nadège veut garder, à la fin de chaque trimestre, un stock égal à 10 % des ventes du trimestre suivant. Au départ, il y a 8 000 savons.
+
+| | T1 | T2 | T3 | T4 | Année |
+| Ventes prévues | 50 000 | 60 000 | 55 000 | 75 000 | 240 000 |
+| Plus stock final voulu | 6 000 | 5 500 | 7 500 | 5 200 | 5 200 |
+| Moins stock de départ | 8 000 | 6 000 | 5 500 | 7 500 | 8 000 |
+| **À produire** | **48 000** | **59 500** | **57 000** | **72 700** | **237 200** |
+
+L’atelier peut fabriquer 65 000 savons par trimestre. Le quatrième trimestre dépasse de 7 700. Voilà exactement à quoi sert un budget : on découvre le problème en octobre, pas le 12 décembre.
+
+? Quelle solution coûte probablement le moins cher ?
++ Fabriquer 7 700 savons de plus au troisième trimestre
+~ Refuser des clients en décembre
+~ Acheter une deuxième machine pour quinze jours
+> Le troisième trimestre passerait à 64 700 savons, sous la limite. Il faudra seulement un peu de place dans la réserve.
+
+## Le calendrier
+
+| Mois | Étape | Qui ? |
+| Septembre | Objectifs et hypothèses communes | M. Auber |
+| Octobre | Premières propositions | Chaque responsable |
+| Novembre | Discussions, corrections | Les responsables et Mila |
+| Décembre | Adoption, puis découpage par mois | La direction |
+| Chaque mois | Comparaison, explication, action | Tout le monde |
+
+Les hypothèses communes évitent un accident classique : le restaurant prévoit 20 000 clients pendant que les chambres en prévoient 18 000.
+
+## Fixe, flexible ou glissant ?
+
+| Budget | Idée | Quand l’utiliser |
+| **Fixe** | Un seul niveau d’activité | Les frais de direction |
+| **Flexible** | Il se recalcule pour l’activité réelle | Ménage, cuisine, atelier |
+| **Glissant** | Chaque trimestre, on ajoute un trimestre | Un monde qui change vite |
+
+Le budget flexible du ménage s’écrit : 90 000 + 6 × nuits. Pour 19 000 nuits, il donne 204 000 €. Pour 20 000 nuits, 210 000 €. On ne reprochera donc pas à Josiane les 1 000 chambres de plus.
+
+?! Une fabrique de sirops prévoit de vendre 12 000, 18 000 et 30 000 bouteilles sur trois mois, puis 20 000 le mois suivant. Elle veut finir chaque mois avec 25 % des ventes du mois suivant. Stock de départ : 3 000. Chaque bouteille demande 0,4 kg de sucre. Établissez le budget de production, puis le besoin en sucre. La capacité est de 24 000 bouteilles par mois : que proposez-vous ?
+> **Stocks de fin.** 4 500, 7 500, 5 000.
+> **Production.** 12 000 + 4 500 − 3 000 = 13 500. 18 000 + 7 500 − 4 500 = 21 000. 30 000 + 5 000 − 7 500 = 27 500.
+> **Sucre.** 5 400 kg, 8 400 kg et 11 000 kg.
+> **Capacité.** Il manque 3 500 bouteilles le troisième mois. On fabrique 3 000 de plus le deuxième (24 000, le maximum) et 500 de plus le premier (14 000).
+> **Prix de cette solution.** Un peu de stock plus tôt. C’est moins cher qu’un client perdu en plein été.
+
+= Budget : Prévision chiffrée d’un objectif, pour une période et un responsable.
+= Budget flexible : Budget qui se recalcule selon l’activité réelle.
+= Budget glissant : Budget que l’on prolonge régulièrement, en ajoutant la période suivante.
+= Budget de production : Quantités à fabriquer, calculées à partir des ventes et des stocks voulus.
+
+!retenir Produire = vendre + stock final − stock de départ. Et un problème trouvé en octobre coûte dix fois moins cher qu’en décembre.
+
+# Le matelas de Ravi | 4
+
+« J’ai besoin de 100 000 € de produits », dit Ravi, chef de cuisine. Mila sourit. « Et si je vous donne 90 000 ? » Silence. « Ça ira », répond Ravi. Trop vite.
+
+## Le petit jeu de la négociation
+
+Ravi avait gonflé sa demande, parce qu’il sait que l’on coupe toujours 10 %. Mila coupe toujours 10 %, parce qu’elle sait que Ravi gonfle toujours. Tout le monde ment un peu, et le budget ne prévoit plus rien.
+
+Cette réserve cachée a un nom : le **matelas budgétaire**. On demande trop de charges, ou l’on promet trop peu de ventes, pour être tranquille.
+
+| Jeu | Ce que l’on voit | Remède |
+| Gonfler ses besoins | Une demande ronde, sans calcul | Demander : quantité × prix |
+| Promettre peu de ventes | Des objectifs toujours dépassés dès mars | Comparer avec le passé et le marché |
+| Dépenser en décembre | Des achats étranges avant Noël | Ne pas supprimer le budget l’an suivant parce qu’il n’a pas été vidé |
+| Reporter une dépense utile | Une réparation oubliée | Suivre aussi l’état des machines |
+
+## Imposer ou construire ensemble ?
+
+%matrice Trois façons de faire, et une quatrième : Imposé d’en haut = Rapide, cohérent, mais peu écouté > Construit par la base = Réaliste, motivant, mais long et parfois mou > Négocié = Un aller-retour, le plus courant > Sans discussion = Personne ne sait pourquoi, personne ne s’engage
+
+Un bon objectif ressemble à une étagère : assez haute pour que l’on s’étire, assez basse pour l’atteindre. Trop haute, on n’essaie plus.
+
+## Partir de zéro
+
+La plupart des budgets commencent par « l’an dernier, plus 2 % ». Les vieilles habitudes passent alors toutes les portes. Le **budget base zéro** pose une autre question : si ce service n’existait pas, le créerions-nous aujourd’hui ? À quel niveau ?
+
+!exemple [Le journal du hall] Depuis 1994, l’hôtel reçoit douze journaux chaque matin : 5 400 € par an. Un vrai compte montre que deux clients par jour en ouvrent un. On en garde trois. Personne n’avait jamais décidé d’en acheter douze : on avait oublié d’arrêter.
+
+Cette méthode est puissante, et fatigante. On l’applique à quelques services par an, à tour de rôle.
+
+? Un responsable atteint exactement 100,0 % de son budget de dépenses pendant cinq ans. Que penser ?
++ C’est suspect : il ajuste sans doute ses achats de décembre
+~ C’est un excellent gestionnaire, sans aucun doute
+~ Le budget est trop petit
+> La vraie vie n’est jamais aussi exacte. On regarde les dépenses des trois dernières semaines de l’année.
+
+## Que peut apporter un budget ?
+
+| Rôle | Ce que cela change |
+| **Prévoir** | On voit les trous avant de tomber |
+| **Coordonner** | Le restaurant et les chambres parlent des mêmes clients |
+| **Motiver** | On sait ce que l’on vise |
+| **Déléguer** | Dans son budget, Josiane décide sans demander |
+| **Évaluer** | On compare, puis on discute |
+
+Ces rôles se contredisent parfois. Si le budget sert à **évaluer** Ravi, il aura envie de demander trop. S’il sert à **prévoir**, il doit dire vrai. Beaucoup d’entreprises séparent donc les deux conversations.
+
+## Et ceux qui n’aiment pas les budgets ?
+
+Certaines organisations trouvent le budget trop lent, trop politique, vite dépassé. Elles utilisent des prévisions glissantes et se comparent à leurs voisins plutôt qu’à une promesse vieille de dix mois. D’autres gardent un budget simple : vingt lignes au lieu de deux cents.
+
+?! La responsable du spa, Lila, propose un chiffre d’affaires de 190 000 €. Elle a réalisé 185 000 €, 194 000 € et 200 000 € les trois dernières années. Une nouvelle cabine ouvre en janvier. Écrivez la question que vous lui posez, puis un courrier de cinq lignes pour fixer un objectif commun.
+> **La question.** « Qu’est-ce qui pourrait faire baisser les ventes l’an prochain, alors qu’elles montent depuis trois ans et qu’une cabine s’ajoute ? » On cherche une raison, pas un coupable.
+> **Le courrier.** « Bonjour Lila, merci pour ta proposition. Le spa a gagné 9 000 €, puis 6 000 € en deux ans. La nouvelle cabine permet environ quatre soins de plus par jour. Je te propose donc un objectif de 214 000 €, soit 7 % de plus. Si une praticienne s’absente longtemps, nous le corrigerons ensemble en juin. De quoi as-tu besoin pour y arriver ? »
+> **Pourquoi ça marche ?** Un fait, un calcul, une porte de sortie et une question.
+
+= Matelas budgétaire : Marge cachée qu’un responsable garde dans son budget pour être tranquille.
+= Budget base zéro : Méthode où chaque dépense doit être justifiée comme si elle était nouvelle.
+= Négociation budgétaire : Discussion entre un responsable et sa direction pour fixer un objectif et des moyens.
+
+!retenir Un budget honnête demande une direction honnête. Si l’on coupe toujours 10 %, on recevra toujours 10 % de mensonge.
+
+# Deux courbes qui dansent ensemble | 4
+
+Mila a remarqué une chose étrange. Les années où les thermes reçoivent beaucoup de curistes, l’hôtel est plein. Les années de pluie, c’est beaucoup moins clair. Peut-on mesurer une amitié entre deux chiffres ?
+
+## Regarder d’abord
 
 | Curistes, en milliers | Nuits, en centaines |
 | 10 | 150 |
@@ -13971,21 +16115,368 @@ Mila remarque que les nuits suivent le nombre de curistes aux thermes voisins, c
 | 13 | 176 |
 | 14 | 186 |
 
-?! Trouvez la droite et prévoyez l’année où l’on attend 15 000 curistes.
-> **Moyennes.** x̄ = 12 et ȳ = 168.
-> **Produits.** (− 2)(− 18) + (− 1)(− 10) + 0 + (1)(8) + (2)(18) = 90.
+%courbes Plus de curistes, plus de nuits :: nuits vendues dans l’année, en centaines
+| Curistes, en milliers | • Années observées |
+| 10 | 150 |
+| 11 | 158 |
+| 12 | 170 |
+| 13 | 176 |
+| 14 | 186 |
+
+Les points dessinent presque une droite. On appelle ce dessin un **nuage de points**. On le fait **toujours** avant de calculer.
+
+## Mesurer l’amitié
+
+Le **coefficient de corrélation**, noté r, va de − 1 à + 1.
+
+| Valeur de r | Ce que cela raconte |
+| Proche de + 1 | Les deux montent ensemble |
+| Proche de − 1 | Quand l’un monte, l’autre descend |
+| Proche de 0 | Pas de lien en ligne droite |
+
+Pour le calculer, on mesure comment chaque point s’éloigne de la moyenne. Ici, les moyennes sont 12 et 168.
+
+| x | y | Écart de x | Écart de y | Produit | Carré x | Carré y |
+| 10 | 150 | − 2 | − 18 | 36 | 4 | 324 |
+| 11 | 158 | − 1 | − 10 | 10 | 1 | 100 |
+| 12 | 170 | 0 | 2 | 0 | 0 | 4 |
+| 13 | 176 | 1 | 8 | 8 | 1 | 64 |
+| 14 | 186 | 2 | 18 | 36 | 4 | 324 |
+| **Total** | | | | **90** | **10** | **816** |
+
+r = 90 ÷ √(10 × 816) = 90 ÷ 90,33 = **0,996**.
+
+Le lien est très fort. Son carré, r² = 0,993, dit que 99 % des variations des nuits s’expliquent par les curistes. La calculatrice donne ces deux nombres en quelques touches. Sur la copie, écrivez la valeur **et** la phrase.
+
+## Un cousin sans lien
+
+Mila essaie la température du matin et le nombre de petits-déjeuners servis.
+
+| Température | Petits-déjeuners |
+| 5 | 60 |
+| 10 | 72 |
+| 15 | 58 |
+| 20 | 70 |
+| 25 | 65 |
+
+Elle trouve r = 40 ÷ √(250 × 148) = **0,21**. Il n’y a presque rien. Utiliser la météo pour commander les croissants serait une erreur élégante.
+
+## Le piège le plus célèbre
+
+!attention [Deux choses qui montent ensemble ne se causent pas forcément] Les ventes de glaces et les coups de soleil augmentent la même semaine. Les glaces ne brûlent pas la peau. Le soleil explique les deux. Avant de décider, cherchez le **pourquoi**, ou le troisième larron.
+
+? Une chaîne de magasins remarque que ses boutiques avec le plus de vendeurs ont le plus de ventes, avec r = 0,95. Peut-elle embaucher partout pour vendre plus ?
++ Pas sans autre preuve : les grandes boutiques ont peut-être plus de vendeurs parce qu’elles vendent plus
+~ Oui, 0,95 est une preuve
+~ Non, car 0,95 est faible
+> La flèche peut aller dans l’autre sens. On teste dans deux ou trois boutiques avant de décider pour toutes.
+
+## Bien choisir sa cause
+
+Une bonne cause pour prévoir a trois qualités : elle est **logique**, elle est **liée** (r proche de 1 ou de − 1), et surtout on la connaît **avant**. Les inscriptions aux thermes sont connues dès février. Voilà pourquoi elles sont précieuses.
+
+?! Une boutique compare sa publicité et ses visiteurs, en centaines. Publicité, en milliers d’euros : 2, 3, 5, 6, 9. Visiteurs : 30, 34, 41, 46, 54. Calculez r. La patronne conclut : « Chaque euro de publicité fait venir du monde. » Corrigez sa phrase.
+> **Moyennes.** 5 et 41.
+> **Produits des écarts.** 33 + 14 + 0 + 5 + 52 = 104. **Carrés.** 30 et 364.
+> **r.** 104 ÷ √(30 × 364) = 104 ÷ 104,5 = 0,995.
+> **Phrase corrigée.** « Les mois de forte publicité sont aussi les mois de forte affluence. Le lien est très fort. Mais je fais ma publicité avant Noël, quand les gens viendraient de toute façon. Pour savoir, je devrais en faire une fois en mars. »
+
+= Corrélation : Lien entre deux séries de chiffres qui bougent ensemble.
+= Coefficient de corrélation : Nombre entre − 1 et + 1 qui mesure la force d’un lien en ligne droite.
+= Nuage de points : Graphique où chaque observation est un point.
+
+!retenir On dessine, on calcule, on cherche la raison. Une corrélation montre deux danseurs. Elle ne dit pas qui a mis la musique.
+
+# La droite qui devine | 4
+
+La boule de cristal de l’hôtel est un tableur. Elle a un avantage sur l’autre : elle montre ses calculs.
+
+## Trouver la meilleure droite
+
+On cherche une droite y = a x + b qui passe **au plus près** de tous les points. « Au plus près » veut dire : la somme des carrés des erreurs est la plus petite possible. C’est la méthode des **moindres carrés**.
+
+- **a**, la pente = somme des produits des écarts ÷ somme des carrés des écarts de x.
+- **b**, le départ = moyenne de y − a × moyenne de x.
+
+?! Avec les chiffres du chapitre précédent, trouvez la droite et prévoyez l’année où l’on attend 15 000 curistes.
 > **Pente.** 90 ÷ 10 = 9. **Départ.** 168 − 9 × 12 = 60.
-> **Droite.** y = 9 x + 60, avec un coefficient de corrélation proche de 0,996.
+> **Droite.** y = 9 x + 60.
 > **Prévision.** 9 × 15 + 60 = 195, soit 19 500 nuits.
 > **La phrase.** Mille curistes de plus apportent environ 900 nuits.
 
+%courbes La droite et les points :: nuits vendues dans l’année, en centaines
+| Curistes, en milliers | • Années observées | Droite y = 9 x + 60 |
+| 10 | 150 | 150 |
+| 11 | 158 | 159 |
+| 12 | 170 | 168 |
+| 13 | 176 | 177 |
+| 14 | 186 | 186 |
+| 15 | | 195 |
+
+## Quand la cause est le temps
+
+Souvent, on ne connaît pas de cause. On prend alors le **temps** : année 1, année 2… La droite s’appelle une **tendance**.
+
+| Année | Sels de bain vendus, en milliers | Droite 5,1 x + 36,7 | Erreur |
+| 1 | 42 | 41,8 | + 0,2 |
+| 2 | 48 | 46,9 | + 1,1 |
+| 3 | 50 | 52,0 | − 2,0 |
+| 4 | 57 | 57,1 | − 0,1 |
+| 5 | 63 | 62,2 | + 0,8 |
+
+La sixième année : 5,1 × 6 + 36,7 = **67,3** milliers de paquets. Les erreurs s’annulent toujours : leur somme fait zéro. C’est une bonne vérification.
+
+## Séparer le fixe du variable
+
+La même droite retrouve les charges fixes cachées dans une facture. Voici l’énergie de l’hôtel pour quatre mois.
+
+| Nuits | Énergie |
+| 1 000 | 9 100 |
+| 1 400 | 10 900 |
+| 1 600 | 11 900 |
+| 2 000 | 14 100 |
+
+?! Trouvez la droite et dites ce que signifient a et b.
+> **Moyennes.** 1 500 nuits et 11 500 €.
+> **Produits.** (− 500)(− 2 400) + (− 100)(− 600) + (100)(400) + (500)(2 600) = 2 600 000. **Carrés.** 520 000.
+> **Droite.** a = 5 et b = 11 500 − 7 500 = 4 000.
+> **Sens.** Chaque nuit consomme 5 € d’énergie. Même vide, l’hôtel dépense 4 000 € par mois.
+
+## Les limites d’une règle de bois
+
+| Danger | Exemple | Précaution |
+| Aller trop loin | Prévoir 40 000 curistes | Rester près des valeurs connues |
+| Un point bizarre | L’année des travaux | Le retirer, et le dire |
+| Un changement de monde | Un concurrent ouvre | Interroger les personnes de terrain |
+| Trop peu de points | Trois années | Annoncer une fourchette |
+
+L’hôtel a 80 chambres, soit 29 200 nuits au maximum. Une droite n’en sait rien. Elle monterait volontiers jusqu’à 50 000.
+
+? Une droite donne une prévision de 19 500 nuits. Que doit écrire Mila dans sa note ?
++ « Environ 19 500 nuits, si les inscriptions aux thermes sont confirmées »
+~ « 19 500 nuits »
+~ « 19 500,00 nuits »
+> Une prévision a toujours une condition. Les centimes ne la rendent pas plus vraie.
+
+?! Un club de sport note ses adhérents : 210, 228, 240, 262, 270 sur cinq ans. Trouvez la tendance, prévoyez la sixième année et calculez la hausse moyenne. Le club n’a que 300 places dans ses vestiaires : que dire pour la suite ?
+> **Moyennes.** 3 et 242. **Produits.** 64 + 14 + 0 + 20 + 56 = 154. **Carrés.** 10.
+> **Droite.** y = 15,4 x + 195,8.
+> **Année 6.** 288,2, donc environ 288 adhérents. Chaque année en apporte 15.
+> **Année 7.** 303,6 : les vestiaires seront pleins. Le club a deux ans pour agir, par exemple avec des horaires décalés.
+
+= Ajustement linéaire : Recherche de la droite la plus proche d’un nuage de points.
+= Moindres carrés : Méthode qui rend la somme des carrés des erreurs la plus petite possible.
+= Tendance : Direction générale d’une série au fil du temps.
+
+!retenir a dit « combien de plus », b dit « le départ ». Et la prudence dit « si rien ne change ».
+
+# Quand la droite se plie | 4
+
+Les ventes en ligne de la savonnerie ne montent pas de marche en marche. Elles montent comme une bulle de savon qui gonfle. La droite de Mila passe à côté. Il faut une règle souple.
+
 ## Trois formes à reconnaître
 
-%matrice Quelle courbe choisir ? : Chaque année, + 900 nuits = Droite > Chaque année, + 12 % = Exponentielle > Progrès rapides, puis lents = Puissance > Points dans tous les sens = Aucune, on cherche une autre cause
+%matrice Quelle courbe choisir ? : Chaque année, + 900 = Droite, y = a x + b > Chaque année, + 30 % = Exponentielle, y = b × aˣ > Rapide au début, puis lent = Puissance, y = b × xᵃ > Points dans tous les sens = Aucune, on cherche une autre cause
 
-La troisième forme décrit bien l’**apprentissage**. Une nouvelle femme de chambre met 40 minutes par chambre le premier jour, puis de moins en moins. À chaque fois que son expérience double, son temps baisse d’environ 13 %. Puis il se stabilise. Personne ne nettoie une chambre en zéro minute, même Josiane.
+Le test est simple. On calcule les **différences** : si elles se ressemblent, c’est une droite. Puis les **rapports** : s’ils se ressemblent, c’est une exponentielle.
 
-## Une prévision, c’est aussi une erreur
+| Année | Ventes en ligne, en k€ | Différence | Rapport |
+| 1 | 200 | | |
+| 2 | 260 | 60 | 1,30 |
+| 3 | 338 | 78 | 1,30 |
+| 4 | 440 | 102 | 1,30 |
+| 5 | 572 | 132 | 1,30 |
+
+Les différences grandissent. Les rapports ne bougent pas. Verdict : **exponentielle**.
+
+## Le tour de magie du logarithme
+
+La méthode des moindres carrés ne connaît que les droites. Le **logarithme** déplie la courbe. Si y = b × aˣ, alors log y = x × log a + log b. C’est une droite !
+
+%flux Déplier, mesurer, replier : Calculer log y pour chaque année > Chercher la droite de log y > Lire sa pente et son départ > Faire 10 puissance chacun pour retrouver a et b
+
+| x | y | log y |
+| 1 | 200 | 2,3010 |
+| 2 | 260 | 2,4150 |
+| 3 | 338 | 2,5289 |
+| 4 | 440 | 2,6435 |
+| 5 | 572 | 2,7574 |
+
+- Pente : 0,1141. Donc a = 10^0,1141 = **1,30**.
+- Départ : 2,1868. Donc b = 10^2,1868 = **153,7**.
+- Courbe : y = 153,7 × 1,30ˣ.
+- Sixième année : 153,7 × 1,30⁶ = **742 000 €** environ.
+
+%courbes Une droite ne suffit pas :: ventes en ligne, en milliers d’euros
+| Année | • Ventes réelles | Exponentielle | Droite |
+| 1 | 200 | 200 | 177 |
+| 2 | 260 | 260 | 270 |
+| 3 | 338 | 338 | 362 |
+| 4 | 440 | 439 | 454 |
+| 5 | 572 | 571 | 547 |
+| 6 | | 742 | 639 |
+
+!attention [Aucune bulle ne gonfle toujours] La dixième année, la formule annonce 2 120 000 €, plus que toute l’usine. Une exponentielle est vraie un moment. Ensuite, le marché se remplit, un concurrent arrive ou l’atelier est plein.
+
+## Apprendre en faisant
+
+Au premier lot de coffrets, l’équipe met 40 minutes. Au deuxième, 34,8. Au quatrième, 30,3. Au huitième, 26,4. À chaque fois que l’expérience **double**, le temps baisse de 13 %. C’est une fonction **puissance** : on l’appelle la **courbe d’apprentissage**.
+
+Cette fois, on prend le logarithme des **deux** colonnes : log y = a × log x + log b. On trouve a = − 0,2 et b = 40. Donc y = 40 × x^(− 0,2).
+
+%courbes Le temps baisse vite, puis lentement :: minutes pour monter un lot de coffrets
+| Numéro du lot | Temps |
+| 1 | 40 |
+| 2 | 34,8 |
+| 4 | 30,3 |
+| 8 | 26,4 |
+| 16 | 23 |
+| 24 | 21,2 |
+| 32 | 20 |
+
+Au trente-deuxième lot : **20 minutes**, la moitié du premier. Pour gagner encore dix minutes, il en faudrait mille.
+
+? Un sous-traitant fixe son prix d’après le temps du premier lot. Que doit faire l’acheteur pour une commande de cent lots ?
++ Demander un prix plus bas, car le temps va baisser avec l’expérience
+~ Accepter : le temps ne change jamais
+~ Demander un prix plus haut
+> Le contrôleur qui connaît la courbe d’apprentissage négocie mieux.
+
+?! Trois séries : A = 50, 58, 66, 74. B = 50, 60, 72, 86,4. C, pour les lots 1, 2, 4 et 8 = 100, 80, 64, 51,2. Donnez la forme de chacune et la valeur suivante : année 5 pour A et B, lot 16 pour C. Puis trouvez la puissance de C.
+> **A.** Différence de 8 : droite. Année 5 : 82.
+> **B.** Rapport de 1,2 : exponentielle. Année 5 : 103,68.
+> **C.** Baisse de 20 % à chaque doublement : puissance. Lot 16 : 40,96.
+> **Puissance de C.** log 0,8 ÷ log 2 = − 0,0969 ÷ 0,3010 = − 0,322. Donc y = 100 × x^(− 0,322).
+
+= Ajustement exponentiel : Courbe où la croissance est un pourcentage constant.
+= Ajustement puissance : Courbe où un doublement de x multiplie toujours y par le même nombre.
+= Logarithme : Fonction qui transforme une multiplication en addition, et déplie certaines courbes en droites.
+= Courbe d’apprentissage : Baisse régulière du temps nécessaire quand l’expérience double.
+
+!retenir Différences égales : droite. Rapports égaux : exponentielle. Doublements égaux : puissance.
+
+# Chaque saison a son poids | 4
+
+Au troisième trimestre, l’hôtel vend 6 550 nuits. Au quatrième, 3 850. « Catastrophe ! » crie M. Auber en décembre. « C’est décembre », répond Mila. Il existe un moyen de distinguer une catastrophe d’un calendrier.
+
+## La tendance et la vague
+
+%courbes Les nuits montent et descendent, la tendance avance :: nuits vendues par trimestre
+| Trimestre | Nuits réelles | Tendance |
+| 1 | 4 140 | 4 550 |
+| 2 | 4 410 | 4 600 |
+| 3 | 6 250 | 4 650 |
+| 4 | 3 700 | 4 700 |
+| 5 | 4 360 | 4 750 |
+| 6 | 4 540 | 4 800 |
+| 7 | 6 550 | 4 850 |
+| 8 | 3 850 | 4 900 |
+
+La calculatrice donne la droite de tendance sur ces huit trimestres : **T = 50 t + 4 500**.
+
+## Le rapport à la tendance
+
+On compare chaque trimestre à la droite : réel ÷ tendance.
+
+| | T1 | T2 | T3 | T4 |
+| Première année | 0,910 | 0,959 | 1,344 | 0,787 |
+| Deuxième année | 0,918 | 0,946 | 1,351 | 0,786 |
+| **Moyenne** | **0,91** | **0,95** | **1,35** | **0,79** |
+
+Ces moyennes sont les **coefficients saisonniers**. Leur somme doit faire 4 pour quatre trimestres, 12 pour douze mois. Ici : 0,91 + 0,95 + 1,35 + 0,79 = 4,00. Si la somme était de 4,08, on multiplierait chacun par 4 ÷ 4,08.
+
+Lecture : au troisième trimestre, l’hôtel fait 35 % de plus que la tendance. Au quatrième, 21 % de moins.
+
+%flux Prévoir avec les saisons : Prolonger la tendance > Multiplier par le poids de la saison > Corriger avec ce que l’on sait du terrain
+
+?! Prévoyez les quatre trimestres de la troisième année.
+> **Tendance, t de 9 à 12.** 4 950, 5 000, 5 050, 5 100.
+> **Avec la saison.** 4 950 × 0,91 = 4 505. 5 000 × 0,95 = 4 750. 5 050 × 1,35 = 6 818. 5 100 × 0,79 = 4 029.
+> **Année.** Environ 20 100 nuits.
+
+## Enlever la saison pour voir la santé
+
+Pour comparer deux trimestres différents, on **divise** par le coefficient. On obtient une série corrigée des variations saisonnières.
+
+- T3 de la deuxième année : 6 550 ÷ 1,35 = 4 852.
+- T4 de la deuxième année : 3 850 ÷ 0,79 = 4 873.
+
+Le « terrible » quatrième trimestre était en réalité un peu **meilleur** que le troisième. M. Auber range ses mouchoirs.
+
+? Une crèmerie vend 9 000 glaces en août et 6 000 en septembre. Coefficients : 1,8 et 1,1. Quel mois est le meilleur, saison enlevée ?
++ Septembre
+~ Août
+~ Les deux sont égaux
+> 9 000 ÷ 1,8 = 5 000. 6 000 ÷ 1,1 = 5 455. Septembre est au-dessus de sa saison.
+
+## Le budget mois par mois
+
+Les coefficients servent aussi à **découper** une année. Si l’hôtel vise 20 000 nuits, le premier trimestre reçoit 20 000 ÷ 4 × 0,91 = 4 550 nuits. Sans ce découpage, janvier semblerait toujours raté et août toujours génial.
+
+?! La vente de coffrets suit la tendance T = 20 t + 1 000, avec les coefficients 0,8, 0,9, 0,7 et 1,6. Prévoyez les trimestres 13 à 16. Le treizième trimestre réalise 1 050 coffrets : est-ce une bonne nouvelle ? Que préparer pour la fin de l’année ?
+> **Tendance.** 1 260, 1 280, 1 300, 1 320.
+> **Prévisions.** 1 008, 1 152, 910 et 2 112. Total : 5 182 coffrets.
+> **Trimestre 13.** 1 050 ÷ 0,8 = 1 312, au-dessus de la tendance de 1 260. C’est une bonne nouvelle : + 4 %.
+> **Fin d’année.** Quatre coffrets sur dix se vendent au dernier trimestre. On prépare des rubans, des boîtes et deux personnes en renfort dès septembre.
+
+= Coefficient saisonnier : Nombre qui dit si une saison est au-dessus ou au-dessous de la tendance.
+= Série corrigée des variations saisonnières : Série où l’on a enlevé l’effet de la saison.
+
+!retenir Pour prévoir, on multiplie par la saison. Pour juger, on divise.
+
+# Apprendre de ses erreurs | 4
+
+Combien d’œufs commander pour lundi ? La semaine dernière, on en a servi 320. La semaine d’avant, 300. Faut-il croire la dernière semaine, ou toutes les précédentes ? Un peu des deux.
+
+## Le lissage exponentiel
+
+Nouvelle prévision = ancienne prévision + α × (réel − ancienne prévision)
+
+La lettre α, « alpha », va de 0 à 1. Elle dit **combien on écoute la dernière surprise**.
+
+| Valeur de α | Caractère |
+| 0,1 | Calme, têtu : il oublie lentement |
+| 0,5 | Équilibré |
+| 0,9 | Nerveux : il change d’avis chaque semaine |
+
+## Un mois de petits-déjeuners
+
+On prévoyait 300 la première semaine. On prend α = 0,5.
+
+| Semaine | Prévu | Réel | Erreur | Prévision suivante |
+| 1 | 300 | 320 | + 20 | 300 + 0,5 × 20 = 310 |
+| 2 | 310 | 310 | 0 | 310 |
+| 3 | 310 | 340 | + 30 | 310 + 0,5 × 30 = 325 |
+| 4 | 325 | 336 | + 11 | 325 + 0,5 × 11 = 330,5 |
+
+Pour la cinquième semaine, on prépare **331** petits-déjeuners.
+
+%courbes Trois caractères face à la même réalité :: petits-déjeuners par semaine
+| Semaine | • Réel | α = 0,1 | α = 0,9 |
+| 1 | 320 | 300 | 300 |
+| 2 | 310 | 302 | 318 |
+| 3 | 340 | 303 | 311 |
+| 4 | 336 | 307 | 337 |
+| 5 | | 309 | 336 |
+
+## Choisir α
+
+On rejoue le passé avec plusieurs valeurs, et l’on garde celle qui s’est le moins trompée.
+
+| α | Erreurs des semaines 2 à 4, sans le signe | Total |
+| 0,1 | 8 + 37,2 + 29,5 | 74,7 |
+| 0,5 | 0 + 30 + 11 | 41,0 |
+| 0,9 | 8 + 29,2 + 1,1 | 38,3 |
+
+Ici, 0,9 gagne de peu, parce que les ventes montent. Mais trois semaines ne prouvent rien. On refait le test sur un an.
+
+? Un produit très stable connaît une semaine folle à cause d’un car de touristes. Quel α protège le mieux les semaines suivantes ?
++ Un petit α : il n’écoute presque pas la surprise
+~ Un grand α
+~ Aucun, il faut prendre la dernière valeur
+> Avec α = 0,9, on préparerait trop la semaine d’après. Le car, lui, est déjà reparti.
+
+## L’erreur qui penche
 
 | Mois | Prévu | Réel | Erreur |
 | Avril | 1 400 | 1 460 | + 60 |
@@ -13998,13 +16489,161 @@ La troisième forme décrit bien l’**apprentissage**. Une nouvelle femme de ch
 ~ Il faut prévoir encore plus bas pour être tranquille
 > Une erreur au hasard change de signe. Une erreur toujours du même côté a une cause.
 
-!retenir Une bonne prévision s’améliore. Notez l’erreur, cherchez son sens, corrigez.
+## Quand l’utiliser ?
+
+Le lissage est parfait pour des centaines d’articles, chaque semaine, à court terme : il ne garde en mémoire que la dernière prévision. Il est mauvais pour une forte tendance ou une forte saison. Il court alors derrière la réalité, toujours en retard.
+
+?! Une boutique en ligne avait prévu 500 savons. Elle en vend 540, puis 560, puis 530. Avec α = 0,4, calculez les trois prévisions suivantes. Que vaudrait la dernière avec α = 1 ? Avec α = 0 ? Donnez le sens de ces deux extrêmes.
+> **Prévisions.** 500 + 0,4 × 40 = 516. 516 + 0,4 × 44 = 533,6. 533,6 + 0,4 × (− 3,6) = 532,2, donc 532.
+> **α = 1.** 530 : on recopie la dernière vente, sans mémoire.
+> **α = 0.** 500 : on n’apprend jamais rien.
+
+= Lissage exponentiel : Méthode de prévision qui corrige l’ancienne prévision d’une partie de son erreur.
+= Erreur de prévision : Écart entre ce qui était prévu et ce qui s’est passé.
+= Biais : Erreur qui penche toujours du même côté.
+
+!retenir On ne jette pas une erreur : on en mange une part. Alpha est la taille de la part.
+
+# À quel prix dit-on oui ? | 4
+
+Lila veut lancer un massage « Source chaude ». M. Auber propose 80 €, parce que c’est joli. Lila propose 30 €, parce qu’elle est gentille. Mila propose de demander aux clients.
+
+## Deux questions, pas une
+
+On interroge 200 personnes.
+
+1. « Au-dessus de quel prix trouvez-vous ce soin **trop cher** ? »
+2. « Au-dessous de quel prix douteriez-vous de sa **qualité** ? »
+
+La seconde question surprend toujours. Un massage à 9 €, ce n’est pas une affaire. C’est inquiétant.
+
+| Prix | Le trouvent trop cher | Doutent de la qualité | **Diraient oui** |
+| 30 € | 0 % | 45 % | 55 % |
+| 40 € | 5 % | 25 % | 70 % |
+| 50 € | 10 % | 10 % | **80 %** |
+| 60 € | 30 % | 4 % | 66 % |
+| 70 € | 62 % | 0 % | 38 % |
+
+%courbes La part des clients qui diraient oui :: en pourcentage des personnes interrogées
+| Prix en euros | Diraient oui |
+| 30 | 55 |
+| 40 | 70 |
+| 50 | 80 |
+| 60 | 66 |
+| 70 | 38 |
+! 50 :: prix psychologique
+
+Le prix qui réunit le plus d’acheteurs s’appelle le **prix psychologique**, ou prix d’acceptabilité : ici 50 €. À l’examen, l’enquête est donnée : on vous demande de l’**interpréter**.
+
+## Le plus aimé n’est pas toujours le meilleur
+
+Un soin coûte 15 € d’huile, de linge et de commission. Pour 100 personnes interrogées :
+
+| Prix | Acheteurs | Ventes | Marge |
+| 40 € | 70 | 2 800 | 1 750 |
+| 50 € | 80 | **4 000** | 2 800 |
+| 60 € | 66 | 3 960 | **2 970** |
+| 70 € | 38 | 2 660 | 2 090 |
+
+? Quel prix choisir ?
++ 60 € si l’on veut la meilleure marge, 50 € si l’on veut faire connaître le soin
+~ 50 €, toujours
+~ 70 €, car la marge par soin est la plus haute
+> Le choix dépend de l’objectif. À 60 €, on gagne 170 € de plus, avec quatorze clients de moins : l’équipe se fatigue moins aussi.
+
+## Quatre boussoles pour un prix
+
+%matrice Regarder quatre côtés avant d’écrire une étiquette : Le coût = En dessous du coût variable, on perd à chaque vente > Le client = Ce qu’il est prêt à payer > Les voisins = Ce que demandent les autres > L’image = Ce que le prix raconte de vous
+
+## Ce que l’enquête ne dit pas
+
+- Les gens **disent** oui plus facilement qu’ils ne **paient**.
+- Les personnes interrogées ressemblent-elles aux futurs clients ?
+- Connaissent-elles assez le produit pour lui donner un prix ?
+- Le concurrent changera peut-être le sien.
+
+On teste donc le prix choisi pendant deux mois, dans une seule cabine.
+
+?! Une école de musique interroge 150 parents sur un stage d’été. À 120 € : 60 % diraient oui. À 150 € : 72 %. À 180 € : 63 %. À 210 € : 35 %. Le stage a 40 places et coûte 30 € de repas et de matériel par enfant, plus 2 600 € de professeurs. On pense que 100 familles liront l’annonce. Que conseillez-vous ?
+> **Prix psychologique.** 150 €, avec 72 % de oui.
+> **Mais il n’y a que 40 places.** À 180 €, 63 familles sur 100 diraient oui en théorie : assez pour remplir, même si beaucoup changent d’avis.
+> **Résultat à 150 €.** 40 × 120 − 2 600 = 2 200 €. **À 180 €.** 40 × 150 − 2 600 = 3 400 €.
+> **Conseil.** 180 €, avec un tarif réduit de 150 € pour les frères et sœurs. Si la moitié des places n’est pas prise fin mai, on fait une offre. Quand la place est limitée, le prix le plus populaire n’est pas le bon.
+
+= Prix psychologique : Prix accepté par le plus grand nombre de clients interrogés.
+= Zone d’acceptabilité : Écart entre le prix jugé trop bas et le prix jugé trop haut.
+
+!retenir Trop cher, le client part. Trop bon marché, il se méfie. Entre les deux, on choisit selon ce que l’on veut gagner.
+
+# La minute la plus chère | 4
+
+La savonnerie a une seule machine de moulage. Trois produits se bousculent devant : le savon Classique, le savon de Luxe et les galets de sel. Le commercial veut du Luxe : « 9 € de marge ! » La machine, elle, ne compte pas les euros. Elle compte les minutes.
+
+## Ce qui manque commande
+
+Quand tout ne peut pas être fabriqué, quelque chose **limite** : une machine, une matière, une personne, une surface. C’est le **facteur rare**. On cherche alors la meilleure marge **par unité de ce qui manque**.
+
+| | Classique | Luxe | Galets |
+| Demande du mois | 20 000 | 2 000 | 3 000 |
+| Marge par produit | 2,25 € | **9,00 €** | 5,00 € |
+| Minutes de machine | 0,5 | 2,5 | 1 |
+| **Marge par minute** | 4,50 € | **3,60 €** | **5,00 €** |
+| Rang | 2 | 3 | 1 |
+
+Le Luxe a la plus belle marge. C’est le **dernier** de la classe : il occupe la machine cinq fois plus longtemps que le Classique.
+
+## Remplir la machine
+
+Il faudrait 10 000 + 5 000 + 3 000 = 18 000 minutes. On en a 15 000.
+
+%flux Servir dans l’ordre : Classer par marge par minute > Servir le premier jusqu’à la demande > Passer au suivant > Donner le reste au dernier
+
+| Ordre | Produit | Quantité | Minutes | Marge |
+| 1 | Galets | 3 000 | 3 000 | 15 000 |
+| 2 | Classique | 20 000 | 10 000 | 45 000 |
+| 3 | Luxe | 800 | 2 000 | 7 200 |
+| **Total** | | | **15 000** | **67 200** |
+
+Si l’on avait écouté le commercial, on aurait fait 2 000 Luxe, 3 000 Galets et seulement 14 000 Classiques : 18 000 + 15 000 + 31 500 = 64 500 €. L’enthousiasme coûtait 2 700 € par mois.
+
+? Combien rapporterait une heure de machine en plus ?
++ 216 €
+~ 270 €
+~ Rien
+> Les minutes gagnées iraient au Luxe, le dernier servi : 60 × 3,60 = 216 €. C’est aussi le prix **maximum** à payer pour une heure supplémentaire.
+
+## Quatre façons de desserrer l’étau
+
+| Idée | À vérifier |
+| Louer une machine quelques heures | L’heure coûte-t-elle moins de 216 € ? |
+| Régler plus vite | Trente minutes par réglage, ce sont 108 € |
+| Faire mouler le Luxe ailleurs | Le sous-traitant laisse-t-il une marge ? |
+| Augmenter le prix du Luxe | À 11,25 € de marge, il égale le Classique |
+
+!attention [Un facteur peut en cacher un autre] Si l’on double la machine, le manque passe ailleurs : l’emballage, peut-être. On recommence alors tout le calcul avec la nouvelle limite.
+
+## La promesse qui coûte
+
+Une contrainte commerciale peut changer l’ordre. On la sert **d’abord**, puis on reprend le classement.
+
+?! Une boulangerie a 480 minutes de four par jour. Pain : marge 1,20 €, 2 minutes, demande 100. Tarte : 6 €, 12 minutes, demande 20. Quiche : 4,50 €, 6 minutes, demande 30. Trouvez le meilleur programme. Puis recommencez, sachant que la boulangerie a promis 12 tartes à un restaurant. Que coûte cette promesse ?
+> **Par minute.** Quiche 0,75 €, pain 0,60 €, tarte 0,50 €.
+> **Programme.** 30 quiches (180 min, 135 €), 100 pains (200 min, 120 €), reste 100 min : 8 tartes (96 min, 48 €). Total : 303 €.
+> **Avec la promesse.** 12 tartes d’abord (144 min, 72 €), 30 quiches (180 min, 135 €), reste 156 min : 78 pains (93,60 €). Total : 300,60 €.
+> **Prix de la promesse.** 2,40 € par jour. On la tient avec le sourire : un restaurant fidèle vaut davantage.
+
+= Facteur rare : Ressource qui manque et qui limite la production.
+= Marge par unité de facteur rare : Marge d’un produit divisée par la quantité de ressource rare qu’il consomme.
+= Programme de production : Quantités à fabriquer de chaque produit pendant une période.
+= Goulot d’étranglement : Étape la plus lente, qui fixe le rythme de toute la production.
+
+!retenir On ne demande pas « qui rapporte le plus ? », mais « qui rapporte le plus pour chaque minute de ce qui manque ? »
 
 # La cuisine en équations | 4
 
-Midi. Un four, une équipe, 90 couverts au plus. Ravi propose deux menus. Mila dessine des droites sur une nappe en papier.
+Midi. Un four, une équipe, 90 couverts au plus. Ravi propose deux menus. Cette fois, plusieurs choses manquent en même temps. Mila dessine des droites sur une nappe en papier.
 
-## Terroir ou Léger ?
+## Traduire en équations
 
 | Pour un menu | Terroir, x | Léger, y | Limite |
 | Four, en minutes | 10 | 5 | 600 |
@@ -14012,15 +16651,77 @@ Midi. Un four, une équipe, 90 couverts au plus. Ravi propose deux menus. Mila d
 | Couverts | 1 | 1 | 90 |
 | Marge | 18 € | 15 € | |
 
-?! Trouvez le meilleur mélange en visitant les coins : (60 ; 0), (30 ; 60), (10 ; 80) et (0 ; 86).
+- Four : 10 x + 5 y ≤ 600
+- Service : 6 x + 9 y ≤ 780
+- Salle : x + y ≤ 90
+- x et y sont positifs
+- On veut la plus grande marge : 18 x + 15 y
+
+C’est un **programme linéaire**. Les trois premières lignes sont les **contraintes**. La dernière est la **fonction économique**.
+
+## Dessiner
+
+Chaque contrainte devient une droite. On la trace avec deux points faciles.
+
+| Droite | Si x = 0 | Si y = 0 |
+| Four | y = 120 | x = 60 |
+| Service | y = 86,7 | x = 130 |
+| Salle | y = 90 | x = 90 |
+
+%courbes Trois limites sur une nappe :: menus Léger, y, selon les menus Terroir, x
+| Menus Terroir | Four | Service | Salle |
+| 0 | 120 | 86,7 | 90 |
+| 10 | 100 | 80 | 80 |
+| 30 | 60 | 66,7 | 60 |
+| 60 | 0 | 46,7 | 30 |
+| 90 | | 26,7 | 0 |
+
+On ne peut cuisiner que **sous les trois droites à la fois**. Cette zone a des coins. La meilleure solution se trouve toujours **sur un coin**, jamais au milieu.
+
+## Visiter les coins
+
+- Salle et service : x + y = 90 et 6 x + 9 y = 780. On trouve x = 10, y = 80.
+- Salle et four : x + y = 90 et 10 x + 5 y = 600. On trouve x = 30, y = 60.
+
+?! Calculez la marge à chaque coin : (60 ; 0), (30 ; 60), (10 ; 80) et (0 ; 86). Concluez.
 > **Marges.** 1 080 €, puis 540 + 900 = 1 440 €, puis 180 + 1 200 = 1 380 €, puis 1 290 €.
 > **Meilleur coin.** 30 Terroir et 60 Léger.
 > **Vérification.** Four : 300 + 300 = 600 minutes, plein. Couverts : 90, complet. Service : 180 + 540 = 720 minutes, il en reste 60.
 > **La phrase.** Le four et la salle limitent la marge. Embaucher un serveur ne rapporterait rien aujourd’hui.
 
-## Le quatrième étage
+## Que vaut une heure de four ?
 
-On rénove vingt chambres. Chacun jure d’être rapide.
+Louons un petit four : 60 minutes de plus. Le coin se déplace : x + y = 90 et 10 x + 5 y = 660 donnent x = 42 et y = 48. Marge : 756 + 720 = 1 476 €. On gagne **36 €** par service. Si la location coûte 25 €, on dit oui. À 40 €, on dit non.
+
+? La marge du menu Léger passe à 20 €. Le meilleur coin reste-t-il le même ?
++ Non : (10 ; 80) donne 1 780 € et (30 ; 60) seulement 1 740 €
+~ Oui, les contraintes n’ont pas changé
+~ On ne peut pas savoir
+> La nappe n’a pas bougé, mais la marge penche autrement. On revisite les coins.
+
+## Un cas, de bout en bout
+
+?! La savonnerie assemble des coffrets « Détente » (marge 12 €) et « Voyage » (marge 8 €). Atelier : 2 heures par Détente et 1 heure par Voyage, 100 heures par semaine. Boîtes : une par coffret, 80 au plus. Le ruban du coffret Détente limite sa production à 40. Écrivez le programme, trouvez les coins et la meilleure solution. Quelle ressource n’est pas épuisée ?
+> **Programme.** 2 x + y ≤ 100 ; x + y ≤ 80 ; x ≤ 40 ; x et y positifs. Le plus grand 12 x + 8 y.
+> **Coins.** (0 ; 0), (40 ; 0), (40 ; 20), (20 ; 60), (0 ; 80).
+> **Marges.** 0 €, 480 €, 640 €, **720 €**, 640 €.
+> **Solution.** 20 Détente et 60 Voyage.
+> **Ressources.** Atelier : 40 + 60 = 100, plein. Boîtes : 80, épuisées. Ruban : il en reste pour 20 coffrets. Inutile d’en commander davantage.
+
+!exemple [Et avec dix produits ?] On ne dessine plus : un ordinateur visite les coins à notre place. Notre travail reste le même : poser les bonnes contraintes, puis lire la réponse avec du bon sens.
+
+= Programmation linéaire : Recherche de la meilleure solution quand les limites et l’objectif s’écrivent avec des droites.
+= Contrainte : Limite que la solution doit respecter.
+= Fonction économique : Expression de ce que l’on veut rendre le plus grand ou le plus petit.
+= Zone des solutions possibles : Ensemble des choix qui respectent toutes les contraintes.
+
+!retenir Traduire, tracer, visiter les coins, conclure en français. Une ressource qui reste n’a, aujourd’hui, aucune valeur de plus.
+
+# Le quatrième étage | 4
+
+On rénove vingt chambres. L’électricien, le peintre et le livreur de lits jurent tous d’être rapides. M. Auber demande une date. Mila demande du papier, une règle et le silence.
+
+## La liste des tâches
 
 | Tâche | Semaines | Après |
 | A Choisir l’entreprise | 3 | |
@@ -14030,37 +16731,228 @@ On rénove vingt chambres. Chacun jure d’être rapide.
 | E Peinture | 2 | C et D |
 | F Commander les lits | 1 | A |
 | G Attendre les lits | 6 | F |
-| H Installer | 1 | E et G |
+| H Installer | 1 | E, G et J |
+| I Choisir les rideaux | 2 | B |
+| J Coudre les rideaux | 3 | I |
 
-?! Quelle est la durée du projet ? Que faut-il accélérer pour gagner une semaine ?
+La méthode des potentiels, ou **MPM**, place chaque tâche dans une case, avec deux dates.
+
+## À l’aller : au plus tôt
+
+On avance. Une tâche commence quand **toutes** celles d’avant sont finies. On garde donc la date la plus **grande**.
+
+- E attend C (finie à 8) et D (finie à 7) : elle commence à **8**.
+- H attend E (10), G (10) et J (9) : elle commence à **10**. Fin du projet : **11 semaines**.
+
+## Au retour : au plus tard
+
+On recule depuis la fin. Une tâche doit être finie avant la **première** de celles qui l’attendent. On garde la date la plus **petite**.
+
+- B est attendue par C (au plus tard 4), D (5) et I (5) : 4 − 1 = **3**.
+
+| Tâche | Durée | Au plus tôt | Au plus tard | Marge totale | Marge libre |
+| A | 3 | 0 | 0 | **0** | 0 |
+| B | 1 | 3 | 3 | **0** | 0 |
+| C | 4 | 4 | 4 | **0** | 0 |
+| D | 3 | 4 | 5 | 1 | 1 |
+| E | 2 | 8 | 8 | **0** | 0 |
+| F | 1 | 3 | 3 | **0** | 0 |
+| G | 6 | 4 | 4 | **0** | 0 |
+| H | 1 | 10 | 10 | **0** | 0 |
+| I | 2 | 4 | 5 | 1 | 0 |
+| J | 3 | 6 | 7 | 1 | 1 |
+
+## Deux marges, deux politesses
+
+- La **marge totale** : le retard possible sans changer la **date de fin**. Au plus tard − au plus tôt.
+- La **marge libre** : le retard possible sans gêner **la tâche suivante**. Début au plus tôt de la suivante − fin au plus tôt de la tâche.
+
+La tâche I a une marge totale de 1 et une marge libre de 0. Si l’on choisit les rideaux une semaine trop tard, le chantier finit à l’heure, mais la couturière commence en retard et n’a plus aucune réserve.
+
+## Le chemin critique
+
+Les tâches sans marge forment le **chemin critique**. Un jour de retard sur l’une d’elles est un jour de retard pour tous.
+
+?! Combien y a-t-il de chemins critiques ici ? Que faut-il accélérer pour gagner une semaine ?
 > **Premier chemin.** A, B, C, E, H : 3 + 1 + 4 + 2 + 1 = 11 semaines.
 > **Second chemin.** A, F, G, H : 3 + 1 + 6 + 1 = 11 semaines.
-> **Surprise.** Il y a **deux** chemins critiques. Accélérer la plomberie seule ne sert à rien : on attendrait les lits.
+> **Surprise.** Il y a **deux** chemins. Accélérer la plomberie seule ne sert à rien : on attendrait les lits.
 > **Solutions.** Agir sur A ou H, communs aux deux. Ou gagner une semaine sur chaque chemin.
-> **Marge.** L’électricité peut prendre une semaine de retard : elle finit une semaine avant la plomberie.
 
-!retenir Le goulot décide de la marge. Le chemin critique décide de la date. Le reste décide de très peu.
+? L’électricien annonce deux semaines de retard. Que devient la date de fin ?
++ Une semaine de retard : il avait une semaine de marge
+~ Deux semaines de retard
+~ Rien ne change
+> La marge absorbe la première semaine. La seconde pousse la peinture, puis l’installation.
 
-# Le champagne et les serviettes | 4
+## Combien paie-t-on pour aller plus vite ?
 
-La cave de l’hôtel contient 500 bouteilles de champagne. « Une affaire ! » dit M. Auber. « Une tentation », corrige Mila, qui a compté trois fois.
+Chaque semaine de fermeture coûte 5 600 € de marge perdue. L’entreprise propose de gagner une semaine sur la plomberie pour 1 500 €, et le fabricant de lits une semaine pour 900 €. Les deux ensemble coûtent 2 400 € et font gagner une semaine : on dit **oui**, le gain est de 3 200 €. Attention : après cela, les rideaux et l’électricité deviennent critiques à leur tour.
 
-## Combien, combien de fois ?
+?! Le salon de thé de l’hôtel prépare son ouverture. Tâches : A choisir le lieu, 2 jours ; B installer les meubles, 3, après A ; C obtenir les autorisations, 5, après A ; D livrer la vaisselle, 2, après B ; E former l’équipe, 1, après C et D ; F décorer, 4, après B ; G répétition générale, 2, après E et F. Calculez les dates, les marges et le chemin critique. Le bureau des autorisations a deux jours de retard : que se passe-t-il ?
+> **Au plus tôt.** A 0, B 2, C 2, D 5, F 5, E 7, G 9. Fin : 11 jours.
+> **Au plus tard.** G 9, E 8, F 5, D 6, C 3, B 2, A 0.
+> **Marges totales.** C 1, D 1, E 1, les autres 0. **Marges libres.** C 0, D 0, E 1.
+> **Chemin critique.** A, B, F, G.
+> **Retard de C.** Les autorisations finissent à 9, la formation à 10, la répétition commence à 10 : un jour de retard. La marge d’un jour a absorbé la moitié.
 
-L’hôtel sert 2 000 bouteilles par an. Une commande coûte 45 €. Une bouteille à 18 € coûte 25 % par an à garder, soit 4,50 €.
+= Méthode des potentiels : Méthode de planification où chaque tâche a une date au plus tôt et une date au plus tard.
+= Chemin critique : Suite de tâches sans aucune marge, qui fixe la durée du projet.
+= Marge totale : Retard possible d’une tâche sans retarder la fin du projet.
+= Marge libre : Retard possible d’une tâche sans retarder la suivante.
+= Ordonnancement : Mise en ordre des tâches d’un projet, avec leurs dates.
 
-- Quantité idéale : √(2 × 2 000 × 45 ÷ 4,50) = √40 000 = **200 bouteilles**.
-- Dix commandes par an : 450 €. Stock moyen de 100 : 450 €. Total : 900 €.
+!retenir À l’aller, le plus grand. Au retour, le plus petit. Et l’on n’accélère que ce qui est critique.
 
-?! Le fournisseur offre 5 % de remise à partir de 500 bouteilles. Faut-il accepter ?
-> **Nouveau prix.** 17,10 €. Garder une bouteille coûte 4,275 €.
-> **Achat.** 2 000 × 17,10 = 34 200 €. **Commandes.** 4 × 45 = 180 €. **Stock.** 250 × 4,275 = 1 068,75 €. Total : 35 448,75 €.
-> **Sans remise.** 36 000 + 900 = 36 900 €.
-> **Gain.** 1 451,25 € par an. M. Auber avait raison, à condition que personne ne vérifie la qualité du stock trop souvent.
+# Le champagne, combien et quand ? | 4
 
-## Ne jamais manquer de serviettes
+La cave de l’hôtel contient 500 bouteilles de champagne. « Une affaire ! » dit M. Auber. « Une tentation », corrige Mila, qui les a comptées trois fois.
 
-On utilise 40 paquets par semaine, avec un écart type de 8. Le livreur met deux semaines. On accepte 2,5 % de risque.
+## Deux coûts qui se disputent
+
+| Coût | Il baisse quand… | Exemple |
+| Coût de **commande** | On commande rarement, en grande quantité | Temps passé, transport, réception : 45 € par commande |
+| Coût de **possession** | On garde peu de stock | Argent immobilisé, assurance, place, casse : 25 % de la valeur par an |
+
+Une bouteille coûte 18 €. La garder un an coûte 18 × 25 % = **4,50 €**. L’hôtel en sert 2 000 par an.
+
+## Essayer avant de calculer
+
+Si l’on commande Q bouteilles à chaque fois, le stock va de Q à zéro. Il est donc en moyenne de Q ÷ 2.
+
+| Quantité | Commandes | Coût des commandes | Coût du stock | Total |
+| 100 | 20 | 900,00 | 225,00 | 1 125,00 |
+| 125 | 16 | 720,00 | 281,25 | 1 001,25 |
+| **200** | **10** | **450,00** | **450,00** | **900,00** |
+| 250 | 8 | 360,00 | 562,50 | 922,50 |
+| 400 | 5 | 225,00 | 900,00 | 1 125,00 |
+| 500 | 4 | 180,00 | 1 125,00 | 1 305,00 |
+
+%courbes Le point où les deux coûts se croisent :: coût annuel en euros
+| Bouteilles par commande | Commandes | Stock | Total |
+| 100 | 900 | 225 | 1 125 |
+| 125 | 720 | 281 | 1 001 |
+| 200 | 450 | 450 | 900 |
+| 250 | 360 | 563 | 923 |
+| 400 | 225 | 900 | 1 125 |
+| 500 | 180 | 1 125 | 1 305 |
+! 200 :: quantité idéale
+
+## La formule de Wilson
+
+Quantité idéale = √(2 × consommation × coût d’une commande ÷ coût de garde d’une unité)
+
+√(2 × 2 000 × 45 ÷ 4,50) = √40 000 = **200 bouteilles**.
+
+À ce point, les deux coûts sont **égaux** : 450 € et 450 €. C’est une bonne vérification.
+
+- Nombre de commandes : 2 000 ÷ 200 = 10 par an.
+- Une commande tous les 360 ÷ 10 = 36 jours.
+
+? Le champagne se vend par caisses de 6. On commande 204 bouteilles au lieu de 200. Est-ce grave ?
++ Non : près du minimum, la courbe est presque plate
+~ Oui, il faut changer de fournisseur
+~ Oui, le coût double
+> Même avec 250 bouteilles, le total n’augmente que de 22,50 € par an. La formule donne un ordre de grandeur, pas un ordre.
+
+## Ce que la formule suppose
+
+| Hypothèse | Dans la vraie vie |
+| La consommation est régulière | Le 31 décembre existe |
+| Le délai de livraison est sûr | Un camion tombe en panne |
+| Le prix ne dépend pas de la quantité | Les remises existent |
+| La place est illimitée | La cave a des murs |
+
+Les deux chapitres suivants soignent la deuxième et la troisième lignes.
+
+?! La savonnerie utilise 45 000 kg de cire et d’huiles par an, à 3 € le kilo. Une commande coûte 60 €. Garder un kilo coûte 20 % de sa valeur par an. Trouvez la quantité idéale, le nombre de commandes, la période et le coût de gestion. Aujourd’hui, Nadège commande 45 000 kg en une fois « pour être tranquille » : combien lui coûte cette tranquillité ?
+> **Coût de garde.** 0,60 € le kilo.
+> **Quantité.** √(2 × 45 000 × 60 ÷ 0,60) = √9 000 000 = 3 000 kg.
+> **Rythme.** 15 commandes, une tous les 24 jours.
+> **Coût.** 900 + 900 = 1 800 €.
+> **Commande unique.** 60 + 22 500 × 0,60 = 13 560 €. La tranquillité coûte 11 760 € par an, sans compter la place et les huiles qui vieillissent.
+
+= Coût de commande : Dépense faite à chaque commande, quelle que soit la quantité.
+= Coût de possession : Dépense pour garder un stock pendant un an.
+= Quantité économique : Quantité à commander pour que le coût total de gestion soit le plus bas.
+= Modèle de Wilson : Calcul de la quantité économique quand la consommation est régulière et certaine.
+
+!retenir Commander souvent coûte. Garder longtemps coûte. L’équilibre est là où les deux coûtent autant.
+
+# Cinq pour cent de remise | 4
+
+Le téléphone sonne. « Cinq pour cent de remise à partir de 500 bouteilles ! » M. Auber bondit de sa chaise. Mila lui tend une calculatrice. « Avant de bondir, on compte trois choses. »
+
+## Trois coûts, plus un seul
+
+Sans remise, le prix d’achat est le même partout : on l’oublie. Avec une remise, il **change la décision**. On compare donc le total de trois coûts.
+
+%flux Décider avec une remise : Calculer la quantité de Wilson pour chaque prix > Vérifier qu’elle est permise à ce prix > Sinon, prendre le minimum qui donne la remise > Comparer achat + commandes + stock
+
+## Le champagne en grand
+
+| | Sans remise | Avec 5 % |
+| Quantité | 200 | 500 |
+| Prix | 18,00 | 17,10 |
+| Achat de 2 000 bouteilles | 36 000,00 | 34 200,00 |
+| Commandes | 450,00 | 180,00 |
+| Stock | 450,00 | 250 × 4,275 = 1 068,75 |
+| **Total** | **36 900,00** | **35 448,75** |
+
+Le gain est de **1 451,25 €** par an. M. Auber avait raison de bondir.
+
+Observez d’où il vient. L’achat baisse de 1 800 €, les commandes de 270 €, et le stock augmente de 618,75 €. La remise paie donc trois fois l’augmentation du stock.
+
+Pourquoi 500 et pas la quantité de Wilson ? Au prix de 17,10 €, la formule donne √(2 × 2 000 × 45 ÷ 4,275) = 205 bouteilles. Mais pour 205, le vendeur n’accorde pas la remise. On monte donc jusqu’au **premier** nombre qui la donne, et pas une bouteille de plus.
+
+?! Le vendeur ajoute : « 6 % à partir de 1 000 ! » Faut-il continuer à bondir ?
+> **Prix.** 16,92 €. **Garde.** 4,23 € par bouteille.
+> **Total.** 33 840 + 2 × 45 + 500 × 4,23 = 33 840 + 90 + 2 115 = 36 045 €.
+> **Décision.** Non. On perdrait près de 600 € par rapport à 500 bouteilles. Le stock mange la remise.
+
+## Ce que le tableau oublie
+
+| Question | Pourquoi ? |
+| A-t-on la place ? | Louer une cave coûte plus que la remise |
+| A-t-on l’argent ? | 500 bouteilles, c’est 8 550 € d’un coup |
+| Le produit vieillit-il bien ? | Le champagne, un peu. Les fraises, non |
+| La consommation est-elle sûre ? | Si les clients préfèrent soudain le cidre… |
+| Qui surveille ? | Un gros stock attire les petites mains |
+
+? Un fleuriste reçoit 20 % de remise s’il achète deux semaines de roses. Que lui dire ?
++ De refuser : une grande partie sera fanée avant d’être vendue
+~ D’accepter, 20 % est énorme
+~ De calculer Wilson
+> Aucune formule ne console une rose fanée. La nature du produit passe avant le calcul.
+
+?! Reprenez les 45 000 kg de matières de la savonnerie : 3 € le kilo, 60 € par commande, 20 % de garde. Le fournisseur propose 2 % de remise à partir de 5 000 kg, et un prix de 2,90 € à partir de 15 000 kg. Quelle offre choisir ? Rédigez une phrase pour Nadège.
+> **Sans remise, 3 000 kg.** 135 000 + 900 + 900 = 136 800 €.
+> **5 000 kg à 2,94 €.** 132 300 + 540 + 2 500 × 0,588 = 132 300 + 540 + 1 470 = 134 310 €.
+> **15 000 kg à 2,90 €.** 130 500 + 180 + 7 500 × 0,58 = 130 500 + 180 + 4 350 = 135 030 €.
+> **La phrase.** « Commandons 5 000 kg à la fois, neuf fois par an : nous économisons 2 490 €. L’offre à 2,90 € semble meilleure, mais elle remplirait nos réserves pour quatre mois et rapporterait 720 € de moins. »
+
+= Tarif dégressif : Prix unitaire qui baisse quand la quantité commandée augmente.
+= Seuil de remise : Quantité minimum à commander pour obtenir un prix plus bas.
+
+!retenir Une remise se juge sur trois lignes : l’achat, les commandes, le stock. Le vendeur, lui, n’en montre qu’une.
+
+# Dormir avec des serviettes | 4
+
+Un samedi d’août, il ne restait aucune serviette propre au spa. Lila a tendu un peignoir à une dame en disant : « C’est la nouvelle formule. » Depuis, elle veut un stock de sécurité. Mais combien de paquets faut-il pour bien dormir ?
+
+## Le point de commande
+
+On utilise 40 paquets par semaine. Le livreur met deux semaines. Si l’on commande quand il reste 80 paquets, le nouveau stock arrive juste à temps… en moyenne. Donc **une fois sur deux**, on manque.
+
+Il faut un **stock de sécurité** : des paquets en plus, pour les semaines agitées.
+
+Point de commande = consommation pendant l’attente + stock de sécurité
+
+## La loi normale vient au secours
+
+La consommation d’une semaine varie, avec un écart type de 8 paquets. Sur deux semaines, les hasards s’additionnent : l’écart type est 8 × √2 = **11,3**, et non 16.
+
+On accepte 2,5 % de risque de manquer.
 
 | Étape | Calcul | Résultat |
 | Consommation pendant l’attente | 2 × 40 | 80 |
@@ -14068,40 +16960,399 @@ On utilise 40 paquets par semaine, avec un écart type de 8. Le livreur met deux
 | Stock de sécurité | 1,96 × 11,3 | 23 |
 | **Point de commande** | 80 + 23 | **103** |
 
+Quand il reste 103 paquets, on commande. Pas à 100. Pas « quand on y pense ».
+
+## Le prix de la tranquillité
+
+Garder un paquet coûte 6 € par an.
+
+| Risque accepté | Nombre lu dans la table | Stock de sécurité | Coût par an |
+| 10 % | 1,28 | 15 | 90 € |
+| 5 % | 1,645 | 19 | 114 € |
+| 2,5 % | 1,96 | 23 | 138 € |
+| 1 % | 2,33 | 27 | 162 € |
+
+Passer de 10 % à 1 % de risque coûte 72 € par an. Une dame en peignoir coûte davantage.
+
+!attention [Zéro risque n’existe pas] La courbe en cloche ne touche jamais le sol. On choisit un risque, en comparant le prix du stock et le prix de la rupture.
+
 ? Le livreur propose une livraison en une semaine. Quel est le principal effet ?
 + Le stock de sécurité baisse, car il y a moins de hasard à couvrir
 ~ La quantité idéale à commander double
 ~ Le prix des serviettes baisse
 > 1,96 × 8 = 15,7, soit 16 paquets au lieu de 23. La vitesse remplace le stock.
 
+## Combien coûte une rupture ?
+
+| Conséquence | Au spa | À l’usine |
+| Vente perdue | Un soin annulé, 45 € | Une commande partie chez un autre |
+| Travail perturbé | Lila court partout | Une machine arrêtée |
+| Image | Un avis à deux étoiles | Un distributeur fâché |
+
+## Deux souhaits qui se contredisent
+
+Un responsable demande parfois l’impossible. L’examen de 2026 s’est amusé avec cela : deux demandes, incompatibles. Le bon conseiller le **montre avec un calcul**, puis propose une issue.
+
+?! L’hôtel boit 25 kg de café par semaine, avec un écart type de 6 kg. Le délai est de quatre semaines. M. Auber veut « au plus 1 % de risque de manquer » **et** « au plus 15 kg de stock de sécurité ». Montrez que c’est impossible aujourd’hui. Trouvez le risque réel avec 15 kg. Proposez une solution qui respecte les deux demandes.
+> **Sur quatre semaines.** Consommation : 100 kg. Écart type : 6 × √4 = 12 kg.
+> **Pour 1 % de risque.** 2,33 × 12 = 28 kg. C’est presque le double de 15. Point de commande : 128 kg.
+> **Avec 15 kg.** 15 ÷ 12 = 1,25. La table donne 0,8944 : le risque est de 10,6 %. On manquerait environ une fois sur neuf.
+> **Solution.** Obtenir une livraison en une semaine : l’écart type redevient 6 kg, et 2,33 × 6 = 14 kg. Les deux souhaits sont respectés.
+> **La phrase.** « Le problème n’est pas la taille du stock, c’est la longueur de l’attente. »
+
+= Stock de sécurité : Quantité gardée en plus pour absorber les hasards.
+= Point de commande : Niveau de stock qui déclenche une nouvelle commande.
+= Rupture de stock : Moment où un article demandé manque.
+= Délai de livraison : Temps entre la commande et la réception.
+
 !retenir On garde du stock pour deux raisons : commander moins souvent, et dormir tranquille. Chacune a son calcul.
+
+# La paie de l’année prochaine | 4
+
+« Les salaires ? Comme cette année, plus 2 %. » M. Auber referme son stylo. Mila le rouvre. Entre les augmentations, un départ, des extras en été et les cotisations, « plus 2 % » est une berceuse, pas un budget.
+
+## Ce que contient la masse salariale
+
+La **masse salariale** réunit les salaires bruts et, le plus souvent, les cotisations de l’employeur. On écrit toujours laquelle on calcule.
+
+| Ce qui la fait bouger | Exemple à l’hôtel |
+| Les augmentations **pour tous** | + 2 % le 1er avril |
+| Les augmentations **individuelles** | Tiago devient chef de réception |
+| Le **nombre** de personnes | Une embauche, une saison |
+| Les **départs et arrivées** | Un ancien part, un débutant arrive |
+| L’**ancienneté** et la qualification | Une prime qui grandit |
+| Les heures supplémentaires | Le mois d’août |
+
+## Construire le budget mois par mois
+
+Les salaires bruts de décembre sont de 40 000 € pour 18 personnes. On prévoit + 2 % le 1er avril et + 1,5 % le 1er septembre.
+
+| Période | Salaire d’un mois | Mois | Total |
+| Janvier à mars | 40 000 | 3 | 120 000 |
+| Avril à août | 40 000 × 1,02 = 40 800 | 5 | 204 000 |
+| Septembre à décembre | 40 800 × 1,015 = 41 412 | 4 | 165 648 |
+| **Année** | | **12** | **489 648** |
+
+!attention [On multiplie, on n’ajoute pas] Les deux hausses donnent 1,02 × 1,015 = 1,0353, donc + 3,53 %, et non + 3,5 %. Surtout, la hausse de septembre ne pèse que quatre mois cette année. Elle pèsera douze mois l’an prochain : une partie du futur budget est déjà décidée.
+
+## Ajouter la vie
+
+- Le 30 juin, un veilleur de nuit payé 2 448 € part à la retraite. Un débutant le remplace à 2 000 €, sans hausse en septembre.
+- En juillet et août, quatre extras gagnent 1 900 € par mois.
+
+?! Calculez l’effet de ces deux événements, puis la masse salariale avec 42 % de cotisations de l’employeur.
+> **Le départ.** Juillet et août : (2 448 − 2 000) × 2 = 896 €. De septembre à décembre, l’ancien aurait gagné 2 448 × 1,015 = 2 484,72 € : 484,72 × 4 = 1 938,88 €. Économie : 2 834,88 €.
+> **Les extras.** 4 × 2 × 1 900 = 15 200 €.
+> **Salaires bruts.** 489 648 − 2 834,88 + 15 200 = 502 013,12 €.
+> **Avec les cotisations.** 502 013,12 × 1,42 = 712 858,63 €. On inscrit 713 000 € au budget.
+
+? Remplacer un ancien par un débutant fait baisser la masse salariale. Est-ce toujours une bonne affaire ?
++ Pas forcément : il faut former, et une partie du savoir s’en va
+~ Oui, toujours
+~ Non, car le débutant coûte plus cher
+> Le budget voit 2 835 €. Il ne voit pas que l’ancien savait réparer la chaudière d’un coup de pied.
+
+## Comprendre un écart
+
+À la fin de l’année, hors extras, la masse prévue était de 486 000 € pour 18 personnes, soit 27 000 € chacune. On a dépensé 520 600 € pour 19 personnes, soit 27 400 € chacune.
+
+| Écart | Calcul | Montant |
+| Lié à l’**effectif** | (19 − 18) × 27 000 | + 27 000 |
+| Lié au **salaire moyen** | (27 400 − 27 000) × 19 | + 7 600 |
+| **Total** | 520 600 − 486 000 | **+ 34 600** |
+
+Les trois quarts de l’écart viennent d’une embauche. Avant de crier, on demande : était-elle décidée ? A-t-elle permis de vendre plus ?
+
+Un salaire moyen peut monter sans que personne ne soit augmenté : il suffit que deux jeunes partent. On parle d’un changement de **structure**. Les calculs très détaillés de ces effets se travaillent après le DCG.
+
+?! Une agence compte dix personnes. Salaires bruts de décembre : 26 000 € par mois. Hausse générale de 1 % en janvier, puis de 2 % en juillet. Une personne gagnant 2 600 € part fin mars et n’est remplacée que le 1er juillet, au même salaire, avec les hausses. Cotisations : 40 %. Calculez la masse salariale prévue. Quel est le salaire mensuel de décembre prochain, et que faut-il en retenir pour l’année suivante ?
+> **Sans départ.** Janvier à juin : 26 000 × 1,01 = 26 260 € × 6 = 157 560 €. Juillet à décembre : 26 260 × 1,02 = 26 785,20 € × 6 = 160 711,20 €. Total : 318 271,20 €.
+> **Trois mois sans la personne.** 2 600 × 1,01 × 3 = 7 878 €.
+> **Salaires bruts.** 310 393,20 €. **Avec cotisations.** 434 550,48 €.
+> **Décembre.** 26 785,20 €. Même sans aucune augmentation, l’année suivante coûtera 26 785,20 × 12 = 321 422,40 € de salaires bruts, soit 3,6 % de plus que cette année.
+
+= Masse salariale : Total des salaires d’une période, avec ou sans les cotisations de l’employeur.
+= Effectif : Nombre de personnes employées.
+= Écart sur effectif : Part de l’écart de masse salariale qui vient du nombre de personnes.
+= Écart sur salaire moyen : Part de l’écart de masse salariale qui vient du salaire de chacun.
+
+!retenir On construit la paie mois par mois. Une hausse en septembre est petite cette année, et entière l’année prochaine.
 
 # Qui a mangé la marge ? | 4
 
-En mai, le restaurant a servi plus de clients que prévu. Et gagné moins que prévu. Ravi jure qu’il n’a rien mangé. Mila enquête.
+En mai, le restaurant de l’hôtel a servi plus de clients que prévu. Et gagné moins que prévu. Ravi jure qu’il n’a rien mangé. Mila sort sa loupe. Un écart est un indice, jamais un coupable.
+
+## Les règles du détective
+
+**Règle 1.** Écart = réel − prévu. Toujours dans cet ordre.
+
+**Règle 2.** Le signe ne suffit pas. On écrit toujours **favorable** ou **défavorable**.
+
+| | Plus que prévu | Moins que prévu |
+| Une vente, une marge, un résultat | Favorable | Défavorable |
+| Un coût | Défavorable | Favorable |
+
+**Règle 3.** On coupe l’écart en morceaux, un par cause. La somme des morceaux redonne le tout.
 
 ## La salle
 
 | Élément | Prévu | Réel |
-| Couverts | 10 000 | 10 800 |
+| Couverts | 1 000 | 1 080 |
 | Addition moyenne | 28,00 | 26,50 |
-| Ventes | 280 000 | 286 200 |
+| Ventes | 28 000 | 28 620 |
 
-?! Découpez l’écart de + 6 200 €.
-> **Prix.** (26,50 − 28) × 10 800 = − 16 200 €, défavorable.
-> **Quantité.** (10 800 − 10 000) × 28 = + 22 400 €, favorable.
+L’écart total est de **+ 620 €**, favorable. M. Auber sourit. Trop tôt.
+
+%flux Couper un écart de ventes en deux : Écart total, réel moins prévu > Écart sur prix, calculé avec la quantité réelle > Écart sur quantité, calculé avec le prix prévu
+
+- Écart sur **prix** = (prix réel − prix prévu) × quantité **réelle**
+- Écart sur **quantité** = (quantité réelle − quantité prévue) × prix **prévu**
+
+?! Découpez l’écart de + 620 €.
+> **Prix.** (26,50 − 28) × 1 080 = − 1 620 €, défavorable.
+> **Quantité.** (1 080 − 1 000) × 28 = + 2 240 €, favorable.
+> **Vérification.** − 1 620 + 2 240 = + 620 €.
 > **La phrase.** Plus de clients, mais des additions plus petites : le menu à prix réduit a attiré du monde qui prend moins de desserts.
 
-## La cuisine
+## Pourquoi « réel » d’un côté et « prévu » de l’autre ?
 
-On prévoyait 9 € de produits par couvert. On a dépensé 104 760 €.
+Imaginez un rectangle : la largeur est la quantité, la hauteur est le prix. Quand les deux changent, un petit coin appartient aux deux. Il faut le donner à quelqu’un. Par habitude, on le donne au **prix**. C’est pour cela que l’écart sur prix utilise la quantité **réelle**. Ne changez jamais cette règle en cours de route : la somme ne tomberait plus juste.
 
-- Prévu pour les couverts **réels** : 10 800 × 9 = 97 200 €.
-- Écart : + 7 560 €, défavorable. Soit 0,70 € par assiette.
+? Une librairie prévoyait 500 livres à 20 €. Elle en vend 460 à 22 €. Que vaut l’écart sur quantité ?
++ − 800 €, défavorable
+~ − 880 €, défavorable
+~ + 120 €, favorable
+> (460 − 500) × 20 = − 800 €. L’écart sur prix est de 2 × 460 = + 920 €. Total : + 120 €.
 
-!exemple [L’erreur du débutant] Comparer 104 760 € aux 90 000 € du budget de départ. On accuserait Ravi d’avoir nourri les 800 clients de plus.
+## Un bon total peut cacher un mauvais mois
 
-## Les chambres
+L’écart total de + 620 € ne disait rien. Ses deux morceaux racontent une histoire : la promotion a rempli la salle et rétréci les additions. Était-ce voulu ? Pour le savoir, il faut aller voir la **marge**, et pas seulement les ventes. C’est l’affaire des deux chapitres suivants.
+
+?! Un cinéma prévoyait 6 000 entrées à 9,50 € et 2 000 pots de maïs à 5 €. Il a vendu 6 600 entrées à 9 € et 2 600 pots à 4,80 €. Calculez les écarts de chaque produit, puis l’écart total sur les ventes. Que s’est-il sans doute passé ?
+> **Entrées.** Prix : − 0,50 × 6 600 = − 3 300 €. Quantité : 600 × 9,50 = + 5 700 €. Total : + 2 400 €.
+> **Maïs.** Prix : − 0,20 × 2 600 = − 520 €. Quantité : 600 × 5 = + 3 000 €. Total : + 2 480 €.
+> **Ensemble.** Prévu : 67 000 €. Réel : 59 400 + 12 480 = 71 880 €. Écart : + 4 880 €, favorable.
+> **Histoire possible.** Des séances moins chères ont attiré plus de familles, et les familles achètent du maïs. La baisse du billet s’est payée au comptoir.
+
+= Écart : Différence entre un chiffre réel et un chiffre prévu.
+= Écart favorable : Écart qui améliore le résultat.
+= Écart sur prix : Part d’un écart qui vient du prix, calculée avec la quantité réelle.
+= Écart sur quantité : Part d’un écart qui vient de la quantité, calculée avec le prix prévu.
+
+!retenir Prix sur quantité réelle. Quantité sur prix prévu. Et toujours une phrase derrière.
+
+# Le mauvais mélange | 4
+
+La savonnerie a vendu plus de savons que prévu : 27 500 au lieu de 25 000. Champagne ? Nadège regarde ce qui est parti. Beaucoup de petits savons à 4 €. Moins de Luxe à 15 €. Un panier plus plein, mais de choses plus petites.
+
+## Trois causes au lieu de deux
+
+Quand on vend plusieurs produits, l’écart sur quantité se coupe encore en deux :
+
+- l’écart sur **volume** : a-t-on vendu plus ou moins, au total ?
+- l’écart sur **composition** : a-t-on vendu le mélange prévu ?
+
+| | Classique | Luxe | Galets | Total |
+| Prévu, quantité | 20 000 | 2 000 | 3 000 | 25 000 |
+| Prévu, prix | 4,00 | 15,00 | 10,00 | |
+| Prévu, ventes | 80 000 | 30 000 | 30 000 | **140 000** |
+| Réel, quantité | 23 000 | 1 500 | 3 000 | 27 500 |
+| Réel, prix | 3,90 | 15,40 | 9,80 | |
+| Réel, ventes | 89 700 | 23 100 | 29 400 | **142 200** |
+
+## Les quatre totaux qui font tout
+
+Le secret est de poser quatre nombres, puis de soustraire les voisins.
+
+| Étape | Calcul | Total |
+| **1.** Réel | Quantités réelles × prix réels | 142 200 |
+| **2.** Réel aux prix prévus | 23 000 × 4 + 1 500 × 15 + 3 000 × 10 | 144 500 |
+| **3.** Volume réel au prix moyen prévu | 27 500 × 5,60 | 154 000 |
+| **4.** Prévu | Quantités prévues × prix prévus | 140 000 |
+
+Le **prix moyen prévu** est 140 000 ÷ 25 000 = 5,60 €.
+
+- Écart sur **prix** : 1 − 2 = 142 200 − 144 500 = **− 2 300 €**, défavorable.
+- Écart sur **composition** : 2 − 3 = 144 500 − 154 000 = **− 9 500 €**, défavorable.
+- Écart sur **volume** : 3 − 4 = 154 000 − 140 000 = **+ 14 000 €**, favorable.
+- Total : − 2 300 − 9 500 + 14 000 = **+ 2 200 €**. C’est bien 142 200 − 140 000.
+
+%barres L’écart de ventes en trois morceaux, sans les signes : Volume, favorable 14 000 € > Composition, défavorable 9 500 € > Prix, défavorable 2 300 €
+
+## D’où vient l’écart de composition ?
+
+Si le mélange prévu avait été gardé, 27 500 savons auraient donné 80 % de Classique, 8 % de Luxe et 12 % de Galets.
+
+| Produit | Réel | Mélange prévu | Différence | × prix prévu |
+| Classique | 23 000 | 22 000 | + 1 000 | + 4 000 |
+| Luxe | 1 500 | 2 200 | − 700 | − 10 500 |
+| Galets | 3 000 | 3 300 | − 300 | − 3 000 |
+| **Total** | 27 500 | 27 500 | 0 | **− 9 500** |
+
+Sept cents savons de Luxe manquent à l’appel. Voilà la vraie question à poser au commercial.
+
+? L’écart sur composition est favorable. Qu’est-ce que cela veut dire ?
++ On a vendu une plus grande part de produits chers que prévu
+~ On a vendu plus de produits au total
+~ On a augmenté les prix
+> Le mélange penche vers les produits chers. Cela ne dit rien du volume ni des étiquettes.
+
+## La limite de cet écart
+
+Vendre plus n’est pas gagner plus. Un écart sur chiffre d’affaires ne connaît ni les coûts, ni les marges. Un vendeur jugé sur ses ventes poussera le produit le plus facile, pas le plus utile. Cette remarque était attendue dans le sujet de 2026.
+
+?! Un hôtel voisin prévoyait 1 200 nuits en chambre standard à 90 € et 400 en chambre supérieure à 130 €. Il a vendu 1 500 standards à 86 € et 300 supérieures à 135 €. Calculez les trois écarts et commentez.
+> **Prévu.** 108 000 + 52 000 = 160 000 €, soit 100 € en moyenne. **Réel.** 129 000 + 40 500 = 169 500 €. **Écart.** + 9 500 €.
+> **Réel aux prix prévus.** 135 000 + 39 000 = 174 000 €. **Volume réel au prix moyen.** 1 800 × 100 = 180 000 €.
+> **Prix.** 169 500 − 174 000 = − 4 500 €. **Composition.** 174 000 − 180 000 = − 6 000 €. **Volume.** 180 000 − 160 000 = + 20 000 €.
+> **Commentaire.** L’hôtel a rempli davantage, mais avec des chambres moins chères, et en baissant leur prix. Cent chambres supérieures sont restées vides. On vérifie si des clients auraient accepté une chambre supérieure pour 20 € de plus : c’est la première piste.
+
+= Écart sur volume : Part d’un écart qui vient de la quantité totale vendue.
+= Écart sur composition : Part d’un écart qui vient du mélange de produits vendus.
+= Prix moyen prévu : Ventes prévues divisées par la quantité totale prévue.
+
+!retenir Quatre totaux en colonne, trois soustractions. Le volume dit combien, la composition dit quoi, le prix dit à combien.
+
+# Plus de ventes, moins de marge | 4
+
+« 2 200 € de plus que prévu ! » dit le commercial. « 50 € de moins que prévu », répond Mila. Ils parlent du même mois, des mêmes savons et des mêmes clients. Comment est-ce possible ?
+
+## Refaire le chemin avec les marges
+
+On remplace le prix par la **marge**. Une précaution : on garde les coûts **prévus**, même pour le réel. Un vendeur n’est pas responsable du prix de l’huile de palme ou d’une panne de l’atelier.
+
+Marge sur coût prévu = prix de vente réel − coût **prévu**
+
+| | Classique | Luxe | Galets | Total |
+| Marge prévue par produit | 2,25 | 9,00 | 5,00 | |
+| Prévu, marge totale | 45 000 | 18 000 | 15 000 | **78 000** |
+| Marge réelle, coût prévu | 2,15 | 9,40 | 4,80 | |
+| Réel, marge totale | 49 450 | 14 100 | 14 400 | **77 950** |
+
+La marge du Classique est passée de 2,25 à 2,15 €, parce que son prix a baissé de dix centimes.
+
+## Les quatre totaux, encore
+
+| Étape | Calcul | Total |
+| **1.** Réel | Quantités réelles × marges réelles | 77 950 |
+| **2.** Réel aux marges prévues | 23 000 × 2,25 + 1 500 × 9 + 3 000 × 5 | 80 250 |
+| **3.** Volume réel à la marge moyenne | 27 500 × 3,12 | 85 800 |
+| **4.** Prévu | | 78 000 |
+
+- **Prix** : − 2 300 €, défavorable. C’est le **même** qu’avec les ventes : les coûts n’ont pas bougé.
+- **Composition** : 80 250 − 85 800 = **− 5 550 €**, défavorable.
+- **Volume** : 85 800 − 78 000 = **+ 7 800 €**, favorable.
+- **Total** : − 2 300 − 5 550 + 7 800 = **− 50 €**.
+
+| Écart | Sur les ventes | Sur la marge |
+| Prix | − 2 300 | − 2 300 |
+| Composition | − 9 500 | − 5 550 |
+| Volume | + 14 000 | + 7 800 |
+| **Total** | **+ 2 200** | **− 50** |
+
+L’équipe a emballé 2 500 savons de plus pour gagner 50 € de moins. Elle est en droit de faire la tête.
+
+? Quel indicateur choisir pour récompenser le commercial ?
++ La marge, calculée avec les coûts prévus
+~ Les ventes seules
+~ Le nombre de savons
+> La marge l’encourage à protéger les prix et les bons produits. Les coûts prévus évitent de lui faire payer les surprises de l’atelier.
+
+## Raconter le mois
+
+%flux L’histoire derrière les chiffres : Le commercial offre une remise sur le Classique > Le Classique part vite > Le Luxe manque de place en vitrine > Le mélange s’appauvrit > La marge ne suit pas
+
+Trois questions vérifient cette histoire. La remise a-t-elle été accordée à tous, ou à un seul client ? Le Luxe était-il disponible en réserve ? Les clients du Classique auraient-ils acheté sans remise ?
+
+?! Reprenez l’hôtel voisin du chapitre précédent. Le coût variable prévu d’une nuit est de 20 € pour les deux chambres. Calculez les écarts sur marge et comparez avec les écarts sur ventes. Que conseillez-vous à son directeur ?
+> **Marges prévues.** 70 € et 110 €. Total : 84 000 + 44 000 = 128 000 €, soit 80 € par nuit.
+> **Réel, coût prévu.** 1 500 × 66 + 300 × 115 = 99 000 + 34 500 = 133 500 €. **Écart.** + 5 500 €.
+> **Réel aux marges prévues.** 105 000 + 33 000 = 138 000 €. **Volume à la marge moyenne.** 1 800 × 80 = 144 000 €.
+> **Prix.** − 4 500 €. **Composition.** − 6 000 €. **Volume.** + 16 000 €. Total : + 5 500 €.
+> **Comparaison.** Les ventes montent de 9 500 €, la marge de 5 500 € seulement : 200 nuits de plus ont coûté 4 000 €.
+> **Conseil.** Garder la hausse du nombre de clients, mais proposer la chambre supérieure à l’accueil quand elle est libre. À 20 € de plus, chaque client qui accepte rapporte 20 € de marge, sans une dépense nouvelle.
+
+= Marge sur coût prévu : Prix réel moins coût prévu, pour juger la vente sans la mélanger à la production.
+= Marge moyenne prévue : Marge totale prévue divisée par la quantité totale prévue.
+
+!retenir On juge un vendeur sur ce qu’il contrôle : le prix, le volume, le mélange. Pas sur le prix de l’huile.
+
+# La recette de Ravi | 4
+
+Ravi a trouvé des truites moins chères au marché. Il est fier. Pourtant, son plat a coûté plus que prévu. Il soulève une truite. Elle est toute petite. L’indice est là, sur la planche.
+
+## Le coût prévu
+
+Avant de comparer, il faut une référence : le **coût prévu**, ou coût standard. C’est une recette avec des quantités et des prix.
+
+| Pour une assiette | Quantité | Prix | Coût |
+| Truite | 0,250 kg | 16,00 € | 4,00 |
+| Légumes de saison | 0,300 kg | 3,00 € | 0,90 |
+| Beurre et citron | 1 part | 0,60 € | 0,60 |
+| **Total** | | | **5,50** |
+
+Une bonne recette est **possible** : ni la perfection du jour du concours, ni la paresse du lundi. On la relit chaque année.
+
+## Comparer ce qui est comparable
+
+On avait prévu 300 assiettes. On en a servi **320**. Il a fallu 86 kg de truite, à 15,20 € le kilo : 1 307,20 €.
+
+!attention [L’erreur du débutant] Comparer 1 307,20 € aux 1 200 € du budget de départ, pour 300 assiettes. On accuserait Ravi d’avoir nourri les vingt clients de plus. On calcule d’abord ce que **320** assiettes auraient dû coûter.
+
+Coût prévu pour la production **réelle** : 320 × 0,250 = 80 kg, à 16 € = **1 280 €**.
+
+Écart total : 1 307,20 − 1 280 = **+ 27,20 €**, défavorable.
+
+## Quantité et prix
+
+- Écart sur **quantité** = (quantité réelle − quantité prévue) × prix **prévu** = (86 − 80) × 16 = **+ 96 €**, défavorable.
+- Écart sur **prix** = (prix réel − prix prévu) × quantité **réelle** = (15,20 − 16) × 86 = **− 68,80 €**, favorable.
+- Total : 96 − 68,80 = + 27,20 €.
+
+Ravi a gagné 68,80 € au marché et perdu 96 € à la cuisine. Les deux écarts sont **liés** : les petites truites ont plus de têtes et d’arêtes. Il faut en acheter davantage.
+
+? Qui est responsable de l’écart sur quantité ?
++ On ne sait pas encore : la cuisine a perdu plus, peut-être à cause de l’achat
+~ La cuisine, puisque c’est elle qui utilise
+~ Le marché
+> Un écart se trouve dans un service. Sa cause est parfois dans un autre. C’est la leçon la plus utile de tout ce module.
+
+## Toute la cuisine
+
+Pour le mois de mai, on prévoyait 9 € de produits par couvert. On a servi 1 080 couverts et dépensé 10 476 €.
+
+- Prévu pour les couverts **réels** : 1 080 × 9 = 9 720 €.
+- Écart : + 756 €, défavorable. Soit 0,70 € par assiette.
+
+| Cause possible | Comment vérifier ? |
+| Des portions trop grandes | Peser dix assiettes au hasard |
+| Des produits plus chers | Comparer trois factures |
+| Du gaspillage | Regarder la poubelle du soir, une semaine |
+| Un menu différent de la recette | Demander à Ravi |
+| Des erreurs de saisie | Relire les entrées en réserve |
+
+?! La Cirerie Morel prévoit 0,125 kg de cire par Petite Flamme, à 3,90 € le kilo. En novembre, elle fabrique 16 800 bougies avec 2 184 kg de cire, payée 4,05 €. Calculez les écarts. Yves Morel apprend que l’atelier a reçu un nouveau moule, un peu trop grand. Que fait-il ?
+> **Prévu pour 16 800 bougies.** 2 100 kg × 3,90 = 8 190 €. **Réel.** 2 184 × 4,05 = 8 845,20 €. **Écart.** + 655,20 €, défavorable.
+> **Quantité.** (2 184 − 2 100) × 3,90 = + 327,60 €. **Prix.** 0,15 × 2 184 = + 327,60 €. Moitié, moitié.
+> **Le moule.** Chaque bougie contient 0,130 kg, soit 4 % de trop. Corriger le moule supprime tout l’écart de quantité, environ 3 900 € par an.
+> **Le prix.** Il dépend du marché de la cire. M. Morel peut comparer deux fournisseurs, ou changer sa prévision si la hausse dure.
+
+= Coût prévu : Coût calculé d’avance, avec une quantité et un prix de référence. On dit aussi coût standard.
+= Production réelle : Quantité vraiment fabriquée, qui sert de base à la comparaison.
+= Fiche de coût standard : Recette chiffrée d’un produit.
+
+!retenir On compare toujours au prévu pour la quantité réellement produite. Une bonne affaire au marché peut finir à la poubelle.
+
+# Trente minutes par chambre | 4
+
+Josiane ouvre la porte de la 214. Des ballons, des confettis, un gâteau écrasé sur le tapis. « Trente minutes par chambre, qu’ils disaient. » Mila note : regarder les chiffres, puis regarder la chambre.
+
+## Le temps et le taux
+
+Pour le travail, la quantité devient le **temps**, et le prix devient le **taux horaire**. Rien d’autre ne change.
+
+- Écart sur **temps** = (temps réel − temps prévu pour la production réelle) × taux **prévu**
+- Écart sur **taux** = (taux réel − taux prévu) × temps **réel**
 
 Josiane compte 30 minutes par chambre, à 17 € l’heure. En mai : 1 700 chambres, 935 heures, 17,40 € l’heure.
 
@@ -14112,17 +17363,259 @@ Josiane compte 30 minutes par chambre, à 17 € l’heure. En mai : 1 700 chamb
 > **Explications possibles.** Deux nouvelles personnes en formation, donc plus lentes. Ou plus de séjours d’une seule nuit, donc plus de chambres à refaire entièrement.
 > **Avant de juger.** On regarde le nombre de départs. S’il a augmenté, le temps prévu de 30 minutes n’est plus juste.
 
-## Lire tous les écarts ensemble
+## Quand la norme a tort
 
-%flux Une promotion et ses suites : Menu moins cher > Plus de couverts > Additions plus petites > Cuisine pressée > Plus de pertes > Marge en baisse
+Mila vérifie. Une chambre au départ demande 40 minutes. Une chambre pendant un séjour, 20 minutes. Trente minutes, c’est la moyenne **si** la moitié des clients part chaque jour.
 
-Aucun de ces écarts n’a de coupable. Ils ont une histoire commune.
+| | Prévu | Mai |
+| Chambres au départ | 850 | 1 105 |
+| Chambres en séjour | 850 | 595 |
+| Temps nécessaire, en heures | 566,7 + 283,3 = **850** | 736,7 + 198,3 = **935** |
 
-!retenir On compare au réel produit, on coupe en deux, puis on recolle pour comprendre.
+L’équipe a utilisé exactement 935 heures. Elle n’a **pas** perdu une minute. Le menu à prix réduit et les réservations de dernière minute ont amené des clients d’une seule nuit. L’écart de 1 445 € ne vient pas du ménage. Il vient du **mélange de séjours**.
+
+? Que doit faire Mila de sa norme de 30 minutes ?
++ La remplacer par deux normes : 40 minutes au départ, 20 en séjour
+~ La garder et demander à Josiane d’accélérer
+~ La passer à 33 minutes
+> Une moyenne ne marche que si le mélange ne change pas. Deux normes simples expliquent tout.
+
+## Pourquoi un taux horaire change-t-il ?
+
+| Cause | Quelqu’un du service y peut-il quelque chose ? |
+| Une hausse décidée pour tous | Non |
+| Des heures supplémentaires majorées | Parfois : l’organisation du planning |
+| Une personne plus qualifiée à la place d’une débutante | Oui, et elle va peut-être plus vite |
+| Des intérimaires pendant une absence | Rarement |
+
+Là encore, les deux écarts se parlent. Une équipe expérimentée coûte plus cher par heure et met moins de temps. On regarde le total avant de se fâcher sur un morceau.
+
+## Le temps payé et le temps utile
+
+Une personne payée 151 heures par mois ne passe pas 151 heures devant une baignoire. Il y a les congés, la formation, les réunions, le café. Si 80 % du temps est utile, une heure utile coûte 17 ÷ 0,80 = 21,25 €. Précisez toujours de quelle heure vous parlez.
+
+?! La savonnerie prévoit 4 minutes pour emballer un coffret, à 18 € l’heure. En novembre, elle emballe 2 850 coffrets en 200 heures, payées 18,50 €. Calculez les écarts. La machine à ruban est tombée en panne pendant sept heures : combien d’écart explique-t-elle ?
+> **Prévu.** 2 850 × 4 ÷ 60 = 190 heures, soit 3 420 €. **Réel.** 3 700 €. **Écart.** + 280 €, défavorable.
+> **Temps.** 10 × 18 = + 180 €. **Taux.** 0,50 × 200 = + 100 €.
+> **La panne.** 7 × 18 = 126 €, soit 70 % de l’écart sur temps. L’équipe n’a en réalité dépassé que de trois heures.
+> **Action.** Faire réviser la machine avant décembre. Une révision à 90 € coûte moins cher qu’une panne.
+
+= Taux horaire : Coût d’une heure de travail.
+= Écart sur temps : Part d’un écart qui vient des heures travaillées en plus ou en moins.
+= Écart sur taux : Part d’un écart qui vient du coût de l’heure.
+= Temps productif : Part du temps payé vraiment consacrée à la production.
+
+!retenir Avant d’accuser une équipe, on vérifie la règle qui la mesure. Elle a peut-être plus de confettis que prévu.
+
+# Le service qui coûte trop | 4
+
+La blanchisserie a dépensé 10 950 €. On attendait 10 000 €. Josiane répond : « On a lavé plus. » Vrai. Mais lavé **combien** de plus ? Et pour combien de clients ? Ici, il faut trois morceaux au lieu de deux.
+
+## Un budget qui s’étire
+
+Pour une activité **normale** de 5 000 kg par mois :
+
+| | Montant |
+| Charges fixes | 4 000 |
+| Charges variables, 1,20 € le kilo | 6 000 |
+| **Total** | **10 000** |
+| **Coût prévu d’un kilo** | **2,00** |
+
+Le budget flexible s’écrit : 4 000 + 1,20 × kilos. Le coût prévu, lui, compte 2 € par kilo, tout compris. Ils sont égaux seulement à 5 000 kg.
+
+%courbes Deux droites, un seul point commun :: coût du mois en euros
+| Kilos lavés | Budget flexible | Coût prévu, 2 € le kilo |
+| 0 | 4 000 | 0 |
+| 2 500 | 7 000 | 5 000 |
+| 5 000 | 10 000 | 10 000 |
+| 7 500 | 13 000 | 15 000 |
+! 5 000 :: activité normale
+
+À gauche, la machine tourne trop peu : une part des charges fixes n’est payée par personne. À droite, elle tourne plus que prévu : on gagne un peu.
+
+## Les trois écarts
+
+En mai, l’hôtel a vendu 1 700 nuits. La norme est de 3 kg par nuit, donc **5 100 kg** auraient suffi. On a lavé **5 400 kg**, pour 10 950 €.
+
+| Étape | Calcul | Total |
+| **1.** Coût réel | | 10 950 |
+| **2.** Budget flexible des kilos réels | 4 000 + 1,20 × 5 400 | 10 480 |
+| **3.** Coût prévu des kilos réels | 5 400 × 2 | 10 800 |
+| **4.** Coût prévu de la production réelle | 5 100 × 2 | 10 200 |
+
+| Écart | Calcul | Montant | Question posée |
+| **Budget** | 1 − 2 | + 470, défavorable | A-t-on dépensé trop pour ces kilos ? |
+| **Activité** | 2 − 3 | − 320, favorable | A-t-on bien rempli la machine ? |
+| **Rendement** | 3 − 4 | + 600, défavorable | A-t-on lavé trop de linge par client ? |
+| **Total** | 1 − 4 | **+ 750, défavorable** | |
+
+%flux Trois écarts, trois personnes à interroger : Budget, celui qui achète la lessive et l’électricité > Activité, celui qui remplit l’hôtel > Rendement, celui qui utilise les machines et le linge
+
+L’écart d’activité est exactement l’écart d’**imputation rationnelle** du module 3 : 4 000 × (1 − 5 400 ÷ 5 000) = − 320 €.
+
+? L’écart de rendement vaut + 600 €. Quelle est l’explication la plus probable ?
++ On a lavé 3,18 kg par nuit au lieu de 3
+~ La lessive a augmenté
+~ L’hôtel a vendu moins de nuits
+> 5 400 ÷ 1 700 = 3,18. Les séjours courts changent les draps plus souvent. C’est encore la même histoire que celle des chambres.
+
+## Que dire à Josiane ?
+
+« Le prix de la lessive explique une bonne part des 470 €. L’écart de rendement vient des séjours courts, pas de ton équipe. Voici une idée : proposer aux clients qui restent trois nuits de garder leurs serviettes. Si un client sur deux accepte, nous lavons environ 400 kg de moins par mois. »
+
+Avec le budget flexible, 400 kg de moins font économiser 400 × 1,20 = 480 €, et non 800 € : les charges fixes restent.
+
+?! Un atelier de menuiserie a une activité normale de 800 heures. Charges fixes : 12 000 €. Charges variables : 10 € l’heure. En mars, il travaille 760 heures pour une production qui en demandait 740. Il dépense 19 900 €. Calculez les trois écarts et interprétez-les.
+> **Coût prévu d’une heure.** 12 000 ÷ 800 + 10 = 25 €.
+> **Quatre totaux.** 19 900 ; 12 000 + 7 600 = 19 600 ; 760 × 25 = 19 000 ; 740 × 25 = 18 500.
+> **Budget.** + 300 €. **Activité.** + 600 €. **Rendement.** + 500 €. **Total.** + 1 400 €, défavorable.
+> **Lecture.** Le plus gros morceau vient du manque de commandes : quarante heures de machines arrêtées. Le chef d’atelier n’y peut rien. Il doit expliquer les vingt heures de trop et les 300 € de dépenses. Le directeur commercial, lui, doit expliquer les 600 €.
+
+= Écart sur budget : Écart entre le coût réel d’un centre et son budget flexible.
+= Écart sur activité : Part de charges fixes mal couverte ou trop couverte par l’activité réelle.
+= Écart sur rendement : Coût des unités d’œuvre utilisées en plus ou en moins pour la même production.
+
+!retenir Quatre totaux, trois écarts, trois personnes. Le budget parle de prix, l’activité de remplissage, le rendement de manière de faire.
+
+# Du résultat promis au résultat réel | 4
+
+Fin mai. M. Auber ne veut plus de détails. « Une page ! Pourquoi le restaurant perd-il 5 058 € au lieu de 3 100 € ? » Mila prend une feuille, un crayon, et construit un pont.
+
+## Les deux rives
+
+| | Prévu | Réel |
+| Couverts | 1 000 | 1 080 |
+| Ventes | 28 000 | 28 620 |
+| Produits de cuisine | 9 000 | 10 476 |
+| Service, extras compris | 9 200 | 10 152 |
+| Charges fixes | 12 900 | 13 050 |
+| **Résultat** | **− 3 100** | **− 5 058** |
+
+Écart de résultat : − 5 058 − (− 3 100) = **− 1 958 €**, défavorable.
+
+La marge prévue d’un couvert est de 28 − 9 − 9,20 = 9,80 €.
+
+## Le pont
+
+| Pas | Calcul | Effet |
+| Résultat prévu | | **− 3 100** |
+| Plus de couverts | 80 × 9,80 | + 784 |
+| Additions plus petites | (26,50 − 28) × 1 080 | − 1 620 |
+| Cuisine | 10 476 − 9 720 | − 756 |
+| Service | 10 152 − 9 936 | − 216 |
+| Charges fixes | 13 050 − 12 900 | − 150 |
+| **Résultat réel** | | **− 5 058** |
+
+La somme des pas : 784 − 1 620 − 756 − 216 − 150 = − 1 958 €. Le pont touche les deux rives.
+
+Attention au premier pas : quatre-vingts couverts de plus apportent leur **marge**, pas leur prix. Chaque client a mangé et a été servi.
+
+%barres Ce qui a creusé la perte : Additions plus petites 1 620 € > Cuisine 756 € > Service 216 € > Charges fixes 150 €
+
+? Que faut-il traiter en premier ?
++ Le menu à prix réduit : c’est le plus gros effet
+~ Les charges fixes, car elles sont faciles à voir
+~ Le service
+> On va d’abord vers la plus grande ligne. Regagner la moitié de 1 620 € vaut mieux que d’économiser toute l’électricité.
+
+## Écarts sur ventes, écarts sur coûts
+
+Le résultat a trois familles d’écarts. Chacune a son responsable.
+
+| Famille | Ce qu’elle contient | Qui explique ? |
+| **Marge** sur coût prévu | Prix, volume, composition | Les ventes |
+| **Coûts variables** | Quantité, temps, prix, taux, rendement | La production, les achats |
+| **Charges fixes** | Dépenses de structure | La direction |
+
+On vérifie toujours que la somme des trois redonne l’écart de résultat. Si ce n’est pas le cas, un coût a été compté deux fois, souvent dans la marge **et** dans la production.
+
+?! Une petite brasserie prévoyait 2 000 caisses à 30 €, coût variable 18 €, charges fixes 20 000 €. Elle a vendu 1 850 caisses à 31 €. Ses coûts variables ont atteint 35 150 € et ses charges fixes 19 400 €. Construisez le pont, puis écrivez le commentaire en quatre phrases.
+> **Prévu.** 2 000 × 12 − 20 000 = 4 000 €. **Réel.** 57 350 − 35 150 − 19 400 = 2 800 €. **Écart.** − 1 200 €.
+> **Volume.** − 150 × 12 = − 1 800 €. **Prix.** 1 × 1 850 = + 1 850 €. **Coûts variables.** 35 150 − 1 850 × 18 (33 300) = 1 850 € de trop, donc − 1 850 €. **Charges fixes.** + 600 €.
+> **Vérification.** − 1 800 + 1 850 − 1 850 + 600 = − 1 200 €.
+> **Commentaire.** « Le résultat recule de 1 200 €. La hausse de prix d’un euro a compensé exactement la hausse du coût des caisses, elle aussi d’un euro. Mais elle a sans doute découragé des clients : 150 caisses manquent, soit 1 800 € de marge. Les économies de structure limitent la baisse, et l’on doit maintenant demander pourquoi une caisse coûte 19 € au lieu de 18 €. »
+
+= Écart de résultat : Différence entre le résultat réel et le résultat prévu.
+= Tableau de passage : Tableau qui relie le résultat prévu au résultat réel, écart par écart.
+
+!retenir Un pont a deux rives et des pas numérotés. S’il manque un pas, personne ne traverse.
+
+# Raconter sans accuser | 4
+
+Réunion du lundi. Ravi croise les bras. Josiane a apporté sa liste d’excuses. Lila regarde ses chaussures. Mila pose une seule feuille sur la table et dit : « Personne ici n’a fait une erreur. Mais nous avons tous une partie de l’histoire. »
+
+## Relier les indices
+
+| Indice | Chapitre |
+| Les additions baissent de 1,50 € | Qui a mangé la marge ? |
+| Trois départs par jour deviennent quatre | Trente minutes par chambre |
+| 300 kg de linge en trop | Le service qui coûte trop |
+| 0,70 € de produits en plus par assiette | La recette de Ravi |
+
+%flux Une promotion et ses suites : Offre « une nuit et un dîner » à prix réduit > Beaucoup de séjours d’une nuit > Plus de chambres à refaire et de linge > Restaurant plein d’un coup > Cuisine pressée, plus de pertes > Marge en baisse
+
+Une seule décision explique cinq écarts, dans quatre services. Traités un par un, ils auraient fait quatre disputes.
+
+## Tous les écarts ne méritent pas une réunion
+
+On fixe d’avance un **seuil d’alerte**. Par exemple : plus de 5 % **et** plus de 300 €. On regarde aussi le sens.
+
+| Situation | Réaction |
+| Petit écart, une fois | On note, on continue |
+| Petit écart, toujours du même côté | On cherche : la norme est peut-être fausse |
+| Grand écart défavorable | On agit |
+| Grand écart **favorable** | On cherche aussi ! Un entretien oublié ? Une qualité en baisse ? |
+
+Cette façon de ne regarder que l’exceptionnel s’appelle la **gestion par exception**. Elle protège le temps de tout le monde.
+
+## Cinq familles de causes
+
+%matrice Où chercher ? : La prévision = Elle était fausse dès le départ > Le monde = Prix, météo, concurrent, grève > La décision = Une promotion, une embauche > Le travail = Une machine, une méthode, une formation
+
+La cinquième famille est la plus bête et la plus fréquente : une **erreur de saisie**. Une facture de juin comptée en mai crée un drame en mai et un miracle en juin.
+
+## Écrire le commentaire
+
+Le jury le répète : trop de copies **décrivent** au lieu d’**interpréter**. Comparez.
+
+| Description, peu de points | Interprétation, beaucoup de points |
+| L’écart sur temps est défavorable de 1 445 €. | Le ménage a pris 85 heures de plus parce que les séjours d’une nuit sont passés de 50 à 65 %. |
+| L’écart sur prix est de − 1 620 €. | La promotion a fait venir 80 clients de plus, mais elle a coûté deux fois ce qu’ils ont rapporté. |
+| La composition est défavorable. | On vend moins de Luxe : il manquait en vitrine pendant trois semaines. |
+
+Une bonne phrase contient un chiffre, une cause et une conséquence. Une très bonne phrase ajoute une action.
+
+? Quel commentaire est le plus utile ?
++ « Le samedi, la promotion coûte 700 € de plus qu’elle ne rapporte. Limitons-la aux soirs calmes. »
+~ « Les écarts sont globalement défavorables. »
+~ « Ravi doit faire attention. »
+> La première donne un montant, une raison et une décision. La deuxième ne dit rien. La troisième fait fuir Ravi.
+
+## La boucle
+
+%flux Un budget qui apprend : Prévoir > Agir > Comparer > Comprendre > Corriger l’action, ou la prévision
+
+Un budget qui n’est jamais corrigé finit au fond d’un tiroir. Un budget corrigé chaque semaine n’est plus une promesse. On garde donc la promesse de départ, et l’on ajoute à côté une **prévision révisée**.
+
+?! Rédigez la note de Mila à M. Auber sur la promotion « une nuit et un dîner ». Données de mai : 80 couverts de plus, soit 784 € de marge ; additions plus petites, 1 620 € ; cuisine, 756 € ; ménage, 1 445 € ; linge, 600 €. La promotion a aussi rempli 150 nuits de plus, avec 60 € de marge chacune. Une page au plus, avec une décision.
+> **Objet :** la promotion « une nuit et un dîner ».
+> **En une phrase.** Elle rapporte encore, mais bien moins que nous le croyons. Je propose de la garder du dimanche au jeudi seulement.
+> **Ce qu’elle apporte.** 150 nuits × 60 € = 9 000 €, et 784 € au restaurant. Total : 9 784 €.
+> **Ce qu’elle coûte.** Additions plus petites : 1 620 €. Cuisine : 756 €. Ménage : 1 445 €. Linge : 600 €. Total : 4 421 €.
+> **Ce qu’il reste.** 5 363 €, à condition que ces 150 nuits soient vraiment nouvelles. Si un tiers de ces clients seraient venus sans promotion, les nuits ne rapportent plus que 6 000 €, et le gain tombe à 2 363 €.
+> **Ma proposition.** Garder l’offre les soirs calmes. Ajouter un dessert payant au menu. Demander deux nuits minimum le samedi.
+> **Ce que je vérifie en juin.** Le nombre de nouveaux clients, l’addition moyenne et le nombre de départs par jour.
+> **Limite.** Ces chiffres portent sur un seul mois.
+
+= Gestion par exception : Méthode qui concentre l’attention sur les écarts importants.
+= Seuil d’alerte : Niveau d’écart à partir duquel on cherche une explication.
+= Prévision révisée : Nouvelle prévision faite en cours d’année, à côté du budget de départ.
+
+!retenir Un chiffre, une cause, une conséquence, une action. Et jamais un coupable.
 
 # Dix chiffres sur un frigo | 5
 
-Mila a supprimé le rapport de 64 pages. À la place, une feuille est aimantée au frigo de la salle de pause. Depuis, tout le monde la lit, même pour râler.
+Mila a supprimé le rapport de 64 pages. À la place, une feuille est aimantée au frigo de la salle de pause. Depuis, tout le monde la lit, même pour râler. Râler sur un chiffre, c’est déjà s’y intéresser.
 
 ## La feuille du mois
 
@@ -14135,31 +17628,302 @@ Mila a supprimé le rapport de 64 pages. À la place, une feuille est aimantée 
 | Fidèles à l’équipe ? | Départs depuis janvier | 3 | 7 |
 | Économes ? | Litres d’eau par nuit | 180 | 214 |
 | Sobres ? | Grammes jetés par repas | 90 | 120 |
+| Rapides ? | Minutes d’attente à l’arrivée | 6 | 6,6 |
+| Rentables ? | Marge du mois, en milliers d’euros | 150 | 146 |
 
 ?! Quel est, selon vous, le signal le plus inquiétant ? Justifiez en trois phrases.
 > Les départs : sept personnes depuis janvier, pour une limite de trois. Les clients sont encore contents, mais une équipe qui part finit par le montrer. Je demanderais des entretiens de départ et les horaires des trois derniers mois, avant l’été.
 
-## Quand la note devient un chantage
+## Une bonne feuille en six questions
 
-L’an dernier, la prime dépendait de la note des clients. Résultat : « Mettez-nous 10, s’il vous plaît, sinon mon chef… » La note moyenne a grimpé à 9,4. Les clients revenaient moins.
+| Question | Bonne réponse |
+| Pour qui ? | Une personne ou une équipe précise |
+| Pour décider quoi ? | Une action possible la semaine suivante |
+| Combien d’indicateurs ? | Cinq à dix |
+| À quelle vitesse ? | Assez vite pour réagir : la semaine, le mois |
+| Comparé à quoi ? | Une cible, le mois d’avant, l’an dernier |
+| Comment le montrer ? | Un chiffre, une flèche, une couleur, un mot |
 
-? Comment réparer cet indicateur ?
-+ Le croiser avec le nombre de clients qui reviennent, et ne plus payer selon la note
+Une couleur ne suffit jamais. Une personne sur vingt distingue mal le rouge du vert. On ajoute donc un mot : « bon », « à surveiller », « à traiter ».
+
+## Trois familles d’indicateurs
+
+%flux Trois moments pour regarder : Avant, les moyens, « combien de personnes formées ? » > Pendant, le travail, « combien de minutes par arrivée ? » > Après, le résultat, « combien de clients reviennent ? »
+
+Un indicateur de **résultat** dit si l’on a réussi. Il arrive trop tard pour changer quoi que ce soit. Un indicateur d’**action** prévient. Une bonne feuille mélange les deux.
+
+? Une école veut un indicateur d’action pour réduire l’échec aux examens. Lequel choisir ?
++ Le nombre d’élèves absents plus de trois fois ce mois-ci
+~ Le taux de réussite de juin
+~ La moyenne nationale
+> En juin, il est trop tard. Les absences d’octobre permettent d’appeler les familles en novembre.
+
+## Une feuille par étage
+
+La direction ne regarde pas les litres de chaque lave-linge. Josiane ne pilote pas le taux d’occupation. Les tableaux s’**emboîtent**.
+
+| Étage | Trois indicateurs |
+| Direction | Résultat, note des clients, départs |
+| Hébergement | Occupation, prix moyen, attente à l’arrivée |
+| Ménage | Minutes par chambre, chambres refusées au contrôle, kilos de linge par nuit |
+
+Si le ménage va mieux, l’attente baisse. Si l’attente baisse, la note monte. Chaque petite feuille pousse la grande.
+
+?! Construisez la feuille de Ravi, le chef de cuisine : cinq indicateurs, avec la cible et la fréquence. Expliquez votre choix le plus important.
+> **Coût des produits par couvert.** Cible 9 €, chaque semaine.
+> **Grammes jetés par repas.** Cible 90, chaque jour.
+> **Temps entre la commande et l’assiette.** Cible 18 minutes, chaque jour.
+> **Assiettes renvoyées.** Cible moins de 1 %, chaque semaine.
+> **Heures supplémentaires de l’équipe.** Cible moins de 20 par mois.
+> **Le choix le plus important.** Les grammes jetés : Ravi peut agir le soir même, la mesure est simple, et elle explique une partie du coût par couvert.
+
+= Indicateur : Nombre choisi pour suivre une chose importante.
+= Indicateur de résultat : Indicateur qui mesure un but atteint ou non, une fois l’action finie.
+= Indicateur d’action : Indicateur qui prévient assez tôt pour corriger.
+= Cible : Valeur que l’on veut atteindre.
+
+!retenir Un tableau de bord tient sur un frigo. S’il faut un classeur, c’est un reporting.
+
+# Ce qui fait gagner | 5
+
+« Mettons tout ce que l’on sait mesurer ! » propose Tiago. Il a déjà trouvé 41 chiffres. Mila lui rend sa liste. « Commence par la fin. Que voulons-nous réussir ? »
+
+## Du but à l’indicateur
+
+Un **facteur clé de succès** est une condition que l’on doit absolument réussir pour atteindre son but. Rater celle-là, c’est tout rater.
+
+%flux Quatre marches, toujours dans cet ordre : Un objectif > Les facteurs clés de succès > Un ou deux indicateurs pour chacun > Une cible, une date, un responsable
+
+Prenons l’objectif « devenir l’hôtel de cure préféré de Vichy ».
+
+| Facteur clé de succès | Indicateur 1 | Indicateur 2 |
+| Des nuits vraiment calmes | Plaintes pour bruit, pour 100 nuits | Chambres isolées, en % |
+| Un accueil rapide et chaleureux | Minutes d’attente | Note de l’accueil |
+| Des soins disponibles | Délai pour un rendez-vous, en jours | Soins annulés par l’hôtel |
+| Une équipe stable | Départs dans l’année | Heures de formation par personne |
+
+À l’examen de 2026, on demandait justement **deux indicateurs par facteur clé**, sur le thème de la qualité. Ce qui compte, c’est la logique entre les colonnes : chaque chiffre doit parler de son facteur, et de rien d’autre.
+
+## Un bon indicateur passe cinq tests
+
+| Test | Mauvais exemple | Bon exemple |
+| **Clair** : tout le monde le comprend | « Indice de synergie » | Minutes d’attente |
+| **Mesurable** : on sait le compter | « La bonne ambiance » | Départs dans l’année |
+| **Contrôlable** : le responsable peut agir | La météo | Tables proposées à l’intérieur |
+| **À temps** : il arrive avant la fin | Le bilan annuel | Les réservations de la semaine |
+| **Honnête** : on ne peut pas le truquer facilement | La note réclamée au client | Le client qui revient |
+
+? Le facteur clé est « livrer à l’heure ». Quel est le meilleur indicateur ?
++ La part des commandes livrées à la date promise
+~ Le nombre de camions
+~ Les kilomètres parcourus
+> Les camions et les kilomètres sont des moyens. Seul le premier mesure ce que le client a vraiment vécu.
+
+## Quatre fenêtres sur la maison
+
+Dans les années 1990, deux Américains, Robert Kaplan et David Norton, ont proposé de regarder l’entreprise par quatre fenêtres, et pas seulement par celle de l’argent.
+
+%matrice Un tableau de bord équilibré : Argent = Que veulent les propriétaires ? Résultat, rentabilité > Clients = Comment nous voient-ils ? Fidélité, réclamations > Travail intérieur = Où devons-nous être excellents ? Délais, défauts > Apprentissage = Allons-nous progresser ? Formation, idées, départs
+
+Les fenêtres se répondent. Une équipe formée fait moins de défauts. Moins de défauts, des clients fidèles. Des clients fidèles, un résultat qui dure.
+
+## Un tableau qui vit
+
+Un indicateur atteint depuis un an ne sert plus : on le remplace. Un indicateur que personne ne regarde ne sert pas : on l’enlève. Chaque mois de janvier, Mila en retire deux et en ajoute deux. Pas trois.
+
+?! Nadège veut « être reconnue pour la qualité de ses savons sur mesure ». Proposez trois facteurs clés de succès et deux indicateurs pour chacun, avec une cible raisonnable. Précisez qui remplit chaque chiffre.
+> **Un gravage parfait.** Savons refusés au contrôle : moins de 2 %, compté par l’atelier. Réclamations sur le dessin : moins de 1 pour 100 commandes, compté par le service client.
+> **Une réponse rapide.** Délai entre la demande et le dessin proposé : deux jours, relevé par le bureau. Commandes livrées à la date promise : 95 %, relevé par l’expédition.
+> **Un savoir-faire qui reste.** Personnes capables de régler la machine à graver : trois, suivi par Nadège. Heures de formation par personne : quatorze par an, suivi par la comptable.
+> **Pourquoi ces chiffres ?** Le premier de chaque paire permet d’agir vite, le second dit si le client l’a remarqué.
+
+= Facteur clé de succès : Condition qu’il faut absolument réussir pour atteindre un objectif.
+= Tableau de bord équilibré : Tableau qui suit l’argent, les clients, le travail intérieur et l’apprentissage.
+
+!retenir But, facteurs, indicateurs, cible. Un chiffre qui ne répond à aucun but est une décoration.
+
+# Les chiffres de l’argent | 5
+
+La Savonnerie gagne 108 000 €. L’hôtel gagne 360 000 €. « L’hôtel est donc le meilleur », conclut M. Auber. « Le plus gros, corrige Mila. Un éléphant mange plus qu’une fourmi. Cela ne dit pas qui travaille le mieux. »
+
+## Un gain comparé à quoi ?
+
+| | Hôtel | Savonnerie |
+| Ventes | 2 500 000 | 960 000 |
+| Résultat de l’activité | 360 000 | 108 000 |
+| Capital utilisé | 3 000 000 | 600 000 |
+| **Taux de marge** : résultat ÷ ventes | 14,4 % | 11,25 % |
+| **Rotation** : ventes ÷ capital | 0,83 | 1,6 |
+| **Rentabilité** : résultat ÷ capital | **12 %** | **18 %** |
+
+Pour 100 € de machines et de murs, la savonnerie rapporte 18 €, l’hôtel 12 €.
+
+## Une multiplication qui explique tout
+
+Rentabilité = taux de marge × rotation
+
+- Hôtel : 14,4 % × 0,833 = 12 %.
+- Savonnerie : 11,25 % × 1,6 = 18 %.
+
+%matrice Deux façons de gagner sa vie : Forte marge, faible rotation = Hôtel, bijouterie, vignoble > Faible marge, forte rotation = Supermarché, boulangerie > Forte marge, forte rotation = Le rêve, souvent court, car les concurrents arrivent > Faible marge, faible rotation = Le danger : il faut changer quelque chose
+
+Cette formule indique où pousser. L’hôtel ne peut pas facilement vendre deux fois plus avec les mêmes murs. Mais il peut remplir ses mois creux. Chaque nuit de novembre augmente la rotation **sans** un mur de plus.
+
+? Un magasin réduit son stock de moitié sans perdre une seule vente. Que se passe-t-il ?
++ Son capital baisse, sa rotation monte et sa rentabilité aussi
+~ Son taux de marge monte
+~ Rien, car le résultat est le même
+> Même résultat, moins d’argent immobilisé. Travailler sur le stock vaut parfois une hausse de prix.
+
+## D’autres thermomètres utiles
+
+| Indicateur | Ce qu’il surveille | Alerte |
+| Croissance des ventes | Le cap | Une hausse sans marge |
+| Marge sur coût variable, en % | Le prix et les coûts d’un produit | Une baisse lente |
+| Part de marché | La place parmi les concurrents | Ventes en hausse, part en baisse |
+| Trésorerie de fin de mois | L’air que l’on respire | Un niveau sous deux semaines de dépenses |
+| Délai de paiement des clients | L’argent qui dort chez les autres | Plus long que le délai promis |
+| Part du premier client | La dépendance | Au-dessus de 30 % |
+
+La part de marché est sournoise. Si vos ventes montent de 3 % et le marché de 10 %, vous reculez en souriant.
+
+## Ce que l’argent ne dit pas
+
+L’argent parle au passé. Il oublie les clients déçus qui reviendront une dernière fois, la machine que l’on n’a pas réparée, la jeune équipe épuisée. Une entreprise peut afficher une belle année en mangeant son avenir : moins de formation, moins d’entretien, moins de recherche. Voilà pourquoi on ne pilote **jamais** avec la seule fenêtre de l’argent.
+
+?! Deux magasins du même groupe. A : ventes 800 000 €, résultat 64 000 €, capital 400 000 €. B : ventes 1 500 000 €, résultat 90 000 €, capital 1 000 000 €. Calculez les trois indicateurs de chacun. Le directeur de B dit : « Je gagne plus, je mérite la prime. » Répondez-lui, puis donnez-lui deux pistes.
+> **A.** Marge 8 %, rotation 2, rentabilité 16 %. **B.** Marge 6 %, rotation 1,5, rentabilité 9 %.
+> **Réponse.** « Vous gagnez 26 000 € de plus, mais avec 600 000 € de plus de capital. Chaque euro placé chez vous rapporte presque deux fois moins que chez A. »
+> **Pistes.** Réduire le capital : 250 000 € de stock en moins porteraient la rotation à 2 et la rentabilité à 12 %. Ou relever la marge à 8 %, comme A : on arriverait aussi à 12 %. Les deux ensemble donneraient 16 %.
+
+= Rentabilité économique : Résultat de l’activité divisé par le capital utilisé.
+= Rotation du capital : Ventes divisées par le capital utilisé.
+= Part de marché : Ventes d’une entreprise divisées par les ventes de tout le marché.
+
+!retenir On ne compare pas deux gains. On compare deux gains **à ce qu’il a fallu y mettre**.
+
+# La planète et les gens au tableau | 5
+
+Un groupe veut réserver cent nuits. Avant de parler du prix, il demande : « Combien d’eau par nuit ? Vos équipes sont-elles bien payées ? Avez-vous un référent contre le harcèlement ? » Tiago cherche dans ses tarifs. Il n’y a rien. Mila crée une nouvelle page.
+
+## Trois lettres, trois paniers
+
+| Panier | Ce que l’on suit | Exemples à l’hôtel |
+| **E**, environnement | L’eau, l’énergie, les déchets, le carbone | Litres et kilowattheures par nuit, grammes jetés |
+| **S**, social | La santé, les horaires, l’égalité, la formation | Accidents, écarts de salaire, heures apprises |
+| **G**, gouvernance | La façon de décider et de rester honnête | Fournisseurs contrôlés, alertes traitées |
+
+La loi européenne impose un rapport de durabilité à de très grandes entreprises. Les autres reçoivent quand même les questions : de leurs clients, de leur banque et des jeunes qu’elles veulent embaucher.
+
+## Mesurer sans tricher
+
+Dire « nous avons économisé 646 000 litres » impressionne. Mais si l’hôtel a vendu moins de nuits, ce n’est pas un exploit. On utilise donc une mesure **par unité** : par nuit, par repas, par savon.
+
+?! L’hôtel utilise 214 litres d’eau par nuit et vise 180. Il vend 19 000 nuits. L’eau coûte 4,50 € le mètre cube, chauffage non compris. Combien d’eau et d’argent économise-t-il en atteignant sa cible ?
+> **Eau.** 34 litres × 19 000 = 646 000 litres, soit 646 m³.
+> **Argent.** 646 × 4,50 = 2 907 € par an.
+> **Et plus encore.** Une partie de cette eau est chauffée. Avec 0,05 € de chaleur par litre pour un tiers de l’eau, on ajoute environ 10 800 €. L’énergie cachée dans l’eau vaut plus que l’eau.
+
+## Le social se compte aussi
+
+| Indicateur | Calcul | Hôtel |
+| **Taux de fréquence** des accidents | Accidents avec arrêt × 1 000 000 ÷ heures travaillées | 1 × 1 000 000 ÷ 33 000 = 30,3 |
+| **Taux de gravité** | Jours perdus × 1 000 ÷ heures travaillées | 21 × 1 000 ÷ 33 000 = 0,64 |
+| **Rotation** de l’équipe | Départs remplacés ÷ effectif moyen | 7 ÷ 18 = 39 % |
+| **Écart de salaire** | (Salaire moyen des hommes − des femmes) ÷ salaire moyen des hommes | (2 300 − 2 162) ÷ 2 300 = 6 % |
+
+Attention avec une petite équipe : un seul accident fait bondir le taux de fréquence. On regarde plusieurs années.
+
+? L’écart de salaire est de 6 %. Que faire avant de conclure ?
++ Comparer les personnes à poste, ancienneté et temps de travail égaux
+~ Publier le chiffre sans explication
+~ Dire que 6 %, ce n’est rien
+> Une partie peut venir des postes occupés : c’est alors une autre question, tout aussi importante. Qui a accès aux postes mieux payés ?
+
+## Le carbone, une addition en trois cercles
+
+%pyramide D’où vient le carbone de l’hôtel ? : Ce que l’on brûle, la chaudière et la camionnette > L’énergie que l’on achète, l’électricité > Tout le reste, la nourriture, le linge, les travaux et les clients qui viennent en voiture
+
+Le troisième cercle est presque toujours le plus grand, et le plus difficile à compter. Le publier avec une **marge d’erreur** vaut mieux que le cacher.
+
+## Trois règles pour choisir
+
+Pour chaque panier, on choisit un indicateur que l’on **sait mesurer**, que l’on **peut améliorer** et que l’on **ose montrer**. Même quand il est mauvais.
+
+?! La savonnerie se dit « 100 % verte » sur son site. Ses chiffres : 1,8 litre d’eau par savon, contre 2,4 il y a deux ans ; 12 % de copeaux recyclés, contre 0 ; électricité par savon stable ; un accident en deux ans. Réécrivez la phrase du site en restant honnête, et ajoutez deux indicateurs pour l’an prochain.
+> **Phrase honnête.** « En deux ans, nous avons réduit l’eau de chaque savon d’un quart, et nous recyclons désormais 12 % de nos copeaux. Notre consommation d’électricité n’a pas encore baissé : c’est notre chantier de l’année. »
+> **Pourquoi ?** « 100 % vert » ne se prouve pas. Une promesse vague peut même être sanctionnée comme trompeuse.
+> **Deux indicateurs.** Kilowattheures par savon, chaque mois. Part des huiles achetées avec une origine vérifiée, chaque trimestre.
+
+= Indicateur de durabilité : Mesure liée à l’environnement, aux personnes ou à la gouvernance.
+= Taux de fréquence : Nombre d’accidents avec arrêt pour un million d’heures travaillées.
+= Taux de gravité : Nombre de jours perdus par accident pour mille heures travaillées.
+= Rotation du personnel : Part de l’équipe remplacée pendant une année.
+
+!retenir On mesure par unité, on compare dans le temps, et l’on montre aussi ce qui ne va pas.
+
+# Quand un chiffre rend fou | 5
+
+L’an dernier, la prime de la réception dépendait de la note des clients. Résultat : « Mettez-nous 10, s’il vous plaît, sinon mon chef… » La note moyenne a grimpé à 9,4. Et les clients revenaient moins.
+
+## La règle du thermomètre
+
+Un indicateur est un thermomètre. Si l’on paie quelqu’un pour qu’il affiche 37, il trouvera le moyen d’afficher 37. Parfois en soignant le malade. Parfois en mettant le thermomètre dans un verre d’eau tiède.
+
+Les économistes disent : quand une mesure devient un **objectif**, elle cesse souvent d’être une bonne mesure.
+
+| Ce que l’on récompense | Ce que l’on obtient | Ce que l’on voulait |
+| Le nombre d’appels traités | Des appels raccourcis | Des problèmes résolus |
+| Les minutes par chambre | De la poussière sous le lit | Une chambre propre et vite prête |
+| Les ventes du trimestre | Des remises le 31 mars | Une croissance saine |
+| Zéro accident déclaré | Des accidents cachés | Zéro accident |
+| Le stock le plus bas | Des ruptures | Un stock juste |
+
+? Comment réparer la prime de la réception ?
++ Croiser la note avec le nombre de clients qui reviennent, et ne plus payer selon la seule note
 ~ Demander la note devant le directeur
 ~ Exiger 9,8
 > Une note que l’on réclame ne mesure plus rien. Un client qui revient ne ment pas.
 
-## Petite recette de durabilité
+## Les effets pervers, un par un
 
-Trois lettres, trois paniers : **E**, l’eau, l’énergie, les déchets. **S**, la sécurité, les horaires, la formation, l’égalité. **G**, la transparence, la lutte contre la corruption, le choix des fournisseurs.
+- **La myopie.** On soigne ce trimestre et l’on oublie l’année prochaine.
+- **Le tunnel.** On ne fait plus que ce qui est compté.
+- **Le cliquet.** Si le dépassement d’une année devient l’objectif de la suivante, plus personne ne dépasse.
+- **La guerre des services.** Chacun gagne son indicateur, l’entreprise perd.
+- **Le maquillage.** On change la définition plutôt que la réalité.
 
-Pour chaque panier, on choisit un indicateur que l’on **sait mesurer**, que l’on **peut améliorer** et que l’on **ose montrer**. Même quand il est mauvais.
+## Cinq remèdes simples
 
-!retenir Un tableau de bord tient sur un frigo. S’il faut un classeur, c’est un reporting.
+%flux Un indicateur sous bonne garde : Le marier avec son contraire, vitesse et qualité > Suivre l’équipe plutôt que la personne > Le discuter avec ceux qu’il mesure > Aller voir sur place > Le changer quand il s’use
+
+Le premier remède est le plus puissant. « Minutes par chambre » se marie avec « chambres refusées au contrôle ». Aucun des deux ne peut être maquillé sans que l’autre rougisse.
+
+!attention [Mesurer des personnes] En France, un salarié doit savoir quelles données on relève sur lui et pourquoi. Un suivi caché ou permanent est interdit. Les représentants du personnel sont informés et consultés. Avant de compter les gestes, on ouvre un dossier avec le service juridique.
+
+## Lire un chiffre avec méfiance
+
+Trois pièges de lecture, même quand personne ne triche :
+
+| Piège | Exemple |
+| La **moyenne** qui cache | Attente moyenne de 6 minutes : 5 pour la plupart, 25 pour les groupes |
+| Le **petit nombre** | « + 100 % de plaintes » : de une à deux |
+| La **comparaison** boiteuse | Février comparé à août |
+
+?! Un centre d’appels fixe un seul objectif : moins de quatre minutes par appel. Six mois plus tard, la durée moyenne est passée de 5,2 à 3,8 minutes. Mais le nombre d’appels a augmenté de 30 % et les clients se plaignent. Calculez le temps total pour 1 000 appels de départ, avant et après. Expliquez, puis proposez une meilleure mesure.
+> **Avant.** 1 000 × 5,2 = 5 200 minutes. **Après.** 1 300 × 3,8 = 4 940 minutes.
+> **Lecture.** Le gain réel est de 5 % et non de 27 %. Les 300 appels de plus viennent sans doute de clients mal servis, qui rappellent.
+> **Meilleure mesure.** La part des problèmes résolus au **premier** appel, avec la durée à côté, sans prime individuelle. On ajoute un petit sondage auprès de cinquante clients tirés au hasard.
+> **Résultat attendu.** Des appels un peu plus longs, et beaucoup moins nombreux.
+
+= Effet pervers : Conséquence contraire à ce que l’on cherchait en fixant une règle ou une prime.
+= Effet cliquet : Peur de dépasser un objectif, parce que le suivant serait plus haut.
+
+!retenir On obtient ce que l’on mesure. Choisissez donc bien ce que vous voulez obtenir.
 
 # Le prix d’un mauvais oreiller | 5
 
-Chambre 27. L’oreiller fait du bruit. Le client ne dort pas, change de chambre, reçoit un petit-déjeuner offert, écrit un avis et ne revient pas. L’oreiller valait 9 €.
+Chambre 27. L’oreiller fait du bruit. Le client ne dort pas, change de chambre, reçoit un petit-déjeuner offert, écrit un avis et ne revient pas. L’oreiller valait 9 €. Aucun compte ne s’appelle « oreiller qui parle ».
 
 ## La facture complète
 
@@ -14173,6 +17937,34 @@ Chambre 27. L’oreiller fait du bruit. Le client ne dort pas, change de chambre
 
 On remplace donc les oreillers **avant** qu’ils ne parlent.
 
+## Ce que l’on appelle un coût caché
+
+Un **coût caché** est un coût bien réel, que la comptabilité ne montre pas à part. Il se dissimule dans les salaires, les achats, ou dans des ventes qui n’ont jamais eu lieu.
+
+%matrice Où se cachent-ils ? : Dans les salaires = Le temps passé à refaire, à chercher, à attendre > Dans les achats = Les produits jetés, les réparations urgentes > Dans les ventes absentes = Le client qui ne revient pas > Dans l’avenir = Le savoir qui part, l’image qui s’abîme
+
+## Cinq fuites dans le bateau
+
+Les travaux du chercheur Henri Savall ont popularisé une liste de cinq dysfonctionnements. Mila les suit à l’hôtel.
+
+| Fuite | Mesure | Coût pour une fois | Coût de l’année |
+| Les **absences** | 235 journées | 105 € | 24 675 |
+| Les **accidents** | 2 accidents | 3 200 € | 6 400 |
+| Les **départs** | 7 personnes | 6 500 € | 45 500 |
+| Les **défauts** | 120 clients relogés | 54 € | 6 480 |
+| Le **temps perdu** | 654 heures | 17 € | 11 118 |
+| **Total** | | | **94 173** |
+
+Le résultat de l’hôtel est de 360 000 €. Un quart de cette somme s’échappe sans bruit.
+
+Le temps perdu vient d’un petit calcul : dix minutes par jour, pour 18 personnes et 218 jours. Dix minutes à chercher une clé, un chariot, une réponse. Cela fait 654 heures.
+
+? Pourquoi compte-t-on 54 € pour un client relogé, et non 294 € ?
++ Les 240 € de nuits futures sont une estimation plus fragile : on les montre à part
+~ Parce que l’oreiller coûte 9 €
+~ Parce que les clients reviennent toujours
+> Un bon calcul de coûts cachés sépare ce qui est sûr de ce qui est probable. Sinon, on ne croira plus rien.
+
 ## Ceux qui partent
 
 Un départ coûte : l’annonce, les entretiens, un mois de formation, des erreurs de débutant. L’hôtel l’estime à 6 500 €.
@@ -14183,9 +17975,111 @@ Un départ coûte : l’annonce, les entretiens, un mois de formation, des erreu
 ~ 6 500 €
 > 4 × 6 500 = 26 000 €. Une prime de nuit plus juste coûterait 11 000 € par an. La question devient intéressante.
 
-## Un petit-déjeuner à prix cible
+## Attention aux économies magiques
 
-Les clients acceptent 14 €. L’hôtel veut 50 % de marge. Coût cible : 7 €. Coût actuel : 8,20 €.
+Réduire l’absence de moitié ne fera pas apparaître 12 337 € sur le compte en banque. Une partie du gain sera du **temps**, pas de l’argent. Ce temps n’a de valeur que si l’on en fait quelque chose : mieux accueillir, former, entretenir.
+
+?! Un atelier de 25 personnes compte 218 jours de travail par an et par personne. Taux d’absence : 8 %, contre 4 % chez ses voisins. Une journée d’absence coûte 140 € de remplacement et de désordre. Il a aussi eu 5 départs non voulus, à 7 000 € chacun. Calculez le coût caché de l’absence, le coût du **surplus** par rapport aux voisins, puis le total. Un nouvel éclairage et des chariots réglables coûtent 30 000 € : que conseillez-vous ?
+> **Absences.** 25 × 218 × 8 % = 436 jours, soit 61 040 €. **Surplus.** La moitié : 218 jours, 30 520 €.
+> **Départs.** 35 000 €. **Total.** 96 040 €.
+> **Conseil.** Si l’investissement ramène seulement l’absence au niveau des voisins, il est payé en un an. Mais on n’en est pas certain. Je demanderais d’abord à l’équipe ce qui fait mal au dos, puis j’équiperais un poste sur trois pendant trois mois. Si l’absence baisse, on continue.
+
+= Coût caché : Coût réel que la comptabilité ne montre pas séparément.
+= Dysfonctionnement : Écart entre ce qui devrait se passer et ce qui se passe.
+= Taux d’absence : Jours d’absence divisés par les jours de travail prévus.
+
+!retenir Les plus grosses fuites ne font pas de bruit. Cherchez ce que l’on refait, ce que l’on attend et ceux qui partent.
+
+# Utile, joli, inutile | 5
+
+Un coffret de savons arrive dans une boîte, dans une autre boîte, avec du papier de soie, un ruban, une notice de douze pages et une étiquette. Mila ouvre le tout devant l’équipe. « Qui a déjà lu la notice ? » Silence. Quelqu’un tousse.
+
+## Un produit est une liste de services
+
+Un client n’achète pas du carton. Il achète ce que le carton **fait** : protéger, plaire, expliquer. L’**analyse de la valeur** remplace la question « combien coûte cette pièce ? » par « à quoi sert-elle, et combien coûte ce service ? »
+
+%flux Quatre questions : À quoi sert-il ? > Combien coûte chaque service rendu ? > Quelle importance pour le client ? > Peut-on faire aussi bien, plus simplement ?
+
+## Le coffret déshabillé
+
+| Pièce | Coût | Service rendu |
+| Boîte extérieure | 0,50 | Protéger |
+| Deuxième boîte | 0,40 | Protéger, encore |
+| Papier de soie | 0,40 | Plaire |
+| Ruban | 0,40 | Plaire |
+| Notice de douze pages | 0,30 | Informer |
+| Étiquette | 0,25 | Informer |
+| Pliage facile à trier | 0,15 | Se recycler |
+| **Total** | **2,40** | |
+
+On demande à soixante clientes de partager cent points entre les services.
+
+| Service | Importance | Coût | Part du coût | Importance ÷ part du coût |
+| Protéger | 30 % | 0,90 | 37,5 % | 0,8 |
+| Plaire | 40 % | 0,80 | 33,3 % | **1,2** |
+| Informer | 15 % | 0,55 | 22,9 % | **0,7** |
+| Se recycler | 15 % | 0,15 | 6,3 % | **2,4** |
+
+Un rapport sous 1 veut dire : on paie beaucoup pour ce que le client regarde peu. Au-dessus de 1 : il y a peut-être de quoi faire mieux.
+
+?! Que proposez-vous pour ce coffret ? Chiffrez vos idées pour 12 000 coffrets par an.
+> **Protéger.** Supprimer la deuxième boîte : − 0,40 €, après avoir fait tomber dix coffrets pour vérifier.
+> **Informer.** Remplacer la notice par une ligne et un lien imprimés sur l’étiquette : − 0,25 €.
+> **Plaire.** Ne rien toucher : c’est ce que les clientes préfèrent.
+> **Se recycler.** Ajouter une phrase sur la boîte : « Tout se trie ».
+> **Gain.** 0,65 € par coffret, soit 27 %, et 7 800 € par an. Avec moins de carton jeté.
+
+## Trois sortes de fonctions
+
+| Fonction | Exemple | Attitude |
+| **D’usage** | Le savon lave | Intouchable |
+| **D’estime** | Le ruban fait plaisir | À garder si le client le voit |
+| **Inutile** | La deuxième boîte rassure le fabricant | À supprimer |
+
+? Un hôtel plie le bout du papier toilette en triangle. Quelle est la fonction de ce geste ?
++ Une fonction d’estime : il dit au client que la chambre a été préparée
+~ Une fonction d’usage
+~ Une fonction inutile, à supprimer sans demander
+> Il ne sert à rien et il dit quelque chose. À dix secondes par chambre, c’est peut-être le message le moins cher de la maison.
+
+## Appliquer la méthode à un service
+
+La même idée marche pour une réunion, un rapport ou une arrivée. L’arrivée d’un client comptait onze gestes. Trois ne servaient qu’à remplir un vieux registre. On les a retirés : 1,2 minute gagnée, et personne ne les a pleurés.
+
+?! Une compagnie de taxis remet à chaque client une bouteille d’eau (0,35 €), un reçu imprimé (0,05 €), un bonbon (0,08 €) et un message de bienvenue lu à voix haute (30 secondes, soit 0,20 €). Sur cent points, les clients donnent : reçu 45, eau 35, bonbon 12, message 8. Analysez et proposez.
+> **Total.** 0,68 €. **Parts du coût.** Eau 51 %, message 29 %, bonbon 12 %, reçu 7 %.
+> **Rapports.** Reçu 45 ÷ 7,4 = 6,1. Eau 35 ÷ 51,5 = 0,7. Bonbon 12 ÷ 11,8 = 1,0. Message 8 ÷ 29,4 = 0,3.
+> **Proposition.** Supprimer le message lu : les clients préfèrent un vrai bonjour. Proposer l’eau au lieu de la poser d’office : la moitié suffira. Améliorer le reçu, très important et presque gratuit, en l’envoyant aussi par message.
+> **Gain.** 0,20 + 0,175 = 0,375 € par course, avec des clients plus contents.
+
+= Analyse de la valeur : Méthode qui compare ce que coûte chaque fonction d’un produit et ce qu’elle apporte au client.
+= Fonction : Service rendu par un produit ou une de ses parties.
+= Fonction d’estime : Service qui fait plaisir, sans utilité pratique.
+
+!retenir On n’enlève pas ce qui est cher. On enlève ce qui coûte plus qu’il ne compte.
+
+# Le petit-déjeuner à sept euros | 5
+
+D’habitude, on calcule un coût, on ajoute un bénéfice, et l’on espère que le client dira oui. Ravi, lui, reçoit une consigne étrange : « Les clients acceptent 14 €. Nous voulons gagner la moitié. Trouve un petit-déjeuner à 7 €. » Le calcul marche à l’envers.
+
+## La méthode à l’envers
+
+%matrice Deux façons de penser : Méthode habituelle = Coût + bénéfice = prix, et le client décide à la fin > Coût cible = Prix − bénéfice = coût permis, et le client décide au début > Quand l’utiliser = Avant de lancer un produit, tant que tout peut changer > Qui participe = La cuisine, les achats, les ventes, la comptabilité, ensemble
+
+Coût cible = prix accepté par le marché − bénéfice voulu
+
+On compare ensuite avec le **coût estimé**, celui que l’on aurait si l’on ne changeait rien. L’écart est la distance à parcourir.
+
+| | Montant |
+| Prix accepté | 14,00 |
+| Bénéfice voulu, 50 % | 7,00 |
+| **Coût cible** | **7,00** |
+| Coût estimé aujourd’hui | 8,20 |
+| **À gagner** | **1,20** |
+
+## Où trouver 1,20 € ?
+
+On ne coupe pas partout de 15 %. On donne à chaque attente du client une part du coût, selon son importance.
 
 | Ce que le client attend | Importance | Coût cible | Coût actuel | Écart |
 | Du pain et des viennoiseries frais | 35 % | 2,45 | 2,30 | − 0,15 |
@@ -14199,28 +18093,310 @@ Les clients acceptent 14 €. L’hôtel veut 50 % de marge. Coût cible : 7 €
 > **Où est le trop peu ?** Dans le café, très important pour les clients et mal servi.
 > **Proposition.** Garder cinq confitures, réduire le buffet, acheter un meilleur café. On peut baisser le coût **et** faire plaisir.
 
-## La file d’attente sous surveillance
+## Pourquoi agir si tôt ?
 
-L’arrivée d’un client prend 6 minutes en moyenne, avec un écart type de 1,5. Chaque jour, on chronomètre neuf arrivées.
+Au moment où l’on dessine un produit, on n’a presque rien dépensé. Pourtant, la plus grande partie de ses coûts futurs est déjà **décidée** : la matière, la forme, le nombre de pièces.
 
-- Écart type de la moyenne : 1,5 ÷ √9 = 0,5 minute.
-- Limites à trois écarts types : de 4,5 à 7,5 minutes.
+%courbes On décide avant de payer :: en pourcentage du coût total du produit
+| Étape | Coûts déjà décidés | Coûts déjà payés |
+| 0 | 0 | 0 |
+| 1 | 45 | 3 |
+| 2 | 75 | 10 |
+| 3 | 88 | 25 |
+| 4 | 95 | 65 |
+| 5 | 100 | 100 |
 
-? Lundi 6,2. Mardi 6,6. Mercredi 6,9. Jeudi 7,3. Que faire vendredi matin ?
-+ Chercher la cause : la dérive est claire, même sans dépassement
-~ Attendre de dépasser 7,5
-~ Augmenter la limite à 9
-> Chaque jour est plus lent que la veille. Peut-être le nouveau logiciel, ou un collègue absent.
+Étape 1, l’idée. Étape 2, le dessin. Étape 3, les essais. Étape 4, la fabrication. Étape 5, la fin de vie. Les pourcentages changent selon les produits : l’écart entre les deux courbes, lui, revient presque toujours. Un trait de crayon coûte moins cher qu’une nouvelle machine.
 
-Pour la satisfaction, 144 clients donnent une moyenne de 8,2, avec un écart type de 1,2. L’intervalle à 95 % est 8,2 ± 1,96 × 1,2 ÷ 12, soit de **8,0 à 8,4**.
+? Le coût estimé reste au-dessus du coût cible, malgré tous les efforts. Que faire ?
++ Ne pas lancer, ou changer vraiment le produit
+~ Lancer et espérer
+~ Augmenter le prix sans demander aux clients
+> Dire non **avant** le lancement est la plus belle réussite de la méthode. L’argent n’est pas encore parti.
+
+## Les outils qui aident
+
+L’analyse de la valeur pour enlever l’inutile. La courbe d’apprentissage pour prévoir la baisse du temps. Un fournisseur associé dès le dessin. Et des pièces communes à plusieurs produits.
+
+?! La savonnerie veut lancer un distributeur de savon rechargeable à 24 €, prix accepté par le marché. Elle veut 25 % de bénéfice. Coûts estimés : flacon 8,00 €, pompe 6,10 €, socle 3,50 €, emballage 4,00 €. Importance donnée par les clients, une fois reliée aux pièces : flacon 40 %, pompe 35 %, socle 10 %, emballage 15 %. Calculez le coût cible, l’écart par pièce et proposez un plan.
+> **Coût cible.** 24 × 75 % = 18 €. **Coût estimé.** 21,60 €. **À gagner.** 3,60 €.
+> **Par pièce.** Flacon 7,20 € : + 0,80. Pompe 6,30 € : − 0,20. Socle 1,80 € : + 1,70. Emballage 2,70 € : + 1,30.
+> **Plan.** Socle : le supprimer en alourdissant le fond du flacon, ou le vendre à part. Emballage : une seule boîte, vue au chapitre précédent. Flacon : comparer deux verriers. Pompe : ne pas y toucher, c’est elle que l’on utilise chaque jour.
+> **Si l’on n’arrive qu’à 19 € ?** Le bénéfice tombe à 5 € au lieu de 6 €. On le dit clairement, et M. Auber décide.
+
+= Coût cible : Coût maximum permis, égal au prix accepté moins le bénéfice voulu.
+= Coût estimé : Coût que l’on aurait avec les méthodes actuelles.
+= Cycle de vie : Ensemble des étapes d’un produit, de l’idée à la fin.
+
+!retenir Le client donne le prix. On retire le bénéfice. Il reste un coût, et beaucoup d’imagination à avoir.
+
+# Bien faire coûte, mal faire aussi | 5
+
+« La qualité, c’est cher », soupire Nadège devant une facture de formation. Mila ouvre un autre dossier : les colis retournés, les savons refaits, les clients remboursés. Il est plus épais.
+
+## Les quatre poches
+
+%matrice Où part l’argent de la qualité ? : Prévention = Éviter le défaut : formation, entretien, essais > Contrôle = Chercher le défaut : mesures, tests, inspections > Défauts trouvés à l’intérieur = Savons refaits, jetés, temps perdu > Défauts trouvés par le client = Retours, remises, réputation
+
+Les deux premières poches sont le coût de la **qualité** : on les choisit. Les deux dernières sont le coût de la **non-qualité** : on les subit.
+
+## La savonnerie avant et après
+
+| Poche | Cette année | Avec le plan |
+| Prévention | 14 000 | 26 000 |
+| Contrôle | 10 000 | 12 000 |
+| Défauts internes | 22 000 | 9 000 |
+| Défauts chez le client | 34 000 | 11 000 |
+| **Total** | **80 000** | **58 000** |
+| En pourcentage des ventes | 8,3 % | 6,0 % |
+
+Le plan coûte 14 000 € de plus en prévention et en contrôle. Il en fait gagner 36 000 en défauts. Gain net : **22 000 €**.
+
+? Dans quelle poche mettre la révision annuelle de la machine à graver ?
++ Prévention
+~ Contrôle
+~ Défauts internes
+> Elle évite le défaut avant qu’il n’existe. Vérifier dix savons par heure serait du contrôle.
+
+## Existe-t-il un juste milieu ?
+
+%courbes Le total baisse, puis remonte :: coût annuel en milliers d’euros
+| Savons sans défaut, en % | Prévention et contrôle | Défauts | Total |
+| 90 | 4 | 70 | 74 |
+| 92 | 6 | 52 | 58 |
+| 94 | 10 | 36 | 46 |
+| 96 | 17 | 22 | 39 |
+| 98 | 30 | 10 | 40 |
+| 99 | 42 | 6 | 48 |
+
+Selon ce dessin, viser 97 % coûterait moins cher que viser 100 %. Mais il faut le lire avec prudence :
+
+- l’image perdue est toujours **sous-estimée** dans la courbe des défauts ;
+- la prévention devient moins chère avec l’habitude ;
+- pour un médicament, un frein ou un ascenseur, le bon niveau est zéro défaut, quel que soit le dessin.
+
+## Plus on attend, plus c’est cher
+
+| Où trouve-t-on le savon raté ? | Coût |
+| Dans la cuve, avant le moulage | 0,10 € |
+| À l’emballage | 1,75 € |
+| Chez le distributeur | 9 € |
+| Sur la peau d’un client mécontent | 60 € et plus |
+
+Le même défaut, quatre prix. Voilà pourquoi une minute au bon endroit vaut une semaine d’excuses.
+
+?! Un fabricant de vélos donne : formation 18 000 €, essais en fin de chaîne 25 000 €, vélos repris en atelier 40 000 €, réparations sous garantie 55 000 €, entretien des machines 12 000 €, remises aux clients mécontents 20 000 €, laboratoire de mesure 10 000 €. Ventes : 3 000 000 €. Classez, calculez les parts et proposez trois actions.
+> **Prévention.** 18 000 + 12 000 = 30 000 €. **Contrôle.** 25 000 + 10 000 = 35 000 €. **Qualité.** 65 000 €.
+> **Défauts internes.** 40 000 €. **Défauts chez le client.** 75 000 €. **Non-qualité.** 115 000 €.
+> **Total.** 180 000 €, soit 6 % des ventes. La non-qualité en représente 64 %.
+> **Actions.** Chercher les trois pannes les plus fréquentes sous garantie. Faire participer les réparateurs au dessin du prochain modèle. Déplacer une partie des essais au milieu de la chaîne, avant la peinture, pour corriger plus tôt.
+> **Suivi.** Nombre de réparations sous garantie pour cent vélos, chaque mois.
+
+= Coût de la qualité : Dépenses de prévention et de contrôle, faites pour éviter ou trouver les défauts.
+= Coût de la non-qualité : Dépenses et pertes causées par les défauts.
+= Prévention : Actions menées avant qu’un défaut n’apparaisse.
+= Management de la qualité : Organisation de l’entreprise pour satisfaire durablement ses clients.
 
 !retenir Prévenir, c’est acheter un oreiller. Guérir, c’est racheter un client.
 
+# Chercher la vraie cause | 5
+
+Une flaque d’eau devant l’ascenseur. Lundi, on l’essuie. Mardi, on l’essuie. Mercredi, on pose un panneau « Attention ». Jeudi, Tiago regarde enfin **au-dessus**. Un joint du plafond a fui pendant quatre jours sous les yeux de tout le monde.
+
+## Décrire avant d’expliquer
+
+Sept questions simples, dans l’ordre : **qui** est concerné ? **Quoi** ? **Où** ? **Quand** ? **Comment** ? **Combien** ? **Pourquoi** ? On répond avec des faits, pas des opinions.
+
+« Les clients se plaignent du bruit » devient : « Cinquante clients du deuxième étage, côté rue, se sont plaints entre 6 et 7 heures, surtout le mardi et le vendredi. » La benne à ordures passe le mardi et le vendredi. L’enquête est presque finie.
+
+## Cinq fois pourquoi
+
+%flux Descendre l’escalier des causes : Pourquoi une flaque ? Il y a de l’eau au plafond > Pourquoi ? Un joint a lâché > Pourquoi ? Il avait douze ans > Pourquoi ? Personne ne l’a changé > Pourquoi ? Les joints ne figurent pas dans le plan d’entretien
+
+Si l’on s’arrête au deuxième pourquoi, on change **un** joint. Au cinquième, on protège **tout** l’hôtel.
+
+## Le squelette du poisson
+
+Quand il y a beaucoup de causes possibles, on les range en familles. Le dessin ressemble à une arête de poisson : on l’appelle **diagramme causes-effet**, ou diagramme d’Ishikawa.
+
+| Famille | Pourquoi l’attente est-elle longue à l’arrivée ? |
+| **Personnes** | Un collègue absent, une formation trop courte |
+| **Matériel** | L’imprimante de cartes tombe en panne |
+| **Méthode** | On demande la même adresse deux fois |
+| **Milieu** | Le comptoir est trop petit pour deux personnes |
+| **Matière**, ici les informations | Les réservations arrivent incomplètes |
+
+On ne cherche pas la plus belle cause. On cherche celles que l’on peut **vérifier** demain.
+
+## Les plus grosses pierres d’abord
+
+L’hôtel a reçu 200 réclamations dans l’année.
+
+| Motif | Nombre | Part | Part cumulée |
+| Attente à l’arrivée | 84 | 42 % | 42 % |
+| Bruit | 50 | 25 % | 67 % |
+| Connexion internet | 26 | 13 % | 80 % |
+| Propreté | 18 | 9 % | 89 % |
+| Parking | 12 | 6 % | 95 % |
+| Divers | 10 | 5 % | 100 % |
+
+Trois motifs font 80 % des réclamations. C’est le diagramme de **Pareto** : peu de causes font l’essentiel des effets.
+
+? Faut-il donc commencer par l’attente ?
++ Pas forcément : on compte aussi ce que chaque plainte coûte
+~ Oui, c’est la plus fréquente
+~ Non, il faut tout faire à la fois
+> Une attente coûte un soupir, environ 5 €. Une nuit gâchée par le bruit coûte 294 €. Cinquante plaintes pour bruit valent 14 700 €, quatre-vingt-quatre attentes 420 €. La plus grosse pierre n’est pas la plus fréquente.
+
+## La roue qui tourne
+
+%flux La roue de l’amélioration : Prévoir une action > La faire, en petit > Vérifier l’effet avec un chiffre > Garder, corriger ou abandonner, puis recommencer
+
+Chaque tour doit laisser une trace : une nouvelle habitude écrite quelque part. Sinon, la roue redescend la pente.
+
+?! Dans un restaurant scolaire, on jette 120 grammes par repas, contre 90 l’an dernier. Le chef dit : « Les enfants n’aiment rien. » Proposez une enquête : trois questions de description, cinq causes rangées par famille, une vérification simple et une petite action à tester pendant deux semaines.
+> **Décrire.** Quel aliment est le plus jeté ? Quels jours ? À quelle table ou à quel service ?
+> **Causes possibles.** Personnes : une nouvelle aide sert de trop grandes louches. Matériel : les plats refroidissent au second service. Méthode : tout le monde reçoit la même part. Milieu : vingt minutes pour manger, dans le bruit. Matière : des légumes surgelés à la place des frais.
+> **Vérification.** Peser séparément les légumes, la viande et le pain, pendant quatre jours, aux deux services.
+> **Action à tester.** Deux tailles d’assiette : « petite faim » et « grande faim », avec le droit de se resservir.
+> **Mesure.** Grammes par repas avant et après. Si l’on repasse sous 95 grammes, on garde.
+
+= Diagramme causes-effet : Dessin qui range les causes possibles d’un problème par familles.
+= Diagramme de Pareto : Classement qui montre les quelques causes responsables de l’essentiel d’un problème.
+= Amélioration continue : Progrès réguliers, par petites étapes vérifiées.
+
+!retenir On essuie une fois. La deuxième fois, on lève la tête.
+
+# Goûter la soupe | 5
+
+Pour savoir si la soupe est salée, Ravi ne boit pas toute la marmite. Il remue, prend une cuillère et goûte. Interroger des clients, c’est pareil : on remue, on prend une cuillère, et l’on reste modeste.
+
+## De la cuillère à la marmite
+
+La marmite entière s’appelle la **population** : tous les clients de l’année. La cuillère est l’**échantillon** : 144 clients interrogés. Leur note moyenne est de 8,2, avec un écart type de 1,2.
+
+La vraie moyenne de **tous** les clients est-elle exactement 8,2 ? Sûrement pas. Avec 144 autres clients, on aurait peut-être trouvé 8,1 ou 8,3. On annonce donc un **intervalle**.
+
+## L’intervalle de confiance d’une moyenne
+
+%flux Construire la fourchette : Calculer la moyenne de l’échantillon > Diviser l’écart type par la racine de la taille > Multiplier par le nombre de la table > Ajouter et enlever ce résultat
+
+| Étape | Calcul | Résultat |
+| Écart type de la moyenne | 1,2 ÷ √144 | 0,1 |
+| Marge d’erreur à 95 % | 1,96 × 0,1 | 0,196 |
+| **Intervalle** | 8,2 ± 0,196 | **de 8,0 à 8,4** |
+
+**La phrase :** « avec 95 % de confiance, la note moyenne de l’ensemble de nos clients se situe entre 8,0 et 8,4. »
+
+| Confiance voulue | Nombre de la table | Marge d’erreur | Intervalle |
+| 90 % | 1,645 | 0,16 | 8,04 à 8,36 |
+| 95 % | 1,96 | 0,20 | 8,00 à 8,40 |
+| 99 % | 2,58 | 0,26 | 7,94 à 8,46 |
+
+Plus on veut être sûr, plus la fourchette s’élargit. « Entre 0 et 10 » serait vrai à 100 %, et totalement inutile.
+
+## Combien de cuillères ?
+
+Pour une marge d’erreur de 0,1 au lieu de 0,196 :
+
+n = (1,96 × 1,2 ÷ 0,1)² = 23,52² = 553,2, donc **554 clients**.
+
+Pour être deux fois plus précis, il faut interroger **quatre** fois plus de monde. C’est la racine carrée qui décide. Elle est têtue.
+
+? L’an dernier, l’intervalle était de 7,9 à 8,3. Cette année, de 8,0 à 8,4. M. Auber annonce « une nette amélioration ». Que lui dire ?
++ Les deux fourchettes se recouvrent presque : l’amélioration n’est pas prouvée
+~ Il a raison, 0,1 de plus
+~ La note a baissé
+> La différence peut venir du hasard des personnes interrogées. On attend une autre année, ou l’on interroge plus de monde.
+
+## Bien remuer la marmite
+
+Un grand échantillon mal choisi vaut moins qu’un petit bien choisi.
+
+| Façon de choisir | Défaut |
+| Les avis laissés sur internet | Seuls les très contents et les très fâchés écrivent |
+| Les clients du lundi matin | Des voyageurs d’affaires seulement |
+| Ceux que Tiago trouve sympathiques | Ils disent du bien de Tiago |
+| Un client **sur dix**, tous les jours | Très bien : chacun a sa chance |
+
+?! La machine de la savonnerie doit couler des savons de 100 grammes. On en pèse 100, pris au hasard dans la journée : moyenne 99,4 g, écart type 2 g. Donnez l’intervalle de confiance à 95 %. Que dire à Nadège ? Combien coûte ou rapporte cet écart sur 240 000 savons, si la pâte vaut 4 € le kilo ?
+> **Marge d’erreur.** 1,96 × 2 ÷ 10 = 0,392 g. **Intervalle.** De 99,0 à 99,8 g.
+> **Message.** La fourchette n’atteint pas 100 g : la machine verse très probablement un peu trop peu. Il faut la régler. Un client a payé pour 100 grammes.
+> **Argent.** 0,6 g × 240 000 = 144 kg, soit 576 € de pâte économisée. C’est très peu, face au risque d’une plainte ou d’un contrôle.
+
+= Population : Ensemble complet que l’on veut connaître.
+= Échantillon : Petite partie de la population, choisie pour la représenter.
+= Intervalle de confiance : Fourchette où se trouve probablement la vraie moyenne.
+= Marge d’erreur : Moitié de la largeur de l’intervalle de confiance.
+
+!retenir Un sondage donne une fourchette, pas un couteau. Et pour être deux fois plus précis, on goûte quatre fois plus.
+
+# La carte qui sonne l’alarme | 5
+
+Lundi, 6,2 minutes. Mardi, 6,6. Mercredi, 6,9. L’attente à la réception grimpe comme un chat dans un arbre : lentement, sans bruit. Le jour où quelqu’un crie, il est déjà tout en haut.
+
+## Le hasard et le vrai problème
+
+Aucune arrivée ne dure exactement six minutes. Un client bavarde, une carte résiste. Ces petites variations sont **normales**. Un logiciel en panne ne l’est pas. La **carte de contrôle** sépare les deux.
+
+L’arrivée d’un client prend 6 minutes en moyenne, avec un écart type de 1,5. Chaque jour, on chronomètre **neuf** arrivées et l’on note leur moyenne.
+
+- Écart type de la moyenne : 1,5 ÷ √9 = 0,5 minute.
+- Limites à trois écarts types : 6 ± 3 × 0,5, donc de **4,5 à 7,5 minutes**.
+
+Si rien n’a changé, la moyenne du jour reste entre ces limites 997 fois sur 1 000.
+
+%courbes La semaine de la réception :: moyenne de neuf arrivées, en minutes
+| Jour | • Attente du jour | Limite haute | Limite basse |
+| 1 | 5,8 | 7,5 | 4,5 |
+| 2 | 6,1 | 7,5 | 4,5 |
+| 3 | 5,9 | 7,5 | 4,5 |
+| 4 | 6,2 | 7,5 | 4,5 |
+| 5 | 6,6 | 7,5 | 4,5 |
+| 6 | 6,9 | 7,5 | 4,5 |
+| 7 | 7,3 | 7,5 | 4,5 |
+
+? Aucun point ne dépasse la limite. Que faire le huitième jour ?
++ Chercher la cause : la dérive est claire, même sans dépassement
+~ Attendre de dépasser 7,5
+~ Augmenter la limite à 9
+> Quatre jours de suite en hausse. Peut-être le nouveau logiciel, ou un collègue absent.
+
+## Quatre signaux d’alarme
+
+| Signal | Ce qu’il raconte |
+| Un point **hors** des limites | Quelque chose de précis s’est produit |
+| Sept points du **même côté** de la moyenne | Le réglage a bougé |
+| Une **montée** ou une descente régulière | Une usure, une fatigue |
+| Des points très **proches** des limites, d’un côté puis de l’autre | Deux méthodes ou deux équipes mélangées |
+
+## Limites de contrôle, limites du client
+
+Attention à ne pas confondre. Les limites de la carte viennent du **travail lui-même** : elles disent ce qui est habituel. Le client, lui, a sa propre limite : disons huit minutes pour **une** arrivée. Un travail peut être très régulier et trop lent. On dit alors qu’il est maîtrisé, mais pas suffisant.
+
+## Pourquoi pas une limite plus serrée ?
+
+Avec 1,96 au lieu de 3, les limites seraient de 5,0 à 7,0. On serait prévenu plus vite. Mais une fois sur vingt, l’alarme sonnerait pour rien, et une alarme qui crie au loup finit débranchée. On utilise souvent les deux : une limite de **surveillance** à 1,96, une limite d’**action** à 3.
+
+?! La savonnerie coule des savons de 100 g, avec un écart type de 2 g. Toutes les heures, on pèse 16 savons. Calculez les limites à trois écarts types. Voici les moyennes : 99,8 ; 100,4 ; 101,2 ; 101,7. Quand fallait-il s’arrêter ? Que faire des savons déjà coulés ? Combien coûte l’excès de la dernière heure, pour 600 savons et une pâte à 4 € le kilo ?
+> **Écart type de la moyenne.** 2 ÷ 4 = 0,5 g. **Limites.** De 98,5 à 101,5 g.
+> **Quand ?** La quatrième mesure dépasse : on arrête. Mais dès la troisième, la montée était visible et la limite de surveillance, 100,98 g, était franchie. On pouvait régler sans arrêter.
+> **Les savons.** Ils sont trop lourds, pas dangereux : on les vend. On note l’heure et la cause.
+> **Coût.** 1,7 g × 600 = 1,02 kg, soit 4,08 €. Presque rien. L’intérêt de la carte est ailleurs : une machine qui dérive en une heure peut tomber en panne à la suivante.
+
+= Carte de contrôle : Graphique qui suit une mesure entre deux limites, pour repérer ce qui sort de l’ordinaire.
+= Limite de contrôle : Valeur au-delà de laquelle une variation n’est presque jamais due au hasard.
+= Processus maîtrisé : Travail dont les variations restent normales et prévisibles.
+
+!retenir Un point dehors, on s’arrête. Une série qui grimpe, on se lève déjà.
+
 # Le spa et l’hôtel ne se parlent plus | 5
 
-Un forfait « nuit et bulles » se vend 140 €. Il contient une entrée au spa. Le directeur du spa réclame 45 € par entrée à l’hôtel. La directrice des chambres en propose 6. Mila apporte des gants de boxe et un tableur.
+Un forfait « nuit et bulles » se vend 140 €. Il contient une entrée au spa. Lila réclame 45 € par entrée à l’hôtel. La directrice des chambres en propose 6. Mila apporte des gants de boxe et un tableur.
 
-## Les vrais chiffres
+## Vendre à sa propre maison
+
+Quand un service en sert un autre, on fixe un **prix de cession interne**. Aucun euro ne sort de l’entreprise. Mais chaque responsable est jugé sur son résultat, et ce prix change tout pour lui.
 
 | Élément | Montant |
 | Coût variable d’une entrée | 6 |
@@ -14236,12 +18412,33 @@ Un forfait « nuit et bulles » se vend 140 €. Il contient une entrée au spa.
 > **À 45 €.** Hôtel − 5 : il arrête de vendre le forfait. Plus personne ne gagne rien.
 > **La perte réelle.** Sans le forfait, le groupe perd 140 − 100 − 6 = 34 € par vente, car les charges fixes du spa restent.
 
-## Choisir un prix qui rapproche
+Tant que le forfait se vend, le prix interne ne crée pas un centime. Il **partage** le gâteau. Mais un mauvais prix peut faire disparaître le gâteau.
+
+## Trois qualités d’un bon prix interne
+
+%pyramide Ce qu’il doit réussir : Pousser chacun vers la bonne décision pour l’ensemble > Mesurer justement le travail de chaque responsable > Laisser à chacun une vraie liberté
+
+## Les bases possibles
+
+| Base | Avantage | Danger |
+| Coût **variable** | L’acheteur interne achète beaucoup | Le vendeur interne ne gagne jamais rien |
+| Coût complet **réel** | Simple | Les gaspillages du vendeur sont payés par l’acheteur |
+| Coût complet **prévu** | Chacun garde ses propres erreurs | Il faut de bons coûts prévus |
+| Coût prévu **plus une marge** | Le vendeur est motivé | L’acheteur peut partir ailleurs |
+| Prix du **marché** | Juste, vérifiable | Il n’existe pas toujours, et l’on oublie les frais de vente évités |
+| Prix **négocié** | Chacun s’engage | Les gants de boxe |
+
+? Le chauffage du spa a été mal réglé en mars. Son coût réel est monté à 24 € par entrée. Avec quelle base l’hôtel ne paie-t-il pas cette erreur ?
++ Le coût complet prévu, 18 €
+~ Le coût complet réel, 24 €
+~ Aucune
+> Avec un coût prévu, l’écart reste chez celui qui peut le corriger. C’est tout l’esprit de la responsabilité.
+
+## Le prix change avec les jours
 
 | Situation | Prix interne raisonnable |
 | Le spa est vide en semaine | Proche du coût variable, avec un petit plus |
 | Le spa refuse du monde le samedi | Proche du prix public : chaque entrée donnée est une entrée perdue |
-| Le spa a mal géré son chauffage | Coût **préétabli**, pour que l’hôtel ne paie pas l’erreur |
 
 ? Le samedi, le spa est complet à 30 €. Quel est le coût réel d’une entrée donnée à l’hôtel ?
 + 30 €, car on renonce à un client qui paie
@@ -14249,17 +18446,324 @@ Un forfait « nuit et bulles » se vend 140 €. Il contient une entrée au spa.
 ~ 18 €, le coût complet
 > C’est encore le coût d’opportunité. Il change avec le jour de la semaine.
 
-## Noter les deux chefs
+Mila propose 12 € du dimanche au jeudi, et 28 € le vendredi et le samedi. Lila et l’hôtel signent. Les gants de boxe retournent au sport.
+
+## Acheter dehors ou dedans ?
+
+?! La savonnerie fournit de petits savons à l’hôtel : 40 000 par an. Coût variable 0,30 €, coût complet 0,55 €, prix du marché 0,70 €. Un fournisseur extérieur propose 0,50 €. L’hôtel veut partir. Que doit décider le groupe si la savonnerie a de la place ? Et si elle est pleine et pourrait vendre ces savons 0,70 € à d’autres ?
+> **Savonnerie avec de la place.** Fabriquer coûte vraiment 0,30 €. Acheter dehors coûte 0,50 €. Partir ferait perdre au groupe 40 000 × 0,20 = 8 000 €. On garde la fabrication, avec un prix interne entre 0,30 et 0,50 €, par exemple 0,45 €.
+> **Savonnerie pleine.** Chaque savon donné à l’hôtel prive d’une vente à 0,70 €. Mieux vaut acheter dehors à 0,50 € et vendre les nôtres à 0,70 € : le groupe gagne 8 000 €.
+> **La leçon.** La bonne réponse ne dépend pas du prix interne. Elle dépend de la place libre. Le prix interne doit simplement pousser chacun vers cette réponse.
+
+= Prix de cession interne : Prix auquel un service vend à un autre service de la même entreprise.
+= Convergence des intérêts : Situation où ce qui est bon pour un responsable est bon aussi pour l’ensemble.
+= Autonomie : Liberté laissée à un responsable de décider dans son domaine.
+
+!retenir Un prix interne n’est pas un trophée. C’est un message : « Décide comme si tout l’hôtel était à toi. »
+
+# Le taux et ce qui reste | 5
+
+Lila rêve d’un hammam. Il coûterait 80 000 € et rapporterait 9 600 € par an. Elle calcule, réfléchit, puis renonce : « Mon taux de rentabilité va baisser. » Mila relit la phrase deux fois. Une bonne idée vient de mourir à cause d’un pourcentage.
+
+## Deux façons de noter un responsable
+
+- **Taux de rentabilité** = résultat ÷ capital utilisé
+- **Résultat résiduel** = résultat − capital utilisé × taux demandé
+
+Le groupe demande au moins 10 %, parce que l’argent coûte : des intérêts à la banque, un revenu pour les propriétaires.
 
 | Élément | Spa aujourd’hui | Nouveau hammam | Ensemble |
 | Capital | 500 000 | 80 000 | 580 000 |
 | Résultat | 70 000 | 9 600 | 79 600 |
-| Taux de rentabilité | 14 % | 12 % | 13,7 % |
-| Résultat résiduel à 10 % | 20 000 | 1 600 | 21 600 |
+| **Taux de rentabilité** | 14 % | 12 % | 13,7 % |
+| Part demandée, 10 % | 50 000 | 8 000 | 58 000 |
+| **Résultat résiduel** | 20 000 | 1 600 | **21 600** |
 
-Si l’on juge le directeur du spa sur son taux, il refuse le hammam. Sur le résultat résiduel, il l’accepte. Le groupe demande 10 % : le hammam est bon pour tous.
+Si l’on juge Lila sur son **taux**, elle refuse le hammam : elle passerait de 14 à 13,7 %. Si on la juge sur son **résultat résiduel**, elle l’accepte : + 1 600 €. Le groupe demande 10 %, le hammam donne 12 %. Il est bon pour tous.
 
-!retenir Un prix interne n’est pas un trophée. C’est un message : « Décide comme si tout l’hôtel était à toi. »
+!exemple [La moyenne de la classe] Un élève a 18 de moyenne. On lui propose une épreuve où il aurait 15. S’il protège sa moyenne, il refuse. S’il veut apprendre, il dit oui.
+
+## Quel outil pour quelle question ?
+
+| | Taux de rentabilité | Résultat résiduel |
+| Donne | Un pourcentage | Des euros |
+| Permet de comparer | Des centres de tailles différentes | Un même centre, d’une année à l’autre |
+| Défaut | Fait refuser de bons projets | Favorise les gros centres |
+| Truc à surveiller | Vendre une machine utile pour réduire le capital | Le taux demandé, toujours discutable |
+
+? Un centre a un taux de 25 %. Le groupe demande 10 %. Quel projet son responsable risque-t-il de refuser à tort ?
++ Un projet à 18 %
+~ Un projet à 6 %
+~ Un projet à 30 %
+> Celui à 18 % est très bon pour le groupe, mais il fait baisser la moyenne du centre. Celui à 6 % doit être refusé par tout le monde.
+
+## Bien compter le capital
+
+Le chiffre change selon la règle choisie : machines neuves ou usées ? Stocks compris ? Une vieille machine déjà amortie rend un centre faussement brillant. Il ne suffit pas d’avoir un bon ratio. Il faut savoir s’il vient d’un bon travail ou d’un vieux matériel.
+
+Sur la même idée, on ne juge pas Lila sur la chaudière que M. Auber a choisie. On sépare le résultat du **responsable**, avec ce qu’il contrôle, et le résultat du **centre**, avec tout.
+
+?! Deux restaurants appartiennent au même groupe, qui demande 10 %. A : capital 400 000 €, résultat 72 000 €. B : capital 900 000 €, résultat 126 000 €. Calculez les deux indicateurs. Chacun peut investir 100 000 € dans une terrasse qui rapporterait 13 000 € par an. Que décide chacun s’il est noté sur le taux ? Sur le résultat résiduel ? Que recommandez-vous au groupe ?
+> **A.** 18 %, résultat résiduel 32 000 €. **B.** 14 %, résultat résiduel 36 000 €.
+> **Avec la terrasse, sur le taux.** A : 85 000 ÷ 500 000 = 17 %. B : 139 000 ÷ 1 000 000 = 13,9 %. Tous deux baissent : tous deux refusent.
+> **Sur le résultat résiduel.** Chacun gagne 13 000 − 10 000 = 3 000 € : tous deux acceptent.
+> **Recommandation.** Noter les responsables sur la progression de leur résultat résiduel, montrer le taux à côté pour comparer les lieux, et décider les investissements ensemble, projet par projet.
+
+= Taux de rentabilité du centre : Résultat d’un centre divisé par le capital qu’il utilise.
+= Résultat résiduel : Ce qui reste du résultat après avoir payé le capital utilisé au taux demandé.
+= Centre d’investissement : Centre dont le responsable décide aussi des investissements.
+
+!retenir Le taux dit qui court le plus vite. Le résultat résiduel dit qui rapporte quelque chose à la maison.
+
+# Par où commencer ? | 5
+
+Le mur de la salle de pause est couvert de papiers jaunes : 37 idées. Tout le monde est fier. Rien n’avance. « Une liste n’est pas un plan », dit Mila. Elle sort quatre couleurs et une question par idée.
+
+## Trier sans vexer
+
+%matrice Ranger les idées : Grand effet, facile = À faire cette semaine > Grand effet, difficile = Un vrai projet, avec un chef et une date > Petit effet, facile = Quand on a une heure > Petit effet, difficile = Merci, et non
+
+| Idée | Dépense de départ | Gain par an | Rang |
+| Garder ses serviettes deux jours | 300 | 5 760 | Cette semaine |
+| Cinq confitures et un bon café | 0 | 16 800 | Cette semaine |
+| Oreillers neufs dans 80 chambres | 1 440 | 5 880 | Cette semaine |
+| Prime de nuit plus juste | 11 000 par an | 26 000 | Projet |
+| Hammam | 80 000 | 9 600 | Projet |
+| Repeindre le local à vélos | 700 | Inconnu | Une heure libre |
+
+Le café vaut 1,20 € sur 14 000 petits-déjeuners. Les oreillers évitent une vingtaine d’incidents à 294 €. Chaque chiffre a une origine, écrite à côté. Une idée sans chiffre n’est pas mauvaise : elle attend le sien.
+
+? Pourquoi commencer par les serviettes et les confitures, plutôt que par le hammam ?
++ Elles rapportent vite et donnent confiance à l’équipe pour la suite
+~ Parce que le hammam ne rapporte rien
+~ Parce qu’elles sont les plus chères
+> Une première victoire visible en quinze jours fait plus pour le changement qu’un discours.
+
+## Trois vitesses pour s’améliorer
+
+| Vitesse | Idée | Exemple |
+| **Continue** | Un petit pas chaque semaine | Deux confitures de moins |
+| **Par comparaison** | Regarder les meilleurs, même dans un autre métier | Observer l’accueil d’une clinique |
+| **Par rupture** | Tout redessiner | Une arrivée sans comptoir, clé dans le téléphone |
+
+La comparaison organisée avec les meilleurs s’appelle l’**étalonnage**, « benchmarking » en anglais. On ne copie pas : on se demande **pourquoi** cela marche chez eux.
+
+La rupture fait gagner beaucoup, et fait peur. Elle demande du temps, de l’argent, et un accord sincère avec les personnes concernées.
+
+## Un plan qui tient debout
+
+%flux De l’idée à l’habitude : Un objectif chiffré > Un responsable, un seul > Une date de fin > Un premier essai, en petit > Une mesure avant et après > Une règle écrite si cela marche
+
+| Action | Qui ? | Pour quand ? | Mesure | Avant | Cible |
+| Serviettes gardées | Josiane | 15 juin | Kilos de linge par nuit | 3,18 | 2,95 |
+| Meilleur café | Ravi | 1er juin | Coût du petit-déjeuner | 8,20 | 7,00 |
+| Oreillers | Tiago | 10 juin | Clients relogés par mois | 10 | 8 |
+
+## Les gens d’abord
+
+Un plan échoue rarement à cause du calcul. Il échoue parce que l’on a oublié d’en parler. Josiane savait depuis deux ans que les oreillers étaient mauvais. Personne ne lui avait posé la question.
+
+?! M. Auber n’a que 12 000 € et trois mois. Choisissez parmi les idées du tableau, justifiez en cinq lignes, puis écrivez l’indicateur qui dira, le 1er septembre, si vous avez eu raison.
+> **Choix.** Serviettes, 300 € ; confitures et café, 0 € ; oreillers, 1 440 €. Total : 1 740 €, pour 28 440 € de gain annuel attendu. Il reste 10 260 €.
+> **La suite.** La prime de nuit coûte 11 000 € par an, soit 2 750 € pour trois mois. On la commence en juin : c’est l’été que l’équipe part.
+> **Total engagé.** 4 490 € sur trois mois. Le solde reste en réserve.
+> **Refusé pour l’instant.** Le hammam : trop cher, trop long, et l’équipe est fatiguée.
+> **Indicateurs au 1er septembre.** Aucun départ non voulu pendant l’été, huit clients relogés par mois au plus, et un petit-déjeuner à 7 €, avec une note du café en hausse.
+
+= Plan d’action : Liste d’actions avec un responsable, une date et une mesure.
+= Étalonnage : Comparaison organisée avec les meilleurs, pour comprendre et progresser.
+= Reconfiguration : Changement complet d’une façon de travailler.
+
+!retenir Une idée, un nom, une date, un chiffre. S’il manque un des quatre, c’est encore un papier jaune.
+
+# Quatre heures, une calculatrice, une histoire | 6
+
+L’enveloppe s’ouvre. Dix-huit pages. Des tableaux partout. À gauche, un candidat attaque la première addition au bout de vingt secondes. À droite, une candidate lit, souligne, respire et dessine un petit plan. Deux heures plus tard, le premier cherche encore pourquoi son total ne tombe pas juste.
+
+## Ce que l’on attend de vous
+
+| Fait | Ce qu’il change pour vous |
+| Quatre heures, coefficient 1 | On a le temps de réfléchir, pas de recommencer |
+| Calculatrice autorisée | Apprenez ses touches de statistiques **avant** |
+| Trois à cinq dossiers indépendants | On peut commencer par le plus facile |
+| Des argumentaires d’une demi-page à une page | Ils départagent les candidats |
+
+En 2026, la moyenne nationale était de 8,6 sur 20, et quatre candidats sur dix ont eu la moyenne. Le jury l’a écrit : beaucoup de copies savent calculer, puis **décrivent** le tableau au lieu de l’expliquer. Votre avantage est là.
+
+Le sujet de 2026 suivait une entreprise à travers quatre dossiers.
+
+| Dossier | Points | Calculs | Rédaction |
+| Coûts par activités de deux clients | 5,5 | Inducteurs, coût, résultat | Une page : interpréter et conseiller |
+| Écarts sur les ventes | 5 | Prix, volume, composition | Une page : sens et limite de l’écart |
+| Production et qualité | 5,5 | Facteur rare, coûts de la qualité | Trois actions, un tableau de bord |
+| Approvisionnements | 4 | Wilson, stock de sécurité | Une demi-page de conseil |
+
+## Le découpage du temps
+
+%barres Quatre heures bien partagées : Lire, repérer, classer les dossiers 20 min > Traiter les dossiers, dix minutes par point 210 min > Relire 10 min
+
+Un dossier de 5 points mérite donc environ 50 minutes, tout compris. Quand elles sont passées, on laisse un blanc et l’on avance. Les deux derniers points d’un dossier sont les plus chers de tous. Les deux premiers du suivant vous attendent.
+
+## Lire une annexe comme un détective
+
+1. **L’unité** : euros, milliers, mois, année ?
+2. **La période** : prévu ou réel ? Avant ou après ?
+3. **Le piège** : quelle donnée ne sert à rien ? Il y en a presque toujours une.
+4. **Le lien** : à quelle question cette annexe répond-elle ?
+
+%flux Une question, cinq gestes : Je dis ce que je cherche > Je pose la formule avec des mots > Je calcule, proprement > Je vérifie l’ordre de grandeur > J’écris une phrase qui conclut
+
+La cinquième étape est la plus oubliée. Le jury demande une phrase de conclusion pour **chaque** question.
+
+## Construire un argumentaire
+
+Un argumentaire n’est ni une lettre, ni une liste. C’est un petit chemin.
+
+| Partie | Contenu | Longueur |
+| Une phrase d’entrée | Qui parle, à qui, de quoi | 1 phrase |
+| Le constat | Deux ou trois chiffres du calcul précédent | 3 phrases |
+| L’explication | Les causes, avec des mots du cours | 5 à 8 phrases |
+| Le conseil | Une ou deux actions précises | 3 phrases |
+| La limite | Ce que l’on ne sait pas encore | 1 phrase |
+
+Comparez deux débuts :
+
+- « L’analyse des écarts est un outil important du contrôle de gestion. » Zéro point.
+- « Les ventes dépassent la prévision de 4 700 €, mais ce bon chiffre cache un problème : nos clients achètent moins de brosses de luxe. » On a envie de lire la suite.
+
+? Il reste 25 minutes et deux travaux : finir un calcul difficile à 1 point, ou rédiger un argumentaire à 2 points dont vous avez les chiffres. Que faire ?
++ L’argumentaire, tout de suite
+~ Le calcul, car un nombre juste rapporte toujours
+~ Relire le début
+> Avec les chiffres en main, une demi-page prend quinze minutes. Il en reste dix pour relire.
+
+## Quand un calcul résiste
+
+Si vous n’arrivez pas à trouver un nombre dont la suite dépend, **inventez-le en le disant** : « Je n’ai pas obtenu ce coût. Je poursuis avec une hypothèse de 25 €. » La suite sera notée sur sa méthode. Une page blanche, elle, ne se note pas.
+
+?! Entraînez-vous : voici une phrase de copie. « Le résultat du client A est de 8 400 € et celui du client B est de 23 180 €. Le client B est donc plus rentable que le client A. » Réécrivez-la pour gagner des points, sachant que A achète pour 120 000 € en 90 petites commandes et B pour 100 000 € en 12 grandes.
+> « Le client A achète 20 % de plus que B, mais il rapporte presque trois fois moins. La raison tient à sa façon de commander : ses 90 petites commandes déclenchent des réglages, des contrôles et des livraisons que les 12 grandes commandes de B évitent. Ce n’est pas le client qui coûte cher, c’est son rythme. Nous pouvons donc le garder, en lui proposant des livraisons regroupées. »
+> **Ce qui a changé.** Une comparaison, une cause, une nuance et une action, avec les mêmes deux chiffres.
+
+= Argumentaire : Texte court qui part d’un constat chiffré, l’explique et conseille.
+
+!retenir Lire vingt minutes, calculer proprement, conclure à chaque fois. Le correcteur cherche un collègue.
+
+# Neuf cas pour s’échauffer | 6
+
+Neuf petites histoires sur les coûts et le risque. Dix à quinze minutes chacune. Cachez les corrigés, prenez une feuille, et écrivez **toujours** la dernière phrase.
+
+?! **Cas 1. L’atelier qui s’entraide.** Deux centres auxiliaires. Énergie : 17 000 € de charges propres, et 10 % du temps de l’entretien. Entretien : 26 000 €, et 20 % de l’énergie. L’énergie se partage ensuite ainsi : 50 % à l’atelier Coupe, 30 % à l’atelier Montage. L’entretien : 40 % à la Coupe, 50 % au Montage. Charges propres : Coupe 60 000 €, Montage 45 000 €. Heures : 4 100 et 2 750. Trouvez le coût d’une heure de chaque atelier.
+> **Équations.** E = 17 000 + 0,10 T et T = 26 000 + 0,20 E.
+> **Résolution.** E = 17 000 + 2 600 + 0,02 E, donc 0,98 E = 19 600. E = 20 000 € et T = 30 000 €.
+> **Coupe.** 60 000 + 10 000 + 12 000 = 82 000 €, soit 20 € l’heure.
+> **Montage.** 45 000 + 6 000 + 15 000 = 66 000 €, soit 24 € l’heure.
+> **Vérification.** 82 000 + 66 000 = 148 000 € = 17 000 + 26 000 + 60 000 + 45 000.
+> **La phrase.** Une heure de montage coûte 4 € de plus qu’une heure de coupe : tout devis doit distinguer les deux.
+
+?! **Cas 2. Le moulin.** Le moulin traite 100 tonnes de blé à 240 € et dépense 9 000 € de mouture. Il obtient 77,5 tonnes de farine et 20 tonnes de son. Le reste est perdu, sans frais. Le son se vend 110 € la tonne, après 10 € de mise en sac. Quel est le coût d’une tonne de farine ?
+> **Coût total.** 24 000 + 9 000 = 33 000 €.
+> **Son.** 110 − 10 = 100 € la tonne, soit 2 000 € à retirer.
+> **Farine.** 31 000 ÷ 77,5 = 400 € la tonne.
+> **La phrase.** Le son allège chaque tonne de farine d’environ 26 €. Si son cours s’effondre, le coût de la farine monte sans que le meunier ait rien changé.
+
+?! **Cas 3. La machine au repos.** Un atelier a 90 000 € de charges fixes et 12 € de charges variables par heure. Activité normale : 6 000 heures. Il en fait 5 100. Calculez le coût d’une heure avec et sans imputation rationnelle, puis le coût de sous-activité.
+> **Sans.** (90 000 + 61 200) ÷ 5 100 = 29,65 €.
+> **Coefficient.** 5 100 ÷ 6 000 = 0,85. **Fixes imputées.** 76 500 €.
+> **Avec.** (76 500 + 61 200) ÷ 5 100 = 27 €.
+> **Sous-activité.** 13 500 €.
+> **La phrase.** L’atelier travaille au bon coût. Il lui manque des commandes, et ce manque vaut 13 500 €.
+
+?! **Cas 4. Deux clients d’un cabinet.** Coûts : saisir une ligne 0,50 €, une heure de réunion 90 €, une relance 15 €, une déclaration 60 €. Le client Menuiserie paie 3 600 € : 3 000 lignes, 6 heures, 4 relances, 8 déclarations. Le client Galerie paie 3 000 € : 1 200 lignes, 14 heures, 40 relances, 8 déclarations. Comparez et conseillez.
+> **Menuiserie.** 1 500 + 540 + 60 + 480 = 2 580 €. Résultat : 1 020 €, soit 28 %.
+> **Galerie.** 600 + 1 260 + 600 + 480 = 2 940 €. Résultat : 60 €, soit 2 %.
+> **La phrase.** La Galerie a deux fois moins d’écritures, mais elle parle deux fois plus et envoie ses pièces en retard.
+> **Conseil.** Lui proposer un dépôt en ligne chaque vendredi. Avec dix relances et huit heures de réunion, le résultat remonterait à 1 050 €.
+
+?! **Cas 5. Le glacier.** Taux de marge : 60 %. Charges fixes : 90 000 €. Ventes de l’année : 220 000 €. Ventes cumulées : 40 000 € fin mai, 75 000 € fin juin, 125 000 € fin juillet, 185 000 € fin août. Calculez le résultat, le seuil, sa date, l’indice de sécurité et le levier.
+> **Résultat.** 132 000 − 90 000 = 42 000 €. **Seuil.** 90 000 ÷ 0,60 = 150 000 €.
+> **Date.** Il manque 25 000 € fin juillet, et août apporte 60 000 € : 25 ÷ 60 × 31 = 12,9 jours. Le 13 août.
+> **Indice.** 70 000 ÷ 220 000 = 31,8 %. **Levier.** 132 000 ÷ 42 000 = 3,1.
+> **La phrase.** Le glacier travaille pour lui à partir du 13 août. Un été pluvieux qui réduirait ses ventes de 10 % ferait tomber son résultat de 31 %.
+
+?! **Cas 6. La cantine mobile.** Ventes d’un mois : loi normale, moyenne 5 000 repas, écart type 800. Marge : 6 € par repas. Charges fixes : 24 000 €. Probabilité de ne pas perdre d’argent ? De gagner plus de 9 600 € ? On donne P(T < 1,25) = 0,8944 et P(T < 0,75) = 0,7734.
+> **Seuil.** 4 000 repas. t = − 1,25. Probabilité : 0,8944, soit 89 %.
+> **Objectif.** (24 000 + 9 600) ÷ 6 = 5 600 repas. t = 0,75. Probabilité : 1 − 0,7734 = 0,2266, soit 23 %.
+> **La phrase.** Presque neuf mois sur dix sans perte, mais moins d’un mois sur quatre au niveau rêvé par le patron.
+
+?! **Cas 7. Deux produits, deux hasards.** Confitures : 3 000 pots en moyenne, écart type 300. Miel : 2 000 pots, écart type 400. Marge : 10 € par pot pour les deux. Charges fixes : 42 000 €. Les ventes sont indépendantes. Quelle est la probabilité de faire un bénéfice ? On donne P(T < 1,6) = 0,9452.
+> **Résultat moyen.** 30 000 + 20 000 − 42 000 = 8 000 €.
+> **Écart type.** √(3 000² + 4 000²) = 5 000 €. On additionne les **carrés**, jamais les écarts types.
+> **Probabilité.** t = (0 − 8 000) ÷ 5 000 = − 1,6, donc 0,9452.
+> **La phrase.** 95 chances sur 100. Avec le miel seul, le hasard d’une mauvaise année ne serait compensé par rien.
+
+?! **Cas 8. Cuisiner ou commander ?** Une cantine sert 50 000 repas. Préparer sur place : 4,20 € de coût variable, 60 000 € de charges fixes propres, 30 000 € de charges communes qui resteront. Un traiteur propose 5,60 € par repas. Que choisir ? À partir de combien de repas l’avis change-t-il ?
+> **Sur place, coûts évitables.** 210 000 + 60 000 = 270 000 €. **Traiteur.** 280 000 €.
+> **Choix.** Garder la cuisine : 10 000 € de moins. Les charges communes ne comptent pas.
+> **Bascule.** 60 000 ÷ (5,60 − 4,20) = 42 857 repas.
+> **La phrase.** Au-dessous de 43 000 repas environ, le traiteur devient moins cher. Si l’école perd deux classes, il faudra refaire le calcul.
+
+?! **Cas 9. La remise qui brille.** Un sac se vend 20 €, coût variable 12 €, 1 000 ventes. Une baisse de 10 % ferait passer les ventes à 1 250. Calculez l’élasticité, l’effet sur les ventes et sur la marge.
+> **Élasticité.** + 25 % ÷ − 10 % = − 2,5 : la demande réagit fortement.
+> **Ventes.** De 20 000 à 22 500 €. **Marge.** De 8 000 à 1 250 × 6 = 7 500 €.
+> **La phrase.** On vend plus, on encaisse plus et l’on gagne moins. Pour ne rien perdre, il faudrait 8 000 ÷ 6 = 1 334 ventes.
+
+!retenir Neuf cas, neuf phrases. Si l’une vous manque, le calcul n’est pas terminé.
+
+# Neuf cas pour prendre de la vitesse | 6
+
+Cette fois, on prévoit, on compare et l’on améliore. Essayez de tenir douze minutes par cas. Le chronomètre n’est pas un ennemi : il ressemble au jour de l’épreuve.
+
+?! **Cas 10. La droite du club.** Adhérents sur cinq ans : 120, 132, 138, 150, 160. Trouvez la droite, le coefficient de corrélation et la prévision de la sixième année.
+> **Moyennes.** 3 et 140. **Produits.** 40 + 8 + 0 + 10 + 40 = 98. **Carrés.** 10 et 968.
+> **Droite.** y = 9,8 x + 110,6. **Corrélation.** 98 ÷ √9 680 = 0,996.
+> **Année 6.** 169,4, soit environ 169 adhérents.
+> **La phrase.** Le club gagne une dizaine de membres par an, avec une grande régularité, tant qu’aucun autre club n’ouvre.
+
+?! **Cas 11. Les saisons du jardinier.** Tendance : T = 40 t + 2 000. Coefficients : 0,7 ; 1,2 ; 1,3 ; 0,8. Prévoyez les trimestres 13 à 16. Le trimestre 13 réalise 1 850 : est-ce bon ?
+> **Tendance.** 2 520, 2 560, 2 600, 2 640. **Prévisions.** 1 764, 3 072, 3 380, 2 112. Total : 10 328.
+> **Trimestre 13.** 1 850 ÷ 0,7 = 2 643, soit 5 % au-dessus de la tendance.
+> **La phrase.** L’hiver a été meilleur que d’habitude. On revoit la prévision du printemps, sans s’emballer pour un seul trimestre.
+
+?! **Cas 12. Deux pains spéciaux.** Rendez la marge 30 x + 24 y la plus grande possible, avec 3 x + 2 y ≤ 120 (heures de four) et x + 2 y ≤ 80 (kilos de graines).
+> **Coins.** (0 ; 0), (40 ; 0), (0 ; 40) et le croisement : en soustrayant, 2 x = 40, donc x = 20 et y = 30.
+> **Marges.** 0 €, 1 200 €, 960 €, **1 320 €**.
+> **La phrase.** Vingt pains du premier type et trente du second. Le four et les graines sont épuisés tous les deux : il faudra augmenter les deux pour aller plus loin.
+
+?! **Cas 13. Le petit chantier.** A, 4 jours. B, 3, après A. C, 6, après A. D, 2, après B. E, 3, après C et D. F, 1, après E. Donnez les dates, les marges, le chemin critique et l’effet d’un retard de deux jours sur B.
+> **Au plus tôt.** A 0, B 4, C 4, D 7, E 10, F 13. **Fin.** 14 jours.
+> **Au plus tard.** F 13, E 10, D 8, C 4, B 5, A 0.
+> **Marges totales.** B 1, D 1. **Marges libres.** B 0, D 1. **Critique.** A, C, E, F.
+> **Retard de B.** Deux jours moins un jour de marge : le chantier finit le quinzième jour.
+
+?! **Cas 14. Le papier.** Une imprimerie utilise 3 600 rames par an, régulièrement. Commande : 20 €. Garde : 1,60 € par rame et par an. Délai : un mois. Écart type de la consommation d’un mois : 40 rames. Calculez la quantité idéale, le coût, puis le point de commande pour 5 % de risque (1,645).
+> **Wilson.** √(2 × 3 600 × 20 ÷ 1,60) = 300 rames, douze fois par an. **Coût.** 240 + 240 = 480 €.
+> **Sécurité.** 1,645 × 40 = 65,8, donc 66 rames. **Point de commande.** 300 + 66 = 366.
+> **La phrase.** On commande 300 rames dès qu’il en reste 366. La sécurité coûte 66 × 1,60 = 105,60 € par an.
+
+?! **Cas 15. Le mois où rien ne s’est passé.** Prévu : 600 paires de gants à 50 € et 400 vestes à 100 €. Réel : 800 paires à 48 € et 300 vestes à 105 €. Calculez l’écart sur les ventes et ses trois morceaux.
+> **Totaux.** Prévu 70 000 €, réel 69 900 €. Écart : − 100 €.
+> **Prix.** − 1 600 + 1 500 = − 100 €. **Volume.** 100 × 70 = + 7 000 €. **Composition.** 70 000 − 1 100 × 70 = − 7 000 €.
+> **La phrase.** Un écart minuscule cache deux grands mouvements qui se compensent : plus d’articles, mais beaucoup moins de vestes.
+
+?! **Cas 16. Les tables.** Prévu par table : 5 kg de bois à 3 € et une demi-heure à 20 €. Pour 1 200 tables : 6 300 kg à 2,90 € et 640 heures à 20,50 €. Calculez les quatre écarts et reliez-les.
+> **Bois.** Quantité : 300 × 3 = + 900 €. Prix : − 0,10 × 6 300 = − 630 €. Total : + 270 €, défavorable.
+> **Travail.** Temps : 40 × 20 = + 800 €. Taux : 0,50 × 640 = + 320 €. Total : + 1 120 €, défavorable.
+> **La phrase.** Un bois moins cher, avec plus de nœuds, a sans doute augmenté les chutes et ralenti l’équipe. L’économie de 630 € en a coûté 1 700.
+
+?! **Cas 17. Le centre de découpe.** Activité normale : 1 000 heures. Charges fixes 15 000 €, variables 8 € l’heure. Réel : 950 heures et 23 100 €, pour une production qui demandait 920 heures. Calculez les trois écarts.
+> **Coût prévu d’une heure.** 23 €.
+> **Totaux.** 23 100 ; 22 600 ; 21 850 ; 21 160.
+> **Écarts.** Budget + 500 €. Activité + 750 €. Rendement + 690 €. Total : + 1 940 €, défavorable.
+> **La phrase.** Près de 40 % du problème vient de machines peu remplies. Le chef de centre n’en répond pas. Il doit expliquer les trente heures de trop et les 500 € de dépenses.
+
+?! **Cas 18. L’attente aux urgences.** Une clinique mesure l’attente de 64 patients : moyenne 22,5 minutes, écart type 4. Donnez l’intervalle à 95 %. La promesse est « moins de 25 minutes en moyenne » : est-elle tenue ? Combien de patients faut-il observer pour une marge d’erreur d’une demi-minute ?
+> **Marge d’erreur.** 1,96 × 4 ÷ 8 = 0,98 minute. **Intervalle.** De 21,5 à 23,5 minutes.
+> **Promesse.** Toute la fourchette est sous 25 : la promesse est tenue **en moyenne**. Certains patients attendent quand même plus de 30 minutes.
+> **Taille.** (1,96 × 4 ÷ 0,5)² = 245,9, donc 246 patients.
+> **La phrase.** Une moyenne rassurante ne console pas celui qui a attendu une demi-heure : on suivra aussi la part des longues attentes.
+
+!retenir Dix-huit cas derrière vous. Refaites dans trois jours les trois qui vous ont résisté.
 
 # Le sujet complet : les Paniers du Volcan | 6
 
@@ -14320,25 +18824,181 @@ On veut payer les livreurs selon le nombre d’arrêts par heure.
 
 !retenir Calculer, relier, conclure, conseiller. Le correcteur cherche un futur collègue, pas une machine.
 
+# Le second sujet : la Brosserie du Livradois | 6
+
+À Ambert, on fabrique des brosses depuis 1891. Vingt-quatre personnes, une odeur de hêtre et de cire, et une nouvelle directrice, Mme Faure. Elle vous confie quatre dossiers. Ce sujet a le même découpage que celui de 2026 : 5,5 points, 5 points, 5,5 points et 4 points. Prenez vraiment quatre heures.
+
+## Dossier 1 : deux clients, 5,5 points
+
+La brosserie partage aujourd’hui ses 200 000 € de charges indirectes selon les ventes : 12,5 % du chiffre d’affaires, pour des ventes totales de 1 600 000 €. Elle veut essayer les activités.
+
+| Activité | Coût | Inducteur | Nombre |
+| Traiter une commande | 36 000 | Commande | 600 |
+| Préparer une série | 64 000 | Série | 320 |
+| Contrôler | 30 000 | Contrôle | 1 500 |
+| Expédier | 54 000 | Expédition | 900 |
+| Suivre les clients | 16 000 | Visite | 80 |
+
+| | Maison Perle | Quincaillerie Rolland |
+| Ventes | 120 000 | 100 000 |
+| Coûts directs | 78 000 | 72 000 |
+| Commandes | 90 | 12 |
+| Séries | 60 | 10 |
+| Contrôles | 240 | 40 |
+| Expéditions | 150 | 15 |
+| Visites | 12 | 2 |
+
+?! **Question 1.1.** Calculez le résultat de chaque client avec la méthode actuelle, puis avec les activités.
+> **Méthode actuelle.** Perle : 120 000 − 78 000 − 15 000 = 27 000 €, soit 22,5 %. Rolland : 100 000 − 72 000 − 12 500 = 15 500 €, soit 15,5 %.
+> **Inducteurs.** Commande 60 €, série 200 €, contrôle 20 €, expédition 60 €, visite 200 €.
+> **Perle.** 5 400 + 12 000 + 4 800 + 9 000 + 2 400 = 33 600 €. Résultat : 8 400 €, soit 7,0 %.
+> **Rolland.** 720 + 2 000 + 800 + 900 + 400 = 4 820 €. Résultat : 23 180 €, soit 23,2 %.
+
+?! **Question 1.2.** Rédigez pour Mme Faure un argumentaire d’une page : interprétation, intérêt de la méthode, cause principale de l’écart et conseil au service commercial.
+> **Constat.** Madame, la Maison Perle, notre cliente la plus prestigieuse, ne rapporte que 8 400 €, et non 27 000 € comme nous le pensions. La Quincaillerie Rolland, plus discrète, rapporte 23 180 €. Le classement s’inverse.
+> **Pourquoi cette différence ?** Notre ancienne méthode donnait à chaque client une part de charges proportionnelle à ses achats. Or les charges ne suivent pas les ventes : elles suivent les gestes. Perle nous passe 90 commandes, en 60 petites séries, avec 150 expéditions. Rolland commande une fois par mois, en grandes séries.
+> **La cause principale.** La préparation des séries : 12 000 € pour Perle contre 2 000 € pour Rolland. Viennent ensuite les expéditions, 9 000 € contre 900 €. À elles deux, ces activités expliquent plus de 60 % de l’écart de charges.
+> **L’intérêt de la méthode.** Elle montre où agir. Elle demande en revanche de compter régulièrement les commandes et les séries, et une partie des coûts reste estimée.
+> **Conseil.** Ne pas quitter Perle, dont le nom attire d’autres boutiques. Lui proposer deux livraisons par mois et des séries regroupées. Avec 24 commandes, 24 séries et 24 expéditions, son coût tomberait à 1 440 + 4 800 + 4 800 + 1 440 + 2 400 = 14 880 €, et son résultat remonterait à 27 120 €. Nous pourrions même partager ce gain avec une remise de 3 %.
+> **Limite.** Il faut vérifier que Perle a la place de stocker.
+
+## Dossier 2 : des ventes en hausse, 5 points
+
+| | Bois | Luxe | Lot ménage |
+| Quantité prévue | 10 000 | 2 000 | 8 000 |
+| Prix prévu | 8,00 | 20,00 | 5,00 |
+| Marge prévue par produit | 3,50 | 10,00 | 1,50 |
+| Quantité réelle | 9 500 | 1 600 | 10 900 |
+| Prix réel | 8,40 | 19,00 | 5,00 |
+
+?! **Question 2.1.** Calculez l’écart sur les ventes et ses trois composantes.
+> **Prévu.** 80 000 + 40 000 + 40 000 = 160 000 €, pour 20 000 pièces : 8 € en moyenne.
+> **Réel.** 79 800 + 30 400 + 54 500 = 164 700 €, pour 22 000 pièces. **Écart.** + 4 700 €, favorable.
+> **Réel aux prix prévus.** 76 000 + 32 000 + 54 500 = 162 500 €. **Volume réel au prix moyen.** 176 000 €.
+> **Prix.** + 2 200 €. **Composition.** − 13 500 €. **Volume.** + 16 000 €. Total : + 4 700 €.
+
+?! **Question 2.2.** Calculez les mêmes écarts sur la marge.
+> **Prévu.** 35 000 + 20 000 + 12 000 = 67 000 €, soit 3,35 € en moyenne.
+> **Réel aux marges prévues.** 33 250 + 16 000 + 16 350 = 65 600 €. **Réel.** 65 600 + 2 200 = 67 800 €. **Écart.** + 800 €.
+> **Prix.** + 2 200 €. **Composition.** 65 600 − 73 700 = − 8 100 €. **Volume.** 73 700 − 67 000 = + 6 700 €.
+
+?! **Question 2.3.** Rédigez un argumentaire : sens des écarts, limite de l’écart sur les ventes, conseils pour évaluer l’équipe commerciale.
+> **Constat.** Les ventes dépassent la prévision de 4 700 €, mais la marge ne gagne que 800 €. L’équipe a vendu 2 000 pièces de plus, presque toutes des lots de ménage à 1,50 € de marge.
+> **Explication.** Le volume est bon, et la hausse du prix des brosses en bois a été acceptée par la plupart des clients : 3 800 € gagnés pour 500 ventes perdues. Le point faible est le Luxe : malgré une baisse d’un euro, il recule de 20 %. Le prix n’était donc pas le problème. La présentation, les boutiques ou un concurrent le sont peut-être.
+> **Limite.** L’écart sur les ventes ignore les coûts. Une équipe jugée sur lui poussera le produit le plus facile. Ici, il annonce une fête que la marge ne confirme pas.
+> **Conseils.** Évaluer l’équipe sur la marge calculée avec les coûts prévus. Ajouter un indicateur sur la part du Luxe et un autre sur les nouveaux clients. Annuler la baisse de prix du Luxe et interroger dix boutiques avant d’en décider une autre.
+
+## Dossier 3 : la perceuse et la qualité, 5,5 points
+
+Au prochain trimestre, la perceuse à commande numérique dispose de 550 heures. Les charges fixes sont de 48 000 €.
+
+| | Bois | Luxe | Lot ménage |
+| Demande | 10 000 | 2 000 | 10 000 |
+| Marge par produit | 3,50 | 10,00 | 1,50 |
+| Minutes de perceuse | 2 | 8 | 0,5 |
+
+?! **Question 3.1.** Trouvez le meilleur programme et le résultat. Un voisin propose de percer des brosses de Luxe pour 6 € pièce : que répondre ?
+> **Temps.** Il faut 20 000 + 16 000 + 5 000 = 41 000 minutes. On en a 33 000.
+> **Marge par minute.** Bois 1,75 €, Luxe 1,25 €, Ménage 3 €.
+> **Programme.** 10 000 lots (5 000 min), 10 000 Bois (20 000 min), reste 8 000 min : 1 000 Luxe.
+> **Marge.** 15 000 + 35 000 + 10 000 = 60 000 €. **Résultat.** 12 000 €.
+> **Le voisin.** Il manque 1 000 Luxe. Chacun rapporterait encore 10 − 6 = 4 €. On accepte : + 4 000 €, si sa qualité est vérifiée sur un premier lot.
+
+?! **Question 3.2.** Coûts du trimestre : formation 3 000 €, entretien préventif 5 000 €, contrôle final 6 000 €, brosses refaites 9 000 €, retours de clients 7 000 €, remises pour défaut 4 000 €. Calculez et analysez. Proposez trois actions.
+> **Qualité.** Prévention 8 000 €, contrôle 6 000 €, total 14 000 €. **Non-qualité.** Interne 9 000 €, chez le client 11 000 €, total 20 000 €.
+> **Analyse.** 34 000 € en tout, soit presque trois fois le résultat du trimestre. La brosserie paie plus pour ses erreurs que pour les éviter. Le contrôle arrive trop tard : plus de la moitié du coût des défauts naît chez le client.
+> **Actions.** Contrôler dix brosses juste après le perçage, et non à la fin. Classer les retours par cause pendant un mois et traiter les deux premières. Former deux personnes au réglage de la perceuse, pour que son absence ne crée plus de séries ratées.
+
+?! **Question 3.3.** Construisez un tableau de bord de la qualité : trois facteurs clés de succès, deux indicateurs chacun.
+> **Un perçage régulier.** Brosses refaites pour mille ; jours depuis le dernier réglage.
+> **Des clients sans mauvaise surprise.** Retours pour mille brosses vendues ; délai de réponse à une réclamation, en jours.
+> **Des personnes formées.** Nombre de personnes capables de régler la perceuse ; heures de formation par trimestre.
+> **Présentation.** Une ligne par indicateur : cible, valeur du mois, valeur précédente, un mot de commentaire, un responsable.
+
+## Dossier 4 : les fibres naturelles, 4 points
+
+La brosserie consomme 12 000 kg de fibres par an, à 20 € le kilo. Une commande coûte 54 €. Garder un kilo coûte 18 % de sa valeur. Le délai est de deux semaines. La consommation d’une semaine suit une loi normale de moyenne 240 kg et d’écart type 35 kg.
+
+?! **Question 4.1.** Déterminez la quantité à commander, le nombre de commandes, la période et le coût de gestion, hors stock de sécurité.
+> **Garde.** 20 × 18 % = 3,60 € par kilo. **Quantité.** √(2 × 12 000 × 54 ÷ 3,60) = √360 000 = 600 kg.
+> **Rythme.** 20 commandes, une tous les 18 jours. **Coût.** 1 080 + 1 080 = 2 160 €.
+
+?! **Question 4.2.** Mme Faure veut un risque de rupture de 1 % (2,33), et l’acheteur demande au plus 60 kg de stock de sécurité. Étudiez les deux demandes.
+> **Écart type sur deux semaines.** 35 × √2 = 49,5 kg.
+> **Demande de Mme Faure.** 2,33 × 49,5 = 115,3, donc 116 kg. Point de commande : 480 + 116 = 596 kg. Coût : 116 × 3,60 = 417,60 € par an.
+> **Demande de l’acheteur.** 60 ÷ 49,5 = 1,21. La table donne 0,8869 : le risque est de 11,3 %.
+> **Conclusion.** Les deux demandes sont incompatibles avec un délai de deux semaines.
+
+?! **Question 4.3.** En une demi-page, donnez deux intérêts et une contrainte du stock de sécurité, puis un conseil.
+> **Intérêts.** Il protège la production : sans fibres, vingt-quatre personnes attendent. Il protège aussi la parole donnée aux clients quand la demande monte d’un coup.
+> **Contrainte.** Il immobilise de l’argent, ici 116 × 20 = 2 320 €, et de la place. Il peut aussi cacher un problème, comme un fournisseur peu ponctuel.
+> **Conseil.** Accepter les 116 kg : la protection coûte 418 € par an, moins qu’une seule demi-journée d’arrêt. En parallèle, demander au fournisseur une livraison en quatre jours ouvrés. Le stock pourrait alors descendre sans augmenter le risque.
+
+## Compter ses points
+
+| Total | Ce qu’il vous dit |
+| 16 et plus | Vous êtes prêt : gardez le rythme, un sujet par semaine |
+| 12 à 15 | Relisez les argumentaires : c’est là que se cachent vos points |
+| 8 à 11 | Reprenez les deux dossiers les plus faibles, puis les cas du même thème |
+| Moins de 8 | Pas de panique : refaites les modules 2 et 3, puis ce sujet dans quinze jours |
+
+!retenir Un sujet fini en quatre heures vaut mieux que dix sujets lus dans un canapé.
+
 # Le carnet du contrôleur | 6
 
 Mila garde un carnet dans sa poche. Voici les pages qu’elle relit la veille d’une réunion, et que vous relirez la veille de l’épreuve.
 
-## Les formules
+## Coûts et résultat
 
 | Sujet | Formule |
+| Marge sur coût variable | Ventes − charges variables |
 | Seuil en quantité | Charges fixes ÷ marge unitaire |
+| Seuil en valeur | Charges fixes ÷ taux de marge |
+| Indice de sécurité | (Ventes − seuil) ÷ ventes |
 | Levier | Marge sur coût variable ÷ résultat |
-| Élasticité | Variation d’une grandeur en % ÷ variation de l’autre en % |
+| Élasticité | Variation de la demande en % ÷ variation du prix en % |
 | Imputation rationnelle | Charges fixes × activité réelle ÷ activité normale |
-| Pente d’une droite | Somme des produits des écarts ÷ somme des carrés |
+| Coût d’un inducteur | Coût de l’activité ÷ nombre d’inducteurs |
+| Marge sur coût spécifique | Marge sur coût variable − charges fixes propres |
+| Coût marginal | Coût total avec − coût total sans |
+
+## Prévoir et organiser
+
+| Sujet | Formule |
+| Pente d’une droite | Somme des produits des écarts ÷ somme des carrés de x |
+| Départ de la droite | Moyenne de y − pente × moyenne de x |
 | Prévision saisonnière | Tendance × coefficient |
-| Quantité de Wilson | √(2 × besoin × coût de commande ÷ coût de possession) |
+| Donnée sans saison | Réel ÷ coefficient |
+| Lissage | Ancienne prévision + α × erreur |
+| Production | Ventes + stock final voulu − stock de départ |
+| Marge par facteur rare | Marge du produit ÷ temps rare utilisé |
+| Marge totale d’une tâche | Date au plus tard − date au plus tôt |
+| Quantité de Wilson | √(2 × besoin × coût de commande ÷ coût de garde) |
 | Stock de sécurité | t × écart type pendant le délai |
-| Écart sur quantité | (Réel − prévu) × prix prévu |
+| Point de commande | Consommation du délai + stock de sécurité |
+
+## Comparer et améliorer
+
+| Sujet | Formule |
 | Écart sur prix | (Prix réel − prix prévu) × quantité réelle |
+| Écart sur quantité | (Quantité réelle − prévue) × prix prévu |
+| Écart sur volume | (Quantité totale réelle − prévue) × prix moyen prévu |
+| Écart sur composition | Réel aux prix prévus − volume réel au prix moyen |
+| Écart sur budget | Coût réel − budget flexible de l’activité réelle |
+| Écart sur activité | Budget flexible − activité réelle × coût prévu |
+| Écart sur rendement | (Activité réelle − prévue) × coût prévu |
+
+Et pour la qualité, les prix et la rentabilité :
+
+| Sujet | Formule |
+| Coût cible | Prix accepté − bénéfice voulu |
 | Intervalle de confiance | Moyenne ± 1,96 × écart type ÷ √n |
+| Limites d’une carte | Moyenne ± 3 × écart type ÷ √n |
+| Rentabilité | Taux de marge × rotation du capital |
 | Résultat résiduel | Résultat − capital × taux demandé |
+
+?! Cachez la colonne de droite des quatre tableaux. Écrivez les formules que vous savez, puis comptez. Que faire de celles qui manquent ?
+> Recopiez-les sur une petite carte, avec **un exemple chiffré** au dos : un seuil, un stock, un écart. Une formule sans exemple s’oublie en trois jours. Refaites le test demain matin, puis dans une semaine. Au-dessus de trente bonnes réponses sur trente-trois, passez aux sujets.
 
 ## Des débuts de phrases qui sauvent
 
@@ -14350,18 +19010,35 @@ Mila garde un carnet dans sa poche. Voici les pages qu’elle relit la veille d�
 
 La dernière vaut de l’or. Elle montre que vous connaissez la limite de votre outil.
 
+!retenir Une formule dit comment. Une phrase dit pourquoi. Il faut les deux.
+
+# Dix erreurs et une sieste | 6
+
+La veille. Mila ferme son carnet à huit heures du soir. « Si je ne le sais pas maintenant, je ne l’apprendrai pas à minuit. » Elle prépare une calculatrice, des piles, trois stylos et un petit gâteau. Puis elle relit une seule page : celle-ci.
+
 ## Dix erreurs qui reviennent chaque année
 
-1. Oublier l’unité, ou confondre milliers et euros.
-2. Comparer le réel au budget de départ, sans l’adapter à la production.
-3. Compter une charge fixe déjà payée dans une décision.
-4. Choisir la plus grosse marge par produit au lieu de la marge par heure rare.
-5. Additionner des écarts types.
-6. Appliquer le coefficient saisonnier avant d’avoir calculé la tendance.
-7. Lire un coût complet comme une vérité.
-8. Dire « défavorable » et s’arrêter là.
-9. Proposer dix indicateurs pour un seul objectif.
-10. Oublier les personnes et la planète dans la performance.
+| Erreur | Réflexe |
+| Oublier l’unité, ou confondre milliers et euros | Écrire l’unité dans le titre du tableau |
+| Comparer le réel au budget de départ, sans l’adapter | Commencer par « pour la production réelle… » |
+| Compter une charge fixe déjà payée dans une décision | Se demander ce qui **change** |
+| Choisir la plus grosse marge par produit | Diviser par la minute rare |
+| Additionner des écarts types | Additionner les carrés, puis prendre la racine |
+| Appliquer la saison avant la tendance | D’abord la droite, ensuite la vague |
+| Lire un coût complet comme une vérité | Dire pour quelle activité il est calculé |
+| Écrire « défavorable » et s’arrêter là | Ajouter « parce que… » |
+| Proposer dix indicateurs pour un objectif | Deux par facteur clé |
+| Oublier les personnes et la planète | Une phrase, au moins, dans chaque conseil |
+
+## Choisir sa méthode en dix secondes
+
+%flux Le bon outil : Un prix durable, coût complet > Des petites et des grandes séries, activités > Une décision ponctuelle, ce qui change > Un manque, facteur rare ou programme linéaire > Un résultat surprenant, écarts > Un travail irrégulier, qualité et carte de contrôle
+
+? Un sujet demande : « L’entreprise doit-elle accepter cette commande supplémentaire ? » Quel calcul poser d’abord ?
++ Les recettes et les coûts qui apparaissent si l’on dit oui
+~ Le coût complet moyen de l’année
+~ Le seuil de profitabilité
+> On pense ensuite à la capacité : si l’usine est pleine, on ajoute la marge des clients refusés.
 
 ## La dernière semaine
 
@@ -14372,13 +19049,30 @@ La dernière vaut de l’or. Elle montre que vous connaissez la limite de votre 
 | Jeudi | Prévisions, programme de production, stocks |
 | Vendredi | Tous les écarts, sans calculatrice puis avec |
 | Samedi | Un sujet entier en quatre heures |
-| Dimanche | Ce carnet, une phrase de conclusion par formule, et une sieste |
+| Dimanche | Le carnet, une phrase de conclusion par formule, et une sieste |
+
+## Le matin
+
+- La calculatrice est chargée, et vous savez effacer ses mémoires.
+- La table de la loi normale : vérifiez si le sujet la donne, avant de paniquer.
+- Une montre simple, posée devant vous.
+- Une bouteille d’eau, un gâteau, deux stylos de plus.
+
+## Pendant l’épreuve
+
+%pyramide Trois priorités, dans cet ordre : Une réponse à chaque question facile > Une phrase de conclusion après chaque calcul > Une copie aérée, avec des titres et des unités
 
 ? Il reste cinq minutes. Un tableau est juste, sans phrase de conclusion. Que faites-vous ?
 + J’écris la phrase
 ~ Je refais le tableau au propre
 ~ Je commence un nouveau calcul
-> Une phrase, vingt secondes, souvent un point entier. C’est la meilleure marge horaire de toute l’épreuve.
+> Une phrase, vingt secondes, souvent un demi-point ou plus. C’est la meilleure marge par minute de toute l’épreuve.
+
+## Au revoir, Vichy
+
+Le printemps est revenu. L’hôtel est rempli à 74 %. Les oreillers se taisent. Lila a son hammam, Ravi sert un excellent café et cinq confitures. Dans la salle de pause, la feuille du frigo a changé : quelqu’un a dessiné un petit soleil près de la ligne « départs ». Zéro ce mois-ci.
+
+M. Auber s’arrête devant. « Au fond, dit-il, votre métier, ce n’est pas de compter. » Mila attend la suite. « C’est de nous aider à regarder. »
 
 !retenir Un contrôleur de gestion n’a pas toujours la réponse. Il a toujours la bonne question, et le chiffre qui va avec.`,"dcg-ue-2-droit-des-affaires":`# Une personne que l’on ne croise jamais | 1
 
