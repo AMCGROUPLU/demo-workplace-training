@@ -35051,7 +35051,7627 @@ Le barème de l’impôt sur le revenu, le plafond des voitures et le taux des c
 ~ Un peu des deux, sans finir
 > Quatre points pour vingt minutes. Même une note courte, avec une règle, une application et un conseil, rapporte plus.
 
-!retenir La fiscalité récompense les gens calmes : une question après l’autre, une règle, un calcul, une phrase. Bonne nuit, et bonne chance.`,"dcg-ue-6-finance-d-entreprise":`# Dix mille fromages et pas un euro | 1
+!retenir La fiscalité récompense les gens calmes : une question après l’autre, une règle, un calcul, une phrase. Bonne nuit, et bonne chance.`,"dcg-ue-5-economie-contemporaine":`# La place du marché | 1
+
+Samedi, sept heures, place Haute, à Valbrune. Mathurin installe ses pots de miel. Karima chauffe son gaufrier. Soline aligne ses pommes par taille, comme des soldats. Dans une heure, 2 000 personnes vont acheter, vendre, hésiter, marchander et râler. Personne ne dirige tout cela. Et pourtant, à midi, presque tout est vendu. C’est de ce petit miracle, et de ses ratés, que parle ce livre.
+
+!attention [Programme et chiffres] Ce livre suit le programme du DCG applicable depuis la rentrée 2026. Les chiffres réels datent de 2025 et 2026 et citent leur origine. La ville de Valbrune, ses habitants et ses entreprises sont inventés.
+
+## Jamais assez de fleurs
+
+Mathurin a 71 ans, trente ruches et une théorie. « Les abeilles et nous, on a le même problème. Il y a plus d’envies que de fleurs. »
+
+C’est exactement le point de départ de l’économie. Nos **besoins** sont sans limite : manger, se loger, se soigner, voyager, écouter de la musique. Nos **ressources** sont limitées : le temps, la terre, l’énergie, les machines, les bras. Cet écart s’appelle la **rareté**. Il ne concerne pas que les pauvres. Une milliardaire n’a, elle aussi, que vingt-quatre heures par jour.
+
+Puisque tout n’est pas possible, il faut choisir. L’économie est donc la **science des choix** face à la rareté. Elle pose trois questions à toute société :
+
+1. **Que produire ?** Des sacs, des soins, des chars, des chansons ?
+2. **Comment produire ?** Avec beaucoup de bras ou beaucoup de machines ?
+3. **Pour qui ?** Qui profite du résultat ?
+
+## Décrire ou conseiller
+
+Un économiste peut faire deux choses très différentes.
+
+| Approche | Elle dit… | Exemple |
+| Positive | Ce qui **est** | Quand le prix des gaufres monte, les ventes baissent |
+| Normative | Ce qui **devrait être** | Il faudrait rendre les gaufres gratuites pour les enfants |
+
+La première se vérifie avec des faits. La seconde dépend de valeurs. Une bonne copie les distingue toujours. Dire « les inégalités augmentent » n’est pas dire « les inégalités sont injustes ».
+
+? « Une taxe de 1 € réduit la consommation de sodas. » De quelle sorte de phrase s’agit-il ?
++ Positive : on peut la vérifier
+~ Normative : elle donne un conseil
+~ Ni l’une ni l’autre
+> Elle est peut-être vraie, peut-être fausse. Mais elle se teste. « Il faut taxer les sodas » serait normative.
+
+## De près, de loin
+
+La **microéconomie** colle son œil à la fourmilière : un acheteur, une entreprise, un marché. La **macroéconomie** monte dans la montgolfière : le chômage, la croissance, les prix de tout un pays.
+
+Attention au passage de l’une à l’autre. Si une personne se lève au stade, elle voit mieux. Si tout le monde se lève, personne ne voit mieux. Ce qui est vrai pour un ne l’est pas toujours pour tous. On appelle cette erreur le **sophisme de composition**. Elle revient dans la moitié des débats économiques.
+
+## Les habitants de ce livre
+
+| Qui ? | Quoi ? |
+| **Mathurin** | Apiculteur, ancien ouvrier. Donne à ses ruches des noms d’économistes |
+| **Solal** | Son petit-fils, 19 ans, prépare le DCG |
+| **Mme Delcourt** | Professeure d’économie, cliente fidèle, stylo rouge |
+| **Karima** | Vend des gaufres, seule au bout de la place |
+| **Soline** | Cultive des pommes, au bord de la forêt |
+| **Tomasz** | Ouvrier chez Ravel, la fabrique de sacs |
+| **Wassim** | Informaticien indépendant, en chaussettes |
+| **Honorine** | Retraitée, 88 ans, mémoire de la ville |
+| **M. Vauquelin** | Conseiller à la Banque du Val |
+| **Oriane Castel** | Maire de Valbrune |
+
+Valbrune compte aussi une usine, une banque, une mairie et une rivière. C’est tout ce qu’il faut pour une économie entière.
+
+?! Le maire du village voisin déclare : « Notre commune a trop de besoins et pas assez d’argent, c’est la preuve qu’elle est mal gérée. » En quatre lignes, montrez ce que l’idée de rareté permet de lui répondre.
+> **Notion.** La rareté est l’écart entre des besoins sans limite et des ressources limitées. Elle touche toutes les communes, même riches et bien gérées.
+> **Application.** Manquer d’argent face à tous les projets est donc normal. Cela n’est pas une preuve de mauvaise gestion.
+> **Le vrai test.** On juge une gestion à la qualité des choix : les dépenses faites sont-elles plus utiles que celles auxquelles on a renoncé ?
+
+= Rareté : Écart entre des besoins illimités et des ressources limitées.
+= Microéconomie : Étude des décisions d’un agent ou d’un marché.
+= Macroéconomie : Étude de l’économie d’un pays ou d’une zone dans son ensemble.
+= Sophisme de composition : Erreur qui consiste à croire que ce qui est vrai pour un seul l’est pour tous.
+
+!retenir L’économie étudie des choix sous contrainte. Décrire n’est pas conseiller, et ce qui vaut pour un ne vaut pas toujours pour tous.
+
+# Choisir, c’est renoncer | 1
+
+Solal a deux propositions pour l’été. Un emploi de serveur, 3 200 € en deux mois. Un voyage en train à travers l’Europe, 900 €. « Le voyage coûte 900 € », calcule-t-il. Mathurin secoue la tête : « Non. Il te coûte 4 100 €. »
+
+## Le prix caché
+
+Le **coût d’opportunité** d’un choix est la valeur de la meilleure solution que l’on abandonne. En partant, Solal dépense 900 € et renonce à 3 200 €. Le vrai coût de son voyage est la somme des deux.
+
+Ce coût ne figure sur aucune facture. C’est pour cela qu’on l’oublie. Quelques exemples de la vie courante :
+
+| Décision | Coût visible | Coût d’opportunité |
+| Étudier un an de plus | Les frais d’inscription | Le salaire que l’on n’a pas gagné |
+| Garder 10 000 € sous son matelas | Aucun | Les intérêts perdus |
+| Occuper gratuitement son propre local | Aucun | Le loyer que l’on aurait pu toucher |
+| Construire un stade | Le chantier | L’hôpital que l’on ne construira pas |
+
+!attention Ce qui est déjà payé et perdu ne compte plus. Si le film est mauvais, restez ou partez, mais ne restez pas « parce que vous avez payé ». L’argent du billet est un **coût irrécupérable**.
+
+## Une ville, deux produits
+
+Imaginons que Valbrune ne sache faire que deux choses avec ses heures de travail : des sacs et du miel.
+
+%courbes Ce que Valbrune peut produire au maximum :: tonnes de miel
+| Sacs, en milliers | Miel possible |
+| 0 | 50 |
+| 10 | 47 |
+| 20 | 41 |
+| 30 | 32 |
+| 40 | 19 |
+| 50 | 0 |
+! 30 :: 32 tonnes au mieux
+
+Cette courbe s’appelle la **frontière des possibilités de production**. Trois zones se lisent d’un coup d’œil.
+
+- **Sur** la courbe : toutes les ressources servent. Pour avoir plus de sacs, il faut moins de miel.
+- **En dessous** : du gaspillage ou du chômage. On pourrait avoir plus des deux.
+- **Au-dessus** : impossible aujourd’hui. Il faudrait plus de travailleurs, de machines ou d’idées. C’est la définition même de la croissance.
+
+La courbe est bombée. Les dix premiers milliers de sacs coûtent 3 tonnes de miel, les dix derniers en coûtent 19. Pourquoi ? On commence par envoyer à l’usine les plus mauvais apiculteurs. À la fin, on y envoie Mathurin.
+
+? Entre 30 000 et 40 000 sacs, combien de tonnes de miel faut-il abandonner ?
++ 13 tonnes
+~ 19 tonnes
+~ 32 tonnes
+> 32 − 19 = 13. C’est le coût d’opportunité de ces dix mille sacs.
+
+## Raisonner à la marge
+
+Karima ferme à 18 heures. Doit-elle rester une heure de plus ? Elle ne se demande pas si « la gaufre est rentable en général ». Elle compare ce que **cette heure-là** rapporte et ce que **cette heure-là** coûte. Les économistes appellent cela raisonner **à la marge**.
+
+| Heure supplémentaire | Recette de l’heure | Coût de l’heure | Décision |
+| 18 h à 19 h | 90 € | 40 € | Rester |
+| 19 h à 20 h | 55 € | 40 € | Rester |
+| 20 h à 21 h | 25 € | 40 € | Fermer |
+
+La règle : on continue tant que ce que l’on gagne en plus dépasse ce que l’on dépense en plus. On s’arrête quand les deux se rejoignent. Cette petite phrase explique une grande partie de la microéconomie.
+
+## Les gens réagissent aux incitations
+
+Une **incitation** est ce qui pousse à agir : un prix, une prime, une amende, un sourire. Changer les incitations change les comportements, parfois à l’envers de ce que l’on voulait. Une garderie qui fait payer 3 € les parents en retard risque d’avoir **plus** de retards : la honte a été remplacée par un tarif.
+
+?! Une bibliothèque occupe un bâtiment qui appartient à la commune. Son directeur affirme : « Notre local ne coûte rien. » Un promoteur propose de le louer 48 000 € par an. La bibliothèque dépense par ailleurs 210 000 € par an. Quel est son coût économique annuel ? Faut-il pour autant la fermer ?
+> **Coût visible.** 210 000 € par an.
+> **Coût d’opportunité du local.** 48 000 € par an de loyer non perçu.
+> **Coût économique.** 210 000 + 48 000 = 258 000 €.
+> **Faut-il fermer ?** Le calcul ne le dit pas. Il faut comparer ce coût à l’utilité de la bibliothèque : lecture, lien social, réussite scolaire. L’économie éclaire le choix, elle ne le fait pas à la place des élus.
+
+= Coût d’opportunité : Valeur de la meilleure solution à laquelle on renonce en faisant un choix.
+= Coût irrécupérable : Dépense passée que rien ne peut faire revenir et qui ne doit plus peser dans la décision.
+= Frontière des possibilités de production : Quantités maximales de deux biens qu’une économie peut produire avec ses ressources.
+= Raisonnement à la marge : Comparaison du gain et du coût d’une unité de plus.
+= Incitation : Récompense ou pénalité qui modifie un comportement.
+
+!retenir Le vrai coût d’un choix, c’est ce que l’on abandonne. Et l’on décide à la marge, unité par unité.
+
+# Cinq familles d’acteurs | 1
+
+Au marché, une dame achète du miel, verse une cotisation à son syndicat, dépose un chèque et reçoit une allocation. Une seule dame, quatre rôles. Pour étudier l’économie d’un pays, impossible de suivre chaque personne. On trie donc par **fonction**.
+
+## Le tri des comptables nationaux
+
+Les statisticiens rangent toutes les unités du pays en **secteurs institutionnels**. Le critère : la fonction principale, et l’origine des ressources.
+
+| Secteur | Fonction principale | Ressources principales |
+| Ménages | Consommer. Produire aussi, pour les entrepreneurs individuels | Salaires, prestations, revenus du patrimoine |
+| Sociétés non financières | Produire des biens et services **marchands** | Les ventes |
+| Sociétés financières | Financer, assurer, gérer l’épargne | Intérêts, commissions, primes |
+| Administrations publiques | Fournir des services **non marchands** et redistribuer | Impôts et cotisations |
+| Institutions sans but lucratif au service des ménages | Rendre des services non marchands | Dons, cotisations volontaires, subventions |
+| Reste du monde | Échanger avec le pays | Opérations avec les résidents |
+
+Un club de football amateur, une paroisse, un syndicat entrent dans la cinquième ligne. Le « reste du monde » n’est pas un vrai secteur. C’est une case qui rassemble tous ceux qui échangent avec nous depuis l’étranger.
+
+## Marchand ou non marchand ?
+
+Un service est **marchand** s’il est vendu à un prix qui couvre au moins la moitié de son coût. Sinon, il est **non marchand** : gratuit, ou presque.
+
+- La gaufre de Karima : marchande.
+- L’école de Valbrune : non marchande.
+- Le musée à 2 €, qui coûte 30 € par visiteur : non marchand.
+- La poste, le train : marchands.
+
+« Non marchand » ne veut pas dire « gratuit pour la société ». Quelqu’un paie : le contribuable.
+
+? L’opéra de la région vend ses places 15 €. Chaque place coûte 90 €. Comment classer son service ?
++ Non marchand
+~ Marchand, car on paie une place
+~ On ne peut pas savoir
+> Le prix couvre 17 % du coût, bien moins que la moitié.
+
+## Résident, pas national
+
+La comptabilité nationale regarde où l’on **vit** et où l’on **produit**, pas le passeport. Un ingénieur canadien installé à Lyon depuis trois ans est un résident. Une usine japonaise à Valenciennes produit de la richesse **française**. Une filiale de Ravel au Maroc produit de la richesse **marocaine**.
+
+## Ce que fait chacun de son argent
+
+Chaque famille finit l’année avec trop, ou pas assez.
+
+| Situation | En général… | Pourquoi |
+| Capacité de financement | Les ménages | Ils épargnent plus qu’ils n’investissent |
+| Besoin de financement | Les administrations, en France | Elles dépensent plus qu’elles ne reçoivent |
+| Variable | Les entreprises | Elles investissent, parfois à crédit |
+
+En 2025, tous secteurs réunis, la France a eu un **besoin de financement** de 8,0 milliards d’euros, soit 0,3 % du PIB. Cette somme est venue du reste du monde.
+
+!scene Solal demande à Wassim dans quelle case il se range. Wassim réfléchit. « Je suis un ménage quand je mange. Une entreprise individuelle quand je facture. Un épargnant quand j’ai peur. Et le reste du monde quand je parle à mon client de Montréal. » Mme Delcourt rectifie la dernière phrase : le reste du monde, c’est le client.
+
+?! Classez dans le bon secteur institutionnel : 1. l’hôpital public de Valbrune ; 2. la Croix-Rouge ; 3. la Banque du Val ; 4. un plombier à son compte, sans société ; 5. la SNCF ; 6. une compagnie d’assurances ; 7. la caisse d’allocations familiales ; 8. un touriste belge.
+> **Administrations publiques.** L’hôpital public et la caisse d’allocations familiales : services non marchands ou redistribution, financés par des prélèvements.
+> **Institutions sans but lucratif au service des ménages.** La Croix-Rouge, pour ses activités financées par des dons.
+> **Sociétés financières.** La Banque du Val et la compagnie d’assurances.
+> **Ménages.** Le plombier à son compte : l’entreprise individuelle ne se sépare pas de la personne.
+> **Sociétés non financières.** La SNCF, qui vend surtout un service marchand, même si l’État la possède.
+> **Reste du monde.** Le touriste belge.
+
+= Secteur institutionnel : Ensemble d’unités qui ont la même fonction économique principale.
+= Service non marchand : Service gratuit ou vendu à un prix inférieur à la moitié de son coût.
+= Unité résidente : Personne ou organisation dont l’activité se déroule durablement sur le territoire.
+= Besoin de financement : Situation de celui dont les dépenses dépassent les ressources.
+
+!retenir On classe les acteurs par ce qu’ils font, pas par ce qu’ils sont. Et l’on suit la résidence, pas la nationalité.
+
+# Le manège de l’argent | 1
+
+Un billet de 20 € part de la poche de Tomasz le samedi matin. Il paie des pommes à Soline. Soline offre des gaufres à ses neveux. Karima règle un sac à Ravel. Ravel paie Tomasz. Le billet a fait quatre fois le bonheur de quelqu’un en une seule journée. Il n’a pas vieilli d’une ride.
+
+## Trois flux qui tournent
+
+%flux Le circuit le plus simple : Les ménages offrent leur travail > Les entreprises produisent > Elles versent des revenus > Les ménages dépensent > Les entreprises encaissent
+
+Dans ce manège, trois grandeurs sont égales : ce qui est **produit**, ce qui est **gagné** et ce qui est **dépensé**. C’est l’intuition la plus importante de la macroéconomie. Le docteur **Quesnay**, médecin de Louis XV, l’a dessinée le premier en 1758, en pensant à la circulation du sang.
+
+## Les fuites et les entrées
+
+Dans la réalité, le manège perd de l’argent à trois endroits et en regagne à trois autres.
+
+| Fuite | Entrée qui lui répond |
+| L’épargne | L’investissement |
+| Les impôts | Les dépenses publiques |
+| Les importations | Les exportations |
+
+Si les entrées dépassent les fuites, l’activité accélère. Si les fuites dépassent les entrées, elle ralentit. Un gouvernement qui baisse ses dépenses, des ménages qui épargnent par peur, des clients étrangers qui boudent : trois façons de freiner le manège.
+
+## L’équilibre emplois-ressources
+
+Tout ce qui est disponible dans le pays est utilisé quelque part. Cela donne une égalité que l’on retrouve dans tous les sujets :
+
+**PIB + importations = consommation + investissement + variation des stocks + exportations**
+
+À gauche, d’où viennent les produits. À droite, où ils vont. Voici les chiffres français de 2025, en milliards d’euros.
+
+| Ressources | Montant | Emplois | Montant |
+| PIB | 2 991,1 | Consommation finale | 2 335,1 |
+| Importations | 1 023,8 | Investissement (FBCF) | 663,6 |
+| | | Variation des stocks | 6,8 |
+| | | Exportations | 1 009,4 |
+| **Total** | **4 014,9** | **Total** | **4 014,9** |
+
+La consommation finale réunit celle des ménages et des associations (1 615,5) et celle des administrations (719,6). Ces chiffres viennent des comptes de la Nation publiés par l’Insee en mai 2026.
+
+? D’après ce tableau, quelle part du total des emplois part à l’exportation ?
++ Environ 25 %
+~ Environ 34 %
+~ Environ 10 %
+> 1 009,4 ÷ 4 014,9 = 25,1 %. Rapportées au PIB, les exportations font 34 %. Le dénominateur change tout.
+
+## Deux lectures du même manège
+
+Pour les **libéraux**, l’épargne revient toujours : la banque la prête, l’entreprise investit, le manège tourne. Jean-Baptiste **Say** résume : « l’offre crée sa propre demande ». Produire verse des revenus, donc de quoi acheter.
+
+Pour **Keynes**, l’épargne peut dormir. Si les patrons ont peur, ils n’empruntent pas, et l’argent reste au fond du coffre. Le manège ralentit, et rien ne garantit qu’il reparte seul.
+
+Retenez cette opposition. Elle explique presque toutes les disputes de politique économique de ce livre.
+
+?! Dans une petite économie, le PIB est de 500. Les importations sont de 120, la consommation de 390, l’investissement de 95 et les exportations de 130. 1. Calculez la variation des stocks. 2. Interprétez-la. 3. Calculez le solde des échanges extérieurs.
+> **1. Égalité emplois-ressources.** 500 + 120 = 390 + 95 + stocks + 130, donc 620 = 615 + stocks. La variation des stocks est de + 5.
+> **2. Interprétation.** Les entreprises ont produit 5 de plus que ce qu’elles ont vendu. Si c’est voulu, elles préparent l’avenir. Si c’est subi, elles risquent de produire moins demain.
+> **3. Solde extérieur.** 130 − 120 = + 10 : un excédent.
+
+= Circuit économique : Représentation des flux de biens, de revenus et de dépenses entre les agents.
+= Fuite : Partie du revenu qui ne repart pas tout de suite en achat de produits nationaux.
+= Équilibre emplois-ressources : Égalité entre les produits disponibles et leurs utilisations.
+= Loi des débouchés : Idée de Say selon laquelle toute production crée les revenus qui permettent de l’acheter.
+
+!retenir Produit, revenu, dépense : trois faces d’une même pièce. Les fuites et les entrées font accélérer ou ralentir le manège.
+
+# La farine ne se compte pas deux fois | 1
+
+Au café de la place, Karima, le meunier et l’agriculteur comparent leurs ventes. L’agriculteur a vendu 100 € de blé. Le meunier, 180 € de farine. Karima, 700 € de gaufres. « À nous trois, nous avons créé 980 € de richesse ! » Mme Delcourt repose sa tasse : « 700. Et encore, parce que je suis de bonne humeur. »
+
+## Ce que l’on ajoute, rien de plus
+
+Le blé est dans la farine, et la farine dans la gaufre. Additionner les ventes, c’est compter le blé trois fois. On mesure donc ce que chacun **ajoute**.
+
+| Acteur | Ventes | Achats aux autres | Valeur ajoutée |
+| Agriculteur | 100 | 0 | 100 |
+| Meunier | 180 | 100 | 80 |
+| Karima | 700 | 180 | 520 |
+| **Total** | **980** | **280** | **700** |
+
+**Valeur ajoutée = production − consommations intermédiaires.** Le total des valeurs ajoutées est égal au prix du produit final. Ce n’est pas un hasard : chaque euro payé par le client du dimanche rémunère quelqu’un dans la chaîne.
+
+## Consommé ou investi ?
+
+La frontière se joue à la durée.
+
+- **Consommation intermédiaire** : détruite ou transformée dans l’année. Farine, électricité, loyer, publicité, honoraires.
+- **Investissement** : sert plusieurs années. Gaufrier, camion, logiciel, bâtiment.
+
+Le gaufrier s’use pourtant. Cette usure s’appelle la **consommation de capital fixe**. Si on la retire, on passe de la valeur ajoutée **brute** à la valeur ajoutée **nette**.
+
+? Ravel paie 40 000 € d’électricité, 15 000 € de publicité et 90 000 € une nouvelle presse. Combien de consommations intermédiaires ?
++ 55 000 €
+~ 145 000 €
+~ 40 000 €
+> La presse servira plusieurs années : c’est un investissement.
+
+## La valeur de ce qui n’a pas de prix
+
+Comment compter l’école, qui ne vend rien ? On ne peut pas mesurer son utilité. On prend donc son **coût** : les salaires, les achats, l’usure des bâtiments. Cette convention a une conséquence étrange. Si l’on paie mieux les professeurs, la valeur ajoutée de l’école augmente, même si les élèves n’apprennent rien de plus.
+
+## Branche ou secteur ?
+
+| Mot | On regroupe… | Exemple |
+| Secteur d’activité | Des entreprises entières, selon leur activité principale | Une scierie qui vend aussi des jouets est classée « bois » |
+| Branche | Des morceaux d’entreprise qui font le **même produit** | L’atelier de jouets de la scierie va dans la branche « jouets » |
+
+Pour étudier la production, on préfère la branche. Pour étudier les comptes des entreprises, on préfère le secteur.
+
+!scene Tomasz écoute depuis le début. « Donc quand l’usine sous-traite le ménage, sa valeur ajoutée baisse ? » Exactement. Les achats augmentent, donc la valeur ajoutée diminue. Celle de la société de nettoyage augmente d’autant. Pour le pays, rien ne change. Pour le graphique de l’industrie, si.
+
+?! Une fromagerie vend 900 000 € de fromages. Elle achète 420 000 € de lait, 60 000 € d’énergie et d’emballages, et paie 35 000 € à un transporteur. Elle verse 210 000 € de salaires et cotisations, 12 000 € d’impôts sur la production, et achète une cuve de 80 000 €. L’usure de son matériel est de 45 000 €. Calculez la valeur ajoutée brute, puis nette. Quelles informations sont inutiles pour ces deux calculs ?
+> **Consommations intermédiaires.** 420 000 + 60 000 + 35 000 = 515 000 €.
+> **Valeur ajoutée brute.** 900 000 − 515 000 = 385 000 €.
+> **Valeur ajoutée nette.** 385 000 − 45 000 = 340 000 €.
+> **Informations inutiles ici.** Les salaires et les impôts sur la production servent à **partager** la valeur ajoutée, pas à la calculer. La cuve est un investissement.
+
+= Valeur ajoutée : Production moins consommations intermédiaires.
+= Consommation intermédiaire : Bien ou service détruit ou transformé pendant la production.
+= Consommation de capital fixe : Usure et vieillissement des biens de production pendant l’année.
+= Branche : Ensemble des unités de production qui fabriquent le même produit.
+
+!retenir La richesse, c’est ce que l’on ajoute, pas ce que l’on vend. Et l’investissement ne se retire pas.
+
+# Qui a mangé le gâteau ? | 1
+
+Chez Ravel, la réunion annuelle commence toujours pareil. Le directeur projette un gâteau rond. Le délégué du personnel compte les parts. L’expert-comptable regarde sa montre. Trois personnes, un gâteau de 10 millions d’euros de valeur ajoutée, et beaucoup de miettes sur la table.
+
+## La répartition primaire
+
+La valeur ajoutée se partage d’abord entre ceux qui ont participé à la production. C’est la **répartition primaire**.
+
+| Bénéficiaire | Ce qu’il reçoit | Chez Ravel, en millions d’euros |
+| Les salariés | Rémunération : salaires bruts **et** cotisations de l’employeur | 6,6 |
+| Les administrations | Impôts sur la production, moins subventions | 0,3 |
+| L’entreprise | **Excédent brut d’exploitation** (EBE) | 3,1 |
+| **Total** | **Valeur ajoutée** | **10,0** |
+
+Le **taux de marge** est la part de l’entreprise : 3,1 ÷ 10 = **31 %**. Le partage est proche de la réalité. Pour l’ensemble des sociétés non financières françaises, le taux de marge a été de **32,2 % en 2025**, après 32,7 % en 2024.
+
+L’EBE n’est pas un bénéfice net. Il doit encore payer les intérêts aux prêteurs, l’impôt sur les bénéfices, les dividendes, et financer les machines.
+
+%barres Où part l’excédent de Ravel : Machines et logiciels 45 % > Dividendes 25 % > Impôt sur les bénéfices 15 % > Intérêts 15 %
+
+## Pourquoi le partage bouge
+
+Le partage a peu changé en France depuis la fin des années 1980. Avant, il avait connu une grande secousse : dans les années 1970, les salaires ont continué de monter alors que l’énergie coûtait plus cher, et la part des entreprises s’est effondrée. Le virage des années 1980 l’a rétablie.
+
+Quatre forces tirent sur les parts :
+
+- le **rapport de force** : chômage bas, syndicats forts, et les salaires montent ;
+- la **technique** : quand la machine remplace l’ouvrier, une part du revenu passe au capital ;
+- la **mondialisation** : la concurrence limite les prix et les salaires ;
+- les **prix de l’énergie** : une facture plus lourde réduit le gâteau avant le partage.
+
+? L’énergie augmente et Ravel ne peut pas augmenter ses prix. Les salaires ne bougent pas. Que se passe-t-il ?
++ La valeur ajoutée baisse, et le taux de marge aussi
+~ La valeur ajoutée augmente
+~ Seuls les salariés perdent
+> L’énergie est une consommation intermédiaire. Elle rogne le gâteau. À salaires constants, c’est la part de l’entreprise qui absorbe le choc.
+
+## Le revenu primaire, puis le revenu disponible
+
+La répartition primaire donne les **revenus primaires** : salaires, revenus des indépendants (dits « mixtes », car ils mêlent travail et capital), intérêts, dividendes, loyers. Puis l’État passe par là : c’est la **répartition secondaire**.
+
+**Revenu disponible = revenus primaires + prestations sociales − impôts directs − cotisations sociales**
+
+C’est ce que les ménages peuvent consommer ou épargner. Pour connaître le **pouvoir d’achat**, on retire encore la hausse des prix.
+
+!exemple [Pouvoir d’achat, mode d’emploi] Le revenu de Tomasz augmente de 2 %. Les prix montent de 2,8 %. Son pouvoir d’achat change de 102 ÷ 102,8 − 1 = − 0,8 %. Il gagne plus et achète moins. En France, le pouvoir d’achat par unité de consommation a baissé de 0,7 % en 2025, après une hausse de 2,2 % en 2024.
+
+## Efficacité contre justice
+
+Faut-il augmenter la part des salariés ? Un **libéral** répond : attention, l’investissement a besoin de profit. « Les profits d’aujourd’hui sont les investissements de demain et les emplois d’après-demain », disait dans cet esprit le chancelier allemand Helmut Schmidt. Un **keynésien** répond : sans salaires, pas de clients. Les deux ont raison, selon ce qui manque le plus : les moyens de produire, ou les acheteurs.
+
+?! Une entreprise présente ces chiffres, en milliers d’euros : production 4 800, consommations intermédiaires 2 300, rémunération des salariés 1 700, impôts sur la production 70, subventions d’exploitation 20. 1. Calculez la valeur ajoutée, l’EBE et le taux de marge. 2. Les salaires augmentent de 3 % et la production ne change pas. Que devient le taux de marge ? 3. De combien la production devrait-elle augmenter, à consommations intermédiaires inchangées, pour conserver le même EBE ?
+> **1.** Valeur ajoutée : 4 800 − 2 300 = 2 500. EBE : 2 500 − 1 700 − 70 + 20 = 750. Taux de marge : 750 ÷ 2 500 = 30 %.
+> **2.** Salaires : 1 700 × 1,03 = 1 751. EBE : 750 − 51 = 699. Taux de marge : 699 ÷ 2 500 = 27,96 %, soit environ 28 %.
+> **3.** Il manque 51. Il faudrait une production de 4 851, soit + 1,06 %. Une petite hausse des prix ou de la productivité suffit. Voilà pourquoi la négociation parle toujours des deux à la fois.
+
+= Répartition primaire : Partage de la valeur ajoutée entre ceux qui ont participé à la production.
+= Excédent brut d’exploitation : Ce qui reste à l’entreprise après les salaires et les impôts sur la production.
+= Taux de marge : Excédent brut d’exploitation divisé par la valeur ajoutée.
+= Revenu disponible : Revenu que les ménages peuvent consommer ou épargner, après impôts et prestations.
+= Pouvoir d’achat : Quantité de biens et services que l’on peut acheter avec son revenu.
+
+!retenir Salariés, État, entreprise : voilà les trois parts. Un taux de marge se lit toujours avec l’investissement et les salaires.
+
+# De la charrue au clavier | 1
+
+Honorine a gardé les fiches de paie de la famille. Son grand-père : journalier agricole. Son père : tisserand à la filature. Elle : standardiste. Sa petite-fille : ergothérapeute. Son arrière-petit-fils veut « faire des vidéos ». En quatre générations, une famille a traversé trois économies.
+
+## Trois secteurs
+
+L’économiste Colin **Clark** a popularisé, en 1940, un classement tout simple.
+
+| Secteur | Contenu | Gains de productivité |
+| Primaire | Agriculture, pêche, forêt | Moyens |
+| Secondaire | Industrie, construction | Forts |
+| Tertiaire | Services | Faibles en moyenne, avec de grandes exceptions |
+
+Au début du 20e siècle, l’agriculture occupait encore plus de deux travailleurs français sur cinq. En 2024, le tertiaire en occupe **76,6 %**.
+
+%barres La valeur ajoutée en France, 2022 : Services marchands 56,9 % > Services non marchands 22,2 % > Industrie 13,3 % > Construction 5,5 % > Agriculture 2,1 %
+
+## Pourquoi les services gagnent
+
+Quatre explications se complètent.
+
+1. **La demande change.** Quand on devient plus riche, on ne mange pas deux fois plus. On se soigne, on voyage, on s’instruit. C’est la **loi d’Engel** : la part de l’alimentation dans le budget diminue quand le revenu augmente.
+2. **La productivité est inégale.** Une usine produit plus avec moins de bras. Un coiffeur coupe une tête à la fois. Les emplois s’accumulent là où l’on gagne peu de temps. William **Baumol** a donné l’exemple du quatuor à cordes : il faut toujours quatre musiciens et le même nombre de minutes.
+3. **L’externalisation.** L’usine confie la paie, le ménage, le transport à des sociétés de services.
+4. **La vie change.** Des études plus longues, une population qui vieillit, deux parents qui travaillent : il faut des écoles, des soins, des crèches.
+
+? La filature confie son service informatique à la société de Wassim. Que montrent les statistiques ?
++ Une baisse de l’industrie et une hausse des services, sans changement réel d’activité
+~ Une perte d’emplois pour le pays
+~ Rien du tout
+> C’est l’effet de l’externalisation. Les mêmes personnes font le même travail, dans une autre case.
+
+## La désindustrialisation
+
+En France, la part de l’emploi industriel a presque été divisée par deux en quarante ans. Le mot **désindustrialisation** cache trois mouvements différents.
+
+| Cause | Mécanisme | Faut-il s’en inquiéter ? |
+| Gains de productivité | On produit autant avec moins de monde | Plutôt non, c’est un progrès |
+| Externalisation | Des emplois changent de case | Non, c’est un effet de mesure |
+| Concurrence étrangère et délocalisations | Des usines ferment, on importe | Oui, si des savoir-faire disparaissent |
+
+Pourquoi l’industrie compte-t-elle encore, avec 13 % de la valeur ajoutée ? Parce qu’elle réalise une grande part des **exportations** et de la **recherche** des entreprises. Et parce que certains produits sont stratégiques : médicaments, puces, énergie. L’expérience de 2020 l’a rappelé, quand les masques manquaient.
+
+## La frontière s’efface
+
+Ravel vend un sac. Mais aussi une garantie, une réparation, une application pour retrouver ses clés. Est-ce encore de l’industrie ? De plus en plus d’usines vendent des services, et de plus en plus de services s’appuient sur d’énormes machines, comme les centres de données.
+
+!luxembourg Le Luxembourg a vécu ce mouvement en accéléré. Longtemps pays de l’acier, il est devenu en deux générations une économie de services, portée par la finance. Les services y assurent la très grande majorité de la production.
+
+?! Document : « En quarante ans, la part de l’industrie dans l’emploi a presque été divisée par deux, alors que la production industrielle en volume n’a pas été divisée par deux. » Expliquez cet apparent paradoxe en trois arguments, puis donnez une limite.
+> **1. La productivité.** L’industrie produit plus par salarié grâce aux machines. L’emploi baisse donc plus vite que la production.
+> **2. L’externalisation.** Le nettoyage, l’informatique ou la logistique étaient comptés dans l’industrie et le sont maintenant dans les services.
+> **3. La demande.** Les ménages consacrent une part croissante de leur budget aux services. Le reste de l’économie grandit plus vite que l’industrie.
+> **Limite.** Une partie du recul vient aussi de fermetures d’usines et d’importations. Ces pertes sont concentrées dans certaines régions, où les emplois de services ne les remplacent pas toujours.
+
+= Tertiarisation : Augmentation de la part des services dans la production et l’emploi.
+= Désindustrialisation : Recul de la part de l’industrie dans la production ou l’emploi.
+= Loi d’Engel : Quand le revenu augmente, la part du budget consacrée à l’alimentation diminue.
+= Externalisation : Fait de confier à une autre entreprise une activité que l’on faisait soi-même.
+
+!retenir L’industrie recule en part, pas toujours en volume. Cherchez la cause avant de vous inquiéter : productivité, changement de case ou départ réel.
+# La vapeur, l’éclair et la puce | 1
+
+Dans le grenier de la filature, Honorine montre trois objets. Une courroie de cuir, qui venait de la machine à vapeur. Un interrupteur en porcelaine, de 1908. Une disquette. « Trois révolutions, dit-elle. Et la même poussière. »
+
+## Avant : une croissance presque nulle
+
+Pendant des siècles, la production par habitant n’a presque pas bougé. Une bonne récolte faisait grandir la population, la population mangeait la récolte, et l’on revenait au point de départ. Thomas **Malthus**, pasteur anglais, en tire en 1798 une conclusion sombre : les bouches augmentent plus vite que le blé.
+
+Il écrit au pire moment. Autour de lui, tout commence à changer.
+
+## Trois révolutions industrielles
+
+| | Première | Deuxième | Troisième |
+| Début | Vers 1770, Grande-Bretagne | Vers 1880, États-Unis, Allemagne, France | Années 1970, États-Unis, Japon |
+| Énergie | Charbon | Pétrole, électricité | Électricité, dont le nucléaire |
+| Inventions | Machine à vapeur, métier à tisser, rail | Moteur à explosion, acier, chimie, téléphone | Microprocesseur, ordinateur, internet |
+| Organisation | L’usine remplace l’atelier | La chaîne de montage | La production souple, en réseau |
+| Entreprise type | La filature | La grande société par actions | Le groupe mondial |
+
+Une révolution industrielle n’est pas seulement une invention. C’est une invention **qui change tout le reste** : le travail, la ville, la famille, les distances.
+
+## Pourquoi la Grande-Bretagne d’abord ?
+
+Les historiens discutent encore. Ils citent souvent, ensemble : du charbon facile à extraire, une agriculture plus productive qui libère des bras, des capitaux gagnés par le commerce, des salaires élevés qui poussent à inventer des machines, des brevets, et un Parlement qui protège la propriété. Aucune cause ne suffit seule.
+
+## Le travail découpé
+
+En 1776, Adam **Smith** visite une manufacture d’épingles. Un ouvrier seul en ferait peut-être vingt par jour. Dix ouvriers qui se partagent les étapes en font des dizaines de milliers. C’est la **division du travail** : chacun répète un geste, gagne en habileté et ne perd plus de temps à changer d’outil.
+
+Cent quarante ans plus tard, Frederick **Taylor** chronomètre chaque geste, et Henry **Ford** fait avancer la voiture devant l’ouvrier. En 1913, la chaîne de montage fait passer l’assemblage d’un châssis de plus de douze heures à environ une heure et demie. Le prix de la voiture s’effondre. En 1914, Ford double presque les salaires, à 5 dollars par jour. Ses ouvriers restent, et certains achètent la voiture qu’ils fabriquent.
+
+%flux Le cercle fordiste : Travail à la chaîne > Plus de productivité > Prix plus bas et salaires plus hauts > Consommation de masse > Usines plus grandes
+
+? Pourquoi Ford augmente-t-il les salaires en 1914 ?
++ Pour garder des ouvriers que la chaîne faisait fuir, et créer des clients
+~ Parce que la loi l’y oblige
+~ Parce que les voitures se vendent plus cher
+> Le travail était si pénible que beaucoup partaient au bout de quelques semaines. Le salaire élevé a stabilisé l’usine.
+
+## L’envers du décor
+
+La première industrialisation, c’est aussi des enfants dans les mines, des journées de quatorze heures, des villes noires de suie. En France, la loi de 1841 interdit le travail des enfants de moins de huit ans dans les grandes fabriques. Elle est peu appliquée. Les progrès sociaux viennent lentement, avec les luttes et les lois.
+
+## Et la quatrième ?
+
+Données massives, intelligence artificielle, robots, biotechnologies : beaucoup annoncent une quatrième révolution. L’argument pour : ces outils touchent tous les métiers à la fois. L’argument contre : les chiffres de productivité ne montrent pas encore de bond général. Le débat est ouvert, et vos deux camps ont des munitions.
+
+?! À partir du tableau des trois révolutions, montrez en huit lignes qu’une révolution industrielle associe toujours une énergie, une technique et une organisation.
+> **Idée.** Une technique seule ne suffit pas. Elle a besoin d’une énergie pour fonctionner et d’une organisation pour se répandre.
+> **Première révolution.** La machine à vapeur utilise le charbon et ne devient rentable que dans l’usine, où l’on regroupe les ouvriers.
+> **Deuxième révolution.** L’électricité permet de placer un moteur sur chaque poste. La chaîne de montage devient possible.
+> **Troisième révolution.** L’électronique permet de coordonner des sites éloignés. L’entreprise s’organise en réseau.
+> **Conclusion.** C’est l’ensemble des trois qui augmente la productivité, pas l’invention isolée.
+
+= Révolution industrielle : Transformation rapide de la production grâce à des techniques, une énergie et une organisation nouvelles.
+= Division du travail : Partage d’une fabrication en tâches simples confiées à des personnes différentes.
+= Fordisme : Organisation qui associe travail à la chaîne, production de masse et salaires plus élevés.
+
+!retenir Une révolution industrielle associe une énergie, une technique et une organisation. La productivité monte, la société change, et rarement sans douleur.
+
+# Le jour où tout s’est arrêté | 1
+
+Honorine raconte ce que lui disait sa mère. « En 1932, l’usine a fermé un lundi. Le mardi, l’épicier n’a plus fait crédit. Le vendredi, l’épicier a fermé aussi. » En trois phrases, elle vient d’expliquer la plus grande crise du 20e siècle.
+
+## De l’euphorie au krach
+
+Dans les années 1920, l’Amérique s’équipe : radio, voiture, réfrigérateur. La Bourse monte, donc on achète, donc elle monte. Beaucoup achètent **à crédit** : on verse 10 % et on emprunte le reste, en comptant sur la hausse.
+
+Le 24 octobre 1929, puis le 29, tout le monde vend en même temps. Ceux qui ont emprunté doivent vendre pour rembourser, ce qui fait baisser encore les cours.
+
+## Comment une chute de Bourse devient une catastrophe
+
+%flux L’enchaînement de 1929 : Krach boursier > Banques en faillite > Plus de crédit > Usines qui ferment > Chômage > Moins d’achats > Prix en baisse > Dettes plus lourdes
+
+Entre 1929 et 1933, la production américaine recule de plus d’un quart. En 1933, environ un actif sur quatre est au chômage. Des milliers de banques ont disparu.
+
+Trois erreurs ont aggravé le mal :
+
+1. **La banque centrale n’a pas secouru les banques.** Milton Friedman en fera plus tard la cause principale.
+2. **Les États ont voulu équilibrer leur budget** en pleine chute, en réduisant leurs dépenses.
+3. **Les pays ont relevé leurs droits de douane.** La loi américaine de 1930 a entraîné des représailles, et le commerce mondial s’est effondré.
+
+? Pourquoi la baisse des prix a-t-elle aggravé la crise ?
++ Les dettes restent les mêmes alors que les revenus diminuent
+~ Les gens achètent beaucoup trop
+~ Les banques gagnent plus d’argent
+> C’est la spirale de la dette et de la déflation, décrite par Irving Fisher en 1933. Avec des prix en baisse, rembourser 100 dollars demande plus de travail qu’avant.
+
+## Deux réponses
+
+Le président **Roosevelt** lance en 1933 le **New Deal** : fermeture puis contrôle des banques, grands travaux, prix agricoles soutenus, début d’une assurance vieillesse et chômage. En France, le Front populaire de 1936 augmente les salaires, crée deux semaines de congés payés et la semaine de 40 heures. Les effets économiques de ces politiques se discutent encore. Leur effet politique, non : l’État ne sera plus jamais un simple spectateur.
+
+En Allemagne, le chômage de masse aide Hitler à prendre le pouvoir. Une crise économique n’est jamais seulement économique.
+
+## Le livre de 1936
+
+John Maynard **Keynes** publie sa « Théorie générale de l’emploi, de l’intérêt et de la monnaie ». Il renverse l’idée dominante : une économie peut rester **durablement** en sous-emploi. Rien ne garantit que la demande suffise. L’État doit alors dépenser quand personne d’autre n’ose le faire.
+
+## 1929 et 2008 : la leçon apprise ?
+
+| | 1929 | 2008 |
+| Origine | Actions achetées à crédit | Crédits immobiliers trop risqués |
+| Banques centrales | Presque passives | Prêts massifs, taux proches de zéro |
+| États | Budgets serrés | Plans de relance, sauvetage de banques |
+| Commerce | Hausse des droits de douane | Peu de fermeture |
+| Résultat | Dix ans de dépression | Forte récession, puis reprise lente |
+
+En 2008, les gouverneurs des banques centrales connaissaient par cœur l’histoire de 1929. Cela a sans doute évité le pire. Cela n’a pas évité la crise.
+
+?! « La crise de 1929 est une crise financière. » Discutez cette affirmation en deux paragraphes.
+> **Elle est en partie vraie.** Le déclencheur est financier : une bulle, des achats à crédit, un krach, puis des milliers de faillites bancaires qui coupent le crédit.
+> **Elle est incomplète.** La fragilité était aussi réelle : production agricole trop abondante, revenus très inégaux, demande qui s’essouffle. Surtout, des politiques inadaptées ont transformé un krach en dépression : budgets en baisse, banques non secourues, droits de douane en hausse.
+> **Conclusion.** Une crise financière devient une dépression quand la demande s’effondre et que les politiques accompagnent la chute au lieu de la freiner.
+
+= Dépression : Recul profond et long de la production et de l’emploi.
+= New Deal : Ensemble des politiques lancées aux États-Unis par Roosevelt à partir de 1933.
+= Récession : Baisse de la production pendant plusieurs mois, souvent définie par deux trimestres de recul.
+
+!retenir Un krach devient une dépression quand les banques tombent, que la demande s’écroule et que les États freinent au mauvais moment.
+
+# Trente ans de frigos | 1
+
+En 1954, la mère d’Honorine a reçu un réfrigérateur. Tout l’immeuble est venu le voir. On ouvrait la porte, on admirait la lumière, on refermait. En 1975, neuf familles sur dix en avaient un. Entre ces deux dates, la France a changé de siècle.
+
+## Une croissance jamais vue
+
+De 1945 à 1973, l’économie française grandit d’environ **5 % par an**. À ce rythme, la production double en quatorze ans. L’économiste Jean **Fourastié** donnera à cette période son surnom, en 1979 : les **Trente Glorieuses**.
+
+!exemple [La règle de 70] Pour savoir en combien d’années une grandeur double, divisez 70 par son taux de croissance. À 5 % : 14 ans. À 2 % : 35 ans. À 0,8 % : près de 88 ans. Un petit écart de croissance change une vie entière.
+
+## Quatre moteurs
+
+| Moteur | Ce qui se passe |
+| Reconstruire | Ponts, usines, logements. Le plan Marshall américain apporte l’argent et les machines |
+| Rattraper | On copie les techniques américaines, plus avancées |
+| Consommer en masse | Salaires en hausse, crédit, natalité, publicité |
+| Gouverner | Un État qui planifie, nationalise, protège |
+
+Le quatrième moteur mérite un arrêt. En 1945, la France crée la **Sécurité sociale**. L’État possède l’électricité, le charbon, le rail, une partie des banques. Un **Plan** fixe des priorités, sans obliger personne. Les salaires progressent avec la productivité. L’école s’allonge.
+
+Partout en Occident, on applique une recette inspirée de **Keynes** : soutenir la demande, viser le plein emploi, accepter un peu d’inflation.
+
+## Un ordre monétaire mondial
+
+En juillet 1944, à **Bretton Woods**, 44 pays inventent les règles d’après-guerre. Le dollar est lié à l’or, les autres monnaies sont liées au dollar. Deux institutions naissent : le **Fonds monétaire international** et la **Banque mondiale**. En 1947, un accord sur les droits de douane, le GATT, ouvre peu à peu le commerce. En 1957, six pays signent le traité de Rome.
+
+? Une économie grandit de 5 % par an. Par combien est-elle multipliée en 28 ans ?
++ Environ 4
+~ Environ 2,4
+~ Environ 1,4
+> Elle double en 14 ans, puis double encore. On ne multiplie pas 5 % par 28 : les pourcentages se composent.
+
+## Des ombres au tableau
+
+Glorieuses pour qui ? Les bidonvilles existent encore dans les années 1960. Avant 1965, une femme mariée ne peut pas ouvrir un compte bancaire sans l’accord de son mari. Les ouvriers immigrés prennent les postes les plus durs. Les rivières deviennent des égouts. Et la croissance consomme sans compter un pétrole presque gratuit.
+
+## Pourquoi cela s’arrête
+
+Trois moteurs s’essoufflent **avant même** le choc pétrolier. Les gains de productivité ralentissent : la chaîne a donné tout ce qu’elle pouvait. Les ménages sont équipés : on n’achète pas un frigo tous les ans. Les ouvriers supportent de moins en moins un travail répétitif, comme le montre Mai 1968. Le pétrole ne fait que renverser un vase déjà plein.
+
+?! Expliquez en quoi les Trente Glorieuses illustrent un « cercle vertueux » entre production de masse et consommation de masse. Terminez par une fragilité de ce modèle.
+> **Côté production.** Le travail à la chaîne augmente la productivité. Le coût de chaque produit baisse.
+> **Côté consommation.** Une partie des gains va aux salaires. Les ménages peuvent acheter ce que les usines produisent.
+> **Le cercle.** Ces ventes encouragent de nouvelles usines, qui augmentent encore la productivité. L’État entretient le mouvement avec la protection sociale et l’investissement public.
+> **Fragilité.** Le cercle dépend des gains de productivité. Quand ils ralentissent, on ne peut plus augmenter les salaires sans réduire les profits ou monter les prix. C’est ce qui arrive au début des années 1970.
+
+= Trente Glorieuses : Période de forte croissance dans les pays développés, de 1945 à 1973 environ.
+= Plan Marshall : Aide américaine à la reconstruction de l’Europe, lancée en 1948.
+= Accords de Bretton Woods : Accords de 1944 qui fondent le système monétaire d’après-guerre, le FMI et la Banque mondiale.
+= Règle de 70 : Calcul rapide du temps de doublement : 70 divisé par le taux de croissance.
+
+!retenir Reconstruire, rattraper, consommer, gouverner : quatre moteurs. Le premier à s’essouffler fut la productivité.
+
+# La panne et le virage | 1
+
+« En 1973, on a arrêté l’éclairage de la mairie le soir, raconte Honorine. Le dimanche, dans certains pays, les autoroutes étaient vides. On y faisait du patin à roulettes. » Une guerre lointaine venait de changer le prix d’un liquide noir.
+
+## Le double choc
+
+En octobre 1973, après la guerre du Kippour, les pays exportateurs réduisent leurs ventes. Le baril passe d’environ 3 à 12 dollars. En 1979, la révolution iranienne provoque un second bond.
+
+Deux ans plus tôt, en **août 1971**, les États-Unis avaient déjà détaché le dollar de l’or. Le système de Bretton Woods était mort. Les monnaies flottent désormais les unes par rapport aux autres.
+
+## La stagflation, un monstre à deux têtes
+
+La théorie disait : on choisit entre inflation et chômage. Une courbe tracée par William **Phillips** en 1958 le montrait. Or, en 1974, les prix français montent de près de 14 %, et le chômage grimpe aussi.
+
+| Choc | Effet sur les prix | Effet sur l’activité |
+| Demande plus faible | Baisse | Baisse |
+| Demande plus forte | Hausse | Hausse |
+| **Coûts plus élevés** | **Hausse** | **Baisse** |
+
+La troisième ligne explique tout. Le pétrole cher est un choc **d’offre**. Relancer la demande attise les prix. La freiner aggrave le chômage. Les recettes keynésiennes tombent en panne.
+
+? En 1975, la France relance la demande par des dépenses publiques. Quel effet sur un choc de coûts ?
++ L’activité est un peu soutenue, mais l’inflation reste élevée
+~ Le pétrole devient moins cher
+~ Le chômage disparaît
+> Donner de l’argent aux acheteurs ne crée pas de pétrole. Les prix encaissent une bonne partie de la relance.
+
+## Le tournant libéral
+
+À la fin des années 1970, trois idées reviennent en force : moins d’impôts, moins d’État, une monnaie rare.
+
+- **1979** : Margaret Thatcher au Royaume-Uni. Privatisations, syndicats affaiblis.
+- **1979** : Paul Volcker, à la banque centrale américaine, monte les taux jusqu’à près de 20 %. L’inflation tombe, le chômage explose.
+- **1981** : Ronald Reagan aux États-Unis. Baisse d’impôts, déréglementation.
+- **1983** : en France, le gouvernement socialiste abandonne sa relance de 1981 et choisit la rigueur, pour rester dans le système monétaire européen.
+
+Dans les années 1980 et 1990, la finance se libéralise, des entreprises publiques sont vendues, les frontières s’ouvrent. La Chine lance ses réformes dès 1978. Le mur de Berlin tombe en 1989. L’Organisation mondiale du commerce naît en 1995, l’euro en 1999.
+
+## Le siècle des secousses
+
+| Date | Secousse | Réponse |
+| 2008 | Crise des crédits immobiliers américains | Banques sauvées, relance, taux proches de zéro |
+| 2010 à 2012 | Crise des dettes de la zone euro | Aide sous conditions, rigueur, puis soutien de la BCE |
+| 2020 | Pandémie | Activité partielle, prêts garantis, emprunt européen commun |
+| 2022 | Guerre en Ukraine, énergie chère | Boucliers sur les prix, hausse rapide des taux |
+| 2025 | Hausse des droits de douane américains | Négociations, plafond de 15 % pour l’Union |
+| 2026 | Nouveau choc énergétique, au Moyen-Orient | Nouvelle hausse des taux de la BCE |
+
+Remarquez le mouvement de balancier. Après 1929, on appelle l’État. Après 1973, on appelle le marché. Après 2008 et 2020, l’État revient. Chaque crise abîme l’idée dominante du moment.
+
+?! Le choc énergétique de 2026 est souvent comparé à celui de 1973. En utilisant l’inflation et la croissance, dites ce qui se ressemble et ce qui diffère.
+> **Ce qui se ressemble.** Dans les deux cas, un conflit au Moyen-Orient renchérit l’énergie. C’est un choc d’offre : les prix montent et l’activité ralentit. En 2026, la croissance française est prévue à 0,2 % seulement.
+> **Ce qui diffère : l’ampleur.** En 1974, les prix français augmentaient de près de 14 %. En novembre 2026, ils montent de 2,8 % sur un an, et de 3,7 % dans la zone euro.
+> **Ce qui diffère : la structure.** L’économie utilise moins de pétrole par euro produit. Les salaires ne sont plus indexés automatiquement en France. La banque centrale est indépendante et réagit vite.
+> **Conclusion.** Même mécanisme, autre intensité. La comparaison éclaire, à condition de donner les chiffres.
+
+= Choc d’offre : Événement qui modifie les coûts ou les capacités de production.
+= Choc de demande : Événement qui modifie les dépenses des agents.
+= Courbe de Phillips : Relation inverse entre le chômage et la hausse des salaires ou des prix.
+= Déréglementation : Suppression ou allègement des règles qui encadrent une activité.
+
+!retenir Un choc de demande fait bouger prix et activité dans le même sens. Un choc d’offre les fait bouger en sens contraire. C’est la clé pour lire toute crise.
+
+# La ruche Adam | 1
+
+La ruche Adam est la plus calme du rucher. Personne n’y donne d’ordres. Chaque abeille fait ce qui lui plaît, et le miel s’accumule. « C’est la main invisible », murmure Mathurin. Solal regarde sous le toit. Il n’y a effectivement personne.
+
+## Les classiques : 1776 à 1850
+
+**Adam Smith** (1776) pose trois pierres :
+
+1. La **division du travail** fait la richesse des nations.
+2. L’**intérêt personnel**, encadré par la concurrence, sert l’intérêt général.
+3. L’État garde trois devoirs : défendre le pays, rendre la justice, construire ce qu’aucun particulier ne financerait.
+
+On cite toujours la main invisible. On oublie souvent la troisième pierre. Smith n’est pas l’ennemi de l’État. Il se méfie aussi beaucoup des marchands qui se réunissent, « même pour s’amuser » : la conversation finit en entente sur les prix.
+
+| Auteur | Idée à retenir | Date |
+| Thomas Malthus | La population grandit plus vite que la nourriture | 1798 |
+| Jean-Baptiste Say | L’offre crée sa propre demande : pas de surproduction générale durable | 1803 |
+| David Ricardo | L’avantage comparatif ; des terres de moins en moins fertiles font monter la rente | 1817 |
+
+Pour les classiques, la valeur d’un bien vient surtout du **travail** nécessaire pour le produire.
+
+## Les néoclassiques : à partir de 1870
+
+Trois hommes, dans trois pays, publient presque la même idée en même temps : William Stanley **Jevons**, Carl **Menger** et Léon **Walras**. La valeur ne vient pas du travail, mais de l’**utilité** du bien pour celui qui l’achète. Et pas de l’utilité totale : de l’utilité de la **dernière** unité.
+
+!exemple [La troisième gaufre] La première gaufre de Karima est un bonheur. La deuxième, un plaisir. La troisième, un défi. La quatrième, une erreur. L’utilité **marginale** diminue. Voilà pourquoi l’eau, vitale mais abondante, coûte moins cher que le diamant, inutile mais rare.
+
+Les néoclassiques construisent un modèle : des individus rationnels, des prix souples, des marchés qui s’équilibrent. Alfred **Marshall**, en 1890, réunit l’offre et la demande comme les deux lames d’une paire de ciseaux.
+
+? Pourquoi le diamant est-il plus cher que l’eau, selon les néoclassiques ?
++ Son utilité marginale est élevée car il est rare
+~ Il demande toujours plus de travail
+~ Il est plus utile à la vie
+> On paie la dernière unité, pas l’utilité totale. Dans le désert, le verre d’eau devient hors de prix.
+
+## Les libéraux du 20e siècle
+
+- **Friedrich Hayek** : personne ne peut rassembler toute l’information dispersée dans la société. Le **prix** le fait. Un État qui planifie est aveugle, et finit par menacer la liberté.
+- **Milton Friedman** : l’inflation est toujours un phénomène monétaire. La banque centrale doit suivre une règle simple.
+- L’**école des choix publics**, avec James Buchanan : les élus et les fonctionnaires ont, eux aussi, des intérêts personnels.
+
+## Forces et limites
+
+| Forces | Limites |
+| Explique comment des millions de décisions se coordonnent sans chef | Suppose des gens bien informés et rationnels |
+| Rappelle que les règles ont un coût | Explique mal les crises longues |
+| Met la liberté et la responsabilité au centre | Dit peu de choses sur la justice du partage |
+
+?! Un journaliste écrit : « Pour Adam Smith, l’égoïsme suffit et l’État est inutile. » Corrigez cette phrase en trois points.
+> **1. L’intérêt personnel ne suffit pas.** Il ne sert l’intérêt général que s’il est encadré par la **concurrence**. Un monopole égoïste nuit à tous.
+> **2. Smith se méfie des ententes.** Il dénonce les marchands qui s’accordent pour augmenter les prix.
+> **3. L’État a un rôle.** Défense, justice, et travaux ou institutions utiles qu’aucun particulier ne financerait, comme les routes ou l’instruction.
+> **Phrase corrigée.** Pour Smith, l’intérêt personnel sert l’intérêt général à condition que la concurrence et un État limité mais solide l’encadrent.
+
+= Utilité marginale : Satisfaction apportée par la dernière unité consommée.
+= École classique : Économistes de Smith à Ricardo, qui étudient la production, la valeur-travail et le partage des revenus.
+= École néoclassique : Courant né vers 1870 qui explique les prix par l’utilité marginale et l’équilibre des marchés.
+= Libéralisme économique : Courant qui fait confiance à l’initiative individuelle et au marché, avec un État limité.
+
+!retenir Le libéralisme n’est pas « zéro État ». C’est la confiance dans les prix, la concurrence et la responsabilité, avec un État limité à ses tâches utiles.
+
+# La ruche Karl | 1
+
+La ruche Karl bourdonne plus fort que les autres. Les ouvrières y rapportent du miel toute la journée. La reine le garde. De temps en temps, tout le monde sort en même temps et tourne autour du toit. Mathurin met son voile avant de l’ouvrir.
+
+## Un homme et une usine
+
+Karl **Marx** vit à Londres au milieu du 19e siècle, en pleine industrialisation. Il voit des familles entières travailler quatorze heures par jour sans sortir de la misère. Il publie le premier livre du **Capital** en 1867. Son but : comprendre d’où vient le profit.
+
+## Deux classes
+
+Une **classe sociale** se définit par sa place dans la production.
+
+- La **bourgeoisie** possède les moyens de production : usines, machines, terres.
+- Le **prolétariat** ne possède que sa **force de travail**, qu’il doit vendre pour vivre.
+
+L’histoire, pour Marx, avance par la lutte entre les classes. L’État n’est pas un arbitre neutre : il défend en général la classe dominante.
+
+## D’où vient le profit ?
+
+Marx reprend l’idée classique : la valeur vient du travail. Mais il ajoute une distinction.
+
+!exemple [La journée d’un ouvrier] Tomasz travaille 8 heures. En 5 heures, il crée une valeur égale à son salaire. Pendant les 3 heures suivantes, il continue de créer de la valeur. Elle va au propriétaire. Ces 3 heures sont le **surtravail**, et leur valeur est la **plus-value**. Le taux d’exploitation est de 3 ÷ 5 = 60 %.
+
+Le propriétaire peut l’augmenter de deux façons : allonger la journée, ou rendre l’ouvrier plus productif.
+
+## Pourquoi le système trébuche
+
+%flux La mécanique des crises selon Marx : La concurrence oblige à investir > Les machines remplacent les hommes > Or seul le travail crée la plus-value > Le taux de profit tend à baisser > Les ouvriers, mal payés, achètent peu > Surproduction et crise
+
+Les entreprises les plus faibles disparaissent, les plus grosses les rachètent. Marx avait vu juste sur un point important : la **concentration** des entreprises. Il pensait aussi que le système finirait par s’effondrer au profit d’une société sans classes.
+
+? Pour Marx, pourquoi le remplacement des ouvriers par des machines est-il un problème pour le capitaliste lui-même ?
++ Seul le travail vivant crée de la plus-value : le taux de profit tend à baisser
+~ Les machines coûtent toujours plus cher que les hommes
+~ Les machines font grève
+> Chaque patron y a intérêt pour battre ses rivaux. Ensemble, ils scient la branche. C’est encore une affaire de composition.
+
+## Ce qui n’est pas arrivé
+
+Dans les pays riches, les salaires ont augmenté, une classe moyenne est née, l’État a créé une protection sociale. Les révolutions ont eu lieu dans des pays agricoles, pas dans les plus industriels. Et les économies planifiées, comme l’Union soviétique, ont souffert de pénuries et de gaspillages, avant de s’effondrer en 1991.
+
+## Ce qui reste utile
+
+- Le regard sur les **rapports de force** dans l’entreprise et le partage de la valeur ajoutée.
+- L’idée que le capitalisme est **instable** par nature.
+- La question de la **propriété** : qui possède les robots, les données, les plateformes ?
+
+Des auteurs plus récents s’en inspirent sans être marxistes. L’**école de la régulation**, avec Michel Aglietta et Robert Boyer, étudie comment des règles rendent le capitalisme stable pendant quelques décennies, comme le fordisme, avant la crise suivante.
+
+?! Une plateforme de livraison met en relation des clients et des coursiers. Elle possède l’application, fixe les prix et prélève 25 % de chaque course. En six lignes, proposez une lecture marxiste, puis une objection libérale.
+> **Lecture marxiste.** La plateforme possède le moyen de production essentiel : l’application et les données. Le coursier ne possède que son travail et son vélo. La commission de 25 % peut se lire comme une plus-value, tirée d’un rapport de force déséquilibré.
+> **Objection libérale.** La plateforme a inventé un service, pris un risque et réduit les coûts de recherche. Le coursier est libre d’accepter ou de refuser. La commission rémunère cette innovation.
+> **Ce qui départage.** Le degré réel de liberté : si une seule plateforme domine et fixe toutes les règles, le choix du coursier est faible.
+
+= Force de travail : Capacité de travailler que le salarié vend contre un salaire, dans l’analyse de Marx.
+= Plus-value : Valeur créée par le salarié au-delà de son salaire et gardée par le propriétaire.
+= Baisse tendancielle du taux de profit : Idée de Marx : la part croissante des machines réduit à long terme la rentabilité.
+= École de la régulation : Courant qui étudie les règles et institutions qui stabilisent un temps le capitalisme.
+
+!retenir Marx explique le profit par le surtravail et les crises par les contradictions du système. Ses prédictions ont vieilli, ses questions beaucoup moins.
+
+# La ruche Maynard | 1
+
+Un matin de printemps, la ruche Maynard ne sortait plus. Les fleurs étaient là, les abeilles aussi. Mais chacune attendait que l’autre parte. Mathurin a versé un peu de sirop devant l’entrée. En une heure, tout le monde volait.
+
+## L’homme et son époque
+
+John Maynard **Keynes** (1883-1946) n’est pas un révolutionnaire. Il est professeur à Cambridge, spéculateur, amateur de ballets, conseiller du gouvernement. Il veut **sauver** l’économie de marché, pas la remplacer. À ceux qui répondent que tout s’arrange à long terme, il réplique : « À long terme, nous serons tous morts. »
+
+## Le cœur : la demande effective
+
+Un patron n’embauche pas parce que le salaire est bas. Il embauche s’il **pense vendre**. La **demande effective** est la demande que les entreprises attendent. Elle fixe la production, qui fixe l’emploi.
+
+%flux Le raisonnement de Keynes : Ventes attendues > Production décidée > Emplois créés > Revenus versés > Dépenses réelles
+
+Rien ne garantit que la demande attendue suffise pour occuper tout le monde. L’économie peut se poser sur un **équilibre de sous-emploi** et y rester.
+
+## Trois ressorts psychologiques
+
+| Ressort | Idée | Conséquence |
+| Propension à consommer | Plus on gagne, plus on consomme, mais une part plus petite | Donner aux ménages modestes relance davantage |
+| Esprits animaux | L’investissement dépend de l’humeur, pas seulement du calcul | L’investissement est instable |
+| Préférence pour la liquidité | Quand on a peur, on garde de l’argent sous la main | L’épargne ne devient pas forcément investissement |
+
+La **propension marginale à consommer** est la part consommée sur un euro de plus. Si elle vaut 0,8, un euro gagné donne 0,80 € de dépense et 0,20 € d’épargne.
+
+? Le gouvernement distribue 1 milliard d’euros. Qui faut-il viser pour relancer la consommation, d’après Keynes ?
++ Les ménages modestes
+~ Les ménages les plus aisés
+~ Les entreprises étrangères
+> Leur propension à consommer est plus élevée. Les plus aisés épargneraient une plus grande partie de la somme.
+
+## La baisse des salaires, une fausse bonne idée
+
+Pour les néoclassiques, le chômage disparaît si le salaire baisse. Keynes répond avec le sophisme de composition. Pour **une** entreprise, un salaire plus bas réduit les coûts. Pour **toutes**, il réduit les clients. Et les prix baissent aussi, ce qui alourdit les dettes.
+
+## Le rôle de l’État
+
+L’État peut dépenser quand personne n’ose. La dépense de l’un est le revenu de l’autre : l’effet se **multiplie**. Nous le calculerons au module 5. La banque centrale peut baisser les taux. Mais si tout le monde préfère garder son argent, baisser encore ne sert plus à rien : c’est la **trappe à liquidité**. On peut mener un cheval à la rivière, pas le forcer à boire.
+
+## Les héritiers
+
+- Les **keynésiens de la synthèse** (John Hicks, Paul Samuelson) : Keynes à court terme, les néoclassiques à long terme.
+- La **nouvelle économie keynésienne** (George Akerlof, Joseph Stiglitz) : les prix et les salaires sont rigides pour de bonnes raisons, et l’information est imparfaite.
+- Les **post-keynésiens** (Joan Robinson, Hyman Minsky) : l’incertitude est radicale, la finance fabrique des crises.
+
+!attention Keynes ne conseille pas de dépenser **toujours**. Il conseille le déficit en période de crise, et l’excédent en période d’expansion. Beaucoup de gouvernements ont retenu la première moitié.
+
+?! Une ville touristique voit ses hôtels se vider. Les hôteliers baissent les salaires de 10 % pour « tenir ». Analysez les effets possibles avec Keynes, à l’échelle d’un hôtel, puis de la ville entière.
+> **Pour un hôtel seul.** Ses coûts baissent. Il peut réduire ses prix et attirer quelques clients pris aux voisins. La mesure semble utile.
+> **Pour la ville entière.** Tous les salariés gagnent moins. Ils réduisent leurs dépenses chez les commerçants, qui licencient à leur tour. La demande locale baisse.
+> **La cause n’est pas traitée.** Le problème vient du manque de touristes, donc de la demande, et non du coût du travail.
+> **Piste keynésienne.** Soutenir l’activité : campagne de promotion, travaux publics hors saison, maintien des revenus par l’activité partielle.
+
+= Équilibre de sous-emploi : Situation stable où l’économie laisse durablement des travailleurs sans emploi.
+= Propension marginale à consommer : Part d’un euro de revenu supplémentaire qui est consommée.
+= Trappe à liquidité : Situation où la baisse des taux d’intérêt n’a plus d’effet, car chacun préfère garder son argent.
+= Esprits animaux : Expression de Keynes pour l’élan ou la peur qui guident les décisions d’investir.
+
+!retenir Chez Keynes, l’emploi dépend des ventes attendues. Le marché peut rester en panne, et la dépense publique sert de démarreur.
+
+# Les enfants se disputent | 1
+
+Mme Delcourt a organisé un débat au lycée. Sujet : « Faut-il aider les entreprises ou les ménages ? » Au bout de dix minutes, un élève crie « néolibéral ! », un autre « communiste ! ». Elle éteint la lumière. « Les étiquettes, c’est pour les pots de miel. Ici, on veut des arguments. »
+
+## Trois regards, une grille
+
+| Question | Libéraux | Marxistes | Keynésiens |
+| Unité étudiée | L’individu | La classe sociale | Les grandes masses : demande, emploi |
+| D’où vient la valeur ? | De l’utilité et de la rareté | Du travail | Question secondaire |
+| Le marché est… | Efficace, sauf exceptions | Un rapport de force | Utile, mais instable |
+| Le chômage vient… | De rigidités | Du besoin d’une réserve de main-d’œuvre | D’une demande trop faible |
+| L’État doit… | Garantir les règles | Être transformé avec la société | Stabiliser |
+| La monnaie est… | Neutre à long terme | Un instrument de pouvoir | Recherchée pour elle-même en période de peur |
+
+## Les courants d’aujourd’hui
+
+La frontière entre les familles s’est brouillée. Quatre directions animent la recherche.
+
+- **L’économie comportementale** (Daniel Kahneman, Richard Thaler) : nous ne sommes pas des calculatrices. Nous détestons perdre plus que nous n’aimons gagner. Un simple choix par défaut change nos décisions : c’est le **coup de pouce**, ou « nudge ».
+- **L’économie institutionnelle** (Douglass North, Elinor Ostrom, Daron Acemoglu) : les règles du jeu, comme le droit ou la confiance, expliquent la richesse des nations.
+- **L’économie expérimentale** (Esther Duflo, prix Nobel 2019) : on teste une politique sur un groupe et on compare avec un groupe témoin, comme un médicament.
+- **L’économie écologique** : l’économie est un morceau de la nature, pas l’inverse.
+
+Mathurin a d’ailleurs installé une ruche **Esther**. Il donne du sirop à la moitié des abeilles et note tout dans un carnet.
+
+? Une cantine place les fruits devant et les gâteaux au fond. La consommation de fruits augmente. Quel courant l’explique ?
++ L’économie comportementale : c’est un coup de pouce
+~ Le marxisme
+~ La loi des débouchés
+> Aucun prix n’a changé, aucune interdiction n’existe. Seule la présentation du choix a bougé.
+
+## Comment citer un auteur
+
+Un nom ne prouve rien. Une bonne référence tient en trois temps : **qui**, **quelle idée**, **pourquoi elle aide ici**.
+
+| À éviter | À écrire |
+| « Comme dit Keynes, il faut relancer. » | « Keynes montre que l’embauche dépend des ventes attendues. En 2026, les carnets de commandes se vident : une relance ciblée peut donc soutenir l’emploi. » |
+| « Marx a raison, les patrons exploitent. » | « L’analyse de Marx attire l’attention sur le partage de la valeur ajoutée, qui dépend aussi d’un rapport de force. » |
+| « Les libéraux sont contre les pauvres. » | « Les auteurs libéraux craignent qu’une aide mal conçue décourage la reprise d’un emploi. » |
+
+## Attention aux dates
+
+Un auteur parle de **son** monde. Smith n’a jamais vu une usine automatisée. Keynes écrit pendant une dépression. Friedman écrit contre l’inflation des années 1960 et 1970. Utiliser une idée hors de son époque est permis, à condition de le dire.
+
+?! « Pour réduire le chômage des jeunes, il faut baisser le salaire minimum des moins de 25 ans. » Rédigez trois phrases : ce qu’en penserait un libéral, un keynésien, un marxiste. Puis donnez votre avis en deux phrases argumentées.
+> **Libéral.** Un salaire plus proche de la productivité d’un débutant lève un obstacle à l’embauche : la demande de travail augmente.
+> **Keynésien.** Si les entreprises manquent de clients, elles n’embaucheront pas, même à bas prix, et les jeunes, moins payés, consommeront moins.
+> **Marxiste.** La mesure met les jeunes en concurrence avec les autres salariés et fait baisser le prix de la force de travail au profit du capital.
+> **Avis possible.** La baisse du coût peut aider là où des postes existent, mais elle risque de remplacer des salariés plus âgés. Former les jeunes et réduire les cotisations plutôt que le salaire net semble moins coûteux pour eux.
+
+= Coup de pouce : Présentation d’un choix qui oriente les gens sans rien interdire ni changer les prix.
+= Économie comportementale : Étude des décisions réelles, avec leurs erreurs et leurs émotions.
+= Expérience aléatoire : Comparaison d’un groupe qui reçoit une mesure et d’un groupe témoin tiré au sort.
+
+!retenir Un auteur est un outil, pas un drapeau. Qui, quelle idée, pourquoi ici : trois temps, une bonne phrase.
+# Trois euros la gaufre ? | 2
+
+Karima a une question simple : combien vendrait-elle de gaufres à 3 €, à 4 €, à 5 € ? Elle prend un carnet et interroge la file. Un petit garçon répond : « À 5 €, j’en prends une. À 1 €, j’en prends vingt et je suis malade. » Il vient de dessiner une courbe de demande.
+
+## La loi de la demande
+
+La **demande** est la quantité que les acheteurs **veulent et peuvent** acheter à chaque prix. Vouloir ne suffit pas. Rêver d’un voilier n’est pas demander un voilier.
+
+%courbes Combien de gaufres par samedi ? :: gaufres
+| Prix en euros | Demande |
+| 1 | 380 |
+| 2 | 320 |
+| 3 | 260 |
+| 4 | 200 |
+| 5 | 140 |
+| 6 | 80 |
+! 4 :: prix actuel
+
+Quand le prix monte, la quantité demandée baisse, **toutes choses égales par ailleurs**. Cette petite formule est essentielle : on suppose que rien d’autre ne bouge, ni la météo, ni les revenus, ni la mode.
+
+Deux raisons expliquent la baisse.
+
+- **L’effet de substitution.** La gaufre devient chère par rapport à la crêpe : on change de goûter.
+- **L’effet de revenu.** Avec les mêmes 10 €, on achète moins de choses : on est devenu un peu plus pauvre.
+
+## Ce qui déplace toute la courbe
+
+| Facteur | Exemple | La demande de gaufres… |
+| Le revenu | Une prime tombe chez Ravel | Augmente |
+| Les goûts | Une vidéo rend la gaufre célèbre | Augmente |
+| Le prix d’un substitut | La crêpe passe à 8 € | Augmente |
+| Le prix d’un complément | La confiture triple | Baisse |
+| La population | Un lycée ouvre à côté | Augmente |
+| Les anticipations | On annonce une hausse pour demain | Augmente aujourd’hui |
+
+!attention Un changement du **prix de la gaufre** ne déplace pas la courbe : on glisse dessus. Un changement de **tout le reste** la déplace. C’est l’erreur la plus fréquente des copies.
+
+## Les biens qui se conduisent mal
+
+| Type de bien | Quand le revenu augmente | Exemple |
+| Normal | On en achète plus | Restaurant |
+| Supérieur | On en achète beaucoup plus | Voyages |
+| Inférieur | On en achète moins | Pâtes premier prix |
+
+Il existe aussi des biens de **prestige**. Pour certains sacs de luxe, le prix élevé fait partie du plaisir : c’est l’**effet Veblen**. S’ils devenaient bon marché, ils perdraient leur charme.
+
+## Le cadeau du consommateur
+
+Un client était prêt à payer 6 €. Il paie 4 €. Il gagne 2 € de bonheur gratuit. La somme de ces gains s’appelle le **surplus du consommateur**. C’est l’espace entre ce que les gens accepteraient de payer et ce qu’ils paient vraiment.
+
+? Trois clients accepteraient de payer 7 €, 5 € et 3 €. La gaufre coûte 4 €. Quel est le surplus total ?
++ 4 €
+~ 3 €
+~ 11 €
+> Le premier gagne 3 €, le deuxième 1 €. Le troisième n’achète pas, donc il ne gagne rien et ne perd rien.
+
+?! Le prix des places de cinéma augmente de 1 €. La même semaine, les abonnements aux films en ligne doublent de prix. On observe que la fréquentation des salles augmente. Un élève conclut : « La loi de la demande est fausse. » Corrigez-le.
+> **Rappel.** La loi de la demande vaut toutes choses égales par ailleurs. Or ici, deux choses changent à la fois.
+> **Premier effet.** La hausse du prix de la place fait glisser le long de la courbe : la quantité demandée diminue.
+> **Second effet.** Le film en ligne est un substitut. Son prix double, donc la courbe de demande de cinéma se déplace vers la droite : la demande augmente.
+> **Conclusion.** Le second effet l’a emporté. La loi n’est pas fausse, elle est cachée par un autre changement.
+
+= Demande : Quantité d’un bien que les acheteurs veulent et peuvent acheter à chaque prix.
+= Effet de substitution : Remplacement d’un bien devenu plus cher par un autre.
+= Effet de revenu : Changement des achats dû à la variation du pouvoir d’achat.
+= Surplus du consommateur : Différence entre ce que l’acheteur était prêt à payer et ce qu’il paie.
+
+!retenir Le prix change : on glisse sur la courbe. Autre chose change : la courbe se déplace.
+
+# Un pommier n’a pas d’interrupteur | 2
+
+Soline a reçu une commande énorme. « Livrez le double la semaine prochaine ! » Elle regarde ses arbres. Les arbres la regardent. Un pommier met cinq ans à donner. L’offre, contrairement à la demande, a souvent des racines.
+
+## Pourquoi l’offre monte
+
+L’**offre** est la quantité que les vendeurs veulent vendre à chaque prix. Quand le prix monte, l’offre augmente. Pourquoi ? Parce que produire une unité de plus coûte de plus en plus cher.
+
+Voici les coûts de Soline pour des cageots de pommes triées à la main.
+
+| Cageots par jour | Coût total | Coût du dernier cageot |
+| 10 | 100 € | 10 € |
+| 11 | 111 € | 11 € |
+| 12 | 124 € | 13 € |
+| 13 | 140 € | 16 € |
+| 14 | 160 € | 20 € |
+
+Les premiers cageots viennent des arbres proches et des ouvriers frais. Les derniers demandent des heures supplémentaires et une échelle bancale. Le coût du dernier cageot s’appelle le **coût marginal**.
+
+Si le cageot se vend 16 €, combien en produire ? Le treizième rapporte 16 € et coûte 16 € : on s’arrête là. Le quatorzième ferait perdre 4 €. **On produit jusqu’à ce que le coût marginal rejoigne le prix.** La courbe d’offre est donc, au fond, une courbe de coût.
+
+? Le cageot se vend maintenant 20 €. Combien Soline en produit-elle ?
++ 14
+~ 13
+~ Autant que possible
+> Le quatorzième coûte 20 € et rapporte 20 €. Au-delà, chaque cageot de plus coûterait plus qu’il ne rapporte.
+
+## Court terme, long terme
+
+| | Court terme | Long terme |
+| Ce que l’on peut changer | Les heures, les matières | Tout : usine, arbres, machines |
+| Réaction de l’offre | Faible | Forte |
+| Exemple | Soline trie plus vite | Soline plante un second verger |
+
+À **court terme**, une partie des coûts est fixe. À **long terme**, tout devient variable. De nouveaux vendeurs peuvent même arriver, attirés par les profits.
+
+## Ce qui déplace l’offre
+
+- Le prix des **matières** et de l’énergie.
+- La **technique** : une trieuse automatique déplace l’offre vers la droite.
+- La **météo**, surtout en agriculture.
+- Les **taxes**, qui réduisent l’offre, et les **subventions**, qui l’augmentent.
+- Le **nombre de vendeurs**.
+
+## Le cycle du cochon
+
+Dans les années 1930, on remarque que le prix du porc fait des vagues régulières. Le prix est haut, tout le monde élève des porcs. Deux ans plus tard, trop de porcs arrivent ensemble : le prix s’écroule. Les éleveurs arrêtent, les porcs manquent, le prix remonte. La cause : on décide **aujourd’hui** avec le prix d’aujourd’hui, mais on vend **demain**. Les étudiants aussi connaissent ce cycle, quand tous choisissent la filière à la mode.
+
+?! Un gel tardif détruit 40 % des pommes d’une région. Un journaliste écrit : « Les agriculteurs profitent de la hausse des prix pour s’enrichir. » Discutez, en distinguant les producteurs touchés et les autres.
+> **Le mécanisme.** Le gel réduit l’offre. La courbe se déplace vers la gauche, le prix monte et la quantité vendue baisse.
+> **Les producteurs touchés.** Ils vendent plus cher, mais beaucoup moins. Celui qui a tout perdu ne profite de rien.
+> **Les producteurs épargnés.** Ils vendent la même quantité à un prix plus élevé : leur recette augmente.
+> **Conclusion.** Le total des recettes dépend de l’élasticité de la demande. Si elle est peu élastique, la recette totale peut augmenter, mais elle est très mal répartie. La phrase du journaliste est donc trop générale.
+
+= Offre : Quantité d’un bien que les vendeurs veulent vendre à chaque prix.
+= Coût marginal : Coût de production d’une unité de plus.
+= Court terme : Période pendant laquelle certains moyens de production ne peuvent pas changer.
+
+!retenir On produit tant que le prix couvre le coût de la dernière unité. Et l’offre est presque toujours plus lente que la demande.
+
+# Le rendez-vous | 2
+
+Sur la place, 60 vendeurs et 2 000 acheteurs. Aucun ne connaît les plans des autres. Pourtant, à midi, il ne reste ni montagne de pommes ni file désespérée. Quelqu’un a organisé un rendez-vous. Ce quelqu’un, c’est le prix.
+
+## L’équilibre
+
+%courbes Le marché des pommes à Valbrune :: kilos par samedi
+| Prix en euros le kilo | Demande | Offre |
+| 1 | 500 | 100 |
+| 1,5 | 400 | 200 |
+| 2 | 300 | 300 |
+| 2,5 | 200 | 400 |
+| 3 | 100 | 500 |
+! 2 :: équilibre
+
+À 2 €, les quantités sont égales : c’est le **prix d’équilibre**. Il n’est pas « juste » au sens moral. Il est simplement celui où plus personne n’a de raison de changer.
+
+- À 3 €, il reste 400 kilos sur les étals. Les vendeurs baissent leurs prix.
+- À 1 €, il manque 400 kilos. Les acheteurs se disputent, les prix montent.
+
+Dans la plupart des manuels, le prix est placé sur l’axe vertical et la quantité sur l’axe horizontal. Ici, c’est l’inverse, parce que nous partons du prix. La lecture est la même.
+
+## La méthode en quatre temps
+
+Un événement se produit. Ne sautez pas à la conclusion.
+
+1. **Qui est touché ?** Les acheteurs (demande) ou les vendeurs (offre) ?
+2. **Dans quel sens ?** Hausse ou baisse ?
+3. **Au prix ancien**, que se passe-t-il ? Excédent ou pénurie ?
+4. **Le nouvel équilibre** : que deviennent le prix **et** la quantité ?
+
+| Choc | Prix | Quantité |
+| La demande augmente | Hausse | Hausse |
+| La demande baisse | Baisse | Baisse |
+| L’offre augmente | Baisse | Hausse |
+| L’offre baisse | Hausse | Baisse |
+
+Si les deux courbes bougent ensemble, l’un des deux résultats devient incertain. La demande et l’offre de vélos électriques augmentent : la quantité monte à coup sûr, mais le prix dépend du mouvement le plus fort.
+
+? Une nouvelle machine rend les panneaux solaires moins chers à fabriquer, et tout le monde en veut. Que peut-on affirmer ?
++ La quantité vendue augmente ; pour le prix, on ne sait pas sans chiffres
+~ Le prix baisse, c’est certain
+~ Le prix monte, c’est certain
+> L’offre pousse le prix vers le bas, la demande vers le haut. Les deux poussent la quantité dans le même sens.
+
+## Calculer un équilibre
+
+Avec des droites, une addition suffit. Demande : 700 − 200 × prix. Offre : 200 × prix − 100. À l’équilibre, elles sont égales : 700 − 200p = 200p − 100, donc 800 = 400p et **p = 2 €**. La quantité est 700 − 400 = **300 kilos**. Le programme ne demande pas de mathématiques compliquées, mais comprendre ce petit calcul évite bien des erreurs.
+
+## Le prix, un messager
+
+Hayek donnait cet exemple. Une mine d’étain s’effondre à l’autre bout du monde. Personne ne prévient les fabricants de boîtes de conserve. Mais le prix de l’étain monte. Sans savoir pourquoi, ils en utilisent moins, cherchent un remplaçant, et l’étain va à ceux qui en ont le plus besoin. Le prix **informe**, **incite** et **répartit**.
+
+?! Demande de sacs : 9 000 − 100p. Offre : 200p − 3 000. 1. Trouvez l’équilibre. 2. Un film à succès augmente la demande de 1 500 sacs à chaque prix. Trouvez le nouvel équilibre. 3. Commentez avec la méthode en quatre temps.
+> **1.** 9 000 − 100p = 200p − 3 000, donc 12 000 = 300p et p = 40 €. Quantité : 9 000 − 4 000 = 5 000 sacs.
+> **2.** Nouvelle demande : 10 500 − 100p. 10 500 − 100p = 200p − 3 000, donc 13 500 = 300p et p = 45 €. Quantité : 10 500 − 4 500 = 6 000 sacs.
+> **3.** Les acheteurs sont touchés. La demande augmente. Au prix de 40 €, il manque 1 500 sacs. Le prix monte de 5 €, ce qui encourage les fabricants à produire 1 000 sacs de plus et décourage quelques acheteurs. La quantité finale augmente de 1 000, moins que les 1 500 demandés au départ.
+
+= Équilibre de marché : Situation où la quantité offerte est égale à la quantité demandée.
+= Excédent : Situation où l’offre dépasse la demande au prix pratiqué.
+= Toutes choses égales par ailleurs : Hypothèse qui consiste à ne faire varier qu’une seule cause à la fois.
+
+!retenir Qui ? Quel sens ? Que se passe-t-il à l’ancien prix ? Où est le nouvel équilibre ? Quatre questions, zéro panique.
+
+# Quand la loi fixe le prix | 2
+
+« Trop cher ! » crie la foule. Un élu monte sur une caisse : « Désormais, le kilo de pommes ne dépassera pas 1 € ! » Applaudissements. Le samedi suivant, les étals sont vides dès neuf heures. Et derrière l’église, un homme en long manteau vend des pommes à 4 €.
+
+## Le prix plafond
+
+Un **prix plafond** interdit de vendre plus cher. S’il est **au-dessus** de l’équilibre, il ne change rien. S’il est **en dessous**, il crée une pénurie. D’après le graphique du chapitre précédent, à 1 €, on demande 500 kilos et on en apporte 100.
+
+Qui obtient les 100 kilos ? Plus le prix, donc autre chose : la file d’attente, les amis, la chance, le marché noir.
+
+!exemple [Les loyers] Bloquer les loyers protège les locataires en place. À long terme, certains propriétaires vendent, entretiennent moins ou retirent leur logement. L’offre se réduit pour ceux qui arrivent. D’où la prudence des économistes, et l’idée d’accompagner l’encadrement par la construction. Dans une ville où quelques propriétaires dominent, l’encadrement peut aussi corriger un abus de pouvoir. Le contexte décide.
+
+## Le prix plancher
+
+Un **prix plancher** interdit de vendre moins cher. Au-dessus de l’équilibre, il crée un **excédent**. L’Europe agricole l’a vécu dans les années 1970 et 1980 : des prix garantis élevés, puis des montagnes de beurre et des lacs de lait que personne n’achetait.
+
+Le salaire minimum est un prix plancher particulier. Nous verrons au module 6 pourquoi ses effets sont plus discutés que ceux du beurre.
+
+| Mesure | Position | Conséquence |
+| Plafond sous l’équilibre | Prix trop bas | Pénurie |
+| Plafond au-dessus | Sans effet | Rien |
+| Plancher au-dessus de l’équilibre | Prix trop haut | Excédent |
+| Plancher en dessous | Sans effet | Rien |
+
+? L’équilibre est à 2 €. La loi interdit de vendre à plus de 3 €. Que se passe-t-il ?
++ Rien : le marché reste à 2 €
+~ Une pénurie
+~ Un excédent
+> Le plafond ne mord pas. Il ne gêne que si le prix voulait monter plus haut.
+
+## Taxer : qui paie vraiment ?
+
+L’État crée une taxe de 0,60 € par kilo de pommes, versée par les vendeurs. Les vendeurs paient-ils toute la taxe ? Non. Ils augmentent leur prix. Les acheteurs réduisent leurs achats. On se rencontre quelque part au milieu.
+
+Avec nos courbes, le client paie 2,30 € au lieu de 2 €. Le vendeur, après la taxe, garde 1,70 €. Chacun supporte 0,30 €. Et la quantité passe de 300 à 240 kilos.
+
+La règle générale : **la taxe pèse surtout sur celui qui peut le moins s’échapper**.
+
+- Demande rigide (tabac, essence) : l’acheteur paie presque tout.
+- Offre rigide (terrain, logement ancien) : le vendeur paie presque tout.
+
+Peu importe qui envoie le chèque à l’administration. C’est l’élasticité qui décide, pas le formulaire.
+
+## Subventionner
+
+Une **subvention** est une taxe à l’envers. L’aide se partage aussi. Une aide au logement versée à des étudiants, dans une ville où l’on manque de chambres, finit en partie dans la poche des propriétaires. Les loyers montent.
+
+?! Une commune hésite entre plafonner le prix de la cantine privée à 4 € (équilibre : 6 €) et verser 2 € par repas aux familles modestes. Comparez les deux mesures : effet sur les quantités, sur les bénéficiaires, sur le budget. Que recommandez-vous ?
+> **Le plafond.** Le prix baisse pour tous, même pour les familles aisées. Il ne coûte rien au budget. Mais la cantine perd de l’argent sur chaque repas : elle réduit l’offre ou la qualité. Risque de pénurie de places.
+> **L’aide ciblée.** Seules les familles modestes sont aidées. L’offre n’est pas découragée. En revanche, elle coûte au budget, et une partie peut être absorbée par une hausse du prix si l’offre est limitée.
+> **Recommandation.** L’aide ciblée atteint mieux son but. On peut l’accompagner d’une convention avec la cantine sur l’évolution du prix.
+
+= Prix plancher : Prix minimum fixé par la loi.
+= Incidence fiscale : Répartition réelle du poids d’un impôt entre acheteurs et vendeurs.
+= Marché noir : Échanges illégaux qui contournent un prix ou une interdiction.
+
+!retenir Un prix fixé par la loi ne supprime pas la rareté. Il change la façon de la répartir.
+
+# Le client part ou le client paie ? | 2
+
+Dans le même quartier, le même mois, deux commerçants ont augmenté leurs prix de 20 %. Karima a perdu la moitié de sa file. Le serrurier de garde, à deux heures du matin, n’a perdu personne. Le mot qui sépare leurs deux destins est l’élasticité.
+
+## Mesurer la réaction
+
+**Élasticité-prix = variation de la quantité en % ÷ variation du prix en %**
+
+Karima passe de 4 à 5 € (+ 25 %). Ses ventes tombent de 200 à 120 (− 40 %). Son élasticité est de − 40 ÷ 25 = **− 1,6**.
+
+| Valeur absolue | Nom | Une hausse du prix fait… |
+| Supérieure à 1 | Demande élastique | Baisser la recette |
+| Égale à 1 | Demande unitaire | Rien à la recette |
+| Inférieure à 1 | Demande peu élastique | Monter la recette |
+| Nulle | Demande rigide | Monter la recette d’autant |
+
+« Valeur absolue » signifie : sans le signe moins.
+
+%courbes La recette de Karima selon son prix :: euros par samedi
+| Prix | Recette |
+| 1 | 380 |
+| 2 | 640 |
+| 3 | 780 |
+| 4 | 800 |
+| 5 | 700 |
+| 6 | 480 |
+
+La recette monte, culmine près de 4 €, puis redescend. À gauche du sommet, la demande est peu élastique. À droite, elle est élastique. Sur une même courbe, l’élasticité change donc d’un point à l’autre.
+
+!attention Ce tableau reprend la demande du chapitre « Trois euros la gaufre ? », où l’on vend 140 gaufres à 5 €. L’exemple à 120 gaufres décrit un autre jour, plus pluvieux. Dans un sujet, utilisez toujours les chiffres du document, jamais ceux de votre mémoire.
+
+## Ce qui rend une demande élastique
+
+1. **L’existence de remplaçants.** Il y a mille goûters, mais une seule insuline.
+2. **La place dans le budget.** On remarque la hausse du loyer, pas celle du sel.
+3. **Le temps.** À court terme, on fait son plein. En dix ans, on change de voiture ou de ville.
+4. **Le caractère indispensable.** Le plaisir se reporte, le traitement médical non.
+5. **La précision du produit.** La demande de « nourriture » est rigide. La demande de la marque X est très élastique.
+
+? Un musée vide augmente son tarif de 10 % et perd 3 % de ses visiteurs. Que devient sa recette ?
++ Elle augmente d’environ 7 %
+~ Elle baisse de 3 %
+~ Elle ne change pas
+> 1,10 × 0,97 = 1,067. La demande est peu élastique : 0,3 en valeur absolue.
+
+## À quoi cela sert
+
+- **À l’entreprise** : fixer un prix. Les billets d’avion d’affaires sont chers, car le voyageur n’a pas le choix du jour. Le touriste, lui, est élastique : on lui fait un prix.
+- **À l’État** : choisir ce que l’on taxe. Le tabac, l’alcool et le carburant rapportent gros parce que leur demande est peu élastique.
+- **À la santé publique** : les jeunes fumeurs sont plus sensibles au prix que les anciens. Une taxe agit donc surtout sur les débuts.
+
+## Une bonne récolte peut ruiner
+
+La demande de blé est peu élastique : on ne mange pas trois fois plus de pain. Une récolte de + 10 % peut faire baisser le prix de 25 %. La recette tombe : 1,10 × 0,75 = 0,825. Les agriculteurs ont travaillé plus et gagnent 17,5 % de moins. On comprend pourquoi l’agriculture est aidée presque partout dans le monde.
+
+?! Une compagnie de cars vend 5 000 billets par mois à 20 €. L’élasticité-prix est de − 0,6 en semaine (3 000 billets) et de − 2,2 le week-end (2 000 billets). Elle envisage + 10 % en semaine et − 10 % le week-end. Calculez les effets sur les ventes et la recette. Faut-il le faire ?
+> **Semaine.** Quantité : − 0,6 × 10 % = − 6 %, soit 2 820 billets. Recette : 2 820 × 22 = 62 040 €, contre 60 000 €.
+> **Week-end.** Quantité : − 2,2 × (− 10 %) = + 22 %, soit 2 440 billets. Recette : 2 440 × 18 = 43 920 €, contre 40 000 €.
+> **Total.** 105 960 € contre 100 000 € : + 6 %.
+> **Décision.** Oui, si les cars du week-end ont assez de places libres. La compagnie fait payer davantage ceux qui n’ont pas le choix, ce qui peut choquer : il faut penser à l’image.
+
+= Demande élastique : Demande dont la quantité varie plus fortement que le prix, en pourcentage.
+= Demande rigide : Demande qui ne réagit pas, ou presque pas, au prix.
+= Discrimination par les prix : Vente du même service à des prix différents selon les clients.
+
+!retenir Plus il existe de portes de sortie, plus la demande est élastique. Le prix ne se fixe pas avec le cœur, mais avec l’élasticité.
+
+# Le revenu, le voisin et le soda | 2
+
+Mme Delcourt écrit trois phrases au tableau. « Honorine a gagné au loto. » « Le café a doublé de prix. » « L’État taxe les sodas. » Puis elle pose la craie. « Trois phrases, trois élasticités. Vous avez dix minutes. »
+
+## Quand le revenu change
+
+**Élasticité-revenu = variation de la quantité en % ÷ variation du revenu en %**
+
+| Valeur | Type de bien | Exemple |
+| Négative | Inférieur | Vêtements d’occasion subis, pâtes premier prix |
+| Entre 0 et 1 | Normal, de nécessité | Alimentation, électricité |
+| Supérieure à 1 | Supérieur, de luxe | Voyages, loisirs, restaurants |
+
+Ernst **Engel** avait remarqué en 1857 que les familles pauvres consacrent une part plus grande de leur budget à la nourriture. Une hausse de la TVA sur l’alimentation pèse donc davantage, en proportion, sur les plus modestes. On dit que cette taxe est **régressive**.
+
+## Quand le prix d’un autre change
+
+**Élasticité croisée = variation de la quantité du bien A en % ÷ variation du prix du bien B en %**
+
+- Positive : A et B sont **substituables**. Thé et café, train et avion.
+- Négative : A et B sont **complémentaires**. Imprimante et encre, voiture et essence.
+- Nulle : A et B s’ignorent. Miel et pneus.
+
+Les juges de la concurrence adorent cette mesure. Pour savoir si deux produits sont sur le même marché, ils se demandent : si l’un augmente de 5 à 10 %, les clients passent-ils à l’autre ?
+
+? Le prix des imprimantes baisse de 20 % et les ventes d’encre augmentent de 12 %. Que vaut l’élasticité croisée ?
++ − 0,6 : les biens sont complémentaires
+~ + 0,6 : les biens sont substituables
+~ − 1,7
+> 12 ÷ (− 20) = − 0,6. Les fabricants le savent : ils vendent l’imprimante presque à perte et se rattrapent sur l’encre.
+
+## Étude de cas : la taxe sur les boissons sucrées
+
+C’est l’une des questions posées au DCG en 2026. Construisons la réponse.
+
+**Pourquoi taxer ?** Le sucre en excès provoque diabète et obésité. Une partie du coût est payée par toute la société, à travers l’assurance maladie. C’est une externalité négative, et aussi un problème d’information : le buveur connaît mal le risque.
+
+**Comment la taxe agit-elle ?** Par deux chemins.
+
+%flux Les deux effets de la taxe : La taxe renchérit la boisson > Les clients en achètent moins > Les fabricants réduisent le sucre pour payer moins de taxe > La consommation de sucre baisse
+
+Le second chemin est souvent le plus efficace. En France, le barème dépend de la teneur en sucre. Il a été renforcé en 2025 : plus il y a de sucre, plus la taxe est élevée. Le fabricant a donc intérêt à changer sa recette.
+
+**Quelles limites ?**
+
+- Si la demande est peu élastique, la consommation baisse peu. La taxe rapporte, mais soigne mal.
+- Les clients peuvent se reporter sur des jus ou des gâteaux tout aussi sucrés.
+- La taxe pèse davantage sur les ménages modestes, en proportion de leur budget.
+- Près d’une frontière, on fait ses courses de l’autre côté.
+
+**Que conclure ?** La taxe est utile si elle est assez forte, liée à la quantité de sucre et accompagnée d’informations et de solutions de remplacement, comme des fontaines d’eau dans les écoles.
+
+!attention Il existe un dilemme caché. Une taxe qui **réussit** à changer les comportements rapporte peu. Une taxe qui rapporte beaucoup change peu les comportements. L’État doit savoir ce qu’il cherche.
+
+?! Avant la taxe, un soda se vend 2 € et 1 million de bouteilles partent chaque mois. L’élasticité-prix est de − 1,2. Une taxe fait monter le prix de 0,20 €. Calculez la nouvelle quantité et la recette fiscale si la taxe est entièrement répercutée. Commentez.
+> **Hausse du prix.** 0,20 ÷ 2 = + 10 %.
+> **Quantité.** − 1,2 × 10 % = − 12 %, soit 880 000 bouteilles.
+> **Recette fiscale.** 880 000 × 0,20 = 176 000 € par mois.
+> **Commentaire.** La baisse de 12 % est réelle. La recette est inférieure aux 200 000 € d’un calcul naïf, car la consommation a reculé. Si les clients se reportent sur d’autres produits sucrés, l’effet sur la santé sera plus faible que l’effet sur les sodas.
+
+= Élasticité-revenu : Réaction de la quantité demandée à une variation du revenu, en pourcentage.
+= Élasticité croisée : Réaction de la demande d’un bien à la variation du prix d’un autre bien.
+= Taxe comportementale : Taxe destinée à décourager un comportement nuisible.
+= Impôt régressif : Impôt qui pèse davantage, en proportion, sur les revenus modestes.
+
+!retenir Trois élasticités : son propre prix, le revenu, le prix du voisin. Le signe dit la relation, la valeur dit la force.
+
+# Cinq doigts | 2
+
+« Concurrence parfaite », dit Solal en montrant le marché. Mme Delcourt lève une main et baisse un doigt à chaque question. À la cinquième, il ne reste qu’un poing. « Voilà la concurrence parfaite, dit-elle. Elle tient dans la main, et nulle part ailleurs. »
+
+## Les cinq conditions
+
+| Condition | Ce qu’elle exige | À Valbrune ? |
+| Atomicité | Beaucoup d’acheteurs et de vendeurs, tous petits | Oui pour les pommes, non pour les gaufres |
+| Homogénéité | Des produits identiques, seul le prix compte | Non : chaque miel a son goût |
+| Transparence | Prix et qualités connus de tous, sans frais | En partie : les prix sont affichés, pas la qualité |
+| Libre entrée et sortie | Pas de barrière légale, technique ou financière | Non : douze emplacements seulement |
+| Mobilité des facteurs | Travail et capital passent sans délai d’une activité à l’autre | Non : Tomasz ne devient pas apiculteur en un jour |
+
+Certains auteurs distinguent la concurrence **pure** (atomicité, homogénéité, libre entrée) et la concurrence **parfaite**, qui ajoute transparence et mobilité.
+
+## Subir le prix
+
+Dans ce monde, un vendeur isolé est **preneur de prix** (price taker). S’il demande un centime de plus, il ne vend rien. S’il demande moins, il se prive pour rien, puisqu’il peut tout vendre au prix du marché. Son seul choix : la **quantité**. Il produit jusqu’à ce que son coût marginal atteigne le prix.
+
+Celui qui a un peu de pouvoir devient **faiseur de prix** (price maker). Il choisit un couple : ce prix-là, pour cette quantité-là.
+
+? Parmi ces vendeurs, lequel est le plus proche du preneur de prix ?
++ Un céréalier qui vend du blé standard sur le marché mondial
+~ Un fabricant de téléphones de luxe
+~ L’unique médecin de la vallée
+> Le blé d’une qualité donnée est identique partout, les vendeurs sont très nombreux, le prix est affiché en continu.
+
+## Le profit qui fond
+
+Que se passe-t-il à long terme ? Un vendeur gagne très bien sa vie. D’autres arrivent, puisque l’entrée est libre. L’offre augmente, le prix baisse. Le mouvement s’arrête quand le profit exceptionnel a disparu. Il reste de quoi payer les salariés, les machines et une rémunération normale du capital. Rien de plus.
+
+%flux Le profit attire et disparaît : Un profit élevé > De nouveaux vendeurs entrent > L’offre augmente > Le prix baisse > Le profit revient à la normale
+
+## Pourquoi étudier un marché qui n’existe pas ?
+
+Le physicien étudie la chute **sans air**. Personne ne vit sans air. Mais la chute sans air révèle la gravité, et permet ensuite de comprendre la plume. La concurrence parfaite joue le même rôle. C’est une **règle graduée**. On mesure l’écart entre elle et le réel, puis on se demande d’où vient cet écart.
+
+Quelques marchés s’en approchent : certaines matières premières, le marché des changes, des titres très échangés.
+
+## Le numérique, ami ou ennemi ?
+
+| Il rapproche de la concurrence parfaite | Il en éloigne |
+| Les comparateurs de prix rendent le marché transparent | Un moteur ou une boutique domine et choisit ce que l’on voit |
+| Un artisan vend dans le monde entier | Chaque client reçoit un prix différent, calculé pour lui |
+| Il est facile de créer un site | Les utilisateurs attirent les utilisateurs : le premier garde tout |
+
+Ce dernier point s’appelle l’**effet de réseau**. Une messagerie vaut d’autant plus que vos amis l’utilisent. Le deuxième, même meilleur, reste seul dans une pièce vide.
+
+?! Le marché du taxi, avant les applications : nombre de licences limité, tarifs fixés par l’administration, qualité inconnue avant de monter. Après les applications : beaucoup de chauffeurs, notes des clients, prix qui varie, deux ou trois plateformes. Reprenez les cinq conditions et montrez ce qui s’est amélioré et ce qui s’est dégradé.
+> **Atomicité.** Plus de chauffeurs, mais ils dépendent de quelques plateformes : la concentration s’est déplacée.
+> **Homogénéité.** Le trajet reste comparable ; les gammes de véhicules le différencient un peu.
+> **Transparence.** Nette amélioration : prix connu d’avance, notes, trajet suivi. Mais le calcul du prix est opaque.
+> **Libre entrée.** Plus facile pour les chauffeurs. Difficile pour une nouvelle plateforme, à cause de l’effet de réseau.
+> **Mobilité.** Améliorée : un chauffeur peut travailler pour plusieurs applications.
+> **Bilan.** Le marché des **courses** est devenu plus concurrentiel, celui des **plateformes** ne l’est pas.
+
+= Homogénéité : Caractère de produits identiques aux yeux des acheteurs.
+= Preneur de prix : Vendeur ou acheteur trop petit pour influencer le prix du marché.
+= Faiseur de prix : Vendeur qui dispose d’un pouvoir pour choisir son prix.
+= Effet de réseau : Hausse de la valeur d’un service quand le nombre d’utilisateurs augmente.
+
+!retenir Atomicité, homogénéité, transparence, libre entrée, mobilité. Le modèle sert à mesurer l’écart, pas à décrire la place du marché.
+# Personne ne peut faire mieux sans… | 2
+
+Dix gaufres, deux enfants. L’un en a neuf, l’autre une. « C’est optimal », annonce Mme Delcourt. Les deux enfants la regardent. L’un sourit, l’autre pas du tout. Il faut maintenant expliquer pourquoi elle a raison, et pourquoi le second enfant n’a pas tort.
+
+## L’optimum de Pareto
+
+Une situation est **optimale au sens de Pareto** si l’on ne peut plus améliorer le sort d’une personne sans détériorer celui d’une autre. Vilfredo **Pareto** écrit au début du 20e siècle. Son critère traque le **gaspillage**, pas l’injustice.
+
+| Partage de 10 gaufres | Optimal ? | Équitable ? |
+| 5 et 5 | Oui | Oui |
+| 9 et 1 | Oui | Non |
+| 4 et 4, deux jetées | Non : on peut donner les deux dernières | Oui |
+
+Il existe donc une infinité d’optimums. Pour choisir entre eux, il faut une idée de la justice. Et cela, la courbe ne la donne pas.
+
+? Un échange volontaire a lieu : Mathurin donne un pot de miel contre une chaise. Que peut-on dire ?
++ C’est une amélioration au sens de Pareto : les deux y gagnent, sinon ils n’échangeraient pas
+~ C’est forcément injuste
+~ L’un gagne exactement ce que l’autre perd
+> L’échange n’est pas un gâteau à partager. Il crée de la satisfaction des deux côtés, si personne n’est trompé.
+
+## Walras et l’équilibre général
+
+Les marchés se tiennent par la main. Le pétrole monte, le transport monte, les légumes montent, les ménages réduisent les restaurants, les serveurs perdent des heures. En 1874, Léon **Walras** essaie de décrire **tous** les marchés à la fois. C’est l’**équilibre général**.
+
+Il imagine un crieur de prix, le **commissaire-priseur**. Il annonce une liste de prix. Chacun dit ce qu’il achèterait et vendrait. Si les quantités ne correspondent pas, il corrige, et recommence. L’échange n’a lieu qu’au moment où tout s’équilibre. On appelle cela le **tâtonnement**.
+
+Dans les années 1950, Kenneth **Arrow** et Gérard **Debreu** démontrent qu’un tel équilibre existe, sous des hypothèses très exigeantes. Et qu’il est un optimum de Pareto. Le résultat est magnifique. Il est aussi fragile : enlevez une hypothèse, et il tombe.
+
+## Pourquoi cela compte
+
+Ce raisonnement donne le fil des chapitres suivants. **Si** les conditions sont réunies, le marché évite tout gaspillage. **Donc**, chaque condition qui manque ouvre une raison possible d’intervenir :
+
+- pas assez de vendeurs : concurrence imparfaite ;
+- effets sur les autres : externalités ;
+- biens que l’on ne peut pas faire payer : biens collectifs ;
+- information cachée : asymétries.
+
+« Possible » est le mot important. L’État peut aussi se tromper, coûter cher ou être capturé par des intérêts privés.
+
+## Schumpeter tape du poing
+
+Joseph **Schumpeter** publie en 1942 « Capitalisme, socialisme et démocratie ». Pour lui, juger le capitalisme sur la concurrence parfaite, c’est juger un film sur une photo. Ce qui compte, c’est le **mouvement**.
+
+- L’**entrepreneur** brise la routine : nouveau produit, nouveau procédé, nouveau marché, nouvelle matière, nouvelle organisation.
+- Il obtient un **monopole temporaire** et un profit élevé.
+- Les imitateurs arrivent, le profit disparaît, une autre nouveauté balaie tout.
+
+C’est la **destruction créatrice**. La vraie concurrence ne vient pas du voisin qui vend un centime moins cher. Elle vient de l’inventeur qui rend votre produit inutile. L’appareil photo argentique n’a pas été battu par un meilleur appareil argentique.
+
+| | Concurrence parfaite | Schumpeter |
+| Regard | Statique, à un instant | Dynamique, dans le temps |
+| Profit élevé | Signe d’un défaut | Récompense de l’innovation |
+| Monopole | Toujours nuisible | Parfois utile, s’il est temporaire |
+| Danger | Le pouvoir de marché | L’absence d’innovation |
+
+?! « Un laboratoire obtient un brevet de vingt ans sur un médicament et le vend très cher. » Analysez avec l’optimum de Pareto, puis avec Schumpeter. Comment les politiques publiques concilient-elles les deux ?
+> **Regard de l’optimum.** Le prix est bien plus élevé que le coût de fabrication d’une boîte. Des malades ne peuvent pas acheter alors que produire une boîte de plus coûterait peu. Il y a un gaspillage social.
+> **Regard de Schumpeter.** Sans brevet, les copieurs arrivent aussitôt et personne ne finance dix ans de recherche. Le monopole temporaire est le prix de l’innovation future.
+> **Conciliation.** Le brevet a une durée limitée. Ensuite, les génériques font baisser le prix. L’assurance maladie négocie les prix et rembourse les patients. La recherche publique finance les découvertes de base. En cas de crise sanitaire, la licence obligatoire permet de produire sans l’accord du laboratoire.
+
+= Optimum de Pareto : Situation où l’on ne peut améliorer le sort d’un agent sans détériorer celui d’un autre.
+= Équilibre général : Équilibre de tous les marchés en même temps.
+= Tâtonnement : Ajustement progressif des prix jusqu’à l’équilibre, imaginé par Walras.
+= Destruction créatrice : Remplacement continu des anciennes activités par des innovations.
+
+!retenir Pareto chasse le gaspillage, pas l’injustice. Schumpeter rappelle qu’un marché se juge dans le temps, pas sur une photo.
+
+# Seule au bout de la place | 2
+
+Karima est l’unique vendeuse de gaufres. Un jour, sans rien dire, elle ajoute 50 centimes. Rien ne se passe. La semaine suivante, encore 50. Une cliente soupire, et paie. « C’est donc cela, le pouvoir », pense Karima en saupoudrant le sucre.
+
+## Quatre origines
+
+| Monopole | D’où vient-il ? | Exemple |
+| Naturel | Des coûts fixes énormes : un seul réseau suffit | Rails, lignes à haute tension, eau |
+| Légal | La loi l’accorde | Brevet, certains jeux |
+| D’innovation | On est le premier | Un nouveau logiciel |
+| De ressource | On possède la matière | Une mine rare |
+
+## Moins et plus cher
+
+Le monopole ne peut pas tout imposer : la demande existe toujours. S’il monte le prix, il vend moins. Il cherche donc le couple prix-quantité qui rapporte le plus.
+
+Reprenons les gaufres. Chacune coûte 1 € à fabriquer.
+
+| Prix | Quantité | Recette | Coût | Bénéfice |
+| 1 € | 380 | 380 € | 380 € | 0 € |
+| 2 € | 320 | 640 € | 320 € | 320 € |
+| 3 € | 260 | 780 € | 260 € | 520 € |
+| **4 €** | **200** | **800 €** | **200 €** | **600 €** |
+| 5 € | 140 | 700 € | 140 € | 560 € |
+
+En concurrence parfaite, le prix tomberait à 1 € et l’on mangerait 380 gaufres. Seule, Karima choisit **4 €** et n’en vend que **200**.
+
+Que perd la société ? Pas les 3 € payés en plus : ils passent d’une poche à l’autre. La vraie perte, ce sont les **180 gaufres** que des clients auraient voulu payer plus que leur coût et qui n’existent pas. Les économistes parlent de **perte sèche**.
+
+? Pourquoi le transfert de 3 € par gaufre n’est-il pas une « perte sèche » ?
++ Il passe du client à Karima : il change de poche, il ne disparaît pas
+~ Parce que Karima est sympathique
+~ Parce que l’État le récupère
+> On peut trouver ce transfert injuste. C’est une question de répartition. La perte sèche mesure ce que **personne** ne reçoit.
+
+## Des prix sur mesure
+
+Un vendeur puissant peut faire mieux encore : un prix par client. C’est la **discrimination par les prix**.
+
+- Tarif étudiant, tarif senior, heures creuses.
+- Plus on achète, moins l’unité coûte.
+- Un prix calculé par un logiciel selon votre heure, votre lieu, votre historique.
+
+Elle peut être utile : sans tarif réduit, l’étudiant n’irait pas au théâtre. Elle peut aussi vider les poches des moins informés.
+
+## Que faire d’un monopole naturel ?
+
+Mettre deux réseaux d’eau côte à côte serait stupide. Trois solutions existent.
+
+1. **L’entreprise publique** : l’État possède et fixe le prix.
+2. **La régulation** : une entreprise privée, un prix contrôlé par une autorité indépendante. La difficulté : l’entreprise connaît mieux ses coûts que son gardien.
+3. **Séparer** : le réseau reste unique, mais plusieurs entreprises l’utilisent en payant un péage. C’est le choix européen pour l’électricité, le gaz, les télécoms et le train.
+
+!exemple [Le rail] En France, les voies appartiennent à un gestionnaire public unique. Depuis décembre 2021, des trains d’une compagnie italienne roulent aussi entre Paris et Lyon, et paient un péage. Résultat : plus de trains et des billets souvent moins chers sur cette ligne. La question qui reste : qui voudra des petites lignes, moins rentables ?
+
+?! La seule piscine d’une vallée appartient à un opérateur privé. Demande annuelle : à 6 €, 40 000 entrées ; à 8 €, 30 000 ; à 10 €, 20 000 ; à 12 €, 10 000. Une entrée de plus coûte 2 €. Les coûts fixes sont de 130 000 €. 1. Quel prix choisira l’opérateur ? 2. Quel est son résultat ? 3. La commune veut 40 000 entrées. Que peut-elle proposer ?
+> **1. Marge avant coûts fixes.** À 6 € : 40 000 × 4 = 160 000. À 8 € : 30 000 × 6 = 180 000. À 10 € : 20 000 × 8 = 160 000. À 12 € : 10 000 × 10 = 100 000. L’opérateur choisit 8 €.
+> **2. Résultat.** 180 000 − 130 000 = 50 000 €.
+> **3. Proposition.** Fixer le prix à 6 € laisse 30 000 € de résultat : l’opérateur ne perd pas d’argent. La commune peut l’écrire dans le contrat de concession, ou verser une compensation de 20 000 € pour rendre l’offre acceptable. Le gain social : 10 000 baigneurs de plus.
+
+= Monopole naturel : Situation où une seule entreprise produit à un coût plus faible que plusieurs, à cause de coûts fixes élevés.
+= Perte sèche : Gain qui disparaît pour tout le monde quand un marché produit trop peu ou trop.
+= Pouvoir de marché : Capacité d’une entreprise à fixer un prix au-dessus de son coût marginal.
+
+!retenir Le monopole vend moins et plus cher. Ce qui se perd vraiment, ce sont les échanges qui n’ont pas lieu.
+
+# Trois opérateurs et un silence | 2
+
+Le lundi, l’opérateur A baisse son forfait de 2 €. Le mardi, B baisse de 2 €. Le mercredi, C baisse de 2 €. Le jeudi, chacun a les mêmes clients qu’avant, et moins d’argent. Le vendredi, plus personne ne baisse rien. Le silence du vendredi est ce qu’il y a de plus intéressant.
+
+## Un marché où l’on se regarde
+
+Un **oligopole** compte quelques vendeurs. Chacun est assez gros pour que ses décisions touchent les autres. On ne choisit donc plus **son** prix. On choisit son prix **en devinant la réaction** du voisin.
+
+Trois modèles célèbres décrivent la bataille.
+
+| Modèle | On se bat sur… | Résultat |
+| Cournot, 1838 | Les quantités, en même temps | Prix entre monopole et concurrence |
+| Bertrand, 1883 | Les prix | Avec deux vendeurs identiques, le prix tombe au coût |
+| Stackelberg, 1934 | Les quantités, l’un après l’autre | Celui qui joue le premier gagne plus |
+
+Le programme ne demande pas les calculs. Retenez l’idée : le résultat dépend de **l’arme** utilisée et de **l’ordre** des coups.
+
+## Le dilemme du prisonnier
+
+Deux loueurs de vélos se partagent la gare. Chacun peut tenir le prix haut ou le casser. Voici leurs bénéfices mensuels, en milliers d’euros, le premier nombre pour A et le second pour B.
+
+| | B tient le prix | B casse le prix |
+| A tient le prix | 10 et 10 | 2 et 14 |
+| A casse le prix | 14 et 2 | 5 et 5 |
+
+Mettez-vous à la place de A.
+
+- Si B tient, je gagne 10 en tenant, 14 en cassant. **Je casse.**
+- Si B casse, je gagne 2 en tenant, 5 en cassant. **Je casse.**
+
+Quoi que fasse B, A a intérêt à casser. B raisonne de même. Ils finissent à 5 et 5, alors qu’ils auraient pu avoir 10 et 10. Chacun a été rationnel, et le résultat est mauvais pour les deux. On parle d’**équilibre de Nash** : personne n’a intérêt à changer **seul** de choix.
+
+Ce petit tableau explique aussi la course aux armements, la surpêche et la pollution.
+
+? Pourquoi un cartel est-il difficile à maintenir ?
++ Chaque membre gagne à tricher pendant que les autres respectent l’accord
+~ Les membres ne parlent pas la même langue
+~ Les clients préfèrent payer cher
+> L’accord est mauvais pour les clients, mais il est fragile. La triche, puis la dénonciation, le font souvent éclater.
+
+## Comment tient-on quand même ?
+
+Si le jeu se répète chaque mois, la confiance peut naître : « Si tu casses, je casse. » D’autres ruses existent.
+
+- Le **prix directeur** : le plus gros bouge, les autres suivent, sans un mot.
+- La promesse « remboursé si vous trouvez moins cher », qui avertit les rivaux qu’une baisse sera aussitôt copiée.
+- L’**entente secrète**, avec réunions et tableaux. Elle est interdite et lourdement punie.
+
+Les autorités ont une arme redoutable : la **clémence**. Le premier membre du cartel qui avoue peut échapper à l’amende. Voilà un dilemme du prisonnier retourné contre les prisonniers.
+
+## La guerre sans les prix
+
+Quand les prix sont dangereux, on se bat autrement : publicité, points de fidélité, durée des engagements, nouveaux services. Les grandes marques de sodas dépensent des fortunes pour ne presque rien changer à leurs parts de marché. Si l’une s’arrêtait seule, elle perdrait.
+
+?! Deux supermarchés, Alpha et Bêta, envisagent d’ouvrir le dimanche. Fermés tous les deux : 100 et 100. Un seul ouvert : 130 pour lui, 80 pour l’autre. Ouverts tous les deux : 95 et 95. 1. Dressez le tableau des gains. 2. Que va-t-il se passer ? 3. Que changerait une loi qui interdit l’ouverture ?
+> **1. Tableau (Alpha puis Bêta).** Fermé et fermé : 100 et 100. Ouvert et fermé : 130 et 80. Fermé et ouvert : 80 et 130. Ouvert et ouvert : 95 et 95.
+> **2. Résultat.** Si Bêta est fermé, Alpha gagne plus en ouvrant (130 contre 100). Si Bêta est ouvert, Alpha gagne plus en ouvrant (95 contre 80). Les deux ouvrent et obtiennent 95 chacun, moins qu’en restant fermés.
+> **3. La loi.** Elle leur garantit 100 et 100. Les deux magasins peuvent donc y être favorables. Mais il faut aussi compter les clients, qui perdent un service, et les salariés, partagés entre le repos et un salaire majoré.
+
+= Interdépendance stratégique : Situation où le résultat de chacun dépend aussi des décisions des autres.
+= Dilemme du prisonnier : Situation où l’intérêt de chacun conduit à un mauvais résultat pour tous.
+= Équilibre de Nash : Situation où personne n’a intérêt à changer seul de décision.
+= Programme de clémence : Réduction ou suppression de l’amende pour le membre d’une entente qui la dénonce.
+
+!retenir En oligopole, on joue contre quelqu’un, pas contre un prix. La tentation de s’entendre est forte, celle de tricher aussi.
+
+# Six coiffeurs et leurs plantes vertes | 2
+
+Rue Haute, six coiffeurs. Le premier passe du jazz. Le deuxième offre le café. Le troisième coiffe aussi les chiens, dans une autre pièce. Aucun n’est seul, aucun n’est pareil. Leurs prix vont de 18 à 55 €. Dans un monde de concurrence parfaite, cinq auraient fermé.
+
+## Un petit monopole chacun
+
+La **concurrence monopolistique** a été décrite en 1933 par Edward **Chamberlin**, et presque en même temps par Joan **Robinson**. Le nom semble contradictoire, et c’est voulu.
+
+- **Monopole**, car personne d’autre n’offre exactement **mon** produit.
+- **Concurrence**, car beaucoup offrent quelque chose de proche, et l’entrée est libre.
+
+C’est la forme la plus répandue autour de vous : restaurants, vêtements, cabinets comptables, boulangeries.
+
+## Se différencier
+
+| Différenciation | On se distingue par… | Exemple |
+| Horizontale | Un goût, sans que l’un soit meilleur | Miel de lavande ou de sapin |
+| Verticale | Une qualité que tout le monde reconnaît | Un sac réparable à vie |
+| Par l’image | Une marque, une histoire | Le petit crocodile sur le polo |
+| Par le lieu | La proximité | La seule boulangerie du quartier |
+
+Plus on est unique, moins la demande est élastique. La différenciation est donc une fabrique de **pouvoir de prix**.
+
+? Une marque de sacs dépense beaucoup pour raconter son histoire. Quel effet cherche-t-elle sur l’élasticité de la demande ?
++ La rendre moins élastique : le client accepte plus facilement une hausse de prix
+~ La rendre plus élastique
+~ Aucun effet
+> Si le client pense qu’il n’existe pas de vrai remplaçant, il part moins vite.
+
+## Le profit qui s’évapore encore
+
+À court terme, un coiffeur original gagne bien sa vie. Mais l’entrée est libre. On le copie, un septième salon ouvre, les clients se partagent. À long terme, le profit exceptionnel disparaît, comme en concurrence parfaite. Avec deux différences :
+
+1. Le prix reste au-dessus du coût marginal.
+2. Il y a trop de fauteuils : chaque salon tourne en dessous de sa pleine capacité. Aux heures creuses, on arrose les plantes.
+
+Est-ce un gaspillage ? Oui, disent les uns : moins de salons suffiraient. Non, disent les autres : c’est le **prix de la variété**. Qui voudrait vivre dans une ville avec un seul restaurant, une seule robe et une seule chanson ?
+
+## La publicité, utile ou nuisible ?
+
+| Pour | Contre |
+| Elle informe : prix, nouveautés, adresses | Elle persuade sans informer |
+| Elle finance des journaux et des services gratuits | Son coût est dans le prix du produit |
+| Une grosse campagne signale que l’entreprise croit à son produit | Elle élève une barrière pour les nouveaux |
+
+?! Honorine compare deux pharmacies. La première vend un antidouleur de marque à 3,80 €. La seconde vend le même composant, au même dosage, sans marque, à 1,90 €. Beaucoup de clients achètent la marque. Expliquez en trois idées, et proposez une mesure publique.
+> **1. La différenciation par l’image.** La marque rassure et réduit l’élasticité de la demande.
+> **2. L’asymétrie d’information.** Le client ne sait pas toujours que le composant est identique. Il prend le prix pour un signe de qualité.
+> **3. Le petit enjeu.** L’économie de 1,90 € ne vaut pas, pour certains, le temps de se renseigner.
+> **Mesure publique.** Afficher le nom du composant en gros sur la boîte, ou permettre au pharmacien de proposer l’équivalent. On corrige l’information au lieu de bloquer le prix.
+
+= Concurrence monopolistique : Marché avec de nombreux vendeurs aux produits différents mais proches, et une entrée libre.
+= Différenciation horizontale : Différence de goût ou de style, sans classement de qualité.
+= Différenciation verticale : Différence de qualité reconnue par tous les clients.
+
+!retenir Être un peu unique donne un peu de pouvoir. L’imitation le reprend. La variété a un prix, et beaucoup acceptent de le payer.
+
+# La porte ouverte | 2
+
+Une seule compagnie de cars relie Valbrune à Lyon. Solal s’attend à payer cher. Le billet est à 9 €. Il interroge la directrice : « Vous êtes seule, pourquoi si peu ? » Elle montre la rue par la fenêtre. « Parce que là-bas, il y a un loueur de cars. »
+
+## La menace suffit
+
+En 1982, William **Baumol**, John Panzar et Robert Willig bousculent l’économie de la concurrence. Leur question n’est plus « combien de vendeurs ? », mais « **est-il facile d’entrer et de sortir ?** »
+
+Un marché est **contestable** si :
+
+1. l’entrée est libre : pas de licence rare, pas de technique secrète ;
+2. la sortie est **sans perte** : on récupère sa mise en partant ;
+3. l’entrant peut agir plus vite que l’entreprise en place ne baisse ses prix.
+
+Dans ce cas, un concurrent peut arriver, prendre les clients pendant que les prix sont élevés, puis repartir. On parle de **concurrence éclair**. Pour l’éviter, l’entreprise en place se tient sage, même seule.
+
+## Le rôle des coûts irrécupérables
+
+Tout tient à un mot du premier module : **irrécupérable**.
+
+| Activité | Mise de départ | Peut-on la récupérer ? | Contestable ? |
+| Ligne de cars | Des cars loués | Oui | Plutôt oui |
+| Ligne de train à grande vitesse | Des trains sur mesure, des années de tests | En partie | Difficilement |
+| Mine | Le forage | Non | Non |
+| Application mobile | Un an de développement, une campagne de publicité | Non pour la publicité | Moins qu’il n’y paraît |
+
+? Quel coût rend un marché peu contestable ?
++ Une campagne de publicité de 20 millions d’euros, perdue si l’on part
+~ Un camion que l’on peut revendre
+~ Un bureau loué au mois
+> L’argent dépensé en publicité ne revient jamais. L’entrant hésite, et l’entreprise en place dort tranquille.
+
+## Ce que cela change pour l’État
+
+La théorie a inspiré beaucoup de réformes. Au lieu de compter les entreprises ou de contrôler les prix, on **ouvre les portes** : supprimer des licences inutiles, obliger le propriétaire d’un réseau à le partager, permettre de garder son numéro de téléphone en changeant d’opérateur, interdire les frais de résiliation excessifs.
+
+Les compagnies aériennes américaines, déréglementées en 1978, ont servi de test. Les prix ont baissé sur beaucoup de lignes. Mais les créneaux des grands aéroports sont restés rares, et les compagnies en place ont baissé leurs prix **juste** le temps de chasser l’intrus. Un avion se déplace, un créneau à 8 heures du matin, non.
+
+## Trois critiques
+
+- En pratique, l’entreprise en place réagit en quelques heures : le prix change sur son site avant que l’entrant ait garé son car.
+- Les barrières invisibles sont nombreuses : réputation, données, fidélité, effet de réseau.
+- La menace d’un géant voisin n’a pas le même effet que celle d’un petit nouveau.
+
+?! Le marché des moteurs de recherche est dominé par une seule entreprise. Elle affirme : « La concurrence est à un clic. » Discutez avec la théorie des marchés contestables.
+> **L’argument de l’entreprise.** Changer de moteur est gratuit et immédiat pour l’utilisateur. L’entrée semble libre, donc la menace serait permanente.
+> **Les obstacles à l’entrée.** Il faut des centres de données géants, des années de recherches enregistrées pour améliorer les résultats, et une place par défaut sur les téléphones. Ces dépenses sont en grande partie irrécupérables.
+> **Les faits.** La justice européenne a confirmé en 2026 une amende de 4,125 milliards d’euros contre Google pour avoir imposé son moteur sur les téléphones Android. Si le clic suffisait, ces contrats auraient été inutiles.
+> **Conclusion.** Le marché est peu contestable. L’arrivée de l’intelligence artificielle, qui répond sans moteur, peut toutefois changer la donne : la menace vient d’une innovation, comme chez Schumpeter.
+
+= Barrière à l’entrée : Obstacle qui empêche ou retarde l’arrivée de nouveaux concurrents.
+= Théorie des marchés contestables : Idée de Baumol selon laquelle la menace d’entrée suffit à discipliner une entreprise seule.
+= Déréglementation des transports : Ouverture des lignes à de nouveaux transporteurs, comme pour l’avion aux États-Unis en 1978.
+
+!retenir Ce qui discipline une entreprise, ce n’est pas le nombre de voisins. C’est la facilité avec laquelle quelqu’un peut arriver, et repartir.
+
+# L’arbitre siffle | 2
+
+Le 2 juillet 2026, à Luxembourg, la Cour de justice rend une décision attendue depuis huit ans. Google paiera 4,125 milliards d’euros. À Valbrune, Karima lit l’article, puis regarde son stand, seule au bout de la place. « Je risque quelque chose, moi ? » Non, Karima. Être seule n’est pas interdit.
+
+## Protéger le jeu, pas les joueurs
+
+La **politique de la concurrence** n’aide pas les petits contre les grands. Elle protège le fonctionnement du marché : des prix raisonnables, du choix, de l’innovation.
+
+| Niveau | Qui agit ? |
+| Français | L’**Autorité de la concurrence**, autorité administrative indépendante ; la direction de la concurrence du ministère de l’Économie pour les affaires locales |
+| Européen | La **Commission européenne**, sous le contrôle du Tribunal et de la Cour de justice, dont le siège est à Luxembourg |
+
+Le niveau européen s’applique quand le commerce entre pays de l’Union peut être touché.
+
+## Les ententes
+
+L’article 101 du traité sur le fonctionnement de l’Union européenne interdit les accords qui faussent la concurrence.
+
+- Entre **concurrents** (entente horizontale) : fixer les prix, se partager les régions, truquer un appel d’offres.
+- Entre un fabricant et son **distributeur** (entente verticale) : imposer un prix de revente minimum.
+
+Tout accord n’est pas mauvais. Deux constructeurs qui partagent une recherche sur les batteries peuvent être autorisés, si les clients en profitent.
+
+## L’abus de position dominante
+
+L’article 102 ne punit pas la domination, mais son **abus**. Le raisonnement comporte trois étapes :
+
+1. **Définir le marché.** Karima domine-t-elle « les gaufres », ou est-elle toute petite sur « les goûters » ? L’élasticité croisée aide à répondre.
+2. **Vérifier la domination.** Part de marché, barrières, dépendance des clients. Au-dessus de 50 %, elle est en général présumée.
+3. **Trouver l’abus.** Prix en dessous des coûts pour tuer un rival, vente liée, refus d’accès à une installation indispensable, clauses d’exclusivité.
+
+? Un géant vend une imprimante et oblige l’acheteur à prendre aussi son papier. Quel est l’abus possible ?
++ La vente liée
+~ L’entente
+~ L’aide d’État
+> Il est seul à décider : ce n’est pas une entente. Il utilise sa force sur un marché pour en conquérir un autre.
+
+## L’affaire Android, pas à pas
+
+%flux Huit ans de procédure : Décision de la Commission, juillet 2018, 4,34 milliards > Tribunal, septembre 2022, 4,125 milliards > Cour de justice, juillet 2026, confirmation
+
+La Commission reprochait trois pratiques : obliger les fabricants à installer le moteur et le navigateur pour obtenir la boutique d’applications ; leur interdire de vendre des versions modifiées d’Android ; payer certains pour n’installer aucun moteur rival. Le Tribunal a écarté la troisième et réduit l’amende.
+
+## Agir avant : le DMA
+
+Le règlement sur les **marchés numériques** (Digital Markets Act) change la méthode. Il désigne des **contrôleurs d’accès**, les très grandes plateformes, et leur impose des obligations **d’avance** : ne pas favoriser leurs propres services dans les résultats, permettre d’installer d’autres boutiques, partager certaines données.
+
+En juillet 2026, la Commission l’a appliqué à Google : 460 millions d’euros pour avoir favorisé ses services dans son moteur, 430 millions pour avoir empêché des développeurs d’orienter leurs clients vers d’autres offres. Soit **890 millions** au total.
+
+| | Droit classique | DMA |
+| Moment | Après l’abus | Avant |
+| Preuve | Il faut démontrer l’effet | L’obligation suffit |
+| Durée | Plusieurs années | Plus court en principe |
+| Pour qui ? | Toute entreprise dominante | Quelques plateformes désignées |
+
+?! Un fabricant de ruches détient 70 % du marché régional. Il offre 30 % de remise aux magasins qui ne vendent que ses produits. Deux petits rivaux ferment. Rédigez l’analyse en trois étapes. Quelle défense peut-il présenter ?
+> **1. Le marché.** Les ruches n’ont guère de remplaçant pour un apiculteur. Le marché pertinent est celui des ruches, dans la région, si le transport coûte cher.
+> **2. La domination.** 70 % de part de marché laisse présumer une position dominante. La fermeture des rivaux confirme son poids.
+> **3. L’abus.** La remise est liée à l’**exclusivité**, pas au volume. Elle ferme les magasins aux concurrents. C’est une pratique d’exclusion.
+> **La défense.** Montrer que la remise correspond à de vraies économies de coût, ou que les apiculteurs ont profité durablement de prix plus bas. Avec une clause d’exclusivité, la défense est difficile.
+
+= Entente horizontale : Accord entre entreprises concurrentes qui fausse la concurrence.
+= Marché pertinent : Ensemble des produits et du territoire sur lesquels la concurrence s’exerce vraiment.
+= Vente liée : Obligation d’acheter un second produit pour obtenir le premier.
+= Contrôleur d’accès : Très grande plateforme numérique soumise aux obligations du règlement DMA.
+
+!retenir Trois questions : quel marché, quelle domination, quel abus ? Être le plus fort n’est pas une faute. S’en servir pour fermer la porte, si.
+
+# Épouser son rival | 2
+
+Ravel veut racheter son dernier concurrent français. « Un beau mariage ! » dit le directeur. L’autorité de la concurrence demande à voir le contrat, les parts de marché et la liste des clients. C’est le seul mariage où l’arbitre arrive avant le maire.
+
+## Le contrôle des concentrations
+
+Une **concentration** réunit des entreprises jusque-là indépendantes : fusion, rachat, filiale commune durable. Au-delà de certains chiffres d’affaires, elle doit être **notifiée avant** d’être réalisée.
+
+| Type | Exemple | Risque principal |
+| Horizontale | Deux fabricants de sacs | Moins de choix, prix plus hauts |
+| Verticale | Un fabricant et son fournisseur de tissu | Couper l’approvisionnement des rivaux |
+| Conglomérale | Un fabricant de sacs et une chaîne de cinémas | Faible, sauf ventes liées |
+
+Trois réponses sont possibles : **oui**, **oui avec des engagements** (vendre des usines ou des magasins), **non**. La très grande majorité des dossiers reçoit un oui.
+
+## Peser le pour et le contre
+
+- **Pour** : les coûts baissent grâce aux **économies d’échelle**, la recherche est partagée, l’entreprise devient assez grande pour exporter.
+- **Contre** : le pouvoir de marché augmente, et les doublons entraînent des licenciements.
+
+!exemple [Le train qui n’est pas parti] En février 2019, la Commission refuse la fusion d’Alstom et de Siemens. Paris et Berlin voulaient un géant européen face au chinois CRRC. La Commission craint une hausse des prix pour la signalisation et les trains à grande vitesse, et ne voit pas encore de Chinois sur ces marchés en Europe. Deux ans plus tard, Alstom rachète la branche ferroviaire du canadien Bombardier, avec des engagements acceptés par la même Commission.
+
+La question reste vive : faut-il protéger le **consommateur** d’aujourd’hui, ou préparer un **champion** pour demain ?
+
+? Deux chaînes de pharmacies veulent fusionner. Dans une seule ville, elles n’auraient plus aucun concurrent. Que demandera probablement l’autorité ?
++ De vendre des pharmacies dans cette ville
+~ D’abandonner tout le projet
+~ De baisser tous les prix de 10 %
+> Le remède vise l’endroit exact où le problème se pose.
+
+## Les aides d’État
+
+Une subvention à une entreprise peut fausser le jeu entre pays. L’article 107 du traité les interdit donc **en principe**. Mais il existe de larges exceptions : régions en retard, recherche, environnement, catastrophe, culture. La Commission les examine.
+
+Depuis 2020, les règles ont été assouplies plusieurs fois : pandémie, énergie, industrie verte face aux subventions américaines et chinoises. Un nouveau risque apparaît : les pays riches peuvent aider plus que les autres, et le marché unique penche.
+
+## Et les services publics ?
+
+Le courrier dans un village de montagne n’est pas rentable. L’Union parle de **services d’intérêt économique général**. L’État peut confier une mission de **service universel** à une entreprise et la compenser, à condition que la compensation soit calculée et transparente.
+
+%flux De la compétition au service pour tous : Ouverture à la concurrence > Baisse des prix sur les lignes rentables > Abandon possible des zones coûteuses > Obligation de service universel > Compensation publique
+
+?! La maire de Valbrune veut verser 200 000 € à Ravel « pour garder l’usine ». Un concurrent portugais proteste. Présentez les arguments des deux côtés, puis proposez une aide plus facile à défendre.
+> **Le concurrent.** L’aide fausse le jeu : elle avantage une entreprise précise, avec de l’argent public, dans un marché où les échanges entre pays sont réels.
+> **La commune.** L’usine fait vivre la ville. Sa fermeture aurait un coût social et public élevé.
+> **La règle.** Une aide de ce type est interdite en principe, sauf petits montants sous un plafond ou cas d’exception.
+> **Une aide défendable.** Financer la formation des salariés, une route, un projet de recherche ou des économies d’énergie, selon des critères ouverts à toutes les entreprises. On passe d’un cadeau ciblé à une mesure d’intérêt général.
+
+= Concentration horizontale : Rapprochement d’entreprises qui vendent les mêmes produits.
+= Économies d’échelle : Baisse du coût par unité quand la quantité produite augmente.
+= Aide d’État : Avantage financé par des fonds publics et accordé à certaines entreprises.
+= Service universel : Service de base que chacun doit pouvoir obtenir, partout et à un prix abordable.
+
+!retenir On contrôle le mariage avant la noce. Et l’on se demande toujours : qui gagne, le client d’aujourd’hui ou l’industrie de demain ?
+# L’abeille et le verger | 2
+
+Depuis quinze ans, les abeilles de Mathurin passent leurs printemps dans les pommiers de Soline. Les pommes sont plus nombreuses et plus rondes. Le miel est plus parfumé. Aucun contrat, aucun paiement, pas même un merci. L’économiste James Meade a raconté exactement cette histoire en 1952. Il ne connaissait pourtant pas Valbrune.
+
+## Un effet sans prix
+
+Une **externalité** est l’effet de l’action d’un agent sur le bien-être d’un autre, **sans compensation monétaire**. Le mot clé est « sans ». Si Soline payait les abeilles, il n’y aurait plus d’externalité.
+
+| | Positive | Négative |
+| Production | Une école forme des ouvriers que d’autres embaucheront | Une usine salit la rivière |
+| Consommation | Un vaccin protège aussi vos voisins | Une moto réveille la rue |
+
+Alfred **Marshall** a parlé le premier, en 1890, d’**économies externes**. Il observait des villes entières spécialisées : dans la coutellerie, le tissu, la porcelaine. Les secrets du métier y sont « dans l’air ». Chaque atelier profite de la présence des autres. On reconnaît aujourd’hui la Silicon Valley, ou une rue pleine de restaurants.
+
+? Laquelle de ces situations n’est pas une externalité ?
++ Le prix du blé monte parce qu’un pays en achète beaucoup
+~ La fumée d’un barbecue entre chez les voisins
+~ Un pianiste répète, fenêtre ouverte
+> L’effet passe par le **prix**, donc par le marché. Une externalité échappe au marché.
+
+## Pourquoi le marché se trompe
+
+Le décideur compare **son** gain et **son** coût. Prenons une teinturerie installée sur la rivière.
+
+| Tonnes teintes | Gain de la dernière tonne | Coût privé | Coût pour les pêcheurs | Coût social |
+| 1 | 100 | 40 | 20 | 60 |
+| 2 | 85 | 45 | 25 | 70 |
+| 3 | 75 | 50 | 25 | 75 |
+| 4 | 65 | 55 | 30 | 85 |
+| 5 | 60 | 60 | 35 | 95 |
+
+La teinturerie s’arrête à **5 tonnes** : au-delà, elle perdrait. Mais pour la société, il faudrait s’arrêter à **3 tonnes**, là où le gain (75) égale le coût social (75). Les tonnes 4 et 5 détruisent plus qu’elles ne créent.
+
+Notez que la bonne quantité de pollution n’est pas **zéro**. Supprimer toute teinture supprimerait aussi tous les gains. C’est une idée qui choque, et qu’il faut savoir expliquer : on cherche le point où réduire encore coûterait plus que cela ne rapporte.
+
+!attention Ce raisonnement suppose que le dommage peut se chiffrer et se compenser. Quand il est irréversible, comme la disparition d’une espèce, beaucoup d’économistes préfèrent une limite absolue. Nous y reviendrons avec la soutenabilité forte.
+
+Pour une externalité **positive**, l’erreur est inverse : on produit **trop peu**. Mathurin installe des ruches pour son miel, pas pour les pommes de Soline. Il en faudrait davantage.
+
+%matrice Quatre réflexes devant une externalité : Négative = Trop de production, il faut freiner > Positive = Pas assez de production, il faut encourager > Mesurable et réversible = Un prix peut suffire > Irréversible = Une limite ou une interdiction
+
+?! Une entreprise forme ses soudeurs pendant deux ans. À la fin, la moitié part chez des concurrents. 1. Quelle externalité observez-vous ? 2. Quelle conséquence sur la quantité de formation ? 3. Proposez deux solutions.
+> **1.** Une externalité positive de production : les concurrents profitent d’une formation qu’ils n’ont pas payée.
+> **2.** L’entreprise qui forme supporte tout le coût et ne garde que la moitié du gain. Elle forme donc moins que ce qui serait utile à la branche.
+> **3.** Une contribution de toutes les entreprises à un fonds commun de formation, reversé à celles qui forment. Ou une clause qui oblige le salarié formé à rester quelque temps, sous peine de rembourser une partie du coût.
+
+= Externalité positive : Effet favorable à un autre agent, sans paiement.
+= Externalité négative : Effet défavorable à un autre agent, sans compensation.
+= Coût social : Somme du coût privé et du coût supporté par les autres.
+= Économies externes : Avantages qu’une entreprise tire de son environnement, sans les payer.
+
+!retenir Une externalité, c’est un effet sans facture. Négative : trop. Positive : pas assez. La bonne quantité n’est presque jamais zéro.
+
+# Faire payer la fumée | 2
+
+Oriane Castel a trouvé un vieux livre dans la bibliothèque de la mairie. Dedans, une phrase soulignée : « Que le pollueur paie ce qu’il fait payer aux autres. » Elle relève la tête, regarde par la fenêtre la cheminée de la teinturerie, et sourit.
+
+## La taxe de Pigou
+
+Arthur **Pigou**, élève de Marshall, publie en 1920 « L’Économie du bien-être ». Son idée : puisque le prix oublie un coût, ajoutons-le. Une **taxe égale au dommage** causé par la dernière unité fait entrer l’externalité dans le calcul du pollueur. On dit qu’elle est **internalisée**.
+
+Avec la teinturerie : une taxe de 25 par tonne. Coût privé plus taxe : 75 à la troisième tonne, 80 à la quatrième. Le gain est de 75, puis 65. La teinturerie s’arrête d’elle-même à **3 tonnes**. Personne ne lui a rien interdit.
+
+? Une usine réduit sa pollution pour 15 € la tonne, une autre pour 60 €. La taxe est de 40 € la tonne. Que font-elles ?
++ La première réduit, la seconde paie la taxe
+~ Les deux réduisent
+~ Les deux paient
+> Chacune choisit le moins cher. L’effort est fait là où il coûte le moins : c’est l’atout de la taxe sur la norme uniforme.
+
+## Taxe, norme ou subvention ?
+
+| Outil | Force | Faiblesse |
+| **Norme** : interdire, limiter | Simple, sûre, utile en cas de danger grave | Même effort demandé à tous, aucun intérêt à faire mieux |
+| **Taxe** | Laisse choisir, encourage à faire toujours mieux, rapporte | La quantité finale de pollution est incertaine, effet sur les plus modestes |
+| **Subvention** | Bien acceptée | Coûte au budget, peut payer des gens qui auraient agi de toute façon |
+
+Payer quelqu’un pour ce qu’il aurait fait de toute façon s’appelle un **effet d’aubaine**. C’est le défaut de beaucoup d’aides à l’achat.
+
+## Le double dividende
+
+Une taxe verte peut rapporter deux fois : moins de pollution, et une recette qui permet de baisser un autre impôt, par exemple sur le travail. C’est l’hypothèse du **double dividende**. La Suède l’a tentée dès 1991, avec une taxe carbone élevée accompagnée de baisses d’impôts sur le revenu.
+
+## Le cas français
+
+La France a créé en 2014 une composante carbone dans les taxes sur l’énergie. Elle a atteint **44,6 € par tonne** en 2018. Une hausse était prévue chaque année. À l’automne 2018, le mouvement des gilets jaunes a tout arrêté. Le taux n’a plus bougé depuis.
+
+Trois leçons pour une copie :
+
+1. **L’équité compte autant que l’efficacité.** Un habitant de la campagne ne choisit pas entre sa voiture et le métro. La taxe pèse plus, en proportion, sur les ménages modestes.
+2. **L’usage de la recette doit être visible.** Rendre l’argent aux ménages, sous forme de chèque égal pour tous, change le regard.
+3. **Il faut des solutions de remplacement.** Une taxe sans bus ni isolation est une punition.
+
+?! Une ville veut réduire les embouteillages. Trois idées : interdire les voitures anciennes, faire payer 5 € l’entrée en ville aux heures de pointe, rendre les bus gratuits. Comparez-les en quatre critères : efficacité, équité, coût pour la ville, acceptation.
+> **Interdire les voitures anciennes.** Efficace contre la pollution, moins contre les embouteillages. Injuste pour les ménages modestes, qui possèdent les voitures les plus vieilles. Peu coûteux. Mal accepté.
+> **Le péage.** Efficace : chacun paie le retard qu’il inflige aux autres. Pèse sur ceux qui ne choisissent pas leurs horaires, sauf si la recette finance les bus. Rapporte. Souvent rejeté avant, mieux accepté après, comme à Stockholm.
+> **Les bus gratuits.** Effet limité sur les voitures : beaucoup de nouveaux passagers étaient des piétons ou des cyclistes. Équitable. Coûteux. Très populaire.
+> **Proposition.** Combiner : un péage aux heures de pointe, dont la recette finance plus de bus et un tarif réduit pour les ménages modestes.
+
+= Internalisation : Fait d’intégrer une externalité dans le calcul de celui qui la provoque.
+= Principe pollueur-payeur : Règle selon laquelle celui qui pollue supporte le coût de la pollution.
+= Effet d’aubaine : Aide versée à quelqu’un qui aurait agi de la même façon sans elle.
+= Double dividende : Idée qu’une taxe verte réduit la pollution et permet de baisser d’autres impôts.
+
+!retenir La taxe de Pigou rend visible un coût caché. Elle est efficace si elle est au bon niveau, juste si sa recette est bien utilisée.
+
+# Négocier la fumée | 2
+
+La teinturerie salit la rivière. Les pêcheurs se plaignent. Le vieux réflexe : la mairie tranche. Ronald Coase, lui, pose une question dérangeante : « Et si on les laissait simplement discuter ? » Mathurin a donné son nom à une ruche. Les abeilles y passent leur temps à négocier.
+
+## Le raisonnement de Coase
+
+En 1960, Ronald **Coase** remarque que l’externalité va dans les deux sens. L’usine gêne les pêcheurs. Mais interdire l’usine gêne l’usine. La vraie question : **qui a le droit** d’utiliser la rivière ?
+
+Reprenons : polluer rapporte 60 à l’usine. Le dommage des pêcheurs vaut 100.
+
+| Qui a le droit ? | Ce qui se passe | Résultat |
+| Les pêcheurs ont droit à l’eau propre | L’usine devrait payer au moins 100 pour polluer. Elle ne le fera pas pour gagner 60 | Pas de pollution |
+| L’usine a le droit de polluer | Les pêcheurs lui offrent 80 pour s’arrêter. Elle accepte | Pas de pollution |
+
+Dans les deux cas, le résultat est le même, et il est efficace. **Peu importe à qui l’on donne le droit, pourvu qu’il soit clair et que négocier ne coûte rien.** Ce qui change, c’est **qui paie**. Et cela n’a rien d’un détail.
+
+## Les coûts de transaction
+
+Coase était le premier à le dire : dans la réalité, négocier coûte. Il faut trouver les gens, se réunir, prouver, surveiller. Avec cinq pêcheurs, c’est possible. Avec 60 millions d’habitants et 10 000 usines, non.
+
+? Pour quel problème une négociation à la Coase a-t-elle le plus de chances de marcher ?
++ Le piano d’un voisin
+~ Le réchauffement du climat
+~ La pollution de l’air d’une capitale
+> Deux personnes, un droit clair, un dommage local. Pour le climat, les victimes ne sont pas toutes nées.
+
+## Créer un marché : les quotas
+
+D’où l’idée d’organiser la négociation. L’État fixe une quantité totale de pollution, la découpe en **quotas**, et laisse les entreprises les échanger. On dit **plafonner et échanger**.
+
+%flux Comment fonctionne un marché de quotas : Un plafond total est fixé > Les quotas sont vendus ou distribués > Chacun compare son coût et le prix > Les uns réduisent et vendent, les autres achètent > Le plafond baisse chaque année
+
+Un exemple chiffré avec deux cimenteries, qui émettent 100 tonnes chacune. L’État distribue 80 quotas à chacune. Il faut donc réduire de 40 tonnes au total.
+
+| | Coût de réduction par tonne | Sans échange | Avec échange |
+| Alpha | 30 € | Réduit 20 t : 600 € | Réduit 40 t : 1 200 €, vend 20 quotas à 50 € : reçoit 1 000 € |
+| Bêta | 90 € | Réduit 20 t : 1 800 € | Ne réduit pas, achète 20 quotas à 50 € : 1 000 € |
+| **Coût pour la société** | | **2 400 €** | **1 200 €** |
+
+La pollution est la même, 160 tonnes. Le coût total est divisé par deux. Alpha paie 200 € net au lieu de 600, Bêta 1 000 au lieu de 1 800 : tout le monde y gagne.
+
+## Le marché européen du carbone
+
+Lancé en **2005**, le système d’échange de quotas de l’Union couvre l’électricité, la grande industrie, les vols intérieurs à l’Europe et le transport maritime. Ses débuts ont été ratés : trop de quotas gratuits, un prix proche de zéro. L’Union a retiré des quotas du marché. À la mi-décembre 2026, un quota s’échangeait autour de **81 €**.
+
+Un second marché, pour les carburants et le chauffage, a été décidé puis repoussé, par crainte de ses effets sur les ménages.
+
+| | Taxe | Quotas |
+| L’État fixe | Le **prix** | La **quantité** |
+| Incertitude sur | La quantité de pollution | Le prix |
+| Critique | Jamais assez élevée | Prix instable, « droit de polluer » |
+
+?! Expliquez à Honorine, en huit lignes et sans mot compliqué, pourquoi vendre des « droits de polluer » peut réduire la pollution.
+> « Honorine, imaginez que la ville autorise en tout 160 fumées par an, et pas une de plus. Chaque fumée demande un ticket. Avant, il y avait 200 fumées : il y en aura donc 40 de moins, quoi qu’il arrive.
+> Les usines peuvent s’échanger les tickets. Celle qui sait facilement réduire ses fumées le fait, et vend ses tickets. Celle pour qui c’est très difficile en achète. L’effort est fait là où il coûte le moins.
+> Et chaque année, la ville imprime moins de tickets. Ils deviennent chers. Alors tout le monde cherche une machine plus propre. Ce n’est pas un droit de polluer gratuit, c’est la fin de la pollution gratuite. »
+
+= Théorème de Coase : Si les droits sont clairs et la négociation gratuite, les parties trouvent une solution efficace.
+= Coûts de transaction : Temps et argent nécessaires pour trouver un partenaire, négocier et contrôler un accord.
+= Quota d’émission : Droit d’émettre une quantité donnée d’un polluant, que l’on peut acheter ou vendre.
+
+!retenir Pigou fixe un prix, Coase fixe des droits. Les quotas marient les deux : une quantité décidée par l’État, un prix trouvé par le marché.
+
+# Qui paiera le lampadaire ? | 2
+
+Rue Basse, il fait noir. Honorine propose une collecte. Elle passe chez les quarante voisins. Tout le monde trouve l’idée formidable. À la fin de la tournée, la boîte contient 11 euros, un bouton et un mot : « Bravo pour l’initiative ! »
+
+## Deux questions, quatre cases
+
+En 1954, Paul **Samuelson** donne une définition précise du bien collectif. Deux critères :
+
+- **Non-exclusion** : on ne peut pas empêcher quelqu’un d’en profiter.
+- **Non-rivalité** : l’usage par l’un ne réduit pas ce qui reste à l’autre.
+
+| | Rivalité | Non-rivalité |
+| Exclusion possible | **Bien privé** : pomme, sac | **Bien de club** : cinéma, télévision payante |
+| Exclusion impossible | **Bien commun** : poissons, nappe d’eau | **Bien collectif** : lampadaire, défense, phare |
+
+On parle de bien collectif **pur** quand les deux critères sont pleinement remplis. Beaucoup sont **impurs**. Une route est non rivale à trois heures du matin, très rivale à huit heures.
+
+!attention « Bien public » ne veut pas dire « produit par le secteur public ». Une école communale est un service public, mais elle est rivale (les places) et l’on peut en exclure quelqu’un. On la finance collectivement pour d’autres raisons : ses externalités et l’égalité des chances.
+
+## Le passager clandestin
+
+Si l’on ne peut pas m’exclure, pourquoi payer ? J’attends que les autres paient. Mancur **Olson** a décrit ce comportement en 1965. Le **passager clandestin** explique les lampadaires éteints, mais aussi les grèves où l’on attend que les collègues perdent leur journée, et les négociations sur le climat.
+
+Résultat : le marché produit **trop peu** de biens collectifs, ou pas du tout. Trois issues :
+
+1. **L’impôt** : tout le monde paie, tout le monde profite.
+2. **La technique** : rendre l’exclusion possible, comme le décodeur ou le péage.
+3. **La pression sociale** : dans un petit groupe, on n’ose pas ne pas payer.
+
+? L’encyclopédie libre en ligne est financée par des dons. De quel type de bien s’agit-il ?
++ Un bien collectif : gratuit pour tous, et un lecteur n’en prive pas un autre
+~ Un bien privé
+~ Un bien commun qui s’épuise
+> Elle vit malgré les passagers clandestins : la plupart des lecteurs ne donnent rien. Une petite minorité suffit.
+
+## Combien en produire ?
+
+Un lampadaire coûte 1 200 € par an. Il ne vaut 1 200 € pour personne. Mais il vaut 40 € par an pour chacun des 40 voisins : 1 600 €. Comme tous l’utilisent en même temps, on **additionne** ce qu’il vaut pour chacun. 1 600 est plus grand que 1 200 : il faut l’installer.
+
+Le problème : comment connaître la valeur réelle pour chacun ? Si je sais que je paierai selon ma réponse, je dis « 5 € ». Si je sais que je ne paierai pas, je dis « 1 000 € ». La commune décide alors par le vote, imparfaitement.
+
+## Produire ou financer ?
+
+Que l’État **finance** ne veut pas dire qu’il **produit**. La commune peut confier l’éclairage à une entreprise privée. La question devient : qui le fait bien, à quel coût, et avec quel contrôle ? Dans tous les cas, la décision et l’argent restent collectifs.
+
+?! Classez dans les quatre cases, en justifiant en quelques mots : 1. un feu d’artifice ; 2. une place de parking gratuite en ville ; 3. une salle de sport à abonnement, peu remplie ; 4. une découverte mathématique ; 5. les champignons d’une forêt ouverte ; 6. un parapluie.
+> **1. Feu d’artifice : bien collectif.** Tout le quartier le voit, et le voir n’en prive personne.
+> **2. Parking gratuit : bien commun.** On n’exclut personne, mais une place prise ne l’est plus pour les autres.
+> **3. Salle de sport : bien de club.** On exclut ceux qui ne paient pas ; tant qu’elle est peu remplie, il n’y a pas de rivalité.
+> **4. Découverte mathématique : bien collectif.** L’utiliser ne l’use pas, et une fois publiée, personne ne peut en être exclu.
+> **5. Champignons : bien commun.** Accès libre, mais ceux que je cueille manqueront aux autres.
+> **6. Parapluie : bien privé.** Rival, et je peux refuser de le prêter.
+
+= Non-rivalité : Caractère d’un bien que l’on peut utiliser sans en priver les autres.
+= Non-exclusion : Impossibilité d’empêcher quelqu’un de profiter d’un bien.
+= Passager clandestin : Celui qui profite d’un bien sans participer à son financement.
+= Bien de club : Bien non rival dont on peut exclure ceux qui ne paient pas.
+
+!retenir Peut-on exclure ? En reste-t-il pour les autres ? Quand la réponse est « non » puis « oui », le marché laisse la rue dans le noir.
+
+# Le pré, le lac et les règles | 2
+
+Au-dessus de Valbrune, un pré appartient à tout le monde depuis 1640. En 1900, il nourrissait 60 vaches. En 1950, chaque éleveur en a ajouté « une petite ». En 1960, le pré était un champ de boue. En 1985, quelque chose a changé. Aujourd’hui, l’herbe est revenue. Que s’est-il passé ?
+
+## La tragédie, selon Hardin
+
+En 1968, le biologiste Garrett **Hardin** publie un article célèbre. Un pré est ouvert à tous. Chaque berger se demande : « Que m’apporte une vache de plus ? » Tout le gain est pour lui. Le dommage, de l’herbe en moins, est partagé entre tous.
+
+%flux La tragédie des communs : Le gain est pour moi > Le coût est partagé entre tous > Chacun ajoute une vache > L’herbe ne repousse plus > Tout le monde perd
+
+C’est le dilemme du prisonnier à plusieurs. Hardin ne voit que deux sorties : la **propriété privée**, où chacun prend soin de son morceau, ou l’**État**, qui impose des limites.
+
+Les océans, les nappes d’eau, l’air, les fréquences radio, et même le réfrigérateur d’une colocation obéissent à cette logique.
+
+## Ostrom va voir sur place
+
+Elinor **Ostrom** est politologue. Elle ne se contente pas du raisonnement : elle visite des alpages suisses, des forêts japonaises, des canaux d’irrigation espagnols, des zones de pêche turques. Certains sont gérés en commun depuis des siècles, **sans** propriétaire unique et **sans** ministère. Elle reçoit le prix Nobel d’économie en 2009, première femme à l’obtenir.
+
+Elle dégage des conditions de réussite :
+
+1. Des **limites claires** : qui a le droit d’utiliser quoi ?
+2. Des règles **adaptées** au lieu.
+3. Des utilisateurs qui **participent** aux décisions.
+4. Une **surveillance** faite par les membres ou des gens qui leur rendent des comptes.
+5. Des **sanctions progressives** : d’abord un rappel, puis une amende, puis l’exclusion.
+6. Un moyen simple de **régler les disputes**.
+7. Une autorité extérieure qui **respecte** cette organisation.
+8. Pour les grandes ressources, des groupes emboîtés les uns dans les autres.
+
+En 1985, les éleveurs de Valbrune ont fait exactement cela : 50 vaches en tout, un carnet, un gardien élu, et la honte au café pour celui qui triche.
+
+? Selon Ostrom, quelle erreur Hardin a-t-il commise ?
++ Il a confondu un bien commun géré par un groupe avec un accès libre sans règles
+~ Il a surestimé le nombre de vaches
+~ Il a oublié le prix du lait
+> Un commun a des règles et des membres. Un accès libre n’a ni l’un ni l’autre. La tragédie frappe surtout le second.
+
+## Trois solutions, trois contextes
+
+| Solution | Marche bien quand… | Limite |
+| Propriété privée | La ressource se découpe | On ne découpe pas un banc de thons |
+| État | La ressource est immense ou les utilisateurs inconnus | Coûteux, loin du terrain |
+| Communauté | Le groupe est stable et se connaît | Difficile à l’échelle de la planète |
+
+Pour la pêche, l’Union européenne fixe chaque année un total de captures par espèce, réparti en quotas nationaux. Certains pays, comme l’Islande, permettent aux pêcheurs de vendre leurs quotas entre eux. Les stocks se sont reconstitués. Mais les plus gros armateurs ont racheté les quotas des petits ports.
+
+## Les communs nouveaux
+
+Un logiciel libre, une carte dessinée par des volontaires, un jardin partagé : ce sont aussi des communs. Avec une différence amusante. Une carte n’est pas usée par ses lecteurs. Le danger n’est plus la surexploitation, mais le **manque de contributeurs**.
+
+?! Le lac de Valbrune produit naturellement 2 000 kilos de truites par an. Douze pêcheurs en prennent 250 kilos chacun. 1. Que va-t-il se passer ? 2. Calculez le quota par pêcheur qui stabilise le lac. 3. Rédigez une charte en cinq règles, inspirée d’Ostrom.
+> **1.** Ils prennent 12 × 250 = 3 000 kilos, soit 1 000 de plus que ce qui renaît. Le stock diminue, les prises aussi, jusqu’à l’épuisement.
+> **2.** 2 000 ÷ 12 ≈ 166 kilos par an. Par prudence, on peut choisir 150 kilos, pour laisser le stock se refaire.
+> **3. Charte.** Seuls les douze membres inscrits pêchent. Chaque pêcheur a droit à 150 kilos par an, révisés chaque hiver ensemble. Les prises sont notées dans un carnet affiché. Un membre tiré au sort contrôle chaque mois. Premier dépassement : rappel ; deuxième : quota réduit ; troisième : un an sans pêche.
+
+= Bien commun : Bien rival dont il est difficile d’exclure quelqu’un, comme un banc de poissons.
+= Tragédie des communs : Épuisement d’une ressource en accès libre quand chacun suit son intérêt.
+= Gouvernance des communs : Règles qu’un groupe se donne pour gérer durablement une ressource partagée.
+
+!retenir Hardin a raison pour un pré sans règles. Ostrom montre qu’entre le marché et l’État, il existe une troisième voie : s’organiser.
+
+# La voiture de Wassim | 2
+
+Wassim vend sa voiture. Elle est impeccable, il en est sûr. Il en demande 6 000 €. Tous les acheteurs lui en proposent 4 000. « Mais elle est en parfait état ! » Chacun répond avec le même sourire : « C’est ce que disent tous les vendeurs. » Le pire, c’est qu’ils ont raison de se méfier.
+
+## Le marché des citrons
+
+En 1970, George **Akerlof** publie « Le marché des citrons ». Aux États-Unis, un « citron » est une mauvaise voiture. Suivons son raisonnement.
+
+- La moitié des voitures sont bonnes et valent 6 000 €. L’autre moitié sont mauvaises et valent 2 000 €.
+- Le vendeur **sait**. L’acheteur **ne sait pas**.
+- L’acheteur propose donc un prix moyen : 4 000 €.
+- Le propriétaire d’une bonne voiture refuse et la garde.
+- Il ne reste que des mauvaises. L’acheteur le comprend et ne propose plus que 2 000 €.
+
+Les bonnes voitures ont disparu. C’est l’**antisélection** (ou sélection adverse) : l’information cachée **avant** le contrat chasse les bons produits.
+
+## Le même mal, partout
+
+| Marché | Qui sait ? | Conséquence |
+| Assurance santé | Le client connaît son état | Les gens en bonne santé trouvent la prime trop chère et partent. La prime monte encore |
+| Crédit | L’emprunteur connaît son projet | Si la banque monte son taux, seuls les plus risqués acceptent |
+| Embauche | Le candidat connaît ses capacités | L’employeur se fie au diplôme |
+
+Pour le crédit, Joseph **Stiglitz** et Andrew Weiss ont montré en 1981 une conséquence importante. La banque préfère **refuser** des clients plutôt qu’augmenter son taux. C’est le **rationnement du crédit** : de bons projets restent sans financement.
+
+## Les remèdes
+
+- **Le signal** : celui qui sait donne une preuve coûteuse. Michael **Spence** a étudié le diplôme : il prouve la persévérance, au-delà de ce que l’on a appris. Une garantie d’un an, elle, coûterait trop cher au vendeur d’un citron.
+- **Le filtrage** : celui qui ne sait pas propose des choix qui révèlent l’autre. L’assureur offre un contrat pas cher avec une grosse franchise : seuls les prudents le prennent.
+- **La loi** : contrôle technique obligatoire, étiquettes, garantie légale, assurance obligatoire pour tous.
+- **La réputation** : les notes laissées par les clients.
+
+? Pourquoi l’assurance maladie obligatoire évite-t-elle l’antisélection ?
++ Les bien portants ne peuvent pas partir : le risque reste réparti sur tous
+~ Elle empêche les gens de tomber malades
+~ Elle est moins chère car l’État est gentil
+> Le problème naît du départ des « bons risques ». L’obligation ferme cette porte.
+
+## L’aléa moral
+
+Changement de décor : le contrat est signé. Et l’un des deux change de comportement, parce que l’autre ne peut pas tout voir. C’est l’**aléa moral**.
+
+- Assuré contre le vol, Solal attache son vélo avec une ficelle.
+- Une grande banque prend trop de risques, car elle sait que l’État la sauvera.
+- Un salarié payé à l’heure et jamais contrôlé fait une longue pause.
+
+| Remède | Principe |
+| Franchise, ticket modérateur | L’assuré garde une part du coût |
+| Bonus et malus | Le comportement passé change le prix futur |
+| Prime au résultat | On aligne les intérêts |
+| Contrôle | On réduit ce qui est caché |
+
+Quand une personne (le **principal**) confie une mission à une autre (l’**agent**) sans pouvoir tout vérifier, on parle de **relation d’agence**. Actionnaires et dirigeants, patients et médecins, électeurs et élus.
+
+!attention Un seul mot sépare les deux notions : **quand** ? Antisélection : **avant** la signature, on cache ce que l’on **est**. Aléa moral : **après**, on cache ce que l’on **fait**.
+
+?! Un assureur propose aux agriculteurs une assurance contre la grêle à 1 000 € par an, pour tous. Au bout d’un an, il ne lui reste que les exploitations situées dans les couloirs de grêle. L’année suivante, il remarque aussi que les assurés n’installent plus de filets. Identifiez les deux problèmes et proposez un remède pour chacun.
+> **Premier problème : l’antisélection.** Avec un prix unique, les exploitations peu exposées trouvent la prime trop chère et partent. Il reste les plus exposées, et l’assureur perd de l’argent.
+> **Remède.** Adapter la prime à la zone, à l’aide des données météo, ou rendre l’assurance obligatoire ou subventionnée pour garder tout le monde.
+> **Second problème : l’aléa moral.** Une fois couverts, les agriculteurs protègent moins leurs cultures.
+> **Remède.** Une franchise, une prime réduite pour ceux qui posent des filets, et un contrôle avant l’indemnisation.
+
+= Asymétrie d’information : Situation où une partie en sait plus que l’autre.
+= Sélection adverse : Autre nom de l’antisélection : l’information cachée avant le contrat fait fuir les bons produits.
+= Signal : Preuve coûteuse donnée par celui qui détient l’information.
+= Rationnement du crédit : Refus de prêter à certains clients, même s’ils acceptent un taux plus élevé.
+= Relation d’agence : Relation où une personne agit pour le compte d’une autre, qui ne peut pas tout contrôler.
+
+!retenir Avant la signature, on cache ce que l’on est. Après, on cache ce que l’on fait. Signal, filtre, franchise, contrôle : les remèdes suivent la même logique.
+
+# La rivière de Valbrune, cas complet | 2
+
+La maire a mis tout le monde autour de la table. La teinturerie Indigo, douze pêcheurs, un camping, Honorine (« je représente le bon sens »), et Solal, qui prend des notes. Ordre du jour : la rivière. Durée prévue : une heure. Durée réelle : trois samedis.
+
+## Le dossier
+
+**Document 1. Les chiffres de la rivière**
+
+| | 2016 | 2021 | 2026 |
+| Tissu teint par la teinturerie, en tonnes | 400 | 520 | 650 |
+| Kilos de truites pêchés | 2 400 | 1 900 | 1 100 |
+| Nuitées au camping | 9 000 | 8 200 | 6 100 |
+| Emplois à la teinturerie | 48 | 50 | 52 |
+
+**Document 2. Ce que dit chacun**
+
+- La directrice de la teinturerie : « Un filtre coûte 90 000 € par an. Mes concurrents étrangers n’en ont pas. »
+- Le camping : « Nous avons perdu 70 000 € de recettes par an. »
+- Les pêcheurs : « Nos pertes sont de 45 000 € par an. »
+- Un habitant : « L’eau est à tout le monde, donc elle n’est à personne. »
+
+**Document 3. L’information**
+
+La teinturerie n’a jamais publié la composition de ses rejets. Un laboratoire a découvert par hasard, en 2025, un produit autorisé mais mal connu.
+
+## Les questions
+
+1. Calculez l’évolution en pourcentage, de 2016 à 2026, du tissu teint, de la pêche et des nuitées. Commentez en deux phrases.
+2. Quelles défaillances du marché observez-vous dans ce dossier ?
+3. Comparez le coût du filtre et le coût des dommages. Que faut-il faire ?
+4. Quels outils la maire peut-elle utiliser ? Recommandez une solution.
+
+Prenez une feuille, trente minutes, puis lisez la suite.
+
+?! Rédigez vos réponses aux quatre questions avant d’ouvrir le corrigé.
+> **Question 1.** Tissu : (650 − 400) ÷ 400 = + 62,5 %. Pêche : (1 100 − 2 400) ÷ 2 400 = − 54,2 %. Nuitées : (6 100 − 9 000) ÷ 9 000 = − 32,2 %. L’activité de la teinturerie progresse pendant que celles qui dépendent de la rivière reculent. Ce sont des **corrélations** : la baisse des nuitées peut avoir d’autres causes, comme la météo ou un nouveau camping.
+> **Question 2.** D’abord une **externalité négative** : la teinturerie impose un coût aux pêcheurs et au camping, sans le payer. Ensuite un **bien commun** : les truites sont rivales, et l’accès à la rivière est difficile à interdire ; la surpêche peut aggraver la chute. Enfin une **asymétrie d’information** : l’entreprise connaît ses rejets, les habitants non.
+> **Question 3.** Dommages connus : 70 000 + 45 000 = 115 000 € par an. Filtre : 90 000 €. Le filtre crée un gain net de 25 000 € pour la ville, sans compter la santé et la nature. Il faut donc réduire la pollution. Le vrai débat est : **qui paie ?**
+> **Question 4.** La **norme** : obliger à filtrer. Simple et sûre, mais sans aide elle pèse sur 52 emplois. La **taxe** à la Pigou : efficace, mais difficile à calculer localement. La **négociation** à la Coase : possible, car il y a peu d’acteurs ; le camping et les pêcheurs auraient intérêt à participer. La **transparence** : publier les analyses.
+> **Recommandation.** Une norme de rejet, avec publication trimestrielle des mesures, un délai de deux ans et une aide limitée à l’investissement, ouverte à toutes les entreprises de la vallée. En parallèle, un quota de pêche décidé par les pêcheurs. Cette solution traite les trois défaillances sans fermer l’usine.
+
+## Ce que ce cas vous apprend
+
+Un sujet réel mélange toujours plusieurs notions. La bonne méthode : nommer chaque défaillance, la prouver avec un document, puis choisir l’outil qui lui correspond.
+
+| Défaillance | Indice dans le dossier | Outil naturel |
+| Externalité négative | Un coût subi par d’autres | Taxe, norme, quota |
+| Externalité positive | Un bienfait non payé | Subvention |
+| Bien collectif | Tout le monde en profite, personne ne paie | Impôt |
+| Bien commun | Une ressource qui s’épuise | Règles de groupe, quotas |
+| Pouvoir de marché | Prix élevé, peu de vendeurs | Droit de la concurrence, régulation |
+| Asymétrie d’information | L’un sait, l’autre pas | Transparence, garantie, contrôle |
+
+!attention L’État aussi peut échouer. Il manque d’informations, subit des pressions, agit parfois trop tard. Une bonne copie compare le **marché imparfait** à un **État imparfait**, pas à un État idéal.
+
+= Défaillance de marché : Situation où le marché seul ne conduit pas à un résultat efficace.
+= Défaillance de l’État : Situation où l’intervention publique aggrave le problème ou coûte plus qu’elle ne rapporte.
+
+!retenir Nommer la défaillance, la prouver, choisir l’outil, dire qui paie. Quatre gestes, et le module sur les marchés est à vous.
+# Le bas de laine | 3
+
+Honorine garde 3 000 € dans une boîte à biscuits. Tomasz verse 200 € par mois sur un livret. Wassim a acheté des actions, puis des cheveux blancs. Trois épargnants, trois tempéraments. Et une même question : pourquoi se priver aujourd’hui ?
+
+## Ce que l’on ne dépense pas
+
+L’**épargne** est la partie du revenu disponible qui n’est pas consommée. On la mesure par le **taux d’épargne**.
+
+%barres Le taux d’épargne des ménages en France : Avant 2020 14 % > En 2024 18,5 % > En 2025 17,9 % > Fin 2026 17,4 %
+
+Un point de taux d’épargne représente à peu près 18 à 20 milliards d’euros. Revenir au niveau d’avant 2020 libérerait donc plusieurs dizaines de milliards de consommation. C’est l’une des grandes énigmes de la période.
+
+Que devient cette épargne ? Elle suit deux chemins :
+
+| | Épargne non financière | Épargne financière |
+| Contenu | Le logement et ses gros travaux | Livrets, assurance vie, actions, obligations |
+| En 2025 | Environ la moitié | 9,0 % du revenu disponible |
+
+## Une épargne pour chaque peur
+
+- **Précaution** : panne, chômage, maladie. Elle va sur des livrets, disponible tout de suite.
+- **Projet** : un apport, des études, un voyage.
+- **Retraite** : maintenir son niveau de vie plus tard.
+- **Transmission** : laisser quelque chose à ses enfants.
+- **Spéculation** : attendre le bon moment pour acheter un titre.
+
+## Ce qui la fait bouger
+
+| Facteur | Effet attendu | Pourquoi |
+| Revenu plus élevé | Hausse | On épargne une plus grande part quand on est plus à l’aise |
+| Taux d’intérêt réel plus haut | Incertain | On est mieux payé pour attendre, mais il faut moins épargner pour atteindre le même but |
+| Inquiétude | Hausse | Précaution |
+| Inflation | Incertain | On achète avant la hausse, ou l’on reconstitue la valeur de son épargne |
+| Protection sociale | Baisse | L’assurance publique remplace une partie de la prudence |
+| Âge moyen | Variable | On épargne surtout entre 40 et 65 ans |
+| Prix de l’immobilier en hausse | Baisse | On se sent plus riche : c’est l’**effet de richesse** |
+
+? Les taux d’intérêt doublent. Honorine vit des intérêts de ses placements et veut 200 € par mois. Que peut-elle faire ?
++ Garder moins d’épargne : le même revenu demande un capital plus petit
+~ Épargner obligatoirement plus
+~ Ne rien changer, c’est interdit
+> C’est l’effet de revenu. Il va contre l’effet de substitution, qui pousse à épargner plus. Voilà pourquoi l’effet total des taux est discuté.
+
+## Trois théories à connaître
+
+- **Keynes** : l’épargne est ce qui reste après la consommation. Elle dépend surtout du **revenu**.
+- **Modigliani**, le **cycle de vie** : on emprunte jeune, on épargne au milieu de sa vie, on dépense à la retraite. On cherche une consommation régulière.
+- **Friedman**, le **revenu permanent** : on règle sa consommation sur le revenu que l’on pense gagner en moyenne. Une prime exceptionnelle est surtout épargnée.
+
+%courbes Le cycle de vie, dessin de principe :: milliers d’euros par an
+| Âge | Revenu | Consommation |
+| 20 | 8 | 16 |
+| 30 | 24 | 23 |
+| 40 | 34 | 26 |
+| 50 | 40 | 28 |
+| 60 | 38 | 28 |
+| 65 | 22 | 26 |
+| 75 | 20 | 24 |
+| 85 | 20 | 21 |
+! 62 :: départ à la retraite
+
+Entre les deux courbes, à gauche : la dette de la jeunesse. Au milieu : l’épargne. À droite : on puise.
+
+?! Le gouvernement verse une prime unique de 300 € à tous les ménages en décembre. Un ministre prévoit que la consommation augmentera d’autant. Que répondent Keynes, Friedman et un observateur de la France de 2026 ?
+> **Keynes.** Une partie seulement sera consommée, selon la propension marginale à consommer. L’effet sera plus fort chez les ménages modestes.
+> **Friedman.** La prime est unique : elle ne change presque pas le revenu permanent. Elle sera surtout épargnée ou servira à rembourser une dette.
+> **La France de 2026.** Le taux d’épargne reste au-dessus de 17 %, bien plus haut qu’avant 2020. L’inquiétude domine. Une grande part ira probablement sur un livret.
+> **Conclusion.** Pour soutenir la consommation, une aide ciblée et durable serait plus efficace qu’un chèque pour tous.
+
+= Épargne de précaution : Argent mis de côté pour faire face à un imprévu.
+= Effet de richesse : Hausse de la consommation quand la valeur du patrimoine augmente.
+= Hypothèse du cycle de vie : Idée de Modigliani : on épargne pendant la vie active pour maintenir sa consommation à la retraite.
+= Revenu permanent : Revenu moyen que l’on pense obtenir dans la durée, chez Friedman.
+
+!retenir On épargne par peur, par projet, par âge. Et un euro exceptionnel ne se dépense pas comme un euro habituel.
+
+# Acheter demain | 3
+
+Ravel a deux devis sur son bureau. Le premier : 8 000 € pour repeindre l’accueil en bleu ciel. Le second : 300 000 € pour une machine à coudre automatique. Le premier fait plaisir. Le second change l’entreprise. Un seul mot les sépare : la durée.
+
+## Investir, c’est renoncer pour produire
+
+**Investir**, pour un économiste, c’est acquérir un bien qui servira à produire pendant **plusieurs années**. Acheter une action n’est pas investir dans ce sens : c’est **placer** son argent. La nuance surprend, et tombe souvent à l’examen.
+
+La comptabilité nationale mesure la **formation brute de capital fixe** (FBCF). En 2025, elle vaut **663,6 milliards d’euros** en France.
+
+%barres Qui investit en France en 2025, en milliards d’euros : Entreprises non financières 364,8 > Ménages, en logements 133,1 > Administrations 132,2 > Autres 33,5
+
+La FBCF compte les machines, les bâtiments, les véhicules, mais aussi les **logiciels** et la **recherche-développement**. Elle ne compte ni les terrains, ni la formation des salariés, ni la publicité, qui préparent pourtant l’avenir. On les appelle parfois investissements **immatériels**.
+
+## Pour quoi faire ?
+
+| Type | Question | Effet sur l’emploi |
+| Remplacement | Peut-on continuer ? | Neutre |
+| Capacité | Peut-on produire plus ? | Souvent positif |
+| Productivité | Peut-on produire autant avec moins ? | Négatif dans l’atelier, incertain ailleurs |
+
+Dans la réalité, on mélange. La nouvelle machine remplace l’ancienne, coud plus vite **et** permet de nouveaux modèles.
+
+## Le double visage de l’investissement
+
+C’est la seule dépense qui agit deux fois.
+
+1. **Aujourd’hui**, elle est une **demande** : le fabricant de machines embauche.
+2. **Demain**, elle est une **offre** : l’usine produit plus et mieux.
+
+Voilà pourquoi économistes de tous bords la surveillent. Quand l’investissement baisse, on perd de l’activité maintenant et de la croissance plus tard.
+
+? Une entreprise achète un brevet qu’elle exploitera huit ans. S’agit-il d’un investissement ?
++ Oui, immatériel, car il sert plusieurs années
+~ Non, car on ne peut pas le toucher
+~ Non, c’est une consommation intermédiaire
+> La durée compte, pas la matière.
+
+## Brut ou net ?
+
+Une partie de l’investissement remplace seulement ce qui s’use. **Investissement net = investissement brut − usure du capital.** Si Ravel dépense 300 000 € et que ses machines perdent 260 000 € de valeur, son capital n’augmente que de 40 000 €. Un pays qui n’investit pas assez brûle ses meubles pour se chauffer.
+
+## Le taux d’investissement
+
+**Taux d’investissement = FBCF ÷ valeur ajoutée × 100.** Il dit quelle part de la richesse créée prépare l’avenir. À ne pas confondre avec le **taux d’autofinancement** (part de l’investissement payée avec les bénéfices gardés), qui est de 88,8 % en 2025 pour les sociétés non financières.
+
+?! Une entreprise a une valeur ajoutée de 2 400 000 €, un EBE de 720 000 € et investit 540 000 €. Son épargne est de 405 000 €. L’usure de son capital est de 480 000 €. Calculez le taux de marge, le taux d’investissement, le taux d’autofinancement et l’investissement net. Commentez.
+> **Taux de marge.** 720 000 ÷ 2 400 000 = 30 %.
+> **Taux d’investissement.** 540 000 ÷ 2 400 000 = 22,5 %.
+> **Taux d’autofinancement.** 405 000 ÷ 540 000 = 75 %.
+> **Investissement net.** 540 000 − 480 000 = 60 000 €.
+> **Commentaire.** L’entreprise investit une bonne part de sa valeur ajoutée, mais l’essentiel sert à remplacer l’usure. Il manque 135 000 € à financer par l’extérieur. Elle a une marge correcte, une dépendance modérée aux prêteurs, et une croissance lente de son capital.
+
+= Investissement immatériel : Dépense durable sans forme physique, comme un logiciel, un brevet ou la recherche.
+= Investissement net : Investissement total moins l’usure du capital existant.
+= Taux d’investissement : Part de la valeur ajoutée consacrée à l’investissement.
+= Taux d’autofinancement : Part de l’investissement financée par l’épargne de l’entreprise.
+
+!retenir Acheter une machine, c’est investir. Acheter une action, c’est placer. L’investissement est une demande aujourd’hui et une offre demain.
+
+# Ce qui fait signer le patron | 3
+
+Le directeur de Ravel a le stylo en l’air depuis vingt minutes. La machine promet beaucoup. Mais les commandes hésitent, le taux de la banque a grimpé, et sa femme lui a dit au petit-déjeuner : « Tu es sûr ? » Quatre facteurs tiennent le stylo. Le quatrième, personne ne sait le mesurer.
+
+## La demande, avec un accélérateur
+
+On n’agrandit pas une usine pour des clients qui n’existent pas. Mais le lien est plus fort que prévu. Prenons une entreprise qui a besoin de **2 € de machines pour chaque euro de production**. Une machine dure dix ans : chaque année, on en remplace pour 20.
+
+| Année | Production demandée | Capital nécessaire | À remplacer | Ajout | Total investi |
+| 1 | 100 | 200 | 20 | 0 | 20 |
+| 2 | 110 | 220 | 20 | 20 | 40 |
+| 3 | 125 | 250 | 20 | 30 | 50 |
+| 4 | 130 | 260 | 20 | 10 | 30 |
+| 5 | 130 | 260 | 20 | 0 | 20 |
+
+Regardez l’année 2 : la demande augmente de **10 %**, l’investissement **double**. Regardez l’année 4 : la demande augmente encore, et l’investissement **baisse**. C’est l’**effet accélérateur**. L’investissement suit la **variation** de la demande, pas son niveau. D’où ses montagnes russes.
+
+L’effet s’éteint si l’usine a des machines inutilisées, ou si le patron croit que la hausse ne durera pas.
+
+## Le taux d’intérêt
+
+Un projet rapporte 6 %. Si l’argent coûte 3 %, on signe. S’il coûte 7 %, on range le stylo. Chaque hausse du taux élimine les projets les moins rentables. Même une entreprise riche raisonne ainsi : elle pourrait **placer** son argent au lieu d’acheter la machine. C’est encore le coût d’opportunité.
+
+Il faut regarder le **taux réel**. Emprunter à 5 % avec 3 % d’inflation coûte environ 2 %.
+
+? La banque prête à 4 %. Les prix de vente de l’entreprise augmentent de 5 % par an. Quel est le coût réel de l’emprunt pour elle ?
++ Environ −1 % : elle rembourse avec une monnaie qui a perdu plus que l’intérêt
+~ 9 %
+~ 4 %
+> 4 − 5 = −1. Un taux réel négatif pousse à emprunter. C’est arrivé en 2022.
+
+## La rentabilité et la dette
+
+Une entreprise investit si sa **rentabilité** dépasse nettement le taux d’intérêt. On appelle cet écart la **profitabilité**. Quand il est élevé, s’endetter est même avantageux : on emprunte à 3, on gagne 8. C’est l’**effet de levier**. Mais si la rentabilité passe à 2, le levier se retourne et écrase le doigt.
+
+Une entreprise déjà très endettée n’investit plus, même avec de bons projets. Elle rembourse.
+
+## Le climat, les règles, l’humeur
+
+- La **confiance** : Keynes parlait d’esprits animaux. Une élection incertaine, une guerre, et l’on attend.
+- La **fiscalité** : un amortissement plus rapide, un crédit d’impôt recherche.
+- Les **règles** : une norme écologique oblige à changer de four.
+- Le **progrès technique** : une machine deux fois meilleure rend l’ancienne ridicule.
+
+En 2025, l’investissement des entreprises françaises n’a augmenté que de 0,4 % en volume. Demande molle, taux remontés, incertitude politique et commerciale : les quatre causes tiraient dans le même sens.
+
+?! En 2027, une banque centrale baisse ses taux d’un point. Un journal annonce un « boom de l’investissement ». Dans quelles conditions l’annonce serait-elle exacte ? Dans quelles conditions serait-elle fausse ?
+> **Exacte si** les entreprises ont des commandes en hausse et des usines presque pleines ; si les banques répercutent la baisse ; si la dette des entreprises est supportable ; si l’inflation ne baisse pas autant que le taux, car seul le taux réel compte.
+> **Fausse si** la demande est faible : une machine gratuite reste inutile sans clients. Fausse aussi si l’incertitude domine, ou si les entreprises profitent des taux bas pour se désendetter ou racheter leurs actions.
+> **Conclusion.** La baisse des taux est une permission d’investir, pas une raison d’investir.
+
+= Principe d’accélération : Une variation de la demande provoque une variation plus forte de l’investissement.
+= Profitabilité : Écart entre la rentabilité d’un projet et le taux d’intérêt réel.
+= Effet de levier : Hausse de la rentabilité des propriétaires quand l’emprunt coûte moins que ce que rapporte le projet.
+
+!retenir Des clients, un taux réel supportable, une bonne rentabilité, et de la confiance. S’il en manque un, le stylo reste en l’air.
+
+# Trois portes | 3
+
+« Il me faut 300 000 €. » La phrase est simple. Le directeur de Ravel a pourtant devant lui un couloir et trois portes. Sur la première est écrit « chez vous ». Sur la deuxième, « chez le banquier ». Sur la troisième, « chez des inconnus ».
+
+## Ceux qui ont, ceux à qui il manque
+
+Certains agents ont une **capacité de financement** : surtout les ménages. D’autres ont un **besoin** : l’État, et une partie des entreprises. Le système financier fait passer l’argent des premiers aux seconds. S’il en manque à l’intérieur du pays, le reste du monde complète.
+
+## La carte des financements
+
+| | Interne | Externe direct | Externe indirect |
+| D’où vient l’argent ? | Des bénéfices gardés | Des épargnants, sur un marché | D’une banque |
+| Forme | Autofinancement | Actions, obligations | Crédit |
+| Coût visible | Aucun | Dividendes, intérêts, frais d’émission | Intérêts |
+| Atout | Liberté | Gros montants | Relation, souplesse |
+| Limite | Montant limité | Réservé aux grands, exige la transparence | Garanties, dépendance |
+
+!attention L’autofinancement semble gratuit. Il ne l’est pas : les actionnaires renoncent à des dividendes. Coût d’opportunité, encore et toujours.
+
+## Actions contre obligations
+
+| | Action | Obligation |
+| On devient… | Propriétaire d’une part | Prêteur |
+| On reçoit… | Un dividende, si l’entreprise gagne et décide d’en verser | Un intérêt prévu |
+| On peut… | Voter | Se faire rembourser à une date fixée |
+| En cas de faillite | Servi en dernier | Servi avant l’actionnaire |
+| Risque | Élevé | Plus faible, mais réel |
+
+Pour l’entreprise, émettre des actions apporte de l’argent **sans remboursement**, mais **dilue** le pouvoir des anciens propriétaires. S’endetter garde le pouvoir intact, mais impose des échéances, beau temps ou tempête.
+
+? Une famille possède 100 % d’une société et veut garder tous les votes. Quel financement externe préfère-t-elle ?
++ L’emprunt, bancaire ou obligataire
+~ L’émission de nouvelles actions
+~ Aucun, c’est impossible
+> Les nouvelles actions donneraient des votes à d’autres. La dette, non.
+
+## Et les petits ?
+
+Une boulangerie n’entre pas en Bourse. Elle a d’autres solutions :
+
+- le **crédit bancaire**, et des garanties publiques comme celles de Bpifrance ;
+- le **crédit entre entreprises** : payer son fournisseur à 30 jours, c’est emprunter 30 jours ;
+- le **financement participatif** : des particuliers donnent, prêtent ou investissent par une plateforme ;
+- le **capital-investissement** : un fonds entre au capital d’une jeune société risquée, l’aide à grandir, puis revend sa part ;
+- le **microcrédit** : de petites sommes pour ceux que les banques refusent.
+
+## Le choix de Ravel
+
+Le directeur dispose de 120 000 € de bénéfices gardés. Il demande 150 000 € à la Banque du Val sur sept ans, et une aide régionale de 30 000 € pour la machine, moins gourmande en énergie. Total : 300 000 €. Il a ouvert deux portes et une fenêtre.
+
+?! Trois entreprises cherchent de l’argent. A : un groupe coté, 500 millions d’euros pour construire une usine. B : une start-up sans chiffre d’affaires, 2 millions pour un médicament. C : un restaurant, 40 000 € pour une cuisine. Proposez à chacune la meilleure solution et justifiez.
+> **A : les marchés.** Le montant est élevé, l’entreprise est connue. Une émission d’obligations évite de diluer les actionnaires. Une partie peut venir de l’autofinancement.
+> **B : le capital-investissement.** Aucun revenu pour payer des intérêts, un risque énorme : aucune banque ne prêtera seule. Un fonds accepte de perdre neuf fois sur dix s’il gagne beaucoup la dixième. Des subventions à la recherche compléteront.
+> **C : le crédit bancaire.** Petit montant, activité classique, la cuisine sert de garantie. Un crédit-bail (location avec option d’achat) ou un prêt participatif sont possibles.
+
+= Capacité de financement : Situation d’un agent dont l’épargne dépasse l’investissement.
+= Dilution : Baisse de la part et des votes des anciens actionnaires quand de nouvelles actions sont créées.
+= Financement participatif : Collecte d’argent auprès de nombreux particuliers par une plateforme.
+= Capital-investissement : Prise de participation dans une entreprise non cotée, pour la faire grandir et revendre.
+
+!retenir Chez soi, chez le banquier, chez des inconnus. Le bon choix dépend de la taille, du risque et du pouvoir que l’on veut garder.
+
+# Banquier, drôle de métier | 3
+
+« En fait, demande Solal, vous vendez quoi ? » M. Vauquelin réfléchit. « Du temps, dit-il enfin. Et de la confiance. Je prends l’argent de gens pressés de le reprendre, et je le confie à des gens qui en ont besoin longtemps. » Solal ne plaisante plus.
+
+## Les quatre services d’une banque
+
+1. **Transformer les échéances.** Les dépôts sont à vue, les crédits durent vingt ans.
+2. **Regrouper et diviser.** Des milliers de petits dépôts deviennent un grand crédit.
+3. **Évaluer et surveiller.** La banque connaît les comptes du client. Elle réduit l’asymétrie d’information, avant (tri) et après (suivi).
+4. **Mutualiser le risque.** Un client qui échoue ne ruine personne.
+
+C’est l’**intermédiation**. La banque est payée par la **marge d’intérêt** : l’écart entre ce qu’elle reçoit des emprunteurs et ce qu’elle verse aux déposants. Elle ajoute des commissions.
+
+## Deux capitalismes
+
+| | Économie d’endettement | Économie de marchés |
+| Financement principal | Le crédit bancaire | Actions et obligations |
+| Exemple | France des années 1960, Allemagne | États-Unis |
+| Atout | Relation de longue durée | Finance bien l’innovation risquée |
+| Danger | Banques fragiles, financement coupé d’un coup | Marchés nerveux, vision courte |
+
+En Europe, les entreprises dépendent davantage des banques qu’aux États-Unis. Quand les banques toussent, l’économie européenne s’enrhume plus vite. C’est pourquoi l’Union veut créer un vrai marché commun de l’épargne et de l’investissement.
+
+## Désintermédiation : la banque change de chaise
+
+Depuis les années 1980, les grandes entreprises vont plus directement sur les marchés. On parle de **désintermédiation**. Les banques ont-elles disparu ? Non. Elles ont changé de rôle : elles organisent les émissions, achètent des titres, gèrent des fonds.
+
+? Une banque organise l’émission d’obligations d’une grande entreprise, achetées par des assureurs. Quel est le financement de l’entreprise ?
++ Direct, même si une banque aide à le réaliser
+~ Indirect, puisqu’une banque est présente
+~ Interne
+> Ce qui compte : qui porte la créance ? Ici, les assureurs. La banque n’est qu’un organisateur payé par une commission.
+
+## Pourquoi une banque peut tomber
+
+Son métier est fragile par construction. Si tous les déposants veulent leur argent le même jour, aucune banque au monde ne peut payer. C’est la **ruée bancaire**. Elle est contagieuse : la peur suffit. En mars 2023, une banque californienne, Silicon Valley Bank, a perdu 42 milliards de dollars de dépôts en une journée. Les files d’attente étaient sur les téléphones.
+
+Trois filets protègent l’épargnant européen :
+
+- la **garantie des dépôts** : 100 000 € par personne et par banque ;
+- la **banque centrale**, prêteur en dernier ressort ;
+- la **surveillance** : les grandes banques de la zone euro sont contrôlées par la BCE.
+
+Le filet crée un **aléa moral** : protégée, la banque pourrait prendre plus de risques. D’où des règles strictes de fonds propres.
+
+!luxembourg Au Luxembourg aussi, les dépôts sont garantis jusqu’à 100 000 € par personne et par banque. La place accueille des banques du monde entier et une énorme industrie de fonds, qui relève surtout de la finance directe.
+
+?! Un ami vous dit : « Les banques sont des parasites. On devrait tous se prêter directement par internet. » Répondez en cinq lignes, avec deux arguments pour lui et trois contre.
+> **Pour lui.** Le prêt direct supprime une marge. Il finance des projets que les banques refusent.
+> **Contre.** Le particulier ne sait pas trier les bons et les mauvais projets : l’asymétrie d’information est maximale. Il prête à un seul client et peut tout perdre, alors que la banque répartit. Son argent est bloqué plusieurs années, alors qu’il pourrait reprendre un dépôt demain.
+> **Conclusion.** Les plateformes complètent les banques. Elles ne remplacent pas la transformation des échéances ni la garantie des dépôts.
+
+= Transformation des échéances : Financement de crédits longs avec des dépôts à court terme.
+= Marge d’intérêt : Écart entre les intérêts reçus et les intérêts versés par une banque.
+= Désintermédiation : Recours plus fréquent aux marchés plutôt qu’aux banques.
+= Ruée bancaire : Retrait massif et simultané des dépôts, par peur de la faillite.
+= Prêteur en dernier ressort : Rôle de la banque centrale qui prête à une banque solide en panne de liquidités.
+
+!retenir La banque vend du temps, du tri et de la confiance. Elle est utile parce qu’elle transforme, et fragile pour la même raison.
+
+# Sel, or, papier, lignes | 3
+
+Mathurin tend un vieux pot à Solal. Dedans : une pièce trouée, un billet de 100 francs, un ticket de rationnement de 1943, un jeton de lavomatique et une capture d’écran de cryptomonnaie. « Lequel est de la monnaie ? » Solal hésite. Chacun l’a été, pour quelqu’un, un jour.
+
+## Pourquoi a-t-on inventé la monnaie ?
+
+Sans elle, c’est le **troc**. Mathurin veut une coupe de cheveux. Le coiffeur ne veut pas de miel. Il faut trouver un coiffeur qui aime le miel, le même jour. On appelle cela la **double coïncidence des besoins**. Et les prix ? Avec 100 produits, il faudrait connaître 4 950 taux d’échange. Avec une monnaie, 100 prix suffisent.
+
+| Fonction | Question | Ennemi |
+| Unité de compte | Combien ça vaut ? | Les prix qui changent chaque jour |
+| Moyen de paiement | Acceptez-vous ceci ? | La perte de confiance |
+| Réserve de valeur | Vaudra-t-elle encore quelque chose demain ? | L’inflation |
+
+## Une histoire de matière qui disparaît
+
+%flux De la marchandise à la ligne de compte : Sel, bétail, coquillages > Or et argent pesés > Pièces frappées > Billets échangeables contre de l’or > Billets sans or > Dépôts bancaires > Paiement par téléphone
+
+À chaque étape, la monnaie pèse moins et repose davantage sur la **confiance**. Aujourd’hui, un billet n’est échangeable contre rien. Il vaut parce que chacun sait que les autres l’accepteront, et parce que la loi lui donne **cours légal**.
+
+| Forme | Exemple | Part dans les paiements en valeur |
+| Fiduciaire | Pièces, billets | Très faible |
+| Scripturale | Dépôts sur les comptes | L’essentiel |
+
+!attention La carte, le chèque et le virement ne sont **pas** de la monnaie. Ce sont des moyens de la **déplacer**. La monnaie, c’est le solde du compte.
+
+## Les cryptomonnaies sont-elles des monnaies ?
+
+Passons-les au contrôle.
+
+- **Unité de compte ?** Presque personne ne fixe un loyer en bitcoins.
+- **Moyen de paiement ?** Rarement accepté, parfois lent et coûteux.
+- **Réserve de valeur ?** Le cours peut perdre la moitié en quelques mois.
+
+L’Union parle donc de **cryptoactifs**, encadrés par le règlement MiCA. Les **stablecoins**, liés à une monnaie comme le dollar, s’en rapprochent davantage. Leur solidité dépend des réserves de celui qui les émet.
+
+? Pourquoi un actif dont le prix varie de 10 % par jour fait-il une mauvaise monnaie ?
++ Il ne peut ni mesurer les prix, ni garder la valeur
+~ Il est trop lourd
+~ Il est interdit partout
+> Un café qui coûte 1 le matin et 1,1 le soir, c’est un mètre en caoutchouc.
+
+## L’euro numérique
+
+La Banque centrale européenne prépare un **euro numérique** : de la monnaie de banque centrale, comme un billet, mais dans un téléphone. Les arguments pour : ne pas dépendre de cartes et de plateformes américaines, garder une monnaie publique quand les billets reculent. Les craintes : la vie privée, et des dépôts qui quitteraient les banques. D’où l’idée d’un plafond par personne. Le projet attend encore une loi européenne.
+
+?! Dans un camp de prisonniers de la Seconde Guerre mondiale, l’économiste R. A. Radford a observé que les cigarettes servaient de monnaie. 1. Vérifiez les trois fonctions. 2. Que se passe-t-il quand un gros colis de cigarettes arrive ? 3. Et quand les prisonniers fument beaucoup, un soir de bombardement ?
+> **1. Fonctions.** Tout avait un prix en cigarettes : unité de compte. Tout le monde les acceptait, même les non-fumeurs : moyen de paiement. On pouvait les garder quelque temps : réserve de valeur.
+> **2. Le colis.** Plus de cigarettes pour la même quantité de pain : les prix en cigarettes montent. C’est une inflation d’origine monétaire.
+> **3. Le bombardement.** On fume la monnaie. Il en reste moins, les prix baissent : c’est une déflation.
+> **Leçon.** La valeur de la monnaie dépend de sa quantité par rapport aux biens. Friedman aurait apprécié.
+
+= Troc : Échange direct d’un bien contre un autre, sans monnaie.
+= Monnaie fiduciaire : Pièces et billets, dont la valeur repose sur la confiance.
+= Cours légal : Obligation d’accepter une monnaie en paiement sur un territoire.
+= Cryptoactif : Valeur numérique échangée grâce à un registre informatique partagé, sans banque centrale.
+
+!retenir Compter, payer, garder. La monnaie n’est plus une chose, c’est une confiance écrite quelque part.
+
+# L’argent qui s’écrit | 3
+
+« Vous allez voir un tour de magie, annonce M. Vauquelin. Regardez bien mes mains. » Il tape sept chiffres sur son clavier. Il appuie sur « Entrée ». « Voilà. Il y a maintenant 150 000 € de plus en France. » Solal cherche le lapin.
+
+## Le bilan de la banque
+
+Avant le crédit, la Banque du Val est au repos. Après, deux lignes apparaissent **en même temps**.
+
+| Actif : ce que possède la banque | Passif : ce qu’elle doit |
+| Crédit à Ravel : + 150 000 € | Dépôt de Ravel : + 150 000 € |
+
+L’actif et le passif sont égaux. Aucun autre client n’a perdu un centime. Le dépôt de Ravel est de la monnaie : il peut payer ses fournisseurs avec. **Le crédit a créé le dépôt.** Les économistes répètent : « les crédits font les dépôts ».
+
+## La monnaie meurt aussi
+
+Chaque mois, Ravel rembourse. Le crédit diminue à l’actif, le dépôt diminue au passif. La monnaie est **détruite**. Ce qui compte pour le pays, c’est donc la différence entre les nouveaux crédits et les remboursements.
+
+- Nouveaux crédits supérieurs aux remboursements : la quantité de monnaie augmente.
+- L’inverse : elle diminue. C’est arrivé après 1929.
+
+? Une banque accorde 40 millions de crédits et reçoit 28 millions de remboursements dans le mois. Que devient la masse monétaire, de son fait ?
++ Elle augmente de 12 millions
+~ Elle augmente de 68 millions
+~ Elle augmente de 40 millions
+> 40 créés, 28 détruits. Les intérêts versés, eux, passent dans les revenus de la banque, puis dans les salaires ou les dividendes.
+
+## Qui crée de la monnaie ?
+
+1. Les **banques commerciales** : par le crédit aux ménages, aux entreprises, à l’État. C’est de très loin la source principale. Elles créent aussi de la monnaie quand elles achètent un titre ou des devises.
+2. La **banque centrale** : elle émet les billets et les **réserves** des banques. C’est la **monnaie centrale**.
+3. L’**État** fait frapper les pièces. Une goutte d’eau.
+
+Il existe donc deux étages. En bas, la monnaie que vous utilisez, créée par les banques. En haut, celle que les banques utilisent entre elles, créée par la banque centrale.
+
+## Quand Ravel dépense
+
+Ravel paie 150 000 € à un fabricant de machines, client d’une autre banque, la Banque des Alpes. La Banque du Val perd le dépôt. Elle doit transférer 150 000 € de **monnaie centrale** à la Banque des Alpes. Si elle n’en a pas, elle l’emprunte : à une autre banque, sur le **marché interbancaire**, ou à la banque centrale.
+
+%flux La fuite : Ravel paie son fournisseur > Le dépôt change de banque > La Banque du Val doit de la monnaie centrale > Elle l’emprunte > Elle paie un taux d’intérêt
+
+Dans la réalité, les paiements se croisent toute la journée. La Banque des Alpes doit aussi de l’argent à la Banque du Val. Seul le solde est réglé.
+
+!scene « Donc vous pouvez vous prêter un million à vous-même et partir aux Seychelles ? » demande Solal. M. Vauquelin compte sur ses doigts. « Il faudrait que je le rembourse. Que je trouve la monnaie centrale quand l’hôtel sera payé. Que je mette des fonds propres de côté. Et que mon directeur soit aveugle. » Le chapitre suivant raconte ces quatre obstacles.
+
+?! Reconstituez le bilan simplifié. La Banque du Val a, à l’actif, 800 de crédits et 90 de réserves en monnaie centrale ; au passif, 810 de dépôts et 80 de fonds propres. Elle accorde un crédit de 50. Le client paie aussitôt 30 à une personne d’une autre banque. Donnez le bilan après le crédit, puis après le paiement. Combien de monnaie a été créée ?
+> **Après le crédit.** Actif : crédits 850, réserves 90, total 940. Passif : dépôts 860, fonds propres 80, total 940.
+> **Après le paiement.** Les dépôts baissent de 30 et les réserves aussi. Actif : crédits 850, réserves 60, total 910. Passif : dépôts 830, fonds propres 80, total 910.
+> **Monnaie créée.** 50. Les 30 payés n’ont pas disparu : ils sont devenus un dépôt dans l’autre banque.
+
+= Création monétaire : Augmentation de la quantité de monnaie, surtout par les crédits des banques.
+= Réserves bancaires : Monnaie centrale que les banques détiennent sur leur compte à la banque centrale.
+= Marché interbancaire : Marché où les banques se prêtent de la monnaie centrale.
+
+!retenir Prêter crée la monnaie, rembourser la détruit. La banque n’est pas un coffre, c’est une plume. Mais une plume surveillée.
+
+# Pourquoi pas à l’infini ? | 3
+
+Solal a bien compris : les banques fabriquent la monnaie en appuyant sur une touche. « Alors pourquoi ne pas appuyer toute la journée ? » M. Vauquelin sort une feuille et dessine quatre barrières, comme dans un concours de saut d’obstacles. Le cheval s’appelle Crédit.
+
+## Première barrière : le client
+
+Il faut quelqu’un qui **veut** emprunter et qui **peut** rembourser. En pleine récession, les bons clients se cachent. La création de monnaie ne se décrète pas : on propose, le client dispose.
+
+## Deuxième barrière : les fuites
+
+Chaque crédit finit en partie ailleurs. Il faut de la monnaie centrale pour trois raisons :
+
+- payer les autres banques ;
+- fournir des **billets** aux clients ;
+- constituer les **réserves obligatoires** : dans la zone euro, 1 % des dépôts à court terme.
+
+%courbes Combien de crédits pour 100 € de réserves ? Dessin de principe :: euros de crédits possibles
+| Part des fuites en % | Crédits possibles |
+| 10 | 1000 |
+| 20 | 500 |
+| 25 | 400 |
+| 40 | 250 |
+| 50 | 200 |
+
+Plus les fuites sont fortes, moins 100 € de réserves soutiennent de crédits. C’est l’idée du **multiplicateur de crédit** : 1 ÷ taux de fuite. Aujourd’hui, beaucoup d’économistes préfèrent la lire à l’envers : les banques prêtent d’abord, puis cherchent les réserves, que la banque centrale leur fournit à un certain prix.
+
+## Troisième barrière : les fonds propres
+
+Un crédit peut ne pas être remboursé. La perte est prise sur les **fonds propres**, l’argent des actionnaires. Les accords de **Bâle III**, nés après 2008, imposent :
+
+| Règle | Idée |
+| Ratio de solvabilité | Assez de fonds propres par rapport aux risques : au moins 10,5 % avec les coussins de base |
+| Ratio de levier | Au moins 3 % de l’ensemble du bilan, sans pondération |
+| Ratio de liquidité | De quoi tenir 30 jours de panique |
+
+Plus un crédit est risqué, plus il « consomme » de fonds propres. Prêter à une jeune entreprise coûte donc plus cher à la banque que prêter à un État solide.
+
+## Quatrième barrière : la banque centrale
+
+Elle fixe le prix de la monnaie centrale. Quand elle augmente ses taux, tout le crédit renchérit. Elle ne tient pas la bride de chaque cheval, mais elle règle la hauteur de la barrière.
+
+? Quelle barrière la banque centrale déplace-t-elle quand elle augmente son taux ?
++ Le coût de la monnaie centrale
+~ L’honnêteté des clients
+~ Le nombre d’agences
+> C’est le lien entre ce chapitre et la politique monétaire du module 5.
+
+## Compter la monnaie
+
+La **masse monétaire** se mesure par cercles, du plus liquide au moins liquide.
+
+| Agrégat | Ce que l’on ajoute |
+| M1 | Billets, pièces, dépôts à vue |
+| M2 | Dépôts à terme jusqu’à deux ans, livrets |
+| M3 | Parts de fonds monétaires, titres courts émis par les banques |
+
+La **liquidité** est la facilité à transformer un bien en moyen de paiement. Un billet est liquide. Un livret, presque. Une maison, pas du tout.
+
+L’origine de la monnaie se lit dans les **contreparties** de M3 : crédits au secteur privé, crédits aux administrations, créances sur l’étranger.
+
+## Trop de monnaie fait-elle monter les prix ?
+
+La **théorie quantitative** tient en une ligne : **M × V = P × Y**. M est la quantité de monnaie, V sa vitesse de circulation, P les prix, Y la production. Si V et Y ne bougent pas, doubler M double P.
+
+Entre 2015 et 2021, la monnaie a beaucoup augmenté en Europe et les prix très peu : la vitesse avait ralenti, l’argent dormait. Puis, en 2021 et 2022, les prix ont bondi, surtout à cause de l’énergie et des pénuries. La relation existe, mais elle n’est pas une horloge.
+
+?! M vaut 5 000, la production réelle Y vaut 10 000, le niveau des prix P vaut 1. 1. Calculez V. 2. La monnaie augmente de 10 % et la production de 2 %, V est stable. Que deviennent les prix ? 3. En réalité, V baisse de 6 %. Refaites le calcul.
+> **1.** V = P × Y ÷ M = 10 000 ÷ 5 000 = 2.
+> **2.** P = M × V ÷ Y = 5 500 × 2 ÷ 10 200 = 1,078 : les prix montent de 7,8 %.
+> **3.** V = 1,88. P = 5 500 × 1,88 ÷ 10 200 = 1,0137 : + 1,4 % seulement. Une monnaie qui dort ne fait presque pas monter les prix.
+
+= Réserves obligatoires : Part minimale des dépôts que les banques doivent garder à la banque centrale.
+= Accords de Bâle : Règles internationales sur les fonds propres et la liquidité des banques.
+= Agrégat monétaire : Ensemble de moyens de paiement et de placements liquides, comme M1, M2 ou M3.
+= Vitesse de circulation : Nombre de fois qu’un euro sert à payer pendant une année.
+
+!retenir Un client solide, des réserves, des fonds propres, un taux acceptable. Quatre barrières, et le cheval Crédit reste raisonnable, en général.
+
+# Titres neufs, titres d’occasion | 3
+
+Wassim a acheté une action d’un fabricant de puces. « J’ai donné 90 € à cette entreprise ! » Mme Delcourt secoue la tête. « Tu les as donnés à un dentiste de Toulouse, qui voulait refaire sa cuisine. » L’entreprise n’a rien vu passer. Et pourtant, le geste de Wassim lui est utile.
+
+## Le marché primaire et le marché secondaire
+
+| | Primaire | Secondaire |
+| On échange… | Des titres **neufs** | Des titres **déjà émis** |
+| Qui reçoit l’argent ? | L’entreprise ou l’État | L’ancien propriétaire du titre |
+| Utilité | Financer | Donner de la **liquidité** et un prix |
+
+La **Bourse** est surtout un marché secondaire. Sans lui, personne n’achèterait de titre neuf. Qui prêterait à l’État pour trente ans sans pouvoir revendre ?
+
+## Trois compartiments
+
+- Le **marché monétaire** : l’argent à court terme, moins d’un an. Banques, trésoreries, bons du Trésor.
+- Le **marché financier** : actions et obligations, long terme.
+- Le **marché des changes** : les monnaies. C’est le plus grand du monde, avec des milliers de milliards de dollars échangés **par jour**.
+
+À côté vivent les **produits dérivés** : des contrats dont la valeur dépend d’un autre prix. Un agriculteur peut fixer dès mars le prix du blé qu’il livrera en août. Il se protège : c’est la **couverture**. En face, quelqu’un accepte le risque pour gagner : c’est la **spéculation**. L’un a besoin de l’autre.
+
+? Un exportateur sera payé 1 million de dollars dans trois mois et craint une baisse du dollar. Que peut-il faire ?
++ Vendre ses dollars à terme, à un cours fixé aujourd’hui
+~ Attendre et prier
+~ Acheter encore plus de dollars
+> Il renonce à un gain possible pour éviter une perte. C’est une assurance.
+
+## Comment naît un cours
+
+Le prix d’une action dépend des bénéfices **attendus**, du taux d’intérêt et du risque. Une entreprise annonce un bon résultat et son action baisse. Absurde ? Non : les acheteurs attendaient encore mieux. L’attente était déjà dans le prix.
+
+L’hypothèse d’**efficience** d’Eugene **Fama** dit que le cours contient à tout instant toute l’information connue. Personne ne peut donc battre le marché durablement, sauf avec de la chance. En face, Robert **Shiller** montre que les cours varient beaucoup trop pour être seulement raisonnables. Ils ont reçu le prix Nobel **la même année**, en 2013. L’économie a de l’humour.
+
+## Les services rendus
+
+1. **Financer** l’investissement et la dette publique.
+2. **Orienter** l’épargne vers les projets jugés les meilleurs.
+3. **Répartir** les risques entre ceux qui les fuient et ceux qui les acceptent.
+4. **Évaluer** : un cours est une note, donnée chaque seconde.
+5. **Changer de mains** : fusions, rachats, successions.
+
+!luxembourg La Bourse de Luxembourg est l’une des plus anciennes places pour les **obligations internationales**. Elle a accueilli la première euro-obligation en 1963 et la première obligation verte en 2007.
+
+?! Vrai ou faux ? Justifiez en une phrase. 1. Une entreprise dont l’action double en Bourse a deux fois plus d’argent en caisse. 2. Le marché secondaire est inutile aux entreprises. 3. La spéculation est toujours nuisible. 4. Une obligation d’État est un titre de propriété sur l’État.
+> **1. Faux.** L’échange se fait entre épargnants. L’entreprise en profite seulement si elle émet de nouvelles actions, qu’elle vendra plus cher.
+> **2. Faux.** Il rend les titres faciles à revendre, donc plus attirants à l’émission, et il fournit un prix.
+> **3. Faux.** Elle apporte de la liquidité et prend les risques que d’autres veulent éviter. Elle devient nuisible quand elle amplifie les mouvements.
+> **4. Faux.** C’est une créance : l’État doit rembourser et payer des intérêts.
+
+= Marché secondaire : Marché où s’échangent des titres déjà émis.
+= Produit dérivé : Contrat dont la valeur dépend du prix d’un autre actif.
+= Couverture : Opération qui réduit un risque de prix.
+= Efficience des marchés : Hypothèse selon laquelle les cours reflètent toute l’information disponible.
+
+!retenir Le marché primaire finance, le secondaire rassure. On n’achète un billet d’entrée que si la porte de sortie est ouverte.
+
+# La balançoire des taux | 3
+
+Au square de Valbrune, une balançoire à bascule. D’un côté, Solal écrit à la craie « taux d’intérêt ». De l’autre, « prix des obligations ». Il s’assoit d’un côté. L’autre s’envole. Honorine applaudit : elle vient de comprendre pourquoi son vieux placement a perdu de la valeur.
+
+## Un petit calcul qui change tout
+
+Honorine possède une obligation : 1 000 €, un **coupon** de 2 % par an, soit 20 €, remboursement dans un an. Les taux passent à 4 %. Un titre neuf rapporte 40 €.
+
+Qui voudrait lui racheter le sien 1 000 € ? Personne. À quel prix devient-il intéressant ? L’acheteur recevra 1 020 € dans un an. Pour gagner 4 %, il doit payer 1 020 ÷ 1,04 = **980,77 €**.
+
+| Taux du marché | Prix du titre d’Honorine, un an avant la fin |
+| 1 % | 1 009,90 € |
+| 2 % | 1 000,00 € |
+| 3 % | 990,29 € |
+| 4 % | 980,77 € |
+| 5 % | 971,43 € |
+
+Quand les taux montent, le prix des titres anciens baisse. Et **plus l’échéance est lointaine, plus la chute est forte**. Si Honorine attend la fin, elle récupère ses 1 000 €. Elle ne perd que si elle vend avant.
+
+? Silicon Valley Bank avait placé beaucoup de dépôts dans des obligations longues à taux bas. Que s’est-il passé quand les taux ont bondi en 2022 ?
++ La valeur de ses titres a chuté, puis elle a dû vendre à perte pour payer les retraits
+~ Ses titres ont pris de la valeur
+~ Rien du tout
+> Une perte cachée devient une perte réelle le jour où l’on doit vendre.
+
+## Pourquoi les taux diffèrent
+
+Un taux d’intérêt est un empilement.
+
+%pyramide Ce que contient un taux d’intérêt : Prime de risque de l’emprunteur > Prime pour la durée > Compensation de l’inflation attendue > Prix du temps
+
+- Un emprunteur fragile paie une **prime de risque**. Entre deux États, on parle d’**écart de taux**, ou « spread ». Des **agences de notation** donnent des notes, de AAA à D.
+- Prêter pour longtemps est plus risqué : le taux long dépasse en général le taux court.
+
+En novembre 2026, l’État français emprunte à dix ans autour de **4,8 %**. En octobre 2026, le taux avait dépassé 5 %. En 2020, il était négatif : on payait pour prêter à la France.
+
+## La courbe des taux
+
+%courbes Deux courbes des taux, dessin de principe :: %
+| Durée en années | Situation normale | Courbe inversée |
+| 1 | 2 | 4,2 |
+| 2 | 2,4 | 3,9 |
+| 5 | 3 | 3,5 |
+| 10 | 3,5 | 3,2 |
+| 20 | 3,9 | 3,1 |
+
+Quand les taux courts dépassent les taux longs, la courbe est **inversée**. Les prêteurs s’attendent à une baisse des taux, donc à un ralentissement. C’est un signal d’alerte, souvent juste, pas toujours.
+
+## Les monnaies, un marché de désirs
+
+Le **taux de change** est le prix d’une monnaie. Si 1 € vaut 1,10 $, puis 1,20 $, l’euro s’**apprécie**.
+
+| L’euro s’apprécie | Effet |
+| Pour l’importateur de pétrole | Le baril coûte moins cher en euros |
+| Pour Ravel, qui vend aux États-Unis | Ses sacs coûtent plus cher aux Américains |
+| Pour le touriste français à New York | Le voyage est moins cher |
+
+Ce qui fait monter une monnaie : des taux d’intérêt plus hauts, une balance courante en excédent, la confiance, et l’opinion des autres sur l’opinion des autres.
+
+?! Ravel vend 5 000 sacs aux États-Unis à 80 $. Le coût est de 45 € par sac. L’euro passe de 1,10 $ à 1,25 $. Calculez la marge totale en euros avant et après, si le prix en dollars ne change pas. Quelles sont les options de Ravel ?
+> **Avant.** 80 ÷ 1,10 = 72,73 € par sac. Marge : 27,73 € × 5 000 = 138 636 € environ.
+> **Après.** 80 ÷ 1,25 = 64 €. Marge : 19 € × 5 000 = 95 000 €. Perte : près de 44 000 €, soit 31 %.
+> **Options.** Augmenter le prix en dollars et perdre des clients, selon l’élasticité. Accepter une marge plus faible. Se couvrir à terme pour les prochaines ventes. Acheter du tissu en dollars pour équilibrer. Miser sur la qualité, pour rendre la demande moins sensible au prix.
+
+= Coupon : Intérêt versé chaque année par une obligation.
+= Prime de risque : Supplément d’intérêt demandé à un emprunteur moins sûr.
+= Courbe des taux : Graphique des taux d’intérêt selon la durée du prêt.
+= Taux de change : Prix d’une monnaie exprimé dans une autre.
+
+!retenir Taux en haut, prix des obligations en bas. Une balançoire, un seul mouvement, des milliers de milliards qui se balancent.
+
+# Quand la fête s’arrête | 3
+
+En 1637, à Haarlem, un bulbe de tulipe se vendait le prix d’une maison. Un matin de février, une vente aux enchères commence. Personne ne lève la main. Le lendemain, un bulbe valait à peu près un oignon. Mathurin raconte cette histoire chaque fois que Wassim sort son téléphone.
+
+## Anatomie d’une bulle
+
+Une **bulle** est une hausse des prix qui se nourrit d’elle-même : on achète parce que cela monte, et cela monte parce qu’on achète.
+
+%flux La vie d’une bulle : Une vraie nouveauté > Des gains rapides > Du crédit facile > Tout le monde s’y met > Un doute > Tout le monde vend > Les dettes restent
+
+L’économiste Hyman **Minsky** a décrit la mécanique : **« la stabilité rend instable »**. Quand tout va bien longtemps, on oublie le danger. Il distingue trois sortes d’emprunteurs :
+
+| Emprunteur | Ses revenus couvrent… |
+| Prudent | Les intérêts et le capital |
+| Spéculatif | Les intérêts seulement ; il compte emprunter à nouveau |
+| À la Ponzi | Ni l’un ni l’autre ; il compte sur la hausse du prix |
+
+Plus la fête dure, plus la troisième catégorie grossit. On appelle **moment Minsky** l’instant où la musique s’arrête.
+
+## 2008, la leçon grandeur nature
+
+1. **Des crédits à des ménages fragiles**, aux États-Unis : les « subprimes ». Le prix des maisons monte, donc tout semble sûr.
+2. **La titrisation** : les banques découpent ces crédits en titres et les vendent au monde entier. Le risque ne disparaît pas. Il devient introuvable.
+3. **Les prix baissent** en 2006 et 2007. Les défauts explosent.
+4. **La confiance s’éteint** : aucune banque ne sait ce que contient le bilan des autres. Elles ne se prêtent plus.
+5. **15 septembre 2008** : Lehman Brothers fait faillite. La panique devient mondiale.
+6. **L’économie réelle** suit : moins de crédit, moins d’achats, licenciements. En 2009, le PIB français recule de près de 3 %.
+
+On y retrouve tout le module : asymétrie d’information, aléa moral, prix des titres, ruée bancaire.
+
+? Pourquoi la titrisation a-t-elle aggravé la crise ?
++ Celui qui accordait le crédit le revendait : il n’avait plus intérêt à bien trier
+~ Elle interdisait aux ménages de rembourser
+~ Elle augmentait les taux de la BCE
+> C’est un aléa moral. Quand on ne garde pas le risque, on regarde moins bien.
+
+## Risque systémique et domino
+
+Le **risque systémique** est celui de l’effondrement de tout le système. Trois courroies le transmettent :
+
+- les **liens directs** : la banque A doit de l’argent à la banque B ;
+- les **ventes forcées** : tout le monde vend les mêmes titres, dont le prix s’écroule ;
+- la **panique** : on retire son argent même des banques saines.
+
+Certaines banques sont « trop grandes pour faire faillite ». Le savoir les rend moins prudentes. Aléa moral, encore.
+
+## Ce que l’on a changé
+
+- Plus de **fonds propres** et de liquidités (Bâle III).
+- En Europe, une **union bancaire** : surveillance commune par la BCE, règles pour fermer une banque sans argent public. Les actionnaires et créanciers paient d’abord.
+- Des **tests de résistance** : « Que devient votre banque si l’immobilier perd 30 % ? »
+- Un regard sur l’ensemble : la politique **macroprudentielle**. En France, une autorité limite par exemple la durée et le poids des crédits immobiliers.
+
+Restent des zones d’ombre : fonds peu réglementés, cryptoactifs, dettes publiques élevées. La prochaine crise ne ressemblera pas à la précédente. C’est même la seule chose certaine.
+
+?! En 2026, les actions de quelques entreprises de l’intelligence artificielle représentent une part énorme de la hausse des Bourses. Est-ce une bulle ? Donnez deux arguments pour, deux contre, et dites quel indicateur vous surveilleriez.
+> **Pour.** Les cours montent plus vite que les bénéfices, sur la foi de promesses lointaines. Des entreprises se financent les unes les autres, ce qui peut gonfler artificiellement les ventes.
+> **Contre.** Plusieurs de ces entreprises gagnent déjà beaucoup d’argent, contrairement à celles de l’an 2000. La technique a des usages réels et répandus, et les investissements restent pour partie autofinancés.
+> **À surveiller.** La part de **dette** dans le financement des centres de données, et l’écart entre les investissements et les recettes réelles. Une bulle payée par des actionnaires fait mal ; une bulle payée à crédit fait une crise.
+> **Prudence.** On n’est sûr d’une bulle qu’après son éclatement.
+
+= Titrisation : Transformation de crédits en titres que l’on peut vendre.
+= Risque de système : Autre nom du risque systémique : la chute d’un acteur menace l’ensemble de la finance.
+= Politique macroprudentielle : Règles qui protègent la stabilité de tout le système financier, pas d’une seule banque.
+= Moment Minsky : Instant où les emprunteurs doivent vendre leurs actifs, ce qui fait s’effondrer les prix.
+
+!retenir Une bulle a besoin d’une belle histoire et de beaucoup de crédit. Quand la musique s’arrête, l’histoire s’oublie, la dette reste.
+# Peser un pays | 4
+
+« Combien pèse la France ? » demande Honorine au dessert. Solal propose le poids des montagnes. Wassim pense au nombre d’habitants. Mme Delcourt pose un chiffre sur la nappe : **2 991,1 milliards d’euros**. « En un an. Et votre tarte n’est pas dedans. » Honorine reprend l’assiette, un peu vexée.
+
+## Une définition en quatre morceaux
+
+Le **produit intérieur brut** (PIB) mesure la valeur des biens et services **finals** produits **sur un territoire** pendant une **période**, en général un an ou un trimestre.
+
+| Mot | Ce qu’il exclut |
+| Valeur | On additionne des euros, pas des tonnes et des heures |
+| Finals | On ne compte pas la farine déjà comprise dans le pain |
+| Sur un territoire | L’atelier de Ravel à Porto compte au **Portugal** |
+| Pendant une période | Une maison de 1970 revendue en 2025 n’y est pas ; les frais du notaire, si |
+
+« Brut » signifie que l’on n’a pas retiré l’usure des machines et des bâtiments. En la retirant, on obtient le **produit intérieur net**.
+
+## Marchand et non marchand
+
+La boulangerie vend. L’école ne vend pas. Le PIB contient pourtant les deux.
+
+- Production **marchande** : vendue à un prix qui couvre plus de la moitié des coûts.
+- Production **non marchande** : gratuite ou presque. Faute de prix de vente, on la compte par son **coût** : salaires des professeurs, électricité, usure des bâtiments.
+
+Conséquence curieuse : si les professeurs sont mieux payés, le PIB augmente, même si les élèves n’ont rien appris de plus.
+
+? Qu’est-ce qui augmente le PIB français de l’année ?
++ Une infirmière espagnole soigne des patients à Lyon
+~ Une usine française ouvre au Maroc
+~ Honorine revend son vieux buffet à un voisin
+> L’infirmière produit **sur le territoire**. L’usine produit au Maroc. Le buffet a déjà été compté l’année de sa fabrication.
+
+## Ce que l’on doit deviner
+
+Le PIB n’est pas une mesure, c’est une **estimation**. L’Insee utilise des déclarations fiscales, des enquêtes, des factures. Il ajoute :
+
+- le **travail non déclaré**, estimé grâce aux contrôles ;
+- les **loyers imputés** : le propriétaire de son logement se « verse » un loyer. Sans cela, un pays où l’on achète sa maison paraîtrait plus pauvre qu’un pays où l’on loue ;
+- certaines activités illégales, comme le trafic de drogue, quand elles sont librement consenties.
+
+Il n’ajoute pas le bénévolat, ni la cuisine de tous les soirs. Des économistes ont estimé que ces heures représentent à peu près autant que le travail payé.
+
+## Les premières versions sont fausses, et c’est normal
+
+Trente jours après la fin d’un trimestre, l’Insee publie une première estimation. Puis il la corrige, plusieurs fois, pendant trois ans. Un chiffre qui passe de 0,2 % à 0,3 % n’est pas un scandale. C’est le travail qui avance.
+
+| Territoire, 2025 | Ordre de grandeur du PIB |
+| France | Environ 3 000 milliards d’euros |
+| Luxembourg | Moins de 100 milliards d’euros |
+| Monde | Plus de 100 000 milliards de dollars |
+
+?! Pour chaque événement, dites s’il augmente, diminue ou ne change pas le PIB de la France, et pourquoi : 1. un couple qui payait une garde d’enfant décide de garder lui-même ses enfants ; 2. une tempête détruit 2 000 toits, que l’on répare ; 3. un footballeur français joue à Madrid ; 4. une entreprise fabrique 100 voitures et n’en vend que 60 ; 5. une commune embauche un jardinier.
+> **1. Baisse.** Le service payé disparaît des comptes. L’enfant, lui, est tout aussi bien gardé.
+> **2. Hausse.** Les réparations sont une production. Les toits perdus, eux, ne sont pas retirés du PIB : ils réduisent le **patrimoine**.
+> **3. Aucun effet.** Il produit en Espagne.
+> **4. Hausse de 100 voitures.** Les 40 invendues sont comptées dans les **stocks**.
+> **5. Hausse.** Son salaire entre dans la production non marchande de la commune.
+
+= Produit intérieur net : PIB diminué de l’usure du capital.
+= Production non marchande : Services gratuits ou presque, évalués par leur coût de production.
+= Loyer imputé : Loyer fictif que se verse le propriétaire qui occupe son logement.
+
+!retenir Des biens finals, sur un territoire, pendant un an. Le PIB compte ce qui se produit, pas ce qui est utile, ni ce qui existe déjà.
+
+# Trois chemins, un seul sommet | 4
+
+Trois randonneurs montent au même refuge. Le premier passe par la forêt, le deuxième par la crête, le troisième suit la rivière. Là-haut, ils comparent leur altitude : 2 991,1 pour tout le monde. S’il y avait un écart, ce ne serait pas la montagne qui aurait bougé. Ce serait une boussole.
+
+## Le chemin de la production
+
+**PIB = somme des valeurs ajoutées + impôts sur les produits − subventions sur les produits.**
+
+La valeur ajoutée est ce que chaque entreprise apporte. Les impôts sur les produits, surtout la **TVA**, s’ajoutent pour passer du prix du producteur au prix payé par le client.
+
+Pour quel secteur ? En France, les services marchands apportent plus de la moitié de la valeur ajoutée, les services non marchands plus d’un cinquième.
+
+Vous retrouverez la répartition complète au premier module, dans le chapitre « De la charrue au clavier ».
+
+## Le chemin de la demande
+
+Qui a acheté la production ? C’est l’**équation emplois-ressources**, que l’on peut écrire comme un compte en deux colonnes.
+
+| Ressources, 2025 | Md€ | Emplois, 2025 | Md€ |
+| PIB | 2 991,1 | Consommation des ménages et des associations | 1 615,5 |
+| Importations | 1 023,8 | Consommation des administrations | 719,6 |
+| | | Investissement (FBCF) | 663,6 |
+| | | Variation des stocks | 6,8 |
+| | | Exportations | 1 009,4 |
+| **Total** | **4 014,9** | **Total** | **4 014,9** |
+
+D’où la formule la plus utile de tout le livre :
+
+**PIB = C + G + I + variation de stocks + X − M**
+
+!attention Pourquoi retirer les importations ? Pas parce qu’elles sont mauvaises. Quand un ménage achète un téléphone fabriqué en Asie, il est compté dans C. Il faut l’enlever ensuite, car il n’a pas été produit ici. Un euro de plus d’importation ne fait donc pas baisser le PIB : il annule un euro déjà compté.
+
+## Le chemin du revenu
+
+Toute valeur produite est distribuée à quelqu’un.
+
+**PIB = rémunération des salariés + excédent brut d’exploitation et revenu mixte + impôts sur la production et les importations − subventions.**
+
+En simplifiant pour les entreprises : environ deux tiers pour les salariés, près d’un tiers pour les profits, le reste en impôts sur la production.
+
+? Une entreprise verse 60 de salaires, 4 d’impôts sur la production et garde 26. Elle a acheté pour 110 de matières. Quelle est sa valeur ajoutée ?
++ 90
+~ 200
+~ 86
+> 60 + 4 + 26 = 90. Les matières n’entrent pas : elles sont la valeur ajoutée des fournisseurs. La production, elle, vaut 200.
+
+## Les contributions à la croissance
+
+En 2025, le PIB augmente de 0,8 %. Grâce à qui ? On calcule la **contribution** de chaque emploi : sa croissance multipliée par son poids dans le PIB.
+
+| Contribution, en points | 2025 |
+| Consommation des ménages et des administrations | + 0,3 |
+| Investissement | + 0,1 |
+| Variation de stocks | + 0,5 |
+| Commerce extérieur | − 0,2 |
+| **Total** (aux arrondis près) | **+ 0,8** |
+
+Lecture : plus de la moitié de la croissance vient des **stocks**. Des entreprises ont produit sans encore vendre. C’est une croissance fragile. Un stock finit toujours par se vider, et ce jour-là, il compte négativement. En lisant seulement « + 0,8 % », on serait passé à côté.
+
+?! Le royaume de Miellande publie, en millions : consommation des ménages 520, consommation des administrations 180, FBCF 160, variation de stocks −10, exportations 240, importations 260. Rémunération des salariés 430, impôts nets de subventions 110. 1. Calculez le PIB. 2. Déduisez l’excédent brut d’exploitation. 3. L’investissement a progressé de 5 % : quelle est sa contribution à la croissance ? Prenez un PIB de 800 l’année précédente et un investissement de 152,4.
+> **1. PIB.** 520 + 180 + 160 − 10 + 240 − 260 = 830 millions.
+> **2. EBE.** 830 − 430 − 110 = 290 millions, revenu mixte compris.
+> **3. Contribution.** La hausse de l’investissement vaut 160 − 152,4 = 7,6. Rapportée au PIB de l’année précédente : 7,6 ÷ 800 = 0,95 point. On retrouve : poids de 19,05 % × croissance de 5 % = 0,95 point.
+
+= Équation emplois-ressources : Égalité entre ce qui est disponible (PIB et importations) et ce qui en est fait.
+= Contribution à la croissance : Part de la croissance du PIB due à un élément, égale à sa croissance multipliée par son poids.
+
+!retenir Ce qui est produit est acheté par quelqu’un et rapporte à quelqu’un. Trois comptes, un seul chiffre. Et regardez toujours d’où vient la croissance.
+
+# Le prix ou la taille | 4
+
+Le carnet de Mathurin est formel : 12 000 € de miel vendus en 2020, 15 000 € en 2025. « Plus 25 % ! » triomphe-t-il. Solal regarde la ligne d’en dessous. En 2020, le pot valait 10 €. En 2025, 15 €. « Papi, tu as vendu 1 200 pots, puis 1 000. » Le silence qui suit s’appelle l’effet prix.
+
+## Valeur et volume
+
+- **En valeur** (ou nominal, à prix courants) : on utilise les prix de l’année.
+- **En volume** (ou réel, à prix constants) : on neutralise la hausse des prix.
+
+| Le miel de Mathurin | 2020 | 2025 | Évolution |
+| Prix du pot | 10 € | 15 € | + 50 % |
+| Pots vendus | 1 200 | 1 000 | − 16,7 % |
+| Recette | 12 000 € | 15 000 € | + 25 % |
+
+Vérifions avec les **coefficients multiplicateurs** : 1,50 × 0,8333 = 1,25. La règle ne change jamais :
+
+**coefficient de valeur = coefficient de prix × coefficient de volume**
+
+## Le déflateur
+
+Pour passer de l’un à l’autre, on divise par un indice de prix.
+
+**Valeur en volume = valeur ÷ indice de prix × 100**
+
+Pour le PIB, l’indice s’appelle le **déflateur**. En 2025 : PIB en valeur + 1,9 %, prix du PIB + 1,1 %. Donc volume : 1,019 ÷ 1,011 = 1,0079, soit **+ 0,8 %**. Le chiffre annoncé au journal télévisé est toujours celui du volume.
+
+? Le salaire de Tomasz augmente de 3 %, les prix de 5 %. Comment évolue son pouvoir d’achat ?
++ Il baisse d’environ 1,9 %
+~ Il monte de 3 %
+~ Il baisse de 8 %
+> 1,03 ÷ 1,05 = 0,981. La soustraction, 3 − 5 = −2, donne une bonne approximation quand les taux sont petits.
+
+## Quatre outils à garder dans la poche
+
+| Outil | Calcul | Exemple |
+| Variation en pourcentage | (arrivée − départ) ÷ départ × 100 | De 80 à 92 : + 15 % |
+| Indice | valeur ÷ valeur de base × 100 | 92 pour une base 80 : 115 |
+| Taux moyen annuel | (arrivée ÷ départ) puissance (1 ÷ nombre d’années) − 1 | De 100 à 121 en 2 ans : 10 % par an |
+| Points de pourcentage | taux − taux | De 7,5 % à 8,2 % de chômage : + 0,7 **point** |
+
+!attention Passer de 5 % à 6 %, c’est une hausse de **1 point** et de **20 %**. Confondre les deux est l’erreur la plus fréquente des copies, et des journaux.
+
+Dernier piège : les variations **ne s’additionnent pas**. + 10 % puis − 10 % : 1,1 × 0,9 = 0,99. On a perdu 1 %.
+
+## La règle de 70
+
+Combien d’années faut-il pour doubler ? Divisez 70 par le taux de croissance.
+
+| Croissance par an | Durée pour doubler |
+| 1 % | 70 ans |
+| 2 % | 35 ans |
+| 5 % | 14 ans |
+| 7 % | 10 ans |
+
+À 5 % par an, comme pendant les Trente Glorieuses, un enfant devient quatre fois plus riche que ses parents au même âge. À 0,8 %, il faut presque un siècle pour doubler. Une petite différence de taux change une époque.
+
+?! Le PIB en valeur d’un pays passe de 500 à 583,2 en trois ans. L’indice des prix passe de 100 à 108. 1. Calculez l’évolution en valeur et en volume. 2. Calculez le taux moyen annuel en volume. 3. La population a augmenté de 4 %. Que devient le PIB réel par habitant ?
+> **1.** En valeur : 583,2 ÷ 500 = 1,1664, soit + 16,6 %. En volume : 1,1664 ÷ 1,08 = 1,08, soit + 8,0 %.
+> **2.** 1,08 puissance (1 ÷ 3) = 1,026, soit + 2,6 % par an.
+> **3.** 1,08 ÷ 1,04 = 1,0385, soit + 3,8 % en trois ans. La moitié de la croissance a servi à suivre la population.
+
+= Déflateur du PIB : Indice qui mesure la hausse des prix de tout ce qui est produit.
+= Prix constants : Prix d’une année de référence, utilisés pour mesurer les seules quantités.
+= Point de pourcentage : Unité de l’écart entre deux pourcentages.
+= Taux de croissance annuel moyen : Taux constant qui mènerait de la valeur de départ à celle d’arrivée.
+
+!retenir Valeur = prix × volume. Avant d’applaudir une hausse, demandez toujours : est-ce le prix, ou la taille ?
+
+# Le Luxembourgeois moyen n’existe pas | 4
+
+Un classement mondial affiche le Luxembourg tout en haut du PIB par habitant. Honorine imagine des fontaines de champagne. « Ils sont donc deux fois plus riches que nous ? » Mme Delcourt ouvre la porte de la gare un lundi matin, en pensée. Et des trains entiers en descendent.
+
+## Pourquoi diviser
+
+Comparer deux pays par leur PIB total, c’est comparer un village et une ville. On divise donc par la population. Mais trois pièges attendent.
+
+**Piège 1 : la monnaie.** Convertir au taux de change du jour ? Un café coûte 1,50 € ici, l’équivalent de 0,60 € ailleurs. Le même revenu n’achète pas la même chose. On utilise donc la **parité de pouvoir d’achat** (PPA) : un taux de conversion imaginaire qui égalise le prix d’un même panier.
+
+!exemple [Le panier] Un panier identique coûte 100 € en France et 3 000 couronnes dans un autre pays. La PPA est de 30 couronnes pour 1 €. Si le taux de change réel est de 40 couronnes, un revenu de 60 000 couronnes vaut 1 500 € au taux du marché, mais **2 000 €** de pouvoir d’achat.
+
+**Piège 2 : qui produit, qui habite ?** Au Luxembourg, près d’un salarié sur deux vit en France, en Belgique ou en Allemagne. Il ajoute au PIB, en haut de la fraction. Il n’est pas compté dans la population, en bas. Le rapport est gonflé.
+
+**Piège 3 : à qui revient l’argent ?** Le **revenu national brut** (RNB) corrige ce point :
+
+**RNB = PIB + revenus reçus de l’étranger − revenus versés à l’étranger**
+
+!luxembourg Pour le Luxembourg, le RNB est nettement inférieur au PIB, d’environ un tiers : les salaires des frontaliers et les revenus des capitaux étrangers repartent. Pour la France, l’écart est faible, et plutôt positif : elle reçoit plus de revenus qu’elle n’en verse.
+
+? L’Irlande abrite les bénéfices de grands groupes américains. Quel effet sur ses chiffres ?
++ Son PIB par habitant exagère la richesse réelle des Irlandais
+~ Son RNB dépasse largement son PIB
+~ Aucun effet
+> Une partie du PIB appartient à des actionnaires étrangers. L’Irlande publie même un revenu « modifié » pour mieux se voir dans la glace.
+
+## Choisir le bon outil
+
+| Question | Indicateur |
+| Qui pèse le plus dans l’économie mondiale ? | PIB au taux de change |
+| Où produit-on le plus de choses ? | PIB en PPA |
+| Où vit-on le mieux, matériellement ? | Consommation ou revenu disponible par habitant, en PPA |
+| Quel pays a la meilleure efficacité ? | PIB par heure travaillée |
+| À quoi un pays contribue-t-il au budget européen ? | RNB |
+
+En PPA, la Chine a dépassé les États-Unis depuis une dizaine d’années. Au taux de change, elle reste derrière. Les deux phrases sont vraies.
+
+## Et la moyenne ?
+
+Dix personnes dans un café gagnent 2 000 € chacune. Un milliardaire pousse la porte. En moyenne, tout le monde est devenu très riche. Personne n’a changé de chaussures. La moyenne ne dit rien de la **répartition**. Nous y reviendrons au module 6.
+
+?! Pays A : PIB de 900 milliards, 30 millions d’habitants, revenus reçus de l’étranger 20, versés 80, prix de 20 % supérieurs à la moyenne mondiale. Pays B : PIB de 750 milliards, 30 millions d’habitants, revenus reçus 50, versés 10, prix de 10 % inférieurs à la moyenne. Où vit-on le mieux, en moyenne ?
+> **PIB par habitant.** A : 30 000. B : 25 000. A semble devant.
+> **RNB.** A : 900 + 20 − 80 = 840, soit 28 000 par habitant. B : 750 + 50 − 10 = 790, soit 26 333.
+> **En pouvoir d’achat.** A : 28 000 ÷ 1,20 = 23 333. B : 26 333 ÷ 0,90 = 29 259.
+> **Conclusion.** B passe devant. Il faut encore connaître la répartition des revenus, le temps de travail et les services publics avant de parler de bien-être.
+
+= Parité de pouvoir d’achat : Taux de conversion qui égalise le prix d’un même panier dans deux pays.
+= Revenu national brut : PIB corrigé des revenus reçus de l’étranger et versés à l’étranger.
+
+!retenir Diviser par les habitants ne suffit pas. Demandez : à quels prix, produit par qui, et pour le compte de qui ?
+
+# L’embouteillage fait monter le PIB | 4
+
+Vendredi, 18 heures. Wassim avance de trois mètres en dix minutes. Son moteur brûle de l’essence, il achète un sandwich hors de prix, puis une aspirine. « Félicitations, lui dira Mme Delcourt, tu as fait grimper le PIB. » Wassim cherche encore la chose dont il devrait être fier.
+
+## Ce que le PIB oublie
+
+- Le **travail gratuit** : la maison, les parents âgés, les associations.
+- Le **temps libre**. Deux pays produisent autant, mais l’un travaille dix semaines de moins.
+- La **répartition**. Le PIB peut monter pendant que la moitié du pays s’appauvrit.
+- La **qualité**. Le premier téléphone portable pesait un kilo ; les statisticiens corrigent, imparfaitement.
+- Les **services gratuits** : encyclopédie en ligne, carte, messagerie.
+
+## Ce que le PIB compte bizarrement
+
+- Les **réparations** : un accident, une marée noire, un cambriolage font tourner garages et serruriers.
+- La **destruction de la nature** : couper une forêt entière est une production. Personne n’inscrit la perte.
+
+!scene « C’est comme si je vendais ma maison brique par brique, dit Honorine, en notant chaque brique comme un revenu. » Mme Delcourt pose sa craie. En quarante ans de métier, elle n’a pas trouvé mieux.
+
+? Une ville remplace ses embouteillages par des vélos. Que peut-il arriver au PIB ?
++ Il peut baisser un peu, alors que la vie est meilleure
+~ Il double
+~ Il ne peut que monter
+> Moins d’essence, moins d’aspirine, moins de réparations. Le PIB n’est pas un thermomètre du bonheur.
+
+## Le paradoxe d’Easterlin
+
+En 1974, Richard **Easterlin** remarque trois choses. Dans un pays donné, les riches se disent plus heureux que les pauvres. Les pays très pauvres sont moins satisfaits que les autres. Mais, au-delà d’un certain niveau, quand **tout le pays** s’enrichit, la satisfaction n’augmente presque plus.
+
+Deux explications : l’**habitude**, car on s’accoutume à tout, et la **comparaison**, car on se mesure à son voisin. D’autres chercheurs contestent le résultat. Mais personne ne conteste la question.
+
+## Faut-il jeter le PIB ?
+
+Non. Simon **Kuznets**, qui a construit les premiers comptes américains en 1934, avertissait déjà : le bien-être d’une nation ne peut guère se déduire de son revenu. Le PIB est utile pour ce qu’il mesure : l’emploi, les recettes fiscales, la capacité à rembourser une dette. Un compteur de vitesse n’indique pas la direction. Ce n’est pas une raison pour l’arracher du tableau de bord.
+
+| Le PIB aide à… | Il n’aide pas à… |
+| Prévoir les emplois et les impôts | Savoir si les gens vont bien |
+| Repérer une récession | Savoir si la croissance est durable |
+| Comparer des dettes | Savoir qui en profite |
+
+?! « La croissance du PIB est la preuve que notre politique améliore la vie des Français. » Rédigez une réponse critique et équilibrée, en dix lignes.
+> La croissance du PIB n’est pas une preuve, mais ce n’est pas rien non plus.
+> **D’un côté**, une production plus élevée apporte des emplois, des revenus et des recettes pour les hôpitaux et les écoles. Une récession, à l’inverse, touche d’abord les plus fragiles.
+> **D’un autre côté**, le PIB ne dit pas qui profite de la croissance. En France, le taux de pauvreté est resté autour de 15 % en 2024 malgré une croissance positive. Le PIB ignore aussi l’état de la nature, le travail gratuit et la qualité de vie. Il compte même des dépenses de réparation.
+> **Il faut donc** compléter ce chiffre par d’autres : niveau de vie médian, pauvreté, santé, émissions de gaz à effet de serre. Une politique améliore la vie des habitants si plusieurs de ces indicateurs progressent ensemble.
+
+= Paradoxe d’Easterlin : Constat selon lequel, au-delà d’un seuil, l’enrichissement d’un pays n’augmente presque plus la satisfaction de ses habitants.
+= Dépenses de réparation : Dépenses qui corrigent un dommage, comptées positivement dans le PIB.
+
+!retenir Le PIB est un bon compteur de production et un mauvais juge du bonheur. Il ne ment pas : on lui pose la mauvaise question.
+
+# Le tableau de bord | 4
+
+Dans une voiture, personne ne conduit avec le seul compteur de vitesse. Il y a le niveau d’essence, la température, un voyant orange dont personne ne connaît le sens. Pour un pays, c’est pareil. Depuis trente ans, des économistes ajoutent des cadrans.
+
+## L’IDH, le plus célèbre
+
+L’**indice de développement humain** paraît en 1990, imaginé par l’économiste pakistanais Mahbub ul Haq avec l’aide d’Amartya **Sen**. Il va de 0 à 1 et réunit trois dimensions.
+
+| Dimension | Mesure |
+| Santé | Espérance de vie à la naissance |
+| Éducation | Durée moyenne de scolarité et durée attendue pour un enfant qui commence |
+| Niveau de vie | Revenu national brut par habitant, en PPA |
+
+On prend la **moyenne géométrique** : on multiplie, puis on extrait la racine. Être très mauvais dans une dimension coûte donc cher ; on ne compense pas la maladie par l’argent.
+
+Dans le rapport publié fin 2026, l’Islande arrive en tête avec 0,975. La France est 28e avec **0,924**. Un pays peut avoir un revenu élevé et un IDH moyen, si l’école y est négligée. L’inverse existe aussi.
+
+? Deux pays ont le même revenu par habitant, mais l’IDH du premier est bien plus élevé. Que faut-il en conclure ?
++ Il transforme mieux son revenu en santé et en éducation
+~ Il est plus peuplé
+~ Il exporte davantage
+> C’est exactement l’idée de Sen : ce qui compte, c’est ce que les gens peuvent **faire et être**, pas seulement ce qu’ils possèdent.
+
+L’IDH a ses propres limites. Il ignore l’environnement, la liberté et la répartition. Une version corrigée des inégalités existe : elle fait reculer presque tout le monde.
+
+## La commission Stiglitz
+
+En 2009, à la demande du gouvernement français, Joseph **Stiglitz**, Amartya **Sen** et Jean-Paul **Fitoussi** rendent un rapport sur la mesure du progrès. Trois recommandations :
+
+1. Regarder les **ménages** plutôt que la production : revenu, consommation, patrimoine, et le milieu de la distribution, pas seulement la moyenne.
+2. Mesurer la **qualité de la vie** : santé, éducation, relations, sécurité, satisfaction déclarée.
+3. Mesurer la **soutenabilité** : ce que l’on laisse à la génération suivante.
+
+La France en a tiré une loi, en 2015, qui demande au gouvernement de publier chaque année d’autres indicateurs que le PIB. Peu de gens le savent. Peu de budgets en dépendent. C’est tout le problème.
+
+## Et la nature ?
+
+- L’**empreinte carbone** : 8,3 tonnes par habitant en France, dont plus de la moitié cachée dans les importations.
+- L’**empreinte écologique** et le « jour du dépassement » : frappants, mais construits sur des conventions discutées.
+- L’**épargne nette ajustée** : on retire de l’épargne du pays l’usure des machines et les dommages causés au climat.
+
+L’Insee publie désormais des **comptes augmentés**. Pour 2023, en comptant les dommages liés aux émissions de gaz à effet de serre, l’épargne nette ajustée de la France est **négative**, autour de −133 milliards d’euros. Nous vivons un peu sur le compte de nos petits-enfants.
+
+## Un seul chiffre ou plusieurs ?
+
+| Indice unique | Tableau de bord |
+| Simple, frappant, permet un classement | Plus honnête, garde les nuances |
+| Cache des choix : quel poids pour la santé ? | Personne ne le lit jusqu’au bout |
+
+?! Construisez le tableau de bord de Valbrune en six indicateurs. Pour chacun : ce qu’il mesure, une limite. Expliquez pourquoi vous refusez de calculer une moyenne des six.
+> **1. Revenu médian par habitant** : le niveau de vie du milieu. Limite : ignore les services gratuits.
+> **2. Taux de chômage** : l’accès à l’emploi. Limite : oublie les découragés.
+> **3. Taux de pauvreté** : les plus fragiles. Limite : seuil relatif.
+> **4. Espérance de vie** : la santé. Limite : change très lentement.
+> **5. Qualité de l’eau de la rivière** : la nature. Limite : ne couvre pas l’air ni les sols.
+> **6. Part d’habitants qui se disent satisfaits** : le ressenti. Limite : dépend du jour et de la question.
+> **Pourquoi pas de moyenne ?** Il faudrait décider combien « vaut » un point de chômage contre un an de vie. C’est un choix politique : il doit se débattre au conseil municipal, pas se cacher dans une formule.
+
+= Indice de développement humain : Indice entre 0 et 1 qui combine santé, éducation et revenu.
+= Capabilités : Chez Amartya Sen, libertés réelles de faire et d’être ce que l’on souhaite.
+= Épargne nette ajustée : Épargne d’un pays diminuée de l’usure de tous ses capitaux, y compris naturels.
+
+!retenir Un compteur, plusieurs cadrans. Le meilleur indicateur est celui qui répond à la question posée, avec ses défauts écrits en petit à côté.
+
+# Des bras, des machines et un mystère | 4
+
+Tomasz cousait 6 sacs par jour en 2005. Il en coud 14 aujourd’hui. Il n’a pas plus de bras. Il ne travaille pas plus longtemps. « Alors, d’où viennent les huit autres ? » demande Solal. Tomasz montre la machine, puis son front, puis hausse les épaules. Les économistes font à peu près le même geste.
+
+## La recette de la croissance
+
+Un pays produit plus de deux façons.
+
+- **Croissance extensive** : plus de travail, plus de machines.
+- **Croissance intensive** : on utilise **mieux** ce que l’on a.
+
+La première a des limites évidentes : on ne peut pas embaucher deux fois la même personne. La seconde est la source de la richesse moderne.
+
+## Mesurer l’efficacité
+
+| Indicateur | Calcul | Exemple chez Ravel |
+| Productivité par tête | Production ÷ nombre de travailleurs | 2 800 sacs ÷ 10 personnes = 280 par mois |
+| Productivité horaire | Production ÷ heures travaillées | 2 800 ÷ 1 400 heures = 2 sacs par heure |
+| Productivité du capital | Production ÷ valeur des machines | 2 800 sacs pour 400 000 € |
+
+La France a une productivité **horaire** élevée. Sa productivité **par tête** l’est moins, car on y travaille moins d’heures dans une vie que dans d’autres pays.
+
+? Un pays réduit la durée du travail de 5 % et sa production baisse de 2 %. Que devient sa productivité horaire ?
++ Elle augmente d’environ 3 %
+~ Elle baisse de 2 %
+~ Elle baisse de 7 %
+> 0,98 ÷ 0,95 = 1,032. On produit moins au total, mais mieux chaque heure : moins de fatigue, une meilleure organisation.
+
+## Le résidu
+
+Imaginons que la production d’un pays augmente de 3 %. Les statisticiens savent que le travail compte pour environ 70 % dans la production, le capital pour 30 %.
+
+| Facteur | Croissance | Poids | Contribution |
+| Travail | + 0,5 % | 70 % | 0,35 point |
+| Capital | + 3 % | 30 % | 0,90 point |
+| **Expliqué** | | | **1,25 point** |
+| **Inexpliqué** | | | **1,75 point** |
+
+Plus de la moitié de la croissance reste sans cause visible. C’est la **productivité globale des facteurs** (PGF). Moses **Abramovitz** l’a appelée avec humour « la mesure de notre ignorance ». On y range :
+
+- le progrès technique ;
+- l’organisation du travail ;
+- la qualité des institutions : justice, confiance, absence de corruption ;
+- le passage des travailleurs de l’agriculture vers l’industrie ;
+- et les erreurs de mesure.
+
+Pour la France des Trente Glorieuses, Carré, Dubois et Malinvaud ont trouvé qu’environ la moitié de la croissance venait de ce résidu.
+
+## La qualité du travail
+
+Une heure d’un chirurgien ne vaut pas une heure d’un débutant. Le **capital humain**, notion de Theodore **Schultz** et de Gary **Becker**, réunit les savoirs, l’expérience et la santé. Il s’accumule à l’école et au travail. Il s’use aussi, quand on reste longtemps au chômage.
+
+?! Une usine produit 50 000 chaises avec 40 personnes travaillant 1 600 heures par an. L’année suivante : 57 200 chaises, 42 personnes, 1 560 heures. Calculez l’évolution de la production, des heures, de la productivité par tête et de la productivité horaire. Concluez.
+> **Production.** 57 200 ÷ 50 000 = 1,144, soit + 14,4 %.
+> **Heures.** Avant : 40 × 1 600 = 64 000. Après : 42 × 1 560 = 65 520, soit + 2,4 %.
+> **Par tête.** Avant 1 250, après 1 361,9, soit + 9,0 %.
+> **Horaire.** Avant 0,7813, après 0,8730, soit + 11,7 %.
+> **Conclusion.** La croissance est surtout **intensive** : 11,7 % viennent d’une meilleure efficacité, 2,4 % d’heures en plus. On vérifie : 1,117 × 1,024 = 1,144.
+
+= Croissance extensive : Croissance obtenue en utilisant plus de travail et de capital.
+= Croissance intensive : Croissance obtenue en utilisant mieux les facteurs.
+= Productivité globale des facteurs : Part de la croissance qui ne s’explique ni par le travail ni par le capital.
+= Capital humain : Savoirs, expérience et santé qui rendent une personne plus productive.
+
+!retenir Plus de bras, plus de machines, et surtout de meilleures idées. Le plus important est aussi ce que l’on mesure le moins bien.
+# Une machine, deux machines, trop de machines | 4
+
+Donnez une machine à coudre à Tomasz : il produit dix fois plus. Donnez-lui-en une deuxième : il s’en sert quand la première tombe en panne. Donnez-lui-en une vingtième : il pose son café dessus. Robert Solow a construit toute sa théorie sur cette vingtième machine.
+
+## Avant Solow : le fil du rasoir
+
+Dans les années 1940, Roy **Harrod** et Evsey **Domar** pensent, dans la suite de Keynes, que la croissance équilibrée est un **hasard**. Il faudrait que l’épargne, l’investissement et la population avancent exactement au même pas. Au moindre écart, l’économie bascule dans le chômage ou la surchauffe.
+
+En 1956, Robert **Solow** répond : non, car on peut remplacer des bras par des machines, et inversement. L’économie se corrige.
+
+## Le raisonnement en trois marches
+
+1. **Rendements décroissants** du capital : chaque machine supplémentaire apporte moins que la précédente.
+2. Chaque année, une partie des machines **s’use**. Plus on en a, plus il faut dépenser pour les remplacer.
+3. Il arrive un moment où tout l’investissement sert à remplacer l’usure. Le capital par travailleur cesse d’augmenter. C’est l’**état régulier**.
+
+%courbes Le modèle de Solow, dessin de principe :: par travailleur
+| Capital par travailleur | Investissement | Usure à remplacer |
+| 0 | 0 | 0 |
+| 10 | 9,5 | 3 |
+| 20 | 13,4 | 6 |
+| 40 | 19 | 12 |
+| 60 | 23,2 | 18 |
+| 80 | 26,8 | 24 |
+| 100 | 30 | 30 |
+| 120 | 32,9 | 36 |
+! 100 :: état régulier
+
+Avant le croisement, on investit plus que l’usure : le capital grossit. Après, moins : il maigrit. On finit toujours au même endroit.
+
+? Un pays décide d’épargner beaucoup plus. Que se passe-t-il, selon Solow ?
++ Son niveau de vie monte, puis sa croissance par habitant finit par s’arrêter de nouveau
+~ Sa croissance reste plus forte pour toujours
+~ Rien
+> L’épargne change la **hauteur** de l’escalier, pas la vitesse éternelle de la montée.
+
+## Alors, d’où vient la croissance ?
+
+D’un seul endroit : le **progrès technique**. Une meilleure machine déplace toute la courbe. Mais ce progrès, dans le modèle, « tombe du ciel ». Il est **exogène**. Solow explique admirablement pourquoi la croissance s’arrête, et avoue ne pas expliquer pourquoi elle continue.
+
+## La convergence
+
+Si les pays pauvres ont peu de machines, chacune y rapporte beaucoup. Ils devraient donc rattraper les riches. C’est l’hypothèse de **convergence**.
+
+- Vrai pour l’Europe et le Japon après 1945, puis pour la Corée du Sud.
+- Faux pour beaucoup d’autres pays.
+
+On parle de convergence **conditionnelle** : on rattrape ceux qui vous ressemblent par l’éducation, les institutions, la stabilité. Une machine sans électricité ni mécanicien ne converge vers rien.
+
+?! Un pays a un investissement égal à 24 % de sa production. Le capital s’use de 6 % par an. La production par travailleur est de 100. 1. Quel est le capital par travailleur à l’état régulier, si la production ne bouge pas ? 2. Le capital actuel est de 300. Que va-t-il se passer ? 3. Un ministre propose d’investir 30 % pour « doubler la croissance à vie ». Répondez.
+> **1.** Il faut que l’investissement, 24, égale l’usure, 6 % du capital. Capital = 24 ÷ 0,06 = 400.
+> **2.** L’usure n’est que de 18 : le capital augmente de 6 par an, puis de moins en moins vite, jusqu’à 400. La production suivrait un peu, ce qui repousse encore la cible.
+> **3.** Le niveau de vie augmenterait pendant plusieurs années, le temps d’atteindre un nouvel état régulier, plus élevé. Ensuite, la croissance par habitant retrouverait son rythme, celui du progrès technique. Et la consommation présente aurait été réduite. L’investissement est utile, mais ce n’est pas un moteur perpétuel.
+
+= Rendements décroissants : Situation où chaque unité supplémentaire d’un facteur apporte moins que la précédente.
+= État régulier : Chez Solow, situation où l’investissement suffit seulement à remplacer l’usure du capital.
+= Progrès technique exogène : Progrès que le modèle prend comme donné, sans l’expliquer.
+= Hypothèse de convergence : Idée selon laquelle les pays pauvres croissent plus vite et rattrapent les riches.
+
+!retenir Accumuler des machines fait monter d’un étage. Seules les idées permettent de monter toujours.
+
+# Une idée ne s’use pas | 4
+
+Solal prête son vélo à un ami : il n’a plus de vélo. Il lui apprend à réparer une chaîne : ils sont deux à savoir. Et l’ami trouvera peut-être une meilleure méthode. Voilà toute la différence entre un objet et une idée. Des économistes en ont tiré une nouvelle théorie de la croissance.
+
+## Le progrès ne tombe plus du ciel
+
+À partir de 1986, des économistes cherchent à expliquer le progrès **de l’intérieur**. On parle de croissance **endogène**. L’idée centrale : certains investissements ont des **externalités positives** si fortes qu’ils compensent les rendements décroissants.
+
+| Moteur | Auteur | Pourquoi il ne s’essouffle pas |
+| La recherche | Paul **Romer** | Une idée sert à tous, sans s’user |
+| Le capital humain | Robert **Lucas** | Je suis plus productif si mes collègues sont instruits |
+| Les infrastructures publiques | Robert **Barro** | Une route rend toutes les entreprises plus efficaces |
+| L’expérience | Kenneth **Arrow** | On apprend en faisant |
+
+## Idée et objet
+
+Une idée est **non rivale** : tout le monde peut utiliser le théorème de Pythagore en même temps. Elle est parfois difficile à protéger. Celui qui la trouve ne reçoit donc qu’une petite partie de ce qu’elle rapporte à la société.
+
+%flux Pourquoi le marché ne cherche pas assez : L’inventeur paie toute la recherche > Les autres profitent de la découverte > Son gain est plus petit que le gain de tous > Il cherche trop peu > L’État aide
+
+? Pourquoi la recherche privée est-elle insuffisante, sans aide publique ?
++ Parce qu’elle crée une externalité positive que l’inventeur ne récupère pas
+~ Parce que les entreprises n’aiment pas la science
+~ Parce qu’elle est interdite
+> Vous retrouvez le module 2 : une externalité positive conduit à produire trop peu.
+
+## Le retour de l’État
+
+Chez Solow, l’État ne peut presque rien pour la croissance longue. Ici, il redevient utile :
+
+- **Payer** la recherche fondamentale, que personne d’autre ne paiera.
+- **Aider** la recherche privée : le crédit d’impôt recherche, en France, coûte plus de 7 milliards d’euros par an.
+- **Protéger** les idées, par le brevet, sans bloquer leur diffusion.
+- **Former** : de la crèche à la formation continue.
+- **Construire** : transport, énergie, réseaux numériques.
+
+L’Union s’est fixé un objectif de **3 % du PIB** consacrés à la recherche-développement. La France stagne autour de 2,2 %. L’Allemagne dépasse 3 %, la Corée du Sud 4 %.
+
+!attention Dépenser ne suffit pas. Un pays peut publier beaucoup d’articles scientifiques et vendre peu de produits nouveaux. Le passage du laboratoire à l’usine est le maillon faible de l’Europe.
+
+## Les institutions, le sol sous les pieds
+
+Pourquoi deux villes jumelles, séparées par une frontière, ont-elles des niveaux de vie si différents ? Même climat, même histoire, mêmes grands-parents. Daron **Acemoglu**, Simon Johnson et James Robinson, prix Nobel 2024, répondent : les **institutions**.
+
+- **Inclusives** : la justice est la même pour tous, on peut créer une entreprise, on garde le fruit de son travail.
+- **Extractives** : un petit groupe prend ce que les autres produisent. Pourquoi innover, si l’on vous vole demain ?
+
+?! Un maire hésite entre trois dépenses de 2 millions d’euros : A. repeindre le stade ; B. relier la zone d’activité à la fibre et former 200 salariés au numérique ; C. verser une prime à une entreprise pour qu’elle reste. Laquelle a le plus de chances d’agir sur la croissance à long terme ? Quelle théorie mobilisez-vous ?
+> **B.** La fibre est une infrastructure utile à toutes les entreprises (Barro). La formation augmente le capital humain, avec des effets sur les collègues (Lucas). Ces deux dépenses ont des externalités positives.
+> **C** protège des emplois à court terme, mais crée un effet d’aubaine possible et peut être contestée comme aide d’État.
+> **A** améliore la vie des habitants, ce qui a de la valeur, sans effet attendu sur la productivité.
+> **Nuance.** B ne donne des résultats que si des entreprises utilisent la fibre et si les salariés formés trouvent un poste sur place.
+
+= Croissance endogène : Croissance expliquée par des investissements volontaires, comme la recherche, la formation ou les infrastructures.
+= Recherche-développement : Travaux de création menés pour augmenter les connaissances et trouver de nouvelles applications.
+= Institutions inclusives : Règles qui permettent à chacun d’entreprendre et de garder le fruit de son travail.
+
+!retenir Une machine s’use, une idée se multiplie. La croissance longue s’achète avec des écoles, des laboratoires et des juges honnêtes.
+
+# Joseph et ses vagues | 4
+
+La ruche Joseph ne fait rien comme les autres. Certaines années, elle déborde. D’autres, elle semble presque vide, et Mathurin croit la perdre. Puis elle repart, plus forte. « Il porte bien son nom », note Solal en écoutant le bourdonnement.
+
+## Les cycles
+
+La croissance ne monte pas en ligne droite. Elle respire.
+
+%courbes Un cycle économique, dessin de principe :: PIB, indice
+| Trimestre | Activité réelle | Tendance |
+| 0 | 100 | 100 |
+| 2 | 104 | 102 |
+| 4 | 108 | 104 |
+| 6 | 109 | 106 |
+| 8 | 106 | 108 |
+| 10 | 104 | 110 |
+| 12 | 108 | 112 |
+| 14 | 114 | 114 |
+! 6 :: sommet
+! 10 :: creux
+
+Quatre temps : **expansion**, **sommet**, **récession**, **reprise**. On a proposé plusieurs longueurs :
+
+| Cycle | Durée | Cause |
+| Kitchin | 3 à 4 ans | Les stocks |
+| Juglar | 8 à 10 ans | L’investissement |
+| Kondratieff | 40 à 60 ans | Les grandes innovations, selon Schumpeter |
+
+L’écart entre l’activité réelle et la tendance s’appelle l’**écart de production**. Négatif, il signale du chômage et des usines vides. Positif, il annonce de l’inflation.
+
+!attention « Récession » a une définition simple mais imparfaite : deux trimestres de recul du PIB. Un **ralentissement** n’est pas une récession : on monte encore, moins vite. Une **dépression** est une récession très longue et très profonde, comme dans les années 1930.
+
+## Les grappes d’innovations
+
+Pour Schumpeter, les grandes innovations arrivent en **grappes**. Le chemin de fer appelle l’acier, le télégraphe, les gares, l’heure unique. L’ordinateur appelle les puces, les logiciels, internet, le téléphone, l’intelligence artificielle.
+
+%flux Une vague longue : Quelques pionniers > Des profits énormes > Une foule d’imitateurs > Tout le monde est équipé > Les profits baissent > Les anciens métiers disparaissent > La vague suivante
+
+Une vague détruit avant d’avoir fini de construire. La crise n’est pas un accident : c’est le moment où l’ancien monde s’en va et où le nouveau n’est pas encore prêt.
+
+## Aghion et Howitt, la version moderne
+
+Philippe **Aghion** et Peter **Howitt** ont mis Schumpeter en équations en 1992. Ils ont reçu le prix Nobel d’économie en **2025**, avec l’historien Joel **Mokyr**. Trois idées à retenir :
+
+1. L’innovation d’aujourd’hui s’appuie sur celle d’hier **et** la détruit.
+2. On innove pour obtenir une rente. Mais celui qui l’a obtenue cherche à **bloquer** le suivant. Il faut donc protéger les nouveaux venus autant que les inventeurs.
+3. La concurrence stimule ceux qui sont proches de la tête, et décourage ceux qui sont loin derrière.
+
+Conséquence pour un pays **près de la frontière technologique** : copier ne suffit plus. Il lui faut des universités, une concurrence vive, un financement du risque, et une protection solide des **personnes** plutôt que des emplois.
+
+? Selon cette théorie, que faut-il protéger quand une usine ancienne ferme ?
++ Les salariés, par un revenu et une formation, plutôt que l’usine elle-même
+~ L’usine, à tout prix
+~ Personne
+> Protéger l’usine freine l’innovation. Ne protéger personne la rend insupportable. On protège le passage.
+
+?! Le streaming a presque tué les disques et les boutiques de location de films. Analysez avec Schumpeter et Aghion : innovation, monopole, imitateurs, destruction, rôle de l’État. Terminez par une question ouverte.
+> **Innovation.** Un nouveau mode de distribution, plus qu’un nouveau produit : la musique et les films restent les mêmes.
+> **Monopole temporaire.** Le premier service a dominé quelques années, avec peu de rivaux.
+> **Imitateurs.** Les studios et les géants du numérique ont lancé leurs propres plateformes. Les prix et les profits ont été attaqués.
+> **Destruction.** Boutiques, usines de disques, métiers de vendeur ont disparu. D’autres métiers sont nés : ingénieurs, programmateurs, créateurs.
+> **État.** Il protège le droit d’auteur, impose aux plateformes de financer la création locale, et peut surveiller les rachats.
+> **Question ouverte.** Les plateformes dominantes laisseront-elles naître celui qui les remplacera, ou l’achèteront-elles avant ?
+
+= Écart de production : Différence entre le PIB réel et le PIB que l’économie peut produire sans tension.
+= Cycle de Kondratieff : Mouvement long de l’économie, de 40 à 60 ans.
+= Grappe d’innovations : Ensemble d’innovations qui apparaissent autour d’une découverte majeure.
+= Frontière technologique : Niveau des techniques les plus avancées du moment.
+
+!retenir La croissance avance par vagues. Chacune emporte quelque chose. Le vrai débat est de savoir qui l’on aide à nager.
+
+# La productivité a disparu, on la cherche | 4
+
+En 1987, Robert Solow écrit une phrase devenue célèbre : on voit des ordinateurs partout, sauf dans les statistiques de productivité. Quarante ans plus tard, remplacez « ordinateurs » par « intelligence artificielle ». Les statisticiens, eux, ont toujours l’air de chercher leurs lunettes.
+
+## Un ralentissement de cinquante ans
+
+La productivité du travail augmentait d’environ 5 % par an en France dans les années 1960. Puis de 2 à 3 % jusqu’aux années 1990. Puis d’à peine 1 %. Depuis 2019, elle a **reculé** : en 2025, la productivité par tête reste environ 1 % **sous** son niveau de 2019, et plus de 4 points sous la tendance que l’on attendait.
+
+%barres Gain annuel de productivité du travail en France, ordre de grandeur : Années 1960 5 % > Années 1980 3 % > Années 2000 1 % > Depuis 2019 0 %
+
+Ce sujet est tombé à la session 2026 du DCG. Il mérite que l’on sache le raconter.
+
+## L’enquête : sept suspects
+
+| Suspect | Alibi ou preuve |
+| L’**alternance** | De nombreux apprentis comptés comme salariés, mais à l’école une partie du temps |
+| Les **emplois gardés** | Des entreprises ont conservé leur personnel malgré la baisse d’activité, par peur de ne plus recruter |
+| Le **retour à l’emploi** de personnes peu qualifiées | Bonne nouvelle sociale, qui fait baisser la moyenne |
+| Le poids des **services** | On ne coiffe pas deux fois plus vite. C’est la loi de Baumol |
+| Le manque de **machines** et de recherche | Un écart qui s’ajoute année après année |
+| L’**école** | Les compétences des élèves, en mathématiques notamment, ont baissé |
+| L’**énergie** chère | Des usines tournent au ralenti |
+
+Aucun suspect n’a agi seul. Une bonne copie en cite trois ou quatre, en les classant : **conjoncturels** (les emplois gardés), **structurels** (services, école, recherche), et **statistiques** (l’alternance).
+
+? Un pays embauche 100 000 apprentis qui travaillent la moitié du temps. Quel effet immédiat sur la productivité par tête ?
++ Elle baisse, sans que personne travaille moins bien
+~ Elle double
+~ Elle ne peut pas changer
+> C’est un **effet de structure** : la moyenne change parce que la composition du groupe change.
+
+## Le grand débat
+
+- Robert **Gordon**, le pessimiste : l’eau courante, l’électricité et le moteur ont transformé la vie. Le téléphone, beaucoup moins. Les grandes découvertes faciles sont derrière nous.
+- Joel **Mokyr** et d’autres, les optimistes : les outils des chercheurs n’ont jamais été aussi puissants. Il faut du temps pour réorganiser les entreprises. L’électricité a mis quarante ans à changer les usines : il a fallu les reconstruire autrement.
+
+Et l’intelligence artificielle ? Des expériences montrent des gains nets sur certaines tâches : écrire, coder, répondre à un client. Les effets sur un pays entier restent discutés, de quelques dixièmes de point par an à beaucoup plus. La réponse dépendra moins de la machine que de l’organisation autour d’elle.
+
+## Pourquoi c’est grave
+
+Sans gains de productivité, tout se partage dans la douleur : hausse des salaires **ou** des profits, retraites **ou** écoles, climat **ou** pouvoir d’achat. Avec eux, on peut faire un peu des deux. Un point de productivité perdu chaque année pendant dix ans, c’est 10 % de revenu en moins à distribuer.
+
+?! Rédigez en quinze lignes la réponse à cette question d’examen : « Expliquez le ralentissement de la productivité du travail en France depuis 2019. » Organisez en deux temps.
+> **Accroche et définition.** La productivité du travail rapporte la production au nombre de travailleurs ou d’heures. En France, la productivité par tête reste en 2025 environ 1 % sous son niveau de 2019, et plus de 4 points sous sa tendance.
+> **Des causes propres à la période.** D’abord, un effet de structure : l’essor de l’alternance et le retour à l’emploi de personnes peu expérimentées abaissent la moyenne. Ensuite, des entreprises ont gardé leurs salariés pendant les chocs successifs, par crainte des difficultés de recrutement. Enfin, l’énergie chère a freiné l’industrie, où la productivité est élevée.
+> **Des causes plus anciennes.** La part des services, où les gains sont lents, continue d’augmenter : c’est l’analyse de Baumol. La recherche plafonne autour de 2,2 % du PIB. Le niveau scolaire recule. Le numérique n’a pas encore été pleinement intégré à l’organisation du travail, comme le notait déjà Solow en 1987.
+> **Conclusion.** Une partie du recul est temporaire et reflète des embauches. L’autre est durable et appelle des réponses de long terme : école, recherche, investissement.
+
+= Paradoxe de Solow : Constat que les ordinateurs se répandent sans que la productivité mesurée augmente.
+= Effet de structure : Variation d’une moyenne due au changement de composition du groupe.
+= Loi de Baumol : Les activités où la productivité progresse peu deviennent relativement plus chères.
+= Stagnation séculaire : Longue période de croissance très faible.
+
+!retenir Classez les suspects : ceux de passage, ceux qui vivent ici depuis longtemps, ceux qui n’existent que dans la statistique.
+
+# Le verger de nos petits-enfants | 4
+
+Soline plante un noyer. Il donnera ses premières vraies récoltes dans vingt ans. Elle en a 52. « Vous n’en profiterez pas beaucoup », dit Wassim, qui change de téléphone tous les ans. Elle tasse la terre. « Moi, j’ai mangé les noix de quelqu’un. »
+
+## La définition
+
+Le **développement durable** répond aux besoins du présent **sans compromettre la capacité des générations futures à répondre aux leurs**. L’idée vient du rapport **Brundtland**, rédigé pour les Nations unies en 1987. Elle repose sur trois piliers.
+
+| Pilier | Question |
+| Économique | Est-ce viable ? |
+| Social | Est-ce juste ? |
+| Environnemental | Est-ce supportable pour la nature ? |
+
+%flux Un demi-siècle d’alertes : 1972, rapport Meadows sur les limites de la croissance > 1987, rapport Brundtland > 1992, sommet de la Terre à Rio > 1997, protocole de Kyoto > 2015, accord de Paris et 17 objectifs des Nations unies
+
+## Croissance et développement
+
+- La **croissance** est quantitative : le PIB augmente.
+- Le **développement** est qualitatif : l’économie et la société se transforment. Amartya Sen parle d’une extension des **libertés réelles**.
+
+On peut avoir la première sans le second : un pays pétrolier sans écoles. Une croissance qui détruit la forêt dont elle vit ne durera pas non plus.
+
+## Peut-on remplacer la nature ?
+
+Voici la question qui divise vraiment les économistes.
+
+| | Soutenabilité faible | Soutenabilité forte |
+| Idée | Le capital naturel peut être remplacé par des machines et des savoirs | Le capital naturel est irremplaçable |
+| Auteurs | Solow, Hartwick | Herman Daly |
+| Règle | Transmettre un capital **total** au moins égal | Transmettre un capital **naturel** préservé |
+| Outil | Un prix, une taxe | Une limite, une interdiction |
+| Exemple | Extraire du pétrole et investir l’argent dans les écoles | On ne fabrique pas une barrière de corail |
+
+La **règle de Hartwick** illustre la première : si un pays dépense ses ressources épuisables, qu’il investisse la rente. La Norvège place l’argent de son pétrole dans un fonds pour ses futurs habitants.
+
+? Un pays coupe sa forêt pour construire des universités. Un partisan de la soutenabilité forte dira…
++ Que l’on a perdu quelque chose qu’aucune université ne remplace
+~ Que tout va bien si les universités valent autant
+~ Que le PIB a baissé
+> Pour la soutenabilité faible, c’est un échange acceptable. Pour la forte, le climat, l’eau et les espèces ne s’échangent pas.
+
+## La courbe de Kuznets environnementale
+
+Certains observent que la pollution augmente au début du développement, puis diminue quand le pays devient riche.
+
+%courbes La courbe espérée, dessin de principe :: indice de pollution
+| Revenu par habitant en milliers d’euros | Pollution locale | Gaz à effet de serre, avec importations |
+| 2 | 20 | 10 |
+| 6 | 55 | 25 |
+| 12 | 80 | 45 |
+| 20 | 70 | 65 |
+| 30 | 45 | 80 |
+| 45 | 25 | 85 |
+
+Elle fonctionne assez bien pour la pollution **locale** : fumées, eau sale. On voit le dommage, on vote, on filtre. Elle fonctionne mal pour le climat : le dommage est lointain, et le pays riche **déplace** une partie de sa pollution en achetant ailleurs.
+
+?! La France a réduit ses émissions de gaz à effet de serre d’environ un tiers entre 1990 et 2024. Son empreinte carbone est de 8,3 tonnes par habitant, dont 52 % viennent des importations. Un journal titre : « La France a réussi sa transition. » Corrigez ce titre en une phrase, puis expliquez en huit lignes.
+> **Titre corrigé.** « La France pollue moins chez elle, mais une bonne moitié de son empreinte vient d’ailleurs. »
+> **Explication.** Deux mesures existent. Les **émissions territoriales** comptent ce qui est émis sur le sol français : 359 millions de tonnes en 2025. L’**empreinte** ajoute ce qui est émis à l’étranger pour nos achats et retire ce qui est émis ici pour nos exportations. Le progrès sur le territoire est réel : moins de charbon, des usines plus propres, des logements mieux chauffés. Une partie vient pourtant du départ d’usines vers d’autres pays. Il faut donc agir aussi sur ce que nous importons : c’est l’idée du mécanisme d’ajustement carbone aux frontières. Et 8,3 tonnes restent très au-dessus des quelque 2 tonnes par personne compatibles avec les objectifs climatiques.
+
+= Développement durable : Développement qui répond aux besoins du présent sans compromettre ceux des générations futures.
+= Soutenabilité faible : Idée que le capital naturel peut être remplacé par d’autres formes de capital.
+= Soutenabilité forte : Idée que le capital naturel est irremplaçable et doit être préservé.
+= Émissions territoriales : Gaz émis sur le sol d’un pays, sans compter ses importations.
+
+!retenir Nous avons mangé les noix de quelqu’un. La vraie question : la nature est-elle une caisse que l’on peut remplir autrement, ou un arbre que l’on ne sait pas refabriquer ?
+
+# Verte, partagée ou plus petite ? | 4
+
+Trois affiches sur le mur du lycée. La première : « Croissance verte ! » La deuxième : « Croissance pour tous ! » La troisième, dessinée à la main : « Et si on arrêtait de grandir ? » Mathurin passe et tapote la troisième. « Mes ruches ne grandissent pas toujours. Elles vivent. »
+
+## La croissance verte
+
+Son pari : produire **plus** avec **moins** de matière et de gaz à effet de serre. On parle de **découplage**.
+
+| | PIB | Émissions |
+| Découplage relatif | + 2 % | + 1 % |
+| Découplage absolu | + 2 % | − 3 % |
+
+Plusieurs pays européens, dont la France, ont obtenu un découplage **absolu** : le PIB a augmenté depuis 1990 et les émissions ont baissé, même en comptant une partie des importations. La question est la **vitesse**. Pour respecter les engagements, il faudrait baisser de 5 % par an environ. On n’y est presque jamais.
+
+Un ennemi discret : l’**effet rebond**. Une voiture consomme deux fois moins ? On roule davantage, ou l’on achète plus lourd. L’économiste William **Jevons** l’avait vu dès 1865 : des machines plus économes avaient fait **augmenter** la consommation de charbon.
+
+? Un ménage isole sa maison et chauffe désormais à 22 °C au lieu de 19. Comment appelle-t-on ce phénomène ?
++ L’effet rebond
+~ L’effet de levier
+~ L’effet Veblen
+> Une partie de l’économie d’énergie est « mangée » par un nouvel usage. Cela ne rend pas l’isolation inutile : cela réduit son bénéfice.
+
+## La croissance inclusive
+
+Une croissance qui **profite à tous** et à laquelle tous participent. Elle passe par l’école, la santé, l’accès à l’emploi. L’OCDE la défend avec un argument froid : trop d’inégalités **ralentit** la croissance, car des enfants doués restent au bord du chemin.
+
+## La décroissance
+
+Ses partisans jugent le découplage trop lent. Ils proposent de réduire **volontairement et démocratiquement** la production de ce qui est peu utile : publicité, jetable, avions. En échange : plus de temps libre et un meilleur partage. Parmi les inspirateurs : Nicholas **Georgescu-Roegen**, qui rappelle que toute production dégrade de l’énergie et de la matière.
+
+Attention à la confusion : la décroissance n’est **pas** la récession. La seconde est subie, brutale et injuste. La première serait choisie. Est-elle possible ? Voici les objections :
+
+- Comment payer les retraites et la dette, calculées sur un gâteau qui grandit ?
+- Qui a le droit de décider de ce qui est « inutile » ?
+- Que répondre aux pays pauvres, qui ont besoin de croissance ?
+
+| | Croissance verte | Croissance inclusive | Décroissance |
+| Priorité | Climat et activité | Justice et activité | Limites de la planète |
+| Outils | Prix du carbone, innovation, normes | École, emploi, redistribution | Réduction du temps de travail, sobriété, partage |
+| Point faible | Trop lente ? | Et la planète ? | Financement, acceptation |
+
+Entre les deux camps, une voie s’est installée : la **sobriété**. Consommer moins d’énergie, sans renoncer à vivre mieux. L’hiver 2022, les Français ont baissé leur consommation d’électricité et de gaz de près de 10 %. Personne n’a parlé de décroissance.
+
+?! « La croissance est-elle compatible avec la protection de l’environnement ? » Bâtissez un plan détaillé en deux parties et quatre sous-parties. Écrivez aussi l’introduction.
+> **Introduction.** En France, le PIB a progressé de plus de moitié depuis 1990, tandis que les émissions de gaz à effet de serre reculaient d’un tiers. Pourtant, la planète s’est réchauffée d’environ 1,4 °C. La croissance est l’augmentation durable de la production ; la protection de l’environnement vise à préserver le climat, l’eau et les espèces. Peut-on produire toujours plus sur une planète qui ne grandit pas ? Nous verrons que la croissance a dégradé l’environnement (I), puis à quelles conditions elle peut contribuer à le protéger (II).
+> **I. La croissance pèse sur l’environnement.** A. Elle consomme des ressources et produit des externalités négatives (Pigou, tragédie des communs). B. Les progrès sont limités par l’effet rebond et par les importations (Jevons, empreinte).
+> **II. Elle peut être réorientée, sous conditions.** A. L’innovation et le prix du carbone permettent un découplage (Aghion, quotas européens). B. Des limites et une sobriété choisie restent nécessaires (soutenabilité forte, critiques de la décroissance).
+> **Conclusion.** Compatible, à condition de changer le contenu et le rythme de la croissance. La vraie contrainte n’est pas l’argent : c’est le temps.
+
+= Découplage : Croissance du PIB plus rapide que celle des émissions ou des ressources utilisées.
+= Effet rebond : Hausse de l’usage qui annule une partie des économies permises par une technique plus efficace.
+= Croissance inclusive : Croissance dont les fruits et les emplois sont accessibles à tous.
+= Décroissance : Réduction volontaire et organisée de la production et de la consommation.
+= Sobriété : Réduction choisie des consommations, pour un même bien-être.
+
+!retenir Verte, partagée, plus petite : trois réponses à la même question. Citez les trois, montrez leur point faible, et choisissez avec prudence.
+
+# Rien ne se perd à Valbrune | 4
+
+Chez Ravel, les chutes de tissu remplissaient trois bennes par mois. Un jour, une bénévole du quartier demande si elle peut les prendre. Elle en fait des trousses. Puis elle embauche deux personnes éloignées de l’emploi. Le directeur la regarde passer. « J’ai payé dix ans pour jeter son salaire. »
+
+## L’économie circulaire
+
+L’économie **linéaire** : extraire, fabriquer, jeter. L’économie **circulaire** cherche à fermer la boucle.
+
+%flux La boucle : Concevoir un objet réparable > Fabriquer avec peu de matière > Utiliser longtemps > Réparer > Donner ou revendre > Recycler > Refaire un objet
+
+L’ordre compte. **Éviter** vaut mieux que réutiliser, qui vaut mieux que recycler. Le recyclage consomme de l’énergie et abîme souvent la matière. En France, un **bonus réparation** réduit la facture chez le réparateur, et une loi de 2020 interdit de détruire les vêtements invendus.
+
+## L’économie de la fonctionnalité
+
+On ne vend plus un objet, on vend son **usage**. Un fabricant de pneus facture des kilomètres. Un fabricant de photocopieurs, des pages. Regardez comme les intérêts changent :
+
+| | Vendre l’objet | Vendre l’usage |
+| Le fabricant gagne si… | L’objet est remplacé souvent | L’objet dure longtemps |
+| La panne coûte… | Au client | Au fabricant |
+| Relation | Une vente | Un contrat dans la durée |
+
+C’est un remède élégant à l’**obsolescence programmée**.
+
+? Un loueur de machines à laver paie lui-même les réparations. Quel modèle choisira-t-il ?
++ Le plus solide, même s’il coûte plus cher
+~ Le moins cher, pour le remplacer souvent
+~ Peu importe
+> L’aléa moral est retourné : celui qui choisit la qualité paie aussi la panne.
+
+## L’économie sociale et solidaire
+
+L’**ESS** réunit des organisations qui ne cherchent pas d’abord le profit : **associations**, **mutuelles**, **coopératives**, **fondations** et, depuis la loi de 2014, des entreprises commerciales qui respectent des règles précises. Elle emploie environ un salarié sur dix en France.
+
+Ses principes :
+
+- un but autre que le seul partage des bénéfices ;
+- une gestion démocratique : dans une coopérative, une personne égale **une voix**, quel que soit son capital ;
+- des bénéfices surtout réinvestis.
+
+Une **SCOP** appartient en majorité à ses salariés. Une banque mutualiste appartient à ses clients. Une ressourcerie remet des objets en état avec des personnes en insertion.
+
+Ses limites : une part de financement public dans certains secteurs, des salaires parfois modestes, et une ressemblance croissante avec les entreprises ordinaires quand la taille augmente.
+
+## Cas de synthèse du module
+
+**Document A. Le canton de Valbrune**
+
+| | 2015 | 2025 |
+| PIB en valeur, millions d’euros | 400 | 520 |
+| Indice des prix | 100 | 120 |
+| Habitants | 16 000 | 16 500 |
+| Émissions, milliers de tonnes | 110 | 88 |
+| Part d’habitants pauvres | 13 % | 15 % |
+
+**Document B.** « Notre canton est un modèle : + 30 % de richesse en dix ans ! » (discours d’un candidat).
+
+?! 1. Calculez la croissance en valeur, en volume, puis par habitant. 2. Y a-t-il découplage ? 3. Corrigez le discours du candidat en six lignes. 4. Proposez une mesure de l’économie circulaire ou sociale qui agirait à la fois sur les émissions et sur la pauvreté.
+> **1.** Valeur : 520 ÷ 400 = 1,30, soit + 30 %. Volume : 1,30 ÷ 1,20 = 1,0833, soit + 8,3 %. Population : + 3,1 %. Par habitant, en volume : 1,0833 ÷ 1,03125 = 1,0505, soit + 5,1 %.
+> **2.** Oui, un découplage absolu : le PIB réel augmente de 8,3 % et les émissions baissent de 20 %. Il s’agit d’émissions **territoriales** : l’empreinte pourrait dire autre chose.
+> **3.** « Le chiffre de 30 % mélange les prix et les quantités. En dix ans, la production réelle a augmenté de 8,3 %, soit 5,1 % par habitant, environ 0,5 % par an. C’est une croissance lente. Le canton a réduit ses émissions d’un cinquième, ce qui est un vrai succès. Mais la part d’habitants pauvres est passée de 13 à 15 %. La richesse a donc un peu progressé, sans profiter à tous. »
+> **4.** Une ressourcerie associative : elle répare et revend des meubles et des appareils à bas prix, évite des déchets, et emploie des personnes en insertion. La commune fournit un local. Coût faible, effet triple : emploi, pouvoir d’achat des plus modestes, moins de production neuve.
+
+= Économie circulaire : Organisation qui réduit, répare, réutilise et recycle pour limiter les déchets et les matières.
+= Économie de la fonctionnalité : Vente de l’usage d’un bien plutôt que du bien lui-même.
+= Obsolescence programmée : Techniques visant à réduire volontairement la durée de vie d’un produit.
+= Économie sociale et solidaire : Ensemble des associations, mutuelles, coopératives, fondations et entreprises qui font passer leur but social avant le profit.
+= SCOP : Société coopérative dont les salariés possèdent la majorité du capital et des votes.
+
+!retenir Réparer, partager l’usage, gouverner autrement. L’économie peut grandir en valeur sans grandir en déchets.
+# Les trois chapeaux de l’État | 5
+
+Oriane Castel reçoit trois lettres le même matin. Un parent réclame une crèche. Un retraité demande une aide pour son chauffage. Un commerçant veut que « quelqu’un relance les affaires ». La maire pose trois chapeaux sur son bureau. Richard Musgrave les avait rangés dans cet ordre dès 1959.
+
+## Une typologie qui sert à tout
+
+| Fonction | Question | Exemples | Lien avec ce livre |
+| **Allocation** | Qui produit ce que le marché produit mal ? | École, justice, lampadaire, taxe carbone | Module 2 |
+| **Répartition** (ou redistribution) | Qui reçoit quoi ? | Impôt progressif, prestations, tarifs selon le revenu | Module 6 |
+| **Stabilisation** | Comment éviter chômage et inflation ? | Relance, rigueur, taux d’intérêt | Ce module |
+
+Une même mesure porte souvent deux chapeaux. Un repas gratuit à la cantine améliore la santé des enfants (allocation) et aide les familles modestes (répartition).
+
+? Une prime exceptionnelle versée à tous pendant une récession remplit surtout quelle fonction ?
++ La stabilisation
+~ L’allocation
+~ Aucune
+> Elle vise à soutenir la demande. Si elle était réservée aux plus modestes, elle porterait aussi le chapeau de la répartition.
+
+## Du veilleur de nuit à la nounou
+
+- L’**État gendarme** : police, justice, armée. Rien de plus. C’est l’État des libéraux du 19e siècle.
+- L’**État providence** : il protège contre la maladie, la vieillesse, le chômage.
+- L’**État stratège** : il prépare l’avenir, choisit des filières, coordonne sans tout produire.
+
+En 1913, les dépenses publiques françaises représentaient environ 10 % du PIB. En 2025, **57,3 %**. L’économiste allemand Adolph **Wagner** l’avait prédit au 19e siècle. Plus un pays s’enrichit, plus il réclame d’écoles, de routes et de protection. On parle de **loi de Wagner**.
+
+!attention 57,3 % ne veut **pas** dire que l’État consomme plus de la moitié de la production. Une grande part est un simple **transfert** : les retraites entrent et ressortent. La retraite d’Honorine sera dépensée au marché. Ce ratio compare deux grandeurs différentes, il ne découpe pas un gâteau.
+
+## Pourquoi l’État peut se tromper
+
+Dans les années 1960, James **Buchanan** et l’école des **choix publics** posent une question gênante. Pourquoi un ministre serait-il plus désintéressé qu’un épicier ?
+
+- L’élu regarde la prochaine élection.
+- Le groupe bien organisé obtient plus que la foule silencieuse.
+- L’administration défend son budget.
+- L’information manque, là aussi.
+
+Il existe donc des défaillances de marché **et** des défaillances de l’État. L’économiste sérieux compare les deux.
+
+?! Classez selon Musgrave, et justifiez en une ligne : 1. la défense nationale ; 2. le revenu de solidarité active ; 3. la baisse des impôts pendant une crise ; 4. l’obligation de vaccination ; 5. une bourse d’études ; 6. la hausse automatique des indemnités de chômage quand les licenciements augmentent.
+> **1. Allocation.** Bien collectif pur, que le marché ne produit pas.
+> **2. Répartition.** Transfert vers les revenus les plus faibles.
+> **3. Stabilisation.** Soutien de la demande.
+> **4. Allocation.** Correction d’une externalité positive.
+> **5. Répartition et allocation.** Elle aide les familles modestes et augmente le capital humain de tous.
+> **6. Stabilisation et répartition.** On parle de **stabilisateur automatique** : personne n’a besoin de voter pour qu’il agisse.
+
+= Fonction d’allocation : Rôle de l’État qui corrige la production de biens que le marché fournit mal.
+= Fonction de répartition : Rôle de l’État qui modifie le partage des revenus.
+= Fonction de stabilisation : Rôle de l’État qui limite le chômage, l’inflation et les récessions.
+= Loi de Wagner : Tendance des dépenses publiques à augmenter plus vite que la richesse d’un pays.
+= Stabilisateur automatique : Recette ou dépense publique qui amortit les cycles sans nouvelle décision.
+
+!retenir Produire ce qui manque, partager, amortir les chocs. Trois chapeaux, une seule tête, et parfois des migraines.
+
+# Mais qui est « l’État » ? | 5
+
+« L’État devrait réparer ce nid-de-poule ! » s’exclame Wassim, sa roue de vélo à la main. Oriane Castel tousse. « La rue est communale. » « Alors l’État devrait payer ma retraite ! » « C’est une caisse de sécurité sociale. » « Et la règle sur les chargeurs de téléphone ? » « Bruxelles. » Wassim s’assoit au bord du trottoir.
+
+## Les administrations publiques
+
+Les économistes parlent des **administrations publiques** (APU). Elles forment trois familles.
+
+| Famille | Qui ? | Exemple de dépense | Part approximative des dépenses |
+| **Administrations centrales** | L’État et ses organismes, comme les universités | Enseignants, armée, intérêts de la dette | Environ un tiers |
+| **Administrations locales** | Communes, départements, régions | Écoles, routes, collèges, trains régionaux | Environ un cinquième |
+| **Administrations de sécurité sociale** | Caisses de retraite, d’assurance maladie, de chômage, hôpitaux publics | Retraites, soins | Près de la moitié |
+
+Regardez bien la dernière ligne. La sécurité sociale pèse **plus** que l’État. Qui veut réduire la dépense publique en ne regardant que les ministères cherche ses clés sous le mauvais lampadaire.
+
+## Les gardiens indépendants
+
+Certaines décisions sont confiées à des **autorités administratives indépendantes** (AAI). Le gouvernement ne peut pas leur donner d’ordre.
+
+- L’Autorité de la concurrence surveille les marchés.
+- La Cnil protège les données personnelles.
+- L’Arcom veille sur l’audiovisuel et le numérique.
+- L’Autorité des marchés financiers surveille la Bourse (son statut est voisin).
+
+Pourquoi se priver d’un pouvoir ? Parce qu’une promesse est plus crédible quand on ne peut pas la reprendre le lendemain. C’est aussi le raisonnement qui a rendu la Banque centrale indépendante.
+
+## L’étage européen
+
+L’Union n’agit que dans les domaines que les traités lui donnent.
+
+| Compétence | Domaines | Qui décide ? |
+| **Exclusive** | Politique commerciale, concurrence, monnaie pour la zone euro, union douanière | L’Union seule |
+| **Partagée** | Marché intérieur, environnement, agriculture, énergie | L’Union, et les États là où elle n’agit pas |
+| **D’appui** | Éducation, culture, santé, tourisme | Les États ; l’Union aide |
+
+Dans les domaines partagés, le principe de **subsidiarité** s’applique : l’Union n’intervient que si elle fait mieux que les États. Le climat, oui. Le nid-de-poule, non.
+
+? Qui négocie les droits de douane de la France avec les États-Unis ?
++ La Commission européenne, au nom des 27
+~ Le ministre français, seul
+~ Le Sénat
+> La politique commerciale est une compétence exclusive de l’Union. La France pèse dans la décision, au Conseil.
+
+## Au-dessus et à côté
+
+- Le **FMI** aide les pays en crise de paiement.
+- L’**OMC** fixe les règles du commerce.
+- La **Banque mondiale** finance le développement.
+- Les **banques centrales** gèrent la monnaie.
+- Les **agences de notation** et les **marchés** ne votent pas, mais personne ne les ignore.
+
+?! Un nouveau maire promet de : 1. baisser la TVA sur les livres ; 2. augmenter les retraites ; 3. refaire la piscine ; 4. fixer un taux de crédit à 1 % pour les jeunes ; 5. interdire un pesticide sur la commune. Que peut-il vraiment faire ? Répondez point par point.
+> **1. Non.** Le taux est voté par le Parlement, dans un cadre européen.
+> **2. Non.** Les règles relèvent de la loi et des caisses de retraite.
+> **3. Oui.** C’est un équipement communal, s’il trouve l’argent.
+> **4. Presque pas.** Les taux dépendent des banques et de la BCE. La commune peut verser une petite aide sur ses propres fonds.
+> **5. En principe non.** La police des pesticides appartient à l’État et leur autorisation suit des règles européennes. Il peut cesser d’en utiliser sur ses terrains.
+
+= Administrations publiques : Ensemble formé par l’État, les collectivités locales et la sécurité sociale.
+= Autorité administrative indépendante : Organisme public qui décide sans recevoir d’ordre du gouvernement.
+= Compétence exclusive : Domaine où seule l’Union européenne peut décider.
+= Subsidiarité : Principe selon lequel l’Union n’agit que si elle est plus efficace que les États.
+
+!retenir Avant de dire « l’État doit », demandez quel étage. La moitié des erreurs disparaît.
+
+# Le porte-monnaie de tout le monde | 5
+
+Solal imagine le budget de la France comme un grand coffre. Mme Delcourt préfère l’image d’un tuyau : ce qui entre ressort presque aussitôt. « Le problème, précise-t-elle, c’est qu’il sort un peu plus que ce qui entre. Depuis 1974. » Mathurin se souvient : c’était l’année de sa première ruche.
+
+## Ce qui sort
+
+En 2025, les administrations publiques françaises ont dépensé **1 714,2 milliards d’euros**, soit **57,3 %** du PIB. Rangeons par nature.
+
+| Nature | Exemples |
+| Prestations sociales | Retraites, soins, allocations. La première dépense |
+| Fonctionnement | Salaires des agents, achats |
+| Investissement | Routes, écoles, recherche |
+| Intérêts | **64,7 milliards** en 2025 |
+| Aides et transferts | Entreprises, associations, budget européen |
+
+## Ce qui entre
+
+Les recettes atteignent **1 561,7 milliards**. L’essentiel vient des **prélèvements obligatoires** : impôts et cotisations, **43,6 % du PIB**. Le reste : ventes, amendes, dividendes, transferts européens.
+
+| Prélèvement | Qui le paie ? | Particularité |
+| Cotisations sociales | Salariés et employeurs | Financent la protection sociale |
+| TVA | Tous les consommateurs | Taux normal de 20 % ; premier impôt de l’État |
+| CSG | Presque tous les revenus | Finance la sécurité sociale, rapporte plus que l’impôt sur le revenu |
+| Impôt sur le revenu | Un peu moins de la moitié des foyers | Progressif, de 0 à 45 % |
+| Impôt sur les sociétés | Les bénéfices | 25 % en principe |
+
+## Progressif, proportionnel, forfaitaire
+
+Prenons deux personnes : l’une gagne 1 500 € par mois, l’autre 6 000 €.
+
+| Impôt | Premier | Second | Part du revenu |
+| **Forfaitaire** : 150 € pour tous | 150 | 150 | 10 % et 2,5 % |
+| **Proportionnel** : 10 % | 150 | 600 | 10 % et 10 % |
+| **Progressif** | 60 | 1 080 | 4 % et 18 % |
+
+La TVA est proportionnelle à la **consommation**. Mais les ménages modestes consomment presque tout leur revenu, les aisés en épargnent une partie. Rapportée au **revenu**, elle pèse donc davantage sur les premiers. On la dit **régressive**.
+
+? Pourquoi l’impôt forfaitaire réduit-il peu les inégalités ?
++ Il prend une part plus grande du revenu des plus modestes
+~ Il ne rapporte rien
+~ Il est interdit
+> 150 € n’ont pas le même poids dans les deux porte-monnaie.
+
+## Budget de l’État et comptes publics
+
+Deux textes sont votés chaque automne :
+
+- la **loi de finances** : recettes et dépenses de l’**État** ;
+- la **loi de financement de la sécurité sociale** : retraites, maladie, famille, accidents du travail.
+
+Les collectivités votent leur propre budget, qui doit être **équilibré** en fonctionnement. Une commune n’a pas le droit d’emprunter pour payer ses salaires. L’État, si.
+
+?! Une commune dépense 8 millions d’euros en fonctionnement, 3 millions en investissement. Elle reçoit 9 millions de recettes courantes. 1. Quelle est son épargne ? 2. Combien doit-elle emprunter ? 3. Un habitant s’indigne : « Elle est en déficit ! » Répondez.
+> **1. Épargne.** 9 − 8 = 1 million.
+> **2. Emprunt.** 3 − 1 = 2 millions.
+> **3. Réponse.** Elle emprunte seulement pour investir. Ses dépenses courantes sont couvertes par ses recettes. Une école servira quarante ans : il est raisonnable que les habitants de demain en paient une part. Emprunter pour le chauffage de la mairie serait une autre histoire.
+
+= Prélèvements obligatoires : Impôts et cotisations sociales versés aux administrations publiques.
+= Impôt progressif : Impôt dont le taux augmente avec le revenu.
+= Impôt proportionnel : Impôt au taux unique, quel que soit le montant.
+= Loi de finances : Loi annuelle qui prévoit et autorise les recettes et les dépenses de l’État.
+
+!retenir Plus de la moitié du PIB passe par le tuyau. Regardez toujours qui paie, en part du revenu, et ce qui ressort pour lui.
+
+# L’eau et la baignoire | 5
+
+« Le déficit a baissé, donc la dette a baissé ! » annonce un présentateur. Mme Delcourt éteint la télévision et ouvre un robinet. « Le déficit, c’est l’eau qui coule. La dette, c’est le niveau dans la baignoire. » Elle ferme le robinet à moitié. Le niveau continue de monter.
+
+## Flux et stock
+
+| | Déficit public | Dette publique |
+| Nature | Un **flux**, sur une année | Un **stock**, à une date |
+| Définition | Dépenses moins recettes | Somme de tous les emprunts non remboursés |
+| France | 152,5 milliards en 2025, **5,1 %** du PIB | **3 631,2 milliards** à la fin de septembre 2026, **119,6 %** du PIB |
+
+La dette « de l’Europe » est la dette au sens de Maastricht : État, collectivités et sécurité sociale réunis.
+
+## Trois mots pour le déficit
+
+- Le **solde budgétaire** : recettes moins dépenses.
+- Le **solde primaire** : le même, **sans** les intérêts. Il dit si l’État vit à peu près selon ses moyens, passé mis à part.
+- Le **solde structurel** : le solde que l’on aurait dans une économie « normale », sans récession ni boom.
+
+Calculons pour 2025 : déficit 152,5 − intérêts 64,7 = **déficit primaire de 87,8 milliards**. Même avec une dette gratuite, la France dépenserait plus qu’elle ne reçoit.
+
+? Pendant une récession, le déficit augmente alors que personne n’a rien décidé. Quelle partie du déficit a bougé ?
++ La partie conjoncturelle : moins d’impôts, plus d’allocations
+~ La partie structurelle
+~ Les intérêts seulement
+> Ce sont les stabilisateurs automatiques. La partie structurelle dépend des décisions durables.
+
+## La boule de neige
+
+Faut-il tout rembourser ? Non. Un État ne meurt pas : il **renouvelle** sa dette. L’important est le **ratio** dette sur PIB. Et le ratio dépend d’une course entre deux coureurs.
+
+- Le **taux d’intérêt** fait grossir la dette.
+- La **croissance en valeur** fait grossir le PIB.
+
+Si le taux d’intérêt dépasse la croissance, la dette grossit toute seule : c’est l’**effet boule de neige**. Pour l’arrêter, il faut un solde primaire suffisant :
+
+**solde primaire stabilisant ≈ ratio de dette × (taux d’intérêt − croissance en valeur)**
+
+!exemple [Deux époques] Dette de 100 % du PIB. Dans un monde où l’on emprunte à 1 % et où le PIB en valeur augmente de 3 %, on peut avoir un déficit primaire de 2 % et garder le même ratio. Dans un monde à 4 % de taux et 2 % de croissance, il faut un **excédent** primaire de 2 %. L’écart entre les deux mondes : 4 points de PIB, soit environ 120 milliards d’euros par an pour la France.
+
+%courbes Une dette de 120 selon l’écart entre taux et croissance, solde primaire nul :: % du PIB
+| Années | Taux inférieur de 1,5 point | Taux égal | Taux supérieur de 1,5 point |
+| 0 | 120 | 120 | 120 |
+| 5 | 111 | 120 | 129 |
+| 10 | 103 | 120 | 139 |
+| 15 | 96 | 120 | 150 |
+| 20 | 89 | 120 | 162 |
+
+La France paie aujourd’hui un taux **moyen** encore bas, car ses vieux emprunts lui ont coûté presque rien. Chaque année, elle les remplace par des emprunts à plus de 4 %. La facture arrive donc en retard, mais elle arrive.
+
+?! Un pays a une dette de 90 % du PIB. Taux d’intérêt moyen : 3,5 %. Croissance en volume : 1 %, inflation : 1,5 %. Son solde primaire est de −1 %. 1. Quel solde primaire stabiliserait la dette ? 2. Que va-t-il se passer ? 3. Citez les quatre façons de réduire un ratio de dette.
+> **1.** Croissance en valeur : environ 2,5 %. Solde stabilisant : 90 % × (3,5 % − 2,5 %) = + 0,9 % du PIB.
+> **2.** Avec −1 %, il manque 1,9 point : le ratio augmente d’environ 1,9 point par an.
+> **3.** Dégager un excédent primaire ; avoir plus de croissance ; avoir plus d’inflation que prévu, au détriment des prêteurs ; ne pas rembourser une partie, au prix d’une crise. Seules les deux premières sont honorables.
+
+= Déficit public : Excès des dépenses sur les recettes des administrations publiques pendant une année.
+= Dette publique : Total des emprunts des administrations publiques non encore remboursés.
+= Solde primaire : Solde public calculé sans les intérêts de la dette.
+= Solde structurel : Solde public corrigé des effets de la conjoncture.
+= Effet boule de neige : Hausse automatique du ratio de dette quand le taux d’intérêt dépasse la croissance.
+
+!retenir Le déficit est un robinet, la dette une baignoire. Et quand le taux court plus vite que la croissance, l’eau monte sans que l’on touche à rien.
+
+# Bonne dette, mauvaise dette | 5
+
+Le grand-père de Soline avait emprunté pour planter. Son cousin avait emprunté pour une voiture de sport. Les deux ont remboursé pendant dix ans. L’un a laissé un verger, l’autre une photo. Pour un pays, la question est la même. Sauf que la photo de famille compte 69 millions de personnes.
+
+## Les arguments pour emprunter
+
+1. **Amortir** une crise. En 2020, la dette a payé le chômage partiel et évité des faillites en chaîne.
+2. **Investir** : une ligne de train sert soixante ans. Ses utilisateurs futurs peuvent en payer une partie.
+3. **Emprunter tant que cela rapporte plus que cela ne coûte.**
+
+Certains défendent une **règle d’or** : un déficit autorisé uniquement pour l’investissement.
+
+## Les arguments contre
+
+| Danger | Mécanisme |
+| Les **intérêts** | Chaque euro d’intérêt est un euro de moins pour l’école. Pour l’État seul, la charge prévue en 2027 dépasse **70 milliards d’euros** |
+| L’**effet d’éviction** | L’État emprunte tellement que les taux montent et que des entreprises renoncent à investir |
+| La **dépendance** | Un peu plus de la moitié de la dette de l’État est détenue hors de France |
+| La **perte de marge** | À la prochaine crise, on ne pourra plus emprunter autant |
+
+L’effet d’éviction est fort quand l’économie tourne à plein. Il est faible quand l’épargne dort et que les usines sont vides. Le **moment** compte plus que le principe.
+
+## Barro et le lapin méfiant
+
+En 1974, Robert **Barro** reprend une idée de Ricardo. Les ménages voient l’État s’endetter. Ils se disent : « Demain, les impôts augmenteront. » Ils épargnent donc tout de suite. La consommation ne bouge pas, et la relance échoue. C’est l’**équivalence ricardienne**.
+
+? Quelle hypothèse de ce raisonnement est la plus fragile ?
++ Que tous les ménages prévoient les impôts futurs et ont les moyens d’épargner
+~ Que l’État existe
+~ Que les impôts peuvent augmenter
+> Un ménage modeste dépense l’aide aussitôt. Il ne calcule pas l’impôt de 2050. Mais dans une France très endettée et inquiète, l’épargne élevée donne un peu raison à Barro.
+
+## « Chaque bébé naît avec 52 000 euros de dette »
+
+La phrase est frappante et trompeuse.
+
+- Le bébé naît aussi avec sa part des écoles, des routes, des hôpitaux et des titres de dette détenus par les Français.
+- Un pays n’est pas un ménage : il ne prend pas sa retraite et lève l’impôt.
+- Mais elle contient une vérité : les **intérêts** seront payés par ceux qui n’ont pas voté.
+
+Existe-t-il un seuil fatal ? Des économistes ont cru le trouver autour de 90 % du PIB. Une erreur de tableur, découverte en 2013 par un étudiant, a affaibli leur démonstration. Le Japon dépasse 200 % sans crise, car il emprunte surtout à ses habitants. La Grèce a craqué en 2010 bien plus bas. Ce qui compte : le taux, la croissance, la confiance.
+
+?! « La dette publique est-elle un danger ? » Écrivez la problématique, le plan en deux parties avec quatre sous-parties, et la conclusion.
+> **Problématique.** À partir de quand l’endettement public, utile pour amortir et investir, devient-il une menace pour l’économie ?
+> **I. La dette est un outil utile.** A. Elle stabilise l’économie pendant les crises (Keynes, stabilisateurs automatiques). B. Elle finance des investissements qui profitent aux générations futures (Barro et les infrastructures, règle d’or).
+> **II. Elle devient dangereuse sous certaines conditions.** A. Quand le taux d’intérêt dépasse la croissance : boule de neige, poids des intérêts. B. Quand la confiance baisse : éviction, dépendance envers les prêteurs, épargne de précaution.
+> **Conclusion.** La dette n’est ni bonne ni mauvaise en soi : tout dépend de son usage, de son coût et de son moment. En France, en 2026, les intérêts augmentent plus vite que la richesse : la question n’est plus de savoir s’il faut agir, mais comment répartir l’effort.
+
+= Règle d’or budgétaire : Principe selon lequel l’État n’emprunte que pour investir.
+= Éviction financière : Recul de l’investissement privé quand les emprunts de l’État font monter les taux.
+= Équivalence ricardienne : Idée que les ménages épargnent pour payer les impôts futurs quand l’État s’endette.
+
+!retenir Un verger ou une voiture de sport ? Demandez à quoi a servi l’argent, à quel taux, et qui paiera les intérêts.
+
+# Le carré qui ne tient jamais | 5
+
+Mme Delcourt distribue quatre pinces à linge et une grande feuille. « Tenez les quatre coins bien tendus. » Solal en tient deux. Karima attrape le troisième. Le quatrième s’enroule. Quand on le tire, un autre s’échappe. « Voilà, dit-elle, la politique économique. »
+
+## Quatre coins
+
+Nicholas **Kaldor** a résumé les objectifs d’un pays. On les dessine sur un losange, que l’on appelle le **carré magique**.
+
+%matrice Le carré magique : Croissance = Production en hausse durable > Plein emploi = Chômage le plus faible possible > Prix stables = Inflation autour de 2 % > Équilibre extérieur = Échanges sans déficit excessif
+
+| | France, chiffres récents |
+| Croissance | + 0,8 % en 2025, très faible en 2026 |
+| Chômage | 8,2 % au 3e trimestre 2026 |
+| Inflation | 2,8 % sur un an en novembre 2026 |
+| Balance courante | − 0,4 % du PIB en 2025 |
+
+Aucun des quatre coins n’est catastrophique. Aucun n’est à la fête.
+
+## Pourquoi « magique » ?
+
+Parce que les coins se gênent.
+
+- Une relance réduit le chômage, mais les ménages achètent des produits **importés** : la balance extérieure se dégrade.
+- Une croissance très forte tend le marché du travail et réveille l’**inflation**.
+- Une hausse des taux calme les prix, et freine l’**emploi**.
+
+En 1981, la France a relancé seule, pendant que ses voisins freinaient. Résultat : importations, déficit extérieur, trois dévaluations du franc. En 1983, elle a changé de cap. On appelle cela la **contrainte extérieure**.
+
+? Dans une petite économie très ouverte, une relance budgétaire est en général…
++ Moins efficace, car une grande partie fuit en importations
+~ Plus efficace
+~ Interdite
+> Le Luxembourg importe presque tout ce qu’il consomme. Relancer seul revient à relancer Trèves, Metz et Arlon.
+
+## Conjoncture et structure
+
+| | Politique conjoncturelle | Politique structurelle |
+| Durée | Quelques mois à deux ans | Dix ans et plus |
+| Question | Comment passer la tempête ? | Comment construire un meilleur bateau ? |
+| Outils | Budget, taux d’intérêt | École, concurrence, recherche, règles du travail |
+| Exemple | Une prime à l’achat | Une réforme de l’apprentissage |
+
+Les politiques conjoncturelles agissent vite et s’usent vite. Les structurelles coûtent tout de suite et rapportent plus tard, souvent au gouvernement suivant. On comprend mieux pourquoi elles sont rares.
+
+## Un cinquième coin
+
+Depuis vingt ans, un objectif s’est invité : l’**environnement**. Et un sixième, la réduction des inégalités. Le carré est devenu un polygone.
+
+La règle de Jan **Tinbergen** donne un conseil simple : il faut **au moins autant d’outils que d’objectifs**. On ne chasse pas quatre lièvres avec un seul chien. Et Robert **Mundell** ajoute : chaque outil doit viser l’objectif pour lequel il est le plus efficace.
+
+?! Un pays affiche : croissance 5,5 %, chômage 3,9 %, inflation 8 %, balance courante −6 % du PIB. 1. Diagnostic. 2. Quelle politique conjoncturelle conseillez-vous ? 3. Quels effets négatifs annoncer honnêtement ?
+> **1. Diagnostic.** Surchauffe. La demande dépasse les capacités du pays : les prix montent et les importations comblent le manque. L’emploi est très bon.
+> **2. Conseil.** Freiner la demande : une politique budgétaire prudente et une hausse des taux d’intérêt. À moyen terme, augmenter l’offre : investissement, formation, main-d’œuvre.
+> **3. Effets négatifs.** La croissance ralentira, le chômage remontera un peu, et les ménages endettés à taux variable souffriront. L’annoncer renforce la crédibilité.
+
+= Carré magique : Représentation des quatre grands objectifs : croissance, emploi, stabilité des prix, équilibre extérieur.
+= Contrainte extérieure : Limite imposée à la politique d’un pays par ses échanges avec les autres.
+= Politique conjoncturelle : Action de court terme sur l’activité et les prix.
+= Politique structurelle : Action de long terme sur les règles et les capacités de l’économie.
+
+!retenir Quatre coins, deux mains. Gouverner, c’est choisir quel coin on laisse s’enrouler, et l’avouer.
+
+# Pousser la charrette | 5
+
+La charrette de pommes de Soline est arrêtée dans la montée. Tout le monde regarde. Mathurin pousse. Karima, voyant que ça bouge, pousse aussi. Puis Tomasz. La charrette repart. « Une première poussée en a fait naître deux autres », observe Mme Delcourt, qui n’a pas poussé.
+
+## Le multiplicateur
+
+La maire commande 100 000 € de travaux. L’entreprise paie ses ouvriers et ses fournisseurs. Ceux-ci dépensent une partie de l’argent chez Karima et Soline. Qui dépensent à leur tour.
+
+Supposons que chacun dépense **60 %** de ce qu’il reçoit **dans le pays**.
+
+| Vague | Dépense nouvelle | Total |
+| 1 | 100 000 € | 100 000 € |
+| 2 | 60 000 € | 160 000 € |
+| 3 | 36 000 € | 196 000 € |
+| 4 | 21 600 € | 217 600 € |
+| … | … | … |
+| À la fin | | **250 000 €** |
+
+**Multiplicateur = 1 ÷ (1 − part dépensée dans le pays)** = 1 ÷ 0,4 = **2,5**.
+
+## Les trois fuites
+
+Ce qui ne revient pas au tour suivant est une fuite :
+
+- l’**épargne** ;
+- les **impôts** ;
+- les **importations**.
+
+Dans la vraie vie, elles sont grandes. Les estimations habituelles pour l’Europe donnent un multiplicateur autour de **0,5 à 1,5**, selon le moment et la mesure.
+
+| Le multiplicateur est plus fort si… | Plus faible si… |
+| Le chômage est élevé, les usines à moitié vides | L’économie tourne à plein |
+| L’aide va à des ménages modestes | L’aide va à des ménages aisés |
+| Les taux d’intérêt restent bas | La banque centrale les monte |
+| Les pays voisins relancent aussi | Le pays relance seul |
+| C’est un investissement public | C’est une baisse d’impôt temporaire |
+
+? Une prime de 100 € versée à tous et 100 € d’investissement public ont-ils le même effet immédiat ?
++ Non : l’investissement est dépensé en entier au premier tour, la prime en partie seulement
+~ Oui, toujours
+~ La prime est toujours plus forte
+> Avec la prime, la première vague est déjà réduite par l’épargne et les importations.
+
+## Haavelmo et le budget équilibré
+
+Surprise : une hausse de dépenses financée entièrement par l’impôt peut quand même soutenir l’activité. C’est le théorème de Trygve **Haavelmo**. L’État dépense 100. Le contribuable, lui, n’aurait dépensé que 60 de ces 100. Le solde est positif au premier tour. L’effet est modeste, mais il existe.
+
+## Relances célèbres
+
+- **1933**, New Deal américain : grands travaux.
+- **1981**, France : relance seule, échec extérieur.
+- **2009**, plans coordonnés après la crise financière.
+- **2020**, plan européen de 750 milliards d’euros, avec pour la première fois un grand **emprunt commun**.
+- **2025**, Allemagne : fin d’un long régime sec, avec un fonds de 500 milliards d’euros pour les infrastructures.
+
+?! Un gouvernement veut dépenser 10 milliards. Option A : prime uniforme aux ménages, dont 40 % sont épargnés et 25 % servent à acheter des produits importés. Option B : rénovation des écoles, dont 15 % de matériaux importés. Aux tours suivants, 50 % de chaque revenu est dépensé dans le pays. Calculez l’effet total de A et de B. Commentez.
+> **Option A.** Première dépense dans le pays : 10 × (1 − 0,40 − 0,25) = 3,5 milliards. Ensuite, multiplicateur 1 ÷ (1 − 0,5) = 2. Effet total : 7 milliards.
+> **Option B.** Première dépense dans le pays : 10 × 0,85 = 8,5 milliards. Effet total : 17 milliards.
+> **Commentaire.** B a un effet bien plus fort et laisse des écoles rénovées. Mais les travaux prennent du temps : appels d’offres, main-d’œuvre. A agit dès le mois suivant. On peut combiner : une prime **ciblée** tout de suite, des travaux ensuite.
+
+= Multiplicateur budgétaire : Rapport entre la hausse du PIB et la dépense publique qui l’a provoquée.
+= Relance par la demande : Politique qui augmente les dépenses ou les revenus pour soutenir l’activité.
+= Théorème de Haavelmo : Résultat selon lequel une hausse de dépenses financée par l’impôt peut soutenir l’activité.
+
+!retenir Une poussée en entraîne d’autres, tant que la charrette n’est pas percée. Épargne, impôts, importations : trois trous à surveiller.
+# Alléger la charrette | 5
+
+« Au lieu de pousser, dit Soline, si on enlevait les pierres ? » Il y en a trois au fond de la charrette. Des papiers à remplir. Des charges sur chaque salaire. Un impôt sur les bénéfices. Mathurin cesse de pousser et se gratte la tête. Il vient de rencontrer la politique de l’offre.
+
+## Le raisonnement
+
+Keynes regarde le client. Les partisans de l’**offre** regardent le producteur. Si les entreprises produisent peu, c’est parce que produire coûte trop cher, prend trop de temps ou rapporte trop peu.
+
+%flux La chaîne de l’offre : Moins de charges et d’impôts > Des marges meilleures > Plus d’investissement > Des prix plus bas ou des produits meilleurs > Plus d’exportations et d’emplois
+
+Le chancelier allemand Helmut **Schmidt** l’avait résumé en 1974 : les profits d’aujourd’hui font les investissements de demain et les emplois d’après-demain. On parle du **théorème de Schmidt**. Ce n’est pas un théorème : rien n’oblige une entreprise à investir ce qu’elle gagne.
+
+## Les outils
+
+| Outil | Exemple français |
+| Baisser le coût du travail | Allègements de cotisations sur les bas et moyens salaires : autour de 75 à 80 milliards d’euros par an |
+| Baisser l’impôt sur les bénéfices | De 33,3 % à 25 % entre 2017 et 2022 |
+| Encourager la recherche | Crédit d’impôt recherche |
+| Simplifier | Création d’entreprise en ligne |
+| Former | Aides à l’apprentissage |
+| Ouvrir la concurrence | Autocars, trains, télécoms |
+
+## La courbe de Laffer
+
+Trop d’impôt tue-t-il l’impôt ? Arthur **Laffer** l’a dessiné, dit-on, sur une serviette de restaurant, en 1974.
+
+%courbes La courbe de Laffer, dessin de principe :: recettes, indice
+| Taux d’imposition en % | Recettes |
+| 0 | 0 |
+| 15 | 51 |
+| 30 | 84 |
+| 50 | 100 |
+| 70 | 84 |
+| 85 | 51 |
+| 100 | 0 |
+! 50 :: recettes maximales
+
+À 0 %, pas de recette. À 100 %, personne ne travaille, ou tout le monde se cache. Entre les deux, un sommet. L’idée est juste. Le problème : **personne ne connaît le sommet**, et il change selon l’impôt, le pays et la facilité à fuir. Pour la plupart des impôts dans la plupart des pays, on semble se trouver **avant** le sommet : une baisse d’impôt coûte alors de l’argent, même si elle stimule un peu l’activité.
+
+? Un gouvernement baisse un impôt de 10 % et ses recettes diminuent de 7 %. Où était-il sur la courbe ?
++ À gauche du sommet, avec un petit effet de stimulation
+~ À droite du sommet
+~ Au sommet exact
+> Sans aucun effet sur l’activité, les recettes auraient baissé de 10 %. Le regain d’activité en a récupéré 3. À droite du sommet, elles auraient augmenté.
+
+## Forces et faiblesses
+
+| Pour | Contre |
+| Agit sur les causes durables | Prend des années |
+| Améliore la compétitivité sans inflation | Inutile si les clients manquent |
+| | Coûte aux finances publiques avant de rapporter |
+| | Peut augmenter les inégalités |
+| | Course à la baisse entre pays voisins |
+
+La bonne question n’est donc pas « offre ou demande ? », mais « **de quoi l’économie manque-t-elle, aujourd’hui ?** » Si les machines dorment, il manque des clients. Si les commandes attendent, il manque des bras, des machines ou de l’énergie. Les médecins appellent cela un diagnostic.
+
+?! Deux entreprises répondent à une enquête. A : « Nos ateliers tournent à 65 %, nous n’avons plus de commandes. » B : « Nos carnets sont pleins pour neuf mois, nous ne trouvons pas de soudeurs. » Quelle politique aiderait A ? Et B ? Que donnerait la même politique appliquée aux deux ?
+> **A manque de demande.** Une relance (investissement public, soutien au revenu) remplirait ses ateliers. Une baisse de charges améliorerait ses comptes sans lui donner de clients.
+> **B manque d’offre.** Formation de soudeurs, apprentissage, accueil de travailleurs, machines. Une relance ne ferait qu’allonger la file et monter les prix.
+> **La même politique pour les deux.** Une relance générale aiderait A et créerait de l’inflation chez B. C’est pourquoi les politiques ciblées sont souvent préférables, malgré leur complexité.
+
+= Politique de l’offre : Politique qui améliore les conditions de production des entreprises.
+= Courbe de Laffer : Relation selon laquelle un taux d’impôt trop élevé finit par réduire les recettes.
+= Théorème de Schmidt : Idée que les profits d’aujourd’hui deviennent les investissements puis les emplois de demain.
+
+!retenir Pousser ou alléger ? Regardez d’abord ce qui bloque la charrette. Le remède d’une panne ne soigne pas l’autre.
+
+# On ne trompe pas les gens deux fois | 5
+
+Karima augmente son employé de 5 %. Il est ravi. Trois mois plus tard, les prix ont monté de 5 %. Il ne l’est plus. L’année suivante, il demande 10 %. « Pourquoi 10 ? » « Cinq pour vivre mieux, et cinq pour ce que vous allez faire. » Il vient de résumer le prix Nobel 1976.
+
+## La courbe de Phillips
+
+En 1958, William **Phillips** observe un siècle de données britanniques. Quand le chômage est faible, les salaires augmentent vite. Quand il est élevé, ils stagnent. Des économistes en tirent un menu : « Un peu moins de chômage contre un peu plus d’inflation. Que prenez-vous ? »
+
+Dans les années 1970, le menu brûle. Le chômage **et** l’inflation montent ensemble. C’est la **stagflation**.
+
+## Friedman et les anticipations
+
+Milton **Friedman** l’avait annoncé en 1968. Il existe un **taux de chômage naturel**, qui dépend des structures : formation, règles, information. Une relance peut passer en dessous **un moment**, parce que les gens se trompent sur les prix. Dès qu’ils comprennent, ils réclament des hausses de salaire. Le chômage revient à son niveau. L’inflation, elle, reste.
+
+%flux Pourquoi la ruse s’use : Relance > Les prix montent > Les salariés croient gagner plus > Le chômage baisse > Ils découvrent la hausse des prix > Ils demandent plus > Le chômage remonte > L’inflation est plus haute
+
+- À **court terme** : un arbitrage existe.
+- À **long terme** : il disparaît. La courbe devient verticale.
+
+## Plus loin que Friedman
+
+Chez lui, les gens apprennent de leurs erreurs : ce sont les **anticipations adaptatives**. Pour Robert **Lucas** et les **nouveaux classiques**, ils utilisent toute l’information et prévoient la politique avant même qu’elle commence. Ce sont les **anticipations rationnelles**. Seule une surprise peut encore agir. Et l’on ne surprend pas les gens tous les jours.
+
+? Une banque centrale est réputée très sérieuse contre l’inflation. Quel est l’avantage, selon ce raisonnement ?
++ Les gens attendent des prix stables : l’inflation baisse avec moins de chômage
+~ Elle peut imprimer de l’argent sans limite
+~ Elle n’a plus besoin d’exister
+> La **crédibilité** est un outil gratuit. Elle se gagne en vingt ans et se perd en six mois.
+
+## La règle contre la main libre
+
+En 1977, Finn **Kydland** et Edward **Prescott** décrivent l’**incohérence temporelle**. Avant l’examen, le professeur annonce : « Pas de seconde chance. » Après l’examen, il est tenté d’en donner une. Les élèves le savent, et ne révisent pas. De même, un gouvernement promet la stabilité, puis relance avant l’élection.
+
+La solution : s’attacher les mains. Une **règle** écrite, ou une banque centrale **indépendante**.
+
+| | Règle | Pouvoir de choisir |
+| Avantage | Crédible, prévisible | Souple devant l’imprévu |
+| Danger | Rigide dans une crise | Tentation électorale |
+
+En 2020, l’Europe a suspendu ses règles budgétaires en quelques jours. La meilleure règle prévoit donc sa propre porte de sortie.
+
+?! Commentez cette phrase en huit lignes : « Avec un peu d’inflation, on fait disparaître le chômage. » Utilisez Phillips, Friedman et l’expérience des années 1970.
+> La phrase vient de la **courbe de Phillips** : pendant longtemps, chômage faible et hausse des salaires allaient ensemble. À court terme, l’idée n’est pas fausse. Une relance augmente la demande, les entreprises embauchent, les prix montent un peu.
+> Mais **Friedman** a montré que cet effet repose sur une erreur : les salariés n’ont pas vu venir la hausse des prix. Quand ils l’intègrent, ils exigent des salaires plus élevés, et le chômage revient à son niveau structurel, avec plus d’inflation.
+> Les **années 1970** l’ont confirmé : inflation à deux chiffres et chômage en hausse, à cause du pétrole et des anticipations.
+> On peut donc réduire le chômage **conjoncturel** par la demande. Pour le chômage **structurel**, il faut former, informer et adapter les règles.
+
+= Taux de chômage naturel : Chômage qui subsiste quand l’économie est à l’équilibre, dû aux structures du marché du travail.
+= Anticipations rationnelles : Hypothèse selon laquelle les agents utilisent toute l’information disponible pour prévoir.
+= Incohérence temporelle : Situation où une promesse optimale aujourd’hui n’est plus intéressante à tenir demain.
+
+!retenir Une surprise marche une fois. Ensuite, les gens attendent la surprise. Une politique crédible vaut mieux qu’une politique rusée.
+
+# Le pain à deux euros | 5
+
+« De mon temps, commence Honorine, la baguette coûtait… » Tout le monde connaît la suite. Mais Solal, pour une fois, pose la bonne question : « Et ton salaire, il était de combien ? » Honorine s’arrête. Une hausse de prix ne dit rien toute seule.
+
+## Mesurer
+
+L’**inflation** est une hausse **générale et durable** des prix. La tomate chère en janvier n’est pas de l’inflation. En France, l’Insee suit chaque mois des centaines de milliers de prix et calcule l’**indice des prix à la consommation** (IPC). Chaque produit pèse selon sa place dans le budget moyen.
+
+!exemple [Un panier de trois produits] Alimentation : poids 20 %, hausse 5 %. Logement et énergie : poids 30 %, hausse 6 %. Services et reste : poids 50 %, hausse 1 %. Inflation : 0,20 × 5 + 0,30 × 6 + 0,50 × 1 = 1 + 1,8 + 0,5 = **3,3 %**.
+
+Un ménage modeste consacre plus d’argent à l’énergie et à l’alimentation. Son inflation personnelle est donc plus haute que 3,3 %. Voilà pourquoi « les gens » et « l’indice » semblent parfois se disputer. Les deux ont raison.
+
+| Mot | Sens |
+| **Inflation sous-jacente** | Sans l’énergie ni les produits frais, qui bougent trop |
+| **Désinflation** | Les prix montent encore, mais moins vite |
+| **Déflation** | Les prix baissent, partout et longtemps |
+| **IPCH** | La version européenne, qui permet de comparer les pays |
+
+En novembre 2026, l’inflation atteint **2,8 %** en France et **3,7 %** dans la zone euro. L’énergie y augmente de **18,1 %** sur un an. L’inflation sous-jacente n’est que de 2,4 %. Le mal vient donc surtout de l’extérieur.
+
+? L’inflation passe de 6 % à 3 %. Que font les prix ?
++ Ils continuent de monter, moins vite
+~ Ils baissent de 3 %
+~ Ils reviennent au niveau de départ
+> C’est de la désinflation. La colère vient souvent de là : on annonce que « l’inflation baisse », et le ticket de caisse, lui, ne baisse pas.
+
+## Trois familles de causes
+
+1. **Par la demande** : on veut acheter plus que l’on ne sait produire.
+2. **Par les coûts** : pétrole, salaires, matières premières, monnaie qui baisse.
+3. **Par la monnaie** : trop de monnaie pour trop peu de biens, selon Friedman.
+
+Une quatrième s’ajoute : les **profits**, quand des entreprises puissantes profitent du brouillard pour augmenter leurs marges.
+
+## La spirale
+
+%flux La boucle prix et salaires : Les prix montent > Les salariés demandent une hausse > Les coûts augmentent > Les entreprises montent leurs prix > Et l’on recommence
+
+Une **indexation** automatique des salaires protège les travailleurs et entretient la boucle. La France l’a supprimée en 1983, sauf pour le salaire minimum.
+
+!luxembourg Le Luxembourg garde l’**indexation** automatique de tous les salaires et des pensions : + 2,5 % chaque fois que l’indice des prix a augmenté d’autant. Le pouvoir d’achat est protégé, et l’employeur supporte la hausse même quand elle vient du pétrole. Au 1er juin 2026, le salaire social minimum non qualifié y est passé à 2 771,33 € par mois.
+
+?! Prix d’un panier : 200 € en janvier 2025, 207 € en janvier 2026, 211 € en janvier 2027. 1. Calculez l’inflation de chaque année. 2. Comment appelle-t-on l’évolution de la seconde année ? 3. Tomasz gagnait 1 900 € en janvier 2025 et 1 985 € en janvier 2027. A-t-il gagné du pouvoir d’achat ?
+> **1.** 2025 : 7 ÷ 200 = 3,5 %. 2026 : 4 ÷ 207 = 1,9 %.
+> **2.** Une **désinflation** : les prix montent encore, moins vite.
+> **3.** Prix : 211 ÷ 200 = 1,055, soit + 5,5 %. Salaire : 1 985 ÷ 1 900 = 1,0447, soit + 4,5 %. Pouvoir d’achat : 1,0447 ÷ 1,055 = 0,990, soit une perte de 1 %.
+
+= Indice des prix à la consommation : Mesure mensuelle du prix d’un panier représentatif de biens et services.
+= Inflation sous-jacente : Inflation calculée sans les prix les plus instables, comme l’énergie et les produits frais.
+= Inflation importée : Hausse des prix venue de l’étranger, par l’énergie, les matières premières ou le taux de change.
+= Boucle prix et salaires : Hausses successives des prix et des salaires qui s’entretiennent.
+
+!retenir Avant de juger un prix, regardez le revenu. Avant de juger une inflation, cherchez sa cause : clients, coûts ou monnaie ?
+
+# Et si les prix baissaient ? | 5
+
+« Quelle bonne nouvelle ! » dit Honorine. Les prix baisseront l’an prochain, annonce la radio. Elle décide d’attendre pour changer son réfrigérateur. Ses voisines aussi. Le magasin ne vend plus rien et licencie deux vendeurs, dont le neveu d’Honorine. Elle éteint la radio.
+
+## Le piège de la déflation
+
+%flux La spirale vers le bas : Les prix baissent > On remet ses achats à plus tard > Les ventes chutent > Les entreprises baissent les salaires et licencient > La demande recule encore > Les prix baissent encore
+
+Et il y a pire. En 1933, Irving **Fisher** décrit la **déflation par la dette**. Vous devez 100 000 €. Votre salaire et vos ventes baissent de 10 %. La dette, elle, ne baisse pas. Elle pèse donc **plus** lourd chaque année. Chacun vend ce qu’il a pour rembourser, et ces ventes font encore baisser les prix.
+
+Le Japon a connu cette somnolence pendant plus de vingt ans après l’éclatement de sa bulle, en 1990.
+
+? Pourquoi une dette devient-elle plus lourde en période de déflation ?
++ Les revenus baissent, le montant à rembourser reste le même
+~ La banque augmente la dette
+~ Les intérêts sont interdits
+> En inflation, c’est l’inverse : l’emprunteur à taux fixe respire.
+
+## Gagnants et perdants de l’inflation
+
+| Gagnants | Perdants |
+| L’emprunteur à taux fixe | Le prêteur |
+| L’État endetté, au début | L’épargnant sur un livret à faible taux |
+| Celui dont le revenu est indexé | Le salarié qui négocie mal, le retraité si la hausse tarde |
+| Le propriétaire de biens réels | L’exportateur, si ses prix montent plus vite que ceux des voisins |
+
+Une forte inflation brouille aussi les **signaux** : on ne sait plus si le miel est devenu rare, ou si tout augmente. On perd son temps à changer les étiquettes. Et l’on se méfie de tout contrat long.
+
+## Pourquoi viser 2 %, et pas zéro ?
+
+- Une marge de sécurité contre la déflation.
+- Un peu d’huile : on peut réduire un salaire réel sans baisser le salaire écrit sur la fiche de paie.
+- Les indices exagèrent légèrement la hausse, car la qualité s’améliore.
+- Une place pour que la banque centrale puisse baisser ses taux.
+
+## Faire baisser l’inflation, à quel prix ?
+
+La désinflation de 1983 à 1986 a réussi en France : de près de 10 % à moins de 3 %. Mais le chômage a continué d’augmenter. On appelle **ratio de sacrifice** le nombre de points de production perdus pour un point d’inflation en moins. Entre 2022 et 2024, l’Europe est passée de plus de 10 % à environ 2 % sans récession profonde. Une bonne surprise, due surtout au recul des prix de l’énergie. En 2026, l’énergie est repartie à la hausse. L’histoire n’est jamais finie.
+
+?! L’inflation est de 3,7 %, dont l’essentiel vient de l’énergie. Un ministre propose de bloquer tous les prix. Un autre propose un chèque pour les ménages modestes. Un troisième veut attendre. Comparez.
+> **Bloquer tous les prix.** Effet immédiat et populaire. Mais les producteurs perdent de l’argent, les rayons se vident, le signal de rareté disparaît et la note est reportée.
+> **Le chèque ciblé.** Il protège les plus fragiles et garde le signal : chacun a encore intérêt à économiser l’énergie. Il coûte au budget et demande de bien choisir les bénéficiaires.
+> **Attendre.** Si le choc est passager, l’inflation baissera seule. Mais, si elle s’installe dans les anticipations, il sera plus dur de l’arrêter.
+> **Proposition.** Un chèque ciblé et temporaire, et une aide à l’isolation. La banque centrale surveille les salaires et les anticipations.
+
+= Déflation par la dette : Mécanisme de Fisher où la baisse des prix alourdit les dettes et aggrave la crise.
+= Ratio de sacrifice : Production perdue pour réduire l’inflation d’un point.
+= Désinflation : Ralentissement de la hausse des prix.
+
+!retenir Trop d’inflation vole l’épargnant. La déflation étouffe l’emprunteur, puis tout le monde. Deux pour cent, c’est la petite pente où l’on marche le mieux.
+
+# Le règlement de la copropriété | 5
+
+Vingt et une familles partagent le même immeuble : l’euro. Une seule chaudière, une seule porte d’entrée. Si l’une d’elles ne paie jamais ses charges, toutes ont froid. D’où un règlement de copropriété, épais, souvent modifié, rarement respecté à la lettre.
+
+## Pourquoi des règles communes ?
+
+Quand un pays avait sa monnaie, ses excès faisaient monter **ses** taux et baisser **sa** monnaie. Dans la zone euro, il partage la monnaie. Il peut être tenté de dépenser et de laisser les autres porter une partie du risque. C’est un problème de **passager clandestin**.
+
+%flux Trente ans de règles : 1992, Maastricht > 1997, pacte de stabilité et de croissance > 2005 et 2011, réformes > 2012, traité budgétaire (TSCG) > 2020, suspension > 2024, nouveau cadre
+
+| Règle | Contenu |
+| Les deux repères | Déficit inférieur à **3 %** du PIB, dette inférieure à **60 %**, ou qui s’en rapproche |
+| Traité de 2012 | Solde **structurel** proche de l’équilibre |
+| Depuis 2024 | Chaque pays suit une **trajectoire de dépenses nettes** sur quatre ans, ou sept s’il fait des réformes |
+
+La règle nouvelle surveille surtout **une** variable : les dépenses, sans les intérêts, ni les effets de la conjoncture, ni les hausses d’impôts décidées. Elle est plus simple et plus adaptée à chaque pays. Elle prévoit encore une baisse minimale pour les pays très endettés.
+
+## Le semestre européen
+
+Chaque année, les pays préparent leur budget **ensemble**, avant le vote.
+
+%flux Le calendrier d’une année : Automne, la Commission publie ses priorités > Printemps, les pays envoient leurs rapports > Juin, recommandations pour chaque pays > Octobre, projets de budget envoyés à Bruxelles > Novembre, avis de la Commission > Décembre, vote des parlements
+
+## La procédure de déficit excessif
+
+Au-dessus de 3 %, sauf cas exceptionnel, le Conseil peut ouvrir une **procédure**. Le pays propose un chemin de retour. En théorie, une amende peut tomber : jusqu’à 0,05 % du PIB par semestre. En pratique, **aucune** n’a jamais été infligée. Au milieu de l’année 2026, dix pays étaient concernés, dont la France, depuis juillet 2024.
+
+? La Commission peut-elle interdire le budget voté par un parlement national ?
++ Non : elle donne un avis et propose des sanctions, le parlement vote
+~ Oui, à tout moment
+~ Oui, avec l’accord du FMI
+> La souveraineté budgétaire reste nationale. La pression est politique et financière : ce sont surtout les prêteurs qui lisent l’avis.
+
+Une exception récente : la **défense**. De 2025 à 2028, un pays peut demander à dépenser jusqu’à 1,5 % du PIB de plus pour sa sécurité sans être puni.
+
+?! Un débat oppose Lucie, qui trouve les règles « stupides », et Emil, qui les trouve « indispensables ». Écrivez trois arguments pour chacun, puis votre synthèse en quatre lignes.
+> **Lucie.** 3 % et 60 % ne reposent sur aucune théorie solide. Les règles obligent à freiner pendant une crise, et l’aggravent. L’investissement est la première victime, car il est facile à couper.
+> **Emil.** Sans règle, chacun compte sur les autres. Une dette élevée menace toute la zone, comme en 2010. Les règles protègent les générations futures contre la tentation électorale.
+> **Synthèse.** Une monnaie commune sans discipline commune est fragile. Mais une règle utile doit distinguer la crise de l’habitude, l’investissement du fonctionnement, et être appliquée à tous. Le cadre de 2024 va dans ce sens, au prix d’une certaine complexité.
+
+= Pacte de stabilité et de croissance : Ensemble de règles européennes qui encadrent les déficits et les dettes publiques.
+= Semestre européen : Calendrier annuel de coordination des politiques économiques et budgétaires dans l’Union.
+= Procédure de déficit excessif : Surveillance renforcée d’un pays dont le déficit dépasse 3 % du PIB.
+= Trajectoire de dépenses nettes : Chemin de dépenses convenu avec l’Union pour plusieurs années, au centre des règles depuis 2024.
+
+!retenir Trois pour cent, soixante pour cent, et un chemin de dépenses. Le règlement existe parce que le chauffage est commun.
+
+# Trouvez soixante milliards | 5
+
+Oriane Castel joue à un jeu de société : « Vous êtes ministre des Finances. » Elle tire une carte : « Trouvez 60 milliards. » Elle se tourne vers ses amis. Chacun a une idée. Chaque idée coûte à quelqu’un, et ce quelqu’un est toujours dans la pièce.
+
+## La situation
+
+| France | 2025 |
+| Déficit | 152,5 milliards, 5,1 % du PIB |
+| Dépenses | 57,3 % du PIB |
+| Prélèvements obligatoires | 43,6 % du PIB |
+| Dette, fin septembre 2026 | 119,6 % du PIB |
+| Objectif | Passer sous 3 % en **2029** |
+
+Passer de 5,1 % à 3 %, c’est environ **2 points de PIB**, soit près de 60 milliards d’euros par an, à trouver et à garder. Les voisins ont fait mieux en 2025 : Espagne 2,4 %, Allemagne 2,9 %, Italie 3,1 %. La Pologne, qui se réarme, fait plus : 7,2 %.
+
+Cette question est tombée à la session 2026. Voici de quoi répondre.
+
+## Premier levier : dépenser moins
+
+| Mesure | Rapporte | Risque |
+| Augmenter les prestations moins vite que les prix | Beaucoup, vite | Pouvoir d’achat, pauvreté |
+| Reculer l’âge de la retraite | Beaucoup, lentement | Emploi des seniors, acceptation |
+| Réduire le nombre d’agents | Moyen, lentement | Qualité des services |
+| Réduire les aides aux entreprises | Moyen | Emploi, compétitivité |
+| Réduire l’investissement | Vite | On paie plus tard |
+
+## Deuxième levier : recevoir plus
+
+| Mesure | Rapporte | Risque |
+| Un point de TVA | Environ 10 milliards et plus | Pèse sur les modestes, fait monter les prix |
+| Taxer davantage les hauts patrimoines | Variable | Départs, contournement, droit |
+| Réduire les **niches fiscales** | Moyen | Chacune a ses défenseurs |
+| Mieux lutter contre la fraude | Incertain | Prend du temps |
+
+La France est déjà parmi les pays où les prélèvements sont les plus élevés. La marge existe surtout dans la **structure** : qui paie, sur quoi.
+
+## Troisième levier : grandir
+
+Un point de croissance en plus améliore le solde d’environ **un demi-point** de PIB, presque sans rien faire : plus d’impôts, moins d’allocations. C’est le levier le plus doux et le moins commandable. Il passe par l’emploi, surtout celui des jeunes et des plus de 60 ans, et par la productivité.
+
+? Pourquoi une réduction du déficit de 60 milliards ne réduit-elle pas toujours le déficit de 60 milliards ?
++ Elle freine l’activité, ce qui diminue les recettes d’impôts
+~ Les calculatrices sont fausses
+~ L’Europe prend la moitié
+> C’est le multiplicateur, à l’envers. Avec un multiplicateur de 0,8, une économie de 60 réduit le PIB de 48, donc les recettes d’environ 25.
+
+## Vite ou lentement ?
+
+- **Vite** : rassure les prêteurs, mais peut casser la croissance, comme en Grèce après 2010.
+- **Lentement** : protège l’activité, mais l’effort est repoussé, et les intérêts montent.
+
+Le **Haut Conseil des finances publiques**, organisme indépendant, donne son avis sur les prévisions du gouvernement. Il a souvent jugé qu’elles étaient optimistes. Il a souvent eu raison.
+
+?! Rédigez une réponse structurée de vingt lignes : « Présentez les leviers de réduction du déficit public en France et leurs limites. »
+> **Introduction.** En 2025, le déficit public français atteint 152,5 milliards d’euros, soit 5,1 % du PIB, au-dessus du seuil européen de 3 %. La France est en procédure de déficit excessif depuis juillet 2024 et vise un retour sous 3 % en 2029.
+> **Agir sur les dépenses.** Elles représentent 57,3 % du PIB, l’un des niveaux les plus élevés d’Europe, et la protection sociale en est la première part. Ralentir la hausse des prestations ou reculer l’âge de la retraite rapporte beaucoup, mais touche le pouvoir d’achat et l’acceptation sociale. Couper dans l’investissement est facile et dangereux : on réduit la croissance de demain.
+> **Agir sur les recettes.** Les prélèvements atteignent déjà 43,6 % du PIB. Une hausse de la TVA rapporte vite mais pèse sur les plus modestes. La réduction de niches fiscales est plus juste, au prix de résistances. Une hausse excessive peut décourager l’activité (Laffer).
+> **Agir sur la croissance.** Plus d’emploi et de productivité augmentent les recettes sans hausse de taux. Mais ces politiques prennent des années.
+> **Une limite commune.** Réduire le déficit freine l’activité à court terme : le multiplicateur joue à l’envers. Le rythme doit donc être progressif et crédible.
+> **Conclusion.** Aucun levier ne suffit seul. La solution est un dosage réparti dans le temps, qui protège l’investissement et les plus fragiles.
+
+= Niche fiscale : Règle qui permet de payer moins d’impôt dans certains cas.
+= Consolidation budgétaire : Réduction durable du déficit public.
+= Haut Conseil des finances publiques : Organisme indépendant qui juge les prévisions et la trajectoire budgétaire du gouvernement français.
+
+!retenir Dépenser moins, recevoir plus, grandir. Annoncez toujours pour chaque levier : combien, quand, et aux dépens de qui.
+# La tour de Francfort | 5
+
+À Francfort, dans une tour de verre au bord du Main, vingt-sept personnes se réunissent toutes les six semaines. Personne ne les a élues. Aucun président ne peut leur téléphoner pour donner un ordre. Leur décision du jeudi change la mensualité d’un couple à Lisbonne et le loyer d’un magasin à Helsinki.
+
+## Qui est qui ?
+
+| Nom | Contenu |
+| **BCE** | La Banque centrale européenne, à Francfort |
+| **Eurosystème** | La BCE et les banques centrales des pays de la **zone euro** (21 pays depuis l’entrée de la Bulgarie, le 1er janvier 2026) |
+| **SEBC** | La BCE et les banques centrales des **27** pays de l’Union |
+| **Conseil des gouverneurs** | Les six membres du directoire et les gouverneurs nationaux. Il décide |
+
+La Banque de France participe à la décision par son gouverneur et l’applique sur place. Dans une décision commune, la voix de Malte et celle de l’Allemagne ont le même poids, avec un système de rotation.
+
+## Un mandat, avec une priorité
+
+L’objectif **principal** est la **stabilité des prix** : une inflation de **2 % à moyen terme**. L’objectif est **symétrique** : 1 % est jugé aussi gênant que 3 %. Sans nuire à cet objectif, la BCE soutient aussi les autres buts de l’Union, dont l’emploi.
+
+| | BCE | Réserve fédérale américaine |
+| Priorité | Les prix d’abord | Les prix **et** l’emploi, à égalité |
+| Conséquence | Plus lente à soutenir l’activité | Réagit plus vite au chômage |
+
+## Pourquoi indépendante ?
+
+Revenez à l’incohérence temporelle. Un gouvernement aime les taux bas avant une élection. Une banque centrale indépendante peut dire non. Le traité lui **interdit** aussi de prêter **directement** aux États : c’est la fin du financement monétaire des déficits.
+
+La contrepartie est l’obligation de s’expliquer. Le président de la BCE parle aux députés européens quatre fois par an et tient une conférence de presse après chaque décision sur les taux.
+
+? La BCE peut-elle acheter des obligations de l’État français ?
++ Oui, mais sur le marché secondaire, auprès d’investisseurs
+~ Oui, directement auprès du Trésor
+~ Non, jamais
+> Le prêt direct est interdit. L’achat d’occasion est permis, dans des limites que la justice européenne a examinées plusieurs fois.
+
+## La critique
+
+Une même politique pour vingt et un pays ne convient parfaitement à aucun. En novembre 2026, l’inflation est de 5,6 % en Italie et de 2,7 % en Allemagne. Le même taux est trop bas pour l’un et peut-être trop haut pour l’autre. On dit : « une taille unique ».
+
+Autre débat : des banquiers centraux non élus prennent des décisions qui changent la répartition des richesses. L’indépendance protège de la tentation. Elle éloigne aussi du citoyen.
+
+!luxembourg La Banque centrale du Luxembourg n’existe que depuis 1998. Auparavant, le pays partageait la monnaie de la Belgique. Son gouverneur siège à Francfort au même titre que les autres.
+
+?! Vrai ou faux, avec justification. 1. La BCE fixe les taux des crédits immobiliers. 2. La Suède fait partie du SEBC. 3. Le Parlement européen peut annuler une décision de la BCE. 4. Une inflation de 0,5 % satisfait la BCE.
+> **1. Faux.** Elle fixe les taux auxquels les banques se financent. Les banques commerciales fixent ensuite les taux de leurs clients.
+> **2. Vrai.** Elle est dans l’Union, donc dans le SEBC. Elle n’est pas dans l’Eurosystème, car elle garde la couronne.
+> **3. Faux.** Il peut interroger et critiquer, pas annuler. La Cour de justice peut contrôler la légalité.
+> **4. Faux.** L’objectif de 2 % est symétrique : une inflation trop basse est aussi un problème.
+
+= Eurosystème : La BCE et les banques centrales nationales des pays de la zone euro.
+= SEBC : Système européen de banques centrales : la BCE et les banques centrales de tous les pays de l’Union.
+= Conseil des gouverneurs : Organe de décision de la politique monétaire de la zone euro.
+= Objectif symétrique : Cible d’inflation pour laquelle un écart vers le bas est aussi gênant qu’un écart vers le haut.
+
+!retenir Vingt-sept personnes, un chiffre : 2 %. Indépendantes pour tenir leur promesse, obligées d’expliquer pour garder notre confiance.
+
+# Trois taux et un long couloir | 5
+
+« La BCE monte ses taux d’un quart de point. » Wassim hausse les épaules. Dix-huit mois plus tard, sa sœur renonce à acheter un appartement, le peintre du quartier perd un chantier, et Karima vend moins de gaufres aux ouvriers. Personne ne fait le lien. Suivons le couloir.
+
+## Les trois taux
+
+Au 17 décembre 2026, la BCE a fixé ses trois taux directeurs, appliqués depuis le 23 décembre.
+
+| Taux | Niveau | À quoi il sert |
+| **Facilité de dépôt** | **2,75 %** | Ce que gagne une banque qui laisse son argent à la BCE pour la nuit |
+| **Refinancement principal** | **2,90 %** | Ce que paie une banque qui emprunte pour une semaine |
+| **Prêt marginal** | **3,15 %** | Ce que paie une banque en urgence, pour une nuit |
+
+Le taux du marché interbancaire se promène dans ce couloir. Aucune banque ne prête à une autre moins cher que 2,75 % : elle ferait mieux de laisser l’argent à la BCE. Aujourd’hui, les banques ont beaucoup de liquidités. C’est donc le **taux de dépôt** qui commande vraiment.
+
+Deux autres outils complètent la boîte : les **réserves obligatoires** (1 %) et les **opérations d’open market**, c’est-à-dire des prêts aux banques contre des titres en garantie.
+
+## Les canaux de transmission
+
+%flux Une hausse des taux descend le couloir : La BCE monte ses taux > Les banques paient plus cher > Elles prêtent plus cher et moins > Ménages et entreprises reportent leurs achats > La demande ralentit > Les prix montent moins vite
+
+| Canal | Mécanisme après une hausse |
+| **Taux d’intérêt** | Emprunter coûte plus, épargner rapporte plus |
+| **Crédit** | Les banques trient davantage |
+| **Prix des actifs** | Actions, obligations et logements valent moins : on se sent moins riche |
+| **Taux de change** | L’euro attire les placements, monte, et rend les importations moins chères |
+| **Anticipations** | On croit à une inflation plus basse, on négocie des salaires plus sages |
+
+? Quel canal agit le plus vite ?
++ Les anticipations et les prix des actifs, parfois avant même la décision
+~ La construction de logements
+~ La baisse du prix du pain
+> Les marchés réagissent à une simple phrase du président. Le bâtiment réagit un an plus tard.
+
+## Des délais longs et variables
+
+L’effet complet demande **un à deux ans**. La BCE conduit donc un bus qui réagit dix secondes après le coup de volant. Elle doit regarder la route au loin, pas le bord du trottoir. Si elle attend que l’inflation soit à 2 % pour cesser de freiner, elle aura freiné trop longtemps.
+
+La **règle de Taylor** donne un repère. On augmente le taux quand l’inflation dépasse la cible, et un peu quand l’activité est en surchauffe. Point important : il faut monter le taux **plus** que l’inflation. Sinon, le taux réel baisse, et l’on accélère en croyant freiner.
+
+## Face à un choc d’énergie
+
+Fin 2026, l’inflation de la zone euro vient surtout de l’énergie. La BCE ne produit pas de gaz. Que peut un taux ? Il ne fera pas baisser le prix du baril, mais il peut éviter que la hausse passe aux salaires et à tous les autres prix. C’est l’argument de ceux qui veulent agir. Les autres répondent : attention, l’activité est déjà faible.
+
+?! Une banque dispose de 10 millions pour une nuit. Taux de dépôt : 2,75 %. Une autre banque propose 2,70 %. 1. Que choisit la première ? 2. Combien gagne-t-elle par nuit (année de 360 jours) ? 3. L’inflation attendue est de 3 % : quel est le taux réel de dépôt ? La politique est-elle vraiment serrée ?
+> **1.** Elle dépose à la BCE : 2,75 % sans risque est meilleur que 2,70 % avec risque.
+> **2.** 10 000 000 × 2,75 % ÷ 360 = 763,89 €.
+> **3.** 2,75 − 3 = −0,25 % : le taux réel est légèrement négatif. La politique paraît donc moins serrée que le chiffre affiché ne le laisse croire. Pour l’emprunteur final, qui paie 4 ou 5 %, le taux réel reste positif.
+
+= Taux directeur : Taux fixé par la banque centrale, qui influence tous les autres.
+= Facilité de dépôt : Placement d’une nuit offert aux banques par la banque centrale.
+= Open market : Opérations où la banque centrale prête aux banques contre des titres, ou achète des titres.
+= Canaux de transmission : Chemins par lesquels une décision monétaire agit sur l’économie et les prix.
+= Règle de Taylor : Repère qui relie le taux d’intérêt à l’inflation et à l’activité.
+
+!retenir Un quart de point à Francfort, une gaufre de moins à Valbrune, dix-huit mois plus tard. La politique monétaire est puissante, lente, et aveugle au détail.
+
+# Quand zéro ne suffit plus | 5
+
+En 2014, la BCE baisse son taux de dépôt en dessous de zéro. Les banques **paient** pour laisser leur argent. M. Vauquelin croit à une faute de frappe. Honorine, elle, triomphe : sa boîte à biscuits rapporte désormais plus que la Banque centrale.
+
+## La trappe à liquidité
+
+Keynes l’avait imaginé : quand les taux sont presque nuls, la politique monétaire ne mord plus. Les gens gardent leur argent, quoi qu’il arrive. C’est la **trappe à liquidité**. On peut mener un cheval à l’abreuvoir. S’il n’a pas soif, inutile de remplir encore le seau.
+
+Après la crise de 2008, puis celle des dettes en 2010, la BCE invente donc d’autres outils. On les dit **non conventionnels**.
+
+## La boîte à outils des temps difficiles
+
+| Outil | Principe | But |
+| **Assouplissement quantitatif** | Acheter massivement des obligations sur le marché | Faire baisser les taux **longs** |
+| **Prêts longs ciblés** aux banques | Prêter pour plusieurs années, moins cher si la banque prête à l’économie | Relancer le crédit |
+| **Taux négatifs** | Faire payer les dépôts | Pousser les banques à prêter |
+| **Guidage des anticipations** | « Nous garderons des taux bas longtemps » | Agir sur les croyances |
+| **Promesse de soutien** à un pays attaqué | Acheter ses titres sous conditions | Éviter l’éclatement de la zone |
+
+Le 26 juillet 2012, Mario **Draghi**, président de la BCE, déclare qu’elle fera « tout ce qui est nécessaire » pour sauver l’euro. Les taux italiens et espagnols baissent aussitôt. L’outil annoncé ce jour-là n’a **jamais** été utilisé. Une phrase crédible a suffi.
+
+? Quand la BCE achète beaucoup d’obligations à dix ans, que devient leur taux ?
++ Il baisse, car leur prix monte
+~ Il monte
+~ Il ne bouge pas
+> Revoyez la balançoire : prix en haut, taux en bas.
+
+## Le retour en arrière
+
+En 2022, l’inflation dépasse 10 %. La BCE monte son taux de dépôt de −0,5 % à 4 % en quatorze mois : le mouvement le plus rapide de son histoire. Elle cesse d’acheter des titres et ne remplace plus ceux qui arrivent à échéance. C’est le **resserrement quantitatif**.
+
+En novembre 2026, le bilan de l’Eurosystème pèse encore **5 906 milliards d’euros**, dont 3 273 milliards de titres. Il dépassait 8 800 milliards en 2022. La baignoire se vide, avec une petite cuillère.
+
+## Bilan des deux camps
+
+| Pour | Contre |
+| A évité une déflation et l’éclatement de l’euro | A fait monter les prix des logements et des actions, donc enrichi ceux qui en avaient |
+| A financé les États pendant la pandémie, par le marché | A rendu l’emprunt public trop facile |
+| A soutenu le crédit | A maintenu en vie des entreprises sans avenir |
+
+?! Expliquez à Karima, en dix lignes simples, ce qu’est l’assouplissement quantitatif, avec un risque et un bénéfice.
+> « Karima, imaginez que tout le monde ait peur et que personne ne veuille prêter. Même un prêt presque gratuit ne trouve pas preneur.
+> La Banque centrale décide alors d’acheter elle-même des obligations à des banques et à des assureurs. Beaucoup d’acheteurs, donc le prix de ces titres monte et leur taux baisse. Les banques se retrouvent avec de l’argent, et les crédits longs deviennent moins chers.
+> **Le bénéfice** : une entreprise peut emprunter à 1 % pour agrandir son atelier. On évite que l’économie s’endorme.
+> **Le risque** : une partie de l’argent va à la Bourse et à l’immobilier au lieu d’aller aux ateliers. Ceux qui possèdent déjà beaucoup deviennent plus riches. Et il faut ensuite savoir refermer le robinet, doucement. »
+
+= Assouplissement quantitatif : Achats massifs de titres par la banque centrale pour faire baisser les taux longs.
+= Guidage des anticipations : Annonce par la banque centrale de ses intentions futures pour influencer les comportements.
+= Resserrement quantitatif : Réduction du portefeuille de titres de la banque centrale.
+
+!retenir Quand le prix de l’argent touche zéro, on agit sur sa quantité et sur les mots. L’outil le moins cher fut une phrase, parce qu’on l’a crue.
+
+# Un pied sur le frein, un pied sur l’accélérateur | 5
+
+Wassim prend sa première leçon de conduite. Stressé, il appuie sur les deux pédales. La voiture hurle, vibre, et n’avance pas. Le moniteur soupire : « L’un des deux suffirait. » C’est exactement ce que Francfort dit parfois à Paris.
+
+## Le dosage
+
+Le **policy mix** (ou dosage macroéconomique) est la combinaison de la politique **budgétaire** et de la politique **monétaire**. Quatre cas sont possibles.
+
+%matrice Quatre dosages : Budget large et taux bas = Relance forte, utile en crise profonde > Budget serré et taux hauts = Freinage fort, contre une surchauffe > Budget large et taux hauts = L’un pousse, l’autre freine ; les intérêts montent > Budget serré et taux bas = On réduit la dette, la monnaie soutient
+
+| Exemple | Budget | Monnaie | Résultat |
+| États-Unis, 1981 à 1984 | Large | Serrée | Reprise, dollar très cher, déficit extérieur |
+| Allemagne, 1990 à 1992 | Large, pour la réunification | Serrée | Ses voisins ont souffert de taux élevés |
+| Zone euro, 2015 à 2019 | Plutôt serré | Très large | Croissance lente, dettes stabilisées |
+| Zone euro, 2020 à 2021 | Très large | Très large | Chute évitée, rebond rapide |
+| Zone euro, fin 2026 | Des déficits encore élevés | Taux relevés | Pédales contraires |
+
+? Un pays veut réduire son déficit sans casser l’activité. Quelle aide peut apporter la monnaie ?
++ Des taux plus bas, qui soutiennent l’investissement pendant que le budget se serre
+~ Des taux plus hauts
+~ Aucune, par principe
+> C’est le dosage « budget serré, taux bas ». Il suppose que l’inflation soit sage.
+
+## Le problème européen
+
+Il y a **un** conducteur pour la monnaie et **vingt et un** pour le budget. Trois difficultés :
+
+1. Personne ne décide de la position budgétaire de la zone. On additionne vingt et une décisions.
+2. Un pays en difficulté n’a plus sa propre monnaie. Il ne peut pas dévaluer.
+3. Le budget commun est minuscule : environ 1 % du revenu de l’Union.
+
+Le plan européen de 2020, avec 750 milliards empruntés en commun, a été une exception. Certains y ont vu la naissance d’un vrai budget fédéral. D’autres, un accident heureux.
+
+## L’arsenal d’un choc
+
+| Choc | Budget | Monnaie |
+| La demande s’écroule partout | Relance | Baisse des taux |
+| Un seul pays est touché | Aide nationale, solidarité européenne | Presque rien : la BCE regarde la moyenne |
+| L’énergie devient très chère | Aide ciblée, investissement | Prudence : surveiller les salaires |
+| L’économie surchauffe | Rigueur | Hausse des taux |
+
+Dans le premier et le quatrième cas, les deux pédales vont dans le même sens. Dans le troisième, un **choc d’offre**, elles se contredisent : soutenir l’activité entretient l’inflation, combattre l’inflation freine l’activité. C’est la situation la plus pénible pour un ministre et la plus fréquente depuis 2021.
+
+?! En 2026, la France doit réduire son déficit, et la BCE a relevé ses taux. La croissance est de 0,2 %. 1. Décrivez le dosage. 2. Quels risques ? 3. Quelles marges reste-t-il ?
+> **1. Dosage.** Deux freins à la fois : budget en voie de réduction et monnaie plus serrée.
+> **2. Risques.** Une activité encore plus faible, donc moins de recettes et un déficit qui se réduit moins que prévu. Des intérêts plus élevés sur la dette. Un chômage en hausse.
+> **3. Marges.** Changer la **composition** du budget plutôt que son total : protéger l’investissement et réduire les dépenses peu utiles. Agir sur l’**offre** par des réformes peu coûteuses. Utiliser les **fonds européens**. Encourager l’épargne abondante des ménages, 17,4 % de leur revenu, à financer des projets productifs.
+
+= Policy mix : Combinaison des politiques budgétaire et monétaire.
+= Choc asymétrique : Choc qui touche un pays ou une région, et pas les autres.
+
+!retenir Deux pédales, plusieurs conducteurs. Avant de juger une politique, regardez toujours ce que fait l’autre pied.
+
+# La caisse commune | 5
+
+Dans l’immeuble de l’euro, il y a une caisse commune. Elle finance le jardin, les travaux du voisin du rez-de-chaussée et la sécurité de l’entrée. Chacun est persuadé de trop payer. Le concierge a fait le compte : un pour cent du revenu de la maison.
+
+## Un petit budget
+
+Le budget de l’Union pour 2026 est de **192,8 milliards d’euros** d’engagements. Rapportée aux 27, cela fait environ **1 %** du revenu. Les budgets nationaux, eux, pèsent près de 50 % du PIB. L’Union agit surtout par des **règles**, peu par de l’argent.
+
+| D’où vient l’argent ? | Remarque |
+| Contribution selon le **revenu national brut** | De deux tiers à trois quarts du total |
+| Droits de douane | Perçus aux frontières de l’Union, un quart gardé par les pays |
+| Une petite part de TVA | Calcul compliqué, rendement modeste |
+| Contribution sur les emballages plastiques non recyclés | Depuis 2021 |
+
+| Où va l’argent ? | Exemple à Valbrune |
+| **Cohésion** : aider les régions en retard | La rénovation du lycée |
+| **Agriculture** (PAC) | Une aide par hectare pour Soline |
+| Recherche, étudiants, frontières, aide extérieure | Le semestre de Solal à Porto |
+| Administration | Moins de 7 % |
+
+La **politique agricole commune** représentait plus des deux tiers du budget dans les années 1980. Aujourd’hui, moins d’un tiers.
+
+? Pourquoi la contribution selon le revenu national brut est-elle jugée équitable ?
++ Un pays plus riche verse davantage, en proportion de ses moyens
+~ Tous versent la même somme
+~ Seuls les pays pauvres versent
+> Elle est à peu près proportionnelle. Certains pays ont toutefois négocié des rabais, ce qui agace leurs voisins.
+
+## Contributeurs et bénéficiaires
+
+La France verse plus qu’elle ne reçoit : c’est un **contributeur net**, comme l’Allemagne. Faut-il s’arrêter à ce solde ? Non. Un pays contributeur vend des machines et des sacs dans des pays devenus plus riches grâce à la cohésion. Et une frontière ouverte ne figure dans aucune colonne.
+
+## Le cadre pluriannuel
+
+L’Union fixe un plafond pour **sept ans** : le **cadre financier pluriannuel**. Chaque année, le budget doit être **équilibré** : l’Union n’a pas le droit d’avoir un déficit. Le cadre actuel couvre 2021 à 2027. Pour 2028 à 2034, les 27 n’avaient pas encore trouvé d’accord à la fin de décembre 2026. La discussion porte sur trois questions :
+
+- Combien ? Certains veulent plus, pour la défense et l’industrie. D’autres, moins.
+- Avec quelles **ressources propres** nouvelles, par exemple sur le carbone ?
+- Comment rembourser l’emprunt commun de 2020 ?
+
+L’unanimité est nécessaire. Vingt-sept propriétaires, une seule caisse, et chacun a un droit de veto. On comprend que les réunions finissent tard.
+
+?! Un élu déclare : « L’Europe nous coûte 25 milliards par an, gardons-les ! » Répondez avec une méthode : vérifier, préciser, élargir.
+> **Vérifier.** Le chiffre correspond à un ordre de grandeur de la contribution **brute** française. Il faut retirer ce que le pays reçoit : aides agricoles, fonds régionaux, recherche.
+> **Préciser.** Le solde net est bien plus faible. Rapporté à des dépenses publiques de plus de 1 700 milliards, il est modeste.
+> **Élargir.** Il faut compter les effets indirects : accès à un marché de 450 millions d’habitants, monnaie commune, normes communes, poids dans les négociations commerciales. Il faut aussi compter les coûts indirects, comme la concurrence plus vive pour certains métiers.
+> **Conclusion.** Le débat est légitime. Le solde budgétaire est un mauvais résumé.
+
+= Cadre financier pluriannuel : Plafond des dépenses de l’Union européenne, fixé pour sept ans.
+= Politique de cohésion : Politique européenne qui aide les régions les moins développées.
+= Contributeur net : Pays qui verse au budget européen plus qu’il n’en reçoit.
+= Ressources propres : Recettes attribuées directement au budget de l’Union.
+
+!retenir Un pour cent du revenu, vingt-sept veto. L’Europe a un petit porte-monnaie et un gros règlement.
+
+# Le péage du carbone | 5
+
+Un camion passe la frontière de l’Union, chargé d’acier. Le douanier ne demande plus seulement : « D’où venez-vous ? » Il demande : « Combien de CO₂ a-t-il fallu pour fabriquer ça ? » Le chauffeur cherche dans ses papiers. Il y a désormais une ligne pour cela.
+
+## Le cap
+
+Le **Pacte vert** européen, présenté en 2019, fixe un but : la **neutralité climatique en 2050**. Neutralité ne veut pas dire zéro émission. Cela veut dire que ce qui reste est absorbé, par les forêts notamment. Une étape est inscrite dans la loi : **−55 %** d’émissions nettes en 2030 par rapport à 1990.
+
+%flux Les étapes : 1990, point de départ > 2030, moins 55 % > 2040, objectif voisin de moins 90 % avec des souplesses > 2050, neutralité
+
+## Trois sortes d’outils
+
+| Outil | Exemple | Rattaché à… |
+| **Prix** | Marché des quotas, environ 81 € la tonne à la mi-décembre 2026 | Coase, Pigou |
+| **Normes** | Émissions des voitures neuves, isolation des bâtiments | Réglementation |
+| **Argent** | Fonds pour la transition juste, aides à l’industrie propre | Subvention |
+
+Chacun a son défaut. Le prix pèse sur les plus modestes. La norme coûte à ceux qui l’appliquent. L’argent manque. On les **combine**.
+
+## Le mécanisme d’ajustement carbone aux frontières
+
+Imaginez deux aciéries. L’une, en France, paie 81 € par tonne de CO₂. L’autre, hors d’Europe, ne paie rien. Que va-t-il se passer ? L’usine déménage, l’Europe perd les emplois **et** la planète ne gagne rien. On appelle cela une **fuite de carbone**.
+
+Depuis le **1er janvier 2026**, le mécanisme d’ajustement carbone aux frontières (**MACF**) est entré dans sa phase définitive. L’importateur d’acier, de ciment, d’aluminium, d’engrais, d’électricité ou d’hydrogène doit acheter des **certificats** au prix du quota européen. La vente des premiers certificats, pour les importations de 2026, est prévue en 2027. Si le producteur a déjà payé une taxe carbone chez lui, on la déduit. En parallèle, les quotas **gratuits** donnés aux usines européennes disparaissent peu à peu.
+
+? Pourquoi supprimer les quotas gratuits quand on crée le MACF ?
++ Sinon les usines européennes seraient protégées deux fois
+~ Pour punir les entreprises européennes
+~ Par hasard du calendrier
+> À égalité devant le prix du carbone, plus besoin de cadeau. Garder les deux serait une protection déguisée, contraire aux règles du commerce.
+
+## Les difficultés
+
+- L’acier est taxé, mais pas la voiture **finie** fabriquée ailleurs avec cet acier. L’usine de voitures pourrait partir à son tour.
+- L’exportateur européen paie son carbone et affronte des rivaux qui n’en paient pas.
+- L’Inde, la Chine et d’autres y voient du **protectionnisme** en habit vert.
+- Mesurer le CO₂ d’une barre de fer dans un pays lointain demande des preuves.
+
+Des simplifications ont exempté les très petits importateurs. Le débat sur le coût du Pacte vert pour l’industrie européenne est vif depuis 2024.
+
+?! Une tonne d’acier importé a demandé 1,9 tonne de CO₂. Le prix du quota est de 80 €. Le pays d’origine applique déjà une taxe de 15 € par tonne de CO₂. L’acier européen émet 1,4 tonne par tonne d’acier et ne reçoit plus de quota gratuit. Prix de vente hors carbone : 600 € pour l’importé, 640 € pour l’européen. Comparez les prix avec et sans MACF.
+> **Sans MACF.** Importé : 600 + 1,9 × 15 = 628,50 €. Européen : 640 + 1,4 × 80 = 752 €. L’importé gagne largement.
+> **Avec MACF.** Il faut ajouter 1,9 × (80 − 15) = 123,50 €. Importé : 600 + 28,50 + 123,50 = 752 €.
+> **Commentaire.** Les deux aciers coûtent maintenant 752 €. L’acier importé partait avec un avantage de prix, mais il est plus polluant. Le mécanisme remet les deux à égalité devant le prix du carbone. Le client européen, lui, paie plus cher : la transition a un coût, qui devient visible.
+
+= Pacte vert : Ensemble de politiques européennes qui vise la neutralité climatique en 2050.
+= Neutralité climatique : Équilibre entre les gaz à effet de serre émis et ceux qui sont absorbés.
+= Fuite de carbone : Déplacement d’usines et d’émissions vers des pays aux règles plus souples.
+= MACF : Mécanisme d’ajustement carbone aux frontières : prix du carbone payé à l’importation sur certains produits.
+
+!retenir Un prix à l’intérieur, un prix à la frontière. Le carbone a désormais un passeport.
+
+# Le conseil de guerre de Valbrune, cas complet | 5
+
+Le ministre de l’Économie de la Miellande est très malade. On appelle Mme Delcourt, qui appelle Solal, qui appelle tout le monde. Sur la table de la salle des fêtes : trois documents, du café et un gâteau de Karima. Vous avez une heure pour sauver un pays imaginaire.
+
+## Le dossier
+
+**Document 1. La Miellande, membre d’une union monétaire**
+
+| | 2024 | 2025 | 2026 |
+| Croissance en volume | 1,8 % | 0,6 % | − 0,5 % |
+| Inflation | 1,9 % | 3,1 % | 4,2 % |
+| Chômage | 6,8 % | 7,4 % | 8,6 % |
+| Solde public, % du PIB | − 2,9 | − 4,0 | − 5,2 |
+| Dette publique, % du PIB | 88 | 91 | 96 |
+| Solde courant, % du PIB | − 1,0 | − 2,2 | − 3,1 |
+
+**Document 2. Nouvelles du mois**
+
+- Le prix du gaz a doublé en un an.
+- La banque centrale de l’union a relevé son taux de 2 à 2,75 %.
+- Les usines tournent à 78 % de leur capacité, contre 85 % d’habitude.
+- 40 % des patrons disent ne pas trouver de techniciens.
+- Le taux des emprunts publics à dix ans est passé de 3 à 4,6 %.
+
+**Document 3. Trois conseillers**
+
+- Le premier : « Relançons : 3 % du PIB de dépenses ! »
+- Le deuxième : « Coupons tout de suite 4 % du PIB ! »
+- Le troisième : « Attendons que le gaz baisse. »
+
+## Les questions
+
+1. Faites un diagnostic avec le carré magique.
+2. De quel type de choc s’agit-il ? Justifiez avec deux documents.
+3. Quel solde primaire stabiliserait la dette en 2026 ? Prenez un taux moyen de 3 % et une croissance en valeur de 3,7 %. Commentez.
+4. Critiquez les trois conseillers.
+5. Proposez une politique en quatre points.
+
+?! Rédigez vos cinq réponses en 45 minutes, puis comparez.
+> **Question 1.** Les quatre coins se sont dégradés en deux ans : la croissance est devenue négative, l’inflation a plus que doublé, le chômage a gagné 1,8 point et le déficit courant a triplé. Le pays connaît une **stagflation**.
+> **Question 2.** Un **choc d’offre** venu de l’extérieur : le gaz a doublé. Il augmente les coûts, donc les prix, et freine la production. Les importations d’énergie creusent aussi le solde courant. Mais la demande faiblit également : les usines ne tournent qu’à 78 %. Enfin, un problème **structurel** apparaît : le manque de techniciens.
+> **Question 3.** Solde stabilisant : 96 % × (3 % − 3,7 %) = −0,7 % du PIB. Le pays peut avoir un petit déficit primaire de 0,7 %. Avec un déficit total de 5,2 % et des intérêts proches de 2,9 % (3 % de 96), son déficit primaire est d’environ 2,3 % : la dette augmente. Et la croissance en valeur vient surtout de l’inflation. Quand celle-ci baissera, l’équation deviendra plus dure, surtout avec des emprunts nouveaux à 4,6 %.
+> **Question 4.** Le premier conseiller aggraverait l’inflation, le déficit et les importations. Le deuxième plongerait un pays déjà en récession plus bas encore : avec un multiplicateur de 1, le PIB perdrait 4 points. Le troisième parie sur la chance et laisse souffrir les plus modestes.
+> **Question 5. Une aide ciblée et temporaire** aux ménages modestes et aux usines très consommatrices de gaz, contre des efforts d’économie d’énergie. **Un chemin budgétaire crédible** : une réduction lente du déficit, 0,5 point par an, qui protège l’investissement. **Un plan de compétences** : former des techniciens. **Un plan énergie** : isolation, production locale, achats groupés avec les voisins. À l’échelle de l’union, demander une coordination : tous les pays subissent le même choc.
+
+## Ce qu’il faut emporter
+
+| Étape | Question à se poser |
+| Constater | Quels chiffres se dégradent ? Depuis quand ? |
+| Diagnostiquer | Demande, offre ou structure ? |
+| Mesurer les marges | Dette, taux, règles européennes |
+| Choisir | Un outil par objectif |
+| Prévenir | Qui perd ? Quand voit-on les effets ? |
+
+= Stagflation : Coexistence d’une activité faible et d’une inflation élevée.
+= Capacités de production inutilisées : Écart entre ce que les usines pourraient produire et ce qu’elles produisent.
+
+!retenir Un bon ministre ressemble à un bon médecin. Il pose un diagnostic avant de sortir la seringue, et il annonce que cela va piquer.
+# Le salaire est-il un prix ? | 6
+
+Devant l’agence de Ravel, une affiche : « Cherche couturier, 1 950 € net. » Trois personnes s’arrêtent. L’une entre. L’autre calcule son trajet. La troisième rit et repart. Pour un économiste classique, il vient de se passer la même chose que devant l’étal de Soline. Pour les autres, pas du tout.
+
+## Le modèle de base
+
+Sur le **marché du travail**, attention au piège : les rôles s’inversent.
+
+- L’**offre de travail** vient des **personnes** : elles offrent leur temps.
+- La **demande de travail** vient des **entreprises**.
+
+« Offre d’emploi », dans le langage courant, veut donc dire « demande de travail » en économie. Cette confusion coûte des points chaque année.
+
+| | Raisonnement classique |
+| Entreprise | Elle embauche tant que le dernier salarié rapporte plus qu’il ne coûte |
+| Personne | Elle travaille tant que le salaire vaut plus que son temps libre |
+| Résultat | Un salaire d’équilibre ; le chômage est volontaire ou vient d’un blocage |
+
+!exemple [Le dernier couturier] Un couturier de plus permet de vendre 2 900 € de sacs par mois, matières déduites. Il coûte 2 700 € à l’employeur : on embauche. Le suivant rapporterait 2 500 € : on s’arrête.
+
+## Et si le salaire monte ?
+
+Deux effets se combattent chez le travailleur :
+
+- **effet de substitution** : l’heure de repos coûte plus cher, on travaille plus ;
+- **effet de revenu** : on gagne assez, on travaille moins.
+
+Aux bas salaires, le premier domine. Aux hauts salaires, parfois le second. C’est pourquoi une forte hausse de salaire peut donner envie de passer à 80 %.
+
+? Dans le vocabulaire de l’économie, qui est « demandeur » sur le marché du travail ?
++ L’entreprise qui recrute
+~ Le chômeur
+~ L’agence pour l’emploi
+> L’entreprise demande du travail. Le chômeur en offre.
+
+## Le salaire vu par Keynes
+
+Pour Keynes, l’emploi ne se décide pas sur ce marché. Il se décide sur celui des **biens**. Un patron n’embauche pas parce que le salaire a baissé, mais parce que ses **commandes** augmentent. Pire : si tous les salaires baissent, les clients disparaissent. Ce qui est bon pour une entreprise ne l’est pas pour toutes.
+
+| | Coût | Revenu |
+| Pour l’entreprise | Le salaire est une charge | |
+| Pour l’économie | | Le salaire est la principale source de demande |
+
+## Un prix pas comme les autres
+
+- On ne « livre » pas du travail comme une caisse de pommes. Une personne comprend, se vexe, s’attache.
+- La productivité dépend du **salaire** lui-même. Henry Ford double presque la paie en 1914 et voit les départs s’effondrer. C’est l’idée du **salaire d’efficience**.
+- Le **contrat**, la **convention collective** et le **salaire minimum** encadrent l’échange.
+
+En France, le SMIC est de **12,51 € brut de l’heure**, soit 1 897,35 € par mois à 35 heures. Fait-il du chômage ? S’il est très au-dessus de ce que rapporte un débutant, oui. S’il est modéré, les études trouvent peu d’effet, surtout quand un employeur domine le marché local et payait trop peu. Les allègements de cotisations servent justement à réduire son coût pour l’entreprise.
+
+!luxembourg Le salaire social minimum du Luxembourg est le plus élevé d’Europe : 2 771,33 € brut par mois pour un salarié non qualifié depuis juin 2026, 20 % de plus pour un salarié qualifié. Une part importante des recrutements concerne des frontaliers, qui comparent ce montant avec celui de leur pays.
+
+?! Un hôtel recrute. Chaque femme ou valet de chambre supplémentaire permet de louer des chambres en plus, pour un gain mensuel de 3 200, 2 900, 2 600, puis 2 300 €. Un salarié coûte 2 500 €. 1. Combien l’hôtel embauche-t-il ? 2. Le coût passe à 2 700 € : combien ? 3. Une fermeture d’hôtel concurrent fait monter tous les gains de 400 € : combien, au coût de 2 700 € ? 4. Quelle leçon ?
+> **1.** 3 200, 2 900 et 2 600 dépassent 2 500 : trois embauches.
+> **2.** Seuls 3 200 et 2 900 dépassent 2 700 : deux embauches.
+> **3.** Les gains deviennent 3 600, 3 300, 3 000, 2 700. Trois embauches sont clairement rentables, la quatrième est tout juste neutre.
+> **4.** Le coût du travail compte, comme disent les classiques. Mais le nombre de clients compte autant, comme dit Keynes. L’hôtel embauche plus avec un salaire élevé et des clients qu’avec un salaire bas et des chambres vides.
+
+= Offre de travail : Travail que les personnes proposent, en échange d’un salaire.
+= Demande de travail : Travail que les employeurs souhaitent acheter.
+= Salaire d’efficience : Salaire volontairement plus élevé que le marché pour attirer, garder et motiver.
+= Coût du travail : Salaire brut augmenté des cotisations payées par l’employeur.
+
+!retenir Pour l’un, le salaire est un prix. Pour l’autre, c’est le revenu des clients. Les deux ont raison : le salaire a deux visages.
+
+# Qui est vraiment au chômage ? | 6
+
+Cinq personnes sur un banc. Mina cherche un poste depuis deux mois. Léo est étudiant et ne cherche rien. Rosa a renoncé, « à mon âge… ». Paul travaille quatre heures par semaine et voudrait un temps plein. Honorine nourrit les pigeons. Combien de chômeurs ? Un seul, répond la statistique.
+
+## La définition internationale
+
+Pour le **Bureau international du travail** (BIT), un chômeur remplit **trois** conditions :
+
+1. ne pas avoir travaillé, **même une heure**, pendant la semaine observée ;
+2. être **disponible** dans les deux semaines ;
+3. avoir **cherché** activement dans le mois.
+
+L’Insee interroge pour cela des milliers de ménages chaque trimestre : c’est l’**enquête Emploi**.
+
+**France Travail**, lui, compte des **inscrits**. On peut être inscrit et travailler un peu (catégories B et C), ou être chômeur sans s’inscrire. Les deux chiffres ne disent donc pas la même chose, et n’évoluent pas toujours ensemble.
+
+## Le grand découpage
+
+%flux La population de 15 ans et plus : Actifs en emploi > Chômeurs > Halo autour du chômage > Autres inactifs, comme les étudiants et les retraités
+
+| Taux | Calcul |
+| **Taux d’activité** | (emploi + chômeurs) ÷ population en âge de travailler |
+| **Taux d’emploi** | emploi ÷ population en âge de travailler |
+| **Taux de chômage** | chômeurs ÷ **population active** |
+
+!attention Le taux de chômage se calcule sur les **actifs**, pas sur toute la population. Dire « 21 % des jeunes sont au chômage » est faux. La phrase juste : « 21 % des jeunes **actifs** ». Rapportés à tous les jeunes, étudiants compris, les chômeurs sont environ 9 %.
+
+## Les chiffres récents
+
+| France, 3e trimestre 2026 | Taux de chômage |
+| Ensemble | **8,2 %**, soit 2,63 millions de personnes |
+| 15 à 24 ans | 21 % |
+| 25 à 49 ans | 7,3 % |
+| 50 ans et plus | 5,6 % |
+
+%barres Le chômage en Europe, octobre 2026, Eurostat : Tchéquie 3,0 % > Allemagne 4,1 % > Union européenne 6,2 % > Zone euro 6,6 % > France 8,3 % > Espagne 10,3 %
+
+## Autour du banc
+
+- Le **halo** : Rosa, qui voudrait travailler mais ne cherche plus ou n’est pas disponible. **1,86 million** de personnes.
+- Le **sous-emploi** : Paul, à temps partiel subi. Environ 4 % des emplois.
+- Le **chômage de longue durée** : plus d’un an. Il touche 2,1 % des actifs.
+
+? Rosa se décourage et arrête de chercher. Que devient le taux de chômage ?
++ Il baisse, alors que rien ne s’est amélioré
+~ Il monte
+~ Il ne change pas
+> Elle quitte les chômeurs **et** les actifs. Méfiez-vous d’un chômage qui baisse sans que l’emploi monte.
+
+?! Une région compte 400 000 habitants de 15 à 64 ans : 268 000 ont un emploi, 24 000 cherchent, 12 000 sont dans le halo, le reste est inactif. 1. Calculez les trois taux. 2. L’année suivante, 270 000 ont un emploi, 27 000 cherchent, population inchangée. Recalculez. 3. Le taux de chômage a monté : est-ce une mauvaise nouvelle ?
+> **1.** Actifs : 292 000. Activité : 292 ÷ 400 = 73,0 %. Emploi : 268 ÷ 400 = 67,0 %. Chômage : 24 ÷ 292 = 8,2 %.
+> **2.** Actifs : 297 000. Activité : 74,3 %. Emploi : 67,5 %. Chômage : 27 ÷ 297 = 9,1 %.
+> **3.** Pas forcément. L’emploi a **augmenté** de 2 000. Mais 5 000 personnes de plus sont entrées sur le marché du travail, peut-être parce qu’elles ont repris espoir. Il faut toujours regarder le chômage **et** l’emploi.
+
+= Chômeur au sens du BIT : Personne sans aucun emploi, disponible sous deux semaines et qui a cherché activement.
+= Population active : Personnes en emploi ou au chômage.
+= Taux d’emploi : Part des personnes en âge de travailler qui ont un emploi.
+= Halo autour du chômage : Personnes sans emploi qui voudraient travailler, mais qui ne cherchent pas ou ne sont pas disponibles.
+= Sous-emploi : Situation des personnes qui travaillent moins qu’elles ne le voudraient.
+
+!retenir Sans travail, disponible, en recherche. Trois conditions, sinon on est sur le banc, mais pas dans le chiffre.
+
+# Le rhume et la fracture | 6
+
+Un patient tousse, un autre a la jambe cassée. Le même sirop pour les deux ? Personne n’oserait. Devant le chômage, on ose souvent. « Il n’y a qu’à relancer. » « Il n’y a qu’à former. » Mme Delcourt dit toujours : « Il n’y a qu’à, c’est une petite ville où personne n’habite. »
+
+## Trois chômages
+
+| Type | Cause | Durée | Remède |
+| **Frictionnel** | Le temps de chercher | Court | Une meilleure information |
+| **Conjoncturel** | Pas assez de commandes | Celle de la crise | Relance |
+| **Structurel** | Mauvaise correspondance, coût, règles | Long | Formation, mobilité, réformes |
+
+Le chômage frictionnel n’est pas une maladie : un pays sans personne entre deux postes serait un pays immobile.
+
+## La loi d’Okun
+
+Arthur **Okun** observe en 1962 un lien régulier : pour que le chômage **recule**, la croissance doit dépasser un certain **seuil**. Pourquoi ? Parce que chaque année la population active augmente, et que chacun produit un peu plus.
+
+!exemple [Un petit calcul] La productivité progresse de 0,8 % et la population active de 0,3 %. Il faut environ 1,1 % de croissance pour que le chômage ne bouge pas. Avec 0,2 % en 2026, il monte.
+
+En France, le seuil a baissé, puisque la productivité ralentit. Triste consolation : la croissance faible crée quand même quelques emplois.
+
+? Une croissance de 1 % suffit-elle à réduire le chômage ?
++ Seulement si la productivité et la population active augmentent, ensemble, de moins de 1 %
+~ Toujours
+~ Jamais
+> Tout dépend du seuil, qui change d’un pays et d’une époque à l’autre.
+
+## Des emplois vides et des gens sans emploi
+
+Au 3e trimestre 2026, on compte **480 300 emplois vacants** en France et 2,63 millions de chômeurs. Même si l’on remplissait tout, il resterait plus de deux millions de personnes. Les emplois vacants ne suffisent donc pas à expliquer le chômage. Mais ils révèlent un **désajustement** :
+
+- de **compétences** : on cherche des soudeurs, on trouve des vendeurs ;
+- de **lieu** : l’emploi est à Nantes, le logement abordable est ailleurs ;
+- de **conditions** : horaires coupés, salaires faibles.
+
+La **courbe de Beveridge** compare emplois vacants et chômage. Si les deux augmentent ensemble, l’appariement se dégrade. Pour avoir modélisé cette rencontre difficile, Peter **Diamond**, Dale **Mortensen** et Christopher **Pissarides** ont reçu le prix Nobel en 2010.
+
+## Quand le rhume devient fracture
+
+Un chômage conjoncturel qui dure devient structurel. On perd ses réflexes, son réseau, sa confiance. L’employeur se méfie d’un trou de trois ans dans un parcours. Les économistes parlent d’**hystérèse** : le ressort trop étiré ne revient pas à sa place. Voilà l’argument le plus fort pour agir **vite**.
+
+?! Région A : chômage 11 %, emplois vacants 0,8 %, usines à 70 % de leur capacité. Région B : chômage 10 %, emplois vacants 4,5 %, délais de livraison en hausse. Diagnostiquez et prescrivez pour chacune.
+> **Région A.** Peu d’emplois vacants, des machines à l’arrêt : le chômage est surtout **conjoncturel**. Il manque des clients. Prescrire un soutien à la demande, comme des travaux publics, et du chômage partiel pour éviter les licenciements.
+> **Région B.** Beaucoup d’emplois vacants avec un chômage élevé : le chômage est surtout **structurel**. Les profils ne correspondent pas aux postes. Prescrire des formations courtes conçues avec les entreprises, des aides au logement et aux transports, de meilleures conditions dans les métiers désertés.
+> **Erreur à éviter.** Relancer la région B ferait monter les prix et les délais. Former en A sans clients produirait des chômeurs mieux diplômés.
+
+= Chômage conjoncturel : Chômage dû à un manque de demande pendant un ralentissement.
+= Chômage structurel : Chômage durable dû aux règles, aux coûts ou à un décalage entre postes et compétences.
+= Chômage frictionnel : Chômage de courte durée entre deux emplois.
+= Loi d’Okun : Relation entre la croissance du PIB et la variation du chômage.
+= Hystérèse : Effet durable d’un chômage qui a trop duré, même après la reprise.
+
+!retenir Un rhume se soigne par des clients, une fracture par des compétences. Et un rhume mal soigné peut finir en fracture.
+
+# Six explications autour d’une table | 6
+
+Le directeur de Ravel a reçu 90 candidatures pour un poste, et il ne baisse pas le salaire. Étrange. Si le travail était une pomme, le prix s’écroulerait. Mme Delcourt invite six théories à dîner. Chacune a une réponse, et aucune ne débarrasse la table.
+
+## Les invités
+
+| Théorie | Pourquoi le chômage persiste | Remède |
+| **Classique** | Un salaire minimum, des cotisations, des aides trop généreuses bloquent la baisse du salaire | Plus de souplesse |
+| **Keynes** | Les entreprises n’attendent pas assez de ventes | Relance |
+| **Marx** | Une « armée de réserve » permet de payer peu ; les machines la renouvellent | Changer le système |
+| **Recherche d’emploi** (George **Stigler**) | Chercher prend du temps ; on refuse une offre en espérant mieux | Information, accompagnement |
+| **Salaire d’efficience** | Payer plus motive ; les employeurs refusent de baisser | Aider ceux du dehors |
+| **Insiders et outsiders** (Assar **Lindbeck**, Dennis Snower) | Les salariés en place se protègent ; les autres restent dehors | Réduire l’écart entre contrats |
+
+## Zoom sur trois idées
+
+**Le salaire de réserve.** C’est le salaire en dessous duquel une personne refuse un poste. Il dépend de ses économies, de ses indemnités et de ses chances de trouver mieux. Il baisse avec le temps. Une indemnité permet donc de chercher **mieux**, et parfois **plus longtemps**.
+
+**Le contrat implicite.** Selon Costas Azariadis, l’employeur « assure » le salarié. En temps de crise, il ne baisse pas la paie. En temps de prospérité, il ne l’augmente pas beaucoup. Tout le monde préfère un salaire régulier.
+
+**Les insiders.** Remplacer un salarié coûte : licenciement, recrutement, formation. Ce coût donne à ceux qui sont dedans un pouvoir de négociation. Ils obtiennent plus que le salaire du marché. La facture est payée par ceux qui frappent à la porte.
+
+? Un employeur refuse d’embaucher un candidat prêt à travailler pour 10 % de moins. Quelle théorie l’explique ?
++ Le salaire d’efficience : il craint une baisse de motivation et un départ rapide
+~ La loi d’Okun
+~ La courbe de Laffer
+> Un salaire inégal pour le même travail peut aussi mettre le feu à l’atelier.
+
+## Pourquoi pas une seule explication ?
+
+Parce que le chômage d’un ingénieur de 28 ans à Paris et celui d’une aide à domicile de 57 ans en Ariège n’ont pas la même cause. Le premier cherche mieux. La seconde n’a pas de voiture. La bonne copie **associe** une théorie à un public.
+
+%matrice Une théorie pour chaque histoire : Le jeune diplômé difficile = Recherche d’emploi et salaire de réserve > L’ouvrier d’une usine sans commandes = Keynes > Le peu qualifié trop cher pour l’employeur = Classique > Le jeune en contrats courts = Insiders et outsiders
+
+?! Associez chaque situation à une théorie et justifiez en une phrase : 1. après une crise, une usine rappelle ses ouvriers dès que les commandes reviennent ; 2. un informaticien refuse trois offres en deux mois ; 3. un syndicat obtient une hausse, l’entreprise n’embauche plus personne ; 4. une entreprise de livraison paie 15 % de plus que ses rivales et ne manque jamais de livreurs ; 5. l’État supprime les cotisations au niveau du SMIC et l’emploi peu qualifié augmente.
+> **1. Keynes** : l’emploi dépend de la demande attendue.
+> **2. Recherche d’emploi** : ses offres sont sous son salaire de réserve, car il espère mieux.
+> **3. Insiders et outsiders** : ceux du dedans gagnent, ceux du dehors perdent.
+> **4. Salaire d’efficience** : payer plus réduit les départs et attire les meilleurs.
+> **5. Classique** : le coût du travail bloquait des embauches.
+
+= Salaire de réserve : Salaire minimal qu’une personne accepte pour prendre un emploi.
+= Théorie de la recherche d’emploi : Idée que le chômage vient en partie du temps nécessaire pour trouver un bon poste.
+= Insiders et outsiders : Opposition entre salariés en place, protégés, et personnes qui restent à la porte de l’emploi.
+= Contrat implicite : Accord non écrit par lequel l’employeur garantit un salaire stable au salarié.
+
+!retenir Trop cher, pas assez de clients, mal informé, mal protégé. Avant de choisir une théorie, regardez de qui l’on parle.
+
+# Le métier à tisser et le robot | 6
+
+En 1811, à Nottingham, des ouvriers brisent des métiers à tisser. Ils se réclament d’un certain Ned Ludd, qui n’a peut-être jamais existé. En 2026, Solal demande à une intelligence artificielle d’écrire son exposé sur Ned Ludd. Elle le fait en neuf secondes. Il a soudain un peu froid.
+
+## Détruire, déplacer, créer
+
+%flux Ce qui arrive après la machine : Des postes disparaissent > La production coûte moins cher > Les prix baissent ou les profits montent > On achète autre chose > De nouveaux métiers naissent
+
+Alfred **Sauvy** a appelé cela le **déversement**, en 1980. Les paysans sont devenus ouvriers, les ouvriers sont devenus employés. En 1800, deux Français sur trois travaillaient la terre. Aujourd’hui, moins de 3 %. Deux tiers des Français ne sont pas au chômage pour autant.
+
+Mais le déversement n’est pas automatique :
+
+- le nouvel emploi n’est pas au même **endroit** ;
+- il demande d’autres **compétences** ;
+- il arrive **plus tard**. À Manchester, les salaires ouvriers ont stagné pendant plusieurs dizaines d’années avant de profiter des machines.
+
+? Pourquoi l’arrivée des distributeurs de billets n’a-t-elle pas fait disparaître les employés de banque pendant vingt ans ?
++ Une agence coûtait moins cher : on en a ouvert davantage, et les employés ont fait du conseil
+~ Les distributeurs étaient toujours en panne
+~ Les clients refusaient les billets
+> La machine a pris une **tâche**, pas tout le métier. Plus tard, le téléphone a pris le métier autrement.
+
+## La forme du sablier
+
+Depuis les années 1980, les emplois se **polarisent**.
+
+| Niveau | Exemples | Évolution |
+| Très qualifié | Ingénieure, médecin, juriste | En hausse |
+| Moyen, tâches répétitives | Comptable de saisie, ouvrier spécialisé, secrétaire | En baisse |
+| Peu qualifié, tâches manuelles variées | Aide à domicile, livreur, cuisinier | En hausse |
+
+Pourquoi ? David **Autor** répond : une machine remplace ce qui est **répétitif** et peut s’écrire en règles. Elle ne sait pas refaire un lit ni calmer un client. On parle aussi de progrès technique **biaisé** : il augmente la valeur des plus qualifiés.
+
+## Et l’intelligence artificielle ?
+
+Elle bouscule la règle, car elle s’attaque à des tâches **qualifiées** : rédiger, traduire, programmer, analyser. Trois effets sont possibles.
+
+1. Elle **remplace** : le premier jet d’un texte, une réponse simple.
+2. Elle **augmente** : le comptable vérifie dix fois plus d’écritures et a du temps pour conseiller.
+3. Elle **crée** : contrôler, former, réparer, inventer de nouveaux services.
+
+Des études montrent que les débutants gagnent parfois le plus : l’outil leur donne l’expérience des anciens. Mais si l’on confie à la machine tout ce que faisaient les débutants, qui deviendra ancien ?
+
+!attention Dire « 47 % des emplois vont disparaître » est imprudent. Ce chiffre célèbre, publié en 2013, concernait des **métiers** théoriquement automatisables. Quand on regarde les **tâches**, l’estimation tombe autour de 10 à 15 %, avec beaucoup de métiers transformés.
+
+?! Prenez le métier que vous préparez : comptable. Classez ces tâches en trois colonnes (remplacée, transformée, renforcée) : saisir des factures ; expliquer un bilan à un artisan inquiet ; rapprocher la banque ; détecter une fraude ; négocier un délai avec un fournisseur ; préparer une déclaration de TVA. Concluez sur la formation utile.
+> **Plutôt remplacées** : saisir des factures, rapprocher la banque. Répétitif, vérifiable, déjà très automatisé.
+> **Transformées** : préparer la TVA (le logiciel calcule, l’humain contrôle et signe), détecter une fraude (la machine signale, l’humain enquête).
+> **Renforcées** : expliquer un bilan, négocier un délai. Confiance, tact, jugement.
+> **Conclusion.** Il faut toujours savoir comptabiliser, pour contrôler la machine. Mais la valeur se déplace vers le conseil, l’analyse, les données et la relation. Autrement dit, vers la moitié des matières du DCG que l’on croit secondaires.
+
+= Déversement : Passage des emplois d’un secteur qui gagne en productivité vers d’autres activités.
+= Polarisation de l’emploi : Hausse des emplois très qualifiés et peu qualifiés, baisse des emplois intermédiaires.
+= Progrès technique biaisé : Progrès qui augmente surtout la demande de travailleurs qualifiés.
+= Chômage technologique : Chômage temporaire ou durable causé par l’arrivée de machines.
+
+!retenir La machine prend des tâches, pas toujours des métiers. Le passage est possible, rarement gratuit, et jamais immédiat.
+
+# Wassim en chaussettes | 6
+
+Wassim travaille de chez lui, pour trois clients dans deux pays. Il choisit ses horaires : souvent la nuit. Il choisit son patron : son ordinateur. Il choisit aussi ses vacances : aucune. « Je suis libre », dit-il en tapant. Il a de magnifiques chaussettes.
+
+## Le salariat, une invention récente
+
+Au 19e siècle, être salarié était une misère : payé à la journée, renvoyé le soir. Au 20e, on y a attaché des droits : durée du travail, congés, assurance maladie, retraite, chômage. Le **contrat à durée indéterminée** est devenu la norme.
+
+| Forme d’emploi en France, 2025 | Part des emplois |
+| CDI et fonctionnaires | 72,8 % |
+| Indépendants | 13,5 % |
+| CDD | 7,6 % |
+| Alternance | 3,5 % |
+| Intérim | 1,8 % |
+
+Surprise : la norme tient. Ce qui change, ce sont les **embauches**. La grande majorité des recrutements se fait en contrats courts, parfois pour quelques jours. Le stock est stable, le flux est agité. On parle d’un marché **dual** (deux économistes, Michael Piore et Peter Doeringer, l’ont décrit en 1971) : un premier monde stable et bien payé, un second fait de contrats courts.
+
+## Le retour des indépendants
+
+En 1982, 18,6 % des emplois étaient indépendants : agriculteurs, commerçants. En 2008, 10,7 %. Depuis, le nombre remonte avec la **microentreprise**. Trois visages :
+
+- le **choisi** : consultante, graphiste, kinésithérapeute ;
+- le **complément** : le salarié qui vend ses photos le week-end ;
+- le **subi** : le livreur à vélo, qui aurait préféré un contrat.
+
+## Le livreur et l’application
+
+L’application fixe le prix, choisit la course, note le livreur et peut le déconnecter. Est-il vraiment indépendant ? La Cour de cassation a répondu en 2020, dans une affaire Uber : un chauffeur peut être **requalifié** en salarié quand la plateforme le contrôle et le sanctionne. L’Union a adopté en 2024 une directive : si des signes de contrôle existent, le statut de salarié est **présumé**. À la plateforme de prouver le contraire.
+
+? Quel est le critère principal qui sépare un salarié d’un indépendant ?
++ La subordination : recevoir des ordres, être contrôlé et sanctionné
+~ Le montant gagné
+~ Le port d’un uniforme
+> Un grand avocat gagne plus que son client, et reste indépendant. Le statut dépend de la réalité du travail, pas du titre du contrat.
+
+## Le télétravail
+
+En 2025, **19,7 %** des salariés télétravaillent au moins de temps en temps. Mais regardez les écarts : 52 % des cadres, 8 % des employés, presque aucun ouvrier. Une nouvelle inégalité est née, entre ceux qui peuvent rester chez eux et ceux qui les servent.
+
+| Gagné | Perdu |
+| Temps de trajet, calme, fatigue | Lien avec l’équipe, apprentissage des jeunes |
+| Bureaux plus petits | Frontière entre travail et maison |
+| Recrutement plus large | Possibilité de déplacer le poste à l’étranger |
+
+!luxembourg Pour un frontalier, le télétravail est un sujet de droit et d’impôt. Au-delà d’un certain nombre de jours travaillés chez soi, une partie du salaire devient imposable dans le pays de résidence. Pour la sécurité sociale, un accord européen permet de rester affilié au Luxembourg si le télétravail reste **inférieur à 50 %** du temps. Vérifiez toujours les règles en vigueur avant de signer.
+
+?! Une plateforme fait appel à Nora pour des ménages. Elle choisit ses horaires et peut refuser une mission. Le prix est fixé par la plateforme. Après deux refus, elle reçoit moins de propositions. Elle doit porter un badge et suivre une liste de gestes. Est-elle indépendante ? Pesez les indices.
+> **Vers l’indépendance.** Horaires choisis, droit de refuser.
+> **Vers le salariat.** Prix imposé, gestes imposés, badge, sanction déguisée après deux refus.
+> **Conclusion.** Les indices de contrôle et de sanction l’emportent. Un juge pourrait requalifier la relation en contrat de travail, et la directive européenne de 2024 renverse la charge de la preuve. La plateforme peut réduire le risque en laissant Nora fixer son prix et en supprimant la pénalité.
+> **Portée économique.** La requalification apporte une protection sociale à Nora et un coût plus élevé à la plateforme, donc aux clients.
+
+= Dualisme du marché du travail : Coexistence d’emplois stables et bien protégés et d’emplois précaires.
+= Travailleur de plateforme : Personne qui reçoit ses missions par une application numérique.
+= Requalification : Décision d’un juge qui donne à une relation son vrai statut, par exemple un contrat de travail.
+= Lien de subordination : Pouvoir de l’employeur de donner des ordres, d’en contrôler l’exécution et de sanctionner.
+
+!retenir Trois emplois sur quatre restent stables. Les nouvelles formes grandissent au bord. Et la liberté se mesure à qui fixe le prix.
+
+# Soigner ou nourrir ? | 6
+
+L’usine voisine a fermé. Quatre-vingts personnes sur le trottoir. L’adjoint au maire veut verser une aide tout de suite. La conseillère emploi veut ouvrir une formation. « On mange d’abord ! » « On se relève d’abord ! » Oriane Castel a l’idée de regarder combien de temps dure chaque repas.
+
+## Deux familles d’actions
+
+| Politiques **passives** (soutien) | Politiques **actives** |
+| Indemnités de chômage | Formation |
+| Préretraites | Accompagnement, aide à la recherche |
+| Chômage partiel | Emplois aidés, aide à l’embauche |
+| | Aide à la création d’entreprise |
+
+« Passive » n’est pas un reproche. Une indemnité évite la pauvreté, soutient la demande locale et laisse le temps de trouver un **bon** poste.
+
+## L’assurance chômage, en 2026
+
+| Règle | Contenu |
+| Avoir travaillé | 130 jours ou 910 heures sur 24 mois |
+| Durée maximale | 18 mois avant 55 ans, 22,5 mois à 55 et 56 ans, 27 mois à partir de 57 ans |
+| Financement | Surtout les employeurs, au taux de 4,00 % |
+| **Bonus-malus** | De 2,95 % à 5,00 % dans certains secteurs, selon les ruptures de contrats |
+
+Le bonus-malus est une taxe à la Pigou : une entreprise qui enchaîne les contrats courts fait payer l’assurance par les autres. On lui renvoie une partie de la facture.
+
+? Le bonus-malus sur les contrats courts corrige…
++ Une externalité négative : le coût du chômage reporté sur la collectivité
+~ Un bien collectif
+~ Un aléa climatique
+> Une bonne mesure se comprend mieux avec la bonne notion.
+
+## Qu’est-ce qui marche ?
+
+Les économistes comparent des groupes tirés au sort, comme en médecine. Quelques résultats solides :
+
+- L’**accompagnement intensif** fonctionne, surtout au début.
+- La **formation** a peu d’effet dans les premiers mois (on cherche moins pendant qu’on apprend), puis un effet positif après un ou deux ans.
+- Les **aides à l’embauche** du secteur privé marchent mieux que les emplois aidés publics, avec un **effet d’aubaine** important : certains auraient embauché de toute façon.
+- L’aide à l’**apprentissage** améliore nettement l’entrée dans l’emploi pour les niveaux bac et moins, beaucoup moins pour les diplômés du supérieur.
+
+Un piège à connaître : l’**effet de substitution**. L’entreprise embauche Marc grâce à une aide, au lieu d’embaucher Lucie. Le nombre d’emplois n’a pas bougé.
+
+## Baisser le coût du travail
+
+Depuis 1993, la France réduit les cotisations sur les bas salaires. Les études s’accordent sur un effet positif près du SMIC, là où l’emploi est le plus sensible au coût. Plus le salaire est élevé, plus l’effet est faible. Un défaut : la **trappe à bas salaires**. Si une hausse de paie fait perdre l’allègement, l’employeur hésite à augmenter.
+
+?! Une aide à l’embauche de 4 000 € est versée pour 10 000 recrutements. Une évaluation montre que 6 000 auraient eu lieu sans elle et que 1 500 ont remplacé une autre personne. 1. Combien d’emplois ont vraiment été créés ? 2. Quel est le coût par emploi créé ? 3. Une formation coûte 9 000 € par personne et permet à 20 % de personnes en plus de trouver un emploi. Comparez.
+> **1.** 10 000 − 6 000 − 1 500 = 2 500 emplois.
+> **2.** 40 millions ÷ 2 500 = 16 000 € par emploi créé.
+> **3.** Pour un emploi de plus, il faut former 5 personnes : 45 000 €. L’aide semble moins chère. Mais l’effet de la formation peut durer des années et améliorer les salaires, tandis que l’aide s’arrête avec la prime. Il faut comparer sur cinq ans, pas sur six mois.
+
+= Politiques actives de l’emploi : Mesures qui améliorent l’accès à l’emploi : formation, accompagnement, aides à l’embauche.
+= Politiques passives de l’emploi : Mesures qui soutiennent le revenu des personnes sans emploi.
+= Effet de substitution à l’embauche : Remplacement d’un candidat par un autre, à cause d’une aide.
+= Trappe à bas salaires : Situation où les aides sur les bas salaires découragent les augmentations.
+= Bonus-malus sur les contrats courts : Cotisation chômage qui varie selon le nombre de ruptures de contrats.
+
+!retenir Nourrir et soigner. Le bon dosage dépend de la blessure. Et toute aide doit répondre à la question : que serait-il arrivé sans elle ?
+
+# La corde et le filet | 6
+
+Un funambule traverse la place Haute. Avec une corde trop tendue, il tombe. Trop lâche, il tombe aussi. « Et le filet ? » demande une petite fille. La maire se penche : « Le filet, c’est ce qui lui permet d’essayer. » Les Danois en ont fait un modèle.
+
+## Faut-il flexibiliser ?
+
+Cette question est tombée à l’examen 2026. Commençons par distinguer les **flexibilités**.
+
+| | Interne | Externe |
+| **Quantitative** | Changer les horaires, le chômage partiel | CDD, intérim, licenciement |
+| **Qualitative** | Changer de poste, être polyvalent | Sous-traiter |
+| **Salariale** | Primes, intéressement | |
+
+Une usine allemande en crise réduit les heures et garde ses soudeurs. Une usine américaine licencie et réembauche ensuite. Les deux sont flexibles. Pas de la même façon.
+
+## Les arguments
+
+| Pour | Contre |
+| Un employeur embauche plus volontiers s’il sait qu’il pourra se séparer | Il se sépare aussi plus facilement : l’effet total sur le chômage est faible |
+| Les emplois vont plus vite vers les secteurs d’avenir | Le salarié qui se sait remplaçable investit moins dans son métier |
+| Moins d’écart entre insiders et outsiders | Plus d’incertitude, donc plus d’épargne et moins de consommation |
+
+L’OCDE a comparé des dizaines de pays. Conclusion prudente : une protection forte **ne crée pas** beaucoup de chômage global. Elle allonge sa **durée**, et pèse sur les jeunes et les débutants. En revanche, elle n’explique pas à elle seule la différence entre 3 % en Tchéquie et 10 % en Espagne.
+
+## La flexicurité
+
+%flux Le triangle danois : Licenciement facile > Indemnité élevée et assez courte > Formation et accompagnement exigeants > Retour rapide à l’emploi
+
+On protège la **personne**, pas le poste. Le modèle fonctionne grâce à trois conditions : des syndicats puissants qui négocient, un effort budgétaire important, et une demande suffisante. Pendant la crise de 2009, même le Danemark a souffert.
+
+? Que protège la flexicurité ?
++ Le parcours et le revenu de la personne
+~ Chaque poste de travail
+~ Les profits des entreprises
+> On accepte que l’emploi disparaisse, pas que la personne tombe.
+
+## Les réformes allemandes et françaises
+
+- **Allemagne, 2003 à 2005**, lois Hartz : indemnités plus courtes, petits emplois à horaires réduits, agence réorganisée. Le chômage est passé de plus de 11 % à moins de 4 % en quinze ans. La demande mondiale de machines et la modération des salaires y ont aussi contribué. La pauvreté au travail a augmenté.
+- **France, 2016 et 2017** : plus de négociation dans l’entreprise, un **barème** qui plafonne les indemnités en cas de licenciement sans cause réelle et sérieuse, un comité social et économique unique. Le chômage a baissé jusqu’à environ 7 % en 2022 et 2023, puis il est remonté. Les effets propres de la réforme sont difficiles à isoler.
+
+?! « Faut-il flexibiliser le marché du travail pour réduire le chômage ? » Rédigez l’introduction complète et le plan détaillé.
+> **Introduction.** En France, au troisième trimestre 2026, 8,2 % des actifs sont au chômage, deux fois plus qu’en Allemagne. Certains accusent les règles du contrat de travail. La **flexibilité** désigne la capacité d’adapter rapidement la quantité, le coût et l’organisation du travail. Le **chômage** touche les personnes sans emploi, disponibles et en recherche. Assouplir les règles suffit-il à le réduire, ou faut-il agir sur d’autres causes ? Nous verrons que la flexibilité peut lever des freins à l’embauche (I), mais qu’elle ne suffit pas et doit s’accompagner de protections et de compétences (II).
+> **I. La flexibilité peut favoriser l’emploi.** A. Elle réduit le coût et le risque de l’embauche (classiques, insiders et outsiders). B. Elle facilite le passage vers les activités nouvelles (Schumpeter, exemples allemand et danois).
+> **II. Seule, elle ne réduit pas durablement le chômage.** A. Le chômage dépend aussi de la demande et des compétences (Keynes, emplois vacants, école). B. Elle a des coûts sociaux et doit être compensée : flexicurité, formation, dialogue social.
+> **Conclusion.** La flexibilité est un outil, pas une politique. Bien négociée et bien accompagnée, elle déplace les personnes vers l’emploi. Sans filet, elle déplace surtout les risques vers les plus fragiles.
+
+= Flexibilité du travail : Capacité d’une entreprise à adapter la quantité, le coût ou l’organisation du travail.
+= Flexicurité : Modèle qui associe licenciement facile, revenu garanti et accompagnement vers l’emploi.
+= Protection de l’emploi : Règles qui encadrent l’embauche et le licenciement.
+
+!retenir La corde sans filet fait peur, le filet sans corde ne mène nulle part. Protéger la personne, laisser vivre l’emploi.
+# La file indienne | 6
+
+Imaginez toute la France en file, du plus modeste au plus aisé. La personne du milieu porte une pancarte : 2 228 €. Dix pour cent avant la fin, une autre : 4 048 €. La toute dernière est si loin que Solal prend des jumelles. Elle est en train de regarder une autre file, plus petite.
+
+## Revenu, revenu disponible, niveau de vie
+
+Une famille de quatre personnes ne vit pas aussi bien qu’une personne seule avec le même revenu. Mais elle n’a pas besoin de quatre fois plus : une seule cuisine suffit. On divise donc par des **unités de consommation** (UC).
+
+| Personne du ménage | Unités |
+| Premier adulte | 1 |
+| Chaque autre personne de 14 ans ou plus | 0,5 |
+| Chaque enfant de moins de 14 ans | 0,3 |
+
+**Niveau de vie = revenu disponible du ménage ÷ nombre d’unités de consommation**
+
+!exemple [Deux foyers] Un couple avec deux enfants de 8 et 15 ans dispose de 4 140 € par mois. UC : 1 + 0,5 + 0,5 + 0,3 = 2,3. Niveau de vie : 1 800 €. Une célibataire avec 2 100 € a un niveau de vie plus élevé qu’eux.
+
+## Couper la file en morceaux
+
+- La **médiane** partage en deux moitiés égales : **26 740 € par an environ, soit 2 228 € par mois**, en 2024.
+- Les **déciles** découpent en dix. D1 : 10 % vivent avec moins. D9 : 10 % vivent avec plus.
+
+| France, niveaux de vie 2024 | Par an | Par mois |
+| D1 | 13 970 € | 1 164 € |
+| Médiane | 26 740 € | 2 228 € |
+| D9 | 48 580 € | 4 048 € |
+
+**Rapport interdécile : D9 ÷ D1 = 48 580 ÷ 13 970 = 3,48.**
+
+!attention Lisez-le bien : « Le niveau de vie **minimum** des 10 % les plus aisés est 3,48 fois plus élevé que le niveau de vie **maximum** des 10 % les plus modestes. » D1 et D9 sont des **frontières**, pas des moyennes. Oublier ce détail change le sens.
+
+? Pourquoi préfère-t-on souvent la médiane à la moyenne ?
++ Elle n’est pas tirée vers le haut par quelques très hauts revenus
+~ Elle est plus facile à prononcer
+~ Elle est toujours plus grande
+> Le milliardaire qui entre dans le café change la moyenne, pas la médiane.
+
+## Revenu et patrimoine : deux files différentes
+
+Le **revenu** est un flux, le **patrimoine** un stock. La seconde file est bien plus étirée.
+
+| Patrimoine des ménages, 2024 | |
+| Médiane | 205 100 € |
+| Moyenne | 374 900 € |
+| Seuil des 10 % les plus riches | 857 700 € |
+| Part détenue par les 10 % les plus riches | **48 %** |
+| Part détenue par le 1 % le plus riche | **15 %** |
+| Part de la moitié la moins riche | **7 %** |
+
+Pourquoi un tel écart ? Le patrimoine s’**accumule**, se **transmet** et **rapporte**. Il dépend aussi de l’âge : à 25 ans, on possède rarement une maison.
+
+?! Trois ménages. A : une femme seule, 1 700 € par mois. B : un couple sans enfant, 3 000 €. C : une mère seule avec un enfant de 5 ans, 2 080 €. 1. Calculez les niveaux de vie. 2. Classez. 3. Une aide de 130 € est versée à C : effet sur son niveau de vie ? 4. Qui est au-dessus de la médiane ?
+> **1.** A : 1 700. B : 3 000 ÷ 1,5 = 2 000. C : 2 080 ÷ 1,3 = 1 600.
+> **2.** B, puis A, puis C. Le revenu total donnait B, C, A.
+> **3.** 2 210 ÷ 1,3 = 1 700 : + 100 €. L’aide se partage entre deux personnes.
+> **4.** Aucun : tous sont sous 2 228 €.
+
+= Unité de consommation : Poids donné à chaque membre d’un ménage pour comparer les niveaux de vie.
+= Niveau de vie : Revenu disponible d’un ménage divisé par ses unités de consommation.
+= Médiane : Valeur qui partage un groupe en deux moitiés égales.
+= Décile : Chacune des neuf valeurs qui découpent un groupe classé en dix parts égales.
+= Rapport interdécile : D9 divisé par D1, mesure de l’écart entre les deux bouts de la file.
+
+!retenir La médiane, c’est le milieu de la file. Les déciles sont des barrières, pas des moyennes. Et la file des patrimoines n’a pas la même longueur.
+
+# Le ventre de la courbe | 6
+
+Mme Delcourt dessine une ligne droite au tableau. « Voilà un monde où tout le monde a pareil. » Puis elle dessine une courbe molle, en dessous, comme un hamac. « Voilà le nôtre. Plus le hamac descend, moins on dort bien. » Max Lorenz avait 29 ans quand il a dessiné ce hamac, en 1905.
+
+## Construire la courbe
+
+On aligne la population, des plus modestes aux plus aisés, et l’on **cumule** la part de richesse.
+
+%courbes La courbe de Lorenz des revenus et des patrimoines, dessin simplifié pour la France :: part cumulée de la richesse, en %
+| Part cumulée de la population, en % | Égalité parfaite | Niveaux de vie | Patrimoines |
+| 0 | 0 | 0 | 0 |
+| 20 | 20 | 9 | 0,5 |
+| 40 | 40 | 23 | 4 |
+| 50 | 50 | 31 | 7 |
+| 60 | 60 | 41 | 14 |
+| 80 | 80 | 62 | 34 |
+| 90 | 90 | 76 | 52 |
+| 100 | 100 | 100 | 100 |
+
+Lisons un point : « Les 50 % les plus modestes reçoivent environ 31 % des niveaux de vie, et possèdent 7 % du patrimoine. » Toujours la même phrase : **les X % les moins riches ont Y % du total**.
+
+? Sur cette courbe, quelle part du patrimoine détiennent les 10 % les plus riches ?
++ 48 %
+~ 52 %
+~ 90 %
+> On lit 52 % pour les 90 premiers. Le reste, 100 − 52 = 48 %, appartient aux 10 % suivants.
+
+## Le coefficient de Gini
+
+Corrado **Gini** a réduit le dessin à un nombre. On divise la surface du hamac (entre la droite et la courbe) par celle du triangle sous la droite.
+
+| Gini | Situation |
+| 0 | Égalité parfaite |
+| 0,25 | Pays du nord et de l’est de l’Europe |
+| **0,302** | Niveaux de vie en France, 2024 |
+| Autour de 0,39 | États-Unis |
+| **0,652** | Patrimoines en France, 2024 |
+| Au-dessus de 0,60 | Revenus en Afrique du Sud |
+| 1 | Une seule personne a tout |
+
+## Ses pièges
+
+- Deux courbes **différentes** peuvent donner le **même** Gini. Dans un pays, les pauvres sont très pauvres. Dans l’autre, les riches sont très riches.
+- Il est peu sensible aux extrêmes : un doublement du revenu du 0,1 % le plus riche se voit mal.
+- Un Gini avant impôts ne se compare pas avec un Gini après impôts.
+
+On lui ajoute donc d’autres outils : la **part du 1 %** du haut, ou l’**indice de Palma**, qui divise la part des 10 % les plus riches par celle des 40 % les plus pauvres.
+
+## Un tableau peut suffire
+
+Vous n’aurez pas toujours une courbe. Voici comment lire des **masses**.
+
+| Dixième de la population | Pays X, part du revenu | Pays Y, part du revenu |
+| Les 40 % du bas | 22 % | 16 % |
+| Les 50 % du milieu | 54 % | 50 % |
+| Les 10 % du haut | 24 % | 34 % |
+
+Palma : X = 24 ÷ 22 = 1,09. Y = 34 ÷ 16 = 2,13. Le pays Y est nettement plus inégal. On remarque aussi que le **milieu** reçoit à peu près la moitié partout. La vraie bataille se joue entre les deux bouts.
+
+?! Cinq habitants gagnent 1, 2, 3, 4 et 10. 1. Calculez les parts cumulées pour tracer la courbe de Lorenz. 2. Le premier reçoit une aide de 1, prélevée sur le dernier. Que devient la courbe ? 3. Le revenu de tous double : que devient le Gini ? Commentez.
+> **1.** Total : 20. Parts cumulées : 5 %, 15 %, 30 %, 50 %, 100 % pour 20, 40, 60, 80 et 100 % des habitants.
+> **2.** Revenus : 2, 2, 3, 4, 9. Cumuls : 10 %, 20 %, 35 %, 55 %, 100 %. La courbe se rapproche de la droite : les inégalités diminuent.
+> **3.** Rien ne change : le Gini mesure des **parts**. Pourtant, l’écart en euros entre le premier et le dernier a doublé, de 9 à 18. Inégalités **relatives** stables, inégalités **absolues** en hausse. Un bon commentaire précise toujours laquelle il décrit.
+
+= Courbe de Lorenz : Graphique de la part cumulée de la richesse détenue par la part cumulée de la population.
+= Coefficient de Gini : Mesure des inégalités entre 0 (égalité parfaite) et 1 (inégalité totale).
+= Indice de Palma : Part des 10 % les plus riches divisée par celle des 40 % les plus pauvres.
+
+!retenir Plus le hamac descend, plus le Gini monte. Et une phrase suffit pour tout lire : les X % les moins riches ont Y % du total.
+
+# Pauvre, mais par rapport à quoi ? | 6
+
+« De mon temps, on n’avait pas l’eau chaude et on ne se disait pas pauvres », dit Honorine. Karima répond doucement : « De votre temps, personne ne vous demandait une adresse mail pour postuler. » Elles viennent de résumer cinquante ans de débat entre statisticiens.
+
+## Trois façons de voir
+
+| Approche | Définition | Pour qui ? |
+| **Relative** | Vivre avec moins de 60 % du niveau de vie médian | L’Union européenne |
+| **Absolue** | Ne pas pouvoir acheter un panier vital | Banque mondiale : 3 dollars par jour depuis 2025, en parité de pouvoir d’achat |
+| **Par les conditions de vie** | Ne pas pouvoir se payer plusieurs choses courantes, comme chauffer son logement ou remplacer un meuble | Union européenne, Insee |
+
+En France, en 2024, le seuil relatif est de **1 337 € par mois** pour une personne seule (60 % de 2 228). **15,4 %** des habitants vivent en dessous, plus d’une personne sur sept.
+
+? Le revenu de tous les habitants augmente de 10 %. Que devient le taux de pauvreté relative ?
++ Il ne change pas : le seuil augmente aussi de 10 %
+~ Il baisse de 10 %
+~ Il tombe à zéro
+> C’est un défaut et une qualité. Il mesure la distance aux autres, pas la misère.
+
+## L’intensité
+
+Être à 1 300 € ou à 600 €, ce n’est pas la même pauvreté. L’**intensité** mesure l’écart entre le seuil et le niveau de vie médian des personnes pauvres. En France, elle tourne autour de 19 à 20 % : la moitié des personnes pauvres vivent avec moins de 1 080 € environ.
+
+## Qui ?
+
+- Les **chômeurs** : plus d’un tiers.
+- Les **familles monoparentales** : environ une sur trois. Un seul salaire, une garde à payer.
+- Les **enfants** : un sur cinq environ.
+- Les **indépendants**, plus souvent que les salariés.
+- Les **travailleurs pauvres** : ils ont un emploi, mais trop peu d’heures, trop peu payées, ou trop de bouches.
+- Les retraités sont pauvres **moins** souvent que la moyenne. Honorine ouvre de grands yeux.
+
+## Les trappes
+
+%flux Un cercle qui se referme : Logement mal chauffé > Santé fragile > Absences > Perte d’emploi > Dettes > Logement encore plus mauvais
+
+La **trappe à pauvreté** existe aussi dans les règles. Une personne reprend un travail et perd ses aides : elle gagne parfois à peine plus. Le revenu de solidarité active (RSA) et la **prime d’activité** ont été conçus pour l’éviter : on garde une partie de l’aide en travaillant.
+
+Autre fuite : le **non-recours**. Environ une personne sur trois ne demande pas le RSA auquel elle a droit. Trop compliqué, pas informée, ou trop fière.
+
+Esther **Duflo** et Abhijit **Banerjee**, prix Nobel 2019, ont appris à tester des solutions comme on teste un médicament : un groupe reçoit l’aide, un autre non, on compare. Un simple sac de lentilles offert lors d’une vaccination a changé des villages indiens plus que de grands discours.
+
+?! Un village compte dix habitants, avec des niveaux de vie mensuels de 700, 900, 1 100, 1 400, 1 900, 2 100, 2 300, 2 600, 3 400 et 6 000 €. 1. Médiane et seuil de pauvreté à 60 % ? 2. Taux de pauvreté ? 3. Intensité ? 4. L’habitant le plus riche part vivre ailleurs. Que se passe-t-il ?
+> **1.** Médiane : entre 1 900 et 2 100, soit 2 000 €. Seuil : 1 200 €.
+> **2.** Trois habitants sur dix sont sous 1 200 € : 30 %.
+> **3.** Médiane des trois : 900 €. Intensité : (1 200 − 900) ÷ 1 200 = 25 %.
+> **4.** Il reste neuf habitants, médiane 1 900 €, seuil 1 140 €. Les trois restent pauvres (700, 900, 1 100) : le taux passe à 33,3 %, l’intensité à (1 140 − 900) ÷ 1 140 = 21 %. Personne n’a changé de vie, et tous les chiffres ont bougé. Un indicateur se lit avec sa recette.
+
+= Pauvreté monétaire relative : Situation d’une personne dont le niveau de vie est inférieur à 60 % du niveau de vie médian.
+= Intensité de la pauvreté : Écart entre le seuil de pauvreté et le niveau de vie médian des personnes pauvres.
+= Privation matérielle et sociale : Incapacité à s’offrir plusieurs éléments courants de la vie, mesurée par enquête.
+= Trappe à pauvreté : Mécanisme qui empêche une personne de sortir durablement de la pauvreté.
+= Non-recours : Fait de ne pas demander une aide à laquelle on a droit.
+
+!retenir Pauvre par rapport aux autres, ou privé du nécessaire ? Les deux questions sont justes. Dites laquelle vous posez.
+
+# Pourquoi l’élastique s’étire | 6
+
+Deux sœurs de Valbrune, même école, même sourire. L’une est devenue chirurgienne à Lyon. L’autre est caissière à temps partiel. À trente ans d’écart, leur mère se demande encore ce qui s’est passé. Mme Delcourt a une liste. Elle est longue, et elle ne contient pas le mot « mérite » à la première ligne.
+
+## Les causes
+
+| Cause | Mécanisme |
+| **Progrès technique** | Il augmente la valeur des diplômés |
+| **Mondialisation** | Les peu qualifiés sont en concurrence avec le monde entier |
+| **Diplôme** | Il protège du chômage et mène aux bons postes |
+| **Capital** | Il rapporte et se transmet |
+| **Règles** | Impôts moins progressifs, syndicats plus faibles |
+| **Famille** | On épouse souvent quelqu’un du même milieu ; plus de parents seuls |
+| **Effet vedette** | Une chanteuse mondiale capte tout le marché |
+
+## Kuznets et l’éléphant
+
+En 1955, Simon **Kuznets** propose une histoire en forme de **cloche** : au début du développement, les inégalités augmentent, puis elles diminuent quand tout le monde rejoint l’industrie et l’école. L’histoire a fonctionné jusqu’aux années 1970. Ensuite, dans beaucoup de pays riches, elles ont **remonté**.
+
+Branko **Milanovic** a dessiné une courbe devenue célèbre. Elle montre qui a gagné entre 1988 et 2008 dans le **monde**. Elle ressemble à un éléphant : un gros dos (les classes moyennes d’Asie), une trompe qui descend puis se relève (les classes populaires des pays riches ont stagné, le 1 % du haut s’est envolé).
+
+Deux vérités en même temps : les inégalités **entre pays** ont baissé, les inégalités **dans** beaucoup de pays ont augmenté.
+
+## Piketty et r > g
+
+Thomas **Piketty** a étudié trois siècles de données fiscales. Sa formule : **r > g**. Si le capital rapporte (r) plus que l’économie ne croît (g), les fortunes héritées grossissent plus vite que les salaires. Le passé dévore l’avenir. Il propose un impôt progressif sur le patrimoine, si possible international. Ses critiques répondent : les fortunes se dispersent aussi, le rendement baisse quand le capital s’accumule, et taxer peut décourager l’investissement.
+
+? Avec un rendement de 5 % et une croissance de 1 %, combien de temps faut-il à une fortune, entièrement réinvestie, pour doubler, puis au PIB ?
++ Environ 14 ans contre 70 ans
+~ 5 ans contre 1 an
+~ La même durée
+> La règle de 70 : 70 ÷ 5 = 14 et 70 ÷ 1 = 70.
+
+## Est-ce juste ?
+
+- John **Rawls** (1971) demande : quelles règles choisiriez-vous **sans savoir** si vous naîtrez riche ou pauvre, malade ou en bonne santé ? Derrière ce **voile d’ignorance**, on accepterait des inégalités, à condition qu’elles **profitent aux plus défavorisés** et que les postes soient ouverts à tous.
+- Amartya **Sen** regarde les **capabilités** : que peut réellement faire une personne ?
+- Robert **Nozick** : si chacun a acquis honnêtement, l’État n’a pas à redistribuer.
+
+%matrice Quatre idées de l’égalité : Égalité des droits = La même loi pour tous > Égalité des chances = La même ligne de départ > Égalité des situations = Des arrivées proches > Équité = Donner plus à qui a moins
+
+L’égalité des chances est la plus applaudie. Elle est difficile sans un peu d’égalité des situations : la ligne de départ des enfants est la ligne d’arrivée des parents. Selon l’OCDE, il faudrait en France environ **six générations** pour qu’une famille modeste atteigne le revenu moyen.
+
+?! « Les inégalités sont nécessaires à la croissance. » Discutez en un plan détaillé avec un auteur par sous-partie.
+> **I. Certaines inégalités peuvent stimuler l’activité.** A. Elles récompensent l’effort et le risque : sans profit, pas d’entrepreneur (Schumpeter). B. Les ménages aisés épargnent, ce qui finance l’investissement (tradition classique, Kuznets).
+> **II. Au-delà d’un seuil, elles la freinent.** A. Des talents sont perdus faute d’école ou de santé, et la demande s’affaiblit (Sen, Keynes, travaux de l’OCDE). B. Les fortunes héritées remplacent le mérite, et la confiance recule (Piketty, Rawls).
+> **Conclusion.** La question n’est pas « zéro ou beaucoup », mais « lesquelles ». Une inégalité qui naît d’une idée nouvelle n’a pas les mêmes effets qu’une inégalité de naissance.
+
+= Courbe de Kuznets : Hypothèse d’une hausse puis d’une baisse des inégalités au cours du développement.
+= Voile d’ignorance : Chez Rawls, situation imaginaire où l’on choisit les règles sans connaître sa place.
+= Égalité des chances : Situation où l’origine sociale ne détermine pas l’avenir d’une personne.
+= Équité : Traitement différent selon les besoins, pour atteindre une justice réelle.
+
+!retenir Technique, monde, diplôme, capital, règles. L’élastique s’étire par plusieurs mains. Et la justice ne se calcule pas, elle se choisit.
+
+# La grande caisse des coups durs | 6
+
+En 1883, en Allemagne, le chancelier Bismarck invente l’assurance maladie. Non par tendresse : il craint les socialistes. En 1942, sous les bombes, William Beveridge rêve d’un État qui protège chacun « du berceau à la tombe ». En 1945, la France prend un peu des deux, et beaucoup de papier.
+
+## Deux inspirations
+
+| | Bismarck | Beveridge |
+| On est protégé parce que… | On **travaille** et l’on cotise | On est **citoyen** |
+| Financement | Cotisations | Impôt |
+| Montant | Proportionnel au salaire | Le même pour tous |
+| Gestion | Représentants des salariés et des employeurs | L’État |
+| Logique | **Assurance** | **Solidarité** |
+
+La France a été construite sur Bismarck, avec des ambitions de Beveridge. Elle glisse vers le second : la CSG, un impôt, a remplacé une partie des cotisations.
+
+Gøsta **Esping-Andersen** distingue trois modèles :
+
+1. **libéral** (États-Unis) : une aide minimale, le marché pour le reste ;
+2. **corporatiste** (Allemagne, France) : les droits suivent le métier ;
+3. **social-démocrate** (Danemark, Suède) : des droits élevés pour tous, des impôts élevés.
+
+## Ce que cela coûte, ce que cela paie
+
+En 2025, la France a versé **960,6 milliards d’euros** de prestations sociales : **32,1 % du PIB**. C’est l’un des niveaux les plus élevés du monde.
+
+%barres Les prestations sociales en France, 2025, en milliards d’euros : Vieillesse et survie 440,4 > Santé 351,6 > Famille 66,5 > Emploi 51,4 > Pauvreté 34,2 > Logement 16,5
+
+Regardez la proportion. Vieillesse et santé : plus de **huit euros sur dix**. La lutte contre la pauvreté : moins de quatre euros sur cent. Beaucoup de conversations de comptoir s’arrêteraient ici.
+
+? Laquelle de ces aides relève surtout de la solidarité, et non de l’assurance ?
++ Le revenu de solidarité active
+~ L’indemnité de chômage
+~ La retraite de base d’un salarié
+> Le RSA est financé par l’impôt et versé selon les ressources, sans cotisation préalable.
+
+## Pourquoi l’assurance publique ?
+
+Ce n’est pas seulement une question de cœur. C’est une question d’**information**. Souvenez-vous des citrons : une assurance santé privée et libre perd ses clients en bonne santé. L’obligation règle le problème. Aux États-Unis, la santé coûte environ 17 % du PIB, contre 11 à 12 % en France, avec une espérance de vie plus courte.
+
+L’**aléa moral** existe aussi : gratuité totale, consommation excessive. D’où le **ticket modérateur** et la franchise. Et un risque inverse : le malade qui renonce à se soigner, et coûte plus cher plus tard.
+
+## Un modèle sous pression
+
+- **Vieillissement** : plus de retraités, plus de soins.
+- **Croissance lente** : les recettes suivent les salaires.
+- **Nouveaux risques** : dépendance des personnes âgées, parents seuls, carrières hachées.
+
+Pierre **Rosanvallon** parlait dès 1981 d’une triple crise : financière, d’efficacité, de **légitimité**. La dernière est la plus grave. Un système tient tant que chacun croit qu’il y gagnera un jour.
+
+?! Classez chaque élément (Bismarck, Beveridge ou les deux) : 1. la retraite complémentaire des salariés ; 2. les allocations familiales sans condition de travail ; 3. l’hôpital britannique gratuit ; 4. l’assurance maladie française d’aujourd’hui ; 5. l’indemnité chômage. Puis dites, en cinq lignes, quel modèle convient le mieux à Wassim l’indépendant.
+> **1. Bismarck** : cotisations et droits liés à l’emploi.
+> **2. Beveridge** : droit lié à la résidence.
+> **3. Beveridge** : financé par l’impôt, ouvert à tous.
+> **4. Les deux** : née des cotisations, aujourd’hui ouverte à tous les résidents et largement financée par la CSG.
+> **5. Bismarck** : il faut avoir cotisé, et le montant dépend du salaire.
+> **Wassim.** Un modèle de Bismarck protège mal les parcours irréguliers : peu de cotisations, peu de droits. Un modèle de Beveridge lui garantit un socle, quel que soit son statut. Mais ce socle est uniforme : s’il gagne bien sa vie, il devra compléter lui-même.
+
+= Protection sociale : Ensemble des mécanismes qui aident les personnes face à la maladie, la vieillesse, le chômage ou la pauvreté.
+= Modèle bismarckien : Protection fondée sur le travail et financée par des cotisations.
+= Modèle beveridgien : Protection fondée sur la citoyenneté et financée par l’impôt.
+= Prestations sociales : Sommes et services versés aux personnes au titre de la protection sociale.
+= Ticket modérateur : Part des dépenses de santé laissée à la charge du patient.
+
+!retenir Assurance pour ceux qui cotisent, solidarité pour tous. La France mélange, et huit euros sur dix vont à la vieillesse et à la santé.
+
+# Robin des Bois et la tirelire | 6
+
+Solal croit que la sécurité sociale prend aux riches pour donner aux pauvres. « Pas seulement, dit Mme Delcourt. Surtout, elle prend au Solal de 40 ans pour donner au Solal de 80 ans. » Robin des Bois porte aussi une tirelire. C’est beaucoup moins romantique, et beaucoup plus important.
+
+## Deux redistributions
+
+- **Horizontale** : du bien portant au malade, de l’actif au retraité, du ménage sans enfant à la famille. Quel que soit le revenu.
+- **Verticale** : du plus aisé au plus modeste.
+
+La première est la plus grosse, la seconde la plus célèbre.
+
+## Mesurer l’effet
+
+%barres Écart entre les 10 % les plus aisés et les 10 % les plus modestes, France, 2024 : Avant impôts et prestations 21,1 fois > Après 6,2 fois
+
+Avant redistribution, les 10 % du haut touchent en moyenne 8 275 € par mois et les 10 % du bas 393 €. Après : 6 201 € et 997 €. Si l’on ajoute les **services publics** (école, hôpital, logement social), l’écart se réduit encore, à environ 3 fois.
+
+Surprise : en France, ce sont surtout les **prestations** qui réduisent les écarts, davantage que les impôts. Quelques euros d’allocation changent beaucoup un budget de 900 €.
+
+? Pourquoi l’école gratuite est-elle un outil de redistribution ?
++ Elle a la même valeur pour chaque enfant, ce qui représente beaucoup plus dans le budget d’une famille modeste
+~ Elle est réservée aux pauvres
+~ Elle ne coûte rien
+> C’est une redistribution **en nature**, invisible sur la fiche de paie.
+
+## Universel ou ciblé ?
+
+| | Aide **universelle** | Aide **sous condition de ressources** |
+| Avantage | Tout le monde y tient, pas de honte, simple | Coûte moins cher, vise juste |
+| Défaut | Verse aussi à ceux qui n’en ont pas besoin | Non-recours, effets de seuil, ressentiment |
+
+La **discrimination positive** est une troisième voie : donner plus à un **territoire** ou à un groupe. Par exemple, des classes plus petites dans les écoles des quartiers modestes.
+
+## Les retraites, le plus grand contrat du pays
+
+En France, le système fonctionne par **répartition** : les cotisations des actifs d’aujourd’hui paient les retraités d’aujourd’hui. Dans un système par **capitalisation**, chacun épargne pour soi.
+
+| | Répartition | Capitalisation |
+| Craint | Le vieillissement, le chômage | La Bourse, l’inflation |
+| Solidarité | Entre générations | Faible |
+| Démarrage | Immédiat | Quarante ans |
+
+Un peu plus de 1,7 cotisant pour un retraité, contre 4 en 1960. Trois leviers seulement permettent d’équilibrer :
+
+1. **augmenter** les cotisations ;
+2. **baisser** les pensions, par rapport aux salaires ;
+3. **reculer** l’âge.
+
+Le reste, croissance et emploi, aide à respirer. Toutes les réformes du monde sont un mélange de ces trois phrases.
+
+!exemple [La règle de trois] Équilibre : cotisants × taux × salaire moyen = retraités × pension moyenne. Avec 1,7 cotisant par retraité et un taux de 28 %, la pension moyenne peut atteindre 1,7 × 28 % = 47,6 % du salaire moyen. S’il n’y a plus que 1,5 cotisant : 42 %. Pour garder 47,6 %, il faudrait un taux de 31,7 %.
+
+?! Un pays a 24 millions de cotisants, un salaire moyen de 2 500 €, un taux de cotisation de 24 % et 16 millions de retraités. 1. Quelle pension moyenne peut-il verser ? 2. Dans dix ans : 23 millions de cotisants, 18 millions de retraités. Même question. 3. Chiffrez chaque levier pour garder la pension de départ.
+> **1.** 24 × 2 500 × 24 % ÷ 16 = 900 €.
+> **2.** 23 × 2 500 × 24 % ÷ 18 = 766,67 €. Baisse de 14,8 %.
+> **3. Cotisations.** Taux = 900 × 18 ÷ (23 × 2 500) = 28,2 %, soit 4,2 points de plus. **Pensions.** Les laisser baisser à 767 €. **Âge.** Déplacer des retraités vers l’emploi : avec x millions de personnes, (23 + x) × 600 = (18 − x) × 900, donc x = 1,6 million. **Croissance.** Si le salaire moyen augmente de 17,4 % et que les pensions restent à 900 €, le système s’équilibre, mais les retraités s’appauvrissent par rapport aux actifs.
+
+= Redistribution verticale : Transfert des plus aisés vers les plus modestes.
+= Redistribution horizontale : Transfert entre personnes selon l’âge, la santé ou la famille, sans regarder le revenu.
+= Retraite par répartition : Système où les cotisations des actifs paient les pensions du moment.
+= Retraite par capitalisation : Système où chacun épargne pour sa propre retraite.
+= Discrimination positive : Traitement plus favorable d’un groupe ou d’un territoire désavantagé.
+
+!retenir Robin des Bois réduit l’écart de 21 à 6. La tirelire fait le reste. Pour les retraites, trois leviers, et aucun qui plaise à tout le monde.
+
+# Le dossier Ravel, cas complet | 6
+
+Le directeur de Ravel convoque la presse, puis se ravise et convoque Mme Delcourt. « Je dois supprimer 30 postes sur 180, embaucher 12 techniciens que je ne trouve pas, et tout le monde me déteste. » Elle ouvre son cahier. « Commençons par les chiffres. On détestera plus tard. »
+
+## Le dossier
+
+**Document 1. L’entreprise et sa zone d’emploi**
+
+| | 2021 | 2026 |
+| Sacs produits | 90 000 | 99 000 |
+| Salariés, en équivalents temps plein | 180 | 180 |
+| Heures annuelles par salarié | 1 600 | 1 560 |
+| Actifs de la zone | 14 000 | 14 200 |
+| Chômeurs de la zone | 1 050 | 1 278 |
+| Emplois vacants de la zone | 210 | 540 |
+
+**Document 2. Les salaires chez Ravel, par mois, 2026**
+
+| | 1er décile | Médiane | 9e décile |
+| Femmes | 1 480 € | 1 790 € | 2 700 € |
+| Hommes | 1 560 € | 2 080 € | 3 900 € |
+
+**Document 3. Trois voix**
+
+- Tomasz : « La nouvelle machine fait le travail de six personnes. Je peux apprendre à la régler. »
+- Une responsable syndicale : « Qu’ils partagent d’abord les bénéfices. »
+- Un élu : « Il faut assouplir les licenciements pour qu’ils embauchent. »
+
+## Les questions
+
+1. Calculez la productivité par tête et la productivité horaire, puis leur évolution.
+2. Calculez le taux de chômage de la zone aux deux dates. De quel chômage s’agit-il ?
+3. Comparez les salaires des femmes et des hommes. Quelles explications possibles ?
+4. Proposez un plan au directeur, en quatre mesures reliées à une notion du module.
+
+?! Répondez aux quatre questions en quarante minutes avant de lire la suite.
+> **Question 1.** Par tête : 90 000 ÷ 180 = 500 sacs, puis 99 000 ÷ 180 = 550 : + 10 %. Par heure : 500 ÷ 1 600 = 0,3125, puis 550 ÷ 1 560 = 0,3526 : + 12,8 %. L’entreprise produit plus avec le même effectif et moins d’heures : la croissance est entièrement intensive.
+> **Question 2.** 1 050 ÷ 14 000 = 7,5 %. 1 278 ÷ 14 200 = 9,0 %. Le chômage augmente **et** les emplois vacants font plus que doubler (210 à 540). C’est la marque d’un chômage **structurel** : les compétences recherchées ne sont pas celles des chômeurs. Un déplacement de la courbe de Beveridge.
+> **Question 3.** Écart à la médiane : (2 080 − 1 790) ÷ 2 080 = 13,9 %. Rapport interdécile : femmes 1,82, hommes 2,5. L’écart est petit en bas, de 5 %, et grand en haut, de 31 %. Explications possibles : peu de femmes aux postes de direction (le « plafond de verre »), des métiers différents, des temps partiels, une part de discrimination. Pour conclure, il faudrait comparer **à poste, âge et temps de travail égaux**.
+> **Question 4. Former** Tomasz et d’autres couturiers au réglage des machines : capital humain, réponse au chômage structurel. **Départs volontaires et reclassements** plutôt que licenciements secs : flexicurité, protéger la personne. **Corriger les écarts** entre femmes et hommes et ouvrir les promotions : équité, salaire d’efficience. **Partager les gains** par un intéressement : la productivité a progressé, la motivation suivra. Assouplir les licenciements, comme le propose l’élu, ne créerait aucun technicien.
+
+= Équivalent temps plein : Unité qui additionne les temps partiels pour les comparer à des emplois à temps complet.
+= Plafond de verre : Obstacles invisibles qui freinent l’accès des femmes aux postes les plus élevés.
+
+!retenir Des chiffres, un diagnostic, une notion par mesure. Et une question avant toutes les autres : que va devenir Tomasz ?
+# Le sac qui a vu plus de pays que Solal | 7
+
+Sur la table, un sac Ravel. Mme Delcourt le retourne. Coton d’Égypte, tissé en Italie, teint à Porto, cousu au Maroc, fermeture japonaise, étiquette de Valbrune. « Il a fait 14 000 kilomètres, calcule Solal. Moi, je suis allé une fois à Dijon. »
+
+## Un mot, quatre circulations
+
+La **mondialisation** est l’intégration croissante des économies par la circulation des **biens**, des **services**, des **capitaux** et de l’**information**. Les **personnes** circulent aussi, mais avec un passeport, un visa et de la patience.
+
+| Époque | Moteur | Ce qui voyage |
+| 1870 à 1914 | Vapeur, télégraphe, or | Matières premières, capitaux, migrants |
+| 1914 à 1945 | Guerres, protectionnisme | Presque plus rien |
+| 1945 à 1990 | Accords commerciaux, conteneurs | Produits finis entre pays riches |
+| 1990 à 2008 | Chine, internet, ouverture de l’Est | Des morceaux de produits |
+| Depuis 2008 | Services, données, prudence | Des lignes de code, moins de croissance des échanges |
+
+L’économiste Suzanne Berger rappelle que l’on avait déjà cru la mondialisation irréversible en 1913.
+
+## Les moteurs
+
+1. **La technique.** Le **conteneur**, inventé en 1956, a divisé le coût de chargement d’un navire par plus de trente. Une paire de chaussures traverse l’océan pour quelques dizaines de centimes.
+2. **Les règles.** Les droits de douane des pays riches sont passés d’environ 20 à 40 % après la guerre à moins de 5 % au début du siècle.
+3. **Les entreprises**, qui ont appris à découper leur production.
+4. **La finance**, libérée à partir des années 1980.
+
+? Quel moteur explique le mieux que l’on puisse réparer un programme français depuis Bangalore ?
++ L’internet, qui rend certains services échangeables
+~ Le conteneur
+~ La baisse du prix du blé
+> Des métiers que l’on croyait à l’abri voyagent désormais par un câble.
+
+## Où en est-on ?
+
+En 2025, le monde échange environ **26 000 milliards de dollars** de marchandises et **9 600 milliards** de services. Les services sont moins visibles, mais grandissent plus vite. En 2026, le commerce de marchandises progresserait d’environ 3,9 % en volume, porté en bonne partie par les équipements de l’intelligence artificielle.
+
+La part des échanges dans la production mondiale ne grandit plus depuis 2008. On a parlé de « **démondialisation** ». Le mot est trop fort. On parle plutôt de **ralentissement**, ou de **réorganisation** : on choisit davantage ses fournisseurs parmi ses amis.
+
+## Gagnants et perdants
+
+| Gagnent | Perdent |
+| Le consommateur : choix et prix | L’ouvrier dont l’usine déménage |
+| Des centaines de millions d’habitants d’Asie sortis de la pauvreté | Les régions spécialisées dans une seule industrie |
+| Les entreprises exportatrices et leurs salariés | Le climat, par le transport et les règles contournées |
+
+David **Autor** et ses collègues ont étudié le « choc chinois » aux États-Unis. Les gains sont répartis sur tous. Les pertes sont **concentrées** dans quelques villes, et elles durent plus de dix ans. C’est l’une des clés de la colère politique d’aujourd’hui.
+
+?! « La mondialisation est responsable de la désindustrialisation de la France. » Donnez deux arguments qui confirment et trois qui nuancent.
+> **Ce qui confirme.** Des productions intensives en main-d’œuvre, comme le textile, sont parties vers des pays à bas salaires. Des groupes français ont beaucoup investi à l’étranger : 7,4 millions de salariés y travaillent pour eux.
+> **Ce qui nuance. La productivité** : une usine moderne produit plus avec moins d’ouvriers, partout dans le monde. **L’externalisation** : le nettoyage et l’informatique d’une usine sont passés à des sociétés de services, sans que rien ne change sur place. **Les choix propres au pays** : l’Allemagne et l’Italie, soumises au même monde, ont mieux gardé leur industrie. Fiscalité, formation, dialogue social et gamme de produits ont compté.
+> **Conclusion.** La mondialisation accélère. Elle ne décide pas seule.
+
+= Mondialisation : Intégration croissante des économies par les échanges de biens, de services, de capitaux et d’informations.
+= Démondialisation : Recul durable des échanges internationaux par rapport à la production.
+
+!retenir Quatre choses circulent librement, les personnes beaucoup moins. Les gains sont partout, les pertes quelque part.
+
+# Les voisins d’abord | 7
+
+La Belgique est le premier client de bien des entreprises françaises. Pas parce que les Belges adorent la France plus que les Japonais. Parce qu’ils habitent à côté. Les économistes ont même une formule pour cela, empruntée à la pomme de Newton.
+
+## La gravité
+
+Le modèle de **gravité** dit que le commerce entre deux pays augmente avec leur **taille** et diminue avec leur **distance**. Il ne fonctionne presque trop bien. Une langue commune, une histoire commune ou une frontière commune ajoutent du commerce.
+
+## L’échelle de Balassa
+
+En 1961, Béla **Balassa** range les accords régionaux du plus léger au plus profond.
+
+| Marche | Ce que l’on ajoute | Exemple |
+| 1. Zone de libre-échange | Plus de droits de douane **entre** membres | Accord États-Unis, Mexique, Canada |
+| 2. Union douanière | Le même tarif envers les **autres** | Union européenne et Turquie, pour l’industrie |
+| 3. Marché commun | Circulation des travailleurs et des capitaux | Europe à partir de 1957, en projet |
+| 4. Union économique | Politiques et règles communes | Marché unique européen, 1993 |
+| 5. Union économique et monétaire | Une monnaie | Zone euro, 1999 |
+
+Une bizarrerie de la première marche : chaque pays garde son tarif extérieur. Une voiture chinoise pourrait entrer par le pays le moins cher, puis circuler. Il faut donc des **règles d’origine** : prouver où l’objet a vraiment été fabriqué.
+
+? Le Royaume-Uni a quitté l’Union européenne et signé un accord sans droits de douane. À quelle marche se trouve-t-il avec elle ?
++ À la première : une zone de libre-échange
+~ À la troisième
+~ À la cinquième
+> Pas de droits, mais des contrôles, des formulaires et des règles d’origine. Le commerce en a souffert.
+
+## Créer ou détourner ?
+
+Jacob **Viner** a posé la bonne question en 1950.
+
+- **Création de commerce** : on achète enfin au voisin efficace ce que l’on produisait mal chez soi. Gain.
+- **Détournement de commerce** : on abandonne un fournisseur lointain **meilleur** pour un voisin moins bon, seulement parce qu’il ne paie plus de droits. Perte.
+
+!exemple [Le miel de Miellande] Produire un pot coûte 12 € chez soi, 10 € chez le voisin, 8 € chez un pays lointain. Droit de douane : 50 %. Prix payés : 12, 15 et 12 €. À égalité, on produit chez soi. Un accord supprime le droit pour le **voisin** : son pot vaut 10 €. On achète chez lui, et l’on gagne 2 €. C’est une création. Mais si le droit de départ avait été de 20 % : 12, 12 et 9,60 €. On achetait loin. Avec l’accord, le voisin vend 10 €, et le lointain toujours 9,60 €. On reste loin. À 30 % : lointain 10,40 €, voisin 10 €. On passe au voisin, moins efficace : c’est un **détournement**.
+
+## Les pôles
+
+Trois régions dominent : l’**Amérique du Nord**, l’**Europe** et l’**Asie de l’Est**. L’Europe est la plus intégrée : environ 60 % de son commerce de biens se fait entre membres. L’Asie a signé en 2020 le RCEP, le plus grand accord du monde par la population. L’accord entre l’Union et le **Mercosur** s’applique à titre provisoire depuis le 1er mai 2026, après vingt-cinq ans de discussions.
+
+La Chine est devenue le premier exportateur de marchandises. Les **BRICS** se sont élargis. Le centre de gravité glisse vers l’est et vers le sud.
+
+?! L’accord entre l’Union et le Mercosur divise les éleveurs français et les fabricants de machines. Analysez-le avec quatre notions : avantage de chacun, création ou détournement, externalités, gagnants et perdants.
+> **Avantage de chacun.** Le Mercosur produit de la viande et du soja à faible coût. L’Union est forte en machines, médicaments et vins.
+> **Création ou détournement.** Il y a création quand des machines européennes remplacent des machines locales plus chères. Il peut y avoir détournement si elles remplacent des machines japonaises moins chères avant droits.
+> **Externalités.** La déforestation et l’usage de pesticides interdits en Europe sont des coûts qui n’apparaissent pas dans le prix. L’accord contient des engagements ; tout dépend du contrôle.
+> **Gagnants et perdants.** Gagnent les industriels, les viticulteurs, les consommateurs. Perdent des éleveurs déjà fragiles. Les quotas limitent les volumes, et une compensation peut aider l’accord à être accepté.
+
+= Modèle de gravité : Idée que deux pays commercent d’autant plus qu’ils sont grands et proches.
+= Union douanière : Zone sans droits de douane internes et avec un tarif extérieur commun.
+= Règle d’origine : Règle qui détermine le pays de fabrication d’un produit.
+= Création de commerce : Remplacement d’une production nationale chère par des importations moins chères.
+= Détournement de commerce : Remplacement d’un fournisseur efficace par un membre de la zone, moins efficace.
+
+!retenir On commerce d’abord avec ses voisins. Cinq marches, de la porte ouverte à la monnaie commune. Et l’on se demande toujours : création, ou détournement ?
+
+# Le grand livre du pays | 7
+
+Chez Karima, un cahier : ce qui entre, ce qui sort. La Banque de France tient le même pour 69 millions de personnes. La baguette d’un touriste coréen y figure. Les dividendes d’une usine au Brésil aussi. Et une ligne au bas de la page s’appelle, avec une grande franchise, « erreurs et omissions ».
+
+## Le compte courant
+
+| France, 2025, en milliards d’euros | Solde |
+| **Biens** | − 58,0 |
+| **Services**, dont voyages + 20,0 | + 45,4 |
+| **Revenus primaires** : salaires des frontaliers, dividendes, intérêts | + 51,0 |
+| **Revenus secondaires** : dons, transferts des migrants, budget européen | − 50,0 |
+| **Compte courant** | **− 11,6** |
+
+Lecture : la France vend moins de marchandises qu’elle n’en achète. Elle se rattrape avec les touristes, les assurances, le transport, et avec les revenus de ses groupes à l’étranger. Le solde courant est de −0,4 % du PIB : presque l’équilibre.
+
+? Un salarié habite Metz et travaille à Luxembourg. Où son salaire apparaît-il dans la balance française ?
++ En revenus primaires, avec un signe plus
+~ En exportation de biens
+~ Nulle part
+> C’est un revenu du travail reçu de l’étranger. Il améliore le solde courant de la France.
+
+## Le reste du cahier
+
+- Le **compte de capital**, tout petit : aides à l’investissement, brevets.
+- Le **compte financier** : investissements directs, achats d’actions et d’obligations, prêts, réserves de la banque centrale.
+
+La règle d’or de la comptabilité s’applique : le total est **toujours nul**. Un pays qui dépense plus qu’il ne gagne doit **emprunter** à l’étranger ou lui **vendre** quelque chose. Un déficit courant a donc pour miroir une entrée de capitaux.
+
+Année après année, ces entrées s’accumulent. La **position extérieure** de la France est de **−885,4 milliards d’euros**, près de 30 % du PIB : les étrangers possèdent plus chez nous que nous chez eux.
+
+## Trois ratios utiles
+
+| Ratio | Calcul | Ce qu’il dit |
+| **Taux d’ouverture** | ((X + M) ÷ 2) ÷ PIB | L’importance des échanges |
+| **Taux de couverture** | X ÷ M × 100 | Au-dessus de 100 : excédent |
+| **Taux de pénétration** | M ÷ (PIB − X + M) | Part du marché intérieur servie par l’étranger |
+
+Pour la France en 2025 : X = 1 009,4 et M = 1 023,8 (biens et services).
+
+- Ouverture : 1 016,6 ÷ 2 991,1 = **34 %**.
+- Couverture : 1 009,4 ÷ 1 023,8 = **98,6 %**.
+- Pénétration : 1 023,8 ÷ 3 005,5 = **34,1 %**.
+
+!luxembourg Le Luxembourg exporte pour environ **191 % de son PIB**. Impossible ? Non : les exportations se comptent en valeur **totale**, le PIB en valeur **ajoutée**. Des services financiers achetés à Londres et revendus à Milan passent par Luxembourg. C’est l’une des économies les plus ouvertes du monde.
+
+!attention Un déficit commercial est-il mauvais ? Pas toujours. Une jeune économie importe des machines pour grandir. Et un excédent peut signaler une demande intérieure trop faible, comme en Allemagne pendant des années.
+
+?! Exportations de biens 420, importations de biens 465 ; exportations de services 180, importations 150 ; revenus primaires reçus 90, versés 70 ; revenus secondaires reçus 10, versés 28 ; PIB 1 500. 1. Calculez chaque solde et le compte courant en pourcentage du PIB. 2. Calculez les taux d’ouverture et de couverture, biens et services réunis. 3. Commentez en trois phrases.
+> **1.** Biens −45, services +30, revenus primaires +20, revenus secondaires −18. Compte courant : −13, soit −0,9 % du PIB.
+> **2.** X = 600, M = 615. Ouverture : 607,5 ÷ 1 500 = 40,5 %. Couverture : 97,6 %.
+> **3.** Le pays est assez ouvert et presque équilibré. Son industrie vend moins qu’il n’achète, mais ses services et ses placements compensent. Le petit déficit courant devra être financé par des capitaux étrangers.
+
+= Balance des paiements : Document qui enregistre toutes les opérations entre un pays et le reste du monde pendant une période.
+= Compte courant : Partie de la balance des paiements qui réunit biens, services et revenus.
+= Taux de couverture : Exportations divisées par importations, en pourcentage.
+= Taux d’ouverture : Moyenne des exportations et des importations, rapportée au PIB.
+= Position extérieure : Différence entre ce qu’un pays possède à l’étranger et ce que les étrangers possèdent chez lui.
+
+!retenir Des biens en déficit, des services et des revenus en excédent : c’est la France. Et ce qui manque d’un côté se finance toujours de l’autre.
+
+# Une maison mère, cinquante-huit mille filles | 7
+
+Ravel possède un atelier à Porto. Avec 180 salariés, c’est une firme multinationale. « Comme les géants du téléphone ? » s’étonne Tomasz. « La même espèce, répond Mme Delcourt. Pas la même taille. Un chat et un tigre ont aussi les mêmes moustaches. »
+
+## Les mots
+
+- Une **firme multinationale** (FMN) produit dans plusieurs pays au moyen de **filiales** qu’elle contrôle.
+- Un **investissement direct à l’étranger** (IDE) est l’achat ou la création d’une entreprise dans un autre pays pour y exercer une **influence durable**. Le seuil statistique est de **10 %** du capital.
+- En dessous, c’est un **investissement de portefeuille** : on place son argent, on ne dirige pas.
+
+| France, 2024 | |
+| Firmes multinationales françaises | 7 334 |
+| Filiales à l’étranger | 58 500 |
+| Salariés à l’étranger | 7,4 millions, soit 56 % de leurs effectifs |
+| Salariés en France d’entreprises sous contrôle étranger | 2,3 millions, 13 % des salariés du champ étudié |
+
+On installe parfois la France dans le rôle de victime. Elle est l’un des pays les plus **actifs** du monde dans cet exercice.
+
+? Un fonds américain achète 4 % d’un groupe français en Bourse. S’agit-il d’un IDE ?
++ Non, c’est un investissement de portefeuille
+~ Oui, car il est étranger
+~ Oui, à partir de 1 %
+> Sous 10 %, on considère que l’acheteur cherche un rendement, pas une influence durable.
+
+## Pourquoi aller là-bas ?
+
+%matrice Quatre raisons de s’installer à l’étranger : Marché = Être près des clients et contourner les droits de douane > Coûts = Produire moins cher > Ressources = Accéder à une matière, un savoir > Stratégie = Suivre un client, gêner un rival
+
+La première raison est la plus fréquente, et de loin. La plupart des IDE se font **entre pays riches**. L’usine Toyota de Valenciennes sert des clients européens. Le bas salaire n’explique qu’une partie de l’histoire.
+
+## Le paradigme de Dunning
+
+John **Dunning** (1976) rassemble trois conditions, le modèle **OLI**.
+
+| Lettre | Question | Exemple Ravel |
+| **O**, avantage propre | Que savons-nous faire de mieux ? | Une marque et un dessin de sac |
+| **L**, avantage du lieu | Pourquoi là ? | Des couturiers formés à Porto |
+| **I**, avantage de garder en interne | Pourquoi ne pas confier à un sous-traitant ? | Protéger la qualité et les dessins |
+
+- O seulement : on vend une **licence**.
+- O et I : on **exporte**.
+- O, L et I : on **s’installe**.
+
+## Un bienfait ou un danger ?
+
+| Pour le pays d’accueil | Contre |
+| Emplois, salaires souvent plus élevés | Dépendance envers une décision prise ailleurs |
+| Techniques et méthodes nouvelles | Concurrence pour les entreprises locales |
+| Recettes d’impôts | Bénéfices déplacés vers des pays à faible impôt |
+
+Le dernier point est technique et vaut des milliards. Une filiale française achète une licence de marque très chère à une filiale installée dans un pays à impôt faible. Le bénéfice s’envole. Ces prix internes sont des **prix de transfert**. Depuis 2024, l’Union applique un impôt **minimal de 15 %** aux grands groupes, issu d’un accord mondial.
+
+?! Appliquez OLI à ces trois cas et indiquez la forme choisie : 1. une marque de glaces au goût secret, produit fragile à transporter, recette facile à copier ; 2. un fabricant de montres de luxe dont les clients exigent la fabrication suisse ; 3. un inventeur d’un procédé de peinture, petite entreprise sans argent, brevet solide.
+> **1. Installation (IDE).** O : le goût. L : il faut produire près des clients. I : la recette serait copiée par un sous-traitant.
+> **2. Exportation.** O : la marque et le savoir-faire. I : on garde tout. Pas de L à l’étranger : le lieu fait partie du produit.
+> **3. Licence.** O : le procédé. Le brevet protège contre la copie, donc pas besoin de I. Pas d’argent pour s’installer.
+
+= Firme multinationale : Entreprise qui contrôle des filiales de production dans plusieurs pays.
+= Investissement direct à l’étranger : Prise de contrôle ou d’influence durable sur une entreprise d’un autre pays, à partir de 10 % du capital.
+= Paradigme OLI : Modèle de Dunning : avantage propre, avantage du lieu, avantage de garder l’activité en interne.
+= Prix de transfert : Prix facturé entre deux sociétés d’un même groupe.
+
+!retenir Un avantage, un lieu, une raison de garder pour soi. Trois oui, et l’on construit une usine.
+
+# Assemblé partout | 7
+
+Une fermeture à glissière manque à Tanger. Elle devait arriver d’Osaka. Le bateau attend devant un canal. À Valbrune, 4 000 sacs sont prêts, ouverts. « On pourrait les vendre comme paniers », propose Tomasz. Le directeur découvre que sa chaîne vaut son plus petit maillon.
+
+## Découper la production
+
+La **division internationale du processus productif** : on ne se spécialise plus dans des produits, mais dans des **étapes**.
+
+%courbes Le sourire de la valeur, dessin de principe :: valeur ajoutée, indice
+| Étape, de l’idée au client | Valeur ajoutée |
+| 1 | 90 |
+| 2 | 70 |
+| 3 | 40 |
+| 4 | 25 |
+| 5 | 40 |
+| 6 | 70 |
+| 7 | 90 |
+! 4 :: assemblage
+
+Les étapes 1 et 2 sont la recherche et la conception, la 4 l’assemblage, les 6 et 7 la marque et le service. La valeur est aux deux bouts, comme les coins d’un sourire. Chaque pays rêve de **remonter** la courbe. La Corée du Sud, puis la Chine, l’ont fait en une génération.
+
+## Le commerce en trompe-l’œil
+
+Un téléphone vendu 1 000 $ est assemblé en Chine. La douane américaine note : importation de 500 $ depuis la Chine. Mais la Chine n’y a ajouté qu’une petite part. Les puces viennent de Taïwan, l’écran de Corée, le logiciel de Californie. L’OCDE et l’OMC calculent donc un commerce **en valeur ajoutée**. Le déficit américain envers la Chine y est plus petit d’un tiers environ.
+
+? Pourquoi un droit de douane sur l’acier peut-il gêner les exportations de voitures du pays qui l’impose ?
++ Ses usines paient leur acier plus cher et perdent en compétitivité
+~ Les voitures sont interdites d’acier
+~ Il n’y a aucun lien
+> Dans une chaîne mondiale, taxer une importation revient souvent à taxer ses propres exportations.
+
+## Trois secousses
+
+1. **2020** : masques, médicaments, puces. On découvre que des produits vitaux dépendent d’un seul pays.
+2. **2021 et 2024** : canal de Suez bloqué par un navire, puis attaques en mer Rouge et détour par l’Afrique.
+3. **2022 et après** : guerre en Ukraine, énergie, tensions entre Washington et Pékin sur les semi-conducteurs.
+
+Les entreprises passent du « **juste à temps** » au « **juste au cas où** ».
+
+| Stratégie | Avantage | Coût |
+| **Diversifier** les fournisseurs | Moins de dépendance | Moins de volumes, plus de gestion |
+| **Rapprocher** la production | Délais courts | Salaires plus élevés |
+| Produire chez des **pays amis** | Moins de risque politique | Moins de choix |
+| **Relocaliser** chez soi | Contrôle, emplois | Souvent cher ; usine très automatisée |
+| Garder des **stocks** | Simple | Argent immobilisé |
+
+L’Union a voté des textes pour produire plus de **puces**, de **batteries** et de **matières critiques**. On parle d’**autonomie stratégique ouverte**. Les relocalisations réelles restent peu nombreuses, et créent moins d’emplois que celles que les communiqués annoncent.
+
+?! Ravel hésite : fermeture japonaise à 0,60 €, livrée en 60 jours, risque de rupture de 5 % par an ; fermeture portugaise à 0,85 €, livrée en 6 jours, risque de 1 %. Il produit 99 000 sacs par an. Une rupture coûte 400 000 €. 1. Comparez les coûts totaux attendus. 2. Proposez une solution mixte.
+> **1.** Japon : 99 000 × 0,60 = 59 400 €, plus un risque de 5 % × 400 000 = 20 000 €. Total : 79 400 €. Portugal : 99 000 × 0,85 = 84 150 €, plus 1 % × 400 000 = 4 000 €. Total : 88 150 €. Le Japon reste un peu moins cher **en moyenne**.
+> **2. Solution mixte.** Acheter 70 % au Japon et 30 % au Portugal, avec un petit stock de sécurité. En cas de rupture, le fournisseur portugais augmente ses livraisons. Le surcoût, 99 000 × 30 % × 0,25 = 7 425 € par an, est une **assurance**. Et 400 000 € d’un seul coup pourraient couler l’entreprise : la moyenne ne dit pas tout.
+
+= Chaîne de valeur mondiale : Ensemble des étapes de production d’un bien, réparties entre plusieurs pays.
+= Division internationale du processus productif : Spécialisation des pays dans des étapes de fabrication, et non dans des produits.
+= Commerce en valeur ajoutée : Mesure des échanges qui ne compte que la valeur créée dans chaque pays.
+= Relocalisation : Retour dans le pays d’origine d’une production partie à l’étranger.
+
+!retenir On n’échange plus des objets, mais des étapes. La valeur sourit aux deux bouts, et la solidité dépend du plus petit maillon.
+
+# Le Portugais et l’Anglais | 7
+
+Karima fait 20 gaufres à l’heure, ou 10 crêpes. Solal, moins doué, fait 6 gaufres ou 5 crêpes. Karima le bat partout. Doit-elle tout faire seule ? « Évidemment », dit-elle. « Évidemment non », répond David Ricardo depuis 1817.
+
+## Smith : l’avantage absolu
+
+Adam **Smith** : chacun fait ce qu’il sait faire **mieux** que les autres, et l’on échange. Le problème : un pays moins bon partout n’aurait rien à vendre.
+
+## Ricardo : l’avantage comparatif
+
+**Ricardo** regarde le **renoncement**. Reprenons son exemple, en heures de travail nécessaires pour une unité.
+
+| | Drap | Vin |
+| Angleterre | 100 | 120 |
+| Portugal | 90 | 80 |
+
+Le Portugal est meilleur partout. Mais regardons ce que coûte **une unité de vin** en drap non produit :
+
+- Angleterre : 120 ÷ 100 = **1,20 drap**.
+- Portugal : 80 ÷ 90 = **0,89 drap**.
+
+Le vin est relativement moins cher au Portugal. Et pour le drap, c’est l’inverse : 0,83 vin en Angleterre, 1,13 au Portugal. Chacun se spécialise là où il **renonce au moins**.
+
+%flux Le gain, pas à pas : Le Portugal quitte le drap et fait deux vins, 160 heures au lieu de 170 > L’Angleterre quitte le vin et fait deux draps, 200 heures au lieu de 220 > On échange un vin contre un drap > Chacun a la même chose qu’avant > 30 heures sont libres
+
+? Dans quelles limites le prix du vin, exprimé en drap, doit-il se situer pour que les deux y gagnent ?
++ Entre 0,89 et 1,20 drap
+~ Au-dessus de 2 draps
+~ Exactement à 1
+> En dessous de 0,89, le Portugal préfère produire son drap. Au-dessus de 1,20, l’Angleterre préfère produire son vin. Entre les deux, on négocie : ce sont les **termes de l’échange**.
+
+## Et Karima ?
+
+Une crêpe lui coûte 2 gaufres. À Solal, elle coûte 1,2 gaufre. Solal fait donc les crêpes. Une avocate qui tape plus vite que son assistant a quand même intérêt à lui confier la frappe : son heure de conseil vaut trop cher.
+
+## Les limites du beau raisonnement
+
+- On ne passe pas de tisserand à vigneron en une nuit.
+- Le modèle ignore le transport, les capitaux qui voyagent et la pollution.
+- Se spécialiser dans un produit dont le prix baisse, c’est rester pauvre avec méthode. Prebisch et Singer ont observé cette **dégradation des termes de l’échange** pour des matières premières.
+- L’avantage n’est pas un don du ciel. Il se **construit** : la Corée du Sud n’est pas née avec des usines de puces.
+- Le gain est **global**. Rien ne garantit que les perdants soient dédommagés.
+
+?! Pays A : 4 heures pour une table, 2 heures pour une lampe. Pays B : 9 heures pour une table, 3 heures pour une lampe. 1. Qui a l’avantage absolu ? 2. Calculez les coûts d’opportunité. 3. Qui se spécialise dans quoi ? 4. Pour quel prix de la table, en lampes, l’échange profite-t-il aux deux ?
+> **1.** A, dans les deux produits.
+> **2.** Une table coûte 2 lampes en A et 3 lampes en B. Une lampe coûte 0,5 table en A et 0,33 table en B.
+> **3.** A fait des tables, B fait des lampes.
+> **4.** Entre 2 et 3 lampes par table. À 2,5, A obtient 2,5 lampes au lieu de 2 pour chaque table, et B paie 2,5 lampes au lieu de 3.
+
+= Avantage absolu : Capacité à produire un bien avec moins de ressources qu’un autre pays.
+= Avantage comparatif : Capacité à produire un bien en renonçant à moins d’autres biens qu’un autre pays.
+= Termes de l’échange : Rapport entre le prix des exportations et celui des importations.
+
+!retenir La question n’est pas « qui est le meilleur ? », mais « qui renonce au moins ? ». Même le champion a intérêt à échanger.
+
+# Pourquoi la France vend des voitures à l’Allemagne | 7
+
+Sur l’autoroute de Strasbourg, un camion de voitures françaises part vers l’Allemagne. Un camion de voitures allemandes arrive en France. Les chauffeurs se saluent. Ricardo, sur le pont, tourne la tête à droite, à gauche, et range son cahier.
+
+## Heckscher, Ohlin et Samuelson
+
+La théorie **HOS** prolonge Ricardo. Un pays exporte ce qui utilise beaucoup de ce qu’il a **en abondance**.
+
+| Dotation | Exportation attendue |
+| Beaucoup de terres | Blé, viande |
+| Beaucoup de main-d’œuvre | Vêtements |
+| Beaucoup de capital et de diplômés | Avions, médicaments |
+
+Deux conséquences importantes :
+
+- Les revenus des facteurs se **rapprochent** entre pays. L’ouvrier du pays pauvre gagne plus.
+- Dans le pays riche, le facteur **rare** perd. **Stolper** et **Samuelson** ont démontré en 1941 que le travail peu qualifié peut y perdre durablement. L’économie avait donc prévu le problème.
+
+En 1953, Wassily **Leontief** teste la théorie. Surprise : les États-Unis, riches en machines, exportent des produits qui utilisent beaucoup de **travail**. C’est le **paradoxe de Leontief**. L’explication : du travail très **qualifié**. Il fallait distinguer les bras et les diplômes.
+
+## Le commerce entre semblables
+
+Plus de la moitié du commerce entre pays riches porte sur des produits **similaires**. On parle de commerce **intrabranche**. Trois idées l’expliquent.
+
+1. **Bernard Lassudrie-Duchêne** : la **demande de différence**. Certains Français veulent une allemande, certains Allemands une française.
+2. **Staffan Linder** : on exporte d’abord ce que l’on a conçu pour ses propres clients. Des pays aux goûts et aux revenus proches échangent beaucoup.
+3. **Paul Krugman**, prix Nobel 2008 : les **économies d’échelle**. Avec un grand marché, on produit moins cher **et** on offre plus de variétés.
+
+!exemple [Les modèles de Krugman] Deux pays fermés produisent chacun 5 modèles à 100 000 exemplaires. Ils s’ouvrent. Chacun garde 3 modèles, à 170 000 exemplaires environ. Le coût baisse. Et chaque client a le choix entre 6 modèles au lieu de 5.
+
+? Que gagne le consommateur, selon Krugman, à l’échange entre pays semblables ?
++ Des prix plus bas et plus de variétés
+~ Des salaires doublés
+~ Rien
+> Pas besoin d’être différents pour gagner à échanger. Il suffit de fabriquer en grand et d’aimer le choix.
+
+## Raymond Vernon et la vie des produits
+
+En 1966, **Vernon** suit un produit : inventé aux États-Unis, exporté en Europe, puis fabriqué en Europe, puis dans les pays à bas salaires, et enfin importé aux États-Unis. Le téléviseur a suivi ce chemin. Le téléphone aussi. L’avantage appartient à qui invente le **suivant**.
+
+## Depuis 2003 : les entreprises
+
+Marc **Melitz** remarque que, dans un même secteur, seules les **meilleures** entreprises exportent. L’ouverture fait grandir les plus productives et fermer les autres. La productivité moyenne augmente. En France, quelques centaines d’entreprises réalisent la majorité des exportations.
+
+| Théorie | Explique bien… | Explique mal… |
+| Ricardo | Pourquoi même un pays faible exporte | Les échanges entre semblables |
+| HOS | Nord et Sud, inégalités internes | L’Allemagne et la France |
+| Krugman, Lassudrie-Duchêne | Voitures contre voitures | Le cacao contre les avions |
+| Melitz | Qui exporte, dans un secteur | Pourquoi tel secteur, dans tel pays |
+
+?! Choisissez la meilleure théorie et justifiez : 1. la Côte d’Ivoire vend du cacao et achète des camions ; 2. l’Italie vend des chaussures à la France, qui lui vend des chaussures ; 3. le Vietnam exporte des vêtements ; 4. un constructeur européen fabrique un seul modèle par usine pour tout le continent ; 5. après un accord commercial, les petites menuiseries ferment et les deux plus grandes doublent.
+> **1. Ricardo ou HOS** : climat et terres d’un côté, capital de l’autre.
+> **2. Lassudrie-Duchêne** : demande de différence, commerce intrabranche.
+> **3. HOS** : main-d’œuvre abondante.
+> **4. Krugman** : économies d’échelle sur un grand marché.
+> **5. Melitz** : l’ouverture sélectionne les entreprises les plus productives.
+
+= Théorème HOS : Idée qu’un pays exporte les biens qui utilisent beaucoup de son facteur le plus abondant.
+= Paradoxe de Leontief : Constat que les États-Unis exportaient des biens riches en travail, alors que le capital y était abondant.
+= Commerce intrabranche : Échange entre pays de produits d’une même catégorie.
+= Demande de différence : Goût des consommateurs pour une variété étrangère d’un même produit.
+
+!retenir On échange parce que l’on est différent, ou parce que l’on se ressemble et que l’on aime choisir. Deux camions, deux théories.
+# Le parapluie et l’éponge | 7
+
+Il pleut sur les fabricants de parapluies : des importations deux fois moins chères. L’un demande un toit. L’autre demande une éponge. Le maire voudrait bien donner les deux. Mme Delcourt demande une seule chose : « Pour combien de temps ? »
+
+## La panoplie
+
+| Outil | Principe | Visible ? |
+| **Droit de douane** | Taxe à l’entrée | Oui |
+| **Quota** | Quantité maximale | Oui |
+| **Subvention** | Aider le producteur national | Un peu |
+| **Norme** | Exigence technique, sanitaire | Souvent invisible |
+| **Marchés publics réservés** | « Achetez national » | Un peu |
+| **Monnaie faible** | Tout devient moins cher à l’étranger | Pas vraiment |
+
+Une norme peut protéger la santé **ou** protéger un producteur. Souvent les deux. C’est ce qui rend les disputes si longues.
+
+## Les grands avocats de la protection
+
+| Auteur | Argument | Condition |
+| Friedrich **List**, 1841 | L’industrie **naissante** a besoin de grandir avant d’affronter les géants | Le parapluie doit être **temporaire** |
+| Nicholas **Kaldor** | L’industrie **vieillissante** a besoin de temps pour se reconvertir | Idem |
+| Paul **Krugman**, années 1980 | Dans un secteur à deux géants, une aide peut faire gagner le nôtre : **politique commerciale stratégique** | Une information parfaite, rarement disponible |
+| Samir **Amin** | L’échange inégal maintient la **périphérie** dans la dépendance du **centre** | Une rupture, difficile à vivre seul |
+
+La Corée et la Chine ont protégé, avec des objectifs d’exportation stricts : l’entreprise qui n’exportait pas perdait son aide. En Amérique latine, bien des industries protégées sont restées des « bébés » de quarante ans.
+
+? Quel est le principal danger d’une protection de l’industrie naissante ?
++ Qu’elle ne s’arrête jamais, et que l’entreprise n’apprenne pas à se passer d’aide
+~ Que l’entreprise grandisse trop vite
+~ Que les consommateurs paient moins cher
+> List le disait lui-même : le but est d’arriver au libre-échange, plus tard, avec des forces égales.
+
+## Les avocats de l’ouverture
+
+- Les **consommateurs** paient toute protection.
+- Le pays visé **riposte**. En 1930, une loi américaine relève les droits de douane. Le commerce mondial s’effondre des deux tiers en quatre ans, avec la crise.
+- La protection encourage le **lobby** plutôt que l’innovation.
+- Les usines qui **utilisent** le produit protégé souffrent. Aux États-Unis, l’acier emploie peu de monde, et les usines qui consomment de l’acier, des dizaines de fois plus.
+
+## Airbus et Boeing, l’exemple de Krugman
+
+Un marché assez grand pour un seul avion géant. Gains, en milliards, si chacun produit ou non.
+
+| | Airbus produit | Airbus renonce |
+| Boeing produit | −1 et −1 | 10 et 0 |
+| Boeing renonce | 0 et 10 | 0 et 0 |
+
+Sans aide, le premier arrivé garde tout. Si l’Europe promet une subvention de 2 à Airbus, il produira **quoi que fasse** Boeing. Boeing le comprend et renonce. Avec 2 d’aide, l’Europe gagne 10. Magnifique ! Sauf si les États-Unis font la même chose. Alors tous deux perdent, et les contribuables aussi. Les deux continents se sont accusés de cela pendant dix-sept ans devant l’OMC, avant de signer une trêve en 2021.
+
+?! Un fabricant français de vélos électriques demande un droit de douane de 40 % sur les vélos étrangers. Vous êtes au ministère. Rédigez une note de dix lignes : deux arguments pour, trois contre, une recommandation.
+> **Pour.** La filière est jeune : une protection courte peut lui permettre d’atteindre une taille suffisante (List). Si les vélos importés sont vendus sous leur coût grâce à des subventions, corriger l’injustice est légitime et prévu par les règles.
+> **Contre.** Le client paierait plus cher et achèterait moins de vélos, alors que le vélo réduit la pollution. Nos assembleurs importent moteurs et batteries : une riposte ou une taxe élargie les toucherait. La politique commerciale relève de l’Union, pas de la France seule.
+> **Recommandation.** Demander à la Commission une enquête **antidumping**. Si elle est concluante, un droit limité à l’écart constaté et à cinq ans. En parallèle, aider l’innovation et la formation, sous condition de résultats.
+
+= Protectionnisme : Politique qui limite les importations pour favoriser les producteurs nationaux.
+= Protectionnisme éducateur : Protection temporaire d’une industrie naissante, défendue par Friedrich List.
+= Obstacle non tarifaire : Règle ou pratique, autre qu’un droit de douane, qui freine les importations.
+= Dumping : Vente à l’étranger à un prix inférieur au coût ou au prix pratiqué chez soi.
+
+!retenir Un parapluie peut aider à passer l’orage. S’il devient un toit, on n’apprend plus à nager. Demandez toujours la date de fin.
+
+# Qui paie le droit de douane ? | 7
+
+« Ce sont les étrangers qui paieront ! » promet un président. Le conteneur arrive au port. Un importateur sort sa carte bancaire : il est américain. Il se tourne vers son client : américain aussi. Quelque part, un exportateur étranger baisse un peu son prix. Faisons les comptes.
+
+## Suivre l’argent
+
+Un sac étranger arrive à 100 €. On ajoute 20 % de droit. Trois personnes peuvent porter les 20 € :
+
+- le **client** : prix final à 120 € ;
+- l’**importateur** : il réduit sa marge ;
+- l’**exportateur** : il baisse son prix à 90 €, par exemple.
+
+Les études sur les droits américains de 2018 et 2019 ont trouvé que les **Américains** avaient supporté presque tout. Celles de 2025 vont dans le même sens, avec un partage entre importateurs et clients.
+
+## Le dessin complet
+
+Prenons un pays où l’on achète des chaises. Sans droit, le prix mondial est de 40 €. Avec un droit de 25 %, il passe à 50 €.
+
+| | À 40 € | À 50 € |
+| Achetées | 1 000 | 800 |
+| Produites dans le pays | 300 | 450 |
+| **Importées** | **700** | **350** |
+
+| Qui ? | Effet | Calcul |
+| Clients | Perdent **9 000 €** | 10 × (1 000 + 800) ÷ 2 |
+| Producteurs nationaux | Gagnent **3 750 €** | 10 × (300 + 450) ÷ 2 |
+| État | Reçoit **3 500 €** | 10 × 350 |
+| **Pays entier** | Perd **1 750 €** | 9 000 − 3 750 − 3 500 |
+
+Les 1 750 € sont une **perte sèche**. Une partie vient de chaises fabriquées trop cher, l’autre de chaises que l’on n’a plus achetées.
+
+? Pourquoi les producteurs de chaises obtiennent-ils souvent gain de cause, malgré la perte globale ?
++ Leur gain est concentré et visible, la perte des clients est dispersée et invisible
+~ Ils sont plus nombreux que les clients
+~ Les clients adorent payer
+> Dix fabricants gagnent 375 € chacun et vont voir le ministre. Huit cents clients perdent environ 11 € et ne vont voir personne.
+
+## 2025 et 2026, la tempête
+
+%flux Un an de droits de douane : Avril 2025, hausse générale aux États-Unis > Ripostes et négociations > Juillet 2025, accord avec l’Union, plafond de 15 % > Février 2026, la Cour suprême annule la base juridique > D’autres droits les remplacent
+
+Résultat : le taux moyen américain est passé de moins de 3 % à un niveau que l’on n’avait plus vu depuis les années 1930. Le commerce mondial n’a **pas** disparu. Il a changé de chemin : moins de Chine vers les États-Unis, plus de Chine vers l’Asie et l’Europe, plus de Vietnam et de Mexique vers les États-Unis. Beaucoup d’entreprises avaient aussi stocké en avance.
+
+La plus grande victime n’est peut-être pas le commerce, mais la **prévision**. Quand la règle change trois fois par an, on ne construit pas d’usine, nulle part.
+
+?! Reprenez les chaises. Le pays exportateur baisse son prix de 40 à 37 € pour garder ses clients. Le droit de 25 % s’applique. 1. Quel est le nouveau prix payé ? 2. Quelle part du droit supporte l’exportateur ? 3. Un journaliste écrit : « Le droit de douane est payé à 100 % par les consommateurs. » Est-ce exact ici ?
+> **1.** 37 × 1,25 = 46,25 €.
+> **2.** Le droit vaut 9,25 €. Le client paie 6,25 € de plus qu’avant, soit 68 %. L’exportateur a baissé son prix de 3 €, soit 32 %.
+> **3.** Non. Il est payé aux deux tiers environ par les clients. Le partage dépend des **élasticités** : plus l’exportateur a besoin de ce marché, plus il fait d’efforts. Un grand pays peut donc faire porter une partie du droit aux autres. Un petit pays, non.
+
+= Incidence du droit de douane : Répartition de la charge d’un droit entre acheteurs, importateurs et exportateurs.
+= Mesure de rétorsion : Réponse d’un pays à une barrière commerciale imposée par un autre.
+
+!retenir Un droit de douane est un impôt. Il est payé surtout par ceux qui achètent, il profite à quelques producteurs, et il se paie une seconde fois avec la riposte.
+
+# Bien vendre et bien recevoir | 7
+
+Un acheteur allemand compare deux sacs. L’espagnol coûte 60 €, le français 78 €. Il hésite, tire sur une couture, demande si l’on peut réparer. Il prend le français. Le directeur de Ravel vient de comprendre un mot que les politiques répètent sans cesse.
+
+## Deux compétitivités
+
+- **Compétitivité-prix** : je vends **moins cher**. Elle dépend des salaires, de la productivité, de l’énergie, des impôts et du taux de change.
+- **Compétitivité hors prix** (ou structurelle) : je vends **mieux**. Qualité, innovation, délais, service, image.
+
+L’outil le plus suivi est le **coût salarial unitaire** : le coût du travail **par unité produite**.
+
+!exemple [Salaire élevé, coût faible] Usine A : 30 € de l’heure, 6 sacs par heure, soit 5 € par sac. Usine B : 12 € de l’heure, 2 sacs par heure, soit 6 € par sac. L’usine aux salaires élevés est la moins chère. Ce n’est pas le salaire qui compte seul, c’est le salaire **divisé** par la productivité.
+
+? Les salaires augmentent de 4 %, la productivité de 1 %. Que devient le coût salarial unitaire ?
++ Il augmente d’environ 3 %
+~ Il baisse de 1 %
+~ Il augmente de 5 %
+> 1,04 ÷ 1,01 = 1,0297. Si le voisin fait 2 % et 2 %, son coût ne bouge pas : l’écart se creuse chaque année.
+
+## Le cas français
+
+La part de la France dans les exportations de la zone euro a reculé depuis 2000. Les explications :
+
+| Suspect | Fait |
+| Coût | Écart avec l’Allemagne creusé dans les années 2000, puis réduit par les allègements |
+| **Gamme** | Produits de qualité moyenne à des prix élevés, sauf dans quelques secteurs |
+| Taille | Peu d’entreprises moyennes exportatrices |
+| Implantation | Les groupes français produisent davantage **à l’étranger** au lieu d’exporter |
+
+La France brille dans l’aéronautique, le luxe, la pharmacie, les vins et l’agroalimentaire. Le tourisme rapporte 20 milliards d’excédent.
+
+## L’attractivité
+
+La **compétitivité** : vendre dehors. L’**attractivité** : faire venir chez soi des entreprises, des talents, des touristes.
+
+| Ce qui attire | Ce qui repousse |
+| Grand marché, bonnes routes, électricité peu carbonée | Impôts sur la production |
+| Ingénieurs, recherche | Complexité, délais d’autorisation |
+| Qualité de vie | Incertitude politique |
+
+En 2025, les investissements directs reçus par la France ont atteint 19,4 milliards d’euros, contre 50,6 milliards investis par la France à l’étranger. La France annonce chaque année un grand nombre de projets. Mais beaucoup sont des **extensions**, avec moins d’emplois par projet qu’ailleurs.
+
+!attention Tous les pays ne peuvent pas gagner en compétitivité **en même temps** : elle est relative. Krugman a même parlé d’une « dangereuse obsession ». Si chacun baisse ses salaires, tous perdent leurs clients. La **productivité**, elle, peut augmenter partout.
+
+?! Ravel : coût horaire 34 €, 3,4 sacs par heure. Rival portugais : 15 €, 1,8 sac. Rival italien : 30 €, 2,5 sacs. 1. Calculez le coût salarial unitaire de chacun. 2. L’euro monte de 10 % face au dollar : qui est touché ? 3. Proposez deux stratégies à Ravel, une prix, une hors prix.
+> **1.** Ravel : 10 €. Portugal : 8,33 €. Italie : 12 €.
+> **2.** Les trois de la même façon sur le marché américain, puisqu’ils utilisent l’euro. Entre eux, rien ne change. C’est un avantage de la monnaie commune.
+> **3. Prix** : investir dans la machine de réglage automatique pour passer à 4,2 sacs par heure, ce qui ramène le coût à 8,10 €. **Hors prix** : réparation à vie, tissu traçable, dessins exclusifs. Avec 1,67 € d’écart de coût salarial par sac, la seconde stratégie suffit peut-être : un client qui paie 78 € n’y regarde pas pour 2 €.
+
+= Compétitivité : Capacité d’une entreprise ou d’un pays à gagner des clients face à ses concurrents.
+= Coût salarial unitaire : Coût du travail nécessaire pour produire une unité.
+= Compétitivité hors prix : Capacité à vendre grâce à la qualité, l’innovation, le service ou l’image.
+= Attractivité : Capacité d’un territoire à attirer des entreprises, des capitaux, des talents ou des visiteurs.
+
+!retenir Moins cher ou mieux ? Divisez toujours le salaire par la productivité. Et souvenez-vous que tout le monde ne peut pas être plus compétitif que tout le monde.
+
+# Une monnaie pour vingt et un | 7
+
+En 1999, onze pays se marient. En 2026, ils sont vingt et un. Une seule alliance, vingt et un caractères, et une règle du contrat que l’on découvre après la fête : le divorce n’est pas prévu. Robert Mundell avait pourtant écrit, dès 1961, la liste des questions à se poser avant.
+
+## Les gains du mariage
+
+- Plus de **frais de change** ni de risque de change entre membres.
+- Des **prix comparables** d’un pays à l’autre.
+- Des taux d’intérêt bas pour des pays qui n’en avaient jamais connu.
+- Un poids **mondial** : l’euro est la deuxième monnaie de réserve, avec environ 20 % du total.
+- La fin des **dévaluations** entre voisins.
+
+## Le prix à payer
+
+Un pays qui a sa monnaie peut, en cas de coup dur, baisser son **taux de change** ou son **taux d’intérêt**. Dans l’euro, il perd les deux.
+
+Le **triangle de Mundell** explique pourquoi. On ne peut avoir que **deux** choses sur trois :
+
+%matrice Le triangle d’incompatibilité : Change fixe = Une monnaie stable face aux autres > Capitaux libres = L’argent circule sans contrôle > Politique monétaire autonome = Fixer son propre taux > Règle = Deux au choix, jamais les trois
+
+| Pays | Garde | Abandonne |
+| France dans l’euro | Change fixe, capitaux libres | Sa politique monétaire |
+| Royaume-Uni | Capitaux libres, sa politique | Un change fixe |
+| Chine, longtemps | Change contrôlé, sa politique | La liberté des capitaux |
+
+## La zone monétaire optimale
+
+Quand vaut-il mieux partager une monnaie ? Mundell et ses successeurs donnent les conditions :
+
+1. Les chocs frappent tout le monde de la **même façon**.
+2. Les **travailleurs** se déplacent : de la région en crise vers la région prospère.
+3. Les **salaires** et les prix sont flexibles.
+4. Un **budget commun** transfère de l’argent vers la région touchée.
+
+Aux États-Unis, un chômeur du Michigan part au Texas, et le budget fédéral compense une partie de la perte. En Europe, un ouvrier grec ne déménage pas facilement en Finlande, et le budget commun pèse 1 %. La zone euro n’est donc **pas** optimale. Elle essaie de le devenir en marchant.
+
+? Quel remède remplace la dévaluation pour un pays de la zone euro en difficulté ?
++ La baisse des salaires et des prix, appelée dévaluation interne
+~ L’impression de billets nationaux
+~ La hausse des droits de douane
+> Elle est lente et douloureuse. En Espagne et en Grèce, le chômage a dépassé 25 %.
+
+## La crise grecque
+
+%flux De la fête à la rigueur : Taux bas grâce à l’euro > L’État et les banques empruntent > 2009, on découvre un déficit de plus de 15 % > Les prêteurs s’enfuient > 2010, 2012, 2015, trois plans d’aide contre une rigueur très dure > 2018, sortie des plans
+
+Le PIB grec a perdu un quart. Les prêteurs du FMI ont reconnu ensuite avoir **sous-estimé le multiplicateur**. Aujourd’hui, la Grèce a un excédent budgétaire et sa dette recule : 140,8 % du PIB au deuxième trimestre 2026, contre plus de 200 % en 2020. L’histoire a deux morales, et chacun choisit la sienne.
+
+## Ce qui a changé
+
+- Un fonds de secours : le **Mécanisme européen de stabilité**, installé au Luxembourg.
+- Une surveillance commune des **banques**.
+- Une BCE prête à agir comme prêteur en dernier ressort.
+- Un premier emprunt commun, en 2020.
+
+Ce qui manque : un vrai budget commun, une garantie européenne des dépôts, un marché unique des capitaux.
+
+?! La Bulgarie est entrée dans l’euro le 1er janvier 2026. Sa monnaie était déjà attachée à l’euro depuis longtemps. Analysez avec Mundell : qu’a-t-elle perdu ? Qu’a-t-elle gagné ? Quel risque ?
+> **Perdu.** Très peu. Avec un change fixe et des capitaux libres, elle n’avait déjà plus de politique monétaire autonome : le triangle le dit.
+> **Gagné.** Un siège au Conseil des gouverneurs, donc une voix dans des décisions qu’elle subissait. La fin des frais de change. L’accès au soutien de la BCE et une confiance plus forte des prêteurs.
+> **Risque.** Le taux commun n’est pas fait pour elle : une économie en rattrapage a plus d’inflation, donc un taux réel plus bas, ce qui peut nourrir une bulle immobilière. Il faudra surveiller le crédit et garder un budget prudent.
+
+= Zone monétaire optimale : Ensemble de régions qui gagnent à partager une même monnaie.
+= Triangle d’incompatibilité : Impossibilité d’avoir ensemble change fixe, capitaux libres et politique monétaire autonome.
+= Dévaluation interne : Baisse des salaires et des prix pour retrouver de la compétitivité sans toucher à la monnaie.
+= Mécanisme européen de stabilité : Fonds de secours de la zone euro, installé au Luxembourg.
+
+!retenir Une alliance, deux libertés perdues. Le mariage tient mieux avec un compte commun, et celui de l’Europe est bien léger.
+
+# L’arbitre sans sifflet | 7
+
+Genève, au bord du lac. Un grand bâtiment, des drapeaux, 166 membres. Au deuxième étage, une salle d’audience. Sept fauteuils pour les juges d’appel. Personne n’y est assis depuis la fin de 2020. La femme de ménage continue de passer, une fois par semaine.
+
+## Du GATT à l’OMC
+
+- **1947** : 23 pays signent le **GATT**, un accord provisoire. Il durera 47 ans. Huit cycles de négociations font chuter les droits de douane.
+- **1995** : naissance de l’**Organisation mondiale du commerce**. Elle couvre aussi les services et la propriété intellectuelle.
+- **2001** : la Chine entre. Le cycle de **Doha** s’ouvre, et ne se conclura jamais.
+
+## Quatre principes
+
+| Principe | Contenu |
+| **Nation la plus favorisée** | Un avantage donné à un membre est donné à **tous** |
+| **Traitement national** | Une fois entré, un produit étranger est traité comme un produit local |
+| **Transparence et consolidation** | Les droits sont publiés et plafonnés |
+| **Réciprocité** | Je baisse si tu baisses |
+
+Des exceptions existent : les **accords régionaux**, les **pays en développement**, la santé, la sécurité nationale. La dernière est devenue une porte très large.
+
+? L’Union européenne accorde des droits nuls au Canada. Viole-t-elle la clause de la nation la plus favorisée ?
++ Non, car un accord régional ou bilatéral complet fait partie des exceptions
+~ Oui, elle doit l’accorder au monde entier
+~ Oui, sauf pour le sirop d’érable
+> L’accord doit couvrir l’essentiel des échanges. Un cadeau sur un seul produit ne serait pas permis.
+
+## Régler les disputes
+
+%flux Une plainte à l’OMC : Consultations > Un groupe d’experts rend un rapport > Appel > Décision > Le perdant change ses règles > Sinon, le gagnant peut prendre des mesures de rétorsion
+
+L’OMC n’a ni police ni prison. Elle **autorise** le gagnant à se faire justice, dans une limite calculée. Le système a tranché plus de 600 plaintes. Mais depuis décembre 2019, les États-Unis bloquent la nomination des juges d’**appel**. Il suffit de faire appel « dans le vide » pour que rien n’arrive. L’Union et plusieurs dizaines de pays ont créé entre eux un arbitrage de remplacement.
+
+## Pourquoi est-ce si difficile ?
+
+1. **L’unanimité** : 166 membres, un seul « non » suffit.
+2. **La Chine** : entrée comme pays en développement, devenue géant industriel avec de grandes aides publiques. Les règles de 1995 ne l’avaient pas prévu.
+3. **Les nouveaux sujets** : données, climat, subventions vertes.
+4. **Le retour de la force** : les grands préfèrent négocier seul à seul.
+
+La conférence de **Yaoundé**, en mars 2026, s’est achevée sans accord sur la réforme, ni sur la prolongation du moratoire qui évitait de taxer les échanges numériques. Et pourtant, environ **72 %** du commerce mondial suit encore la règle de la nation la plus favorisée. L’arbitre n’a plus de sifflet, mais la plupart des joueurs respectent encore les lignes.
+
+?! « L’OMC ne sert plus à rien. » Donnez trois faits qui vont dans ce sens, trois qui le contredisent, et une proposition réaliste.
+> **Dans ce sens.** Pas d’accord global depuis 1995, sauf sur des points précis. Un organe d’appel vide. Des droits de douane décidés seuls par la première puissance.
+> **Contre.** Près des trois quarts du commerce suivent ses règles. Elle publie et surveille les mesures de 166 membres. Des accords utiles ont abouti : simplification des douanes, limitation des aides à la surpêche.
+> **Proposition.** Avancer par groupes de **volontaires**, avec des accords ouverts à qui veut les rejoindre plus tard, tout en gardant le socle commun. C’est moins beau que l’unanimité, et cela existe.
+
+= Organisation mondiale du commerce : Organisation qui fixe les règles des échanges entre pays et aide à régler les conflits commerciaux.
+= Clause de la nation la plus favorisée : Règle qui étend à tous les membres un avantage commercial accordé à l’un d’eux.
+= Traitement national : Règle qui interdit de traiter un produit importé moins bien qu’un produit local.
+= Accord plurilatéral : Accord signé par une partie seulement des membres d’une organisation.
+
+!retenir Donner à tous ce que l’on donne à un seul, traiter l’étranger comme le voisin. Les lignes du terrain sont encore là. Reste à retrouver un arbitre.
+
+# Le pompier et le thermostat | 7
+
+La planète a deux problèmes sans propriétaire. Le premier brûle vite : une crise financière saute d’un pays à l’autre en une nuit. Le second chauffe lentement : le climat. Pour le premier, il existe un pompier. Pour le second, un thermostat que près de deux cents mains essaient de régler en même temps.
+
+## Des biens publics mondiaux
+
+Charles **Kindleberger** a repris la notion de bien collectif à l’échelle du monde. La stabilité financière, le climat, la lutte contre les pandémies sont **non rivaux** et **non exclusifs**. Chaque pays est donc tenté d’être **passager clandestin**. Selon lui, la crise de 1929 a duré parce que le Royaume-Uni ne pouvait plus jouer le rôle de chef et que les États-Unis ne le voulaient pas encore.
+
+## Le pompier : le FMI
+
+Créé à **Bretton Woods** en 1944, avec la Banque mondiale. Son métier : prêter à un pays qui n’a plus de devises, **contre des réformes**.
+
+| Critique | Réponse |
+| Ses conditions sont dures et uniformes | Depuis 2010, il protège davantage les dépenses sociales |
+| Le vote dépend de l’argent versé ; les États-Unis ont un droit de blocage | Les parts ont été un peu réparties, trop lentement pour la Chine et l’Inde |
+| Il crée un aléa moral | Sans lui, la contagion serait pire |
+
+Il publie aussi les prévisions que tout le monde cite. En octobre 2026, il annonçait une croissance mondiale de **3,1 %** pour 2026 et de 0,9 % dans la zone euro.
+
+À côté : le **G20**, réunion des grandes économies, efficace en 2009, plus divisé depuis ; et le **Comité de Bâle**, qui fixe les règles des banques.
+
+## Le thermostat : les COP
+
+%flux Trente ans de climat : 1992, convention de Rio > 1997, Kyoto, obligations pour les seuls pays riches > 2009, échec de Copenhague > 2015, accord de Paris > 2026, COP31 d’Antalya sans accord final
+
+L’accord de **Paris** a choisi une autre méthode. Chaque pays écrit **lui-même** son engagement et le révise tous les cinq ans. Pas de sanction, mais de la transparence. Objectif : rester **nettement sous 2 °C**, si possible 1,5 °C. En 2025, la planète était déjà à environ + 1,4 °C.
+
+| Émissions mondiales | Part |
+| Chine | 29 % |
+| États-Unis | 11 % |
+| Inde | 8 % |
+| Union européenne | 6 % |
+
+La dispute porte sur la **justice**. Qui a rempli l’atmosphère ? Surtout l’Europe et l’Amérique, depuis 1850. Qui la remplit aujourd’hui ? Surtout l’Asie. Qui souffre le plus ? Des pays qui n’ont presque rien émis. On parle de **responsabilités communes mais différenciées**.
+
+? Pourquoi l’accord de Paris n’a-t-il pas prévu d’amende ?
++ Plusieurs grands pays ne l’auraient pas signé
+~ Par oubli
+~ Parce que le climat va bien
+> Un accord faible avec tous, ou fort avec quelques-uns ? C’est le dilemme de toute négociation mondiale.
+
+## Le retour du deux à deux
+
+Quand la grande table se bloque, on dîne en petit comité. Le **bilatéralisme** avance : commerce, matières premières, défense. William **Nordhaus**, prix Nobel 2018, propose un **club climatique** : des pays volontaires adoptent un prix du carbone et font payer un droit aux autres. Le MACF européen en est une première brique.
+
+| | Multilatéral | Bilatéral |
+| Vitesse | Lente | Rapide |
+| Protection des petits | Forte | Faible : on négocie seul face au géant |
+| Règles | Une seule, connue | Un bol de spaghettis, disait Jagdish **Bhagwati** |
+
+## Cas de synthèse du module
+
+Valbrune organise un sommet imaginaire. Trois pays partagent un fleuve : la Haute, la Moyenne et la Basse. La Haute construit un barrage. La Moyenne irrigue du coton pour l’exporter. La Basse manque d’eau et vend des dattes.
+
+| | Haute | Moyenne | Basse |
+| PIB par habitant | 9 000 € | 5 000 € | 2 000 € |
+| Part de l’eau prélevée | 20 % | 65 % | 15 % |
+| Exportations principales | Électricité | Coton | Dattes |
+
+?! 1. Quelle est la nature économique du fleuve ? 2. Pourquoi le marché et chaque État seul échouent-ils ? 3. Proposez un accord inspiré d’Ostrom, de Coase et de la gravité commerciale. 4. Quel rôle donner à une organisation internationale ?
+> **1.** Un **bien commun** : l’eau prélevée par l’un manque à l’autre (rivalité), et l’on ne peut guère empêcher un riverain de puiser (non-exclusion).
+> **2.** La Moyenne ne paie pas le tort fait à la Basse : c’est une **externalité négative**. Chacun prélève avant que l’autre ne le fasse : tragédie des communs, dilemme du prisonnier.
+> **3.** Des **quotas** d’eau révisés chaque année ensemble, un compteur commun et des sanctions progressives (Ostrom). La Basse peut **payer** la Moyenne pour irriguer au goutte-à-goutte, ou l’inverse selon les droits retenus (Coase). La Haute vend son électricité aux deux autres et règle ses lâchers d’eau selon les récoltes. Un accord de **libre-échange** entre voisins lie les intérêts : on se bat moins avec son meilleur client.
+> **4.** Une organisation neutre mesure les débits, arbitre et prête l’argent du matériel. Elle ne décide pas à la place des riverains : le principe de **subsidiarité** vaut aussi hors d’Europe.
+
+= Fonds monétaire international : Organisation qui prête aux pays en crise de paiements et surveille la stabilité financière.
+= Gouvernance mondiale : Ensemble des règles et institutions qui organisent la coopération entre États.
+= Accord de Paris : Accord de 2015 où chaque pays fixe et révise ses engagements pour le climat.
+= Club climatique : Groupe de pays qui partagent un prix du carbone et taxent les produits des autres.
+= Bilatéralisme : Négociation directe entre deux pays, sans passer par une organisation mondiale.
+
+!retenir Un pompier pour les incendies financiers, un thermostat à deux cents mains. Chaque problème mondial est un passager clandestin qui attend que les autres paient.
+# Un chiffre tout nu | 8
+
+« 480 300 », écrit Mme Delcourt au tableau. Puis elle se tait. Solal propose : « Des abeilles ? » Karima : « Des gaufres ? » « Des emplois vacants, dit-elle enfin. En France, dans le secteur privé, au troisième trimestre 2026. Un chiffre sans vêtements attrape froid. »
+
+## Les cinq vêtements
+
+Un chiffre se présente toujours habillé :
+
+1. **Quoi** : la grandeur, avec son unité.
+2. **Qui** : la population concernée.
+3. **Où**.
+4. **Quand**.
+5. **D’après qui** : la source.
+
+!exemple [Avant et après] Nu : « 8,2 %. » Habillé : « D’après l’Insee, 8,2 % de la **population active** française était au chômage au troisième trimestre 2026. » La seconde phrase rapporte des points avant même toute explication.
+
+## Lire un tableau en quatre temps
+
+%flux Quatre regards : Le titre et l’unité > La ligne du total ou de l’ensemble > Les extrêmes > L’exception
+
+Exerçons-nous.
+
+| Taux de chômage, octobre 2026, % | Ensemble | Moins de 25 ans |
+| Allemagne | 4,1 | 7,6 |
+| France | 8,3 | 21,5 |
+| Espagne | 10,3 | 23,3 |
+| Union européenne | 6,2 | 15,9 |
+
+- **Titre et unité** : des taux, en pourcentage des actifs de chaque groupe.
+- **Repère** : l’Union, 6,2 et 15,9.
+- **Extrêmes** : Allemagne et Espagne.
+- **Exception** : la France est plus proche de l’Espagne pour les jeunes que pour l’ensemble.
+
+Un calcul simple fait la différence. Rapport jeunes sur ensemble : Allemagne 1,9 ; Espagne 2,3 ; France **2,6** ; Union 2,6. En France, les jeunes sont donc particulièrement désavantagés par rapport aux autres.
+
+? Que signifie « le taux de chômage des jeunes est de 21,5 % » ?
++ Parmi les jeunes qui travaillent ou cherchent un emploi, 21,5 % sont au chômage
+~ 21,5 % de tous les jeunes sont au chômage
+~ 21,5 % des chômeurs sont jeunes
+> Trois phrases, trois sens. Seule la première est juste. La deuxième oublie les étudiants, la troisième inverse la fraction.
+
+## Le détecteur de mensonges
+
+| Ruse | Parade |
+| L’axe ne part pas de zéro | Regarder les graduations |
+| L’année de départ est choisie avec soin | Demander les chiffres d’avant |
+| Un pourcentage d’un petit nombre | « + 100 % », c’est peut-être un de plus |
+| Des euros sans inflation | Passer en volume |
+| Une moyenne sur un groupe très inégal | Chercher la médiane |
+| Une corrélation présentée comme une cause | Chercher le troisième facteur |
+
+!exemple [Même groupe, deux vérités] Dans une ville, le salaire moyen des hommes baisse, celui des femmes aussi. Et le salaire moyen de l’ensemble monte. Impossible ? Non, si le groupe le mieux payé est devenu plus nombreux. Les statisticiens appellent cela le **paradoxe de Simpson**. C’est un effet de structure.
+
+?! Corrigez ces cinq phrases de copie : 1. « Le chômage a augmenté de 0,7 %. » (il passe de 7,5 à 8,2 %) ; 2. « La dette a baissé car le déficit passe de 5,8 à 5,1 % du PIB. » ; 3. « L’inflation tombe à 1 % : la vie devient moins chère. » ; 4. « Les 10 % les plus aisés gagnent 3,48 fois plus que les 10 % les plus modestes. » ; 5. « La croissance ralentit, le pays est en récession. »
+> **1.** Le **taux** de chômage a augmenté de 0,7 **point**, soit de 9,3 %.
+> **2.** Le déficit a baissé, mais il reste un déficit : la dette **augmente** encore, en euros.
+> **3.** Les prix augmentent encore, de 1 % par an. La vie devient **moins vite** plus chère. C’est de la désinflation.
+> **4.** Le niveau de vie **minimum** des 10 % les plus aisés est 3,48 fois supérieur au niveau de vie **maximum** des 10 % les plus modestes. En moyenne, l’écart est plus grand, environ 6 fois.
+> **5.** Un ralentissement est une hausse plus faible. Une récession est une **baisse** du PIB, pendant au moins deux trimestres selon la définition courante.
+
+= Paradoxe de Simpson : Situation où une tendance de chaque groupe s’inverse quand on réunit les groupes.
+
+!retenir Quoi, qui, où, quand, d’après qui. Un chiffre habillé vaut déjà une phrase d’analyse.
+
+# Quatre heures devant soi | 8
+
+Neuf heures. Les enveloppes s’ouvrent. À gauche, un candidat lit la page 1 avec un surligneur jaune. À droite, une candidate va directement à la dernière page, lit les questions, puis revient. À treize heures, l’un des deux regrettera sa méthode. Ce n’est pas celle de droite.
+
+## L’épreuve
+
+- Durée : **4 heures**. Coefficient 1, 14 crédits.
+- Deux travaux : l’**analyse d’un dossier documentaire** et une **question problématisée**.
+- En 2026 : neuf documents, sept pages, dont trois documents chiffrés, et trois questions sur le dossier. La moyenne nationale était de **8,3 sur 20**. Environ un candidat sur trois a obtenu la moyenne.
+
+Le rapport du jury dit toujours la même chose : trop de paraphrase, peu de définitions, des chiffres recopiés sans analyse, des plans sans problème. Quatre défauts qui se corrigent sans rien apprendre de nouveau.
+
+## Le dossier : la grille de lecture
+
+Avant de lire les documents, tracez ce tableau au brouillon.
+
+| Document | Question 1 | Question 2 | Question 3 | Problématisée |
+| 1 | Chiffre à citer | | | |
+| 2 | | Mécanisme | | |
+| 3 | | | Limite | Exemple |
+
+Chaque document vient remplir une case. Un document qui ne remplit rien est peut-être mal lu. Un document peut servir deux fois.
+
+## Repérer le verbe
+
+| Verbe | Ce que l’on attend |
+| **Définir** | Une phrase exacte, puis un exemple |
+| **Présenter, décrire** | Des faits rangés, des chiffres |
+| **Expliquer** | Des causes, des mécanismes |
+| **Comparer** | Ressemblances **et** différences, dans la même phrase |
+| **Analyser** | Décrire, puis expliquer, puis nuancer |
+| **Discuter** | Pour, contre, position argumentée |
+
+? La consigne dit « Expliquez les causes du recul de la productivité ». Une réponse décrit très bien la courbe, avec quatre chiffres. Combien vaut-elle ?
++ Peu : elle décrit au lieu d’expliquer
+~ Le maximum, car elle est précise
+~ Zéro, car les chiffres sont interdits
+> Le chiffre ouvre la réponse. Le « parce que » la remplit.
+
+## Un modèle de réponse, démonté
+
+Question : « À l’aide du dossier, expliquez les effets d’une taxe sur les boissons sucrées. »
+
+- **J’affirme.** « La taxe réduit la consommation, mais son effet dépend du comportement des clients et des producteurs. »
+- **J’explique.** « Elle corrige une **externalité négative** : le coût des maladies liées au sucre est en partie supporté par la collectivité. En augmentant le prix, elle rapproche le coût privé du coût social (Pigou). »
+- **J’illustre.** « Le document 5 indique un recul des achats, plus fort quand la taxe **augmente** avec le taux de sucre : les industriels changent alors leur recette. »
+- **Je nuance.** « La taxe pèse davantage, en proportion, sur les ménages modestes, et une partie des clients achète d’autres produits sucrés. »
+
+Quatre étages, une dizaine de lignes. Répétez trois fois.
+
+## Le budget temps
+
+%barres Quatre heures, en minutes : Lire les questions et les documents 40 > Rédiger le premier dossier 65 > Brouillon de la question 45 > Rédaction de la question 75 > Relecture 15
+
+Une règle simple : à **11 heures**, le premier dossier est fermé, quoi qu’il arrive.
+
+?! Voici une réponse d’élève. Améliorez-la en gardant sa longueur : « Le document 3 dit que la dette est de 119,6 %. C’est beaucoup. Le document 4 dit que les taux montent. L’État doit donc faire des économies. »
+> « Fin septembre 2026, la dette publique française atteint 119,6 % du PIB (document 3), presque deux fois le repère européen de 60 %. Le document 4 montre que l’État emprunte désormais à un taux supérieur à la croissance : un **effet boule de neige** alourdit le ratio, même sans nouveau déficit primaire. Des économies peuvent l’arrêter, à condition de ne pas casser l’activité par le **multiplicateur**. »
+> **Ce qui a changé** : une comparaison à un repère, un lien entre les deux documents, deux notions, une nuance. La longueur est presque la même.
+
+!retenir Les questions d’abord, le verbe ensuite, le document au service de l’idée. Et la montre posée sur la table.
+
+# La question derrière la question | 8
+
+« Faut-il avoir peur des robots ? » Wassim répond oui, Tomasz répond non, Honorine demande s’ils savent faire la vaisselle. Mme Delcourt lève un doigt : « Personne ne m’a dit **qui** doit avoir peur, ni **quand**. » Voilà. La question derrière la question.
+
+## De la question au problème
+
+%flux L’atelier d’une problématique : Je définis chaque mot > Je cherche deux réponses opposées, toutes deux raisonnables > Je me demande : de quoi dépend la réponse ? > J’écris la question
+
+!exemple [Un passage complet] Sujet : « Faut-il réduire la dette publique ? » Mots : dette publique, réduire (en euros, en part du PIB ?), falloir (nécessité économique, morale ?). Réponse A : oui, les intérêts mangent le budget. Réponse B : non, la rigueur casse la croissance. De quoi cela dépend-il ? Du **rythme**, du **taux** et de l’**usage** de l’argent. Problématique : « Dans quelles conditions la réduction de la dette publique renforce-t-elle l’économie au lieu de l’affaiblir ? »
+
+## Trois familles de plans
+
+| Sujet | Plan conseillé | Risque |
+| « Faut-il… ? Peut-on… ? » | I. Oui, pour ces raisons. II. Mais à ces conditions | Le « oui, non, peut-être » sans réponse |
+| « Quels effets… ? Conséquences… » | I. Effets favorables ou à court terme. II. Défavorables ou à long terme | Le catalogue |
+| « Comment… ? » | I. Agir sur ceci. II. Agir sur cela, et les limites | Oublier d’expliquer pourquoi |
+
+Deux parties bien pleines valent mieux que trois maigres. Dans chaque partie, deux ou trois paragraphes. Dans chaque paragraphe, **une** idée.
+
+## La colonne vertébrale d’un paragraphe
+
+1. L’idée, en une phrase.
+2. Le mécanisme : « en effet… »
+3. L’auteur ou la théorie, seulement s’il sert.
+4. Le fait ou le chiffre : « ainsi, en 2025… »
+5. Le retour au sujet : « l’emploi dépend donc aussi de… »
+
+? Où place-t-on le nom d’un économiste dans une copie ?
++ Avec le mécanisme qu’il explique, jamais seul
+~ Au début de chaque phrase
+~ Dans une liste en conclusion
+> « Comme le dit Keynes » ne prouve rien. « Keynes montre que l’employeur embauche selon la demande qu’il attend » prouve quelque chose.
+
+## Quinze sujets, quinze tensions
+
+| Sujet possible | Tension centrale |
+| La concurrence est-elle toujours souhaitable ? | Prix bas contre innovation et réseaux |
+| Le PIB est-il un bon indicateur ? | Utile pour produire, muet sur le bien-être |
+| Peut-on concilier croissance et climat ? | Découplage contre limites |
+| Faut-il augmenter le SMIC ? | Pouvoir d’achat contre coût du travail |
+| L’inflation est-elle toujours un mal ? | Huile dans les rouages contre perte des épargnants |
+| La BCE doit-elle rester indépendante ? | Crédibilité contre contrôle démocratique |
+| L’État doit-il aider les entreprises ? | Externalités contre effet d’aubaine |
+| La mondialisation réduit-elle les inégalités ? | Entre pays, dans les pays |
+| Faut-il relocaliser ? | Sécurité contre prix |
+| La dette est-elle un fardeau pour les jeunes ? | Intérêts contre écoles et routes |
+| Le numérique tue-t-il la concurrence ? | Services gratuits contre géants |
+| Peut-on encore relancer dans un seul pays ? | Multiplicateur contre fuites |
+| La protection sociale freine-t-elle la croissance ? | Coût contre santé et confiance |
+| Faut-il taxer le carbone ? | Efficacité contre équité |
+| L’intelligence artificielle menace-t-elle l’emploi ? | Tâches détruites contre métiers créés |
+
+Prenez-en un par semaine. Dix minutes, un brouillon, pas de rédaction. En quinze semaines, plus rien ne vous surprendra.
+
+?! Sujet : « L’État doit-il aider les entreprises ? » Produisez en vingt minutes : définitions, problématique, plan détaillé avec une notion et un exemple par sous-partie, phrase de conclusion.
+> **Définitions.** L’État : ici l’ensemble des administrations publiques, sous contrôle européen. Aider : subventions, baisses d’impôts, garanties, commandes, formation. Les entreprises : de l’artisan au groupe mondial.
+> **Problématique.** À quelles conditions l’aide publique aux entreprises sert-elle l’intérêt général et non quelques bénéficiaires ?
+> **I. Des aides justifiées.** A. Corriger des défaillances de marché : la recherche crée une externalité positive (Romer ; crédit d’impôt recherche). B. Amortir des chocs et préparer l’avenir : chômage partiel de 2020, industrie des batteries.
+> **II. Des aides à limiter et à évaluer.** A. Elles coûtent et créent des effets d’aubaine ; elles peuvent fausser la concurrence (articles sur les aides d’État). B. Elles doivent être ciblées, temporaires et conditionnées : objectifs, remboursement si l’usine ferme.
+> **Conclusion.** L’État doit aider ce que le marché néglige, pas ce qu’il ferait déjà. Une aide sans date de fin et sans évaluation devient une habitude.
+
+!retenir Deux réponses raisonnables, une condition qui les départage : vous tenez votre problématique.
+
+# Neuf cas pour se chauffer | 8
+
+Avant de courir, Mathurin fait trois fois le tour de ses ruches. Voici neuf petits tours. Dix minutes chacun, une feuille, pas de téléphone. Le corrigé attend sous chaque cas. Il ne bougera pas.
+
+## Cas 1. Le prix des cerises
+
+Demande : Q = 900 − 100 P. Offre : Q = 200 P. P en euros par kilo, Q en kilos.
+
+?! 1. Trouvez l’équilibre. 2. La grêle réduit l’offre à Q = 150 P : nouvel équilibre ? 3. L’élasticité de la demande entre les deux prix ? 4. La recette totale des producteurs augmente-t-elle ?
+> **1.** 900 − 100 P = 200 P, donc P = 3 € et Q = 600 kg.
+> **2.** 900 = 250 P, donc P = 3,60 € et Q = 540 kg.
+> **3.** Quantité : −10 %. Prix : + 20 %. Élasticité : −0,5. Demande peu élastique.
+> **4.** Avant : 1 800 €. Après : 1 944 €. Oui : la demande étant peu élastique, la rareté fait monter la recette. Ceux dont le verger a été épargné sont ravis. Les autres, non.
+
+## Cas 2. La chocolaterie et la rivière
+
+Une chocolaterie gagne 120, 90, 60 et 30 € pour sa 1re, 2e, 3e et 4e tonne. Chaque tonne coûte 50 € aux riverains.
+
+?! 1. Combien de tonnes produit-elle sans règle ? 2. Quelle quantité est souhaitable ? 3. Quelle taxe l’obtient ? 4. Combien rapporte-t-elle ?
+> **1.** Quatre tonnes : chacune rapporte encore quelque chose.
+> **2.** Trois : le gain de la 3e (60) dépasse 50, celui de la 4e (30) non.
+> **3.** 50 € par tonne, égale au dommage.
+> **4.** 150 €. L’entreprise gagne encore 270 − 150 = 120 €.
+
+## Cas 3. L’assureur de vélos
+
+Deux groupes de même taille. Les prudents ont 5 % de risque de vol par an, les distraits 25 %. Un vélo vaut 800 €.
+
+?! 1. Prime juste pour chaque groupe ? 2. Prime moyenne ? 3. Les prudents acceptent de payer 60 € au plus : que se passe-t-il ? 4. Quelle offre les garderait ?
+> **1.** 40 € et 200 €.
+> **2.** (40 + 200) ÷ 2 = 120 €.
+> **3.** Ils partent. Il ne reste que les distraits, et l’assureur perd 80 € par contrat s’il garde 120 €. C’est l’**antisélection**.
+> **4.** Un contrat à 45 € avec une franchise élevée : les distraits, qui se font voler souvent, préféreront le contrat complet. C’est le **filtrage**.
+
+## Cas 4. Ravel à la loupe
+
+Production 9 200 000 €, consommations intermédiaires 5 200 000 €, rémunérations 2 800 000 €, impôts sur la production 120 000 €, investissement 600 000 €.
+
+?! Calculez la valeur ajoutée, l’EBE, le taux de marge et le taux d’investissement. Comparez le taux de marge à la moyenne nationale de 2025.
+> Valeur ajoutée : 9 200 000 − 5 200 000 = 4 000 000 €. EBE : 4 000 000 − 2 800 000 − 120 000 = 1 080 000 €. Taux de marge : 27 %. Taux d’investissement : 15 %.
+> En 2025, le taux de marge moyen des sociétés non financières était de 32,2 %. Ravel est 5,2 points en dessous. Il emploie beaucoup de main-d’œuvre, et il investit peu : les deux sont peut-être liés.
+
+## Cas 5. La banque et le marchand de glaces
+
+La Banque du Val prête 30 000 € à un glacier. Il en verse 12 000 € à un fournisseur client de la même banque, 15 000 € à un client d’une autre banque, et retire 3 000 € en billets.
+
+?! 1. Combien de monnaie a été créée ? 2. De combien de monnaie centrale la banque a-t-elle besoin (réserves obligatoires : 1 % des dépôts restants) ? 3. Que se passe-t-il au remboursement ?
+> **1.** 30 000 €.
+> **2.** Fuites : 15 000 + 3 000 = 18 000 €. Dépôts restants : 12 000 €, donc 120 € de réserves. Total : 18 120 €.
+> **3.** La monnaie est détruite au fur et à mesure. Seuls les intérêts restent dans les revenus de la banque.
+
+## Cas 6. Croissance en trompe-l’œil
+
+PIB en valeur : 640 milliards, puis 678,4. Prix : + 4,5 %. Population : + 0,8 %.
+
+?! Calculez la croissance en valeur, en volume et par habitant. Rédigez un titre de journal honnête.
+> Valeur : 678,4 ÷ 640 = 1,06, soit + 6 %. Volume : 1,06 ÷ 1,045 = 1,0144, soit + 1,4 %. Par habitant : 1,0144 ÷ 1,008 = 1,0063, soit + 0,6 %.
+> **Titre honnête.** « Une croissance de 1,4 %, dont plus de la moitié absorbée par la hausse de la population. »
+
+## Cas 7. Le budget de la Miellande
+
+Dette 110 % du PIB, taux moyen 3 %, croissance réelle 0,9 %, inflation 1,6 %, solde public −4,5 % du PIB.
+
+?! 1. Solde primaire ? 2. Solde primaire stabilisant ? 3. De combien de points la dette augmente-t-elle ? 4. Quelle économie faudrait-il ?
+> **1.** Intérêts : 110 × 3 % = 3,3. Solde primaire : −4,5 + 3,3 = −1,2 % du PIB.
+> **2.** Croissance en valeur : 2,5 %. 110 % × (3 − 2,5) = + 0,55 %.
+> **3.** 0,55 + 1,2 = 1,75 point environ par an.
+> **4.** 1,75 % du PIB pour arrêter la hausse, sans compter l’effet de freinage sur la croissance.
+
+## Cas 8. L’usine et le chômage
+
+Bassin de 50 000 actifs, dont 4 000 chômeurs. Une usine ferme : 600 salariés, dont 100 partent à la retraite, 150 retrouvent un poste, 350 cherchent.
+
+?! 1. Taux de chômage avant et après ? 2. L’usine achetait pour 5 millions d’euros par an à des entreprises locales. Quel effet supplémentaire ? 3. Quelles mesures ?
+> **1.** Avant : 4 000 ÷ 50 000 = 8 %. Après : actifs 49 900, chômeurs 4 350, soit 8,7 %.
+> **2.** Le **multiplicateur** joue à l’envers : les fournisseurs, puis les commerces, perdent des commandes. D’autres emplois disparaîtront dans les mois suivants.
+> **3.** Cellule de reclassement immédiate, formations vers les métiers en tension, reprise du site, aide à la création d’entreprise. Protéger les personnes, et chercher une nouvelle activité.
+
+## Cas 9. Deux pays, deux produits
+
+Pays Nord : 1 heure pour un kilo de fromage, 4 heures pour une chaise. Pays Sud : 3 heures pour un kilo de fromage, 6 heures pour une chaise.
+
+?! 1. Coûts d’opportunité ? 2. Spécialisations ? 3. Avec 120 heures chacun, consommation avant : moitié du temps sur chaque produit. Production totale avant et après spécialisation complète du Sud et partielle du Nord (96 heures de fromage, 24 heures de chaises) ?
+> **1.** Une chaise vaut 4 kilos de fromage au Nord, 2 kilos au Sud.
+> **2.** Le Sud fait des chaises, le Nord du fromage, bien que le Nord soit meilleur partout.
+> **3.** Avant : Nord 60 kilos et 15 chaises ; Sud 20 kilos et 10 chaises. Total 80 kilos, 25 chaises. Après : Nord 96 kilos et 6 chaises ; Sud 20 chaises. Total 96 kilos, 26 chaises. Plus de fromage **et** plus de chaises, avec les mêmes heures.
+
+!retenir Poser le calcul, dire le nom de la notion, écrire une phrase de conclusion. Neuf fois.
+
+# Neuf cas de plus | 8
+
+Deuxième tour des ruches. Les cas mélangent maintenant plusieurs modules, comme à l’examen. Prenez un quart d’heure pour chacun. Mathurin a apporté du pain et du miel.
+
+## Cas 10. Quel type de marché ?
+
+?! Identifiez la structure et une conséquence : 1. trois fabricants mondiaux de moteurs d’avion ; 2. quarante restaurants sur un port ; 3. le réseau de transport d’électricité ; 4. le marché mondial du blé ; 5. un seul hôpital achète le travail de toutes les infirmières d’une vallée.
+> **1. Oligopole.** Interdépendance : risque d’entente, coopérations fréquentes.
+> **2. Concurrence monopolistique.** Chacun se différencie ; les profits attirent des imitateurs.
+> **3. Monopole naturel.** Il est régulé, et le réseau est ouvert à tous les fournisseurs.
+> **4. Proche de la concurrence parfaite.** Chaque producteur subit le prix.
+> **5. Monopsone** : un seul acheteur. Il peut payer moins. Un salaire minimum peut alors augmenter à la fois la paie **et** l’emploi.
+
+## Cas 11. Le cartel des peintres
+
+Quatre entreprises se partagent les chantiers publics d’un département depuis six ans. L’une d’elles craint un contrôle.
+
+?! 1. Qualifiez la pratique. 2. Pourquoi cette entreprise a-t-elle intérêt à parler ? 3. Qui est la victime ?
+> **1.** Une **entente horizontale** : répartition de marchés et appels d’offres truqués. Interdite par le droit français et l’article 101 du traité européen.
+> **2.** Le **programme de clémence** peut lui éviter l’amende si elle parle la première. Chaque membre a le même raisonnement : c’est un dilemme du prisonnier voulu par la loi.
+> **3.** Les communes et le département, donc les contribuables, qui ont payé trop cher, et les peintres honnêtes, écartés.
+
+## Cas 12. Les taux et la maison
+
+Un couple peut rembourser 1 000 € par mois pendant 20 ans. À 1 %, cela permet d’emprunter environ 217 400 €. À 3,5 %, environ 172 400 €.
+
+?! 1. De combien leur capacité baisse-t-elle ? 2. Que devient la demande de logements, puis leur prix ? 3. Citez trois canaux de la politique monétaire visibles ici.
+> **1.** 45 000 €, soit 20,7 %.
+> **2.** La demande recule ; les prix devraient baisser, lentement, car les vendeurs préfèrent attendre. Le nombre de ventes chute avant les prix.
+> **3. Taux d’intérêt** : emprunter coûte plus. **Crédit** : la banque refuse davantage de dossiers. **Prix des actifs** : les propriétaires se sentent moins riches et consomment moins.
+
+## Cas 13. La Bourse et l’usine
+
+Une société vend 1 million d’actions nouvelles à 24 €. Un mois plus tard, l’action vaut 30 €. Les anciens actionnaires détenaient 4 millions d’actions.
+
+?! 1. Combien l’entreprise a-t-elle reçu ? 2. Que lui rapporte la hausse à 30 € ? 3. Quelle part détiennent maintenant les anciens actionnaires ? 4. Un emprunt aurait-il été préférable ?
+> **1.** 24 millions d’euros, sur le marché **primaire**.
+> **2.** Rien directement. Les échanges se font entre épargnants, sur le marché secondaire.
+> **3.** 4 ÷ 5 = 80 %. Ils ont été **dilués**.
+> **4.** Il aurait gardé leur pouvoir intact, mais imposé des intérêts et un remboursement. Si le projet est risqué, les actions sont plus prudentes.
+
+## Cas 14. Lire une courbe de Lorenz sans la voir
+
+Pays A : les 50 % les plus modestes ont 30 % des revenus, les 10 % les plus aisés 22 %. Pays B : 18 % et 41 %.
+
+?! 1. Rédigez deux phrases de lecture pour B. 2. Quel pays a le Gini le plus élevé ? 3. Le pays B a un revenu moyen deux fois plus grand. Où vit le mieux un habitant du bas de l’échelle ?
+> **1.** En B, les 50 % les plus modestes reçoivent 18 % des revenus. Les 10 % les plus aisés en reçoivent 41 %.
+> **2.** B : sa courbe est plus éloignée de la droite.
+> **3.** Prenons 100 de revenu moyen en A et 200 en B. Moitié du bas en A : 30 % du total pour 50 % des gens, soit 60 chacun. En B : 18 ÷ 50 × 200 = 72 chacun. L’habitant modeste a un peu plus en B, **si** les prix sont identiques et les services publics comparables. Le pays le plus inégal n’est pas toujours celui où les pauvres sont les plus pauvres.
+
+## Cas 15. Le chèque énergie
+
+Un pays de 30 millions de ménages hésite entre un chèque de 100 € pour tous et un chèque de 400 € pour les 6 millions les plus modestes. Les premiers en dépensent 45 % dans le pays, les seconds 75 %.
+
+?! 1. Coût de chaque mesure ? 2. Première dépense dans le pays ? 3. Quelle mesure choisir ? 4. Citez un défaut du ciblage.
+> **1.** 3 milliards pour tous ; 2,4 milliards pour le ciblé.
+> **2.** 1,35 milliard contre 1,8 milliard.
+> **3.** Le chèque ciblé : moins cher, plus efficace sur l’activité, plus juste.
+> **4.** Effet de seuil : la famille juste au-dessus ne reçoit rien. Et le **non-recours**, s’il faut le demander.
+
+## Cas 16. La monnaie du voisin
+
+Un pays hors de la zone euro voit sa monnaie perdre 15 % face à l’euro. Il exporte des meubles et importe tout son pétrole.
+
+?! Décrivez les effets sur ses exportateurs, ses ménages, son inflation et sa banque centrale. Pourquoi son solde extérieur peut-il d’abord **se dégrader** ?
+> **Exportateurs** : leurs meubles deviennent moins chers à l’étranger, ils vendent plus. **Ménages** : pétrole et produits importés plus chers. **Inflation** : elle est importée. **Banque centrale** : elle peut relever ses taux pour soutenir la monnaie, au risque de freiner l’activité.
+> **Solde.** Les importations coûtent plus cher **tout de suite**, alors que les ventes de meubles augmentent **peu à peu**. Le solde baisse, puis remonte. On parle de **courbe en J**.
+
+## Cas 17. L’impôt sur la fortune des ruches
+
+Une île taxe les ruches à 20 € l’unité. Les apiculteurs en déclarent 3 000. L’an suivant, la taxe passe à 40 € : ils en déclarent 1 700. Beaucoup ont déménagé leurs ruches sur l’île voisine.
+
+?! 1. Recettes avant et après ? 2. Où est-on sur la courbe de Laffer ? 3. Que faire ?
+> **1.** 60 000 €, puis 68 000 €.
+> **2.** Toujours à **gauche** du sommet : la recette augmente encore, mais de 13 % pour une taxe doublée. On s’en approche.
+> **3.** Coopérer avec l’île voisine pour harmoniser la taxe, ou taxer une base qui ne se déplace pas, comme le terrain. La concurrence fiscale se règle à deux.
+
+## Cas 18. Le grand oral
+
+Un journaliste vous donne trente secondes : « La France va-t-elle mal ? »
+
+?! Préparez une réponse avec trois chiffres exacts, un point fort, un point faible, une piste.
+> « Elle avance lentement : **0,8 %** de croissance en 2025, presque rien en 2026. Son point faible est l’emploi, avec **8,2 %** de chômage, et des finances publiques dégradées : **5,1 %** du PIB de déficit en 2025. Son point fort : une redistribution qui divise par trois l’écart entre les plus aisés et les plus modestes, et une épargne abondante. La piste ? Orienter cette épargne vers la formation, la recherche et l’énergie propre, pour retrouver de la productivité. »
+> **Contrôle.** De 21,1 à 6,2 fois : l’écart est bien divisé par plus de trois.
+
+= Monopsone : Marché où un seul acheteur fait face à de nombreux vendeurs.
+= Courbe en J : Évolution du solde extérieur après une baisse de la monnaie : il se dégrade, puis s’améliore.
+
+!retenir Dix-huit cas, une seule méthode. La notion d’abord, le calcul ensuite, la phrase toujours.
+# Trente questions éclair | 8
+
+Trente questions, trente secondes chacune. Honorine tient le chronomètre, Karima tient les gaufres. Une bonne réponse, une bouchée. Solal a pris de l’avance sur le petit-déjeuner, pas sur les réponses.
+
+## Marchés et financement
+
+? 1. Le prix d’un bien monte de 5 %, la quantité demandée baisse de 1 %. La demande est…
++ Peu élastique
+~ Très élastique
+~ Parfaitement élastique
+> −1 ÷ 5 = −0,2. C’est souvent le cas d’un bien nécessaire.
+
+? 2. Sur un marché de concurrence parfaite, à long terme, le profit exceptionnel…
++ Disparaît, car de nouveaux vendeurs entrent
+~ Double
+~ Revient à l’État
+> L’entrée libre est la condition décisive.
+
+? 3. Une entreprise dominante baisse ses prix sous ses coûts pour faire fermer un rival. C’est…
++ Un abus de position dominante
+~ Une entente
+~ Une aide d’État
+> On parle de prix prédateurs.
+
+? 4. Un phare est un bien…
++ Non rival et non exclusif
+~ Rival et exclusif
+~ Rival et non exclusif
+> C’est l’exemple classique du bien collectif.
+
+? 5. Après la signature d’une assurance, le client devient moins prudent. C’est…
++ L’aléa moral
+~ L’antisélection
+~ L’effet de levier
+> Après le contrat, on cache ce que l’on fait.
+
+? 6. Un crédit bancaire de 50 000 € vient d’être accordé. La masse monétaire…
++ Augmente de 50 000 €
+~ Ne change pas
+~ Diminue de 50 000 €
+> Les crédits font les dépôts.
+
+? 7. Les taux d’intérêt baissent. Le prix des obligations anciennes…
++ Monte
+~ Baisse
+~ Ne bouge jamais
+> C’est la balançoire : l’un monte, l’autre descend.
+
+? 8. L’autofinancement est…
++ Un financement interne
+~ Un financement externe direct
+~ Un crédit
+> Il vient des bénéfices gardés.
+
+## Croissance
+
+? 9. Le PIB en valeur augmente de 4 %, les prix de 4 %. La croissance réelle est…
++ Nulle
+~ De 8 %
+~ De 4 %
+> Tout l’effet vient des prix.
+
+? 10. La productivité globale des facteurs mesure…
++ La croissance non expliquée par le travail et le capital
+~ Le nombre d’heures travaillées
+~ Le capital des ménages
+> On l’appelle aussi résidu de Solow.
+
+? 11. Chez Solow, la croissance par habitant à long terme vient…
++ Du progrès technique
+~ De l’épargne
+~ De la population
+> L’épargne change le niveau, pas le rythme durable.
+
+? 12. Une route qui rend toutes les entreprises plus productives illustre…
++ Barro et la croissance endogène
+~ Phillips et le chômage
+~ Ricardo et les échanges
+> L’infrastructure publique a des externalités positives.
+
+? 13. L’IDH réunit…
++ Santé, éducation, revenu
+~ Emploi, inflation, dette
+~ Climat, eau, forêt
+> Il est compris entre 0 et 1.
+
+? 14. Un appareil plus économe conduit à l’utiliser davantage. C’est…
++ L’effet rebond
+~ L’effet d’éviction
+~ L’effet d’aubaine
+> Jevons l’avait décrit pour le charbon.
+
+## État et Europe
+
+? 15. Corriger une pollution relève, selon Musgrave, de la fonction…
++ D’allocation
+~ De répartition
+~ De stabilisation
+> On corrige ce que le marché produit mal.
+
+? 16. Le solde primaire exclut…
++ Les intérêts de la dette
+~ Les retraites
+~ La TVA
+> Il montre l’effort hors passé.
+
+? 17. Le ratio de dette augmente tout seul quand…
++ Le taux d’intérêt dépasse la croissance en valeur
+~ La croissance dépasse le taux d’intérêt
+~ L’inflation est de 2 %
+> C’est l’effet boule de neige.
+
+? 18. Une relance est plus efficace quand…
++ Beaucoup d’usines et de personnes sont inoccupées
+~ L’économie importe presque tout
+~ La banque centrale relève ses taux
+> Moins de fuites et des capacités disponibles.
+
+? 19. L’objectif principal de la BCE est…
++ La stabilité des prix
+~ Le plein emploi
+~ Un euro fort
+> Une inflation de 2 % à moyen terme.
+
+? 20. Une inflation qui passe de 5 à 3 % est…
++ Une désinflation
+~ Une déflation
+~ Une stagflation
+> Les prix montent encore.
+
+? 21. L’Union négocie seule les accords commerciaux, car c’est une compétence…
++ Exclusive
+~ Partagée
+~ D’appui
+> La politique commerciale appartient à l’Union.
+
+## Travail et inégalités
+
+? 22. Sur le marché du travail, l’offre vient…
++ Des personnes
+~ Des entreprises
+~ De l’État
+> Elles offrent leur travail.
+
+? 23. Le taux de chômage se calcule sur…
++ La population active
+~ La population totale
+~ La population de plus de 15 ans
+> Emploi plus chômeurs.
+
+? 24. Un salaire volontairement élevé pour motiver est…
++ Un salaire d’efficience
+~ Un salaire de réserve
+~ Un salaire minimum
+> Henry Ford en est l’exemple célèbre.
+
+? 25. Un Gini de 0 signifie…
++ Une égalité parfaite
+~ Une inégalité totale
+~ Une pauvreté nulle
+> Tout le monde a le même revenu, même s’il est faible.
+
+? 26. Le modèle de Bismarck fonde la protection sur…
++ Le travail et les cotisations
+~ La citoyenneté et l’impôt
+~ La charité
+> Beveridge fonde la sienne sur la citoyenneté.
+
+## Monde
+
+? 27. Un pays doit se spécialiser, selon Ricardo, là où…
++ Il renonce au moins
+~ Il est toujours le meilleur du monde
+~ Il paie les salaires les plus bas
+> C’est l’avantage comparatif, pas l’avantage absolu.
+
+? 28. La vente croisée de voitures entre France et Allemagne est un commerce…
++ Intrabranche
+~ Triangulaire
+~ Interdit
+> Demande de différence et économies d’échelle.
+
+? 29. Un investissement est « direct » à partir de…
++ 10 % du capital
+~ 50 % du capital
+~ 1 % du capital
+> En dessous, c’est un placement.
+
+? 30. Selon Mundell, on ne peut avoir à la fois change fixe, capitaux libres et…
++ Une politique monétaire autonome
+~ Une dette publique
+~ Un salaire minimum
+> Deux sur trois, jamais trois.
+
+!retenir Vingt-cinq ou plus : passez aux sujets complets. Moins de vingt : relisez les chapitres concernés, sans vous fâcher.
+
+# Sujet complet n° 1 : l’énoncé | 8
+
+Installez-vous vraiment. Une table, quatre heures, une montre, des feuilles. Karima vous interdit les gaufres avant la fin de la première partie. Les textes marqués « d’après l’imagination du manuel » sont inventés pour l’exercice. Les chiffres, eux, sont réels.
+
+## Première partie : le dossier
+
+!retenir [Travail demandé] À l’aide du dossier et de vos connaissances : 1. Analysez le ralentissement de l’activité en France depuis 2023. 2. Expliquez l’origine de l’inflation en 2026 et le dilemme qu’elle pose à la Banque centrale européenne. 3. Présentez les effets, favorables et défavorables, d’une épargne élevée des ménages.
+
+**Document 1. Quelques indicateurs pour la France** (d’après l’Insee ; 2026 : prévision de décembre)
+
+| | 2023 | 2024 | 2025 | 2026 |
+| Croissance du PIB en volume, % | 1,6 | 1,5 | 0,8 | 0,2 |
+| Pouvoir d’achat du revenu disponible, % | | | − 0,4 | − 0,1 |
+| Taux d’épargne, % | | 18,5 | 17,9 | 17,4 (fin d’année) |
+
+**Document 2. Contributions à la croissance de 2025, en points** (d’après l’Insee)
+
+| Consommation | Investissement | Stocks | Commerce extérieur | Total |
+| + 0,3 | + 0,1 | + 0,5 | − 0,2 | + 0,8 (arrondis) |
+
+**Document 3. L’inflation sur un an en novembre 2026, en %** (d’après Eurostat et l’Insee)
+
+| Zone euro | Hausse | Par pays | Hausse |
+| Ensemble | 3,7 | Allemagne | 2,7 |
+| Énergie | 18,1 | France (indice national) | 2,8 |
+| Services | 3,1 | Espagne | 4,1 |
+| Inflation sous-jacente | 2,4 | Italie | 5,6 |
+
+**Document 4. Les taux de la BCE.** Après une période de baisse, la Banque centrale européenne a relevé ses taux. Depuis le 23 décembre 2026, la facilité de dépôt est à 2,75 %, le taux de refinancement à 2,90 %, le prêt marginal à 3,15 %. L’État français emprunte à dix ans autour de 4,8 % en novembre 2026.
+
+**Document 5. Paroles de Valbrune** (d’après l’imagination du manuel). « Mes clients viennent toujours, mais ils prennent une gaufre pour deux », dit une marchande. « Mon électricité a augmenté d’un tiers. Si je le mets dans le prix, je vends moins. Si je ne le mets pas, je travaille pour la compagnie d’électricité. » Le directeur d’une fabrique ajoute : « J’ai repoussé l’achat de ma machine. Mes commandes sont à neuf semaines, il m’en faudrait quinze. »
+
+**Document 6. Les finances publiques** (d’après l’Insee)
+
+| | 2025 | 3e trimestre 2026 |
+| Déficit public, % du PIB | 5,1 | |
+| Dette publique, % du PIB | 115,7 | 119,6 |
+
+**Document 7. L’épargne expliquée par un conseiller** (d’après l’imagination du manuel). « En 2020, mes clients ont épargné parce qu’ils ne pouvaient pas sortir. En 2022, parce que les prix montaient. En 2024, parce que les taux étaient bons. En 2026, parce qu’ils ont peur des impôts et de la retraite. Ils ont toujours une raison. L’argent va surtout sur des livrets et des contrats d’assurance. »
+
+**Document 8. Chômage** (d’après l’Insee). Au troisième trimestre 2026, 8,2 % des actifs sont au chômage, soit 2,63 millions de personnes.
+
+**Document 9. Deux conseillers se disputent** (d’après l’imagination du manuel). Le premier : « L’inflation est venue par un gazoduc. Monter les taux n’y changera rien et achèvera la croissance. » La seconde : « En 2021, on disait déjà cela. Les salaires ont suivi, puis les services. Quand on attend de voir le feu, il est trop tard. »
+
+## Seconde partie : la question problématisée
+
+**« La politique monétaire suffit-elle à stabiliser l’économie ? »**
+
+Vous répondrez de façon structurée et argumentée, en vous appuyant sur vos connaissances et, si nécessaire, sur le dossier.
+
+!attention Fermez ce livre après avoir recopié les questions. Le corrigé commence au chapitre suivant. Il n’aide que ceux qui ont d’abord cherché.
+
+# Sujet n° 1 : le corrigé | 8
+
+Treize heures. Honorine sonne la cloche. Voici **une** bonne copie, pas **la** bonne copie. Comparez les idées, pas les mots. Et comptez vos points avec la grille, comme si vous corrigiez celle du voisin.
+
+## Question 1. Le ralentissement
+
+En trois ans, la croissance française s’est presque éteinte. D’après le document 1, le PIB en volume augmentait de 1,6 % en 2023. Il n’a progressé que de 0,8 % en 2025, et la prévision pour 2026 est de 0,2 %. Il s’agit d’un **ralentissement** : la production augmente encore, à peine.
+
+Trois mécanismes l’expliquent. D’abord, la **demande des ménages** est faible. Leur pouvoir d’achat recule (−0,4 % en 2025) et leur taux d’épargne, 17,9 %, reste nettement au-dessus des 14 % environ observés avant 2020. Ensuite, les **entreprises** reportent leurs investissements : le document 5 montre qu’une fabrique attend des commandes. C’est l’effet **accélérateur**, combiné à des taux plus élevés. Enfin, l’**extérieur** retire 0,2 point en 2025.
+
+Le document 2 invite à la prudence. Plus de la moitié de la croissance de 2025 vient des **stocks**. Des produits ont été fabriqués sans être vendus. Quand les entreprises vident leurs stocks, cette contribution devient négative, ce qui aide à comprendre la faiblesse de 2026.
+
+**Nuance** : à côté de cette panne de demande, un problème d’offre demeure. La productivité par tête reste sous son niveau de 2019, ce qui réduit la croissance possible.
+
+## Question 2. L’inflation et le dilemme
+
+En novembre 2026, les prix augmentent de 3,7 % sur un an dans la zone euro. L’origine est visible dans le document 3 : l’**énergie** bondit de 18,1 %, tandis que l’inflation **sous-jacente** n’est que de 2,4 %. Il s’agit donc surtout d’une inflation **par les coûts** et **importée**, non d’un excès de demande. Les écarts entre pays (2,7 % en Allemagne, 5,6 % en Italie) s’expliquent notamment par leur dépendance énergétique et leurs politiques de prix.
+
+La BCE doit ramener l’inflation à 2 % à moyen terme. Or elle fait face à un **choc d’offre**, qui réduit l’activité **et** augmente les prix. D’où le dilemme du document 9 :
+
+- **relever les taux** ne fait pas baisser le prix du gaz et freine une activité déjà faible ;
+- **ne rien faire** risque de laisser l’inflation s’installer dans les **anticipations**, puis dans les salaires et les services, qui augmentent déjà de 3,1 %.
+
+La BCE a choisi de relever modérément ses taux (document 4). Le taux de dépôt, 2,75 %, reste inférieur à l’inflation : en termes **réels**, la politique n’est pas brutale. Elle protège surtout sa **crédibilité**. Mais un même taux s’applique à des pays différents : il est trop bas pour l’Italie et peut-être trop haut pour la France.
+
+## Question 3. Une épargne élevée
+
+L’épargne est la part du revenu non consommée. Avec 17,4 % à la fin de 2026, elle est l’une des plus élevées d’Europe.
+
+**Effets favorables.** Elle protège les ménages contre les imprévus : c’est l’épargne de **précaution** décrite dans le document 7. Elle peut financer l’investissement et la dette publique sans dépendre autant de l’étranger. Elle constitue une réserve de consommation future.
+
+**Effets défavorables.** À court terme, elle réduit la demande, comme le constate la marchande du document 5. Keynes parlait du **paradoxe de l’épargne** : si tout le monde épargne plus, le revenu total baisse, et l’épargne finale aussi. De plus, placée sur des livrets prudents, elle finance peu les entreprises innovantes.
+
+**Nuance.** Tout dépend de sa cause et de son usage. Une épargne née de la peur diminuerait avec la confiance. L’idée que les ménages épargnent pour payer de futurs impôts, l’**équivalence ricardienne**, trouve un écho dans le document 7. Réduire l’incertitude budgétaire serait alors aussi une politique de relance.
+
+## Question problématisée : une copie possible
+
+**Introduction.** Le 17 décembre 2026, la Banque centrale européenne a relevé ses taux pour contenir une inflation de 3,7 %, alors que la croissance française est presque nulle. La **politique monétaire** regroupe les décisions d’une banque centrale sur les taux d’intérêt et la quantité de monnaie. **Stabiliser** l’économie consiste à limiter les fluctuations de l’activité, de l’emploi et des prix. Une décision prise à Francfort peut-elle, seule, amortir tous les chocs ? Nous verrons que la politique monétaire est un outil puissant de stabilisation (I), mais que ses limites imposent de l’associer à d’autres politiques (II).
+
+**I. Un outil puissant.**
+
+**A. Elle agit sur la demande et les prix.** En relevant son taux directeur, la banque centrale renchérit le crédit. Les ménages reportent leurs achats, les entreprises leurs investissements : la demande ralentit et les prix montent moins vite. Les canaux sont nombreux : taux, crédit, prix des actifs, change. La hausse de 2022 et 2023, de −0,5 % à 4 %, a accompagné le retour de l’inflation de plus de 10 % à environ 2 %, même si la baisse de l’énergie y a beaucoup contribué. En sens inverse, une baisse des taux soutient l’activité en récession.
+
+**B. Elle agit sur les croyances.** Friedman, puis Kydland et Prescott, ont montré l’importance des **anticipations**. Une banque centrale indépendante et crédible obtient des prix stables à moindre coût. En 2012, une simple déclaration de Mario Draghi a fait baisser les taux italiens et espagnols. Les outils non conventionnels, comme les achats de titres, ont également évité l’effondrement du crédit en 2015 et 2020.
+
+**II. Un outil insuffisant.**
+
+**A. Elle est lente, aveugle et parfois impuissante.** Ses effets demandent un à deux ans. Elle frappe tous les secteurs et tous les pays de la zone de la même façon. Face à un **choc d’offre**, elle ne peut agir que sur les conséquences : elle ne produit pas de gaz. Et quand les taux sont déjà nuls, elle bute sur la **trappe à liquidité** : on peut offrir du crédit, pas obliger à emprunter.
+
+**B. Elle a besoin d’alliés.** La **politique budgétaire** peut cibler les ménages modestes ou un secteur : le chômage partiel de 2020 a évité des licenciements qu’aucun taux n’aurait empêchés. Le **dosage** des deux est décisif : utilisées en sens contraire, elles se neutralisent. Mais les marges budgétaires sont étroites, avec une dette de 119,6 % du PIB en France. Enfin, seules des **politiques structurelles** traitent les causes durables : énergie, compétences, concurrence. L’investissement dans l’énergie locale protégerait mieux contre le prochain choc qu’un quart de point de taux.
+
+**Conclusion.** La politique monétaire est nécessaire, car elle ancre la valeur de la monnaie. Elle n’est pas suffisante : elle ralentit ou accélère, sans choisir la route. La stabilité durable repose sur son accord avec le budget et les réformes. Reste une question propre à l’Europe : comment coordonner une seule banque centrale et vingt et un gouvernements ?
+
+## La grille
+
+| Critère | Points |
+| Question 1 : ralentissement bien nommé, chiffres habillés, deux mécanismes, stocks | 3 |
+| Question 2 : origine par les coûts, inflation sous-jacente, dilemme | 3 |
+| Question 3 : deux faces de l’épargne, une notion, une nuance | 3 |
+| Introduction : définitions, problématique, plan | 2 |
+| Mécanismes et auteurs utilisés à bon escient | 4 |
+| Exemples et faits exacts | 2 |
+| Conclusion qui répond | 1 |
+| Clarté, orthographe, soin | 2 |
+| **Total** | **20** |
+
+= Paradoxe de l’épargne : Chez Keynes, situation où la hausse de l’épargne de tous réduit le revenu, et finalement l’épargne elle-même.
+
+!retenir Si vous avez nommé le choc d’offre et le dosage des politiques, vous avez l’essentiel. Le reste est du style.
+
+# Sujet complet n° 2 : l’énoncé | 8
+
+Autre samedi, autre thème. Cette fois, le sac Ravel fait le tour du monde et vous le suivez. Mêmes règles : quatre heures, une montre, pas de gaufres. Mathurin vous souhaite bonne chance. Il le fait en silence, à cause des abeilles.
+
+## Première partie : le dossier
+
+!retenir [Travail demandé] À l’aide du dossier et de vos connaissances : 1. Analysez les échanges extérieurs de la France en 2025. 2. Expliquez pourquoi des entreprises françaises produisent à l’étranger et les effets possibles sur l’économie française. 3. Expliquez le risque de fuite de carbone, puis évaluez la réponse européenne.
+
+**Document 1. La balance courante de la France en 2025, soldes en milliards d’euros** (d’après la Banque de France)
+
+| Biens | Services | Dont voyages | Revenus primaires | Revenus secondaires | Compte courant |
+| − 58,0 | + 45,4 | + 20,0 | + 51,0 | − 50,0 | − 11,6 |
+
+**Document 2. Quelques soldes par partenaire** (d’après la Banque de France, même année)
+
+| Chine | Allemagne | Royaume-Uni |
+| − 36,7 | − 10,9 | + 22,2 |
+
+**Document 3. Les firmes multinationales françaises en 2024** (d’après l’Insee). 7 334 firmes, 58 500 filiales à l’étranger, 7,4 millions de salariés à l’étranger, soit 56 % de leurs effectifs. Dans l’autre sens, 2,3 millions de salariés travaillent en France dans des entreprises sous contrôle étranger.
+
+**Document 4. Investissements directs, 2025, en milliards d’euros** (d’après la Banque de France)
+
+| De la France vers l’étranger | De l’étranger vers la France |
+| 50,6 | 19,4 |
+
+**Document 5. Une décision de fabricant** (d’après l’imagination du manuel). « À Valbrune, une heure de travail me coûte 34 €, et l’on fait 3,4 sacs. À Porto, 15 € et 1,8 sac. À Tanger, 5 € et 1 sac. J’ai gardé ici le dessin, la coupe et la réparation. Mes clients américains veulent être livrés en dix jours : j’étudie un petit atelier au Mexique. »
+
+**Document 6. Émissions de la France** (d’après le service statistique du ministère et le Citepa). Émissions sur le territoire : 359 millions de tonnes en 2025. Empreinte : 8,3 tonnes par habitant, dont 52 % viennent des importations.
+
+**Document 7. Deux tonnes d’acier** (chiffres d’exercice)
+
+| | Acier européen | Acier importé |
+| Prix hors carbone | 650 € | 590 € |
+| Émissions, en tonnes de CO₂ | 1,5 | 2,1 |
+| Prix du carbone payé chez soi, par tonne | 80 € | 10 € |
+
+**Document 8. Un an de droits de douane.** En avril 2025, les États-Unis relèvent leurs droits de douane. En juillet, un accord avec l’Union les plafonne à 15 %. En février 2026, la Cour suprême américaine en annule la base juridique ; d’autres droits les remplacent.
+
+**Document 9. Un syndicaliste et une cliente** (d’après l’imagination du manuel). « Si l’on taxait les sacs importés à 40 %, on rouvrirait un atelier », dit le premier. « Et moi, répond la seconde, j’achèterais un sac de moins. Ou pas de chaussures. »
+
+## Seconde partie : la question problématisée
+
+**« Le protectionnisme protège-t-il l’emploi ? »**
+
+Vous répondrez de façon structurée et argumentée.
+
+# Sujet n° 2 : le corrigé | 8
+
+La cloche a sonné. Solal n’a pas entendu : il écrivait encore. Mme Delcourt pose sa main sur la feuille. « On rend, puis on respire, puis on compare. » Dans cet ordre.
+
+## Question 1. Les échanges de la France
+
+En 2025, le compte courant de la France est presque équilibré : −11,6 milliards d’euros, soit −0,4 % du PIB. Cet équilibre cache de fortes compensations.
+
+- Les **biens** sont lourdement déficitaires (−58 milliards). La France importe de l’énergie, de l’électronique et des vêtements. Son déficit avec la Chine atteint 36,7 milliards.
+- Les **services** rapportent 45,4 milliards, dont 20 pour les voyages.
+- Les **revenus primaires** ajoutent 51 milliards : dividendes des filiales, salaires des frontaliers.
+- Les **revenus secondaires** en retirent 50 : transferts des migrants, contribution au budget européen.
+
+Ces chiffres montrent une économie de services et de grands groupes, dont l’industrie nationale a perdu du terrain. Le document 3 éclaire ce point : les groupes français produisent beaucoup **à l’étranger**. Une partie de leur succès apparaît donc dans les revenus, et non dans les exportations.
+
+**Nuance.** Un déficit de biens ne signifie pas un appauvrissement. Mais il doit être financé : la position extérieure de la France est négative, à près de 30 % du PIB.
+
+## Question 2. Produire ailleurs
+
+Les 7 334 firmes multinationales françaises emploient 56 % de leurs salariés hors de France. Leurs raisons sont résumées par le paradigme de **Dunning** : un avantage propre, un avantage du lieu, un intérêt à garder l’activité dans le groupe.
+
+Le document 5 permet de calculer le **coût salarial unitaire** : Valbrune 10 € par sac, Porto 8,33 €, Tanger 5 €. L’écart de salaire est de 1 à 7, mais l’écart de coût seulement de 1 à 2, car la productivité diffère. Le coût n’est pourtant pas la seule raison. Le projet mexicain vise la **proximité du client** et la protection contre les droits de douane. C’est la première motivation des investissements directs.
+
+**Effets pour la France.** Défavorables : des emplois peu qualifiés disparaissent, des territoires sont fragilisés. Favorables : l’entreprise reste compétitive et garde les étapes les mieux payées (dessin, coupe, réparation), aux deux bouts de la **courbe du sourire** ; des bénéfices reviennent. L’effet net dépend de la capacité à **former** et à reclasser.
+
+## Question 3. La fuite de carbone
+
+Quand un pays fait payer le carbone et pas ses voisins, ses usines sont désavantagées. Le document 7 le montre. Acier européen : 650 + 1,5 × 80 = **770 €**. Acier importé : 590 + 2,1 × 10 = **611 €**. L’acheteur choisit l’importé, qui émet pourtant 0,6 tonne de plus. L’Europe perd des emplois et la planète gagne des émissions. C’est la **fuite de carbone**. Le document 6 en porte la trace : plus de la moitié de l’empreinte française vient des importations.
+
+La réponse est le **mécanisme d’ajustement carbone aux frontières**, en phase définitive depuis le 1er janvier 2026. L’importateur paie la différence : 2,1 × (80 − 10) = 147 €. L’acier importé revient à **758 €**. L’écart tombe de 159 à 12 €.
+
+**Évaluation.** Le mécanisme rétablit une égalité devant le carbone et pousse les partenaires à créer leur propre taxe. Mais il ne couvre que quelques produits, ne concerne pas encore les objets finis, et n’aide pas les exportateurs européens. Plusieurs pays y voient une protection déguisée, ce qui peut entraîner des rétorsions.
+
+## Question problématisée : une copie possible
+
+**Introduction.** En avril 2025, les États-Unis ont relevé leurs droits de douane en promettant le retour des usines. L’idée traverse les siècles : fermer la porte pour garder le travail. Le **protectionnisme** désigne l’ensemble des mesures qui limitent les importations : droits de douane, quotas, normes, subventions. L’**emploi** s’entend ici dans toute l’économie, pas seulement dans le secteur protégé. Protéger des entreprises, est-ce protéger l’emploi ? Si la protection peut sauver des emplois visibles et ciblés (I), elle en détruit souvent d’autres, moins visibles, et ne remplace pas une politique d’adaptation (II).
+
+**I. La protection peut préserver des emplois, sous conditions.**
+
+**A. Elle laisse du temps.** Une industrie **naissante** ne peut pas affronter tout de suite des géants étrangers. Friedrich List défendait un protectionnisme **éducateur**, temporaire. La Corée du Sud l’a appliqué en exigeant des exportations en échange. Nicholas Kaldor a étendu l’argument aux industries **vieillissantes** : amortir la chute donne le temps de reconvertir les salariés. Le « choc chinois » étudié par Autor montre le prix d’une adaptation trop brutale : des régions américaines en souffrent encore plus de dix ans après.
+
+**B. Elle corrige une concurrence déloyale.** Quand un rival est subventionné ou vend sous son coût, un droit **antidumping** rétablit des règles égales. Le mécanisme carbone de l’Union relève de cette logique : il ne ferme pas la porte, il fait payer la même chose à tous. Dans des secteurs stratégiques, comme les médicaments ou les puces, une production locale est aussi une assurance.
+
+**II. Mais elle déplace ou détruit souvent plus d’emplois qu’elle n’en sauve.**
+
+**A. Des pertes invisibles.** Un droit de douane est un impôt payé surtout par les acheteurs. La cliente du document 9 achètera un sac de moins ou se privera de chaussures : l’emploi sauvé dans l’atelier est perdu dans un magasin. Les entreprises qui **utilisent** le produit taxé perdent aussi en compétitivité : aux États-Unis, l’acier emploie bien moins de monde que les usines qui en consomment. Dans des **chaînes de valeur mondiales**, taxer ses importations revient à taxer ses exportations. Enfin, les partenaires **ripostent**, comme en 1930, quand le commerce mondial s’est effondré.
+
+**B. L’essentiel se joue ailleurs.** Ricardo rappelle que l’échange élève le revenu global, donc les emplois possibles. Une grande partie du recul de l’emploi industriel vient de la **productivité**, pas des importations. Une usine rouverte derrière un mur de douane serait très automatisée. L’emploi dépend davantage des **compétences**, de la demande, de l’innovation et de la compétitivité **hors prix**. Le fabricant de Valbrune garde ses salariés grâce au dessin et à la réparation, pas grâce à une taxe. Protéger la **personne** par la formation et un revenu, comme le propose la flexicurité, est plus solide que protéger le poste.
+
+**Conclusion.** Le protectionnisme protège **des** emplois, rarement **l’emploi**. Limité dans le temps, ciblé et justifié, il peut accompagner une transition. Général et durable, il coûte plus qu’il ne rapporte. Reste une question que la théorie ne règle pas : comment convaincre les perdants d’une ouverture dont les gains vont à tous et les pertes à quelques-uns ?
+
+## La grille
+
+| Critère | Points |
+| Question 1 : soldes bien lus, compensations, revenus des groupes | 3 |
+| Question 2 : Dunning, coût salarial unitaire calculé, effets des deux côtés | 3 |
+| Question 3 : calculs 770, 611 et 758 €, fuite de carbone, limites du mécanisme | 3 |
+| Introduction : définitions, problématique, plan | 2 |
+| Mécanismes et auteurs à bon escient | 4 |
+| Exemples et faits exacts | 2 |
+| Conclusion qui répond | 1 |
+| Clarté, orthographe, soin | 2 |
+| **Total** | **20** |
+
+!retenir Le mot décisif du sujet était « l’emploi », pas « protectionnisme ». Des emplois, ou l’emploi ? Toute la copie tient dans cet article.
+# Le carnet des auteurs | 8
+
+Solal a collé des étiquettes sur les ruches, sur le réfrigérateur et sur le chat. Le chat s’appelle Ricardo depuis mardi. Pour les auteurs, une seule règle : un nom sans son idée ne vaut rien, une idée sans son nom vaut encore beaucoup.
+
+## Les fondateurs
+
+| Auteur | Une idée en une ligne | Où s’en servir |
+| Adam **Smith**, 1776 | La main invisible ; la division du travail | Marché, spécialisation |
+| David **Ricardo**, 1817 | L’avantage comparatif ; rendements décroissants | Échanges, dette (équivalence) |
+| Jean-Baptiste **Say** | L’offre crée sa propre demande | Politique de l’offre |
+| Thomas **Malthus** | La population pourrait dépasser les ressources | Limites de la croissance |
+| Karl **Marx** | Exploitation, accumulation, crises | Partage, machines, inégalités |
+| Léon **Walras**, 1874 | L’équilibre de tous les marchés | Concurrence parfaite |
+| Vilfredo **Pareto** | Ne plus pouvoir améliorer sans léser | Efficacité, pas justice |
+| Alfred **Marshall** | Offre et demande, élasticité, économies externes | Marchés, externalités |
+
+## Le vingtième siècle, côté demande et État
+
+| Auteur | Une idée en une ligne | Où s’en servir |
+| John Maynard **Keynes**, 1936 | La demande attendue fixe l’emploi | Relance, chômage, trappe à liquidité |
+| Michal **Kalecki**, Nicholas **Kaldor** | Le partage du revenu agit sur la demande ; le carré magique | Répartition, objectifs |
+| Richard **Musgrave**, 1959 | Allocation, répartition, stabilisation | Rôle de l’État |
+| Arthur **Pigou**, 1920 | Taxer le dommage | Externalités |
+| Paul **Samuelson** | Définition du bien collectif | Biens collectifs, commerce |
+| Arthur **Okun**, 1962 | Croissance et chômage | Emploi |
+| Hyman **Minsky** | La stabilité rend instable | Crises financières |
+
+## Côté marché et monnaie
+
+| Auteur | Une idée en une ligne | Où s’en servir |
+| Joseph **Schumpeter** | Destruction créatrice, grappes d’innovations | Croissance, concurrence |
+| Friedrich **Hayek** | Les prix transportent l’information | Libéralisme, critique du plan |
+| Milton **Friedman** | L’inflation est monétaire ; chômage naturel ; revenu permanent | Monnaie, relance |
+| Robert **Lucas** | Anticipations rationnelles ; capital humain | Politique économique, croissance |
+| Robert **Barro** | Ménages prévoyants ; infrastructures publiques | Dette, croissance |
+| Ronald **Coase**, 1960 et 1937 | Négocier les droits ; coûts de transaction | Externalités, entreprise |
+| James **Buchanan** | L’État a aussi ses intérêts | Défaillances de l’État |
+
+## Information, règles et communs
+
+| Auteur | Une idée en une ligne | Où s’en servir |
+| George **Akerlof**, 1970 | Le marché des citrons | Antisélection |
+| Michael **Spence** | Le signal | Diplôme, garantie |
+| Joseph **Stiglitz** | Filtrage, rationnement du crédit | Assurance, banque, mesure du progrès |
+| Elinor **Ostrom** | Un groupe peut gérer un bien commun | Environnement |
+| Kydland et Prescott | Une promesse doit être crédible | Banque centrale |
+| John **Nash** | Personne ne change seul | Oligopole, cartels |
+
+## Croissance, travail, inégalités
+
+| Auteur | Une idée en une ligne | Où s’en servir |
+| Robert **Solow**, 1956 | Le capital s’essouffle, le progrès continue | Croissance |
+| Paul **Romer** | Les idées ne s’usent pas | Recherche |
+| Philippe **Aghion**, Peter **Howitt**, Joel **Mokyr** | L’innovation remplace l’innovation | Croissance, Nobel 2025 |
+| Gary **Becker**, Theodore **Schultz** | Le capital humain | Formation, salaires |
+| William **Baumol** | Marchés contestables ; services plus chers | Concurrence, productivité |
+| Alfred **Sauvy** | Le déversement | Machines et emplois |
+| David **Autor** | Les tâches répétitives disparaissent | Emploi, choc chinois |
+| Simon **Kuznets** | Une cloche des inégalités | Développement |
+| Thomas **Piketty** | r > g | Patrimoine |
+| John **Rawls**, Amartya **Sen** | Justice derrière le voile ; capabilités | Équité, développement |
+| Esther **Duflo** | Tester les politiques | Pauvreté |
+| Gøsta **Esping-Andersen** | Trois États-providence | Protection sociale |
+
+## Le monde
+
+| Auteur | Une idée en une ligne | Où s’en servir |
+| Heckscher, Ohlin, Samuelson | On exporte ce qui utilise le facteur abondant | Spécialisation |
+| Paul **Krugman** | Économies d’échelle et variété | Échanges entre semblables |
+| Bernard **Lassudrie-Duchêne** | Demande de différence | Échanges entre semblables |
+| Friedrich **List** | Protéger l’enfant, pas l’adulte | Protectionnisme |
+| Samir **Amin** | Centre et périphérie | Développement inégal |
+| John **Dunning** | Avantage, lieu, internalisation | Multinationales |
+| Béla **Balassa** | Cinq degrés d’intégration | Régions |
+| Robert **Mundell** | Zone monétaire optimale, triangle | Euro |
+
+? Quel couple « auteur, idée » est faux ?
++ Coase et la taxe égale au dommage
+~ Pigou et la taxe égale au dommage
+~ Ostrom et la gestion par un groupe
+> La taxe est de Pigou. Coase propose de définir des droits et de négocier.
+
+!exemple [Quinze suffisent] Le jury ne compte pas les noms. Avec Smith, Ricardo, Keynes, Schumpeter, Friedman, Pigou, Coase, Ostrom, Akerlof, Solow, Musgrave, Mundell, Krugman, Sen et Piketty, vous pouvez traiter presque tous les sujets.
+
+!retenir Un auteur est un outil. On ne sort pas toute la boîte pour planter un clou.
+
+# Les formules et les chiffres | 8
+
+Deux pages à relire dans le train. Honorine les a affichées dans sa cuisine. Depuis, elle calcule l’élasticité de ses invités : quand elle réduit le dessert, ils partent plus vite.
+
+## Les formules, rangées par module
+
+| Notion | Formule |
+| Valeur ajoutée | production − consommations intermédiaires |
+| Excédent brut (EBE) | valeur ajoutée − salaires et cotisations − impôts sur la production + aides |
+| Taux de marge | EBE ÷ valeur ajoutée |
+| Élasticité de la demande | variation en % de la quantité ÷ variation en % du prix |
+| Taux d’épargne | épargne ÷ revenu disponible |
+| Part autofinancée | épargne ÷ investissement |
+| Équation des échanges | M × V = P × Y |
+| Prix d’un titre à un an | montant reçu ÷ (1 + taux) |
+
+| Notion | Formule |
+| PIB par la demande | C + G + I + variation de stocks + X − M |
+| Volume | valeur ÷ indice des prix × 100 |
+| Contribution à la croissance | poids × croissance de l’élément |
+| Productivité horaire | production ÷ heures |
+| Durée de doublement | 70 ÷ taux de croissance |
+| Déficit primaire | déficit − intérêts |
+| Solde primaire stabilisant | dette × (taux d’intérêt − croissance en valeur) |
+| Multiplicateur simple | 1 ÷ (1 − part dépensée dans le pays) |
+| Taux d’intérêt réel | taux − inflation, environ |
+
+| Notion | Formule |
+| Taux de chômage | chômeurs ÷ actifs |
+| Taux d’emploi | emploi ÷ population en âge de travailler |
+| Niveau de vie | revenu disponible ÷ unités de consommation |
+| Rapport interdécile | D9 ÷ D1 |
+| Seuil de pauvreté | 60 % de la médiane |
+| Taux de couverture | X ÷ M × 100 |
+| Taux d’ouverture | ((X + M) ÷ 2) ÷ PIB |
+| Coût salarial unitaire | coût horaire ÷ productivité horaire |
+
+## Vingt chiffres pour décorer une copie
+
+!attention Ces chiffres étaient les derniers connus à la fin de décembre 2026. Avant l’examen, vérifiez les plus récents sur les sites de l’Insee, de la Banque de France et d’Eurostat. Dans la copie, écrivez toujours l’année.
+
+| France | Valeur |
+| PIB, 2025 | 2 991 milliards d’euros |
+| Croissance, 2025 ; prévision 2026 | 0,8 % ; 0,2 % |
+| Inflation, novembre 2026 | 2,8 % |
+| Chômage, 3e trimestre 2026 | 8,2 % |
+| Chômage des 15 à 24 ans | 21 % |
+| Emplois vacants | 480 300 |
+| Déficit public, 2025 | 5,1 % du PIB |
+| Dette publique, fin septembre 2026 | 119,6 % du PIB |
+| Dépenses publiques, 2025 | 57,3 % du PIB |
+| Prélèvements obligatoires, 2025 | 43,6 % du PIB |
+| Prestations sociales, 2025 | 32,1 % du PIB |
+| Taux d’épargne, 2025 | 17,9 % |
+| Niveau de vie médian, 2024 | 2 228 € par mois |
+| Taux de pauvreté, 2024 | 15,4 % |
+| Patrimoine détenu par les 10 % les plus riches | 48 % |
+| Compte courant, 2025 | − 0,4 % du PIB |
+
+| Europe et monde | Valeur |
+| Inflation zone euro, novembre 2026 | 3,7 % |
+| Taux de dépôt de la BCE, 23 décembre 2026 | 2,75 % |
+| Chômage zone euro, octobre 2026 | 6,6 % |
+| Budget de l’Union, 2026 | 192,8 milliards d’euros |
+| Prix du quota de carbone, décembre 2026 | environ 81 € |
+| Croissance mondiale, prévision 2026 du FMI | 3,1 % |
+
+?! Sans regarder plus haut, calculez : 1. le solde primaire d’un pays dont le déficit est de 4 % et les intérêts de 2,5 % du PIB ; 2. le taux d’ouverture avec X = 300, M = 340, PIB = 1 000 ; 3. la durée de doublement à 3,5 % ; 4. le taux de couverture du point 2 ; 5. le taux réel avec un taux de 4,2 % et une inflation de 2,8 %.
+> **1.** −4 + 2,5 = −1,5 % : un déficit primaire de 1,5 % du PIB.
+> **2.** 320 ÷ 1 000 = 32 %.
+> **3.** 70 ÷ 3,5 = 20 ans.
+> **4.** 300 ÷ 340 = 88,2 %.
+> **5.** Environ 1,4 %.
+
+!retenir Vingt formules, vingt chiffres. Le reste se retrouve en raisonnant.
+
+# Dix erreurs, la veille et le miel | 8
+
+Dernier samedi avant l’épreuve. La place Haute sent la cire et la gaufre. Mathurin ferme sa caisse. « Tu as peur ? » Solal réfléchit. « Un peu. » « Bien. Une abeille qui n’a peur de rien ne rentre pas à la ruche. »
+
+## Les dix erreurs que l’on ne fera plus
+
+1. Confondre **point** et pour cent.
+2. Confondre **déficit** et dette.
+3. Confondre **désinflation** et déflation.
+4. Dire que les jeunes **chômeurs** sont une part de **tous** les jeunes.
+5. Croire que l’entreprise reçoit de l’argent quand son action monte.
+6. Écrire que « l’offre » de travail vient des entreprises.
+7. Confondre **antisélection** (avant) et **aléa moral** (après).
+8. Appeler « bien public » tout ce que fait l’État.
+9. Citer un auteur **sans** son mécanisme.
+10. Oublier de **répondre** à la question dans la conclusion.
+
+!scene Karima ajoute une onzième erreur : « Oublier de manger. » Mme Delcourt l’écrit au tableau, avec le même sérieux que les autres.
+
+## Les quinze jours d’avant
+
+| Jours | Travail |
+| J − 15 à J − 11 | Relire un encadré « à retenir » par chapitre, un module et demi par jour |
+| J − 10 | Sujet complet n° 1, en quatre heures |
+| J − 9 | Corrigé, et liste de vos trois faiblesses |
+| J − 8 à J − 5 | Retravailler ces chapitres ; dix brouillons de problématiques |
+| J − 4 | Sujet complet n° 2 |
+| J − 3 | Mettre à jour vos vingt chiffres |
+| J − 2 | Le carnet des auteurs et les formules |
+| J − 1 | Presque rien |
+
+## La veille
+
+Une convocation, une pièce d’identité, deux stylos, une montre qui n’est pas connectée, une bouteille d’eau. Pour la calculatrice, lisez la consigne de votre convocation. Un repas normal. On ne découvre pas une nouvelle recette ce soir-là, ni un nouvel auteur.
+
+## Le matin
+
+- Lisez **tout** le sujet avant d’écrire un mot.
+- Si une question vous paraît impossible, commencez par une autre. Elle deviendra possible.
+- Écrivez lisiblement. Un correcteur est un être humain qui a déjà lu quarante copies.
+- Gardez quinze minutes pour relire. C’est le quart d’heure le mieux payé de la journée.
+
+? Il reste dix minutes et votre seconde partie n’est qu’à moitié rédigée. Que faites-vous ?
++ J’écris en phrases courtes les idées qui manquent, puis une conclusion de quatre lignes
+~ Je recopie l’introduction au propre
+~ Je souligne les titres en trois couleurs
+> Une idée écrite simplement rapporte. Une idée restée au brouillon, rien.
+
+## Ce qui reste après l’examen
+
+Dans dix ans, vous aurez oublié la date de la courbe de Phillips. Mais vous lirez un journal autrement. On vous dira « les prix baissent », et vous demanderez s’ils baissent ou s’ils montent moins vite. On vous promettra une mesure gratuite, et vous chercherez qui la paie. On vous montrera une moyenne, et vous demanderez la médiane. C’est cela, le diplôme invisible.
+
+Un client vous dira : « Je n’augmente pas mes prix, j’ai peur de perdre du monde. » Vous sortirez un crayon, et vous parlerez d’élasticité **sans** prononcer le mot. Il croira que vous êtes un bon comptable. Il aura raison.
+
+!scene [Épilogue] En juillet, une enveloppe arrive place Haute. Solal l’ouvre avec un couteau à miel, ce qui est une mauvaise idée. Honorine lit par-dessus son épaule. Karima offre des gaufres à toute la rue, et le PIB de Valbrune fait un petit bond. Mathurin ne dit rien. Il va peindre un nom sur une ruche neuve, avec soin, en bleu ciel. Quand il s’écarte, on peut lire : « Solal ». Dedans, ça bourdonne déjà.
+
+!retenir Choisir, c’est renoncer. Échanger, c’est gagner à deux. Comprendre, c’est ne plus se laisser raconter n’importe quoi. Bonne chance.`,"dcg-ue-6-finance-d-entreprise":`# Dix mille fromages et pas un euro | 1
 
 À Saint-Jean-Pied-de-Port, au pied des Pyrénées, la Fromagerie des Trois Cols affine du fromage de brebis. Dans ses caves, dix mille meules dorment en silence. Dehors, les commandes explosent. Et ce lundi matin, le compte en banque affiche − 830 000 €. Maialen, la directrice, pose la question que se posent un jour tous les patrons : « On n’a jamais autant vendu. Alors où est l’argent ? »
 
