@@ -91193,7 +91193,12137 @@ Le compte épargne-temps, ou **CET**, garde du temps pour un projet : voyage, fo
 = Congé collectif : La fermeture de l’entreprise pour les congés de tous.
 = CET : Un compte où l’on garde des heures pour plus tard.
 
-!retenir Un congé bien placé repose deux fois : la personne qui part et l’équipe qui reste.`,"ia-comprendre-l-ia-et-le-big-data":`# La question qui a tout commencé | 1
+!retenir Un congé bien placé repose deux fois : la personne qui part et l’équipe qui reste.`,"ia-apprentissage-automatique":`# Une règle ou un exemple ? | 1
+
+À Wiltz, la compagnie des Autocars Escargot transporte des gens depuis 1961. Sa devise est peinte sur chaque portière : « On arrive. » Elle ne dit pas quand. Ce lundi, vingt personnes ont téléphoné pour demander si le car de 8 heures serait en retard. Philomène, la directrice, a répondu vingt fois : « Peut-être. » Maxence, le nouveau, lève la main : « Et si on le savait d’avance ? » Klaxon, le teckel de la maison, soulève une oreille.
+
+%base
+# python
+%prepare
+import random, math
+from datetime import date, timedelta
+random.seed(1998)
+def ecrire(nom, titre, lignes):
+    with open(nom, "w", encoding="utf-8") as f:
+        f.write(titre + "\\n")
+        for l in lignes: f.write(";".join("" if x is None else str(x) for x in l) + "\\n")
+def borne(x, a, b): return max(a, min(b, x))
+villes = {"Luxembourg": 62, "Ettelbruck": 24, "Arlon": 47, "Trèves": 78, "Vianden": 31, "Bastogne": 21}
+t = []
+for i in range(720):
+    j = date(2026, 1, 5) + timedelta(random.randrange(330))
+    while j.weekday() == 6: j += timedelta(1)
+    v = random.choice(list(villes)); h = random.choice([6, 7, 7, 8, 8, 10, 12, 14, 16, 17, 17, 18, 20])
+    p = round(max(0, random.gauss(-1, 4)), 1); tr = int(random.random() < (.3 if v in ("Luxembourg", "Trèves") else .12))
+    pointe = h in (7, 8, 17, 18)
+    n = round(borne(random.gauss(34 if pointe else 20, 8), 2, 55))
+    r = -2 + .055 * villes[v] + 4 * tr + .3 * p + (5 if pointe else 0) + (7 if pointe and v == "Luxembourg" else 0) + (.7 * p if tr else 0) + .07 * n + (2 if j.weekday() == 4 else 0) + random.gauss(0, 2.4)
+    t.append([j, v, h, villes[v], p, tr, n, max(0, round(r))])
+t.sort(key=lambda x: (x[0], x[2]))
+ecrire("trajets.csv", "numero;jour;ville;heure;km;pluie;travaux;passagers;retard", [[i + 1] + l for i, l in enumerate(t)])
+%fin
+
+## Séraphin sait, mais ne sait pas dire
+
+Séraphin conduit depuis trente ans. Le matin, il regarde le ciel, la route, l’heure, et annonce : « Ce sera dix minutes. » Il se trompe rarement. Maxence lui demande sa règle. Séraphin réfléchit longtemps. « Eh bien… il pleut. Et c’est vendredi. Et il y a les travaux. Enfin, cela dépend. »
+
+Séraphin a **appris par l’expérience**. Il a vu des milliers de trajets. Quelque part dans sa tête, une recette s’est formée. Il l’utilise, sans pouvoir l’écrire.
+
+L’apprentissage automatique cherche à faire la même chose avec un ordinateur. On lui montre des trajets passés, avec le retard de chacun. Il en tire une recette. Puis on l’applique au trajet de demain.
+
+= Apprentissage automatique : Façon de programmer où la machine tire une règle de calcul à partir d’exemples, au lieu de recevoir la règle toute faite.
+= Modèle : Le résultat de l’apprentissage : une règle de calcul que l’on peut appliquer à un cas nouveau.
+
+## Deux façons de programmer
+
+| Avec une règle écrite | Avec un apprentissage |
+| Une personne connaît la règle | Une personne a des exemples |
+| Elle l’écrit en code | La machine cherche la règle |
+| Le code applique | Le modèle applique |
+| Toujours la même réponse | Une réponse probable |
+
+Une règle écrite convient quand on **sait** : la TVA, la réduction des moins de 12 ans, le nombre de places d’un car. L’apprentissage convient quand on **sent** sans savoir dire : reconnaître un visage, deviner un retard, repérer un message fâché.
+
+%flux De l’expérience à la prévision : Des exemples avec leur réponse > Un algorithme qui cherche une règle > Un modèle > Un cas nouveau > Une prévision
+
+## Un mot à ne pas confondre : algorithme
+
+Un **algorithme** est une suite d’étapes. Une recette de crêpes en est un. En apprentissage, l’algorithme est la **méthode d’étude**. Le modèle est **ce qui a été appris**. Deux élèves suivent la même méthode, avec deux livres différents : ils n’apprennent pas la même chose.
+
+| Mot | À l’école | Chez Escargot |
+| Exemples | Les exercices corrigés | 720 trajets passés |
+| Algorithme | La méthode de travail | La façon de chercher |
+| Modèle | Ce que l’élève a compris | La recette du retard |
+| Prévision | La réponse à l’examen | Le retard de demain |
+
+## Ce que les données montrent déjà
+
+Avant de parler de machine, regardons. Maxence a recopié les carnets de route de l’année.
+
+\`\`\`python
+import pandas as pd
+
+trajets = pd.read_csv("trajets.csv", sep=";", parse_dates=["jour"])
+print(len(trajets), "trajets")
+print("Retard moyen :", round(trajets["retard"].mean(), 1), "minutes")
+print(trajets.groupby("travaux")["retard"].mean().round(1))
+\`\`\`
+
+\`\`\`resultat
+720 trajets
+Retard moyen : 7.2 minutes
+travaux
+0     6.2
+1    11.9
+Name: retard, dtype: float64
+\`\`\`
+
+Sept minutes de retard en moyenne. Avec des travaux, presque douze. Sans travaux, six. Une simple moyenne par groupe raconte déjà une histoire. Un modèle fera la même chose, mais avec toutes les colonnes à la fois.
+
+!attention Un modèle n’a pas d’intuition magique. Tout ce qu’il sait vient des lignes qu’on lui a montrées. Si aucun trajet ne s’est fait sous la neige, il ne sait rien de la neige.
+
+## Est-ce de l’intelligence ?
+
+L’apprentissage automatique est **une partie** de l’intelligence artificielle. Les assistants qui écrivent des textes en font aussi, à une échelle énorme. Mais un modèle qui prévoit un retard ne comprend ni la pluie, ni l’attente, ni la colère d’un passager. Il fait des additions bien choisies.
+
+? Pour quel travail un apprentissage est-il inutile ?
+~ Deviner si un client annulera
++ Appliquer le tarif réduit aux moins de 12 ans
+~ Reconnaître un message fâché
+~ Prévoir l’affluence d’un samedi
+> La règle est connue et tient en une ligne. L’apprendre avec des exemples ajouterait du travail et des erreurs.
+
+?! Séraphin dit : « Quand Germaine fume, c’est qu’il fait froid. » Germaine est le plus vieux car de la maison. Est-ce une règle écrite ou un apprentissage ? Que faudrait-il pour en faire un modèle ?
+> C’est un apprentissage humain : Séraphin a remarqué un lien, à force de voir des matins froids.
+> Pour en faire un modèle, il faudrait des exemples : pour chaque matin, la température et une colonne « a fumé », oui ou non.
+> Avec une cinquantaine de matins, une machine pourrait trouver la température à partir de laquelle Germaine commence à fumer.
+> Gontran, le mécanicien, préférerait changer le joint. C’est parfois la meilleure réponse à une question de données.
+
+!scene Philomène écoute l’exposé de Maxence jusqu’au bout. « Donc, vous voulez remplacer Séraphin par un ordinateur ? » Silence. Séraphin repose son café. « Non, répond Maxence. Je veux que l’ordinateur réponde au téléphone à sa place. » Séraphin reprend son café. Le projet est adopté.
+
+!retenir On écrit une règle quand on la connaît. On l’apprend quand on a des exemples et que personne ne sait la dire. Un modèle est la recette que la machine a tirée des exemples.
+
+# Trois façons d’apprendre | 1
+
+Un enfant apprend de trois manières. On lui montre et on lui dit le nom. Ou bien il trie seul ses cailloux. Ou bien il touche le radiateur, une fois. Les machines font pareil, sauf pour le radiateur.
+
+## Avec la réponse : l’apprentissage supervisé
+
+On donne à la machine des cas **et leur réponse**. Voici 720 trajets, voici le retard de chacun. À toi de trouver le lien.
+
+C’est la famille la plus utilisée dans les entreprises, et la plus grande partie de ce livre. Elle répond à deux sortes de questions.
+
+| Question | Réponse | Nom |
+| Combien de minutes de retard ? | Un nombre | Régression |
+| Ce voyageur viendra-t-il ? | Oui ou non | Classification |
+| De quoi parle ce message ? | Une catégorie parmi cinq | Classification |
+| Combien de passagers samedi ? | Un nombre | Régression |
+
+= Apprentissage supervisé : Apprentissage à partir d’exemples dont on connaît la réponse.
+= Régression : Prévision d’un nombre sur une échelle.
+= Classification : Prévision d’une catégorie prise dans une liste.
+
+Le mot « régression » surprend. Il vient d’une étude du dix-neuvième siècle sur la taille des enfants. Les parents très grands avaient des enfants grands, mais un peu moins : leurs tailles « régressaient » vers la moyenne. Le nom est resté. Il n’a rien de triste.
+
+## Sans réponse : l’apprentissage non supervisé
+
+Ursule tient le guichet. Elle a 420 cartes d’abonnés dans une boîte. Personne n’a écrit de catégorie dessus. Elle peut pourtant faire des tas : ceux du matin, les étudiants, les amateurs d’excursions.
+
+La machine sait faire ces tas. Elle rapproche ce qui se ressemble. Elle sait aussi signaler **ce qui ne ressemble à rien**, comme un moteur qui chauffe d’une drôle de façon.
+
+= Apprentissage non supervisé : Recherche de groupes ou de cas étranges dans des données sans réponse connue.
+
+## Par essais : l’apprentissage par renforcement
+
+Ici, pas d’exemples. La machine **agit**, reçoit une récompense ou une punition, et recommence. Un programme apprend ainsi à jouer aux échecs contre lui-même. Il perd des milliers de fois, ce qui ne le vexe pas.
+
+En entreprise, on rencontre surtout une version simple : proposer plusieurs affiches, regarder laquelle attire le plus, et montrer plus souvent la meilleure.
+
+= Apprentissage par renforcement : Apprentissage par essais, guidé par des récompenses.
+
+%matrice Quatre outils à ranger : Prévoir un retard = Supervisé, un nombre > Trier des messages = Supervisé, une catégorie > Grouper des clients = Non supervisé > Choisir la meilleure affiche = Par renforcement
+
+## Et les assistants qui parlent ?
+
+Les grands modèles de langage mélangent les familles. On cache un mot dans une phrase, et le modèle doit le deviner. La réponse est dans le texte lui-même : personne n’a besoin de l’écrire. On parle d’apprentissage **auto-supervisé**. Ensuite, des personnes notent ses réponses, et il apprend par renforcement à donner celles que l’on préfère.
+
+## Reconnaître la famille en une question
+
+%flux Une seule question suffit : Avez-vous la réponse pour les cas passés ? > Oui : supervisé > Non, mais vous cherchez des groupes : non supervisé > Non, mais vous pouvez essayer : renforcement
+
+!exemple « Quels clients vont partir ? » On connaît ceux qui sont déjà partis : supervisé. « Quelles sortes de clients avons-nous ? » Personne ne l’a jamais écrit : non supervisé.
+
+? Ursule veut savoir dans quel tas ranger une nouvelle carte, alors que tous les tas existent déjà et portent un nom. Quelle famille ?
++ Supervisé : une classification
+~ Non supervisé, car il y a des tas
+~ Par renforcement
+~ Aucune, il faut demander à Klaxon
+> Les réponses existent : chaque ancienne carte porte le nom de son tas. La machine apprend à ranger la suivante.
+
+?! Pour chaque projet, donnez la famille et, si besoin, régression ou classification. 1. Estimer le prix d’un appartement. 2. Trouver des profils d’acheteurs dans une base sans étiquette. 3. Dire si une photo montre un pneu usé. 4. Régler un chauffage qui apprend à dépenser moins, jour après jour.
+> 1. Supervisé, régression : on prévoit un prix, à partir de ventes connues.
+> 2. Non supervisé : on cherche des groupes que personne n’a nommés.
+> 3. Supervisé, classification : usé ou non, à partir de photos déjà jugées.
+> 4. Par renforcement : le chauffage agit, mesure la dépense et le confort, puis ajuste.
+
+!scene « Et moi, demande Ursule, je suis supervisée ? » Philomène, dans le bureau d’à côté : « En permanence, Ursule. »
+
+!retenir Avec la réponse : supervisé. Sans la réponse : non supervisé. Par essais : renforcement. Un nombre à prévoir : régression. Une catégorie : classification.
+
+# La bonne question | 1
+
+« Je veux tout prévoir », déclare Philomène, qui revient d’un congrès avec un stylo publicitaire. Maxence ouvre un carnet. « D’accord. Et quand vous aurez la réponse, vous ferez quoi ? » Philomène regarde son stylo. Il n’écrit pas non plus.
+
+## Commencer par la fin
+
+Un modèle ne sert pas à savoir. Il sert à **décider**. La première question est donc : qui fera quoi de différent, grâce à la réponse ?
+
+| Réponse du modèle | Décision possible |
+| 15 minutes de retard prévues | Prévenir les passagers la veille au soir |
+| Ce voyageur risque de ne pas venir | L’appeler, ou proposer sa place |
+| Ce moteur chauffe bizarrement | Le faire contrôler avant le départ |
+| Beaucoup de monde samedi | Sortir un second car |
+
+Si la case de droite reste vide, on s’arrête là. Une prévision sans décision est un horoscope.
+
+## Cinq lignes avant tout code
+
+%flux La fiche de départ : La décision > La cible > La ligne > Le moment > Les indices
+
+- **La décision.** Philomène envoie un message aux passagers si le retard prévu dépasse 10 minutes.
+- **La cible.** Le retard à l’arrivée, en minutes.
+- **La ligne.** Une ligne est un trajet : un car, un jour, un départ.
+- **Le moment.** On prévoit la veille, à 18 heures.
+- **Les indices.** Ce que l’on sait à 18 heures : la destination, l’heure, les travaux, la pluie annoncée, les billets déjà vendus.
+
+= Cible : La colonne que le modèle doit prévoir.
+= Indice : Une colonne connue au moment de la prévision, qui aide à trouver la cible. On dit aussi « variable » ou, en anglais, « feature ».
+
+## La cible doit être mesurable
+
+« Prévoir les clients mécontents » semble clair. Mais qui est mécontent ? Celui qui écrit ? Celui qui soupire ? Il faut une définition qu’une autre personne pourrait appliquer sans vous appeler.
+
+| Envie floue | Cible précise |
+| Un client mécontent | Un client qui a envoyé une réclamation dans les 30 jours |
+| Un car en retard | Une arrivée plus de 5 minutes après l’heure prévue |
+| Un client qui part | Aucun billet acheté pendant 6 mois |
+| Un bon chauffeur | Une question à ne pas confier à un modèle |
+
+La dernière ligne n’est pas une plaisanterie. Noter des personnes demande des précautions, parfois un accord, et souvent mieux qu’une machine.
+
+!luxembourg Un modèle qui surveille ou note des salariés touche au droit du travail et aux données personnelles. L’employeur informe la délégation du personnel, et souvent la consulte avant de commencer. Un traitement à des fins de surveillance suit des règles propres du Code du travail. On vérifie avant d’écrire la première ligne de code.
+
+## La cible que l’on voudrait, et celle que l’on a
+
+Philomène voudrait prévoir la satisfaction. Elle n’a que les réclamations. Or un passager très fâché part sans rien dire. En prévoyant les réclamations, le modèle prévoit surtout **qui aime écrire**.
+
+On appelle cela une cible de remplacement. Elle est parfois nécessaire. Il faut alors l’écrire noir sur blanc, et surveiller l’écart.
+
+!attention La colonne la plus facile à trouver n’est pas toujours celle dont on a besoin. Mesurer ce qui est facile, puis faire comme si c’était important : voilà l’erreur la plus chère du métier.
+
+? Philomène veut prévoir, la veille, le nombre de passagers. Quel indice convient ?
+~ Le nombre de tickets ramassés à l’arrivée
++ Le nombre de billets déjà vendus à 18 heures
+~ La recette du trajet
+~ L’humeur du chauffeur après le trajet
+> Les trois autres ne seront connus que le lendemain. Au moment de prévoir, ils n’existent pas.
+
+?! Une cantine scolaire jette beaucoup de nourriture. La directrice demande « une intelligence artificielle contre le gaspillage ». Remplissez la fiche en cinq lignes.
+> Décision : la cuisinière prépare plus ou moins de repas.
+> Cible : le nombre d’enfants qui mangeront à la cantine.
+> Ligne : une journée d’école.
+> Moment : la veille à 16 heures, avant la commande de pain et de viande.
+> Indices : le jour de la semaine, les inscriptions, le menu, les sorties scolaires prévues, la météo annoncée, les absences des derniers jours.
+> On remarque que le mot « gaspillage » a disparu. Il est l’objectif. La cible, elle, est un nombre d’enfants.
+
+!scene Maxence colle la fiche au-dessus de la machine à café. Le lendemain, quelqu’un a ajouté une sixième ligne au crayon : « Et qui répare la machine à café ? » L’écriture ressemble à celle de Gontran.
+
+!retenir On écrit d’abord la décision, puis la cible, la ligne, le moment et les indices. La cible doit être mesurable. Les indices doivent être connus **au moment** de prévoir.
+
+# Des lignes, des colonnes, une cible | 1
+
+Un modèle lit un seul genre de livre : un tableau. Il n’aime ni les romans, ni les photos de carnets de route, ni les cases « voir avec Séraphin ». Avant d’apprendre quoi que ce soit, on lui met la table.
+
+## Le tableau des trajets
+
+\`\`\`python
+import pandas as pd
+
+trajets = pd.read_csv("trajets.csv", sep=";", parse_dates=["jour"])
+print(trajets.shape)
+print(trajets.drop(columns=["numero", "passagers"]).head(4))
+\`\`\`
+
+\`\`\`resultat
+(720, 9)
+        jour       ville  heure  km  pluie  travaux  retard
+0 2026-01-06      Trèves     12  78    4.6        1      11
+1 2026-01-06  Ettelbruck     17  24    0.0        0       9
+2 2026-01-07  Luxembourg      6  62    4.0        0       4
+3 2026-01-07      Trèves      6  78    3.6        1      12
+\`\`\`
+
+Une ligne, un trajet. \`heure\` est l’heure de départ. \`pluie\` est en millimètres. La colonne \`passagers\` existe aussi, elle est seulement cachée ici. \`travaux\` vaut 1 s’il y a un chantier sur la route. \`retard\` est en minutes.
+
+## Séparer X et y
+
+Les indices vont dans **X**, un tableau. La cible va dans **y**, une seule colonne. La majuscule rappelle qu’il y a plusieurs colonnes, la minuscule qu’il n’y en a qu’une.
+
+\`\`\`python
+indices = ["km", "pluie", "travaux", "passagers"]
+X = trajets[indices]
+y = trajets["retard"]
+print("X :", X.shape)
+print("y :", y.shape)
+\`\`\`
+
+\`\`\`resultat
+X : (720, 4)
+y : (720,)
+\`\`\`
+
+Le nombre de lignes doit être le même des deux côtés. Sinon, un trajet se retrouve avec le retard d’un autre, et personne ne prévient.
+
+## Ce qui n’entre jamais dans X
+
+| Colonne | Pourquoi la laisser dehors |
+| \`numero\` | Un simple nom. Le trajet 412 n’est pas plus en retard que le 411 |
+| \`retard\` | C’est la réponse |
+| Une colonne remplie à l’arrivée | On ne l’aura pas la veille |
+| Le nom d’une personne | Un nom n’explique rien, et il est protégé |
+
+= Identifiant : Colonne qui désigne une ligne, comme un numéro. Elle ne contient aucune information utile à la prévision.
+
+## Regarder chaque colonne avant de s’en servir
+
+Quatre questions suffisent, toujours les mêmes.
+
+\`\`\`python
+bilan = pd.DataFrame({
+    "type": trajets.dtypes.astype(str),
+    "vides": trajets.isna().sum(),
+    "valeurs": trajets.nunique()})
+print(bilan)
+\`\`\`
+
+\`\`\`resultat
+                     type  vides  valeurs
+numero              int64      0      720
+jour       datetime64[us]      0      255
+ville                 str      0        6
+heure               int64      0       10
+km                  int64      0        6
+pluie             float64      0       75
+travaux             int64      0        2
+passagers           int64      0       52
+retard              int64      0       25
+\`\`\`
+
+- **Le type** : une date est-elle bien une date, un nombre bien un nombre ?
+- **Les vides** : aucun ici, ce qui est rare et agréable.
+- **Le nombre de valeurs différentes** : 6 villes, 2 valeurs pour les travaux. Une colonne avec une seule valeur ne sert à rien.
+- **Le sens** : qui remplit la colonne, quand, et avec quelle unité ? Aucun code ne répond à cette question. Il faut parler aux gens.
+
+## Combien de lignes faut-il ?
+
+Tout le monde pose la question. La réponse honnête est : cela dépend du bruit et du nombre d’indices.
+
+| Situation | Ordre de grandeur raisonnable |
+| Une droite, quelques indices | Une centaine de lignes |
+| Un classement avec des oui rares | Au moins une centaine de oui |
+| Une forêt sur un tableau | Quelques centaines à quelques milliers |
+| Un réseau de neurones entraîné depuis zéro | Beaucoup plus |
+
+Ces nombres sont des repères, pas des lois. Un chapitre du module 3 montrera comment **mesurer** s’il en manque.
+
+? Le fichier compte 10 000 lignes, mais seulement 12 pannes. De quoi manque-t-on ?
+~ De lignes
++ De pannes
+~ De colonnes
+~ De place sur le disque
+> Pour apprendre à reconnaître une panne, il faut en avoir vu. Douze exemples, c’est très peu, même au milieu de dix mille lignes.
+
+?! Un gérant de camping a un carnet : date, nom du client, emplacement, nombre de nuits, montant payé, « est revenu l’année suivante ». Il veut prévoir, le jour du départ, qui reviendra. Donnez X et y. Que faites-vous du nom, et du montant ?
+> y est « est revenu l’année suivante ».
+> X peut contenir le mois du séjour, le type d’emplacement, le nombre de nuits et le montant : tout est connu le jour du départ.
+> Le nom sort de X. C’est un identifiant et une donnée personnelle.
+> L’emplacement numéro 14 est un code. On peut le remplacer par ce qu’il signifie : au bord de l’eau, à l’ombre, près des sanitaires. Voilà un vrai indice.
+
+!scene Séraphin feuillette ses propres carnets, imprimés en tableau. « Le 12 février, quatorze minutes. » Il hoche la tête. « Un tracteur. » Il n’y a pas de colonne « tracteur ». Maxence la note pour plus tard.
+
+!retenir Une ligne par exemple, une colonne par indice, une cible à part. On sort les identifiants, les réponses déguisées et ce qui n’est pas connu à temps.
+
+# Ce que l’on sait la veille | 1
+
+« Ton modèle est formidable », dit Philomène. « Il a trouvé que les passagers debout annoncent un retard. » Maxence se gratte la tête. « Oui. Mais pour savoir combien sont debout, il faut que le car soit déjà parti. » C’est ennuyeux, pour prévoir la veille.
+
+## La machine à remonter le temps
+
+Quand on prépare un tableau avec le passé, on voit tout en même temps : le matin, le soir, la fin de l’histoire. Le jour de la prévision, on ne verra que le début. Il faut donc faire **comme si**.
+
+%flux La frise d’un trajet : La veille à 18 h, on prévoit > Le matin, le car part > Le car roule > Il arrive > On écrit le retard
+
+Tout ce qui est écrit après la première case est interdit.
+
+| Colonne | Connue la veille ? | Que faire |
+| Ville, heure de départ, distance | Oui | La garder |
+| Travaux annoncés | Oui | La garder |
+| Pluie tombée | Non | Prendre la pluie **annoncée** |
+| Passagers montés | Non | Prendre les billets **vendus** la veille |
+| Heure d’arrivée | Non | Elle contient la réponse |
+
+= Fuite : Présence, parmi les indices, d’une information que l’on n’aura pas au moment de prévoir. Elle rend les tests trop beaux.
+
+## Notre petit arrangement
+
+Dans ce livre, le fichier contient la pluie réelle et le nombre réel de passagers. Pour apprendre la méthode, cela suffit. En service, il faudrait la pluie annoncée la veille et les billets vendus. Le modèle se tromperait alors un peu plus. Un bon projet **conserve** donc les prévisions météo de chaque soir, au lieu de les jeter.
+
+!attention Gardez une copie datée de ce que vous saviez, au moment où vous le saviez. Beaucoup de projets échouent parce que seul le résultat final a été enregistré.
+
+## Une colonne peut changer de sens
+
+Ursule remplit « paiement » le jour de l’achat. Puis, en cas d’absence, elle remplace « payé » par « remboursé ». Si on ouvre le fichier un mois plus tard, « remboursé » annonce parfaitement les absents. Et pour cause.
+
+\`\`\`python
+import pandas as pd
+
+billets = pd.DataFrame({
+    "paiement": ["payé", "payé", "remboursé", "payé", "remboursé"],
+    "absent": [0, 0, 1, 0, 1]})
+print(pd.crosstab(billets["paiement"], billets["absent"]))
+\`\`\`
+
+\`\`\`resultat
+absent     0  1
+paiement
+payé       3  0
+remboursé  0  2
+\`\`\`
+
+Un tableau trop propre, avec des zéros parfaits, doit faire dresser l’oreille. Klaxon le fait très bien.
+
+## La question à poser au guichet
+
+Une seule phrase évite la plupart des ennuis : « **À quel moment** remplissez-vous cette case, et la changez-vous ensuite ? »
+
+- « Dès l’achat, et je n’y touche plus. » Parfait.
+- « Quand le client revient se plaindre. » Interdit.
+- « Je ne sais pas, c’est Gontran. » Allez voir Gontran.
+
+? Pour prévoir, à la réservation, si un voyageur sera absent, quelle colonne est une fuite ?
+~ Le nombre de jours avant le départ
+~ Le canal d’achat
++ Le numéro du siège occupé
+~ Le prix du billet
+> Le siège occupé n’est noté que si le voyageur est monté. Une case vide veut dire « absent ».
+
+?! Une banque veut prévoir, à la demande de prêt, si le client remboursera. Triez ces colonnes : revenu déclaré, nombre de lettres de rappel envoyées, âge du compte, montant demandé, date du dernier impayé sur ce prêt.
+> Connues à la demande : le revenu déclaré, l’âge du compte, le montant demandé.
+> Fuites : le nombre de lettres de rappel et la date du dernier impayé sur ce prêt. Elles n’existent que si le client a déjà un problème.
+> Une nuance : un impayé sur un **ancien** prêt serait connu à temps. C’est la date qui compte, pas le mot « impayé ».
+
+!scene Maxence demande à Gontran quand il remplit la colonne « bruit suspect ». « Après la panne, répond Gontran. Avant, je n’entends rien de suspect. » Maxence raye la colonne. Il raye aussi « couleur de la fumée ».
+
+!retenir Pour chaque colonne : est-elle connue **avant** la prévision, et reste-t-elle inchangée ensuite ? Un indice du futur fait un excellent modèle… d’hier.
+
+# La réponse paresseuse | 1
+
+Ursule a une méthode pour répondre au téléphone. « Combien de retard aujourd’hui ? — Six minutes. » Tous les jours. Pour toutes les lignes. « Et ça marche ? » demande Maxence. « Souvent assez pour que les gens raccrochent. »
+
+## Pourquoi commencer par une mauvaise idée
+
+La méthode d’Ursule est un **modèle de référence**. Elle ne regarde rien. Elle donne toujours la même réponse. Elle est pourtant très utile : tout modèle sérieux devra faire **mieux qu’elle**.
+
+= Modèle de référence : Réponse très simple, sans aucun indice, qui sert de point de comparaison. En anglais, « baseline ».
+
+Sans référence, un nombre ne veut rien dire. « Mon modèle se trompe de 3 minutes. » Est-ce bien ? Si Ursule se trompe de 4, c’est un progrès modeste. Si elle se trompe de 3 aussi, vous avez travaillé un mois pour rien.
+
+## Le paresseux de scikit-learn
+
+La bibliothèque **scikit-learn** contient ce modèle tout prêt. Il s’appelle \`DummyRegressor\`, ce qui veut dire « mannequin ».
+
+\`\`\`python
+import pandas as pd
+from sklearn.dummy import DummyRegressor
+from sklearn.metrics import mean_absolute_error
+
+trajets = pd.read_csv("trajets.csv", sep=";", parse_dates=["jour"])
+X = trajets[["km", "pluie", "travaux", "passagers"]]
+y = trajets["retard"]
+
+ursule = DummyRegressor(strategy="median").fit(X, y)
+prevu = ursule.predict(X)
+print("Réponse d'Ursule :", prevu[0], "minutes")
+print("Erreur moyenne   :", round(mean_absolute_error(y, prevu), 2))
+\`\`\`
+
+\`\`\`resultat
+Réponse d'Ursule : 6.0 minutes
+Erreur moyenne   : 4.15
+\`\`\`
+
+Ursule avait raison : la valeur du milieu est bien 6 minutes. En répondant toujours cela, elle se trompe d’un peu plus de 4 minutes en moyenne. C’est la note à battre.
+
+## Quelle paresse choisir ?
+
+| Situation | Réponse paresseuse |
+| Prévoir un nombre | La moyenne ou la médiane |
+| Prévoir oui ou non | La réponse la plus fréquente |
+| Prévoir demain | La même chose qu’hier, ou que la semaine dernière |
+| Remplacer une méthode existante | La méthode actuelle, telle qu’elle est |
+
+La dernière ligne est la plus honnête. Si Séraphin annonce déjà les retards, votre vrai rival est Séraphin, pas la moyenne.
+
+\`\`\`python
+for methode in ("mean", "median"):
+    p = DummyRegressor(strategy=methode).fit(X, y).predict(X)
+    print(methode, round(p[0], 1), "erreur", round(mean_absolute_error(y, p), 2))
+\`\`\`
+
+\`\`\`resultat
+mean 7.2 erreur 4.19
+median 6.0 erreur 4.15
+\`\`\`
+
+La médiane fait un peu mieux sur l’erreur moyenne. Ce n’est pas un hasard. De toutes les réponses uniques, la médiane est celle qui donne la plus petite erreur absolue. La moyenne, elle, gagne quand on punit davantage les grosses fautes.
+
+## Une référence un peu moins paresseuse
+
+On peut aussi donner une réponse par groupe : la médiane de chaque ville. Pas besoin de machine, un tableau suffit.
+
+\`\`\`python
+par_ville = trajets.groupby("ville")["retard"].median()
+p = trajets["ville"].map(par_ville)
+print(par_ville)
+print("Erreur :", round(mean_absolute_error(y, p), 2))
+\`\`\`
+
+\`\`\`resultat
+ville
+Arlon          6.0
+Bastogne       4.0
+Ettelbruck     5.0
+Luxembourg    14.0
+Trèves         9.0
+Vianden        6.0
+Name: retard, dtype: float64
+Erreur : 3.8
+\`\`\`
+
+Un petit tableau de six nombres, affiché au guichet, fait déjà mieux qu’Ursule. Gardons cette idée : beaucoup de « projets d’intelligence artificielle » se terminent très bien avec un tableau de six nombres.
+
+!exemple Pour annoncer la météo de demain, « la même qu’aujourd’hui » est une référence redoutable. Les premiers météorologues ont mis du temps à la battre.
+
+? Un modèle prévoit le prix de maisons avec une erreur moyenne de 40 000 euros. Est-ce bon ?
+~ Oui, c’est peu
+~ Non, c’est beaucoup
++ On ne peut pas le dire sans une référence
+~ Oui, si les maisons sont jolies
+> Si la réponse paresseuse se trompe de 120 000 euros, c’est un beau modèle. Si elle se trompe de 38 000, c’est un modèle à jeter.
+
+?! Un cinéma veut prévoir le nombre d’entrées du mercredi. Proposez trois références, de la plus paresseuse à la moins paresseuse. Laquelle est le rival le plus sérieux ?
+> 1. La médiane de tous les mercredis de l’année.
+> 2. Le nombre d’entrées du mercredi précédent.
+> 3. Le mercredi de la même semaine, l’an dernier.
+> Le rival le plus sérieux est sans doute la personne qui fait déjà le planning. Demandez-lui ses estimations pendant un mois, et mesurez son erreur. C’est elle qu’il faut battre, ou aider.
+
+!scene Maxence affiche les six nombres au guichet. Ursule les lit, prend un feutre et corrige « Luxembourg : 14 » en « Luxembourg : demandez à Séraphin ». Le téléphone sonne. « Six minutes », répond-elle.
+
+!retenir On mesure d’abord une réponse paresseuse. Tout modèle doit la battre, et de façon assez nette pour payer son prix. Sans référence, une note ne veut rien dire.
+
+# L’examen sur des questions nouvelles | 1
+
+Philomène fait passer un test à deux stagiaires. Le premier a eu les questions la veille : 20 sur 20. Le second ne les a pas eues : 14 sur 20. « Je prends le second », dit-elle. « Lui, au moins, je sais ce qu’il vaut. »
+
+## Couper avant d’apprendre
+
+Si l’on juge un modèle sur les lignes qu’il a étudiées, on mesure sa **mémoire**. On veut mesurer sa capacité à répondre à du **nouveau**. On met donc des lignes de côté, avant de commencer.
+
+%barres Partager 720 trajets : Entraînement 540 trajets > Test 180 trajets
+
+= Jeu d’entraînement : Lignes que le modèle étudie.
+= Jeu de test : Lignes cachées au modèle, utilisées pour l’examen.
+
+\`\`\`python
+import pandas as pd
+from sklearn.model_selection import train_test_split
+
+trajets = pd.read_csv("trajets.csv", sep=";", parse_dates=["jour"])
+X = trajets[["km", "pluie", "travaux", "passagers"]]
+y = trajets["retard"]
+
+X_train, X_test, y_train, y_test = train_test_split(
+    X, y, test_size=0.25, random_state=0)
+print("Entraînement :", X_train.shape, " Test :", X_test.shape)
+print("Retard moyen :", round(y_train.mean(), 1), "et", round(y_test.mean(), 1))
+\`\`\`
+
+\`\`\`resultat
+Entraînement : (540, 4)  Test : (180, 4)
+Retard moyen : 7.2 et 7.3
+\`\`\`
+
+La fonction rend **quatre** morceaux, toujours dans cet ordre : les indices d’entraînement, les indices de test, puis les deux cibles. Se tromper d’ordre est un grand classique du lundi matin.
+
+Les deux paquets ont presque le même retard moyen. C’est bon signe : l’examen ressemble au cours.
+
+## Pourquoi mélanger ?
+
+Le fichier est rangé par date. Sans mélange, le test ne contiendrait que l’automne. \`train_test_split\` mélange donc avant de couper. Le mélange est tiré au hasard, mais \`random_state=0\` fixe ce hasard. Vos collègues auront exactement les mêmes paquets.
+
+!attention Quand le but est de prévoir **l’avenir** d’une série de dates, il ne faut pas mélanger. On apprend sur le passé et on teste sur la suite. Un chapitre entier du module 4 y est consacré.
+
+## Quelle part garder pour le test ?
+
+| Nombre de lignes | Part de test habituelle |
+| Quelques centaines | 20 à 30 % |
+| Quelques milliers | 20 % |
+| Des millions | 1 à 5 % suffisent |
+
+Plus le test est petit, plus la note dépend du hasard du tirage. Avec 20 lignes, une seule grosse erreur change tout.
+
+## Trois règles d’or
+
+1. On coupe **avant** de regarder de trop près et avant de préparer les colonnes.
+2. Le modèle ne voit **jamais** le test pendant l’apprentissage.
+3. On n’ouvre l’enveloppe du test qu’**à la fin**.
+
+La troisième est la plus difficile à respecter. Le test est là, à portée de main. Un petit coup d’œil, une petite correction, un autre coup d’œil. Et voilà que l’examen devient un exercice.
+
+## Quand les lignes sont de la même famille
+
+Le même car fait douze trajets dans la semaine. La même cliente a trois réservations. Si une partie va dans l’entraînement et l’autre dans le test, le modèle reconnaît la famille. Il a l’air doué. Il est seulement physionomiste.
+
+Dans ce cas, on coupe par **groupe** : tous les trajets d’un même car vont du même côté.
+
+? Des radios de 200 patients, cinq images par patient. Comment couper ?
+~ Les images au hasard
++ Par patient : les cinq images du même côté
+~ Deux images de chaque patient au test
+~ On ne coupe pas
+> Sinon, le modèle reconnaît le patient et non la maladie. En hôpital, il ne rencontrera que des patients nouveaux.
+
+?! Votre collègue coupe ses données, entraîne un modèle, regarde la note du test, change un réglage, recommence trente fois, puis annonce la meilleure note. Quel est le problème ? Que proposez-vous ?
+> En choisissant parmi trente essais **à l’aide du test**, il a pris le meilleur tirage de chance. La note annoncée est trop optimiste.
+> Il faut un troisième paquet pour choisir, appelé validation, ou une validation croisée à l’intérieur de l’entraînement.
+> Le test n’est ouvert qu’une fois, avec le modèle définitif. S’il déçoit, on le dit.
+
+!scene Maxence enferme les 180 trajets de test dans une vraie enveloppe, qu’il confie à Ursule. « Vous ne me la donnez que dans trois semaines, même si je pleure. » Ursule range l’enveloppe sous le registre. Il a pleuré le mardi. Elle n’a pas cédé.
+
+!retenir On apprend sur une partie, on juge sur l’autre. Le test reste fermé jusqu’à la fin. Et les lignes d’une même famille restent ensemble.
+
+# Deux verbes : fit et predict | 1
+
+« Combien de commandes faut-il apprendre pour faire de l’intelligence artificielle ? » demande Ursule. « Deux », répond Maxence. Ursule est déçue. Elle s’était acheté un cahier neuf.
+
+## Toujours les trois mêmes gestes
+
+Avec scikit-learn, tous les modèles s’utilisent de la même façon. Une droite, une forêt ou un réseau de neurones : même mode d’emploi.
+
+%flux Le mode d’emploi universel : Choisir un modèle > fit : apprendre avec X et y > predict : prévoir avec un nouveau X
+
+\`\`\`python
+import pandas as pd
+from sklearn.linear_model import LinearRegression
+from sklearn.model_selection import train_test_split
+
+trajets = pd.read_csv("trajets.csv", sep=";", parse_dates=["jour"])
+X = trajets[["km", "pluie", "travaux", "passagers"]]
+y = trajets["retard"]
+X_train, X_test, y_train, y_test = train_test_split(
+    X, y, test_size=0.25, random_state=0)
+
+modele = LinearRegression()
+modele.fit(X_train, y_train)
+prevu = modele.predict(X_test)
+print(prevu[:5].round(1))
+\`\`\`
+
+\`\`\`resultat
+[10.5  1.  13.7  5.2  9.1]
+\`\`\`
+
+Trois lignes suffisent. \`LinearRegression()\` crée un modèle vide, comme un cahier neuf. \`fit\` le remplit. \`predict\` le consulte.
+
+= fit : Méthode qui fait apprendre un modèle à partir des indices et de la cible. En anglais, « ajuster ».
+= predict : Méthode qui applique le modèle à des lignes nouvelles.
+
+## Comparer avec la vérité
+
+\`\`\`python
+essai = X_test.head(5).assign(vrai=y_test.head(5), prevu=prevu[:5].round(1))
+print(essai)
+\`\`\`
+
+\`\`\`resultat
+     km  pluie  travaux  passagers  vrai  prevu
+503  31    3.8        0         43     5   10.5
+645  31    0.0        0         12     4    1.0
+245  62    2.1        1         28    20   13.7
+142  62    0.0        0         19     2    5.2
+493  31    0.0        0         42     5    9.1
+\`\`\`
+
+Regardez les deux dernières colonnes. Le modèle n’est pas parfait. Il n’est pas stupide non plus. Il a vu ces lignes pour la première fois.
+
+## Prévoir un trajet qui n’existe pas encore
+
+On lui donne un tableau avec **les mêmes colonnes**, dans le même ordre.
+
+\`\`\`python
+demain = pd.DataFrame({
+    "km": [62, 62], "pluie": [0, 8],
+    "travaux": [0, 1], "passagers": [30, 30]})
+print(modele.predict(demain).round(1))
+\`\`\`
+
+\`\`\`resultat
+[ 8.1 15.9]
+\`\`\`
+
+Le même car, deux journées : l’une sèche et calme, l’autre avec huit millimètres de pluie et un chantier. L’écart dépasse sept minutes. Philomène peut maintenant décider qui prévenir.
+
+## Les erreurs du premier jour
+
+| Message | Cause | Remède |
+| \`Expected a 2-dimensional container\` | Une colonne donnée sans tableau autour | Écrire \`X[["km"]]\`, avec deux crochets |
+| \`Found input variables with inconsistent numbers of samples\` | X et y n’ont pas le même nombre de lignes | Refaire la coupe |
+| \`Input X contains NaN\` | Une case vide | La remplir, ou retirer la ligne |
+| \`could not convert string to float\` | Un mot dans X | Le transformer en nombres |
+| \`This … instance is not fitted yet\` | On a oublié \`fit\` | Apprendre avant de prévoir |
+
+Essayons la dernière, exprès.
+
+\`\`\`python
+# ERREUR
+LinearRegression().predict(X_test)
+\`\`\`
+
+\`\`\`resultat
+NotFittedError: This LinearRegression instance is not fitted yet. Call 'fit' with appropriate arguments before using this estimator.
+\`\`\`
+
+Le message est poli et complet : ce modèle n’a rien appris, appelez \`fit\` d’abord.
+
+## Ce que le modèle garde
+
+Après \`fit\`, les nombres appris portent un nom qui finit par un tiret bas.
+
+\`\`\`python
+print("Poids  :", modele.coef_.round(2))
+print("Départ :", round(modele.intercept_, 2))
+print("Colonnes :", list(modele.feature_names_in_))
+\`\`\`
+
+\`\`\`resultat
+Poids  : [0.07 0.29 5.5  0.27]
+Départ : -4.41
+Colonnes : ['km', 'pluie', 'travaux', 'passagers']
+\`\`\`
+
+Ce petit trait à la fin, \`coef_\`, veut dire : « ce nombre a été appris ». Avant \`fit\`, il n’existe pas.
+
+? Le modèle a appris avec les colonnes km, puis pluie. Vous lui donnez pluie, puis km. Que se passe-t-il ?
+~ Il remet les colonnes dans l’ordre
+~ Il prend la pluie pour des kilomètres, sans rien dire
++ Il affiche une erreur : l’ordre n’est plus le même
+~ Il réapprend tout seul
+> Avec un tableau pandas, scikit-learn vérifie les noms et leur ordre. Avec un simple tableau de nombres, il ne pourrait pas, et prendrait vraiment 8 millimètres pour 8 kilomètres.
+
+?! Prévoyez, avec le modèle du chapitre, le retard d’un trajet de 24 km, sans pluie, sans travaux, avec 12 passagers. Le résultat vous plaît-il ?
+> \`\`\`python
+> petit = pd.DataFrame({"km": [24], "pluie": [0], "travaux": [0], "passagers": [12]})
+> print(modele.predict(petit).round(1))
+> \`\`\`
+> \`\`\`resultat
+> [0.5]
+> \`\`\`
+> Presque zéro : un petit trajet, vide et sec. C’est raisonnable.
+> Essayez avec 2 passagers : la prévision passe sous zéro. Un car ne peut pas arriver « moins une minute en retard », ou plutôt il peut, mais le fichier compte alors zéro. Le modèle ne connaît pas cette limite. On peut la lui imposer après coup, avec \`max(0, prevision)\`.
+
+!scene Maxence imprime les cinq premières prévisions et les épingle au tableau. Séraphin écrit les siennes à côté. À midi, Séraphin mène trois à deux. « Il est jeune », dit-il en tapotant l’ordinateur.
+
+!retenir Choisir, \`fit\`, \`predict\`. Les nouvelles lignes ont les mêmes colonnes que les anciennes. Ce qui a été appris porte un nom qui finit par un tiret bas.
+
+# Une droite pour prévoir | 1
+
+Séraphin a un secret. « Plus la route est longue, plus on traîne. » Il compte dix minutes pour cent kilomètres. Il vient de décrire une droite, avec sa pente. Il ne le sait pas, et il ne faut pas lui dire : il demanderait une prime.
+
+## Une pente et un départ
+
+Une droite répond à une question très simple : quand l’indice augmente de 1, de combien monte la prévision ?
+
+\`\`\`python
+import pandas as pd
+from sklearn.linear_model import LinearRegression
+
+trajets = pd.read_csv("trajets.csv", sep=";", parse_dates=["jour"])
+droite = LinearRegression().fit(trajets[["km"]], trajets["retard"])
+print("Départ :", round(droite.intercept_, 2), "minutes")
+print("Pente  :", round(droite.coef_[0], 3), "minute par km")
+print("Pour 100 km :", round(droite.coef_[0] * 100, 1), "minutes")
+\`\`\`
+
+\`\`\`resultat
+Départ : 3.25 minutes
+Pente  : 0.09 minute par km
+Pour 100 km : 9.0 minutes
+\`\`\`
+
+Séraphin disait dix minutes pour cent kilomètres. Le calcul répond presque la même chose. Trente ans d’expérience tiennent dans un nombre.
+
+= Régression linéaire : Modèle qui additionne des indices, chacun multiplié par un poids, et un nombre de départ.
+
+## La droite la plus proche des points
+
+Il existe une infinité de droites. Laquelle choisir ? Celle dont les **erreurs** sont les plus petites. Pour chaque trajet, on mesure l’écart entre le point et la droite. On met cet écart au carré, puis on additionne tout. La meilleure droite est celle qui rend ce total le plus petit.
+
+%flux Ajuster une droite : Essayer une droite > Mesurer chaque écart > Mettre au carré > Additionner > Garder la droite au plus petit total
+
+Pourquoi le carré ? Pour deux raisons. Les écarts vers le haut et vers le bas ne s’annulent plus. Et une grosse erreur compte beaucoup plus que deux petites : dix au carré fait cent, cinq au carré ne fait que vingt-cinq.
+
+= Moindres carrés : Méthode qui choisit la droite dont la somme des écarts au carré est la plus petite.
+
+Faisons-le à la main, avec quatre trajets.
+
+\`\`\`python
+quatre = pd.DataFrame({"km": [20, 40, 60, 80], "retard": [4, 5, 9, 10]})
+for pente, depart in ((0.10, 2), (0.11, 1.5), (0.20, -3)):
+    ecarts = quatre["retard"] - (depart + pente * quatre["km"])
+    print(f"pente {pente}, départ {depart:4} : total {(ecarts ** 2).sum():.1f}")
+\`\`\`
+
+\`\`\`resultat
+pente 0.1, départ    2 : total 2.0
+pente 0.11, départ  1.5 : total 1.8
+pente 0.2, départ   -3 : total 18.0
+\`\`\`
+
+La deuxième droite a le plus petit total. \`LinearRegression\` trouve directement la meilleure, sans essayer, grâce à un calcul que l’on connaît depuis plus de deux siècles.
+
+## La voir
+
+\`\`\`python
+import matplotlib.pyplot as plt
+
+fig, ax = plt.subplots(figsize=(6.6, 3.8))
+ax.scatter(trajets["km"], trajets["retard"], s=16, alpha=0.35)
+bords = pd.DataFrame({"km": [18, 82]})
+ax.plot(bords["km"], droite.predict(bords), color="#e8141c", linewidth=2.5)
+ax.set_xlabel("Distance, en km")
+ax.set_ylabel("Retard, en minutes")
+ax.set_title("La distance n'explique presque rien toute seule")
+plt.show()
+\`\`\`
+
+\`\`\`figure
+ia5/droite
+Chaque point est un trajet. Six villes, donc six colonnes de points.
+\`\`\`
+
+La droite monte, mais les points s’étalent énormément autour d’elle. À 62 kilomètres, on trouve des trajets à l’heure et d’autres avec plus de vingt minutes de retard. La distance ne suffit pas.
+
+## Ce qu’une droite ne sait pas faire
+
+- **Tourner.** Si l’effet grandit puis s’arrête, la droite continue tout droit.
+- **S’arrêter à zéro.** Elle peut annoncer un retard négatif.
+- **Voyager loin.** Au-delà des distances connues, elle prolonge à l’aveugle.
+
+!attention Le nombre de départ, ici un peu plus de 3 minutes, serait le retard d’un trajet de zéro kilomètre. Aucun car ne fait zéro kilomètre. Ne donnez pas trop de sens à ce nombre.
+
+? La pente d’une droite vaut 0,10 minute par km. Que prévoit-elle entre un trajet de 30 km et un trajet de 50 km ?
++ 2 minutes de plus pour le second
+~ 5 minutes de plus
+~ 10 % de plus
+~ Rien de différent
+> 20 kilomètres de plus, à 0,10 minute chacun, font 2 minutes. Le départ est le même pour les deux.
+
+?! Un livreur note : 5 colis, 40 minutes ; 10 colis, 65 minutes ; 20 colis, 115 minutes. Trouvez la droite de tête. Combien pour 30 colis ? Et pour 200 ?
+> De 5 à 10 colis, on passe de 40 à 65 : 25 minutes pour 5 colis, donc 5 minutes par colis. De 10 à 20 colis : 50 minutes pour 10 colis. La pente est la même.
+> Le départ vaut 40 − 5 × 5 = 15 minutes : le temps de charger et de partir.
+> Pour 30 colis : 15 + 5 × 30 = 165 minutes. On sort un peu de la zone connue, mais c’est plausible.
+> Pour 200 colis : 1 015 minutes, soit presque 17 heures. La droite répond sans rougir. Le livreur, lui, a démissionné.
+
+!scene Maxence montre à Séraphin la phrase « 10 minutes pour 100 km », calculée par la machine. Séraphin la lit deux fois. « Elle a copié. »
+
+!retenir Une droite a une pente et un départ. On choisit celle dont les écarts au carré sont les plus petits. Elle va tout droit, même quand il faudrait tourner.
+
+# Plusieurs indices à la fois | 1
+
+La distance seule explique mal. La pluie seule aussi. Mais quand la distance, la pluie et les travaux se donnent rendez-vous le même matin, Ursule débranche le téléphone.
+
+## Additionner des effets
+
+La régression linéaire accepte autant d’indices que l’on veut. Chacun reçoit un poids. La prévision est une addition.
+
+\`\`\`python
+import pandas as pd
+from sklearn.linear_model import LinearRegression
+from sklearn.metrics import mean_absolute_error
+from sklearn.model_selection import train_test_split
+
+trajets = pd.read_csv("trajets.csv", sep=";", parse_dates=["jour"])
+tous = ["km", "pluie", "travaux", "passagers"]
+X_train, X_test, y_train, y_test = train_test_split(
+    trajets[tous], trajets["retard"], test_size=0.25, random_state=0)
+
+for n in range(1, 5):
+    colonnes = tous[:n]
+    m = LinearRegression().fit(X_train[colonnes], y_train)
+    e = mean_absolute_error(y_test, m.predict(X_test[colonnes]))
+    print(f"{' + '.join(colonnes):32} erreur {e:.2f}")
+\`\`\`
+
+\`\`\`resultat
+km                               erreur 3.95
+km + pluie                       erreur 3.90
+km + pluie + travaux             erreur 3.69
+km + pluie + travaux + passagers erreur 2.91
+\`\`\`
+
+La référence d’Ursule faisait 4 minutes d’erreur sur ces trajets de test. La distance seule n’apporte presque rien. Avec les quatre indices, on descend sous les 3 minutes.
+
+## Refaire le calcul à la main
+
+\`\`\`python
+modele = LinearRegression().fit(X_train, y_train)
+trajet = pd.Series({"km": 62, "pluie": 8, "travaux": 1, "passagers": 30})
+parts = trajet * modele.coef_
+print(parts.round(1))
+print("Départ :", round(modele.intercept_, 1))
+print("Total  :", round(parts.sum() + modele.intercept_, 1))
+\`\`\`
+
+\`\`\`resultat
+km           4.4
+pluie        2.3
+travaux      5.5
+passagers    8.1
+dtype: float64
+Départ : -4.4
+Total  : 15.9
+\`\`\`
+
+Chaque ligne est un morceau de la prévision, en minutes. On peut le montrer à Philomène, à un passager, à Klaxon. Aucun mystère. C’est la grande qualité de ce modèle : **on peut refaire le calcul sur un coin de table**.
+
+**retard = départ + poids 1 × indice 1 + poids 2 × indice 2 + …** et ainsi de suite.
+
+## Un poids se lit « toutes choses égales »
+
+\`\`\`python
+for nom, poids in zip(tous, modele.coef_):
+    print(f"{nom:10} {poids:5.2f} minute de plus quand il augmente de 1")
+\`\`\`
+
+\`\`\`resultat
+km          0.07 minute de plus quand il augmente de 1
+pluie       0.29 minute de plus quand il augmente de 1
+travaux     5.50 minute de plus quand il augmente de 1
+passagers   0.27 minute de plus quand il augmente de 1
+\`\`\`
+
+Le poids des travaux est de 5,5. Il faut lire : entre deux trajets de même distance, avec la même pluie et autant de passagers, celui qui traverse un chantier arrive 5,5 minutes plus tard.
+
+La partie « de même distance, avec la même pluie » n’est pas décorative. Elle change tout, comme le prochain chapitre sur les poids le montrera.
+
+!attention On ne compare pas des poids qui n’ont pas la même unité. 5,5 par chantier et 0,07 par kilomètre ne disent pas que les chantiers comptent 80 fois plus. Sur 78 kilomètres, la distance pèse aussi 5 minutes.
+
+## Combien un indice change-t-il vraiment la prévision ?
+
+On multiplie le poids par une variation habituelle de l’indice, par exemple son écart-type.
+
+\`\`\`python
+force = (modele.coef_ * X_train.std()).round(2)
+print(force.sort_values(ascending=False))
+\`\`\`
+
+\`\`\`resultat
+passagers    2.81
+travaux      2.08
+km           1.49
+pluie        0.56
+dtype: float64
+\`\`\`
+
+Cette fois, les nombres se comparent. Et surprise : le nombre de passagers arrive en tête, loin devant la pluie et la distance. Vraiment ? Séraphin fronce les sourcils. Il a raison. Gardez cette surprise en tête.
+
+? Un modèle de prix donne : 2 800 € par mètre carré et 15 000 € pour un balcon. Un appartement de 50 m² sans balcon est estimé à 160 000 €. Combien avec balcon ?
+~ 157 200 €
++ 175 000 €
+~ 162 800 €
+~ 310 000 €
+> Le balcon ajoute son poids, 15 000 €. La surface n’a pas changé, donc le reste non plus.
+
+?! Un modèle prévoit la durée d’une réparation : départ 20 minutes, 12 minutes par pièce changée, 0,5 minute par année du car, 30 minutes si le mécanicien est seul. Combien de temps pour Germaine, 28 ans, 3 pièces, avec Gontran seul ? Que gagne-t-on avec un aide ?
+> 20 + 12 × 3 + 0,5 × 28 + 30 = 20 + 36 + 14 + 30 = 100 minutes.
+> Avec un aide, on retire 30 minutes : 70 minutes. C’est la part de l’indice « seul ».
+> Gontran précise que le calcul ne compte pas le temps passé à chercher la clé de 13. Ce serait un très bon indice.
+
+!scene Philomène regarde le calcul du trajet pluvieux, morceau par morceau. « Et ce "départ : moins 4", c’est quoi ? » Maxence hésite. « C’est ce qui reste quand on a tout expliqué. » Philomène note dans son agenda : « Trouver un sens à la vie : moins 4. »
+
+!retenir Une régression à plusieurs indices est une addition. Chaque poids se lit quand les autres indices ne bougent pas. Pour comparer deux indices, on multiplie leur poids par leur variation habituelle.
+
+# De combien se trompe-t-on ? | 1
+
+Lundi, le modèle a annoncé 9 minutes, il y en a eu 11. Mardi, il a annoncé 5, il y en a eu 5. Mercredi, il a annoncé 8, il y en a eu 22 : un troupeau de vaches traversait à Eschdorf. Le modèle est-il bon ? Il faut un nombre. Ou plutôt, deux.
+
+## L’erreur absolue moyenne
+
+On prend les écarts sans leur signe, et on fait la moyenne. C’est la **MAE**.
+
+\`\`\`python
+vrai = [11, 5, 22]
+prevu = [9, 5, 8]
+ecarts = [abs(v - p) for v, p in zip(vrai, prevu)]
+print(ecarts, "moyenne", round(sum(ecarts) / 3, 2))
+\`\`\`
+
+\`\`\`resultat
+[2, 0, 14] moyenne 5.33
+\`\`\`
+
+Une erreur moyenne de 5,33 minutes, à cause des vaches. Sans elles, elle serait d’une minute.
+
+= MAE : Erreur absolue moyenne. Moyenne des écarts entre la prévision et la réalité, sans tenir compte du signe.
+
+## L’erreur qui déteste les gros écarts
+
+Pour la **RMSE**, on met chaque écart au carré, on fait la moyenne, puis on prend la racine carrée. L’unité reste la minute, mais une grosse erreur pèse beaucoup plus lourd.
+
+= RMSE : Racine de la moyenne des écarts au carré. Elle punit fortement les grosses erreurs.
+
+\`\`\`python
+import pandas as pd
+from sklearn.linear_model import LinearRegression
+from sklearn.metrics import mean_absolute_error, root_mean_squared_error
+from sklearn.model_selection import train_test_split
+
+trajets = pd.read_csv("trajets.csv", sep=";", parse_dates=["jour"])
+X = trajets[["km", "pluie", "travaux", "passagers"]]
+X_train, X_test, y_train, y_test = train_test_split(
+    X, trajets["retard"], test_size=0.25, random_state=0)
+modele = LinearRegression().fit(X_train, y_train)
+p = modele.predict(X_test)
+print("MAE  :", round(mean_absolute_error(y_test, p), 2))
+print("RMSE :", round(root_mean_squared_error(y_test, p), 2))
+\`\`\`
+
+\`\`\`resultat
+MAE  : 2.91
+RMSE : 3.69
+\`\`\`
+
+La RMSE est toujours plus grande ou égale. Un grand écart entre les deux annonce quelques très grosses erreurs, cachées dans la masse.
+
+| Choisir | Quand |
+| La MAE | Une erreur de 10 coûte deux fois une erreur de 5 |
+| La RMSE | Une erreur de 10 coûte bien plus que deux erreurs de 5 |
+| L’erreur médiane | On veut décrire un cas ordinaire, sans les vaches |
+
+## Une moyenne ne suffit pas
+
+\`\`\`python
+ecart = (y_test - p).abs()
+print(ecart.quantile([0.5, 0.8, 0.95]).round(1))
+print("Moins de 3 minutes :", round((ecart < 3).mean() * 100), "% des trajets")
+\`\`\`
+
+\`\`\`resultat
+0.50    2.4
+0.80    4.7
+0.95    7.6
+Name: retard, dtype: float64
+Moins de 3 minutes : 60 % des trajets
+\`\`\`
+
+Voilà des phrases utiles : « Une fois sur deux, je me trompe de moins de 2 minutes et demie. Quatre fois sur cinq, de moins de 5 minutes. » Un passager comprend cela tout de suite. Il ne comprendra jamais « RMSE 3,69 ».
+
+## Se trompe-t-on toujours du même côté ?
+
+\`\`\`python
+residu = y_test - p
+print("Moyenne des écarts :", round(residu.mean(), 2))
+heure = trajets.loc[X_test.index, "heure"]
+print(residu.groupby(heure).mean().round(1))
+\`\`\`
+
+\`\`\`resultat
+Moyenne des écarts : -0.49
+heure
+6    -1.8
+7    -0.0
+8     0.2
+10   -1.2
+12   -3.3
+14   -1.6
+16   -1.7
+17    1.1
+18    2.4
+20   -2.3
+Name: retard, dtype: float64
+\`\`\`
+
+En moyenne, les écarts s’annulent presque : le modèle n’est ni très pessimiste, ni très optimiste. Mais **par heure**, l’histoire change. À 17 et 18 heures, le modèle annonce trop peu de retard. À 6 heures et à midi, il en annonce trop. Il lui manque un indice : **l’heure**.
+
+= Résidu : Écart entre la réalité et la prévision, avec son signe.
+
+!attention Regarder les résidus par groupe est l’un des gestes les plus rentables du métier. Il dit **quoi ajouter** au modèle.
+
+## Pour qui l’erreur compte-t-elle ?
+
+Se tromper de 4 minutes dans un sens ou dans l’autre n’a pas le même prix. Annoncer 5 minutes et arriver avec 15 fait des passagers mouillés et fâchés. Annoncer 15 et arriver avec 5 en fait des passagers absents du quai. Au module 4, nous apprendrons à donner une fourchette plutôt qu’un nombre.
+
+? MAE de 3 minutes et RMSE de 11 minutes. Que soupçonnez-vous ?
+~ Un modèle parfait
++ Quelques erreurs énormes au milieu de beaucoup de petites
+~ Une erreur de calcul, la RMSE doit être plus petite
+~ Un manque de colonnes
+> La RMSE gonfle à cause des grosses erreurs. On ouvre ces lignes une par une.
+
+?! Deux modèles prévoient quatre livraisons. Écarts du premier : 3, 3, 3, 3. Écarts du second : 0, 0, 0, 10. Calculez la MAE et la RMSE. Lequel prenez-vous pour des pizzas ? Pour des médicaments urgents ?
+> Premier : MAE 3, RMSE 3. Second : MAE 2,5, RMSE = racine de 100 / 4 = racine de 25 = 5.
+> La MAE préfère le second, la RMSE préfère le premier.
+> Pour des pizzas, le second fait trois clients ravis et un client froid : cela se discute.
+> Pour des médicaments, dix minutes d’erreur sont inacceptables. On prend le premier, et la RMSE.
+
+!scene Philomène a encadré la phrase « Quatre fois sur cinq, moins de 5 minutes d’erreur ». Séraphin s’arrête devant. « Moi, c’est cinq fois sur cinq. » Ursule tousse très fort.
+
+!retenir La MAE dit l’erreur moyenne, la RMSE punit les grosses. On ajoute quelques quantiles pour parler aux gens, et on regarde les résidus **par groupe** pour trouver l’indice manquant.
+
+# Le R², et ce qu’il cache | 1
+
+« Mon modèle a un R² de 0,42 », annonce Maxence. « C’est de la fièvre ? » demande Ursule. « Non, c’est mieux quand c’est haut. — Alors ce n’est pas de la fièvre », conclut Ursule, rassurée.
+
+## Quelle part de l’histoire est expliquée ?
+
+Les retards varient : 0 minute un jour, 24 un autre. Le **R²** dit quelle part de ces variations le modèle explique.
+
+| R² | Lecture |
+| 1 | Prévision parfaite, donc suspecte |
+| 0,42 | Le modèle explique environ 42 % des variations |
+| 0 | Pas mieux que répondre toujours la moyenne |
+| Négatif | Pire que répondre toujours la moyenne. Oui, c’est possible |
+
+= R² : Part des variations de la cible que le modèle explique. Il compare le modèle à la moyenne.
+
+\`\`\`python
+import pandas as pd
+from sklearn.linear_model import LinearRegression
+from sklearn.model_selection import train_test_split
+
+trajets = pd.read_csv("trajets.csv", sep=";", parse_dates=["jour"])
+X = trajets[["km", "pluie", "travaux", "passagers"]]
+X_train, X_test, y_train, y_test = train_test_split(
+    X, trajets["retard"], test_size=0.25, random_state=0)
+modele = LinearRegression().fit(X_train, y_train)
+print("R² entraînement :", round(modele.score(X_train, y_train), 2))
+print("R² test         :", round(modele.score(X_test, y_test), 2))
+\`\`\`
+
+\`\`\`resultat
+R² entraînement : 0.54
+R² test         : 0.42
+\`\`\`
+
+Pour un modèle qui prévoit un nombre, la méthode \`score\` rend le R². Il est plus bas sur le test. C’est normal, et c’est celui du test que l’on annonce.
+
+## Le calculer soi-même
+
+\`\`\`python
+p = modele.predict(X_test)
+erreur_modele = ((y_test - p) ** 2).sum()
+erreur_moyenne = ((y_test - y_test.mean()) ** 2).sum()
+print("R² =", round(1 - erreur_modele / erreur_moyenne, 2))
+\`\`\`
+
+\`\`\`resultat
+R² = 0.42
+\`\`\`
+
+On compare deux totaux d’erreurs au carré : celui du modèle, et celui d’un paresseux qui répond la moyenne. Le modèle a retiré 42 % des erreurs du paresseux.
+
+## Voir ce que 0,42 veut dire
+
+\`\`\`python
+import matplotlib.pyplot as plt
+
+fig, ax = plt.subplots(figsize=(5.2, 4.4))
+ax.scatter(p, y_test, s=22, alpha=0.6)
+ax.plot([0, 22], [0, 22], color="#8a8f98", linewidth=1.5)
+ax.text(17.2, 18.4, "prévision parfaite", rotation=38, color="#5b616b", fontsize=9)
+ax.set_xlabel("Retard prévu, en minutes")
+ax.set_ylabel("Retard réel, en minutes")
+ax.set_title("Au-dessus de la ligne : pire que prévu")
+ax.set_ylim(-1, 25)
+plt.show()
+\`\`\`
+
+\`\`\`figure
+ia5/reel
+Les 180 trajets de test. Sur la ligne, le modèle aurait tout juste.
+\`\`\`
+
+Les points suivent la ligne, de loin. Au-dessus de 15 minutes de retard réel, le modèle annonce presque toujours moins. Il n’ose pas prévoir les grands retards.
+
+## Trois pièges
+
+1. **Un bon R² ne dit pas si l’erreur est acceptable.** Un modèle de taille d’enfants a un R² de 0,98 entre 2 et 18 ans, et se trompe de 6 centimètres. Pour tailler un pantalon, c’est trop.
+2. **Un R² moyen peut être très utile.** Prévoir les ventes d’un parfum de glace avec 0,40 peut déjà éviter beaucoup de gaspillage.
+3. **Deux R² ne se comparent que sur les mêmes lignes.** Si les données changent, la difficulté change aussi.
+
+!attention Ajouter une colonne ne peut jamais faire baisser le R² **d’entraînement** d’une régression, même si c’est la pointure du chauffeur. Seul le test dit si la colonne sert à quelque chose.
+
+\`\`\`python
+import numpy as np
+
+hasard = np.random.default_rng(0)
+train2, test2 = X_train.copy(), X_test.copy()
+for k in range(60):
+    train2[f"bruit{k}"] = hasard.normal(size=len(train2))
+    test2[f"bruit{k}"] = hasard.normal(size=len(test2))
+m2 = LinearRegression().fit(train2, y_train)
+print("Avec 60 colonnes de hasard")
+print("R² entraînement :", round(m2.score(train2, y_train), 2))
+print("R² test         :", round(m2.score(test2, y_test), 2))
+\`\`\`
+
+\`\`\`resultat
+Avec 60 colonnes de hasard
+R² entraînement : 0.59
+R² test         : 0.38
+\`\`\`
+
+Soixante colonnes de hasard pur. La note d’entraînement monte. Celle du test descend. Le modèle a trouvé des liens qui n’existent pas.
+
+? Un R² de test vaut −0,10. Que faire ?
+~ Le multiplier par −1
+~ Se réjouir : il est inférieur à 1
++ Revenir en arrière : la simple moyenne fait mieux
+~ Le calculer sur l’entraînement
+> Négatif veut dire « pire que la moyenne ». Le modèle ajoute des erreurs.
+
+?! Un fournisseur vous vend un modèle avec « R² = 0,97 » pour prévoir la consommation d’eau de vos bâtiments. Écrivez les quatre questions que vous posez avant de signer.
+> 1. Sur quelles données ? Entraînement ou lignes jamais vues ?
+> 2. Les lignes de test sont-elles **après** les lignes d’entraînement, dans le temps ?
+> 3. Quelle est l’erreur en mètres cubes, et quelle est celle de « comme l’an dernier à la même date » ?
+> 4. Quels sont les indices, et sont-ils connus le jour où l’on prévoit ?
+> Bonus : la taille des bâtiments. Entre un kiosque et un hôpital, la surface explique tout, et le R² est superbe sans que l’on sache rien prévoir d’utile.
+
+!scene Maxence présente ses 0,42 à Philomène. « Donc 58 % de mystère. » Elle regarde par la fenêtre la route de Luxembourg. « J’aurais dit 80. »
+
+!retenir Le R² compare le modèle à la moyenne : 1 est parfait, 0 ne sert à rien, moins de 0 fait des dégâts. Il ne remplace ni l’erreur en minutes, ni la question « sur quelles lignes ? ».
+
+# Quand un poids raconte n’importe quoi | 1
+
+Le modèle a parlé : chaque passager supplémentaire ajoute 0,27 minute de retard. Philomène sort sa calculatrice. « Donc, si nous roulons à vide, nous sommes à l’heure. » Le silence qui suit est long. Même Klaxon semble gêné.
+
+## Un indice peut en cacher un autre
+
+Pourquoi les cars pleins sont-ils en retard ? Les passagers montent-ils trop lentement ? Un peu. Mais il y a autre chose : les cars sont pleins **aux heures de pointe**. Et aux heures de pointe, il y a des bouchons.
+
+%flux Le vrai chemin : Il est 8 heures > Beaucoup de passagers, et beaucoup de voitures > Les bouchons > Le retard
+
+Le modèle n’a pas de colonne « bouchon ». Il a donc utilisé ce qu’il avait : le nombre de passagers. Il s’en est servi comme d’un **indice de remplacement**.
+
+## La preuve
+
+Ajoutons une colonne : est-on aux heures de pointe ?
+
+\`\`\`python
+import pandas as pd
+from sklearn.linear_model import LinearRegression
+
+trajets = pd.read_csv("trajets.csv", sep=";", parse_dates=["jour"])
+trajets["pointe"] = trajets["heure"].isin([7, 8, 17, 18]).astype(int)
+y = trajets["retard"]
+base = ["km", "pluie", "travaux", "passagers"]
+for colonnes in (base, base + ["pointe"]):
+    m = LinearRegression().fit(trajets[colonnes], y)
+    poids = pd.DataFrame([m.coef_.round(2)], columns=colonnes)
+    print(poids.to_string(index=False), "\\n")
+\`\`\`
+
+\`\`\`resultat
+  km  pluie  travaux  passagers
+0.07   0.27     5.35       0.26
+
+  km  pluie  travaux  passagers  pointe
+0.07   0.32     5.05       0.07     5.9
+\`\`\`
+
+Le poids des passagers fond : de 0,26 à 0,07. L’heure de pointe récupère ce qui lui appartient : presque 6 minutes. Les passagers n’étaient presque pour rien dans l’affaire. Philomène range sa calculatrice.
+
+= Facteur de confusion : Cause cachée qui agit à la fois sur un indice et sur la cible, et fait croire à un lien direct entre les deux.
+
+## Prévoir n’est pas expliquer
+
+| Objectif | Ce que l’on demande au modèle | L’indice « passagers » |
+| Prévoir | Une bonne réponse | Utile, même s’il remplace un autre |
+| Expliquer | La vraie raison | Trompeur |
+| Agir | L’effet d’un changement | Dangereux : vider les cars ne règle rien |
+
+Pour **prévoir**, un indice de remplacement fait très bien l’affaire. Pour **agir**, il faut autre chose : une expérience, ou une vraie connaissance du terrain.
+
+!attention « Le modèle dit que X compte » ne veut jamais dire « si je change X, le résultat changera ». C’est probablement l’erreur la plus répandue dans les réunions.
+
+## Deux indices jumeaux
+
+Autre cas troublant : deux colonnes qui disent presque la même chose. Ajoutons la durée prévue du trajet, qui suit la distance de très près.
+
+\`\`\`python
+import numpy as np
+
+hasard = np.random.default_rng(1)
+trajets["duree"] = trajets["km"] * 1.1 + hasard.normal(0, 0.5, len(trajets))
+for colonnes in (["km", "travaux"], ["km", "duree", "travaux"]):
+    m = LinearRegression().fit(trajets[colonnes], y)
+    print(dict(zip(colonnes, m.coef_.round(2).tolist())),
+          "R²", round(m.score(trajets[colonnes], y), 3))
+\`\`\`
+
+\`\`\`resultat
+{'km': 0.07, 'travaux': 4.8} R² 0.242
+{'km': -0.1, 'duree': 0.15, 'travaux': 4.81} R² 0.242
+\`\`\`
+
+Le R² n’a presque pas bougé. Mais les poids sont devenus étranges : la distance et la durée se partagent l’effet au hasard, parfois avec des signes contraires. Le modèle prévoit aussi bien. Ses poids, eux, ne se lisent plus.
+
+| Signe d’alerte | Que faire |
+| Un poids au signe absurde | Chercher un indice jumeau ou un facteur caché |
+| Deux colonnes presque identiques | En garder une seule |
+| Un poids énorme pour une colonne banale | Se demander ce qu’elle remplace |
+
+? Dans une ville, plus il y a de pompiers sur un incendie, plus les dégâts sont élevés. Que conclure ?
+~ Les pompiers causent des dégâts
+~ Il faut envoyer moins de pompiers
++ La taille de l’incendie explique les deux
+~ Les mesures sont fausses
+> Un grand feu attire beaucoup de pompiers et détruit beaucoup. La taille du feu est le facteur de confusion.
+
+?! Un modèle trouve que les élèves qui possèdent plus de livres ont de meilleures notes. Un ministre propose d’envoyer cent livres à chaque famille. Que dites-vous ? Comment savoir si cela marche ?
+> Le nombre de livres remplace peut-être autre chose : le temps passé à lire ensemble, le niveau d’études des parents, le calme à la maison.
+> Pour **prévoir** les notes, la colonne est utile. Pour **agir**, on ne sait pas.
+> Il faut une expérience : tirer au sort des familles qui reçoivent les livres, et comparer avec d’autres qui n’en reçoivent pas. Si l’écart apparaît, l’idée est bonne. Si rien ne bouge, les livres feront au moins une belle étagère.
+
+!scene Philomène a rayé « supprimer les passagers » de sa liste de résolutions. Elle a écrit à la place : « Demander à la commune un couloir de bus. » Pour une fois, le modèle et Séraphin sont d’accord.
+
+!retenir Un poids se lit avec les autres colonnes, et avec prudence. Il peut remplacer une cause absente ou partager l’effet d’une jumelle. **Prévoir n’est pas expliquer, expliquer n’est pas agir.**
+
+# Des mots en nombres | 1
+
+« Et la ville ? » demande Séraphin. « Tout le monde sait que Luxembourg est pire que les autres. » Maxence ajoute la colonne \`ville\` à X. L’ordinateur refuse : il ne sait pas multiplier « Luxembourg » par 0,07. Séraphin non plus, mais lui ne fait pas d’histoires.
+
+## La fausse bonne idée
+
+On pourrait numéroter : Arlon 1, Bastogne 2, Ettelbruck 3… Le modèle croirait alors que Bastogne vaut deux Arlon, et qu’Ettelbruck est entre Bastogne et Luxembourg. Les habitants des deux villes protesteraient.
+
+Un numéro apporte un **ordre** et des **distances**. Une ville n’en a pas.
+
+## Une question par ville
+
+À la place, on pose une question par ville, à laquelle on répond par 0 ou 1. Est-ce Arlon ? Est-ce Bastogne ? Et ainsi de suite.
+
+\`\`\`python
+import pandas as pd
+
+trajets = pd.read_csv("trajets.csv", sep=";", parse_dates=["jour"])
+print(pd.get_dummies(trajets["ville"].head(4), dtype=int))
+\`\`\`
+
+\`\`\`resultat
+   Ettelbruck  Luxembourg  Trèves
+0           0           0       1
+1           1           0       0
+2           0           1       0
+3           0           0       1
+\`\`\`
+
+Chaque ligne a un seul 1. Ces quatre lignes ne parlent que de trois villes. Avec le fichier entier, il y aurait six colonnes.
+
+= Encodage en colonnes : Remplacement d’une colonne de mots par une colonne de 0 et de 1 pour chaque mot possible. En anglais, « one-hot encoding ».
+
+## Avec scikit-learn
+
+\`OneHotEncoder\` fait ce travail et **retient** la liste des villes. C’est important : demain, le nouveau fichier ne contiendra peut-être que deux villes, et il faudra tout de même les six colonnes.
+
+\`\`\`python
+from sklearn.compose import make_column_transformer
+from sklearn.linear_model import LinearRegression
+from sklearn.model_selection import KFold, cross_val_score
+from sklearn.pipeline import make_pipeline
+from sklearn.preprocessing import OneHotEncoder
+
+indices = ["ville", "heure", "km", "pluie", "travaux", "passagers"]
+X, y = trajets[indices], trajets["retard"]
+examens = KFold(5, shuffle=True, random_state=0)
+
+for mots in (["ville"], ["ville", "heure"]):
+    preparation = make_column_transformer(
+        (OneHotEncoder(), mots), remainder="passthrough")
+    chaine = make_pipeline(preparation, LinearRegression())
+    e = -cross_val_score(chaine, X, y, cv=examens,
+                         scoring="neg_mean_absolute_error").mean()
+    print("En colonnes :", mots, "erreur", round(e, 2))
+\`\`\`
+
+\`\`\`resultat
+En colonnes : ['ville'] erreur 2.76
+En colonnes : ['ville', 'heure'] erreur 2.14
+\`\`\`
+
+Regardez bien. La ville aide un peu. Mais quand on traite aussi **l’heure** comme un mot, l’erreur tombe à 2,14 minutes. Pourquoi ? Parce que 20 heures n’est pas « deux fois 10 heures ». Le retard monte à 8 heures, descend à midi, remonte à 17 heures. Une droite ne sait pas faire de vagues. Une colonne par heure, si.
+
+\`remainder="passthrough"\` veut dire : laisse passer les autres colonnes sans les toucher. Les détails de la chaîne arrivent dans deux chapitres.
+
+| Colonne | La garder en nombre ? |
+| Distance, prix, âge | Oui, l’ordre et les écarts ont un sens |
+| Ville, marque, couleur | Non, une colonne par mot |
+| Heure, mois, jour de la semaine | Souvent mieux en colonnes, car l’effet fait des vagues |
+| Taille S, M, L, XL | Un ordre existe : 1, 2, 3, 4 convient |
+| Code postal | Non. 9500 n’est pas « plus grand » que 6400 |
+
+## Une ville inconnue
+
+Un jour, Escargot ouvre une ligne vers Metz. Le modèle n’a jamais vu Metz. Avec \`OneHotEncoder(handle_unknown="ignore")\`, toutes les colonnes restent à zéro. Sinon, le programme s’arrête, un matin, devant tout le monde.
+
+!attention Avec mille villes différentes, on crée mille colonnes. Beaucoup seraient presque vides. On regroupe alors les petites villes sous « autre », ou on remplace la ville par ce qu’elle signifie : sa distance, sa taille, son pays.
+
+? Comment donner le jour de la semaine à une régression linéaire ?
+~ Lundi 1, mardi 2, et ainsi de suite
++ Sept colonnes de 0 et de 1
+~ Le nombre de lettres du mot
+~ On ne peut pas
+> Avec des numéros, dimanche vaudrait sept fois lundi. Avec des colonnes, chaque jour a son propre effet.
+
+?! Un fichier de voitures d’occasion contient : marque (12 valeurs), carburant (4), puissance, année, couleur (30), état (mauvais, moyen, bon, très bon). Que faites-vous de chaque colonne ? Combien de colonnes au total ?
+> Marque : 12 colonnes. Carburant : 4 colonnes. Puissance et année restent en nombres : 2 colonnes.
+> Couleur : 30 colonnes, c’est beaucoup pour peu d’effet. On regroupe : blanc, noir, gris, autre. 4 colonnes.
+> État : un ordre existe. On écrit 1, 2, 3, 4 dans une seule colonne.
+> Total : 12 + 4 + 2 + 4 + 1 = 23 colonnes. On pourrait aussi remplacer l’année par l’âge, qui se lit mieux.
+
+!scene Maxence montre le tableau à Séraphin. « Luxembourg : 1. Les autres : 0. » Séraphin approuve gravement. « C’est exactement cela. »
+
+!retenir Un mot devient plusieurs colonnes de 0 et de 1. Un numéro n’est permis que si l’ordre a un sens. Et une heure se comporte souvent comme un mot.
+
+# Demander aux voisins | 1
+
+Gontran ne croit pas aux formules. Quand on lui demande combien durera une réparation, il cherche dans son carnet les cinq réparations les plus semblables, et il fait la moyenne. « Pas besoin d’ordinateur », dit-il. Il vient pourtant de décrire un algorithme célèbre.
+
+## Les plus proches voisins
+
+Pour prévoir un cas nouveau : on cherche les cas passés qui lui ressemblent le plus, et on fait la moyenne de leurs réponses. Rien d’autre.
+
+%flux La méthode de Gontran : Un cas nouveau > Mesurer sa distance à chaque ancien cas > Garder les plus proches > Faire la moyenne de leurs réponses
+
+= Plus proches voisins : Modèle qui répond d’après les cas passés les plus ressemblants. En anglais, « k-nearest neighbors ».
+
+\`\`\`python
+import pandas as pd
+from sklearn.neighbors import KNeighborsRegressor
+
+trajets = pd.read_csv("trajets.csv", sep=";", parse_dates=["jour"])
+colonnes = ["km", "pluie", "travaux", "passagers"]
+X, y = trajets[colonnes], trajets["retard"]
+gontran = KNeighborsRegressor(5).fit(X, y)
+
+demain = pd.DataFrame([[62, 3.0, 1, 35]], columns=colonnes)
+distances, lignes = gontran.kneighbors(demain)
+print(trajets.loc[lignes[0], ["ville"] + colonnes + ["retard"]])
+print("Prévision :", gontran.predict(demain))
+\`\`\`
+
+\`\`\`resultat
+          ville  km  pluie  travaux  passagers  retard
+621  Luxembourg  62    2.4        1         35      23
+604  Luxembourg  62    3.9        0         35      11
+158  Luxembourg  62    2.4        0         34      16
+100  Luxembourg  62    2.1        0         36      17
+305  Luxembourg  62    1.5        1         34      14
+Prévision : [16.2]
+\`\`\`
+
+On **voit** les cinq trajets qui ont servi. Peu de modèles sont aussi faciles à justifier : « La dernière fois, dans la même situation, voilà ce qui s’est passé. »
+
+## Le problème des unités
+
+Regardez les voisins : certains n’ont pas de travaux. Pour calculer une distance, le modèle additionne des écarts de kilomètres, de millimètres, de passagers et de chantiers. Un écart de 10 passagers pèse 10. Un écart de chantier, 0 ou 1, ne pèse que 1. Le modèle trouve donc que le nombre de passagers compte dix fois plus qu’un chantier. Personne ne lui a demandé cela.
+
+La solution : mettre toutes les colonnes **à la même échelle**. On retire la moyenne, puis on divise par l’écart-type. Chaque colonne tourne alors autour de zéro, entre −2 et 2 environ.
+
+= Mise à l’échelle : Transformation qui donne à toutes les colonnes la même importance de départ, en retirant la moyenne et en divisant par l’écart-type.
+
+\`\`\`python
+from sklearn.preprocessing import StandardScaler
+
+echelle = StandardScaler().fit(X)
+print("Avant :", X.iloc[0].tolist())
+print("Après :", echelle.transform(X.iloc[[0]]).round(2)[0].tolist())
+\`\`\`
+
+\`\`\`resultat
+Avant : [78.0, 4.6, 1.0, 20.0]
+Après : [1.66, 1.79, 2.16, -0.67]
+\`\`\`
+
+## Cela change-t-il quelque chose ?
+
+\`\`\`python
+from sklearn.model_selection import KFold, cross_val_score
+from sklearn.pipeline import make_pipeline
+
+examens = KFold(5, shuffle=True, random_state=0)
+def erreur(modele):
+    return -cross_val_score(modele, X, y, cv=examens,
+                            scoring="neg_mean_absolute_error").mean()
+
+for k in (1, 5, 15, 60):
+    brut = erreur(KNeighborsRegressor(k))
+    juste = erreur(make_pipeline(StandardScaler(), KNeighborsRegressor(k)))
+    print(f"{k:3} voisins : brut {brut:.2f}, à l'échelle {juste:.2f}")
+\`\`\`
+
+\`\`\`resultat
+  1 voisins : brut 3.61, à l'échelle 3.27
+  5 voisins : brut 2.96, à l'échelle 2.72
+ 15 voisins : brut 2.96, à l'échelle 2.71
+ 60 voisins : brut 3.05, à l'échelle 2.95
+\`\`\`
+
+Deux leçons. La mise à l’échelle aide à chaque fois. Et le nombre de voisins compte beaucoup : avec un seul voisin, on recopie ses hasards. Avec soixante, on répond presque la même chose à tout le monde.
+
+| Modèle | Faut-il mettre à l’échelle ? |
+| Plus proches voisins | Oui, toujours |
+| Regroupements, réseaux de neurones | Oui |
+| Régression avec pénalité | Oui |
+| Régression linéaire simple | Pas pour prévoir, mais cela aide à comparer les poids |
+| Arbres et forêts | Inutile |
+
+!attention L’échelle se calcule **sur l’entraînement seulement**. Si on utilise la moyenne de tout le fichier, le test a soufflé une petite partie de la réponse. La chaîne du prochain chapitre s’en occupe pour nous.
+
+## Quand les voisins sont-ils un bon choix ?
+
+- Quand il y a peu de colonnes et assez d’exemples.
+- Quand on veut pouvoir montrer les cas semblables.
+- Pas quand il y a cent colonnes : tout le monde devient loin de tout le monde.
+- Pas quand il faut répondre très vite avec des millions de lignes : à chaque question, le modèle relit tout son carnet.
+
+? On cherche les voisins d’un client avec son âge et son revenu annuel, sans mise à l’échelle. Qui décide ?
+~ L’âge
++ Le revenu
+~ Les deux à parts égales
+~ Le nombre de voisins
+> Un écart de 1 000 euros pèse mille, un écart de 40 ans pèse quarante. L’âge n’a pas voix au chapitre.
+
+?! Quatre appartements vendus : 50 m² à 3 km du centre, 300 000 € ; 52 m² à 9 km, 220 000 € ; 80 m² à 3 km, 450 000 € ; 48 m² à 4 km, 280 000 €. Estimez à la main un 50 m² à 4 km, avec deux voisins. Pourquoi le résultat dépend-il de l’unité ?
+> Les deux plus proches sont le premier (même surface, 1 km d’écart) et le quatrième (2 m² d’écart, même distance).
+> Moyenne : (300 000 + 280 000) / 2 = 290 000 €.
+> Si on mesurait la distance au centre en mètres, 1 km deviendrait 1 000. Le premier appartement paraîtrait très loin, et 30 m² de différence ne compteraient presque plus. Mêmes logements, autre unité, autre réponse.
+
+!scene Maxence annonce à Gontran que sa méthode est dans tous les manuels. Gontran s’essuie les mains. « Depuis quand ? — Depuis les années cinquante. » Il réfléchit. « Alors, c’est moi qui l’ai inventée. »
+
+!retenir Les voisins répondent d’après les cas les plus semblables. Il faut mettre les colonnes à la même échelle, et choisir combien de voisins on écoute : ni un seul, ni tout le village.
+
+# La chaîne de traitement | 1
+
+Le mardi, Maxence oublie la mise à l’échelle. Le mercredi, il l’applique deux fois. Le jeudi, il change l’ordre. Le vendredi, il découvre les **pipelines**, et dort enfin correctement.
+
+## Un seul objet pour tout le trajet
+
+Une chaîne attache les étapes l’une à l’autre : préparer, puis apprendre. On l’utilise ensuite comme un modèle ordinaire, avec \`fit\` et \`predict\`.
+
+%flux Dans la chaîne : Fichier brut > Mots en colonnes > Nombres à l’échelle > Modèle > Prévision
+
+= Pipeline : Suite d’étapes attachées ensemble, qui prépare les données puis applique le modèle, toujours dans le même ordre.
+
+\`\`\`python
+import pandas as pd
+from sklearn.compose import make_column_transformer
+from sklearn.linear_model import LinearRegression
+from sklearn.metrics import mean_absolute_error
+from sklearn.model_selection import train_test_split
+from sklearn.pipeline import make_pipeline
+from sklearn.preprocessing import OneHotEncoder, StandardScaler
+
+trajets = pd.read_csv("trajets.csv", sep=";", parse_dates=["jour"])
+mots = ["ville", "heure"]
+nombres = ["km", "pluie", "travaux", "passagers"]
+X_train, X_test, y_train, y_test = train_test_split(
+    trajets[mots + nombres], trajets["retard"], test_size=0.25, random_state=0)
+
+preparation = make_column_transformer(
+    (OneHotEncoder(handle_unknown="ignore"), mots),
+    (StandardScaler(), nombres))
+chaine = make_pipeline(preparation, LinearRegression())
+chaine.fit(X_train, y_train)
+e = mean_absolute_error(y_test, chaine.predict(X_test))
+print("Erreur sur le test :", round(e, 2), "minutes")
+\`\`\`
+
+\`\`\`resultat
+Erreur sur le test : 2.2 minutes
+\`\`\`
+
+Deux fonctions font tout le travail :
+
+- \`make_column_transformer\` envoie chaque groupe de colonnes vers le bon outil ;
+- \`make_pipeline\` met les étapes bout à bout.
+
+## On lui donne du brut
+
+C’est le grand plaisir de la chaîne. On lui parle avec des mots, elle s’occupe du reste.
+
+\`\`\`python
+demain = pd.DataFrame({
+    "ville": ["Luxembourg", "Luxembourg", "Vianden", "Metz"],
+    "heure": [8, 14, 8, 8], "km": [62, 62, 31, 95],
+    "pluie": [2.0, 2.0, 2.0, 2.0], "travaux": [0, 0, 0, 0],
+    "passagers": [35, 20, 35, 35]})
+demain["prevu"] = chaine.predict(demain).round(1)
+print(demain[["ville", "heure", "prevu"]])
+\`\`\`
+
+\`\`\`resultat
+        ville  heure  prevu
+0  Luxembourg      8   14.6
+1  Luxembourg     14    7.4
+2     Vianden      8    8.8
+3        Metz      8   13.7
+\`\`\`
+
+Même Metz, une ville inconnue, reçoit une réponse. Elle est fabriquée avec l’heure, la distance et la pluie. Il faut s’en méfier : 95 kilomètres sortent de tout ce que le modèle connaît.
+
+## Pourquoi la chaîne protège de la triche
+
+Quand on fait \`fit\` sur la chaîne, chaque étape apprend **sur l’entraînement seulement** : la liste des villes, les moyennes, les écarts-types. Quand on fait \`predict\`, elle applique ces nombres sans les recalculer.
+
+| Fait à la main | Avec la chaîne |
+| On calcule l’échelle sur tout le fichier, par distraction | L’échelle vient de l’entraînement |
+| On oublie une étape pour les nouvelles lignes | Impossible |
+| Dix variables à transporter | Un seul objet à enregistrer |
+| Une validation croisée à moitié fausse | Tout est refait à chaque examen |
+
+## Regarder à l’intérieur
+
+\`\`\`python
+noms = chaine[0].get_feature_names_out()
+poids = pd.Series(chaine[-1].coef_, noms).round(1)
+print(poids.sort_values(ascending=False).head(5))
+\`\`\`
+
+\`\`\`resultat
+onehotencoder__heure_18            4.4
+onehotencoder__heure_8             3.5
+onehotencoder__heure_17            3.1
+onehotencoder__ville_Luxembourg    3.1
+onehotencoder__heure_7             3.1
+dtype: float64
+\`\`\`
+
+Les noms racontent d’où vient chaque colonne. \`onehotencoder__heure_18\` est la question « est-on à 18 heures ? ». Sans surprise, on trouve en tête les heures de pointe, du matin et du soir, et la ville de Luxembourg.
+
+!attention Le poids de « Luxembourg » se lit par rapport aux autres villes, et l’échelle change le sens des nombres. Pour expliquer à un passager, on préfère comparer deux prévisions : « à 14 heures, ce serait tant de minutes de moins ».
+
+? Pourquoi enregistrer la chaîne entière plutôt que le modèle seul ?
++ Pour appliquer aux nouvelles données exactement la même préparation
+~ Pour prendre moins de place
+~ Parce que le modèle seul n’existe pas
+~ Pour cacher les poids
+> Un modèle sans sa préparation est un cuisinier sans ses casseroles.
+
+?! Un fichier de prêts contient : profession (mot), revenu (nombre, parfois vide), durée (nombre), objet du prêt (mot). Dessinez la chaîne. Où ajoutez-vous le remplissage des vides ? Pourquoi avant la mise à l’échelle ?
+> Mots (profession, objet) : mise en colonnes, avec les inconnus ignorés.
+> Nombres (revenu, durée) : d’abord remplir les vides avec la médiane, puis mettre à l’échelle.
+> Puis le modèle, par exemple une régression logistique.
+> En code : \`make_pipeline(SimpleImputer(strategy="median"), StandardScaler())\` pour les nombres.
+> On remplit d’abord, car la préparation doit livrer des nombres complets au modèle. Et il est plus clair de choisir une médiane en euros que dans une unité transformée.
+
+!scene Philomène demande une prévision pour Metz. Maxence lit le chiffre, puis ajoute : « Il n’est jamais allé à Metz. » Philomène hoche la tête. « Il a le même air que Séraphin, quand il dit qu’il connaît un raccourci. »
+
+!retenir Une chaîne prépare et apprend d’un seul geste. Elle prend du brut, évite les oublis et empêche le test de souffler. À partir de maintenant, on travaille toujours avec elle.
+
+# Apprendre par cœur | 1
+
+Zoom sur un élève modèle. Il a retenu que « le trajet du 12 mars, à 8 heures, avec 41 passagers, a eu 14 minutes de retard ». Il a retenu les 539 autres aussi. Demandez-lui demain : il cherche une ligne identique. Il n’y en a pas. Il n’y en a jamais.
+
+## Le modèle qui a trop bonne mémoire
+
+Un **arbre** est un modèle qui pose des questions : plus de 50 kilomètres ? avant 9 heures ? Nous l’étudierons au prochain module. Pour l’instant, il nous suffit de savoir qu’on peut lui permettre plus ou moins de questions.
+
+\`\`\`python
+import pandas as pd
+from sklearn.metrics import mean_absolute_error
+from sklearn.model_selection import train_test_split
+from sklearn.tree import DecisionTreeRegressor
+
+trajets = pd.read_csv("trajets.csv", sep=";", parse_dates=["jour"])
+X = trajets[["km", "heure", "pluie", "travaux", "passagers"]]
+X_train, X_test, y_train, y_test = train_test_split(
+    X, trajets["retard"], test_size=0.25, random_state=0)
+
+tailles, vus, neufs = range(1, 16), [], []
+for n in tailles:
+    arbre = DecisionTreeRegressor(max_depth=n, random_state=0)
+    arbre.fit(X_train, y_train)
+    vus.append(mean_absolute_error(y_train, arbre.predict(X_train)))
+    neufs.append(mean_absolute_error(y_test, arbre.predict(X_test)))
+for n in (1, 3, 5, 15):
+    print(f"{n:2} questions : vus {vus[n-1]:.2f}, neufs {neufs[n-1]:.2f}")
+\`\`\`
+
+\`\`\`resultat
+ 1 questions : vus 3.66, neufs 3.59
+ 3 questions : vus 2.71, neufs 2.84
+ 5 questions : vus 2.14, neufs 2.70
+15 questions : vus 0.13, neufs 3.17
+\`\`\`
+
+Avec quinze questions à la suite, l’arbre ne se trompe presque plus sur les trajets étudiés : 13 centièmes de minute. Sur les trajets nouveaux, il se trompe de plus de 3 minutes. Il était meilleur avec cinq questions.
+
+\`\`\`python
+import matplotlib.pyplot as plt
+
+fig, ax = plt.subplots(figsize=(6.8, 3.8))
+ax.plot(tailles, vus, linewidth=2.2, label="Trajets déjà vus")
+ax.plot(tailles, neufs, linewidth=2.2, label="Trajets nouveaux")
+ax.set_xlabel("Nombre de questions à la suite")
+ax.set_ylabel("Erreur moyenne, en minutes")
+ax.set_title("Après cinq questions, l'arbre récite")
+ax.legend(frameon=False)
+ax.set_ylim(0, 4)
+plt.show()
+\`\`\`
+
+\`\`\`figure
+ia5/coeur
+La courbe bleue descend jusqu'à zéro. La rouge remonte.
+\`\`\`
+
+= Surapprentissage : Situation où le modèle retient les hasards de ses exemples. Il est excellent sur eux, et décevant sur des cas nouveaux.
+
+## Le signal et le bruit
+
+Chaque retard contient deux choses. Une part **régulière** : la pointe, les travaux, la pluie. Une part de **hasard** : les vaches, un passager qui cherche sa monnaie, Klaxon sur la route. La première se répète. La seconde, jamais de la même façon.
+
+Un modèle trop souple apprend les deux. Il croit que les vaches sont une règle du jeudi.
+
+| Mot | Sens | Exemple |
+| Signal | Ce qui se répète | Il y a des bouchons à 8 heures |
+| Bruit | Ce qui ne se répète pas | Un tracteur, le 12 février |
+
+## Comment le repérer
+
+Un seul geste : comparer la note sur les cas vus et la note sur les cas nouveaux.
+
+- Un petit écart est normal.
+- Un grand écart est une alarme.
+- Une note parfaite sur les cas vus n’est pas une bonne nouvelle.
+
+## Comment le soigner
+
+1. **Simplifier le modèle** : moins de questions, moins de colonnes.
+2. **Ajouter des exemples** : le hasard se répète moins que la règle, donc il finit par se noyer.
+3. **Freiner** : certains réglages interdisent les grands écarts. Le module 3 en parle longuement.
+4. **Faire voter** plusieurs modèles : c’est l’idée des forêts.
+
+!attention Un humain surapprend aussi. « Chaque fois que je lave la voiture, il pleut. » Trois exemples, une règle, et une voiture sale pour toujours.
+
+? Quel couple de notes trahit un modèle qui récite ?
+~ Vus 2,9 ; nouveaux 3,0
+~ Vus 4,1 ; nouveaux 4,0
++ Vus 0,1 ; nouveaux 3,2
+~ Vus 3,0 ; nouveaux 2,8
+> L’erreur est presque nulle sur les cas vus, et forte sur les nouveaux. L’écart est le signe.
+
+?! Votre modèle se trompe de 2 euros sur les ventes passées et de 19 euros sur les nouvelles. On vous propose trois idées : doubler le nombre de colonnes, récolter une année de plus, limiter la taille des arbres. Classez-les.
+> D’abord limiter la taille : c’est immédiat et gratuit.
+> Ensuite récolter plus d’exemples : c’est long, mais presque toujours utile dans ce cas.
+> Doubler les colonnes est la pire idée : on donne plus de matière à réciter. Sauf si une nouvelle colonne porte un vrai signal que l’on a oublié.
+
+!scene « Pourquoi le tracteur du 12 février est-il dans ton modèle ? » demande Séraphin. « Parce qu’il était dans tes carnets », répond Maxence. Séraphin hausse les épaules. « Je l’avais écrit pour me plaindre. Pas pour que cela devienne une règle. »
+
+!retenir Un modèle trop souple apprend aussi les hasards. On le reconnaît à l’écart entre les cas vus et les cas nouveaux. Le but n’est pas de bien réciter hier, mais de bien prévoir demain.
+
+# Ni trop simple, ni trop compliqué | 1
+
+Ursule répond toujours « six minutes » : trop simple. L’arbre géant récite 540 trajets : trop compliqué. Entre les deux, il y a un endroit confortable. Tout le métier consiste à le trouver, puis à ne plus bouger.
+
+## Deux façons d’échouer
+
+%matrice Où en est votre modèle ? : Trop simple = Mauvais sur les vus, mauvais sur les nouveaux > Trop compliqué = Excellent sur les vus, mauvais sur les nouveaux > Équilibré = Bon sur les deux > Suspect = Meilleur sur les nouveaux que sur les vus
+
+= Sous-apprentissage : Situation où le modèle est trop simple pour saisir la règle. Il est mauvais partout.
+
+La dernière case arrive, rarement. Le test est peut-être minuscule, ou plus facile que l’entraînement. On vérifie la coupe.
+
+## Le voir avec une courbe
+
+Prenons douze trajets vers Vianden, et cherchons un lien entre l’heure et le retard. On essaie une droite, puis des courbes de plus en plus souples.
+
+\`\`\`python
+import numpy as np
+import pandas as pd
+import matplotlib.pyplot as plt
+from sklearn.linear_model import LinearRegression
+from sklearn.pipeline import make_pipeline
+from sklearn.preprocessing import PolynomialFeatures, StandardScaler
+
+trajets = pd.read_csv("trajets.csv", sep=";", parse_dates=["jour"])
+vianden = trajets[trajets["ville"] == "Vianden"]
+douze = vianden.sample(12, random_state=11)
+autres = vianden.drop(douze.index)
+grille = pd.DataFrame({"heure": np.linspace(6, 20, 200)})
+
+fig, axes = plt.subplots(1, 3, figsize=(8.4, 3.2), sharey=True)
+for ax, d in zip(axes, (1, 4, 8)):
+    m = make_pipeline(StandardScaler(), PolynomialFeatures(d), LinearRegression())
+    m.fit(douze[["heure"]], douze["retard"])
+    ax.scatter(douze["heure"], douze["retard"], s=26)
+    ax.plot(grille["heure"], m.predict(grille), color="#e8141c")
+    ax.set_ylim(0, 24)
+    ax.set_title(f"Souplesse {d}")
+    ax.set_xlabel("Heure de départ")
+axes[0].set_ylabel("Retard, en minutes")
+plt.show()
+\`\`\`
+
+\`\`\`figure
+ia5/souplesse
+Les mêmes douze trajets. À gauche, trop raide. Au milieu, raisonnable. À droite, la courbe se tortille.
+\`\`\`
+
+Mesurons.
+
+\`\`\`python
+def erreur(modele, t):
+    return (modele.predict(t[["heure"]]) - t["retard"]).abs().mean()
+
+for d in (1, 2, 4, 6, 8):
+    m = make_pipeline(StandardScaler(), PolynomialFeatures(d), LinearRegression())
+    m.fit(douze[["heure"]], douze["retard"])
+    print(f"souplesse {d} : vus {erreur(m, douze):.1f}, neufs {erreur(m, autres):.1f}")
+\`\`\`
+
+\`\`\`resultat
+souplesse 1 : vus 3.3, neufs 3.3
+souplesse 2 : vus 3.2, neufs 3.4
+souplesse 4 : vus 2.6, neufs 2.5
+souplesse 6 : vus 2.1, neufs 3.2
+souplesse 8 : vus 0.9, neufs 6.4
+\`\`\`
+
+Sur les douze trajets étudiés, l’erreur baisse à chaque pas. Sur les 116 autres, elle est la meilleure pour une souplesse de 4, puis elle s’envole. La courbe de droite passe partout, sauf là où il faut.
+
+## Un marché : la raideur contre la nervosité
+
+| Modèle | Se trompe parce qu’il est | Que se passe-t-il avec d’autres exemples ? |
+| Très simple | Raide : il a une idée fixe | Il répond la même chose |
+| Très souple | Nerveux : il réagit à tout | Il change complètement d’avis |
+
+Les spécialistes parlent de **biais** pour la raideur et de **variance** pour la nervosité. Quand on baisse l’un, l’autre monte souvent. On cherche le plus petit total.
+
+= Biais d’un modèle : Erreur due à une idée trop simple. Ici, le mot ne parle pas d’injustice.
+= Variance d’un modèle : Tendance à changer beaucoup quand on change les exemples.
+
+## Un bon réflexe : partir du simple
+
+1. On commence par la référence, puis un modèle très simple.
+2. On regarde les deux notes.
+3. Les deux sont mauvaises ? On ajoute de la souplesse ou des indices.
+4. L’écart devient grand ? On freine.
+5. Les nouveaux cas ne s’améliorent plus ? On s’arrête.
+
+!exemple Un costume trop raide ne va à personne. Un costume qui suit chaque pli de votre corps d’aujourd’hui ne vous ira plus après Noël.
+
+? Erreur de 3,9 sur les cas vus et de 4,0 sur les nouveaux, avec une référence à 4,1. Diagnostic ?
++ Trop simple : il n’a presque rien appris
+~ Trop compliqué
+~ Parfaitement équilibré
+~ Une fuite
+> Les deux notes sont proches, mais presque égales à celle du paresseux. Il faut de meilleurs indices ou un modèle plus souple.
+
+?! Voici quatre modèles, avec leur erreur sur les cas vus et sur les nouveaux. A : 4,0 et 4,1. B : 2,6 et 2,8. C : 1,2 et 2,7. D : 0,1 et 3,3. Lequel gardez-vous ? Que tentez-vous ensuite ?
+> D récite. A n’a rien appris. Restent B et C, presque à égalité sur les nouveaux cas.
+> B est plus sage : ses deux notes sont proches, il réserve peu de surprises. C fait un tout petit peu mieux, mais commence à réciter.
+> On garde B par prudence, ou on freine un peu C, puis on refait la mesure avec plusieurs examens. L’écart entre 2,7 et 2,8 n’est peut-être que du hasard.
+
+!scene Philomène observe les trois courbes de Vianden. « Celle de droite me rappelle la route de Vianden. » Personne ne trouve rien à répondre. C’est exactement cette route.
+
+!retenir Trop simple, le modèle se trompe partout. Trop souple, il récite. On part du simple, on assouplit pas à pas, et on s’arrête quand les cas nouveaux ne s’améliorent plus.
+
+# Cinq examens valent mieux qu’un | 1
+
+« J’ai changé \`random_state\`, et mon modèle est devenu meilleur ! » annonce Maxence. Philomène lève un sourcil. « Tu as changé de modèle ? — Non. De questions d’examen. » Maxence s’assoit. Quelque chose ne va pas.
+
+## La chance du tirage
+
+\`\`\`python
+import pandas as pd
+from sklearn.linear_model import LinearRegression
+from sklearn.metrics import mean_absolute_error
+from sklearn.model_selection import train_test_split
+
+trajets = pd.read_csv("trajets.csv", sep=";", parse_dates=["jour"])
+X = trajets[["km", "pluie", "travaux", "passagers"]]
+y = trajets["retard"]
+for tirage in range(5):
+    a, b, ya, yb = train_test_split(X, y, test_size=0.25, random_state=tirage)
+    m = LinearRegression().fit(a, ya)
+    print("Tirage", tirage, "erreur", round(mean_absolute_error(yb, m.predict(b)), 2))
+\`\`\`
+
+\`\`\`resultat
+Tirage 0 erreur 2.91
+Tirage 1 erreur 2.73
+Tirage 2 erreur 2.75
+Tirage 3 erreur 2.7
+Tirage 4 erreur 2.66
+\`\`\`
+
+Le même modèle, cinq examens, cinq notes : de 2,66 à 2,91. Un quart de minute d’écart, sans rien changer d’autre que le hasard. Si deux modèles diffèrent de 0,1, on ne peut donc rien conclure avec un seul examen.
+
+## La validation croisée
+
+On coupe les données en cinq parts. Chaque part sert d’examen **à son tour**, pendant que les quatre autres servent à apprendre.
+
+| Tour | Part 1 | Part 2 | Part 3 | Part 4 | Part 5 |
+| 1 | Examen | Cours | Cours | Cours | Cours |
+| 2 | Cours | Examen | Cours | Cours | Cours |
+| 3 | Cours | Cours | Examen | Cours | Cours |
+| 4 | Cours | Cours | Cours | Examen | Cours |
+| 5 | Cours | Cours | Cours | Cours | Examen |
+
+= Validation croisée : Méthode qui fait passer plusieurs examens au même modèle, chaque part des données servant d’examen une fois.
+
+\`\`\`python
+from sklearn.model_selection import KFold, cross_val_score
+
+examens = KFold(5, shuffle=True, random_state=0)
+notes = -cross_val_score(LinearRegression(), X, y, cv=examens,
+                         scoring="neg_mean_absolute_error")
+print(notes.round(2))
+print("Moyenne :", round(notes.mean(), 2), " Écart :", round(notes.std(), 2))
+\`\`\`
+
+\`\`\`resultat
+[2.99 2.67 2.92 3.06 2.4 ]
+Moyenne : 2.81  Écart : 0.24
+\`\`\`
+
+Chaque trajet a servi d’examen exactement une fois. On annonce la moyenne, **et** l’écart : « 2,81 minutes, à 0,24 près ».
+
+!attention \`scoring="neg_mean_absolute_error"\` rend un nombre négatif. scikit-learn veut toujours que « plus grand » veuille dire « meilleur ». On remet un signe moins devant pour retrouver des minutes.
+
+## Combien de parts ?
+
+| Parts | Avantage | Inconvénient |
+| 3 | Rapide | Chaque cours est plus court |
+| 5 ou 10 | L’habitude, un bon équilibre | Cinq ou dix apprentissages |
+| Autant que de lignes | Utilise presque tout | Très long, et note nerveuse |
+
+## Et le jeu de test, alors ?
+
+Il reste dans son enveloppe. La validation croisée se fait **à l’intérieur de l’entraînement**, pour comparer et choisir. Le test ne sert qu’à la fin, pour annoncer.
+
+%flux L’ordre des opérations : Couper : entraînement et test > Validation croisée dans l’entraînement > Choisir un modèle > Le réapprendre sur tout l’entraînement > Ouvrir le test, une fois
+
+Dans plusieurs chapitres de ce livre, nous faisons la validation croisée sur tout le fichier. C’est pour aller vite et montrer une idée. Dans un vrai projet, l’enveloppe est mise de côté dès la première heure.
+
+## Une chaîne dans une validation croisée
+
+Voilà pourquoi la chaîne est précieuse. À chaque tour, elle recalcule tout avec les quatre parts du cours : les villes, les moyennes, les échelles. L’examen ne souffle rien. À la main, il faudrait tout refaire cinq fois. Personne ne le fait.
+
+? Pourquoi annoncer aussi l’écart entre les notes ?
+~ Pour remplir la page
++ Pour savoir si une différence entre deux modèles dépasse le hasard
+~ Parce que la moyenne est toujours fausse
+~ Pour obtenir une meilleure note
+> Une moyenne de 2,8 avec un écart de 0,2 ne permet pas de préférer un modèle à 2,75.
+
+?! Avec dix parts et un modèle qui apprend en 40 secondes, combien de temps dure la validation croisée ? Et si l’on compare 30 réglages ? Que faites-vous ?
+> Dix apprentissages : 400 secondes, soit près de 7 minutes.
+> Trente réglages : 200 minutes, soit plus de 3 heures.
+> On peut passer à cinq parts, essayer moins de réglages, travailler d’abord sur un échantillon, ou lancer le calcul pendant le déjeuner. À Wiltz, le déjeuner dure plus de 3 heures quand Gontran raconte ses pannes.
+
+!scene Maxence refait son annonce : « 2,81 minutes, à 0,24 près. » Philomène sourit. « Voilà. Maintenant, je te crois. » C’est étrange : il a l’air moins sûr de lui, et on lui fait davantage confiance.
+
+!retenir Une seule note dépend du tirage. La validation croisée en donne plusieurs, avec une moyenne et un écart. On choisit avec elle, et on garde le test pour la fin.
+
+# Faire le point : une première prévision | 1
+
+Trois semaines ont passé. Maxence demande son enveloppe à Ursule. Elle vérifie sa carte d’identité, par principe. Il est temps de réunir tout ce que nous savons, en une seule page de code.
+
+## Du fichier à la phrase
+
+\`\`\`python
+import pandas as pd
+from sklearn.compose import make_column_transformer
+from sklearn.dummy import DummyRegressor
+from sklearn.linear_model import LinearRegression
+from sklearn.metrics import mean_absolute_error
+from sklearn.model_selection import cross_val_score, train_test_split
+from sklearn.neighbors import KNeighborsRegressor
+from sklearn.pipeline import make_pipeline
+from sklearn.preprocessing import OneHotEncoder, StandardScaler
+
+trajets = pd.read_csv("trajets.csv", sep=";", parse_dates=["jour"])
+mots, nombres = ["ville", "heure"], ["km", "pluie", "travaux", "passagers"]
+X_train, X_test, y_train, y_test = train_test_split(
+    trajets[mots + nombres], trajets["retard"], test_size=0.25, random_state=0)
+
+def chaine(modele):
+    return make_pipeline(make_column_transformer(
+        (OneHotEncoder(handle_unknown="ignore"), mots),
+        (StandardScaler(), nombres)), modele)
+
+candidats = {"Ursule": DummyRegressor(strategy="median"),
+             "Voisins": KNeighborsRegressor(15),
+             "Droite": LinearRegression()}
+for nom, m in candidats.items():
+    n = -cross_val_score(chaine(m), X_train, y_train, cv=5,
+                         scoring="neg_mean_absolute_error")
+    print(f"{nom:8} {n.mean():.2f} à {n.std():.2f} près")
+\`\`\`
+
+\`\`\`resultat
+Ursule   4.23 à 0.36 près
+Voisins  2.50 à 0.28 près
+Droite   2.13 à 0.22 près
+\`\`\`
+
+La droite gagne nettement. On la garde, on la réapprend sur tout l’entraînement, et on ouvre l’enveloppe.
+
+\`\`\`python
+final = chaine(LinearRegression()).fit(X_train, y_train)
+ecart = (y_test - final.predict(X_test)).abs()
+print("Erreur sur le test :", round(ecart.mean(), 2), "minutes")
+print("Quatre fois sur cinq, moins de", round(ecart.quantile(0.8), 1), "minutes")
+\`\`\`
+
+\`\`\`resultat
+Erreur sur le test : 2.2 minutes
+Quatre fois sur cinq, moins de 3.6 minutes
+\`\`\`
+
+La note du test est proche de celle de la validation croisée. Aucune mauvaise surprise : c’est exactement ce que l’on espère.
+
+## La phrase pour Philomène
+
+« La veille au soir, on peut annoncer le retard d’un trajet à environ 2 minutes près. Quatre fois sur cinq, l’erreur est inférieure à 4 minutes. Aujourd’hui, Ursule se trompe de 4 minutes en moyenne. »
+
+Trois phrases, trois nombres, une comparaison. Elle peut décider.
+
+## Ce que vous savez faire
+
+| Étape | Geste | Piège évité |
+| Poser la question | Décision, cible, ligne, moment, indices | Prévoir pour rien |
+| Préparer | X et y, sans identifiant ni futur | La fuite |
+| Comparer | Un modèle de référence | Se croire bon |
+| Couper | Entraînement et test | Réciter |
+| Apprendre | \`fit\` sur une chaîne | Oublier une étape |
+| Mesurer | MAE, RMSE, quantiles, résidus par groupe | Un seul nombre muet |
+| Choisir | Validation croisée | La chance du tirage |
+| Annoncer | Le test, une seule fois | L’optimisme |
+
+## Les dix mots du module
+
+Modèle, cible, indice, entraînement, test, référence, MAE, chaîne, surapprentissage, validation croisée. Si l’un d’eux hésite encore, le lexique l’explique, et les cartes mémo le feront revenir au bon moment.
+
+? Un modèle a une erreur de 2,1 en validation croisée et de 3,9 sur le test. Que penser ?
+~ Le test est faux, on l’ignore
+~ C’est normal, le test est toujours deux fois pire
++ Quelque chose diffère entre les deux : on cherche quoi avant d’annoncer
+~ On garde 2,1, c’est plus joli
+> Une fuite dans l’entraînement, un test d’une autre période, une coupe mal faite : l’écart est un message. On l’écoute.
+
+?! Écrivez, pour un restaurant qui veut prévoir le nombre de couverts du soir, le plan complet en huit lignes, sans code. Donnez au moins une référence et une phrase d’annonce possible.
+> 1. Décision : combien de cuisiniers et de kilos de poisson pour demain.
+> 2. Cible : le nombre de couverts du soir. Une ligne : une soirée. Moment : la veille à 15 heures.
+> 3. Indices : jour de la semaine, réservations déjà prises, météo annoncée, vacances, événement en ville.
+> 4. Référence : le même jour, la semaine précédente. Et l’estimation du chef.
+> 5. On garde les deux derniers mois comme examen, car il s’agit de dates.
+> 6. Une chaîne : jours en colonnes, puis une droite. On compare avec les voisins.
+> 7. On regarde les erreurs par jour de la semaine.
+> 8. Annonce : « L’erreur moyenne est de 7 couverts, contre 13 en regardant la semaine dernière. Le modèle se trompe surtout les soirs de fête : gardons l’avis du chef ces jours-là. »
+
+!scene Le premier message part un mardi à 18 heures : « Demain, votre car de 8 h vers Luxembourg pourrait avoir environ 15 minutes de retard. » Le lendemain, il en a 13. Une passagère écrit : « Merci, j’ai pu finir mon café. » Philomène fait encadrer le message. Sous le cadre, quelqu’un a écrit : « On arrive. »
+
+!retenir Une question claire, une référence, une coupe honnête, une chaîne, une mesure compréhensible. Avec ces cinq gestes, vous savez déjà plus que beaucoup de vendeurs d’intelligence artificielle.
+
+# Oui, non, peut-être | 2
+
+Samedi, 7 heures. Le car des excursions part pour Colmar. Quarante-neuf sièges, quarante-neuf réservations, trente-huit personnes sur le quai. Onze sièges voyagent seuls. À la gare, quatre clients à qui Ursule a répondu « complet » regardent passer le car à moitié vide. Philomène ferme les yeux. « Il faudrait savoir qui ne viendra pas. »
+
+%base
+# python
+%prepare
+import random, math
+random.seed(77)
+def ecrire(nom, titre, lignes):
+    with open(nom, "w", encoding="utf-8") as f:
+        f.write(titre + "\\n")
+        for l in lignes: f.write(";".join("" if x is None else str(x) for x in l) + "\\n")
+def borne(x, a, b): return max(a, min(b, x))
+lieux = {"Trèves": 25, "Cologne": 45, "Reims": 48, "Bruges": 59, "Colmar": 65}
+r = []
+for i in range(1200):
+    d = random.choice(list(lieux)); canal = random.choices(["guichet", "téléphone", "site"], [3, 3, 5])[0]
+    delai = round(borne(random.expovariate(1 / 28), 1, 120)); places = random.choices([1, 2, 3, 4, 5, 6], [5, 9, 2, 3, 1, 1])[0]
+    voy = max(0, round(random.expovariate(1 / 4))); absc = min(voy, sum(random.random() < .16 for _ in range(voy)))
+    paye = int(random.random() < (.55 if canal != "téléphone" else .3)); rappel = int(random.random() < .5)
+    z = -1.3 + .028 * delai + 1.0 * absc - .14 * voy - 2.1 * paye - .9 * rappel - .22 * (places - 2) + (.55 if canal == "site" else 0) + random.gauss(0, .55)
+    r.append([5001 + i, d, lieux[d], delai, places, voy, absc, paye, rappel, canal, int(random.random() < 1 / (1 + math.exp(-1.35 * z)))])
+ecrire("reservations.csv", "numero;lieu;prix;delai;places;voyages;absences;paye;sms;canal;absent", r)
+q = []
+for i in range(1600):
+    age = random.randint(0, 26); km = round(borne(random.gauss(210, 60), 40, 420)); te = round(random.gauss(88, 4), 1); vi = round(borne(random.gauss(2.2 + .05 * age, .6), .5, 9), 1); hu = round(borne(random.gauss(4.1 - .02 * age, .35), 1.5, 5.5), 1)
+    z = -6.4 + .16 * (te - 88) + .75 * (vi - 2.8) - 1.5 * (hu - 3.8) + .06 * (age - 13) + random.gauss(0, .5)
+    pa = int(random.random() < 1 / (1 + math.exp(-1.6 * (z + 3.0))))
+    q.append([i + 1, age, km, te, vi, hu, pa])
+ecrire("moteurs.csv", "releve;age;km_jour;temperature;vibration;huile;panne", q)
+%fin
+
+## Une nouvelle sorte de question
+
+« Combien de minutes ? » attend un nombre. « Viendra-t-il ? » attend un **oui** ou un **non**. C’est une classification, la deuxième grande famille du premier module.
+
+Ouvrons le fichier des excursions. Il contient 1 200 réservations des saisons passées.
+
+\`\`\`python
+import pandas as pd
+
+reservations = pd.read_csv("reservations.csv", sep=";")
+colonnes = ["delai", "places", "voyages", "absences", "paye", "sms", "absent"]
+print(reservations[colonnes].head(5))
+print(reservations["absent"].value_counts())
+\`\`\`
+
+\`\`\`resultat
+   delai  places  voyages  absences  paye  sms  absent
+0      8       4        0         0     0    0       0
+1      9       4        3         0     1    1       0
+2     21       1        1         1     1    0       0
+3     53       1        2         1     1    1       0
+4     12       2        7         0     1    0       1
+absent
+0    965
+1    235
+Name: count, dtype: int64
+\`\`\`
+
+| Colonne | Ce qu’elle dit |
+| delai | Nombre de jours entre la réservation et le départ |
+| places | Nombre de sièges réservés |
+| voyages | Voyages déjà réservés chez Escargot |
+| absences | Fois où ce client n’est pas venu |
+| paye | 1 si le voyage est payé d’avance |
+| sms | 1 si un message automatique est parti la veille |
+| absent | La cible : 1 si le client n’est pas venu |
+
+Il y a 235 absents sur 1 200, soit presque un sur cinq. Le **1** désigne ce que l’on cherche, ici l’absence. Ce n’est pas un compliment. C’est une convention : on appelle « positif » le cas qui nous intéresse, même s’il est désagréable. Un test de maladie « positif » n’est pas une bonne nouvelle non plus.
+
+= Classe positive : Le cas que l’on cherche à repérer, noté 1. Il est souvent rare et rarement joyeux.
+
+## La veille, ou le matin même ?
+
+La question de Philomène se précise. Le matin du départ, à 7 heures, Ursule peut téléphoner. Si le client renonce, elle vend la place à quelqu’un de la liste d’attente. Il lui faut donc une liste : **qui appeler en premier ?**
+
+| Les cinq questions | La réponse |
+| Quelle décision ? | Choisir les clients à appeler |
+| Quelle cible ? | Absent ou présent |
+| Une ligne, c’est quoi ? | Une réservation |
+| À quel moment ? | Le matin du départ, 7 heures |
+| Que sait-on alors ? | Délai, places, passé du client, paiement, message envoyé |
+
+## Regarder avant d’apprendre
+
+Avant tout modèle, on compte. Quelle est la part d’absents selon chaque indice ?
+
+\`\`\`python
+for indice in ("paye", "sms", "absences"):
+    print(reservations.groupby(indice)["absent"].mean().round(2).head(4), "\\n")
+\`\`\`
+
+\`\`\`resultat
+paye
+0    0.32
+1    0.07
+Name: absent, dtype: float64
+
+sms
+0    0.26
+1    0.14
+Name: absent, dtype: float64
+
+absences
+0    0.15
+1    0.23
+2    0.31
+3    0.37
+Name: absent, dtype: float64
+\`\`\`
+
+Trois petites tables, trois bonnes nouvelles. Ceux qui ont payé viennent presque toujours. Ceux qui ont reçu un message viennent plus souvent. Et ceux qui ont déjà manqué un départ recommencent. Le passé parle.
+
+## Le premier modèle
+
+La syntaxe ne change pas. Seul le nom du modèle change.
+
+\`\`\`python
+from sklearn.linear_model import LogisticRegression
+from sklearn.model_selection import train_test_split
+
+indices = ["delai", "places", "voyages", "absences", "paye", "sms"]
+X, y = reservations[indices], reservations["absent"]
+X_train, X_test, y_train, y_test = train_test_split(
+    X, y, test_size=0.25, random_state=0, stratify=y)
+
+modele = LogisticRegression(max_iter=1000).fit(X_train, y_train)
+print("Réponses :", modele.predict(X_test)[:12])
+print("Bonnes réponses :", round(modele.score(X_test, y_test), 3))
+\`\`\`
+
+\`\`\`resultat
+Réponses : [0 0 0 0 0 0 1 1 0 0 0 0]
+Bonnes réponses : 0.847
+\`\`\`
+
+Près de 85 % de bonnes réponses. Maxence danse. Philomène, qui a lu le chapitre sur la réponse paresseuse, demande : « Et si l’on disait toujours oui, il viendra ? » On aurait raison 80 fois sur 100. Maxence s’arrête de danser. Le reste de ce module sert à comprendre ce que valent vraiment ces 85 %.
+
+\`stratify=y\` est un détail précieux : il garde **la même part d’absents** dans l’entraînement et dans le test. Sans lui, le hasard pourrait envoyer trop d’absents d’un côté.
+
+= Stratifier : Couper les données en gardant la même proportion de chaque réponse dans chaque part.
+
+!attention Pour un oui ou un non, \`score\` donne la part de bonnes réponses. Pour un nombre, il donnait le R². Même mot, deux mesures : toujours vérifier de quoi l’on parle.
+
+? Dans un modèle qui repère les fausses factures, quelle est la classe positive ?
+~ La facture normale, car c’est positif
++ La fausse facture, car c’est elle que l’on cherche
+~ La plus fréquente
+~ Celle qui rapporte le plus
+> « Positif » veut dire « trouvé », pas « agréable ».
+
+?! Posez les cinq questions pour ces deux demandes : un dentiste veut réduire les rendez-vous manqués ; une boutique en ligne veut éviter les retours de chaussures. Trouvez pour chacune une fuite possible.
+> Dentiste. Décision : qui appeler la veille. Cible : absent ou non. Ligne : un rendez-vous. Moment : la veille à midi. Indices : délai, type de soin, rendez-vous manqués avant, heure.
+> Fuite possible : la durée du soin réellement notée, qui vaut zéro quand le patient n’est pas venu.
+> Boutique. Décision : à qui proposer un conseil de taille avant l’envoi. Cible : retour ou non. Ligne : une paire commandée. Moment : juste après la commande. Indices : pointure, marque, commandes et retours passés, deux tailles dans le même panier.
+> Fuite possible : la date de remboursement, qui n’existe que pour les retours.
+
+!scene Ursule regarde la liste : dix zéros, deux uns. « Il dit que presque tout le monde vient. — Il est optimiste », dit Maxence. Ursule range ses lunettes. « Je sens que nous allons devoir l’éduquer. »
+
+!retenir Quand la réponse est oui ou non, on parle de classification. Le 1 désigne ce que l’on cherche. On coupe en stratifiant, on compare au paresseux, et on ne danse pas avant.
+
+# Une probabilité plutôt qu’un verdict | 2
+
+« Viendra-t-elle, oui ou non ? » demande Philomène. Séraphin plisse les yeux. « Sept chances sur dix. » C’est une bien meilleure réponse que oui. Elle contient aussi le doute. Et le doute, au guichet, sert à choisir qui appeler d’abord.
+
+## Demander la probabilité
+
+La méthode \`predict_proba\` donne deux colonnes : la probabilité du 0, puis celle du 1. Leur total fait toujours 1.
+
+\`\`\`python
+import pandas as pd
+from sklearn.linear_model import LogisticRegression
+from sklearn.model_selection import train_test_split
+
+reservations = pd.read_csv("reservations.csv", sep=";")
+indices = ["delai", "places", "voyages", "absences", "paye", "sms"]
+X, y = reservations[indices], reservations["absent"]
+X_train, X_test, y_train, y_test = train_test_split(
+    X, y, test_size=0.25, random_state=0, stratify=y)
+modele = LogisticRegression(max_iter=1000).fit(X_train, y_train)
+
+liste = X_test.assign(risque=modele.predict_proba(X_test)[:, 1].round(2),
+                      absent=y_test)
+print(liste.sort_values("risque", ascending=False).head(8))
+\`\`\`
+
+\`\`\`resultat
+      delai  places  voyages  absences  paye  sms  risque  absent
+409      34       2        6         3     0    0    0.88       1
+546      31       4       22         6     0    0    0.87       1
+866      78       2        2         1     0    0    0.86       0
+36       27       2        2         2     0    0    0.81       1
+1040      2       2       11         4     0    0    0.79       1
+969     120       1        2         0     0    1    0.73       1
+856     120       2        1         0     0    1    0.73       1
+72       66       1        0         0     0    0    0.71       1
+\`\`\`
+
+Voilà la liste d’Ursule. En haut, les clients les plus incertains. Personne n’est accusé : on dit « huit chances sur dix », pas « il ne viendra pas ».
+
+\`[:, 1]\` signifie « toutes les lignes, deuxième colonne ». C’est la colonne du 1, donc de l’absence.
+
+## Comment une addition devient une probabilité
+
+Le modèle commence comme une régression ordinaire : il multiplie chaque indice par un poids, puis il additionne. Il obtient un **score**, qui peut valoir −5, 0 ou 3. Or une probabilité doit rester entre 0 et 1. On fait donc passer le score dans une courbe en forme de S.
+
+\`\`\`python
+import numpy as np
+import matplotlib.pyplot as plt
+
+score = np.linspace(-6, 6, 200)
+fig, ax = plt.subplots(figsize=(6.6, 3.6))
+ax.plot(score, 1 / (1 + np.exp(-score)), linewidth=2.6, color="#0b6fae")
+ax.axhline(0.5, color="#8a8f98", linewidth=1, linestyle="--")
+ax.set_xlabel("Score : la somme des indices pesés")
+ax.set_ylabel("Probabilité d'absence")
+ax.set_title("Le S : tout score devient une probabilité")
+ax.set_ylim(-0.02, 1.02)
+plt.show()
+\`\`\`
+
+\`\`\`figure
+ia5/sigmoide
+Un score de 0 donne une chance sur deux. Loin à droite, presque sûr. Jamais tout à fait.
+\`\`\`
+
+= Régression logistique : Modèle de classification qui additionne des indices pesés, puis transforme le total en probabilité avec une courbe en S. Malgré son nom, elle répond par une catégorie.
+= Score : Total calculé par le modèle avant d’être transformé en probabilité.
+
+| Score | Probabilité | En mots |
+| −3 | 5 % | Presque certain qu’il viendra |
+| −1 | 27 % | Il viendra sans doute |
+| 0 | 50 % | Pile ou face |
+| 1 | 73 % | Il ne viendra sans doute pas |
+| 3 | 95 % | Donnez son siège |
+
+La courbe a une forme raisonnable. Au milieu, un petit indice change beaucoup la réponse. Aux extrémités, il ne change presque rien : quand on est déjà sûr, un détail de plus n’y fait rien.
+
+## Refaire le calcul à la main
+
+\`\`\`python
+client = pd.DataFrame([[45, 1, 2, 1, 0, 0]], columns=indices)
+score = modele.intercept_[0] + (client.iloc[0] * modele.coef_[0]).sum()
+print("Score :", round(score, 2))
+print("Probabilité :", round(1 / (1 + np.exp(-score)), 2))
+print("La machine dit :", modele.predict_proba(client)[0, 1].round(2))
+\`\`\`
+
+\`\`\`resultat
+Score : 1.05
+Probabilité : 0.74
+La machine dit : 0.74
+\`\`\`
+
+Ce client a réservé 45 jours avant, seul, sans payer et sans recevoir de message. Il a déjà manqué un voyage. Trois chances sur quatre de ne pas le voir.
+
+## Et le verdict ?
+
+\`predict\` répond 1 quand la probabilité dépasse 0,5, et 0 sinon. Ce 0,5 n’a rien de sacré. C’est un réglage d’usine. Nous le changerons bientôt, car appeler quelqu’un coûte moins cher qu’un siège vide.
+
+!exemple La météo ne dit pas « il pleuvra » mais « 40 % de risque de pluie ». Chacun décide. Le marié loue une tente. Le jardinier range son arrosoir.
+
+? \`predict_proba\` rend \`[0.81, 0.19]\` pour une réservation. Que lire ?
+~ 81 % de risque d’absence
++ 19 % de risque d’absence
+~ Une note de 81 sur 100
+~ Le client viendra à 19 heures
+> La première colonne est la classe 0, présent. La seconde est la classe 1, absent.
+
+?! Pourquoi ne pas utiliser une régression linéaire ordinaire pour prévoir 0 ou 1 ? Trouvez deux raisons.
+> Elle peut répondre 1,3 ou −0,2. Une probabilité de 130 % n’existe pas, et moins 20 % encore moins.
+> Elle suppose qu’un indice a toujours le même effet. Or entre 1 % et 2 %, ou entre 49 % et 60 %, un mois de délai ne pèse pas pareil. La courbe en S respecte cela.
+
+!scene Klaxon vote aussi. Quand un client va venir, il remue la queue. Séraphin a compté : le chien a raison six fois sur dix. « C’est un modèle, dit Maxence. — C’est un teckel », répond Philomène.
+
+!retenir Une probabilité vaut mieux qu’un verdict : elle classe et elle avoue son doute. La régression logistique additionne, puis passe le total dans un S. Le verdict vient après, et il vous appartient.
+
+# Lire une régression logistique | 2
+
+« Pourquoi appelez-vous Mme Glodt ? » demande Philomène. Répondre « parce que l’ordinateur le dit » ne lui plaira pas. Heureusement, ce modèle accepte de s’expliquer. Il suffit d’apprendre sa langue : celle des cotes.
+
+## Des poids qui multiplient
+
+\`\`\`python
+import numpy as np
+import pandas as pd
+from sklearn.linear_model import LogisticRegression
+from sklearn.model_selection import train_test_split
+
+reservations = pd.read_csv("reservations.csv", sep=";")
+indices = ["delai", "places", "voyages", "absences", "paye", "sms"]
+X, y = reservations[indices], reservations["absent"]
+X_train, X_test, y_train, y_test = train_test_split(
+    X, y, test_size=0.25, random_state=0, stratify=y)
+modele = LogisticRegression(max_iter=1000).fit(X_train, y_train)
+
+lecture = pd.DataFrame({"poids": modele.coef_[0],
+                        "cote x": np.exp(modele.coef_[0])}, index=indices)
+print(lecture.round(2))
+\`\`\`
+
+\`\`\`resultat
+          poids  cote x
+delai      0.03    1.03
+places    -0.20    0.82
+voyages   -0.19    0.83
+absences   1.13    3.09
+paye      -2.04    0.13
+sms       -1.05    0.35
+\`\`\`
+
+Le **signe** du poids se lit tout de suite. Positif : le risque monte. Négatif : il baisse. Pour la **taille**, on utilise la deuxième colonne, et on a besoin d’un mot nouveau.
+
+## La cote, comme aux courses
+
+Une probabilité de 20 %, c’est une chance contre quatre. On dit que la **cote** vaut 1/4, soit 0,25. Une probabilité de 50 % donne une cote de 1. Une probabilité de 80 % donne une cote de 4.
+
+= Cote : Probabilité que l’événement arrive, divisée par la probabilité qu’il n’arrive pas. En anglais, « odds ».
+
+| Probabilité | Cote | Lecture |
+| 10 % | 0,11 | 1 contre 9 |
+| 20 % | 0,25 | 1 contre 4 |
+| 50 % | 1 | 1 contre 1 |
+| 75 % | 3 | 3 contre 1 |
+| 90 % | 9 | 9 contre 1 |
+
+Chaque indice **multiplie** la cote. Une absence passée la multiplie par 3,09. Un paiement d’avance la multiplie par 0,13, donc il la divise par presque huit. Un message la divise par presque trois.
+
+## Un exemple pas à pas
+
+M. Berens a une probabilité de 20 %. On découvre qu’il a oublié un voyage l’an dernier.
+
+1. Sa cote de départ est 0,25.
+2. On multiplie : 0,25 × 3,09 = 0,77.
+3. On revient à une probabilité : 0,77 / (1 + 0,77) = 0,44.
+
+Il passe de 20 % à 44 %. Remarquez que ce n’est ni « plus 3 », ni « 3 fois plus ». Trois fois 20 % feraient 60 %. La cote est multipliée par trois, pas la probabilité.
+
+!attention « Le risque est multiplié par trois » est la faute la plus fréquente avec ce modèle. Dites « la cote est multipliée par trois », ou, mieux encore, donnez les deux probabilités : « de 20 % à 44 % ».
+
+## Expliquer un client
+
+Pour une personne précise, on multiplie chaque valeur par son poids. On obtient la part de chaque indice dans son score.
+
+\`\`\`python
+client = pd.Series([45, 1, 2, 1, 0, 0], index=indices)
+moyenne = X_train.mean()
+part = (client - moyenne) * modele.coef_[0]
+print(part.sort_values(ascending=False).round(2))
+\`\`\`
+
+\`\`\`resultat
+paye        1.00
+sms         0.51
+delai       0.49
+absences    0.43
+voyages     0.35
+places      0.30
+dtype: float64
+\`\`\`
+
+On a comparé ce client **au client moyen**. C’est plus parlant : un délai de 45 jours pèse parce que la moyenne est autour de 28. La phrase devient facile à dire : « Il n’a pas payé, il n’a pas reçu de message et il a réservé très tôt. »
+
+%barres Pourquoi appeler ce client : Pas payé d’avance 100 > Aucun message envoyé 51 > Réservé très tôt 49 > Une absence passée 43 > Peu de voyages 35 > Une seule place 30
+
+Dans ce dessin, les parts sont multipliées par cent pour être plus lisibles. Toutes vont ici dans le même sens, ce qui explique le risque élevé.
+
+## Trois précautions
+
+- **L’unité compte.** 1,03 par jour semble minuscule. Mais 30 jours donnent 1,03 multiplié trente fois par lui-même, soit environ 2,4.
+- **Les autres colonnes comptent.** Le poids de « voyages » est négatif parce qu’on connaît déjà les absences. Deux absences sur deux voyages inquiètent. Deux absences sur vingt voyages, beaucoup moins.
+- **Prévoir n’est pas expliquer.** Le message automatique accompagne moins d’absences. Pour affirmer qu’il les **évite**, il faut l’avoir envoyé au hasard. C’est le cas ici : on tirait à pile ou face. Bravo, Philomène.
+
+? La cote d’un client est multipliée par 0,5. Il avait 50 % de risque. Combien maintenant ?
+~ 25 %
++ Environ 33 %
+~ 0 %
+~ 50 %
+> La cote passe de 1 à 0,5. La probabilité vaut 0,5 / 1,5, soit un tiers.
+
+?! Un voyageur a 10 % de risque. Il n’a pas reçu le message. Que devient son risque si on le lui envoie, avec un facteur de 0,35 ? Et un voyageur à 60 % ? Pour lequel le message est-il le plus utile ?
+> À 10 % : cote 0,111 × 0,35 = 0,039, donc 3,7 %. On gagne 6 points.
+> À 60 % : cote 1,5 × 0,35 = 0,525, donc 34 %. On gagne 26 points.
+> Le message sert surtout à ceux qui hésitent. Chez les gens déjà sûrs de venir, il ne fait que biper.
+
+!scene Philomène relit la phrase d’explication à haute voix. « Voilà. Ça, je peux le dire à une cliente. » Puis elle ajoute : « Sauf la partie où l’on devine qu’elle voyage seule. »
+
+!retenir Le signe dit le sens. L’exponentielle du poids dit par combien la cote est multipliée. Pour parler à des humains, donnez deux probabilités : avant et après.
+
+# Le tableau des erreurs | 2
+
+Un modèle peut se tromper de deux façons. Il appelle quelqu’un qui allait venir : la personne est un peu vexée. Il laisse passer un absent : un siège voyage seul jusqu’à Bruges. « 85 % de bonnes réponses » mélange les deux dans la même marmite. Il est temps de trier.
+
+## Quatre cases
+
+\`\`\`python
+import pandas as pd
+from sklearn.linear_model import LogisticRegression
+from sklearn.metrics import confusion_matrix
+from sklearn.model_selection import train_test_split
+
+reservations = pd.read_csv("reservations.csv", sep=";")
+indices = ["delai", "places", "voyages", "absences", "paye", "sms"]
+X, y = reservations[indices], reservations["absent"]
+X_train, X_test, y_train, y_test = train_test_split(
+    X, y, test_size=0.25, random_state=0, stratify=y)
+modele = LogisticRegression(max_iter=1000).fit(X_train, y_train)
+
+tableau = confusion_matrix(y_test, modele.predict(X_test))
+print(pd.DataFrame(tableau, index=["venus", "absents"],
+                   columns=["prévu venu", "prévu absent"]))
+\`\`\`
+
+\`\`\`resultat
+         prévu venu  prévu absent
+venus           234             7
+absents          39            20
+\`\`\`
+
+Les lignes disent **la vérité**. Les colonnes disent **la prévision**. Sur 300 réservations :
+
+%matrice Les quatre cases : Vrai négatif : 234 = Prévu venu, et il est venu > Faux positif : 7 = Prévu absent, mais il est venu > Faux négatif : 39 = Prévu venu, mais absent > Vrai positif : 20 = Prévu absent, et absent
+
+= Matrice de confusion : Tableau qui croise la vérité et la prévision, pour compter chaque sorte d’erreur.
+= Faux positif : Fausse alerte. Le modèle a dit oui, la réalité dit non.
+= Faux négatif : Cas manqué. Le modèle a dit non, la réalité dit oui.
+
+Pour s’y retrouver : le deuxième mot dit **ce que le modèle a répondu**. Le premier dit **s’il avait raison**. « Faux négatif » : il a répondu négatif, et c’était faux.
+
+## Ce que 85 % cachait
+
+Les bonnes réponses sont dans les cases 234 et 20. Total 254 sur 300, soit 84,7 %. Mais regardez la ligne des absents : sur 59, le modèle en trouve 20. **Il en manque 39**, deux sur trois. Pour quelqu’un que l’on paie pour repérer les absents, ce n’est pas glorieux.
+
+Il ne ment pas. Il est seulement timide : il ne crie « absent » que s’il en est sûr à plus de 50 %.
+
+## Laquelle des deux erreurs est la pire ?
+
+Cela dépend toujours du métier. Il n’y a pas de réponse générale.
+
+| Situation | Faux positif | Faux négatif | Le pire |
+| Absents d’un car | Un appel pour rien | Un siège vide | Le siège vide |
+| Dépistage d’une maladie grave | Un examen de plus, une peur | Un malade non soigné | Le malade oublié |
+| Filtre des courriers indésirables | Un vrai message perdu | Une publicité de plus | Le message perdu |
+| Détecteur de fumée | Une tartine dénoncée | Un incendie | L’incendie |
+| Reconnaissance pour ouvrir un coffre | Un voleur entre | Le propriétaire attend | Le voleur |
+
+!exemple Un détecteur de fumée est réglé pour se tromper dans un sens. Il accuse les tartines. On préfère cent fausses alertes à un seul incendie silencieux.
+
+## Attention au sens de lecture
+
+Dans scikit-learn, la vérité est en lignes, et le 0 vient en premier. D’autres logiciels font l’inverse. Des livres aussi. Avant de lire un tableau d’erreurs, on cherche toujours le mot « réel » et le mot « prévu ».
+
+\`\`\`python
+from sklearn.metrics import ConfusionMatrixDisplay
+import matplotlib.pyplot as plt
+
+fig, ax = plt.subplots(figsize=(4.4, 3.6))
+ConfusionMatrixDisplay(tableau, display_labels=["venu", "absent"]).plot(
+    ax=ax, cmap="Blues", colorbar=False)
+ax.set_xlabel("Prévu")
+ax.set_ylabel("Réel")
+ax.set_title("39 absents sont passés entre les mailles")
+plt.show()
+\`\`\`
+
+\`\`\`figure
+ia5/confusion
+Plus la case est foncée, plus elle contient de monde. Les erreurs sont hors de la diagonale.
+\`\`\`
+
+? Un vigile laisse entrer un faux billet en le croyant vrai. On cherche les faux billets. Quelle erreur ?
+~ Un vrai positif
+~ Un faux positif
++ Un faux négatif
+~ Un vrai négatif
+> Il a répondu « négatif », rien à signaler. C’était faux.
+
+?! Un modèle repère les colis abîmés. Sur 1 000 colis, 40 sont abîmés. Il en signale 50, dont 30 vraiment abîmés. Remplissez les quatre cases. Calculez la part de bonnes réponses. Que répondrait un paresseux ?
+> Vrais positifs : 30. Faux positifs : 50 − 30 = 20. Faux négatifs : 40 − 30 = 10. Vrais négatifs : 960 − 20 = 940.
+> Bonnes réponses : (940 + 30) / 1 000 = 97 %.
+> Le paresseux dit « jamais abîmé » et a raison 96 fois sur 100. La différence paraît minuscule. Pourtant l’un trouve 30 colis, l’autre aucun.
+
+!scene Ursule colle le tableau au mur. Elle écrit au feutre, à côté du 39 : « C’est ici que nous perdons notre argent. » Puis à côté du 7 : « Et ici, on m’a raccroché au nez. »
+
+!retenir Il y a deux façons de se tromper, et elles n’ont pas le même prix. Le tableau des erreurs les sépare. On le regarde toujours avant la moindre note globale.
+
+# Précision et rappel | 2
+
+Deux chiens cherchent des truffes. Le premier creuse partout : il les trouve toutes, et détruit la forêt. Le second ne creuse que lorsqu’il est certain : il a toujours raison, et rapporte deux truffes. Lequel est le meilleur ? Il faut deux notes pour les raconter, pas une.
+
+## Deux questions différentes
+
+- Quand il dit « absent », a-t-il raison ? C’est la **précision**.
+- Parmi les vrais absents, combien en trouve-t-il ? C’est le **rappel**.
+
+= Précision : Parmi les cas signalés, la part de ceux qui étaient justes. En anglais, « precision ».
+= Rappel : Parmi les cas à trouver, la part de ceux que l’on a trouvés. En anglais, « recall ».
+
+Reprenons le tableau du chapitre précédent. Le modèle signale 27 personnes, dont 20 vrais absents. Il y avait 59 absents en tout.
+
+| Mesure | Calcul | Résultat |
+| Précision | 20 / 27 | 74 % |
+| Rappel | 20 / 59 | 34 % |
+
+Notre modèle est le second chien. Il se trompe rarement quand il creuse. Mais il passe devant deux truffes sur trois.
+
+\`\`\`python
+import pandas as pd
+from sklearn.linear_model import LogisticRegression
+from sklearn.metrics import f1_score, precision_score, recall_score
+from sklearn.model_selection import train_test_split
+
+reservations = pd.read_csv("reservations.csv", sep=";")
+indices = ["delai", "places", "voyages", "absences", "paye", "sms"]
+X, y = reservations[indices], reservations["absent"]
+X_train, X_test, y_train, y_test = train_test_split(
+    X, y, test_size=0.25, random_state=0, stratify=y)
+modele = LogisticRegression(max_iter=1000).fit(X_train, y_train)
+
+prevu = modele.predict(X_test)
+print("Précision :", round(precision_score(y_test, prevu), 2))
+print("Rappel    :", round(recall_score(y_test, prevu), 2))
+print("F1        :", round(f1_score(y_test, prevu), 2))
+\`\`\`
+
+\`\`\`resultat
+Précision : 0.74
+Rappel    : 0.34
+F1        : 0.47
+\`\`\`
+
+## Un truc pour ne plus les confondre
+
+La **précision** regarde la liste du modèle. On prend sa feuille, et on coche : juste, juste, faux, juste.
+
+Le **rappel** regarde la réalité. On prend les vrais absents, et on demande : celui-ci était-il sur la feuille ?
+
+%flux Précision : Je prends la liste du modèle > Combien sont justes ? > Diviser par la longueur de la liste
+%flux Rappel : Je prends les vrais cas > Combien étaient sur la liste ? > Diviser par le nombre de vrais cas
+
+## On ne peut pas tout avoir
+
+Une seule façon d’avoir 100 % de rappel sans effort : dire « absent » à tout le monde. On n’en manque aucun. La précision tombe alors à 20 %, la part des absents.
+
+Une façon d’avoir une précision superbe : ne signaler qu’une personne, la plus évidente. Le rappel tombe presque à zéro.
+
+Quand on pousse l’un, l’autre recule. Le bon mélange dépend du prix de chaque erreur.
+
+| On préfère le rappel | On préfère la précision |
+| Dépister une maladie | Bloquer un compte bancaire |
+| Chercher une fuite de gaz | Envoyer un courrier indésirable à la poubelle |
+| Retrouver un enfant perdu | Accuser quelqu’un de fraude |
+
+Remarquez la colonne de droite. On y agit **contre** quelqu’un. Se tromper blesse. Il faut donc être sûr.
+
+## Le F1, quand il faut une seule note
+
+Le **F1** combine les deux. Ce n’est pas la moyenne ordinaire, mais une moyenne sévère, qui suit surtout la plus mauvaise des deux.
+
+= F1 : Note unique qui combine précision et rappel. Elle n’est bonne que si les deux le sont.
+
+%barres Précision, rappel et F1 du modèle : Précision 74 % > Rappel 34 % > F1 47 %
+
+La moyenne ordinaire de 74 et 34 ferait 54. Le F1 dit 47 : il punit le déséquilibre. Un chien à 100 % de précision et 2 % de rappel aurait une moyenne de 51, et un F1 de 4. C’est plus juste.
+
+!attention Le F1 suppose que les deux erreurs se valent. C’est rarement vrai. Dès que vous connaissez les coûts, calculez en euros, comme au chapitre sur le coût d’une erreur.
+
+? Un filtre signale 200 messages comme indésirables. 190 le sont. Il y en avait 380. Précision et rappel ?
++ 95 % et 50 %
+~ 50 % et 95 %
+~ 95 % et 95 %
+~ 38 % et 50 %
+> 190 sur 200 signalés, c’est la précision. 190 sur 380 à trouver, c’est le rappel.
+
+?! Un hôpital hésite entre deux logiciels qui lisent des radios. A : précision 40 %, rappel 98 %. B : précision 85 %, rappel 80 %. Un médecin relit toutes les radios signalées. Sur 1 000 radios, 50 montrent un problème. Combien de malades chaque logiciel oublie-t-il ? Combien de radios le médecin relit-il ? Que conseillez-vous ?
+> A trouve 49 malades et en oublie 1. Il signale 49 / 0,40, soit environ 122 radios.
+> B trouve 40 malades et en oublie 10. Il signale 40 / 0,85, soit environ 47 radios.
+> Le médecin relit 75 radios de plus avec A, et neuf malades de plus sont soignés. Pour un dépistage, A est le meilleur choix, si le médecin a ce temps.
+
+!scene Klaxon a trouvé un os derrière le garage. Un seul os, un seul trou. « Précision de 100 % », admire Maxence. Gontran montre le jardin : « Et le rappel ? J’en avais caché onze. »
+
+!retenir Précision : quand il parle, a-t-il raison ? Rappel : combien en trouve-t-il ? On ne monte pas les deux à la fois sans changer de modèle. On choisit selon le prix de chaque erreur.
+
+# Le piège des 97 % | 2
+
+Un vendeur est venu à Wiltz. Costume impeccable, grands souliers. Son logiciel prévoit les pannes de moteur « avec 97 % de fiabilité ». Gontran pose sa clé. « Le mien aussi. » Le vendeur demande quel logiciel il utilise. « Aucun. Je dis : il n’y aura pas de panne aujourd’hui. »
+
+## Toujours non
+
+Les cars sont équipés de capteurs. Chaque soir, un relevé. Le fichier contient 1 600 relevés, avec une question : une panne est-elle arrivée dans les sept jours ?
+
+\`\`\`python
+import pandas as pd
+from sklearn.dummy import DummyClassifier
+from sklearn.model_selection import train_test_split
+
+moteurs = pd.read_csv("moteurs.csv", sep=";")
+print(moteurs.head(3))
+print(moteurs["panne"].value_counts())
+
+indices = ["age", "km_jour", "temperature", "vibration", "huile"]
+X_train, X_test, y_train, y_test = train_test_split(
+    moteurs[indices], moteurs["panne"], test_size=0.25,
+    random_state=0, stratify=moteurs["panne"])
+gontran = DummyClassifier(strategy="most_frequent").fit(X_train, y_train)
+print("Gontran sans regarder :", round(gontran.score(X_test, y_test), 3))
+\`\`\`
+
+\`\`\`resultat
+   releve  age  km_jour  temperature  vibration  huile  panne
+0       1   10      205         87.5        3.1    3.9      0
+1       2    3      233         86.1        2.5    3.8      0
+2       3   24      138         86.2        3.6    3.8      0
+panne
+0    1551
+1      49
+Name: count, dtype: int64
+Gontran sans regarder : 0.97
+\`\`\`
+
+Il y a 49 pannes pour 1 600 relevés, soit 3 %. Celui qui répond toujours « non » a donc raison 97 fois sur 100. Il ne trouve aucune panne. Il a une très belle note.
+
+= Classes déséquilibrées : Situation où une réponse est beaucoup plus fréquente que l’autre.
+
+!retenir [Le réflexe] Devant un pourcentage de bonnes réponses, une seule question : « Et combien obtient-on en répondant toujours la même chose ? »
+
+## Le vrai modèle fait-il mieux ?
+
+\`\`\`python
+from sklearn.linear_model import LogisticRegression
+from sklearn.metrics import confusion_matrix
+from sklearn.pipeline import make_pipeline
+from sklearn.preprocessing import StandardScaler
+
+modele = make_pipeline(StandardScaler(), LogisticRegression())
+modele.fit(X_train, y_train)
+print("Modèle :", round(modele.score(X_test, y_test), 3))
+print(confusion_matrix(y_test, modele.predict(X_test)))
+\`\`\`
+
+\`\`\`resultat
+Modèle : 0.97
+[[387   1]
+ [ 11   1]]
+\`\`\`
+
+La note est la même. Pourtant ce modèle a trouvé une panne sur douze, et son classement des risques est excellent, nous le verrons. La part de bonnes réponses ne sait pas faire la différence entre « ne sert à rien » et « sait beaucoup, mais n’ose pas ».
+
+## De meilleures notes quand c’est déséquilibré
+
+| Mesure | Ce qu’elle dit | Note de Gontran |
+| Bonnes réponses | Part de réponses justes | 97 % |
+| Rappel | Part des pannes trouvées | 0 % |
+| Bonnes réponses équilibrées | Moyenne du rappel des pannes et du rappel des non-pannes | 50 % |
+| F1 | Équilibre précision et rappel | 0 % |
+
+Les **bonnes réponses équilibrées** sont une astuce simple : on calcule la part de réussite dans chaque groupe séparément, puis on fait la moyenne. Un paresseux obtient toujours 50 %.
+
+\`\`\`python
+from sklearn.metrics import balanced_accuracy_score
+
+for nom, m in (("Gontran", gontran), ("Modèle", modele)):
+    note = balanced_accuracy_score(y_test, m.predict(X_test))
+    print(nom, round(note, 2))
+\`\`\`
+
+\`\`\`resultat
+Gontran 0.5
+Modèle 0.54
+\`\`\`
+
+## Où rencontre-t-on ce piège ?
+
+| Question | Part de oui | Note du paresseux |
+| Cette transaction est-elle une fraude ? | 1 sur 1 000 | 99,9 % |
+| Cette pièce est-elle défectueuse ? | 2 sur 100 | 98 % |
+| Ce visiteur va-t-il acheter ? | 3 sur 100 | 97 % |
+| Cet abonné part-il ce mois-ci ? | 2 sur 100 | 98 % |
+
+Ce sont justement les questions les plus utiles aux entreprises. Les choses importantes sont souvent rares. C’est pour cela que l’on s’y intéresse.
+
+## Parler à un vendeur
+
+Voici cinq questions polies, à poser dans cet ordre.
+
+1. Quelle est la part de oui dans vos données ?
+2. Quel est le rappel ? La précision ?
+3. Sur quelles données avez-vous mesuré ? Les nôtres ou les vôtres ?
+4. Que fait la méthode que nous utilisons aujourd’hui ?
+5. Que se passe-t-il quand il se trompe ?
+
+Un bon fournisseur est ravi de ces questions. Il attendait depuis longtemps un client qui les pose. Un mauvais regarde sa montre.
+
+? Un test de fraude affiche 99,5 % de bonnes réponses. La fraude touche 1 opération sur 200. Que conclure ?
+~ Le test est excellent
+~ Le test est mauvais
++ Rien : répondre toujours non donne aussi 99,5 %
+~ Il faut 100 %
+> 199 opérations normales sur 200, c’est exactement 99,5 %. On demande le rappel et la précision.
+
+?! Une ville de 100 000 habitants cherche une maladie qui touche 100 personnes. Le test trouve 99 % des malades et se trompe pour 1 % des bien portants. Vous êtes positif. Quelle est la probabilité d’être malade ?
+> Malades trouvés : 99.
+> Bien portants signalés par erreur : 1 % de 99 900, soit 999.
+> Total des positifs : 1 098. Parmi eux, 99 malades : 9 %.
+> Le test est très bon, et pourtant neuf positifs sur dix sont en bonne santé. C’est la rareté qui fait cela. On refait donc un second examen, plus fin.
+
+!scene Le vendeur range ses papiers. « Votre modèle à vous, il trouve combien de pannes ? — Une sur douze », avoue Maxence. Gontran lève un doigt noir de graisse : « Pour l’instant. »
+
+!retenir Quand les oui sont rares, la part de bonnes réponses endort. On la compare au paresseux, puis on demande la précision et le rappel. Toujours.
+
+# Choisir le seuil | 2
+
+Le modèle murmure des probabilités. Quelqu’un doit décider à partir de quand on appelle. À 50 % ? À 20 % ? L’ordinateur a choisi 50 %, parce qu’il fallait bien mettre un nombre. Il ne connaît pas Ursule, il ne connaît pas les sièges, et il n’a jamais vu Bruges.
+
+## Déplacer le curseur
+
+Le **seuil** est la probabilité à partir de laquelle on dit oui. Baissons-le petit à petit.
+
+\`\`\`python
+import pandas as pd
+from sklearn.linear_model import LogisticRegression
+from sklearn.model_selection import train_test_split
+
+reservations = pd.read_csv("reservations.csv", sep=";")
+indices = ["delai", "places", "voyages", "absences", "paye", "sms"]
+X, y = reservations[indices], reservations["absent"]
+X_train, X_test, y_train, y_test = train_test_split(
+    X, y, test_size=0.25, random_state=0, stratify=y)
+modele = LogisticRegression(max_iter=1000).fit(X_train, y_train)
+risque = modele.predict_proba(X_test)[:, 1]
+
+print("seuil appels trouvés précision rappel")
+for seuil in (0.7, 0.5, 0.3, 0.2, 0.1):
+    appel = risque >= seuil
+    vrais = (appel & (y_test == 1)).sum()
+    print(f"{seuil:5} {appel.sum():6} {vrais:7} "
+          f"{vrais / appel.sum():9.0%} {vrais / y_test.sum():6.0%}")
+\`\`\`
+
+\`\`\`resultat
+seuil appels trouvés précision rappel
+  0.7      8       7       88%    12%
+  0.5     27      20       74%    34%
+  0.3     70      37       53%    63%
+  0.2     98      47       48%    80%
+  0.1    160      54       34%    92%
+\`\`\`
+
+= Seuil : Probabilité à partir de laquelle on répond oui. Il se choisit, il ne s’apprend pas tout seul.
+
+Lisez de haut en bas. Plus le seuil est bas, plus Ursule téléphone. Elle trouve de plus en plus d’absents, et dérange de plus en plus de gens qui allaient venir. À 0,2, elle passe 98 appels et trouve 47 absents sur 59. Une excellente affaire pour une matinée.
+
+Le modèle n’a pas changé. **Seul le curseur a bougé.** Avant de chercher un modèle plus savant, on règle toujours le seuil de celui que l’on a.
+
+## Voir les deux courbes
+
+\`\`\`python
+import numpy as np
+import matplotlib.pyplot as plt
+
+seuils = np.linspace(0.02, 0.8, 60)
+precision = [y_test[risque >= s].mean() for s in seuils]
+rappel = [(y_test[risque >= s]).sum() / y_test.sum() for s in seuils]
+fig, ax = plt.subplots(figsize=(6.8, 3.7))
+ax.plot(seuils, precision, linewidth=2.2, label="Précision")
+ax.plot(seuils, rappel, linewidth=2.2, label="Rappel")
+ax.set_xlabel("Seuil")
+ax.set_ylabel("Part")
+ax.set_ylim(0, 1.02)
+ax.set_title("Quand l'une monte, l'autre descend")
+ax.legend(frameon=False, loc="lower center")
+plt.show()
+\`\`\`
+
+\`\`\`figure
+ia5/seuils
+À gauche, on appelle tout le monde. À droite, presque personne.
+\`\`\`
+
+La courbe du rappel descend sagement. Celle de la précision fait des petits sauts, car à droite il ne reste que quelques personnes. Une seule erreur s’y voit beaucoup.
+
+## Trois façons de choisir
+
+| Situation | Façon de choisir |
+| Ursule a le temps de passer 40 appels | On prend les 40 plus risqués, sans parler de seuil |
+| On connaît le prix de chaque erreur | On cherche le seuil le moins cher |
+| Une règle impose un minimum | « Au moins 90 % des malades trouvés » : on descend le seuil jusqu’à y arriver |
+
+La première façon est la plus fréquente dans la vraie vie. L’équipe a une capacité. On trie, on coupe à la bonne longueur, et on commence par le haut.
+
+\`\`\`python
+quarante = pd.Series(risque, index=X_test.index).nlargest(40).index
+print("Absents parmi les 40 premiers :", y_test[quarante].sum())
+print("Au hasard, on en trouverait  :", round(40 * y_test.mean()))
+\`\`\`
+
+\`\`\`resultat
+Absents parmi les 40 premiers : 27
+Au hasard, on en trouverait  : 8
+\`\`\`
+
+Trois fois plus efficace que le hasard. Voilà une phrase que Philomène comprend immédiatement.
+
+## Où choisir le seuil ?
+
+Pas sur le test ! Si on essaie vingt seuils sur le test et que l’on garde le plus joli, on a triché un peu. On le choisit avec la validation croisée, à l’intérieur de l’entraînement. scikit-learn a même un outil pour cela, \`TunedThresholdClassifierCV\`. Nous ferons ce travail proprement à la fin du module.
+
+!attention Un seuil n’est pas éternel. Si les prix changent, si Ursule reçoit une collègue, ou si les absents deviennent plus fréquents, on le recalcule.
+
+? On passe le seuil de 0,5 à 0,2. Que devient le rappel ?
++ Il monte, ou reste égal
+~ Il baisse
+~ On ne peut pas savoir
+~ Il devient égal à la précision
+> On signale les mêmes personnes, et d’autres en plus. On ne peut donc qu’en trouver davantage.
+
+?! Dans le tableau du début, comparez les lignes 0,3 et 0,2. Combien d’appels en plus ? Combien d’absents trouvés en plus ? Quelle est la précision de ces appels supplémentaires ? Et de 0,2 à 0,1 ?
+> De 0,3 à 0,2 : 98 − 70 = 28 appels de plus, et 47 − 37 = 10 absents de plus. Soit 36 % de réussite sur ces appels.
+> De 0,2 à 0,1 : 160 − 98 = 62 appels de plus, et 54 − 47 = 7 absents de plus. Soit 11 %.
+> Le premier élargissement vaut la peine. Le second fatigue Ursule pour presque rien. On regarde toujours ce qu’apporte **le dernier pas**.
+
+!scene Ursule passe ses 98 appels. Au quatre-vingtième, une dame lui dit : « Je viens, bien sûr ! Vous m’appelez parce que je vous manque ? » Ursule réfléchit. « Un peu », dit-elle. Le modèle n’avait pas prévu cela.
+
+!retenir Le seuil est un curseur, et il vous appartient. On le règle selon la capacité, le prix des erreurs ou une exigence. C’est souvent le progrès le plus rapide d’un projet, et il est gratuit.
+
+# Le coût d’une erreur | 2
+
+« Quel est le meilleur seuil ? » demande Maxence. Philomène répond par une autre question : « Combien coûte un siège vide ? » Il ouvre la bouche. Il la referme. En six chapitres, personne n’avait parlé d’argent. C’est pourtant la langue officielle de cette maison.
+
+## Mettre un prix sur chaque case
+
+Le tableau des erreurs a quatre cases. On écrit un prix dans chacune.
+
+| Case | Ce qui se passe | Prix |
+| Venu, pas appelé | Rien | 0 € |
+| Venu, mais appelé | Quatre minutes d’Ursule | 2 € |
+| Absent, et appelé | Un appel, et la place est revendue | 2 € |
+| Absent, pas appelé | Un siège vide | 14 € |
+
+D’où viennent les 14 € ? Une place coûte en moyenne 48 €. Mais le client absent a parfois payé, et il n’y a pas toujours quelqu’un sur la liste d’attente. Philomène a calculé la perte moyenne. Ce nombre est **imparfait**, et c’est très bien ainsi : un prix approximatif vaut mieux qu’un prix oublié.
+
+= Matrice de coûts : Tableau qui donne un prix à chaque façon d’avoir raison ou de se tromper.
+
+## Calculer la facture
+
+\`\`\`python
+import pandas as pd
+from sklearn.linear_model import LogisticRegression
+from sklearn.model_selection import train_test_split
+
+reservations = pd.read_csv("reservations.csv", sep=";")
+indices = ["delai", "places", "voyages", "absences", "paye", "sms"]
+X, y = reservations[indices], reservations["absent"]
+X_train, X_test, y_train, y_test = train_test_split(
+    X, y, test_size=0.25, random_state=0, stratify=y)
+modele = LogisticRegression(max_iter=1000).fit(X_train, y_train)
+risque = modele.predict_proba(X_test)[:, 1]
+
+def facture(appel, vrai):
+    manques = ((appel == 0) & (vrai == 1)).sum()
+    return 2 * appel.sum() + 14 * manques
+
+print("N'appeler personne   :", facture(risque > 1, y_test), "€")
+print("Appeler tout le monde:", facture(risque >= 0, y_test), "€")
+for seuil in (0.5, 0.3, 0.2, 0.15, 0.1):
+    print(f"Seuil {seuil:4}           :", facture(risque >= seuil, y_test), "€")
+\`\`\`
+
+\`\`\`resultat
+N'appeler personne   : 826 €
+Appeler tout le monde: 600 €
+Seuil  0.5           : 600 €
+Seuil  0.3           : 448 €
+Seuil  0.2           : 364 €
+Seuil 0.15           : 382 €
+Seuil  0.1           : 390 €
+\`\`\`
+
+Lisez la ligne du seuil 0,5. Elle coûte **autant que d’appeler tout le monde**. Le modèle réglé à l’usine ne rapporte donc rien de plus que l’absence de modèle ! Avec un seuil proche de 0,2, la facture tombe à 364 €. Même modèle, même matinée, 236 € de moins.
+
+## Le seuil par le calcul
+
+On peut trouver le bon seuil sans essayer. On appelle quand l’appel coûte moins cher que le risque.
+
+- Appeler coûte 2 €.
+- Ne pas appeler coûte, en moyenne, 14 € multipliés par la probabilité d’absence.
+
+L’appel devient intéressant quand 14 × probabilité dépasse 2. Donc quand la probabilité dépasse **2 / 14**, soit 14 %.
+
+!retenir [La règle] Seuil = prix d’une alerte ÷ perte évitée. Une alerte bon marché et une grosse perte donnent un seuil très bas.
+
+Le tableau a trouvé le minimum vers 0,2, le calcul dit 0,14. Entre les deux, la facture change à peine : 364 ou 382 €. Quand la courbe est plate, on choisit le côté qui arrange les humains. Ici, le seuil de 0,2 fait 98 appels au lieu de 121.
+
+## Dessiner la facture
+
+\`\`\`python
+import numpy as np
+import matplotlib.pyplot as plt
+
+seuils = np.linspace(0.02, 0.8, 80)
+euros = [facture(risque >= s, y_test) for s in seuils]
+fig, ax = plt.subplots(figsize=(6.8, 3.6))
+ax.plot(seuils, euros, linewidth=2.4, color="#0b6fae")
+ax.axvline(0.5, color="#8a8f98", linestyle="--", linewidth=1)
+ax.text(0.51, 390, "réglage d'usine", color="#5b616b")
+ax.set_xlabel("Seuil")
+ax.set_ylabel("Facture, en euros")
+ax.set_title("Le bas de la courbe est à gauche")
+plt.show()
+\`\`\`
+
+\`\`\`figure
+ia5/facture
+La facture pour 300 réservations. Elle est plate entre 0,1 et 0,25, puis elle grimpe.
+\`\`\`
+
+## Quand l’action ne marche pas toujours
+
+Nous avons supposé qu’un appel suffit à revendre la place. C’est trop beau. Disons qu’il réussit **une fois sur deux**. La perte évitée n’est plus 14 € mais 7 €. Le seuil devient 2 / 7, soit 29 %.
+
+Voilà un point que beaucoup d’équipes oublient : on ne compte pas ce que coûte le problème, mais **ce que l’action permet d’éviter**.
+
+| Si… | Alors le seuil… |
+| L’alerte coûte plus cher | monte |
+| Le problème coûte plus cher | baisse |
+| L’action réussit moins souvent | monte |
+| L’alerte fâche les clients | monte |
+
+!attention Tout ne se met pas en euros. Une personne soignée trop tard, une personne accusée à tort : on peut chiffrer le dossier, pas la vie. Dans ces cas, ce sont des humains qui fixent la limite, et ils la signent.
+
+? Une alerte coûte 5 €. L’action évite une perte de 100 €, une fois sur deux. Quel seuil ?
+~ 5 %
++ 10 %
+~ 50 %
+~ 20 %
+> Perte évitée en moyenne : 50 €. Seuil : 5 / 50, soit 10 %.
+
+?! Un opérateur téléphonique veut garder ses abonnés. Proposer une remise coûte 30 €. Un abonné qui part fait perdre 200 €. La remise retient une personne sur quatre parmi celles qui voulaient partir. Quel seuil ? Et si la remise est donnée à quelqu’un qui serait resté ?
+> Perte évitée en moyenne : 200 × 0,25 = 50 €. Seuil : 30 / 50 = 60 %.
+> C’est un seuil haut : la remise est chère et réussit peu.
+> Donner la remise à quelqu’un qui serait resté coûte 30 € pour rien. Pire, il la demandera l’an prochain.
+> On pourrait chercher une action moins chère : un appel aimable à 3 € donnerait un seuil de 6 %, s’il retient autant.
+
+!scene Philomène recopie « 236 € de moins » dans son carnet, multiplie par quarante samedis, et regarde Maxence autrement. « Tu voulais une chaise neuve, je crois ? »
+
+!retenir On met un prix sur chaque case, puis on choisit le seuil qui réduit la facture. La règle rapide : prix de l’alerte divisé par la perte évitée. Le 0,5 de l’usine n’est presque jamais le bon.
+
+# Comparer sans choisir de seuil : la courbe ROC | 2
+
+Deux modèles se disputent la place. À 0,3, le premier gagne. À 0,1, c’est le second. Philomène soupire. « N’y a-t-il pas une note qui juge le classement lui-même, sans parler de seuil ? » Il y en a une. Son nom vient des radars de la guerre, et elle mérite mieux que son sigle.
+
+## Un jeu de paires
+
+Prenons un absent au hasard et un présent au hasard. Le modèle donne-t-il un risque plus élevé à l’absent ? Si oui, il a gagné la paire. On joue avec toutes les paires possibles, et on compte les victoires.
+
+\`\`\`python
+import numpy as np
+import pandas as pd
+from sklearn.linear_model import LogisticRegression
+from sklearn.metrics import roc_auc_score
+from sklearn.model_selection import train_test_split
+
+reservations = pd.read_csv("reservations.csv", sep=";")
+indices = ["delai", "places", "voyages", "absences", "paye", "sms"]
+X, y = reservations[indices], reservations["absent"]
+X_train, X_test, y_train, y_test = train_test_split(
+    X, y, test_size=0.25, random_state=0, stratify=y)
+modele = LogisticRegression(max_iter=1000).fit(X_train, y_train)
+risque = modele.predict_proba(X_test)[:, 1]
+
+absents = risque[y_test == 1]
+presents = risque[y_test == 0]
+gagnees = (absents[:, None] > presents[None, :]).mean()
+print(len(absents), "absents x", len(presents), "présents")
+print("Paires gagnées :", round(gagnees, 3))
+print("AUC            :", round(roc_auc_score(y_test, risque), 3))
+\`\`\`
+
+\`\`\`resultat
+59 absents x 241 présents
+Paires gagnées : 0.865
+AUC            : 0.865
+\`\`\`
+
+Les deux nombres sont égaux. L’**AUC** n’est rien d’autre que cela : la part des paires bien rangées. Dans 86 cas sur 100, le modèle place l’absent au-dessus du présent.
+
+= AUC : Probabilité que le modèle donne un score plus élevé à un cas positif qu’à un cas négatif, tirés au hasard.
+
+| AUC | Lecture |
+| 0,50 | Pile ou face |
+| 0,60 à 0,70 | Un petit quelque chose |
+| 0,70 à 0,80 | Utile |
+| 0,80 à 0,90 | Très bon |
+| Plus de 0,95 | Bravo, ou fuite. Vérifiez la fuite d’abord |
+
+En dessous de 0,5, le modèle classe à l’envers. Il sait quelque chose, mais il l’a mal compris. Klaxon, à certaines heures, est dans ce cas.
+
+## La courbe
+
+La **courbe ROC** montre toutes les positions du curseur à la fois. En vertical, la part des absents trouvés : le rappel. En horizontal, la part des présents dérangés pour rien.
+
+= Courbe ROC : Dessin qui montre, pour chaque seuil, la part de cas trouvés et la part de fausses alertes.
+
+\`\`\`python
+import matplotlib.pyplot as plt
+from sklearn.metrics import RocCurveDisplay
+from sklearn.neighbors import KNeighborsClassifier
+
+voisins = KNeighborsClassifier(5).fit(X_train, y_train)
+fig, ax = plt.subplots(figsize=(5.2, 4.6))
+for nom, m in (("Logistique", modele), ("5 voisins", voisins)):
+    RocCurveDisplay.from_predictions(
+        y_test, m.predict_proba(X_test)[:, 1], name=nom, ax=ax, linewidth=2.2)
+ax.plot([0, 1], [0, 1], color="#8a8f98", linestyle="--", linewidth=1)
+ax.set_xlabel("Présents dérangés pour rien")
+ax.set_ylabel("Absents trouvés")
+ax.set_title("Plus la courbe monte vite, mieux c'est")
+plt.show()
+\`\`\`
+
+\`\`\`figure
+ia5/roc
+La diagonale, c'est le hasard. Le coin en haut à gauche, c'est la perfection.
+\`\`\`
+
+On lit la courbe de gauche à droite, comme une liste d’appels. Au début, on appelle les plus risqués : la courbe grimpe presque tout droit. À la fin, on appelle des gens sans histoire : elle avance à plat.
+
+L’AUC est l’**aire sous la courbe**. D’où ses initiales anglaises, « area under the curve ».
+
+## Ce que l’AUC ne dit pas
+
+- Elle juge **l’ordre**, pas les probabilités. Un modèle qui divise tous ses risques par dix garde la même AUC.
+- Elle donne la même importance à tous les seuils, même à ceux que personne n’utilisera.
+- Elle est flatteuse quand les oui sont très rares. Le chapitre suivant le montre.
+
+!exemple Un professeur range ses élèves du meilleur au moins bon. L’AUC juge le rangement. Elle ne dit pas si les notes sont trop sévères.
+
+## Laquelle utiliser, et quand ?
+
+| Besoin | Mesure |
+| Comparer des modèles tôt dans le projet | AUC |
+| Décider qui appeler demain | Facture, ou précision parmi les 40 premiers |
+| Afficher un risque au client | Qualité des probabilités |
+| Expliquer à la direction | Le tableau des erreurs, en mots et en euros |
+
+? Un modèle a une AUC de 0,5. Que fait-il ?
+~ Il a raison une fois sur deux, donc il est moyen
++ Il classe au hasard
+~ Il est parfait à moitié
+~ Il répond toujours non
+> Placer l’absent au-dessus une fois sur deux, c’est exactement ce que ferait une pièce de monnaie.
+
+?! Trois absents ont reçu les risques 0,9, 0,6 et 0,3. Deux présents ont reçu 0,5 et 0,2. Calculez l’AUC à la main. Que devient-elle si le modèle divise tous les risques par deux ?
+> Il y a 3 × 2 = 6 paires.
+> 0,9 bat 0,5 et 0,2 : deux victoires. 0,6 bat 0,5 et 0,2 : deux victoires. 0,3 perd contre 0,5 et bat 0,2 : une victoire.
+> Total : 5 sur 6, soit 0,83.
+> Si tout est divisé par deux, l’ordre ne change pas, donc l’AUC non plus. En revanche, plus personne ne dépasse 0,5 : \`predict\` ne signale plus un seul absent.
+
+!scene « Quatre-vingt-six sur cent, dit Philomène. Et moi, si je classe les gens au visage ? » On essaie, avec vingt photos de vieux catalogues. Elle obtient 0,55. Elle range les photos. « Le visage ne compte pas, de toute façon. »
+
+!retenir L’AUC est la part des paires bien rangées. Elle compare des modèles sans choisir de seuil. Elle juge l’ordre, pas les probabilités, et ne remplace pas la facture.
+
+# La courbe précision-rappel | 2
+
+Retour au garage. Maxence montre à Gontran l’AUC de son modèle de pannes : 0,93. « C’est très bon ! » Gontran prend la liste des moteurs signalés et descend dans la fosse. Il remonte à midi, noir de la tête aux pieds. « J’en ai ouvert vingt. Sept étaient malades. » Les deux ont raison.
+
+## Pourquoi l’AUC flatte
+
+La courbe ROC compare les fausses alertes **à tous les moteurs sains**. Il y en a 388 dans le test. En déranger 22, c’est 6 %. Cela paraît minuscule. Mais 22 fausses alertes pour 9 vraies pannes, dans la fosse, cela fait une très longue matinée.
+
+La **courbe précision-rappel** regarde ce que vit Gontran : parmi les moteurs ouverts, combien étaient malades ?
+
+\`\`\`python
+import pandas as pd
+from sklearn.linear_model import LogisticRegression
+from sklearn.metrics import average_precision_score, roc_auc_score
+from sklearn.model_selection import train_test_split
+from sklearn.pipeline import make_pipeline
+from sklearn.preprocessing import StandardScaler
+
+moteurs = pd.read_csv("moteurs.csv", sep=";")
+indices = ["age", "km_jour", "temperature", "vibration", "huile"]
+X_train, X_test, y_train, y_test = train_test_split(
+    moteurs[indices], moteurs["panne"], test_size=0.25,
+    random_state=0, stratify=moteurs["panne"])
+modele = make_pipeline(StandardScaler(), LogisticRegression())
+risque = modele.fit(X_train, y_train).predict_proba(X_test)[:, 1]
+
+print("AUC               :", round(roc_auc_score(y_test, risque), 2))
+print("Précision moyenne :", round(average_precision_score(y_test, risque), 2))
+print("Au hasard         :", round(y_test.mean(), 2))
+\`\`\`
+
+\`\`\`resultat
+AUC               : 0.93
+Précision moyenne : 0.44
+Au hasard         : 0.03
+\`\`\`
+
+La **précision moyenne** résume la courbe en un nombre. Son point de comparaison n’est pas 0,5, mais la part des oui, ici 0,03. Passer de 0,03 à 0,44, c’est quinze fois mieux que le hasard. Et pourtant, une alerte sur deux environ restera fausse. Voilà un portrait complet.
+
+= Courbe précision-rappel : Dessin qui montre, pour chaque seuil, la précision obtenue et la part de cas trouvés.
+= Précision moyenne : Résumé de la courbe précision-rappel en une note. On la compare à la part des oui.
+
+## Le dessin
+
+\`\`\`python
+import matplotlib.pyplot as plt
+from sklearn.metrics import PrecisionRecallDisplay
+
+fig, ax = plt.subplots(figsize=(6.2, 3.9))
+PrecisionRecallDisplay.from_predictions(
+    y_test, risque, ax=ax, linewidth=2.2, color="#0b6fae")
+ax.axhline(y_test.mean(), color="#8a8f98", linestyle="--", linewidth=1)
+ax.text(0.02, 0.06, "au hasard", color="#5b616b")
+ax.set_xlabel("Part des pannes trouvées")
+ax.set_ylabel("Part d'alertes justes")
+ax.set_ylim(0, 1.05)
+ax.set_title("Trouver les dernières pannes coûte très cher")
+ax.legend().remove()
+plt.show()
+\`\`\`
+
+\`\`\`figure
+ia5/precision_rappel
+À gauche, peu d'alertes, souvent justes. À droite, presque toutes les pannes, au prix d'une foule d'alertes.
+\`\`\`
+
+Les escaliers sont normaux. Avec douze pannes dans le test, chaque panne trouvée fait un grand saut. C’est aussi un avertissement : cette courbe est dessinée avec **douze** exemples. Elle bougerait beaucoup avec un autre tirage.
+
+## La liste du lundi
+
+Gontran peut ouvrir vingt moteurs par semaine. La vraie question est donc : que trouve-t-il dans les vingt premiers ?
+
+\`\`\`python
+classement = y_test.iloc[(-risque).argsort()]
+for n in (5, 10, 20, 40, 100):
+    trouvees = classement.iloc[:n].sum()
+    print(f"{n:3} moteurs ouverts : {trouvees:2} pannes sur {y_test.sum()}")
+\`\`\`
+
+\`\`\`resultat
+  5 moteurs ouverts :  3 pannes sur 12
+ 10 moteurs ouverts :  5 pannes sur 12
+ 20 moteurs ouverts :  7 pannes sur 12
+ 40 moteurs ouverts :  9 pannes sur 12
+100 moteurs ouverts : 11 pannes sur 12
+\`\`\`
+
+Vingt moteurs ouverts sur 400, et déjà plus de la moitié des pannes. En ouvrant au hasard, il lui faudrait plus de deux cents moteurs pour le même résultat. Dit ainsi, le modèle est magnifique. Et Gontran, lui, a tout de même ouvert treize moteurs en pleine santé.
+
+= Précision aux n premiers : Part de cas justes parmi les n premiers de la liste triée. Elle correspond à une équipe qui a une capacité limitée.
+
+## Quelle courbe choisir ?
+
+| Situation | ROC et AUC | Précision-rappel |
+| Les oui et les non sont presque aussi nombreux | Oui | Oui |
+| Les oui sont rares | Trop flatteuse | Oui |
+| On compare des saisons où la part de oui change | Stable | Change avec la part de oui |
+| On veut parler de la charge de travail | Non | Oui |
+
+!attention Comme la précision moyenne dépend de la part des oui, on ne la compare jamais entre deux entreprises. 0,44 est magnifique avec 3 % de pannes, et honteux avec 40 %.
+
+? Un modèle de fraude a une précision moyenne de 0,20. La fraude touche 1 opération sur 500. Est-ce bon ?
+~ Non, 0,20 est une très mauvaise note
++ Oui, c’est cent fois mieux que le hasard
+~ C’est exactement le hasard
+~ Impossible à dire
+> Le hasard donnerait 0,002. On compare toujours à la part des oui.
+
+?! À partir de la liste du lundi, tracez à la main quatre points de la courbe : pour 5, 20, 40 et 100 moteurs ouverts, donnez la précision et le rappel. Que se passe-t-il entre 40 et 100 ?
+> Il suffit de diviser les pannes trouvées par le nombre de moteurs ouverts pour la précision, et par 12 pour le rappel.
+> 20 moteurs : 7 pannes. Précision 35 %, rappel 58 %.
+> 40 moteurs : 9 pannes. Précision 23 %, rappel 75 %.
+> 100 moteurs : 11 pannes. Précision 11 %, rappel 92 %.
+> Entre 40 et 100, on ouvre 60 moteurs de plus pour 2 pannes. On s’arrête bien avant, sauf si une panne met quelqu’un en danger.
+
+!scene Gontran punaise la liste des vingt moteurs au-dessus de l’établi. En tête : Germaine. « Elle est toujours en tête, dit-il. À vingt-huit ans, elle a le droit. »
+
+!retenir Quand les oui sont rares, on regarde la précision et le rappel, pas seulement l’AUC. On compare à la part des oui. Et on traduit en travail : combien de moteurs à ouvrir pour combien de pannes trouvées.
+
+# Quand les oui sont rares | 2
+
+Quarante-neuf pannes. C’est peu pour apprendre. « Je pourrais en casser quelques-uns », propose Gontran, serviable. Avant d’en arriver là, il existe des solutions plus douces. Certaines sont bonnes. D’autres font beaucoup de bruit pour rien.
+
+## Première idée : baisser le seuil
+
+Le modèle ordinaire est timide, car presque tout le monde va bien. À 0,5, il ne trouve qu’une panne. Mais son classement est bon. Il suffit de l’écouter plus tôt.
+
+\`\`\`python
+import pandas as pd
+from sklearn.linear_model import LogisticRegression
+from sklearn.metrics import confusion_matrix
+from sklearn.model_selection import train_test_split
+from sklearn.pipeline import make_pipeline
+from sklearn.preprocessing import StandardScaler
+
+moteurs = pd.read_csv("moteurs.csv", sep=";")
+indices = ["age", "km_jour", "temperature", "vibration", "huile"]
+X_train, X_test, y_train, y_test = train_test_split(
+    moteurs[indices], moteurs["panne"], test_size=0.25,
+    random_state=0, stratify=moteurs["panne"])
+
+simple = make_pipeline(StandardScaler(), LogisticRegression())
+risque = simple.fit(X_train, y_train).predict_proba(X_test)[:, 1]
+for seuil in (0.5, 0.1, 0.03):
+    print("Seuil", seuil, confusion_matrix(y_test, risque >= seuil).tolist())
+\`\`\`
+
+\`\`\`resultat
+Seuil 0.5 [[387, 1], [11, 1]]
+Seuil 0.1 [[366, 22], [3, 9]]
+Seuil 0.03 [[314, 74], [2, 10]]
+\`\`\`
+
+Chaque ligne montre les quatre cases : les moteurs sains, puis les moteurs malades. À 0,1, on trouve 9 pannes sur 12 avec 22 fausses alertes. À 0,03, on en trouve 10, avec 74 fausses alertes.
+
+## Deuxième idée : donner du poids aux rares
+
+On peut dire au modèle : « une panne oubliée compte trente fois plus qu’une fausse alerte ». C’est l’option \`class_weight="balanced"\`.
+
+\`\`\`python
+lourd = make_pipeline(StandardScaler(),
+                      LogisticRegression(class_weight="balanced"))
+risque_lourd = lourd.fit(X_train, y_train).predict_proba(X_test)[:, 1]
+print("Avec poids, seuil 0.5 :",
+      confusion_matrix(y_test, risque_lourd >= 0.5).tolist())
+print("Risque moyen annoncé, simple :", round(risque.mean(), 3))
+print("Risque moyen annoncé, poids  :", round(risque_lourd.mean(), 3))
+print("Vraie part de pannes         :", round(y_test.mean(), 3))
+\`\`\`
+
+\`\`\`resultat
+Avec poids, seuil 0.5 : [[311, 77], [2, 10]]
+Risque moyen annoncé, simple : 0.03
+Risque moyen annoncé, poids  : 0.281
+Vraie part de pannes         : 0.03
+\`\`\`
+
+Comparez avec la première idée à 0,03 : **presque le même tableau**. Donner du poids revient, à peu de chose près, à déplacer le seuil. Et cela a un prix : les probabilités ne veulent plus rien dire. Le modèle annonce 28 % de pannes en moyenne, alors qu’il y en a 3 %.
+
+= Poids de classe : Importance donnée à chaque réponse pendant l’apprentissage, pour que les cas rares comptent davantage.
+
+!retenir [Conseil] Avec une régression logistique, gardez le modèle simple et déplacez le seuil. Vous gardez des probabilités honnêtes.
+
+## Troisième idée : fabriquer des exemples
+
+On peut recopier les pannes, ou en inventer de semblables, pour équilibrer le fichier. Des outils célèbres le font. Deux avertissements.
+
+- On ne le fait **jamais avant de couper**. Sinon, la même panne se retrouve dans le cours et dans l’examen. La note devient merveilleuse, et fausse.
+- Le plus souvent, on ne gagne rien de plus qu’en déplaçant le seuil.
+
+| Idée | Effort | Effet habituel |
+| Baisser le seuil | Une ligne | Excellent |
+| Poids de classe | Un mot | Comme le seuil, mais probabilités faussées |
+| Recopier ou inventer des oui | Moyen | Souvent rien de plus |
+| Récolter de vrais oui | Long | Le meilleur, de loin |
+| Changer la question | Une réunion | Parfois magique |
+
+## La meilleure idée : récolter
+
+Ce qui manque, ce ne sont pas des astuces. Ce sont des pannes. Où en trouver sans rien casser ?
+
+1. **Remonter plus loin** dans les carnets de Gontran.
+2. **Demander aux voisins** : d’autres compagnies ont les mêmes moteurs.
+3. **Élargir la définition** : une panne, mais aussi une réparation urgente, ou une pièce changée avant l’heure.
+4. **Noter les presque-pannes**. « Celui-là, il était temps » est une information en or.
+
+## Changer la question
+
+« Ce moteur tombera-t-il en panne dans les sept jours ? » donne 3 % de oui. « Dans les trente jours ? » en donnerait bien davantage. « Quels sont les vingt moteurs à ouvrir en premier ? » ne demande même plus de oui.
+
+Et si les oui sont vraiment introuvables, une dizaine en dix ans ? On apprend alors à quoi ressemble **un moteur normal**, et on signale ce qui s’en écarte. C’est la recherche d’anomalies, au module 4.
+
+? On copie dix fois chaque panne, puis on coupe entre entraînement et test. Où est le problème ?
+~ Le fichier devient trop lourd
++ Les copies d’une même panne se trouvent des deux côtés : le modèle la reconnaît
+~ Il n’y a pas de problème
+~ Il faut copier vingt fois
+> C’est une fuite. On coupe d’abord, on équilibre ensuite, et seulement l’entraînement.
+
+?! Une compagnie d’assurance cherche les fausses déclarations. Elle en a prouvé 30 en trois ans, sur 90 000 dossiers. Donnez trois raisons de penser que le nombre réel est plus grand, et ce que cela change pour le modèle.
+> On ne prouve que ce que l’on a contrôlé. La plupart des dossiers n’ont jamais été regardés de près.
+> Certaines fraudes ont été soupçonnées, puis abandonnées faute de temps.
+> Les fraudes bien faites ressemblent à des dossiers normaux.
+> Conséquence : beaucoup de « non » sont peut-être des « oui » inconnus. Le modèle apprend à trouver **les fraudes que l’on sait déjà trouver**.
+> Bonne pratique : contrôler chaque mois quelques dossiers tirés au hasard. Cela donne une vraie mesure, et de nouveaux exemples.
+
+!scene Gontran retrouve une caisse de carnets de 1998. « Il y a des pannes, là-dedans ! » Il les ouvre avec émotion. L’une des pages est collée par du cambouis. « Celle-là, dit-il, c’était une belle. »
+
+!retenir Oui rares : d’abord baisser le seuil, ensuite récolter de vrais cas. Les poids faussent les probabilités. Les copies se font après la coupe, ou pas du tout. Et parfois, il faut poser une autre question.
+
+# Des probabilités honnêtes | 2
+
+« 85 % de risque. » Ursule appelle dix clients avec cette note. Trois d’entre eux sont déjà sur le quai, avec leur sandwich. « Il exagère, votre modèle. » Maxence vérifie. Elle a raison. Ce modèle classe bien, mais il se vante.
+
+## Que veut dire 30 % ?
+
+Une probabilité est **honnête** si elle tient ses promesses. Parmi toutes les personnes à qui l’on a annoncé 30 %, environ 30 sur 100 doivent être absentes. Pas 10, pas 60.
+
+C’est ainsi que l’on juge un bulletin météo. On prend tous les jours où il a dit « 30 % de pluie », et on compte les parapluies.
+
+= Calibration : Accord entre la probabilité annoncée et ce qui arrive vraiment. En français, on dit aussi « étalonnage ».
+
+## Vérifier par paquets
+
+On range les prévisions par paquets, et on compare la promesse et la réalité. Prenons deux modèles : notre régression logistique, et un modèle plus puissant, le « boosting », que nous étudierons bientôt.
+
+\`\`\`python
+import pandas as pd
+from sklearn.ensemble import HistGradientBoostingClassifier
+from sklearn.linear_model import LogisticRegression
+from sklearn.model_selection import StratifiedKFold, cross_val_predict
+
+reservations = pd.read_csv("reservations.csv", sep=";")
+indices = ["delai", "places", "voyages", "absences", "paye", "sms"]
+X, y = reservations[indices], reservations["absent"]
+examens = StratifiedKFold(5, shuffle=True, random_state=0)
+
+def paquets(modele):
+    p = cross_val_predict(modele, X, y, cv=examens,
+                          method="predict_proba")[:, 1]
+    groupe = pd.cut(p, [0, 0.1, 0.3, 0.7, 1])
+    t = pd.DataFrame({"annonce": p, "realite": y}).groupby(groupe, observed=True)
+    return p, t.mean().round(2).assign(clients=t.size())
+
+p1, t1 = paquets(LogisticRegression(max_iter=1000))
+p2, t2 = paquets(HistGradientBoostingClassifier(random_state=0))
+print("Logistique\\n", t1, "\\n\\nBoosting\\n", t2)
+\`\`\`
+
+\`\`\`resultat
+Logistique
+             annonce  realite  clients
+(0.0, 0.1]     0.04     0.04      574
+(0.1, 0.3]     0.18     0.17      332
+(0.3, 0.7]     0.45     0.44      245
+(0.7, 1.0]     0.83     0.92       49
+
+Boosting
+             annonce  realite  clients
+(0.0, 0.1]     0.02     0.09      748
+(0.1, 0.3]     0.20     0.24      171
+(0.3, 0.7]     0.46     0.30      167
+(0.7, 1.0]     0.85     0.65      114
+\`\`\`
+
+La régression logistique tient parole : elle annonce 4 %, il y en a 4. Le boosting, réglé à l’usine, se vante aux deux bouts. Quand il annonce 85 %, il n’y a que 65 % d’absents. Quand il annonce 2 %, il y en a 9 %.
+
+## Le dessin qui dénonce
+
+\`\`\`python
+import matplotlib.pyplot as plt
+from sklearn.calibration import calibration_curve
+
+fig, ax = plt.subplots(figsize=(5.4, 4.4))
+ax.plot([0, 1], [0, 1], color="#8a8f98", linestyle="--", linewidth=1)
+for nom, p in (("Logistique", p1), ("Boosting", p2)):
+    reel, annonce = calibration_curve(y, p, n_bins=8, strategy="quantile")
+    ax.plot(annonce, reel, marker="o", linewidth=2, label=nom)
+ax.set_xlabel("Risque annoncé")
+ax.set_ylabel("Part réelle d'absents")
+ax.set_title("Sur la diagonale, on tient parole")
+ax.legend(frameon=False)
+plt.show()
+\`\`\`
+
+\`\`\`figure
+ia5/honnete
+Sous la diagonale, à droite, le modèle promet trop. Au-dessus, à gauche, il rassure trop.
+\`\`\`
+
+## Une note : le score de Brier
+
+Le **score de Brier** est la moyenne des écarts au carré entre la probabilité et la réalité, 0 ou 1. Plus il est petit, mieux c’est. Il juge à la fois le classement et l’honnêteté.
+
+= Score de Brier : Moyenne des écarts au carré entre la probabilité annoncée et ce qui est arrivé. Zéro est parfait.
+
+## Corriger un vantard
+
+On peut étalonner un modèle après coup. On regarde ses promesses et la réalité, puis on apprend une correction. \`CalibratedClassifierCV\` s’en charge.
+
+\`\`\`python
+from sklearn.calibration import CalibratedClassifierCV
+from sklearn.metrics import brier_score_loss
+
+corrige = CalibratedClassifierCV(
+    HistGradientBoostingClassifier(random_state=0), cv=3)
+p3, t3 = paquets(corrige)
+print(t3)
+for nom, p in (("Logistique", p1), ("Boosting", p2), ("Corrigé", p3)):
+    print(f"{nom:10} Brier {brier_score_loss(y, p):.3f}")
+\`\`\`
+
+\`\`\`resultat
+            annonce  realite  clients
+(0.0, 0.1]     0.05     0.05      448
+(0.1, 0.3]     0.19     0.16      487
+(0.3, 0.7]     0.44     0.49      257
+(0.7, 1.0]     0.73     0.88        8
+Logistique Brier 0.111
+Boosting   Brier 0.139
+Corrigé    Brier 0.123
+\`\`\`
+
+Le vantard est devenu modeste. Il tient presque parole. Il ne rattrape pourtant pas la régression logistique, qui n’avait besoin d’aucune correction.
+
+| Modèle | Ses probabilités, en général |
+| Régression logistique | Honnêtes |
+| Arbre profond | Tout ou rien : 0 % ou 100 % |
+| Forêt | Un peu timides aux extrémités |
+| Boosting poussé trop loin | Trop sûres d’elles |
+| Tout modèle avec des poids de classe | Fausses, à corriger |
+
+## Quand est-ce important ?
+
+- **Très important** quand on multiplie la probabilité par un prix, quand on l’affiche, ou quand on additionne des risques : « Combien d’absents demain ? » se calcule en ajoutant toutes les probabilités.
+- **Peu important** quand on ne fait que trier et prendre les quarante premiers.
+
+!exemple Pour Colmar, 49 réservations ont des risques dont la somme fait 9,8. Philomène peut accepter quelques réservations de plus. Avec le boosting vantard, elle se tromperait de client et de nombre.
+
+? Un modèle annonce 10 % à 500 personnes. 95 sont absentes. Est-il honnête ?
+~ Oui, 10 % est un petit risque
++ Non, il aurait dû annoncer environ 19 %
+~ Oui, 95 est proche de 100
+~ On ne peut pas savoir
+> 95 sur 500, c’est 19 %. Il rassure trop.
+
+?! Deux bulletins météo sur 100 jours. Il a plu 30 jours. Le premier annonce 30 % tous les jours. Le second annonce 80 % ou 10 %, et tient parole. Lequel est honnête ? Lequel est utile ? Que lui manque-t-il pour être parfait ?
+> Les deux sont honnêtes. Le premier dit 30 % et il pleut 30 fois sur 100.
+> Le premier est inutile : il dit toujours la même chose. L’honnêteté ne suffit pas, il faut aussi **distinguer** les jours.
+> Le second aide à décider. Un bulletin parfait dirait 100 % ou 0 %, et aurait toujours raison. Il n’existe pas.
+
+!scene Philomène demande à Séraphin son taux de réussite. « Cent pour cent. » Et la fois du fossé ? « Quatre-vingt-dix-neuf. » Et la fois du lac ? Séraphin part laver son car.
+
+!retenir Une probabilité honnête tient ses promesses : 30 % annoncés, 30 sur 100 réalisés. On vérifie par paquets, on corrige si besoin. C’est essentiel dès que l’on calcule avec elle.
+
+# Les voisins votent | 2
+
+Gontran a repris sa méthode des voisins, mais cette fois pour un oui ou un non. « Je cherche les quinze clients les plus semblables. Si quatre n’étaient pas venus, je dis quatre sur quinze. » On ne peut pas faire plus simple. On ne peut pas faire plus Gontran.
+
+## Un vote, une probabilité
+
+Pour un nombre, on faisait la moyenne des voisins. Pour une catégorie, **les voisins votent**. La part des voix sert de probabilité.
+
+\`\`\`python
+import pandas as pd
+from sklearn.model_selection import train_test_split
+from sklearn.neighbors import KNeighborsClassifier
+from sklearn.pipeline import make_pipeline
+from sklearn.preprocessing import StandardScaler
+
+reservations = pd.read_csv("reservations.csv", sep=";")
+indices = ["delai", "places", "voyages", "absences", "paye", "sms"]
+X, y = reservations[indices], reservations["absent"]
+X_train, X_test, y_train, y_test = train_test_split(
+    X, y, test_size=0.25, random_state=0, stratify=y)
+
+gontran = make_pipeline(StandardScaler(), KNeighborsClassifier(15))
+gontran.fit(X_train, y_train)
+client = pd.DataFrame([[45, 1, 2, 1, 0, 0]], columns=indices)
+echelle, votants = gontran[0], gontran[1]
+_, lignes = votants.kneighbors(echelle.transform(client))
+votes = y_train.iloc[lignes[0]]
+print("Votes :", votes.tolist())
+print("Probabilité :", gontran.predict_proba(client)[0, 1].round(2))
+\`\`\`
+
+\`\`\`resultat
+Votes : [1, 1, 1, 0, 1, 1, 1, 1, 1, 0, 0, 0, 0, 1, 1]
+Probabilité : 0.67
+\`\`\`
+
+On n’oublie pas la mise à l’échelle : sans elle, le délai, qui va jusqu’à 120 jours, écraserait tout le reste.
+
+## Un ou quarante ?
+
+\`\`\`python
+from sklearn.model_selection import StratifiedKFold, cross_val_score
+
+examens = StratifiedKFold(5, shuffle=True, random_state=0)
+for k in (1, 5, 15, 40, 100):
+    m = make_pipeline(StandardScaler(), KNeighborsClassifier(k))
+    auc = cross_val_score(m, X_train, y_train, cv=examens, scoring="roc_auc")
+    print(f"{k:3} voisins : AUC {auc.mean():.2f}")
+\`\`\`
+
+\`\`\`resultat
+  1 voisins : AUC 0.64
+  5 voisins : AUC 0.77
+ 15 voisins : AUC 0.81
+ 40 voisins : AUC 0.82
+100 voisins : AUC 0.81
+\`\`\`
+
+Un seul voisin est un mauvais conseiller. Quarante forment une bonne assemblée. Cent commencent à parler de gens qui ne ressemblent plus du tout au client.
+
+## Voir la frontière
+
+Gardons deux indices seulement, le délai et le nombre de voyages, pour les clients qui n’ont pas payé. Colorions chaque endroit du dessin selon la réponse du modèle. La ligne entre les deux couleurs s’appelle la **frontière de décision**.
+
+= Frontière de décision : Limite entre les zones où le modèle change de réponse.
+
+\`\`\`python
+import matplotlib.pyplot as plt
+from sklearn.inspection import DecisionBoundaryDisplay
+
+deux = reservations[(reservations["paye"] == 0) & (reservations["voyages"] < 13)]
+Z, z = deux[["delai", "voyages"]], deux["absent"]
+fig, axes = plt.subplots(1, 2, figsize=(8.2, 3.7), sharey=True)
+for ax, k in zip(axes, (1, 40)):
+    m = make_pipeline(StandardScaler(), KNeighborsClassifier(k)).fit(Z, z)
+    DecisionBoundaryDisplay.from_estimator(
+        m, Z, response_method="predict", cmap="RdBu_r", alpha=0.3,
+        ax=ax, grid_resolution=90)
+    ax.scatter(Z["delai"], Z["voyages"], c=z, cmap="RdBu_r", s=9)
+    ax.set_title(f"{k} voisin" + ("s" if k > 1 else ""))
+    ax.set_xlabel("Délai, en jours")
+    ax.set_ylabel("Voyages déjà faits" if k == 1 else "")
+plt.show()
+\`\`\`
+
+\`\`\`figure
+ia5/voisins
+En rouge, « absent ». À gauche, une île autour de chaque hasard. À droite, une seule grande idée : on a réservé tôt.
+\`\`\`
+
+À gauche, chaque absent a creusé son petit trou. Le modèle a tout retenu, même les accidents. À droite, il a compris l’essentiel : les réservations faites longtemps à l’avance sont risquées. C’est le surapprentissage, **en couleurs**.
+
+## Forces et faiblesses
+
+| Pour | Contre |
+| Facile à expliquer : on montre les cas semblables | Relit tout le fichier à chaque question |
+| Aucune forme imposée à la frontière | Se perd quand il y a beaucoup de colonnes |
+| S’améliore dès que l’on ajoute des exemples | Sensible à l’échelle et aux colonnes inutiles |
+| Bon point de comparaison | Ne dit pas quels indices comptent |
+
+!attention Une colonne inutile gêne beaucoup les voisins. Ajoutez la pointure des clients : deux personnes identiques, sauf les pieds, deviennent des étrangers. Une régression, elle, donnerait simplement un poids proche de zéro à la pointure.
+
+## Un usage qui a de l’avenir
+
+La méthode paraît ancienne. Pourtant, l’idée de « chercher les plus proches » fait tourner les moteurs de recherche modernes et les assistants qui répondent à partir de vos documents. On transforme un texte en nombres, puis on cherche ses voisins. Nous y reviendrons au module 4, et longuement dans la matière suivante.
+
+? Pourquoi prendre un nombre impair de voisins quand il y a deux réponses ?
+~ Les nombres impairs portent bonheur
++ Pour éviter l’égalité des voix
+~ Pour aller plus vite
+~ C’est obligatoire
+> Avec quatorze voisins, on peut avoir sept contre sept. Avec quinze, quelqu’un gagne toujours.
+
+?! Un hôtel cherche les cinq clients les plus proches d’un nouveau venu, avec : âge, nombre de nuits, et numéro de chambre. Deux erreurs se cachent ici. Lesquelles ? Corrigez.
+> Le numéro de chambre est un identifiant : la chambre 301 n’est pas « proche » de la 299 au sens qui nous intéresse. On le retire.
+> Les colonnes n’ont pas la même échelle : l’âge varie de 60 ans, les nuits de 5. On met à l’échelle.
+> On peut remplacer le numéro par ce qu’il signifie : l’étage, la vue, la taille.
+
+!scene « Et toi, demande Maxence à Gontran, de qui es-tu le plus proche voisin ? » Gontran regarde Germaine, puis Klaxon, puis sa clé de 13. « Le vote est serré. »
+
+!retenir Les voisins votent, et la part des voix donne la probabilité. Peu de voisins : on récite. Beaucoup : on simplifie. On met à l’échelle, et on retire les colonnes inutiles.
+
+# L’arbre qui pose des questions | 2
+
+Le médecin d’Ursule ne multiplie jamais votre température par 0,3. Il pose une question. Selon la réponse, il en pose une autre. Au bout de trois ou quatre, il sait. Un arbre de décision fait pareil, sans la salle d’attente.
+
+## Un jeu de questions
+
+\`\`\`python
+import pandas as pd
+from sklearn.model_selection import train_test_split
+from sklearn.tree import DecisionTreeClassifier, export_text
+
+reservations = pd.read_csv("reservations.csv", sep=";")
+indices = ["delai", "places", "voyages", "absences", "paye", "sms"]
+X, y = reservations[indices], reservations["absent"]
+X_train, X_test, y_train, y_test = train_test_split(
+    X, y, test_size=0.25, random_state=0, stratify=y)
+
+arbre = DecisionTreeClassifier(max_depth=2, random_state=0)
+arbre.fit(X_train, y_train)
+print(export_text(arbre, feature_names=indices, show_weights=True))
+\`\`\`
+
+\`\`\`resultat
+|--- paye <= 0.50
+|   |--- delai <= 43.00
+|   |   |--- weights: [263.00, 86.00] class: 0
+|   |--- delai >  43.00
+|   |   |--- weights: [48.00, 61.00] class: 1
+|--- paye >  0.50
+|   |--- delai <= 55.50
+|   |   |--- weights: [371.00, 17.00] class: 0
+|   |--- delai >  55.50
+|   |   |--- weights: [42.00, 12.00] class: 0
+\`\`\`
+
+On lit de haut en bas, en décalant vers la droite à chaque réponse. \`paye <= 0.50\` est la façon qu’a l’ordinateur de demander : « A-t-il oublié de payer ? » Entre crochets, le nombre de venus, puis d’absents. \`class: 1\` veut dire « je prévois une absence ».
+
+= Arbre de décision : Modèle qui pose des questions l’une après l’autre, puis répond selon la case où l’on arrive.
+= Feuille : Case finale d’un arbre, celle où l’on ne pose plus de question.
+
+%flux Le chemin d’un client risqué : A-t-il payé ? Non > A-t-il réservé il y a plus de 43 jours ? Oui > Réponse : absent
+
+## Le voir en entier
+
+\`\`\`python
+import matplotlib.pyplot as plt
+from sklearn.tree import plot_tree
+
+fig, ax = plt.subplots(figsize=(8.2, 4.2))
+plot_tree(arbre, feature_names=indices, class_names=["vient", "absent"],
+          filled=True, impurity=False, rounded=True, label="none",
+          fontsize=9, ax=ax)
+ax.set_title("Trois questions, quatre cases")
+plt.show()
+\`\`\`
+
+\`\`\`figure
+ia5/arbre
+Oui à gauche, non à droite. Dans chaque case : le nombre de clients, puis les venus et les absents.
+\`\`\`
+
+Un arbre a une qualité rare : on peut l’afficher au guichet. Ursule peut le suivre au doigt, sans ordinateur, et le contester. Peu de modèles permettent cela.
+
+## Comment choisit-il ses questions ?
+
+Il essaie **toutes** les questions possibles : chaque colonne, chaque coupure. Pour chacune, il regarde les deux groupes obtenus. La meilleure question est celle qui les rend **les plus purs** : presque que des venus d’un côté, davantage d’absents de l’autre.
+
+Pour mesurer le mélange, on utilise souvent l’**indice de Gini**. On tire deux personnes au hasard dans le groupe : quelle est la probabilité qu’elles soient différentes ?
+
+= Indice de Gini d’un groupe : Mesure du mélange. Il vaut 0 quand tout le monde a la même réponse, et 0,5 quand deux réponses sont à égalité.
+
+| Groupe | Calcul | Gini |
+| 10 venus, 0 absent | 1 − 1² − 0² | 0 |
+| 9 venus, 1 absent | 1 − 0,9² − 0,1² | 0,18 |
+| 5 venus, 5 absents | 1 − 0,5² − 0,5² | 0,50 |
+
+Refaisons son premier choix. Pour chaque question simple, on calcule le mélange moyen des deux groupes.
+
+\`\`\`python
+def gini(groupe):
+    p = groupe.mean()
+    return 1 - p**2 - (1 - p)**2
+
+def melange(question):
+    oui, non = y_train[question], y_train[~question]
+    return (len(oui) * gini(oui) + len(non) * gini(non)) / len(y_train)
+
+print("Avant toute question :", round(gini(y_train), 3))
+print("A-t-il payé ?        :", round(melange(X_train["paye"] == 1), 3))
+print("Message envoyé ?     :", round(melange(X_train["sms"] == 1), 3))
+print("Déjà absent ?        :", round(melange(X_train["absences"] > 0), 3))
+\`\`\`
+
+\`\`\`resultat
+Avant toute question : 0.315
+A-t-il payé ?        : 0.282
+Message envoyé ?     : 0.307
+Déjà absent ?        : 0.309
+\`\`\`
+
+La question du paiement fait le plus baisser le mélange. L’arbre la pose donc en premier. Puis il recommence dans chaque groupe, **sans jamais revenir en arrière**. Il est gourmand : il prend la meilleure question du moment, même si une autre aurait permis de plus belles questions ensuite.
+
+## Pour un nombre aussi
+
+Quand la cible est un nombre, un arbre de régression répond par la **moyenne** de la case. Il cherche les questions qui rassemblent des valeurs proches. C’est ce que faisait l’arbre des retards au premier module.
+
+| Avantages | Inconvénients |
+| Se lit et se discute | Un peu moins précis tout seul |
+| Aucune mise à l’échelle | Change beaucoup avec les données |
+| Saisit les « si… et si… » | Répond par paliers, jamais en pente douce |
+| Accepte des formes compliquées | Récite très vite si on le laisse faire |
+
+? Faut-il mettre les colonnes à la même échelle pour un arbre ?
+~ Oui, comme pour les voisins
++ Non : il compare une colonne à une valeur, une colonne à la fois
+~ Seulement pour les prix
+~ Seulement s’il y a plus de trois colonnes
+> « Plus de 43 jours ? » et « plus de 1 032 heures ? » sont la même question.
+
+?! Dix clients. Cinq ont un compte ancien : un seul est parti. Cinq ont un compte récent : quatre sont partis. Calculez le Gini avant la question « compte ancien ? », puis le mélange moyen après. La question est-elle bonne ?
+> Avant : 5 partis sur 10. Gini = 0,5.
+> Anciens : 1 sur 5. Gini = 1 − 0,2² − 0,8² = 1 − 0,04 − 0,64 = 0,32.
+> Récents : 4 sur 5. Gini = 0,32 aussi.
+> Mélange moyen : 0,32. Il est passé de 0,50 à 0,32 : la question est très utile.
+
+!scene Philomène affiche l’arbre au guichet. Une cliente le lit, suit le chemin du doigt et arrive sur « absent ». « Mais je suis là ! » Ursule regarde l’arbre, puis la cliente. « C’est lui qui a tort, madame. Gardez votre sandwich. »
+
+!retenir Un arbre pose des questions, une colonne à la fois, en cherchant les groupes les plus purs. Il se lit, il se discute, il ne demande aucune mise à l’échelle. Mais il faut le surveiller.
+
+# Tailler un arbre | 2
+
+Livré à lui-même, un arbre pose des questions jusqu’à ce que chaque client ait sa case personnelle. « A-t-il réservé entre 17 et 18 jours avant, deux places, après exactement cinq voyages ? » Ce n’est plus une règle. C’est un portrait.
+
+## La forêt vierge
+
+\`\`\`python
+import pandas as pd
+from sklearn.model_selection import (StratifiedKFold, cross_val_score,
+                                     train_test_split)
+from sklearn.tree import DecisionTreeClassifier
+
+reservations = pd.read_csv("reservations.csv", sep=";")
+indices = ["delai", "places", "voyages", "absences", "paye", "sms"]
+X, y = reservations[indices], reservations["absent"]
+X_train, X_test, y_train, y_test = train_test_split(
+    X, y, test_size=0.25, random_state=0, stratify=y)
+examens = StratifiedKFold(5, shuffle=True, random_state=0)
+
+def note(**reglages):
+    arbre = DecisionTreeClassifier(random_state=0, **reglages)
+    auc = cross_val_score(arbre, X_train, y_train, cv=examens, scoring="roc_auc")
+    arbre.fit(X_train, y_train)
+    return (f"{arbre.get_n_leaves():3} cases, vus "
+            f"{arbre.score(X_train, y_train):.0%}, AUC {auc.mean():.2f}")
+
+for n in (1, 3, 5, 8, None):
+    print("Profondeur", n, ":", note(max_depth=n))
+\`\`\`
+
+\`\`\`resultat
+Profondeur 1 :   2 cases, vus 80%, AUC 0.70
+Profondeur 3 :   8 cases, vus 83%, AUC 0.78
+Profondeur 5 :  27 cases, vus 85%, AUC 0.78
+Profondeur 8 :  88 cases, vus 90%, AUC 0.73
+Profondeur None : 208 cases, vus 100%, AUC 0.65
+\`\`\`
+
+Sans limite, l’arbre a 208 cases pour 900 clients. Il connaît presque tout le monde par cœur : 100 % de bonnes réponses sur les clients vus. Et son AUC tombe à 0,65. Avec trois niveaux et huit cases, elle est de 0,78.
+
+## Trois sécateurs
+
+**1. Limiter la profondeur**, avec \`max_depth\`. Simple, facile à expliquer : « pas plus de trois questions à la suite ».
+
+**2. Exiger du monde dans chaque case**, avec \`min_samples_leaf\`. On ne tire pas de règle à partir de deux personnes.
+
+\`\`\`python
+for n in (1, 5, 10, 20, 40, 80):
+    print("Au moins", n, "clients :", note(min_samples_leaf=n))
+\`\`\`
+
+\`\`\`resultat
+Au moins 1 clients : 208 cases, vus 100%, AUC 0.65
+Au moins 5 clients :  91 cases, vus 89%, AUC 0.75
+Au moins 10 clients :  52 cases, vus 86%, AUC 0.76
+Au moins 20 clients :  29 cases, vus 85%, AUC 0.81
+Au moins 40 clients :  17 cases, vus 83%, AUC 0.80
+Au moins 80 clients :   8 cases, vus 82%, AUC 0.77
+\`\`\`
+
+C’est souvent le meilleur sécateur. L’arbre peut poser beaucoup de questions là où il y a du monde, et s’arrêter tôt ailleurs. Avec au moins vingt clients par case, l’AUC monte à 0,81.
+
+**3. Couper après coup**, avec \`ccp_alpha\`. On laisse pousser, puis on retire les branches qui apportent trop peu.
+
+= Élagage : Retrait des branches d’un arbre qui n’apportent presque rien, pour qu’il généralise mieux.
+
+| Sécateur | Réglage | Valeurs à essayer |
+| Profondeur | max_depth | 2 à 8 |
+| Clients par case | min_samples_leaf | 5 à 100, selon la taille du fichier |
+| Élagage | ccp_alpha | De 0 à 0,02 |
+
+## Un caractère instable
+
+Retirons au hasard un client sur cinq, et regardons les premières questions.
+
+\`\`\`python
+for tirage in range(4):
+    partie = X_train.sample(frac=0.8, random_state=tirage)
+    a = DecisionTreeClassifier(max_depth=2, random_state=0)
+    a.fit(partie, y_train[partie.index])
+    q = [f"{indices[f]} > {s:.1f}" for f, s in
+         zip(a.tree_.feature, a.tree_.threshold) if f >= 0]
+    print("Tirage", tirage, ":", q)
+\`\`\`
+
+\`\`\`resultat
+Tirage 0 : ['paye > 0.5', 'absences > 1.5', 'delai > 40.5']
+Tirage 1 : ['paye > 0.5', 'delai > 43.0', 'delai > 55.5']
+Tirage 2 : ['paye > 0.5', 'delai > 19.5', 'delai > 31.5']
+Tirage 3 : ['paye > 0.5', 'absences > 1.5', 'delai > 55.5']
+\`\`\`
+
+La première question est toujours la même : le paiement. C’est rassurant. Les suivantes changent d’un tirage à l’autre. Les seuils bougent, parfois même la colonne.
+
+C’est la **variance** dont nous parlions : un arbre est nerveux. Il faut donc se méfier quand on raconte une histoire à partir de lui. « Le cap des 43 jours » n’est pas une loi de la nature. Avec d’autres clients, ce serait 40, 31 ou 55.
+
+!attention Ne dites jamais « notre étude montre que tout change à 43 jours ». Dites « les réservations faites plus d’un mois et demi à l’avance sont plus risquées ».
+
+## Transformer la nervosité en force
+
+Un arbre nerveux est un mauvais conseiller. Mais cent arbres nerveux, qui se trompent chacun à leur façon ? Leurs erreurs partent dans tous les sens et s’annulent. C’est l’idée du prochain chapitre, et l’une des plus belles de ce livre.
+
+? Un arbre a 100 % de bonnes réponses sur les données vues, et 300 cases pour 1 000 lignes. Que faire ?
+~ Le féliciter et le mettre en service
++ Le tailler : exiger plus de lignes par case ou moins de questions
+~ Ajouter des colonnes
+~ Le laisser pousser encore
+> Il récite. On compare les notes sur des données nouvelles, puis on taille.
+
+?! Vous devez choisir entre deux arbres pour un guichet : A a 6 cases et une AUC de 0,78. B a 24 cases et une AUC de 0,81. L’arbre sera imprimé et utilisé à la main. Lequel ? Et si un ordinateur s’en charge ?
+> À la main : A. Six cases tiennent sur une carte. Un arbre de 24 cases sera mal suivi, et l’erreur humaine mangera les trois points.
+> Avec un ordinateur : B, ou mieux, un autre type de modèle, puisque personne n’a plus besoin de suivre au doigt.
+> Dans les deux cas, on vérifie que l’écart entre A et B dépasse le hasard des examens.
+
+!scene Gontran a taillé la haie du garage le même après-midi. « J’ai exigé vingt feuilles par branche », annonce-t-il. La haie a maintenant la forme de Klaxon. Personne n’a su dire si c’était voulu.
+
+!retenir Un arbre libre récite. On le taille en limitant ses questions ou en exigeant du monde dans chaque case. Il reste nerveux : ses seuils bougent. On ne bâtit pas de légende sur un seuil.
+
+# La forêt : cent avis valent mieux qu’un | 2
+
+À la fête de Wiltz, on devine le poids d’un cochon. Séraphin dit 90 kilos. Ursule dit 200. Un enfant dit « mille ». Personne ne tombe juste. Mais la moyenne des trois cents billets est à un kilo de la vérité. Le cochon, lui, ne fait aucun commentaire.
+
+## La sagesse d’une foule
+
+Une foule a raison quand deux conditions sont réunies : chacun en sait **un peu**, et chacun se trompe **à sa manière**. Si tout le monde copie son voisin, la moyenne ne vaut pas mieux qu’une seule réponse.
+
+Une **forêt aléatoire** fabrique des centaines d’arbres, et s’arrange pour qu’ils soient différents.
+
+1. Chaque arbre étudie **un autre tirage** des clients. Certains y sont deux fois, d’autres pas du tout.
+2. À chaque question, l’arbre ne regarde qu’**une partie des colonnes**, tirée au hasard.
+3. À la fin, tous les arbres donnent leur avis, et on fait la moyenne.
+
+= Forêt aléatoire : Ensemble d’arbres différents dont on réunit les avis, par un vote ou une moyenne. En anglais, « random forest ».
+= Tirage avec remise : Tirage où un même élément peut sortir plusieurs fois. En anglais, « bootstrap ».
+
+## La fabriquer à la main
+
+\`\`\`python
+import numpy as np
+import pandas as pd
+from sklearn.metrics import roc_auc_score
+from sklearn.model_selection import train_test_split
+from sklearn.tree import DecisionTreeClassifier
+
+reservations = pd.read_csv("reservations.csv", sep=";")
+indices = ["delai", "places", "voyages", "absences", "paye", "sms"]
+X, y = reservations[indices], reservations["absent"]
+X_train, X_test, y_train, y_test = train_test_split(
+    X, y, test_size=0.25, random_state=0, stratify=y)
+
+avis = []
+for i in range(100):
+    tirage = X_train.sample(frac=1, replace=True, random_state=i)
+    arbre = DecisionTreeClassifier(max_features=2, min_samples_leaf=5,
+                                   random_state=i)
+    arbre.fit(tirage, y_train[tirage.index])
+    avis.append(arbre.predict_proba(X_test)[:, 1])
+
+seuls = [roc_auc_score(y_test, a) for a in avis]
+print("Un arbre seul, en moyenne :", round(np.mean(seuls), 2))
+print("Le meilleur des cent      :", round(max(seuls), 2))
+print("La moyenne des cent avis  :",
+      round(roc_auc_score(y_test, np.mean(avis, axis=0)), 2))
+\`\`\`
+
+\`\`\`resultat
+Un arbre seul, en moyenne : 0.71
+Le meilleur des cent      : 0.78
+La moyenne des cent avis  : 0.83
+\`\`\`
+
+Relisez les trois lignes. La moyenne des cent arbres fait mieux que **le meilleur d’entre eux**. Aucun arbre n’est devenu plus intelligent. Leurs erreurs se sont annulées.
+
+## Avec scikit-learn
+
+\`\`\`python
+from sklearn.ensemble import RandomForestClassifier
+
+foret = RandomForestClassifier(200, min_samples_leaf=5, oob_score=True,
+                               random_state=0)
+foret.fit(X_train, y_train)
+risque = foret.predict_proba(X_test)[:, 1]
+print("AUC sur le test :", round(roc_auc_score(y_test, risque), 2))
+print("Bonnes réponses, examen interne :", round(foret.oob_score_, 3))
+\`\`\`
+
+\`\`\`resultat
+AUC sur le test : 0.83
+Bonnes réponses, examen interne : 0.824
+\`\`\`
+
+**L’examen interne** est un cadeau. Chaque arbre n’a pas vu environ un tiers des clients. On peut donc l’interroger sur ceux-là. On obtient une note honnête sans mettre de données de côté. Son nom anglais est « out of bag » : ceux qui sont restés hors du sac.
+
+## Combien d’arbres ?
+
+%barres AUC selon le nombre d’arbres, en validation croisée : 1 arbre 0,70 > 5 arbres 0,80 > 20 arbres 0,81 > 100 arbres 0,82 > 300 arbres 0,82
+
+Au début, chaque arbre aide beaucoup. Ensuite, le gain devient invisible. **Ajouter des arbres ne fait jamais réciter la forêt.** Cela prend seulement plus de temps et de mémoire. Entre 100 et 500, on est tranquille.
+
+| Réglage | Rôle | Départ conseillé |
+| n_estimators | Nombre d’arbres | 200 |
+| min_samples_leaf | Clients par case | 5, puis essayer 1 à 20 |
+| max_features | Colonnes regardées à chaque question | Le réglage d’usine |
+| max_depth | Profondeur | Sans limite |
+
+Peu de réglages, et tous pardonnent. C’est la grande qualité de la forêt : **elle marche presque bien du premier coup**.
+
+## Ce que l’on perd
+
+On ne peut plus afficher le modèle au guichet. Deux cents arbres, cela ne se suit pas au doigt. On devra utiliser d’autres outils pour l’expliquer : le module 3 en présente deux.
+
+Et la forêt n’est pas toujours la meilleure. Ici, la régression logistique garde l’avantage : 0,84 contre 0,82 en validation croisée. Quand les effets sont simples et s’additionnent, le modèle simple gagne.
+
+!attention Une forêt, comme un arbre, répond avec des moyennes de cas vus. Elle ne prévoira **jamais** un nombre plus grand que le plus grand qu’elle connaît. Si les prix montent chaque année, elle reste coincée sous le plafond d’hier.
+
+? Pourquoi cacher des colonnes à chaque question ?
+~ Pour gagner de la place
++ Pour que les arbres soient différents, et que leurs erreurs s’annulent
+~ Parce que certaines colonnes sont secrètes
+~ Pour les rendre moins précis
+> Sinon, tous commenceraient par « a-t-il payé ? » et se ressembleraient beaucoup.
+
+?! Cinq amis devinent un prix. Vrai prix : 100. Réponses : 80, 130, 95, 110, 90. Calculez l’erreur moyenne de chacun, puis l’erreur de la moyenne. Refaites le calcul si les quatre derniers copient le premier.
+> Erreurs : 20, 30, 5, 10, 10. En moyenne : 15.
+> Moyenne des réponses : 505 / 5 = 101. Erreur : 1.
+> S’ils copient, tout le monde dit 80. Erreur moyenne : 20. Erreur de la moyenne : 20 aussi.
+> La foule n’est sage que si ses membres sont différents.
+
+!scene Le garçon qui avait dit « mille » demande si son avis a compté. « Bien sûr, dit Maxence. Tu as corrigé ceux qui disaient trop peu. » Le garçon est très fier. Le cochon fait 142 kilos.
+
+!retenir Une forêt réunit des arbres différents, et leurs erreurs s’annulent. Elle a peu de réglages, ne récite pas en grandissant, et donne un très bon premier résultat. En échange, on ne la lit plus.
+
+# Le boosting : apprendre de ses erreurs | 2
+
+La forêt demande cent avis en même temps. Le boosting travaille autrement. Un premier élève répond, mal. Un deuxième ne s’occupe que des erreurs du premier. Un troisième corrige ce qui reste. À la fin, on additionne tout. C’est la méthode de Gontran quand il répare une porte.
+
+%base
+# python
+%prepare
+import random, math
+from datetime import date, timedelta
+random.seed(1998)
+def ecrire(nom, titre, lignes):
+    with open(nom, "w", encoding="utf-8") as f:
+        f.write(titre + "\\n")
+        for l in lignes: f.write(";".join("" if x is None else str(x) for x in l) + "\\n")
+def borne(x, a, b): return max(a, min(b, x))
+villes = {"Luxembourg": 62, "Ettelbruck": 24, "Arlon": 47, "Trèves": 78, "Vianden": 31, "Bastogne": 21}
+t = []
+for i in range(720):
+    j = date(2026, 1, 5) + timedelta(random.randrange(330))
+    while j.weekday() == 6: j += timedelta(1)
+    v = random.choice(list(villes)); h = random.choice([6, 7, 7, 8, 8, 10, 12, 14, 16, 17, 17, 18, 20])
+    p = round(max(0, random.gauss(-1, 4)), 1); tr = int(random.random() < (.3 if v in ("Luxembourg", "Trèves") else .12))
+    pointe = h in (7, 8, 17, 18)
+    n = round(borne(random.gauss(34 if pointe else 20, 8), 2, 55))
+    r = -2 + .055 * villes[v] + 4 * tr + .3 * p + (5 if pointe else 0) + (7 if pointe and v == "Luxembourg" else 0) + (.7 * p if tr else 0) + .07 * n + (2 if j.weekday() == 4 else 0) + random.gauss(0, 2.4)
+    t.append([j, v, h, villes[v], p, tr, n, max(0, round(r))])
+t.sort(key=lambda x: (x[0], x[2]))
+ecrire("trajets.csv", "numero;jour;ville;heure;km;pluie;travaux;passagers;retard", [[i + 1] + l for i, l in enumerate(t)])
+%fin
+
+## Corriger, encore et encore
+
+Reprenons les retards des cars, car un nombre se voit mieux. Au départ, on répond la moyenne à tout le monde. Puis un petit arbre apprend **ce qu’il manque**, et on ajoute un dixième de sa correction. On recommence.
+
+\`\`\`python
+import numpy as np
+import pandas as pd
+from sklearn.model_selection import train_test_split
+from sklearn.tree import DecisionTreeRegressor
+
+trajets = pd.read_csv("trajets.csv", sep=";", parse_dates=["jour"])
+X = trajets[["km", "heure", "pluie", "travaux", "passagers"]]
+X_train, X_test, y_train, y_test = train_test_split(
+    X, trajets["retard"], test_size=0.25, random_state=0)
+
+vus = np.full(len(y_train), y_train.mean())
+neufs = np.full(len(y_test), y_train.mean())
+for etape in range(1, 301):
+    petit = DecisionTreeRegressor(max_depth=2)
+    petit.fit(X_train, y_train - vus)
+    vus += 0.1 * petit.predict(X_train)
+    neufs += 0.1 * petit.predict(X_test)
+    if etape in (1, 5, 10, 30, 100, 300):
+        print(f"{etape:3} arbres : vus {abs(y_train - vus).mean():.2f}, "
+              f"neufs {abs(y_test - neufs).mean():.2f}")
+\`\`\`
+
+\`\`\`resultat
+  1 arbres : vus 4.07, neufs 3.82
+  5 arbres : vus 3.52, neufs 3.39
+ 10 arbres : vus 3.11, neufs 3.06
+ 30 arbres : vus 2.42, neufs 2.63
+100 arbres : vus 1.96, neufs 2.30
+300 arbres : vus 1.72, neufs 2.18
+\`\`\`
+
+C’est tout le secret, en quatre lignes. \`y_train - vus\` contient les erreurs restantes. Chaque petit arbre, qui ne connaît que trois questions, les réduit un peu. Au bout de cent, l’erreur sur les trajets nouveaux est passée de 3,82 à 2,30 minutes.
+
+= Boosting : Méthode qui ajoute de petits modèles l’un après l’autre, chacun corrigeant les erreurs des précédents.
+= Taux d’apprentissage : Part de chaque correction que l’on garde. Petit, le modèle avance lentement mais sûrement.
+
+## Pourquoi un dixième seulement ?
+
+Parce qu’une correction contient aussi du hasard. En la suivant à moitié convaincu, on évite les virages brusques. Un petit pas, beaucoup d’étapes : cela marche mieux qu’un grand saut.
+
+| Forêt | Boosting |
+| Des arbres profonds, indépendants | De petits arbres, l’un après l’autre |
+| Une moyenne | Une somme de corrections |
+| Ajouter des arbres ne fait pas réciter | Trop d’étapes finissent par faire réciter |
+| Peu de réglages | Plus de réglages, plus sensibles |
+| Très bonne du premier coup | Souvent meilleur, si on le règle |
+
+## Le modèle prêt à l’emploi
+
+\`\`\`python
+from sklearn.ensemble import HistGradientBoostingRegressor
+from sklearn.metrics import mean_absolute_error
+
+modele = HistGradientBoostingRegressor(
+    learning_rate=0.05, max_iter=1000, early_stopping=True,
+    n_iter_no_change=20, random_state=0)
+modele.fit(X_train, y_train)
+e = mean_absolute_error(y_test, modele.predict(X_test))
+print("Arbres ajoutés :", modele.n_iter_)
+print("Erreur :", round(e, 2), "minutes")
+\`\`\`
+
+\`\`\`resultat
+Arbres ajoutés : 202
+Erreur : 2.27 minutes
+\`\`\`
+
+On lui a permis mille arbres, il s’est arrêté bien avant. Avec \`early_stopping\`, le modèle garde quelques trajets pour un petit examen permanent. Quand vingt étapes de suite n’apportent plus rien, il pose son crayon.
+
+= Arrêt anticipé : Règle qui arrête l’apprentissage quand la note sur des données mises de côté ne s’améliore plus.
+
+Ce modèle a d’autres qualités. Il accepte les cases vides sans se plaindre. Il est rapide, même avec un million de lignes. Il sait aussi traiter des colonnes de catégories.
+
+## La famille célèbre
+
+Trois outils voisins dominent beaucoup de concours et d’entreprises.
+
+| Outil | Réputation |
+| XGBoost | Le plus connu, très complet |
+| LightGBM | Très rapide sur de gros fichiers |
+| CatBoost | À l’aise avec les colonnes de mots |
+| HistGradientBoosting | Déjà dans scikit-learn, sans rien installer |
+
+Ils reposent sur la même idée. On commence par celui de scikit-learn. On n’installe les autres que s’ils apportent un gain mesuré.
+
+!attention Le boosting est puissant, donc dangereux avec peu de données. Réglé à l’usine sur 900 réservations, il se vantait beaucoup, souvenez-vous. Sur un petit fichier : petits arbres, petit taux, arrêt anticipé.
+
+? Dans le boosting, que cherche à prévoir le dixième arbre ?
+~ La cible, comme les autres
++ Les erreurs qui restent après les neuf premiers
+~ Les erreurs du premier arbre
+~ Le nombre d’arbres suivants
+> Chacun travaille sur ce qui reste à corriger.
+
+?! Faites deux étapes à la main. Trois trajets : retards réels 2, 6 et 13. Départ : la moyenne. Au premier tour, un petit arbre répond « −3 » aux deux premiers trajets et « +6 » au troisième. On garde la moitié de la correction. Quelles sont les prévisions, et les erreurs qui restent ?
+> Moyenne : 21 / 3 = 7. Erreurs à corriger : −5, −1 et +6.
+> L’arbre répond bien la moyenne des erreurs de chaque groupe : (−5 − 1) / 2 = −3, et +6.
+> Avec un taux de 0,5 : 7 − 1,5 = 5,5 pour les deux premiers, et 7 + 3 = 10 pour le troisième.
+> Erreurs restantes : 2 − 5,5 = −3,5 ; 6 − 5,5 = +0,5 ; 13 − 10 = +3.
+> L’erreur moyenne est passée de 4 à 2,3. Le deuxième arbre travaillera sur −3,5, +0,5 et +3.
+
+!scene Gontran ajuste la porte du garage. Un coup de lime. Il essaie. Un demi-coup. Il essaie. « Tu ne veux pas prendre la grosse scie ? » demande Séraphin. « C’est ce que tu as fait l’an dernier, répond Gontran. C’est pour cela que je lime. »
+
+!retenir Le boosting additionne de petits arbres, chacun corrigeant ce qui reste. Petit taux, arrêt anticipé, et il devient souvent le plus précis sur des tableaux. Mais il demande plus de données et plus de surveillance.
+
+# Quel modèle choisir ? | 2
+
+Maxence a maintenant une boîte pleine d’outils, et une envie terrible d’utiliser le plus gros. Gontran le comprend. Lui aussi possède une clé de quarante. Il s’en sert deux fois par an, et une fois sur deux par erreur.
+
+%base
+# python
+%prepare
+import random, math
+random.seed(77)
+def ecrire(nom, titre, lignes):
+    with open(nom, "w", encoding="utf-8") as f:
+        f.write(titre + "\\n")
+        for l in lignes: f.write(";".join("" if x is None else str(x) for x in l) + "\\n")
+def borne(x, a, b): return max(a, min(b, x))
+lieux = {"Trèves": 25, "Cologne": 45, "Reims": 48, "Bruges": 59, "Colmar": 65}
+r = []
+for i in range(1200):
+    d = random.choice(list(lieux)); canal = random.choices(["guichet", "téléphone", "site"], [3, 3, 5])[0]
+    delai = round(borne(random.expovariate(1 / 28), 1, 120)); places = random.choices([1, 2, 3, 4, 5, 6], [5, 9, 2, 3, 1, 1])[0]
+    voy = max(0, round(random.expovariate(1 / 4))); absc = min(voy, sum(random.random() < .16 for _ in range(voy)))
+    paye = int(random.random() < (.55 if canal != "téléphone" else .3)); rappel = int(random.random() < .5)
+    z = -1.3 + .028 * delai + 1.0 * absc - .14 * voy - 2.1 * paye - .9 * rappel - .22 * (places - 2) + (.55 if canal == "site" else 0) + random.gauss(0, .55)
+    r.append([5001 + i, d, lieux[d], delai, places, voy, absc, paye, rappel, canal, int(random.random() < 1 / (1 + math.exp(-1.35 * z)))])
+ecrire("reservations.csv", "numero;lieu;prix;delai;places;voyages;absences;paye;sms;canal;absent", r)
+q = []
+for i in range(1600):
+    age = random.randint(0, 26); km = round(borne(random.gauss(210, 60), 40, 420)); te = round(random.gauss(88, 4), 1); vi = round(borne(random.gauss(2.2 + .05 * age, .6), .5, 9), 1); hu = round(borne(random.gauss(4.1 - .02 * age, .35), 1.5, 5.5), 1)
+    z = -6.4 + .16 * (te - 88) + .75 * (vi - 2.8) - 1.5 * (hu - 3.8) + .06 * (age - 13) + random.gauss(0, .5)
+    pa = int(random.random() < 1 / (1 + math.exp(-1.6 * (z + 3.0))))
+    q.append([i + 1, age, km, te, vi, hu, pa])
+ecrire("moteurs.csv", "releve;age;km_jour;temperature;vibration;huile;panne", q)
+%fin
+
+## Un tournoi honnête
+
+Mêmes données, mêmes examens, même note.
+
+\`\`\`python
+import pandas as pd
+from sklearn.dummy import DummyClassifier
+from sklearn.ensemble import (HistGradientBoostingClassifier,
+                              RandomForestClassifier)
+from sklearn.linear_model import LogisticRegression
+from sklearn.model_selection import (StratifiedKFold, cross_val_score,
+                                     train_test_split)
+from sklearn.neighbors import KNeighborsClassifier
+from sklearn.pipeline import make_pipeline
+from sklearn.preprocessing import StandardScaler
+from sklearn.tree import DecisionTreeClassifier
+
+reservations = pd.read_csv("reservations.csv", sep=";")
+indices = ["delai", "places", "voyages", "absences", "paye", "sms"]
+X, y = reservations[indices], reservations["absent"]
+X_train, X_test, y_train, y_test = train_test_split(
+    X, y, test_size=0.25, random_state=0, stratify=y)
+joueurs = {
+    "Paresseux": DummyClassifier(),
+    "Logistique": make_pipeline(StandardScaler(), LogisticRegression()),
+    "40 voisins": make_pipeline(StandardScaler(), KNeighborsClassifier(40)),
+    "Arbre taillé": DecisionTreeClassifier(min_samples_leaf=20, random_state=0),
+    "Forêt": RandomForestClassifier(100, min_samples_leaf=5, random_state=0),
+    "Boosting": HistGradientBoostingClassifier(
+        learning_rate=0.05, max_iter=80, max_leaf_nodes=6, random_state=0)}
+examens = StratifiedKFold(5, shuffle=True, random_state=0)
+for nom, m in joueurs.items():
+    n = cross_val_score(m, X_train, y_train, cv=examens, scoring="roc_auc")
+    print(f"{nom:13} AUC {n.mean():.3f}, écart {n.std():.3f}")
+\`\`\`
+
+\`\`\`resultat
+Paresseux     AUC 0.500, écart 0.000
+Logistique    AUC 0.843, écart 0.018
+40 voisins    AUC 0.816, écart 0.022
+Arbre taillé  AUC 0.809, écart 0.018
+Forêt         AUC 0.820, écart 0.016
+Boosting      AUC 0.839, écart 0.010
+\`\`\`
+
+La régression logistique gagne. C’est le modèle le plus ancien, le plus rapide et le plus facile à expliquer de la liste. Ce n’est pas toujours ainsi. Mais c’est assez fréquent pour qu’on l’essaie **toujours en premier**.
+
+## Voir leurs caractères
+
+\`\`\`python
+import matplotlib.pyplot as plt
+from sklearn.inspection import DecisionBoundaryDisplay
+
+deux = reservations[(reservations["paye"] == 0) & (reservations["voyages"] < 13)]
+Z, z = deux[["delai", "voyages"]], deux["absent"]
+fig, axes = plt.subplots(1, 3, figsize=(8.6, 3.3), sharey=True)
+for ax, nom in zip(axes, ("Logistique", "Arbre taillé", "Forêt")):
+    DecisionBoundaryDisplay.from_estimator(
+        joueurs[nom].fit(Z, z), Z, response_method="predict_proba",
+        cmap="RdBu_r", vmin=0, vmax=1, ax=ax, grid_resolution=70, alpha=0.8)
+    ax.set_title(nom)
+    ax.set_xlabel("Délai, en jours")
+    ax.set_ylabel("Voyages déjà faits" if nom == "Logistique" else "")
+plt.show()
+\`\`\`
+
+\`\`\`figure
+ia5/caracteres
+Le même problème, trois façons de penser. Du bleu, il viendra, au rouge, il ne viendra pas.
+\`\`\`
+
+La régression voit une **pente douce**. L’arbre voit des **rectangles**. La forêt voit une mosaïque floue. Aucune image n’est fausse. Chacune convient à certains problèmes.
+
+## Un guide rapide
+
+| Situation | Premier essai |
+| Peu de lignes, besoin d’expliquer | Régression linéaire ou logistique |
+| Règle à afficher au mur | Petit arbre |
+| Beaucoup de lignes, effets compliqués | Boosting |
+| Pas le temps de régler | Forêt |
+| Retrouver des cas semblables | Voisins |
+| Images, sons, textes | Réseaux de neurones, module 4 |
+
+## Que disent les grandes comparaisons ?
+
+Des chercheurs tiennent un classement public nommé TabArena. Ils ont gardé 51 jeux de données sur plus d’un millier examinés, et fait concourir 16 modèles. Leurs conclusions, dans la version consultée fin 2026 :
+
+- le boosting reste un concurrent solide sur les tableaux ;
+- les réseaux de neurones le rattrapent quand on leur donne du temps et que l’on réunit plusieurs modèles ;
+- sur les petits fichiers, une nouvelle famille prend la tête : des modèles **déjà entraînés** sur d’innombrables tableaux, comme TabPFN, à qui l’on montre simplement ses exemples.
+
+Cette dernière famille avance vite. Retenez l’idée plus que le nom. Et vérifiez toujours les conditions d’utilisation et l’endroit où partent vos données.
+
+!attention Un classement dit qui gagne **en moyenne**, sur les données des autres. Vos 1 200 réservations n’ont pas lu l’article. Seul votre propre tournoi compte.
+
+## La note ne fait pas tout
+
+| Critère | La question à poser |
+| Gain réel | Combien d’euros, combien d’heures ? |
+| Explication | Peut-on répondre à une cliente mécontente ? |
+| Vitesse | Faut-il répondre en un clin d’œil ? |
+| Entretien | Qui le comprendra dans deux ans ? |
+| Risque | Que se passe-t-il quand il se trompe ? |
+
+Entre deux modèles presque égaux, **le plus simple gagne**. On l’explique mieux, il casse moins, et il tient dans la tête de la personne qui remplacera Maxence.
+
+? Boosting 0,842 à 0,03 près. Logistique 0,838 à 0,03 près. Lequel choisir ?
+~ Le boosting, il est premier
++ La logistique : l’écart est bien plus petit que le hasard, et elle s’explique
+~ Aucun des deux
+~ Celui qui a le nom le plus long
+> Quatre millièmes d’écart, trente millièmes de hasard. Égalité. On choisit la simplicité.
+
+?! Une banque hésite pour l’accord des prêts : boosting, AUC 0,81 ; régression logistique, AUC 0,79. L’écart est réel et vaut 90 000 € par an. La loi impose d’expliquer un refus. Listez les arguments, puis tranchez.
+> Pour le boosting : 90 000 € par an, moins de bons clients refusés.
+> Pour la régression : chaque refus s’explique clairement, le contrôle est plus simple, l’entretien aussi.
+> Une voie possible : garder la régression et l’améliorer avec des colonnes mieux construites, inspirées par ce que le boosting a trouvé. L’écart fond souvent.
+> Si l’on garde le boosting, il faut prévoir de vraies explications, une personne qui décide, et un budget de surveillance. Ce budget se déduit des 90 000 €.
+
+!scene « Alors, demande Philomène, nous avons étudié six modèles pour garder le premier ? » Maxence rougit. « Oui. Mais maintenant, nous savons pourquoi. » Philomène sourit. « C’est comme pour ma coiffeuse. »
+
+!retenir On commence simple, on fait un tournoi honnête, et on ne garde un modèle compliqué que s’il gagne nettement. À égalité, le plus simple l’emporte. Les classements des autres donnent des idées, pas des réponses.
+
+# Plus de deux réponses | 2
+
+« En retard ou pas ? » Séraphin trouve la question grossière. Trois minutes, ce n’est pas un retard, c’est une politesse. Vingt minutes, c’en est un. Il propose trois mots : à l’heure, petit retard, gros retard. Le modèle doit apprendre à choisir entre trois.
+
+%base
+# python
+%prepare
+import random, math
+from datetime import date, timedelta
+random.seed(1998)
+def ecrire(nom, titre, lignes):
+    with open(nom, "w", encoding="utf-8") as f:
+        f.write(titre + "\\n")
+        for l in lignes: f.write(";".join("" if x is None else str(x) for x in l) + "\\n")
+def borne(x, a, b): return max(a, min(b, x))
+villes = {"Luxembourg": 62, "Ettelbruck": 24, "Arlon": 47, "Trèves": 78, "Vianden": 31, "Bastogne": 21}
+t = []
+for i in range(720):
+    j = date(2026, 1, 5) + timedelta(random.randrange(330))
+    while j.weekday() == 6: j += timedelta(1)
+    v = random.choice(list(villes)); h = random.choice([6, 7, 7, 8, 8, 10, 12, 14, 16, 17, 17, 18, 20])
+    p = round(max(0, random.gauss(-1, 4)), 1); tr = int(random.random() < (.3 if v in ("Luxembourg", "Trèves") else .12))
+    pointe = h in (7, 8, 17, 18)
+    n = round(borne(random.gauss(34 if pointe else 20, 8), 2, 55))
+    r = -2 + .055 * villes[v] + 4 * tr + .3 * p + (5 if pointe else 0) + (7 if pointe and v == "Luxembourg" else 0) + (.7 * p if tr else 0) + .07 * n + (2 if j.weekday() == 4 else 0) + random.gauss(0, 2.4)
+    t.append([j, v, h, villes[v], p, tr, n, max(0, round(r))])
+t.sort(key=lambda x: (x[0], x[2]))
+ecrire("trajets.csv", "numero;jour;ville;heure;km;pluie;travaux;passagers;retard", [[i + 1] + l for i, l in enumerate(t)])
+%fin
+
+## Trois catégories
+
+\`\`\`python
+import pandas as pd
+from sklearn.compose import make_column_transformer
+from sklearn.linear_model import LogisticRegression
+from sklearn.model_selection import train_test_split
+from sklearn.pipeline import make_pipeline
+from sklearn.preprocessing import OneHotEncoder, StandardScaler
+
+trajets = pd.read_csv("trajets.csv", sep=";", parse_dates=["jour"])
+noms = ["à l'heure", "petit", "gros"]
+trajets["classe"] = pd.cut(trajets["retard"], [-1, 5, 12, 99],
+                           labels=noms).astype(str)
+print(trajets["classe"].value_counts())
+
+mots, nombres = ["ville", "heure"], ["km", "pluie", "travaux", "passagers"]
+X_train, X_test, y_train, y_test = train_test_split(
+    trajets[mots + nombres], trajets["classe"], test_size=0.25,
+    random_state=0, stratify=trajets["classe"])
+modele = make_pipeline(
+    make_column_transformer(
+        (OneHotEncoder(handle_unknown="ignore"), mots),
+        (StandardScaler(), nombres)),
+    LogisticRegression(max_iter=2000)).fit(X_train, y_train)
+print("Bonnes réponses :", round(modele.score(X_test, y_test), 2))
+\`\`\`
+
+\`\`\`resultat
+classe
+petit        313
+à l'heure    297
+gros         110
+Name: count, dtype: int64
+Bonnes réponses : 0.77
+\`\`\`
+
+Rien n’a changé dans le code. Le modèle donne maintenant **trois probabilités**, dont le total fait 1.
+
+\`\`\`python
+demain = X_test.head(3)
+p = pd.DataFrame(modele.predict_proba(demain), columns=modele.classes_)
+print(p[noms].round(2))
+\`\`\`
+
+\`\`\`resultat
+   à l'heure  petit  gros
+0       0.12   0.83  0.06
+1       0.04   0.62  0.35
+2       0.97   0.03  0.00
+\`\`\`
+
+!attention Les colonnes de \`predict_proba\` suivent \`modele.classes_\`, rangées par ordre alphabétique. « Gros » vient donc avant « petit », et « à l’heure » arrive en dernier à cause de son accent. On utilise toujours \`classes_\` pour mettre les bons noms.
+
+## Un tableau plus grand
+
+\`\`\`python
+from sklearn.metrics import confusion_matrix
+
+tableau = confusion_matrix(y_test, modele.predict(X_test), labels=noms)
+print(pd.DataFrame(tableau, index=["réel " + n for n in noms], columns=noms))
+\`\`\`
+
+\`\`\`resultat
+                à l'heure  petit  gros
+réel à l'heure         57     17     0
+réel petit              9     62     7
+réel gros               0      8    20
+\`\`\`
+
+La diagonale contient les bonnes réponses. Regardez les coins opposés : zéro. Aucun gros retard n’a été annoncé « à l’heure », et aucun trajet à l’heure n’a été annoncé « gros ». Le modèle se trompe, mais **seulement d’une marche**. C’est beaucoup moins grave, et la note globale ne le dit pas.
+
+## Une note par catégorie
+
+\`\`\`python
+from sklearn.metrics import classification_report
+
+print(classification_report(y_test, modele.predict(X_test), labels=noms))
+\`\`\`
+
+\`\`\`resultat
+              precision    recall  f1-score   support
+
+   à l'heure       0.86      0.77      0.81        74
+       petit       0.71      0.79      0.75        78
+        gros       0.74      0.71      0.73        28
+
+    accuracy                           0.77       180
+   macro avg       0.77      0.76      0.76       180
+weighted avg       0.78      0.77      0.77       180
+\`\`\`
+
+La colonne \`support\` dit combien de cas réels il y avait. Deux moyennes suivent :
+
+- **macro avg** : chaque catégorie compte autant, même la plus petite ;
+- **weighted avg** : chaque catégorie compte selon son nombre de cas.
+
+= Moyenne macro : Moyenne où chaque catégorie pèse autant que les autres. Elle protège les petites catégories de l’oubli.
+
+Quand une catégorie rare est importante, on regarde la moyenne macro. Sinon, un modèle peut l’abandonner sans que personne ne le remarque.
+
+## Trois sortes de questions à plusieurs réponses
+
+| Sorte | Exemple | Une seule réponse ? |
+| Catégories sans ordre | Quelle ville ? | Oui |
+| Catégories avec un ordre | À l’heure, petit, gros | Oui, et se tromper d’une marche est moins grave |
+| Étiquettes multiples | Un message parle de bagage **et** de retard | Non, plusieurs à la fois |
+
+Pour des catégories ordonnées, une autre idée fonctionne souvent mieux : prévoir **le nombre** de minutes, puis le découper. On garde ainsi toute l’information. « 5 minutes » et « 6 minutes » ne deviennent pas deux mondes différents.
+
+## Décider avec des prix
+
+Avec trois réponses, il n’y a plus un seul seuil. Mais le raisonnement en euros tient toujours. Imaginons ce que coûte chaque annonce, selon ce qui arrive vraiment.
+
+| Annonce | Réel : à l’heure | Réel : petit | Réel : gros |
+| À l’heure | 0 | 2 | 10 |
+| Petit | 1 | 0 | 5 |
+| Gros | 4 | 2 | 0 |
+
+\`\`\`python
+prix = pd.DataFrame([[0, 2, 10], [1, 0, 5], [4, 2, 0]], index=noms, columns=noms)
+tous = pd.DataFrame(modele.predict_proba(X_test), columns=modele.classes_)
+attendu = tous[noms] @ prix.T
+sage = attendu.idxmin(axis=1)
+probable = pd.Series(modele.predict(X_test))
+for nom, annonce in (("Le plus probable", probable), ("Le moins cher", sage)):
+    total = sum(prix.loc[a, r] for a, r in zip(annonce, y_test))
+    print(f"{nom:17}: {total} euros,", (annonce == "gros").sum(), "alertes")
+\`\`\`
+
+\`\`\`resultat
+Le plus probable : 89 euros, 27 alertes
+Le moins cher    : 79 euros, 36 alertes
+\`\`\`
+
+Pour chaque trajet, on calcule le prix moyen de chacune des trois annonces, et on choisit la moins chère. Le modèle n’a pas bougé. La décision, si.
+
+? Un modèle trie des messages en 8 sujets. L’un d’eux, « urgence », ne représente que 1 % des messages. Quelle note regarder ?
+~ La part de bonnes réponses
+~ La moyenne pondérée
++ Le rappel du sujet « urgence », et la moyenne macro
+~ Aucune
+> Les deux premières ne verraient pas la différence si toutes les urgences étaient perdues.
+
+?! Un magasin classe les avocats en trois catégories : dur, mûr, trop mûr. Construisez un tableau de prix raisonnable. Quelle erreur est la pire ? Faudrait-il plutôt prévoir un nombre ?
+> Annoncer « mûr » pour un avocat trop mûr : client déçu, remboursement, 3 €.
+> Annoncer « dur » pour un avocat mûr : il attend en réserve et devient trop mûr, 1 € de perte.
+> Annoncer « trop mûr » pour un avocat dur : on le jette ou on le brade, 1 €.
+> La pire erreur est de vendre comme mûr un fruit perdu.
+> Oui, prévoir « le nombre de jours avant d’être mûr » serait plus riche. On déciderait ensuite du rayon.
+
+!scene Le panneau de la gare affiche désormais trois couleurs. Vert, orange, rouge. « Et le bleu ? » demande Ursule. Maxence cherche dans ses notes. « Quel bleu ? — Quand c’est Séraphin qui conduit. »
+
+!retenir À plusieurs réponses, le modèle donne une probabilité pour chacune. On lit le grand tableau, on regarde chaque catégorie, on pense à l’ordre. Et on décide avec les prix, pas seulement avec la plus probable.
+
+# Faire le point : la liste d’Ursule | 2
+
+Dernier samedi du mois. À 7 h 05, une feuille sort de l’imprimante, au guichet. Des noms, des numéros, et une petite phrase à côté de chacun. Ursule ajuste ses lunettes. Tout ce module tient sur cette feuille.
+
+%base
+# python
+%prepare
+import random, math
+random.seed(77)
+def ecrire(nom, titre, lignes):
+    with open(nom, "w", encoding="utf-8") as f:
+        f.write(titre + "\\n")
+        for l in lignes: f.write(";".join("" if x is None else str(x) for x in l) + "\\n")
+def borne(x, a, b): return max(a, min(b, x))
+lieux = {"Trèves": 25, "Cologne": 45, "Reims": 48, "Bruges": 59, "Colmar": 65}
+r = []
+for i in range(1200):
+    d = random.choice(list(lieux)); canal = random.choices(["guichet", "téléphone", "site"], [3, 3, 5])[0]
+    delai = round(borne(random.expovariate(1 / 28), 1, 120)); places = random.choices([1, 2, 3, 4, 5, 6], [5, 9, 2, 3, 1, 1])[0]
+    voy = max(0, round(random.expovariate(1 / 4))); absc = min(voy, sum(random.random() < .16 for _ in range(voy)))
+    paye = int(random.random() < (.55 if canal != "téléphone" else .3)); rappel = int(random.random() < .5)
+    z = -1.3 + .028 * delai + 1.0 * absc - .14 * voy - 2.1 * paye - .9 * rappel - .22 * (places - 2) + (.55 if canal == "site" else 0) + random.gauss(0, .55)
+    r.append([5001 + i, d, lieux[d], delai, places, voy, absc, paye, rappel, canal, int(random.random() < 1 / (1 + math.exp(-1.35 * z)))])
+ecrire("reservations.csv", "numero;lieu;prix;delai;places;voyages;absences;paye;sms;canal;absent", r)
+q = []
+for i in range(1600):
+    age = random.randint(0, 26); km = round(borne(random.gauss(210, 60), 40, 420)); te = round(random.gauss(88, 4), 1); vi = round(borne(random.gauss(2.2 + .05 * age, .6), .5, 9), 1); hu = round(borne(random.gauss(4.1 - .02 * age, .35), 1.5, 5.5), 1)
+    z = -6.4 + .16 * (te - 88) + .75 * (vi - 2.8) - 1.5 * (hu - 3.8) + .06 * (age - 13) + random.gauss(0, .5)
+    pa = int(random.random() < 1 / (1 + math.exp(-1.6 * (z + 3.0))))
+    q.append([i + 1, age, km, te, vi, hu, pa])
+ecrire("moteurs.csv", "releve;age;km_jour;temperature;vibration;huile;panne", q)
+%fin
+
+## La chaîne complète
+
+Cette fois, on utilise aussi la destination, le canal et le prix. Trois candidats, une validation croisée.
+
+\`\`\`python
+import numpy as np
+import pandas as pd
+from sklearn.compose import make_column_transformer
+from sklearn.ensemble import (HistGradientBoostingClassifier,
+                              RandomForestClassifier)
+from sklearn.linear_model import LogisticRegression
+from sklearn.model_selection import (cross_val_predict, cross_val_score,
+                                     train_test_split)
+from sklearn.pipeline import make_pipeline
+from sklearn.preprocessing import OneHotEncoder, StandardScaler
+
+reservations = pd.read_csv("reservations.csv", sep=";")
+mots = ["lieu", "canal"]
+nombres = ["prix", "delai", "places", "voyages", "absences", "paye", "sms"]
+X_train, X_test, y_train, y_test = train_test_split(
+    reservations[mots + nombres], reservations["absent"],
+    test_size=0.25, random_state=0, stratify=reservations["absent"])
+
+def chaine(modele):
+    return make_pipeline(make_column_transformer(
+        (OneHotEncoder(handle_unknown="ignore"), mots),
+        (StandardScaler(), nombres)), modele)
+
+candidats = {
+    "Logistique": LogisticRegression(),
+    "Forêt": RandomForestClassifier(100, min_samples_leaf=5, random_state=0),
+    "Boosting": HistGradientBoostingClassifier(
+        learning_rate=0.05, max_iter=80, max_leaf_nodes=6, random_state=0)}
+for nom, m in candidats.items():
+    n = cross_val_score(chaine(m), X_train, y_train, cv=5, scoring="roc_auc")
+    print(f"{nom:11} AUC {n.mean():.2f}, écart {n.std():.2f}")
+\`\`\`
+
+\`\`\`resultat
+Logistique  AUC 0.85, écart 0.04
+Forêt       AUC 0.82, écart 0.05
+Boosting    AUC 0.84, écart 0.05
+\`\`\`
+
+## Le seuil, choisi sans tricher
+
+On demande les probabilités **en validation croisée**, dans l’entraînement. Chaque client est noté par un modèle qui ne l’a pas étudié. On cherche ensuite le seuil le moins cher.
+
+\`\`\`python
+def facture(appel, vrai):
+    return 2 * appel.sum() + 14 * (~appel & (vrai == 1)).sum()
+
+final = chaine(LogisticRegression())
+p = cross_val_predict(final, X_train, y_train, cv=5,
+                      method="predict_proba")[:, 1]
+seuils = np.arange(0.04, 0.60, 0.02)
+prix = [facture(p >= s, y_train) for s in seuils]
+seuil = seuils[np.argmin(prix)]
+print("Seuil le moins cher :", round(seuil, 2))
+print("Seuil par le calcul :", round(2 / 14, 2))
+\`\`\`
+
+\`\`\`resultat
+Seuil le moins cher : 0.14
+Seuil par le calcul : 0.14
+\`\`\`
+
+Les deux méthodes tombent d’accord. Si elles avaient un peu différé, nous aurions gardé le seuil du calcul : il s’explique en une phrase, et il ne dépend pas du hasard de nos 900 clients.
+
+## L’enveloppe
+
+\`\`\`python
+final.fit(X_train, y_train)
+risque = final.predict_proba(X_test)[:, 1]
+appel = risque >= 2 / 14
+print("Appels :", appel.sum(), "sur", len(y_test))
+print("Absents trouvés :", (appel & (y_test == 1)).sum(), "sur", y_test.sum())
+print("Facture avec le modèle   :", facture(appel, y_test), "€")
+print("Facture en appelant tous :", 2 * len(y_test), "€")
+print("Facture sans rien faire  :", 14 * y_test.sum(), "€")
+\`\`\`
+
+\`\`\`resultat
+Appels : 120 sur 300
+Absents trouvés : 51 sur 59
+Facture avec le modèle   : 352 €
+Facture en appelant tous : 600 €
+Facture sans rien faire  : 826 €
+\`\`\`
+
+## La feuille
+
+\`\`\`python
+feuille = X_test.assign(risque=(100 * risque).round().astype(int))
+feuille = feuille.sort_values("risque", ascending=False).head(6)
+
+def raison(c):
+    r = []
+    if c["paye"] == 0: r.append("pas payé")
+    if c["absences"] > 0: r.append("déjà absent")
+    if c["delai"] > 40: r.append("réservé tôt")
+    return ", ".join(r)
+
+feuille["pourquoi"] = feuille.apply(raison, axis=1)
+print(feuille[["lieu", "risque", "pourquoi"]].to_string(index=False))
+\`\`\`
+
+\`\`\`resultat
+   lieu  risque                           pourquoi
+  Reims      90 pas payé, déjà absent, réservé tôt
+ Trèves      85              pas payé, déjà absent
+Cologne      83              pas payé, déjà absent
+ Bruges      82              pas payé, réservé tôt
+ Trèves      82              pas payé, déjà absent
+Cologne      82 pas payé, déjà absent, réservé tôt
+\`\`\`
+
+Trois mots simples valent mieux que trois décimales. Ursule sait pourquoi elle appelle, et elle peut commencer la conversation : « Bonjour, votre place pour Bruges vous attend toujours ? »
+
+## Le chemin parcouru
+
+| Question | Outil |
+| Que cherche-t-on ? | La classe positive |
+| À quel point est-ce probable ? | \`predict_proba\`, régression logistique |
+| Quelles erreurs ? | Le tableau des erreurs, précision, rappel |
+| Le classement est-il bon ? | AUC, précision moyenne si les oui sont rares |
+| Tient-il parole ? | Calibration |
+| À partir de quand agir ? | Le seuil, calculé avec les prix |
+| Quel modèle ? | Un tournoi honnête, le plus simple à égalité |
+
+%flux Du modèle à l’action : Probabilité > Prix de chaque erreur > Seuil > Liste triée > Un humain appelle
+
+!attention Cette liste sert à **appeler**, pas à **punir**. On n’annule jamais une réservation parce qu’un modèle le dit. Une personne qui a manqué deux voyages avait peut-être une grand-mère à l’hôpital.
+
+? Si les deux seuils différaient un peu, pourquoi garder celui du calcul ?
+~ Il est toujours meilleur
++ Il coûte presque pareil, il s’explique, et il dépend moins du hasard
+~ La validation croisée est interdite pour les seuils
+~ Parce que 0,14 est un joli nombre
+> Quand la facture est plate autour du minimum, on choisit la solution la plus solide.
+
+?! Rédigez le message que Maxence enverra à Philomène : cinq phrases, sans mot technique, avec le gain, l’effort, une limite et une prochaine étape.
+> « Chaque samedi, une feuille indique qui appeler en premier. »
+> « Sur 300 réservations, Ursule passe environ 120 appels et retrouve plus de huit absents sur dix. »
+> « Cela coûte environ 350 €, contre 600 € si l’on appelait tout le monde et 826 € si l’on ne faisait rien. »
+> « Le calcul suppose qu’un appel suffit à revendre la place. Nous devons le vérifier. »
+> « Je propose un essai de quatre samedis, en notant ce que donne chaque appel. »
+
+!scene À 9 heures, le car part pour Bruges. Quarante-huit sièges occupés, un seul vide. « Qui manque ? » demande Philomène. Ursule consulte la feuille. « Séraphin a posé son blouson. »
+
+!retenir Un bon modèle de classification ne finit pas par oui ou non. Il finit par une liste triée, un seuil justifié, une raison lisible et une personne qui décide.
+
+# Fabriquer de bonnes colonnes | 3
+
+Maxence a essayé trois modèles, douze réglages et deux cafés de plus. L’erreur sur les retards ne bouge plus. Séraphin s’assoit à côté de lui. « Tu lui as dit que le matin, à Luxembourg, c’est bouché ? » Non. Maxence n’avait pas pensé à le lui dire.
+
+%base
+# python
+%prepare
+import random, math
+from datetime import date, timedelta
+random.seed(1998)
+def ecrire(nom, titre, lignes):
+    with open(nom, "w", encoding="utf-8") as f:
+        f.write(titre + "\\n")
+        for l in lignes: f.write(";".join("" if x is None else str(x) for x in l) + "\\n")
+def borne(x, a, b): return max(a, min(b, x))
+villes = {"Luxembourg": 62, "Ettelbruck": 24, "Arlon": 47, "Trèves": 78, "Vianden": 31, "Bastogne": 21}
+t = []
+for i in range(720):
+    j = date(2026, 1, 5) + timedelta(random.randrange(330))
+    while j.weekday() == 6: j += timedelta(1)
+    v = random.choice(list(villes)); h = random.choice([6, 7, 7, 8, 8, 10, 12, 14, 16, 17, 17, 18, 20])
+    p = round(max(0, random.gauss(-1, 4)), 1); tr = int(random.random() < (.3 if v in ("Luxembourg", "Trèves") else .12))
+    pointe = h in (7, 8, 17, 18)
+    n = round(borne(random.gauss(34 if pointe else 20, 8), 2, 55))
+    r = -2 + .055 * villes[v] + 4 * tr + .3 * p + (5 if pointe else 0) + (7 if pointe and v == "Luxembourg" else 0) + (.7 * p if tr else 0) + .07 * n + (2 if j.weekday() == 4 else 0) + random.gauss(0, 2.4)
+    t.append([j, v, h, villes[v], p, tr, n, max(0, round(r))])
+t.sort(key=lambda x: (x[0], x[2]))
+ecrire("trajets.csv", "numero;jour;ville;heure;km;pluie;travaux;passagers;retard", [[i + 1] + l for i, l in enumerate(t)])
+%fin
+
+## Le modèle ne sait que ce qu’on lui montre
+
+Le modèle voit « heure : 8 ». Il ne sait pas que 8 heures, c’est l’école, les bureaux et les poubelles. Séraphin le sait. **Fabriquer une colonne**, c’est verser un peu de Séraphin dans le tableau.
+
+= Colonne construite : Indice calculé à partir d’autres colonnes, pour montrer au modèle quelque chose qu’il aurait du mal à trouver seul. En anglais, « feature engineering ».
+
+\`\`\`python
+import pandas as pd
+from sklearn.linear_model import LinearRegression
+from sklearn.model_selection import KFold, cross_val_score
+
+trajets = pd.read_csv("trajets.csv", sep=";", parse_dates=["jour"])
+trajets["pointe"] = trajets["heure"].isin([7, 8, 17, 18]).astype(int)
+trajets["vendredi"] = (trajets["jour"].dt.dayofweek == 4).astype(int)
+trajets["lux_pointe"] = trajets["pointe"] * (trajets["ville"] == "Luxembourg")
+trajets["pluie_travaux"] = trajets["pluie"] * trajets["travaux"]
+
+examens = KFold(5, shuffle=True, random_state=0)
+colonnes = ["km", "pluie", "travaux", "passagers"]
+for ajout in (None, "pointe", "vendredi", "lux_pointe", "pluie_travaux"):
+    if ajout:
+        colonnes = colonnes + [ajout]
+    e = -cross_val_score(LinearRegression(), trajets[colonnes],
+                         trajets["retard"], cv=examens,
+                         scoring="neg_mean_absolute_error").mean()
+    print(f"{ajout or 'au départ':14} erreur {e:.2f}")
+\`\`\`
+
+\`\`\`resultat
+au départ      erreur 2.81
+pointe         erreur 2.27
+vendredi       erreur 2.20
+lux_pointe     erreur 1.81
+pluie_travaux  erreur 1.79
+\`\`\`
+
+De 2,81 à 1,79 minutes, avec **le même modèle** : une simple droite. Aucun algorithme savant ne nous avait fait gagner autant. Trois phrases de Séraphin valent une forêt.
+
+## Quatre recettes
+
+| Recette | Exemple chez Escargot | Ailleurs |
+| Regrouper | Heure de pointe : oui ou non | Tranche d’âge, saison |
+| Croiser | Pointe **et** Luxembourg | Week-end et soleil |
+| Comparer | Passagers divisés par les sièges | Dépense divisée par le revenu |
+| Résumer le passé | Retard moyen des dix derniers trajets | Nombre d’achats en trois mois |
+
+La deuxième recette mérite une explication. Une régression additionne des effets. Elle peut dire « Luxembourg : plus 3 » et « pointe : plus 5 ». Mais elle ne sait pas dire « **les deux ensemble** : plus 15 », sauf si on lui fabrique une colonne pour cela.
+
+= Interaction : Situation où deux indices ont ensemble un effet différent de la somme de leurs effets.
+
+Un arbre trouve tout seul certaines interactions. Une droite, jamais.
+
+## Où trouver des idées ?
+
+Pas dans un manuel. Chez les gens. Voici cinq questions à poser à une personne du métier.
+
+1. « Quand vous devinez juste, que regardez-vous en premier ? »
+2. « Racontez-moi le dernier cas qui vous a surpris. »
+3. « Qu’est-ce qui ne va jamais ensemble ? »
+4. « Quand faut-il se méfier, même si tout a l’air normal ? »
+5. « Qu’auriez-vous aimé savoir la veille ? »
+
+La deuxième question est la meilleure. Une surprise est une colonne qui manque.
+
+!attention Chaque colonne construite doit être connue **au moment de la prévision**. « Retard moyen des dix derniers trajets » est permis. « Retard moyen de la semaine », calculé avec le trajet du jour dedans, est une fuite.
+
+## Regarder les erreurs pour trouver la suite
+
+La meilleure façon de trouver la prochaine colonne : prendre les vingt plus grosses erreurs du modèle, et les montrer à Séraphin. Il dira : « Celui-là, c’était le jour du marathon. » Vous venez de gagner une colonne « événement en ville ».
+
+%flux La boucle des bonnes idées : Entraîner > Trier les plus grosses erreurs > Les montrer à quelqu’un du métier > Fabriquer une colonne > Recommencer
+
+? Une régression prévoit les ventes de glaces. Il fait chaud le week-end : les ventes explosent, bien plus que « chaud » et « week-end » séparés. Que faire ?
+~ Rien, la régression trouvera
++ Ajouter une colonne « chaud et week-end »
+~ Supprimer la colonne week-end
+~ Changer l’unité de la température
+> C’est une interaction. Il faut la montrer à un modèle qui additionne.
+
+?! Un site de petites annonces veut prévoir si une annonce sera vendue en une semaine. Il a : prix, catégorie, date de mise en ligne, texte, nombre de photos, commune, prix d’autres annonces. Proposez six colonnes construites, une phrase chacune. Attention aux fuites.
+> Prix divisé par le prix habituel de la même catégorie : est-ce une bonne affaire ?
+> Mise en ligne le week-end : oui ou non.
+> Longueur du texte, en mots.
+> Au moins trois photos : oui ou non.
+> Nombre d’annonces semblables déjà en ligne dans un rayon de vingt kilomètres : la concurrence.
+> Nombre d’annonces déjà vendues par ce vendeur, **avant** cette date.
+> Fuite à éviter : le nombre de vues ou de messages reçus, inconnu au moment de la mise en ligne.
+
+!scene Maxence ajoute « Séraphin a mis sa casquette bleue ». L’erreur ne bouge pas. « Évidemment, dit Séraphin. C’est la rouge qui compte. »
+
+!retenir Une bonne colonne vaut mieux qu’un modèle savant. On regroupe, on croise, on compare, on résume le passé. Les idées viennent du métier et des grosses erreurs.
+
+# Dates et heures | 3
+
+Pour l’ordinateur, le 24 décembre est un mercredi, un jeudi ou un nombre. Pour Philomène, c’est la grand-mère de Bastogne, douze valises et un sapin attaché sur le toit. Une date est un coffre. Il faut l’ouvrir.
+
+## Ce qu’une date contient
+
+\`\`\`python
+import pandas as pd
+
+trajets = pd.read_csv("trajets.csv", sep=";", parse_dates=["jour"])
+d = trajets["jour"].dt
+morceaux = pd.DataFrame({
+    "jour": trajets["jour"], "semaine": d.dayofweek, "mois": d.month,
+    "date": d.day, "debut": (d.day <= 5).astype(int),
+    "rang": (trajets["jour"] - pd.Timestamp("2026-01-01")).dt.days})
+print(morceaux.iloc[[0, 200, 500]])
+\`\`\`
+
+\`\`\`resultat
+          jour  semaine  mois  date  debut  rang
+0   2026-01-06        1     1     6      0     5
+200 2026-04-04        5     4     4      1    93
+500 2026-08-17        0     8    17      0   228
+\`\`\`
+
+Une seule colonne en a donné cinq : le jour de la semaine (0 pour lundi), le mois, la date, « début de mois ou non », et le nombre de jours depuis le 1er janvier. On ne les garde pas toutes. On garde celles qui ont **une raison** : le vendredi parce que les gens rentrent, le début du mois parce que les salaires tombent.
+
+| Morceau | Quand il sert |
+| Jour de la semaine | Presque toujours |
+| Mois ou saison | S’il y a au moins deux années de données |
+| Jour férié, vacances scolaires | Transport, commerce, tourisme |
+| Jours depuis un événement | Dernier achat, dernière révision |
+| Jours écoulés depuis le début | Quand quelque chose grandit lentement |
+
+Attention au mois. Avec une seule année, « novembre » veut dire « novembre 2026 », et rien d’autre. Le modèle prendra une grève pour une loi de la nature.
+
+## Le problème de minuit
+
+Pour une horloge, 23 heures et 1 heure sont voisines. Pour un nombre, elles sont aux deux bouts. De même, décembre touche janvier, et dimanche touche lundi. Trois façons de le dire au modèle.
+
+**Des colonnes de 0 et de 1**, une par heure. Simple et souvent excellent.
+
+**Un regroupement** : pointe ou non. Il demande une connaissance du métier.
+
+**Un cercle**. On place l’heure sur une horloge, et on donne ses deux coordonnées : à quelle hauteur, et à quelle distance à droite. On les calcule avec le sinus et le cosinus.
+
+= Encodage cyclique : Représentation d’une heure ou d’un mois par sa position sur un cercle, pour que la fin touche le début.
+
+\`\`\`python
+import numpy as np
+from sklearn.compose import make_column_transformer
+from sklearn.linear_model import LinearRegression
+from sklearn.model_selection import KFold, cross_val_score
+from sklearn.pipeline import make_pipeline
+from sklearn.preprocessing import OneHotEncoder
+
+for tours in (1, 2):
+    angle = 2 * np.pi * tours * trajets["heure"] / 24
+    trajets[f"sin{tours}"], trajets[f"cos{tours}"] = np.sin(angle), np.cos(angle)
+trajets["pointe"] = trajets["heure"].isin([7, 8, 17, 18]).astype(int)
+
+base = ["km", "pluie", "travaux", "passagers"]
+examens = KFold(5, shuffle=True, random_state=0)
+def erreur(colonnes, mots=()):
+    m = make_pipeline(make_column_transformer(
+        (OneHotEncoder(), list(mots)), remainder="passthrough"),
+        LinearRegression())
+    return -cross_val_score(m, trajets[colonnes + list(mots)], trajets["retard"],
+                            cv=examens, scoring="neg_mean_absolute_error").mean()
+
+print("Heure en nombre        ", round(erreur(base + ["heure"]), 2))
+print("Un cercle              ", round(erreur(base + ["sin1", "cos1"]), 2))
+print("Deux cercles           ", round(erreur(
+    base + ["sin1", "cos1", "sin2", "cos2"]), 2))
+print("Une colonne par heure  ", round(erreur(base, ["heure"]), 2))
+print("Pointe, oui ou non     ", round(erreur(base + ["pointe"]), 2))
+\`\`\`
+
+\`\`\`resultat
+Heure en nombre         2.83
+Un cercle               2.83
+Deux cercles            2.5
+Une colonne par heure   2.27
+Pointe, oui ou non      2.27
+\`\`\`
+
+L’heure en nombre n’aide pas du tout : 2,83. Un seul cercle non plus, car le retard a **deux** bosses par jour, matin et soir. Avec un deuxième cercle, qui tourne deux fois plus vite, le modèle commence à voir. Mais la colonne la plus simple, « pointe », gagne, à égalité avec une colonne par heure.
+
+Retenez la morale : le cercle est élégant, la bonne question est meilleure.
+
+## Compter les jours
+
+« Jours depuis la dernière révision », « jours avant Noël », « âge du compte » : les durées sont souvent plus utiles que les dates elles-mêmes. Une date ne revient jamais. Une durée, si.
+
+!exemple Pour savoir si un client va revenir, « dernier achat : 14 mars 2026 » ne dit rien. « Dernier achat : il y a 291 jours » dit presque tout.
+
+!attention Une durée se compte à partir **du jour de la prévision**, pas à partir d’aujourd’hui. Si l’on calcule l’âge des comptes avec la date du jour pour des ventes d’il y a trois ans, tous les anciens clients ont l’air fidèles.
+
+## Les fuseaux et l’heure d’été
+
+Deux nuits par an, une heure disparaît ou se répète. Si vos données viennent de plusieurs pays, choisissez une heure de référence pour calculer, et l’heure locale pour les habitudes. Un bouchon suit l’heure locale. Un satellite, non.
+
+? On prévoit les ventes avec le mois en nombre, de 1 à 12, dans une régression linéaire. Où est l’erreur ?
+~ Il fallait compter à partir de 0
++ Le modèle croit que décembre vaut douze janviers, et qu’ils sont très éloignés
+~ Le mois n’est jamais utile
+~ Il n’y a pas d’erreur
+> Une colonne par mois, un cercle, ou une saison disent mieux la réalité.
+
+?! Une piscine note l’heure d’entrée de chaque visiteur. Elle veut prévoir le nombre d’entrées par heure. Proposez cinq colonnes tirées de la date et de l’heure. Dites pour chacune si une droite saura l’utiliser.
+> Jour de la semaine, en sept colonnes : oui.
+> Vacances scolaires, oui ou non : oui.
+> Heure, une colonne par heure : oui. En nombre : non, car il y a une bosse l’après-midi.
+> « Mercredi après-midi hors vacances », oui ou non : c’est une interaction, il faut la fabriquer.
+> Température prévue, pas mesurée : oui, si on la connaît la veille.
+
+!scene Klaxon n’a pas de montre. Il connaît pourtant l’heure de la gamelle à deux minutes près, même le jour du changement d’heure. « Il utilise un encodage cyclique », explique Maxence. « Il utilise son ventre », corrige Gontran.
+
+!retenir Une date se découpe en morceaux qui ont une raison d’être. Les heures et les mois tournent en rond. Les durées valent mieux que les dates. Et la bonne question bat la belle formule.
+
+# Les trous | 3
+
+Gontran tient un fichier de ses réparations. Mille lignes, dont certaines sentent l’huile. Dans la colonne des kilomètres, il manque 136 cases. « Tu as oublié ? » demande Maxence. « Non. Quand le car arrive sur une remorque, je n’ai pas envie de regarder le compteur. » Voilà un trou qui parle.
+
+%base
+# python
+%prepare
+import random, math
+from datetime import date, timedelta
+random.seed(2027)
+def ecrire(nom, titre, lignes):
+    with open(nom, "w", encoding="utf-8") as f:
+        f.write(titre + "\\n")
+        for l in lignes: f.write(";".join("" if x is None else str(x) for x in l) + "\\n")
+cars = {"Germaine": 28, "Raoul": 21, "Bernadette": 17, "Tornade": 15, "Pivert": 13, "Citrouille": 11, "Zazie": 9, "Le Grand Bleu": 8, "Mirliton": 6, "Pistache": 5, "Fusée": 3, "Bébé": 1}
+pieces = {"essuie-glace": (45, 9), "ampoule": (30, 9), "plaquettes": (210, 8), "filtre": (70, 8), "pneu": (380, 8), "rétroviseur": (160, 6), "batterie": (290, 6), "courroie": (240, 5), "porte": (420, 5), "chauffage": (510, 4), "freins": (760, 4), "siège": (130, 4), "alternateur": (680, 3), "pompe à eau": (590, 3), "amortisseur": (820, 3), "radiateur": (900, 2), "embrayage": (1900, 2), "injecteur": (1300, 2), "démarreur": (610, 2), "climatisation": (1500, 2), "suspension": (1150, 1.5), "turbo": (2600, 1), "direction": (1700, 1), "échappement": (740, 1), "boîte de vitesses": (4200, .8), "klaxon": (55, .7), "moteur": (6800, .5), "pare-brise": (980, .5), "réservoir": (870, .4), "toit": (1250, .3)}
+noms, poids = list(pieces), [p[1] for p in pieces.values()]
+f = []
+for i in range(1000):
+    j = date(2024, 1, 8) + timedelta(random.randrange(1050)); car = random.choices(list(cars), [2 + a / 6 for a in cars.values()])[0]
+    age = cars[car]; km = round(age * 62 + random.gauss(40, 45)); km = max(8, km); piece = random.choices(noms, poids)[0]
+    remorque = random.random() < .07 + .004 * age; urgence = int(remorque or random.random() < .2); heures = round(max(.3, random.gauss(1.2 + math.log(pieces[piece][0]) / 2.2 - 1.6, .6)), 1)
+    c = pieces[piece][0] * math.exp(random.gauss(0, .2) + .011 * age + (.45 if remorque else 0) + (.18 if urgence and not remorque else 0))
+    frais = round(c * .015 * math.exp(random.gauss(0, .06)), 2)
+    f.append([j, car, age, None if remorque and random.random() < .9 or random.random() < .03 else km, piece, urgence, heures, frais, round(c)])
+for k in (77, 312, 505, 841): f[k][8] *= 100
+f.sort(key=lambda x: x[0])
+ecrire("reparations.csv", "numero;jour;car;age;km;piece;urgence;heures;frais;cout", [[i + 1] + l for i, l in enumerate(f)])
+%fin
+
+## Ouvrir le fichier
+
+\`\`\`python
+import pandas as pd
+
+reparations = pd.read_csv("reparations.csv", sep=";", parse_dates=["jour"])
+print(reparations[["car", "age", "km", "piece", "urgence", "cout"]].head(4))
+print("Trous :", reparations["km"].isna().sum(), "dans la colonne km")
+\`\`\`
+
+\`\`\`resultat
+        car  age      km         piece  urgence  cout
+0  Germaine   28  1690.0    plaquettes        0   286
+1     Zazie    9   636.0     radiateur        0  1243
+2  Mirliton    6   456.0  essuie-glace        0    52
+3  Germaine   28  1897.0     chauffage        0   798
+Trous : 136 dans la colonne km
+\`\`\`
+
+Chaque ligne est une réparation. \`km\` est en centaines de kilomètres, \`cout\` est le prix final en euros. Le fichier contient aussi la date et la durée prévue du travail. Philomène voudrait un devis automatique. Mais la plupart des modèles s’arrêtent net devant une case vide.
+
+## Pourquoi c’est vide ?
+
+C’est la première question, avant toute technique. Il y a trois sortes de trous.
+
+| Sorte | Exemple | Danger |
+| Le pur hasard | Une tache d’huile sur le carnet | Faible |
+| Un trou lié à une autre colonne | On ne note jamais les kilomètres le dimanche | Moyen, le jour l’explique |
+| Un trou qui dit quelque chose | Le car est arrivé sur une remorque | Fort : le vide est une information |
+
+Vérifions la confidence de Gontran. Comparons chaque réparation au prix habituel de la même pièce.
+
+\`\`\`python
+habituel = reparations.groupby("piece")["cout"].transform("median")
+reparations["ratio"] = reparations["cout"] / habituel
+bilan = reparations.groupby(reparations["km"].isna())["ratio"]
+print(bilan.agg(["size", "median"]).round(2))
+\`\`\`
+
+\`\`\`resultat
+       size  median
+km
+False   864    0.97
+True    136    1.37
+\`\`\`
+
+Quand les kilomètres manquent, la réparation coûte 37 % de plus que d’habitude pour la même pièce. Le trou annonce la remorque, donc l’urgence, donc la facture. **Supprimer ces lignes, ce serait jeter les plus chères.**
+
+= Valeur manquante : Case vide dans les données. Son absence peut être un hasard ou une information.
+
+## Trois façons de réagir
+
+**1. Retirer les lignes.** Simple, et souvent dangereux. On perd ici 136 réparations, et pas n’importe lesquelles. De plus, demain, un car arrivera sans kilomètres : il faudra bien répondre quelque chose.
+
+**2. Remplir.** On met une valeur raisonnable, souvent la médiane.
+
+= Imputation : Remplacement d’une case vide par une valeur raisonnable, comme la médiane de la colonne.
+
+**3. Remplir et le dire.** On met la médiane, **et** on ajoute une colonne « c’était vide : oui ou non ». Le modèle garde l’information du trou. C’est presque toujours le meilleur choix.
+
+\`\`\`python
+from sklearn.impute import SimpleImputer
+
+remplisseur = SimpleImputer(strategy="median", add_indicator=True)
+rempli = remplisseur.fit_transform(reparations[["age", "km"]])
+exemple = pd.DataFrame(rempli, columns=["age", "km", "km_vide"])
+print("Médiane utilisée :", remplisseur.statistics_[1])
+print(exemple[reparations["km"].isna()].head(3))
+\`\`\`
+
+\`\`\`resultat
+Médiane utilisée : 824.0
+     age     km  km_vide
+16  17.0  824.0      1.0
+26  11.0  824.0      1.0
+29  13.0  824.0      1.0
+\`\`\`
+
+## Ce qu’il ne faut pas faire
+
+- **Mettre zéro.** Un car de zéro kilomètre sort de l’usine. Celui-ci sort du fossé.
+- **Mettre −1 ou 999.** Une régression les prendra pour de vrais nombres.
+- **Calculer la médiane sur tout le fichier avant de couper.** C’est une petite fuite. Dans une chaîne, l’imputation se fait sur l’entraînement seulement.
+- **Remplir la cible.** Une ligne sans réponse ne sert pas à apprendre. On l’enlève.
+
+## Des méthodes plus fines
+
+| Méthode | Idée | Quand |
+| Médiane ou valeur la plus fréquente | La même valeur pour tous | Pour commencer |
+| Médiane par groupe | Les kilomètres du même car | Quand un groupe explique bien |
+| Voisins, \`KNNImputer\` | Les lignes les plus semblables | Peu de trous, colonnes liées |
+| Laisser vide | Certains modèles, comme le boosting, s’en sortent seuls | Quand le modèle le permet |
+
+Ici, les kilomètres d’un car se devinent très bien : ce sont ceux de sa dernière réparation, plus un peu. La meilleure imputation est souvent **une phrase de bon sens**.
+
+!attention Un vide peut aussi être une vraie réponse. « Date de départ de l’entreprise » est vide pour ceux qui travaillent encore. Remplir cette case, c’est licencier tout le monde.
+
+? Dans une enquête, la case « revenu » est surtout vide chez les gens très riches. Vous remplissez avec la médiane. Que se passe-t-il ?
+~ Rien, la médiane est toujours juste
++ Les riches deviennent moyens, et le modèle se trompe sur eux
+~ Le modèle refuse de fonctionner
+~ Les pauvres deviennent riches
+> Le trou n’est pas dû au hasard. On ajoute au moins une colonne « revenu non déclaré ».
+
+?! Un cabinet dentaire a trois colonnes trouées : téléphone (2 % de vides), date du dernier détartrage (40 %), allergies (75 %). Pour chacune, imaginez pourquoi c’est vide et proposez un traitement.
+> Téléphone : un oubli, sans doute au hasard. Il ne sert pas à prévoir : on ne remplit rien, on le demande.
+> Dernier détartrage : probablement jamais fait, ou fait ailleurs. On crée « jamais fait ici : oui ou non », et une durée remplie par une valeur neutre.
+> Allergies : vide veut dire « aucune » ou « pas demandé ». C’est très différent, et dangereux. On demande au cabinet, et on corrige le formulaire avec trois choix : aucune, oui, pas demandé.
+> Un modèle ne doit jamais décider seul que « vide » veut dire « aucune allergie ».
+
+!scene « Dorénavant, dit Philomène, tu notes les kilomètres, même sur la remorque. » Gontran proteste. Puis il propose un compromis : il notera « remorque ». Maxence l’embrasse presque. C’est exactement la colonne qui manquait.
+
+!retenir Avant de remplir un trou, demandez pourquoi il est là. Le plus sûr : remplir avec une valeur raisonnable et ajouter une colonne qui dit « c’était vide ». Un silence est souvent une réponse.
+
+# Valeurs extrêmes et grandeurs qui s’étirent | 3
+
+« Un rétroviseur à 24 600 euros ? » Philomène s’est levée. Gontran relit la ligne, calmement. « Virgule. » C’était 246,00. Le même jour, une boîte de vitesses affiche 8 333 euros. « Virgule ? » Gontran secoue la tête, tristement. « Non. Celle-là, c’est vraiment Pistache. »
+
+## L’erreur et l’exception
+
+Une valeur extrême est l’une des deux :
+
+- une **erreur** : faute de frappe, unité oubliée, capteur cassé. On la corrige ou on l’enlève ;
+- une **exception** : rare, mais vraie. On la garde. C’est souvent la plus importante.
+
+= Valeur extrême : Valeur très éloignée des autres. Elle peut être une erreur ou une vraie exception. En anglais, « outlier ».
+
+La machine ne sait pas faire la différence. Vous, oui, en regardant.
+
+\`\`\`python
+import pandas as pd
+
+reparations = pd.read_csv("reparations.csv", sep=";", parse_dates=["jour"])
+habituel = reparations.groupby("piece")["cout"].transform("median")
+reparations["ratio"] = (reparations["cout"] / habituel).round(1)
+print(reparations.nlargest(7, "ratio")[["car", "piece", "cout", "ratio"]])
+\`\`\`
+
+\`\`\`resultat
+            car         piece    cout  ratio
+779    Germaine   rétroviseur   24600  123.3
+142  Citrouille  essuie-glace    5800  105.5
+382       Zazie   rétroviseur   20900  104.8
+499  Bernadette     direction  164500   84.5
+120    Germaine          pneu    1558    3.1
+203       Raoul    suspension    3014    2.5
+315     Tornade   amortisseur    2203    2.3
+\`\`\`
+
+Comparer au **prix habituel de la même pièce** est beaucoup plus malin que de regarder le prix seul. Les quatre premières coûtent cent fois trop cher : la virgule a disparu. Notez l’essuie-glace à 5 800 €. Dans la liste des prix, il se cachait parmi les vraies grosses factures. Le ratio l’a dénoncé.
+
+Ensuite, on tombe à 3,1. Ce sont de vraies réparations chères. On n’y touche pas.
+
+\`\`\`python
+erreur = reparations["ratio"] > 20
+reparations.loc[erreur, "cout"] = reparations.loc[erreur, "cout"] / 100
+print("Corrigées :", erreur.sum())
+print("Coût moyen :", round(reparations["cout"].mean()), "€")
+reparations.drop(columns="ratio").to_csv("propre.csv", sep=";", index=False)
+\`\`\`
+
+\`\`\`resultat
+Corrigées : 4
+Coût moyen : 596 €
+\`\`\`
+
+Quatre lignes sur mille faisaient passer le coût moyen de 596 à 810 €. Voilà pourquoi une moyenne ne se regarde jamais seule.
+
+## Des grandeurs qui s’étirent
+
+Même propres, les prix ne se répartissent pas sagement. Beaucoup de petites factures, quelques très grandes. Les salaires, les villes, les ventes, les durées font pareil.
+
+Dans ce monde, les écarts se comprennent mieux **en pourcentage**. Se tromper de 50 € sur une ampoule est grave. Sur un moteur, c’est un pourboire. Le **logarithme** traduit cela : il transforme « multiplié par 10 » en « plus 1 ».
+
+= Logarithme : Opération qui transforme les multiplications en additions. Avec le logarithme en base 10, 10 devient 1, 100 devient 2, 1 000 devient 3.
+
+\`\`\`python
+import numpy as np
+import matplotlib.pyplot as plt
+
+fig, axes = plt.subplots(1, 2, figsize=(8.2, 3.3))
+axes[0].hist(reparations["cout"], bins=40, color="#0b6fae")
+axes[0].set_title("En euros : tout est tassé à gauche")
+axes[0].set_xlabel("Coût, en euros")
+axes[1].hist(np.log10(reparations["cout"]), bins=30, color="#0b6fae")
+axes[1].set_title("Après le logarithme : on respire")
+axes[1].set_xticks([1.5, 2, 2.5, 3, 3.5],
+                   ["32 €", "100 €", "316 €", "1 000 €", "3 162 €"])
+axes[1].set_xlabel("Coût, échelle étirée")
+axes[0].set_ylabel("Nombre de réparations")
+plt.show()
+\`\`\`
+
+\`\`\`figure
+ia5/etire
+Les mêmes mille réparations. À droite, chaque pas multiplie le prix par environ trois.
+\`\`\`
+
+## Prévoir le logarithme, répondre en euros
+
+\`TransformedTargetRegressor\` fait l’aller et le retour. Le modèle apprend en logarithme, et répond en euros.
+
+\`\`\`python
+from sklearn.compose import TransformedTargetRegressor, make_column_transformer
+from sklearn.impute import SimpleImputer
+from sklearn.linear_model import Ridge
+from sklearn.model_selection import KFold, cross_val_predict
+from sklearn.pipeline import make_pipeline
+from sklearn.preprocessing import OneHotEncoder, StandardScaler
+
+nombres = ["age", "km", "urgence", "heures"]
+chaine = make_pipeline(
+    make_column_transformer(
+        (OneHotEncoder(handle_unknown="ignore"), ["piece"]),
+        (make_pipeline(SimpleImputer(strategy="median", add_indicator=True),
+                       StandardScaler()), nombres)),
+    Ridge(0.1))
+en_log = TransformedTargetRegressor(chaine, func=np.log, inverse_func=np.exp)
+X, y = reparations[nombres + ["piece"]], reparations["cout"]
+examens = KFold(5, shuffle=True, random_state=0)
+for nom, m in (("Directement en euros", chaine), ("En logarithme", en_log)):
+    ecart = (cross_val_predict(m, X, y, cv=examens) - y).abs()
+    print(f"{nom:21} {ecart.mean():.0f} € en moyenne, "
+          f"{100 * (ecart / y).median():.0f} % au milieu")
+\`\`\`
+
+\`\`\`resultat
+Directement en euros  136 € en moyenne, 25 % au milieu
+En logarithme         106 € en moyenne, 14 % au milieu
+\`\`\`
+
+Le premier nombre est l’erreur moyenne. Le second est l’erreur du milieu, en part du prix : une fois sur deux, on se trompe de moins. Il passe de 25 % à 14 %, sans nouvelle donnée. Le modèle ne sacrifie plus les ampoules pour plaire aux moteurs. \`Ridge\` est une cousine de la régression linéaire, présentée dans quelques chapitres.
+
+| Grandeur | Le logarithme aide ? |
+| Prix, revenus, populations | Oui, presque toujours |
+| Durées d’attente | Souvent |
+| Températures, notes sur 20 | Non |
+| Valeurs avec des zéros | On utilise le logarithme de « valeur + 1 » |
+
+!attention Une prévision faite en logarithme vise le milieu, pas la moyenne. Si on additionne mille devis pour faire un budget, le total sera un peu trop bas. On le corrige, ou on revient aux euros pour les budgets.
+
+? On trouve un client de 212 ans dans le fichier. Que faire ?
+~ Le garder, c’est une exception intéressante
++ Chercher la vraie valeur, et sinon traiter la case comme vide
+~ Le remplacer par 21
+~ Supprimer la colonne âge
+> C’est forcément une erreur. 21 ou 22 est possible, mais on ne devine pas l’état civil des gens.
+
+?! Des appartements : 180, 210, 240, 265, 300 et 2 900 milliers d’euros. Calculez la moyenne et la médiane. Quelles questions posez-vous sur le dernier ? Et s’il est vrai, que faites-vous ?
+> Moyenne : 4 095 / 6, soit environ 683. Médiane : (240 + 265) / 2, soit 252,5.
+> Questions : une virgule a-t-elle disparu, 290,0 ? Est-ce un immeuble entier ? Une surface de 600 m² ?
+> S’il est vrai : soit on le garde et on travaille en logarithme, soit on fait un modèle pour les appartements ordinaires, en disant clairement que les grands domaines n’en font pas partie.
+
+!scene Philomène garde la facture de 164 500 euros dans un cadre. En dessous, elle a écrit : « La virgule la plus chère de l’histoire de la maison. » Gontran trouve cela injuste. « Elle n’a rien coûté, puisqu’elle n’était pas là. »
+
+!retenir Une valeur extrême est une erreur ou une exception : on enquête, on corrige l’une, on respecte l’autre. Pour les prix, les revenus et les tailles, le logarithme remet de l’ordre.
+
+# Quand une colonne a trop de mots | 3
+
+Gontran utilise vingt-neuf noms de pièces. Certains reviennent chaque semaine. Le pare-brise, une fois en trois ans, et on en parle encore. Une colonne de 0 et de 1 par pièce, d’accord. Mais que faire avec cinq mille codes postaux, ou vingt mille produits ?
+
+## Le problème des mots rares
+
+\`\`\`python
+import pandas as pd
+
+reparations = pd.read_csv("reparations.csv", sep=";")
+compte = reparations["piece"].value_counts()
+print("Pièces différentes :", len(compte))
+print("Vues plus de 50 fois :", (compte > 50).sum())
+print("Vues moins de 10 fois :", (compte < 10).sum())
+print(compte.tail(5))
+\`\`\`
+
+\`\`\`resultat
+Pièces différentes : 29
+Vues plus de 50 fois : 7
+Vues moins de 10 fois : 7
+piece
+direction            8
+boîte de vitesses    6
+réservoir            4
+toit                 2
+pare-brise           1
+Name: count, dtype: int64
+\`\`\`
+
+Que peut-on apprendre d’une pièce vue une seule fois ? Presque rien. Son poids serait décidé par une seule facture. C’est la porte ouverte à la récitation.
+
+= Cardinalité : Nombre de valeurs différentes dans une colonne. « Oui ou non » : deux. Un code postal : des milliers.
+
+## Quatre solutions
+
+**1. Regrouper les rares.** Tout ce qui apparaît moins de vingt fois devient « autre ». Une option le fait toute seule.
+
+\`\`\`python
+from sklearn.preprocessing import OneHotEncoder
+
+codeur = OneHotEncoder(min_frequency=20, handle_unknown="infrequent_if_exist",
+                       sparse_output=False)
+tableau = codeur.fit_transform(reparations[["piece"]])
+print("Colonnes :", tableau.shape[1])
+print("La dernière :", codeur.get_feature_names_out()[-1])
+\`\`\`
+
+\`\`\`resultat
+Colonnes : 20
+La dernière : piece_infrequent_sklearn
+\`\`\`
+
+**2. Utiliser une famille.** Gontran range spontanément : carrosserie, électricité, moteur, freins. Six familles au lieu de vingt-neuf pièces. Cela demande dix minutes avec lui, et c’est souvent la meilleure solution.
+
+**3. Remplacer le mot par ce qu’il signifie.** Pour une commune : sa population, sa distance. Pour une pièce : son prix catalogue.
+
+**4. Remplacer le mot par la moyenne de la cible.** « Embrayage » devient « 2 300 € », le coût moyen des embrayages passés. Une seule colonne, très puissante.
+
+= Encodage par la cible : Remplacement d’une catégorie par la moyenne de la cible pour cette catégorie, calculée avec précaution.
+
+## Le piège de la quatrième
+
+Prenons une pièce vue **une seule fois** : le pare-brise, 1 283 €. Sa moyenne est… 1 283 €. On vient d’écrire la réponse dans les indices. C’est une fuite, discrète et redoutable.
+
+\`TargetEncoder\` l’évite de deux façons :
+
+- il calcule la moyenne avec **les autres** lignes, par une petite validation croisée interne ;
+- il **ramène vers la moyenne générale** les catégories rares, car on leur fait moins confiance.
+
+\`\`\`python
+from sklearn.preprocessing import TargetEncoder
+import numpy as np
+
+habituel = reparations.groupby("piece")["cout"].transform("median")
+propre = reparations[reparations["cout"] < 20 * habituel]
+codeur = TargetEncoder(smooth=1, random_state=0)
+codeur.fit(propre[["piece"]], np.log(propre["cout"]))
+lu = pd.Series(np.exp(codeur.encodings_[0]).round(), codeur.categories_[0])
+vrai = propre.groupby("piece")["cout"].median()
+choix = ["ampoule", "plaquettes", "embrayage", "toit", "pare-brise"]
+print(pd.DataFrame({"fois": propre["piece"].value_counts(), "médiane": vrai,
+                    "code": lu}).loc[choix].round())
+\`\`\`
+
+\`\`\`resultat
+            fois  médiane    code
+ampoule       81     39.0    39.0
+plaquettes    83    267.0   265.0
+embrayage     24   2299.0  2121.0
+toit           2   2217.0  1142.0
+pare-brise     1   1283.0   628.0
+\`\`\`
+
+Pour les pièces fréquentes, le code ressemble à la médiane. Pour le pare-brise, vu une fois, il est tiré de moitié vers le bas, vers le prix d’une réparation ordinaire. L’encodeur dit : « Une seule fois ? Je me méfie. » Le réglage \`smooth\` fixe cette méfiance : plus il est grand, plus les pièces rares sont ramenées vers la moyenne.
+
+## Comparer
+
+%barres Erreur moyenne du devis, en euros : Une colonne par pièce 107 > Pièces rares regroupées sous « autre » 189 > Encodage par la cible 110 > Pièces numérotées de 1 à 29 352
+
+Numéroter les pièces est une catastrophe : 352 €. Regrouper toutes les rares sous « autre » n’est pas brillant non plus, ici. Car les rares sont justement les chères : un moteur et un toit ne vont pas ensemble. Avec une trentaine de pièces et mille lignes, une colonne par pièce reste le meilleur choix. Avec vingt mille produits, ce serait l’encodage par la cible.
+
+| Nombre de mots | Premier essai |
+| Moins de 15 | Une colonne par mot |
+| 15 à 100 | Une colonne par mot, les très rares regroupés avec bon sens |
+| Des centaines ou plus | Familles du métier, puis encodage par la cible |
+| Presque autant que de lignes | C’est un identifiant : on l’enlève |
+
+? Une colonne « numéro de série » a 9 990 valeurs pour 10 000 lignes. Que faire ?
+~ Un encodage par la cible
+~ 9 990 colonnes de 0 et de 1
++ La retirer, ou en tirer un sens, comme l’année de fabrication
+~ La mettre à l’échelle
+> Presque chaque valeur est unique : le modèle ne peut que la réciter.
+
+?! Une boutique vend 8 000 articles. Elle veut prévoir les retours. Proposez un plan pour la colonne « article ». Que se passe-t-il pour un article nouveau, arrivé ce matin ?
+> Familles : pantalon, robe, chaussure, etc. Une colonne par famille.
+> Ce que l’article signifie : prix, matière, coupe, marque, présence d’un guide des tailles.
+> Encodage par la cible pour l’article, afin de saisir « celui-ci taille petit ».
+> Article nouveau : l’encodage par la cible donne la moyenne générale. Les familles et la matière donnent mieux. Un nouveau pantalon ressemble à un pantalon.
+
+!scene Maxence demande à Gontran de ranger ses vingt-neuf pièces en familles. Il en fait trois : « Celles que je répare », « celles que je change » et « celles qui me font pleurer ». L’erreur baisse encore.
+
+!retenir Trop de mots, trop peu d’exemples par mot. On regroupe avec le métier, on remplace le mot par son sens, ou on utilise l’encodage par la cible, qui se méfie des rares. Jamais de numéros au hasard.
+
+# La fuite, sous toutes ses formes | 3
+
+Le devis automatique est presque prêt. Un soir, Maxence ajoute une colonne, et l’erreur s’effondre. Il appelle Philomène. Elle arrive en pantoufles. « Quelle colonne ? — Les frais de la banque. » Silence. « Ceux que la banque prend quand la facture est **payée** ? » Elle retourne se coucher.
+
+## La fuite évidente
+
+\`\`\`python
+import numpy as np
+import pandas as pd
+from sklearn.compose import make_column_transformer
+from sklearn.impute import SimpleImputer
+from sklearn.linear_model import Ridge
+from sklearn.model_selection import KFold, cross_val_predict
+from sklearn.pipeline import make_pipeline
+from sklearn.preprocessing import OneHotEncoder, StandardScaler
+
+reparations = pd.read_csv("reparations.csv", sep=";")
+habituel = reparations.groupby("piece")["cout"].transform("median")
+propre = reparations[reparations["cout"] < 20 * habituel]
+examens = KFold(5, shuffle=True, random_state=0)
+
+def erreur(nombres):
+    m = make_pipeline(make_column_transformer(
+        (OneHotEncoder(handle_unknown="ignore"), ["piece"]),
+        (make_pipeline(SimpleImputer(strategy="median"),
+                       StandardScaler()), nombres)), Ridge(0.1))
+    p = cross_val_predict(m, propre[nombres + ["piece"]], propre["cout"],
+                          cv=examens)
+    return round(abs(p - propre["cout"]).mean())
+
+honnete = ["age", "km", "urgence", "heures"]
+print("Sans les frais :", erreur(honnete), "€ d'erreur")
+print("Avec les frais :", erreur(honnete + ["frais"]), "€ d'erreur")
+print("Lien entre frais et coût :",
+      round(propre["frais"].corr(propre["cout"]), 3))
+\`\`\`
+
+\`\`\`resultat
+Sans les frais : 141 € d'erreur
+Avec les frais : 31 € d'erreur
+Lien entre frais et coût : 0.996
+\`\`\`
+
+La banque prend environ 1,5 % de chaque facture. Connaître les frais, c’est connaître le prix. Une colonne qui explique **presque tout** n’est pas une chance. C’est une question à poser : « Quand cette case est-elle remplie ? »
+
+## Quatre fuites qui se cachent mieux
+
+| Fuite | Comment elle arrive | Comment l’éviter |
+| Colonne du futur | Remplie après l’événement | Demander quand chaque case est écrite |
+| Préparation avant la coupe | Médiane, échelle ou choix des colonnes sur tout le fichier | Tout mettre dans la chaîne |
+| Même personne des deux côtés | Plusieurs lignes par client ou par car | Couper par groupe |
+| Futur dans l’entraînement | Coupe au hasard pour des données datées | Couper dans le temps |
+
+## La fuite la plus surprenante
+
+Voici une expérience célèbre. Prenons 100 personnes, 2 000 colonnes de **pur hasard**, et une réponse tirée **à pile ou face**. Il n’y a rien à apprendre. Un modèle honnête doit avoir raison une fois sur deux.
+
+\`\`\`python
+from sklearn.feature_selection import SelectKBest
+from sklearn.linear_model import LogisticRegression
+from sklearn.model_selection import cross_val_score
+
+de = np.random.default_rng(3)
+hasard = pd.DataFrame(de.normal(size=(100, 2000)))
+pile = de.integers(0, 2, 100)
+
+choisies = SelectKBest(k=20).fit_transform(hasard, pile)
+triche = cross_val_score(LogisticRegression(), choisies, pile, cv=5)
+dedans = make_pipeline(SelectKBest(k=20), LogisticRegression())
+honnete = cross_val_score(dedans, hasard, pile, cv=5)
+print("Colonnes choisies avant la coupe  :", f"{triche.mean():.0%}")
+print("Colonnes choisies à chaque examen :", f"{honnete.mean():.0%}")
+\`\`\`
+
+\`\`\`resultat
+Colonnes choisies avant la coupe  : 85%
+Colonnes choisies à chaque examen : 47%
+\`\`\`
+
+Relisez le premier nombre. Un modèle qui devine du pile ou face 85 fois sur 100 ! L’erreur est minuscule : on a choisi les vingt « meilleures » colonnes en regardant **toutes** les réponses, y compris celles de l’examen. Parmi 2 000 colonnes, vingt ressemblent toujours un peu à la réponse, par hasard.
+
+Des articles scientifiques sont tombés dans ce piège. Ils ont annoncé des tests merveilleux que personne n’a jamais pu refaire.
+
+!retenir [La règle d’or] Toute étape qui **regarde les réponses**, ou qui **calcule quelque chose** sur les données, vit dans la chaîne.
+
+## Couper par groupe
+
+Si le même car apparaît cent fois, le modèle peut apprendre « Germaine coûte cher » au lieu d’apprendre « les vieux cars coûtent cher ». Tout va bien, jusqu’à l’achat d’un nouveau car. Pour savoir ce que vaudra le modèle sur un **car inconnu**, on utilise \`GroupKFold\` : toutes les réparations d’un même car restent ensemble.
+
+= Coupe par groupe : Coupe où toutes les lignes d’une même personne ou d’un même objet restent du même côté.
+
+La bonne coupe dépend de la question. « Combien coûtera la prochaine réparation de Germaine ? » : elle peut être des deux côtés. « Combien coûtera un car que nous allons acheter ? » : non.
+
+## La liste de contrôle
+
+1. Une note trop belle ? Je cherche la fuite avant de fêter.
+2. Chaque colonne : qui l’écrit, et quand ?
+3. Mes préparations sont-elles toutes dans la chaîne ?
+4. Une même personne est-elle des deux côtés ?
+5. Mes données ont-elles une date ? Alors je coupe dans le temps.
+6. Une seule colonne fait-elle presque tout le travail ? Je l’enlève pour voir.
+
+? Un modèle qui repère une maladie sur des radios a 99 % de réussite. On découvre que les malades viennent tous d’un hôpital, dont les images ont un petit logo. Qu’a appris le modèle ?
+~ La maladie
++ Le logo
+~ Rien du tout
+~ La médecine
+> C’est une fuite par l’image. Dans un autre hôpital, il ne vaut plus rien.
+
+?! Une compagnie veut prévoir l’accident dans l’année. Colonnes : âge du conducteur, bonus au 1er janvier, puissance, nombre d’appels à l’assistance dans l’année, bonus au 31 décembre, couleur, commune. Trouvez les fuites et expliquez-les à un enfant.
+> Appels à l’assistance **dans l’année** : on appelle quand on a un accident.
+> Bonus au 31 décembre : il baisse après un accident.
+> Pour un enfant : « Tu dois deviner ce qu’il y a dans le paquet. Si le papier est déjà ouvert, ce n’est plus deviner. »
+
+!scene Le lendemain, Maxence affiche au-dessus de son écran : « Quand cette case est-elle écrite ? » Ursule ajoute en dessous : « Et par qui ? » Philomène ajoute : « Et pas après 22 heures. »
+
+!retenir Une note trop belle est une alarme. Futur, préparation avant la coupe, groupes mélangés, temps mélangé : les fuites se cachent bien. La chaîne et la bonne coupe en arrêtent presque toutes.
+
+# Choisir les colonnes | 3
+
+« Mettez tout, il se débrouillera ! » disait le cousin de Maxence. Maxence a donc mis la phase de la lune, la pointure de Séraphin et le prix du beurre. Le modèle s’est débrouillé, en effet. Il a trouvé que le beurre retarde les cars.
+
+%base
+# python
+%prepare
+import random, math
+from datetime import date, timedelta
+random.seed(1998)
+def ecrire(nom, titre, lignes):
+    with open(nom, "w", encoding="utf-8") as f:
+        f.write(titre + "\\n")
+        for l in lignes: f.write(";".join("" if x is None else str(x) for x in l) + "\\n")
+def borne(x, a, b): return max(a, min(b, x))
+villes = {"Luxembourg": 62, "Ettelbruck": 24, "Arlon": 47, "Trèves": 78, "Vianden": 31, "Bastogne": 21}
+t = []
+for i in range(720):
+    j = date(2026, 1, 5) + timedelta(random.randrange(330))
+    while j.weekday() == 6: j += timedelta(1)
+    v = random.choice(list(villes)); h = random.choice([6, 7, 7, 8, 8, 10, 12, 14, 16, 17, 17, 18, 20])
+    p = round(max(0, random.gauss(-1, 4)), 1); tr = int(random.random() < (.3 if v in ("Luxembourg", "Trèves") else .12))
+    pointe = h in (7, 8, 17, 18)
+    n = round(borne(random.gauss(34 if pointe else 20, 8), 2, 55))
+    r = -2 + .055 * villes[v] + 4 * tr + .3 * p + (5 if pointe else 0) + (7 if pointe and v == "Luxembourg" else 0) + (.7 * p if tr else 0) + .07 * n + (2 if j.weekday() == 4 else 0) + random.gauss(0, 2.4)
+    t.append([j, v, h, villes[v], p, tr, n, max(0, round(r))])
+t.sort(key=lambda x: (x[0], x[2]))
+ecrire("trajets.csv", "numero;jour;ville;heure;km;pluie;travaux;passagers;retard", [[i + 1] + l for i, l in enumerate(t)])
+%fin
+
+## Trop de colonnes, l’expérience
+
+Prenons 150 trajets, comme une petite entreprise après deux mois. On garde nos cinq bons indices, et on ajoute des colonnes de pur hasard. Puis on mesure l’erreur sur les 570 autres trajets.
+
+\`\`\`python
+import numpy as np
+import pandas as pd
+from sklearn.linear_model import LinearRegression
+from sklearn.pipeline import make_pipeline
+from sklearn.preprocessing import StandardScaler
+
+trajets = pd.read_csv("trajets.csv", sep=";", parse_dates=["jour"])
+trajets["pointe"] = trajets["heure"].isin([7, 8, 17, 18]).astype(int)
+bons = ["km", "pluie", "travaux", "passagers", "pointe"]
+de = np.random.default_rng(0)
+bruit = pd.DataFrame(de.normal(size=(720, 120)),
+                     columns=[f"bruit{i}" for i in range(120)])
+tout = pd.concat([trajets[bons], bruit], axis=1)
+petit = trajets.sample(150, random_state=1).index
+autres = trajets.index.difference(petit)
+
+def essai(modele, colonnes):
+    m = make_pipeline(StandardScaler(), modele)
+    m.fit(tout.loc[petit, colonnes], trajets.loc[petit, "retard"])
+    return [round((m.predict(tout.loc[i, colonnes])
+                   - trajets.loc[i, "retard"]).abs().mean(), 2)
+            for i in (petit, autres)]
+
+for n in (0, 20, 60, 120):
+    vus, neufs = essai(LinearRegression(), bons + list(bruit.columns[:n]))
+    print(f"{n:3} colonnes inutiles : vus {vus}, neufs {neufs}")
+\`\`\`
+
+\`\`\`resultat
+  0 colonnes inutiles : vus 2.29, neufs 2.25
+ 20 colonnes inutiles : vus 2.09, neufs 2.5
+ 60 colonnes inutiles : vus 1.87, neufs 2.88
+120 colonnes inutiles : vus 1.06, neufs 5.5
+\`\`\`
+
+Avec 120 colonnes inutiles, l’erreur sur les cas vus tombe à une minute. Quel succès ! Et sur les trajets nouveaux, elle monte à 5,5 minutes, pire qu’Ursule et ses 4 minutes. Le modèle a trouvé du sens dans le hasard, parce qu’on lui a donné assez de hasard pour en trouver.
+
+= Fléau de la dimension : Difficulté qui grandit avec le nombre de colonnes : les exemples deviennent rares et éloignés les uns des autres.
+
+## Tous ne souffrent pas pareil
+
+| Modèle | Avec 60 colonnes inutiles et peu de lignes |
+| Régression linéaire | Souffre beaucoup |
+| Voisins | Souffrent beaucoup |
+| Forêt, boosting | Résistent assez bien, sans être immunisés |
+| Régression freinée | Résiste bien, c’est le prochain chapitre |
+
+## Trier, du plus simple au plus savant
+
+**1. Le bon sens.** On enlève les identifiants, les colonnes constantes, les fuites, les colonnes presque toujours vides.
+
+**2. Les jumelles.** Deux colonnes liées à plus de 0,95 disent la même chose. On garde la plus claire.
+
+**3. Le tri une par une.** On mesure le lien de chaque colonne avec la cible, et on garde les meilleures : \`SelectKBest\`. Rapide, mais aveugle aux interactions.
+
+**4. L’une après l’autre.** On part de zéro. On ajoute la colonne qui aide le plus, puis la suivante, et on s’arrête quand plus rien n’aide.
+
+\`\`\`python
+from sklearn.model_selection import KFold, cross_val_score
+
+examens = KFold(5, shuffle=True, random_state=0)
+X, y = trajets, trajets["retard"]
+reste, gardees, avant = bons + ["heure", "numero"], [], 99
+while reste:
+    notes = {c: -cross_val_score(LinearRegression(), X[gardees + [c]], y,
+                                 cv=examens, scoring="neg_mean_absolute_error"
+                                 ).mean() for c in reste}
+    c = min(notes, key=notes.get)
+    if avant - notes[c] < 0.02:
+        break
+    gardees.append(c)
+    reste.remove(c)
+    avant = notes[c]
+    print(f"+ {c:10} erreur {avant:.2f}")
+print("Refusées :", reste)
+\`\`\`
+
+\`\`\`resultat
++ pointe     erreur 3.20
++ travaux    erreur 2.68
++ km         erreur 2.39
++ pluie      erreur 2.33
++ passagers  erreur 2.27
+Refusées : ['heure', 'numero']
+\`\`\`
+
+La pointe arrive la première. Le numéro de ligne et l’heure en nombre restent dehors. scikit-learn propose cette méthode toute faite, avec \`SequentialFeatureSelector\`. Nous l’avons écrite à la main pour voir ce qu’elle fait.
+
+!attention Ces tris regardent les réponses. Ils doivent donc vivre dans la chaîne, ou se faire dans l’entraînement seulement. Vous avez vu ce que donne le contraire.
+
+## Pourquoi peu de colonnes, c’est bien
+
+- Le modèle résiste mieux au hasard.
+- On l’explique plus facilement.
+- Il y a moins de données à collecter, à protéger et à réparer.
+- Quand une source tombe en panne, on perd moins.
+
+Le règlement européen sur les données personnelles demande d’ailleurs de ne garder que ce qui est **nécessaire**. Une colonne qui n’aide pas n’a rien à faire dans un fichier de clients.
+
+? Deux colonnes : « durée en minutes » et « durée en heures ». Que faire ?
+~ Garder les deux, le modèle choisira
++ En garder une
+~ En faire la somme
+~ Les supprimer toutes les deux
+> Elles disent exactement la même chose. Avec une régression, les poids deviendraient même absurdes.
+
+?! Vous avez 80 clients et 200 colonnes. Votre directeur veut « un modèle avec tout ». Donnez-lui trois arguments simples et une proposition.
+> Avec plus de colonnes que de clients, on trouve toujours un rapport entre n’importe quoi et n’importe quoi.
+> La note sera excellente sur ces 80 clients, et mauvaise sur le quatre-vingt-unième.
+> Chaque colonne a un coût : collecte, protection, erreurs.
+> Proposition : choisir ensemble les huit colonnes qui ont une raison d’agir, faire un modèle simple, et récolter plus de clients.
+
+!scene Maxence retire le prix du beurre. « Dommage, dit Ursule, j’aimais bien. » Il retire aussi la pointure de Séraphin. L’erreur ne bouge pas. « Mes pieds n’y sont pour rien », dit Séraphin, soulagé.
+
+!retenir Chaque colonne inutile est une occasion de se tromper avec assurance. On enlève les fausses, les jumelles et les inutiles. Moins de colonnes, plus de raisons.
+
+# Freiner un modèle | 3
+
+Séraphin a deux pédales. L’accélérateur, tout le monde le trouve. Le frein, on l’apprend après le premier virage. Les modèles aussi ont un frein. Il les empêche de croire trop vite à ce qu’ils voient. Curieusement, un modèle freiné arrive souvent plus loin.
+
+## Des poids qui s’emballent
+
+Quand il y a beaucoup de colonnes et peu de lignes, une régression distribue des poids énormes : +14 ici, −13 là. Ils se compensent sur les données vues. Sur un cas nouveau, ils partent dans tous les sens.
+
+L’idée du frein est simple. On ne demande plus seulement « trompe-toi le moins possible ». On demande : « **trompe-toi peu, avec de petits poids** ». Chaque poids doit se justifier.
+
+= Régularisation : Ajout d’un frein pendant l’apprentissage, qui pousse le modèle à garder de petits poids et à rester simple.
+
+Il existe deux freins célèbres.
+
+| Nom | Ce qu’il punit | Effet |
+| **Ridge** | Le carré des poids | Tous les poids rapetissent, aucun ne disparaît |
+| **Lasso** | La taille des poids | Les poids inutiles tombent **exactement à zéro** |
+
+Ridge partage. Lasso trie. Et un troisième, ElasticNet, mélange les deux.
+
+## Essayer sur le tableau trop large
+
+Reprenons nos 150 trajets, avec cinq bons indices et 120 colonnes de hasard. Sans frein, l’erreur était montée à 5,5 minutes.
+
+\`\`\`python
+import numpy as np
+import pandas as pd
+from sklearn.linear_model import Lasso, LinearRegression, Ridge
+from sklearn.pipeline import make_pipeline
+from sklearn.preprocessing import StandardScaler
+
+trajets = pd.read_csv("trajets.csv", sep=";", parse_dates=["jour"])
+trajets["pointe"] = trajets["heure"].isin([7, 8, 17, 18]).astype(int)
+bons = ["km", "pluie", "travaux", "passagers", "pointe"]
+de = np.random.default_rng(0)
+bruit = pd.DataFrame(de.normal(size=(720, 120)),
+                     columns=[f"bruit{i}" for i in range(120)])
+tout, y = pd.concat([trajets[bons], bruit], axis=1), trajets["retard"]
+petit = trajets.sample(150, random_state=1).index
+autres = trajets.index.difference(petit)
+
+for nom, m in (("Sans frein", LinearRegression()),
+               ("Ridge 10", Ridge(10)), ("Ridge 100", Ridge(100)),
+               ("Ridge 10000", Ridge(10000)), ("Lasso 0.1", Lasso(0.1)),
+               ("Lasso 0.5", Lasso(0.5)), ("Lasso 5", Lasso(5))):
+    chaine = make_pipeline(StandardScaler(), m).fit(tout.loc[petit], y[petit])
+    e = (chaine.predict(tout.loc[autres]) - y[autres]).abs().mean()
+    gardees = (chaine[-1].coef_ != 0).sum()
+    print(f"{nom:12} erreur {e:.2f}, colonnes utilisées {gardees}")
+\`\`\`
+
+\`\`\`resultat
+Sans frein   erreur 5.50, colonnes utilisées 125
+Ridge 10     erreur 3.52, colonnes utilisées 125
+Ridge 100    erreur 3.03, colonnes utilisées 125
+Ridge 10000  erreur 4.15, colonnes utilisées 125
+Lasso 0.1    erreur 2.57, colonnes utilisées 72
+Lasso 0.5    erreur 2.39, colonnes utilisées 9
+Lasso 5      erreur 4.21, colonnes utilisées 0
+\`\`\`
+
+Regardez le Lasso à 0,5. Il a jeté presque toutes les colonnes de hasard, et l’erreur redescend près de 2,4 minutes, presque comme si le bruit n’avait jamais existé. Il a fait le ménage tout seul.
+
+Le nombre entre parenthèses, nommé \`alpha\`, règle la force du frein. Trop faible, il ne sert à rien. Trop fort, le modèle n’ose plus bouger : à 10 000 ou à 5, il répond presque la moyenne.
+
+## Voir le frein agir
+
+\`\`\`python
+import matplotlib.pyplot as plt
+
+forces = np.logspace(-2, 0.7, 40)
+X = StandardScaler().fit_transform(tout.loc[petit])
+chemins = np.array([Lasso(a, max_iter=5000).fit(X, y[petit]).coef_
+                    for a in forces])
+fig, ax = plt.subplots(figsize=(6.8, 4))
+ax.plot(forces, chemins[:, 5:], color="#c9ced6", linewidth=0.7)
+for i, nom in enumerate(bons):
+    ax.plot(forces, chemins[:, i], linewidth=2.2, label=nom)
+ax.set_xscale("log")
+ax.set_xticks([0.01, 0.1, 0.5, 1, 5], ["0,01", "0,1", "0,5", "1", "5"])
+ax.set_xlabel("Force du frein")
+ax.set_ylabel("Poids")
+ax.set_title("Le hasard abandonne avant les vrais indices")
+ax.legend(frameon=False, ncols=2)
+plt.show()
+\`\`\`
+
+\`\`\`figure
+ia5/frein
+En gris, les 120 colonnes de hasard. Elles tombent à zéro les premières, avec la pluie, qui compte peu.
+\`\`\`
+
+C’est l’un des plus beaux dessins du métier. À gauche, tout le monde parle en même temps. On freine : les bavards se taisent, et on entend enfin ceux qui ont quelque chose à dire.
+
+## Le régler sans deviner
+
+On essaie plusieurs forces avec la validation croisée. \`RidgeCV\` et \`LassoCV\` le font tout seuls.
+
+\`\`\`python
+from sklearn.linear_model import LassoCV
+
+auto = make_pipeline(StandardScaler(), LassoCV(cv=5, random_state=0))
+auto.fit(tout.loc[petit], y[petit])
+e = (auto.predict(tout.loc[autres]) - y[autres]).abs().mean()
+print("Force choisie :", auto[-1].alpha_.round(2), " erreur :", round(e, 2))
+\`\`\`
+
+\`\`\`resultat
+Force choisie : 0.43  erreur : 2.36
+\`\`\`
+
+## Trois conseils
+
+- **On met à l’échelle avant de freiner.** Sinon, une colonne en mètres est punie autrement qu’une colonne en kilomètres.
+- **La régression logistique de scikit-learn est déjà freinée**, sans le dire. Son réglage s’appelle \`C\`, et il marche à l’envers : un grand \`C\`, c’est un petit frein. Dans les versions les plus récentes, il est remplacé par \`alpha\`, dans le bon sens. Lisez la page d’aide de votre version.
+- **Les arbres ont aussi leurs freins** : profondeur, clients par case, taux d’apprentissage.
+
+!attention Le Lasso choisit parfois une jumelle et jette l’autre, presque au hasard. « Il a retiré l’âge » ne veut pas dire « l’âge ne compte pas ». Il a peut-être gardé l’ancienneté, qui dit la même chose.
+
+? Le Lasso donne un poids de zéro à une colonne. Que peut-on dire ?
+~ Elle n’a aucun effet dans la réalité
++ Le modèle n’en a pas besoin, vu les autres colonnes et la force du frein
+~ C’est une erreur de calcul
+~ Elle contient des trous
+> Une colonne jumelle peut faire son travail. Et avec un frein plus doux, elle reviendrait peut-être.
+
+?! Une agence a 60 maisons vendues et 25 colonnes. Une régression sans frein se trompe de 8 000 € sur les maisons vues, et de 74 000 € sur les nouvelles. Que se passe-t-il ? Donnez deux remèdes, et dites ce que vous attendez de chacun.
+> C’est du surapprentissage : 25 poids pour 60 maisons, c’est trop.
+> Un Ridge réglé par validation croisée : l’erreur sur les maisons vues montera, celle des nouvelles baissera. Elles se rapprocheront.
+> Un Lasso, si l’on veut une explication courte : il gardera peut-être surface, commune et état.
+> Un troisième remède, plus lent : attendre d’avoir vendu cent maisons de plus.
+
+!scene « Donc tu lui apprends à ne pas s’emballer », résume Philomène. Elle regarde par la fenêtre. Séraphin gare Germaine en trois mouvements, dont un inutile. « Tu crois que cela marche aussi sur les chauffeurs ? »
+
+!retenir Le frein demande de petits poids. Ridge les réduit tous, Lasso en met à zéro. On met à l’échelle, on règle la force par validation croisée. Un modèle un peu retenu prévoit mieux.
+
+# Les réglages d’un modèle | 3
+
+Sur le vieux poste de radio de Germaine, il y a huit boutons. Gontran en utilise deux. Les six autres existent, dit-il, « pour ceux qui n’aiment pas la musique ». Un modèle aussi a beaucoup de boutons. Le métier consiste à savoir lesquels tourner.
+
+## Appris ou choisi ?
+
+Il y a deux sortes de nombres dans un modèle.
+
+- Ceux qu’il **apprend** : les poids, les questions d’un arbre. On les nomme **paramètres**.
+- Ceux que **vous choisissez avant** : la profondeur, la force du frein, le nombre de voisins. On les nomme **hyperparamètres**. Un bien grand mot pour un bouton.
+
+= Hyperparamètre : Réglage choisi avant l’apprentissage, comme la profondeur d’un arbre. Le modèle ne l’apprend pas tout seul.
+
+## Un bouton à la fois
+
+\`\`\`python
+import pandas as pd
+from sklearn.ensemble import HistGradientBoostingRegressor
+from sklearn.model_selection import (GridSearchCV, KFold, cross_val_score,
+                                     train_test_split)
+
+trajets = pd.read_csv("trajets.csv", sep=";", parse_dates=["jour"])
+indices = ["km", "heure", "pluie", "travaux", "passagers"]
+X_train, X_test, y_train, y_test = train_test_split(
+    trajets[indices], trajets["retard"], test_size=0.25, random_state=0)
+examens = KFold(5, shuffle=True, random_state=0)
+
+for cases in (3, 6, 12, 31):
+    m = HistGradientBoostingRegressor(max_leaf_nodes=cases, random_state=0)
+    e = -cross_val_score(m, X_train, y_train, cv=examens,
+                         scoring="neg_mean_absolute_error").mean()
+    print(f"{cases:2} cases par arbre : erreur {e:.2f}")
+\`\`\`
+
+\`\`\`resultat
+ 3 cases par arbre : erreur 2.28
+ 6 cases par arbre : erreur 2.13
+12 cases par arbre : erreur 2.22
+31 cases par arbre : erreur 2.22
+\`\`\`
+
+Le réglage d’usine est 31 cases. Pour nos 540 trajets, six suffisent, et font même un peu mieux. Avec trois, c’est trop peu. C’est logique : le réglage d’usine est pensé pour des fichiers bien plus gros que le nôtre.
+
+## Plusieurs boutons ensemble
+
+Les boutons se parlent. Un petit pas demande plus d’étapes. On essaie donc **toutes les combinaisons** d’une grille.
+
+\`\`\`python
+grille = {"learning_rate": [0.03, 0.1, 0.3],
+          "max_iter": [50, 150],
+          "max_leaf_nodes": [4, 8]}
+recherche = GridSearchCV(HistGradientBoostingRegressor(random_state=0),
+                         grille, cv=examens,
+                         scoring="neg_mean_absolute_error")
+recherche.fit(X_train, y_train)
+print("Combinaisons :", len(recherche.cv_results_["params"]))
+for nom, valeur in recherche.best_params_.items():
+    print(f"  {nom} = {valeur}")
+print("Erreur :", round(-recherche.best_score_, 2))
+\`\`\`
+
+\`\`\`resultat
+Combinaisons : 12
+  learning_rate = 0.1
+  max_iter = 150
+  max_leaf_nodes = 4
+Erreur : 2.1
+\`\`\`
+
+Trois fois deux fois deux : 12 combinaisons. Avec cinq examens chacune, le modèle a appris **60 fois**. Ajoutez un bouton à cinq positions, et ce sera 300 fois. Voilà pourquoi une grille reste petite.
+
+= Recherche en grille : Essai de toutes les combinaisons d’une liste de réglages, chacune notée par validation croisée.
+
+## Lire le tableau, pas seulement le gagnant
+
+\`\`\`python
+t = pd.DataFrame(recherche.cv_results_).sort_values("rank_test_score")
+t["erreur"], t["écart"] = -t["mean_test_score"], t["std_test_score"]
+t.columns = [c.replace("param_", "") for c in t.columns]
+montrer = ["learning_rate", "max_iter", "max_leaf_nodes", "erreur", "écart"]
+print(t[montrer].iloc[[0, 1, 2, -2, -1]].round(2).to_string(index=False))
+\`\`\`
+
+\`\`\`resultat
+ learning_rate  max_iter  max_leaf_nodes  erreur  écart
+          0.10       150               4    2.10   0.18
+          0.30        50               4    2.12   0.17
+          0.30       150               4    2.15   0.17
+          0.03        50               8    2.70   0.25
+          0.03        50               4    2.98   0.26
+\`\`\`
+
+Les trois premiers sont à quelques centièmes l’un de l’autre, avec un écart de près de 0,2 entre les examens. **Ils sont à égalité.** On prend alors le plus sage : le moins d’arbres, ou les plus petits. Les deux derniers, en revanche, sont vraiment plus mauvais : un petit pas avec trop peu d’étapes, le modèle s’est arrêté au milieu de la route.
+
+## Avec une chaîne
+
+Quand le modèle est dans une chaîne, on donne le nom de l’étape, **deux** traits bas, puis le réglage.
+
+- Pour Ridge : \`ridge__alpha\`.
+- Pour les voisins : \`kneighborsclassifier__n_neighbors\`.
+
+La grille peut aussi régler la **préparation** : combien de colonnes garder, comment remplir les trous.
+
+## Par quels boutons commencer ?
+
+| Modèle | Les deux premiers boutons |
+| Ridge, Lasso, logistique | La force du frein |
+| Voisins | Le nombre de voisins |
+| Arbre | Clients par case, profondeur |
+| Forêt | Clients par case, colonnes regardées |
+| Boosting | Taux d’apprentissage avec arrêt anticipé, cases par arbre |
+
+!attention Les réglages apportent souvent 5 % de mieux. Une bonne colonne en apporte 20. Si vous n’avez qu’un après-midi, passez-le avec Séraphin.
+
+? Le meilleur réglage de la grille est la plus grande valeur essayée. Que faire ?
+~ S’arrêter, on a trouvé
++ Essayer plus loin : le meilleur est peut-être au-delà
+~ Prendre la plus petite
+~ Changer de modèle
+> Quand le gagnant est au bord, la grille est mal placée. On la déplace, et on recommence.
+
+?! Calculez le nombre d’apprentissages : 4 valeurs de profondeur, 5 de clients par case, 3 de taux, avec dix examens. À 2 secondes chacun, combien de temps ? Proposez une recherche deux fois plus intelligente.
+> 4 × 5 × 3 = 60 combinaisons, fois 10 examens : 600 apprentissages. Vingt minutes.
+> Plus intelligent : d’abord cinq examens et trois valeurs très espacées par bouton, 27 × 5 = 135 apprentissages, moins de 5 minutes.
+> Puis une seconde grille, serrée autour du gagnant. Ou une recherche au hasard, au chapitre suivant.
+
+!scene Maxence a lancé 600 apprentissages avant le déjeuner. À son retour, l’écran affiche : gain, 0,03 minute. « Moins de deux secondes », calcule Philomène. Elle pose un croissant sur le clavier. « Mange. Tu as bien travaillé. »
+
+!retenir Les réglages se choisissent avant l’apprentissage, par validation croisée. On commence par deux boutons, on lit tout le tableau, on préfère le plus simple à égalité. Et on n’en attend pas de miracle.
+
+# Chercher au hasard | 3
+
+Ursule a perdu ses clés dans le garage. Gontran fouille mètre par mètre, en partant du mur. Klaxon court partout, le nez au sol. Au bout de quatre minutes, Klaxon revient avec les clés. Et une chaussette. La méthode du teckel a un nom savant : la recherche aléatoire.
+
+## Pourquoi le hasard gagne
+
+Avec une grille de trois valeurs par bouton, on ne connaît que trois valeurs de chaque bouton, même après des centaines d’essais. Si un seul bouton compte vraiment, on a gaspillé presque tout le temps.
+
+En tirant au hasard, **chaque essai utilise une valeur nouvelle** de chaque bouton. Après vingt essais, on a vu vingt valeurs du bouton important.
+
+| Essais | Grille 3 × 3 × 3 | Hasard |
+| 27 | 3 valeurs de chaque bouton | 27 valeurs de chaque bouton |
+| Arrêt au milieu | Une partie de la grille n’est pas vue | On garde le meilleur trouvé |
+| Budget | Imposé par la grille | Choisi par vous |
+
+= Recherche aléatoire : Essai de combinaisons de réglages tirées au hasard, avec un nombre d’essais fixé d’avance.
+
+## Vingt essais
+
+\`\`\`python
+import pandas as pd
+from scipy.stats import loguniform, randint
+from sklearn.ensemble import HistGradientBoostingRegressor
+from sklearn.model_selection import KFold, RandomizedSearchCV, train_test_split
+
+trajets = pd.read_csv("trajets.csv", sep=";", parse_dates=["jour"])
+indices = ["km", "heure", "pluie", "travaux", "passagers"]
+X_train, X_test, y_train, y_test = train_test_split(
+    trajets[indices], trajets["retard"], test_size=0.25, random_state=0)
+
+plages = {"learning_rate": loguniform(0.01, 0.3),
+          "max_iter": randint(30, 300),
+          "max_leaf_nodes": randint(3, 24),
+          "min_samples_leaf": randint(5, 60)}
+recherche = RandomizedSearchCV(
+    HistGradientBoostingRegressor(random_state=0), plages, n_iter=20,
+    cv=KFold(5, shuffle=True, random_state=0),
+    scoring="neg_mean_absolute_error", random_state=0)
+recherche.fit(X_train, y_train)
+for nom, valeur in recherche.best_params_.items():
+    print(f"{nom:17} {valeur:.3g}")
+print("Erreur :", round(-recherche.best_score_, 2))
+\`\`\`
+
+\`\`\`resultat
+learning_rate     0.185
+max_iter          39
+max_leaf_nodes    22
+min_samples_leaf  26
+Erreur : 2.17
+\`\`\`
+
+Vingt essais, quatre boutons réglés à la fois. Une grille de cinq valeurs pour quatre boutons aurait demandé 625 combinaisons.
+
+Soyons honnêtes : la petite grille du chapitre précédent avait trouvé 2,10. Elle fait aussi bien, car nous savions déjà où chercher, et l’écart est plus petit que le hasard des examens. Le tirage au sort montre sa force quand on **ne sait pas** où sont les clés.
+
+\`randint\` tire un nombre entier. \`loguniform\` mérite une explication.
+
+## Tirer sur une échelle qui s’étire
+
+Pour un taux d’apprentissage, passer de 0,01 à 0,02 est un grand changement : le double. Passer de 0,28 à 0,29 ne change rien. Si l’on tire tout droit entre 0,01 et 0,3, neuf essais sur dix dépassent 0,04. On ne verrait presque jamais les petits.
+
+\`loguniform\` donne la même chance à chaque **multiplication** : autant d’essais entre 0,01 et 0,05 qu’entre 0,05 et 0,25.
+
+!retenir [Règle simple] Un bouton qui se multiplie, comme un taux ou un frein, se tire avec \`loguniform\`. Un bouton qui se compte, comme une profondeur, se tire avec \`randint\`.
+
+## Les étapes du regard
+
+\`\`\`python
+t = pd.DataFrame(recherche.cv_results_)
+t["erreur"] = -t["mean_test_score"]
+petit = t["param_learning_rate"] < 0.03
+print("Taux sous 0.03     :", t.loc[petit, "erreur"].round(2).tolist())
+print("Meilleur après 5   :", round(t["erreur"][:5].min(), 2))
+print("Meilleur après 10  :", round(t["erreur"][:10].min(), 2))
+print("Meilleur après 20  :", round(t["erreur"].min(), 2))
+\`\`\`
+
+\`\`\`resultat
+Taux sous 0.03     : [2.33, 2.45, 3.18, 2.42, 2.53]
+Meilleur après 5   : 2.17
+Meilleur après 10  : 2.17
+Meilleur après 20  : 2.17
+\`\`\`
+
+Les essais ne servent pas seulement à trouver un gagnant. Ils racontent où il ne faut pas aller : ici, les taux trop petits sont tous décevants. Et la dernière partie dit quand s’arrêter. Le gagnant est sorti dans les cinq premiers essais, les quinze suivants n’ont rien apporté. On pouvait fermer le garage plus tôt.
+
+## Plus malin encore
+
+D’autres outils regardent les essais précédents avant de choisir le suivant. Un peu comme Klaxon : il retourne où cela sent bon. On les appelle **recherches bayésiennes**, et l’outil le plus connu se nomme Optuna. Ils sont utiles quand un seul apprentissage dure des heures. Pour nos cars, le teckel suffit.
+
+%flux Un après-midi raisonnable : Modèle de base > Bonnes colonnes > Vingt essais au hasard > Regarder les meilleurs > Vingt essais autour > Arrêter
+
+!attention Plus on essaie de réglages, plus on risque de tomber sur un gagnant **chanceux**. Le meilleur de mille essais a presque toujours une note un peu trop belle. Le prochain chapitre parle de cette chance.
+
+? Vous avez une heure de calcul et cinq boutons à régler. Que choisir ?
+~ Une grille de cinq valeurs par bouton
++ Une recherche au hasard, avec le nombre d’essais qui tient dans l’heure
+~ Un seul essai très long
+~ Les réglages du voisin
+> Cinq valeurs pour cinq boutons, c’est 3 125 combinaisons. Le hasard s’arrête quand vous voulez.
+
+?! Un bouton compte vraiment, les trois autres non. Vous avez 16 essais. Comparez une grille de 2 valeurs par bouton et une recherche au hasard : combien de valeurs différentes du bon bouton voyez-vous ? Quelle est la chance qu’au moins un essai au hasard tombe dans les 10 % de meilleures valeurs ?
+> Grille 2 × 2 × 2 × 2 = 16 essais : 2 valeurs seulement du bon bouton.
+> Hasard : 16 valeurs différentes.
+> La chance de manquer la bonne zone à chaque fois est 0,9 multiplié seize fois par lui-même, soit environ 0,19.
+> On a donc 81 % de chances d’y tomber au moins une fois. Avec trente essais, 96 %.
+
+!scene On essaie de reprendre la chaussette à Klaxon. Il recule. « Il a trouvé deux choses en quatre minutes, dit Maxence. C’est un excellent rendement. — C’est la mienne », dit Séraphin, qui n’a plus qu’une chaussette.
+
+!retenir Tirer les réglages au hasard explore mieux qu’une grille, avec un budget que l’on choisit. Les taux et les freins se tirent sur une échelle qui s’étire. On s’arrête quand le gain s’arrête.
+
+# Le test : une seule fois | 3
+
+« J’ai regardé dans l’enveloppe », avoue Maxence. Ursule pâlit. « Combien de fois ? — Une vingtaine. J’ai changé un réglage, j’ai regardé, j’ai changé, j’ai regardé… » Ursule lui prend l’enveloppe des mains, doucement, comme on reprend un briquet à un enfant.
+
+## Deux cents singes et un examen
+
+Faisons une expérience. Cent cinquante questions, à répondre par oui ou non. Deux cents candidats répondent **au hasard**. Aucun ne sait rien. Quel sera le score du meilleur ?
+
+\`\`\`python
+import numpy as np
+
+de = np.random.default_rng(0)
+examen = de.integers(0, 2, 150)
+candidats = de.integers(0, 2, (200, 150))
+notes = (candidats == examen).mean(axis=1)
+champion = notes.argmax()
+print("Note moyenne       :", f"{notes.mean():.0%}")
+print("Note du champion   :", f"{notes[champion]:.0%}")
+nouvel_examen = de.integers(0, 2, 150)
+revanche = (candidats[champion] == nouvel_examen).mean()
+print("Champion, revanche :", f"{revanche:.0%}")
+\`\`\`
+
+\`\`\`resultat
+Note moyenne       : 50%
+Note du champion   : 60%
+Champion, revanche : 50%
+\`\`\`
+
+Le champion obtient 60 %. On le félicite, on l’embauche. À l’examen suivant, il retombe à 50 %. Il n’a jamais rien su. Il avait seulement **le plus de chance ce jour-là**.
+
+Quand on compare beaucoup de modèles sur le même test, on choisit en partie la chance. La note du gagnant est trop belle. Plus on essaie, plus elle est trompeuse.
+
+= Biais de sélection du meilleur : Le gagnant d’un grand nombre d’essais doit une part de sa note à la chance. Sa vraie valeur est un peu plus basse.
+
+## Trois jeux, trois rôles
+
+| Jeu | Rôle | Combien de fois ? |
+| Entraînement | Apprendre | Autant que l’on veut |
+| Validation, ou validation croisée | Comparer, régler, choisir | Souvent, mais avec raison |
+| Test | Annoncer | **Une fois** |
+
+Le test n’est pas un outil de travail. C’est un **témoin**. S’il a tout vu, son témoignage ne vaut plus rien.
+
+%flux La vie de l’enveloppe : Couper le premier jour > Fermer le test > Choisir avec la validation croisée > Tout décider par écrit > Ouvrir une fois > Annoncer, même si c’est triste
+
+## Et si le résultat est mauvais ?
+
+C’est la question difficile. L’erreur du test est bien plus grande que prévu. La tentation : retoucher, et regarder encore. Mais alors, ce n’est plus un test.
+
+1. On **annonce** le résultat, tel qu’il est.
+2. On cherche la cause : une fuite ? Une autre période ? Un groupe absent de l’entraînement ?
+3. On corrige.
+4. On mesure de nouveau **avec des données neuves** : celles du mois prochain, par exemple.
+
+Le temps est le meilleur fournisseur de données de test. Chaque jour en apporte qui n’ont jamais servi.
+
+## Petits fichiers : une double boucle
+
+Avec 200 lignes, mettre 50 lignes de côté fait mal. Il existe une solution honnête : une validation croisée **dans** une validation croisée. Celle de l’intérieur choisit les réglages. Celle de l’extérieur mesure le résultat.
+
+\`\`\`python
+import pandas as pd
+from sklearn.linear_model import Ridge
+from sklearn.model_selection import GridSearchCV, KFold, cross_val_score
+from sklearn.pipeline import make_pipeline
+from sklearn.preprocessing import StandardScaler
+
+trajets = pd.read_csv("trajets.csv", sep=";").sample(200, random_state=0)
+X, y = trajets[["km", "pluie", "travaux", "passagers"]], trajets["retard"]
+dedans = GridSearchCV(make_pipeline(StandardScaler(), Ridge()),
+                      {"ridge__alpha": [0.1, 1, 10, 100]}, cv=5,
+                      scoring="neg_mean_absolute_error")
+dehors = KFold(5, shuffle=True, random_state=0)
+notes = -cross_val_score(dedans, X, y, cv=dehors,
+                         scoring="neg_mean_absolute_error")
+print("Erreur honnête :", notes.mean().round(2), "à", notes.std().round(2), "près")
+\`\`\`
+
+\`\`\`resultat
+Erreur honnête : 2.82 à 0.24 près
+\`\`\`
+
+= Validation croisée emboîtée : Deux validations croisées l’une dans l’autre : celle du dedans choisit, celle du dehors mesure.
+
+C’est plus long, mais aucune ligne ne sert à la fois à choisir et à noter.
+
+## La même histoire ailleurs
+
+Le piège du champion chanceux dépasse l’informatique.
+
+- Mille fonds de placement : l’un d’eux peut battre le marché dix ans de suite, par pure chance.
+- Cent études sur le chocolat : environ cinq trouvent un effet, même s’il n’y en a aucun.
+- Vingt chauffeurs, un mois : l’un d’eux n’a aucun retard. Séraphin a fait encadrer ce mois-là.
+
+? Une équipe a essayé 400 modèles sur le même jeu de test et annonce la note du meilleur. Que vaut cette note ?
+~ Elle est exacte
++ Elle est trop optimiste : une partie vient de la chance
+~ Elle est trop pessimiste
+~ Elle vaut 400 fois plus
+> Il faut une nouvelle mesure, sur des données qui n’ont servi à aucun choix.
+
+?! Un ami vous vend une méthode : « J’ai testé 5 000 stratégies de Loto, et celle-ci aurait gagné trois fois l’an dernier. » Expliquez-lui son erreur en quatre phrases, et proposez un test honnête.
+> Parmi 5 000 stratégies prises au hasard, certaines auraient gagné, par pure chance.
+> Tu as choisi la gagnante **après** avoir vu les résultats.
+> Les boules n’ont pas de mémoire : l’an dernier ne dit rien de l’an prochain.
+> Test honnête : écris aujourd’hui les numéros des cinquante prochains tirages, donne-les-moi dans une enveloppe, et ne joue pas d’argent avant de l’ouvrir.
+
+!scene Ursule a changé de cachette. L’enveloppe est désormais dans le sac à main de Philomène, sous un paquet de biscuits. « Il n’osera jamais », dit Ursule. Il n’a jamais osé.
+
+!retenir Le meilleur de nombreux essais est en partie chanceux. On choisit avec la validation croisée, on ouvre le test une seule fois, et on annonce ce que l’on trouve. Pour recommencer, il faut des données neuves.
+
+# Combien de données faut-il ? | 3
+
+C’est la question que tout le monde pose, le premier jour. « Mille ? Un million ? » Gontran a une meilleure question : « Combien de fois faut-il me montrer une panne avant que je la reconnaisse ? » Cela dépend. Une courroie qui grince, deux fois. Une odeur bizarre, vingt ans.
+
+## La courbe d’apprentissage
+
+Au lieu de deviner, on mesure. On entraîne le même modèle avec 30 exemples, puis 60, puis 120, et on regarde l’erreur.
+
+\`\`\`python
+import pandas as pd
+from sklearn.compose import make_column_transformer
+from sklearn.ensemble import RandomForestRegressor
+from sklearn.linear_model import LinearRegression
+from sklearn.model_selection import KFold, learning_curve
+from sklearn.pipeline import make_pipeline
+from sklearn.preprocessing import OneHotEncoder
+
+trajets = pd.read_csv("trajets.csv", sep=";", parse_dates=["jour"])
+X = trajets[["km", "heure", "pluie", "travaux", "passagers"]]
+droite = make_pipeline(make_column_transformer(
+    (OneHotEncoder(handle_unknown="ignore"), ["heure"]),
+    remainder="passthrough"), LinearRegression())
+foret = RandomForestRegressor(40, min_samples_leaf=3, random_state=0)
+
+courbes = {}
+for nom, m in (("droite", droite), ("forêt", foret)):
+    tailles, vus, neufs = learning_curve(
+        m, X, trajets["retard"], train_sizes=[30, 60, 120, 240, 400, 576],
+        cv=KFold(5, shuffle=True, random_state=0), shuffle=True,
+        random_state=0, scoring="neg_mean_absolute_error")
+    courbes[nom + " vus"] = -vus.mean(axis=1)
+    courbes[nom + " neufs"] = -neufs.mean(axis=1)
+print(pd.DataFrame(courbes, index=tailles).round(2))
+\`\`\`
+
+\`\`\`resultat
+     droite vus  droite neufs  forêt vus  forêt neufs
+30         1.67          2.97       2.38         3.32
+60         1.91          2.42       1.92         2.93
+120        2.17          2.37       1.85         2.68
+240        2.19          2.31       1.73         2.50
+400        2.21          2.30       1.66         2.46
+576        2.23          2.27       1.63         2.38
+\`\`\`
+
+= Courbe d’apprentissage : Dessin de l’erreur selon le nombre d’exemples étudiés. Elle dit si récolter davantage vaut la peine.
+
+\`\`\`python
+import matplotlib.pyplot as plt
+
+fig, ax = plt.subplots(figsize=(6.8, 3.9))
+for nom, couleur in (("droite", "#0b6fae"), ("forêt", "#e8141c")):
+    ax.plot(tailles, courbes[nom + " neufs"], marker="o", linewidth=2.2,
+            color=couleur, label=nom + ", trajets nouveaux")
+    ax.plot(tailles, courbes[nom + " vus"], linestyle="--", linewidth=1.4,
+            color=couleur, label=nom + ", trajets vus")
+ax.set_xlabel("Nombre de trajets étudiés")
+ax.set_ylabel("Erreur, en minutes")
+ax.set_ylim(1.2, 3.6)
+ax.set_title("La droite a presque fini, la forêt a encore faim")
+ax.legend(frameon=False, ncols=2, fontsize=8)
+plt.show()
+\`\`\`
+
+\`\`\`figure
+ia5/faim
+Quand les deux courbes d'une couleur se touchent, ajouter des exemples n'apporte plus rien.
+\`\`\`
+
+## Lire les deux courbes
+
+**La droite.** Ses deux courbes se sont rejointes, vers 2,25 minutes. Mille trajets de plus ne changeront presque rien. Pour progresser, il lui faut **de meilleures colonnes**, ou un modèle plus souple.
+
+**La forêt.** Un grand écart sépare encore ses deux courbes, et l’erreur sur les nouveaux trajets descend toujours. Elle a **encore faim**. Avec cinq mille trajets, elle dépasserait peut-être la droite.
+
+| Ce que l’on voit | Ce que l’on fait |
+| Deux courbes proches, erreur trop haute | De meilleurs indices, un modèle plus souple |
+| Grand écart, l’erreur descend encore | Plus d’exemples, ou un frein |
+| Grand écart, l’erreur ne descend plus | Un modèle plus simple |
+| Deux courbes proches, erreur acceptable | On s’arrête, et on rentre chez soi |
+
+Les premiers exemples valent de l’or. De 30 à 120, la droite gagne 0,6 minute. De 120 à 576, seulement 0,1. **Chaque nouvel exemple vaut moins que le précédent.**
+
+## Des ordres de grandeur
+
+Avec prudence, voici ce que l’on entend souvent.
+
+| Situation | Pour commencer |
+| Régression avec 5 indices | Une centaine de lignes |
+| Classification avec réponse rare | Une centaine de **oui**, pas seulement de lignes |
+| Forêt ou boosting | Un millier de lignes, mieux avec dix mille |
+| Trier des images avec un modèle déjà entraîné | Une centaine d’images par catégorie |
+
+Ce sont des points de départ, pas des lois. La vraie réponse est dans votre courbe.
+
+## La qualité avant la quantité
+
+Dix mille lignes identiques ne valent qu’une ligne. Ce qui compte :
+
+- **la variété** : des trajets d’hiver, de vacances, de grève ;
+- **la justesse** : une réponse fausse apprend une chose fausse ;
+- **la ressemblance avec demain** : des trajets de 2009, avant l’autoroute, égarent plus qu’ils n’aident.
+
+!attention Si l’on veut prévoir l’hiver, un million de trajets d’été ne servent à rien. On ne compte pas les lignes. On compte **les situations**.
+
+? Vos deux courbes se touchent, avec une erreur deux fois trop grande. Un vendeur propose dix fois plus de données identiques aux vôtres. Achetez-vous ?
+~ Oui, plus il y en a, mieux c’est
++ Non : il faut d’autres colonnes, pas d’autres lignes
+~ Oui, si c’est moins cher
+~ On ne peut pas savoir
+> Les courbes se touchent : le modèle a tiré tout ce qu’il pouvait de ces colonnes.
+
+?! Une clinique vétérinaire a 90 radios de pattes : 78 normales, 12 cassées. Elle veut un modèle. Que lui répondez-vous ? Donnez trois pistes, et une question à laquelle elle devra répondre.
+> Douze cas de pattes cassées ne suffisent pas pour apprendre, ni même pour mesurer : un seul cas manqué change la note de 8 points.
+> Pistes : partir d’un modèle déjà entraîné sur des radios ; s’associer avec d’autres cliniques ; noter soigneusement les nouveaux cas pendant un an.
+> Une quatrième, plus modeste : un simple rappel « avez-vous regardé la patte arrière ? ».
+> Question : quelle décision changera ? Si le vétérinaire regarde de toute façon chaque radio, le gain est peut-être faible.
+
+!scene « Alors, combien ? » demande Philomène. « Pour la droite, nous en avons assez. Pour la forêt, il en faudrait encore cinq mille. » Séraphin, qui passait, s’arrête net. « Cinq mille trajets ? » Il compte sur ses doigts. « Je serai en retraite. »
+
+!retenir La courbe d’apprentissage dit s’il faut plus de lignes ou de meilleures colonnes. Les premiers exemples valent cher, les suivants de moins en moins. La variété compte plus que le nombre.
+
+# Un écart est-il réel ? | 3
+
+« 2,25 contre 2,49 ! La droite bat la forêt ! » Maxence brandit sa feuille. Philomène la lit. « Sur combien de trajets ? — 180. — Et si nous en avions pris 180 autres ? » Il baisse la feuille. Il commence à redouter cette femme.
+
+## Deux modèles, les mêmes questions
+
+Pour comparer deux élèves, on leur donne **la même copie**. Puis on regarde question par question lequel s’est le moins trompé. Certains trajets sont difficiles pour tout le monde : la comparaison par paires enlève cette difficulté commune.
+
+\`\`\`python
+import numpy as np
+import pandas as pd
+from sklearn.compose import make_column_transformer
+from sklearn.ensemble import RandomForestRegressor
+from sklearn.linear_model import LinearRegression
+from sklearn.model_selection import train_test_split
+from sklearn.pipeline import make_pipeline
+from sklearn.preprocessing import OneHotEncoder
+
+trajets = pd.read_csv("trajets.csv", sep=";", parse_dates=["jour"])
+indices = ["km", "heure", "pluie", "travaux", "passagers"]
+X_train, X_test, y_train, y_test = train_test_split(
+    trajets[indices], trajets["retard"], test_size=0.25, random_state=0)
+droite = make_pipeline(make_column_transformer(
+    (OneHotEncoder(), ["heure"]), remainder="passthrough"), LinearRegression())
+foret = RandomForestRegressor(100, min_samples_leaf=3, random_state=0)
+
+e_droite = (droite.fit(X_train, y_train).predict(X_test) - y_test).abs()
+e_foret = (foret.fit(X_train, y_train).predict(X_test) - y_test).abs()
+ecart = (e_foret - e_droite).to_numpy()
+print("Droite :", e_droite.mean().round(2), " Forêt :", e_foret.mean().round(2))
+print("La droite fait mieux sur", (ecart > 0).sum(), "trajets sur 180")
+\`\`\`
+
+\`\`\`resultat
+Droite : 2.25  Forêt : 2.49
+La droite fait mieux sur 99 trajets sur 180
+\`\`\`
+
+## Rejouer l’examen mille fois
+
+Nous n’avons qu’un seul test. Mais on peut faire semblant d’en avoir mille : on tire 180 trajets **parmi les 180**, avec remise. Certains reviennent deux fois, d’autres manquent. À chaque fois, on recalcule l’écart moyen.
+
+\`\`\`python
+de = np.random.default_rng(0)
+mille = [de.choice(ecart, 180).mean() for _ in range(1000)]
+bas, haut = np.quantile(mille, [0.025, 0.975])
+print(f"Écart moyen : {ecart.mean():.2f} minute")
+print("95 fois sur 100, entre", round(bas, 2) + 0.0, "et", round(haut, 2))
+print(f"La forêt gagne dans {np.mean(np.array(mille) < 0):.1%} des tirages")
+\`\`\`
+
+\`\`\`resultat
+Écart moyen : 0.24 minute
+95 fois sur 100, entre 0.0 et 0.52
+La forêt gagne dans 2.6% des tirages
+\`\`\`
+
+L’intervalle va d’à peu près **zéro** à une demi-minute. La droite est très probablement meilleure. Mais « de combien ? » reste flou. Voilà une réponse d’adulte.
+
+= Intervalle de confiance : Fourchette qui contient très probablement la vraie valeur, vu le peu de données dont on dispose.
+= Rééchantillonnage : Technique qui tire de nouveaux échantillons dans les données que l’on possède, pour voir combien un résultat bougerait.
+
+| L’intervalle de l’écart | Conclusion |
+| Entièrement au-dessus de zéro | Le premier est vraiment meilleur |
+| Contient zéro | Rien de sûr : on garde le plus simple |
+| Contient zéro et est très large | Il faut plus de données |
+| Loin de zéro, mais minuscule | Réel, et sans importance |
+
+## Réel, et utile ?
+
+La dernière ligne du tableau mérite un arrêt. Avec un million de trajets, un écart d’un dixième de seconde devient « certain ». Personne ne montera plus vite dans le car pour autant.
+
+Deux questions différentes :
+
+1. L’écart est-il **réel** ? C’est la statistique qui répond.
+2. L’écart est-il **utile** ? C’est Philomène qui répond.
+
+!retenir [Avant de comparer] Écrivez d’abord : « En dessous de tel gain, je ne change rien. » Pour nous : moins de 10 secondes, on garde le modèle le plus simple.
+
+## Et la note elle-même ?
+
+Le même outil donne une fourchette à n’importe quelle note. Au lieu de « 2,25 minutes », on écrit « 2,25 minutes, entre 2,0 et 2,5 ».
+
+\`\`\`python
+mille = [de.choice(e_droite, 180).mean() for _ in range(1000)]
+print("Erreur de la droite : entre",
+      *np.quantile(mille, [0.025, 0.975]).round(2))
+\`\`\`
+
+\`\`\`resultat
+Erreur de la droite : entre 1.98 2.53
+\`\`\`
+
+Une note sans fourchette est une demi-information. Demandez toujours l’autre moitié. Surtout quand le test est petit : avec dix pannes, trouver sept pannes ou neuf pannes, c’est presque le même résultat.
+
+!attention Tirer avec remise suppose des lignes indépendantes. Si une cliente a vingt réservations, on tire **les clientes**, pas les réservations. Si les jours se suivent, on tire des semaines entières.
+
+? Modèle A : AUC 0,81, entre 0,76 et 0,86. Modèle B : AUC 0,83, entre 0,78 et 0,88. Peut-on dire que B est meilleur ?
+~ Oui, 0,83 est plus grand
++ Pas encore : il faut regarder l’écart entre les deux, cas par cas
+~ Non, A est meilleur
+~ Ils sont exactement égaux
+> Deux fourchettes qui se touchent ne prouvent rien, ni dans un sens ni dans l’autre. On compare par paires, sur les mêmes cas.
+
+?! Un bouton rouge a été vu par 1 000 visiteurs : 32 achats. Un bouton bleu, vu par 1 000 autres : 41 achats. Le patron veut du bleu partout. Un tirage répété donne un écart entre −0,7 et +2,5 points. Que répondez-vous ?
+> L’écart observé est de 0,9 point. La fourchette contient zéro : on ne sait pas encore.
+> Le bleu a l’air mieux, mais 9 achats de différence peuvent venir du hasard.
+> Changer un bouton ne coûte rien. On peut continuer l’essai deux semaines, avec plus de visiteurs, puis décider.
+> On fixe la durée **avant**, et on ne s’arrête pas le jour où le résultat nous plaît.
+
+!scene Philomène a adopté la méthode pour les repas du midi. « Le plat du jour est meilleur que celui d’hier. » Ursule lève les yeux. « Sur combien d’assiettes ? »
+
+!retenir Un écart se donne avec sa fourchette. On compare deux modèles sur les mêmes cas, on rejoue l’examen mille fois, et on demande deux choses : est-ce réel, et est-ce utile ?
+
+# Quelles colonnes comptent ? | 3
+
+« D’accord, il prévoit bien. Mais il regarde quoi ? » demande Philomène. Avec une droite, on lit les poids. Avec une forêt de cent arbres, il n’y a rien à lire. Alors on fait une petite méchanceté : on mélange une colonne, et on regarde s’il souffre.
+
+## Mélanger pour mesurer
+
+L’idée est simple. On prend le test. On mélange au hasard la colonne « passagers » : chaque trajet reçoit le nombre d’un autre. Puis on mesure l’erreur. Si elle monte beaucoup, le modèle s’appuyait sur cette colonne. Si elle ne bouge pas, il s’en passait très bien.
+
+= Importance par permutation : Hausse de l’erreur quand on mélange une colonne au hasard. Plus elle est forte, plus le modèle en avait besoin.
+
+\`\`\`python
+import numpy as np
+import pandas as pd
+from sklearn.ensemble import RandomForestRegressor
+from sklearn.inspection import permutation_importance
+from sklearn.model_selection import train_test_split
+
+trajets = pd.read_csv("trajets.csv", sep=";", parse_dates=["jour"])
+de = np.random.default_rng(0)
+trajets["loto"] = de.normal(size=len(trajets)).round(3)
+indices = ["km", "heure", "pluie", "travaux", "passagers", "loto"]
+X_train, X_test, y_train, y_test = train_test_split(
+    trajets[indices], trajets["retard"], test_size=0.25, random_state=0)
+foret = RandomForestRegressor(100, random_state=0).fit(X_train, y_train)
+
+imp = permutation_importance(foret, X_test, y_test, n_repeats=20,
+                             random_state=0, scoring="neg_mean_absolute_error")
+bilan = pd.DataFrame({"mélange": imp.importances_mean.round(2),
+                      "interne": foret.feature_importances_.round(3)}, indices)
+print(bilan.sort_values("mélange", ascending=False))
+\`\`\`
+
+\`\`\`resultat
+           mélange  interne
+passagers     1.09     0.35
+km            0.66     0.22
+travaux       0.65     0.14
+heure         0.38     0.11
+pluie         0.09     0.06
+loto          0.01     0.11
+\`\`\`
+
+La première colonne se lit en minutes : sans les passagers, l’erreur augmenterait d’environ une minute.
+
+## La colonne piège
+
+Nous avons ajouté une colonne « loto » : des nombres tirés au hasard. Regardez bien les deux mesures.
+
+- Au **mélange**, le loto vaut presque zéro. C’est juste.
+- L’**importance interne** de la forêt, celle que tout le monde affiche, le met **devant la pluie** !
+
+Pourquoi ? L’importance interne est calculée sur l’entraînement. Et une colonne avec beaucoup de valeurs différentes offre à la forêt mille occasions de couper. La pluie, souvent à zéro, en offre moins.
+
+!attention Méfiez-vous de \`feature_importances_\`. Elle flatte les colonnes très variées. Préférez le mélange, sur des données de test. Et ajoutez une colonne « loto » : tout ce qui passe derrière elle ne compte pas.
+
+## Le piège des jumelles
+
+Imaginons deux colonnes qui disent la même chose : la distance en kilomètres et la durée prévue. On mélange la distance : le modèle s’appuie sur la durée. L’erreur bouge peu. On mélange la durée : il s’appuie sur la distance. L’erreur bouge peu aussi. Conclusion fausse : « aucune des deux ne compte vraiment ».
+
+\`\`\`python
+trajets["duree"] = trajets["km"] * 1.2
+avec = indices[:5] + ["duree"]
+f2 = RandomForestRegressor(100, random_state=0).fit(
+    trajets.loc[X_train.index, avec], y_train)
+X2 = trajets.loc[X_test.index, avec]
+base = (f2.predict(X2) - y_test).abs().mean()
+
+def melanger(colonnes):
+    pertes = []
+    for i in range(20):
+        m = X2.copy()
+        ordre = np.random.default_rng(i).permutation(len(m))
+        m[colonnes] = m[colonnes].to_numpy()[ordre]
+        pertes.append((f2.predict(m) - y_test).abs().mean() - base)
+    return round(np.mean(pertes), 2)
+
+print("km seul        :", melanger(["km"]))
+print("durée seule    :", melanger(["duree"]))
+print("les deux       :", melanger(["km", "duree"]))
+\`\`\`
+
+\`\`\`resultat
+km seul        : 0.23
+durée seule    : 0.25
+les deux       : 0.7
+\`\`\`
+
+Ensemble, elles comptent autant que les kilomètres tout seuls au début du chapitre. Séparées, chacune a l’air trois fois moins utile. Quand des colonnes se ressemblent, on les mélange **ensemble**.
+
+## Ce que cette mesure dit, et ne dit pas
+
+| Elle dit | Elle ne dit pas |
+| De quoi **ce modèle** se sert | Ce qui cause les retards |
+| L’ordre des colonnes utiles | Dans quel sens elles agissent |
+| Combien d’erreur on éviterait | Ce qui se passerait si l’on agissait |
+
+Pour le sens, il faut un autre dessin, au chapitre suivant. Pour les causes, il faut une expérience.
+
+## À quoi cela sert
+
+1. **Rassurer** : « il regarde la pluie et l’heure, pas le numéro de ligne ».
+2. **Trouver une fuite** : une colonne écrase toutes les autres ? Suspect.
+3. **Simplifier** : on retire ce qui passe derrière le loto.
+4. **Discuter** : Séraphin s’étonne que la pluie compte si peu. Il a peut-être raison.
+
+? On mélange la colonne « âge », et l’erreur ne bouge pas. Que conclure ?
+~ L’âge n’a aucun effet dans la vie
++ Ce modèle s’en passe, peut-être parce qu’une autre colonne dit la même chose
+~ La colonne est fausse
+~ Le modèle est mauvais
+> L’ancienneté du permis, par exemple, contient presque toute l’information de l’âge.
+
+?! Un modèle prévoit qui remboursera un prêt. Importances au mélange : solde moyen 0,09 ; revenu 0,05 ; date d’inscription à la newsletter 0,04 ; âge 0,01 ; loto 0,01. Commentez les trois dernières.
+> L’âge est au niveau du loto : le modèle ne s’en sert pas. On peut le retirer, ce qui est aussi plus prudent.
+> La newsletter est étrange. Pourquoi une inscription dirait-elle quelque chose du remboursement ?
+> Peut-être que l’inscription est proposée **après** l’accord du prêt, ou aux clients sans incident : une fuite.
+> Ou bien elle remplace l’ancienneté du client. On enquête avant de garder.
+
+!scene Séraphin étudie le tableau. « Passagers, kilomètres, travaux… Et le chauffeur ? » Maxence cherche. « Il n’y a pas de colonne chauffeur. — Ah, dit Séraphin, vexé. Alors votre modèle ne sait rien d’important. »
+
+!retenir Pour savoir ce qui compte, on mélange une colonne et on mesure la douleur. Sur le test, avec une colonne loto comme repère. Les jumelles se mélangent ensemble. Et compter n’est pas causer.
+
+# Dessiner l’effet d’une colonne | 3
+
+Le modèle utilise l’heure. Bien. Mais comment ? Est-ce que cela monte, descend, fait des vagues ? Un nombre ne suffit pas. Ursule réclame un dessin : « Une image, pas un poème. »
+
+## Et si tout le monde partait à 8 heures ?
+
+On prend tous les trajets. On fait **semblant** qu’ils partent tous à 6 heures, sans toucher au reste. On demande les prévisions, on fait la moyenne. Puis on recommence avec 7 heures, 8 heures… On obtient une courbe.
+
+= Dépendance partielle : Prévision moyenne du modèle quand on fixe une colonne à une valeur, en laissant les autres comme elles sont.
+
+\`\`\`python
+import pandas as pd
+from sklearn.ensemble import RandomForestRegressor
+from sklearn.model_selection import train_test_split
+
+trajets = pd.read_csv("trajets.csv", sep=";", parse_dates=["jour"])
+indices = ["km", "heure", "pluie", "travaux", "passagers"]
+X_train, X_test, y_train, y_test = train_test_split(
+    trajets[indices].astype(float), trajets["retard"],
+    test_size=0.25, random_state=0)
+foret = RandomForestRegressor(100, min_samples_leaf=3, random_state=0)
+foret.fit(X_train, y_train)
+
+for heure in (6, 8, 12, 17, 20):
+    semblant = X_train.assign(heure=heure)
+    print(heure, "h :", foret.predict(semblant).mean().round(1), "minutes")
+\`\`\`
+
+\`\`\`resultat
+6 h : 6.6 minutes
+8 h : 8.5 minutes
+12 h : 6.0 minutes
+17 h : 7.9 minutes
+20 h : 7.1 minutes
+\`\`\`
+
+Cinq lignes, sans outil spécial. Le modèle a compris les heures de pointe, et personne ne les lui avait nommées.
+
+## Le dessin complet
+
+\`\`\`python
+import matplotlib.pyplot as plt
+from sklearn.inspection import PartialDependenceDisplay
+
+fig, axes = plt.subplots(1, 2, figsize=(8.4, 3.6), sharey=True)
+PartialDependenceDisplay.from_estimator(
+    foret, X_train, ["heure", "passagers"], ax=axes, kind="both",
+    subsample=40, random_state=0, grid_resolution=25,
+    ice_lines_kw={"color": "#8f98a5", "linewidth": 0.7, "label": None},
+    pd_line_kw={"color": "#e8141c", "linewidth": 2.6, "linestyle": "-",
+                "label": None})
+axes[0].set_xlabel("Heure de départ")
+axes[1].set_xlabel("Nombre de passagers")
+axes[0].set_ylabel("Retard prévu, en minutes")
+axes[1].set_ylabel("")
+axes[0].set_title("Deux bosses par jour")
+axes[1].set_title("Cela monte avec le monde")
+for ax in axes:
+    if ax.get_legend():
+        ax.get_legend().remove()
+plt.show()
+\`\`\`
+
+\`\`\`figure
+ia5/effets
+En rouge, la moyenne. En gris, quarante trajets suivis un par un.
+\`\`\`
+
+Les lignes grises sont précieuses. Si elles sont parallèles, l’effet est le même pour tous. Si certaines montent quand d’autres restent plates, il y a une **interaction** : l’heure de pointe ne gêne pas tout le monde pareil.
+
+## Trois pièges
+
+**Les situations impossibles.** Pour dessiner la courbe, on a créé des trajets à 6 heures du matin avec 50 passagers. Ils n’existent pas. Le modèle répond quand même, au hasard ou presque.
+
+**Les bords.** À droite, il n’y a presque plus de données. La courbe y est décidée par quatre ou cinq trajets. On regarde toujours où sont les exemples : de petits traits, sur l’axe, le montrent.
+
+**Les fausses causes.** Le retard prévu monte avec les passagers. Faut-il refuser du monde ? Non ! Les cars sont pleins **aux heures de pointe**. Une partie de l’effet attribué aux passagers appartient aux bouchons.
+
+!attention La courbe décrit **le modèle**, pas le monde. Si le modèle se trompe, elle dessine très joliment son erreur.
+
+## Quand le dessin contredit le métier
+
+C’est le moment le plus utile. On montre la courbe à Séraphin.
+
+| Ce qu’il dit | Ce que l’on fait |
+| « Oui, c’est cela » | On gagne sa confiance |
+| « Impossible après 18 heures » | On cherche une erreur dans les données |
+| « Bizarre, mais intéressant » | On vérifie sur d’autres trajets |
+| « Cela devrait toujours monter » | On peut l’imposer au modèle |
+
+Pour la dernière ligne, certains modèles acceptent une **contrainte** : « plus il y a de kilomètres, jamais moins de retard ». On ajoute l’option \`monotonic_cst\` au boosting de scikit-learn. Le modèle devient plus raisonnable, et plus facile à défendre.
+
+= Contrainte de monotonie : Règle imposée au modèle : quand cette colonne augmente, la prévision ne doit jamais baisser, ou jamais monter.
+
+\`\`\`python
+from sklearn.ensemble import HistGradientBoostingRegressor
+
+for regle in (None, {"km": 1}):
+    m = HistGradientBoostingRegressor(max_leaf_nodes=6, max_iter=100,
+                                      monotonic_cst=regle, random_state=0)
+    m.fit(X_train, y_train)
+    e = (m.predict(X_test) - y_test).abs().mean()
+    courbe = [m.predict(X_train.assign(km=k)).mean() for k in (21, 47, 62, 78)]
+    print("Règle :", "oui" if regle else "non", " erreur", round(e, 2),
+          " effet des km", [round(float(c), 1) for c in courbe])
+\`\`\`
+
+\`\`\`resultat
+Règle : non  erreur 2.12  effet des km [5.6, 6.6, 11.0, 8.2]
+Règle : oui  erreur 2.17  effet des km [5.5, 6.7, 9.6, 9.6]
+\`\`\`
+
+Sans la règle, le modèle dit que 78 kilomètres donnent moins de retard que 62. C’est vrai dans nos données, car 62 kilomètres, c’est **Luxembourg**, et ses bouchons. La distance servait de déguisement à la ville. Avec la règle, l’erreur augmente un peu. Le modèle perd son déguisement. La bonne solution n’était donc pas la contrainte, mais une colonne « ville ».
+
+? Une courbe montre que le risque de crédit baisse quand le revenu passe de 9 000 à 9 500 €, puis remonte à 10 000. Que penser ?
+~ Il faut viser 9 500 €
++ C’est sans doute du bruit : peu de clients à cet endroit
+~ Le modèle a découvert un secret
+~ Il faut supprimer le revenu
+> On regarde le nombre de clients dans cette zone, et on envisage une contrainte de monotonie.
+
+?! Une courbe montre que les ventes prévues baissent quand le prix baisse. Un commerçant s’étonne. Donnez deux explications, et une façon de savoir.
+> Le magasin baisse ses prix quand les ventes sont déjà mauvaises : les prix bas accompagnent les mauvais jours, sans les causer.
+> Les produits bradés sont ceux dont personne ne veut.
+> Pour savoir : faire un essai. On tire au sort quelques semaines ou quelques magasins, on baisse le prix, et on compare.
+
+!scene Ursule punaise la courbe des deux bosses au guichet. « On dirait un chameau. » Séraphin se penche. « C’est une journée. — C’est ce que je dis », répond Ursule.
+
+!retenir Pour voir un effet, on fait semblant que tout le monde a la même valeur, et on fait la moyenne. On montre le dessin au métier. Il décrit le modèle, jamais les causes.
+
+# Expliquer une prévision | 3
+
+Une passagère au guichet : « Votre écran annonce 18 minutes de retard. Pourquoi 18 ? » Ursule se retourne vers Maxence. Maxence se retourne vers la forêt. La forêt, qui a cent arbres, n’a rien à déclarer. Il faut apprendre à traduire.
+
+## Première façon : « et si ? »
+
+On change une chose à la fois, et on regarde ce qui bouge.
+
+\`\`\`python
+import pandas as pd
+from sklearn.ensemble import RandomForestRegressor
+from sklearn.model_selection import train_test_split
+
+trajets = pd.read_csv("trajets.csv", sep=";", parse_dates=["jour"])
+indices = ["km", "heure", "pluie", "travaux", "passagers"]
+X_train, X_test, y_train, y_test = train_test_split(
+    trajets[indices], trajets["retard"], test_size=0.25, random_state=0)
+foret = RandomForestRegressor(100, min_samples_leaf=3, random_state=0)
+foret.fit(X_train, y_train)
+
+demain = pd.DataFrame([[62, 8, 2.0, 1, 38]], columns=indices)
+print("Prévision :", foret.predict(demain)[0].round(1), "minutes")
+for colonne, valeur in (("heure", 14), ("travaux", 0), ("passagers", 20)):
+    autre = foret.predict(demain.assign(**{colonne: valeur}))[0]
+    print(f"Avec {colonne} = {valeur} : {autre:.1f}")
+\`\`\`
+
+\`\`\`resultat
+Prévision : 18.1 minutes
+Avec heure = 14 : 17.4
+Avec travaux = 0 : 16.5
+Avec passagers = 20 : 13.6
+\`\`\`
+
+C’est l’explication que les gens préfèrent. « Sans les travaux, ce serait une minute et demie de moins. » On l’appelle **explication contrefactuelle**. Le mot est affreux, l’idée est lumineuse.
+
+= Explication contrefactuelle : Réponse à la question « qu’aurait-il fallu changer pour obtenir un autre résultat ? ».
+
+Elle a un défaut : elle ne dit pas la part de chacun. Les morceaux ne s’additionnent pas.
+
+## Deuxième façon : partager le gâteau
+
+En moyenne, le modèle annonce 7,3 minutes de retard. Ici, il en annonce 18,1. Il y a donc 10,8 minutes à partager entre les cinq indices. Qui en est responsable, et de combien ?
+
+Le problème a été résolu en 1953 par un mathématicien, Lloyd Shapley, qui se demandait comment partager équitablement le gain d’une équipe. L’idée : on fait entrer les joueurs **un par un**, on note ce que chacun apporte, et on recommence **dans tous les ordres possibles**. La part de chacun est la moyenne de ses apports.
+
+= Valeurs de Shapley : Partage équitable d’une prévision entre les indices, obtenu en les faisant entrer dans tous les ordres possibles.
+
+\`\`\`python
+from functools import cache
+from itertools import permutations
+
+fond = X_train.sample(60, random_state=0)
+
+@cache
+def prevision(connus):
+    essai = fond.copy()
+    for c in connus:
+        essai[c] = demain[c][0]
+    return foret.predict(essai).mean()
+
+part = dict.fromkeys(indices, 0)
+ordres = list(permutations(indices))
+for ordre in ordres:
+    connus = frozenset()
+    for c in ordre:
+        part[c] += prevision(connus | {c}) - prevision(connus)
+        connus |= {c}
+part = pd.Series(part) / len(ordres)
+print("Départ, retard moyen :", prevision(frozenset()).round(1))
+print(part.sort_values(ascending=False).round(1).to_string())
+print("Total :", round(prevision(frozenset()) + part.sum(), 1))
+\`\`\`
+
+\`\`\`resultat
+Départ, retard moyen : 7.3
+km           4.3
+travaux      3.0
+passagers    2.9
+heure        0.8
+pluie       -0.2
+Total : 18.1
+\`\`\`
+
+Les parts s’additionnent exactement. On peut lire à la passagère : « D’habitude, 7 minutes. La route de Luxembourg en ajoute plus de 4, les travaux 3, le monde 3, l’heure presque 1. Cela fait 18. »
+
+Il y a 120 ordres pour cinq indices. Pour vingt indices, il y en aurait des milliards de milliards. Une bibliothèque célèbre, **SHAP**, utilise des raccourcis pour aller vite, surtout avec les arbres.
+
+## Dessiner la réponse
+
+\`\`\`python
+import matplotlib.pyplot as plt
+
+noms = {"km": "62 km, Luxembourg", "travaux": "Travaux sur la route",
+        "passagers": "38 passagers", "heure": "Départ à 8 h",
+        "pluie": "2 mm de pluie"}
+trie = part.sort_values()
+fig, ax = plt.subplots(figsize=(6.6, 3))
+ax.barh([noms[c] for c in trie.index], trie, height=0.55,
+        color=["#e8141c" if v > 0 else "#0b6fae" for v in trie])
+ax.axvline(0, color="#5b616b", linewidth=1)
+ax.set_xlabel("Minutes ajoutées ou retirées")
+ax.set_title("Pourquoi 18 minutes, et pas 7")
+plt.show()
+\`\`\`
+
+\`\`\`figure
+ia5/pourquoi
+Chaque barre est une raison. Ensemble, elles font passer de 7 à 18 minutes.
+\`\`\`
+
+## Qui a droit à une explication ?
+
+En Europe, une personne touchée par une décision automatisée importante a des droits. Deux arrêts de la Cour de justice de l’Union européenne ont éclairé la règle.
+
+- **Décembre 2023, affaire SCHUFA** : calculer une note de crédit sur laquelle une banque s’appuie fortement, c’est déjà prendre une décision automatisée.
+- **Février 2025, affaire Dun & Bradstreet Austria** : la personne a droit à une explication claire de la façon dont ses données ont pesé dans le résultat. Une formule compliquée ne suffit pas.
+
+Les deux façons de ce chapitre répondent bien à cette demande. « Si votre ancienneté était de deux ans au lieu de six mois, la réponse serait oui. » C’est court, vrai et utile.
+
+!attention Une explication décrit le raisonnement **du modèle**. Si le modèle est injuste, l’explication sera claire, et l’injustice aussi. Expliquer ne répare rien.
+
+| À qui parle-t-on ? | Explication conseillée |
+| Une cliente | Deux raisons, et ce qu’elle peut changer |
+| Ursule, au guichet | Trois mots à côté du nom |
+| Philomène | Le dessin des barres |
+| Un contrôleur | Données, méthode, limites, par écrit |
+
+? Un refus de location dit : « Score insuffisant : 0,43. » Que manque-t-il ?
+~ Plus de chiffres après la virgule
++ Les raisons principales, et ce qui aurait changé la réponse
+~ Le nom de l’algorithme
+~ Rien
+> Un score n’est pas une explication. C’est la question, écrite autrement.
+
+?! Un modèle évalue des appartements. Valeur moyenne : 420 000 €. Pour le vôtre : surface +90 000 €, étage sans ascenseur −25 000 €, quartier +40 000 €, énergie −35 000 €. Donnez la prévision, rédigez trois phrases pour le propriétaire, et une phrase « et si ».
+> Prévision : 420 000 + 90 000 − 25 000 + 40 000 − 35 000 = 490 000 €.
+> « Votre appartement est estimé à 490 000 €, soit 70 000 € de plus que la moyenne. »
+> « Sa surface et son quartier font monter le prix. »
+> « L’absence d’ascenseur et la note d’énergie le font baisser. »
+> « Avec une meilleure isolation, l’estimation gagnerait jusqu’à 35 000 €. » On ajoute que c’est le modèle qui parle, pas une promesse de vente.
+
+!scene Ursule récite l’explication à la passagère. « D’accord, dit celle-ci. Et pour que ce soit zéro ? » Ursule consulte le tableau. « Il faudrait partir à 14 heures, seule, sans pluie, vers Bastogne. » La passagère réfléchit. « C’est joli, Bastogne ? »
+
+!retenir « Et si ? » dit ce qui changerait la réponse. Les valeurs de Shapley partagent la prévision entre les indices, et tout s’additionne. On adapte la phrase à la personne. Une explication claire est un droit, pas une politesse.
+
+# Des erreurs inégales | 3
+
+Mme Reuter réserve par téléphone depuis 1987. Elle est toujours venue. Pourtant, Ursule l’appelle presque chaque samedi, à 7 heures, pour vérifier. « Vous ne me faites plus confiance ? » demande-t-elle. Ursule regarde la liste. Puis elle remarque quelque chose. Les clients qui réservent **par téléphone** y sont étrangement nombreux.
+
+%base
+# python
+%prepare
+import random, math
+random.seed(77)
+def ecrire(nom, titre, lignes):
+    with open(nom, "w", encoding="utf-8") as f:
+        f.write(titre + "\\n")
+        for l in lignes: f.write(";".join("" if x is None else str(x) for x in l) + "\\n")
+def borne(x, a, b): return max(a, min(b, x))
+lieux = {"Trèves": 25, "Cologne": 45, "Reims": 48, "Bruges": 59, "Colmar": 65}
+r = []
+for i in range(1200):
+    d = random.choice(list(lieux)); canal = random.choices(["guichet", "téléphone", "site"], [3, 3, 5])[0]
+    delai = round(borne(random.expovariate(1 / 28), 1, 120)); places = random.choices([1, 2, 3, 4, 5, 6], [5, 9, 2, 3, 1, 1])[0]
+    voy = max(0, round(random.expovariate(1 / 4))); absc = min(voy, sum(random.random() < .16 for _ in range(voy)))
+    paye = int(random.random() < (.55 if canal != "téléphone" else .3)); rappel = int(random.random() < .5)
+    z = -1.3 + .028 * delai + 1.0 * absc - .14 * voy - 2.1 * paye - .9 * rappel - .22 * (places - 2) + (.55 if canal == "site" else 0) + random.gauss(0, .55)
+    r.append([5001 + i, d, lieux[d], delai, places, voy, absc, paye, rappel, canal, int(random.random() < 1 / (1 + math.exp(-1.35 * z)))])
+ecrire("reservations.csv", "numero;lieu;prix;delai;places;voyages;absences;paye;sms;canal;absent", r)
+q = []
+for i in range(1600):
+    age = random.randint(0, 26); km = round(borne(random.gauss(210, 60), 40, 420)); te = round(random.gauss(88, 4), 1); vi = round(borne(random.gauss(2.2 + .05 * age, .6), .5, 9), 1); hu = round(borne(random.gauss(4.1 - .02 * age, .35), 1.5, 5.5), 1)
+    z = -6.4 + .16 * (te - 88) + .75 * (vi - 2.8) - 1.5 * (hu - 3.8) + .06 * (age - 13) + random.gauss(0, .5)
+    pa = int(random.random() < 1 / (1 + math.exp(-1.6 * (z + 3.0))))
+    q.append([i + 1, age, km, te, vi, hu, pa])
+ecrire("moteurs.csv", "releve;age;km_jour;temperature;vibration;huile;panne", q)
+%fin
+
+## Regarder par groupe
+
+Une bonne moyenne peut cacher deux mondes. On refait donc le tableau des erreurs, groupe par groupe.
+
+\`\`\`python
+import pandas as pd
+from sklearn.compose import make_column_transformer
+from sklearn.linear_model import LogisticRegression
+from sklearn.model_selection import StratifiedKFold, cross_val_predict
+from sklearn.pipeline import make_pipeline
+from sklearn.preprocessing import OneHotEncoder, StandardScaler
+
+reservations = pd.read_csv("reservations.csv", sep=";")
+nombres = ["delai", "places", "voyages", "absences", "paye", "sms"]
+y = reservations["absent"]
+examens = StratifiedKFold(5, shuffle=True, random_state=0)
+
+def bilan(mots):
+    m = make_pipeline(make_column_transformer(
+        (OneHotEncoder(), mots), (StandardScaler(), nombres)),
+        LogisticRegression())
+    p = cross_val_predict(m, reservations, y, cv=examens,
+                          method="predict_proba")[:, 1]
+    d = reservations.assign(annonce=p, appel=p >= 2 / 14)
+    manques = (~d["appel"] & (y == 1)).sum()
+    print("Facture totale :", 2 * d["appel"].sum() + 14 * manques, "€")
+    g = d.groupby("canal")
+    return pd.DataFrame({
+        "clients": g.size(), "absents": g["absent"].mean(),
+        "annoncés": g["annonce"].mean(),
+        "dérangés": d[d["absent"] == 0].groupby("canal")["appel"].mean()
+    }).round(2)
+
+print(bilan([]))
+\`\`\`
+
+\`\`\`resultat
+Facture totale : 1570 €
+           clients  absents  annoncés  dérangés
+canal
+guichet        310     0.16      0.20      0.34
+site           567     0.23      0.17      0.24
+téléphone      323     0.17      0.23      0.45
+\`\`\`
+
+La colonne « dérangés » donne la part des clients **venus** que l’on a tout de même appelés. Par téléphone, 45 %. Sur le site, 24 %. Presque le double.
+
+Et regardez les deux colonnes du milieu. Pour le téléphone, le modèle annonce 23 % d’absents, il y en a 17 %. Pour le site, il annonce 17 %, il y en a 23 %. **Il se trompe à l’envers pour les deux groupes.**
+
+= Équité d’un modèle : Fait que les erreurs et les avantages ne pèsent pas plus lourd sur certains groupes de personnes que sur d’autres.
+
+## D’où cela vient-il ?
+
+Personne n’a voulu cela. Le canal n’est même pas dans les indices ! Mais voici ce qui se passe.
+
+\`\`\`python
+g = reservations.groupby("canal")
+print(pd.DataFrame({"payé d'avance": g["paye"].mean().round(2)}))
+\`\`\`
+
+\`\`\`resultat
+           payé d'avance
+canal
+guichet             0.55
+site                0.54
+téléphone           0.35
+\`\`\`
+
+Au téléphone, peu de gens paient d’avance. C’est moins pratique. Le modèle a appris : « pas payé, donc risqué ». Pour le site, c’est vrai. Pour Mme Reuter, qui paie en pièces à la descente du car depuis 1987, c’est faux.
+
+Ajoutons que les clients du téléphone sont souvent plus âgés. **Sans connaître l’âge, le modèle dérange surtout les personnes âgées.** Voilà comment naît une injustice sans auteur.
+
+!attention Retirer une colonne sensible ne suffit pas. D’autres colonnes la racontent à voix basse : la commune, le prénom, le moyen de paiement, l’heure d’appel.
+
+= Variable de substitution : Colonne ordinaire qui en révèle une autre, plus sensible. La commune peut trahir le revenu.
+
+## Réparer
+
+Première idée, contre-intuitive : **donner le canal** au modèle, pour qu’il comprenne que « pas payé » n’a pas le même sens partout.
+
+\`\`\`python
+print(bilan(["canal"]))
+\`\`\`
+
+\`\`\`resultat
+Facture totale : 1486 €
+           clients  absents  annoncés  dérangés
+canal
+guichet        310     0.16      0.16      0.28
+site           567     0.23      0.23      0.35
+téléphone      323     0.17      0.17      0.27
+\`\`\`
+
+Les annonces sont devenues justes dans chaque groupe. Les clients du téléphone sont moins dérangés : 27 % au lieu de 45 %. Et la facture totale baisse aussi, de 1 570 à 1 486 €. L’équité et la précision allaient dans le même sens.
+
+Ce n’est pas toujours aussi facile. Et pour certaines données, comme l’origine, la santé ou la religion, la loi interdit en général de les utiliser, même avec de bonnes intentions. On demande alors conseil avant de toucher à quoi que ce soit.
+
+## Quelle équité ?
+
+| Définition | En mots |
+| Même part d’appels | On appelle autant de monde dans chaque groupe |
+| Mêmes erreurs | Un client fidèle a la même chance d’être dérangé, quel que soit son groupe |
+| Mêmes promesses | « 30 % de risque » veut dire 30 % dans tous les groupes |
+
+Ces trois définitions ont l’air sœurs. Mais des chercheurs ont montré que, dès que les groupes ont des taux différents, on ne peut pas toutes les obtenir à la fois. Regardez notre second tableau : les promesses sont tenues partout, et les clients du site sont pourtant plus dérangés que les autres. Il faut donc **choisir**, et dire pourquoi. Ce choix n’est pas informatique.
+
+## La visite de contrôle
+
+1. Quels groupes peuvent souffrir de nos erreurs ? Âge, langue, commune, handicap, canal.
+2. Combien de personnes dans chaque groupe ? Sous une cinquantaine de cas, on reste prudent.
+3. Précision, rappel et personnes dérangées pour chacun.
+4. Que coûte une erreur à ces personnes ?
+5. Peuvent-elles protester, et quelqu’un répond-il ?
+
+? Un modèle de recrutement n’utilise ni le nom ni le sexe. Est-il forcément équitable ?
+~ Oui, il ne sait rien
++ Non : le club de sport, le prénom des références ou une pause dans la carrière peuvent le révéler
+~ Oui, si sa note est bonne
+~ Non, car tous les modèles sont injustes
+> On ne se contente pas de retirer des colonnes. On mesure les résultats par groupe.
+
+?! Un logiciel lit la voix des clients. Taux de mots bien compris : 96 % en français de Paris, 91 % avec un accent luxembourgeois, 78 % avec un accent portugais. Moyenne pondérée annoncée : 94 %. Que dites-vous à la direction ? Donnez une action pour demain et une pour l’an prochain.
+> « La moyenne cache que le service marche mal pour une grande partie de nos clients au Luxembourg. »
+> Demain : proposer une touche « parler à une personne » dès la première phrase mal comprise.
+> L’an prochain : ajouter des voix variées à l’entraînement, avec l’accord des gens, et suivre le taux par accent.
+> On écrit un minimum acceptable pour **chaque** groupe, pas seulement pour la moyenne.
+
+!scene Samedi, 7 heures. Le téléphone de Mme Reuter ne sonne pas. À 7 h 20, c’est elle qui appelle. « Tout va bien, Ursule ? Je m’inquiétais. »
+
+!retenir Une bonne moyenne peut cacher un groupe maltraité. On mesure toujours par groupe. Retirer une colonne sensible ne suffit pas. Choisir une définition de l’équité est une décision humaine, à écrire et à défendre.
+
+# Faire le point : le devis de Gontran | 3
+
+Philomène veut savoir combien coûtera une réparation **avant** que Gontran n’ait la tête dans le moteur. Gontran a sa méthode : il siffle. Un sifflement court, c’est moins de cent euros. Un long, c’est l’embrayage. Maxence propose un complément.
+
+%base
+# python
+%prepare
+import random, math
+from datetime import date, timedelta
+random.seed(2027)
+def ecrire(nom, titre, lignes):
+    with open(nom, "w", encoding="utf-8") as f:
+        f.write(titre + "\\n")
+        for l in lignes: f.write(";".join("" if x is None else str(x) for x in l) + "\\n")
+cars = {"Germaine": 28, "Raoul": 21, "Bernadette": 17, "Tornade": 15, "Pivert": 13, "Citrouille": 11, "Zazie": 9, "Le Grand Bleu": 8, "Mirliton": 6, "Pistache": 5, "Fusée": 3, "Bébé": 1}
+pieces = {"essuie-glace": (45, 9), "ampoule": (30, 9), "plaquettes": (210, 8), "filtre": (70, 8), "pneu": (380, 8), "rétroviseur": (160, 6), "batterie": (290, 6), "courroie": (240, 5), "porte": (420, 5), "chauffage": (510, 4), "freins": (760, 4), "siège": (130, 4), "alternateur": (680, 3), "pompe à eau": (590, 3), "amortisseur": (820, 3), "radiateur": (900, 2), "embrayage": (1900, 2), "injecteur": (1300, 2), "démarreur": (610, 2), "climatisation": (1500, 2), "suspension": (1150, 1.5), "turbo": (2600, 1), "direction": (1700, 1), "échappement": (740, 1), "boîte de vitesses": (4200, .8), "klaxon": (55, .7), "moteur": (6800, .5), "pare-brise": (980, .5), "réservoir": (870, .4), "toit": (1250, .3)}
+noms, poids = list(pieces), [p[1] for p in pieces.values()]
+f = []
+for i in range(1000):
+    j = date(2024, 1, 8) + timedelta(random.randrange(1050)); car = random.choices(list(cars), [2 + a / 6 for a in cars.values()])[0]
+    age = cars[car]; km = round(age * 62 + random.gauss(40, 45)); km = max(8, km); piece = random.choices(noms, poids)[0]
+    remorque = random.random() < .07 + .004 * age; urgence = int(remorque or random.random() < .2); heures = round(max(.3, random.gauss(1.2 + math.log(pieces[piece][0]) / 2.2 - 1.6, .6)), 1)
+    c = pieces[piece][0] * math.exp(random.gauss(0, .2) + .011 * age + (.45 if remorque else 0) + (.18 if urgence and not remorque else 0))
+    frais = round(c * .015 * math.exp(random.gauss(0, .06)), 2)
+    f.append([j, car, age, None if remorque and random.random() < .9 or random.random() < .03 else km, piece, urgence, heures, frais, round(c)])
+for k in (77, 312, 505, 841): f[k][8] *= 100
+f.sort(key=lambda x: x[0])
+ecrire("reparations.csv", "numero;jour;car;age;km;piece;urgence;heures;frais;cout", [[i + 1] + l for i, l in enumerate(f)])
+%fin
+
+## Tout le module en une page
+
+On nettoie, on fabrique, on remplit, on freine. Et comme les réparations ont une date, on garde les 200 dernières pour l’examen final.
+
+\`\`\`python
+import numpy as np
+import pandas as pd
+from sklearn.compose import TransformedTargetRegressor, make_column_transformer
+from sklearn.impute import SimpleImputer
+from sklearn.linear_model import Ridge
+from sklearn.model_selection import GridSearchCV, KFold
+from sklearn.pipeline import make_pipeline
+from sklearn.preprocessing import OneHotEncoder, StandardScaler
+
+r = pd.read_csv("reparations.csv", sep=";", parse_dates=["jour"])
+habituel = r.groupby("piece")["cout"].transform("median")
+virgule = r["cout"] > 20 * habituel
+r.loc[virgule, "cout"] /= 100
+print("Virgules corrigées :", virgule.sum())
+
+nombres = ["age", "km", "urgence", "heures"]
+avant, apres = r.iloc[:800], r.iloc[800:]
+chaine = TransformedTargetRegressor(
+    make_pipeline(make_column_transformer(
+        (OneHotEncoder(handle_unknown="ignore"), ["piece"]),
+        (make_pipeline(SimpleImputer(strategy="median", add_indicator=True),
+                       StandardScaler()), nombres)), Ridge()),
+    func=np.log, inverse_func=np.exp)
+recherche = GridSearchCV(
+    chaine, {"regressor__ridge__alpha": [0.01, 0.1, 1, 10]},
+    cv=KFold(5, shuffle=True, random_state=0),
+    scoring="neg_mean_absolute_error")
+recherche.fit(avant[nombres + ["piece"]], avant["cout"])
+print("Frein choisi :", recherche.best_params_["regressor__ridge__alpha"])
+print("Erreur en validation :", round(-recherche.best_score_), "€")
+\`\`\`
+
+\`\`\`resultat
+Virgules corrigées : 4
+Frein choisi : 0.01
+Erreur en validation : 107 €
+\`\`\`
+
+Remarquez le nom du bouton : \`regressor__ridge__alpha\`. On descend d’étage en étage, avec deux traits bas à chaque fois.
+
+La médiane par pièce est calculée ici sur tout le fichier, mais seulement pour **trouver les virgules**, pas pour prévoir. C’est un contrôle de saisie, le même que l’on ferait au moment d’écrire la facture.
+
+## L’examen final
+
+\`\`\`python
+prevu = recherche.predict(apres[nombres + ["piece"]])
+reel = apres["cout"].to_numpy()
+part = np.abs(prevu - reel) / reel
+print("Erreur moyenne :", round(np.abs(prevu - reel).mean()), "€")
+print("Une fois sur deux, moins de", f"{np.median(part):.0%}", "du prix")
+print("À 25 % près :", f"{(part < 0.25).mean():.0%}", "des devis")
+
+siffle = avant.groupby("piece")["cout"].median()
+s = apres["piece"].map(siffle).fillna(avant["cout"].median()).to_numpy()
+print("Prix habituel de la pièce, erreur :", round(np.abs(s - reel).mean()), "€")
+\`\`\`
+
+\`\`\`resultat
+Erreur moyenne : 92 €
+Une fois sur deux, moins de 13% du prix
+À 25 % près : 79% des devis
+Prix habituel de la pièce, erreur : 112 €
+\`\`\`
+
+Le modèle de référence, c’est ici le prix habituel de la pièce. C’est déjà une bonne méthode, à la portée d’un tableur. Le modèle fait mieux, sans écraser. On le dit tel quel.
+
+## Une fourchette, pas un prix
+
+Un devis précis à l’euro près est un mensonge poli. On regarde comment les prix réels s’éloignent de la prévision, dans l’entraînement, et on en tire une fourchette.
+
+\`\`\`python
+from sklearn.model_selection import cross_val_predict
+
+modele = recherche.best_estimator_
+croise = cross_val_predict(modele, avant[nombres + ["piece"]], avant["cout"],
+                           cv=KFold(5, shuffle=True, random_state=0))
+bas, haut = np.quantile(avant["cout"] / croise, [0.1, 0.9])
+dedans = (reel > prevu * bas) & (reel < prevu * haut)
+print(f"Fourchette : de {bas:.0%} à {haut:.0%} de la prévision")
+print("Prix réels dans la fourchette :", f"{dedans.mean():.0%}")
+
+demain = pd.DataFrame({"age": [28, 5], "km": [np.nan, 340], "urgence": [1, 0],
+                       "heures": [3.1, 1.2], "piece": ["embrayage", "batterie"]})
+p = modele.predict(demain)
+for piece, x in zip(demain["piece"], p):
+    print(f"{piece:10} entre {x * bas:5.0f} et {x * haut:5.0f} €")
+\`\`\`
+
+\`\`\`resultat
+Fourchette : de 76% à 133% de la prévision
+Prix réels dans la fourchette : 84%
+embrayage  entre  2767 et  4858 €
+batterie   entre   233 et   408 €
+\`\`\`
+
+On visait 80 % des prix dans la fourchette. On les y trouve à peu près. Le premier exemple est Germaine, sur une remorque : ses kilomètres sont vides, et le modèle a compris ce que cela veut dire.
+
+## Ce que ce module a changé
+
+| Geste | Ce qu’il apporte |
+| Écouter Séraphin | De bonnes colonnes, le plus gros gain |
+| Comprendre les trous | Une information de plus, au lieu de lignes perdues |
+| Corriger les virgules, passer au logarithme | Des erreurs en pourcentage raisonnables |
+| Traquer les fuites | Une note à laquelle on peut croire |
+| Freiner et régler | Quelques pour cent, sans miracle |
+| Mélanger, dessiner, expliquer | La confiance de ceux qui l’utilisent |
+| Mesurer par groupe | Personne d’oublié |
+
+? Vous avez une journée pour améliorer un modèle. Dans quel ordre ?
+~ Réglages, réglages, puis réglages
++ Regarder les plus grosses erreurs avec le métier, fabriquer des colonnes, puis régler
+~ Changer d’algorithme toutes les heures
+~ Ajouter toutes les colonnes possibles
+> Les idées viennent des erreurs et des gens. Les boutons viennent en dernier.
+
+?! Relisez la fourchette de la batterie. Gontran trouve que le modèle se trompe toujours sur les batteries d’hiver. Que faites-vous, étape par étape ?
+> On vérifie : on compare les erreurs sur les batteries selon le mois.
+> S’il a raison, on cherche la cause : prix plus élevés, urgences plus nombreuses le matin de gel ?
+> On fabrique une colonne connue à l’avance : « mois froid », ou mieux, « gel annoncé cette nuit ».
+> On mesure par validation croisée, puis sur de nouvelles réparations.
+> On remercie Gontran, et on lui montre le résultat, même s’il est décevant.
+
+!scene Philomène lit le premier devis : « Embrayage de Germaine, entre 2 800 et 4 900 euros. » Gontran s’approche, réfléchit, et siffle. Très longtemps. « Il a raison », dit-il.
+
+!retenir On gagne d’abord avec les colonnes, ensuite avec le nettoyage, enfin avec les réglages. On compare à une référence honnête, on donne une fourchette, et on explique. Un bon modèle est surtout un modèle que l’on comprend.
+
+# Ranger sans étiquette | 4
+
+Ursule a vidé la boîte des cartes d’abonnés sur le comptoir. Quatre cent vingt. « Je dois écrire une seule lettre pour tout ce monde ? » Une étudiante et un club de randonneurs de soixante-dix ans ne rêvent pas du même car. Il faudrait faire des tas. Mais personne n’a jamais dit lesquels.
+
+%base
+# python
+%prepare
+import random, math
+random.seed(404)
+def ecrire(nom, titre, lignes):
+    with open(nom, "w", encoding="utf-8") as f:
+        f.write(titre + "\\n")
+        for l in lignes: f.write(";".join("" if x is None else str(x) for x in l) + "\\n")
+def borne(x, a, b): return max(a, min(b, x))
+g = random.gauss
+def pendulaire(): return [g(190, 25), g(38, 12), g(4, 3), g(7.6, .6), g(1.05, .1), g(2, 1.5), g(33, 9)]
+def excursion(): return [g(9, 3), g(170, 45), g(78, 12), g(9.4, .7), g(2.1, .5), g(35, 12), g(66, 7)]
+def etudiant(): return [g(62, 14), g(55, 14), g(46, 12), g(15.5, 1.8), g(1.1, .15), g(3, 2), g(21, 2)]
+def famille(): return [g(16, 5), g(95, 30), g(88, 7), g(10.5, 1), g(4, .7), g(14, 6), g(39, 5)]
+c = []
+for i in range(420):
+    f = random.choices([pendulaire, excursion, etudiant, famille], [4, 3, 3, 2])[0]
+    v, d, w, h, p, a, age = f()
+    c.append([7001 + i, round(borne(v, 1, 260)), round(borne(d, 12, 320)), round(borne(w, 0, 100)), round(borne(h, 5, 22), 1), round(borne(p, 1, 6), 1), round(borne(a, 0, 90)), round(borne(age, 16, 88))])
+ecrire("voyageurs.csv", "carte;voyages;distance;part_weekend;heure;personnes;avance;age", c)
+s = []
+for k in range(1500):
+    t = random.gauss(0, 1)
+    s.append([k + 1, round(88 + 3 * t + random.gauss(0, .8), 1), round(2300 + 210 * t + random.gauss(0, 60)), round(4 + .1 * t + random.gauss(0, .12), 2)])
+for k, x in {211: [99.5, 2280, 3.95], 640: [84.0, 2850, 4.1], 641: [84.5, 2830, 4.05], 987: [88.2, 2310, 2.7], 1203: [109.0, 2900, 3.4], 1204: [111.5, 2960, 3.2]}.items(): s[k - 1] = [k] + x
+ecrire("sondes.csv", "releve;temperature;tours;pression", s)
+noms = ["Reims", "Colmar", "Bruges", "Trèves", "Cologne", "Metz", "Strasbourg", "Bastogne"]
+gout = {"vin": [5, 5, 2, 4, 2, 3, 4, 1], "marche": [2, 4, 5, 4, 5, 3, 5, 2], "histoire": [3, 2, 3, 5, 3, 5, 3, 5]}
+n = []
+for i in range(60):
+    a = gout[random.choice(list(gout))]
+    for k, l in enumerate(noms):
+        if random.random() < .5: n.append([f"V{i + 1:02d}", l, round(borne(a[k] + random.gauss(0, .7), 1, 5))])
+ecrire("notes.csv", "client;lieu;note", n)
+%fin
+
+## Un travail sans corrigé
+
+Jusqu’ici, chaque ligne avait une réponse : un retard, une absence, un prix. Ici, il n’y a **pas de cible**. On demande à la machine : « Qui ressemble à qui ? »
+
+\`\`\`python
+import pandas as pd
+
+voyageurs = pd.read_csv("voyageurs.csv", sep=";")
+print(voyageurs.drop(columns="carte").head(4).to_string(index=False))
+\`\`\`
+
+\`\`\`resultat
+ voyages  distance  part_weekend  heure  personnes  avance  age
+     188        39             7    8.0        1.0       3   48
+      79        38            48   16.5        1.3       3   20
+     177        38             2    7.9        1.1       2   38
+     161        43             4    8.6        1.0       0   26
+\`\`\`
+
+| Colonne | Sens |
+| voyages | Voyages dans l’année |
+| distance | Distance moyenne, en kilomètres |
+| part_weekend | Part des voyages le week-end, en pour cent |
+| heure | Heure moyenne de départ |
+| personnes | Nombre moyen de personnes |
+| avance | Jours entre la réservation et le départ |
+| age | Âge |
+
+= Regroupement : Recherche automatique de groupes de lignes qui se ressemblent, sans réponse connue. En anglais, « clustering ».
+
+## La méthode des drapeaux
+
+L’algorithme le plus connu s’appelle **k-moyennes**. On l’imagine sur une place de village.
+
+1. On plante quatre drapeaux au hasard.
+2. Chacun rejoint le drapeau le plus proche.
+3. Chaque drapeau se déplace au milieu de son groupe.
+4. On recommence les étapes 2 et 3 jusqu’à ce que plus personne ne bouge.
+
+%flux Les k-moyennes : Planter des drapeaux > Rejoindre le plus proche > Déplacer le drapeau au milieu > Recommencer > Plus rien ne bouge
+
+= K-moyennes : Méthode de regroupement où chacun rejoint le centre le plus proche, et où chaque centre se place au milieu de son groupe. En anglais, « k-means ».
+
+\`\`\`python
+from sklearn.cluster import KMeans
+from sklearn.pipeline import make_pipeline
+from sklearn.preprocessing import StandardScaler
+
+indices = ["voyages", "distance", "part_weekend", "heure", "personnes",
+           "avance", "age"]
+tas = make_pipeline(StandardScaler(), KMeans(4, n_init=10, random_state=0))
+voyageurs["groupe"] = tas.fit_predict(voyageurs[indices])
+moyennes = voyageurs.groupby("groupe")[indices].mean().round(0).astype(int)
+print(moyennes.assign(cartes=voyageurs["groupe"].value_counts()).T)
+\`\`\`
+
+\`\`\`resultat
+groupe          0    1    2    3
+voyages        62   16  190    9
+distance       56  101   39  162
+part_weekend   46   88    5   78
+heure          15   11    8    9
+personnes       1    4    1    2
+avance          3   13    2   34
+age            21   39   33   66
+cartes        113   71  126  110
+\`\`\`
+
+Lisez colonne par colonne. Le groupe 2 voyage 190 fois par an, le matin, seul, en semaine : ce sont les gens qui vont travailler. Le groupe 3 a 66 ans, voyage loin, le week-end, et réserve un mois avant. Le groupe 1 se déplace à quatre. Le groupe 0 a 21 ans et part l’après-midi.
+
+La machine n’a pas écrit « étudiants » ou « familles ». Elle a rendu des **numéros**. Les noms, c’est nous. Et c’est la moitié du travail.
+
+## Deux précautions
+
+**La même échelle.** La méthode mesure des distances, comme les voisins. Sans mise à l’échelle, les voyages et les kilomètres décideraient de tout.
+
+**Plusieurs départs.** Les drapeaux sont plantés au hasard. Un mauvais départ peut donner de mauvais tas. \`n_init=10\` recommence dix fois et garde le meilleur résultat.
+
+\`\`\`python
+import numpy as np
+
+Z = StandardScaler().fit_transform(voyageurs[indices])
+for depart in range(6):
+    m = KMeans(4, n_init=1, init="random", random_state=depart).fit(Z)
+    print("Départ", depart, ": distance totale", round(m.inertia_),
+          " tailles", sorted(np.bincount(m.labels_).tolist()))
+\`\`\`
+
+\`\`\`resultat
+Départ 0 : distance totale 728  tailles [50, 64, 126, 180]
+Départ 1 : distance totale 380  tailles [71, 110, 113, 126]
+Départ 2 : distance totale 728  tailles [54, 60, 126, 180]
+Départ 3 : distance totale 911  tailles [52, 74, 117, 177]
+Départ 4 : distance totale 732  tailles [62, 64, 114, 180]
+Départ 5 : distance totale 380  tailles [71, 110, 113, 126]
+\`\`\`
+
+La « distance totale » dit combien les gens sont loin de leur drapeau. Plus elle est petite, mieux c’est. Deux départs sur six ont trouvé le bon arrangement, à 380. Les quatre autres se sont coincés dans un mauvais, presque deux fois plus lâche. Voilà pourquoi on recommence dix fois.
+
+!attention Les numéros de groupes n’ont pas d’ordre et peuvent changer d’un calcul à l’autre. Le « groupe 2 » d’aujourd’hui sera peut-être le « groupe 0 » demain. On enregistre le modèle, et on donne des noms.
+
+## À quoi servent des groupes ?
+
+- Écrire quatre lettres au lieu d’une, ou de quatre cent vingt.
+- Comprendre à qui l’on vend vraiment.
+- Choisir quelques personnes représentatives à interroger.
+- Fabriquer une colonne de plus pour un autre modèle.
+
+? Quelle différence entre classer et regrouper ?
+~ Aucune
++ Pour classer, on connaît les catégories et on a des exemples ; pour regrouper, on les cherche
+~ Regrouper est toujours plus précis
+~ Classer ne marche qu’avec deux catégories
+> S’il existe une réponse juste dans vos données, utilisez-la. On ne regroupe que lorsqu’il n’y en a pas.
+
+?! Faites les k-moyennes à la main, avec deux drapeaux. Âges : 18, 20, 22, 60, 64. Drapeaux de départ : 18 et 20. Déroulez les étapes jusqu’à ce que rien ne bouge.
+> Tour 1. Drapeau 18 : seulement 18. Drapeau 20 : 20, 22, 60, 64.
+> Milieux : 18, et (20 + 22 + 60 + 64) / 4 = 41,5.
+> Tour 2. Plus proches de 18 : 18, 20, 22. Plus proches de 41,5 : 60 et 64.
+> Milieux : 20 et 62.
+> Tour 3. Personne ne change de groupe. C’est fini : les jeunes, et les moins jeunes.
+
+!scene Maxence cherche un nom pour le groupe 3. « Les seniors ? » Ursule, soixante-cinq ans, pose son tampon. « Les **grands voyageurs** », propose-t-elle. On adopte immédiatement « grands voyageurs ».
+
+!retenir Sans réponse connue, on cherche des ressemblances. Les k-moyennes placent des drapeaux et rapprochent les gens. On met à l’échelle, on essaie plusieurs départs. Et les noms des groupes sont un travail d’humain.
+
+# Combien de groupes ? | 4
+
+« Pourquoi quatre ? » demande Philomène. Maxence avait préparé une réponse sur l’algorithme. En vérité, il avait choisi quatre parce qu’il y a quatre chaises dans le bureau. Il existe de meilleures méthodes. Elles aident. Aucune ne décide à votre place.
+
+## Plus de groupes, toujours plus près
+
+Avec plus de drapeaux, chacun en a un plus proche. La distance totale baisse **toujours**. Avec 420 drapeaux, elle vaut zéro, et l’on est revenu à une lettre par personne. On cherche donc l’endroit où ajouter un drapeau ne sert presque plus à rien : le **coude** de la courbe.
+
+\`\`\`python
+import pandas as pd
+from sklearn.cluster import KMeans
+from sklearn.metrics import silhouette_score
+from sklearn.preprocessing import StandardScaler
+
+voyageurs = pd.read_csv("voyageurs.csv", sep=";")
+indices = ["voyages", "distance", "part_weekend", "heure", "personnes",
+           "avance", "age"]
+Z = StandardScaler().fit_transform(voyageurs[indices])
+nombres, distances, notes = range(2, 9), [], []
+for k in nombres:
+    m = KMeans(k, n_init=10, random_state=0).fit(Z)
+    distances.append(m.inertia_)
+    notes.append(silhouette_score(Z, m.labels_))
+    print(f"{k} groupes : distance {distances[-1]:5.0f}, "
+          f"silhouette {notes[-1]:.2f}")
+\`\`\`
+
+\`\`\`resultat
+2 groupes : distance  1376, silhouette 0.50
+3 groupes : distance   752, silhouette 0.59
+4 groupes : distance   380, silhouette 0.62
+5 groupes : distance   328, silhouette 0.56
+6 groupes : distance   302, silhouette 0.55
+7 groupes : distance   282, silhouette 0.50
+8 groupes : distance   259, silhouette 0.38
+\`\`\`
+
+De 3 à 4 groupes, la distance est divisée par deux. De 4 à 5, elle ne bouge presque plus. Le coude est à 4.
+
+## La silhouette
+
+La **silhouette** pose à chacun une question : « Es-tu bien au milieu des tiens, et loin des autres ? » Elle va de −1 à 1. Près de 1, le groupe est net. Près de 0, on est à la frontière. En dessous de 0, on est sans doute dans le mauvais tas.
+
+= Silhouette : Note entre −1 et 1 qui compare la distance d’une ligne à son groupe et au groupe voisin le plus proche.
+
+\`\`\`python
+import matplotlib.pyplot as plt
+
+fig, axes = plt.subplots(1, 2, figsize=(8.2, 3.3))
+axes[0].plot(nombres, distances, marker="o", linewidth=2.2)
+axes[0].set_title("Le coude")
+axes[0].set_ylabel("Distance totale")
+axes[1].plot(nombres, notes, marker="o", linewidth=2.2, color="#e8141c")
+axes[1].set_title("La silhouette")
+axes[1].set_ylabel("Note moyenne")
+for ax in axes:
+    ax.axvline(4, color="#8a8f98", linestyle="--", linewidth=1)
+    ax.set_xlabel("Nombre de groupes")
+plt.show()
+\`\`\`
+
+\`\`\`figure
+ia5/coude
+À gauche, la courbe se casse à quatre. À droite, la note est la plus haute à quatre.
+\`\`\`
+
+Ici, les deux méthodes sont d’accord, et c’est une chance. Dans la vraie vie, la courbe est souvent toute ronde, sans coude, et la silhouette hésite entre trois nombres.
+
+## Les questions qui décident vraiment
+
+| Question | Exemple |
+| Combien d’actions différentes pouvons-nous mener ? | Ursule peut écrire quatre lettres, pas onze |
+| Chaque groupe est-il assez grand ? | Un groupe de six personnes ne mérite pas une campagne |
+| Peut-on donner un nom clair à chacun ? | « Ceux qui sont un peu entre les deux » n’est pas un nom |
+| Les groupes tiennent-ils dans le temps ? | On refait le calcul le mois suivant |
+
+## Les groupes tiennent-ils ?
+
+Un bon test : on refait le regroupement sur une moitié des cartes, tirée au hasard, et on regarde si les mêmes gens restent ensemble.
+
+\`\`\`python
+from sklearn.metrics import adjusted_rand_score
+
+for k in (3, 4, 6, 8):
+    entier = KMeans(k, n_init=10, random_state=0).fit(Z)
+    accords = []
+    for i in range(5):
+        moitie = pd.DataFrame(Z).sample(frac=0.5, random_state=i).to_numpy()
+        m = KMeans(k, n_init=10, random_state=i).fit(moitie)
+        accords.append(adjusted_rand_score(entier.labels_, m.predict(Z)))
+    print(f"{k} groupes : accord moyen {sum(accords) / 5:.2f}")
+\`\`\`
+
+\`\`\`resultat
+3 groupes : accord moyen 1.00
+4 groupes : accord moyen 1.00
+6 groupes : accord moyen 0.91
+8 groupes : accord moyen 0.79
+\`\`\`
+
+Un accord de 1 veut dire : exactement les mêmes tas. Avec trois ou quatre groupes, on retrouve toujours la même chose. Avec six ou huit, les frontières bougent d’un tirage à l’autre : on a coupé au milieu d’un groupe naturel.
+
+= Stabilité d’un regroupement : Fait de retrouver les mêmes groupes quand on recommence avec d’autres données semblables.
+
+!attention La machine trouve **toujours** le nombre de groupes que vous demandez, même s’il n’y en a aucun. Donnez-lui 420 points au hasard : elle fera quatre tas, avec sérieux. Une silhouette faible et des groupes instables le révèlent.
+
+? La distance totale baisse quand on passe de 7 à 8 groupes. Est-ce une raison d’en prendre 8 ?
+~ Oui, plus c’est bas, mieux c’est
++ Non, elle baisse toujours quand on ajoute un groupe
+~ Oui, si 8 est pair
+~ Non, elle devrait monter
+> On cherche l’endroit où elle cesse de baisser beaucoup.
+
+?! Une boulangerie obtient : 2 groupes, silhouette 0,41 ; 3 groupes, 0,44 ; 5 groupes, 0,46. L’équipe peut préparer trois offres. Que conseillez-vous ? Quelles deux vérifications demandez-vous ?
+> Trois groupes. L’écart entre 0,44 et 0,46 est minuscule, et cinq offres ne seront jamais prêtes.
+> Première vérification : peut-on nommer les trois groupes en une phrase chacun ?
+> Seconde : retrouve-t-on les mêmes groupes avec les clients du mois suivant ?
+
+!scene « Donc quatre, conclut Philomène. Comme les chaises. » Maxence rougit. « Vous saviez ? — Je t’ai vu compter. »
+
+!retenir Le coude et la silhouette proposent. La stabilité vérifie. Le nombre d’actions possibles décide. Et la machine trouvera toujours des groupes, même là où il n’y en a pas.
+
+# Décrire un groupe | 4
+
+« Groupe 1, cartes : 71. » Ursule tourne la feuille dans tous les sens. « Et je leur écris quoi, au groupe 1 ? » Un numéro n’a ni prénom, ni valise, ni enfants à l’arrière. Il faut en faire un portrait, sans en faire une caricature.
+
+## Comparer à tout le monde
+
+Un groupe se décrit par **ce qui le distingue**. On compare sa moyenne à la moyenne générale, en écarts-types. Au-dessus de 1, c’est un trait fort.
+
+\`\`\`python
+import pandas as pd
+from sklearn.cluster import KMeans
+from sklearn.preprocessing import StandardScaler
+
+voyageurs = pd.read_csv("voyageurs.csv", sep=";")
+indices = ["voyages", "distance", "part_weekend", "heure", "personnes",
+           "avance", "age"]
+Z = pd.DataFrame(StandardScaler().fit_transform(voyageurs[indices]),
+                 columns=indices)
+etiquettes = KMeans(4, n_init=10, random_state=0).fit_predict(Z)
+noms = {0: "étudiants", 1: "familles", 2: "pendulaires", 3: "excursion"}
+Z["groupe"] = pd.Series(etiquettes).map(noms)
+portrait = Z.groupby("groupe").mean().T.round(1)
+print(portrait)
+\`\`\`
+
+\`\`\`resultat
+groupe        excursion  familles  pendulaires  étudiants
+voyages            -0.9      -0.8          1.4       -0.2
+distance            1.3       0.3         -0.8       -0.5
+part_weekend        0.8       1.1         -1.3       -0.1
+heure              -0.4      -0.0         -0.9        1.5
+personnes           0.2       1.9         -0.7       -0.6
+avance              1.4       0.0         -0.7       -0.6
+age                 1.5      -0.0         -0.4       -1.0
+\`\`\`
+
+Lisez une colonne. Les familles : +1,9 en nombre de personnes, et surtout le week-end. Les pendulaires : beaucoup de voyages, jamais le week-end. Les étudiants partent tard et sont jeunes. Les amateurs d’excursions sont plus âgés, partent loin et réservent tôt.
+
+\`\`\`python
+import matplotlib.pyplot as plt
+
+fig, ax = plt.subplots(figsize=(6.8, 4))
+image = ax.imshow(portrait, cmap="RdBu_r", vmin=-2, vmax=2, aspect="auto")
+ax.set_xticks(range(4), portrait.columns)
+ax.set_yticks(range(7), ["voyages", "distance", "week-end", "heure de départ",
+                         "personnes", "réserve à l'avance", "âge"])
+for i in range(7):
+    for j in range(4):
+        v = portrait.iloc[i, j]
+        ax.text(j, i, f"{v:+.1f}", ha="center", va="center",
+                color="white" if abs(v) > 1.2 else "#1a1a1a")
+ax.set_title("Rouge : plus que la moyenne. Bleu : moins.")
+plt.show()
+\`\`\`
+
+\`\`\`figure
+ia5/portraits
+Un tableau de caractères. On voit d'un regard ce qui rend chaque groupe différent.
+\`\`\`
+
+## Du nombre à la personne
+
+| Groupe | Portrait en une phrase | Ce qu’on peut leur proposer |
+| Pendulaires, 126 | Seuls, le matin, 190 fois par an | L’alerte de retard, une place réservée |
+| Étudiants, 113 | L’après-midi, 21 ans, au dernier moment | Un tarif du jeudi soir |
+| Excursion, 110 | Loin, le week-end, réservent un mois avant | Le catalogue en papier, tôt |
+| Familles, 71 | À quatre, le samedi | Quatre places ensemble, des coloriages |
+
+Remarquez la troisième colonne. Si deux groupes reçoivent la même proposition, on aurait pu les réunir.
+
+## Regarder de vraies cartes
+
+Une moyenne ne voyage pas. On sort toujours quelques cartes **proches du centre**, pour voir de vraies personnes. Et quelques cartes de la **frontière**, pour rester humble.
+
+\`\`\`python
+from sklearn.metrics import silhouette_samples
+
+voyageurs["groupe"] = Z["groupe"]
+voyageurs["net"] = silhouette_samples(Z[indices], etiquettes).round(2)
+montrer = ["voyages", "part_weekend", "heure", "personnes", "age", "groupe",
+           "net"]
+print("Au centre :")
+print(voyageurs.nlargest(3, "net")[montrer].to_string(index=False))
+print("À la frontière :")
+print(voyageurs.nsmallest(3, "net")[montrer].to_string(index=False))
+\`\`\`
+
+\`\`\`resultat
+Au centre :
+ voyages  part_weekend  heure  personnes  age      groupe  net
+     195             3    7.3        1.1   36 pendulaires 0.80
+     174             4    7.6        1.1   33 pendulaires 0.79
+     200             0    7.7        1.1   28 pendulaires 0.79
+À la frontière :
+ voyages  part_weekend  heure  personnes  age    groupe   net
+      20            89   11.8        2.7   40 excursion -0.04
+       9            88    9.5        3.0   64 excursion  0.02
+      10            89    9.3        1.4   52 excursion  0.02
+\`\`\`
+
+Les cartes de la frontière racontent des vies réelles. La première a quarante ans et voyage à deux ou trois, le week-end : petite famille, ou couple en promenade ? On ne la force pas. On leur écrit la lettre générale.
+
+## Trois fautes de goût
+
+- **Croire à ses étiquettes.** « Les étudiants » sont un groupe de cartes, pas une identité. Une infirmière de nuit y est peut-être rangée.
+- **Des noms qui jugent.** « Clients peu rentables » finit toujours par arriver sous les yeux d’un client.
+- **Enfermer les gens.** Proposer toujours la même chose à quelqu’un, c’est l’empêcher de changer. On laisse chacun voir tout le catalogue.
+
+!attention Un groupe peut révéler quelque chose de sensible sans que personne ne l’ait demandé : un rendez-vous hebdomadaire à l’hôpital, un lieu de culte. Avant d’utiliser des groupes, on les relit avec cette question : « Serais-je gêné si le client voyait sa fiche ? »
+
+? Un groupe est au-dessus de la moyenne de +0,1 partout. Que dire ?
+~ C’est le meilleur groupe
++ Il ressemble à tout le monde : ce n’est pas un vrai portrait
+~ Il faut l’appeler « les parfaits »
+~ Il contient des erreurs
+> Un groupe se décrit par ses différences. Sans différence, pas de portrait.
+
+?! Un groupe de clients d’une librairie : achats +0,2, prix moyen −0,1, part de livres pour enfants +2,3, achats en décembre +1,4, âge +0,9. Faites un portrait en deux phrases, donnez un nom respectueux, une action, et une question à vérifier.
+> Portrait : des personnes un peu plus âgées que la moyenne, qui achètent surtout des livres pour enfants. Elles viennent beaucoup avant les fêtes.
+> Nom : « les passeurs d’histoires ».
+> Action : une sélection par âge d’enfant, envoyée mi-novembre, avec un paquet cadeau.
+> Question : sont-ce des grands-parents, des enseignants, ou des bibliothécaires ? On le demande à dix d’entre eux.
+
+!scene Une dame reçoit la lettre des familles : quatre places ensemble, coloriages offerts. Elle a 74 ans et voyage avec trois amies. Elle téléphone. « Nous prenons les places. Et les coloriages. »
+
+!retenir On décrit un groupe par ce qui le distingue de la moyenne. On lui donne un nom respectueux, on regarde de vraies cartes, et on laisse aux gens le droit de changer.
+
+# D’autres façons de grouper | 4
+
+Gontran range ses vis d’une autre manière. Il ne plante pas de drapeaux. Il prend les deux vis les plus semblables et les met dans la même boîte. Puis les deux boîtes les plus semblables dans un tiroir. À la fin, tout le garage est dans un seul grand meuble.
+
+## L’arbre des ressemblances
+
+La méthode de Gontran s’appelle le **regroupement hiérarchique**. On part de groupes d’une seule personne. On réunit les deux plus proches, encore et encore.
+
+= Regroupement hiérarchique : Méthode qui réunit pas à pas les deux groupes les plus proches, et dessine l’arbre de ces réunions.
+= Dendrogramme : Dessin de l’arbre des réunions. Plus deux branches se rejoignent haut, plus elles sont différentes.
+
+\`\`\`python
+import pandas as pd
+import matplotlib.pyplot as plt
+from scipy.cluster.hierarchy import dendrogram, linkage
+from sklearn.preprocessing import StandardScaler
+
+voyageurs = pd.read_csv("voyageurs.csv", sep=";")
+indices = ["voyages", "distance", "part_weekend", "heure", "personnes",
+           "avance", "age"]
+Z = StandardScaler().fit_transform(voyageurs[indices])
+reunions = linkage(Z, method="ward")
+fig, ax = plt.subplots(figsize=(7, 3.8))
+dendrogram(reunions, truncate_mode="lastp", p=16, ax=ax, no_labels=True,
+           color_threshold=20, above_threshold_color="#5b616b")
+ax.axhline(20, color="#8a8f98", linestyle="--", linewidth=1)
+ax.set_ylabel("Différence au moment de la réunion")
+ax.set_title("On coupe la ligne : quatre branches, quatre groupes")
+plt.show()
+\`\`\`
+
+\`\`\`figure
+ia5/branches
+De bas en haut, les petits groupes se rejoignent. On coupe là où les branches sont longues.
+\`\`\`
+
+L’avantage est immense : on ne choisit pas le nombre de groupes **avant**. On regarde l’arbre, puis on décide où couper. En haut, deux grands mondes : ceux qui se déplacent, et ceux qui se promènent.
+
+L’inconvénient : l’arbre compare tout le monde avec tout le monde. Avec cent mille clients, l’ordinateur demande grâce. On travaille alors sur un échantillon.
+
+## Les foules et les solitaires
+
+Une troisième famille regarde la **densité**. Un groupe, c’est un endroit où il y a du monde. Entre les foules, il y a des vides. Ceux qui se trouvent seuls au milieu du vide n’appartiennent à **aucun groupe**.
+
+= Regroupement par densité : Méthode qui cherche les zones où les points sont serrés, et laisse de côté les points isolés. L’algorithme le plus connu s’appelle DBSCAN.
+
+\`\`\`python
+from sklearn.cluster import DBSCAN
+
+for distance in (0.6, 0.8, 1.0, 1.2):
+    e = pd.Series(DBSCAN(eps=distance, min_samples=8).fit_predict(Z))
+    tailles = e[e >= 0].value_counts().tolist()
+    print(f"distance {distance} : groupes {tailles}, isolés {(e == -1).sum()}")
+\`\`\`
+
+\`\`\`resultat
+distance 0.6 : groupes [126, 110, 13], isolés 171
+distance 0.8 : groupes [126, 113, 70, 59], isolés 52
+distance 1.0 : groupes [126, 113, 99, 70], isolés 12
+distance 1.2 : groupes [176, 126, 113], isolés 5
+\`\`\`
+
+\`eps\` est la distance à laquelle on se considère voisin. Avec 1,0, on retrouve nos quatre groupes et douze isolés. Avec 1,2, deux foules se sont touchées et n’en font plus qu’une. Avec 0,6, la moitié du monde est déclarée solitaire. Cette méthode est donc sensible à son réglage.
+
+Elle a deux talents que les autres n’ont pas : elle trouve des groupes **de n’importe quelle forme**, et elle sait dire « celui-ci n’est à sa place nulle part ».
+
+## Trois méthodes, trois caractères
+
+| Méthode | Il faut choisir | Point fort | Point faible |
+| K-moyennes | Le nombre de groupes | Rapide, claire | Aime les groupes ronds, range tout le monde de force |
+| Arbre | L’endroit où couper | On voit tout | Lente sur de gros fichiers |
+| Densité | La distance de voisinage | Formes libres, repère les isolés | Réglage délicat |
+
+%flux Pour choisir : Peu de lignes ? Dessiner l’arbre > Beaucoup de lignes ? K-moyennes > Des cas étranges à repérer ? Densité
+
+## Sont-elles d’accord ?
+
+\`\`\`python
+from sklearn.cluster import AgglomerativeClustering, KMeans
+
+drapeaux = KMeans(4, n_init=10, random_state=0).fit_predict(Z)
+arbre = AgglomerativeClustering(4).fit_predict(Z)
+print(pd.crosstab(drapeaux, arbre, rownames=["drapeaux"], colnames=["arbre"]))
+\`\`\`
+
+\`\`\`resultat
+arbre       0    1    2   3
+drapeaux
+0           0  113    0   0
+1           0    0    0  71
+2           0    0  126   0
+3         110    0    0   0
+\`\`\`
+
+Accord parfait : chaque ligne et chaque colonne n’ont qu’un seul nombre. Quand deux méthodes très différentes trouvent la même chose, c’est que les groupes **existent vraiment** dans les données. C’est l’une des meilleures vérifications.
+
+!attention Nos cartes sont bien rangées, car elles ont été fabriquées pour apprendre. De vrais clients se mélangent beaucoup plus. Attendez-vous à des frontières floues, et n’en soyez pas déçu.
+
+? DBSCAN rend l’étiquette −1 pour un client. Qu’est-ce que cela signifie ?
+~ C’est une erreur
+~ C’est le plus mauvais client
++ Il est isolé : aucun groupe ne lui convient
+~ Il appartient au premier groupe
+> Un isolé peut être une faute de saisie, un fraudeur, ou simplement quelqu’un d’original.
+
+?! Vous devez grouper : a) 60 communes selon dix indicateurs, pour un rapport ; b) 2 millions de tickets de caisse ; c) des positions de téléphones le long d’une rivière qui serpente. Quelle méthode pour chacun, et pourquoi ?
+> a) L’arbre : soixante lignes se lisent très bien, et le rapport montrera qui ressemble à qui.
+> b) Les k-moyennes, dans leur version par petits paquets : elles supportent des millions de lignes.
+> c) La densité : la rivière n’est pas ronde. Des drapeaux la couperaient en tronçons absurdes.
+
+!scene Gontran a fini de ranger ses vis. Il reste une pièce sur la table. Elle ne va dans aucun tiroir. « Un isolé », dit Maxence. Gontran la tourne entre ses doigts. « Ça, dit-il, c’est ce qui manquait à Germaine depuis 2009. »
+
+!retenir Des drapeaux, un arbre ou des foules : trois façons de grouper. L’arbre montre tout, la densité repère les isolés. Quand plusieurs méthodes sont d’accord, on peut commencer à y croire.
+
+# Résumer sept colonnes en deux | 4
+
+Pour photographier Klaxon, il faut choisir un angle. De face, on ne voit pas qu’il est long. D’en haut, on dirait une saucisse. De trois quarts, on comprend tout. Une photo perd une dimension. Une **bonne** photo en perd le moins possible.
+
+## Prendre une photo des données
+
+Nos cartes ont sept colonnes. Personne ne voit en sept dimensions. L’**analyse en composantes principales** cherche le meilleur angle : la photo à plat où les points restent le plus étalés.
+
+= Analyse en composantes principales : Méthode qui résume plusieurs colonnes en quelques axes, en gardant le plus de variations possible. On dit aussi ACP, ou PCA en anglais.
+
+\`\`\`python
+import pandas as pd
+from sklearn.decomposition import PCA
+from sklearn.preprocessing import StandardScaler
+
+voyageurs = pd.read_csv("voyageurs.csv", sep=";")
+indices = ["voyages", "distance", "part_weekend", "heure", "personnes",
+           "avance", "age"]
+Z = StandardScaler().fit_transform(voyageurs[indices])
+photo = PCA().fit(Z)
+parts = photo.explained_variance_ratio_
+for i, p in enumerate(parts[:4], start=1):
+    print(f"Axe {i} : {p:.0%}, total {parts[:i].sum():.0%}")
+\`\`\`
+
+\`\`\`resultat
+Axe 1 : 58%, total 58%
+Axe 2 : 23%, total 82%
+Axe 3 : 11%, total 93%
+Axe 4 : 3%, total 96%
+\`\`\`
+
+Deux axes suffisent pour garder 82 % des différences entre les gens. La photo est excellente. Avec un troisième, on dépasse 90 %.
+
+## Regarder la photo
+
+\`\`\`python
+import matplotlib.pyplot as plt
+from sklearn.cluster import KMeans
+
+plan = photo.transform(Z)
+groupes = KMeans(4, n_init=10, random_state=0).fit_predict(Z)
+noms = ["étudiants", "familles", "pendulaires", "excursion"]
+fig, ax = plt.subplots(figsize=(6.6, 4.4))
+for g, marque in zip(range(4), "osD^"):
+    ici = groupes == g
+    ax.scatter(plan[ici, 0], plan[ici, 1], s=16, marker=marque, label=noms[g])
+ax.set_xlabel("Axe 1 : du travail vers les loisirs")
+ax.set_ylabel("Axe 2 : du matin vers le soir")
+ax.set_title("420 cartes sur une seule feuille")
+ax.legend(frameon=False)
+plt.show()
+\`\`\`
+
+\`\`\`figure
+ia5/photo
+Chaque point est une carte. Les quatre groupes apparaissent, même sans leurs couleurs.
+\`\`\`
+
+## Donner un sens aux axes
+
+Chaque axe est un mélange des colonnes de départ. On regarde la recette.
+
+\`\`\`python
+recette = pd.DataFrame(photo.components_[:2].T, index=indices,
+                       columns=["axe 1", "axe 2"]).round(2)
+print(recette)
+\`\`\`
+
+\`\`\`resultat
+              axe 1  axe 2
+voyages       -0.42  -0.36
+distance       0.44  -0.13
+part_weekend   0.44   0.29
+heure         -0.02   0.73
+personnes      0.32   0.14
+avance         0.43  -0.21
+age            0.38  -0.42
+\`\`\`
+
+**Axe 1.** D’un côté, beaucoup de voyages. De l’autre, la distance, le week-end, la réservation à l’avance, l’âge. C’est l’axe **travail ou loisirs**.
+
+**Axe 2.** L’heure pèse 0,73, et l’âge −0,42. C’est l’axe **jeunes de l’après-midi**.
+
+Comme pour les groupes, la machine donne des nombres, et vous donnez les noms. Certains axes n’ont pas de nom raisonnable. On ne les baptise pas de force.
+
+!attention Le signe d’un axe n’a pas de sens. Gauche et droite peuvent s’inverser d’un ordinateur à l’autre, comme dans un miroir. Seules les distances entre les points comptent.
+
+## Pourquoi réduire ?
+
+| Usage | Exemple |
+| Voir | Une carte de 420 clients sur une page |
+| Résumer des jumelles | Dix questions d’un sondage qui disent la même chose |
+| Accélérer | Mille colonnes d’une image réduites à cinquante |
+| Nettoyer | Les derniers axes contiennent surtout du bruit |
+
+Et quand ne pas le faire ? Quand il faut **expliquer**. « Votre axe 2 vaut 1,3 » n’a jamais convaincu une cliente. Pour un modèle à expliquer, on garde les colonnes d’origine.
+
+## D’autres photographes
+
+L’ACP prend une photo **à plat**. Si les données sont enroulées comme un escargot, il faut dérouler. Les méthodes **t-SNE** et **UMAP** le font. Elles donnent de superbes cartes, avec des îles bien séparées. Mais attention : la taille des îles et la distance entre elles ne veulent presque rien dire. On les utilise pour explorer, pas pour prouver.
+
+? Trois axes gardent 40 % des différences. La photo est-elle fidèle ?
+~ Oui, trois axes suffisent toujours
++ Non : 60 % des différences ont disparu, deux points voisins sur la photo peuvent être très éloignés
+~ Oui, car 40 est plus grand que 3
+~ On ne peut pas le savoir
+> Avant de commenter une photo, on regarde toujours ce qu’elle a perdu.
+
+?! Un sondage contient huit questions notées de 1 à 10 : accueil, sourire, politesse, écoute, ponctualité, vitesse, respect de l’horaire, attente. Imaginez les deux premiers axes. Donnez-leur un nom. Que proposez-vous au directeur pour l’an prochain ?
+> Accueil, sourire, politesse et écoute vont sûrement ensemble : l’axe de la gentillesse.
+> Ponctualité, vitesse, horaire et attente aussi : l’axe du temps.
+> Proposition : poser deux ou trois questions au lieu de huit. Les gens répondront plus volontiers, et l’on perdra très peu.
+
+!scene Ursule accroche la photo des 420 cartes derrière le guichet. Un client la regarde longtemps. « C’est une carte du ciel ? » Ursule met ses lunettes. « Si vous voulez. Vous êtes juste là, à gauche de la Grande Ourse. »
+
+!retenir L’ACP cherche la photo à plat qui garde le plus de différences. On vérifie la part gardée, on lit la recette des axes, on leur donne un nom si possible. Elle sert à voir et à résumer, pas à expliquer.
+
+# Repérer l’anormal | 4
+
+Une nuit, le moteur de Germaine a chauffé à 111 degrés. Personne ne l’a vu. Le capteur, lui, l’avait noté, à la ligne 1 204, entre deux nuits tranquilles. « Il aurait dû me réveiller ! » dit Gontran. Le capteur ne savait pas que c’était étrange. Personne ne lui avait dit ce qui est normal.
+
+## Trois sortes d’étrange
+
+\`\`\`python
+import pandas as pd
+
+sondes = pd.read_csv("sondes.csv", sep=";")
+print(sondes.describe().loc[["mean", "std", "min", "max"]].round(1))
+print(sondes[sondes["releve"].isin([211, 640, 987, 1204])].to_string(index=False))
+\`\`\`
+
+\`\`\`resultat
+      releve  temperature   tours  pression
+mean   750.5         88.0  2297.1       4.0
+std    433.2          3.2   217.8       0.2
+min      1.0         79.3  1696.0       2.7
+max   1500.0        111.5  3109.0       4.6
+ releve  temperature  tours  pression
+    211         99.5   2280      3.95
+    640         84.0   2850      4.10
+    987         88.2   2310      2.70
+   1204        111.5   2960      3.20
+\`\`\`
+
+Il y a 1 500 relevés. Regardez les quatre lignes du bas.
+
+| Relevé | Ce qui cloche | Sorte |
+| 1204 | 111 degrés : jamais vu | Valeur extrême |
+| 987 | Pression de 2,7 : trop basse | Valeur extrême |
+| 211 | 99 degrés, alors que le moteur tourne normalement | Mauvais mélange |
+| 640 | 84 degrés à plus de 2 800 tours : trop froid | Mauvais mélange |
+
+Le relevé 640 est le plus sournois. Quatre-vingt-quatre degrés est une température banale. 2 850 tours, c’est beaucoup, mais possible. **Ensemble, c’est impossible.** Un moteur qui tourne vite chauffe. La sonde était sans doute débranchée.
+
+= Anomalie : Observation qui s’écarte beaucoup de ce qui est habituel. Elle peut être une panne, une fraude, une erreur ou une découverte.
+
+## Première méthode : colonne par colonne
+
+On mesure l’écart à la moyenne, en écarts-types. Au-delà de 3,5, on lève la main.
+
+\`\`\`python
+colonnes = ["temperature", "tours", "pression"]
+z = (sondes[colonnes] - sondes[colonnes].mean()) / sondes[colonnes].std()
+alerte = (z.abs() > 3.5).any(axis=1)
+print("Relevés signalés :", sondes.loc[alerte, "releve"].tolist())
+\`\`\`
+
+\`\`\`resultat
+Relevés signalés : [211, 570, 820, 987, 1203, 1204]
+\`\`\`
+
+On trouve 987, 1203, 1204 et 211. Deux autres sont probablement innocents. Mais 640 et 641 restent invisibles : aucune de leurs colonnes n’est assez extrême.
+
+## Deuxième méthode : ce qui s’isole facilement
+
+La **forêt d’isolement** coupe les données au hasard, encore et encore. Un point ordinaire, au milieu de la foule, demande beaucoup de coupes pour se retrouver seul. Un point étrange est isolé en trois coups.
+
+= Forêt d’isolement : Méthode qui juge étrange un point que l’on isole vite avec des coupes au hasard. En anglais, « isolation forest ».
+
+\`\`\`python
+from sklearn.ensemble import IsolationForest
+
+foret = IsolationForest(n_estimators=200, random_state=0)
+note = foret.fit(sondes[colonnes]).score_samples(sondes[colonnes])
+suspects = sondes.assign(note=note.round(2)).nsmallest(6, "note")
+print(suspects.to_string(index=False))
+\`\`\`
+
+\`\`\`resultat
+ releve  temperature  tours  pression  note
+   1204        111.5   2960      3.20 -0.78
+   1203        109.0   2900      3.40 -0.77
+    782         99.0   3005      4.44 -0.75
+    820         97.5   3109      4.42 -0.74
+    108         81.0   1707      3.59 -0.71
+   1122         97.3   3048      4.32 -0.71
+\`\`\`
+
+Les deux surchauffes arrivent en tête. Ensuite, elle signale des moteurs poussés à fond, ou presque au ralenti : rares, mais normaux. Et elle ne voit toujours pas 640. Un outil savant n’a donc pas fait mieux que l’écart-type.
+
+## Troisième méthode : ce qui devrait être vrai
+
+Gontran, lui, a une règle : « Plus ça tourne, plus ça chauffe. » Apprenons cette règle avec une droite, et cherchons **ceux qui lui désobéissent**.
+
+\`\`\`python
+from sklearn.linear_model import LinearRegression
+
+regle = LinearRegression().fit(sondes[["tours"]], sondes["temperature"])
+prevu = regle.predict(sondes[["tours"]])
+sondes["ecart"] = (sondes["temperature"] - prevu).round(1)
+ordre = sondes["ecart"].abs().sort_values(ascending=False).index
+print(sondes.loc[ordre].head(7).to_string(index=False))
+\`\`\`
+
+\`\`\`resultat
+ releve  temperature  tours  pression  ecart
+   1204        111.5   2960      3.20   14.6
+   1203        109.0   2900      3.40   12.9
+    211         99.5   2280      3.95   11.7
+    640         84.0   2850      4.10  -11.5
+    641         84.5   2830      4.05  -10.7
+   1345         81.0   2051      3.80   -3.7
+    406         94.3   2500      4.09    3.5
+\`\`\`
+
+Les cinq premiers sont **exactement** les cinq pannes de température : les deux surchauffes, le moteur trop chaud, et les deux sondes débranchées. Le sixième écart est trois fois plus petit. Une phrase de Gontran a battu deux cents arbres.
+
+\`\`\`python
+import matplotlib.pyplot as plt
+
+fort = sondes["ecart"].abs() > 6
+fig, ax = plt.subplots(figsize=(6.6, 4))
+ax.scatter(sondes["tours"], sondes["temperature"], s=7, color="#b9c0ca")
+ax.scatter(sondes.loc[fort, "tours"], sondes.loc[fort, "temperature"],
+           s=46, color="#e8141c")
+for _, l in sondes[fort].iterrows():
+    ax.annotate(f"{l['releve']:.0f}", (l["tours"], l["temperature"]),
+                xytext=(8, 5 if l["releve"] == 641 else -8),
+                textcoords="offset points")
+ax.set_xlabel("Tours par minute")
+ax.set_ylabel("Température, en degrés")
+ax.set_title("Cinq points n'obéissent pas à la règle")
+plt.show()
+\`\`\`
+
+\`\`\`figure
+ia5/etranges
+Le nuage gris suit la règle. Les points rouges sont loin du nuage, même quand leurs valeurs sont banales.
+\`\`\`
+
+La pression basse du relevé 987, en revanche, échappe à cette règle : il faut l’autre méthode. En pratique, on **combine** : des limites par colonne, et quelques règles du métier.
+
+## Et après l’alerte ?
+
+Détecter est facile. Vivre avec les alertes est difficile. Si le téléphone sonne dix fois par nuit pour rien, Gontran le jettera dans l’huile.
+
+1. On fixe le nombre d’alertes supportables : une par semaine, par exemple.
+2. On choisit le seuil qui le respecte.
+3. Chaque alerte dit **pourquoi** : « température 12 degrés au-dessus de la normale pour ce régime ».
+4. On note la suite : vraie panne, fausse alerte. Au bout d’un an, on aura des réponses… et un vrai modèle de classification.
+
+!attention « Étrange » ne veut pas dire « coupable ». Un paiement inhabituel est peut-être un cadeau d’anniversaire. Une anomalie déclenche une **vérification**, jamais une punition.
+
+? Une carte bancaire achète 40 € d’essence, comme tous les jours, mais à 3 heures du matin, dans un autre pays. Quelle sorte d’anomalie ?
+~ Une valeur extrême
++ Un mauvais mélange : chaque élément est banal, l’ensemble ne l’est pas
+~ Une erreur de saisie
+~ Ce n’est pas une anomalie
+> 40 € est normal. L’essence aussi. C’est l’heure, le lieu et l’habitude, ensemble, qui surprennent.
+
+?! Une entreprise de nettoyage veut repérer les notes de frais étranges. Colonnes : montant, type, jour, personne, commune. Écrivez deux règles du type « ce qui devrait être vrai », deux limites simples, et la première phrase du message envoyé à la personne.
+> Règle 1 : les kilomètres déclarés devraient correspondre à la distance entre les communes visitées.
+> Règle 2 : un repas devrait tomber un jour où la personne a travaillé.
+> Limite 1 : un repas à plus de 40 €. Limite 2 : deux notes identiques le même jour.
+> Message : « Bonjour, nous avons besoin d’une précision sur votre note du 12 mars. Pouvez-vous nous aider ? » On ne commence pas par accuser.
+
+!scene Gontran a installé l’alerte sur son téléphone. À 4 heures du matin, elle sonne. « Température anormale. » Il descend en pyjama. Klaxon dormait sur la sonde.
+
+!retenir Une anomalie est une valeur extrême ou un mauvais mélange. On combine des limites, un outil d’isolement et les règles du métier. On fixe le nombre d’alertes que les gens supportent, et on vérifie avant d’accuser.
+
+# Le temps qui passe | 4
+
+Chaque dimanche soir, Philomène prépare la semaine : combien de cars, combien de chauffeurs. Elle a un secret. Elle regarde l’agenda de l’an dernier, ajoute « un peu », et ferme les yeux. Depuis deux ans, la compagnie note le nombre de passagers de chaque jour. Il est temps de lui ouvrir les yeux.
+
+%base
+# python
+%prepare
+import random, math
+from datetime import date, timedelta
+random.seed(365)
+def ecrire(nom, titre, lignes):
+    with open(nom, "w", encoding="utf-8") as f:
+        f.write(titre + "\\n")
+        for l in lignes: f.write(";".join("" if x is None else str(x) for x in l) + "\\n")
+conges = [(date(2025, 2, 15), date(2025, 2, 23)), (date(2025, 4, 5), date(2025, 4, 21)), (date(2025, 5, 24), date(2025, 6, 1)), (date(2025, 7, 16), date(2025, 9, 14)), (date(2025, 11, 1), date(2025, 11, 9)), (date(2025, 12, 20), date(2026, 1, 4)), (date(2026, 2, 14), date(2026, 2, 22)), (date(2026, 3, 28), date(2026, 4, 12)), (date(2026, 5, 23), date(2026, 5, 31)), (date(2026, 7, 16), date(2026, 9, 14)), (date(2026, 10, 31), date(2026, 11, 8))]
+semaine = [1.06, 1.0, 1.02, 1.04, 1.14, .62, .38]
+f, reste = [], 0
+for k in range(700):
+    j = date(2025, 1, 1) + timedelta(k); v = int(any(a <= j <= b for a, b in conges))
+    reste = .55 * reste + random.gauss(0, 22)
+    n = (610 + .19 * k + 26 * math.cos(2 * math.pi * (k - 15) / 365)) * semaine[j.weekday()] * (.72 if v and j.weekday() < 5 else 1.12 if v else 1) + reste
+    if (j.month, j.day) in ((1, 1), (5, 1), (5, 9), (6, 23), (8, 15), (11, 1), (12, 25), (12, 26)): n = 190 + random.gauss(0, 15)
+    f.append([j, v, max(60, round(n))])
+ecrire("frequentation.csv", "jour;vacances;passagers", f)
+%fin
+
+## Une série
+
+\`\`\`python
+import pandas as pd
+
+jours = pd.read_csv("frequentation.csv", sep=";", parse_dates=["jour"])
+print(jours.head(5).to_string(index=False))
+print("Du", jours["jour"].min().date(), "au", jours["jour"].max().date())
+print("Passagers par jour, en moyenne :", round(jours["passagers"].mean()))
+\`\`\`
+
+\`\`\`resultat
+      jour  vacances  passagers
+2025-01-01         0        160
+2025-01-02         0        650
+2025-01-03         0        701
+2025-01-04         0        389
+2025-01-05         0        259
+Du 2025-01-01 au 2026-12-01
+Passagers par jour, en moyenne : 561
+\`\`\`
+
+= Série temporelle : Suite de mesures rangées dans l’ordre du temps, souvent à intervalles réguliers.
+
+Une série n’est pas un tableau comme les autres. **L’ordre des lignes compte.** Mercredi vient après mardi, et ce qui s’est passé mardi influence mercredi.
+
+\`\`\`python
+import matplotlib.pyplot as plt
+
+fig, ax = plt.subplots(figsize=(8.2, 3.6))
+ax.plot(jours["jour"], jours["passagers"], color="#b9c0ca", linewidth=0.8,
+        label="chaque jour")
+ax.plot(jours["jour"], jours["passagers"].rolling(28, center=True).mean(),
+        color="#e8141c", linewidth=2.4, label="moyenne sur 28 jours")
+ax.set_ylabel("Passagers")
+ax.set_ylim(0, 950)
+ax.set_title("Un ressort en gris, une pente en rouge")
+ax.legend(frameon=False, loc="lower center", ncols=2)
+plt.show()
+\`\`\`
+
+\`\`\`figure
+ia5/serie
+700 jours. Le gris bondit chaque semaine. Le rouge monte, et se creuse pendant les vacances.
+\`\`\`
+
+## Quatre forces mélangées
+
+| Force | Chez Escargot |
+| La tendance | De plus en plus de monde |
+| La saison de la semaine | Le vendredi est plein, le dimanche est vide |
+| Le calendrier | Vacances scolaires, jours fériés |
+| Le hasard | Une panne, un orage, un match |
+
+Prévoir, c’est séparer ces forces, les prolonger une par une, puis les remettre ensemble.
+
+## La faute que tout le monde fait
+
+On coupe d’habitude au hasard : un quart pour l’examen. Avec le temps, c’est une **tricherie**. Pour prévoir le mercredi 14, le modèle connaîtrait le mardi 13 et le jeudi 15. Or, dans la vraie vie, personne ne connaît jeudi quand on est mardi.
+
+\`\`\`python
+from sklearn.ensemble import RandomForestRegressor
+from sklearn.model_selection import KFold, TimeSeriesSplit, cross_val_score
+
+X = pd.get_dummies(jours["jour"].dt.dayofweek, prefix="j", dtype=int)
+X["rang"], X["vacances"] = range(len(jours)), jours["vacances"]
+foret = RandomForestRegressor(60, random_state=0)
+for nom, coupe in (("Au hasard", KFold(5, shuffle=True, random_state=0)),
+                   ("Dans le temps", TimeSeriesSplit(5))):
+    e = -cross_val_score(foret, X, jours["passagers"], cv=coupe,
+                         scoring="neg_mean_absolute_error").mean()
+    print(f"{nom:14} erreur {e:.0f} passagers")
+\`\`\`
+
+\`\`\`resultat
+Au hasard      erreur 35 passagers
+Dans le temps  erreur 46 passagers
+\`\`\`
+
+Le premier nombre est un rêve. Le second est la réalité. En coupant au hasard, Maxence aurait promis à Philomène une précision qu’il n’aurait jamais tenue.
+
+= Coupe dans le temps : Coupe où l’on apprend sur le passé et où l’on teste sur la période qui suit, jamais l’inverse.
+
+| Examen | On apprend sur | On teste sur |
+| 1 | Janvier à avril | Mai à août |
+| 2 | Janvier à août | Septembre à décembre |
+| 3 | Janvier à décembre | Janvier à avril suivants |
+
+C’est ainsi que \`TimeSeriesSplit\` avance : le passé s’allonge, l’examen recule toujours vers le futur. Pour la suite, nous garderons les trois derniers mois, à partir du 1er septembre 2026, comme examen.
+
+!attention Même sans date dans les indices, les données peuvent être liées au temps. Des clients, des prix, des pannes : si votre modèle doit servir **demain**, testez-le sur la période la plus récente.
+
+? Pour prévoir les ventes de décembre 2026, sur quoi testez-vous vos modèles avant ?
+~ Sur 20 % de jours tirés au hasard
++ Sur les derniers mois connus, après avoir appris sur les précédents
+~ Sur janvier 2020
+~ Sur les jours les plus faciles
+> On imite la vraie situation : le passé d’un côté, la suite de l’autre.
+
+?! Observez ces ventes de parapluies, par trimestre : 40, 22, 15, 48, 46, 25, 19, 55. Décrivez la tendance, la saison, et donnez votre prévision pour les quatre trimestres suivants, avec votre raisonnement.
+> Saison : fort en début et fin d’année, faible en été.
+> Tendance : première année 125, seconde 145, soit environ 16 % de plus.
+> Prévision : chaque trimestre de la seconde année augmenté d’environ 16 % : 53, 29, 22, 64.
+> Limite : deux années, c’est peu. Un été pluvieux suffirait à nous donner tort.
+
+!scene Philomène suit la ligne rouge avec son crayon. « Elle monte. — Oui, dit Maxence. Un bon cinquième de voyageurs en plus en deux ans. » Séraphin regarde par la fenêtre. « C’est moi qu’ils viennent voir. »
+
+!retenir Une série a une tendance, des saisons, un calendrier et du hasard. L’ordre compte. On apprend sur le passé, on teste sur la suite. Couper au hasard, c’est lire le journal de demain.
+
+# Les références d’une série | 4
+
+Ursule a une méthode pour prévoir le monde de demain : « Comme mercredi dernier. » Le cousin de Maxence, celui qui vend des logiciels, sourit avec indulgence. Trois mois plus tard, son logiciel se trompe davantage qu’Ursule. Elle ne sourit pas. Elle le lui fait seulement remarquer, chaque mercredi.
+
+## Trois paresseux très sérieux
+
+Pour une série, les modèles de référence ont un nom et une bonne réputation.
+
+| Référence | Phrase d’Ursule |
+| La veille | « Comme hier » |
+| La semaine d’avant | « Comme mercredi dernier » |
+| L’année d’avant | « Comme le même mercredi, l’an dernier » |
+
+Pour l’année, on recule de **364 jours**, pas de 365. 364, c’est exactement 52 semaines : on retombe sur le même jour.
+
+\`\`\`python
+import pandas as pd
+
+jours = pd.read_csv("frequentation.csv", sep=";", parse_dates=["jour"])
+examen = jours["jour"] >= "2026-09-01"
+vrai = jours.loc[examen, "passagers"]
+for nom, recul in (("La veille", 1), ("La semaine d'avant", 7),
+                   ("L'année d'avant", 364)):
+    copie = jours["passagers"].shift(recul)[examen]
+    ecart = (copie - vrai).abs()
+    print(f"{nom:19} erreur {ecart.mean():5.1f}, soit {(ecart / vrai).mean():.0%}")
+\`\`\`
+
+\`\`\`resultat
+La veille           erreur 155.6, soit 30%
+La semaine d'avant  erreur  64.3, soit 11%
+L'année d'avant     erreur  68.5, soit 12%
+\`\`\`
+
+= Prévision naïve : Prévision qui recopie une valeur passée : la veille, ou le même jour de la période précédente.
+
+La veille est une mauvaise idée ici : dimanche ne ressemble pas à samedi. La semaine d’avant est honorable. C’est **notre note à battre** : 64 passagers d’erreur.
+
+## L’erreur en pourcentage, et ses pièges
+
+La seconde mesure divise l’erreur par la vraie valeur. On l’appelle **MAPE**. Elle se comprend vite : « on se trompe de 11 % ».
+
+= MAPE : Erreur moyenne en pourcentage de la vraie valeur. Elle devient absurde quand la vraie valeur est proche de zéro.
+
+Elle a deux défauts. Dix passagers d’erreur un jour férié à 190 comptent quatre fois plus que dix passagers d’erreur un vendredi à 800, car on divise par un petit nombre. Et si un jour n’a eu **aucun** passager, on divise par zéro.
+
+## Se comparer à Ursule, en un nombre
+
+On peut diviser l’erreur du modèle par celle de la référence. En dessous de 1, on fait mieux qu’Ursule. À 0,33, on se trompe trois fois moins. Au-dessus de 1, on range l’ordinateur.
+
+!retenir [Un réflexe] « Mon erreur est de 21 » ne dit rien. « Je me trompe trois fois moins qu’en recopiant la semaine dernière » dit tout.
+
+## Quand Ursule a tort
+
+La semaine d’avant échoue à des moments précis. Regardons-les.
+
+\`\`\`python
+jours["ursule"] = jours["passagers"].shift(7)
+jours["ecart"] = (jours["ursule"] - jours["passagers"]).abs()
+pire = jours[examen].nlargest(6, "ecart")
+print(pire[["jour", "vacances", "ursule", "passagers"]].to_string(index=False))
+\`\`\`
+
+\`\`\`resultat
+      jour  vacances  ursule  passagers
+2026-11-02         1   803.0        528
+2026-09-15         0   462.0        733
+2026-11-09         0   528.0        783
+2026-09-16         0   490.0        742
+2026-11-13         0   608.0        860
+2026-11-12         0   536.0        786
+\`\`\`
+
+Tous ces jours touchent un **changement** : la rentrée de septembre, les congés de la Toussaint. La semaine précédente appartenait à un autre monde. Voilà ce que notre modèle devra apprendre : quand la semaine d’avant ne compte plus.
+
+? Une boutique ouverte six jours sur sept veut une référence pour ses ventes du mardi. Laquelle ?
+~ Le lundi
++ Le mardi précédent
+~ La moyenne de l’année
+~ Zéro
+> Même jour, même habitudes. Si le mardi précédent était férié, on remonte encore d’une semaine.
+
+?! Les ventes d’une fleuriste, par jour : lundi 12, mardi 15, mercredi 18, jeudi 16, vendredi 30, samedi 52, dimanche 40, puis lundi 14, mardi 13, mercredi 21. Calculez l’erreur moyenne de « comme la veille » et de « comme la semaine d’avant » sur les trois derniers jours.
+> Comme la veille : lundi, |40 − 14| = 26 ; mardi, |14 − 13| = 1 ; mercredi, |13 − 21| = 8. Moyenne : 11,7.
+> Comme la semaine d’avant : |12 − 14| = 2 ; |15 − 13| = 2 ; |18 − 21| = 3. Moyenne : 2,3.
+> La seconde est cinq fois meilleure. C’est elle que tout modèle devra battre.
+
+!scene Maxence demande à Ursule d’où vient sa méthode. « De ma mère. Elle tenait la boulangerie. — Et elle ne se trompait jamais ? — Si. Le mercredi des Cendres. »
+
+!retenir La veille, la semaine d’avant, l’an dernier : trois références gratuites. On choisit celle qui respecte la saison. Un modèle qui ne bat pas Ursule ne mérite pas d’électricité.
+
+# Tendance et saison | 4
+
+Une chanson, c’est un rythme et une mélodie. Si l’on enlève le rythme, on entend mieux la mélodie. Séraphin siffle les deux à la fois, avec un léger retard. La série des passagers aussi a son rythme, qui revient chaque semaine, et sa mélodie, qui monte doucement.
+
+## Enlever le rythme
+
+Une moyenne sur **sept jours** contient toujours un lundi, un mardi… et un dimanche. Le rythme de la semaine disparaît. Il reste la mélodie.
+
+= Moyenne mobile : Moyenne calculée sur une fenêtre qui avance dans le temps. Elle efface les petites variations.
+
+\`\`\`python
+import pandas as pd
+
+jours = pd.read_csv("frequentation.csv", sep=";", parse_dates=["jour"])
+melodie = jours["passagers"].rolling(7, center=True).mean()
+normal = jours["vacances"] == 0
+rythme = (jours["passagers"] / melodie)[normal].groupby(
+    jours["jour"].dt.dayofweek).mean().round(2)
+rythme.index = ["lun", "mar", "mer", "jeu", "ven", "sam", "dim"]
+print(rythme.to_string())
+\`\`\`
+
+\`\`\`resultat
+lun    1.19
+mar    1.11
+mer    1.15
+jeu    1.16
+ven    1.27
+sam    0.70
+dim    0.44
+\`\`\`
+
+Un vendredi ordinaire a 27 % de monde en plus que la moyenne de sa semaine. Un dimanche en a moins de la moitié. Ce petit tableau de sept nombres tiendrait au dos d’un ticket. Il s’appelle le **profil hebdomadaire**.
+
+## Additionner ou multiplier ?
+
+Quand la compagnie grandit, que devient l’écart entre vendredi et dimanche ?
+
+- S’il reste de 400 personnes, les forces **s’additionnent**.
+- S’il grandit avec le reste, elles **se multiplient** : vendredi, c’est toujours « plus 27 % ».
+
+La plupart des affaires se multiplient. On retrouve notre ami le logarithme : il transforme les multiplications en additions. Une simple droite devient alors capable de suivre la croissance.
+
+## Construire le modèle, une force à la fois
+
+\`\`\`python
+import numpy as np
+from sklearn.linear_model import LinearRegression
+
+feries = ["01-01", "05-01", "05-09", "06-23", "08-15", "11-01", "12-25", "12-26"]
+jours["ferie"] = jours["jour"].dt.strftime("%m-%d").isin(feries).astype(int)
+jours["rang"] = range(len(jours))
+semaine = pd.get_dummies(jours["jour"].dt.dayofweek, prefix="j", dtype=int)
+en_conges = semaine.mul(jours["vacances"], axis=0).add_suffix("_conges")
+examen = jours["jour"] >= "2026-09-01"
+y = jours["passagers"]
+
+def erreur(X, log=False):
+    cible = np.log(y) if log else y
+    p = LinearRegression().fit(X[~examen], cible[~examen]).predict(X[examen])
+    return round(abs((np.exp(p) if log else p) - y[examen]).mean(), 1)
+
+def coller(*morceaux):
+    return pd.concat(morceaux, axis=1)
+
+print("Une pente seule            ", erreur(jours[["rang"]]))
+print("+ le jour de la semaine    ", erreur(coller(jours[["rang"]], semaine)))
+print("+ les vacances             ",
+      erreur(coller(jours[["rang", "vacances"]], semaine)))
+tout = coller(jours[["rang", "ferie"]], semaine, en_conges)
+print("+ jour par jour en vacances", erreur(tout))
+print("+ le logarithme            ", erreur(tout, log=True))
+\`\`\`
+
+\`\`\`resultat
+Une pente seule             169.1
++ le jour de la semaine     89.3
++ les vacances              61.7
++ jour par jour en vacances 27.4
++ le logarithme             21.0
+\`\`\`
+
+De 169 à 21. À chaque étape, on a ajouté **une idée**, pas un algorithme. La plus rentable : comprendre que les vacances vident les cars en semaine, mais **remplissent** ceux du week-end. C’est une interaction. Séraphin l’aurait dit tout de suite, si on le lui avait demandé.
+
+La semaine d’avant se trompait de 64. Nous nous trompons trois fois moins, avec une droite.
+
+## Lire le modèle
+
+\`\`\`python
+m = LinearRegression().fit(tout[~examen], np.log(y[~examen]))
+poids = pd.Series(m.coef_, tout.columns)
+print(f"Croissance par an : {np.exp(365 * poids['rang']) - 1:.0%}")
+print(f"Mardi de vacances : {np.exp(poids['j_1_conges']) - 1:+.0%}")
+print(f"Samedi de vacances : {np.exp(poids['j_5_conges']) - 1:+.0%}")
+\`\`\`
+
+\`\`\`resultat
+Croissance par an : 11%
+Mardi de vacances : -26%
+Samedi de vacances : +12%
+\`\`\`
+
+Ces trois nombres intéressent Philomène plus que toutes les prévisions. Ils disent comment vit son entreprise.
+
+!attention Une tendance n’est pas une promesse. Une droite prolonge la croissance pour toujours. Dans trente ans, elle fera monter dans les cars, chaque jour, plus de monde que Wiltz n’a d’habitants. On ne prévoit pas plus loin que la moitié de l’histoire connue, et encore.
+
+## Des modèles tout prêts
+
+Des familles d’outils sont nées pour les séries : le lissage exponentiel, ARIMA, et des bibliothèques comme Prophet ou statsforecast. Ils sont excellents quand on a mille séries à prévoir sans regarder chacune. Ils reposent sur les mêmes idées : tendance, saison, calendrier.
+
+? Les ventes montent de 100 à 200, et l’écart entre le meilleur et le pire jour passe de 20 à 40. Que choisir ?
+~ Un modèle qui additionne
++ Un modèle qui multiplie, par exemple avec le logarithme
+~ Une moyenne
+~ Aucun modèle
+> L’écart grandit avec le niveau : les forces se multiplient.
+
+?! Un glacier vend en moyenne 200 glaces par jour. Profil : samedi 1,6, lundi 0,7. Vacances : fois 1,3. Croissance : 5 % par an. Prévoyez un samedi de vacances, dans un an, puis un lundi ordinaire, dans un an.
+> Samedi : 200 × 1,05 × 1,6 × 1,3 = 437 glaces.
+> Lundi : 200 × 1,05 × 0,7 = 147 glaces.
+> On vérifie avec le glacier que l’effet des vacances est le même tous les jours de la semaine. Chez Escargot, ce n’était pas le cas.
+
+!scene Séraphin apprend que les cars du samedi se remplissent pendant les vacances. « Mais je vous le dis depuis 1997 ! » Maxence ouvre son carnet. « Dites-moi tout le reste. » Cela prend l’après-midi.
+
+!retenir On sépare la tendance, la semaine et le calendrier. Quand tout grandit ensemble, on multiplie, donc on utilise le logarithme. Chaque idée ajoutée se mesure. Une droite bien nourrie bat des outils bien plus savants.
+
+# Le passé comme colonne | 4
+
+« Si hier était plein, demain le sera aussi », dit Gontran, qui croit aux séries noires. Il n’a pas complètement tort. Le passé récent est un indice comme un autre. Il suffit de le poser dans une colonne. Mais avec une règle stricte, que Gontran oublie toujours.
+
+## Décaler
+
+On fabrique des colonnes qui regardent en arrière : la valeur d’il y a sept jours, d’il y a quatorze jours, la moyenne du dernier mois. On les appelle des **retards**. Chez les Autocars Escargot, le mot fait sourire.
+
+= Valeur décalée : Colonne qui contient la mesure d’un jour passé, pour servir d’indice. En anglais, « lag ».
+
+\`\`\`python
+import pandas as pd
+
+jours = pd.read_csv("frequentation.csv", sep=";", parse_dates=["jour"])
+p = jours["passagers"]
+jours["il_y_a_7"] = p.shift(7)
+jours["il_y_a_14"] = p.shift(14)
+jours["moyenne_28"] = p.shift(7).rolling(28).mean().round(1)
+print(jours.iloc[[0, 7, 14, 40]].drop(columns="vacances").to_string(index=False))
+\`\`\`
+
+\`\`\`resultat
+      jour  passagers  il_y_a_7  il_y_a_14  moyenne_28
+2025-01-01        160       NaN        NaN         NaN
+2025-01-08        693     160.0        NaN         NaN
+2025-01-15        656     693.0      160.0         NaN
+2025-02-10        695     669.0      724.0       570.9
+\`\`\`
+
+Les premières lignes ont des cases vides : le passé n’existait pas encore. On les retire de l’entraînement, ou on choisit un modèle qui accepte les vides.
+
+## La règle de Gontran
+
+Philomène fait son planning le dimanche, **pour toute la semaine suivante**. Le dimanche soir, connaît-on le nombre de passagers de jeudi pour prévoir vendredi ? Non. Si l’on utilise « la veille » pour prévoir vendredi, on triche.
+
+!retenir [La règle] Pour prévoir à sept jours, on n’utilise que des colonnes vieilles d’au moins sept jours. C’est pourquoi la moyenne du mois commence par \`shift(7)\`.
+
+| On prévoit | Retards permis |
+| Demain | 1 jour et plus |
+| Dans une semaine | 7 jours et plus |
+| Dans un mois | 28 jours et plus |
+
+Plus on regarde loin devant, plus on perd d’indices. C’est pour cela que la météo de demain est meilleure que celle de dans dix jours.
+
+## Un boosting nourri de passé
+
+\`\`\`python
+from sklearn.ensemble import HistGradientBoostingRegressor
+
+jours["semaine"] = jours["jour"].dt.dayofweek
+complet = jours.dropna()
+avant = complet[complet["jour"] < "2026-09-01"]
+apres = complet[complet["jour"] >= "2026-09-01"]
+modele = HistGradientBoostingRegressor(max_leaf_nodes=6, learning_rate=0.05,
+                                       max_iter=150, random_state=0)
+base = ["semaine", "vacances"]
+for ajout in ([], ["il_y_a_7"], ["il_y_a_7", "il_y_a_14", "moyenne_28"]):
+    c = base + ajout
+    ecart = modele.fit(avant[c], avant["passagers"]).predict(apres[c])
+    ecart = ecart - apres["passagers"]
+    print(f"{len(c)} colonnes : erreur {ecart.abs().mean():.1f}, "
+          f"penche de {ecart.mean():+.1f}")
+\`\`\`
+
+\`\`\`resultat
+2 colonnes : erreur 63.8, penche de -60.8
+3 colonnes : erreur 45.1, penche de -36.1
+5 colonnes : erreur 38.6, penche de -26.8
+\`\`\`
+
+Les valeurs du passé aident beaucoup : de 64 à 39. Mais regardez la seconde mesure. Le modèle **penche** : il annonce en moyenne 27 passagers de moins que la réalité. Pourquoi ?
+
+## Les arbres ne savent pas grandir
+
+Un arbre répond avec des moyennes de cas **déjà vus**. La compagnie n’a jamais eu autant de monde que cet automne. L’arbre ne peut donc pas l’imaginer. Il reste sous le plafond du passé.
+
+La droite du chapitre précédent, elle, prolonge la pente. Elle se trompait de 21, sans aucun retard, et sans pencher.
+
+| Situation | Penser à |
+| Croissance nette, saisons régulières | Une droite sur le logarithme |
+| Beaucoup d’effets mêlés, niveau stable | Des arbres avec des retards |
+| Les deux | Prévoir le **rapport** au niveau récent, ou d’abord la droite, puis les arbres sur ce qui reste |
+
+L’astuce de la dernière ligne est très utilisée dans les entreprises : la droite s’occupe de la croissance, les arbres s’occupent des bizarreries.
+
+!attention « Mon modèle à arbres se trompe toujours dans le même sens depuis six mois. » Neuf fois sur dix, quelque chose grandit, et il ne peut pas suivre.
+
+## Et le hasard d’hier ?
+
+Après avoir retiré la tendance et la semaine, il reste des écarts. S’ils se suivent, lundi trop plein puis mardi trop plein, il reste de l’information : un événement qui dure, une route coupée. On peut l’ajouter pour prévoir **demain**. Pour prévoir dans une semaine, l’écart a eu le temps d’oublier.
+
+? On prévoit le lundi matin les ventes du vendredi. Quelle colonne est interdite ?
+~ Les ventes du vendredi précédent
+~ La moyenne du mois dernier
++ Les ventes du jeudi de cette semaine
+~ Le jour de la semaine
+> Lundi matin, jeudi n’a pas eu lieu.
+
+?! Une cantine veut prévoir, chaque vendredi, le nombre de repas de chaque jour de la semaine suivante. Elle connaît les menus à l’avance. Proposez sept colonnes, et dites pour chacune de combien de jours elle doit dater au minimum.
+> Jour de la semaine et menu du jour : connus d’avance, aucune limite.
+> Vacances et jours fériés : connus d’avance.
+> Repas du même jour, il y a une semaine : le vendredi, on connaît lundi à jeudi, et peut-être pas encore vendredi midi. Pour le vendredi suivant, on prend quatorze jours.
+> Moyenne des repas des quatre dernières semaines complètes.
+> Repas servis la dernière fois que ce menu était proposé.
+> Nombre de réservations déjà enregistrées le vendredi.
+> Température prévue : la prévision, pas la mesure.
+
+!scene Gontran voudrait quand même utiliser « la veille ». « Mais Gontran, le dimanche, la veille de vendredi n’existe pas. » Gontran médite. « Donc jeudi n’existe pas. — Pas encore. » Il retourne à ses moteurs. Eux, au moins, existent.
+
+!retenir Le passé devient une colonne, à condition d’être déjà connu le jour de la prévision. Les arbres aiment les retards, mais ne dépassent jamais ce qu’ils ont vu. Quand cela grandit, on les aide avec une droite.
+
+# Prévoir la semaine | 4
+
+Dimanche, 19 heures. Philomène a posé son thé, son agenda et son crayon. À côté, pour la première fois, une feuille imprimée : lundi, mardi, mercredi… avec un nombre pour chaque jour. Elle pose le crayon en travers. « Montre-moi d’abord ce que tu aurais dit les autres dimanches. »
+
+## Rejouer le passé
+
+Elle a raison. La meilleure preuve n’est pas un examen unique. C’est de **rejouer chaque dimanche** : on se place à une date, on n’utilise que ce qu’on savait ce soir-là, on prévoit sept jours, on compare. Puis on avance d’une semaine.
+
+= Rejeu du passé : Vérification qui se replace à plusieurs dates passées et prévoit chaque fois la suite, comme dans la vraie vie. En anglais, « backtest ».
+
+%flux Rejouer : Se placer un dimanche > Apprendre sur tout ce qui précède > Prévoir sept jours > Comparer > Avancer d’une semaine
+
+\`\`\`python
+import numpy as np
+import pandas as pd
+from sklearn.linear_model import LinearRegression
+
+jours = pd.read_csv("frequentation.csv", sep=";", parse_dates=["jour"])
+feries = ["01-01", "05-01", "05-09", "06-23", "08-15", "11-01", "12-25", "12-26"]
+type_de_jour = (jours["jour"].dt.dayofweek.astype(str)
+                + jours["vacances"].map({0: "", 1: "v"}))
+X = pd.get_dummies(type_de_jour, dtype=int)
+X["rang"] = range(len(jours))
+X["ferie"] = jours["jour"].dt.strftime("%m-%d").isin(feries).astype(int)
+
+jours["prevu"] = np.nan
+for debut in range(420, len(jours), 7):
+    m = LinearRegression().fit(X[:debut], np.log(jours["passagers"][:debut]))
+    jours.loc[debut:debut + 6, "prevu"] = np.exp(m.predict(X[debut:debut + 7]))
+
+rejeu = jours.dropna()
+ecart = (rejeu["prevu"] - rejeu["passagers"]).abs()
+ursule = (jours["passagers"].shift(7)[rejeu.index] - rejeu["passagers"]).abs()
+print("Semaines rejouées :", len(rejeu) // 7)
+print("Erreur du modèle  :", round(ecart.mean(), 1))
+print("Erreur d'Ursule   :", round(ursule.mean(), 1))
+\`\`\`
+
+\`\`\`resultat
+Semaines rejouées : 40
+Erreur du modèle  : 25.9
+Erreur d'Ursule   : 70.0
+\`\`\`
+
+Quarante semaines rejouées. Le modèle apprend à chaque fois avec un peu plus de passé. Il gagne nettement, et sur une longue période, pas sur un coup de chance.
+
+## S’améliore-t-il ?
+
+\`\`\`python
+par_mois = ecart.groupby(rejeu["jour"].dt.strftime("%Y-%m")).mean().round()
+print(par_mois.astype(int).to_string())
+\`\`\`
+
+\`\`\`resultat
+jour
+2026-02    47
+2026-03    26
+2026-04    26
+2026-05    33
+2026-06    39
+2026-07    29
+2026-08    16
+2026-09    20
+2026-10    20
+2026-11    22
+2026-12    17
+\`\`\`
+
+Il se trompait beaucoup en février. Normal : il n’avait encore vu qu’une seule année, et ne savait pas bien séparer la croissance du calendrier. En juin, il a vu trop grand : il avait pris un beau printemps pour une habitude. Depuis août, il reste autour de 20.
+
+## La feuille du dimanche
+
+\`\`\`python
+semaine = jours[jours["jour"].between("2026-09-14", "2026-09-20")].copy()
+noms = ["lundi", "mardi", "mercredi", "jeudi", "vendredi", "samedi", "dimanche"]
+semaine["jour"] = noms
+semaine["prevu"] = semaine["prevu"].round().astype(int)
+semaine["cars"] = np.ceil(semaine["prevu"] / 45).astype(int)
+print(semaine[["jour", "vacances", "prevu", "passagers", "cars"]]
+      .to_string(index=False))
+\`\`\`
+
+\`\`\`resultat
+    jour  vacances  prevu  passagers  cars
+   lundi         1    553        544    13
+   mardi         0    719        733    16
+mercredi         0    738        742    17
+   jeudi         0    754        756    17
+vendredi         0    826        802    19
+  samedi         0    458        484    11
+dimanche         0    279        315     7
+\`\`\`
+
+C’est la semaine de la rentrée : le lundi était encore en vacances, pas le mardi. Ursule, en recopiant la semaine précédente, aurait annoncé beaucoup trop peu de monde.
+
+La dernière colonne est la plus importante. Philomène ne commande pas des passagers. Elle commande **des cars**, de 45 places. Entre 725 et 760 personnes, il n’y a aucune différence pour elle : dix-sept cars. Entre 719 et 721, il y a un car de plus.
+
+## Quand le monde change
+
+Une nouvelle gare, un concurrent, une grève : le passé ne ressemble plus à l’avenir. Trois parades.
+
+1. **Réapprendre souvent**, chaque semaine, comme ici.
+2. **Donner moins de poids au vieux passé**, avec \`sample_weight\`.
+3. **Garder une main humaine** : Philomène peut corriger la feuille. Elle note pourquoi. Ces notes sont les futures colonnes.
+
+!attention Le modèle connaît les vacances de 2026 parce que le calendrier est publié. Il ne connaît pas le concert de samedi. Si une personne sait quelque chose que le modèle ignore, elle a priorité.
+
+? Pourquoi rejouer quarante semaines plutôt qu’une ?
+~ Pour occuper l’ordinateur
++ Une seule semaine peut être facile ou difficile par chance
+~ Parce que la loi l’impose
+~ Pour obtenir une erreur plus petite
+> On veut savoir ce que vaut la méthode d’habitude, y compris les mauvaises semaines.
+
+?! Le modèle prévoit 716 passagers pour un mardi. Un car contient 45 places. Un car en trop coûte 180 €, un car manquant coûte 600 € en taxis et en excuses. Combien de cars ? Que manque-t-il pour bien répondre ?
+> 716 / 45 = 15,9 : il faut 16 cars, soit 720 places. Il ne reste que 4 places de marge.
+> L’erreur habituelle est d’environ 20 personnes : une fois sur deux ou presque, seize cars ne suffiront pas.
+> Un car manquant coûte plus de trois fois un car en trop. Il vaut mieux en prévoir 17.
+> Ce qui manque : une **fourchette**. C’est le chapitre suivant.
+
+!scene Lundi soir, Philomène compare. Prévu 712, réel 698. Elle ne dit rien. Elle prend l’agenda de l’an dernier, le regarde avec tendresse, et le range au grenier.
+
+!retenir On rejoue le passé, semaine après semaine, avec ce que l’on savait alors. On réapprend souvent. On traduit la prévision en décision : des cars, pas des passagers. Et l’humain garde le dernier mot.
+
+# Donner une fourchette | 4
+
+« Demain, 700 passagers. » C’est faux, et tout le monde le sait. Il y en aura 688 ou 721. Le seul nombre dont on soit sûr, c’est que ce ne sera pas 700. Une prévision honnête a deux bouts : un bas, un haut, et une promesse sur ce qu’il y a entre les deux.
+
+## La promesse
+
+« Entre 660 et 740, **huit fois sur dix**. » Une fourchette sans la seconde partie ne veut rien dire. Entre 0 et un million, on a toujours raison, et l’on n’aide personne.
+
+= Intervalle de prévision : Fourchette qui doit contenir la vraie valeur dans une part annoncée des cas, par exemple huit fois sur dix.
+
+Deux qualités, qui se combattent :
+
+- **tenir sa promesse** : huit fois sur dix, c’est huit fois sur dix ;
+- **être étroite** : plus elle est fine, plus elle aide.
+
+## Première idée : demander les bords au modèle
+
+Certains modèles savent viser autre chose que le milieu. On demande au boosting la valeur dépassée une fois sur dix, puis celle dépassée neuf fois sur dix. On parle de **régression quantile**.
+
+\`\`\`python
+import numpy as np
+import pandas as pd
+from sklearn.ensemble import HistGradientBoostingRegressor
+from sklearn.linear_model import LinearRegression
+
+jours = pd.read_csv("frequentation.csv", sep=";", parse_dates=["jour"])
+p = jours["passagers"]
+jours["semaine"] = jours["jour"].dt.dayofweek
+jours["l7"], jours["l14"] = p.shift(7), p.shift(14)
+jours["m28"] = p.shift(7).rolling(28).mean()
+c = ["semaine", "vacances", "l7", "l14", "m28"]
+complet = jours.dropna()
+avant = complet[complet["jour"] < "2026-09-01"]
+apres = complet[complet["jour"] >= "2026-09-01"]
+
+bords = [HistGradientBoostingRegressor(
+             loss="quantile", quantile=q, max_leaf_nodes=6, learning_rate=0.05,
+             max_iter=150, random_state=0
+         ).fit(avant[c], avant["passagers"]).predict(apres[c])
+         for q in (0.1, 0.9)]
+dedans = (apres["passagers"] >= bords[0]) & (apres["passagers"] <= bords[1])
+print("Promis : 80 %.  Tenu :", f"{dedans.mean():.0%}")
+\`\`\`
+
+\`\`\`resultat
+Promis : 80 %.  Tenu : 60%
+\`\`\`
+
+On avait promis 80 %. On a tenu 60 %. La raison, nous la connaissons : les arbres ne savent pas grandir, et leur fourchette est restée trop basse. **Une fourchette aussi se vérifie.** Beaucoup de logiciels en affichent sans jamais dire si elles tiennent.
+
+= Couverture : Part des vraies valeurs qui tombent dans la fourchette annoncée. On la compare à la promesse.
+
+## Seconde idée : apprendre de ses propres erreurs
+
+Voici une méthode simple, solide, et valable pour n’importe quel modèle. On regarde ses erreurs **récentes**. Si, ces dernières semaines, la réalité est restée entre 93 % et 104 % de la prévision, huit fois sur dix, on promet la même chose pour la suite.
+
+\`\`\`python
+feries = ["01-01", "05-01", "05-09", "06-23", "08-15", "11-01", "12-25", "12-26"]
+X = pd.get_dummies(jours["semaine"].astype(str)
+                   + jours["vacances"].map({0: "", 1: "v"}), dtype=int)
+X["rang"] = range(len(jours))
+X["ferie"] = jours["jour"].dt.strftime("%m-%d").isin(feries).astype(int)
+prevu = pd.Series(np.nan, index=jours.index)
+for d in range(420, len(jours), 7):
+    m = LinearRegression().fit(X[:d], np.log(p[:d]))
+    prevu[d:d + 7] = np.exp(m.predict(X[d:d + 7]))
+
+rapport = p / prevu
+bas, haut = prevu * np.nan, prevu * np.nan
+for d in range(560, len(jours), 7):
+    a, b = rapport[d - 140:d].quantile([0.1, 0.9])
+    bas[d:d + 7], haut[d:d + 7] = prevu[d:d + 7] * a, prevu[d:d + 7] * b
+essai = bas.notna()
+tenu = ((p >= bas) & (p <= haut))[essai].mean()
+print("Jours vérifiés :", essai.sum(), " Promis : 80 %.  Tenu :", f"{tenu:.0%}")
+print("Dernière semaine, de", f"{a:.2f} à {b:.2f} fois la prévision")
+\`\`\`
+
+\`\`\`resultat
+Jours vérifiés : 140  Promis : 80 %.  Tenu : 81%
+Dernière semaine, de 0.93 à 1.04 fois la prévision
+\`\`\`
+
+Cette fois, la promesse est tenue, sur vingt semaines. L’idée porte un nom savant, la **prédiction conforme**. Elle repose sur une seule supposition : demain ressemblera à ces derniers temps.
+
+= Prédiction conforme : Méthode qui construit une fourchette à partir des erreurs récentes du modèle, quel que soit ce modèle.
+
+## Le dessin de Philomène
+
+\`\`\`python
+import matplotlib.pyplot as plt
+from matplotlib.dates import DateFormatter
+
+z = slice(664, 692)
+fig, ax = plt.subplots(figsize=(8, 3.7))
+ax.fill_between(jours["jour"][z], bas[z], haut[z], color="#bcdcf2",
+                label="fourchette, 8 fois sur 10")
+ax.plot(jours["jour"][z], prevu[z], color="#0b6fae", linewidth=2,
+        label="prévision")
+ax.scatter(jours["jour"][z], p[z], color="#e8141c", s=20, zorder=3,
+           label="réalité")
+ax.set_ylabel("Passagers")
+ax.set_ylim(0, 1100)
+ax.set_title("Quatre semaines d'automne, congés compris")
+ax.legend(frameon=False, ncols=3, loc="upper left")
+ax.xaxis.set_major_formatter(DateFormatter("%d/%m"))
+plt.show()
+\`\`\`
+
+\`\`\`figure
+ia5/fourchette
+La plupart des points rouges sont dans la bande. C'est normal que quelques-uns en sortent.
+\`\`\`
+
+Si tous les points étaient toujours dans la bande, elle serait **trop large**. Deux sorties sur dix, c’est exactement ce qui était promis.
+
+## Décider avec la fourchette
+
+| Situation | On vise |
+| Un siège vide coûte peu, un client debout coûte cher | Le haut de la fourchette |
+| Le produit pourrit s’il reste | Le milieu, ou un peu en dessous |
+| On veut un budget | Le milieu, avec les deux bouts écrits à côté |
+
+Il existe même une règle. Si manquer coûte 600 € et avoir trop coûte 180 €, on vise la valeur suffisante dans 600 / (600 + 180), soit **77 % des cas**. C’est la règle du marchand de journaux : combien d’exemplaires commander quand les invendus sont perdus ?
+
+? Un modèle promet « neuf fois sur dix ». Sur 200 jours, la réalité est tombée 196 fois dans la fourchette. Que dire ?
+~ Parfait, il dépasse sa promesse
++ La fourchette est trop large : on pourrait l’affiner
+~ Il ment
+~ Il faut l’élargir
+> On attendait environ 180. Une fourchette trop prudente fait commander trop de cars.
+
+?! Les dix derniers rapports entre réalité et prévision, dans l’ordre : 0,91 ; 0,95 ; 0,97 ; 0,99 ; 1,00 ; 1,01 ; 1,02 ; 1,04 ; 1,07 ; 1,18. La prévision est de 400. Donnez une fourchette valable environ huit fois sur dix. Que faites-vous du 1,18 ?
+> On retire la plus petite et la plus grande valeur : il en reste huit sur dix, de 0,95 à 1,07.
+> Fourchette : de 380 à 428.
+> Le 1,18 n’est pas effacé : il rappelle que deux fois sur dix, on sort de la bande.
+> On cherche ce qui s’est passé ce jour-là. Un match ? On ajoute une colonne.
+
+!scene « Entre 660 et 740 », lit Philomène. Elle réfléchit et commande dix-sept cars. « Vous avez pris le haut », remarque Maxence. « Mon garçon, répond-elle, j’ai déjà vu trente personnes sous la pluie. Une fois. Cela suffit. »
+
+!retenir Une prévision honnête a deux bouts et une promesse. On vérifie que la promesse est tenue. Les erreurs récentes donnent une fourchette simple et solide. Et l’on choisit le bout selon ce que coûte l’erreur.
+
+# Des mots en colonnes | 4
+
+Trois cent vingt messages dorment dans la boîte de la compagnie. « Où est mon parapluie ? » « Le car de Trèves roule-t-il dimanche ? » « Votre chauffeur chante. » Ursule les ouvre un par un depuis lundi. L’ordinateur pourrait l’aider, s’il savait lire. Il ne sait pas. Mais il sait compter.
+
+%base
+# python
+%prepare
+import random
+random.seed(26)
+def ecrire(nom, titre, lignes):
+    with open(nom, "w", encoding="utf-8") as f:
+        f.write(titre + "\\n")
+        for l in lignes: f.write(";".join(str(x) for x in l) + "\\n")
+debut = ["Bonjour,", "Bonsoir,", "Madame, Monsieur,", "Moien,", "", ""]
+fin = ["Merci d'avance.", "Cordialement.", "Merci.", "Bonne journée.", "", ""]
+lieu = ["de Trèves", "de Vianden", "d'Arlon", "de Bastogne", "de Luxembourg", "d'Ettelbruck"]
+corps = {
+    "horaire": ["à quelle heure part le car {l} demain ?", "le premier départ {l} le dimanche est à quelle heure ?", "y a-t-il un car {l} après 20 heures ?", "les horaires {l} changent-ils pendant les vacances ?", "je cherche l'heure d'arrivée du car {l}", "le car {l} circule-t-il le jour férié ?", "combien de temps dure le trajet {l} ?", "quel est le dernier car {l} le samedi ?", "peut-on avoir la fiche horaire {l} ?"],
+    "objet perdu": ["j'ai oublié mon parapluie dans le car {l}", "mon fils a perdu son sac bleu dans le car {l}", "avez-vous retrouvé un téléphone noir ce matin ?", "j'ai laissé mes lunettes sur le siège du car {l}", "mon écharpe est restée dans le car {l}", "un doudou lapin a été perdu dans le car {l}", "quelqu'un a-t-il rapporté une clé avec un porte-clés rouge ?", "mon portefeuille est tombé dans le car {l}"],
+    "remboursement": ["je souhaite le remboursement de mon billet {l}", "j'ai payé deux fois mon billet {l}", "excursion annulée, quand serai-je remboursé ?", "le montant prélevé sur ma carte est faux", "je voudrais un avoir pour mon billet {l}", "où en est mon remboursement ?", "la réduction étudiant n'a pas été appliquée sur mon billet", "vous m'avez facturé trois places au lieu de deux"],
+    "réclamation": ["le car {l} avait encore quarante minutes de retard", "le chauffeur {l} a été désagréable", "le chauffage du car {l} ne marchait pas", "le car {l} est parti sans nous", "le siège était cassé et sale", "encore un retard {l}, c'est inadmissible", "personne ne répond au téléphone", "le car {l} était plein, nous sommes restés debout"],
+    "compliment": ["bravo au chauffeur du car {l}, très aimable", "excursion magnifique, merci à toute l'équipe", "le guide était passionnant et drôle", "voyage parfait, nous reviendrons", "Séraphin conduit avec une grande douceur", "votre équipe a été adorable avec ma mère", "le chauffeur a attendu mon fils, merci mille fois"]}
+def faute(x):
+    if random.random() < .35:
+        k = random.randrange(1, len(x) - 2); x = x[:k] + x[k + 1] + x[k] + x[k + 2:]
+    return x
+m, vu = [], set()
+while len(m) < 320:
+    s = random.choices(list(corps), [5, 3, 3, 4, 2])[0]; ph = random.choice(corps[s])
+    if random.random() < .35:
+        a = random.choice([y for y in corps if y != s]); ph += ". Et aussi, " + random.choice(corps[a])
+    t = " ".join(x for x in (random.choice(debut), faute(ph.replace("{l}", random.choice(lieu))), random.choice(fin)) if x)
+    if t in vu: continue
+    vu.add(t); m.append([t, s])
+ecrire("messages.csv", "texte;sujet", m)
+neufs = [("Le car de 7 h 12 est-il maintenu lundi ?", "horaire"), ("Vous roulez le 23 juin ?", "horaire"), ("Dernier départ de Trèves vendredi soir, svp", "horaire"), ("Est-ce que le bus passe encore à la gare ?", "horaire"), ("Combien de minutes entre Wiltz et Bastogne ?", "horaire"),
+    ("Ma fille a oublié sa flûte sous le siège", "objet perdu"), ("Un bonnet vert, rang 4, vous l'avez ?", "objet perdu"), ("J'ai égaré mon badge de travail hier soir", "objet perdu"), ("On m'a dit d'appeler pour un vélo pliant resté en soute", "objet perdu"),
+    ("Rendez-moi mes 25 euros", "remboursement"), ("Je n'ai pas pris le voyage à Reims, puis-je récupérer l'argent ?", "remboursement"), ("Billet débité mais jamais reçu", "remboursement"), ("Ma facture comporte une erreur de prix", "remboursement"),
+    ("Quarante minutes sous la pluie à vous attendre", "réclamation"), ("Votre conducteur téléphonait en roulant", "réclamation"), ("Odeur insupportable à bord ce matin", "réclamation"), ("Troisième fois ce mois-ci que je rate ma correspondance", "réclamation"), ("La climatisation nous a gelés", "réclamation"),
+    ("Chapeau pour la conduite dans la neige", "compliment"), ("Ma grand-mère ne parle plus que de son voyage à Colmar", "compliment"), ("Enfin une compagnie où l'on sourit", "compliment"), ("Merci d'avoir ramené mon portefeuille si vite", "compliment")]
+ecrire("nouveaux.csv", "texte;sujet", neufs)
+%fin
+
+## Compter les mots
+
+Un modèle veut des nombres. Alors on fabrique une colonne par mot, et on écrit combien de fois il apparaît. C’est tout. L’ordre des mots est perdu, comme si on avait secoué la phrase dans un sac.
+
+= Sac de mots : Représentation d’un texte par le nombre de fois où chaque mot y apparaît, sans tenir compte de l’ordre.
+
+\`\`\`python
+import pandas as pd
+from sklearn.feature_extraction.text import CountVectorizer
+
+phrases = ["mon sac est dans le car", "le car de Trèves est en retard",
+           "mon car est en retard, en retard"]
+sac = CountVectorizer()
+tableau = sac.fit_transform(phrases)
+print(pd.DataFrame(tableau.toarray(), columns=sac.get_feature_names_out()))
+\`\`\`
+
+\`\`\`resultat
+   car  dans  de  en  est  le  mon  retard  sac  trèves
+0    1     1   0   0    1   1    1       0    1       0
+1    1     0   1   1    1   1    0       1    0       1
+2    1     0   0   2    1   0    1       2    0       0
+\`\`\`
+
+Regardez la troisième ligne : « en » et « retard » valent 2. Les majuscules ont disparu, la ponctuation aussi. Les mots d’une seule lettre sont ignorés.
+
+## Les vrais messages
+
+\`\`\`python
+messages = pd.read_csv("messages.csv", sep=";")
+print(messages["sujet"].value_counts().to_string())
+sac = CountVectorizer().fit(messages["texte"])
+tableau = sac.transform(messages["texte"])
+print("Tableau :", tableau.shape)
+print("Cases à zéro :", f"{1 - tableau.nnz / (320 * tableau.shape[1]):.0%}")
+\`\`\`
+
+\`\`\`resultat
+sujet
+horaire          98
+réclamation      76
+remboursement    56
+objet perdu      52
+compliment       38
+Tableau : (320, 285)
+Cases à zéro : 96%
+\`\`\`
+
+Presque toutes les cases sont vides : un message n’utilise qu’une dizaine de mots sur près de trois cents. L’ordinateur ne garde que les cases remplies. On parle de **tableau creux**.
+
+= Tableau creux : Tableau presque entièrement rempli de zéros, dont l’ordinateur ne garde que les autres cases.
+
+## Tous les mots ne se valent pas
+
+« Le », « de », « car » sont partout. Ils ne distinguent rien. « Parapluie » est rare, et dit presque tout. Le calcul **TF-IDF** donne du poids aux mots fréquents dans **ce** message et rares dans **les autres**.
+
+= TF-IDF : Poids d’un mot qui monte s’il revient souvent dans le texte, et baisse s’il apparaît dans beaucoup de textes.
+
+\`\`\`python
+from sklearn.feature_extraction.text import TfidfVectorizer
+
+balance = TfidfVectorizer().fit(messages["texte"])
+exemple = messages["texte"].iloc[3]
+poids = pd.Series(balance.transform([exemple]).toarray()[0],
+                  balance.get_feature_names_out())
+print(exemple)
+print(poids[poids > 0].sort_values(ascending=False).round(2).to_string())
+\`\`\`
+
+\`\`\`resultat
+personne ne répond au téélphone Merci.
+téélphone    0.64
+personne     0.40
+répond       0.39
+ne           0.35
+au           0.33
+merci        0.21
+\`\`\`
+
+Les mots du bas de la liste sont des chevilles. Ceux du haut portent le sens. Et le tout premier est… une faute de frappe : elle est rare, donc le calcul la croit précieuse. Pensez à l’oublier, avec le réglage \`min_df\` du tableau suivant.
+
+## Les petits réglages utiles
+
+| Réglage | Effet |
+| \`ngram_range=(1, 2)\` | Compte aussi les paires de mots : « pas content » |
+| \`min_df=2\` | Oublie les mots vus une seule fois, souvent des fautes |
+| \`strip_accents="unicode"\` | « oublié » et « oublie » deviennent le même mot |
+| \`analyzer="char_wb"\` | Compte des morceaux de mots : résiste aux fautes de frappe |
+
+Les paires de mots réparent un peu l’ordre perdu. Sans elles, « le chauffeur n’est pas aimable, il est en retard » et « le chauffeur est aimable, il n’est pas en retard » sont **le même sac**.
+
+## Ce que le sac ne sait pas
+
+- **Les synonymes.** « Valise » et « bagage » sont deux colonnes différentes, aussi étrangères que « valise » et « concombre ».
+- **Le ton.** « Bravo, encore quarante minutes ! » contient « bravo ».
+- **Les mots jamais vus.** S’il n’a pas appris « flûte », il fait comme si le mot n’existait pas.
+
+Les modèles de langage modernes règlent en grande partie ces trois défauts. Le sac de mots garde deux avantages : il est minuscule, et il s’explique.
+
+? Deux messages contiennent exactement les mêmes mots, dans un ordre différent. Que voit un sac de mots simple ?
+~ Deux messages différents
++ Deux messages identiques
+~ Une erreur
+~ Deux synonymes
+> L’ordre est perdu. « Le chien mord le facteur » et « le facteur mord le chien » donnent la même ligne.
+
+?! Faites le sac de mots, à la main, de : « pluie pluie car », « car plein », « plein de pluie ». Quel mot distingue le moins les phrases ? Lequel aurait un poids fort dans la troisième ?
+> Colonnes : car, de, plein, pluie.
+> Phrase 1 : 1, 0, 0, 2. Phrase 2 : 1, 0, 1, 0. Phrase 3 : 0, 1, 1, 1.
+> « Car », « plein » et « pluie » sont chacun dans deux phrases sur trois : ils distinguent aussi peu les uns que les autres.
+> Dans la troisième, « de » a le poids le plus fort, car il n’est que là. Avec trois phrases, le calcul se laisse tromper par un mot vide. Il lui faut des centaines de textes.
+
+!scene Maxence explique à Ursule que l’ordinateur secoue les phrases dans un sac. « Je comprends mieux ses réponses », dit-elle.
+
+!retenir Pour un ordinateur, un texte devient des colonnes de comptes. TF-IDF donne du poids aux mots rares et parlants. L’ordre et les synonymes sont perdus. C’est simple, rapide, et cela marche étonnamment bien.
+
+# Trier des messages | 4
+
+« Compliment : 38 messages. » Ursule relit le nombre deux fois. Elle ignorait qu’on leur écrivait aussi pour être gentil. Ces messages-là attendaient sous les réclamations. Un bon tri ne fait pas seulement gagner du temps. Il rend visible ce qui était enseveli.
+
+## Une chaîne de deux maillons
+
+\`\`\`python
+import pandas as pd
+from sklearn.feature_extraction.text import TfidfVectorizer
+from sklearn.linear_model import LogisticRegression
+from sklearn.metrics import classification_report
+from sklearn.model_selection import train_test_split
+from sklearn.pipeline import make_pipeline
+
+messages = pd.read_csv("messages.csv", sep=";")
+X_train, X_test, y_train, y_test = train_test_split(
+    messages["texte"], messages["sujet"], test_size=0.25, random_state=0,
+    stratify=messages["sujet"])
+trieur = make_pipeline(TfidfVectorizer(), LogisticRegression(max_iter=2000))
+trieur.fit(X_train, y_train)
+print(classification_report(y_test, trieur.predict(X_test)))
+\`\`\`
+
+\`\`\`resultat
+               precision    recall  f1-score   support
+
+   compliment       0.88      0.70      0.78        10
+      horaire       0.88      0.96      0.92        24
+  objet perdu       0.77      0.77      0.77        13
+remboursement       1.00      0.71      0.83        14
+  réclamation       0.70      0.84      0.76        19
+
+     accuracy                           0.82        80
+    macro avg       0.84      0.80      0.81        80
+ weighted avg       0.84      0.82      0.83        80
+\`\`\`
+
+Plus de quatre messages sur cinq vont dans le bon tiroir. Avec deux lignes de modèle. Maxence prépare déjà l’annonce.
+
+## Quels mots a-t-il retenus ?
+
+\`\`\`python
+mots = trieur[0].get_feature_names_out()
+for sujet, poids in zip(trieur.classes_, trieur[1].coef_):
+    forts = pd.Series(poids, mots).nlargest(5).index.tolist()
+    print(f"{sujet:14}", ", ".join(forts))
+\`\`\`
+
+\`\`\`resultat
+compliment     avec, passionnant, conduit, douceur, séraphin
+horaire        heure, quelle, il, les, quel
+objet perdu    dans, un, perdu, portefeuille, tombé
+remboursement  billet, je, mon, souhaite, deux
+réclamation    ne, désagréable, nous, parti, sans
+\`\`\`
+
+« Heure » pour les horaires, « billet » pour les remboursements : c’est logique. Mais « dans » pour les objets perdus ? Il a remarqué que l’on perd toujours quelque chose **dans** un car. Et « avec » pour les compliments ? Voilà un indice fragile. Il a appris nos phrases, plus que nos sujets.
+
+## Le vrai examen
+
+Pendant ce temps, Ursule a noté à la main 22 messages arrivés cette semaine. De vrais messages, avec les mots des gens.
+
+\`\`\`python
+nouveaux = pd.read_csv("nouveaux.csv", sep=";")
+prevu = trieur.predict(nouveaux["texte"])
+print("Bonnes réponses :", (prevu == nouveaux["sujet"]).sum(), "sur 22")
+confiance = trieur.predict_proba(nouveaux["texte"]).max(axis=1).round(2)
+vue = nouveaux.assign(prevu=prevu, sur=confiance)
+vue["texte"] = vue["texte"].str[:29]
+print(vue.iloc[[0, 5, 6, 9, 11, 19, 21]].to_string(index=False))
+\`\`\`
+
+\`\`\`resultat
+Bonnes réponses : 8 sur 22
+                        texte         sujet         prevu  sur
+Le car de 7 h 12 est-il maint       horaire       horaire 0.60
+Ma fille a oublié sa flûte so   objet perdu   réclamation 0.28
+Un bonnet vert, rang 4, vous    objet perdu remboursement 0.30
+      Rendez-moi mes 25 euros remboursement       horaire 0.24
+Billet débité mais jamais reç remboursement remboursement 0.75
+Ma grand-mère ne parle plus q    compliment   réclamation 0.26
+Merci d'avoir ramené mon port    compliment remboursement 0.29
+\`\`\`
+
+Aïe. Huit sur vingt-deux. La danse est annulée.
+
+Que s’est-il passé ? Les messages d’entraînement et ceux du test **se ressemblaient trop** : les mêmes tournures revenaient des deux côtés. L’examen était trop facile. Et les nouveaux messages parlent de flûte, de bonnet, de badge, d’odeur : des mots que le modèle n’a jamais lus.
+
+!attention Ce n’est pas une fuite au sens strict, mais c’est sa cousine. Un bon test contient des phrases **écrites par d’autres gens, à un autre moment**. Méfiez-vous des jeux d’essai fabriqués avec des modèles de phrases, ou par une IA.
+
+## Savoir se taire
+
+Regardez la colonne de droite. Quand il a tort, il n’est pas sûr : 0,28, 0,30, 0,29. Quand il dépasse 0,60, il a raison. On peut donc lui apprendre une politesse : **ne répondre que lorsqu’il est sûr**.
+
+\`\`\`python
+for seuil in (0.0, 0.4, 0.6):
+    garde = confiance >= seuil
+    juste = (prevu == nouveaux["sujet"])[garde]
+    print(f"Seuil {seuil} : {garde.sum():2} triés tout seuls, "
+          f"{juste.mean():.0%} justes, {22 - garde.sum():2} pour Ursule")
+\`\`\`
+
+\`\`\`resultat
+Seuil 0.0 : 22 triés tout seuls, 36% justes,  0 pour Ursule
+Seuil 0.4 :  6 triés tout seuls, 83% justes, 16 pour Ursule
+Seuil 0.6 :  3 triés tout seuls, 100% justes, 19 pour Ursule
+\`\`\`
+
+= Option de rejet : Possibilité, pour un modèle, de ne pas répondre quand il n’est pas assez sûr, et de passer la main à une personne.
+
+Avec un seuil de 0,6, il ne trie que trois messages. C’est peu, mais il ne se trompe pas, et Ursule garde les dix-neuf autres. Il va falloir le nourrir.
+
+## Le faire grandir
+
+1. Ursule range les messages difficiles. **Ce sont les meilleurs exemples** : ceux que le modèle ne sait pas trier.
+2. Chaque semaine, on les ajoute et on réapprend.
+3. On mesure sur les messages de la semaine suivante.
+4. Quand le trieur est sûr plus souvent, Ursule en range moins.
+
+= Apprentissage actif : Méthode où le modèle désigne lui-même les cas dont il doute, pour qu’une personne lui donne la réponse.
+
+%flux La boucle d’Ursule : Un message arrive > Le trieur est sûr ? Tiroir > Il doute ? Ursule range > Le message devient un exemple > On réapprend le lundi
+
+Et si l’on n’a pas des mois devant soi ? Un grand modèle de langage, qui connaît déjà les mots « flûte » et « bonnet », trierait ces vingt-deux messages bien mieux. Il coûte un peu à chaque message, et il faut réfléchir à ce qu’on lui envoie. C’est le sujet de la matière suivante.
+
+| Trieur maison | Grand modèle de langage |
+| Presque gratuit, instantané | Quelques centimes, quelques secondes |
+| Il faut des centaines d’exemples | Quelques exemples suffisent |
+| Les données restent chez vous | À vérifier dans le contrat |
+| S’explique avec ses mots | Plus difficile à expliquer |
+
+? Un trieur a 95 % de réussite au test et 60 % sur les messages du mois suivant. Première chose à vérifier ?
+~ La vitesse de l’ordinateur
++ Les messages du test ressemblent-ils trop à ceux de l’entraînement ?
+~ Le nombre de sujets
+~ L’orthographe des clients
+> Mêmes auteurs, même semaine, mêmes tournures : le test était complaisant.
+
+?! Un cabinet comptable reçoit 200 courriels par jour : factures, questions de paie, relances, publicité. Décrivez votre première semaine : quelles données, quels tiroirs, quelle mesure, quel seuil, quel rôle pour les humains ?
+> Données : 500 courriels récents, rangés à la main par deux personnes. On compare leurs avis : s’ils ne sont pas d’accord, le tiroir est mal défini.
+> Tiroirs : quatre, plus « autre ». Pas quinze.
+> Mesure : le rappel des « questions de paie », car un salarié attend. Le test porte sur les courriels de la semaine suivante.
+> Seuil : au-dessus de 0,8, tri automatique. En dessous, une personne.
+> Humains : ils traitent les doutes et corrigent d’un clic. Rien n’est supprimé, même la publicité, pendant le premier mois.
+
+!scene Le trieur hésite sur ce message : « Ma grand-mère ne parle plus que de son voyage à Colmar. » Réclamation, 26 %. Ursule le prend, le lit, et le range dans « compliment ». Puis elle le punaise au mur.
+
+!retenir Un tri de messages se fait en deux maillons. Un test trop semblable à l’entraînement ment. On mesure sur des messages écrits par d’autres. Le modèle a le droit de douter : il passe la main, et chaque doute rangé le fait grandir.
+
+# Des phrases qui se ressemblent | 4
+
+« J’ai déjà répondu à cette question ! » soupire Ursule. Oui, mais quand ? Et à qui ? Elle cherche vingt minutes, puis réécrit la réponse. Si la machine savait dire « ce message ressemble à celui du 4 mars », Ursule irait boire son café chaud.
+
+## Mesurer une ressemblance
+
+Chaque message est devenu une ligne de nombres. Imaginez une **flèche** qui part du centre. Deux messages qui emploient les mêmes mots ont des flèches qui pointent dans la même direction. On mesure l’angle entre les flèches : c’est la **similarité cosinus**.
+
+= Similarité cosinus : Mesure de ressemblance entre deux textes devenus des nombres. 1 : même direction. 0 : aucun mot en commun.
+
+| Valeur | Lecture |
+| 1 | Les mêmes mots |
+| 0,6 | Beaucoup en commun |
+| 0,2 | Un petit air de famille |
+| 0 | Rien à voir |
+
+\`\`\`python
+import pandas as pd
+from sklearn.feature_extraction.text import TfidfVectorizer
+from sklearn.metrics.pairwise import cosine_similarity
+
+messages = pd.read_csv("messages.csv", sep=";")
+balance = TfidfVectorizer()
+fleches = balance.fit_transform(messages["texte"])
+
+def chercher(question, n=2):
+    ressemblance = cosine_similarity(balance.transform([question]), fleches)[0]
+    r = messages.assign(score=ressemblance.round(2)).nlargest(n, "score")
+    r["texte"] = r["texte"].str[:40]
+    print(r.to_string(index=False), "\\n")
+
+chercher("mon écharpe est restée dans le car")
+\`\`\`
+
+\`\`\`resultat
+                                   texte       sujet  score
+Bonjour, mon écharpe est restée dans le  objet perdu   0.89
+Bonjour, mon écharpe est restée dans le  objet perdu   0.88
+\`\`\`
+
+Quatre lignes de code, et Ursule a un **moteur de recherche**. Elle tape la question, elle obtient les messages voisins, et elle retrouve sa réponse.
+
+On reconnaît la méthode de Gontran : chercher les plus proches voisins. Elle sert ici à retrouver, pas à prévoir.
+
+## Là où cela casse
+
+\`\`\`python
+chercher("ma valise est restée dans le car")
+chercher("où est passé mon bagage ?")
+chercher("bagage égaré")
+\`\`\`
+
+\`\`\`resultat
+                                   texte       sujet  score
+Bonjour, mon écharpe est restée dans le  objet perdu   0.59
+Bonjour, mon écharpe est restée dans le  objet perdu   0.59
+
+                                   texte         sujet  score
+    où en est mon remboursement ? Merci. remboursement   0.67
+Moien, où en est mon remboursement ? Cor remboursement   0.61
+
+                                   texte       sujet  score
+Moien, le car de Luxembourg est parti sa réclamation    0.0
+Bonsoir, le car d'Ettelbruck était plein réclamation    0.0
+\`\`\`
+
+La première question trouve encore : elle partage « restée dans le car ». La deuxième parle de la même chose, avec d’autres mots. Le moteur s’accroche aux seuls qu’il connaît, « où » et « mon », et répond à côté, avec un score très fier. La troisième ne contient **aucun** mot connu : zéro partout, et des messages pris dans l’ordre de la pile. Pour lui, « égaré » et « perdu » n’ont rien en commun.
+
+## Des flèches qui comprennent
+
+Et si les flèches de « perdu » et « égaré » pointaient au même endroit dès le départ ? Des modèles, entraînés sur des milliards de phrases, savent fabriquer de telles flèches. On les appelle des **plongements**, ou « embeddings ».
+
+= Plongement : Suite de nombres qui représente le sens d’un mot ou d’un texte, de sorte que deux textes de sens proche ont des nombres proches. En anglais, « embedding ».
+
+L’idée qui les a fait naître tient en une phrase : **un mot se comprend à ses voisins**. « J’ai … mes clés » : « perdu », « égaré », « oublié » vont tous dans le trou. Le modèle les voit aux mêmes endroits, et les rapproche.
+
+| | Sac de mots | Plongement |
+| Taille | Une colonne par mot | Quelques centaines à quelques milliers de nombres |
+| « Perdu » et « égaré » | Étrangers | Voisins |
+| Langues | Une à la fois | Souvent plusieurs ensemble |
+| Se calcule | Chez vous, en un instant | Avec un modèle déjà entraîné |
+| S’explique | Oui | Difficilement |
+
+Avec des plongements, « où est passé mon bagage ? » trouverait la valise, et même « I lost my suitcase ». Tous les assistants qui répondent « d’après vos documents » commencent par cette recherche. C’est le cœur de la matière suivante.
+
+## À quoi cela sert
+
+- **Retrouver** une réponse déjà donnée.
+- **Repérer les doublons** : la même réclamation envoyée trois fois.
+- **Regrouper** : les k-moyennes marchent aussi sur des flèches.
+- **Proposer** : un article qui ressemble à celui que l’on vient de lire.
+
+!attention Ressembler n’est pas vouloir dire la même chose. « Je suis content du chauffeur » et « je ne suis pas content du chauffeur » se ressemblent énormément. Pour le remboursement, relisez la phrase.
+
+? Pourquoi « égaré » et « perdu » sont-ils étrangers pour un sac de mots ?
+~ Parce qu’ils n’ont pas la même longueur
++ Parce que ce sont deux colonnes différentes, sans aucun lien
+~ Parce que l’un est plus rare
+~ Parce que le modèle n’aime pas les accents
+> Le sac compare des lettres, pas des sens.
+
+?! Trois messages : A « car en retard », B « retard du car », C « car très propre ». Sans TF-IDF, avec un simple 0 ou 1 par mot (car, en, retard, du, très, propre), comptez les mots communs entre chaque paire. Qui se ressemble le plus ? Est-ce raisonnable ?
+> A et B : « car » et « retard », deux mots.
+> A et C : « car », un mot. B et C : « car », un mot.
+> A et B sont les plus proches, et c’est juste.
+> Mais A et C ont encore un tiers de leurs mots en commun, alors qu’ils n’ont rien à voir. TF-IDF arrangerait cela : « car » est partout, il pèserait très peu.
+
+!scene Ursule teste son moteur avec « café froid ». Le premier résultat est une réclamation sur le chauffage du car. Score : 0,00. « Il fait ce qu’il peut », dit-elle, et elle va réchauffer sa tasse.
+
+!retenir Un texte devient une flèche, et l’angle entre deux flèches mesure leur ressemblance. Le sac de mots compare les mots. Les plongements comparent le sens. C’est la porte d’entrée des assistants modernes.
+
+# Recommander | 4
+
+« Vous avez aimé Metz ? Vous aimerez Bastogne. » Ursule dit cela depuis vingt ans, et cela marche. Elle ne sait pas pourquoi. « Les gens qui aiment les vieilles pierres aiment les vieilles pierres. » Philomène voudrait que chaque voyageur reçoive, au printemps, une idée d’excursion rien que pour lui. Soixante clients, huit villes, une Ursule. Il faut l’aider.
+
+%base
+# python
+%prepare
+import random, math
+random.seed(404)
+def ecrire(nom, titre, lignes):
+    with open(nom, "w", encoding="utf-8") as f:
+        f.write(titre + "\\n")
+        for l in lignes: f.write(";".join("" if x is None else str(x) for x in l) + "\\n")
+def borne(x, a, b): return max(a, min(b, x))
+g = random.gauss
+def pendulaire(): return [g(190, 25), g(38, 12), g(4, 3), g(7.6, .6), g(1.05, .1), g(2, 1.5), g(33, 9)]
+def excursion(): return [g(9, 3), g(170, 45), g(78, 12), g(9.4, .7), g(2.1, .5), g(35, 12), g(66, 7)]
+def etudiant(): return [g(62, 14), g(55, 14), g(46, 12), g(15.5, 1.8), g(1.1, .15), g(3, 2), g(21, 2)]
+def famille(): return [g(16, 5), g(95, 30), g(88, 7), g(10.5, 1), g(4, .7), g(14, 6), g(39, 5)]
+c = []
+for i in range(420):
+    f = random.choices([pendulaire, excursion, etudiant, famille], [4, 3, 3, 2])[0]
+    v, d, w, h, p, a, age = f()
+    c.append([7001 + i, round(borne(v, 1, 260)), round(borne(d, 12, 320)), round(borne(w, 0, 100)), round(borne(h, 5, 22), 1), round(borne(p, 1, 6), 1), round(borne(a, 0, 90)), round(borne(age, 16, 88))])
+ecrire("voyageurs.csv", "carte;voyages;distance;part_weekend;heure;personnes;avance;age", c)
+s = []
+for k in range(1500):
+    t = random.gauss(0, 1)
+    s.append([k + 1, round(88 + 3 * t + random.gauss(0, .8), 1), round(2300 + 210 * t + random.gauss(0, 60)), round(4 + .1 * t + random.gauss(0, .12), 2)])
+for k, x in {211: [99.5, 2280, 3.95], 640: [84.0, 2850, 4.1], 641: [84.5, 2830, 4.05], 987: [88.2, 2310, 2.7], 1203: [109.0, 2900, 3.4], 1204: [111.5, 2960, 3.2]}.items(): s[k - 1] = [k] + x
+ecrire("sondes.csv", "releve;temperature;tours;pression", s)
+noms = ["Reims", "Colmar", "Bruges", "Trèves", "Cologne", "Metz", "Strasbourg", "Bastogne"]
+gout = {"vin": [5, 5, 2, 4, 2, 3, 4, 1], "marche": [2, 4, 5, 4, 5, 3, 5, 2], "histoire": [3, 2, 3, 5, 3, 5, 3, 5]}
+n = []
+for i in range(60):
+    a = gout[random.choice(list(gout))]
+    for k, l in enumerate(noms):
+        if random.random() < .5: n.append([f"V{i + 1:02d}", l, round(borne(a[k] + random.gauss(0, .7), 1, 5))])
+ecrire("notes.csv", "client;lieu;note", n)
+%fin
+
+## Un tableau plein de trous
+
+Après chaque excursion, le voyageur donne une note de 1 à 5.
+
+\`\`\`python
+import pandas as pd
+
+notes = pd.read_csv("notes.csv", sep=";")
+table = notes.pivot(index="client", columns="lieu", values="note")
+print(len(notes), "notes,", len(table), "clients,",
+      f"{table.isna().mean().mean():.0%} de cases vides")
+courte = table.rename(columns=lambda nom: nom[:5])
+print(courte.head(4).to_string(na_rep="."))
+\`\`\`
+
+\`\`\`resultat
+241 notes, 60 clients, 50% de cases vides
+lieu    Basto  Bruge  Colma  Colog  Metz  Reims  Stras  Trève
+client
+V01         .      .      .    2.0   3.0    5.0    5.0    5.0
+V02         .      .    5.0      .     .    2.0    5.0    5.0
+V03         .    4.0      .    4.0   4.0    3.0    2.0      .
+V04         .    2.0      .      .   5.0    3.0    2.0      .
+\`\`\`
+
+Personne n’a tout visité. Les trous sont le cœur du problème : **recommander, c’est deviner les cases vides**, puis proposer les meilleures.
+
+= Système de recommandation : Programme qui devine ce qu’une personne aimerait, à partir de ses choix et de ceux des autres.
+
+## Deux familles
+
+| Famille | Raisonnement | Il faut |
+| Par le contenu | « Metz et Bastogne ont une histoire » | Une description de chaque lieu |
+| Par les autres | « Ceux qui ont aimé Metz ont aimé Bastogne » | Beaucoup de notes |
+
+La seconde ne sait rien des villes. Elle ne regarde que les gens. On l’appelle le **filtrage collaboratif**.
+
+= Filtrage collaboratif : Recommandation fondée sur les goûts d’autres personnes, sans rien savoir des objets eux-mêmes.
+
+## Qui ressemble à qui ?
+
+On compare les colonnes deux à deux. Si les mêmes personnes donnent de bonnes notes à deux villes, la corrélation est proche de 1. Si elles se contredisent, elle est négative.
+
+\`\`\`python
+liens = table.corr(min_periods=8).round(2)
+print(liens["Metz"].drop("Metz").sort_values(ascending=False).to_string())
+\`\`\`
+
+\`\`\`resultat
+lieu
+Bastogne      0.79
+Reims         0.04
+Trèves        0.03
+Bruges       -0.28
+Cologne      -0.57
+Strasbourg   -0.59
+Colmar       -0.85
+\`\`\`
+
+Ursule avait raison pour Bastogne. Et regardez Colmar : ceux qui adorent Metz s’y ennuient souvent. Cela aussi est précieux. \`min_periods=8\` demande au moins huit personnes en commun. Avec deux, n’importe quoi ressemble à n’importe quoi.
+
+## Deviner une note
+
+La note devinée part de la moyenne du lieu. Puis on la corrige : si le client a **plus** aimé que les autres une ville semblable, on monte. S’il a plus aimé une ville opposée, on descend.
+
+\`\`\`python
+def prevoir(client, lieu, t):
+    connus = t.loc[client].drop(lieu).dropna()
+    poids = t.corr(min_periods=8)[lieu][connus.index].fillna(0)
+    if poids.abs().sum() == 0:
+        return t[lieu].mean()
+    ecarts = connus - t.mean()[connus.index]
+    return t[lieu].mean() + (poids * ecarts).sum() / poids.abs().sum()
+
+print(table.loc["V01"].dropna().to_string())
+for lieu in table.columns[table.loc["V01"].isna()]:
+    print(f"  {lieu} : {prevoir('V01', lieu, table):.1f} ?")
+\`\`\`
+
+\`\`\`resultat
+lieu
+Cologne       2.0
+Metz          3.0
+Reims         5.0
+Strasbourg    5.0
+Trèves        5.0
+  Bastogne : 2.3 ?
+  Bruges : 2.1 ?
+  Colmar : 3.6 ?
+\`\`\`
+
+Le client V01 aime Reims, Strasbourg et Trèves, et peu Cologne. On lui proposera **Colmar**. Pas parce que Colmar est jolie. Parce que ses semblables l’ont aimée.
+
+## Est-ce mieux qu’une moyenne ?
+
+On cache chaque note, une par une, et on essaie de la retrouver.
+
+\`\`\`python
+erreurs = []
+for _, n in notes.iterrows():
+    essai = table.copy()
+    essai.loc[n["client"], n["lieu"]] = None
+    devine = [essai.stack().mean(), essai[n["lieu"]].mean(),
+              prevoir(n["client"], n["lieu"], essai)]
+    erreurs.append([abs(d - n["note"]) for d in devine])
+print(pd.DataFrame(erreurs, columns=["moyenne générale", "moyenne du lieu",
+                                     "goûts des autres"]).mean().round(2).to_string())
+\`\`\`
+
+\`\`\`resultat
+moyenne générale    1.09
+moyenne du lieu     1.03
+goûts des autres    0.80
+\`\`\`
+
+On passe d’un point d’erreur à 0,8. Ce n’est pas de la voyance. C’est un gain honnête d’un cinquième.
+
+## Les quatre soucis du métier
+
+| Souci | Exemple | Parade |
+| Le démarrage à froid | Un nouveau client n’a rien noté | Lui proposer le lieu le plus aimé, ici Trèves, et poser une question |
+| La popularité | On propose toujours Trèves à tout le monde | Garder une place pour une ville moins connue |
+| La bulle | Celui qui aime les musées ne voit plus que des musées | Glisser une surprise de temps en temps |
+| Le silence | Seuls les très contents et les fâchés notent | Compter aussi les actes : revenir, regarder, renoncer |
+
+= Démarrage à froid : Difficulté à recommander quand on ne sait encore rien d’une nouvelle personne ou d’un nouvel objet.
+
+!attention Le vrai succès n’est pas une bonne note devinée. C’est un client qui réserve, **et qui n’aurait pas réservé sans cela**. Proposer Trèves à qui y va chaque année ne rapporte rien. Seul un essai avec deux groupes le dira.
+
+Les goûts sont aussi des données personnelles. Le voyageur doit pouvoir savoir qu’une machine choisit pour lui, et refuser. En Europe, les très grandes plateformes doivent même proposer un fil qui ne repose pas sur le profil.
+
+? Un musicien inconnu publie son premier morceau. Pourquoi le filtrage collaboratif ne le propose-t-il à personne ?
+~ Sa musique est mauvaise
++ Personne ne l’a encore écouté, il n’a donc aucun lien avec les autres morceaux
+~ Le morceau est trop court
+~ Le modèle déteste la musique
+> C’est le démarrage à froid, côté objet. On s’aide alors du contenu : style, instruments, rythme.
+
+?! Quatre lecteurs ont noté trois livres. Livre A : 5, 4, 1, 2. Livre B : 4, 5, 2, 1. Livre C : 1, 2, 5, 4. Un cinquième lecteur a donné 5 à A. Que lui proposez-vous, B ou C ? Et s’il a donné 1 à A ?
+> A et B varient ensemble : ceux qui aiment A aiment B. A et C varient en sens contraire.
+> Il a aimé A : on propose B.
+> Il a détesté A : on propose C.
+> Avec quatre lecteurs, ce n’est qu’une piste. Il en faudrait des dizaines.
+
+!scene La machine propose Bastogne à Mme Glodt. « J’en viens », répond-elle. « De l’excursion ? — Non. J’y suis née. »
+
+!retenir Recommander, c’est deviner des cases vides. On s’appuie sur les goûts des autres, ou sur le contenu. Le démarrage à froid, la popularité et la bulle sont les trois ennemis. On juge sur les réservations gagnées, pas sur les notes devinées.
+
+# Un neurone | 4
+
+Klaxon a un cerveau simple. S’il voit un biscuit, il se lève. S’il voit une balle, il se lève. S’il voit Séraphin, il ne se lève pas : Séraphin n’a jamais rien dans les poches. Trois raisons, trois poids, une décision. Klaxon est un neurone.
+
+## La recette
+
+Un neurone artificiel n’a de biologique que le nom. Il fait trois gestes :
+
+1. il **multiplie** chaque entrée par un poids ;
+2. il **additionne** le tout, et ajoute un nombre fixe, le **biais** ;
+3. il passe le total dans une petite fonction, qui décide.
+
+%flux Un neurone : Les entrées > Multiplier par les poids > Additionner, plus le biais > La fonction d’activation > La sortie
+
+= Neurone artificiel : Petit calcul qui additionne des entrées pondérées, puis applique une fonction. On l’assemble par milliers.
+= Biais : Dans un neurone, nombre fixe ajouté au total. Il règle la facilité avec laquelle le neurone s’active. Rien à voir avec le biais d’une enquête.
+
+\`\`\`python
+import numpy as np
+
+entrees = np.array([1, 0, 1])          # biscuit, balle, Séraphin
+poids = np.array([2.0, 1.5, -0.8])
+biais = -0.5
+total = poids @ entrees + biais
+print("Total :", round(total, 2))
+print("Klaxon se lève" if total > 0 else "Klaxon dort")
+print("Envie :", round(1 / (1 + np.exp(-total)), 2))
+\`\`\`
+
+\`\`\`resultat
+Total : 0.7
+Klaxon se lève
+Envie : 0.67
+\`\`\`
+
+Le signe \`@\` fait les multiplications et l’addition d’un coup. La dernière ligne utilise la **sigmoïde**. Vous la connaissez : un neurone avec une sigmoïde, c’est **exactement** la régression logistique du module 2. Vous avez déjà entraîné des neurones sans le savoir.
+
+## La fonction qui décide
+
+= Fonction d’activation : Petite fonction appliquée à la sortie d’un neurone. Elle casse la ligne droite et permet des réponses souples.
+
+| Nom | Ce qu’elle fait | Où |
+| Marche | 0 ou 1, sans nuance | Les tout premiers neurones |
+| Sigmoïde | Entre 0 et 1, en douceur | La dernière couche, pour une probabilité |
+| ReLU | Zéro si c’est négatif, sinon ne touche à rien | Presque partout ailleurs |
+
+## Apprendre de ses fautes
+
+En 1958, Frank Rosenblatt propose une règle d’une grande simplicité. On montre un exemple. Si la réponse est bonne, on ne touche à rien. Si elle est fausse, on **pousse** les poids dans le bon sens. Puis on recommence.
+
+\`\`\`python
+cas = np.array([[0, 0], [1, 0], [0, 1], [1, 1]])   # biscuit, balle
+
+def apprendre(reponses, tours=20):
+    poids, biais = np.zeros(2), 0
+    for tour in range(tours):
+        fautes = 0
+        for x, vrai in zip(cas, reponses):
+            sortie = int(poids @ x + biais > 0)
+            poids += (vrai - sortie) * x
+            biais += vrai - sortie
+            fautes += vrai != sortie
+        if fautes == 0:
+            return f"appris en {tour + 1} tours, poids {poids}, biais {biais}"
+    return f"encore {fautes} fautes après {tours} tours"
+
+print("Biscuit ou balle  :", apprendre([0, 1, 1, 1]))
+print("Biscuit et balle  :", apprendre([0, 0, 0, 1]))
+\`\`\`
+
+\`\`\`resultat
+Biscuit ou balle  : appris en 4 tours, poids [1. 1.], biais 0
+Biscuit et balle  : appris en 6 tours, poids [1. 2.], biais -2
+\`\`\`
+
+Personne n’a écrit de règle. Les poids se sont placés tout seuls. Vérifiez la première ligne à la main : avec un biscuit seul, 1 + 0 + 0 = 1, plus grand que zéro, Klaxon se lève.
+
+## Le chagrin de Klaxon
+
+Voici maintenant un cas délicat. Avec un biscuit, il est heureux. Avec une balle, il est heureux. Avec **les deux**, il ne sait plus quoi prendre, et il se couche en gémissant.
+
+\`\`\`python
+print("L'un, pas les deux :", apprendre([0, 1, 1, 0]))
+print("Avec 1 000 tours   :", apprendre([0, 1, 1, 0], 1000))
+\`\`\`
+
+\`\`\`resultat
+L'un, pas les deux : encore 4 fautes après 20 tours
+Avec 1 000 tours   : encore 4 fautes après 1000 tours
+\`\`\`
+
+Échec, et la patience n’y change rien. Un neurone trace **une ligne droite** entre les oui et les non. Posez les quatre cas aux quatre coins d’un carré : les deux « oui » sont en diagonale. Aucune ligne droite ne les sépare des « non ».
+
+Ce petit problème s’appelle le **OU exclusif**. En 1969, un livre célèbre l’a mis en lumière, et l’enthousiasme pour les neurones s’est refroidi pendant des années. La solution tient pourtant en un mot : plusieurs.
+
+? Un neurone a les poids 3 et −2, et le biais −1. Que donne-t-il pour les entrées 1 et 1, avec une marche ?
+~ 1, car 3 est plus grand que 2
++ 0, car 3 − 2 − 1 = 0, qui n’est pas plus grand que zéro
+~ 2
+~ On ne peut pas savoir
+> On multiplie, on additionne, on ajoute le biais, on compare à zéro.
+
+?! Fabriquez à la main un neurone qui dit oui si **au moins deux** des trois feux sont allumés. Donnez les trois poids et le biais. Vérifiez deux cas.
+> Poids : 1, 1 et 1. Biais : −1,5.
+> Deux feux : 1 + 1 + 0 − 1,5 = 0,5. Positif : oui.
+> Un feu : 1 − 1,5 = −0,5. Négatif : non.
+> C’est un vote à la majorité. Un seul neurone suffit, car plus il y a de feux, plus le total monte.
+
+!scene « Alors Klaxon est plus compliqué qu’un neurone », conclut Ursule. « Oui. » Elle regarde le chien, couché entre un biscuit et une balle. « Cela ne se voit pas. »
+
+!retenir Un neurone multiplie, additionne et décide. Avec une sigmoïde, c’est une régression logistique. Il apprend en corrigeant ses poids après chaque faute. Seul, il ne trace qu’une ligne droite.
+
+# Un réseau de neurones | 4
+
+Gontran ne comprend pas la publicité, Ursule ne comprend pas les moteurs, Séraphin ne comprend pas qu’on lui parle avant 7 heures. Ensemble, ils font rouler une compagnie. Un neurone seul trace une ligne droite. Dix neurones, qui se parlent, dessinent ce qu’ils veulent.
+
+## Sauver Klaxon, à la main
+
+Prenons deux neurones, qui regardent les mêmes entrées, et un troisième, qui les écoute.
+
+- Le premier dit : « Il y a **au moins un** cadeau. »
+- Le deuxième dit : « Il y a **les deux**. »
+- Le troisième conclut : « Au moins un, **mais pas** les deux. »
+
+\`\`\`python
+import numpy as np
+
+def marche(total):
+    return (total > 0).astype(int)
+
+cas = np.array([[0, 0], [1, 0], [0, 1], [1, 1]])
+au_moins_un = marche(cas @ [1, 1] - 0.5)
+les_deux = marche(cas @ [1, 1] - 1.5)
+klaxon = marche(au_moins_un - les_deux - 0.5)
+print("au moins un :", au_moins_un)
+print("les deux    :", les_deux)
+print("Klaxon      :", klaxon)
+\`\`\`
+
+\`\`\`resultat
+au moins un : [0 1 1 1]
+les deux    : [0 0 0 1]
+Klaxon      : [0 1 1 0]
+\`\`\`
+
+Chaque neurone est simple. L’**assemblage** ne l’est plus. Les deux premiers ont fabriqué une nouvelle description du problème, où la réponse devient facile. C’est le secret de tous les réseaux.
+
+= Réseau de neurones : Neurones rangés en couches, où chaque couche reçoit les sorties de la précédente.
+= Couche cachée : Couche située entre les entrées et la réponse. Elle fabrique ses propres indices.
+
+%flux Un petit réseau : Entrées : biscuit, balle > Couche cachée : deux neurones > Sortie : heureux ou non
+
+## Laisser la machine trouver
+
+Dans la réalité, personne ne règle les poids à la main. Le réseau commence avec des poids **au hasard**. Puis il répète quatre gestes.
+
+1. **Prévoir**, avec les poids du moment.
+2. **Mesurer** l’erreur.
+3. **Chercher les responsables** : de combien chaque poids a-t-il contribué à l’erreur ? Le calcul remonte de la sortie vers l’entrée. C’est la **rétropropagation**.
+4. **Pousser** chaque poids, un tout petit peu, dans le sens qui réduit l’erreur.
+
+= Rétropropagation : Calcul qui remonte le réseau, de la sortie vers l’entrée, pour savoir comment chaque poids a influencé l’erreur.
+= Descente de gradient : Méthode qui avance à petits pas dans la direction où l’erreur diminue le plus vite.
+= Époque : Un passage complet sur tous les exemples d’entraînement.
+
+Imaginez-vous en montagne, dans le brouillard. Vous voulez la vallée. Vous ne voyez rien, mais vous sentez la pente sous vos pieds. Vous faites un pas vers le bas. Puis un autre.
+
+## La taille du pas
+
+\`\`\`python
+import matplotlib.pyplot as plt
+from sklearn.datasets import make_moons
+from sklearn.model_selection import train_test_split
+from sklearn.neural_network import MLPClassifier
+
+X, y = make_moons(400, noise=0.2, random_state=0)
+X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=0.5,
+                                                    random_state=0)
+fig, ax = plt.subplots(figsize=(7.6, 3.8))
+for pas, couleur, nom in ((0.02, "#9aa3af", "trop petit : 0,02"),
+                          (1, "#0b6fae", "raisonnable : 1"),
+                          (10, "#e8141c", "trop grand : 10")):
+    r = MLPClassifier((10,), activation="tanh", solver="sgd", momentum=0,
+                      learning_rate_init=pas, max_iter=60, tol=0,
+                      n_iter_no_change=100, random_state=1)
+    r.fit(X_train, y_train)
+    ax.plot(range(1, 61), r.loss_curve_, color=couleur, linewidth=2, label=nom)
+ax.set_ylim(0, 1.6)
+ax.set_xlabel("Époques")
+ax.set_ylabel("Erreur")
+ax.set_title("La taille des pas décide du voyage")
+ax.legend(frameon=False, title="Taille du pas")
+plt.show()
+\`\`\`
+
+\`\`\`figure
+ia5/pas
+Gris : il descend, mais il lui faudrait la journée. Rouge : il saute par-dessus la vallée, encore et encore.
+\`\`\`
+
+Ce pas porte un nom que vous connaissez depuis le boosting : le **taux d’apprentissage**. C’est le premier réglage à vérifier quand un réseau refuse d’apprendre. Une bonne habitude : dessiner cette courbe, toujours.
+
+## Combien de neurones ?
+
+\`\`\`python
+import numpy as np
+
+fig, axes = plt.subplots(1, 3, figsize=(9.4, 3.3), sharey=True)
+gx, gy = np.meshgrid(np.linspace(-1.7, 2.7, 200), np.linspace(-1.2, 1.7, 160))
+for ax, n in zip(axes, (1, 3, 200)):
+    r = MLPClassifier((n,), activation="tanh", solver="lbfgs", alpha=0.001,
+                      max_iter=3000, random_state=1).fit(X_train, y_train)
+    zone = r.predict(np.c_[gx.ravel(), gy.ravel()]).reshape(gx.shape)
+    ax.contourf(gx, gy, zone, levels=[-1, 0.5, 2], colors=["#dcecf7", "#fbdcdc"])
+    for classe, couleur, forme in ((0, "#0b6fae", "o"), (1, "#e8141c", "^")):
+        ax.scatter(*X_train[y_train == classe].T, s=11, color=couleur, marker=forme)
+    bon = r.score(X_test, y_test)
+    ax.set_title(f"{n} neurone{'s' if n > 1 else ''} : {bon:.0%} au test")
+    ax.set_xticks([])
+    ax.set_yticks([])
+plt.show()
+\`\`\`
+
+\`\`\`figure
+ia5/frontieres
+Un neurone tire un trait. Trois neurones contournent. Deux cents neurones n'apportent rien de plus.
+\`\`\`
+
+Trois neurones font déjà le travail. Deux cents ne font pas mieux au test, et leur frontière commence à zigzaguer autour de points isolés. **Apprendre par cœur** guette aussi les réseaux. On les freine avec \`alpha\`, avec moins de neurones, ou avec l’**arrêt anticipé**, comme pour le boosting : on stoppe l’entraînement dès que l’erreur de validation remonte.
+
+## Ce qu’il faut savoir avant d’essayer
+
+- **Mettre les colonnes à la même échelle** : obligatoire, comme pour les voisins.
+- **Fixer le hasard**, puis essayer plusieurs départs : deux réseaux identiques n’arrivent pas au même endroit.
+- **Comparer** avec une forêt et un boosting : sur un tableau, ils gagnent souvent, et ils sont plus simples à régler.
+
+? Pourquoi des couches sans fonction d’activation ne servent-elles à rien ?
+~ Elles sont trop lentes
++ Une ligne droite d’une ligne droite reste une ligne droite
+~ Elles prennent trop de mémoire
+~ Elles n’ont pas de biais
+> Sans cassure, cent couches empilées valent une seule régression linéaire.
+
+?! Un réseau a 7 entrées, une couche cachée de 20 neurones et 1 sortie. Combien de poids, biais compris ? Vous avez 300 lignes de données. Votre avis ?
+> Vers la couche cachée : 7 × 20 = 140 poids, plus 20 biais.
+> Vers la sortie : 20 poids, plus 1 biais.
+> Total : 181 nombres à apprendre, avec 300 lignes. Le risque d’apprendre par cœur est grand.
+> On commence par une régression logistique : 8 nombres. Puis une petite forêt. Le réseau, seulement s’il les bat en validation croisée.
+
+!scene Gontran a écouté jusqu’au bout. « Donc, ils se trompent tous ensemble, ils cherchent les responsables, et ils recommencent. — C’est cela. — Comme le conseil municipal. »
+
+!retenir Un réseau empile des neurones simples. Les couches cachées fabriquent leurs propres indices. L’entraînement descend la pente, à petits pas. Pas trop petits, pas trop grands. Et sur un tableau, on vérifie d’abord qu’une forêt ne suffit pas.
+
+# Reconnaître un chiffre | 4
+
+Séraphin note le kilométrage de Germaine à la main, au stylo qui bave, contre le volant. Ses 4 ressemblent à des 9, et ses 7 à des regrets. Maxence passe une heure par semaine à les recopier. Une machine pourrait-elle lire les chiffres de Séraphin ?
+
+## Une image est un tableau
+
+L’outil fourni avec scikit-learn contient 1 797 petits chiffres écrits à la main. Chaque image a 8 points sur 8. Chaque point porte un niveau d’encre, de 0 à 16.
+
+\`\`\`python
+from sklearn.datasets import load_digits
+
+images, vrais = load_digits(return_X_y=True)
+print(images.shape)
+print("Ce chiffre est un", vrais[0])
+print(images[0].reshape(8, 8).astype(int))
+\`\`\`
+
+\`\`\`resultat
+(1797, 64)
+Ce chiffre est un 0
+[[ 0  0  5 13  9  1  0  0]
+ [ 0  0 13 15 10 15  5  0]
+ [ 0  3 15  2  0 11  8  0]
+ [ 0  4 12  0  0  8  8  0]
+ [ 0  5  8  0  0  9  8  0]
+ [ 0  4 11  0  1 12  7  0]
+ [ 0  2 14  5 10 12  0  0]
+ [ 0  0  6 13 10  0  0  0]]
+\`\`\`
+
+Éloignez-vous de l’écran, plissez les yeux : le zéro apparaît. Pour la machine, il n’y a pas de zéro. Il y a **64 colonnes**, une par point. Le reste, vous le savez déjà faire.
+
+= Pixel : Le plus petit point d’une image. Pour l’ordinateur, c’est un nombre, ou trois pour les couleurs.
+
+## Trois concurrents
+
+\`\`\`python
+from sklearn.linear_model import LogisticRegression
+from sklearn.model_selection import train_test_split
+from sklearn.neighbors import KNeighborsClassifier
+from sklearn.neural_network import MLPClassifier
+
+X_train, X_test, y_train, y_test = train_test_split(
+    images / 16, vrais, test_size=0.25, random_state=0, stratify=vrais)
+modeles = {"Régression logistique": LogisticRegression(max_iter=2000),
+           "Trois voisins": KNeighborsClassifier(3),
+           "Réseau de 32 neurones": MLPClassifier((32,), max_iter=400,
+                                                  random_state=0)}
+for nom, m in modeles.items():
+    fautes = (m.fit(X_train, y_train).predict(X_test) != y_test).sum()
+    print(f"{nom:22} {fautes:2} fautes sur {len(y_test)}, "
+          f"soit {1 - fautes / len(y_test):.1%} justes")
+\`\`\`
+
+\`\`\`resultat
+Régression logistique  14 fautes sur 450, soit 96.9% justes
+Trois voisins           6 fautes sur 450, soit 98.7% justes
+Réseau de 32 neurones  12 fautes sur 450, soit 97.3% justes
+\`\`\`
+
+Le plus simple gagne : comparer avec les images déjà vues suffit ici. Le réseau n’est pas ridicule. Sur de grandes images, avec des milliers de points, l’ordre s’inverse complètement.
+
+## Regarder les fautes
+
+\`\`\`python
+import matplotlib.pyplot as plt
+
+reseau = modeles["Réseau de 32 neurones"]
+lus = reseau.predict(X_test)
+surs = reseau.predict_proba(X_test).max(axis=1)
+fautes = (lus != y_test).nonzero()[0]
+fig, axes = plt.subplots(2, 6, figsize=(8.4, 3.6))
+for ax, i in zip(axes.flat, fautes):
+    ax.imshow(X_test[i].reshape(8, 8), cmap="Greys")
+    ax.set_title(f"{y_test[i]} lu {lus[i]} ({surs[i]:.0%})", fontsize=10)
+    ax.axis("off")
+plt.show()
+\`\`\`
+
+\`\`\`figure
+ia5/ecriture
+Les douze fautes du réseau. Entre parenthèses, sa confiance. Certaines images tromperaient aussi Philomène.
+\`\`\`
+
+Quelques-unes sont excusables. Mais voyez les pourcentages : il se trompe parfois avec **97 % de confiance**. Un réseau sûr de lui n’est pas un réseau qui a raison. Il faut vérifier ses probabilités, comme au module 2.
+
+## Un pas de côté
+
+Décalons chaque image d’**un seul point** vers la droite. Pour vous et moi, rien ne change.
+
+\`\`\`python
+import numpy as np
+
+def decaler(X, pas):
+    return np.roll(X.reshape(-1, 8, 8), pas, axis=2).reshape(-1, 64)
+
+print("Images normales :", f"{reseau.score(X_test, y_test):.0%}")
+print("Un point à côté :", f"{reseau.score(decaler(X_test, 1), y_test):.0%}")
+bruit = np.random.default_rng(0).random((5, 64))
+print("Du brouillard   :", reseau.predict(bruit),
+      reseau.predict_proba(bruit).max(axis=1).round(2))
+\`\`\`
+
+\`\`\`resultat
+Images normales : 97%
+Un point à côté : 49%
+Du brouillard   : [4 4 4 4 4] [0.97 1.   1.   0.81 1.  ]
+\`\`\`
+
+Tout s’effondre : une image sur deux. Et devant un brouillard sans aucun chiffre, il annonce « 4 », souvent avec une certitude totale. Il n’a pas appris ce qu’est un 4. Il a appris quels points sont noirs **d’habitude**. Et il n’a pas de case « je ne sais pas ».
+
+## La parade : montrer des variantes
+
+\`\`\`python
+varie = np.vstack([X_train, decaler(X_train, 1), decaler(X_train, -1)])
+endurci = MLPClassifier((32,), max_iter=400, tol=0.001, random_state=0)
+endurci.fit(varie, np.tile(y_train, 3))
+print("Images normales :", f"{endurci.score(X_test, y_test):.0%}")
+print("Un point à côté :", f"{endurci.score(decaler(X_test, 1), y_test):.0%}")
+\`\`\`
+
+\`\`\`resultat
+Images normales : 97%
+Un point à côté : 95%
+\`\`\`
+
+= Augmentation de données : Création de nouveaux exemples par de petites modifications qui ne changent pas la réponse : décaler, tourner, éclaircir.
+
+On n’a pas écrit un seul nouveau chiffre. On a seulement dit au réseau : « cela aussi, c’est un 4 ». Attention toutefois à ne pas trop tourner : un 6 renversé devient un 9.
+
+!attention Avant de lire de vrais documents, testez sur de **vrais** documents : vos stylos, vos scanners, vos taches de café. Un modèle excellent sur des images propres peut être aveugle chez vous.
+
+? Un modèle lit parfaitement les factures scannées au bureau et mal celles photographiées au téléphone. La première chose à faire ?
+~ Interdire les téléphones
+~ Ajouter des neurones
++ Ajouter à l’entraînement des photos prises au téléphone, avec leurs ombres et leurs angles
+~ Baisser le seuil
+> Le modèle ne connaît que ce qu’on lui a montré.
+
+?! La compagnie veut lire automatiquement le kilométrage écrit par les chauffeurs, six chiffres par jour et par car. Le modèle lit chaque chiffre avec 97 % de réussite. Quelle est la chance que les six soient justes ? Proposez deux contrôles simples, sans améliorer le modèle.
+> 0,97 multiplié six fois par lui-même : environ 0,83. Un kilométrage sur six est faux.
+> Contrôle 1 : le nombre doit être plus grand que celui de la veille, et de moins de 900 km.
+> Contrôle 2 : si la confiance d’un chiffre est sous 90 %, Maxence regarde l’image.
+> Et la meilleure idée est peut-être de photographier le compteur, ou de le relier directement.
+
+!scene On montre à la machine un 4 de Séraphin. Elle répond : « 9, 88 %. » Séraphin regarde le papier. « Elle a raison. C’était un 9. »
+
+!retenir Une image est un tableau de nombres. Un modèle peut lire l’écriture, mais il apprend des points, pas des idées. Il est fragile au moindre décalage, et sûr de lui dans le brouillard. On l’endurcit avec des variantes, et on contrôle ses lectures.
+
+# L’apprentissage profond | 4
+
+« Profond, profond… » Philomène se méfie des mots qui vont trop bas. Maxence dessine deux ronds, puis vingt rangées de ronds. « C’est tout ? — C’est tout. Beaucoup de couches. » Elle est presque déçue. Mais ces rangées-là lisent des radios, traduisent le japonais et reconnaissent Klaxon parmi mille teckels.
+
+## Pourquoi empiler ?
+
+Dans une image, chaque couche travaille avec ce que la précédente a trouvé.
+
+%pyramide De bas en haut : Des bords et des traits > Des coins et des courbes > Une oreille, un museau > Un teckel
+
+Personne n’a dit au réseau de chercher des oreilles. Il a découvert que c’était utile. Au module 3, nous fabriquions les bonnes colonnes à la main. **Un réseau profond fabrique ses colonnes lui-même.** C’est sa grande force, et la raison de son appétit : il lui faut énormément d’exemples.
+
+= Apprentissage profond : Apprentissage avec des réseaux de nombreuses couches, qui fabriquent eux-mêmes leurs indices. En anglais, « deep learning ».
+
+## La loupe qui glisse
+
+Notre réseau du chapitre précédent était perdu dès que l’image bougeait. La solution s’appelle la **convolution** : au lieu de regarder toute l’image d’un coup, on promène une petite loupe partout, avec les mêmes poids. Un trait vertical est reconnu où qu’il soit.
+
+= Convolution : Calcul où un petit filtre glisse sur l’image et cherche le même motif partout.
+
+\`\`\`python
+import numpy as np
+
+image = np.array([[0, 0, 9, 0, 0],
+                  [0, 0, 9, 0, 0],
+                  [0, 0, 9, 0, 0],
+                  [9, 9, 9, 9, 9]])
+loupe = np.array([[-1, 2, -1],
+                  [-1, 2, -1]])
+sortie = np.zeros((3, 3), dtype=int)
+for ligne in range(3):
+    for colonne in range(3):
+        morceau = image[ligne:ligne + 2, colonne:colonne + 3]
+        sortie[ligne, colonne] = (morceau * loupe).sum()
+print(sortie)
+\`\`\`
+
+\`\`\`resultat
+[[-18  36 -18]
+ [-18  36 -18]
+ [ -9  18  -9]]
+\`\`\`
+
+Cette loupe cherche les traits verticaux. Le grand nombre au milieu dit : « ici, un trait debout ». La ligne couchée du bas ne l’intéresse pas. Un vrai réseau apprend des centaines de loupes, et il choisit lui-même ce qu’elles cherchent.
+
+## Trois architectures à connaître
+
+| Architecture | Idée | Pour |
+| Réseau convolutif | Une loupe glisse sur l’image | Images, sons |
+| Réseau récurrent | Il lit dans l’ordre et garde une mémoire | Textes et séries, surtout autrefois |
+| Transformeur | Chaque mot regarde tous les autres et choisit ceux qui comptent | Textes, images, presque tout aujourd’hui |
+
+= Transformeur : Architecture de réseau, née en 2017, où chaque élément regarde tous les autres pour choisir ceux qui comptent. Les grands modèles de langage reposent dessus.
+
+En 2012, un réseau convolutif gagne un grand concours de reconnaissance d’images avec une avance qui surprend tout le monde. En 2017, le transformeur bouscule la traduction. En 2024, le prix Nobel de physique récompense John Hopfield et Geoffrey Hinton pour les fondations de ces réseaux.
+
+## Ne pas repartir de zéro
+
+Entraîner un grand réseau demande des millions d’images et des machines coûteuses. Presque personne ne le fait. On prend un réseau **déjà entraîné** par d’autres, et on lui apprend seulement notre dernier détail, avec quelques centaines de photos.
+
+= Apprentissage par transfert : Réutilisation d’un modèle déjà entraîné, qu’on adapte à une nouvelle tâche avec peu d’exemples.
+
+C’est comme embaucher un chauffeur de camion pour conduire un autocar. Il sait déjà la route. On lui montre les portes.
+
+%flux Pour une compagnie d’autocars : Un réseau qui connaît déjà les images > 300 photos de carrosserie, rayée ou non > On ajuste la dernière couche > Il repère les rayures
+
+## Et sur nos tableaux ?
+
+Voilà la question qui compte pour une entreprise. Ses données sont surtout des **tableaux**. Les réseaux profonds y sont-ils les meilleurs ?
+
+En 2025, une équipe de chercheurs a organisé un grand match, nommé TabArena : 51 jeux de données, 16 familles de modèles, 25 millions de modèles entraînés. Le verdict est nuancé.
+
+- Les arbres boostés restent des concurrents très sérieux.
+- Les réseaux profonds les rattrapent quand on leur laisse du temps et qu’on en combine plusieurs.
+- Sur les **petits** tableaux, de nouveaux modèles, entraînés d’avance sur des millions de tableaux inventés, prennent la tête.
+
+| Vos données | Commencer par |
+| Un tableau, jusqu’à quelques millions de lignes | Régression, forêt, boosting |
+| Des images, du son | Un réseau déjà entraîné, puis un peu de transfert |
+| Du texte | Un modèle de langage, ou un sac de mots si c’est simple |
+| Très peu d’exemples | Un modèle déjà entraîné, ou une règle |
+
+## Le prix
+
+Un réseau profond coûte plus cher à entraîner, à faire tourner et à expliquer. Il consomme plus d’électricité. Avant de le choisir, une question : **de combien améliore-t-il la décision ?** Passer de 93 % à 94 % peut valoir une fortune pour un hôpital, et rien du tout pour une liste de réservations.
+
+!attention « Nous utilisons du deep learning » n’est pas un argument. « Nous nous trompons deux fois moins, pour ce prix » en est un.
+
+? Une entreprise a 800 lignes de clients et 12 colonnes. Un vendeur propose un réseau de 40 couches. Que répondre ?
+~ Quarante, c’est peu
++ Montrez-moi d’abord que vous battez une régression logistique et un boosting en validation croisée
+~ D’accord, si c’est de l’IA
+~ Il faut ajouter des lignes au hasard
+> Avec 800 lignes, un si grand réseau apprendrait surtout par cœur.
+
+?! Donnez, pour chaque besoin, l’outil par lequel vous commenceriez, en une phrase : prévoir les absences dans une école ; repérer des fissures sur des photos de pont ; transcrire des appels ; fixer un devis de réparation ; trier 40 courriels par jour.
+> Absences : un tableau, donc une régression logistique, puis un boosting.
+> Fissures : des images, donc un réseau déjà entraîné, qu’on adapte avec quelques centaines de photos annotées, et un ingénieur qui vérifie.
+> Appels : un modèle de transcription tout prêt. On ne l’entraîne pas soi-même.
+> Devis : un tableau, donc une régression ou un boosting, avec une fourchette.
+> 40 courriels : rien du tout, ou un tri par mots-clés. Une personne le fait en dix minutes.
+
+!scene Pour essayer, Maxence montre une photo de Klaxon à un réseau du commerce. « Teckel, 71 %. Saucisse, 12 %. » Ursule cache les oreilles du chien. « Ne l’écoute pas. »
+
+!retenir Profond veut dire : beaucoup de couches, qui fabriquent elles-mêmes leurs indices. C’est roi pour les images, le son et le texte. Sur un tableau, les arbres tiennent bon. On part d’un modèle déjà entraîné, et on demande toujours ce que l’on gagne vraiment.
+
+# Apprendre par essais | 4
+
+Sur la vitrine, Ursule peut coller une seule affiche à la fois. « Envie d’air ? », « On arrive. » ou « Bruges, 29 € ». Laquelle fait entrer les gens ? Les coller chacune un mois ? Pendant ce temps, les mauvaises affiches font perdre des clients. Garder celle qui a marché le premier jour ? Et si c’était la chance ?
+
+## Explorer ou profiter
+
+Vous connaissez ce dilemme : au restaurant, reprendre le plat qu’on aime, ou goûter autre chose ?
+
+- **Profiter** : choisir ce qui a le mieux marché jusqu’ici.
+- **Explorer** : essayer autre chose, pour apprendre.
+
+Trop profiter, c’est rater mieux. Trop explorer, c’est gâcher des clients.
+
+= Exploration et exploitation : Équilibre entre essayer du nouveau pour apprendre, et utiliser ce qu’on sait déjà pour gagner.
+
+Ce problème porte un drôle de nom : le **bandit à plusieurs bras**. Une machine à sous prend votre argent avec un seul bras. Imaginez-en trois, dont un plus généreux que les autres. Lequel tirer ?
+
+= Bandit à plusieurs bras : Situation où l’on choisit, encore et encore, entre plusieurs actions dont on ignore le vrai rendement.
+
+## Quatre caractères
+
+Nous connaissons les vrais taux, car c’est une simulation. Les stratégies, elles, ne les voient pas.
+
+\`\`\`python
+import numpy as np
+
+affiches = ["Envie d'air ?", "On arrive.", "Bruges, 29 €"]
+vrais_taux = np.array([0.10, 0.14, 0.22])
+
+def saison(methode, visiteurs=600, graine=0):
+    hasard = np.random.default_rng(graine)
+    essais, entrees = np.zeros(3), np.zeros(3)
+    for _ in range(visiteurs):
+        if essais.min() == 0:
+            choix = essais.argmin()
+        elif methode == "au hasard":
+            choix = hasard.integers(3)
+        elif methode == "curieux" and hasard.random() < 0.1:
+            choix = hasard.integers(3)
+        elif methode == "prudent":
+            choix = hasard.beta(1 + entrees, 1 + essais - entrees).argmax()
+        else:
+            choix = (entrees / essais).argmax()
+        essais[choix] += 1
+        entrees[choix] += hasard.random() < vrais_taux[choix]
+    return entrees.sum(), essais.argmax() == 2
+
+for methode in ("au hasard", "gourmand", "curieux", "prudent"):
+    r = [saison(methode, graine=g) for g in range(80)]
+    clients, trouve = np.mean(r, axis=0)
+    print(f"{methode:10} {clients:4.0f} clients, "
+          f"bonne affiche trouvée {trouve:.0%} des fois")
+\`\`\`
+
+\`\`\`resultat
+au hasard    92 clients, bonne affiche trouvée 32% des fois
+gourmand     81 clients, bonne affiche trouvée 26% des fois
+curieux     111 clients, bonne affiche trouvée 76% des fois
+prudent     120 clients, bonne affiche trouvée 100% des fois
+\`\`\`
+
+| Caractère | Règle |
+| Au hasard | Il essaie toujours, il ne profite jamais |
+| Gourmand | Il garde celle qui a la meilleure moyenne |
+| Curieux | Gourmand, mais une fois sur dix il essaie au hasard |
+| Prudent | Il tire au sort, en donnant plus de chances à celles qui ont l’air bonnes **ou qu’il connaît mal** |
+
+La dernière mesure dit si l’affiche la plus collée était la bonne. Le gourmand s’enferme : une bonne affiche qui a eu un mauvais début ne revient jamais. Il fait même **pire que le hasard**. Le curieux garde une porte ouverte. Le prudent, dont la méthode porte le nom de Thompson et date de 1933, explore beaucoup au début, puis de moins en moins.
+
+## Bandit ou essai à deux groupes ?
+
+| | Essai à deux groupes | Bandit |
+| But | Savoir, avec certitude | Gagner pendant qu’on apprend |
+| Partage | Moitié, moitié, jusqu’à la fin | Change tout seul |
+| Convient à | Une grande décision, une fois | Beaucoup de petites décisions |
+| Résultat | Un écart, avec sa marge | Une bonne affiche, sans mesure précise des autres |
+
+## Des actions qui changent le monde
+
+Une affiche n’a pas de suite. Mais aux échecs, un coup change toute la partie. On parle alors d’**apprentissage par renforcement**, la troisième façon d’apprendre du tout premier module : un agent agit, reçoit une récompense, parfois longtemps après, et apprend une stratégie.
+
+C’est ainsi que des machines ont appris à jouer au go, et que l’on affine les assistants avec les avis de personnes. En entreprise, il reste rare, car il faut pouvoir **se tromper des milliers de fois**. On le fait dans une simulation, jamais avec de vrais autocars.
+
+!attention La machine obtient ce que l’on récompense, pas ce que l’on souhaite. Récompensez les chauffeurs, ou les robots, à l’heure d’arrivée, et ils ne s’arrêteront plus aux arrêts. On choisit la récompense avec autant de soin que la réponse à prévoir.
+
+? Le gourmand a essayé chaque affiche une fois. Seule « Envie d’air ? » a fait entrer quelqu’un. Que fait-il ensuite ?
+~ Il essaie les autres encore dix fois
++ Il colle « Envie d’air ? », encore et encore, car les autres ont une moyenne de zéro
+~ Il choisit au hasard
+~ Il abandonne
+> Une moyenne de zéro après un seul essai le condamne à ne jamais revenir. Un essai ne prouve rien.
+
+?! Après trois semaines : affiche A, 12 entrées pour 100 passants ; affiche B, 3 entrées pour 10 passants. Laquelle a la meilleure moyenne ? Que feraient le gourmand et le prudent ? Que faites-vous ?
+> Moyennes : A, 12 % ; B, 30 %.
+> Le gourmand colle B.
+> Le prudent choisit B très souvent : bonne moyenne, et surtout peu connue. Il la reteste.
+> On fait comme lui : B mérite d’autres essais. Avec dix passants, trois entrées peuvent être de la chance.
+
+!scene « Bruges, 29 € » a gagné. Ursule garde quand même « On arrive. » un jour sur dix. « Pour la science ? » demande Maxence. « Pour mon grand-père. »
+
+!retenir Choisir en continu demande un équilibre entre essayer et profiter. Le gourmand s’enferme, le hasard gaspille, le curieux et le prudent s’en sortent. Une récompense mal choisie apprend une bêtise.
+
+# Faire le point : groupes, temps, textes et réseaux | 4
+
+Le module 4 a tout vidé sur la table : des groupes, des courbes, des mots, des neurones, une affiche et un teckel malheureux. Philomène contemple l’ensemble. « Et quand est-ce que je me sers de quoi ? » C’est la bonne question. Rangeons.
+
+## La table des outils
+
+| Je veux | Outil | Chapitre |
+| Découvrir des familles de clients | k-moyennes | Ranger sans étiquette |
+| Dessiner sept colonnes sur une feuille | Analyse en composantes principales | Résumer sept colonnes en deux |
+| Repérer un relevé bizarre | Forêt d’isolement, règle simple | Repérer l’anormal |
+| Prévoir la semaine | Droite sur le logarithme, avec calendrier | Tendance et saison |
+| Annoncer un bas et un haut | Erreurs récentes | Donner une fourchette |
+| Trier des messages | TF-IDF et régression logistique | Trier des messages |
+| Retrouver un message semblable | Similarité cosinus | Des phrases qui se ressemblent |
+| Proposer une excursion | Goûts des autres | Recommander |
+| Lire une image | Réseau, souvent déjà entraîné | Reconnaître un chiffre |
+| Choisir une affiche en continu | Bandit | Apprendre par essais |
+
+## Ce qui ne change jamais
+
+Les outils changent, les règles restent.
+
+1. **Une référence d’abord.** « Comme mercredi dernier » a mis en fuite plus d’un logiciel.
+2. **Un examen honnête.** Dans l’ordre du temps pour les séries, avec des phrases écrites par d’autres pour les textes.
+3. **Une erreur qui parle.** Des passagers, des euros, des cars.
+4. **Le droit de douter.** Une fourchette, un « je passe la main ».
+5. **Un humain au bout.** Philomène commande, Ursule relit, Gontran ouvre le capot.
+
+## L’épreuve du sac d’outils
+
+?! Huit demandes sont arrivées ce matin. Donnez pour chacune la famille d’outil et la manière de vérifier le résultat. 1. « Combien de passagers le 24 décembre ? » 2. « Quels clients se ressemblent ? » 3. « Ce relevé de température est-il normal ? » 4. « Quel message du passé ressemble à celui-ci ? » 5. « Quelle excursion proposer à un nouveau client ? » 6. « Ce kilométrage écrit à la main, c’est quoi ? » 7. « Quel objet mettre dans nos courriels, parmi quatre ? » 8. « Ce message est-il une réclamation ? »
+> 1. Série temporelle, avec le calendrier. On rejoue les 24 décembre passés. Il n’y en a que deux : on donne une large fourchette.
+> 2. Regroupement. Score de silhouette, puis Ursule reconnaît-elle les familles ?
+> 3. Anomalie. Gontran vérifie les dix relevés les plus étranges.
+> 4. Similarité entre textes. Sur trente messages, la bonne réponse est-elle dans les trois premiers ?
+> 5. Démarrage à froid : le lieu le mieux noté, et une question sur ses goûts.
+> 6. Reconnaissance d’image, avec contrôle : plus grand qu’hier.
+> 7. Bandit, ou essai en groupes si l’on veut une mesure sûre.
+> 8. Classification de texte. Rappel sur les réclamations, avec des messages récents.
+
+## Questions rapides
+
+? Que fait une moyenne mobile sur sept jours ?
+~ Elle prévoit la semaine
++ Elle efface le rythme de la semaine et montre la tendance
+~ Elle supprime les dimanches
+~ Elle multiplie par sept
+> Chaque fenêtre contient tous les jours de la semaine.
+
+? Pourquoi un modèle à arbres prévoit-il trop bas quand l’activité grandit ?
+~ Il a trop peu d’arbres
++ Il répond avec des moyennes du passé et ne peut pas les dépasser
+~ Il est pessimiste
+~ Il oublie les vacances
+> On l’aide avec une droite, ou en prévoyant un rapport au niveau récent.
+
+? Une fourchette « huit fois sur dix » contient la réalité six fois sur dix. Elle est :
+~ parfaite
+~ trop large
++ trop étroite, ou mal placée : la promesse n’est pas tenue
+~ impossible
+> On compare toujours la promesse à la couverture réelle.
+
+? Quel est le point commun entre un neurone et une régression logistique ?
+~ Aucun
++ Somme pondérée, puis sigmoïde : c’est le même calcul
+~ Tous deux sont vivants
+~ Tous deux demandent des millions de données
+> Un réseau, c’est beaucoup de petites régressions qui s’écoutent.
+
+? Dans un sac de mots, que devient l’ordre des mots ?
+~ Il est gardé
++ Il est perdu
+~ Il est inversé
+~ Il est mis au carré
+> Les paires de mots en récupèrent une petite partie.
+
+?! Votre directrice vous dit : « Un consultant propose de l’apprentissage profond pour prévoir nos ventes mensuelles. Nous avons quatre ans d’historique. » Écrivez votre réponse, en six lignes au plus.
+> Quatre ans de ventes mensuelles, ce sont 48 nombres. Un réseau profond en demande des milliers.
+> Je propose de commencer par deux références : le même mois l’an dernier, et ce même mois augmenté de la croissance.
+> Puis une droite avec les mois et le calendrier.
+> On rejoue les douze derniers mois, et on compare les erreurs en euros.
+> Si le consultant fait mieux sur ces douze mois, sans les avoir vus, nous en reparlerons.
+> Cet essai prend deux jours et ne coûte rien.
+
+## Ce qui vous attend
+
+Vous savez maintenant construire presque tout. Il reste le plus important, et le moins raconté : faire que cela **serve**. Un modèle dans un ordinateur éteint ne prévoit rien. Le module 5 l’emmène dans la vraie vie : le sauvegarder, le surveiller, le défendre, le débrancher parfois.
+
+!scene Philomène plie la table des outils et la glisse dans son agenda neuf. « Et le teckel malheureux, on l’utilise quand ? — Tous les jours », dit Ursule. Klaxon, entre le biscuit et la balle, soupire.
+
+!retenir À chaque question son outil : les groupes, le temps, les mots, les images, les essais. Mais toujours une référence, un examen honnête, une erreur qui parle, le droit de douter et une personne au bout.
+
+# Le projet du début à la fin | 5
+
+La liste d’Ursule fonctionne. Dans l’ordinateur de Maxence. Le samedi où il a eu la grippe, il n’y a pas eu de liste, et personne n’a osé réveiller l’ordinateur. Philomène pose la question qui fait mal : « Ton modèle, c’est un outil, ou c’est toi ? » Le module 5 répond à cette question.
+
+%base
+# python
+%prepare
+import random, math
+random.seed(77)
+def ecrire(nom, titre, lignes):
+    with open(nom, "w", encoding="utf-8") as f:
+        f.write(titre + "\\n")
+        for l in lignes: f.write(";".join("" if x is None else str(x) for x in l) + "\\n")
+def borne(x, a, b): return max(a, min(b, x))
+lieux = {"Trèves": 25, "Cologne": 45, "Reims": 48, "Bruges": 59, "Colmar": 65}
+r = []
+for i in range(1200):
+    d = random.choice(list(lieux)); canal = random.choices(["guichet", "téléphone", "site"], [3, 3, 5])[0]
+    delai = round(borne(random.expovariate(1 / 28), 1, 120)); places = random.choices([1, 2, 3, 4, 5, 6], [5, 9, 2, 3, 1, 1])[0]
+    voy = max(0, round(random.expovariate(1 / 4))); absc = min(voy, sum(random.random() < .16 for _ in range(voy)))
+    paye = int(random.random() < (.55 if canal != "téléphone" else .3)); rappel = int(random.random() < .5)
+    z = -1.3 + .028 * delai + 1.0 * absc - .14 * voy - 2.1 * paye - .9 * rappel - .22 * (places - 2) + (.55 if canal == "site" else 0) + random.gauss(0, .55)
+    r.append([5001 + i, d, lieux[d], delai, places, voy, absc, paye, rappel, canal, int(random.random() < 1 / (1 + math.exp(-1.35 * z)))])
+ecrire("reservations.csv", "numero;lieu;prix;delai;places;voyages;absences;paye;sms;canal;absent", r)
+q = []
+for i in range(1600):
+    age = random.randint(0, 26); km = round(borne(random.gauss(210, 60), 40, 420)); te = round(random.gauss(88, 4), 1); vi = round(borne(random.gauss(2.2 + .05 * age, .6), .5, 9), 1); hu = round(borne(random.gauss(4.1 - .02 * age, .35), 1.5, 5.5), 1)
+    z = -6.4 + .16 * (te - 88) + .75 * (vi - 2.8) - 1.5 * (hu - 3.8) + .06 * (age - 13) + random.gauss(0, .5)
+    pa = int(random.random() < 1 / (1 + math.exp(-1.6 * (z + 3.0))))
+    q.append([i + 1, age, km, te, vi, hu, pa])
+ecrire("moteurs.csv", "releve;age;km_jour;temperature;vibration;huile;panne", q)
+random.seed(9)
+s = []
+for m in range(1, 9):
+    for i in range(230):
+        d = random.choice(list(lieux)); canal = random.choices(["guichet", "téléphone", "site"], [3, 3, 5])[0]
+        if m >= 4 and canal == "site": canal = "appli"
+        delai = round(borne(random.expovariate(1 / 28), 1, 120)); places = random.choices([1, 2, 3, 4, 5, 6], [5, 9, 2, 3, 1, 1])[0]
+        voy = max(0, round(random.expovariate(1 / 4))); absc = min(voy, sum(random.random() < .16 for _ in range(voy)))
+        paye = int(random.random() < (.55 if canal != "téléphone" else .3)); sms = 0 if m == 5 else int(random.random() < .5)
+        z = -1.3 + .028 * delai + 1.0 * absc - .14 * voy - 2.1 * paye - .9 * sms - .22 * (places - 2) + (.55 if canal in ("site", "appli") else 0) + (.95 if m >= 7 else 0) + random.gauss(0, .55)
+        s.append([m, d, lieux[d], delai, places, voy, absc, paye, sms, canal, int(random.random() < 1 / (1 + math.exp(-1.35 * z)))])
+ecrire("suite.csv", "mois;lieu;prix;delai;places;voyages;absences;paye;sms;canal;absent", s)
+p = []
+for k in range(8):
+    cars = ["avec", "avec", "avec", "sans", "sans", "sans"]; random.shuffle(cars)
+    for c, g in enumerate(cars):
+        n = random.randint(36, 48); vides = sum(random.random() < (.115 if g == "sans" else .062) for _ in range(n))
+        p.append([k + 1, c + 1, g, n, vides])
+ecrire("pilote.csv", "samedi;car;liste;places;vides", p)
+%fin
+
+## La moitié oubliée du travail
+
+Les cours s’arrêtent souvent au score. Dans la vie, c’est là que commence la seconde moitié. Une enquête menée en 2023 auprès de spécialistes, par le cabinet Rexer Analytics, a posé la question. Seuls 22 % d’entre eux disaient que leurs modèles **entièrement nouveaux** sont mis en service le plus souvent. En comptant toutes les sortes de projets, y compris la mise à jour de modèles existants, ils étaient 32 %.
+
+La plupart des modèles meurent donc dans un tiroir. Rarement à cause des mathématiques. Plutôt pour ces raisons :
+
+| Cause de décès | Symptôme |
+| Personne n’avait demandé | « C’est intéressant… » |
+| Aucune action au bout | On sait qui sera absent, et on ne fait rien |
+| Des données introuvables le jour venu | L’indice n’arrive que le lundi suivant |
+| Le métier n’y croit pas | Ursule garde sa liste à elle |
+| Un seul gardien | Maxence a la grippe |
+
+## Les sept étapes
+
+%flux Un projet qui arrive au bout : La décision > Les données > La référence > Le modèle > L’essai réel > La mise en service > La surveillance
+
+| Étape | Question à laquelle on répond | On s’arrête si… |
+| 1. La décision | Qui fera quoi de différent ? | Personne ne sait |
+| 2. Les données | Existent-elles **au moment** de décider ? | Elles arrivent après |
+| 3. La référence | Que fait-on aujourd’hui, et quelle erreur ? | On ne peut pas la mesurer |
+| 4. Le modèle | Fait-il mieux, honnêtement ? | L’écart est minuscule |
+| 5. L’essai réel | Le résultat change-t-il sur le terrain ? | Rien ne bouge |
+| 6. La mise en service | Tourne-t-il sans Maxence ? | Un seul gardien |
+| 7. La surveillance | Tient-il encore parole ? | Personne n’est nommé pour regarder |
+
+La colonne de droite est la plus utile. **Un projet arrêté tôt est une réussite** : il a coûté deux semaines, pas un an.
+
+= Mise en service : Moment où un modèle sort de l’ordinateur de son auteur et sert à de vraies décisions, tous les jours.
+
+## Combien de temps ?
+
+Voici le journal de la liste d’Ursule, en jours de travail.
+
+%barres Jours passés par étape : Comprendre la décision 2 jours > Trouver et nettoyer les données 4 jours > Référence et modèle 2 jours > Essai réel 2 jours > Mise en service 2 jours
+
+Deux jours sur douze pour le modèle. C’est un partage habituel. Si votre planning prévoit huit jours de modèle et zéro jour d’essai, il décrit un rêve.
+
+## La fiche de départ
+
+Avant d’ouvrir Python, une demi-page, signée par Philomène.
+
+| Ligne | La liste d’Ursule |
+| Décision | Qui appeler le samedi matin |
+| Personne qui décide | Ursule |
+| Prévision | Probabilité d’absence, la veille à 18 heures |
+| Aujourd’hui | Ursule appelle « ceux qu’elle sent » |
+| Mesure de réussite | Sièges vides par car |
+| Limite à ne pas franchir | Aucune réservation annulée par la machine |
+| Date d’arrêt | Si rien n’a changé après huit samedis |
+
+!attention Écrivez la **date d’arrêt** avant de commencer. Après, on est amoureux de son modèle, et l’on trouve toujours une raison de continuer.
+
+? Un modèle prévoit très bien quels clients vont partir. Personne ne sait quoi leur proposer. Que manque-t-il ?
+~ Un meilleur modèle
++ L’étape 1 : une action possible
+~ Des données
+~ Un tableau de bord
+> Sans action, une prévision est une curiosité. On commence par la fin.
+
+?! Une crèche voudrait « de l’IA pour les absences des enfants ». Remplissez la fiche de départ, avec les sept lignes. Terminez par l’argument qui vous ferait arrêter tout de suite.
+> Décision : combien de repas commander avant 9 heures.
+> Qui décide : la cuisinière.
+> Prévision : nombre d’enfants présents, la veille au soir.
+> Aujourd’hui : elle commande pour tous les inscrits.
+> Réussite : repas jetés par semaine.
+> Limite : aucun enfant sans repas. On commande toujours un peu plus.
+> Date d’arrêt : si l’on jette autant après six semaines.
+> On arrête tout de suite si les parents préviennent déjà la veille : un simple formulaire suffit alors.
+
+!scene « Ton modèle, c’est un outil, ou c’est toi ? » Maxence cherche une réponse intelligente. « Pour l’instant, c’est moi. — Alors au travail. Et soigne cette grippe. »
+
+!retenir Un projet commence par une décision et finit par une surveillance. Le modèle n’en est qu’une petite part. À chaque étape, on sait pourquoi on s’arrêterait. Un outil qui dépend d’une seule personne n’est pas encore un outil.
+
+# La fiche du modèle | 5
+
+Sur chaque pot de confiture, Mme Reuter colle une étiquette : fruits, date, sucre. « Sinon, dans deux ans, c’est une surprise. » Le modèle de Maxence n’a pas d’étiquette. Dans deux ans, quelqu’un l’ouvrira. Il se demandera ce que c’est, et s’il est encore bon.
+
+## L’étiquette du pot
+
+Une fiche de modèle tient sur une page. Elle répond à huit questions, avec des phrases que tout le monde comprend.
+
+= Fiche de modèle : Page qui accompagne un modèle et dit à quoi il sert, sur quoi il a appris, ce qu’il vaut et ce qu’il ne faut pas en faire.
+
+| Question | Exemple |
+| À quoi sert-il ? | Trier les réservations à confirmer par téléphone |
+| À quoi ne sert-il **pas** ? | Annuler, refuser ou faire payer d’avance |
+| Sur quoi a-t-il appris ? | 900 réservations, vérifié sur 300 autres |
+| Quels indices ? | Neuf, tous connus la veille |
+| Que vaut-il ? | Il retrouve plus de huit absents sur dix, avec 120 appels sur 300 |
+| Pour qui se trompe-t-il plus ? | Les groupes de trois personnes et plus |
+| Quand le revoir ? | Tous les trois mois |
+| Qui appeler ? | Maxence, puis Philomène |
+
+La deuxième ligne est la plus importante. Un modèle est presque toujours réutilisé un jour pour **autre chose** que prévu. Écrire l’interdit, c’est prévenir la suite.
+
+## Faire écrire la moitié par la machine
+
+Les nombres d’une fiche vieillissent mal quand on les recopie à la main. On les fait donc produire par le même programme que le modèle.
+
+\`\`\`python
+import pandas as pd
+import sklearn
+from sklearn.compose import make_column_transformer
+from sklearn.linear_model import LogisticRegression
+from sklearn.metrics import recall_score, roc_auc_score
+from sklearn.model_selection import train_test_split
+from sklearn.pipeline import make_pipeline
+from sklearn.preprocessing import OneHotEncoder, StandardScaler
+
+r = pd.read_csv("reservations.csv", sep=";")
+mots = ["lieu", "canal"]
+nombres = ["prix", "delai", "places", "voyages", "absences", "paye", "sms"]
+X_train, X_test, y_train, y_test = train_test_split(
+    r[mots + nombres], r["absent"], test_size=0.25, random_state=0,
+    stratify=r["absent"])
+modele = make_pipeline(make_column_transformer(
+    (OneHotEncoder(handle_unknown="ignore"), mots),
+    (StandardScaler(), nombres)), LogisticRegression()).fit(X_train, y_train)
+p = modele.predict_proba(X_test)[:, 1]
+appel = p >= 2 / 14
+
+fiche = {
+    "Nom": "Liste du samedi, version 1",
+    "Appris sur": f"{len(X_train)} réservations, {y_train.mean():.0%} d'absents",
+    "Vérifié sur": f"{len(X_test)} réservations jamais vues",
+    "Indices": len(mots + nombres),
+    "Classement (AUC)": round(roc_auc_score(y_test, p), 2),
+    "Absents retrouvés": f"{recall_score(y_test, appel):.0%}",
+    "Appels": f"{appel.mean():.0%} des clients",
+    "Outil": f"scikit-learn {sklearn.__version__}"}
+for cle, valeur in fiche.items():
+    print(f"{cle:18} : {valeur}")
+\`\`\`
+
+\`\`\`resultat
+Nom                : Liste du samedi, version 1
+Appris sur         : 900 réservations, 20% d'absents
+Vérifié sur        : 300 réservations jamais vues
+Indices            : 9
+Classement (AUC)   : 0.88
+Absents retrouvés  : 86%
+Appels             : 40% des clients
+Outil              : scikit-learn 1.8.0
+\`\`\`
+
+La seconde moitié, les interdits, les limites et les personnes, s’écrit à la main. Une machine ne sait pas ce qu’elle ne doit pas faire.
+
+## Une ligne pour les faiblesses
+
+\`\`\`python
+essai = X_test.assign(absent=y_test, appel=appel)
+absents = essai[essai["absent"] == 1]
+taille = pd.cut(absents["places"], [0, 1, 2, 6], labels=["seul", "à deux",
+                                                         "groupe"])
+bilan = absents.groupby(taille, observed=True)["appel"].agg(["size", "mean"])
+print(bilan.set_axis(["absents", "retrouvés"], axis=1).round(2))
+\`\`\`
+
+\`\`\`resultat
+        absents  retrouvés
+places
+seul         13       0.92
+à deux       31       0.90
+groupe       15       0.73
+\`\`\`
+
+Des trois tailles, une est moins bien servie. On l’écrit, avec la taille de l’échantillon, sans chercher d’excuse. La personne qui lira pourra décider d’appeler tous les groupes, par prudence.
+
+## Le carnet des versions
+
+| Version | Date | Changement | Pourquoi |
+| 1 | 3 octobre | Première liste | Essai de huit samedis |
+| 1.1 | 28 novembre | Seuil de 0,14 au lieu de 0,2 | Trop d’absents oubliés |
+| 2 | 9 janvier | Réapprise avec trois mois de plus | Nouvelle application |
+
+Sans ce carnet, on ne saura jamais **pourquoi** la liste a changé. Avec lui, on peut revenir en arrière.
+
+!retenir [La règle du pot] Pas d’étiquette, pas d’étagère. Un modèle sans fiche ne se met pas en service.
+
+? Quelle ligne d’une fiche protège le mieux d’un mauvais usage ?
+~ Le nombre d’indices
++ « À quoi il ne sert pas »
+~ La version de scikit-learn
+~ Le nom de l’auteur
+> Un jour, quelqu’un voudra refuser des clients « parce que le modèle le dit ». La fiche répond non.
+
+?! Le trieur de messages du module 4 va être mis en service. Rédigez sa fiche : huit lignes, honnêtes. Aidez-vous de ce que nous avons mesuré.
+> Sert à : proposer un tiroir pour chaque message reçu.
+> Ne sert pas à : supprimer un message, ni répondre à un client.
+> Appris sur : 320 messages, dont beaucoup se ressemblent.
+> Indices : les mots du message.
+> Vaut : 82 % au premier test, mais seulement 8 sur 22 sur des messages vraiment nouveaux.
+> Se trompe sur : tout ce qui emploie des mots nouveaux.
+> Consigne : au-dessous de 0,6 de confiance, Ursule trie elle-même.
+> À revoir : chaque mois, avec les messages qu’elle a rangés. Contact : Maxence.
+
+!scene Gontran colle une étiquette sur le moteur de Germaine : « 28 ans. Tousse. Ne pas brusquer. » « C’est une fiche de modèle », dit Maxence, ému.
+
+!retenir Une page, huit questions, des phrases simples. Les nombres viennent du programme, les interdits viennent de vous. On note chaque version et sa raison. Ce qui n’est pas écrit sera oublié, puis mal utilisé.
+
+# Garder et recharger un modèle | 5
+
+Chaque samedi, Maxence relance tout : les données, l’apprentissage, la liste. Un jour, il change une ligne sans le vouloir, et la liste devient étrange. « On n’apprend pas à conduire tous les matins », remarque Séraphin. « On a appris une fois, et on conduit. »
+
+## Mettre le modèle en bocal
+
+Un modèle entraîné est un objet, avec ses poids. On peut l’enregistrer dans un fichier, puis le rouvrir plus tard, dans un autre programme.
+
+\`\`\`python
+import joblib
+import pandas as pd
+from sklearn.compose import make_column_transformer
+from sklearn.linear_model import LogisticRegression
+from sklearn.pipeline import make_pipeline
+from sklearn.preprocessing import OneHotEncoder, StandardScaler
+
+r = pd.read_csv("reservations.csv", sep=";")
+mots = ["lieu", "canal"]
+nombres = ["prix", "delai", "places", "voyages", "absences", "paye", "sms"]
+modele = make_pipeline(make_column_transformer(
+    (OneHotEncoder(handle_unknown="ignore"), mots),
+    (StandardScaler(), nombres)), LogisticRegression())
+modele.fit(r[mots + nombres], r["absent"])
+joblib.dump(modele, "liste_du_samedi_v1.joblib")
+
+rouvert = joblib.load("liste_du_samedi_v1.joblib")
+client = {"lieu": "Bruges", "canal": "site", "prix": 59, "delai": 45,
+          "places": 2, "voyages": 3, "absences": 1, "paye": 0, "sms": 0}
+print("Risque :", round(rouvert.predict_proba(pd.DataFrame([client]))[0, 1], 2))
+\`\`\`
+
+\`\`\`resultat
+Risque : 0.83
+\`\`\`
+
+On enregistre **la chaîne entière**, pas seulement la régression. Le nettoyage, l’encodage et les poids voyagent ensemble. Sinon, quelqu’un oubliera un jour l’étape du milieu.
+
+= Sérialisation : Écriture d’un objet de la mémoire dans un fichier, pour pouvoir le rouvrir plus tard à l’identique.
+
+## Trois précautions
+
+- **La version.** Un modèle enregistré avec scikit-learn 1.8 peut refuser de s’ouvrir, ou répondre de travers, avec la 1.10. On note la version, et on garde le programme qui permet de réapprendre.
+- **La sécurité.** Ouvrir un fichier joblib, c’est **exécuter** ce qu’il contient. N’ouvrez jamais celui d’un inconnu. Il existe des formats plus sûrs, comme skops ou ONNX.
+- **Le nom.** \`modele_final_v2_bon.joblib\` ne dit rien. Un nom, un numéro, une date.
+
+## Le modèle avale tout
+
+Voilà le danger le moins connu. Que se passe-t-il si un indice est absurde ?
+
+\`\`\`python
+def risque(**changements):
+    ligne = pd.DataFrame([client | changements])
+    return round(rouvert.predict_proba(ligne)[0, 1], 2)
+
+print("Normal                  :", risque())
+print("Délai de -3 jours       :", risque(delai=-3))
+print("Prix saisi en centimes  :", risque(prix=5900))
+print("« bruges » en minuscules:", risque(lieu="bruges"))
+\`\`\`
+
+\`\`\`resultat
+Normal                  : 0.83
+Délai de -3 jours       : 0.51
+Prix saisi en centimes  : 1.0
+« bruges » en minuscules: 0.81
+\`\`\`
+
+Aucune erreur. Aucun avertissement. Un prix de 5 900 € l’excursion, et le modèle répond avec aplomb. **Un modèle ne trouve jamais une question idiote.** C’est à nous de garder la porte.
+
+## Un portier
+
+\`\`\`python
+regles = {"prix": (10, 150), "delai": (0, 180), "places": (1, 9),
+          "voyages": (0, 200), "absences": (0, 50), "paye": (0, 1),
+          "sms": (0, 1)}
+lieux_connus = set(r["lieu"])
+
+def controler(ligne):
+    soucis = [f"{c} vaut {ligne[c]}" for c, (bas, haut) in regles.items()
+              if not bas <= ligne[c] <= haut]
+    if ligne["lieu"] not in lieux_connus:
+        soucis.append(f"lieu inconnu : {ligne['lieu']}")
+    if ligne["absences"] > ligne["voyages"]:
+        soucis.append("plus d'absences que de voyages")
+    return soucis
+
+for essai in (client, client | {"prix": 5900}, client | {"lieu": "bruges"},
+              client | {"absences": 7}):
+    print(controler(essai) or "tout va bien")
+\`\`\`
+
+\`\`\`resultat
+tout va bien
+['prix vaut 5900']
+['lieu inconnu : bruges']
+["plus d'absences que de voyages"]
+\`\`\`
+
+= Contrôle des entrées : Vérification de chaque indice avant de demander une prévision : type, limites, valeurs connues, cohérence.
+
+Quand le portier refuse, le programme ne devine pas. Il écrit la réservation dans une liste à part, avec la raison, et Ursule regarde. Une ligne écartée vaut mieux qu’une réponse fausse et sûre d’elle.
+
+## La nuit du vendredi
+
+%flux Chaque vendredi à 18 heures : Exporter les réservations > Contrôler chaque ligne > Rouvrir le modèle > Calculer les risques > Enregistrer la liste et le journal > Imprimer
+
+Le **journal** garde chaque prévision, avec la date et la version du modèle. C’est lui qui permettra, au chapitre suivant et dans trois mois, de savoir si l’on avait raison. Sans journal, pas de surveillance.
+
+Et si la machine ne répond pas ? On prévoit un secours : la liste des clients qui n’ont pas payé, triée par date. C’est une règle, elle tient sur un papier, et elle vaut beaucoup mieux que rien.
+
+? Pourquoi enregistrer la chaîne entière plutôt que la seule régression ?
+~ Le fichier est plus petit
++ Les mêmes transformations s’appliquent à coup sûr, dans le même ordre
+~ C’est plus rapide
+~ La loi l’impose
+> Une régression à qui l’on donne des prix non mis à l’échelle répond n’importe quoi, sans le dire.
+
+?! Vous mettez en service le modèle de devis de Gontran. Ses indices : pièce, âge du car, kilomètres par jour, urgence, heures prévues. Écrivez cinq règles pour le portier et le secours en cas de panne.
+> Âge entre 0 et 40 ans. Heures entre 0,1 et 60. Urgence : 0 ou 1.
+> Kilomètres : vides acceptés, car un car remorqué n’en a pas. Sinon, entre 0 et 900 par jour.
+> Pièce connue de la liste. Sinon : pas de devis automatique, Gontran regarde.
+> Cohérence : un car de moins de deux ans n’a pas fait plus de 900 km par jour, ni eu dix embrayages.
+> Secours : le prix habituel de la pièce, imprimé sur une feuille au mur de l’atelier.
+
+!scene Le vendredi suivant, à 18 h 04, l’imprimante du guichet se réveille toute seule. Klaxon aboie. Ursule prend la feuille. « Maxence est là ? — Non, dit Philomène. C’est justement ce qui est beau. »
+
+!retenir On apprend une fois, on enregistre la chaîne entière, on rouvre. On note les versions, et l’on n’ouvre que ses propres fichiers. Un modèle avale tout : un portier vérifie chaque entrée. On garde un journal et un plan de secours.
+
+# Tester pour de vrai | 5
+
+« Sur le papier, ta liste fait gagner 236 euros. » Philomène plie le papier. « Mes autocars ne roulent pas sur du papier. » Elle a encore raison. Entre une facture calculée et un siège occupé, il y a Ursule, le téléphone, l’humeur des gens et la pluie.
+
+## D’abord, en silence
+
+Pendant deux semaines, le modèle tourne, écrit ses prévisions, et **personne ne les voit**. On vérifie qu’il démarre à l’heure, que les colonnes arrivent, que les probabilités ressemblent à celles du test. On appelle cela le **mode ombre**.
+
+= Mode ombre : Période où un modèle fonctionne avec de vraies données sans que personne n’utilise ses réponses. On vérifie sans risque.
+
+C’est ainsi que Maxence a découvert que l’export du vendredi oubliait les réservations prises après 17 heures. Une panne évitée, sans un seul client dérangé.
+
+## Ensuite, un vrai essai
+
+Huit samedis, six cars par samedi. Chaque matin, on tire au sort trois cars où Ursule utilise la liste, et trois où elle fait **comme avant**. Le soir, on compte les sièges vides.
+
+\`\`\`python
+import numpy as np
+import pandas as pd
+
+pilote = pd.read_csv("pilote.csv", sep=";")
+print(pilote.head(3).to_string(index=False))
+groupes = pilote.groupby("liste")["vides"]
+print(groupes.agg(["count", "sum", "mean"]).round(2))
+\`\`\`
+
+\`\`\`resultat
+ samedi  car liste  places  vides
+      1    1  sans      37      2
+      1    2  avec      38      3
+      1    3  sans      47      4
+       count  sum  mean
+liste
+avec      24   55  2.29
+sans      24   96  4.00
+\`\`\`
+
+Pourquoi tirer au sort, et ne pas choisir les cars ? Parce qu’Ursule, avec les meilleures intentions, donnerait la liste aux cars difficiles. Pourquoi les mêmes samedis ? Parce que la pluie vide tous les cars à la fois. **Le hasard et le même jour** : voilà ce qui rend la comparaison juste.
+
+= Groupe témoin : Groupe pour lequel on ne change rien. Il montre ce qui serait arrivé sans la nouveauté.
+
+## Est-ce la chance ?
+
+Vous connaissez la méthode du module 3. On mélange les étiquettes « avec » et « sans », des milliers de fois, et on regarde si la chance fait aussi bien.
+
+\`\`\`python
+ecart = groupes.mean()["sans"] - groupes.mean()["avec"]
+h = np.random.default_rng(0)
+melanges = []
+for _ in range(2000):
+    x = h.permutation(pilote["liste"])
+    melanges.append(pilote["vides"][x == "sans"].mean()
+                    - pilote["vides"][x == "avec"].mean())
+print(f"Écart : {ecart:.2f} siège par car")
+print(f"La chance fait aussi bien : {(np.array(melanges) >= ecart).mean():.1%}")
+
+avec, sans = (pilote.loc[pilote["liste"] == g, "vides"].to_numpy()
+              for g in ("avec", "sans"))
+tirages = [h.choice(sans, 24).mean() - h.choice(avec, 24).mean()
+           for _ in range(2000)]
+bas, haut = np.quantile(tirages, [0.05, 0.95])
+print(f"Fourchette : de {bas:.1f} à {haut:.1f} siège")
+\`\`\`
+
+\`\`\`resultat
+Écart : 1.71 siège par car
+La chance fait aussi bien : 0.2%
+Fourchette : de 0.9 à 2.5 siège
+\`\`\`
+
+Un car sans liste roule avec quatre sièges vides. Avec la liste, un peu plus de deux. La chance seule n’explique presque jamais un tel écart. Mais la fourchette reste large. On retient **les deux bouts**, car c’est le bout modeste qui servira à décider.
+
+## Combien de cars faut-il ?
+
+Et si l’on n’avait fait que deux samedis ? On peut le savoir **avant** de commencer, en rejouant l’essai dans l’ordinateur.
+
+\`\`\`python
+def chance_de_conclure(cars, essais=2000):
+    a = h.binomial(42, 0.055, (essais, cars))     # avec la liste
+    s = h.binomial(42, 0.095, (essais, cars))     # sans la liste
+    doute = np.sqrt(a.var(axis=1) / cars + s.var(axis=1) / cars)
+    return (s.mean(axis=1) - a.mean(axis=1) > 1.64 * doute).mean()
+
+for cars in (6, 12, 24, 48):
+    print(f"{cars:2} cars par groupe : {chance_de_conclure(cars):.0%}")
+\`\`\`
+
+\`\`\`resultat
+ 6 cars par groupe : 58%
+12 cars par groupe : 82%
+24 cars par groupe : 97%
+48 cars par groupe : 100%
+\`\`\`
+
+= Puissance d’un essai : Chance de repérer un effet qui existe vraiment. Elle grandit avec la taille de l’essai et avec celle de l’effet.
+
+Avec six cars par groupe, on passerait à côté d’une bonne idée quatre fois sur dix. On dirait « cela ne marche pas », et l’on aurait tort. Un essai trop petit est pire que pas d’essai : il donne une réponse fausse avec un air sérieux.
+
+## Les pièges du terrain
+
+| Piège | Exemple | Parade |
+| On s’arrête quand cela arrange | « Formidable, dès le troisième samedi ! » | Fixer la durée avant |
+| Les groupes se contaminent | Ursule appelle aussi les autres, par gentillesse | L’expliquer, et noter les appels |
+| La nouveauté amuse | Ursule est plus motivée au début | Tenir plusieurs semaines |
+| On mesure autre chose | On compte les appels, pas les sièges | Une seule mesure, choisie d’avance |
+
+? Philomène propose : « Les samedis pairs avec la liste, les impairs sans. » Quel est le risque ?
+~ Aucun
++ Un samedi de pluie ou de fête touche un seul des deux groupes
+~ Ursule n’aime pas les nombres pairs
+~ Il y aura trop de sièges
+> Mieux vaut partager les cars du même samedi : la pluie tombe sur les deux groupes.
+
+?! Une boutique en ligne affiche un nouveau conseil de taille. Elle montre l’ancien à 500 clients et le nouveau à 500 autres. Retours : 110 contre 95. La directrice veut arrêter et généraliser. Rédigez votre avis en cinq phrases.
+> Les retours passent de 22 % à 19 %, soit trois points de moins.
+> Avec 500 clients par groupe, la chance produit facilement un tel écart.
+> On avait dû fixer la durée d’avance : on la respecte.
+> Si rien n’était fixé, on calcule combien de clients il faut pour voir trois points d’écart : environ 2 800 par groupe.
+> En attendant, on garde les deux versions, puisque rien ne prouve que la nouvelle fasse du mal.
+
+!scene Le huitième samedi, Ursule demande : « Et les cars sans la liste, je peux les appeler, maintenant ? » Elle attendait cela depuis deux mois. Pour elle, c’était le vrai résultat de l’essai.
+
+!retenir On commence en silence, puis on compare deux groupes tirés au sort, les mêmes jours. On fixe la durée et la mesure avant. On vérifie que l’essai est assez grand. Le résultat est une fourchette, et l’on décide avec le bout modeste.
+
+# Surveiller | 5
+
+En janvier, tout va bien. En juillet, Ursule fronce les sourcils : « Ta liste a changé de caractère. » Personne n’a touché au modèle. C’est bien le problème. Le modèle n’a pas bougé, mais le monde, lui, a déménagé.
+
+## Un modèle ne s’use pas, il se périme
+
+Il reste fidèle à l’époque où il a appris. Quand la vie change, il devient un vieux monsieur qui parle des prix de 1975. On appelle cela la **dérive**.
+
+= Dérive : Écart qui grandit entre le monde où le modèle a appris et celui où il travaille.
+
+Il y en a trois sortes.
+
+| Dérive | Ce qui change | Exemple |
+| Des données | Les indices n’ont plus les mêmes valeurs | Une nouvelle application remplace le site |
+| De la relation | Mêmes indices, autre résultat | Un concurrent permet d’annuler gratuitement : les gens réservent partout |
+| De la tuyauterie | Un tuyau est cassé | Les SMS de rappel ne partent plus |
+
+## Huit mois de service
+
+Le journal contient chaque prévision. À la fin du mois, on la compare à ce qui s’est passé.
+
+\`\`\`python
+import pandas as pd
+from sklearn.compose import make_column_transformer
+from sklearn.linear_model import LogisticRegression
+from sklearn.metrics import roc_auc_score
+from sklearn.pipeline import make_pipeline
+from sklearn.preprocessing import OneHotEncoder, StandardScaler
+
+r = pd.read_csv("reservations.csv", sep=";")
+mots = ["lieu", "canal"]
+nombres = ["prix", "delai", "places", "voyages", "absences", "paye", "sms"]
+tout = mots + nombres
+modele = make_pipeline(make_column_transformer(
+    (OneHotEncoder(handle_unknown="ignore"), mots),
+    (StandardScaler(), nombres)), LogisticRegression())
+modele.fit(r[tout], r["absent"])
+
+suite = pd.read_csv("suite.csv", sep=";")
+suite["prevu"] = modele.predict_proba(suite[tout])[:, 1]
+mois = suite.groupby("mois")
+bilan = mois[["prevu", "absent"]].mean()
+bilan["auc"] = mois.apply(lambda g: roc_auc_score(g["absent"], g["prevu"]))
+bilan["sms"] = mois["sms"].mean()
+bilan["appli"] = (suite["canal"] == "appli").groupby(suite["mois"]).mean()
+print(bilan.round(2))
+\`\`\`
+
+\`\`\`resultat
+      prevu  absent   auc   sms  appli
+mois
+1      0.20    0.20  0.83  0.50   0.00
+2      0.20    0.19  0.89  0.50   0.00
+3      0.19    0.21  0.82  0.55   0.00
+4      0.17    0.16  0.91  0.54   0.52
+5      0.23    0.27  0.86  0.00   0.50
+6      0.17    0.17  0.93  0.54   0.43
+7      0.17    0.33  0.85  0.47   0.45
+8      0.17    0.35  0.85  0.53   0.52
+\`\`\`
+
+Lisons comme des détectives.
+
+- **Mois 4.** Un canal « appli » surgit, inconnu du modèle. Il l’ignore poliment. Les prévisions restent bonnes : plus de peur que de mal.
+- **Mois 5.** Plus aucun SMS n’est parti. C’est une panne, chez le fournisseur. Les absences montent. Le modèle l’a vu, car \`sms\` est un indice : il prévoit davantage d’absents.
+- **Mois 7.** Les indices sont normaux, et pourtant les absences **doublent**. Le modèle continue d’annoncer 17 %. Quelque chose a changé dans la tête des gens.
+
+## Le piège de l’AUC
+
+Regardez la colonne AUC : au mois 7, elle reste dans ses eaux habituelles. Le modèle **classe** toujours bien. Il se trompe sur le **niveau**. Si Maxence n’avait surveillé que l’AUC, il n’aurait rien vu, et Ursule aurait appelé trop peu de monde avec un seuil devenu faux.
+
+\`\`\`python
+import matplotlib.pyplot as plt
+
+fig, ax = plt.subplots(figsize=(7.8, 3.8))
+marge = 1.64 * (bilan["prevu"] * (1 - bilan["prevu"]) / 230) ** 0.5
+ax.fill_between(bilan.index, 100 * (bilan["prevu"] - marge),
+                100 * (bilan["prevu"] + marge), color="#dcecf7",
+                label="zone normale")
+ax.plot(bilan.index, 100 * bilan["prevu"], color="#0b6fae", linewidth=2,
+        label="annoncé")
+ax.plot(bilan.index, 100 * bilan["absent"], "o-", color="#e8141c", linewidth=2,
+        label="constaté")
+ax.set_ylim(0, 45)
+ax.set_xlabel("Mois de service")
+ax.set_ylabel("Absents, en %")
+ax.set_title("Au septième mois, le monde a changé")
+ax.legend(frameon=False, loc="upper left")
+plt.show()
+\`\`\`
+
+\`\`\`figure
+ia5/derive
+La bande tient compte de la chance : 230 clients par mois. Dedans, on dort. Dehors, on se lève.
+\`\`\`
+
+La bande évite les fausses alertes. Un point qui frôle le bord ne prouve rien. Deux points loin dehors, si.
+
+## Que surveiller, et à quel rythme ?
+
+| Chaque semaine | Chaque mois | Chaque trimestre |
+| Le programme a-t-il tourné ? | Annoncé contre constaté | Réapprendre et comparer |
+| Lignes refusées par le portier | Erreur, facture | Erreurs par groupe |
+| Colonnes vides ou bizarres | Avis d’Ursule | La décision est-elle encore utile ? |
+
+La première colonne attrape les pannes. La deuxième attrape la dérive. La troisième attrape l’habitude.
+
+!attention Parfois, la vérité arrive tard. Pour un crédit, on ne sait qu’après des années si le client rembourse. En attendant, on ne peut surveiller que les **indices** : leur moyenne, leurs trous, leurs valeurs nouvelles.
+
+## Réapprendre, mais sur quoi ?
+
+Au début du mois 8, Maxence hésite. Tout le passé ? Seulement le récent ?
+
+\`\`\`python
+def facture(p, vrai):
+    appel = p >= 2 / 14
+    return 2 * appel.sum() + 14 * (~appel & (vrai == 1)).sum()
+
+passe = pd.concat([r.assign(mois=0), suite[suite["mois"] < 8]])
+mois8 = suite[suite["mois"] == 8]
+p = mois8["prevu"]
+print(f"Sans rien changer   : {p.mean():.2f}, {facture(p, mois8['absent'])} €")
+for nom, debut in (("Avec tout le passé ", 0), ("Mois 7 seulement   ", 7)):
+    g = passe[passe["mois"] >= debut]
+    p = modele.fit(g[tout], g["absent"]).predict_proba(mois8[tout])[:, 1]
+    print(f"{nom} : {p.mean():.2f}, {facture(p, mois8['absent'])} €")
+print("Absents constatés   :", round(mois8["absent"].mean(), 2))
+\`\`\`
+
+\`\`\`resultat
+Sans rien changer   : 0.17, 492 €
+Avec tout le passé  : 0.21, 440 €
+Mois 7 seulement    : 0.31, 406 €
+Absents constatés   : 0.35
+\`\`\`
+
+Réapprendre aide. Tout le passé donne beaucoup de données, mais d’un monde disparu. Le mois 7 seul donne le bon monde, mais peu de données. Ici, le récent l’emporte. Ce n’est pas une loi : on compare, à chaque fois.
+
+Et surtout, on cherche **la cause**. Philomène a téléphoné. Le concurrent offre l’annulation gratuite jusqu’à la dernière minute. La vraie réponse n’est pas un meilleur modèle. C’est de demander un petit acompte.
+
+? Un matin, la probabilité moyenne d’absence passe de 19 % à 4 %. La première idée ?
+~ Les clients sont devenus ponctuels
++ Un tuyau est cassé : une colonne est vide ou a changé d’unité
+~ Le modèle a progressé
+~ Il faut augmenter le seuil
+> Le monde change en semaines. Les tuyaux cassent en une nuit.
+
+?! Vous surveillez un modèle qui prévoit le nombre de repas d’une cantine. Dressez la liste de cinq contrôles, avec le rythme et l’action si cela sonne.
+> Chaque jour : le fichier des inscriptions est-il arrivé ? Sinon, on utilise la moyenne du même jour.
+> Chaque jour : le nombre prévu est-il entre 50 et 400 ? Sinon, la cuisinière décide seule.
+> Chaque semaine : écart moyen entre prévu et servi. S’il dépasse 15 repas, on regarde les jours fautifs.
+> Chaque mois : le modèle se trompe-t-il toujours dans le même sens ? Si oui, on réapprend.
+> Chaque trimestre : bat-il encore « comme la semaine d’avant » ? Si non, on le débranche.
+
+!scene Séraphin conduit depuis 1997. « Moi aussi, je dérive ? » Philomène regarde l’heure, puis sa montre, puis lui. « Vous, vous êtes très stable. »
+
+!retenir Un modèle se périme parce que le monde change. On compare chaque mois ce qu’il annonce et ce qui arrive. Un bon classement peut cacher un mauvais niveau. On réapprend, on compare, et on cherche la cause : elle vaut souvent plus que le modèle.
+
+# Le gain en euros | 5
+
+Philomène tient deux carnets. Le vert, pour ce qui entre. Le rouge, pour ce qui sort. Elle ouvre les deux, pose son crayon au milieu, et regarde Maxence. « L’essai a marché. Bravo. Maintenant, est-ce que cela **rapporte** ? » Ce ne sont pas les mêmes questions.
+
+## Quatre lignes, pas une de plus
+
+| Ligne | La liste d’Ursule |
+| Ce que l’on gagne | 1,7 siège de plus occupé, par car et par samedi |
+| Ce que cela coûte à chaque fois | Environ 5 appels de plus par car, à 2 € |
+| Ce que cela coûte chaque année | Une demi-journée de surveillance par mois |
+| Ce que cela a coûté au départ | 12 jours de travail |
+
+On oublie presque toujours la troisième. Un modèle n’est pas un meuble. C’est plutôt un animal : il faut s’en occuper.
+
+= Coût d’entretien : Dépense qui revient tant qu’un modèle est en service : surveillance, réparations, nouvelles versions.
+
+## Trois scénarios
+
+L’essai a donné une fourchette : entre 0,9 et 2,5 sièges. On calcule donc trois fois. Un siège perdu vaut toujours 14 €. La compagnie fait rouler 6 cars, 45 samedis par an. Une journée de Maxence coûte 280 €.
+
+\`\`\`python
+import pandas as pd
+
+def bilan(cout_contact):
+    t = pd.DataFrame({"sieges": [0.9, 1.7, 2.5]},
+                     index=["modeste", "milieu", "optimiste"])
+    voyages = 6 * 45
+    t["gain"] = t["sieges"] * 14 * voyages
+    t["contacts"] = 5 * cout_contact * voyages
+    t["entretien"] = 6 * 280
+    t["net"] = t["gain"] - t["contacts"] - t["entretien"]
+    t["mois"] = (12 * 280 / t["net"] * 12).round().where(
+        t["net"] > 0)
+    return t.round(1)
+
+print(bilan(2).to_string())
+\`\`\`
+
+\`\`\`resultat
+           sieges    gain  contacts  entretien     net  mois
+modeste       0.9  3402.0      2700       1680  -978.0   NaN
+milieu        1.7  6426.0      2700       1680  2046.0  20.0
+optimiste     2.5  9450.0      2700       1680  5070.0   8.0
+\`\`\`
+
+La dernière colonne dit en combien de mois on rembourse les douze jours de départ. Au milieu, vingt mois. Dans le cas modeste, **on perd de l’argent chaque année**. Le résultat de l’essai était pourtant excellent, avec une chance sur cinq cents d’être un hasard.
+
+!retenir [À méditer] « Statistiquement sûr » veut dire que l’effet existe. Pas qu’il paie son loyer.
+
+## Regarder ce qui coûte
+
+Le tableau montre où agir. Les appels mangent presque la moitié du gain. Philomène propose : « Et si l’on envoyait un SMS, et que l’on n’appelait que ceux qui ne répondent pas ? » Un contact revient alors à environ 0,40 €.
+
+\`\`\`python
+print(bilan(0.40)[["contacts", "net", "mois"]].to_string())
+\`\`\`
+
+\`\`\`resultat
+           contacts     net  mois
+modeste       540.0  1182.0  34.0
+milieu        540.0  4206.0  10.0
+optimiste     540.0  7230.0   6.0
+\`\`\`
+
+Maintenant, même le scénario modeste paie, lentement. Le modèle n’a pas bougé d’un poil. **C’est la façon de s’en servir qui a changé.** La meilleure idée de tout le projet n’est pas venue d’un algorithme.
+
+## Ce qui ne rentre pas dans le carnet
+
+- Le samedi d’Ursule est plus calme. Elle sait par qui commencer.
+- Moins de clients à qui l’on dit « c’est complet » devant un siège vide.
+- Un savoir-faire : le prochain projet ira plus vite.
+- En sens inverse, une dépendance de plus, et une chose de plus à surveiller.
+
+On les écrit à côté, en mots. On ne les transforme pas en euros imaginaires pour faire joli.
+
+## Trois façons de se mentir
+
+| Mensonge | Exemple | Correction |
+| Compter le gain total | « La liste rapporte 40 000 € », soit tous les sièges vendus | Ne compter que la **différence** avec avant |
+| Oublier l’entretien | « Il n’y a plus rien à payer » | Toujours une ligne par an |
+| Choisir le meilleur scénario | « Jusqu’à 2,5 sièges ! » | Décider avec le scénario modeste |
+
+? Un modèle évite 30 % des pannes. Une panne coûte 900 € et il y en a 10 par an. Le modèle coûte 3 500 € par an. Que conseiller ?
+~ L’installer, 30 % c’est beaucoup
++ Ne pas l’installer : il évite 3 pannes, soit 2 700 €, moins que son coût
+~ Attendre qu’il évite 100 % des pannes
+~ L’installer et ne pas le dire
+> 10 × 30 % × 900 € = 2 700 €. Avec 20 pannes par an, la réponse changerait.
+
+?! Une boulangerie jette chaque jour pour 60 € de pain. Un modèle de prévision réduirait ce gaspillage de 25 à 45 %. Il ouvre 300 jours par an. Le projet coûte 4 200 € au départ, puis 900 € par an. Calculez le gain net annuel dans les deux cas et le délai de remboursement. Votre conseil ?
+> Pain jeté par an : 60 × 300 = 18 000 €.
+> Modeste : 25 %, soit 4 500 €. Net : 3 600 € par an. Remboursé en 14 mois.
+> Optimiste : 45 %, soit 8 100 €. Net : 7 200 € par an. Remboursé en 7 mois.
+> Conseil : oui, car même le cas modeste paie. Mais on essaie d’abord, trois semaines, une règle gratuite : « cuire comme le même jour de la semaine dernière, moins 5 % ».
+
+!scene Philomène écrit un chiffre dans le carnet vert. Petit, mais vert. Elle referme les deux carnets et les empile, le vert au-dessus. Maxence comprend que c’est un compliment.
+
+!retenir On compte la différence avec avant, moins les contacts, moins l’entretien, et l’on regarde en combien de mois le départ est remboursé. On décide sur le scénario modeste. Et l’on cherche à mieux **utiliser** le modèle avant de l’améliorer.
+
+# La loi et les gens | 5
+
+« Peut-on noter les clients ? » demande Philomène. Maxence hésite. Noter Mme Glodt, c’est étrange. Prévoir si son siège sera vide, c’est utile. Refuser de lui vendre une place à cause d’un chiffre, c’est grave. Les trois se ressemblent dans l’ordinateur. La loi, elle, les distingue.
+
+## Quatre questions avant de démarrer
+
+| Question | Pour la liste d’Ursule |
+| Y a-t-il des données personnelles ? | Oui : des voyages, des absences, un téléphone |
+| La machine décide-t-elle seule ? | Non : Ursule appelle, et rien n’est refusé |
+| La conséquence est-elle grave pour la personne ? | Non : un coup de téléphone |
+| Un groupe est-il moins bien traité ? | On l’a mesuré, et on le surveille |
+
+Ce chapitre décrit les règles au 29 décembre 2026. Elles bougent : pour un vrai projet, on demande l’avis d’un juriste.
+
+## Le règlement sur les données
+
+Le **RGPD** demande des choses de bon sens.
+
+1. **Un but précis.** On a collecté le téléphone pour prévenir d’un retard. S’en servir pour autre chose demande une réflexion, et souvent une information.
+2. **Le strict nécessaire.** Neuf indices suffisent. La date de naissance n’est pas dans la liste, et c’est très bien.
+3. **Une durée.** On efface ce qui ne sert plus.
+4. **De la clarté.** Le client peut savoir qu’une prévision existe, et demander ses données.
+
+Son article 22 va plus loin. Une personne a le droit de ne pas subir une décision **prise uniquement par une machine**, si cette décision a des effets importants pour elle. Il y a des exceptions, comme un contrat ou un accord clair, avec toujours le droit de parler à un humain.
+
+= Décision automatisée : Décision qui touche une personne et qu’aucun humain n’a vraiment prise ni pu changer.
+
+## Deux affaires à connaître
+
+- **SCHUFA, 7 décembre 2023.** En Allemagne, une société calcule une note de crédit. Les banques la suivent presque toujours. La Cour de justice de l’Union européenne répond : si tout le monde suit la note, **calculer la note, c’est déjà décider**. L’humain qui signe sans regarder ne compte pas.
+- **Dun & Bradstreet Austria, 27 février 2025.** Une personne se voit refuser un abonnement de téléphone à dix euros par mois, à cause d’une note. La Cour précise : elle a droit à une **explication compréhensible**. Quelles données ont servi, et comment. Donner la formule mathématique ne suffit pas.
+
+La seconde affaire tient en une phrase, pour nous : un modèle qu’on ne sait pas expliquer simplement est un modèle qu’on ne peut pas utiliser sur des gens.
+
+## Le règlement sur l’intelligence artificielle
+
+Il classe les usages selon leur risque.
+
+%pyramide Du plus surveillé au plus libre : Interdit : manipuler, noter les citoyens > Haut risque : emploi, crédit, école, santé > Transparence : dire que l’on parle à une machine > Le reste : la plupart des modèles d’entreprise
+
+Pour les usages à haut risque de la liste officielle, comme trier des candidatures ou évaluer un crédit, les grandes obligations s’appliqueront à partir du **2 décembre 2027**. La date a été reculée en 2026. Il faudra des données de qualité, une documentation, un journal, un contrôle humain. Vous remarquez ? C’est la liste des chapitres de ce module.
+
+Prévoir des passagers, des pannes ou des sièges vides ne fait pas partie de cette liste.
+
+## Au Luxembourg
+
+| Sujet | Qui, quoi |
+| Données personnelles | La CNPD, la commission nationale pour la protection des données |
+| Intelligence artificielle | Projet de loi 8476, pas encore voté à cette date. La CNPD y tient le rôle central |
+| Égalité de traitement | Loi du 28 novembre 2006 : on ne traite pas moins bien quelqu’un, notamment pour son âge, son handicap, sa religion, son origine ou son orientation sexuelle |
+| Salariés | Un outil qui surveille ou note le personnel suit des règles strictes, et la délégation du personnel doit être informée |
+
+!attention Retirer la colonne « âge » ne suffit pas. Le modèle peut la deviner avec le prénom, l’heure des voyages ou la carte senior. Rappelez-vous la variable de substitution du module 3 : on **mesure** les écarts entre groupes, on ne se contente pas d’espérer.
+
+## La bonne question
+
+Avant toute règle, il y a un test simple. **Pourriez-vous expliquer ce modèle, en face, à la personne qu’il concerne ?** « Madame Glodt, nous vous avons appelée parce que votre place n’est pas payée et que vous partez dans deux mois. » Cela se dit très bien. « Nous vous avons refusée parce que vous ressemblez à des gens qui ne viennent pas. » Cela ne se dit pas. Donc cela ne se fait pas.
+
+? Un logiciel classe les candidatures. La directrice suit le classement dans 98 % des cas, sans ouvrir les dossiers. Est-ce une décision humaine ?
+~ Oui, elle signe
++ Très probablement non : suivre la note sans la discuter, c’est laisser la machine décider
+~ Oui, si le logiciel est cher
+~ La question ne se pose pas pour l’emploi
+> C’est la leçon de l’affaire SCHUFA. De plus, trier des candidatures est un usage à haut risque.
+
+?! Une salle de sport veut prévoir quels abonnés vont partir, pour leur offrir un mois. Elle propose d’utiliser : l’âge, les visites, le mode de paiement, le poids relevé à l’inscription, les messages envoyés au coach. Donnez votre avis sur chaque indice et sur l’usage.
+> Visites et mode de paiement : liés au contrat, utiles, faciles à expliquer.
+> Âge : pas nécessaire. Et si le mois offert va surtout aux jeunes, c’est un problème.
+> Poids : donnée de santé, très protégée. On n’y touche pas.
+> Messages au coach : privés, écrits pour autre chose. Non.
+> Usage : offrir un mois est sans gravité. Refuser une inscription ou augmenter un prix selon la note le serait.
+> On informe les abonnés dans la politique de confidentialité, et on efface les notes après la campagne.
+
+!scene Ursule résume pour Séraphin : « La machine peut me dire qui appeler. Elle ne peut pas dire qui monte. » Séraphin approuve. « Qui monte, c’est moi. »
+
+!retenir Quatre questions : données personnelles, décision automatique, gravité, égalité. Une note que tout le monde suit est déjà une décision. On doit pouvoir expliquer simplement. Et si l’on n’ose pas le dire en face, on ne le fait pas.
+
+# Dialoguer avec le métier | 5
+
+Maxence entre dans l’atelier avec quatorze diapositives. Il en ressort avec une tache d’huile et une question : « Et alors ? » Gontran n’a pas été méchant. Il a posé la seule question que l’on devrait se poser avant d’imprimer des diapositives.
+
+## Traduire
+
+Un spécialiste parle de ses outils. Le métier parle de ses journées. Il faut un interprète, et c’est vous.
+
+| Vous pensez | Vous dites |
+| « Le rappel est de 0,86 » | « Sur dix absents, on en repère huit ou neuf » |
+| « La précision est de 0,42 » | « Sur dix appels, quatre tombent sur un futur absent » |
+| « L’erreur moyenne est de 21 » | « On se trompe d’environ un demi-car » |
+| « Le modèle est mal calibré » | « Il annonce trop peu d’absents en ce moment » |
+| « La variable la plus importante est \`paye\` » | « Ceux qui ont payé viennent presque toujours » |
+| « L’intervalle à 80 % » | « Huit fois sur dix, ce sera entre 660 et 740 » |
+
+Une règle simple : **pas de mot en anglais, pas de lettre grecque, pas de nombre sans unité**.
+
+## La note d’une page
+
+Quatre paragraphes. Dans cet ordre. Le résultat en premier, car certains lecteurs s’arrêtent là.
+
+1. **Ce que je propose de faire.** Une phrase, avec un verbe.
+2. **Pourquoi.** Un ou deux nombres, en unités du métier, comparés à aujourd’hui.
+3. **Ce qui peut mal tourner.** Une limite, dite franchement.
+4. **Ce que j’attends de vous.** Une décision, une date.
+
+Voici celle de Maxence, après trois essais.
+
+!exemple [Note à Philomène] « Je propose d’utiliser la liste du samedi pour tous les cars, à partir de février.
+! Pendant huit samedis, les cars avec la liste ont roulé avec 2,3 sièges vides, contre 4 pour les autres.
+! La liste repère moins bien les groupes : Ursule continuera à les appeler tous. Si un concurrent change ses règles, elle peut se tromper pendant quelques semaines ; je vérifie chaque mois.
+! J’ai besoin de votre accord avant le 20 janvier, et d’une demi-journée par mois pour l’entretien. »
+
+Pas un seul mot technique. Aucun algorithme. Philomène a répondu en onze minutes, un record.
+
+## Écouter d’abord
+
+La traduction marche dans les deux sens. Les meilleures colonnes de ce livre sont venues d’une phrase entendue : le croisement de Séraphin, les autocars remorqués de Gontran, la grand-mère d’Ursule. Pour les obtenir, quelques questions valent de l’or.
+
+- « Racontez-moi la dernière fois que cela s’est mal passé. »
+- « Comment faites-vous, vous, pour deviner ? »
+- « Qu’est-ce qui vous énerverait dans cet outil ? »
+- « Montrez-moi trois cas où vous n’êtes pas d’accord avec la machine. »
+
+La dernière est la meilleure. Quand Gontran et le modèle se disputent, l’un des deux va apprendre quelque chose.
+
+## Quand on ne vous croit pas
+
+| Objection | Mauvaise réponse | Bonne réponse |
+| « Moi, je fais cela au nez » | « Le nez n’est pas une donnée » | « Comparons sur vingt cas, votre nez et la liste » |
+| « Elle s’est trompée hier » | « C’est normal, statistiquement » | « Oui. Elle se trompe deux fois sur dix. Avant, c’était combien ? » |
+| « Elle va me remplacer » | « Mais non, voyons » | « Elle fait le tri. Les appels, c’est vous. Voici ce qui change dans votre samedi » |
+| « Je n’y comprends rien » | « C’est compliqué » | « C’est ma faute. Prenons un seul client et regardons » |
+
+Et parfois, la personne a raison. Il faut être prêt à dire : « Vous avez raison, on arrête. »
+
+!attention Une moyenne n’a jamais convaincu personne. Une histoire, oui. Commencez par **un** client, **un** car, **un** samedi. Puis donnez la moyenne.
+
+? Vous avez dix secondes dans le couloir avec la directrice. Que dites-vous ?
+~ « Notre AUC est passée de 0,82 à 0,88 »
+~ « J’ai utilisé un boosting »
++ « Les cars avec la liste roulent avec presque deux sièges vides de moins »
+~ « Le projet avance bien »
+> Une unité qu’elle connaît, une comparaison, et c’est tout.
+
+?! Traduisez ce message pour un chef de cuisine : « Le modèle SARIMAX présente une MAPE de 9 % sur l’horizon J+7, avec un biais négatif sur les jours fériés et une couverture de 78 % pour un intervalle à 80 %. »
+> « Chef, nous pouvons annoncer le nombre de repas une semaine à l’avance. »
+> « En général, on se trompe d’environ un repas sur onze : pour 220 repas, une vingtaine. »
+> « Les jours fériés, le calcul annonce trop peu de monde. Ajoutez une marge, comme vous le faites déjà. »
+> « Je vous donne aussi un minimum et un maximum. Presque huit fois sur dix, vous serez entre les deux. »
+
+!scene Pour la réunion suivante, Maxence n’apporte qu’une photo : un car presque plein, un samedi de novembre. Gontran la regarde longtemps. « Et alors ? » Puis, après un silence : « Ah. »
+
+!retenir On traduit chaque mesure en journées de travail. On écrit une page, le résultat en premier, une limite, une demande. On écoute avant de montrer. Et l’on raconte un cas avant de donner une moyenne.
+
+# Faire écrire son modèle par une IA | 5
+
+« Écris-moi un modèle qui prévoit les absents. » Douze secondes plus tard, un assistant a tout rédigé : les bibliothèques, les commentaires, une petite fusée dessinée à la fin. Et ce résultat, en gras : « Exactitude : 91 % ». Maxence a mis trois semaines à faire moins bien. Il se méfie. Il a raison.
+
+## Le code de l’assistant
+
+Lisez-le lentement. Il fonctionne, et il est propre. Il contient pourtant **cinq fautes** de méthode. Cherchez-les avant de tourner la page.
+
+\`\`\`python
+import pandas as pd
+from sklearn.ensemble import RandomForestClassifier
+from sklearn.model_selection import train_test_split
+
+df = pd.read_csv("suite.csv", sep=";")
+# Enrichir : taux d'absence habituel de ce profil
+df["habitude"] = df.groupby(["lieu", "canal", "voyages", "absences"])[
+    "absent"].transform("mean")
+X = pd.get_dummies(df.drop(columns="absent"))
+# Chercher la meilleure version
+meilleur = 0
+for graine in range(12):
+    A, B, a, b = train_test_split(X, df["absent"], test_size=0.1,
+                                  random_state=graine)
+    modele = RandomForestClassifier(50, random_state=graine).fit(A, a)
+    meilleur = max(meilleur, modele.score(B, b))
+print(f"Exactitude : {meilleur:.0%}")
+\`\`\`
+
+\`\`\`resultat
+Exactitude : 91%
+\`\`\`
+
+## Les cinq fautes
+
+| Faute | Où | Pourquoi c’est grave |
+| La fuite | \`habitude\` est calculée avec la réponse, sur toutes les lignes | La colonne contient une partie de la solution |
+| Le tirage du plus chanceux | Douze graines, on garde la meilleure | C’est de la chance, pas de la qualité |
+| Le futur | On coupe au hasard huit mois de service | On prévoit mars avec des clients d’août |
+| La mauvaise mesure | Exactitude, alors que les absents sont rares | « Personne n’est absent » ferait déjà bien |
+| Pas de référence | Aucune comparaison | 91 %, c’est beaucoup ? Par rapport à quoi ? |
+
+Aucune ne provoque une erreur. **Un programme qui se trompe de méthode ne plante pas. Il sourit.**
+
+## La même chose, honnêtement
+
+On apprend sur les mois 1 à 4, on vérifie sur les mois 5 et 6. On compare à la réponse paresseuse, et on compte en euros.
+
+\`\`\`python
+avant = df[df["mois"] <= 4]
+apres = df[df["mois"].between(5, 6)]
+colonnes = ["prix", "delai", "places", "voyages", "absences", "paye", "sms"]
+modele = RandomForestClassifier(200, min_samples_leaf=5, random_state=0)
+modele.fit(avant[colonnes], avant["absent"])
+vrai = apres["absent"]
+print(f"Exactitude du modèle   : {modele.score(apres[colonnes], vrai):.0%}")
+print(f"« Personne n'est absent »: {1 - vrai.mean():.0%}")
+appel = modele.predict_proba(apres[colonnes])[:, 1] >= 2 / 14
+print("Facture avec le modèle :", 2 * appel.sum()
+      + 14 * (~appel & (vrai == 1)).sum(), "€")
+print("Facture sans rien faire:", 14 * vrai.sum(), "€")
+\`\`\`
+
+\`\`\`resultat
+Exactitude du modèle   : 81%
+« Personne n'est absent »: 78%
+Facture avec le modèle : 574 €
+Facture sans rien faire: 1386 €
+\`\`\`
+
+Les 91 % se sont envolés. Ce qui reste est modeste, vrai et utile. On retrouve les ordres de grandeur du module 2, et c’est rassurant.
+
+## Bien demander
+
+Un assistant est un excellent stagiaire : rapide, poli, et prêt à inventer pour vous faire plaisir. Donnez-lui un cadre.
+
+| Mauvaise demande | Bonne demande |
+| « Fais un modèle qui prévoit les absents » | « Voici mes colonnes et leur sens. La prévision se fait la veille à 18 heures. » |
+| « Améliore le score » | « Compare à une régression logistique et à la réponse paresseuse, en validation croisée » |
+| « C’est bon ? » | « Cherche trois raisons pour lesquelles ce résultat serait trop beau » |
+| « Corrige l’erreur » | « Explique d’abord la cause, puis propose une correction » |
+
+!retenir [La phrase magique] « Quelles colonnes de ce tableau ne seraient pas connues au moment de la prévision ? » Posez-la à chaque fois, à la machine comme aux humains.
+
+## Dix vérifications, toujours les mêmes
+
+1. La coupe est-elle faite **avant** tout calcul ?
+2. Une colonne connaît-elle la réponse ?
+3. Le temps est-il respecté ?
+4. Les identifiants sont-ils retirés ?
+5. Y a-t-il une référence ?
+6. La mesure correspond-elle à la décision ?
+7. Le test n’a-t-il servi qu’une fois ?
+8. Le résultat change-t-il beaucoup avec une autre graine ?
+9. Les erreurs sont-elles regardées une par une ?
+10. Suis-je capable d’expliquer chaque ligne ?
+
+La dixième est la vraie. **Vous signez.** « C’est l’IA qui l’a écrit » n’est pas une excuse, ni devant Philomène, ni devant un juge.
+
+!attention Ne collez pas de vraies données de clients dans un assistant public. Donnez les noms des colonnes et trois lignes inventées. Il n’a besoin de rien d’autre pour écrire du code.
+
+? Un assistant annonce 99 % d’exactitude du premier coup. Quelle réaction est la bonne ?
+~ Ouvrir une bouteille
++ Chercher la fuite
+~ Demander 100 %
+~ Changer d’assistant
+> Un résultat trop beau est un symptôme. Neuf fois sur dix, une colonne connaît la réponse.
+
+?! Voici la réponse d’un assistant : « J’ai rempli les kilomètres manquants par la moyenne de toute la colonne, puis j’ai séparé l’entraînement et le test, puis j’ai choisi les 5 meilleures colonnes selon leur lien avec le coût, sur tout le tableau. Erreur au test : 74 €. » Relevez les fautes et écrivez la consigne de correction.
+> Faute 1 : la moyenne est calculée avant la coupe, le test y a participé.
+> Faute 2 : les colonnes sont choisies avec les réponses du test. C’est la plus grave.
+> Faute 3 : aucune référence. 74 € contre combien ?
+> Faute possible : des kilomètres manquants ont un sens, ils signalent un car remorqué.
+> Consigne : « Mets l’imputation et le choix des colonnes dans un pipeline, ajoute un indicateur de valeur manquante, utilise une validation croisée, et compare au prix médian de chaque pièce. »
+
+!scene Maxence renvoie le code à l’assistant avec ses cinq remarques. « Vous avez tout à fait raison ! » répond la machine, enchantée. « C’est ce qui m’inquiète chez elle », dit Ursule. « Elle dit cela à tout le monde. »
+
+!retenir Un assistant écrit vite un code qui marche et une méthode qui triche. On cherche la fuite, le hasard choisi, le temps mélangé, la mauvaise mesure et la référence absente. On demande avec un cadre. Et l’on signe seulement ce que l’on sait expliquer.
+
+# Quand ne pas faire de modèle | 5
+
+Depuis l’essai, tout le monde veut son modèle. Ursule en voudrait un pour les gâteaux d’anniversaire. Séraphin, un pour savoir où sont ses clés. Philomène a demandé une liste. Elle en a rayé la moitié, avec un plaisir visible. Dire non est un métier.
+
+## Les six panneaux « stop »
+
+| Panneau | Exemple chez Escargot | À la place |
+| Une règle suffit | Prévenir quand l’assurance d’un car expire | Une date dans un agenda |
+| On sait déjà | Prévoir le prix d’un billet | Une grille de prix |
+| Trop peu d’exemples | Prévoir les accidents graves : trois en dix ans | L’avis des chauffeurs, un audit |
+| Le passé ne ressemble pas au futur | Prévoir une ligne qui n’existe pas encore | Un sondage, un essai d’un mois |
+| Rien ne changera | Prévoir la météo du mois prochain | Rien |
+| Une erreur serait inacceptable | Décider seul qu’un car peut rouler | Gontran, et un contrôle officiel |
+
+Le premier panneau est le plus fréquent. Beaucoup de « besoins d’IA » sont des rappels d’agenda déguisés.
+
+## La règle ou le modèle ?
+
+Pour choisir, on peut comparer. Voici une règle d’Ursule, écrite en une ligne, face au modèle du module 2.
+
+\`\`\`python
+import pandas as pd
+from sklearn.linear_model import LogisticRegression
+from sklearn.model_selection import train_test_split
+
+r = pd.read_csv("reservations.csv", sep=";")
+colonnes = ["delai", "places", "voyages", "absences", "paye", "sms"]
+X_train, X_test, y_train, y_test = train_test_split(
+    r[colonnes], r["absent"], test_size=0.25, random_state=0,
+    stratify=r["absent"])
+
+def facture(appel):
+    return 2 * appel.sum() + 14 * (~appel & (y_test == 1)).sum()
+
+regle = (X_test["paye"] == 0) & ((X_test["delai"] > 14)
+                                 | (X_test["absences"] > 0))
+modele = LogisticRegression(max_iter=1000).fit(X_train, y_train)
+liste = modele.predict_proba(X_test)[:, 1] >= 2 / 14
+print("Sans rien faire   :", 14 * y_test.sum(), "€")
+print("Règle d'Ursule    :", facture(regle), "€")
+print("Modèle            :", facture(liste), "€")
+\`\`\`
+
+\`\`\`resultat
+Sans rien faire   : 826 €
+Règle d'Ursule    : 430 €
+Modèle            : 390 €
+\`\`\`
+
+« Pas payé, et réservé depuis plus de deux semaines ou déjà absent. » Cette phrase tient sur un papier collé à l’écran. Elle fait **la plus grande partie du chemin**. Le modèle gagne encore un peu. Est-ce assez pour payer la surveillance, le portier et les mises à jour ? Chez Escargot, oui, tout juste. Pour une compagnie de deux cars, sûrement pas.
+
+!retenir [La bonne habitude] Commencez toujours par écrire la meilleure règle possible. Soit elle suffit, et vous avez fini. Soit elle devient la référence à battre.
+
+## Quand arrêter un modèle
+
+Débrancher est aussi une compétence. On arrête quand :
+
+- la référence fait aussi bien, trois mois de suite ;
+- la décision qu’il aidait n’existe plus ;
+- plus personne ne regarde ses réponses ;
+- l’entretien coûte plus que le gain.
+
+On garde alors la fiche, le journal et les données utiles, on efface le reste, et on écrit une ligne : ce qu’on a appris.
+
+## Dire non avec élégance
+
+« Non » ferme la porte. Voici de meilleures phrases.
+
+- « Que ferez-vous de différent quand vous aurez ce nombre ? »
+- « Essayons d’abord une règle, pendant deux semaines. »
+- « Avec trois cas en dix ans, je ne peux rien prévoir d’honnête. Mais je peux vous aider à noter les prochains. »
+- « La réponse est dans le tableur. Je vous montre ? »
+
+? Un hôtel veut un modèle pour savoir quand changer les piles des serrures. Une pile dure deux ans. Que proposer ?
+~ Une forêt aléatoire
+~ Un réseau profond
++ Noter la date de pose et changer après vingt-deux mois
+~ Attendre la panne
+> C’est une règle. Et la serrure signale souvent elle-même qu’elle faiblit.
+
+?! Classez ces cinq demandes : règle, modèle, ou rien. Justifiez en une phrase. a. « Prévenir un client dont le passeport expire avant l’excursion. » b. « Prévoir combien de sandwichs préparer. » c. « Savoir si un nouveau chauffeur aura un accident. » d. « Trouver les factures payées deux fois. » e. « Deviner l’humeur des clients. »
+> a. Règle : comparer deux dates.
+> b. Modèle simple : un historique existe, une action suit, une erreur ne blesse personne.
+> c. Rien : trop peu de cas, trop grave, et injuste pour la personne. On forme et on accompagne.
+> d. Règle d’abord : même fournisseur, même montant, dates proches. Puis une détection d’anomalies.
+> e. Rien : personne ne sait ce que l’on en ferait, et c’est intrusif.
+
+!scene Pour ses clés, Séraphin obtient un crochet, vissé par Gontran à côté de la porte. « Taux de réussite ? » demande Maxence. « Cent pour cent », répond Séraphin. « Quand j’y pense. »
+
+!retenir Une règle, un agenda ou une bonne question remplacent la moitié des modèles. On écrit d’abord la meilleure règle : elle suffit, ou elle devient la référence. Et l’on sait débrancher un modèle qui ne sert plus.
+
+# La méthode en huit étapes | 5
+
+Le jour de l’examen, du premier poste ou du premier client, vous aurez un tableau, une question floue et peu de temps. Pas de panique. Séraphin a une méthode pour chaque voyage : pneus, plein, passagers, portes. Toujours dans le même ordre. Voici la vôtre.
+
+## Les huit gestes
+
+%flux Toujours dans cet ordre : Décision > Cible et moment > Regarder > Couper > Référence > Modèle > Mesure et seuil > Conclure
+
+| Étape | Questions | Durée sur 3 heures |
+| 1. Décision | Qui fera quoi ? Quelle erreur coûte cher ? | 10 minutes |
+| 2. Cible et moment | Que prévoit-on ? Que sait-on à ce moment-là ? | 10 minutes |
+| 3. Regarder | Lignes, trous, bizarreries, doublons, dates | 20 minutes |
+| 4. Couper | Au hasard, dans le temps, par groupe ? | 5 minutes |
+| 5. Référence | Que vaut la réponse paresseuse ? | 10 minutes |
+| 6. Modèle | Une chaîne simple, puis une seconde | 45 minutes |
+| 7. Mesure et seuil | Erreur en unités, coûts, groupes | 30 minutes |
+| 8. Conclure | Une page : proposition, preuve, limite, suite | 40 minutes |
+
+Le total ne fait pas tout à fait trois heures : il faut relire. Notez la durée de l’étape 8. **La conclusion vaut autant que le modèle**, et c’est elle que l’on sacrifie toujours.
+
+## Le squelette
+
+Ce modèle de programme sert neuf fois sur dix. Recopiez-le, puis changez les noms.
+
+\`\`\`python
+import numpy as np
+import pandas as pd
+from sklearn.compose import make_column_transformer
+from sklearn.dummy import DummyClassifier
+from sklearn.impute import SimpleImputer
+from sklearn.linear_model import LogisticRegression
+from sklearn.model_selection import cross_val_score, train_test_split
+from sklearn.pipeline import make_pipeline
+from sklearn.preprocessing import OneHotEncoder, StandardScaler
+
+# 1 et 2. Décision, cible, colonnes connues à temps
+donnees = pd.read_csv("reservations.csv", sep=";")
+cible = "absent"
+mots = ["lieu", "canal"]
+nombres = ["prix", "delai", "places", "voyages", "absences", "paye", "sms"]
+# 3. Regarder
+print("Lignes :", len(donnees), " Trous :", donnees.isna().sum().sum(),
+      " Doublons :", donnees["numero"].duplicated().sum(),
+      " Oui :", f"{donnees[cible].mean():.0%}")
+# 4. Couper
+X_train, X_test, y_train, y_test = train_test_split(
+    donnees[mots + nombres], donnees[cible], test_size=0.25,
+    random_state=0, stratify=donnees[cible])
+# 5 et 6. Référence, puis modèle
+prepare = make_column_transformer(
+    (OneHotEncoder(handle_unknown="ignore"), mots),
+    (make_pipeline(SimpleImputer(strategy="median", add_indicator=True),
+                   StandardScaler()), nombres))
+for nom, m in (("Référence", DummyClassifier(strategy="prior")),
+               ("Logistique", LogisticRegression())):
+    n = cross_val_score(make_pipeline(prepare, m), X_train, y_train, cv=5,
+                        scoring="roc_auc")
+    print(f"{nom:11} AUC {n.mean():.2f}")
+\`\`\`
+
+\`\`\`resultat
+Lignes : 1200  Trous : 0  Doublons : 0  Oui : 20%
+Référence   AUC 0.50
+Logistique  AUC 0.85
+\`\`\`
+
+Il ne reste qu’à choisir le seuil, ouvrir l’enveloppe du test **une fois**, et écrire.
+
+## Si le temps manque
+
+| Il reste | Faites | Laissez |
+| 1 heure | Regarder, référence, une régression, conclusion | Le deuxième modèle |
+| 30 minutes | Référence, régression, un tableau des erreurs, conclusion | Les réglages |
+| 10 minutes | La conclusion, avec ce que vous avez | Tout le reste |
+
+Une copie avec une régression simple et une conclusion claire bat une copie avec quatre modèles et pas de conclusion.
+
+## Les phrases qui rapportent des points
+
+- « Cette colonne n’est pas connue au moment de la prévision, je la retire. »
+- « La réponse paresseuse donne déjà tant. »
+- « J’ai coupé dans le temps, car le modèle servira sur des mois futurs. »
+- « Une erreur de ce type coûte tant, l’autre tant. J’en déduis ce seuil. »
+- « L’écart entre les deux modèles est plus petit que leur variation. Je garde le plus simple. »
+- « Ce résultat a une limite, et voici comment je la vérifierais. »
+
+? Il vous reste vingt minutes. Votre modèle marche, vous n’avez pas conclu. Que faites-vous ?
+~ Un réglage de plus
+~ Un deuxième modèle
++ La conclusion, tout de suite
+~ De plus jolies couleurs
+> Personne ne lira votre code sans savoir à quoi il sert.
+
+?! En cinq minutes, sans ordinateur : une médiathèque veut prévoir quels livres empruntés seront rendus en retard. Déroulez les huit étapes en une ligne chacune.
+> 1. Envoyer un rappel aux bons lecteurs. Un rappel inutile agace un peu, un retard prive un autre lecteur.
+> 2. Cible : rendu en retard, oui ou non. Moment : trois jours avant la date.
+> 3. Regarder les prêts prolongés, les livres perdus, les fermetures.
+> 4. Couper dans le temps : les derniers mois pour le test.
+> 5. Référence : « ceux qui étaient en retard la dernière fois ».
+> 6. Régression logistique, puis un boosting.
+> 7. Précision parmi les cent rappels envoyés chaque jour.
+> 8. Un essai d’un mois, avec un groupe sans rappel ciblé.
+
+!scene Séraphin vérifie : pneus, plein, passagers, portes. « Et si tu en oublies un ? » demande Maxence. « Une fois, les passagers. » Il démarre. « Une très belle route. Très calme. »
+
+!retenir Décision, cible, regarder, couper, référence, modèle, mesure, conclusion. Toujours dans cet ordre. Le squelette est prêt, il suffit de changer les noms. Et l’on garde toujours du temps pour conclure.
+
+# Vingt erreurs | 5
+
+Dans un tiroir de l’atelier, Gontran garde les pièces cassées. « Chacune m’a appris quelque chose. » Maxence a commencé son tiroir à lui. Vingt pièces, bien rangées. Certaines lui ont coûté une nuit, d’autres un peu de fierté. Servez-vous.
+
+## Avant de commencer
+
+| Erreur | Ce qui arrive | Le bon geste |
+| 1. Partir de l’outil | Un beau modèle dont personne ne veut | Partir d’une décision |
+| 2. Cible mal choisie | On prévoit les appels au lieu des absents | Écrire la cible en une phrase |
+| 3. Oublier le moment | Une colonne n’arrive que le lendemain | Se demander « le sait-on la veille ? » |
+| 4. Pas de référence | On fête un score inutile | Calculer la réponse paresseuse |
+| 5. Pas de date d’arrêt | Le projet ne meurt jamais | L’écrire avant de commencer |
+
+## Dans les données
+
+| Erreur | Ce qui arrive | Le bon geste |
+| 6. Ne pas regarder | Des centimes au milieu des euros | Un tri, un dessin, dix lignes lues |
+| 7. Garder un identifiant | Il apprend des numéros par cœur | Le retirer |
+| 8. Jeter les lignes à trous | On perd les cars remorqués | Remplir, avec un indicateur |
+| 9. La fuite | Un score magnifique, puis plus rien | Traquer ce qui connaît la réponse |
+| 10. Le même client des deux côtés | L’examen est trop facile | Couper par groupe |
+
+## Pendant l’apprentissage
+
+| Erreur | Ce qui arrive | Le bon geste |
+| 11. Préparer avant de couper | Le test a déjà parlé | Tout mettre dans la chaîne |
+| 12. Couper le temps au hasard | On lit le journal de demain | Couper dans le temps |
+| 13. Régler sur le test | L’enveloppe est ouverte dix fois | Validation croisée |
+| 14. Oublier l’échelle | Les voisins ne voient que les grands nombres | \`StandardScaler\` |
+| 15. Croire un écart minuscule | On choisit au hasard | Regarder la variation |
+
+## Après
+
+| Erreur | Ce qui arrive | Le bon geste |
+| 16. L’exactitude sur des cas rares | 97 % sans rien trouver | Rappel, précision, coûts |
+| 17. Garder le seuil 0,5 | Ursule n’appelle presque personne | Le calculer avec les prix |
+| 18. Une moyenne pour tous | Un groupe est oublié | Mesurer par groupe |
+| 19. Confondre lien et cause | On supprime les parapluies pour éviter la pluie | Un essai avec un témoin |
+| 20. Ne pas surveiller | Il se périme en silence | Annoncé contre constaté, chaque mois |
+
+## Les trois plus chères
+
+Si vous ne deviez en retenir que trois, ce seraient celles-ci.
+
+1. **La fuite** (9). Elle rend tout le reste faux, et elle fait plaisir.
+2. **L’absence de référence** (4). Sans elle, on ne sait pas si l’on a travaillé pour rien.
+3. **Partir de l’outil** (1). C’est la plus fréquente, et la plus polie : personne n’ose le dire.
+
+?! Lisez ce récit et comptez les erreurs, avec leur numéro. « Nous voulions utiliser un réseau de neurones. Nous avons pris les 5 000 commandes de l’année, rempli les trous par la moyenne, puis séparé au hasard. Le numéro de commande était l’indice le plus important. Après avoir essayé trente réglages sur le test, nous avons obtenu 94 % d’exactitude. 6 % des commandes sont retournées. Le modèle est en service depuis un an. »
+> 1 : partir de l’outil.
+> 11 : remplir avant de couper.
+> 12 : couper au hasard une année de commandes.
+> 7 : garder le numéro. Il cache la date, d’où son importance.
+> 13 : régler sur le test, trente fois.
+> 16 et 4 : 94 % d’exactitude, c’est exactement « aucun retour ». Le modèle ne vaut rien, et personne n’a comparé.
+> 20 : en service depuis un an, sans un mot de surveillance.
+> Huit erreurs en six phrases. Et la dernière phrase est la plus triste.
+
+? Votre score passe de 0,80 à 0,97 après l’ajout d’une colonne. Quelle erreur du tiroir ouvrez-vous en premier ?
+~ La 5
+~ La 14
++ La 9, la fuite
+~ La 18
+> Une seule colonne donne rarement un tel saut honnêtement. On demande quand elle est connue.
+
+!scene Gontran ajoute une pièce au tiroir de Maxence : une vieille bougie. « Celle-là, c’est quoi ? — Une panne que j’ai cherchée trois jours. Elle n’était pas branchée. »
+
+!retenir Vingt erreurs, quatre tiroirs : avant, les données, pendant, après. Les trois plus chères sont la fuite, l’absence de référence et l’outil choisi avant la question. Relisez la liste avant de rendre un travail.
+
+# Neuf petits cas : données et mesures | 5
+
+Assez de théorie. Ursule a vidé le tiroir des demandes urgentes sur le comptoir. Neuf papiers, neuf petits problèmes. Lisez, cachez la réponse, écrivez la vôtre en trois lignes. Puis comparez.
+
+## Cas 1. Le score trop beau
+
+?! Un garage prévoit si une voiture passera le contrôle technique. Exactitude : 99 %. L’indice le plus fort s’appelle « date de contre-visite ». Que s’est-il passé ?
+> Une contre-visite n’existe que si la voiture a **échoué**. C’est une fuite.
+> On retire la colonne, et toutes celles qui sont remplies après le contrôle.
+> Le vrai score sera bien plus bas. Tant mieux : il sera vrai.
+
+## Cas 2. Les trous qui parlent
+
+?! Dans un fichier de prêts, le revenu manque pour 12 % des clients. Ces clients remboursent moins bien. Un collègue veut supprimer ces lignes. Votre réponse ?
+> Non. L’absence de réponse est une information.
+> On remplit par la médiane, et on ajoute une colonne « revenu non déclaré ».
+> On cherche aussi pourquoi il manque : un formulaire papier, une agence, une gêne ?
+> Et on vérifie que l’on ne pénalise pas injustement un groupe de personnes.
+
+## Cas 3. L’examen trop facile
+
+?! Une clinique vétérinaire a 4 000 photos de peau, pour 300 chiens. Le modèle atteint 96 % au test, et 70 % dans un autre cabinet. Expliquez et corrigez.
+> Le même chien a des photos dans l’entraînement et dans le test. Le modèle reconnaît le chien, pas la maladie.
+> On coupe **par animal** : toutes les photos d’un chien du même côté.
+> On ajoute aussi des photos d’autres cabinets, avec d’autres lampes et d’autres appareils.
+
+## Cas 4. Une moyenne qui cache
+
+?! Un modèle prévoit la durée des livraisons avec 6 minutes d’erreur en moyenne. Les clients du nord se plaignent. Que regarder ?
+> L’erreur par zone. Le nord peut avoir 19 minutes d’erreur et peu de livraisons, donc peu de poids dans la moyenne.
+> On regarde aussi le sens : toujours trop optimiste ?
+> Pistes : une colonne « zone », plus d’exemples au nord, ou une fourchette plus large pour ces clients.
+
+## Cas 5. Quelle erreur choisir ?
+
+?! Vous prévoyez les ventes d’une pharmacie. Un manque de vaccin est très grave, un petit surplus l’est peu. MAE, RMSE ou autre chose ?
+> Ni l’une ni l’autre : elles traitent le trop et le trop peu de la même façon.
+> On donne un prix à chaque sens, et on vise un niveau dépassé rarement, par exemple une fois sur vingt.
+> C’est la fourchette du module 4, dont on prend le bout haut.
+
+## Cas 6. Rare et grave
+
+?! Une machine tombe en panne 8 fois sur 2 000 jours. Un modèle annonce 99,6 % d’exactitude. Le chef est ravi. Calculez ce que ferait la réponse paresseuse, et proposez une mesure.
+> « Jamais de panne » : 1 992 sur 2 000, soit 99,6 %. Exactement pareil.
+> On regarde le rappel, donc combien des 8 pannes sont annoncées, et le nombre d’alertes pour y arriver.
+> Avec 8 pannes, tout reste fragile. On ajoute des machines semblables, ou l’on passe à la détection d’anomalies.
+
+## Cas 7. Deux colonnes jumelles
+
+?! Une régression prévoit le loyer avec la surface en mètres carrés et le nombre de pièces. Le poids du nombre de pièces est négatif : une pièce de plus ferait baisser le loyer. Absurde ?
+> Pas forcément. Les deux colonnes disent presque la même chose.
+> Le poids se lit « **à surface égale** » : à 60 m², quatre pièces minuscules valent moins que deux belles.
+> Si les poids changent beaucoup d’un tirage à l’autre, on freine avec Ridge ou l’on garde une seule colonne.
+
+## Cas 8. Des mots par centaines
+
+?! La colonne « code postal » a 480 valeurs, dont beaucoup ne sont vues qu’une ou deux fois. Donnez deux façons de l’utiliser, et un danger.
+> Regrouper par région, ou garder les plus fréquents et ranger le reste dans « autre ».
+> Ou remplacer par la moyenne de la cible, calculée **en validation croisée** et rapprochée de la moyenne générale.
+> Danger : le code postal peut représenter l’origine ou la richesse d’un quartier. On mesure les écarts entre groupes.
+
+## Cas 9. Combien de données ?
+
+?! Une courbe d’apprentissage montre une erreur de validation qui descend encore entre 800 et 1 000 lignes. L’erreur d’entraînement est très basse. Faut-il un modèle plus compliqué ou plus de données ?
+> Plus de données : la courbe descend encore, et l’écart avec l’entraînement montre que le modèle apprend par cœur.
+> En attendant, on le freine : arbres plus petits, moins de colonnes.
+> Un modèle plus compliqué aggraverait les choses.
+
+!scene Ursule range les neuf papiers dans une boîte à biscuits. Sur le couvercle, elle écrit : « Résolu ». Klaxon s’assoit devant, plein d’espoir.
+
+!retenir Devant un cas, trois réflexes : qui connaissait la réponse, comment a-t-on coupé, à quoi compare-t-on ? Avec ces trois questions, vous réglez déjà la moitié des problèmes de cette page.
+
+# Neuf petits cas : modèles et décisions | 5
+
+La boîte à biscuits s’est remplie de nouveau. Cette fois, ce sont des décisions : garder, jeter, attendre, essayer. Il n’y a pas toujours une seule bonne réponse. Il y a toujours une bonne raison.
+
+## Cas 10. Le vainqueur d’un cheveu
+
+?! Validation croisée : forêt 0,842 ± 0,020 ; boosting 0,846 ± 0,025 ; régression logistique 0,839 ± 0,018. Lequel choisissez-vous ?
+> Les écarts sont bien plus petits que les variations. Aucun n’est vraiment devant.
+> On prend la régression logistique : simple, rapide, et facile à expliquer.
+> On changera d’avis si, un jour, un écart solide apparaît.
+
+## Cas 11. Le seuil du médecin
+
+?! Un test repère une maladie. Oublier un malade est estimé 50 fois plus grave que d’inquiéter un bien portant. Quel seuil ? Que dites-vous au médecin ?
+> Seuil : 1 / (1 + 50), soit environ 2 %.
+> Au-dessus de 2 % de risque, on propose un second examen, pas un traitement.
+> Il y aura beaucoup de fausses alertes. On l’annonce avant, et on vérifie que les probabilités sont honnêtes à ce niveau très bas.
+
+## Cas 12. Des groupes trop parfaits
+
+?! Un consultant présente cinq familles de clients, avec des noms charmants. Vous refaites le calcul avec une autre graine : quatre familles sur cinq ont changé. Que lui demandez-vous ?
+> Les colonnes étaient-elles à la même échelle ? Comment a-t-il choisi cinq ?
+> Quel est le score de silhouette ? S’il est proche de zéro, il n’y a pas de vraies familles.
+> Que ferait-on de différent pour chaque groupe ? Si la réponse est « rien », les noms charmants ne servent à rien.
+
+## Cas 13. La courbe qui s’emballe
+
+?! Une série de ventes monte de 3 % par mois depuis deux ans. Un modèle prévoit donc 40 % de plus l’an prochain. Le directeur veut louer un entrepôt. Votre conseil ?
+> 1,03 multiplié douze fois donne bien 1,43. Le calcul est juste, l’idée ne l’est pas forcément.
+> Aucune croissance ne dure toujours. On donne une fourchette, qui s’élargit avec le temps.
+> On propose une décision souple : un bail court, avec une option.
+
+## Cas 14. Le lien et la cause
+
+?! Les clients qui utilisent l’application achètent deux fois plus. Le service commercial veut forcer tout le monde à l’installer. Que répondre ?
+> Les bons clients installent plus volontiers l’application. Elle n’est peut-être pas la cause.
+> Il faut un essai : la proposer à la moitié des clients, tirés au sort, et comparer les achats des deux groupes entiers.
+> En attendant, on ne force personne.
+
+## Cas 15. Le modèle et l’expert
+
+?! Pour estimer des tableaux anciens, une experte se trompe de 18 % et un modèle de 17 %. Que proposez-vous ?
+> On regarde s’ils se trompent **sur les mêmes** tableaux.
+> Sinon, on fait la moyenne des deux avis : elle est souvent meilleure que chacun.
+> Quand ils ne sont pas d’accord, on y consacre du temps. Ce sont les cas intéressants.
+
+## Cas 16. Plus rien ne marche
+
+?! Depuis lundi, un modèle de prix annonce des montants cent fois trop petits. Personne ne l’a modifié. Où cherchez-vous ?
+> Lundi, c’est soudain : on pense à un tuyau, pas à une dérive.
+> Une colonne est sans doute passée des centimes aux euros, ou la virgule est lue autrement.
+> On débranche, on applique la règle de secours, on corrige, et on ajoute une ligne au portier.
+
+## Cas 17. La recommandation qui tourne en rond
+
+?! Un site de recettes propose toujours les mêmes vingt plats. Les clics sont bons. Où est le problème ?
+> On ne clique que sur ce qui est montré. Les autres recettes n’ont aucune chance d’être aimées.
+> Le modèle se nourrit de ses propres choix.
+> On réserve une ou deux places à des plats moins connus, choisis avec un peu de hasard, et l’on mesure à long terme : les gens reviennent-ils ?
+
+## Cas 18. La demande impossible
+
+?! « Je veux 100 % de détection, et aucune fausse alerte. » Le chef de la sécurité est sérieux. Répondez-lui, avec respect.
+> On lui montre la courbe : à gauche peu d’alertes et beaucoup d’oublis, à droite l’inverse.
+> On lui demande combien d’alertes par jour son équipe peut vérifier, et ce que coûte un oubli.
+> On choisit ensemble le point. Et l’on écrit que le risque n’est pas nul, pour que personne ne l’oublie.
+
+!scene « Dix-huit sur dix-huit », annonce Maxence. Ursule relit ses réponses. « Dix-sept. Au numéro 15, tu as oublié de demander à la dame ce qu’**elle** en pense. »
+
+!retenir À égalité, le plus simple. Un seuil vient d’un prix. Une panne soudaine est un tuyau, une panne lente est une dérive. Un lien n’est pas une cause. Et quand un modèle et une personne se contredisent, on a tout à gagner à les écouter tous les deux.
+
+# Premier sujet : Le Mur du Fond | 5
+
+Voici un sujet complet, comme en fin de formation. Prévoyez **trois heures**. Éloignez le téléphone, prenez un crayon et un verre d’eau. L’entreprise n’existe pas. Ses problèmes, si.
+
+%base
+# python
+%prepare
+import random, math
+random.seed(61)
+def ecrire(nom, titre, lignes):
+    with open(nom, "w", encoding="utf-8") as f:
+        f.write(titre + "\\n")
+        for l in lignes: f.write(";".join("" if x is None else str(x) for x in l) + "\\n")
+def borne(x, a, b): return max(a, min(b, x))
+a = []
+for i in range(1500):
+    formule = random.choices(["mensuel", "annuel"], [6, 4])[0]; age = random.choice([random.randint(12, 17), random.randint(18, 35), random.randint(18, 35), random.randint(36, 68)])
+    mois = round(borne(random.expovariate(1 / 16), 1, 90)); web = random.random() < .3
+    visites = round(borne(random.gauss(17 if age < 36 else 11, 8), 0, 60)); ami = int(random.random() < .45); cours = int(random.random() < .3)
+    dist = round(borne(random.expovariate(1 / 7), .3, 45), 1); retard = int(random.random() < .1)
+    z = -.75 - .13 * (visites - 14) + (1.0 if formule == "mensuel" else 0) - .7 * ami - .5 * cours + .055 * (dist - 7) + .9 * retard - .02 * mois + (.55 if web else 0) + (-.9 if age > 35 else 0) + random.gauss(0, .5) - .9
+    parti = int(random.random() < 1 / (1 + math.exp(-z)))
+    casier = int(random.random() < (.62 if parti else .03))
+    a.append([9000 + i * 3 + random.randint(0, 2), age, formule, mois, visites, ami, cours, None if web else dist, retard, casier, parti])
+for k in (211, 640, 1032): a[k][4] = a[k][4] * 100 + 1200
+ecrire("abonnes.csv", "numero;age;formule;mois;visites;ami;cours;distance;retard;casier_rendu;parti", a)
+b = []
+for i in range(400):
+    offre = i % 2; risque = random.random()
+    b.append([i + 1, "séance offerte" if offre else "rien", int(random.random() < (.27 if offre else .42))])
+random.shuffle(b)
+ecrire("essai.csv", "ligne;groupe;parti", [[i + 1] + l[1:] for i, l in enumerate(b)])
+%fin
+
+## La situation
+
+Le Mur du Fond est une salle d’escalade de 1 500 abonnés. Mme Piton l’a fondée, et elle grimpe encore, à soixante et un ans, sans regarder en bas. Au printemps, quand il fait beau dehors, un abonné sur cinq s’en va en deux mois. Pour en retenir, elle veut offrir une **séance avec un moniteur** à ceux qui risquent de partir dans les deux mois. « Mais pas à tout le monde. Je ne suis pas la reine d’Angleterre. »
+
+= Attrition : Départ de clients au fil du temps. On parle aussi de taux de départ, ou de « churn » en anglais.
+
+## Les fichiers
+
+| Fichier | Une ligne représente | Colonnes |
+| \`abonnes.csv\` | Un abonné, photographié il y a deux mois | numero, age, formule, mois, visites, ami, cours, distance, retard, casier_rendu, parti |
+| \`essai.csv\` | Un abonné de l’essai de cet automne | ligne, groupe, parti |
+
+Quelques précisions. \`mois\` : ancienneté. \`visites\` : nombre d’entrées du dernier trimestre. \`ami\` : inscrit avec un ami. \`distance\` : kilomètres jusqu’au domicile, demandés au comptoir. \`retard\` : a déjà payé en retard. \`parti\` : 1 si la personne a quitté la salle dans les deux mois.
+
+\`\`\`python
+import pandas as pd
+
+abonnes = pd.read_csv("abonnes.csv", sep=";")
+print(abonnes.shape, f"{abonnes['parti'].mean():.0%} de départs")
+print(abonnes.head(3).T.to_string(header=False))
+\`\`\`
+
+\`\`\`resultat
+(1500, 11) 20% de départs
+numero           9000     9004     9008
+age                28       22       59
+formule       mensuel  mensuel  mensuel
+mois               26       38        1
+visites            15       22       28
+ami                 0        1        1
+cours               0        0        1
+distance          NaN     12.0      3.0
+retard              1        0        1
+casier_rendu        1        0        0
+parti               1        0        0
+\`\`\`
+
+## Les prix
+
+| Élément | Prix |
+| Une séance offerte | 6 € |
+| Un abonné qui part | 90 € de marge perdue |
+| Effet espéré de la séance | Elle retient 3 personnes sur 10 parmi celles qui allaient partir |
+
+## Le travail demandé
+
+| N° | Question | Points |
+| 1 | Écrivez la fiche de départ : décision, cible, moment, mesure, limite | 2 |
+| 2 | Examinez \`abonnes.csv\`. Listez les défauts et les colonnes à écarter, avec une preuve | 4 |
+| 3 | Comparez en validation croisée une référence, une régression logistique et un boosting | 4 |
+| 4 | Calculez le seuil avec les prix, puis le gain sur le test | 4 |
+| 5 | Le modèle trouve-t-il aussi bien les départs à tous les âges ? | 2 |
+| 6 | \`essai.csv\` : la séance retient-elle vraiment ? Que devient le seuil ? | 2 |
+| 7 | Une note de huit lignes au plus pour Mme Piton | 2 |
+
+## Les règles du jeu
+
+- Test : un quart des abonnés, \`random_state=0\`, avec \`stratify\`.
+- Tranches d’âge : moins de 18 ans, 18 à 35 ans, plus de 35 ans.
+- Dans l’essai, 400 abonnés jugés à risque ont été tirés au sort en deux groupes. Un seul a reçu la séance.
+
+!attention Une colonne va vous donner un score magnifique. Méfiez-vous des cadeaux.
+
+## Quelques conseils
+
+1. Lisez les sept questions avant d’ouvrir Python.
+2. Pour chaque colonne, demandez : « Mme Piton le sait-elle **avant** le départ ? »
+3. Ne supprimez aucune ligne sans dire pourquoi.
+4. Gardez vingt minutes pour la question 7.
+
+? Pour la question 4, on offre la séance quand :
+~ le risque dépasse 50 %
++ le risque, multiplié par ce que la séance peut sauver, dépasse 6 €
+~ l’abonné est sympathique
+~ le risque dépasse la moyenne
+> La séance ne sauve pas tout le monde. Ce détail change le seuil.
+
+?! Échauffement : combien de personnes n’ont pas indiqué leur distance ? Partent-elles plus que les autres ?
+> \`\`\`python
+> sans = abonnes["distance"].isna()
+> print("Sans distance :", sans.sum())
+> print(abonnes.groupby(sans)["parti"].mean().round(2).to_string())
+> \`\`\`
+> \`\`\`resultat
+> Sans distance : 468
+> distance
+> False    0.17
+> True     0.25
+> \`\`\`
+> Elles partent plus. Le vide a un sens : ce sont sans doute les inscrits par internet, qui n’ont parlé à personne au comptoir.
+
+!scene « Et si votre machine se trompe ? » demande Mme Piton, suspendue à quatre mètres. « Vous aurez offert une séance pour rien. — C’est tout ? — C’est tout. » Elle lâche une main, pour réfléchir.
+
+!retenir On lit tout, on chasse la colonne trop belle, on garde les trous qui parlent, on calcule le seuil avec les prix. Et l’on garde du temps pour la note. Le corrigé est au chapitre suivant.
+
+# Premier sujet : le corrigé | 5
+
+Vous avez cherché ? Alors comparez. Votre code peut être différent. Ce qui compte, c’est le **raisonnement**, et des nombres proches des nôtres.
+
+## Question 1. La fiche de départ
+
+| Ligne | Réponse |
+| Décision | Offrir, ou non, une séance avec un moniteur |
+| Cible | Quitter la salle dans les deux mois : oui ou non |
+| Moment | Aujourd’hui, avec ce que l’on sait aujourd’hui |
+| Mesure | Euros gagnés : départs évités moins séances offertes |
+| Limite | On offre, on ne punit pas. Aucun abonnement refusé ou augmenté |
+
+Un point pour une cible précise, avec sa durée. Un point pour la décision et la limite.
+
+## Question 2. Regarder et écarter
+
+\`\`\`python
+import numpy as np
+import pandas as pd
+
+abonnes = pd.read_csv("abonnes.csv", sep=";")
+print("Doublons :", abonnes["numero"].duplicated().sum())
+print("Vides :", {c: int(n) for c, n in abonnes.isna().sum().items() if n})
+print("Visites les plus hautes :", abonnes["visites"].nlargest(5).tolist())
+print(abonnes.groupby("casier_rendu")["parti"].agg(["size", "mean"]).round(2))
+\`\`\`
+
+\`\`\`resultat
+Doublons : 0
+Vides : {'distance': 468}
+Visites les plus hautes : [3200, 2300, 2200, 48, 43]
+              size  mean
+casier_rendu
+0             1278  0.08
+1              222  0.86
+\`\`\`
+
+| Trouvé | Preuve | Décision |
+| \`visites\` impossibles | Trois valeurs au-dessus de 1 000 en trois mois | On les vide, puis on remplit |
+| \`distance\` vide | Près d’un tiers, et ces abonnés partent plus | On remplit, **avec un indicateur** |
+| \`casier_rendu\` | 86 % de départs contre 8 % | **Fuite** : on rend son casier parce qu’on part |
+| \`numero\` | Un identifiant | On l’écarte |
+
+La fuite est subtile : trois personnes sur cent rendent leur casier sans partir. Ce n’est pas la réponse exacte, mais presque. La bonne question n’est pas « est-ce lié ? », mais « le saurais-je **deux mois avant** ? »
+
+\`\`\`python
+abonnes.loc[abonnes["visites"] > 100, "visites"] = np.nan
+mots = ["formule"]
+nombres = ["age", "mois", "visites", "ami", "cours", "distance", "retard"]
+\`\`\`
+
+## Question 3. Le tournoi
+
+\`\`\`python
+from sklearn.compose import make_column_transformer
+from sklearn.dummy import DummyClassifier
+from sklearn.ensemble import HistGradientBoostingClassifier
+from sklearn.impute import SimpleImputer
+from sklearn.linear_model import LogisticRegression
+from sklearn.model_selection import cross_val_score, train_test_split
+from sklearn.pipeline import make_pipeline
+from sklearn.preprocessing import OneHotEncoder, StandardScaler
+
+X_train, X_test, y_train, y_test = train_test_split(
+    abonnes.drop(columns="parti"), abonnes["parti"], test_size=0.25,
+    random_state=0, stratify=abonnes["parti"])
+
+def chaine(modele, colonnes=nombres):
+    return make_pipeline(make_column_transformer(
+        (OneHotEncoder(drop="if_binary"), mots),
+        (make_pipeline(SimpleImputer(strategy="median", add_indicator=True),
+                       StandardScaler()), colonnes)), modele)
+
+boosting = HistGradientBoostingClassifier(
+    max_leaf_nodes=6, learning_rate=0.05, max_iter=80, random_state=0)
+for nom, m in (("Référence", chaine(DummyClassifier(strategy="prior"))),
+               ("Logistique", chaine(LogisticRegression())),
+               ("Boosting", chaine(boosting)),
+               ("Avec la fuite", chaine(LogisticRegression(),
+                                        nombres + ["casier_rendu"]))):
+    n = cross_val_score(m, X_train, y_train, cv=5, scoring="roc_auc")
+    print(f"{nom:13} AUC {n.mean():.2f}, écart {n.std():.2f}")
+\`\`\`
+
+\`\`\`resultat
+Référence     AUC 0.50, écart 0.00
+Logistique    AUC 0.78, écart 0.03
+Boosting      AUC 0.77, écart 0.05
+Avec la fuite AUC 0.90, écart 0.02
+\`\`\`
+
+La régression et le boosting se tiennent. On garde la régression : elle s’explique. La dernière ligne n’est là que pour montrer le mirage. Une copie qui annonce fièrement 0,90 perd les points des questions 2 **et** 3.
+
+\`\`\`python
+final = chaine(LogisticRegression()).fit(X_train, y_train)
+noms = final[0].get_feature_names_out()
+poids = pd.Series(final[-1].coef_[0], [n.split("__")[-1] for n in noms])
+print(poids.sort_values(key=abs, ascending=False).round(2).head(5).to_string())
+\`\`\`
+
+\`\`\`resultat
+visites                     -1.06
+formule_mensuel              0.78
+distance                     0.36
+missingindicator_distance    0.33
+age                         -0.28
+\`\`\`
+
+Venir souvent retient. Un abonnement au mois et une grande distance font partir. L’avant-dernière ligne vous dit que ne pas avoir donné sa distance compte autant que d’habiter loin.
+
+## Question 4. Le seuil
+
+Offrir coûte 6 €. Cela rapporte le risque multiplié par 0,3, multiplié par 90 €. On offre quand :
+
+risque × 27 > 6, donc **risque > 22 %**.
+
+\`\`\`python
+def gain(offre, vrai, effet=0.3):
+    return effet * 90 * (offre & (vrai == 1)).sum() - 6 * offre.sum()
+
+risque = final.predict_proba(X_test)[:, 1]
+for nom, offre in (("À personne", risque > 1), ("À tous", risque >= 0),
+                   ("Seuil 0,50", risque >= 0.5),
+                   ("Seuil 0,22", risque >= 6 / 27)):
+    print(f"{nom:10} : {offre.sum():3} séances, gain {gain(offre, y_test):5.0f} €")
+\`\`\`
+
+\`\`\`resultat
+À personne :   0 séances, gain     0 €
+À tous     : 375 séances, gain  -252 €
+Seuil 0,50 :  25 séances, gain   228 €
+Seuil 0,22 : 116 séances, gain   519 €
+\`\`\`
+
+Offrir à tout le monde **fait perdre de l’argent**. Le seuil par défaut gagne un peu. Le seuil calculé fait plus du double. Deux points pour le raisonnement, deux pour le calcul. L’erreur habituelle : oublier que la séance ne retient que trois personnes sur dix, et trouver un seuil de 7 %.
+
+## Question 5. Tous les âges
+
+\`\`\`python
+essai_age = pd.DataFrame({
+    "age": pd.cut(X_test["age"], [0, 17, 35, 99],
+                  labels=["moins de 18", "18 à 35", "plus de 35"]),
+    "trouve": risque >= 6 / 27, "parti": y_test})
+partis = essai_age[essai_age["parti"] == 1]
+print(partis.groupby("age", observed=True)["trouve"].agg(["size", "mean"])
+      .set_axis(["partis", "trouvés"], axis=1).round(2))
+\`\`\`
+
+\`\`\`resultat
+             partis  trouvés
+age
+moins de 18      20     0.75
+18 à 35          36     0.47
+plus de 35       18     0.72
+\`\`\`
+
+Les départs des 18 à 35 ans sont **moins bien repérés** : un sur deux environ, contre trois sur quatre pour les autres. Les effectifs sont petits, de 18 à 36 personnes. On le signale, on ne le crie pas. Piste : pour eux, d’autres raisons comptent peut-être, comme un déménagement ou la fin des études. On pourrait ajouter une colonne « étudiant », si les gens acceptent de la donner.
+
+## Question 6. L’essai
+
+\`\`\`python
+essai = pd.read_csv("essai.csv", sep=";")
+print(essai.groupby("groupe")["parti"].agg(["size", "mean"]).round(3))
+rien = essai.loc[essai["groupe"] == "rien", "parti"].to_numpy()
+seance = essai.loc[essai["groupe"] != "rien", "parti"].to_numpy()
+h = np.random.default_rng(0)
+ecarts = [h.choice(rien, 200).mean() - h.choice(seance, 200).mean()
+          for _ in range(2000)]
+print("Écart, de", np.quantile(ecarts, [0.05, 0.95]).round(2))
+effet = 1 - seance.mean() / rien.mean()
+print(f"Part des départs évités : {effet:.0%}")
+print(f"Nouveau seuil : {6 / (effet * 90):.0%}")
+\`\`\`
+
+\`\`\`resultat
+                size  mean
+groupe
+rien             200  0.38
+séance offerte   200  0.23
+Écart, de [0.08 0.23]
+Part des départs évités : 41%
+Nouveau seuil : 16%
+\`\`\`
+
+Les groupes ont été tirés au sort : l’écart vient donc de la séance, pas des personnes. Elle évite environ quatre départs sur dix, un peu mieux qu’espéré. Le seuil descend, et l’on peut offrir la séance à plus de monde. Une bonne copie ajoute : par prudence, on peut garder 22 %, car la fourchette est large.
+
+## Question 7. La note
+
+!exemple [Note à Mme Piton] « Je propose d’offrir une séance aux abonnés dont le risque de départ dépasse 22 %, soit un sur trois environ.
+! Sur 375 abonnés de contrôle, cela rapporte environ 500 €, contre une perte de 250 € environ si l’on offre à tous.
+! L’essai de l’automne montre que la séance évite près de quatre départs sur dix.
+! Les signaux principaux : peu de visites, un abonnement au mois, une grande distance.
+! Limite : nous repérons moins bien les départs des 18 à 35 ans. Le moniteur garde le droit d’inviter qui il veut.
+! J’ai besoin de votre accord, et d’une heure par mois pour comparer départs annoncés et constatés. »
+
+## Le barème en un coup d’œil
+
+| Ce qui fait gagner | Ce qui fait perdre |
+| Voir la fuite et l’expliquer | Annoncer 0,90 avec fierté |
+| Garder les distances vides, avec un indicateur | Supprimer un tiers des abonnés |
+| Un seuil qui tient compte de l’effet | Le seuil 0,5 |
+| Une note sans mot technique | Une note avec « AUC » |
+
+?! Un élève a rempli les visites impossibles en les divisant par 100. Est-ce acceptable ?
+> Cela se discute. Une valeur comme 3 200 divisée par 100 donne 32 : plausible.
+> Mais rien ne prouve que l’erreur soit une virgule. Vider est plus prudent.
+> Trois lignes sur 1 500 : le résultat change à peine. Ce qui compte, c’est de l’avoir **dit**.
+
+? Pourquoi le seuil baisse-t-il quand la séance est plus efficace ?
+~ Parce que le modèle est meilleur
++ Parce que chaque séance rapporte plus, on peut l’offrir à des risques plus faibles
+~ Parce qu’elle coûte moins cher
+~ Il ne baisse pas
+> Seuil = coût divisé par ce que l’action peut sauver. Si le bas de la fraction grandit, le seuil descend.
+
+!scene Mme Piton lit la note, accrochée à une seule prise. « Trente-quatre pour cent de risque, celui-là ? Il s’appelle comment ? — Je ne sais pas, on a retiré les noms. » Elle sourit. « Alors envoyez-lui la séance. Et dites-moi son nom. Je la donnerai moi-même. »
+
+!retenir Une colonne trop belle, des vides qui parlent, un seuil qui compte l’effet de l’action, une mesure par groupe, un essai tiré au sort. Ce sont les cinq pièges de presque tous les sujets de classement.
+
+# Second sujet : le Parc des Loutres | 5
+
+Trois heures, à nouveau. Cette fois, le temps passe, et il faut le suivre. Un conseil : regardez longtemps la courbe avant d’écrire une ligne.
+
+%base
+# python
+%prepare
+import random, math
+from datetime import date, timedelta
+random.seed(88)
+def ecrire(nom, titre, lignes):
+    with open(nom, "w", encoding="utf-8") as f:
+        f.write(titre + "\\n")
+        for l in lignes: f.write(";".join("" if x is None else str(x) for x in l) + "\\n")
+def borne(x, a, b): return max(a, min(b, x))
+def conge(d):
+    m = d.month, d.day
+    return int((4, 5) <= m <= (4, 20) or (7, 16) <= m <= (9, 14) or (11, 1) <= m <= (11, 9) or m >= (12, 20) or m <= (1, 4) or (2, 15) <= m <= (2, 23))
+semaine = [.62, .60, .95, .62, .75, 1.55, 1.75]
+def jour(d, k, effet=1):
+    an = math.cos(2 * math.pi * (d.timetuple().tm_yday - 200) / 365)
+    temp = round(11 + 9.5 * an + random.gauss(0, 3.2)); pluie = random.random() < .33; fete = int(random.random() < .035)
+    v = 260 * math.exp(.75 * an + .00021 * k) * semaine[d.weekday()]
+    if conge(d): v *= 1.75 if d.weekday() < 5 else 1.12
+    v *= (.55 if pluie else 1) * math.exp(.018 * (temp - 11 - 9.5 * an)) * (1.6 if fete else 1) * math.exp(random.gauss(0, .13)) * effet
+    return [d, temp, int(pluie), conge(d), fete, round(v)]
+l = [jour(date(2025, 1, 1) + timedelta(k), k) for k in range(699)]
+for k in (97, 98, 99, 402): l[k][5] = 0
+ecrire("visiteurs.csv", "jour;temperature;pluie;vacances;fete;visiteurs", l)
+ecrire("decembre.csv", "jour;temperature;pluie;vacances;fete;visiteurs", [jour(date(2026, 12, 1) + timedelta(k), 699 + k, .78) for k in range(27)])
+%fin
+
+## La situation
+
+M. Moustache dirige un petit parc animalier, dont les vedettes sont onze loutres très bruyantes. Églantine y fait les plannings. Certains jours, douze guides s’ennuient. D’autres, trois guides courent partout, et une loutre a volé un téléphone. Elle voudrait connaître le nombre de visiteurs **une semaine à l’avance**, avec une marge.
+
+## Les fichiers
+
+| Fichier | Contenu |
+| \`visiteurs.csv\` | Un jour par ligne, du 1er janvier 2025 au 30 novembre 2026 |
+| \`decembre.csv\` | Les 27 premiers jours de décembre 2026, mêmes colonnes |
+
+Les colonnes : \`jour\`, \`temperature\` et \`pluie\` (la météo **annoncée**), \`vacances\`, \`fete\` (une animation spéciale, prévue de longue date) et \`visiteurs\`.
+
+\`\`\`python
+import pandas as pd
+
+parc = pd.read_csv("visiteurs.csv", sep=";", parse_dates=["jour"])
+print(parc.head(4).to_string(index=False))
+print("Jours :", len(parc), " Visiteurs par jour :",
+      round(parc["visiteurs"].mean()))
+\`\`\`
+
+\`\`\`resultat
+      jour  temperature  pluie  vacances  fete  visiteurs
+2025-01-01            0      0         1     0        214
+2025-01-02           -3      0         1     0        121
+2025-01-03            8      1         1     0        137
+2025-01-04            3      0         1     0        251
+Jours : 699  Visiteurs par jour : 329
+\`\`\`
+
+## Le travail demandé
+
+| N° | Question | Points |
+| 1 | Regardez la série. Dessinez-la, décrivez-la, trouvez les jours anormaux | 3 |
+| 2 | Coupez au 1er septembre 2026. Calculez deux références | 3 |
+| 3 | Construisez un modèle, une idée après l’autre, et mesurez chaque pas | 5 |
+| 4 | Traduisez en français l’effet de la pluie, d’une fête, et la croissance par an | 2 |
+| 5 | Donnez une fourchette et le planning du 2 au 8 novembre. Il faut un guide pour 60 visiteurs | 3 |
+| 6 | Le modèle tient-il parole en décembre ? Que faites-vous ? | 2 |
+| 7 | Une note de huit lignes au plus pour M. Moustache | 2 |
+
+## Ce que dit Églantine
+
+- « En avril 2025, nous avons fermé trois jours : la tempête. Et un jour en février 2026, pour une fuite d’eau. »
+- « Pendant les vacances, la semaine se remplit. Le week-end, à peine. »
+- « Un guide de trop coûte 110 €. Un guide qui manque, c’est la pagaille, et le téléphone d’un client dans la rivière. »
+- « Une patinoire a ouvert à côté, fin novembre. Je dis cela, je ne dis rien. »
+
+!attention Écoutez Églantine. Trois de ses phrases valent des points.
+
+## Quelques conseils
+
+1. Les saisons du parc sont sur l’**année**. Un cosinus et un sinus du jour de l’année font très bien l’affaire, comme au module 3.
+2. Les effets se multiplient. Pensez au logarithme. Et le logarithme de zéro n’existe pas.
+3. Pour la fourchette, il faut des erreurs sur des jours **que le modèle n’a pas appris**.
+
+? Pour prévoir une semaine à l’avance, quelle colonne est interdite ?
+~ Les vacances
+~ La météo annoncée
++ Le nombre de visiteurs de la veille
+~ Le jour de la semaine
+> Sept jours avant, la veille n’a pas encore eu lieu. La météo annoncée, elle, existe, mais elle est moins sûre à sept jours qu’à deux : cela mérite une phrase dans la note.
+
+?! Échauffement : quel est le jour de la semaine le plus calme, et le plus chargé, hors vacances ?
+> \`\`\`python
+> hors = parc[(parc["vacances"] == 0) & (parc["visiteurs"] > 0)]
+> m = hors.groupby(hors["jour"].dt.dayofweek)["visiteurs"].mean().round()
+> m.index = ["lun", "mar", "mer", "jeu", "ven", "sam", "dim"]
+> print(m.astype(int).to_string())
+> \`\`\`
+> \`\`\`resultat
+> lun    171
+> mar    159
+> mer    247
+> jeu    147
+> ven    199
+> sam    416
+> dim    485
+> \`\`\`
+> Le dimanche est le plus chargé, le jeudi le plus calme. Lundi et mardi ne valent guère mieux. Le mercredi se réveille : les enfants.
+
+!scene M. Moustache montre les bassins. « Celle-ci, c’est Capucine. Elle vole les téléphones. — Et elle les rend ? — Elle les range. » Au fond de l’eau, on aperçoit une rangée bien droite.
+
+!retenir On regarde la courbe, on écoute la personne qui fait les plannings, on coupe dans le temps, on ajoute une idée à la fois. La fourchette servira plus que la prévision. Le corrigé suit.
+
+# Second sujet : le corrigé | 5
+
+Reprenez votre copie. Comptez vos points sans pitié, puis avec un peu de pitié. Voici une solution possible.
+
+## Question 1. Regarder
+
+\`\`\`python
+import matplotlib.pyplot as plt
+import numpy as np
+import pandas as pd
+
+parc = pd.read_csv("visiteurs.csv", sep=";", parse_dates=["jour"])
+print(parc[parc["visiteurs"] == 0].to_string(index=False))
+\`\`\`
+
+\`\`\`resultat
+      jour  temperature  pluie  vacances  fete  visiteurs
+2025-04-08           14      1         1     0          0
+2025-04-09           13      0         1     0          0
+2025-04-10            8      0         1     0          0
+2026-02-07            5      1         0     0          0
+\`\`\`
+
+\`\`\`python
+fig, ax = plt.subplots(figsize=(8.2, 3.5))
+ax.plot(parc["jour"], parc["visiteurs"], color="#b9c0ca", linewidth=0.8,
+        label="chaque jour")
+ax.plot(parc["jour"], parc["visiteurs"].rolling(28, center=True).mean(),
+        color="#e8141c", linewidth=2.4, label="moyenne sur 28 jours")
+ax.set_ylabel("Visiteurs")
+ax.set_ylim(0, 1800)
+ax.set_title("Les loutres préfèrent l'été, et nous aussi")
+ax.legend(frameon=False, loc="upper center", ncols=2)
+plt.show()
+\`\`\`
+
+\`\`\`figure
+ia5/loutres
+Un rythme sur l'année, un rythme sur la semaine, et des pics les jours de fête.
+\`\`\`
+
+Il faut dire trois choses : une grande vague d’été, un rythme de semaine qui grandit avec elle, donc des effets qui **se multiplient**, et quatre jours à zéro. Ces quatre jours sont les fermetures d’Églantine. On les retire : le parc était fermé, ce n’est pas un manque de visiteurs.
+
+## Question 2. Les références
+
+\`\`\`python
+def passe(recul):
+    decale = parc.set_index("jour")["visiteurs"].shift(recul)
+    return decale[decale.index >= "2026-09-01"].to_numpy()
+
+ouvert = parc[parc["visiteurs"] > 0]
+avant = ouvert[ouvert["jour"] < "2026-09-01"]
+apres = ouvert[ouvert["jour"] >= "2026-09-01"]
+reel = apres["visiteurs"].to_numpy()
+print("Jours d'examen :", len(apres), " moyenne :", round(reel.mean()))
+print("La semaine d'avant :", round(np.abs(passe(7) - reel).mean(), 1))
+print("L'année d'avant    :", round(np.abs(passe(364) - reel).mean(), 1))
+\`\`\`
+
+\`\`\`resultat
+Jours d'examen : 91  moyenne : 308
+La semaine d'avant : 124.3
+L'année d'avant    : 91.7
+\`\`\`
+
+Ici, l’année d’avant gagne. Normal : à l’automne, chaque semaine est plus calme que la précédente. C’est notre note à battre.
+
+## Question 3. Une idée à la fois
+
+\`\`\`python
+from sklearn.linear_model import LinearRegression
+
+def indices(d, idees):
+    j, an = d["jour"].dt.dayofweek, 2 * np.pi * d["jour"].dt.dayofyear / 365
+    X = pd.DataFrame({"rang": (d["jour"] - pd.Timestamp("2025-01-01")).dt.days})
+    if "saison" in idees:
+        X["cos"], X["sin"] = np.cos(an), np.sin(an)
+    for k in range(7):
+        if "semaine" in idees:
+            X[f"j{k}"] = (j == k).astype(int)
+        if "vacances" in idees:
+            X[f"conge{k}"] = ((j == k) & (d["vacances"] == 1)).astype(int)
+    for c in ("temperature", "pluie", "fete"):
+        if "météo et fêtes" in idees:
+            X[c] = d[c]
+    return X
+
+idees = []
+for idee in ("croissance", "saison", "semaine", "vacances", "météo et fêtes"):
+    idees.append(idee)
+    m = LinearRegression().fit(indices(avant, idees), np.log(avant["visiteurs"]))
+    prevu = np.exp(m.predict(indices(apres, idees)))
+    print(f"+ {idee:15} erreur {np.abs(prevu - reel).mean():5.1f}")
+\`\`\`
+
+\`\`\`resultat
++ croissance      erreur 184.9
++ saison          erreur 124.1
++ semaine         erreur  87.9
++ vacances        erreur  74.2
++ météo et fêtes  erreur  34.7
+\`\`\`
+
+Chaque idée rapporte. L’erreur finale est presque **trois fois plus petite** que celle de la meilleure référence. Un point par idée mesurée. Le logarithme est attendu : sans lui, le même modèle prévoit, certains jours, un nombre de visiteurs **négatif**.
+
+## Question 4. En français
+
+\`\`\`python
+poids = pd.Series(m.coef_, indices(avant, idees).columns)
+for nom, x in (("Un jour de pluie", poids["pluie"]),
+               ("Une fête", poids["fete"]),
+               ("Un degré de plus", poids["temperature"]),
+               ("Un mardi de vacances", poids["conge1"]),
+               ("Une année", 365 * poids["rang"])):
+    print(f"{nom:21} {np.exp(x) - 1:+.0%}")
+\`\`\`
+
+\`\`\`resultat
+Un jour de pluie      -43%
+Une fête              +59%
+Un degré de plus      +2%
+Un mardi de vacances  +81%
+Une année             +7%
+\`\`\`
+
+« La pluie fait perdre plus de quatre visiteurs sur dix. Une fête en amène plus de la moitié en plus. Pendant les vacances, un mardi attire presque deux fois plus de monde qu’un mardi ordinaire. Et le parc grandit doucement chaque année. »
+
+## Question 5. La fourchette et le planning
+
+Pour obtenir des erreurs honnêtes, on apprend jusqu’à fin mai, et l’on regarde les rapports de juin à août. Puis on réapprend sur tout, avant l’automne.
+
+\`\`\`python
+debut = avant[avant["jour"] < "2026-06-01"]
+ete = avant[avant["jour"] >= "2026-06-01"]
+m0 = LinearRegression().fit(indices(debut, idees), np.log(debut["visiteurs"]))
+rapport = ete["visiteurs"] / np.exp(m0.predict(indices(ete, idees)))
+bas, haut = rapport.quantile([0.1, 0.9])
+tenu = ((reel >= prevu * bas) & (reel <= prevu * haut)).mean()
+print(f"De {bas:.2f} à {haut:.2f} fois la prévision ; tenu {tenu:.0%}")
+
+plan = apres.assign(prevu=prevu.round().astype(int),
+                    haut=(prevu * haut).round().astype(int))
+plan["guides"] = np.ceil(plan["haut"] / 60).astype(int)
+plan = plan[plan["jour"].between("2026-11-02", "2026-11-08")]
+print(plan[["jour", "pluie", "prevu", "haut", "guides", "visiteurs"]]
+      .to_string(index=False))
+\`\`\`
+
+\`\`\`resultat
+De 0.83 à 1.14 fois la prévision ; tenu 76%
+      jour  pluie  prevu  haut  guides  visiteurs
+2026-11-02      0    280   318       6        275
+2026-11-03      0    275   313       6        247
+2026-11-04      0    420   477       8        385
+2026-11-05      0    267   304       6        240
+2026-11-06      1    182   207       4        159
+2026-11-07      1    251   285       5        192
+2026-11-08      0    450   511       9        519
+\`\`\`
+
+La fourchette visait huit jours sur dix. Elle en tient un peu plus de sept et demi : c’est acceptable, et on le dit. Pour les guides, on prend le **haut** : Églantine nous a prévenus, un guide qui manque coûte plus cher qu’un guide de trop. On arrondit toujours au-dessus.
+
+## Question 6. Décembre
+
+\`\`\`python
+decembre = pd.read_csv("decembre.csv", sep=";", parse_dates=["jour"])
+attendu = np.exp(m.predict(indices(decembre, idees)))
+r = decembre["visiteurs"] / attendu
+print("Attendus :", round(attendu.sum()), " Venus :", decembre["visiteurs"].sum())
+print("Rapport moyen :", round(r.mean(), 2))
+print("Jours sous la prévision :", (r < 1).sum(), "sur", len(r))
+print("Jours sous la fourchette :", (r < bas).sum())
+\`\`\`
+
+\`\`\`resultat
+Attendus : 4080  Venus : 3139
+Rapport moyen : 0.78
+Jours sous la prévision : 27 sur 27
+Jours sous la fourchette : 16
+\`\`\`
+
+Tous les jours, sans exception, sont sous la prévision. Ce n’est pas la chance : elle donnerait à peu près autant de jours au-dessus qu’en dessous. La météo est déjà dans le modèle. Reste la phrase d’Églantine : **la patinoire**. C’est une dérive de la relation.
+
+Que faire ? Tout de suite, multiplier les prévisions par 0,8 environ. Dans un mois, réapprendre avec une colonne « patinoire ouverte ». Et surtout, le dire à M. Moustache : le modèle a vu un concurrent.
+
+## Question 7. La note
+
+!exemple [Note à M. Moustache] « Nous pouvons annoncer les visiteurs une semaine à l’avance, avec environ 35 personnes d’erreur pour 308 visiteurs par jour. Copier l’an dernier se trompe de plus de 90.
+! Je propose de fixer le nombre de guides sur le haut de la fourchette, un guide pour 60 visiteurs.
+! La pluie retire plus de quatre visiteurs sur dix : une activité à l’abri mérite d’être étudiée.
+! Attention : depuis décembre, il vient un cinquième de monde en moins que prévu. La nouvelle patinoire est l’explication la plus probable. Je corrige les prévisions, et je vérifie en janvier.
+! J’ai besoin de votre accord pour un mois d’essai avec Églantine. »
+
+## Le barème en un coup d’œil
+
+| Ce qui fait gagner | Ce qui fait perdre |
+| Retirer les jours fermés, en l’expliquant | Garder les zéros, ou les remplir sans rien dire |
+| Couper dans le temps | Couper au hasard |
+| Une idée, une mesure | Un seul gros modèle sans étapes |
+| Le haut de la fourchette pour les guides | Le milieu, donc la pagaille un jour sur deux |
+| Croire Églantine, et le prouver | Accuser la météo |
+
+?! Un élève a utilisé un boosting avec les mêmes colonnes et obtient environ 58 d’erreur. Il conclut que « les séries ne marchent pas avec l’IA ». Que lui répondez-vous ?
+> Son modèle est meilleur que les deux références : ce n’est pas un échec.
+> Mais il apprend moins bien qu’une droite ici, car les effets se multiplient et il n’y a que six cents jours.
+> Il ne peut pas non plus prolonger la croissance.
+> Conclusion plus juste : « sur cette série courte et régulière, le modèle simple gagne ».
+
+? Pourquoi ne pas mesurer la fourchette sur les jours qui ont servi à apprendre ?
+~ C’est plus long
++ Le modèle s’y trompe moins qu’ailleurs, et la fourchette serait trop étroite
+~ C’est interdit par la loi
+~ Les jours d’été sont trop chauds
+> Toujours la même règle : on juge sur ce qui n’a pas été appris.
+
+!scene Le 2 novembre, Églantine affiche le planning. À midi, tout est calme. « Pas un téléphone dans l’eau », annonce-t-elle. M. Moustache compte les loutres. Dix. Il recompte. Dix. « Où est Capucine ? » À la patinoire.
+
+!retenir Fermetures écartées, coupe dans le temps, effets qui se multiplient, idées ajoutées une à une, fourchette vérifiée, dérive expliquée par quelqu’un du terrain. Vous savez faire tout cela. Il ne reste qu’à dormir.
+
+# La fiche de la veille | 5
+
+Demain, c’est le grand jour. Philomène range les carnets, Gontran éteint l’atelier, Klaxon dort en rond. Maxence plie une feuille en quatre. Elle contient tout ce qu’il aurait aimé savoir au premier chapitre. Elle est pour vous.
+
+## Quel outil pour quelle question ?
+
+| Question | Type | Pour commencer |
+| Combien ? | Régression | Régression linéaire, puis Ridge |
+| Oui ou non ? | Classification | Régression logistique |
+| Laquelle parmi plusieurs ? | Classification | Logistique, forêt |
+| Quels groupes ? | Regroupement | K-moyennes, à la même échelle |
+| Bizarre ou normal ? | Anomalie | Règle, puis forêt d’isolement |
+| Et la semaine prochaine ? | Série | Calendrier et logarithme |
+| De quoi parle ce texte ? | Classification de texte | TF-IDF et logistique |
+
+## Les gestes
+
+| Je veux | J’écris |
+| Couper | \`train_test_split(X, y, test_size=0.25, random_state=0, stratify=y)\` |
+| Couper dans le temps | \`TimeSeriesSplit(5)\`, ou une date |
+| Couper par client | \`GroupKFold(5)\` |
+| Une référence | \`DummyClassifier()\`, \`DummyRegressor()\` |
+| Préparer | \`make_column_transformer((OneHotEncoder(…), mots), (StandardScaler(), nombres))\` |
+| Remplir | \`SimpleImputer(strategy="median", add_indicator=True)\` |
+| Tout enchaîner | \`make_pipeline(preparation, modele)\` |
+| Juger | \`cross_val_score(chaine, X, y, cv=5, scoring="…")\` |
+| Régler | \`GridSearchCV(chaine, {…}, cv=5)\` |
+| Une probabilité | \`chaine.predict_proba(X)[:, 1]\` |
+
+## Les mesures
+
+| Mesure | Se lit | Se méfier |
+| MAE | « On se trompe de 12 € » | Le trop et le trop peu comptent pareil |
+| RMSE | Comme la MAE, les grosses erreurs pèsent plus | Une seule folie la fait bondir |
+| R² | Part expliquée | Ne dit pas l’erreur en euros |
+| Exactitude | Part de bonnes réponses | Inutile si les oui sont rares |
+| Précision | Parmi mes alertes, combien de vraies ? | Se regarde avec le rappel |
+| Rappel | Parmi les vrais, combien de trouvés ? | Facile à gonfler en alertant tout le monde |
+| AUC | Sait-il classer ? | Ne dit rien du niveau |
+
+## Les trois calculs à connaître par cœur
+
+- **Le seuil** : coût de l’action, divisé par ce qu’elle peut sauver.
+- **Le gain** : différence avec avant, moins les contacts, moins l’entretien.
+- **La référence** : ce que donne la réponse paresseuse, toujours.
+
+## Dix lignes d’échauffement
+
+Si vous comprenez chaque ligne, vous êtes prêt.
+
+%base
+# python
+%prepare
+import random, math
+random.seed(77)
+def ecrire(nom, titre, lignes):
+    with open(nom, "w", encoding="utf-8") as f:
+        f.write(titre + "\\n")
+        for l in lignes: f.write(";".join("" if x is None else str(x) for x in l) + "\\n")
+def borne(x, a, b): return max(a, min(b, x))
+lieux = {"Trèves": 25, "Cologne": 45, "Reims": 48, "Bruges": 59, "Colmar": 65}
+r = []
+for i in range(1200):
+    d = random.choice(list(lieux)); canal = random.choices(["guichet", "téléphone", "site"], [3, 3, 5])[0]
+    delai = round(borne(random.expovariate(1 / 28), 1, 120)); places = random.choices([1, 2, 3, 4, 5, 6], [5, 9, 2, 3, 1, 1])[0]
+    voy = max(0, round(random.expovariate(1 / 4))); absc = min(voy, sum(random.random() < .16 for _ in range(voy)))
+    paye = int(random.random() < (.55 if canal != "téléphone" else .3)); rappel = int(random.random() < .5)
+    z = -1.3 + .028 * delai + 1.0 * absc - .14 * voy - 2.1 * paye - .9 * rappel - .22 * (places - 2) + (.55 if canal == "site" else 0) + random.gauss(0, .55)
+    r.append([5001 + i, d, lieux[d], delai, places, voy, absc, paye, rappel, canal, int(random.random() < 1 / (1 + math.exp(-1.35 * z)))])
+ecrire("reservations.csv", "numero;lieu;prix;delai;places;voyages;absences;paye;sms;canal;absent", r)
+q = []
+for i in range(1600):
+    age = random.randint(0, 26); km = round(borne(random.gauss(210, 60), 40, 420)); te = round(random.gauss(88, 4), 1); vi = round(borne(random.gauss(2.2 + .05 * age, .6), .5, 9), 1); hu = round(borne(random.gauss(4.1 - .02 * age, .35), 1.5, 5.5), 1)
+    z = -6.4 + .16 * (te - 88) + .75 * (vi - 2.8) - 1.5 * (hu - 3.8) + .06 * (age - 13) + random.gauss(0, .5)
+    pa = int(random.random() < 1 / (1 + math.exp(-1.6 * (z + 3.0))))
+    q.append([i + 1, age, km, te, vi, hu, pa])
+ecrire("moteurs.csv", "releve;age;km_jour;temperature;vibration;huile;panne", q)
+%fin
+
+\`\`\`python
+import pandas as pd
+from sklearn.linear_model import LogisticRegression
+from sklearn.metrics import precision_score, recall_score
+from sklearn.model_selection import train_test_split
+from sklearn.pipeline import make_pipeline
+from sklearn.preprocessing import StandardScaler
+
+r = pd.read_csv("reservations.csv", sep=";")
+X = r[["delai", "places", "voyages", "absences", "paye", "sms"]]
+X_train, X_test, y_train, y_test = train_test_split(
+    X, r["absent"], test_size=0.25, random_state=0, stratify=r["absent"])
+modele = make_pipeline(StandardScaler(), LogisticRegression())
+p = modele.fit(X_train, y_train).predict_proba(X_test)[:, 1]
+appel = p >= 2 / 14
+print("Précision :", round(precision_score(y_test, appel), 2))
+print("Rappel    :", round(recall_score(y_test, appel), 2))
+\`\`\`
+
+\`\`\`resultat
+Précision : 0.4
+Rappel    : 0.83
+\`\`\`
+
+## Le jour venu
+
+%flux Votre route : Lire tout > Décision et cible > Regarder > Couper > Référence > Chaîne simple > Seuil et groupes > Conclure
+
+1. Lisez **toutes** les questions. La dernière explique souvent la première.
+2. Un score trop beau est une question, pas une victoire.
+3. Une phrase en français sous chaque résultat.
+4. Bloqué dix minutes ? Écrivez ce que vous vouliez faire, et avancez.
+5. Gardez le dernier quart d’heure pour la note.
+
+## Les cinq phrases à emporter
+
+- Qu’est-ce que l’on fera de différent ?
+- Est-ce que je le sais **avant** ?
+- Par rapport à quoi ?
+- Combien coûte chaque erreur ?
+- Est-ce que j’oserais le dire en face ?
+
+? Il reste une minute avant l’épreuve. Que relisez-vous ?
+~ Les formules du réseau de neurones
++ Les cinq phrases
+~ La liste des bibliothèques
+~ Rien, vous comptez les autres candidats
+> Elles s’appliquent à tous les sujets, y compris à ceux que personne n’a prévus.
+
+?! Dernier exercice, de tête. Une action coûte 5 €. Elle réussit une fois sur deux, et sauve alors 40 €. À partir de quel risque agit-on ? Parmi 200 clients, 60 dépassent ce seuil et 30 d’entre eux étaient vraiment concernés. Quel est le gain ?
+> Ce que l’action peut sauver : 0,5 × 40 = 20 €. Seuil : 5 / 20 = 25 %.
+> Coût : 60 × 5 = 300 €. Gain : 30 × 20 = 600 €.
+> Résultat : 300 € de gagnés.
+
+!scene À 6 h 45, Séraphin attend devant le dépôt. Moteur chaud, portes ouvertes, trois minutes d’avance. Tout le monde le remarque. Personne ne dit rien. « Vous montez ? » demande-t-il. « Je connais la route. »
+
+!retenir Une décision, une référence, un examen honnête, un prix pour chaque erreur, et quelqu’un à qui l’expliquer. Le reste se cherche dans la documentation. Bonne route.`,"ia-comprendre-l-ia-et-le-big-data":`# La question qui a tout commencé | 1
 
 En 1950, un mathématicien anglais, Alan Turing, imagine un jeu. Une personne écrit à deux inconnus cachés derrière un mur. L’un est humain, l’autre est une machine. Si, après une longue conversation, la personne ne sait plus dire qui est qui, que faut-il en conclure ? Soixante-seize ans plus tard, des millions de gens jouent à ce jeu chaque jour, sans mur et sans mathématicien.
 
