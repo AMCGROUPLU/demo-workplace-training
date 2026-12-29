@@ -30079,7 +30079,6616 @@ Tordue, mais solide : c’est tout ce que l’on demande à votre anglais. Il n�
 = Countdown : compte à rebours.
 = Platform : quai de gare, ou plateforme numérique.
 
-!retenir Presque toutes les erreurs chères sont des erreurs de méthode. Trente minutes par jour. La veille : modèles, vingt gibiers, sommeil. Le brouillon commence par cinq durées. Un anglais tordu mais solide fait très bien l’affaire.`,"dcg-ue-2-droit-des-affaires":`# Une personne que l’on ne croise jamais | 1
+!retenir Presque toutes les erreurs chères sont des erreurs de méthode. Trente minutes par jour. La veille : modèles, vingt gibiers, sommeil. Le brouillon commence par cinq durées. Un anglais tordu mais solide fait très bien l’affaire.`,"dcg-ue-13-communication-professionnelle":`# L’épreuve, le rapport et le perroquet | 1
+
+Au cabinet Boussole, à Clairbourg, un perroquet gris vit à l’accueil. Il s’appelle Cordialement, car c’est le premier mot qu’il a retenu. Le jour où Anouk Delmas arrive pour son stage, il la regarde et lance : « Vos relevés bancaires ! » Anouk sourit. Elle ne sait pas encore que cet oiseau va lui apprendre une chose utile : répéter n’est pas communiquer.
+
+L’UE 13 est la seule matière du DCG sans copie d’examen. Vous faites un stage, vous écrivez un rapport, vous le défendez à l’oral. Ce manuel vous accompagne du premier courriel de candidature à la dernière question du jury.
+
+## Ce que dit la règle
+
+La règle de la session 2027 vient de l’arrêté du 4 août 2025. Elle tient en peu de lignes.
+
+| Élément | Règle de la session 2027 |
+| Forme | oral de soutenance d’un rapport |
+| Durée | une heure au plus |
+| Coefficient | 1 |
+| Crédits | 12 ECTS |
+| Terrain | stage de huit semaines au moins |
+| Autre voie | expérience professionnelle au moins équivalente |
+| Jury | un enseignant et un professionnel |
+
+Le jury peut aussi poser des questions sur le **programme** de l’UE 13. Le rapport ne suffit donc pas : il faut connaître les notions. Les modules 2 à 5 de ce livre les couvrent toutes.
+
+En 2026, le candidat présentait son travail pendant quinze minutes. L’entretien occupait le reste du temps. Votre convocation dira si ce partage change en 2027.
+
+%barres Une heure d’oral, au plus : Votre exposé 15 minutes > Questions et échanges 45 minutes
+
+## Trois objets, trois métiers
+
+L’épreuve vous demande d’être trois personnes à la fois.
+
+| Vous êtes | Quand ? | Ce que l’on juge |
+| Observateur | pendant le stage | votre curiosité |
+| Auteur | de l’automne à février | votre analyse et votre écrit |
+| Orateur | en juin | votre parole et votre recul |
+
+La plupart des candidats se préparent seulement au deuxième métier. Ils rentrent de stage sans notes, puis découvrent l’oral en mai. Ce livre fait l’inverse : il commence par ouvrir les yeux.
+
+%flux Le chemin complet : Trouver le stage > Observer > Chercher > Écrire > Déposer > Parler > Répondre
+
+## Une matière accessible
+
+Les résultats nationaux sont bons.
+
+| Session | Moyenne | Candidats à 10 ou plus |
+| 2024 | 12,3 | 80,2 % |
+| 2025 | 12,3 | 80,0 % |
+| 2026 | 12,5 | 81,9 % |
+
+Quatre candidats sur cinq réussissent. Le cinquième échoue presque toujours pour des raisons évitables. Le rapport du jury 2026 les énumère : un texte qui raconte au lieu d’analyser, un nombre de pages non respecté, une bibliographie absente, des fautes de langue.
+
+!retenir [La phrase du manuel] On ne raconte pas son stage. On répond à une question qui est née pendant le stage.
+
+? Un candidat rend un très beau récit de ses dix semaines, jour par jour. Que risque-t-il ?
++ Une note faible, car il décrit sans analyser
+~ Rien, un récit fidèle suffit
+~ Une dispense de l’oral
+> Le jury le répète d’année en année. Un journal de bord est une matière première, pas un rapport.
+
+## Quatre compagnons de route
+
+Vous suivrez quatre candidats. Ils sont inventés, leurs problèmes sont ordinaires.
+
+| Candidat | Terrain | Sa question |
+| Anouk Delmas | cabinet Boussole | rendre la facture électronique utile aux petits clients |
+| Malo Kervella | mairie de Clairbourg | payer les fournisseurs plus vite |
+| Samira Benali | association Les Toits Solidaires | survivre au départ de la comptable |
+| Timéo Rossi | fiduciaire Trois Chênes, Differdange | réduire les corrections de fin d’année |
+
+Anouk est guidée par **Basile Ferrière**, son tuteur, qui cherche ses lunettes alors qu’elles sont sur son front. **Éléonore Vasseur**, expert-comptable, dirige le cabinet. **Mme Pivoine** tient l’accueil et connaît tous les clients à la voix. Cordialement complète l’équipe, sans contrat.
+
+!scene [Premier matin] « Vous savez pourquoi je vous ai choisie ? » demande Éléonore. Anouk propose : « Mes notes ? » « Non. Votre lettre posait une question. Les autres donnaient des réponses à des questions que personne n’avait posées. » Dans le couloir, une voix conclut : « Vos relevés bancaires ! »
+
+## Comment utiliser ce livre
+
+Chaque chapitre ouvre sur une scène, explique, montre un exemple et finit par des exercices corrigés. Faites les exercices **sur votre propre rapport** chaque fois que c’est possible. Si vous n’avez pas encore de stage, choisissez un petit boulot, une association ou un service que vous connaissez.
+
+Les noms d’entreprises et leurs chiffres sont inventés. Les règles, les dates et les statistiques officielles ont été vérifiées fin décembre 2026. Une règle peut changer : avant de vous inscrire et de déposer, relisez toujours le site officiel des examens.
+
+?! Sans regarder plus haut, répondez en une ligne à chaque question : combien de semaines de stage ? combien de personnes dans le jury ? combien de temps dure l’oral ? quel est le premier défaut relevé par le jury ?
+> Au moins **huit semaines**, ou une expérience professionnelle au moins équivalente.
+> **Deux personnes** : un enseignant et un professionnel.
+> **Une heure au plus**, exposé compris.
+> Le rapport est trop **descriptif** : il raconte au lieu d’analyser.
+
+= Rapport de stage : Écrit qui présente un stage et répond à une question née de ce stage.
+= Commission d’examen : Groupe de personnes officiellement chargées d’évaluer un candidat.
+
+!retenir Un stage de huit semaines au moins, un rapport, un oral d’une heure au plus devant deux personnes. Trois métiers : observer, écrire, parler. Le mot qui compte le plus est « analyser ».
+
+# Une année sur le calendrier | 1
+
+Malo Kervella a accroché un calendrier au-dessus de son lit. Il y a noté une seule date : « Oral, juin ». Sa sœur a ajouté au feutre rouge : « Et tu écris quand ? » C’est une excellente question de contrôle de gestion.
+
+Le piège de l’UE 13 n’est pas la difficulté. C’est la **date**. Le rapport se dépose en février, quatre mois avant l’oral. Beaucoup de candidats découvrent ce décalage à Noël.
+
+## Les dates de la session 2027
+
+Elles viennent de l’arrêté du 12 novembre 2026.
+
+| Étape | Date |
+| Ouverture des inscriptions | 18 janvier 2027 |
+| Fin des inscriptions | 22 février 2027 à 12 h |
+| Dépôt du rapport, de l’attestation et de l’annexe sur l’IA | 22 février 2027 à 23 h 59 |
+| Premiers oraux de l’UE 13 | jeudi 3 juin 2027 |
+
+Tout passe par **Cyclades**, le site d’inscription aux examens. Regardez bien : l’inscription ferme à midi, le dépôt ferme à minuit moins une. Onze heures et cinquante-neuf minutes séparent les deux. Ce n’est pas une réserve de temps, c’est un piège à retardataires.
+
+!attention [Lundi 22 février] Le 22 février 2027 tombe un lundi. Un problème découvert le dimanche soir ne trouvera personne au téléphone. Visez le **lundi 15 février**.
+
+## Remonter le temps
+
+Un **rétroplanning** part de la date finale et remonte. On écrit d’abord la fin, puis ce qui doit la précéder.
+
+| Semaine du | À finir |
+| 15 février | dépôt, avec sept jours de marge |
+| 8 février | mise en page, annexes, attestation |
+| 25 janvier | relecture par deux personnes |
+| 11 janvier | version complète |
+| 14 décembre | partie 3 rédigée |
+| 16 novembre | parties 1 et 2 rédigées |
+| 19 octobre | plan validé par le tuteur |
+
+Ces dates conviennent à un stage fini à l’été. Malo, lui, termine le 27 novembre. Il doit écrire **pendant** son stage : une page par semaine le vendredi, dès le premier vendredi.
+
+%flux Le rétroplanning, à lire à l’envers : Dépôt > Relecture > Version complète > Parties rédigées > Plan > Stage
+
+## Combien d’heures ?
+
+Le programme compte 60 heures pour l’UE 13 : 20 heures pour la recherche d’information, 40 heures pour la communication professionnelle. Le stage s’ajoute, et l’écriture aussi. Voici une estimation raisonnable, à adapter.
+
+| Travail | Heures |
+| Carnet de bord, 10 minutes par jour | 8 |
+| Recherche et lectures | 20 |
+| Enquête et entretiens | 12 |
+| Rédaction, 38 pages | 45 |
+| Relecture et mise en page | 15 |
+| Préparation de l’oral | 20 |
+| **Total** | **120** |
+
+Cent vingt heures font douze semaines de dix heures, ou trente semaines de quatre heures. La seconde formule laisse vivre.
+
+? Malo finit son stage le 27 novembre et dépose le 15 février. Combien de semaines pleines lui reste-t-il ?
++ Onze
+~ Vingt
+~ Quatre
+> Du 30 novembre au 14 février, on compte onze semaines, fêtes comprises. S’il n’a rien écrit avant, il devra tenir plus de sept heures par semaine rien que pour la rédaction et la relecture.
+
+## Les trois périodes
+
+La vie d’un rapport a trois saisons.
+
+**L’été ou l’automne : observer.** On ne cherche pas à écrire bien. On note tout.
+
+**L’automne ou l’hiver : trier.** On garde une question, on jette le reste. C’est la période la plus dure, car on jette des choses auxquelles on tient.
+
+**Le printemps : actualiser.** Le rapport est déposé, le monde continue. Une loi paraît, un chiffre change, le cabinet prend une décision. Le jury apprécie les candidats qui arrivent avec des nouvelles.
+
+!exemple [La nouvelle de Malo] En mars 2027, la mairie étend à tous les services l’essai qu’il avait observé en novembre. Une ligne de courriel de Mme Tixier suffit : il tient déjà la dernière diapositive de son oral.
+
+## Quand tout glisse
+
+Un planning est une promesse que l’on se fait. Il glissera. Prévoyez trois sorties de secours.
+
+| Si… | Alors… |
+| le stage commence en retard | écrire la partie 1 dès la première semaine |
+| une enquête ne donne rien | garder les entretiens, abandonner le questionnaire |
+| la page reste blanche | écrire le milieu, l’introduction viendra en dernier |
+
+?! Construisez votre rétroplanning en six lignes, à partir de la date de dépôt. Pour chaque ligne, donnez une date et un résultat visible. « Avancer » n’est pas un résultat.
+> 15 février : fichier déposé, accusé reçu.
+> 1er février : fichier relu par deux personnes, corrections intégrées.
+> 11 janvier : trente-huit pages écrites, même imparfaites.
+> 7 décembre : douze pages de la partie 3 et le tableau des résultats.
+> 9 novembre : parties 1 et 2 envoyées au tuteur.
+> 12 octobre : une question, trois titres, dix sources.
+> Chaque ligne se vérifie par oui ou par non. C’est le secret d’un bon planning.
+
+= Rétroplanning : Calendrier construit en partant de la date finale et en remontant.
+= Cyclades : Site officiel d’inscription et de dépôt pour les examens français.
+
+!retenir Le rapport se dépose en février, l’oral a lieu en juin. On planifie à l’envers, avec une semaine de marge. On écrit pendant le stage, pas après. Le printemps sert à actualiser.
+
+# Choisir son terrain | 1
+
+Timéo Rossi hésite. D’un côté, une tour de verre à Luxembourg, un badge, une cafetière à dix-sept boutons. De l’autre, la fiduciaire Trois Chênes, à Differdange, au-dessus d’une boulangerie. Son grand-père lui a dit : « Va là où l’on t’expliquera les choses. Et où ça sent le pain. »
+
+## Les lieux acceptés
+
+Le stage se fait dans un **cabinet d’expertise comptable** ou dans le **service comptable et financier** d’une organisation. L’organisation peut être une entreprise, une collectivité ou une association. Le pays n’a pas d’importance.
+
+| Terrain | Points forts | Points faibles |
+| Cabinet | beaucoup de clients, de cas variés | rythme intense au printemps |
+| Entreprise | on suit une décision jusqu’au bout | on voit un seul métier |
+| Collectivité | règles précises, dossiers écrits | circuits longs |
+| Association | on touche à tout | peu de documents écrits |
+| Étranger | un sujet original | un vocabulaire de plus |
+
+Si vous travaillez déjà, comme Samira, votre emploi peut remplacer le stage. Un chapitre entier lui est consacré.
+
+## Ce qui fait un bon terrain
+
+Un bon terrain n’est pas un nom célèbre. C’est un endroit qui remplit cinq conditions.
+
+- On vous confie **deux ou trois missions précises**.
+- Un tuteur vous reçoit **chaque semaine**, même vingt minutes.
+- Vous assistez à des **échanges** : réunions, appels, rendez-vous.
+- On vous laisse **utiliser** certaines informations, avec des règles claires.
+- Il s’y passe **quelque chose** : un outil change, un délai dérape, une personne part.
+
+La cinquième condition est la plus oubliée. Un service où tout va bien depuis dix ans est agréable. Il donne peu à analyser.
+
+%matrice Où placer votre offre de stage ? : Missions riches, tuteur présent = foncez > Missions riches, tuteur absent = négociez un rendez-vous fixe > Missions pauvres, tuteur présent = demandez à observer > Missions pauvres, tuteur absent = cherchez ailleurs
+
+## Comparer sans se tromper
+
+Timéo fait ce qu’un futur comptable sait faire : un tableau de notes pondérées.
+
+| Critère | Poids | Tour de verre | Trois Chênes |
+| Missions | 3 | 2 | 4 |
+| Tuteur | 3 | 2 | 5 |
+| Sujet possible | 2 | 3 | 4 |
+| Trajet | 1 | 2 | 4 |
+| Nom sur le CV | 1 | 5 | 2 |
+
+Calcul pour la tour : 3 × 2 + 3 × 2 + 2 × 3 + 1 × 2 + 1 × 5 = **25**. Calcul pour la fiduciaire : 3 × 4 + 3 × 5 + 2 × 4 + 1 × 4 + 1 × 2 = **41**. Le maximum possible est de 50.
+
+La boulangerie n’est pas dans le tableau. Elle a pourtant compté.
+
+? Dans ce tableau, que se passe-t-il si Timéo donne un poids de 5 au nom sur le CV ?
++ La tour gagne 20 points et la fiduciaire 8 : 45 contre 49
+~ La tour passe devant
+~ Rien ne change
+> Le poids passe de 1 à 5, soit 4 de plus. La tour gagne 4 × 5 = 20, la fiduciaire 4 × 2 = 8. L’écart se réduit, l’ordre reste. Un choix qui résiste à ce test est solide.
+
+## Les quatre questions à poser
+
+Posez-les avant de signer, à la personne qui vous suivra.
+
+| Question | Bonne réponse | Réponse inquiétante |
+| Que ferai-je la troisième semaine ? | « Les rapprochements de dix dossiers » | « On verra » |
+| Qui répondra à mes questions ? | un prénom | « L’équipe » |
+| Pourrai-je assister à des rendez-vous ? | « Oui, en silence au début » | « Pour quoi faire ? » |
+| Que pourrai-je citer ? | « On relira ensemble » | « Tout ! » |
+
+« Tout ! » inquiète autant que « Rien ». Une personne qui vous autorise tout n’a pas pensé au secret professionnel.
+
+!scene [Au téléphone] « Que ferai-je la troisième semaine ? » demande Timéo. Silence au bout du fil, puis la voix de Mme Schmit : « Vous êtes le premier à me demander cela. Vous ferez les frais de déplacement de dix clients. C’est là que naissent les catastrophes. » Timéo note : « catastrophes ». Il vient de trouver son sujet.
+
+## Et si je n’ai qu’une seule offre ?
+
+Alors vous n’avez pas à choisir, vous avez à **améliorer**. Proposez au tuteur un rendez-vous fixe, demandez à assister à deux réunions, offrez une petite enquête utile au service. Un stage moyen devient bon quand le stagiaire pose de bonnes questions.
+
+?! Léna a deux offres. Une grande banque : huit semaines à classer des dossiers, tuteur souvent en voyage. Un club de sport : dix semaines, budget, subventions, une trésorière bénévole présente le mardi. Conseillez-la en cinq lignes, sans utiliser le mot « prestigieux ».
+> Je conseille le club de sport. Les missions touchent au budget et aux subventions, donc à des décisions que tu pourras analyser.
+> La trésorière est présente une fois par semaine : c’est peu, mais c’est un rendez-vous fixe.
+> Vérifie toutefois un point : le stage doit se faire dans un service comptable et financier. Fais écrire tes missions financières dans la convention.
+> Les dix semaines dépassent le minimum de huit.
+> La banque offrirait un nom connu, mais peu de matière pour vingt pages d’analyse.
+
+= Terrain de stage : Organisation où le stage a lieu et où l’on peut observer un travail réel.
+
+!retenir Cabinet, entreprise, collectivité ou association, en France ou ailleurs. Le meilleur terrain offre des missions précises, un tuteur présent, des échanges à observer et un changement en cours.
+
+# Trouver un stage : trente contacts | 1
+
+Anouk a écrit à trente cabinets. Elle a reçu vingt-huit silences, un refus et un oui. « Un sur trente, c’est nul », soupire-t-elle. Basile, des mois plus tard, corrige : « Non. C’est un. Tu n’avais besoin que d’un. »
+
+Chercher un stage ressemble à une prospection commerciale. On prépare une liste, on personnalise, on relance, on note tout.
+
+## La liste de trente
+
+Trente noms, pas trois. Trois refus découragent. Trois refus sur trente sont une statistique.
+
+| Où chercher ? | Pourquoi ? |
+| Annuaire de l’ordre des experts-comptables | tous les cabinets, par ville |
+| Site de votre mairie, de votre région | des services des finances partout |
+| Associations de votre quartier | elles osent rarement demander |
+| Anciens étudiants | ils savent ce que l’on y fait vraiment |
+| Famille, voisins, commerçants | « mon comptable cherche quelqu’un » |
+| Salons et journées portes ouvertes | un visage vaut dix courriels |
+
+Commencez par les gens qui vous connaissent. Dire « je cherche un stage en comptabilité pour l’été » à dix personnes prend une journée et ne coûte rien.
+
+## Le tableau de suivi
+
+Anouk a créé un tableau simple. Une ligne par contact, une date par action.
+
+| Contact | Envoi | Relance | Réponse |
+| Cabinet A | 12 janvier | 21 janvier | aucune |
+| Cabinet B | 12 janvier | 21 janvier | refus, remercié |
+| Boussole | 14 janvier | 23 janvier | rendez-vous le 2 février |
+
+La colonne la plus utile est « Relance ». Sans elle, on oublie. Avec elle, on n’écrit pas deux fois à la même personne le même jour, ce qui évite de passer pour un robot.
+
+%barres Les trente contacts d’Anouk : Sans réponse 28 contacts > Refus 1 contact > Accord 1 contact
+
+## Le message qui marche
+
+Une candidature efficace tient sur un écran de téléphone. Elle dit qui, quoi, quand, et surtout **pourquoi vous**.
+
+!exemple [Le courriel d’Anouk] **Objet : Stage de 10 semaines en comptabilité à partir du 1er juin**
+! Bonjour Madame Vasseur,
+! Votre cabinet tient une permanence le samedi pour les artisans. Je me demande comment ils vivent l’arrivée de la facture électronique. J’aimerais le comprendre à vos côtés.
+! Je prépare le DCG et je cherche un stage de dix semaines, du 1er juin au 7 août 2026. J’ai tenu la caisse d’une association pendant un an et je connais bien le tableur.
+! Mon CV est joint. Puis-je vous appeler mardi matin ?
+! Anouk Delmas
+
+Ce message est resté dans la mémoire d’Éléonore pour une raison : il pose une question sur **ses** clients. Un chapitre du module 4 détaille la méthode.
+
+## La relance
+
+Attendez sept à dix jours, puis relancez une fois. Une relance n’est pas un reproche.
+
+| À éviter | À écrire |
+| « Vous n’avez pas répondu à mon message » | « Je me permets de vous renvoyer ma demande » |
+| « C’est urgent » | « Mon stage commence le 1er juin » |
+| « Alors ??? » | « Puis-je vous appeler jeudi ? » |
+
+Le téléphone marche souvent mieux que le courriel. Préparez trois phrases, parlez debout, souriez : la voix change, et la personne l’entend.
+
+? Vous relancez par téléphone. L’accueil répond : « Madame est en rendez-vous. » Que dire ?
++ « À quel moment puis-je la rappeler sans la déranger ? »
+~ « C’est toujours pareil. »
+~ « Dites-lui de me rappeler. »
+> Vous repartez avec une heure précise et vous gardez la main. Mme Pivoine, à l’accueil, note au passage que vous êtes poli. Elle le répétera. Le perroquet aussi.
+
+## Le rendez-vous
+
+On vous reçoit ? Préparez trois choses : ce que fait l’organisation, ce que vous proposez, ce que vous voulez apprendre. Venez avec deux questions sur le travail, pas sur les horaires.
+
+!exemple [Deux bonnes questions] « Quelle tâche vous prend le plus de temps en ce moment ? » « Qu’est-ce qui a changé chez vous depuis un an ? » Chacune peut contenir votre futur sujet de rapport.
+
+Le soir même, envoyez deux lignes de remerciement. Peu de candidats le font. On s’en souvient.
+
+## Le refus
+
+Un refus se remercie aussi. « Merci de votre réponse. Connaissez-vous un confrère qui accueille des stagiaires ? » Une personne qui vient de dire non aime pouvoir dire oui à quelque chose.
+
+?! Un cabinet vous répond : « Nous ne prenons pas de stagiaire cet été. » Écrivez une réponse de 50 mots au plus qui garde la porte ouverte.
+> **Modèle.** Bonjour Madame Roche, merci d’avoir pris le temps de me répondre. Je comprends. Si vous connaissez un confrère ou une association qui cherche une aide en comptabilité cet été, je serais heureux de lui écrire de votre part. Bonne fin de période fiscale à vous. Cordialement, Hugo Lemaire
+> Ce modèle fait 49 mots.
+> **À remarquer.** Aucun reproche, une demande facile, une attention pour son travail.
+
+= Candidature spontanée : Demande envoyée sans qu’une offre ait été publiée.
+= Relance : Second message, poli, envoyé après un silence.
+
+!retenir Trente contacts, un tableau de suivi, un message qui parle du lecteur, une relance après sept à dix jours. Un refus se remercie. Il suffit d’un seul oui.
+
+# La convention et l’indemnité en France | 1
+
+Le premier matin, Anouk arrive à 8 h 45 avec un sac neuf et aucun papier. « La convention ? » demande Mme Pivoine. « Elle est à l’école. » « Alors vous êtes en visite », dit gentiment Mme Pivoine. « Voulez-vous du thé ? » Le stage a commencé le lendemain, une fois le document signé.
+
+## Un contrat à plusieurs
+
+La **convention de stage** relie l’étudiant, l’établissement d’enseignement et l’organisme d’accueil. Le tuteur de l’entreprise et l’enseignant référent la signent aussi. Elle se signe **avant** le premier jour.
+
+| Elle précise | Pourquoi c’est utile |
+| Les dates et la durée | l’épreuve demande huit semaines |
+| Les activités confiées | elles nourrissent votre rapport |
+| Les horaires | ils protègent vos soirées |
+| Les noms des deux référents | vous savez qui appeler |
+| L’indemnité | plus de malentendu |
+| La protection en cas d’accident | vous êtes couvert |
+
+Relisez la ligne des **activités**. Si elle dit « aide administrative », demandez une rédaction plus précise. Votre attestation finale reprendra ces mots, et le jury la lira.
+
+? Votre convention indique « missions diverses ». Que proposez-vous ?
++ « Tenue comptable de dix dossiers, rapprochements bancaires, enquête sur l’envoi des factures »
+~ « Missions très diverses »
+~ On ne touche pas à un document officiel
+> Des mots précis protègent tout le monde. L’établissement accepte volontiers une précision avant la signature. Après, c’est plus long.
+
+## L’indemnité : le seuil de deux mois
+
+En France, l’indemnité d’un stage s’appelle la **gratification**. Elle devient obligatoire quand le stage dépasse **deux mois**. Deux mois correspondent à 44 jours de 7 heures, soit **308 heures**. À partir de la 309e heure, elle est due depuis la **première**.
+
+Le montant minimal en 2027 est de **4,50 € par heure** de présence, comme en 2026.
+
+| Situation | Heures | Gratification minimale |
+| Stage de 8 semaines à 35 heures | 280 | aucune obligation |
+| Stage de 10 semaines à 35 heures | 350 | 350 × 4,50 = 1 575 € |
+| Mois de 22 jours à 7 heures | 154 | 693 € |
+
+Regardez les deux premières lignes. Deux semaines de plus font passer de zéro à 1 575 €. Un petit cabinet peut hésiter pour cette raison. Mieux vaut en parler franchement avant la convention.
+
+!exemple [Le calcul d’Anouk] Du 1er juin au 7 août 2026, elle est présente 49 jours, car le 14 juillet est férié. 49 × 7 = 343 heures. 343 × 4,50 = 1 543,50 € au minimum, répartis sur les mois de stage.
+
+? Un stage de neuf semaines, à 35 heures par semaine, sans jour férié : la gratification est-elle obligatoire ?
++ Oui : 315 heures, donc plus de 308
+~ Non : il faut dix semaines
+~ Non : il faut trois mois
+> 9 × 35 = 315. Le seuil de 308 heures est dépassé, la gratification est due dès la première heure : 315 × 4,50 = 1 417,50 €.
+
+## Les autres droits
+
+| Droit | Règle |
+| Transport | remboursé comme pour les salariés |
+| Repas | accès au restaurant ou aux titres-restaurant |
+| Absences | prévues par la convention si le stage dépasse deux mois |
+| Durée maximale | six mois par an chez le même employeur, soit 924 heures |
+| Tuteur | trois stagiaires au plus en même temps |
+| Fin de stage | une attestation remise au stagiaire |
+
+Un stagiaire n’est pas un salarié bon marché. La loi interdit de lui confier le poste d’un salarié absent, de lui faire absorber un surcroît d’activité ou d’occuper un emploi saisonnier. Si l’on vous demande de remplacer quelqu’un pendant ses vacances, parlez-en à votre référent.
+
+%flux Avant le premier jour : Accord de principe > Convention rédigée > Activités précisées > Signatures > Premier jour
+
+## L’attestation : pensez-y dès maintenant
+
+Le rapport d’UE 13 contient une **attestation de l’employeur**. Elle porte trois éléments : la **période**, le **lieu**, les **missions**. Demandez-la la dernière semaine, quand tout le monde est encore là. En janvier, votre tuteur sera peut-être en montagne, sans réseau, avec ses lunettes sur le front.
+
+?! Calculez la gratification minimale due à Farid. Son stage dure onze semaines à 35 heures. Il a été absent trois jours de 7 heures. Expliquez votre raisonnement en trois lignes.
+> Heures prévues : 11 × 35 = 385 heures.
+> Présence réelle : 385 − 21 = 364 heures. Le seuil de 308 heures est dépassé.
+> Gratification : 364 × 4,50 = **1 638 €**. Seules les heures de présence comptent, et elles comptent depuis la première.
+
+= Convention de stage : Accord écrit entre l’étudiant, son établissement et l’organisme d’accueil.
+= Gratification : Somme versée au stagiaire en France, obligatoire au-delà de deux mois.
+= Attestation de l’employeur : Document qui confirme la période, le lieu et les missions du stage.
+
+!retenir Pas de convention signée, pas de stage. Au-delà de 308 heures, 4,50 € par heure au moins, dès la première heure. Faites écrire des missions précises et demandez l’attestation avant de partir.
+
+# Un stage au Luxembourg | 1
+
+Timéo dit bonjour en quatre langues avant neuf heures. « Moien » à la boulangère, « bonjour » à Mme Schmit, “Guten Morgen” au client de Trèves, « bom dia » au collègue portugais. À dix heures, il ne sait plus dans quelle langue il pense. « En chiffres », suggère Mme Schmit.
+
+Un stage au Luxembourg compte pour l’UE 13 comme un stage en France. Le droit du stage, lui, est différent.
+
+## Deux sortes de stages
+
+Le code du travail luxembourgeois distingue deux cas.
+
+| Type | Qui le demande ? | Exemple |
+| Stage prévu par un établissement | l’école, dans le programme | votre stage de DCG, en général |
+| Stage pratique | l’étudiant, librement | un été pour découvrir un métier |
+
+Dans les deux cas, une **convention** est obligatoire. Au Luxembourg, elle précise les activités, les dates, l’horaire, les absences, l’indemnité éventuelle, le tuteur et la protection sociale.
+
+## L’indemnité
+
+Elle se calcule en pourcentage du **salaire social minimum** mensuel. Au 1er janvier 2027, il est de 2 876,60 € pour un salarié non qualifié et de 3 451,92 € pour un salarié qualifié.
+
+| Stage | Durée | Indemnité minimale |
+| Exigé par l’école | moins de 4 semaines | facultative |
+| Exigé par l’école | 4 semaines et plus | 30 % du salaire minimum non qualifié |
+| Pratique | moins de 4 semaines | facultative |
+| Pratique | de 4 à 12 semaines | 40 % |
+| Pratique | plus de 12, jusqu’à 26 semaines | 75 % |
+
+Calcul pour un stage exigé par l’école : 2 876,60 × 30 % = **862,98 € par mois**. Une dispense existe si l’établissement interdit toute rémunération et le prouve.
+
+Pour un stage pratique, quand la personne a déjà réussi un premier cycle d’études supérieures, la base devient le salaire minimum **qualifié**. Vérifiez votre cas sur guichet.lu, qui explique la règle et la tient à jour.
+
+? Au Luxembourg, un stage exigé par l’école dure huit semaines. Quel est le minimum pour un mois complet en 2027 ?
++ 862,98 €
+~ 693 €
+~ Rien, il faut dépasser deux mois
+> 30 % de 2 876,60 €. Le montant de 693 € et le seuil de deux mois appartiennent à la règle française.
+
+%barres Indemnité minimale d’un mois complet en 2027 : France, au-delà de deux mois 693 € > Luxembourg, stage exigé par l’école 862,98 €
+
+!luxembourg [Le tuteur] Dès quatre semaines, l’employeur désigne un tuteur. Il guide le stagiaire, répond à ses questions et rend une **appréciation écrite** à la fin. Gardez-la : elle complète bien l’attestation du rapport.
+
+## Ce qui change dans le métier
+
+Une **fiduciaire** luxembourgeoise tient des comptes, prépare des déclarations, établit des bulletins de salaire, comme un cabinet français. Les outils et les règles portent d’autres noms.
+
+| En France | Au Luxembourg |
+| Plan comptable général | plan comptable normalisé |
+| TVA à 20 % au taux normal | TVA à 17 % au taux normal |
+| Greffe, INPI | registre de commerce et des sociétés |
+| Légifrance | Legilux |
+| Urssaf | Centre commun de la sécurité sociale |
+
+Votre jury est français. Ne supposez pas qu’il connaisse ces termes. Une courte définition à la première apparition suffit : « Le CCSS, qui joue un rôle proche de l’Urssaf ».
+
+!scene [Le mot qui change tout] « Tu m’envoies le décompte ? » demande Mme Schmit. Timéo pense aux jours avant les vacances. Il s’agit du décompte de TVA. Le même mot, deux mondes. Timéo ouvre son carnet : « Bruit de code n° 1 ». Il en trouvera quatorze.
+
+## Transformer la frontière en atout
+
+Un rapport sur un stage à l’étranger peut sembler plus compliqué. Il est souvent plus riche, à trois conditions.
+
+- **Comparer peu, mais bien** : deux ou trois différences qui servent votre question, pas un catalogue.
+- **Relier au programme du DCG** : le contrôle interne, la communication, le contrôle de gestion n’ont pas de frontière.
+- **Citer les sources du pays** : Legilux, guichet.lu, statistiques.public.lu.
+
+? Timéo veut écrire six pages sur l’histoire de la TVA européenne. Que lui dire ?
++ « Garde trois lignes : celles qui aident à comprendre les corrections de tes dossiers. »
+~ « Bravo, c’est cultivé. »
+~ « Mets-les en annexe, on ne sait jamais. »
+> Tout ce qui ne sert pas la question sort du rapport. L’annexe n’est pas une salle d’attente.
+
+?! Rédigez l’encadré que Timéo placera au début de son rapport pour un jury français. En 70 mots au plus, il explique ce qu’est une fiduciaire et cite deux différences utiles.
+> **Modèle.** Une fiduciaire luxembourgeoise exerce des missions proches de celles d’un cabinet d’expertise comptable français : tenue de comptes, déclarations, salaires. Deux différences comptent pour ce rapport. Les entreprises suivent le plan comptable normalisé, dont la numérotation diffère du plan français. Le taux normal de TVA est de 17 %. Les autres termes locaux sont expliqués à leur première apparition.
+> Ce modèle fait 59 mots.
+
+= Salaire social minimum : Salaire le plus bas autorisé au Luxembourg, fixé par la loi.
+= Fiduciaire : Au Luxembourg, bureau qui tient la comptabilité et les déclarations de ses clients.
+
+!retenir Convention obligatoire. Stage exigé par l’école : 30 % du salaire minimum dès quatre semaines, soit 862,98 € par mois en 2027. Tuteur et appréciation écrite dès quatre semaines. Expliquez chaque mot local au jury.
+# La première semaine | 1
+
+Lundi, Anouk apprend dix-sept prénoms, trois codes et l’emplacement des tasses. Mardi, elle appelle Mme Pivoine « Madame Rose ». Mercredi, elle confond le bureau d’Éléonore et le placard à balais. Jeudi, Basile lui dit : « Tout va bien. La première semaine, on ne travaille pas. On apprend à travailler ici. »
+
+La première semaine est précieuse pour une raison étrange : vous ne connaissez rien. Vous voyez donc ce que les autres ne voient plus.
+
+## Le regard neuf dure dix jours
+
+Un employé présent depuis dix ans ne remarque plus la pile de papiers près de la fenêtre. Vous, si. Notez tout ce qui vous étonne, sans juger.
+
+| Ce qui étonne Anouk | Ce que cela cachera |
+| Quarante dossiers portent une gommette orange | clients qui envoient tout en papier |
+| Le téléphone sonne surtout le lundi | les clients trient leurs papiers le dimanche |
+| Personne n’utilise la salle du fond | les rendez-vous se font debout, à l’accueil |
+| Trois personnes saisissent la même adresse | un problème d’outil |
+
+Dans dix jours, vous serez habitué. Ces quatre lignes auront disparu de votre tête. Elles seront dans votre carnet.
+
+## La carte des personnes
+
+Dessinez un **organigramme** dès le deuxième jour, même maladroit. Écrivez pour chacun : son prénom, ce qu’il fait, ce qu’il attend des autres.
+
+%pyramide Le cabinet Boussole : Éléonore Vasseur, directrice > Basile et une autre cheffe de mission > Trois collaborateurs, une gestionnaire de paie > Mme Pivoine, accueil
+
+Comptons : une directrice, deux chefs de mission, trois collaborateurs, une gestionnaire de paie, une personne à l’accueil. Huit personnes pour 140 clients. Ce simple calcul donne déjà un chiffre utile : 140 ÷ 8 = 17,5 clients par personne.
+
+Un organigramme montre l’organisation **officielle**. Regardez aussi l’organisation **réelle** : à qui pose-t-on vraiment les questions ? Chez Boussole, tout le monde demande à Mme Pivoine. Aucun schéma ne le dit.
+
+? Pourquoi noter la différence entre l’organigramme et la réalité ?
++ Parce qu’elle montre comment l’information circule vraiment
+~ Pour dénoncer les gens
+~ Parce que l’organigramme est toujours faux
+> Un organigramme dit qui décide. Le réseau réel dit qui sait. Un problème de communication naît souvent entre les deux.
+
+## Les règles que personne ne dit
+
+Chaque lieu a ses usages. On ne les écrit pas, on les découvre en se trompant.
+
+| Usage | Comment le découvrir |
+| Tutoiement ou vouvoiement | écouter deux jours, puis demander |
+| Porte fermée | regarder qui frappe |
+| Pause | y aller, même sans café |
+| Courriel ou voix | noter comment on vous contacte |
+| Retard | observer ce qui se passe à 9 h 05 |
+
+En cas de doute, une question simple suffit : « Comment faites-vous d’habitude ? » Elle montre du respect. Elle évite aussi d’entrer dans le placard à balais.
+
+## Les trois rendez-vous à obtenir
+
+Avant la fin de la première semaine, fixez trois choses avec votre tuteur.
+
+1. Un **rendez-vous fixe** par semaine, à heure fixe, même court.
+2. Une **liste de missions** avec un résultat visible pour chacune.
+3. Une **règle** sur ce que vous pouvez noter, photographier, emporter.
+
+!scene [Le vendredi à 16 h] « Quinze minutes chaque vendredi, cela vous va ? » Basile cherche son agenda, puis ses lunettes. « Parfait. Qu’est-ce que je dois préparer ? » « Rien. Moi, j’arriverai avec trois questions. » Basile sourit : « Alors c’est vous qui dirigez la réunion. » Il a raison. Diriger une petite réunion, c’est déjà le programme de l’UE 13.
+
+## Poser une question sans s’excuser
+
+Beaucoup de stagiaires n’osent pas demander. Ils passent deux heures sur un problème de deux minutes. Adoptez la **règle du quart d’heure** : on cherche quinze minutes, on note ce que l’on a essayé, puis on demande.
+
+| Question floue | Question efficace |
+| « Ça ne marche pas » | « Le rapprochement de juin a 84 € d’écart. J’ai vérifié les chèques. Où regarder ensuite ? » |
+| « Je fais quoi ? » | « J’ai fini les relevés. Je commence les factures ou les frais ? » |
+
+La seconde colonne donne le problème, l’effort et une proposition. On vous répond en trente secondes, avec plaisir.
+
+?! Vous êtes stagiaire depuis trois jours. Un logiciel refuse d’enregistrer une facture. Écrivez le message que vous envoyez à votre tuteur, en 45 mots au plus.
+> **Modèle.** Bonjour Basile, le logiciel refuse la facture 2026-118 : il affiche « période close ». J’ai vérifié la date, c’est bien le 30 mai. Je pense qu’il faut la passer en juin, mais je préfère votre accord. Je continue les suivantes en attendant. Anouk
+> Ce modèle fait 44 mots.
+> **À remarquer.** Le message d’erreur exact, ce qui a été vérifié, une hypothèse, et le travail continue.
+
+= Organigramme : Schéma qui montre les personnes d’une organisation et qui dépend de qui.
+= Regard neuf : Capacité d’un nouvel arrivant à remarquer ce que les habitués ne voient plus.
+
+!retenir Votre étonnement dure dix jours : notez-le. Dessinez l’organigramme, puis le chemin réel de l’information. Obtenez un rendez-vous fixe, des missions claires et une règle sur les notes. Cherchez un quart d’heure, puis demandez.
+
+# Le carnet de bord | 1
+
+Le carnet d’Anouk a une tache de thé en page 4, un ticket de bus en page 9 et une phrase soulignée deux fois en page 12 : « M. Pétrus dit que l’ordinateur le regarde de travers. » En février, cette phrase ouvrira la meilleure partie de son rapport.
+
+La mémoire est une mauvaise secrétaire. Elle garde les moments forts et jette les détails. Or l’analyse se nourrit de détails.
+
+## Dix minutes, cinq lignes
+
+Chaque soir, avant de partir, notez cinq choses.
+
+| Ligne | Exemple d’Anouk, 12 juin |
+| Un fait | trois clients ont appelé pour la même question |
+| Une phrase entendue | « Je ne sais jamais si c’est bien parti. » |
+| Un chiffre | 25 minutes de saisie pour un dossier papier |
+| Une surprise | la plateforme envoie un accusé, personne ne le montre |
+| Une question | pourquoi ne pas le montrer ? |
+
+Relisez la colonne de droite. En cinq lignes, elle contient un problème, une cause possible et une solution. Anouk ne le voit pas encore. Elle le verra en relisant.
+
+Dix minutes par jour pendant dix semaines font 50 × 10 = 500 minutes, soit un peu plus de **huit heures**. C’est le meilleur placement de tout votre stage.
+
+## Séparer les faits et les avis
+
+Un **fait** peut être vérifié par quelqu’un d’autre. Un **avis** dépend de celui qui parle.
+
+| Fait | Avis |
+| La cliente a attendu douze minutes | La cliente a attendu trop longtemps |
+| Six courriels sur dix restent sans réponse | Les clients s’en moquent |
+| Le formulaire a dix-neuf cases | Le formulaire est absurde |
+
+Notez les deux, dans deux colonnes ou avec deux couleurs. Le fait servira de **preuve**, l’avis de **piste**.
+
+? « Le client était furieux. » Fait ou avis ?
++ Un avis : on interprète. Le fait serait : il a parlé fort et il est parti sans signer
+~ Un fait : tout le monde l’a vu
+~ Ni l’un ni l’autre
+> « Furieux » est une interprétation, probablement juste. Décrivez ce que vous avez vu et entendu, puis proposez l’interprétation.
+
+## Protéger en écrivant
+
+Un carnet se perd. Il se lit par-dessus l’épaule dans le bus. Prenez trois habitudes.
+
+- Une **lettre** à la place du nom : « client G. ».
+- Pas de mot de passe, pas de numéro de compte, pas d’adresse.
+- La **clé** des lettres reste au cabinet, dans un fichier protégé.
+
+!attention [La photo de l’écran] Photographier un écran « pour s’en souvenir » est tentant. L’image part aussitôt dans la mémoire de votre téléphone, souvent copiée en ligne. Recopiez l’idée, jamais les données.
+
+## Relire le vendredi
+
+Le vendredi, relisez la semaine avec un crayon et cherchez ce qui **se répète**. Une chose vue une fois est une anecdote. Vue cinq fois, c’est un sujet.
+
+%barres Ce qui revient dans le carnet d’Anouk en dix semaines : Factures en papier 14 fois > Retard d’envoi 9 fois > Mots mal compris 8 fois > Pannes d’outil 3 fois
+
+Anouk n’a pas choisi son sujet. Elle l’a **compté**.
+
+## Trois formats possibles
+
+| Format | Avantage | Limite |
+| Cahier en papier | rapide, sans batterie | difficile à chercher |
+| Fichier texte daté | on retrouve un mot | il faut l’ouvrir |
+| Tableau | on trie, on compte | froid pour les phrases |
+
+Le meilleur format est celui que vous utiliserez un soir de fatigue. Pour beaucoup, c’est un cahier.
+
+?! Voici un extrait brut : « Super journée ! Mme R. est arrivée hyper en retard et elle était de mauvaise humeur, elle n’avait évidemment pas ses papiers, comme d’hab. Basile a été génial. » Réécrivez-le en trois faits et un avis séparé.
+> **Fait 1.** La cliente R. est arrivée à 10 h 25 pour un rendez-vous à 10 h.
+> **Fait 2.** Elle n’avait pas apporté ses relevés. C’est la troisième fois depuis avril.
+> **Fait 3.** Basile lui a proposé de les photographier et de les envoyer avant 18 h. Elle l’a fait à 16 h 10.
+> **Avis.** La photo lui convient mieux que le papier. À vérifier avec d’autres clients.
+> L’heure, le nombre de fois et le résultat ont remplacé « hyper », « évidemment » et « comme d’hab ». Le lecteur peut maintenant se faire son opinion.
+
+= Carnet de bord : Cahier où l’on note chaque jour des faits, des phrases, des chiffres et des questions.
+= Fait : Information que quelqu’un d’autre peut vérifier.
+
+!retenir Cinq lignes chaque soir : un fait, une phrase, un chiffre, une surprise, une question. Faits d’un côté, avis de l’autre. Des lettres à la place des noms. Le vendredi, on cherche ce qui se répète.
+
+# Ce que l’on a le droit de dire | 1
+
+« Le garage Pétrus a perdu quatorze mille euros ! » crie Cordialement, un mardi, devant trois clients. Le silence qui suit est très long. Mme Pivoine pose un torchon sur la cage. Éléonore réunit l’équipe à midi. Ordre du jour : qui a parlé devant l’oiseau ?
+
+## Le secret professionnel
+
+Le **secret professionnel** interdit de révéler ce que l’on apprend dans l’exercice de son métier. L’expert-comptable y est tenu, ses collaborateurs aussi, et le stagiaire également. En France, l’article 226-13 du code pénal prévoit jusqu’à un an d’emprisonnement et 15 000 € d’amende.
+
+| Situation | Permis ? |
+| Parler d’un dossier avec son tuteur | oui |
+| Raconter une perte à ses parents | non |
+| Citer le client dans son rapport, avec son nom | non |
+| Décrire un cas rendu anonyme | oui, avec l’accord du cabinet |
+| En parler deux ans après le stage | non |
+
+Le secret ne finit pas avec le stage. Il n’a pas non plus d’exception pour les examens. Le jury est tenu à la discrétion, mais votre rapport passera par beaucoup de mains.
+
+En dehors des cabinets, un salarié ou un stagiaire garde aussi une obligation de **discrétion** : prix, projets, salaires, clients. La mairie de Malo publie son budget. Elle ne publie pas la situation des familles qui demandent une aide.
+
+? Dans le train, Anouk téléphone à une amie : « J’ai un client garagiste, tu verrais ses comptes… » Le garagiste est assis derrière elle. Est-ce le seul problème ?
++ Non : même sans lui, elle ne devait pas en parler
+~ Oui : il fallait vérifier les sièges
+~ Oui : elle n’a pas dit le nom
+> Le secret ne dépend pas de qui écoute. Un métier, une ville, un détail, et la personne est reconnue.
+
+## Rendre anonyme pour de vrai
+
+**Anonymiser**, c’est retirer tout ce qui permet de reconnaître quelqu’un. Changer le nom ne suffit pas.
+
+| Version | Reconnaissable ? |
+| Le garage Pétrus, à Clairbourg, 14 000 € de perte | oui, tout de suite |
+| Le garage P., à Clairbourg, 14 000 € de perte | oui, il n’y en a qu’un |
+| Un artisan de la région, perte de 13 987 € | peut-être, le chiffre est exact |
+| Un artisan de moins de dix salariés, en légère perte | non |
+
+Quatre outils vous aident : la **lettre** (client G.), la **catégorie** (un artisan), l’**arrondi** (environ 14 000 €) et la **transformation**. Transformer, c’est multiplier tous les montants par un même nombre, par exemple 1,3. Les proportions restent vraies.
+
+!exemple [La note à écrire sous le tableau] « À la demande du cabinet, les montants ont été multipliés par un coefficient. Les proportions et les évolutions sont exactes. » Deux phrases, et votre tableau devient publiable.
+
+? Un tableau transformé montre 26 000 € de charges et 20 000 € de produits. Le vrai chiffre des charges est de 20 000 €. Quel est le vrai montant des produits ?
++ Environ 15 385 €
+~ 14 000 €
+~ 26 000 €
+> Le coefficient est 26 000 ÷ 20 000 = 1,3. Donc 20 000 ÷ 1,3 ≈ 15 385 €. Le rapport entre charges et produits reste de 1,3 : l’analyse est la même.
+
+## Demander l’accord, simplement
+
+Demandez dès la première semaine, puis une seconde fois avant le dépôt. Gardez une trace écrite.
+
+!exemple [Le courriel de Malo] **Objet : Rapport d’examen, accord sur trois éléments**
+! Bonjour Madame Tixier,
+! Mon rapport cite le nom de la mairie, un graphique des délais de paiement et un extrait anonyme d’un échange avec une commerçante. Vous trouverez les quatre pages concernées en pièce jointe.
+! Pouvez-vous me dire avant le 29 janvier si vous êtes d’accord, ou ce qu’il faut modifier ?
+! Merci pour votre aide,
+! Malo Kervella
+
+Le message désigne des **pages précises** et une **date**. Demander « Puis-je tout utiliser ? » oblige l’autre à dire non par prudence.
+
+## Un rapport confidentiel ?
+
+Certaines entreprises demandent la mention « confidentiel » sur la couverture. Cela ne règle pas tout : le jury doit pouvoir lire et questionner. Si l’essentiel de votre sujet est secret, changez de sujet en juin, pas en janvier.
+
+?! Rendez ce paragraphe publiable sans perdre l’idée : « Coralie Lemoine, du salon Mèche Folle à Clairbourg, a oublié 23 factures en 2025 parce qu’elle divorçait. Elle a payé 1 150 € d’amende. »
+> **Modèle.** Une commerçante du secteur des services avait omis une vingtaine de factures au cours d’une année difficile. Cette omission lui a coûté plus de mille euros. Elle a depuis choisi un envoi automatique.
+> **À remarquer.** Le nom, l’enseigne et la ville ont disparu. Le divorce aussi : c’est la vie privée, et il n’apporte rien à l’analyse. Les chiffres sont arrondis. L’idée est intacte : un oubli coûte cher, un automatisme protège.
+
+= Secret professionnel : Obligation légale de ne pas révéler ce que l’on apprend dans son métier.
+= Discrétion professionnelle : Devoir de tout salarié de ne pas divulguer les informations internes de son employeur.
+= Anonymisation : Retrait de tout élément qui permet de reconnaître une personne ou une entreprise.
+
+!retenir Le stagiaire est tenu au secret, pendant et après. Anonymiser, c’est retirer le nom et les détails qui trahissent. On peut transformer des montants si on l’écrit. Un accord écrit, page par page, avant le dépôt.
+
+# Du constat à la question | 1
+
+« J’ai mon sujet », annonce Anouk. « La facture électronique. » Basile hoche la tête : « C’est un sujet comme l’océan est une baignoire. » Il prend une feuille et dessine un entonnoir. Ils mettront trois vendredis à le remplir.
+
+## L’entonnoir
+
+Une bonne question se trouve en resserrant.
+
+| Étage | Anouk | Malo |
+| Domaine | la numérisation | la trésorerie |
+| Thème | la facture électronique | les fournisseurs |
+| Constat | 40 clients sur 140 envoient tout en papier | 26 jours pour payer |
+| Question | comment la rendre utile, et pas seulement obligatoire, aux plus petits clients ? | comment payer plus vite sans contrôler moins ? |
+
+Le **constat** est l’étage décisif. Il vient de votre stage. Personne d’autre ne peut l’écrire à votre place. Sans lui, vous ferez un exposé.
+
+%pyramide De l’idée à la question : Une question > Un constat du stage > Un thème > Un domaine
+
+## Ce qui fait une bonne problématique
+
+Une **problématique** est une question qui demande une analyse. On ne peut y répondre ni par oui, ni par non, ni par une définition.
+
+| Question | Défaut |
+| Qu’est-ce que la facture électronique ? | une définition suffit |
+| La facture électronique est-elle obligatoire ? | oui, fin du rapport |
+| Quel est l’avenir du numérique en Europe ? | trop vaste, aucun lien avec le stage |
+| Pourquoi M. P. est-il têtu ? | une personne, pas un problème |
+| Comment convaincre tous les Français ? | hors de portée |
+
+Trois débuts marchent bien : **comment**, **pourquoi**, **dans quelle mesure**. Le troisième est utile quand la réponse sera nuancée : « Dans quelle mesure un contrôle trimestriel réduit-il les corrections de fin d’année ? »
+
+? Quelle question convient à Samira ?
++ Comment une petite association peut-elle garder sa comptabilité à jour quand sa seule comptable s’en va ?
+~ Les associations sont-elles utiles ?
+~ Qu’est-ce qu’un bénévole ?
+> Elle part d’un fait vécu, elle appelle des solutions et elle se rattache au contrôle interne, donc à l’UE 11.
+
+## Le lien avec le DCG
+
+La partie principale du rapport se rattache à **au moins une UE** du diplôme. Nommez-la dès l’introduction.
+
+| Sujet | UE concernées |
+| Facture électronique | 8 systèmes d’information, 4 droit fiscal, 7 management |
+| Délai de paiement d’une mairie | 11 contrôle de gestion, 6 finance |
+| Départ de la comptable | 11 contrôle de gestion, 3 droit social |
+| Corrections de fin d’année | 9 comptabilité, 11 contrôle de gestion |
+
+Ne citez que les matières que vous **utilisez** vraiment. Le jury peut vous interroger sur chacune. Annoncer sept UE, c’est ouvrir sept portes à sept questions.
+
+## Le test des cinq oui
+
+Avant de commencer, répondez honnêtement.
+
+1. Ai-je vu ce problème de mes yeux ?
+2. Ai-je au moins trois sources différentes ?
+3. Ai-je des chiffres, même modestes ?
+4. Puis-je expliquer chaque mot de ma question ?
+5. Ai-je le droit d’en parler ?
+
+Quatre oui : on peut avancer en réparant le cinquième. Trois oui : on change la question. C’est plus rapide que de changer trente pages.
+
+!exemple [Le sujet abandonné de Timéo] Timéo voulait traiter des prix pratiqués par la fiduciaire. Oui, oui, oui, oui. Au cinquième point, Mme Schmit a souri : « Non. » Il a gardé son étonnement et déplacé la question vers les corrections de fin d’année. Il a perdu deux jours. En janvier, il aurait perdu deux mois.
+
+## Faire valider
+
+Présentez votre question à trois personnes : votre tuteur, un enseignant ou un ancien candidat, et quelqu’un qui ne connaît rien au sujet. Le tuteur dit si elle est vraie. L’enseignant dit si elle est assez riche. Le troisième dit si elle est claire.
+
+!scene [L’avis de Mme Pivoine] « Comment un cabinet peut-il rendre la facture électronique utile, et pas seulement obligatoire, à ses plus petits clients ? » lit Anouk. Mme Pivoine réfléchit. « Utile… oui. Parce que là, ils ont surtout l’impression qu’on leur ajoute une corvée. » Anouk note la phrase mot pour mot. Elle sera citée page 21.
+
+?! Voici un constat : « Dans une boutique, un inventaire sur deux présente un écart de plus de 2 %. » Proposez une question faible, une question forte et les UE concernées. Expliquez en une ligne ce qui rend la seconde meilleure.
+> **Faible.** Qu’est-ce qu’un inventaire ?
+> **Forte.** Comment une petite boutique peut-elle réduire ses écarts d’inventaire sans fermer deux jours par mois ?
+> **UE.** 9 comptabilité pour les stocks, 11 contrôle de gestion pour la mesure et les écarts.
+> **Pourquoi.** La seconde contient un problème, une contrainte et un lieu. Elle demande de chercher des causes, puis de comparer des solutions.
+
+= Problématique : Question centrale, née d’un constat, à laquelle le rapport répond.
+= Constat : Fait observé, daté et vérifiable, qui sert de point de départ.
+
+!retenir Domaine, thème, constat, question. Le constat vient du stage. La question commence par comment, pourquoi ou dans quelle mesure. Au moins une UE du DCG, vraiment utilisée. Cinq oui avant d’écrire.
+
+# Quand l’expérience remplace le stage | 1
+
+Samira Benali travaille depuis trois ans pour l’association Les Toits Solidaires. Elle saisit les loyers, les dons, les factures de plombier. Un soir, elle demande à son frère : « Tu crois que je dois faire un stage dans mon propre bureau ? » Non. L’épreuve admet une **expérience professionnelle au moins équivalente**.
+
+## Ce que dit la règle
+
+L’arrêté parle d’un stage d’au moins huit semaines **ou** d’une expérience professionnelle au moins équivalente. Le rapport et l’oral sont les mêmes. L’attestation aussi : l’employeur y indique la période, le lieu et les missions.
+
+| Point | Stagiaire | Salarié |
+| Durée | huit semaines au moins | équivalente au moins |
+| Preuve | attestation de l’employeur | attestation de l’employeur |
+| Terrain | comptabilité ou finance | comptabilité ou finance |
+| Rapport | 40 pages au plus | 40 pages au plus |
+| Oral | une heure au plus | une heure au plus |
+
+Si votre poste mélange plusieurs tâches, faites écrire dans l’attestation celles qui touchent à la **comptabilité** ou à la **finance**. En cas de doute, demandez un avis écrit au service des examens avant l’inscription, pas après.
+
+## Le piège du salarié
+
+Un stagiaire découvre. Un salarié connaît. C’est une force, et c’est un danger.
+
+| Le salarié risque de… | Il peut… |
+| tout trouver normal | inviter un regard extérieur |
+| écrire « nous faisons toujours ainsi » | demander « depuis quand, et pourquoi ? » |
+| défendre son service | présenter aussi ce qui ne marche pas |
+| employer des sigles maison | les faire relire par un voisin |
+| manquer de temps | écrire une heure, deux soirs par semaine |
+
+Samira a demandé à une amie infirmière de passer une matinée avec elle. L’amie a posé une question : « Pourquoi une seule personne sait-elle faire la paie ? » Samira avait son sujet sous les yeux depuis trois ans.
+
+? Quel est le premier effort d’un salarié qui écrit son rapport ?
++ Prendre de la distance avec ce qu’il connaît trop bien
+~ Écrire plus de pages que les autres
+~ Cacher les difficultés du service
+> Le jury attend du recul. Reconnaître une faiblesse de son service, avec respect, est une preuve de maturité.
+
+## L’histoire de Samira
+
+En septembre 2025, Mme Grall, seule comptable de l’association, part à la retraite. Elle emporte sans le vouloir ce que personne n’avait écrit. Pendant sept semaines, aucune facture n’est enregistrée. Un fournisseur coupe le chauffage d’un immeuble.
+
+Samira reconstruit tout. Elle écrit vingt-deux fiches d’une page : payer un plombier, enregistrer un don, préparer la réunion du trésorier. Elle forme une seconde personne. En février 2026, elle est absente deux semaines. Cette fois, tout continue.
+
+%flux La continuité, d’après Samira : Une seule personne sait > Elle part > Tout s’arrête > On écrit > On partage > Tout continue
+
+Voilà un avant, un après, une cause, une solution et une limite. C’est un rapport.
+
+## Transformer l’expérience en analyse
+
+Un récit devient une analyse quand on pose quatre questions à chaque étape.
+
+1. **Que s’est-il passé ?** Sept semaines sans enregistrement.
+2. **Pourquoi ?** Une seule personne détenait le savoir. Rien n’était écrit.
+3. **Que dit le cours ?** Le contrôle interne demande de répartir les tâches et de décrire les procédures.
+4. **Qu’est-ce que cela vaut ?** Les fiches ont tenu deux semaines. Tiendraient-elles six mois, avec un changement de logiciel ?
+
+!attention [Le règlement de comptes] Un rapport n’est pas l’endroit où l’on se venge d’un chef. Parlez de faits et d’organisation. « La procédure n’était pas écrite » suffit. « M. X n’a jamais rien fait » dit surtout quelque chose de vous.
+
+## Demander l’accord de son employeur
+
+Un salarié a encore plus à perdre qu’un stagiaire si son rapport choque. Présentez le projet tôt, montrez l’intérêt pour le service, proposez de remettre une copie des conclusions. Samira a offert ses vingt-deux fiches. Le trésorier a dit oui en deux minutes.
+
+?! Paul est aide-comptable depuis cinq ans dans une menuiserie. Il pense : « Je n’ai rien à dire, il ne se passe jamais rien ici. » Posez-lui quatre questions qui feront apparaître un sujet.
+> Qu’est-ce que tu fais deux fois ? Une double saisie cache un problème d’outil.
+> Qu’est-ce que l’on te demande toujours en urgence ? Une urgence répétée est un défaut d’organisation.
+> Que se passe-t-il quand tu es en vacances ? La réponse mesure la fragilité du service.
+> Qu’est-ce qui a changé depuis deux ans ? Un nouveau logiciel, une nouvelle règle, un nouveau client donnent un avant et un après.
+
+= Expérience professionnelle équivalente : Travail d’une durée au moins égale à celle du stage, dans la comptabilité ou la finance.
+= Procédure : Description écrite et ordonnée d’une façon de faire.
+
+!retenir Une expérience au moins équivalente remplace le stage. Même rapport, même oral, même attestation. Le salarié doit surtout prendre du recul : que s’est-il passé, pourquoi, que dit le cours, qu’est-ce que cela vaut ?
+# De quoi ai-je besoin ? | 2
+
+Anouk tape « facture électronique » dans un moteur de recherche. La machine répond en une demi-seconde : des millions de pages. Anouk en ouvre onze, en lit deux, en comprend une, et ferme l’ordinateur avec mal à la tête. Basile lève un sourcil : « Tu as cherché. Tu n’as rien demandé. »
+
+Chercher commence avant l’écran, avec un crayon.
+
+## Écrire son besoin
+
+Un **besoin d’information** tient en quatre questions.
+
+| Question | Réponse d’Anouk |
+| Quoi ? | à quelle date un artisan doit-il émettre des factures électroniques ? |
+| Pour quoi faire ? | écrire une page de contexte |
+| Avec quelle précision ? | la date exacte et son texte officiel |
+| Pour quand ? | vendredi |
+
+La troisième ligne change tout. « En gros, l’an prochain » suffit pour discuter à la machine à café. Un rapport exige « le 1er septembre 2027 », avec la source.
+
+La deuxième ligne évite de trop chercher. Une page de contexte demande trois bonnes sources. Une partie entière en demande quinze.
+
+? Malo écrit : « J’ai besoin d’informations sur les délais. » Que manque-t-il ?
++ Presque tout : quels délais, pour quel usage, avec quelle précision, pour quand
+~ Rien, le sujet est clair
+~ Le nom du moteur de recherche
+> « J’ai besoin du délai légal de paiement d’une commune, avec l’article de loi, pour ma partie 3, avant jeudi. » Cette fois, on peut chercher, et on saura quand s’arrêter.
+
+## Ce que je sais, ce que je crois, ce que j’ignore
+
+Avant de chercher, remplissez trois colonnes.
+
+| Je sais | Je crois | J’ignore |
+| La réception est obligatoire depuis septembre 2026 | Les petits clients refusent | Combien ils sont |
+| Un PDF par courriel ne suffit pas | C’est une question d’âge | Ce qui les bloque |
+| Le cabinet a 140 clients | Cela coûte cher | Le coût réel |
+
+La colonne du milieu est la plus dangereuse. Ce que l’on **croit** se déguise en ce que l’on sait. « C’est une question d’âge » : Anouk en était sûre. Son enquête montrera le contraire. Le client le plus rapide a 71 ans, et il joue aux échecs en ligne.
+
+%flux De l’idée à la recherche : Trier ce que je sais > Repérer ce que je crois > Écrire ce que j’ignore > Chercher
+
+## Des mots pour chercher
+
+Un moteur ne comprend pas vos soucis, il compare des mots. Donnez-lui les bons. Pour chaque idée, cherchez quatre variantes.
+
+| Idée | Synonyme | Plus large | Plus précis |
+| facture électronique | e-facturation | dématérialisation | plateforme agréée |
+| petite entreprise | TPE | entreprise | artisan |
+| résistance | réticence | changement | peur de l’erreur |
+| délai de paiement | retard | trésorerie | délai global de paiement |
+
+Si vous trouvez **trop**, prenez la colonne de droite. Si vous ne trouvez **rien**, prenez la colonne du milieu.
+
+Le bon mot est souvent celui du métier. Malo cherchait « temps pour payer les factures d’une mairie ». Mme Tixier lui a donné l’expression officielle : « délai global de paiement ». Les bons documents sont apparus aussitôt.
+
+## Savoir s’arrêter
+
+On peut chercher toute sa vie. Trois signaux disent « stop ».
+
+- Trois sources sérieuses et indépendantes **disent la même chose**.
+- Les nouvelles pages **ne vous apprennent plus rien**.
+- La **date** que vous vous êtes fixée est arrivée.
+
+!scene [Vendredi, 17 h] « J’ai encore quarante-deux onglets ouverts », avoue Anouk. « Lequel répond à ta question ? » « Le troisième. Je l’ai trouvé mardi. » Basile ferme doucement l’ordinateur. « Alors, depuis mardi, tu ne cherches plus. Tu te rassures. »
+
+?! Choisissez une question de votre rapport. Écrivez le besoin en quatre lignes, puis la liste « je sais, je crois, j’ignore » avec une ligne dans chaque colonne, et enfin trois mots-clés avec leurs variantes.
+> **Exemple de Samira.** Quoi : que prévoit une association quand sa seule comptable part ? Pour quoi : écrire la partie « causes ». Précision : des principes reconnus et un exemple. Date : dimanche.
+> **Je sais** : sept semaines sans enregistrement. **Je crois** : c’est rare. **J’ignore** : ce que recommandent les professionnels.
+> **Mots-clés** : continuité d’activité, contrôle interne, séparation des tâches. Plus large : gestion des risques. Plus précis : fiche de procédure.
+
+= Besoin d’information : Ce qu’il faut savoir, pour quel usage, avec quelle précision et pour quand.
+= Mot-clé : Mot important que l’on donne à un outil de recherche.
+
+!retenir Quoi, pour quoi faire, quelle précision, pour quand. Je sais, je crois, j’ignore. Quatre variantes par mot-clé. On s’arrête quand trois bonnes sources concordent.
+
+# Les familles de sources | 2
+
+Timéo rapporte une information capitale : « ComptaKing77 dit que l’on peut déduire son chien si c’est un chien de garde. » Mme Schmit pose sa tasse. « Et la loi, que dit-elle du chien ? » Personne, sur le forum, ne l’avait lue. Le chien dort sous le bureau, sans statut fiscal clair.
+
+Toutes les sources ne se valent pas. Cela ne veut pas dire que certaines sont inutiles. Cela veut dire que chacune a son **emploi**.
+
+## Primaire, secondaire, tertiaire
+
+| Famille | Définition | Exemples |
+| Primaire | le document d’origine | loi, bilan, enquête, entretien |
+| Secondaire | quelqu’un explique ou commente | manuel, article, guide |
+| Tertiaire | un outil pour trouver | catalogue, encyclopédie, annuaire |
+
+La recherche va souvent du bas vers le haut. L’encyclopédie donne les mots. Le manuel explique. La loi prouve.
+
+%pyramide Du plus sûr au plus général : La loi, le compte, le fait > Le manuel, l’article > L’encyclopédie, le catalogue
+
+Pour un fait **important**, celui qui porte votre raisonnement, remontez toujours à la source primaire. Pour un détail de contexte, un bon manuel suffit.
+
+? Un article de journal annonce : « Le délai moyen de paiement des communes baisse. » Quelle est la source primaire ?
++ Le rapport de l’Observatoire des délais de paiement
+~ L’article de journal
+~ Le moteur de recherche
+> Le journaliste a lu le rapport. Lisez-le aussi : vous y trouverez le chiffre par taille de commune, que l’article avait laissé de côté.
+
+## Interne ou externe
+
+| Source interne | Source externe |
+| tableaux de bord, procédures | lois, statistiques |
+| comptes, factures | manuels, articles |
+| entretiens avec l’équipe | sites officiels |
+| courriels, comptes rendus | avis d’experts |
+
+Un bon rapport **croise** les deux. L’interne montre ce qui se passe ici. L’externe dit si c’est normal. Malo mesure 26 jours pour payer. Est-ce beaucoup ? Seul un chiffre extérieur répond : en 2025, les communes françaises de 10 000 à 49 999 habitants payaient en moyenne en 23,1 jours. Clairbourg a 12 000 habitants. Elle est donc un peu plus lente que ses semblables.
+
+%barres Délai moyen de paiement : Communes de 10 000 à 49 999 habitants, 2025 23,1 jours > Mairie de Clairbourg, octobre 2026 26 jours
+
+## Orale, écrite, visuelle
+
+Une source n’est pas forcément un texte. Un entretien, une visite, une photographie de rayon, un schéma de circuit sont des sources. Mme Pivoine sait depuis vingt ans pourquoi les clients viennent le lundi. Aucun livre ne le dit.
+
+Une source orale se **note** : date, lieu, fonction de la personne, accord pour être citée.
+
+## La bonne quantité
+
+Combien de sources pour un rapport de quarante pages ? Aucune règle officielle ne fixe un nombre. Un ordre de grandeur raisonnable aide à se situer.
+
+| Type | Nombre utile |
+| Textes officiels | 3 à 5 |
+| Livres et manuels | 2 à 4 |
+| Articles et rapports | 5 à 8 |
+| Statistiques | 2 ou 3 |
+| Entretiens | 3 à 12 |
+
+Mieux vaut quinze sources lues que soixante sources décoratives. Le jury adore demander : « Dans votre bibliographie, vous citez ce livre. Qu’en avez-vous retenu ? »
+
+!attention [La bibliographie de façade] Ne citez jamais un document que vous n’avez pas ouvert. Une seule question suffit à faire tomber le décor.
+
+?! Classez ces six documents : primaire, secondaire ou tertiaire ; interne ou externe. Le guide de l’ordre des experts-comptables sur la facturation, le registre du courrier du cabinet, un arrêté, un entretien avec Coralie du salon Mèche Folle, un manuel d’UE 8, le catalogue de la bibliothèque.
+> Guide de l’ordre : **secondaire, externe**. Il explique une règle qu’il n’a pas écrite.
+> Registre du courrier : **primaire, interne**. C’est la trace d’origine.
+> Arrêté : **primaire, externe**.
+> Entretien avec Coralie : **primaire, externe**, car elle est cliente. Vous l’avez produit vous-même.
+> Manuel d’UE 8 : **secondaire, externe**.
+> Catalogue : **tertiaire, externe**.
+
+= Source primaire : Document d’origine, sans intermédiaire.
+= Source secondaire : Document qui explique, résume ou commente une source d’origine.
+= Source tertiaire : Outil qui aide à trouver d’autres documents.
+
+!retenir Primaire pour prouver, secondaire pour comprendre, tertiaire pour trouver. On croise l’interne et l’externe. Une source orale se note. On ne cite que ce que l’on a lu.
+
+# Trouver la règle : droit et fiscalité | 2
+
+« C’est la loi », dit M. Loubet, éleveur, en croisant les bras. « Laquelle ? » demande Anouk. « Celle que tout le monde connaît. » Anouk vérifie. La loi que tout le monde connaît n’existe pas. En revanche, il y a un arrêté que personne ne connaît, et qui dit l’inverse.
+
+## L’escalier des textes
+
+Vous l’avez étudié en UE 1 : les règles forment une **hiérarchie**. En recherche, elle vous dit où regarder.
+
+| Niveau | Exemple | Où le lire ? |
+| Constitution, traités | règlement européen sur les données | eur-lex.europa.eu |
+| Loi | code de commerce | Légifrance |
+| Décret, arrêté | arrêté du DCG | Légifrance, bulletins officiels |
+| Doctrine | commentaires du fisc | bofip.impots.gouv.fr |
+| Décisions de justice | arrêt de la Cour de cassation | courdecassation.fr, Légifrance |
+
+%pyramide L’escalier des textes : Constitution et traités > Lois et codes > Décrets et arrêtés > Doctrine et guides
+
+Un guide pratique explique. Il n’oblige pas. Quand un guide et une loi se contredisent, la loi gagne, et le guide est probablement ancien.
+
+## Lire un article sans se perdre
+
+Un article de code a trois pièges : sa **version**, ses **renvois**, ses **exceptions**.
+
+1. Vérifiez la **version en vigueur**. Légifrance affiche une date. Un article peut avoir changé dix fois.
+2. Suivez les **renvois**. « Dans les conditions prévues à l’article L. 441-10 » veut dire : lisez aussi celui-là.
+3. Cherchez les **exceptions**. Elles commencent souvent par « toutefois », « sauf », « par dérogation ».
+
+!exemple [Malo lit une règle] « Une commune dispose de trente jours pour payer. » Où est le piège ? Le point de départ. Le délai court à partir de la réception de la facture, ou de la livraison si elle a lieu après. Une facture envoyée avant la livraison ne fait donc pas gagner de temps au fournisseur.
+
+? Un article de Légifrance porte la mention « version en vigueur du 1er janvier 2020 au 31 décembre 2024 ». Pouvez-vous l’utiliser pour une situation de juin 2026 ?
++ Non, il faut la version en vigueur en juin 2026
+~ Oui, le numéro de l’article est le même
+~ Oui, si l’on cite la date
+> Un article garde son numéro et change de contenu. La version applicable est celle du jour des faits.
+
+## Les portes utiles en France
+
+- **Textes et codes** : legifrance.gouv.fr
+- **Commentaires fiscaux** : bofip.impots.gouv.fr
+- **Démarches expliquées simplement** : service-public.gouv.fr
+- **Règles comptables** : anc.gouv.fr
+- **Cotisations sociales** : boss.gouv.fr et urssaf.fr
+- **Données personnelles** : cnil.fr
+
+## Les portes utiles au Luxembourg
+
+- **Textes et codes** : legilux.public.lu
+- **Démarches expliquées simplement** : guichet.lu
+- **Impôts directs** : impotsdirects.public.lu
+- **TVA et enregistrement** : pfi.public.lu
+- **Sécurité sociale** : ccss.public.lu
+- **Droit du travail** : itm.public.lu
+- **Données personnelles** : cnpd.public.lu
+
+!luxembourg [Le réflexe de Timéo] Commencer par guichet.lu pour comprendre, puis ouvrir Legilux pour citer. Le premier explique en mots simples, le second fait foi.
+
+## Citer un texte
+
+Donnez la nature, la date ou le numéro, l’article, et la date de consultation si le texte est en ligne.
+
+- Arrêté du 4 août 2025 relatif au diplôme de comptabilité et de gestion, article 9.
+- Code du travail, article L. 124-6, version en vigueur au 1er juin 2026.
+
+Dans le corps du texte, une forme courte suffit : « l’article 9 de l’arrêté du 4 août 2025 ». La référence complète va dans la bibliographie.
+
+?! M. Loubet affirme : « On n’a pas le droit d’envoyer un stagiaire chez un client. » Décrivez en quatre étapes comment vous vérifiez cette affirmation.
+> 1. Je reformule en question : existe-t-il un texte qui interdit à un stagiaire de se déplacer chez un client ?
+> 2. Je lis la fiche officielle sur les stages, sur service-public.gouv.fr, pour trouver les interdictions prévues.
+> 3. Je remonte aux articles du code du travail cités par la fiche, dans leur version en vigueur.
+> 4. Je regarde la convention : les lieux et les activités y sont prévus, ou non. La réponse est donc : aucune interdiction générale, mais il faut que la convention le permette.
+
+= Version en vigueur : Texte tel qu’il s’applique à une date donnée.
+= Doctrine administrative : Commentaires publiés par l’administration pour expliquer comment elle applique la loi.
+
+!retenir Une loi se lit à la source, dans sa version en vigueur, avec ses renvois et ses exceptions. Guide pour comprendre, texte pour citer. Légifrance et BOFiP en France, Legilux et Guichet au Luxembourg.
+
+# Trouver un chiffre solide | 2
+
+Malo veut écrire : « La plupart des mairies paient en retard. » Mme Tixier demande : « La plupart, c’est combien ? » Malo cherche. Le chiffre dit le contraire. Il change sa phrase. Il vient d’éviter une très mauvaise minute devant le jury.
+
+## Les producteurs de chiffres
+
+| Producteur | Spécialité |
+| Insee | population, entreprises, prix, emploi en France |
+| Statec | les mêmes sujets au Luxembourg |
+| Eurostat | comparaisons entre pays européens |
+| Banque de France | crédit, défaillances, délais de paiement |
+| Crédoc | modes de vie, usages du numérique |
+| INPI, registres | comptes déposés par les sociétés |
+| data.gouv.fr | fichiers publics à télécharger |
+
+Préférez toujours **celui qui a compté** à celui qui raconte. Un site qui affiche « 73 % des entreprises… » sans dire qui a posé la question n’est pas une source, c’est une décoration.
+
+## La carte d’identité d’un chiffre
+
+Un chiffre solide a cinq papiers.
+
+| Question | Exemple |
+| Qui a compté ? | l’Observatoire des délais de paiement |
+| Quand ? | année 2025, publié en septembre 2026 |
+| Quoi exactement ? | le délai moyen, en jours |
+| Sur qui ? | les communes de 10 000 à 49 999 habitants |
+| Comment ? | à partir des paiements enregistrés |
+
+Le chiffre : **23,1 jours**. Dont 3,5 pour le comptable public. Et 20,4 % des paiements ont dépassé trente jours.
+
+Sans la ligne « sur qui », Malo aurait pris la moyenne de toutes les communes : 18 jours. Il aurait comparé Clairbourg, 12 000 habitants, à des villages de 300 habitants. La conclusion aurait été injuste.
+
+%barres Délai moyen de paiement des communes en 2025 : Moins de 500 habitants 12,3 jours > De 500 à 3 999 14,7 jours > De 4 000 à 9 999 19,5 jours > De 10 000 à 49 999 23,1 jours > De 50 000 à 99 999 26,7 jours > 100 000 et plus 23,2 jours
+
+? Que nous apprend ce graphique ?
++ Le délai augmente avec la taille, sauf pour les plus grandes communes
+~ Les petites communes paient toujours plus tard
+~ Toutes les communes dépassent trente jours
+> De 12,3 à 26,7 jours, la hausse est régulière, puis la dernière barre redescend. Aucune moyenne ne dépasse trente jours, mais une moyenne peut cacher des retards.
+
+## Pourcentage et point
+
+Le Crédoc indique qu’en juin 2025, 48 % de la population utilisait une IA générative en France, soit **15 points** de plus en un an. Un an plus tôt, c’était donc 33 %.
+
+La hausse est de 15 points. En pourcentage, elle est de 15 ÷ 33, soit environ **45 %**. Écrire « une hausse de 15 % » serait faux.
+
+| Expression | Calcul |
+| de 33 % à 48 % : + 15 points | 48 − 33 |
+| de 33 % à 48 % : + 45 % | 15 ÷ 33 |
+
+? Le taux de clients en papier passe de 30 % à 24 %. Que peut-on écrire ?
++ Une baisse de 6 points, ou de 20 %
+~ Une baisse de 6 %
+~ Une baisse de 24 %
+> 30 − 24 = 6 points. Et 6 ÷ 30 = 20 %. Les deux phrases sont justes, à condition d’employer le bon mot.
+
+## Les chiffres de votre stage
+
+Les meilleurs chiffres de votre rapport seront modestes et à vous. Malo a relevé 120 factures d’octobre, une par une. Il a noté quatre dates : arrivée, fin du contrôle, signature, paiement. Deux après-midi de travail. Personne ne l’avait jamais fait.
+
+Dites toujours **combien**, **quand** et **comment** vous avez compté. « Relevé de 120 factures reçues en octobre 2026, toutes celles du mois, dates lues dans le logiciel. »
+
+?! Vous lisez sur une affiche : « Notre logiciel fait gagner 40 % de temps ! » Écrivez les cinq questions de la carte d’identité, puis une phrase honnête que vous pourriez mettre dans un rapport.
+> Qui a compté ? Probablement l’éditeur du logiciel.
+> Quand ? Rien ne l’indique.
+> Quoi ? Le temps de quelle tâche ? La saisie, ou toute la comptabilité ?
+> Sur qui ? Combien d’entreprises, de quelle taille ?
+> Comment ? Avec un chronomètre, ou en demandant une impression ?
+> **Phrase honnête.** « L’éditeur annonce un gain de temps de 40 %, sans préciser la tâche mesurée ni le nombre d’entreprises. Notre propre essai, sur quatre dossiers, donne un gain de 25 minutes par mois et par dossier. »
+
+= Point de pourcentage : Différence entre deux pourcentages.
+= Producteur de données : Organisme qui a lui-même compté ou mesuré.
+
+!retenir Un chiffre a cinq papiers : qui, quand, quoi, sur qui, comment. On compare des choses comparables. Points et pourcentages ne se confondent pas. Un petit comptage à soi, bien décrit, vaut de l’or.
+
+# Les documents de l’entreprise | 2
+
+Dans la réserve du cabinet Boussole, une armoire porte l’étiquette « À jeter en 2009 ». Anouk y trouve une enquête de satisfaction, un plan du bureau et trois parapluies. L’enquête posait déjà la même question que la sienne : comment les clients envoient-ils leurs factures ? Personne n’avait lu les réponses.
+
+Une organisation sait beaucoup de choses. Elle ne sait pas toujours qu’elle les sait.
+
+## Où dorment les informations
+
+| Document | Ce qu’il révèle |
+| Tableau de bord | ce que la direction surveille |
+| Procédure | comment on devrait faire |
+| Compte rendu de réunion | ce qui a été décidé, et oublié |
+| Planning | qui est débordé, et quand |
+| Courriels types | le ton employé avec les clients |
+| Statistiques du téléphone | les heures et les motifs d’appel |
+| Site internet | l’image que l’on veut donner |
+
+L’écart entre deux documents est souvent plus intéressant que chacun d’eux. La procédure dit « réponse sous 48 heures ». Le registre montre cinq jours. Voilà un sujet.
+
+## Demander un document
+
+On ne fouille pas. On demande, avec une raison et une limite.
+
+| Demande maladroite | Demande efficace |
+| « Je peux voir vos dossiers ? » | « Pourrais-je consulter le registre du courrier de juin, sur place, pour compter les envois en papier ? » |
+| « Il me faut les chiffres. » | « Avez-vous un tableau qui donne le nombre de clients par mode d’envoi ? » |
+
+La seconde version précise **quoi**, **où** et **pourquoi**. La personne sait ce qu’elle accepte.
+
+? On vous refuse un document sur les salaires. Que faites-vous ?
++ J’accepte et je demande si une donnée générale, comme l’effectif, peut être utilisée
+~ J’insiste chaque jour
+~ Je le cherche dans l’imprimante
+> Un refus protège souvent quelqu’un. Une donnée plus générale suffit presque toujours à l’analyse.
+
+## Lire un document interne avec prudence
+
+Un document interne n’est pas neutre. Demandez-vous qui l’a écrit, pour qui, et ce qu’il ne dit pas.
+
+!exemple [Le tableau trop beau] Un tableau affiche « 98 % des clients satisfaits ». Anouk demande comment on l’a calculé. Réponse : « On a compté les réclamations. Trois sur 140. » Le tableau mesure les clients qui se plaignent, pas ceux qui sont contents. Un client déçu part souvent sans rien dire.
+
+Trois vérifications suffisent dans la plupart des cas.
+
+1. **La date.** Un organigramme de 2023 montre des gens partis.
+2. **La définition.** « Client actif » veut-il dire présent au fichier, ou facturé cette année ?
+3. **Le total.** Les parties font-elles la somme ? Un comptable a ce réflexe dans le sang.
+
+## Du document au tableau
+
+Anouk construit son premier tableau à partir du registre du courrier et du fichier des clients.
+
+| Mode d’envoi des factures | Clients | Part |
+| Tout en papier | 40 | 28,6 % |
+| Papier et courriel | 53 | 37,9 % |
+| Tout par la plateforme | 47 | 33,6 % |
+| **Total** | **140** | **100 %** |
+
+Les parts arrondies font 100,1 %. Ce n’est pas une erreur : c’est l’effet des **arrondis**. Écrivez-le en note. Un juré expert-comptable additionnera.
+
+? Un tableau donne 12 + 15 + 9 = 38. Que faites-vous ?
++ Je recompte : la somme fait 36, je cherche l’erreur avant d’utiliser le tableau
+~ Je recopie, c’est un document officiel
+~ J’écris « environ 38 »
+> Un écart de 2 signale une ligne oubliée ou un chiffre faux. Tant qu’on ne sait pas lequel, on n’utilise pas le tableau.
+
+## Garder la trace
+
+Pour chaque document interne, notez dans votre carnet : titre, auteur, date, page, permission obtenue. En février, vous écrirez « Source : cabinet Boussole, registre du courrier, juin 2026, relevé de l’auteure ».
+
+?! Vous étudiez les retards dans une école de musique. Citez quatre documents internes utiles, et dites pour chacun ce que vous espérez y trouver.
+> Le fichier des paiements : dates réelles des versements, donc le nombre de retards.
+> Le règlement intérieur : ce qui est demandé aux familles et les délais prévus.
+> Les courriels types de relance : le ton, la clarté, la date d’envoi.
+> Le calendrier des vacances : les retards suivent peut-être les congés. C’est une cause simple, à vérifier avant d’en imaginer de compliquées.
+
+= Document interne : Document produit par l’organisation pour son propre usage.
+= Tableau de bord : Petit ensemble de chiffres clés, suivis régulièrement pour décider.
+
+!retenir Une organisation dort sur ses informations. On demande un document précis, sur place, avec une raison. On vérifie date, définition et total. L’écart entre deux documents fait souvent naître un sujet.
+
+# Interroger un moteur de recherche | 2
+
+Mme Tixier regarde Malo chercher. Il tape une phrase entière, avec « bonjour » et « s’il vous plaît ». « C’est très poli », dit-elle. Puis elle tape quatre mots et deux petits signes. La bonne note officielle apparaît en première ligne.
+
+## Les signes utiles
+
+Les grands moteurs acceptent des **opérateurs**. Cinq suffisent pour tout un rapport.
+
+| On tape | On obtient |
+| "délai global de paiement" | l’expression exacte |
+| mairie -stationnement | les pages sans ce mot |
+| site:legifrance.gouv.fr stage | un seul site |
+| filetype:pdf bilan social | seulement des PDF |
+| Insee OR Statec | l’un ou l’autre |
+
+On peut les combiner : \`"facture électronique" artisan site:gouv.fr filetype:pdf\`. En une ligne, vous écartez les vendeurs de logiciels, les forums et les recettes de cuisine.
+
+? Malo tape : "délai global de paiement" commune -hôpital filetype:pdf. Que cherche-t-il ?
++ Des PDF sur le délai de paiement des communes, sans parler d’hôpitaux
+~ Des hôpitaux qui paient en retard
+~ Toutes les communes de France
+> Le signe moins écarte les pages qui parlent d’hôpitaux, dont la règle est différente : cinquante jours au lieu de trente.
+
+## Lire la page de résultats
+
+Avant de cliquer, regardez quatre choses.
+
+1. **L’adresse.** \`impots.gouv.fr\` est officiel. \`impots-gouv.exemple.com\` ne l’est pas, malgré son petit air sérieux.
+2. **La mention « sponsorisé ».** Quelqu’un a payé pour être en haut.
+3. **La date.** Une page de 2021 sur la réforme de la facture annonce des dates abandonnées depuis.
+4. **La réponse automatique.** Un résumé écrit par une IA apparaît parfois en tête. Il mélange des pages bonnes et mauvaises. Ouvrez la source.
+
+!attention [L’adresse déguisée] La vraie adresse se lit juste avant la première barre oblique. Dans \`legifrance.gouv.fr.exemple.com/loi\`, le vrai site est \`exemple.com\`. Le reste est un costume.
+
+## La méthode en quatre essais
+
+Ne changez pas tout à la fois. Avancez par petits essais et notez ce que chacun donne.
+
+| Essai | Recherche | Résultat |
+| 1 | facture électronique | trop large |
+| 2 | facture électronique artisan | beaucoup de publicités |
+| 3 | "facture électronique" artisan site:gouv.fr | dix pages officielles |
+| 4 | "plateforme agréée" micro-entreprise 2027 | la date exacte |
+
+%flux La recherche par essais : Mots simples > Mots du métier > Un site sérieux > Le mot précis
+
+Entre l’essai 1 et l’essai 4, Anouk a surtout appris un **mot** : « plateforme agréée ». Elle l’a trouvé dans la page de l’essai 3. Chaque lecture améliore la recherche suivante.
+
+## Au-delà du premier moteur
+
+Un moteur général ne voit pas tout. Beaucoup de documents se cachent dans des bases que l’on interroge depuis leur propre page : textes de loi, statistiques, comptes des sociétés, catalogue d’une bibliothèque. Quand le moteur général tourne en rond, allez frapper directement à la bonne porte.
+
+Changez aussi de moteur de temps en temps. Ils ne classent pas les pages de la même façon, et vos recherches passées influencent parfois ce que l’on vous montre. Une fenêtre de navigation privée limite cet effet.
+
+## Garder ce que l’on trouve
+
+Une bonne page se perd en trois jours. Notez aussitôt : auteur, titre, site, date de publication, adresse, **date de consultation**. Enregistrez les PDF importants dans un dossier. Une page web peut changer ou disparaître avant juin.
+
+?! Écrivez la recherche, avec ses signes, pour chacun de ces besoins. 1) Le texte exact de l’expression « relation de travail » sur le site de l’ITM luxembourgeoise. 2) Des PDF de l’Insee sur la création d’entreprises. 3) Des pages sur le bilan comptable, sans parler de bilan de santé.
+> 1. \`"relation de travail" site:itm.public.lu\`
+> 2. \`création d’entreprises site:insee.fr filetype:pdf\`
+> 3. \`bilan comptable -santé\`
+> Pour la troisième, « bilan comptable » entre guillemets marche aussi très bien. Plusieurs chemins mènent à la même page.
+
+= Opérateur de recherche : Signe ou mot qui précise une demande à un moteur de recherche.
+= Lien sponsorisé : Résultat affiché en tête parce que quelqu’un a payé.
+
+!retenir Guillemets, moins, site:, filetype:, OR. On lit l’adresse, la date et la mention « sponsorisé » avant de cliquer. On avance par petits essais, en gardant les mots du métier. On note la source tout de suite.
+
+# Livres, revues et bibliothèques | 2
+
+Anouk entre à la bibliothèque de Clairbourg pour la première fois depuis l’école primaire. « Je cherche des choses sur la peur du changement », dit-elle. La bibliothécaire ne lui montre pas un livre. Elle lui montre un **rayon**. « Celui que vous cherchez est rarement celui que vous demandez. Il est souvent juste à côté. »
+
+## Pourquoi un livre, encore ?
+
+| Document | Force | Faiblesse |
+| Livre | vue d’ensemble, notions solides | vieillit |
+| Revue | sujet récent et précis | demande des bases |
+| Site officiel | à jour | peu d’analyse |
+| Blog d’expert | concret | un seul point de vue |
+
+Le livre donne la **charpente**, l’article donne l’**actualité**. Une page d’introduction de manuel fait souvent gagner trois heures de recherche en ligne.
+
+## Trouver et lire vite
+
+Vous n’avez pas à lire un livre en entier. Commencez par cinq endroits.
+
+1. La **quatrième de couverture** : pour qui, sur quoi.
+2. La **date** et l’édition : un livre de droit fiscal de 2015 est un livre d’histoire.
+3. Le **sommaire** : quel chapitre me concerne ?
+4. L’**index**, à la fin : cherchez vos mots-clés.
+5. La **bibliographie** : elle vous donne d’autres bonnes adresses.
+
+Cinq minutes suffisent. Ensuite, lisez vraiment les vingt pages utiles, avec un crayon.
+
+? Quelle partie d’un livre vous mène à d’autres sources sérieuses ?
++ La bibliographie
+~ La couverture
+~ Le prix
+> On appelle cela « remonter le fil ». Un bon livre en cite dix autres. Un auteur cité partout est probablement important.
+
+## Les revues et les bases en ligne
+
+| Outil | Contenu |
+| Cairn.info | revues de sciences humaines et de gestion |
+| HAL | travaux de chercheurs, souvent gratuits |
+| Google Scholar | recherche dans les travaux universitaires |
+| Persée | anciens numéros de revues |
+| Presse professionnelle | actualité comptable et fiscale |
+
+Beaucoup de bibliothèques universitaires et municipales offrent un accès gratuit à des bases payantes. Demandez : votre carte ouvre parfois plus de portes que vous ne le croyez.
+
+!luxembourg [La Bibliothèque nationale] Au Luxembourg, la Bibliothèque nationale, à Kirchberg, propose une carte gratuite et un accès en ligne à de nombreuses revues par le portail a-z.lu. Timéo y a passé quatre samedis. Il recommande les fauteuils du deuxième étage.
+
+## La fiche de lecture
+
+Une lecture sans fiche s’évapore. La fiche tient sur une demi-page.
+
+| Rubrique | Exemple |
+| Référence complète | auteur, titre, éditeur, année |
+| Idée principale | en une phrase, avec vos mots |
+| Trois points utiles | avec le numéro de page |
+| Une citation courte | entre guillemets, avec la page |
+| Mon avis | ce qui sert à ma question, ce qui manque |
+
+La ligne « mon avis » est celle que tout le monde saute. C’est elle qui passera dans le rapport.
+
+!attention [Les guillemets dès la fiche] Si vous recopiez une phrase dans une fiche, mettez les guillemets **tout de suite**. Trois mois plus tard, vous ne saurez plus si elle est de vous. Beaucoup de plagiats commencent ainsi, sans mauvaise intention.
+
+## Lire un article difficile
+
+Un article de recherche peut effrayer. Lisez-le dans le désordre : le résumé, la conclusion, les titres, puis le milieu si nécessaire. Demandez-vous une seule chose : « Que me dit-il que je ne savais pas, et qui aide **ma** question ? » Si la réponse est « rien », refermez. Vous n’avez pas perdu votre temps, vous avez économisé celui du lecteur.
+
+?! Prenez un livre ou un article en rapport avec votre sujet. Écrivez une fiche de cinq lignes selon le modèle. Si vous n’en avez pas sous la main, faites la fiche de ce chapitre.
+> **Référence.** Manuel de l’UE 13, module 2, chapitre « Livres, revues et bibliothèques ».
+> **Idée.** Le livre donne la charpente d’un sujet, la revue donne l’actualité, et une fiche courte évite de tout oublier.
+> **Points utiles.** Cinq endroits à regarder d’abord ; la bibliographie mène à d’autres sources ; les guillemets se mettent dès la fiche.
+> **Citation.** « Une lecture sans fiche s’évapore. »
+> **Mon avis.** Utile pour organiser mes lectures. Il manque une liste de revues pour mon sujet : je vais la demander à la bibliothèque.
+
+= Fiche de lecture : Résumé court d’un document, avec sa référence, ses idées et un avis personnel.
+= Index : Liste alphabétique, à la fin d’un livre, qui renvoie aux pages.
+
+!retenir Le livre pour la charpente, la revue pour l’actualité. Sommaire, index, bibliographie d’abord. Une fiche par lecture, avec la page et les guillemets. La ligne « mon avis » nourrit le rapport.
+
+# Peut-on croire ce document ? | 2
+
+« Il va neiger ! » annonce Cordialement, un 14 août. Il a entendu la phrase à la télévision, en janvier. L’information était parfaitement exacte. Elle avait seulement perdu sa date, son auteur et son lieu. Autrement dit, elle ne valait plus rien.
+
+## Le test des cinq doigts
+
+Une main suffit pour juger un document.
+
+| Doigt | Question | Signal rassurant |
+| Pouce | Qui écrit ? | un nom, une fonction, un organisme |
+| Index | Quand ? | une date, une mise à jour |
+| Majeur | Pourquoi ? | informer, sans rien vendre |
+| Annulaire | Comment ? | des sources, une méthode |
+| Auriculaire | Confirmé ? | une autre source indépendante |
+
+Un doigt manque ? Soyez prudent. Deux doigts manquent ? Cherchez ailleurs, ou n’utilisez la page que pour comprendre.
+
+## Le test en action
+
+Anouk a trouvé trois pages sur les amendes liées à la facture électronique.
+
+| Critère | Page A : site officiel | Page B : éditeur de logiciel | Page C : forum |
+| Qui | administration | entreprise nommée | pseudonyme |
+| Quand | mise à jour récente | mars 2024 | inconnu |
+| Pourquoi | informer | vendre | aider, ou se plaindre |
+| Comment | articles cités | aucun article | « on m’a dit » |
+| Confirmé | oui | en partie | non |
+
+La page A se **cite**. La page B donne des idées, à vérifier : elle date d’avant les derniers changements. La page C révèle les questions que se posent les gens. C’est utile pour l’enquête, jamais comme preuve.
+
+? Que faire d’une page très claire, sans auteur ni date ?
++ La lire pour comprendre, puis vérifier chaque fait ailleurs
+~ La citer, puisqu’elle est claire
+~ La recopier sans la citer, puisqu’elle n’a pas d’auteur
+> Clair ne veut pas dire exact. Et l’absence de nom n’autorise jamais la copie.
+
+## Croiser, vraiment
+
+Trois sites qui disent la même chose ne font pas forcément trois sources. S’ils ont recopié le même communiqué, il n’y en a qu’**une**. Cherchez l’origine : les mêmes mots, la même faute, le même chiffre rond trahissent la copie.
+
+%flux Remonter à la source : Article de blog > Article de presse > Communiqué > Rapport d’origine
+
+!scene [Trois témoins] « Trois sites donnent 40 % ! » triomphe Timéo. Mme Schmit ouvre les trois pages. La même phrase, la même virgule de travers. « Tu n’as pas trois témoins », dit-elle. « Tu as un témoin et deux perroquets. »
+
+## La traçabilité
+
+Une information **traçable** permet à votre lecteur de refaire le chemin.
+
+| Écriture | Traçable ? |
+| « Selon une étude… » | non |
+| « Selon l’Insee… » | presque |
+| « Selon l’Insee, en 2025… » | un peu mieux |
+| « Selon le Crédoc, enquête de juin 2025, publiée en février 2026… » | oui |
+
+Prenez l’habitude dès le brouillon. Retrouver en février une source notée « site bien, page bleue » est une activité de détective.
+
+## Une échelle de confiance
+
+Attribuez à chaque source une note de confiance de 1 à 3 dans votre tableau de recherche.
+
+- **3** : je peux la citer seule. Texte officiel, statistique publique, compte déposé.
+- **2** : je la cite avec une autre. Presse sérieuse, livre, guide professionnel.
+- **1** : elle m’aide à réfléchir, je ne la cite pas. Forum, page anonyme, réponse d’une IA.
+
+?! Appliquez le test des cinq doigts à cette information : « Un cabinet sur deux fermera d’ici 2030 à cause de l’IA, annonce le fondateur d’une jeune entreprise d’IA dans une interview de 2024. » Concluez par une note de confiance et une phrase de rapport.
+> **Qui** : une personne nommée, mais qui vend de l’IA. **Quand** : 2024, un peu ancien dans ce domaine. **Pourquoi** : se faire connaître. **Comment** : aucune méthode, c’est une prédiction. **Confirmé** : à chercher.
+> **Note : 1.**
+> **Phrase possible.** « Certains acteurs du secteur annoncent la disparition d’une partie des cabinets. Ces prédictions, souvent intéressées, ne s’appuient pas sur des données publiées. » On cite l’opinion comme une opinion, et l’on dit pourquoi on s’en méfie.
+
+= Traçabilité : Possibilité, pour le lecteur, de remonter jusqu’à l’origine d’une information.
+= Recoupement : Vérification d’une information par une autre source indépendante.
+
+!retenir Qui, quand, pourquoi, comment, confirmé. Trois copies ne font pas trois sources. Une source traçable donne l’auteur, la date et la méthode. Notez votre confiance de 1 à 3.
+
+# Les biais, ces lunettes invisibles | 2
+
+Basile cherche ses lunettes dans tout le bureau. Elles sont sur son front. « Le plus difficile », dit-il en les retrouvant, « c’est de voir les lunettes avec lesquelles on regarde. » Il parlait de vue. Anouk l’écrit dans son carnet, à la page des biais.
+
+## Ce qu’est un biais
+
+Un **biais** est une déformation, volontaire ou non, qui éloigne de la réalité. Il y en a chez l’auteur, chez les personnes interrogées et chez vous.
+
+| Biais | Description | Exemple |
+| Confirmation | je garde ce qui me donne raison | trois articles favorables, aucun contraire |
+| Sélection | je n’interroge pas les bonnes personnes | seulement les clients qui viennent au bureau |
+| Autorité | je crois celui qui est célèbre | un sportif parle de fiscalité |
+| Récence | le dernier événement écrase les autres | une panne hier, « le logiciel est nul » |
+| Désirabilité | on me répond ce qui fait bien | « Oui, oui, je classe tout chaque soir » |
+| Intérêt | l’auteur gagne à ce que je le croie | un vendeur mesure ses propres résultats |
+
+## Celui qui vous guette : la confirmation
+
+Vous avez une idée. Vous cherchez. Vous trouvez, bien sûr. Le moteur vous donne ce que vous demandez : « pourquoi les artisans refusent le numérique » renvoie des pages sur les refus. Essayez aussi « artisans satisfaits facture électronique ».
+
+La règle du bon chercheur : pour chaque idée importante, cherchez **exprès** une source qui la contredit. Si elle est bonne, votre idée s’améliore. Si elle est faible, votre idée devient plus solide.
+
+!exemple [L’idée d’Anouk] « Les clients âgés refusent la plateforme. » Elle cherche le contraire dans ses propres entretiens. Parmi les quatre clients qui envoient déjà tout en ligne, deux ont plus de soixante ans. Son idée tombe. Une meilleure apparaît : ceux qui ont **vu une démonstration** utilisent l’outil, quel que soit leur âge.
+
+? Anouk trouve un article qui contredit son idée principale. Que doit-elle en faire ?
++ Le citer et discuter ses arguments
+~ L’oublier, il complique tout
+~ Le citer en annexe, en petits caractères
+> Un rapport qui discute un avis contraire inspire confiance. Le jury posera la question de toute façon.
+
+## Le biais de sélection
+
+Interroger les clients présents au cabinet un mardi matin, c’est interroger ceux qui **viennent**. Les plus à l’aise en ligne ne viennent jamais. Les plus débordés non plus.
+
+%matrice Qui manque dans l’enquête ? : Vient au cabinet, utilise la plateforme = facile à interroger > Vient au cabinet, papier = facile à interroger > Ne vient pas, utilise la plateforme = appeler > Ne vient pas, papier = appeler en priorité
+
+Les deux dernières cases demandent un effort. C’est là que se trouvent les surprises.
+
+## La désirabilité
+
+« Lisez-vous nos courriels ? » « Bien sûr ! » dit la cliente, en rougissant un peu. Personne n’aime avouer une petite faute à quelqu’un de poli. Demandez plutôt : « Quand vous recevez un courriel de notre part, que se passe-t-il ? » La réponse devient un récit : « Eh bien, je le garde pour le soir, et le soir… »
+
+? Quelle question réduit le biais de désirabilité ?
++ « Racontez-moi la dernière fois que vous avez envoyé vos factures. »
+~ « Vous êtes organisé, n’est-ce pas ? »
+~ « Êtes-vous un bon client ? »
+> Un fait récent et précis se raconte plus honnêtement qu’une qualité ne s’avoue.
+
+## Cinq précautions simples
+
+1. Écrivez votre idée **avant** de chercher. Vous verrez si elle a changé.
+2. Cherchez une source contraire.
+3. Notez qui **n’a pas** été interrogé.
+4. Faites relire vos questions par quelqu’un d’autre.
+5. Dites dans le rapport les limites que vous connaissez.
+
+La cinquième précaution étonne les candidats. Avouer une limite ferait perdre des points ? C’est l’inverse. Une limite connue est une preuve de maîtrise. Une limite découverte par le jury est un trou.
+
+?! Un camarade veut prouver que « les stagiaires sont mal encadrés ». Il interroge cinq amis, en commençant par : « Toi aussi, on t’a laissé tomber ? » Relevez trois biais et proposez une correction pour chacun.
+> **Confirmation** : il veut prouver, pas savoir. Il devrait écrire une question ouverte, « comment les stagiaires sont-ils encadrés ? »
+> **Sélection** : ses amis se ressemblent. Il peut interroger d’autres formations, et des tuteurs.
+> **Question orientée** : « toi aussi » souffle la réponse. Mieux : « Raconte-moi la dernière fois que tu as demandé de l’aide pendant ton stage. »
+
+= Biais de confirmation : Tendance à ne retenir que ce qui confirme son idée.
+= Biais de sélection : Erreur due au choix des personnes ou des documents examinés.
+= Biais de désirabilité : Tendance à donner la réponse qui fait bonne impression.
+
+!retenir Tout le monde a des biais, vous compris. Cherchez exprès ce qui vous contredit. Demandez-vous qui manque. Faites raconter plutôt qu’avouer. Écrivez vos limites avant que le jury ne les trouve.
+# Ce que l’IA sait faire, et ce qu’elle rate | 2
+
+Timéo demande à un assistant d’IA trois articles sur les fiduciaires. Il reçoit trois références superbes : auteur, revue, année, pages. Il les cherche pendant une heure. Aucune n’existe. « Il est très poli quand il invente », remarque Mme Schmit. « Cordialement aussi », pensera Anouk plus tard, en entendant l’histoire.
+
+## Une machine à continuer les phrases
+
+Une **IA générative** produit du texte, des images ou du son à partir d’une demande. Un modèle de langage a lu d’immenses quantités de textes. Il calcule, mot après mot, la suite la plus **probable**. Probable ne veut pas dire vraie.
+
+| Ce qu’elle fait bien | Ce qu’elle rate souvent |
+| proposer des mots-clés | donner des références exactes |
+| expliquer une notion connue | connaître une règle très récente |
+| reformuler une phrase | compter les mots ou les pages |
+| poser des questions d’entraînement | dire « je ne sais pas » |
+| trouver un titre | connaître votre cabinet |
+
+Quand elle invente avec assurance, on parle d’**hallucination**. Le texte est fluide, le ton est sûr, le contenu est faux. C’est pour cela qu’elle trompe si bien : nous jugeons souvent une information à son **style**.
+
+## Un usage très répandu
+
+En juin 2025, selon le Crédoc, 48 % de la population utilisait une IA générative en France. Chez les jeunes adultes, la proportion atteignait 85 %. Et 73 % des utilisateurs s’en servaient pour chercher des informations.
+
+%barres Utilisateurs d’IA générative en France, juin 2025 : Ensemble de la population 48 % > Jeunes adultes 85 %
+
+Votre jury le sait. Il ne cherche pas à savoir **si** vous l’avez utilisée. Il cherche à savoir si **vous** avez compris ce que vous présentez.
+
+## La bonne demande
+
+Une demande vague donne une réponse vague. Donnez quatre choses : le **rôle**, le **contexte**, la **tâche** et la **limite**.
+
+| Élément | Exemple |
+| Rôle | « Tu es bibliothécaire. » |
+| Contexte | « J’écris un rapport sur l’envoi des factures par de petits artisans. » |
+| Tâche | « Propose-moi dix mots-clés, du plus large au plus précis. » |
+| Limite | « N’invente aucune référence. » |
+
+La limite aide, sans rien garantir. La vérification reste à vous.
+
+? Pour quelle tâche l’IA est-elle la plus sûre ?
++ Proposer des synonymes pour une recherche
+~ Donner la date d’une loi
+~ Fournir la bibliographie du rapport
+> Un mauvais synonyme se voit tout de suite. Une fausse date ne se voit pas.
+
+## Vérifier, toujours
+
+Traitez une réponse d’IA comme la phrase d’un inconnu bien habillé.
+
+1. Soulignez chaque **fait** : date, nom, chiffre, loi.
+2. Cherchez chacun dans une **source** primaire.
+3. Barrez ce que vous ne retrouvez pas.
+4. Réécrivez le reste avec **vos** mots.
+
+!exemple [Le contrôle de Samira] L’assistant affirme : « Toute association doit nommer un commissaire aux comptes. » Samira vérifie. L’obligation existe dans certains cas seulement, par exemple au-delà de 153 000 € de subventions ou de dons par an. Une phrase fausse à moitié est plus dangereuse qu’une phrase fausse en entier.
+
+## Ce que l’on ne lui confie jamais
+
+Un outil public peut conserver ce que vous tapez. N’y mettez ni nom de client, ni compte, ni courriel reçu, ni document interne. Ce n’est pas de la prudence excessive, c’est le secret professionnel.
+
+? Malo veut faire résumer par une IA publique la lettre d’une habitante qui demande un délai de paiement. Que faire ?
++ La résumer lui-même : la lettre contient des données personnelles
+~ Effacer la date et l’envoyer
+~ L’envoyer, puis supprimer la conversation
+> Une situation familiale, une adresse, une dette : rien de cela ne sort de la mairie. Et le résumé demande cinq minutes.
+
+?! Une IA répond : « La loi Martin de 2019 impose aux cabinets de répondre aux courriels sous 24 heures (Dupont, Revue comptable, 2020, p. 45). » Écrivez les trois vérifications à faire et ce que vous pourrez en tirer si rien n’est confirmé.
+> Je cherche « loi Martin 2019 » sur Légifrance, en variant les mots : aucun texte trouvé.
+> Je cherche la revue, l’année et la page dans un catalogue de bibliothèque : aucun article trouvé.
+> Je cherche une règle sur les délais de réponse dans les textes de la profession.
+> Si rien n’est confirmé, je n’utilise rien. Je peux garder l’**idée** comme question : « quel délai de réponse les clients attendent-ils ? » Je la poserai dans mon enquête.
+
+= IA générative : Programme qui produit du texte, des images ou du son à partir d’une demande.
+= Hallucination : Réponse fausse, bien écrite et sûre d’elle, produite par une IA.
+
+!retenir L’IA continue des phrases, elle ne sait pas. Rôle, contexte, tâche, limite. Chaque fait se vérifie à la source. Aucune donnée de client, jamais.
+
+# L’IA et votre rapport : la règle | 2
+
+« Puis-je utiliser l’IA ? » demande Anouk. Basile répond comme un comptable : « Oui, à condition de le déclarer. » « Et puis-je lui faire écrire mon rapport ? » « Non, même en le déclarant. » Cordialement ajoute : « À condition ! » Il n’a pas tout suivi.
+
+## Ce que dit l’arrêté
+
+L’article 9 de l’arrêté du 4 août 2025 est net. Utiliser une IA générative **sans travail personnel d’appropriation** des contenus produits constitue une **fraude**.
+
+Le mot important est **appropriation**. S’approprier une idée, c’est la comprendre, la vérifier, la discuter et l’écrire soi-même.
+
+| Usage | Situation |
+| Chercher des synonymes | aide, à déclarer |
+| Repérer des fautes, corriger soi-même | aide, à déclarer |
+| S’entraîner aux questions | aide, à déclarer |
+| Demander un plan et le recopier | interdit |
+| Faire rédiger une partie | interdit |
+| Traduire un texte que l’on ne comprend pas | dangereux |
+
+Une fraude à l’examen peut coûter très cher : la note, la session, et parfois l’interdiction de se présenter pendant plusieurs années.
+
+## L’annexe 1
+
+Votre rapport contient une première annexe, sur l’usage de l’IA. Elle est **complétée et signée**. Le modèle officiel se télécharge sur le site du SIEC, le service qui organise l’examen. Employez ce modèle, pas une imitation.
+
+Elle demande en substance le **type d’usage** (aide à la langue, idées et structure, recherche et synthèse, analyse technique) et les **pages** concernées. Même si vous n’avez rien utilisé, lisez la consigne : on déclare aussi l’absence d’usage.
+
+!attention [La mémoire de février] Remplir l’annexe la veille du dépôt oblige à se souvenir de quatre mois. Tenez un petit **journal d’usage** dès le premier jour. Une ligne par usage, trente secondes.
+
+## Le journal d’usage d’Anouk
+
+| Date | But | Ce que j’en ai fait | Pages |
+| 14 septembre | synonymes de « réticence » | trois mots gardés sur dix | recherche |
+| 3 novembre | questions d’un jury imaginaire | réponses écrites seule | oral |
+| 18 janvier | répétitions dans la partie 2 | corrigées à la main | 8 à 10 |
+| 25 janvier | clarté d’un titre | titre refusé, réécrit seule | 24 |
+
+Ce tableau est aussi une protection. Si le jury doute d’un passage, vous pouvez montrer comment vous avez travaillé. Gardez vos brouillons datés pour la même raison.
+
+? Le jury demande : « Avez-vous utilisé une IA pour la page 24 ? » Que répond Anouk ?
++ « Oui, pour tester la clarté du titre. Je n’ai pas gardé sa proposition, et je l’ai indiqué en annexe 1. »
+~ « Non », car c’est plus simple
+~ « Tout le monde le fait »
+> La réponse est exacte, brève et cohérente avec l’annexe. Un petit mensonge ferait douter des quarante pages.
+
+## Le test des trois phrases
+
+Comment savoir si une idée est vraiment à vous ? Fermez tout. Expliquez-la à voix haute en trois phrases, à quelqu’un qui n’y connaît rien. Si vous y arrivez, elle est à vous. Si vous cherchez vos mots, retournez travailler.
+
+%flux S’approprier une idée : Lire > Vérifier > Fermer > Expliquer à voix haute > Écrire
+
+!scene [L’épreuve du torchon] Anouk explique la « plateforme agréée » à Mme Pivoine, qui essuie des tasses. « C’est comme La Poste, en somme », résume Mme Pivoine. « On choisit son facteur, et l’État sait que la lettre est passée. » Anouk s’arrête net. C’est meilleur que tout ce qu’elle avait écrit. Elle demande la permission de citer.
+
+## Pourquoi cette règle vous sert
+
+Un rapport écrit par une machine a un défaut simple : vous devrez en parler pendant une heure. Le jury peut s’arrêter sur chaque mot. Un texte que l’on n’a pas écrit devient un pays étranger dont on ne parle pas la langue.
+
+?! Classez ces cinq usages : permis en le déclarant, ou interdit. Expliquez en une ligne. A. Demander à une IA d’expliquer le mot « rétroaction ». B. Lui faire écrire la conclusion, puis changer dix mots. C. Lui demander de repérer les phrases de plus de vingt-cinq mots. D. Lui donner la liste de ses clients pour en tirer des statistiques. E. Lui demander vingt questions de jury.
+> A. **Permis.** On vérifie ensuite dans un manuel, que l’on cite.
+> B. **Interdit.** Changer dix mots n’est pas s’approprier.
+> C. **Permis.** C’est vous qui coupez les phrases.
+> D. **Interdit**, pour une autre raison : le secret professionnel et la protection des données.
+> E. **Permis.** Les réponses doivent être les vôtres.
+
+= Appropriation : Travail personnel qui consiste à comprendre, vérifier et réécrire une idée.
+= Journal d’usage : Relevé daté de chaque recours à une IA, avec son but et ses effets.
+
+!retenir Sans appropriation, c’est une fraude. L’aide se déclare dans l’annexe 1, sur le modèle officiel, signée. Un journal d’usage dès le premier jour. Une idée est à vous si vous l’expliquez en trois phrases, tout fermé.
+
+# L’entretien : faire parler | 2
+
+Anouk s’assied en face de M. Pétrus, entre deux pneus. Elle a préparé vingt questions. À la troisième, il soupire. Elle range sa feuille et demande : « Racontez-moi comment se passe votre fin de mois. » Il parle pendant vingt-cinq minutes. Il montre la boîte à chaussures. Il parle de sa mère, qui tenait les comptes. Tout est là.
+
+## Quand choisir l’entretien ?
+
+L’**enquête qualitative** cherche à comprendre. Elle répond à « pourquoi » et à « comment ». Elle interroge peu de personnes, longuement.
+
+| L’entretien… | Le questionnaire… |
+| comprend | compte |
+| dure trente minutes | dure trois minutes |
+| touche peu de personnes | touche beaucoup de personnes |
+| donne des phrases | donne des nombres |
+| peut surprendre | confirme ou infirme |
+
+Commencez souvent par trois ou quatre entretiens. Ils vous apprendront les bonnes questions à mettre dans un questionnaire. L’inverse est rare.
+
+## Trois formes
+
+| Forme | Préparation | Usage |
+| Directif | questions fixes, dans l’ordre | comparer des réponses |
+| Semi-directif | thèmes, avec relances | le plus utile pour un rapport |
+| Libre | une seule question de départ | découvrir un sujet |
+
+Le **semi-directif** convient presque toujours. On prépare cinq ou six thèmes, on laisse la personne parler, on revient aux thèmes oubliés.
+
+## Le guide d’entretien d’Anouk
+
+Un **guide** tient sur une page. On l’apprend, on ne le lit pas.
+
+| Temps | Contenu |
+| Accueil, 2 min | qui je suis, pourquoi, combien de temps, accord pour noter |
+| Départ, 5 min | « Racontez-moi votre fin de mois. » |
+| Les factures, 8 min | comment elles arrivent, où elles dorment, qui les envoie |
+| L’outil, 8 min | « La dernière fois que vous avez essayé la plateforme ? » |
+| L’idéal, 4 min | « Si vous aviez une baguette magique ? » |
+| Fin, 3 min | « Qu’est-ce que j’ai oublié de demander ? » |
+
+Total : 30 minutes. La dernière question est la meilleure. Une fois sur deux, l’essentiel arrive là, la main déjà sur la porte.
+
+? Quelle question ouvre le mieux un entretien ?
++ « Racontez-moi comment vous préparez vos papiers à la fin du mois. »
+~ « Êtes-vous satisfait de nos services ? »
+~ « Pourquoi n’utilisez-vous pas la plateforme ? »
+> La deuxième appelle un « oui » poli. La troisième sonne comme un reproche. La première fait voir la scène.
+
+## Pendant l’entretien
+
+- **Se taire.** Après une réponse, comptez trois secondes. La personne ajoute souvent le plus important.
+- **Relancer.** « Par exemple ? » « Et ensuite ? » « Qu’est-ce que vous entendez par là ? »
+- **Ne pas juger.** « Ah, dans une boîte à chaussures ? » se dit avec curiosité, pas avec pitié.
+- **Noter les mots exacts.** Une phrase entre guillemets vaut dix résumés.
+- **Demander l’accord** avant d’enregistrer. Un refus se respecte.
+
+!attention [Le piège du sauveur] M. Pétrus explique son problème. Anouk brûle de l’aider : « Il suffit de cliquer là ! » L’entretien s’arrête. Il devient un cours. Notez, et aidez **après**.
+
+## Juste après
+
+Dans l’heure, complétez vos notes. Le lendemain, la moitié des détails aura disparu. Écrivez aussi l’ambiance : le lieu, les interruptions, les gestes. M. Pétrus a parlé de la plateforme en regardant ses chaussures. Aucun enregistreur ne l’aurait dit.
+
+!exemple [Une page du carnet] Client G., 24 juillet, atelier, 32 minutes, accord oral pour citer sans nom.
+! « Mon papier, je sais où il est. Votre écran, je ne sais pas où il met les choses. »
+! Il n’a pas peur de travailler plus. Il a peur de **perdre** une facture.
+! À vérifier : les autres parlent-ils aussi de perte ?
+
+?! Vous étudiez les retards de loyer dans l’association de Samira. Préparez un guide d’entretien de quinze minutes avec un locataire : accueil, trois thèmes, une question de fin. Pensez à la gêne possible.
+> **Accueil, 2 min.** « Je m’appelle Samira, je travaille à l’association. Je cherche à simplifier les paiements. Rien de ce que vous dites ne changera votre dossier. Puis-je noter, sans votre nom ? »
+> **Thème 1, 4 min.** « Racontez-moi comment vous recevez et payez votre loyer. »
+> **Thème 2, 4 min.** « Y a-t-il des moments du mois plus difficiles que d’autres ? »
+> **Thème 3, 3 min.** « Quand un paiement est en retard, comment préférez-vous être prévenu ? »
+> **Fin, 2 min.** « Qu’est-ce que j’aurais dû vous demander ? »
+> On ne demande jamais « pourquoi ne payez-vous pas ? ». On parle du système, pas de la faute.
+
+= Enquête qualitative : Enquête qui cherche à comprendre, avec peu de personnes et des réponses libres.
+= Entretien semi-directif : Conversation guidée par quelques thèmes, où la personne parle librement.
+= Guide d’entretien : Liste courte des thèmes et des questions à aborder.
+
+!retenir Pour comprendre : l’entretien. Cinq ou six thèmes, une question de départ qui fait raconter, des silences, des relances. Les mots exacts entre guillemets. On complète ses notes dans l’heure.
+
+# Le questionnaire : compter sans influencer | 2
+
+Première version du questionnaire de Malo : trente-huit questions, dont une sur le signe astrologique, « pour détendre ». Mme Tixier en barre vingt-neuf. « Tu as quatorze collègues. Si tu leur prends vingt minutes chacun, tu ralentis les paiements que tu étudies. »
+
+## À quoi sert un questionnaire ?
+
+L’**enquête quantitative** pose les mêmes questions, dans le même ordre, à plusieurs personnes. Elle permet de **compter** : combien, à quelle fréquence, dans quel ordre de préférence.
+
+Le programme de l’UE 13 vous demande de connaître la démarche. Il ne demande ni calcul statistique, ni technique d’échantillonnage. Restez simple et honnête.
+
+%flux La démarche : Une question de départ > Les personnes > Dix questions > Un test > L’envoi > Le tableau
+
+## Quatre types de questions
+
+| Type | Exemple | On obtient |
+| Fermée | Utilisez-vous la plateforme ? oui / non | un compte |
+| À choix | Que préférez-vous : courriel, téléphone, papier ? | une répartition |
+| Échelle | De 1 à 5, cet outil est-il facile ? | une nuance |
+| Ouverte | Que changeriez-vous ? | des idées |
+
+Une ou deux questions ouvertes, à la fin. Elles demandent du temps à celui qui répond, et à celui qui lit.
+
+## Les six maladies d’une question
+
+| Maladie | Exemple | Remède |
+| Elle souffle la réponse | Notre bel outil vous plaît-il ? | Que pensez-vous de l’outil ? |
+| Elle est double | Est-il rapide et simple ? | deux questions |
+| Elle est floue | L’utilisez-vous souvent ? | Combien de fois par mois ? |
+| Elle est négative | N’êtes-vous pas contre… ? | une phrase positive |
+| Elle est savante | Que pensez-vous de l’interopérabilité ? | des mots simples |
+| Elle est gênante | Combien gagnez-vous ? | une tranche, ou rien |
+
+? « Trouvez-vous nos courriels clairs et utiles ? » Quelle est la maladie ?
++ La question est double
+~ La question est savante
+~ Aucune
+> Un courriel peut être clair et inutile. La personne ne saura pas quoi répondre, et vous ne saurez pas ce qu’elle a voulu dire.
+
+## Les cases doivent tout couvrir
+
+Des tranches bien faites ne se chevauchent pas et n’oublient personne.
+
+| Mauvais | Bon |
+| 0 à 5, 5 à 10, plus de 10 | 0 à 4, 5 à 9, 10 et plus |
+| Oui / Non | Oui / Non / Je ne sais pas |
+| Très bien / Bien / Assez bien | Très bien / Bien / Moyen / Mal |
+
+Dans la première ligne, où va celui qui répond 5 ? Dans la dernière, toutes les réponses sont positives : le résultat est connu d’avance.
+
+## Construire l’ordre
+
+1. Une **phrase d’accueil** : qui, pourquoi, combien de temps, anonyme ou non.
+2. Des questions **faciles** pour commencer.
+3. Le **cœur** du sujet.
+4. Les questions **délicates** vers la fin.
+5. Un **merci** et la date où les résultats seront connus.
+
+Testez sur deux personnes avant l’envoi. Asseyez-vous à côté et taisez-vous. Si elles froncent les sourcils, la question est mauvaise, pas la personne.
+
+!exemple [Le questionnaire de Malo, version finale] Neuf questions, trois minutes, quatorze collègues.
+! Accueil : « Bonjour, je suis en stage aux finances. Je cherche où les factures attendent. Trois minutes, sans nom. Réponse avant vendredi, merci ! »
+! Question 3 : « Combien de fois par semaine signez-vous des factures ? » 0 / 1 / 2 à 3 / 4 et plus / je ne signe pas.
+! Question 9 : « Qu’est-ce qui vous ferait gagner du temps ? »
+
+Douze collègues sur quatorze ont répondu. Le perroquet n’a pas été consulté, car il travaille pour le cabinet.
+
+?! Corrigez ces quatre questions. 1) « Pensez-vous comme tout le monde que les réunions sont trop longues ? » 2) « Quel est votre âge ? 18-25, 25-35, 35-50. » 3) « Le service est-il aimable et rapide ? » 4) « Venez-vous régulièrement ? »
+> 1. « Que pensez-vous de la durée des réunions ? » avec trois choix : trop courte, bien, trop longue.
+> 2. « 18 à 24, 25 à 34, 35 à 49, 50 et plus. » Les tranches ne se touchent plus et personne n’est oublié. Demandez-vous aussi si l’âge est utile.
+> 3. Deux questions : « Le service est-il aimable ? » puis « Le service est-il rapide ? »
+> 4. « Combien de fois êtes-vous venu ces trois derniers mois ? »
+
+= Enquête quantitative : Enquête qui compte, avec les mêmes questions posées à tous.
+= Question fermée : Question dont les réponses possibles sont fixées d’avance.
+= Échelle de réponse : Suite graduée de choix, par exemple de 1 à 5.
+
+!retenir Dix questions au plus, simples, neutres, une idée à la fois. Des cases qui couvrent tout sans se chevaucher. Un accueil, un cœur, un merci. On teste sur deux personnes avant d’envoyer.
+
+# Dire honnêtement ce que l’on a trouvé | 2
+
+Anouk pose ses douze entretiens sur la grande table du fond. Elle écrit fièrement : « 66,67 % des clients refusent le numérique. » Éléonore passe, lit et pose une question terrible, d’une voix douce : « Deux chiffres après la virgule, pour douze personnes ? »
+
+## Dépouiller des nombres
+
+**Dépouiller**, c’est ranger les réponses pour les compter. Un tableau à deux colonnes suffit souvent.
+
+| Mode d’envoi, 12 clients interrogés | Nombre |
+| Papier | 8 |
+| Plateforme | 4 |
+| **Total** | **12** |
+
+Avec peu de réponses, écrivez le **nombre**, pas le pourcentage. « 8 clients sur 12 » dit la vérité et sa taille. « 67 % » fait croire à une foule.
+
+| Personnes interrogées | Comment écrire ? |
+| moins de 30 | en nombre : 8 sur 12 |
+| de 30 à 100 | en pourcentage arrondi, avec le nombre |
+| plus de 100 | en pourcentage, avec le nombre une fois |
+
+Ces seuils sont un usage prudent, pas une loi.
+
+## Dépouiller des phrases
+
+Pour des entretiens, on cherche les **thèmes** qui reviennent. Surlignez, donnez un nom à chaque couleur, comptez.
+
+| Obstacle cité par les 8 clients en papier | Fois |
+| Je n’ai jamais vu de démonstration | 7 |
+| J’ai peur de me tromper | 5 |
+| Je ne comprends pas les mots | 4 |
+| Je n’ai pas le temps | 2 |
+
+Le total fait 18, plus que 8 : une personne peut citer plusieurs obstacles. Dites-le sous le tableau. Sinon, un juré attentif vous demandera d’où viennent les dix clients de trop.
+
+%barres Obstacles cités par huit clients, plusieurs réponses possibles : Aucune démonstration 7 fois > Peur de se tromper 5 fois > Mots difficiles 4 fois > Manque de temps 2 fois
+
+? « Je n’ai pas le temps » est la raison que Basile attendait en premier. Que montre le tableau ?
++ Elle arrive en dernier, loin derrière l’absence de démonstration
+~ Elle est la plus fréquente
+~ Elle n’a pas été citée
+> Voilà un résultat intéressant : il contredit une croyance de la maison. C’est lui qui fera lever les yeux du jury.
+
+## Ne pas conclure trop vite
+
+Trois confusions guettent.
+
+**Généraliser.** Douze clients choisis parce qu’ils étaient disponibles ne représentent pas les 140 clients, encore moins les artisans de France.
+
+**Confondre lien et cause.** Les clients qui ont vu une démonstration utilisent la plateforme. Est-ce la démonstration qui les a convaincus ? Ou les plus motivés l’avaient-ils demandée ? On ne le sait pas encore. Il faut un essai.
+
+**Oublier l’autre explication.** Les factures de Clairbourg ont ralenti en octobre. La nouvelle procédure ? Ou la grippe de deux collègues ?
+
+| On observe | On ne peut pas encore dire |
+| 8 sur 12 envoient du papier | les clients refusent le numérique |
+| ceux qui ont vu une démonstration utilisent l’outil | la démonstration suffit |
+| le délai monte en octobre | la procédure est mauvaise |
+
+## Faire un essai
+
+Pour approcher une cause, on **essaie**. Anouk propose un rendez-vous de vingt minutes à quatre clients volontaires, tous en papier. Un mois plus tard, elle téléphone au cabinet : trois déposent seuls leurs factures. Le quatrième, M. Pétrus, envoie des photos. « C’est déjà moins lourd que la boîte », dit-il.
+
+Trois sur quatre, c’est encourageant. Ce n’est pas une preuve générale : ils étaient **volontaires**. Les plus réticents n’y étaient pas. Anouk l’écrit. Cette phrase vaudra plus de points que le résultat lui-même.
+
+## La phrase honnête
+
+Construisez vos phrases de résultat avec quatre morceaux : **qui**, **combien**, **quoi**, **limite**.
+
+!exemple [Le modèle d’Anouk] « Parmi les douze clients interrogés en juillet 2026, huit envoient encore leurs factures en papier, et sept d’entre eux disent n’avoir jamais reçu de démonstration. Ces clients ont été choisis selon leur disponibilité : le résultat donne une piste, pas une mesure de toute la clientèle. »
+
+?! Vous avez interrogé 9 bénévoles sur 35. Six trouvent la note de frais trop compliquée. Trois ont renoncé à se faire rembourser au moins une fois. Écrivez le résultat en deux phrases honnêtes, puis une phrase que vous n’avez pas le droit d’écrire.
+> « Sur les neuf bénévoles interrogés, six jugent la note de frais trop compliquée et trois disent avoir renoncé au moins une fois à un remboursement. L’association compte 35 bénévoles : ce résultat signale un problème réel, sans en mesurer l’ampleur. »
+> **Interdit** : « Les deux tiers des bénévoles trouvent la note de frais trop compliquée. » On ne sait rien des vingt-six autres.
+
+= Dépouillement : Rangement et comptage des réponses d’une enquête.
+= Corrélation : Deux faits qui varient ensemble, sans que l’un soit forcément la cause de l’autre.
+
+!retenir Peu de réponses : on écrit le nombre. Plusieurs réponses possibles : on le dit. On ne généralise pas, on ne confond pas lien et cause. Qui, combien, quoi, limite.
+
+# Respecter les personnes et leurs données | 2
+
+Coralie, du salon Mèche Folle, accepte de répondre à Anouk. Puis elle hésite : « Et mon numéro, là, vous en faites quoi ? » Anouk regarde sa feuille. Nom, prénom, téléphone, adresse, date de naissance. Elle ne sait plus pourquoi elle avait prévu la date de naissance. Elle prend une gomme.
+
+## Ce qu’est une donnée personnelle
+
+Une **donnée personnelle** est une information qui permet de reconnaître une personne, directement ou en croisant plusieurs éléments.
+
+| Directe | Indirecte |
+| nom et prénom | numéro de client |
+| photo, voix | métier et village |
+| adresse électronique | date de naissance et code postal |
+| numéro de téléphone | « la seule vétérinaire de Clairbourg » |
+
+Le **RGPD**, règlement européen sur la protection des données, s’applique en France comme au Luxembourg. En France, la CNIL le fait respecter. Au Luxembourg, c’est la CNPD.
+
+Certaines données sont **sensibles** : santé, opinions politiques, religion, origine, vie sexuelle. Votre rapport n’en a pas besoin. N’en collectez pas, même si l’on vous les offre.
+
+## Les six réflexes
+
+| Réflexe | Dans votre enquête |
+| Un but clair | écrire un rapport d’examen, rien d’autre |
+| Le minimum | pas de date de naissance |
+| La transparence | dire qui, pourquoi, combien de temps |
+| Le consentement | accord avant de noter ou d’enregistrer |
+| La sécurité | fichier protégé, pas sur une clé oubliée |
+| La fin | date de suppression décidée d’avance |
+
+Le meilleur moyen de protéger une donnée est de **ne pas la demander**. Un questionnaire anonyme vous épargne presque tout.
+
+? Malo veut savoir quels services signent lentement. Doit-il demander le nom de chaque répondant ?
++ Non, le service suffit, et encore faut-il qu’il compte plusieurs personnes
+~ Oui, pour vérifier
+~ Oui, et la photo
+> Attention au service d’une seule personne : « Archives, 1 réponse » désigne quelqu’un. Malo a regroupé les petits services sous « Autres ».
+
+## La phrase d’information
+
+Avant un entretien, dites-la simplement, avec vos mots.
+
+!exemple [Ce que dit Anouk] « Je suis stagiaire au cabinet et je prépare un diplôme. J’aimerais comprendre comment vous envoyez vos factures. Cela dure trente minutes. Je prends des notes, sans votre nom. Je les détruirai après mon examen, en juillet 2027. Vous pouvez refuser ou arrêter quand vous voulez. Est-ce que cela vous convient ? »
+
+Sept phrases, vingt secondes. Presque personne ne refuse, parce que tout est clair.
+
+## Le consentement qui n’en est pas un
+
+Un accord doit être **libre**. Un salarié peut-il refuser de répondre au stagiaire de son directeur ? Un locataire peut-il refuser de répondre à l’association qui le loge ? Dites que le refus n’a aucune conséquence, et pensez-le vraiment.
+
+!attention [Le petit mot en bas] Un formulaire en ligne enregistre parfois l’adresse électronique sans vous le dire. Vérifiez les réglages avant de promettre l’anonymat. Une promesse fausse est pire que pas de promesse.
+
+## Après l’examen
+
+Fixez une date de suppression et tenez-la. Les notes, les enregistrements, le tableau des correspondances entre lettres et noms : tout part. Gardez seulement le rapport, qui est anonyme.
+
+!scene [La déchiqueteuse] Juillet 2027. Anouk glisse la liste des douze clients dans la machine. « Tu détruis des preuves ? » plaisante Basile. « Je tiens une promesse. » La machine avale. Cordialement imite le bruit pendant une semaine.
+
+?! Une camarade prépare ce questionnaire : nom, âge exact, adresse, employeur, salaire, état de santé, avis sur la cantine. Son sujet : la durée des repas. Que gardez-vous ? Que changez-vous ? Écrivez aussi la phrase d’information.
+> **À garder** : l’avis sur la cantine, et une question sur la durée du repas, qui manque.
+> **À supprimer** : nom, adresse, salaire, état de santé, employeur. Aucun ne sert le sujet, et la santé est une donnée sensible.
+> **À transformer** : l’âge exact devient une tranche, seulement si l’on compte s’en servir.
+> **Phrase** : « Je prépare un rapport d’études sur la durée des repas. Ce questionnaire dure deux minutes, il est anonyme et facultatif. Les réponses seront supprimées après mon examen. »
+
+= Donnée personnelle : Information qui permet de reconnaître une personne, directement ou par recoupement.
+= RGPD : Règlement européen qui protège les données personnelles.
+= Consentement : Accord libre et informé d’une personne.
+
+!retenir La donnée la mieux protégée est celle que l’on ne demande pas. But, minimum, transparence, accord, sécurité, fin. Un refus n’a aucune conséquence. On supprime à la date promise.
+
+# Ranger ses trouvailles | 2
+
+Le bureau de Timéo contient onze documents nommés « Nouveau document ». Le douzième s’appelle « Nouveau document (vrai) ». Il cherche la phrase parfaite lue la semaine dernière. Il la cherchera longtemps. Mme Schmit lui offre un cadeau : un tableau vide, avec cinq colonnes.
+
+## Un seul tableau de sources
+
+Chaque document lu devient une ligne. Le tableau grandit avec vous, et la bibliographie s’écrira toute seule.
+
+| N° | Référence courte | Idée utile | Page | Confiance |
+| 1 | Arrêté du 4 août 2025 | IA sans appropriation, fraude | art. 9 | 3 |
+| 2 | Observatoire des délais, 2026 | 23,1 jours, communes moyennes | communes | 3 |
+| 3 | Entretien, client G., 24 juillet | peur de perdre une facture | carnet 12 | 3 |
+| 4 | Blog d’un éditeur, 2024 | trois freins au changement | en ligne | 1 |
+
+La référence **complète** se range dans une autre feuille, avec le même numéro. Une sauvegarde automatique, une copie sur un second support, et vous dormirez mieux.
+
+## Une fiche, une idée
+
+Quand vous lisez, écrivez des **fiches courtes** : une idée par fiche, avec son numéro de source. Une fiche qui contient trois idées ne se range nulle part.
+
+| Fiche | Source | Ira dans |
+| Le client craint de perdre ses papiers | 3 | cause 3 |
+| 7 clients sur 8 sans démonstration | enquête | cause 1 |
+| Un PDF n’est pas une facture électronique | 1 bis | contexte |
+
+Au moment du plan, étalez les fiches. Celles qui se ressemblent font une partie. Celles qui restent seules partent.
+
+## La synthèse de plusieurs sources
+
+Trois auteurs parlent du même sujet. Ne les résumez pas l’un après l’autre : faites-les **se répondre** dans un tableau.
+
+| Question | Source A | Source B | Mes entretiens |
+| Pourquoi résiste-t-on ? | manque de temps | peur de l’échec | aucune démonstration |
+| Que faire ? | former | rassurer | montrer une fois |
+| Limite | grandes entreprises | étude ancienne | douze clients |
+
+Lisez en **ligne**, pas en colonne. La première ligne donne un paragraphe : « Deux auteurs expliquent la résistance par le temps ou par la peur. Nos entretiens ajoutent une cause plus simple : personne n’a montré l’outil. »
+
+? Pourquoi lire ce tableau en ligne ?
++ Pour comparer les sources sur une même question, et non les résumer une à une
+~ Parce que les colonnes sont trop longues
+~ Pour aller plus vite
+> Le résumé source par source est la première cause des rapports ennuyeux. La comparaison question par question crée l’analyse.
+
+## Bien nommer ses fichiers
+
+Un bon nom contient la date à l’envers, le sujet et la version.
+
+| Nom | Verdict |
+| rapport final BON | combien y en a-t-il ? |
+| 2027-01-18 rapport v4 | clair, et bien rangé |
+| scan0047 | un mystère |
+| 2026-07-24 entretien client G | retrouvé en trois secondes |
+
+La date à l’envers, année puis mois puis jour, range les fichiers dans l’ordre du temps. Votre ordinateur vous en sera reconnaissant.
+
+!exemple [Le dossier d’Anouk] 01_sources, 02_carnet, 03_enquete, 04_texte, 05_images, 06_oral. Six dossiers, aucun sous-dossier de sous-dossier. Le numéro devant le nom fixe l’ordre.
+
+## La règle des trois copies
+
+Trois copies, sur deux supports différents, dont une ailleurs que chez vous. Un ordinateur tombe, un sac se vole, un café se renverse. En février, un rapport perdu est un semestre perdu.
+
+%flux Trois copies : Mon ordinateur > Un espace en ligne > Une clé chez quelqu’un d’autre
+
+!attention [Les données du cabinet] L’espace en ligne convient à votre texte anonyme. Il ne convient pas aux documents du cabinet, qui restent au cabinet.
+
+?! Voici trois sources sur le retard des clients. A : un manuel dit que le retard vient d’un manque de clarté. B : une étude dit qu’il vient de difficultés d’argent. Vos entretiens : cinq clients sur sept ont oublié la date. Écrivez un paragraphe de synthèse de quatre phrases.
+> Les retards s’expliquent de plusieurs façons. Un manuel met en cause des demandes peu claires, tandis qu’une étude insiste sur les difficultés d’argent. Nos entretiens montrent une raison plus ordinaire : cinq clients sur sept avaient simplement oublié la date. Avant de parler d’argent, le cabinet peut donc commencer par un rappel simple et daté.
+> Remarquez les mots de liaison : « tandis que », « plus ordinaire », « donc ». Ils font le travail de l’analyse.
+
+= Tableau de sources : Liste numérotée des documents lus, avec l’idée utile et la page.
+= Synthèse : Texte court qui rapproche plusieurs sources autour de questions communes.
+
+!retenir Un tableau de sources, une fiche par idée, un même numéro partout. On compare les sources question par question. Des noms de fichiers datés. Trois copies, dont une ailleurs.
+
+# La veille : rester au courant | 2
+
+Le 22 février, Anouk dépose son rapport. Le 12 mars, une règle change. Le 3 juin, M. Chastel demande : « Et depuis février, quoi de neuf ? » Anouk sourit. Elle a quatre lignes prêtes. Elles lui ont coûté quinze minutes par vendredi.
+
+## Chercher ou surveiller
+
+| Recherche | Veille |
+| une fois | régulièrement |
+| pour répondre à une question | pour ne rien manquer |
+| beaucoup de sources | quelques sources, toujours les mêmes |
+| s’arrête quand on a trouvé | s’arrête à l’oral |
+
+La **veille** est une surveillance organisée. Les entreprises en font sur leurs concurrents, sur la loi, sur les techniques. Vous en ferez une sur votre sujet, de février à juin.
+
+| Type de veille | Question |
+| Réglementaire | la règle change-t-elle ? |
+| Technologique | un outil apparaît-il ? |
+| Concurrentielle | que font les autres ? |
+| Commerciale | que demandent les clients ? |
+
+## Les quatre gestes
+
+1. **Cibler.** Un sujet étroit, trois mots-clés. « Facture électronique, micro-entreprise, 2027 ».
+2. **Brancher.** Trois à cinq sources qui viennent à vous.
+3. **Trier.** Quinze minutes, un jour fixe. Garder peu.
+4. **Transmettre.** Une phrase de résumé, à soi-même ou à l’équipe.
+
+%flux Le cycle de la veille : Cibler > Brancher > Trier > Noter > Partager > Ajuster
+
+## Les outils
+
+| Outil | Ce qu’il fait |
+| Alerte d’un moteur | un courriel quand un mot-clé apparaît |
+| Lettre d’information | un résumé choisi par un organisme |
+| Flux RSS | les titres de plusieurs sites, au même endroit |
+| Réseau professionnel | les publications de personnes choisies |
+| Page de suivi d’une loi | les étapes d’un texte |
+
+Trois outils suffisent. Une veille de vingt sources devient un second métier, puis un remords.
+
+? Quel est le signe qu’une veille est trop large ?
++ On ne lit plus rien, faute de temps
+~ On trouve une nouvelle importante
+~ On y passe un quart d’heure par semaine
+> Coupez sans pitié. Une source qui n’a rien donné en un mois quitte la liste.
+
+## La fiche de veille
+
+| Date | Nouvelle | Source | Effet sur mon sujet |
+| 5 mars | un premier point officiel sur la réforme | administration | chiffre à ajouter à l’oral |
+| 19 mars | nouvel outil gratuit pour artisans | presse spécialisée | nuance ma proposition 2 |
+| 16 avril | rien | aucune | aucun |
+| 14 mai | appel à Basile : 31 clients accompagnés | cabinet | résultat à présenter |
+
+Les nouvelles de ce tableau sont imaginées : les vôtres dépendront de l’actualité. La dernière colonne est la seule qui compte. Une nouvelle sans effet sur votre question reste une curiosité. Et la ligne « rien » est honnête : elle prouve que vous avez regardé.
+
+!exemple [La nouvelle vient du terrain] La meilleure actualité n’est pas toujours dans la presse. Un appel de cinq minutes à votre ancien tuteur, en mai, vous dira ce qu’est devenue votre proposition. Aucun autre candidat au monde n’aura cette information.
+
+## Partager sa veille en entreprise
+
+Une veille gardée pour soi ne sert qu’à soi. Au cabinet, Anouk envoyait chaque vendredi trois lignes à l’équipe : la nouvelle, la source, « ce que cela change pour nous ». Trois lignes, jamais quatre. Éléonore les lisait dans l’ascenseur, bien que l’immeuble n’ait qu’un étage.
+
+?! Préparez votre veille : sujet en une ligne, trois mots-clés, quatre sources qui viennent à vous, un jour fixe, et la première ligne de votre fiche.
+> **Exemple de Malo.** Sujet : délais de paiement des communes. Mots-clés : délai global de paiement, facture publique, retard. Sources : lettre d’information d’un site officiel sur les finances locales, alerte sur « délai global de paiement », publications de l’Observatoire, un appel par mois à Mme Tixier. Jour : mercredi, 18 h.
+> **Première ligne.** 3 mars, la mairie étend l’essai de signature à tous les services, source Mme Tixier, effet : ma proposition 1 est adoptée.
+
+= Veille informationnelle : Surveillance régulière et organisée de quelques sources sur un sujet précis.
+= Flux RSS : Fil automatique qui rassemble les nouveaux titres de plusieurs sites.
+= Alerte : Message envoyé automatiquement quand un mot-clé apparaît en ligne.
+
+!retenir La recherche est ponctuelle, la veille est régulière. Trois à cinq sources, quinze minutes par semaine, une ligne par nouvelle, avec son effet sur le sujet. Pensez à rappeler votre tuteur en mai.
+
+# Travailler à plusieurs, sans se marcher dessus | 2
+
+Le document s’appelle « planning v3 final Basile corrigé 2 ». Trois personnes le modifient en même temps, chacune chez soi. Le lundi, il y a trois plannings, et tous annoncent que quelqu’un d’autre garde le perroquet pendant le pont de l’Ascension.
+
+## Pourquoi des outils collaboratifs ?
+
+Un **outil collaboratif** permet à plusieurs personnes de travailler sur la même chose, sans multiplier les copies. Il répond à quatre besoins.
+
+| Besoin | Outil | Exemple |
+| Écrire ensemble | document partagé | compte rendu à quatre mains |
+| Répartir le travail | tableau de tâches | à faire, en cours, fini |
+| Se parler | messagerie, visioconférence | question rapide, réunion |
+| Ranger | espace partagé | dossiers et droits d’accès |
+
+L’avantage du document partagé tient en trois mots : une seule **version**. Il garde aussi l’**historique** : qui a changé quoi, et quand. On peut revenir en arrière, ce qui console de beaucoup de choses.
+
+## Choisir le bon canal d’équipe
+
+| Situation | Bon choix | Mauvais choix |
+| Décider à cinq | réunion courte | trente courriels |
+| Transmettre un fichier final | espace partagé | pièce jointe à dix personnes |
+| Poser une question simple | messagerie | réunion |
+| Annoncer une mauvaise nouvelle | voix | messagerie |
+
+? L’équipe doit écrire un compte rendu à quatre. Quelle organisation choisir ?
++ Un seul document partagé, une personne écrit, trois commentent
+~ Quatre documents envoyés par courriel, puis réunis
+~ Chacun écrit en même temps, sans règle
+> L’outil ne remplace pas l’organisation. Une personne tient la plume, les autres commentent, et l’on fixe une heure de fin.
+
+## Les cinq règles d’une équipe tranquille
+
+1. **Un lieu** pour chaque chose. On ne cherche pas dans trois endroits.
+2. **Un responsable** par document.
+3. **Un nom** de fichier avec la date et la version.
+4. **Des droits** adaptés : lire, commenter, modifier.
+5. **Un délai** de réponse connu. « Dans la journée » évite les « tu as vu mon message ? ».
+
+!attention [Le lien ouvert à tous] « Toute personne disposant du lien » veut vraiment dire toute personne. Un lien se transfère. Pour un document du cabinet, donnez l’accès à des **noms**.
+
+## Le tableau de tâches
+
+Trois colonnes suffisent pour suivre un projet, seul ou à plusieurs.
+
+| À faire | En cours | Fini |
+| relire la partie 2 | enquête clients | plan validé |
+| demander l’attestation | graphique des délais | guide d’entretien |
+| préparer les diapositives | relecture à voix haute | questionnaire testé |
+
+La règle d’or : jamais plus de **trois** tâches « en cours ». Au-delà, on commence tout et l’on ne finit rien.
+
+## Commenter sans blesser
+
+Un commentaire écrit n’a ni sourire, ni voix. « Pas clair » peut gâcher une matinée. Dites ce que vous comprenez et ce que vous proposez.
+
+| Commentaire sec | Commentaire utile |
+| Pas clair | Je ne sais pas si « il » désigne le client ou le cabinet |
+| Trop long | On peut couper la deuxième phrase, l’idée est déjà dite |
+| « ??? » | D’où vient ce chiffre de 40 ? |
+
+!scene [Le pont de l’Ascension] Mme Pivoine crée enfin un document unique. Une ligne par jour, un prénom par ligne. À côté du jeudi, quelqu’un a écrit « Cordialement ». Personne ne sait s’il s’agit d’une signature, d’une politesse ou du perroquet lui-même.
+
+?! Vous préparez un exposé à trois : Inès cherche, Paul écrit, vous présentez. Fixez l’organisation en cinq lignes : lieu, responsables, noms de fichiers, étapes, règle de réponse.
+> **Lieu** : un dossier partagé avec trois sous-dossiers, sources, texte, diapositives.
+> **Responsables** : Inès pour les sources, Paul pour le texte, moi pour les diapositives. Chacun commente, un seul modifie.
+> **Noms** : date à l’envers, sujet, version, par exemple 2027-03-04 exposé v2.
+> **Étapes** : sources le 1er, texte le 8, diapositives le 12, répétition le 14.
+> **Réponse** : un commentaire reçoit une réponse sous 24 heures, même « vu ».
+
+= Outil collaboratif : Outil qui permet à plusieurs personnes de travailler sur les mêmes contenus.
+= Historique des versions : Liste des modifications d’un document, avec leur auteur et leur date.
+= Droits d’accès : Ce que chacun peut faire d’un document : lire, commenter ou modifier.
+
+!retenir Une seule version, un responsable, un lieu, des droits précis. L’outil suit la règle, il ne la remplace pas. Trois tâches en cours au plus. Un commentaire dit ce que l’on comprend et ce que l’on propose.
+# Communiquer, mais pour quoi faire ? | 3
+
+« Vos relevés bancaires ! » lance Cordialement à une livreuse de pizzas. Elle répond : « Quatre fromages. » Tous deux ont parlé. Tous deux ont entendu. Rien n’a été mis en commun. Ce n’était pas une communication, c’était une rencontre.
+
+## Mettre en commun
+
+**Communiquer** vient d’un mot latin qui signifie « mettre en commun ». Parler ne suffit pas. Il faut qu’une idée passe d’une tête à une autre et que l’on puisse le vérifier.
+
+| Informer | Communiquer |
+| un sens unique | un aller et un retour |
+| « L’horaire a changé. » | « L’horaire a changé, cela vous convient-il ? » |
+| une affiche | une réunion |
+| on ne sait pas ce qui est compris | on le vérifie |
+
+Informer est utile. Un panneau de sortie n’attend pas de réponse. Mais pour changer une habitude, régler un désaccord ou obtenir un accord, il faut un retour.
+
+? Le cabinet envoie à 140 clients un courriel « Nouvelle procédure de dépôt ». Est-ce informer ou communiquer ?
++ Informer, tant qu’on n’a pas vérifié ce qui a été compris
+~ Communiquer, puisque tout le monde l’a reçu
+~ Ni l’un ni l’autre
+> Reçu ne veut pas dire lu. Lu ne veut pas dire compris. Compris ne veut pas dire accepté.
+
+## Les objectifs
+
+On communique toujours **pour** quelque chose. Nommer cet objectif est la première étape de toute analyse.
+
+| Objectif | Exemple au cabinet | Réussi si… |
+| Informer | les bureaux ferment le 14 juillet | personne ne vient |
+| Expliquer | comment lire son bilan | le client sait le redire |
+| Demander | envoyer les relevés avant le 15 | les relevés arrivent le 14 |
+| Convaincre | essayer la plateforme | le client essaie |
+| Rassurer | un contrôle fiscal s’annonce | le client dort |
+| Créer un lien | saluer, prendre des nouvelles | il rappelle volontiers |
+
+Un même message peut avoir deux objectifs. Le danger est d’oublier le second. « Merci d’envoyer vos relevés » **demande**. Si le ton est sec, il abîme le **lien**.
+
+%flux La chaîne de la compréhension : Reçu > Lu > Compris > Accepté > Fait
+
+Demandez-vous toujours à quel maillon la chaîne s’est cassée. M. Pétrus avait reçu, lu, et même accepté. Il n’avait pas compris.
+
+## Interne, externe
+
+| Communication | Entre qui ? | Exemples |
+| Interne descendante | de la direction vers l’équipe | note, consigne |
+| Interne montante | de l’équipe vers la direction | rapport, suggestion |
+| Interne transversale | entre collègues | point d’équipe, messagerie |
+| Externe | vers les clients, partenaires, administrations | lettre, site, rendez-vous |
+
+Ajoutez une autre distinction. La communication **formelle** suit un chemin prévu : note de service, compte rendu, contrat. La communication **informelle** prend tous les autres chemins : le couloir, la machine à café, le regard levé au ciel. L’informelle est plus rapide. Elle est aussi moins sûre : c’est par elle que naissent les rumeurs.
+
+? Mme Pivoine glisse à Basile, près de la cafetière : « Le client de 10 h a l’air inquiet. » De quelle communication s’agit-il ?
++ Interne, transversale et informelle
+~ Externe et formelle
+~ Interne, descendante et formelle
+> Aucune procédure ne prévoit cette phrase. Elle va pourtant changer la façon dont Basile accueillera son client.
+
+## Ce que la communication coûte et rapporte
+
+Une mauvaise communication se paie. Anouk a compté pendant une semaine les appels du cabinet dus à un courriel mal compris : 21 appels de 6 minutes en moyenne. Cela fait 126 minutes, un peu plus de **deux heures** pour un seul courriel. Le réécrire aurait pris dix minutes.
+
+| Quand elle fonctionne | Quand elle échoue |
+| moins d’erreurs | documents manquants |
+| des délais tenus | relances |
+| des clients fidèles | des clients qui partent sans rien dire |
+| une équipe calme | des rumeurs |
+
+!attention [Les grandes théories] Le programme de l’UE 13 ne demande pas de réciter des théoriciens de la communication. Il demande de **savoir analyser** une situation réelle. Les notions de ce module servent à cela, et seulement à cela.
+
+?! Pour chacune de ces scènes, donnez l’objectif principal, le sens (interne ou externe, montant, descendant ou transversal) et le maillon où la chaîne peut casser. A. Éléonore annonce une nouvelle règle de classement. B. Malo demande à un fournisseur un document manquant. C. Samira propose une idée au trésorier.
+> A. **Informer et convaincre**, interne descendante. Risque : accepté, mais pas fait, si personne ne montre l’intérêt de la règle.
+> B. **Demander**, externe. Risque : reçu, mais pas compris, si le nom du document est un sigle.
+> C. **Convaincre**, interne montante. Risque : lu, mais pas accepté, si le coût n’est pas donné.
+
+= Communication : Échange qui met une idée en commun et permet de vérifier qu’elle est comprise.
+= Communication formelle : Échange qui suit un chemin prévu par l’organisation.
+= Communication informelle : Échange spontané, hors des chemins officiels.
+
+!retenir Informer va dans un sens, communiquer revient. Toujours nommer l’objectif. Reçu, lu, compris, accepté, fait : cherchez le maillon cassé. Interne ou externe, formelle ou informelle.
+
+# Le schéma de la communication | 3
+
+Basile écrit à M. Pétrus : « Merci de nous transmettre les éléments. » Deux jours plus tard, une photo arrive : le garage, vu de face, avec les murs et le toit. M. Pétrus a fait de son mieux. Pour lui, les éléments, ce sont les murs.
+
+## Les sept pièces
+
+Toute situation de communication contient les mêmes pièces.
+
+| Pièce | Question | Dans la scène |
+| Émetteur | Qui envoie ? | Basile |
+| Récepteur | Qui reçoit ? | M. Pétrus |
+| Message | Que dit-on ? | envoyez-nous les éléments |
+| Référent | De quoi parle-t-on ? | des factures de juin |
+| Code | Avec quels signes ? | le français des comptables |
+| Canal | Par quel chemin ? | un courriel |
+| Rétroaction | Que revient-il ? | une photo de garage |
+
+%flux Le trajet du message : Émetteur > Message > Canal > Récepteur > Rétroaction > Émetteur
+
+La flèche revient à l’émetteur. C’est la **rétroaction**, que l’on appelle aussi “feedback”. Sans elle, on ne sait rien. La photo de garage est une excellente rétroaction : elle montre exactement ce qui a été compris.
+
+## Émetteur et récepteur changent de place
+
+Dans une conversation, chacun est émetteur puis récepteur, plusieurs fois par minute. Pour analyser, choisissez **un moment** et fixez les rôles. « Au départ, Basile est l’émetteur. Trois jours plus tard, c’est M. Pétrus. »
+
+Il peut y avoir plusieurs récepteurs. Un courriel en copie à la directrice n’est plus le même message. Le destinataire le lit en pensant : « Pourquoi l’a-t-il mise en copie ? »
+
+? Dans une réunion, Mme Tixier explique une règle à cinq collègues, sous le regard du directeur. Combien de récepteurs faut-il prendre en compte ?
++ Six : le directeur écoute aussi, et sa présence change le message
+~ Cinq, car lui connaît la règle
+~ Un seul, le plus attentif
+> Le récepteur que l’on oublie est souvent celui qui explique le ton employé.
+
+## Le référent : parle-t-on de la même chose ?
+
+Le **référent** est ce dont on parle. Deux personnes peuvent employer le même mot en pensant à deux choses.
+
+| Mot | Pour le comptable | Pour le client |
+| les éléments | les pièces comptables | les murs, les objets |
+| le bilan | un tableau de l’actif et du passif | un point sur la situation |
+| la clôture | la fin d’un exercice | une barrière |
+| une provision | une charge probable | de l’argent mis de côté |
+| débit | une colonne | de l’argent qui sort |
+
+Mme Loubet, éleveuse, a cru pendant deux ans que le cabinet s’inquiétait de ses barrières.
+
+## Exemple complet
+
+Mme Pivoine appelle Coralie : « Votre rendez-vous de mardi est déplacé à jeudi, même heure. » Coralie répond : « Jeudi 9, à 14 heures, parfait. »
+
+| Pièce | Analyse |
+| Émetteur | Mme Pivoine |
+| Récepteur | Coralie |
+| Message | le rendez-vous change de jour |
+| Référent | le rendez-vous de mardi |
+| Code | français courant, ton chaleureux |
+| Canal | téléphone |
+| Rétroaction | Coralie redit le jour, la date et l’heure |
+
+La rétroaction est parfaite : Coralie a **reformulé**. Le message est arrivé entier. Cette scène est banale. Elle est réussie parce qu’une seule chose, la dernière, a été bien faite.
+
+?! Analysez cette scène avec les sept pièces : à la fiduciaire Trois Chênes, Mme Schmit laisse un papier collé sur l’écran de Timéo, « Voir dossier W. ce soir ». Timéo pense que Mme Schmit le regardera ce soir. Elle attendait qu’il le fasse. Où est la panne ?
+> Émetteur : Mme Schmit. Récepteur : Timéo. Canal : un papier collé. Référent : le dossier W.
+> Message : une consigne, sans sujet ni verbe conjugué.
+> Code : un style abrégé, compris de Mme Schmit seule.
+> Rétroaction : aucune. Elle était pourtant facile à obtenir, par un simple « D’accord, je le vérifie avant 18 h ».
+> **Panne** : le message ne dit pas **qui** agit. « Timéo, peux-tu vérifier le dossier W. ce soir ? » compte cinq mots de plus et évite tout.
+
+= Émetteur : Personne ou groupe qui envoie un message.
+= Récepteur : Personne ou groupe qui reçoit un message.
+= Référent : Ce dont parle le message.
+= Canal : Moyen par lequel passe le message.
+= Rétroaction : Réaction du récepteur qui revient vers l’émetteur.
+
+!retenir Émetteur, récepteur, message, référent, code, canal, rétroaction. On fixe les rôles à un moment précis. Un même mot peut avoir deux référents. La rétroaction montre ce qui a vraiment été compris.
+
+# Le code et le contexte | 3
+
+« Votre FEC n’est pas conforme au PCG, il faudra revoir la CA3. » M. Loubet relit la phrase trois fois. Il appelle son vétérinaire, à tout hasard. Le vétérinaire non plus ne connaît pas la CA3.
+
+## Le code : une langue, et plus que cela
+
+Le **code** est l’ensemble des signes que l’émetteur et le récepteur doivent partager : une langue, un vocabulaire, des sigles, des couleurs, des gestes, un niveau de politesse.
+
+| Code | Exemple | Risque |
+| Langue | français, luxembourgeois, portugais | mots inconnus |
+| Jargon | lettrage, cut-off, OD | le client n’ose pas demander |
+| Sigles | FEC, CA3, DSN | trois lettres, trois sens |
+| Registre | « Coucou », « Veuillez agréer » | trop proche, trop froid |
+| Couleurs | case rouge | erreur, ou simple titre ? |
+| Images | pouce levé | accord, ironie ou fin de conversation |
+
+Le **jargon** est utile entre gens du métier : il est court et précis. Il devient un mur dès qu’une personne ne le partage pas.
+
+## Traduire sans trahir
+
+Traduire un mot technique, ce n’est pas l’appauvrir. C’est le faire comprendre.
+
+| Jargon | Version pour un client |
+| lettrer un compte | relier chaque paiement à sa facture |
+| provision | une dépense probable, notée d’avance |
+| amortissement | la perte de valeur du matériel, répartie sur plusieurs années |
+| créances clients | l’argent que vos clients vous doivent |
+| rapprochement bancaire | comparer nos comptes avec le relevé de la banque |
+
+!exemple [Le test de Mme Pivoine] Anouk lit chaque courriel aux clients à voix haute à Mme Pivoine. Si elle fronce le nez, un mot est de trop. « OD », froncement. « Écriture de régularisation », double froncement. « Correction », sourire.
+
+? Quelle phrase écrire à un artisan ?
++ « Il manque la facture d’essence du 12 juin. Pouvez-vous nous l’envoyer ? »
+~ « Pièce justificative manquante sur 6061, merci de régulariser. »
+~ « Cf. notre dernier échange sur les PJ. »
+> Dans la première, tout est concret : un objet, une date, une action.
+
+## Le niveau de langue
+
+On distingue trois registres. « Je n’ai pas compris » est **courant**. « J’ai rien pigé » est **familier**. « Je crains de n’avoir pas saisi le sens de votre propos » est **soutenu**. En milieu professionnel, le courant convient presque toujours. Trop de soutenu met de la distance, trop de familier fait douter du sérieux.
+
+## Le contexte : tout ce qui entoure
+
+Le **contexte** est l’ensemble des circonstances : le lieu, l’heure, l’histoire entre les personnes, l’urgence, la hiérarchie, la culture.
+
+La même phrase change de sens.
+
+| Phrase | Contexte A | Contexte B |
+| « Tu as cinq minutes ? » | un collègue, un café à la main | la directrice, porte fermée |
+| « On verra. » | un parent | un banquier |
+| « C’est noté. » | un serveur | un inspecteur |
+
+Trois éléments de contexte méritent toujours une ligne dans une analyse.
+
+1. **Le lien** : qui dépend de qui ? Un stagiaire n’a pas la même liberté de parole qu’un associé.
+2. **L’histoire** : que s’est-il passé avant ? Un client déjà relancé trois fois lit la quatrième relance avec le dos rond.
+3. **L’enjeu** : que risque chacun ? Une amende, un emploi, un peu de fierté.
+
+? M. Pétrus répond sèchement à un courriel très poli. On apprend qu’il a reçu, le même matin, une lettre des impôts. Quel élément explique sa réaction ?
++ Le contexte
+~ Le canal
+~ Le code
+> Le message était bon. Il est tombé au mauvais moment. L’émetteur ne pouvait pas le savoir, mais une question aurait suffi : « Tout va bien ? »
+
+## Les cultures
+
+Dans une équipe comme celle de Timéo, quatre nationalités partagent la même cuisine. Certains vont droit au but, d’autres prennent des nouvelles d’abord. Certains disent « non », d’autres disent « ce sera difficile ». Aucun n’a tort. Évitez les portraits tout faits du genre « les Allemands sont… ». Observez les **personnes** et demandez : « Comment préférez-vous que nous travaillions ? »
+
+?! Réécrivez pour M. et Mme Loubet, éleveurs, ce message de cabinet : « Suite à la clôture, nous vous prions de bien vouloir procéder à la validation de l’inventaire physique des biens vivants au 31/12 afin de permettre l’arrêté des comptes. » Cinquante mots au plus.
+> **Modèle.** Bonjour Madame, bonjour Monsieur, pour terminer vos comptes de l’année, nous avons besoin du nombre d’animaux présents à la ferme le 31 décembre : vaches, veaux et brebis. Pouvez-vous nous envoyer ces trois chiffres avant le 20 janvier, par courriel ou par téléphone ? Merci, Anouk Delmas
+> Ce modèle fait 47 mots.
+> « Biens vivants » est devenu « animaux ». Mme Loubet a répondu dans l’heure. Avec les prénoms.
+
+= Code : Ensemble des signes que l’émetteur et le récepteur doivent partager.
+= Jargon : Vocabulaire d’un métier, obscur pour les autres.
+= Contexte : Circonstances qui entourent un message et influencent son sens.
+= Registre de langue : Niveau de langage choisi, familier, courant ou soutenu.
+
+!retenir Le code doit être partagé : on traduit le jargon, on déplie les sigles. Le contexte change le sens d’une même phrase : lien, histoire, enjeu. On observe les personnes, pas les clichés.
+
+# Les bruits | 3
+
+Éléonore téléphone depuis sa voiture : « Il me faut votre bilan. » La ligne grésille, un camion passe, le client surveille une friteuse. Il entend « ballon ». Le lendemain, un ballon rouge arrive au cabinet, avec un petit mot : « Pour l’anniversaire de qui ? »
+
+## Un bruit, même silencieux
+
+En communication, un **bruit** est tout ce qui déforme ou gêne le message. Il peut être sonore. Il est souvent muet : un mot inconnu, une fatigue, une vieille rancune, une police illisible.
+
+| Origine | Exemples | Remèdes |
+| Émetteur | trop rapide, agacé, imprécis | préparer, ralentir |
+| Récepteur | fatigué, vexé, distrait, inquiet | choisir le moment, rassurer |
+| Message | trop long, trois demandes mêlées | trier, numéroter |
+| Code | jargon, sigles, langue étrangère | traduire, montrer |
+| Canal | ligne coupée, fichier trop lourd | changer de canal |
+| Contexte | témoins, urgence, heure tardive | changer de lieu ou d’heure |
+
+Ce tableau est le cœur de votre partie 2. Le programme demande de repérer les bruits **selon leur origine**. Apprenez les six origines.
+
+## Un même incident, plusieurs origines
+
+Reprenons le ballon.
+
+- Le grésillement est un bruit de **canal**.
+- Le camion est un bruit de **contexte**.
+- La friteuse occupe l’attention du **récepteur**.
+- Éléonore n’a pas demandé de reformulation : la faiblesse vient aussi de l’**émetteur**.
+
+Lequel domine ? À vous de juger et de l’expliquer. « Le bruit principal est celui du canal, mais il aurait été sans effet si Éléonore avait fait répéter la demande. » Une phrase de ce genre vaut mieux qu’une liste de douze bruits.
+
+? Un tableau projeté est illisible depuis le fond de la salle. De quelle origine est ce bruit ?
++ Du canal, le support ne transmet pas bien
+~ Du code, car les chiffres sont difficiles
+~ Du référent
+> Si les chiffres étaient lisibles mais incompréhensibles, le bruit viendrait du code. Le remède n’est pas le même : agrandir dans un cas, expliquer dans l’autre.
+
+## Les bruits que l’on ne voit pas
+
+**La peur de paraître ignorant.** Le récepteur ne dit pas qu’il n’a pas compris. Il hoche la tête. C’est le bruit le plus fréquent dans un cabinet.
+
+**L’habitude.** « Je connais ce formulaire. » On ne lit plus. Le formulaire a changé.
+
+**Le trop-plein.** Le quinzième courriel de la matinée n’est pas lu comme le premier.
+
+**Le préjugé.** « De toute façon, avec lui… » On entend ce que l’on attend.
+
+!exemple [Le hochement de tête] « Vous voyez le bouton Déposer ? » « Oui, oui », répond M. Pétrus. Il est au téléphone, devant une voiture. Il n’a pas d’écran. Il n’a pas voulu déranger.
+
+## Réduire les bruits avant qu’ils n’arrivent
+
+Cinq questions avant un message important.
+
+1. À qui, exactement ?
+2. Quel mot risque-t-il de ne pas connaître ?
+3. Est-ce le bon moment pour lui ?
+4. Quel canal passera le mieux ?
+5. Comment saurai-je qu’il a compris ?
+
+La cinquième est la meilleure. Elle prévoit la rétroaction **avant** d’envoyer.
+
+%flux Diagnostiquer un bruit : Que voulait-on ? > Qu’a-t-on obtenu ? > Où est l’écart ? > D’où vient-il ? > Quel remède ?
+
+?! Trouvez l’origine de chaque bruit et proposez un remède. 1) Un courriel de vingt-deux lignes contient, à la ligne dix-neuf, la date limite. 2) Une cliente portugaise ne connaît pas le mot « acompte ». 3) La réunion de Malo a lieu à 17 h 30, un vendredi. 4) Timéo parle à toute vitesse, car il a peur d’ennuyer. 5) La visioconférence se fige toutes les minutes.
+> 1. **Message.** La date passe en objet et en première ligne.
+> 2. **Code.** Expliquer : « une première partie du paiement ». Un exemple chiffré aide encore plus.
+> 3. **Contexte.** Déplacer au mardi matin.
+> 4. **Émetteur.** Trois idées au lieu de huit, une respiration entre chacune.
+> 5. **Canal.** Passer au téléphone et envoyer le document par courriel.
+
+= Bruit : Tout ce qui déforme ou gêne un message, avec ou sans son.
+= Origine du bruit : Endroit du schéma où naît la gêne : émetteur, récepteur, message, code, canal ou contexte.
+
+!retenir Six origines : émetteur, récepteur, message, code, canal, contexte. Un incident en mélange souvent plusieurs : dites laquelle domine. Prévoyez la rétroaction avant d’envoyer.
+
+# La voix, le corps, l’espace | 3
+
+« Je vous écoute », dit Basile à une cliente. Il regarde son écran. Il tape. Ses épaules sont tournées vers la fenêtre. La cliente raccourcit son histoire et s’en va. Elle a répondu à son corps, pas à sa phrase.
+
+## Trois langages
+
+| Langage | Contenu | Exemple |
+| Verbal | les mots | « Prenez votre temps » |
+| Paraverbal | volume, vitesse, ton, silences | dit en soupirant |
+| Non verbal | regard, gestes, posture, distance, tenue | la main sur la poignée de la porte |
+
+Quand les trois s’accordent, le message est clair. Quand ils se contredisent, le récepteur hésite et croit souvent la voix et le corps. On ne contrôle pas tout. On peut au moins **s’arrêter** : lâcher le clavier, se tourner, regarder.
+
+## Un mythe à laisser dehors
+
+« 93 % de la communication est non verbale. » Vous lirez cette phrase partout. Elle vient d’expériences menées dans les années 1960 sur des **mots isolés** exprimant des sentiments. Leur auteur, Albert Mehrabian, a lui-même précisé qu’on ne pouvait pas les généraliser. Si la règle était vraie, on comprendrait un cours de TVA en regardant seulement les mains du professeur.
+
+!attention [Devant le jury] Ne citez pas ce chiffre. Un juré averti vous demandera sa source, et la soutenance commencera mal. Dites plutôt : « La voix et le corps peuvent confirmer ou contredire les mots. »
+
+? Une cliente croise les bras pendant un rendez-vous. Que peut-on conclure ?
++ Rien de sûr : il faut regarder le contexte et poser une question
+~ Elle est fermée à la discussion
+~ Elle ment
+> Elle a peut-être froid. Un geste seul ne se traduit pas comme un mot dans un dictionnaire. Un **changement** de geste, au moment d’une question précise, dit davantage.
+
+## Le paraverbal
+
+| Réglage | Trop | Pas assez |
+| Vitesse | on perd le fil | on s’endort |
+| Volume | on se sent agressé | on fait répéter |
+| Mélodie | on dirait un spectacle | on dirait un répondeur |
+| Silences | on s’inquiète | on n’a pas le temps de penser |
+
+Au téléphone, le paraverbal compte encore plus, car l’image manque. Sourire s’entend. Taper au clavier aussi.
+
+## L’espace
+
+La distance parle. On se tient plus près d’un ami que d’un inconnu. Dans un bureau, la table elle-même envoie un message.
+
+| Disposition | Effet |
+| Face à face, grand bureau entre les deux | officiel, un peu froid |
+| En angle, à côté du même document | on travaille ensemble |
+| Debout, dans un couloir | rapide, sans secret possible |
+| Assis en rond | tout le monde peut parler |
+
+Quand Anouk montre la plateforme à M. Pétrus, elle s’assied **à côté** de lui et lui laisse la souris. En face, elle aurait été un examinateur.
+
+## Observer pour votre rapport
+
+Dans la situation que vous analyserez, notez deux ou trois signes seulement, **datés et décrits**, puis leur effet.
+
+| Mauvaise note | Bonne note |
+| Il était mal à l’aise | Il a regardé la porte trois fois et répondu « oui » avant la fin des phrases |
+| Elle était agacée | Sa voix a monté quand j’ai redemandé le document |
+
+La seconde colonne décrit. L’interprétation vient ensuite, avec prudence : « On peut supposer que… », « Ce signe, ajouté au silence qui a suivi, laisse penser que… ».
+
+?! Décrivez en quatre lignes une personne qui s’ennuie en réunion, sans jamais écrire les mots « ennui », « s’ennuyer », « lassé » ou « fatigué ». Puis proposez une autre explication possible des mêmes signes.
+> À 11 h 20, il a posé son stylo et reculé sa chaise. Il a regardé l’horloge deux fois en une minute. Il a ouvert sa messagerie. Quand on lui a demandé son avis, il a répondu : « Pareil que Claire. »
+> **Autre explication.** Il attend peut-être un appel important et n’ose pas le dire. Deux lectures du même tableau : c’est pour cela que l’on vérifie avec une question.
+
+= Communication non verbale : Ce que disent le regard, les gestes, la posture, la distance et la tenue.
+= Communication paraverbale : Ce que dit la voix en plus des mots : ton, vitesse, volume, silences.
+
+!retenir Mots, voix, corps : on cherche leur accord. Un geste isolé ne prouve rien. Le chiffre de 93 % est un mythe. S’asseoir à côté change la conversation. On décrit d’abord, on interprète ensuite, avec prudence.
+
+# Écouter pour de vrai | 3
+
+Mme Loubet vient parler de sa trésorerie. Elle commence par la pluie. Puis elle raconte Marguerite, sa meilleure vache, malade depuis mars. Anouk regarde l’heure. Elle ouvre la bouche pour ramener la conversation aux chiffres. Elle la referme. Trois phrases plus tard, tout s’éclaire : Marguerite, c’est 900 euros de vétérinaire et un quart du lait en moins.
+
+## Entendre n’est pas écouter
+
+Entendre est un travail des oreilles. Écouter est un travail de l’esprit. On écoute mal pour quatre raisons.
+
+| Obstacle | Ce que l’on fait | Ce qu’il faudrait faire |
+| On prépare sa réponse | on n’entend plus la fin | noter un mot, puis revenir |
+| On devine | on finit la phrase de l’autre | attendre le point |
+| On juge | « encore lui… » | chercher ce qui est nouveau |
+| On fait autre chose | on lit ses courriels | fermer l’écran |
+
+## L’écoute active en cinq gestes
+
+L’**écoute active** montre à l’autre qu’il est compris.
+
+1. **Se rendre disponible.** Écran fermé, téléphone retourné, corps tourné.
+2. **Laisser finir.** Trois secondes de silence après la dernière phrase.
+3. **Encourager.** « Je vois. » « Et ensuite ? » Un hochement de tête.
+4. **Reformuler.** Le fait, et parfois l’émotion.
+5. **Conclure ensemble.** Qui fait quoi, pour quand.
+
+%flux L’écoute active : Se rendre disponible > Laisser finir > Encourager > Reformuler > Conclure
+
+? Un client explique son problème. Vous connaissez déjà la solution. Que faites-vous ?
++ Je le laisse finir, je reformule, puis je propose
+~ Je l’interromps pour lui faire gagner du temps
+~ Je hoche la tête en rédigeant le courriel de solution
+> Une solution donnée trop tôt répond parfois à un autre problème. Et une personne interrompue n’écoute plus la réponse, même excellente.
+
+## Écouter les faits et les émotions
+
+Une phrase contient souvent deux messages.
+
+| Phrase | Fait | Émotion probable |
+| « J’ai encore reçu une lettre des impôts ! » | une lettre est arrivée | inquiétude |
+| « Personne ne m’avait prévenue. » | elle ignorait la règle | sentiment d’injustice |
+| « Bon, faites comme vous voulez. » | il renonce à décider | lassitude |
+
+Répondre seulement au fait paraît froid. Répondre seulement à l’émotion ne règle rien. Les deux tiennent dans une phrase : « Je comprends que cette lettre vous inquiète. Lisons-la ensemble. »
+
+Restez prudent. On **propose** une émotion, on ne l’impose pas. « Vous êtes en colère » agace même quelqu’un de calme. « J’ai l’impression que cela vous contrarie » laisse la porte ouverte.
+
+## Prendre des notes sans disparaître
+
+Prévenez : « Je note pour ne rien oublier. » Écrivez des mots, pas des phrases. Levez la tête à chaque idée. Entourez les dates et les actions. À la fin, relisez à voix haute ce que vous avez entouré.
+
+!scene [Le bilan de Marguerite] « Donc », résume Anouk, « le vétérinaire a coûté 900 euros, le lait a baissé depuis mars, et vous craignez de ne pas pouvoir payer la cuve en septembre. » Mme Loubet la regarde, étonnée : « C’est exactement ça. Je n’avais pas réussi à le dire. » Basile, à la fin : « Tu as fait un tableau de trésorerie avec une vache. »
+
+## Mesurer son écoute
+
+Faites l’essai une fois. Pendant un échange de dix minutes, comptez combien de temps vous parlez. Dans un entretien d’enquête, vous devriez rester sous **un quart** du temps, soit deux minutes et demie.
+
+%barres Un bon entretien de trente minutes : La personne interrogée 23 minutes > Vous 5 minutes > Les silences 2 minutes
+
+?! Répondez à chaque phrase par une seule phrase qui accueille le fait et l’émotion. 1) « Votre formulaire, j’y ai passé ma soirée ! » 2) « J’ai peur que la banque refuse. » 3) « On m’a déjà demandé ce papier trois fois. »
+> 1. « Une soirée entière, c’est beaucoup trop : montrez-moi où il vous a bloqué. »
+> 2. « Cette réponse compte beaucoup pour vous ; regardons ensemble ce que la banque va lire en premier. »
+> 3. « Je comprends que ce soit agaçant ; je le note tout de suite pour qu’on ne vous le demande plus. »
+> Chaque réponse contient l’émotion, le fait et un pas en avant.
+
+= Écoute active : Façon d’écouter qui montre à l’autre que l’on cherche à le comprendre.
+= Empathie : Capacité à percevoir ce que ressent l’autre, sans le ressentir à sa place.
+
+!retenir Écouter, c’est se rendre disponible, laisser finir, encourager, reformuler, conclure. On accueille le fait et l’émotion. On propose, on n’impose pas. Dans un entretien, on parle moins d’un quart du temps.
+
+# Questionner et reformuler | 3
+
+« Compris ? » demande Mme Schmit. « Compris », répond Timéo. Il n’a rien compris. Il le sait. Mme Schmit ne le sait pas. Un seul mot vient de créer trois heures de travail inutile.
+
+## La boîte à questions
+
+| Question | Exemple | Elle sert à… | Son danger |
+| Ouverte | Comment se passe le dépôt ? | découvrir | s’éparpiller |
+| Fermée | Avez-vous reçu le courriel ? | vérifier | interroger comme la police |
+| Alternative | Mardi ou jeudi ? | décider | oublier une troisième voie |
+| De relance | Par exemple ? | préciser | répéter trop souvent |
+| Miroir | « Compliquée ? » | faire développer | sonner comme un perroquet |
+| Orientée | C’est mieux ainsi, non ? | presque rien | fausser la réponse |
+
+La question **miroir** reprend le dernier mot de l’autre. « Cette plateforme est compliquée. » « Compliquée ? » « Oui, je ne sais jamais si c’est parti. » Un mot a suffi. N’en abusez pas : Cordialement a déjà pris le poste.
+
+## L’entonnoir des questions
+
+On commence large, on finit précis.
+
+1. **Ouverte** : « Racontez-moi ce qui s’est passé. »
+2. **Relance** : « Et à ce moment-là, qu’avez-vous vu à l’écran ? »
+3. **Fermée** : « Le message était-il rouge ? »
+4. **Reformulation** : « Donc le fichier était trop lourd. »
+5. **Alternative** : « Préférez-vous qu’on le fasse ensemble maintenant, ou demain matin ? »
+
+? Un client dit : « Ça ne marche pas. » Quelle est la première question ?
++ « Que voyez-vous à l’écran ? »
+~ « Avez-vous essayé d’éteindre et de rallumer ? »
+~ « Vous êtes sûr ? »
+> La première fait décrire. La deuxième propose une solution avant de connaître le problème. La troisième dit : « C’est votre faute. »
+
+## Remplacer « Avez-vous compris ? »
+
+La réponse est toujours oui. Déplacez la charge sur vous-même ou sur l’action.
+
+| Au lieu de… | Dites… |
+| Vous avez compris ? | Ai-je été clair sur la date ? |
+| C’est bon ? | Par quoi allez-vous commencer ? |
+| Pas de questions ? | Quelle question vous vient en premier ? |
+| Vous vous en souviendrez ? | On le note ensemble ? |
+
+## Reformuler : trois formes
+
+La **reformulation** redit l’idée de l’autre avec d’autres mots. Elle montre l’écoute, corrige les erreurs et calme les tensions.
+
+| Forme | Début | Exemple |
+| Écho | « Autrement dit… » | « Autrement dit, vous préférez le téléphone. » |
+| Résumé | « Si je résume… » | « Si je résume : deux factures manquent et vous êtes absent jusqu’au 12. » |
+| Clarification | « Vous voulez dire que… » | « Vous voulez dire que le lien ne s’ouvre pas ? » |
+
+Une bonne reformulation est **plus courte** que l’original, **neutre** et se termine par une vérification : « C’est bien cela ? »
+
+!attention [Reformuler n’est pas corriger] « Donc vous n’avez pas lu la notice » n’est pas une reformulation. C’est un procès. Retirez le reproche : « Donc la notice ne vous a pas aidé. »
+
+## Un dialogue commenté
+
+- **Coralie** : « Franchement, je ne sais plus où j’en suis avec vos papiers. »
+- **Anouk** : « Vous ne savez plus ? » Miroir.
+- **Coralie** : « Un jour on me demande les tickets, un jour les relevés, un jour je ne sais quoi. »
+- **Anouk** : « Vous aimeriez savoir une bonne fois ce qu’il faut envoyer, c’est bien cela ? » Clarification.
+- **Coralie** : « Voilà ! »
+- **Anouk** : « Une liste d’une page, à coller près de la caisse, cela vous aiderait ? » Proposition, question fermée.
+- **Coralie** : « Vous pouvez la faire en rose ? »
+
+Six répliques, une solution, et une couleur. Sans reformulation, Anouk aurait expliqué les relevés pendant dix minutes.
+
+?! Reformulez ces trois phrases sans reprendre leurs mots principaux, puis ajoutez une vérification. 1) « Vos réunions durent des siècles et on n’y décide rien. » 2) « Je veux bien aider, mais c’est toujours moi. » 3) « Le nouveau logiciel, je m’en méfie. »
+> 1. « Vous aimeriez des rencontres plus courtes, avec une décision à la fin. C’est bien cela ? »
+> 2. « Vous êtes d’accord pour participer si l’effort est mieux partagé. Ai-je bien compris ? »
+> 3. « Vous avez besoin d’être rassuré avant de l’utiliser. Qu’est-ce qui vous inquiète le plus ? »
+
+= Question ouverte : Question qui appelle une réponse développée.
+= Question alternative : Question qui propose un choix entre deux réponses ou plus.
+= Reformulation : Reprise de l’idée de l’autre avec d’autres mots, pour vérifier que l’on a compris.
+
+!retenir Large d’abord, précis ensuite. On remplace « Avez-vous compris ? » par « Par quoi allez-vous commencer ? ». Reformuler : plus court, neutre, suivi d’une vérification.
+
+# Critique, désaccord et colère | 3
+
+M. Pétrus entre, une lettre à la main, la moustache de travers. « Cent cinquante euros de pénalité ! Votre cabinet est nul ! » « Nul ! » répète Cordialement, enchanté. Mme Pivoine ne bouge pas d’un cil. « Un café, et vous me montrez cette lettre ? »
+
+## Trois couches
+
+Une plainte contient souvent trois choses mélangées.
+
+| Couche | Exemple | Réponse |
+| Le fait | une pénalité de 150 € | vérifier |
+| L’émotion | la peur, la honte | reconnaître |
+| L’attaque | « vous êtes nuls » | laisser passer |
+
+Répondre à l’attaque allume le feu. Répondre au fait seul paraît froid. Mme Pivoine a fait les choses dans l’ordre : un siège, un café, puis la lettre.
+
+## Désamorcer : quatre temps
+
+1. **Accueillir.** « Je vois que cela vous contrarie. »
+2. **Écouter** jusqu’au bout, sans se justifier.
+3. **Chercher le fait.** « De quand date la lettre ? »
+4. **Agir.** « Je m’en occupe avec Basile. Vous avez une réponse avant 17 h. »
+
+La lettre concernait une déclaration envoyée trois jours trop tard. Les papiers de M. Pétrus étaient arrivés le 22 mai au lieu du 15. Le cabinet ne l’avait pas relancé. Les torts étaient partagés. Basile a proposé de demander une remise. Anouk venait de rencontrer le personnage principal de son rapport.
+
+? Quelle phrase reconnaît l’émotion sans avouer une faute que l’on n’a pas vérifiée ?
++ « Je comprends que recevoir cette pénalité soit désagréable. Regardons d’où elle vient. »
+~ « C’est entièrement notre faute. »
+~ « Ce n’est pas notre problème. »
+> On peut comprendre une personne avant de savoir qui a raison. Avouer trop vite peut être aussi faux que nier.
+
+## Dire un désaccord : fait, effet, demande
+
+Pour adresser une critique, trois phrases suffisent.
+
+| Étape | Formule | Exemple |
+| Fait | « Quand… » | « Quand le dossier arrive le 14 au soir… » |
+| Effet | « … je… » | « … je ne peux plus le vérifier avant l’envoi. » |
+| Demande | « Pourrions-nous… ? » | « Pourrions-nous fixer la limite au 10 ? » |
+
+Bannissez **toujours**, **jamais**, **encore une fois**. Ils transforment un fait en procès. Et parlez à la première personne : « je n’ai pas pu » plutôt que « tu m’empêches ».
+
+## Quatre attitudes
+
+| Attitude | Phrase type | Résultat |
+| Agressive | « C’est n’importe quoi. » | l’autre se défend |
+| Fuyante | « Ce n’est pas grave… » | le problème revient |
+| Manipulatrice | « Les autres, eux, y arrivent. » | la confiance s’en va |
+| **Assertive** | « Je ne suis pas d’accord, et voici pourquoi. » | on discute |
+
+L’**assertivité** consiste à dire clairement ce que l’on pense, en respectant l’autre. Elle s’apprend. Commencez par de petits désaccords.
+
+## Recevoir une critique
+
+Le jury vous critiquera. C’est son métier. Entraînez-vous avec votre tuteur.
+
+1. Respirer, ne pas couper.
+2. Remercier si la remarque est utile, et elle l’est souvent.
+3. Demander un exemple si elle est vague : « Sur quelle page ? »
+4. Dire ce que vous en ferez.
+
+!exemple [Basile relit la partie 2] « C’est confus. » Anouk rougit, puis demande : « À quel endroit avez-vous perdu le fil ? » « Page 9, tu parles du client avant de dire qui il est. » En une question, une critique blessante est devenue une correction de deux minutes.
+
+## Savoir s’arrêter
+
+Un stagiaire n’est pas un médiateur. Si une personne crie, insulte ou menace, on met fin poliment à l’échange et l’on appelle un responsable. « Je ne peux pas vous aider dans ces conditions. Je vais chercher Mme Vasseur. » Ce n’est pas un échec.
+
+?! Une collègue corrige vos fichiers sans vous prévenir. Vous perdez du temps à chercher les différences. Écrivez ce que vous lui dites, en 45 mots au plus, avec fait, effet et demande.
+> **Modèle.** Claire, hier, trois montants ont changé dans mon tableau sans que je le sache, et j’ai cherché l’erreur pendant une heure. Tes corrections étaient justes, merci. La prochaine fois, peux-tu me laisser un commentaire dans la case modifiée ?
+> Ce modèle fait 40 mots.
+> **À remarquer.** Un fait précis, un effet mesuré, un merci sincère, une demande facile à accepter.
+
+= Assertivité : Capacité à exprimer son avis clairement, sans agresser ni se soumettre.
+= Désamorçage : Suite de gestes qui font baisser la tension d’un échange.
+
+!retenir Fait, émotion, attaque : on vérifie le premier, on reconnaît la deuxième, on laisse passer la troisième. Fait, effet, demande, à la première personne. Ni toujours, ni jamais. En cas d’insulte, on passe le relais.
+# La réunion | 3
+
+Réunion à 17 h 30, un vendredi, à la mairie. Six personnes, une diapositive illisible, un sigle que deux personnes connaissent. À 18 h 05, le responsable demande : « Des questions ? » Silence. « Parfait, tout le monde est d’accord. » Malo note dans son carnet : « Ou tout le monde a faim. »
+
+## Faut-il une réunion ?
+
+Une réunion de six personnes pendant une heure coûte **six heures** de travail. Posez la question avant d’inviter.
+
+| Besoin | Réunion ? |
+| Décider ensemble | oui |
+| Résoudre un problème à plusieurs métiers | oui |
+| Créer un lien, lancer un projet | oui |
+| Transmettre une information simple | non, un message |
+| Faire le point sur un dossier à deux | non, un appel |
+
+? Mme Tixier veut annoncer que l’imprimante du deuxième étage est réparée. Que fait-elle ?
++ Un message court
+~ Une réunion de quinze personnes
+~ Rien, on verra bien
+> Quinze personnes pendant dix minutes, cela fait deux heures et demie de travail. L’imprimante n’en mérite pas tant.
+
+## Avant : préparer
+
+Une réunion se gagne la veille. L’invitation contient cinq lignes.
+
+| Élément | Exemple |
+| Objectif | décider comment signer les factures plus vite |
+| Participants | ceux qui décident et ceux qui appliquent, personne d’autre |
+| Ordre du jour | trois points, avec une durée chacun |
+| Documents | envoyés deux jours avant |
+| Heure de fin | 10 h 45, et l’on s’y tient |
+
+L’**ordre du jour** formulé en questions est plus efficace. « Signature » endort. « Qui signe quand M. Royer est absent ? » appelle une réponse.
+
+## Pendant : trois rôles
+
+- L’**animateur** suit l’ordre du jour, donne la parole, ramène au sujet.
+- Le **secrétaire** note les décisions.
+- Le **gardien du temps** annonce : « Il reste cinq minutes sur ce point. »
+
+Dans une petite équipe, une personne peut tenir deux rôles, jamais les trois.
+
+Pour obtenir de vraies réponses, évitez « Des questions ? ». Faites plutôt un **tour de table** : « Chacun me dit en une phrase ce qui pourrait bloquer. » Les silencieux parlent, les bavards s’arrêtent.
+
+| Comportement | Réponse de l’animateur |
+| Le bavard | « Merci, je note. Et vous, Claire ? » |
+| Le silencieux | une question facile, sur son métier |
+| Le pressé | « On décide avant 10 h 40, promis. » |
+| L’opposant | « Que proposez-vous à la place ? » |
+| Le duo qui chuchote | un silence, un sourire |
+
+## Après : le relevé de décisions
+
+Dans les vingt-quatre heures, un message suit. Il ne raconte pas la réunion, il liste les décisions.
+
+| Décision | Qui ? | Quand ? |
+| Une carte d’une page sur chaque bureau | Malo la rédige | 30 octobre |
+| Créneaux de signature le mardi et le jeudi | tous les chefs de service | dès le 3 novembre |
+| Bilan de l’essai | Malo prépare les chiffres | 26 novembre |
+
+Une décision sans nom et sans date est un souhait.
+
+## Observer une réunion pour votre rapport
+
+Une réunion est un excellent terrain d’analyse. Notez le nombre de personnes, la disposition, qui parle et combien de temps, les silences, la décision finale. Malo a compté : sur 35 minutes, une personne a parlé 26 minutes.
+
+%barres Temps de parole pendant la réunion du 13 octobre : Le responsable 26 minutes > Mme Tixier 5 minutes > Les quatre autres 1 minute > Silences 3 minutes
+
+Ce seul graphique explique pourquoi personne n’a compris la règle.
+
+?! Écrivez l’invitation d’une réunion de trente minutes pour choisir la date de fermeture du cabinet en août. Six personnes. Donnez l’objectif, l’ordre du jour en questions avec les durées, le document à lire et l’heure de fin.
+> **Objet : Fermeture d’août, décision mardi 9 juin de 9 h à 9 h 30**
+> **Objectif** : choisir une date de fermeture commune.
+> **Ordre du jour** : 1. Quelles déclarations tombent en août ? 10 minutes, Basile. 2. Quelles sont les contraintes de chacun ? 10 minutes, tour de table. 3. Quelle date retenons-nous, et qui prévient les clients ? 10 minutes, Éléonore.
+> **À lire avant** : la liste des échéances d’août, en pièce jointe.
+> **Fin** : 9 h 30. La décision sera envoyée à midi.
+
+= Ordre du jour : Liste des points à traiter pendant une réunion, avec leur durée.
+= Tour de table : Moment où chaque participant prend la parole à son tour.
+= Relevé de décisions : Écrit court qui liste ce qui est décidé, par qui et pour quand.
+
+!retenir Une réunion coûte les heures de tous. Objectif, participants, ordre du jour en questions, heure de fin. Un tour de table remplace « Des questions ? ». Une décision a un nom et une date.
+
+# À distance et entre cultures | 3
+
+« Timéo, on ne t’entend pas », dit une voix. Timéo parle depuis deux minutes, micro coupé, avec de grands gestes. À l’écran, on dirait un film muet sur la TVA. Quand il rallume le micro, il ne reste que trente secondes. Il dit l’essentiel. Mme Schmit propose d’adopter la méthode.
+
+## Ce que l’écran enlève
+
+| On perd | Conséquence | Compensation |
+| les signes du corps | on ne voit pas l’ennui | poser des questions directes |
+| les conversations de couloir | on se connaît moins | cinq minutes d’arrivée |
+| les tours de parole naturels | on se coupe | lever la main |
+| l’attention | chacun lit ses courriels | réunions plus courtes |
+
+À distance, prévoyez **deux tiers** du temps habituel. Une réunion de quarante-cinq minutes en salle devient trente minutes à l’écran. Envoyez le document avant : tout le monde n’a pas un grand écran.
+
+## Les règles d’une visioconférence
+
+1. Vérifier son matériel cinq minutes avant.
+2. Se placer face à la lumière, caméra à hauteur des yeux.
+3. Couper son micro quand on ne parle pas.
+4. Dire son nom si l’on se connaît peu.
+5. Finir par un récapitulatif oral, puis écrit.
+
+Regardez la **caméra**, pas le visage à l’écran, au moment des phrases importantes. Votre interlocuteur aura l’impression d’un vrai regard.
+
+? Votre connexion est mauvaise. Que coupez-vous en premier ?
++ La caméra, pour sauver le son
+~ Le micro, pour sauver l’image
+~ La réunion
+> On suit une réunion sans image. On ne suit pas une réunion sans son. Prévenez : « Je coupe ma caméra pour mieux vous entendre. »
+
+## Communiquer au téléphone
+
+Le téléphone reste le canal des urgences et des nuances. Préparez trois lignes : ce que je veux, ce que je demande, ce que je propose. Présentez-vous, vérifiez que la personne est disponible, concluez par une reformulation.
+
+!exemple [L’appel qui prend quarante secondes] « Bonjour Monsieur Loubet, Anouk Delmas, du cabinet Boussole. Avez-vous une minute ? Il nous manque le relevé bancaire de mai. Pouvez-vous m’envoyer une photo avant vendredi ? Donc une photo du relevé de mai, d’ici vendredi. Merci, bonne journée ! »
+
+Un message sur un répondeur suit le même ordre, avec votre numéro dit **deux fois**, lentement.
+
+## Travailler entre cultures
+
+Les habitudes varient d’un pays, d’un métier, d’une famille à l’autre.
+
+| Sujet | Certaines personnes… | D’autres… |
+| Le « non » | le disent franchement | le glissent dans « ce sera difficile » |
+| L’heure | arrivent à 8 h 55 pour 9 h | arrivent vers 9 h |
+| Le chef | l’appellent par son prénom | gardent « Madame » dix ans |
+| Le silence | réfléchissent | sont gênées |
+| L’écrit | veulent une confirmation | font confiance à la parole |
+
+Aucune colonne n’est meilleure. Le problème naît quand chacun croit que **sa** façon est la normale.
+
+!luxembourg [Quatre langues, un service] Au Luxembourg, une même équipe peut parler luxembourgeois à l’accueil, français dans les courriels, allemand dans un courrier officiel et portugais à la pause. Une bonne pratique : fixer **une** langue par réunion, écrire les décisions, et résumer en deux phrases pour ceux qui suivent moins bien.
+
+Trois gestes simples aident partout : des phrases courtes, pas d’expressions imagées, un écrit après l’oral. « On va mettre les bouchées doubles » a plongé un collègue de Timéo dans une réflexion sur le déjeuner.
+
+? Un collègue étranger répond « Oui, oui » à une consigne compliquée, puis fait autre chose. Que faites-vous la fois suivante ?
++ Je lui demande par quoi il va commencer, et j’envoie trois lignes écrites
+~ Je parle plus fort
+~ Je confie la tâche à un autre
+> « Oui » peut vouloir dire « je vous écoute ». Seule l’action annoncée montre ce qui est compris.
+
+## Le travail à distance dans la durée
+
+Une équipe qui se voit peu doit **écrire** ce que les autres se disent dans le couloir : qui est absent, qui fait quoi, ce qui a changé. Un point fixe de quinze minutes, trois fois par semaine, remplace beaucoup de messages.
+
+?! Réécrivez cette consigne pour un collègue qui apprend le français : « Faudrait voir à pas traîner pour le dossier Weber, le client commence à voir rouge, et puis tant qu’à faire jette un œil aux annexes. »
+> « Le dossier Weber est urgent : le client attend depuis dix jours.
+> Peux-tu le terminer avant jeudi midi ?
+> Peux-tu aussi vérifier les annexes 2 et 3 ?
+> Dis-moi demain si c’est possible. »
+> Une phrase, une idée, une action. Plus d’expression imagée, plus de sous-entendu.
+
+= Communication interculturelle : Échange entre personnes dont les habitudes et les références diffèrent.
+= Travail à distance : Travail effectué hors des locaux, avec des outils numériques.
+
+!retenir À distance, on raccourcit, on nomme, on récapitule. Le son passe avant l’image. Entre cultures : phrases courtes, pas d’images, un écrit après l’oral. Personne ne détient la façon « normale ».
+
+# Choisir le bon canal | 3
+
+Éléonore apprend à toute l’équipe, par courriel, un dimanche à 22 h 40, que Claire quitte le cabinet. Le message est exact, poli, bien écrit. Le lundi matin, personne ne dit bonjour. Ce n’était pas le mauvais message. C’était le mauvais chemin.
+
+## Riche ou pauvre
+
+Un canal est **riche** quand il transmet les mots, la voix, le visage et permet une réponse immédiate. Il est **pauvre** quand il ne transmet que du texte, sans réponse rapide.
+
+%pyramide Du plus riche au plus pauvre : Face à face > Visioconférence > Téléphone > Courriel > Affiche ou note
+
+Un canal pauvre n’est pas mauvais. Il est rapide, il laisse une trace et ne dérange personne. La règle tient en une phrase : **plus le sujet est délicat, plus le canal doit être riche**.
+
+| Message | Canal conseillé | Pourquoi |
+| Horaires d’août | affiche et courriel | simple, à garder |
+| Demande de document | courriel | une trace, une date |
+| Erreur dans un compte | téléphone, puis courriel | expliquer, puis confirmer |
+| Départ d’une collègue | réunion courte | les émotions ont besoin d’un visage |
+| Conseil fiscal important | rendez-vous et écrit | questions, puis preuve |
+
+? Une erreur du cabinet coûte 300 € à un client. Comment l’annoncer ?
++ Par téléphone ou en rendez-vous, puis par écrit
+~ Par courriel, tard le soir
+~ En attendant qu’il s’en aperçoive
+> La voix montre que l’on assume. L’écrit fixe ce que l’on s’engage à faire. L’attente transforme 300 € en perte de confiance.
+
+## Trace ou souplesse ?
+
+| Critère | Écrit | Oral |
+| Garder une preuve | oui | non |
+| Corriger tout de suite | non | oui |
+| Toucher beaucoup de monde | oui | difficile |
+| Montrer de l’attention | peu | beaucoup |
+| Expliquer du complexe | avec un schéma | avec des questions |
+
+Le plus sûr est souvent le **double canal** : parler, puis écrire. L’oral fait comprendre, l’écrit fait durer.
+
+## Le canal du récepteur
+
+On choisit souvent le canal qui **nous** arrange. Anouk aime le courriel. M. Pétrus lit ses courriels le dimanche, quand il les lit. Il décroche toujours à 7 h 30. Mme Loubet répond aux messages courts, pendant la traite. Coralie préfère les images.
+
+Le cabinet a ajouté une case à la fiche de chaque client : « Canal préféré ». Une case, une question posée une fois. Les réponses arrivent plus vite depuis.
+
+%barres Réponses de clients sous 48 heures, sur 20 messages : Avant, par courriel 8 réponses > Après, par le canal préféré 15 réponses
+
+!scene [Sept heures trente] « Garage Pétrus, j’écoute. » « Bonjour, Anouk, du cabinet. Une minute ? » « Une. » « Votre relevé de juin. Une photo, avant vendredi ? » « C’est comme si c’était fait. » C’était fait à 7 h 41. En trois semaines, elle lui avait envoyé quatre courriels superbes.
+
+## Les messages en cas de crise
+
+Quand un problème touche plusieurs personnes, quatre règles.
+
+1. **Vite** : dire ce que l’on sait, même si c’est incomplet.
+2. **Vrai** : ne rien cacher qui se découvrira.
+3. **Clair** : ce qui s’est passé, ce que l’on fait, ce que l’on vous demande.
+4. **Suivi** : annoncer l’heure du prochain message, et la respecter.
+
+« Nous ne savons pas encore pourquoi. Nous vous écrirons à 16 heures » rassure davantage que le silence.
+
+?! Choisissez un canal, ou deux, et justifiez en une ligne. A. Prévenir 140 clients d’un changement d’adresse. B. Dire à un client que son entreprise est en danger. C. Rappeler à une collègue une réunion dans dix minutes. D. Demander un accord pour utiliser un graphique dans un rapport d’examen.
+> A. Courriel, affiche à l’accueil et signature des messages : simple, à garder, à répéter.
+> B. Rendez-vous, préparé avec la directrice, puis un écrit : sujet grave, émotions fortes, besoin d’une trace.
+> C. Messagerie ou passage au bureau : rapide, sans intérêt après dix minutes.
+> D. Courriel, après en avoir parlé : il faut une preuve écrite, précise, avec les pages.
+
+= Richesse d’un canal : Quantité de signes qu’un moyen de communication transmet, et rapidité du retour.
+= Double canal : Combinaison de l’oral, pour faire comprendre, et de l’écrit, pour garder une trace.
+
+!retenir Plus c’est délicat, plus le canal est riche. L’oral fait comprendre, l’écrit fait durer : souvent, les deux. On choisit le canal du récepteur. En crise : vite, vrai, clair, suivi.
+
+# La grille d’analyse | 3
+
+« Raconte-moi l’appel », dit Basile. Anouk raconte. Elle imite les voix, le compresseur, le soupir. C’est vivant, c’est drôle. « Maintenant, analyse-le. » Silence. Raconter et analyser sont deux métiers. Ce chapitre donne l’outil du second.
+
+## Ce que demande la partie 2
+
+La deuxième partie du rapport analyse **une** situation de communication professionnelle, vécue ou observée, en **quatre pages au plus**. Le programme fournit la grille : le contexte, le schéma, les bruits selon leur origine, une conclusion sur l’atteinte des objectifs.
+
+%flux La grille en quatre temps : Contexte > Schéma > Bruits > Bilan
+
+| Temps | Questions | Longueur conseillée |
+| Contexte | où, quand, qui, dans quel but ? | trois quarts de page |
+| Schéma | les sept pièces, le verbal et le non verbal | une page |
+| Bruits | lesquels, de quelle origine, avec quel effet ? | une page |
+| Bilan | but atteint ? pourquoi ? que faire autrement ? | une page |
+
+Total : trois pages trois quarts. Il reste de la place pour un schéma.
+
+## Choisir la scène
+
+| Critère | Bonne scène | Mauvaise scène |
+| Précise | un appel, le 9 juillet | « la communication du cabinet » |
+| Avec un but | obtenir un document | une conversation à la pause |
+| Avec du relief | un malentendu, une surprise | tout s’est bien passé, sans raison |
+| Observable | vous y étiez | on vous l’a racontée |
+| Racontable | sans secret ni blessure | un conflit personnel |
+
+Une scène réussie convient aussi, si vous savez dire **pourquoi** elle a réussi. Beaucoup de candidats choisissent un échec, car les bruits s’y voient mieux.
+
+## Temps 1 : le contexte
+
+Répondez à six questions, sans roman.
+
+- Où et quand ?
+- Qui participe, et quel est le lien entre eux ?
+- Est-ce interne ou externe, à deux ou en groupe, formel ou informel ?
+- Que s’est-il passé avant ?
+- Quel est l’**objectif**, si possible mesurable ?
+- Quel est l’enjeu pour chacun ?
+
+L’objectif est la pièce maîtresse. Sans lui, vous ne pourrez rien conclure. « Obtenir les factures de juin avant le 15 juillet » se vérifie.
+
+## Temps 2 : le schéma
+
+Présentez les sept pièces dans un tableau ou un dessin. Ajoutez une colonne « remarque » pour ce qui sort de l’ordinaire. N’expliquez pas ce qu’est un émetteur : le jury le sait. Montrez que **vous** savez le trouver.
+
+## Temps 3 : les bruits
+
+Pour chaque bruit, trois colonnes : le **fait**, l’**origine**, l’**effet**.
+
+| Fait | Origine | Effet |
+| le mot « dématérialisées » | code | le client croit qu’on veut supprimer ses factures |
+| un compresseur en marche | canal | il manque la date limite |
+| il n’ose pas demander | récepteur | aucune question, aucun doute exprimé |
+
+Puis dites lequel **domine**. C’est votre premier vrai jugement.
+
+? Laquelle de ces phrases est une analyse ?
++ « Le client n’a pas osé dire qu’il ne comprenait pas ; il a donc apporté des papiers au lieu de les envoyer. »
+~ « Le client a apporté des papiers le 22 juillet. »
+~ « Le client était sympathique. »
+> Le mot « donc » relie un bruit à son effet. Cherchez-le dans votre texte : s’il est absent des quatre pages, vous avez raconté.
+
+## Temps 4 : le bilan
+
+Trois questions, dans cet ordre.
+
+1. L’objectif est-il **atteint** ? Entièrement, en partie, pas du tout. Avec quelle preuve ?
+2. **Pourquoi** ? Reliez le résultat au bruit principal.
+3. Que faudrait-il **faire autrement** ? Une ou deux actions précises, si possible essayées.
+
+Terminez par ce que **vous** avez appris. Une phrase suffit.
+
+## Les défauts fréquents
+
+| Défaut | Remède |
+| On définit pendant deux pages | on définit en une ligne, puis on applique |
+| On accuse une personne | on parle du message, du code, du canal |
+| On liste douze bruits | on en garde trois, reliés à un effet |
+| Le bilan tient en deux lignes | une page entière |
+| Les noms sont vrais | client G., Mme T. |
+
+?! Voici une scène : Timéo explique à un client, au comptoir, devant trois personnes, qu’il manque la preuve de son revenu. Le client dit « Je vois ça » et ne revient pas. Remplissez la grille en huit lignes.
+> **Contexte** : échange externe, à deux mais avec témoins, à l’accueil. But : obtenir un document avant vendredi.
+> **Schéma** : émetteur, Timéo ; récepteur, le client ; canal, la voix, au comptoir ; code, simple ; rétroaction, « Je vois ça », phrase vague accompagnée d’un regard vers les trois personnes.
+> **Bruits** : le lieu, bruit de **contexte**, car l’argent est un sujet privé ; la réponse vague n’a pas été reprise, faiblesse de l’**émetteur**. Le premier domine.
+> **Bilan** : but manqué, le document n’est jamais arrivé. Le client, gêné, a abrégé, donc il n’a pas demandé quel papier convenait. Une pièce fermée et une liste écrite auraient suffi. J’ai appris qu’un message juste, dit au mauvais endroit, devient un mauvais message.
+
+= Grille d’analyse : Suite de questions fixes que l’on applique à une situation pour la comprendre.
+= Situation de communication : Moment d’échange précis entre des personnes, avec un but et un contexte.
+
+!retenir Une seule scène, avec un but vérifiable. Contexte, schéma, bruits, bilan, en quatre pages au plus. Fait, origine, effet pour chaque bruit. Le mot « donc » sépare l’analyse du récit.
+
+# Situation 1 : le garage au téléphone | 3
+
+Voici la partie 2 du rapport d’Anouk, telle qu’elle l’a rendue, avec les remarques de Basile entre les parties. Lisez-la d’abord d’un trait. Puis cherchez la grille.
+
+## Le texte d’Anouk
+
+**2.1 Le contexte.** Le jeudi 9 juillet 2026, à 10 h 15, j’appelle un client du cabinet, artisan, que je nommerai M. G. Je suis stagiaire depuis cinq semaines. Lui est client depuis onze ans. L’échange est externe, à deux, formel par son objet. M. G. transmet ses factures en papier, souvent en retard. Le mois précédent, une déclaration est partie trois jours trop tard et il a reçu une pénalité. L’objectif de mon appel est précis : obtenir, avant le 15 juillet, l’envoi en ligne de ses factures de juin. L’enjeu est financier pour lui, et de confiance pour le cabinet.
+
+!attention [Remarque de Basile] « Très bien : date, lien, histoire, but mesurable. Tu as écrit onze lignes, pas une page. Garde. »
+
+**2.2 Le schéma de la communication.**
+
+| Élément | Dans la situation | Remarque |
+| Émetteur | moi, stagiaire | je récite presque mon texte |
+| Récepteur | M. G., artisan | il travaille pendant l’appel |
+| Message | envoyer les factures par la plateforme | une demande, trois informations |
+| Référent | les factures de juin | clair pour moi seule |
+| Code | français, avec du jargon | « factures dématérialisées » |
+| Canal | téléphone | compresseur en marche |
+| Rétroaction | « Oui, oui, d’accord » | aucune question |
+
+Voici le cœur de l’échange. « Il nous faudrait vos factures dématérialisées avant le 15, par la plateforme, c’est très simple. » « Oui, oui, d’accord. » « Vous avez bien reçu vos identifiants ? » « Oui, oui. » L’appel dure une minute et demie. Sa voix est pressée. Il répond avant la fin de mes phrases. Je suis soulagée et je raccroche.
+
+!attention [Remarque de Basile] « Ta dernière phrase est la plus intelligente de la page. Tu étais soulagée, donc tu n’as pas vérifié. Dis-le plus loin. »
+
+**2.3 Les bruits.** Trois bruits ont gêné le message.
+
+| Fait | Origine | Effet |
+| « dématérialisées », « identifiants » | code | il comprend « supprimées », il me le dira ensuite |
+| le compresseur | canal | la date limite est à moitié couverte |
+| la crainte de paraître ignorant | récepteur | il approuve au lieu de questionner |
+
+Le premier bruit domine. Le compresseur a couvert une date, que j’aurais pu répéter. La crainte du client, elle, venait en partie de mon vocabulaire : en disant « c’est très simple », j’ai rendu toute question humiliante. Si c’est simple, celui qui ne comprend pas se tait. J’étais donc, moi aussi, à l’origine d’un bruit.
+
+!attention [Remarque de Basile] « Voilà. C’est cela, le recul. »
+
+**2.4 Le bilan.** L’objectif n’est pas atteint. Le 22 juillet, soit sept jours après la date, M. G. dépose à l’accueil une boîte à chaussures. Elle contient 212 factures, dont 31 sans date. Il me dit : « Je n’allais quand même pas les faire disparaître. » Le message a été reçu et accepté, mais il n’a pas été compris.
+
+Que fallait-il changer ? D’abord le code : « des photos de vos factures » au lieu de « factures dématérialisées ». Ensuite la rétroaction : demander « Laquelle allez-vous envoyer en premier ? » plutôt que « Vous avez compris ? ». Enfin le canal : pour une première fois, un rendez-vous de vingt minutes, à côté de lui, à son écran.
+
+J’ai essayé cette dernière solution le 28 juillet. M. G. a envoyé onze photos avant mon départ du garage. Ce premier pas ne prouve pas que l’habitude durera. Il m’a appris qu’un « oui » n’est pas une rétroaction : c’est parfois une façon polie de raccrocher.
+
+## Pourquoi ce texte fonctionne
+
+| Qualité | Où la voir ? |
+| Un but vérifiable | « avant le 15 juillet » |
+| Des faits datés | 9, 22 et 28 juillet |
+| Des bruits reliés à des effets | tableau 2.3 |
+| Un jugement argumenté | « le premier bruit domine » |
+| L’autrice se met en cause | « j’étais moi aussi à l’origine » |
+| Une solution essayée | rendez-vous du 28 juillet |
+| Une limite | « ne prouve pas que l’habitude durera » |
+
+? Quelle phrase du texte montre le mieux la prise de recul ?
++ « En disant "c’est très simple", j’ai rendu toute question humiliante. »
+~ « L’appel dure une minute et demie. »
+~ « M. G. dépose à l’accueil une boîte à chaussures. »
+> Anouk reconnaît sa part. Le jury saura qu’elle ne refera pas l’erreur. Un rapport où tous les torts sont chez les autres inspire la méfiance.
+
+## Ce que le jury demandera
+
+- « Pourquoi ne pas avoir envoyé un courriel après l’appel ? »
+- « Que veut dire "canal" dans votre tableau ? »
+- « Votre solution prend vingt minutes par client. Est-ce réaliste ? »
+
+Préparez une réponse à chaque question que votre texte provoque. La troisième mène droit à la partie 3 du rapport : c’est un très bon signe.
+
+?! Anouk aurait-elle pu réussir au téléphone, sans rendez-vous ? Réécrivez son appel en six répliques au plus, avec des mots simples et une vraie rétroaction.
+> **Anouk** : « Bonjour Monsieur G., c’est Anouk, du cabinet. Je vous entends mal, est-ce un bon moment ? »
+> **M. G.** : « Attendez, je coupe la machine. Voilà. »
+> **Anouk** : « Il nous manque vos factures de juin. Pouvez-vous les prendre en photo avec votre téléphone et nous les envoyer avant mercredi soir ? »
+> **M. G.** : « En photo ? C’est tout ? »
+> **Anouk** : « C’est tout. Vous m’en envoyez une maintenant, pour essayer ? Je reste en ligne. »
+> **M. G.** : « Tenez. Vous l’avez ? »
+> Le compresseur s’arrête, le jargon disparaît, et la rétroaction est une photo reçue.
+
+!retenir Un but daté, sept pièces, trois bruits reliés à leurs effets, un bruit dominant, un bilan honnête, une solution essayée et sa limite. Le « oui » le plus rapide est le moins sûr.
+
+# Situation 2 : la réunion de la mairie | 3
+
+Malo a choisi un échange **interne** et **collectif**. Son analyse montre comment traiter un groupe. Vous verrez aussi comment il présente une critique de son service sans fâcher personne.
+
+## Le texte de Malo
+
+**2.1 Le contexte.** Le mardi 13 octobre 2026, de 17 h 30 à 18 h 05, j’assiste en observateur à une réunion du service des finances de la mairie. Six personnes sont assises autour d’une longue table : le directeur, la responsable de la comptabilité et quatre agents de services différents. L’échange est interne, collectif, formel et descendant. Une nouvelle règle doit s’appliquer le lundi suivant : en l’absence du directeur, sa suppléante signe les factures jusqu’à 500 €. L’objectif est que chaque service sache, dès le lundi, **à qui** porter une facture. L’enjeu est concret : les fournisseurs attendent en moyenne 26 jours.
+
+**2.2 Le schéma.**
+
+| Élément | Dans la situation |
+| Émetteur | le directeur |
+| Récepteurs | la responsable et quatre agents |
+| Message | une règle de signature, avec un seuil et trois exceptions |
+| Référent | la délégation de signature |
+| Code | vocabulaire administratif, sigle M57 |
+| Canal | la voix, et une diapositive de dix-huit lignes |
+| Rétroaction | « Des questions ? », puis un silence |
+
+Le directeur est assis en bout de table, près de l’écran. Deux agents, au fond, plissent les yeux. L’un regarde l’horloge à trois reprises. Sur 35 minutes, le directeur parle 26 minutes, la responsable 5 minutes, les quatre agents une minute au total.
+
+%barres Qui parle pendant la réunion ? : Directeur 26 minutes > Responsable 5 minutes > Quatre agents 1 minute > Silences 3 minutes
+
+**2.3 Les bruits.**
+
+| Fait | Origine | Effet |
+| dix-huit lignes en petits caractères | canal | les exceptions ne sont pas lues |
+| le sigle M57, jamais expliqué | code | deux agents pensent que la règle ne les concerne pas |
+| 17 h 30, en fin de journée | contexte | on veut finir, donc on ne demande rien |
+
+Le bruit principal me paraît être l’absence de vraie rétroaction. Le silence a été pris pour un accord. Or, devant un directeur et cinq collègues, dire « je n’ai pas compris » demande du courage. Ce bruit vient à la fois du **contexte**, à cause du lien hiérarchique, et de l’**émetteur**, qui a posé une question trop large.
+
+**2.4 Le bilan.** L’objectif n’est atteint qu’en partie. Le lundi suivant, deux services sur quatre présentent leurs factures à la bonne personne. Les deux autres attendent le retour du directeur. Trois factures prennent ainsi neuf jours de retard.
+
+La règle était bonne. C’est sa présentation qui a échoué. Trois changements auraient suffi : un exemple réel, « Voici une facture de fleurs de 480 €, à qui la portez-vous ? » ; une carte d’une page à garder sur son bureau ; un tour de table où chacun dit ce qu’il fera lundi. La responsable a accepté d’essayer lors de la réunion du 27 octobre, à 10 h. Cette fois, chaque agent a traité un exemple. Les quatre services ont suivi la règle la semaine d’après. Je n’ai observé qu’une semaine : il faudrait vérifier dans trois mois.
+
+## Critiquer sans blesser
+
+Relisez la phrase « La règle était bonne. C’est sa présentation qui a échoué. » Malo sépare la **personne**, la **décision** et la **forme**. Le directeur peut lire ce rapport sans rougir.
+
+| Écrire | Plutôt que |
+| la question posée était trop large | le directeur ne sait pas animer |
+| la diapositive comptait dix-huit lignes | la diapositive était nulle |
+| l’horaire favorisait le silence | les agents étaient paresseux |
+
+? Pourquoi Malo donne-t-il les temps de parole ?
++ Parce qu’un nombre prouve le déséquilibre mieux qu’un adjectif
+~ Pour remplir la page
+~ Pour se moquer
+> « Le directeur parlait beaucoup » est un avis. « 26 minutes sur 35 » est un fait. Le lecteur conclut tout seul.
+
+## Un groupe, plusieurs récepteurs
+
+Dans une réunion, distinguez les récepteurs. Ceux qui savent déjà, ceux qui découvrent, ceux qui devront appliquer. Le même message n’a pas le même effet sur chacun. Une ligne par type de récepteur suffit.
+
+## Questions du jury
+
+| Question | Piste de réponse de Malo |
+| Étiez-vous vraiment neutre ? | J’observais, sans rôle. J’ai compté pour limiter mon avis. |
+| Qu’est-ce que la M57 ? | Le référentiel budgétaire et comptable des collectivités. |
+| Pourquoi 500 € ? | Ce seuil couvre plus de la moitié des factures du mois. |
+| Et si le directeur lit votre rapport ? | Il l’a lu, et il m’a donné son accord écrit. |
+
+?! Choisissez une réunion à laquelle vous avez assisté : école, club, travail, famille. Écrivez les deux premières lignes du contexte, l’objectif, un bruit avec son effet et un remède. Six lignes au plus.
+> **Exemple.** Le 3 septembre, réunion de rentrée d’un club de judo, douze parents, le soir, dans le vestiaire. Échange externe et collectif.
+> **Objectif** : obtenir les certificats avant le 15.
+> **Bruit** : douze enfants couraient autour, bruit de contexte. **Effet** : la date n’a pas été entendue, quatre certificats sur douze sont arrivés à temps.
+> **Remède** : la date sur une affichette, donnée à chaque enfant.
+
+!retenir En groupe : plusieurs récepteurs, un temps de parole à mesurer, un silence à ne pas prendre pour un accord. On sépare la personne, la décision et la forme. On vérifie l’effet du remède.
+
+# Situation 3 : le courriel de trop | 3
+
+Samira a choisi un échange **écrit**. Un courriel ne crie pas, ne soupire pas, ne regarde pas sa montre. Il fait pourtant beaucoup de bruit. Cette analyse vous aide si votre situation se passe à l’écran.
+
+## Les faits
+
+Le lundi 12 janvier 2026, à 8 h 05, l’association Les Toits Solidaires découvre qu’un prélèvement a été envoyé **deux fois** à 58 locataires. Le montant moyen est de 340 €. À 8 h 40, un bénévole pressé envoie ce message aux 58 personnes, toutes en copie visible.
+
+!exemple [Le premier courriel] **Objet : INCIDENT PRÉLÈVEMENT**
+! Bonjour, suite à un dysfonctionnement technique indépendant de notre volonté, un double prélèvement a pu être constaté sur certains comptes. La régularisation interviendra dans les meilleurs délais. Merci de ne pas nous contacter par téléphone afin de ne pas encombrer nos lignes. Cordialement.
+
+À 10 heures, 41 locataires ont téléphoné. Trois se présentent à l’accueil. Un quatrième répond à tout le monde : « C’est une honte ! » Les cinquante-sept autres reçoivent sa colère et son adresse.
+
+## L’analyse de Samira
+
+**Le contexte.** Communication externe, écrite, d’un organisme vers un groupe. Le lien est inégal : l’association loge ces personnes. L’enjeu est vital pour certains : 340 € représentent parfois la moitié du budget du mois. L’objectif du courriel est double : **informer** et **éviter les appels**. L’objectif oublié est de **rassurer**.
+
+**Le schéma.**
+
+| Élément | Dans la situation |
+| Émetteur | un bénévole, au nom de l’association |
+| Récepteurs | 58 locataires, aux situations très différentes |
+| Message | une erreur, un remboursement sans date |
+| Code | vocabulaire administratif, majuscules |
+| Canal | courriel groupé, adresses visibles |
+| Rétroaction | 41 appels, une réponse à tous |
+
+**Les bruits.**
+
+| Fait | Origine | Effet |
+| « a pu être constaté sur certains comptes » | message | chacun se demande s’il est concerné |
+| « dans les meilleurs délais » | message | aucune date, donc l’inquiétude monte |
+| « indépendant de notre volonté » | émetteur | on entend : « ce n’est pas notre faute » |
+| adresses visibles | canal | données personnelles divulguées |
+| « ne pas nous contacter » | message | on se sent abandonné, donc on appelle |
+
+Le bruit dominant est dans le **message** : il parle des soucis de l’association, pas de ceux des locataires. La question qu’ils se posent tient en une ligne : « Quand vais-je revoir mon argent ? » Elle n’a pas de réponse.
+
+? Pourquoi « Merci de ne pas nous contacter » a-t-il augmenté le nombre d’appels ?
++ Parce que le message laissait la question principale sans réponse
+~ Parce que les gens n’obéissent jamais
+~ Parce que le numéro était écrit trop gros
+> On réduit les appels en répondant d’avance aux questions, pas en les interdisant.
+
+## La réparation
+
+À 11 h 15, la trésorière et Samira envoient un second message, adresses masquées, et affichent le même texte à l’accueil.
+
+!exemple [Le second courriel] **Objet : Votre loyer prélevé deux fois : remboursement mercredi**
+! Bonjour,
+! Ce matin, votre loyer a été prélevé deux fois. C’est une erreur de notre part, et nous vous présentons nos excuses.
+! Le second prélèvement vous sera remboursé mercredi 14 janvier. Vous n’avez rien à faire.
+! Si cette erreur vous met en difficulté avant mercredi, appelez Samira Benali au numéro habituel : une aide immédiate est prévue.
+! Vos adresses ont été visibles dans notre premier message. Nous le regrettons et nous avons changé notre façon de faire.
+! Les Toits Solidaires
+
+Dans l’après-midi, le nombre d’appels tombe à six. Quatre personnes demandent l’aide immédiate. Le remboursement est fait le mercredi à 9 h.
+
+%barres Appels reçus le 12 janvier : Après le premier message 41 appels > Après le second message 6 appels
+
+| Premier message | Second message |
+| un incident | votre loyer |
+| certains comptes | vous |
+| meilleurs délais | mercredi 14 janvier |
+| ne nous contactez pas | appelez si vous êtes en difficulté |
+| indépendant de notre volonté | erreur de notre part, excuses |
+
+## Le bilan de Samira
+
+Le premier message n’a atteint aucun de ses objectifs. Le second a informé, rassuré et réduit les appels. Entre les deux, le fait technique est le même. Seul le **point de vue** a changé : on est passé de l’émetteur au récepteur.
+
+Limite : les appels ont aussi baissé parce que beaucoup de personnes avaient déjà téléphoné le matin. On ne peut donc pas tout attribuer au second courriel. L’association a rédigé un modèle de message d’incident et une règle : aucun envoi groupé sans copie cachée ni relecture par une seconde personne.
+
+!attention [La fuite de données] Une adresse électronique révélée à cinquante-sept inconnus est une violation de données personnelles. Selon le risque pour les personnes, l’organisme doit l’inscrire dans son registre et peut devoir la signaler à la CNIL dans les 72 heures. Demandez l’avis de la personne chargée de ces questions.
+
+?! Une panne empêche les 140 clients du cabinet d’accéder à la plateforme, la veille d’une échéance. Écrivez le message en 80 mots au plus : les faits, ce que vous faites, ce que le client doit faire, le prochain message.
+> **Modèle.** Objet : Plateforme en panne : envoyez vos factures par courriel aujourd’hui. Bonjour, notre plateforme ne s’ouvre plus depuis 9 heures. Vos documents déjà déposés sont en sécurité. Pour respecter l’échéance de demain, envoyez vos factures de juin à l’adresse habituelle du cabinet, avant 18 heures. Des photos suffisent. Nous avons prévu une équipe pour les traiter ce soir. Nous vous écrirons à 16 heures pour faire le point. Une question ? Appelez Mme Pivoine. Le cabinet Boussole
+> Ce modèle fait 78 mots.
+
+= Communication de crise : Échange organisé quand un incident inquiète plusieurs personnes à la fois.
+= Violation de données : Perte, vol ou divulgation non voulue de données personnelles.
+
+!retenir À l’écrit aussi, on analyse contexte, schéma, bruits, bilan. Un message d’incident répond à la question du récepteur : suis-je concerné, quand, que dois-je faire ? Excuses simples, date précise, copie cachée.
+# La phrase claire | 4
+
+Anouk montre son premier courriel. « Nous nous permettons de revenir vers vous afin de vous informer du fait que le dossier est en cours de traitement. » Basile compte sur ses doigts, puis sur ceux d’Anouk. « Vingt et un mots pour dire : on y travaille. » Cordialement répète : « On y travaille ! » Pour une fois, il a choisi la bonne version.
+
+Écrire clairement n’est pas écrire pauvrement. C’est respecter le temps du lecteur.
+
+## Une idée, une phrase
+
+Au-delà de **vingt mots**, une phrase fatigue. Coupez à chaque idée.
+
+| Avant | Après |
+| Le cabinet, qui accompagne 140 clients dont une grande partie est composée d’artisans travaillant seuls, a décidé, face à la réforme, de proposer des rendez-vous. | Le cabinet accompagne 140 clients. Beaucoup sont des artisans qui travaillent seuls. Face à la réforme, il leur propose des rendez-vous. |
+
+Le texte de droite a trois points. Le lecteur respire trois fois.
+
+Attention à l’excès contraire. Une suite de phrases de quatre mots ressemble à un télégramme. Alternez : une courte, une moyenne, une courte.
+
+## Des verbes, pas des paquets de noms
+
+L’administration adore transformer les verbes en noms. Faites le chemin inverse.
+
+| Lourd | Léger |
+| procéder à la vérification | vérifier |
+| effectuer une analyse | analyser |
+| être en capacité de | pouvoir |
+| donner lieu à une augmentation | augmenter |
+| faire l’objet d’un contrôle | être contrôlé |
+| apporter une réponse | répondre |
+
+? Quelle version choisir pour « Il a été procédé à la réalisation d’un comptage des factures » ?
++ J’ai compté les factures.
+~ Le comptage des factures a été réalisé avec succès.
+~ Une opération de comptage a eu lieu.
+> Un sujet, un verbe, un objet. On sait aussi **qui** a compté, ce que la première phrase cachait.
+
+## Actif ou passif ?
+
+« La facture a été perdue » ne dit pas par qui. C’est commode, et un peu lâche. À l’**actif**, le responsable apparaît : « Le service a perdu la facture. » Utilisez le passif quand l’auteur est inconnu ou sans importance : « Le bâtiment a été construit en 1974. »
+
+## Le mot juste, le mot simple
+
+| Compliqué | Simple |
+| au niveau de la trésorerie | en trésorerie |
+| préalablement à | avant |
+| dans l’optique de | pour |
+| a contrario | au contraire |
+| solutionner | résoudre |
+| impacter | toucher, réduire, augmenter |
+
+« Impacter » mérite une remarque. Il ne dit pas dans quel **sens**. « Le nouveau logiciel impacte les délais » : en bien ou en mal ? « Réduit les délais de deux jours » répond à tout.
+
+Chassez aussi les mots qui remplissent : « en effet », « au final », « il convient de noter que », « force est de constater que ». Retirez-les. Relisez. Rien ne manque.
+
+!attention [Simple ne veut pas dire flou] « Beaucoup », « souvent », « assez », « plusieurs » sont simples et vides. « Huit clients sur douze », « trois fois par semaine » sont simples et pleins.
+
+## Le sujet près du verbe
+
+Dans « Le client, malgré les relances envoyées en juin puis en juillet par deux personnes différentes, **ne répond pas** », le lecteur attend le verbe pendant treize mots. Déplacez : « Malgré deux relances, en juin puis en juillet, le client ne répond pas. »
+
+## Je, nous ou on ?
+
+Dans un rapport de stage, les trois se rencontrent. Choisissez-en un et gardez-le.
+
+| Pronom | Effet |
+| je | clair, personnel, adapté à un stage |
+| nous | plus distant, traditionnel |
+| on | vague : qui est « on » ? |
+
+« J’ai interrogé douze clients » est parfaitement correct. Le « nous » convient aussi, à condition de ne pas désigner tantôt vous, tantôt le cabinet, tantôt l’humanité.
+
+?! Réécrivez ce paragraphe en 45 mots au plus : « Dans le cadre du stage qu’il m’a été donné d’effectuer au sein de la mairie, il m’a été possible de procéder à l’observation d’un certain nombre de dysfonctionnements relatifs au traitement des factures, lesquels impactent de manière non négligeable les délais de paiement. »
+> **Modèle.** Pendant mon stage à la mairie, j’ai suivi 120 factures. J’ai repéré trois causes de retard : une arrivée au mauvais service, un contrôle en double et une signature trop attendue. Ces causes allongent le paiement de plusieurs jours.
+> Ce modèle fait 40 mots.
+> **À remarquer.** « Un certain nombre » est devenu trois. « Dysfonctionnements » a reçu trois visages.
+
+= Voix active : Forme où le sujet fait l’action.
+= Voix passive : Forme où le sujet subit l’action.
+= Périphrase : Groupe de mots qui remplace un mot plus simple.
+
+!retenir Vingt mots au plus, un verbe fort, le sujet tout près. On remplace les paquets de noms par des verbes, les adjectifs vagues par des chiffres. Un seul pronom du début à la fin.
+
+# Le paragraphe et ses liaisons | 4
+
+Mme Schmit rend trois pages à Timéo. Dans la marge, un seul mot, six fois : « Et ? » Chaque paragraphe donne un fait, puis s’arrête, comme un bus qui ne repart pas. Timéo ajoute la suite. Le texte se met à avancer.
+
+## La forme d’un bon paragraphe
+
+Un **paragraphe** développe une seule idée, en quatre temps.
+
+| Temps | Rôle | Exemple |
+| Idée | ce que j’affirme | Les frais de déplacement concentrent les erreurs. |
+| Preuve | un fait, un chiffre | Ils représentent 19 corrections sur 46. |
+| Explication | pourquoi | Les clients mélangent trajets privés et professionnels. |
+| Conséquence | et alors ? | Un carnet de trajets éviterait donc une grande part du travail d’hiver. |
+
+Le quatrième temps répond au « Et ? » de Mme Schmit. C’est lui qui transforme une observation en analyse.
+
+%flux Un paragraphe complet : J’affirme > Je prouve > J’explique > J’en tire une conséquence
+
+La longueur ? De quatre à huit lignes. Un paragraphe d’une page cache deux idées. Un paragraphe d’une ligne cache une hésitation.
+
+? Quelle phrase manque à ce paragraphe ? « La signature prend neuf jours. C’est l’étape la plus longue. Le directeur signe une seule fois par semaine. »
++ « Deux créneaux par semaine réduiraient donc l’attente de moitié environ. »
+~ « La mairie a été construite en 1974. »
+~ « Signer est important. »
+> L’idée, la preuve et l’explication sont là. Il manquait la conséquence.
+
+## Les mots de liaison
+
+Un **connecteur** dit au lecteur quel lien vous faites. Sans lui, il devine.
+
+| Lien | Connecteurs |
+| Ajouter | de plus, ensuite, également |
+| Opposer | mais, pourtant, en revanche |
+| Expliquer | car, parce que, en effet |
+| Conclure | donc, ainsi, c’est pourquoi |
+| Illustrer | par exemple, notamment |
+| Nuancer | toutefois, certes… mais |
+| Ordonner | d’abord, puis, enfin |
+
+Un mauvais connecteur est pire que son absence. « Le délai a baissé, **donc** les fournisseurs sont mécontents » surprend. « **Pourtant** » conviendrait, à condition d’expliquer.
+
+? Complétez : « Huit clients envoient du papier. ___ sept d’entre eux n’ont jamais vu de démonstration. »
++ Or,
+~ Par conséquent,
+~ Par exemple,
+> « Or » introduit un fait nouveau qui va éclairer le premier. La phrase suivante peut alors commencer par « donc ».
+
+## Passer d’un paragraphe à l’autre
+
+La fin d’un paragraphe peut tendre la main au suivant.
+
+!exemple [Une main tendue] « … Le problème n’est donc pas l’outil, mais la première fois.
+! Cette première fois, que coûterait-elle au cabinet ? »
+
+Le second paragraphe commence par les mots du premier. Le lecteur glisse sans s’en apercevoir. Entre deux grandes parties, une **transition** de deux phrases résume ce qui vient d’être montré et annonce la question suivante.
+
+## Les énumérations
+
+Une liste se lit vite, à trois conditions : tous les éléments ont la **même forme**, ils sont de trois à sept, et une phrase l’introduit.
+
+| Liste boiteuse | Liste régulière |
+| réduire les délais ; la formation ; que les clients soient prévenus | réduire les délais ; former l’équipe ; prévenir les clients |
+
+Une page faite de listes n’est plus un texte. Dans un rapport, une ou deux listes par page suffisent.
+
+?! Écrivez un paragraphe en quatre temps à partir de ces notes de Samira : comptable partie en septembre 2025 ; sept semaines sans enregistrement ; rien d’écrit ; un fournisseur a coupé le chauffage. Soixante-dix mots au plus.
+> **Modèle.** Une association peut s’arrêter quand une seule personne détient le savoir. Après le départ de sa comptable, en septembre 2025, l’association n’a rien enregistré pendant sept semaines. Aucune procédure n’était écrite, et personne ne savait payer les fournisseurs. L’un d’eux a coupé le chauffage d’un immeuble. Décrire chaque tâche n’est donc pas un luxe administratif : c’est une protection pour les locataires.
+> Ce modèle fait 70 mots.
+
+= Paragraphe : Bloc de texte qui développe une seule idée.
+= Transition : Phrase qui relie deux parties en résumant l’une et en annonçant l’autre.
+
+!retenir Affirmer, prouver, expliquer, conclure. Chaque paragraphe répond à « Et alors ? ». Un connecteur dit le lien exact. Une liste régulière compte trois à sept éléments.
+
+# Les fautes qui coûtent cher | 4
+
+Timéo a envoyé à un client : « Veuillez trouver si-joint votre bilan, que j’ai valider. » Le client, professeur à la retraite, a renvoyé le message avec une note : 6 sur 20. Il a ajouté, au crayon : « Les chiffres sont justes. »
+
+Une faute n’est pas un crime. Dix fautes par page empêchent de croire aux chiffres. Le rapport du jury 2026 signale encore des écrits trop négligés.
+
+## Les dix pièges les plus fréquents
+
+| Piège | Astuce | Exemple |
+| é ou er | remplacer par « vendre » ou « vendu » | j’ai validé (vendu), je vais valider (vendre) |
+| a ou à | remplacer par « avait » | il a payé, à Metz |
+| ou, où | remplacer par « ou bien » | le mois où il vient |
+| ses, ces | à lui, ou ceux-là | ses factures, ces délais |
+| c’est, s’est | « cela est » | c’est payé, il s’est trompé |
+| quel, qu’elle | « qu’il » | je crois qu’elle vient, quelle date ? |
+| leur, leurs | devant un verbe, jamais de s | je leur écris, leurs comptes |
+| la, là, l’a | « l’avait » | il l’a signé, la date est là |
+| tout, tous | devant un nom pluriel masculin | tous les clients |
+| ci-joint | invariable en tête de phrase | Ci-joint les factures |
+
+L’astuce du premier piège règle à elle seule une bonne partie des erreurs. « J’ai vendre » sonne faux : on écrit donc « validé ».
+
+## Les accords du participe
+
+Trois règles suffisent presque toujours.
+
+1. Avec **être**, on accorde avec le sujet : « Les factures sont payées. »
+2. Avec **avoir**, on n’accorde pas avec le sujet : « Elles ont payé. »
+3. Avec **avoir**, on accorde avec le complément s’il est placé **avant** : « Les factures qu’elles ont payées. »
+
+? Quelle phrase est correcte ?
++ Les relevés que nous avons reçus sont complets.
+~ Les relevés que nous avons reçu sont complets.
+~ Les relevés que nous avons reçues sont complets.
+> « Que » remplace « les relevés », masculin pluriel, placé avant le verbe. On accorde.
+
+## Les nombres et les sigles
+
+| Règle | Exemple |
+| Un nombre qui commence une phrase s’écrit en lettres | Huit clients ont répondu. |
+| Un espace sépare les milliers | 12 500 € |
+| Le signe € suit le nombre, après un espace | 480 € |
+| Le signe % aussi | 81,9 % |
+| Un sigle se déplie la première fois | délai global de paiement (DGP) |
+| Les mois et les jours prennent une minuscule | lundi 22 février |
+
+Un juré expert-comptable remarquera « 12.500€ » avant votre problématique.
+
+## La ponctuation
+
+La **virgule** sépare, le **point-virgule** rapproche deux phrases qui se complètent, le **deux-points** annonce une explication. En français, on met un espace avant « : », « ; », « ? » et « ! ». Votre traitement de texte s’en occupe souvent. Vérifiez.
+
+Une virgule peut changer un sens. « Les clients, qui sont en retard, seront appelés » : tous les clients sont en retard. « Les clients qui sont en retard seront appelés » : seulement ceux-là.
+
+? Vous voulez appeler uniquement les clients qui n’ont pas répondu. Quelle phrase écrire ?
++ Les clients qui n’ont pas répondu seront appelés.
+~ Les clients, qui n’ont pas répondu, seront appelés.
+~ Les clients qui, n’ont pas répondu seront appelés.
+> Sans virgules, la partie en « qui » trie les clients. Avec deux virgules, elle parle de tous.
+
+## Une relecture en trois passages
+
+1. **Le sens.** Chaque partie répond-elle à la question ?
+2. **La phrase.** À voix haute. Si l’air manque, on coupe.
+3. **La faute.** De la dernière phrase à la première. Privé du fil de l’histoire, l’œil voit enfin les lettres.
+
+Un correcteur automatique aide. Il ne voit pas « la **caisse** de l’erreur » au lieu de « la cause ». Faites relire par quelqu’un, une partie à la fois, avec une question précise : « Peux-tu souligner ce que tu ne comprends pas ? »
+
+?! Corrigez ces cinq phrases. 1) « Les factures que j’ai saisi était complète. » 2) « Je vous envoi si-joint les documents demandé. » 3) « Il a oublier ces lunettes sur son front. » 4) « Tout les clients on répondus. » 5) « Quelque soit la date, elle leurs convient. »
+> 1. Les factures que j’ai **saisies étaient complètes**.
+> 2. Je vous **envoie ci-joint** les documents **demandés**.
+> 3. Il a **oublié ses** lunettes sur son front.
+> 4. **Tous** les clients **ont répondu**.
+> 5. **Quelle que** soit la date, elle **leur** convient.
+
+= Participe passé : Forme du verbe employée avec être ou avoir, comme « payé » ou « reçu ».
+= Relecture en miroir : Relecture de la dernière phrase vers la première, pour voir les fautes.
+
+!retenir « Vendre » ou « vendu » règle le é et le er. Le participe avec avoir s’accorde avec le complément placé avant. Espaces devant « : ; ? ! », le % et le €. Trois passages : sens, phrase, faute.
+
+# Le courriel professionnel | 4
+
+Objet : « Coucou ». Mme Pivoine a classé le message avec les publicités pour des horloges suisses. Il contenait un contrat à signer avant midi. À 11 h 58, Anouk a couru. Depuis, elle écrit l’objet avant tout le reste.
+
+## Les six éléments
+
+| Élément | Rôle | Exemple |
+| Objet | trouver et trier | Relevés de juillet : envoi avant le 15 août |
+| Salut | s’adresser à quelqu’un | Bonjour Madame Loubet, |
+| Demande | dire ce que l’on veut, tout de suite | Pouvez-vous nous envoyer… |
+| Explication | dire pourquoi, en une ou deux phrases | Ils permettent de… |
+| Action | qui, quoi, quand, comment | une photo suffit, avant le 15 |
+| Fin | remercier, signer | nom, fonction, téléphone |
+
+%flux L’ordre du lecteur : De quoi s’agit-il ? > Que me demande-t-on ? > Pourquoi ? > Pour quand ? > Qui appeler ?
+
+Beaucoup d’écrits suivent l’ordre de l’auteur : l’histoire du dossier, les démarches, puis la demande à la ligne quatorze. Suivez l’ordre du **lecteur**.
+
+## L’objet
+
+| Faible | Fort |
+| Question | Facture 118 : quel taux de TVA ? |
+| Urgent !! | Signature du contrat avant midi |
+| Suite à notre appel | Compte rendu de notre appel du 9 juillet |
+| Documents | Trois documents à signer : bail, assurance, mandat |
+
+Un objet précis se retrouve six mois après. « Urgent » ne se retrouve jamais, et ne presse plus personne.
+
+## Saluer et conclure
+
+| Relation | Salut | Fin |
+| Première fois | Bonjour Madame Haas, | Cordialement, |
+| Personne très haut placée | Madame la Maire, | Je vous prie d’agréer, Madame la Maire, mes salutations respectueuses. |
+| Collègue connu | Bonjour Claire, | Bonne journée, |
+| Service sans nom | Bonjour, | Cordialement, |
+
+« Cordialement » convient presque partout. Le perroquet du cabinet en est la preuve vivante. Évitez les abréviations comme « Cdt », qui donnent l’impression d’économiser sur la politesse.
+
+## Destinataires
+
+**À** : ceux qui doivent agir. **Cc** : ceux que l’on informe. **Cci** : ceux dont on protège l’adresse. Avant « Répondre à tous », comptez les personnes et demandez-vous combien ont besoin de votre « merci ».
+
+Mettre un chef en copie peut vouloir dire « pour information ». Cela peut aussi vouloir dire « je vous dénonce ». Si c’est utile, annoncez-le : « Je mets Basile en copie, il prendra le relais lundi. »
+
+? Un client vous écrit un message agressif, avec votre directrice en copie. Que faites-vous ?
++ J’appelle le client, je règle le fait, puis j’écris un bref résumé à tous les deux
+~ Je réponds aussitôt, sur le même ton
+~ Je ne réponds pas
+> La voix fait baisser la tension. L’écrit garde la trace de la solution. Entre les deux, on respire.
+
+## Le ton à l’écrit
+
+Un écrit se lit souvent plus **froid** qu’il n’a été pensé. « Merci d’envoyer le document » peut sonner comme un ordre. « Pourriez-vous m’envoyer le document ? » demande. Relisez chaque message important en imaginant que vous êtes fatigué et pressé : c’est l’état de votre lecteur.
+
+!attention [Avant d’envoyer] Quatre vérifications : le bon destinataire, la pièce jointe, la date, le nom de la personne. Appeler M. Loubet « M. Loulou » est arrivé. Une seule fois.
+
+## Trois modèles utiles
+
+!exemple [Demander] **Objet : Facture d’essence du 12 juin : copie à envoyer**
+! Bonjour Monsieur Loubet,
+! Pouvez-vous nous envoyer la facture d’essence du 12 juin, de 86 € ? Elle nous manque pour finir votre déclaration, qui part vendredi.
+! Une photo lisible suffit. Merci d’avance,
+! Anouk Delmas, stagiaire, cabinet Boussole
+
+!exemple [Refuser] **Objet : Votre demande de rendez-vous le 14**
+! Bonjour Madame Lemoine,
+! Je ne peux pas vous recevoir le 14, car le cabinet sera fermé. Je vous propose le 15 à 9 h ou le 16 à 14 h.
+! Dites-moi ce qui vous convient. Bonne journée,
+! Anouk Delmas
+
+!exemple [Relancer] **Objet : Rappel : vos relevés de juin, avant jeudi**
+! Bonjour Madame Loubet,
+! Je reviens vers vous au sujet de vos relevés de juin. Il nous les faut jeudi au plus tard pour respecter la date de la déclaration.
+! Si quelque chose vous bloque, appelez-moi : nous le ferons ensemble en cinq minutes.
+! Merci,
+! Anouk Delmas
+
+?! Vous avez envoyé à un client un tableau avec une erreur : 1 280 € au lieu de 1 820 €. Écrivez le courriel qui corrige, en 70 mots au plus, objet compris.
+> **Modèle.** Objet : Tableau du 3 juin : un montant à corriger. Bonjour Monsieur Weber, le tableau envoyé hier contient une erreur, et je vous prie de m’en excuser. À la ligne « assurances », il faut lire 1 820 € et non 1 280 €. Le total passe donc à 9 460 €. Vous trouverez la version corrigée en pièce jointe. Merci de supprimer la précédente. Bonne journée, Timéo Rossi
+> Ce modèle fait 61 mots.
+> **À remarquer.** L’erreur, la correction, l’effet sur le total, l’action demandée. Aucune excuse de trois lignes.
+
+= Objet : Titre d’un courriel, qui annonce le sujet et souvent l’action attendue.
+= Pièce jointe : Fichier envoyé avec un courriel.
+
+!retenir L’ordre du lecteur : sujet, demande, raison, action datée, signature. Un objet que l’on retrouve. À, Cc, Cci ont trois sens. Un message agressif se traite d’abord de vive voix.
+
+# La note et le compte rendu | 4
+
+« Tu m’écris une petite note là-dessus ? » demande Éléonore. Anouk revient avec sept pages. Éléonore les pèse dans sa main. « C’est très complet. Et la petite note, elle est où ? » Anouk retourne à son bureau. La seconde version tient sur une page. Elle sera lue debout, et suivie.
+
+## Trois écrits à ne pas confondre
+
+| Écrit | Il sert à… | Longueur | Ton |
+| Compte rendu | dire ce qui s’est passé, ce qui est décidé | une page | neutre |
+| Note de synthèse | résumer un sujet pour décider | une à deux pages | neutre, avec une proposition |
+| Rapport | analyser un problème et proposer | selon la demande | argumenté |
+
+Le compte rendu ne donne pas votre avis. Le rapport l’exige. La note se tient entre les deux.
+
+## Le compte rendu
+
+En tête : la date, les présents, les absents, l’objet. Ensuite, un bloc par point : ce qui a été dit en deux lignes, ce qui a été **décidé** en gras. À la fin, le tableau des actions.
+
+!exemple [Extrait] **Réunion du 27 octobre 2026, 10 h à 10 h 40**
+! Présents : M. Royer, Mme Tixier, quatre agents. Rédaction : Malo Kervella.
+! **Point 1. Factures jusqu’à 500 €.** Chaque service a traité un exemple. Deux questions ont porté sur les avoirs.
+! **Décision : les factures jusqu’à 500 € vont à Mme Tixier quand M. Royer est absent. Les avoirs suivent la même règle.**
+! **Action** : Malo prépare une carte d’une page avant le 30 octobre.
+
+On n’écrit pas « Claire a encore critiqué ». On écrit « Une question a porté sur les avoirs ».
+
+? Dans un compte rendu, que faire d’une dispute de dix minutes sans décision ?
++ Écrire : « Le point 3 n’a pas été tranché. Il est reporté au 10 novembre. »
+~ La raconter en détail
+~ Ne rien écrire
+> Un point sans décision est une information utile. La dispute ne l’est pas.
+
+## La note de synthèse
+
+Une note aide quelqu’un à **décider**. Quatre blocs.
+
+| Bloc | Contenu | Lignes |
+| L’essentiel | la proposition, en tête | 3 |
+| La situation | trois faits chiffrés | 6 |
+| Les options | deux ou trois, avec avantages et coûts | 10 |
+| La suite | qui, quoi, quand | 3 |
+
+L’essentiel est au début. Éléonore doit pouvoir s’arrêter après trois lignes et savoir quoi faire.
+
+!exemple [La note d’Anouk, premier bloc] « Je propose un rendez-vous de vingt minutes pour chacun des 40 clients qui envoient tout en papier. Coût : 13 heures 20 de travail, une fois. Gain attendu si trois clients sur quatre changent : 12 heures 30 par mois. »
+
+Vérifions, comme le ferait un juré. 40 × 20 = 800 minutes, soit 13 h 20. Trois clients sur quatre, cela fait 30 clients. Chaque dossier papier prend 25 minutes de plus par mois : 30 × 25 = 750 minutes, soit 12 h 30.
+
+%barres Le temps en jeu au cabinet : Rendez-vous, une seule fois 13,3 heures > Temps gagné chaque mois 12,5 heures
+
+? En combien de temps environ le temps investi est-il récupéré ?
++ Un peu plus d’un mois
+~ Un an
+~ Jamais
+> 13,3 ÷ 12,5 ≈ 1,07 mois. Restez prudent : le « trois sur quatre » vient de quatre volontaires. Si un client sur deux change, il faut 13,3 ÷ 8,33 ≈ 1,6 mois. Même alors, l’idée reste bonne.
+
+## Le secret d’une bonne synthèse
+
+Lisez tout, puis demandez-vous : « Si je n’avais que trente secondes dans l’ascenseur, que dirais-je ? » Écrivez cette phrase en premier. Le reste vient la soutenir. Tout ce qui ne la soutient pas s’en va.
+
+?! Transformez ces notes en un compte rendu de cinq lignes : « réunion mardi, tout le monde là sauf Paul. Long débat sur les horaires, Claire pas contente. Finalement ouverture à 8 h 30 le lundi, essai jusqu’à fin septembre. Mme P. fait l’affiche. »
+> **Réunion du mardi 16 juin 2026.** Absent : Paul.
+> **Objet** : horaires d’ouverture.
+> Les avantages et les gênes d’une ouverture plus tôt ont été discutés.
+> **Décision** : ouverture à 8 h 30 le lundi, à l’essai jusqu’au 30 septembre.
+> **Action** : Mme Pivoine prépare l’affiche avant vendredi. Bilan de l’essai le 1er octobre.
+
+= Compte rendu : Écrit neutre qui rapporte des échanges, des décisions et des actions.
+= Note de synthèse : Écrit court qui résume un sujet et aide quelqu’un à décider.
+
+!retenir Compte rendu : neutre, décisions en gras, actions datées. Note : l’essentiel en trois lignes, puis faits, options, suite. On vérifie ses calculs. On écrit d’abord la phrase de l’ascenseur.
+
+# Construire son CV | 4
+
+Timéo a mis quatre couleurs, une jauge « Excel : 85 % » et une photo prise à un mariage. On devine l’épaule d’un oncle. « Quatre-vingt-cinq pour cent de quoi ? » demande Mme Schmit. Timéo réfléchit. « Du maximum. » « Et qui possède les quinze pour cent restants ? »
+
+## À quoi sert un CV ?
+
+Le **CV** ne raconte pas votre vie. Il donne envie de vous rencontrer. Le lecteur y passe quelques instants et cherche trois réponses : **qui** êtes-vous, **que** savez-vous faire, **quand** êtes-vous disponible ?
+
+%pyramide Ce que l’œil cherche, dans l’ordre : Le titre > La dernière expérience > La formation > Les compétences
+
+## Les rubriques
+
+| Rubrique | Contenu | Erreur fréquente |
+| Titre | ce que vous cherchez, avec la période | « Curriculum vitae » |
+| Coordonnées | téléphone, courriel, ville | bebe.lapin@… |
+| Expériences | du plus récent au plus ancien | des tâches sans résultat |
+| Formation | diplôme, lieu, année | l’école primaire |
+| Compétences | outils, langues, permis | des jauges |
+| Centres d’intérêt | un ou deux, précis | « cinéma, voyages » |
+
+Une **page** pour un stage ou un premier emploi. Une police lisible, des marges, deux couleurs au plus. Un fichier PDF, nommé « CV_Rossi_Timéo ».
+
+## Une expérience bien écrite
+
+La formule : **action + objet + quantité ou résultat**.
+
+| Avant | Après |
+| Serveur | Service de 40 couverts par soir, encaissement et contrôle de la caisse |
+| Baby-sitting | Garde de deux enfants, trois soirs par semaine pendant deux ans |
+| Trésorier d’un club | Suivi d’un budget de 9 000 €, relance de 120 cotisations |
+| Stage en banque | Classement de 300 dossiers et mise à jour d’un tableau de suivi |
+
+Un petit boulot bien décrit vaut mieux qu’un grand mot vide. La caisse d’un restaurant, juste chaque soir, est un vrai argument pour un cabinet comptable.
+
+? Quelle ligne convaincra un expert-comptable ?
++ « Relance de 120 cotisations : 14 impayés en septembre, 2 en décembre »
+~ « Très motivé par les chiffres »
+~ « Maîtrise parfaite de tous les logiciels »
+> Un résultat se croit. Une qualité se vérifie. Un « parfait » se conteste.
+
+## Les langues et les outils
+
+Donnez un **niveau** connu : A1 à C2 pour les langues. Écrivez ce que vous savez **faire** avec un logiciel : « Tableur : formules, tableaux croisés, graphiques ». Attendez-vous à être testé.
+
+## Ce que l’on n’écrit pas
+
+La photo, l’âge, la situation de famille, la nationalité ne sont pas obligatoires. Un employeur ne peut pas choisir selon l’origine, le sexe, la santé ou les opinions. Ne donnez pas ces informations sans raison.
+
+!luxembourg [Deux habitudes] Au Luxembourg, les langues se placent haut dans le CV, avec leur niveau. Indiquez aussi, si c’est le cas, que vous êtes frontalier et que vous pouvez vous déplacer : la question viendra.
+
+Un **trou** dans le parcours ? Une ligne suffit : « 2024 : année consacrée à un proche malade », ou « voyage et cours d’anglais ». Le silence inquiète plus que la vérité.
+
+!attention [La vérité, toujours] Un diplôme inventé se découvre en un appel. Un mensonge dans un CV peut avoir des conséquences longtemps après l’embauche. Embellir la présentation, oui. Les faits, non.
+
+## Adapter
+
+Un seul CV pour trente envois est un CV pour personne. Changez le titre, l’ordre des compétences, deux ou trois mots. Cela prend cinq minutes. Certaines entreprises utilisent un logiciel de tri : reprenez les mots exacts de l’offre, à condition qu’ils soient vrais.
+
+?! Écrivez la rubrique « Expériences » d’une personne qui a vendu des glaces deux étés, gardé les comptes d’une chorale et aidé un voisin à remplir ses déclarations. Trois expériences, deux lignes chacune.
+> **Trésorière bénévole, chorale Les Alouettes, 2024 à 2026.** Suivi d’un budget de 6 500 €, présentation des comptes à 40 membres chaque année.
+> **Vendeuse, glacier Frimousse, étés 2024 et 2025.** Service de 150 clients par jour en saison, comptage de la caisse chaque soir.
+> **Aide administrative à un voisin, 2025.** Classement d’une année de papiers et préparation de deux déclarations, relues avec lui.
+> Aucun de ces postes ne s’appelle « comptable ». Tous parlent de comptes justes.
+
+= CV : Page qui présente le parcours, les compétences et la demande d’un candidat.
+= Centre d’intérêt : Activité personnelle précise, qui dit quelque chose d’utile sur vous.
+
+!retenir Une page, un titre qui dit la demande, le plus récent d’abord. Action, objet, quantité. Pas de jauge, pas de mensonge. La photo n’est pas obligatoire. On adapte à chaque envoi.
+
+# Trois CV à la loupe | 4
+
+Lire des CV est la meilleure façon d’apprendre à en écrire. Éléonore en a reçu quarante ce mois-ci. Elle en a gardé trois sur son bureau : un mauvais, un moyen, un bon. « Le mauvais », dit-elle, « vient de la personne la plus intelligente. »
+
+## Le premier : le CV décoré
+
+!exemple [CV de Hugo L.] **CURRICULUM VITAE**
+! Hugo L., 21 ans, célibataire, permis B
+! **Profil** : jeune homme dynamique, motivé, rigoureux, autonome, avec un bon relationnel
+! **Compétences** : Excel 85 %, anglais 70 %, travail en équipe 95 %
+! **Expériences** : 2025, stage. 2024, job d’été. 2023, bénévole
+! **Loisirs** : sport, musique, cinéma, voyages
+
+| Défaut | Pourquoi c’est gênant | Correction |
+| Aucun titre utile | on ne sait pas ce qu’il cherche | « Stage de 8 semaines en comptabilité » |
+| Cinq qualités | tout le monde les écrit | deux faits qui les prouvent |
+| Des pourcentages | ils ne mesurent rien | niveau B2, formules maîtrisées |
+| « Stage » | où, quoi, combien de temps ? | lieu, dates, action, quantité |
+| Loisirs vagues | on ne retient rien | « Gardien de but, club de Clairbourg, dix ans » |
+
+Hugo est pourtant un excellent candidat. Son stage de 2025, chez un assureur, l’a amené à traiter 200 dossiers. Son CV le cache.
+
+? Quelle est la première correction à faire ?
++ Remplacer « Curriculum vitae » par un titre qui dit ce qu’il cherche et quand
+~ Changer la couleur
+~ Ajouter une photo
+> Le titre est la ligne la plus lue de la page. Le mot « curriculum vitae » n’apprend rien à personne : on a la feuille sous les yeux.
+
+## Le deuxième : le CV honnête et plat
+
+!exemple [CV d’Inès R.] **Recherche stage en comptabilité, printemps 2027**
+! **Formation** : prépare le DCG, deuxième année. Baccalauréat, 2024
+! **Expériences** : boulangerie Le Fournil, été 2025, vente. Association sportive, 2024 à 2026, trésorière
+! **Compétences** : tableur, traitement de texte, anglais B1, espagnol B2
+! **Intérêts** : course à pied
+
+Rien n’est faux, rien n’accroche. Trois ajouts le réveillent.
+
+| Ligne actuelle | Ligne améliorée |
+| printemps 2027 | 10 semaines à partir du 5 avril 2027 |
+| vente | 120 clients par matinée, caisse vérifiée chaque midi |
+| trésorière | budget de 14 000 €, 180 adhérents, subvention obtenue auprès de la ville |
+
+La subvention était en dernière page de sa lettre. Elle la croyait sans intérêt.
+
+## Le troisième : le CV d’Anouk
+
+!exemple [CV d’Anouk Delmas] **Stage de 10 semaines en cabinet comptable, du 1er juin au 7 août 2026**
+! Clairbourg, 06 00 00 00 00, anouk.delmas@exemple.fr
+! **Expériences**
+! Trésorière, association de quartier, 2025 à 2026 : caisse de 3 200 €, comptes présentés à 60 adhérents, un tableau de suivi repris par la nouvelle équipe
+! Vendeuse, glacier Frimousse, juillet et août 2025 : 150 clients par jour en saison, caisse comptée chaque soir
+! **Formation**
+! DCG, en préparation, UE 9 et UE 1 validées. Baccalauréat, 2023
+! **Compétences**
+! Tableur : formules, tri, graphiques. Anglais B2, allemand A2
+! **Intérêt**
+! Réparation de radios anciennes : quatre remises en marche, une perdue pour toujours
+
+Pourquoi fonctionne-t-il ? La demande est en haut. Les chiffres sont petits et vrais. Le tableau « repris par la nouvelle équipe » montre un travail utile aux autres. La radio perdue fait sourire. Éléonore en a parlé dès la première minute de l’entretien.
+
+%flux Ce qu’Éléonore a retenu d’Anouk : La date > La caisse juste > Le tableau repris > La radio
+
+## Et quand on a peu d’expérience ?
+
+On a toujours fait quelque chose : garder des enfants, organiser un tournoi, tenir un stand, aider un grand-parent avec ses papiers. Cherchez dans quatre directions : l’école, la famille, l’association, les petits boulots. Pour chacune, demandez-vous : « Combien ? Combien de temps ? Qu’est-ce qui a changé grâce à moi ? »
+
+?! Réécrivez le CV de Hugo en six lignes. Vous savez : stage chez un assureur, 8 semaines en 2025, 200 dossiers ; été 2024 dans un parc, accueil de 300 visiteurs par jour ; bénévole en 2023 pour une collecte, 2 tonnes de denrées ; anglais B1.
+> **Stage de 8 semaines en comptabilité, à partir du 3 mai 2027**
+> **Assistant, cabinet d’assurance, 8 semaines en 2025** : traitement de 200 dossiers, classement et mise à jour d’un tableau
+> **Agent d’accueil, parc de loisirs, été 2024** : 300 visiteurs par jour, vente et contrôle des billets
+> **Bénévole, collecte alimentaire, 2023** : tri et pesée de 2 tonnes de denrées
+> **Compétences** : tableur (formules, tri), anglais B1
+> **Intérêt** : gardien de but depuis dix ans, club de Clairbourg
+
+!retenir Le titre dit la demande et la date. Chaque ligne contient une quantité ou un résultat. Un centre d’intérêt précis ouvre la conversation. Ce que l’on croit sans importance est souvent le meilleur.
+
+# La lettre de candidature | 4
+
+« Votre entreprise leader et dynamique, au sein d’un secteur en pleine mutation… » Éléonore a lu cette phrase onze fois cette semaine. À la douzième lettre, elle a levé la tête. « Vous avez ouvert une permanence le samedi pour les artisans. Pourquoi le samedi ? » Quelqu’un s’intéressait à elle. Elle a téléphoné.
+
+## Vous, moi, nous
+
+| Temps | Question du lecteur | Contenu |
+| Vous | m’avez-vous regardé ? | un fait vrai sur l’organisation |
+| Moi | que savez-vous faire ? | deux preuves liées à ce fait |
+| Nous | qu’allons-nous faire ensemble ? | une proposition, un rendez-vous |
+
+%flux La lettre en trois temps : Vous > Moi > Nous
+
+L’ordre compte. Une lettre qui commence par « Actuellement étudiant… » parle de soi pendant deux paragraphes. Le lecteur attend son tour. Souvent, il n’attend pas.
+
+## Trouver un fait vrai
+
+Cherchez dix minutes : site de l’organisation, presse locale, rapport d’activité, réseau professionnel. Cherchez ce qui est **propre** à elle.
+
+| Banal | Propre |
+| votre professionnalisme | votre permanence du samedi |
+| votre renommée | vos 140 clients, surtout des artisans |
+| vos valeurs | votre budget expliqué en dix pages |
+
+Le test est simple. Si la phrase peut partir chez trente concurrents sans rien changer, elle ne vaut rien.
+
+## La lettre d’Anouk, commentée
+
+!exemple [Lettre complète] **Objet : Stage de 10 semaines à partir du 1er juin 2026**
+! Madame,
+! Vous avez ouvert une permanence le samedi pour les artisans. Une question m’intéresse : comment vivent-ils l’arrivée de la facture électronique ? J’aimerais chercher la réponse à vos côtés.
+! Je prépare le DCG. Pendant un an, j’ai tenu la caisse d’une association de 60 personnes. J’ai vu combien il est difficile d’obtenir un reçu de quelqu’un qui déteste les papiers. J’ai fini par créer un tableau si simple que l’équipe suivante l’a gardé.
+! Pendant dix semaines, du 1er juin au 7 août, je pourrais aider à la saisie et aux rapprochements, et interroger quelques clients sur leurs habitudes. Vous garderiez les résultats.
+! Puis-je vous appeler mardi matin pour en parler ?
+! Je vous prie d’agréer, Madame, mes salutations distinguées.
+! Anouk Delmas
+
+| Phrase | Ce qu’elle fait |
+| « une permanence le samedi » | elle prouve qu’on a lu le site |
+| « quelqu’un qui déteste les papiers » | elle montre une expérience vécue |
+| « Vous garderiez les résultats » | elle offre quelque chose |
+| « Puis-je vous appeler mardi matin ? » | elle rend la réponse facile |
+
+La lettre compte moins de 150 mots. Elle tient sans dérouler l’écran.
+
+? Quel est le point commun entre les trois paragraphes ?
++ Chacun parle d’un besoin de l’autre, même quand Anouk parle d’elle
+~ Chacun contient un diplôme
+~ Chacun commence par « je »
+> Même le paragraphe « moi » raconte un problème que le cabinet connaît : obtenir des papiers de quelqu’un qui n’aime pas cela.
+
+## Répondre à une offre
+
+Reprenez les deux ou trois demandes principales de l’annonce et répondez à chacune par une **preuve**. Ne répétez pas le CV : racontez ce qu’il ne dit pas.
+
+| L’offre demande | Je réponds |
+| rigueur | une caisse juste 60 soirs de suite |
+| aisance avec les clients | 150 personnes par jour au glacier |
+| tableur | le tableau repris par l’équipe suivante |
+
+## Les erreurs qui éliminent
+
+- Le mauvais nom d’entreprise, resté d’un envoi précédent.
+- « Je suis passionné par la comptabilité depuis l’enfance. »
+- Une page entière, sans un chiffre.
+- Trois fautes dans les cinq premières lignes.
+- « Je reste à votre disposition », sans rien proposer.
+
+?! Écrivez les deux premières phrases d’une lettre pour chacune de ces organisations. A. Une ferme-école qui vend ses légumes en ligne. B. Un hôpital qui vient de changer de logiciel comptable. C. Un club de football dont la buvette fait plus de bénéfices que les entrées.
+> A. « Vous vendez vos légumes en ligne depuis cette année. J’aimerais vous aider à savoir quels paniers vous font vraiment gagner de l’argent. »
+> B. « Votre service financier vient de changer de logiciel. Je sais ce que représente la vérification de centaines de soldes, car j’ai repris les comptes d’une association après une panne. »
+> C. « Votre buvette rapporte plus que vos entrées : je l’ai lu dans votre bilan, et cela m’a fait sourire, puis réfléchir. Je voudrais calculer avec vous ce que coûte vraiment un match. »
+
+= Lettre de candidature : Écrit court qui relie un besoin de l’employeur à ce que le candidat sait faire.
+= Accroche : Première phrase d’un texte, faite pour donner envie de lire la suite.
+
+!retenir Vous, moi, nous. Un fait propre au lecteur, deux preuves vécues, une proposition et un rendez-vous. Si la phrase convient à tout le monde, elle ne convient à personne.
+
+# L’entretien d’embauche ou de stage | 4
+
+Éléonore pose sa première question : « Alors, cette radio perdue pour toujours ? » Anouk, qui avait appris par cœur ses trois qualités et ses trois défauts, reste une seconde sans voix. Puis elle raconte. L’entretien durera quarante minutes. On ne parlera jamais des trois qualités.
+
+Cet entretien est aussi une répétition de votre soutenance : on vous écoute, on vous questionne, on se fait une idée de vous.
+
+## Préparer
+
+| Préparation | Temps |
+| Relire son CV et sa lettre | 10 min |
+| Chercher trois faits sur l’organisation | 20 min |
+| Préparer trois histoires vécues | 30 min |
+| Préparer trois questions à poser | 10 min |
+| Vérifier le trajet | 5 min |
+
+La ligne la plus utile est la troisième. Une **histoire** prouve mieux qu’un adjectif.
+
+## Raconter une histoire en quatre temps
+
+| Temps | Exemple d’Anouk |
+| Situation | la caisse de l’association n’était jamais juste |
+| Tâche | je devais présenter les comptes en juin |
+| Action | j’ai créé un tableau et demandé un reçu pour chaque dépense |
+| Résultat | écart nul au bout de deux mois, tableau gardé depuis |
+
+Trois histoires suffisent pour répondre à la plupart des questions : une réussite, un échec, un travail avec d’autres.
+
+? « Parlez-moi d’un échec. » Quelle est la meilleure réponse ?
++ Un vrai échec, ce que j’ai compris, ce que je fais autrement depuis
+~ « Je suis trop perfectionniste. »
+~ « Je n’en ai pas. »
+> La deuxième réponse est usée, la troisième est inquiétante. Un échec raconté calmement montre que vous apprenez.
+
+## Les questions classiques
+
+| Question | Ce qu’elle cherche | Piste |
+| Présentez-vous | votre fil conducteur | une minute : d’où je viens, ce que je fais, ce que je cherche |
+| Pourquoi nous ? | votre intérêt réel | le fait précis de votre lettre |
+| Vos points faibles ? | votre lucidité | un vrai point, et ce que vous faites pour progresser |
+| Et dans trois ans ? | votre projet | le diplôme, un métier, sans promesse folle |
+| Avez-vous des questions ? | votre curiosité | oui, toujours |
+
+« Présentez-vous » n’est pas « racontez votre vie ». Une minute, soit environ 130 mots. Préparez-la, dites-la à voix haute, puis oubliez les mots exacts.
+
+## Poser de bonnes questions
+
+- « Quelle sera ma première tâche ? »
+- « Qu’est-ce qui a surpris le dernier stagiaire ? »
+- « Comment saurez-vous, à la fin, que ce stage est réussi ? »
+
+La dernière question fait réfléchir l’autre. Elle vous donne aussi le mode d’emploi du poste.
+
+!attention [Les questions interdites] « Voulez-vous des enfants ? » « De quelle origine est votre nom ? » « Êtes-vous malade ? » Ces questions n’ont pas de lien avec le travail. Vous pouvez répondre calmement : « En quoi cette question est-elle liée au poste ? »
+
+## Le corps et la voix
+
+Arrivez dix minutes en avance. Saluez **toutes** les personnes que vous croisez : Mme Pivoine donne toujours son avis, et Éléonore l’écoute. Tenez-vous droit sans vous figer. Laissez finir les questions. Une seconde de silence avant de répondre donne une impression de sérieux, et souvent une meilleure réponse.
+
+!scene [L’avis de l’accueil] « Alors ? » demande Éléonore après le départ d’Anouk. Mme Pivoine arrose son ficus. « Elle a dit bonjour au perroquet. Les deux autres ont demandé s’il mordait. »
+
+## Après
+
+Un court message le soir même : merci, un détail de la conversation, votre envie confirmée. Trois phrases. Puis on attend une semaine avant de relancer.
+
+?! Préparez votre « Présentez-vous » en 100 à 140 mots, pour un stage en cabinet. Trois temps : d’où je viens, ce que je sais faire, ce que je cherche.
+> **Modèle.** Je m’appelle Farid Amrani, j’ai vingt-deux ans et je prépare le DCG à Nancy. J’ai commencé par un bac scientifique, puis j’ai travaillé un an dans la quincaillerie de mon oncle. C’est là que j’ai découvert la comptabilité : il rangeait ses factures par couleur. J’ai proposé un classement par date, et nous avons retrouvé deux factures jamais encaissées, pour 640 euros. Depuis, j’aime comprendre ce que les papiers racontent. Au DCG, je me sens à l’aise en comptabilité et je progresse en droit. Je cherche un stage de dix semaines dans un cabinet qui suit des commerçants. J’aimerais apprendre à leur expliquer leurs chiffres, et pas seulement à les calculer. Votre clientèle d’artisans m’attire pour cette raison.
+> Ce modèle fait 129 mots.
+> **À remarquer.** Une histoire, un chiffre, une demande. Aucune qualité annoncée : on les devine.
+
+= Entretien de recrutement : Rencontre où une organisation et un candidat vérifient qu’ils se conviennent.
+
+!retenir Trois faits sur l’organisation, trois histoires, trois questions. Situation, tâche, action, résultat. Un échec se raconte avec ce qu’il a appris. On salue tout le monde, même le perroquet.
+
+# Votre profil en ligne | 4
+
+Malo tape son nom dans un moteur de recherche. Premier résultat : une vidéo de fête d’école où il chante, déguisé en homard. Il a treize ans. Deuxième résultat : rien. « Donc », résume sa sœur, « pour l’instant, tu es un homard. »
+
+## Votre identité numérique
+
+L’**identité numérique** est l’ensemble de ce que l’on trouve en ligne sur vous : ce que vous publiez, ce que les autres publient, ce que les sites enregistrent.
+
+Faites l’inventaire en trois recherches : votre nom entre guillemets, votre nom avec votre ville, votre adresse électronique. Regardez aussi les images.
+
+| Ce que l’on trouve | Que faire ? |
+| Une photo gênante sur votre compte | la retirer, vérifier les réglages |
+| Une photo publiée par un ami | lui demander, gentiment |
+| Une page sur un site | demander la suppression au responsable |
+| Un refus ou un silence | saisir la CNIL, ou la CNPD au Luxembourg |
+| Rien | créer un profil simple |
+
+Le droit européen vous permet de demander l’effacement de certaines données. On parle de **droit à l’effacement**, ou de droit à l’oubli.
+
+## Le réseau professionnel
+
+Au début de 2026, LinkedIn comptait plus de 37 millions de membres en France et 1,3 milliard dans le monde. Un profil soigné vous rend visible, et vous permet d’observer un métier de l’intérieur.
+
+| Rubrique | Conseil |
+| Photo | visage net, fond simple, sourire léger |
+| Titre | « Étudiant en DCG, finances publiques » |
+| Résumé | trois à cinq phrases, avec ce que vous cherchez |
+| Expériences | les mêmes que sur le CV, aux mêmes dates |
+| Compétences | cinq, pas cinquante |
+| Avis | demandez une recommandation à votre tuteur en fin de stage |
+
+**Cohérence** est le mot clé. Un CV qui dit juin et un profil qui dit juillet font naître un doute inutile.
+
+!exemple [Le résumé de Malo] « Je prépare le DCG et je m’intéresse aux finances des petites villes. En stage à la mairie de Clairbourg, j’ai suivi le trajet de 120 factures pour comprendre où elles attendent. Je cherche un premier emploi dans une collectivité ou une association à partir de septembre 2027. »
+
+## Entrer en contact
+
+Une invitation sans message est une main tendue dans le noir. Ajoutez deux lignes : où vous vous êtes croisés, pourquoi vous écrivez.
+
+| Moment | Message |
+| Après une rencontre | « Votre exemple sur la paie agricole m’a beaucoup aidé hier. » |
+| Sans rencontre | « J’ai lu votre article sur les délais de paiement. Une question : … » |
+| Ancien étudiant | « Vous avez fait votre stage chez X. Accepteriez-vous dix minutes au téléphone ? » |
+
+Demandez des **conseils**, pas un emploi. Les gens aiment donner des conseils. L’emploi vient parfois ensuite.
+
+? Vous contactez une expert-comptable que vous ne connaissez pas. Quel message obtient le plus souvent une réponse ?
++ Un message court, qui cite un de ses travaux et pose une question précise
+~ Votre CV, sans un mot
+~ « Bonjour, je cherche un travail, merci »
+> Une question précise se traite en deux minutes. Un CV sans contexte demande un effort dont personne n’a envie.
+
+## Publier, avec prudence
+
+Vous pouvez partager un article lu, une chose apprise, un remerciement. Trois lignes suffisent. Avant de publier, demandez-vous : « Est-ce que je le dirais à voix haute dans la salle d’attente du cabinet ? »
+
+Jamais de client, jamais d’écran, jamais de plainte sur un employeur. Le secret professionnel ne dépend pas de vos réglages. Et ne nommez pas une personne sans lui demander.
+
+!scene [La publication d’Anouk] « Dernier jour de stage. J’ai appris qu’un "oui" au téléphone n’est pas toujours un oui, et qu’un perroquet peut apprendre "avant le 15". Merci à toute l’équipe. » Quarante-deux réactions. Une proposition de rendez-vous. Aucun client reconnaissable.
+
+?! Écrivez votre titre de profil en dix mots au plus, puis votre résumé en trois phrases : ce que je fais, une preuve, ce que je cherche.
+> **Titre de Samira.** Comptable en association, future diplômée du DCG
+> **Résumé.** Je tiens les comptes d’une association qui loge des familles. Quand notre comptable est partie, j’ai écrit vingt-deux fiches pour que le travail ne dépende plus d’une seule personne. Je cherche à rejoindre une structure où l’organisation compte autant que les chiffres.
+
+= Identité numérique : Ensemble des informations en ligne qui parlent d’une personne.
+= Droit à l’effacement : Droit de demander, dans certains cas, la suppression de ses données personnelles.
+
+!retenir Cherchez votre nom avant les autres. Un profil simple, cohérent avec le CV. Chaque invitation a son mot personnel. On demande des conseils. On ne publie rien d’un client ou d’un employeur sans accord.
+# L’architecture du rapport | 4
+
+Timéo a écrit cinquante-deux pages. « Quarante au plus », rappelle Mme Schmit. « Je réduis la taille des lettres ? » propose-t-il. « Non. Tu réduis l’histoire de la fiduciaire depuis 1923. » Timéo relit. L’arrière-grand-père fondateur, ses deux mariages et son cheval occupent onze pages.
+
+## La maquette de 2027
+
+La structure du rapport a changé avec la session 2027. Méfiez-vous des exemples plus anciens : ils contiennent une partie sur un processus et des logiciels qui **n’existe plus**.
+
+| Partie | Contenu | Longueur |
+| Attestation | période, lieu, missions, signature de l’employeur | hors compte |
+| 1. Organisation et missions | qui, quoi, où j’étais, ce que j’ai fait | 6 pages au plus |
+| 2. Situation de communication | contexte, schéma, bruits, bilan | 4 pages au plus |
+| 3. Sujet structuré | une problématique, un plan, une réponse | 20 à 30 pages |
+| Bibliographie, sitographie | tout ce que j’ai utilisé | hors compte |
+| Annexes | annexe 1 sur l’IA, puis les autres | hors compte |
+
+La limite de **40 pages** commence après l’attestation. Elle ne compte ni la bibliographie, ni les annexes.
+
+%barres Le rapport d’Anouk, 38 pages : Organisation et missions 6 pages > Situation de communication 4 pages > Sujet structuré 28 pages
+
+? Un rapport compte 5, 4 et 32 pages. Que faut-il corriger ?
++ La partie 3 dépasse 30 pages, et le total fait 41
+~ Rien, on peut compenser d’une partie à l’autre
+~ La partie 1 est trop courte
+> Deux limites sont franchies : celle de la partie et celle du total. Coupez au moins deux pages dans la partie 3.
+
+## Ce qui ne doit pas apparaître
+
+- Le **nom de votre école** ou de votre organisme de formation. Le rapport est anonyme sur ce point.
+- Les noms réels des clients.
+- Une page de remerciements trop longue : trois lignes suffisent.
+- Des définitions recopiées d’un manuel.
+
+Vérifiez aussi les endroits discrets : le bas de page, le nom du fichier, les propriétés du document, le logo d’une convention placée en annexe.
+
+## La page de garde
+
+Sobre. Le titre du rapport, votre nom et votre numéro de candidat si la consigne le demande, l’intitulé de l’épreuve, la session, le nom de l’organisation si elle est d’accord. Pas de photographie de coucher de soleil.
+
+!exemple [Deux titres] « Rapport de stage » n’annonce rien. « Rendre la facture électronique utile aux plus petits clients d’un cabinet » donne envie de tourner la page. Le titre reprend la question, sans point d’interrogation.
+
+## Dans quel ordre écrire ?
+
+Pas dans l’ordre des pages.
+
+%flux L’ordre d’écriture : Partie 2 > Partie 1 > Plan de la partie 3 > Milieu de la partie 3 > Conclusion > Introduction > Résumé oral
+
+La **partie 2** est courte, précise et fraîche : elle met en confiance. La **partie 1** demande des faits simples. L’**introduction** vient presque en dernier, quand vous savez ce que vous introduisez.
+
+## Répartir son effort
+
+| Partie | Pages | Part du total | Temps conseillé |
+| 1 | 6 | 16 % | 6 heures |
+| 2 | 4 | 11 % | 7 heures |
+| 3 | 28 | 74 % | 32 heures |
+
+Les parts font 101 % à cause des arrondis. Notez que la partie 2, plus courte, demande davantage de temps par page : c’est de l’analyse pure.
+
+?! Voici le sommaire d’un candidat : « Remerciements (2 pages), Histoire du groupe (9 pages), Mes missions (4 pages), Un processus de paie et son logiciel (8 pages), La communication (2 pages), La trésorerie (17 pages), Annexes (30 pages, sans l’annexe sur l’IA) ». Faites la liste des corrections.
+> Remerciements : trois lignes, sur la page de garde ou juste après.
+> Histoire et missions : 13 pages réunies en une partie 1 de **6 pages au plus**.
+> Processus et logiciel : cette partie n’existe plus depuis la session 2027. On garde seulement ce qui sert au sujet.
+> Communication : 2 pages, c’est permis, mais trop mince pour les quatre temps de la grille. Viser **4 pages**.
+> Trésorerie : 17 pages. Il en faut **20 au moins**.
+> Annexes : ajouter l’**annexe 1** sur l’usage de l’IA, signée, et retirer celles que le texte ne cite pas.
+
+= Maquette du rapport : Organisation imposée des parties et des longueurs.
+= Page de garde : Première page, qui présente le titre, l’auteur et l’épreuve.
+
+!retenir 6, 4, puis 20 à 30 pages : 40 au plus. Attestation, bibliographie et annexes hors compte. Aucun nom d’école. Un titre qui dit le sujet. On écrit la partie 2 d’abord et l’introduction vers la fin.
+
+# Présenter l’organisation et ses missions | 4
+
+« Fondée en 1998 par deux associés passionnés… » Éléonore interrompt sa lecture. « Les deux associés se détestaient. Et cela ne sert à rien. » Elle rend la page à Anouk. « Dis plutôt combien nous sommes, pour qui nous travaillons, et ce qui nous empêche de dormir. »
+
+## Ce que le jury cherche
+
+La partie 1 répond à cinq questions en **six pages au plus**. Le jury ne connaît pas votre lieu de stage. Il doit pouvoir s’y promener en pensée.
+
+| Question | Éléments | Pages |
+| Que fait l’organisation ? | activité, statut, taille, chiffres clés | 1,5 |
+| Dans quel milieu ? | clients, concurrents, règles, changements | 1 |
+| Comment est-elle organisée ? | organigramme, circuit de travail | 1 |
+| Où étais-je ? | service, tuteur, outils | 0,5 |
+| Qu’ai-je fait ? | missions, résultats, apprentissages | 2 |
+
+Total : six pages. La dernière ligne reçoit la plus grande part.
+
+## La carte d’identité
+
+Un tableau vaut mieux qu’une page de texte.
+
+| Élément | Cabinet Boussole |
+| Activité | expertise comptable, paie, conseil |
+| Statut | société d’expertise comptable |
+| Équipe | 8 personnes |
+| Clients | 140, dont 96 artisans et commerçants |
+| Zone | Clairbourg et vingt communes voisines |
+| Changement en cours | arrivée de la facture électronique |
+
+96 sur 140, cela fait 68,6 % : plus de deux clients sur trois. Écrivez-le ainsi, le lecteur le retiendra mieux.
+
+La dernière ligne prépare déjà la partie 3. Une bonne partie 1 **sème** ce que la suite va récolter.
+
+? Quelle information mérite sa place dans la partie 1 d’Anouk ?
++ Plus de deux clients sur trois sont des artisans et commerçants
+~ Le cabinet a changé de moquette en 2019
+~ Les prénoms des enfants de la directrice
+> La taille des clients explique le sujet : ce sont eux que la réforme bouscule le plus. Chaque ligne de la partie 1 doit pouvoir répondre à « pourquoi me dites-vous cela ? ».
+
+## Décrire ses missions
+
+Ne listez pas des tâches. Pour chaque mission, donnez le **but**, l’**action**, le **résultat** et ce que vous avez **appris**.
+
+| Mission d’Anouk | Résultat | Ce que j’ai appris |
+| Saisie de dix dossiers | 1 400 pièces, 12 erreurs corrigées par Basile | contrôler avant de valider |
+| Rapprochements bancaires | six clients par mois | un écart a toujours une cause |
+| Enquête auprès de clients | 12 entretiens, un essai avec 4 clients | on ne connaît pas ses clients par leurs factures |
+
+Dire « 12 erreurs corrigées » est courageux et utile. Sur 1 400 pièces, c’est moins de 1 %. Le jury préfère un stagiaire qui se mesure à un stagiaire parfait.
+
+## Relier aux UE
+
+Chaque mission touche au programme du DCG. Une phrase suffit : « Les rapprochements bancaires m’ont fait appliquer une notion d’UE 9. » Ne transformez pas cela en cours. Vous montrez que vous savez où vous êtes.
+
+## Un regard sur l’organisation
+
+Terminez par un court paragraphe de recul : une force, une fragilité. « Le cabinet connaît très bien ses clients. Cette connaissance repose beaucoup sur deux personnes. » C’est respectueux, exact, et cela annonce votre sujet.
+
+!attention [Le dépliant] Si votre texte pouvait figurer sur le site de l’entreprise, il est trop aimable. « Une équipe jeune et dynamique au service de ses clients » n’apprend rien. « Huit personnes pour 140 clients » fait réfléchir.
+
+?! Réécrivez cette présentation en trois phrases utiles : « Créée en 1987, l’association Les Toits Solidaires est une belle structure humaine qui, forte de ses valeurs, œuvre au quotidien pour le logement. » Vous savez : 6 salariés, 35 bénévoles, 92 logements, budget de 420 000 €, une seule comptable jusqu’en 2025.
+> **Modèle.** Les Toits Solidaires loge des familles dans 92 appartements, avec un budget annuel de 420 000 €. L’association emploie six salariés et s’appuie sur trente-cinq bénévoles. Jusqu’en 2025, une seule personne tenait toute la comptabilité.
+> La troisième phrase annonce le problème. Le lecteur a envie de tourner la page.
+
+= Chiffre clé : Donnée simple qui résume la taille ou l’activité d’une organisation.
+= Mission : Travail confié, avec un but et un résultat attendu.
+
+!retenir Six pages : que fait-on, pour qui, comment, où étais-je, qu’ai-je fait ? Un tableau d’identité. Pour chaque mission : but, action, résultat, apprentissage. Une force, une fragilité, et le sujet est annoncé.
+
+# Bâtir le plan de la partie 3 | 4
+
+Trente et une fiches couvrent la table de réunion. Anouk les déplace depuis une heure. Basile passe, retire onze fiches, et pose trois feuilles blanches : « Constater. Comprendre. Proposer. » Les vingt fiches restantes se rangent presque toutes seules. Les onze autres n’avaient rien à voir avec la question. Elles étaient seulement jolies.
+
+## Un plan est une réponse
+
+Le plan n’est pas une table de rangement. C’est votre **réponse**, découpée en étapes. Chaque partie fait avancer d’un pas.
+
+| Modèle | Étapes | Pour quelle question ? |
+| Problème | constater, comprendre, proposer | « Comment réduire… ? » |
+| Changement | avant, pendant, après | « Quels effets a eu… ? » |
+| Choix | comparer, choisir, chiffrer | « Quelle solution… ? » |
+| Nuance | ce qui marche, ce qui résiste, à quelles conditions | « Dans quelle mesure… ? » |
+
+%flux Le plan le plus sûr : Constater > Comprendre > Proposer
+
+## Les titres parlent
+
+Un **titre parlant** contient une idée, souvent un verbe. Lus à la suite, les titres racontent la réponse.
+
+| Plan muet | Plan parlant |
+| 1. La facture électronique | 1. Une obligation vécue comme une corvée |
+| 2. Les clients | 2. Le vrai obstacle est la première fois |
+| 3. Les solutions | 3. Vingt minutes ensemble changent l’habitude |
+
+Couvrez le texte et ne lisez que la colonne de droite. Vous connaissez la thèse d’Anouk. La colonne de gauche ne dit que des sujets.
+
+## Le plan détaillé d’Anouk
+
+| Partie | Sous-parties | Pages |
+| Introduction | fait, question, annonce | 1,5 |
+| 1. Une obligation vécue comme une corvée | la règle en clair ; quarante clients tout en papier ; ce que le papier coûte | 7 |
+| 2. Le vrai obstacle est la première fois | aucune démonstration ; des mots qui excluent ; la peur de perdre | 8 |
+| 3. Vingt minutes ensemble changent l’habitude | le rendez-vous essayé ; ce qu’il coûte et rapporte ; ses limites | 10 |
+| Conclusion | réponse, limite, ouverture | 1,5 |
+
+Total : 28 pages. Les trois parties ont une taille comparable, et la troisième, celle des **propositions**, est la plus longue. Beaucoup de candidats font l’inverse : vingt pages de description, deux de solutions.
+
+? Un plan prévoit 14, 9 et 3 pages. Quel est le danger ?
++ La description écrase les propositions, le point fort du rapport
+~ La troisième partie est trop longue
+~ Aucun, le total est bon
+> Coupez dans le constat. Le jury se souvient de ce que vous apportez, pas de ce que vous avez rassemblé.
+
+## Vérifier son plan
+
+Cinq questions à se poser.
+
+1. Chaque titre répond-il à une **partie** de la question ?
+2. Puis-je mettre au moins **deux preuves** sous chacun ?
+3. Une idée apparaît-elle deux fois ?
+4. L’ordre est-il nécessaire ? Si l’on peut échanger les parties 1 et 2, il manque une progression.
+5. Où est l’UE du DCG ?
+
+!exemple [Le plan de Malo, corrigé] **Première version** : 1. La mairie. 2. Les fournisseurs. 3. La loi. 4. Mes idées.
+! **Seconde version** : 1. Vingt-six jours pour payer : où passe le temps ? 2. L’attente, plus que le contrôle, ralentit. 3. Trois mesures pour gagner cinq jours.
+! La loi n’a pas disparu : elle ouvre la partie 1, en une demi-page.
+
+## Faire valider le plan
+
+Envoyez le plan **avant** d’écrire. Une page, avec la question en haut. Demandez à votre tuteur : « Qu’est-ce qui manque ? Qu’est-ce qui est faux ? » Changer un titre prend dix secondes. Changer dix pages prend un week-end.
+
+?! Bâtissez un plan parlant en trois parties pour la question de Timéo : « Comment une fiduciaire peut-elle réduire les corrections de fin d’année chez ses petits clients ? » Vous savez : 46 corrections sur 10 dossiers, dont 19 frais mal classés, 15 pièces manquantes, 12 erreurs diverses ; essai d’un contrôle trimestriel sur 3 dossiers, de 14 à 5 corrections.
+> **1. Chaque hiver, les mêmes erreurs reviennent.** 46 corrections sur 10 dossiers ; trois familles, dont les frais mal classés, 41 % du total ; le temps qu’elles prennent.
+> **2. Le client se trompe en mars et l’apprend en janvier.** Aucun contrôle en cours d’année ; des consignes trop générales ; une peur de déranger.
+> **3. Un quart d’heure par trimestre évite l’essentiel.** L’essai sur trois dossiers, de 14 à 5 corrections ; le coût ; les conditions et les limites.
+> Vérification : 19 + 15 + 12 = 46, et 19 ÷ 46 ≈ 41 %.
+
+= Plan détaillé : Liste ordonnée des parties et sous-parties, avec leurs preuves et leur longueur.
+= Titre parlant : Titre qui énonce une idée, et pas seulement un sujet.
+
+!retenir Le plan est la réponse découpée. Des titres qui se lisent à la suite. La partie des propositions est la plus riche. Deux preuves par sous-partie. On valide le plan avant d’écrire.
+
+# Analyser au lieu de décrire | 4
+
+Le jury 2026 l’a encore écrit, avec d’autres mots, comme en 2025 et en 2024 : trop de rapports **décrivent**. Basile, lui, a une méthode. Il lit une phrase d’Anouk et demande : « Et alors ? » Elle répond. Il redemande : « Et alors ? » À la troisième fois, elle a trouvé quelque chose d’intéressant.
+
+## L’escalier de l’analyse
+
+| Marche | Verbe | Exemple |
+| 1 | Je décris | Huit clients sur douze envoient du papier. |
+| 2 | J’explique | Sept n’ont jamais vu de démonstration. |
+| 3 | Je relie | C’est une forme de résistance au changement, étudiée en UE 7. |
+| 4 | Je juge | L’obstacle est donc moins la volonté que l’accompagnement. |
+| 5 | Je nuance | Ces douze clients étaient disponibles ; les absents pensent peut-être autrement. |
+
+%pyramide L’escalier de l’analyse : Je nuance > Je juge > Je relie > J’explique > Je décris
+
+La plupart des rapports s’arrêtent à la première marche. Atteindre la troisième vous distingue. Atteindre la cinquième vous fait remarquer.
+
+? À quelle marche se trouve cette phrase ? « La signature prend neuf jours parce que le directeur signe une fois par semaine. »
++ La deuxième, elle explique
+~ La première, elle décrit
+~ La cinquième, elle nuance
+> « Parce que » introduit une cause. La marche suivante relierait cette attente à une notion : un **goulot d’étranglement**, vu en contrôle de gestion.
+
+## Relier au programme
+
+Une notion du DCG éclaire un fait, elle ne le décore pas.
+
+| Fait | Notion | UE |
+| Le directeur signe tout | goulot d’étranglement, délégation | 7, 11 |
+| Une seule personne sait | contrôle interne, séparation des tâches | 11 |
+| Les clients gardent le papier | résistance au changement | 7 |
+| 25 minutes de plus par dossier | coût caché | 11 |
+| Une facture au format structuré | échange de données | 8 |
+
+Une phrase de définition, une phrase d’application. Pas plus. « On appelle goulot d’étranglement l’étape la plus lente, qui fixe le rythme de toutes les autres. Ici, c’est la signature. »
+
+## Croiser trois regards
+
+Une analyse solide confronte **le terrain**, **les chiffres** et **les auteurs**.
+
+!exemple [Un paragraphe de Malo] « La mairie paie en 26 jours en moyenne. Les communes de taille comparable payaient en 23,1 jours en 2025, selon l’Observatoire des délais de paiement. L’écart est faible, mais il cache une réalité plus dure : 18 factures sur les 120 étudiées ont dépassé trente jours, soit 15 %. Une fleuriste attendait 480 euros depuis deux mois. Pour elle, la moyenne n’existe pas. »
+
+Chiffre du terrain, chiffre extérieur, cas humain, jugement. En cinq phrases.
+
+%barres Où passent les 26 jours ? : Arrivée de la facture 4 jours > Contrôle du service fait 6 jours > Signature 9 jours > Paiement par le comptable public 7 jours
+
+## Proposer sans rêver
+
+Une proposition solide passe quatre tests.
+
+| Test | Question |
+| Utile | quelle cause fait-elle disparaître ? |
+| Possible | avec les personnes et l’argent d’ici ? |
+| Chiffrée | combien coûte-t-elle, combien rapporte-t-elle ? |
+| Essayée | l’a-t-on testée, même en petit ? |
+
+« Il faudrait mieux communiquer » échoue aux quatre. « Deux créneaux de signature par semaine, le mardi et le jeudi, essayés pendant trois semaines sur 30 factures : la signature passe de 9 à 4 jours » les réussit.
+
+? Quelle proposition est la plus convaincante ?
++ Une carte d’une page, déjà utilisée par quatre services pendant trois semaines
+~ Un changement complet de logiciel, sans coût indiqué
+~ Une meilleure ambiance
+> Petite, précise, essayée. Une idée modeste qui marche vaut mieux qu’un grand projet sans prix.
+
+## Dire les limites
+
+Où ranger les limites ? À la fin de la partie 3, dans une sous-partie courte. Citez-en deux ou trois, vraies, avec leur effet. « Notre essai a duré trois semaines, en novembre. Décembre, mois chargé, pourrait donner un autre résultat. »
+
+?! Faites monter cette phrase jusqu’à la cinquième marche : « Pendant sept semaines, l’association n’a enregistré aucune facture. »
+> **Je décris.** Pendant sept semaines, l’association n’a enregistré aucune facture.
+> **J’explique.** La seule comptable était partie et rien n’était écrit.
+> **Je relie.** Le contrôle interne, étudié en UE 11, recommande de ne jamais faire dépendre une fonction d’une seule personne.
+> **Je juge.** Le départ n’est donc pas la cause : il a révélé une fragilité ancienne.
+> **Je nuance.** Dans une équipe de six salariés, doubler chaque poste est impossible. Il faut choisir les tâches vitales : payer, encaisser, déclarer.
+
+= Goulot d’étranglement : Étape la plus lente d’un circuit, qui fixe le rythme de l’ensemble.
+= Coût caché : Coût réel qui n’apparaît dans aucun compte, comme du temps perdu.
+
+!retenir Décrire, expliquer, relier, juger, nuancer. Demandez-vous « Et alors ? » trois fois. Terrain, chiffres, auteurs se croisent. Une proposition est utile, possible, chiffrée, essayée. Les limites se disent.
+
+# Introduction, conclusion et transitions | 4
+
+« De tout temps, les hommes ont échangé des factures. » Anouk est assez fière de cette première phrase. Basile demande : « Les hommes des cavernes aussi ? » Elle efface. La nouvelle version commence par une boîte à chaussures.
+
+## L’introduction de la partie 3
+
+Une page et demie. Quatre temps.
+
+| Temps | Rôle | Exemple d’Anouk |
+| L’accroche | un fait qui fait lever la tête | la boîte à chaussures et ses 212 factures |
+| Le contexte | ce qu’il faut savoir | la réforme et ses dates |
+| La question | la problématique, mot pour mot | comment la rendre utile, et pas seulement obligatoire ? |
+| L’annonce | les trois étapes | constater, comprendre, proposer |
+
+%flux L’introduction en entonnoir : Un fait > Le contexte > La question > Le plan
+
+!exemple [L’introduction d’Anouk, début] « Le 22 juillet 2026, un artisan a posé une boîte à chaussures sur le comptoir du cabinet. Elle contenait 212 factures, dont 31 sans date. Six semaines plus tard, le 1er septembre, la loi l’obligeait à pouvoir recevoir des factures électroniques. Un an plus tard, il devra aussi en émettre. Entre la boîte et la loi, il y a une habitude, une peur et un cabinet. »
+
+Trois dates, un objet, un problème. Le lecteur veut savoir ce que devient la boîte.
+
+## Trois accroches à éviter
+
+| Accroche usée | Pourquoi |
+| « De tout temps… » | c’est presque toujours faux |
+| « Selon le dictionnaire… » | tout le monde en possède un |
+| « De nos jours, le numérique prend une place… » | personne ne l’ignore |
+
+Trois sources pour une bonne accroche : une **scène** de votre stage, un **chiffre** surprenant, une **phrase** entendue.
+
+## Les transitions
+
+Entre deux parties, deux phrases suffisent : ce que l’on vient de montrer, la question qui en découle.
+
+!exemple [De la partie 1 à la partie 2] « Quarante clients envoient donc encore tout en papier, et cette habitude coûte près de dix-sept heures par mois au cabinet. Encore faut-il comprendre pourquoi ils y tiennent. »
+
+Le lecteur n’a pas senti la marche.
+
+## La conclusion
+
+Une page et demie, trois temps.
+
+1. **La réponse** à la question, en deux phrases nettes.
+2. **La limite** : ce que votre travail ne permet pas de dire.
+3. **L’ouverture** : une question nouvelle, liée au sujet.
+
+!exemple [La conclusion d’Anouk, extrait] « Un cabinet rend la facture électronique utile quand il fait le premier envoi avec son client. Vingt minutes suffisent souvent, car l’obstacle principal n’est ni l’âge, ni le temps, mais la première fois. Cette réponse s’appuie sur douze entretiens et quatre essais avec des volontaires : il reste à savoir ce qui convaincrait ceux qui n’ont pas répondu à nos appels. Quand tous les clients enverront leurs données chaque jour, une autre question se posera au cabinet : que faire du temps gagné ? »
+
+La conclusion ne contient **aucune idée nouvelle** dans sa réponse, aucune citation, aucun remerciement. L’ouverture reste proche du sujet : évitez « et la paix dans le monde ? ».
+
+? Laquelle de ces phrases n’a pas sa place dans une conclusion ?
++ « Notons aussi un quatrième obstacle, dont nous n’avons pas parlé. »
+~ « Cette réponse repose sur douze entretiens. »
+~ « Que fera le cabinet du temps gagné ? »
+> Un argument oublié retourne dans le développement. La conclusion ferme les portes, sauf une.
+
+## Le test des deux pages
+
+Lisez seulement l’introduction et la conclusion, à la suite. La seconde répond-elle exactement à la question de la première ? Beaucoup de rapports posent une question et répondent à une autre, légèrement différente, qui a grandi pendant la rédaction. Corrigez alors la **question**. C’est permis, et même fréquent.
+
+?! Écrivez l’accroche et la conclusion du rapport de Malo, trois phrases chacune. Matériaux : la fleuriste, 480 €, deux mois ; 26 jours, dont 9 de signature ; essai de trois semaines, signature de 9 à 4 jours.
+> **Accroche.** « Le 12 octobre 2026, une fleuriste a appelé la mairie : elle attendait 480 euros depuis deux mois. Personne n’avait refusé sa facture. Elle attendait, simplement, dans une bannette. »
+> **Conclusion.** « Une mairie peut payer plus vite sans contrôler moins : c’est l’attente entre deux bureaux qui prend du temps, pas la vérification. Deux créneaux de signature par semaine ont réduit cette étape de neuf à quatre jours. L’essai n’a duré que trois semaines : il faudra le mesurer en décembre, quand les factures s’accumulent. »
+
+= Annonce du plan : Phrase de l’introduction qui présente les étapes de la réponse.
+= Ouverture : Question nouvelle, liée au sujet, qui termine une conclusion.
+
+!retenir Introduction : fait, contexte, question, plan. Conclusion : réponse, limite, ouverture. Une transition résume et questionne. La fin doit répondre exactement au début.
+
+# Tableaux, graphiques et annexes | 4
+
+Le premier graphique de Malo a trois dimensions, sept couleurs et une ombre. On dirait un gâteau d’anniversaire. « Très beau », dit Mme Tixier. « Et combien de jours pour la signature ? » Malo se penche. Il ne trouve pas. Il refait le graphique avec quatre barres grises et une rouge.
+
+## Tableau ou graphique ?
+
+| Je veux montrer… | Forme |
+| des valeurs exactes | tableau |
+| une comparaison | barres horizontales |
+| une évolution dans le temps | courbe |
+| une part dans un tout, deux ou trois éléments | barre empilée ou phrase |
+| un circuit | schéma avec des flèches |
+
+Une phrase suffit parfois. « Huit clients sur douze » n’a besoin d’aucun graphique.
+
+## La carte d’identité d’une figure
+
+Chaque tableau, chaque graphique porte quatre éléments.
+
+- Un **numéro** : « Figure 3 ».
+- Un **titre** qui dit le message.
+- Une **unité** et des axes nommés.
+- Une **source** : « Relevé de l’auteur, 120 factures, octobre 2026 ».
+
+Et une cinquième chose, dans le texte : la figure est **annoncée** et **commentée**. « La figure 3 montre que la signature est l’étape la plus longue. » Une figure muette est une image. Une figure commentée est une preuve.
+
+? Quel titre convient au graphique des quatre étapes ?
++ La signature prend neuf jours sur vingt-six
+~ Graphique des délais
+~ Jours
+> Le titre dit ce qu’il faut voir. Le lecteur pressé, celui qui feuillette, retiendra au moins cela.
+
+## Les graphiques qui mentent
+
+| Tromperie | Effet | Vérification |
+| L’axe ne part pas de zéro | une petite hausse paraît énorme | regarder la première graduation |
+| Deux échelles différentes | deux courbes semblent liées | lire les deux axes |
+| La troisième dimension | l’avant paraît plus grand | préférer les barres plates |
+| Une période bien choisie | on cache la baisse d’avant | demander l’année précédente |
+
+Passer de 48 à 50 donne une barre deux fois plus haute si l’axe commence à 46. La hausse réelle est d’environ 4 %.
+
+!attention [Même sans vouloir] Votre logiciel coupe parfois l’axe tout seul. Pour des barres, forcez le départ à zéro. Pour une courbe, on peut couper l’axe si on l’indique clairement.
+
+## Un tableau lisible
+
+- Des nombres alignés à droite, avec le même nombre de décimales.
+- Une unité dans l’en-tête, pas dans chaque case.
+- Un total quand il a un sens.
+- Six colonnes au plus.
+- Une note sous le tableau si les arrondis ne tombent pas juste.
+
+## Les annexes
+
+Une **annexe** contient ce qui aide à vérifier, sans être indispensable à la lecture.
+
+| À sa place en annexe | N’y a rien à faire |
+| l’annexe 1 sur l’usage de l’IA | trente pages de factures |
+| le guide d’entretien | la brochure de l’entreprise |
+| le questionnaire | un document que le texte ne cite pas |
+| le détail d’un calcul | un cours recopié |
+| un modèle créé pendant le stage | des données confidentielles |
+
+Chaque annexe porte un numéro, un titre, et le texte y renvoie au moins une fois : « voir annexe 3 ». Une liste des annexes les présente. Si personne n’y renvoie, elle sort.
+
+!exemple [Les annexes d’Anouk] Annexe 1 : usage de l’intelligence artificielle, modèle officiel signé. Annexe 2 : guide d’entretien. Annexe 3 : tableau anonyme des douze réponses. Annexe 4 : la liste d’une page remise aux clients. Annexe 5 : calcul du temps gagné. Cinq annexes, onze pages.
+
+?! Vous avez ces données : retards de clients par mois, janvier 9, février 7, mars 12, avril 4, mai 3, juin 2. Quel graphique choisissez-vous, quel titre, quelle source, quel commentaire en deux phrases ?
+> **Graphique** : une courbe, car c’est une évolution dans le temps. Des barres verticales conviendraient aussi.
+> **Titre** : « Les retards reculent après le rappel envoyé fin mars ».
+> **Source** : « Registre du courrier, janvier à juin, relevé de l’auteure ».
+> **Commentaire** : « Les retards passent de 12 en mars à 2 en juin. Le rappel peut l’expliquer, mais la fin de la période fiscale, plus calme, a pu y contribuer aussi. »
+
+= Figure : Tableau, graphique ou schéma numéroté, avec un titre et une source.
+= Annexe : Document placé à la fin, auquel le texte renvoie.
+
+!retenir Un tableau pour les valeurs, des barres pour comparer, une courbe pour le temps. Numéro, titre parlant, unité, source, commentaire. L’axe des barres part de zéro. Une annexe non citée sort du rapport.
+
+# Citer ses sources sans se tromper | 4
+
+« Cette phrase est magnifique », dit Mme Schmit à la page 14. Timéo rougit de plaisir. « Elle est tellement magnifique que je l’ai lue hier, dans un article. » Timéo rougit pour une autre raison. Il n’avait pas voulu tricher : il avait oublié les guillemets dans sa fiche.
+
+## Le plagiat, volontaire ou non
+
+Un **plagiat** est la reprise d’un texte, d’une image ou d’une idée sans indiquer son auteur. L’intention ne change pas grand-chose : le lecteur, lui, a été trompé.
+
+| Je fais… | Plagiat ? |
+| Je copie une phrase sans guillemets | oui |
+| Je copie en changeant trois mots | oui |
+| Je reformule sans citer | oui, l’idée est empruntée |
+| Je reformule et je cite | non |
+| Je cite entre guillemets avec la source | non |
+| J’écris un fait connu de tous | non |
+
+« Paris est la capitale de la France » ne demande pas de source. « 23,1 jours en moyenne » en demande une.
+
+## Citer ou reformuler ?
+
+La **citation** reprend les mots exacts, entre guillemets. La loi française l’autorise si elle est **courte**, si elle sert votre propos et si vous nommez l’auteur et la source. Gardez-la pour une formule que l’on ne peut pas mieux dire, ou pour un texte de loi.
+
+La **reformulation** dit la même idée avec vos mots. Elle montre que vous avez compris. C’est votre outil principal : neuf fois sur dix, reformulez.
+
+!exemple [Deux façons] **Citation** : Une cliente résume : « Votre écran, je ne sais pas où il met les choses. » (entretien, client G., 24 juillet 2026)
+! **Reformulation** : Les clients interrogés craignent moins l’effort que la perte de leurs papiers (entretiens, annexe 3).
+
+? Vous reformulez entièrement une idée trouvée dans un livre. La source est-elle nécessaire ?
++ Oui, l’idée appartient toujours à l’auteur
+~ Non, les mots sont à vous
+~ Seulement si le livre est récent
+> On cite pour rendre à l’auteur ce qui lui revient, et pour permettre au lecteur de vérifier.
+
+## Dans le texte
+
+Deux systèmes existent. Choisissez-en un et gardez-le jusqu’au bout.
+
+| Système | Exemple |
+| Auteur et date | (Insee, 2025) |
+| Note de bas de page | un petit numéro, puis la référence en bas |
+
+Pour un rapport de quarante pages, auteur et date suffit et se relit vite.
+
+## La référence complète
+
+| Type | Ordre des éléments |
+| Livre | NOM, Prénom. Titre. Ville : éditeur, année. |
+| Article | NOM, Prénom. « Titre ». Nom de la revue, numéro, date, pages. |
+| Rapport | Organisme. Titre. Année de publication. |
+| Page web | Organisme ou NOM. « Titre ». Site, date, adresse, consulté le… |
+| Texte officiel | Nature, date, objet, article. |
+| Entretien | Fonction, lieu, date, anonyme si nécessaire. |
+
+!exemple [Trois références du rapport de Malo] Observatoire des délais de paiement. Rapport 2025. Banque de France, septembre 2026.
+! Code de la commande publique, articles sur les délais de paiement, version en vigueur au 1er octobre 2026. Légifrance, consulté le 14 octobre 2026.
+! Responsable de la comptabilité, mairie de Clairbourg, entretien du 20 octobre 2026.
+
+La **bibliographie** réunit les documents imprimés et les rapports. La **sitographie** réunit les pages web. On classe chaque liste par ordre **alphabétique** des auteurs ou des organismes. Les textes officiels peuvent former un groupe à part.
+
+Le rapport du jury 2026 regrette que des candidats n’aient **aucune** bibliographie. C’est une page qui se fait en une heure, si le tableau de sources est à jour.
+
+## Citer une image, un schéma, une IA
+
+Une image a un auteur. Un schéma inspiré d’un livre porte la mention « d’après ». Une aide de l’IA se déclare dans l’**annexe 1**. Elle ne figure pas dans la bibliographie comme une source, puisqu’elle ne prouve rien.
+
+?! Voici des notes en désordre. Écrivez deux références propres. A. « site insee, la page sur les créations d’entreprises, datée du 30 janvier 2026, vue le 5 novembre 2026 ». B. « livre de Claire Montagne, Parler aux clients, chez un éditeur de Lyon qui s’appelle Les Presses du Quai, 2022 », un livre imaginaire.
+> A. Insee. « Les créations d’entreprises ». insee.fr, 30 janvier 2026, adresse complète de la page, consulté le 5 novembre 2026.
+> B. MONTAGNE, Claire. Parler aux clients. Lyon : Les Presses du Quai, 2022.
+> Dans A, recopiez le titre **exact** de la page. Un lecteur doit la retrouver en le tapant.
+
+= Plagiat : Reprise d’un texte ou d’une idée sans citer son auteur.
+= Citation : Reprise exacte et courte des mots d’un auteur, entre guillemets, avec la source.
+= Bibliographie : Liste ordonnée des documents utilisés.
+= Sitographie : Liste ordonnée des pages web utilisées, avec leur date de consultation.
+
+!retenir Mots repris : guillemets et source. Idée reprise : source. Une référence permet de retrouver le document. Ordre alphabétique, un seul système. La bibliographie n’est jamais facultative.
+
+# Mettre en page, relire, déposer | 4
+
+Vendredi 19 février, 17 heures. Le fichier d’Anouk pèse trop lourd. Une source manque. Cordialement, en visite sur son bureau, a mangé un coin de l’attestation. Il reste trois jours. Elle respire : elle les avait prévus. Mme Pivoine a déjà rappelé Éléonore pour une seconde signature.
+
+## Une page qui respire
+
+| Élément | Repère raisonnable |
+| Police | simple, taille 11 ou 12 |
+| Interligne | un et demi, ou un peu moins |
+| Marges | 2,5 cm |
+| Titres | trois niveaux au plus, numérotés |
+| Pages | numérotées, à partir de la partie 1 |
+| Sommaire | une page, créée automatiquement |
+
+Vérifiez si la consigne officielle fixe d’autres valeurs : elle l’emporte sur ce tableau. Réduire les marges pour gagner deux pages se voit au premier regard.
+
+Utilisez les **styles** de votre traitement de texte. Un titre créé avec le style « Titre 2 » entre tout seul dans le sommaire. Un titre grossi à la main n’y entrera jamais.
+
+## Trois lecteurs
+
+| Lecteur | Question à lui poser |
+| Quelqu’un du métier | qu’est-ce qui est faux ? |
+| Quelqu’un d’ailleurs | où as-tu perdu le fil ? |
+| Quelqu’un de tatillon | où sont les fautes ? |
+
+Donnez un délai et une question. « Dis-moi ce que tu en penses » vous rapportera « c’est bien ».
+
+? Votre relecteur, qui n’est pas comptable, ne comprend pas une page. Que faites-vous ?
++ Je réécris la page
+~ Je lui explique à l’oral, et je ne change rien
+~ Je change de relecteur
+> Si vous devez expliquer, c’est qu’il manque une phrase. Écrivez celle que vous venez de lui dire.
+
+## La liste de contrôle
+
+| Contrôle | Fait |
+| 40 pages au plus, 6 et 4 respectées | oui / non |
+| Attestation avec période, lieu, missions, signature | oui / non |
+| Annexe 1 sur l’IA, complétée et signée | oui / non |
+| Aucun nom d’école | oui / non |
+| Clients anonymes, accord écrit de l’employeur | oui / non |
+| Chaque figure a titre, unité, source | oui / non |
+| Chaque annexe est citée dans le texte | oui / non |
+| Chaque source citée figure dans la bibliographie | oui / non |
+| Les totaux des tableaux sont justes | oui / non |
+| Le PDF s’ouvre et ses pages sont dans l’ordre | oui / non |
+
+Imprimez cette liste. Cochez-la au crayon, un autre jour que celui où vous avez fini d’écrire.
+
+## Le dépôt dans Cyclades
+
+%flux Le jour du dépôt : Exporter en PDF > Rouvrir le fichier > Vérifier le poids > Déposer > Garder l’accusé
+
+1. **Exportez** en PDF. Un fichier de traitement de texte peut changer d’aspect ailleurs.
+2. **Rouvrez** le PDF, sur un autre appareil si possible. Tournez toutes les pages.
+3. **Vérifiez** le poids et le format demandés par le site. Les images trop lourdes se réduisent.
+4. **Déposez** chaque pièce à sa place : rapport, attestation, annexe sur l’IA.
+5. **Conservez** l’accusé de dépôt et une copie du fichier exactement déposé.
+
+La limite de la session 2027 est le **22 février à 23 h 59**. Ce soir-là, des milliers de candidats seront connectés. Visez le 15.
+
+!attention [La bonne version] Chaque année, quelqu’un dépose le brouillon. Donnez au fichier final un nom unique, dans un dossier qui ne contient que lui.
+
+## Et après ?
+
+Imprimez deux exemplaires. Placez des repères de couleur : organisation, situation, tableaux, propositions. Notez au crayon, dans les marges, les questions que vous poseriez à la place du jury. Puis fermez le rapport pendant une semaine. Vous l’ouvrirez de nouveau avec des yeux neufs.
+
+!scene [23 h 59, ailleurs] Lundi 22 février, tard. Anouk dort depuis longtemps. Quelque part, un candidat découvre que son fichier s’appelle « rapport final final NON » et contient les photos de ses vacances. Ne soyez pas ce candidat.
+
+?! Il est 20 heures, le 21 février. Votre fichier est refusé car il est trop lourd, votre attestation n’est pas signée et votre meilleur ami vient de trouver douze fautes. Dans quel ordre agissez-vous ?
+> 1. L’**attestation** : elle dépend d’une autre personne. J’écris et j’appelle mon tuteur tout de suite, avec le document prêt à signer.
+> 2. Le **poids** du fichier : je réduis les images, je réexporte, je teste.
+> 3. Les **fautes** : je les corrige en dernier, puis je réexporte et je relis les pages touchées.
+> On commence par ce qui dépend des autres, on finit par ce qui ne dépend que de soi. L’année prochaine, on commence une semaine plus tôt.
+
+= Style : Mise en forme enregistrée d’un traitement de texte, qui permet un sommaire automatique.
+= Accusé de dépôt : Preuve que le fichier a bien été reçu, avec la date et l’heure.
+
+!retenir Une mise en page sobre, des styles, un sommaire automatique. Trois lecteurs avec trois questions. Une liste cochée un autre jour. Un PDF rouvert avant l’envoi. Dépôt une semaine avant, accusé conservé.
+# Construire un argument | 5
+
+« Il faut changer d’outil », dit Anouk en réunion. « Pourquoi ? » demande Basile. « Parce que c’est mieux. » « C’est mieux ! » confirme Cordialement. À cet instant, l’argument n’a convaincu qu’un oiseau. Anouk rouvre son carnet et recommence, dans l’ordre.
+
+## Affirmer n’est pas argumenter
+
+| Affirmation | Argument |
+| « C’est mieux. » | « On gagne 25 minutes par dossier et par mois. » |
+| « Tout le monde le fait. » | « Quatre services l’ont essayé pendant trois semaines. » |
+| « C’est évident. » | « Voici les trois cas que j’ai observés. » |
+
+Un **argument** contient quatre pièces.
+
+| Pièce | Question | Exemple |
+| Idée | que voulez-vous dire ? | Un rendez-vous lance un client. |
+| Raison | pourquoi ? | L’obstacle est la première fois. |
+| Preuve | comment le savez-vous ? | Trois clients sur quatre déposent seuls depuis l’essai. |
+| Conséquence | que faut-il faire ? | Proposons vingt minutes à chacun des quarante. |
+
+%flux La brique de l’argument : Idée > Raison > Preuve > Conséquence
+
+Si une pièce manque, le jury la demandera. « Comment le savez-vous ? » est sa question préférée.
+
+## Quatre familles de preuves
+
+| Preuve | Force | Point faible |
+| Le chiffre | précis, vérifiable | dépend de ce que l’on a compté |
+| La règle | s’impose à tous | change avec le temps |
+| L’exemple | se retient | un cas n’est pas tous les cas |
+| L’expert | rassure | peut avoir un intérêt |
+
+Mélangez-les. Un chiffre seul est sec, un exemple seul est léger. « Dix-huit factures sur 120 ont dépassé trente jours. L’une d’elles était celle d’une fleuriste, 480 euros. » Le chiffre convainc la tête, la fleuriste convainc le reste.
+
+? Quel argument est complet ?
++ « Relançons par téléphone : nos clients décrochent plus qu’ils ne lisent. Sur vingt messages, quinze réponses avec leur canal préféré, contre huit par courriel. »
+~ « Relançons par téléphone, c’est plus humain. »
+~ « Le téléphone, c’est l’avenir. »
+> Idée, raison, preuve chiffrée. La conséquence est contenue dans le premier mot : « relançons ».
+
+## Trois façons de raisonner
+
+**Du particulier au général** : j’ai vu trois cas, j’en tire une règle. C’est l’**induction**. Attention, trois cas sont peu.
+
+**Du général au particulier** : la règle dit ceci, donc dans ce cas… C’est la **déduction**. Elle est solide si la règle est juste.
+
+**Par comparaison** : ce qui marche ailleurs peut marcher ici. C’est l’**analogie**. Vérifiez que les situations se ressemblent vraiment.
+
+| Forme | Exemple |
+| Induction | trois clients accompagnés utilisent l’outil, donc le rendez-vous aide |
+| Déduction | la commune a trente jours, la facture en a quarante, elle est en retard |
+| Analogie | la commune voisine signe deux fois par semaine, essayons aussi |
+
+## Les faux arguments
+
+| Nom courant | Exemple | Problème |
+| Tout le monde | « Tous les cabinets y passent » | tous peuvent se tromper |
+| Toujours fait | « On a toujours fait comme cela » | ce n’est pas une raison |
+| Tout ou rien | « Soit on change tout, soit on ferme » | il existe d’autres voies |
+| La pente | « Si on accepte une photo, ils enverront des dessins » | rien ne le prouve |
+| La personne | « Tu es stagiaire, tu ne peux pas savoir » | on juge l’idée, pas l’auteur |
+
+Repérez-les chez les autres. Cherchez-les surtout chez vous.
+
+?! Transformez ces deux affirmations en arguments complets, avec des chiffres imaginés mais réalistes. 1) « Il faut une seconde personne formée à la paie. » 2) « Les réunions du lundi sont trop longues. »
+> 1. **Idée** : formons une seconde personne à la paie. **Raison** : une seule la connaît, et elle peut tomber malade. **Preuve** : en mars, son absence de quatre jours a retardé onze bulletins. **Conséquence** : deux journées de formation avant l’été suffiraient.
+> 2. **Idée** : ramenons la réunion à trente minutes. **Raison** : la moitié des sujets ne concerne que deux personnes. **Preuve** : sur les quatre dernières réunions, 35 minutes sur 70 portaient sur de tels sujets. **Conséquence** : ces points se traitent à deux, juste après.
+
+= Argument : Raison appuyée sur une preuve, qui soutient une idée.
+= Induction : Raisonnement qui va de cas observés vers une règle générale.
+= Déduction : Raisonnement qui applique une règle générale à un cas.
+
+!retenir Idée, raison, preuve, conséquence. Chiffre, règle, exemple, expert : on mélange. « Tout le monde le fait » et « on a toujours fait ainsi » ne prouvent rien.
+
+# Répondre à une objection | 5
+
+« Tes rendez-vous coûtent du temps », dit Basile. « Quarante clients, vingt minutes, fais le calcul. » Anouk l’a fait. Elle sourit. Une objection que l’on attend n’est plus une attaque. C’est une porte que l’on vous tient ouverte.
+
+## Pourquoi une objection est une bonne nouvelle
+
+Elle prouve que l’autre écoute. Celui qui ne croit pas du tout à votre idée regarde par la fenêtre. Celui qui objecte réfléchit déjà à son application.
+
+| Ce que l’on entend | Ce que cela peut vouloir dire |
+| « C’est trop cher » | montrez-moi ce que cela rapporte |
+| « On n’a pas le temps » | montrez-moi par où commencer |
+| « Ça ne marchera pas chez nous » | montrez-moi que vous nous connaissez |
+| « On a déjà essayé » | dites-moi ce qui sera différent |
+
+## La réponse en trois temps
+
+1. **Reconnaître** ce qui est juste. « Vous avez raison sur le temps. »
+2. **Répondre** par un fait. « C’est un peu plus de treize heures, une seule fois. »
+3. **Avancer.** « Le papier nous en coûte seize, chaque mois. »
+
+%flux Une objection bien reçue : Écouter > Reconnaître > Répondre par un fait > Avancer
+
+Remplacez « **mais** » par « **et** » ou par un point. « Vous avez raison, mais… » efface la première moitié de la phrase. « Vous avez raison. Et voici ce que nous avons mesuré. »
+
+? « Votre enquête ne porte que sur douze clients. » Quelle est la meilleure réponse ?
++ « C’est vrai. C’est pourquoi je parle d’une piste, et je l’ai testée ensuite sur quatre clients. »
+~ « Douze, c’est déjà beaucoup. »
+~ « Je n’avais pas le temps d’en faire plus. »
+> La première reconnaît, explique ce que l’on en a tiré et montre la suite du travail. La deuxième nie. La troisième se plaint.
+
+## Préparer ses objections
+
+Avant tout exposé, écrivez les **cinq objections** les plus probables. Demandez à votre tuteur de vous attaquer pour de bon.
+
+| Objection contre l’idée d’Anouk | Réponse préparée |
+| Trop long | 13 h 20 une fois, contre 16 h 40 par mois |
+| Vos clients étaient volontaires | exact, et je le dis page 34 |
+| Le client doit se débrouiller seul | il paie aussi nos erreurs de saisie |
+| Et s’il oublie ? | une liste d’une page, et un appel un mois après |
+| Pourquoi pas une vidéo ? | essayée par deux clients, regardée jusqu’à la deuxième minute |
+
+La dernière réponse fait sourire. Elle montre surtout qu’Anouk y avait pensé.
+
+## Changer d’avis avec élégance
+
+Parfois, l’objection est meilleure que votre idée. Dites-le. « Je n’avais pas vu ce point. Il m’oblige à limiter ma proposition aux clients équipés d’un téléphone récent. » Vous ne perdez pas la face. Vous montrez comment travaille un professionnel.
+
+!attention [Le combat inutile] Une soutenance n’est pas un match. Gagner contre un juré n’apporte aucun point. Le convaincre que vous savez réfléchir en apporte beaucoup.
+
+## Négocier : l’intérêt sous la position
+
+Quand deux personnes s’opposent, cherchez **pourquoi** chacune tient à sa position.
+
+| Personne | Position | Intérêt |
+| Basile | pas de rendez-vous | garder du temps pour les bilans |
+| Anouk | un rendez-vous par client | que l’habitude change |
+
+Solution : les rendez-vous ont lieu en juillet, mois calme, et sont tenus par la stagiaire. Chacun obtient ce qu’il voulait vraiment. Personne n’a cédé.
+
+?! Votre directrice répond à votre idée : « On a déjà essayé en 2021, personne n’a suivi. » Écrivez votre réponse en trois phrases, puis une question qui vous aidera.
+> « Je comprends que cela rende prudent. En 2021, l’envoi en ligne n’était pas obligatoire et les clients n’avaient reçu qu’un courriel. Je propose cette fois de commencer par dix clients, avec un essai à côté d’eux. »
+> **Question** : « Qu’est-ce qui avait manqué, selon vous, la première fois ? »
+> La question transforme l’opposante en alliée. Elle possède l’expérience qui vous manque.
+
+= Objection : Raison opposée à ce que l’on affirme.
+= Négociation : Échange où des personnes aux intérêts différents cherchent un accord.
+
+!retenir Une objection est un signe d’intérêt. Reconnaître, répondre par un fait, avancer. On en prépare cinq. On cherche l’intérêt derrière la position. Changer d’avis pour une bonne raison est une force.
+
+# Raconter pour convaincre | 5
+
+Malo présente son essai à Mme Tixier. « Le délai moyen de signature est passé de 9 à 4 jours sur un échantillon de 30 factures. » « Bien », dit-elle, sans lever les yeux. Il reprend : « Vous vous rappelez la fleuriste ? Sa nouvelle facture a été payée en dix-huit jours. Elle a envoyé un bouquet. » Mme Tixier lève les yeux.
+
+## Pourquoi une histoire ?
+
+Une histoire donne un **visage** à un chiffre. On retient la fleuriste plus longtemps que la moyenne. L’histoire ne remplace pas la preuve : elle ouvre la porte, et la preuve entre.
+
+| Le chiffre dit | L’histoire dit |
+| combien | qui |
+| souvent | une fois, précisément |
+| c’est vrai | c’est important |
+
+## La forme d’une histoire courte
+
+Quatre phrases suffisent.
+
+| Temps | Exemple |
+| Quelqu’un | Un artisan tient ses comptes dans une boîte à chaussures. |
+| Veut quelque chose | Il voudrait ne plus recevoir de pénalité. |
+| Rencontre un obstacle | L’écran lui fait peur : il craint d’y perdre ses factures. |
+| Et cela change | Un matin, nous envoyons la première ensemble. Depuis, il envoie des photos. |
+
+%flux Une histoire en quatre phrases : Quelqu’un > Un désir > Un obstacle > Un changement
+
+Soyez concret. « Une entreprise du secteur » n’existe pas dans la tête du jury. « Un artisan » devient vivant grâce à la boîte. Un seul détail suffit, bien choisi. Six détails noient l’histoire.
+
+? Quel détail garder pour l’histoire de M. G. ?
++ La boîte à chaussures
+~ La marque du compresseur
+~ La couleur du portail
+> La boîte résume tout le problème : ses papiers sont en sécurité, au même endroit, et inutilisables. Un bon détail porte l’idée.
+
+## Où placer les histoires ?
+
+Une histoire bien placée travaille pour vous à trois moments.
+
+- Dans l’**ouverture**, pour poser la question.
+- Au moment d’un chiffre **difficile**, pour l’éclairer.
+- Dans la **conclusion**, pour refermer la boucle : que devient la boîte ?
+
+Une ou deux histoires pour quinze minutes. À la quatrième, le jury regarde sa montre.
+
+## Rester honnête
+
+Une histoire vraie n’a pas besoin d’être embellie. Elle doit être **anonyme** et **représentative**. Si vous choisissez le seul client ravi parmi douze, vous trompez votre public avec un fait exact. Dites-le : « Tous n’ont pas réagi ainsi. L’un des quatre continue d’apporter une partie de ses papiers. »
+
+!attention [La moquerie] On peut sourire **avec** quelqu’un, jamais **de** lui. La boîte à chaussures est racontée avec tendresse, sinon le jury se mettra du côté de M. G. Il aura raison.
+
+## Comparer pour expliquer
+
+Une bonne comparaison remplace une page de théorie.
+
+| Notion | Comparaison |
+| Plateforme agréée | un facteur que l’on choisit |
+| Goulot d’étranglement | une caisse ouverte sur dix, le samedi |
+| Contrôle interne | deux clés pour ouvrir le coffre |
+| Trésorerie | l’eau dans la baignoire, pas la taille de la baignoire |
+| Rapprochement bancaire | comparer deux journaux intimes du même voyage |
+
+Toute comparaison finit par boiter. Utilisez-la pour entrer dans l’idée, puis quittez-la.
+
+?! Racontez en quatre phrases l’histoire de Samira, puis donnez la phrase qui fait passer de l’histoire à l’analyse.
+> Mme G. tenait seule les comptes de l’association depuis dix-neuf ans. Le jour de son départ, elle a laissé un pot de confiture et un mot gentil, mais aucune explication. Sept semaines plus tard, un immeuble n’avait plus de chauffage, faute de facture payée. J’ai alors écrit la première des vingt-deux fiches : « Comment payer le chauffage ».
+> **Passage à l’analyse** : « Cette histoire n’est pas celle d’une personne qui part, mais celle d’une organisation qui ne savait pas ce qu’elle savait. »
+
+= Récit professionnel : Histoire vraie et courte qui donne un visage à une idée.
+= Comparaison explicative : Image familière qui aide à comprendre une notion nouvelle.
+
+!retenir Quelqu’un, un désir, un obstacle, un changement. Un seul détail fort. Une ou deux histoires en quinze minutes, vraies, anonymes, représentatives. L’histoire ouvre la porte, la preuve entre.
+
+# Des diapositives qui aident | 5
+
+Première version de Timéo : quarante et une diapositives, neuf polices et un canard qui traverse l’écran. Mme Schmit ne dit rien. Le canard repasse. Elle rit. À la fin, elle se souvient du canard et de rien d’autre. « C’est lui qu’il faut inviter à la soutenance », conclut-elle.
+
+## À quoi sert un diaporama ?
+
+Il **montre** ce que la voix ne peut pas dire vite : un graphique, un schéma, une photo, un mot-clé. Il ne contient pas votre texte. Si l’on peut lire vos diapositives et tout comprendre, vous êtes de trop.
+
+| Une diapositive sert à… | Elle ne sert pas à… |
+| montrer une preuve | rappeler votre texte |
+| donner un repère | tout écrire |
+| faire retenir une idée | décorer |
+
+## Les réglages
+
+| Réglage | Repère |
+| Nombre | 8 à 12 pour quinze minutes |
+| Idées | une par diapositive |
+| Texte | six lignes courtes au plus |
+| Taille | 24 points ou plus |
+| Couleurs | deux, plus une pour l’important |
+| Polices | une, deux au plus |
+| Animations | presque aucune |
+
+Mettez-vous au fond de la salle, ou reculez de quatre mètres devant votre écran. Si vous plissez les yeux, le jury fera de même.
+
+? Une diapositive contient quatorze lignes. Que faire ?
++ Garder l’idée en titre, une preuve, et dire le reste
+~ Réduire la taille des lettres
+~ La montrer très vite
+> Quand le jury lit, il n’écoute plus. Quatorze lignes représentent une minute pendant laquelle vous parlez tout seul.
+
+## Le titre dit le message
+
+| Titre d’étiquette | Titre de message |
+| Contexte | Dès septembre 2027, tous devront émettre en ligne |
+| Enquête | Sept clients sur huit n’ont jamais vu l’outil |
+| Proposition | Vingt minutes ensemble suffisent souvent |
+| Limites | Quatre volontaires ne font pas une preuve |
+
+Lisez la colonne de droite : c’est votre exposé.
+
+## Le diaporama d’Anouk
+
+| N° | Titre | Contenu | Durée |
+| 1 | Rendre la facture électronique utile aux plus petits | titre, nom, session | 0:30 |
+| 2 | Une boîte à chaussures, 212 factures | photo d’une boîte vide | 1:00 |
+| 3 | Un cabinet de huit personnes, 140 clients | trois chiffres | 1:30 |
+| 4 | Un « oui » n’est pas une rétroaction | schéma de l’appel | 2:00 |
+| 5 | Quarante clients envoient tout en papier | barre à trois couleurs | 1:30 |
+| 6 | Le vrai obstacle est la première fois | barres des obstacles | 2:00 |
+| 7 | Vingt minutes, un premier envoi | trois photos anonymes | 2:00 |
+| 8 | Treize heures investies, douze gagnées par mois | deux barres | 1:30 |
+| 9 | Depuis le dépôt : ce qui a changé | trois lignes datées | 1:30 |
+| 10 | La règle oblige, l’accompagnement convainc | une phrase | 1:30 |
+
+Additionnons : 0,5 + 1 + 1,5 + 2 + 1,5 + 2 + 2 + 1,5 + 1,5 + 1,5 = **15 minutes**. Vérifiez toujours. Beaucoup de candidats découvrent un total de dix-neuf minutes devant le jury.
+
+## Images et droits
+
+Une photo trouvée en ligne appartient à quelqu’un. Prenez vos propres photos, ou choisissez des images libres de droits et citez-les. Une boîte à chaussures photographiée dans votre chambre vaut mieux qu’une poignée de main d’agence.
+
+!attention [Le jour J] Prévoyez trois formats : votre ordinateur, une clé avec un PDF, deux exemplaires imprimés. La convocation précise le matériel disponible ou autorisé.
+
+?! Transformez ce texte en une diapositive : « Notre étude, menée à la mairie sur un échantillon de 120 factures reçues au mois d’octobre 2026, montre que le délai moyen de paiement est de 26 jours, qui se décomposent en 4 jours pour l’arrivée, 6 pour le contrôle, 9 pour la signature et 7 pour le paiement. »
+> **Titre** : La signature est l’étape la plus longue
+> **Contenu** : quatre barres horizontales, arrivée 4, contrôle 6, **signature 9** en rouge, paiement 7.
+> **Pied** : 120 factures, octobre 2026, relevé de l’auteur.
+> **À dire** : « Une facture met 26 jours à être payée. Regardez la barre rouge. »
+
+= Diaporama : Suite de diapositives projetées pour accompagner une présentation.
+= Support visuel : Image, schéma ou texte court qui soutient la parole.
+
+!retenir Une idée par diapositive, une dizaine en tout, un titre qui dit le message, six lignes au plus. On montre une preuve, on ne projette pas son texte. On additionne les durées. Trois formats de secours.
+
+# La voix | 5
+
+Anouk s’entraîne dans la réserve du cabinet. Elle termine ses quinze minutes en neuf. « Tu as un train à prendre ? » demande Basile. Derrière la porte, Cordialement a tout écouté. Il n’a retenu qu’un mot, le plus fréquent : « Euh. » Il le répétera tout l’après-midi.
+
+## Les quatre réglages
+
+| Réglage | Repère | Exercice |
+| Vitesse | 130 à 150 mots par minute | lire une page avec un chronomètre |
+| Volume | la personne la plus loin entend sans effort | parler à un point sur le mur |
+| Articulation | on entend la fin des mots | lire avec un bouchon entre les dents, une minute |
+| Mélodie | la voix descend à la fin d’une idée | dire une phrase comme une question, puis comme une réponse |
+
+Quinze minutes à 140 mots par minute font **2 100 mots**. C’est la longueur maximale de ce que vous pouvez dire. Avec des silences, comptez plutôt 1 800 mots. Trois chapitres de ce livre, pas plus.
+
+? Votre texte d’oral compte 3 200 mots. Que faites-vous ?
++ J’en retire plus d’un tiers
+~ Je parle plus vite
+~ Je saute la conclusion si le temps manque
+> 3 200 ÷ 140 ≈ 23 minutes. Aucune vitesse ne réparera cela. On coupe, et d’abord les détails que le jury a déjà lus.
+
+## Le silence
+
+Le **silence** est l’outil le plus puissant et le moins employé. Il sert à trois choses.
+
+- **Avant** une idée importante : on attire l’attention.
+- **Après** : on la laisse entrer.
+- **À la place** d’un « euh » : on réfléchit sans bruit.
+
+Deux secondes vous sembleront une éternité. Pour le jury, c’est une respiration.
+
+%flux Une phrase forte : Silence > La phrase > Silence > La preuve
+
+## Chasser les tics
+
+« Du coup », « voilà », « en fait », « on va dire », « euh ». Chacun a les siens et ne les entend pas. Enregistrez-vous trois minutes. Comptez. Ne cherchez pas à les supprimer tous : choisissez **un** tic et remplacez-le par un silence.
+
+%barres Les « euh » d’Anouk en trois minutes : Premier essai 31 fois > Troisième essai 14 fois > Sixième essai 4 fois
+
+Quatre, c’est très bien. Zéro serait inquiétant.
+
+## Mettre en relief
+
+Dans chaque phrase, un mot porte le sens. Appuyez-le. Lisez à voix haute en appuyant tour à tour sur chaque mot : « **Anouk** a convaincu trois clients. » « Anouk a convaincu **trois** clients. » La phrase est la même, l’information change.
+
+Soulignez dans vos notes un mot par ligne. C’est une partition.
+
+## Prendre soin de sa voix
+
+Buvez de l’eau, à température ambiante. Évitez de crier la veille. Le matin de l’oral, parlez à voix haute dix minutes : lisez le journal à votre plante verte. Une voix froide déraille à la première phrase.
+
+!scene [La plante verte] Mme Pivoine entre dans la réserve et trouve Anouk en grande conversation avec le ficus. « Il a des questions ? » « Pas encore. » « C’est qu’il est poli. » Elle s’assied, croise les mains et prend l’air sévère d’un jury. Le ficus est soulagé.
+
+?! Lisez ce passage à voix haute et marquez les silences par une barre, les mots à appuyer en gras : « Un client sur trois environ envoie tout en papier. Ce n’est pas une question d’âge. Le plus rapide a soixante et onze ans. »
+> « Un client sur trois environ / envoie **tout** en papier. // Ce n’est **pas** une question d’âge. // Le plus rapide / a soixante et **onze** ans. // »
+> Le silence avant « a soixante et onze ans » crée la surprise. Essayez sans : l’effet disparaît.
+> **Un détail pour le comptable** : 40 clients sur 140 font 28,6 %, plus près de « deux sur sept » que d’« un sur trois ». À l’oral, « plus d’un client sur quatre » est exact, et tout aussi simple.
+
+= Débit : Nombre de mots prononcés en une minute.
+= Tic de langage : Mot répété sans utilité, souvent sans s’en rendre compte.
+
+!retenir De 130 à 150 mots par minute, donc 1 800 à 2 100 mots pour quinze minutes. Le silence remplace le « euh » et met une idée en valeur. Un mot appuyé par phrase. On s’enregistre et on compte.
+
+# Le corps, le regard et le trac | 5
+
+La veille de son premier exposé, Malo dort trois heures. Il rêve qu’il soutient son rapport déguisé en homard. Au réveil, il appelle sa sœur. « J’ai le trac. » « Tant mieux », dit-elle. Elle joue du violon depuis quinze ans. « Le jour où tu ne l’auras plus, c’est que cela ne t’intéressera plus. »
+
+## Comprendre le trac
+
+Le **trac** est une préparation du corps : le cœur accélère, les mains deviennent moites, la bouche sèche. Le corps croit qu’il faut courir. Cette énergie n’est ni un défaut, ni un signe d’échec. Il faut seulement lui trouver une place.
+
+| Moment | Ce qui se passe | Ce qui aide |
+| La veille | on imagine le pire | préparer son sac, arrêter à 20 h |
+| Une heure avant | on relit tout, on mélange | relire le début et la fin |
+| Cinq minutes avant | le cœur bat | respirer, bouger |
+| Les trente premières secondes | la voix tremble | deux phrases sues par cœur |
+| Après deux minutes | cela passe | continuer |
+
+La dernière ligne est la plus importante. Le trac baisse presque toujours une fois que l’on a commencé.
+
+## La respiration
+
+Expirez plus longtemps que vous n’inspirez : quatre secondes pour inspirer, six ou sept pour expirer, cinq fois. Cela prend une minute, se fait dans un couloir et ne se voit pas.
+
+? Quelle partie de l’exposé faut-il savoir par cœur ?
++ Les deux premières et les deux dernières phrases
+~ Tout le texte
+~ Rien, il faut être naturel
+> Apprendre tout par cœur est dangereux : un mot oublié, et tout s’arrête. Le début lance la machine, la fin la pose en douceur. Entre les deux, vous **expliquez**.
+
+## Le regard
+
+Regardez une personne le temps d’une phrase, puis l’autre. Avec deux jurés, rien de plus simple. Ne fixez ni le plafond, ni vos chaussures, ni l’écran. Si un regard vous intimide, visez le front : personne ne voit la différence.
+
+Un juré qui écrit note vos idées. Un juré qui fronce les sourcils réfléchit, ou a oublié ses lunettes, éventuellement sur son front.
+
+## Les mains, les pieds, la place
+
+| Partie | À faire | À éviter |
+| Mains | ouvertes, elles accompagnent | clé qui tourne, stylo qui clique |
+| Pieds | posés, écart des hanches | la valse d’un pied sur l’autre |
+| Buste | droit, tourné vers le jury | tourné vers l’écran |
+| Assis | en avant, mains sur la table | renversé en arrière |
+
+Certains jurys vous font asseoir. Entraînez-vous dans les deux positions.
+
+## Le trou de mémoire
+
+Il arrive. Il passe en trois gestes.
+
+1. **Se taire** deux secondes, regarder sa fiche.
+2. **Redire** la dernière idée avec d’autres mots.
+3. **Passer** à la suivante si rien ne vient. Personne ne connaît votre texte : personne ne verra le trou.
+
+Gardez une fiche avec dix mots-clés, un par diapositive. Pas de phrases : la tentation de lire serait trop forte.
+
+!exemple [La fiche d’Anouk] Boîte. Huit pour 140. Oui-oui. Quarante. Première fois. Vingt minutes. Treize contre douze. Depuis février. Oblige, convainc. Merci.
+
+## La tenue
+
+Habillez-vous comme pour un rendez-vous avec un client. Propre, simple, confortable. Portez ces vêtements une fois avant le jour J, chaussures comprises. Une ampoule au talon s’entend dans la voix.
+
+?! Écrivez votre plan contre le trac en cinq lignes : la veille, une heure avant, cinq minutes avant, la première phrase, et ce que vous ferez en cas de trou.
+> **Exemple de Malo.** La veille : sac prêt à 18 h, violon de ma sœur, au lit à 22 h 30.
+> Une heure avant : je marche dix minutes, je relis le début et la fin.
+> Cinq minutes avant : cinq longues expirations, une gorgée d’eau.
+> Première phrase : « Le 12 octobre, une fleuriste a appelé la mairie. »
+> En cas de trou : je bois, je regarde ma fiche, je dis « Reprenons le chemin de cette facture ».
+
+= Trac : Peur normale, ressentie avant de parler en public.
+= Fiche de mots-clés : Petit carton avec un mot par idée, pour retrouver le fil.
+
+!retenir Le trac est une énergie, il baisse après deux minutes. On expire longuement. Début et fin par cœur, le reste s’explique. Un regard par phrase. Une fiche de dix mots. En cas de trou, on se tait, on redit, on avance.
+
+# Construire les quinze minutes | 5
+
+Malo a chronométré son premier exposé. Six minutes sur l’histoire de la mairie, sept sur ses missions, deux sur son sujet. « Donc ton sujet, c’est la mairie », conclut Mme Tixier. « Non, ce sont les délais ! » « Alors, commence par eux. »
+
+## Ce que l’exposé n’est pas
+
+Le jury a **lu** votre rapport. Il ne vient pas l’entendre une seconde fois. Il vient voir si vous en êtes l’auteur, si vous savez choisir l’essentiel et si vous avez avancé depuis février.
+
+| Le rapport | L’exposé |
+| 40 pages | 15 minutes |
+| tout ce qui prouve | ce qui compte le plus |
+| on lit à son rythme | on suit le vôtre |
+| arrêté en février | à jour en juin |
+
+## Une structure qui marche
+
+| Moment | Durée | Contenu |
+| Ouvrir | 1 min | un fait, la question |
+| Situer | 2 min | l’organisation, mes missions |
+| Analyser | 2 min | la situation de communication |
+| Convaincre | 8 min | trois idées, trois preuves |
+| Conclure | 2 min | réponse, limite, nouveautés |
+
+%barres Les quinze minutes : Ouvrir 1 minute > Situer 2 minutes > Analyser 2 minutes > Convaincre 8 minutes > Conclure 2 minutes
+
+Ce découpage est une proposition, pas une règle officielle. Gardez deux principes : **plus de la moitié** du temps pour le sujet, et une conclusion **dite** avant la fin.
+
+? Pourquoi garder deux minutes pour la situation de communication ?
++ Parce que c’est une partie obligatoire du rapport, propre à cette matière
+~ Pour gagner du temps
+~ Parce que c’est la plus longue
+> L’UE 13 est une épreuve de communication. Un candidat qui l’oublie à l’oral invite le jury à commencer par là.
+
+## Choisir ses trois idées
+
+Vingt-huit pages contiennent une dizaine d’idées. Trois passeront à l’oral. Pour choisir, demandez à chaque idée : est-elle **nécessaire** à ma réponse ? est-elle **personnelle** ? puis-je la **prouver** en une minute ?
+
+Les autres ne sont pas perdues. Elles serviront pendant l’entretien.
+
+## Relier
+
+Annoncez votre chemin, puis dites où vous êtes. « Trois points : ce que l’on constate, ce qui bloque, ce qui marche. » Plus loin : « Voilà pour le constat. Pourquoi cette habitude résiste-t-elle ? » À l’oral, le lecteur ne peut pas revenir en arrière. Vos phrases de liaison sont ses numéros de page.
+
+## Actualiser
+
+Gardez une minute pour ce qui s’est passé depuis le dépôt : une règle, un chiffre, une nouvelle du terrain. Trois nouvelles au plus, avec leur effet.
+
+!exemple [L’actualisation d’Anouk] « Depuis février, trois choses ont changé. Le cabinet a proposé le rendez-vous à trente et un clients : vingt-quatre déposent désormais seuls. Deux ont préféré le téléphone. Et M. G. a demandé si l’on pouvait aussi lui expliquer son bilan. »
+
+24 sur 31 font 77 %. L’essai donnait trois sur quatre, soit 75 %. La nouvelle confirme la piste : c’est exactement ce que le jury espère entendre.
+
+## Le passage que l’on peut sauter
+
+Prévoyez un développement d’une minute, marqué d’un trait rouge, que vous pouvez supprimer sans que rien ne s’écroule. À la dixième minute, regardez l’heure et décidez. Ce trait rouge sauve chaque année beaucoup de conclusions.
+
+?! Voici six idées du rapport de Timéo. Gardez-en trois pour l’oral, justifiez, et dites où iront les autres. A. Histoire de la fiduciaire. B. 46 corrections sur 10 dossiers. C. Les clients apprennent leur erreur en janvier. D. Le plan comptable luxembourgeois. E. Contrôle trimestriel : de 14 à 5 corrections. F. Prix du logiciel.
+> **À garder** : B, le constat chiffré ; C, la cause la plus intéressante ; E, la solution essayée. Elles forment un raisonnement complet.
+> **D** : une phrase au moment de situer le stage, avec une définition.
+> **A** : une demi-phrase, ou rien.
+> **F** : dans une réserve, pour répondre à la question « et combien cela coûte-t-il ? ».
+
+= Actualisation : Ajout, à l’oral, de ce qui a changé depuis le dépôt du rapport.
+= Fil conducteur : Idée qui relie toutes les étapes d’un exposé.
+
+!retenir Ouvrir, situer, analyser, convaincre, conclure. Plus de la moitié du temps pour le sujet. Trois idées, pas dix. Une minute d’actualité. Un passage que l’on peut sauter.
+
+# Répondre au jury | 5
+
+M. Chastel, expert-comptable, pose son stylo : « Et si votre client refuse ? » Anouk ouvre la bouche. Elle la referme. Une seconde. Deux. Puis elle répond, calmement, avec un exemple. Plus tard, M. Chastel dira : « J’ai mis un point pour les deux secondes. »
+
+## La plus grande partie de l’épreuve
+
+L’exposé dure quinze minutes. L’entretien peut occuper tout le reste de l’heure. Beaucoup de candidats passent pourtant neuf dixièmes de leur préparation sur l’exposé.
+
+## Une réponse en quatre temps
+
+1. **Écouter** jusqu’au dernier mot.
+2. **Vérifier** si la question est longue ou floue : « Si je comprends bien, vous me demandez… »
+3. **Répondre** d’abord, **prouver** ensuite.
+4. **S’arrêter.**
+
+| Mauvais ordre | Bon ordre |
+| « Alors, c’est une question complexe, dans le contexte actuel, on peut dire que… » | « Oui, à deux conditions. La première… » |
+
+Trente secondes à une minute et demie : voilà une bonne longueur. Si le jury veut davantage, il demandera. S’il se tait, attendez. Le silence n’est pas un reproche.
+
+%flux Une réponse complète : Écouter > Vérifier > Répondre > Prouver > S’arrêter
+
+## Les familles de questions
+
+| Famille | Exemple | Ce que l’on évalue |
+| Comprendre | « Que veut dire “rétroaction” page 9 ? » | votre maîtrise des mots |
+| Méthode | « Comment avez-vous choisi ces douze clients ? » | votre rigueur |
+| Programme | « Quels sont les biais possibles d’une enquête ? » | vos connaissances |
+| Autre UE | « Qui doit émettre des factures électroniques, et quand ? » | votre culture du diplôme |
+| Recul | « Que feriez-vous autrement ? » | votre maturité |
+| Actualité | « Qu’est-ce qui a changé depuis février ? » | votre curiosité |
+| Métier | « Que retenez-vous pour votre avenir ? » | votre projet |
+
+Préparez trois réponses par famille : vingt et une fiches. Un chapitre du module 6 en propose trente.
+
+? Mme Aubrac demande : « Pourquoi douze clients seulement ? » Quelle réponse choisir ?
++ « J’ai préféré douze entretiens longs, car je cherchais des raisons. Pour mesurer, il aurait fallu un questionnaire aux 140 clients. »
+~ « C’est ce que j’ai pu faire. »
+~ « Douze, c’est représentatif. »
+> Elle explique un choix, donne sa limite et montre qu’elle connaît l’autre méthode. La troisième réponse est fausse, et le jury le sait.
+
+## Ne pas savoir
+
+Cela arrivera. Trois phrases vous sauvent.
+
+- « Je ne connais pas ce chiffre. Je le chercherais dans… »
+- « Je n’ai pas étudié ce point. Mon hypothèse serait…, car… »
+- « Je ne voudrais pas vous dire une bêtise. Je sais en revanche que… »
+
+Inventer est la pire solution. Le jury connaît souvent la réponse : c’est pour cela qu’il pose la question.
+
+## Ne pas être d’accord
+
+« Je comprends votre remarque. Dans les dossiers que j’ai vus, c’était différent : … » On garde son avis si l’on a une **preuve**. On le nuance si le jury en apporte une meilleure. On ne change pas d’avis seulement pour plaire : un juré teste parfois votre solidité.
+
+## Les questions qui piquent
+
+| Question | Ce qu’elle cache | Bonne attitude |
+| « C’est vous qui avez écrit cette page ? » | un doute | l’expliquer avec vos mots, tout de suite |
+| « Ce n’est pas un peu évident ? » | l’envie de vous voir défendre | dire ce qui a surpris |
+| « Vous n’avez rien trouvé d’autre ? » | la curiosité | montrer une piste écartée, et pourquoi |
+
+!exemple [La réponse d’Anouk à « c’est évident »] « Cela me paraît évident aujourd’hui. En juin, tout le cabinet pensait que nos clients manquaient de temps. Deux sur huit seulement l’ont dit. Sept sur huit n’avaient jamais vu l’outil. »
+
+?! Répondez en trois phrases au plus à ces questions sur votre propre rapport, à voix haute, puis par écrit : « Quelle est votre plus grande faiblesse dans ce travail ? » « Si vous aviez un mois de plus ? » « Qu’avez-vous appris sur vous ? »
+> **Exemple de Samira.** « Je suis salariée de l’association, et j’ai parfois défendu mon service au lieu de le regarder. J’ai demandé à une amie extérieure de m’observer une matinée. Elle a vu en deux heures ce que je ne voyais plus. »
+> « Avec un mois de plus, je testerais les fiches avec une personne qui n’a jamais fait de comptabilité. »
+> « J’ai appris que j’écris pour me rassurer. Maintenant, j’écris pour que quelqu’un d’autre puisse agir sans moi. »
+
+= Entretien avec le jury : Partie de l’oral où la commission questionne le candidat.
+= Piste écartée : Solution envisagée puis abandonnée, avec une raison que l’on peut donner.
+
+!retenir L’entretien compte autant que l’exposé, et dure souvent plus longtemps. Écouter, vérifier, répondre, prouver, s’arrêter. Sept familles de questions. On ne sait pas ? On le dit, et l’on montre comment on chercherait.
+
+# Les questions sur le programme et les autres UE | 5
+
+« Votre sujet touche à la TVA », remarque M. Chastel. « Quel est le taux normal ? » Timéo répond : « Dix-sept pour cent. » M. Chastel lève un sourcil. Timéo ajoute aussitôt : « Au Luxembourg, où j’ai fait mon stage. En France, vingt pour cent. » Le sourcil redescend.
+
+L’arrêté le prévoit : le jury peut interroger sur le programme de l’UE 13. Il peut aussi suivre les fils que vous avez vous-même tirés vers d’autres matières.
+
+## Le programme de l’UE 13 en un tableau
+
+| Bloc | Notions à connaître | Module |
+| Recherche d’information | besoin, sources, fiabilité, biais, traçabilité | 2 |
+| Outils | opérateurs, IA et ses limites, collaboration | 2 |
+| Enquête | qualitative, quantitative, éthique | 2 |
+| Veille | types, outils, régularité | 2 |
+| Situation | composantes, objectifs, bruits, verbal et non verbal | 3 |
+| Écrits | CV, candidature, rapport, bibliographie, réseau | 4 |
+| Oral | argumentation, support, temps, soutenance | 5 |
+
+Chaque ligne peut devenir une question. Savez-vous donner, pour chacune, une **définition** et un **exemple de votre stage** ? C’est la meilleure révision possible.
+
+%flux La réponse type à une question de cours : Définir en une phrase > Illustrer par le stage > Nuancer
+
+## Trois questions de cours, trois réponses
+
+!exemple [« Qu’est-ce qu’un biais ? »] « Une déformation qui éloigne de la réalité. Dans mon enquête, le risque était la sélection : je voyais surtout les clients qui venaient au cabinet. J’en ai donc appelé cinq qui ne venaient jamais. »
+
+!exemple [« Qu’est-ce que la veille ? »] « Une surveillance régulière de quelques sources sur un sujet précis. Depuis février, je suis les délais de paiement des communes par une alerte et une lettre d’information. En mai, j’y ai trouvé un chiffre que je vous ai présenté. »
+
+!exemple [« À quoi sert une rétroaction ? »] « À savoir ce que l’autre a compris. Au téléphone, j’ai accepté un "oui" trop rapide. Depuis, je demande : "Par quoi allez-vous commencer ?" »
+
+Définition, stage, leçon. Vingt secondes.
+
+## Les fils vers les autres UE
+
+Reprenez votre rapport avec un surligneur. Chaque mot technique peut provoquer une question. Vérifiez que vous savez le définir et que votre règle est **à jour en juin**.
+
+| Mot du rapport | Question possible | UE |
+| Pénalité | que risque une entreprise qui déclare en retard ? | 4 |
+| Budget de l’association | quelle différence entre budget et trésorerie ? | 6, 11 |
+| Amortissement | pourquoi amortir ? | 9 |
+| Contrat du stagiaire | un stagiaire est-il un salarié ? | 3 |
+| Statut de la société | qui répond des dettes ? | 2 |
+| Plateforme agréée | quel est son rôle ? | 8 |
+
+? Quel est le meilleur moyen d’éviter une question sur un terme que l’on maîtrise mal ?
++ Ne pas l’écrire dans le rapport, ou l’apprendre
+~ L’écrire en plus petit
+~ Changer de sujet si le jury le demande
+> Tout mot écrit est une invitation. Avant le dépôt, supprimez les termes qui ne servent qu’à impressionner.
+
+## Un exemple complet : la facture électronique
+
+Si votre sujet est proche de celui d’Anouk, voici les réponses courtes à connaître, vérifiées fin décembre 2026.
+
+| Question | Réponse |
+| Qui doit pouvoir recevoir ? | toutes les entreprises concernées, depuis le 1er septembre 2026 |
+| Qui doit émettre ? | grandes entreprises et entreprises de taille intermédiaire depuis cette date ; PME et microentreprises à partir du 1er septembre 2027 |
+| Un PDF par courriel suffit-il ? | non, il faut un format structuré |
+| Par où passe-t-elle ? | par une plateforme agréée |
+| Où en est-on ? | début décembre 2026, plus de 86 % des entreprises avaient choisi leur plateforme |
+
+Entre décembre et juin, ces lignes peuvent changer. Votre veille s’en chargera.
+
+!luxembourg [Pour un stage au Luxembourg] Attendez-vous à des questions de **comparaison** : TVA à 17 %, plan comptable normalisé, dépôt des comptes au registre de commerce. Préparez trois différences utiles et trois ressemblances. Un jury aime apprendre quelque chose.
+
+?! Choisissez trois mots techniques de votre rapport. Pour chacun, écrivez une définition en une phrase, un exemple du stage et la question suivante que le jury pourrait poser.
+> **Exemple de Malo.** **Ordonnateur** : la personne qui décide une dépense publique, ici le maire. Exemple : la mairie contrôle et signe la facture. Question suivante : « Et qui paie ? » Réponse : le comptable public, une personne différente.
+> **Goulot d’étranglement** : l’étape la plus lente, qui fixe le rythme. Exemple : la signature, neuf jours. Question suivante : « Que devient le goulot après votre essai ? » Réponse : le paiement, avec sept jours, devient l’étape la plus longue.
+> **Délégation de signature** : autorisation donnée à une personne de signer à la place d’une autre. Exemple : jusqu’à 500 €. Question suivante : « Quel risque ? » Réponse : une erreur non vue, d’où un contrôle de cinq factures par mois.
+
+= Ordonnateur : Dans le secteur public, personne qui décide et ordonne une dépense, sans la payer.
+= Comptable public : Agent de l’État qui vérifie la dépense et la paie.
+
+!retenir Pour chaque notion : une définition, un exemple du stage, une nuance. Chaque mot technique du rapport peut devenir une question. On vérifie en mai que les règles citées sont encore exactes.
+
+# S’entraîner : le programme de trois semaines | 5
+
+« J’ai répété dans ma tête », dit Timéo. « Et comment c’était ? » demande Mme Schmit. « Excellent. » « Dans la tête, c’est toujours excellent. » Elle pousse deux chaises, pose une montre sur la table et dit : « Allez-y. À voix haute. » Dix-neuf minutes plus tard, Timéo a découvert beaucoup de choses.
+
+## Pourquoi la voix haute ?
+
+Dans la tête, on saute les transitions, on ne respire pas, on ne cherche pas ses mots. À voix haute, tout apparaît. On prévoit **six répétitions complètes**, réparties sur trois semaines.
+
+| Répétition | Devant qui ? | On regarde |
+| 1 | seul, avec un chronomètre | la durée |
+| 2 | un téléphone qui filme | la voix, les tics |
+| 3 | une personne bienveillante | la clarté |
+| 4 | quelqu’un qui ne connaît rien au sujet | les mots obscurs |
+| 5 | votre tuteur ou un professionnel | le fond |
+| 6 | deux personnes qui jouent le jury, une heure | les questions |
+
+La sixième est la plus utile. Demandez à vos deux jurés de lire votre rapport et de préparer dix questions, dont trois désagréables.
+
+## Le programme
+
+| Semaine | Travail |
+| S−3 | relire le rapport, choisir trois idées, préparer dix diapositives, répétition 1 |
+| S−2 | répétitions 2 et 3, vingt et une fiches de réponses, mise à jour des chiffres |
+| S−1 | répétitions 4, 5 et 6, dernières corrections le mercredi |
+| La veille | début et fin, sac, repos |
+
+%flux Trois semaines : Choisir > Répéter seul > Répéter devant quelqu’un > Jurés pour de faux > Repos
+
+Arrêtez de modifier les diapositives trois jours avant. Une diapositive changée la veille est une diapositive que l’on découvre avec le jury.
+
+? Il reste deux jours. Votre ami vous propose un nouveau plan « bien meilleur ». Que faites-vous ?
++ Je garde mon plan et je note l’idée pour une réponse
+~ Je recommence tout
+~ Je présente les deux plans
+> Un plan moyen bien maîtrisé vaut mieux qu’un plan brillant répété une seule fois.
+
+## Se regarder sans se détester
+
+Se filmer est désagréable pour tout le monde. Regardez trois fois.
+
+1. **Sans le son** : le corps, les mains, le regard.
+2. **Sans l’image** : la vitesse, les silences, les tics.
+3. **Avec les deux** : une seule question, « ai-je envie d’écouter cette personne ? ».
+
+Notez **une** chose à garder et **une** chose à changer. Pas douze.
+
+## La grille du faux jury
+
+| Critère | Note |
+| L’ouverture donne envie d’écouter | … / 5 |
+| La question est claire | … / 5 |
+| La situation de communication est analysée | … / 5 |
+| Les trois idées sont prouvées | … / 5 |
+| Le temps est respecté | … / 5 |
+| La voix et le regard portent | … / 5 |
+| Les réponses sont directes | … / 5 |
+| Les limites sont reconnues | … / 5 |
+
+Huit critères sur 5 font 40 points. En dessous de 24, refaites une répétition complète. Cette grille est un outil d’entraînement, pas le barème officiel.
+
+## Soutenir assis, debout, à distance
+
+Lisez votre convocation. La plupart des oraux se passent dans une salle, devant deux personnes, parfois sans projecteur. Préparez-vous à parler **sans diapositives**, avec deux feuilles imprimées pour chaque juré. Si vous en êtes capable, tout le reste sera facile.
+
+!scene [Le faux jury] Éléonore joue Mme Aubrac, Basile joue M. Chastel. Mme Pivoine garde le temps. À la question « Et si le client refuse ? », Anouk hésite. Une voix répond du fond de la salle : « Avant le 15 ! » Le faux jury suspend la séance pour cause de fou rire.
+
+?! Organisez votre propre faux jury : deux noms, une date, trois questions désagréables que vous redoutez, et votre première phrase de réponse à chacune.
+> **Exemple de Timéo.** Jurés : Mme Schmit et mon cousin, professeur de sport. Date : mercredi 26 mai, 18 h.
+> « Trois dossiers, est-ce sérieux ? » Réponse : « C’est un essai, pas une preuve, et voici pourquoi j’ai choisi ces trois-là. »
+> « Pourquoi le client accepterait-il un contrôle de plus ? » Réponse : « Parce que ces quinze minutes lui évitent deux heures en janvier. »
+> « Que connaissez-vous des règles françaises sur ce point ? » Réponse : « Deux différences utiles, que voici. »
+> Le cousin a posé la meilleure question : « C’est quoi, un frais ? »
+
+= Répétition générale : Entraînement complet dans les conditions du jour de l’épreuve.
+
+!retenir Six répétitions à voix haute, la dernière devant deux faux jurés pendant une heure. On garde une chose, on en change une. Plus aucune modification trois jours avant. On sait parler sans diapositives.
+# Se noter avant le jury | 6
+
+Basile tend à Anouk un stylo rouge. « Mets-toi une note. » « À mon propre rapport ? » « Tu seras plus sévère que le jury, et beaucoup plus utile. » Anouk se donne 11. Elle corrige trois points et recommence : 14. Basile, qui n’aime pas les compliments, dit : « Voilà. »
+
+## Ce que les jurys répètent
+
+Les rapports nationaux de 2024, 2025 et 2026 disent à peu près la même chose. Voici l’essentiel, avec nos mots.
+
+| Ils regrettent | Ils apprécient |
+| un récit de stage | une question et une réponse |
+| des limites de pages ignorées | une maquette respectée |
+| l’absence de bibliographie | des sources citées et utilisées |
+| des fautes, une mise en page négligée | un document soigné |
+| des notions employées sans être comprises | des concepts définis et appliqués |
+| un exposé qui répète le rapport | un sujet actualisé en juin |
+| un texte lu | une personne qui parle |
+
+La **grille officielle** change avec la session 2027. Cherchez-la sur le site du SIEC avant de déposer. La grille ci-dessous est un outil d’entraînement, bâti sur le programme et sur ces remarques.
+
+## La grille du rapport
+
+| Critère | Points | Vous |
+| Maquette, pages, attestation, annexe 1 | 2 | … |
+| Organisation et missions utiles au sujet | 2 | … |
+| Situation analysée avec la grille | 4 | … |
+| Question claire, plan qui répond | 3 | … |
+| Preuves : terrain, chiffres, auteurs | 3 | … |
+| Notions du DCG bien employées | 2 | … |
+| Propositions chiffrées, limites | 2 | … |
+| Langue, mise en page, sources | 2 | … |
+| **Total** | **20** | … |
+
+%barres Ce que pèse chaque bloc dans cette grille d’entraînement : Forme et dossier 4 points > Organisation 2 points > Communication 4 points > Sujet 10 points
+
+## Comment l’utiliser
+
+1. Notez-vous seul, un jour où vous n’avez pas écrit.
+2. Demandez à deux lecteurs de remplir la même grille sans voir la vôtre.
+3. Regardez les **écarts**. Un critère noté 3 par vous et 1 par les deux autres cache un passage que vous seul comprenez.
+4. Corrigez d’abord ce qui rapporte le plus pour le moins d’effort.
+
+| Correction | Temps | Gain possible |
+| Ajouter une bibliographie propre | 1 heure | 1 point |
+| Donner une source et un titre à chaque figure | 1 heure | 0,5 point |
+| Réécrire le bilan de la partie 2 | 2 heures | 1 à 2 points |
+| Transformer les titres muets | 30 minutes | 0,5 point |
+| Changer de sujet | trois semaines | à éviter |
+
+? Il vous reste cinq heures avant le dépôt. Votre partie 2 raconte sans analyser. Que faites-vous d’abord ?
++ Je réécris les bruits et le bilan, en reliant chaque fait à un effet
+~ Je change la police de caractères
+~ J’ajoute quatre pages à l’histoire de l’entreprise
+> La partie 2 est propre à cette matière. Deux heures de réécriture peuvent la transformer. La police attendra.
+
+## Le test de la page au hasard
+
+Ouvrez votre rapport au hasard, dix fois. À chaque page, posez trois questions : **Quelle idée ? Quelle preuve ? Quel lien avec la question ?** Si une page ne répond à aucune, elle est de trop. Si elle répond à deux, elle est réparable. Le jury fera exactement ce test, pendant que vous parlerez.
+
+## La note du doute
+
+Notez aussi votre **confiance** page par page, de 1 à 3. Les pages à 1 sont celles où vous espérez que personne ne posera de question. C’est là qu’il faut travailler, ou couper.
+
+!scene [La page 17] « Pourquoi cette page a-t-elle un coin plié ? » demande Basile. « Parce que je ne la comprends pas très bien. » « Tu l’as écrite. » « Oui. Un dimanche. » Ils la relisent ensemble. Elle contient trois mots savants et aucune idée. Le lundi, le rapport fait trente-huit pages au lieu de trente-neuf. Il est meilleur.
+
+?! Un ami vous confie son rapport : 38 pages, plan clair, bonnes propositions, aucune source, partie 2 de deux pages sans bilan, quinze fautes sur trois pages. Notez-le avec la grille et donnez trois conseils, du plus urgent au moins urgent.
+> **Note indicative.** Dossier 2 ; organisation 2 ; situation 1,5 ; plan 3 ; preuves 1 ; notions 1 ; propositions 2 ; langue 0. Total : **12,5 sur 20**.
+> **Conseil 1.** Ajoute le bilan de la partie 2 : le but est-il atteint, pourquoi, que ferais-tu autrement ?
+> **Conseil 2.** Retrouve tes sources et cite-les. Sans elles, on peut croire à un plagiat.
+> **Conseil 3.** Fais relire les fautes par quelqu’un d’autre, trois pages par jour.
+
+= Auto-évaluation : Fait de juger son propre travail avec des critères écrits.
+
+!retenir Une grille, trois lecteurs, on regarde les écarts. On corrige d’abord ce qui rapporte le plus. Dix pages au hasard : quelle idée, quelle preuve, quel lien ? Une page que l’on ne comprend pas sort du rapport.
+
+# Six cas : le stage et le sujet | 6
+
+Voici dix-huit cas courts, répartis en trois chapitres. Chacun tient en quelques lignes, comme dans la vie. Cachez le corrigé avec la main, écrivez votre réponse, puis comparez. Une réponse différente peut être bonne si vous savez dire **pourquoi**.
+
+## Cas 1. Le tuteur fantôme
+
+Lina est en stage depuis trois semaines. Son tuteur voyage. Elle classe des dossiers et n’ose rien dire.
+
+?! Que doit faire Lina, dans quel ordre ? Écrivez aussi la première phrase de son message.
+> 1. Préparer une liste : ce qu’elle a fait, ce qu’elle pourrait faire, ce que demande l’épreuve.
+> 2. Demander un rendez-vous de quinze minutes, même au téléphone, avec une date.
+> 3. Proposer une seconde personne comme relais au quotidien.
+> 4. Sans réponse après une semaine, prévenir l’enseignant référent, dont le nom est dans la convention.
+> **Première phrase** : « Bonjour, j’ai terminé le classement des 200 dossiers et j’aimerais préparer avec vous les cinq semaines qui viennent : pouvez-vous m’accorder quinze minutes d’ici jeudi ? »
+> Elle annonce un résultat, puis une demande. Aucun reproche.
+
+## Cas 2. Les deux stages de quatre semaines
+
+Yanis a fait quatre semaines dans une association en juillet et quatre semaines dans un cabinet en octobre. Il pense que tout va bien : quatre et quatre font huit.
+
+?! Que lui conseillez-vous ?
+> Le calcul est juste, mais l’épreuve parle d’**un** stage d’au moins huit semaines. Rien ne garantit que deux périodes, chez deux employeurs, soient acceptées.
+> Il doit écrire **avant l’inscription** au service des examens, décrire sa situation et garder la réponse écrite.
+> En attendant, il prépare une attestation pour chaque lieu et cherche une solution de repli, par exemple prolonger le stage au cabinet.
+> Une question posée en octobre coûte un courriel. Posée en mars, elle coûte une session.
+
+## Cas 3. Le sujet trop grand
+
+Sarah veut traiter « L’intelligence artificielle dans la comptabilité mondiale ». Elle est en stage dans un salon de coiffure qui utilise depuis peu un outil de lecture automatique des tickets.
+
+?! Resserrez son sujet avec l’entonnoir, puis proposez une question et l’UE concernée.
+> **Domaine** : l’automatisation. **Thème** : la lecture automatique des tickets. **Constat** : sur un mois, l’outil a mal lu une partie des tickets, qu’elle peut compter.
+> **Question** : « Dans quelle mesure la lecture automatique des tickets fait-elle gagner du temps à un petit commerce ? »
+> **UE** : 8, systèmes d’information, et 11, contrôle de gestion.
+> « Dans quelle mesure » est bien choisi : la réponse sera nuancée. Il faudra compter le temps gagné **et** le temps de correction.
+
+## Cas 4. Le chiffre secret
+
+Karl étudie les marges d’un fabricant de meubles. Son tuteur refuse que le moindre montant apparaisse.
+
+?! Trouvez trois façons honnêtes de garder le sujet.
+> **Transformer** : multiplier tous les montants par un même coefficient et l’écrire sous chaque tableau.
+> **Passer en proportions** : « La matière première représente 41 % du prix », sans donner de prix.
+> **Utiliser un indice** : 100 pour la première année, puis 108, puis 97.
+> Dans les trois cas, le tuteur relit les pages et donne son accord par écrit.
+> Si même les proportions sont secrètes, Karl change d’angle : la méthode de calcul, plutôt que ses résultats.
+
+## Cas 5. Le salarié qui sait tout
+
+Nadia est comptable depuis huit ans dans une clinique vétérinaire. Son brouillon commence par : « Comme chacun sait, la clôture se fait en trois passes. »
+
+?! Relevez le problème et proposez deux gestes pour y remédier.
+> **Problème** : elle écrit pour ses collègues. « Comme chacun sait » ferme la porte au lecteur, et « trois passes » est un mot de la maison.
+> **Geste 1** : faire lire deux pages à quelqu’un d’extérieur, avec la consigne de souligner chaque mot inconnu.
+> **Geste 2** : poser à chaque habitude la question « Depuis quand, et pourquoi ? ». La réponse contient souvent le sujet du rapport.
+
+## Cas 6. L’offre trop belle
+
+Un site propose à Rémi un rapport de stage « déjà validé par le jury », pour 90 €. Il lui reste trois semaines.
+
+?! Donnez trois raisons de refuser, puis un plan pour ces trois semaines.
+> **Raisons** : c’est une fraude, qui peut entraîner l’annulation de l’épreuve et davantage ; il devra défendre pendant une heure un texte qu’il n’a pas écrit ; un rapport ancien suit une maquette qui n’existe plus.
+> **Semaine 1** : question, plan validé par le tuteur, partie 2 rédigée.
+> **Semaine 2** : partie 1 et la moitié de la partie 3, quatre pages par soir.
+> **Semaine 3** : fin de la partie 3, bibliographie, relecture par deux personnes, annexe 1, dépôt deux jours avant la fin.
+> Un rapport modeste et personnel obtient souvent la moyenne. Un rapport acheté n’a que de mauvaises fins.
+
+? Quel est le point commun entre les cas 2, 4 et 6 ?
++ Une question posée tôt, et par écrit, évite un gros ennui
+~ Ils parlent tous d’argent
+~ Il n’y a pas de solution
+> Service des examens, tuteur, planning : dans les trois cas, le problème devient petit s’il est traité en automne.
+
+!retenir Un tuteur absent se relance avec un résultat et une date. Un doute sur la règle se lève par écrit, avant l’inscription. Un sujet se resserre. Un chiffre secret se transforme. Un rapport ne s’achète pas.
+
+# Six cas : l’information et l’enquête | 6
+
+Cordialement a passé l’après-midi à répéter une information fausse, entendue à la radio. Le soir, trois personnes du cabinet la croyaient vraie. Personne ne se souvenait d’où elle venait. Ces six cas parlent de la même chose, avec des humains.
+
+## Cas 7. Le chiffre qui voyage
+
+Dans quatre articles, Paul lit : « 80 % des petites entreprises ferment à cause d’un problème de trésorerie. » Aucun article ne donne d’origine.
+
+?! Que fait Paul ? Que peut-il écrire s’il ne trouve rien ?
+> Il cherche la phrase exacte entre guillemets, trie par date et remonte au plus ancien. Il regarde si une enquête existe derrière, avec un auteur et une méthode.
+> Il cherche ensuite chez un vrai producteur de chiffres, comme la Banque de France, qui publie des données sur les défaillances d’entreprises.
+> **S’il ne trouve rien** : « Un chiffre de 80 % circule dans la presse, sans que son origine soit indiquée. Nous ne l’utiliserons pas. » Cette phrase montre plus de sérieux que le chiffre lui-même.
+
+## Cas 8. Les amis serviables
+
+Clara envoie son questionnaire à trente amis étudiants. Son sujet : les habitudes de paiement des artisans. Elle obtient trente réponses en deux heures.
+
+?! Que valent ces réponses ? Que peut-elle en sauver ?
+> Pour son sujet, rien : ses amis ne sont pas artisans. C’est un biais de **sélection** complet.
+> Elle peut sauver le **test** du questionnaire : les questions étaient-elles claires, combien de temps fallait-il ?
+> Elle recommence avec dix artisans, par téléphone ou en boutique, aux heures creuses. Dix vraies réponses valent mieux que trente fausses.
+
+## Cas 9. Le client qui raconte trop
+
+Pendant un entretien sur les factures, une cliente parle à Anouk de la maladie de son mari et de ses dettes.
+
+?! Que fait Anouk pendant l’entretien ? Et dans ses notes ?
+> **Pendant** : elle écoute avec respect, pose son stylo et dit une phrase simple : « Je suis désolée, cela doit être difficile. » Elle laisse un silence, puis demande si la cliente préfère continuer ou reporter.
+> **Dans ses notes** : rien sur la maladie, qui est une donnée sensible et ne sert pas l’étude. Elle peut noter : « année difficile, retards liés à la situation personnelle ».
+> **Après** : avec l’accord de la cliente, elle prévient Basile qu’un aménagement serait utile. Elle ne raconte rien d’autre.
+
+## Cas 10. La réponse parfaite de la machine
+
+Julien demande à une IA : « Pourquoi les mairies paient-elles en retard ? » Il obtient cinq causes claires et bien écrites. Il veut en faire sa partie 2.
+
+?! Comment peut-il utiliser cette réponse sans frauder et sans se tromper ?
+> Il traite les cinq causes comme des **hypothèses** à vérifier dans sa mairie, avec des données et des entretiens.
+> Il garde celles qu’il a observées, écarte les autres et ajoute celle que la machine ignorait : le parapheur oublié dans une voiture.
+> Il écrit avec ses mots, cite ses vraies sources et déclare l’usage dans l’annexe 1 : recherche d’idées, date, pages concernées.
+> La partie 2 devient la sienne, et elle est plus vraie.
+
+## Cas 11. Les deux courbes
+
+Dans un club de sport, les ventes de boissons et les blessures augmentent en même temps. Un responsable propose d’interdire les boissons.
+
+?! Expliquez l’erreur et trouvez une cause plus probable.
+> C’est la confusion entre **lien** et **cause**. Deux faits qui montent ensemble peuvent dépendre d’un troisième.
+> Ici, la cause probable est le **nombre de participants**, ou l’arrivée de l’été : plus de monde boit, plus de monde se blesse.
+> Vérification : calculer les blessures **pour cent participants**. Si ce chiffre est stable, les boissons sont innocentes.
+
+## Cas 12. Le partage malheureux
+
+Une équipe de stagiaires met dans un espace en ligne ouvert à tous un tableau avec 60 noms de clients, leurs téléphones et leurs retards. On s’en aperçoit deux jours après.
+
+?! Que faut-il faire tout de suite ? Et pour l’avenir ?
+> **Tout de suite** : fermer l’accès, prévenir le responsable, noter la date, la durée et les données concernées. L’organisme décidera s’il doit prévenir l’autorité de protection des données, dans les 72 heures, et les personnes.
+> **Ne pas** : effacer en silence en espérant que personne n’a vu.
+> **Pour l’avenir** : aucun nom dans les fichiers d’étude, un accès donné à des personnes nommées, et la liste des correspondances conservée par le cabinet.
+
+%flux Le réflexe après une erreur de données : Fermer > Prévenir > Noter > Évaluer > Informer > Corriger la règle
+
+? Dans quel cas la bonne solution est-elle de jeter des réponses déjà obtenues ?
++ Le cas 8, car les personnes interrogées ne correspondent pas au sujet
+~ Le cas 10
+~ Le cas 11
+> Jeter fait mal. Garder ferait plus mal encore, devant le jury.
+
+!retenir Un chiffre sans origine ne s’utilise pas. Des réponses hors sujet se jettent. Une donnée sensible ne se note pas. Une IA donne des hypothèses. Deux courbes parallèles ne prouvent rien. Une erreur de données se signale vite.
+
+# Six cas : écrire et parler | 6
+
+Mme Pivoine garde dans un tiroir une collection secrète : les plus beaux messages reçus par le cabinet en vingt ans. Le plus ancien dit seulement : « Suite à votre lettre, non. » Les six derniers cas auraient pu y entrer.
+
+## Cas 13. Le courriel de trop haut
+
+Un collaborateur écrit à une cliente âgée : « Comme je vous l’ai déjà expliqué à deux reprises, votre dossier est incomplet. Merci de faire le nécessaire. »
+
+?! Relevez trois bruits et réécrivez le message en 60 mots au plus.
+> **Bruits** : « déjà expliqué à deux reprises » humilie, bruit d’**émetteur** ; « incomplet » ne dit pas ce qui manque, bruit de **message** ; « le nécessaire » laisse deviner.
+> **Modèle.** Bonjour Madame Roux, il nous manque deux papiers pour terminer votre dossier : l’attestation de la mutuelle et le relevé de la banque du mois de mai. Pouvez-vous les déposer à l’accueil avant vendredi ? Mme Pivoine fera les copies avec vous. Si vous préférez, je peux passer jeudi matin. Bonne journée, Claire Morin, cabinet Boussole
+> Ce modèle fait 56 mots.
+
+## Cas 14. Le trou dans le CV
+
+Victor a arrêté ses études pendant quatorze mois. Son CV saute de 2023 à 2025. Un recruteur le remarque.
+
+?! Que met-il sur le CV ? Que dit-il à l’oral, en trois phrases ?
+> **CV** : « 2023 à 2025 : interruption d’études, aide à l’entreprise familiale ». Une ligne vraie, simple.
+> **Oral** : « J’ai arrêté mes études quatorze mois pour aider mes parents, dont la boutique traversait une période difficile. J’y ai appris à lire un relevé de banque avant de savoir ce qu’était un bilan. J’ai repris en 2025 avec un but plus clair. »
+> Un trou expliqué devient une histoire. Un trou caché devient un doute.
+
+## Cas 15. Les soixante diapositives
+
+Emma prépare soixante diapositives pour quinze minutes, « au cas où ». Elle les lit.
+
+?! Calculez le temps par diapositive et proposez une méthode pour en garder dix.
+> 15 × 60 = 900 secondes, divisées par 60 diapositives : **15 secondes** chacune. Impossible à lire, impossible à dire.
+> **Méthode** : écrire les trois idées sur trois feuilles. Sous chacune, garder les deux diapositives qui la **prouvent** le mieux. Ajouter le titre, le stage, la situation et la conclusion : 3 × 2 + 4 = 10.
+> Les cinquante autres vont dans un fichier de réserve. Trois serviront peut-être pendant les questions.
+
+## Cas 16. Le juré silencieux
+
+Pendant l’exposé d’Hamid, un juré regarde par la fenêtre. Hamid s’inquiète, accélère et oublie sa conclusion.
+
+?! Qu’aurait-il pu faire ? Donnez deux solutions, une avant et une pendant.
+> **Avant** : préparer une conclusion sue par cœur et un repère de temps à la douzième minute. Quoi qu’il arrive, elle sera dite.
+> **Pendant** : ralentir, marquer un silence, regarder l’autre juré, puis poser une phrase forte. Un silence ramène souvent les regards mieux que la vitesse.
+> On ne sait pas pourquoi quelqu’un regarde par la fenêtre. Il réfléchit peut-être à la question qu’il va poser.
+
+## Cas 17. La question incomprise
+
+Le jury demande à Jeanne : « Quelle est la portée de votre travail ? » Elle pense à la longueur et répond : « Trente-neuf pages. »
+
+?! Comment éviter ce malentendu ? Quelle réponse attendait-on ?
+> Elle vérifie : « Par portée, voulez-vous dire ce que mon travail permet de conclure au-delà de mon stage ? »
+> **Réponse attendue** : « Mes résultats valent pour une petite association avec un seul comptable. La méthode des fiches peut servir ailleurs. Les délais mesurés, eux, dépendent de notre organisation. »
+> Vérifier une question ne coûte rien. Le jury y voit de la rigueur.
+
+## Cas 18. La panne
+
+Le projecteur s’éteint à la troisième diapositive de Timéo.
+
+?! Écrivez ce qu’il dit et ce qu’il fait dans la minute qui suit.
+> Il dit : « Je vous propose de continuer avec la version imprimée. » Il distribue deux exemplaires.
+> Il reprend sa dernière idée : « Nous en étions aux 46 corrections. Vous les voyez page 3. »
+> Il ne touche plus au projecteur et ne s’excuse pas trois fois.
+> À la fin, l’un des jurés dira : « Finalement, c’était plus agréable sur papier. »
+
+? Dans ces six cas, quel geste revient le plus souvent ?
++ Préparer à l’avance une solution simple
+~ Parler plus vite
+~ S’excuser longuement
+> Une conclusion sue par cœur, dix diapositives, une version imprimée, une phrase pour vérifier une question. Le calme est surtout une affaire de préparation.
+
+!retenir On dit ce qui manque, sans reproche. Un trou s’explique en une ligne. Dix diapositives, pas soixante. On vérifie une question floue. Une panne se règle avec du papier et une phrase.
+# Le rapport d’Anouk : l’entrée en matière | 6
+
+Voici de larges extraits de la partie 3 du rapport d’Anouk, sur trois chapitres. Vous connaissez déjà sa partie 2. Lisez d’abord le texte, puis les remarques. Ce rapport est un exemple d’entraînement, pas un modèle à recopier : votre terrain vous donnera mieux.
+
+## L’introduction
+
+!exemple [Page 11] Le 22 juillet 2026, un artisan a posé une boîte à chaussures sur le comptoir du cabinet. Elle contenait 212 factures, dont 31 sans date.
+! Six semaines plus tard, le 1er septembre, les entreprises devaient être capables de recevoir des factures électroniques. À partir du 1er septembre 2027, les plus petites devront aussi en émettre. Une facture électronique n’est pas un document envoyé par courriel : c’est un fichier au format structuré, transmis par une plateforme agréée.
+! Entre la boîte et la loi, il y a une habitude. Pendant dix semaines, au cabinet Boussole, j’ai observé comment de petites entreprises envoient leurs factures, et pourquoi beaucoup préfèrent le papier. J’ai d’abord cru à un manque de temps. Je me trompais.
+! Comment un cabinet peut-il rendre la facture électronique utile, et pas seulement obligatoire, à ses plus petits clients ?
+! Nous verrons d’abord comment cette obligation est vécue comme une corvée. Nous chercherons ensuite l’obstacle réel, qui est la première fois. Nous montrerons enfin qu’un rendez-vous de vingt minutes peut changer l’habitude, à quel prix et dans quelles limites.
+
+| Élément | Où ? |
+| Un fait qui accroche | la boîte |
+| La règle, définie en deux lignes | deuxième paragraphe |
+| Un signe de recul | « Je me trompais » |
+| La question, mot pour mot | seule sur sa ligne |
+| Un plan parlant | trois phrases |
+
+? Quel est l’intérêt de la phrase « Je me trompais » ?
++ Elle annonce une découverte et montre que l’autrice a changé d’avis
+~ Elle s’excuse auprès du jury
+~ Elle rallonge le texte
+> Le lecteur se demande aussitôt : en quoi se trompait-elle ? Il tourne la page.
+
+## Extrait de la partie 1 : ce que coûte le papier
+
+!exemple [Page 15] **1.3 Un coût que personne ne voit**
+! Sur 140 clients, 40 envoient toutes leurs factures en papier. Ce chiffre n’inquiétait personne, car il ne figurait dans aucun tableau de bord.
+! J’ai mesuré le temps passé sur dix dossiers papier et sur dix dossiers comparables reçus en ligne, pendant le mois de juin. Un dossier papier demande en moyenne 25 minutes de plus : tri, lecture, saisie, classement. Pour quarante dossiers, cela représente 1 000 minutes, soit 16 heures et 40 minutes par mois.
+! On parle en contrôle de gestion de coût caché : une dépense réelle, absente des comptes. Ici, elle équivaut à plus de deux journées de travail chaque mois, sans que le client en tire le moindre avantage.
+! Ce résultat a une limite. Les dix dossiers ont été choisis par mon tuteur comme « ordinaires ». Des dossiers plus lourds donneraient sans doute un écart plus grand.
+
+%barres Temps mensuel pour un dossier : Reçu en ligne 35 minutes > Reçu en papier 60 minutes
+
+## Ce que Basile a écrit dans la marge
+
+| Phrase | Remarque |
+| « Ce chiffre n’inquiétait personne » | bien vu, et sans reproche |
+| « j’ai mesuré » | parfait : qui, quoi, quand, combien |
+| « coût caché » | notion définie et appliquée en deux phrases |
+| « a une limite » | tu devances la question du jury |
+
+## La transition
+
+!exemple [Page 18] L’obligation arrive donc dans des entreprises qui vivent très bien avec leur boîte, et dans un cabinet qui paie cette habitude sans le savoir. Expliquer la loi une fois de plus ne changera rien : tous les clients interrogés la connaissent déjà. Il faut comprendre ce qui les arrête.
+
+Deux phrases ferment la partie. La troisième ouvre la suivante. Notez le « donc ».
+
+?! Écrivez le paragraphe « coût caché » pour un autre sujet : dans une école de musique, 60 familles paient en espèces ; chaque paiement demande 7 minutes de comptage et de reçu, chaque mois. Donnez le calcul, la notion, l’effet et une limite.
+> « Soixante familles règlent leur cotisation en espèces. Chaque paiement demande sept minutes, entre le comptage et le reçu, soit 420 minutes ou sept heures par mois. Ce temps n’apparaît dans aucun compte : c’est un coût caché. Il occupe presque une journée du secrétariat, au moment où les parents appellent le plus. La mesure porte sur vingt paiements d’octobre ; elle mériterait d’être refaite en janvier, mois plus calme. »
+> Vérifions : 60 × 7 = 420, et 420 ÷ 60 = 7 heures.
+
+!retenir Un fait, une règle définie en deux lignes, un signe de recul, la question seule sur sa ligne, un plan parlant. Une mesure se décrit : quoi, combien, quand, comment, avec sa limite.
+
+# Le rapport d’Anouk : trouver la cause | 6
+
+La deuxième partie est le cœur d’un rapport. On y passe de « que se passe-t-il ? » à « pourquoi ? ». C’est aussi l’endroit où l’on se perd le plus facilement. Anouk a gardé trois causes, une par sous-partie, de la plus fréquente à la plus cachée.
+
+## L’enquête présentée au lecteur
+
+!exemple [Page 19] **2.1 Ce que douze clients nous ont dit**
+! J’ai mené douze entretiens en juillet 2026, d’une durée moyenne de trente minutes. Huit personnes envoient leurs factures en papier, quatre utilisent la plateforme du cabinet. Sept entretiens ont eu lieu au cabinet ou chez le client ; cinq se sont faits par téléphone, avec des clients qui ne viennent jamais. Le guide figure en annexe 2, les réponses anonymes en annexe 3.
+! Je n’ai pas cherché un échantillon représentatif : douze personnes ne peuvent pas parler pour cent quarante. J’ai cherché des raisons.
+
+En huit lignes, tout y est : combien, quand, comment, qui, et ce que l’on ne peut pas conclure. Le jury n’a plus à le demander.
+
+## La première cause
+
+!exemple [Page 20] **2.2 On ne refuse pas l’outil, on ne l’a jamais vu**
+! Le cabinet pensait que ses clients manquaient de temps. Deux sur huit seulement l’ont dit. En revanche, sept sur huit n’avaient jamais assisté à une démonstration.
+! La plateforme avait pourtant été présentée. Un courriel de deux pages, avec un lien vers une vidéo, avait été envoyé à tous en janvier. Quand je leur en ai parlé, trois clients se rappelaient l’avoir reçu et aucun ne l’avait lu en entier.
+! Le cabinet avait donc **informé**, sans **communiquer** : aucun retour n’avait été prévu. La différence paraît mince. Elle explique six mois d’attente.
+
+? Comment Anouk relie-t-elle ce fait au programme de l’UE 13 ?
++ Par la différence entre informer et communiquer, et l’absence de rétroaction
+~ Par une citation savante
+~ Elle ne le fait pas
+> Une notion, une phrase, une conséquence. Elle n’écrit pas « selon la théorie de la communication ». Elle s’en sert.
+
+## La cause cachée
+
+!exemple [Page 23] **2.4 La peur de perdre**
+! La troisième raison n’est apparue qu’à la fin des entretiens, souvent la main sur la porte. « Mon papier, je sais où il est. Votre écran, je ne sais pas où il met les choses », m’a dit un artisan. Quatre autres clients ont parlé de perte, d’erreur ou de « bêtise irréparable ».
+! Cette crainte n’est pas absurde. Une facture perdue, c’est une TVA que l’on ne récupère pas, une garantie qui disparaît. Le papier rassure parce qu’il se voit.
+! Notre outil envoie pourtant un accusé de réception. Personne ne le leur avait montré. L’information la plus rassurante était écrite en gris, en bas de l’écran, en petits caractères.
+! En management, on parle de résistance au changement. Le mot peut tromper : il fait croire à de la mauvaise volonté. Nos entretiens montrent plutôt une prudence raisonnable, à laquelle personne n’avait répondu.
+
+Ce passage contient tout ce qu’un jury espère : une phrase entendue, un nombre, une explication qui respecte la personne, une notion du cours **discutée** et non récitée.
+
+%barres Obstacles cités par les huit clients en papier : Aucune démonstration 7 fois > Peur de se tromper ou de perdre 5 fois > Mots difficiles 4 fois > Manque de temps 2 fois
+
+## Discuter une notion
+
+| Réciter | Discuter |
+| « La résistance au changement est le refus d’une nouveauté. » | « Le mot fait croire à de la mauvaise volonté. Nos entretiens montrent plutôt… » |
+
+Discuter ne veut pas dire contredire. C’est dire dans quel cas une idée marche, et dans quel cas elle éclaire mal.
+
+?! Voici un fait : dans une bibliothèque, les bornes de prêt automatiques restent vides, alors que la file s’allonge au comptoir. Écrivez un paragraphe de cinq phrases : le fait, une croyance à vérifier, deux raisons possibles, comment vous les départageriez.
+> « Les trois bornes de prêt restent libres, alors que huit personnes attendent au comptoir. L’équipe pense que le public n’aime pas les machines. Deux autres raisons sont possibles : les bornes sont placées derrière l’escalier et ne se voient pas, ou les lecteurs viennent surtout pour parler. J’interrogerais dix personnes dans la file avec une seule question ouverte : "Pourquoi avez-vous choisi cette file ?" Si la plupart répondent qu’elles n’ont pas vu les bornes, un panneau suffira. »
+
+!retenir On présente son enquête en quelques lignes, avec sa limite. Une cause par sous-partie, avec un nombre et une phrase entendue. Une notion du cours se discute. On respecte les personnes que l’on décrit.
+
+# Le rapport d’Anouk : proposer et conclure | 6
+
+« Il faudrait mieux accompagner les clients. » C’était la première version de la troisième partie, en entier. Basile avait dessiné un point d’interrogation de la taille d’une assiette. La version finale fait dix pages. Elle tient en trois mots : essayer, compter, douter.
+
+## L’essai
+
+!exemple [Page 27] **3.1 Vingt minutes, un premier envoi**
+! Si l’obstacle est la première fois, le cabinet peut la faire avec son client. J’ai proposé un rendez-vous de vingt minutes, chez lui, sur son propre téléphone. Le déroulé tient en quatre temps : une facture réelle, une photo, un envoi, puis la lecture de l’accusé de réception. Le client tient l’appareil. Je ne touche à rien.
+! Quatre clients volontaires ont accepté, entre le 27 et le 31 juillet. Un mois plus tard, trois déposent toutes leurs factures sans aide. Le quatrième envoie des photos, irrégulièrement, et apporte le reste.
+! La phrase la plus utile n’a pas été la mienne. Devant l’accusé de réception, une commerçante a dit : « Ah, il me dit merci. Donc il l’a. » Depuis, nous montrons cet écran en premier.
+
+## Le calcul
+
+| Élément | Calcul | Résultat |
+| Temps investi, une fois | 40 clients × 20 minutes | 13 h 20 |
+| Temps gagné par dossier et par mois | mesure sur dix dossiers | 25 minutes |
+| Clients qui changent, hypothèse | 3 sur 4 | 30 clients |
+| Temps gagné par mois | 30 × 25 minutes | 12 h 30 |
+| Temps gagné si 1 client sur 2 change | 20 × 25 minutes | 8 h 20 |
+
+!exemple [Page 31] Avec l’hypothèse issue de notre essai, l’investissement est récupéré en un peu plus d’un mois. Avec une hypothèse plus prudente, un client sur deux, il l’est en moins de deux mois. Le trajet n’est pas compté : dans notre cas, les clients sont à moins de quinze kilomètres, et les rendez-vous peuvent se grouper.
+
+Anouk donne **deux hypothèses**. Elle signale ce qui manque : le trajet. Un expert-comptable dans le jury aurait trouvé cet oubli en dix secondes.
+
+? Pourquoi présenter aussi l’hypothèse « un client sur deux » ?
++ Pour montrer que la proposition reste valable même si l’essai était trop favorable
+~ Pour remplir le tableau
+~ Parce que la première est fausse
+> Une proposition qui résiste à une hypothèse prudente est solide. On appelle cela tester la sensibilité d’un résultat.
+
+## Rendre l’outil utile, vraiment
+
+!exemple [Page 32] **3.3 De l’obligation au service**
+! Un client qui envoie ses factures chaque semaine donne au cabinet une image récente de son activité. Le cabinet peut alors lui rendre quelque chose : un message, le 5 de chaque mois, avec trois chiffres. Ce que l’on vous doit, ce que vous devez, ce qu’il y a en banque.
+! Nous l’avons essayé avec deux clients. L’un d’eux a rappelé le jour même : une facture de 1 900 € n’avait jamais été réglée par un garage voisin. « Pour une fois, c’est votre papier qui me rapporte », a-t-il dit.
+! C’est la réponse à notre question. L’obligation devient utile le jour où le client reçoit plus qu’il ne donne.
+
+Relisez la question de départ : « utile, et pas seulement obligatoire ». La page 32 y répond avec les mêmes mots. C’est voulu.
+
+## Les limites
+
+!exemple [Page 34] **3.4 Ce que ce travail ne dit pas**
+! Nos quatre clients étaient volontaires. Rien ne prouve que les plus réticents réagiront de la même façon. L’essai a duré un mois, en été, période calme. Enfin, le rendez-vous a été tenu par une stagiaire, qui avait du temps ; il faudra vérifier que l’équipe pourra le garder en mars.
+
+Trois limites, trois effets possibles, aucune excuse.
+
+## La conclusion
+
+!exemple [Page 37] Un cabinet rend la facture électronique utile quand il fait le premier envoi avec son client, puis lui rend une information qui lui sert. L’obstacle n’était ni l’âge, ni le temps, mais une première fois que personne n’avait organisée.
+! Cette réponse s’appuie sur douze entretiens et quatre essais. Elle donne une piste sérieuse, pas une loi.
+! Quand toutes les factures circuleront ainsi, une partie de la saisie disparaîtra. Une autre question se posera alors au cabinet, et à la future professionnelle que je serai : que faire, avec les clients, du temps que nous aurons gagné ?
+
+?! Écrivez les trois limites du travail de Malo. Vous savez : 120 factures d’un seul mois, essai de trois semaines sur 30 factures, pendant sa présence quotidienne dans le service.
+> « Le relevé porte sur le seul mois d’octobre : décembre, où les factures s’accumulent, pourrait donner d’autres délais. L’essai a duré trois semaines et concerné trente factures, ce qui est peu. Enfin, j’étais présent chaque jour et je demandais où en étaient les signatures : cette attention a pu, à elle seule, accélérer le circuit. »
+> La troisième limite est la plus fine. Se savoir observé change les comportements. Malo le reconnaît avant qu’on le lui dise.
+
+= Hypothèse prudente : Supposition volontairement peu favorable, pour vérifier qu’un résultat tient quand même.
+
+!retenir Une proposition se teste, se chiffre et se nuance. Deux hypothèses valent mieux qu’une. Les mots de la réponse reprennent ceux de la question. Trois limites vraies, chacune avec son effet.
+
+# Le rapport de Malo : un délai à la loupe | 6
+
+Le rapport de Malo est plus **chiffré** que celui d’Anouk. Il convient à ceux dont le stage offre des dates, des montants, des circuits. Observez comment il passe d’un relevé de factures à une décision.
+
+## La question et la règle
+
+!exemple [Page 10] La loi laisse trente jours à une commune pour payer un fournisseur : vingt jours pour l’ordonnateur, c’est-à-dire la mairie, qui contrôle et signe ; dix jours pour le comptable public, qui vérifie et paie. Au-delà, des intérêts et une indemnité de quarante euros sont dus.
+! À Clairbourg, le délai moyen est de 26 jours. La mairie respecte donc la règle, en moyenne. Mais une moyenne ne reçoit pas de factures. Une fleuriste, si.
+! Comment la mairie peut-elle payer ses fournisseurs plus vite sans affaiblir ses contrôles ?
+
+Règle, constat, question. En trois paragraphes, le lecteur sait pourquoi un délai légal peut quand même poser problème.
+
+## Le relevé
+
+| Étape | Jours en moyenne | Limite utile |
+| Arrivée et tri | 4 | dans les 20 |
+| Contrôle du service fait | 6 | dans les 20 |
+| Signature | 9 | dans les 20 |
+| **Total mairie** | **19** | **20** |
+| Paiement par le comptable public | 7 | 10 |
+| **Total** | **26** | **30** |
+
+!exemple [Page 14] La mairie utilise 19 jours sur les 20 dont elle dispose. Il suffit donc d’un jour de plus pour être en retard. Sur les 120 factures d’octobre, 18 ont dépassé trente jours, soit 15 %. Selon l’Observatoire des délais de paiement, 20,4 % des paiements des communes de taille comparable dépassaient ce délai en 2025. Clairbourg fait un peu mieux sur ce point, et un peu moins bien sur la moyenne : 26 jours contre 23,1.
+
+Malo aurait pu ne citer que le chiffre qui l’arrange. Il donne les deux, et l’un corrige l’autre.
+
+? Que veut dire « Clairbourg fait un peu mieux sur ce point » ?
++ La part des factures en retard y est plus faible que dans les communes comparables
+~ Clairbourg paie plus vite en moyenne
+~ Clairbourg n’a aucun retard
+> 15 % contre 20,4 %. Mais le délai moyen est plus long. Deux indicateurs, deux histoires : il faut les lire ensemble.
+
+## La cause
+
+!exemple [Page 19] J’ai suivi trente factures pas à pas, un carnet à la main. Le contrôle dure six jours, mais le travail réel dure vingt minutes. Pour la signature, l’écart est plus grand encore : neuf jours d’attente pour quelques secondes de stylo. Le parapheur part chez le directeur le vendredi et revient le lundi, quand il est là.
+! En contrôle de gestion, l’étape la plus lente fixe le rythme de toutes les autres. Accélérer le contrôle ne servirait à rien : les factures attendraient simplement plus longtemps devant la même porte.
+
+%flux Le chemin d’une facture : Arrivée 4 jours > Contrôle 6 jours > Signature 9 jours > Paiement 7 jours
+
+## Les trois mesures
+
+| Mesure | Effet attendu | Coût | Risque |
+| Signature déléguée jusqu’à 500 € | moins d’attente pour les petits montants | rédaction d’un acte | erreur non vue |
+| Deux créneaux par semaine | attente divisée par deux environ | trente minutes par semaine | créneau oublié |
+| Carte d’une page par service | moins de factures mal adressées | une journée de stage | à tenir à jour |
+
+!exemple [Page 26] L’essai a duré trois semaines, du 2 au 20 novembre 2026, sur 30 factures. La signature est passée de neuf à quatre jours. Le total est descendu à 21 jours. Aucune erreur n’a été relevée, mais trente factures ne suffisent pas pour l’affirmer. Nous proposons donc un contrôle de cinq factures tirées au hasard chaque mois.
+
+La dernière phrase répond à la moitié « sans affaiblir ses contrôles » de la question. Beaucoup de candidats oublient la seconde moitié de leur propre problématique.
+
+%barres Délai moyen total : Avant l’essai 26 jours > Pendant l’essai 21 jours
+
+?! Le jury demande à Malo : « Votre gain vient-il vraiment des créneaux ? » Préparez une réponse en quatre phrases, avec une limite.
+> « Je ne peux pas le prouver entièrement. La signature est la seule étape qui a changé pendant l’essai : l’arrivée, le contrôle et le paiement ont gardé leur durée. Cela rend l’explication probable. Mais j’étais présent et je posais des questions chaque jour, ce qui a pu aider : il faudra mesurer encore, sans stagiaire. »
+
+!retenir Règle, constat, question. Un relevé décomposé étape par étape. Deux indicateurs qui se corrigent. L’étape la plus lente commande. Chaque mesure a un effet, un coût, un risque. On répond aux deux moitiés de la question.
+
+# Une même page, deux versions | 6
+
+Mme Schmit a gardé la première version du rapport de Timéo. « Pas pour me moquer », précise-t-elle. « Pour te montrer le chemin. » Voici la même page, avant et après. Ce sont les mêmes faits, le même auteur, trois semaines d’écart.
+
+## Version 1
+
+!exemple [Première version] **2) Les corrections**
+! Dans le cadre de mon stage, il m’a été demandé de procéder à des corrections de fin d’année, ce qui fut très enrichissant. En effet, on constate que beaucoup de clients font des erreurs, notamment au niveau des frais. Ces erreurs impactent la qualité des comptes. Il est à noter que la comptabilité doit être régulière et sincère. Un certain nombre de solutions pourraient être envisagées, comme une meilleure communication. De plus, le logiciel est parfois lent. En conclusion, il faut être rigoureux.
+
+| Problème | Exemple |
+| Titre muet | « Les corrections » |
+| Formules vides | « très enrichissant », « il est à noter » |
+| Quantités floues | « beaucoup », « un certain nombre » |
+| Idée sans lien | le logiciel lent |
+| Proposition creuse | « une meilleure communication » |
+| Cours sans usage | « régulière et sincère », et alors ? |
+
+? Combien de faits vérifiables contient ce texte ?
++ Aucun
+~ Trois
+~ Six
+> Aucune date, aucun nombre, aucun cas. Le jury ne peut ni contester, ni croire. Il peut seulement soupirer.
+
+## Version 2
+
+!exemple [Version finale] **2. Le client se trompe en mars et l’apprend en janvier**
+! Sur les dix dossiers étudiés, la fiduciaire a fait 46 corrections de fin d’année. Dix-neuf concernent les frais mal classés, et surtout les déplacements : un trajet privé dans les comptes, un repas sans nom d’invité.
+! Ces erreurs ne viennent pas d’une négligence. Quatorze d’entre elles se répètent chaque mois, à l’identique, depuis le printemps. Le client applique avec soin une règle fausse, parce que personne ne lui a dit qu’elle l’était.
+! Le contrôle arrive donc trop tard. En contrôle de gestion, on parle de rétroaction pour une information qui revient assez tôt pour corriger l’action. Ici, elle revient après dix mois. Elle ne corrige plus rien : elle facture du temps.
+! Un point de quinze minutes par trimestre ferait revenir cette information trois fois avant la clôture. Nous l’avons essayé sur trois dossiers.
+
+| Qualité | Où ? |
+| Titre parlant | une histoire en dix mots |
+| Chiffres | 46, 19, 14 |
+| Explication qui respecte le client | « il applique avec soin une règle fausse » |
+| Notion utile | rétroaction, au sens du contrôle de gestion |
+| Conséquence | un point par trimestre |
+| Suite annoncée | l’essai sur trois dossiers |
+
+Le mot « rétroaction » appartient à deux matières. En communication, c’est la réponse du récepteur. En contrôle de gestion, c’est l’information qui revient pour corriger. Timéo a vu que c’était la **même idée**. Un juré s’en souviendra.
+
+## La méthode pour passer de l’une à l’autre
+
+%flux Réparer une page : Souligner les faits > Barrer les formules > Ajouter les nombres > Demander « pourquoi ? » > Réécrire le titre
+
+1. **Soulignez** les faits. S’il n’y en a pas, retournez au carnet.
+2. **Barrez** tout ce qui pourrait figurer dans n’importe quel rapport.
+3. **Remplacez** chaque quantité floue par un nombre.
+4. **Demandez** « pourquoi ? » jusqu’à trouver une cause que l’on peut traiter.
+5. **Réécrivez** le titre en dernier. Il dira ce que la page a découvert.
+
+!scene [Trois semaines] « Je croyais que c’était un problème d’écriture », dit Timéo. « C’en était un ? » demande Mme Schmit. « Non. Je n’avais rien à dire. Maintenant, j’ai quarante-six choses à dire. »
+
+?! Réparez cette page : « Durant mon stage à l’association, j’ai pu voir que la gestion des dons était compliquée. Beaucoup de donateurs attendent leur reçu. Il faudrait s’améliorer. » Vous savez : 214 dons au deuxième semestre ; 63 reçus envoyés après plus de trente jours ; les adresses manquent dans 41 cas ; un formulaire en papier sans case « adresse ».
+> **Un reçu sur trois part en retard, faute d’une case**
+> Au deuxième semestre, l’association a reçu 214 dons. Soixante-trois reçus, soit 29 %, sont partis après plus de trente jours. Dans quarante et un cas, l’adresse du donateur manquait. L’explication est simple : le formulaire en papier ne la demande pas. Le bénévole doit donc la chercher, puis téléphoner. Une ligne ajoutée au formulaire supprimerait près des deux tiers de ces retards.
+> Vérifions : 63 ÷ 214 ≈ 29 %, un peu moins d’un sur trois : on peut écrire « près d’un reçu sur trois ». Et 41 ÷ 63 ≈ 65 %.
+
+!retenir Souligner les faits, barrer les formules, chiffrer, demander pourquoi, réécrire le titre. Une page qui pourrait se trouver dans n’importe quel rapport n’a pas sa place dans le vôtre.
+
+# Les papiers du dossier | 6
+
+Le rapport est fini. Il manque des papiers. Éléonore signe avec un stylo plume qui fuit. L’attestation porte une tache en forme de canard. « Refaisons-la », dit-elle. « On ne sait jamais ce qu’un jury pense des canards. »
+
+## Les quatre pièces
+
+| Pièce | Qui la prépare ? | Quand ? |
+| Rapport en PDF | vous | une semaine avant la limite |
+| Attestation de l’employeur | l’employeur | la dernière semaine du stage |
+| Annexe 1 sur l’usage de l’IA | vous, sur le modèle officiel | au fil de l’eau, signée à la fin |
+| Accord sur les informations citées | l’employeur | avant le dépôt, à garder chez vous |
+
+Les trois premières entrent dans le dossier. La quatrième reste chez vous, en cas de question.
+
+## L’attestation
+
+Elle doit porter la **période**, le **lieu** et les **missions**. Voici un modèle, à remplacer par le document officiel si l’examen en fournit un.
+
+!exemple [Attestation] Je soussignée Éléonore Vasseur, expert-comptable, directrice du cabinet Boussole, 4, place du Marché à Clairbourg, atteste que Mme Anouk Delmas a effectué un stage dans notre cabinet du 1er juin au 7 août 2026, soit dix semaines, à temps plein.
+! Elle a assuré la tenue comptable de dix dossiers, les rapprochements bancaires de six clients, une enquête auprès de douze clients sur l’envoi de leurs factures et l’essai d’un accompagnement avec quatre d’entre eux.
+! Fait à Clairbourg, le 7 août 2026. Signature et cachet.
+
+Vérifiez quatre points : les dates font bien huit semaines au moins, les missions touchent à la comptabilité ou à la finance, la signature est lisible, votre nom est écrit comme sur votre inscription.
+
+? L’attestation dit « du 1er juin au 24 juillet ». Que remarquez-vous ?
++ La période fait à peine huit semaines : il faut vérifier jour par jour
+~ Rien, c’est parfait
+~ Il manque l’année de naissance du tuteur
+> Du lundi 1er juin au vendredi 24 juillet 2026, on compte exactement huit semaines de travail. C’est juste au minimum. Une semaine d’absence, et la condition n’est plus remplie. Anouk, avec dix semaines, garde une marge.
+
+## L’annexe 1
+
+Employez le **modèle officiel** du SIEC. Préparez vos réponses à partir de votre journal d’usage : quels usages, dans quel but, sur quelles pages, et ce que vous en avez fait vous-même.
+
+| Formulation vague | Formulation honnête |
+| « J’ai un peu utilisé l’IA » | « Recherche de synonymes, une fois, pour la page 12 » |
+| « Pour m’aider » | « Repérage de répétitions, pages 8 à 10 ; corrections faites par moi » |
+| « Pour certaines parties » | « Aucun passage du rapport n’a été rédigé par un outil » |
+
+La dernière phrase engage votre signature. Ne l’écrivez que si elle est vraie.
+
+## Le remerciement
+
+Le lendemain du dépôt, Anouk a écrit au cabinet. Ce n’est pas une pièce du dossier. C’est peut-être la plus importante.
+
+!exemple [Le message d’Anouk] **Objet : Le rapport est déposé, merci**
+! Bonjour à tous,
+! Le rapport est parti hier, trente-huit pages et cinq annexes. Il doit beaucoup à vos réponses, à votre patience et à la boîte à chaussures.
+! Vous trouverez en pièce jointe la liste d’une page pour les clients, mise à jour. Je vous appellerai en mai pour savoir ce qui a changé.
+! Avec toute mon amitié, et mes salutations au perroquet,
+! Anouk
+
+?! Rédigez l’attestation de Samira. Vous savez : association Les Toits Solidaires, 11, rue des Tilleuls à Clairbourg ; salariée depuis le 2 janvier 2024, à temps plein ; saisie comptable, suivi des loyers et des dons, préparation du budget, rédaction de vingt-deux fiches ; signataire, le trésorier, M. Paul Aubertin.
+> Je soussigné Paul Aubertin, trésorier de l’association Les Toits Solidaires, 11, rue des Tilleuls à Clairbourg, atteste que Mme Samira Benali est salariée de l’association à temps plein depuis le 2 janvier 2024.
+> Au sein du service comptable, elle assure la saisie des opérations, le suivi des loyers et des dons et la préparation du budget. Elle a rédigé vingt-deux fiches de procédure comptable.
+> Fait à Clairbourg, le 1er février 2027. Signature et cachet.
+> Pour une expérience professionnelle, la période peut encore être en cours : on écrit « depuis le ». Le texte montre que le travail relève de la comptabilité.
+
+!retenir Rapport, attestation, annexe 1 : trois pièces à déposer. L’attestation porte période, lieu et missions. L’annexe 1 se remplit avec le journal d’usage, sans formule vague. On remercie, et l’on rappelle en mai.
+# La soutenance d’Anouk, mot à mot | 6
+
+Jeudi 3 juin 2027, 10 h 30, salle 14. Mme Aubrac, enseignante, range ses feuilles. M. Chastel, expert-comptable, vérifie que son stylo écrit. Anouk entre, dit bonjour à chacun et pose deux dossiers imprimés sur la table. Le projecteur marche. Elle se méfie quand même.
+
+Voici son texte. Elle ne le lit pas : elle l’a dit six fois à voix haute, et chaque fois un peu autrement. Les durées correspondent à ses dix diapositives.
+
+## Ouvrir
+
+!scene [Diapositives 1 et 2, une minute trente] « Bonjour Madame, bonjour Monsieur. Je m’appelle Anouk Delmas. Je vous remercie de me recevoir. »
+! « Le 22 juillet dernier, un artisan a posé ceci sur le comptoir du cabinet où j’étais en stage. » Elle montre la photo d’une boîte à chaussures. « Dedans, il y avait 212 factures. Trente et une n’avaient pas de date. »
+! « Six semaines plus tard, la loi lui demandait de pouvoir recevoir des factures électroniques. Dans trois mois, il devra aussi en émettre. »
+! « Je me suis donc posé une question : comment un cabinet peut-il rendre la facture électronique utile, et pas seulement obligatoire, à ses plus petits clients ? »
+
+Une scène, un objet, une question. Elle a regardé Mme Aubrac pendant la boîte, M. Chastel pendant la question.
+
+## Situer
+
+!scene [Diapositive 3, une minute trente] « J’ai cherché la réponse au cabinet Boussole, à Clairbourg, pendant dix semaines. Huit personnes y suivent 140 clients. Plus de deux sur trois sont des artisans et des commerçants. »
+! « J’y ai tenu dix dossiers et fait des rapprochements bancaires. J’ai surtout interrogé douze clients et essayé une solution avec quatre d’entre eux. »
+! « Voici comment je vais procéder. Une scène de communication d’abord, puis ce que j’ai constaté, ce qui bloque et ce qui marche. Je finirai par ce qui a changé depuis février. »
+
+L’annonce prend douze secondes. Le jury sait où il va.
+
+## Analyser
+
+!scene [Diapositive 4, deux minutes] « Avant la boîte, il y a eu un appel. Le 9 juillet, je téléphone à ce client. Mon but est clair : obtenir ses factures de juin avant le 15. Je lui parle de "factures dématérialisées". Je dis que "c’est très simple". Il répond : "Oui, oui, d’accord." »
+! « J’étais l’émettrice, il était le récepteur, et le canal passait à côté d’un compresseur. Mais le bruit principal n’était pas celui de la machine. C’était le mien. En disant "c’est très simple", j’ai rendu toute question gênante. »
+! « Il avait compris "supprimées". Le 22, il est venu les sauver, dans leur boîte. »
+! « Le but n’a pas été atteint. J’en ai tiré une règle : un "oui" n’est pas une rétroaction. Depuis, je ne demande plus "Avez-vous compris ?". Je demande "Par quoi allez-vous commencer ?". »
+
+M. Chastel sourit au mot « supprimées ». Anouk ne s’arrête pas. Elle laisse une seconde, puis continue.
+
+## Convaincre
+
+!scene [Diapositive 5, une minute trente] « Ce client n’est pas seul. Quarante clients sur 140, plus d’un sur quatre, envoient tout en papier. J’ai mesuré ce que cela coûte : 25 minutes de plus par dossier et par mois. Pour le cabinet, cela fait plus de seize heures. Aucun tableau de bord ne le montrait. »
+
+!scene [Diapositive 6, deux minutes] « Pourquoi gardent-ils le papier ? Au cabinet, tout le monde me disait : "Ils n’ont pas le temps." Je l’ai cru aussi. »
+! « Sur les huit clients en papier que j’ai interrogés, deux seulement ont parlé du temps. Sept m’ont dit autre chose : ils n’avaient jamais vu l’outil. »
+! Silence. « Et ce n’est pas une question d’âge. Le plus rapide de nos clients en ligne a soixante et onze ans. »
+! « Cinq ont parlé de la peur de se tromper ou de perdre une facture. L’un d’eux m’a dit : "Mon papier, je sais où il est. Votre écran, je ne sais pas où il met les choses." On appelle souvent cela une résistance au changement. Moi, j’y ai vu une prudence raisonnable, à laquelle personne n’avait répondu. »
+
+!scene [Diapositive 7, deux minutes] « Si l’obstacle est la première fois, faisons-la ensemble. J’ai proposé un rendez-vous de vingt minutes : une vraie facture, une photo, un envoi. Le client tient l’appareil. Moi, je tiens mes mains dans mon dos. »
+! « Le moment décisif est le dernier : l’accusé de réception. Une commerçante s’est exclamée : "Ah, il me dit merci. Donc il l’a !" Un mois plus tard, trois clients sur quatre déposaient tout seuls. »
+! « Reste à rendre l’outil utile. À deux clients, nous avons envoyé trois chiffres chaque mois : ce qu’on vous doit, ce que vous devez, ce que vous avez en banque. L’un d’eux y a découvert une facture jamais payée, de 1 900 euros. »
+
+!scene [Diapositive 8, une minute trente] « Combien cela coûte-t-il ? Quarante rendez-vous, un peu plus de treize heures, une seule fois. Si trois clients sur quatre changent, le cabinet gagne douze heures trente par mois. Si un seul sur deux change, il gagne encore plus de huit heures. »
+! « Je dois être honnête : mes quatre clients étaient volontaires, c’était l’été, et j’avais du temps. Mon essai donne une piste, pas une preuve. »
+
+Remarquez l’ordre : le résultat, puis la limite, avec la même voix. Elle ne s’excuse pas. Elle informe.
+
+## Actualiser et conclure
+
+!scene [Diapositive 9, une minute trente] « Le rapport s’arrête en février. La réalité, non. J’ai rappelé le cabinet le 14 mai. Trente et un clients ont eu leur rendez-vous. Vingt-quatre déposent seuls, soit un peu plus de trois sur quatre. La piste se confirme. »
+! « Deux clients ont préféré garder le téléphone. Nous avions tort de croire qu’une seule méthode conviendrait à tous. »
+! « Au plan national, plus de 86 % des entreprises avaient déjà choisi leur plateforme en décembre dernier. Celles qui restaient étaient surtout très petites. Ce sont précisément celles dont je vous parle. »
+
+!scene [Diapositive 10, une minute trente] « Alors, comment rendre cette facture utile ? En faisant le premier envoi avec le client, puis en lui rendant une information qui lui sert. L’obstacle n’était ni l’âge, ni le temps. C’était une première fois que personne n’avait organisée. »
+! « Il reste une question, que je garde pour mon métier : que ferons-nous, avec eux, du temps gagné ? »
+! « Un dernier mot sur la boîte. Elle est toujours au garage. Il y range des chaussures. »
+! « Je vous remercie. »
+
+Quinze minutes moins dix secondes.
+
+? Pourquoi terminer par la boîte à chaussures ?
++ Elle ferme l’histoire ouverte à la première minute et laisse une image
+~ Pour faire rire à tout prix
+~ Pour oublier la conclusion
+> La réponse a déjà été donnée, clairement. L’image vient après, comme un ruban. Sans la réponse, elle ne serait qu’une plaisanterie.
+
+## Ce qu’il faut imiter, ce qu’il ne faut pas copier
+
+| À imiter | À ne pas copier |
+| une scène en ouverture | la boîte à chaussures |
+| une limite dite calmement | ses chiffres |
+| des phrases courtes | ses plaisanteries, si elles ne vous ressemblent pas |
+| une nouvelle de mai | sa conclusion |
+
+?! Écrivez votre propre première minute : un fait daté, un objet ou un chiffre, le lien avec la règle ou le problème, la question. Lisez-la à voix haute avec un chronomètre. Visez 110 à 140 mots.
+> **Modèle de Timéo.** Bonjour Madame, bonjour Monsieur. Je m’appelle Timéo Rossi. Un matin de mai, j’ai trouvé dans un dossier une note de restaurant de 84 euros. Au dos, quelqu’un avait écrit : anniversaire de Mamie. La note figurait dans les frais professionnels d’un plombier. Il n’avait pas voulu tricher. Il ne savait pas. La même erreur revenait chaque mois, et la fiduciaire luxembourgeoise où j’étais en stage la découvrait chaque hiver, une fois par an. Sur dix dossiers, j’ai compté quarante-six corrections de ce genre. Je me suis alors demandé comment une fiduciaire peut réduire les corrections de fin d’année chez ses petits clients, sans leur demander de devenir comptables. C’est à cette question que je vais répondre devant vous.
+> Ce modèle fait 126 mots.
+
+!retenir Une scène, une question, un chemin annoncé. Le résultat puis la limite, d’une même voix. Des nouvelles de mai. La réponse d’abord, l’image ensuite. Quinze minutes, conclusion comprise.
+
+# L’entretien d’Anouk | 6
+
+« Merci, Mademoiselle », dit M. Chastel. « Madame », corrige doucement Mme Aubrac. « Merci, Madame. Commençons par le plus simple : votre calcul est-il juste ? » Anouk respire. Elle avait préparé celle-là.
+
+Voici douze échanges. Cachez la réponse, répondez à voix haute, puis comparez.
+
+## Sur la méthode
+
+**M. Chastel : « Vos rendez-vous durent vingt minutes. Et le trajet ? »**
+
+« Vous avez raison, il n’est pas dans mon calcul, et je le signale page 31. Nos clients sont à moins de quinze kilomètres. En groupant quatre rendez-vous par demi-journée, je compte une dizaine de minutes de route par client. Le total passe alors de treize à vingt heures environ, donc un peu plus d’un mois et demi pour les récupérer. »
+
+Vérifions : 40 × 30 minutes = 1 200 minutes, soit 20 heures. 20 ÷ 12,5 = 1,6 mois.
+
+**Mme Aubrac : « Pourquoi des entretiens, et pas un questionnaire ? »**
+
+« Je cherchais des raisons, pas des pourcentages. Un questionnaire aurait contenu la case "manque de temps", parce que nous y croyions. Il n’aurait pas contenu "peur de perdre". Aujourd’hui, avec ces raisons, je pourrais écrire un bon questionnaire pour les 140 clients. »
+
+**M. Chastel : « Vous étiez l’enquêtrice et la stagiaire du cabinet. Est-ce que l’on vous a tout dit ? »**
+
+« Sans doute pas. Certains ont pu vouloir me faire plaisir. J’ai essayé de limiter cet effet en demandant des récits plutôt que des opinions : "Racontez-moi la dernière fois." On embellit moins un récit. »
+
+## Sur la communication
+
+**Mme Aubrac : « Donnez-moi la différence entre informer et communiquer. »**
+
+« Informer va dans un seul sens. Communiquer prévoit un retour. En janvier, le cabinet avait envoyé un courriel à tous : il avait informé. Pendant l’appel, j’ai cru communiquer, mais je n’ai pas vérifié ce qui revenait. »
+
+**Mme Aubrac : « Citez deux autres bruits possibles au téléphone. »**
+
+« Le moment, si la personne est occupée, c’est un bruit de contexte. Et l’absence d’image : je ne voyais pas son visage. C’est une limite du canal. En face, j’aurais vu qu’il hésitait. »
+
+? Que fait Anouk dans chacune de ses réponses ?
++ Elle répond d’abord, puis donne un exemple de son stage
+~ Elle récite une définition longue
+~ Elle répond par une question
+> Réponse, exemple, arrêt. Trente secondes. Le jury peut poser davantage de questions, et elle peut montrer davantage de choses.
+
+## Sur les autres matières
+
+**M. Chastel : « Un client qui n’émet pas de facture électronique après l’échéance, que risque-t-il ? »**
+
+« Une amende de 50 euros par facture, avec un plafond de 15 000 euros par an. Une première erreur corrigée dans les trente jours n’est pas sanctionnée. Pour l’automne 2026, le gouvernement avait annoncé une tolérance. J’ignore encore s’il en prévoira une pour septembre 2027 : je l’ai cherché la semaine dernière. »
+
+**M. Chastel : « Quelle UE du DCG vous a le plus servi ? »**
+
+« Le contrôle de gestion, pour le coût caché. Et le management, pour comprendre que la résistance peut être raisonnable. »
+
+## Les questions qui piquent
+
+**M. Chastel : « Et si votre client refuse ? »**
+
+Deux secondes de silence. « Il en a le droit, jusqu’à la date prévue par la loi. Je lui demanderais ce qui l’inquiète, et je lui proposerais un seul envoi, pour voir. S’il refuse encore, le cabinet peut envoyer à sa place, en facturant ce service. Il aura au moins choisi. »
+
+**Mme Aubrac : « N’est-ce pas un peu évident, tout cela ? »**
+
+« Maintenant, oui. En juin, huit personnes expérimentées pensaient que le problème était le temps. Personne n’avait demandé aux clients. »
+
+**M. Chastel : « Avez-vous utilisé une intelligence artificielle ? »**
+
+« Oui, quatre fois, et c’est déclaré dans l’annexe 1. Des synonymes au début, des questions d’entraînement, un repérage de répétitions, et l’essai d’un titre que je n’ai pas gardé. Aucun passage n’a été écrit par un outil. »
+
+## Ce qu’elle ne savait pas
+
+**M. Chastel : « Combien d’entreprises françaises n’ont pas encore de plateforme aujourd’hui ? »**
+
+« Je ne connais pas le chiffre de ce matin. En décembre, il en restait un peu moins de 14 %. Je consulterais le dernier point publié par l’administration. »
+
+Elle avait 86,5 % en tête : 100 − 86,5 = 13,5. Elle a donné ce qu’elle savait, sa date, et le chemin vers la réponse.
+
+## La dernière question
+
+**Mme Aubrac : « Qu’avez-vous appris sur vous ? »**
+
+« Que je parle trop vite quand je veux être gentille. Et que l’on aide mieux quelqu’un en gardant les mains dans le dos. »
+
+Mme Aubrac referme son dossier. M. Chastel dit simplement : « Merci, Madame. » Dans le couloir, Anouk envoie un message au cabinet. La réponse arrive aussitôt, avec un enregistrement. On y entend un oiseau : « Une idée par phrase ! »
+
+| Ce qui a fonctionné | Exemple |
+| Reconnaître avant de répondre | « Vous avez raison, il n’est pas dans mon calcul » |
+| Refaire le calcul en direct | vingt heures, un mois et demi |
+| Dater ce que l’on affirme | « en décembre » |
+| Garder le silence | avant « Il en a le droit » |
+| Rester soi-même | la dernière réponse |
+
+?! Reprenez trois questions de ce chapitre et répondez-y pour **votre** rapport : une question de méthode, une question sur une notion, une question qui pique. Trois phrases au plus chacune.
+> **Exemple de Malo, méthode.** « Pourquoi le mois d’octobre ? » « C’était mon premier mois complet dans le service. J’ai pris toutes les factures, sans choisir. La limite est qu’octobre est un mois moyen : décembre serait plus difficile. »
+> **Notion.** « Qu’est-ce qu’une rétroaction ? » « C’est ce qui revient vers l’émetteur. Dans ma réunion, on a pris un silence pour un accord. La semaine suivante, deux services sur quatre s’étaient trompés. »
+> **Celle qui pique.** « Votre directeur anime donc mal ? » « La réunion avait lieu tard et la question était trop large. Quand la forme a changé, la même règle a été comprise par tous. »
+
+!retenir Reconnaître, répondre, prouver, s’arrêter. Refaire un calcul en direct sans paniquer. Dater ses chiffres. Un « je ne sais pas » accompagné d’un chemin. Et rester soi-même.
+
+# La soutenance de Samira | 6
+
+Samira est salariée. Son oral a une difficulté de plus : elle connaît trop bien son sujet. Elle a choisi un ton plus sobre qu’Anouk, sans objet ni plaisanterie. Vous verrez que l’on peut réussir autrement.
+
+## Un exposé en cinq moments
+
+!scene [Ouvrir, une minute] « Bonjour Madame, bonjour Monsieur. Je suis Samira Benali. Le 24 octobre 2025, dans un immeuble de Clairbourg, onze familles n’avaient plus de chauffage. Le chauffagiste avait arrêté le contrat, faute de paiement. L’association avait pourtant l’argent. »
+! « Personne ne savait comment payer. Notre seule comptable venait de partir à la retraite. »
+! « Ma question est la suivante : comment une petite association peut-elle garder sa comptabilité à jour quand sa seule comptable s’en va ? »
+
+!scene [Situer, deux minutes] « Je suis salariée des Toits Solidaires depuis trois ans et demi. L’association loge des familles dans 92 appartements, avec six salariés, trente-cinq bénévoles et un budget de 420 000 euros. »
+! « Je tenais la saisie et le suivi des loyers. Je connaissais donc une moitié du travail. L’autre moitié était dans la tête de ma collègue. »
+! « Parce que j’étais à l’intérieur, j’ai demandé à une personne extérieure d’observer notre bureau une matinée. Plusieurs de mes constats viennent de ses questions. »
+
+La dernière phrase répond d’avance à : « Êtes-vous assez neutre ? »
+
+!scene [Analyser, deux minutes] « Ma situation de communication est un courriel. Un matin de janvier, 58 locataires ont été prélevés deux fois. Notre premier message leur parlait de nous : un incident, des délais, des lignes à ne pas encombrer. Quarante et une personnes ont appelé. »
+! « Le second message leur parlait d’eux : votre loyer, une erreur de notre part, remboursement mercredi. Six appels. »
+! « Le fait était le même. Le point de vue avait changé. Je reste prudente : une partie des gens avaient déjà téléphoné. »
+
+!scene [Convaincre, huit minutes, extrait] « Premier point : le départ n’a pas créé le problème, il l’a révélé. Une seule personne savait payer, déclarer et négocier. En contrôle interne, on recommande de ne pas faire dépendre une fonction d’une seule tête. »
+! « Deuxième point : tout ne peut pas être doublé. Nous sommes six. J’ai classé vingt-deux tâches selon deux questions : que se passe-t-il si on ne la fait pas pendant quinze jours ? Et qui sait la faire ? Cinq tâches étaient vitales et connues d’une seule personne. »
+! « Troisième point : écrire ne suffit pas, il faut essayer. Chaque fiche a été testée par quelqu’un qui n’avait jamais fait la tâche. Sept fiches sur vingt-deux ont échoué au premier essai. Je les ai réécrites. »
+
+!scene [Conclure, deux minutes] « En février 2026, j’ai été absente deux semaines. Aucun paiement n’a pris de retard. C’est ma preuve la plus solide, et elle est modeste : deux semaines ne sont pas six mois. »
+! « Depuis le dépôt du rapport, nous avons changé de logiciel. Neuf fiches étaient à refaire. J’en tire une leçon que je n’avais pas écrite : une procédure a une date de fin. Nous les relisons maintenant chaque trimestre. »
+! « Une petite association reste à jour si elle sait ce qui est vital, si deux personnes savent le faire et si les fiches vivent. Je vous remercie. »
+
+%matrice Le tri des tâches de Samira : Vitale, une seule personne = former tout de suite > Vitale, deux personnes = garder la fiche à jour > Reportable, une seule personne = écrire une fiche > Reportable, deux personnes = laisser vivre
+
+? Pourquoi dire que sept fiches ont échoué au premier essai ?
++ Parce que cela prouve qu’elle a vraiment testé, et appris
+~ Pour se faire plaindre
+~ C’est une erreur de communication
+> Un essai sans aucun échec ressemble à un essai que l’on n’a pas fait.
+
+## Cinq questions posées à Samira
+
+**« N’accusez-vous pas votre ancienne collègue ? »** « Au contraire. Elle a tenu seule pendant dix-neuf ans ce que nous faisons à deux. L’organisation reposait sur elle sans jamais le lui dire. »
+
+**« Une association doit-elle publier ses comptes ? »** « Cela dépend. Au-delà de 153 000 euros de subventions par an, elle établit des comptes annuels, nomme un commissaire aux comptes et publie ses comptes. Nous sommes au-dessus. »
+
+**« Votre méthode vaut-elle pour une entreprise ? »** « Le tri des tâches, oui. Les délais, non. Une entreprise de trente personnes peut doubler davantage de postes. »
+
+**« Combien a coûté ce travail ? »** « Environ trois heures par fiche, soit soixante-six heures, plus les essais. C’est moins que les sept semaines d’arrêt. »
+
+**« Pourquoi passer le DCG à trente-quatre ans ? »** « Parce que j’ai fait le travail avant d’en connaître les noms. Maintenant, je connais les deux. »
+
+Vérifions : 22 × 3 = 66 heures.
+
+## Comparer deux styles
+
+| Point | Anouk | Samira |
+| Ouverture | un objet, une photo | une date, onze familles |
+| Ton | vif, souriant | calme, précis |
+| Preuve centrale | l’essai avec quatre clients | l’absence de deux semaines |
+| Recul | « le bruit était le mien » | un regard extérieur demandé |
+| Actualité | 31 rendez-vous | neuf fiches à refaire |
+
+Aucun style n’est meilleur. Le jury n’attend pas un acteur. Il attend une personne qui sait de quoi elle parle, et qui parle à quelqu’un.
+
+?! Choisissez votre style : écrivez trois adjectifs qui décrivent votre façon naturelle de parler, puis une chose à garder et une chose à surveiller pour chacun.
+> **Exemple de Malo.** **Calme** : garder les silences, surveiller le volume. **Précis** : garder les chiffres, ne pas en donner plus de six. **Timide** : garder la modestie, regarder les jurés pendant l’ouverture.
+> On ne devient pas un autre pour un oral. On règle ce que l’on est déjà.
+
+!retenir Un salarié montre qu’il a pris du recul, par exemple avec un regard extérieur. Un essai raté puis réparé est une preuve. Une solution modeste, tenue deux semaines, vaut mieux qu’une promesse. Chacun son style.
+# Trente questions du jury : la première moitié | 6
+
+Au café, Timéo a collé trente questions sur trente sous-verres. Le jeu est simple : on pose son verre, on lit la question, on répond en trente secondes. « Et si l’on renverse ? » demande Malo. « On répond quand même », dit Samira. Voici les quinze premières. Couvrez les réponses avec une feuille.
+
+## Comprendre : les mots de votre rapport
+
+**1. « Vous écrivez "bruit" page 9. Qu’est-ce qu’un bruit ? »**
+
+« C’est tout ce qui gêne la compréhension, à n’importe quelle étape. Dans mon appel, il y avait le compresseur, un bruit extérieur. Il y avait surtout un mot trop difficile, qui venait de moi. »
+
+**2. « Quelle différence entre le canal et le code ? »**
+
+« Le canal est le moyen de transport : le téléphone, le courriel, la voix. Le code est la langue commune : les mots, les signes, parfois les couleurs. On peut avoir un excellent canal et un mauvais code. C’était mon cas. »
+
+**3. « Qu’appelez-vous une donnée personnelle ? »**
+
+« Toute information qui permet d’identifier une personne, seule ou avec d’autres. Dans mon annexe, j’ai retiré les noms, mais aussi le village et le métier rare d’un client. Ensemble, ils suffisaient à le reconnaître. »
+
+**4. « Qu’est-ce que le service fait ? »** (question à Malo)
+
+« C’est la vérification que la prestation a bien été rendue. Pour la fleuriste, un agent confirme que les fleurs ont été livrées, en nombre et en qualité. Sans cela, la mairie ne peut pas payer. »
+
+? Quel est le point commun de ces quatre réponses ?
++ Une définition courte, puis un exemple du terrain
+~ Une citation d’auteur, puis une date
+~ Une excuse, puis une définition
+> Définir seul paraît scolaire. Raconter seul paraît léger. Les deux ensemble montrent que vous avez compris.
+
+## Méthode : comment le savez-vous ?
+
+**5. « Comment avez-vous choisi vos douze clients ? »**
+
+« J’ai voulu des profils variés : le métier, l’âge, la façon d’envoyer les factures. Huit utilisaient le papier, quatre la plateforme. Je n’ai pas tiré au sort, donc je ne calcule pas de pourcentage pour les 140 clients. »
+
+**6. « Une corrélation prouve-t-elle une cause ? »**
+
+« Non. Deux choses peuvent varier ensemble parce qu’une troisième les pousse. Au cabinet, les clients en ligne posaient moins de questions. Cela ne prouve pas que la plateforme rend les choses plus claires : ils étaient peut-être déjà plus à l’aise. »
+
+**7. « Pourquoi une moyenne, et pas une médiane ? »** (question à Malo)
+
+« J’ai gardé la moyenne parce que l’Observatoire publie des moyennes : je pouvais comparer. Mais une seule facture très en retard la tire vers le haut. J’ai donc ajouté la part des factures au-delà de trente jours. »
+
+**8. « Vos sources datent de quand ? »**
+
+« Le texte de loi a été vérifié en février, puis en mai. L’étude la plus ancienne est de 2025. J’ai indiqué pour chacune la date de consultation. »
+
+**9. « Comment avez-vous évité de n’écouter que ce qui vous arrangeait ? »**
+
+« C’est le biais de confirmation. J’ai noté mes idées avant les entretiens, puis j’ai cherché ce qui les contredisait. J’attendais "le manque de temps". Deux clients sur huit seulement me l’ont dit. J’ai donc changé d’avis. »
+
+## Programme : le cours, en situation
+
+**10. « Quand faut-il préférer un écrit à un appel ? »**
+
+« Quand il faut une trace, un chiffre exact ou une procédure à relire. L’appel convient mieux pour rassurer, comprendre un blocage ou régler un désaccord. Souvent, je fais les deux : j’appelle, puis je résume en trois lignes. »
+
+**11. « Que doit contenir un relevé de décisions ? »**
+
+« Qui fait quoi, pour quand. Une ligne par décision, un nom et une date. Ce n’est pas un compte rendu : on n’y raconte pas les échanges. »
+
+**12. « Qu’est-ce que l’écoute active ? »**
+
+« Montrer que l’on écoute et vérifier que l’on a compris : se taire, poser une question ouverte, reformuler. Avec un client inquiet, ma meilleure phrase était : "Si je comprends bien, vous craignez de perdre la preuve." »
+
+**13. « Peut-on être ferme et poli ? »**
+
+« Oui, c’est l’assertivité. On dit le fait, son effet, sa demande. "Vos papiers sont arrivés le 22. La déclaration est partie en retard. Il me les faut le 15." Personne n’est attaqué, et la demande est claire. »
+
+**14. « Que faut-il vérifier dans une réponse d’intelligence artificielle ? »**
+
+« Les faits, les chiffres, les sources et les dates. Ces outils peuvent inventer avec beaucoup d’assurance. Et l’on n’y met jamais une donnée confidentielle sans autorisation. »
+
+**15. « Citez un effet du travail à distance sur la communication. »**
+
+« On perd les échanges de couloir, qui règlent beaucoup de petites choses. Il faut alors rendre visible ce qui allait de soi : qui travaille sur quoi, où est le dossier, quand on se parle. »
+
+%barres Répartition des quinze premières questions : Comprendre 4 questions > Méthode 5 questions > Programme 6 questions
+
+## S’écouter répondre
+
+Enregistrez vos quinze réponses. Pour chacune, cochez quatre cases.
+
+| Contrôle | Oui ou non |
+| La réponse arrive dans la première phrase | … |
+| Un exemple vient de mon terrain | … |
+| Elle dure moins de quarante-cinq secondes | … |
+| Je m’arrête quand j’ai fini | … |
+
+La dernière case est la plus difficile. Beaucoup de bonnes réponses se terminent trois phrases trop tard, au moment où le doute s’installe.
+
+?! Répondez à la question 6 avec un exemple tiré de votre propre stage : deux faits qui varient ensemble, et la troisième raison qui pourrait les expliquer.
+> **Exemple de Samira.** « Les mois où nous recevons plus de dons, nous avons aussi plus d’erreurs de saisie. On pourrait croire que les dons sont mal traités. En réalité, ces mois sont ceux de décembre et de janvier : il y a aussi la clôture, les congés et les remplaçants. C’est la période qui explique les deux. »
+
+!retenir Définir puis montrer. Dire comment on a choisi, compté, vérifié. Reconnaître ses biais. Une réponse complète tient en trente à quarante-cinq secondes, et elle s’arrête.
+
+# Trente questions du jury : la seconde moitié | 6
+
+Il reste quinze sous-verres et un fond de limonade. Celles-ci sont plus larges. Elles sortent du rapport et regardent le diplôme, l’avenir, vous. Il n’y a presque jamais une seule bonne réponse. Il y a des réponses construites.
+
+## Autre UE : le diplôme est un tout
+
+**16. « Sans facture conforme, peut-on déduire la TVA ? »**
+
+« En principe, non : la déduction suppose une facture régulière. Les 31 factures sans date de ma boîte à chaussures posaient donc un vrai problème. Nous avons demandé des duplicata aux fournisseurs. »
+
+**17. « Combien de temps faut-il garder les pièces comptables ? »**
+
+« Dix ans à partir de la clôture de l’exercice, selon le code de commerce. C’est aussi un argument pour le numérique : une boîte résiste mal à dix ans de garage. »
+
+**18. « Quel est l’effet d’un client qui paie plus tard ? »** (question à Malo)
+
+« Le fournisseur finance le délai. Son besoin en fonds de roulement augmente, donc sa trésorerie baisse. Pour la fleuriste, 480 euros pendant deux mois, c’était une commande qu’elle ne pouvait pas payer. »
+
+**19. « Une subvention reçue pour un projet non terminé, que devient-elle à la clôture ? »** (question à Samira)
+
+« La part non utilisée est inscrite en fonds dédiés. Elle ne gonfle pas le résultat de l’année et suit le projet l’année d’après. J’ai écrit une fiche entière là-dessus : c’était l’erreur la plus fréquente. »
+
+**20. « La facture électronique est-elle obligatoire au Luxembourg ? »** (question à Timéo)
+
+« Pour les ventes au secteur public, oui. Entre entreprises, un projet de loi a été déposé le 30 juillet 2026. Il prévoit que toutes sachent recevoir ces factures en janvier 2028, puis les émettent entre juillet 2028 et janvier 2029. Un projet n’est pas une loi : je vérifierais aujourd’hui où en est le vote. »
+
+? Pourquoi la réponse 20 est-elle prudente et solide à la fois ?
++ Elle sépare ce qui est en vigueur, ce qui est prévu et ce qu’il faut vérifier
+~ Elle évite la question
+~ Elle donne une opinion personnelle
+> Un professionnel du chiffre parle ainsi à ses clients. Le jury entend un futur collègue.
+
+## Recul : que feriez-vous autrement ?
+
+**21. « Quelle est la plus grande faiblesse de votre travail ? »**
+
+« Mes quatre clients étaient volontaires. J’aurais dû proposer l’essai à deux personnes réticentes, même au risque d’un refus. Un refus m’aurait appris quelque chose. »
+
+**22. « Avez-vous changé d’avis pendant votre stage ? »** (question à Malo)
+
+« Oui. Je pensais que les services étaient lents. J’ai découvert qu’ils attendaient. Ce n’est pas la même chose, et ce n’est pas la même solution. »
+
+**23. « Que répondriez-vous à un client qui vous dit : "Avant, c’était plus simple" ? »**
+
+« Qu’il a raison pour le premier mois. Puis je lui demanderais combien de temps il passe à chercher une facture. Je ne discute pas son regret : je l’aide à comparer. »
+
+**24. « Votre solution coûterait combien à un cabinet deux fois plus petit ? »**
+
+« Le coût dépend du nombre de clients, pas de la taille du cabinet. Vingt clients en papier demanderaient environ sept heures, une fois. Un petit cabinet peut étaler cela sur deux mois. »
+
+Vérifions : 20 × 20 minutes = 400 minutes, soit 6 h 40.
+
+## Actualité : et depuis février ?
+
+**25. « Qu’est-ce qui a changé depuis le dépôt ? »**
+
+« Trois choses : trente et un clients accompagnés, vingt-quatre autonomes, et un client qui a demandé à comprendre son bilan. La dernière n’était pas prévue. C’est celle qui me plaît le plus. »
+
+**26. « Quelle nouvelle du métier avez-vous lue récemment ? »**
+
+Préparez-la la semaine de l’oral : **un fait, une date, une source, une conséquence**. Une nouvelle de la veille, bien comprise, vaut mieux que cinq titres.
+
+**27. « L’intelligence artificielle va-t-elle remplacer les comptables ? »**
+
+« Elle fera une partie de la saisie et des contrôles. Il restera à vérifier, à expliquer, à décider et à signer. Dans mon enquête, aucun client ne m’a demandé une saisie plus rapide. Tous voulaient quelqu’un qui réponde. »
+
+## Métier : et vous ?
+
+**28. « Pourquoi ce diplôme ? »** (réponse de Timéo)
+
+« Parce que j’aime le moment où un désordre devient lisible. Et parce qu’à la fin d’un dossier, quelqu’un peut décider : embaucher, attendre, vendre. Les chiffres servent à cela. »
+
+**29. « Où vous voyez-vous dans cinq ans ? »**
+
+« Dans un cabinet, avec des clients qui débutent. Je voudrais préparer le DSCG en travaillant. Si je découvre en chemin que je préfère l’audit ou une association, mon stage m’aura au moins appris à poser des questions. »
+
+**30. « Avez-vous quelque chose à ajouter ? »**
+
+« Oui, une phrase. J’ai commencé ce stage en pensant expliquer. Je l’ai fini en sachant demander. Merci de m’avoir écoutée. »
+
+Cette dernière question est un cadeau. Préparez **une** phrase, sincère. « Non, rien » est permis. « Euh, non, je crois que c’est tout, enfin voilà » est dommage.
+
+%flux Une réponse qui dépasse vos connaissances : Ce que je sais > Ce que je suppose > Comment je vérifierais
+
+## Fabriquez vos propres questions
+
+Prenez votre rapport. Pour chaque page, écrivez **une** question désagréable. Les meilleures commencent ainsi :
+
+| Début | Ce qu’elle vise |
+| « Comment savez-vous que… » | la preuve |
+| « Et si… » | la limite |
+| « Qui a décidé que… » | l’hypothèse cachée |
+| « Que devient… » | le long terme |
+| « Pourquoi pas… » | la piste écartée |
+
+?! Écrivez cinq questions désagréables sur le rapport de Malo, une par début de phrase, sans les réponses. Puis répondez à la plus difficile.
+> « Comment savez-vous que la signature a baissé grâce aux créneaux ? » « Et si le directeur est absent deux semaines ? » « Qui a décidé que 500 euros était le bon seuil ? » « Que devient la carte d’une page quand un service change de nom ? » « Pourquoi pas une signature électronique ? »
+> **La plus difficile : le seuil.** « Il vient d’un compromis entre le directeur et Mme Tixier. Sous ce montant se trouvait la majorité des factures, mais une petite part des dépenses : beaucoup de temps gagné pour peu de risque. Nous proposons de le revoir après six mois. »
+
+!retenir Le jury relie votre sujet à tout le diplôme. On sépare ce que l’on sait, ce que l’on suppose et ce que l’on vérifiera. On prépare une nouvelle de la semaine et une dernière phrase. Les pires questions sont celles que l’on n’a pas osé se poser.
+
+# Dix erreurs, et comment les éviter | 6
+
+Mme Pivoine a vu passer dix-sept stagiaires. Elle tient une liste au dos d’un calendrier. « Ce ne sont jamais les mêmes personnes, dit-elle, et toujours les mêmes erreurs. » Elle accepte de nous la prêter, à condition que nous rendions le calendrier.
+
+## Avant d’écrire
+
+**1. Choisir le sujet en janvier.** On prend alors ce qui reste. Remède : trois constats notés dès la troisième semaine de stage, un sujet provisoire avant la fin.
+
+**2. Attendre pour demander l’attestation.** Le tuteur part, l’entreprise change de nom, le cachet se perd. Remède : la faire signer la dernière semaine, en deux exemplaires.
+
+**3. Confondre la confidentialité avec le silence.** « Je ne peux rien dire » donne un rapport vide. Remède : changer les noms, donner des proportions, et demander un accord écrit.
+
+## Pendant l’écriture
+
+**4. Raconter sa journée.** « Le mardi, j’ai fait des rapprochements. » Remède : à chaque paragraphe, se demander ce que l’on **démontre**.
+
+**5. Analyser l’autre et s’oublier.** Dans la situation de communication, le client a mal compris, le directeur parle trop. Et vous ? Remède : écrire au moins une phrase sur votre propre part.
+
+**6. Proposer sans compter.** « Il faudrait plus de communication. » Remède : qui, quoi, quand, combien, quel risque.
+
+**7. Laisser un outil penser à sa place.** Le texte est lisse et le candidat ne sait pas l’expliquer. Remède : écrire d’abord, faire relire ensuite, noter chaque usage dans le journal.
+
+? Un camarade vous montre une page parfaite, écrite par une IA, sur un sujet qu’il connaît mal. Quel est son plus grand risque ?
++ Ne pas pouvoir répondre à la première question du jury
+~ Avoir une page trop belle
+~ Perdre du temps
+> L’oral dure plus longtemps que la lecture d’une page. Et un usage non déclaré est une fraude.
+
+## Avant et pendant l’oral
+
+**8. Réciter le rapport.** Le jury l’a déjà lu. Remède : choisir trois idées, raconter une scène, donner des nouvelles.
+
+**9. Dépasser quinze minutes.** Le jury peut vous arrêter avant votre conclusion, qui est votre meilleure partie. Remède : viser quatorze minutes, savoir quoi couper.
+
+**10. Avoir peur des questions.** On répond trop vite, trop long, ou à côté. Remède : respirer, vérifier la question, répondre en une phrase, prouver, s’arrêter.
+
+| Erreur | Moment | Une minute pour l’éviter |
+| Sujet tardif | stage | noter un constat ce soir |
+| Attestation oubliée | dernière semaine | poser un rappel aujourd’hui |
+| Rapport vide | rédaction | lister ce qui est autorisé |
+| Récit | rédaction | barrer un « j’ai fait » |
+| S’oublier | partie 2 | écrire « de mon côté » |
+| Proposition creuse | partie 3 | ajouter un nombre |
+| Outil à sa place | toujours | ouvrir le journal d’usage |
+| Réciter | oral | choisir une scène |
+| Dépasser | oral | lancer un chronomètre |
+| Peur des questions | entretien | en écrire une désagréable |
+
+## La onzième erreur
+
+Au bas du calendrier, une ligne est ajoutée au crayon : **croire qu’il est trop tard**. Un sujet se resserre en un après-midi. Une partie 2 se répare en deux heures. Une conclusion se réécrit en vingt minutes. Ce qui ne se répare pas, c’est ce que l’on n’ose pas rouvrir.
+
+!scene [Le dix-huitième stagiaire] « Et moi, demande Anouk, laquelle ai-je faite ? » Mme Pivoine met ses lunettes. « La quatre, la cinq, et la neuf. La neuf, deux fois. » « Et je suis quand même arrivée au bout ? » « Ma petite, dit Mme Pivoine, ceux qui n’en font aucune, je ne les ai jamais rencontrés. »
+
+?! Relisez votre rapport ou votre projet et repérez **deux** erreurs de la liste. Pour chacune : où se trouve-t-elle, que ferez-vous, quel jour ?
+> **Exemple de Malo.** « Erreur 5 : ma page sur la réunion ne parle que du directeur. J’ajoute deux phrases sur mon silence ce jour-là. Samedi matin, trente minutes. »
+> « Erreur 9 : mon exposé dure dix-sept minutes. Je coupe l’histoire de la mairie, déjà lue par le jury, et je garde deux chiffres. Dimanche, avec ma sœur comme public. »
+
+!retenir Les erreurs sont connues, donc évitables : choisir tôt, demander tôt, démontrer, se regarder, compter, écrire soi-même, choisir pour l’oral, tenir le temps, respirer. Et il est rarement trop tard.
+
+# La fiche de la veille | 6
+
+La veille de l’oral, on n’apprend plus. On vérifie, on range, on dort. Cette fiche tient sur une page. Imprimez-la, posez-la près de votre sac, et refermez ce livre.
+
+## Dans le sac
+
+| À emporter | Pourquoi |
+| Convocation et pièce d’identité | sans elles, pas d’épreuve |
+| Deux rapports imprimés | un pour vous, un de secours |
+| Diaporama sur une clé, en PDF | le format le plus sûr |
+| Trois exemplaires en papier des diapositives | si le projecteur s’endort |
+| Fiche de mots-clés | une seule, écrite gros |
+| Montre, eau, mouchoirs | le confort aide |
+
+## L’exposé en une ligne chacun
+
+| Moment | Durée | Une phrase |
+| Ouvrir | 1 min 30 | une scène, la question |
+| Situer | 1 min 30 | où, quand, mes missions, mon plan |
+| Situation | 2 min | but, bruit, bilan, règle |
+| Sujet | 7 min | constat, cause, solution, prix |
+| Nouvelles | 1 min 30 | ce qui a changé depuis février |
+| Conclure | 1 min 30 | la réponse, la limite, merci |
+
+Total : quinze minutes. Visez quatorze.
+
+## Les sept nombres à savoir sans regarder
+
+Écrivez-les sur une carte, avec leur source et leur date. Dites-les une fois à voix haute, sans regarder. Anouk avait noté : 140 clients ; 40 en papier ; 25 minutes ; 7 sur 8 ; 3 sur 4 ; 13 h 20 ; 24 sur 31.
+
+## Les phrases qui sauvent
+
+- « Puis-je reformuler votre question ? »
+- « Je ne connais pas ce chiffre. Je le chercherais dans… »
+- « Vous avez raison, et voici ce que cela change. »
+- « Mon travail ne permet pas de l’affirmer. Il montre en revanche que… »
+
+? Il est 22 heures, la veille. Que faites-vous ?
++ Je relis ma première et ma dernière phrase, puis je dors
+~ Je réécris trois diapositives
+~ J’apprends un nouveau chapitre
+> La première phrase calme, la dernière rassure. Tout le reste est déjà en vous.
+
+## Le jour même
+
+1. **Arrivez** trente minutes plus tôt. Marchez un peu.
+2. **Respirez** : quatre temps pour inspirer, six pour souffler, cinq fois.
+3. **Entrez**, dites bonjour, attendez que l’on vous invite à vous installer.
+4. **Regardez** une personne, souriez, commencez.
+5. **Écoutez** chaque question jusqu’au bout.
+6. **Remerciez**, même si vous croyez avoir raté. On se trompe souvent sur soi.
+
+!exemple [Le message de Basile, la veille, 19 h 04] **Objet : Demain**
+! Anouk,
+! Tu connais ce sujet mieux que le jury, mieux que moi, et mieux que le perroquet.
+! Raconte-leur ce que tu as vu.
+! Basile
+
+## Ce que devient tout cela
+
+Le lendemain, Anouk est sortie de la salle 14 à 11 h 28. Malo passait à 14 heures, dans un costume de ville que sa sœur avait choisi. Samira est repartie prendre son service. Timéo a présenté sans aucun canard, puis en a glissé un, minuscule, sur la dernière page.
+
+Vous ne saurez pas leurs notes. Ce n’est pas un oubli. Ce qu’ils ont gagné ne tient pas sur vingt : observer avant de juger, vérifier avant d’affirmer, écrire pour être compris, écouter jusqu’au bout. Ces quatre gestes vous serviront bien après l’examen, chaque fois qu’une personne posera devant vous une boîte pleine de papiers et vous demandera, un peu gênée : « Par où commence-t-on ? »
+
+?! Écrivez, sur une carte, la réponse à cette question : « De tout votre travail, qu’aimeriez-vous que le jury se rappelle demain matin ? » Une phrase de quinze mots au plus. Glissez la carte dans votre poche.
+> **Anouk** : La règle oblige, l’accompagnement convainc.
+> **Malo** : Une moyenne ne reçoit pas de factures ; une fleuriste, si.
+> **Samira** : Une fiche ne vaut que si quelqu’un d’autre peut s’en servir.
+> **Timéo** : Le client ne triche pas : il attend qu’on lui dise.
+
+!retenir Vérifier, ranger, dormir. Une première phrase, une dernière phrase, sept nombres. Respirer, regarder, raconter. Bonne route.`,"dcg-ue-2-droit-des-affaires":`# Une personne que l’on ne croise jamais | 1
 
 Elle signe des contrats, possède des camions, paie des impôts et va au tribunal. Pourtant, personne ne l’a jamais croisée dans un couloir. Elle n’a ni visage ni anniversaire surprise. Cette personne, c’est la société. Le droit l’a inventée, et le monde des affaires ne s’en est jamais remis.
 
